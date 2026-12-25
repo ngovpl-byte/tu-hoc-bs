@@ -22,7 +22,7 @@
     <% if (heroNotice) { %><p class="tuhoc-hero-notice"><%= heroNotice %></p><% } %>
     <div class="tuhoc-pills">
       <span class="tuhoc-pill"><%= apps.length %> Ứng dụng tự học</span>
-      <span class="tuhoc-pill"><%= categories.length %> Chuyên mục</span>
+      <span class="tuhoc-pill"><%= categories.length %> Chuyên ngành</span>
       <span class="tuhoc-pill">Chạy trực tiếp trên trình duyệt</span>
       <span class="tuhoc-pill">Lưu tiến độ tự động</span>
     </div>
@@ -43,8 +43,8 @@
       <input type="search" class="catalog-search-input" data-catalog-search placeholder="Tìm nhanh ứng dụng, môn học, từ khóa (hỗ trợ tiếng Việt không dấu)..." aria-label="Tìm kiếm ứng dụng học">
       <span class="catalog-count" data-catalog-count><%= apps.length %>/<%= apps.length %> ứng dụng</span>
     </div>
-    <div class="catalog-filter-row" role="group" aria-label="Lọc theo chuyên mục">
-      <span class="catalog-filter-label">Chuyên mục:</span>
+    <div class="catalog-filter-row" role="group" aria-label="Lọc theo chuyên ngành">
+      <span class="catalog-filter-label">Chuyên ngành:</span>
       <button type="button" class="catalog-chip active" data-filter-topic="all" aria-pressed="true">Tất cả</button>
       <% categories.forEach(cat => { %>
         <button type="button" class="catalog-chip" data-filter-topic="<%= cat.slug %>" aria-pressed="false"><%= cat.name %></button>

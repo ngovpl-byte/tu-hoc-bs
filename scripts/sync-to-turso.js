@@ -40,7 +40,8 @@ async function main() {
     `).run(u.id, u.username, u.password_hash, u.display_name || 'Quản trị viên', u.created_at);
   }
 
-  for (const c of readAll('SELECT * FROM categories')) {
+  const localCategories = readAll('SELECT * FROM categories');
+  for (const c of localCategories) {
     await cloudDb.prepare(`
       INSERT OR REPLACE INTO categories (id, name, slug, description, accent, hero_subtitle, sort_order, created_at)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?)
@@ -64,6 +65,15 @@ async function main() {
       a.is_paid || 0, a.price_vnd || 0, a.free_preview_note || '',
       a.sort_order || 0, a.view_count || 0, a.created_at, a.updated_at
     );
+  }
+
+  // Xóa các chuyên ngành cũ trên Turso không còn trong danh sách local
+  const localCatSlugs = new Set(localCategories.map((c) => c.slug));
+  const remoteCats = await cloudDb.prepare('SELECT id, slug FROM categories').all();
+  for (const rc of remoteCats) {
+    if (!localCatSlugs.has(rc.slug)) {
+      await cloudDb.prepare('DELETE FROM categories WHERE id = ?').run(rc.id);
+    }
   }
 
   try {

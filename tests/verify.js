@@ -105,8 +105,8 @@ async function run() {
     assert.strictEqual(healthJson.ok, true);
     assert.strictEqual(healthJson.appsCount, 37);
 
-    console.log('2. Kiểm tra các trang công khai (9 chuyên ngành, 37 app, Telegram)...');
-    for (const p of ['/', '/chuyen-muc/dai-giao-trinh', '/chuyen-muc/noi-khoa-gia-dinh', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/mua-sach-dich', '/huong-dan']) {
+    console.log('2. Kiểm tra các trang công khai (12 chuyên ngành, 37 app, Telegram)...');
+    for (const p of ['/', '/chuyen-muc/noi-khoa', '/chuyen-muc/da-lieu', '/chuyen-muc/y-hoc-gia-dinh', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/laser-thiet-bi-nang-luong', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/mua-sach-dich', '/huong-dan']) {
       const r = await req(null, p);
       assert.strictEqual(r.status, 200, `Trang ${p} phải trả 200`);
       const text = await r.text();
@@ -116,7 +116,7 @@ async function run() {
     }
     const homeHtml = await (await req(null, '/')).text();
     assert.ok(homeHtml.includes('37 Ứng dụng tự học'));
-    assert.ok(homeHtml.includes('9 Chuyên mục'));
+    assert.ok(homeHtml.includes('12 Chuyên ngành'));
     assert.ok(homeHtml.includes('Mua sách dịch'));
 
     console.log('3. Kiểm tra ẩn danh 100% toàn dự án & bộ lọc anonymizeText...');
@@ -302,7 +302,8 @@ async function run() {
     assert.ok(fs.existsSync(path.join(TEST_STATIC, '.nojekyll')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'index.html')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'mua-sach-dich', 'index.html')));
-    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'chuyen-muc', 'dai-giao-trinh', 'index.html')));
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'chuyen-muc', 'da-lieu', 'index.html')));
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'chuyen-muc', 'noi-khoa', 'index.html')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'hoc', 'goi-sach-zip', 'index.html')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'apps', 'goi-sach-zip', 'data', 'info.js')));
 

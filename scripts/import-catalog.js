@@ -23,7 +23,7 @@ async function main() {
     }
   }
 
-  // Upsert 8 chuyên ngành
+  // Upsert các chuyên ngành theo SPECIALTIES
   const catIdBySlug = {};
   for (const c of SPECIALTIES) {
     const existing = await db.prepare('SELECT id FROM categories WHERE slug = ?').get(c.slug);
@@ -41,7 +41,7 @@ async function main() {
     }
   }
 
-  // Upsert 26 app học sách
+  // Upsert 37 app học sách
   for (const a of STUDY_APPS) {
     const catId = catIdBySlug[a.category_slug] || null;
     const existing = await db.prepare('SELECT id FROM apps WHERE slug = ?').get(a.slug);
@@ -73,9 +73,21 @@ async function main() {
     }
   }
 
+  // Xóa các chuyên mục không còn trong SPECIALTIES (khi không còn app nào trỏ tới)
+  const validCatSlugs = new Set(SPECIALTIES.map((c) => c.slug));
+  const allCats = await db.prepare('SELECT id, slug FROM categories').all();
+  for (const cat of allCats) {
+    if (!validCatSlugs.has(cat.slug)) {
+      const cnt = await db.prepare('SELECT COUNT(*) AS cnt FROM apps WHERE category_id = ?').get(cat.id);
+      if (!cnt || Number(cnt.cnt) === 0) {
+        await db.prepare('DELETE FROM categories WHERE id = ?').run(cat.id);
+      }
+    }
+  }
+
   // Cập nhật các thông số mặc định mới cho Telegram & Hero notice
   const settingsUpdates = {
-    site_tagline: 'Cổng Tự học Y khoa Tương tác · 8 Chuyên ngành · 26 Ứng dụng',
+    site_tagline: 'Cổng Tự học Y khoa Tương tác · 12 Chuyên ngành · 37 Ứng dụng',
     hero_notice: 'Các ứng dụng trên web là bản rút gọn để dễ học. Nếu cần mua bản sách dịch tiếng Việt đầy đủ, vui lòng liên hệ qua Telegram.'
   };
   for (const [k, v] of Object.entries(settingsUpdates)) {
