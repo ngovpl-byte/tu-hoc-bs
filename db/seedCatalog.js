@@ -1214,6 +1214,48 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 30000,
     sort_order: 51
+  },
+  {
+    slug: 'netter-atlas-human-anatomy',
+    category_slug: 'giai-phau-hoc',
+    title: 'Atlas Giải phẫu Người (Frank H. Netter)',
+    short_title: 'Atlas Giải phẫu (Netter)',
+    subtitle: 'Atlas of Human Anatomy — Đầu cổ, Thân mình, Ngực, Bụng, Chậu hông & Tứ chi',
+    badge: 'Giải phẫu · Netter Atlas',
+    accent: '#0f766e',
+    level: 'co-ban',
+    stats: '11 chương · 23 slide · 50 MCQ · 14 Spot Test · 11 Tự luận · 46 Flashcards · 40 ảnh',
+    description: 'Đại atlas giải phẫu người kinh điển của Frank H. Netter bao quát toàn bộ 7 vùng cơ thể: Đầu & Cổ, Lưng & Tủy sống, Ngực, Bụng, Chậu & Đáy chậu, Chi trên và Chi dưới.',
+    highlights: [
+      '11 chương giải phẫu toàn thân kèm 40 hình vẽ Netter kinh điển phóng to',
+      '50 câu MCQ giải phẫu lâm sàng cân bằng đáp án & 14 ca Spot Test OSCE',
+      '23 Slide bài giảng, 11 câu Tự luận Rubric 10đ và 46 Flashcards Anh–Việt'
+    ],
+    keywords: 'netter atlas human anatomy giai phau nguoi dau co nguc bung chi tren chi duoi',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 52
+  },
+  {
+    slug: 'botulinum-toxin-facial-harmony-flavio',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Botulinum Toxin cho Hài hòa Khuôn mặt (Altamiro Flávio)',
+    short_title: 'Botox Hài hòa Mặt (Flávio)',
+    subtitle: 'Botulinum Toxin for Facial Harmony — Cơ chế, điểm tiêm, liều lượng & cân bằng cơ mặt',
+    badge: 'Thẩm mỹ · Botulinum Toxin',
+    accent: '#6d28d9',
+    level: 'sau-dai-hoc',
+    stats: '11 chương · 24 slide · 49 MCQ · 14 Spot Test · 11 Tự luận · 45 Flashcards · 40 ảnh',
+    description: 'Hướng dẫn ứng dụng Botulinum Toxin để tạo hài hòa khuôn mặt: giải phẫu cơ bám da mặt, liều chuẩn theo từng vùng, chỉnh bất đối xứng, cười hở lợi, phì đại cơ cắn và xử trí biến chứng.',
+    highlights: [
+      '11 chương lâm sàng kèm 40 hình minh họa điểm tiêm & giải phẫu cơ mặt',
+      '49 câu MCQ cân bằng đáp án & 14 ca Spot Test OSCE ẩn chú thích gốc',
+      '24 Slide bài giảng, 11 câu Tự luận Rubric 10đ và 45 Flashcards Anh–Việt'
+    ],
+    keywords: 'botulinum toxin facial harmony altamiro flavio botox hai hoa khuon mat co can cuoi ho loi',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 53
   }
 ];
 

@@ -90,7 +90,7 @@
       <div class="form-group">
         <label>Chọn ứng dụng</label>
         <select name="app_slug" required>
-          <option value="*">💎 Combo Mở khóa Toàn bộ 51 Ứng dụng (<%= formatVnd(payCfg.comboPriceVnd) %>)</option>
+          <option value="*">💎 Combo Mở khóa Toàn bộ 53 Ứng dụng (<%= formatVnd(payCfg.comboPriceVnd) %>)</option>
           <% apps.forEach(a => { %>
             <option value="<%= a.slug %>"><%= a.title %> (<%= Number(a.is_paid) === 1 ? 'Thu phí' : 'Miễn phí' %>)</option>
           <% }) %>
