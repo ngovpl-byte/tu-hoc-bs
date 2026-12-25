@@ -38,20 +38,33 @@ async function getPaymentConfig(db) {
   if (db) {
     try {
       const rows = await db.prepare(
-        "SELECT key, value FROM settings WHERE key IN ('payment_bank_code','payment_account_no','payment_account_name','payment_webhook_token','paywall_enabled','app_price_default')"
+        "SELECT key, value FROM settings WHERE key IN ('payment_bank_code','payment_account_no','payment_account_name','payment_webhook_token','paywall_enabled','app_price_default','free_preview_percent','combo_price_vnd','telegram_bot_token','telegram_bot_username','telegram_bot_secret','telegram_admin_chat_id')"
       ).all();
       for (const r of rows || []) map[r.key] = r.value;
     } catch (e) { /* ignore */ }
   }
 
   const parsedDefault = parseInt(map.app_price_default, 10);
+  const parsedPreview = parseInt(map.free_preview_percent, 10);
+  const freePreviewPercent = Number.isFinite(parsedPreview)
+    ? Math.max(0, Math.min(100, parsedPreview))
+    : 30;
+  const parsedCombo = parseInt(map.combo_price_vnd, 10);
+  const comboPriceVnd = Number.isFinite(parsedCombo) && parsedCombo >= 1000 ? parsedCombo : 199000;
+
   return {
     bankCode: String(map.payment_bank_code || process.env.PAYMENT_BANK_CODE || '').trim().toUpperCase(),
     accountNo: String(map.payment_account_no || process.env.PAYMENT_ACCOUNT_NO || '').trim(),
     accountName: String(map.payment_account_name || process.env.PAYMENT_ACCOUNT_NAME || '').trim(),
     webhookToken: String(map.payment_webhook_token || process.env.SEPAY_WEBHOOK_TOKEN || '').trim(),
     paywallEnabled: map.paywall_enabled === '1',
-    appPriceDefault: Number.isFinite(parsedDefault) && parsedDefault >= 1000 ? parsedDefault : 10000
+    appPriceDefault: Number.isFinite(parsedDefault) && parsedDefault >= 1000 ? parsedDefault : 10000,
+    freePreviewPercent,
+    comboPriceVnd,
+    telegramBotToken: String(map.telegram_bot_token || process.env.TELEGRAM_BOT_TOKEN || '').trim(),
+    telegramBotUsername: String(map.telegram_bot_username || process.env.TELEGRAM_BOT_USERNAME || '').replace(/^@+/, '').trim(),
+    telegramBotSecret: String(map.telegram_bot_secret || process.env.TELEGRAM_BOT_SECRET || '').trim(),
+    telegramAdminChatId: String(map.telegram_admin_chat_id || process.env.TELEGRAM_ADMIN_CHAT_ID || '').trim()
   };
 }
 
@@ -132,8 +145,15 @@ function getEffectiveAppPrice(app, payCfg) {
 function isAppLockedForRequest(app, payCfg, req) {
   if (!app || !payCfg || !payCfg.paywallEnabled) return false;
   if (Number(app.is_paid) !== 1) return false;
-  if (req && req.session && req.session.user) return false;
-  return !getUnlockedSlugsFromReq(req).has(app.slug);
+  const forcePreview = Boolean(req && req.query && req.query.preview === '1');
+  if (!forcePreview && req && req.session && req.session.user) return false;
+  const unlocked = getUnlockedSlugsFromReq(req);
+  return !(unlocked.has(app.slug) || unlocked.has('*'));
+}
+
+function getAppAccessMode(app, payCfg, req) {
+  if (!isAppLockedForRequest(app, payCfg, req)) return 'full';
+  return (payCfg && payCfg.freePreviewPercent > 0) ? 'preview' : 'locked';
 }
 
 async function processIncomingTransfer(db, { amount, content, reference }) {
@@ -145,15 +165,21 @@ async function processIncomingTransfer(db, { amount, content, reference }) {
 
   const order = await db.prepare('SELECT * FROM app_orders WHERE order_code = ?').get(code);
   if (!order) return { matched: false, reason: 'not_found', orderCode: code };
-  if (order.status === 'paid') return { matched: true, alreadyPaid: true, orderCode: code };
+  if (order.status === 'paid') return { matched: true, alreadyPaid: true, orderCode: code, appSlug: order.app_slug, order };
   if (amt < Number(order.amount_vnd || 0)) return { matched: false, reason: 'insufficient_amount', orderCode: code };
 
+  const refStr = String(reference || '');
   await db.prepare(
     "UPDATE app_orders SET status = 'paid', payment_ref = ?, paid_at = CURRENT_TIMESTAMP WHERE id = ?"
-  ).run(String(reference || ''), order.id);
+  ).run(refStr, order.id);
   await db.flush();
 
-  return { matched: true, orderCode: code, appSlug: order.app_slug };
+  return {
+    matched: true,
+    orderCode: code,
+    appSlug: order.app_slug,
+    order: { ...order, status: 'paid', payment_ref: refStr }
+  };
 }
 
 module.exports = {
@@ -167,5 +193,6 @@ module.exports = {
   appendUnlockCookie,
   getEffectiveAppPrice,
   isAppLockedForRequest,
+  getAppAccessMode,
   processIncomingTransfer
 };

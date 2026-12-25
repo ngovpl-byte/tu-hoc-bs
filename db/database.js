@@ -317,6 +317,7 @@ CREATE TABLE IF NOT EXISTS app_orders (
   app_title TEXT NOT NULL,
   amount_vnd INTEGER NOT NULL,
   customer_contact TEXT DEFAULT '',
+  telegram_chat_id TEXT DEFAULT '',
   status TEXT NOT NULL DEFAULT 'pending_payment',
   payment_ref TEXT DEFAULT '',
   paid_at DATETIME,
@@ -354,12 +355,18 @@ async function seedInitialData(db) {
     footer_notice: 'Nội dung và ứng dụng chỉ phục vụ mục đích học tập, ôn luyện kiến thức y khoa; không thay thế chẩn đoán hay quyết định điều trị lâm sàng.',
     site_maintenance_mode: '0',
     password_changed: '0',
-    paywall_enabled: '0',
+    paywall_enabled: '1',
+    free_preview_percent: '30',
+    combo_price_vnd: '199000',
     payment_bank_code: '',
     payment_account_no: '',
     payment_account_name: '',
     payment_webhook_token: '',
     app_price_default: '10000',
+    telegram_bot_token: '',
+    telegram_bot_username: '',
+    telegram_bot_secret: '',
+    telegram_admin_chat_id: '',
     telegram_url: '',
     telegram_handle: '',
     book_purchase_title: 'Cần mua bản sách dịch tiếng Việt đầy đủ?',
@@ -389,7 +396,7 @@ async function seedInitialData(db) {
           slug, title, short_title, subtitle, category_id, badge, accent, level,
           stats, description, highlights_json, keywords, entry_file, app_type,
           external_url, file_size, file_count, is_featured, is_published, is_paid, price_vnd, sort_order
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'index.html', ?, '', 0, 1, ?, 1, 0, ?, ?)
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'index.html', ?, '', 0, 1, ?, 1, 1, ?, ?)
       `).run(
         a.slug, a.title, a.short_title, a.subtitle, catMap[a.category_slug] || null,
         a.badge, a.accent, a.level, a.stats, a.description,
@@ -412,6 +419,11 @@ async function ensureMigrations(db) {
     } catch (e) {
       // Cột đã tồn tại
     }
+  }
+  try {
+    await db.prepare("ALTER TABLE app_orders ADD COLUMN telegram_chat_id TEXT DEFAULT ''").run();
+  } catch (e) {
+    // Cột đã tồn tại
   }
 }
 

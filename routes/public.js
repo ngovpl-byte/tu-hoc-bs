@@ -6,7 +6,8 @@ const { buildAppUrl, parseHighlights } = require('../services/staticExporter');
 const {
   getPaymentConfig,
   getEffectiveAppPrice,
-  isAppLockedForRequest,
+  getAppAccessMode,
+  appendUnlockCookie,
   formatVnd
 } = require('../services/paymentService');
 
@@ -107,8 +108,21 @@ function createPublicRouter() {
 
       await db.prepare('UPDATE apps SET view_count = COALESCE(view_count, 0) + 1 WHERE id = ?').run(app.id);
 
+      if (req.query && req.query.key) {
+        const qKey = String(req.query.key || '').trim().toUpperCase();
+        const keyOrder = await db.prepare(
+          "SELECT * FROM app_orders WHERE UPPER(unlock_key) = ? AND status = 'paid'"
+        ).get(qKey);
+        if (keyOrder && (keyOrder.app_slug === app.slug || keyOrder.app_slug === '*')) {
+          appendUnlockCookie(req, res, keyOrder.app_slug);
+          return res.redirect(`/hoc/${encodeURIComponent(app.slug)}`);
+        }
+      }
+
       const payCfg = await getPaymentConfig(db);
-      const isLocked = isAppLockedForRequest(app, payCfg, req);
+      const accessMode = getAppAccessMode(app, payCfg, req);
+      const isLocked = accessMode === 'locked';
+      const isPreview = accessMode === 'preview';
       const effPrice = getEffectiveAppPrice(app, payCfg);
 
       const { apps: siblingApps } = app.category_id
@@ -127,7 +141,10 @@ function createPublicRouter() {
         title: app.title,
         app: enrichedApp,
         siblingApps,
+        accessMode,
         isLocked,
+        isPreview,
+        comboPriceFormatted: formatVnd(payCfg.comboPriceVnd || 199000),
         payCfg,
         isStatic: false,
         staticPrefix: '/'

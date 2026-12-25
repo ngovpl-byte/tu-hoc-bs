@@ -12,7 +12,7 @@ const { initDb } = require('./db/database');
 const SqliteSessionStore = require('./db/sessionStore');
 const { securityHeaders, ensureCsrfToken } = require('./middleware/security');
 const { getAppsRoot } = require('./services/appStorage');
-const { getPaymentConfig, isAppLockedForRequest } = require('./services/paymentService');
+const { createPreviewGateMiddleware } = require('./services/previewGate');
 const { assetProxy } = require('./services/assetProxy');
 const { createPublicRouter } = require('./routes/public');
 const { createAuthRouter } = require('./routes/auth');
@@ -62,23 +62,8 @@ async function createApp() {
     next();
   });
 
-  // Bảo vệ app thu phí nếu paywall đang bật
-  app.use('/apps/:slug', async (req, res, next) => {
-    try {
-      const slug = String(req.params.slug || '').trim();
-      const appRow = await db.prepare('SELECT id, slug, title, is_paid, price_vnd FROM apps WHERE slug = ?').get(slug);
-      if (!appRow) return next();
-      const payCfg = await getPaymentConfig(db);
-      if (!isAppLockedForRequest(appRow, payCfg, req)) return next();
-
-      if ((req.headers.accept || '').includes('application/json') || req.path.endsWith('.json')) {
-        return res.status(402).json({ error: 'Ứng dụng này yêu cầu mở khóa.', appSlug: slug });
-      }
-      return res.status(402).send(`<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Cần mở khóa</title></head><body style="font-family:sans-serif;text-align:center;padding:48px 16px;background:#f8fafc;color:#0f2942;"><h2>Ứng dụng này cần mở khóa để truy cập</h2><p style="margin:12px 0 20px;color:#475569;">Vui lòng mở trang học chính thức để thanh toán qua VietQR hoặc nhập mã mở khóa.</p><a href="/hoc/${encodeURIComponent(slug)}" style="display:inline-block;padding:10px 18px;background:#0d7377;color:#fff;text-decoration:none;border-radius:6px;font-weight:700;">Đi tới trang mở khóa →</a></body></html>`);
-    } catch (err) {
-      next(err);
-    }
-  });
+  // Bảo vệ & giới hạn 30% học thử cho app thu phí nếu paywall đang bật
+  app.use('/apps/:slug', createPreviewGateMiddleware(db, appsRoot));
 
   app.use('/apps', express.static(appsRoot, {
     setHeaders: (res, filePath) => {

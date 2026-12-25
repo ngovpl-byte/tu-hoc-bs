@@ -33,24 +33,53 @@
         <label>Giá mở khóa mặc định (VNĐ)</label>
         <input type="number" name="app_price_default" min="1000" step="1000" value="<%= payCfg.appPriceDefault %>">
       </div>
+      <div class="form-group">
+        <label>Tỷ lệ học thử miễn phí (% đầu)</label>
+        <input type="number" name="free_preview_percent" min="0" max="100" step="5" value="<%= payCfg.freePreviewPercent %>">
+      </div>
+      <div class="form-group">
+        <label>Giá gói Combo Toàn bộ 37 App (VNĐ)</label>
+        <input type="number" name="combo_price_vnd" min="1000" step="1000" value="<%= payCfg.comboPriceVnd %>">
+      </div>
       <div class="form-group full">
         <label>Webhook Token (SePay / ngân hàng)</label>
         <input type="text" name="payment_webhook_token" value="<%= payCfg.webhookToken %>" placeholder="Bấm nút tạo token ngẫu nhiên bên dưới">
       </div>
+      <div class="form-group">
+        <label>Telegram Bot Token (@BotFather)</label>
+        <input type="text" name="telegram_bot_token" value="<%= payCfg.telegramBotToken %>" placeholder="123456789:AAH...">
+      </div>
+      <div class="form-group">
+        <label>Username Bot Telegram (không cần @)</label>
+        <input type="text" name="telegram_bot_username" value="<%= payCfg.telegramBotUsername %>" placeholder="tuhocbs_bot">
+      </div>
+      <div class="form-group full">
+        <label>Telegram Admin Chat ID (nhắn /myid cho Bot để lấy, dùng để nhận thông báo &amp; duyệt đơn 1 chạm)</label>
+        <input type="text" name="telegram_admin_chat_id" value="<%= payCfg.telegramAdminChatId %>" placeholder="VD: 123456789">
+      </div>
       <div class="form-group full">
         <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
           <input type="checkbox" name="paywall_enabled" value="1" style="width:auto;" <%= payCfg.paywallEnabled ? 'checked' : '' %>>
-          <span>🔒 Bật thu phí mở khóa cho các app được đánh dấu thu phí</span>
+          <span>🔒 Bật thu phí mở khóa (học thử <%= payCfg.freePreviewPercent %>% đầu miễn phí, sau đó bắt buộc mua mã)</span>
         </label>
       </div>
     </div>
-    <button type="submit" class="btn btn-primary">💾 Lưu cấu hình thu phí</button>
+    <button type="submit" class="btn btn-primary">💾 Lưu cấu hình thu phí &amp; Bot Telegram</button>
   </form>
 
-  <form method="POST" action="/admin/orders/settings/gen-token" style="margin-top:10px;">
-    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
-    <button type="submit" class="btn btn-secondary">🔑 Tạo Webhook Token mới</button>
-  </form>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">
+    <form method="POST" action="/admin/orders/settings/gen-token" style="margin:0;">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <button type="submit" class="btn btn-secondary">🔑 Tạo Webhook Token mới</button>
+    </form>
+    <form method="POST" action="/admin/orders/telegram/setup-webhook" style="margin:0;">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <button type="submit" class="btn btn-secondary">🤖 Kích hoạt Webhook Bot Telegram</button>
+    </form>
+  </div>
+  <% if (typeof telegramWebhookUrl !== 'undefined') { %>
+    <p style="font-size:0.82rem;color:#64748b;margin-top:8px;">Telegram Webhook URL: <code><%= telegramWebhookUrl %></code></p>
+  <% } %>
 </div>
 
 <div class="card">
@@ -61,6 +90,7 @@
       <div class="form-group">
         <label>Chọn ứng dụng</label>
         <select name="app_slug" required>
+          <option value="*">💎 Combo Mở khóa Toàn bộ 37 Ứng dụng (<%= formatVnd(payCfg.comboPriceVnd) %>)</option>
           <% apps.forEach(a => { %>
             <option value="<%= a.slug %>"><%= a.title %> (<%= Number(a.is_paid) === 1 ? 'Thu phí' : 'Miễn phí' %>)</option>
           <% }) %>

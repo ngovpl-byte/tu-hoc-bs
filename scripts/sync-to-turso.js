@@ -77,15 +77,19 @@ async function main() {
   }
 
   try {
+    await cloudDb.prepare("ALTER TABLE app_orders ADD COLUMN telegram_chat_id TEXT DEFAULT ''").run();
+  } catch (e) { /* cột đã tồn tại */ }
+
+  try {
     for (const o of readAll('SELECT * FROM app_orders')) {
       await cloudDb.prepare(`
         INSERT OR REPLACE INTO app_orders (
           id, order_code, unlock_key, app_slug, app_title, amount_vnd,
-          customer_contact, status, payment_ref, paid_at, created_at
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+          customer_contact, telegram_chat_id, status, payment_ref, paid_at, created_at
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       `).run(
         o.id, o.order_code, o.unlock_key, o.app_slug, o.app_title, o.amount_vnd,
-        o.customer_contact || '', o.status, o.payment_ref || '', o.paid_at, o.created_at
+        o.customer_contact || '', o.telegram_chat_id || '', o.status, o.payment_ref || '', o.paid_at, o.created_at
       );
     }
   } catch (e) { /* bảng chưa có ở DB cũ */ }

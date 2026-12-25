@@ -89,7 +89,11 @@
               <span class="catalog-tag catalog-tag-audience"><%= cat.name %></span>
               <span class="catalog-tag catalog-tag-level"><%= levelText %></span>
               <% if (typeof payCfg !== 'undefined' && payCfg && payCfg.paywallEnabled && Number(app.is_paid) === 1) { %>
-                <span class="catalog-tag" style="background:#fef3c7;color:#92400e;font-weight:700;">🔒 Mở khóa <%= app.effectivePriceFormatted || '' %></span>
+                <% if (payCfg.freePreviewPercent > 0) { %>
+                  <span class="catalog-tag" style="background:#fef3c7;color:#92400e;font-weight:700;">🔓 Học thử <%= payCfg.freePreviewPercent %>% · <%= app.effectivePriceFormatted || '' %></span>
+                <% } else { %>
+                  <span class="catalog-tag" style="background:#fef3c7;color:#92400e;font-weight:700;">🔒 Mở khóa <%= app.effectivePriceFormatted || '' %></span>
+                <% } %>
               <% } else { %>
                 <span class="catalog-tag catalog-tag-free">Miễn phí</span>
               <% } %>

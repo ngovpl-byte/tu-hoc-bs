@@ -25,6 +25,12 @@ const {
   formatVnd,
   getEffectiveAppPrice
 } = require('../services/paymentService');
+const {
+  getBaseUrl,
+  createOrderRecord,
+  notifyTelegramOrderPaid,
+  setupTelegramWebhook
+} = require('../services/telegramBot');
 
 function createAdminRouter() {
   const router = express.Router();
@@ -604,14 +610,15 @@ function createAdminRouter() {
     res.status(400).send('Chế độ Turso Cloud không xuất file SQLite cục bộ.');
   });
 
-  // === ĐƠN HÀNG & CẤU HÌNH THU PHÍ VIETQR ===
+  // === ĐƠN HÀNG & CẤU HÌNH THU PHÍ VIETQR + BOT TELEGRAM ===
   router.get('/orders', async (req, res, next) => {
     try {
       const payCfg = await getPaymentConfig(db);
       const apps = await db.prepare('SELECT id, slug, title, is_paid, price_vnd FROM apps ORDER BY sort_order ASC, id ASC').all();
       const orders = await db.prepare('SELECT * FROM app_orders ORDER BY id DESC LIMIT 100').all();
-      const host = req.get('host') || 'localhost:3000';
-      const webhookUrl = `${req.protocol}://${host}/api/payments/webhook`;
+      const base = getBaseUrl(req);
+      const webhookUrl = `${base}/api/payments/webhook`;
+      const telegramWebhookUrl = `${base}/api/telegram/webhook`;
       res.render('admin/orders', {
         title: 'Đơn hàng & Thu phí',
         flash: consumeFlash(req),
@@ -619,6 +626,7 @@ function createAdminRouter() {
         apps,
         orders,
         webhookUrl,
+        telegramWebhookUrl,
         formatVnd
       });
     } catch (err) {
@@ -634,6 +642,14 @@ function createAdminRouter() {
       const webhookToken = String(req.body.payment_webhook_token || '').trim().slice(0, 120);
       const paywallEnabled = req.body.paywall_enabled === '1' ? '1' : '0';
       const parsedDefault = Math.max(1000, parseInt(req.body.app_price_default, 10) || 10000);
+      const parsedPreviewRaw = parseInt(req.body.free_preview_percent, 10);
+      const freePreviewPercent = Number.isFinite(parsedPreviewRaw)
+        ? Math.max(0, Math.min(100, parsedPreviewRaw))
+        : 30;
+      const comboPriceVnd = Math.max(1000, parseInt(req.body.combo_price_vnd, 10) || 199000);
+      const tgBotToken = String(req.body.telegram_bot_token || '').trim().slice(0, 180);
+      const tgBotUsername = String(req.body.telegram_bot_username || '').replace(/^@+/, '').trim().slice(0, 80);
+      const tgAdminChatId = String(req.body.telegram_admin_chat_id || '').trim().slice(0, 60);
 
       const pairs = [
         ['payment_bank_code', bankCode],
@@ -641,13 +657,32 @@ function createAdminRouter() {
         ['payment_account_name', accountName],
         ['payment_webhook_token', webhookToken],
         ['paywall_enabled', paywallEnabled],
-        ['app_price_default', String(parsedDefault)]
+        ['app_price_default', String(parsedDefault)],
+        ['free_preview_percent', String(freePreviewPercent)],
+        ['combo_price_vnd', String(comboPriceVnd)],
+        ['telegram_bot_token', tgBotToken],
+        ['telegram_bot_username', tgBotUsername],
+        ['telegram_admin_chat_id', tgAdminChatId]
       ];
       for (const [k, v] of pairs) {
         await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(k, v);
       }
       await db.flush();
-      setFlash(req, 'success', 'Đã lưu cấu hình VietQR & thu phí.');
+      setFlash(req, 'success', 'Đã lưu cấu hình VietQR, Paywall 30% & Bot Telegram.');
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/orders/telegram/setup-webhook', verifyCsrf, async (req, res, next) => {
+    try {
+      const result = await setupTelegramWebhook(db, getBaseUrl(req));
+      if (!result.ok) {
+        setFlash(req, 'error', result.error || 'Không kích hoạt được Bot Telegram.');
+      } else {
+        setFlash(req, 'success', `Đã kích hoạt Bot @${result.botUsername} với Webhook ${result.webhookUrl}`);
+      }
       res.redirect('/admin/orders');
     } catch (err) {
       next(err);
@@ -670,20 +705,17 @@ function createAdminRouter() {
     try {
       const slug = String(req.body.app_slug || '').trim();
       const contact = String(req.body.customer_contact || '').trim().slice(0, 150);
-      const app = await db.prepare('SELECT * FROM apps WHERE slug = ?').get(slug);
-      if (!app) {
-        setFlash(req, 'error', 'Ứng dụng đã chọn không tồn tại.');
+      const created = await createOrderRecord(db, {
+        appSlug: slug,
+        customerContact: contact,
+        paidImmediately: true,
+        paymentRef: 'manual-admin'
+      });
+      if (created.error) {
+        setFlash(req, 'error', created.error);
         return res.redirect('/admin/orders');
       }
-      const payCfg = await getPaymentConfig(db);
-      const amount = getEffectiveAppPrice(app, payCfg);
-      const code = generateOrderCode('TH');
-      await db.prepare(`
-        INSERT INTO app_orders (order_code, unlock_key, app_slug, app_title, amount_vnd, customer_contact, status, payment_ref, paid_at)
-        VALUES (?, ?, ?, ?, ?, ?, 'paid', 'manual-admin', CURRENT_TIMESTAMP)
-      `).run(code, code, app.slug, app.title, amount, contact);
-      await db.flush();
-      setFlash(req, 'success', `Đã tạo mã mở khóa thủ công cho "${app.title}": ${code}`);
+      setFlash(req, 'success', `Đã tạo mã mở khóa thủ công cho "${created.appTitle}": ${created.unlockKey}`);
       res.redirect('/admin/orders');
     } catch (err) {
       next(err);
@@ -692,10 +724,14 @@ function createAdminRouter() {
 
   router.post('/orders/:id/approve', verifyCsrf, async (req, res, next) => {
     try {
+      const order = await db.prepare('SELECT * FROM app_orders WHERE id = ?').get(req.params.id);
       await db.prepare(
         "UPDATE app_orders SET status = 'paid', payment_ref = 'manual-admin', paid_at = CURRENT_TIMESTAMP WHERE id = ?"
       ).run(req.params.id);
       await db.flush();
+      if (order) {
+        notifyTelegramOrderPaid(db, { ...order, status: 'paid' }, getBaseUrl(req)).catch(() => {});
+      }
       setFlash(req, 'success', 'Đã duyệt đơn thanh toán.');
       res.redirect('/admin/orders');
     } catch (err) {

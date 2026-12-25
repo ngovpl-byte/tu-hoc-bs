@@ -50,7 +50,7 @@ async function main() {
         UPDATE apps SET
           title = ?, short_title = ?, subtitle = ?, category_id = ?, badge = ?, accent = ?,
           level = ?, stats = ?, description = ?, highlights_json = ?, keywords = ?,
-          entry_file = 'index.html', app_type = ?, price_vnd = ?, is_featured = ?, is_published = 1,
+          entry_file = 'index.html', app_type = ?, is_paid = 1, price_vnd = ?, is_featured = ?, is_published = 1,
           sort_order = ?, updated_at = CURRENT_TIMESTAMP
         WHERE id = ?
       `).run(
@@ -64,7 +64,7 @@ async function main() {
           slug, title, short_title, subtitle, category_id, badge, accent, level,
           stats, description, highlights_json, keywords, entry_file, app_type,
           external_url, file_size, file_count, is_featured, is_published, is_paid, price_vnd, sort_order
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'index.html', ?, '', 0, 1, ?, 1, 0, ?, ?)
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'index.html', ?, '', 0, 1, ?, 1, 1, ?, ?)
       `).run(
         a.slug, a.title, a.short_title, a.subtitle, catId, a.badge, a.accent, a.level,
         a.stats, a.description, JSON.stringify(a.highlights || []), a.keywords,
@@ -85,15 +85,22 @@ async function main() {
     }
   }
 
-  // Cập nhật các thông số mặc định mới cho Telegram & Hero notice
+  // Cập nhật các thông số mặc định mới cho Paywall 30%, Telegram & Hero notice
   const settingsUpdates = {
     site_tagline: 'Cổng Tự học Y khoa Tương tác · 12 Chuyên ngành · 37 Ứng dụng',
-    hero_notice: 'Các ứng dụng trên web là bản rút gọn để dễ học. Nếu cần mua bản sách dịch tiếng Việt đầy đủ, vui lòng liên hệ qua Telegram.'
+    hero_notice: 'Các ứng dụng trên web cho phép học thử 30% đầu miễn phí; mua mã mở khóa qua VietQR hoặc Bot Telegram để học 100% và xem bản sách dịch đầy đủ.',
+    paywall_enabled: '1',
+    free_preview_percent: '30'
   };
   for (const [k, v] of Object.entries(settingsUpdates)) {
     await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(k, v);
   }
   const extraDefaults = {
+    combo_price_vnd: '199000',
+    telegram_bot_token: '',
+    telegram_bot_username: '',
+    telegram_bot_secret: '',
+    telegram_admin_chat_id: '',
     telegram_url: '',
     telegram_handle: '',
     book_purchase_title: 'Cần mua bản sách dịch tiếng Việt đầy đủ?',

@@ -16,7 +16,7 @@
     <p><%= category.hero_subtitle || category.description || 'Tổng hợp các ứng dụng tự học tương tác thuộc chuyên mục này.' %></p>
     <div class="tuhoc-pills">
       <span class="tuhoc-pill"><%= apps.length %> Ứng dụng</span>
-      <span class="tuhoc-pill">Miễn phí 100%</span>
+      <span class="tuhoc-pill"><%= (typeof payCfg !== 'undefined' && payCfg && payCfg.paywallEnabled && payCfg.freePreviewPercent > 0) ? `Học thử ${payCfg.freePreviewPercent}% đầu miễn phí` : 'Miễn phí 100%' %></span>
       <% categories.filter(c => c.slug !== category.slug).forEach(c => { %>
         <a href="<%= catHref(c.slug) %>" class="tuhoc-pill"><%= c.name %> ↗</a>
       <% }) %>
@@ -56,7 +56,11 @@
             <span class="catalog-tag catalog-tag-audience"><%= category.name %></span>
             <span class="catalog-tag catalog-tag-level"><%= levelText %></span>
             <% if (typeof payCfg !== 'undefined' && payCfg && payCfg.paywallEnabled && Number(app.is_paid) === 1) { %>
-              <span class="catalog-tag" style="background:#fef3c7;color:#92400e;font-weight:700;">🔒 Mở khóa <%= app.effectivePriceFormatted || '' %></span>
+              <% if (payCfg.freePreviewPercent > 0) { %>
+                <span class="catalog-tag" style="background:#fef3c7;color:#92400e;font-weight:700;">🔓 Học thử <%= payCfg.freePreviewPercent %>% · <%= app.effectivePriceFormatted || '' %></span>
+              <% } else { %>
+                <span class="catalog-tag" style="background:#fef3c7;color:#92400e;font-weight:700;">🔒 Mở khóa <%= app.effectivePriceFormatted || '' %></span>
+              <% } %>
             <% } else { %>
               <span class="catalog-tag catalog-tag-free">Miễn phí</span>
             <% } %>

@@ -10,6 +10,10 @@
   const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
   const tgUrl = (settings && settings.telegram_url) ? settings.telegram_url.trim() : '';
   const locked = typeof isLocked !== 'undefined' && isLocked;
+  const preview = typeof isPreview !== 'undefined' && isPreview;
+  const botUser = (typeof payCfg !== 'undefined' && payCfg && payCfg.telegramBotUsername) ? payCfg.telegramBotUsername : '';
+  const previewPct = (typeof payCfg !== 'undefined' && payCfg && payCfg.freePreviewPercent) ? payCfg.freePreviewPercent : 30;
+  const comboFmt = typeof comboPriceFormatted !== 'undefined' ? comboPriceFormatted : '199.000đ';
 %>
 
 <div class="wrapper-page" style="margin-top:16px;margin-bottom:28px;">
@@ -62,6 +66,11 @@
           <input type="text" id="pwKeyInput" placeholder="VD: THAB12CD" style="width:100%;padding:8px 10px;border:1px solid #cbd5e1;border-radius:6px;margin-bottom:10px;text-transform:uppercase;">
           <button type="button" id="btnRedeemKey" style="width:100%;padding:9px 14px;background:#0f4c81;color:#fff;border:none;border-radius:6px;font-weight:700;cursor:pointer;">Mở khóa ngay</button>
           <div id="redeemMsg" style="margin-top:8px;font-size:0.84rem;color:#dc2626;"></div>
+          <% if (botUser) { %>
+            <div style="margin-top:12px;padding-top:10px;border-top:1px solid #cbd5e1;">
+              <a href="https://t.me/<%= encodeURIComponent(botUser) %>?start=buy_<%= encodeURIComponent(app.slug) %>" target="_blank" rel="noopener" style="display:block;text-align:center;padding:8px 12px;background:#0088cc;color:#fff;border-radius:6px;font-weight:700;text-decoration:none;font-size:0.84rem;">🤖 Mua mã nhanh qua Bot Telegram ↗</a>
+            </div>
+          <% } %>
         </div>
       </div>
     </div>
@@ -149,6 +158,22 @@
       })();
     </script>
   <% } else { %>
+    <% if (preview) { %>
+      <div style="background:linear-gradient(90deg,#0f2942,#0d7377);color:#ffffff;padding:10px 16px;border-radius:8px;margin:10px 0;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;box-shadow:0 2px 8px rgba(15,41,66,0.12);">
+        <div style="font-size:0.9rem;">
+          <strong>🔓 Đang học thử <%= previewPct %>% đầu miễn phí</strong>
+          <span style="opacity:0.9;"> · Mở khóa 100% app này: <strong><%= app.effectivePriceFormatted %></strong> · Combo 37 app: <strong><%= comboFmt %></strong></span>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <% if (botUser) { %>
+            <a href="https://t.me/<%= encodeURIComponent(botUser) %>?start=buy_<%= encodeURIComponent(app.slug) %>" target="_blank" rel="noopener" style="padding:6px 12px;background:#0088cc;color:#fff;border-radius:6px;font-weight:700;text-decoration:none;font-size:0.83rem;">🤖 Mua qua Bot Telegram ↗</a>
+          <% } %>
+          <input type="text" id="previewKeyInput" placeholder="Nhập mã (VD: TH...)" style="padding:6px 9px;border:none;border-radius:5px;font-size:0.83rem;width:145px;text-transform:uppercase;">
+          <button type="button" id="previewRedeemBtn" style="padding:6px 11px;background:#fbbf24;color:#0f172a;border:none;border-radius:5px;font-weight:700;cursor:pointer;font-size:0.83rem;">Mở khóa</button>
+        </div>
+      </div>
+    <% } %>
+
     <div class="viewer-frame-wrap">
       <iframe src="<%= app.launchUrl %>" class="viewer-frame" title="<%= app.title %>" allowfullscreen></iframe>
     </div>
@@ -156,12 +181,40 @@
     <script>
       (function () {
         var btn = document.getElementById('btnFocusMode');
-        if (!btn) return;
-        btn.addEventListener('click', function () {
-          var on = document.body.classList.toggle('focus-mode');
-          btn.textContent = on ? 'Thoát chế độ tập trung' : 'Chế độ tập trung';
-          btn.style.background = on ? '#0d7377' : '#fff';
-          btn.style.color = on ? '#fff' : '#0d7377';
+        if (btn) {
+          btn.addEventListener('click', function () {
+            var on = document.body.classList.toggle('focus-mode');
+            btn.textContent = on ? 'Thoát chế độ tập trung' : 'Chế độ tập trung';
+            btn.style.background = on ? '#0d7377' : '#fff';
+            btn.style.color = on ? '#fff' : '#0d7377';
+          });
+        }
+
+        var redeemBtn = document.getElementById('previewRedeemBtn');
+        var redeemInput = document.getElementById('previewKeyInput');
+        if (redeemBtn && redeemInput) {
+          redeemBtn.addEventListener('click', async function () {
+            var key = redeemInput.value.trim();
+            if (!key) return alert('Vui lòng nhập mã mở khóa.');
+            try {
+              var res = await fetch('/api/paywall/redeem', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ unlock_key: key })
+              });
+              var data = await res.json();
+              if (!res.ok) throw new Error(data.error || 'Mã không hợp lệ');
+              window.location.reload();
+            } catch (err) {
+              alert(err.message);
+            }
+          });
+        }
+
+        window.addEventListener('message', function (ev) {
+          if (ev && ev.data && ev.data.type === 'THBS_UNLOCKED') {
+            window.location.reload();
+          }
         });
       })();
     </script>

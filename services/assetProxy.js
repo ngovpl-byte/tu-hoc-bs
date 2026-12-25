@@ -109,4 +109,4 @@ async function remoteTracks() {
   return tracksCache.tracks;
 }
 
-module.exports = { assetProxy, anonymizeText, remoteTracks };
+module.exports = { assetProxy, anonymizeText, remoteTracks, buildRemoteUrls };

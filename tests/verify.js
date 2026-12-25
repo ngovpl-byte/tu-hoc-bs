@@ -327,14 +327,14 @@ async function run() {
     assert.ok(staticHomeHtml.includes('./hoc/goi-sach-zip/index.html'));
     assert.strictEqual(staticHomeHtml.includes('href="/css/'), false);
 
-    console.log('11. Kiểm tra API nhạc tập trung & luồng Paywall VietQR + Webhook...');
+    console.log('11. Kiểm tra API nhạc tập trung, Paywall 30% học thử, VietQR & Bot Telegram...');
     const musicRes = await req(null, '/api/music');
     assert.strictEqual(musicRes.status, 200);
     const musicJson = await musicRes.json();
     assert.ok(Array.isArray(musicJson.tracks));
 
-    // Bật thu phí & cấu hình ngân hàng + webhook token
-    const saveOrderCfg = await req(jar, '/admin/orders/settings', {
+    // Bật thu phí 30% học thử & cấu hình ngân hàng + webhook token
+    const saveOrderCfg30 = await req(jar, '/admin/orders/settings', {
       method: 'POST',
       headers: { 'content-type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams({
@@ -344,10 +344,50 @@ async function run() {
         payment_account_name: 'NGUYEN VAN A',
         payment_webhook_token: 'secret-webhook-123',
         app_price_default: '10000',
+        free_preview_percent: '30',
+        combo_price_vnd: '199000',
         paywall_enabled: '1'
       }).toString()
     });
-    assert.strictEqual(saveOrderCfg.status, 302);
+    assert.strictEqual(saveOrderCfg30.status, 302);
+
+    // Kiểm tra chế độ học thử 30% trên app thật (filler-complications-van-loghem: 12 chương, 60 MCQ)
+    const previewHtmlRes = await req(null, '/apps/filler-complications-van-loghem/index.html');
+    assert.strictEqual(previewHtmlRes.status, 200);
+    const previewHtml = await previewHtmlRes.text();
+    assert.ok(previewHtml.includes('paywall-preview-gate.js'));
+    assert.ok(previewHtml.includes('window.__THBS_PREVIEW__'));
+
+    const gatedBookJs = await (await req(null, '/apps/filler-complications-van-loghem/data/book_content.js')).text();
+    const vm = require('vm');
+    const bookCtx = { window: {} };
+    vm.runInNewContext(gatedBookJs, bookCtx);
+    assert.strictEqual(bookCtx.window.BOOK_CHAPTERS.length, 12);
+    assert.strictEqual(Boolean(bookCtx.window.BOOK_CHAPTERS[3].__locked), false);
+    assert.strictEqual(bookCtx.window.BOOK_CHAPTERS[4].__locked, true);
+
+    const gatedMcqJs = await (await req(null, '/apps/filler-complications-van-loghem/data/mcq_data.js')).text();
+    const mcqCtx = { window: {} };
+    vm.runInNewContext(gatedMcqJs, mcqCtx);
+    assert.strictEqual(mcqCtx.window.MCQ_DATA.length, 18);
+
+    // Kiểm tra chế độ khóa 100% (free_preview_percent = 0) -> trả 402 với khách
+    const saveOrderCfg0 = await req(jar, '/admin/orders/settings', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        _csrf: adminCsrf,
+        payment_bank_code: 'MB',
+        payment_account_no: '0123456789',
+        payment_account_name: 'NGUYEN VAN A',
+        payment_webhook_token: 'secret-webhook-123',
+        app_price_default: '10000',
+        free_preview_percent: '0',
+        combo_price_vnd: '199000',
+        paywall_enabled: '1'
+      }).toString()
+    });
+    assert.strictEqual(saveOrderCfg0.status, 302);
 
     // Đánh dấu goi-sach-zip là app thu phí 15.000đ
     await db.prepare('UPDATE apps SET is_paid = 1, price_vnd = 15000 WHERE slug = ?').run('goi-sach-zip');
@@ -400,16 +440,81 @@ async function run() {
     const guestUnlocked = await req(guestJar, '/apps/goi-sach-zip/index.html');
     assert.strictEqual(guestUnlocked.status, 200);
 
-    // Thiết bị khác nhập mã mở khóa -> mở khóa ngay
+    // Thiết bị khác dùng magic link -> mở khóa ngay
     const device2Jar = new CookieJar();
-    const redeemRes = await req(device2Jar, '/api/paywall/redeem', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ unlock_key: orderData.unlockKey })
-    });
-    assert.strictEqual(redeemRes.status, 200);
+    const magicRes = await req(device2Jar, `/api/paywall/magic/${orderData.unlockKey}`, { redirect: 'manual' });
+    assert.strictEqual(magicRes.status, 302);
     const device2Access = await req(device2Jar, '/apps/goi-sach-zip/index.html');
     assert.strictEqual(device2Access.status, 200);
+
+    // Combo Toàn bộ 37 app (*) mở khóa 100% app đang ở chế độ 30%
+    await db.prepare("INSERT OR REPLACE INTO settings (key, value) VALUES ('free_preview_percent', '30')").run();
+    const comboJar = new CookieJar();
+    const comboRes = await req(comboJar, '/api/paywall/orders', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: '*', customer_contact: 'combo@example.com' })
+    });
+    assert.strictEqual(comboRes.status, 201);
+    const comboData = await comboRes.json();
+    await req(null, '/api/payments/webhook', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: 'Apikey secret-webhook-123' },
+      body: JSON.stringify({ transferAmount: comboData.amountVnd, content: comboData.orderCode, referenceCode: 'FT1000' })
+    });
+    await req(comboJar, '/api/paywall/redeem', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ unlock_key: comboData.unlockKey })
+    });
+    const fullHtml = await (await req(comboJar, '/apps/filler-complications-van-loghem/index.html')).text();
+    assert.strictEqual(fullHtml.includes('paywall-preview-gate.js'), false);
+    const fullMcqJs = await (await req(comboJar, '/apps/filler-complications-van-loghem/data/mcq_data.js')).text();
+    const fullMcqCtx = { window: {} };
+    vm.runInNewContext(fullMcqJs, fullMcqCtx);
+    assert.strictEqual(fullMcqCtx.window.MCQ_DATA.length, 60);
+
+    // Kiểm tra Bot Telegram Webhook (từ chối secret sai, tạo đơn từ /start buy_..., duyệt đơn qua admin callback)
+    await db.prepare("INSERT OR REPLACE INTO settings (key, value) VALUES ('telegram_bot_token', 'dummy:123')").run();
+    await db.prepare("INSERT OR REPLACE INTO settings (key, value) VALUES ('telegram_bot_secret', 'tg-sec-999')").run();
+    await db.prepare("INSERT OR REPLACE INTO settings (key, value) VALUES ('telegram_admin_chat_id', '99999')").run();
+
+    const badTg = await req(null, '/api/telegram/webhook', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-telegram-bot-api-secret-token': 'wrong' },
+      body: JSON.stringify({})
+    });
+    assert.strictEqual(badTg.status, 403);
+
+    const tgStartRes = await req(null, '/api/telegram/webhook', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-telegram-bot-api-secret-token': 'tg-sec-999' },
+      body: JSON.stringify({
+        update_id: 1,
+        message: { chat: { id: 77777 }, from: { id: 77777, username: 'hocvien1' }, text: '/start buy_filler-complications-van-loghem' }
+      })
+    });
+    assert.strictEqual(tgStartRes.status, 200);
+    const tgOrder = await db.prepare("SELECT * FROM app_orders WHERE telegram_chat_id = '77777' ORDER BY id DESC LIMIT 1").get();
+    assert.ok(tgOrder);
+    assert.strictEqual(tgOrder.status, 'pending_payment');
+
+    const tgApproveRes = await req(null, '/api/telegram/webhook', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-telegram-bot-api-secret-token': 'tg-sec-999' },
+      body: JSON.stringify({
+        update_id: 2,
+        callback_query: {
+          id: 'cq1',
+          from: { id: 99999, username: 'admin' },
+          message: { chat: { id: 99999 } },
+          data: `admin_approve:${tgOrder.order_code}`
+        }
+      })
+    });
+    assert.strictEqual(tgApproveRes.status, 200);
+    const tgOrderPaid = await db.prepare('SELECT * FROM app_orders WHERE id = ?').get(tgOrder.id);
+    assert.strictEqual(tgOrderPaid.status, 'paid');
 
     console.log('\n✅ TẤT CẢ KIỂM THỬ TỰ ĐỘNG ĐÃ ĐẠT 100%!');
   } finally {

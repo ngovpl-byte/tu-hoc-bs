@@ -7,15 +7,17 @@ const { getDb } = require('../db/database');
 const { remoteTracks } = require('../services/assetProxy');
 const {
   safeEqual,
-  generateOrderCode,
-  formatVnd,
   getPaymentConfig,
-  buildVietQrUrl,
   getUnlockedSlugsFromReq,
   appendUnlockCookie,
-  getEffectiveAppPrice,
   processIncomingTransfer
 } = require('../services/paymentService');
+const {
+  getBaseUrl,
+  createOrderRecord,
+  notifyTelegramOrderPaid,
+  handleTelegramUpdate
+} = require('../services/telegramBot');
 
 function createPaymentsRouter() {
   const router = express.Router();
@@ -32,52 +34,40 @@ function createPaymentsRouter() {
     try {
       const rawSlug = String((req.body && req.body.app_slug) || '').trim();
       const customerContact = String((req.body && req.body.customer_contact) || '').trim().slice(0, 150);
-      const app = await db.prepare('SELECT * FROM apps WHERE slug = ? AND is_published = 1').get(rawSlug);
-      if (!app) {
-        return res.status(404).json({ error: 'Không tìm thấy ứng dụng.' });
+      const created = await createOrderRecord(db, { appSlug: rawSlug, customerContact });
+      if (created.error) {
+        return res.status(created.status || 400).json({ error: created.error });
       }
-      if (Number(app.is_paid) !== 1) {
-        return res.status(400).json({ error: 'Ứng dụng này đang miễn phí.' });
-      }
-
-      const cfg = await getPaymentConfig(db);
-      const amountVnd = getEffectiveAppPrice(app, cfg);
-
-      let orderCode = generateOrderCode('TH');
-      for (let i = 0; i < 6; i++) {
-        const exists = await db.prepare('SELECT id FROM app_orders WHERE order_code = ? OR unlock_key = ?').get(orderCode, orderCode);
-        if (!exists) break;
-        orderCode = generateOrderCode('TH');
-      }
-
-      await db.prepare(`
-        INSERT INTO app_orders (order_code, unlock_key, app_slug, app_title, amount_vnd, customer_contact, status)
-        VALUES (?, ?, ?, ?, ?, ?, 'pending_payment')
-      `).run(orderCode, orderCode, app.slug, app.title, amountVnd, customerContact);
-      await db.flush();
-
-      const qrUrl = buildVietQrUrl({
-        bankCode: cfg.bankCode,
-        accountNo: cfg.accountNo,
-        accountName: cfg.accountName,
-        amountVnd,
-        transferCode: orderCode
-      });
-
       res.status(201).json({
-        orderCode,
-        unlockKey: orderCode,
-        appSlug: app.slug,
-        appTitle: app.title,
-        amountVnd,
-        amountFormatted: formatVnd(amountVnd),
-        qrUrl,
-        bankInfo: {
-          bankCode: cfg.bankCode,
-          accountNo: cfg.accountNo,
-          accountName: cfg.accountName
-        }
+        orderCode: created.orderCode,
+        unlockKey: created.unlockKey,
+        appSlug: created.appSlug,
+        appTitle: created.appTitle,
+        amountVnd: created.amountVnd,
+        amountFormatted: created.amountFormatted,
+        qrUrl: created.qrUrl,
+        bankInfo: created.bankInfo
       });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/paywall/magic/:key', async (req, res, next) => {
+    try {
+      const key = String(req.params.key || '').trim().toUpperCase();
+      if (!key) {
+        return res.status(400).send('Thiếu mã mở khóa.');
+      }
+      const order = await db.prepare(
+        "SELECT * FROM app_orders WHERE UPPER(unlock_key) = ? AND status = 'paid'"
+      ).get(key);
+      if (!order) {
+        return res.status(404).send('<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Mã chưa hợp lệ</title></head><body style="font-family:sans-serif;text-align:center;padding:48px 16px;"><h2>Mã mở khóa không đúng hoặc đơn chưa được xác nhận thanh toán</h2><p><a href="/">← Về trang chủ Tự học BS</a></p></body></html>');
+      }
+      appendUnlockCookie(req, res, order.app_slug);
+      const target = order.app_slug === '*' ? '/' : `/hoc/${encodeURIComponent(order.app_slug)}`;
+      res.redirect(302, target);
     } catch (err) {
       next(err);
     }
@@ -145,7 +135,26 @@ function createPaymentsRouter() {
       const reference = body.referenceCode ?? body.id ?? body.transactionId ?? '';
 
       const result = await processIncomingTransfer(db, { amount, content, reference });
+      if (result.matched && !result.alreadyPaid && result.order) {
+        notifyTelegramOrderPaid(db, result.order, getBaseUrl(req)).catch(() => {});
+      }
       res.json({ ok: true, ...result });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/telegram/webhook', async (req, res, next) => {
+    try {
+      const cfg = await getPaymentConfig(db);
+      if (cfg.telegramBotSecret) {
+        const hdr = String(req.headers['x-telegram-bot-api-secret-token'] || '').trim();
+        if (!safeEqual(hdr, cfg.telegramBotSecret)) {
+          return res.status(403).json({ error: 'Telegram secret token không hợp lệ.' });
+        }
+      }
+      await handleTelegramUpdate(db, req.body, getBaseUrl(req));
+      res.json({ ok: true });
     } catch (err) {
       next(err);
     }
