@@ -45,25 +45,33 @@ const SPECIALTIES = [
     name: 'Cấp cứu · Hồi sức & Tim mạch (ECG)',
     slug: 'cap-cuu-tim-mach',
     accent: '#b91c1c',
-    hero_subtitle: 'Giả lập Cấp cứu 115 (111 ca), Thực hành ACLS 2025–2026 và Baltazar & Hampton ECG (150 ca).',
+    hero_subtitle: 'Giả lập Cấp cứu 115 (111 ca), Thực hành ACLS 2025–2026, First Aid Cấp cứu 3e và Baltazar & Hampton ECG.',
     description: 'Huấn luyện xử trí cấp cứu, hồi sinh tim phổi nâng cao và đọc điện tâm đồ lâm sàng.',
     sort_order: 6
+  },
+  {
+    name: 'Nội khoa & Y học Gia đình',
+    slug: 'noi-khoa-gia-dinh',
+    accent: '#0f4c81',
+    hero_subtitle: 'Tiếp cận ca bệnh thực hành Nội khoa và Y học Gia đình (Case Files Series).',
+    description: 'Ứng dụng luyện tình huống lâm sàng Nội khoa và Chăm sóc ban đầu – Y học Gia đình.',
+    sort_order: 7
   },
   {
     name: 'Thẩm mỹ Nội khoa & Thủ thuật',
     slug: 'tham-my-noi-khoa',
     accent: '#6d28d9',
-    hero_subtitle: 'Giải phẫu vùng mặt, Botulinum Toxin (Benedetto), Chất làm đầy (Cotofana) và Laser Da liễu.',
+    hero_subtitle: 'Giải phẫu vùng mặt, Botulinum Toxin, Chất làm đầy, Laser/EBD, Da sẫm màu và Biến chứng thẩm mỹ.',
     description: 'Ứng dụng tự học & giả lập tiêm thẩm mỹ an toàn dựa trên chứng cứ y khoa.',
-    sort_order: 7
+    sort_order: 8
   },
   {
     name: 'Nghiên cứu Khoa học (NCKH)',
     slug: 'nghien-cuu-khoa-hoc',
     accent: '#2563eb',
-    hero_subtitle: 'Lộ trình 10 tuần làm trọn 1 đề tài nghiên cứu khoa học Y – Dược – Sinh học từ con số 0.',
-    description: 'Thiết kế nghiên cứu, cỡ mẫu, thống kê Jamovi, viết IMRaD và bảo vệ đề tài.',
-    sort_order: 8
+    hero_subtitle: 'Lộ trình 10 tuần làm trọn 1 đề tài nghiên cứu khoa học và Liệu pháp tế bào gốc Da liễu.',
+    description: 'Thiết kế nghiên cứu, cỡ mẫu, thống kê Jamovi, viết IMRaD và y học tái tạo.',
+    sort_order: 9
   }
 ];
 
@@ -629,6 +637,239 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 10000,
     sort_order: 26
+  },
+
+  // === 11 APP MỚI TỪ BỘ SÁCH ĐÃ DỊCH ===
+  {
+    slug: 'dermatology-board-review-jain',
+    category_slug: 'dai-giao-trinh',
+    title: 'Ôn thi Da liễu Bằng Hình ảnh & Tổng hợp (Sima Jain)',
+    short_title: 'Ôn thi Da liễu (Sima Jain)',
+    subtitle: 'Dermatology: Illustrated Study Guide and Comprehensive Board Review (3e)',
+    badge: 'Đại giáo trình · Board Review',
+    accent: '#3d3a9e',
+    level: 'sau-dai-hoc',
+    stats: '7 chương · 15 slide · 46 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 40 ảnh',
+    description: 'Hệ thống hóa toàn diện kiến thức thi chuyên khoa Da liễu của Sima Jain: khoa học cơ bản, vùng màng đáy BMZ, nhi khoa & di truyền, bọng nước tự miễn, nhiễm trùng da, ung thư da và cấp cứu phản ứng thuốc nặng.',
+    highlights: [
+      'Tổng hợp trọng tâm High-Yield kèm bảng đối chiếu DIF, tự kháng thể & bệnh di truyền',
+      '46 câu MCQ tình huống lâm sàng cân bằng đáp án & 16 câu Spot Test hình ảnh gốc',
+      '15 Slide bài giảng 16:9, 10 câu Tự luận Rubric 10đ và 40 Flashcards Anh–Việt'
+    ],
+    keywords: 'sima jain board review on thi da lieu bmz pemphigus melanoma scar',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 27
+  },
+  {
+    slug: 'pbl-dermatology-chandy',
+    category_slug: 'ca-lam-sang-da-lieu',
+    title: 'Học Da liễu theo Tình huống Vấn đề — PBL (Chandy & Ghamrawi)',
+    short_title: 'PBL Da liễu (Chandy)',
+    subtitle: 'Problem Based Learning in Dermatology — 15 chuyên đề ca bệnh thực hành',
+    badge: 'Da liễu · PBL Ca bệnh',
+    accent: '#0d7377',
+    level: 'co-ban',
+    stats: '15 chương · 32 slide · 60 MCQ · 15 Spot Test · 14 Tự luận · 52 Flashcards · 15 ảnh',
+    description: 'Tiếp cận Da liễu theo phương pháp học dựa trên vấn đề (PBL): từ triệu chứng khởi đầu đến lập luận chẩn đoán phân biệt, chọn xét nghiệm và xử trí thực tế.',
+    highlights: [
+      '15 chuyên đề ca bệnh PBL bám sát thực hành lâm sàng da liễu',
+      '60 câu MCQ lâm sàng cân bằng 4 đáp án & 15 câu Spot Test OSCE ẩn chú thích',
+      '32 Slide tóm tắt, 14 câu Tự luận/Case Rubric 10đ và 52 Flashcards'
+    ],
+    keywords: 'pbl problem based learning dermatology chandy ghamrawi ca benh da lieu',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 28
+  },
+  {
+    slug: 'first-aid-emergency-medicine-3e',
+    category_slug: 'cap-cuu-tim-mach',
+    title: 'First Aid Ôn thi Cấp cứu — Ấn bản 3 (Barbara K. Blok)',
+    short_title: 'First Aid Cấp cứu 3e (Blok)',
+    subtitle: 'First Aid for the Emergency Medicine Board, 3rd Edition',
+    badge: 'Cấp cứu · First Aid 3e',
+    accent: '#b91c1c',
+    level: 'sau-dai-hoc',
+    stats: '6 chương · 12 slide · 49 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 40 ảnh',
+    description: 'Cẩm nang ôn thi chuyên khoa Cấp cứu toàn diện: hồi sức đường thở RSI, sốc, tim mạch cấp cứu, chấn thương ATLS, hội chứng khoang, nhi – sản – thần kinh cấp cứu, độc chất học và siêu âm eFAST.',
+    highlights: [
+      'Hệ thống hóa phác đồ cấp cứu trọng tâm kèm bảng huyết động và thuốc giải độc',
+      '49 câu MCQ tình huống cấp cứu cân bằng đáp án & 16 câu Spot Test hình ảnh ECG/X-quang',
+      '12 Slide bài giảng, 10 câu Tự luận/Case Rubric 10đ và 40 Flashcards'
+    ],
+    keywords: 'first aid emergency medicine 3e blok cap cuu rsi atls doc chat efast',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 29
+  },
+  {
+    slug: 'case-files-internal-medicine',
+    category_slug: 'noi-khoa-gia-dinh',
+    title: 'Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)',
+    short_title: 'Case Files Nội khoa (Toy)',
+    subtitle: '60 tình huống lâm sàng Nội khoa kinh điển theo phương pháp Case Files',
+    badge: 'Nội khoa · Case Files',
+    accent: '#0f4c81',
+    level: 'sau-dai-hoc',
+    stats: '11 chương · 38 slide · 56 MCQ · 12 Spot Test · 12 Tự luận · 54 Flashcards · 17 ảnh',
+    description: 'Thực hành tư duy Nội khoa qua hệ thống ca bệnh mẫu chuẩn Case Files: tim mạch, hô hấp, tiêu hóa – gan mật, thận – điện giải, nội tiết, huyết học, thấp khớp và truyền nhiễm.',
+    highlights: [
+      '11 chuyên đề Nội khoa hệ thống hóa quy trình tiếp cận từ triệu chứng đến xử trí',
+      '56 câu MCQ lâm sàng cân bằng đáp án & 12 câu Spot Test hình ảnh minh họa',
+      '38 Slide bài giảng, 12 câu Tự luận/Case Rubric 10đ và 54 Flashcards'
+    ],
+    keywords: 'case files internal medicine eugene toy noi khoa lam sang ca benh',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 30
+  },
+  {
+    slug: 'case-files-family-medicine',
+    category_slug: 'noi-khoa-gia-dinh',
+    title: 'Case Files: Y học Gia đình (Eugene C. Toy & Donald Briscoe)',
+    short_title: 'Case Files Y học Gia đình (Toy)',
+    subtitle: 'Case Files Family Medicine 5e — Chăm sóc ban đầu, dự phòng & đa chuyên khoa',
+    badge: 'Y học Gia đình · Case Files',
+    accent: '#0369a1',
+    level: 'co-ban',
+    stats: '6 chương · 13 slide · 48 MCQ · 9 Spot Test · 10 Tự luận · 40 Flashcards · 11 ảnh',
+    description: 'Ứng dụng tự học Y học Gia đình và phòng khám đa khoa ban đầu: sàng lọc ung thư USPSTF, tăng huyết áp, đái tháo đường, hen/COPD, tiêu hóa, cơ xương khớp, sức khỏe phụ nữ và lão khoa.',
+    highlights: [
+      '6 chuyên đề chăm sóc ban đầu kèm bảng mốc sàng lọc dự phòng thực chứng',
+      '48 câu MCQ phòng khám cân bằng đáp án & 9 câu Spot Test hình ảnh',
+      '13 Slide bài giảng, 10 câu Tự luận/Case Rubric 10đ và 40 Flashcards'
+    ],
+    keywords: 'case files family medicine y hoc gia dinh cham soc ban dau sang loc uspstf',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 31
+  },
+  {
+    slug: 'filler-complications-van-loghem',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)',
+    short_title: 'Biến chứng Filler (van Loghem)',
+    subtitle: 'Soft Tissue Filler Complications: Prevention and Management',
+    badge: 'Thẩm mỹ · Biến chứng Filler',
+    accent: '#be185d',
+    level: 'chuyen-sau',
+    stats: '12 chương · 37 slide · 60 MCQ · 18 Spot Test · 12 Tự luận · 50 Flashcards · 39 ảnh',
+    description: 'Chuyên khảo phòng ngừa và xử trí biến chứng chất làm đầy mô mềm: tắc mạch, mù mắt, hoại tử da, biofilm, u hạt muộn, hiệu ứng Tyndall và phác đồ hyaluronidase khẩn cấp.',
+    highlights: [
+      '12 chương phân tích chi tiết cơ chế, dấu hiệu sớm và phác đồ xử trí từng biến chứng',
+      '60 câu MCQ tình huống xử trí tai biến & 18 câu Spot Test hình ảnh gốc',
+      '37 Slide bài giảng, 12 câu Tự luận/Case Rubric 10đ và 50 Flashcards'
+    ],
+    keywords: 'filler complications jani van loghem bien chung chat lam day tac mach hyaluronidase',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 32
+  },
+  {
+    slug: 'decision-making-aesthetic-wong',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)',
+    short_title: 'Ra quyết định Thẩm mỹ (Wong)',
+    subtitle: 'Decision Making in Aesthetic Practice: The Right Procedures for the Right Patients',
+    badge: 'Thẩm mỹ · Thực hành',
+    accent: '#7c3aed',
+    level: 'sau-dai-hoc',
+    stats: '11 chương · 37 slide · 55 MCQ · 18 Spot Test · 12 Tự luận · 52 Flashcards · 40 ảnh',
+    description: 'Hướng dẫn đánh giá khuôn mặt toàn diện, lựa chọn đúng thủ thuật cho từng nhóm bệnh nhân, thiết lập kỳ vọng thực tế và phối hợp liệu trình an toàn trong thực hành thẩm mỹ.',
+    highlights: [
+      '11 chương tư duy lâm sàng từ đánh giá tỷ lệ khuôn mặt đến lập phác đồ cá thể hóa',
+      '55 câu MCQ tình huống tư vấn & chọn chỉ định + 18 câu Spot Test OSCE',
+      '37 Slide bài giảng, 12 câu Tự luận/Case Rubric 10đ và 52 Flashcards'
+    ],
+    keywords: 'decision making aesthetic practice vincent wong tham my noi khoa tu van chi dinh',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 33
+  },
+  {
+    slug: 'lasers-lights-energy-tanzi',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)',
+    short_title: 'Laser & Thiết bị Năng lượng (Tanzi)',
+    subtitle: 'Lasers, Lights, and Energy Devices (5e) — Cập nhật công nghệ & an toàn laser',
+    badge: 'Thẩm mỹ · Laser & EBD',
+    accent: '#b45309',
+    level: 'sau-dai-hoc',
+    stats: '7 chương · 15 slide · 48 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 40 ảnh',
+    description: 'Giáo trình chuẩn về laser mạch máu, sắc tố, xóa xăm pico-giây, triệt lông, IPL, laser vi điểm xâm lấn/không xâm lấn, RF vi điểm, MFU nâng cơ, PDT và phòng ngừa tai biến.',
+    highlights: [
+      '7 chuyên đề trọng tâm kèm bảng thông số sắc thể đích và làm mát biểu bì',
+      '48 câu MCQ chọn bước sóng/thông số an toàn & 16 câu Spot Test hình ảnh gốc',
+      '15 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 40 Flashcards Anh–Việt'
+    ],
+    keywords: 'lasers lights energy devices elizabeth tanzi ebd pdl pico rf hifu pdt',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 34
+  },
+  {
+    slug: 'cosmetic-skin-of-color-alexis',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Thủ thuật Thẩm mỹ trên Da sẫm màu (Andrew F. Alexis)',
+    short_title: 'Thẩm mỹ Da sẫm màu (Alexis)',
+    subtitle: 'Cosmetic Procedures in Skin of Color — An toàn trên Fitzpatrick IV–VI & Da châu Á',
+    badge: 'Thẩm mỹ · Da sẫm màu',
+    accent: '#9a3412',
+    level: 'chuyen-sau',
+    stats: '14 chương · 32 slide · 56 MCQ · 18 Spot Test · 14 Tự luận · 52 Flashcards · 40 ảnh',
+    description: 'Chuyên khảo thiết yếu về đặc điểm sinh học làn da giàu sắc tố, điều chỉnh thông số peel, laser, thiết bị năng lượng, tiêm botox/filler và xử trí PIH, sẹo lồi trên da sẫm màu.',
+    highlights: [
+      '14 chương chuyên sâu giúp giảm thiểu tối đa rủi ro PIH, mất sắc tố và sẹo lồi',
+      '56 câu MCQ lâm sàng trên làn da Fitzpatrick III–VI & 18 câu Spot Test OSCE',
+      '32 Slide bài giảng, 14 câu Tự luận Rubric 10đ và 52 Flashcards Anh–Việt'
+    ],
+    keywords: 'cosmetic procedures skin of color andrew alexis da sam mau da chau a pih seo loi',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 35
+  },
+  {
+    slug: 'textbook-cosmetic-dermatology-baran',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Giáo trình Da liễu Thẩm mỹ (Robert Baran & Howard I. Maibach)',
+    short_title: 'Da liễu Thẩm mỹ (Baran & Maibach)',
+    subtitle: 'Textbook of Cosmetic Dermatology — Hàng rào da, dược mỹ phẩm & thủ thuật',
+    badge: 'Thẩm mỹ · Baran & Maibach',
+    accent: '#6d28d9',
+    level: 'chuyen-sau',
+    stats: '6 chương · 9 slide · 48 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 40 ảnh',
+    description: 'Kinh điển về sinh lý hàng rào da, TEWL, dược mỹ phẩm (AHA/BHA/PHA, retinoid, vitamin C), chống nắng UVA/UVB/HEV, thẩm mỹ móng – tóc, dị ứng mỹ phẩm và peel/laser.',
+    highlights: [
+      '6 chuyên đề cốt lõi về khoa học hàng rào da, hoạt chất chống lão hóa và chống nắng',
+      '48 câu MCQ lâm sàng về dược mỹ phẩm, dị ứng tiếp xúc & thủ thuật + 16 Spot Test',
+      '9 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 40 Flashcards Anh–Việt'
+    ],
+    keywords: 'textbook cosmetic dermatology baran maibach duoc my pham tewl chong nang peel',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 36
+  },
+  {
+    slug: 'stem-cell-dermatology-ashique',
+    category_slug: 'nghien-cuu-khoa-hoc',
+    title: 'Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)',
+    short_title: 'Tế bào gốc Da liễu (Ashique)',
+    subtitle: 'Stem Cell Therapy in Dermatological Disorders — Y học tái tạo & ứng dụng lâm sàng',
+    badge: 'NCKH · Tế bào gốc',
+    accent: '#2563eb',
+    level: 'chuyen-sau',
+    stats: '13 chương · 40 slide · 52 MCQ · 11 Spot Test · 13 Tự luận · 52 Flashcards · 12 ảnh',
+    description: 'Tổng quan chuyên sâu về tế bào gốc trung mô (MSC), tế bào gốc biểu bì/nang tóc, exosome và ứng dụng trong lành thương mạn tính, bạch biến, rụng tóc, sẹo và trẻ hóa da.',
+    highlights: [
+      '13 chương kết nối sinh học tế bào gốc với nghiên cứu chuyển dịch và thử nghiệm lâm sàng',
+      '52 câu MCQ cơ chế & ứng dụng + 11 câu Spot Test hình ảnh minh họa',
+      '40 Slide bài giảng, 13 câu Tự luận Rubric 10đ và 52 Flashcards'
+    ],
+    keywords: 'stem cell therapy dermatology ashique dey te bao goc exosome y hoc tai tao nckh',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 37
   }
 ];
 

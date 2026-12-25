@@ -18,8 +18,8 @@ process.env.ADMIN_PASSWORD = 'test-pass-2026';
 process.env.TURSO_DATABASE_URL = '';
 process.env.TURSO_AUTH_TOKEN = '';
 
-// Chép 2 app cục bộ mẫu vào thư mục apps tạm
-for (const slug of ['acls', 'gia-lap-lam-sang']) {
+// Chép 3 app cục bộ mẫu vào thư mục apps tạm
+for (const slug of ['acls', 'gia-lap-lam-sang', 'filler-complications-van-loghem']) {
   const src = path.join(__dirname, '..', 'public', 'apps', slug);
   const dst = path.join(TEST_APPS, slug);
   fs.mkdirSync(dst, { recursive: true });
@@ -103,10 +103,10 @@ async function run() {
     assert.strictEqual(healthRes.status, 200);
     const healthJson = await healthRes.json();
     assert.strictEqual(healthJson.ok, true);
-    assert.strictEqual(healthJson.appsCount, 26);
+    assert.strictEqual(healthJson.appsCount, 37);
 
-    console.log('2. Kiểm tra các trang công khai (8 chuyên ngành, 26 app, Telegram)...');
-    for (const p of ['/', '/chuyen-muc/dai-giao-trinh', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/mua-sach-dich', '/huong-dan']) {
+    console.log('2. Kiểm tra các trang công khai (9 chuyên ngành, 37 app, Telegram)...');
+    for (const p of ['/', '/chuyen-muc/dai-giao-trinh', '/chuyen-muc/noi-khoa-gia-dinh', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/mua-sach-dich', '/huong-dan']) {
       const r = await req(null, p);
       assert.strictEqual(r.status, 200, `Trang ${p} phải trả 200`);
       const text = await r.text();
@@ -115,8 +115,8 @@ async function run() {
       }
     }
     const homeHtml = await (await req(null, '/')).text();
-    assert.ok(homeHtml.includes('26 Ứng dụng tự học'));
-    assert.ok(homeHtml.includes('8 Chuyên ngành'));
+    assert.ok(homeHtml.includes('37 Ứng dụng tự học'));
+    assert.ok(homeHtml.includes('9 Chuyên mục'));
     assert.ok(homeHtml.includes('Mua sách dịch'));
 
     console.log('3. Kiểm tra ẩn danh 100% toàn dự án & bộ lọc anonymizeText...');
