@@ -137,6 +137,21 @@ function createPublicRouter() {
     }
   });
 
+  router.get('/mua-sach-dich', async (req, res, next) => {
+    try {
+      const { apps } = await loadPublishedApps();
+      res.render('public/buy-books', {
+        title: 'Mua sách dịch tiếng Việt',
+        apps,
+        appsCount: apps.length,
+        isStatic: false,
+        staticPrefix: '/'
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
   router.get('/huong-dan', (req, res) => {
     res.render('public/guide', {
       title: 'Hướng dẫn sử dụng',

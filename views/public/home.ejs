@@ -8,6 +8,11 @@
   const heroNotice = (settings && settings.hero_notice) ? settings.hero_notice : '';
   const viewerHref = (slug) => isStaticMode ? `${assetBase}hoc/${slug}/index.html` : `/hoc/${slug}`;
   const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
+  const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
+  const tgUrl = (settings && settings.telegram_url) ? settings.telegram_url.trim() : '';
+  const tgHandle = (settings && settings.telegram_handle) ? settings.telegram_handle.trim() : '';
+  const purchaseTitle = (settings && settings.book_purchase_title) ? settings.book_purchase_title : 'Cần mua bản sách dịch tiếng Việt đầy đủ?';
+  const purchaseNotice = (settings && settings.book_purchase_notice) ? settings.book_purchase_notice : 'Liên hệ trực tiếp qua Telegram để đặt bản dịch tiếng Việt đầy đủ.';
 %>
 
 <div class="wrapper-page" data-catalog-root>
@@ -157,11 +162,20 @@
     <button type="button" class="catalog-chip active" data-catalog-reset>Đặt lại bộ lọc</button>
   </div>
 
-  <div class="tuhoc-footer-note">
-    <div>💡 <strong>Mẹo sử dụng:</strong> Trên điện thoại hoặc máy tính bảng, hãy bấm <em>Toàn màn hình ↗</em> hoặc nút <em>Chế độ tập trung</em> trong trang học để có không gian rộng rãi nhất.</div>
-    <% if (!isStaticMode) { %>
-      <a href="/admin/apps/new" style="padding:7px 12px;border:1px solid #0d7377;border-radius:5px;color:#0d7377;font-weight:600;text-decoration:none;white-space:nowrap;">+ Upload App mới</a>
-    <% } %>
+  <div class="tuhoc-footer-note" style="background:#f0f9ff;border-color:#bae6fd;">
+    <div>
+      <strong style="color:#0369a1;">📘 <%= purchaseTitle %></strong>
+      <div style="margin-top:3px;color:#334155;"><%= purchaseNotice %></div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+      <% if (tgUrl) { %>
+        <a href="<%= tgUrl %>" target="_blank" rel="noopener" style="padding:8px 14px;background:#0088cc;border-radius:6px;color:#ffffff;font-weight:700;text-decoration:none;white-space:nowrap;">✈️ Liên hệ Telegram <%= tgHandle ? `(${tgHandle})` : '' %> ↗</a>
+      <% } %>
+      <a href="<%= buyBooksHref %>" style="padding:8px 12px;border:1px solid #0088cc;border-radius:6px;color:#0088cc;font-weight:600;text-decoration:none;white-space:nowrap;">Xem danh mục sách dịch →</a>
+      <% if (!isStaticMode) { %>
+        <a href="/admin/apps/new" style="padding:8px 12px;border:1px solid #0d7377;border-radius:6px;color:#0d7377;font-weight:600;text-decoration:none;white-space:nowrap;">+ Upload App mới</a>
+      <% } %>
+    </div>
   </div>
 </div>
 

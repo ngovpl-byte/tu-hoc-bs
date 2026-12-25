@@ -11,6 +11,7 @@
     const pageTitle = (typeof title !== 'undefined' && title && title !== siteName) ? `${title} | ${siteName}` : `${siteName} — ${siteTagline}`;
     const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
     const guideHref = isStaticMode ? `${assetBase}huong-dan/index.html` : '/huong-dan';
+    const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
     const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
   %>
   <title><%= pageTitle %></title>
@@ -47,16 +48,17 @@
       <ul class="nav-links" id="mainNavLinks">
         <li><a href="<%= homeHref %>" class="<%= currentPath === '/' ? 'active' : '' %>">Trang chủ</a></li>
         <li class="has-dropdown">
-          <a href="<%= homeHref %>" class="<%= currentPath.startsWith('/chuyen-muc/') ? 'active' : '' %>">Chuyên mục học ▾</a>
+          <a href="<%= homeHref %>" class="<%= currentPath.startsWith('/chuyen-muc/') ? 'active' : '' %>">Chuyên ngành (<%= (typeof categories !== 'undefined' ? categories.length : 0) %>) ▾</a>
           <ul class="nav-dropdown">
             <% (typeof categories !== 'undefined' ? categories : []).forEach(cat => { %>
               <li><a href="<%= catHref(cat.slug) %>" class="<%= currentPath === '/chuyen-muc/' + cat.slug ? 'active' : '' %>"><%= cat.name %></a></li>
             <% }) %>
           </ul>
         </li>
-        <% (typeof categories !== 'undefined' ? categories : []).slice(0, 4).forEach(cat => { %>
+        <% (typeof categories !== 'undefined' ? categories : []).slice(0, 2).forEach(cat => { %>
           <li><a href="<%= catHref(cat.slug) %>" class="<%= currentPath === '/chuyen-muc/' + cat.slug ? 'active' : '' %>"><%= cat.name %></a></li>
         <% }) %>
+        <li><a href="<%= buyBooksHref %>" class="<%= currentPath === '/mua-sach-dich' ? 'active' : '' %>">Mua sách dịch (Telegram)</a></li>
         <li><a href="<%= guideHref %>" class="<%= currentPath === '/huong-dan' ? 'active' : '' %>">Hướng dẫn</a></li>
       </ul>
 

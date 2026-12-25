@@ -136,6 +136,21 @@ async function exportStaticSite({ db, outDir } = {}) {
     totalFiles += 1;
   }
 
+  // 2b. Trang mua sách dịch: mua-sach-dich/index.html
+  {
+    const prefix = '../';
+    const html = await ejs.renderFile(path.join(viewsDir, 'buy-books.ejs'), {
+      ...baseLocals(prefix, '/mua-sach-dich', 'Mua sách dịch tiếng Việt'),
+      apps,
+      appsCount: apps.length
+    });
+    const dir = path.join(targetOut, 'mua-sach-dich');
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
+    pagesCount += 1;
+    totalFiles += 1;
+  }
+
   // 3. Trang chuyên mục: chuyen-muc/<slug>/index.html
   for (const cat of categories) {
     const prefix = '../../';

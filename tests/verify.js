@@ -16,14 +16,17 @@ process.env.APPS_DIR = TEST_APPS;
 process.env.NODE_ENV = 'test';
 process.env.ADMIN_PASSWORD = 'test-pass-2026';
 
-// Chép app mẫu vào thư mục apps tạm
-const sampleSrc = path.join(__dirname, '..', 'public', 'apps', 'mau-cap-cuu-phan-ve');
-const sampleDest = path.join(TEST_APPS, 'mau-cap-cuu-phan-ve');
-fs.mkdirSync(sampleDest, { recursive: true });
-fs.copyFileSync(path.join(sampleSrc, 'index.html'), path.join(sampleDest, 'index.html'));
+// Chép 2 app cục bộ mẫu vào thư mục apps tạm
+for (const slug of ['acls', 'gia-lap-lam-sang']) {
+  const src = path.join(__dirname, '..', 'public', 'apps', slug);
+  const dst = path.join(TEST_APPS, slug);
+  fs.mkdirSync(dst, { recursive: true });
+  fs.copyFileSync(path.join(src, 'index.html'), path.join(dst, 'index.html'));
+}
 
 const { createApp } = require('../server');
 const { exportStaticSite } = require('../services/staticExporter');
+const { anonymizeText } = require('../services/assetProxy');
 
 const PORT = 3299;
 const BASE = `http://127.0.0.1:${PORT}`;
@@ -98,17 +101,29 @@ async function run() {
     assert.strictEqual(healthRes.status, 200);
     const healthJson = await healthRes.json();
     assert.strictEqual(healthJson.ok, true);
-    assert.ok(healthJson.appsCount >= 1);
+    assert.strictEqual(healthJson.appsCount, 26);
 
-    console.log('2. Kiểm tra các trang công khai...');
-    for (const p of ['/', '/chuyen-muc/noi-khoa', '/hoc/mau-cap-cuu-phan-ve', '/apps/mau-cap-cuu-phan-ve/index.html', '/huong-dan']) {
+    console.log('2. Kiểm tra các trang công khai (8 chuyên ngành, 26 app, Telegram)...');
+    for (const p of ['/', '/chuyen-muc/dai-giao-trinh', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/mua-sach-dich', '/huong-dan']) {
       const r = await req(null, p);
       assert.strictEqual(r.status, 200, `Trang ${p} phải trả 200`);
       const text = await r.text();
-      assert.ok(text.includes('Tự học BS'), `Trang ${p} phải chứa thương hiệu Tự học BS`);
+      if (!p.startsWith('/apps/')) {
+        assert.ok(text.includes('Tự học BS'), `Trang ${p} phải chứa thương hiệu Tự học BS`);
+      }
     }
+    const homeHtml = await (await req(null, '/')).text();
+    assert.ok(homeHtml.includes('26 Ứng dụng tự học'));
+    assert.ok(homeHtml.includes('8 Chuyên ngành'));
+    assert.ok(homeHtml.includes('Mua sách dịch'));
 
-    console.log('3. Kiểm tra ẩn danh 100% toàn dự án...');
+    console.log('3. Kiểm tra ẩn danh 100% toàn dự án & bộ lọc anonymizeText...');
+    const filtered = anonymizeText('Bản quyền BS. Ngô Văn Phúc Lâm — liên hệ với BS Lâm (phuclam142@gmail.com)');
+    assert.strictEqual(filtered.includes('Phúc Lâm'), false);
+    assert.strictEqual(filtered.includes('BS Lâm'), false);
+    assert.strictEqual(filtered.includes('phuclam142'), false);
+    assert.ok(filtered.includes('Tự học BS'));
+    assert.ok(filtered.includes('Telegram'));
     const forbidden = [
       new RegExp('ngô\\s*văn\\s*phúc\\s*lâm', 'i'),
       new RegExp('phúc\\s*lâm', 'i'),
@@ -281,12 +296,28 @@ async function run() {
 
     console.log('10. Kiểm tra xuất bản Web Tĩnh (exportStaticSite)...');
     const exportRes = await exportStaticSite({ db, outDir: TEST_STATIC });
-    assert.ok(exportRes.pagesCount >= 4);
+    assert.ok(exportRes.pagesCount >= 10);
     assert.ok(fs.existsSync(path.join(TEST_STATIC, '.nojekyll')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'index.html')));
-    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'chuyen-muc', 'noi-khoa', 'index.html')));
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'mua-sach-dich', 'index.html')));
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'chuyen-muc', 'dai-giao-trinh', 'index.html')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'hoc', 'goi-sach-zip', 'index.html')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'apps', 'goi-sach-zip', 'data', 'info.js')));
+
+    // Kiểm tra cập nhật link Telegram qua Admin Settings
+    const saveTg = await req(jar, '/admin/settings', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        _csrf: adminCsrf,
+        site_name: 'Tự học BS',
+        telegram_url: 'https://t.me/test_sach_dich',
+        telegram_handle: '@test_sach_dich'
+      }).toString()
+    });
+    assert.strictEqual(saveTg.status, 302);
+    const buyBooksHtml = await (await req(null, '/mua-sach-dich')).text();
+    assert.ok(buyBooksHtml.includes('https://t.me/test_sach_dich'));
 
     const staticHomeHtml = fs.readFileSync(path.join(TEST_STATIC, 'index.html'), 'utf8');
     assert.ok(staticHomeHtml.includes('./css/style.css'));

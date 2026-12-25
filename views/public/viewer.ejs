@@ -7,6 +7,8 @@
     ? (isStaticMode ? `${assetBase}chuyen-muc/${app.category_slug}/index.html` : `/chuyen-muc/${app.category_slug}`)
     : homeHref;
   const viewerHref = (slug) => isStaticMode ? `${assetBase}hoc/${slug}/index.html` : `/hoc/${slug}`;
+  const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
+  const tgUrl = (settings && settings.telegram_url) ? settings.telegram_url.trim() : '';
   const locked = typeof isLocked !== 'undefined' && isLocked;
 %>
 
@@ -23,6 +25,7 @@
         <a href="<%= viewerHref(b.slug) %>" style="padding:6px 10px;border-radius:5px;font-size:0.82rem;font-weight:600;text-decoration:none;<%= b.slug === app.slug ? 'background:' + (b.accent || '#0d7377') + ';color:#ffffff;border:1px solid ' + (b.accent || '#0d7377') + ';' : 'background:#ffffff;color:#334155;border:1px solid #cbd5e1;' %>"><%= b.short_title || b.title %></a>
       <% }) %>
       <a href="<%= backHref %>" style="padding:7px 12px;border:1px solid #0f4c81;border-radius:5px;color:#0f4c81;font-weight:600;text-decoration:none;font-size:0.85rem;">← <%= app.category_name || 'Trang chủ' %></a>
+      <a href="<%= tgUrl || buyBooksHref %>" target="<%= tgUrl ? '_blank' : '_self' %>" rel="noopener" style="padding:7px 12px;background:#0088cc;border-radius:5px;color:#ffffff;font-weight:600;text-decoration:none;font-size:0.85rem;">✈️ Mua sách dịch</a>
       <% if (!locked) { %>
         <button type="button" id="btnFocusMode" style="padding:7px 12px;border:1px solid #0d7377;border-radius:5px;background:#fff;color:#0d7377;font-weight:600;cursor:pointer;font-size:0.85rem;">Chế độ tập trung</button>
         <a href="<%= app.launchUrl %>" target="_blank" rel="noopener" style="padding:7px 12px;background:#0f4c81;border-radius:5px;color:#ffffff;font-weight:600;text-decoration:none;font-size:0.85rem;">Mở toàn màn hình ↗</a>

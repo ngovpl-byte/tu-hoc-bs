@@ -7,6 +7,7 @@
     : 'Nội dung và ứng dụng chỉ phục vụ mục đích học tập, ôn luyện kiến thức y khoa; không thay thế chẩn đoán hay quyết định điều trị lâm sàng.';
   const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
   const guideHref = isStaticMode ? `${assetBase}huong-dan/index.html` : '/huong-dan';
+  const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
 %>
   <footer id="footer">
     <div class="wrapper-page footer-inner">
@@ -17,7 +18,7 @@
         <p class="footer-notice"><%= footerNotice %></p>
       </div>
       <div class="footer-right">
-        <a href="<%= homeHref %>">Trang chủ</a> · <a href="<%= guideHref %>">Hướng dẫn</a>
+        <a href="<%= homeHref %>">Trang chủ</a> · <a href="<%= buyBooksHref %>">Mua sách dịch (Telegram)</a> · <a href="<%= guideHref %>">Hướng dẫn</a>
         <% if (!isStaticMode) { %> · <a href="/admin">Quản trị</a><% } %>
       </div>
     </div>

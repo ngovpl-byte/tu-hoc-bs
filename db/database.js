@@ -4,6 +4,7 @@ const initSqlJs = require('sql.js');
 const path = require('path');
 const fs = require('fs');
 const bcrypt = require('bcryptjs');
+const { SPECIALTIES, STUDY_APPS } = require('./seedCatalog');
 
 function getDbPath() {
   return process.env.DB_PATH
@@ -346,10 +347,10 @@ async function seedInitialData(db) {
 
   const defaultSettings = {
     site_name: 'Tự học BS',
-    site_tagline: 'Cổng Tự học Y khoa Tương tác · Nội khoa · Da liễu · Thẩm mỹ & Lâm sàng',
+    site_tagline: 'Cổng Tự học Y khoa Tương tác · 8 Chuyên ngành · 26 Ứng dụng',
     hero_title: 'Trung tâm Tự học Y khoa Tương tác',
     hero_description: 'Kho ứng dụng tự học, luyện trắc nghiệm MCQ, thẻ ghi nhớ Flashcards và tình huống lâm sàng trực tuyến. Tiến độ học được lưu ngay trên trình duyệt của bạn.',
-    hero_notice: 'Tất cả ứng dụng mở trực tiếp trên trình duyệt máy tính, máy tính bảng và điện thoại — không cần cài đặt.',
+    hero_notice: 'Các ứng dụng trên web là bản rút gọn để dễ học. Nếu cần mua bản sách dịch tiếng Việt đầy đủ, vui lòng liên hệ qua Telegram.',
     footer_notice: 'Nội dung và ứng dụng chỉ phục vụ mục đích học tập, ôn luyện kiến thức y khoa; không thay thế chẩn đoán hay quyết định điều trị lâm sàng.',
     site_maintenance_mode: '0',
     password_changed: '0',
@@ -358,7 +359,11 @@ async function seedInitialData(db) {
     payment_account_no: '',
     payment_account_name: '',
     payment_webhook_token: '',
-    app_price_default: '10000'
+    app_price_default: '10000',
+    telegram_url: '',
+    telegram_handle: '',
+    book_purchase_title: 'Cần mua bản sách dịch tiếng Việt đầy đủ?',
+    book_purchase_notice: 'Toàn bộ ứng dụng trên web là bản tóm tắt tương tác giúp học nhanh và ôn thi hiệu quả. Nếu bạn cần bản dịch tiếng Việt đầy đủ (giữ nguyên cấu trúc và hình minh họa của sách gốc), hãy nhắn trực tiếp qua Telegram để được hỗ trợ.'
   };
 
   for (const [key, value] of Object.entries(defaultSettings)) {
@@ -367,41 +372,7 @@ async function seedInitialData(db) {
 
   const catCountRow = await db.prepare('SELECT COUNT(*) AS cnt FROM categories').get();
   if (!catCountRow || Number(catCountRow.cnt) === 0) {
-    const defaultCats = [
-      {
-        name: 'Nội khoa',
-        slug: 'noi-khoa',
-        accent: '#0f4c81',
-        hero_subtitle: 'Tiếp cận lâm sàng, phác đồ cấp cứu, hồi sức và xử trí bệnh lý nội khoa.',
-        description: 'Các ứng dụng tự học, lưu đồ xử trí và ca lâm sàng Nội khoa – Cấp cứu.',
-        sort_order: 1
-      },
-      {
-        name: 'Da liễu',
-        slug: 'da-lieu',
-        accent: '#0d7377',
-        hero_subtitle: 'Hình ảnh sang thương, soi da, bệnh lý da – tóc – móng và hoa liễu.',
-        description: 'Kho học liệu, Spot Test hình ảnh và bộ đề chuyên sâu Da liễu.',
-        sort_order: 2
-      },
-      {
-        name: 'Thẩm mỹ nội khoa',
-        slug: 'tham-my-noi-khoa',
-        accent: '#6d28d9',
-        hero_subtitle: 'Giải phẫu vùng mặt, botulinum toxin, chất làm đầy, laser và xử trí biến chứng.',
-        description: 'Ứng dụng ôn luyện an toàn thủ thuật và kiến thức Thẩm mỹ nội khoa.',
-        sort_order: 3
-      },
-      {
-        name: 'Kỹ năng & Cận lâm sàng',
-        slug: 'ky-nang-lam-sang',
-        accent: '#b45309',
-        hero_subtitle: 'Điện tâm đồ, đọc kết quả xét nghiệm, nghiên cứu khoa học và giao tiếp lâm sàng.',
-        description: 'Công cụ thực hành kỹ năng lâm sàng, ECG và phương pháp luận NCKH.',
-        sort_order: 4
-      }
-    ];
-    for (const c of defaultCats) {
+    for (const c of SPECIALTIES) {
       await db.prepare(
         'INSERT INTO categories (name, slug, description, accent, hero_subtitle, sort_order) VALUES (?, ?, ?, ?, ?, ?)'
       ).run(c.name, c.slug, c.description, c.accent, c.hero_subtitle, c.sort_order);
@@ -410,41 +381,22 @@ async function seedInitialData(db) {
 
   const appCountRow = await db.prepare('SELECT COUNT(*) AS cnt FROM apps').get();
   if (!appCountRow || Number(appCountRow.cnt) === 0) {
-    const noiKhoa = await db.prepare('SELECT id FROM categories WHERE slug = ?').get('noi-khoa');
-    const sampleHtml = path.join(__dirname, '..', 'public', 'apps', 'mau-cap-cuu-phan-ve', 'index.html');
-    const sampleSize = fs.existsSync(sampleHtml) ? fs.statSync(sampleHtml).size : 0;
-    await db.prepare(`
-      INSERT INTO apps (
-        slug, title, short_title, subtitle, category_id, badge, accent, level,
-        stats, description, highlights_json, keywords, entry_file, app_type,
-        external_url, file_size, file_count, is_featured, is_published, sort_order
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-    `).run(
-      'mau-cap-cuu-phan-ve',
-      'Xử trí Phản vệ Cấp cứu (Ứng dụng mẫu)',
-      'Xử trí Phản vệ (Mẫu)',
-      'Phân độ lâm sàng · Liều Adrenaline · Flashcards & Trắc nghiệm MCQ',
-      noiKhoa ? noiKhoa.id : null,
-      'Cấp cứu · Mẫu có sẵn',
-      '#0f4c81',
-      'co-ban',
-      '4 mức độ · 6 Flashcards · 5 MCQ · Lưu tiến độ offline',
-      'Ứng dụng tự học mẫu cài sẵn giúp kiểm tra giao diện trình chiếu, thẻ ghi nhớ và trắc nghiệm chấm điểm tức thì. Bạn có thể sửa hoặc thay bằng các app học riêng trong trang Quản trị.',
-      JSON.stringify([
-        'Tóm tắt nhanh 4 mức độ phản vệ và liều Adrenaline tiêm bắp theo cân nặng',
-        '6 thẻ Flashcards lật 2 mặt giúp ghi nhớ mốc thời gian và xử trí ban đầu',
-        '5 câu trắc nghiệm MCQ chấm điểm tức thì và lưu tiến độ trên trình duyệt'
-      ]),
-      'phan ve adrenaline cap cuu soc phan ve noi khoa mau',
-      'index.html',
-      'html',
-      '',
-      sampleSize,
-      1,
-      1,
-      1,
-      1
-    );
+    const cats = await db.prepare('SELECT id, slug FROM categories').all();
+    const catMap = Object.fromEntries(cats.map((c) => [c.slug, c.id]));
+    for (const a of STUDY_APPS) {
+      await db.prepare(`
+        INSERT INTO apps (
+          slug, title, short_title, subtitle, category_id, badge, accent, level,
+          stats, description, highlights_json, keywords, entry_file, app_type,
+          external_url, file_size, file_count, is_featured, is_published, is_paid, price_vnd, sort_order
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'index.html', ?, '', 0, 1, ?, 1, 0, ?, ?)
+      `).run(
+        a.slug, a.title, a.short_title, a.subtitle, catMap[a.category_slug] || null,
+        a.badge, a.accent, a.level, a.stats, a.description,
+        JSON.stringify(a.highlights || []), a.keywords, a.app_type || 'zip',
+        a.is_featured ? 1 : 0, a.price_vnd || 10000, a.sort_order
+      );
+    }
   }
 }
 

@@ -1,0 +1,635 @@
+'use strict';
+
+const SPECIALTIES = [
+  {
+    name: 'Đại giáo trình Nền tảng',
+    slug: 'dai-giao-trinh',
+    accent: '#3d3a9e',
+    hero_subtitle: 'Các đại giáo trình kinh điển Da liễu & Nội khoa: Bolognia, Rook, Fitzpatrick, Harrison 2025 và Harper Nhi khoa.',
+    description: 'Bộ 5 đại giáo trình nền tảng hàng trăm chương kèm SRS, MCQ và hình ảnh minh họa.',
+    sort_order: 1
+  },
+  {
+    name: 'Ca lâm sàng & Giả lập Da liễu',
+    slug: 'ca-lam-sang-da-lieu',
+    accent: '#7c3aed',
+    hero_subtitle: 'Thực hành ca bệnh mô phỏng từng bước, 100 Cases in Dermatology và Dermatology Diaries.',
+    description: 'Rèn luyện tư duy chẩn đoán và xử trí qua các tình huống lâm sàng da liễu thực tế.',
+    sort_order: 2
+  },
+  {
+    name: 'Bệnh lý Móng & Tóc',
+    slug: 'benh-ly-mong-toc',
+    accent: '#0d7377',
+    hero_subtitle: 'Chuyên sâu bệnh lý móng (Baran, Singal), phẫu thuật móng (Richert), móng nhi khoa và tóc – da đầu.',
+    description: 'Hệ thống 5 chuyên khảo chuyên sâu về bệnh lý móng, phẫu thuật móng và nang tóc.',
+    sort_order: 3
+  },
+  {
+    name: 'Nhiễm trùng Da & Bệnh STI',
+    slug: 'nhiem-trung-sti',
+    accent: '#115e59',
+    hero_subtitle: 'Mô phỏng phòng khám STI chuẩn CDC/WHO/BYT, nhiễm trùng da (Hall) và Da liễu – STD (Sardana).',
+    description: 'Chẩn đoán, xét nghiệm và phác đồ điều trị các bệnh nhiễm trùng da và lây truyền qua đường tình dục.',
+    sort_order: 4
+  },
+  {
+    name: 'Rối loạn Sắc tố Da',
+    slug: 'roi-loan-sac-to',
+    accent: '#9a3412',
+    hero_subtitle: 'Tiếp cận toàn diện tăng sắc tố da (Rigopoulos) và giảm sắc tố – bạch biến (Nicolaidou).',
+    description: 'Cơ chế melanin, đèn Wood, soi da, mô bệnh học và phác đồ điều trị rối loạn sắc tố.',
+    sort_order: 5
+  },
+  {
+    name: 'Cấp cứu · Hồi sức & Tim mạch (ECG)',
+    slug: 'cap-cuu-tim-mach',
+    accent: '#b91c1c',
+    hero_subtitle: 'Giả lập Cấp cứu 115 (111 ca), Thực hành ACLS 2025–2026 và Baltazar & Hampton ECG (150 ca).',
+    description: 'Huấn luyện xử trí cấp cứu, hồi sinh tim phổi nâng cao và đọc điện tâm đồ lâm sàng.',
+    sort_order: 6
+  },
+  {
+    name: 'Thẩm mỹ Nội khoa & Thủ thuật',
+    slug: 'tham-my-noi-khoa',
+    accent: '#6d28d9',
+    hero_subtitle: 'Giải phẫu vùng mặt, Botulinum Toxin (Benedetto), Chất làm đầy (Cotofana) và Laser Da liễu.',
+    description: 'Ứng dụng tự học & giả lập tiêm thẩm mỹ an toàn dựa trên chứng cứ y khoa.',
+    sort_order: 7
+  },
+  {
+    name: 'Nghiên cứu Khoa học (NCKH)',
+    slug: 'nghien-cuu-khoa-hoc',
+    accent: '#2563eb',
+    hero_subtitle: 'Lộ trình 10 tuần làm trọn 1 đề tài nghiên cứu khoa học Y – Dược – Sinh học từ con số 0.',
+    description: 'Thiết kế nghiên cứu, cỡ mẫu, thống kê Jamovi, viết IMRaD và bảo vệ đề tài.',
+    sort_order: 8
+  }
+];
+
+const STUDY_APPS = [
+  // 1. Đại giáo trình Nền tảng (5)
+  {
+    slug: 'bolognia',
+    category_slug: 'dai-giao-trinh',
+    title: 'Tự học Bolognia Dermatology (Ấn bản 3)',
+    short_title: 'Học Bolognia 3e',
+    subtitle: 'Bolognia Dermatology, 3rd ed. — 22 phần · 160 chương',
+    badge: 'Đại giáo trình · Bolognia 3e',
+    accent: '#3d3a9e',
+    level: 'sau-dai-hoc',
+    stats: '22 phần · 160 chương · 2.107 điểm cốt yếu · 1.858 MCQ · 551 câu nhìn hình',
+    description: 'Ứng dụng tự học toàn bộ 22 phần (160 chương) đại giáo trình Bolognia Dermatology: điểm cốt yếu lặp lại ngắt quãng, trắc nghiệm MCQ, câu hỏi nhìn hình lâm sàng – mô bệnh học – dermoscopy và sổ tay chẩn đoán phân biệt.',
+    highlights: [
+      '2.107 điểm cốt yếu ôn tập theo lịch lặp lại ngắt quãng (1–90 ngày)',
+      '1.858 câu MCQ + 551 câu nhìn hình chẩn đoán có phóng to ảnh',
+      'Kèm xuất ghi chú Markdown và lưu tiến độ tự động trên trình duyệt'
+    ],
+    keywords: 'bolognia dermatology dai giao trinh nen tang da lieu srs mcq hinh anh',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 1
+  },
+  {
+    slug: 'rook',
+    category_slug: 'dai-giao-trinh',
+    title: "Tự học Rook's Textbook of Dermatology (Ấn bản 10 — 2024)",
+    short_title: "Học Rook's 10e (2024)",
+    subtitle: "Rook's Textbook of Dermatology, 10th ed. (2024) — 14 phần · 160 chương",
+    badge: 'Đại giáo trình · Rook 10e (2024)',
+    accent: '#be185d',
+    level: 'sau-dai-hoc',
+    stats: '14 phần · 160 chương · Đọc bản dịch trực tiếp · 2.283 điểm cốt yếu · 2.310 MCQ · 513 câu nhìn hình',
+    description: "Ứng dụng tự học toàn bộ 14 phần (160 chương) đại giáo trình Rook's Textbook of Dermatology 2024: đọc nội dung tiếng Việt kèm hình minh họa ngay trong app, tự kiểm tra điểm cốt yếu, trắc nghiệm và ôn hình.",
+    highlights: [
+      'Đọc trực tiếp nội dung tóm tắt tiếng Việt & hình minh họa từng chương',
+      '2.283 điểm cốt yếu + 2.310 câu MCQ có trích dẫn chứng cứ từ sách',
+      '513 câu nhìn hình phân loại theo lâm sàng, mô bệnh học, dermoscopy'
+    ],
+    keywords: 'rook textbook dermatology 2024 dai giao trinh nen tang da lieu ban dich',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 2
+  },
+  {
+    slug: 'fitzpatrick',
+    category_slug: 'dai-giao-trinh',
+    title: "Tự học Fitzpatrick's Dermatology (Ấn bản 9)",
+    short_title: "Học Fitzpatrick's 9e",
+    subtitle: "Fitzpatrick's Dermatology, 9th ed. — 31 phần · 217 chương",
+    badge: 'Đại giáo trình · Fitzpatrick 9e',
+    accent: '#0f766e',
+    level: 'sau-dai-hoc',
+    stats: '31 phần · 217 chương · 2.251 điểm cốt yếu · 2.086 MCQ',
+    description: "Ứng dụng tự học toàn bộ 31 phần (217 chương) đại giáo trình Fitzpatrick's Dermatology 9e: sắp xếp theo trình tự lâm sàng hoặc theo sách, tự kiểm tra điểm cốt yếu lặp lại ngắt quãng và post-test từng chương/phần.",
+    highlights: [
+      'Phủ đủ 217 chương đại giáo trình Fitzpatrick 9e',
+      '2.251 điểm cốt yếu ôn tập ngắt quãng + 2.086 câu MCQ post-test',
+      'Tùy chọn tách chương dài ≥ 30 trang thành 2 buổi học & sổ tay cá nhân'
+    ],
+    keywords: 'fitzpatrick dermatology 9e dai giao trinh nen tang da lieu srs mcq',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 3
+  },
+  {
+    slug: 'harrison',
+    category_slug: 'dai-giao-trinh',
+    title: "Tự học Harrison's Principles of Internal Medicine (2025)",
+    short_title: 'Học Harrison 2025',
+    subtitle: "Harrison's Principles of Internal Medicine — 20 phần · 474 chương",
+    badge: 'Đại giáo trình · Harrison 2025',
+    accent: '#1e3a8a',
+    level: 'sau-dai-hoc',
+    stats: '20 phần · 474 chương · 1.862 điểm cốt yếu · 2.466 MCQ · 108 câu nhìn hình · 1.610 hình minh họa',
+    description: "Ứng dụng tự học trọn bộ 20 phần (474 chương) đại giáo trình Nội khoa Harrison 2025: đọc trực tiếp nội dung kèm hình minh họa, ôn tập lặp lại ngắt quãng (SRS), trắc nghiệm lâm sàng có trích dẫn sách và nhìn hình chẩn đoán.",
+    highlights: [
+      'Đủ 20 phần (474 chương) & 1.610 hình minh họa phóng to',
+      '1.862 điểm cốt yếu SRS + 2.466 MCQ có trích dẫn sách + 108 câu nhìn hình',
+      'Sổ tay chẩn đoán phân biệt, liều thuốc & xuất ghi chú Markdown'
+    ],
+    keywords: 'harrison internal medicine 2025 noi khoa dai giao trinh srs mcq',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 4
+  },
+  {
+    slug: 'harper-da-lieu-nhi',
+    category_slug: 'dai-giao-trinh',
+    title: "Tự học Da Liễu Nhi Khoa (Harper's 4e)",
+    short_title: "Harper's Da liễu Nhi 4e",
+    subtitle: "Harper's Textbook of Pediatric Dermatology, 4th ed. — 40 phần · 177 chương",
+    badge: 'Da liễu Nhi · Harper 4e',
+    accent: '#0e7490',
+    level: 'chuyen-sau',
+    stats: '40 phần · 177 chương · 141 slide · 267 MCQ · 60 Spot Test · 48 Tự luận · 91 Flashcards · 164 ảnh gốc',
+    description: "Ứng dụng tự học toàn diện đại giáo trình Da liễu Nhi khoa Harper's 4th Edition (40 phần, 177 chương): bệnh lý da trẻ sơ sinh, viêm da cơ địa, nhiễm trùng da, ly thượng bì bọng nước, u máu trẻ nhũ nhi, rối loạn di truyền và điều trị nhi khoa.",
+    highlights: [
+      'Đọc tóm tắt tiếng Việt đủ 40 phần (177 chương) kèm 164 hình ảnh lâm sàng phóng to',
+      '267 câu MCQ chuẩn Sau đại học & 60 ca Spot Test OSCE ẩn chú thích gốc',
+      '141 Slide 16:9, 48 câu Tự luận Rubric 10 điểm và 91 Flashcards Anh–Việt'
+    ],
+    keywords: 'harper da lieu nhi khoa pediatric dermatology so sinh viem da co dia u mau',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 5
+  },
+
+  // 2. Ca lâm sàng & Giả lập Da liễu (3)
+  {
+    slug: 'gia-lap-lam-sang',
+    category_slug: 'ca-lam-sang-da-lieu',
+    title: 'Giả lập lâm sàng Da liễu',
+    short_title: 'Giả lập lâm sàng Da liễu',
+    subtitle: 'Điều trị bệnh nhân giả lập qua từng quyết định trắc nghiệm nhiều nhánh',
+    badge: 'Giả lập lâm sàng · Nổi bật',
+    accent: '#7c2d12',
+    level: 'sau-dai-hoc',
+    stats: 'Ca giả lập nhiều bước · Bệnh nhân thay đổi theo lựa chọn · Phản hồi tức thì',
+    description: 'Mô hình giả lập lâm sàng: bạn khám, chọn xét nghiệm và điều trị qua từng bước trắc nghiệm có hình ảnh bệnh nhân; mỗi lựa chọn làm tình trạng bệnh nhân thay đổi và dẫn tới kết cục khác nhau.',
+    highlights: [
+      'Ra quyết định từng bước: chẩn đoán, cận lâm sàng, xử trí, theo dõi biến chứng',
+      'Tình trạng bệnh nhân và kết cục thay đổi theo lựa chọn có giải thích chi tiết',
+      'Chạy mượt offline và lưu tiến độ từng ca ngay trên trình duyệt'
+    ],
+    keywords: 'gia lap lam sang clinical simulation ca benh da lieu 100 cases',
+    app_type: 'zip',
+    is_featured: 1,
+    price_vnd: 10000,
+    sort_order: 6
+  },
+  {
+    slug: '100-ca-lam-sang-da-lieu',
+    category_slug: 'ca-lam-sang-da-lieu',
+    title: 'Trắc nghiệm 100 Ca lâm sàng Da liễu (Morris-Jones)',
+    short_title: '100 Ca Da liễu (Morris-Jones)',
+    subtitle: '100 Cases in Dermatology — Rachael Morris-Jones (100 Ca · 200 MCQ)',
+    badge: 'Ca lâm sàng · 100 Ca',
+    accent: '#0d7377',
+    level: 'co-ban',
+    stats: '100 ca lâm sàng · 9 nhóm chuyên đề · 200 MCQ kèm 122 ảnh lâm sàng · Luyện tập & Thi thử',
+    description: 'Ứng dụng trắc nghiệm hình ảnh lâm sàng trọn bộ 100 ca bệnh từ sách 100 Cases in Dermatology: 200 câu hỏi trắc nghiệm (Chẩn đoán & Xử trí/Cơ chế) đi kèm bệnh sử, thăm khám, bảng cận lâm sàng và 122 ảnh lâm sàng.',
+    highlights: [
+      'Đủ 100/100 ca lâm sàng Da liễu chia thành 9 nhóm chuyên đề kèm 122 ảnh phóng to',
+      '200 câu hỏi trắc nghiệm cân bằng 4 đáp án với bệnh sử và cận lâm sàng đầy đủ',
+      '2 chế độ Luyện tập chấm tức thì & Thi thử tính giờ (20/50/100/200 câu)'
+    ],
+    keywords: '100 ca lam sang da lieu morris jones cases in dermatology trac nghiem mcq',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 7
+  },
+  {
+    slug: 'dermatology-diaries',
+    category_slug: 'ca-lam-sang-da-lieu',
+    title: 'Tự học 100 Ca Lâm Sàng Da Liễu (Dermatology Diaries)',
+    short_title: 'Dermatology Diaries (100 Ca)',
+    subtitle: 'Dermatology Diaries: An Illustrated Guide to Common Skin Diseases — Jong Yeong Jeong',
+    badge: '100 Ca lâm sàng · Jeong',
+    accent: '#7c3aed',
+    level: 'co-ban',
+    stats: '10 phần · 100 ca lâm sàng · 101 slide · 200 MCQ · 100 Spot Test · 20 Tự luận · 250 Flashcards · 1.222 ảnh gốc',
+    description: 'Ứng dụng tự học trọn bộ 100 ca lâm sàng da liễu thường gặp kèm 1.222 hình ảnh lâm sàng gốc đối chiếu trực tiếp, từ bệnh lý nang lông, nhiễm trùng, viêm da tiếp xúc đến u da và bệnh móng.',
+    highlights: [
+      'Đọc đủ 100 ca lâm sàng kèm 1.222 hình ảnh thật phóng to Lightbox',
+      '100 câu Spot Test hình ảnh OSCE (1 câu/ca) ẩn chú thích gốc + 200 câu MCQ',
+      '101 Slide bài giảng + 20 câu Tự luận Rubric 10đ + 250 Flashcards Anh–Việt'
+    ],
+    keywords: 'dermatology diaries 100 ca lam sang jeong hinh anh spot test osce',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 8
+  },
+
+  // 3. Bệnh lý Móng & Tóc (5)
+  {
+    slug: 'benh-ly-mong',
+    category_slug: 'benh-ly-mong-toc',
+    title: 'Tự học Bệnh Lý Móng (Baran 3e)',
+    short_title: 'Bệnh Lý Móng (Baran 3e)',
+    subtitle: "Baran's Textbook of Nail Disorders — Ấn bản 3",
+    badge: 'Móng · Baran 3e',
+    accent: '#0d7377',
+    level: 'chuyen-sau',
+    stats: '13 chương · 74 slide · 130 MCQ · 45 Spot Test · 26 Tự luận · 250 Flashcards · 75 ảnh gốc',
+    description: 'Ứng dụng tự học toàn diện 13 chương Bệnh lý Móng (Baran 3e): Giải phẫu đơn vị móng, dấu hiệu thực thể, nhiễm nấm/vi khuẩn/virus, bệnh da viêm, u móng, sinh thiết và phẫu thuật móng.',
+    highlights: [
+      'Đọc sách tóm tắt kèm 75 hình ảnh lâm sàng gốc đối chiếu trực tiếp',
+      '130 câu MCQ có giải thích chi tiết & chế độ thi thử tính giờ',
+      '45 câu Spot Test hình ảnh OSCE ẩn chú thích gốc + 26 câu Tự luận Rubric 10đ'
+    ],
+    keywords: 'benh ly mong baran nail disorders onychomycosis sinh thiet phau thuat mong',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 9
+  },
+  {
+    slug: 'nail-disorders-singal',
+    category_slug: 'benh-ly-mong-toc',
+    title: 'Tự học Bệnh Lý Móng: Tiếp Cận Toàn Diện (Singal)',
+    short_title: 'Bệnh Lý Móng (Singal)',
+    subtitle: 'Nail Disorders: A Comprehensive Approach — Singal, Neema & Kumar (12 Phần · 38 Chương)',
+    badge: 'Móng · Singal',
+    accent: '#0f766e',
+    level: 'chuyen-sau',
+    stats: '12 phần (38 chương) · 85 slide · 184 MCQ · 52 Spot Test · 24 Tự luận · 110 Flashcards · 102 ảnh gốc',
+    description: 'Ứng dụng tự học toàn diện 12 phần (38 chương) sách Nail Disorders: A Comprehensive Approach: giải phẫu, onychoscopy, giải phẫu bệnh móng, vảy nến, lichen phẳng, nấm móng, bệnh toàn thân, u móng và phẫu thuật móng.',
+    highlights: [
+      '12 phần (38 chương) kèm 102 hình ảnh lâm sàng & onychoscopy phóng to Lightbox',
+      '184 câu MCQ chuẩn Sau đại học & 52 câu Spot Test OSCE ẩn chú thích gốc',
+      '85 Slide bài giảng 16:9, 24 câu Tự luận/Case Rubric 10đ và 110 Flashcards'
+    ],
+    keywords: 'nail disorders singal benh ly mong toan dien onychoscopy vay nen lichen',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 10
+  },
+  {
+    slug: 'phau-thuat-mong-richert',
+    category_slug: 'benh-ly-mong-toc',
+    title: 'Tự học Phẫu Thuật Móng (Bertrand Richert)',
+    short_title: 'Phẫu Thuật Móng (Richert)',
+    subtitle: 'Nail Surgery — Bertrand Richert, Nilton Di Chiacchio & Eckart Haneke (15 Chương)',
+    badge: 'Phẫu thuật Móng · Richert',
+    accent: '#0369a1',
+    level: 'chuyen-sau',
+    stats: '15 chương · 73 slide · 135 MCQ · 42 Spot Test · 24 Tự luận · 91 Flashcards · 90 ảnh gốc',
+    description: 'Ứng dụng tự học chuyên sâu 15 chương Phẫu thuật Móng: giải phẫu phẫu thuật, dụng cụ, vô cảm đơn vị móng, phẫu thuật bản móng, nếp móng, giường móng, mầm móng, xương đốt xa, chấn thương cấp và tạo hình thẩm mỹ.',
+    highlights: [
+      '15 chương kỹ thuật ngoại khoa móng kèm 90 hình ảnh minh họa phẫu thuật gốc',
+      '135 câu MCQ phân tích chỉ định, đường mổ & biến chứng + 42 câu Spot Test OSCE',
+      '73 Slide bài giảng 16:9, 24 câu Tự luận/Case Rubric 10đ và 91 Flashcards'
+    ],
+    keywords: 'phau thuat mong nail surgery richert haneke ngoai khoa mong vo cam',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 11
+  },
+  {
+    slug: 'benh-ly-mong-nhi-khoa-baran',
+    category_slug: 'benh-ly-mong-toc',
+    title: 'Tự học Bệnh Lý Móng Nhi Khoa (Baran)',
+    short_title: 'Móng Nhi Khoa (Baran)',
+    subtitle: 'Pediatric Nail Disorders — Robert Baran, Smail Hadj-Rabia & Robert Silverman (21 Chương)',
+    badge: 'Móng Nhi khoa · Baran',
+    accent: '#0e7490',
+    level: 'chuyen-sau',
+    stats: '21 chương · 88 slide · 156 MCQ · 48 Spot Test · 24 Tự luận · 101 Flashcards · 100 ảnh gốc',
+    description: 'Ứng dụng tự học chuyên sâu 21 chương Bệnh lý Móng Nhi khoa: phôi thai và rối loạn di truyền, nấm móng trẻ em, melanonychia dọc & soi da, u móng nhi, điều trị không xâm lấn móng chọc thịt, siêu âm & MRI móng.',
+    highlights: [
+      '21 chương bệnh lý móng trẻ em kèm 100 hình ảnh lâm sàng, dermoscopy, siêu âm & MRI',
+      '156 câu MCQ chuẩn Sau đại học & 48 câu Spot Test hình ảnh OSCE ẩn chú thích gốc',
+      '88 Slide bài giảng 16:9, 24 câu Tự luận/Case Rubric 10đ và 101 Flashcards'
+    ],
+    keywords: 'benh ly mong nhi khoa pediatric nail disorders baran tre em melanonychia',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 12
+  },
+  {
+    slug: 'benh-ly-toc-da-dau',
+    category_slug: 'benh-ly-mong-toc',
+    title: 'Tự học Bệnh Lý Tóc & Da Đầu (Dawber & Van Neste)',
+    short_title: 'Tóc & Da Đầu (Dawber)',
+    subtitle: 'Hair and Scalp Disorders — Dawber & Van Neste',
+    badge: 'Tóc & Da đầu · Dawber',
+    accent: '#1d4ed8',
+    level: 'chuyen-sau',
+    stats: '8 chương · 63 slide · 96 MCQ · 40 Spot Test · 20 Tự luận · 183 Flashcards · 58 ảnh gốc',
+    description: 'Ứng dụng tự học 8 chương Bệnh lý Tóc & Da đầu: Chu kỳ nang tóc, rụng tóc androgenetic, rụng tóc từng mảng, rụng tóc có sẹo/không sẹo, rậm lông, nấm tóc và bệnh lý da đầu.',
+    highlights: [
+      '8 chương hệ thống hóa từ giải phẫu nang tóc đến điều trị chuyên sâu',
+      '96 câu MCQ + 63 Slide bài giảng tóm tắt trực quan',
+      '40 câu Spot Test hình ảnh OSCE + 20 câu Tự luận kèm 183 Flashcards'
+    ],
+    keywords: 'benh ly toc da dau hair scalp dawber rung toc trichology nam toc',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 13
+  },
+
+  // 4. Nhiễm trùng Da & Bệnh STI (3)
+  {
+    slug: 'sti-clinic-pro',
+    category_slug: 'nhiem-trung-sti',
+    title: 'STI Clinic Pro — Mô phỏng Phòng khám Da liễu & Hoa liễu',
+    short_title: 'STI Clinic Pro (35 Ca)',
+    subtitle: 'Mô phỏng phòng khám STI chuẩn thực chứng CDC 2024, WHO 2026 & Bộ Y tế VN (35 Ca · 10 Hội chứng)',
+    badge: 'Mô phỏng STI · CDC/WHO/BYT',
+    accent: '#115e59',
+    level: 'sau-dai-hoc',
+    stats: '35 ca lâm sàng · 10 nhóm hội chứng STI · Khai thác bệnh sử, xét nghiệm & kê đơn',
+    description: 'Ứng dụng mô phỏng phòng khám Da liễu – Hoa liễu gồm 35 ca lâm sàng phủ đủ 10 nhóm hội chứng STI (Lậu, NGU, đau bìu cấp, Giang mai, loét sinh dục, tiết dịch âm đạo, PID & HPV...) theo CDC 2024, WHO 2026 & Bộ Y tế VN.',
+    highlights: [
+      '35 tình huống lâm sàng thực tế chia thành 10 nhóm hội chứng STI',
+      'Thực hành trọn quy trình phòng khám: hỏi bệnh, thăm khám, xét nghiệm & kê phác đồ',
+      'Đối chiếu chuẩn thực chứng CDC 2024, WHO 2026 & Bộ Y tế VN'
+    ],
+    keywords: 'sti clinic pro hoa lieu phong kham giang mai lau chlamydia hpv cdc who byt',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 14
+  },
+  {
+    slug: 'nhiem-trung-da',
+    category_slug: 'nhiem-trung-sti',
+    title: 'Tự học Nhiễm Trùng Da (Hall & Hall)',
+    short_title: 'Nhiễm Trùng Da (Hall)',
+    subtitle: 'Skin Infections: Diagnosis and Treatment — Hall & Hall',
+    badge: 'Nhiễm trùng da · Hall',
+    accent: '#b45309',
+    level: 'sau-dai-hoc',
+    stats: '27 đơn vị · 102 slide · 162 MCQ · 50 Spot Test · 27 Tự luận · 278 Flashcards · 110 ảnh gốc',
+    description: 'Ứng dụng tự học 27 đơn vị (Mở đầu A–B & Chương 1–25) Nhiễm trùng Da: Vi khuẩn, nấm nông/sâu, virus, ký sinh trùng, STI, nhiễm trùng bàn chân đái tháo đường và tiếp cận chẩn đoán phân biệt.',
+    highlights: [
+      'Phủ trọn 27 đơn vị kiến thức kèm 110 ảnh lâm sàng & vi sinh gốc',
+      '162 câu MCQ phân bổ đều đáp án + 102 Slide bài giảng',
+      '50 câu Spot Test OSCE + 27 câu Tự luận Rubric 10đ + 278 Flashcards'
+    ],
+    keywords: 'nhiem trung da skin infections hall vi khuan nam virus ky sinh trung sti',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 15
+  },
+  {
+    slug: 'da-lieu-std-sardana',
+    category_slug: 'nhiem-trung-sti',
+    title: 'Tự học Da liễu & Bệnh lây truyền qua đường tình dục (Sardana)',
+    short_title: 'Da liễu & STD (Sardana)',
+    subtitle: 'Textbook of Dermatology and Sexually Transmitted Diseases — Kabir Sardana & Pooja Agarwal (2e · 32 Chương)',
+    badge: 'Da liễu & STD · Sardana 2e',
+    accent: '#0f766e',
+    level: 'sau-dai-hoc',
+    stats: '32 chương (9 phần) · 147 slide · 256 MCQ · 64 Spot Test · 32 Tự luận · 180 Flashcards · 160 ảnh gốc',
+    description: 'Ứng dụng tự học toàn diện 32 chương (9 phần) Giáo trình Da liễu & Bệnh lây truyền qua đường tình dục: cấu trúc da, nhiễm trùng da (vi khuẩn, virus, nấm, lao, phong, ký sinh trùng), bệnh da viêm, bọng nước, sắc tố, u da, HIV và STI.',
+    highlights: [
+      '32 chương (9 phần) tiếng Việt chuẩn y khoa kèm 160 hình ảnh lâm sàng & sơ đồ',
+      '256 câu MCQ chuẩn Sau đại học & 64 ca Spot Test OSCE ẩn chú thích gốc',
+      '147 Slide bài giảng 16:9, 32 câu Tự luận/Case Rubric 10đ và 180 Flashcards'
+    ],
+    keywords: 'da lieu std sardana sexually transmitted diseases hiv sti nam phong lao da',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 16
+  },
+
+  // 5. Rối loạn Sắc tố Da (2)
+  {
+    slug: 'tang-sac-to-rigopoulos',
+    category_slug: 'roi-loan-sac-to',
+    title: 'Tự học Tăng Sắc Tố Da (Rigopoulos & Katoulis)',
+    short_title: 'Tăng Sắc Tố Da (Rigopoulos)',
+    subtitle: 'Hyperpigmentation — Dimitris Rigopoulos & Alexander C. Katoulis (4 Phần · 35 Chương)',
+    badge: 'Sắc tố · Rigopoulos',
+    accent: '#9a3412',
+    level: 'chuyen-sau',
+    stats: '35 chương (4 phần) · 132 slide · 246 MCQ · 60 Spot Test · 37 Tự luận · 148 Flashcards · 136 ảnh gốc',
+    description: 'Ứng dụng tự học toàn diện 35 chương (4 phần) sách Hyperpigmentation: sinh tổng hợp melanin, rám má, tăng sắc tố sau viêm, tăng sắc tố do thuốc, bớt sắc tố, đèn Wood, soi da, mô bệnh học, kính hiển vi đồng tiêu và điều trị nội khoa – lột da – laser/IPL.',
+    highlights: [
+      '35 chương tiếng Việt chuẩn Da liễu kèm 136 hình ảnh lâm sàng, soi da & mô bệnh học',
+      '246 câu MCQ chuẩn Sau đại học & 60 ca Spot Test OSCE ẩn chú thích gốc',
+      '132 Slide bài giảng 16:9, 37 câu Tự luận/Case Rubric 10đ và 148 Flashcards'
+    ],
+    keywords: 'tang sac to da hyperpigmentation rigopoulos ram ma nam melanin wood laser',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 17
+  },
+  {
+    slug: 'giam-sac-to-nicolaidou',
+    category_slug: 'roi-loan-sac-to',
+    title: 'Tự học Giảm Sắc Tố Da (Nicolaidou & Dessinioti)',
+    short_title: 'Giảm Sắc Tố Da (Nicolaidou)',
+    subtitle: 'Hypopigmentation — Electra Nicolaidou, Clio Dessinioti & Andreas D. Katsambas (25 Chương)',
+    badge: 'Sắc tố · Nicolaidou',
+    accent: '#0284c7',
+    level: 'chuyen-sau',
+    stats: '25 chương · 93 slide · 174 MCQ · 51 Spot Test · 29 Tự luận · 125 Flashcards · 69 ảnh gốc',
+    description: 'Ứng dụng tự học chuyên sâu 25 chương sách Hypopigmentation: sinh học tế bào hắc tố, tiếp cận giảm sắc tố, bạch biến (nội khoa, ngoại khoa, quang trị liệu & liệu pháp mới), xơ cứng củ, bạch tạng, thể khảm, phong, bớt halo và giảm sắc tố do thuốc/hóa chất.',
+    highlights: [
+      '25 chương tiếng Việt chuẩn xác kèm 69 hình ảnh lâm sàng, đèn Wood & sơ đồ tiếp cận',
+      '174 câu MCQ chuẩn Sau đại học & 51 ca Spot Test OSCE ẩn chú thích gốc',
+      '93 Slide bài giảng 16:9, 29 câu Tự luận/Case Rubric 10đ và 125 Flashcards'
+    ],
+    keywords: 'giam sac to da hypopigmentation nicolaidou bach bien vitiligo bach tang phong',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 18
+  },
+
+  // 6. Cấp cứu · Hồi sức & Tim mạch (ECG) (3)
+  {
+    slug: 'cap-cuu-115',
+    category_slug: 'cap-cuu-tim-mach',
+    title: 'Cấp cứu 115 — Giả lập lâm sàng cấp cứu',
+    short_title: 'Cấp cứu 115 (111 Ca)',
+    subtitle: '111 ca cấp cứu · cây quyết định nhiều nhánh · nhiều kết cục',
+    badge: 'Cấp cứu · Giả lập 111 Ca',
+    accent: '#b91c1c',
+    level: 'sau-dai-hoc',
+    stats: '111 ca lâm sàng · Monitor ECG động · Dải ECG in giấy · Chấm điểm & sơ đồ cây',
+    description: 'Giả lập lâm sàng 111 ca cấp cứu thường gặp (rối loạn nhịp, ngừng tim, đột quỵ, hen, suy tim, COPD, đa chấn thương, phản vệ, ngộ độc, STEMI, sốc, bóc tách động mạch chủ, sản phụ khoa, nhi khoa...): chọn phác đồ ở từng bước dẫn tới các kết cục khác nhau.',
+    highlights: [
+      'Monitor sinh hiệu và ECG động thay đổi theo từng quyết định; dải ECG in giấy để tập đọc',
+      'Phản hồi từng lựa chọn kèm liều thuốc và hướng dẫn AHA, ESC, ADA, GINA, GOLD, ATLS',
+      'Chấm điểm, checklist hành động then chốt, sơ đồ cây toàn ca và chế độ thi'
+    ],
+    keywords: 'cap cuu 115 emergency medicine ecg stemi soc phan ve dot quy gia lap',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 19
+  },
+  {
+    slug: 'acls',
+    category_slug: 'cap-cuu-tim-mach',
+    title: 'Thực hành Hồi sinh tim phổi nâng cao (ACLS 2025–2026)',
+    short_title: 'Thực hành ACLS 2025–2026',
+    subtitle: 'ILCOR CoSTR 2025 · AHA 2025 · ERC 2025',
+    badge: 'Cấp cứu · Hồi sức',
+    accent: '#0f4c81',
+    level: 'co-ban',
+    stats: 'Cốt lõi ACLS · 12 ca lâm sàng thực chiến · Sổ tay tự suy ngẫm',
+    description: 'Phần mềm tương tác học cốt lõi Hồi sinh tim phổi nâng cao (ACLS 2025–2026): lưu đồ phân nhánh nhịp sốc được/không sốc được, 5H–5T, thực chiến 12 ca lâm sàng mô phỏng và sổ tay tự suy ngẫm.',
+    highlights: [
+      'Hệ thống hóa cốt lõi ACLS 2025–2026 (BLS chất lượng cao, thuốc, lưu đồ & 5H–5T)',
+      '12 ca lâm sàng thực chiến tương tác có phản hồi và giải thích chi tiết',
+      'Sổ tay tự suy ngẫm lâm sàng lưu trên trình duyệt và xuất Markdown'
+    ],
+    keywords: 'acls 2025 2026 hoi sinh tim phoi cap cuu aha erc ilcor 5h 5t',
+    app_type: 'html',
+    price_vnd: 10000,
+    sort_order: 20
+  },
+  {
+    slug: 'baltazar-hampton-ecg',
+    category_slug: 'cap-cuu-tim-mach',
+    title: 'Baltazar & Hampton ECG — Giáo trình Đầy đủ, 150 Ca ECG & Công cụ tính',
+    short_title: 'Tự học ECG (Baltazar & Hampton)',
+    subtitle: '26 chương + Phụ lục sách gốc Baltazar · 150 ca ECG Hampton · 22 ca lâm sàng',
+    badge: 'Tim mạch · Điện tâm đồ',
+    accent: '#0284c7',
+    level: 'sau-dai-hoc',
+    stats: '27 bài (151 tiểu mục chi tiết) · 110 bài tập · 22 ca Baltazar · 150 ca ECG Hampton · 257 hình · 4 công cụ tính',
+    description: 'Ứng dụng tự học Điện tâm đồ toàn diện từ giáo trình Basic and Bedside Electrocardiography (Baltazar) và bộ 150 ca ECG Hampton: 27 bài chi tiết, 110 bài tập cuối chương, 22 ca lâm sàng, 150 ca ECG Hampton phóng to lưới 1mm và 4 công cụ tính ECG.',
+    highlights: [
+      '27 bài giáo trình Baltazar (151 tiểu mục + bảng tiêu chuẩn định lượng) & 110 câu thực hành',
+      '150 ca ECG Hampton (lọc độ khó, nhóm bệnh; chế độ Trắc nghiệm & Tự đọc; zoom 100%–250%)',
+      '22 ca lâm sàng Baltazar + 4 công cụ tính ECG (Tần số tim, QTc 4 công thức, Trục điện tim, LVH)'
+    ],
+    keywords: 'baltazar hampton ecg dien tam do tim mach 150 ca stemi loan nhip block qtc truc dien tim lvh',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 21
+  },
+
+  // 7. Thẩm mỹ Nội khoa & Thủ thuật (4)
+  {
+    slug: 'botulinum-toxin-benedetto',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Botulinum Toxin Lâm Sàng (Benedetto 3E) — Tự học & Giả lập Tiêm',
+    short_title: 'Botulinum Toxin (Benedetto 3E)',
+    subtitle: 'Trọn bộ Tập 1 & Tập 2 · 22 chương/phụ lục · 18 ca Giả lập Khám–Tiêm Botox',
+    badge: 'Thẩm mỹ nội khoa · Benedetto 3E',
+    accent: '#6d28d9',
+    level: 'sau-dai-hoc',
+    stats: '22 chương/phụ lục · 18 ca Giả lập Khám–Tiêm · 172 MCQ · 60 Slide · 19 Tự luận · 107 Thuật ngữ',
+    description: 'Ứng dụng tự học toàn diện 2 tập sách Botulinum Toxins in Clinical Aesthetic Practice 3E: hệ thống giả lập khám bệnh nhân, chọn vị trí & độ sâu trên bản đồ giải phẫu SVG tương tác, tính liều Ona/Abo/IncoBTX-A và phòng tránh vùng nguy hiểm.',
+    highlights: [
+      '18 ca Giả lập Khám & Tiêm Botox các vùng + Bảng tra nhanh phác đồ',
+      '172 câu MCQ bám sát sách, gồm 24 câu Giải phẫu cơ & 24 câu Mẹo an toàn khi tiêm',
+      '60 Slide bài giảng 16:9, 19 Case tự luận Rubric 10đ và 107 Flashcards 3D'
+    ],
+    keywords: 'botulinum toxin botox benedetto giai phau co gia lap tiem ona abo inco',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 22
+  },
+  {
+    slug: 'chat-lam-day-filler',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Chất làm đầy (Dermal Fillers) — Giải phẫu vùng mặt & Kỹ thuật tiêm',
+    short_title: 'Chất làm đầy (Dermal Fillers)',
+    subtitle: 'Trọn bộ 19 chương · 16 ca Giả lập Khám–Chọn filler–Tiêm theo từng vùng mặt',
+    badge: 'Thẩm mỹ nội khoa · Dermal Fillers',
+    accent: '#0d7377',
+    level: 'sau-dai-hoc',
+    stats: '19 chương · 16 ca Giả lập Tiêm · 188 MCQ · 87 Slide · 55 Spot Test · 36 Tự luận · 81 Thuật ngữ · 515 hình',
+    description: 'Ứng dụng tự học toàn diện sách Dermal Fillers – Facial Anatomy and Injection Techniques: giải phẫu vùng mặt, đặc tính HA, kỹ thuật tiêm từng vùng, biến chứng và vùng nguy hiểm, kèm hệ thống giả lập 4 bước.',
+    highlights: [
+      '16 ca Giả lập lâm sàng theo từng vùng mặt theo 4 bước Khám → Đánh giá → Chọn filler → Tiêm',
+      '188 câu MCQ, 55 ca Spot Test OSCE và Atlas 515 hình giải phẫu & kỹ thuật tiêm',
+      '87 Slide bài giảng, 36 câu Tự luận Rubric 10đ và 81 Flashcards Anh–Việt'
+    ],
+    keywords: 'dermal fillers chat lam day ha tiem filler giai phau vung mat bien chung',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 23
+  },
+  {
+    slug: 'dieu-chinh-filler-chao-cotofana',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Điều chỉnh Chất làm đầy trong Thực hành Lâm sàng (Chao & Cotofana 2022)',
+    short_title: 'Điều chỉnh Filler (Chao & Cotofana)',
+    subtitle: 'Trọn bộ 14 chương (1–10, 11A–11C, 12) · Giải phẫu phân lớp, Kỹ thuật tiêm & Biến chứng',
+    badge: 'Thẩm mỹ nội khoa · Chao & Cotofana',
+    accent: '#0369a1',
+    level: 'chuyen-sau',
+    stats: '14 chương · 97 slide · 178 MCQ · 55 Spot Test · 29 Tự luận · 111 Thuật ngữ · 256 hình',
+    description: 'Ứng dụng tự học toàn diện giáo trình Adapting Dermal Fillers in Clinical Practice: chuẩn bị vật liệu, kỹ thuật tiêm cơ bản–nâng cao–mới, điều chỉnh theo 26 vùng giải phẫu, giới tính, độ tuổi, dân tộc (Âu–Á–Phi–Ấn) và xử trí biến chứng.',
+    highlights: [
+      '14 chương tiếng Việt y khoa kèm 256 hình phẫu tích xác, sơ đồ phân lớp & ảnh lâm sàng',
+      '178 câu MCQ chuẩn Sau đại học & 55 ca Spot Test OSCE ẩn chú thích gốc',
+      '97 Slide bài giảng 16:9, 29 câu Tự luận/Case Rubric 10đ và 111 Flashcards'
+    ],
+    keywords: 'adapting dermal fillers chao cotofana 2022 phan lop da chau a bien chung',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 24
+  },
+  {
+    slug: 'laser-da-lieu',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Nguyên lý & Lựa chọn Điều trị Laser trong Da liễu (Lee 2020)',
+    short_title: 'Laser trong Da liễu (Lee 2020)',
+    subtitle: 'Principles and Choice of Laser Treatment in Dermatology · 12 chương · Chú trọng da châu Á',
+    badge: 'Thẩm mỹ nội khoa · Laser',
+    accent: '#b45309',
+    level: 'chuyen-sau',
+    stats: '12 chương · 115 slide · 285 MCQ · 70 ca lâm sàng · 46 tự luận · 247 thuật ngữ · 161 hình',
+    description: 'Ứng dụng tự học 12 chương về laser trong da liễu, chú trọng da châu Á: nguyên lý laser, quang nhiệt chọn lọc, tăng sắc tố sau viêm, da sẫm màu, laser mạch máu, sắc tố, triệt lông, trẻ hóa, vi điểm, sẹo và nám.',
+    highlights: [
+      'Tóm tắt có cấu trúc 12 chương, bảng thông số và lưu ý lâm sàng kèm 161 hình minh họa',
+      '285 câu MCQ cân bằng 4 đáp án & 70 ca lâm sàng chọn laser/thông số',
+      '115 slide, 46 câu tự luận kèm rubric 10 điểm và 247 flashcards Anh–Việt'
+    ],
+    keywords: 'laser dermatology lee 2020 da chau a pih nam seo quang nhiet chon loc',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 25
+  },
+
+  // 8. Nghiên cứu Khoa học (NCKH) (1)
+  {
+    slug: 'nckh',
+    category_slug: 'nghien-cuu-khoa-hoc',
+    title: 'NCKH Academy — Tự học Nghiên cứu Khoa học Y – Dược – Sinh học',
+    short_title: 'NCKH Academy (10 Tuần)',
+    subtitle: 'Lộ trình 10 tuần · 5 giai đoạn · làm trọn 1 đề tài thực tế',
+    badge: 'Nghiên cứu khoa học · Y – Dược',
+    accent: '#2563eb',
+    level: 'co-ban',
+    stats: '10 tuần · 5 giai đoạn · Quiz tự kiểm tra · 7 biểu mẫu · Từ điển thuật ngữ · Đề tài mẫu',
+    description: 'Khóa tự học Nghiên cứu khoa học từ con số 0: câu hỏi PICO/FINER, tra cứu y văn, thiết kế nghiên cứu, cỡ mẫu & codebook, đạo đức & đề cương, thống kê với Jamovi, viết IMRaD, liêm chính học thuật và bảo vệ trước hội đồng.',
+    highlights: [
+      'Giáo trình 10 tuần kèm quiz cuối tuần và theo dõi tiến độ trên trình duyệt',
+      '7 biểu mẫu sẵn dùng: PICO/FINER, ma trận y văn, codebook, đề cương, STROBE, CRF, slide bảo vệ',
+      'Từ điển thuật ngữ, bảng tra nhanh thống kê, đề tài mẫu hoàn chỉnh, chạy offline'
+    ],
+    keywords: 'nckh academy nghien cuu khoa hoc pico finer jamovi imrad strobe',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 26
+  }
+];
+
+module.exports = { SPECIALTIES, STUDY_APPS };

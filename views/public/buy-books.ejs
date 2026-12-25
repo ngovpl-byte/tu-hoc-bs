@@ -1,0 +1,61 @@
+<%- include('../partials/header') %>
+<%
+  const assetBase = typeof staticPrefix === 'string' ? staticPrefix : '/';
+  const isStaticMode = typeof isStatic !== 'undefined' && isStatic;
+  const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
+  const tgUrl = (settings && settings.telegram_url) ? settings.telegram_url.trim() : '';
+  const tgHandle = (settings && settings.telegram_handle) ? settings.telegram_handle.trim() : '';
+  const purchaseTitle = (settings && settings.book_purchase_title) ? settings.book_purchase_title : 'Cần mua bản sách dịch tiếng Việt đầy đủ?';
+  const purchaseNotice = (settings && settings.book_purchase_notice)
+    ? settings.book_purchase_notice
+    : 'Toàn bộ ứng dụng trên web là bản tóm tắt tương tác giúp học nhanh và ôn thi hiệu quả. Nếu bạn cần bản dịch tiếng Việt đầy đủ (giữ nguyên cấu trúc và hình minh họa của sách gốc), hãy nhắn trực tiếp qua Telegram để được hỗ trợ.';
+%>
+
+<div class="wrapper-page">
+  <div class="tuhoc-hero" style="background: linear-gradient(135deg, #0f2942 0%, #0077b6 100%);">
+    <h1>📘 <%= purchaseTitle %></h1>
+    <p><%= purchaseNotice %></p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;">
+      <% if (tgUrl) { %>
+        <a href="<%= tgUrl %>" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#ffffff;color:#0077b6;padding:10px 20px;border-radius:8px;font-weight:700;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,0.18);">
+          ✈️ Nhắn Telegram đặt sách ngay <%= tgHandle ? `(${tgHandle})` : '' %> ↗
+        </a>
+      <% } else { %>
+        <span style="display:inline-block;background:rgba(255,255,255,0.16);border:1px solid rgba(255,255,255,0.3);color:#fff;padding:8px 14px;border-radius:8px;font-size:0.9rem;">
+          ✈️ Link Telegram chưa được cấu hình — Quản trị viên có thể điền trong <strong>Admin → Cài đặt</strong>.
+        </span>
+      <% } %>
+      <a href="<%= homeHref %>" class="tuhoc-pill">← Quay về kho <%= appsCount || 26 %> ứng dụng</a>
+    </div>
+  </div>
+
+  <div class="guide-box">
+    <h2>Sự khác biệt giữa App học trên Web và Bản Sách Dịch Đầy Đủ</h2>
+    <ul>
+      <li><strong>App học trên Web (Miễn phí / Tóm tắt tương tác):</strong> Chắt lọc các ý cốt lõi, bộ câu hỏi trắc nghiệm MCQ, Spot Test hình ảnh, Flashcards và tình huống giả lập để bạn ôn tập nhanh mọi lúc mọi nơi.</li>
+      <li><strong>Bản Sách Dịch Tiếng Việt Đầy Đủ (Liên hệ Telegram):</strong> Dịch trọn vẹn từng chương từ ấn bản gốc, giữ nguyên hệ thống bảng biểu, sơ đồ, hình minh họa đối chiếu và chú thích lâm sàng chi tiết để tra cứu sâu.</li>
+    </ul>
+
+    <h2>Danh mục sách theo <%= categories.length %> chuyên ngành</h2>
+    <div class="tuhoc-grid" style="margin-top:12px;">
+      <% categories.forEach(cat => {
+        const catApps = (apps || []).filter(a => a.category_id === cat.id);
+      %>
+        <div class="tuhoc-card" style="border-top:4px solid <%= cat.accent || '#0d7377' %>;">
+          <span class="tuhoc-badge" style="background:<%= cat.accent || '#0d7377' %>;"><%= catApps.length %> đầu sách / app</span>
+          <h3><%= cat.name %></h3>
+          <ul class="tuhoc-list" style="margin-top:8px;">
+            <% catApps.forEach(a => { %>
+              <li><%= a.short_title || a.title %></li>
+            <% }) %>
+          </ul>
+          <% if (tgUrl) { %>
+            <a href="<%= tgUrl %>" target="_blank" rel="noopener" class="tuhoc-btn-primary" style="background:#0088cc;">✈️ Hỏi mua sách nhóm này qua Telegram ↗</a>
+          <% } %>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>

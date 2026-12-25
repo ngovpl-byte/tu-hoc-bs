@@ -517,7 +517,11 @@ function createAdminRouter() {
 
   router.post('/settings', verifyCsrf, async (req, res, next) => {
     try {
-      const keys = ['site_name', 'site_tagline', 'hero_title', 'hero_description', 'hero_notice', 'footer_notice'];
+      const keys = [
+        'site_name', 'site_tagline', 'hero_title', 'hero_description',
+        'hero_notice', 'footer_notice', 'telegram_url', 'telegram_handle',
+        'book_purchase_title', 'book_purchase_notice'
+      ];
       for (const k of keys) {
         if (req.body[k] !== undefined) {
           await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(k, String(req.body[k]).trim());
