@@ -1,0 +1,184 @@
+'use strict';
+
+const fs = require('fs');
+const path = require('path');
+const ejs = require('ejs');
+const { getAppsRoot } = require('./appStorage');
+
+function copyDirRecursive(srcDir, destDir) {
+  if (!fs.existsSync(srcDir)) return 0;
+  fs.mkdirSync(destDir, { recursive: true });
+  let count = 0;
+  const entries = fs.readdirSync(srcDir, { withFileTypes: true });
+  for (const ent of entries) {
+    if (ent.name.startsWith('.staging-') || ent.name.includes('.bak-')) continue;
+    const srcPath = path.join(srcDir, ent.name);
+    const destPath = path.join(destDir, ent.name);
+    if (ent.isDirectory()) {
+      count += copyDirRecursive(srcPath, destPath);
+    } else if (ent.isFile()) {
+      fs.copyFileSync(srcPath, destPath);
+      count += 1;
+    }
+  }
+  return count;
+}
+
+function parseHighlights(raw) {
+  try {
+    const arr = JSON.parse(raw || '[]');
+    return Array.isArray(arr) ? arr : [];
+  } catch (e) {
+    return [];
+  }
+}
+
+function buildAppUrl(app, staticPrefix) {
+  if (app.app_type === 'external' && app.external_url) {
+    return app.external_url;
+  }
+  const entry = (app.entry_file || 'index.html').replace(/^\/+/, '');
+  return `${staticPrefix}apps/${app.slug}/${entry}`;
+}
+
+async function exportStaticSite({ db, outDir } = {}) {
+  const targetOut = path.resolve(outDir || path.join(__dirname, '..', 'dist-static'));
+  const viewsDir = path.join(__dirname, '..', 'views', 'public');
+  const publicDir = path.join(__dirname, '..', 'public');
+  const appsRoot = getAppsRoot();
+
+  const settingsRows = await db.prepare('SELECT key, value FROM settings').all();
+  const settings = {};
+  settingsRows.forEach((r) => { settings[r.key] = r.value; });
+
+  const categories = await db.prepare(
+    'SELECT * FROM categories ORDER BY sort_order ASC, id ASC'
+  ).all();
+
+  const rawApps = await db.prepare(`
+    SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent
+    FROM apps a
+    LEFT JOIN categories c ON a.category_id = c.id
+    WHERE a.is_published = 1
+    ORDER BY a.is_featured DESC, a.sort_order ASC, a.id DESC
+  `).all();
+
+  const apps = rawApps.map((a) => ({
+    ...a,
+    highlights: parseHighlights(a.highlights_json)
+  }));
+
+  // Dọn sạch thư mục xuất cũ và tạo mới
+  if (fs.existsSync(targetOut)) {
+    fs.rmSync(targetOut, { recursive: true, force: true });
+  }
+  fs.mkdirSync(targetOut, { recursive: true });
+  fs.writeFileSync(path.join(targetOut, '.nojekyll'), '');
+
+  let totalFiles = 1; // .nojekyll
+  let pagesCount = 0;
+
+  // Chép CSS, JS, Images
+  totalFiles += copyDirRecursive(path.join(publicDir, 'css'), path.join(targetOut, 'css'));
+  totalFiles += copyDirRecursive(path.join(publicDir, 'js'), path.join(targetOut, 'js'));
+  totalFiles += copyDirRecursive(path.join(publicDir, 'images'), path.join(targetOut, 'images'));
+
+  // Chép thư mục các app đang công khai
+  let appsCount = 0;
+  for (const app of apps) {
+    if (app.app_type !== 'external') {
+      const srcAppDir = path.join(appsRoot, app.slug);
+      if (fs.existsSync(srcAppDir)) {
+        totalFiles += copyDirRecursive(srcAppDir, path.join(targetOut, 'apps', app.slug));
+        appsCount += 1;
+      }
+    } else {
+      appsCount += 1;
+    }
+  }
+
+  const baseLocals = (staticPrefix, currentPath, title) => ({
+    title,
+    settings,
+    categories,
+    user: null,
+    csrfToken: '',
+    currentPath,
+    isStatic: true,
+    staticPrefix
+  });
+
+  // 1. Trang chủ: index.html
+  {
+    const prefix = './';
+    const enrichedApps = apps.map((a) => ({ ...a, launchUrl: buildAppUrl(a, prefix) }));
+    const featuredApp = enrichedApps.find((a) => a.is_featured) || enrichedApps[0] || null;
+    const html = await ejs.renderFile(path.join(viewsDir, 'home.ejs'), {
+      ...baseLocals(prefix, '/', settings.site_name || 'Tự học BS'),
+      apps: enrichedApps,
+      featuredApp
+    });
+    fs.writeFileSync(path.join(targetOut, 'index.html'), html, 'utf8');
+    pagesCount += 1;
+    totalFiles += 1;
+  }
+
+  // 2. Trang hướng dẫn: huong-dan/index.html
+  {
+    const prefix = '../';
+    const html = await ejs.renderFile(path.join(viewsDir, 'guide.ejs'), {
+      ...baseLocals(prefix, '/huong-dan', 'Hướng dẫn sử dụng')
+    });
+    const dir = path.join(targetOut, 'huong-dan');
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
+    pagesCount += 1;
+    totalFiles += 1;
+  }
+
+  // 3. Trang chuyên mục: chuyen-muc/<slug>/index.html
+  for (const cat of categories) {
+    const prefix = '../../';
+    const catApps = apps
+      .filter((a) => a.category_id === cat.id)
+      .map((a) => ({ ...a, launchUrl: buildAppUrl(a, prefix) }));
+    const html = await ejs.renderFile(path.join(viewsDir, 'category.ejs'), {
+      ...baseLocals(prefix, `/chuyen-muc/${cat.slug}`, cat.name),
+      category: cat,
+      apps: catApps
+    });
+    const dir = path.join(targetOut, 'chuyen-muc', cat.slug);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
+    pagesCount += 1;
+    totalFiles += 1;
+  }
+
+  // 4. Trang học từng app: hoc/<slug>/index.html
+  for (const app of apps) {
+    const prefix = '../../';
+    const currentApp = { ...app, launchUrl: buildAppUrl(app, prefix) };
+    const siblingApps = apps
+      .filter((a) => a.category_id === app.category_id)
+      .map((a) => ({ ...a, launchUrl: buildAppUrl(a, prefix) }));
+    const html = await ejs.renderFile(path.join(viewsDir, 'viewer.ejs'), {
+      ...baseLocals(prefix, `/hoc/${app.slug}`, app.title),
+      app: currentApp,
+      siblingApps
+    });
+    const dir = path.join(targetOut, 'hoc', app.slug);
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
+    pagesCount += 1;
+    totalFiles += 1;
+  }
+
+  return {
+    outDir: targetOut,
+    pagesCount,
+    appsCount,
+    totalFiles
+  };
+}
+
+module.exports = { exportStaticSite, buildAppUrl, parseHighlights };

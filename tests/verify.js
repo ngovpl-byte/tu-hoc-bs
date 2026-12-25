@@ -1,0 +1,390 @@
+'use strict';
+
+const assert = require('assert');
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const AdmZip = require('adm-zip');
+
+const TMP_ROOT = fs.mkdtempSync(path.join(os.tmpdir(), 'tuhocbs-test-'));
+const TEST_DB = path.join(TMP_ROOT, 'test.db');
+const TEST_APPS = path.join(TMP_ROOT, 'apps');
+const TEST_STATIC = path.join(TMP_ROOT, 'dist-static');
+
+process.env.DB_PATH = TEST_DB;
+process.env.APPS_DIR = TEST_APPS;
+process.env.NODE_ENV = 'test';
+process.env.ADMIN_PASSWORD = 'test-pass-2026';
+
+// Chép app mẫu vào thư mục apps tạm
+const sampleSrc = path.join(__dirname, '..', 'public', 'apps', 'mau-cap-cuu-phan-ve');
+const sampleDest = path.join(TEST_APPS, 'mau-cap-cuu-phan-ve');
+fs.mkdirSync(sampleDest, { recursive: true });
+fs.copyFileSync(path.join(sampleSrc, 'index.html'), path.join(sampleDest, 'index.html'));
+
+const { createApp } = require('../server');
+const { exportStaticSite } = require('../services/staticExporter');
+
+const PORT = 3299;
+const BASE = `http://127.0.0.1:${PORT}`;
+
+class CookieJar {
+  constructor() { this.cookies = new Map(); }
+  capture(res) {
+    const setCookies = typeof res.headers.getSetCookie === 'function'
+      ? res.headers.getSetCookie()
+      : (res.headers.get('set-cookie') ? [res.headers.get('set-cookie')] : []);
+    for (const raw of setCookies) {
+      const pair = raw.split(';')[0];
+      const eq = pair.indexOf('=');
+      if (eq > 0) this.cookies.set(pair.slice(0, eq).trim(), pair.slice(eq + 1).trim());
+    }
+  }
+  header() {
+    return Array.from(this.cookies.entries()).map(([k, v]) => `${k}=${v}`).join('; ');
+  }
+}
+
+async function req(jar, pathname, opts = {}) {
+  const headers = Object.assign({}, opts.headers || {});
+  if (jar && jar.header()) headers.cookie = jar.header();
+  const res = await fetch(BASE + pathname, {
+    method: opts.method || 'GET',
+    headers,
+    body: opts.body,
+    redirect: opts.redirect || 'manual'
+  });
+  if (jar) jar.capture(res);
+  return res;
+}
+
+function extractCsrf(html) {
+  const m = html.match(/name="_csrf"\s+value="([^"]+)"/);
+  return m ? m[1] : '';
+}
+
+function scanDirectoryForForbidden(rootDir, forbiddenRegexes) {
+  const hits = [];
+  const skipDirs = new Set(['node_modules', '.git', 'dist-static', 'tools', 'tests']);
+  function walk(dir) {
+    for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (skipDirs.has(ent.name)) continue;
+      const full = path.join(dir, ent.name);
+      if (ent.isDirectory()) {
+        walk(full);
+      } else if (/\.(js|ejs|css|html|svg|md|json|bat|yaml)$/i.test(ent.name)) {
+        const content = fs.readFileSync(full, 'utf8');
+        for (const rx of forbiddenRegexes) {
+          if (rx.test(content)) {
+            hits.push(`${path.relative(rootDir, full)} matched ${rx}`);
+          }
+        }
+      }
+    }
+  }
+  walk(rootDir);
+  return hits;
+}
+
+async function run() {
+  const { app, db } = await createApp();
+  const server = await new Promise((resolve) => {
+    const s = app.listen(PORT, '127.0.0.1', () => resolve(s));
+  });
+
+  try {
+    console.log('1. Kiểm tra /health...');
+    const healthRes = await req(null, '/health');
+    assert.strictEqual(healthRes.status, 200);
+    const healthJson = await healthRes.json();
+    assert.strictEqual(healthJson.ok, true);
+    assert.ok(healthJson.appsCount >= 1);
+
+    console.log('2. Kiểm tra các trang công khai...');
+    for (const p of ['/', '/chuyen-muc/noi-khoa', '/hoc/mau-cap-cuu-phan-ve', '/apps/mau-cap-cuu-phan-ve/index.html', '/huong-dan']) {
+      const r = await req(null, p);
+      assert.strictEqual(r.status, 200, `Trang ${p} phải trả 200`);
+      const text = await r.text();
+      assert.ok(text.includes('Tự học BS'), `Trang ${p} phải chứa thương hiệu Tự học BS`);
+    }
+
+    console.log('3. Kiểm tra ẩn danh 100% toàn dự án...');
+    const forbidden = [
+      new RegExp('ngô\\s*văn\\s*phúc\\s*lâm', 'i'),
+      new RegExp('phúc\\s*lâm', 'i'),
+      new RegExp('phuclam', 'i'),
+      new RegExp('hahoangkiem', 'i'),
+      new RegExp('bs\\.?\\s*lâm', 'i'),
+      new RegExp('bsl_', 'i'),
+      new RegExp('bslam', 'i')
+    ];
+    const sourceHits = scanDirectoryForForbidden(path.join(__dirname, '..'), forbidden);
+    assert.deepStrictEqual(sourceHits, [], `Phát hiện thông tin cá nhân trong mã nguồn: ${sourceHits.join(', ')}`);
+
+    console.log('4. Kiểm tra Auth & CSRF...');
+    const unauthAdmin = await req(null, '/admin');
+    assert.strictEqual(unauthAdmin.status, 302);
+    assert.ok(unauthAdmin.headers.get('location').includes('/auth/login'));
+
+    const jar = new CookieJar();
+    const loginPage = await req(jar, '/auth/login');
+    assert.strictEqual(loginPage.status, 200);
+    const loginCsrf = extractCsrf(await loginPage.text());
+    assert.ok(loginCsrf);
+
+    // Sai mật khẩu
+    const badLogin = await req(jar, '/auth/login', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ _csrf: loginCsrf, username: 'admin', password: 'wrong-password' }).toString()
+    });
+    assert.strictEqual(badLogin.status, 401);
+
+    // Thiếu CSRF
+    const noCsrf = await req(jar, '/auth/login', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ username: 'admin', password: 'test-pass-2026' }).toString()
+    });
+    assert.strictEqual(noCsrf.status, 403);
+
+    // Đăng nhập đúng
+    const goodLogin = await req(jar, '/auth/login', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ _csrf: loginCsrf, username: 'admin', password: 'test-pass-2026' }).toString()
+    });
+    assert.strictEqual(goodLogin.status, 302);
+    assert.strictEqual(goodLogin.headers.get('location'), '/admin');
+
+    console.log('5. Kiểm tra thêm chuyên mục qua Admin...');
+    const catPage = await req(jar, '/admin/categories');
+    assert.strictEqual(catPage.status, 200);
+    const adminCsrf = extractCsrf(await catPage.text());
+
+    const addCat = await req(jar, '/admin/categories/new', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        _csrf: adminCsrf,
+        name: 'Tim mạch',
+        slug: 'tim-mach',
+        accent: '#b91c1c',
+        hero_subtitle: 'ECG và cấp cứu tim mạch',
+        sort_order: '5'
+      }).toString()
+    });
+    assert.strictEqual(addCat.status, 302);
+
+    const catRow = await db.prepare('SELECT id FROM categories WHERE slug = ?').get('tim-mach');
+    assert.ok(catRow && catRow.id);
+
+    console.log('6. Kiểm tra upload app 1 file .HTML...');
+    const htmlForm = new FormData();
+    htmlForm.append('source_mode', 'upload');
+    htmlForm.append('category_id', String(catRow.id));
+    htmlForm.append('title', 'App ECG Nhanh');
+    htmlForm.append('short_title', 'ECG Nhanh');
+    htmlForm.append('slug', 'ecg-nhanh');
+    htmlForm.append('level', 'co-ban');
+    htmlForm.append('is_published', '1');
+    htmlForm.append('app_file', new Blob(['<!DOCTYPE html><html><head><title>ECG Nhanh</title></head><body><h1>ECG OK</h1></body></html>'], { type: 'text/html' }), 'ecg.html');
+
+    const upHtmlRes = await req(jar, `/admin/apps/new?_csrf=${adminCsrf}`, {
+      method: 'POST',
+      body: htmlForm
+    });
+    assert.strictEqual(upHtmlRes.status, 302);
+
+    const ecgViewer = await req(null, '/hoc/ecg-nhanh');
+    assert.strictEqual(ecgViewer.status, 200);
+    const ecgRaw = await req(null, '/apps/ecg-nhanh/index.html');
+    assert.strictEqual(ecgRaw.status, 200);
+    assert.ok((await ecgRaw.text()).includes('ECG OK'));
+
+    console.log('7. Kiểm tra upload app gói .ZIP có thư mục bọc ngoài...');
+    const goodZip = new AdmZip();
+    goodZip.addFile('goi-boc-ngoai/index.html', Buffer.from('<!DOCTYPE html><html><body><script src="./data/info.js"></script></body></html>'));
+    goodZip.addFile('goi-boc-ngoai/data/info.js', Buffer.from('window.APP_INFO = { ok: true };'));
+    const zipBuf = goodZip.toBuffer();
+
+    const zipForm = new FormData();
+    zipForm.append('source_mode', 'upload');
+    zipForm.append('category_id', String(catRow.id));
+    zipForm.append('title', 'Gói Sách ZIP');
+    zipForm.append('slug', 'goi-sach-zip');
+    zipForm.append('is_published', '1');
+    zipForm.append('app_file', new Blob([zipBuf], { type: 'application/zip' }), 'goi-sach.zip');
+
+    const upZipRes = await req(jar, `/admin/apps/new?_csrf=${adminCsrf}`, {
+      method: 'POST',
+      body: zipForm
+    });
+    assert.strictEqual(upZipRes.status, 302);
+
+    // Kiểm tra tự bóc thư mục bọc ngoài & redirect dấu /
+    const zipNoSlash = await req(null, '/apps/goi-sach-zip');
+    assert.strictEqual(zipNoSlash.status, 301);
+    assert.strictEqual(zipNoSlash.headers.get('location'), '/apps/goi-sach-zip/');
+
+    const zipEntry = await req(null, '/apps/goi-sach-zip/index.html');
+    assert.strictEqual(zipEntry.status, 200);
+    const zipData = await req(null, '/apps/goi-sach-zip/data/info.js');
+    assert.strictEqual(zipData.status, 200);
+    assert.ok((await zipData.text()).includes('APP_INFO'));
+
+    console.log('8. Kiểm tra chặn gói .ZIP độc hại (Zip-Slip & .exe)...');
+    const slipZip = new AdmZip();
+    slipZip.addFile('xxxx/evil.txt', Buffer.from('bad'));
+    slipZip.addFile('index.html', Buffer.from('<h1>Hi</h1>'));
+    const slipRaw = slipZip.toBuffer().toString('latin1').replace(/xxxx\/evil\.txt/g, 'a/../evil.txt');
+    const slipBuf = Buffer.from(slipRaw, 'latin1');
+    const slipForm = new FormData();
+    slipForm.append('source_mode', 'upload');
+    slipForm.append('title', 'Bad Zip Slip');
+    slipForm.append('slug', 'bad-zip-slip');
+    slipForm.append('app_file', new Blob([slipBuf], { type: 'application/zip' }), 'slip.zip');
+    const slipRes = await req(jar, `/admin/apps/new?_csrf=${adminCsrf}`, { method: 'POST', body: slipForm });
+    assert.strictEqual(slipRes.status, 400);
+    assert.strictEqual(fs.existsSync(path.join(TEST_APPS, 'evil.txt')), false);
+
+    const exeZip = new AdmZip();
+    exeZip.addFile('index.html', Buffer.from('<h1>Hi</h1>'));
+    exeZip.addFile('payload.exe', Buffer.from('MZ'));
+    const exeForm = new FormData();
+    exeForm.append('source_mode', 'upload');
+    exeForm.append('title', 'Bad Exe Zip');
+    exeForm.append('slug', 'bad-exe-zip');
+    exeForm.append('app_file', new Blob([exeZip.toBuffer()], { type: 'application/zip' }), 'exe.zip');
+    const exeRes = await req(jar, `/admin/apps/new?_csrf=${adminCsrf}`, { method: 'POST', body: exeForm });
+    assert.strictEqual(exeRes.status, 400);
+
+    console.log('9. Kiểm tra sửa, ẩn/hiện & xóa app...');
+    const ecgRow = await db.prepare('SELECT id FROM apps WHERE slug = ?').get('ecg-nhanh');
+    assert.ok(ecgRow);
+    const toggleRes = await req(jar, `/admin/apps/${ecgRow.id}/toggle-publish`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ _csrf: adminCsrf }).toString()
+    });
+    assert.strictEqual(toggleRes.status, 302);
+    const hiddenViewer = await req(null, '/hoc/ecg-nhanh');
+    assert.strictEqual(hiddenViewer.status, 404);
+
+    const delRes = await req(jar, `/admin/apps/${ecgRow.id}/delete`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ _csrf: adminCsrf }).toString()
+    });
+    assert.strictEqual(delRes.status, 302);
+    assert.strictEqual(fs.existsSync(path.join(TEST_APPS, 'ecg-nhanh')), false);
+
+    console.log('10. Kiểm tra xuất bản Web Tĩnh (exportStaticSite)...');
+    const exportRes = await exportStaticSite({ db, outDir: TEST_STATIC });
+    assert.ok(exportRes.pagesCount >= 4);
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, '.nojekyll')));
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'index.html')));
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'chuyen-muc', 'noi-khoa', 'index.html')));
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'hoc', 'goi-sach-zip', 'index.html')));
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'apps', 'goi-sach-zip', 'data', 'info.js')));
+
+    const staticHomeHtml = fs.readFileSync(path.join(TEST_STATIC, 'index.html'), 'utf8');
+    assert.ok(staticHomeHtml.includes('./css/style.css'));
+    assert.ok(staticHomeHtml.includes('./hoc/goi-sach-zip/index.html'));
+    assert.strictEqual(staticHomeHtml.includes('href="/css/'), false);
+
+    console.log('11. Kiểm tra API nhạc tập trung & luồng Paywall VietQR + Webhook...');
+    const musicRes = await req(null, '/api/music');
+    assert.strictEqual(musicRes.status, 200);
+    const musicJson = await musicRes.json();
+    assert.ok(Array.isArray(musicJson.tracks));
+
+    // Bật thu phí & cấu hình ngân hàng + webhook token
+    const saveOrderCfg = await req(jar, '/admin/orders/settings', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        _csrf: adminCsrf,
+        payment_bank_code: 'MB',
+        payment_account_no: '0123456789',
+        payment_account_name: 'NGUYEN VAN A',
+        payment_webhook_token: 'secret-webhook-123',
+        app_price_default: '10000',
+        paywall_enabled: '1'
+      }).toString()
+    });
+    assert.strictEqual(saveOrderCfg.status, 302);
+
+    // Đánh dấu goi-sach-zip là app thu phí 15.000đ
+    await db.prepare('UPDATE apps SET is_paid = 1, price_vnd = 15000 WHERE slug = ?').run('goi-sach-zip');
+
+    // Khách chưa mở khóa bị chặn 402 khi truy cập /apps/goi-sach-zip/index.html
+    const guestBlocked = await req(null, '/apps/goi-sach-zip/index.html');
+    assert.strictEqual(guestBlocked.status, 402);
+
+    // Admin luôn truy cập được app thu phí
+    const adminAllowed = await req(jar, '/apps/goi-sach-zip/index.html');
+    assert.strictEqual(adminAllowed.status, 200);
+
+    // Khách tạo đơn thanh toán VietQR
+    const guestJar = new CookieJar();
+    const orderRes = await req(guestJar, '/api/paywall/orders', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: 'goi-sach-zip', customer_contact: 'test@example.com' })
+    });
+    assert.strictEqual(orderRes.status, 201);
+    const orderData = await orderRes.json();
+    assert.ok(orderData.orderCode.startsWith('TH'));
+    assert.strictEqual(orderData.amountVnd, 15000);
+    assert.ok(orderData.qrUrl.includes('img.vietqr.io'));
+
+    // Webhook sai token bị từ chối 401
+    const badWebhook = await req(null, '/api/payments/webhook', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: 'Apikey wrong-token' },
+      body: JSON.stringify({ transferAmount: 15000, content: orderData.orderCode })
+    });
+    assert.strictEqual(badWebhook.status, 401);
+
+    // Webhook đúng token xác nhận thanh toán thành công
+    const goodWebhook = await req(null, '/api/payments/webhook', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: 'Apikey secret-webhook-123' },
+      body: JSON.stringify({ transferAmount: 15000, content: `TT ${orderData.orderCode}`, referenceCode: 'FT999' })
+    });
+    assert.strictEqual(goodWebhook.status, 200);
+    const whJson = await goodWebhook.json();
+    assert.strictEqual(whJson.matched, true);
+
+    // Khách polling kiểm tra đơn -> nhận cookie mở khóa -> truy cập app trả 200
+    const pollRes = await req(guestJar, `/api/paywall/orders/${orderData.orderCode}`);
+    assert.strictEqual(pollRes.status, 200);
+    const pollJson = await pollRes.json();
+    assert.strictEqual(pollJson.unlocked, true);
+
+    const guestUnlocked = await req(guestJar, '/apps/goi-sach-zip/index.html');
+    assert.strictEqual(guestUnlocked.status, 200);
+
+    // Thiết bị khác nhập mã mở khóa -> mở khóa ngay
+    const device2Jar = new CookieJar();
+    const redeemRes = await req(device2Jar, '/api/paywall/redeem', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ unlock_key: orderData.unlockKey })
+    });
+    assert.strictEqual(redeemRes.status, 200);
+    const device2Access = await req(device2Jar, '/apps/goi-sach-zip/index.html');
+    assert.strictEqual(device2Access.status, 200);
+
+    console.log('\n✅ TẤT CẢ KIỂM THỬ TỰ ĐỘNG ĐÃ ĐẠT 100%!');
+  } finally {
+    server.close();
+    fs.rmSync(TMP_ROOT, { recursive: true, force: true });
+  }
+}
+
+run().catch((err) => {
+  console.error('❌ KIỂM THỬ THẤT BẠI:', err);
+  process.exit(1);
+});

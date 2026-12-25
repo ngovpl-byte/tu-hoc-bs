@@ -1,0 +1,716 @@
+'use strict';
+
+const express = require('express');
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const bcrypt = require('bcryptjs');
+const multer = require('multer');
+const { getDb } = require('../db/database');
+const { requireAuth } = require('../middleware/auth');
+const { verifyCsrf, isSafeExternalUrl } = require('../middleware/security');
+const {
+  normalizeSlug,
+  installHtmlApp,
+  installZipApp,
+  removeAppFiles,
+  formatBytes,
+  getAppsRoot
+} = require('../services/appStorage');
+const { exportStaticSite, parseHighlights } = require('../services/staticExporter');
+const crypto = require('crypto');
+const {
+  getPaymentConfig,
+  generateOrderCode,
+  formatVnd,
+  getEffectiveAppPrice
+} = require('../services/paymentService');
+
+function createAdminRouter() {
+  const router = express.Router();
+  const db = getDb();
+
+  const maxUploadMb = Math.max(10, parseInt(process.env.MAX_UPLOAD_MB || '150', 10) || 150);
+  const tmpUploadDir = path.join(os.tmpdir(), 'tuhocbs-uploads');
+  if (!fs.existsSync(tmpUploadDir)) fs.mkdirSync(tmpUploadDir, { recursive: true });
+
+  const upload = multer({
+    dest: tmpUploadDir,
+    limits: { fileSize: maxUploadMb * 1024 * 1024 }
+  });
+
+  router.use(requireAuth);
+
+  function consumeFlash(req) {
+    const flash = req.session.flash || null;
+    delete req.session.flash;
+    return flash;
+  }
+
+  function setFlash(req, type, message) {
+    req.session.flash = { type, message };
+  }
+
+  function parseHighlightsInput(raw) {
+    const lines = String(raw || '')
+      .split(/\r?\n/)
+      .map((s) => s.trim())
+      .filter(Boolean)
+      .slice(0, 6);
+    return JSON.stringify(lines);
+  }
+
+  router.get('/', async (req, res, next) => {
+    try {
+      const totalAppsRow = await db.prepare('SELECT COUNT(*) AS cnt FROM apps').get();
+      const pubAppsRow = await db.prepare('SELECT COUNT(*) AS cnt FROM apps WHERE is_published = 1').get();
+      const catsRow = await db.prepare('SELECT COUNT(*) AS cnt FROM categories').get();
+      const viewsRow = await db.prepare('SELECT COALESCE(SUM(view_count), 0) AS total FROM apps').get();
+
+      const recentApps = await db.prepare(`
+        SELECT a.*, c.name AS category_name
+        FROM apps a
+        LEFT JOIN categories c ON a.category_id = c.id
+        ORDER BY a.updated_at DESC, a.id DESC
+        LIMIT 8
+      `).all();
+
+      res.render('admin/dashboard', {
+        title: 'Tổng quan',
+        flash: consumeFlash(req),
+        stats: {
+          totalApps: Number(totalAppsRow?.cnt || 0),
+          publishedApps: Number(pubAppsRow?.cnt || 0),
+          totalCategories: Number(catsRow?.cnt || 0),
+          totalViews: Number(viewsRow?.total || 0)
+        },
+        recentApps
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/apps', async (req, res, next) => {
+    try {
+      const apps = await db.prepare(`
+        SELECT a.*, c.name AS category_name
+        FROM apps a
+        LEFT JOIN categories c ON a.category_id = c.id
+        ORDER BY a.sort_order ASC, a.id DESC
+      `).all();
+
+      res.render('admin/apps', {
+        title: 'Quản lý App học',
+        flash: consumeFlash(req),
+        apps,
+        formatBytes
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/apps/new', async (req, res, next) => {
+    try {
+      const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
+      res.render('admin/app-form', {
+        title: 'Upload App mới',
+        app: null,
+        categories,
+        error: null,
+        maxUploadMb
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/apps/new', verifyCsrf, upload.single('app_file'), async (req, res, next) => {
+    const tempFile = req.file ? req.file.path : null;
+    try {
+      const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
+      const renderErr = (msg) => res.status(400).render('admin/app-form', {
+        title: 'Upload App mới',
+        app: {
+          ...req.body,
+          highlights: String(req.body.highlights || '').split(/\r?\n/).filter(Boolean)
+        },
+        categories,
+        error: msg,
+        maxUploadMb
+      });
+
+      const title = String(req.body.title || '').trim();
+      if (!title) return renderErr('Vui lòng nhập tên đầy đủ của ứng dụng.');
+
+      const slug = normalizeSlug(req.body.slug || title);
+      if (!slug) return renderErr('Slug không hợp lệ. Chỉ dùng chữ không dấu, số và dấu gạch ngang.');
+
+      const dup = await db.prepare('SELECT id FROM apps WHERE slug = ?').get(slug);
+      if (dup) return renderErr(`Đường dẫn (slug) "${slug}" đã tồn tại. Vui lòng chọn slug khác.`);
+
+      const sourceMode = req.body.source_mode === 'external' ? 'external' : 'upload';
+      let appType = 'html';
+      let entryFile = 'index.html';
+      let externalUrl = '';
+      let fileSize = 0;
+      let fileCount = 1;
+
+      if (sourceMode === 'external') {
+        const rawUrl = String(req.body.external_url || '').trim();
+        if (!isSafeExternalUrl(rawUrl)) {
+          return renderErr('Đường dẫn ngoài phải bắt đầu bằng http:// hoặc https://.');
+        }
+        appType = 'external';
+        externalUrl = rawUrl;
+        entryFile = '';
+        fileCount = 0;
+      } else {
+        if (!req.file) {
+          return renderErr('Vui lòng chọn file .html hoặc gói .zip để tải lên.');
+        }
+        const origExt = path.extname(req.file.originalname || '').toLowerCase();
+        if (origExt === '.html' || origExt === '.htm') {
+          const info = installHtmlApp(slug, req.file.path);
+          appType = 'html';
+          entryFile = info.entryFile;
+          fileSize = info.totalSize;
+          fileCount = info.fileCount;
+        } else if (origExt === '.zip') {
+          const info = installZipApp(slug, req.file.path);
+          appType = 'zip';
+          entryFile = info.entryFile;
+          fileSize = info.totalSize;
+          fileCount = info.fileCount;
+        } else {
+          return renderErr('Chỉ hỗ trợ file .html, .htm hoặc .zip.');
+        }
+      }
+
+      const categoryId = req.body.category_id ? parseInt(req.body.category_id, 10) : null;
+      const shortTitle = String(req.body.short_title || '').trim() || title;
+      const subtitle = String(req.body.subtitle || '').trim();
+      const badge = String(req.body.badge || '').trim();
+      const accent = /^#[0-9a-fA-F]{6}$/.test(String(req.body.accent || '')) ? req.body.accent : '#0d7377';
+      const level = ['co-ban', 'sau-dai-hoc', 'chuyen-sau'].includes(req.body.level) ? req.body.level : 'sau-dai-hoc';
+      const stats = String(req.body.stats || '').trim();
+      const description = String(req.body.description || '').trim();
+      const highlightsJson = parseHighlightsInput(req.body.highlights);
+      const keywords = String(req.body.keywords || '').trim();
+      const sortOrder = parseInt(req.body.sort_order, 10) || 10;
+      const isPublished = req.body.is_published === '1' ? 1 : 0;
+      const isFeatured = req.body.is_featured === '1' ? 1 : 0;
+      const isPaid = req.body.is_paid === '1' ? 1 : 0;
+      const priceVnd = Math.max(0, parseInt(req.body.price_vnd, 10) || 0);
+      const freePreviewNote = String(req.body.free_preview_note || '').trim();
+
+      if (isFeatured) {
+        await db.prepare('UPDATE apps SET is_featured = 0').run();
+      }
+
+      await db.prepare(`
+        INSERT INTO apps (
+          slug, title, short_title, subtitle, category_id, badge, accent, level,
+          stats, description, highlights_json, keywords, entry_file, app_type,
+          external_url, file_size, file_count, is_featured, is_published, is_paid, price_vnd, free_preview_note, sort_order
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      `).run(
+        slug, title, shortTitle, subtitle, categoryId, badge, accent, level,
+        stats, description, highlightsJson, keywords, entryFile, appType,
+        externalUrl, fileSize, fileCount, isFeatured, isPublished, isPaid, priceVnd, freePreviewNote, sortOrder
+      );
+      await db.flush();
+
+      setFlash(req, 'success', `Đã tải lên thành công ứng dụng "${title}" (/${slug}).`);
+      res.redirect('/admin/apps');
+    } catch (err) {
+      const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all().catch(() => []);
+      return res.status(400).render('admin/app-form', {
+        title: 'Upload App mới',
+        app: {
+          ...req.body,
+          highlights: String(req.body.highlights || '').split(/\r?\n/).filter(Boolean)
+        },
+        categories,
+        error: err.message || 'Lỗi xử lý tệp tải lên.',
+        maxUploadMb
+      });
+    } finally {
+      if (tempFile && fs.existsSync(tempFile)) {
+        fs.unlink(tempFile, () => {});
+      }
+    }
+  });
+
+  router.get('/apps/:id/edit', async (req, res, next) => {
+    try {
+      const app = await db.prepare('SELECT * FROM apps WHERE id = ?').get(req.params.id);
+      if (!app) {
+        setFlash(req, 'error', 'Không tìm thấy ứng dụng.');
+        return res.redirect('/admin/apps');
+      }
+      const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
+      res.render('admin/app-form', {
+        title: 'Chỉnh sửa App',
+        app: { ...app, highlights: parseHighlights(app.highlights_json) },
+        categories,
+        error: null,
+        maxUploadMb
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/apps/:id/edit', verifyCsrf, upload.single('app_file'), async (req, res, next) => {
+    const tempFile = req.file ? req.file.path : null;
+    try {
+      const existing = await db.prepare('SELECT * FROM apps WHERE id = ?').get(req.params.id);
+      if (!existing) {
+        setFlash(req, 'error', 'Không tìm thấy ứng dụng.');
+        return res.redirect('/admin/apps');
+      }
+
+      const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
+      const renderErr = (msg) => res.status(400).render('admin/app-form', {
+        title: 'Chỉnh sửa App',
+        app: {
+          ...existing,
+          ...req.body,
+          id: existing.id,
+          highlights: String(req.body.highlights || '').split(/\r?\n/).filter(Boolean)
+        },
+        categories,
+        error: msg,
+        maxUploadMb
+      });
+
+      const title = String(req.body.title || '').trim();
+      if (!title) return renderErr('Tên ứng dụng không được để trống.');
+
+      const newSlug = normalizeSlug(req.body.slug || existing.slug);
+      if (!newSlug) return renderErr('Slug không hợp lệ.');
+
+      const dup = await db.prepare('SELECT id FROM apps WHERE slug = ? AND id != ?').get(newSlug, existing.id);
+      if (dup) return renderErr(`Slug "${newSlug}" đã được sử dụng bởi ứng dụng khác.`);
+
+      let appType = existing.app_type;
+      let entryFile = existing.entry_file;
+      let externalUrl = existing.external_url;
+      let fileSize = existing.file_size;
+      let fileCount = existing.file_count;
+
+      const sourceMode = req.body.source_mode === 'external' ? 'external' : 'upload';
+
+      if (sourceMode === 'external') {
+        const rawUrl = String(req.body.external_url || '').trim();
+        if (!isSafeExternalUrl(rawUrl)) {
+          return renderErr('Đường dẫn ngoài phải bắt đầu bằng http:// hoặc https://.');
+        }
+        if (existing.app_type !== 'external') {
+          removeAppFiles(existing.slug);
+        }
+        appType = 'external';
+        externalUrl = rawUrl;
+        entryFile = '';
+        fileSize = 0;
+        fileCount = 0;
+      } else if (req.file) {
+        const origExt = path.extname(req.file.originalname || '').toLowerCase();
+        if (origExt === '.html' || origExt === '.htm') {
+          const info = installHtmlApp(newSlug, req.file.path);
+          appType = 'html';
+          entryFile = info.entryFile;
+          fileSize = info.totalSize;
+          fileCount = info.fileCount;
+        } else if (origExt === '.zip') {
+          const info = installZipApp(newSlug, req.file.path);
+          appType = 'zip';
+          entryFile = info.entryFile;
+          fileSize = info.totalSize;
+          fileCount = info.fileCount;
+        } else {
+          return renderErr('Chỉ hỗ trợ file .html, .htm hoặc .zip.');
+        }
+        externalUrl = '';
+        if (newSlug !== existing.slug) {
+          removeAppFiles(existing.slug);
+        }
+      } else if (newSlug !== existing.slug && existing.app_type !== 'external') {
+        const oldDir = path.join(getAppsRoot(), existing.slug);
+        const newDir = path.join(getAppsRoot(), newSlug);
+        if (fs.existsSync(oldDir) && !fs.existsSync(newDir)) {
+          fs.renameSync(oldDir, newDir);
+        }
+      }
+
+      const categoryId = req.body.category_id ? parseInt(req.body.category_id, 10) : null;
+      const shortTitle = String(req.body.short_title || '').trim() || title;
+      const subtitle = String(req.body.subtitle || '').trim();
+      const badge = String(req.body.badge || '').trim();
+      const accent = /^#[0-9a-fA-F]{6}$/.test(String(req.body.accent || '')) ? req.body.accent : '#0d7377';
+      const level = ['co-ban', 'sau-dai-hoc', 'chuyen-sau'].includes(req.body.level) ? req.body.level : 'sau-dai-hoc';
+      const stats = String(req.body.stats || '').trim();
+      const description = String(req.body.description || '').trim();
+      const highlightsJson = parseHighlightsInput(req.body.highlights);
+      const keywords = String(req.body.keywords || '').trim();
+      const sortOrder = parseInt(req.body.sort_order, 10) || 10;
+      const isPublished = req.body.is_published === '1' ? 1 : 0;
+      const isFeatured = req.body.is_featured === '1' ? 1 : 0;
+      const isPaid = req.body.is_paid === '1' ? 1 : 0;
+      const priceVnd = Math.max(0, parseInt(req.body.price_vnd, 10) || 0);
+      const freePreviewNote = String(req.body.free_preview_note || '').trim();
+
+      if (isFeatured) {
+        await db.prepare('UPDATE apps SET is_featured = 0').run();
+      }
+
+      await db.prepare(`
+        UPDATE apps SET
+          slug = ?, title = ?, short_title = ?, subtitle = ?, category_id = ?,
+          badge = ?, accent = ?, level = ?, stats = ?, description = ?,
+          highlights_json = ?, keywords = ?, entry_file = ?, app_type = ?,
+          external_url = ?, file_size = ?, file_count = ?, is_featured = ?,
+          is_published = ?, is_paid = ?, price_vnd = ?, free_preview_note = ?, sort_order = ?, updated_at = CURRENT_TIMESTAMP
+        WHERE id = ?
+      `).run(
+        newSlug, title, shortTitle, subtitle, categoryId,
+        badge, accent, level, stats, description,
+        highlightsJson, keywords, entryFile, appType,
+        externalUrl, fileSize, fileCount, isFeatured,
+        isPublished, isPaid, priceVnd, freePreviewNote, sortOrder, existing.id
+      );
+      await db.flush();
+
+      setFlash(req, 'success', `Đã cập nhật ứng dụng "${title}".`);
+      res.redirect('/admin/apps');
+    } catch (err) {
+      next(err);
+    } finally {
+      if (tempFile && fs.existsSync(tempFile)) {
+        fs.unlink(tempFile, () => {});
+      }
+    }
+  });
+
+  router.post('/apps/:id/toggle-publish', verifyCsrf, async (req, res, next) => {
+    try {
+      const app = await db.prepare('SELECT id, is_published, title FROM apps WHERE id = ?').get(req.params.id);
+      if (app) {
+        const nextState = app.is_published ? 0 : 1;
+        await db.prepare('UPDATE apps SET is_published = ?, updated_at = CURRENT_TIMESTAMP WHERE id = ?').run(nextState, app.id);
+        await db.flush();
+        setFlash(req, 'success', `Đã ${nextState ? 'công khai' : 'ẩn'} "${app.title}".`);
+      }
+      res.redirect('/admin/apps');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/apps/:id/delete', verifyCsrf, async (req, res, next) => {
+    try {
+      const app = await db.prepare('SELECT * FROM apps WHERE id = ?').get(req.params.id);
+      if (app) {
+        if (app.app_type !== 'external') {
+          removeAppFiles(app.slug);
+        }
+        await db.prepare('DELETE FROM apps WHERE id = ?').run(app.id);
+        await db.flush();
+        setFlash(req, 'success', `Đã xóa hoàn toàn ứng dụng "${app.title}".`);
+      }
+      res.redirect('/admin/apps');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/categories', async (req, res, next) => {
+    try {
+      const categories = await db.prepare(`
+        SELECT c.*, COUNT(a.id) AS app_count
+        FROM categories c
+        LEFT JOIN apps a ON a.category_id = c.id
+        GROUP BY c.id
+        ORDER BY c.sort_order ASC, c.id ASC
+      `).all();
+
+      res.render('admin/categories', {
+        title: 'Quản lý Chuyên mục',
+        flash: consumeFlash(req),
+        categories
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/categories/new', verifyCsrf, async (req, res, next) => {
+    try {
+      const name = String(req.body.name || '').trim();
+      const slug = normalizeSlug(req.body.slug || name);
+      if (!name || !slug) {
+        setFlash(req, 'error', 'Tên chuyên mục hoặc slug không hợp lệ.');
+        return res.redirect('/admin/categories');
+      }
+      const dup = await db.prepare('SELECT id FROM categories WHERE slug = ?').get(slug);
+      if (dup) {
+        setFlash(req, 'error', `Slug chuyên mục "${slug}" đã tồn tại.`);
+        return res.redirect('/admin/categories');
+      }
+      const accent = /^#[0-9a-fA-F]{6}$/.test(String(req.body.accent || '')) ? req.body.accent : '#0d7377';
+      const heroSubtitle = String(req.body.hero_subtitle || '').trim();
+      const sortOrder = parseInt(req.body.sort_order, 10) || 10;
+
+      await db.prepare(
+        'INSERT INTO categories (name, slug, accent, hero_subtitle, sort_order) VALUES (?, ?, ?, ?, ?)'
+      ).run(name, slug, accent, heroSubtitle, sortOrder);
+      await db.flush();
+      setFlash(req, 'success', `Đã thêm chuyên mục "${name}".`);
+      res.redirect('/admin/categories');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/categories/:id/edit', verifyCsrf, async (req, res, next) => {
+    try {
+      const name = String(req.body.name || '').trim();
+      if (!name) {
+        setFlash(req, 'error', 'Tên chuyên mục không được để trống.');
+        return res.redirect('/admin/categories');
+      }
+      const accent = /^#[0-9a-fA-F]{6}$/.test(String(req.body.accent || '')) ? req.body.accent : '#0d7377';
+      const heroSubtitle = String(req.body.hero_subtitle || '').trim();
+      const sortOrder = parseInt(req.body.sort_order, 10) || 0;
+
+      await db.prepare(
+        'UPDATE categories SET name = ?, accent = ?, hero_subtitle = ?, sort_order = ? WHERE id = ?'
+      ).run(name, accent, heroSubtitle, sortOrder, req.params.id);
+      await db.flush();
+      setFlash(req, 'success', `Đã cập nhật chuyên mục "${name}".`);
+      res.redirect('/admin/categories');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/categories/:id/delete', verifyCsrf, async (req, res, next) => {
+    try {
+      await db.prepare('UPDATE apps SET category_id = NULL WHERE category_id = ?').run(req.params.id);
+      await db.prepare('DELETE FROM categories WHERE id = ?').run(req.params.id);
+      await db.flush();
+      setFlash(req, 'success', 'Đã xóa chuyên mục.');
+      res.redirect('/admin/categories');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/settings', (req, res) => {
+    res.render('admin/settings', {
+      title: 'Cài đặt Website',
+      flash: consumeFlash(req)
+    });
+  });
+
+  router.post('/settings', verifyCsrf, async (req, res, next) => {
+    try {
+      const keys = ['site_name', 'site_tagline', 'hero_title', 'hero_description', 'hero_notice', 'footer_notice'];
+      for (const k of keys) {
+        if (req.body[k] !== undefined) {
+          await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(k, String(req.body[k]).trim());
+        }
+      }
+      const maint = req.body.site_maintenance_mode === '1' ? '1' : '0';
+      await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run('site_maintenance_mode', maint);
+      await db.flush();
+      setFlash(req, 'success', 'Đã lưu cài đặt website.');
+      res.redirect('/admin/settings');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/settings/password', verifyCsrf, async (req, res, next) => {
+    try {
+      const cur = String(req.body.current_password || '');
+      const nextPwd = String(req.body.new_password || '');
+      if (nextPwd.length < 6) {
+        setFlash(req, 'error', 'Mật khẩu mới phải có ít nhất 6 ký tự.');
+        return res.redirect('/admin/settings');
+      }
+      const user = await db.prepare('SELECT * FROM users WHERE id = ?').get(req.session.user.id);
+      if (!user || !bcrypt.compareSync(cur, user.password_hash)) {
+        setFlash(req, 'error', 'Mật khẩu hiện tại không đúng.');
+        return res.redirect('/admin/settings');
+      }
+      const hash = bcrypt.hashSync(nextPwd, 10);
+      await db.prepare('UPDATE users SET password_hash = ? WHERE id = ?').run(hash, user.id);
+      await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run('password_changed', '1');
+      await db.flush();
+      setFlash(req, 'success', 'Đã đổi mật khẩu quản trị thành công.');
+      res.redirect('/admin/settings');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/export-static', verifyCsrf, async (req, res, next) => {
+    try {
+      const result = await exportStaticSite({ db });
+      setFlash(
+        req,
+        'success',
+        `Đã xuất bản web tĩnh ra thư mục dist-static/ (${result.pagesCount} trang HTML, ${result.appsCount} ứng dụng, ${result.totalFiles} tệp). Bạn có thể tải thư mục này lên Cloudflare Pages hoặc GitHub Pages.`
+      );
+      res.redirect(req.get('referer') || '/admin');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/backup/json', async (req, res, next) => {
+    try {
+      const settings = await db.prepare('SELECT * FROM settings').all();
+      const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
+      const apps = await db.prepare('SELECT * FROM apps ORDER BY sort_order ASC, id ASC').all();
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        settings,
+        categories,
+        apps
+      };
+      res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.setHeader('Content-Disposition', 'attachment; filename="tuhocbs-backup.json"');
+      res.send(JSON.stringify(payload, null, 2));
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/backup/sqlite', (req, res) => {
+    if (typeof db.exportBuffer === 'function') {
+      const buf = db.exportBuffer();
+      res.setHeader('Content-Type', 'application/octet-stream');
+      res.setHeader('Content-Disposition', 'attachment; filename="tuhocbs-db-backup.db"');
+      return res.send(buf);
+    }
+    res.status(400).send('Chế độ Turso Cloud không xuất file SQLite cục bộ.');
+  });
+
+  // === ĐƠN HÀNG & CẤU HÌNH THU PHÍ VIETQR ===
+  router.get('/orders', async (req, res, next) => {
+    try {
+      const payCfg = await getPaymentConfig(db);
+      const apps = await db.prepare('SELECT id, slug, title, is_paid, price_vnd FROM apps ORDER BY sort_order ASC, id ASC').all();
+      const orders = await db.prepare('SELECT * FROM app_orders ORDER BY id DESC LIMIT 100').all();
+      const host = req.get('host') || 'localhost:3000';
+      const webhookUrl = `${req.protocol}://${host}/api/payments/webhook`;
+      res.render('admin/orders', {
+        title: 'Đơn hàng & Thu phí',
+        flash: consumeFlash(req),
+        payCfg,
+        apps,
+        orders,
+        webhookUrl,
+        formatVnd
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/orders/settings', verifyCsrf, async (req, res, next) => {
+    try {
+      const bankCode = String(req.body.payment_bank_code || '').trim().toUpperCase().slice(0, 20);
+      const accountNo = String(req.body.payment_account_no || '').trim().slice(0, 40);
+      const accountName = String(req.body.payment_account_name || '').trim().slice(0, 80);
+      const webhookToken = String(req.body.payment_webhook_token || '').trim().slice(0, 120);
+      const paywallEnabled = req.body.paywall_enabled === '1' ? '1' : '0';
+      const parsedDefault = Math.max(1000, parseInt(req.body.app_price_default, 10) || 10000);
+
+      const pairs = [
+        ['payment_bank_code', bankCode],
+        ['payment_account_no', accountNo],
+        ['payment_account_name', accountName],
+        ['payment_webhook_token', webhookToken],
+        ['paywall_enabled', paywallEnabled],
+        ['app_price_default', String(parsedDefault)]
+      ];
+      for (const [k, v] of pairs) {
+        await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(k, v);
+      }
+      await db.flush();
+      setFlash(req, 'success', 'Đã lưu cấu hình VietQR & thu phí.');
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/orders/settings/gen-token', verifyCsrf, async (req, res, next) => {
+    try {
+      const token = crypto.randomBytes(16).toString('hex');
+      await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run('payment_webhook_token', token);
+      await db.flush();
+      setFlash(req, 'success', `Đã tạo Webhook Token mới: ${token}`);
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/orders/create-key', verifyCsrf, async (req, res, next) => {
+    try {
+      const slug = String(req.body.app_slug || '').trim();
+      const contact = String(req.body.customer_contact || '').trim().slice(0, 150);
+      const app = await db.prepare('SELECT * FROM apps WHERE slug = ?').get(slug);
+      if (!app) {
+        setFlash(req, 'error', 'Ứng dụng đã chọn không tồn tại.');
+        return res.redirect('/admin/orders');
+      }
+      const payCfg = await getPaymentConfig(db);
+      const amount = getEffectiveAppPrice(app, payCfg);
+      const code = generateOrderCode('TH');
+      await db.prepare(`
+        INSERT INTO app_orders (order_code, unlock_key, app_slug, app_title, amount_vnd, customer_contact, status, payment_ref, paid_at)
+        VALUES (?, ?, ?, ?, ?, ?, 'paid', 'manual-admin', CURRENT_TIMESTAMP)
+      `).run(code, code, app.slug, app.title, amount, contact);
+      await db.flush();
+      setFlash(req, 'success', `Đã tạo mã mở khóa thủ công cho "${app.title}": ${code}`);
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/orders/:id/approve', verifyCsrf, async (req, res, next) => {
+    try {
+      await db.prepare(
+        "UPDATE app_orders SET status = 'paid', payment_ref = 'manual-admin', paid_at = CURRENT_TIMESTAMP WHERE id = ?"
+      ).run(req.params.id);
+      await db.flush();
+      setFlash(req, 'success', 'Đã duyệt đơn thanh toán.');
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/orders/:id/cancel', verifyCsrf, async (req, res, next) => {
+    try {
+      await db.prepare("UPDATE app_orders SET status = 'cancelled' WHERE id = ?").run(req.params.id);
+      await db.flush();
+      setFlash(req, 'success', 'Đã hủy đơn hàng.');
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  return router;
+}
+
+module.exports = { createAdminRouter };

@@ -1,0 +1,94 @@
+'use strict';
+
+require('../db/loadEnv');
+const fs = require('fs');
+const path = require('path');
+const initSqlJs = require('sql.js');
+const { initDb } = require('../db/database');
+
+async function main() {
+  const localDbPath = process.env.DB_PATH
+    ? path.resolve(process.env.DB_PATH)
+    : path.join(__dirname, '..', 'db', 'tuhocbs.db');
+
+  if (!fs.existsSync(localDbPath)) {
+    throw new Error('Không tìm thấy db/tuhocbs.db trên máy.');
+  }
+  if (!process.env.TURSO_DATABASE_URL || !process.env.TURSO_AUTH_TOKEN) {
+    throw new Error('Vui lòng đặt biến môi trường TURSO_DATABASE_URL và TURSO_AUTH_TOKEN trước khi đồng bộ.');
+  }
+
+  const cloudDb = await initDb();
+  if (!cloudDb.isCloud) {
+    throw new Error('Không kết nối được chế độ Turso Cloud.');
+  }
+
+  const SQL = await initSqlJs();
+  const local = new SQL.Database(fs.readFileSync(localDbPath));
+  const readAll = (sql) => {
+    const stmt = local.prepare(sql);
+    const rows = [];
+    while (stmt.step()) rows.push(stmt.getAsObject());
+    stmt.free();
+    return rows;
+  };
+
+  for (const u of readAll('SELECT * FROM users')) {
+    await cloudDb.prepare(`
+      INSERT OR REPLACE INTO users (id, username, password_hash, display_name, created_at)
+      VALUES (?, ?, ?, ?, ?)
+    `).run(u.id, u.username, u.password_hash, u.display_name || 'Quản trị viên', u.created_at);
+  }
+
+  for (const c of readAll('SELECT * FROM categories')) {
+    await cloudDb.prepare(`
+      INSERT OR REPLACE INTO categories (id, name, slug, description, accent, hero_subtitle, sort_order, created_at)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+    `).run(c.id, c.name, c.slug, c.description || '', c.accent || '#0d7377', c.hero_subtitle || '', c.sort_order || 0, c.created_at);
+  }
+
+  for (const a of readAll('SELECT * FROM apps')) {
+    await cloudDb.prepare(`
+      INSERT OR REPLACE INTO apps (
+        id, slug, title, short_title, subtitle, category_id, badge, accent, level,
+        stats, description, highlights_json, keywords, entry_file, app_type,
+        external_url, file_size, file_count, is_featured, is_published, is_paid,
+        price_vnd, free_preview_note, sort_order, view_count, created_at, updated_at
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    `).run(
+      a.id, a.slug, a.title, a.short_title, a.subtitle || '', a.category_id,
+      a.badge || '', a.accent || '#0d7377', a.level || 'sau-dai-hoc',
+      a.stats || '', a.description || '', a.highlights_json || '[]', a.keywords || '',
+      a.entry_file || 'index.html', a.app_type || 'html', a.external_url || '',
+      a.file_size || 0, a.file_count || 1, a.is_featured || 0, a.is_published ?? 1,
+      a.is_paid || 0, a.price_vnd || 0, a.free_preview_note || '',
+      a.sort_order || 0, a.view_count || 0, a.created_at, a.updated_at
+    );
+  }
+
+  try {
+    for (const o of readAll('SELECT * FROM app_orders')) {
+      await cloudDb.prepare(`
+        INSERT OR REPLACE INTO app_orders (
+          id, order_code, unlock_key, app_slug, app_title, amount_vnd,
+          customer_contact, status, payment_ref, paid_at, created_at
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      `).run(
+        o.id, o.order_code, o.unlock_key, o.app_slug, o.app_title, o.amount_vnd,
+        o.customer_contact || '', o.status, o.payment_ref || '', o.paid_at, o.created_at
+      );
+    }
+  } catch (e) { /* bảng chưa có ở DB cũ */ }
+
+  for (const s of readAll('SELECT * FROM settings')) {
+    await cloudDb.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(s.key, s.value);
+  }
+
+  console.log('✅ Đã đồng bộ dữ liệu lên Turso Cloud thành công!');
+  process.exit(0);
+}
+
+main().catch((err) => {
+  console.error('❌ Lỗi đồng bộ Turso:', err.message || err);
+  process.exit(1);
+});

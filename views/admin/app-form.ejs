@@ -1,0 +1,200 @@
+<%- include('partials/layout-top') %>
+<%
+  const isEdit = Boolean(app && app.id);
+  const formAction = isEdit
+    ? `/admin/apps/${app.id}/edit?_csrf=${csrfToken}`
+    : `/admin/apps/new?_csrf=${csrfToken}`;
+  const highlightsText = (app && app.highlights && Array.isArray(app.highlights))
+    ? app.highlights.join('\n')
+    : '';
+%>
+
+<div class="admin-header">
+  <h1><%= isEdit ? 'Chỉnh sửa App học' : 'Upload App học mới' %></h1>
+  <a href="/admin/apps" class="btn btn-secondary">← Danh sách App</a>
+</div>
+
+<% if (error) { %>
+  <div class="alert alert-error"><%= error %></div>
+<% } %>
+
+<div class="card">
+  <form method="POST" action="<%= formAction %>" enctype="multipart/form-data">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="source_mode">Hình thức cung cấp App</label>
+        <select id="source_mode" name="source_mode">
+          <option value="upload" <%= (!app || app.app_type !== 'external') ? 'selected' : '' %>>Upload file .HTML hoặc gói .ZIP</option>
+          <option value="external" <%= (app && app.app_type === 'external') ? 'selected' : '' %>>Gắn link ngoài (GitHub Pages / URL)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="category_id">Chuyên mục</label>
+        <select id="category_id" name="category_id">
+          <option value="">-- Chọn chuyên mục --</option>
+          <% categories.forEach(c => { %>
+            <option value="<%= c.id %>" <%= (app && String(app.category_id) === String(c.id)) ? 'selected' : '' %>><%= c.name %></option>
+          <% }) %>
+        </select>
+      </div>
+
+      <div class="form-group full" id="uploadBox">
+        <label>Tệp ứng dụng (.html, .htm hoặc .zip)</label>
+        <div class="dropzone" id="dropzone">
+          <input type="file" id="app_file" name="app_file" accept=".html,.htm,.zip">
+          <div style="font-weight:700;color:#0f2942;margin-bottom:4px;">Kéo thả file vào đây hoặc bấm để chọn file</div>
+          <div id="fileChosen" style="font-size:0.85rem;color:#0d7377;">
+            <% if (isEdit && app.app_type !== 'external') { %>
+              Đang dùng gói hiện tại: <code><%= app.entry_file %></code> (<%= app.file_count || 1 %> file). Chọn file mới nếu muốn thay thế.
+            <% } else { %>
+              Hỗ trợ app 1 file (.html) hoặc gói .zip chứa index.html + data/ + images/ (tối đa <%= maxUploadMb %> MB).
+            <% } %>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group full" id="externalBox" style="display:none;">
+        <label for="external_url">Đường dẫn URL ứng dụng (https://...)</label>
+        <input type="url" id="external_url" name="external_url" value="<%= (app && app.external_url) || '' %>" placeholder="https://example.github.io/my-learning-app/">
+      </div>
+
+      <div class="form-group">
+        <label for="title">Tên đầy đủ ứng dụng *</label>
+        <input type="text" id="title" name="title" value="<%= (app && app.title) || '' %>" required placeholder="VD: Tự học Bệnh lý Móng (Ấn bản 3)">
+      </div>
+
+      <div class="form-group">
+        <label for="short_title">Tên ngắn trên thẻ (Card)</label>
+        <input type="text" id="short_title" name="short_title" value="<%= (app && app.short_title) || '' %>" placeholder="VD: Bệnh Lý Móng">
+      </div>
+
+      <div class="form-group">
+        <label for="slug">Đường dẫn (Slug)</label>
+        <input type="text" id="slug" name="slug" value="<%= (app && app.slug) || '' %>" placeholder="Tu dong tao tu ten neu de trong (vd: benh-ly-mong)">
+        <div class="form-hint">Chỉ dùng chữ thường không dấu, số và dấu gạch ngang.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="subtitle">Phụ đề ngắn</label>
+        <input type="text" id="subtitle" name="subtitle" value="<%= (app && app.subtitle) || '' %>" placeholder="VD: 13 chương · Lý thuyết, Slide, MCQ &amp; Spot Test">
+      </div>
+
+      <div class="form-group">
+        <label for="badge">Nhãn góc trên (Badge)</label>
+        <input type="text" id="badge" name="badge" value="<%= (app && app.badge) || '' %>" placeholder="VD: Da liễu · Nền tảng">
+      </div>
+
+      <div class="form-group">
+        <label for="accent">Màu nhấn viền thẻ</label>
+        <input type="color" id="accent" name="accent" value="<%= (app && app.accent) || '#0d7377' %>">
+      </div>
+
+      <div class="form-group">
+        <label for="level">Mức độ</label>
+        <select id="level" name="level">
+          <option value="co-ban" <%= (app && app.level === 'co-ban') ? 'selected' : '' %>>Cơ bản</option>
+          <option value="sau-dai-hoc" <%= (!app || app.level === 'sau-dai-hoc') ? 'selected' : '' %>>Sau đại học</option>
+          <option value="chuyen-sau" <%= (app && app.level === 'chuyen-sau') ? 'selected' : '' %>>Chuyên sâu</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="sort_order">Thứ tự sắp xếp (số nhỏ lên trước)</label>
+        <input type="number" id="sort_order" name="sort_order" value="<%= (app && app.sort_order !== undefined) ? app.sort_order : 10 %>">
+      </div>
+
+      <div class="form-group full">
+        <label for="stats">Thanh thống kê nhanh</label>
+        <input type="text" id="stats" name="stats" value="<%= (app && app.stats) || '' %>" placeholder="VD: 13 chương · 74 slide · 130 MCQ · 45 Spot Test · 250 Flashcards">
+      </div>
+
+      <div class="form-group full">
+        <label for="highlights">3 điểm nổi bật (mỗi dòng 1 ý)</label>
+        <textarea id="highlights" name="highlights" rows="3" placeholder="Đọc sách đủ ý kèm hình minh họa&#10;130 câu trắc nghiệm MCQ có giải thích chi tiết&#10;Lưu tiến độ tự động trên trình duyệt"><%= highlightsText %></textarea>
+      </div>
+
+      <div class="form-group full">
+        <label for="description">Mô tả chi tiết</label>
+        <textarea id="description" name="description" rows="3"><%= (app && app.description) || '' %></textarea>
+      </div>
+
+      <div class="form-group full">
+        <label for="keywords">Từ khóa tìm kiếm (hỗ trợ không dấu)</label>
+        <input type="text" id="keywords" name="keywords" value="<%= (app && app.keywords) || '' %>" placeholder="VD: mong nail da lieu mcq spot test">
+      </div>
+
+      <div class="form-group">
+        <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+          <input type="checkbox" name="is_published" value="1" style="width:auto;" <%= (!app || app.is_published) ? 'checked' : '' %>>
+          Công khai ngay trên trang học
+        </label>
+      </div>
+
+      <div class="form-group">
+        <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+          <input type="checkbox" name="is_featured" value="1" style="width:auto;" <%= (app && app.is_featured) ? 'checked' : '' %>>
+          Đánh dấu là App Nổi bật đầu trang chủ
+        </label>
+      </div>
+
+      <div class="form-group">
+        <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+          <input type="checkbox" name="is_paid" value="1" style="width:auto;" <%= (app && Number(app.is_paid) === 1) ? 'checked' : '' %>>
+          🔒 App thu phí mở khóa (chỉ áp dụng khi bật thu phí trong Đơn hàng &amp; Thu phí)
+        </label>
+      </div>
+
+      <div class="form-group">
+        <label for="price_vnd">Giá mở khóa riêng (VNĐ, để 0 dùng giá mặc định)</label>
+        <input type="number" id="price_vnd" name="price_vnd" min="0" step="1000" value="<%= (app && app.price_vnd !== undefined) ? app.price_vnd : 0 %>">
+      </div>
+    </div>
+
+    <div style="display:flex;gap:10px;margin-top:0.5rem;">
+      <button type="submit" class="btn btn-primary" style="padding:0.65rem 1.4rem;">
+        <%= isEdit ? '💾 Lưu thay đổi' : '⬆️ Tải lên & Xuất bản' %>
+      </button>
+      <a href="/admin/apps" class="btn btn-secondary">Hủy</a>
+    </div>
+  </form>
+</div>
+
+<script>
+  (function () {
+    var mode = document.getElementById('source_mode');
+    var uploadBox = document.getElementById('uploadBox');
+    var externalBox = document.getElementById('externalBox');
+    function syncMode() {
+      var isExt = mode.value === 'external';
+      uploadBox.style.display = isExt ? 'none' : 'block';
+      externalBox.style.display = isExt ? 'block' : 'none';
+    }
+    mode.addEventListener('change', syncMode);
+    syncMode();
+
+    var dz = document.getElementById('dropzone');
+    var input = document.getElementById('app_file');
+    var info = document.getElementById('fileChosen');
+    dz.addEventListener('click', function () { input.click(); });
+    dz.addEventListener('dragover', function (e) { e.preventDefault(); dz.classList.add('dragover'); });
+    dz.addEventListener('dragleave', function () { dz.classList.remove('dragover'); });
+    dz.addEventListener('drop', function (e) {
+      e.preventDefault();
+      dz.classList.remove('dragover');
+      if (e.dataTransfer.files && e.dataTransfer.files.length) {
+        input.files = e.dataTransfer.files;
+        info.textContent = 'Đã chọn: ' + e.dataTransfer.files[0].name;
+      }
+    });
+    input.addEventListener('change', function () {
+      if (input.files && input.files.length) {
+        info.textContent = 'Đã chọn: ' + input.files[0].name;
+      }
+    });
+  })();
+</script>
+
+<%- include('partials/layout-bottom') %>

@@ -1,0 +1,78 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>Quản lý Chuyên mục</h1>
+</div>
+
+<% if (flash) { %>
+  <div class="alert alert-<%= flash.type === 'error' ? 'error' : 'success' %>"><%= flash.message %></div>
+<% } %>
+
+<div class="card">
+  <h2>Thêm Chuyên mục mới</h2>
+  <form method="POST" action="/admin/categories/new">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="cat_name">Tên chuyên mục *</label>
+        <input type="text" id="cat_name" name="name" required placeholder="VD: Nhi khoa">
+      </div>
+      <div class="form-group">
+        <label for="cat_slug">Slug (tùy chọn)</label>
+        <input type="text" id="cat_slug" name="slug" placeholder="nhi-khoa">
+      </div>
+      <div class="form-group">
+        <label for="cat_accent">Màu chủ đạo</label>
+        <input type="color" id="cat_accent" name="accent" value="#0d7377">
+      </div>
+      <div class="form-group">
+        <label for="cat_sort">Thứ tự</label>
+        <input type="number" id="cat_sort" name="sort_order" value="10">
+      </div>
+      <div class="form-group full">
+        <label for="cat_hero">Mô tả ngắn đầu trang chuyên mục</label>
+        <input type="text" id="cat_hero" name="hero_subtitle" placeholder="Các ứng dụng tự học và ca lâm sàng...">
+      </div>
+    </div>
+    <button type="submit" class="btn btn-primary">+ Thêm chuyên mục</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2>Danh sách Chuyên mục (<%= categories.length %>)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Tên &amp; Màu</th><th>Slug</th><th>Số App</th><th>Thứ tự</th><th>Cập nhật</th><th>Xóa</th></tr>
+      </thead>
+      <tbody>
+        <% categories.forEach(c => { %>
+          <tr>
+            <form method="POST" action="/admin/categories/<%= c.id %>/edit">
+              <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+              <td>
+                <div style="display:flex;gap:6px;align-items:center;">
+                  <input type="color" name="accent" value="<%= c.accent || '#0d7377' %>" style="width:36px;height:32px;padding:2px;">
+                  <input type="text" name="name" value="<%= c.name %>" required style="padding:4px 8px;">
+                </div>
+                <input type="text" name="hero_subtitle" value="<%= c.hero_subtitle || '' %>" placeholder="Mô tả ngắn..." style="margin-top:4px;padding:4px 8px;width:100%;font-size:0.8rem;">
+              </td>
+              <td><code><%= c.slug %></code></td>
+              <td><strong><%= c.app_count || 0 %></strong></td>
+              <td><input type="number" name="sort_order" value="<%= c.sort_order || 0 %>" style="width:70px;padding:4px 8px;"></td>
+              <td><button type="submit" class="btn btn-primary btn-sm">Lưu</button></td>
+            </form>
+            <td>
+              <form method="POST" action="/admin/categories/<%= c.id %>/delete" style="margin:0;" onsubmit="return confirm('Xóa chuyên mục này? Các app bên trong sẽ chuyển sang chưa phân loại.');">
+                <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                <button type="submit" class="btn btn-danger btn-sm">Xóa</button>
+              </form>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<%- include('partials/layout-bottom') %>

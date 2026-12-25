@@ -1,0 +1,69 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>Cài đặt Website &amp; Bảo mật</h1>
+</div>
+
+<% if (flash) { %>
+  <div class="alert alert-<%= flash.type === 'error' ? 'error' : 'success' %>"><%= flash.message %></div>
+<% } %>
+
+<div class="card">
+  <h2>Thông tin hiển thị &amp; Giao diện</h2>
+  <form method="POST" action="/admin/settings">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="site_name">Tên Website</label>
+        <input type="text" id="site_name" name="site_name" value="<%= settings.site_name || 'Tự học BS' %>" required>
+      </div>
+      <div class="form-group">
+        <label for="site_tagline">Khẩu hiệu (Tagline)</label>
+        <input type="text" id="site_tagline" name="site_tagline" value="<%= settings.site_tagline || '' %>">
+      </div>
+      <div class="form-group full">
+        <label for="hero_title">Tiêu đề Hero Trang chủ</label>
+        <input type="text" id="hero_title" name="hero_title" value="<%= settings.hero_title || '' %>">
+      </div>
+      <div class="form-group full">
+        <label for="hero_description">Mô tả Hero Trang chủ</label>
+        <textarea id="hero_description" name="hero_description" rows="2"><%= settings.hero_description || '' %></textarea>
+      </div>
+      <div class="form-group full">
+        <label for="hero_notice">Dòng ghi chú nổi bật (hộp vàng mờ trên Hero)</label>
+        <input type="text" id="hero_notice" name="hero_notice" value="<%= settings.hero_notice || '' %>">
+      </div>
+      <div class="form-group full">
+        <label for="footer_notice">Lưu ý chân trang (Footer)</label>
+        <input type="text" id="footer_notice" name="footer_notice" value="<%= settings.footer_notice || '' %>">
+      </div>
+      <div class="form-group full">
+        <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+          <input type="checkbox" name="site_maintenance_mode" value="1" style="width:auto;" <%= settings.site_maintenance_mode === '1' ? 'checked' : '' %>>
+          🔒 Bật chế độ Tạm khóa website (chỉ quản trị viên xem được)
+        </label>
+      </div>
+    </div>
+    <button type="submit" class="btn btn-primary">💾 Lưu cài đặt</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2>Đổi mật khẩu Quản trị</h2>
+  <form method="POST" action="/admin/settings/password">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="current_password">Mật khẩu hiện tại</label>
+        <input type="password" id="current_password" name="current_password" required>
+      </div>
+      <div class="form-group">
+        <label for="new_password">Mật khẩu mới (tối thiểu 6 ký tự)</label>
+        <input type="password" id="new_password" name="new_password" minlength="6" required>
+      </div>
+    </div>
+    <button type="submit" class="btn btn-primary">🔑 Cập nhật mật khẩu</button>
+  </form>
+</div>
+
+<%- include('partials/layout-bottom') %>

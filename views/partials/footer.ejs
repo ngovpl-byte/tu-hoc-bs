@@ -1,0 +1,28 @@
+<%
+  const assetBase = typeof staticPrefix === 'string' ? staticPrefix : '/';
+  const isStaticMode = typeof isStatic !== 'undefined' && isStatic;
+  const siteName = (typeof settings !== 'undefined' && settings.site_name) ? settings.site_name : 'Tự học BS';
+  const footerNotice = (typeof settings !== 'undefined' && settings.footer_notice)
+    ? settings.footer_notice
+    : 'Nội dung và ứng dụng chỉ phục vụ mục đích học tập, ôn luyện kiến thức y khoa; không thay thế chẩn đoán hay quyết định điều trị lâm sàng.';
+  const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
+  const guideHref = isStaticMode ? `${assetBase}huong-dan/index.html` : '/huong-dan';
+%>
+  <footer id="footer">
+    <div class="wrapper-page footer-inner">
+      <div>
+        <div class="footer-copy">
+          &copy; <%= new Date().getFullYear() %> <%= siteName.toUpperCase() %> — CỔNG TỰ HỌC TƯƠNG TÁC
+        </div>
+        <p class="footer-notice"><%= footerNotice %></p>
+      </div>
+      <div class="footer-right">
+        <a href="<%= homeHref %>">Trang chủ</a> · <a href="<%= guideHref %>">Hướng dẫn</a>
+        <% if (!isStaticMode) { %> · <a href="/admin">Quản trị</a><% } %>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-top" title="Lên đầu trang" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">↑</button>
+</body>
+</html>

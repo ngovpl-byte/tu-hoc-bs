@@ -1,0 +1,79 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>Quản lý App học (<%= apps.length %>)</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <a href="/admin/apps/new" class="btn btn-primary">+ Upload App mới</a>
+    <form method="POST" action="/admin/export-static" style="margin:0;">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <button type="submit" class="btn btn-secondary">📦 Xuất bản Web Tĩnh</button>
+    </form>
+  </div>
+</div>
+
+<% if (flash) { %>
+  <div class="alert alert-<%= flash.type === 'error' ? 'error' : 'success' %>"><%= flash.message %></div>
+<% } %>
+
+<div class="card">
+  <% if (!apps.length) { %>
+    <p style="color:#64748b;">Chưa có ứng dụng nào. Hãy bấm <strong>+ Upload App mới</strong> để bắt đầu.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Ứng dụng</th>
+            <th>Chuyên mục</th>
+            <th>Gói / Dung lượng</th>
+            <th>Trạng thái</th>
+            <th>Lượt mở</th>
+            <th>Thao tác</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% apps.forEach(a => { %>
+            <tr>
+              <td>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:<%= a.accent || '#0d7377' %>;"></span>
+                  <strong><%= a.title %></strong>
+                </div>
+                <small style="color:#64748b;">Slug: <code><%= a.slug %></code> · Entry: <code><%= a.app_type === 'external' ? a.external_url : a.entry_file %></code></small>
+                <% if (a.is_featured) { %><span class="badge badge-amber" style="margin-left:6px;">Nổi bật</span><% } %>
+              </td>
+              <td><%= a.category_name || 'Chưa phân loại' %></td>
+              <td>
+                <span class="badge badge-purple"><%= a.app_type.toUpperCase() %></span>
+                <div style="font-size:0.78rem;color:#64748b;margin-top:2px;">
+                  <%= a.app_type === 'external' ? 'Link ngoài' : `${a.file_count || 1} file · ${formatBytes(a.file_size)}` %>
+                </div>
+              </td>
+              <td>
+                <form method="POST" action="/admin/apps/<%= a.id %>/toggle-publish" style="margin:0;">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                  <button type="submit" class="btn btn-sm <%= a.is_published ? 'btn-secondary' : 'btn-primary' %>" title="Bấm để đổi trạng thái">
+                    <%= a.is_published ? '✅ Công khai' : '🔒 Đang ẩn' %>
+                  </button>
+                </form>
+              </td>
+              <td><%= a.view_count || 0 %></td>
+              <td>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <a href="/hoc/<%= a.slug %>" target="_blank" class="btn btn-secondary btn-sm">Xem</a>
+                  <a href="/admin/apps/<%= a.id %>/edit" class="btn btn-primary btn-sm">Sửa</a>
+                  <form method="POST" action="/admin/apps/<%= a.id %>/delete" style="margin:0;" onsubmit="return confirm('Xóa ứng dụng và toàn bộ file trên đĩa?');">
+                    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                    <button type="submit" class="btn btn-danger btn-sm">Xóa</button>
+                  </form>
+                </div>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>
+
+<%- include('partials/layout-bottom') %>

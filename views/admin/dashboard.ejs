@@ -1,0 +1,89 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>Tổng quan Hệ thống</h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <a href="/admin/apps/new" class="btn btn-primary">+ Upload App mới</a>
+    <form method="POST" action="/admin/export-static" style="margin:0;">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <button type="submit" class="btn btn-secondary">📦 Xuất bản Web Tĩnh</button>
+    </form>
+  </div>
+</div>
+
+<% if (settings && settings.password_changed !== '1') { %>
+  <div class="alert alert-warning">
+    ⚠️ Bạn đang dùng mật khẩu quản trị mặc định (<code>tuhocbs2026</code>). Hãy vào <a href="/admin/settings">Cài đặt &amp; Mật khẩu</a> để đổi mật khẩu ngay nếu đưa web lên mạng.
+  </div>
+<% } %>
+
+<% if (flash) { %>
+  <div class="alert alert-<%= flash.type === 'error' ? 'error' : 'success' %>"><%= flash.message %></div>
+<% } %>
+
+<div class="stats-grid">
+  <div class="stat-card">
+    <div class="stat-label">Tổng số App học</div>
+    <div class="stat-value"><%= stats.totalApps %></div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Đang công khai</div>
+    <div class="stat-value"><%= stats.publishedApps %></div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Chuyên mục</div>
+    <div class="stat-value"><%= stats.totalCategories %></div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Tổng lượt mở học</div>
+    <div class="stat-value"><%= stats.totalViews %></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Thao tác nhanh &amp; Sao lưu</h2>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;">
+    <a href="/admin/apps/new" class="btn btn-primary">⬆️ Tải lên file .HTML hoặc gói .ZIP</a>
+    <a href="/admin/categories" class="btn btn-secondary">🗂️ Thêm / Sửa chuyên mục</a>
+    <a href="/admin/backup/json" class="btn btn-secondary">💾 Tải sao lưu JSON</a>
+    <a href="/admin/backup/sqlite" class="btn btn-secondary">🗄️ Tải database SQLite</a>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Ứng dụng mới cập nhật</h2>
+  <% if (!recentApps.length) { %>
+    <p style="color:#64748b;">Chưa có ứng dụng nào.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Tên ứng dụng</th><th>Chuyên mục</th><th>Loại</th><th>Trạng thái</th><th>Lượt học</th><th>Thao tác</th></tr>
+        </thead>
+        <tbody>
+          <% recentApps.forEach(a => { %>
+            <tr>
+              <td><strong><%= a.short_title || a.title %></strong><br><small style="color:#64748b;">/<%= a.slug %></small></td>
+              <td><%= a.category_name || '—' %></td>
+              <td><span class="badge badge-blue"><%= a.app_type.toUpperCase() %></span></td>
+              <td>
+                <% if (a.is_published) { %>
+                  <span class="badge badge-green">Công khai</span>
+                <% } else { %>
+                  <span class="badge badge-gray">Đang ẩn</span>
+                <% } %>
+              </td>
+              <td><%= a.view_count || 0 %></td>
+              <td>
+                <a href="/hoc/<%= a.slug %>" target="_blank" class="btn btn-secondary btn-sm">Xem</a>
+                <a href="/admin/apps/<%= a.id %>/edit" class="btn btn-primary btn-sm">Sửa</a>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>
+
+<%- include('partials/layout-bottom') %>

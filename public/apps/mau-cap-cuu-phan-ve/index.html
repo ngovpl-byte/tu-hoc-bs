@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xử trí Phản vệ Cấp cứu (Mẫu) — Tự học BS</title>
+  <style>
+    :root { --navy: #0f2942; --teal: #0d7377; --bg: #f4f7fa; --card: #fff; --border: #dbe4ec; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: var(--bg); color: #1e293b; line-height: 1.55; padding: 18px; }
+    .container { max-width: 960px; margin: 0 auto; }
+    .header { background: linear-gradient(135deg, var(--navy), var(--teal)); color: #fff; padding: 20px 24px; border-radius: 10px; margin-bottom: 16px; }
+    .header h1 { font-size: 1.4rem; margin-bottom: 4px; }
+    .header p { font-size: 0.9rem; opacity: 0.9; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .tab-btn { padding: 8px 16px; border: 1px solid var(--border); background: #fff; border-radius: 6px; font-weight: 600; cursor: pointer; color: var(--navy); }
+    .tab-btn.active { background: var(--teal); color: #fff; border-color: var(--teal); }
+    .panel { display: none; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+    .panel.active { display: block; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.9rem; }
+    th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+    th { background: #f1f5f9; color: var(--navy); }
+    .note { background: #fef3c7; border-left: 4px solid #d97706; padding: 10px 14px; border-radius: 4px; margin-top: 12px; font-size: 0.9rem; }
+    .fc-box { border: 2px solid var(--teal); border-radius: 10px; padding: 28px 20px; text-align: center; min-height: 170px; display: flex; flex-direction: column; justify-content: center; cursor: pointer; background: #f8fafc; margin-bottom: 12px; }
+    .fc-box h3 { color: var(--navy); margin-bottom: 8px; }
+    .fc-controls { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .btn { padding: 8px 14px; border: none; border-radius: 6px; background: var(--teal); color: #fff; font-weight: 600; cursor: pointer; }
+    .btn-sec { background: #e2e8f0; color: var(--navy); }
+    .q-card { border: 1px solid var(--border); border-radius: 8px; padding: 14px; margin-bottom: 12px; }
+    .q-title { font-weight: 700; margin-bottom: 8px; color: var(--navy); }
+    .opt { display: block; padding: 7px 10px; margin: 4px 0; border: 1px solid var(--border); border-radius: 6px; cursor: pointer; }
+    .opt.correct { background: #dcfce7; border-color: #16a34a; }
+    .opt.wrong { background: #fee2e2; border-color: #dc2626; }
+    .exp { margin-top: 8px; font-size: 0.86rem; color: #334155; background: #f8fafc; padding: 8px; border-radius: 5px; display: none; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>Xử trí Phản vệ Cấp cứu (Ứng dụng mẫu)</h1>
+    <p>Phân độ lâm sàng · Liều Adrenaline tiêm bắp · Flashcards &amp; Trắc nghiệm MCQ</p>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTab('summary', this)">1. Tóm tắt phác đồ</button>
+    <button class="tab-btn" onclick="showTab('flashcards', this)">2. Flashcards (6 thẻ)</button>
+    <button class="tab-btn" onclick="showTab('mcq', this)">3. Trắc nghiệm MCQ (5 câu)</button>
+  </div>
+
+  <div id="summary" class="panel active">
+    <h2 style="color:#0f2942;margin-bottom:8px;">Phân độ phản vệ &amp; Nguyên tắc xử trí ban đầu</h2>
+    <table>
+      <thead>
+        <tr><th>Mức độ</th><th>Biểu hiện chính</th><th>Xử trí Adrenaline ưu tiên</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Độ I (Nhẹ)</strong></td><td>Chỉ có triệu chứng da, tổ chức dưới da hoặc niêm mạc (mày đay, ngứa, phù mạch).</td><td>Theo dõi sát, kháng histamin / corticoid theo chỉ định; sẵn sàng Adrenaline.</td></tr>
+        <tr><td><strong>Độ II (Nặng)</strong></td><td>Có từ 2 biểu hiện ở nhiều cơ quan (da + khó thở/thở rít, đau bụng/nôn, tụt HA nhẹ...).</td><td><strong>Tiêm bắp (IM) Adrenaline 1mg/ml ngay</strong> ở mặt trước ngoài đùi.</td></tr>
+        <tr><td><strong>Độ III (Nguy kịch)</strong></td><td>Tắc nghẽn đường thở, co thắt phế quản nặng, trụy mạch, tụt huyết áp, rối loạn ý thức.</td><td><strong>Tiêm bắp (IM) Adrenaline ngay</strong>, nhắc lại mỗi 3–5 phút nếu chưa ổn; thiết lập đường truyền TM &amp; thở oxy.</td></tr>
+        <tr><td><strong>Độ IV (Ngừng tuần hoàn)</strong></td><td>Ngừng hô hấp, ngừng tuần hoàn.</td><td>Cấp cứu ngừng tuần hoàn (CPR) + Adrenaline tĩnh mạch theo phác đồ hồi sức.</td></tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <strong>Liều Adrenaline 1 mg/ml tiêm bắp (IM):</strong> Người lớn &amp; trẻ &gt; 30 kg: <strong>0,5 ml (0,5 mg)</strong>; trẻ 20–30 kg: <strong>0,3 ml</strong>; trẻ 10–20 kg: <strong>0,2–0,25 ml</strong>; trẻ &lt; 10 kg: <strong>0,1–0,2 ml</strong> (0,01 mg/kg).
+    </div>
+  </div>
+
+  <div id="flashcards" class="panel">
+    <div class="fc-box" onclick="flipCard()">
+      <div id="fc-side" style="font-size:0.78rem;color:#0d7377;font-weight:700;margin-bottom:6px;">MẶT TRƯỚC (Bấm để lật)</div>
+      <h3 id="fc-text"></h3>
+    </div>
+    <div class="fc-controls">
+      <button class="btn btn-sec" onclick="prevCard()">← Thẻ trước</button>
+      <span id="fc-counter" style="font-weight:700;color:#0f2942;">1 / 6</span>
+      <button class="btn" onclick="nextCard()">Thẻ tiếp →</button>
+    </div>
+  </div>
+
+  <div id="mcq" class="panel">
+    <div id="mcq-score" style="margin-bottom:12px;font-weight:700;color:#0d7377;"></div>
+    <div id="mcq-list"></div>
+  </div>
+</div>
+
+<script>
+  const CARDS = [
+    { q: 'Thuốc thiết yếu số 1 cần dùng ngay trong phản vệ độ II trở lên?', a: 'Adrenaline (Epinephrine) dung dịch 1 mg/ml tiêm bắp (IM) ngay lập tức.' },
+    { q: 'Vị trí tiêm bắp Adrenaline tối ưu?', a: 'Mặt trước ngoài cơ đùi (1/3 giữa đùi), hấp thu nhanh và ổn định nhất.' },
+    { q: 'Khoảng thời gian có thể tiêm nhắc lại Adrenaline tiêm bắp?', a: 'Mỗi 3–5 phút nếu huyết động hoặc hô hấp chưa cải thiện.' },
+    { q: 'Liều Adrenaline 1 mg/ml tiêm bắp ở người lớn?', a: '0,5 ml (tương đương 0,5 mg) mỗi lần tiêm bắp.' },
+    { q: 'Tư thế bệnh nhân tụt huyết áp do phản vệ?', a: 'Nằm ngửa đầu thấp, nâng cao hai chân (trừ khi khó thở nặng hoặc nôn nhiều).' },
+    { q: 'Thời gian theo dõi tối thiểu sau khi ổn định phản vệ?', a: 'Ít nhất 24 giờ vì nguy cơ phản vệ hai pha (biphasic reaction).' }
+  ];
+  let cardIdx = 0, flipped = false;
+  function renderCard() {
+    document.getElementById('fc-side').textContent = flipped ? 'ĐÁP ÁN' : 'CÂU HỎI (Bấm để lật)';
+    document.getElementById('fc-text').textContent = flipped ? CARDS[cardIdx].a : CARDS[cardIdx].q;
+    document.getElementById('fc-counter').textContent = (cardIdx + 1) + ' / ' + CARDS.length;
+  }
+  function flipCard() { flipped = !flipped; renderCard(); }
+  function prevCard() { cardIdx = (cardIdx - 1 + CARDS.length) % CARDS.length; flipped = false; renderCard(); }
+  function nextCard() { cardIdx = (cardIdx + 1) % CARDS.length; flipped = false; renderCard(); }
+  renderCard();
+
+  const MCQS = [
+    { q: 'Bệnh nhân sau tiêm kháng sinh xuất hiện nổi mày đay toàn thân kèm khó thở, khò khè và đau bụng quặn. Phân độ phản vệ là:', opts: ['Độ I', 'Độ II', 'Độ III', 'Độ IV'], ans: 1, exp: 'Có tổn thương da kèm triệu chứng hô hấp và tiêu hóa (từ 2 cơ quan trở lên) nhưng chưa trụy mạch hay tắc nghẽn đường thở nguy kịch → Độ II.' },
+    { q: 'Đường dùng ưu tiên hàng đầu của Adrenaline trong xử trí phản vệ độ II ban đầu là:', opts: ['Tiêm dưới da', 'Tiêm bắp mặt trước ngoài đùi', 'Uống', 'Khí dung đơn thuần'], ans: 1, exp: 'Tiêm bắp mặt trước ngoài đùi giúp đạt nồng độ đỉnh nhanh và an toàn hơn tiêm tĩnh mạch trực tiếp khi chưa có đường truyền.' },
+    { q: 'Liều Adrenaline 1 mg/ml tiêm bắp cho người lớn (60 kg) bị phản vệ độ II là:', opts: ['0,1 ml', '0,3 ml', '0,5 ml', '1,0 ml'], ans: 2, exp: 'Người lớn và trẻ > 30 kg dùng liều 0,5 ml dung dịch 1 mg/ml (0,5 mg) tiêm bắp.' },
+    { q: 'Nếu sau liều Adrenaline tiêm bắp đầu tiên 3–5 phút bệnh nhân vẫn khó thở và tụt huyết áp, xử trí tiếp theo là:', opts: ['Chờ thêm 30 phút', 'Tiêm nhắc lại Adrenaline tiêm bắp mỗi 3–5 phút', 'Chỉ dùng kháng histamin', 'Cho bệnh nhân ngồi dậy đi lại'], ans: 1, exp: 'Có thể tiêm nhắc lại Adrenaline tiêm bắp mỗi 3–5 phút kết hợp thở oxy và truyền dịch.' },
+    { q: 'Mục đích theo dõi bệnh nhân ít nhất 24 giờ sau khi hồi phục phản vệ là gì?', opts: ['Phát hiện phản vệ hai pha tái phát', 'Đợi hết ngứa hoàn toàn', 'Chỉ để làm xét nghiệm máu', 'Không cần theo dõi nếu hết khó thở'], ans: 0, exp: 'Phản vệ hai pha có thể xuất hiện lại sau vài giờ dù đã hết triệu chứng ban đầu.' }
+  ];
+  const STORAGE_KEY = 'tuhocbs_sample_anaphylaxis_v1';
+  let answers = {};
+  try { answers = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
+
+  function renderMcq() {
+    const list = document.getElementById('mcq-list');
+    list.innerHTML = '';
+    let correctCount = 0;
+    MCQS.forEach((item, idx) => {
+      const chosen = answers[idx];
+      if (chosen === item.ans) correctCount++;
+      const card = document.createElement('div');
+      card.className = 'q-card';
+      card.innerHTML = '<div class="q-title">Câu ' + (idx + 1) + ': ' + item.q + '</div>';
+      item.opts.forEach((opt, oIdx) => {
+        const label = document.createElement('label');
+        label.className = 'opt';
+        if (chosen !== undefined) {
+          if (oIdx === item.ans) label.classList.add('correct');
+          else if (oIdx === chosen) label.classList.add('wrong');
+        }
+        label.textContent = String.fromCharCode(65 + oIdx) + '. ' + opt;
+        label.onclick = () => {
+          answers[idx] = oIdx;
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(answers)); } catch (e) {}
+          renderMcq();
+        };
+        card.appendChild(label);
+      });
+      if (chosen !== undefined) {
+        const exp = document.createElement('div');
+        exp.className = 'exp';
+        exp.style.display = 'block';
+        exp.textContent = 'Giải thích: ' + item.exp;
+        card.appendChild(exp);
+      }
+      list.appendChild(card);
+    });
+    document.getElementById('mcq-score').textContent = 'Đã làm: ' + Object.keys(answers).length + '/' + MCQS.length + ' câu · Đúng: ' + correctCount + '/' + MCQS.length;
+  }
+  renderMcq();
+
+  function showTab(id, btn) {
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    btn.classList.add('active');
+  }
+</script>
+</body>
+</html>

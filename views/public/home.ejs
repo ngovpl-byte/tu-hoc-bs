@@ -1,0 +1,171 @@
+<%- include('../partials/header') %>
+<%
+  const assetBase = typeof staticPrefix === 'string' ? staticPrefix : '/';
+  const isStaticMode = typeof isStatic !== 'undefined' && isStatic;
+  const LEVEL_LABELS = { 'co-ban': 'Cơ bản', 'sau-dai-hoc': 'Sau đại học', 'chuyen-sau': 'Chuyên sâu' };
+  const heroTitle = (settings && settings.hero_title) ? settings.hero_title : 'Trung tâm Tự học Y khoa Tương tác';
+  const heroDesc = (settings && settings.hero_description) ? settings.hero_description : '';
+  const heroNotice = (settings && settings.hero_notice) ? settings.hero_notice : '';
+  const viewerHref = (slug) => isStaticMode ? `${assetBase}hoc/${slug}/index.html` : `/hoc/${slug}`;
+  const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
+%>
+
+<div class="wrapper-page" data-catalog-root>
+  <div class="tuhoc-hero">
+    <h1><%= heroTitle %></h1>
+    <% if (heroDesc) { %><p><%= heroDesc %></p><% } %>
+    <% if (heroNotice) { %><p class="tuhoc-hero-notice"><%= heroNotice %></p><% } %>
+    <div class="tuhoc-pills">
+      <span class="tuhoc-pill"><%= apps.length %> Ứng dụng tự học</span>
+      <span class="tuhoc-pill"><%= categories.length %> Chuyên mục</span>
+      <span class="tuhoc-pill">Chạy trực tiếp trên trình duyệt</span>
+      <span class="tuhoc-pill">Lưu tiến độ tự động</span>
+    </div>
+  </div>
+
+  <% if (featuredApp) { %>
+    <a href="<%= viewerHref(featuredApp.slug) %>" class="featured-banner" style="background: <%= featuredApp.accent || '#0f4c81' %>;">
+      <span>
+        <strong style="font-size:1.05rem;">Nổi bật: <%= featuredApp.title %></strong><br>
+        <span style="font-size:0.9rem;opacity:0.92;"><%= featuredApp.subtitle || featuredApp.stats %></span>
+      </span>
+      <span class="featured-banner-cta" style="color:<%= featuredApp.accent || '#0f4c81' %>;">Vào học ngay →</span>
+    </a>
+  <% } %>
+
+  <div class="catalog-toolbar" aria-label="Tìm kiếm và lọc ứng dụng học">
+    <div class="catalog-search-row">
+      <input type="search" class="catalog-search-input" data-catalog-search placeholder="Tìm nhanh ứng dụng, môn học, từ khóa (hỗ trợ tiếng Việt không dấu)..." aria-label="Tìm kiếm ứng dụng học">
+      <span class="catalog-count" data-catalog-count><%= apps.length %>/<%= apps.length %> ứng dụng</span>
+    </div>
+    <div class="catalog-filter-row" role="group" aria-label="Lọc theo chuyên mục">
+      <span class="catalog-filter-label">Chuyên mục:</span>
+      <button type="button" class="catalog-chip active" data-filter-topic="all" aria-pressed="true">Tất cả</button>
+      <% categories.forEach(cat => { %>
+        <button type="button" class="catalog-chip" data-filter-topic="<%= cat.slug %>" aria-pressed="false"><%= cat.name %></button>
+      <% }) %>
+    </div>
+    <div class="catalog-filter-row" role="group" aria-label="Lọc theo mức độ">
+      <span class="catalog-filter-label">Mức độ:</span>
+      <button type="button" class="catalog-chip active" data-filter-level="all" aria-pressed="true">Tất cả</button>
+      <button type="button" class="catalog-chip" data-filter-level="co-ban" aria-pressed="false">Cơ bản</button>
+      <button type="button" class="catalog-chip" data-filter-level="sau-dai-hoc" aria-pressed="false">Sau đại học</button>
+      <button type="button" class="catalog-chip" data-filter-level="chuyen-sau" aria-pressed="false">Chuyên sâu</button>
+    </div>
+  </div>
+
+  <% if (apps.length === 0) { %>
+    <div class="catalog-empty-state">
+      <p>Chưa có ứng dụng nào được công khai. <% if (!isStaticMode) { %>Hãy vào <a href="/admin/apps/new">Quản trị → Upload App mới</a> để tải lên ứng dụng đầu tiên.<% } %></p>
+    </div>
+  <% } %>
+
+  <%
+    categories.forEach(cat => {
+      const catApps = apps.filter(a => a.category_id === cat.id);
+      if (!catApps.length) return;
+  %>
+    <section data-catalog-section>
+      <div class="tuhoc-section-title">
+        <h2><a href="<%= catHref(cat.slug) %>" style="color:inherit;"><%= cat.name %></a></h2>
+        <span><%= catApps.length %> ứng dụng</span>
+      </div>
+      <div class="tuhoc-grid">
+        <% catApps.forEach(app => {
+          const levelKey = app.level || 'sau-dai-hoc';
+          const levelText = LEVEL_LABELS[levelKey] || 'Sau đại học';
+          const accent = app.accent || cat.accent || '#0d7377';
+        %>
+          <article class="tuhoc-card" style="border-top: 4px solid <%= accent %>;" data-catalog-item data-topics="<%= cat.slug %>" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') + ' ' + cat.name %>">
+            <span class="tuhoc-badge" style="background: <%= accent %>;"><%= app.badge || cat.name %></span>
+            <h3><%= app.short_title || app.title %></h3>
+            <% if (app.subtitle) { %><div class="tuhoc-subtitle"><%= app.subtitle %></div><% } %>
+            <div class="catalog-meta-tags">
+              <span class="catalog-tag catalog-tag-audience"><%= cat.name %></span>
+              <span class="catalog-tag catalog-tag-level"><%= levelText %></span>
+              <% if (typeof payCfg !== 'undefined' && payCfg && payCfg.paywallEnabled && Number(app.is_paid) === 1) { %>
+                <span class="catalog-tag" style="background:#fef3c7;color:#92400e;font-weight:700;">🔒 Mở khóa <%= app.effectivePriceFormatted || '' %></span>
+              <% } else { %>
+                <span class="catalog-tag catalog-tag-free">Miễn phí</span>
+              <% } %>
+            </div>
+            <% if (app.stats) { %><div class="tuhoc-stats"><%= app.stats %></div><% } %>
+            <% if (app.highlights && app.highlights.length) { %>
+              <ul class="tuhoc-list">
+                <% app.highlights.slice(0, 3).forEach(h => { %>
+                  <li><%= h %></li>
+                <% }) %>
+              </ul>
+            <% } %>
+            <% if (app.description) { %>
+              <details class="catalog-more">
+                <summary>Xem mô tả chi tiết</summary>
+                <p><%= app.description %></p>
+              </details>
+            <% } %>
+            <div class="tuhoc-actions">
+              <a href="<%= viewerHref(app.slug) %>" class="tuhoc-btn-primary" style="background: <%= accent %>;">Vào học ngay →</a>
+              <a href="<%= app.launchUrl %>" target="_blank" rel="noopener" class="tuhoc-btn-secondary">Toàn màn hình ↗</a>
+            </div>
+          </article>
+        <% }) %>
+      </div>
+    </section>
+  <% }) %>
+
+  <%
+    const uncategorized = apps.filter(a => !a.category_id);
+    if (uncategorized.length) {
+  %>
+    <section data-catalog-section>
+      <div class="tuhoc-section-title">
+        <h2>Ứng dụng khác</h2>
+        <span><%= uncategorized.length %> ứng dụng</span>
+      </div>
+      <div class="tuhoc-grid">
+        <% uncategorized.forEach(app => {
+          const levelKey = app.level || 'sau-dai-hoc';
+          const levelText = LEVEL_LABELS[levelKey] || 'Sau đại học';
+          const accent = app.accent || '#0d7377';
+        %>
+          <article class="tuhoc-card" style="border-top: 4px solid <%= accent %>;" data-catalog-item data-topics="other" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') %>">
+            <span class="tuhoc-badge" style="background: <%= accent %>;"><%= app.badge || 'Tự học' %></span>
+            <h3><%= app.short_title || app.title %></h3>
+            <% if (app.subtitle) { %><div class="tuhoc-subtitle"><%= app.subtitle %></div><% } %>
+            <div class="catalog-meta-tags">
+              <span class="catalog-tag catalog-tag-level"><%= levelText %></span>
+              <span class="catalog-tag catalog-tag-free">Miễn phí</span>
+            </div>
+            <% if (app.stats) { %><div class="tuhoc-stats"><%= app.stats %></div><% } %>
+            <% if (app.highlights && app.highlights.length) { %>
+              <ul class="tuhoc-list">
+                <% app.highlights.slice(0, 3).forEach(h => { %><li><%= h %></li><% }) %>
+              </ul>
+            <% } %>
+            <div class="tuhoc-actions">
+              <a href="<%= viewerHref(app.slug) %>" class="tuhoc-btn-primary" style="background: <%= accent %>;">Vào học ngay →</a>
+              <a href="<%= app.launchUrl %>" target="_blank" rel="noopener" class="tuhoc-btn-secondary">Toàn màn hình ↗</a>
+            </div>
+          </article>
+        <% }) %>
+      </div>
+    </section>
+  <% } %>
+
+  <div class="catalog-empty-state" data-catalog-empty hidden>
+    <p>Không tìm thấy ứng dụng phù hợp với từ khóa hoặc bộ lọc hiện tại.</p>
+    <button type="button" class="catalog-chip active" data-catalog-reset>Đặt lại bộ lọc</button>
+  </div>
+
+  <div class="tuhoc-footer-note">
+    <div>💡 <strong>Mẹo sử dụng:</strong> Trên điện thoại hoặc máy tính bảng, hãy bấm <em>Toàn màn hình ↗</em> hoặc nút <em>Chế độ tập trung</em> trong trang học để có không gian rộng rãi nhất.</div>
+    <% if (!isStaticMode) { %>
+      <a href="/admin/apps/new" style="padding:7px 12px;border:1px solid #0d7377;border-radius:5px;color:#0d7377;font-weight:600;text-decoration:none;white-space:nowrap;">+ Upload App mới</a>
+    <% } %>
+  </div>
+</div>
+
+<script src="<%= assetBase %>js/catalog-filter.js" defer></script>
+<div class="wrapper-page" style="margin-bottom:24px;"><div id="focusMusicDock"></div></div>
+<script src="<%= assetBase %>js/focus-music-player.js" defer></script>
+<%- include('../partials/footer') %>

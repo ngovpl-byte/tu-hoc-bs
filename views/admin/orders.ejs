@@ -1,0 +1,128 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>💰 Đơn hàng &amp; Cấu hình Thu phí VietQR</h1>
+</div>
+
+<% if (flash) { %>
+  <div class="alert alert-<%= flash.type === 'error' ? 'error' : 'success' %>"><%= flash.message %></div>
+<% } %>
+
+<div class="card">
+  <h2>🏦 Cấu hình VietQR &amp; Webhook tự động</h2>
+  <p style="font-size:0.86rem;color:#64748b;margin-bottom:12px;">
+    URL Webhook cho SePay / PayOS: <code><%= webhookUrl %></code> · Header: <code>Authorization: Apikey &lt;WEBHOOK_TOKEN&gt;</code>
+  </p>
+
+  <form method="POST" action="/admin/orders/settings">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div class="form-grid">
+      <div class="form-group">
+        <label>Mã ngân hàng VietQR (VD: MB, VCB, TCB, ACB, BIDV, TPB)</label>
+        <input type="text" name="payment_bank_code" value="<%= payCfg.bankCode %>" placeholder="MB">
+      </div>
+      <div class="form-group">
+        <label>Số tài khoản nhận tiền</label>
+        <input type="text" name="payment_account_no" value="<%= payCfg.accountNo %>" placeholder="0123456789">
+      </div>
+      <div class="form-group">
+        <label>Tên chủ tài khoản</label>
+        <input type="text" name="payment_account_name" value="<%= payCfg.accountName %>" placeholder="NGUYEN VAN A">
+      </div>
+      <div class="form-group">
+        <label>Giá mở khóa mặc định (VNĐ)</label>
+        <input type="number" name="app_price_default" min="1000" step="1000" value="<%= payCfg.appPriceDefault %>">
+      </div>
+      <div class="form-group full">
+        <label>Webhook Token (SePay / ngân hàng)</label>
+        <input type="text" name="payment_webhook_token" value="<%= payCfg.webhookToken %>" placeholder="Bấm nút tạo token ngẫu nhiên bên dưới">
+      </div>
+      <div class="form-group full">
+        <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+          <input type="checkbox" name="paywall_enabled" value="1" style="width:auto;" <%= payCfg.paywallEnabled ? 'checked' : '' %>>
+          <span>🔒 Bật thu phí mở khóa cho các app được đánh dấu thu phí</span>
+        </label>
+      </div>
+    </div>
+    <button type="submit" class="btn btn-primary">💾 Lưu cấu hình thu phí</button>
+  </form>
+
+  <form method="POST" action="/admin/orders/settings/gen-token" style="margin-top:10px;">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <button type="submit" class="btn btn-secondary">🔑 Tạo Webhook Token mới</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2>🎟 Tạo nhanh mã mở khóa thủ công</h2>
+  <form method="POST" action="/admin/orders/create-key">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div class="form-grid">
+      <div class="form-group">
+        <label>Chọn ứng dụng</label>
+        <select name="app_slug" required>
+          <% apps.forEach(a => { %>
+            <option value="<%= a.slug %>"><%= a.title %> (<%= Number(a.is_paid) === 1 ? 'Thu phí' : 'Miễn phí' %>)</option>
+          <% }) %>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Ghi chú / Liên hệ học viên (tùy chọn)</label>
+        <input type="text" name="customer_contact" placeholder="Email / SĐT / Tên lớp">
+      </div>
+    </div>
+    <button type="submit" class="btn btn-primary">+ Tạo mã mở khóa ngay</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2>Danh sách Đơn hàng (<%= orders.length %>)</h2>
+  <% if (!orders.length) { %>
+    <p style="color:#64748b;">Chưa có đơn hàng nào.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Mã đơn / Mở khóa</th><th>Ứng dụng</th><th>Số tiền</th><th>Liên hệ</th><th>Trạng thái</th><th>Thao tác</th></tr>
+        </thead>
+        <tbody>
+          <% orders.forEach(o => { %>
+            <tr>
+              <td><code><%= o.order_code %></code></td>
+              <td><%= o.app_title %><br><small style="color:#64748b;">/<%= o.app_slug %></small></td>
+              <td><strong><%= formatVnd(o.amount_vnd) %></strong></td>
+              <td><%= o.customer_contact || '—' %></td>
+              <td>
+                <% if (o.status === 'paid') { %>
+                  <span class="badge badge-green">Đã thanh toán</span>
+                <% } else if (o.status === 'cancelled') { %>
+                  <span class="badge badge-gray">Đã hủy</span>
+                <% } else { %>
+                  <span class="badge badge-amber">Chờ thanh toán</span>
+                <% } %>
+              </td>
+              <td>
+                <div style="display:flex;gap:6px;">
+                  <% if (o.status !== 'paid') { %>
+                    <form method="POST" action="/admin/orders/<%= o.id %>/approve" style="margin:0;">
+                      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                      <button type="submit" class="btn btn-primary btn-sm">Duyệt</button>
+                    </form>
+                  <% } %>
+                  <% if (o.status !== 'cancelled') { %>
+                    <form method="POST" action="/admin/orders/<%= o.id %>/cancel" style="margin:0;">
+                      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                      <button type="submit" class="btn btn-danger btn-sm">Hủy</button>
+                    </form>
+                  <% } %>
+                </div>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>
+
+<%- include('partials/layout-bottom') %>
