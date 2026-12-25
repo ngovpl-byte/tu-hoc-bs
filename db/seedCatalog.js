@@ -96,6 +96,22 @@ const SPECIALTIES = [
     hero_subtitle: 'Lộ trình 10 tuần làm trọn 1 đề tài nghiên cứu khoa học và Liệu pháp tế bào gốc Da liễu.',
     description: 'Thiết kế nghiên cứu, cỡ mẫu, thống kê Jamovi, viết IMRaD và y học tái tạo.',
     sort_order: 12
+  },
+  {
+    name: 'Ngoại Thần kinh',
+    slug: 'ngoai-than-kinh',
+    accent: '#1e3a8a',
+    hero_subtitle: 'Atlas Phẫu thuật Mở sọ (Thieme — Andreas Raabe): tư thế, đường mổ và giải phẫu vi phẫu.',
+    description: 'Kỹ thuật mở sọ, định vị mốc giải phẫu và tiếp cận tổn thương nội sọ an toàn.',
+    sort_order: 13
+  },
+  {
+    name: 'Tiếng Anh Y khoa',
+    slug: 'tieng-anh-y-khoa',
+    accent: '#4f46e5',
+    hero_subtitle: 'Tiếng Anh Y khoa Lâm sàng (Peter Gross & Daniel C. Baumgart): giao tiếp bệnh sử, khám và hồ sơ bệnh án.',
+    description: 'Rèn luyện thuật ngữ, hội thoại lâm sàng và đọc hiểu tài liệu y khoa tiếng Anh.',
+    sort_order: 14
   }
 ];
 
@@ -894,6 +910,260 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 10000,
     sort_order: 37
+  },
+
+  // === 12 APP MỚI TỪ BỘ SÁCH DỊCH RA LÒ ===
+  {
+    slug: 'craniotomy-atlas-raabe',
+    category_slug: 'ngoai-than-kinh',
+    title: 'Atlas Phẫu thuật Mở sọ (Thieme — Andreas Raabe)',
+    short_title: 'Atlas Mở sọ (Thieme)',
+    subtitle: 'The Craniotomy Atlas — Tư thế, đường rạch da, bộc lộ xương & bảo tồn mạch thần kinh',
+    badge: 'Ngoại Thần kinh · Thieme',
+    accent: '#1e3a8a',
+    level: 'chuyen-sau',
+    stats: '10 chương · 21 slide · 50 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 40 ảnh',
+    description: 'Atlas thực hành phẫu thuật mở sọ kinh điển của Thieme: nguyên tắc tư thế đầu, đường mở pterional, trán–thái dương, dưới chẩm, đường giữa và xử trí biến chứng xoang tĩnh mạch.',
+    highlights: [
+      '10 chương kỹ thuật mở sọ kèm 40 hình ảnh giải phẫu – phẫu thuật Thieme phóng to',
+      '50 câu MCQ chuẩn Sau đại học cân bằng đáp án & 14 ca Spot Test OSCE ẩn chú thích',
+      '21 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 44 Flashcards Anh–Việt'
+    ],
+    keywords: 'thieme craniotomy atlas raabe ngoai than kinh mo so pterional duoi cham',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 38
+  },
+  {
+    slug: 'handbook-drugs-intensive-care-paw',
+    category_slug: 'cap-cuu-hoi-suc',
+    title: 'Sổ tay Thuốc Hồi sức Tích cực A–Z (Paw 7e — 2025)',
+    short_title: 'Thuốc Hồi sức A–Z (Paw 7e)',
+    subtitle: 'Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed. (2025)',
+    badge: 'Hồi sức · Thuốc A–Z 2025',
+    accent: '#b91c1c',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 21 slide · 50 MCQ · 12 Spot Test · 10 Tự luận · 44 Flashcards · 20 ảnh',
+    description: 'Tra cứu nhanh thuốc hồi sức tích cực cập nhật 2025: vận mạch, an thần – giảm đau, kháng sinh ICU, chống đông, điều chỉnh liều suy thận/CRRT và tương kỵ đường truyền.',
+    highlights: [
+      '10 chuyên đề thuốc ICU A–Z kèm bảng pha truyền và hiệu chỉnh liều CRRT/ECMO',
+      '50 câu MCQ tình huống hồi sức cân bằng đáp án & 12 ca Spot Test bảng/lưu đồ',
+      '21 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 44 Flashcards Anh–Việt'
+    ],
+    keywords: 'handbook drugs intensive care paw 7e 2025 hoi suc tich cuc icu van mach crrt',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 39
+  },
+  {
+    slug: 'case-studies-emergency-medicine',
+    category_slug: 'cap-cuu-hoi-suc',
+    title: 'Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)',
+    short_title: 'Ca lâm sàng Cấp cứu (Jeanmonod)',
+    subtitle: 'Case Studies in Emergency Medicine — Chẩn đoán & xử trí tình huống cấp cứu thực chiến',
+    badge: 'Cấp cứu · Ca lâm sàng',
+    accent: '#dc2626',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 21 slide · 48 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 40 ảnh',
+    description: 'Hệ thống ca lâm sàng cấp cứu đa chuyên khoa: đau ngực cấp, khó thở, sốc nhiễm khuẩn, chấn thương sọ não, cấp cứu sản – nhi và ngộ độc cấp.',
+    highlights: [
+      '10 chuyên đề ca bệnh cấp cứu kèm 40 hình ảnh ECG, X-quang, CT và siêu âm gốc',
+      '48 câu MCQ lâm sàng cân bằng đáp án & 14 ca Spot Test OSCE ẩn chú thích',
+      '21 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 44 Flashcards Anh–Việt'
+    ],
+    keywords: 'case studies emergency medicine jeanmonod tomassi cap cuu ca lam sang ecg ct',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 40
+  },
+  {
+    slug: 'cutaneous-excisions-repairs-lee',
+    category_slug: 'da-lieu',
+    title: 'Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)',
+    short_title: 'Phẫu thuật & Tạo hình Da (Lee)',
+    subtitle: 'Color Atlas of Cutaneous Excisions and Repairs — Đường rạch, vạt da & ghép da',
+    badge: 'Da liễu · Phẫu thuật da',
+    accent: '#0d7377',
+    level: 'chuyen-sau',
+    stats: '10 chương · 20 slide · 49 MCQ · 15 Spot Test · 10 Tự luận · 43 Flashcards · 40 ảnh',
+    description: 'Atlas màu hướng dẫn từng bước phẫu thuật cắt bỏ tổn thương da và tạo hình đóng khuyết hổng: đường căng da RSTL, đóng trực tiếp, vạt trượt, vạt xoay, vạt chuyển vị và ghép da.',
+    highlights: [
+      '10 chương kỹ thuật phẫu thuật da kèm 40 ảnh minh họa phẫu thuật thực tế phóng to',
+      '49 câu MCQ ngoại khoa da liễu cân bằng đáp án & 15 ca Spot Test OSCE ẩn chú thích',
+      '20 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 43 Flashcards Anh–Việt'
+    ],
+    keywords: 'cutaneous excisions repairs ken lee neil swanson phau thuat da vat da rstl',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 41
+  },
+  {
+    slug: 'chemical-peels-deprez',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Giáo trình Peel Da Hóa học: Nông, Trung bình & Sâu (Philippe Deprez)',
+    short_title: 'Peel Da Hóa học (Deprez)',
+    subtitle: 'Textbook of Chemical Peels: Superficial, Medium and Deep Peels in Cosmetic Practice',
+    badge: 'Thẩm mỹ · Chemical Peels',
+    accent: '#6d28d9',
+    level: 'chuyen-sau',
+    stats: '9 chương · 19 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 41 Flashcards · 40 ảnh',
+    description: 'Kinh điển về thay da sinh học (peel hóa học): AHA, BHA, Jessner, TCA 15–50%, phenol, chuẩn bị da trước peel, điểm dừng lâm sàng (frosting) và xử trí tăng sắc tố sau viêm.',
+    highlights: [
+      '9 chương chuyên sâu từ peel nông đến trung bình/sâu kèm 40 ảnh lâm sàng gốc',
+      '48 câu MCQ chọn nồng độ, trung hòa & xử trí tai biến + 15 ca Spot Test OSCE',
+      '19 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 41 Flashcards Anh–Việt'
+    ],
+    keywords: 'chemical peels philippe deprez peel da hoa hoc tca aha bha jessner phenol frosting',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 42
+  },
+  {
+    slug: 'cosmetics-in-dermatology-draelos',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Mỹ phẩm & Dược mỹ phẩm trong Da liễu (Zoe Diana Draelos)',
+    short_title: 'Mỹ phẩm Da liễu (Draelos)',
+    subtitle: 'Cosmetics in Dermatology: A Problem-Based Approach — Thành phần, bào chế & tư vấn da bệnh lý',
+    badge: 'Thẩm mỹ · Dược mỹ phẩm',
+    accent: '#9333ea',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 20 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 40 Flashcards · 40 ảnh',
+    description: 'Tiếp cận theo vấn đề về mỹ phẩm và dược mỹ phẩm trong da liễu: làm sạch, dưỡng ẩm, chống nắng, trang điểm che khuyết điểm, sản phẩm cho da mụn, rosacea, da nhạy cảm và dị ứng mỹ phẩm.',
+    highlights: [
+      '10 chương ứng dụng dược mỹ phẩm trên từng tình trạng da kèm 40 hình ảnh minh họa',
+      '48 câu MCQ tư vấn sản phẩm & xử trí kích ứng + 15 ca Spot Test OSCE ẩn chú thích',
+      '20 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 40 Flashcards Anh–Việt'
+    ],
+    keywords: 'cosmetics dermatology zoe draelos duoc my pham duong am chong nang da nhay cam',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 43
+  },
+  {
+    slug: 'art-science-filler-injection-hong',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)',
+    short_title: 'Tiêm Filler Kỹ thuật Kẹp (Hong)',
+    subtitle: 'The Art and Science of Filler Injection: Based on Clinical Anatomy and the Pinch Technique',
+    badge: 'Thẩm mỹ · Filler Pinch Tech',
+    accent: '#0369a1',
+    level: 'chuyen-sau',
+    stats: '10 chương · 21 slide · 48 MCQ · 14 Spot Test · 10 Tự luận · 42 Flashcards · 40 ảnh',
+    description: 'Hướng dẫn tiêm chất làm đầy dựa trên giải phẫu phân lớp khuôn mặt và kỹ thuật kẹp da (Pinch Technique): vùng trán, thái dương, rãnh lệ, gò má, rãnh mũi má, môi và cằm.',
+    highlights: [
+      '10 chương kỹ thuật kẹp & giải phẫu mạch máu nguy hiểm kèm 40 ảnh giải phẫu – tiêm thật',
+      '48 câu MCQ định lớp tiêm & phòng tránh tắc mạch + 14 ca Spot Test OSCE',
+      '21 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 42 Flashcards Anh–Việt'
+    ],
+    keywords: 'art science filler injection giwoong hong pinch technique ky thuat kep giai phau',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 44
+  },
+  {
+    slug: 'illustrated-manual-injectable-fillers-sadick',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Cẩm nang Minh họa Tiêm Chất làm đầy (Neil S. Sadick)',
+    short_title: 'Cẩm nang Tiêm Filler (Sadick)',
+    subtitle: 'Illustrated Manual of Injectable Fillers — Chọn vật liệu, độ sâu tiêm & phối hợp liệu trình',
+    badge: 'Thẩm mỹ · Injectable Fillers',
+    accent: '#7c3aed',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 21 slide · 48 MCQ · 13 Spot Test · 10 Tự luận · 42 Flashcards · 35 ảnh',
+    description: 'Cẩm nang trực quan về các dòng chất làm đầy (HA, CaHA, PLLA, PMMA), đánh giá lão hóa thể tích, kỹ thuật kim nhọn/cannula và xử trí biến chứng thường gặp.',
+    highlights: [
+      '10 chương thực hành tiêm chất làm đầy kèm 35 hình ảnh minh họa lâm sàng',
+      '48 câu MCQ chọn filler, kim/cannula & xử trí tai biến + 13 ca Spot Test OSCE',
+      '21 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 42 Flashcards Anh–Việt'
+    ],
+    keywords: 'illustrated manual injectable fillers neil sadick ha caha plla cannula',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 45
+  },
+  {
+    slug: 'disorders-fat-cellulite-goldberg',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)',
+    short_title: 'Mô mỡ & Cellulite (Goldberg)',
+    subtitle: 'Disorders of Fat and Cellulite: Advances in Diagnosis and Treatment',
+    badge: 'Thẩm mỹ · Mô mỡ & Cellulite',
+    accent: '#be185d',
+    level: 'chuyen-sau',
+    stats: '10 chương · 21 slide · 48 MCQ · 14 Spot Test · 10 Tự luận · 42 Flashcards · 40 ảnh',
+    description: 'Chuyên khảo về sinh lý mô mỡ dưới da, phân độ cellulite, hủy mỡ lạnh (cryolipolysis), sóng siêu âm/RF, tiêm tan mỡ, cắt vách xơ (subcision) và tạo hình cơ thể không xâm lấn.',
+    highlights: [
+      '10 chương cơ chế & công nghệ điều trị mô mỡ – cellulite kèm 40 ảnh lâm sàng',
+      '48 câu MCQ chọn công nghệ & phòng ngừa biến chứng + 14 ca Spot Test OSCE',
+      '21 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 42 Flashcards Anh–Việt'
+    ],
+    keywords: 'disorders fat cellulite david goldberg huy mo lanh cryolipolysis subcision rf',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 46
+  },
+  {
+    slug: 'regenerative-medicine-aesthetic-khan',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Y học Tái tạo trong Thẩm mỹ: Tế bào gốc, SVF, PRP & PRF (Aamer Khan)',
+    short_title: 'Y học Tái tạo Thẩm mỹ (Khan)',
+    subtitle: 'Regenerative Medicine in Aesthetic Treatments: Stem Cells, SVF, PRP & PRF',
+    badge: 'Thẩm mỹ · PRP & Tái tạo',
+    accent: '#0f766e',
+    level: 'chuyen-sau',
+    stats: '10 chương · 21 slide · 50 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 40 ảnh',
+    description: 'Ứng dụng y học tái tạo trong thẩm mỹ: huyết tương giàu tiểu cầu (PRP), fibrin giàu tiểu cầu (PRF), phân đoạn mạch máu mô đệm (SVF), ghép mỡ tự thân và phục hồi nang tóc – sẹo.',
+    highlights: [
+      '10 chương quy trình tách chiết PRP/PRF/SVF & chỉ định lâm sàng kèm 40 ảnh gốc',
+      '50 câu MCQ cơ chế sinh học & kỹ thuật thực hành + 14 ca Spot Test OSCE',
+      '21 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 44 Flashcards Anh–Việt'
+    ],
+    keywords: 'regenerative medicine aesthetic aamer khan prp prf svf ghep mo te bao goc',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 47
+  },
+  {
+    slug: 'stem-cell-therapeutics-madan',
+    category_slug: 'nghien-cuu-khoa-hoc',
+    title: 'Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)',
+    short_title: 'Liệu pháp Tế bào gốc (Madan)',
+    subtitle: 'Stem Cell Therapeutics — Sinh học tế bào gốc, kỹ thuật mô & ứng dụng lâm sàng chuyển dịch',
+    badge: 'NCKH · Tế bào gốc',
+    accent: '#2563eb',
+    level: 'chuyen-sau',
+    stats: '11 chương · 20 slide · 49 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 40 ảnh',
+    description: 'Tổng quan chuyên sâu về tế bào gốc phôi, iPSC, tế bào gốc trung mô (MSC), exosome, vật liệu sinh học scaffold và ứng dụng điều trị bệnh lý tim mạch, thần kinh, miễn dịch & da liễu.',
+    highlights: [
+      '11 chương kết nối sinh học phân tử tế bào gốc với thử nghiệm lâm sàng kèm 40 ảnh',
+      '49 câu MCQ cơ chế, biệt hóa & an toàn sinh học + 14 ca Spot Test OSCE',
+      '20 Slide bài giảng, 10 câu Tự luận Rubric 10đ và 44 Flashcards Anh–Việt'
+    ],
+    keywords: 'stem cell therapeutics ayush madan ashique arora ipsc msc exosome y hoc tai tao',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 48
+  },
+  {
+    slug: 'medical-english-gross-baumgart',
+    category_slug: 'tieng-anh-y-khoa',
+    title: 'Tiếng Anh Y khoa Lâm sàng (Peter Gross & Daniel C. Baumgart)',
+    short_title: 'Tiếng Anh Y khoa (Gross)',
+    subtitle: 'Medical English — Giao tiếp bệnh sử, thăm khám lâm sàng & thuật ngữ chuyên ngành',
+    badge: 'Tiếng Anh Y khoa',
+    accent: '#4f46e5',
+    level: 'co-ban',
+    stats: '10 chương · 21 slide · 50 MCQ · 0 Spot Test · 10 Tự luận · 45 Flashcards · 0 ảnh',
+    description: 'Giáo trình thực hành tiếng Anh y khoa cho bác sĩ và sinh viên y: hỏi bệnh sử hệ thống, giải thích chẩn đoán – xét nghiệm cho bệnh nhân, trình bày ca bệnh và viết tóm tắt lâm sàng.',
+    highlights: [
+      '10 chuyên đề giao tiếp lâm sàng song ngữ Anh–Việt bám sát thực hành bệnh viện',
+      '50 câu MCQ cấu trúc câu, thuật ngữ & tình huống giao tiếp chuẩn y khoa',
+      '21 Slide bài giảng, 10 bài viết/tình huống Rubric 10đ và 45 Flashcards Anh–Việt'
+    ],
+    keywords: 'medical english peter gross baumgart tieng anh y khoa lam sang hoi benh su',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 49
   }
 ];
 

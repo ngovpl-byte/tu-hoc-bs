@@ -123,7 +123,7 @@
     var tgPaneHtml = cfg.telegramBotUsername
       ? '<p style="font-size:13px;color:#334155;margin:0 0 12px;">Mua mã trực tiếp qua Bot Telegram tự động — nhận mã mở khóa ngay sau khi thanh toán:</p>' +
         '<a href="' + botDeepApp + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0088cc;margin-bottom:8px;">🤖 Mua App này qua Bot (' + cfg.priceFormatted + ') ↗</a>' +
-        '<a href="' + botDeepAll + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0f4c81;">💎 Mua Combo 37 App qua Bot (' + cfg.comboPriceFormatted + ') ↗</a>'
+        '<a href="' + botDeepAll + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0f4c81;">💎 Mua Combo 49 App qua Bot (' + cfg.comboPriceFormatted + ') ↗</a>'
       : '<p style="font-size:13px;color:#475569;">Bot Telegram chưa được kích hoạt bởi quản trị viên. Vui lòng dùng tab <b>VietQR</b> hoặc vào trang <a href="/mua-sach-dich" target="_blank">Mua sách dịch</a>.</p>';
 
     backdrop.innerHTML =
@@ -139,7 +139,7 @@
       '  <div id="thbs-pane-qr">' +
       '    <div class="thbs-plan-row">' +
       '      <button type="button" class="thbs-plan-btn active" data-plan="single"><strong>App này</strong><br><span style="color:#0d7377;font-weight:700;">' + cfg.priceFormatted + '</span></button>' +
-      '      <button type="button" class="thbs-plan-btn" data-plan="combo"><strong>💎 Combo Toàn bộ 37 App</strong><br><span style="color:#6d28d9;font-weight:700;">' + cfg.comboPriceFormatted + '</span></button>' +
+      '      <button type="button" class="thbs-plan-btn" data-plan="combo"><strong>💎 Combo Toàn bộ 49 App</strong><br><span style="color:#6d28d9;font-weight:700;">' + cfg.comboPriceFormatted + '</span></button>' +
       '    </div>' +
       '    <input type="text" id="thbsModalContact" class="thbs-input" placeholder="Email hoặc Telegram nhận mã (tùy chọn)">' +
       '    <button type="button" id="thbsModalCreateQr" class="thbs-primary-btn">Tạo mã QR thanh toán</button>' +

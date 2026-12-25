@@ -78,7 +78,7 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
   let amountVnd = 0;
 
   if (slug === '*' || slug === 'all') {
-    appTitle = 'Combo Mở khóa Toàn bộ 37 Ứng dụng';
+    appTitle = 'Combo Mở khóa Toàn bộ 49 Ứng dụng';
     amountVnd = cfg.comboPriceVnd || 199000;
   } else {
     const app = await db.prepare('SELECT * FROM apps WHERE slug = ? AND is_published = 1').get(slug);
@@ -201,8 +201,8 @@ async function sendMainMenu(token, chatId, cfg, baseUrl) {
   return sendMessage(token, chatId, text, {
     reply_markup: {
       inline_keyboard: [
-        [{ text: '📚 Chọn theo 12 Chuyên ngành', callback_data: 'menu:specialties' }],
-        [{ text: `💎 Combo Toàn bộ 37 App (${formatVnd(cfg.comboPriceVnd)})`, callback_data: 'buy:*' }],
+        [{ text: '📚 Chọn theo 14 Chuyên ngành', callback_data: 'menu:specialties' }],
+        [{ text: `💎 Combo Toàn bộ 49 App (${formatVnd(cfg.comboPriceVnd)})`, callback_data: 'buy:*' }],
         [{ text: '🔑 Đơn hàng & Mã của tôi', callback_data: 'menu:orders' }],
         [{ text: '🌐 Mở Web Tự học BS', url: cleanBase }]
       ]
