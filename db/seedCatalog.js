@@ -112,6 +112,14 @@ const SPECIALTIES = [
     hero_subtitle: 'Tiếng Anh Y khoa Lâm sàng (Peter Gross & Daniel C. Baumgart): giao tiếp bệnh sử, khám và hồ sơ bệnh án.',
     description: 'Rèn luyện thuật ngữ, hội thoại lâm sàng và đọc hiểu tài liệu y khoa tiếng Anh.',
     sort_order: 14
+  },
+  {
+    name: 'Giải phẫu học',
+    slug: 'giai-phau-hoc',
+    accent: '#0f766e',
+    hero_subtitle: 'Atlas Màu Giải phẫu Đầu & Cổ (McMinn) và Giải phẫu Đầu & Cổ Netter 3e (Neil S. Norton).',
+    description: 'Hệ thống hóa giải phẫu định khu, mạch máu – thần kinh sọ não và ứng dụng phẫu thuật – nha khoa.',
+    sort_order: 15
   }
 ];
 
@@ -1164,6 +1172,48 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 10000,
     sort_order: 49
+  },
+  {
+    slug: 'mcminn-head-neck-anatomy',
+    category_slug: 'giai-phau-hoc',
+    title: 'Atlas Màu Giải phẫu Đầu & Cổ (McMinn — Logan & Reynolds)',
+    short_title: 'Atlas Đầu & Cổ (McMinn)',
+    subtitle: "McMinn's Color Atlas of Head and Neck Anatomy — Phẫu tích xác thật, hốc sọ & 12 dây sọ",
+    badge: 'Giải phẫu · McMinn Atlas',
+    accent: '#0f766e',
+    level: 'sau-dai-hoc',
+    stats: '11 chương · 24 slide · 50 MCQ · 15 Spot Test · 11 Tự luận · 46 Flashcards · 27 ảnh',
+    description: 'Atlas màu giải phẫu đầu cổ kinh điển của McMinn dựa trên ảnh phẫu tích xác thật: xương sọ, hố chân bướm khẩu cái, tam giác cổ, tuyến giáp, xoang hang, 12 đôi dây thần kinh sọ và gây tê nha khoa.',
+    highlights: [
+      '11 chương giải phẫu định khu đầu – cổ kèm ảnh phẫu tích thật & bảng đối chiếu lâm sàng',
+      '50 câu MCQ chuẩn Sau đại học cân bằng đáp án & 15 ca Spot Test OSCE ẩn chú thích',
+      '24 Slide bài giảng, 11 câu Tự luận Rubric 10đ và 46 Flashcards Anh–Việt'
+    ],
+    keywords: 'mcminn color atlas head neck anatomy giai phau dau co 12 day so tam giac co',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 50
+  },
+  {
+    slug: 'netter-head-neck-anatomy-norton',
+    category_slug: 'giai-phau-hoc',
+    title: 'Giải phẫu Đầu & Cổ Netter (Ấn bản 3 — Neil S. Norton)',
+    short_title: 'Giải phẫu Đầu & Cổ (Netter 3e)',
+    subtitle: "Netter's Head and Neck Anatomy for Dentistry, 3rd Edition",
+    badge: 'Giải phẫu · Netter 3e',
+    accent: '#0d7377',
+    level: 'sau-dai-hoc',
+    stats: '11 chương · 24 slide · 51 MCQ · 14 Spot Test · 11 Tự luận · 46 Flashcards · 40 ảnh',
+    description: 'Giáo trình Giải phẫu Đầu & Cổ Netter 3e: hộp sọ, cổ, hố thái dương – dưới thái dương, khớp thái dương hàm (TMJ), ổ mắt, mũi – xoang, khoang miệng, hầu – thanh quản và 12 dây thần kinh sọ.',
+    highlights: [
+      '11 chương minh họa Netter trực quan kèm 40 hình giải phẫu màu độ nét cao',
+      '51 câu MCQ lâm sàng cân bằng đáp án & 14 ca Spot Test OSCE ẩn chú thích',
+      '24 Slide bài giảng, 11 câu Tự luận Rubric 10đ và 46 Flashcards Anh–Việt'
+    ],
+    keywords: 'netter head neck anatomy norton 3e giai phau dau co tmj xoang hang day so',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 51
   }
 ];
 

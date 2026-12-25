@@ -103,10 +103,10 @@ async function run() {
     assert.strictEqual(healthRes.status, 200);
     const healthJson = await healthRes.json();
     assert.strictEqual(healthJson.ok, true);
-    assert.strictEqual(healthJson.appsCount, 49);
+    assert.strictEqual(healthJson.appsCount, 51);
 
-    console.log('2. Kiểm tra các trang công khai (14 chuyên ngành, 49 app, Telegram)...');
-    for (const p of ['/', '/chuyen-muc/noi-khoa', '/chuyen-muc/da-lieu', '/chuyen-muc/ngoai-than-kinh', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/laser-thiet-bi-nang-luong', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/medical-english-gross-baumgart/index.html', '/mua-sach-dich', '/huong-dan']) {
+    console.log('2. Kiểm tra các trang công khai (15 chuyên ngành, 51 app, Telegram)...');
+    for (const p of ['/', '/chuyen-muc/noi-khoa', '/chuyen-muc/da-lieu', '/chuyen-muc/ngoai-than-kinh', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/laser-thiet-bi-nang-luong', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-head-neck-anatomy-norton/index.html', '/mua-sach-dich', '/huong-dan']) {
       const r = await req(null, p);
       assert.strictEqual(r.status, 200, `Trang ${p} phải trả 200`);
       const text = await r.text();
@@ -115,8 +115,8 @@ async function run() {
       }
     }
     const homeHtml = await (await req(null, '/')).text();
-    assert.ok(homeHtml.includes('49 Ứng dụng tự học'));
-    assert.ok(homeHtml.includes('14 Chuyên ngành'));
+    assert.ok(homeHtml.includes('51 Ứng dụng tự học'));
+    assert.ok(homeHtml.includes('15 Chuyên ngành'));
     assert.ok(homeHtml.includes('Mua sách dịch'));
 
     console.log('3. Kiểm tra ẩn danh 100% toàn dự án & bộ lọc anonymizeText...');
