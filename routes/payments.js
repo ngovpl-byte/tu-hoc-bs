@@ -4,6 +4,7 @@ const express = require('express');
 const fs = require('fs');
 const path = require('path');
 const { getDb } = require('../db/database');
+const { remoteTracks } = require('../services/assetProxy');
 const {
   safeEqual,
   generateOrderCode,
@@ -150,20 +151,52 @@ function createPaymentsRouter() {
     }
   });
 
-  router.get('/music', (req, res) => {
+  function formatTrackTitle(filename) {
+    const base = String(filename || '').replace(/\.(mp3|ogg|wav)$/i, '');
+    if (/Calm-Piano-Rainy-Shibuya/i.test(base)) {
+      const p = (base.match(/P(\d+)/i) || [])[1];
+      return `🎹 Calm Piano · Rainy Shibuya${p ? ` (Phần ${p})` : ''}`;
+    }
+    if (/Cozy-Midnight-Lofi/i.test(base)) {
+      const p = (base.match(/P(\d+)/i) || [])[1];
+      return `🌙 Cozy Midnight Lofi · Quiet Study${p ? ` (Phần ${p})` : ''}`;
+    }
+    if (/Pomodoro-50-10-50/i.test(base)) {
+      const p = (base.match(/P(\d+)/i) || [])[1];
+      return `⏱ Focus Pomodoro 50/10${p ? ` (Phần ${p})` : ''}`;
+    }
+    return '🎵 ' + base.replace(/^\d+-/, '').replace(/[-_]+/g, ' ').trim();
+  }
+
+  router.get('/music', async (req, res) => {
     const musicDir = path.join(__dirname, '..', 'public', 'music');
-    let files = [];
+    const seen = new Set();
+    const tracks = [];
+
     if (fs.existsSync(musicDir)) {
-      files = fs.readdirSync(musicDir)
-        .filter((f) => /\.(mp3|ogg|wav)$/i.test(f))
-        .sort()
-        .map((f) => ({
-          title: f.replace(/\.(mp3|ogg|wav)$/i, '').replace(/[-_]+/g, ' '),
+      for (const f of fs.readdirSync(musicDir).filter((n) => /\.(mp3|ogg|wav)$/i.test(n)).sort()) {
+        seen.add(f);
+        tracks.push({
+          title: formatTrackTitle(f),
           file: `/music/${encodeURIComponent(f)}`,
           type: 'audio'
-        }));
+        });
+      }
     }
-    res.json({ tracks: files });
+
+    const remote = await remoteTracks();
+    for (const item of remote) {
+      const f = typeof item === 'string' ? item : item && item.file;
+      if (!f || seen.has(f)) continue;
+      seen.add(f);
+      tracks.push({
+        title: formatTrackTitle(f),
+        file: `/music/${encodeURIComponent(f)}`,
+        type: 'audio'
+      });
+    }
+
+    res.json({ tracks });
   });
 
   return router;

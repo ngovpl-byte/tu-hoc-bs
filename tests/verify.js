@@ -15,6 +15,8 @@ process.env.DB_PATH = TEST_DB;
 process.env.APPS_DIR = TEST_APPS;
 process.env.NODE_ENV = 'test';
 process.env.ADMIN_PASSWORD = 'test-pass-2026';
+process.env.TURSO_DATABASE_URL = '';
+process.env.TURSO_AUTH_TOKEN = '';
 
 // Chép 2 app cục bộ mẫu vào thư mục apps tạm
 for (const slug of ['acls', 'gia-lap-lam-sang']) {

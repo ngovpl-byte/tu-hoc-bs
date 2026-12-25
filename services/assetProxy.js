@@ -90,4 +90,23 @@ function assetProxy(prefix) {
   };
 }
 
-module.exports = { assetProxy, anonymizeText };
+let tracksCache = { at: 0, tracks: [] };
+async function remoteTracks() {
+  const base = (process.env.ASSETS_BASE || '').trim().replace(/\/+$/, '');
+  if (!base) return [];
+  if (Date.now() - tracksCache.at < 3600 * 1000 && tracksCache.tracks.length) {
+    return tracksCache.tracks;
+  }
+  try {
+    const r = await fetch(base + '/music/tracks.json', { signal: AbortSignal.timeout(10000) });
+    if (r.ok) {
+      const json = await r.json();
+      tracksCache = { at: Date.now(), tracks: Array.isArray(json.tracks) ? json.tracks : [] };
+    }
+  } catch (e) {
+    // Bỏ qua nếu không tải được tracks.json
+  }
+  return tracksCache.tracks;
+}
+
+module.exports = { assetProxy, anonymizeText, remoteTracks };
