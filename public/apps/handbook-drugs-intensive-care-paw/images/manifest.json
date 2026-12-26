@@ -1,38 +1,11 @@
 [
   {
-    "file": "img_002.jpg",
-    "width": 709,
-    "height": 1122,
-    "chapter": "1",
-    "figureCode": "Hình tr.15",
-    "caption": "Drugs: An A-Z Guide",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
-  },
-  {
     "file": "img_003.jpg",
     "width": 564,
     "height": 450,
     "chapter": "1",
     "figureCode": "Hình tr.20",
     "caption": "Time (hours) | Drugs: An A-Z Guide 7",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_004.jpg",
-    "width": 482,
-    "height": 320,
-    "chapter": "3",
-    "figureCode": "Hình tr.162",
-    "caption": "A blood level is taken after the first dose to determine subsequent dosing interval | Alternative nomograms have also been developed for 5 m",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_005.jpg",
-    "width": 709,
-    "height": 1122,
-    "chapter": "5",
-    "figureCode": "Hình tr.336",
-    "caption": "Short | Notes",
     "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
   },
   {
@@ -141,24 +114,6 @@
     "chapter": "7",
     "figureCode": "Hình tr.437",
     "caption": "ED",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_019.jpg",
-    "width": 709,
-    "height": 1122,
-    "chapter": "7",
-    "figureCode": "Hình tr.442",
-    "caption": "Appendices",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_020.jpg",
-    "width": 743,
-    "height": 349,
-    "chapter": "7",
-    "figureCode": "Hình tr.460",
-    "caption": "Change in clinical condition | Change to nutrition | Erepared by Dr Rob Shulman (Eharmacy), based on guideline from Eeter MacCallum Cancer C",
     "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
   }
 ]

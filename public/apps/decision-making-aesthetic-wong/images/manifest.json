@@ -1,14 +1,5 @@
 [
   {
-    "file": "img_002.jpg",
-    "width": 832,
-    "height": 1125,
-    "chapter": "1",
-    "figureCode": "Hình 1.1",
-    "caption": "Hình 1.1: Bảng câu hỏi đánh giá sở thích và kỳ vọng thẩm mỹ của bệnh nhân trước buổi tư vấn [tr.17]",
-    "source": "Nguồn: ©2021 Allergan; trích dẫn trong Chương 1"
-  },
-  {
     "file": "img_003.jpg",
     "width": 558,
     "height": 420,
@@ -295,15 +286,6 @@
     "figureCode": "Hình 10.7",
     "caption": "Hình 10.7: Ca lâm sàng 10.4 (nam, 29 tuổi): rụng tóc do androgen mức độ Norwood IV (trên) cải thiện mật độ tóc về Norwood III đỉnh sau 10 buổi liệu pháp kích thích yếu tố tăng trưởng GFIT (dưới) [tr.155]",
     "source": "Nguồn: Ca lâm sàng 10.4, Chương 10"
-  },
-  {
-    "file": "img_038.jpg",
-    "width": 482,
-    "height": 776,
-    "chapter": "11",
-    "figureCode": "Hình 11.2",
-    "caption": "Hình 11.2: Lưu đồ thuật toán ra quyết định điều trị cho bệnh nhân có kỳ vọng kết quả từ trung bình đến cao, kết hợp phẫu thuật SMAS với thủ thuật tái tạo [tr.161]",
-    "source": "Nguồn: GS Mehmet Veli Karaaltin và BS Adnan Erdem"
   },
   {
     "file": "img_039.jpg",
