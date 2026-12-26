@@ -1342,6 +1342,279 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 15000,
     sort_order: 57
+  },
+  {
+    slug: 'acne-scars-tosti',
+    category_slug: 'da-lieu',
+    title: 'Phân loại & Điều trị Sẹo Mụn (Tosti & De Padova)',
+    short_title: 'Sẹo Mụn (Tosti)',
+    subtitle: 'Acne Scars: Classification and Treatment — Lăn kim, cắt đáy, TCA CROSS, laser & tái tạo',
+    badge: 'Da liễu · Sẹo mụn',
+    accent: '#0d7377',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 20 slide · 40 MCQ · 14 Spot Test · 10 Tự luận · 32 Flashcards · 56 ảnh',
+    description: 'Giáo trình chuyên sâu phân loại sẹo mụn (ice-pick, boxcar, rolling, sẹo lồi) và phối hợp điều trị đa mô thức: cắt đáy sẹo, TCA CROSS, lăn kim, laser vi điểm, RF và chất làm đầy.',
+    highlights: [
+      '10 chương hệ thống hóa phân loại & phác đồ phối hợp từng loại sẹo mụn',
+      '40 câu MCQ cân bằng & 14 ca Spot Test hình ảnh lâm sàng ẩn chú thích',
+      '20 Slide bài giảng, 10 Tự luận Rubric 10đ và 32 Flashcards Anh–Việt'
+    ],
+    keywords: 'acne scars classification treatment tosti de padova seo mun cat day tca cross lan kim laser',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 58
+  },
+  {
+    slug: 'atlas-genital-dermoscopy-micali',
+    category_slug: 'nhiem-trung-sti',
+    title: 'Atlas Soi da Vùng Sinh dục (Micali & Lacarrubba)',
+    short_title: 'Dermoscopy Sinh dục (Micali)',
+    subtitle: 'Atlas of Genital Dermoscopy — Nhiễm trùng STI, tổn thương sắc tố & tiền ung thư sinh dục',
+    badge: 'STI · Genital Dermoscopy',
+    accent: '#be123c',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 20 slide · 40 MCQ · 14 Spot Test · 10 Tự luận · 32 Flashcards · 54 ảnh',
+    description: 'Atlas soi da (dermoscopy) chuyên biệt cho bệnh lý vùng sinh dục: sùi mào gà, giang mai, molluscum, lichen sclerosus, Zoon balanitis, tiền ung thư và u hắc tố.',
+    highlights: [
+      '10 chương chẩn đoán hình ảnh soi da vùng sinh dục nam & nữ',
+      '40 câu MCQ lâm sàng & 14 ca Spot Test dermoscopy chuẩn xác',
+      '20 Slide bài giảng, 10 Tự luận Rubric 10đ và 32 Flashcards Anh–Việt'
+    ],
+    keywords: 'atlas genital dermoscopy micali lacarrubba soi da sinh duc sti sui mao ga lichen sclerosus',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 59
+  },
+  {
+    slug: 'dermoscopy-essentials-soyer',
+    category_slug: 'da-lieu',
+    title: 'Soi da Cốt lõi — Dermoscopy: The Essentials (Soyer)',
+    short_title: 'Dermoscopy Cốt lõi (Soyer)',
+    subtitle: 'Dermoscopy: The Essentials — Quy tắc 2 bước, u hắc tố, BCC, SCC & da liễu tổng quát',
+    badge: 'Da liễu · Dermoscopy',
+    accent: '#0369a1',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 20 slide · 40 MCQ · 14 Spot Test · 10 Tự luận · 32 Flashcards · 56 ảnh',
+    description: 'Giáo trình kinh điển về soi da (dermoscopy) của H. Peter Soyer: thuật toán 2 bước, cấu trúc mạch máu, melanoma, ung thư biểu mô tế bào đáy/gai, dày sừng ánh sáng và bệnh da viêm.',
+    highlights: [
+      '10 chương nền tảng đến nâng cao về phân tích hình ảnh dermoscopy',
+      '40 câu MCQ chuẩn mực & 14 ca Spot Test soi da phân biệt lành – ác',
+      '20 Slide bài giảng, 10 Tự luận Rubric 10đ và 32 Flashcards Anh–Việt'
+    ],
+    keywords: 'dermoscopy essentials soyer soi da melanoma bcc scc thuat toan 2 buoc da lieu',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 60
+  },
+  {
+    slug: 'goodheart-same-site-ddx',
+    category_slug: 'da-lieu',
+    title: 'Chẩn đoán Phân biệt Da liễu Theo Vị trí (Goodheart)',
+    short_title: 'Chẩn đoán Da Theo Vị trí (Goodheart)',
+    subtitle: 'Goodheart’s Same-Site Differential Diagnosis — Tiếp cận nhanh theo vùng giải phẫu da',
+    badge: 'Da liễu · Chẩn đoán Phân biệt',
+    accent: '#0f766e',
+    level: 'chuyen-khoa',
+    stats: '10 chương · 22 slide · 44 MCQ · 10 Tự luận · 34 Flashcards',
+    description: 'Phương pháp chẩn đoán phân biệt nhanh các bệnh da liễu theo từng vị trí giải phẫu: da đầu, mặt, mi mắt, môi, thân mình, bàn tay, bàn chân, móng và vùng sinh dục kèm hướng điều trị.',
+    highlights: [
+      '10 chương hệ thống hóa bệnh da theo từng vùng cơ thể',
+      '44 câu MCQ tình huống chẩn đoán phân biệt & phác đồ điều trị',
+      '22 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'goodheart same site differential diagnosis chan doan phan biet da lieu theo vi tri',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 61
+  },
+  {
+    slug: 'aesthetic-mesotherapy-madhere',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Mesotherapy Thẩm mỹ & Tiêu mỡ Tiêm (Shirley Madhere)',
+    short_title: 'Mesotherapy & Tiêu mỡ (Madhere)',
+    subtitle: 'Aesthetic Mesotherapy and Injection Lipolysis — Dược lý, kỹ thuật tiêm & xử trí biến chứng',
+    badge: 'Thẩm mỹ · Mesotherapy',
+    accent: '#7c3aed',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 22 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    description: 'Hướng dẫn thực hành Mesotherapy thẩm mỹ và tiêm tiêu mỡ (PC/DC): cơ chế dược lý, lựa chọn hoạt chất, kỹ thuật tiêm vi điểm trẻ hóa – rụng tóc – cellulite và kiểm soát biến chứng.',
+    highlights: [
+      '10 chương lâm sàng Mesotherapy & Injection Lipolysis chuẩn hóa',
+      '44 câu MCQ & 14 ca Spot Test kỹ thuật – giải phẫu vùng tiêm',
+      '22 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'aesthetic mesotherapy injection lipolysis shirley madhere tiem meso tieu mo cellulite',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 62
+  },
+  {
+    slug: 'augmentation-fillers-sadick',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Chất làm đầy Tạo hình Nâng thể tích (Neil S. Sadick)',
+    short_title: 'Augmentation Fillers (Sadick)',
+    subtitle: 'Augmentation Fillers — Lựa chọn HA, CaHA, PLLA và kỹ thuật tạo hình từng vùng mặt',
+    badge: 'Thẩm mỹ · Augmentation Fillers',
+    accent: '#6d28d9',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 20 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    description: 'Giáo trình chuyên sâu về chất làm đầy tạo hình (Augmentation Fillers): đặc tính lưu biến học, kỹ thuật tiêm đa lớp phục hồi thể tích vùng má, thái dương, rãnh mũi má, môi và xử trí biến chứng.',
+    highlights: [
+      '10 chương thực hành tiêm tạo hình & trẻ hóa toàn khuôn mặt',
+      '44 câu MCQ & 14 ca Spot Test hình ảnh lâm sàng đối chiếu',
+      '20 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'augmentation fillers neil sadick chat lam day tao hinh ha caha plla tham my',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 63
+  },
+  {
+    slug: 'botulinum-toxin-guide-odderson',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Hướng dẫn Tiêm Botulinum Toxin (Odderson)',
+    short_title: 'Botox Injection Guide (Odderson)',
+    subtitle: 'Botulinum Toxin Injection Guide — Điểm mốc giải phẫu, liều đơn vị & kỹ thuật tiêm an toàn',
+    badge: 'Thẩm mỹ · Botulinum Toxin',
+    accent: '#4f46e5',
+    level: 'sau-dai-hoc',
+    stats: '9 chương · 20 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    description: 'Cẩm nang thực hành tiêm Botulinum Toxin: giải phẫu từng nhóm cơ mục tiêu, cách pha loãng, liều đơn vị chuẩn, vùng tránh tiêm ngừa sụp mí/bất đối xứng và ứng dụng điều trị tăng tiết mồ hôi.',
+    highlights: [
+      '9 chương bản đồ điểm tiêm & liều chuẩn từng nhóm cơ',
+      '44 câu MCQ & 14 ca Spot Test giải phẫu điểm tiêm',
+      '20 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'botulinum toxin injection guide odderson botox diem tiem lieu luong giai phau co',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 64
+  },
+  {
+    slug: 'non-surgical-rhinoplasty-bertossi',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Nâng mũi Không Phẫu thuật (Bertossi & Nocini)',
+    short_title: 'Nâng mũi Filler (Bertossi)',
+    subtitle: 'Non-Surgical Rhinoplasty — Giải phẫu mạch máu mũi, vùng nguy hiểm & kỹ thuật tiêm an toàn',
+    badge: 'Thẩm mỹ · Nâng mũi Nội khoa',
+    accent: '#9333ea',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 22 slide · 44 MCQ · 15 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    description: 'Chuyên khảo nâng mũi bằng chất làm đầy: giải phẫu mạch máu mũi và thông nối động mạch mắt, lớp tiêm sát màng xương/màng sụn an toàn, chỉnh gồ sống mũi – nâng đầu mũi và xử trí tắc mạch cấp cứu.',
+    highlights: [
+      '10 chương chuyên sâu giải phẫu mạch máu mũi & kỹ thuật tiêm an toàn',
+      '44 câu MCQ & 15 ca Spot Test hình ảnh giải phẫu – lâm sàng',
+      '22 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'non surgical rhinoplasty dario bertossi nang mui khong phau thuat filler mui tac mach',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 65
+  },
+  {
+    slug: 'male-patient-aesthetic-de-maio',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Thẩm mỹ Nội khoa ở Nam giới (De Maio & Rzany)',
+    short_title: 'Thẩm mỹ Nam giới (De Maio)',
+    subtitle: 'The Male Patient in Aesthetic Medicine — Tỷ lệ vàng nam tính, đường hàm, cằm & trẻ hóa nam',
+    badge: 'Thẩm mỹ · Nam giới',
+    accent: '#1d4ed8',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 22 slide · 44 MCQ · 15 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    description: 'Hướng dẫn tiếp cận thẩm mỹ riêng biệt cho bệnh nhân nam từ Mauricio de Maio & Berthold Rzany: tránh nữ tính hóa khuôn mặt, tạo đường hàm góc cạnh, tiêm Botulinum/Filler theo giải phẫu nam giới.',
+    highlights: [
+      '12 chương phân tích cấu trúc khuôn mặt nam giới & phác đồ tiêm chuẩn',
+      '44 câu MCQ & 15 ca Spot Test hình ảnh lâm sàng nam giới',
+      '22 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'male patient aesthetic medicine mauricio de maio rzany tham my nam gioi duong ham filler botox',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 66
+  },
+  {
+    slug: 'minimally-invasive-aesthetic-council',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (M. Laurin Council)',
+    short_title: 'Thẩm mỹ Xâm lấn Tối thiểu',
+    subtitle: 'Guide to Minimally Invasive Aesthetic Procedures — Peel, laser, căng chỉ, filler & botox',
+    badge: 'Thẩm mỹ · Thủ thuật Tổng hợp',
+    accent: '#0d9488',
+    level: 'sau-dai-hoc',
+    stats: '11 chương · 22 slide · 44 MCQ · 15 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    description: 'Cẩm nang thực hành tổng hợp các thủ thuật thẩm mỹ ít xâm lấn: peel da hóa học, độc tố Botulinum, chất làm đầy, laser – ánh sáng, lăn kim, PRP và xử trí tai biến thường gặp.',
+    highlights: [
+      '11 chương bao quát toàn bộ thủ thuật thẩm mỹ nội khoa hiện đại',
+      '44 câu MCQ & 15 ca Spot Test hình ảnh thực hành lâm sàng',
+      '22 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'minimally invasive aesthetic procedures laurin council tham my xam lan toi thieu peel laser filler',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 67
+  },
+  {
+    slug: 'orthopaedic-injection-saunders',
+    category_slug: 'noi-khoa',
+    title: 'Kỹ thuật Tiêm Khớp & Y học Thể thao (Saunders 3e)',
+    short_title: 'Tiêm Khớp & Thể thao (Saunders)',
+    subtitle: 'Injection Techniques in Orthopaedics and Sports Medicine — Mốc giải phẫu, đường tiêm & vô khuẩn',
+    badge: 'Nội khoa · Cơ Xương Khớp',
+    accent: '#0369a1',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 22 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 53 ảnh',
+    description: 'Cẩm nang thực hành tiêm khớp và mô mềm (ấn bản 3 — Stephanie Saunders): nguyên tắc vô khuẩn, liều corticosteroid/gây tê, mốc giải phẫu và đường kim chuẩn cho khớp vai, khuỷu, cổ tay, háng, gối và cổ chân.',
+    highlights: [
+      '10 chương chi tiết mốc giải phẫu & kỹ thuật tiêm khớp ngoại biên – cột sống',
+      '44 câu MCQ & 14 ca Spot Test xác định đường vào khớp an toàn',
+      '22 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'injection techniques orthopaedics sports medicine saunders tiem khop co xuong khop vai goi co tay',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 68
+  },
+  {
+    slug: 'medical-student-survival-skills',
+    category_slug: 'noi-khoa',
+    title: 'Kỹ năng Khai thác Bệnh sử & Giao tiếp Lâm sàng',
+    short_title: 'Khai thác Bệnh sử & Giao tiếp',
+    subtitle: 'Medical Student Survival Skills: History Taking and Communication Skills — Khám bệnh & OSCE',
+    badge: 'Nội khoa · Kỹ năng Lâm sàng',
+    accent: '#0f766e',
+    level: 'co-ban',
+    stats: '10 chương · 20 slide · 44 MCQ · 10 Tự luận · 36 Flashcards',
+    description: 'Cẩm nang kỹ năng lâm sàng cốt lõi cho sinh viên y khoa và bác sĩ trẻ: cấu trúc hỏi bệnh sử SOCRATES, giao tiếp bệnh nhân khó, thông báo tin xấu SPIKES, khai thác tiền sử và trình bày bệnh án OSCE.',
+    highlights: [
+      '10 chương hệ thống hóa quy trình hỏi bệnh & giao tiếp chuẩn OSCE',
+      '44 câu MCQ tình huống giao tiếp – khai thác triệu chứng lâm sàng',
+      '20 Slide bài giảng, 10 Tự luận Rubric 10đ và 36 Flashcards Anh–Việt'
+    ],
+    keywords: 'medical student survival skills history taking communication skills khai thac benh su giao tiep osce',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 69
+  },
+  {
+    slug: 'oxford-english-medicine-1-mccarter',
+    category_slug: 'tieng-anh-y-khoa',
+    title: 'Tiếng Anh Chuyên ngành Y khoa Oxford 1 (Sam McCarter)',
+    short_title: 'Oxford English Medicine 1',
+    subtitle: 'Oxford English for Careers: Medicine 1 — Thuật ngữ, giao tiếp bệnh viện & bệnh án song ngữ',
+    badge: 'Tiếng Anh Bác sĩ · Oxford',
+    accent: '#4f46e5',
+    level: 'co-ban',
+    stats: '12 chương · 20 slide · 48 MCQ · 1 Spot Test · 10 Tự luận · 36 Flashcards',
+    description: 'Giáo trình Tiếng Anh Y khoa chuẩn Oxford của Sam McCarter (song ngữ Anh–Việt): làm việc tại bệnh viện, khai thác triệu chứng, kê đơn thuốc, giao tiếp đồng nghiệp, cấp cứu và đọc hiểu hồ sơ y khoa.',
+    highlights: [
+      '12 chuyên đề Tiếng Anh lâm sàng Oxford (song ngữ Anh–Việt rõ ràng)',
+      '48 câu MCQ từ vựng – ngữ cảnh giao tiếp bệnh viện chuẩn xác',
+      '20 Slide bài giảng, 10 Tự luận Rubric 10đ và 36 Flashcards thuật ngữ'
+    ],
+    keywords: 'oxford english for careers medicine 1 sam mccarter tieng anh y khoa bac si giao tiep benh vien',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 70
   }
 ];
 

@@ -13,6 +13,7 @@ APPS_DIR = Path(r"e:\kiem tien\tu-hoc-bs\public\apps")
 ENGLISH_APPS = {
     "medical-english-gross-baumgart",
     "test-your-vocabulary-medicine-collin",
+    "oxford-english-medicine-1-mccarter",
 }
 
 DATA_VARS = [
