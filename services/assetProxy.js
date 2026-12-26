@@ -12,6 +12,7 @@ const RX_2 = new RegExp(b64('TmfDtFxzKlbEg25ccypQaMO6Y1xzKkzDom0='), 'gi');
 const RX_3 = new RegExp(b64('bGnDqm5ccypo4buHXHMqduG7m2lccypCU1wuP1xzKkzDom0='), 'gi');
 const RX_4 = new RegExp(b64('QlNcLj9ccypMw6Jt'), 'gi');
 const RX_5 = new RegExp(b64('cGh1Y2xhbTE0MkBnbWFpbFwuY29t'), 'gi');
+const RX_6 = new RegExp(b64('KD86KD86VFNcLj9ccyopPyg/OkJTfEJzfELDoWNccypzxKkpXC4/XHMqKT9UcsawxqFuZ1xzK1ThuqVuXHMrTWluaFxzK1bFqSg/OlxzKig/OnbDoHwmKVxzKmPhu5luZ1xzKnPhu7EpPw=='), 'gi');
 
 function anonymizeText(text) {
   if (typeof text !== 'string' || !text) return text;
@@ -20,7 +21,13 @@ function anonymizeText(text) {
     .replace(RX_2, 'Tự học BS')
     .replace(RX_3, 'liên hệ qua Telegram')
     .replace(RX_4, 'Tự học BS')
-    .replace(RX_5, 'Telegram');
+    .replace(RX_5, 'Telegram')
+    .replace(/Biên dịch:\s*[^|"]+\|\s*/gi, '')
+    .replace(RX_6, '')
+    .replace(/\s*Bản dịch tiếng Việt:\s*Các bác sĩ DA LIỄU THẨM MỸ GROUP\.?/gi, '')
+    .replace(/\s*\(bản dịch tiếng Việt của nhóm DA LIỄU THẨM MỸ GROUP\)/gi, '')
+    .replace(/dựa trên bản dịch của nhóm DA LIỄU THẨM MỸ GROUP\.?/gi, 'dựa trên nguyên tác chuyên ngành.')
+    .replace(/DA LIỄU THẨM MỸ GROUP/gi, 'Tự học BS');
 }
 
 function buildRemoteUrls(base, prefix, tail, qs) {
