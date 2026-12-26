@@ -67,8 +67,10 @@ async function createApp() {
 
   app.use('/apps', express.static(appsRoot, {
     setHeaders: (res, filePath) => {
-      if (filePath.endsWith('.html') || filePath.endsWith('.htm')) {
-        res.setHeader('Cache-Control', 'no-cache');
+      const ext = path.extname(filePath).toLowerCase();
+      if (ext === '.html' || ext === '.htm' || ext === '.js' || ext === '.json') {
+        res.setHeader('Cache-Control', 'no-store, private');
+        res.setHeader('Vary', 'Cookie');
       } else {
         res.setHeader('Cache-Control', 'public, max-age=86400');
       }

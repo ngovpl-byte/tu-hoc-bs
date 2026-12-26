@@ -148,7 +148,7 @@ function gateStudySuiteJs(code, ratio, percent) {
     }
   }
 
-  const parts = [];
+  const parts = ['window.__THBS_SERVER_GATED__ = true;'];
   for (const [k, v] of Object.entries(win)) {
     parts.push(`window[${JSON.stringify(k)}] = ${JSON.stringify(v)};`);
   }
@@ -254,13 +254,18 @@ async function gateJsonData(slug, relPath, rawText, ratio, percent, appsRoot) {
 function injectPreviewGateScript(html, config) {
   const safeJson = JSON.stringify(config).replace(/</g, '\\u003c');
   const snippet = `<script>window.__THBS_PREVIEW__=${safeJson};</script><script src="/js/paywall-preview-gate.js?v=1"></script>`;
-  if (/<head[^>]*>/i.test(html)) {
-    return html.replace(/<head[^>]*>/i, (m) => `${m}\n${snippet}`);
+  // Force fresh fetch of data/*.js in preview mode so 7-day cached unlocked copies are bypassed
+  const bustedHtml = html.replace(
+    /(<script[^>]+src=["'](?:\.?\/)?data\/[^"'?]+\.js)(?:\?[^"']*)?(["'])/gi,
+    `$1?thbs_preview=${encodeURIComponent(String(config.percent || 30))}$2`
+  );
+  if (/<head[^>]*>/i.test(bustedHtml)) {
+    return bustedHtml.replace(/<head[^>]*>/i, (m) => `${m}\n${snippet}`);
   }
-  if (/<\/head>/i.test(html)) {
-    return html.replace(/<\/head>/i, `${snippet}\n</head>`);
+  if (/<\/head>/i.test(bustedHtml)) {
+    return bustedHtml.replace(/<\/head>/i, `${snippet}\n</head>`);
   }
-  return `${snippet}\n${html}`;
+  return `${snippet}\n${bustedHtml}`;
 }
 
 function createPreviewGateMiddleware(db, appsRoot) {

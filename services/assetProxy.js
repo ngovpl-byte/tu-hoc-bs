@@ -75,8 +75,13 @@ function assetProxy(prefix) {
           const v = r.headers.get(h);
           if (v) res.setHeader(h, v);
         }
-        const isHtml = ct.includes('text/html');
-        res.setHeader('Cache-Control', isHtml ? 'no-cache' : 'public, max-age=604800');
+        const isHtmlOrData = /text\/html|javascript|application\/json/i.test(ct) || /\.(html?|js|json)$/i.test(tail);
+        if (isHtmlOrData) {
+          res.setHeader('Cache-Control', 'no-store, private');
+          res.setHeader('Vary', 'Cookie');
+        } else {
+          res.setHeader('Cache-Control', 'public, max-age=604800');
+        }
 
         if (req.method === 'HEAD' || !r.body) return res.end();
 

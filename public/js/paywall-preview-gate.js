@@ -23,7 +23,7 @@
 
   // 2. Intercept embedded inline globals (e.g. 100-ca-lam-sang-da-lieu, chat-lam-day-filler)
   function gateArray(key, arr) {
-    if (!Array.isArray(arr) || arr.__thbsGated) return arr;
+    if (window.__THBS_SERVER_GATED__ || !Array.isArray(arr) || arr.__thbsGated) return arr;
     var limit = Math.max(1, Math.ceil(arr.length * ratio));
     if (key === 'BOOK_CHAPTERS') {
       var out = arr.map(function (ch, idx) {
@@ -347,6 +347,13 @@
       e.preventDefault();
       e.stopImmediatePropagation();
       openUnlockModal('Mục này thuộc phần trả phí sau ' + percent + '% học thử miễn phí.');
+      return;
+    }
+    var itemEl = e.target && e.target.closest ? e.target.closest('button, li, a, .ch-item, .chapter-item, .nav-item') : null;
+    if (itemEl && !itemEl.closest('#thbs-preview-bar, #thbs-unlock-backdrop') && (itemEl.textContent || '').indexOf('🔒') !== -1) {
+      setTimeout(function () {
+        openUnlockModal('Chương này thuộc phần trả phí sau ' + percent + '% học thử miễn phí. Mua mã để mở khóa toàn bộ 100%.');
+      }, 60);
     }
   }, true);
 
