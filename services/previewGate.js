@@ -73,7 +73,7 @@ async function loadAppResource(appsRoot, slug, relPath) {
 
 function gateStudySuiteJs(code, ratio, percent) {
   const ctx = { window: {} };
-  vm.runInNewContext(code, ctx, { timeout: 1500 });
+  vm.runInNewContext(code, ctx, { timeout: 5000 });
 
   const counts = {};
   const win = ctx.window || {};
