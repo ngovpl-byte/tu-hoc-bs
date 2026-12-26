@@ -1,0 +1,709 @@
+{
+  "round": 2,
+  "apps_checked": 35,
+  "apps_passing": 35,
+  "apps_failing": 0,
+  "total_issues": 0,
+  "results": [
+    {
+      "slug": "acls",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "art-science-filler-injection-hong",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "baltazar-hampton-ecg",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "botulinum-toxin-facial-harmony-flavio",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "cap-cuu-115",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "case-files-family-medicine",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "case-files-internal-medicine",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "case-studies-emergency-medicine",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "chemical-peels-deprez",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "cosmetic-skin-of-color-alexis",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "cosmetics-in-dermatology-draelos",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "craniotomy-atlas-raabe",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "cutaneous-excisions-repairs-lee",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "decision-making-aesthetic-wong",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "dermatology-board-review-jain",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "disorders-fat-cellulite-goldberg",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "filler-complications-van-loghem",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "first-aid-emergency-medicine-3e",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "gia-lap-lam-sang",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "handbook-drugs-intensive-care-paw",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "illustrated-anatomy-head-neck-fehrenbach",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "illustrated-manual-injectable-fillers-sadick",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "lasers-lights-energy-tanzi",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "mcminn-head-neck-anatomy",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "medical-english-gross-baumgart",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "netter-atlas-human-anatomy",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "netter-head-neck-anatomy-norton",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "pbl-dermatology-chandy",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "regenerative-medicine-aesthetic-khan",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "sobotta-head-neck-neuroanatomy-16e",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "stem-cell-dermatology-ashique",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "stem-cell-therapeutics-madan",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "sti-clinic-pro",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "test-your-vocabulary-medicine-collin",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "textbook-cosmetic-dermatology-baran",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    }
+  ]
+}

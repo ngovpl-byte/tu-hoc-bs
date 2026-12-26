@@ -1,0 +1,3483 @@
+{
+  "round": 1,
+  "apps_checked": 35,
+  "apps_passing": 5,
+  "apps_failing": 30,
+  "total_issues": 5080,
+  "results": [
+    {
+      "slug": "acls",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "art-science-filler-injection-hong",
+      "total_issues": 9,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 3,
+        "front_matter": 6,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[13].text: front-matter/copyright/TOC leak in '2. Các loại và đặc điểm của chất độn ... 15 2.1 Loại chất độn ... 15 2.1.1 Số lượng các ch'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[0].text: front-matter/copyright/TOC leak in '4 Kỹ thuật cơ bản cho quy trình tiêm chất làm đầy ... 71 4.1 Thiết kế (Phương pháp) ... 71'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[1].text: front-matter/copyright/TOC leak in '4.1.3 Hình chiếu xiên — Đường chữ S/Đường chữ S ngược/Đường lượn sóng Đường cong ... 74 ..'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[2].text: front-matter/copyright/TOC leak in '5 Phương pháp tiêm chất làm đầy dựa trên vùng mặt ... 103 5.1 Vùng mặt trên ... 103 5.1.1 '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[3].text: front-matter/copyright/TOC leak in '5.3.3 Nếp nhăn quanh miệng (Nếp nhăn do hút thuốc) ... 166 5.3.4 Nâng cằm và tạo đường viề'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[4].text: front-matter/copyright/TOC leak in '6. Biến chứng của các thủ thuật tiêm chất làm đầy ... 177 6.1 Loại và cách điều trị biến c'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[3].blocks[0].text: OCR artifact in 'Trong số các loại polymer khác nhau, có những vật liệu đã được chứng minh là an toàn để sử'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[3].sections[3].blocks[13].text: OCR artifact in 'Không liên quan đến việc giảm cân mà là do dây chằng gò má- da, dây chằng tuyến mang tai-c'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[8].sections[5].blocks[12].text: OCR artifact in 'Có một số kỹ thuật tiêm như kỹ thuật luồn chỉ ngược chiều, kỹ thuật tạo tia ngược chiều, k'"
+        }
+      ]
+    },
+    {
+      "slug": "baltazar-hampton-ecg",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "botulinum-toxin-facial-harmony-flavio",
+      "total_issues": 3,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 2,
+        "front_matter": 0,
+        "untranslated_en": 1,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[5].text: low VN ratio (1/99) in 'Berlin, Barcelona, Chicago, Istanbul, London, Milan, Moscow, New Delhi, Paris, Prague, São'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[2].blocks[2].text: OCR artifact in '21. Carruthers A, Carruthers J, Cohen J. Một nghiên cứu tiền cứu, mù đôi, ngẫu nhiên, song'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[3].blocks[14].text: OCR artifact in '17. Menezes EBC, Bittencourt MAV, Machado AW. Vị trí thẳng đứng khác nhau của răng cửa giữ'"
+        }
+      ]
+    },
+    {
+      "slug": "cap-cuu-115",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "case-files-family-medicine",
+      "total_issues": 37,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 15,
+        "front_matter": 0,
+        "untranslated_en": 21,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 1,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[1].blocks[1].text: low VN ratio (2/90) in 'Mô hình HEEADSSS: Home, Education/Employment, Eating, Activities, Drugs, Sexuality, Suicid'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[4].blocks[17].text: OCR artifact in 'Armstrong C. ACP đã cập nhật hướng dẫn về chẩn đoán và quản lý bệnh phổi tắc nghẽn mãn tín'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[5].blocks[33].text: OCR artifact in 'RhoGAM (D immu- noglobulin) 300 mcg Tiêm bắp 1 liều vào tuần thứ 28 của thai kỳ hoặc trong'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[5].blocks[87].text: OCR artifact in 'Loại thuốc có thể được thay đổi. Ví dụ, axit valproic có tỷ lệ gây dị tật ống thần kinh tư'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[86].text: low VN ratio (0/114) in 'Figure 5–1. Recommended immunization schedule for persons aged 0 through 18 years—United S'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[87].text: low VN ratio (0/111) in 'Child and Adolescent Immunization Schedule for Ages 18 Years or Younger, United States, 20'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[13].text: low VN ratio (3/80) in 'A. Rotavirus B. Giardia C. Escherichia coli D. Tụ cầu vàng (Staphylococcus aureus) E. Cryp'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[2].blocks[92].text: OCR artifact in 'Ngày 20 tháng 8 năm 2019.  .org/uspstf/recommendation/brca-related-cancer-risk-assessment-'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[3].blocks[3].text: low VN ratio (0/75) in 'Diagnosis Pertinent Historical Clues Physical Examination Diagnostic/Treatment Plan'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[3].blocks[56].text: low VN ratio (0/161) in 'Abbreviations: ACL, anterior cruciate ligament; LCL, lateral collateral ligament; MCL, med'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[3].blocks[73].text: OCR artifact in 'Rách gân chóp xoay hoặc viêm gân, có thể gây ra hội chứng chèn ép khi liên quan đến- cơ su'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[5].blocks[116].text: low VN ratio (1/83) in 'Jameson J, Mandel SJ, Weetman AP. Suy giáp. Trong: Jameson J, Fauci AS, Kasper DL, Hauser '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[6].blocks[25].text: OCR artifact in 'Bệnh nhân không gặp phải bất kỳ biến chứng nghiêm trọng nào của bệnh phì đại tuyến tiền li'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[4].blocks[13].text: low VN ratio (4/84) in 'Chesnutt AN, Chesnutt MS, Prendergast NT, Prendergast TJ. Các rối loạn phổi. Trong: Papada'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[4].blocks[16].text: low VN ratio (2/79) in 'Mandell LA, Wunderink RG. Viêm phổi. Trong: Jameson J, Fauci A, Kasper D, Hauser S, Longo '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[5].blocks[0].text: OCR artifact in 'Thuốc này làm giảm lượng chất dẫn truyền thần kinh serotonin (5-hydroxytryptamine) có sẵn '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[5].blocks[24].text: low VN ratio (2/87) in 'Eisendrath SJ, Cole SA, Christensen JF, Gutnick D, Cole M, Feldman MD. Trầm cảm. Trong: Fe'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[6].blocks[10].text: low VN ratio (3/80) in 'Xuất huyết sản khoa. Trong: Cunningham F, Leveno KJ, Bloom SL, Dashe JS, Hoffman BL, Casey'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[6].blocks[58].text: OCR artifact in 'Biểu hiện lâm sàng Biểu hiện của suy tim phải. Các triệu chứng và dấu hiệu xuất hiện là đặ'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[2].blocks[46].text: low VN ratio (1/80) in 'Seeley WW, Miller BL. Bệnh Alzheimer. Trong: Jameson J, Fauci AS, Kasper DL, Hauser SL, Lo'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[3].sections[2].blocks[102].text: OCR artifact in 'Phentermine- topiramate (Qsymia)'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[3].blocks[95].text: low VN ratio (2/70) in 'Naproxen Aleve, Anaprox, thuốc generic Ibuprofen Advil, Motrin, Nuprin, thuốc generic'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[5].blocks[11].text: low VN ratio (0/73) in 'Statin • Lovastatin • Pravastatin • Fluvastatin • Atorvastatin • Rosuvastatin • Simvastati'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[3].sections[5].blocks[27].text: OCR artifact in 'Rối loạn chuyển hóa beta- lipoprotein máu; TG > 400'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[5].blocks[55].text: low VN ratio (4/84) in 'Rader DJ, Kathiresan S. Rối loạn chuyển hóa lipoprotein. Trong: Kasper D, Fauci A, Hauser '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[2].blocks[65].text: OCR artifact in 'Các yếu tố như bệnh mãn tính hoặc suy giảm miễn dịch cũng đóng vai trò trong khả năng dễ b'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[2].blocks[66].text: OCR artifact in 'Sự đối đãi Việc xử lý ban đầu cho bệnh nhân bị động vật cắn cần tập trung vào các bước cơ '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[3].blocks[83].text: OCR artifact in 'Bệnh lý tiềm ẩn nhiều khả năng nhất: Hội chứng suy giảm miễn dịch mắc phải (AIDS). Xét ngh'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[5].sections[3].blocks[103].text: OCR artifact in 'Một loại thuốc chẹn thụ thể alpha khác, guan- facine, dường như an toàn và hiệu quả đối vớ'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[4].blocks[92].text: low VN ratio (0/65) in 'nightly > 60% to < 80% Preferred: low-dose inhaled steroid and long-acting beta-agonist or'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[4].blocks[94].text: low VN ratio (0/88) in 'Severe persistent Continual Frequent ≤ 60% Preferred: high-dose inhaled steroid and long-a'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[4].blocks[104].text: low VN ratio (0/158) in 'Data from National Asthma Education and Prevention Program Expert Panel Report 3. Guidelin'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[4].blocks[106].text: low VN ratio (0/69) in 'Intermittent ≤ 2/wk ≤ 2/mo ≥80% No daily medication needed; short-acting beta-agonist as n'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[5].blocks[27].text: low VN ratio (2/75) in 'Barnes PJ. Bệnh hen suyễn. Trong: Jameson J, Fauci AS, Kasper DL, Hauser SL, Longo DL, Los'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[5].sections[6].blocks[101].text: OCR artifact in 'Được chuyển thể với sự cho phép từ Usatine RP, Smith MA, Mayeaux EJ, et al. Tập bản đồ màu'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "slides_data[2].bullets[0]: low VN ratio (2/90) in 'Mô hình HEEADSSS: Home, Education/Employment, Eating, Activities, Drugs, Sexuality, Suicid'"
+        },
+        {
+          "kind": "img_blank",
+          "detail": "Blank/near-blank referenced image images/img_008.jpg: std=18.0, white=0.02, black=0.00"
+        }
+      ]
+    },
+    {
+      "slug": "case-files-internal-medicine",
+      "total_issues": 86,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 1,
+        "ocr_junk": 7,
+        "front_matter": 67,
+        "untranslated_en": 11,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[1].text: front-matter/copyright/TOC leak in 'Chương trình giảng dạy được phát triển thành những ý tưởng cho loạt sách này được lấy cảm '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[4].blocks[33].text: front-matter/copyright/TOC leak in 'Hình I–1. Biểu đồ minh họa mối quan hệ giữa xác suất trước thử nghiệm, xác suất sau thử ng'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[16].text: low VN ratio (3/63) in 'Gross R. Ra quyết định y khoa. Philadelphia, PA: American College of Physicians; 1999.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[6].blocks[18].text: front-matter/copyright/TOC leak in 'Nguyên tắc Nội khoa. Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:16-23.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[6].blocks[23].text: front-matter/copyright/TOC leak in 'Hình 1–1. Điện tâm đồ. (Được phép tái bản từ Braunwald E, Fauci AS, Kasper DL, et al., eds'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[4].blocks[39].text: front-matter/copyright/TOC leak in 'Nội khoa. Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012: 1878-1900.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[4].blocks[41].text: front-matter/copyright/TOC leak in 'Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012: 1929-1950.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[5].blocks[44].text: front-matter/copyright/TOC leak in 'Nguyên tắc Nội khoa của Harrison. Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:2438-2460'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[6].blocks[31].text: low VN ratio (0/124) in 'Figure 5–1. Assessment of hyponatremia. (Reproduced, with permission from, Longo DL, Fauci'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[6].blocks[34].text: front-matter/copyright/TOC leak in 'accessmedicine.com. Copyright The McGraw-Hill Companies Inc. .)'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[7].blocks[24].text: front-matter/copyright/TOC leak in 'Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:341-359.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[8].blocks[3].text: front-matter/copyright/TOC leak in 'Hình 6–1. Phân loại phình động mạch chủ. (Được phép tái bản từ Doroghazi RM, Slater EE. Bó'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[8].blocks[38].text: front-matter/copyright/TOC leak in 'Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:2060-2066.'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[3].blocks[3].text: low VN ratio (0/74) in 'rone, causing renal sodium loss Hyperkalemia, gynecomastia, Renal failure, hyperkalemia'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[3].blocks[25].text: low VN ratio (0/80) in 'verapamil Similar to dihydropyridines Heart block, constipation, Heart failure, 2nd- or 3r'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[3].blocks[35].text: front-matter/copyright/TOC leak in '(Data from Fauci AS, Braunwald E, Kasper DL. Harrison’s Principles of Internal Medicine. 1'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[3].blocks[35].text: low VN ratio (0/93) in '(Data from Fauci AS, Braunwald E, Kasper DL. Harrison’s Principles of Internal Medicine. 1'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[3].blocks[41].text: low VN ratio (0/70) in 'ACE inhibitor Lisinopril, captopril, enalapril, etc Inhibit conversion of angioten-'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[4].blocks[31].text: front-matter/copyright/TOC leak in 'Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:2042-2059.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[5].blocks[35].text: front-matter/copyright/TOC leak in 'Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:2066-2076.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[5].blocks[37].text: front-matter/copyright/TOC leak in 'Nội khoa. Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:2962-2967.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[6].blocks[8].text: front-matter/copyright/TOC leak in 'Hình 11–1. Biểu đồ định lượng acetaminophen. (Được sao chép lại với sự cho phép từ Diensta'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[6].blocks[23].text: front-matter/copyright/TOC leak in 'Hình 11–2. Các dấu ấn huyết thanh trong nhiễm trùng viêm gan B cấp tính. (Được sao chép lạ'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[6].blocks[50].text: front-matter/copyright/TOC leak in 'Harrison. Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:2357-2557.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[7].blocks[1].text: front-matter/copyright/TOC leak in 'Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:2558-2566.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[2].blocks[35].text: front-matter/copyright/TOC leak in 'Nội khoa. Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:171-177.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[2].blocks[38].text: front-matter/copyright/TOC leak in 'Nguyên tắc Nội khoa của Harrison. Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012: 1867-187'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[4].blocks[9].text: low VN ratio (3/64) in 'Friedman S, Blumber RS. Bệnh viêm ruột. Trong: Longo DL, Fauci AS, Kasper DL, et al., eds.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[5].blocks[33].text: front-matter/copyright/TOC leak in 'Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:1867-1877.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[5].blocks[35].text: front-matter/copyright/TOC leak in 'New York, NY: McGraw-Hill; 2001:913-919.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[5].blocks[39].text: front-matter/copyright/TOC leak in 'Hình 18–1. Điện tâm đồ. (Được phép tái bản từ Stead LG, Stead SM, Kaufman MS.) Sơ cứu cho '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[6].blocks[38].text: front-matter/copyright/TOC leak in 'Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012: 1971-1978.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[6].blocks[40].text: front-matter/copyright/TOC leak in 'Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:2724-2735.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[4].sections[2].blocks[35].text: front-matter/copyright/TOC leak in 'Harrison. Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:2842-2848.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[4].sections[2].blocks[37].text: front-matter/copyright/TOC leak in 'Nguyên tắc Nội khoa của Harrison. Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:2837-2842'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[3].blocks[11].text: OCR artifact in 'Sự đối đãi Hiện nay có một số loại thuốc được sử dụng để điều trị viêm khớp dạng thấp (RA)'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[4].sections[4].blocks[8].text: front-matter/copyright/TOC leak in 'Nội khoa của Harrison. Ấn bản thứ 18. New York, NY: McGraw-Hill; 2012:2738-2752.'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[4].blocks[40].text: low VN ratio (3/104) in 'Một mẹo ghi nhớ: MUDPILES - Methanol, Uremia, DKA, Propylene glycol, Isoniazid, Lactic aci'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[4].sections[5].blocks[9].text: front-matter/copyright/TOC leak in '(Dữ liệu từ Longo. Nguyên tắc Nội khoa của Harrison. Ấn bản thứ 18. New York, NY: McGraw-H'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[4].sections[6].blocks[1].text: front-matter/copyright/TOC leak in 'Beck LH, Salant DJ. Bệnh lý ống kẽ thận và thận. Trong: Longo DL, Fauci AS, Kasper DL, et '"
+        }
+      ]
+    },
+    {
+      "slug": "case-studies-emergency-medicine",
+      "total_issues": 43,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 1,
+        "front_matter": 30,
+        "untranslated_en": 9,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 3
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[10].text: low VN ratio (0/103) in 'Donald Jeanmonod, Dan Mayer, Chad S. Lewis, John Schleicher Jr., Marco Tomassi, Michelle T'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[5].blocks[12].text: front-matter/copyright/TOC leak in 'New York: McGraw-Hill, 2004, trang 446–8.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[2].blocks[6].text: front-matter/copyright/TOC leak in 'New York: McGraw-Hill, 2004, trang 257–82. Doherty G, Boey J. Đau bụng cấp tính. Trong Way'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[2].blocks[7].text: front-matter/copyright/TOC leak in 'New York: McGraw-Hill/Appleton & Lange, 2003, trang 503–17. Soybel D, Delcore R. Đau bụng '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[22].text: low VN ratio (0/142) in 'Shellie Asher, Nicole M. Cicchino, David Conti, Luke Day, Wendy DeMartino, Kevin Jones, Le'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[4].blocks[26].text: front-matter/copyright/TOC leak in 'New York: McGraw-Hill, 2004, trang 513–16.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[5].blocks[15].text: front-matter/copyright/TOC leak in 'ấn bản. New York: McGraw-Hill, 2004, trang 804–5.'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[6].blocks[11].text: low VN ratio (2/56) in 'Mason PJ, Morris VA, Balcezak TJ. Serotonin trong y văn. Y học (Baltimore) 2000;79:201–9.'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[30].text: low VN ratio (0/101) in 'Mara McErlean, Wendy DeMartino, Damian Compa, Dan Mayer, Lorraine Thibodeau, Jennifer E. P'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[3].blocks[20].text: front-matter/copyright/TOC leak in 'Bản cập nhật hướng dẫn năm 2002 của ACC/AHA về quản lý bệnh nhân mắc chứng đau thắt ngực k'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[4].blocks[26].text: front-matter/copyright/TOC leak in 'McGraw-Hill, 2004, trang 10–14.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[5].blocks[16].text: front-matter/copyright/TOC leak in 'Stapczynski JS, Ma OJ, Cline DM, eds., Y học cấp cứu của Tintinalli: Hướng dẫn học tập toà'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[6].blocks[4].text: front-matter/copyright/TOC leak in 'Mandell LA, Wunderink R. Chương 251. Viêm phổi. Trong Fauci AS, Braunwald E, Kasper DL, et'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[6].blocks[5].text: front-matter/copyright/TOC leak in 'Kelen GD, Stapczynski JS, et al., eds. Y học cấp cứu của Tintinalli: Hướng dẫn học tập toà'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[2].blocks[2].text: low VN ratio (0/102) in 'Shellie Asher, Wendy DeMartino, Donald Jeanmonod, Rebecca Jeanmonod, Kevin Jones, Mikhail '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[6].blocks[3].text: front-matter/copyright/TOC leak in 'Abraham WT, Krum H. Suy tim. New York: McGraw-Hill, 2007.'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[2].blocks[31].text: low VN ratio (0/126) in 'Wendy DeMartino, Chad Lewis, Shellie Asher, Rebecca Jeanmonod, Mara McErlean, Donald Jeanm'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[5].blocks[20].text: OCR artifact in 'Cô ấy đã được khám và kiểm tra tại khoa cấp cứu, đồng thời được cung cấp thuốc dự phòng sa'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[4].sections[6].blocks[6].text: front-matter/copyright/TOC leak in 'Stapcyznski JS, eds., Y học cấp cứu: Cẩm nang học tập toàn diện, ấn bản thứ 5. New York: M'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[5].sections[2].blocks[4].text: front-matter/copyright/TOC leak in 'Y học cấp cứu: Cẩm nang học tập toàn diện, ấn bản thứ 5. New York: McGraw-Hill, 2000.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[5].sections[3].blocks[2].text: front-matter/copyright/TOC leak in 'New York: McGraw-Hill, 2004, trang 1569–82. Tator CH. Cập nhật về sinh lý bệnh và bệnh lý '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[3].blocks[6].text: low VN ratio (0/131) in \"Sandra Maruszak, Alexandra L. Chomut, Luke T. Day, Martin O'Malley, Christopher Brook, Dan\""
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[5].sections[4].blocks[0].text: front-matter/copyright/TOC leak in 'York: McGraw-Hill, 2004.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[5].sections[4].blocks[26].text: front-matter/copyright/TOC leak in 'Mitchell J. Chương 238. Các trường hợp cấp cứu về mắt. Trong Y học cấp cứu của Tintinalli.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[5].sections[5].blocks[19].text: front-matter/copyright/TOC leak in 'Bệnh nhân được điều trị bằng 10 mg morphin tiêm tĩnh mạch, giúp giảm đau. xuống còn 3/10. '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[5].sections[6].blocks[12].text: front-matter/copyright/TOC leak in 'Chern KC. Nhãn khoa cấp cứu: Hướng dẫn điều trị nhanh. New York: McGraw-Hill, 2002.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[6].sections[3].blocks[15].text: front-matter/copyright/TOC leak in 'New York: McGraw-Hill, 2004. Teichman JM. Thực hành lâm sàng. Cơn đau quặn thận cấp tính d'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[7].sections[4].blocks[11].text: front-matter/copyright/TOC leak in 'McGraw-Hill, 2005, trang 158–9.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[7].sections[6].blocks[3].text: front-matter/copyright/TOC leak in 'Y học cấp cứu, ấn bản thứ 8. New York: McGraw-Hill, 2005, trang 158–9.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[7].sections[6].blocks[5].text: front-matter/copyright/TOC leak in 'Phiên bản. New York: McGraw-Hill, 2005, trang 399.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[8].sections[3].blocks[10].text: front-matter/copyright/TOC leak in 'Phiên bản mới. New York: McGraw-Hill, 2005.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[8].sections[4].blocks[6].text: front-matter/copyright/TOC leak in 'Stapczynski JS, Ma OJ, Cline DM, eds., Y học cấp cứu của Tintinalli: Hướng dẫn học tập toà'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[8].sections[5].blocks[9].text: front-matter/copyright/TOC leak in 'Cline DM, eds., Y học cấp cứu của Tintinalli: Hướng dẫn học tập toàn diện, ấn bản thứ 6. N'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[8].sections[5].blocks[10].text: front-matter/copyright/TOC leak in 'Chẩn đoán và điều trị hiện tại: Y học cấp cứu, ấn bản thứ 6. New York: McGraw-Hill, 2008.'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[5].blocks[13].text: low VN ratio (1/83) in 'Thuốc Lisinopril, hydrochlorothiazide, atorvastatin, levothyroxine, alendronate, canxi, vi'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[9].sections[2].blocks[20].text: front-matter/copyright/TOC leak in 'McGraw-Hill, 2004.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[9].sections[2].blocks[24].text: front-matter/copyright/TOC leak in 'Ấn bản thứ 8. New York: McGraw-Hill, 2006.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[9].sections[3].blocks[22].text: front-matter/copyright/TOC leak in 'New York: McGraw-Hill, 2004.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[9].sections[5].blocks[0].text: front-matter/copyright/TOC leak in 'Ropper A, Brown R. Các nguyên tắc thần kinh học của Adams và Victor. New York: McGraw-Hill'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[9].sections[5].blocks[6].text: low VN ratio (3/75) in 'Rowland LP. Thần kinh học của Merritt. Philadelphia: Lippincott, Williams and Wilkins, 200'"
+        }
+      ]
+    },
+    {
+      "slug": "chemical-peels-deprez",
+      "total_issues": 14,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 10,
+        "front_matter": 1,
+        "untranslated_en": 2,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 1,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[5].blocks[1].text: front-matter/copyright/TOC leak in '10. Kem chống oxy hóa Vit E® (Skin Tech) hoặc kem tương tự. 11. Thorne EG. Kinh nghiệm lâm'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[5].blocks[23].text: OCR artifact in 'Lượng chất trong nang lông cũng giảm, và điều này ngăn chặn sự phát triển của nang lông. C'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[6].blocks[38].text: low VN ratio (1/75) in 'Testosterone propionate 100 mg, Estrone 5 mg, Estradiol benzoate 5 mg, Eucerin® O/W 45 g h'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[3].blocks[54].text: OCR artifact in 'Resorcinol (Hình 24.1), còn được gọi là resorcin, meta- dihydroxybenzene, 1,3-dihydroxyben'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[4].blocks[35].text: low VN ratio (5/112) in 'Resorcinol 40 g 60 g 30 g Kẽm oxit 10 g 15 g 15 g Ceyssatite 2 3 g 5 g Benzoin axunge g 28'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[6].blocks[14].text: OCR artifact in 'Khi sử dụng riêng lẻ, dung dịch tẩy tế bào chết resorcinol 5% sẽ kích hoạt quá trình tẩy t'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[6].blocks[20].text: OCR artifact in 'Phenol trước đây được chiết xuất từ nhựa than đá, nhưng hiện nay... được tạo ra bằng cách '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[6].blocks[28].text: OCR artifact in 'Cresol là các phenol đơn giản trong đó vòng benzen có một nhóm metyl và một nhóm hydroxyl.'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[6].blocks[38].text: OCR artifact in 'Axit phenol là các phenol trong đó cũng có nhóm cacboxylic. nhóm axit gắn vào vòng benzen.'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[6].blocks[40].text: OCR artifact in 'Hình 25.8 Cấu trúc hóa học của axit salicylic (a) và axit para- hydroxybenzoic (b).'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[6].blocks[46].text: OCR artifact in 'Paracetamol (được biết đến với tên acetaminophen ở Hoa Kỳ) là N- acetyl- para-aminophenol '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[7].sections[3].blocks[29].text: OCR artifact in 'kem trắng đục) – Có thể kết hợp với corticosteroid như clo- dung dịch beta'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[8].sections[6].blocks[40].text: OCR artifact in 'Màu da tự nó là một cơ chế tự vệ: da trắng Nó cho phép tới 64% tia sáng chiếu vào và da đe'"
+        },
+        {
+          "kind": "img_blank",
+          "detail": "Blank/near-blank referenced image images/img_002.jpg: std=17.0, white=0.02, black=0.00"
+        }
+      ]
+    },
+    {
+      "slug": "cosmetic-skin-of-color-alexis",
+      "total_issues": 20,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 1,
+        "ocr_junk": 12,
+        "front_matter": 3,
+        "untranslated_en": 4,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[7].text: front-matter/copyright/TOC leak in 'Không một phần nào của ấn phẩm này được phép sao chép hoặc truyền tải dưới bất kỳ hình thứ'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[5].sections[3].blocks[24].text: OCR artifact in 'Tretinoin 0,05% và hydroquinone 4% tretinoin 0,05% và fluocinolone ace- tonide 0,01% hydro'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[3].blocks[24].text: low VN ratio (3/89) in 'Tretinoin 0,05% và hydroquinone 4% tretinoin 0,05% và fluocinolone ace- tonide 0,01% hydro'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[5].blocks[21].text: low VN ratio (2/73) in 'Ibrahim (2015) 10% axit glycolic và 4% hydroquinone 10% axit glycolic, 4% hydroquinone và '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[5].sections[6].blocks[2].text: OCR artifact in 'axit, 5% niacinamide và 5% axit hydroxyethylpipera- zineethane sulfonic (HEPES)'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[6].sections[4].blocks[9].text: OCR artifact in 'Việc điều trị bằng các phương pháp đơn trị liệu tại chỗ cũng cho thấy kết quả không đồng n'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[7].sections[4].blocks[57].text: OCR artifact in 'Clinical photography pre- and post-'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[7].sections[5].blocks[13].text: low VN ratio (0/119) in 'AF, ablative fractional; FST, Fitzpatrick skin type; MASI, Melasma Area and Severity Index'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[7].sections[5].blocks[50].text: OCR artifact in '4. Roberts WE. Hệ thống phân loại loại da Roberts. J Drugs Dermatol. 2008;7:452-456. 5. Ro'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[7].sections[5].blocks[57].text: OCR artifact in 'Điều trị làm phẳng bề mặt da bằng laser CO2 phân đoạn ở người châu Á. Acta Derm Venereol. '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[8].sections[2].blocks[2].text: OCR artifact in 'Khi so sánh hiệu quả của laser CO2 và Er:YAG AFL trên 23 bệnh nhân bị sẹo phì đại, cả hai '"
+        },
+        {
+          "kind": "foreign_chars",
+          "detail": "book_content[8].sections[2].blocks[8].text: foreign char 'п' in 'Các miRNA bị giảm biểu hiện trong sẹo bệnh lý so với mô bình thường.23,116 miR-1'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[10].sections[4].blocks[1].text: OCR artifact in 'Tăng sắc tố da và nám da, da thô ráp, da dầu, mụn trứng cá và viêm nang lông giả ở râu. Ph'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[11].sections[2].blocks[73].text: OCR artifact in 'OnaBoNT- trung thiện điểm bình sàng cải lâm 2,7 A: về là điểm'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[11].sections[5].blocks[64].text: OCR artifact in 'short- and long-'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[11].sections[6].blocks[35].text: low VN ratio (0/122) in 'AboBoNT-A, AbobotulinumtoxinA; BoNT-A, botulinum toxin A; OnaBoNT-A, onabotulinumtoxinA; P'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[12].sections[3].blocks[10].text: front-matter/copyright/TOC leak in 'để điều trị nếp gấp mũi má ở các loại da Fitzpatrick IV đến VI. Dermatol Surg. 2009;35 sup'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[12].sections[3].blocks[11].text: OCR artifact in '35. Dubina M, Tung R, Bolotin D, et al. Điều trị trước- Phức hợp nếp nhăn vùng đầu/giữa tr'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[13].sections[2].blocks[3].text: OCR artifact in 'Huyết tương giàu tiểu cầu tự thân Được nghiên cứu từ những năm 1970 chủ yếu cho các ứng dụ'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[13].sections[4].blocks[0].text: front-matter/copyright/TOC leak in '8. Gavazzoni Dias MF. Mỹ phẩm tóc: Tổng quan. Tạp chí Quốc tế về Tóc. 2015;7(1):2-15. 9. H'"
+        }
+      ]
+    },
+    {
+      "slug": "cosmetics-in-dermatology-draelos",
+      "total_issues": 21,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 11,
+        "front_matter": 4,
+        "untranslated_en": 6,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_meta.bookCitation: front-matter/copyright/TOC leak in 'Cosmetics in Dermatology: A Problem-Based Approach (4th Ed.) — Zoe Diana Draelos & Matthew'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[0].text: front-matter/copyright/TOC leak in 'Ảnh bìa được thiết kế: Shutterstock Ấn bản thứ tư được xuất bản năm 2026 bởi CRC Press. 23'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[2].text: front-matter/copyright/TOC leak in 'Cuốn sách này chứa đựng thông tin thu được từ các nguồn xác thực và được đánh giá cao. Mặc'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[4].blocks[3].text: low VN ratio (2/53) in '12–25 Triglyceride 12–20 Axit béo Sáp 6 14–25 Cholesterol, sphingolipid, ceramide'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[6].blocks[9].text: front-matter/copyright/TOC leak in '7. Leyden JJ. Các vấn đề hiện tại trong liệu pháp kháng khuẩn để điều trị mụn trứng cá. J '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[4].blocks[19].text: OCR artifact in 'Bệnh này có đặc điểm là ban đỏ, phù nề và nổi mụn nước. Các chất gây dị ứng do ánh sáng th'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[4].blocks[24].text: OCR artifact in '1. Benzocaine 5% trong vaseline 2. Imidazolidinyl urea 2% trong nước 3. Hỗn hợp Tiram 1% t'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[4].blocks[24].text: low VN ratio (20/510) in '1. Benzocaine 5% trong vaseline 2. Imidazolidinyl urea 2% trong nước 3. Hỗn hợp Tiram 1% t'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[5].blocks[7].text: low VN ratio (10/292) in 'Vết chích nhẹ Benzen Phenol Axit salicylic Resorcinol Axit photphoric Chích vừa phải Natri'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[5].blocks[8].text: low VN ratio (4/81) in 'Nhựa than đá thô Axit photphoric Axit clohidric Natri hydroxit 2- ethoxyethyl p-methoxy-ci'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[3].sections[3].blocks[17].text: OCR artifact in 'Viêm da tiếp xúc dị ứng đã được báo cáo đối với nhựa thông (col- ophony) (37) và cồn dihyd'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[3].sections[3].blocks[29].text: OCR artifact in 'Thuốc nhuộm lông mi được sử dụng bởi những người có lông mi nhạt màu do bạc lông mi, màu t'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[1].blocks[23].text: OCR artifact in 'Việc bổ sung vitamin trở nên phổ biến do nhận thức rằng beta-carotene, vitamin C và vitami'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[3].blocks[22].text: low VN ratio (1/294) in '15 Axit aminobenzoic (axit p-aminobenzoic, PABA) Avobenzone 3 Cinoxate 3 Dioxybenzone (ben'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[7].sections[3].blocks[29].text: OCR artifact in 'triphenylmethane, phenzainic, xanthenic, hoặc benzoquinoneimine (14). Những chất nhuộm này'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[7].sections[4].blocks[18].text: OCR artifact in 'peroxit bên trong sợi tóc để tạo ra các phân tử màu (21). Quá trình này bao gồm việc sử dụ'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[7].sections[5].blocks[24].text: low VN ratio (4/216) in 'Para-phenylenediamine, 1% trong vaseline Para-toluylenediamine, 1% trong xăng dầu Ortho-ni'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[8].sections[2].blocks[13].text: OCR artifact in 'Tác động chính thứ hai của ánh nắng mặt trời lên sợi tóc là sản sinh oxy- melanin, như đã '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[9].sections[2].blocks[19].text: OCR artifact in 'Tuy nhiên, cần phải thêm một loại nhựa tạo màng thứ cấp để làm cho màng sơn móng tay trở n'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[9].sections[2].blocks[24].text: OCR artifact in 'Sơn móng tay cũng chứa các thành phần khác, chẳng hạn như chất làm mềm như dibutyl phthala'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[9].sections[3].blocks[23].text: OCR artifact in 'Các sản phẩm dưỡng ẩm móng có thể tạm thời tăng cường độ ẩm cho móng để ngăn ngừa nứt nẻ. '"
+        }
+      ]
+    },
+    {
+      "slug": "craniotomy-atlas-raabe",
+      "total_issues": 1,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 1,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[5].blocks[19].text: low VN ratio (1/74) in 'Neurochir (Wien) 1988;92(1–4):29–36 Eberstaller O. Das Stirnhirn: ein Beitrag zur Anatomie'"
+        }
+      ]
+    },
+    {
+      "slug": "cutaneous-excisions-repairs-lee",
+      "total_issues": 49,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 49,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[3].blocks[5].text: low VN ratio (0/606) in 'A. In older individuals, the RSTL will be obvious as they coincide with wrinkles. However,'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[2].text: low VN ratio (0/108) in 'Figure 2.13 Keloid Excision. Keloids have a tendency to recur. Excision should be accompan'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[3].text: low VN ratio (0/249) in 'A, B. Keloid on upper ear helix. C. Incision made around the base of the keloid leaving it'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[1].blocks[3].text: low VN ratio (0/345) in 'A. An island pedicle flap is designed from the inferior aspect with one incision line alon'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[0].blocks[5].caption: low VN ratio (0/110) in 'Figure 5.7 O-to-Z Rotation Flap. Rotation flaps are a mainstay of scalp reconstruction. Th'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[2].blocks[3].text: low VN ratio (0/158) in 'A. Defect on the temporal scalp. B. The scar is oriented horizontally so that the hair tha'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[2].blocks[5].text: low VN ratio (0/238) in 'A. Outline of excision on the frontal scalp bordering the forehead. B. Defect with incisio'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[2].blocks[6].text: low VN ratio (0/167) in 'Figure 5.7 O-to-Z Rotation Flap. Rotation flaps are a mainstay of scalp reconstruction. Th'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[2].blocks[7].text: low VN ratio (0/162) in 'A. Defect on the vertex and frontal scalp. In the frontal scalp, the long incisions should'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[3].blocks[8].text: low VN ratio (0/460) in 'A. Defect on the upper forehead. This is probably the maximal size for a horizontal closur'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[2].blocks[0].text: low VN ratio (0/115) in 'Figure 6.9 Temple-Advancement Flap. Defects on the temple can be repaired with an advancem'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[2].blocks[1].text: low VN ratio (0/437) in 'A. Defect on the temple with incision along the hairline. B. Flap undermined in the subcut'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[2].blocks[3].text: low VN ratio (0/305) in 'A. Larger defect extending into the scalp. Incision is made within the scalp and extended '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[3].blocks[4].text: low VN ratio (0/177) in 'A. Defect on the right-upper cheek. B. Linear closure in a lazy-S curvilinear fashion alon'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[3].blocks[6].text: low VN ratio (0/150) in 'A. Defect on the nasofacial sulcus. B. Although this may not fit precisely within the rela'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[3].blocks[8].text: low VN ratio (0/555) in 'A. A defect on the medial cheek abutting the nasofacial sulcus and nasal alar crease is id'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[6].sections[2].blocks[1].text: low VN ratio (0/383) in 'A. Full thickness defect involving one-third of the lower eyelid. This is close to the max'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[6].sections[2].blocks[10].text: low VN ratio (0/196) in 'A. Defect of the lower lateral eyelid. B. Banner type transposition flap incised on the up'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[6].sections[3].blocks[4].text: low VN ratio (0/116) in 'A. Lower-lid defect. B. Immediate post-op. Oversized rhombic flap is transposed into place'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[6].sections[3].blocks[5].text: low VN ratio (0/84) in 'Figure 8.8 Upper Lid Linear Repair. Small defects on the upper lid can be closed in a hori'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[6].sections[3].blocks[6].text: low VN ratio (0/62) in 'A. Defect on the upper lateral eyelid. B. Immediate post-op. C. Six months post-op.'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[6].sections[3].blocks[8].text: low VN ratio (0/331) in 'A. Complex defect involving the medial canthus, lower eyelid, and nasal sidewall. B. The s'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[7].sections[2].blocks[0].text: low VN ratio (0/461) in 'Figure 9.4 Chondrocutaneous Advancement Flap – Intact Cartilage. Defects confined to the h'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[7].sections[2].blocks[1].text: low VN ratio (0/425) in 'A, B. Defect on the upper helix with the cartilage intact. Incision line is drawn, extendi'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[7].sections[2].blocks[3].text: low VN ratio (0/211) in 'A. Defect with helical cartilage involvement. The helical flap includes a small strip of c'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[7].sections[3].blocks[2].text: low VN ratio (0/123) in 'Figure 9.8 Retroauricular Staged Pedicle Flap. Fullthickness defects with significant loss'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[7].sections[3].blocks[3].text: low VN ratio (0/324) in 'A. Defect involving the helix and antehelix. Incisions made from the defect extending post'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[7].sections[3].blocks[6].text: low VN ratio (0/134) in 'F. Full-thickness defect with flap incisions drawn. G. Postauricular flap draped and sutur'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[2].blocks[1].text: low VN ratio (0/436) in 'A. Defect on the nasal ala. B. Island pedicle flap is designed so that the body of the fla'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[2].blocks[3].text: low VN ratio (0/380) in 'A. Defect on the lateral nasal tip. B. Island pedicle flap designed superiorly. This varia'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[2].blocks[5].text: low VN ratio (0/226) in 'A. Defect on the distal lateral nasal tip and alar rim. B. Muscular sling is mobilized lat'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[2].blocks[7].text: low VN ratio (0/207) in 'A. Defect on the nasal sidewall near the alar crease. B. Immediate post-op. Incision follo'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[2].blocks[8].text: low VN ratio (0/101) in 'Figure 10.9 Rhombic Transposition Flap. Defects on the supratip, dorsum, and sidewall are '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[3].blocks[0].text: low VN ratio (0/202) in 'A. Defect on the lateral supratip. B. Immediate postop. Superiorly based rhombic transposi'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[3].blocks[6].text: low VN ratio (0/337) in 'A. Through-and-through defect on the nasal sidewall and ala. Hinged flap designed superior'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[9].sections[0].blocks[6].caption: low VN ratio (0/111) in 'Figure 11.2 Linear Closure. | A. Defect involving both the upper cutaneous and vermilion l'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[9].sections[2].blocks[1].text: low VN ratio (0/452) in 'A. Large defect on the nasal dorsum and tip. B. The defect is extended superiorly and infe'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[9].sections[3].blocks[6].text: low VN ratio (0/495) in 'A. Defect on the upper cutaneous lip. B. Immediate post-op. Linear closure in the vertical'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[9].sections[3].blocks[8].text: low VN ratio (0/462) in 'A. Defect involving both the upper cutaneous and vermilion lip. Note the preoperative mark'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "slides_data[4].imageCaption: low VN ratio (0/93) in 'Figure 2.8 Curved Ellipse. A curved ellipse is created by closing wounds of unequal length'"
+        }
+      ]
+    },
+    {
+      "slug": "decision-making-aesthetic-wong",
+      "total_issues": 11,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 8,
+        "untranslated_en": 3,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_meta.bookCitation: front-matter/copyright/TOC leak in 'Vincent Wong (Biên tập, 2022). Decision Making in Aesthetic Practice: The Right Procedures'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[6].text: front-matter/copyright/TOC leak in 'Ấn bản đầu tiên được xuất bản năm 2022. do CRC Press xuất bản'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[7].text: front-matter/copyright/TOC leak in '2 Park Square, Milton Park, Abingdon, Oxon, OX14 4RN và bởi CRC Press 6000 Broken Sound Pa'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[7].text: low VN ratio (2/85) in '2 Park Square, Milton Park, Abingdon, Oxon, OX14 4RN và bởi CRC Press 6000 Broken Sound Pa'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[8].text: front-matter/copyright/TOC leak in '© 2022 Taylor & Francis Group, LLC'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[9].text: front-matter/copyright/TOC leak in 'CRC Press là một thương hiệu thuộc Taylor & Francis Group, LLC.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[10].text: front-matter/copyright/TOC leak in 'Cuốn sách này chứa đựng thông tin thu được từ các nguồn xác thực và được đánh giá cao. Mặc'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[12].text: front-matter/copyright/TOC leak in 'Tên: Wong, Vincent (Bác sĩ thẩm mỹ), biên tập viên. Tựa đề: Ra quyết định trong thực hành '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[4].blocks[5].text: low VN ratio (1/67) in 'Sue Ann Chan, Sarah Whitehead, Darika de Bacq Rose, Alexander Parys và Vincent Wong'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[9].meta: low VN ratio (3/91) in 'Phạm vi: Chu kỳ Anagen–Catagen–Telogen, thang Norwood & Ludwig, Minoxidil, Finasteride, PR'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "slides_data[0].imageCaption: front-matter/copyright/TOC leak in 'Ra quyết định trong Thực hành Thẩm mỹ (CRC Press, 2022)'"
+        }
+      ]
+    },
+    {
+      "slug": "dermatology-board-review-jain",
+      "total_issues": 29,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 4,
+        "ocr_junk": 8,
+        "front_matter": 8,
+        "untranslated_en": 9,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[4].text: front-matter/copyright/TOC leak in '1.9.1 Noncellular Component ... 171.9.2 Cells of the Immune System ... 23References ... 28'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[4].text: low VN ratio (0/52) in '1.9.1 Noncellular Component ... 171.9.2 Cells of the Immune System ... 23References ... 28'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[6].blocks[74].text: front-matter/copyright/TOC leak in '1. Gupta AK, Cherman AM, Tyring SK. Các ứng dụng của imiquimod trong điều trị virus và khô'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[6].blocks[75].text: front-matter/copyright/TOC leak in '15. Gaspari AA, Tyrine SK. Miễn dịch học da liễu lâm sàng và cơ bản. New York, NY: Springe'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[3].blocks[35].text: OCR artifact in 'Bệnh bạch tạng từng phần (Hình 2.35C) • Bệnh Alzheimer (AD), đột biến gen c-kit (gen tiền '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[4].blocks[1].text: OCR artifact in 'Dermato- sparaxis'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[6].blocks[13].text: OCR artifact in '1. Laxer RM, biên tập. Bệnh viện dành cho trẻ em: tập bản đồ nhi khoa. Philadelphia, PA, C'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[6].blocks[88].text: OCR artifact in '– Di truyền (AD), đột biến protein liên kết CD2 1 (CD2BP1); CD2BP1 là một pyrin- protein t'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[2].blocks[63].text: OCR artifact in 'Tránh ánh sáng mạnh, bổ sung beta- carotene đường uống, theo dõi chức năng gan.'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[75].text: low VN ratio (0/133) in 'Uro: uroporphyrinogen Copro: coproporphyrinogen Isocopro: isocoproporphyrinogen Proto: pro'"
+        },
+        {
+          "kind": "foreign_chars",
+          "detail": "book_content[2].sections[3].blocks[27].text: foreign char 'є' in 'Mề đay (Hình 3.21A, B) • Các vùng sưng tấy màu hồng riêng biệt, xuất hiện ở lớp '"
+        },
+        {
+          "kind": "foreign_chars",
+          "detail": "book_content[2].sections[3].blocks[29].text: foreign char 'є' in 'Miễn dịch học: • Quá mẫn loại I qua trung gian IgE (dị ứng) • Lắng đọng phức hợp'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[6].blocks[51].text: OCR artifact in 'Rối loạn viêm (bệnh tự miễn mô liên kết, bệnh viêm ruột, viêm cột sống dính khớp huyết tha'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[2].blocks[55].text: low VN ratio (2/87) in 'Fluoroquinolone Furosemide Musk ambrette Kem chống nắng (PABA, cinnamates, benzophenones, '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[2].blocks[56].text: low VN ratio (8/224) in 'Thuốc chống viêm không steroid (NSAIDs) Hydrochlorothiazide Hydrochlorothiazide Furocoumar'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[2].blocks[70].text: low VN ratio (0/93) in 'Avobenzone, oxybenzone, ecamsule (Mexoryl XL), salicylates (octisalate, homosalate), merad'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[2].blocks[71].text: low VN ratio (7/233) in 'PABA (axit para-aminobenzoic), (Mexoryl SX), drometrizole padimate O, cinnamates (octinoxa'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[2].blocks[80].text: front-matter/copyright/TOC leak in '1. Rambhatla PV. Viêm tuyến mồ hôi mủ. Trong: Jackson-Richards D, Pandya A, biên tập. Tập '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[3].sections[2].blocks[81].text: OCR artifact in '42. English JC, Callen JP. Bệnh Sarcoidosis. Trong: Callen JP, Jorizzo JL, biên tập. Các d'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[2].blocks[81].text: front-matter/copyright/TOC leak in '42. English JC, Callen JP. Bệnh Sarcoidosis. Trong: Callen JP, Jorizzo JL, biên tập. Các d'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[4].blocks[7].text: low VN ratio (0/91) in 'Picornavirus (rhinovirus, hepatovirus [HAV], enterovirus [poliovirus, enterovirus, coxsack'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[5].blocks[82].text: low VN ratio (4/95) in 'Ehrlichia chaffeensis (M) E. thực bào (G) Vector: dấu tích Amblyomma americanum (M); Ixode'"
+        },
+        {
+          "kind": "foreign_chars",
+          "detail": "book_content[4].sections[4].blocks[31].text: foreign char 'З' in 'TЗа > 2,0–4,0 mm không có vết loét > 2,0–4,0 mm có vết loét T4 > 4,0 mm với vết '"
+        },
+        {
+          "kind": "foreign_chars",
+          "detail": "book_content[4].sections[4].blocks[52].text: foreign char 'Т' in 'ТЗb/Т4а, Bất kỳ N ≥ N1, M0'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[4].sections[5].blocks[33].text: front-matter/copyright/TOC leak in '1. Baykal C, Yazganoğlu KD, biên tập. Tập bản đồ lâm sàng về các khối u da. Heidelberg, Đứ'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[5].sections[4].blocks[3].text: front-matter/copyright/TOC leak in '13. Cook J, Zitelli JA. Các vạt da theo trục. Trong: Robinson JK, Hanke CW, Sengelmann RD,'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[5].sections[4].blocks[76].text: OCR artifact in 'Virus Herpes simplex (HSV), virus varicella- zoster (VZV)'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[5].blocks[2].text: low VN ratio (3/196) in 'JAK1 IL-2, IL-4, IL-6, IL-7, IL-9, IL-10, IL-11, IL-15, IL-19, IL-20, IL-21, IL-22, IL-27,'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[6].sections[4].blocks[11].text: front-matter/copyright/TOC leak in '1. Schulz H, Argenyi Z, Gambichler T, Altmeyer P, Paech V, biên tập. Tuyển tập các đặc điể'"
+        }
+      ]
+    },
+    {
+      "slug": "disorders-fat-cellulite-goldberg",
+      "total_issues": 11,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 4,
+        "front_matter": 0,
+        "untranslated_en": 7,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[2].blocks[7].text: OCR artifact in 'Leptin, từ tiếng Hy Lạp “leptos” có nghĩa là mỏng, là adi-pokine đầu tiên được phát hiện ('"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[3].blocks[4].text: OCR artifact in 'Người ta ước tính rằng gần một phần ba người trưởng thành ở Hoa Kỳ hiện đang bị béo phì, c'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[6].blocks[21].text: low VN ratio (5/104) in 'Bromocriptine Cimetidine Cyclosporine Nước ép bưởi Methadone Methylprednisolone tamoxifen '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[5].sections[3].blocks[4].text: OCR artifact in 'Một thiết bị 1444 nm mới đây đã được FDA phê duyệt để rạch, cắt bỏ, làm bay hơi, loại bỏ v'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[6].sections[4].blocks[8].text: low VN ratio (0/83) in 'HA, axit hyaluronic; CaHA, canxi hydroxylapatite; PLLA, axit poly L lactic; PMMA, polymeth'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[2].blocks[7].text: low VN ratio (0/91) in 'Butcher’s broom Rhizome, flowering tops Saponins, ruscogenin, neororuscogenin Increase mic'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[2].blocks[15].text: low VN ratio (0/67) in 'Chofitol or artichoke Leaves, flower heads, roots Enzymes, cynarin, ascorbic acid,'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[3].blocks[4].text: low VN ratio (0/69) in 'Red grapes Skin, stems, seeds Tannins, procianidins Destroy free-radical formation'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[8].sections[3].blocks[7].text: low VN ratio (0/70) in 'Papaya and pineapple Fruits, leaves Papain, bromelain Increase microvascular flow'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[9].sections[5].blocks[3].text: OCR artifact in 'Để ước lượng sơ bộ lượng rau quả cần tiêu thụ, mỗi ½ cốc các loại thực phẩm này được tính '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "image_quiz_data[12].followUpAnswer: low VN ratio (3/83) in 'Các methylxanthine (caffeine, aminophylline, theobromine, theophylline) ức chế phosphodies'"
+        }
+      ]
+    },
+    {
+      "slug": "filler-complications-van-loghem",
+      "total_issues": 14,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 7,
+        "untranslated_en": 7,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_meta.bookCitation: front-matter/copyright/TOC leak in 'Soft Tissue Filler Complications: Prevention and Management — Jani van Loghem, Philippe Sn'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[9].text: front-matter/copyright/TOC leak in 'Ấn bản này được xuất bản năm 2023. do CRC Press xuất bản 6000 Broken Sound Parkway NW, Sui'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[10].text: front-matter/copyright/TOC leak in 'và bởi CRC Press 4 Park Square, Milton Park, Abingdon, Oxon, OX14 4RN'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[11].text: front-matter/copyright/TOC leak in 'CRC Press là một thương hiệu thuộc Taylor & Francis Group, LLC.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[12].text: front-matter/copyright/TOC leak in '© 2023 selection and editorial matter, Jani van Loghem, Phillipe Snozzi, and individual ch'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[12].text: low VN ratio (0/90) in '© 2023 selection and editorial matter, Jani van Loghem, Phillipe Snozzi, and individual ch'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[4].blocks[1].text: front-matter/copyright/TOC leak in 'Để được phép sao chép hoặc sử dụng tài liệu điện tử từ tác phẩm này, vui lòng truy cập  Ho'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[5].blocks[11].text: low VN ratio (2/110) in 'Bác sĩ Philippe Snozzi Jani van Loghem, MD PhD Pieter Siebenga, MD PhD Job Thuis, MD Fred '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[4].blocks[5].text: low VN ratio (0/142) in 'arel a palpale nodle de to firoi o te ematoma ma perit lo perpigmentation can occr ater br'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[5].blocks[6].text: low VN ratio (1/51) in 'CaHA: 1,0 mL 50 mg/mL 5-FU, 0,5 mL dexamethasone 4 mg/mL, và 0,1 mL triamcinolon 10 mg/mL'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[6].sections[5].blocks[11].text: low VN ratio (0/72) in 'Jonathan Kadouch, MD PhD Pieter Siebenga, MD PhD Tom Decates, MD PhD Jani van Loghem, MD P'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[9].sections[2].blocks[0].text: low VN ratio (0/72) in 'Pieter Siebenga, MD PhD Benoit Hendrickx, MD PhD Tom Decates, MD PhD Jani van Loghem, MD P'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[11].sections[5].blocks[29].text: front-matter/copyright/TOC leak in \"dành cho tiêm' của CRC Press năm 2020, 1138505728\""
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "slides_data[7].table.rows[2][2]: low VN ratio (2/57) in 'Da Fitzpatrick IV–VI; chống nắng SPF 50, hydroquinone 2–8% + tretinoin, peel TCA'"
+        }
+      ]
+    },
+    {
+      "slug": "first-aid-emergency-medicine-3e",
+      "total_issues": 298,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 32,
+        "front_matter": 130,
+        "untranslated_en": 134,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 2
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[0].blocks[0].text: low VN ratio (3/120) in 'Quy trình RSI gồm 7 chữ P: Preparation, Preoxygenation, Pretreatment, Paralysis with induc'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[1].blocks[216].text: low VN ratio (0/69) in 'the gl ttis is in the t p hal the vide s reen t a ilitate a av rable angle t pass the ET t'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[1].blocks[317].text: OCR artifact in '■ Di usi n = M vement O2 ( r ther gases) ar ss the alve lar- apillary'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[1].blocks[329].text: low VN ratio (4/84) in 'nối phải-trái sinh lý = bl dwt alve li that ann t parti ipate in gas ex exchange (per usi '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[1].blocks[506].text: OCR artifact in '■ Tùy thuộc vào cách trình bày ■ T sl w: Kích thích nhịp tim với đau đầu ■ T ast: Đánh giá'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[1].blocks[514].text: OCR artifact in '■ A ute are: O ten requires emergency temporary trans utane us r trans- ven us pa ing ± at'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[1].blocks[514].text: low VN ratio (0/72) in '■ A ute are: O ten requires emergency temporary trans utane us r trans- ven us pa ing ± at'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[1].blocks[587].text: low VN ratio (1/73) in '■ Atr pine và trans utane us pa ing i sympt mati ■ Temp rary transven us pa emaker ten req'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[1].blocks[591].text: low VN ratio (0/65) in '■ Is pr teren l (t in rease ventri ular rate) and trans utane us pa ing until transven'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[83].text: low VN ratio (2/78) in 'Các chất M st mm n trong lude ami dar ne, ibutilide ( lass III), d eti-lide ( lass III), p'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[454].text: low VN ratio (2/60) in '■ Thiết lập IO a ess i peripheral IV a ess is nt available. ■ Central ven us a ess.'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[557].text: low VN ratio (0/86) in 'c cha MBer s enseD r es ponse to s s in g fp rogra MMa Bl eunct io ns a ant it ach ycar Di'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[621].text: low VN ratio (5/134) in '■ ECG sẽ đánh giá AV diss iati và ventri ul atrial (VA) anddu ti n. ■ Interr gate pa er t '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[26].text: low VN ratio (3/72) in '■ Per rm external def brillati nr VT/VFib nt res laved with internal định nghĩa brillati n'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[175].text: low VN ratio (1/83) in '■ Pr thr mbin mplex n enrate (PCC) r re mbinant atr VIIa an bensidered raggul disease rm w'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[238].text: low VN ratio (3/62) in '■ Milrin ne: Ph sph diesterase ức chế r psitive in tr pe và vas di-lat r (hyp tensin'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[244].text: low VN ratio (1/60) in 'av id β-/ al ium hannel bl kers và ther negative in tres (prainamide, lidocaine).'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[282].text: low VN ratio (3/71) in '■ Trưởng thành: Van my in + urth-generati n ephal sprin, pipera illin-taz ba tam, r arbape'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[391].text: low VN ratio (0/90) in '■ Hyper- n ti star hes are in eri rt rystall ids rv lume resus itati n in hyp v lemi sh k '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[470].text: low VN ratio (2/65) in '127 a triệu chứng o mat ic e l eVat eD b loo D P r essu re andD u n control ed h yPer t en'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[4].blocks[66].text: front-matter/copyright/TOC leak in '(Trích dẫn lại, với sự cho phép, từ Tintinalli JE, Kelen GD, Stapczynski JS. Y học cấp cứu'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[4].blocks[307].text: OCR artifact in 'III V F V d 6 V3'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[4].blocks[326].text: front-matter/copyright/TOC leak in 'HÌNH 2 9. Gây tê túi trước. (Tái tạo) ,(Với sự cho phép của Tintinalli) JE, Kelen GD, Stap'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[4].blocks[330].text: front-matter/copyright/TOC leak in '. . Gây tê túi sau. (Tái tạo) , HÌNH 2 1 0 (Được phép sử dụng từ Tintinalli JE, Kelen GD, '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[4].blocks[368].text: low VN ratio (0/58) in 'on other actors inclu ing pH. A K+ o 7.5 will cause sine waves in some patients.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[4].blocks[392].text: front-matter/copyright/TOC leak in 'HÌNH 2 . 1 4 Hạ kali máu. Thay đổi điện tâm đồ do hạ kali máu. Lưu ý sự suy giảm dần dần. '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[4].blocks[399].text: front-matter/copyright/TOC leak in 'HÌNH 2 . 1 5 Kết quả ECG cho thấy tác dụng của digitalis. Lưu ý đoạn ST bị lõm và suy giảm'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[4].blocks[403].text: front-matter/copyright/TOC leak in ', (Với sự cho HÌNH 2 . 1 6 Sóng Osborn hay sóng J, cho thấy tình trạng hạ thân nhiệt. ( Tá'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[4].blocks[510].text: front-matter/copyright/TOC leak in 'HÌNH 2 . 1 7 . Phù phổi nhẹ đến vừa với hiện tượng tập trung mạch máu phổi. (Tái bản với s'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[5].blocks[321].text: front-matter/copyright/TOC leak in 'HÌNH 2 . 1 8 Điện tâm đồ bên phải ở bệnh nhân bị nhồi máu cơ tim cấp tính (MI) . (Tái bản '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[5].blocks[326].text: front-matter/copyright/TOC leak in 'HÌNH 2 . 1 9 . Sóng Wellens. Mũi tên chỉ sóng T hai pha; đầu mũi tên chỉ Sóng T đảo ngược '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[5].blocks[330].text: front-matter/copyright/TOC leak in 'HÌNH 2 . 2 0 , Các phát hiện ECG tái cực sớm. ( Được phép tái bản từ Fuster V, Alexander R'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[3].blocks[164].text: front-matter/copyright/TOC leak in 'HÌNH 4 . 1 1 Gãy xương Smith di lệch nghiêm trọng ở bên Hình ảnh chụp X-quang. (Được phép '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[3].blocks[176].text: front-matter/copyright/TOC leak in 'B MỘT HÌNH 4 . 1 2 . Gãy xương Barton ở lòng bàn tay kèm theo trật khớp. (Hình ảnh được tá'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[3].blocks[177].text: front-matter/copyright/TOC leak in 'HÌNH 4 . 1 3 . Galeazzi racture. (Được phép tái bản từ Shah B, Lucchesi M.) (Atlas of Pedi'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[3].blocks[196].text: front-matter/copyright/TOC leak in 'HÌNH 4 . 1 4 Hình ảnh Monteggia. ( Được phép tái bản từ Knoop KJ, Storrow AB, Stack LB và '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[3].blocks[200].text: front-matter/copyright/TOC leak in 'HÌNH 4 . 1 5 . Gãy xương thuyền ở phần giữa hoặc eo (mũi tên). (Hình ảnh được tái bản, kèm'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[3].blocks[239].text: front-matter/copyright/TOC leak in '.2 0 . Gãy xương Bennett. Lưu ý vết gãy ở gốc xương đốt ngón tay thứ nhất (màu đen). HÌNH '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[3].blocks[273].text: front-matter/copyright/TOC leak in '. HÌNH 4 2 1 Các tổn thương gân duỗi theo vùng. ( Được phép tái bản từ...) Stone CK, Humph'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[3].blocks[503].text: front-matter/copyright/TOC leak in '. HÌNH 4 2 8 . Góc Bohler để phát hiện gãy xương do chèn ép ở xương gót chân có thể là Sử '"
+        }
+      ]
+    },
+    {
+      "slug": "gia-lap-lam-sang",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "handbook-drugs-intensive-care-paw",
+      "total_issues": 1537,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 18,
+        "front_matter": 0,
+        "untranslated_en": 1519,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[4].text: low VN ratio (0/142) in 'peritoneal dialysis pulmonary embolism pulseless electrical activity percutaneous endoscop'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[6].text: low VN ratio (0/514) in 'pro re nata (as required) prothrombin time polyvinyl chloride peripheral vascular disease '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[8].text: low VN ratio (0/298) in 'I would like to thank my ICU colleagues from whom I have sought advice during the preparat'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[9].text: low VN ratio (0/150) in 'I would like to thank the staff of UCLH Critical Care Unit and colleagues in Pharmacy for '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[12].text: low VN ratio (0/245) in 'Acetazolamide is a carbonic anhydrase inhibitor normally used to reduce intraocular pressu'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[15].text: low VN ratio (0/53) in 'Decongestion in acute decompensated heart failure (N Engl J Med 2022; 387: 1185-1195)'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[24].text: low VN ratio (0/55) in 'IV/PO: 250-500 mg IV given over 3-5 minutes every 8-12 hours; reconstitute with 5 ml WFI'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[47].text: low VN ratio (0/603) in 'Acetylcysteine is an effective antidote to paracetamol if administered within 8 hours afte'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[48].text: low VN ratio (0/475) in 'Acetylcysteine may have significant cytoprotective effects. The cellular damage associated'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[49].text: low VN ratio (0/190) in 'Acetylcysteine can be used to reduce the nephrotoxic effects of IV contrast media. Possibl'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[50].text: low VN ratio (0/192) in 'Nebulized acetylcysteine can be used as a mucolytic agent. It reduces sputum viscosity by '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[55].text: low VN ratio (0/74) in 'As a sulphydryl group donor to prevent the development of nitrate tolerance (unlicensed)'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[58].text: low VN ratio (0/80) in 'IV infusion: 150 mg/kg in 200 ml glucose 5% over 60 minutes, followed by 50 mg/kg in 500 m'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[73].text: low VN ratio (0/84) in 'Continued treatment beyond 21 hours may be necessary depending on clinical evaluation of t'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[74].text: low VN ratio (0/61) in 'For children > 20 kg: same doses and regimen but in half the quantity of IV fluid'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[78].text: low VN ratio (0/103) in 'Figure 1 Treatment nomogram. Reproduced with permission of the MHRA under the terms of the'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[79].text: low VN ratio (0/548) in 'Patients whose plasma concentrations fall on or above the treatment line should receive ac'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[83].text: low VN ratio (0/82) in 'Prevent IV contrast-induced nephropathy (not required for oral/enterally administered cont'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[84].text: low VN ratio (0/111) in 'IV bolus: 1,200 mg pre-contrast, then after 12 hours 1,200 mg PO/NG (or IV if nil by mouth'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[87].text: low VN ratio (0/113) in 'To mask the bitter taste, dilute the injection to a concentration of 50 mg/ml with an acid'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[88].text: low VN ratio (0/100) in 'To be given in conjunction with IV sodium bicarbonate 1.26% at 3 ml/kg/h over 1 hour prior'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[91].text: low VN ratio (0/81) in 'Nebulized: 4 ml (800 mg) undiluted Parvolex (20%) driven by air, 8 hourly Administer befor'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[95].text: low VN ratio (0/80) in 'Anaphylactoid reactions (nausea, vomiting, flushing, itching, rashes, bronchospasm, hypote'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[97].text: low VN ratio (0/77) in 'There are no contraindications to treatment of paracetamol overdose with acetylcysteine'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[102].text: low VN ratio (0/143) in 'Aciclovir interferes with herpes virus DNA polymerase, inhibiting viral DNA replication. A'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[107].text: low VN ratio (0/150) in 'Treatment not normally required but can be beneficial if immunocompromised (when given IV '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[108].text: low VN ratio (0/115) in 'In patients with normal immunity, may be considered if the ophthalmic branch of the trigem'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[112].text: low VN ratio (0/141) in 'IV: 5-10 mg/kg 8 hourly (i.e. typically 5 mg/kg for herpes simplex, herpes zoster; 10 mg/k'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[114].text: low VN ratio (0/71) in 'In obesity, use corrected body weight for dosing; in non-obesity, use actual body weight'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[115].text: low VN ratio (0/67) in 'Available in 250 mg/10 ml and 500 mg/20 ml ready-diluted or in 250 mg and 500 mg vials for'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[118].text: low VN ratio (0/109) in 'Take the reconstituted solution (25 mg/ml) and make up to 50 ml (for 250 mg vial) or 100 m'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[121].text: low VN ratio (0/83) in 'If fluid-restricted, can give centrally via syringe pump undiluted (unlicensed) In renal i'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[128].text: low VN ratio (0/72) in 'Rapid IV infusion (precipitation of drug in renal tubules leading to renal impairment)'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[133].text: low VN ratio (0/111) in 'Neuropsychiatric side effects - in renal failure may be due to accumulation of aciclovir m'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[136].text: low VN ratio (0/70) in 'Dehydration/hypovolaemia (renal impairment due to precipitation in renal tubules)'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[139].text: low VN ratio (0/489) in 'This endogenous nucleoside is safe and effective in ending > 90% of re entrant paroxysmal '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[141].text: low VN ratio (0/93) in 'Alternative to DC cardioversion in terminating paroxysmal SVT, including those associated '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[142].text: low VN ratio (0/194) in 'Determining the origin of broad complex tachycardia; SVT responds, VT does not (predictive'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[0].text: low VN ratio (0/130) in 'Patients on dipyridamole (drastically prolongs the half-life and enhances the effects of a'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[2].text: low VN ratio (0/80) in 'Rapid IV bolus: 3 mg over 1-2 seconds into a large vein, followed by rapid flushing with s'"
+        }
+      ]
+    },
+    {
+      "slug": "illustrated-anatomy-head-neck-fehrenbach",
+      "total_issues": 179,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 69,
+        "front_matter": 1,
+        "untranslated_en": 108,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 1
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[0].blocks[5].caption: low VN ratio (0/113) in 'Introduction to Head and Neck Anatomy CHAPTER 1 3 Posterior, dorsal Superior Anterior, ven'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[2].blocks[0].text: OCR artifact in \"OVERVIEW OF NEW EDITION To meet the needs of today's dental professional, the fifth editio\""
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[0].text: front-matter/copyright/TOC leak in \"OVERVIEW OF NEW EDITION To meet the needs of today's dental professional, the fifth editio\""
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[0].text: low VN ratio (0/4373) in \"OVERVIEW OF NEW EDITION To meet the needs of today's dental professional, the fifth editio\""
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[1].text: low VN ratio (0/270) in 'ACKNOWLEDGMENTS Our families and friends need to be thanked for their understanding Of Our'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[2].text: low VN ratio (0/1126) in 'CHAPTER 1 INTRODUCTION TO HEAD AND NECK ANATOMY, 1 Clinical Applications, 1 Anatomic Nomen'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[2].blocks[3].text: OCR artifact in 'CHAPTER Neck Anatomy Introduction to Head and LEARNING OBJECTIVES 1. Define and pronounce '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[3].text: low VN ratio (0/2826) in 'CHAPTER Neck Anatomy Introduction to Head and LEARNING OBJECTIVES 1. Define and pronounce '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[2].blocks[4].text: OCR artifact in '2 CHAPTER 1 Introduction to Head and Neck Anatomy FIGURE 1-1 Examination Of the patient is'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[4].text: low VN ratio (0/2244) in '2 CHAPTER 1 Introduction to Head and Neck Anatomy FIGURE 1-1 Examination Of the patient is'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[2].blocks[5].text: OCR artifact in 'Introduction to Head and Neck Anatomy CHAPTER 1 3 Posterior, dorsal Superior Anterior, ven'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[5].text: low VN ratio (0/4019) in 'Introduction to Head and Neck Anatomy CHAPTER 1 3 Posterior, dorsal Superior Anterior, ven'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[6].text: low VN ratio (0/170) in '4 111 CHAPTER 1 Sagittal plane Introduction to Head and Neck Anatomy Frontal plane Median '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[7].text: low VN ratio (0/188) in 'Introduction to Head and Neck Anatomy Median plane CHAPTER 1 5 Medial Lateral Deep Superfi'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[3].blocks[0].text: OCR artifact in '6 J 11 CHAPTER 1 Frontal (coronal) section Frontal plane Introduction to Head and Neck Ana'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[0].text: low VN ratio (0/1301) in '6 J 11 CHAPTER 1 Frontal (coronal) section Frontal plane Introduction to Head and Neck Ana'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[0].blocks[6].caption: low VN ratio (0/110) in 'Skeletal system CHAPTER 3 11 : 33 epicondyle is a small prominence located superior to or '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[0].text: low VN ratio (0/92) in '10 111 CHAPTER 1 3. (Figure 1-5) 4. (Figure 1-6) Introduction to Head and Neck Anatomy pla'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[2].blocks[1].text: OCR artifact in 'LEARNING OBJECTIVES I. Define and pronounce the key terms and anatomic terms in this chapt'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[1].text: low VN ratio (0/3168) in 'LEARNING OBJECTIVES I. Define and pronounce the key terms and anatomic terms in this chapt'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[2].blocks[2].text: OCR artifact in '12 Ill CHAPTER 2 Surface Anatomy Frontal region Parietal region Temporal region Zygomatic '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[2].text: low VN ratio (0/1684) in '12 Ill CHAPTER 2 Surface Anatomy Frontal region Parietal region Temporal region Zygomatic '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[2].blocks[3].text: OCR artifact in 'Surface Anatomy CHAPTER 2 Auricle 13 Helix Extemal acoustic meatus Tragus Intertragic notc'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[3].text: low VN ratio (0/3071) in 'Surface Anatomy CHAPTER 2 Auricle 13 Helix Extemal acoustic meatus Tragus Intertragic notc'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[2].blocks[4].text: OCR artifact in '14 Ill Upper eyelid Medial CHAPTER 2 Surface Anatomy Lower eyelid Outline Of orbit Lacrima'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[4].text: low VN ratio (0/2467) in '14 Ill Upper eyelid Medial CHAPTER 2 Surface Anatomy Lower eyelid Outline Of orbit Lacrima'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[2].blocks[5].text: OCR artifact in 'Surface Anatomy CHAPTER 2 15 Zygomatic arch Temporomandibular joint Masseter muscle Angle '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[5].text: low VN ratio (0/3829) in 'Surface Anatomy CHAPTER 2 15 Zygomatic arch Temporomandibular joint Masseter muscle Angle '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[2].blocks[6].text: OCR artifact in '17 Parotid papilla Bucxal mucosa Labial mucosa Surface Anatomy CHAPTER 2 Maxillary vestibu'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[6].text: low VN ratio (0/2427) in '17 Parotid papilla Bucxal mucosa Labial mucosa Surface Anatomy CHAPTER 2 Maxillary vestibu'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[0].blocks[6].caption: low VN ratio (0/118) in 'Skeletal System CHAPTER 3 111 Zygomatic of the frontal Frontal of the zygomatic bone Zygom'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[2].blocks[0].text: OCR artifact in 'Skeletal system CHAPTER 3 11 : 33 epicondyle is a small prominence located superior to or '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[0].text: low VN ratio (0/5266) in 'Skeletal system CHAPTER 3 11 : 33 epicondyle is a small prominence located superior to or '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[2].blocks[1].text: OCR artifact in 'Skeletal System CHAPTER 3 111 35 TABLE 3-3 BONY OPENING(S) Carotid canals Skull Bony Openi'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[1].text: low VN ratio (0/3169) in 'Skeletal System CHAPTER 3 111 35 TABLE 3-3 BONY OPENING(S) Carotid canals Skull Bony Openi'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[2].blocks[2].text: OCR artifact in '38 CHAPTER 3 Skeletal System Nasal bone Lacrimal bone Zygomatic bone Inferior nasal concha'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[2].text: low VN ratio (0/1347) in '38 CHAPTER 3 Skeletal System Nasal bone Lacrimal bone Zygomatic bone Inferior nasal concha'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[2].blocks[3].text: OCR artifact in '40 111 CHAPTER 3 Nasion Bridge Of the nose Piriform aperture Skeletal System Nasal bones M'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[3].text: low VN ratio (0/3392) in '40 111 CHAPTER 3 Nasion Bridge Of the nose Piriform aperture Skeletal System Nasal bones M'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[4].text: low VN ratio (0/1484) in '42 CHAPTER 3 Skeletal System Coronal suture Parietal bone Squamosal suture Temporal bone L'"
+        }
+      ]
+    },
+    {
+      "slug": "illustrated-manual-injectable-fillers-sadick",
+      "total_issues": 8,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 7,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 1,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_meta.bookCitation: front-matter/copyright/TOC leak in 'Sadick NS (Ed.). Illustrated Manual of Injectable Fillers, 2nd Edition. CRC Press / Taylor'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[2].text: front-matter/copyright/TOC leak in 'Ấn bản thứ hai được xuất bản năm 2021 bởi CRC Press. 6000 Broken Sound Parkway NW, Suite 3'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[3].text: front-matter/copyright/TOC leak in 'và bởi CRC Press 2 Park Square, Milton Park, Abingdon, Oxon, OX14 4RN'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[4].text: front-matter/copyright/TOC leak in 'CRC Press là một thương hiệu thuộc Taylor & Francis Group, LLC.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[5].text: front-matter/copyright/TOC leak in 'Ấn bản đầu tiên do CRC Press xuất bản năm 2011 © 2021 Taylor & Francis Group, LLC'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[7].text: front-matter/copyright/TOC leak in 'Để được phép sao chụp hoặc sử dụng tài liệu điện tử từ tác phẩm này, vui lòng truy cập  ho'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[3].blocks[4].text: front-matter/copyright/TOC leak in '1. Codner MA, Kikkawa DO, Korn BS, Pacella SJ. Phẫu thuật tạo hình mí mắt và nâng cung mày'"
+        },
+        {
+          "kind": "img_blank",
+          "detail": "Blank/near-blank referenced image images/img_031.jpg: std=14.2, white=0.01, black=0.00"
+        }
+      ]
+    },
+    {
+      "slug": "lasers-lights-energy-tanzi",
+      "total_issues": 14,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 6,
+        "front_matter": 1,
+        "untranslated_en": 7,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[10].text: front-matter/copyright/TOC leak in 'Không một phần nào của ấn phẩm này được phép sao chép hoặc truyền tải dưới bất kỳ hình thứ'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[45].text: low VN ratio (4/85) in 'Lauren Meshkov Bonati, MD Phòng khám chuyên khoa da liễu Mountain Dermatology Specialists,'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[6].blocks[31].text: OCR artifact in 'Goldman L, Wilson RG, Hornby P, Meyer RG. Bức xạ Từ laser ruby xung ngắn: tác động của các'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[4].blocks[4].text: OCR artifact in 'Vì vậy, cần thận trọng khi điều trị cho bệnh nhân có làn da sẫm màu. Gần đây, nhiều phụ ki'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[5].blocks[3].text: low VN ratio (3/69) in 'X X X QS 694nm ruby QS 1064nm Nd:YAG X X X QS 650nm Nd:YAG X Tinh thể alexandrite X X QS v'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[28].text: low VN ratio (0/74) in 'TABLE 4.1 Commonly Used Commercially Available Lasers and Light Sources for Hair Removala'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[4].blocks[5].text: low VN ratio (6/212) in 'BBL (Sciton) IPL hình elip (Syneron- Candela, Wayland, MA, Rs(Cynosure, Westford, Med Flas'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[4].blocks[29].text: low VN ratio (4/95) in 'Lumea (Philips, Amsterdam, Hà Lan) Silkn SensEpil (Skinnovations, Israel) SmoothSkin (Cyde'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[4].blocks[42].text: low VN ratio (0/126) in 'aThis table is intended only as a reference aid. The authors have made every attempt to pr'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[3].sections[5].blocks[2].text: OCR artifact in 'Khái niệm về quang nhiệt phân đoạn. Nó bao gồm phần giới thiệu xuất sắc về công nghệ, cơ c'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[4].blocks[25].text: OCR artifact in 'Điều trị bằng phương pháp đông lạnh đối với ung thư biểu mô tế bào đáy nông: một thử nghiệ'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[6].blocks[13].text: low VN ratio (3/83) in 'CO2 , Carbon dioxide; EDFGF, sợi thủy tinh fluoride pha tạp erbium; YSGG, garnet yttrium-s'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[6].sections[4].blocks[19].text: OCR artifact in 'Trong lịch sử, việc sử dụng ánh sáng trong điều trị mụn trứng cá bắt đầu từ những năm 1940'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[6].sections[5].blocks[1].text: OCR artifact in 'Hình 14.1. Việc sử dụng axit aminolevulinic (ALA) bỏ qua tác động quyết định tốc độ của he'"
+        }
+      ]
+    },
+    {
+      "slug": "mcminn-head-neck-anatomy",
+      "total_issues": 1017,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 1,
+        "front_matter": 3,
+        "untranslated_en": 1013,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[10].text: low VN ratio (0/259) in 'Bari M. Logan MA, FMA, Hon MBIE, MAMAA Formerly University Prosector, Department of Anatom'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[11].text: low VN ratio (0/58) in 'Patricia A. Reynolds gps, meeps, MAODE (Open), PhD, FDSRCS (Eng), FDSRCS (Ed), FHEA'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[13].text: low VN ratio (0/176) in 'Scott Rice mses, BDS (Hons), MA Clin Ed, AKC, MFDSRCS (Eng), FHEA Academic Clinical Fellow'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[15].text: low VN ratio (0/123) in 'Photographer for Visuals Unlimited.com Formerly Chief Medical Laboratory Scientific Office'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[17].text: low VN ratio (0/62) in 'First edition 1981 Second edition 1994 Third edition 2004 Fourth edition 2010 Fifth editio'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[18].text: front-matter/copyright/TOC leak in 'The right of Bari M. Logan, Patricia A. Reynolds, Scott Rice, Ralph T. Hutchings to be ide'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[18].text: low VN ratio (0/163) in 'The right of Bari M. Logan, Patricia A. Reynolds, Scott Rice, Ralph T. Hutchings to be ide'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[19].text: front-matter/copyright/TOC leak in 'No part of this publication may be reproduced or transmitted in any form or by any means, '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[19].text: low VN ratio (0/410) in 'No part of this publication may be reproduced or transmitted in any form or by any means, '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[20].text: front-matter/copyright/TOC leak in 'This book and the individual contributions contained in it are protected under copyright b'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[20].text: low VN ratio (0/117) in 'This book and the individual contributions contained in it are protected under copyright b'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[21].text: low VN ratio (0/193) in 'Notices Knowledge and best practice in this field are constantly changing. As new research'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[22].text: low VN ratio (0/295) in 'Practitioners and researchers must always rely on their own experience and knowledge in ev'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[23].text: low VN ratio (0/479) in 'With respect to any drug or pharmaceutical products identified, readers are advised to che'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[24].text: low VN ratio (0/278) in 'To the fullest extent of the law, neither the Publisher nor the authors, contributors, or '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[28].text: low VN ratio (0/249) in 'Content Strategist: Jeremy Bowes Content Development Specialist: Joanne Scott Content Deve'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[29].text: low VN ratio (0/95) in 'This fifth edition of McMinn’‘s Color Atlas of Head and Neck Anatomy heralds 35 years of p'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[30].text: low VN ratio (0/145) in 'editions, of English, French, German, Italian, Japanese, Korean, Portuguese and Spanish; w'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[32].text: low VN ratio (0/104) in 'students, over the ensuing years it has also proved popular with Radiologists, Neuro, Skul'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[33].text: low VN ratio (0/126) in 'Plastic-reconstructive, Ophthalmic, Dental and ENT Surgeons. The book therefore continues '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[34].text: low VN ratio (0/109) in 'For this fifth edition, a fourth co-author, Scott Rice, joins the team bringing particular'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[35].text: low VN ratio (0/86) in 'field of head and neck imaging, adding a revised chapter on the subject using state-of-the'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[37].text: low VN ratio (0/102) in 'revised; whilst the anatomical element remains the same, techniques in the administration '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[42].text: low VN ratio (0/102) in 'There has been a major boost to the electronic version of the book with the inclusion by P'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[43].text: low VN ratio (0/95) in 'over 280 new illustrations expanding the imaging of normal and developmental structures, t'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[46].text: low VN ratio (0/102) in 'images relating to common dental conditions and diseases. Many of the clinico-pathological'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[55].text: low VN ratio (0/102) in 'will be appreciated and that the book will continue in its popularity and important contri'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[61].text: low VN ratio (0/70) in 'Robert ‘Bob’ McMinn was a medical graduate of the University of Glasgow. After leaving'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[62].text: low VN ratio (0/78) in 'hospital posts and service with the Royal Air Force in Iraq and Africa, he began his anato'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[63].text: low VN ratio (0/73) in 'career as a Demonstrator in Anatomy in Glasgow in 1950. He became a lecturer in the Univer'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[64].text: low VN ratio (0/73) in 'of Sheffield and was later Reader and then Titular Professor at King’s College, London. In'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[65].text: low VN ratio (0/74) in 'he was appointed to the Chair of Anatomy at the Royal College of Surgeons of England. Amon'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[66].text: low VN ratio (0/71) in 'his publications ‘A Colour Atlas of Human Anatomy’, with photographer R. T. Hutchings, was'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[67].text: low VN ratio (0/69) in 'first published in 1977 and became a worldwide best-seller, with translations into over 25'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[68].text: low VN ratio (0/70) in 'For this and other later atlases his co-authors added the name ‘McMinn’ to the titles in'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[69].text: low VN ratio (0/78) in 'recognition of his contribution to anatomical teaching. He was editor of the eighth and ni'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[70].text: low VN ratio (0/76) in 'editions of ‘Last’s Anatomy Regional and Applied’ which remains a standard work for surgic'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[71].text: low VN ratio (0/77) in 'trainees. He was programme secretary and later treasurer of the Anatomical Society of Grea'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[72].text: low VN ratio (0/79) in 'Britain and Ireland, and was a founder member and first secretary of the British Associati'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[4].blocks[0].text: low VN ratio (0/73) in 'Clinical Anatomists. At the International Anatomical Congress held in Cambridge in 2000 he'"
+        }
+      ]
+    },
+    {
+      "slug": "medical-english-gross-baumgart",
+      "total_issues": 1,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 1,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[8].sections[3].blocks[8].text: OCR artifact in 'On the c|ay of your departure it is a good idea to come to the airport early to allow enou'"
+        }
+      ]
+    },
+    {
+      "slug": "netter-atlas-human-anatomy",
+      "total_issues": 165,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 4,
+        "front_matter": 0,
+        "untranslated_en": 161,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[0].blocks[7].caption: low VN ratio (0/106) in 'Sources of arterial supply of face | Black: from internal carotid artery (via ophthalmic a'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[109].text: low VN ratio (0/121) in 'Note: Auricular branch of vagus nerve to external acoustic meatus and small area on poster'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[349].text: low VN ratio (0/100) in 'Tuberculum sellae Hypophyseal fossa Dorsum sellae Posterior clinoid process Carotid groove'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[353].text: low VN ratio (0/143) in 'Groove for lesser petrosal nerve Groove for greater petrosal nerve Arcuate eminence Trigem'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[357].text: low VN ratio (0/216) in 'Clivus Groove for inferior petrosal sinus Basilar part Groove for posterior meningeal vess'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[259].text: low VN ratio (0/113) in 'Vertebral body (C7) The uncovertebral joints of the cervical spine: anterior view (C3 to C'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[298].text: low VN ratio (0/71) in 'Ligamenta flava Vertebral artery Suboccipital nerve (dorsal ramus of C1 spinal nerve)'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[322].text: low VN ratio (0/75) in 'Principal part of tectorial membrane removed to expose deeper ligaments: posterior view'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[326].text: low VN ratio (0/80) in 'Posterior articular facet of dens (for transverse ligament of atlas) Anterior tubercle of '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[4].blocks[337].text: low VN ratio (0/68) in 'Semilunar hiatus (osteomeatal unit) with opening of anterior ethmoidal air cells'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[4].blocks[391].text: low VN ratio (0/83) in 'Sphenoidal process Orbital process Posterior nasal spine Perpendicular plate Horizontal pl'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[76].text: low VN ratio (0/100) in 'Anastomosis between posterior septal branch of sphenopalatine artery and greater palatine '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[5].blocks[116].text: OCR artifact in 'Tuyến mang tai tĩnh mạch Retroman- dibular'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[244].text: low VN ratio (0/81) in 'Horizontal section below lingula of mandible (superior view) demonstrating bed of parotid '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[263].text: low VN ratio (0/73) in 'Internal jugular vein, internal carotid artery, and nerves IX, X, and XII in carotid sheat'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[269].text: low VN ratio (0/79) in 'Superior cervical sympathetic ganglion Buccopharyngeal fascia and retropharyngeal space'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[270].text: low VN ratio (0/477) in 'Superior longitudinal muscle Vertical and transverse muscles Inferior longitudinal muscle '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[286].text: low VN ratio (0/70) in 'Insertion of temporalis muscle to coronoid process and anterior ramus of mandible'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[108].text: low VN ratio (0/98) in 'Postsynaptic fibers to vessels (sympathetic) and glands (parasympathetic) of nasal cavity,'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[142].text: low VN ratio (0/159) in 'Communication between greater palatine and nasopalatine nerves, and anastomosis between po'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[192].text: low VN ratio (0/100) in 'Sublingual fold with openings of sublingual ducts Sublingual caruncle with opening of subm'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[291].text: low VN ratio (0/106) in 'Styloid process Pharyngobasilar fascia Superior pharyngeal constrictor muscle Stylohyoid l'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[293].text: low VN ratio (0/156) in 'Stylopharyngeus muscle Stylohyoid muscle Middle pharyngeal constrictor muscle Digastric mu'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[305].text: low VN ratio (0/66) in 'Common trunk for facial, retromandibular, and lingual veins (common facial vein)'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[341].text: low VN ratio (0/99) in 'Via superior alveolar nerves Via pterygopalatine ganglion and nasopalatine and greater and'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[346].text: low VN ratio (0/79) in 'Via greater petrosal nerve, pterygopalatine ganglion, and greater and lesser palatine nerv'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[348].text: low VN ratio (0/82) in 'Via pharyngeal plexus Via tonsillar branches Taste plus general sensation via lingual bran'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[353].text: low VN ratio (0/95) in 'Trigeminal (V) (maxillary V2) Via pterygopalatine ganglion and nasopalatine and greater an'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[355].text: low VN ratio (0/82) in 'Via pharyngeal plexus Via tonsillar branches Taste plus general sensation via lingual bran'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[96].text: low VN ratio (0/94) in 'Soft palate Angle of mandible Submandibular gland Uvula Palatine tonsil Root of tongue Pal'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[101].text: low VN ratio (0/167) in 'Piriform fossa (recess) Cuneiform tubercle Fold over internal branch of superior laryngeal'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[140].text: low VN ratio (0/103) in 'Sphenoidal sinus Pharyngeal tonsil Torus tubarius Pharyngeal tubercle (basilar part of occ'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[145].text: low VN ratio (0/178) in 'Uvula Semilunar fold Supratonsillar fossa Palatine tonsil Palatopharyngeal arch Palatoglos'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[154].text: low VN ratio (0/75) in 'Pterygoid hamulus Pterygomandibular raphe Tonsillar branch of lesser palatine artery'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[155].text: low VN ratio (0/77) in 'Superior pharyngeal constrictor muscle Tonsillar branch of ascending pharyngeal artery'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[156].text: low VN ratio (0/81) in 'Palatoglossus muscle Palatopharyngeus muscle Tonsillar branch of ascending palatine artery'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[157].text: low VN ratio (0/106) in 'Tonsillar branch of facial artery Tonsillar branch of dorsal lingual artery Glossopharynge'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[247].text: low VN ratio (0/73) in 'Accessory nerve (XI) (cut) C1 spinal nerve (ventral ramus) (cut) C2 spinal nerve (ventral '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[380].text: low VN ratio (0/69) in 'Anterior deep cervical (pretracheal and thyroid) nodes (deep to infrahyoid muscles)'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[3].blocks[145].text: low VN ratio (0/75) in 'Foramen for superior laryngeal vessels and internal branch of superior laryngeal nerve'"
+        }
+      ]
+    },
+    {
+      "slug": "netter-head-neck-anatomy-norton",
+      "total_issues": 1286,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 2,
+        "front_matter": 0,
+        "untranslated_en": 1284,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[0].blocks[7].caption: low VN ratio (0/96) in '(from the dorsal part) Ultimobranchial body (from | neural crest to form the parafollicula'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[77].text: low VN ratio (0/98) in 'Masseter Temporalis Lateral pterygoid Medial pterygoid Mylohyoid Anterior digastric Tensor'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[137].text: low VN ratio (0/99) in 'Incus Malleus Future sphenomandibular ligament Portion mandibular bone surrounds Lesser co'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[155].text: low VN ratio (0/245) in 'Malleus, incus, sphenomandibular ligament, anterior ligament of malleus Stapes, styloid pr'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[204].text: low VN ratio (0/66) in '1 Between the 1st pharyngeal cleft and the 1st pharyngeal pouch Tympanic membrane'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[211].text: low VN ratio (0/71) in '2 A groove between the 2nd and 3rd pharyngeal arches Obliterated cervical sinus by the 2nd'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[212].text: low VN ratio (0/77) in 'pharyngeal arch, which grows over the clefts 3 A groove between the 3rd and 4th pharyngeal'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[4].blocks[75].text: low VN ratio (0/75) in 'Petrous portion of the temporal bone Mastoid process of the temporal bone Occipital bone'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[4].blocks[89].text: low VN ratio (0/89) in 'Upper lip Maxillary prominence (lateral part of upper lip) Medial nasal prominence (middle'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[4].blocks[94].text: low VN ratio (0/113) in 'Nose Frontonasal prominence (bridge of nose) Medial nasal prominence (nose attaching at ph'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[4].blocks[198].text: low VN ratio (0/78) in '4 Hypopharyngeal eminence Epiglottic swelling Arytenoid swelling Laryngotracheal groove'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[31].text: low VN ratio (0/138) in 'Sequence of anomalies initiated by hypoplastic mandible that causes glossoptosis. With pal'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[105].text: low VN ratio (0/64) in 'ossify along the frontal suture (metopic) in the 2nd year Helps form the foramen'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[106].text: low VN ratio (0/95) in 'cecum, which allows passage of an emissary vein that connects to the superior sagittal sin'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[110].text: low VN ratio (0/88) in 'The largest part of the frontal bone Forms the majority of the forehead Forms the supraorb'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[113].text: low VN ratio (0/80) in 'bone extends from the posterior part of the supraorbital margin Arachnoid foveae—depressio'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[114].text: low VN ratio (0/95) in 'caused by arachnoid granulations that push on the dura mater, causing bone resorption on t'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[130].text: low VN ratio (0/104) in 'The 4 corners:• Frontal–located at bregma• Sphenoid–located at pterion• Occipital–located '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[133].text: low VN ratio (0/70) in 'parietal are not ossi ed at birth and give rise to the fontanelles There are 2 parietal'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[148].text: low VN ratio (0/72) in 'lled with grooves made by branches of the middle meningeal a. Sigmoid sulcus is a groove'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[169].text: low VN ratio (0/125) in 'for 3 of the sinuses forming the con uence of the sinuses (the superior sagittal and the r'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[170].text: low VN ratio (0/73) in 'transverse sinus is for the occipital lobes of the brain The depression inferior to the'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[172].text: low VN ratio (0/73) in 'Endochondral Articulates with the temporal bone Is the portion lateral to the foramen'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[174].text: low VN ratio (0/74) in 'articulate with the atlas Contains the hypoglossal canal Forms a portion of the jugular'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[178].text: low VN ratio (0/95) in 'basilar portion that provides attachment for the superior constrictor Internal surface of '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[203].text: low VN ratio (0/83) in 'centers of ossi cation that give rise to the 3 major centers observed before birth There a'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[205].text: low VN ratio (0/116) in 'The largest portion of the bone 3 portions to the squamous part: • Temporal• Zygomatic pro'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[207].text: low VN ratio (0/74) in 'temporal portion lies a groove for the middle meningeal a. The zygomatic process extends'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[208].text: low VN ratio (0/150) in 'laterally and anteriorly from the squamous portion; it articulates with the temporal proce'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[209].text: low VN ratio (0/90) in 'to the zygomatic process; it articulates with the mandibular condyle, forming the temporom'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[211].text: low VN ratio (0/71) in 'apparatuses are located within the petrous part Helps separate the temporal and the'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[212].text: low VN ratio (0/85) in 'occipital lobes of the brain; it extends anteriorly and medially The medial part articulat'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[216].text: low VN ratio (0/89) in 'the petrous part of the temporal bone and the tympanic part of the temporal bone On the me'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[217].text: low VN ratio (0/92) in 'petrous part lie grooves for the superior and inferior petrosal sinuses On the posterior i'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[222].text: low VN ratio (0/84) in 'posterior, and inferior portions of the external acoustic meatus Anterior part forms the p'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[9].text: low VN ratio (0/100) in 'Petrous part Mastoid notch (for digastric m.) Occipital groove (for occipital a.) Jugular '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[38].text: low VN ratio (0/110) in 'the sella turcica, is saddle-shaped and possesses the anterior and posterior clinoid proce'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[39].text: low VN ratio (0/67) in 'of the sella turcica, houses the pituitary gland Dorsum sellae is a square-shaped'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[40].text: low VN ratio (0/75) in 'part of the bone that lies posterior to the sella turcica Clivus is the portion that slope'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[6].blocks[47].text: low VN ratio (0/69) in 'the posterior portion of the body of the sphenoid Endocranial portion helps form a'"
+        }
+      ]
+    },
+    {
+      "slug": "pbl-dermatology-chandy",
+      "total_issues": 7,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 6,
+        "untranslated_en": 1,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_meta.bookCitation: front-matter/copyright/TOC leak in 'Chandy RJ, Ghamrawi RI, Emmerich V, Heron CE, Feldman SR, Huang WW (eds.). Problem Based L'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[5].blocks[10].text: front-matter/copyright/TOC leak in 'Ảnh bìa được thiết kế: Shutterstock Ấn bản đầu tiên được xuất bản năm 2025 bởi CRC Press. '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[5].blocks[11].text: front-matter/copyright/TOC leak in '© 2025 selection and editorial matter, Rithi J. Chandy, Rima I. Ghamrawi, Veronica Emmeric'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[5].blocks[11].text: low VN ratio (0/145) in '© 2025 selection and editorial matter, Rithi J. Chandy, Rima I. Ghamrawi, Veronica Emmeric'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[5].blocks[13].text: front-matter/copyright/TOC leak in 'Để được phép sao chụp hoặc sử dụng tài liệu điện tử từ tác phẩm này, vui lòng truy cập  ho'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[8].blocks[8].text: front-matter/copyright/TOC leak in 'Cuốn sách này được tạo ra nhờ sự hợp tác của nhiều bác sĩ và sinh viên y khoa, nếu không c'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[9].sections[4].blocks[4].text: front-matter/copyright/TOC leak in '1. Ogbechie-Godec OA, Elbuluk N. Nám da: Một đánh giá toàn diện cập nhật. Dermatol Ter (He'"
+        }
+      ]
+    },
+    {
+      "slug": "regenerative-medicine-aesthetic-khan",
+      "total_issues": 7,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 7,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "front_matter",
+          "detail": "book_meta.bookCitation: front-matter/copyright/TOC leak in 'Y học Tái tạo trong Điều trị Thẩm mỹ: Tế bào gốc, SVF, PRP và PRF (CRC Press, 2022)'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[7].text: front-matter/copyright/TOC leak in 'Ấn bản đầu tiên được xuất bản năm 2022. do CRC Press xuất bản 6000 Broken Sound Parkway NW'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[8].text: front-matter/copyright/TOC leak in 'và bởi CRC Press 2 Park Square, Milton Park, Abingdon, Oxon, OX14 4RN'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[9].text: front-matter/copyright/TOC leak in '© 2022 Taylor & Francis Group, LLC'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[10].text: front-matter/copyright/TOC leak in 'CRC Press là một thương hiệu thuộc Taylor & Francis Group, LLC.'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[13].text: front-matter/copyright/TOC leak in 'Để được phép sao chép hoặc sử dụng tài liệu điện tử từ tác phẩm này, vui lòng truy cập  Ho'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[3].blocks[0].text: front-matter/copyright/TOC leak in 'Tên: Khan, Aamer, tác giả. Tiêu đề: Y học tái tạo trong điều trị thẩm mỹ: tế bào gốc, phân'"
+        }
+      ]
+    },
+    {
+      "slug": "sobotta-head-neck-neuroanatomy-16e",
+      "total_issues": 115,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 12,
+        "front_matter": 1,
+        "untranslated_en": 101,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 1,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[0].blocks[3].text: low VN ratio (6/130) in 'Các vùng chính ở mặt gồm: Regio frontalis, Regio orbitalis, Regio zygomatica, Regio nasali'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[0].blocks[4].text: low VN ratio (5/118) in 'Vùng bên và sau gồm: Regio parietalis, Regio temporalis, Regio auricularis, Regio occipita'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[2].blocks[0].text: front-matter/copyright/TOC leak in 'Hackerbrücke 6, 80335 Munich, Germany All business correspondence should be made with: boo'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[0].text: low VN ratio (1/146) in 'Hackerbrücke 6, 80335 Munich, Germany All business correspondence should be made with: boo'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[1].text: low VN ratio (0/440) in 'Table Head Overview.... Skeleton and Joints.... Muscles . Topography of Content Neurovascu'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[2].text: low VN ratio (0/103) in 'Overview Skeleton and Joints Muscles . Topography . Neurovascular Pathways Nose Mouth and '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[2].blocks[3].text: OCR artifact in 'Labium superius Labium inferius Lingua Mandibula 2 Palatum durum Overview Uvula palatina F'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[2].blocks[3].text: low VN ratio (0/3910) in 'Labium superius Labium inferius Lingua Mandibula 2 Palatum durum Overview Uvula palatina F'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[0].blocks[6].caption: low VN ratio (0/122) in 'Lingula mandibulae Sulcus mylohyoideus dea) Arcus alveolaris nandibularis Fovea sublingual'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[1].blocks[2].text: low VN ratio (3/142) in 'Hố sọ giữa: Canalis opticus (N. II, A. ophthalmica), Fissura orbitalis superior (N. III, I'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[1].blocks[3].text: low VN ratio (2/115) in 'Hố sọ sau: Meatus acusticus internus (N. VII, VIII), Foramen jugulare (N. IX, X, XI, V. ju'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[0].text: low VN ratio (0/104) in 'fraorbitalis gomatica buccalis iibulare roticum stoidea Regio oralis Regio mentali Trigonu'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[4].text: low VN ratio (0/853) in \"por Trg c N' AN Cm Lb su St Lb in pg' Me' Fig. 8.7 Most common measuring points of the fac\""
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[5].text: low VN ratio (0/127) in \"Brow fat prolapse Crow's feet Palpebromalar Lower eyelid fat prolapse 'Tear trough' Nasola\""
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[6].text: low VN ratio (0/318) in 'os temporale, pars squamosa Sutura squamosa Sutura coronalis Sutura sphenofrontalis Ira sp'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[2].blocks[7].text: low VN ratio (0/468) in 'crista frontalis Sulcus sinus sagittalis superioris Tuberculum sellae Impressiones gyrorum'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[0].text: low VN ratio (0/119) in 'Fonticulus anterior Ira frontalis) ajor *eum bitale >Ciduus Maxilla Foramen mentale Os par'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[3].text: low VN ratio (0/175) in 'Lingula mandibulae Sulcus mylohyoideus dea) Arcus alveolaris nandibularis Fovea sublingual'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[5].text: low VN ratio (0/93) in 'Tuberculum articulare landibularis articularis It space mus us Proc. styloideus Ramus mand'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[2].blocks[7].text: OCR artifact in 'and extends to the Proc. coronoideus. - Clinical Remarks Swelling of the Glandula parotide'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[7].text: low VN ratio (0/514) in 'and extends to the Proc. coronoideus. - Clinical Remarks Swelling of the Glandula parotide'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[3].blocks[0].text: low VN ratio (0/230) in \"oneurotica alis, talis 'oralis icialis sterior; laris (X) ialis (VIII deus (VII) tccalis g\""
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[0].blocks[6].caption: low VN ratio (0/116) in 'Glandula lacrimalis R. communicans* N. lingualis Nn. ciliares breves Ganglion ciliare Radi'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[2].blocks[0].text: low VN ratio (0/291) in \"Nodi lympho •yj;'g orius alis yntales M. sternoc Iles laterales, di superiores M. splenius\""
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[2].blocks[1].text: low VN ratio (0/203) in 'Sinus frontalis ura sinus frontalis I nasalis superior Os lacrimale uncinatus unaris anter'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[2].blocks[5].text: low VN ratio (0/71) in 'N. ethmoidalis anterior, (R. septalis) N. olfactorius [II, Fila olfactoria N. nasopalatinu'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[2].blocks[6].text: low VN ratio (0/98) in 'Ilossus . pterygoideus, ina medialis Hamulus pterygoideus M. geniohyoideus Corpus Os hyoid'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[2].blocks[7].text: low VN ratio (0/129) in 'Dens Siv nci us (decjduus Dens incisivus (permanens) I Dens incisivus (permanens) I Dens c'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[3].blocks[0].text: low VN ratio (0/77) in 'ntraorbitans Plexus pterygc V. facialis V. palatina descer V. alveolaris superior posterio'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[2].blocks[1].text: low VN ratio (0/93) in 'sweet sour salty N. laryngeus superior (N. vagus Rr. tonsillar (N. glossop Rr. linguales ('"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[2].blocks[2].text: low VN ratio (0/177) in 'Protuberantia mentalis iPhe mylohyoidea) Tuberc Venter anterior; Venter posterior — Lig. s'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[2].blocks[3].text: low VN ratio (0/124) in '(N. mandibularis [V/3]) ngualis )lossus hyoideus Iohyoideus Ganglion submandibulare M. hyo'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[4].sections[2].blocks[4].text: low VN ratio (0/410) in 'Glandula lacrimalis R. communicans* N. lingualis Nn. ciliares breves Ganglion ciliare Radi'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[0].blocks[5].caption: low VN ratio (0/116) in 'carous Interna, pars cavernosa Foramen lacerum petrosus major Cochlea custicus internus N.'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[2].blocks[0].text: low VN ratio (0/72) in 'N supraort)ltans, N. meatans N. supraorbitalis, R. lateralis A.; V. supraort)ltans A: V. f'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[2].blocks[1].text: low VN ratio (0/111) in ':onjunctivae superior retorii nfraorbitalis mica mucosa Papilla lacrimalis; Punctum I Plic'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[2].blocks[2].text: low VN ratio (0/147) in 'Periorbita M. levator palpebrae superioris M. rectus superior 2ctus lateralis noidale, la '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[2].blocks[3].text: low VN ratio (0/96) in \"Vagina interna Vagina externa opticus [II], Anulus tendineus communis 'ars canalis Dura ma\""
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[2].blocks[5].text: low VN ratio (0/132) in 'M. spntncter pupillae Iris M. dilatator pupillae Camera posterior bulbi Sinus venosus scle'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[5].sections[2].blocks[6].text: OCR artifact in 'Clinical Remarks The continuous apposition of lens fibres reduces the elasticity (as of ag'"
+        }
+      ]
+    },
+    {
+      "slug": "stem-cell-dermatology-ashique",
+      "total_issues": 14,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 5,
+        "front_matter": 1,
+        "untranslated_en": 8,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[7].blocks[43].text: low VN ratio (1/68) in 'IJMS, 24, 14349, 2023. 3. Schubert, M.-L., Hückelhoven, A., Hoffmann, J.-M., Schmitt, A., '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[7].blocks[48].text: low VN ratio (0/53) in 'Hoang, DM, Pham, PT, Bach, TQ, Ngo, ATL, Nguyen, QT, Phan, TTK, Nguyen, GH, Le, PTT,'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[7].blocks[50].text: OCR artifact in 'Bệnh tiểu đường. Nghiên cứu và trị liệu tế bào gốc, 15, 487, 2024. 8. FDA phê duyệt liệu p'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[3].blocks[19].text: low VN ratio (0/123) in 'immunomodulatory, anti-inflammatory activities of MSCs allow gradually removing of psoriat'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[3].blocks[27].text: low VN ratio (0/117) in 'CVD, metabolic disorders (diabetes, dyslipidemia, metabolic syndrome), inflammatory bowel '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[2].blocks[6].text: low VN ratio (0/59) in '1. Paller, A., Jaworski, JC, Simpson, EL, Boguniewicz, M., Russell, JJ, Block, JK, Tofte,'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[5].sections[2].blocks[12].text: low VN ratio (2/93) in 'Allergy Asthma Proc., 28, 5, 535, 1 tháng 9 năm 2007. 5. Palmer, CN, Irvine, AD, Terron-Kw'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[5].sections[4].blocks[1].text: front-matter/copyright/TOC leak in 'Viêm da: Tổng quan về các cơ hội và thách thức trong điều trị. Tạp chí Quốc tế về Y học Na'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[6].sections[5].blocks[13].text: OCR artifact in 'điều trị lão hóa do d-galactose gây ra (in vivo) thông qua việc ức chế sự biểu hiện quá mứ'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[7].sections[2].blocks[1].text: OCR artifact in '99. Prakoeswa, CRS, Pratiwi, FD, Herwanto, N., Citrashanty, I., Indramaya, DM, Murtiastuti'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[7].sections[5].blocks[5].text: OCR artifact in 'CRISPR, viết tắt của cụm từ \"clustered regularly interspaced short palin- dromic repeats\" '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[11].sections[4].blocks[3].text: OCR artifact in 'Oxid. Med. Cell Longev., 2021, 1, 5542241, 2021 tháng 1. Yang S, biên tập viên. 23. Mao, X'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[12].sections[4].blocks[14].text: low VN ratio (0/98) in 'Keratinocytes Melanocytes Basal membranes Hair follicles Adipocytes Collagen Fibroblasts B'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[12].sections[4].blocks[19].text: low VN ratio (0/139) in 'Cell proliferation Cell differentiation Gene mutations Protein expression mRNA expression '"
+        }
+      ]
+    },
+    {
+      "slug": "stem-cell-therapeutics-madan",
+      "total_issues": 10,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 2,
+        "front_matter": 0,
+        "untranslated_en": 8,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[22].text: low VN ratio (0/69) in 'GC: Glial Cell EnC: Endothelial Cell tCC: Type C Cell tBC: Type B Cell EpC: Ependymal Cell'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[5].blocks[25].text: OCR artifact in 'Khung đỡ để hỗ trợ tim bị nhồi máu là một chiến lược đầy hứa hẹn vì khả năng giảm thiểu ứn'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[0].blocks[5].caption: low VN ratio (0/107) in 'Cytokine Delivery Metabolic Support | Homing Signals Immune Modulation | Microenvironment '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[4].blocks[66].text: low VN ratio (1/94) in 'Maryam Taghavi Narmi1 , Nikoo Baghal Darbandi2 , Abdulwahab Teflischi Gharavi3 , Ali Babae'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[4].sections[6].blocks[32].text: OCR artifact in '184. Mittelbrunn, M., et al., Chuyển giao một chiều các exosome chứa microRNA từ tế bào T '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "slides_data[7].imageCaption: low VN ratio (0/104) in 'Cytokine Delivery Metabolic Support | Homing Signals Immune Modulation | Microenvironment '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "slides_data[10].imageCaption: low VN ratio (0/104) in 'proliferation, and | Enhanced injury response Improve heart disease recovery Improvement i'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "slides_data[19].imageCaption: low VN ratio (0/69) in 'Initial Derivation of Human iPSCs lines in Europe | First AESC Therapy Trail | for AMD'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "image_quiz_data[4].morphologicalClues: low VN ratio (2/95) in 'Bao gồm Cytokine Delivery, Metabolic Support, Homing Signals, Immune Modulation và Microen'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "image_quiz_data[13].morphologicalClues: low VN ratio (3/71) in \"Nhấn mạnh 'non-malignant self-transplantation' và 'ethical concerns and public debate'.\""
+        }
+      ]
+    },
+    {
+      "slug": "sti-clinic-pro",
+      "total_issues": 0,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 0,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": []
+    },
+    {
+      "slug": "test-your-vocabulary-medicine-collin",
+      "total_issues": 15,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 13,
+        "front_matter": 0,
+        "untranslated_en": 0,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 1,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 1
+      },
+      "samples": [
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[9].sections[2].blocks[1].text: OCR artifact in 'Communicative crossword 2 sheet B This crossword is not complete: you have only half the w'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "mcq_data[1].question: OCR artifact in \"Hoàn thành câu bệnh án sau: 'He suffered from a ______ of coughing in the night.'\""
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "mcq_data[3].question: OCR artifact in 'Gia đình bệnh nhân ký giấy đồng ý cho phép sử dụng tim của người thân trong ca ghép tạng. '"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "mcq_data[4].question: OCR artifact in 'Trước khi truyền máu, điều kiện bắt buộc về nhóm máu giữa người hiến và người nhận được di'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "mcq_data[6].question: OCR artifact in \"Trong khám lâm sàng vùng vai bị bỏng nắng, câu 'Her shoulders are still ______ where she g\""
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "mcq_data[7].question: OCR artifact in 'Trong sản khoa, mốc thai nhi có khả năng sống độc lập ngoài tử cung vào khoảng tuần thứ 28'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "mcq_data[20].question: OCR artifact in \"Hoàn thành câu sinh lý (How it works 1): 'The autonomic nervous system functions ______.'\""
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "mcq_data[26].question: OCR artifact in \"Hoàn thành câu về thuốc ức chế miễn dịch sau ghép tạng: 'The drug ______ the body's natura\""
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "mcq_data[28].question: OCR artifact in 'Khi khai thác bệnh sử bệnh nhân mắc bệnh nhiệt đới khi đi du lịch châu Phi, cụm động từ qu'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "mcq_data[29].question: OCR artifact in \"Chuyển câu sau sang dạng danh từ hóa (Nominalization) giữ nguyên nghĩa: 'The patient was r\""
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "image_quiz_data[0].question: OCR artifact in \"Trong câu số 3 ('The donor's blood must be ______ with the patient's') và câu số 4 ('The s\""
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "image_quiz_data[3].question: OCR artifact in \"Ở câu số 13 ('The ______ of the tissue from the growth showed that it was benign') và câu \""
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "image_quiz_data[3].followUpQuestion: OCR artifact in \"Câu số 16 ('It took her a lot of ______ even to walk a short distance') dùng danh từ nào?\""
+        },
+        {
+          "kind": "img_blank",
+          "detail": "Blank/near-blank referenced image images/img_019.jpg: std=17.1, white=0.89, black=0.00"
+        },
+        {
+          "kind": "img_unreferenced_bad",
+          "detail": "Unreferenced blank image still on disk: images/img_031.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "textbook-cosmetic-dermatology-baran",
+      "total_issues": 59,
+      "stats": {
+        "syntax_errors": 0,
+        "encoding_errors": 0,
+        "foreign_chars": 0,
+        "ocr_junk": 21,
+        "front_matter": 25,
+        "untranslated_en": 13,
+        "img_missing": 0,
+        "img_corrupt": 0,
+        "img_blank": 0,
+        "img_tiny": 0,
+        "img_extreme_ar": 0,
+        "img_duplicate_quiz": 0,
+        "img_unreferenced_bad": 0
+      },
+      "samples": [
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[1].blocks[10].text: low VN ratio (2/67) in 'Philippe Deprez Skin Tech Pharma Group và Clinica Hera Empuriabrava, Tây Ban Nha'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[3].blocks[92].text: OCR artifact in '42. Westphal T, Konschake W, Haase H, Vollmer M, Jünger M, Riebe H. Vớ nén y tế về độ ẩm d'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[0].sections[3].blocks[93].text: low VN ratio (3/63) in 'Bacqueville D., Duprat L., Guiraud B., Bessou-Touya S., Duplan H. Lão khoa: Sự mỏng manh'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[4].blocks[24].text: OCR artifact in 'Móng tay có hàm lượng liên kết disulfide cao (10,6% so với 1,2% ở da người), khiến móng ta'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[5].blocks[3].text: OCR artifact in 'lớp trung gian. Các nhà nghiên cứu này phát hiện ra rằng tốc độ khuếch tán của các phân tử'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[5].blocks[9].text: front-matter/copyright/TOC leak in '11. Martin D., Lippold BC Tính thấm in vitro của móng tay người và màng keratin từ móng gu'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[0].sections[5].blocks[11].text: OCR artifact in '35. Hui X., Hornby SB, Wester RC, Barbadillo S., Appa Y., Maibach HI. Sự thâm nhập và động'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[0].sections[5].blocks[11].text: front-matter/copyright/TOC leak in '35. Hui X., Hornby SB, Wester RC, Barbadillo S., Appa Y., Maibach HI. Sự thâm nhập và động'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[3].blocks[10].text: low VN ratio (0/383) in 'N-Ac-L-Ile-L-Ala-NH2 2+ 4+ 4+ N-Ac-L-Ieu-L-Ala-NH2 3+ N-Ac-L-Ieu-L-Ala-OH 2+ 3+ 4+ 4+ N-Ac'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[3].blocks[16].text: OCR artifact in '1. Van Scott EJ, Yu RJ Kiểm soát quá trình sừng hóa bằng các axit alpha hydroxy và các hợp'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[3].blocks[17].text: OCR artifact in '10. Bernstein EF, Underhill CB, Lakkaakorpi J., et al. Axit citric làm tăng độ dày biểu bì'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[3].blocks[18].text: front-matter/copyright/TOC leak in '29. Shapiro LJ, Weiss R., Webster D., et al. Bệnh vảy cá liên kết X do thiếu hụt steroid s'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[3].blocks[39].text: low VN ratio (7/195) in '— — Kiểm soát nhũ tương MỘT 50,75 3.03 1,0% Retinyl palmitate B 52,07 ns 4,88 ns C 65,45 A'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[3].blocks[48].text: front-matter/copyright/TOC leak in 'Sự thâm nhập và giải phóng retinyl axetat. Tạp chí Dược học Quốc tế. 404:281–288. 18. Kafi'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[1].sections[4].blocks[33].text: front-matter/copyright/TOC leak in '1) Thiele JJ, Dreher F., Packer L. Hệ thống phòng vệ chống oxy hóa trong da. Trong: Elsner'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[4].blocks[52].text: OCR artifact in 'HÌNH 11.1 Cấu trúc hóa học của hầu hết các retinoid phổ biến (dạng all- trans): (a) retino'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[1].sections[6].blocks[4].text: OCR artifact in '(10) Grondahl-Hansen J., Lund LR, Ralfkaier E., và cộng sự. Các chất hoạt hóa urokinase và'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[1].sections[6].blocks[9].text: low VN ratio (2/85) in 'Cécilia Brun, Simarna Kaur, Michael D. Southall, Christiane Bertin, Thierry Oddos và Georg'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[1].blocks[76].text: OCR artifact in '7. Dudley DK, Laughlin SA, Osterwalder U. Cân bằng quang phổ—Yêu cầu cơ bản cho một loại k'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[1].blocks[76].text: front-matter/copyright/TOC leak in '7. Dudley DK, Laughlin SA, Osterwalder U. Cân bằng quang phổ—Yêu cầu cơ bản cho một loại k'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[2].sections[1].blocks[77].text: front-matter/copyright/TOC leak in '16. FDA-FR 2011. Ghi nhãn và kiểm tra hiệu quả; các sản phẩm thuốc chống nắng dùng không c'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[1].blocks[97].text: OCR artifact in 'Vitamin E tự nhiên là chất chống oxy hóa gắn màng, tan trong lipid quan trọng nhất trong c'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[2].blocks[45].text: OCR artifact in 'da ở phụ nữ (Hoa Kỳ). Nguyên nhân gây ung thư và kiểm soát 2002; 13:221–230. 72. Hercberg '"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[2].blocks[51].text: low VN ratio (2/55) in 'Br J Dermatol 1998; 139:332–339. 91. Nhà vệ sinh Quevedo, Holstein TJ, Dyckman J., McDonal'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[4].blocks[59].text: OCR artifact in 'm o t p m s r e h Ot'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[5].blocks[64].text: low VN ratio (2/75) in 'Robert Baran, Nilton Gioia Di Chiacchio, Christel Scheers, Josette André và Douglas Schoon'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[2].sections[5].blocks[72].text: low VN ratio (1/75) in 'Dung môi: axeton, butyl axetat, etyl axetat, etyl lactat, dietyl succinat, alpha butyrolac'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[5].blocks[78].text: OCR artifact in 'Kem dưỡng móng tay dễ gãy có thể được thoa bằng cách mát-xa lên móng đã được làm ẩm bằng n'"
+        },
+        {
+          "kind": "ocr_junk",
+          "detail": "book_content[2].sections[5].blocks[96].text: OCR artifact in 'Lớp màng biến tính: Thông thường là loại nhựa toluene sulfon- amide formaldehyde (TSFR hoặ'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[3].blocks[29].text: front-matter/copyright/TOC leak in '1 Grove GL. Các kỹ thuật không xâm lấn để đánh giá kem dưỡng ẩm. Trong: Waggoner C, biên t'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[3].blocks[32].text: front-matter/copyright/TOC leak in '12 Sivamani R, Wu G, Maibach HH, et al. Nghiên cứu ma sát học trên da: Đo hệ số ma sát, Tr'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[3].blocks[34].text: front-matter/copyright/TOC leak in '30 Bauer A, Rönsch H, Elsner P, et al. Các biện pháp can thiệp để ngăn ngừa viêm da tay do'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[3].blocks[35].text: front-matter/copyright/TOC leak in '55 Jenkins HL, Tresise JA. J Soc Cosmet Chem 1969; 20:1. 56 De Paepe K, Janssens K, Hachem'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[3].blocks[38].text: front-matter/copyright/TOC leak in 'Cẩm nang các phương pháp không xâm lấn và da liễu. Boca Raton: CRC Press, 1995; trang 329–'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[3].blocks[40].text: front-matter/copyright/TOC leak in 'Elsner P, Berardesca E, Wilhelm KP, Maibach HI, biên tập. Kỹ thuật sinh học da: Cơ sinh họ'"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[3].blocks[43].text: front-matter/copyright/TOC leak in 'Boca Raton: Nhà xuất bản CRC Press, 1995; trang 345–347. 91 Hargens CW. Trong: Serup J, Je'"
+        },
+        {
+          "kind": "untranslated_en",
+          "detail": "book_content[3].sections[3].blocks[45].text: low VN ratio (0/56) in '1977; 69:315–317. 93 Pugliese PT, Potts JR. Trong: Elsner P, Berardesca E, Wilhelm KP, et '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[3].blocks[46].text: front-matter/copyright/TOC leak in 'Kỹ thuật sinh học của da: Cơ sinh học của da. Boca Raton: CRC Press, 2002; trang 147–159. '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[3].blocks[47].text: front-matter/copyright/TOC leak in 'Boca Raton: Nhà xuất bản CRC Press, 1995; trang 349–352. 95 Ivanova Z, Aleksiev T, Dobrev '"
+        },
+        {
+          "kind": "front_matter",
+          "detail": "book_content[3].sections[3].blocks[49].text: front-matter/copyright/TOC leak in '1981; 32:55–65. 97 Prall JK. J Sóc Cosmet Chem 1973; 24:693. 98 Falanga V, Bucalo B. JAAD '"
+        }
+      ]
+    }
+  ]
+}

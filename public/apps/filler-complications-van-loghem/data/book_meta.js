@@ -1,7 +1,7 @@
 window.BOOK_META = {
   "badge": "Thẩm mỹ · Biến chứng Filler",
   "appTitle": "Biến chứng Chất làm đầy Mô mềm (Jani van Loghem) — Hệ Thống Tự Học",
-  "bookCitation": "Soft Tissue Filler Complications: Prevention and Management — Jani van Loghem, Philippe Snozzi (CRC Press, 2023)",
+  "bookCitation": "Soft Tissue Filler Complications: Prevention and Management — Jani van Loghem, Philippe Snozzi (2023)",
   "pptxFooter": "Biến chứng Chất làm đầy Mô mềm (van Loghem)",
   "storageKey": "thbs_filler_complications_van_loghem_v1",
   "exportFilename": "tien_do_filler_complications_van_loghem.json",
