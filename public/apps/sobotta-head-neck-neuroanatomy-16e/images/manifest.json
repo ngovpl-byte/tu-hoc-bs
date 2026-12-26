@@ -1,14 +1,5 @@
 [
   {
-    "file": "img_002.jpg",
-    "width": 232,
-    "height": 270,
-    "chapter": "1",
-    "figureCode": "Hình tr.7",
-    "caption": "Hình minh họa trang 7 — Tổng quan vùng Đầu, Bề mặt & Nhân trắc Mặt",
-    "source": "Paulsen F, Waschke J (eds). Sobotta Atlas of Anatomy, 16th Edition: Head, Neck and Neuroanatomy. Elsevier."
-  },
-  {
     "file": "img_003.jpg",
     "width": 960,
     "height": 1288,
@@ -306,15 +297,6 @@
     "source": "Paulsen F, Waschke J (eds). Sobotta Atlas of Anatomy, 16th Edition: Head, Neck and Neuroanatomy. Elsevier."
   },
   {
-    "file": "img_036.jpg",
-    "width": 960,
-    "height": 229,
-    "chapter": "10",
-    "figureCode": "Hình tr.366",
-    "caption": "zontal and amacrine cells have a modifying effect on the transmission of information. The axons of the ganglionic cells join to form the N. ",
-    "source": "Paulsen F, Waschke J (eds). Sobotta Atlas of Anatomy, 16th Edition: Head, Neck and Neuroanatomy. Elsevier."
-  },
-  {
     "file": "img_037.jpg",
     "width": 960,
     "height": 695,
@@ -324,30 +306,12 @@
     "source": "Paulsen F, Waschke J (eds). Sobotta Atlas of Anatomy, 16th Edition: Head, Neck and Neuroanatomy. Elsevier."
   },
   {
-    "file": "img_038.jpg",
-    "width": 960,
-    "height": 219,
-    "chapter": "11",
-    "figureCode": "Hình tr.411",
-    "caption": "— Clinical Remarks Occlusions of the A. spinalis anterior (supply area —• Fig. 12.188) can be caused by thrombosis, tumours, etc., and can l",
-    "source": "Paulsen F, Waschke J (eds). Sobotta Atlas of Anatomy, 16th Edition: Head, Neck and Neuroanatomy. Elsevier."
-  },
-  {
     "file": "img_039.jpg",
     "width": 610,
     "height": 497,
     "chapter": "12",
     "figureCode": "Hình tr.422",
     "caption": "Tractus rubrospinalis Tractus corticospinalis lateralis Tractus vestibulospinalis lateralis la-fibres lb-fibres a I-fibres 71-fibres Tractus",
-    "source": "Paulsen F, Waschke J (eds). Sobotta Atlas of Anatomy, 16th Edition: Head, Neck and Neuroanatomy. Elsevier."
-  },
-  {
-    "file": "img_040.jpg",
-    "width": 226,
-    "height": 247,
-    "chapter": "12",
-    "figureCode": "Hình tr.436",
-    "caption": "Hình minh họa trang 436 — 12 Đôi Dây thần kinh Sọ, Tủy sống & Hệ Tự chủ",
     "source": "Paulsen F, Waschke J (eds). Sobotta Atlas of Anatomy, 16th Edition: Head, Neck and Neuroanatomy. Elsevier."
   }
 ]

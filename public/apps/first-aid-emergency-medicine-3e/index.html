@@ -306,7 +306,10 @@
   }
   .book-figure img {
     max-width: 100%;
-    max-height: 360px;
+    max-height: 380px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
     border-radius: 6px;
     cursor: zoom-in;
   }
@@ -365,7 +368,7 @@
   .slide-bullets { flex: 1.3; margin: 0; padding-left: 20px; }
   .slide-bullets li { margin-bottom: 10px; font-size: 16px; }
   .slide-img-box { flex: 1; text-align: center; }
-  .slide-img-box img { max-width: 100%; max-height: 310px; border-radius: 8px; border: 1px solid var(--border); cursor: zoom-in; }
+  .slide-img-box img { max-width: 100%; max-height: 330px; width: auto; height: auto; object-fit: contain; border-radius: 8px; border: 1px solid var(--border); cursor: zoom-in; }
   .slide-pearl {
     background: var(--amber-bg);
     color: var(--amber-text);
@@ -1242,7 +1245,7 @@
         <div class="card" style="padding:14px;">
           <span class="chip">${esc(chapLabel(im.chapter))} • ${esc(im.figureCode)}</span>
           <div style="text-align:center; margin:10px 0;">
-            <img src="${imgSrc(im.file)}" style="max-width:100%; max-height:220px; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, '${blindGallery ? "Đang bật chế độ che chú thích" : esc(im.caption).replace(/'/g,"\\'")}')">
+            <img src="${imgSrc(im.file)}" style="max-width:100%; max-height:240px; width:auto; height:auto; object-fit:contain; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, '${blindGallery ? "Đang bật chế độ che chú thích" : esc(im.caption).replace(/'/g,"\\'")}')">
           </div>
           <div style="font-size:13px; color:var(--text-muted);">
             ${blindGallery ? `<button class="btn btn-sm" onclick="this.outerHTML='${esc(im.caption).replace(/'/g,"\\'")}'">Hiện chú thích</button>` : esc(im.caption)}
@@ -1271,7 +1274,7 @@
         </div>
         <div class="grid-2" style="align-items:start;">
           <div style="text-align:center; background:var(--surface-alt); padding:16px; border-radius:12px; border:1px solid var(--border);">
-            <img src="${imgSrc(q.imageFile)}" style="max-width:100%; max-height:360px; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, 'Ca #${spotIdx+1} – Bấm vào đáp án để xem giải thích')" />
+            <img src="${imgSrc(q.imageFile)}" style="max-width:100%; max-height:380px; width:auto; height:auto; object-fit:contain; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, 'Ca #${spotIdx+1} – Bấm vào đáp án để xem giải thích')" />
             <div style="font-size:12.5px; color:var(--text-muted); margin-top:8px;">Bấm vào ảnh để phóng to (Kính lúp)</div>
             <div style="margin-top:10px;">
               <button class="btn btn-sm" onclick="document.getElementById('spotClue').style.display='block'">💡 Xem gợi ý hình thái</button>

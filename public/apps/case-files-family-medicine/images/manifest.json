@@ -1,23 +1,5 @@
 [
   {
-    "file": "img_003.jpg",
-    "width": 900,
-    "height": 297,
-    "chapter": "1",
-    "figureCode": "Hình tr.22",
-    "caption": "How to Approach Clinical Problems",
-    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Bal Reddy)."
-  },
-  {
-    "file": "img_004.jpg",
-    "width": 900,
-    "height": 297,
-    "chapter": "1",
-    "figureCode": "Hình tr.36",
-    "caption": "Clinical Cases | PHẦN II",
-    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Bal Reddy)."
-  },
-  {
     "file": "img_005.jpg",
     "width": 704,
     "height": 342,
@@ -69,15 +51,6 @@
     "chapter": "6",
     "figureCode": "Hình tr.672",
     "caption": "LỚP 1 LỚP 2 LỚP 3 LỚP 4 | PHÂN LOẠI MALLAMPATI | LỚP 1: Vòm miệng mềm, họng, lưỡi gà, trụ mũi LỚP 2: Vòm miệng mềm, họng, một phần lưỡi gà L",
-    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Bal Reddy)."
-  },
-  {
-    "file": "img_011.jpg",
-    "width": 900,
-    "height": 297,
-    "chapter": "6",
-    "figureCode": "Hình tr.710",
-    "caption": "Review Questions | PHẦN III",
     "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Bal Reddy)."
   }
 ]

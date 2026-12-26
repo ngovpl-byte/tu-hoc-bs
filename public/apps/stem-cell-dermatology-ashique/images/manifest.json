@@ -1,14 +1,5 @@
 [
   {
-    "file": "img_001.jpg",
-    "width": 900,
-    "height": 1350,
-    "chapter": "0",
-    "figureCode": "Bìa sách",
-    "caption": "Bìa sách Stem Cell Therapy in Dermatological Disorders (Ashique & Dey, 2025)",
-    "source": "Scrivener Publishing / Wiley"
-  },
-  {
     "file": "img_002.jpg",
     "width": 682,
     "height": 473,
@@ -79,15 +70,6 @@
     "figureCode": "Hình 10.1",
     "caption": "Hình 10.1: Tổng quan tiềm năng tái tạo, điều hòa miễn dịch và định vị của tế bào gốc [tr.284]",
     "source": "Chương 10"
-  },
-  {
-    "file": "img_010.jpg",
-    "width": 682,
-    "height": 202,
-    "chapter": "11",
-    "figureCode": "Hình 11.1",
-    "caption": "Hình 11.1: Bốn bước cơ chế tế bào gốc trong tái tạo và chữa lành da [tr.305]",
-    "source": "Chương 11"
   },
   {
     "file": "img_011.jpg",

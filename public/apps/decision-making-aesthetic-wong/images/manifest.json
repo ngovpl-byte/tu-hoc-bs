@@ -1,14 +1,5 @@
 [
   {
-    "file": "img_001.jpg",
-    "width": 960,
-    "height": 1371,
-    "chapter": "0",
-    "figureCode": "Bìa sách",
-    "caption": "Bìa sách Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "CRC Press, 2022"
-  },
-  {
     "file": "img_002.jpg",
     "width": 832,
     "height": 1125,
@@ -99,15 +90,6 @@
     "source": "Nguồn: Phỏng theo www.anatomy.tv, © Informa UK Ltd (Primal Pictures), 2021"
   },
   {
-    "file": "img_012.jpg",
-    "width": 832,
-    "height": 270,
-    "chapter": "5",
-    "figureCode": "Hình 5.5",
-    "caption": "Hình 5.5: Thang đo đánh giá độ nhô của đầu mũi từ 0 (nhô tối thiểu) đến 4 (nhô rất rõ rệt) [tr.84]",
-    "source": "Nguồn: Chương 5"
-  },
-  {
     "file": "img_013.jpg",
     "width": 540,
     "height": 538,
@@ -189,15 +171,6 @@
     "source": "Nguồn: Fundarò S và cs., 2018"
   },
   {
-    "file": "img_022.jpg",
-    "width": 832,
-    "height": 183,
-    "chapter": "7",
-    "figureCode": "Hình 7.6",
-    "caption": "Hình 7.6: Thang đánh giá mức độ nghiêm trọng của nếp gấp mũi má từ 0 (không có) đến 4 (rất nặng) [tr.108]",
-    "source": "Nguồn: Thang điểm Merz Aesthetics"
-  },
-  {
     "file": "img_023.jpg",
     "width": 558,
     "height": 557,
@@ -223,15 +196,6 @@
     "figureCode": "Hình 7.16",
     "caption": "Hình 7.16: Ca lâm sàng 7.3: đặt 3 sợi chỉ nâng cơ mỗi bên vùng má để nâng khối mô mềm và làm mờ nếp gấp mũi má [tr.115]",
     "source": "Nguồn: Ca lâm sàng 7.3, Chương 7"
-  },
-  {
-    "file": "img_026.jpg",
-    "width": 217,
-    "height": 464,
-    "chapter": "8",
-    "figureCode": "Hình 8.1(b)",
-    "caption": "Hình 8.1(b): Giải phẫu hệ mạch máu vùng cằm và hàm dưới (động mạch mặt, động mạch huyệt răng dưới, động mạch cằm và động mạch dưới cằm) [tr.119]",
-    "source": "Nguồn: Phỏng theo www.anatomy.tv, © Informa UK Ltd (Primal Pictures), 2021"
   },
   {
     "file": "img_027.jpg",
