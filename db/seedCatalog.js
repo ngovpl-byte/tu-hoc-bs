@@ -1321,6 +1321,27 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 30000,
     sort_order: 56
+  },
+  {
+    slug: 'cosmetic-injectables-sarkar',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Thực hành Tiêm Thẩm mỹ: Filler & Botulinum Toxin (Sarkar & Nair)',
+    short_title: 'Tiêm Thẩm mỹ (Sarkar & Nair)',
+    subtitle: 'Cosmetic Injectables in Practice: Dermal Fillers and Botulinum Toxin — Giải phẫu, kỹ thuật & biến chứng',
+    badge: 'Thẩm mỹ · Filler & Botulinum Toxin',
+    accent: '#7c3aed',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 25 slide · 48 MCQ · 18 Spot Test · 12 Tự luận · 36 Flashcards · 275 ảnh',
+    description: 'Hướng dẫn thực hành tiêm thẩm mỹ toàn diện từ nhóm tác giả Rashmi Sarkar & Vivek Nair: phân loại – lưu biến học chất làm đầy, giải phẫu vùng nguy hiểm, tiêm vùng thái dương – má – rãnh lệ – môi – mũi – bàn tay, độc tố Botulinum theo từng vùng và xử trí biến chứng tắc mạch.',
+    highlights: [
+      '12 chương lâm sàng chuyên sâu (603.406 ký tự sạch) kèm 275 hình minh họa giải phẫu & kỹ thuật tiêm',
+      '48 câu MCQ cân bằng đáp án & 18 ca Spot Test OSCE ẩn chú thích gốc',
+      '25 Slide bài giảng, 12 câu Tự luận Rubric 10đ và 36 Flashcards Anh–Việt'
+    ],
+    keywords: 'cosmetic injectables sarkar vivek nair dermal fillers botulinum toxin tiem tham my filler botox bien chung',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 57
   }
 ];
 
