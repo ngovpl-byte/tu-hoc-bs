@@ -103,10 +103,10 @@ async function run() {
     assert.strictEqual(healthRes.status, 200);
     const healthJson = await healthRes.json();
     assert.strictEqual(healthJson.ok, true);
-    assert.strictEqual(healthJson.appsCount, 53);
+    assert.strictEqual(healthJson.appsCount, 56);
 
-    console.log('2. Kiểm tra các trang công khai (15 chuyên ngành, 53 app, Telegram)...');
-    for (const p of ['/', '/chuyen-muc/noi-khoa', '/chuyen-muc/da-lieu', '/chuyen-muc/ngoai-than-kinh', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/laser-thiet-bi-nang-luong', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-atlas-human-anatomy/index.html', '/apps/botulinum-toxin-facial-harmony-flavio/index.html', '/mua-sach-dich', '/huong-dan']) {
+    console.log('2. Kiểm tra các trang công khai (15 chuyên ngành, 56 app, Tiếng Anh Bác sĩ, Telegram)...');
+    for (const p of ['/', '/chuyen-muc/noi-khoa', '/chuyen-muc/da-lieu', '/chuyen-muc/ngoai-than-kinh', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/laser-thiet-bi-nang-luong', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-atlas-human-anatomy/index.html', '/apps/test-your-vocabulary-medicine-collin/index.html', '/apps/illustrated-anatomy-head-neck-fehrenbach/index.html', '/apps/sobotta-head-neck-neuroanatomy-16e/index.html', '/mua-sach-dich', '/huong-dan']) {
       const r = await req(null, p);
       assert.strictEqual(r.status, 200, `Trang ${p} phải trả 200`);
       const text = await r.text();
@@ -115,8 +115,10 @@ async function run() {
       }
     }
     const homeHtml = await (await req(null, '/')).text();
-    assert.ok(homeHtml.includes('53 Ứng dụng tự học'));
+    assert.ok(homeHtml.includes('56 Ứng dụng tự học'));
     assert.ok(homeHtml.includes('15 Chuyên ngành'));
+    assert.ok(homeHtml.includes('Tiếng Anh Bác sĩ'));
+    assert.ok(homeHtml.includes('Mua App Học'));
     assert.ok(homeHtml.includes('Mua sách dịch'));
 
     console.log('3. Kiểm tra ẩn danh 100% toàn dự án & bộ lọc anonymizeText...');
@@ -333,7 +335,7 @@ async function run() {
     const musicJson = await musicRes.json();
     assert.ok(Array.isArray(musicJson.tracks));
 
-    // Bật thu phí 30% học thử & cấu hình ngân hàng + webhook token
+    // Bật thu phí 30% học thử & cấu hình ngân hàng + webhook token + Drive quà tặng sách dịch
     const saveOrderCfg30 = await req(jar, '/admin/orders/settings', {
       method: 'POST',
       headers: { 'content-type': 'application/x-www-form-urlencoded' },
@@ -346,10 +348,22 @@ async function run() {
         app_price_default: '10000',
         free_preview_percent: '30',
         combo_price_vnd: '199000',
+        bonus_drive_url: 'https://drive.google.com/drive/folders/test-sach-dich',
         paywall_enabled: '1'
       }).toString()
     });
     assert.strictEqual(saveOrderCfg30.status, 302);
+
+    const { buildThankYouEmailContent } = require('../services/emailService');
+    const mailPreview = buildThankYouEmailContent({
+      order: { app_title: 'Test App', unlock_key: 'THABC123', amount_vnd: 15000 },
+      driveUrl: 'https://drive.google.com/drive/folders/test-sach-dich',
+      magicUrl: 'http://localhost:3000/api/paywall/magic/THABC123',
+      payCfg: {}
+    });
+    assert.ok(mailPreview.html.includes('https://drive.google.com/drive/folders/test-sach-dich'));
+    assert.ok(mailPreview.html.includes('THABC123'));
+    assert.ok(mailPreview.subject.includes('Test App'));
 
     // Kiểm tra chế độ học thử 30% trên app thật (filler-complications-van-loghem: 12 chương, 60 MCQ)
     const previewHtmlRes = await req(null, '/apps/filler-complications-van-loghem/index.html');
@@ -384,6 +398,7 @@ async function run() {
         app_price_default: '10000',
         free_preview_percent: '0',
         combo_price_vnd: '199000',
+        bonus_drive_url: 'https://drive.google.com/drive/folders/test-sach-dich',
         paywall_enabled: '1'
       }).toString()
     });
@@ -431,11 +446,12 @@ async function run() {
     const whJson = await goodWebhook.json();
     assert.strictEqual(whJson.matched, true);
 
-    // Khách polling kiểm tra đơn -> nhận cookie mở khóa -> truy cập app trả 200
+    // Khách polling kiểm tra đơn -> nhận cookie mở khóa + driveUrl -> truy cập app trả 200
     const pollRes = await req(guestJar, `/api/paywall/orders/${orderData.orderCode}`);
     assert.strictEqual(pollRes.status, 200);
     const pollJson = await pollRes.json();
     assert.strictEqual(pollJson.unlocked, true);
+    assert.strictEqual(pollJson.driveUrl, 'https://drive.google.com/drive/folders/test-sach-dich');
 
     const guestUnlocked = await req(guestJar, '/apps/goi-sach-zip/index.html');
     assert.strictEqual(guestUnlocked.status, 200);

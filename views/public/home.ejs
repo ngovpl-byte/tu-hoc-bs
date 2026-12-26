@@ -28,6 +28,14 @@
     </div>
   </div>
 
+  <div style="background:linear-gradient(90deg,#ecfdf5,#eff6ff);border:1px solid #86efac;border-left:5px solid #16a34a;border-radius:10px;padding:12px 16px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+    <div style="font-size:0.92rem;color:#0f2942;">
+      <strong style="color:#166534;">🎁 Mua App Học — Tặng Ngay Sách Dịch Tiếng Việt (Google Drive)</strong><br>
+      <span style="color:#334155;">Nhập Email khi mua mã mở khóa bất kỳ app hoặc Combo: hệ thống tự động gửi <strong>thư cảm ơn, mã mở khóa &amp; link tải Sách dịch trên Google Drive</strong> ngay khi thanh toán!</span>
+    </div>
+    <a href="<%= buyBooksHref %>" style="padding:8px 14px;background:#16a34a;color:#ffffff;border-radius:6px;font-weight:700;text-decoration:none;white-space:nowrap;font-size:0.86rem;">🎁 Xem ưu đãi tặng sách →</a>
+  </div>
+
   <% if (featuredApp) { %>
     <a href="<%= viewerHref(featuredApp.slug) %>" class="featured-banner" style="background: <%= featuredApp.accent || '#0f4c81' %>;">
       <span>

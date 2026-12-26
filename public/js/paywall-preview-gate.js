@@ -123,7 +123,7 @@
     var tgPaneHtml = cfg.telegramBotUsername
       ? '<p style="font-size:13px;color:#334155;margin:0 0 12px;">Mua mã trực tiếp qua Bot Telegram tự động — nhận mã mở khóa ngay sau khi thanh toán:</p>' +
         '<a href="' + botDeepApp + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0088cc;margin-bottom:8px;">🤖 Mua App này qua Bot (' + cfg.priceFormatted + ') ↗</a>' +
-        '<a href="' + botDeepAll + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0f4c81;">💎 Mua Combo 53 App qua Bot (' + cfg.comboPriceFormatted + ') ↗</a>'
+        '<a href="' + botDeepAll + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0f4c81;">💎 Mua Combo 56 App qua Bot (' + cfg.comboPriceFormatted + ') ↗</a>'
       : '<p style="font-size:13px;color:#475569;">Bot Telegram chưa được kích hoạt bởi quản trị viên. Vui lòng dùng tab <b>VietQR</b> hoặc vào trang <a href="/mua-sach-dich" target="_blank">Mua sách dịch</a>.</p>';
 
     backdrop.innerHTML =
@@ -139,9 +139,10 @@
       '  <div id="thbs-pane-qr">' +
       '    <div class="thbs-plan-row">' +
       '      <button type="button" class="thbs-plan-btn active" data-plan="single"><strong>App này</strong><br><span style="color:#0d7377;font-weight:700;">' + cfg.priceFormatted + '</span></button>' +
-      '      <button type="button" class="thbs-plan-btn" data-plan="combo"><strong>💎 Combo Toàn bộ 53 App</strong><br><span style="color:#6d28d9;font-weight:700;">' + cfg.comboPriceFormatted + '</span></button>' +
+      '      <button type="button" class="thbs-plan-btn" data-plan="combo"><strong>💎 Combo Toàn bộ 56 App</strong><br><span style="color:#6d28d9;font-weight:700;">' + cfg.comboPriceFormatted + '</span></button>' +
       '    </div>' +
-      '    <input type="text" id="thbsModalContact" class="thbs-input" placeholder="Email hoặc Telegram nhận mã (tùy chọn)">' +
+      '    <div style="background:#ecfdf5;border:1px solid #86efac;color:#166534;font-size:12px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎁 <strong>Mua App Tặng Sách Dịch:</strong> Nhập Email để nhận thư cảm ơn, mã mở khóa &amp; link tải Sách dịch Google Drive ngay sau khi chuyển khoản!</div>' +
+      '    <input type="email" id="thbsModalContact" class="thbs-input" placeholder="Email nhận mã & link tải sách dịch Google Drive">' +
       '    <button type="button" id="thbsModalCreateQr" class="thbs-primary-btn">Tạo mã QR thanh toán</button>' +
       '    <div id="thbsModalQrResult" style="display:none;margin-top:12px;text-align:center;">' +
       '      <img id="thbsModalQrImg" src="" alt="VietQR" style="max-width:210px;border-radius:8px;border:1px solid #cbd5e1;margin:0 auto 8px;display:block;">' +
@@ -239,12 +240,13 @@
             var pj = await pr.json();
             if (pj.unlocked) {
               clearInterval(pollTimer);
-              qrStatus.textContent = '✅ Đã mở khóa! Đang tải lại 100% nội dung...';
+              qrStatus.innerHTML = '✅ Đã mở khóa! Đang tải lại 100% nội dung...' +
+                (pj.driveUrl ? '<br><a href="' + pj.driveUrl + '" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;padding:6px 12px;background:#16a34a;color:#fff;border-radius:6px;text-decoration:none;">🎁 Tải Sách dịch tặng kèm (Google Drive) ↗</a>' : '');
               qrStatus.style.color = '#16a34a';
               if (window.parent && window.parent !== window) {
                 window.parent.postMessage({ type: 'THBS_UNLOCKED' }, '*');
               }
-              window.location.reload();
+              setTimeout(function () { window.location.reload(); }, pj.driveUrl ? 1800 : 300);
             }
           } catch (e) {}
         }, 4000);

@@ -106,11 +106,11 @@ const SPECIALTIES = [
     sort_order: 13
   },
   {
-    name: 'Tiếng Anh Y khoa',
+    name: 'Tiếng Anh Bác sĩ',
     slug: 'tieng-anh-y-khoa',
     accent: '#4f46e5',
-    hero_subtitle: 'Tiếng Anh Y khoa Lâm sàng (Peter Gross & Daniel C. Baumgart): giao tiếp bệnh sử, khám và hồ sơ bệnh án.',
-    description: 'Rèn luyện thuật ngữ, hội thoại lâm sàng và đọc hiểu tài liệu y khoa tiếng Anh.',
+    hero_subtitle: 'Tiếng Anh chuyên ngành cho Bác sĩ: Giao tiếp lâm sàng (Gross & Baumgart) và Luyện Từ vựng Y khoa (Peter Collin).',
+    description: 'Rèn luyện tiếng Anh chuyên ngành, từ vựng lâm sàng, hỏi bệnh sử và trình bày ca bệnh bằng tiếng Anh.',
     sort_order: 14
   },
   {
@@ -1256,6 +1256,71 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 10000,
     sort_order: 53
+  },
+
+  // === 3 APP DỰNG TỪ OCR SÁCH SCAN ===
+  {
+    slug: 'test-your-vocabulary-medicine-collin',
+    category_slug: 'tieng-anh-y-khoa',
+    title: 'Luyện Từ vựng Tiếng Anh Y khoa (Peter Collin)',
+    short_title: 'Từ vựng Y khoa (Peter Collin)',
+    subtitle: 'Test Your Vocabulary for Medicine — Gốc từ Hy Lạp/Latin, chuyên khoa & giao tiếp bệnh viện',
+    badge: 'Tiếng Anh Bác sĩ · Từ vựng Y khoa',
+    accent: '#4f46e5',
+    level: 'co-ban',
+    stats: '11 chương · 23 slide · 50 MCQ · 14 Spot Test · 11 Tự luận · 48 Flashcards · 40 ảnh',
+    description: 'Sách bài tập từ vựng tiếng Anh chuyên ngành Y khoa của Peter Collin (OCR & hệ thống hóa song ngữ Anh–Việt): tiền tố/hậu tố, giải phẫu, triệu chứng, khoa phòng, dụng cụ, thuốc và giao tiếp bệnh nhân.',
+    highlights: [
+      '11 chuyên đề luyện từ vựng y khoa song ngữ Anh–Việt bám sát bài tập gốc',
+      '50 câu MCQ phân biệt thuật ngữ – cụm từ chuẩn & 14 ca Spot Test trang bài tập',
+      '23 Slide bài giảng, 11 bài Tự luận Rubric 10đ và 48 Flashcards Anh–Việt'
+    ],
+    keywords: 'test your vocabulary medicine peter collin tieng anh bac si av chuyen nganh y khoa',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 54
+  },
+  {
+    slug: 'illustrated-anatomy-head-neck-fehrenbach',
+    category_slug: 'giai-phau-hoc',
+    title: 'Giải phẫu Minh họa Đầu & Cổ (Margaret J. Fehrenbach)',
+    short_title: 'Giải phẫu Đầu & Cổ (Fehrenbach)',
+    subtitle: 'Illustrated Anatomy of the Head and Neck — Giải phẫu bề mặt, xương, cơ, mạch máu & thần kinh V/VII',
+    badge: 'Giải phẫu · Fehrenbach',
+    accent: '#0f766e',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 25 slide · 51 MCQ · 15 Spot Test · 12 Tự luận · 48 Flashcards · 40 ảnh',
+    description: 'Giáo trình giải phẫu đầu cổ trực quan của Margaret J. Fehrenbach: vùng mặt, xương sọ, khớp thái dương hàm, tuyến nước bọt, dây thần kinh sọ, mạch máu, hạch bạch huyết và khoang cổ sâu.',
+    highlights: [
+      '12 chương giải phẫu đầu cổ chi tiết kèm 40 hình minh họa độ nét cao',
+      '51 câu MCQ giải phẫu – gây tê vùng mặt & 15 ca Spot Test OSCE ẩn chú thích',
+      '25 Slide bài giảng, 12 câu Tự luận Rubric 10đ và 48 Flashcards Anh–Việt'
+    ],
+    keywords: 'illustrated anatomy head neck fehrenbach giai phau dau co day v day vii tuyen nuoc bot',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 55
+  },
+  {
+    slug: 'sobotta-head-neck-neuroanatomy-16e',
+    category_slug: 'giai-phau-hoc',
+    title: 'Atlas Sobotta: Đầu, Cổ & Giải phẫu Thần kinh (Ấn bản 16)',
+    short_title: 'Atlas Sobotta 16e (Đầu & Cổ)',
+    subtitle: 'Sobotta Atlas of Anatomy: Head, Neck and Neuroanatomy, 16th Edition',
+    badge: 'Giải phẫu · Sobotta 16e',
+    accent: '#0369a1',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 25 slide · 50 MCQ · 15 Spot Test · 11 Tự luận · 48 Flashcards · 40 ảnh',
+    description: 'Đại atlas Sobotta ấn bản 16 về Đầu, Cổ & Giải phẫu Thần kinh: xương sọ, mặt, hốc mũi – miệng – hầu – thanh quản, ổ mắt – tai, não bộ, thân não, đường dẫn truyền và 12 dây sọ.',
+    highlights: [
+      '12 chương bao quát Giải phẫu Đầu Cổ & Thần kinh học kèm 40 bản vẽ Sobotta',
+      '50 câu MCQ định khu thần kinh – mạch máu & 15 ca Spot Test OSCE ẩn chú thích',
+      '25 Slide bài giảng, 11 câu Tự luận Rubric 10đ và 48 Flashcards Anh–Việt'
+    ],
+    keywords: 'sobotta 16e head neck neuroanatomy giai phau than kinh dau co nao bo day so',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 56
   }
 ];
 

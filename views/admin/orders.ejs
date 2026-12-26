@@ -57,6 +57,43 @@
         <label>Telegram Admin Chat ID (nhắn /myid cho Bot để lấy, dùng để nhận thông báo &amp; duyệt đơn 1 chạm)</label>
         <input type="text" name="telegram_admin_chat_id" value="<%= payCfg.telegramAdminChatId %>" placeholder="VD: 123456789">
       </div>
+
+      <div class="form-group full" style="border-top:1px solid #e2e8f0;padding-top:12px;margin-top:6px;">
+        <strong style="color:#166534;">🎁 Quà tặng Sách dịch (Google Drive) &amp; Email Cảm ơn Tự động</strong>
+      </div>
+      <div class="form-group full">
+        <label>Link thư mục Google Drive Sách dịch tặng kèm (cho phép tải)</label>
+        <input type="url" name="bonus_drive_url" value="<%= payCfg.bonusDriveUrl %>" placeholder="https://drive.google.com/drive/folders/...">
+      </div>
+      <div class="form-group">
+        <label>SMTP Host (Gmail: smtp.gmail.com)</label>
+        <input type="text" name="smtp_host" value="<%= payCfg.smtpHost %>" placeholder="smtp.gmail.com">
+      </div>
+      <div class="form-group">
+        <label>SMTP Port (465 SSL hoặc 587 TLS)</label>
+        <input type="number" name="smtp_port" value="<%= payCfg.smtpPort %>" placeholder="465">
+      </div>
+      <div class="form-group">
+        <label>SMTP Email gửi đi (VD: gmail@gmail.com)</label>
+        <input type="text" name="smtp_user" value="<%= payCfg.smtpUser %>" placeholder="yourmail@gmail.com">
+      </div>
+      <div class="form-group">
+        <label>SMTP App Password (16 ký tự Gmail App Password)</label>
+        <input type="password" name="smtp_pass" value="<%= payCfg.smtpPass %>" placeholder="xxxx xxxx xxxx xxxx">
+      </div>
+      <div class="form-group full">
+        <label>Tên hiển thị người gửi (SMTP From, tùy chọn)</label>
+        <input type="text" name="smtp_from" value="<%= payCfg.smtpFrom %>" placeholder="Tự học BS <yourmail@gmail.com>">
+      </div>
+      <div class="form-group full">
+        <label>Tiêu đề Email cảm ơn (hỗ trợ {app_title}, {unlock_key})</label>
+        <input type="text" name="email_thank_you_subject" value="<%= payCfg.emailThankYouSubject %>">
+      </div>
+      <div class="form-group full">
+        <label>Nội dung lời cảm ơn trong Email</label>
+        <textarea name="email_thank_you_note" rows="2"><%= payCfg.emailThankYouNote %></textarea>
+      </div>
+
       <div class="form-group full">
         <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
           <input type="checkbox" name="paywall_enabled" value="1" style="width:auto;" <%= payCfg.paywallEnabled ? 'checked' : '' %>>
@@ -77,6 +114,11 @@
       <button type="submit" class="btn btn-secondary">🤖 Kích hoạt Webhook Bot Telegram</button>
     </form>
   </div>
+  <form method="POST" action="/admin/orders/email/test" style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <input type="email" name="test_email" placeholder="Nhập email nhận thử (gửi kèm link Drive)" required style="padding:7px 10px;border:1px solid #cbd5e1;border-radius:6px;min-width:260px;">
+    <button type="submit" class="btn btn-secondary">📧 Gửi Email cảm ơn &amp; Drive thử nghiệm</button>
+  </form>
   <% if (typeof telegramWebhookUrl !== 'undefined') { %>
     <p style="font-size:0.82rem;color:#64748b;margin-top:8px;">Telegram Webhook URL: <code><%= telegramWebhookUrl %></code></p>
   <% } %>
@@ -90,7 +132,7 @@
       <div class="form-group">
         <label>Chọn ứng dụng</label>
         <select name="app_slug" required>
-          <option value="*">💎 Combo Mở khóa Toàn bộ 53 Ứng dụng (<%= formatVnd(payCfg.comboPriceVnd) %>)</option>
+          <option value="*">💎 Combo Mở khóa Toàn bộ 56 Ứng dụng (<%= formatVnd(payCfg.comboPriceVnd) %>)</option>
           <% apps.forEach(a => { %>
             <option value="<%= a.slug %>"><%= a.title %> (<%= Number(a.is_paid) === 1 ? 'Thu phí' : 'Miễn phí' %>)</option>
           <% }) %>
@@ -121,7 +163,12 @@
               <td><code><%= o.order_code %></code></td>
               <td><%= o.app_title %><br><small style="color:#64748b;">/<%= o.app_slug %></small></td>
               <td><strong><%= formatVnd(o.amount_vnd) %></strong></td>
-              <td><%= o.customer_contact || '—' %></td>
+              <td>
+                <%= o.customer_contact || '—' %>
+                <% if (o.email_sent_at) { %>
+                  <br><small style="color:#16a34a;">📧 Đã gửi email</small>
+                <% } %>
+              </td>
               <td>
                 <% if (o.status === 'paid') { %>
                   <span class="badge badge-green">Đã thanh toán</span>
@@ -132,11 +179,17 @@
                 <% } %>
               </td>
               <td>
-                <div style="display:flex;gap:6px;">
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
                   <% if (o.status !== 'paid') { %>
                     <form method="POST" action="/admin/orders/<%= o.id %>/approve" style="margin:0;">
                       <input type="hidden" name="_csrf" value="<%= csrfToken %>">
                       <button type="submit" class="btn btn-primary btn-sm">Duyệt</button>
+                    </form>
+                  <% } %>
+                  <% if (o.status === 'paid' && typeof extractEmail === 'function' && extractEmail(o.customer_contact)) { %>
+                    <form method="POST" action="/admin/orders/<%= o.id %>/resend-email" style="margin:0;">
+                      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                      <button type="submit" class="btn btn-secondary btn-sm">📧 Gửi email</button>
                     </form>
                   <% } %>
                   <% if (o.status !== 'cancelled') { %>

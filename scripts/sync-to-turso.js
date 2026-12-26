@@ -48,21 +48,25 @@ async function main() {
     `).run(c.id, c.name, c.slug, c.description || '', c.accent || '#0d7377', c.hero_subtitle || '', c.sort_order || 0, c.created_at);
   }
 
+  try {
+    await cloudDb.prepare("ALTER TABLE apps ADD COLUMN book_drive_url TEXT DEFAULT ''").run();
+  } catch (e) { /* cột đã tồn tại */ }
+
   for (const a of readAll('SELECT * FROM apps')) {
     await cloudDb.prepare(`
       INSERT OR REPLACE INTO apps (
         id, slug, title, short_title, subtitle, category_id, badge, accent, level,
         stats, description, highlights_json, keywords, entry_file, app_type,
         external_url, file_size, file_count, is_featured, is_published, is_paid,
-        price_vnd, free_preview_note, sort_order, view_count, created_at, updated_at
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        price_vnd, free_preview_note, book_drive_url, sort_order, view_count, created_at, updated_at
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     `).run(
       a.id, a.slug, a.title, a.short_title, a.subtitle || '', a.category_id,
       a.badge || '', a.accent || '#0d7377', a.level || 'sau-dai-hoc',
       a.stats || '', a.description || '', a.highlights_json || '[]', a.keywords || '',
       a.entry_file || 'index.html', a.app_type || 'html', a.external_url || '',
       a.file_size || 0, a.file_count || 1, a.is_featured || 0, a.is_published ?? 1,
-      a.is_paid || 0, a.price_vnd || 0, a.free_preview_note || '',
+      a.is_paid || 0, a.price_vnd || 0, a.free_preview_note || '', a.book_drive_url || '',
       a.sort_order || 0, a.view_count || 0, a.created_at, a.updated_at
     );
   }
@@ -76,20 +80,23 @@ async function main() {
     }
   }
 
-  try {
-    await cloudDb.prepare("ALTER TABLE app_orders ADD COLUMN telegram_chat_id TEXT DEFAULT ''").run();
-  } catch (e) { /* cột đã tồn tại */ }
+  for (const [col, def] of [['telegram_chat_id', "TEXT DEFAULT ''"], ['email_sent_at', 'DATETIME']]) {
+    try {
+      await cloudDb.prepare(`ALTER TABLE app_orders ADD COLUMN ${col} ${def}`).run();
+    } catch (e) { /* cột đã tồn tại */ }
+  }
 
   try {
     for (const o of readAll('SELECT * FROM app_orders')) {
       await cloudDb.prepare(`
         INSERT OR REPLACE INTO app_orders (
           id, order_code, unlock_key, app_slug, app_title, amount_vnd,
-          customer_contact, telegram_chat_id, status, payment_ref, paid_at, created_at
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+          customer_contact, telegram_chat_id, status, payment_ref, email_sent_at, paid_at, created_at
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       `).run(
         o.id, o.order_code, o.unlock_key, o.app_slug, o.app_title, o.amount_vnd,
-        o.customer_contact || '', o.telegram_chat_id || '', o.status, o.payment_ref || '', o.paid_at, o.created_at
+        o.customer_contact || '', o.telegram_chat_id || '', o.status, o.payment_ref || '',
+        o.email_sent_at || null, o.paid_at, o.created_at
       );
     }
   } catch (e) { /* bảng chưa có ở DB cũ */ }

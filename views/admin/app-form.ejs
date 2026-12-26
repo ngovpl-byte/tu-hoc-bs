@@ -151,6 +151,11 @@
         <label for="price_vnd">Giá mở khóa riêng (VNĐ, để 0 dùng giá mặc định)</label>
         <input type="number" id="price_vnd" name="price_vnd" min="0" step="1000" value="<%= (app && app.price_vnd !== undefined) ? app.price_vnd : 0 %>">
       </div>
+
+      <div class="form-group full">
+        <label for="book_drive_url">🎁 Link Google Drive sách dịch tặng riêng cho app này (để trống sẽ dùng thư mục Drive chung)</label>
+        <input type="url" id="book_drive_url" name="book_drive_url" value="<%= (app && app.book_drive_url) || '' %>" placeholder="https://drive.google.com/drive/folders/...">
+      </div>
     </div>
 
     <div style="display:flex;gap:10px;margin-top:0.5rem;">

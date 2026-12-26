@@ -8,6 +8,10 @@ const {
   buildVietQrUrl,
   getEffectiveAppPrice
 } = require('./paymentService');
+const {
+  resolveBonusDriveUrl,
+  sendOrderThankYouEmail
+} = require('./emailService');
 
 function getBaseUrl(req) {
   if (req) {
@@ -78,7 +82,7 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
   let amountVnd = 0;
 
   if (slug === '*' || slug === 'all') {
-    appTitle = 'Combo Mở khóa Toàn bộ 53 Ứng dụng';
+    appTitle = 'Combo Mở khóa Toàn bộ 56 Ứng dụng';
     amountVnd = cfg.comboPriceVnd || 199000;
   } else {
     const app = await db.prepare('SELECT * FROM apps WHERE slug = ? AND is_published = 1').get(slug);
@@ -154,19 +158,24 @@ async function notifyTelegramOrderPaid(db, order, baseUrl) {
   }
   const cleanBase = (baseUrl || getBaseUrl(null)).replace(/\/+$/, '');
   const magicUrl = `${cleanBase}/api/paywall/magic/${encodeURIComponent(order.unlock_key)}`;
+  const driveUrl = await resolveBonusDriveUrl(db, order.app_slug, cfg);
   const text =
     `🎉 <b>Thanh toán thành công!</b>\n\n` +
     `📘 <b>Ứng dụng:</b> ${escHtml(order.app_title)}\n` +
     `🔑 <b>Mã mở khóa của bạn:</b> <code>${escHtml(order.unlock_key)}</code>\n\n` +
-    `Bấm nút bên dưới để mở khóa tự động trên trình duyệt, hoặc nhập mã <code>${escHtml(order.unlock_key)}</code> vào ô <b>Nhập mã mở khóa</b> trên web.`;
+    `Bấm nút bên dưới để mở khóa tự động trên trình duyệt, hoặc nhập mã <code>${escHtml(order.unlock_key)}</code> vào ô <b>Nhập mã mở khóa</b> trên web.` +
+    (driveUrl ? `\n\n🎁 <b>Quà tặng kèm:</b> Bạn được tặng link tải Sách dịch tiếng Việt trên Google Drive bên dưới!` : '');
+
+  const rows = [
+    [{ text: '🚀 Bấm để mở khóa ngay trên Web', url: magicUrl }]
+  ];
+  if (driveUrl) {
+    rows.push([{ text: '🎁 Tải Sách dịch tặng kèm (Google Drive)', url: driveUrl }]);
+  }
+  rows.push([{ text: '📚 Mua thêm ứng dụng khác', callback_data: 'menu:home' }]);
 
   return sendMessage(cfg.telegramBotToken, order.telegram_chat_id, text, {
-    reply_markup: {
-      inline_keyboard: [
-        [{ text: '🚀 Bấm để mở khóa ngay trên Web', url: magicUrl }],
-        [{ text: '📚 Mua thêm ứng dụng khác', callback_data: 'menu:home' }]
-      ]
-    }
+    reply_markup: { inline_keyboard: rows }
   });
 }
 
@@ -202,7 +211,7 @@ async function sendMainMenu(token, chatId, cfg, baseUrl) {
     reply_markup: {
       inline_keyboard: [
         [{ text: '📚 Chọn theo 15 Chuyên ngành', callback_data: 'menu:specialties' }],
-        [{ text: `💎 Combo Toàn bộ 53 App (${formatVnd(cfg.comboPriceVnd)})`, callback_data: 'buy:*' }],
+        [{ text: `💎 Combo Toàn bộ 56 App (${formatVnd(cfg.comboPriceVnd)})`, callback_data: 'buy:*' }],
         [{ text: '🔑 Đơn hàng & Mã của tôi', callback_data: 'menu:orders' }],
         [{ text: '🌐 Mở Web Tự học BS', url: cleanBase }]
       ]
@@ -378,7 +387,9 @@ async function handleTelegramUpdate(db, update, baseUrl) {
           "UPDATE app_orders SET status = 'paid', payment_ref = 'telegram-admin', paid_at = CURRENT_TIMESTAMP WHERE id = ?"
         ).run(order.id);
         await db.flush();
-        await notifyTelegramOrderPaid(db, { ...order, status: 'paid' }, cleanBase);
+        const paidOrder = { ...order, status: 'paid' };
+        await notifyTelegramOrderPaid(db, paidOrder, cleanBase);
+        sendOrderThankYouEmail(db, paidOrder, cleanBase).catch(() => {});
         await sendMessage(token, chatId, `✅ Đã duyệt đơn <code>${escHtml(code)}</code> và gửi mã cho khách.`);
       } else {
         await db.prepare("UPDATE app_orders SET status = 'cancelled' WHERE id = ?").run(order.id);
@@ -471,7 +482,9 @@ async function handleTelegramUpdate(db, update, baseUrl) {
           "UPDATE app_orders SET status = 'paid', payment_ref = 'telegram-admin', paid_at = CURRENT_TIMESTAMP WHERE id = ?"
         ).run(order.id);
         await db.flush();
-        await notifyTelegramOrderPaid(db, { ...order, status: 'paid' }, cleanBase);
+        const paidOrder = { ...order, status: 'paid' };
+        await notifyTelegramOrderPaid(db, paidOrder, cleanBase);
+        sendOrderThankYouEmail(db, paidOrder, cleanBase).catch(() => {});
         await sendMessage(token, chatId, `✅ Đã duyệt đơn <code>${escHtml(code)}</code>.`);
         return { handled: true };
       }

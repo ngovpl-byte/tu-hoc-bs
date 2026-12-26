@@ -18,6 +18,10 @@ const {
   notifyTelegramOrderPaid,
   handleTelegramUpdate
 } = require('../services/telegramBot');
+const {
+  resolveBonusDriveUrl,
+  sendOrderThankYouEmail
+} = require('../services/emailService');
 
 function createPaymentsRouter() {
   const router = express.Router();
@@ -81,12 +85,15 @@ function createPaymentsRouter() {
       res.setHeader('Cache-Control', 'no-store');
       if (order.status === 'paid') {
         appendUnlockCookie(req, res, order.app_slug);
+        const cfg = await getPaymentConfig(db);
+        const driveUrl = await resolveBonusDriveUrl(db, order.app_slug, cfg);
         return res.json({
           orderCode: order.order_code,
           status: 'paid',
           unlocked: true,
           unlockKey: order.unlock_key,
-          appSlug: order.app_slug
+          appSlug: order.app_slug,
+          driveUrl
         });
       }
       res.json({
@@ -136,7 +143,9 @@ function createPaymentsRouter() {
 
       const result = await processIncomingTransfer(db, { amount, content, reference });
       if (result.matched && !result.alreadyPaid && result.order) {
-        notifyTelegramOrderPaid(db, result.order, getBaseUrl(req)).catch(() => {});
+        const base = getBaseUrl(req);
+        notifyTelegramOrderPaid(db, result.order, base).catch(() => {});
+        sendOrderThankYouEmail(db, result.order, base).catch(() => {});
       }
       res.json({ ok: true, ...result });
     } catch (err) {

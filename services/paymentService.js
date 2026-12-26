@@ -38,7 +38,7 @@ async function getPaymentConfig(db) {
   if (db) {
     try {
       const rows = await db.prepare(
-        "SELECT key, value FROM settings WHERE key IN ('payment_bank_code','payment_account_no','payment_account_name','payment_webhook_token','paywall_enabled','app_price_default','free_preview_percent','combo_price_vnd','telegram_bot_token','telegram_bot_username','telegram_bot_secret','telegram_admin_chat_id')"
+        "SELECT key, value FROM settings WHERE key IN ('payment_bank_code','payment_account_no','payment_account_name','payment_webhook_token','paywall_enabled','app_price_default','free_preview_percent','combo_price_vnd','telegram_bot_token','telegram_bot_username','telegram_bot_secret','telegram_admin_chat_id','bonus_drive_url','smtp_host','smtp_port','smtp_user','smtp_pass','smtp_from','email_thank_you_subject','email_thank_you_note')"
       ).all();
       for (const r of rows || []) map[r.key] = r.value;
     } catch (e) { /* ignore */ }
@@ -51,6 +51,7 @@ async function getPaymentConfig(db) {
     : 30;
   const parsedCombo = parseInt(map.combo_price_vnd, 10);
   const comboPriceVnd = Number.isFinite(parsedCombo) && parsedCombo >= 1000 ? parsedCombo : 199000;
+  const parsedSmtpPort = parseInt(map.smtp_port || process.env.SMTP_PORT, 10);
 
   return {
     bankCode: String(map.payment_bank_code || process.env.PAYMENT_BANK_CODE || '').trim().toUpperCase(),
@@ -64,7 +65,17 @@ async function getPaymentConfig(db) {
     telegramBotToken: String(map.telegram_bot_token || process.env.TELEGRAM_BOT_TOKEN || '').trim(),
     telegramBotUsername: String(map.telegram_bot_username || process.env.TELEGRAM_BOT_USERNAME || '').replace(/^@+/, '').trim(),
     telegramBotSecret: String(map.telegram_bot_secret || process.env.TELEGRAM_BOT_SECRET || '').trim(),
-    telegramAdminChatId: String(map.telegram_admin_chat_id || process.env.TELEGRAM_ADMIN_CHAT_ID || '').trim()
+    telegramAdminChatId: String(map.telegram_admin_chat_id || process.env.TELEGRAM_ADMIN_CHAT_ID || '').trim(),
+    bonusDriveUrl: String(map.bonus_drive_url || process.env.BONUS_DRIVE_URL || '').trim(),
+    smtpHost: String(map.smtp_host || process.env.SMTP_HOST || 'smtp.gmail.com').trim(),
+    smtpPort: Number.isFinite(parsedSmtpPort) && parsedSmtpPort > 0 ? parsedSmtpPort : 465,
+    smtpUser: String(map.smtp_user || process.env.SMTP_USER || '').trim(),
+    smtpPass: String(map.smtp_pass || process.env.SMTP_PASS || '').trim(),
+    smtpFrom: String(map.smtp_from || process.env.SMTP_FROM || '').trim(),
+    emailThankYouSubject: String(map.email_thank_you_subject || '').trim()
+      || '🎁 Cảm ơn bạn đã mở khóa {app_title} — Mã mở khóa & Quà tặng Sách dịch',
+    emailThankYouNote: String(map.email_thank_you_note || '').trim()
+      || 'Chân thành cảm ơn bạn đã tin tưởng và ủng hộ Tự học BS! Chúc bạn học tập thật hiệu quả và ứng dụng tốt trong thực hành lâm sàng.'
   };
 }
 

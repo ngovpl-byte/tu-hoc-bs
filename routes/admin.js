@@ -31,6 +31,11 @@ const {
   notifyTelegramOrderPaid,
   setupTelegramWebhook
 } = require('../services/telegramBot');
+const {
+  extractEmail,
+  sendOrderThankYouEmail,
+  sendTestEmail
+} = require('../services/emailService');
 
 function createAdminRouter() {
   const router = express.Router();
@@ -210,6 +215,8 @@ function createAdminRouter() {
       const isPaid = req.body.is_paid === '1' ? 1 : 0;
       const priceVnd = Math.max(0, parseInt(req.body.price_vnd, 10) || 0);
       const freePreviewNote = String(req.body.free_preview_note || '').trim();
+      const rawDriveUrl = String(req.body.book_drive_url || '').trim();
+      const bookDriveUrl = isSafeExternalUrl(rawDriveUrl) ? rawDriveUrl : '';
 
       if (isFeatured) {
         await db.prepare('UPDATE apps SET is_featured = 0').run();
@@ -219,12 +226,12 @@ function createAdminRouter() {
         INSERT INTO apps (
           slug, title, short_title, subtitle, category_id, badge, accent, level,
           stats, description, highlights_json, keywords, entry_file, app_type,
-          external_url, file_size, file_count, is_featured, is_published, is_paid, price_vnd, free_preview_note, sort_order
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+          external_url, file_size, file_count, is_featured, is_published, is_paid, price_vnd, free_preview_note, book_drive_url, sort_order
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
       `).run(
         slug, title, shortTitle, subtitle, categoryId, badge, accent, level,
         stats, description, highlightsJson, keywords, entryFile, appType,
-        externalUrl, fileSize, fileCount, isFeatured, isPublished, isPaid, priceVnd, freePreviewNote, sortOrder
+        externalUrl, fileSize, fileCount, isFeatured, isPublished, isPaid, priceVnd, freePreviewNote, bookDriveUrl, sortOrder
       );
       await db.flush();
 
@@ -367,6 +374,8 @@ function createAdminRouter() {
       const isPaid = req.body.is_paid === '1' ? 1 : 0;
       const priceVnd = Math.max(0, parseInt(req.body.price_vnd, 10) || 0);
       const freePreviewNote = String(req.body.free_preview_note || '').trim();
+      const rawDriveUrl = String(req.body.book_drive_url || '').trim();
+      const bookDriveUrl = isSafeExternalUrl(rawDriveUrl) ? rawDriveUrl : '';
 
       if (isFeatured) {
         await db.prepare('UPDATE apps SET is_featured = 0').run();
@@ -378,14 +387,14 @@ function createAdminRouter() {
           badge = ?, accent = ?, level = ?, stats = ?, description = ?,
           highlights_json = ?, keywords = ?, entry_file = ?, app_type = ?,
           external_url = ?, file_size = ?, file_count = ?, is_featured = ?,
-          is_published = ?, is_paid = ?, price_vnd = ?, free_preview_note = ?, sort_order = ?, updated_at = CURRENT_TIMESTAMP
+          is_published = ?, is_paid = ?, price_vnd = ?, free_preview_note = ?, book_drive_url = ?, sort_order = ?, updated_at = CURRENT_TIMESTAMP
         WHERE id = ?
       `).run(
         newSlug, title, shortTitle, subtitle, categoryId,
         badge, accent, level, stats, description,
         highlightsJson, keywords, entryFile, appType,
         externalUrl, fileSize, fileCount, isFeatured,
-        isPublished, isPaid, priceVnd, freePreviewNote, sortOrder, existing.id
+        isPublished, isPaid, priceVnd, freePreviewNote, bookDriveUrl, sortOrder, existing.id
       );
       await db.flush();
 
@@ -627,7 +636,8 @@ function createAdminRouter() {
         orders,
         webhookUrl,
         telegramWebhookUrl,
-        formatVnd
+        formatVnd,
+        extractEmail
       });
     } catch (err) {
       next(err);
@@ -650,6 +660,15 @@ function createAdminRouter() {
       const tgBotToken = String(req.body.telegram_bot_token || '').trim().slice(0, 180);
       const tgBotUsername = String(req.body.telegram_bot_username || '').replace(/^@+/, '').trim().slice(0, 80);
       const tgAdminChatId = String(req.body.telegram_admin_chat_id || '').trim().slice(0, 60);
+      const rawBonusDrive = String(req.body.bonus_drive_url || '').trim();
+      const bonusDriveUrl = isSafeExternalUrl(rawBonusDrive) ? rawBonusDrive : '';
+      const smtpHost = String(req.body.smtp_host || 'smtp.gmail.com').trim().slice(0, 120);
+      const smtpPort = String(Math.max(1, parseInt(req.body.smtp_port, 10) || 465));
+      const smtpUser = String(req.body.smtp_user || '').trim().slice(0, 120);
+      const smtpPass = String(req.body.smtp_pass || '').trim().slice(0, 120);
+      const smtpFrom = String(req.body.smtp_from || '').trim().slice(0, 150);
+      const emailSubject = String(req.body.email_thank_you_subject || '').trim().slice(0, 200);
+      const emailNote = String(req.body.email_thank_you_note || '').trim().slice(0, 1000);
 
       const pairs = [
         ['payment_bank_code', bankCode],
@@ -662,13 +681,21 @@ function createAdminRouter() {
         ['combo_price_vnd', String(comboPriceVnd)],
         ['telegram_bot_token', tgBotToken],
         ['telegram_bot_username', tgBotUsername],
-        ['telegram_admin_chat_id', tgAdminChatId]
+        ['telegram_admin_chat_id', tgAdminChatId],
+        ['bonus_drive_url', bonusDriveUrl],
+        ['smtp_host', smtpHost],
+        ['smtp_port', smtpPort],
+        ['smtp_user', smtpUser],
+        ['smtp_pass', smtpPass],
+        ['smtp_from', smtpFrom],
+        ['email_thank_you_subject', emailSubject],
+        ['email_thank_you_note', emailNote]
       ];
       for (const [k, v] of pairs) {
         await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(k, v);
       }
       await db.flush();
-      setFlash(req, 'success', 'Đã lưu cấu hình VietQR, Paywall 30% & Bot Telegram.');
+      setFlash(req, 'success', 'Đã lưu cấu hình VietQR, Quà tặng Google Drive, Email & Bot Telegram.');
       res.redirect('/admin/orders');
     } catch (err) {
       next(err);
@@ -715,10 +742,48 @@ function createAdminRouter() {
         setFlash(req, 'error', created.error);
         return res.redirect('/admin/orders');
       }
+      if (created.order) {
+        sendOrderThankYouEmail(db, created.order, getBaseUrl(req)).catch(() => {});
+      }
       setFlash(req, 'success', `Đã tạo mã mở khóa thủ công cho "${created.appTitle}": ${created.unlockKey}`);
       res.redirect('/admin/orders');
     } catch (err) {
       next(err);
+    }
+  });
+
+  router.post('/orders/email/test', verifyCsrf, async (req, res, next) => {
+    try {
+      const result = await sendTestEmail(db, req.body.test_email, getBaseUrl(req));
+      if (!result.sent) {
+        setFlash(req, 'error', result.error || 'Không gửi được email thử nghiệm.');
+      } else {
+        setFlash(req, 'success', `Đã gửi email cảm ơn + link Drive thử nghiệm tới ${result.to}.`);
+      }
+      res.redirect('/admin/orders');
+    } catch (err) {
+      setFlash(req, 'error', `Lỗi gửi email: ${err.message || err}`);
+      res.redirect('/admin/orders');
+    }
+  });
+
+  router.post('/orders/:id/resend-email', verifyCsrf, async (req, res, next) => {
+    try {
+      const order = await db.prepare('SELECT * FROM app_orders WHERE id = ?').get(req.params.id);
+      if (!order) {
+        setFlash(req, 'error', 'Không tìm thấy đơn hàng.');
+        return res.redirect('/admin/orders');
+      }
+      const result = await sendOrderThankYouEmail(db, order, getBaseUrl(req));
+      if (!result.sent) {
+        setFlash(req, 'error', `Chưa gửi được email (${result.reason}). Kiểm tra địa chỉ email khách hàng và cấu hình SMTP.`);
+      } else {
+        setFlash(req, 'success', `Đã gửi lại email cảm ơn & quà tặng sách dịch tới ${result.to}.`);
+      }
+      res.redirect('/admin/orders');
+    } catch (err) {
+      setFlash(req, 'error', `Lỗi gửi email: ${err.message || err}`);
+      res.redirect('/admin/orders');
     }
   });
 
@@ -730,7 +795,10 @@ function createAdminRouter() {
       ).run(req.params.id);
       await db.flush();
       if (order) {
-        notifyTelegramOrderPaid(db, { ...order, status: 'paid' }, getBaseUrl(req)).catch(() => {});
+        const paidOrder = { ...order, status: 'paid' };
+        const base = getBaseUrl(req);
+        notifyTelegramOrderPaid(db, paidOrder, base).catch(() => {});
+        sendOrderThankYouEmail(db, paidOrder, base).catch(() => {});
       }
       setFlash(req, 'success', 'Đã duyệt đơn thanh toán.');
       res.redirect('/admin/orders');

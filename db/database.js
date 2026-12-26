@@ -303,6 +303,7 @@ CREATE TABLE IF NOT EXISTS apps (
   is_paid INTEGER DEFAULT 0,
   price_vnd INTEGER DEFAULT 0,
   free_preview_note TEXT DEFAULT '',
+  book_drive_url TEXT DEFAULT '',
   sort_order INTEGER DEFAULT 0,
   view_count INTEGER DEFAULT 0,
   created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
@@ -320,6 +321,7 @@ CREATE TABLE IF NOT EXISTS app_orders (
   telegram_chat_id TEXT DEFAULT '',
   status TEXT NOT NULL DEFAULT 'pending_payment',
   payment_ref TEXT DEFAULT '',
+  email_sent_at DATETIME,
   paid_at DATETIME,
   created_at DATETIME DEFAULT CURRENT_TIMESTAMP
 );
@@ -348,7 +350,7 @@ async function seedInitialData(db) {
 
   const defaultSettings = {
     site_name: 'Tự học BS',
-    site_tagline: 'Cổng Tự học Y khoa Tương tác · 15 Chuyên ngành · 53 Ứng dụng',
+    site_tagline: 'Cổng Tự học Y khoa Tương tác · 15 Chuyên ngành · 56 Ứng dụng',
     hero_title: 'Trung tâm Tự học Y khoa Tương tác',
     hero_description: 'Kho ứng dụng tự học, luyện trắc nghiệm MCQ, thẻ ghi nhớ Flashcards và tình huống lâm sàng trực tuyến. Tiến độ học được lưu ngay trên trình duyệt của bạn.',
     hero_notice: 'Các ứng dụng trên web là bản rút gọn để dễ học. Nếu cần mua bản sách dịch tiếng Việt đầy đủ, vui lòng liên hệ qua Telegram.',
@@ -367,6 +369,14 @@ async function seedInitialData(db) {
     telegram_bot_username: '',
     telegram_bot_secret: '',
     telegram_admin_chat_id: '',
+    bonus_drive_url: '',
+    smtp_host: 'smtp.gmail.com',
+    smtp_port: '465',
+    smtp_user: '',
+    smtp_pass: '',
+    smtp_from: '',
+    email_thank_you_subject: '🎁 Cảm ơn bạn đã mở khóa {app_title} — Mã mở khóa & Quà tặng Sách dịch',
+    email_thank_you_note: 'Chân thành cảm ơn bạn đã tin tưởng và ủng hộ Tự học BS! Chúc bạn học tập thật hiệu quả và ứng dụng tốt trong thực hành lâm sàng.',
     telegram_url: '',
     telegram_handle: '',
     book_purchase_title: 'Cần mua bản sách dịch tiếng Việt đầy đủ?',
@@ -411,7 +421,8 @@ async function ensureMigrations(db) {
   const cols = [
     ['is_paid', 'INTEGER DEFAULT 0'],
     ['price_vnd', 'INTEGER DEFAULT 0'],
-    ['free_preview_note', "TEXT DEFAULT ''"]
+    ['free_preview_note', "TEXT DEFAULT ''"],
+    ['book_drive_url', "TEXT DEFAULT ''"]
   ];
   for (const [col, def] of cols) {
     try {
@@ -420,10 +431,12 @@ async function ensureMigrations(db) {
       // Cột đã tồn tại
     }
   }
-  try {
-    await db.prepare("ALTER TABLE app_orders ADD COLUMN telegram_chat_id TEXT DEFAULT ''").run();
-  } catch (e) {
-    // Cột đã tồn tại
+  for (const [col, def] of [['telegram_chat_id', "TEXT DEFAULT ''"], ['email_sent_at', 'DATETIME']]) {
+    try {
+      await db.prepare(`ALTER TABLE app_orders ADD COLUMN ${col} ${def}`).run();
+    } catch (e) {
+      // Cột đã tồn tại
+    }
   }
 }
 
