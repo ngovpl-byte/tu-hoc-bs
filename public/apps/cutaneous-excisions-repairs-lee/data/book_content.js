@@ -1,1 +1,1524 @@
-window.BOOK_CHAPTERS = [{"id": "1", "order": 1, "label": "Chương 1", "shortLabel": "Ch.1", "title": "Nguyên lý & Kỹ thuật Khâu Vết thương Da", "meta": "Chương 1 · Khâu nhiều lớp, nút vuông, mũi đệm & khâu chìm", "sections": [{"id": "u1_s1", "code": "1.1", "title": "Nút vuông & Mũi khâu gián đoạn đơn giản", "blocks": [{"type": "paragraph", "text": "Nắm vững kỹ thuật khâu vết thương là nền tảng quyết định kết quả chức năng và thẩm mỹ của mọi ca phẫu thuật da liễu. Mép vết thương cần được lật nhẹ ra ngoài (eversion) với lực căng tối thiểu."}, {"type": "bullet", "level": 1, "text": "Nút vuông (square knot): lần thắt đầu tiên vòng chỉ 2 vòng quanh kẹp kim; lần thứ hai vòng 1 vòng theo hướng ngược lại và kéo kẹp kim ngược chiều để tránh tạo nút bà ngoại."}, {"type": "bullet", "level": 1, "text": "Cần 3–4 lần thắt đối xứng để cố định chắc chắn chỉ khâu."}, {"type": "bullet", "level": 1, "text": "Mũi khâu gián đoạn đơn giản: đặt kim vuông góc hoặc hơi hướng ra ngoài bề mặt da, đi theo đường cong hình chiếc bình (flask-shaped) để lật mép vết thương."}, {"type": "bullet", "level": 1, "text": "Điều chỉnh độ cao mép vết thương không đều: đâm kim sâu hơn ở phía mép thấp và nông hơn ở phía mép cao để san bằng bề mặt."}, {"type": "callout", "text": "Mũi khâu hình chiếc bình (lấy mô sâu rộng hơn bề mặt) tự động tạo lực lật mép vết thương ra ngoài khi buộc nút."}, {"type": "image", "file": "img_002.jpg", "width": 514, "height": 407, "chapter": "1", "figureCode": "Hình tr.19", "caption": "A | B | C D", "source": ""}]}, {"id": "u1_s2", "code": "1.2", "title": "Mũi khâu đệm, mũi khâu góc & khâu chìm dưới da", "blocks": [{"type": "paragraph", "text": "Các mũi khâu chuyên biệt giúp đóng kín khoảng chết, phân tán lực căng và cố định đỉnh vạt da mà không gây thiếu máu cục bộ."}, {"type": "bullet", "level": 1, "text": "Khâu đệm dọc (vertical mattress): đường kim thứ nhất đi xa và sâu để đóng khoảng chết và giảm căng; đường kim thứ hai nông và gần mép để lật đều mép da."}, {"type": "bullet", "level": 1, "text": "Khâu đệm ngang (horizontal mattress): giảm căng và lật mép hiệu quả trên vùng da chịu lực."}, {"type": "bullet", "level": 1, "text": "Mũi khâu góc 3 điểm / 4 điểm (tip stitch): đi ngang qua lớp hạ bì của đỉnh vạt da thay vì xuyên qua biểu bì, giúp bảo tồn tuần hoàn đỉnh vạt."}, {"type": "bullet", "level": 1, "text": "Khâu gián đoạn chìm dưới da (buried dermal/subcutaneous): đưa kim từ lớp hạ bì sâu lên nông rồi đối xứng ngược lại, cắt chỉ sát nút thắt để giấu sâu dưới mô, tránh lòi chỉ."}, {"type": "table", "title": "So sánh các kỹ thuật khâu cơ bản trong phẫu thuật da", "rows": [["Kỹ thuật khâu", "Mục đích chính", "Lưu ý thực hành"], ["Gián đoạn đơn giản", "Khâu da thường quy", "Đường kim hình chiếc bình; chỉnh độ cao mép da"], ["Đệm dọc", "Đóng khoảng chết + lật mép", "Đường xa sâu giảm căng, đường gần nông lật mép"], ["Đệm ngang", "Giảm căng + lật mép", "Tránh siết quá chặt gây thiếu máu mép da"], ["Mũi khâu góc (3–4 điểm)", "Cố định đỉnh vạt da", "Đi ngang qua hạ bì đỉnh vạt, không xuyên biểu bì"], ["Chìm dưới da", "Giảm căng lớp sâu, lật mép", "Cắt sát nút thắt, giấu nút sâu trong mô"], ["Khâu liên tục", "Tiết kiệm thời gian", "Chỉ dùng khi vết thương chịu lực căng tối thiểu"]], "source": ""}]}, {"id": "auto_1_1", "code": "1.3", "title": "Nội dung chi tiết — Phần 1", "blocks": [{"type": "paragraph", "text": "TẬP BẢN ĐỒ MÀU CỦA CẮT BỎ DA"}, {"type": "paragraph", "text": "Bác sĩ Ken K. Lee"}, {"type": "paragraph", "text": "Giám đốc phẫu thuật da liễu Phó giáo sư Da liễu, Phẫu thuật, Tai Mũi Họng/Phẫu thuật Đầu và Cổ"}, {"type": "paragraph", "text": "Đại học Y khoa và Khoa học Oregon"}, {"type": "paragraph", "text": "Portland, Oregon"}, {"type": "paragraph", "text": "Neil A. Swanson, MD"}, {"type": "paragraph", "text": "Giáo sư kiêm Trưởng khoa Da liễu Giáo sư Phẫu thuật, chuyên khoa Tai Mũi Họng/Phẫu thuật Đầu và Cổ"}, {"type": "paragraph", "text": "Han N. Lee, MD"}, {"type": "paragraph", "text": "Giám đốc Phẫu thuật Da liễu, Phó Giáo sư Da liễu"}, {"type": "paragraph", "text": "Đại học Nam California"}, {"type": "paragraph", "text": "Los Angeles, California"}, {"type": "paragraph", "text": "NHÀ XUẤT BẢN ĐẠI HỌC CAMBRIDGE Cambridge, New York, Melbourne, Madrid, Cape Town, Singapore, São Paulo"}, {"type": "paragraph", "text": "Nhà xuất bản Đại học Cambridge Tòa nhà Edinburgh, Cambridge CB2 8RU, Vương quốc Anh"}, {"type": "paragraph", "text": "Xuất bản tại Hoa Kỳ bởi Nhà xuất bản Đại học Cambridge, New York."}]}, {"id": "auto_1_2", "code": "1.4", "title": "Nội dung chi tiết — Phần 2", "blocks": [{"type": "paragraph", "text": "© Ken K. Lee 2008"}, {"type": "paragraph", "text": "Ấn phẩm này được bảo hộ bản quyền. Trừ những trường hợp ngoại lệ theo luật định và các điều khoản của thỏa thuận cấp phép tập thể có liên quan, không được phép sao chép bất kỳ phần nào mà không có sự cho phép bằng văn bản của Nhà xuất bản Đại học Cambridge."}, {"type": "paragraph", "text": "Lần đầu tiên được xuất bản dưới dạng sách in vào năm 2008."}, {"type": "paragraph", "text": "ISBN-13 978-0-511-51765-5"}, {"type": "paragraph", "text": "Sách điện tử (Thư viện trực tuyến)"}, {"type": "paragraph", "text": "ISBN-13 978-0-521-86024-6"}, {"type": "paragraph", "text": "Nhà xuất bản Đại học Cambridge không chịu trách nhiệm về tính bền vững hoặc độ chính xác của các URL dẫn đến các trang web bên ngoài hoặc của bên thứ ba được đề cập trong ấn phẩm này, và không đảm bảo rằng bất kỳ nội dung nào trên các trang web đó là, hoặc sẽ vẫn chính xác hoặc phù hợp."}, {"type": "paragraph", "text": "Gửi đến các bệnh nhân của chúng tôi"}, {"type": "paragraph", "text": "Nội dung ix Lời tựa xi Lời cảm ơn"}, {"type": "paragraph", "text": "Preface ix Acknowledgment xi"}, {"type": "paragraph", "text": "1 1. Kỹ thuật khâu 15 2. Cắt bỏ và sửa chữa đơn giản 33 3. Tổng quan về các cánh tà 51 4. Tổng quan về ghép mô 59 5 Da đầu 6. Trán và Thái dương 71 7 Má 85 99 8. Mí mắt 9. Phẫu thuật tái tạo tai 111 10 Mũi 127 157 11. Môi và cằm"}, {"type": "paragraph", "text": "171 Mục lục vii"}, {"type": "paragraph", "text": "Tập atlas này trình bày một cách chi tiết và trực quan về phẫu thuật da liễu, được thiết kế dành cho tất cả những ai quan tâm đến việc nâng cao kỹ năng phẫu thuật của mình – từ sinh viên và bác sĩ nội trú đến các bác sĩ phẫu thuật giàu kinh nghiệm thuộc nhiều chuyên khoa y tế. Phẫu thuật được học đầu tiên thông qua hình ảnh. Thông thường, chúng ta chỉ nhìn thấy ảnh trước và sau và tự hỏi điều gì đã xảy ra ở giữa. Mục tiêu của chúng tôi là cung cấp hướng dẫn từng bước thông qua một loạt các hình ảnh màu chi tiết minh họa kỹ thuật thực hiện."}, {"type": "paragraph", "text": "Lĩnh vực phẫu thuật da liễu đã tiến bộ vượt bậc trong vài thập kỷ qua. Từng chỉ giới hạn ở những ca sửa chữa tương đối đơn giản, phẫu thuật da liễu hiện nay bao gồm các kỹ thuật phẫu thuật tái tạo phức tạp. Tập atlas này là kết quả của nhiều năm kinh nghiệm mà các tác giả tích lũy được trong việc điều trị phẫu thuật ung thư da. Các tổn thương đến từ nhiều vị trí khác nhau, mặc dù chủ yếu tập trung ở vùng đầu và cổ. Các ca sửa chữa khác nhau về loại và kích thước để cung cấp nhiều lựa chọn tái tạo. Các bức ảnh không nhất thiết thể hiện kết quả tốt nhất nhưng là những bức ảnh chất lượng cao nhất minh họa đầy đủ các bước liên quan đến quá trình tái tạo. Chúng tôi tin rằng có nhiều cách để sửa chữa một tổn thương, và bác sĩ phẫu thuật phải hiểu tất cả các khả năng khác nhau và cuối cùng là phải linh hoạt để đạt được kết quả tốt nhất. Do đó, chúng tôi đã cung cấp càng nhiều biến thể càng tốt. Tập atlas có thể được nghiên cứu chuyên sâu hoặc được sử dụng như một tài liệu tham khảo nhanh trong quá trình phẫu thuật; tính chất trực quan của nó cho phép cả hai."}, {"type": "paragraph", "text": "Mặc dù các tác giả là bác sĩ phẫu thuật da liễu, nhưng kinh nghiệm của chúng tôi xuất phát từ sự hợp tác và học hỏi lẫn nhau với các đồng nghiệp phẫu thuật trong các lĩnh vực ung thư đầu và cổ, ung thư ngoại khoa, phẫu thuật thẩm mỹ, phẫu thuật tạo hình mắt và phẫu thuật tạo hình khuôn mặt."}, {"type": "paragraph", "text": "Tập bản đồ này không thể được hoàn thành nếu không có sự giúp đỡ và hỗ trợ của rất nhiều cá nhân. Trước hết, tôi xin chân thành cảm ơn đội ngũ điều dưỡng và nhân viên hành chính đã giúp đỡ chăm sóc bệnh nhân và hỗ trợ tôi thu thập nhiều hình ảnh cần thiết cho tập bản đồ này. Heather Jones, Kitty Ware, David Schlicting, Melita Sheets, Justin Webb, Robyn Vazquez, Maria Samaan, Skye Fraser, Elizabeth Huff và Ellen De Young – sự giúp đỡ của các bạn là vô cùng quý giá. Nhiều nghiên cứu sinh và bác sĩ nội trú cũng đã đóng góp vào công tác chăm sóc bệnh nhân. Xin cảm ơn các bác sĩ nội trú chuyên khoa phẫu thuật da liễu – Khosrow Mark Mehrany, Weimin Hu, Valencia Thomas và Andrea Willey."}]}]}, {"id": "2", "order": 2, "label": "Chương 2", "shortLabel": "Ch.2", "title": "Cắt bỏ Hình thoi (Fusiform Ellipse) & Xử lý Tai chó", "meta": "Chương 2 · Tỷ lệ 3:1, góc 30°, RSTL & hình nón đứng", "sections": [{"id": "u2_s1", "code": "2.1", "title": "Thiết kế hình elip thoi & Đường căng da tự nhiên (RSTL)", "blocks": [{"type": "paragraph", "text": "Cắt bỏ hình thoi (fusiform ellipse) là kỹ thuật nền tảng nhất trong phẫu thuật cắt bỏ tổn thương da, tạo nền cho các kỹ thuật tái tạo phức tạp hơn."}, {"type": "bullet", "level": 1, "text": "Tỷ lệ chiều dài trên chiều rộng lý tưởng là 3:1; góc đỉnh lý tưởng ở hai đầu là 30° nhằm hạn chế tối đa phần da thừa nhăn nheo."}, {"type": "bullet", "level": 1, "text": "Tỷ lệ 3:1 có thể điều chỉnh linh hoạt tùy độ đàn hồi và đặc điểm mô học từng vùng giải phẫu."}, {"type": "bullet", "level": 1, "text": "Đặt trục dài của hình thoi dọc theo đường căng da tự nhiên (RSTL — Relaxed Skin Tension Lines) để giảm lực căng khép vết thương và giấu sẹo."}, {"type": "bullet", "level": 1, "text": "Hình elip cong (curved ellipse): áp dụng khi đóng hai mép vết thương có chiều dài không bằng nhau, đường rạch phía trong cong ngắn và thẳng hơn."}, {"type": "callout", "text": "Cắt nang (cyst excision): mục tiêu là lấy trọn bao nang nguyên vẹn qua một đường rạch hình thoi hẹp hơn kích thước khối nang."}, {"type": "image", "file": "img_007.jpg", "width": 960, "height": 351, "chapter": "2", "figureCode": "Hình tr.34", "caption": "Minh họa Cắt bỏ Hình thoi (Fusiform Ellipse) & Xử lý Tai chó", "source": ""}]}, {"id": "u2_s2", "code": "2.2", "title": "Kỹ thuật loại bỏ phần da thừa hình tai chó (Standing Cone / Dog-ear)", "blocks": [{"type": "paragraph", "text": "Khi hình thoi không khớp hoàn hảo hoặc đóng khuyết tật tròn, phần mô thừa hình nón đứng (tai chó) sẽ xuất hiện ở đầu đường khâu và cần được cắt sửa gọn."}, {"type": "bullet", "level": 1, "text": "Phương pháp 1 (cắt 2 tam giác nhỏ): rạch kéo dài từ trung tâm khuyết tật đến điểm xa nhất của phần mô thừa, sau đó cắt tỉa hai tam giác nhỏ hai bên."}, {"type": "bullet", "level": 1, "text": "Phương pháp 2 (chỉ cần 2 vết rạch): rạch một đường dọc theo hướng đường khâu cuối cùng mong muốn đến hết phần mô thừa, bóc tách tam giác mô phủ lên đường khâu rồi cắt bỏ."}, {"type": "bullet", "level": 1, "text": "M-plasty (tạo hình chữ M): giúp rút ngắn chiều dài sẹo ở đầu hình thoi để tránh xâm phạm cấu trúc giải phẫu lân cận."}]}, {"id": "auto_2_1", "code": "2.3", "title": "Nội dung chi tiết — Phần 1", "blocks": [{"type": "paragraph", "text": "Hình 1.8 Các mũi khâu da liên tục (tiếp theo)."}, {"type": "paragraph", "text": "E. Biến thể khâu đệm ngang liên tục. Bắt đầu tương tự như khâu đệm ngang tiêu chuẩn, nhưng kim được luồn liên tục theo một loạt các mũi khâu đệm ngang. Cuối cùng, chỉ được buộc lại với chính nó bằng cách tạo một vòng ở lần khâu cuối cùng. F. Kỹ thuật này tạo ra độ lật ngược rất lớn và đặc biệt hữu ích trong việc tạo nếp gấp để ngăn ngừa lõm."}, {"type": "paragraph", "text": "Hình 1.9 Các mũi khâu dưới da chạy liên tục."}, {"type": "paragraph", "text": "A. Mũi khâu dưới da chạy liên tục giúp ngăn ngừa các vết hằn không mong muốn trên bề mặt da và có thể được thực hiện bằng chỉ tự tiêu hoặc không tự tiêu. Khi sử dụng chỉ tự tiêu, đầu mũi khâu là một mũi khâu chìm đơn giản nhưng chỉ cắt phần đuôi. Kim luồn qua lại trong lớp hạ bì trên. Cuối cùng, chỉ được buộc lại với chính nó bằng cách tạo một vòng ở lần khâu cuối cùng. B. Mũi khâu hạ bì chìm với phần đuôi bị cắt. C. Luồn kim ngang qua lớp hạ bì trên. D. Kim xuyên qua lớp hạ bì ở phía đối diện sau vài lần luồn qua lại."}, {"type": "paragraph", "text": "(Tiếp tục ở trang sau.)"}, {"type": "paragraph", "text": "Hình 1.9 Các mũi khâu da liên tục (tiếp theo)."}, {"type": "paragraph", "text": "E. Tạo vòng lặp từ đường khâu cuối cùng. F. Thắt nút, sau đó chỉ cắt phần chỉ thừa ngay tại nút thắt. G. Luồn kim qua đầu vết rạch và đưa ra ngoài qua da, kéo nút thắt sâu hơn. H. Cắt phần chỉ còn lại ngang bằng với bề mặt da, không để lại phần chỉ thừa nào."}, {"type": "paragraph", "text": "CẮT BỎ ĐƠN GIẢN VÀ"}, {"type": "paragraph", "text": "Hình elip thoi là một kỹ thuật cắt bỏ cơ bản trong phẫu thuật da liễu. Nắm vững kỹ thuật này cùng với các biến thể của nó sẽ tạo nền tảng cho sự phát triển thành công của các kỹ thuật phức tạp hơn."}, {"type": "paragraph", "text": "Theo nguyên tắc chung, tỷ lệ chiều dài trên chiều rộng lý tưởng của vết cắt hình elip thon dài là 3:1; tỷ lệ này tối đa hóa khả năng đạt được góc lý tưởng ở đỉnh của hình elip là 30 độ. Tuy nhiên, tỷ lệ này có thể thay đổi tùy thuộc vào đặc điểm vốn có của da ở các vị trí giải phẫu khác nhau, cũng như độ đàn hồi của da. Việc kết hợp tỷ lệ lý tưởng và góc lý tưởng của hình elip thon dài cho phép thực hiện việc sửa chữa mà không để lại phần da thừa nhăn nheo không mong muốn, còn gọi là \"tai chó\", ở cả hai đầu của vết khâu."}]}, {"id": "auto_2_2", "code": "2.4", "title": "Nội dung chi tiết — Phần 2", "blocks": [{"type": "paragraph", "text": "Hình elip hình thoi thường được đặt dọc theo các đường căng da tự nhiên (RSTL). Việc sửa chữa được thiết kế dọc theo RSTL giúp giảm căng thẳng ở mép vết thương, dẫn đến sẹo tốt hơn."}, {"type": "paragraph", "text": "Các biến thể của hình elip hình thoi bao gồm hình elip cong, đường cắt hình chữ \"S\" và tạo hình chữ M. Các kỹ thuật phẫu thuật này xem xét rằng các đường nối tĩnh mạch cảnh-da (RSTL) không phải lúc nào cũng nằm gọn gàng trên các đường thẳng và cho phép tùy chỉnh vết sẹo theo các vùng giải phẫu."}, {"type": "paragraph", "text": "Tài liệu tham khảo"}, {"type": "bullet", "level": 1, "text": "1. Borges AF. Đường căng da tự nhiên (RSTL) so với các đường da khác. Plast Reconstr Surg 1984; 73:144. 2. Swanson NA. Tập bản đồ phẫu thuật da liễu. Boston, MA: Little, Brown and Company. 1987."}, {"type": "paragraph", "text": "Figure 2.1 Relaxed Skin Tension Lines(RSTL)."}, {"type": "paragraph", "text": "A. Ở người lớn tuổi, đường căng da nghỉ (RSTL) rất dễ nhận biết vì trùng với các nếp nhăn tự nhiên. Tuy nhiên, ở người trẻ tuổi, các đường này có thể được làm rõ hơn bằng các cử động khuôn mặt phóng đại như cười, nhăn mặt và mím môi, giúp xác định hướng cắt hình thoi (fusiform ellipse). B, C. Khi phẫu thuật ở vùng cổ, thân mình và tứ chi — nơi các đường căng thay đổi theo tư thế — RSTL được xác định tốt nhất bằng cách kéo căng da khi bệnh nhân ở tư thế trung tính; RSTL vuông góc với hướng giãn da tối đa. D. Lưu ý da kém giãn hơn khi kéo theo hướng ngược lại. E. Đường vẽ cắt hình thoi nằm dọc theo RSTL."}, {"type": "paragraph", "text": "Hình 2.2 Hình elip hình thoi."}, {"type": "paragraph", "text": "Tỷ lệ chiều dài trên chiều rộng lý tưởng của vết cắt hình elip là 3:1 và góc lý tưởng là 30 độ. Tỷ lệ này cho phép khâu kín vết thương với lượng mô thừa tối thiểu hoặc không có mô thừa (tai chó) ở hai đầu vết thương."}, {"type": "paragraph", "text": "Hình 2.3 Góc của dao mổ."}, {"type": "paragraph", "text": "A. Dao mổ phải được giữ thẳng đứng và vuông góc với da khi rạch. B. Trong một số trường hợp, việc hơi nghiêng lưỡi dao ra ngoài sẽ giúp các mép vết thương trên da được khép lại gần nhau hơn."}]}]}, {"id": "3", "order": 3, "label": "Chương 3", "shortLabel": "Ch.3", "title": "Tổng quan về Vạt da Tại chỗ (Local Flaps)", "meta": "Chương 3 · Động lực học vạt, vạt trượt, xoay, chuyển vị & nội suy", "sections": [{"id": "u3_s1", "code": "3.1", "title": "Định nghĩa, Nguồn cấp máu & Động lực học vạt da", "blocks": [{"type": "paragraph", "text": "Vạt da là sự di chuyển da và mô dưới da liền kề hoặc gần liền kề vào che phủ khuyết tật trong khi vẫn bảo tồn hệ thống mạch máu nuôi dưỡng."}, {"type": "bullet", "level": 1, "text": "Nguồn cấp máu: vạt ngẫu nhiên (random pattern — dựa vào đám rối mạch dưới da) hoặc vạt trục (axial pattern — dựa trên một động mạch xác định)."}, {"type": "bullet", "level": 1, "text": "Khuyết tật chính (primary defect): vết thương ban đầu cần đóng kín; Khuyết tật thứ phát (secondary defect): vùng khuyết mới tạo ra do di chuyển vạt."}, {"type": "bullet", "level": 1, "text": "Chuyển động chính: lực và hướng di chuyển của vạt để lấp khuyết tật chính; Chuyển động thứ cấp: sự kéo dịch chuyển của mô xung quanh khuyết tật."}, {"type": "bullet", "level": 1, "text": "Vạt O-to-L / A-to-L và O-to-T / A-to-T: biến thể vạt trượt kinh điển giúp giấu đường rạch ngang dọc theo ranh giới đơn vị thẩm mỹ."}, {"type": "table", "title": "Phân loại các vạt da tại chỗ thường dùng", "rows": [["Loại vạt da", "Cơ chế di chuyển", "Ứng dụng điển hình"], ["Vạt trượt (Advancement)", "Trượt thẳng một hướng (U-plasty, O-L, O-T)", "Trán, chân mày, môi, má trong"], ["Vạt xoay (Rotation)", "Xoay theo cung tròn quanh điểm tựa", "Da đầu (O-to-Z), má, cằm"], ["Vạt chuyển vị (Transposition)", "Nhấc qua vùng da lành liền kề (Rhombic, Bilobed)", "Má ngoài, mũi, thái dương"], ["Vạt cuống đảo (Island pedicle)", "Trượt trên cuống mô dưới da nuôi dưỡng", "Môi, má, tai, cánh mũi"], ["Vạt nội suy (Interpolation)", "Bắc cầu qua vùng da lành, cắt cuống sau ~3 tuần", "Vạt trán cận trung tuyến cho mũi"]], "source": ""}]}, {"id": "u3_s2", "code": "3.2", "title": "Vạt hình thoi (Rhombic) & Vạt nội suy (Interpolation)", "blocks": [{"type": "paragraph", "text": "Vạt hình thoi hữu ích khi mô ngay sát khuyết tật không thể trượt thẳng; vạt nội suy dùng cho các khuyết tật lớn đòi hỏi mô tái tạo từ vùng xa hơn."}, {"type": "bullet", "level": 1, "text": "Vạt hình thoi: bóp nhẹ quanh chu vi khuyết tật để xác định vùng da có độ lỏng lẻo tốt nhất làm nguồn vạt; đóng khuyết tật thứ phát trước rồi mới cố định vạt vào khuyết tật chính."}, {"type": "bullet", "level": 1, "text": "Bóc tách rộng quanh khuyết tật giúp thuận lợi hóa chuyển động thứ cấp và giảm hiệu ứng bẫy cửa (trap-door effect)."}, {"type": "bullet", "level": 1, "text": "Vạt nội suy (như vạt trán cận trung tuyến): giữ cuống mạch (ví dụ động mạch trên ròng rọc), cắt tách cuống sau khoảng 3 tuần khi vạt đã tái lập tuần hoàn tại chỗ."}]}, {"id": "auto_3_1", "code": "3.3", "title": "Nội dung chi tiết — Phần 1", "blocks": [{"type": "paragraph", "text": "Hình 2.12 Phẫu thuật cắt bỏ u mỡ. Mục tiêu của việc loại bỏ u mỡ tương tự như phẫu thuật u nang nhưng thông qua một vết mổ nhỏ hơn."}, {"type": "paragraph", "text": "A. Rạch một đường nhỏ ở giữa da phía trên khối u mỡ. B. Tiến hành bóc tách mô xung quanh toàn bộ khối u mỡ. Không giống như u nang, khối u mỡ không có lớp lót. C. Dùng lực ấn mạnh để đẩy khối u mỡ ra ngoài. D. Khi khối u mỡ được đẩy ra nhiều hơn, có thể dùng kẹp để kéo nhẹ. E. Sau khi loại bỏ hoàn toàn."}, {"type": "paragraph", "text": "Hình 2.13 Cắt bỏ sẹo lồi (Keloid Excision). Sẹo lồi có xu hướng tái phát cao. Phẫu thuật cắt bỏ cần phối hợp tiêm corticosteroid nội tổn thương và băng ép."}, {"type": "paragraph", "text": "A, B. Sẹo lồi ở vành tai trên (helix). C. Rạch da quanh chân sẹo lồi, giữ lại phần dính phía sau; bóc tách lõi sẹo lồi ('shelled out') và cắt bỏ da thừa. D. Đặt lại vạt da đã cắt tỉa không căng. E. Ngay sau mổ. F, G. Năm tháng sau mổ sau các đợt tiêm corticosteroid nội tổn thương liên tiếp."}, {"type": "paragraph", "text": "TỔNG QUAN VỀ CÁC LOẠI VÁY"}, {"type": "paragraph", "text": "Vạt da được định nghĩa là sự di chuyển của da và mô dưới da liền kề trong khi vẫn giữ nguyên hệ thống mạch máu nuôi dưỡng. Vạt da được phân loại theo vị trí, nguồn cung cấp máu và sự di chuyển. Tập atlas này sẽ tập trung vào các vạt da phát sinh từ mô liền kề hoặc gần liền kề. Các vạt da này nhận được nguồn cung cấp máu theo kiểu ngẫu nhiên hoặc kiểu trục (dựa trên một động mạch cụ thể)."}, {"type": "paragraph", "text": "Trước khi thực hiện phẫu thuật ghép vạt da, cần phải hiểu thấu đáo về thuật ngữ, nguyên tắc và động lực của vạt da."}, {"type": "paragraph", "text": "1. Khuyết tật chính là vết thương ban đầu cần được khâu kín. 2. Khuyết tật thứ phát là vết thương được tạo ra do sự di chuyển của vạt da để che phủ khuyết tật ban đầu. 3. Chuyển động chính của vạt da là chuyển động hoặc lực tác động lên nó. Khắc phục lỗi chính. 4. Chuyển động thứ cấp là chuyển động hoặc áp lực tác động lên mô xung quanh khuyết tật chính do vạt da gây ra."}, {"type": "paragraph", "text": "Do đó, mỗi thiết kế và kỹ thuật tạo vạt da đều bao gồm sự kết hợp giữa các vết thương chính và phụ, cũng như các chuyển động chính và phụ. Hiểu rõ hướng của các lực vectơ tạo ra là vô cùng quan trọng."}]}, {"id": "auto_3_2", "code": "3.4", "title": "Nội dung chi tiết — Phần 2", "blocks": [{"type": "paragraph", "text": "Mô tả kinh điển về vạt da dựa trên chuyển động của chúng: di chuyển tiến, xoay và chuyển vị. Vạt da di chuyển tiến là loại vạt da đơn giản nhất để hình dung và bao gồm sự di chuyển của mô liền kề dọc theo một vectơ duy nhất. Vạt da xoay xoay quanh một điểm trục duy nhất dọc theo một cung tròn tỏa ra. Vạt da chuyển vị là loại vạt da được nâng lên và chuyển vị trên vùng da nằm giữa."}, {"type": "paragraph", "text": "Chuyển động của cánh cũng có thể được chia thành hai loại: trượt và nâng. Kỹ thuật trượt bao gồm xoay và/hoặc đẩy mô liền kề vào vùng khuyết tật. Việc chỉ có chuyển động quay hoặc chuyển động tiến thuần túy là điều bất thường; do đó, chuyển động trượt có thể là một cách dễ dàng hơn để hiểu chuyển động của mô."}, {"type": "paragraph", "text": "Bảng 3.1 Phân loại vạt da"}, {"type": "paragraph", "text": "Cánh trượt Nâng các cánh Sự tiến bộ Chuyển vị Xoay Hai thùy Cuống đảo Hình thoi Nội suy"}, {"type": "paragraph", "text": "Phẫu thuật nâng vạt da bao gồm việc di chuyển vạt da trên vùng da nằm giữa. Điều này Có thể là chuyển vị trí vùng da liền kề hoặc chèn thêm vùng da gần liền kề. (Bảng 3.1). Phân loại này cũng cho phép bổ sung các vạt chuyên biệt khác, như vạt cuống đảo và vạt xen kẽ."}, {"type": "paragraph", "text": "Chương này trình bày thiết kế, nguyên lý và ứng dụng cơ bản của... vạt da thông thường."}, {"type": "paragraph", "text": "Các ứng dụng cụ thể hơn và kết quả dài hạn sẽ được đề cập trong phần tiếp theo. các chương tiếp theo."}, {"type": "paragraph", "text": "Tài liệu tham khảo"}, {"type": "paragraph", "text": "1. Bray DA. Các vạt da hình thoi. Trong: Baker SR, Swanson NA. Các vạt da tại chỗ trong tái tạo khuôn mặt- xây dựng. St. Louis: Mosby, Inc.; 1995. tr. 151–64. 2. Dzubow LM. Các vạt da chuyển vị. Trong: Dzubow LM. Cơ sinh học của các vạt da mặt và Ứng dụng khu vực. Norwalk: Appleton & Lange; 1990. tr. 22–30. 3. Papadopoulos DJ, Trinei FA. Cuống đảo cơ da mũi dựa trên phía trên Phẫu thuật tạo vạt da hai lớp để tái tạo đầu mũi và vùng trên đầu mũi. Da liễu Phẫu thuật 1999 tháng 7; 25(7): 530–6. 4. Vecchione TR, Griffith L. Khâu kín các khuyết tật da đầu bằng cách sử dụng nhiều vạt da hình chong chóng. thiết kế. Phẫu thuật tạo hình và tái tạo 1978; 62: 74–80. 5. Webster RC, Davidson TM, Smith RC: Mảnh vạt chuyển vị 30 độ. Laryn-goscope 88(1 Pt 1): 85–94, 1978. 6. Zitelli JA, Vạt hai thùy để tái tạo mũi. Arch Dermatol 125(7): 957–9, 1989."}]}]}, {"id": "4", "order": 4, "label": "Chương 4", "shortLabel": "Ch.4", "title": "Tổng quan về Ghép mô (Skin & Composite Grafts)", "meta": "Chương 4 · FTSG, STSG, ghép hỗn hợp & ghép sụn", "sections": [{"id": "u4_s1", "code": "4.1", "title": "Phân loại 4 nhóm ghép mô trong phẫu thuật da", "blocks": [{"type": "paragraph", "text": "Khác với vạt da, mảnh ghép (graft) được lấy rời hoàn toàn khỏi vùng cho và chuyển đến nền nhận giàu mạch máu để sống và tái tạo."}, {"type": "bullet", "level": 1, "text": "Ghép da toàn lớp (FTSG — Full-Thickness Skin Graft): gồm toàn bộ biểu bì và hạ bì; phù hợp thẩm mỹ tốt nhất (màu sắc, kết cấu), ít co rút."}, {"type": "bullet", "level": 1, "text": "Vùng cho FTSG kinh điển: hõm vành tai (conchal bowl), rãnh trước/sau tai cho khuyết tật nhỏ; vùng trên xương đòn và bẹn cho khuyết tật lớn."}, {"type": "bullet", "level": 1, "text": "Ghép da mỏng (STSG — Split-Thickness Skin Graft): gồm biểu bì và một phần hạ bì; dễ sống trên nền lớn nhưng dễ co rút và kém thẩm mỹ hơn FTSG."}, {"type": "bullet", "level": 1, "text": "Ghép hỗn hợp (Composite graft) và Ghép sụn (Cartilage graft): phối hợp da và sụn (thường lấy từ vành tai trước) để tái tạo cấu trúc 3D như rìa cánh mũi."}, {"type": "callout", "text": "Mọi mảnh ghép đều cần nền nhận có mạch máu tốt (không đặt trực tiếp lên xương trần hoặc sụn trần không có màng xương/màng sụn) và cố định ép sát (bolster) để tránh tụ máu ngăn cản tái tưới máu."}, {"type": "image", "file": "img_012.jpg", "width": 960, "height": 1128, "chapter": "4", "figureCode": "Hình tr.66", "caption": "Minh họa Tổng quan về Ghép mô (Skin & Composite Grafts)", "source": ""}]}, {"id": "auto_4_1", "code": "4.2", "title": "Nội dung chi tiết — Phần 1", "blocks": [{"type": "paragraph", "text": "Hình 3.12. Vạt da cuống đảo."}, {"type": "paragraph", "text": "A. Mảnh ghép vạt da có cuống mạch máu nằm dưới da. Đường rạch da được thực hiện hoàn toàn xung quanh toàn bộ mảnh ghép. Mảnh ghép được bóc tách vào khoang dưới da và để lại một cuống mạch máu nhỏ ở trung tâm. B. Mảnh ghép được nâng lên và sau đó được đưa vào vùng khuyết chính. Vùng được tô bóng xung quanh được bóc tách rộng rãi. C. Mảnh ghép được tách khỏi mô xung quanh, để lại một cuống mạch máu nhỏ. D. Hình dạng cuối cùng của mảnh ghép. Cuống vạt da hình đảo đôi khi được gọi là \"vạt da hình chữ V sang chữ Y\"."}, {"type": "paragraph", "text": "Figure 3.13 Island Pedicle Flap."}, {"type": "paragraph", "text": "A. Vạt cuống đảo (island pedicle flap) được thiết kế từ phía dưới với một đường rạch dọc theo rãnh mũi má. B. Vạt được đẩy trượt vào vị trí khi vẫn gắn với cuống mô dưới da. C. Ngay sau mổ: vạt vừa được xoay vừa đẩy trượt và cắt tỉa thành hình elip để ôm khít đường nét vùng giải phẫu; phần tai chó (dog-ear) phía trên được loại bỏ để bờ trên thuôn gọn."}, {"type": "paragraph", "text": "Hình 3.14. Đường viền nội suy."}, {"type": "paragraph", "text": "A. Mảnh ghép trán cận trung tuyến là một loại mảnh ghép nội suy. Một đường rạch được thực hiện dọc theo đường đi của động mạch trên ròng rọc và xung quanh khuôn mẫu của khuyết tật. B. Mảnh ghép được nâng lên và các vùng được tô bóng được bóc tách rộng rãi. C. Phần gốc cuống được nội suy và phủ lên khuyết tật chính. Khuyết tật trên trán được khâu kín ngay lập tức. D. Cuống được tách ra sau 3 tuần và mảnh ghép được đặt vào vị trí."}, {"type": "paragraph", "text": "Hình 3.15. Đường viền nội suy."}, {"type": "paragraph", "text": "A. Tổn thương ở đầu mũi, sống mũi, thành bên và cánh mũi. B. Ngay sau phẫu thuật. Mảnh vạt da trán cận trung tuyến được ghép vào và cố định vào vùng tổn thương. Vùng da trắng bệch ở đầu xa là do tác dụng của epinephrine. Phần bên của vùng tổn thương được đóng lại bằng vạt da chuyển vị. C. Sau khi tách rời. Cuống mạch được cắt bỏ và hai đầu gần và xa được cố định lại."}, {"type": "paragraph", "text": "TỔNG QUAN VỀ GHÉP TẠNG"}]}, {"id": "auto_4_2", "code": "4.3", "title": "Nội dung chi tiết — Phần 2", "blocks": [{"type": "bullet", "level": 1, "text": "1. Glogau RG, Haas AF. Ghép da. Trong: Baker SR, Swanson NA. Các vạt da tại chỗ trong phẫu thuật mặt. Tái thiết. St. Louis: Mosby, Inc.; 1995. tr. 247–71. 2. Skouge JW. Ghép da. New York: Churchill-Livingstone; 1991."}, {"type": "paragraph", "text": "Trong phẫu thuật da liễu, có bốn loại ghép da chính được sử dụng: ghép da toàn lớp, ghép da một phần, ghép hỗn hợp và ghép sụn. Tất cả các mảnh ghép đều được lấy từ vùng cho, tách khỏi nguồn cung cấp máu ban đầu, sau đó được chuyển đến vị trí nhận, nơi chúng phải tái tạo lại sự gắn kết mạch máu mới."}, {"type": "paragraph", "text": "Ghép da toàn lớp (FTSG) bao gồm lớp biểu bì và toàn bộ lớp hạ bì. Các vị trí lấy da điển hình là hõm vành tai, rãnh trước và sau tai đối với các khuyết tật nhỏ, và da vùng xương đòn và bẹn đối với các khuyết tật lớn hơn. FTSG được sử dụng để đạt được sự phù hợp thẩm mỹ tốt nhất."}, {"type": "paragraph", "text": "Ghép da mỏng (Split-thickness skin graft - STSG) bao gồm lớp biểu bì và một phần lớp hạ bì. STSG thường được sử dụng để che phủ các khuyết tật lớn hơn mà việc ghép da dày (FTSG) không khả thi. Độ dày của STSG thay đổi để phù hợp với kích thước khuyết tật. Cần có thêm thiết bị để lấy mô ghép. Các vị trí lấy mô ghép bao gồm mặt sau cánh tay, đùi, bụng dưới và mông, nơi vết sẹo sau khi ghép sẽ ít lộ rõ hơn."}, {"type": "paragraph", "text": "Ghép mô tổng hợp bao gồm da và sụn liền kề. Ghép mô tổng hợp thường được sử dụng trong các khuyết tật nông ở viền cánh mũi khi cần thêm sự hỗ trợ. Vị trí lấy mô ghép thường là từ vành tai trước hoặc hõm vành tai."}, {"type": "paragraph", "text": "Ghép sụn được sử dụng khi cần thêm cấu trúc và hỗ trợ. Thông thường, điều này liên quan đến các khuyết tật lớn ở mũi, nơi sụn nền bị thiếu. Vị trí lấy sụn điển hình là từ hõm vành tai hoặc vùng trước vành tai."}, {"type": "paragraph", "text": "Tài liệu tham khảo"}, {"type": "paragraph", "text": "Hình 4.1 Ghép da toàn lớp (FTSG). A. Mẫu hình khuyết tật cánh mũi được tạo ra một cách chính xác. Mẫu hình nên có kích thước lớn hơn khuyết tật khoảng 10%. B. Mẫu hình được chuyển đến vị trí lấy da ghép. C. Toàn bộ độ dày của da được cắt bỏ theo hình dạng của mẫu hình. D. Lớp mỡ dưới bề mặt da ghép được loại bỏ. E. Bề mặt dưới của da ghép cho thấy lớp hạ bì bóng. F. Da ghép được khâu cẩn thận vào đúng vị trí. Sau đó, băng gạc được đặt lên trên da ghép."}]}]}, {"id": "5", "order": 5, "label": "Chương 5", "shortLabel": "Ch.5", "title": "Tái tạo Vùng Da đầu (Scalp Reconstruction)", "meta": "Chương 5 · 5 lớp giải phẫu, màng galea & vạt xoay O-to-Z", "sections": [{"id": "u5_s1", "code": "5.1", "title": "Giải phẫu 5 lớp (SCALP) & Nguyên tắc bóc tách", "blocks": [{"type": "paragraph", "text": "Da đầu có cấu trúc đồng nhất nhưng đặc tính cơ sinh học rất khác vùng mặt do sự hiện diện của màng cân galea không đàn hồi."}, {"type": "bullet", "level": 1, "text": "5 lớp giải phẫu da đầu: Da (Skin) – Mô liên kết dưới da (Connective tissue) – Màng cân (Galea aponeurotica) – Mô liên kết lỏng lẻo dưới galea (Loose areolar tissue) – Màng xương sọ (Periosteum)."}, {"type": "bullet", "level": 1, "text": "Độ chùng của da đầu rất hạn chế vì màng galea bao bọc như lớp vỏ gân luôn chịu lực căng."}, {"type": "bullet", "level": 1, "text": "Bóc tách rộng rãi ở bình diện mô liên kết lỏng lẻo dưới màng galea là chìa khóa giảm căng, đồng thời có thể rạch giảm căng màng galea (galeotomy) thận trọng."}, {"type": "bullet", "level": 1, "text": "Hạn chế tối đa tổn thương nang tóc khi rạch: đặt lưỡi dao song song với hướng mọc của thân tóc."}, {"type": "image", "file": "img_016.jpg", "width": 960, "height": 744, "chapter": "5", "figureCode": "Hình tr.82", "caption": "Hình 5.7 Vạt xoay chữ O thành Z (O-to-Z Rotation Flap). Vạt xoay là kỹ thuật chủ lực trong tái tạo da đầu; đường rạch cần đủ dài để giảm căng.", "source": ""}]}, {"id": "u5_s2", "code": "5.2", "title": "Vạt xoay đơn, O-to-Z & Nhiều vạt xoay (Pinwheel)", "blocks": [{"type": "paragraph", "text": "Vạt xoay là trụ cột trong tái tạo khuyết tật da đầu kích thước vừa và lớn nhờ phân tán lực căng theo cung rộng."}, {"type": "bullet", "level": 1, "text": "Vạt xoay O-to-Z: sử dụng hai vạt xoay đối xứng ngược chiều cho khuyết tật tròn vùng đỉnh đầu, đường rạch cần kéo dài gấp nhiều lần đường kính khuyết tật."}, {"type": "bullet", "level": 1, "text": "Nhiều vạt xoay (3–4 đường rạch hình tia / pinwheel): dùng khi 1–2 vạt không đủ che phủ khuyết tật lớn vùng đỉnh hoặc thái dương."}, {"type": "bullet", "level": 1, "text": "Không nhất thiết ép các đầu nhọn của vạt xoay gặp nhau tại một điểm duy nhất để tránh hoại tử đầu vạt."}]}, {"id": "auto_5_1", "code": "5.3", "title": "Nội dung chi tiết — Phần 1", "blocks": [{"type": "paragraph", "text": "Hình 5.4 Khâu kín tuyến tính – Vùng da đầu đỉnh (tiếp theo)."}, {"type": "paragraph", "text": "I. Ngay sau phẫu thuật. Kim bấm rất tiện dụng để khâu kín da đầu vì chúng ít bị rối với tóc. J. Chín tháng sau phẫu thuật."}, {"type": "paragraph", "text": "Figure 5.5 Linear Closure – Temporal Scalp."}, {"type": "paragraph", "text": "A. Khuyết hổng vùng da đầu thái dương. B. Sẹo được định hướng nằm ngang để phần tóc phía trên che phủ. C. Sáu tuần sau mổ: tóc đang mọc lại giúp che giấu sẹo."}, {"type": "paragraph", "text": "Figure 5.6 O-to-T Advancement Flap."}, {"type": "paragraph", "text": "A. Đường vẽ cắt bỏ ở vùng da đầu trán tiếp giáp trán. B. Khuyết hổng kèm đường rạch vạt đẩy O-to-T ngay tại đường chân tóc. C. Bóc tách xuyên qua cân galea và bóc tách dưới cân (subgaleal plane). D. Ngay sau mổ. E. Ba tháng sau mổ: tóc mọc lại che phủ tốt."}, {"type": "paragraph", "text": "Hình 5.7 Vạt xoay chữ O thành Z (O-to-Z Rotation Flap). Vạt xoay là kỹ thuật chủ lực trong tái tạo da đầu. Các đường rạch cần được thiết kế dài hơn nhiều và đôi khi cần thêm vạt xoay thứ hai do da đầu khá cứng."}, {"type": "paragraph", "text": "A. Khuyết hổng vùng đỉnh và trán da đầu. Ở vùng da đầu trán, các đường rạch dài nên đi song song với đường chân tóc để không lan xuống trán. B. Ngay sau mổ. C. Năm tháng sau mổ."}, {"type": "paragraph", "text": "Hình 5.8. Nhiều vạt xoay. Đôi khi, một hoặc hai vạt xoay không đủ để che phủ một khuyết tật lớn hoặc hẹp. Cần thực hiện thêm các vết rạch để di động da đầu hơn nữa."}, {"type": "paragraph", "text": "A. Vết thương ở vùng đỉnh đầu và thái dương. B. Ba vết rạch dài hình tia, cách đều nhau trên chu vi của vết thương. A. Vạt da được lật lên để cho thấy phần mô bên dưới bị bóc tách rộng rãi cần thiết cho việc đóng vết mổ. B. Vạt da được đặt vào đúng vị trí với lực căng tối thiểu. D. Ngay sau phẫu thuật. Khi thực hiện nhiều vết rạch xuyên tâm, đôi khi chúng sẽ gặp nhau theo hình chong chóng. Tuy nhiên, không nhất thiết các đầu của vạt da phải gặp nhau tại một điểm. F. Hai năm sau phẫu thuật."}]}, {"id": "auto_5_2", "code": "5.4", "title": "Nội dung chi tiết — Phần 2", "blocks": [{"type": "paragraph", "text": "TRÁN VÀ THÁI DƯƠNG"}, {"type": "paragraph", "text": "Vùng trán và thái dương có nhiều đặc điểm tương tự như da đầu, mặc dù quá trình tái tạo thường khá khác biệt. Cơ trán được bao bọc bởi màng cân da đầu, tuy nhiên độ linh hoạt của nó lớn hơn so với da đầu. Cơ trán kết thúc ở phía bên thái dương và được thay thế bởi màng cân. Nhánh thái dương của dây thần kinh mặt chạy dưới lớp màng cân mỏng, do đó đặc biệt dễ bị tổn thương vì không có cơ nào bảo vệ dây thần kinh."}, {"type": "paragraph", "text": "Hầu hết các khuyết điểm nhỏ trên trán nên được khắc phục theo hướng ngang, song song với các nếp nhăn trên trán. Việc này trở nên khó khăn hơn khi các khuyết điểm lớn hơn, do có nhiều lực căng và sự nâng cao của lông mày. Đối với các khuyết tật nhỏ, có thể khâu kín bằng cách bóc tách mô mỡ dưới da, nơi có nguy cơ tổn thương thần kinh thấp hơn và mô linh hoạt hơn. Với các khuyết tật lớn hơn, việc bóc tách rộng rãi ở mặt phẳng này trở nên khó khăn hơn vì da bám khá chặt vào cơ trán bên dưới. Các sợi cơ trán chạy theo chiều dọc; do đó, cần phải cẩn thận để không làm rách cơ khi khâu lại theo chiều ngang."}, {"type": "paragraph", "text": "Các khuyết tật lớn hơn được đóng lại theo phương thẳng đứng với vectơ lực căng được căn chỉnh theo phương ngang và bị phá vỡ ở mặt phẳng dưới trán không có mạch máu. Do cấu trúc không chặt chẽ, các vết sẹo dọc lành rất tốt và ít bị lan rộng."}, {"type": "paragraph", "text": "Các khuyết tật ở thái dương thường được che phủ bằng cách kéo giãn da từ vùng da lỏng lẻo hơn ở má. Bằng cách giấu phần lớn đường sẹo trong tóc hoặc đường chân tóc, các khuyết tật lớn có thể được che phủ bằng những vết sẹo khó nhận thấy. Đôi khi, các khuyết tật ở thái dương có thể được để tự lành. Do vùng này lõm xuống, vết sẹo lõm do quá trình tạo mô hạt sẽ hòa lẫn tốt với các vùng khác."}, {"type": "paragraph", "text": "Hình 6.1 Khâu kín theo chiều ngang. Các khuyết điểm nhỏ thường được khâu kín tốt nhất theo hướng ngang song song với các nếp nhăn trên trán."}, {"type": "paragraph", "text": "(Tiếp tục ở trang sau.)"}, {"type": "paragraph", "text": "Figure 6.1 Horizontal Linear Closure (continued)."}, {"type": "paragraph", "text": "A. Khuyết hổng vùng trán trên — đây là kích thước tối đa có thể đóng trực tiếp theo chiều ngang. B, C. Cắt bỏ tai chó (dog-ear) để tạo sẹo hơi cong nhẹ. D. Bóc tách trong lớp mỡ dưới da; so với bóc tách dưới cơ trán (subfrontalis), cách này ít gây nâng cung mày hơn. E. Ngay sau mổ: khâu vắt ngang lớp biểu bì; mép vết mổ vùng này phải được lộn mép (everted) tốt nếu không sẹo sẽ bị lõm vào nếp nhăn trán. F. Một năm sau mổ. G, H. Gần cung mày, nếp nhăn trán không còn nằm ngang. I. Bốn tháng sau mổ."}]}]}, {"id": "6", "order": 6, "label": "Chương 6", "shortLabel": "Ch.6", "title": "Tái tạo Vùng Trán và Thái dương", "meta": "Chương 6 · Nhánh thái dương TK VII, O-to-L, O-to-T & H-plasty", "sections": [{"id": "u6_s1", "code": "6.1", "title": "Giải phẫu nguy hiểm & Định hướng đường khâu vùng trán", "blocks": [{"type": "paragraph", "text": "Vùng trán có độ linh hoạt cao hơn da đầu nhưng cần bảo tồn sự cân xứng của cung mày và tránh tổn thương thần kinh vận động."}, {"type": "bullet", "level": 1, "text": "Khuyết tật nhỏ trên trán: ưu tiên khâu thẳng theo chiều ngang song song với nếp nhăn trán."}, {"type": "bullet", "level": 1, "text": "Khuyết tật vừa đến lớn trên trán: đóng theo chiều dọc đôi khi dễ khép hơn và tránh kéo xếch lông mày lên cao."}, {"type": "bullet", "level": 1, "text": "Vùng thái dương: cơ trán kết thúc ở phía ngoài và được thay thế bởi lớp cân mỏng; nhánh thái dương của dây TK mặt (TK VII) chạy ngay dưới cân nông mà không có cơ che phủ."}, {"type": "bullet", "level": 1, "text": "Bóc tách ở bình diện mỡ dưới da nông giúp giảm thiểu nguy cơ tổn thương nhánh thái dương TK VII."}, {"type": "callout", "text": "Cảnh báo giải phẫu: tổn thương nhánh thái dương TK VII gây liệt cơ trán cùng bên và sụp cung mày vĩnh viễn."}, {"type": "image", "file": "img_020.jpg", "width": 960, "height": 1113, "chapter": "6", "figureCode": "Hình tr.100", "caption": "Minh họa Tái tạo Vùng Trán và Thái dương", "source": ""}]}, {"id": "u6_s2", "code": "6.2", "title": "Các vạt trượt O-to-L, O-to-T, H-plasty & Vạt thái dương", "blocks": [{"type": "paragraph", "text": "Thiết kế đường rạch dọc theo ranh giới chân tóc hoặc bờ trên lông mày giúp giấu sẹo hiệu quả."}, {"type": "bullet", "level": 1, "text": "Vạt trượt O-to-L: đặt đường rạch ngang dọc theo bờ trên lông mày để giấu sẹo vào ranh giới giải phẫu."}, {"type": "bullet", "level": 1, "text": "Vạt trượt O-to-T và H-plasty (vạt trượt hai bên): dùng cho khuyết tật vùng trán giữa, trán dưới sát cung mày hoặc trán trên sát chân tóc."}, {"type": "bullet", "level": 1, "text": "Vạt trượt vùng thái dương: giấu đường rạch dọc theo đường chân tóc và cắt tai chó phía dưới giấu vào vùng tóc mai (sideburn)."}]}, {"id": "auto_6_1", "code": "6.3", "title": "Nội dung chi tiết — Phần 1", "blocks": [{"type": "paragraph", "text": "Hình 6.9 Vạt đẩy vùng thái dương (Temple-Advancement Flap). Các khuyết hổng vùng thái dương có thể được phục hồi bằng vạt đẩy với phần lớn sẹo giấu trong đường chân tóc."}, {"type": "paragraph", "text": "A. Khuyết hổng vùng thái dương với đường rạch dọc đường chân tóc. B. Bóc tách vạt trong mặt phẳng mỡ dưới da; nhánh thái dương của dây thần kinh mặt đi qua vùng giải phẫu này và chỉ được bảo vệ bởi lớp cân nông. C–F. Đầu vạt và khuyết hổng tròn được tạo góc vuông bằng cách cắt bỏ tai chó. G. Khuyết hổng tương tự với đường rạch dọc đường chân tóc. H. Ngay sau mổ: tai chó phía dưới được xử lý ra phía sau để giấu vào tóc mai. I. Sáu tuần sau mổ: tình trạng kéo lệch và nâng mi mắt/cung mày đã hồi phục."}, {"type": "paragraph", "text": "Figure 6.10 Temple-Advancement Flap 2."}, {"type": "paragraph", "text": "A. Khuyết hổng lớn hơn lan vào da đầu; đường rạch đi trong da đầu và kéo dài ra sau tóc mai. B. Vạt được bóc tách và nâng lên ở mặt phẳng dưới da. C. Đưa vạt vào vị trí. D. Ngay sau mổ: đường rạch được kéo dài xuống dưới dọc theo rãnh trước tai; phần lớn sẹo được che giấu và hết biến dạng. E. Một tháng sau mổ."}, {"type": "paragraph", "text": "Một số nguyên tắc chung trong phẫu thuật tái tạo gò má:"}, {"type": "paragraph", "text": "Vùng da cổ là nơi có khả năng giữ thăng bằng tuyệt vời."}, {"type": "paragraph", "text": "Về mặt giải phẫu, má được xác định bởi rãnh mũi má và nếp gấp môi má ở phía trong, rãnh trước tai ở phía ngoài, vành hốc mắt và cung gò má ở phía trên, và đường viền hàm ở phía dưới. Thoạt nhìn, má có vẻ là một trong những vùng dễ thực hiện phẫu thuật thẩm mỹ nhất. Trên thực tế, nó có thể là một trong những vùng khó che giấu nhất. Không có các đường nối và nếp gấp thẩm mỹ nào trong má để che giấu các vết mổ."}, {"type": "paragraph", "text": "Việc sử dụng các đường căng da tự nhiên có lẽ quan trọng hơn ở vùng má so với bất kỳ vùng nào khác trên khuôn mặt vì lý do này, đặc biệt là ở những bệnh nhân trẻ tuổi chưa có nếp nhăn. Việc đánh dấu chính xác các đường căng da tự nhiên sẽ mang lại kết quả tốt hơn."}, {"type": "paragraph", "text": "Vùng má có thể trông phẳng về mặt địa hình, nhưng vẫn có những đường nét cần được giữ nguyên để đạt được sự đối xứng tối ưu. Việc chú ý cẩn thận đến cấu trúc ba chiều của vùng gò má rất quan trọng, vì phẫu thuật thường có thể làm phẳng nó."}, {"type": "paragraph", "text": "Nếu có thể khâu kín khuyết điểm chủ yếu theo đường thẳng hoặc đường cong dọc theo các đường căng da tự nhiên, hãy làm như vậy."}]}, {"id": "auto_6_2", "code": "6.4", "title": "Nội dung chi tiết — Phần 2", "blocks": [{"type": "paragraph", "text": "Nên rạch da dọc theo đường viền thẩm mỹ của má hoặc ở phần bên của má (nơi ít nhìn thấy hơn từ phía trước)."}, {"type": "paragraph", "text": "Hình 7.1 Hình elip thoi cơ bản."}, {"type": "paragraph", "text": "A. Tổn thương trên má nghi ngờ là u hắc tố ác tính. B. Sinh thiết cắt bỏ cơ bản dọc theo đường căng da tự nhiên. C. Cắt bỏ rộng vùng u hắc tố được khoanh vùng dọc theo đường căng da tự nhiên theo hình elip thoi với hiệu chỉnh Lazy-S. D. Vùng tổn thương sau khi cắt bỏ rộng vùng tổn thương. Màu xanh lam biểu thị thuốc nhuộm được sử dụng cho sinh thiết hạch bạch huyết gác. E. Ngay sau phẫu thuật. F. Chín tháng sau phẫu thuật."}, {"type": "paragraph", "text": "Figure 7.2 Linear Closure."}, {"type": "paragraph", "text": "A. Khuyết hổng vùng má trên phải. B. Đóng kín theo đường thẳng dạng chữ S lượn (lazy-S) dọc theo đường căng da nghỉ (RSTL); dạng lazy-S đặc biệt phù hợp với bề mặt lồi để hạn chế làm dẹt đường nét. C. Sáu tháng sau mổ."}, {"type": "paragraph", "text": "Figure 7.3 Linear Closure."}, {"type": "paragraph", "text": "A. Khuyết hổng tại rãnh mũi – má (nasofacial sulcus). B. Dù không trùng hoàn toàn với đường căng da nghỉ, đường rạch vẫn được đặt tại ranh giới đơn vị thẩm mỹ. C. Sáu tuần sau mổ."}, {"type": "paragraph", "text": "Figure 7.4 Advancement Flap – Medial Cheek."}, {"type": "paragraph", "text": "A. Khuyết hổng vùng má trong tiếp giáp rãnh mũi – má và rãnh cánh mũi rất phù hợp với vạt này. B. Rạch da phía trên và phía dưới theo các ranh giới thẩm mỹ. C. Bóc tách rộng vạt ở mặt phẳng dưới da, giữ lại phần lớn đệm mỡ gò má ở đáy khuyết hổng (tránh đẩy mỡ vào trong làm dẹt má). D. Đặt vạt đã bóc tách đủ rộng vào vị trí. E. Do khuyết hổng lan xuống mũi, vạt được khâu neo vào màng xương để tránh hiện tượng căng lều (tenting). F. Ngay sau mổ: phần tại rãnh cánh mũi được để lành thương kỳ hai nhằm tái tạo độ lõm tự nhiên. G. Sáu tuần sau mổ."}]}]}, {"id": "7", "order": 7, "label": "Chương 7", "shortLabel": "Ch.7", "title": "Tái tạo Vùng Má", "meta": "Chương 7 · Ranh giới má, RSTL, vạt trượt & vạt chuyển vị hình thoi", "sections": [{"id": "u7_s1", "code": "7.1", "title": "Đặc điểm giải phẫu & Nguyên tắc giấu sẹo vùng má", "blocks": [{"type": "paragraph", "text": "Má là vùng rộng lớn được giới hạn bởi rãnh mũi má và nếp má môi ở phía trong, rãnh trước tai ở phía ngoài, bờ dưới ổ mắt ở trên và bờ hàm dưới ở dưới."}, {"type": "bullet", "level": 1, "text": "Không có các đường rãnh thẩm mỹ ở trung tâm má nên việc đặt đường khâu dọc theo RSTL là tối quan trọng, đặc biệt ở người trẻ chưa có nếp nhăn."}, {"type": "bullet", "level": 1, "text": "Vùng da cổ và má ngoài có độ lỏng lẻo dồi dào, thường là nguồn mô lý tưởng cho các vạt lớn."}, {"type": "bullet", "level": 1, "text": "Lực căng khép vết thương vùng má trên phải hướng ngang hoặc hơi chếch, tuyệt đối tránh kéo căng theo trục dọc xuống dưới gây lật mi dưới (ectropion)."}, {"type": "image", "file": "img_024.jpg", "width": 960, "height": 687, "chapter": "7", "figureCode": "Hình tr.117", "caption": "Minh họa Tái tạo Vùng Má", "source": ""}]}, {"id": "u7_s2", "code": "7.2", "title": "Vạt trượt má trong & Vạt chuyển vị hình thoi cải tiến", "blocks": [{"type": "paragraph", "text": "Lựa chọn vạt tùy thuộc vị trí khuyết tật ở má trong sát rãnh mũi má hay má ngoài."}, {"type": "bullet", "level": 1, "text": "Vạt trượt má trong: lý tưởng cho khuyết tật tiếp giáp rãnh mũi má (nasofacial sulcus) và nếp cánh mũi, giấu đường rạch dọc rãnh tự nhiên."}, {"type": "bullet", "level": 1, "text": "Vạt chuyển vị hình thoi cải tiến vùng má ngoài: thiết kế vạt ở phía dưới-ngoài nơi mô lỏng lẻo nhất, bóc tách rộng xung quanh để giảm hiệu ứng bẫy cửa."}, {"type": "bullet", "level": 1, "text": "Luôn khâu đóng khuyết tật thứ phát trước rồi mới chuyển vị vạt vào khuyết tật chính."}]}, {"id": "auto_7_1", "code": "7.3", "title": "Nội dung chi tiết — Phần 1", "blocks": [{"type": "paragraph", "text": "Figure 8.1 Wedge Repair of Lower Eyelid."}, {"type": "paragraph", "text": "A. Khuyết hổng toàn bộ chiều dày chiếm 1/3 mi dưới — gần mức tối đa có thể đóng chêm đơn thuần mà không cần giải phóng khóe mắt (canthal release). B. Cắt bỏ tai chó toàn bộ chiều dày; từng lớp giải phẫu gồm sụn mi (tarsus), bờ mi, cơ vòng mắt và da phải được khâu đối xứng chính xác. C. Khép thử bờ mi bằng kẹp phẫu tích để đánh giá độ di động. D. Ngay sau mổ. E. Hai tháng sau mổ: hai bên cân đối tốt."}, {"type": "paragraph", "text": "Hình 8.2. Phẫu thuật sửa chữa mí mắt trên bằng phương pháp tạo hình nêm."}, {"type": "paragraph", "text": "A. Tổn thương toàn bộ độ dày liên quan đến một phần ba mí mắt trên. B. Ngay sau phẫu thuật. Phần da thừa (phần da thừa nhô ra ở khóe mắt) được loại bỏ. Mỗi lớp da bị lộ ra này được khâu lại cẩn thận. Sụn mi, mép mí mắt, cơ vòng mi và da. C, D. Một tháng sau phẫu thuật."}, {"type": "paragraph", "text": "Hình 8.3. Kỹ thuật khâu gấp gân góc mắt ngoài (Canthopexy). Kỹ thuật này hữu ích trong cả việc điều trị chứng lật mi nhẹ và làm săn chắc mi dưới bị chùng, kết hợp với các phẫu thuật sửa chữa khác."}, {"type": "paragraph", "text": "A. Ảnh chụp trước phẫu thuật của ung thư biểu mô tế bào đáy tái phát sau lần cắt bỏ hình nêm trước đó. Lưu ý sự mỏng đi và lõm xuống của bờ mi. B. Vết thương xuyên qua cơ vòng mi. C. Đường rạch kéo dài dọc theo đường dưới mi, sau đó hơi lên trên, ra phía ngoài khóe mắt mà không làm đứt đoạn. D. Gân khóe mắt được giữ cố định bằng chỉ khâu."}, {"type": "paragraph", "text": "(Tiếp tục ở trang sau.)"}, {"type": "paragraph", "text": "Hình 8.3. Kỹ thuật gấp nếp gân khóe mắt ngoài. (tiếp theo)."}, {"type": "paragraph", "text": "E. Kim được luồn qua màng xương của vành hốc mắt bên dưới khóe mắt ngoài. F. Chỉ khâu được cố định vào màng xương và sau đó buộc lại. Lưu ý sự di chuyển lên trên và ra sau của mi dưới. G. Ngay sau phẫu thuật. Da mi dưới được khâu lại. H. Theo dõi sau hai tháng. Lưu ý vị trí mép mi dưới tương tự như ảnh trước phẫu thuật (Hình 8.3A)."}, {"type": "paragraph", "text": "Figure 8.4 Cross lid transposition flap."}, {"type": "paragraph", "text": "A. Khuyết hổng mi dưới phía ngoài. B. Thiết kế vạt chuyển vị dạng dải (banner flap) ở mi trên. C. Nâng vạt và chuyển vị xuống khuyết hổng mi dưới. D. Khâu cố định vạt, đồng thời khâu gấp gân khóe mắt ngoài (lateral canthal tendon plication). E. Hai tháng sau mổ."}, {"type": "paragraph", "text": "Hình 8.5. Kỹ thuật nâng mí mắt dưới."}]}, {"id": "auto_7_2", "code": "7.4", "title": "Nội dung chi tiết — Phần 2", "blocks": [{"type": "paragraph", "text": "A. Khuyết tật mi dưới bên ngoài. Đường rạch được thực hiện từ vị trí khuyết tật đến đường dưới lông mi và sau đó hướng lên trên, phía trên khóe mắt ngoài. Việc đặt đường rạch phía trên khóe mắt là bước quan trọng vì nó tạo ra lực căng hướng lên trên để ngăn ngừa lật mi ngoài. B. Vạt da được bóc tách và nâng lên. C. Ngay sau phẫu thuật. D. Hai tháng sau phẫu thuật."}, {"type": "paragraph", "text": "Hình 8.6 Phẫu thuật nâng mi dưới và phẫu thuật tạo hình mi trên."}, {"type": "paragraph", "text": "A. Khuyết tật da mi dưới. Lưu ý tình trạng chùng nhão mi dưới và sụp mí trên không đối xứng. B. Vạt da được đưa vào đúng vị trí và tình trạng chùng nhão mi dưới được khắc phục bằng cách khâu gấp nếp gân khóe mắt ngoài. Phần da thừa mi trên được cắt bỏ. C. Ngay sau phẫu thuật. D. Một tháng sau phẫu thuật."}, {"type": "paragraph", "text": "Figure 8.7 Rhombic Transposition Flap of the Lower Lid."}, {"type": "paragraph", "text": "A. Khuyết hổng mi dưới. B. Ngay sau mổ: chuyển vị vạt hình thoi (rhombic flap) kích thước lớn hơn một chút để tránh lực kéo mi xuống dưới. C. Một tháng sau mổ."}, {"type": "paragraph", "text": "Hình 8.8 Đóng kín đường thẳng mi trên (Upper Lid Linear Repair). Các khuyết hổng nhỏ ở mi trên có thể khâu đóng theo chiều ngang."}, {"type": "paragraph", "text": "A. Khuyết hổng ở mi trên phía ngoài. B. Ngay sau mổ. C. Sáu tháng sau mổ."}, {"type": "paragraph", "text": "Figure 8.9 Bilateral Rhombic Transposition Flaps of Medial Canthus."}, {"type": "paragraph", "text": "A. Khuyết hổng phức tạp vùng khóe mắt trong, mi dưới và thành bên mũi. B. Vạt hình thoi phía trên lấy từ da vùng gian mày (glabella) lỏng lẻo, còn vạt hình thoi phía dưới lấy từ da thành bên mũi. C. Nâng cả hai vạt. D. Ngay sau mổ: phần góc khóe mắt trong được để lành thương kỳ hai nhằm tái tạo bề mặt lõm tự nhiên tối ưu. E. Ba tháng sau mổ."}, {"type": "paragraph", "text": "PHẪU THUẬT TÁI TẠO TAI"}, {"type": "paragraph", "text": "Cấu trúc ba chiều của tai với nhiều đường cong, đỉnh và rãnh đòi hỏi sự chú ý tối đa đến từng chi tiết. Tuy nhiên, dù có vẻ khó khăn, việc tái tạo tai có thể trở nên dễ dàng và dễ dự đoán hơn nếu người thực hiện hiểu rõ các nguyên tắc phẫu thuật và giải phẫu học."}]}]}, {"id": "8", "order": 8, "label": "Chương 8", "shortLabel": "Ch.8", "title": "Tái tạo Vùng Mí mắt (Eyelid Reconstruction)", "meta": "Chương 8 · Bảo tồn cơ vòng mi, phòng lật mi & canthopexy", "sections": [{"id": "u8_s1", "code": "8.1", "title": "Nguyên tắc bảo tồn chức năng & Phòng ngừa lật mi (Ectropion)", "blocks": [{"type": "paragraph", "text": "Mí mắt là vùng da mỏng nhất cơ thể, đòi hỏi độ chính xác tuyệt đối về cả đối xứng thẩm mỹ lẫn chức năng bảo vệ nhãn cầu."}, {"type": "bullet", "level": 1, "text": "Bảo tồn hoạt động co thắt của cơ vòng mi (orbicularis oculi) để mi mắt đóng kín bình thường."}, {"type": "bullet", "level": 1, "text": "Sắp xếp lại chính xác từng lớp giải phẫu: sụn mi (tarsus), cơ vòng mi và bờ mi."}, {"type": "bullet", "level": 1, "text": "Nói chung căn chỉnh các đường khâu thẳng vùng mi dưới theo hướng thẳng đứng hoặc tạo lực căng hướng lên trên-ngoài để chống lại lực kéo xuống của trọng lực và co rút sẹo."}, {"type": "bullet", "level": 1, "text": "Khi dùng vạt hoặc mảnh ghép da cho mi dưới, nên thiết kế kích thước hơi quá khổ (oversized) để bù trừ co rút."}, {"type": "callout", "text": "Khuyết tật nhỏ ở mi trên ngoài có thể khâu đóng thẳng theo hướng ngang trùng với nếp gấp mi trên."}, {"type": "image", "file": "img_029.jpg", "width": 960, "height": 1159, "chapter": "8", "figureCode": "Hình tr.137", "caption": "Minh họa Tái tạo Vùng Mí mắt (Eyelid Reconstruction)", "source": ""}]}, {"id": "u8_s2", "code": "8.2", "title": "Kỹ thuật khâu gấp gân góc mắt ngoài (Canthopexy)", "blocks": [{"type": "paragraph", "text": "Canthopexy giúp làm săn chắc mi dưới chùng nhão hoặc xử trí chứng lật mi nhẹ phối hợp trong tái tạo mi dưới."}, {"type": "bullet", "level": 1, "text": "Đường rạch kéo dài dọc theo đường dưới mi rồi hơi chếch lên trên ra phía ngoài khóe mắt ngoài."}, {"type": "bullet", "level": 1, "text": "Cố định gân góc mắt ngoài vào màng xương thành ngoài ổ mắt bằng chỉ khâu không tiêu hoặc tiêu chậm."}, {"type": "bullet", "level": 1, "text": "Giúp nâng đỡ bờ mi dưới vững chắc khi phải đóng các khuyết tật mi dưới có nguy cơ co kéo."}]}, {"id": "auto_8_1", "code": "8.3", "title": "Nội dung chi tiết — Phần 1", "blocks": [{"type": "paragraph", "text": "Hình 9.4 Vạt đẩy sụn – da (Chondrocutaneous Advancement Flap) khi sụn còn nguyên vẹn. Các khuyết hổng giới hạn ở vành tai (helix) kích thước dưới 2,5 cm có hoặc không kèm khuyết sụn đều có thể phục hồi bằng vạt đẩy sụn – da. Có hai biến thể: cắt toàn bộ chiều dày tách cả mặt trước và mặt sau vành tai (cho phép kéo giãn tối đa dù cuống vạt hẹp), hoặc giữ nguyên da mặt sau để có nền cuống rộng hơn (theo kỹ thuật kinh điển của Antia và Buch)."}, {"type": "paragraph", "text": "A, B. Khuyết hổng vành tai trên còn nguyên sụn; đường rạch được vẽ kéo dài xuống dưới (có thể rạch thêm phía trên nếu cần đẩy hai bên). C. Bóc tách toàn bộ da mặt sau ở bình diện màng sụn để nâng vạt. D, E. Cắt bỏ tam giác Burow phía dưới để giải phóng vạt. F. Đẩy vạt lên trên và cắt bỏ tai chó phía sau, căn chỉnh thật chính xác viền vành tai. G. Một năm sau mổ."}, {"type": "paragraph", "text": "Figure 9.5 Chrondrocutaneous Advancement Flap – Missing Cartilage."}, {"type": "paragraph", "text": "A. Khuyết hổng có mất sụn vành tai; vạt vành tai lấy kèm một dải sụn nhỏ để bù đắp phần sụn bị mất. B. Ngay sau mổ: cắt bỏ tam giác Burow ở dái tai (lobule). D. Sáu tuần sau mổ."}, {"type": "paragraph", "text": "Hình 9.6. Vạt da cuống đảo hai bên. Vạt da cuống đảo hai bên có thể được sử dụng cho các khuyết tật dài hơn ở rìa thay cho vạt da cuống hai giai đoạn."}, {"type": "paragraph", "text": "A, B. Khuyết tật dài trên vành tai. C. Vạt da cuống đảo được di chuyển từ hướng trên và dưới. D. Ngay sau phẫu thuật. E. Sáu tuần sau phẫu thuật. Mảnh ghép cuống đảo có xu hướng bị biến dạng hình gối, trong trường hợp này giúp tái tạo đường nét của vành tai."}, {"type": "paragraph", "text": "(Tiếp tục ở trang sau.)"}, {"type": "paragraph", "text": "Figure 9.6 Bilateral Island Pedicle Flap (continued)."}, {"type": "paragraph", "text": "Hình 9.7 Sửa chữa vết thương hình nêm và ghép da toàn lớp. Các khuyết tật phức tạp có thể được sửa chữa bằng cách kết hợp các kỹ thuật tái tạo khác nhau."}]}, {"id": "auto_8_2", "code": "8.4", "title": "Nội dung chi tiết — Phần 2", "blocks": [{"type": "paragraph", "text": "A. Tổn thương với sự mất mát đáng kể sụn và mỏng vành tai phía trên. B. Da tai phía sau và phần mỏng của vành tai được cắt bỏ và sử dụng làm mảnh ghép da toàn lớp. C. Vành tai lộ ra được đẩy về phía trước và gắn gần gốc vành tai để tạo hình lại vành tai. D. Một mảnh ghép da toàn lớp được áp dụng vào vùng tổn thương trung tâm để ngăn ngừa biến dạng. E. Hai tháng sau phẫu thuật. F. So sánh với tai bên đối diện."}, {"type": "paragraph", "text": "Hình 9.7 Sửa chữa vết thương hình nêm và ghép da toàn lớp (tiếp theo)."}, {"type": "paragraph", "text": "Hình 9.8 Vạt cuống sau tai hai thì (Retroauricular Staged Pedicle Flap). Các khuyết hổng toàn bộ chiều dày mất nhiều chiều rộng và chiều cao thường cần quy trình hai thì này."}, {"type": "paragraph", "text": "A. Khuyết hổng vùng vành tai (helix) và đối vành tai (antihelix); rạch từ khuyết hổng kéo ra sau, bóc tách vạt từ mặt sau tai và da vùng sau tai. B. Đặt vạt vào vị trí và khâu cố định. C. Cắt cuống sau 3 tuần kèm ghép sụn lấy từ rãnh sau tai. D. Ngay sau mổ: ghép da mỏng (split-thickness) cho vùng da sau tai. E. Theo dõi sau 2 tháng."}, {"type": "paragraph", "text": "(Continued on next page.)"}, {"type": "paragraph", "text": "Figure 9.8 Retroauricular Staged Pedicle Flap (continued)."}, {"type": "paragraph", "text": "F. Khuyết hổng toàn bộ chiều dày kèm đường vẽ vạt. G. Đặt vạt sau tai vào vị trí và khâu cố định. H. Hai tháng sau khi cắt cuống, trước khi chỉnh sửa bổ sung."}, {"type": "paragraph", "text": "Phẫu thuật tái tạo mũi có thể rất khó khăn do vị trí trung tâm nổi bật và nhu cầu về sự đối xứng chính xác. Cấu trúc giải phẫu của mũi khá độc đáo, với các đường nét ba chiều và các bề mặt lồi lõm tinh tế. Hiểu biết thấu đáo về giải phẫu học là vô cùng quan trọng trước khi phẫu thuật."}, {"type": "paragraph", "text": "Cấu trúc khung của mũi bao gồm xương mũi, hai sụn bên trên và hai sụn bên dưới (sụn cánh mũi). Mặt trong được lót bởi niêm mạc, còn mặt ngoài được bao phủ bởi cơ, mô sợi và da. Mặc dù hầu hết các khuyết tật ở mũi chỉ liên quan đến da, nhưng việc tái tạo cũng có thể bao gồm cả việc tác động đến sụn, niêm mạc và cơ."}]}]}, {"id": "9", "order": 9, "label": "Chương 9", "shortLabel": "Ch.9", "title": "Phẫu thuật Tái tạo Tai (Ear Reconstruction)", "meta": "Chương 9 · Cấu trúc 3D da-sụn, vạt trượt sụn-da & vạt cuống đảo", "sections": [{"id": "u9_s1", "code": "9.1", "title": "Đặc điểm giải phẫu tai ngoài & Chiến lược tái tạo", "blocks": [{"type": "paragraph", "text": "Tai ngoài gồm khung sụn vành tai nâng đỡ phủ bởi lớp da bám chặt ở mặt trước và lỏng lẻo hơn ở mặt sau."}, {"type": "bullet", "level": 1, "text": "Sụn vành tai tạo khung nâng đỡ cho toàn bộ tai ngoại trừ phần thùy tai (lobule)."}, {"type": "bullet", "level": 1, "text": "Các lựa chọn tái tạo bao gồm: tự lành (secondary intention) ở vùng lõm như hõm vành tai (concha), khâu thẳng, ghép da và vạt da."}, {"type": "bullet", "level": 1, "text": "Mục tiêu tối thượng là bảo tồn kích thước tổng thể, đường viền vành tai (helical rim) và góc tai-sọ."}, {"type": "image", "file": "img_033.jpg", "width": 960, "height": 1205, "chapter": "9", "figureCode": "Hình tr.153", "caption": "Minh họa Phẫu thuật Tái tạo Tai (Ear Reconstruction)", "source": ""}]}, {"id": "u9_s2", "code": "9.2", "title": "Vạt trượt sụn-da (Chondrocutaneous) & Vạt cuống đảo hai bên", "blocks": [{"type": "paragraph", "text": "Các khuyết tật xuyên thủng hoặc mất một đoạn vành tai cần kỹ thuật trượt cả phần sụn kèm da để khôi phục liên tục đường cong vành tai."}, {"type": "bullet", "level": 1, "text": "Vạt trượt sụn-da vành tai: cắt lấy một dải sụn kèm theo vạt da vành tai để trượt khép khuyết tật mất sụn bờ vành tai."}, {"type": "bullet", "level": 1, "text": "Vạt cuống đảo hai bên (bilateral island pedicle flap) và vạt cuống sau tai theo giai đoạn: áp dụng cho khuyết tật vùng hõm tai hoặc mặt trước-sau tai phức tạp."}, {"type": "bullet", "level": 1, "text": "Vùng rãnh sau tai là nguồn cung cấp mô dồi dào cho cả vạt lật sau tai lẫn mảnh ghép da toàn lớp."}]}, {"id": "auto_9_1", "code": "9.3", "title": "Nội dung chi tiết — Phần 1", "blocks": [{"type": "paragraph", "text": "Figure 10.5 Island Pedicle Flap – Nasal Ala."}, {"type": "paragraph", "text": "A. Khuyết hổng cánh mũi (nasal ala). B. Thiết kế vạt cuống đảo có thân vạt dài, không thuôn nhọn cho tới tận phần dưới cánh mũi ngoài nhằm tránh co kéo bờ cánh mũi khi đóng nơi cho vạt. C. Di động vạt sau khi bóc tách cẩn thận cuống mạch. D. Ngay sau mổ: bờ cánh mũi không bị co kéo. E. Khuyết hổng bờ cánh mũi lan vào rãnh cánh mũi. F. Ngay sau mổ: phần trên để lành thương kỳ hai để tái tạo rãnh. G. Một năm sau mổ."}, {"type": "paragraph", "text": "Figure 10.6 Single Sling Island Pedicle Flap of Papadopolous."}, {"type": "paragraph", "text": "A. Khuyết hổng phía ngoài đầu mũi. B. Thiết kế vạt cuống đảo từ phía trên; điểm độc đáo của biến thể này là cuống cơ nằm ở phía trong hoặc phía ngoài vạt thay vì nằm sâu dưới vạt. C, D. Cô lập cơ mũi (nasalis muscle) bằng bóc tách hai tầng: dưới cơ mũi và trên cơ mũi. E. Vạt xoay trên dải cơ mũi đơn lẻ với biên độ lớn hơn hẳn vạt cuống đảo thông thường. F. Ngay sau mổ. G. Một tháng sau mổ."}, {"type": "paragraph", "text": "Figure 10.7 Single Sling Island Pedicle flap with Cartilage Graft."}, {"type": "paragraph", "text": "A. Khuyết hổng đầu mũi ngoài xa và bờ cánh mũi. B. Di động dải cơ về phía ngoài. C. Dùng mảnh sụn ghép lấy từ tai để nâng đỡ bờ cánh mũi. D. Xoay vạt 90 độ cho vừa khuyết hổng nằm ngang. E. Ngay sau mổ. F, G. Ba tháng sau mổ."}, {"type": "paragraph", "text": "Figure 10.8 Crescentic Advancement Flap."}, {"type": "paragraph", "text": "A. Khuyết hổng thành bên mũi gần rãnh cánh mũi. B. Ngay sau mổ: đường rạch đi theo rãnh cánh mũi xuống dưới và cắt bỏ một tai chó nhỏ ở phía trên. C. Một tháng sau mổ. D. Khuyết hổng lớn hơn ở thành bên mũi. E. Ngay sau mổ. F. Sáu tuần sau mổ."}, {"type": "paragraph", "text": "Hình 10.9 Vạt chuyển vị hình thoi (Rhombic Transposition Flap). Các khuyết hổng vùng trên đầu mũi (supratip), sống mũi và thành bên mũi rất phù hợp để tái tạo bằng vạt hình thoi."}]}, {"id": "auto_9_2", "code": "9.4", "title": "Nội dung chi tiết — Phần 2", "blocks": [{"type": "paragraph", "text": "A. Khuyết hổng vùng trên đầu mũi phía ngoài. B. Ngay sau mổ: vạt chuyển vị hình thoi cuống trên. C. Hai tháng sau mổ. D. Khuyết hổng sống mũi và thành bên mũi. E. Ngay sau mổ: vạt chuyển vị hình thoi cuống bên. F. Hai tháng sau mổ."}, {"type": "paragraph", "text": "Hình 10.10. Phẫu thuật chuyển vị vạt hai thùy."}, {"type": "paragraph", "text": "A. Khuyết tật ở đầu mút bên. B. Vạt da hai thùy có gốc ở phía trong. C. Vạt da bị bong tróc ở lớp dưới cơ. D. Sự di chuyển của vạt da. E. Ngay sau phẫu thuật. F. Một năm sau phẫu thuật."}, {"type": "paragraph", "text": "Hình 10.11. Phẫu thuật chuyển vạt da vùng mũi má."}, {"type": "paragraph", "text": "A. Khuyết tật lớn ở thành bên và cánh mũi. B. Ngay sau phẫu thuật. Mảnh ghép chuyển vị được thiết kế từ nếp gấp mũi má và được đặt vào vị trí. Lưu ý độ lõm sâu của mảnh ghép do đường khâu cố định màng xương tạo ra. C, D. Ba tháng sau phẫu thuật. Lưu ý sự đối xứng do đường khâu cố định tạo ra."}, {"type": "paragraph", "text": "Figure 10.12 Nasolabial Transposition Flap Combined with Hinged Flap."}, {"type": "paragraph", "text": "A. Khuyết hổng xuyên thấu (through-and-through) ở thành bên mũi và cánh mũi; thiết kế vạt bản lề (hinged flap) phía trên tương tự vạt cuống đảo. B. Lật vạt xuống dưới (như mở trang sách) để tái tạo lớp lót niêm mạc bên trong. C. Rạch vạt chuyển vị rãnh mũi má (nasolabial transposition flap). D. Nâng và chuyển vị vạt che phủ mặt ngoài khuyết hổng. E. Ngay sau mổ. F. Một tháng sau mổ. G. Hai tháng sau mổ: hai bên cân đối."}, {"type": "paragraph", "text": "Hình 10.13 Các vạt có bản lề và vạt nội suy."}, {"type": "paragraph", "text": "A. Tổn thương liên quan đến đầu mũi, thành bên, cánh mũi với khuyết tật toàn bộ độ dày của viền cánh mũi. B. Phần cánh mũi còn lại được nâng lên và xoay vào trong theo kiểu bản lề (giống như mở một cuốn sách) và được cố định để che phủ mặt trong của phần khuyết tật toàn bộ độ dày. (Điều này tương tự như vạt da cuống đảo.) Vạt da nội suy mũi môi được thiết kế theo hướng bên. C. Mảnh ghép xen kẽ được bóc tách cho đến khi chỉ còn lại cuống cơ bám vào. D. Mảnh ghép được phủ lên bề mặt phần trước của vùng khuyết. E. Ngay sau phẫu thuật. Mảnh ghép được giữ cố định bằng cuống cơ trong ba tuần rồi được tách ra. F. Một tuần sau khi tách mảnh ghép."}]}]}, {"id": "10", "order": 10, "label": "Chương 10", "shortLabel": "Ch.10", "title": "Tái tạo Mũi, Môi và Cằm", "meta": "Chương 10–11 · Đơn vị thẩm mỹ mũi, ghép Burow, vạt trán & đường viền môi", "sections": [{"id": "u10_s1", "code": "10.1", "title": "Tái tạo Mũi: Đơn vị thẩm mỹ, Ghép Burow & Vạt trán cận trung tuyến", "blocks": [{"type": "paragraph", "text": "Mũi nằm ở trung tâm khuôn mặt với cấu trúc 3D lồi lõm tinh tế và 3 vùng kết cấu da khác nhau (phần dưới nhiều tuyến bã nhờn, 2/3 trên da mịn mỏng hơn)."}, {"type": "bullet", "level": 1, "text": "Khung mũi gồm xương mũi, 2 sụn bên trên và 2 sụn bên dưới (sụn cánh mũi); nếu khuyết tật sát rìa cánh mũi cần ghép sụn tai để chống co kéo xếch cánh mũi."}, {"type": "bullet", "level": 1, "text": "Ghép Burow (Burows graft): lấy phần da thừa tam giác (tai chó) ngay lân cận để ghép cho khuyết tật vừa ở đầu mũi, đảm bảo tương đồng màu sắc và kết cấu tuyến bã."}, {"type": "bullet", "level": 1, "text": "Ghép hỗn hợp da-sụn (composite graft) từ bờ vành tai trước: phục hồi khuyết tật toàn bề dày rìa cánh mũi."}, {"type": "bullet", "level": 1, "text": "Vạt chuyển vị nếp mũi má & Vạt trán cận trung tuyến (dựa trên ĐM trên ròng rọc, tách cuống sau 3 tuần): dùng cho khuyết tật lớn ở đầu mũi, sống mũi và cánh mũi."}, {"type": "callout", "text": "Mẹo lâm sàng: khâu cố định đáy vạt chuyển vị mũi má vào màng xương rãnh cánh mũi giúp tái tạo độ lõm tự nhiên của rãnh này."}, {"type": "image", "file": "img_038.jpg", "width": 960, "height": 905, "chapter": "10", "figureCode": "Hình tr.173", "caption": "Hình 11.2 Đóng kín đường thẳng (Linear Closure) | A. Khuyết hổng liên quan cả phần da môi trên và viền môi đỏ (vermilion); lưu ý đánh dấu ranh giới viền môi đỏ trước mổ.", "source": ""}]}, {"id": "u10_s2", "code": "10.2", "title": "Tái tạo Môi & Cằm: Cơ vòng môi & Đường viền môi đỏ", "blocks": [{"type": "paragraph", "text": "Môi đảm nhiệm chức năng phát âm, ăn uống và thẩm mỹ biểu cảm nhờ cơ vòng môi (orbicularis oris) hoạt động như một cơ thắt."}, {"type": "bullet", "level": 1, "text": "Luôn đánh dấu đường viền môi đỏ (vermilion border) bằng bút phẫu thuật TRƯỚC khi tiêm thuốc tê làm biến dạng mô; lệch 1 mm ở đường viền môi rất dễ nhận thấy."}, {"type": "bullet", "level": 1, "text": "Khâu phục hồi theo từng lớp riêng biệt: niêm mạc ướt, cơ vòng môi và da/môi đỏ."}, {"type": "bullet", "level": 1, "text": "Khuyết tật nhỏ-vừa ở môi trên có thể đóng thẳng kèm cắt chêm một phần môi hoặc dùng vạt trượt O-to-T dọc theo đường viền môi đỏ."}, {"type": "bullet", "level": 1, "text": "Ở cằm: đặt đường rạch dọc theo nếp gấp cằm (mental crease) hoặc theo hướng dọc phù hợp RSTL."}]}, {"id": "auto_10_1", "code": "10.3", "title": "Nội dung chi tiết — Phần 1", "blocks": [{"type": "paragraph", "text": "Figure 10.14 Paramedian Forehead Flap."}, {"type": "paragraph", "text": "A. Khuyết hổng lớn ở sống mũi và đầu mũi. B. Mở rộng khuyết hổng lên trên và xuống dưới để bao trọn các đơn vị thẩm mỹ. C. Vạt cấp máu theo động mạch trên ròng rọc (supratrochlear artery); rạch dọc theo động mạch và quanh mẫu tạo hình. D. Bóc tách vạt dưới cơ trán sát màng xương. E. Lọc bỏ cơ trán ở phần xa của vạt. F. Đặt vạt vào vị trí và khâu đóng nơi cho vạt. G. Ngay sau mổ. H. Cắt cuống sau 3 tuần và khâu chỉnh phần gốc vạt."}, {"type": "paragraph", "text": "(Continued on next page.)"}, {"type": "paragraph", "text": "Figure 10.14 Paramedian Forehead Flap (continued)."}, {"type": "paragraph", "text": "I–K. Two months post-op."}, {"type": "paragraph", "text": "Hình 10.15. Phẫu thuật gỡ vạt da trán vùng cận trung tâm."}, {"type": "paragraph", "text": "A. Khoảng ba tuần sau, cuống mạch được chia đôi. B. Phần cuống gần được cắt bỏ. C, D. Mảnh ghép được vát cạnh, cắt tỉa, loại bỏ bớt phần thừa để phù hợp với khuyết điểm bên dưới."}, {"type": "paragraph", "text": "(Tiếp tục ở trang sau.)"}, {"type": "paragraph", "text": "Hình 10.15. Phẫu thuật gỡ vạt da trán cận trung tâm (tiếp theo)."}]}, {"id": "auto_10_2", "code": "10.4", "title": "Nội dung chi tiết — Phần 2", "blocks": [{"type": "paragraph", "text": "E, F. Sau đó, hai đầu được khâu lại với nhau."}, {"type": "paragraph", "text": "Môi bao gồm môi trên và môi dưới, với cả phần môi đỏ và phần da bên trong. Môi được giới hạn bởi nếp gấp má môi ở hai bên, mũi ở phía trên và nếp gấp cằm ở phía dưới. Phẫu thuật tái tạo môi đòi hỏi sự chú ý tỉ mỉ đến cả kết quả thẩm mỹ và chức năng."}, {"type": "paragraph", "text": "Sự chuyển động của môi là do cơ vòng môi bên dưới điều khiển, hoạt động như một cơ thắt. May mắn thay, phần lớn cơ này có thể được loại bỏ và chức năng được phục hồi bằng cách khâu nối lại cẩn thận. Hệ thống mạch máu nuôi dưỡng môi rất phong phú và phân nhánh tốt. Các động mạch môi chạy xuyên qua cơ vòng môi ở mặt sau của môi đỏ."}, {"type": "paragraph", "text": "Mặc dù có nhiều khái niệm tái tạo quan trọng trong thẩm mỹ môi, nhưng có hai khái niệm đơn giản nổi bật. Thứ nhất là cần phải khâu lại cẩn thận đường viền môi. Việc đánh dấu đường viền trước khi gây tê là rất quan trọng. Thứ hai là giữ tất cả các vết rạch ở các đường giao nhau về thẩm mỹ hoặc các đường căng da tự nhiên. Các đường giao nhau về thẩm mỹ là đường viền môi, nếp gấp má môi, nếp gấp mũi má và nếp gấp cằm. Các nếp nhăn do độ căng của da vùng môi khi thư giãn thường xuất hiện theo chiều dọc ở giữa môi và lan tỏa nhẹ sang hai bên khóe môi. Có thể dễ dàng nhận thấy những nếp nhăn này khi mím môi. Các nếp nhăn ngang trên da môi cũng rất dễ nhận thấy."}, {"type": "paragraph", "text": "Cằm được coi là vùng chung với môi do vị trí gần nhau. Hầu hết các khuyết điểm ở cằm được sửa chữa theo hướng thẳng đứng, mặc dù việc xác định chính xác đường căng da tự nhiên khá khó khăn. Thêm vào đó, nếp gấp cằm là một điểm giao nhau quan trọng cần được tôn trọng. Do đó, các đường rạch ở cằm nên được giữ theo chiều dọc hoặc nằm trong nếp gấp cằm."}, {"type": "paragraph", "text": "Figure 11.1 Linear Closure."}, {"type": "paragraph", "text": "A. Khuyết hổng phần da môi trên. B. Ngay sau mổ: khâu đóng đường thẳng theo chiều dọc trùng với đường căng da nghỉ (RSTL), rõ hơn khi mím môi (RSTL chếch dần ra phía ngoài). Đầu dưới đường rạch dừng trước viền môi đỏ vì khuyết hổng nằm cao; ở khuyết hổng thấp hơn có thể kéo dài tai chó qua viền môi đỏ nhưng cần khâu nối chuẩn xác ranh giới viền môi. Lưu ý lộn mép vết mổ thật tốt vì vùng này có nhiều rãnh nhăn. C. Hai tháng sau mổ."}, {"type": "paragraph", "text": "Figure 11.2 Linear Closure."}, {"type": "paragraph", "text": "A. Khuyết hổng liên quan cả da môi trên và viền môi đỏ; lưu ý đánh dấu ranh giới viền môi đỏ trước mổ. B. Ngay sau mổ: các khuyết hổng nhỏ đến vừa ở da môi trên gần hoặc chạm viền môi đỏ có thể đóng trực tiếp bằng cắt chêm một phần môi ở tai chó phía dưới; đường rạch cần đi xuyên tới niêm mạc ướt để tránh lồi viền môi đỏ, khâu phục hồi riêng từng lớp cơ và niêm mạc. C. Hai tháng sau mổ: ranh giới viền môi đỏ thẳng hàng chính xác."}]}]}];
+window.BOOK_CHAPTERS = [
+  {
+    "id": "1",
+    "order": 1,
+    "label": "Chương 1",
+    "shortLabel": "Ch.1",
+    "title": "Nguyên lý & Kỹ thuật Khâu Vết thương Da",
+    "meta": "Chương 1 · Khâu nhiều lớp, nút vuông, mũi đệm & khâu chìm",
+    "sections": [
+      {
+        "id": "u1_s1",
+        "code": "1.1",
+        "title": "Nguyên tắc cầm kim, nút vuông & khâu gián đoạn đơn giản",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Kỹ thuật buộc nút vuông và kiểm soát độ căng"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nắm vững kỹ thuật khâu vết thương là nền tảng quyết định kết quả chức năng và thẩm mỹ của mọi ca phẫu thuật da liễu. Mép vết thương cần được áp sát nhẹ nhàng và lật nhẹ ra ngoài (eversion) để tránh sẹo lõm sau khi lành thương."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Nút vuông (square knot): lần thắt đầu tiên vòng chỉ 2 vòng quanh kẹp kim theo chiều thuận; lần thứ hai vòng 1 vòng theo hướng ngược lại và kéo phẳng hai đầu chỉ để khóa nút."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Thực hiện tối thiểu 3–4 lần thắt đối xứng ngược chiều nhau nhằm cố định chắc chắn nút chỉ, đặc biệt khi dùng chỉ đơn sợi trơn (monofilament)."
+          },
+          {
+            "type": "subheading",
+            "text": "Mũi khâu gián đoạn đơn giản và điều chỉnh độ cao mép da"
+          },
+          {
+            "type": "paragraph",
+            "text": "Mũi khâu gián đoạn đơn giản là kỹ thuật cơ bản nhất, cho phép kiểm soát từng điểm dọc theo đường rạch và dễ dàng tháo từng mũi nếu có tụ dịch hoặc nhiễm trùng khu trú."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Đặt kim vuông góc hoặc hơi hướng ra ngoài bề mặt da, đi theo đường cong hình chiếc bình (flask-shaped) lấy mô sâu rộng hơn bề mặt để tạo lực lật mép vết thương tự nhiên."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khi hai mép vết thương chênh lệch độ cao, đâm kim sâu hơn ở phía mép thấp và nông hơn ở phía mép cao để san bằng bề mặt biểu bì trước khi siết nút."
+          },
+          {
+            "type": "callout",
+            "variant": "pearl",
+            "text": "Mẹo lâm sàng: Mũi khâu hình chiếc bình (lấy mô sâu rộng hơn bề mặt) tự động tạo lực lật mép vết thương ra ngoài khi buộc nút, giúp sẹo phẳng và mịn hơn."
+          },
+          {
+            "type": "image",
+            "file": "img_002.jpg",
+            "width": 514,
+            "height": 407,
+            "chapter": "1",
+            "figureCode": "Hình tr.19",
+            "caption": "Hình 1.1: Kỹ thuật thắt nút vuông và đường đi hình chiếc bình của mũi khâu gián đoạn đơn giản giúp lật mép vết thương ra ngoài.",
+            "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
+          }
+        ]
+      },
+      {
+        "id": "u1_s2",
+        "code": "1.2",
+        "title": "Mũi khâu đệm dọc, đệm ngang & mũi khâu góc",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Mũi khâu đệm phân tán lực căng"
+          },
+          {
+            "type": "paragraph",
+            "text": "Các mũi khâu đệm được chỉ định khi mép vết thương chịu lực căng trung bình đến lớn hoặc có xu hướng cuộn vào trong. Chúng giúp giảm tải cho lớp biểu bì và duy trì sự áp sát ổn định của mô dưới da."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khâu đệm dọc (vertical mattress): đường kim thứ nhất đi xa và sâu (far-far) để đóng khoảng chết và giảm căng; đường kim thứ hai quay lại nông và gần mép (near-near) để căn chỉnh chính xác bờ biểu bì."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khâu đệm ngang (horizontal mattress): đi kim song song với mép vết thương qua lớp bì sâu ở cả hai bên, phân tán lực căng trên diện rộng và lật mép hiệu quả ở vùng da dày."
+          },
+          {
+            "type": "subheading",
+            "text": "Mũi khâu góc bảo vệ đỉnh vạt da"
+          },
+          {
+            "type": "paragraph",
+            "text": "Đỉnh nhọn của vạt da (đặc biệt ở vạt chuyển vị hoặc tạo hình chữ Z, M) có nguồn cấp máu tận cùng rất mong manh. Việc xuyên kim trực tiếp qua biểu bì đỉnh vạt dễ gây bóp nghẹt vi tuần hoàn và hoại tử đầu vạt."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Mũi khâu góc 3 điểm hoặc 4 điểm (tip stitch): luồn kim đi ngang qua lớp hạ bì của đỉnh vạt da thay vì xuyên qua bề mặt biểu bì, sau đó cố định vào bờ đối diện để bảo tồn tối đa tưới máu."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "text": "Cảnh báo: Không siết quá chặt mũi khâu đệm ngang hoặc mũi khâu góc vì lực ép ngang kéo dài có thể gây thiếu máu cục bộ và hoại tử mép vết thương."
+          }
+        ]
+      },
+      {
+        "id": "u1_s3",
+        "code": "1.3",
+        "title": "Khâu chìm dưới da, khâu liên tục & lựa chọn chỉ",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Kỹ thuật khâu chìm dưới da (Buried Dermal Suture)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Khâu chìm lớp bì–hạ bì bằng chỉ tự tiêu là bước then chốt giúp triệt tiêu lực căng bề mặt, đóng kín khoảng chết và cho phép rút chỉ da sớm nhằm tránh dấu hằn chân rết (railroad tracking)."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Đưa kim từ lớp hạ bì sâu lên nông ở mép thứ nhất, sau đó đi đối xứng từ nông xuống sâu ở mép đối diện; thắt nút sao cho nút chỉ chìm hoàn toàn xuống đáy vết thương."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Mũi khâu chạy dưới da liên tục (running subcuticular): luồn chỉ theo mặt phẳng ngang trong lớp bì nông dọc theo hai mép, tránh hoàn toàn vết xuyên kim trên bề mặt da."
+          },
+          {
+            "type": "subheading",
+            "text": "So sánh các kỹ thuật khâu cơ bản"
+          },
+          {
+            "type": "table",
+            "title": "So sánh các kỹ thuật khâu cơ bản trong phẫu thuật da",
+            "rows": [
+              [
+                "Kỹ thuật khâu",
+                "Mục đích chính",
+                "Lưu ý thực hành"
+              ],
+              [
+                "Gián đoạn đơn giản",
+                "Khâu da thường quy",
+                "Đường kim hình chiếc bình; chỉnh độ cao mép da"
+              ],
+              [
+                "Đệm dọc",
+                "Đóng khoảng chết + lật mép",
+                "Đường xa sâu giảm căng, đường gần nông lật mép"
+              ],
+              [
+                "Đệm ngang",
+                "Giảm căng + lật mép",
+                "Tránh siết quá chặt gây thiếu máu mép da"
+              ],
+              [
+                "Mũi khâu góc (3–4 điểm)",
+                "Cố định đỉnh vạt da",
+                "Đi ngang qua hạ bì đỉnh vạt, không xuyên biểu bì"
+              ],
+              [
+                "Chìm dưới da",
+                "Giảm căng lớp sâu, lật mép",
+                "Cắt sát nút thắt, giấu nút sâu trong mô"
+              ],
+              [
+                "Khâu liên tục",
+                "Tiết kiệm thời gian",
+                "Chỉ dùng khi vết thương chịu lực căng tối thiểu"
+              ]
+            ],
+            "source": ""
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "text": "Lưu ý thực hành: Với vùng mặt giàu mạch máu, có thể rút chỉ không tự tiêu trên bề mặt sau 5–7 ngày nếu lớp khâu chìm dưới da đã chịu lực căng tốt."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "order": 2,
+    "label": "Chương 2",
+    "shortLabel": "Ch.2",
+    "title": "Cắt bỏ Hình thoi (Fusiform Ellipse) & Xử lý Tai chó",
+    "meta": "Chương 2 · Tỷ lệ 3:1, góc 30°, RSTL & hình nón đứng",
+    "sections": [
+      {
+        "id": "u2_s1",
+        "code": "2.1",
+        "title": "Thiết kế hình thoi chuẩn & Đường căng da tự nhiên (RSTL)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Tỷ lệ 3:1 và góc đỉnh 30 độ"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cắt bỏ hình thoi (fusiform ellipse) là kỹ thuật nền tảng nhất trong phẫu thuật cắt bỏ tổn thương da, tạo cơ sở cho các kỹ thuật tạo hình phức tạp hơn. Thiết kế chuẩn giúp đóng kín khuyết tật thành một đường sẹo thẳng phẳng."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Tỷ lệ chiều dài trên chiều rộng lý tưởng của hình thoi là 3:1; góc ở hai đầu đỉnh không vượt quá 30° nhằm hạn chế tối đa phần da thừa nhăn nhúm ở hai đầu."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Tỷ lệ 3:1 có thể điều chỉnh linh hoạt (ngắn hơn hoặc dài hơn) tùy thuộc độ đàn hồi mô và độ cong giải phẫu từng vùng cơ thể."
+          },
+          {
+            "type": "subheading",
+            "text": "Định hướng theo RSTL và giữ lưỡi dao vuông góc"
+          },
+          {
+            "type": "paragraph",
+            "text": "Đặt trục dài của hình thoi song song với đường căng da tự nhiên khi nghỉ (RSTL — Relaxed Skin Tension Lines) giúp giảm lực căng khi khép mép và giấu sẹo vào các nếp nhăn sinh lý."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ở người lớn tuổi, RSTL trùng với nếp nhăn tĩnh dễ quan sát; ở người trẻ, có thể bộc lộ RSTL bằng cách yêu cầu bệnh nhân thực hiện các cử động biểu cảm hoặc véo nhẹ da."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Giữ lưỡi dao mổ thẳng đứng vuông góc với bề mặt da suốt đường rạch (trừ vùng có nang tóc cần rạch song song trục nang) để hai mép vết thương khớp khít hoàn toàn."
+          },
+          {
+            "type": "image",
+            "file": "img_007.jpg",
+            "width": 960,
+            "height": 351,
+            "chapter": "2",
+            "figureCode": "Hình tr.34",
+            "caption": "Hình 2.1: Thiết kế cắt bỏ hình thoi tỷ lệ 3:1 theo RSTL, góc đỉnh 30° và kỹ thuật xử lý tai chó.",
+            "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
+          }
+        ]
+      },
+      {
+        "id": "u2_s2",
+        "code": "2.2",
+        "title": "Biến thể hình thoi & Kỹ thuật cắt nang bảo tồn bao",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Các biến thể hình thoi thích ứng giải phẫu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Trên thực tế lâm sàng, nhiều tổn thương nằm gần ranh giới thẩm mỹ hoặc vùng da cong, đòi hỏi biến đổi hình thoi chuẩn để tránh co kéo cấu trúc lân cận hoặc kéo dài sẹo quá mức."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Hình elip cong (curved ellipse): áp dụng khi đóng hai mép vết thương có chiều dài không bằng nhau hoặc khi cần uốn đường sẹo theo đường viền giải phẫu như nếp mũi má."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Đường cắt hình chữ S (S-plasty): hữu ích ở các vùng bề mặt lồi như cẳng tay hoặc cẳng chân để phân tán lực căng theo nhiều hướng và giảm co rút sẹo thẳng."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Tạo hình chữ M (M-plasty) ở một hoặc cả hai đầu hình thoi: giúp rút ngắn đáng kể chiều dài đường sẹo khi không muốn đường rạch xâm lấn vào cấu trúc lân cận."
+          },
+          {
+            "type": "subheading",
+            "text": "Nguyên tắc cắt bỏ nang biểu bì nguyên vẹn"
+          },
+          {
+            "type": "paragraph",
+            "text": "Đối với u nang biểu bì hoặc u mỡ dưới da lành tính, không cần thiết phải cắt bỏ phần da lành rộng bằng đường kính khối u ở phía trên."
+          },
+          {
+            "type": "callout",
+            "variant": "pearl",
+            "text": "Mẹo lâm sàng: Khi cắt nang (cyst excision), thiết kế đường rạch hình thoi hẹp hơn kích thước khối nang, bóc tách cẩn thận quanh bao nang để lấy trọn vỏ nang nguyên vẹn mà không làm vỡ dịch nang gây viêm tái phát."
+          }
+        ]
+      },
+      {
+        "id": "u2_s3",
+        "code": "2.3",
+        "title": "Xử lý phần da thừa hình tai chó (Standing Cone / Dog-ear)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Cơ chế hình thành và thời điểm xử lý tai chó"
+          },
+          {
+            "type": "paragraph",
+            "text": "Khi hình thoi có góc đỉnh tù hơn 30° hoặc khi khâu đóng trực tiếp một khuyết tật hình tròn, mô mềm dư thừa sẽ dồn lên ở một hoặc cả hai đầu đường khâu tạo thành nón đứng (standing cone / dog-ear)."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Nên khâu đóng phần trung tâm vết thương trước để đánh giá chính xác mức độ dư thừa mô ở hai đầu trước khi cắt bỏ, tránh cắt quá tay gây thiếu hụt da."
+          },
+          {
+            "type": "subheading",
+            "text": "Ba kỹ thuật kinh điển loại bỏ tai chó"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tùy vị trí giải phẫu và hướng RSTL mong muốn, phẫu thuật viên lựa chọn một trong ba phương pháp cắt bỏ tam giác Burow hoặc chuyển hướng đường sẹo."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Phương pháp 1 (cắt 2 tam giác nhỏ): rạch kéo dài từ trung tâm khuyết tật đến đỉnh phần da thừa nhô cao, nâng hai vạt tam giác hai bên lên và cắt bỏ phần da dư trùng khớp."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Phương pháp 2 (chếch góc 30°): rạch một đường chếch 30° về một phía của đầu khuyết tật, kéo vạt da qua đường rạch, cắt bỏ phần tam giác dư để tạo đường sẹo chữ L hoặc uốn theo nếp da tự nhiên."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Phương pháp 3 (tạo hình chữ T hoặc chữ M): tách phần da thừa ở đầu đường khâu thành hai cánh nhỏ theo hình chữ T hoặc chữ M khi muốn chặn đường sẹo không vượt qua ranh giới giải phẫu."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "text": "Lưu ý: Tai chó nhỏ ở vùng da mỏng có xu hướng tự phẳng dần theo thời gian, nhưng tai chó rõ rệt trên vùng mặt cần được chỉnh sửa ngay trong mổ để đảm bảo thẩm mỹ."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "order": 3,
+    "label": "Chương 3",
+    "shortLabel": "Ch.3",
+    "title": "Tổng quan về Vạt da Tại chỗ (Local Flaps)",
+    "meta": "Chương 3 · Động lực học vạt, vạt trượt, xoay, chuyển vị & nội suy",
+    "sections": [
+      {
+        "id": "u3_s1",
+        "code": "3.1",
+        "title": "Định nghĩa, Nguồn cấp máu & Động lực học vạt da tại chỗ",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Khái niệm vạt da và phân loại theo nguồn cấp máu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vạt da (skin flap) là sự di chuyển khối da và mô dưới da liền kề hoặc gần liền kề vào che phủ khuyết tật nguyên phát, trong khi vẫn giữ nguyên cuống mạch nuôi sống. Nhờ giữ được tuần hoàn nội tại, vạt da có tỷ lệ sống cao hơn ghép da tự do trên nền thiếu mạch."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt ngẫu nhiên (random pattern flap): được nuôi dưỡng bởi đám rối mạch máu dưới da (subdermal plexus), không phụ thuộc một động mạch trục cố định; tỷ lệ chiều dài/độ rộng cuống cần thiết kế an toàn."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt trục (axial pattern flap): dựa trên một động mạch có tên cụ thể chạy dọc theo trục vạt (ví dụ: động mạch trên ròng rọc trong vạt trán cận trung tuyến), cho phép thiết kế vạt dài và linh hoạt hơn."
+          },
+          {
+            "type": "subheading",
+            "text": "Ba chuyển động cơ bản và quy tắc kiểm soát lực căng"
+          },
+          {
+            "type": "paragraph",
+            "text": "Mọi vạt da tại chỗ đều hoạt động dựa trên sự kết hợp của ba chuyển động hình học cơ bản để phân bố lại lực căng từ khuyết tật nguyên phát sang vùng mô cho lỏng lẻo hơn."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ba chuyển động chính gồm: vạt đẩy/trượt (advancement — di chuyển thẳng), vạt xoay (rotation — xoay quanh một điểm tựa theo cung tròn) và vạt chuyển vị (transposition — nhảy qua vùng da lành trung gian)."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Phân biệt rõ khuyết tật nguyên phát (vùng tổn thương cần che phủ), khuyết tật thứ phát (khoảng trống do nâng vạt tạo ra) và vùng đóng vết thương theo vectơ căng tối ưu."
+          },
+          {
+            "type": "table",
+            "title": "Phân loại các vạt da tại chỗ thường dùng",
+            "rows": [
+              [
+                "Loại vạt da",
+                "Cơ chế di chuyển",
+                "Ứng dụng điển hình"
+              ],
+              [
+                "Vạt trượt (Advancement)",
+                "Trượt thẳng một hướng (U-plasty, O-L, O-T)",
+                "Trán, chân mày, môi, má trong"
+              ],
+              [
+                "Vạt xoay (Rotation)",
+                "Xoay theo cung tròn quanh điểm tựa",
+                "Da đầu (O-to-Z), má, cằm"
+              ],
+              [
+                "Vạt chuyển vị (Transposition)",
+                "Nhấc qua vùng da lành liền kề (Rhombic, Bilobed)",
+                "Má ngoài, mũi, thái dương"
+              ],
+              [
+                "Vạt cuống đảo (Island pedicle)",
+                "Trượt trên cuống mô dưới da nuôi dưỡng",
+                "Môi, má, tai, cánh mũi"
+              ],
+              [
+                "Vạt nội suy (Interpolation)",
+                "Bắc cầu qua vùng da lành, cắt cuống sau ~3 tuần",
+                "Vạt trán cận trung tuyến cho mũi"
+              ]
+            ],
+            "source": ""
+          }
+        ]
+      },
+      {
+        "id": "u3_s2",
+        "code": "3.2",
+        "title": "Vạt đẩy, Vạt xoay & Vạt chuyển vị hình thoi (Rhombic)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Nguyên lý thiết kế vạt đẩy và vạt xoay"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vạt đẩy sử dụng độ đàn hồi trực tiếp của mô lân cận để trượt thẳng vào khuyết tật, thường kết hợp cắt tam giác Burow ở đáy để loại bỏ nếp nhăn da dư. Vạt xoay thích hợp cho khuyết tật tam giác nằm gần vùng da đầu hoặc má rộng."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Trong vạt đẩy (U-plasty, A-to-T, H-plasty), chiều dài thân vạt thường gấp 2–3 lần chiều rộng khuyết tật để đảm bảo lực trượt nhẹ nhàng."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Trong vạt xoay, cung xoay cần đủ rộng (thường gấp 3–4 lần đường kính khuyết tật) và nên tạo một tam giác Burow ở cuối cung xoay để giải phóng lực căng."
+          },
+          {
+            "type": "subheading",
+            "text": "Vạt chuyển vị hình thoi (Limberg / Dufourmentel)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vạt hình thoi đặc biệt hữu ích khi mô ngay sát khuyết tật không thể trượt thẳng do vướng cấu trúc cố định, cho phép chuyển hướng lực căng chính về trục đàn hồi thuận lợi nhất."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt Limberg chuẩn biến khuyết tật thành hình thoi góc 60°–120°, thiết kế vạt chuyển vị có các cạnh bằng nhau và đóng khuyết tật thứ phát trước để neo lực căng."
+          },
+          {
+            "type": "callout",
+            "variant": "pearl",
+            "text": "Mẹo lâm sàng: Bóc tách rộng (undermining) ở đúng mặt phẳng giải phẫu dưới vạt và quanh khuyết tật thứ phát giúp giảm đáng kể lực căng tại cuống vạt."
+          }
+        ]
+      },
+      {
+        "id": "u3_s3",
+        "code": "3.3",
+        "title": "Vạt hai thùy, Vạt cuống đảo & Vạt nội suy hai thì",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Vạt hai thùy (Bilobed Flap) và Vạt cuống đảo (Island Pedicle)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Đối với vùng da ít co giãn như phần dưới mũi hoặc thái dương gần bờ mi, vạt hai thùy (biến thể Zitelli góc xoay tổng 90°) phân chia lực căng qua hai lần chuyển vị nhỏ liên tiếp."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt cuống đảo (island pedicle / V-to-Y flap): da vạt được rạch đứt hoàn toàn xung quanh, chỉ giữ lại cuống mô dưới da chứa mạch máu nuôi để trượt vào khuyết tật, rất phù hợp cho vùng má trên và môi trên."
+          },
+          {
+            "type": "subheading",
+            "text": "Vạt nội suy (Interpolation Flap)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Khi vùng lân cận không đủ mô hoặc cần tôn trọng ranh giới đơn vị thẩm mỹ như rãnh cánh mũi, phẫu thuật viên sử dụng vạt nội suy bắc cầu từ một vùng cho ở xa hơn."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt nội suy yêu cầu 2 thì phẫu thuật: thì 1 chuyển vạt bắc cầu qua vùng da lành vào khuyết tật; thì 2 tách cuống mạch sau khoảng 3 tuần khi vạt đã thiết lập tuần hoàn tân tạo từ nền nhận."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "text": "Cảnh báo: Luôn đánh giá tiền sử hút thuốc lá và xạ trị vùng mổ trước khi làm vạt ngẫu nhiên hoặc vạt nội suy vì co mạch vi thể làm tăng nguy cơ hoại tử đầu vạt."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "order": 4,
+    "label": "Chương 4",
+    "shortLabel": "Ch.4",
+    "title": "Tổng quan về Ghép mô (Skin & Composite Grafts)",
+    "meta": "Chương 4 · FTSG, STSG, ghép hỗn hợp & ghép sụn",
+    "sections": [
+      {
+        "id": "u4_s1",
+        "code": "4.1",
+        "title": "Phân loại 4 nhóm ghép mô & Sinh lý sống của mảnh ghép",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Khác biệt cốt lõi giữa vạt da và mảnh ghép tự do"
+          },
+          {
+            "type": "paragraph",
+            "text": "Khác với vạt da vẫn giữ cuống mạch nuôi, mảnh ghép (graft) được lấy rời hoàn toàn khỏi vùng cho và chuyển sang vùng nhận. Do đó, sự sống còn của mảnh ghép phụ thuộc hoàn toàn vào khả năng tái lập tuần hoàn từ nền mạch máu của khuyết tật nhận."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Quá trình sống của mảnh ghép trải qua 3 giai đoạn: thẩm thấu huyết tương (imbibition trong 24–48 giờ đầu), nối thông mạch máu (inosculation) và tân tạo mạch máu thực sự (revascularization)."
+          },
+          {
+            "type": "subheading",
+            "text": "Bốn nhóm ghép mô chính trong phẫu thuật da"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tùy vào độ sâu khuyết tật, yêu cầu nâng đỡ cấu trúc và đặc tính thẩm mỹ vùng nhận, phẫu thuật viên lựa chọn một trong bốn loại mảnh ghép sau."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ghép da dày toàn phần (FTSG — Full-thickness skin graft): lấy cả lớp thượng bì và toàn bộ lớp bì, ít co rút thứ phát, cho kết quả thẩm mỹ tốt nhất trên vùng mặt."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ghép da mỏng/xẻ đôi (STSG — Split-thickness skin graft): gồm thượng bì và một phần lớp bì, dễ sống trên nền mạch máu kém nhưng co rút nhiều và dễ tăng/giảm sắc tố."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ghép hỗn hợp (Composite graft): chứa từ hai loại mô trở lên (thường là da + sụn từ vành tai), dùng để tái tạo bờ tự do như rìa cánh mũi hoặc bờ mi."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ghép sụn tự thân (Cartilage graft): lấy sụn đơn thuần (từ vành tai hoặc vách mũi) làm khung nâng đỡ chống co kéo cấu trúc trước khi phủ vạt hoặc ghép da."
+          },
+          {
+            "type": "image",
+            "file": "img_012.jpg",
+            "width": 960,
+            "height": 1128,
+            "chapter": "4",
+            "figureCode": "Hình tr.66",
+            "caption": "Hình 4.1: Minh họa kỹ thuật lấy và cố định mảnh ghép da dày toàn phần (FTSG) cùng băng ép cố định (bolster dressing).",
+            "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
+          }
+        ]
+      },
+      {
+        "id": "u4_s2",
+        "code": "4.2",
+        "title": "Kỹ thuật ghép da dày toàn phần (FTSG) & Lựa chọn vùng cho",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Lựa chọn vùng cho tương đồng màu sắc và kết cấu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Thành công thẩm mỹ của ghép da dày toàn phần phụ thuộc lớn vào sự tương đồng về độ dày, mật độ tuyến bã, nang lông và màu sắc giữa vùng cho và vùng nhận."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vùng trước tai, sau tai và trên đòn thường được ưu tiên làm vùng cho cho các khuyết tật vùng mặt do màu sắc hài hòa và sẹo nơi cho dễ giấu kín."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vùng nếp mũi má hoặc da thừa mí mắt trên cũng là nguồn ghép lý tưởng cho đầu mũi hoặc vùng quanh mắt."
+          },
+          {
+            "type": "subheading",
+            "text": "Chuẩn bị mảnh ghép và cố định băng ép (Bolster)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau khi lấy mảnh ghép theo khuôn mẫu khuyết tật, việc xử lý mặt dưới mảnh ghép quyết định khả năng khuếch tán oxy và tiếp xúc sát nền nhận."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Cắt tỉa sạch hoàn toàn lớp mỡ dưới da (defatting) ở mặt dưới mảnh ghép FTSG để lộ lớp bì trắng mịn, giúp mạch máu nền nhận nhanh chóng tiếp cận."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khâu cố định mảnh ghép bằng chỉ nhỏ quanh chu vi, kết hợp mũi khâu chần trung tâm (basting sutures) và băng ép bolster nhằm ngăn tụ máu/tụ dịch dưới mảnh ghép."
+          },
+          {
+            "type": "callout",
+            "variant": "pearl",
+            "text": "Mẹo lâm sàng: Rạch các lỗ thoát dịch nhỏ (pie-crusting) trên mảnh ghép lớn hoặc đặt băng ép bolster liên tục 5–7 ngày giúp mảnh ghép áp sát tuyệt đối vào nền nhận."
+          }
+        ]
+      },
+      {
+        "id": "u4_s3",
+        "code": "4.3",
+        "title": "Ghép da mỏng (STSG), Ghép hỗn hợp & Chống chỉ định",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Chỉ định ghép da mỏng (STSG) và ghép hỗn hợp"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ghép da mỏng (STSG) được lấy bằng dao bào da (dermatome) từ vùng đùi hoặc mông, phù hợp cho khuyết tật rất lớn, vùng da đầu mất màng xương hoặc khi cần theo dõi tái phát u ác tính tại chỗ."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ghép hỗn hợp da–sụn từ rễ gờ luân hoặc vành tai trước được chỉ định cho khuyết tật toàn bề dày kích thước nhỏ (< 1,5 cm) ở rìa cánh mũi nhằm giữ độ cứng và đường cong tự nhiên."
+          },
+          {
+            "type": "subheading",
+            "text": "Điều kiện nền nhận và nguyên nhân thất bại ghép"
+          },
+          {
+            "type": "paragraph",
+            "text": "Bất kỳ rào cản vật lý nào ngăn cản tiếp xúc trực tiếp giữa mảnh ghép và nền mạch máu đều dẫn đến hoại tử mảnh ghép."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Chống chỉ định tuyệt đối ghép da trực tiếp lên xương trơ mất màng xương, sụn trơ mất màng sụn hoặc mô nhiễm trùng đang tiết mủ."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "text": "Cảnh báo: Tụ máu dưới mảnh ghép, nhiễm trùng và lực trượt xê dịch trong 48 giờ đầu là ba nguyên nhân hàng đầu gây thất bại ghép da."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "order": 5,
+    "label": "Chương 5",
+    "shortLabel": "Ch.5",
+    "title": "Tái tạo Vùng Da đầu (Scalp Reconstruction)",
+    "meta": "Chương 5 · 5 lớp giải phẫu, màng galea & vạt xoay O-to-Z",
+    "sections": [
+      {
+        "id": "u5_s1",
+        "code": "5.1",
+        "title": "Giải phẫu 5 lớp (SCALP) & Nguyên tắc bóc tách da đầu",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Cấu trúc giải phẫu 5 lớp vùng da đầu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Da đầu có cấu trúc dày, giàu mạch máu nhưng độ đàn hồi rất kém so với vùng mặt do lớp cân sọ (galea aponeurotica) bám chặt và không co giãn. Hiểu rõ giải phẫu 5 lớp giúp bóc tách đúng mặt phẳng an toàn."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Năm lớp theo từ ngoài vào trong (SCALP): Skin (da) — Connective tissue (mô liên kết dưới da chứa mạch máu, thần kinh) — Aponeurosis (cân galea) — Loose areolar tissue (mô liên kết lỏng lẻo) — Pericranium (màng xương sọ)."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Mặt phẳng bóc tách vô mạch lý tưởng là lớp mô liên kết lỏng lẻo (subgaleal plane) nằm ngay trên màng xương sọ, giúp giảm chảy máu và bảo vệ mạch máu nuôi vạt."
+          },
+          {
+            "type": "subheading",
+            "text": "Khâu đóng trực tiếp và đường rạch giãn cân"
+          },
+          {
+            "type": "paragraph",
+            "text": "Các khuyết tật nhỏ dưới 2–3 cm trên da đầu có thể khâu đóng tuyến tính nếu bóc tách rộng trong khoang dưới cân galea và thực hiện khâu đóng chắc chắn lớp cân này."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Galeotomy (rạch khía nhẹ mặt dưới cân galea song song mép vết thương, tránh cắt quá sâu làm đứt mạch máu phía trên) có thể tăng thêm độ trượt khi đóng vết thương căng."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "text": "Lưu ý: Rạch da đầu hơi chếch song song với hướng mọc của nang tóc giúp bảo tồn nang tóc dọc đường sẹo và che giấu sẹo hiệu quả hơn."
+          }
+        ]
+      },
+      {
+        "id": "u5_s2",
+        "code": "5.2",
+        "title": "Vạt xoay đơn, O-to-Z & Nhiều vạt xoay (Pinwheel)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Vạt xoay đơn và vạt xoay đối xứng O-to-Z"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vạt xoay là trụ cột trong tái tạo khuyết tật da đầu kích thước vừa và lớn nhờ khả năng phân bố lực căng dọc theo cung tròn dài và giữ nguyên hướng mọc tóc tự nhiên."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt xoay đơn (single rotation flap): thiết kế cung xoay dài gấp 3–4 lần đường kính khuyết tật, bóc tách rộng dưới cân galea để xoay vào che phủ mà không cần ghép da."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt xoay đôi O-to-Z: sử dụng hai vạt xoay đối xứng từ hai phía đối diện để đóng khuyết tật tròn vùng đỉnh hoặc chẩm, giúp giảm một nửa quãng đường di chuyển cho mỗi vạt."
+          },
+          {
+            "type": "subheading",
+            "text": "Vạt chong chóng (Pinwheel) & Chăm sóc hậu phẫu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Với khuyết tật tròn lớn vùng đỉnh đầu không đủ da một bên, thiết kế 3 hoặc 4 vạt xoay đồng tâm kiểu chong chóng (pinwheel flaps) giúp phân tán đều lực căng theo nhiều hướng."
+          },
+          {
+            "type": "callout",
+            "variant": "pearl",
+            "text": "Mẹo lâm sàng: Khi khâu vùng da đầu chịu lực căng lớn, ưu tiên khâu đóng lớp cân galea bằng chỉ tự tiêu bền lực trước khi khâu da hoặc bấm ghim (staples) để tránh hở vết mổ."
+          },
+          {
+            "type": "image",
+            "file": "img_016.jpg",
+            "width": 960,
+            "height": 744,
+            "chapter": "5",
+            "figureCode": "Hình tr.82",
+            "caption": "Hình 5.1: Thiết kế vạt xoay chữ O thành Z (O-to-Z Rotation Flap) trong tái tạo khuyết tật vùng đỉnh da đầu.",
+            "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
+          }
+        ]
+      },
+      {
+        "id": "u5_s3",
+        "code": "5.3",
+        "title": "Xử lý khuyết tật mất màng xương & Ghép da trên da đầu",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Lựa chọn phương án cho khuyết tật lớn mất màng xương"
+          },
+          {
+            "type": "paragraph",
+            "text": "Khi cắt bỏ khối u sâu làm lộ xương sọ mất màng xương (pericranium), mảnh ghép da tự do không thể sống trực tiếp trên nền xương trơ không có mạch máu."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Cần ưu tiên chuyển vạt da đầu toàn lớp có cân galea để che phủ vùng xương lộ, sau đó có thể ghép da mỏng (STSG) vào vùng cho còn nguyên màng xương."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Nếu không thể chuyển vạt, có thể khoan mài nhẹ bản ngoài xương sọ (burring) để kích thích mô hạt mọc từ tủy xương hoặc dùng vạt màng cân thái dương."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "text": "Cảnh báo: Chảy máu vùng da đầu có thể rất nhiều do mạng lưới mạch máu phong phú nằm trong lớp mô liên kết dày không co mạch tốt; cần đốt cầm máu kỹ các nhánh động mạch lớn và cân nhắc băng ép sau mổ."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "order": 6,
+    "label": "Chương 6",
+    "shortLabel": "Ch.6",
+    "title": "Tái tạo Vùng Trán và Thái dương",
+    "meta": "Chương 6 · Nhánh thái dương TK VII, O-to-L, O-to-T & H-plasty",
+    "sections": [
+      {
+        "id": "u6_s1",
+        "code": "6.1",
+        "title": "Giải phẫu nguy hiểm (Dây VII) & Định hướng đường khâu vùng trán",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Bảo vệ nhánh thái dương của dây thần kinh mặt (Dây VII)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vùng trán có độ linh hoạt cao hơn da đầu nhưng đòi hỏi tôn trọng tuyệt đối sự cân xứng của cung lông mày và đường chân tóc. Vùng thái dương là khu vực giải phẫu nguy hiểm nhất trên mặt do nhánh thần kinh vận động chạy rất nông."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Nhánh thái dương (nhánh trán) của dây VII đi theo đường tưởng tượng nối từ dái tai tới đuôi lông mày, nằm rất nông ngay dưới cân nông thái dương–đỉnh (temporoparietal fascia) trên cung gò má."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khi bóc tách vùng thái dương, phải giữ mặt phẳng bóc tách thật nông trong lớp mỡ dưới da (subcutaneous plane) để tránh cắt hoặc đốt nhiệt làm liệt cơ trán cùng bên."
+          },
+          {
+            "type": "subheading",
+            "text": "Định hướng đường khâu theo RSTL vùng trán"
+          },
+          {
+            "type": "paragraph",
+            "text": "Các nếp nhăn ngang tự nhiên trên trán (do cơ trán co tạo thành) là hướng lý tưởng cho hầu hết các đường sẹo ở vùng trán giữa và trán bên."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khuyết tật gần đường giữa gian mày (glabella) có thể đóng theo hướng dọc trùng với nếp nhăn cau mày (nếp nhăn của cơ cau mày) mà không gây biến dạng cung lông mày."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "text": "Cảnh báo: Tuyệt đối tránh tạo lực kéo theo chiều dọc quá mạnh trên bờ trên lông mày vì sẽ gây xếch hoặc mất cân xứng cung lông mày vĩnh viễn."
+          },
+          {
+            "type": "image",
+            "file": "img_020.jpg",
+            "width": 960,
+            "height": 1113,
+            "chapter": "6",
+            "figureCode": "Hình tr.100",
+            "caption": "Hình 6.1: Tái tạo khuyết tật vùng trán và thái dương với định hướng đường khâu giấu theo nếp nhăn ngang và chân tóc.",
+            "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
+          }
+        ]
+      },
+      {
+        "id": "u6_s2",
+        "code": "6.2",
+        "title": "Các vạt trượt O-to-L, O-to-T, H-plasty & A-to-T vùng trán",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Vạt đẩy ngang bảo tồn cung lông mày"
+          },
+          {
+            "type": "paragraph",
+            "text": "Để đóng các khuyết tật hình tròn từ vừa đến lớn ở vùng trán, các vạt đẩy ngang tận dụng độ chùng da hai bên giúp chuyển hướng lực căng theo trục ngang và giữ nguyên vị trí lông mày."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt O-to-L và O-to-T: đặt đường rạch ngang dọc theo bờ trên cung lông mày hoặc dọc theo ranh giới đường chân tóc để giấu phần lớn chiều dài đường sẹo."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt A-to-T: đặc biệt hiệu quả cho khuyết tật nằm ngay sát trên lông mày; phần đáy chữ T nằm ẩn dọc theo bờ lông mày trên."
+          },
+          {
+            "type": "subheading",
+            "text": "Vạt trượt đối xứng hai bên (H-plasty)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Với khuyết tật lớn ở vùng trán trung tâm hoặc trán bên, hai vạt đẩy hình chữ nhật đối xứng (H-plasty) chia đều quãng đường trượt cho cả hai phía."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Cắt tam giác Burow ở góc đáy của hai cánh vạt H-plasty giúp làm phẳng da thừa mà không làm thay đổi độ cao cung lông mày."
+          },
+          {
+            "type": "callout",
+            "variant": "pearl",
+            "text": "Mẹo lâm sàng: Khi thiết kế đường rạch sát chân tóc, rạch nghiêng lưỡi dao song song nang tóc (beveled incision) để tóc có thể mọc xuyên qua đường sẹo sau này."
+          }
+        ]
+      },
+      {
+        "id": "u6_s3",
+        "code": "6.3",
+        "title": "Vạt đẩy thái dương & Tái tạo khuyết tật vùng thái dương",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Đặc điểm cơ sinh học vùng thái dương"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vùng thái dương có lớp da mỏng hơn vùng trán và độ đàn hồi tốt hơn ở phía ngoài, nhưng bị giới hạn bởi đuôi lông mày, góc mắt ngoài và đường tóc mai."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Các khuyết tật nhỏ–vừa ở thái dương có thể đóng thẳng theo hướng chếch song song nếp chân chim (crow's feet) hoặc sử dụng vạt chuyển vị hình thoi lấy mô từ vùng má ngoài."
+          },
+          {
+            "type": "subheading",
+            "text": "Vạt đẩy vùng thái dương (Temple-Advancement Flap)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Đối với khuyết tật rộng vùng thái dương gần trán bên, vạt đẩy hoặc vạt xoay từ vùng má trên và thái dương dưới mang lại sự tương đồng màu sắc tuyệt vời."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Luôn kiểm tra sức căng lên góc mắt ngoài trước khi khâu cố định vạt thái dương nhằm phòng ngừa kéo xếch góc mắt hoặc hở mi ngoài (ectropion)."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "text": "Lưu ý: Trước khi đóng vạt vùng trán–thái dương, cần đánh giá lại vị trí hai bên lông mày khi bệnh nhân ở tư thế ngồi hoặc không co cơ để đảm bảo cân xứng."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "order": 7,
+    "label": "Chương 7",
+    "shortLabel": "Ch.7",
+    "title": "Tái tạo Vùng Má",
+    "meta": "Chương 7 · Ranh giới má, RSTL, vạt trượt & vạt chuyển vị hình thoi",
+    "sections": [
+      {
+        "id": "u7_s1",
+        "code": "7.1",
+        "title": "Đơn vị thẩm mỹ vùng má & Kiểm soát lực căng lên mí dưới",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Phân vùng thẩm mỹ và nguồn mô dự trữ vùng má"
+          },
+          {
+            "type": "paragraph",
+            "text": "Má là vùng giải phẫu rộng lớn nhất trên khuôn mặt với nguồn mô dự trữ dồi dào từ vùng má dưới và cổ bên. Tuy nhiên, tái tạo vùng má đòi hỏi kiểm soát chặt chẽ hướng lực căng để không làm biến dạng mí mắt dưới, cánh mũi hoặc khóe miệng."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Má được chia thành các tiểu vùng: má trong (gần mũi và mí dưới), má gò má (zygomatic), má trước tai (preauricular) và má dưới hàm."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ranh giới tự nhiên để giấu sẹo gồm: nếp mũi má (nasolabial fold), rãnh trước tai và ranh giới bờ hàm dưới."
+          },
+          {
+            "type": "subheading",
+            "text": "Bảo vệ mí mắt dưới khỏi lật mi (Ectropion)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Bất kỳ lực căng nào hướng thẳng xuống dưới ở vùng má trên hoặc dưới ổ mắt đều có nguy cơ kéo trễ mí mắt dưới, gây lật mi (ectropion) và chảy nước mắt mạn tính."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "text": "Cảnh báo: Luôn định hướng lực căng chính của đường đóng hoặc vạt da vùng má theo chiều NGANG (vuông góc với bờ tự do mí dưới) và khâu neo màng xương bờ dưới ổ mắt (periosteal tacking suture) khi cần."
+          },
+          {
+            "type": "image",
+            "file": "img_024.jpg",
+            "width": 960,
+            "height": 687,
+            "chapter": "7",
+            "figureCode": "Hình tr.117",
+            "caption": "Hình 7.1: Thiết kế vạt xoay vùng má (Cheek Rotation Flap) với đường rạch giấu dọc rãnh trước tai và khâu neo chống lật mi dưới.",
+            "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
+          }
+        ]
+      },
+      {
+        "id": "u7_s2",
+        "code": "7.2",
+        "title": "Vạt đẩy – xoay vùng má (Mustardé) & Vạt cuống đảo V-to-Y",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Vạt xoay vùng má kinh điển (Cheek Rotation / Mustardé)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Đối với các khuyết tật vừa và lớn ở vùng má trong hoặc vùng dưới ổ mắt, vạt xoay lớn từ vùng má ngoài chạy vòng dọc theo nếp chân chim, xuống rãnh trước tai là lựa chọn tối ưu."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Đường rạch phía trên cần đi chếch lên cao hơn góc mắt ngoài trước khi vòng xuống rãnh trước tai để ngăn lực kéo xuống trên mi dưới."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khâu cố định mặt dưới vạt vào màng xương gò má hoặc bờ ngoài ổ mắt bằng chỉ tự tiêu chắc chắn giúp gánh toàn bộ trọng lượng vạt, giải phóng áp lực lên mí mắt."
+          },
+          {
+            "type": "subheading",
+            "text": "Vạt cuống đảo (Island Pedicle Flap) vùng má trên và nếp mũi má"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vạt cuống đảo trượt theo cơ chế V-to-Y đặc biệt phù hợp cho khuyết tật vùng má trong cạnh cánh mũi hoặc môi trên nhờ không tạo sẹo dài ngang qua các đơn vị thẩm mỹ."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Thân vạt được thiết kế nằm gọn dọc theo nếp mũi má, bóc tách giải phóng mô xung quanh nhưng bảo tồn nguyên vẹn cuống mạch dưới da ở đáy vạt."
+          },
+          {
+            "type": "callout",
+            "variant": "pearl",
+            "text": "Mẹo lâm sàng: Bóc tách mặt phẳng nông dưới da ở vùng má giữa giúp bảo vệ các nhánh thần kinh mặt (nhánh má và gò má) nằm sâu hơn dưới lớp cân cơ nông (SMAS)."
+          }
+        ]
+      },
+      {
+        "id": "u7_s3",
+        "code": "7.3",
+        "title": "Vạt chuyển vị hình thoi & Khâu đóng tuyến tính vùng má ngoài",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Ứng dụng vạt hình thoi ở vùng má bên và dưới hàm"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vùng má ngoài và vùng dưới hàm có lớp mô mềm dày và độ lỏng lẻo cao, rất thuận lợi cho vạt chuyển vị hình thoi (rhombic flap) hoặc khâu đóng tuyến tính."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khi đóng tuyến tính vùng má, đặt đường sẹo song song với nếp mũi má ở phía trong hoặc theo các nếp nhăn dọc vùng trước tai ở phía ngoài."
+          },
+          {
+            "type": "subheading",
+            "text": "Chăm sóc vùng cho và kiểm soát tụ máu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Do diện bóc tách dưới da vùng má thường rộng, nguy cơ tụ máu dưới vạt cao hơn so với các vùng da căng sát xương."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Đốt cầm máu tỉ mỉ bằng dao lưỡng cực dưới vạt, tránh đốt quá mạnh sát lớp bì làm tổn thương đám rối mạch nuôi vạt."
+          },
+          {
+            "type": "callout",
+            "variant": "info",
+            "text": "Lưu ý: Nên băng ép nhẹ vùng má trong 24–48 giờ đầu sau các ca bóc tách vạt xoay rộng để hạn chế tụ máu và phù nề."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "order": 8,
+    "label": "Chương 8",
+    "shortLabel": "Ch.8",
+    "title": "Tái tạo Vùng Mí mắt (Eyelid Reconstruction)",
+    "meta": "Chương 8 · Bảo tồn cơ vòng mi, phòng lật mi & canthopexy",
+    "sections": [
+      {
+        "id": "u8_s1",
+        "code": "8.1",
+        "title": "Giải phẫu 2 lá mí mắt & Nguyên tắc đóng khuyết tật bờ mi",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Cấu trúc hai lá của mí mắt"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tái tạo mí mắt đòi hỏi sự chính xác tuyệt đối để bảo vệ giác mạc và duy trì chức năng chớp mắt. Phẫu thuật viên phải nắm vững cấu trúc hai lớp (hai lá) tách biệt của mí mắt."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Lá trước (anterior lamella): gồm lớp da rất mỏng không có mỡ dưới da và lớp cơ vòng mắt (orbicularis oculi)."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Lá sau (posterior lamella): gồm sụn mi (tarsal plate) tạo khung nâng đỡ vững chắc và lớp kết mạc lót mặt trong tiếp xúc trực tiếp với nhãn cầu."
+          },
+          {
+            "type": "subheading",
+            "text": "Đánh giá kích thước khuyết tật toàn bề dày bờ mi"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tùy tỷ lệ phần trăm chiều dài bờ mi bị mất, phẫu thuật viên quyết định phương án đóng trực tiếp hay cần mở rộng góc mắt ngoài hoặc chuyển vạt."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khuyết tật toàn bề dày < 25–30% chiều dài bờ mi (hoặc tới 35% ở người lớn tuổi da chùng): có thể cắt hình ngũ giác và khâu đóng trực tiếp từng lớp."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khuyết tật 30–50%: cần kết hợp thủ thuật cắt dây chằng góc mắt ngoài (lateral canthotomy / cantholysis) để giải phóng mi ngoài trượt vào trong."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "text": "Cảnh báo: Khi khâu bờ mi, mọi đầu nút chỉ phải quay ra ngoài hoặc chôn dưới da; tuyệt đối không để đầu chỉ cọ xát vào giác mạc gây loét giác mạc."
+          },
+          {
+            "type": "image",
+            "file": "img_029.jpg",
+            "width": 960,
+            "height": 1159,
+            "chapter": "8",
+            "figureCode": "Hình tr.137",
+            "caption": "Hình 8.1: Tái tạo khuyết tật mí mắt dưới bằng kỹ thuật căn chỉnh chính xác đường xám (gray line) và sụn mi.",
+            "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
+          }
+        ]
+      },
+      {
+        "id": "u8_s2",
+        "code": "8.2",
+        "title": "Kỹ thuật khâu bờ mi từng lớp & Tái tạo lá trước bằng ghép/vạt",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Kỹ thuật căn chỉnh chính xác bờ mi (Gray Line)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Khâu đóng trực tiếp khuyết tật toàn bề dày mí mắt phải đảm bảo bờ mi liền mạch, không tạo khấc (notching) và không bị quặm mi."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Đặt mũi khâu định vị đầu tiên vào đường xám (gray line) và hàng lông mi bằng chỉ nhỏ (6-0), để dài đầu chỉ và vắt ngược ra ngoài cố định vào da để không chạm nhãn cầu."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khâu phục hồi sụn mi (lá sau) bằng chỉ tự tiêu mềm (5-0 hoặc 6-0) đi bán phần độ dày sụn mà không xuyên qua mặt kết mạc."
+          },
+          {
+            "type": "subheading",
+            "text": "Tái tạo khuyết tật lá trước (da – cơ vòng mắt)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Khi khuyết tật chỉ mất lá trước mà còn nguyên sụn mi và kết mạc, ưu tiên các kỹ thuật bảo tồn chiều cao mi mắt."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ghép da dày toàn phần (FTSG) từ da thừa mí trên đối bên hoặc vùng sau tai là lựa chọn xuất sắc cho lá trước mí dưới nhờ độ mỏng tương đồng và ít co kéo."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Các vạt đẩy ngang (vạt Tenzel hoặc vạt trượt mi dưới) hoặc vạt chuyển vị từ mí trên (vạt Tripier) giúp phân bố lực căng theo chiều ngang an toàn."
+          },
+          {
+            "type": "callout",
+            "variant": "pearl",
+            "text": "Mẹo lâm sàng: Đối với khuyết tật nông ở vùng góc mắt trong (medial canthus) kích thước nhỏ và phẳng, phương pháp tự lành thứ phát (second intention healing) thường cho kết quả thẩm mỹ bất ngờ mà không gây biến dạng bờ mi."
+          }
+        ]
+      },
+      {
+        "id": "u8_s3",
+        "code": "8.3",
+        "title": "Tái tạo khuyết tật lớn (> 50% bờ mi) & Dự phòng biến chứng",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Nguyên tắc tái tạo lá sau và lá trước đồng thời"
+          },
+          {
+            "type": "paragraph",
+            "text": "Với khuyết tật toàn bề dày lớn hơn 50% chiều dài bờ mi, không thể tái tạo đồng thời cả hai lá bằng mảnh ghép tự do vì mảnh ghép không thể nuôi sống một mảnh ghép khác."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ít nhất một lá (lá trước hoặc lá sau) phải là vạt có cuống mạch nuôi trực tiếp, lá còn lại có thể dùng mảnh ghép tự do."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt Hughes (tarsoconjunctival flap từ mi trên lật xuống) kết hợp ghép da lá trước là tiêu chuẩn kinh điển cho khuyết tật lớn mí dưới, cần tách cuống sau 3–4 tuần."
+          },
+          {
+            "type": "subheading",
+            "text": "Theo dõi sau mổ và bảo vệ nhãn cầu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Phù nề và xuất huyết quanh ổ mắt sau mổ là thường gặp nhưng cần phân biệt với tụ máu hậu nhãn cầu gây chèn ép thần kinh thị giác."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "text": "Cảnh báo: Nếu bệnh nhân xuất hiện đau nhức mắt dữ dội, giảm thị lực đột ngột hoặc lồi mắt sau phẫu thuật quanh mắt, phải mở vết mổ giải áp ngay lập tức."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "order": 9,
+    "label": "Chương 9",
+    "shortLabel": "Ch.9",
+    "title": "Phẫu thuật Tái tạo Tai (Ear Reconstruction)",
+    "meta": "Chương 9 · Cấu trúc 3D da-sụn, vạt trượt sụn-da & vạt cuống đảo",
+    "sections": [
+      {
+        "id": "u9_s1",
+        "code": "9.1",
+        "title": "Đặc điểm giải phẫu vành tai & Kỹ thuật đóng khuyết tật bờ vành tai",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Cấu trúc sụn đàn hồi và lớp da dính chặt của tai"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tai ngoài có hình thái giải phẫu 3D phức tạp với nhiều gờ lồi lõm tạo nên bởi khung sụn đàn hồi phủ lớp da mỏng. Vùng mặt trước tai có da dính rất sát vào màng sụn (perichondrium), không có lớp mỡ đệm."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vùng mặt sau tai và rãnh sau tai có lớp da lỏng lẻo hơn, cung cấp nguồn mô dồi dào cho cả vạt lật sau tai lẫn mảnh ghép da dày toàn phần."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Mục tiêu tái tạo tai là bảo tồn chiều cao, độ vểnh và đường cong liên tục của gờ luân (helical rim) nhằm giữ cân xứng khi nhìn thẳng hoặc đeo kính."
+          },
+          {
+            "type": "subheading",
+            "text": "Cắt chêm (Wedge Excision) và Vạt đẩy sụn–da (Antia-Buch)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Các khuyết tật nhỏ ở bờ vành tai (< 1,5 cm) có thể xử lý bằng cắt chêm hình sao hoặc vạt đẩy dọc bờ vành tai để giữ nguyên đường viền liên tục."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Cắt chêm hình chữ V hoặc hình sao: cắt xuyên toàn bộ sụn vào vùng xoắn tai (concha) hoặc giảm bớt sụn ở đỉnh chêm để mép tai khép phẳng không bị vểnh hình chén (cupping)."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt đẩy sụn–da theo bờ vành tai (Antia-Buch helical advancement): rạch giải phóng rãnh trước gờ luân kèm bóc tách da mặt sau tai để trượt hai đầu bờ vành tai khép lại."
+          },
+          {
+            "type": "image",
+            "file": "img_033.jpg",
+            "width": 960,
+            "height": 1205,
+            "chapter": "9",
+            "figureCode": "Hình tr.153",
+            "caption": "Hình 9.1: Kỹ thuật tái tạo khuyết tật vành tai bằng vạt đẩy sụn–da dọc bờ gờ luân và khâu chỉnh khung sụn.",
+            "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
+          }
+        ]
+      },
+      {
+        "id": "u9_s2",
+        "code": "9.2",
+        "title": "Tái tạo vùng xoắn tai (Concha) & Khuyết tật không mất sụn",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Vạt lật sau tai (Revolving Door Flap) và ghép da"
+          },
+          {
+            "type": "paragraph",
+            "text": "Khuyết tật ở vùng xoắn tai (concha bowl) thường chỉ mất da mặt trước hoặc mất một phần sụn nền mà vẫn còn nguyên khung đỡ vành tai xung quanh."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Tự lành thứ phát (second intention): hiệu quả cao cho các khuyết tật nông ở vùng lõm như xoắn tai hoặc hố thuyền nếu còn nguyên màng sụn."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt lật cuống sau tai (postauricular pull-through / revolving door flap): lấy đảo da vùng sau tai luồn qua một khe mở xuyên sụn ra mặt trước để che phủ khuyết tật xoắn tai trong một thì."
+          },
+          {
+            "type": "subheading",
+            "text": "Ghép da dày toàn phần trên vùng sụn lộ"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nếu khuyết tật vùng gờ đối luân hoặc xoắn tai bị mất màng sụn, có thể khoét bỏ đĩa sụn lộ kích thước nhỏ để mảnh ghép FTSG áp trực tiếp vào lớp mô dưới da mặt sau giàu mạch máu."
+          },
+          {
+            "type": "callout",
+            "variant": "pearl",
+            "text": "Mẹo lâm sàng: Khi khâu vùng tai có mất màng sụn, việc đục các lỗ nhỏ qua sụn hoặc bỏ một phần sụn không chịu lực giúp nền nhận có đủ mạch máu nuôi mảnh ghép FTSG."
+          }
+        ]
+      },
+      {
+        "id": "u9_s3",
+        "code": "9.3",
+        "title": "Vạt cuống sau tai hai thì & Phòng ngừa viêm sụn vành tai",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Tái tạo khuyết tật lớn bờ vành tai bằng vạt sau tai theo giai đoạn"
+          },
+          {
+            "type": "paragraph",
+            "text": "Đối với khuyết tật rộng mất cả da và sụn ở phần giữa hoặc trên gờ luân mà vạt Antia-Buch không đủ che phủ, vạt nội suy cuống sau tai hai thì (retroauricular staged flap) là lựa chọn đáng tin cậy."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Thì 1: tạo khung sụn ghép (nếu cần) và khâu mép vạt da sau tai vào khuyết tật bờ vành tai."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Thì 2 (sau 3 tuần): cắt tách cuống vạt ở phía sau, cuộn mép vạt ôm lấy bờ sụn mới và đóng hoặc ghép da phần khuyết tật phụ sau tai."
+          },
+          {
+            "type": "subheading",
+            "text": "Chống nhiễm trùng và viêm sụn (Chondritis)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sụn vành tai rất nghèo mạch máu và nhạy cảm với nhiễm trùng trực khuẩn mủ xanh (Pseudomonas aeruginosa) hoặc tụ máu gây hoại tử sụn biến dạng tai (cauliflower ear)."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "text": "Cảnh báo: Luôn sát khuẩn kỹ ống tai ngoài trước mổ, khâu cầm máu kỹ, băng ép tạo hình theo đường cong giải phẫu tai và cân nhắc kháng sinh dự phòng khi can thiệp xuyên sụn."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "order": 10,
+    "label": "Chương 10",
+    "shortLabel": "Ch.10",
+    "title": "Tái tạo Mũi, Môi và Cằm",
+    "meta": "Chương 10–11 · Đơn vị thẩm mỹ mũi, ghép Burow, vạt trán & đường viền môi",
+    "sections": [
+      {
+        "id": "u10_s1",
+        "code": "10.1",
+        "title": "Tái tạo Mũi: Đơn vị thẩm mỹ, Ghép Burow & Vạt trán cận trung tuyến",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Nguyên tắc đơn vị thẩm mỹ mũi (Nasal Subunits)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Mũi nằm ở trung tâm khuôn mặt với cấu trúc 3D lồi lõm tinh tế và 3 vùng kết cấu da khác nhau (vùng trên da mỏng di động, phần dưới da dày nhiều tuyến bã dính chặt sụn). Nếu khuyết tật chiếm > 50% một đơn vị thẩm mỹ, nên mở rộng cắt bỏ nốt phần còn lại của đơn vị đó để giấu đường sẹo hoàn toàn dọc ranh giới tự nhiên."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khung nâng đỡ mũi gồm xương mũi, 2 sụn bên trên và 2 sụn cánh mũi dưới; nếu khuyết tật sát rìa cánh mũi (< 5 mm), cần ghép sụn tai chống co kéo làm hếch cánh mũi."
+          },
+          {
+            "type": "subheading",
+            "text": "Lựa chọn ghép Burow, ghép hỗn hợp và các vạt mũi"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tùy kích thước và vị trí tiểu đơn vị (sống mũi, đầu mũi, thành bên hay cánh mũi), phẫu thuật viên chọn từ ghép đơn giản đến vạt phức tạp."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ghép Burow (Burow's graft): tận dụng chính phần da thừa tam giác (tai chó) khi đóng một phần khuyết tật hoặc vùng lân cận để ghép cho đầu mũi, đảm bảo đồng màu hoàn hảo."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Ghép hỗn hợp da–sụn (composite graft) từ bờ vành tai trước: phục hồi khuyết tật toàn bề dày nhỏ ở rìa cánh mũi."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt chuyển vị nếp mũi má & Vạt trán cận trung tuyến (dựa trên ĐM trên ròng rọc, tách cuống sau 3 tuần): tiêu chuẩn vàng cho khuyết tật lớn, sâu ở đầu mũi và cánh mũi."
+          },
+          {
+            "type": "callout",
+            "variant": "pearl",
+            "text": "Mẹo lâm sàng: Khâu cố định mặt dưới vạt chuyển vị mũi má vào màng xương rãnh cánh mũi (alar groove) giúp tái tạo độ lõm tự nhiên và tránh làm mất rãnh mũi má."
+          }
+        ]
+      },
+      {
+        "id": "u10_s2",
+        "code": "10.2",
+        "title": "Tái tạo Môi: Cơ vòng môi & Căn chỉnh đường viền môi đỏ",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Giải phẫu chức năng cơ vòng môi và viền môi đỏ"
+          },
+          {
+            "type": "paragraph",
+            "text": "Môi đảm nhiệm chức năng phát âm, giữ nước bọt khi ăn uống và thẩm mỹ biểu cảm nhờ cơ vòng môi (orbicularis oris) hoạt động như một cơ thắt. Phần lớn cơ này có thể khâu nối lại mà vẫn bảo toàn tốt chức năng."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Luôn đánh dấu chính xác đường viền môi đỏ (vermilion border / white roll) bằng bút phẫu thuật TRƯỚC khi tiêm thuốc tê làm trắng và biến dạng mô."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Chỉ cần lệch 1 mm đường viền môi đỏ cũng tạo thành khấc rất dễ nhận thấy khi giao tiếp ở khoảng cách thông thường."
+          },
+          {
+            "type": "subheading",
+            "text": "Kỹ thuật khâu từng lớp và đóng khuyết tật môi"
+          },
+          {
+            "type": "paragraph",
+            "text": "Khuyết tật nhỏ đến vừa ở phần da môi trên gần viền môi hoặc khuyết tật toàn bề dày < 1/3 chiều rộng môi có thể đóng thẳng bằng kỹ thuật cắt chêm hoặc tạo hình vạt trượt."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Khâu phục hồi theo 3 lớp riêng biệt: niêm mạc ướt (chỉ tự tiêu), cơ vòng môi (chỉ tự tiêu bền lực) và da/niêm mạc môi đỏ."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Vạt trượt O-to-T hoặc vạt đẩy dọc đường viền môi đỏ giúp giấu đường sẹo ngang ngay tại ranh giới môi đỏ – da môi."
+          },
+          {
+            "type": "image",
+            "file": "img_038.jpg",
+            "width": 960,
+            "height": 905,
+            "chapter": "10",
+            "figureCode": "Hình tr.173",
+            "caption": "Hình 10.1: Đóng kín đường thẳng khuyết tật môi trên liên quan viền môi đỏ; cần đánh dấu chính xác ranh giới viền môi đỏ trước khi gây tê.",
+            "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
+          }
+        ]
+      },
+      {
+        "id": "u10_s3",
+        "code": "10.3",
+        "title": "Tái tạo Cằm & Phòng ngừa biến dạng môi dưới",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Đặc điểm vùng cằm và định hướng đường sẹo"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cằm được xem xét chung với đơn vị thẩm mỹ môi do liên hệ giải phẫu mật thiết. Da vùng cằm dày, gắn chặt với cơ cằm (mentalis) và có nhiều tuyến bã tương tự đầu mũi."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Đặt đường rạch dọc theo nếp gấp cằm–môi (mental crease) cho các khuyết tật nằm ngang sát môi dưới, hoặc theo hướng dọc trùng RSTL ở phần giữa cằm."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Bóc tách vừa đủ trong lớp mỡ dưới da để tránh tổn thương nhánh bờ hàm dưới của dây thần kinh VII."
+          },
+          {
+            "type": "subheading",
+            "text": "Kiểm soát lực căng tránh kéo trễ môi dưới"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tương tự vùng mí mắt dưới, mọi lực căng kéo xuống quá mức ở phần trên cằm hoặc môi dưới sẽ làm trễ bờ môi dưới (eclabion) và lộ răng cửa."
+          },
+          {
+            "type": "callout",
+            "variant": "warning",
+            "text": "Cảnh báo: Không để lực căng theo chiều dọc kéo vào bờ môi đỏ dưới; ưu tiên vạt đẩy ngang hoặc vạt xoay hai bên dọc theo nếp cằm–môi để phân tán lực căng theo trục ngang."
+          }
+        ]
+      }
+    ]
+  }
+];

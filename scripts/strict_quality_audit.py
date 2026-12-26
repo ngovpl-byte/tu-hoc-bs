@@ -47,10 +47,17 @@ RE_FRONT_MATTER = re.compile(
     r"CRC\s+Press|Taylor\s*&\s*Francis|McGraw-Hill|accessmedicine\.com|"
     r"Broken\s+Sound\s+Parkway|Hackerbrücke|All\s+business\s+correspondence|"
     r"OVERVIEW\s+OF\s+NEW\s+EDITION|\bISBN[\s:-]*97[89]|"
-    r"Park\s+Square,\s*Milton\s+Park)",
+    r"Park\s+Square,\s*Milton\s+Park|"
+    r"Người\s+đóng\s+góp|Giới\s+thiệu\s+về\s+các\s+tác\s+giả|CÁCH\s+TẬN\s+DỤNG\s+TỐI\s+ĐA\s+CUỐN\s+SÁCH|"
+    r"Common\s+Abbreviations|Lời\s+tựa|Lời\s+nói\s+đầu|\bMục\s+lục\b|"
+    r"\bContributors\b|\bPreface\b|\bAcknowledgments\b|—\s*Trang\s+\d+\s*—)",
     re.IGNORECASE,
 )
 RE_TOC_DOTS = re.compile(r"\.\.\.\s*\d+\s*\d+\.\d+\.\d+")
+RE_REF_BLOCK = re.compile(
+    r"(?:\b(?:et\s+al\.|J\s+Am\s+Acad|Dermatol\s+Surg|Plast\s+Reconstr|Br\s+J\s+Dermatol|"
+    r"Arch\s+Dermatol|PMID|doi:|pp\.\s*\d+)\b|;\s*\d+\(\d+\):|^\d+\.\s+[A-Z][a-z]+\s+[A-Z]{1,3}[,.])"
+)
 
 RE_LETTERS = re.compile(r"[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]")
 RE_VN_CHARS = re.compile(r"[\u00C0-\u024F\u1E00-\u1EFF]")
@@ -105,6 +112,9 @@ def audit_app(app_dir: Path) -> dict:
         "foreign_chars": 0,
         "ocr_junk": 0,
         "front_matter": 0,
+        "ref_blocks": 0,
+        "broken_fragments": 0,
+        "dump_sections": 0,
         "untranslated_en": 0,
         "img_missing": 0,
         "img_corrupt": 0,
@@ -171,6 +181,36 @@ def audit_app(app_dir: Path) -> dict:
                     referenced_imgs.add(img_m)
                 if fpath_str.endswith(".imageFile") and s:
                     referenced_imgs.add(f"images/{s}" if not s.startswith(("images/", "assets/")) else s)
+
+        # Check book_content.js medical textbook structure (no ref dumps, no fragments, no oversized dump sections)
+        bc_list = parsed_data.get("book_content.js", [])
+        if isinstance(bc_list, list):
+            for ch_idx, ch in enumerate(bc_list):
+                if not isinstance(ch, dict):
+                    continue
+                for sec_idx, sec in enumerate(ch.get("sections", [])):
+                    if not isinstance(sec, dict):
+                        continue
+                    stitle = str(sec.get("title") or "")
+                    if re.search(r"(?:tài\s+liệu\s+tham\s+khảo|\breferences\b|bibliography)", stitle, re.I):
+                        add_issue("ref_blocks", f"book_content[{ch_idx}].sections[{sec_idx}]: reference section {stitle!r}")
+                    blks = sec.get("blocks") or []
+                    para_count = 0
+                    for b_idx, b in enumerate(blks):
+                        if not isinstance(b, dict):
+                            continue
+                        btype = b.get("type")
+                        btxt = str(b.get("text") or "").strip()
+                        if not btxt:
+                            continue
+                        if RE_REF_BLOCK.search(btxt):
+                            add_issue("ref_blocks", f"book_content[{ch_idx}].sections[{sec_idx}].blocks[{b_idx}]: citation/ref leak {btxt[:85]!r}")
+                        if btype == "paragraph":
+                            para_count += 1
+                            if len(btxt) < 45 and not re.search(r"[.!?…:]$", btxt):
+                                add_issue("broken_fragments", f"book_content[{ch_idx}].sections[{sec_idx}].blocks[{b_idx}]: short dangling fragment {btxt!r}")
+                    if para_count > 45:
+                        add_issue("dump_sections", f"book_content[{ch_idx}].sections[{sec_idx}] ({stitle!r}): {para_count} raw paragraphs (>45)")
 
         # Check image_quiz_data.js schema & duplicates
         iq = parsed_data.get("image_quiz_data.js", [])
