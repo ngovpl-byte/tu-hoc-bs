@@ -1615,6 +1615,27 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 10000,
     sort_order: 70
+  },
+  {
+    slug: 'cellulite-pathophysiology-goldman',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Cellulite: Sinh lý bệnh và Điều trị (Goldman & Leibaschoff)',
+    short_title: 'Cellulite: Sinh lý bệnh & ĐT (Goldman)',
+    subtitle: 'Cellulite: Pathophysiology and Treatment — Mô học, phân độ, công nghệ năng lượng, cắt vách xơ & meso',
+    badge: 'Thẩm mỹ · Cellulite',
+    accent: '#7c3aed',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 22 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    description: 'Chuyên khảo toàn diện về Cellulite (Mitchel P. Goldman, Gustavo Leibaschoff, Doris Hexsel): giải phẫu vách xơ mô mỡ dưới da, vi tuần hoàn, thang điểm phân độ, siêu âm – MRI đánh giá, hoạt chất bôi, mesotherapy, cắt vách xơ (subcision), laser/RF/sóng xung kích và hút mỡ.',
+    highlights: [
+      '12 chương lâm sàng chuyên sâu kèm 55 hình minh họa mô học, siêu âm & kỹ thuật',
+      '44 câu MCQ cân bằng & 14 ca Spot Test hình ảnh lâm sàng đối chiếu',
+      '22 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'cellulite pathophysiology treatment mitchel goldman leibaschoff hexsel vach xo subcision rf song xung kich',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 71
   }
 ];
 
