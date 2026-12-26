@@ -379,6 +379,7 @@ async function seedInitialData(db) {
     email_thank_you_note: 'Chân thành cảm ơn bạn đã tin tưởng và ủng hộ Tự học BS! Chúc bạn học tập thật hiệu quả và ứng dụng tốt trong thực hành lâm sàng.',
     telegram_url: '',
     telegram_handle: '',
+    google_site_verification: '',
     book_purchase_title: 'Cần mua bản sách dịch tiếng Việt đầy đủ?',
     book_purchase_notice: 'Toàn bộ ứng dụng trên web là bản tóm tắt tương tác giúp học nhanh và ôn thi hiệu quả. Nếu bạn cần bản dịch tiếng Việt đầy đủ (giữ nguyên cấu trúc và hình minh họa của sách gốc), hãy nhắn trực tiếp qua Telegram để được hỗ trợ.'
   };

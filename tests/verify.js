@@ -120,6 +120,21 @@ async function run() {
     assert.ok(homeHtml.includes('Tiếng Anh Bác sĩ'));
     assert.ok(homeHtml.includes('Mua App Học'));
     assert.ok(homeHtml.includes('Mua sách dịch'));
+    assert.ok(homeHtml.includes('<meta name="description"'));
+    assert.ok(homeHtml.includes('<link rel="canonical"'));
+    assert.ok(homeHtml.includes('application/ld+json'));
+
+    const robotsRes = await req(null, '/robots.txt');
+    assert.strictEqual(robotsRes.status, 200);
+    const robotsTxt = await robotsRes.text();
+    assert.ok(robotsTxt.includes('Sitemap:'));
+    assert.ok(robotsTxt.includes('Disallow: /admin'));
+
+    const sitemapRes = await req(null, '/sitemap.xml');
+    assert.strictEqual(sitemapRes.status, 200);
+    const sitemapXml = await sitemapRes.text();
+    assert.ok(sitemapXml.includes('<urlset'));
+    assert.ok(sitemapXml.includes('/hoc/cosmetic-injectables-sarkar'));
 
     console.log('3. Kiểm tra ẩn danh 100% toàn dự án & bộ lọc anonymizeText...');
     const filtered = anonymizeText('Bản quyền BS. Ngô Văn Phúc Lâm — liên hệ với BS Lâm (phuclam142@gmail.com)');

@@ -49,15 +49,76 @@ function createPublicRouter() {
     });
   });
 
+  function getSeoBaseUrl(req) {
+    const host = req.get('host');
+    if (host && !/127\.0\.0\.1|localhost/i.test(host)) {
+      const proto = String(req.headers['x-forwarded-proto'] || req.protocol || 'https').split(',')[0].trim();
+      return `${proto}://${host}`;
+    }
+    return String(process.env.PUBLIC_BASE_URL || 'https://tu-hoc-bs.onrender.com').replace(/\/+$/, '');
+  }
+
+  function escXml(s) {
+    return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  router.get('/robots.txt', (req, res) => {
+    const base = getSeoBaseUrl(req);
+    res.type('text/plain; charset=utf-8');
+    res.send(`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\n\nSitemap: ${base}/sitemap.xml\n`);
+  });
+
+  router.get('/sitemap.xml', async (req, res, next) => {
+    try {
+      const base = getSeoBaseUrl(req);
+      const cats = await db.prepare('SELECT slug FROM categories ORDER BY sort_order ASC, id ASC').all();
+      const apps = await db.prepare('SELECT slug, updated_at FROM apps WHERE is_published = 1 ORDER BY sort_order ASC, id DESC').all();
+      const urls = [
+        { loc: `${base}/`, priority: '1.0', changefreq: 'daily' },
+        { loc: `${base}/mua-sach-dich`, priority: '0.8', changefreq: 'weekly' },
+        { loc: `${base}/huong-dan`, priority: '0.7', changefreq: 'monthly' }
+      ];
+      for (const c of cats) {
+        urls.push({ loc: `${base}/chuyen-muc/${encodeURIComponent(c.slug)}`, priority: '0.8', changefreq: 'weekly' });
+      }
+      for (const a of apps) {
+        const lastmod = a.updated_at ? String(a.updated_at).slice(0, 10) : '';
+        urls.push({ loc: `${base}/hoc/${encodeURIComponent(a.slug)}`, priority: '0.9', changefreq: 'weekly', lastmod });
+      }
+      const xml = '<?xml version="1.0" encoding="UTF-8"?>\n' +
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+        urls.map((u) => {
+          const lm = u.lastmod ? `<lastmod>${escXml(u.lastmod)}</lastmod>` : '';
+          return `  <url><loc>${escXml(u.loc)}</loc>${lm}<changefreq>${u.changefreq}</changefreq><priority>${u.priority}</priority></url>`;
+        }).join('\n') +
+        '\n</urlset>\n';
+      res.type('application/xml; charset=utf-8');
+      res.send(xml);
+    } catch (err) {
+      next(err);
+    }
+  });
+
   router.get('/', async (req, res, next) => {
     try {
       const { apps, payCfg } = await loadPublishedApps();
       const featuredApp = apps.find((a) => a.is_featured) || apps[0] || null;
+      const base = getSeoBaseUrl(req);
       res.render('public/home', {
         title: res.locals.settings.site_name || 'Tự học BS',
         apps,
         featuredApp,
         payCfg,
+        canonicalPath: '/',
+        metaDescription: `Tự học BS — Cổng tự học y khoa tương tác với ${apps.length} ứng dụng học sách, trắc nghiệm MCQ, Spot Test hình ảnh lâm sàng, Flashcards và Case lâm sàng.`,
+        metaKeywords: 'tự học bs, tự học y khoa, ứng dụng học y khoa, trắc nghiệm mcq y khoa, spot test lâm sàng, sách dịch y khoa',
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: res.locals.settings.site_name || 'Tự học BS',
+          url: base,
+          description: res.locals.settings.hero_description || 'Cổng Tự học Y khoa Tương tác'
+        },
         isStatic: false,
         staticPrefix: '/'
       });
@@ -81,6 +142,9 @@ function createPublicRouter() {
         category,
         apps,
         payCfg,
+        canonicalPath: `/chuyen-muc/${category.slug}`,
+        metaDescription: `${category.name}: ${apps.length} ứng dụng tự học sách chuyên ngành, MCQ, Spot Test và case lâm sàng tại Tự học BS.`,
+        metaKeywords: `${category.name}, tự học ${category.name}, mcq ${category.name}, sách dịch y khoa`,
         isStatic: false,
         staticPrefix: '/'
       });
@@ -137,6 +201,7 @@ function createPublicRouter() {
         effectivePriceFormatted: formatVnd(effPrice)
       };
 
+      const base = getSeoBaseUrl(req);
       res.render('public/viewer', {
         title: app.title,
         app: enrichedApp,
@@ -146,6 +211,22 @@ function createPublicRouter() {
         isPreview,
         comboPriceFormatted: formatVnd(payCfg.comboPriceVnd || 199000),
         payCfg,
+        canonicalPath: `/hoc/${app.slug}`,
+        metaDescription: app.description || app.subtitle || `${app.title} — Ứng dụng tự học tương tác tại Tự học BS.`,
+        metaKeywords: `${app.title}, ${app.category_name || ''}, ${app.keywords || ''}`.replace(/,\s*$/, ''),
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'LearningResource',
+          name: app.title,
+          description: app.description || app.subtitle || app.title,
+          url: `${base}/hoc/${app.slug}`,
+          inLanguage: 'vi',
+          provider: {
+            '@type': 'Organization',
+            name: 'Tự học BS',
+            url: base
+          }
+        },
         isStatic: false,
         staticPrefix: '/'
       });
@@ -161,6 +242,8 @@ function createPublicRouter() {
         title: 'Mua sách dịch tiếng Việt',
         apps,
         appsCount: apps.length,
+        canonicalPath: '/mua-sach-dich',
+        metaDescription: `Danh mục ${apps.length} sách y khoa dịch tiếng Việt đầy đủ & bộ app tự học tương tác tại Tự học BS.`,
         isStatic: false,
         staticPrefix: '/'
       });
@@ -172,6 +255,8 @@ function createPublicRouter() {
   router.get('/huong-dan', (req, res) => {
     res.render('public/guide', {
       title: 'Hướng dẫn sử dụng',
+      canonicalPath: '/huong-dan',
+      metaDescription: 'Hướng dẫn sử dụng cổng tự học y khoa Tự học BS: học thử 30%, thanh toán VietQR, mở khóa qua Bot Telegram và lưu tiến độ.',
       isStatic: false,
       staticPrefix: '/'
     });
