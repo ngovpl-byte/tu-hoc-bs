@@ -103,9 +103,9 @@ async function run() {
     assert.strictEqual(healthRes.status, 200);
     const healthJson = await healthRes.json();
     assert.strictEqual(healthJson.ok, true);
-    assert.strictEqual(healthJson.appsCount, 71);
+    assert.strictEqual(healthJson.appsCount, 75);
 
-    console.log('2. Kiểm tra các trang công khai (15 chuyên ngành, 71 app, Tiếng Anh Bác sĩ, Telegram)...');
+    console.log('2. Kiểm tra các trang công khai (15 chuyên ngành, 75 app, Tiếng Anh Bác sĩ, Telegram)...');
     for (const p of ['/', '/chuyen-muc/noi-khoa', '/chuyen-muc/da-lieu', '/chuyen-muc/ngoai-than-kinh', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/laser-thiet-bi-nang-luong', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-atlas-human-anatomy/index.html', '/apps/test-your-vocabulary-medicine-collin/index.html', '/apps/illustrated-anatomy-head-neck-fehrenbach/index.html', '/apps/sobotta-head-neck-neuroanatomy-16e/index.html', '/mua-sach-dich', '/huong-dan']) {
       const r = await req(null, p);
       assert.strictEqual(r.status, 200, `Trang ${p} phải trả 200`);
@@ -115,7 +115,7 @@ async function run() {
       }
     }
     const homeHtml = await (await req(null, '/')).text();
-    assert.ok(homeHtml.includes('71 Ứng dụng tự học'));
+    assert.ok(homeHtml.includes('75 Ứng dụng tự học'));
     assert.ok(homeHtml.includes('15 Chuyên ngành'));
     assert.ok(homeHtml.includes('Tiếng Anh Bác sĩ'));
     assert.ok(homeHtml.includes('Mua App Học'));
@@ -450,6 +450,17 @@ async function run() {
       body: JSON.stringify({ transferAmount: 15000, content: orderData.orderCode })
     });
     assert.strictEqual(badWebhook.status, 401);
+
+    // Webhook tiền ra (transferType: 'out') bị bỏ qua
+    const outWebhook = await req(null, '/api/payments/webhook', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: 'Apikey secret-webhook-123' },
+      body: JSON.stringify({ transferType: 'out', transferAmount: 15000, content: orderData.orderCode, referenceCode: 'FT_OUT' })
+    });
+    assert.strictEqual(outWebhook.status, 200);
+    const outJson = await outWebhook.json();
+    assert.strictEqual(outJson.matched, false);
+    assert.strictEqual(outJson.reason, 'not_incoming');
 
     // Webhook đúng token xác nhận thanh toán thành công
     const goodWebhook = await req(null, '/api/payments/webhook', {

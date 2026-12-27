@@ -1636,6 +1636,90 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 15000,
     sort_order: 71
+  },
+  {
+    slug: 'atlas-back-pain-haldeman',
+    category_slug: 'noi-khoa',
+    title: 'Atlas Bệnh lý Đau lưng & Cột sống (Scott D. Haldeman)',
+    short_title: 'Atlas Đau lưng (Haldeman)',
+    subtitle: 'An Atlas of Back Pain — Giải phẫu cột sống, thoát vị đĩa đệm, hẹp ống sống & chẩn đoán MRI/CT',
+    badge: 'Nội khoa · Cơ Xương Khớp',
+    accent: '#0369a1',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 53 ảnh',
+    description: 'Atlas lâm sàng và hình ảnh học về đau lưng – bệnh lý cột sống (Scott D. Haldeman): giải phẫu chức năng cột sống thắt lưng, thoát vị đĩa đệm, đau rễ thần kinh, trượt đốt sống, gãy lún loãng xương và dấu hiệu cờ đỏ.',
+    highlights: [
+      '10 chương hệ thống hóa giải phẫu, khám lâm sàng & chẩn đoán MRI/CT cột sống',
+      '44 câu MCQ cân bằng & 14 ca Spot Test hình ảnh X-quang/MRI/giải phẫu',
+      '21 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'atlas of back pain scott haldeman dau lung cot song thoat vi dia dem mri ct co do',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 72
+  },
+  {
+    slug: 'atlas-dermoscopy-marghoob',
+    category_slug: 'da-lieu',
+    title: 'Đại Atlas Soi da — Atlas of Dermoscopy (Marghoob & Braun)',
+    short_title: 'Atlas Dermoscopy (Marghoob)',
+    subtitle: 'Atlas of Dermoscopy — Phân tích cấu trúc sắc tố, mạch máu, melanoma, BCC, SCC & tổn thương đặc biệt',
+    badge: 'Da liễu · Dermoscopy',
+    accent: '#0f766e',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 54 ảnh',
+    description: 'Đại atlas soi da kinh điển của Ashfaq A. Marghoob & Ralph P. Braun: tiêu chuẩn mô học tương ứng soi da, mạng lưới sắc tố, mẫu mạch máu, melanoma mặt – lòng bàn tay chân – móng, BCC, SCC và trichoscopy.',
+    highlights: [
+      '10 chương đối chiếu trực tiếp hình ảnh dermoscopy và giải phẫu bệnh',
+      '44 câu MCQ chuyên sâu & 14 ca Spot Test soi da chuẩn mực',
+      '21 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'atlas of dermoscopy marghoob braun soi da melanoma bcc scc trichoscopy long ban tay chan',
+    app_type: 'zip',
+    price_vnd: 20000,
+    sort_order: 73
+  },
+  {
+    slug: 'dermatoscopy-a-z',
+    category_slug: 'da-lieu',
+    title: 'Soi da Từ A đến Z — Dermatoscopy A–Z',
+    short_title: 'Dermatoscopy A–Z',
+    subtitle: 'Dermatoscopy A-Z — Từ điển hình ảnh soi da, dấu hiệu đặc trưng & chẩn đoán phân biệt nhanh',
+    badge: 'Da liễu · Dermatoscopy',
+    accent: '#0d7377',
+    level: 'sau-dai-hoc',
+    stats: '9 chương · 22 slide · 48 MCQ · 15 Spot Test · 9 Tự luận · 36 Flashcards · 54 ảnh',
+    description: 'Cẩm nang tra cứu nhanh hình ảnh soi da theo hệ thống A–Z: các dấu hiệu kinh điển của nốt ruồi lành tính, dày sừng tiết bã, u mạch, BCC, bệnh Bowen, melanoma và bệnh da viêm.',
+    highlights: [
+      '9 chương tổng hợp các dấu hiệu soi da đặc trưng dễ tra cứu khi khám bệnh',
+      '48 câu MCQ cân bằng & 15 ca Spot Test nhận diện dấu hiệu soi da',
+      '22 Slide bài giảng, 9 Tự luận Rubric 10đ và 36 Flashcards Anh–Việt'
+    ],
+    keywords: 'dermatoscopy a z soi da dau hieu dac trung not ruoi u mach bcc melanoma da lieu',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 74
+  },
+  {
+    slug: 'handbook-dermoscopy-malvehy',
+    category_slug: 'da-lieu',
+    title: 'Sổ tay Thực hành Soi da (Malvehy, Braun & Puig)',
+    short_title: 'Sổ tay Soi da (Malvehy)',
+    subtitle: 'Handbook of Dermoscopy — Quy tắc ABCD, danh sách 7 điểm, thuật toán Menzies & theo dõi kỹ thuật số',
+    badge: 'Da liễu · Dermoscopy',
+    accent: '#1d4ed8',
+    level: 'chuyen-khoa',
+    stats: '9 chương · 20 slide · 48 MCQ · 15 Spot Test · 9 Tự luận · 36 Flashcards · 43 ảnh',
+    description: 'Sổ tay thực hành soi da bỏ túi (Josep Malvehy, Ralph P. Braun, Susana Puig): nguyên lý quang học phân cực/không phân cực, thuật toán 2 bước, quy tắc ABCD, 7-point checklist, Menzies và theo dõi bệnh nhân nguy cơ cao.',
+    highlights: [
+      '9 chương thực hành chuẩn hóa các thuật toán chẩn đoán soi da quốc tế',
+      '48 câu MCQ & 15 ca Spot Test phân tích hình ảnh lâm sàng',
+      '20 Slide bài giảng, 9 Tự luận Rubric 10đ và 36 Flashcards Anh–Việt'
+    ],
+    keywords: 'handbook of dermoscopy malvehy braun puig so tay soi da abcd 7 point menzies melanoma',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 75
   }
 ];
 
