@@ -1,40 +1,36 @@
 window.BOOK_CHAPTERS = [
   {
     "id": "1",
-    "order": 1,
-    "label": "Chương 1",
-    "shortLabel": "Ch.1",
+    "partTitle": "Phần I — Triệu chứng, Bệnh lý & Chẩn đoán",
     "title": "Phương pháp Học Từ vựng Chuyên ngành & Danh từ Mô tả Bệnh nhân",
-    "meta": "Giới thiệu phương pháp học · 20 danh từ lâm sàng · Phiếu ghi chép từ vựng",
+    "pageRange": "Trang 1–5",
     "sections": [
       {
         "id": "u1_s1",
-        "code": "1.1",
-        "title": "1.1 Vốn từ Thụ động vs. Chủ động & Collocation Y khoa",
+        "title": "Phương pháp Học Từ vựng Chuyên ngành & Danh từ Mô tả Bệnh nhân",
+        "pageRange": "Trang 1–5",
         "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 1: Phương pháp Học Từ vựng Chuyên ngành & Danh từ Mô tả Bệnh nhân",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 1: Phương pháp Học Từ vựng Chuyên ngành & Danh từ Mô tả Bệnh nhân",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 1: Phương pháp Học Từ vựng Chuyên ngành & Danh từ Mô tả Bệnh nhân",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
           {
             "type": "paragraph",
             "text": "Người hành nghề y thường đọc hiểu tài liệu tiếng Anh khá tốt (passive vocabulary) nhưng lại lúng túng khi phải diễn đạt hoặc viết bệnh án (active vocabulary). Để sử dụng từ vựng chính xác, bác sĩ cần nắm vững ngữ pháp, kết hợp từ (collocation) và âm thanh của từ."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Ngữ pháp đa chức năng: nhiều thuật ngữ vừa là danh từ vừa là động từ (ví dụ: 'output' — cung lượng/sản lượng)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Collocation chuẩn y khoa: phẫu thuật viên 'make an incision' (rạch da) trong ca mổ, chứ không nói 'cut an incision'."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Hệ thống Vocabulary Record Sheet (tr.35): ghi chép từ mới kèm Word Class, định nghĩa/dịch nghĩa và câu ví dụ thực tế."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Tính đơn nghĩa của thuật ngữ: phần lớn thuật ngữ chuyên khoa có một nghĩa định nghĩa rõ ràng, ít phụ thuộc sắc thái trang trọng/thân mật."
           },
           {
             "type": "callout",
@@ -73,52 +69,13 @@ window.BOOK_CHAPTERS = [
             "source": ""
           },
           {
-            "type": "image",
-            "file": "img_006.jpg",
-            "width": 834,
-            "height": 1302,
-            "chapter": "1",
-            "figureCode": "Hình tr.7",
-            "caption": "Symptoms & common illnesses part 2 ALL THE ILLNESSES in part I of this exercise also have informal names. Match the informal and forrnal nam",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u1_s2",
-        "code": "1.2",
-        "title": "1.2 20 Danh từ Cốt lõi Mô tả Bệnh nhân & Tình trạng Lâm sàng",
-        "blocks": [
-          {
             "type": "paragraph",
             "text": "Bài tập 'Talking about patients - nouns' (tr.7) hệ thống hóa 20 danh từ tần suất cao trong khai thác bệnh sử, xét nghiệm, cấp cứu và thủ tục y khoa."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "Phản ứng & biến chứng: intolerance (không dung nạp), paroxysm (cơn kịch phát, VD: paroxysm of coughing), overdose (quá liều), recurrence (tái phát), rash (phát ban)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Can thiệp & cận lâm sàng: major surgery (đại phẫu), biopsy (sinh thiết mô), examination (thăm khám/chụp chiếu), injection (tiêm), vaccination (tiêm chủng)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Hành chính & lối sống: consent (giấy đồng ý phẫu thuật/hiến tạng), intake (lượng nạp vào, VD: sugar intake), excess (dư thừa), effort (gắng sức), whisper (nói thầm)."
-          },
-          {
             "type": "callout",
             "text": "Cụm từ cố định: 'develop an intolerance to penicillin', 'undergo major surgery', 'give consent for transplant', 'show the presence of a tumour'."
-          }
-        ]
-      },
-      {
-        "id": "auto_1_1",
-        "code": "1.3",
-        "title": "Nội dung chi tiết — Phần 1",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "TEST YOUR VOCABULARY FOR MEDICINE a workbook for users by David Riley"
@@ -133,18 +90,80 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_001.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_001.jpg"
+            "file": "page_01.jpg",
+            "src": "images/page_01.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 1/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 1"
           },
           {
             "type": "image",
-            "file": "img_003.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_003.jpg"
+            "file": "page_02.jpg",
+            "src": "images/page_02.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 2/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 2"
           },
           {
             "type": "image",
-            "file": "img_004.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_004.jpg"
+            "file": "page_03.jpg",
+            "src": "images/page_03.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 3/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 3"
+          },
+          {
+            "type": "image",
+            "file": "page_04.jpg",
+            "src": "images/page_04.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 4/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 4"
+          },
+          {
+            "type": "image",
+            "file": "page_05.jpg",
+            "src": "images/page_05.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 5/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 5"
+          }
+        ],
+        "summary": [
+          "Bao phủ trọn vẹn trang 1–5 sách Peter Collin (đầy đủ bài tập gốc).",
+          "Đối chiếu kết quả làm bài với phần Answer Key ở Chương 11 (trang 45–49)."
+        ],
+        "quiz": [
+          {
+            "id": "lq_1_0_0",
+            "question": "Theo phần Introduction của sách Peter Collin, cặp kết hợp từ (collocation) nào sau đây là chuẩn xác trong ngôn ngữ phẫu thuật tiếng Anh?",
+            "options": [
+              "A surgeon cuts an incision during an operation",
+              "A surgeon makes an incision during an operation",
+              "A surgeon does a slice during an operation",
+              "A surgeon performs a bread cut during an operation"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sách nhấn mạnh tầm quan trọng của collocation: phẫu thuật viên 'make an incision' (thực hiện đường rạch) trong ca mổ, trong khi cắt bánh mì mới dùng động từ 'cut'."
+          },
+          {
+            "id": "lq_1_0_1",
+            "question": "Hoàn thành câu bệnh án sau: 'He suffered from a ____ of coughing in the night.'",
+            "options": [
+              "paroxysm",
+              "biopsy",
+              "consent",
+              "intake"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Paroxysm' nghĩa là cơn kịch phát dữ dội (paroxysm of coughing = cơn ho kịch phát về đêm). 'Consent' là sự đồng ý, 'biopsy' là sinh thiết, 'intake' là lượng nạp vào."
+          },
+          {
+            "id": "lq_1_0_2",
+            "question": "Khi khai thác bệnh sử dị ứng thuốc, cụm từ nào diễn đạt đúng 'Bệnh nhân xuất hiện tình trạng không dung nạp với penicillin'?",
+            "options": [
+              "He developed an excess to penicillin.",
+              "He developed a recurrence to penicillin.",
+              "He developed a whisper to penicillin.",
+              "He developed an intolerance to penicillin."
+            ],
+            "correctIndex": 3,
+            "explanation": "Theo bài Talking about patients - nouns (tr.7), câu mẫu là 'He developed an intolerance to penicillin' (không dung nạp penicillin)."
           }
         ]
       }
@@ -152,75 +171,44 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "2",
-    "order": 2,
-    "label": "Chương 2",
-    "shortLabel": "Ch.2",
+    "partTitle": "Phần I — Triệu chứng, Bệnh lý & Chẩn đoán",
     "title": "Tính từ Lâm sàng & Cặp Từ Đối nghĩa Y khoa",
-    "meta": "Adjectives 1 & 2 (40 tính từ) · Opposites (10 cặp đối nghĩa)",
+    "pageRange": "Trang 6–9",
     "sections": [
       {
         "id": "u2_s1",
-        "code": "2.1",
-        "title": "2.1 Bộ 20 Tính từ Y khoa Nhóm 1 (An toàn, Độc tính & Cơ địa)",
+        "title": "Tính từ Lâm sàng & Cặp Từ Đối nghĩa Y khoa",
+        "pageRange": "Trang 6–9",
         "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 2: Tính từ Lâm sàng & Cặp Từ Đối nghĩa Y khoa",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 2: Tính từ Lâm sàng & Cặp Từ Đối nghĩa Y khoa",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 2: Tính từ Lâm sàng & Cặp Từ Đối nghĩa Y khoa",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
           {
             "type": "paragraph",
             "text": "Nhóm Adjectives 1 (tr.3) tập trung vào tính chất thuốc, khả năng tương thích, điều kiện vệ sinh và đặc điểm cơ địa bệnh nhân."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Thuốc & truyền máu: safe (an toàn, không tác dụng phụ), poisonous (độc), compatible (tương thích nhóm máu), inactive (bất hoạt chất độc), bitter (đắng như quinine)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Bệnh nhân & phẫu thuật: inoperable (không thể phẫu thuật), inborn (bẩm sinh), predisposed to (có khuynh hướng dễ mắc), motionless (bất động ở BN catatonic), confused (lú lẫn), hoarse (khàn tiếng)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Môi trường & lối sống: hygienic (hợp vệ sinh), insanitary (mất vệ sinh), sedentary (tĩnh tại, ít vận động), intoxicated (say/ngộ độc rượu)."
           },
           {
             "type": "callout",
             "text": "Chú ý giới từ đi kèm: 'compatible WITH the patient's blood', 'predisposed TO vascular diseases'."
           },
           {
-            "type": "image",
-            "file": "img_012.jpg",
-            "width": 827,
-            "height": 1242,
-            "chapter": "2",
-            "figureCode": "Hình tr.14",
-            "caption": "Anagrams 1 SOLVE THE ANAGRAMS by reading the clues and putting the letters in order to form words. your answers in the grid to find the myst",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u2_s2",
-        "code": "2.2",
-        "title": "2.2 Bộ 20 Tính từ Nhóm 2 & 10 Cặp Từ Đối nghĩa",
-        "blocks": [
-          {
             "type": "paragraph",
             "text": "Adjectives 2 (tr.18) mô tả mức độ nặng, chấn thương và tâm thần kinh; Opposites (tr.22) giúp mở rộng vốn từ nhanh qua liên tưởng trái nghĩa."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Mức độ nặng & sản khoa: lethal (gây chết người), viable (có khả năng sống — thai nhi ~28 tuần), premature (sinh non), severed (bị đứt lìa), persistent (dai dẳng)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Triệu chứng & vận động: inflamed (viêm đỏ), tender (ấn đau), painful (đau nhức), bedridden (nằm liệt giường), lame (đi khập khiễng), crippled (tàn tật), deaf (điếc)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Tâm lý & ý thức: depressed (trầm cảm), obsessive (ám ảnh), exhausted (kiệt sức), aware (tỉnh táo nhận biết)."
           },
           {
             "type": "callout",
@@ -267,17 +255,6 @@ window.BOOK_CHAPTERS = [
               ]
             ],
             "source": ""
-          }
-        ]
-      },
-      {
-        "id": "auto_2_1",
-        "code": "2.3",
-        "title": "Nội dung chi tiết — Phần 1",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Adjectives 1 COMPLETE THE SENTENCES using the adjectives in the box. Use each adjective once only. The first one has bæn done for you as an example. Adjectives bitter compatible confused delicate highly-strung hoarse hygienic inactive inadequate inborn inoperable insanitary intoxicated left-handed motionless This is a poisonous predisposed recognized safe sedentary painkiller, with no harmful side effects. 2. 3. 4. 5. 6. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. Some mushiM)rns are good to eat and some are The donor's blood must with the patients's. The surgeon decided that the cancer had become people scissors. The body has an The hospital has This serum makes the poison People in Old people can easily Catatonic patients can sit tendency to resist organs. staff to deal with a major accident. occupations are liable to have digestive problems. I)on't touch food with dirty hands: it isn't All the members of the family are Oranges are sweet, but quinine is The bones of a baby's skull are very Cholera spread rapidly because of if they are moved from their homes. for hours. to vascular diseases. conditions in the town. She is very Are his qualifications , so don't make comments about her appearance. in Great Britain? He drank six glasses of whisky and became completely He became after shouting too much. Extension. Work with a partner, dictate the sentences to each other. Peter Collin Publishing Based on the Dictionary of Medicine, 2nd ed. ISBN 0-948549-36-X 3"
           },
           {
             "type": "paragraph",
@@ -285,13 +262,73 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_005.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_005.jpg"
+            "file": "page_06.jpg",
+            "src": "images/page_06.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 6/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 6"
           },
           {
             "type": "image",
-            "file": "img_007.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_007.jpg"
+            "file": "page_07.jpg",
+            "src": "images/page_07.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 7/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 7"
+          },
+          {
+            "type": "image",
+            "file": "page_08.jpg",
+            "src": "images/page_08.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 8/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 8"
+          },
+          {
+            "type": "image",
+            "file": "page_09.jpg",
+            "src": "images/page_09.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 9/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 9"
+          }
+        ],
+        "summary": [
+          "Bao phủ trọn vẹn trang 6–9 sách Peter Collin (đầy đủ bài tập gốc).",
+          "Đối chiếu kết quả làm bài với phần Answer Key ở Chương 11 (trang 45–49)."
+        ],
+        "quiz": [
+          {
+            "id": "lq_2_1_0",
+            "question": "Trong khám lâm sàng vùng vai bị bỏng nắng, câu 'Her shoulders are still ____ where she got sunburnt' cần điền tính từ nào để diễn tả 'ấn/chạm vào thấy đau'?",
+            "options": [
+              "lethal",
+              "obsessive",
+              "severed",
+              "tender"
+            ],
+            "correctIndex": 3,
+            "explanation": "'Tender' mô tả vùng mô nhạy cảm, đau khi chạm hoặc ấn vào (tenderness). 'Severed' là bị đứt lìa, 'lethal' là gây chết người."
+          },
+          {
+            "id": "lq_2_1_1",
+            "question": "Trong sản khoa, mốc thai nhi có khả năng sống độc lập ngoài tử cung vào khoảng tuần thứ 28 được gọi bằng tính từ nào: 'A foetus is ____ by about the 28th week of the pregnancy'?",
+            "options": [
+              "exhausted",
+              "viable",
+              "bedridden",
+              "premature"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Viable' nghĩa là có khả năng sống sót và phát triển (foetal viability). 'Premature' chỉ trẻ sinh non."
+          },
+          {
+            "id": "lq_2_1_2",
+            "question": "Theo bài Opposites (tr.22), cặp từ nào diễn đạt sự trái nghĩa giữa 'cải thiện' và 'xấu đi' của tình trạng bệnh nhân?",
+            "options": [
+              "prevent — allow",
+              "improve — deteriorate",
+              "cure — kill",
+              "remove — replace"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Improve' (cải thiện) đối nghĩa trực tiếp với 'deteriorate' (diễn tiến xấu đi, suy giảm)."
           }
         ]
       }
@@ -299,35 +336,36 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "3",
-    "order": 3,
-    "label": "Chương 3",
-    "shortLabel": "Ch.3",
+    "partTitle": "Phần I — Triệu chứng, Bệnh lý & Chẩn đoán",
     "title": "Triệu chứng, Bệnh lý Thường gặp & Chẩn đoán Lâm sàng",
-    "meta": "Formal vs. Informal Illnesses (8 cặp) · Diagnosis (11 bệnh lý)",
+    "pageRange": "Trang 10–13",
     "sections": [
       {
         "id": "u3_s1",
-        "code": "3.1",
-        "title": "3.1 Thuật ngữ Chuyên môn vs. Tên gọi Thông thường (Formal vs. Informal)",
+        "title": "Triệu chứng, Bệnh lý Thường gặp & Chẩn đoán Lâm sàng",
+        "pageRange": "Trang 10–13",
         "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 3: Triệu chứng, Bệnh lý Thường gặp & Chẩn đoán Lâm sàng",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 3: Triệu chứng, Bệnh lý Thường gặp & Chẩn đoán Lâm sàng",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 3: Triệu chứng, Bệnh lý Thường gặp & Chẩn đoán Lâm sàng",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
           {
             "type": "paragraph",
             "text": "Bài học Symptoms & common illnesses 1 & 2 (tr.4–5) đối chiếu 8 bệnh truyền nhiễm và dị ứng phổ biến giữa tên Latin/y khoa và cách nói đời thường của bệnh nhân Anh-Mỹ."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Từ vựng triệu chứng nền tảng: allergic reaction (phản ứng dị ứng), blisters (bọng nước), rash (phát ban), itchy (ngứa), malformation (dị tật bẩm sinh), stillbirth (thai lưu), running nose (chảy nước mũi)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Giao tiếp với bệnh nhân: dùng 'chickenpox', 'whooping cough', 'hay fever', 'mumps', 'German measles' khi hỏi bệnh sử nhi khoa."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Cảnh báo thai kỳ: Rubella (German measles) ở phụ nữ mang thai có thể gây stillbirth hoặc malformation cho thai nhi."
           },
           {
             "type": "callout",
@@ -386,55 +424,12 @@ window.BOOK_CHAPTERS = [
             "source": ""
           },
           {
-            "type": "image",
-            "file": "img_015.jpg",
-            "width": 820,
-            "height": 1237,
-            "chapter": "3",
-            "figureCode": "Hình tr.18",
-            "caption": "The Passive Voice CHANGE THE SENTENCES from active to passive. For example: ACTIVE: Fleming discovered penicillin. PASSIVE: Penicillin was d",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u3_s2",
-        "code": "3.2",
-        "title": "3.2 11 Bệnh lý Chẩn đoán Trọng tâm (Diagnosis)",
-        "blocks": [
-          {
             "type": "paragraph",
             "text": "Bài tập Diagnosis (tr.6) mô tả 11 bệnh lý kinh điển từ thần kinh, nhãn khoa, truyền nhiễm đến di truyền qua định nghĩa từ điển y khoa."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "Thần kinh: Epilepsy (động kinh — phóng điện bất thường tế bào thần kinh não, co giật, mất ý thức); Parkinson's disease (run chi, dáng đi lết bước — shuffling walk, nói khó); Cerebral palsy (bại não — tổn thương trước/trong sinh)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Nhiễm trùng & miễn dịch: Tuberculosis (lao — ho ra máu, sụt cân, sữa chưa tiệt trùng); Cholera (tả — tiêu chảy mất nước qua nước nhiễm khuẩn); Diphtheria (bạch hầu — giả mạc hầu họng gây ngạt thở & suy tim); AIDS (suy sụp hệ miễn dịch); Gastroenteritis (viêm dạ dày ruột virus)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Khác: Gangrene (hoại thư — mô chết phân hủy do mất máu nuôi và nhiễm khuẩn); Cataracts (đục thủy tinh thể — thủy tinh thể cứng và mờ đục); Cystic fibrosis / mucoviscidosis (xơ nang tuyến tụy di truyền)."
-          },
-          {
             "type": "callout",
             "text": "Từ khóa nhận diện nhanh: 'shuffling walk' → Parkinson's; 'membrane-like structure in the throat' → Diphtheria; 'lens becomes hard and opaque' → Cataracts."
-          }
-        ]
-      },
-      {
-        "id": "auto_3_1",
-        "code": "3.3",
-        "title": "Nội dung chi tiết — Phần 1",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Talking about patients nouns ALL THESE SENTENCES patients and their conditions. Complete the sentences using the nouns in the box. The first one has been done for you as an example. Nouns accident ambulance biopsy consent effort examination excess injection intake iÆeleæeee overdose paroxysm programme rash surgery tendency vaccination whisper He deve101Ed an to penicillin. exercise recurrence 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. He suffered from a She went into a coma after an He had to undergo major of coughing in the night. of heroin. on his heart. She took a He had a There is a The x-ray She had an He doesn't take enough of steroid treatment. of a fever which he had caught in the tropics. to obesity in her family. showed the presence of a tumour in his colon. to ease the pain in her leg. : that's why he's fat. The injured man was taken away in an She was advised to reduce her of sugar. The of the tissue from the growth showed that it was benign. The parents gave their for their son's heart to used in the transplant operation. She has a sore throat and can only speak in a It took her a lot Of even to walk a short distance. Her bcx_ly could not cope with an He has been an invalid since he had the of blood sugar. six years ago. The The has left a little bump on her left arm. has left red marks on his chest and back. Extension. Work with a partner, dictate the sentences to each other. O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X. 7"
           },
           {
             "type": "paragraph",
@@ -442,18 +437,73 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_008.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_008.jpg"
+            "file": "page_10.jpg",
+            "src": "images/page_10.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 10/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 10"
           },
           {
             "type": "image",
-            "file": "img_009.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_009.jpg"
+            "file": "page_11.jpg",
+            "src": "images/page_11.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 11/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 11"
           },
           {
             "type": "image",
-            "file": "img_010.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_010.jpg"
+            "file": "page_12.jpg",
+            "src": "images/page_12.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 12/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 12"
+          },
+          {
+            "type": "image",
+            "file": "page_13.jpg",
+            "src": "images/page_13.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 13/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 13"
+          }
+        ],
+        "summary": [
+          "Bao phủ trọn vẹn trang 10–13 sách Peter Collin (đầy đủ bài tập gốc).",
+          "Đối chiếu kết quả làm bài với phần Answer Key ở Chương 11 (trang 45–49)."
+        ],
+        "quiz": [
+          {
+            "id": "lq_3_2_0",
+            "question": "Bệnh nhân lớn tuổi có biểu hiện tiến triển chậm: run tay chân (trembling of the limbs), dáng đi lết bước (shuffling walk) và nói khó. Chẩn đoán phù hợp nhất theo bài Diagnosis là gì?",
+            "options": [
+              "Epilepsy",
+              "Cystic fibrosis",
+              "Parkinson's disease",
+              "Cerebral palsy"
+            ],
+            "correctIndex": 2,
+            "explanation": "Parkinson's disease ảnh hưởng vùng não kiểm soát vận động ở người cao tuổi, gây run, dáng đi bước nhỏ lết (shuffling walk) và khó nói."
+          },
+          {
+            "id": "lq_3_2_1",
+            "question": "Tình trạng mô chết và phân hủy do vi khuẩn sau khi mất nguồn cung cấp máu nuôi (có thể phải cắt cụt chi nhiễm trùng) được gọi là gì?",
+            "options": [
+              "Mucoviscidosis",
+              "Cataracts",
+              "Gangrene",
+              "Epilepsy"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Gangrene' (hoại thư) xảy ra khi mô chết do thiếu máu nuôi (tổn thương/bệnh lý động mạch) kèm hoại tử nhiễm khuẩn."
+          },
+          {
+            "id": "lq_3_2_2",
+            "question": "Bệnh nhân hỏi bác sĩ về bệnh 'whooping cough' của con mình. Thuật ngữ y khoa chính thức (formal) tương ứng trong hồ sơ bệnh án là gì?",
+            "options": [
+              "varicella",
+              "pertussis",
+              "infectious parotitis",
+              "allergic rhinitis"
+            ],
+            "correctIndex": 1,
+            "explanation": "Theo bảng đối chiếu tr.4–5: Whooping cough = Pertussis (ho gà); Chickenpox = Varicella; Mumps = Infectious parotitis; Hay fever = Allergic rhinitis."
           }
         ]
       }
@@ -461,104 +511,122 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "4",
-    "order": 4,
-    "label": "Chương 4",
-    "shortLabel": "Ch.4",
+    "partTitle": "Phần II — Từ vựng Thực hành, Dụng cụ & Ngữ pháp",
     "title": "Giải phẫu Cơ thể người & Phân loại Bộ phận",
-    "meta": "Body Crosswords 1 & 2 · Body Parts Categories · Odd One Out",
+    "pageRange": "Trang 14–17",
     "sections": [
       {
         "id": "u4_s1",
-        "code": "4.1",
-        "title": "4.1 Cơ quan Nội tạng, Mạch máu & Khớp xương (Crosswords 1 & 2)",
+        "title": "Giải phẫu Cơ thể người & Phân loại Bộ phận",
+        "pageRange": "Trang 14–17",
         "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 4: Giải phẫu Cơ thể người & Phân loại Bộ phận",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 4: Giải phẫu Cơ thể người & Phân loại Bộ phận",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 4: Giải phẫu Cơ thể người & Phân loại Bộ phận",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
           {
             "type": "paragraph",
             "text": "Hai bài tập ô chữ giải phẫu (tr.9, 17) rèn luyện định nghĩa chính xác các cấu trúc từ hệ tiêu hóa, tuần hoàn, hô hấp đến cơ xương khớp."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Tiêu hóa & tiết niệu: duodenum (tá tràng — đoạn đầu ruột non), liver (gan — cơ quan giải độc chính), kidney (thận — lọc máu), bladder (bàng quang — túi chứa)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Tuần hoàn & hô hấp: aorta (động mạch chủ), carotid (động mạch cảnh ở cổ), atria (tâm nhĩ — buồng trên của tim), veins (tĩnh mạch), bronchus (phế quản), trachea (khí quản)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Thần kinh & giác quan: neuron (tế bào thần kinh), receptor (thụ thể tận cùng thần kinh), retina (võng mạc), skull (hộp sọ), tympanic membrane / oval window / semicircular canals (tai trong)."
           },
           {
             "type": "callout",
             "text": "Thuật ngữ đồng nghĩa giải phẫu: Clavicle = collarbone (xương đòn); Thorax = chest (lồng ngực); Coccyx = human tail (xương cụt); Deltoid = cơ delta vai."
           },
           {
-            "type": "image",
-            "file": "img_018.jpg",
-            "width": 796,
-            "height": 1304,
-            "chapter": "4",
-            "figureCode": "Hình tr.21",
-            "caption": "How it works 2 THESE SENTENCES GIVE information about various systems, but they have been divided into separate halves. Match the half-sente",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u4_s2",
-        "code": "4.2",
-        "title": "4.2 Phân loại Vùng Cơ thể & Nhận diện Ngoại lệ (Odd One Out)",
-        "blocks": [
-          {
             "type": "paragraph",
             "text": "Bài tập Body parts categories (tr.31) và Odd one out (tr.30) kiểm tra khả năng phân nhóm giải phẫu chính xác và phân biệt cấu trúc dễ nhầm."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "6 vùng giải phẫu: Head (cheek, chin, eyebrow, eyelash, eyelid, gum, palate, scalp, temple), Arm (elbow, forearm, wrist), Hand (finger, knuckle, nail, palm, thumb), Leg (calf, knee, thigh), Foot (achilles tendon, ankle, sole, toe), Torso (abdomen, buttock, chest, hip, navel, nipple, rib, waist)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Phân biệt ngoại lệ (Odd one out): 'supination' (ngửa cẳng tay) khác với expiration/inspiration/respiration (hô hấp)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Xương & cơ quan: 'innominate bone' (xương chậu) khác với nasal/occipital/zygomatic bone (xương đầu mặt); 'vertebral column' (cột sống) khác với các cấu trúc tai trong."
-          },
-          {
             "type": "callout",
             "text": "Lưu ý: 'palm' thuộc bàn tay (hand), không thuộc mắt (iris, lens, pupil); 'eyelids' là bộ phận bình thường, không phải bệnh lý mắt như cataracts, nearsightedness, strabismus."
-          }
-        ]
-      },
-      {
-        "id": "auto_4_1",
-        "code": "4.3",
-        "title": "Nội dung chi tiết — Phần 1",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Anagrams 1 SOLVE THE ANAGRAMS by reading the clues and putting the letters in order to form words. your answers in the grid to find the mystery word spelled by their initial letters. Write 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 12 Taking in and expelling air Sensitivity to certain substances, eg: pollen Girl child Cut Surgical intervention Study of the process of ageing Bwoming worse after becoming better Equipment Give instructions for a patient to receive a dosage of a drug Place where sick people are cared for Physical or mental activity Ability of a person not to get a disease 2 3 4 5 6 7 8 9 10 11 12 RAEIINOPRST . AEGLLRY ADEGHRTU . CIIINNOS AEINOOPRT . EGGLNOOORTY AEELPRS . AAAPPRSTU BCEEIPRRS AHLIOPST . CEEEIRSX ... ACEEINRSST Mystery-word? •photograpbéif- O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
           },
           {
-            "type": "paragraph",
-            "text": "Useful verbs ON THE LEFT there are examples of twelve useful verbs in medicine, on the right there are definitions of the verbs. Read the examples and match the verbs (in italics) with the definitions. Then write the infinitive forms into the spaces in the definitions on the right. The first one has been done for you as an example. 2 3 4 5 6 7 8 9 EXAMPLES After the accident the passengers were treated in hospital for cuts. He depends on drugs to relieve the pain. He specializes in children with breathing problems. She suffers from headaches. She was vaccinated against smallpox as a child. Some forms of cancer still cannot cured. The calamine lotion will soothe the pain. The doctor diagnosed appendicitis. The doctor prescribed a course of antibiotics. a) b) d) e) g) h) i) k) condition. injured person. healthy. DEFINITIONS means to identify a patient's means to look after a sick or means to make a patient means to put at risk. means to give instructions for a patient to get a certain dosage of a drug. means to study or treat one particular disease or one particular type of patient. long time. means to have an illness for a means to treat a patient by cutting open the body and removing, replacing or repairing a part. means to give a person immunization against a specific disease 10 The drug suppresses the body's natural instinct to reject the transplanted tissue. 11 The operation may endanger the life of the patient. 12 The surgeons decided to operate as the only way of saving the baby's life. something. 1) means to relieve pain means to rely on or need means to remove a symptom. Extension. Work with a partner and test each other. One partner closes the book the other asks questions, For example: Tell me a word which means: to identify a patient's condition. O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X. 13"
+            "type": "image",
+            "file": "page_14.jpg",
+            "src": "images/page_14.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 14/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 14"
           },
           {
             "type": "image",
-            "file": "img_011.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_011.jpg"
+            "file": "page_15.jpg",
+            "src": "images/page_15.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 15/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 15"
           },
           {
             "type": "image",
-            "file": "img_013.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_013.jpg"
+            "file": "page_16.jpg",
+            "src": "images/page_16.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 16/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 16"
+          },
+          {
+            "type": "image",
+            "file": "page_17.jpg",
+            "src": "images/page_17.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 17/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 17"
+          }
+        ],
+        "summary": [
+          "Bao phủ trọn vẹn trang 14–17 sách Peter Collin (đầy đủ bài tập gốc).",
+          "Đối chiếu kết quả làm bài với phần Answer Key ở Chương 11 (trang 45–49)."
+        ],
+        "quiz": [
+          {
+            "id": "lq_4_3_0",
+            "question": "Thuật ngữ giải phẫu chuyên môn 'clavicle' tương ứng với tên gọi thông thường nào trong tiếng Anh?",
+            "options": [
+              "backbone",
+              "shoulder blade",
+              "collarbone",
+              "breastbone"
+            ],
+            "correctIndex": 2,
+            "explanation": "Trong Parts of the body crossword 2 (tr.17), 'Clavicle (10)' có đáp án là 'collarbone' (xương đòn)."
+          },
+          {
+            "id": "lq_4_3_1",
+            "question": "Trong bài Odd one out (tr.30), nhóm từ nào chứa một thuật ngữ KHÔNG thuộc về hô hấp: 'expiration — inspiration — respiration — supination'?",
+            "options": [
+              "supination",
+              "respiration",
+              "expiration",
+              "inspiration"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Supination' là động tác xoay ngửa cẳng tay/bàn tay, trong khi expiration (thở ra), inspiration (hít vào) và respiration (hô hấp) đều thuộc hệ hô hấp."
+          },
+          {
+            "id": "lq_4_3_2",
+            "question": "Trong chuỗi 4 từ: 'innominate bone — nasal bone — occipital — zygomatic bone', từ nào là ngoại lệ (odd one out)?",
+            "options": [
+              "innominate bone",
+              "zygomatic bone",
+              "occipital",
+              "nasal bone"
+            ],
+            "correctIndex": 0,
+            "explanation": "'Innominate bone' là xương chậu (nằm ở khung chậu), còn xương mũi (nasal), xương chẩm (occipital) và xương gò má (zygomatic) đều nằm ở vùng đầu."
           }
         ]
       }
@@ -566,113 +634,122 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "5",
-    "order": 5,
-    "label": "Chương 5",
-    "shortLabel": "Ch.5",
+    "partTitle": "Phần II — Từ vựng Thực hành, Dụng cụ & Ngữ pháp",
     "title": "Sinh lý học & Cơ chế Hoạt động của Các Hệ Cơ quan",
-    "meta": "How it works 1 & 2 (40 câu ghép cơ chế sinh lý – lâm sàng)",
+    "pageRange": "Trang 18–21",
     "sections": [
       {
         "id": "u5_s1",
-        "code": "5.1",
-        "title": "5.1 Cơ chế Thần kinh, Tuần hoàn, Hô hấp & Nội tiết (How it works 1)",
+        "title": "Sinh lý học & Cơ chế Hoạt động của Các Hệ Cơ quan",
+        "pageRange": "Trang 18–21",
         "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 5: Sinh lý học & Cơ chế Hoạt động của Các Hệ Cơ quan",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 5: Sinh lý học & Cơ chế Hoạt động của Các Hệ Cơ quan",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 5: Sinh lý học & Cơ chế Hoạt động của Các Hệ Cơ quan",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
           {
             "type": "paragraph",
             "text": "Phần 1 (tr.10) kết nối 20 mệnh đề mô tả chính xác chức năng sinh lý bình thường và tác động dược lý cơ bản."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Thần kinh & vận động: hệ thần kinh tự chủ (autonomic nervous system) hoạt động độc lập với ý thức; xung động truyền theo neural pathways; đầu xương đùi (tip of the femur) khớp vào ổ cối xương chậu (socket in the pelvis)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Tuần hoàn & huyết học: Aspirin ức chế đông máu (inhibits the clotting of blood); động mạch cảnh chung chia làm hai nhánh; nhóm máu phân loại theo hệ ABO."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Nội tiết & tiêu hóa: tuyến yên (pituitary gland) kích thích tuyến thượng thận tiết hormone; mật đi từ gan xuống ruột qua đường mật (bile ducts); đại tràng chia 4 đoạn; tuyến tiền liệt phì đại theo tuổi."
           },
           {
             "type": "callout",
             "text": "Động từ mô tả cơ chế hay dùng: 'function independently of', 'inhibit', 'stimulate', 'circulate via', 'enlarge', 'classify according to'."
           },
           {
-            "type": "image",
-            "file": "img_021.jpg",
-            "width": 828,
-            "height": 1352,
-            "chapter": "5",
-            "figureCode": "Hình tr.25",
-            "caption": "Pronunciation present tense VERBS IN THE present tense add an s in the third person singular: I work, you work, he/she/it works. But the s h",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u5_s2",
-        "code": "5.2",
-        "title": "5.2 Cơ chế Bệnh sinh, Dược lý & Dấu hiệu Sinh tồn (How it works 2)",
-        "blocks": [
-          {
             "type": "paragraph",
             "text": "Phần 2 (tr.19) mở rộng sang cơ chế bệnh sinh, tác dụng phụ điều trị và các phản ứng sinh học ứng dụng."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "Tim mạch & hô hấp: cục máu đông xuất hiện trong thuyên tắc và huyết khối (embolism and thrombosis); tim đập mạnh hơn để bù trừ hẹp động mạch; nhịp mạch người lớn bình thường là 72 nhịp/phút; thì thở ra (expiration) xảy ra khi cơ ngực giãn và phổi thu nhỏ."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Bệnh lý & điều trị: Zona (shingles) do cùng virus với thủy đậu; dịch ứ đọng mô trong phù (dropsy); thuyên tắc mạch (embolization) điều trị ho ra máu nặng (severe haemoptysis); chỉ khâu (sutures) tự tiêu chậm trong dịch cơ thể."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Ung bướu & triệu chứng: rụng tóc là tác dụng phụ của hóa trị (chemotherapy); đau lan tỏa (pain radiates) từ ổ nhiễm trùng; khớp vai dễ trật (dislocates easily)."
-          },
-          {
             "type": "callout",
             "text": "Ghi nhớ cụm: 'compensate for the narrowing of the arteries', 'radiate from the site of the infection', 'precipitated when milk comes into contact with an acid'."
-          }
-        ]
-      },
-      {
-        "id": "auto_5_1",
-        "code": "5.3",
-        "title": "Nội dung chi tiết — Phần 1",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "The Passive Voice CHANGE THE SENTENCES from active to passive. For example: ACTIVE: Fleming discovered penicillin. PASSIVE: Penicillin was discovered by Fleming It is not always necessary to mention the subject (for example, Fleming) in a passive sentence. ACTIVE: They a reduction in temperature. PASSIVE: A reduction in body was noticed. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. Work carried out in the USA has influenced the development of the serum. PASSIVE: They i*ted the patient with morphine. PASSIVE: The doctor is using a bronchoscope to inspect the inside of the lungs. PASSIVE: The police arrested him for misuse of drugs. PASSIVE: They are going to refer the patient to a consultant. PASSIVE: The lab had found traces of the drug in the blood sample. PASSIVE: . A blood clot blocked the artery. PASSIVE: Refuse from the factories contaminated supplies of drinking water. PASSIVE: . They can treat a high proportion of cancers by surgery. PASSIVE: If gangrene sets in they will have to amputate his toes. PASSIVE: His has banned him from drinking alcohol. PASSIVE: 12. Therapists sometimes hypnotizæ their patients. PASSIVE: 13. That hospital is developing a new procedure for dealing with Parkinson's disease. PASSIVE: 14. You should heat the solution to 250. PASSIVE: 15. The rejected him because of his medical rword. PASSIVE: 16 O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
           },
           {
             "type": "paragraph",
             "text": "Parts of the body crossword 2 ALL THE ANSWERS to this crossword are parts of the body. ACROSS 4 5 8 11 12 13 15 19 20 22 Ligament (5) Basic material of 1 down (4) Organ of hearing (3) Vision, hearing, touch, smell and taste (6) It joins your foot to your leg (5) Thorax (5) Opposite of front (4) Egg producing organ (5) Clavicle (10) One of twenty-four inside 12 across (3) Plural of foot (4) 18 DOWN 2 3 6 7 10 13 14 16 17 18 20 21 Structure which supports the body (8) Joins the hand to the arm (5) Branch of a nerve, artery or vein (5) The layer inside the eye which is sensitive to light (6) In the middle of your face (4) Main muscle in 12 across (8) Air passage from the trachea to the lungs (8) Human tail, at the end of the backbone (6) Geometrical shoulder muscle (8) Soft, fat flesh - fight it! (4) Wall betwæl two parts of an organ (6) Radix, from which a limb grows (4) One of ten found on 22 across (3) O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X. 17"
           },
           {
-            "type": "paragraph",
-            "text": "Adjectives 2 COMPLETE THE SENTENCES using the in the Use each adjective once only. bedridden crippled lame lethal level Car exhaust fumes are He was She from a Adjectives deaf depressed exhausted forbidden infested inflamed obsessive painful persistent premature severed subject tender viable if inhaled. in a car crash and cannot walk. cough. 2. 3. 4. 5. 6. 7. 8. 9. 10. 12. 13. 15. 16. 17. 18. 19. 20. After returning from the tropics he was to attacks of malaria. The child's hair was The skin has become Her has remained His is so A is with lice. around the sore. for the last two hours. he can hardly walk. by about the 28th week of the pregnancy. You have to shout when you speak to Mr Jones trcause he's quite The baby was five weeks The patient was She is not 14. He is He has He has an Her shoulders are still tried to sew the She was Smoking is after the second operation. of what is happening around her. and has to be looked after by a nurse. since damaging his leg in the accident. desire to steal small objects. where she got sunburnt. finger back onto the patient's hand. for weeks after the death of her husband. in the cinema. Extension. Work with a partner, Dictate the sentences to each other. 18 O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+            "type": "image",
+            "file": "page_18.jpg",
+            "src": "images/page_18.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 18/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 18"
           },
           {
             "type": "image",
-            "file": "img_014.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_014.jpg"
+            "file": "page_19.jpg",
+            "src": "images/page_19.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 19/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 19"
           },
           {
             "type": "image",
-            "file": "img_016.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_016.jpg"
+            "file": "page_20.jpg",
+            "src": "images/page_20.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 20/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 20"
           },
           {
             "type": "image",
-            "file": "img_017.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_017.jpg"
+            "file": "page_21.jpg",
+            "src": "images/page_21.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 21/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 21"
+          }
+        ],
+        "summary": [
+          "Bao phủ trọn vẹn trang 18–21 sách Peter Collin (đầy đủ bài tập gốc).",
+          "Đối chiếu kết quả làm bài với phần Answer Key ở Chương 11 (trang 45–49)."
+        ],
+        "quiz": [
+          {
+            "id": "lq_5_4_0",
+            "question": "Phát biểu nào sau đây đúng về virus gây bệnh Zona (shingles) theo How it works 2?",
+            "options": [
+              "Shingles is caused by narrowing of the coronary arteries.",
+              "Shingles is caused by contact with an acid.",
+              "Shingles is caused by the same virus as chickenpox.",
+              "Shingles is caused by bacterial action in dead tissues."
+            ],
+            "correctIndex": 2,
+            "explanation": "Zona (shingles) và thủy đậu (chickenpox) đều do cùng một loại virus gây ra (Varicella-Zoster Virus)."
+          },
+          {
+            "id": "lq_5_4_1",
+            "question": "Cơ chế của thì thở ra (expiration) được mô tả như thế nào trong How it works 2?",
+            "options": [
+              "Expiration takes place when blood clots occur in embolism.",
+              "Expiration takes place when the chest expands as the person breathes in.",
+              "Expiration takes place when the chest muscles relax and the lungs become smaller.",
+              "Expiration takes place when fluid collects in the tissue."
+            ],
+            "correctIndex": 2,
+            "explanation": "Thì thở ra xảy ra khi các cơ thành ngực giãn ra và thể tích phổi thu nhỏ lại (đối lập với thì hít vào khi lồng ngực giãn nở)."
+          },
+          {
+            "id": "lq_5_4_2",
+            "question": "Hoàn thành câu sinh lý (How it works 1): 'The autonomic nervous system functions ____.'",
+            "options": [
+              "into four distinct sections",
+              "independently of the conscious will",
+              "according to the ABO system",
+              "along the bile ducts"
+            ],
+            "correctIndex": 1,
+            "explanation": "Hệ thần kinh tự chủ (autonomic nervous system) hoạt động độc lập với ý muốn chủ quan (independently of the conscious will)."
           }
         ]
       }
@@ -680,75 +757,44 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "6",
-    "order": 6,
-    "label": "Chương 6",
-    "shortLabel": "Ch.6",
+    "partTitle": "Phần II — Từ vựng Thực hành, Dụng cụ & Ngữ pháp",
     "title": "Động từ Y khoa, Chuyển đổi Từ loại & Câu Bị động",
-    "meta": "Useful verbs (24 từ) · Past verbs (20 từ) · Nouns & Verbs · Passive Voice",
+    "pageRange": "Trang 22–25",
     "sections": [
       {
         "id": "u6_s1",
-        "code": "6.1",
-        "title": "6.1 24 Động từ Chuyên môn Cốt lõi & 20 Động từ Quá khứ Khai thác Bệnh sử",
+        "title": "Động từ Y khoa, Chuyển đổi Từ loại & Câu Bị động",
+        "pageRange": "Trang 22–25",
         "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 6: Động từ Y khoa, Chuyển đổi Từ loại & Câu Bị động",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 6: Động từ Y khoa, Chuyển đổi Từ loại & Câu Bị động",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 6: Động từ Y khoa, Chuyển đổi Từ loại & Câu Bị động",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
           {
             "type": "paragraph",
             "text": "Hai bài Useful verbs (tr.13, 33) định nghĩa 24 động từ nền tảng của bác sĩ; Talking about patients - verbs (tr.15) luyện 20 động từ thì quá khứ khi kể diễn biến bệnh."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Thăm khám & điều trị: diagnose (chẩn đoán), treat (điều trị), cure (chữa khỏi), prescribe (kê đơn), operate (phẫu thuật), vaccinate (tiêm phòng), soothe (làm dịu đau), suppress (ức chế miễn dịch), probe (thăm dò vết thương)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Nguy cơ & diễn biến: endanger (gây nguy hiểm tính mạng), penetrate (đâm xuyên), perforate (làm thủng, VD: ulcer perforated the duodenum), harm (gây hại), respond to (đáp ứng thuốc), faint (ngất)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Kể bệnh sử quá khứ: picked up (mắc bệnh khi đi du lịch), strained (căng cơ lưng), underwent (trải qua nhiều ca mổ), exacerbated/aggravated (làm nặng thêm), prolonged (kéo dài sự sống)."
           },
           {
             "type": "callout",
             "text": "Chú ý giới từ đi kèm động từ: 'specialize IN', 'suffer FROM', 'depend ON', 'vaccinate AGAINST', 'respond TO', 'transfer TO'."
           },
           {
-            "type": "image",
-            "file": "img_024.jpg",
-            "width": 827,
-            "height": 1236,
-            "chapter": "6",
-            "figureCode": "Hình tr.29",
-            "caption": "Pronunciation — word stress 2 ONE OF THE keys to English pronunciation is stress - emphasis. There are three normal patterns for II. An four",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u6_s2",
-        "code": "6.2",
-        "title": "6.2 Danh từ hóa (Nominalization) & Câu Bị động (Passive Voice)",
-        "blocks": [
-          {
             "type": "paragraph",
             "text": "Bài Nouns & Verbs (tr.20) và Passive Voice (tr.16) chuyển đổi câu giao tiếp thông thường sang văn phong hồ sơ bệnh án và bài báo khoa học."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Cặp Động từ → Danh từ: diagnose → diagnosis, examine → examination, prescribe → prescription, operate → operation, recover → recovery, analyse → analysis, infect → infection, replace → replacement, degenerate → degeneration, refer → referral, withdraw → withdrawal."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Cấu trúc bệnh án: 'I examined the patient' → 'I made a full examination of the patient'; 'The patient was referred' → 'The patient was given a referral'."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Câu bị động (Passive Voice): 'They injected the patient with morphine' → 'The patient was injected with morphine'; 'A blood clot blocked the artery' → 'The artery was blocked by a blood clot'."
           },
           {
             "type": "callout",
@@ -795,14 +841,7 @@ window.BOOK_CHAPTERS = [
               ]
             ],
             "source": ""
-          }
-        ]
-      },
-      {
-        "id": "auto_6_1",
-        "code": "6.3",
-        "title": "Nội dung chi tiết — Phần 1",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Nouns & Verbs A FAST WAY to expand your vocabulary is to make sure you know the different forms of the words you learn. Exercise 1. The words in this list are all verbs. What are the noun forms? Write them in the second column. The first one has done for you as an example. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. dhyasis diagnose examine prescribe suffer operate cure recover analyse infect experience replace degenerate refer exceed withdraw Exercise 2. First, check your answers to exercise one in the key. Then rewrite the sentences using nouns instead of verbs. Do not change the meanings of the sentences. The first one has been done for you as an example. 2. 3. 4. 20 I diagnosed that the patient had a heart condition. I examined the patient fully. I made . I prescribed a course of antibiotics. I Wrote.... . He suffered very little. He experienced 5. 6 7. 8. 9. 10. 12. 13. 14. 15. We operated immediately. This disease cannot be cured. There is . He has recovered fully. He has made . The lab analysed the blood sample. The lab made We found that the tissue was infected. We found . He has six years of tropical work. He has We replaced the patient's hip. The patient . His condition has degenerated. There has been . The patient was referred to a specialist. The patient was given . .... . The amount of sugar in the blood sample exceeded the norm. There was . This is the time to withdraw the drugs treatment. This is the time . O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
@@ -817,13 +856,73 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_019.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_019.jpg"
+            "file": "page_22.jpg",
+            "src": "images/page_22.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 22/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 22"
           },
           {
             "type": "image",
-            "file": "img_020.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_020.jpg"
+            "file": "page_23.jpg",
+            "src": "images/page_23.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 23/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 23"
+          },
+          {
+            "type": "image",
+            "file": "page_24.jpg",
+            "src": "images/page_24.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 24/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 24"
+          },
+          {
+            "type": "image",
+            "file": "page_25.jpg",
+            "src": "images/page_25.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 25/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 25"
+          }
+        ],
+        "summary": [
+          "Bao phủ trọn vẹn trang 22–25 sách Peter Collin (đầy đủ bài tập gốc).",
+          "Đối chiếu kết quả làm bài với phần Answer Key ở Chương 11 (trang 45–49)."
+        ],
+        "quiz": [
+          {
+            "id": "lq_6_5_0",
+            "question": "Chuyển câu sau sang dạng danh từ hóa (Nominalization) giữ nguyên nghĩa: 'The patient was referred to a specialist' → 'The patient was given ____.'",
+            "options": [
+              "a withdrawal to a specialist",
+              "a degeneration to a specialist",
+              "a referral to a specialist",
+              "an excess to a specialist"
+            ],
+            "correctIndex": 2,
+            "explanation": "Danh từ của động từ 'refer' là 'referral' (giấy/lệnh chuyển tuyến chuyên khoa)."
+          },
+          {
+            "id": "lq_6_5_1",
+            "question": "Chuyển câu sau sang thể bị động (Passive Voice) chuẩn văn phong báo cáo y khoa: 'The doctor is using a bronchoscope to inspect the inside of the lungs.'",
+            "options": [
+              "A bronchoscope is being used to inspect the inside of the lungs.",
+              "The inside of the lungs has been used by a bronchoscope.",
+              "A bronchoscope was used to inspect the inside of the lungs.",
+              "A bronchoscope is going to be used to inspect the lungs."
+            ],
+            "correctIndex": 0,
+            "explanation": "Thì hiện tại tiếp diễn chủ động ('is using') chuyển sang bị động là 'is being used', có thể lược bỏ chủ ngữ 'by the doctor'."
+          },
+          {
+            "id": "lq_6_5_2",
+            "question": "Động từ nào có nghĩa là 'to identify a patient's condition' (xác định tình trạng bệnh của bệnh nhân)?",
+            "options": [
+              "suppress",
+              "diagnose",
+              "prescribe",
+              "soothe"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Diagnose' nghĩa là chẩn đoán — xác định bệnh hoặc tình trạng của người bệnh."
           }
         ]
       }
@@ -831,87 +930,49 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "7",
-    "order": 7,
-    "label": "Chương 7",
-    "shortLabel": "Ch.7",
+    "partTitle": "Phần III — Mở rộng Từ vựng, Hóa học & Phân biệt Thuật ngữ",
     "title": "Dụng cụ Y khoa & Nguyên tắc Thực hành An toàn",
-    "meta": "Instruments & equipment (18 dụng cụ) · Good advice (20 lời khuyên)",
+    "pageRange": "Trang 26–29",
     "sections": [
       {
         "id": "u7_s1",
-        "code": "7.1",
-        "title": "7.1 18 Dụng cụ & Thiết bị Y tế Thiết yếu",
+        "title": "Dụng cụ Y khoa & Nguyên tắc Thực hành An toàn",
+        "pageRange": "Trang 26–29",
         "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 7: Dụng cụ Y khoa & Nguyên tắc Thực hành An toàn",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 7: Dụng cụ Y khoa & Nguyên tắc Thực hành An toàn",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 7: Dụng cụ Y khoa & Nguyên tắc Thực hành An toàn",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
           {
             "type": "paragraph",
             "text": "Bài tập Instruments & equipment (tr.14) mô tả 18 dụng cụ từ phòng khám, cấp cứu đến phòng phẫu thuật."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Phẫu thuật & thủ thuật: scalpel (dao mổ), probe (que thăm dò), forceps (kẹp phẫu tích/nhíp), curette (thìa nạo), hook (móc banh), drain (ống dẫn lưu), gag (dụng cụ banh miệng)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Tiêm truyền & xét nghiệm: syringe (bơm tiêm có pít-tông), pipette (ống hút thủy tinh chia vạch), catheter (ống thông đặt vào bàng quang/mạch máu), tourniquet (dây garô ép động mạch cầm máu)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Chấn thương, vận chuyển & khám: splint (nẹp cố định xương gãy), sling (đai treo tay tam giác), bandage (băng gạc), stretcher (cáng cứu thương), wheelchair (xe lăn), stethoscope (ống nghe), thermometer (nhiệt kế)."
           },
           {
             "type": "callout",
             "text": "Phân biệt nhanh: 'splint' là nẹp cứng cố định xương gãy; 'sling' là khăn tam giác treo cổ đỡ tay gãy; 'stretcher' là cáng khiêng bệnh nhân."
           },
           {
-            "type": "image",
-            "file": "img_027.jpg",
-            "width": 844,
-            "height": 1237,
-            "chapter": "7",
-            "figureCode": "Hình tr.32",
-            "caption": "Odd one out IN EACH SET of words one is the odd one out: different from the others. Find the word that is different, and circle it. For exam",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u7_s2",
-        "code": "7.2",
-        "title": "7.2 20 Nguyên tắc Lâm sàng & Lời khuyên Chăm sóc Bệnh nhân",
-        "blocks": [
-          {
             "type": "paragraph",
             "text": "Bài Good advice (tr.34) tổng hợp 20 quy tắc an toàn thực hành, dinh dưỡng và phòng bệnh quan trọng."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "Trước phẫu thuật & thủ thuật: bệnh nhân cần nhịn ăn từ nửa đêm trước ngày mổ ('fast from midnight of the night before an operation'); dụng cụ phẫu thuật phải tiệt khuẩn ('sterilized before use'); không dùng kim tiêm không vô khuẩn (nguy cơ lây HIV/AIDS)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Cấp cứu & dùng thuốc: bệnh nhân sốc cần giữ ấm và nằm thẳng ('kept warm and lying down'); dùng garô để cố gắng chặn dòng chảy máu; việc dùng thuốc phải được bác sĩ hoặc điều dưỡng giám sát; giữ thuốc xa tầm tay trẻ em."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Dinh dưỡng & dự phòng: trẻ nhỏ cần tiêm phòng bạch hầu ('inoculated against diphtheria'); bệnh nhân rối loạn đường huyết dễ tiêu hóa glucose hơn; nằm đệm cứng tốt cho người đau lưng."
-          },
-          {
             "type": "callout",
             "text": "Cấu trúc mệnh đề lời khuyên chuẩn: dùng 'must be + V3/ed' hoặc 'should be + V3/ed' cho quy trình bắt buộc trong bệnh viện."
-          }
-        ]
-      },
-      {
-        "id": "auto_7_1",
-        "code": "7.3",
-        "title": "Nội dung chi tiết — Phần 1",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Anagrams 2 SOLVE THE ANAGRAMS by reading the clues and putting the letters in order to form words. Write your answers in the grid to find the mystery word spelled by their initial letters. 2. 3. 4. 5. 6. 7. 8. 9. 10. 12. Main part of the brain Found by adding quantities and dividing their total by their number Response . Way of acting To notice, to see, to watch, to look Spasm causing sudden inhalation followed by closure of the glottis Reflex action when tired or sleepy To become worse . Reducing strain or stress Not asleep Operating room Works well 2 3 4 5 6 7 8 9 10 11 12 mypgtatoes O Peter Collin Publishing. BCEEMRRU AAEEGRV . ACEINORT ABEHIORUV BEEORSV . CCHIPU ADEEEIORRTT AAEILNORTX . AAEKW AEEHRTT CEEFFIINT Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X. 25"
@@ -921,23 +982,74 @@ window.BOOK_CHAPTERS = [
             "text": "Two-word expressions MAKE FIFrEEN TWO-WORD expressions connected with medicine by combining words from the two lists: A and B. Match each expression with the appropriate phrase. Use each word once. The first one has tren done for you as an example. A 2 3 4 5 6 26 allergic balanced bedside brain circadian clinical digestive general general malignant milk plastic surgical Cardiac arrest B anaesthetic death diet intervention manner marrow practitioner reaction rhythm surgery system teeth trial tumour No pain. Soft substance found inside calcified connective tissue. Knife instead of drugs. Twenty, to replaced by thirty-two. Operating on aprE.arances. 7 8 9 10 II 12 13 14 15 Life ends, though the heart beats on. The way a to a patient. The effect of, for example, pollen. Test of a drug on a small group of Cancer. Local Everyday the same old routine. Liver, pancreas, gall bladder, stomach, ducxienum, etc. Proteins, carbohydrates, fats, vitamins and mineral: all in the correct O Peter Collin Publishing. Baæd on the Dictionary of Medicine, 2nd Ed. 194. ISBN 0-948549-%-X."
           },
           {
-            "type": "paragraph",
-            "text": "Pronunciation — word stress 2 ONE OF THE keys to English pronunciation is stress - emphasis. There are three normal patterns for II. An four syllable words: A: •OOO vac-ci-na-ted B: O•OO pneu-mo-ni-a C: OO•O in-flu-en-za which pronunciation is correct for each of the verbs in the table on the right and tick (V) the appropriate column. Then complete the sentences using the verbs. The first one has been done for you as an example. She appeared to be improving, but a set in and she died a few 2. 3. 4. 5. 6. 7. 8. 9. 10. 12. 13. 15. 16. 17. 18. 19. 20. hours later. Bell's Palsy causes facial Come right now: it's an The patient was having difficulties breathing so we put him on a She had an cornea. He was given a general the surgeons began work. to replace the anaesthetic analysis circulation communicate compatible complication coordinate dehydration demonstrated disposable emergency experiment independent intolerance malignancy operation paralysis penicillin respirator responsible saturated 1 2 nooo o o o o o o a a o o 3 o o o o o As a against AIDS we use nædles. He can't take aspirin: he has an to it. Rub your hands together to get the going. He couldn't of his arms and legs. the movements was organised to test the drug on a small group of people. Tests confirmed the This is the allergen which was of the growth. for the patient's reaction. showed that the contained bacteria. The surgeons are trying to find a donor. A diet high in The surgeon fats increases the risk of heart disease. how to make the incision to the students. As many as 60-70% of diarrhoeal deaths are caused by The nervous system is Autistic children do not of the consciousness. - even with their parents. Extension. Work with a partner. Dictate the sentences to each other. @ Peter Collin Publishing. Baæd on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-%-X. 27"
+            "type": "image",
+            "file": "page_26.jpg",
+            "src": "images/page_26.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 26/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 26"
           },
           {
             "type": "image",
-            "file": "img_022.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_022.jpg"
+            "file": "page_27.jpg",
+            "src": "images/page_27.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 27/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 27"
           },
           {
             "type": "image",
-            "file": "img_023.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_023.jpg"
+            "file": "page_28.jpg",
+            "src": "images/page_28.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 28/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 28"
           },
           {
             "type": "image",
-            "file": "img_025.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_025.jpg"
+            "file": "page_29.jpg",
+            "src": "images/page_29.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 29/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 29"
+          }
+        ],
+        "summary": [
+          "Bao phủ trọn vẹn trang 26–29 sách Peter Collin (đầy đủ bài tập gốc).",
+          "Đối chiếu kết quả làm bài với phần Answer Key ở Chương 11 (trang 45–49)."
+        ],
+        "quiz": [
+          {
+            "id": "lq_7_6_0",
+            "question": "Thiết bị nào dùng để ép chặt động mạch nhằm làm giảm dòng chảy của máu (a device used to constrict an artery and reduce the flow of blood)?",
+            "options": [
+              "forceps",
+              "drain",
+              "gag",
+              "tourniquet"
+            ],
+            "correctIndex": 3,
+            "explanation": "'Tourniquet' (dây garô) dùng để băng ép động mạch, hạn chế chảy máu."
+          },
+          {
+            "id": "lq_7_6_1",
+            "question": "Theo bài Good advice (tr.34), bệnh nhân trước khi phẫu thuật (pre-operative) cần được hướng dẫn nhịn ăn như thế nào?",
+            "options": [
+              "The patient should take glucose immediately before anaesthesia.",
+              "The patient should have a main meal at midnight before surgery.",
+              "The patient should fast only after waking up on the morning of surgery.",
+              "The patient should fast from midnight of the night before an operation."
+            ],
+            "correctIndex": 3,
+            "explanation": "Lời khuyên chuẩn số 8 (tr.34): 'The patient should fast from midnight of the night before an operation' (nhịn ăn từ nửa đêm trước ngày mổ)."
+          },
+          {
+            "id": "lq_7_6_2",
+            "question": "Xử trí cấp cứu ban đầu cho bệnh nhân đang bị sốc (shock) theo bài Good advice là gì?",
+            "options": [
+              "A patient in shock should fast until the next midday.",
+              "A patient in shock should be given cold water and walked around.",
+              "A patient in shock should be kept warm and lying down.",
+              "A patient in shock should sit upright in a wheelchair."
+            ],
+            "correctIndex": 2,
+            "explanation": "Nguyên tắc số 4 (tr.34): 'A patient in shock should be kept warm and lying down' (giữ ấm và cho nằm thẳng)."
           }
         ]
       }
@@ -945,104 +1057,118 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "8",
-    "order": 8,
-    "label": "Chương 8",
-    "shortLabel": "Ch.8",
+    "partTitle": "Phần III — Mở rộng Từ vựng, Hóa học & Phân biệt Thuật ngữ",
     "title": "Ngữ âm Tiếng Anh Y khoa: Trọng âm & Phát âm Đuôi -s / -ed",
-    "meta": "Word stress (3 & 4 âm tiết) · Present tense -s/-es · Past tense -ed",
+    "pageRange": "Trang 30–33",
     "sections": [
       {
         "id": "u8_s1",
-        "code": "8.1",
-        "title": "8.1 Quy tắc Trọng âm Từ 3 và 4 Âm tiết trong Y khoa",
+        "title": "Ngữ âm Tiếng Anh Y khoa: Trọng âm & Phát âm Đuôi -s / -ed",
+        "pageRange": "Trang 30–33",
         "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 8: Ngữ âm Tiếng Anh Y khoa: Trọng âm & Phát âm Đuôi -s / -ed",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 8: Ngữ âm Tiếng Anh Y khoa: Trọng âm & Phát âm Đuôi -s / -ed",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 8: Ngữ âm Tiếng Anh Y khoa: Trọng âm & Phát âm Đuôi -s / -ed",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
           {
             "type": "paragraph",
             "text": "Hai bài Word stress 1 & 2 (tr.8, 27) phân loại các từ vựng y khoa 3 âm tiết và 4 âm tiết theo 3 mẫu trọng âm chính."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Từ 3 âm tiết — •OO (âm 1): hospital, regular, exercise, alcohol, minimum, haemorrhage, operate, serious, theatre, painkillers, positive, medical, history."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Từ 3 âm tiết — O•O (âm 2): admitted, improvement, condition, develop, injection, equipment, allergic, reaction, prescription, infection, opinion."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Từ 3 âm tiết — OO• (âm 3): recommend, reassure, incomplete."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Từ 4 âm tiết — •OOO (âm 1): vaccinated, demonstrated, disposable, saturated; O•OO (âm 2): pneumonia, analysis, communicate, compatible, coordinate, emergency, experiment, intolerance, malignancy, paralysis, responsible; OO•O (âm 3): influenza, circulation, complication, dehydration, independent, operation, penicillin."
           },
           {
             "type": "callout",
             "text": "Mẹo nhận diện: Các từ tận cùng bằng '-tion', '-sis', '-gy', '-ty' thường nhấn trọng âm ở âm tiết ngay trước nó (VD: in-FEC-tion, a-NA-ly-sis, ma-LIG-nan-cy)."
           },
           {
-            "type": "image",
-            "file": "img_029.jpg",
-            "width": 776,
-            "height": 1236,
-            "chapter": "8",
-            "figureCode": "Hình tr.35",
-            "caption": "More useful verbs ON THE LEFT there are examples of twelve useful verbs in medicine, on the right there are definitions of the verbs. Read t",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u8_s2",
-        "code": "8.2",
-        "title": "8.2 Phát âm Đuôi -s/-es (Hiện tại đơn) & Đuôi -ed (Quá khứ)",
-        "blocks": [
-          {
             "type": "paragraph",
             "text": "Bài Pronunciation - present tense (tr.23) và past tense (tr.32) chuẩn hóa 3 cách phát âm đuôi động từ và danh từ số nhiều."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "Đuôi -s/-es: /s/ sau âm vô thanh (coughs, helps, panics, wakes, sleeps, counteracts, operates, regulates); /z/ sau âm hữu thanh (breathes, examines, recommends, prescribes, relieves, suffers, controls, cures, kills); /ɪz/ sau âm xuýt (sneezes, reduces, catches, rises, analyses, diagnoses, relaxes, releases, increases)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Đuôi -ed: /t/ sau âm vô thanh (reduced, coughed, replaced, mixed, dressed, released, increased, noticed, dropped); /d/ sau âm hữu thanh (diagnosed, improved, prescribed, diseased, sneezed, injured, probed, sterilized, cured); /ɪd/ sau /t, d/ (vaccinated, recommended, consulted, prevented, disinfected, regulated, operated, treated, preceded)."
-          },
-          {
             "type": "callout",
             "text": "Cảnh báo lỗi hay gặp: 'cough' tận cùng bằng âm /f/ (vô thanh) nên đọc là /kɒfs/ và /kɒft/; 'breathe' tận cùng bằng /ð/ (hữu thanh) nên đọc là /briːðz/."
+          },
+          {
+            "type": "image",
+            "file": "page_30.jpg",
+            "src": "images/page_30.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 30/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 30"
+          },
+          {
+            "type": "image",
+            "file": "page_31.jpg",
+            "src": "images/page_31.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 31/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 31"
+          },
+          {
+            "type": "image",
+            "file": "page_32.jpg",
+            "src": "images/page_32.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 32/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 32"
+          },
+          {
+            "type": "image",
+            "file": "page_33.jpg",
+            "src": "images/page_33.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 33/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 33"
           }
-        ]
-      },
-      {
-        "id": "auto_8_1",
-        "code": "8.3",
-        "title": "Nội dung chi tiết — Phần 1",
-        "blocks": [
+        ],
+        "summary": [
+          "Bao phủ trọn vẹn trang 30–33 sách Peter Collin (đầy đủ bài tập gốc).",
+          "Đối chiếu kết quả làm bài với phần Answer Key ở Chương 11 (trang 45–49)."
+        ],
+        "quiz": [
           {
-            "type": "paragraph",
-            "text": "Gap fill crossword COMPLETE THE CROSSWORD with the missing words from the sentences. ACROSS The microscope was century Holland. (8) in 15th 5. 7. 8. 9. 10. 13. 14. 16. 17. 18. 19. 24. 25. 27. Blood were taken from all the staff in the hospital. (7) There is a of names in order. (4) He is an ear, (4) We will and throat the operating theatre with the latest scanning devices. (5) Fear of snakes is a common Sugar is a source of The dcx:tor arm. (3) the patient's broken When she cut her finger it He in the smoke from the fire 15 and it made him He went to an specialist 14 18 about his deafness. (3) Anorexic patients may become and may need hospitalization. (10) Can I make an (11) to see Dr Jones? The box is so heavy she can't off the floor. (4) it He became hysterical and had to put under DOWN The catheter is into the passage. (8) 11 position. (8) 2. 3. 4. 6. 12. 14. 15. 20. 21. 22. 23. 25. How can you afford this treatment? (9) She gave to twins. (5) The surgeon was able to move the organ back to its The doctor put her to with a powerful narcotic. (5) The patient suffers from an allergic to oranges. (8) Her rate was very irregular. (5) The lining of the uterus is at each menstrual period. (4) When you add the reagent, the solution will blue. (4) We have out the extent of the tumour. (6) The drug begins acting after a very short There were two hundred The clinic has a of cholera in the recent outbreak. (5) of 1m. (5) The is the ratio of a mental age to his chronological age. (2) O Peter Collin Publishing. Baæd on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X. 29"
+            "id": "lq_8_7_0",
+            "question": "Trong câu 'The patient breathes with difficulty and coughs and sneezes constantly', cách phát âm đúng của đuôi -s/-es ở 3 động từ (breathes, coughs, sneezes) lần lượt là gì?",
+            "options": [
+              "/s/ — /z/ — /ɪz/",
+              "/z/ — /s/ — /ɪz/",
+              "/ɪz/ — /s/ — /z/",
+              "/z/ — /ɪz/ — /s/"
+            ],
+            "correctIndex": 1,
+            "explanation": "'breathes' (/ð/ hữu thanh → /z/), 'coughs' (/f/ vô thanh → /s/), 'sneezes' (/z/ âm xuýt → /ɪz/)."
           },
           {
-            "type": "paragraph",
-            "text": "Odd one out IN EACH SET of words one is the odd one out: different from the others. Find the word that is different, and circle it. For example: O callosum . cerebellum colliculus is the one out. It is a the others are all parts of the brain. 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 30 aching hand ankle . ear nurse bandage hair accident expiration . cataracts cure .. improve . iris oval window break innominate bone liver gums bite . bleeding . . kidney . eye orderly . forceps . lip damage . inspiration eyelids heal get better lens . . semicircular canals iron crack . nasal bone tongue chew nagging leg knee surgeon . probe . nail harm respiration nearsightedness . mend recover palm . tympanic membrane nickel fracture occipital pancreas . palate . swallow coccyx throbbing . liver forearm nose patient . scalpel mth injure supination . strabismus relapse . pupil . vertebral column . zinc wound zygomatic bone spleen lips taste O Peter Collin Publishing. Baæd on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+            "id": "lq_8_7_1",
+            "question": "Động từ quá khứ nào sau đây có đuôi -ed được phát âm là /ɪd/ (tạo thêm một âm tiết)?",
+            "options": [
+              "coughed",
+              "diagnosed",
+              "sterilized",
+              "vaccinated"
+            ],
+            "correctIndex": 3,
+            "explanation": "'vaccinated' tận cùng gốc bằng /t/ nên -ed đọc là /ɪd/ (Group C). 'diagnosed' và 'sterilized' đọc là /d/; 'coughed' đọc là /t/."
           },
           {
-            "type": "image",
-            "file": "img_026.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_026.jpg"
-          },
-          {
-            "type": "image",
-            "file": "img_028.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_028.jpg"
+            "id": "lq_8_7_2",
+            "question": "Nhóm từ 3 âm tiết nào sau đây đều có trọng âm rơi vào âm tiết thứ nhất (mẫu •OO giống 'car-di-ac')?",
+            "options": [
+              "admitted, condition, injection",
+              "allergic, prescription, infection",
+              "recommend, reassure, incomplete",
+              "hospital, haemorrhage, operate"
+            ],
+            "correctIndex": 3,
+            "explanation": "Theo đáp án tr.42: hospital, haemorrhage, operate thuộc Group A (•OO); admitted, condition, injection thuộc Group B (O•O); recommend, reassure, incomplete thuộc Group C (OO•)."
           }
         ]
       }
@@ -1050,104 +1176,118 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "9",
-    "order": 9,
-    "label": "Chương 9",
-    "shortLabel": "Ch.9",
+    "partTitle": "Phần III — Mở rộng Từ vựng, Hóa học & Phân biệt Thuật ngữ",
     "title": "Từ Đa nghĩa, Liên tưởng Từ vựng & Cụm từ Hai từ",
-    "meta": "Words with various meanings · Word association · Two-word expressions",
+    "pageRange": "Trang 34–37",
     "sections": [
       {
         "id": "u9_s1",
-        "code": "9.1",
-        "title": "9.1 7 Từ Đa nghĩa Dễ gây Hiểu nhầm & 6 Mạng Liên tưởng Từ vựng",
+        "title": "Từ Đa nghĩa, Liên tưởng Từ vựng & Cụm từ Hai từ",
+        "pageRange": "Trang 34–37",
         "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 9: Từ Đa nghĩa, Liên tưởng Từ vựng & Cụm từ Hai từ",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 9: Từ Đa nghĩa, Liên tưởng Từ vựng & Cụm từ Hai từ",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 9: Từ Đa nghĩa, Liên tưởng Từ vựng & Cụm từ Hai từ",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
           {
             "type": "paragraph",
             "text": "Bài Words with various meanings (tr.11) kiểm tra 19 nét nghĩa của 7 từ quen thuộc; Word association (tr.24) kết nối 6 chủ đề cốt lõi."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "7 từ đa nghĩa: patient (bệnh nhân / kiên nhẫn), fit (cơn động kinh / lắp dụng cụ giả / vừa vặn / khỏe mạnh), degree (bằng cấp / mức độ), notice (bảng thông báo / nhận thấy), turn (lượt / biến đổi), light (nhẹ / ánh sáng), cold (cảm lạnh / lạnh)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "6 từ trung tâm liên tưởng (Word association): HEART (transplant, rate, failure, attack), BLOOD (clot, sugar, pressure, donor), PAIN (nagging, threshold, throbbing, relief), HORMONE (growth, therapy, sex, replacement), BONE (compact, spongy, metacarpal, marrow), MUSCLE (cranial, voluntary, cramp, involuntary, relaxant)."
           },
           {
             "type": "callout",
             "text": "Trong bệnh án, 'a fit' đồng nghĩa với 'a seizure/convulsion' (cơn co giật), hoàn toàn khác nghĩa 'keep fit' (giữ dáng khỏe mạnh)."
           },
           {
-            "type": "image",
-            "file": "img_033.jpg",
-            "width": 948,
-            "height": 1244,
-            "chapter": "9",
-            "figureCode": "Hình tr.40",
-            "caption": "Communicative crossword 2 sheet A This crossword is not complete: you have only half the words. The other half are on sheet B. Check that yo",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u9_s2",
-        "code": "9.2",
-        "title": "9.2 15 Cụm từ Hai từ (Two-word Expressions) Kinh điển",
-        "blocks": [
-          {
             "type": "paragraph",
             "text": "Bài Two-word expressions (tr.26) ghép 15 thuật ngữ đôi thiết yếu trong thực hành lâm sàng."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "Cấp cứu & phẫu thuật: heart attack (nhồi máu cơ tim), brain death (chết não — tim vẫn đập), general anaesthetic (gây mê toàn thân), surgical intervention (can thiệp phẫu thuật), plastic surgery (phẫu thuật tạo hình)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Bệnh lý & xét nghiệm: malignant tumour (u ác tính), allergic reaction (phản ứng dị ứng), clinical trial (thử nghiệm lâm sàng), bone marrow (tủy xương)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Chăm sóc & sinh lý: general practitioner (bác sĩ đa khoa — GP), bedside manner (tác phong tiếp xúc bệnh nhân), milk teeth (răng sữa), circadian rhythm (nhịp sinh học), digestive system (hệ tiêu hóa), balanced diet (chế độ ăn cân bằng)."
-          },
-          {
             "type": "callout",
             "text": "'Bedside manner' chỉ thái độ, cách giao tiếp ân cần và chuyên nghiệp của bác sĩ đối với người bệnh."
+          },
+          {
+            "type": "image",
+            "file": "page_34.jpg",
+            "src": "images/page_34.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 34/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 34"
+          },
+          {
+            "type": "image",
+            "file": "page_35.jpg",
+            "src": "images/page_35.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 35/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 35"
+          },
+          {
+            "type": "image",
+            "file": "page_36.jpg",
+            "src": "images/page_36.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 36/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 36"
+          },
+          {
+            "type": "image",
+            "file": "page_37.jpg",
+            "src": "images/page_37.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 37/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 37"
           }
-        ]
-      },
-      {
-        "id": "auto_9_1",
-        "code": "9.3",
-        "title": "Nội dung chi tiết — Phần 1",
-        "blocks": [
+        ],
+        "summary": [
+          "Bao phủ trọn vẹn trang 34–37 sách Peter Collin (đầy đủ bài tập gốc).",
+          "Đối chiếu kết quả làm bài với phần Answer Key ở Chương 11 (trang 45–49)."
+        ],
+        "quiz": [
           {
-            "type": "paragraph",
-            "text": "More useful verbs ON THE LEFT there are examples of twelve useful verbs in medicine, on the right there are definitions of the verbs. Read the examples and match the verbs (which are in italics) with the definitions. Then write the infinitive forms into the spaces in the definitions on the right. The first one has been done for you as an example. DEFINITIONS means to pass from one 2 3 4 5 6 7 8 9 EXAMPLES 80% of elderly patients admitted to geriatric units are on medication. The cancer is not responding to drugs. Their diet lacks essential proteins. The doctors saved the little boy from dying of cancer. The end of the broken bone has penetrated the liver. The new heart has performed very well. The patient was transferred to a unit. She fainted when she saw the blood. The surgeon probed the wound with a scalpel. b) g) h) i) j) place to another. into something. means to damage. means to go through or means to make a hole through something. means to investigate the inside of something. means to stop someone from damaged or killed. of something. means not to have enough means to register someone in a hospital. happening. 10 Walking to work every day won't harm you. II The treatment is given to prevent the patient's condition from getting worse. 12 The ulcer perforated the duodenum. means to stop something means to react, to begin to get better because of treatment. means to lose consciousness for a short time. means to do, to work. Extension. Work with a partner and test each other. One partner closes the book, the other asks questions. For example: Tell me a word which means: to pass from one place to another. O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X. 33"
+            "id": "lq_9_8_0",
+            "question": "Từ tiếng Anh nào vừa mang nghĩa 'cơn co giật/động kinh đột ngột', vừa mang nghĩa 'lắp đặt đúng một dụng cụ giả (artificial hand)', lại vừa có nghĩa 'khỏe mạnh'?",
+            "options": [
+              "turn",
+              "fit",
+              "degree",
+              "notice"
+            ],
+            "correctIndex": 1,
+            "explanation": "Theo bài Words with various meanings (tr.11), 'fit' có 4 nghĩa: lắp dụng cụ đúng cách, vừa kích cỡ, khỏe mạnh, và cơn động kinh đột ngột (a fit of epilepsy)."
           },
           {
-            "type": "paragraph",
-            "text": "Good advice THESE SENTENCES ALL give very advice, but they have divided into separate halves. Match the half-sentences in column A with the half-sentences in column B to make twenty sentences which are correct, complete and true. 2. 3. 4. 5. 6. 7. 8. 9. 10. 12. 13. 14. 15. 16. 17. 18. 19. 20. If you do a lot of exercise .. A balanced diet should should A patient in shock should Not taking any exercise is . Reading in bad light can The administration of drugs must . The patient should fast A hard is good You should have your main meal AIDS can be transmitted . Bad IN)sture can . People with fair complexions Surgical instruments must . For patients who have problems with sugar, You should get into the habit of . Babies should . Vitamins help You can obtain most acids A tourniquet should . vital amino burn easily in the sun. cause back pain. you develop strong muscles. swimming every morning IEfore breakfast to keep fit. be against diphtheria. glucose is more easily digestible. be kept out of the reach of children. kept warm and lying down. at midday. from midnight of the night tEfore an operation. to restore strength. for someone with back problems. sterilized before use. supervised by a qualified or nurse. make the eyes ache. provide the protein required by the body. an unhealthy way of living. be used to try and stop the flow of blocxi. by using non-sterile nædles. from your daily diet. Extension. Work with a partner, dictate the sentences to each other. 34 C Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-%-X."
+            "id": "lq_9_8_1",
+            "question": "Từ đơn nào kết nối cả 4 khái niệm sau: 'nagging — threshold — throbbing — relief'?",
+            "options": [
+              "bone",
+              "blood",
+              "muscle",
+              "pain"
+            ],
+            "correctIndex": 3,
+            "explanation": "Cả 4 từ đều đi với 'pain': nagging pain (đau âm ỉ dai dẳng), pain threshold (ngưỡng đau), throbbing pain (đau nhói theo nhịp mạch), pain relief (giảm đau)."
           },
           {
-            "type": "image",
-            "file": "img_030.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_030.jpg"
-          },
-          {
-            "type": "image",
-            "file": "img_032.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_032.jpg"
-          },
-          {
-            "type": "image",
-            "file": "img_034.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_034.jpg"
+            "id": "lq_9_8_2",
+            "question": "Từ đơn nào kết nối cả 4 khái niệm: 'compact — spongy — metacarpal — marrow'?",
+            "options": [
+              "bone",
+              "hormone",
+              "blood",
+              "heart"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cả 4 từ liên quan đến xương (bone): compact bone (xương đặc), spongy bone (xương xốp), metacarpal bone (xương bàn tay), bone marrow (tủy xương)."
           }
         ]
       }
@@ -1155,87 +1295,49 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "10",
-    "order": 10,
-    "label": "Chương 10",
-    "shortLabel": "Ch.10",
+    "partTitle": "Phần IV — Giao tiếp Ô chữ & Đáp án Đầy đủ (Answer Key)",
     "title": "Chữ viết tắt Y khoa & Nguyên tố Hóa học Lâm sàng",
-    "meta": "25 Abbreviations · 20 Chemical Elements & Compounds",
+    "pageRange": "Trang 38–43",
     "sections": [
       {
         "id": "u10_s1",
-        "code": "10.1",
-        "title": "10.1 25 Chữ viết tắt Y khoa Thông dụng (Abbreviations)",
+        "title": "Chữ viết tắt Y khoa & Nguyên tố Hóa học Lâm sàng",
+        "pageRange": "Trang 38–43",
         "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 10: Chữ viết tắt Y khoa & Nguyên tố Hóa học Lâm sàng",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 10: Chữ viết tắt Y khoa & Nguyên tố Hóa học Lâm sàng",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 10: Chữ viết tắt Y khoa & Nguyên tố Hóa học Lâm sàng",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
           {
             "type": "paragraph",
             "text": "Bài Abbreviations (tr.21) tổng hợp 25 viết tắt chuẩn Anh-Mỹ trong cấp cứu, bệnh truyền nhiễm, sản nhi và y tế công cộng."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Cấp cứu & dịch vụ y tế: A&E (Accident & Emergency — khoa Cấp cứu), DOA (Dead On Arrival — tử vong trước khi tới viện), GP (General Practitioner — bác sĩ đa khoa), OTC (Over The Counter — thuốc không kê đơn), PM (Post Mortem — khám nghiệm tử thi), WHO (World Health Organisation)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Bệnh lý & hội chứng: AIDS, HIV, HAV (Hepatitis A Virus), CHD (Coronary Heart Disease), VDH (Valvular Disease of the Heart), D&V (Diarrhoea & Vomiting), PMA (Progressive Muscular Atrophy), PMT (Pre-Menstrual Tension), RSI (Repetitive Strain Injury), SAD (Seasonal Affective Disorder/Depression), SIDS (Sudden Infant Death Syndrome), STD (Sexually Transmitted Disease), TB (Tuberculosis)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Chẩn đoán & chỉ số: BMR (Basal Metabolic Rate), CAT (Computerized Axial Tomography), RQ (Respiratory Quotient), TBI (Total Body Irradiation), UV (Ultraviolet)."
           },
           {
             "type": "callout",
             "text": "Lưu ý: 'OTC' (Over The Counter) chỉ thuốc mua tự do không cần đơn bác sĩ, đối lập với thuốc kê đơn (prescription-only)."
           },
           {
-            "type": "image",
-            "file": "img_035.jpg",
-            "width": 842,
-            "height": 1276,
-            "chapter": "10",
-            "figureCode": "Hình tr.42",
-            "caption": "Communicative crossword 3 sheet A This crossword is not complete: you have only half the words. The other half are on sheet B. Check that yo",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u10_s2",
-        "code": "10.2",
-        "title": "10.2 20 Nguyên tố & Hợp chất Hóa học trong Y học (Chemistry)",
-        "blocks": [
-          {
             "type": "paragraph",
             "text": "Bài Chemistry (tr.28) đối chiếu ký hiệu hóa học với tên tiếng Anh và vai trò sinh học/độc chất/điều trị."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "Vi chất & mô cơ thể: Na (sodium — muối), Ca (calcium — xương và răng), Fe (iron — hồng cầu, gan, trứng), Zn (zinc — nguyên tố vi lượng), S (sulphur — trong amino acid), C (carbon), O (oxygen), H (hydrogen), N (nitrogen — thành phần protein)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Chẩn đoán & điều trị: Ba (barium — thuốc cản quang chụp X-quang), Co (cobalt — đồng vị phóng xạ trị ung thư), Ti (titanium — kim loại nhẹ không ăn mòn làm vật liệu ghép), He (helium — trộn với oxy điều trị hen), Au (gold — hợp chất vàng trị bệnh), N2O (nitrous oxide — khí gây mê), Cl (chlorine — khử khuẩn nước)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Dịch vị & độc chất: HCl (hydrochloric acid — axit dạ dày), HCN (hydrocyanic acid — tạo muối độc xyanua), Pb (lead — kim loại nặng gây ngộ độc), C10H14N2 (nicotine — alkaloid gây nghiện)."
-          },
-          {
             "type": "callout",
             "text": "Nhớ tên tiếng Anh khác ký hiệu Latin: Na = Sodium, Fe = Iron, Pb = Lead, Au = Gold."
-          }
-        ]
-      },
-      {
-        "id": "auto_10_1",
-        "code": "10.3",
-        "title": "Nội dung chi tiết — Phần 1",
-        "blocks": [
+          },
           {
             "type": "paragraph",
             "text": "Communicative crossword 2 sheet A This crossword is not complete: you have only half the words. The other half are on sheet B. Check that you know the words in your crossword. Then work with a partner who has sheet B to complete the two crosswords. Follow these three rules: Speak only in English Don't say the word in the crossword. Don't show your partner the crossword What! S one across? across, dOwn 3 10 T 15 N 19 27 M 38 x 21 A L c 22 M 1 18 A G 16 N N O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
@@ -1250,17 +1352,91 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Communicative crossword 3 sheet B This crossword is not complete: you have only half the words. The other half are on sheet A. Check that you know the words in your crossword. Then work with a partner who has sheet A to complete the two crosswords. Follow these three rules: Speak only in English Don't say the word in the crossword. Don't show your partner the crossword What+s one across? across; down 61 13 17 N c 11 M M 14 18 1 A 16 S 21 B 12 N E 19 1 A A M o R L 15 E 10 N O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X. 41"
+            "text": "Communicative crossword 3 sheet B This crossword is not complete: you have only half the words. The other half are on sheet A. Check that you know the words in your crossword. Then work with a partner who has sheet A to complete the two crosswords. Follow these three rules: Speak only in English Don't say the word in the crossword. Don't show your partner the crossword What+s one across? across; down 61 13 17 N c 11 M M 14 18 1 A 16 S 21 B 12 N E 19 1 R L 15 E 10 N O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X. 41"
           },
           {
             "type": "image",
-            "file": "img_036.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_036.jpg"
+            "file": "page_38.jpg",
+            "src": "images/page_38.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 38/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 38"
           },
           {
             "type": "image",
-            "file": "img_037.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_037.jpg"
+            "file": "page_39.jpg",
+            "src": "images/page_39.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 39/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 39"
+          },
+          {
+            "type": "image",
+            "file": "page_40.jpg",
+            "src": "images/page_40.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 40/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 40"
+          },
+          {
+            "type": "image",
+            "file": "page_41.jpg",
+            "src": "images/page_41.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 41/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 41"
+          },
+          {
+            "type": "image",
+            "file": "page_42.jpg",
+            "src": "images/page_42.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 42/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 42"
+          },
+          {
+            "type": "image",
+            "file": "page_43.jpg",
+            "src": "images/page_43.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 43/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 43"
+          }
+        ],
+        "summary": [
+          "Bao phủ trọn vẹn trang 38–43 sách Peter Collin (đầy đủ bài tập gốc).",
+          "Đối chiếu kết quả làm bài với phần Answer Key ở Chương 11 (trang 45–49)."
+        ],
+        "quiz": [
+          {
+            "id": "lq_10_9_0",
+            "question": "Chất hóa học nào sau đây được dùng làm thuốc cản quang khi chụp X-quang (used as a contrast when taking X-ray photographs)?",
+            "options": [
+              "HCN (Hydrocyanic acid)",
+              "Co (Cobalt)",
+              "Ba (Barium)",
+              "Pb (Lead)"
+            ],
+            "correctIndex": 2,
+            "explanation": "Barium (Ba) dùng làm chất cản quang đường tiêu hóa khi chụp X-quang. Lead (Pb) là chì độc; Cobalt (Co) dùng trong xạ trị ung thư."
+          },
+          {
+            "id": "lq_10_9_1",
+            "question": "Chất khí không màu N2O (nitrous oxide) trong bảng Chemistry có ứng dụng y khoa chính là gì?",
+            "options": [
+              "An acid found in the gastric juices",
+              "A light gas used with oxygen to relieve asthma",
+              "A green gas used to sterilize water",
+              "A colourless gas used in anaesthetics"
+            ],
+            "correctIndex": 3,
+            "explanation": "N2O (nitrous oxide) là khí không màu dùng trong gây mê; khí clo (Cl) dùng tiệt trùng nước; heli (He) dùng với oxy hỗ trợ hen phế quản; HCl là axit dịch vị."
+          },
+          {
+            "id": "lq_10_9_2",
+            "question": "Trong hệ thống y tế Anh, chữ viết tắt 'GP' và 'A&E' lần lượt là viết tắt của cụm từ nào?",
+            "options": [
+              "Geriatric Patient & Anaesthesia and Evaluation",
+              "General Pathology & Admission and Examination",
+              "General Practitioner & Accident and Emergency",
+              "General Physician & Acute and Endoscopy"
+            ],
+            "correctIndex": 2,
+            "explanation": "GP = General Practitioner (bác sĩ đa khoa/gia đình); A&E = Accident & Emergency (Khoa Tai nạn & Cấp cứu)."
           }
         ]
       }
@@ -1268,90 +1444,132 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "11",
-    "order": 11,
-    "label": "Chương 11",
-    "shortLabel": "Ch.11",
+    "partTitle": "Phần IV — Giao tiếp Ô chữ & Đáp án Đầy đủ (Answer Key)",
     "title": "Luyện Trí nhớ qua Đảo chữ (Anagrams) & Ô chữ Giao tiếp",
-    "meta": "Anagrams 1 & 2 · Gap fill crossword · Communicative Crosswords 1–3",
+    "pageRange": "Trang 44–49",
     "sections": [
       {
         "id": "u11_s1",
-        "code": "11.1",
-        "title": "11.1 Anagrams 1 & 2: Củng cố Chính tả Thuật ngữ Y khoa",
+        "title": "Luyện Trí nhớ qua Đảo chữ (Anagrams) & Ô chữ Giao tiếp",
+        "pageRange": "Trang 44–49",
         "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 11: Luyện Trí nhớ qua Đảo chữ (Anagrams) & Ô chữ Giao tiếp",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 11: Luyện Trí nhớ qua Đảo chữ (Anagrams) & Ô chữ Giao tiếp",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "🎯 Hướng dẫn học Chương 11: Luyện Trí nhớ qua Đảo chữ (Anagrams) & Ô chữ Giao tiếp",
+            "text": "Kết hợp đọc phần từ vựng – bài tập đã số hóa bên dưới và nhấn trực tiếp vào từng trang sách scan gốc (có thể phóng to 260%) để làm đầy đủ bài tập và đối chiếu đáp án ở Phần IV."
+          },
           {
             "type": "paragraph",
             "text": "Hai bài Anagrams (tr.12, 25) giúp rèn chính tả chính xác qua việc sắp xếp chữ cái và tìm từ khóa bí ẩn theo chữ cái đầu."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Anagrams 1 (Từ khóa bí ẩn: RADIOGRAPHER): Respiration, Allergy, Daughter, Incision, Operation, Gerontology (lão khoa), Relapse (tái phát), Apparatus (thiết bị), Prescribe, Hospital, Exercise, Resistance."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Anagrams 2 (Từ khóa bí ẩn: CARBOHYDRATE): Cerebrum (đại não), Average, Reaction, Behaviour, Observe, Hiccup (nấc cụt), Yawn (ngáp), Deteriorate (xấu đi), Relaxation, Awake, Theatre (phòng mổ), Efficient."
           },
           {
             "type": "callout",
             "text": "Chú ý chính tả Anh-Anh trong sách Peter Collin: 'tumour', 'haemorrhage', 'oesophagus', 'anaesthetic', 'behaviour', 'theatre', 'paediatrics'."
           },
           {
-            "type": "image",
-            "file": "img_038.jpg",
-            "width": 815,
-            "height": 1297,
-            "chapter": "11",
-            "figureCode": "Hình tr.46",
-            "caption": "How it works 2 Abbreviations 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. The body needs to conserve heat in cold ",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u11_s2",
-        "code": "11.2",
-        "title": "11.2 Ô chữ Điền từ (Gap fill) & Ô chữ Giao tiếp theo Cặp",
-        "blocks": [
-          {
             "type": "paragraph",
             "text": "Gap fill crossword (tr.29) và 3 bộ Communicative Crosswords (tr.36–41) luyện khả năng mô tả định nghĩa và giao tiếp hợp tác giữa hai bác sĩ."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "Từ vựng Gap fill nổi bật: phobia (ám ảnh sợ), carbohydrate/sugar (nguồn năng lượng), splinted (nẹp xương), bled (chảy máu), inhaled (hít phải khói), ENT specialist (bác sĩ Tai Mũi Họng), undernourished (suy dinh dưỡng), appointment (lịch hẹn), sedated (dùng thuốc an thần), inserted (đặt ống thông), anaesthetic, IQ (chỉ số thông minh)."
-          },
-          {
-            "type": "bullet",
-            "level": 1,
-            "text": "Quy tắc Communicative Crossword (tr.2, 36–41): Nhóm A và B giữ một nửa đáp án; chỉ nói tiếng Anh, không được nói thẳng từ trong ô chữ, không cho bạn xem giấy — phải đặt câu hỏi ('What's 1 down?') và mô tả bằng tiếng Anh đơn giản."
-          },
-          {
             "type": "callout",
             "text": "Ví dụ mô tả mẫu: 'It's a sort of doctor who does operations' → 'A surgeon'. Luyện tập cách diễn đạt vòng (paraphrasing) giúp bạn không bao giờ bị bí từ khi giao tiếp quốc tế."
+          },
+          {
+            "type": "image",
+            "file": "page_44.jpg",
+            "src": "images/page_44.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 44/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 44"
+          },
+          {
+            "type": "image",
+            "file": "page_45.jpg",
+            "src": "images/page_45.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 45/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 45"
+          },
+          {
+            "type": "image",
+            "file": "page_46.jpg",
+            "src": "images/page_46.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 46/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 46"
+          },
+          {
+            "type": "image",
+            "file": "page_47.jpg",
+            "src": "images/page_47.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 47/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 47"
+          },
+          {
+            "type": "image",
+            "file": "page_48.jpg",
+            "src": "images/page_48.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 48/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 48"
+          },
+          {
+            "type": "image",
+            "file": "page_49.jpg",
+            "src": "images/page_49.jpg",
+            "caption": "Test Your Vocabulary for Medicine — Trang 49/49 (Nhấn vào ảnh để phóng to làm bài & xem rõ chi tiết)",
+            "pageRef": "Trang 49"
           }
-        ]
-      },
-      {
-        "id": "auto_11_1",
-        "code": "11.3",
-        "title": "Nội dung chi tiết — Phần 1",
-        "blocks": [
+        ],
+        "summary": [
+          "Bao phủ trọn vẹn trang 44–49 sách Peter Collin (đầy đủ bài tập gốc).",
+          "Đối chiếu kết quả làm bài với phần Answer Key ở Chương 11 (trang 45–49)."
+        ],
+        "quiz": [
           {
-            "type": "paragraph",
-            "text": "Answers Adjectives 1 1. safe 2. poisonous 3. compatible 4. inoperable 5. left-handed 6. inborn 7. inadequate 8. inactive 9. sedentary 10. confused 11. motionless 12. hygienic 13. predisposed 14. bitter 15. delicate 16. insanitary 17. highly strung 18. recognized 19. intoxicated 20. hoarse Symptoms & common illnesses - part 1 1. influenza 2. rubella 3. coryza 4. varicella 5. rubeola 6. infectious parotitis 7. pertussis 8. allergic rhinitis Symptoms & common illnesses - part 2 Exercise 1 Part of the body 1 How it works 1 20K 1. 2. 3. 4. 5. 6. 7. 8. Chickenpox is the same as varicella A cold is the same as coryza The flu is the same as influenza German measles is the same as rubella Hay fever is the same as allergic rhinitis Measles is the same as rubeola Mumps is the same as infectious parotitis Whooping cough is the same as pertussis Exercise 2 1. hay fever 2. German measles 3. whcRVing cough 4. influenza 5. mumps 6. chickenpox Diagnosis 1. epilepsy 2. gangrene 3. cataracts 4. Parkinson's disease 5. tuberculosis 6. cystic fibrosis 7. cholera 8. diphtheria 9. cerebral palsy 10. AIDS 11. gastroenteritis Talking about patients - nouns 1. intolerance 2. paroxysm 3. overdose 4. surgery 5. programme 6. recurrence 7. tendency 8. examination 9. injection 10. exercise 11. ambulance 12. intake 13. biopsy 14. consent 15. whisper 16. effort 17. excess 18. accident 19. vaccination 20. rash Pronunciation - word stress 1 Group A hospital regular exercise alcohol minimum haemmorrhage operate serious theatre painkillers positive medical history Group B admitted improvement condition develop injection equipment allergic reaction prescription infection opinion Group C recommend reassure incomplete 42 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. The autonomic nervous system functions independently of the conscious will. Aspirin inhibits the clotting of blood. Bacteria can mutate suddenly and become increasingly able to infect. The bones are joined by a cartilage. The blood vessel is a narrow channel which takes blood to the tissues. The pituitary gland stimulates the secretion of hormones by the adrenal gland. The tip of the femur fits into a s-xket in the pelvis. The arteries provide a continuous supply Of to the oxygenated tissues. Bile circulates from the liver to the intestines via the bile ducts. The colon is divided into four distinct sections. The chest expands as the person breathes in. In holocrine glands the cells disintegrate as they secrete. The prostate tends to enlarge as a man grows older. Impulses are transmitted along the neural pathways. Ultrasound scanning provides a picture of the ovary and the eggs inside it."
+            "id": "lq_11_10_0",
+            "question": "Trong bài Anagrams 1 (tr.12), từ nào có nghĩa là 'sự tái phát nặng lên sau khi đã thuyên giảm' (becoming worse after becoming better) từ các chữ cái 'AEELPRS'?",
+            "options": [
+              "Relapse",
+              "Apparatus",
+              "Respiration",
+              "Gerontology"
+            ],
+            "correctIndex": 0,
+            "explanation": "AEELPRS sắp xếp thành 'Relapse' (tái phát bệnh)."
           },
           {
-            "type": "image",
-            "file": "img_039.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_039.jpg"
+            "id": "lq_11_10_1",
+            "question": "Trong bài Anagrams 2 (tr.25), 'spasm causing sudden inhalation followed by closure of the glottis' (co thắt hít vào đột ngột kèm đóng thanh môn) từ 'CCHIPU' là từ nào?",
+            "options": [
+              "Hiccup",
+              "Yawn",
+              "Awake",
+              "Cerebrum"
+            ],
+            "correctIndex": 0,
+            "explanation": "CCHIPU sắp xếp thành 'Hiccup' (nấc cụt) — định nghĩa y khoa chuẩn là co thắt cơ hoành gây hít vào đột ngột và đóng thanh môn."
           },
           {
-            "type": "image",
-            "file": "img_040.jpg",
-            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_040.jpg"
+            "id": "lq_v_11_10_2",
+            "question": "Trong bài \"Luyện Trí nhớ qua Đảo chữ (Anagrams) & Ô chữ Giao tiếp\", thuật ngữ tiếng Anh \"paroxysm\" có nghĩa tiếng Việt chuẩn là gì?",
+            "options": [
+              "cơn kịch phát (ví dụ: cơn ho dữ dội)",
+              "viêm mũi dị ứng (sốt cỏ khô)",
+              "bệnh thủy đậu",
+              "bệnh sởi"
+            ],
+            "correctIndex": 0,
+            "explanation": "\"paroxysm\" nghĩa là: cơn kịch phát (ví dụ: cơn ho dữ dội)."
           }
         ]
       }
