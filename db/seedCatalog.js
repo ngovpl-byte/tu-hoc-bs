@@ -109,7 +109,7 @@ const SPECIALTIES = [
     name: 'Tiếng Anh Bác sĩ',
     slug: 'tieng-anh-y-khoa',
     accent: '#4f46e5',
-    hero_subtitle: 'Tiếng Anh chuyên ngành cho Bác sĩ: Giao tiếp lâm sàng (Gross & Baumgart) và Luyện Từ vựng Y khoa (Peter Collin).',
+    hero_subtitle: 'Tiếng Anh chuyên ngành cho Bác sĩ: Giao tiếp lâm sàng (Gross & Baumgart), Oxford Medicine 1, Từ vựng Y khoa (Peter Collin) và Giáo trình ĐH Y Dược TP.HCM (UMP HCMC).',
     description: 'Rèn luyện tiếng Anh chuyên ngành, từ vựng lâm sàng, hỏi bệnh sử và trình bày ca bệnh bằng tiếng Anh.',
     sort_order: 14
   },
@@ -1917,6 +1917,27 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 30000,
     sort_order: 84
+  },
+  {
+    slug: 'english-in-medicine-ump-hcmc',
+    category_slug: 'tieng-anh-y-khoa',
+    title: 'Tiếng Anh Chuyên ngành Y khoa ĐH Y Dược TP.HCM (UMP HCMC)',
+    short_title: 'English in Medicine (UMP HCMC)',
+    subtitle: 'English in Medicine for Medical Specialists — 16 chương Giải phẫu – Sinh lý hệ cơ quan & Thuật ngữ Y khoa',
+    badge: 'Tiếng Anh Bác sĩ · UMP HCMC',
+    accent: '#4f46e5',
+    level: 'co-ban',
+    stats: '16 chương · 49 slide · 148 MCQ · 32 Spot Test · 16 Tự luận · 480 Flashcards · 59 ảnh',
+    description: 'Giáo trình Tiếng Anh Y khoa chuẩn ĐH Y Dược TP.HCM (English in Medicine for Medical Specialists, 2015) bản song ngữ Anh–Việt bám sát 100% sách gốc: 15 chương Giải phẫu – Sinh lý các hệ cơ quan, Word Bank, Comprehension Check và Chương 16 Thuật ngữ Y khoa (A–M).',
+    highlights: [
+      'Đủ 16 chương (58 bài học) song ngữ Anh–Việt bám sát 100% nội dung, bảng biểu & bài tập sách gốc',
+      '148 câu MCQ chuẩn hóa từ Comprehension Check / Chapter Review + 32 Spot Test hình ảnh giải phẫu',
+      '49 Slide tóm tắt, 16 Tự luận Rubric 10 điểm và 480 Flashcards thuật ngữ – gốc từ y khoa'
+    ],
+    keywords: 'english in medicine for medical specialists ump hcmc dai hoc y duoc tphcm tieng anh y khoa giai phau sinh ly thuat ngu',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 85
   }
 ];
 

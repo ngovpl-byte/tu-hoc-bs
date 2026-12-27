@@ -14,6 +14,7 @@ ENGLISH_APPS = {
     "medical-english-gross-baumgart",
     "test-your-vocabulary-medicine-collin",
     "oxford-english-medicine-1-mccarter",
+    "english-in-medicine-ump-hcmc",
 }
 
 DATA_VARS = [
