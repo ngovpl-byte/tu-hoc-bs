@@ -1,1 +1,172 @@
-window.IMAGE_QUIZ_DATA = [{"id": "spot_1", "chapter": "1", "imageFile": "img_002.jpg", "originalFigureCode": "Hình tr.22", "pageRef": "tr.22", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.22) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "Bệnh hồng ban và mỹ phẩm 13", "options": ["Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Móng & Bệnh móng", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Mỹ phẩm Cơ thể: Khô da tay, Khử mùi, Nâu da, Cellulite & Rạn da", "Minh họa thực hành thuộc chuyên đề Sinh lý Lớp sừng & Sản phẩm OTC cho Mụn trứng cá — Benzoyl peroxide 2,5% dạng hạt nhỏ có hiệu quả tương đương 5–10% như", "Biến chứng cấp tính đặc trưng thuộc nhóm Môi & Mắt"], "correctIndex": 2, "explanation": "Hình ảnh thuộc chuyên đề Sinh lý Lớp sừng & Sản phẩm OTC cho Mụn trứng cá (tr.22). Điểm cốt lõi: Benzoyl peroxide 2,5% dạng hạt nhỏ có hiệu quả tương đương 5–10% nhưng ít kích ứng hơn và không gây kháng thuốc C. acnes; axit salicylic tan trong dầu nên thâm nhập lỗ chân lông tốt hơn glycolic acid.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Lớp sừng & Mụn OTC là gì?", "followUpAnswer": "Benzoyl peroxide 2,5% dạng hạt nhỏ có hiệu quả tương đương 5–10% nhưng ít kích ứng hơn và không gây kháng thuốc C. acnes; axit salicylic tan trong dầu nên thâm nhập lỗ chân lông tốt hơn glycolic acid."}, {"id": "spot_2", "chapter": "1", "imageFile": "img_003.jpg", "originalFigureCode": "Hình tr.32", "pageRef": "tr.32", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.32) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "23 Kem dưỡng ẩm da mặt và bệnh chàm", "options": ["Minh họa kỹ thuật đặc hiệu cho chuyên đề Tóc: Dầu gội, Uốn-Duỗi-Nhuộm, Cạo râu-Tẩy lông & Rụng tóc", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Thành phần & Bảo quản", "Biến chứng cấp tính đặc trưng thuộc nhóm Lão hóa & Dược mỹ phẩm", "Minh họa thực hành thuộc chuyên đề Sinh lý Lớp sừng & Sản phẩm OTC cho Mụn trứng cá — Benzoyl peroxide 2,5% dạng hạt nhỏ có hiệu quả tương đương 5–10% như"], "correctIndex": 3, "explanation": "Hình ảnh thuộc chuyên đề Sinh lý Lớp sừng & Sản phẩm OTC cho Mụn trứng cá (tr.32). Điểm cốt lõi: Benzoyl peroxide 2,5% dạng hạt nhỏ có hiệu quả tương đương 5–10% nhưng ít kích ứng hơn và không gây kháng thuốc C. acnes; axit salicylic tan trong dầu nên thâm nhập lỗ chân lông tốt hơn glycolic acid.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Lớp sừng & Mụn OTC là gì?", "followUpAnswer": "Benzoyl peroxide 2,5% dạng hạt nhỏ có hiệu quả tương đương 5–10% nhưng ít kích ứng hơn và không gây kháng thuốc C. acnes; axit salicylic tan trong dầu nên thâm nhập lỗ chân lông tốt hơn glycolic acid."}, {"id": "spot_3", "chapter": "1", "imageFile": "img_004.jpg", "originalFigureCode": "Hình tr.37", "pageRef": "tr.37", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.37) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "Các sản phẩm phải được lựa chọn cẩn thận dựa trên việc sử dụng các thành phần ít có khả năng gây hại cho hàng rào bảo vệ da, gây ra phản ứng cảm giác khó chịu hoặc làm thay đổi cấu", "options": ["Minh họa kỹ thuật đặc hiệu cho chuyên đề Thành phần Mỹ phẩm: Chất bảo quản, Chất tạo màu & Hương liệu", "Biến chứng cấp tính đặc trưng thuộc nhóm Rosacea, Chàm & Dị ứng", "Minh họa thực hành thuộc chuyên đề Sinh lý Lớp sừng & Sản phẩm OTC cho Mụn trứng cá — Benzoyl peroxide 2,5% dạng hạt nhỏ có hiệu quả tương đương 5–10% như", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Chăm sóc cơ thể"], "correctIndex": 2, "explanation": "Hình ảnh thuộc chuyên đề Sinh lý Lớp sừng & Sản phẩm OTC cho Mụn trứng cá (tr.37). Điểm cốt lõi: Benzoyl peroxide 2,5% dạng hạt nhỏ có hiệu quả tương đương 5–10% nhưng ít kích ứng hơn và không gây kháng thuốc C. acnes; axit salicylic tan trong dầu nên thâm nhập lỗ chân lông tốt hơn glycolic acid.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Lớp sừng & Mụn OTC là gì?", "followUpAnswer": "Benzoyl peroxide 2,5% dạng hạt nhỏ có hiệu quả tương đương 5–10% nhưng ít kích ứng hơn và không gây kháng thuốc C. acnes; axit salicylic tan trong dầu nên thâm nhập lỗ chân lông tốt hơn glycolic acid."}, {"id": "spot_4", "chapter": "2", "imageFile": "img_006.jpg", "originalFigureCode": "Hình tr.47", "pageRef": "tr.47", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.47) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "38 Mỹ phẩm trong Da liễu", "options": ["Biến chứng cấp tính đặc trưng thuộc nhóm Chống nắng", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Mỹ phẩm & Xử trí Vấn đề về Móng tay, Móng chân", "Minh họa thực hành thuộc chuyên đề Trứng cá đỏ, Chàm, Da nhạy cảm & Viêm da Tiếp xúc — Bệnh nhân rosacea bị khô căng ngay sau rửa mặt nhưng đổ dầu lại sau ", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Môi & Mắt"], "correctIndex": 2, "explanation": "Hình ảnh thuộc chuyên đề Trứng cá đỏ, Chàm, Da nhạy cảm & Viêm da Tiếp xúc (tr.47). Điểm cốt lõi: Bệnh nhân rosacea bị khô căng ngay sau rửa mặt nhưng đổ dầu lại sau 2–4 giờ là do làm sạch quá mức phá hủy lipid gian bào; không trang điểm lên vùng da đang viêm da cấp.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Rosacea, Chàm & Dị ứng là gì?", "followUpAnswer": "Bệnh nhân rosacea bị khô căng ngay sau rửa mặt nhưng đổ dầu lại sau 2–4 giờ là do làm sạch quá mức phá hủy lipid gian bào; không trang điểm lên vùng da đang viêm da cấp."}, {"id": "spot_5", "chapter": "2", "imageFile": "img_008.jpg", "originalFigureCode": "Hình tr.59", "pageRef": "tr.59", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.59) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "Một loại kem nền che phủ khuyết điểm trên da mặt, giúp che giấu các bất thường về sắc tố da, có thể dễ dàng được thoa từ một tuýp lăn. | Mỹ phẩm che khuyết điểm | Có rất nhiều công", "options": ["Biến chứng cấp tính đặc trưng thuộc nhóm Chăm sóc cơ thể", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Tóc: Dầu gội, Uốn-Duỗi-Nhuộm, Cạo râu-Tẩy lông & Rụng tóc", "Minh họa thực hành thuộc chuyên đề Trứng cá đỏ, Chàm, Da nhạy cảm & Viêm da Tiếp xúc — Bệnh nhân rosacea bị khô căng ngay sau rửa mặt nhưng đổ dầu lại sau ", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Chống nắng"], "correctIndex": 2, "explanation": "Hình ảnh thuộc chuyên đề Trứng cá đỏ, Chàm, Da nhạy cảm & Viêm da Tiếp xúc (tr.59). Điểm cốt lõi: Bệnh nhân rosacea bị khô căng ngay sau rửa mặt nhưng đổ dầu lại sau 2–4 giờ là do làm sạch quá mức phá hủy lipid gian bào; không trang điểm lên vùng da đang viêm da cấp.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Rosacea, Chàm & Dị ứng là gì?", "followUpAnswer": "Bệnh nhân rosacea bị khô căng ngay sau rửa mặt nhưng đổ dầu lại sau 2–4 giờ là do làm sạch quá mức phá hủy lipid gian bào; không trang điểm lên vùng da đang viêm da cấp."}, {"id": "spot_6", "chapter": "2", "imageFile": "img_009.jpg", "originalFigureCode": "Hình tr.63", "pageRef": "tr.63", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.63) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "54 Mỹ phẩm trong Da liễu", "options": ["Minh họa thực hành thuộc chuyên đề Trứng cá đỏ, Chàm, Da nhạy cảm & Viêm da Tiếp xúc — Bệnh nhân rosacea bị khô căng ngay sau rửa mặt nhưng đổ dầu lại sau ", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Sắc tố & Che khuyết điểm", "Biến chứng cấp tính đặc trưng thuộc nhóm Tóc & Rụng tóc", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Mỹ phẩm Cơ thể: Khô da tay, Khử mùi, Nâu da, Cellulite & Rạn da"], "correctIndex": 0, "explanation": "Hình ảnh thuộc chuyên đề Trứng cá đỏ, Chàm, Da nhạy cảm & Viêm da Tiếp xúc (tr.63). Điểm cốt lõi: Bệnh nhân rosacea bị khô căng ngay sau rửa mặt nhưng đổ dầu lại sau 2–4 giờ là do làm sạch quá mức phá hủy lipid gian bào; không trang điểm lên vùng da đang viêm da cấp.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Rosacea, Chàm & Dị ứng là gì?", "followUpAnswer": "Bệnh nhân rosacea bị khô căng ngay sau rửa mặt nhưng đổ dầu lại sau 2–4 giờ là do làm sạch quá mức phá hủy lipid gian bào; không trang điểm lên vùng da đang viêm da cấp."}, {"id": "spot_7", "chapter": "3", "imageFile": "img_010.jpg", "originalFigureCode": "Hình tr.74", "pageRef": "tr.74", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.74) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "65 Bảo vệ da mặt khỏi tác hại của ánh nắng mặt trời", "options": ["Minh họa thực hành thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa — Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Bảo vệ Da khỏi Ánh nắng Mặt trời (Sunscreens)", "Biến chứng cấp tính đặc trưng thuộc nhóm Tóc & Rụng tóc", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Chăm sóc cơ thể"], "correctIndex": 0, "explanation": "Hình ảnh thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa (tr.74). Điểm cốt lõi: Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Lão hóa & Dược mỹ phẩm là gì?", "followUpAnswer": "Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8."}, {"id": "spot_8", "chapter": "3", "imageFile": "img_011.jpg", "originalFigureCode": "Hình tr.80", "pageRef": "tr.80", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.80) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "Có sắc tố Sương giá Trong suốt Không thể xóa nhòa Bút kẻ môi Chì kẻ môi Kem dưỡng môi và son bóng dạng hũ Chất làm kín môi Son dưỡng môi | Mờ Ánh ngọc trai Sáng bóng Mờ Ánh ngọc tr", "options": ["Biến chứng cấp tính đặc trưng thuộc nhóm Thành phần & Bảo quản", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Môi & Mắt", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Che khuyết điểm, Làn da Màu & Điều trị Sắc tố OTC", "Minh họa thực hành thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa — Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng"], "correctIndex": 3, "explanation": "Hình ảnh thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa (tr.80). Điểm cốt lõi: Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Lão hóa & Dược mỹ phẩm là gì?", "followUpAnswer": "Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8."}, {"id": "spot_9", "chapter": "3", "imageFile": "img_012.jpg", "originalFigureCode": "Hình tr.82", "pageRef": "tr.82", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.82) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "Các thỏi son môi polymer với nhiều màu sắc khác nhau, đồng thời cũng chứa chất tạo màu môi. | Cọ vát được sử dụng để thoa đều sản phẩm son môi polymer màu lên môi. | Một đường viền", "options": ["Biến chứng cấp tính đặc trưng thuộc nhóm Sắc tố & Che khuyết điểm", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Mỹ phẩm & Xử trí Vấn đề về Móng tay, Móng chân", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Môi & Mắt", "Minh họa thực hành thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa — Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng"], "correctIndex": 3, "explanation": "Hình ảnh thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa (tr.82). Điểm cốt lõi: Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Lão hóa & Dược mỹ phẩm là gì?", "followUpAnswer": "Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8."}, {"id": "spot_10", "chapter": "3", "imageFile": "img_013.jpg", "originalFigureCode": "Hình tr.88", "pageRef": "tr.88", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.88) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "Kết cấu bề mặt của phấn mắt có thể rất đa dạng, từ mờ đến bóng ngọc trai hoặc óng ánh. Titanium dioxide (TiO2) được sử dụng trong phấn mắt có lớp phủ mờ (màu pastel) để cải thiện đ", "options": ["Biến chứng cấp tính đặc trưng thuộc nhóm Chăm sóc cơ thể", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Móng & Bệnh móng", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Bảo vệ Da khỏi Ánh nắng Mặt trời (Sunscreens)", "Minh họa thực hành thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa — Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng"], "correctIndex": 3, "explanation": "Hình ảnh thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa (tr.88). Điểm cốt lõi: Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Lão hóa & Dược mỹ phẩm là gì?", "followUpAnswer": "Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8."}, {"id": "spot_11", "chapter": "3", "imageFile": "img_015.jpg", "originalFigureCode": "Hình tr.91", "pageRef": "tr.91", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.91) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "82 Mỹ phẩm trong Da liễu", "options": ["Biến chứng cấp tính đặc trưng thuộc nhóm Móng & Bệnh móng", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Sắc tố & Che khuyết điểm", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Sinh lý Lớp sừng & Sản phẩm OTC cho Mụn trứng cá", "Minh họa thực hành thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa — Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng"], "correctIndex": 3, "explanation": "Hình ảnh thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa (tr.91). Điểm cốt lõi: Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Lão hóa & Dược mỹ phẩm là gì?", "followUpAnswer": "Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8."}, {"id": "spot_12", "chapter": "3", "imageFile": "img_016.jpg", "originalFigureCode": "Hình tr.95", "pageRef": "tr.95", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.95) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "Kẻ mắt giúp định hình đường viền mắt. Nó được kẻ ngay bên ngoài và đôi khi bên trong đường chân mi. Màu sắc và vị trí kẻ mắt được quyết định bởi xu hướng thời trang. Vào những năm ", "options": ["Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Chống nắng", "Minh họa thực hành thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa — Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng", "Biến chứng cấp tính đặc trưng thuộc nhóm Tóc & Rụng tóc", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Mỹ phẩm Cơ thể: Khô da tay, Khử mùi, Nâu da, Cellulite & Rạn da"], "correctIndex": 1, "explanation": "Hình ảnh thuộc chuyên đề Làn da Lão hóa & Dược mỹ phẩm Chống lão hóa (tr.95). Điểm cốt lõi: Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Lão hóa & Dược mỹ phẩm là gì?", "followUpAnswer": "Retinol không kê đơn có khả năng thấm qua da cao hơn tretinoin nhưng hiệu lực sinh học thấp hơn ~20 lần; độ pH lý tưởng của AHA dùng cho da mặt là 2,8–4,8."}, {"id": "spot_13", "chapter": "4", "imageFile": "img_017.jpg", "originalFigureCode": "Hình tr.100", "pageRef": "tr.100", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.100) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "Phẫu thuật chỉnh hình lông mày Cấu trúc lông mày có thể bất thường do dị tật bẩm sinh, phẫu thuật hoặc rụng lông do các bệnh như rụng tóc toàn thân, suy giáp, bệnh phong, sẹo do ch", "options": ["Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Lớp sừng & Mụn OTC", "Minh họa thực hành thuộc chuyên đề Che khuyết điểm, Làn da Màu & Điều trị Sắc tố OTC — Da người Mỹ gốc Phi có lớp sừng ~20 lớp tế bào (so với 16 lớp ở ngườ", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Mỹ phẩm & Xử trí Vấn đề về Móng tay, Móng chân", "Biến chứng cấp tính đặc trưng thuộc nhóm Chăm sóc cơ thể"], "correctIndex": 1, "explanation": "Hình ảnh thuộc chuyên đề Che khuyết điểm, Làn da Màu & Điều trị Sắc tố OTC (tr.100). Điểm cốt lõi: Da người Mỹ gốc Phi có lớp sừng ~20 lớp tế bào (so với 16 lớp ở người da trắng), tốc độ bong tróc gấp 2,5 lần nhưng hàm lượng ceramide thấp hơn.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Sắc tố & Che khuyết điểm là gì?", "followUpAnswer": "Da người Mỹ gốc Phi có lớp sừng ~20 lớp tế bào (so với 16 lớp ở người da trắng), tốc độ bong tróc gấp 2,5 lần nhưng hàm lượng ceramide thấp hơn."}, {"id": "spot_14", "chapter": "4", "imageFile": "img_018.jpg", "originalFigureCode": "Hình tr.104", "pageRef": "tr.104", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.104) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "Ngoài ra, bệnh nhân có thể cần thay đổi lựa chọn màu kem nền trong giai đoạn hậu phẫu ngay lập tức. Màu kem nền có thể cần có thêm sắc đỏ. Hầu hết bệnh nhân có thể quay lại sử dụng", "options": ["Minh họa kỹ thuật đặc hiệu cho chuyên đề Mỹ phẩm & Xử trí Vấn đề về Móng tay, Móng chân", "Minh họa thực hành thuộc chuyên đề Che khuyết điểm, Làn da Màu & Điều trị Sắc tố OTC — Da người Mỹ gốc Phi có lớp sừng ~20 lớp tế bào (so với 16 lớp ở ngườ", "Biến chứng cấp tính đặc trưng thuộc nhóm Lão hóa & Dược mỹ phẩm", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Lớp sừng & Mụn OTC"], "correctIndex": 1, "explanation": "Hình ảnh thuộc chuyên đề Che khuyết điểm, Làn da Màu & Điều trị Sắc tố OTC (tr.104). Điểm cốt lõi: Da người Mỹ gốc Phi có lớp sừng ~20 lớp tế bào (so với 16 lớp ở người da trắng), tốc độ bong tróc gấp 2,5 lần nhưng hàm lượng ceramide thấp hơn.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Sắc tố & Che khuyết điểm là gì?", "followUpAnswer": "Da người Mỹ gốc Phi có lớp sừng ~20 lớp tế bào (so với 16 lớp ở người da trắng), tốc độ bong tróc gấp 2,5 lần nhưng hàm lượng ceramide thấp hơn."}, {"id": "spot_15", "chapter": "4", "imageFile": "img_019.jpg", "originalFigureCode": "Hình tr.109", "pageRef": "tr.109", "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.109) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?", "morphologicalClues": "100 Mỹ phẩm trong Da liễu", "options": ["Biến chứng cấp tính đặc trưng thuộc nhóm Thành phần & Bảo quản", "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Chăm sóc cơ thể", "Minh họa thực hành thuộc chuyên đề Che khuyết điểm, Làn da Màu & Điều trị Sắc tố OTC — Da người Mỹ gốc Phi có lớp sừng ~20 lớp tế bào (so với 16 lớp ở ngườ", "Minh họa kỹ thuật đặc hiệu cho chuyên đề Tóc: Dầu gội, Uốn-Duỗi-Nhuộm, Cạo râu-Tẩy lông & Rụng tóc"], "correctIndex": 2, "explanation": "Hình ảnh thuộc chuyên đề Che khuyết điểm, Làn da Màu & Điều trị Sắc tố OTC (tr.109). Điểm cốt lõi: Da người Mỹ gốc Phi có lớp sừng ~20 lớp tế bào (so với 16 lớp ở người da trắng), tốc độ bong tróc gấp 2,5 lần nhưng hàm lượng ceramide thấp hơn.", "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Sắc tố & Che khuyết điểm là gì?", "followUpAnswer": "Da người Mỹ gốc Phi có lớp sừng ~20 lớp tế bào (so với 16 lớp ở người da trắng), tốc độ bong tróc gấp 2,5 lần nhưng hàm lượng ceramide thấp hơn."}];
+window.IMAGE_QUIZ_DATA = [
+  {
+    "id": "spot_1",
+    "chapter": "4",
+    "imageFile": "img_006.jpg",
+    "originalFigureCode": "Ch.4",
+    "clinicalStem": "Quan sát thao tác thoa kem nền che khuyết điểm dạng thỏi (stick foundation) trực tiếp lên vùng má.",
+    "question": "Ưu điểm lâm sàng chính của kem che khuyết điểm dạng thỏi giàu sắc tố trong da liễu thẩm mỹ?",
+    "morphologicalClues": "Kết cấu đặc, độ che phủ cao phù hợp che sẹo, bớt sắc tố hoặc ban đỏ sau thủ thuật.",
+    "options": [
+      "Độ che phủ cao giúp ngụy trang hiệu quả bớt sắc tố, vitiligo và hồng ban sau thủ thuật",
+      "Chỉ dùng được cho da nhờn mụn nang",
+      "Thay thế hoàn toàn thuốc kháng sinh",
+      "Chứa acid mạnh làm bong tróc sâu trung bì lưới"
+    ],
+    "correctIndex": 0,
+    "explanation": "Foundation dạng thỏi (stick) có hàm lượng pigment cao giúp che phủ khuyết điểm da hiệu quả."
+  },
+  {
+    "id": "spot_2",
+    "chapter": "5",
+    "imageFile": "img_018.jpg",
+    "originalFigureCode": "Ch.5",
+    "clinicalStem": "Quan sát sản phẩm chống nắng phổ rộng SPF 55 trên hình.",
+    "question": "Chỉ số SPF 55 chủ yếu đo lường khả năng bảo vệ da khỏi loại tia nào?",
+    "morphologicalClues": "Nhãn sản phẩm ghi rõ SPF 55 — bảo vệ quang phổ rộng (Broad Spectrum).",
+    "options": [
+      "Chỉ ánh sáng đèn huỳnh quang",
+      "Chỉ tia hồng ngoại xa",
+      "Tia UVB (gây cháy nắng) — cần thêm màng lọc UVA để bảo vệ phổ rộng",
+      "Tia X chẩn đoán"
+    ],
+    "correctIndex": 2,
+    "explanation": "SPF đánh giá chủ yếu khả năng bảo vệ khỏi UVB; nhãn Broad Spectrum xác nhận có bảo vệ UVA."
+  },
+  {
+    "id": "spot_3",
+    "chapter": "6",
+    "imageFile": "img_009.jpg",
+    "originalFigureCode": "Ch.6",
+    "clinicalStem": "Quan sát sản phẩm son môi có sắc tố đỏ đậm.",
+    "question": "Thành phần nào trong son môi màu đậm/lâu trôi là nguyên nhân thường gặp gây viêm môi tiếp xúc dị ứng?",
+    "morphologicalClues": "Hàm lượng chất tạo màu, hương liệu và chất bảo quản cao trên vùng bán niêm mạc môi mỏng.",
+    "options": [
+      "Thuốc nhuộm/chất tạo màu (như eosin/D&C), hương liệu và lanolin/chất bảo quản",
+      "Oxy tự nhiên trong không khí",
+      "Nước cất tinh khiết",
+      "Vaseline tinh khiết 100%"
+    ],
+    "correctIndex": 0,
+    "explanation": "Môi có lớp sừng mỏng nên rất dễ nhạy cảm với chất tạo màu, hương liệu và chất bảo quản trong son."
+  },
+  {
+    "id": "spot_4",
+    "chapter": "6",
+    "imageFile": "img_010.jpg",
+    "originalFigureCode": "Ch.6",
+    "clinicalStem": "Ảnh minh họa thao tác thoa son môi trên vùng môi trên.",
+    "question": "Lưu ý phòng ngừa khi bệnh nhân có tiền sử viêm môi cơ địa hoặc kích ứng mỹ phẩm?",
+    "morphologicalClues": "Thoa lặp lại nhiều lần trong ngày làm tăng tích tụ dị nguyên tiếp xúc.",
+    "options": [
+      "Ưu tiên son ít màu/không hương liệu, có dưỡng ẩm và test áp (patch test) khi nghi dị ứng",
+      "Không bao giờ tẩy trang môi",
+      "Bôi cồn 70° lên môi trước khi đánh son",
+      "Chỉ dùng son lì lâu trôi suốt 24 giờ"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hạn chế hương liệu/chất tạo màu đậm và dưỡng ẩm bảo vệ hàng rào môi giúp giảm viêm môi tái phát."
+  },
+  {
+    "id": "spot_5",
+    "chapter": "6",
+    "imageFile": "img_011.jpg",
+    "originalFigureCode": "Ch.6",
+    "clinicalStem": "Quan sát hộp phấn mắt kèm cọ trang điểm.",
+    "question": "Vì sao vùng mi mắt là vị trí nhạy cảm nhất với viêm da tiếp xúc dị ứng do mỹ phẩm?",
+    "morphologicalClues": "Da mi mắt mỏng nhất cơ thể, dễ thấm dị nguyên và thường xuyên bị cọ xát.",
+    "options": [
+      "Da mi mắt rất mỏng, dễ thấm dị nguyên từ cả phấn mắt, chì kẻ lẫn sơn móng tay chạm vào",
+      "Chỉ do thiếu vitamin D",
+      "Da mi mắt dày hơn lòng bàn chân",
+      "Mi mắt không có hệ miễn dịch"
+    ],
+    "correctIndex": 0,
+    "explanation": "Viêm da mi mắt rất hay gặp trong lâm sàng, có thể do mỹ phẩm mắt trực tiếp hoặc dị nguyên từ móng tay."
+  },
+  {
+    "id": "spot_6",
+    "chapter": "6",
+    "imageFile": "img_013.jpg",
+    "originalFigureCode": "Ch.6",
+    "clinicalStem": "Quan sát đầu bút chì kẻ viền mắt (eyeliner pencil).",
+    "question": "Nguy cơ vệ sinh chính khi dùng chung bút kẻ viền mắt sát bờ mi?",
+    "morphologicalClues": "Đầu chì tiếp xúc trực tiếp bờ mi và màng phim nước mắt.",
+    "options": [
+      "Gây mất sắc tố vĩnh viễn toàn thân",
+      "Làm gãy xương hốc mắt",
+      "Không có bất kỳ nguy cơ nào",
+      "Lây nhiễm vi khuẩn/virus (như viêm kết mạc, lẹo mắt) và tắc nghẽn tuyến bờ mi"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vệ sinh/gọt đầu chì định kỳ và không dùng chung mỹ phẩm mắt giúp phòng nhiễm khuẩn kết mạc – bờ mi."
+  },
+  {
+    "id": "spot_7",
+    "chapter": "8",
+    "imageFile": "img_019.jpg",
+    "originalFigureCode": "Ch.8",
+    "clinicalStem": "Quan sát sơ đồ giải phẫu mô mỡ dưới da và các vách xơ liên kết (septae) gây hình ảnh lồi lõm cellulite.",
+    "question": "Cấu trúc giải phẫu chính tạo nên các vết lõm sần vỏ cam đặc trưng của cellulite ở nữ giới?",
+    "morphologicalClues": "Các vách xơ thẳng đứng kéo bề mặt da xuống trong khi các tiểu thùy mỡ phồng lên.",
+    "options": [
+      "Sự thiếu hụt hoàn toàn mô mỡ dưới da",
+      "Tích tụ sỏi canxi trong lớp sừng",
+      "Sự phồng lên của tiểu thùy mỡ giữa các vách xơ liên kết thẳng đứng kéo lõm da",
+      "Nhiễm nấm sợi dưới da"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cấu trúc vách xơ vuông góc ở nữ giới khiến mô mỡ dễ đội lên tạo bề mặt lồi lõm đặc trưng."
+  },
+  {
+    "id": "spot_8",
+    "chapter": "9",
+    "imageFile": "img_020.jpg",
+    "originalFigureCode": "Ch.9",
+    "clinicalStem": "Quan sát ảnh kính hiển vi điện tử quét (SEM) thân tóc hư tổn với lớp biểu bì (cuticle) bong tróc.",
+    "question": "Vai trò chính của dầu xả (conditioner) trên thân tóc có lớp cuticle hư tổn như hình?",
+    "morphologicalClues": "Các vảy cuticle mở xòe làm tăng ma sát, rối tóc và gãy rụng cơ học.",
+    "options": [
+      "Thay đổi hoàn toàn cấu trúc DNA sợi tóc",
+      "Làm phẳng lớp cuticle, giảm tĩnh điện, giảm ma sát chải tóc và hạn chế gãy thân tóc",
+      "Tẩy trắng lõi tóc",
+      "Mọc lại nang tóc đã xơ hóa vĩnh viễn"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dầu xả bao phủ bề mặt thân tóc, trung hòa điện tích âm và giảm lực kéo khi chải."
+  },
+  {
+    "id": "spot_9",
+    "chapter": "9",
+    "imageFile": "img_024.jpg",
+    "originalFigureCode": "Ch.9",
+    "clinicalStem": "Quan sát dụng cụ lô uốn tóc dùng trong quy trình uốn xoăn hóa học (permanent waving).",
+    "question": "Liên kết hóa học nào trong keratin sợi tóc bị bẻ gãy tạm thời rồi tái tạo khi uốn xoăn hóa học?",
+    "morphologicalClues": "Thuốc uốn dùng chất khử (thioglycolate) rồi trung hòa (oxy hóa) để cố định hình dạng mới.",
+    "options": [
+      "Cấu trúc xương sụn",
+      "Liên kết ion natri trong nước tiểu",
+      "Liên kết peptide của ADN",
+      "Liên kết disulfide (-S-S-) giữa các chuỗi keratin"
+    ],
+    "correctIndex": 3,
+    "explanation": "Quá trình uốn tóc bẻ gãy liên kết disulfide bằng dung dịch khử và tái lập ở hình dáng uốn mới bằng chất oxy hóa."
+  },
+  {
+    "id": "spot_10",
+    "chapter": "9",
+    "imageFile": "img_030.jpg",
+    "originalFigureCode": "Ch.9",
+    "clinicalStem": "Quan sát thao tác thoa thuốc nhuộm lên tóc bằng găng tay bảo vệ.",
+    "question": "Dị nguyên kinh điển nhất trong thuốc nhuộm tóc vĩnh viễn gây viêm da tiếp xúc dị ứng nặng?",
+    "morphologicalClues": "Phản ứng thường xuất hiện ở đường chân tóc, tai và phù nề mi mắt sau nhuộm.",
+    "options": [
+      "Nước cất vô khuẩn",
+      "Para-phenylenediamine (PPD)",
+      "Glycerin thực vật",
+      "Collagen tự nhiên"
+    ],
+    "correctIndex": 1,
+    "explanation": "PPD trong thuốc nhuộm vĩnh viễn là dị nguyên tiếp xúc hàng đầu gây viêm da đầu, viền tai và phù mi mắt."
+  }
+];
