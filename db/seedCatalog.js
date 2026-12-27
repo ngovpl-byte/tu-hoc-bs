@@ -120,6 +120,14 @@ const SPECIALTIES = [
     hero_subtitle: 'Atlas Màu Giải phẫu Đầu & Cổ (McMinn) và Giải phẫu Đầu & Cổ Netter 3e (Neil S. Norton).',
     description: 'Hệ thống hóa giải phẫu định khu, mạch máu – thần kinh sọ não và ứng dụng phẫu thuật – nha khoa.',
     sort_order: 15
+  },
+  {
+    name: 'Phẫu thuật Tạo hình',
+    slug: 'phau-thuat-tao-hinh',
+    accent: '#be185d',
+    hero_subtitle: 'Trọn bộ 6 Tập kinh điển Plastic Surgery (Peter C. Neligan): Nguyên lý, Thẩm mỹ, Sọ mặt, Chi dưới/Thân mình/Bỏng, Vú và Bàn tay.',
+    description: 'Đại giáo trình Phẫu thuật Tạo hình & Tái tạo (Neligan 3e) — 6 tập chuyên sâu kèm hình ảnh phẫu thuật và ca lâm sàng.',
+    sort_order: 16
   }
 ];
 
@@ -1783,6 +1791,132 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 20000,
     sort_order: 78
+  },
+  {
+    slug: 'plastic-surgery-vol1-principles',
+    category_slug: 'phau-thuat-tao-hinh',
+    title: 'Phẫu thuật Tạo hình Tập 1: Nguyên lý Cơ bản (Neligan & Gurtner)',
+    short_title: 'Plastic Surgery Vol.1: Principles',
+    subtitle: 'Plastic Surgery Volume 1: Principles — Lành thương, vạt da, vi phẫu, ghép da, giãn da & công nghệ tế bào',
+    badge: 'Tạo hình · Neligan Vol.1',
+    accent: '#be185d',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 24 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 36 Flashcards · 54 ảnh',
+    description: 'Tập 1 bộ đại giáo trình Plastic Surgery (Peter C. Neligan & Geoffrey C. Gurtner): nguyên lý lành thương, sẹo bất thường, ghép da – mô, vạt da ngẫu nhiên/cuống mạch/tự do, vi phẫu thuật, giãn mô, kỹ thuật mô học và an toàn phẫu thuật.',
+    highlights: [
+      '12 chương nền tảng Phẫu thuật Tạo hình & Tái tạo kèm 54 hình ảnh minh họa chọn lọc',
+      '48 câu MCQ cân bằng & 15 ca Spot Test hình ảnh lâm sàng đối chiếu',
+      '24 Slide bài giảng, 10 Tự luận Rubric 10đ và 36 Flashcards Anh–Việt'
+    ],
+    keywords: 'plastic surgery volume 1 principles neligan gurtner phau thuat tao hinh nguyen ly vat da vi phau lanh thuong',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 79
+  },
+  {
+    slug: 'plastic-surgery-vol2-aesthetic',
+    category_slug: 'phau-thuat-tao-hinh',
+    title: 'Phẫu thuật Tạo hình Tập 2: Phẫu thuật Thẩm mỹ (Neligan)',
+    short_title: 'Plastic Surgery Vol.2: Aesthetic',
+    subtitle: 'Plastic Surgery Volume 2: Aesthetic — Căng da mặt, mi mắt, nâng mũi, hút mỡ & tạo hình thành bụng',
+    badge: 'Tạo hình · Neligan Vol.2',
+    accent: '#9d174d',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 24 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 36 Flashcards · 54 ảnh',
+    description: 'Tập 2 bộ Plastic Surgery (Peter C. Neligan): phẫu thuật thẩm mỹ toàn diện gồm căng da mặt SMAS/deep-plane, thẩm mỹ mi mắt – chân mày, nâng mũi cấu trúc, tạo hình tai, trẻ hóa không xâm lấn, hút mỡ và tạo hình thành bụng.',
+    highlights: [
+      '12 chương phẫu thuật thẩm mỹ mặt & vóc dáng kèm 54 hình minh họa phẫu thuật',
+      '48 câu MCQ cân bằng & 15 ca Spot Test hình ảnh lâm sàng',
+      '24 Slide bài giảng, 10 Tự luận Rubric 10đ và 36 Flashcards Anh–Việt'
+    ],
+    keywords: 'plastic surgery volume 2 aesthetic neligan phau thuat tham my cang da mat nang mui hut mo thanh bung',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 80
+  },
+  {
+    slug: 'plastic-surgery-vol3-craniofacial',
+    category_slug: 'phau-thuat-tao-hinh',
+    title: 'Phẫu thuật Tạo hình Tập 3: Sọ mặt, Đầu & Cổ (Neligan)',
+    short_title: 'Plastic Surgery Vol.3: Craniofacial',
+    subtitle: 'Plastic Surgery Volume 3: Craniofacial, Head and Neck — Khe hở môi vòm, sọ mặt, chấn thương & tái tạo đầu cổ',
+    badge: 'Tạo hình · Neligan Vol.3',
+    accent: '#831843',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 24 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 36 Flashcards · 54 ảnh',
+    description: 'Tập 3 bộ Plastic Surgery (Peter C. Neligan): tạo hình khe hở môi – vòm miệng, dị tật sọ mặt bẩm sinh, phẫu thuật chỉnh hàm, gãy xương hàm mặt, tái tạo mũi – môi – mí mắt – tai – da đầu và ung thư đầu cổ.',
+    highlights: [
+      '12 chương phẫu thuật sọ mặt, đầu & cổ kèm 54 hình phẫu thuật & sơ đồ kinh điển',
+      '48 câu MCQ chuyên sâu & 15 ca Spot Test lâm sàng',
+      '24 Slide bài giảng, 10 Tự luận Rubric 10đ và 36 Flashcards Anh–Việt'
+    ],
+    keywords: 'plastic surgery volume 3 craniofacial head neck neligan so mat dau co khe ho moi vom chinh ham',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 81
+  },
+  {
+    slug: 'plastic-surgery-vol4-lower-trunk-burns',
+    category_slug: 'phau-thuat-tao-hinh',
+    title: 'Phẫu thuật Tạo hình Tập 4: Chi dưới, Thân mình & Bỏng (Neligan)',
+    short_title: 'Plastic Surgery Vol.4: Lower/Trunk/Burns',
+    subtitle: 'Plastic Surgery Volume 4: Lower Extremity, Trunk and Burns — Tái tạo chi dưới, loét tì đè, thành bụng & bỏng',
+    badge: 'Tạo hình · Neligan Vol.4',
+    accent: '#b45309',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 24 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 36 Flashcards · 43 ảnh',
+    description: 'Tập 4 bộ Plastic Surgery (Peter C. Neligan): tái tạo khuyết hổng chi dưới và bàn chân, phòng chống & điều trị loét tì đè, tái tạo thành ngực/thành bụng/tầng sinh môn, hồi sức và phẫu thuật bỏng cấp – di chứng bỏng.',
+    highlights: [
+      '12 chương tái tạo chi dưới, thân mình & xử trí bỏng kèm 43 hình minh họa chọn lọc',
+      '48 câu MCQ cân bằng & 15 ca Spot Test lâm sàng',
+      '24 Slide bài giảng, 10 Tự luận Rubric 10đ và 36 Flashcards Anh–Việt'
+    ],
+    keywords: 'plastic surgery volume 4 lower extremity trunk burns neligan chi duoi than minh bong loet ti de',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 82
+  },
+  {
+    slug: 'plastic-surgery-vol5-breast',
+    category_slug: 'phau-thuat-tao-hinh',
+    title: 'Phẫu thuật Tạo hình Tập 5: Phẫu thuật Vú (Neligan 3e)',
+    short_title: 'Plastic Surgery Vol.5: Breast',
+    subtitle: 'Plastic Surgery Volume 5: Breast — Nâng ngực, thu gọn, treo sa trễ, tái tạo vú tự thân & túi ngực',
+    badge: 'Tạo hình · Neligan Vol.5',
+    accent: '#db2777',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 24 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 36 Flashcards · 43 ảnh',
+    description: 'Tập 5 bộ Plastic Surgery ấn bản 3 (Peter C. Neligan): giải phẫu – thẩm mỹ tuyến vú, nâng ngực túi độn và biến chứng (co thắt bao, vỡ túi), thu gọn & treo vú sa trễ, tái tạo vú sau ung thư bằng vạt DIEP/TRAM/LD, cấy mỡ tự thân và tạo hình quầng – núm vú.',
+    highlights: [
+      '12 chương phẫu thuật thẩm mỹ & tái tạo vú kèm 43 hình phẫu thuật/MRI/CTA',
+      '48 câu MCQ cân bằng & 15 ca Spot Test hình ảnh lâm sàng',
+      '24 Slide bài giảng, 10 Tự luận Rubric 10đ và 36 Flashcards Anh–Việt'
+    ],
+    keywords: 'plastic surgery volume 5 breast neligan phau thuat vu nang nguc diep tram thu gon vu tai tao vu',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 83
+  },
+  {
+    slug: 'plastic-surgery-vol6-hand',
+    category_slug: 'phau-thuat-tao-hinh',
+    title: 'Phẫu thuật Tạo hình Tập 6: Phẫu thuật Bàn tay (Neligan & Chang)',
+    short_title: 'Plastic Surgery Vol.6: Hand',
+    subtitle: 'Plastic Surgery Volume 6: Hand — Gân gấp/duỗi, gãy xương, nối chi, thần kinh ngoại biên & dị tật bẩm sinh',
+    badge: 'Tạo hình · Neligan Vol.6',
+    accent: '#0f766e',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 24 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 36 Flashcards · 54 ảnh',
+    description: 'Tập 6 bộ Plastic Surgery (Peter C. Neligan & James Chang): giải phẫu chức năng bàn tay, tổn thương gân gấp/duỗi, gãy xương bàn – ngón, nối chi thể bằng vi phẫu, hội chứng chèn ép thần kinh (ống cổ tay), bỏng/nhiễm trùng bàn tay, Dupuytren và dị tật bẩm sinh.',
+    highlights: [
+      '12 chương chuyên sâu Phẫu thuật Bàn tay & Vi phẫu kèm 54 hình ảnh chọn lọc',
+      '48 câu MCQ cân bằng & 15 ca Spot Test lâm sàng',
+      '24 Slide bài giảng, 10 Tự luận Rubric 10đ và 36 Flashcards Anh–Việt'
+    ],
+    keywords: 'plastic surgery volume 6 hand neligan james chang phau thuat ban tay gan gap noi chi ong co tay dupuytren',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 84
   }
 ];
 
