@@ -14,6 +14,7 @@ ENGLISH_APPS = {
     "medical-english-gross-baumgart",
     "test-your-vocabulary-medicine-collin",
     "oxford-english-medicine-1-mccarter",
+    "oxford-english-nursing-1-grice",
     "english-in-medicine-ump-hcmc",
 }
 

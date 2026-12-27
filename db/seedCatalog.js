@@ -1938,6 +1938,111 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 10000,
     sort_order: 85
+  },
+  {
+    slug: 'dermatoscopy-non-pigmented-pink-think-blink',
+    category_slug: 'da-lieu',
+    title: 'Soi da Tổn thương Không Sắc tố: Pink – Think – Blink (Zalaudek & Argenziano)',
+    short_title: 'Pink – Think – Blink (Dermoscopy)',
+    subtitle: 'Dermatoscopy of Non-Pigmented Skin Tumors — Tiếp cận mạch máu & mô hình chẩn đoán khối u da hồng',
+    badge: 'Da liễu · Dermoscopy',
+    accent: '#0d7377',
+    level: 'sau-dai-hoc',
+    stats: '34 chương · 69 slide · 48 MCQ · 32 Spot Test · 12 Tự luận · 42 Flashcards · 148 ảnh',
+    description: 'Chuyên khảo chuyên sâu về soi da các tổn thương da không sắc tố (Pink – Think – Blink): hình thái và phân bố mạch máu, dấu hiệu đặc hiệu của BCC, SCC, u hắc tố không sắc tố, dày sừng ánh sáng và các khối u hiếm gặp.',
+    highlights: [
+      'Đủ 34 chương theo 3 phần kinh điển (Kỹ thuật, Nguyên tắc chung, Mô hình bệnh học) kèm 148 ảnh soi da chọn lọc',
+      '48 câu MCQ cân bằng, 32 ca Spot Test ẩn chú thích & 12 Tự luận Rubric 10 điểm',
+      '69 Slide tóm tắt & 42 Flashcards thuật ngữ soi da mạch máu Anh–Việt'
+    ],
+    keywords: 'dermatoscopy non pigmented skin tumors pink think blink zalaudek argenziano giacomel soi da khong sac to mach mau',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 86
+  },
+  {
+    slug: 'dermoscopy-criteria-review-johr-stolz',
+    category_slug: 'da-lieu',
+    title: 'Soi da Thực hành: Dermoscopy Criteria Review (Johr & Stolz)',
+    short_title: 'Dermoscopy Criteria Review',
+    subtitle: 'Dermoscopy Criteria Review — Hệ thống hóa tiêu chí soi da A–Z, tổn thương hắc tố, không hắc tố & da đầu',
+    badge: 'Da liễu · Dermoscopy',
+    accent: '#0f766e',
+    level: 'sau-dai-hoc',
+    stats: '6 chương · 25 slide · 48 MCQ · 30 Spot Test · 12 Tự luận · 49 Flashcards · 60 ảnh',
+    description: 'Cẩm nang đối chiếu nhanh các tiêu chí soi da (Robert Johr & Wilhelm Stolz): từ bảng thuật ngữ A–Z, tiêu chí toàn thể và cục bộ đến phân biệt tổn thương hắc tố lành/ác, bệnh da liễu viêm (Inflammoscopy) và soi da đầu – tóc (Trichoscopy).',
+    highlights: [
+      '6 chương hệ thống hóa toàn bộ tiêu chí soi da & trichoscopy kèm 60 hình minh họa sắc nét',
+      '48 câu MCQ lâm sàng cân bằng & 30 ca Spot Test soi da chuẩn xác',
+      '25 Slide bài giảng, 12 Tự luận Rubric 10 điểm & 49 Flashcards Anh–Việt'
+    ],
+    keywords: 'dermoscopy criteria review robert johr wilhelm stolz soi da tieu chi trichoscopy inflammoscopy',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 87
+  },
+  {
+    slug: 'foot-problems-older-people-menz',
+    category_slug: 'noi-khoa',
+    title: 'Các Vấn đề Bàn chân ở Người cao tuổi: Đánh giá & Xử trí (Hylton B. Menz)',
+    short_title: 'Foot Problems in Older People',
+    subtitle: 'Foot Problems in Older People: Assessment and Management — Dịch tễ, lão hóa, đánh giá lâm sàng & chỉnh hình',
+    badge: 'Nội khoa · Lão khoa & Bàn chân',
+    accent: '#0f4c81',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 37 slide · 60 MCQ · 30 Spot Test · 12 Tự luận · 48 Flashcards · 74 ảnh',
+    description: 'Giáo trình toàn diện về chăm sóc bàn chân ở người cao tuổi (Hylton B. Menz): dịch tễ học, biến đổi sinh lý khi lão hóa, thăm khám bàn chân, bệnh lý da – móng, biến dạng bàn chân, đái tháo đường, viêm khớp, té ngã, giày dép và dụng cụ chỉnh hình.',
+    highlights: [
+      '12 chương đầy đủ từ giải phẫu – sinh lý lão hóa đến bệnh lý da, móng, cơ xương khớp & phòng ngừa té ngã',
+      '60 câu MCQ cân bằng, 30 ca Spot Test lâm sàng (74 ảnh) & 12 Tự luận Rubric 10 điểm',
+      '37 Slide bài giảng & 48 Flashcards thuật ngữ Lão khoa – Bàn chân Anh–Việt'
+    ],
+    keywords: 'foot problems older people assessment management hylton menz ban chan nguoi cao tuoi lao khoa chinh hinh giay dep',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 88
+  },
+  {
+    slug: 'anatomy-facial-expression-zarins',
+    category_slug: 'giai-phau-hoc',
+    title: 'Giải phẫu Biểu cảm Khuôn mặt (Uldis Zarins)',
+    short_title: 'Anatomy of Facial Expression',
+    subtitle: 'Anatomy of Facial Expression — Giải phẫu 3D sọ mặt, cơ bám da mặt, mô mỡ, dây chằng & hệ thống biểu cảm FACS',
+    badge: 'Giải phẫu · Biểu cảm Khuôn mặt',
+    accent: '#0f766e',
+    level: 'co-ban',
+    stats: '8 chương · 33 slide · 44 MCQ · 30 Spot Test · 10 Tự luận · 48 Flashcards · 54 ảnh',
+    description: 'Atlas giải phẫu trực quan về biểu cảm khuôn mặt (Uldis Zarins): mốc xương sọ – hàm dưới, hệ cơ vùng trán – mắt – mũi – miệng – cổ, túi mỡ và dây chằng giữ, ứng dụng trong thẩm mỹ nội khoa và tạo hình gương mặt.',
+    highlights: [
+      '8 chương giải phẫu định khu & cơ chế biểu cảm kèm 54 bản vẽ 3D độ phân giải cao',
+      '44 câu MCQ cân bằng, 30 câu Spot Test nhận diện mốc giải phẫu & 10 Tự luận Rubric 10 điểm',
+      '33 Slide bài giảng & 48 Flashcards thuật ngữ Giải phẫu khuôn mặt Anh–Việt'
+    ],
+    keywords: 'anatomy facial expression uldis zarins giai phau bieu cam khuon mat co bam da mat facs tham my',
+    app_type: 'zip',
+    price_vnd: 20000,
+    sort_order: 89
+  },
+  {
+    slug: 'oxford-english-nursing-1-grice',
+    category_slug: 'tieng-anh-y-khoa',
+    title: 'Oxford English for Careers: Nursing 1 (Tony Grice)',
+    short_title: 'Oxford Nursing 1 (Grice)',
+    subtitle: 'Oxford English for Careers: Nursing 1 — 15 Units Tiếng Anh Điều dưỡng & Giao tiếp Bệnh viện Song ngữ Anh–Việt',
+    badge: 'Tiếng Anh Bác sĩ · Oxford Nursing',
+    accent: '#4f46e5',
+    level: 'co-ban',
+    stats: '15 Units · 46 slide · 75 MCQ · 20 Spot Test · 15 Tự luận · 90 Flashcards · 20 ảnh',
+    description: 'Giáo trình Tiếng Anh chuyên ngành Điều dưỡng Oxford Nursing 1 (Tony Grice) bản song ngữ Anh–Việt trọn bộ 15 Units: đội ngũ bệnh viện, tiếp nhận bệnh nhân, cấp cứu, đau, triệu chứng, lão khoa, dinh dưỡng, thuốc, vệ sinh kiểm soát nhiễm khuẩn và Reading Bank.',
+    highlights: [
+      'Trọn bộ 15 Units song ngữ Anh–Việt kèm bảng ngữ pháp Language Spot & Reading Bank',
+      '75 câu MCQ chuẩn hóa, 20 Spot Test trang sách gốc & 15 bài Tự luận giao tiếp Rubric 10 điểm',
+      '46 Slide tổng hợp & 90 Flashcards từ vựng Điều dưỡng Anh–Việt có phiên âm IPA'
+    ],
+    keywords: 'oxford english for careers nursing 1 tony grice tieng anh dieu duong benh vien song ngu',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 90
   }
 ];
 

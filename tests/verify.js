@@ -103,10 +103,10 @@ async function run() {
     assert.strictEqual(healthRes.status, 200);
     const healthJson = await healthRes.json();
     assert.strictEqual(healthJson.ok, true);
-    assert.strictEqual(healthJson.appsCount, 84);
+    assert.strictEqual(healthJson.appsCount, 90);
 
-    console.log('2. Kiểm tra các trang công khai (16 chuyên ngành, 84 app, Tiếng Anh Bác sĩ, Telegram)...');
-    for (const p of ['/', '/chuyen-muc/noi-khoa', '/chuyen-muc/da-lieu', '/chuyen-muc/ngoai-than-kinh', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/phau-thuat-tao-hinh', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/laser-thiet-bi-nang-luong', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-atlas-human-anatomy/index.html', '/apps/test-your-vocabulary-medicine-collin/index.html', '/apps/illustrated-anatomy-head-neck-fehrenbach/index.html', '/apps/sobotta-head-neck-neuroanatomy-16e/index.html', '/mua-sach-dich', '/huong-dan']) {
+    console.log('2. Kiểm tra các trang công khai (16 chuyên ngành, 90 app, Tiếng Anh Bác sĩ, Telegram)...');
+    for (const p of ['/', '/chuyen-muc/noi-khoa', '/chuyen-muc/da-lieu', '/chuyen-muc/ngoai-than-kinh', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/phau-thuat-tao-hinh', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/laser-thiet-bi-nang-luong', '/hoc/gia-lap-lam-sang', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-atlas-human-anatomy/index.html', '/apps/test-your-vocabulary-medicine-collin/index.html', '/apps/illustrated-anatomy-head-neck-fehrenbach/index.html', '/apps/sobotta-head-neck-neuroanatomy-16e/index.html', '/apps/dermatoscopy-non-pigmented-pink-think-blink/index.html', '/apps/dermoscopy-criteria-review-johr-stolz/index.html', '/apps/foot-problems-older-people-menz/index.html', '/apps/anatomy-facial-expression-zarins/index.html', '/apps/oxford-english-nursing-1-grice/index.html', '/mua-sach-dich', '/huong-dan']) {
       const r = await req(null, p);
       assert.strictEqual(r.status, 200, `Trang ${p} phải trả 200`);
       const text = await r.text();
@@ -115,7 +115,7 @@ async function run() {
       }
     }
     const homeHtml = await (await req(null, '/')).text();
-    assert.ok(homeHtml.includes('84 Ứng dụng tự học'));
+    assert.ok(homeHtml.includes('90 Ứng dụng tự học'));
     assert.ok(homeHtml.includes('16 Chuyên ngành'));
     assert.ok(homeHtml.includes('Tiếng Anh Bác sĩ'));
     assert.ok(homeHtml.includes('Mua App Học'));
@@ -558,10 +558,11 @@ async function run() {
     const tgOrderPaid = await db.prepare('SELECT * FROM app_orders WHERE id = ?').get(tgOrder.id);
     assert.strictEqual(tgOrderPaid.status, 'paid');
 
-    console.log('12. Kiểm tra dữ liệu BOOK_CHAPTERS & render thực tế của 3 app Tiếng Anh Y khoa...');
+    console.log('12. Kiểm tra dữ liệu BOOK_CHAPTERS & render thực tế của các app Tiếng Anh Y khoa...');
     const enExpect = [
       ['medical-english-gross-baumgart', 10],
       ['oxford-english-medicine-1-mccarter', 15],
+      ['oxford-english-nursing-1-grice', 15],
       ['test-your-vocabulary-medicine-collin', 11]
     ];
     for (const [slug, expectedCh] of enExpect) {
