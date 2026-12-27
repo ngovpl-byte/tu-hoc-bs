@@ -1720,6 +1720,48 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 15000,
     sort_order: 75
+  },
+  {
+    slug: 'dermatoscopy-beyond-pigmented-micali',
+    category_slug: 'da-lieu',
+    title: 'Soi da Tổn thương Không Sắc tố & Viêm nhiễm (Micali)',
+    short_title: 'Soi da Không Sắc tố (Micali)',
+    subtitle: 'Dermatoscopy in Clinical Practice: Beyond Pigmented Lesions — Ký sinh trùng, nhiễm trùng, vảy nến & mô liên kết',
+    badge: 'Da liễu · Inflammoscopy',
+    accent: '#0f766e',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 52 ảnh',
+    description: 'Ứng dụng soi da ngoài tổn thương sắc tố (Giuseppe Micali & Francesco Lacarrubba): entodermoscopy ký sinh trùng (ghẻ, chấy rận), nhiễm trùng (molluscum, HPV), bệnh da viêm (vảy nến, lichen phẳng, eczema), lupus, bệnh lý tóc và móng.',
+    highlights: [
+      '10 chương ứng dụng soi da thực hành trong bệnh da viêm, nhiễm trùng & ký sinh trùng',
+      '44 câu MCQ cân bằng & 14 ca Spot Test soi da chuẩn xác',
+      '21 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'dermatoscopy beyond pigmented lesions micali lacarrubba inflammoscopy entodermoscopy vay nen ghe',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 76
+  },
+  {
+    slug: 'ethnic-dermatology-archer',
+    category_slug: 'sac-to-da',
+    title: 'Da liễu Da màu & Rối loạn Sắc tố Da (Clive B. Archer)',
+    short_title: 'Da liễu Da màu & Sắc tố (Archer)',
+    subtitle: 'Ethnic Dermatology: Clinical Problems and Skin Pigmentation — Sinh học sắc tố, nám, bạch biến & sẹo lồi',
+    badge: 'Sắc tố Da · Ethnic Dermatology',
+    accent: '#b45309',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 52 ảnh',
+    description: 'Giáo trình chuyên sâu về da liễu ở người da màu (Fitzpatrick IV–VI): sinh học melanosome, tăng sắc tố sau viêm, nám má, bạch biến, bệnh lý tóc da đầu (CCCA, giả viêm nang lông vùng râu), sẹo lồi và an toàn laser trên da sẫm màu.',
+    highlights: [
+      '10 chương bệnh học sắc tố, tóc, sẹo lồi & điều trị an toàn trên da sẫm màu',
+      '44 câu MCQ cân bằng & 14 ca Spot Test hình ảnh lâm sàng đối chiếu',
+      '21 Slide bài giảng, 10 Tự luận Rubric 10đ và 34 Flashcards Anh–Việt'
+    ],
+    keywords: 'ethnic dermatology clinical problems skin pigmentation clive archer sac to da bach bien nam da sam mau',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 77
   }
 ];
 
