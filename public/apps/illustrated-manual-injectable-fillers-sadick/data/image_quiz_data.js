@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình tr.19",
     "pageRef": "tr.19",
     "clinicalStem": "Minh họa một kỹ thuật tiêm cơ bản sử dụng kim tiêm đâm vào da ở góc nông khoảng 10 độ song song với chiều dài nếp nhăn.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình tr.20",
     "pageRef": "tr.20",
     "clinicalStem": "Sơ đồ minh họa kỹ thuật rải chất làm đầy trên một diện tích rộng từ một điểm đâm kim duy nhất bằng cách xoay chuyển hướng kim theo nhiều tia.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "3",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_008.jpg",
     "originalFigureCode": "Hình tr.36",
     "pageRef": "tr.36",
     "clinicalStem": "Hình ảnh giải phẫu vùng quanh mắt cho thấy mối liên hệ giữa cơ vòng mi, dây thần kinh mặt và các cấu trúc nâng đỡ.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_012.jpg",
     "originalFigureCode": "Hình tr.40",
     "pageRef": "tr.40",
     "clinicalStem": "Hình ảnh so sánh giải phẫu vùng lông mày ở người trẻ (a) và người lớn tuổi (b) trong đánh giá lão hóa phần ba trên khuôn mặt.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_015.jpg",
     "originalFigureCode": "Hình tr.58",
     "pageRef": "tr.58",
     "clinicalStem": "Ảnh chụp 3D trước điều trị (a) và 2 tháng sau khi tiêm axit hyaluronic ưa nước dọc rìa hốc mắt dưới (b) ở bệnh nhân than phiền quầng thâm mắt.",
@@ -125,7 +125,7 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_020.jpg",
     "originalFigureCode": "Hình tr.62",
     "pageRef": "tr.62",
-    "clinicalStem": "Sơ đồ giải phẫu vùng giữa mặt minh họa ranh giới các khoang mô mềm quanh gò má và bờ dưới hốc mắt.",
+    "clinicalStem": "Quan sát ảnh tái tạo 3D Vectra đo độ lồi/hõm bề mặt vùng giữa mặt. Mục đích lâm sàng chính của chụp 3D trước và sau tiêm filler là gì?",
     "question": "Hai cấu trúc giới hạn vùng gò má (malar mound) ở phía trên và phía dưới-trong là gì?",
     "morphologicalClues": "Các đường ranh giới dây chằng và vách ngăn chia tách khoang dưới mắt với khoang gò má.",
     "options": [
@@ -135,17 +135,17 @@ window.IMAGE_QUIZ_DATA = [
       "Cơ bám da cổ và xương đòn"
     ],
     "correctIndex": 2,
-    "explanation": "Vùng gò má được giới hạn bởi ORL phía trên và vách ngăn gò má phía dưới-trong, ảnh hưởng trực tiếp đến kỹ thuật tiêm nâng gò má.",
+    "explanation": "Công nghệ chụp ảnh 3D Vectra giúp mô phỏng đường viền, đánh giá độ lồi/lõm giữa hai bên và theo dõi sự thay đổi thể tích chính xác theo thời gian.",
     "followUpQuestion": "Lượng HA liên kết chéo cao thường dùng cho vùng má là bao nhiêu?",
     "followUpAnswer": "Khoảng 1 đến 3 mL mỗi bên tùy mức độ thiếu hụt thể tích."
   },
   {
     "id": "spot_8",
     "chapter": "6",
-    "imageFile": "img_023.jpg",
+    "imageFile": "img_022.jpg",
     "originalFigureCode": "Hình tr.109",
     "pageRef": "tr.109",
-    "clinicalStem": "Sơ đồ giải phẫu mặt mu bàn tay phục vụ lập kế hoạch trẻ hóa bàn tay bằng chất làm đầy.",
+    "clinicalStem": "Quan sát sơ đồ giải phẫu động mạch mu bàn tay. Khi tiêm chất làm đầy trẻ hóa mu bàn tay, mặt phẳng tiêm an toàn nhất là gì?",
     "question": "Đặc điểm hệ thống mạch máu và da vùng mu bàn tay cần lưu ý khi tiêm cannula là gì?",
     "morphologicalClues": "Mạng lưới tĩnh mạch mu tay nông nổi rõ ngay dưới lớp da mỏng, xen kẽ các gân duỗi.",
     "options": [
@@ -155,7 +155,7 @@ window.IMAGE_QUIZ_DATA = [
       "Da mỏng, thiếu tuyến mồ hôi, mạng lưới tĩnh mạch và gân duỗi lộ rõ; cần rải filler ở mặt phẳng dưới da trên cân gân để tránh đâm trúng tĩnh mạch và tránh Tyndall"
     ],
     "correctIndex": 3,
-    "explanation": "Hiểu rõ mạng lưới mạch máu nuôi dưỡng và tĩnh mạch mu tay giúp chọn điểm cổng MCPJ và mặt phẳng rải filler an toàn.",
+    "explanation": "Khoang nông dưới da trên mạc mu tay ít cấu trúc mạch máu lớn và gân duỗi hơn, giúp giảm thiểu nguy cơ bầm tím và tắc mạch.",
     "followUpQuestion": "Bệnh nhân cần tháo nhẫn/trang sức tay trong bao lâu sau thủ thuật?",
     "followUpAnswer": "Trong vòng 48 giờ sau thủ thuật."
   },
@@ -200,7 +200,7 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "1,5 mL CaHA + 1,5 mL lidocaine 2% + 3 mL nước muối sinh lý (tổng 6 mL)."
   },
   {
-    "id": "spot_12",
+    "id": "spot_11",
     "chapter": "9",
     "imageFile": "img_033.jpg",
     "originalFigureCode": "Hình tr.172",
@@ -220,9 +220,9 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "HA duy trì mỗi năm một lần; BTX-A duy trì mỗi 6 tháng."
   },
   {
-    "id": "spot_13",
+    "id": "spot_12",
     "chapter": "9",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_034.jpg",
     "originalFigureCode": "Hình tr.173",
     "pageRef": "tr.173",
     "clinicalStem": "Ảnh lâm sàng phụ nữ 63 tuổi sau 5 năm điều trị bằng siêu âm hội tụ vi điểm (MFU-V) phối hợp cùng ngày với IPL và tiếp theo là tiêm chất làm đầy axit hyaluronic.",

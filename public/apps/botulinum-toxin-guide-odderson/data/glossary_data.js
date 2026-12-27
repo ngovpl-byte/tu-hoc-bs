@@ -6,7 +6,7 @@ window.GLOSSARY_DATA = [
   },
   {
     "en": "Extrafusal & Intrafusal Fibers",
-    "vi": "Sợi cơ vận động ngoại bào và sợi nội bào trong thoi cơ đều bị BoNT ức chế acetylcholine",
+    "vi": "Sợi cơ vận động ngoại thoi và sợi nội thoi trong thoi cơ đều bị BoNT ức chế acetylcholine",
     "category": "Sinh lý"
   },
   {

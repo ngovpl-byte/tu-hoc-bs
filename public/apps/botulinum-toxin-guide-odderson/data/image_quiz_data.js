@@ -74,7 +74,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "2",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_011.jpg",
     "originalFigureCode": "Hình 1.3 (Ch.1)",
     "pageRef": "tr.12",
     "clinicalStem": "Sơ đồ định vị các điểm tiêm BoNT quanh ổ mắt trong điều trị co thắt mí mắt (blepharospasm).",
@@ -97,7 +97,7 @@ window.IMAGE_QUIZ_DATA = [
     "pageRef": "tr.26",
     "clinicalStem": "Sơ đồ giải phẫu các cơ vùng cổ trong đánh giá và điều trị loạn trương lực cổ (cervical dystonia).",
     "question": "Trong thể nghiêng cổ (laterocollis), nếu đầu bệnh nhân nghiêng sang bên phải, nhóm cơ bên nào là mục tiêu tiêm chính?",
-    "morphologicalClues": "Minh họa cơ ức đòn chũm (SCM), cơ bậc thang (scalene), cơ nâng vai và cơ gối đầu.",
+    "morphologicalClues": "Minh họa các cơ vùng cổ gáy gồm cơ gối đầu (splenius capitis), cơ bán gai (semispinalis), cơ nâng vai (levator scapuli) và cơ bậc thang (scalene).",
     "options": [
       "Chỉ tiêm cơ bên trái",
       "Nhóm cơ cùng bên phải (SCM, scalene, levator scapulae, splenius capitis bên phải)",
@@ -115,7 +115,7 @@ window.IMAGE_QUIZ_DATA = [
     "pageRef": "tr.32",
     "clinicalStem": "Sơ đồ giải phẫu các cơ vùng vai trước và nách trong điều trị co cứng vai khép / xoay trong.",
     "question": "Bốn cơ chính tạo nên tư thế vai khép và xoay trong cần cân nhắc tiêm gồm những cơ nào?",
-    "morphologicalClues": "Minh họa thành trước và thành sau hố nách với cơ ngực lớn, lưng rộng, tròn lớn và dưới vai.",
+    "morphologicalClues": "Hình minh họa tập trung trực tiếp vào cơ ngực lớn (Pectoralis major) — cơ chính gây khép và xoay trong khớp vai.",
     "options": [
       "Cơ delta, cơ thang, cơ ức đòn chũm và cơ nhị đầu",
       "Cơ sấp tròn và cơ sấp vuông",
@@ -128,7 +128,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "4",
-    "imageFile": "img_023.jpg",
+    "imageFile": "img_022.jpg",
     "originalFigureCode": "Hình 2.2 (Ch.2)",
     "pageRef": "tr.36",
     "clinicalStem": "Sơ đồ giải phẫu mặt trước cánh tay và cẳng tay trên trong điều trị co cứng gập khuỷu tay.",
@@ -146,7 +146,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "6",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_034.jpg",
     "originalFigureCode": "Hình 3.2 (Ch.3)",
     "pageRef": "tr.61",
     "clinicalStem": "Sơ đồ giải phẫu nhóm cơ mặt trong đùi trong điều trị co cứng đùi khép bắt chéo hai chân.",
@@ -164,25 +164,26 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "6",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_039.jpg",
     "originalFigureCode": "Hình 3.5 (Ch.3)",
     "pageRef": "tr.73",
-    "clinicalStem": "Sơ đồ giải phẫu mặt sau cẳng chân trong điều trị bàn chân vẹo trong co cứng (equinovarus).",
-    "question": "Để định vị phần giữa bụng cơ bụng chân (gastrocnemius), bác sĩ đo khoảng cách từ hố khoeo xuống gót chân theo tỷ lệ nào?",
-    "morphologicalClues": "Minh họa cơ bụng chân hai đầu ở phần trên bắp chân và cơ dép nằm sâu bên dưới.",
+    "clinicalStem": "Quan sát sơ đồ tư thế bàn chân biến dạng vẹo trong – gập lòng (equinovarus) do co cứng chi dưới.",
+    "question": "Nhóm cơ chính nào thường cần phối hợp tiêm Botulinum toxin để điều trị biến dạng equinovarus này?",
+    "morphologicalClues": "Sơ đồ hai bàn chân nghiêng vào trong (inversion) và gập lòng (plantar flexion) điển hình của tư thế equinovarus.",
     "options": [
-      "Cách hố khoeo 3/4 quãng đường (sát gót chân)",
-      "Cách hố khoeo khoảng 1/4 quãng đường xuống gót chân",
-      "Ngay tại lòng bàn chân",
-      "Ở mặt trước xương chày"
+      "Cơ chày sau (Tibialis posterior) phối hợp nhóm cơ bụng chân – dép (Gastrocnemius/Soleus)",
+      "Cơ mác ngắn (Peroneus brevis) đơn độc",
+      "Cơ chày trước (Tibialis anterior) phối hợp cơ duỗi ngón cái dài",
+      "Cơ tứ đầu đùi và cơ khép dài"
     ],
-    "correctIndex": 1,
-    "explanation": "Hai đầu cơ bụng chân phình to nhất ở 1/4 trên mặt sau cẳng chân."
+    "correctIndex": 0,
+    "explanation": "Biến dạng bàn chân equinovarus thường do tăng trương lực cơ chày sau (gây xoay trong/lật trong) và cơ bụng chân/dép (gây gập lòng).",
+    "correctAnswer": "Cơ chày sau (Tibialis posterior) phối hợp nhóm cơ tam đầu cẳng chân (Gastrocnemius/Soleus)"
   },
   {
     "id": "spot_11",
     "chapter": "6",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_038.jpg",
     "originalFigureCode": "Hình 3.6 (Ch.3)",
     "pageRef": "tr.76",
     "clinicalStem": "Sơ đồ giải phẫu mặt ngoài cẳng chân minh họa cơ mác dài và cơ mác ngắn.",
@@ -200,7 +201,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "7",
-    "imageFile": "img_043.jpg",
+    "imageFile": "img_044.jpg",
     "originalFigureCode": "Hình 4.3 (Ch.4)",
     "pageRef": "tr.96",
     "clinicalStem": "Sơ đồ giải phẫu vùng mông sâu minh họa cơ hình lê (piriformis) và liên quan với dây thần kinh tọa.",
@@ -221,22 +222,23 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_047.jpg",
     "originalFigureCode": "Hình 5.2 (Ch.5)",
     "pageRef": "tr.108",
-    "clinicalStem": "Hình ảnh lâm sàng thực hiện nghiệm pháp định vị vùng tăng tiết mồ hôi trước khi tiêm BoNT.",
-    "question": "Vùng chuyển màu tím đen đậm trong nghiệm pháp Minor (iốt – tinh bột) biểu thị điều gì?",
-    "morphologicalClues": "Vùng da được bôi iốt và rắc tinh bột xuất hiện các chấm và mảng tím đen rõ rệt.",
+    "clinicalStem": "Quan sát sơ đồ các điểm tiêm trong da phân bố đều trên vùng trán để điều trị tăng tiết mồ hôi (hyperhidrosis).",
+    "question": "Lưu ý an toàn quan trọng nhất khi thực hiện lưới tiêm tăng tiết mồ hôi vùng trán là gì?",
+    "morphologicalClues": "Lưới các chấm tròn đều nhau nằm rải rác trên vùng trán trên cao, tránh vùng sát cung mày.",
     "options": [
-      "Khu vực tuyến mồ hôi đang hoạt động tăng tiết mạnh cần được chia lưới tiêm trong bì",
-      "Vùng da bị hoại tử",
-      "Vùng cơ bị liệt hoàn toàn",
-      "Vùng mất cảm giác đau"
+      "Tiêm nông trong da và giữ khoảng cách an toàn trên cung mày ≥ 1,5–2 cm để tránh sụp cung mày/mí mắt",
+      "Tiêm sâu sát màng xương ngay sát bờ trên cung mày",
+      "Tiêm trực tiếp vào thân động mạch trên ổ mắt để tăng khuếch tán",
+      "Dùng liều gấp đôi ở đường giữa ngay trên gốc mũi"
     ],
     "correctIndex": 0,
-    "explanation": "Nghiệm pháp Minor giúp khoanh vùng chính xác phạm vi tăng tiết mồ hôi để tránh tiêm lan tỏa không cần thiết."
+    "explanation": "Các điểm tiêm tăng tiết mồ hôi trán cần đi nông trong da và cách bờ trên cung mày tối thiểu 1,5–2 cm để hạn chế khuếch tán gây sụp mày.",
+    "correctAnswer": "Tiêm nông trong da và giữ khoảng cách an toàn trên cung mày ≥ 1,5–2 cm để tránh sụp cung mày/mí mắt"
   },
   {
     "id": "spot_14",
     "chapter": "8",
-    "imageFile": "img_053.jpg",
+    "imageFile": "img_051.jpg",
     "originalFigureCode": "Hình 5.5 (Ch.5)",
     "pageRef": "tr.115",
     "clinicalStem": "Sơ đồ giải phẫu vị trí phong bế thần kinh tại vùng cổ tay hỗ trợ tiêm tăng tiết mồ hôi lòng bàn tay.",

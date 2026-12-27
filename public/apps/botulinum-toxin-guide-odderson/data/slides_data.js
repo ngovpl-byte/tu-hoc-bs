@@ -21,7 +21,7 @@ window.SLIDES_DATA = [
     "title": "Pha loãng Độc tố Botulinum & Khoảng cách Tiêm An toàn",
     "subtitle": "Chương 1 · Dược lý & Chuẩn bị Thuốc",
     "bullets": [
-      "BoNT ức chế giải phóng acetylcholine ở cả sợi cơ ngoại bào và sợi nội bào thoi cơ.",
+      "BoNT ức chế giải phóng acetylcholine ở cả sợi cơ ngoại thoi và sợi nội thoi thoi cơ.",
       "Đơn vị của Type A và Type B không tương đương 1:1; phải nắm rõ tỷ lệ quy đổi riêng.",
       "Pha loãng nhẹ nhàng tránh tạo bọt; giãn cách ≥ 3 tháng giữa các đợt để phòng kháng thể trung hòa."
     ],

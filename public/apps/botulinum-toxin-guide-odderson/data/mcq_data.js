@@ -7,13 +7,13 @@ window.MCQ_DATA = [
     "pageRef": "tr.xv",
     "question": "Tại cơ vân, độc tố botulinum ức chế giải phóng acetylcholine ở cấu trúc nào để vừa làm yếu cơ co thắt vừa giảm phản xạ căng cơ quá mức?",
     "options": [
-      "Cả sợi cơ ngoại bào (extrafusal) lẫn sợi nội bào trong thoi cơ (intrafusal)",
+      "Cả sợi cơ ngoại thoi (extrafusal) lẫn sợi nội thoi trong thoi cơ (intrafusal)",
       "Chỉ ở tế bào biểu bì da",
       "Chỉ ở sụn khớp gối",
       "Trong lòng tủy xương"
     ],
     "correctIndex": 0,
-    "explanation": "Ức chế giải phóng acetylcholine tại cả sợi ngoại bào và thoi cơ giúp giảm đồng thời lực co cơ và tín hiệu hướng tâm gây co cứng."
+    "explanation": "Ức chế giải phóng acetylcholine tại cả sợi ngoại thoi và thoi cơ giúp giảm đồng thời lực co cơ và tín hiệu hướng tâm gây co cứng."
   },
   {
     "id": "mcq_2",
@@ -261,7 +261,7 @@ window.MCQ_DATA = [
     "difficulty": "Cơ bản",
     "sectionRef": "5.2",
     "pageRef": "tr.44",
-    "question": "Hai cơ chính ở cẳng tay chịu trách nhiệm tạo biến dạng bàn chân – nhầm, bàn tay nắm chặt (clenched fist) gây loét lòng bàn tay là gì?",
+    "question": "Hai cơ chính ở cẳng tay chịu trách nhiệm tạo biến dạng bàn tay nắm chặt (clenched fist) gây loét lòng bàn tay là gì?",
     "options": [
       "Cơ gấp các ngón nông (FDS) và cơ gấp các ngón sâu (FDP)",
       "Cơ duỗi cổ tay quay dài và ngắn",
@@ -681,11 +681,11 @@ window.MCQ_DATA = [
     "options": [
       "Ở mặt ngoài ngón cái",
       "Ở vùng vai sau",
-      "Ở phần giữa trên đường nối từ gân cơ nhị đầu đến mỏm trâm xương trụ (dọc bờ trong cẳng tay)",
+      "Cách mỏm trên lồi cầu trong xương cánh tay khoảng 1/3 chiều dài cẳng tay dọc theo bờ trụ",
       "Ở mặt trước đùi"
     ],
     "correctIndex": 2,
-    "explanation": "FCU chạy dọc bờ trụ cẳng tay trên xương trụ, dễ xác định khi bệnh nhân hơi gập và nghiêng trụ cổ tay."
+    "explanation": "Mốc giải phẫu tiêm cơ gấp cổ tay trụ (FCU) là khoảng 1/3 đường từ mỏm trên lồi cầu trong đến cổ tay dọc bờ trụ (khác với cơ gấp sâu các ngón FDP nằm ở khoảng giữa đường nối gân nhị đầu – mỏm trâm trụ)."
   },
   {
     "id": "mcq_44",

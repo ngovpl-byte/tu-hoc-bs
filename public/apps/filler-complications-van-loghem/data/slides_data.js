@@ -717,7 +717,7 @@ window.SLIDES_DATA = [
   },
   {
     "chapter": "12",
-    "layout": "two_col_image",
+    "layout": "bullets",
     "title": "Quản lý Sẹo Sau Điều trị & Nguyên lý Laser Y tế",
     "subtitle": "Chương 12 · 6 Loại Sẹo, Chromophore & Thời gian Thư giãn Nhiệt [tr.95–100]",
     "bullets": [
@@ -728,8 +728,6 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bước sóng laser càng dài thì độ xuyên thấu mô càng sâu và độ tán xạ càng giảm.",
-    "imageFile": "img_005.jpg",
-    "imageCaption": "Hình 28: Đường cong hấp thụ quang học của các chromophore mô theo bước sóng laser [tr.99]",
     "speakerNotes": "Liên hệ khái niệm TRT và bước sóng với việc chọn laser xử trí biến chứng da liễu."
   },
   {

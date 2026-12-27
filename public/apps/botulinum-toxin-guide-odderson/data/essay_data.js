@@ -5,11 +5,11 @@ window.ESSAY_DATA = [
     "type": "Hệ thống hóa",
     "title": "Dược lý BoNT, Quy đổi Chế phẩm & Kỹ thuật Định vị EMG",
     "pageRef": "tr.xv–xvii",
-    "prompt": "Giải thích cơ chế tác dụng của độc tố botulinum tại sợi ngoại bào và thoi cơ. Trình bày nguyên tắc pha loãng, phòng ngừa kháng thể trung hòa và lưu ý kỹ thuật khi dùng EMG hướng dẫn tiêm.",
+    "prompt": "Giải thích cơ chế tác dụng của độc tố botulinum tại sợi ngoại thoi và thoi cơ. Trình bày nguyên tắc pha loãng, phòng ngừa kháng thể trung hòa và lưu ý kỹ thuật khi dùng EMG hướng dẫn tiêm.",
     "rubricItems": [
       {
         "point": 2.5,
-        "criteria": "Nêu đúng cơ chế ức chế giải phóng acetylcholine ở cả sợi ngoại bào và sợi nội bào thoi cơ."
+        "criteria": "Nêu đúng cơ chế ức chế giải phóng acetylcholine ở cả sợi ngoại thoi và sợi nội thoi thoi cơ."
       },
       {
         "point": 2.5,
@@ -24,7 +24,7 @@ window.ESSAY_DATA = [
         "criteria": "Lưu ý EMG: phải quan sát hình sóng trên màn hình, tránh chỉ nghe âm thanh dễ nhầm điện thế mất phân bố."
       }
     ],
-    "modelAnswer": "BoNT ức chế acetylcholine ở sợi ngoại bào và thoi cơ, giảm sức co và phản xạ căng. Đơn vị Type A và B không tương đương 1:1. Pha thuốc nhẹ tay tránh bọt, giãn cách ≥ 3 tháng để phòng kháng thể. Khi dùng EMG phải xem dạng sóng trên màn hình để định vị đúng bụng cơ hoạt động."
+    "modelAnswer": "BoNT ức chế acetylcholine ở sợi ngoại thoi và thoi cơ, giảm sức co và phản xạ căng. Đơn vị Type A và B không tương đương 1:1. Pha thuốc nhẹ tay tránh bọt, giãn cách ≥ 3 tháng để phòng kháng thể. Khi dùng EMG phải xem dạng sóng trên màn hình để định vị đúng bụng cơ hoạt động."
   },
   {
     "id": "essay_2",
