@@ -1,1 +1,240 @@
-window.IMAGE_QUIZ_DATA = [{"id": "spot_1", "chapter": "1", "imageFile": "img_003.jpg", "originalFigureCode": "Hình tr.23", "pageRef": "tr.23", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 23) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Chùm tia hội tụ: kích thước điểm tối thiểu | sau khi ra khỏi khoang | Hình 1.2 Cấu tạo của một bộ cộng hưởng quang học. Nguồn năng lượng (hệ thống bơm) kích thích môi trường laser ", "options": ["Biến chứng cấp tính thường gặp thuộc nhóm Laser Vi điểm", "Tiêu chuẩn loại trừ trong chuyên đề Triệt lông & IPL", "Hình ảnh đặc hiệu cho nhóm bệnh lý Sắc tố & Xóa xăm", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Nguyên lý Laser, Nguồn sáng & Tương tác Mô (trọng tâm: Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời)"], "correctIndex": 3, "explanation": "Hình ảnh thuộc phần Nguyên lý Laser, Nguồn sáng & Tương tác Mô (tr.23). Điểm cốt lõi: Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời gian phát xung phải nhỏ hơn hoặc bằng TRT của đích.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Nguyên lý Laser?", "followUpAnswer": "Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời gian phát xung phải nhỏ hơn hoặc bằng TRT của đích."}, {"id": "spot_2", "chapter": "1", "imageFile": "img_004.jpg", "originalFigureCode": "Hình tr.29", "pageRef": "tr.29", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 29) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Epidermis | Dermis | Mạch máu", "options": ["Tiêu chuẩn loại trừ trong chuyên đề Laser Mạch máu", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Nguyên lý Laser, Nguồn sáng & Tương tác Mô (trọng tâm: Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời)", "Hình ảnh đặc hiệu cho nhóm bệnh lý RF, HIFU, PDT & Body", "Biến chứng cấp tính thường gặp thuộc nhóm Sắc tố & Xóa xăm"], "correctIndex": 1, "explanation": "Hình ảnh thuộc phần Nguyên lý Laser, Nguồn sáng & Tương tác Mô (tr.29). Điểm cốt lõi: Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời gian phát xung phải nhỏ hơn hoặc bằng TRT của đích.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Nguyên lý Laser?", "followUpAnswer": "Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời gian phát xung phải nhỏ hơn hoặc bằng TRT của đích."}, {"id": "spot_3", "chapter": "1", "imageFile": "img_006.jpg", "originalFigureCode": "Hình tr.36", "pageRef": "tr.36", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 36) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "A B", "options": ["Hình ảnh/sơ đồ điển hình thuộc chuyên đề Nguyên lý Laser, Nguồn sáng & Tương tác Mô (trọng tâm: Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời)", "Tiêu chuẩn loại trừ trong chuyên đề Triệt lông & IPL", "Biến chứng cấp tính thường gặp thuộc nhóm RF Vi điểm & Biến chứng", "Hình ảnh đặc hiệu cho nhóm bệnh lý RF, HIFU, PDT & Body"], "correctIndex": 0, "explanation": "Hình ảnh thuộc phần Nguyên lý Laser, Nguồn sáng & Tương tác Mô (tr.36). Điểm cốt lõi: Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời gian phát xung phải nhỏ hơn hoặc bằng TRT của đích.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Nguyên lý Laser?", "followUpAnswer": "Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời gian phát xung phải nhỏ hơn hoặc bằng TRT của đích."}, {"id": "spot_4", "chapter": "1", "imageFile": "img_012.jpg", "originalFigureCode": "Hình tr.40", "pageRef": "tr.40", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 40) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "B A", "options": ["Tiêu chuẩn loại trừ trong chuyên đề Laser Vi điểm", "Hình ảnh đặc hiệu cho nhóm bệnh lý RF Vi điểm & Biến chứng", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Nguyên lý Laser, Nguồn sáng & Tương tác Mô (trọng tâm: Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời)", "Biến chứng cấp tính thường gặp thuộc nhóm Sắc tố & Xóa xăm"], "correctIndex": 2, "explanation": "Hình ảnh thuộc phần Nguyên lý Laser, Nguồn sáng & Tương tác Mô (tr.40). Điểm cốt lõi: Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời gian phát xung phải nhỏ hơn hoặc bằng TRT của đích.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Nguyên lý Laser?", "followUpAnswer": "Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời gian phát xung phải nhỏ hơn hoặc bằng TRT của đích."}, {"id": "spot_5", "chapter": "2", "imageFile": "img_007.jpg", "originalFigureCode": "Hình tr.53", "pageRef": "tr.53", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 53) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "A | B", "options": ["Biến chứng cấp tính thường gặp thuộc nhóm Triệt lông & IPL", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Điều trị Tổn thương Mạch máu bằng Laser (trọng tâm: PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông,)", "Hình ảnh đặc hiệu cho nhóm bệnh lý RF, HIFU, PDT & Body", "Tiêu chuẩn loại trừ trong chuyên đề Laser Vi điểm"], "correctIndex": 1, "explanation": "Hình ảnh thuộc phần Điều trị Tổn thương Mạch máu bằng Laser (tr.53). Điểm cốt lõi: PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Laser Mạch máu?", "followUpAnswer": "PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím."}, {"id": "spot_6", "chapter": "2", "imageFile": "img_010.jpg", "originalFigureCode": "Hình tr.58", "pageRef": "tr.58", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 58) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "A B", "options": ["Hình ảnh đặc hiệu cho nhóm bệnh lý Sắc tố & Xóa xăm", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Điều trị Tổn thương Mạch máu bằng Laser (trọng tâm: PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông,)", "Tiêu chuẩn loại trừ trong chuyên đề Triệt lông & IPL", "Biến chứng cấp tính thường gặp thuộc nhóm RF, HIFU, PDT & Body"], "correctIndex": 1, "explanation": "Hình ảnh thuộc phần Điều trị Tổn thương Mạch máu bằng Laser (tr.58). Điểm cốt lõi: PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Laser Mạch máu?", "followUpAnswer": "PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím."}, {"id": "spot_7", "chapter": "2", "imageFile": "img_019.jpg", "originalFigureCode": "Hình tr.62", "pageRef": "tr.62", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 62) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "A B | Hình 3.6. Sắc tố Minocycline (A) được điều trị thành công bằng một lần điều trị sử dụng thiết bị alexandrite 755nm xung ngắn (B). | AB", "options": ["Biến chứng cấp tính thường gặp thuộc nhóm Laser Vi điểm", "Hình ảnh đặc hiệu cho nhóm bệnh lý RF, HIFU, PDT & Body", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Điều trị Tổn thương Mạch máu bằng Laser (trọng tâm: PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông,)", "Tiêu chuẩn loại trừ trong chuyên đề Nguyên lý Laser"], "correctIndex": 2, "explanation": "Hình ảnh thuộc phần Điều trị Tổn thương Mạch máu bằng Laser (tr.62). Điểm cốt lõi: PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Laser Mạch máu?", "followUpAnswer": "PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím."}, {"id": "spot_8", "chapter": "2", "imageFile": "img_022.jpg", "originalFigureCode": "Hình tr.64", "pageRef": "tr.64", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 64) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Nên thực hiện thử nghiệm trên một vùng da nhỏ trước khi điều trị hình xăm thẩm mỹ bằng laser QS hoặc PS do nguy cơ sẫm màu bất thường. Nếu vùng da thử nghiệm bị sẫm màu, nên xem xé", "options": ["Hình ảnh/sơ đồ điển hình thuộc chuyên đề Điều trị Tổn thương Mạch máu bằng Laser (trọng tâm: PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông,)", "Tiêu chuẩn loại trừ trong chuyên đề RF, HIFU, PDT & Body", "Biến chứng cấp tính thường gặp thuộc nhóm Nguyên lý Laser", "Hình ảnh đặc hiệu cho nhóm bệnh lý Triệt lông & IPL"], "correctIndex": 0, "explanation": "Hình ảnh thuộc phần Điều trị Tổn thương Mạch máu bằng Laser (tr.64). Điểm cốt lõi: PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Laser Mạch máu?", "followUpAnswer": "PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím."}, {"id": "spot_9", "chapter": "2", "imageFile": "img_013.jpg", "originalFigureCode": "Hình tr.76", "pageRef": "tr.76", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 76) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "C D | Gây ra trạng thái giống như giai đoạn catagen trong các nang tóc có sắc tố. Triệt lông tạm thời bằng laser dễ thực hiện hơn nhiều so với triệt lông vĩnh viễn khi sử dụng mức ", "options": ["Tiêu chuẩn loại trừ trong chuyên đề RF, HIFU, PDT & Body", "Hình ảnh đặc hiệu cho nhóm bệnh lý Nguyên lý Laser", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Điều trị Tổn thương Mạch máu bằng Laser (trọng tâm: PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông,)", "Biến chứng cấp tính thường gặp thuộc nhóm Laser Vi điểm"], "correctIndex": 2, "explanation": "Hình ảnh thuộc phần Điều trị Tổn thương Mạch máu bằng Laser (tr.76). Điểm cốt lõi: PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Laser Mạch máu?", "followUpAnswer": "PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím."}, {"id": "spot_10", "chapter": "3", "imageFile": "img_027.jpg", "originalFigureCode": "Hình tr.85", "pageRef": "tr.85", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 85) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "NGỌC TRAI 8 | Việc sử dụng kích thước điểm lớn nhất có thể giúp tối ưu hóa khả năng xuyên thấu và giảm thiểu số lượng xung cần thiết để bao phủ một vùng điều trị, từ đó giúp rút ng", "options": ["Tiêu chuẩn loại trừ trong chuyên đề Laser Vi điểm", "Biến chứng cấp tính thường gặp thuộc nhóm Nguyên lý Laser", "Hình ảnh đặc hiệu cho nhóm bệnh lý Laser Mạch máu", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Điều trị Tổn thương Sắc tố & Xóa Xăm (trọng tâm: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực )"], "correctIndex": 3, "explanation": "Hình ảnh thuộc phần Điều trị Tổn thương Sắc tố & Xóa Xăm (tr.85). Điểm cốt lõi: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Sắc tố & Xóa xăm?", "followUpAnswer": "Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt."}, {"id": "spot_11", "chapter": "3", "imageFile": "img_015.jpg", "originalFigureCode": "Hình tr.88", "pageRef": "tr.88", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 88) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "A B | Hình 4.7 Ví dụ về tình trạng tăng sắc tố da (A) và giảm sắc tố da vĩnh viễn (B) do triệt lông bằng laser (LHR).", "options": ["Hình ảnh/sơ đồ điển hình thuộc chuyên đề Điều trị Tổn thương Sắc tố & Xóa Xăm (trọng tâm: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực )", "Biến chứng cấp tính thường gặp thuộc nhóm RF, HIFU, PDT & Body", "Tiêu chuẩn loại trừ trong chuyên đề Laser Vi điểm", "Hình ảnh đặc hiệu cho nhóm bệnh lý Triệt lông & IPL"], "correctIndex": 0, "explanation": "Hình ảnh thuộc phần Điều trị Tổn thương Sắc tố & Xóa Xăm (tr.88). Điểm cốt lõi: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Sắc tố & Xóa xăm?", "followUpAnswer": "Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt."}, {"id": "spot_12", "chapter": "3", "imageFile": "img_016.jpg", "originalFigureCode": "Hình tr.94", "pageRef": "tr.94", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 94) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Hiện có nhiều thiết bị triệt lông bằng tia cực tím (IPL) được bán trên thị trường. Phần này sẽ cung cấp tổng quan về một số thành phần phổ biến của các thiết bị IPL. • Bộ lọc cắt v", "options": ["Hình ảnh đặc hiệu cho nhóm bệnh lý RF, HIFU, PDT & Body", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Điều trị Tổn thương Sắc tố & Xóa Xăm (trọng tâm: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực )", "Biến chứng cấp tính thường gặp thuộc nhóm Laser Vi điểm", "Tiêu chuẩn loại trừ trong chuyên đề RF Vi điểm & Biến chứng"], "correctIndex": 1, "explanation": "Hình ảnh thuộc phần Điều trị Tổn thương Sắc tố & Xóa Xăm (tr.94). Điểm cốt lõi: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Sắc tố & Xóa xăm?", "followUpAnswer": "Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt."}, {"id": "spot_13", "chapter": "3", "imageFile": "img_033.jpg", "originalFigureCode": "Hình tr.101", "pageRef": "tr.101", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 101) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Mặc dù IPL đã được nghiên cứu trên mọi loại da, nhưng chúng tôi thường chỉ sử dụng IPL cho bệnh nhân có loại da I–III và ưu tiên sử dụng laser Nd:YAG xung dài để triệt lông cho bện", "options": ["Hình ảnh đặc hiệu cho nhóm bệnh lý Laser Mạch máu", "Tiêu chuẩn loại trừ trong chuyên đề Laser Vi điểm", "Biến chứng cấp tính thường gặp thuộc nhóm Nguyên lý Laser", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Điều trị Tổn thương Sắc tố & Xóa Xăm (trọng tâm: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực )"], "correctIndex": 3, "explanation": "Hình ảnh thuộc phần Điều trị Tổn thương Sắc tố & Xóa Xăm (tr.101). Điểm cốt lõi: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Sắc tố & Xóa xăm?", "followUpAnswer": "Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt."}, {"id": "spot_14", "chapter": "3", "imageFile": "img_017.jpg", "originalFigureCode": "Hình tr.110", "pageRef": "tr.110", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 110) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "A B | Hình 6.3. Sự cải thiện các nếp nhăn và tình trạng rối loạn sắc tố sau 1 tháng điều trị với ba lần chăm sóc bằng Fraxel re:store. (Ảnh do Solta Medical cung cấp.) | A B", "options": ["Biến chứng cấp tính thường gặp thuộc nhóm Laser Mạch máu", "Hình ảnh đặc hiệu cho nhóm bệnh lý Laser Vi điểm", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Điều trị Tổn thương Sắc tố & Xóa Xăm (trọng tâm: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực )", "Tiêu chuẩn loại trừ trong chuyên đề RF, HIFU, PDT & Body"], "correctIndex": 2, "explanation": "Hình ảnh thuộc phần Điều trị Tổn thương Sắc tố & Xóa Xăm (tr.110). Điểm cốt lõi: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Sắc tố & Xóa xăm?", "followUpAnswer": "Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt."}, {"id": "spot_15", "chapter": "3", "imageFile": "img_018.jpg", "originalFigureCode": "Hình tr.113", "pageRef": "tr.113", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 113) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "A B", "options": ["Tiêu chuẩn loại trừ trong chuyên đề RF Vi điểm & Biến chứng", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Điều trị Tổn thương Sắc tố & Xóa Xăm (trọng tâm: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực )", "Biến chứng cấp tính thường gặp thuộc nhóm Laser Vi điểm", "Hình ảnh đặc hiệu cho nhóm bệnh lý Nguyên lý Laser"], "correctIndex": 1, "explanation": "Hình ảnh thuộc phần Điều trị Tổn thương Sắc tố & Xóa Xăm (tr.113). Điểm cốt lõi: Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Sắc tố & Xóa xăm?", "followUpAnswer": "Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt."}, {"id": "spot_16", "chapter": "4", "imageFile": "img_021.jpg", "originalFigureCode": "Hình tr.126", "pageRef": "tr.126", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 126) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "A B | Epidermal thickening | Increased dermal density", "options": ["Hình ảnh đặc hiệu cho nhóm bệnh lý RF, HIFU, PDT & Body", "Biến chứng cấp tính thường gặp thuộc nhóm RF Vi điểm & Biến chứng", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Triệt lông bằng Laser & Ánh sáng Xung (IPL) (trọng tâm: Tế bào gốc nang lông ở vùng phình (bulge) không chứa melanin; nhiệt ph)", "Tiêu chuẩn loại trừ trong chuyên đề Laser Mạch máu"], "correctIndex": 2, "explanation": "Hình ảnh thuộc phần Triệt lông bằng Laser & Ánh sáng Xung (IPL) (tr.126). Điểm cốt lõi: Tế bào gốc nang lông ở vùng phình (bulge) không chứa melanin; nhiệt phải khuếch tán từ thân tóc giàu melanin ra vùng phình nhờ độ rộng xung dài (10–40 ms).", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Triệt lông & IPL?", "followUpAnswer": "Tế bào gốc nang lông ở vùng phình (bulge) không chứa melanin; nhiệt phải khuếch tán từ thân tóc giàu melanin ra vùng phình nhờ độ rộng xung dài (10–40 ms)."}];
+window.IMAGE_QUIZ_DATA = [
+  {
+    "id": "spot_1",
+    "chapter": "1",
+    "imageFile": "img_003.jpg",
+    "originalFigureCode": "Ch.1",
+    "clinicalStem": "Quan sát sơ đồ đầu tay cầm laser chiếu qua biểu bì xuống mạch máu trung bì kèm tia phun xanh.",
+    "question": "Tia phun màu xanh (DCD cryogen spray) có vai trò chính gì trong an toàn laser?",
+    "morphologicalClues": "Đầu xịt làm lạnh tác động ngay bề mặt biểu bì trước/trong khi phát xung.",
+    "options": [
+      "Làm lạnh bảo vệ biểu bì khỏi bỏng nhiệt trong khi vẫn cho năng lượng tác động mạch máu đích ở trung bì",
+      "Khử khuẩn hoàn toàn vết thương hở",
+      "Làm giãn mạch máu da tối đa",
+      "Tăng hấp thụ tia UV của da"
+    ],
+    "correctIndex": 0,
+    "explanation": "Làm lạnh động (DCD) bảo vệ lớp biểu bì giàu melanin khỏi tổn thương nhiệt, cho phép dùng fluence cao hơn an toàn để xử lý mạch máu đích."
+  },
+  {
+    "id": "spot_2",
+    "chapter": "2",
+    "imageFile": "img_004.jpg",
+    "originalFigureCode": "Ch.2",
+    "clinicalStem": "Bệnh nhân có mảng đỏ tím bẩm sinh vùng trán trước và sau điều trị laser mạch máu.",
+    "question": "Loại laser được xem là lựa chọn đầu tay (tiêu chuẩn vàng) cho tổn thương này là gì?",
+    "morphologicalClues": "Bớt rượu vang (Port-Wine Stain) màu đỏ tím phẳng ở vùng trán.",
+    "options": [
+      "Laser Er:YAG 2940 nm",
+      "Laser CO2 bóc tách 10.600 nm",
+      "Laser nhuộm xung (PDL) bước sóng 585–595 nm",
+      "Ánh sáng LED xanh 415 nm"
+    ],
+    "correctIndex": 2,
+    "explanation": "PDL 585–595 nm nhắm chọn lọc oxyhemoglobin trong mạch máu giãn của bớt rượu vang."
+  },
+  {
+    "id": "spot_3",
+    "chapter": "2",
+    "imageFile": "img_013.jpg",
+    "originalFigureCode": "Ch.2",
+    "clinicalStem": "Bệnh nhân có giãn mao mạch, teo da và rối loạn sắc tố dạng lưới đối xứng vùng cổ – ngực trên.",
+    "question": "Tên gọi của tổn thương này là gì?",
+    "morphologicalClues": "Phối hợp hồng ban, giãn mạch, tăng/giảm sắc tố ở vùng phơi nắng cổ – ngực, thường chừa vùng dưới cằm.",
+    "options": [
+      "Poikiloderma of Civatte",
+      "Mụn trứng cá đỏ thể mụn mủ",
+      "Viêm da cơ địa cấp",
+      "Bớt sắc tố Ota"
+    ],
+    "correctIndex": 0,
+    "explanation": "Poikiloderma of Civatte liên quan phơi nắng mạn tính, thường đáp ứng tốt với PDL hoặc IPL."
+  },
+  {
+    "id": "spot_4",
+    "chapter": "3",
+    "imageFile": "img_006.jpg",
+    "originalFigureCode": "Ch.3",
+    "clinicalStem": "Quan sát mu bàn tay có nhiều dát nâu giới hạn rõ trên vùng da phơi nắng.",
+    "question": "Chẩn đoán phù hợp nhất và bước sóng laser thường dùng để xử lý?",
+    "morphologicalClues": "Các dát nâu phẳng đồng nhất trên mu bàn tay (đồi mồi / solar lentigines).",
+    "options": [
+      "Đồi mồi (solar lentigines) — thường đáp ứng laser sắc tố Q-switched/picosecond hoặc IPL",
+      "Viêm mô tế bào — dùng PDL 595 nm",
+      "Bệnh vảy nến thể mảng — dùng UVB băng hẹp",
+      "Nấm da thân — dùng laser CO2 bóc tách"
+    ],
+    "correctIndex": 0,
+    "explanation": "Solar lentigines do tích lũy melanin nông đáp ứng rất nhanh với laser Q-switched/picosecond (532/755 nm) hoặc IPL."
+  },
+  {
+    "id": "spot_5",
+    "chapter": "3",
+    "imageFile": "img_007.jpg",
+    "originalFigureCode": "Ch.3",
+    "clinicalStem": "Bệnh nhân đang đeo kính bảo vệ mắt kim loại khi điều trị mảng sắc tố lan tỏa đối xứng vùng má.",
+    "question": "Vì sao trong điều trị sắc tố gần hốc mắt phải dùng kính kim loại (metal eye shield)?",
+    "morphologicalClues": "Tổn thương nám má (melasma) nằm sát mi dưới và sống mũi.",
+    "options": [
+      "Chặn tuyệt đối tia laser xuyên qua gây tổn thương giác mạc và võng mạc",
+      "Tăng phản xạ laser vào lớp biểu bì",
+      "Giúp làm mát da vùng má nhanh hơn",
+      "Chỉ để che mặt bệnh nhân khỏi ánh sáng phòng mổ"
+    ],
+    "correctIndex": 0,
+    "explanation": "Melanin ở mống mắt và võng mạc hấp thụ mạnh bước sóng laser; kính kim loại bảo vệ toàn diện khi bắn gần vùng mắt."
+  },
+  {
+    "id": "spot_6",
+    "chapter": "4",
+    "imageFile": "img_010.jpg",
+    "originalFigureCode": "Ch.4",
+    "clinicalStem": "Ảnh so sánh trước – sau triệt lông bằng laser vùng môi trên và nách.",
+    "question": "Lông ở pha sinh trưởng nào đáp ứng hiệu quả nhất với laser triệt lông?",
+    "morphologicalClues": "Mật độ lông dày và sẫm màu giảm rõ sau liệu trình nhiều buổi.",
+    "options": [
+      "Pha catagen muộn",
+      "Pha telogen (pha nghỉ)",
+      "Lông bạc không có melanin",
+      "Pha anagen (pha tăng trưởng)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ở pha anagen, nang lông giàu melanin và gắn sát nhú bì nên truyền nhiệt phá hủy tế bào mầm tốt nhất."
+  },
+  {
+    "id": "spot_7",
+    "chapter": "4",
+    "imageFile": "img_012.jpg",
+    "originalFigureCode": "Ch.4",
+    "clinicalStem": "Quan sát vùng da có một ô chữ nhật sạch lông rõ rệt trên nền da nhiều lông.",
+    "question": "Mục đích của việc bắn thử test patch như hình này trước khi điều trị toàn vùng?",
+    "morphologicalClues": "Ranh giới test patch vuông vức cho thấy hiệu quả rụng lông và phản ứng da tại chỗ.",
+    "options": [
+      "Chẩn đoán nấm sợi ở nang lông",
+      "Tăng tốc độ mọc lại của lông xung quanh",
+      "Xác định fluence tối ưu đạt hiệu quả mà không gây bỏng hay rối loạn sắc tố trên tuýp da bệnh nhân",
+      "Đánh giá độ dày xương nền"
+    ],
+    "correctIndex": 2,
+    "explanation": "Test patch giúp cá thể hóa thông số năng lượng và độ dài xung an toàn, đặc biệt trên da Fitzpatrick IV–VI."
+  },
+  {
+    "id": "spot_8",
+    "chapter": "4",
+    "imageFile": "img_016.jpg",
+    "originalFigureCode": "Ch.4",
+    "clinicalStem": "Trên cẳng tay bệnh nhân xuất hiện các dải giảm sắc tố hình chữ nhật xếp hàng (footprinting).",
+    "question": "Nguyên nhân kỹ thuật điển hình gây ra biến chứng này sau IPL/laser?",
+    "morphologicalClues": "Các vết nhạt màu hình chữ nhật trùng khớp kích thước đầu tinh thể IPL.",
+    "options": [
+      "Dùng kem dưỡng ẩm không mùi",
+      "Dùng năng lượng quá cao hoặc chồng lấp xung trên da rám nắng/tối màu",
+      "Bắn laser quá xa mặt da 10 cm",
+      "Bệnh nhân rửa tay bằng nước lạnh sau điều trị"
+    ],
+    "correctIndex": 1,
+    "explanation": "Footprinting xảy ra do năng lượng quá cao so với nền sắc tố biểu bì, thường kèm bỏng nông và giảm sắc tố sau viêm."
+  },
+  {
+    "id": "spot_9",
+    "chapter": "5",
+    "imageFile": "img_017.jpg",
+    "originalFigureCode": "Ch.5",
+    "clinicalStem": "Ảnh mô học nhuộm H&E minh họa lớp biểu bì dày lên và tăng mật độ chất nền trung bì sau laser.",
+    "question": "Biến đổi mô học này đặc trưng cho cơ chế tác dụng của nhóm thiết bị nào?",
+    "morphologicalClues": "Nhãn mô học ghi nhận tăng độ dày biểu bì và tăng mật độ collagen trung bì.",
+    "options": [
+      "Laser triệt lông bước sóng ngắn",
+      "Tiêm dung dịch nước muối đẳng trương",
+      "Lột da siêu nông bằng nước hoa hồng",
+      "Laser tái tạo bề mặt vi điểm không bóc tách (NAFR)"
+    ],
+    "correctIndex": 3,
+    "explanation": "NAFR tạo các vùng vi nhiệt (MTZ) kích thích tái cấu trúc collagen và dày lớp trung bì trong khi giữ nguyên lớp sừng."
+  },
+  {
+    "id": "spot_10",
+    "chapter": "5",
+    "imageFile": "img_018.jpg",
+    "originalFigureCode": "Ch.5",
+    "clinicalStem": "Ảnh cận cảnh vùng đuôi mắt cải thiện rõ rệt các nếp nhăn tĩnh sau liệu trình tái tạo bề mặt.",
+    "question": "Biến chứng cần phòng ngừa hàng đầu khi tái tạo bề mặt vùng quanh mắt ở người có tiền sử herpes?",
+    "morphologicalClues": "Nếp nhăn chân chim (crow's feet) giảm sâu sau laser tái tạo bề mặt.",
+    "options": [
+      "Viêm khớp dạng thấp cấp",
+      "Tái hoạt virus Herpes simplex (HSV) lan tỏa — cần dự phòng kháng virus trước thủ thuật",
+      "Loét dạ dày tá tràng",
+      "Tắc tĩnh mạch sâu chi dưới"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tái tạo bề mặt (đặc biệt laser bóc tách) có nguy cơ kích hoạt HSV gây sẹo lan rộng nếu không dự phòng acyclovir/valacyclovir."
+  },
+  {
+    "id": "spot_11",
+    "chapter": "6",
+    "imageFile": "img_019.jpg",
+    "originalFigureCode": "Ch.6",
+    "clinicalStem": "Ảnh so sánh cải thiện độ săn chắc vùng hàm dưới và nọng cằm không phẫu thuật.",
+    "question": "Thiết bị năng lượng nào nhắm tới lớp SMAS (~4,5 mm) để nâng cơ không xâm lấn?",
+    "morphologicalClues": "Đường viền hàm dưới gọn hơn mà không có vết rạch hay tổn thương bề mặt da.",
+    "options": [
+      "Siêu âm hội tụ vi điểm (MFU/HIFU)",
+      "Laser Q-switched 532 nm",
+      "Ánh sáng LED xanh 415 nm",
+      "Lột hóa chất glycolic 20%"
+    ],
+    "correctIndex": 0,
+    "explanation": "MFU/HIFU tập trung nhiệt tại độ sâu 1,5–4,5 mm (đến lớp SMAS) tạo co rút collagen và nâng cơ."
+  },
+  {
+    "id": "spot_12",
+    "chapter": "6",
+    "imageFile": "img_027.jpg",
+    "originalFigureCode": "Ch.6",
+    "clinicalStem": "Ảnh vùng đùi bên trước – sau điều trị cải thiện sần vỏ cam (cellulite) và săn chắc mô.",
+    "question": "Cơ chế phối hợp thường dùng trong các thiết bị tạo đường nét cơ thể/cellulite không xâm lấn?",
+    "morphologicalClues": "Bề mặt da sần lõm vùng đùi trở nên phẳng và mịn hơn sau liệu trình.",
+    "options": [
+      "Phối hợp sóng vô tuyến (RF), hồng ngoại và massage hút chân không cơ học",
+      "Tiêm corticoid nồng độ cao diện rộng",
+      "Chiếu tia X liều cao tại chỗ",
+      "Áp lạnh gây bỏng sâu độ 3"
+    ],
+    "correctIndex": 0,
+    "explanation": "Các hệ thống như VelaShape phối hợp RF + hồng ngoại + hút chân không giúp tăng lưu thông, làm nóng mô mỡ nông và cải thiện cellulite."
+  },
+  {
+    "id": "spot_13",
+    "chapter": "7",
+    "imageFile": "img_029.jpg",
+    "originalFigureCode": "Ch.7",
+    "clinicalStem": "Sơ đồ so sánh kim RF vi điểm có bọc cách điện (insulated) và không bọc cách điện (non-insulated).",
+    "question": "Ưu điểm chính của kim RF vi điểm có bọc cách điện trên da tối màu (Fitzpatrick IV–VI)?",
+    "morphologicalClues": "Phần thân kim gần biểu bì được bọc cách điện, chỉ phát nhiệt tại đầu kim trong trung bì.",
+    "options": [
+      "Không cần gây tê tại chỗ trong mọi trường hợp",
+      "Chỉ dùng được để xóa hình xăm màu xanh",
+      "Bảo vệ lớp biểu bì khỏi tổn thương nhiệt, giảm nguy cơ tăng sắc tố sau viêm (PIH)",
+      "Phát nhiệt mạnh nhất ngay tại lớp sừng"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kim bọc cách điện tập trung năng lượng RF ở trung bì sâu, tránh làm nóng quá mức biểu bì giàu melanin."
+  },
+  {
+    "id": "spot_14",
+    "chapter": "7",
+    "imageFile": "img_033.jpg",
+    "originalFigureCode": "Ch.7",
+    "clinicalStem": "Ảnh vùng nách sau nghiệm pháp tinh bột – iod (Minor's test) trước khi điều trị tăng tiết mồ hôi bằng RF vi điểm.",
+    "question": "Vùng chuyển màu xanh tím đậm trên hình biểu thị điều gì?",
+    "morphologicalClues": "Khu vực da đổi sang màu tím đen khi tinh bột phản ứng với iod trong môi trường ẩm.",
+    "options": [
+      "Biểu hiện nhiễm nấm kẽ nách",
+      "Vùng thiếu máu cục bộ cần cấp cứu",
+      "Vùng da đã bị hoại tử do bỏng laser",
+      "Khu vực tuyến mồ hôi hoạt động mạnh nhất cần tập trung điều trị"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nghiệm pháp Minor's starch–iodine giúp định vị chính xác vùng tăng tiết mồ hôi nách trước khi điều trị bằng RF vi điểm hoặc Botulinum toxin."
+  }
+];

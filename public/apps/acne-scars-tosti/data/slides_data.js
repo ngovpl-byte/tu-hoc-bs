@@ -158,7 +158,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong TCA CROSS, tránh để axit tràn ra vùng da lành xung quanh để không làm rộng miệng sẹo.",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_020.jpg",
     "imageCaption": "Hiệu quả tái tạo sẹo mụn lan tỏa sau lột da sâu",
     "speakerNotes": "Nhấn mạnh an toàn tim mạch khi sử dụng phenol."
   },
@@ -190,7 +190,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn có sẵn hyaluronidase khi tiêm chất làm đầy HA để xử lý kịp thời nếu tiêm quá nông hoặc tắc mạch.",
-    "imageFile": "img_030.jpg",
+    "imageFile": "img_029.jpg",
     "imageCaption": "Cải thiện vùng má lõm do sẹo mụn sau điều trị bằng chất làm đầy",
     "speakerNotes": "Lựa chọn filler theo độ sâu và mức độ xơ dính của đáy sẹo."
   },
@@ -206,7 +206,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không tiêm PLLA vào vùng quanh mắt hoặc quá nông trong trung bì.",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_031.jpg",
     "imageCaption": "Cải thiện sẹo mụn teo vùng má trước và sau tiêm PLLA",
     "speakerNotes": "Vai trò hiệp đồng của chất kích thích sinh học và PRP."
   },
@@ -294,7 +294,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Đầu kim RF cách điện giúp bảo vệ thượng bì khỏi bỏng nhiệt và giảm thiểu nguy cơ PIH.",
     "imageFile": "img_048.jpg",
-    "imageCaption": "Cải thiện ban đỏ và nền da sẹo mụn bằng laser xung dài 1064 nm",
+    "imageCaption": "Liệu pháp quang khí nén (photopneumatic) cải thiện mụn trứng cá viêm hoạt động và hồng ban sau mụn.",
     "speakerNotes": "RF vi kim là cầu nối an toàn giữa hiệu quả nhiệt sâu và bảo vệ sắc tố."
   },
   {

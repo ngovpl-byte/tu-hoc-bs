@@ -3,7 +3,7 @@ window.SLIDES_DATA = [
     "chapter": "0",
     "layout": "title",
     "title": "Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng",
-    "subtitle": "Tổng hợp 10 chuyên đề trọng tâm · 44 MCQ · 14 Spot Test · 10 Case Rubric 10đ",
+    "subtitle": "Tổng hợp 10 chuyên đề trọng tâm · 44 MCQ · 13 Spot Test · 10 Case Rubric 10đ",
     "bullets": [
       "Phần 1 (Chương 1–4): Lịch sử Pistor, giải phẫu da – cellulite, dược lý phân giải mỡ và kỹ thuật tiêm chuẩn",
       "Phần 2 (Chương 5–7): Đánh giá bệnh nhân, tạo hình cơ thể không phẫu thuật (NSBC) và PPC/Deoxycholate",
@@ -178,7 +178,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thiết bị hỗ trợ điện tử đặc biệt hữu ích khi thực hiện kỹ thuật Nappage diện rộng vùng đùi mông hoặc da đầu.",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_007.jpg",
     "imageCaption": "Thiết bị tiêm mesotherapy hỗ trợ điện tử giúp kiểm soát độ sâu chính xác",
     "speakerNotes": "Giới thiệu dụng cụ tiêm thủ công và tự động."
   },
