@@ -9,12 +9,12 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Bối cảnh lịch sử nào đã thúc đẩy bước nhảy vọt lớn nhất về kỹ thuật tái tạo hàm mặt và vạt ống như trong tư liệu này?",
     "morphologicalClues": "Các khuyết hổng xuyên sâu vùng mặt do mảnh đạn và bỏng nặng được ghi chép minh họa trước phẫu thuật.",
     "options": [
+      "Phong trào tiêm chất làm đầy thẩm mỹ năm 2020",
       "Chấn thương hàm mặt hàng loạt trong Chiến tranh Thế giới thứ nhất",
       "Phẫu thuật nội soi khớp gối thế kỷ XXI",
-      "Phong trào tiêm chất làm đầy thẩm mỹ năm 2020",
       "Điều trị bỏng nắng bằng kem dưỡng ẩm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Chiến tranh Thế giới thứ nhất đã tạo nên làn sóng phát triển vượt bậc của phẫu thuật tạo hình hàm mặt với các kỹ thuật vạt ống (tubed pedicle flap) của Harold Gillies.",
     "followUpQuestion": "Nguyên lý cơ bản đầu tiên khi tiếp cận tái tạo khuyết hổng mặt phức tạp là gì?",
     "followUpAnswer": "Phục hồi đủ cả ba lớp giải phẫu: lớp lót (niêm mạc), khung nâng đỡ (xương/sụn) và lớp che phủ (da)."
@@ -29,12 +29,12 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Kỹ thuật phẫu thuật kinh điển nào thường được vẽ theo các đường zíc-zắc dọc dải sẹo này để giải phóng co kéo và làm dài trục sẹo?",
     "morphologicalClues": "Dải sẹo xơ dày căng ngang qua nếp gấp gây kéo co mô mềm lân cận, có các đường mực đánh dấu góc chéo hai bên.",
     "options": [
-      "Cắt bỏ đơn thuần và khâu ép thẳng",
       "Tạo hình chữ Z (Z-plasty) đơn hoặc nhiều vạt liên tiếp",
       "Bôi kem làm trắng da thông thường",
+      "Cắt bỏ đơn thuần và khâu ép thẳng",
       "Chỉ tiêm độc tố botulinum vào dải sẹo"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Tạo hình chữ Z giúp giải phóng lực căng dọc trục sẹo, đổi hướng sẹo song song đường căng da nghỉ và làm dài sẹo (góc 60° tăng ~75%).",
     "followUpQuestion": "Vì sao không nên chỉ cắt bỏ dải sẹo co kéo rồi khâu thẳng lại?",
     "followUpAnswer": "Khâu thẳng giữ nguyên trục lực căng cũ khiến vết mổ rất dễ tái phát co kéo nặng hơn."
@@ -49,10 +49,10 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Mục tiêu chức năng và thẩm mỹ chính của phẫu thuật sửa sẹo vùng quanh ổ mắt trong trường hợp này là gì?",
     "morphologicalClues": "Đường viền mi mắt và rãnh khóe mắt trái được giải phóng co kéo, cải thiện độ cân xứng và hình thái mắt.",
     "options": [
+      "Gây sụp mi chủ động để bảo vệ giác mạc",
       "Làm mất hoàn toàn lông mày bên trái",
-      "Thay thế toàn bộ nhãn cầu",
       "Giải phóng lực kéo sẹo, phục hồi vị trí giải phẫu tự nhiên của mi mắt và giấu sẹo theo đường rãnh tự nhiên",
-      "Gây sụp mi chủ động để bảo vệ giác mạc"
+      "Thay thế toàn bộ nhãn cầu"
     ],
     "correctIndex": 2,
     "explanation": "Vùng quanh ổ mắt có mô mềm mỏng, rất nhạy cảm với lực kéo sẹo; sửa sẹo cần giải phóng căng và tái lập trục mi tự nhiên.",
@@ -69,9 +69,9 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Tình trạng sẹo đỏ, gồ nhẹ nhưng vẫn giới hạn đúng trong đường rạch phẫu thuật ban đầu như trong hình là gì?",
     "morphologicalClues": "Các dải sẹo dọc và ngang theo nếp lằn dưới vú hơi dày đỏ, không lan rộng thành khối u vượt khỏi đường mổ gốc.",
     "options": [
-      "U hắc tố ác tính di căn",
       "Bất thường mạch máu bẩm sinh",
       "Áp-xe hoại tử tuyến vú",
+      "U hắc tố ác tính di căn",
       "Sẹo phì đại (hypertrophic scar)"
     ],
     "correctIndex": 3,
@@ -90,9 +90,9 @@ window.IMAGE_QUIZ_DATA = [
     "morphologicalClues": "Độ nhô và thể tích môi trên – dưới được cải thiện rõ rệt và duy trì ổn định lâu dài sau 16 tháng.",
     "options": [
       "Tế bào mỡ sống tự thân hòa nhập mô lành, cho kết quả duy trì lâu dài và không gây phản ứng dị vật",
+      "Có thể hòa tan tức thì bằng hyaluronidase",
       "Không cần bất kỳ bước sát khuẩn nào",
-      "Mỡ ghép không bao giờ bị tiêu giảm một phần",
-      "Có thể hòa tan tức thì bằng hyaluronidase"
+      "Mỡ ghép không bao giờ bị tiêu giảm một phần"
     ],
     "correctIndex": 0,
     "explanation": "Ghép mỡ tự thân khi thực hiện đúng kỹ thuật tạo độ đầy tự nhiên và tồn tại bền vững lâu dài nhờ phần tế bào mỡ sống bám mạch.",
@@ -109,12 +109,12 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Tên gọi của kỹ thuật tái tạo xương được minh họa trong hình là gì?",
     "morphologicalClues": "Khung cố định ngoài có hai cụm kim xuyên vào hai đoạn xương bàn sau đường cắt xương để tách dần khoảng cách theo thời gian.",
     "options": [
+      "Tiêm corticosteroid nội khớp",
       "Ghép da xẻ mỏng",
       "Kéo giãn xương (Distraction osteogenesis)",
-      "Cắt cụt toàn bộ bàn tay",
-      "Tiêm corticosteroid nội khớp"
+      "Cắt cụt toàn bộ bàn tay"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Kéo giãn xương (Ilizarov) tạo ra xương mới và đồng thời kéo giãn cả mô mềm, thần kinh, mạch máu phủ ngoài mà không cần lấy xương từ nơi khác.",
     "followUpQuestion": "Tốc độ kéo giãn xương chuẩn mỗi ngày là bao nhiêu?",
     "followUpAnswer": "Khoảng 1 mm/ngày (thường chia nhỏ thành nhiều nhịp mỗi ngày) sau giai đoạn tiềm ẩn 5–7 ngày."
@@ -129,12 +129,12 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Tình trạng dị tật bẩm sinh nào đang được tái tạo bằng khung sụn sườn tự thân điêu khắc 3D trong hình?",
     "morphologicalClues": "Mất hoặc thiểu sản nặng cấu trúc vành tai ngoài bẩm sinh; khung sụn trắng – xanh tái lập gờ luân, đối luân và hố thuyền.",
     "options": [
-      "Khe hở môi trên hai bên",
-      "Dính ngón tay bẩm sinh",
       "Tật tai nhỏ bẩm sinh (Microtia)",
-      "Thoát vị rốn bẩm sinh"
+      "Thoát vị rốn bẩm sinh",
+      "Dính ngón tay bẩm sinh",
+      "Khe hở môi trên hai bên"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Điêu khắc khung sụn sườn tự thân ba chiều là tiêu chuẩn vàng trong tái tạo vành tai cho bệnh nhân microtia bẩm sinh.",
     "followUpQuestion": "Độ tuổi thường được chọn để bắt đầu phẫu thuật tái tạo tai bằng sụn sườn tự thân là khi nào?",
     "followUpAnswer": "Thường khoảng 6–10 tuổi khi lồng ngực trẻ đủ lớn để cung cấp đủ thể tích sụn sườn và tai đối bên đã gần đạt kích thước người lớn."
@@ -149,12 +149,12 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Phương tiện chẩn đoán hình ảnh nào được sử dụng để lập bản đồ các nhánh xuyên (perforator) trước khi bóc tách vạt DIEP hoặc ALT?",
     "morphologicalClues": "Hình ảnh 3D có màu đỏ sắc nét tái hiện hệ động mạch chậu, động mạch thượng vị dưới sâu và các nhánh xuyên đi lên da.",
     "options": [
-      "Siêu âm ổ bụng tổng quát trắng đen",
       "Chụp X-quang ngực thẳng",
       "Nội soi dạ dày ống mềm",
-      "Chụp cắt lớp vi tính mạch máu 3D (CT Angiography – CTA)"
+      "Chụp cắt lớp vi tính mạch máu 3D (CT Angiography – CTA)",
+      "Siêu âm ổ bụng tổng quát trắng đen"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "CTA 3D cung cấp bản đồ chính xác vị trí thoát, đường đi trong cơ và đường kính của các nhánh xuyên, giúp rút ngắn thời gian mổ vạt.",
     "followUpQuestion": "Ưu điểm chính của việc sử dụng bản đồ CTA trước mổ đối với vạt DIEP là gì?",
     "followUpAnswer": "Chọn đúng nhánh xuyên trội nhất, tránh bóc tách thừa gây tổn thương bao cơ thẳng bụng và giảm biến chứng thành bụng."
@@ -169,12 +169,12 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Vạt cơ–da nào được minh họa trong sơ đồ giải phẫu và ứng dụng lâm sàng trên?",
     "morphologicalClues": "Hình tam giác cơ trải dài từ xương chẩm và các gai sống cổ – ngực bám ra xương bả vai và xương đòn.",
     "options": [
+      "Vạt cơ bụng chân (Gastrocnemius)",
       "Vạt cơ–da cơ thang (Trapezius musculocutaneous flap)",
-      "Vạt cơ–da cơ thẳng bụng (TRAM)",
       "Vạt cơ thon (Gracilis)",
-      "Vạt cơ bụng chân (Gastrocnemius)"
+      "Vạt cơ–da cơ thẳng bụng (TRAM)"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Vạt cơ–da cơ thang dọc là một giải pháp tin cậy trong tái tạo các khuyết hổng vùng đầu mặt cổ phức tạp.",
     "followUpQuestion": "Thần kinh nào chi phối vận động chính cho cơ thang cần lưu ý bảo tồn?",
     "followUpAnswer": "Dây thần kinh phụ (dây sọ số XI)."
@@ -189,12 +189,12 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Theo sơ đồ này, sự kiện trọng tâm cuối cùng ở ty thể dẫn đến hoại tử tế bào là gì?",
     "morphologicalClues": "Chuỗi mũi tên: Thiếu máu → Nhiễm toan nội bào → Hoạt hóa NHE-1 → Tăng Na⁺ → Trao đổi Na⁺/Ca²⁺ → Quá tải Ca²⁺ → Ty thể → Chết tế bào.",
     "options": [
-      "Đóng kín hoàn toàn màng tế bào nhân",
       "Mở lỗ thấm ty thể (mitochondrial permeability pores), khử cực màng ty thể và suy giảm tổng hợp ATP",
       "Tăng sản xuất collagen type I tức thì",
-      "Phân bào giảm nhiễm tạo tế bào mới"
+      "Phân bào giảm nhiễm tạo tế bào mới",
+      "Đóng kín hoàn toàn màng tế bào nhân"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Quá tải Ca²⁺ nội bào gây mở các lỗ thấm chuyển tiếp trên ty thể, làm mất điện thế màng ty thể, ngừng tổng hợp ATP và dẫn tới hoại tử.",
     "followUpQuestion": "Loại mô nào trong vạt phức hợp nhạy cảm nhất với thiếu máu cục bộ?",
     "followUpAnswer": "Mô cơ vân rất nhạy cảm (chỉ chịu thiếu máu nóng vài giờ), trong khi da và xương chịu đựng được lâu hơn."
@@ -209,12 +209,12 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Kiểu thiết kế vạt phức hợp này trong phẫu thuật vi mạch gọi là gì?",
     "morphologicalClues": "Hai thành phần mô khác nhau (đảo da và khối cơ) tách biệt rõ để xoay độc lập nhưng cùng chung một gốc mạch nuôi.",
     "options": [
-      "Mảnh ghép da toàn phần",
       "Túi giãn mô chữ nhật",
-      "Vạt chimeric (vạt khảm phức hợp)",
-      "Vạt tại chỗ đẩy trượt đơn thuần"
+      "Mảnh ghép da toàn phần",
+      "Vạt tại chỗ đẩy trượt đơn thuần",
+      "Vạt chimeric (vạt khảm phức hợp)"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Vạt chimeric kết hợp linh hoạt nhiều loại mô (da, cơ, xương) chỉ qua một cặp miệng nối vi phẫu, lý tưởng cho khuyết hổng 3D lớn.",
     "followUpQuestion": "Vì sao vạt chimeric đặc biệt hữu ích trong tái tạo vùng đầu mặt cổ?",
     "followUpAnswer": "Cho phép vừa lấp đầy hốc rỗng sâu (bằng cơ), vừa tái tạo lớp da che phủ hay niêm mạc (bằng đảo da) ở các góc độ khác nhau."
@@ -230,11 +230,11 @@ window.IMAGE_QUIZ_DATA = [
     "morphologicalClues": "Tổn thương màu đỏ rượu vang không gồ cao kiểu khối u, hiện diện từ lúc sinh và không tự thoái triển theo tuổi.",
     "options": [
       "U mạch máu trẻ em giai đoạn thoái triển",
+      "Dị dạng mao mạch (bớt rượu vang / port-wine stain)",
       "U hắc tố ác tính dạng nốt",
-      "Sẹo lồi vùng má",
-      "Dị dạng mao mạch (bớt rượu vang / port-wine stain)"
+      "Sẹo lồi vùng má"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Bớt rượu vang là dị dạng mao mạch lưu lượng thấp (GLUT-1 âm tính), không tự mất đi và điều trị ưu tiên bằng laser xung màu (PDL).",
     "followUpQuestion": "Nếu dị dạng mao mạch vùng mặt phân bố theo nhánh V1 (mắt), cần tầm soát hội chứng thần kinh – mắt nào?",
     "followUpAnswer": "Hội chứng Sturge–Weber (nguy cơ tăng nhãn áp và dị dạng mạch màng mềm não gây động kinh)."
@@ -249,12 +249,12 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Vai trò lâm sàng chính của các mũi tên trắng chỉ nốt tăng chuyển hóa FDG tại phổi và gan trong bệnh cảnh u hắc tố ác tính (melanoma) là gì?",
     "morphologicalClues": "Nhiều nốt đặc rõ ở hai trường phổi và giảm tỷ trọng ở gan trên CT tương ứng với các ổ bắt màu sáng trên PET.",
     "options": [
-      "Phát hiện các ổ di căn xa để phân giai đoạn IV và định hướng điều trị toàn thân",
+      "Chẩn đoán dị dạng mao mạch bẩm sinh",
       "Đánh giá độ sâu Breslow của u nguyên phát",
-      "Đo chiều dày lớp sừng biểu bì",
-      "Chẩn đoán dị dạng mao mạch bẩm sinh"
+      "Phát hiện các ổ di căn xa để phân giai đoạn IV và định hướng điều trị toàn thân",
+      "Đo chiều dày lớp sừng biểu bì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "CT và PET toàn thân là công cụ nhạy bén nhất để phát hiện di căn xa của melanoma, giúp tránh các phẫu thuật mở rộng không mang lại lợi ích sống còn.",
     "followUpQuestion": "Các cơ quan thường bị di căn xa nhất của melanoma là gì?",
     "followUpAnswer": "Phổi, gan, xương, não và mô dưới da/hạch xa."
@@ -269,12 +269,12 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Tên gọi của tổn thương sắc tố bẩm sinh này và mục đích chính của việc phẫu thuật cắt bỏ theo thì là gì?",
     "morphologicalClues": "Mảng da màu nâu sẫm rộng kiểu 'bớt áo bơi' ở trẻ nhỏ, được cắt bỏ dần qua nhiều lần mổ (A → B → C → D → E).",
     "options": [
-      "Dày sừng ánh sáng; điều trị bằng kem chống nắng",
       "Nốt ruồi hắc tố bẩm sinh khổng lồ (giant congenital melanocytic nevus); giảm nguy cơ tiến triển melanoma và cải thiện thẩm mỹ",
+      "Dày sừng ánh sáng; điều trị bằng kem chống nắng",
       "U mạch máu trẻ em; tiêm propranolol",
       "Sẹo phì đại sau bỏng nước sôi"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Nốt ruồi hắc tố bẩm sinh khổng lồ có nguy cơ hóa ác thành melanoma cao hơn nhiều so với nốt ruồi thông thường, cần theo dõi sát hoặc cắt bỏ theo thì/giãn mô.",
     "followUpQuestion": "Vì sao phải cắt bỏ theo nhiều thì (serial excision) thay vì cắt trọn một lần duy nhất?",
     "followUpAnswer": "Để tận dụng độ giãn tự nhiên của da lành lân cận, tránh phải ghép da diện rộng gây co kéo và sẹo xấu."
@@ -289,10 +289,10 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Kỹ thuật phẫu thuật thần kinh ngoại biên nào thường được phối hợp để cung cấp tín hiệu điều khiển trực quan cho loại cánh tay giả robot này?",
     "morphologicalClues": "Các khớp ngón tay và cổ tay giả hoạt động linh hoạt bằng năng lượng ngoài gắn ổ tiếp nhận qua vai.",
     "options": [
+      "Chụp ảnh 3D bằng điện thoại",
       "Tiêm hyaluronidase vào khớp vai",
-      "Ghép da xẻ mỏng vùng mỏm cụt",
       "Tái phân bố thần kinh đích (Targeted Muscle Reinnervation – TMR)",
-      "Chụp ảnh 3D bằng điện thoại"
+      "Ghép da xẻ mỏng vùng mỏm cụt"
     ],
     "correctIndex": 2,
     "explanation": "TMR chuyển các đầu dây thần kinh chi bị cắt vào các vùng cơ lành (như cơ ngực), khuếch đại tín hiệu điều khiển để cảm biến trên cánh tay giả robot đọc hiểu và vận động chính xác.",

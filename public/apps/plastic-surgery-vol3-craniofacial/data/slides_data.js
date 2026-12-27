@@ -81,7 +81,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Sẹo đường rạch vành đai được giấu kín hoàn toàn trong vùng có tóc.",
     "imageFile": "img_035.jpg",
-    "imageCaption": "Thiết kế đường rạch vành đai tiếp cận tầng mặt trên.",
+    "imageCaption": "Minh họa giải phẫu vùng đầu, trán và đường chân tóc tham chiếu khi lập kế hoạch tiếp cận tầng mặt trên.",
     "speakerNotes": "Nhắc lưu ý bảo vệ lớp mỡ thái dương nông để tránh liệt cơ trán sau mổ."
   },
   {
@@ -188,8 +188,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ quên lớp lót trong vì co rút niêm mạc sẽ kéo sập đầu mũi.",
-    "imageFile": "img_029.jpg",
-    "imageCaption": "Vạt rãnh mũi má một thì tái tạo khuyết hổng vùng cánh mũi.",
+    "imageFile": "img_030.jpg",
+    "imageCaption": "Giải phẫu động mạch mặt – động mạch góc và lớp cơ vùng rãnh mũi má ứng dụng trong tạo hình mũi.",
     "speakerNotes": "Giới thiệu triết lý đánh lừa thị giác bằng ranh giới sáng tối của mũi."
   },
   {

@@ -149,7 +149,7 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_024.jpg",
     "originalFigureCode": "Hình 2.4",
     "pageRef": "Chương 1",
-    "clinicalStem": "Sơ đồ vùng vô cảm trên trán, phần trong mi trên và gian mày.",
+    "clinicalStem": "Ảnh lâm sàng kỹ thuật tiêm phong bế thần kinh cảm giác tại vùng bờ trên ổ mắt (mũi kim hướng vào rãnh trên ổ mắt).",
     "question": "Cặp dây thần kinh cảm giác nào được phong bế để đạt vùng vô cảm này?",
     "morphologicalClues": [
       "Vùng da trán đến chân tóc",
@@ -166,30 +166,6 @@ window.IMAGE_QUIZ_DATA = [
     "explanation": "Phong bế tại bờ trên ổ mắt dọc đường giữa đồng tử giúp vô cảm tốt toàn bộ vùng trán và phần trong mi trên.",
     "followUpQuestion": "Cần phòng tránh tai biến gì khi tiêm tại vị trí này?",
     "followUpAnswer": "Tránh đẩy mũi kim quá sâu vào trong hốc mắt gây tụ máu hậu nhãn cầu."
-  },
-  {
-    "id": "spot_8",
-    "chapter": "2",
-    "imageFile": "img_035.jpg",
-    "originalFigureCode": "Hình 8.1",
-    "pageRef": "Chương 2",
-    "clinicalStem": "Hình minh họa đường tiếp cận phẫu thuật tầng mặt trên giấu kín trong vùng da đầu có tóc.",
-    "question": "Đây là thiết kế đường rạch nào?",
-    "morphologicalClues": [
-      "Vòng qua đỉnh đầu từ tai bên này sang tai bên kia",
-      "Sẹo ẩn trong chân tóc",
-      "Bộc lộ toàn bộ xương trán và cung gò má"
-    ],
-    "options": [
-      "Đường rạch dưới mi dưới",
-      "Đường rạch tiền đình miệng",
-      "Đường rạch cạnh mũi",
-      "Đường rạch vành đai"
-    ],
-    "correctIndex": 3,
-    "explanation": "Đường rạch vành đai cho trường mổ rất rộng ở tầng mặt trên với kết quả thẩm mỹ sẹo tối ưu.",
-    "followUpQuestion": "Nhánh thần kinh nào phải đặc biệt bảo vệ ở vùng thái dương?",
-    "followUpAnswer": "Nhánh trán của dây thần kinh mặt (dây VII)."
   },
   {
     "id": "spot_9",
@@ -341,12 +317,12 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_047.jpg",
     "originalFigureCode": "Hình 15.1",
     "pageRef": "Chương 4",
-    "clinicalStem": "Hình cắt lớp vi tính cho thấy khối xương phì đại dạng kính mờ kèm vùng thoái hóa nang chèn ép vùng đỉnh ổ mắt.",
+    "clinicalStem": "Ảnh lâm sàng kết hợp cắt lớp vi tính cho thấy dày và phì đại xương dạng xơ hóa/kính mờ ở thành ngoài ổ mắt và cánh lớn xương bướm phải.",
     "question": "Biến chứng chức năng nguy hiểm nhất cần phát hiện khẩn trương trong bệnh lý này là gì?",
     "morphologicalClues": [
       "Tổn thương loạn sản xơ sọ mặt",
-      "Thoái hóa nang tiến triển",
-      "Liên quan trực tiếp ống thị giác"
+      "Hình ảnh xơ hóa / kính mờ trên CT",
+      "Liên quan thành ngoài và vùng đỉnh ổ mắt"
     ],
     "options": [
       "Mất vị giác trước lưỡi",

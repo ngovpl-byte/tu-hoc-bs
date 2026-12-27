@@ -5,9 +5,9 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 2.1",
     "pageRef": "Ch.2",
-    "clinicalStem": "Hình ảnh trước và sau 3 tháng phẫu thuật ở bệnh nhân có đặt túi độn ngực dưới tuyến nhiều năm.",
-    "question": "Tình trạng biến dạng cứng bầu ngực trước mổ (A, B) gợi ý biến chứng nào đã được xử trí bằng tháo túi, cắt bỏ bao xơ và treo sa trễ (C, D)?",
-    "morphologicalClues": "Bầu ngực tròn cứng, nhô cao không tự nhiên và mất độ mềm mại ở tư thế trước mổ.",
+    "clinicalStem": "Ảnh lâm sàng góc nghiêng trái duy nhất của một bệnh nhân đã đặt túi độn ngực dưới tuyến nhiều năm.",
+    "question": "Hình thái bầu ngực tròn cứng, căng đầy ở cả hai bên trên ảnh góc nghiêng đơn này gợi ý biến chứng muộn nào của đặt túi độn ngực?",
+    "morphologicalClues": "Hai bầu ngực tròn đều, nhô căng bất thường và kém độ mềm mại rủ tự nhiên ở tư thế nghiêng trái; quầng–núm vú hướng hơi ra trước.",
     "options": [
       "Co thắt bao xơ quanh túi độn (Baker độ III–IV)",
       "Viêm tuyến vú cấp do tụ cầu",
@@ -15,7 +15,7 @@ window.IMAGE_QUIZ_DATA = [
       "Tụ dịch muộn do dẫn lưu tắc"
     ],
     "correctIndex": 0,
-    "explanation": "Co thắt bao xơ quanh túi dưới tuyến gây cứng và biến dạng rõ; xử trí chuẩn gồm cắt bỏ bao xơ, tháo/đổi túi và treo sa trễ cân chỉnh.",
+    "explanation": "Co thắt bao xơ quanh túi độn đặt dưới tuyến làm bao xơ dày và siết chặt quanh túi, tạo hình dáng bầu ngực tròn căng, cứng và kém tự nhiên. Hướng xử trí thường gồm cắt bỏ bao xơ, thay/tháo túi và treo sa trễ cân chỉnh khi cần.",
     "followUpQuestion": "Chuyển khoang đặt túi nào giúp giảm nguy cơ tái phát co thắt bao xơ?",
     "followUpAnswer": "Chuyển từ khoang dưới tuyến sang mặt phẳng kép dưới cơ ngực lớn."
   },
@@ -65,19 +65,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_007.jpg",
     "originalFigureCode": "Hình 4.1",
     "pageRef": "Ch.4",
-    "clinicalStem": "Sơ đồ các bước cố định nhu mô tuyến trên, trong và ngoài trong phẫu thuật treo sa trễ ngực.",
-    "question": "Kỹ thuật treo sa trễ nào sử dụng đường rạch giới hạn quanh quầng vú như minh họa trong hình?",
-    "morphologicalClues": "Không có đường rạch dọc hay đường rạch ngang ở nếp dưới vú; mô được khâu gom quanh vòng quầng.",
+    "clinicalStem": "Minh họa phẫu thuật mở rộng qua đường rạch hình lỗ khóa/dọc để bóc tách và tái tạo hình dáng trụ tuyến vú trên nền cơ ngực lớn.",
+    "question": "Thao tác nào đang được mô tả trực tiếp trong sơ đồ phẫu thuật mở này?",
+    "morphologicalClues": "Phức hợp quầng–núm vú được móc kéo lên trên, mở rộng xuống dưới để lộ rõ các thớ cơ ngực lớn và hai trụ nhu mô tuyến–mỡ hai bên đang được di chuyển, khâu cố định về phía trong.",
     "options": [
-      "Treo sa trễ chữ T ngược (Wise pattern)",
-      "Treo sa trễ chữ L",
-      "Treo sa trễ có ghép núm vú tự do",
-      "Treo sa trễ quanh quầng (Benelli)"
+      "Treo sa trễ đường quanh quầng đơn thuần (Benelli) không mở tuyến",
+      "Ghép phức hợp quầng–núm vú tự do hoàn toàn",
+      "Đặt túi độn qua đường nội soi hố nách",
+      "Treo sa trễ đường mở hình lỗ khóa/dọc kèm khâu xếp trụ nhu mô (parenchymal plication) lên nền cơ ngực"
     ],
     "correctIndex": 3,
-    "explanation": "Kỹ thuật Benelli phù hợp cho sa trễ nhẹ độ I nhằm giấu sẹo quanh quầng vú và hạn chế sẹo dài trên bầu ngực.",
-    "followUpQuestion": "Biến chứng thẩm mỹ nào dễ gặp nếu áp dụng Benelli cho ca sa trễ nặng?",
-    "followUpAnswer": "Dẹt bầu ngực, giãn rộng sẹo quanh quầng và tái phát sa trễ sớm."
+    "explanation": "Hình minh họa cho thấy rõ đường rạch mở (lỗ khóa/dọc) bộc lộ cơ ngực lớn phía sau và hai trụ mô tuyến–mỡ bên trong và bên ngoài được huy động, khâu cố định về phía trung tâm nhằm tạo độ nhô và nâng cao cực trên bền vững.",
+    "followUpQuestion": "Mục đích của việc khâu cố định các trụ nhu mô lên cân/cơ ngực lớn trong treo sa trễ là gì?",
+    "followUpAnswer": "Giúp duy trì độ nhô bầu ngực, giảm căng lên đường khâu da và hạn chế sa trễ tái phát."
   },
   {
     "id": "spot_5",
@@ -285,18 +285,18 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_041.jpg",
     "originalFigureCode": "Hình 12.1",
     "pageRef": "Ch.12",
-    "clinicalStem": "Hình ảnh đối chiếu trước và sau can thiệp ở bệnh nhân đã tái tạo vú bằng túi độn hai bên.",
-    "question": "Phương pháp nào được sử dụng để xóa mờ lộ bờ túi cực trên và giảm tình trạng gợn sóng bề mặt da?",
-    "morphologicalClues": "Trước mổ lộ gờ bờ túi rõ rệt cực trên và nếp gợn sóng; sau mổ lớp mô mềm che phủ dày và mịn đều hơn.",
+    "clinicalStem": "Ảnh lâm sàng trực diện duy nhất của một bệnh nhân sau phẫu thuật hai bên ngực có sẹo ngang kéo dài ra ngoài quầng–núm vú.",
+    "question": "Quan sát dấu hiệu ban đỏ khu trú ở góc tư trên–trong hai bên (rõ hơn bên trái) kèm sẹo ngang và bất đối xứng nhẹ trên ảnh này, cần ưu tiên đánh giá tình trạng nào trước tiên?",
+    "morphologicalClues": "Một ảnh trực diện duy nhất ghi nhận hai sẹo ngang phía ngoài quầng–núm vú, mảng da đỏ khu trú vùng cực trên–trong hai bên (trái > phải) và thể tích bầu vú trái hơi lớn, thấp hơn nhẹ so với bên phải.",
     "options": [
-      "Cắt bỏ toàn bộ cơ ngực lớn",
-      "Đặt thêm túi nước muối bên trên",
-      "Ghép mỡ tự thân vi thể (autologous fat grafting)",
-      "Tháo bỏ hoàn toàn da ngực"
+      "Đánh giá loại trừ viêm mô tế bào/nhiễm trùng sớm hoặc phản ứng viêm da – mô mềm sau mổ",
+      "Khẳng định chắc chắn kết quả ghép mỡ tự thân đã hoàn tất và hoàn hảo",
+      "Chỉ định cắt bỏ toàn bộ cơ ngực lớn hai bên ngay lập tức",
+      "Chẩn đoán xác định vỡ túi độn nội bao chỉ bằng mắt thường không cần hình ảnh học"
     ],
-    "correctIndex": 2,
-    "explanation": "Ghép mỡ tự thân rải vi thể dưới da giúp tăng độ dày mô che phủ, làm mềm tự nhiên và xóa lộ bờ túi hiệu quả.",
-    "followUpQuestion": "Tránh kỹ thuật bơm nào để hạn chế nguy cơ hoại tử mỡ và nang dầu?",
-    "followUpAnswer": "Tránh bơm mỡ thành một khối lớn (bolus) tại một điểm duy nhất."
+    "correctIndex": 0,
+    "explanation": "Trên một ảnh trực diện đơn lẻ có ban đỏ khu trú vùng cực trên–trong (rõ hơn bên trái) trên nền ngực đã mổ, bác sĩ phải thăm khám lâm sàng (nhiệt độ tại chỗ, đau, sốt, tụ dịch) và xét nghiệm/siêu âm để loại trừ nhiễm trùng mô mềm hoặc phản ứng viêm quanh túi/chất liệu.",
+    "followUpQuestion": "Khi có đỏ da kèm dấu hiệu nhiễm trùng sau tái tạo ngực bằng túi độn, bước hình ảnh học đầu tay là gì?",
+    "followUpAnswer": "Siêu âm tuyến vú/khoang túi để tìm tụ dịch quanh túi và hướng dẫn chọc hút làm vi sinh nếu cần."
   }
 ];

@@ -124,6 +124,8 @@ def audit_app(app_dir: Path) -> dict:
         "img_extreme_ar": 0,
         "img_duplicate_quiz": 0,
         "img_unreferenced_bad": 0,
+        "empty_tables": 0,
+        "table_renderer_bug": 0,
     }
 
     def add_issue(kind: str, detail: str):
@@ -143,6 +145,12 @@ def audit_app(app_dir: Path) -> dict:
     referenced_imgs = set()
 
     if is_study_suite:
+        idx_html = index_path.read_text(encoding="utf-8", errors="replace")
+        if 'b.type === "table"' in idx_html and "getCellText" not in idx_html:
+            add_issue(
+                "table_renderer_bug",
+                "index.html: table renderer does not support plain string cells / headers",
+            )
         for fname, varname in DATA_VARS:
             fpath = data_dir / fname
             if not fpath.exists():
@@ -241,6 +249,27 @@ def audit_app(app_dir: Path) -> dict:
                 add_issue("syntax_errors", f"image_quiz_data[{idx}]: empty clinicalStem or answer/options")
             if chapters and ch not in chapters:
                 add_issue("syntax_errors", f"image_quiz_data[{idx}]: invalid chapter '{ch}'")
+        # Check book_content.js table blocks for empty tables
+        def _cell_has_text(c):
+            if isinstance(c, dict):
+                return bool(str(c.get("text") or c.get("value") or "").strip())
+            return bool(str(c or "").strip()) if c is not None else False
+        for ch_obj in parsed_data.get("book_content.js", []) or []:
+            if not isinstance(ch_obj, dict):
+                continue
+            for sec_obj in ch_obj.get("sections", []) or []:
+                for bi, blk in enumerate(sec_obj.get("blocks", []) or []):
+                    if isinstance(blk, dict) and blk.get("type") == "table":
+                        hdrs = blk.get("headers") if isinstance(blk.get("headers"), list) else []
+                        rows = blk.get("rows") if isinstance(blk.get("rows"), list) else []
+                        has_any = any(_cell_has_text(h) for h in hdrs) or any(
+                            isinstance(r, list) and any(_cell_has_text(c) for c in r) for r in rows
+                        )
+                        if not has_any:
+                            add_issue(
+                                "empty_tables",
+                                f"book_content.js {ch_obj.get('id')}/{sec_obj.get('id')}[{bi}]: empty table block",
+                            )
     else:
         # Custom app: check HTML and JS visible strings, not SVG/CSS syntax
         html = index_path.read_text(encoding="utf-8", errors="replace")

@@ -5,19 +5,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình 1.1",
     "pageRef": "Ch.1",
-    "clinicalStem": "Sơ đồ cắt ngang da – mô dưới da minh họa ba phương pháp rải chất làm đầy mô mềm (A, B, C).",
-    "question": "Kỹ thuật được minh họa ở ô A (rút kim rải thành dải liên tục) và ô B (đặt từng giọt tròn rời) lần lượt là gì?",
-    "morphologicalClues": "A là đường thẳng liên tục trong trung bì; B là các giọt nhỏ dạng kho; C là các đường thẳng xếp song song.",
+    "clinicalStem": "Sơ đồ cắt ngang lần lượt qua biểu bì, trung bì, lớp mỡ dưới da (vàng), cơ (đỏ) và xương (dưới cùng) với một kim tiêm đi xiên sâu xuống đặt một giọt xanh nhỏ.",
+    "question": "Kỹ thuật tiêm chất làm đầy và mặt phẳng giải phẫu nào được minh họa bởi vị trí đầu kim và giọt màu xanh trong hình?",
+    "morphologicalClues": "Đầu kim đi xuyên qua cả da, mỡ dưới da và cơ để dừng lại ngay sát bề mặt xương/màng xương và đặt một giọt tròn duy nhất.",
     "options": [
-      "Tạo đường hầm (Linear threading) và Giọt nhỏ dạng kho (Depot/Bolus)",
-      "Tách sẹo bằng dao và Ghép da rời",
-      "Cắt chỉ trong da và Khâu vắt liên tục",
-      "Hút mỡ tầng sâu và Laser bóc tách"
+      "Tiêm giọt sâu sát màng xương (supraperiosteal deep bolus)",
+      "Tiêm nông trong lớp sừng của biểu bì",
+      "Bóc tách sẹo rỗ bằng kim lưỡi dao dưới trung bì nông",
+      "Tiêm rải dạng đường hầm song song trong trung bì"
     ],
     "correctIndex": 0,
-    "explanation": "Linear threading giúp làm đầy rãnh liên tục, còn kỹ thuật depot/bolus tạo điểm nâng đỡ khu trú.",
-    "followUpQuestion": "Ô C (tiêm đường song song) thường ứng dụng cho mục đích gì?",
-    "followUpAnswer": "Tạo mạng lưới nâng đỡ đồng đều trên vùng má hoặc nếp nhăn diện rộng."
+    "explanation": "Hình minh họa đặt một giọt chất làm đầy đơn lẻ ngay trên mặt xương (mặt phẳng sát màng xương) nhằm tạo điểm nâng đỡ cấu trúc sâu cho mô mềm phía trên.",
+    "followUpQuestion": "Vì sao mặt phẳng sát màng xương thường được ưu tiên khi tạo khối nâng đỡ vùng gò má hoặc cằm?",
+    "followUpAnswer": "Vì giúp nâng đỡ chắc chắn từ nền xương, ít xê dịch và tránh phần lớn các nhánh mạch máu lớn chạy nông hơn ở mô dưới da."
   },
   {
     "id": "spot_2",
@@ -85,19 +85,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_011.jpg",
     "originalFigureCode": "Hình 3.1",
     "pageRef": "Ch.3",
-    "clinicalStem": "Sơ đồ cơ học tầng mặt trên thể hiện hai nhóm cơ tác động ngược chiều nhau lên phức hợp cung mày.",
-    "question": "Sự tương tác giữa cơ vòng mắt phần ngoài và cơ trán tạo nên cân bằng nào lên đuôi lông mày?",
-    "morphologicalClues": "Cơ vòng mắt bám quanh ngoài ổ mắt kéo xuống dưới trong; cơ trán chạy dọc trán kéo lên trên.",
+    "clinicalStem": "Sơ đồ giải phẫu nửa phải hộp sọ và ổ mắt thể hiện hệ thống các dây thần kinh cảm giác màu vàng chui ra từ các lỗ xương và phân nhánh lên trán, gò má và giữa mặt.",
+    "question": "Dây thần kinh cảm giác lớn nào thoát ra ở bờ trên ổ mắt và cho nhánh sâu chạy dài lên vùng trán – đỉnh đầu cần được bảo tồn khi phẫu thuật nâng cung mày?",
+    "morphologicalClues": "Các nhánh màu vàng thoát ra từ khuyết/lỗ trên ổ mắt tỏa hình nan quạt lên xương trán, kèm nhánh sâu chạy dài sát vùng đường thái dương.",
     "options": [
-      "Cơ vòng mắt ngoài kéo hạ đuôi mày xuống, cơ trán nâng phức hợp cung mày lên",
-      "Cả hai cơ đều kéo mày xuống dưới",
-      "Cả hai cơ đều kéo mày ra sau tai",
-      "Không có tác động lên vị trí cung mày"
+      "Dây thần kinh trên ổ mắt (supraorbital nerve) và các nhánh nông – sâu",
+      "Dây thần kinh vận nhãn ngoài (VI)",
+      "Dây thần kinh dưới hàm (nhánh của thần kinh mặt VII)",
+      "Dây thần kinh thiệt hầu (IX)"
     ],
     "correctIndex": 0,
-    "explanation": "Nắm rõ cặp lực đối kháng này định hướng cả phẫu thuật nâng cung mày lẫn tiêm botulinum toxin.",
-    "followUpQuestion": "Phần nào của cơ trán chịu trách nhiệm chính cho chuyển động nâng mày?",
-    "followUpAnswer": "Một phần ba dưới của cơ trán."
+    "explanation": "Dây thần kinh trên ổ mắt (cùng dây thần kinh trên ròng rọc ở phía trong hơn) chi phối cảm giác trán và da đầu trước; tổn thương nhánh sâu gây tê bì vùng đỉnh đầu kéo dài.",
+    "followUpQuestion": "Dây thần kinh màu vàng đi ra từ lỗ ngay dưới bờ dưới ổ mắt trong hình là dây nào?",
+    "followUpAnswer": "Dây thần kinh dưới ổ mắt (infraorbital nerve), chi phối cảm giác má, cánh mũi và môi trên."
   },
   {
     "id": "spot_6",
@@ -125,19 +125,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_017.jpg",
     "originalFigureCode": "Hình 4.4",
     "pageRef": "Ch.4",
-    "clinicalStem": "Sơ đồ các đường tiếp cận phẫu thuật qua kết mạc vào khoang mỡ thoát vị mi dưới.",
-    "question": "Ưu điểm nổi bật khi sử dụng đường tiếp cận qua kết mạc mi dưới (trước vách hoặc sau vách) trong hình là gì?",
-    "morphologicalClues": "Đường rạch đi từ mặt trong mi dưới ngay dưới sụn mi, không rạch ngang da mi trước.",
+    "clinicalStem": "Hình minh họa thao tác trong mổ ở mi dưới: banh kim loại kéo mặt trong mi dưới xuống dưới, nhíp kẹp giữ bờ tự do của vạt mô hồng phía trong hướng lên trên trước giác mạc trong khi kim cong mang chỉ đen xuyên qua bờ vạt.",
+    "question": "Đường tiếp cận phẫu thuật và thao tác được minh họa trực tiếp trong hình là gì?",
+    "morphologicalClues": "Không có đường rạch ngang trên da mi dưới; phẫu thuật viên thao tác hoàn toàn từ mặt kết mạc, kẹp vạt kết mạc – mạc bao mi bằng nhíp và luồn kim chỉ cong.",
     "options": [
-      "Để lại sẹo dài dọc sống mũi",
-      "Cắt bỏ toàn bộ sụn mi dưới",
-      "Tránh rạch da và cơ vòng mắt, giảm đáng kể nguy cơ sẹo co rút và lật mi dưới",
-      "Chỉ áp dụng cho phẫu thuật nâng mũi"
+      "Cắt toàn bộ sụn mi dưới bằng đường rạch ngoài da",
+      "Cố định xương gò má bằng vít titan",
+      "Đường tiếp cận qua kết mạc mi dưới với thao tác khâu neo/treo vạt kết mạc – mạc bao mi",
+      "Tạo hình nếp mí đôi mi trên đường rạch hở"
     ],
     "correctIndex": 2,
-    "explanation": "Tiếp cận qua kết mạc bảo tồn tính toàn vẹn của phiến trước mi dưới và cơ vòng mắt.",
-    "followUpQuestion": "Khi nào cần phối hợp cắt da thừa bên ngoài hoặc cố định góc mắt ngoài?",
-    "followUpAnswer": "Khi bệnh nhân có da mi dưới dư thừa rõ rệt hoặc lỏng lẻo bờ mi dưới."
+    "explanation": "Đường tiếp cận qua kết mạc giúp đi vào khoang mỡ mi dưới mà không rạch qua da và cơ vòng mắt, còn chỉ treo vạt kết mạc giúp bảo vệ giác mạc và hỗ trợ định hướng trong lúc phẫu tích.",
+    "followUpQuestion": "Lợi ích an toàn nổi bật của đường mổ qua kết mạc so với đường dưới bờ mi ngoài da là gì?",
+    "followUpAnswer": "Bảo tồn phiến trước mi dưới (da và cơ vòng mắt), từ đó giảm đáng kể nguy cơ sẹo co rút và lật mi dưới sau mổ."
   },
   {
     "id": "spot_8",
@@ -145,19 +145,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_024.jpg",
     "originalFigureCode": "Hình 5.1",
     "pageRef": "Ch.5",
-    "clinicalStem": "Sơ đồ thiết diện đứng dọc so sánh trực tiếp giải phẫu mi mắt trên của hai nhóm nhân trắc học.",
-    "question": "Đặc điểm khác biệt nào ở mi trên người châu Á làm xuất hiện hình thái mí lót/mí đơn và độ phồng trước sụn mi?",
-    "morphologicalClues": "So sánh độ cao điểm bám của vách hốc mắt lên cân cơ nâng mi và vị trí túi mỡ hốc mắt màu vàng.",
+    "clinicalStem": "Thiết diện đứng dọc (sagittal) duy nhất của mi mắt trên thể hiện xương ổ mắt và cung mày ở trên, túi mỡ hốc mắt màu vàng, cơ vòng mắt (đỏ), cân nâng mi, sụn mi màu xanh nhạt chứa các tuyến Meibomius sẫm màu và hàng lông mi phía dưới.",
+    "question": "Đặc điểm giải phẫu nào trên thiết diện mi trên này giải thích hình thái mí lót/mí đơn hoặc vùng trước sụn mi đầy hơn thường gặp ở người châu Á?",
+    "morphologicalClues": "Quan sát điểm tiếp nối thấp của vách hốc mắt vào cân cơ nâng mi ngay sát bờ trên sụn mi và túi mỡ màu vàng xuống thấp phía trước.",
     "options": [
-      "Không có nhãn cầu phía sau",
-      "Thiếu hoàn toàn da mi trên",
-      "Không có lông mi trên",
-      "Vách hốc mắt hợp nhất thấp hơn vào cân nâng mi nên mỡ sa thấp và ít sợi bám trung bì"
+      "Không có sụn mi trong cấu trúc mi trên",
+      "Thiếu hoàn toàn cơ vòng mắt trước sụn mi",
+      "Nhãn cầu nằm phía trước lớp da mi",
+      "Vách hốc mắt hợp nhất thấp hơn vào cân nâng mi, khiến mỡ hốc mắt sa xuống thấp trước sụn mi"
     ],
     "correctIndex": 3,
-    "explanation": "Khác biệt này là cơ sở giải phẫu để thiết kế kỹ thuật tạo mí đôi tự nhiên cho người châu Á.",
-    "followUpQuestion": "Hai kỹ thuật cố định chính trong tạo mí đôi đường rạch hở là gì?",
-    "followUpAnswer": "Cố định da – cân cơ nâng mi và cố định da – sụn mi."
+    "explanation": "Khi vách hốc mắt bám thấp vào cân cơ nâng mi, mỡ trước cân xuống thấp hơn và các sợi bám vào trung bì da thưa hơn, tạo độ đầy vùng mi trên và nếp mí thấp hoặc mí lót.",
+    "followUpQuestion": "Dải mô màu xanh nhạt chứa các tuyến sẫm màu nằm sát kết mạc ở bờ mi trên là cấu trúc nào?",
+    "followUpAnswer": "Sụn mi trên (tarsal plate) chứa các tuyến Meibomius."
   },
   {
     "id": "spot_9",
@@ -185,19 +185,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_026.jpg",
     "originalFigureCode": "Hình 7.2",
     "pageRef": "Ch.7",
-    "clinicalStem": "Hình ảnh minh họa chuẩn hóa tư thế đầu và các phép đo nhân trắc học trước phẫu thuật tạo hình mũi.",
-    "question": "Mặt phẳng chuẩn hóa nào được sử dụng để cố định tư thế đầu trước khi đo các góc mũi – trán và mũi – môi?",
-    "morphologicalClues": "Đường tham chiếu đi ngang nối bờ trên lỗ tai ngoài đến bờ dưới ổ mắt.",
+    "clinicalStem": "Hình minh họa góc nhìn nghiêng chuẩn bên trái của khuôn mặt nữ với tóc buộc gọn ra sau, bộc lộ rõ toàn bộ đường viền trán, gốc mũi, sống mũi, đầu mũi, môi, cằm, tai và cổ (không kèm đường đo hay ký hiệu góc).",
+    "question": "Mục đích chính của việc sử dụng ảnh góc nhìn nghiêng chuẩn hóa (lateral profile) với tóc buộc gọn ra sau như hình minh họa trong phân tích trước tạo hình mũi là gì?",
+    "morphologicalClues": "Khuôn mặt ở tư thế nhìn ngang tự nhiên, tai và toàn bộ đường viền trán – mũi – môi – cằm không bị tóc che khuất.",
     "options": [
-      "Mặt phẳng đứng dọc giữa thân",
-      "Mặt phẳng ngang Frankfurt",
-      "Mặt phẳng chéo 45 độ",
-      "Mặt phẳng cổ – ngực"
+      "Chỉ để đánh giá mật độ nang tóc vùng chẩm",
+      "Để đánh giá khách quan tương quan trán – mũi – môi – cằm, độ nhô và độ xoay đầu mũi khi lập kế hoạch phẫu thuật",
+      "Để chẩn đoán trực tiếp độ lệch vách ngăn mũi sâu",
+      "Để thay thế hoàn toàn thăm khám đường thở bên trong hốc mũi"
     ],
     "correctIndex": 1,
-    "explanation": "Chuẩn hóa theo mặt phẳng Frankfurt giúp đánh giá chính xác và tái lập các góc thẩm mỹ mũi.",
-    "followUpQuestion": "Góc mũi – môi lý tưởng tham khảo ở nữ giới là bao nhiêu?",
-    "followUpAnswer": "Khoảng 95°–105° (đôi khi tới 110° tùy dáng mũi và khuôn mặt)."
+    "explanation": "Ảnh nghiêng chuẩn hóa giúp phẫu thuật viên đối chiếu các mốc giải phẫu ngoài mặt (trán, sống mũi, đầu mũi, môi trên, cằm) và lên kế hoạch chỉnh sửa cân đối trước mổ.",
+    "followUpQuestion": "Trước khi đo góc mũi – trán hay mũi – môi trên ảnh nghiêng, tư thế đầu thường được chuẩn hóa theo mặt phẳng nào?",
+    "followUpAnswer": "Mặt phẳng ngang Frankfurt (nối bờ trên lỗ tai ngoài đến bờ dưới ổ mắt)."
   },
   {
     "id": "spot_11",
@@ -225,19 +225,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_030.jpg",
     "originalFigureCode": "Hình 9.1",
     "pageRef": "Ch.9",
-    "clinicalStem": "Sơ đồ giải phẫu đường thở mũi thể hiện góc hợp giữa vách ngăn và bờ đuôi sụn bên trên.",
-    "question": "Giá trị góc giải phẫu bình thường của van mũi trong (internal nasal valve) được ghi nhận trong hình là bao nhiêu?",
-    "morphologicalClues": "Ký hiệu góc nhọn giữa vách ngăn mũi và bờ đuôi sụn bên trên.",
+    "clinicalStem": "Sơ đồ khung xương – sụn mũi nhìn nghiêng chéo gồm xương chính mũi, sụn bên trên và sụn cánh mũi (bên dưới), với hai vùng được tô nổi màu xanh lá: một dải dài phía trên và một vòng tròn quanh lỗ mũi phía dưới.",
+    "question": "Hai vùng giải phẫu chức năng của đường thở mũi được tô màu xanh lá (dải trên và vòng dưới) lần lượt là gì?",
+    "morphologicalClues": "Dải xanh trên nằm dọc bờ đuôi sụn bên trên (giáp vùng tiếp nối với sụn bên dưới); vòng xanh dưới bao quanh trực tiếp viền lỗ mũi.",
     "options": [
-      "2°–4°",
-      "45°–55°",
-      "85°–95°",
-      "10°–15°"
+      "Xoang trán và xoang bướm",
+      "Vách ngăn mũi xương và xương lá mía",
+      "Cuống mũi dưới và cuống mũi giữa",
+      "Van mũi trong (dải xanh trên) và van mũi ngoài (vòng xanh dưới)"
     ],
     "correctIndex": 3,
-    "explanation": "Van mũi trong là vị trí kháng trở lớn nhất của đường thở mũi; góc < 10° dễ gây nghẹt mũi.",
-    "followUpQuestion": "Loại mảnh ghép nào thường được dùng để mở rộng góc van mũi trong bị hẹp?",
-    "followUpAnswer": "Mảnh ghép mở rộng (Spreader graft)."
+    "explanation": "Dải xanh trên đánh dấu vùng van mũi trong (liên quan bờ đuôi sụn bên trên, nơi kháng trở đường thở lớn nhất), còn vòng xanh dưới đánh dấu vùng van mũi ngoài tại ngưỡng lỗ mũi.",
+    "followUpQuestion": "Loại mảnh ghép sụn nào thường được dùng để mở rộng và ổn định vùng van mũi trong bị hẹp?",
+    "followUpAnswer": "Mảnh ghép mở rộng sống mũi (spreader graft)."
   },
   {
     "id": "spot_13",
@@ -245,19 +245,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_044.jpg",
     "originalFigureCode": "Hình 10.4",
     "pageRef": "Ch.10",
-    "clinicalStem": "Minh họa sơ đồ chuẩn hóa các giai đoạn tiến triển rụng tóc ở nam giới theo góc nhìn nghiêng và từ trên đỉnh.",
-    "question": "Hệ thống phân loại mức độ rụng tóc do androgen nào được minh họa trong hình này?",
-    "morphologicalClues": "Các hình đầu người biểu diễn từ vùng trán – thái dương lùi nhẹ đến mất tóc diện rộng đỉnh – trán.",
+    "clinicalStem": "Hai góc nhìn (nghiêng phải bên trái và nhìn từ trên đỉnh xuống bên phải) của cùng một đầu nam giới mô tả một hình thái rụng tóc do androgen điển hình.",
+    "question": "Kiểu hình và giai đoạn rụng tóc do androgen (phân loại Norwood) nào được minh họa bởi hai góc nhìn này?",
+    "morphologicalClues": "Lùi sâu rõ hai bên vùng trán – thái dương kèm một vùng hói tròn tách biệt ở đỉnh đầu (vertex), vẫn còn một dải tóc liên tục ngăn cách ở giữa đỉnh.",
     "options": [
-      "Phân loại Norwood (giai đoạn I–VII)",
-      "Phân loại Apgar",
-      "Phân loại Glasgow",
-      "Phân loại Nyhus"
+      "Rụng tóc trán – thái dương sâu kèm vùng hói đỉnh tách biệt, còn dải tóc ngăn cách (Norwood IV)",
+      "Không có rụng tóc (Norwood I)",
+      "Rụng toàn bộ tóc vùng chẩm và thái dương thấp",
+      "Chỉ rụng duy nhất một mảng nhỏ ở sau tai"
     ],
     "correctIndex": 0,
-    "explanation": "Phân loại Norwood giúp bác sĩ lập kế hoạch khai thác vùng cho an toàn và thiết kế đường chân tóc lâu dài.",
-    "followUpQuestion": "Vùng da đầu nào thường giữ nang tóc bền vững nhất trước tác động của androgen?",
-    "followUpAnswer": "Vùng chẩm và thái dương thấp (vùng cho an toàn)."
+    "explanation": "Hình ảnh đặc trưng cho giai đoạn Norwood IV: hai vùng mất tóc trước (trán – thái dương) và sau (đỉnh đầu/vertex) đều rõ rệt nhưng vẫn còn dải tóc ngăn cách ở giữa đỉnh.",
+    "followUpQuestion": "Vì sao vùng da đầu chẩm và thái dương thấp thường được chọn làm vùng cho trong cấy tóc?",
+    "followUpAnswer": "Vì nang tóc tại vùng này đề kháng tương đối với tác động của androgen (vùng cho an toàn), giúp tóc ghép mọc bền vững lâu dài."
   },
   {
     "id": "spot_14",
@@ -265,19 +265,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_045.jpg",
     "originalFigureCode": "Hình 10.5",
     "pageRef": "Ch.10",
-    "clinicalStem": "Sơ đồ kỹ thuật rạch và bóc tách dải mô vùng cho ở da đầu trong phẫu thuật cấy tóc.",
-    "question": "Vì sao góc nghiêng của lưỡi dao ở hình A và bình diện bóc tách ở hình B có ý nghĩa quyết định thành công ca cấy tóc?",
-    "morphologicalClues": "Lưỡi dao nghiêng song song theo hướng thân tóc; mặt phẳng đi ngay dưới đáy các nang tóc.",
+    "clinicalStem": "Ảnh chụp trong mổ trên săng xanh cho thấy một dải mô da đầu dài chứa dày đặc các nang tóc được giữ đầu phải bằng nhíp phẫu thuật, đặt song song cạnh một dao mổ kim loại.",
+    "question": "Kỹ thuật thu hoạch vùng cho nào trong phẫu thuật phục hồi tóc được thể hiện trực tiếp qua bệnh phẩm trên săng xanh này?",
+    "morphologicalClues": "Bệnh phẩm là một dải da đầu liền mảnh (strip) với nhiều hàng nang tóc còn nguyên gốc, vừa được cắt lấy bằng dao mổ trước bước chia tách vi phẫu.",
     "options": [
-      "Để cắt đứt hết nang tóc cho dễ khâu",
-      "Để tránh cắt ngang làm tổn thương các nang tóc và tối đa hóa tỷ lệ sống của mảnh ghép",
-      "Để làm tổn thương xương sọ chẩm",
-      "Để tạo sẹo rộng nhất có thể"
+      "Cấy tóc nhân tạo bằng sợi tổng hợp",
+      "Thu hoạch dải da đầu vùng cho (FUT / strip harvesting) để chia tách các đơn vị nang tóc",
+      "Điều trị rụng tóc bằng tiêm corticosteroids tại chỗ",
+      "Cắt bỏ toàn bộ da đầu vùng đỉnh"
     ],
     "correctIndex": 1,
-    "explanation": "Giữ góc dao song song trục nang tóc bảo toàn nhú bì giúp tóc ghép mọc lại khỏe mạnh.",
-    "followUpQuestion": "Đơn vị nang loại mấy sợi thường được đặt ưu tiên ở hàng trước cùng đường chân tóc?",
-    "followUpAnswer": "Đơn vị nang 1 sợi tóc để tạo độ chuyển tiếp tự nhiên mềm mại."
+    "explanation": "Phương pháp FUT lấy một dải mô da đầu từ vùng cho an toàn (thường ở vùng chẩm), sau đó dưới kính hiển vi sẽ chia tách thành các đơn vị nang tóc (1–4 sợi) để cấy.",
+    "followUpQuestion": "Khi cấy lại các đơn vị nang tóc lên đường chân tóc trước cùng, nên ưu tiên loại nang mấy sợi để tạo độ tự nhiên?",
+    "followUpAnswer": "Đơn vị nang 1 sợi tóc để tạo vùng chuyển tiếp mềm mại và tự nhiên."
   },
   {
     "id": "spot_15",
@@ -285,18 +285,18 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_054.jpg",
     "originalFigureCode": "Hình 11.7",
     "pageRef": "Ch.11",
-    "clinicalStem": "Sơ đồ đối chiếu mức độ bảo tồn hệ thống nhánh xuyên mạch máu từ cơ thẳng bụng giữa hai phương pháp tạo hình bụng.",
-    "question": "Kỹ thuật được minh họa ở ô B (tỷ lệ bảo tồn nhánh xuyên cao hơn hẳn ô A) là phương pháp nào?",
-    "morphologicalClues": "Ô A bóc tách rộng làm gián đoạn nhánh xuyên (30%); ô B kết hợp hút mỡ với bóc tách đường giữa giới hạn (bảo tồn cao).",
+    "clinicalStem": "Sơ đồ giải phẫu mặt trước thành bụng nữ giới thể hiện hai cơ thẳng bụng với đường trắng giữa, các trẽ gân, mạng lưới động mạch thượng vị trên – thượng vị dưới sâu (kèm các nhánh xuyên đi dọc cơ), lồng ngực, khung chậu và một đường nét đứt nằm ngang thấp trên mu cong lên hai gai chậu.",
+    "question": "Cấu trúc mạch máu và mốc phẫu thuật quan trọng nào được nhấn mạnh trên sơ đồ thành bụng trước này?",
+    "morphologicalClues": "Hệ động mạch màu đỏ chạy dọc mặt sâu/trong cơ thẳng bụng từ dưới lên và từ trên xuống, kết hợp đường nét đứt ngang thấp phía trên khớp mu.",
     "options": [
-      "Cắt cụt toàn bộ cơ thẳng bụng",
-      "Mở bụng đường giữa cấp cứu",
-      "Tạo hình thành bụng kết hợp hút mỡ (Lipoabdominoplasty)",
-      "Chỉ tiêm botulinum toxin vào rốn"
+      "Động mạch cảnh chung và đường rạch trước tai",
+      "Động mạch quay và đường rạch cổ tay",
+      "Hệ động mạch thượng vị trên – thượng vị dưới sâu nuôi cơ thẳng bụng và đường rạch thấp ngang trên mu trong tạo hình thành bụng",
+      "Động mạch gian sườn và đường rạch mở ngực sau bên"
     ],
     "correctIndex": 2,
-    "explanation": "Lipoabdominoplasty bảo tồn các nhánh xuyên động mạch thượng vị sâu dưới giúp giảm hoại tử mép vạt và tụ dịch.",
-    "followUpQuestion": "Kỹ thuật này đặc biệt mang lại lợi ích an toàn nào cho bệnh nhân có sẹo cũ hoặc thừa da vừa?",
-    "followUpAnswer": "Duy trì tuần hoàn vạt da tốt hơn và cho phép thắt gọn đường eo toàn diện."
+    "explanation": "Nắm rõ phân bố của hệ động mạch thượng vị trên – thượng vị dưới sâu và các nhánh xuyên giúp bảo tồn tưới máu vạt da thành bụng, trong khi đường rạch thấp trên mu giúp giấu sẹo kín trong trang phục.",
+    "followUpQuestion": "Vì sao bảo tồn các nhánh xuyên quanh rốn và đường giữa đặc biệt có lợi trong tạo hình thành bụng kết hợp hút mỡ (lipoabdominoplasty)?",
+    "followUpAnswer": "Giúp duy trì cấp máu dồi dào cho vạt da thành bụng, từ đó giảm nguy cơ thiếu máu, hoại tử mép vạt và tụ dịch sau mổ."
   }
 ];

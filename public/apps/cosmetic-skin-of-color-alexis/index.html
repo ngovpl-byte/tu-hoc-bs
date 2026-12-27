@@ -938,19 +938,35 @@
             </figure>
           `;
         } else if (b.type === "table") {
-          html += `<div class="table-wrap">`;
-          if (b.title) html += `<div style="font-weight:700; margin-bottom:6px; color:var(--primary);">${esc(b.title)}</div>`;
-          html += `<table class="book-tbl">`;
-          for (const row of b.rows) {
-            html += `<tr>`;
-            for (const cell of row) {
-              html += `<td colspan="${cell.colspan || 1}">${esc(cell.text).replace(/\n/g,"<br>")}</td>`;
+          const getCellText = (c) => (c && typeof c === "object") ? String(c.text ?? c.value ?? "") : (c == null ? "" : String(c));
+          const getCellSpan = (c) => (c && typeof c === "object" && c.colspan) ? c.colspan : 1;
+          const headers = Array.isArray(b.headers) ? b.headers : [];
+          const rows = Array.isArray(b.rows) ? b.rows : [];
+          const hasData = headers.some(h => getCellText(h).trim()) || rows.some(r => Array.isArray(r) && r.some(c => getCellText(c).trim()));
+          if (hasData) {
+            html += `<div class="table-wrap">`;
+            const tblTitle = b.title || b.caption || "";
+            if (tblTitle) html += `<div style="font-weight:700; margin-bottom:6px; color:var(--primary);">${esc(tblTitle)}</div>`;
+            html += `<table class="book-tbl">`;
+            if (headers.length) {
+              html += `<tr>`;
+              for (const h of headers) {
+                html += `<th colspan="${getCellSpan(h)}">${esc(getCellText(h)).replace(/\n/g,"<br>")}</th>`;
+              }
+              html += `</tr>`;
             }
-            html += `</tr>`;
+            for (const row of rows) {
+              if (!Array.isArray(row)) continue;
+              html += `<tr>`;
+              for (const cell of row) {
+                html += `<td colspan="${getCellSpan(cell)}">${esc(getCellText(cell)).replace(/\n/g,"<br>")}</td>`;
+              }
+              html += `</tr>`;
+            }
+            html += `</table>`;
+            if (b.source) html += `<div style="font-size:12px; color:var(--text-muted); margin-top:4px;">${esc(b.source)}</div>`;
+            html += `</div>`;
           }
-          html += `</table>`;
-          if (b.source) html += `<div style="font-size:12px; color:var(--text-muted); margin-top:4px;">${esc(b.source)}</div>`;
-          html += `</div>`;
         }
       }
     }
