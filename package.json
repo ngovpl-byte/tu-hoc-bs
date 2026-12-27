@@ -9,6 +9,7 @@
     "export-static": "node scripts/export-static.js",
     "sync-turso": "node scripts/sync-to-turso.js",
     "backup": "node scripts/pull-backup-from-turso.js",
+    "auto-deploy": "node scripts/auto-deploy-watch.js",
     "test": "node tests/verify.js"
   },
   "dependencies": {
