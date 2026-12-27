@@ -1,4 +1,4 @@
-window.BOOK_CONTENT = [
+window.BOOK_CHAPTERS = [
   {
     "id": "1",
     "partTitle": "Phần I — Nền tảng Từ vựng, Triệu chứng & Chẩn đoán (Trang 1–13)",

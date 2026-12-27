@@ -1,4 +1,4 @@
-window.BOOK_CONTENT = [
+window.BOOK_CHAPTERS = [
   {
     "id": "1",
     "partTitle": "Phần I — Giải phẫu, Dụng cụ & Bệnh án lâm sàng",
@@ -281,7 +281,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "1 The Parts of the Body In this chapter we will list the terminology used to describe the parts of the body. We will refer to strictly medical as well as to colloquial terms that are used by professionals. (Words in parentheses refer to pathological abnormalities in that area.) The Head Others:",
+            "text": "In this chapter we will list the terminology used to describe the parts of the body. We will refer to strictly medical as well as to colloquial terms that are used by professionals. (Words in parentheses refer to pathological abnormalities in that area.) The Head Others:",
             "pageRef": "Trang 6"
           },
           {
@@ -301,7 +301,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "4 J The Ports of the Body The Head the skull [skAI]: vertex scalp others : back of the head base of the skull (burr hole) the nose: root of the nose back of the nose tip of the nose nostrils others :",
+            "text": "The Head the skull [skAI]: vertex scalp others : back of the head base of the skull (burr hole) the nose: root of the nose back of the nose tip of the nose nostrils others :",
             "pageRef": "Trang 7"
           },
           {
@@ -325,7 +325,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "6 1 The Parts of the Body The Neck hyoid bone ['haioid] [bounJ lymph nodes [limfl [noudzJ thyroid cartilage ['Oairoid] ['ka:tilid3J thyroid gland, lobes of the thyroid gland sternal notch Others:",
+            "text": "The Neck hyoid bone ['haioid] [bounJ lymph nodes [limfl [noudzJ thyroid cartilage ['Oairoid] ['ka:tilid3J thyroid gland, lobes of the thyroid gland sternal notch Others:",
             "pageRef": "Trang 8"
           },
           {
@@ -341,7 +341,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "8 1 The Ports of the Body The Chest mammary gland (lumps in the breast) nipple breast [brestl thoracic cage [Oo'ræsikl Ikeid3] (pigeon breast ['pid3inl [brest], funnel chest) (rib notching) Others:",
+            "text": "The Chest mammary gland (lumps in the breast) nipple breast [brestl thoracic cage [Oo'ræsikl Ikeid3] (pigeon breast ['pid3inl [brest], funnel chest) (rib notching) Others:",
             "pageRef": "Trang 9"
           },
           {
@@ -584,7 +584,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "10 1 The Ports of the Body The Arm shoulder [' Jouldol shoulder joint scapula upperarm elbow ['elboul forearm wrist [ristl thumb [OAml index finger Others: cubital ['kju:bitl] fossa joints of the fingers thenar ['Oi:na:r]/hypothenar of the hand synovial bursae [si'nouviol] of the hand synovial tendon sheaths creases l'kri:soz] of the hand knuckles [nAklzl of the hand armpit ['a:mpit] medial epicondyle [epi'kondaill hand dorsum of the hand palm [pa:ml of the hand fingers fingernails ['fioganeilz] bones of the wrist and hand: carpals metacarpals phalanges",
+            "text": "The Arm shoulder [' Jouldol shoulder joint scapula upperarm elbow ['elboul forearm wrist [ristl thumb [OAml index finger Others: cubital ['kju:bitl] fossa joints of the fingers thenar ['Oi:na:r]/hypothenar of the hand synovial bursae [si'nouviol] of the hand synovial tendon sheaths creases l'kri:soz] of the hand knuckles [nAklzl of the hand armpit ['a:mpit] medial epicondyle [epi'kondaill hand dorsum of the hand palm [pa:ml of the hand fingers fingernails ['fioganeilz] bones of the wrist and hand: carpals metacarpals phalanges",
             "pageRef": "Trang 10"
           },
           {
@@ -596,7 +596,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "1 The Parts of the Body The Abdomen [æb'douman] liver ['liva] gallbladder ['go:lblædo] common bile duct [bail] [dAktl belly, abdomen belly button, umbilicus [Ambi'laikos] flank bladder Others:",
+            "text": "The Abdomen [æb'douman] liver ['liva] gallbladder ['go:lblædo] common bile duct [bail] [dAktl belly, abdomen belly button, umbilicus [Ambi'laikos] flank bladder Others:",
             "pageRef": "Trang 11"
           },
           {
@@ -612,7 +612,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "14 1 The Ports of the Body The Back back of the neck shoulders scapula spine venebral column I'va:tibrol] ['kolornl flank hip sacroiliac joints buttock Others: pelvis cervical lordosis thoracic kyphosis 100'ræsik] [kai'fousis] lumbar lordosis vertebra of the vertebral column intervertebral disc (sciatica) cutaneous nerves [kju:'teiniosl Ino:vz] dermatomes of the back trunk",
+            "text": "The Back back of the neck shoulders scapula spine venebral column I'va:tibrol] ['kolornl flank hip sacroiliac joints buttock Others: pelvis cervical lordosis thoracic kyphosis 100'ræsik] [kai'fousis] lumbar lordosis vertebra of the vertebral column intervertebral disc (sciatica) cutaneous nerves [kju:'teiniosl Ino:vz] dermatomes of the back trunk",
             "pageRef": "Trang 12"
           },
           {
@@ -624,7 +624,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "I The Parts of the Body The Leg thigh [Oail knee cap knee calf (ka:vz] lower leg ankle heel big toe Others: (varicose veins ['værikousl [veinz], bunion) hipbone = ilium pelvic girdle (blister) — hip joint femur popliteal fossa shin. shinbone calf bone ankle joint dorsum of the foot sole of the foot toes Itouz] (verruca) inguinal ligament Achilles tendon longitudinal arch of the foot",
+            "text": "The Leg thigh [Oail knee cap knee calf (ka:vz] lower leg ankle heel big toe Others: (varicose veins ['værikousl [veinz], bunion) hipbone = ilium pelvic girdle (blister) — hip joint femur popliteal fossa shin. shinbone calf bone ankle joint dorsum of the foot sole of the foot toes Itouz] (verruca) inguinal ligament Achilles tendon longitudinal arch of the foot",
             "pageRef": "Trang 13"
           }
         ],
@@ -823,7 +823,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "18 2.1 Equipment and Instruments 2 Equipment, Instruments, Lab Tests, and Medical Studies The following is a short list of the equipment of a ward (floor unit), important materials for routine work, names of laboratory tests and of medical studies.",
+            "text": "2 Equipment, Instruments, Lab Tests, and Medical Studies The following is a short list of the equipment of a ward (floor unit), important materials for routine work, names of laboratory tests and of medical studies.",
             "pageRef": "Trang 14"
           },
           {
@@ -843,7 +843,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "20 2.1 Equipment ond Instruments Working Materials Syringe ['sirind3], vacutainer [vækja'teino] (needle holder), tube, cap of the tube, label, needle, needle dispenser, needle disposal/sharps bin (Brit.), gauge [geid3] 18 needle. disposable needle, a rubber glove [gIAV], a sterile gown [gaun], a sterile field, face mask, disposable cap, disinfectant, iodine ['aiadi:n], betadine, chlorhexidine, a swab, an alcohol swab, a 4 x 4, a 2 x 2, a dressing, a lubricant (e.g. for the rectal examination), a disposable cloth EkloO], a glass slide, an iv cannula, an indwelling catheter, a central line.",
+            "text": "Working Materials Syringe ['sirind3], vacutainer [vækja'teino] (needle holder), tube, cap of the tube, label, needle, needle dispenser, needle disposal/sharps bin (Brit.), gauge [geid3] 18 needle. disposable needle, a rubber glove [gIAV], a sterile gown [gaun], a sterile field, face mask, disposable cap, disinfectant, iodine ['aiadi:n], betadine, chlorhexidine, a swab, an alcohol swab, a 4 x 4, a 2 x 2, a dressing, a lubricant (e.g. for the rectal examination), a disposable cloth EkloO], a glass slide, an iv cannula, an indwelling catheter, a central line.",
             "pageRef": "Trang 15"
           },
           {
@@ -1060,7 +1060,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "24 2.3 Special Studies, Procedures stool measurements (e.g. Sudan stain for fat, fecal leukocytes, C. difficile toxin, bulk, wet weight, dry weight, stool fat, occult blood, stool for O & P), urinary measurements (e.g. titratable acidity, ketones ['ki:tounzl), CSF: cerebrospinal fluid (e.g. Gram stain, bacterial antigens [bæk'tiorioll ['æntid30n], oligoclonal bands [oligou'klounl] [bændz], cells, culture and sensitivity of bacteria, initial pressure, glucose and protein concentrations, PH), electrocardiogram, EKG (e.g. sinus rhythm, arrhythmia, P wave, QRS complex, PR interval, T wave, ST interval, elevation or depression of any segment), the lab report, the lab print-out, the central lab computer.",
+            "text": "stool measurements (e.g. Sudan stain for fat, fecal leukocytes, C. difficile toxin, bulk, wet weight, dry weight, stool fat, occult blood, stool for O & P), urinary measurements (e.g. titratable acidity, ketones ['ki:tounzl), CSF: cerebrospinal fluid (e.g. Gram stain, bacterial antigens [bæk'tiorioll ['æntid30n], oligoclonal bands [oligou'klounl] [bændz], cells, culture and sensitivity of bacteria, initial pressure, glucose and protein concentrations, PH), electrocardiogram, EKG (e.g. sinus rhythm, arrhythmia, P wave, QRS complex, PR interval, T wave, ST interval, elevation or depression of any segment), the lab report, the lab print-out, the central lab computer.",
             "pageRef": "Trang 17"
           },
           {
@@ -1311,7 +1311,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "26 3.1 Taking the Medical History and the Complete Physical Examination 3 The Medical Work-up When a new patient is admitted to the hospital ward, his medical problems will be worked up by the ward team. The initial work-up will consist of the following:",
+            "text": "3 The Medical Work-up When a new patient is admitted to the hospital ward, his medical problems will be worked up by the ward team. The initial work-up will consist of the following:",
             "pageRef": "Trang 18"
           },
           {
@@ -1336,16 +1336,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "28 3.1 Taking the Medical History ond the Complete Physical Examination problems. Ask about the family history as well as about environmental [invairon 'mentll and social habits that might be of relevance to the chief complaint.",
+            "text": "problems. Ask about the family history as well as about environmental [invairon 'mentll and social habits that might be of relevance to the chief complaint. Finally, document why the patient came to see you today.",
             "pageRef": "Trang 19"
           },
           {
             "type": "paragraph",
-            "text": "Finally, document why the patient came to see you today. Next, obtain and document the following systematic data: I. Are there any known allergies to drugs or possibly to other materials?"
-          },
-          {
-            "type": "paragraph",
-            "text": "2. What are the patient's habits with regard to: a) smoking (if positive, how many packs of cigarettes per day did he smoke for how many years?) b) alcohol, c) drugs or substances that the patient may be addicted to. Also list all medications presently being taken. Inquire [in'kwaio] about taking the pill in a female patient. Include asking about over-the-counter drugs (e.g. painkillers)."
+            "text": "Next, obtain and document the following systematic data: I. Are there any known allergies to drugs or possibly to other materials? 2. What are the patient's habits with regard to: a) smoking (if positive, how many packs of cigarettes per day did he smoke for how many years?) b) alcohol, c) drugs or substances that the patient may be addicted to. Also list all medications presently being taken. Inquire [in'kwaio] about taking the pill in a female patient. Include asking about over-the-counter drugs (e.g. painkillers)."
           },
           {
             "type": "paragraph",
@@ -1373,7 +1369,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "30 3.1 Taking the Medical History and the Complete Physical Examination Cardiovascular system (CVS): any edema of the ankles [ovJ [öi:] [æoklz], claudication, angina pectoris [æn'd3ainol I •pektoris], orthopnea [o:r'Oopniol, paroxysmal nocturnal dyspnea Ipærok'sizmol] Inok'to:nll [dis'pnio] (PND), palpitations, dizziness, dyspnea on exertion (DOE), blood clots; any history of rheumatic fever (RF), hypertension (HTN), or heart disease in the past.",
+            "text": "Cardiovascular system (CVS): any edema of the ankles [ovJ [öi:] [æoklz], claudication, angina pectoris [æn'd3ainol I •pektoris], orthopnea [o:r'Oopniol, paroxysmal nocturnal dyspnea Ipærok'sizmol] Inok'to:nll [dis'pnio] (PND), palpitations, dizziness, dyspnea on exertion (DOE), blood clots; any history of rheumatic fever (RF), hypertension (HTN), or heart disease in the past.",
             "pageRef": "Trang 20"
           },
           {
@@ -1410,20 +1406,24 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "32 3.1 Toking the Medical Histoty and the Complete Physical Examination Head and ears: whether or not the head is of normal configuration, the external ear canals are clear, the tympanic [tim'pænik] membranes (TM) are pearly.",
+            "text": "Head and ears: whether or not the head is of normal configuration, the external ear canals are clear, the tympanic [tim'pænik] membranes (TM) are pearly. Nose: whether or not the nose is patent ['peitont], the patient has a septal deviation or nasal congestion.",
             "pageRef": "Trang 21"
           },
           {
             "type": "paragraph",
-            "text": "Nose: whether or not the nose is patent ['peitont], the patient has a septal deviation or nasal congestion. Throat: describe any erythema [ero'0i:mo] or exudates ['eg3judeits] on the tonsils."
+            "text": "Throat: describe any erythema [ero'0i:mo] or exudates ['eg3judeits] on the tonsils. Mouth: describe the condition of the mucous membranes (e.g. moist, dry), the tongue (dry, atrophic, furry ['fo:ril), the teeth (edentulous [i'dentfolos]?)."
           },
           {
             "type": "paragraph",
-            "text": "Mouth: describe the condition of the mucous membranes (e.g. moist, dry), the tongue (dry, atrophic, furry ['fo:ril), the teeth (edentulous [i'dentfolos]?). Neck: describe whether or not the neck is supple with a full range of motion (FROM), whether there is any presence of thyromegaly [Oairou'megoli] (in this case measure its circumference), observe any elevation of the internal jugular ['d3ngjolo] venous pulse."
+            "text": "Neck: describe whether or not the neck is supple with a full range of motion (FROM), whether there is any presence of thyromegaly [Oairou'megoli] (in this case measure its circumference), observe any elevation of the internal jugular ['d3ngjolo] venous pulse."
           },
           {
             "type": "paragraph",
             "text": "Skin: is the skin normal or is the skin turgor [skin] ['to:d301 altered? Are there any rashes/lesions ['li:30nl/growths? Lymph nodes: check for any palpable lymphadenopathy in the cervical, axillary, or inguinal region. Determine the quality of any lymphadenopathy [limfædi'- nopa0i] (e.g. tender, hard/soft, mobile/fixed)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Breasts: test for the presence of any lumps. discharge, or tenderness. Thorax and lungs: does the patient show any deformity of the thoracic spine or chest cage? (e.g. hunchback, barrel chest, etc.)."
           }
         ],
         "summary": [],
@@ -1434,10 +1434,6 @@ window.BOOK_CONTENT = [
         "title": "3.1 · Hỏi bệnh sử & Khám toàn diện (Medical History, ROS & Complete PE) (Phần 2/2)",
         "pageRange": "tr. 26–35",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Breasts: test for the presence of any lumps. discharge, or tenderness. Thorax and lungs: does the patient show any deformity of the thoracic spine or chest cage? (e.g. hunchback, barrel chest, etc.)."
-          },
           {
             "type": "paragraph",
             "text": "Is the expansion [igs'penJon] of the chest normal? Is the percussion note normal, increased, or decreased? What is the quality of the breath sounds? (vesicular, bronchial ['brookjall, reduced or absent)."
@@ -1464,16 +1460,16 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "34 3.1 Taking the Medical Histo,y and the Complete Physical Examination Is there any referred tenderness? Is there any rebound tenderness? Are there any organ enlargements, are there any masses?",
+            "text": "Is there any referred tenderness? Is there any rebound tenderness? Are there any organ enlargements, are there any masses? Are there any herniae? Are there any vascular bruits ['væskjulo] [bru:ts]?",
             "pageRef": "Trang 22"
           },
           {
             "type": "paragraph",
-            "text": "Are there any herniae? Are there any vascular bruits ['væskjulo] [bru:ts]? Is there any shifting dullness? Is there any ascites [o'saiti:z]? Is there any costovertebral angle tenderness (CVAT)?"
+            "text": "Is there any shifting dullness? Is there any ascites [o'saiti:z]? Is there any costovertebral angle tenderness (CVAT)? Genital examination: (in a female patient): what is the result of the pelvic examination?"
           },
           {
             "type": "paragraph",
-            "text": "Genital examination: (in a female patient): what is the result of the pelvic examination? (appearance of the vagina, size of the uterus, presence of any enlargements/ tenderness of the ovarian [ou'veorion] area); (in a male patient): what is the condition of the testicles ['testik]], are there any inguinal herniae ['ingwinl] ['ho:nii:]?"
+            "text": "(appearance of the vagina, size of the uterus, presence of any enlargements/ tenderness of the ovarian [ou'veorion] area); (in a male patient): what is the condition of the testicles ['testik]], are there any inguinal herniae ['ingwinl] ['ho:nii:]?"
           },
           {
             "type": "paragraph",
@@ -1691,12 +1687,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "38 3.2 The Write-up of the History and Physical Examination Systemic Data All: PEN (rash) Habits: smokes (15 P-Y HO 2 whiskeys/night meds: ASA 5-15 Tab/wk PMH: \"gastritis\" 3 y ago.",
+            "text": "Systemic Data All: PEN (rash) Habits: smokes (15 P-Y HO 2 whiskeys/night meds: ASA 5-15 Tab/wk PMH: \"gastritis\" 3 y ago. Inj L leg (Fx) 15 y ago. FHx Father t 52 y o (COPD). Mother A/W I brother HTN and DM.",
             "pageRef": "Trang 23"
           },
           {
             "type": "paragraph",
-            "text": "Inj L leg (Fx) 15 y ago. FHx Father t 52 y o (COPD). Mother A/W I brother HTN and DM. SHx: Divorced x I; 2 grown-up children A/W. Highschool graduate. ROS (Review of Systems) Gen: Ø I-Ix: wt A/Hx dizziness Resp: Ø Hx: SOB/DOE/chest pain; Some cough + sputum (grey) each a.m."
+            "text": "SHx: Divorced x I; 2 grown-up children A/W. Highschool graduate. ROS (Review of Systems) Gen: Ø I-Ix: wt A/Hx dizziness Resp: Ø Hx: SOB/DOE/chest pain; Some cough + sputum (grey) each a.m."
           },
           {
             "type": "paragraph",
@@ -1730,7 +1726,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "44 3.4 Hospital Orders In the patient described above the problem list might look as follows: Problem Number #3 Onset/ Duration 2 mo yrs. 15 yrs. yrs. Active Problems Peptic ulcer disease Iron deficiency anemia Tachycardia, postural changes Allergic to penicillin Inactive Problems Peripheral vascular disease [pa'riforal] ('væskjulö] [di'zi:z] Heavy smoker Family Hx of Diabetes mellitus and hypertension [haipa'tenJan] 3.4 Hospital Orders The R. N.s will only give to a patient those treatments that have been specified ['spesifaid] and signed by the physician Ifi'ziJon) in the order book.",
+            "text": "In the patient described above the problem list might look as follows: Problem Number #3 Onset/ Duration 2 mo yrs. 15 yrs. yrs. Active Problems Peptic ulcer disease Iron deficiency anemia Tachycardia, postural changes Allergic to penicillin Inactive Problems Peripheral vascular disease [pa'riforal] ('væskjulö] [di'zi:z] Heavy smoker Family Hx of Diabetes mellitus and hypertension [haipa'tenJan] 3.4 Hospital Orders The R. N.s will only give to a patient those treatments that have been specified ['spesifaid] and signed by the physician Ifi'ziJon) in the order book.",
             "pageRef": "Trang 26"
           },
           {
@@ -1949,7 +1945,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "46 3.7 Writing Prescriptions 7. Diet: NPO first 24 h (excpt. fluids) thereafter bland [blændl diet, frequent small feedings 8. Treatments: iv ().9% NaCI 80 mM KCI/500 cc TKO oral: Maalox susp., 10 cc q 2 h Omeprazole 40 mg iv bid 9. Lab: CBC q a.m. x 3 3.5 The Progress Note (also called SOAP note) (SOAP: Subjective, Objective, Assessment, Plan) About once a day the house officer is expected to write a progress note on most of his patients, listing any new developments and the present status of the patient's problems. The sequence is as follows:",
+            "text": "7. Diet: NPO first 24 h (excpt. fluids) thereafter bland [blændl diet, frequent small feedings 8. Treatments: iv ().9% NaCI 80 mM KCI/500 cc TKO oral: Maalox susp., 10 cc q 2 h Omeprazole 40 mg iv bid 9. Lab: CBC q a.m. x 3 3.5 The Progress Note (also called SOAP note) (SOAP: Subjective, Objective, Assessment, Plan) About once a day the house officer is expected to write a progress note on most of his patients, listing any new developments and the present status of the patient's problems. The sequence is as follows:",
             "pageRef": "Trang 27"
           },
           {
@@ -2289,7 +2285,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "52 4.1 A Complicated Delivery vaginal tissues. There was no bleeding from the uterus und there were no cervical lacerations. The perivaginal hematoma was evacuated, the laceration was sutured, the vagina was packed with gauze, and the patient received 8 units of blood to replace an estimated blood loss of 2200 cc.",
+            "text": "vaginal tissues. There was no bleeding from the uterus und there were no cervical lacerations. The perivaginal hematoma was evacuated, the laceration was sutured, the vagina was packed with gauze, and the patient received 8 units of blood to replace an estimated blood loss of 2200 cc.",
             "pageRef": "Trang 30"
           },
           {
@@ -2322,16 +2318,16 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "54 4.1 A Complicated Delivery Language Used by Patients with Obstetric and Gynecological Illnesses to be irritable to be depressed to be angry to feel breast tenderness to feel bloated to miss one's menstrual period to have excessive bleeding to bleed 5 pads a day to have blood clots on the pad to have spotting to undergo the \"change of life\" to have a discharge from the vagina to have itching of the female parts to have low back pain to have hot flushes miscarriage [mis'kærid3] to have sex, sexual intercourse sexual desire an aphrodisiac [æfro'diziæk] marital status to be gay, to be bisexual the contraceptive [kontra'septivl the condom [kAndomJ the pill the IUD (intrauterine [intro'ju:torin] device) to have trouble urinating to have no control over one's water",
+            "text": "Language Used by Patients with Obstetric and Gynecological Illnesses to be irritable to be depressed to be angry to feel breast tenderness to feel bloated to miss one's menstrual period to have excessive bleeding to bleed 5 pads a day to have blood clots on the pad to have spotting to undergo the \"change of life\" to have a discharge from the vagina to have itching of the female parts to have low back pain to have hot flushes miscarriage [mis'kærid3] to have sex, sexual intercourse sexual desire an aphrodisiac [æfro'diziæk] marital status to be gay, to be bisexual the contraceptive [kontra'septivl the condom [kAndomJ the pill the IUD (intrauterine [intro'ju:torin] device) to have trouble urinating to have no control over one's water the crotch; the female parts",
             "pageRef": "Trang 31"
           },
           {
             "type": "paragraph",
-            "text": "the crotch; the female parts Language Used by Patients that Have a Surgical Condition a shot to numb an area a boil a bruise to crack a bone to throw up my pain first started 3 days ago I passed blood with the bowel movements"
+            "text": "Language Used by Patients that Have a Surgical Condition a shot to numb an area a boil a bruise to crack a bone to throw up my pain first started 3 days ago I passed blood with the bowel movements"
           },
           {
             "type": "paragraph",
-            "text": "56 4.1 A Complicated Delivery to live on tea and toast milk takes away my burning feeling to be fixed up by the surgeon I go to the bathroom five times my urine is dribbling out I have to strain to pass my water I bumped into something I felt a lump in my breast I could not stand the pain a bout of pain Specific Medical Terms in Obstetric and Gynecological Illnesses the fetal attitude [fi:tll ['ætitju:dl (flexion, extension of the legs) the fetal lie (longitudinal or transverse) the fetal presentation (cephalic or podalic) the presenting part (vertex, face, brow, breech, shoulder) the fetal position:",
+            "text": "to live on tea and toast milk takes away my burning feeling to be fixed up by the surgeon I go to the bathroom five times my urine is dribbling out I have to strain to pass my water I bumped into something I felt a lump in my breast I could not stand the pain a bout of pain Specific Medical Terms in Obstetric and Gynecological Illnesses the fetal attitude [fi:tll ['ætitju:dl (flexion, extension of the legs) the fetal lie (longitudinal or transverse) the fetal presentation (cephalic or podalic) the presenting part (vertex, face, brow, breech, shoulder) the fetal position:",
             "pageRef": "Trang 32"
           },
           {
@@ -2344,12 +2340,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "58 4.1 A Complicated Delivery hyperemesis gravidarum [haipo'emosisl [grævi'dæroml the confinement labor and delivery the premenstrual syndrome dilatation and curettage [kjuo'retid3] cervical and vaginal [va'd3ainoI] smears the uterine sound the teenage pregnancy Specific Medical Terms of Surgical Conditions suture, stitch, removal of stitches, stitch removal set needle, needle holder, silk scissors, forceps, scalpel an injection into a joint a local anesthetic, a general anesthetic sterile field plaster cast tape surgical drainage I & D (incision and drainage) of an abscess antiseptic laceration, cut, injury blunt trauma fracture, basal skull fracture subcutaneous hemorrhage muscle tear, muscle rupture a sinus track a suppurating wound, an infected wound",
+            "text": "hyperemesis gravidarum [haipo'emosisl [grævi'dæroml the confinement labor and delivery the premenstrual syndrome dilatation and curettage [kjuo'retid3] cervical and vaginal [va'd3ainoI] smears the uterine sound the teenage pregnancy Specific Medical Terms of Surgical Conditions suture, stitch, removal of stitches, stitch removal set needle, needle holder, silk scissors, forceps, scalpel an injection into a joint a local anesthetic, a general anesthetic sterile field plaster cast tape surgical drainage I & D (incision and drainage) of an abscess antiseptic laceration, cut, injury blunt trauma fracture, basal skull fracture subcutaneous hemorrhage muscle tear, muscle rupture a sinus track a suppurating wound, an infected wound polypectomy referred tenderness",
             "pageRef": "Trang 33"
           },
           {
             "type": "paragraph",
-            "text": "polypectomy referred tenderness a boardlike abdominal wall voluntary guarding, involuntary guarding gastric suction by NG tube (nasogastric tube) herniorhaphy adhesions to consent to surgery, to give consent to rule out a diagnosis to use traction on a fracture PMNs (polymorphonuclear leukocytes)"
+            "text": "a boardlike abdominal wall voluntary guarding, involuntary guarding gastric suction by NG tube (nasogastric tube) herniorhaphy adhesions to consent to surgery, to give consent to rule out a diagnosis to use traction on a fracture PMNs (polymorphonuclear leukocytes)"
           }
         ],
         "summary": [
@@ -2555,7 +2551,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "60 4.2 A Youngster with Abnormal Behavior left shift of the WBC (white blood count) T & C (type and cross match/group & cross match (Brit.)) of blood 4.2 A Youngster with Abnormal Behavior A 14 y o white boy was admitted to the hospital because of \"difficulties at school and at home\".",
+            "text": "left shift of the WBC (white blood count) T & C (type and cross match/group & cross match (Brit.)) of blood 4.2 A Youngster with Abnormal Behavior A 14 y o white boy was admitted to the hospital because of \"difficulties at school and at home\".",
             "pageRef": "Trang 34"
           },
           {
@@ -2580,7 +2576,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "62 4.2 A Youngster with Abnormal Behavior Questions 1. What are the particular abnormalities in the history of this patient? 2. What diagnoses would you consider and what would you do to work them Answers 1. Flat affect, lack of interest, lack of persistence, inappropriate behavior; hyperphagia; abnormalities of movement and swallowing.",
+            "text": "Questions 1. What are the particular abnormalities in the history of this patient? 2. What diagnoses would you consider and what would you do to work them Answers 1. Flat affect, lack of interest, lack of persistence, inappropriate behavior; hyperphagia; abnormalities of movement and swallowing.",
             "pageRef": "Trang 35"
           },
           {
@@ -2609,7 +2605,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "64 4.2 A Youngster with Abnormal Behavior A lumbar puncture yielded clear colorless CSF (cerebrospinal fluid) at normal pressure. The CSF contained no cells, but the protein concentration was mildly elevated. The CSF grew out no bacteria. A CT scan showed decreased tissue absorption around the white matter of the frontal lobes. The lateral ventricles and the 3rd and 4th ventricles were of normal size. An EEG (awake) showed continuous irregular slowing over both hemispheres, frequent paroxysmal runs of sharp slowing, and spike-and-wave activity.",
+            "text": "A lumbar puncture yielded clear colorless CSF (cerebrospinal fluid) at normal pressure. The CSF contained no cells, but the protein concentration was mildly elevated. The CSF grew out no bacteria. A CT scan showed decreased tissue absorption around the white matter of the frontal lobes. The lateral ventricles and the 3rd and 4th ventricles were of normal size. An EEG (awake) showed continuous irregular slowing over both hemispheres, frequent paroxysmal runs of sharp slowing, and spike-and-wave activity.",
             "pageRef": "Trang 36"
           },
           {
@@ -2626,12 +2622,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "66 4.2 A Youngster with Abnormal Behavior the lollipop, the pacifier ['pæsifaiö] a sugar nipple the teddy, the doll, the pet the special blanket the pyjamas the diaper (during the physical examination:) to squint fear of the instruments to become chilled to frown, to smile to gag to have wax in the ears \"Pant like a puppy!\" (during pulmonary evaluation) bowlegs, knock-knees flat feet a tuft of hair, a spot, a birthmark a child's feelings of modesty a disagreeable examination Specific Medical Terms in Pediatrics an apprehensive child to restrain a child to place a child prone [proun] to examine a child erect the head circumference nature of cry stance the degree of prostration head molding the Mongolian slant [sla:nt] strabismus a grunting voice",
+            "text": "the lollipop, the pacifier ['pæsifaiö] a sugar nipple the teddy, the doll, the pet the special blanket the pyjamas the diaper (during the physical examination:) to squint fear of the instruments to become chilled to frown, to smile to gag to have wax in the ears \"Pant like a puppy!\" (during pulmonary evaluation) bowlegs, knock-knees flat feet a tuft of hair, a spot, a birthmark a child's feelings of modesty a disagreeable examination Specific Medical Terms in Pediatrics an apprehensive child to restrain a child to place a child prone [proun] to examine a child erect the head circumference nature of cry stance the degree of prostration head molding the Mongolian slant [sla:nt] strabismus a grunting voice low set ears the child's inability to support its own head",
             "pageRef": "Trang 37"
           },
           {
             "type": "paragraph",
-            "text": "low set ears the child's inability to support its own head webbing of the child's neck dimpling of the dorsum of the hand the Simian crease ['simian] [kri:sl congenital malformations failure to grow/unusual growth the Mongolian spot"
+            "text": "webbing of the child's neck dimpling of the dorsum of the hand the Simian crease ['simian] [kri:sl congenital malformations failure to grow/unusual growth the Mongolian spot"
           }
         ],
         "summary": [
@@ -2809,12 +2805,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "68 4.3 A breathtaking problem the nevus ['ni:vosl the bulging fontanelle/depressed fontanelle the harelip; the cleft palate ['pælit] the clubfoot palsy ['po:lzi] the neonate (the newborn), the premature baby genetic counseling Down's syndrome hereditary [hi'reditaril conditions teratogenic [terotou'd3enik] agents the sequelae [si'kweli:l of an illness thrush scarlet fever typhoid ['taifoid] fever bacillary dysentery [bosiloril ['disantri] whooping cough ['hu:pio] [kof] measles rubella chicken-pox worms 4.3 A breathtaking problem A 65-year old white man was referred to pulmonary outpatients because of unexplained dyspnea [dis'niol on exertion [ig'za:fanl (DOE) getting worse. The dyspnea troubled him most when walking up. Recently he was surprised that the",
+            "text": "the nevus ['ni:vosl the bulging fontanelle/depressed fontanelle the harelip; the cleft palate ['pælit] the clubfoot palsy ['po:lzi] the neonate (the newborn), the premature baby genetic counseling Down's syndrome hereditary [hi'reditaril conditions teratogenic [terotou'd3enik] agents the sequelae [si'kweli:l of an illness thrush scarlet fever typhoid ['taifoid] fever bacillary dysentery [bosiloril ['disantri] whooping cough ['hu:pio] [kof] measles rubella chicken-pox worms 4.3 A breathtaking problem A 65-year old white man was referred to pulmonary outpatients because of unexplained dyspnea [dis'niol on exertion [ig'za:fanl (DOE) getting worse. The dyspnea troubled him most when walking up. Recently he was surprised that the shortness of breath caused him to stop after one flight of stairs. There were no",
             "pageRef": "Trang 38"
           },
           {
             "type": "paragraph",
-            "text": "shortness of breath caused him to stop after one flight of stairs. There were no problems with his sleep at night. He did not report any nocturia [nok'tuorial. He did not have a fever. He did complain of a dry cough [kofl which had worsened steadily over the last six months."
+            "text": "problems with his sleep at night. He did not report any nocturia [nok'tuorial. He did not have a fever. He did complain of a dry cough [kofl which had worsened steadily over the last six months."
           },
           {
             "type": "paragraph",
@@ -2826,7 +2822,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "70 4.3 A breathtaking problem The weakness was associated with shortness of breath and this would start whenever the trail was leading upwards. He would then have to pause [po:z] and wait for his strength and breath to return - usually within a few minutes. Often this shortness of breath came together with a dry hacking ['hækio] cough, which troubled him a lot. His wife had insisted that he ought to see their family-physician for the cough and the weakness. When the patient finally did go the doctor performed cardiac ultrasound. He documented normal findings and no changes since the year before. He pointed out that the shortness of breath and the other problems did not seem to be cardiac in origin. He therefore referred the patient to a pulmonary specialist.",
+            "text": "The weakness was associated with shortness of breath and this would start whenever the trail was leading upwards. He would then have to pause [po:z] and wait for his strength and breath to return - usually within a few minutes. Often this shortness of breath came together with a dry hacking ['hækio] cough, which troubled him a lot. His wife had insisted that he ought to see their family-physician for the cough and the weakness. When the patient finally did go the doctor performed cardiac ultrasound. He documented normal findings and no changes since the year before. He pointed out that the shortness of breath and the other problems did not seem to be cardiac in origin. He therefore referred the patient to a pulmonary specialist.",
             "pageRef": "Trang 39"
           },
           {
@@ -2851,7 +2847,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "72 4.3 A breathtaking problem inhalation and then blow out the air as fast as possible against my hand (held in front of his mouth) and of course I would concentrate on percussion and auscultation [o:skol'teifonl (Rhonchi [roo'kail? Wheezes ['wi:zoz]? Rales?",
+            "text": "inhalation and then blow out the air as fast as possible against my hand (held in front of his mouth) and of course I would concentrate on percussion and auscultation [o:skol'teifonl (Rhonchi [roo'kail? Wheezes ['wi:zoz]? Rales?",
             "pageRef": "Trang 40"
           },
           {
@@ -2884,7 +2880,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "74 4.3 A breathtaking problem Arterial blood gases: Pa02 8.1 kPa (normal range: 10.7 - 13.3) Pac02 4.1 kPa (4.7 - 6.0) HC03 22 mmol/L (23 - 32) pH 7.44 (7.40 - 7.45) Arterial blood gases after 5 min of bicycle ergometry (40 Watt, 60 Watt), which had to be discontinued due to dyspnea: Pa02 6.4 kPa, PaC02 3.7 kPa.",
+            "text": "Arterial blood gases: Pa02 8.1 kPa (normal range: 10.7 - 13.3) Pac02 4.1 kPa (4.7 - 6.0) HC03 22 mmol/L (23 - 32) pH 7.44 (7.40 - 7.45) Arterial blood gases after 5 min of bicycle ergometry (40 Watt, 60 Watt), which had to be discontinued due to dyspnea: Pa02 6.4 kPa, PaC02 3.7 kPa.",
             "pageRef": "Trang 41"
           },
           {
@@ -2921,12 +2917,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "76 4.3 A breathtoking problem (operating room). It showed an advanced degree of interstitial fibrosis without any indication of the etiology. The final diagnosis therefore was:",
+            "text": "(operating room). It showed an advanced degree of interstitial fibrosis without any indication of the etiology. The final diagnosis therefore was: usual interstitial pneumonitis (UIP).",
             "pageRef": "Trang 42"
           },
           {
             "type": "paragraph",
-            "text": "usual interstitial pneumonitis (UIP). The patient was given glucocorticoids (prednisolone, 1 mglkg p.o. and q.d. for 4 weeks initially, followed by stepwise reduction of the prednisolone to 0.2 mg/kg over 6 months), oral cyclophosphamide. tablets containing calcium and vitamin-D, oral amphotericin-B suspension and H2 blocker for gastric protection. In addition he received home-oxigen."
+            "text": "The patient was given glucocorticoids (prednisolone, 1 mglkg p.o. and q.d. for 4 weeks initially, followed by stepwise reduction of the prednisolone to 0.2 mg/kg over 6 months), oral cyclophosphamide. tablets containing calcium and vitamin-D, oral amphotericin-B suspension and H2 blocker for gastric protection. In addition he received home-oxigen."
           },
           {
             "type": "paragraph",
@@ -3112,7 +3108,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "78 4.4 A Female with Multiple Skin Problems the oxygen mask the tube for nasal oxygen the inhalation of mist the inhalation of medicine by a spray to tap a pleural effusion (to drain it) to vibrate the chest wall (in the treatment of C.O.P.D.) to clap the chest (in the treatment of C.O.P.D.) to put in a chest tube (suctioning of the chest tube) to breathe a patient; to ventilate a patient the respirator, the setting of the respirator, the tidal volumes the arterial blood gases the earlobe oximetry 4.4 A Female with Multiple Skin Problems A 24 y o white female was admitted to the hospital because of a rash and fever.",
+            "text": "the oxygen mask the tube for nasal oxygen the inhalation of mist the inhalation of medicine by a spray to tap a pleural effusion (to drain it) to vibrate the chest wall (in the treatment of C.O.P.D.) to clap the chest (in the treatment of C.O.P.D.) to put in a chest tube (suctioning of the chest tube) to breathe a patient; to ventilate a patient the respirator, the setting of the respirator, the tidal volumes the arterial blood gases the earlobe oximetry 4.4 A Female with Multiple Skin Problems A 24 y o white female was admitted to the hospital because of a rash and fever.",
             "pageRef": "Trang 43"
           },
           {
@@ -3183,7 +3179,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "84 4.4 A Female with Multiple Skin Problems The following tests would be useful: CBC (complete blood count), UA (urinalysis), blood cultures, lumbar puncture, ANA (antinuclear antibodies), anti single strand DNA and anti double strand DNA-antibodies, complement, CXR (chest X-ray), tests for leptospirosis and tuberculosis. cardiac ultrasound.",
+            "text": "The following tests would be useful: CBC (complete blood count), UA (urinalysis), blood cultures, lumbar puncture, ANA (antinuclear antibodies), anti single strand DNA and anti double strand DNA-antibodies, complement, CXR (chest X-ray), tests for leptospirosis and tuberculosis. cardiac ultrasound.",
             "pageRef": "Trang 46"
           },
           {
@@ -3204,17 +3200,13 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "86 4.4 A Female with Multiple Skin Problems Language Used by Patients with Skin Diseases wheal boil blister rash itch to scratch lump bump bruise sore pimple spot blotch oily skin hardening of the skin weeping of the skin dandruff hair loss freckles wart corn bunion ['bAnjonl mole chilblains sunburn bad veins sting lice thrush Specific Medical Terms in Dermatologic Illnesses ulcer, erosion petechiae eruption palpable purpura denudation of the skin bulla ['bulo] primary lesion",
+            "text": "Language Used by Patients with Skin Diseases wheal boil blister rash itch to scratch lump bump bruise sore pimple spot blotch oily skin hardening of the skin weeping of the skin dandruff hair loss freckles wart corn bunion ['bAnjonl mole chilblains sunburn bad veins sting lice thrush Specific Medical Terms in Dermatologic Illnesses ulcer, erosion petechiae eruption palpable purpura denudation of the skin bulla ['bulo] primary lesion",
             "pageRef": "Trang 47"
           },
           {
             "type": "paragraph",
-            "text": "88 4.4 A Female with Multiple Skin Problems papular/vesicular/macular lesions puckering of the skin, peau d'orange tightness of the skin induration of the skin sloughing ['slAfio] of a skin lesion masculine escutcheon [is'kAtJon] hirsute frontal balding, male-pattern baldness, temporal recession solar sensitivity self-mutilation impetigo alopecia [ælo'pi:Jö] seborrhea [seba'rio] hyperhidrosis [haipahai'drousis] onychia verruca [vo'ru:ka] pruritus clavus skin tests (for allergens) scratch test topical treatments powders, lotions, ointments, creams, paste sun-barrier cream atopic [ei'topik] disease urticaria [a:ti'keario] stasis eczema ['steisis] ['ekzamo] Besnier's prurigo lichen simplex erysipelas scabies ['skeibi:z] anthrax pediculosis capitis",
+            "text": "papular/vesicular/macular lesions puckering of the skin, peau d'orange tightness of the skin induration of the skin sloughing ['slAfio] of a skin lesion masculine escutcheon [is'kAtJon] hirsute frontal balding, male-pattern baldness, temporal recession solar sensitivity self-mutilation impetigo alopecia [ælo'pi:Jö] seborrhea [seba'rio] hyperhidrosis [haipahai'drousis] onychia verruca [vo'ru:ka] pruritus clavus skin tests (for allergens) scratch test topical treatments powders, lotions, ointments, creams, paste sun-barrier cream atopic [ei'topik] disease urticaria [a:ti'keario] stasis eczema ['steisis] ['ekzamo] Besnier's prurigo lichen simplex erysipelas scabies ['skeibi:z] anthrax pediculosis capitis tinea leprosy vitiligo [vito'laigou] basal cell carcinoma",
             "pageRef": "Trang 48"
-          },
-          {
-            "type": "paragraph",
-            "text": "tinea leprosy vitiligo [vito'laigou] basal cell carcinoma"
           }
         ],
         "summary": [
@@ -3358,7 +3350,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "90 4.5 A Patient with Obsessions 4.5 A Patient with Obsessions Adam was a 30 y o mathematician who sought psychiatric help because of oc casional stuttering, \"strange thoughts\", obsessive ideas, compulsions, and a lack of emotion. All of these distressed him.",
+            "text": "4.5 A Patient with Obsessions Adam was a 30 y o mathematician who sought psychiatric help because of oc casional stuttering, \"strange thoughts\", obsessive ideas, compulsions, and a lack of emotion. All of these distressed him.",
             "pageRef": "Trang 49"
           },
           {
@@ -3408,7 +3400,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "94 4.5 A Patient with Obsessions He also had compulsions to perform all kinds of actions an even number of times, e.g., if he spilled some soup by accident and was reprimanded by his parents he would nevertheless have to repeat the act to make it an even number.",
+            "text": "He also had compulsions to perform all kinds of actions an even number of times, e.g., if he spilled some soup by accident and was reprimanded by his parents he would nevertheless have to repeat the act to make it an even number.",
             "pageRef": "Trang 51"
           },
           {
@@ -3421,12 +3413,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "96 4.5 A Patient with Obsessions to have a hangover to be mad, crazy, goofy, nuts, to go haywire funny farm, looney bin fits the shakes, the D. T.S I did not know whether I was standing on my head or my heels this problem was completely over my head the problem came to a head to keep one's head to lose one's head to be out of one's mind to get on one's nerves Specific Medical Terms in Psychiatric Illnesses volition ideas of reference delusions abnormal cognition denial [di'naiol] a character trait coping mechanism deviant ['diviant] sexual activity neatness, cleanliness, orderliness hostility, aggression fear of reprisal [ri'praizl] penis envy ['pi:nis] ['envil feelings of inferiority exploration of past history suicide to ramble to be taciturn ['tæsita:n]",
+            "text": "to have a hangover to be mad, crazy, goofy, nuts, to go haywire funny farm, looney bin fits the shakes, the D. T.S I did not know whether I was standing on my head or my heels this problem was completely over my head the problem came to a head to keep one's head to lose one's head to be out of one's mind to get on one's nerves Specific Medical Terms in Psychiatric Illnesses volition ideas of reference delusions abnormal cognition denial [di'naiol] a character trait coping mechanism deviant ['diviant] sexual activity neatness, cleanliness, orderliness hostility, aggression fear of reprisal [ri'praizl] penis envy ['pi:nis] ['envil feelings of inferiority exploration of past history suicide to ramble to be taciturn ['tæsita:n] patient's judgement",
             "pageRef": "Trang 52"
           },
           {
             "type": "paragraph",
-            "text": "patient's judgement speech disturbance self-esteem indecision threat, fear sexual desires sexual curiosity rewards [ri'wo:dz], gratification"
+            "text": "speech disturbance self-esteem indecision threat, fear sexual desires sexual curiosity rewards [ri'wo:dz], gratification"
           }
         ],
         "summary": [
@@ -3571,12 +3563,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "98 4.6 A Woman with Diabetes Mellitus vocational activities (U.S.) maladaptive behavior comprehension nightmares apprehensive to be despondent about something embarrassment [im'bærasment] mentally retarded organic brain syndrome manic-depressive illness anxiety neurosis obsessive-compulsive neurosis drug dependence, addiction 4.6 A Woman with Diabetes Mellitus [daio'bi:ti:zl ['melitasl A 24 year old type I diabetic patient came to see her physician because of a pregnancy. She had never been pregnant before. At the time of the present visit she was at 10 weeks of gestation. She was on an intensified insulin regimen ['red3imenl taking 10 units of regular insulin ['insjolin] plus 8 units of a long ace ting preparation subcutaneously in the a.m., followed by",
+            "text": "vocational activities (U.S.) maladaptive behavior comprehension nightmares apprehensive to be despondent about something embarrassment [im'bærasment] mentally retarded organic brain syndrome manic-depressive illness anxiety neurosis obsessive-compulsive neurosis drug dependence, addiction 4.6 A Woman with Diabetes Mellitus [daio'bi:ti:zl ['melitasl A 24 year old type I diabetic patient came to see her physician because of a pregnancy. She had never been pregnant before. At the time of the present visit she was at 10 weeks of gestation. She was on an intensified insulin regimen ['red3imenl taking 10 units of regular insulin ['insjolin] plus 8 units of a long ace ting preparation subcutaneously in the a.m., followed by 8 units at noon (regular insulin) and 6 +10 units in the evening (regular insulin",
             "pageRef": "Trang 53"
           },
           {
             "type": "paragraph",
-            "text": "8 units at noon (regular insulin) and 6 +10 units in the evening (regular insulin + long acting preparation). She also adhered to a 1800 cal diabetic diet. On this regimen her diabetic condition had been fairly stable. She tested her fasting blood glucose concentrations daily, and the readings were mostly between 110 and 150 mg/dl. She reported occasional turns of inability to concentrate, irrational bursts of temper, and sudden waves of anxiety and nervousness."
+            "text": "+ long acting preparation). She also adhered to a 1800 cal diabetic diet. On this regimen her diabetic condition had been fairly stable. She tested her fasting blood glucose concentrations daily, and the readings were mostly between 110 and 150 mg/dl. She reported occasional turns of inability to concentrate, irrational bursts of temper, and sudden waves of anxiety and nervousness."
           },
           {
             "type": "paragraph",
@@ -3588,7 +3580,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "100 4.6 A Woman with Diabetes Mellitus Physical examination: The patient was found to be a rather average young female in no acute distress. She was knowledgeable about her diabetes mellitus, but appeared compulsively concerned with the control of her blood glucose l'glu:kousl concentration.",
+            "text": "Physical examination: The patient was found to be a rather average young female in no acute distress. She was knowledgeable about her diabetes mellitus, but appeared compulsively concerned with the control of her blood glucose l'glu:kousl concentration.",
             "pageRef": "Trang 54"
           },
           {
@@ -3617,12 +3609,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "102 4.6 A Woman with Diabetes Mellitus Continuation of the case: The patient was advised to continue on the same regimen and to see the doctor at weekly intervals.",
+            "text": "Continuation of the case: The patient was advised to continue on the same regimen and to see the doctor at weekly intervals. In the 6th month of pregnancy she developed hyperglycemia. Thus, her morning fasting blood sugar concentration ranged between 160 and 220 mg/dl.",
             "pageRef": "Trang 55"
           },
           {
             "type": "paragraph",
-            "text": "In the 6th month of pregnancy she developed hyperglycemia. Thus, her morning fasting blood sugar concentration ranged between 160 and 220 mg/dl. Because of the hyperglycemia her total dose of insulin had been increased and eventually reached 70 units per day. This was followed by complaints of frequent night sweats and morning headaches. Her pregnancy appeared to develop normally. Inspections of the eye-grounds at that time disclosed more abundant microaneurysms than before. A morning urine contained 1 + acetone, but no glucose. She had a proteinuria of 1.4 gm/24 hrs. A fasting morning blood glucose obtained the following day showed 320 mg/dl. A simultaneous spot urine showed 4 + glucose."
+            "text": "Because of the hyperglycemia her total dose of insulin had been increased and eventually reached 70 units per day. This was followed by complaints of frequent night sweats and morning headaches. Her pregnancy appeared to develop normally. Inspections of the eye-grounds at that time disclosed more abundant microaneurysms than before. A morning urine contained 1 + acetone, but no glucose. She had a proteinuria of 1.4 gm/24 hrs. A fasting morning blood glucose obtained the following day showed 320 mg/dl. A simultaneous spot urine showed 4 + glucose."
           },
           {
             "type": "paragraph",
@@ -3642,7 +3634,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "104 4.6 A Woman with Diabetes Mellitus 4. The patient exhibited the Somogyi effect. This term is used to describe a vicious ['Vilas] circle: excessive exogenous [ek'sod3inosl insulin (and in addition given at inappropriate [ino'proupriitl intervals) precipitating hypoglycemia, followed by endogenous regulatory phenomena causing hyperglycemia and glycosuria which make the patient take even higher doses of insulin. In the case of this patient, the compulsiveness about control of hyperglycemia probably initiated this cycle. A second explanation is possible (DAWN-syndrome), but less likely, because it is not associated with ketones. The DAWN-syndrome is caused by a surge of counterregulatory hormones after about 4 am. It is characterized by early morning hyperglycemia.",
+            "text": "4. The patient exhibited the Somogyi effect. This term is used to describe a vicious ['Vilas] circle: excessive exogenous [ek'sod3inosl insulin (and in addition given at inappropriate [ino'proupriitl intervals) precipitating hypoglycemia, followed by endogenous regulatory phenomena causing hyperglycemia and glycosuria which make the patient take even higher doses of insulin. In the case of this patient, the compulsiveness about control of hyperglycemia probably initiated this cycle. A second explanation is possible (DAWN-syndrome), but less likely, because it is not associated with ketones. The DAWN-syndrome is caused by a surge of counterregulatory hormones after about 4 am. It is characterized by early morning hyperglycemia.",
             "pageRef": "Trang 56"
           },
           {
@@ -3663,7 +3655,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "106 4.6 A Woman with Diabetes Mellitus Specific Medical Terms in Endocrinology the pituitary [pi'tjuitoril the \"panhypopit\" ('pænhaipou'pit] emaciation fatiguability [foti:go'bilitil inanition the severing of the pituitary stalk in a skull fracture the flabby musculature of panhypopituitarism [pænhaipoupi'tju:otorizml the failure of lactation in post-partum panhypopituitarism pallor of the skin the gigantism of acromegaly [ækrou•megoli] the tufting of the terminal phalanges [fa'lænd3i:z] in acromegaly the aberrant localization of a thyroid gland thyroid ['Oairoid] nodules pretibial myxedema the muscle wasting of hyperthyroidism the facial flushing and warm, velvety skin of Graves' disease an exophthalmos should be tested for resiliency the brittle hair, slow cerebration, and deep coarse voice of myxedema",
+            "text": "Specific Medical Terms in Endocrinology the pituitary [pi'tjuitoril the \"panhypopit\" ('pænhaipou'pit] emaciation fatiguability [foti:go'bilitil inanition the severing of the pituitary stalk in a skull fracture the flabby musculature of panhypopituitarism [pænhaipoupi'tju:otorizml the failure of lactation in post-partum panhypopituitarism pallor of the skin the gigantism of acromegaly [ækrou•megoli] the tufting of the terminal phalanges [fa'lænd3i:z] in acromegaly the aberrant localization of a thyroid gland thyroid ['Oairoid] nodules pretibial myxedema the muscle wasting of hyperthyroidism the facial flushing and warm, velvety skin of Graves' disease an exophthalmos should be tested for resiliency the brittle hair, slow cerebration, and deep coarse voice of myxedema",
             "pageRef": "Trang 57"
           },
           {
@@ -3896,7 +3888,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "1 12 4.7 A Policeman with Chest Pain I had a crushing [krAJi0] chest pain I was dizzy, I felt woozy. I had a blackout I had butterflies in my chest, my heart made funny jumps I had a throbbing in my chest my pain felt like a pin, a stab, a tear...",
+            "text": "I had a crushing [krAJi0] chest pain I was dizzy, I felt woozy. I had a blackout I had butterflies in my chest, my heart made funny jumps I had a throbbing in my chest my pain felt like a pin, a stab, a tear...",
             "pageRef": "Trang 60"
           },
           {
@@ -3909,16 +3901,16 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "114 4.7 A Policeman with Chest Poin congestive cardiac failure; engorgement of jugular veins pleural effusion (free or loculated ['lokjoleitid]) pulmonary congestion (Kerley B lines), pulmonary edema orthopnea, paroxysmal nocturnal dyspnea mitral opening snap apex beat: e.g. dyskinetic, displaced laterally and thrusting bicuspid aortic valve mycotic aneurysm (e.g. of the aortic sinus into the @ atrium) after/during bacterial endocarditis clubbing ['klAbio] of the fingers petechiae of skin, splinter hemorrhages of nail beds in subacute bacterial endocarditis pre-excitation syndrome (WPW) myocardial infarction [maiou'ka:diol] [in'fa:kJonl HOCM patent ductus arteriosus coarctation of the aorta (rib notching) cystic medial necrosis of the aorta",
+            "text": "congestive cardiac failure; engorgement of jugular veins pleural effusion (free or loculated ['lokjoleitid]) pulmonary congestion (Kerley B lines), pulmonary edema orthopnea, paroxysmal nocturnal dyspnea mitral opening snap apex beat: e.g. dyskinetic, displaced laterally and thrusting bicuspid aortic valve mycotic aneurysm (e.g. of the aortic sinus into the @ atrium) after/during bacterial endocarditis clubbing ['klAbio] of the fingers petechiae of skin, splinter hemorrhages of nail beds in subacute bacterial endocarditis pre-excitation syndrome (WPW) myocardial infarction [maiou'ka:diol] [in'fa:kJonl HOCM patent ductus arteriosus coarctation of the aorta (rib notching) cystic medial necrosis of the aorta pericarditis (amebic, ecchinococcal, viral, etc.)",
             "pageRef": "Trang 61"
           },
           {
             "type": "paragraph",
-            "text": "pericarditis (amebic, ecchinococcal, viral, etc.) The Following is an Outline of Resuscitation in Adults (CPR) Call for help, place patient supine ['sju:pain] and on a firm support."
+            "text": "The Following is an Outline of Resuscitation in Adults (CPR) Call for help, place patient supine ['sju:pain] and on a firm support. Check the patient's state of consciousness. Then do the following:"
           },
           {
             "type": "paragraph",
-            "text": "Check the patient's state of consciousness. Then do the following: A: Airway: open the airway manually, place a mouth tube (Guedel airway (Brit.). B: Breathing: start rescue breathing, attempt mouth to mouth ventilation or bag."
+            "text": "A: Airway: open the airway manually, place a mouth tube (Guedel airway (Brit.). B: Breathing: start rescue breathing, attempt mouth to mouth ventilation or bag."
           },
           {
             "type": "paragraph",
@@ -4088,7 +4080,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "1 16 4.8 A Young Woman with Thrombocytopenia ond Continuing Fever Attempt to obtain blood gases and ventilate appropriately. Rx atropine iv 0.5 mg in bradyarrhythmia or in asystole; an alternative treatment consists of placing a temporary pacemaker. Rx amiodarone, 5 mg/kg as a bolus in ventricular tachycardia or ventricular fibrillation.",
+            "text": "Attempt to obtain blood gases and ventilate appropriately. Rx atropine iv 0.5 mg in bradyarrhythmia or in asystole; an alternative treatment consists of placing a temporary pacemaker. Rx amiodarone, 5 mg/kg as a bolus in ventricular tachycardia or ventricular fibrillation.",
             "pageRef": "Trang 62"
           },
           {
@@ -4109,7 +4101,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "118 4.8 A Young Woman with Thrombocytopenia and Continuing Fever blood transfusions, personal abuse of illicit drugs, or recent cat scratches or bites by ticks, rats or bats. The patient denied having sexual partners other than her husband. He and their two children were currently well.",
+            "text": "blood transfusions, personal abuse of illicit drugs, or recent cat scratches or bites by ticks, rats or bats. The patient denied having sexual partners other than her husband. He and their two children were currently well.",
             "pageRef": "Trang 63"
           },
           {
@@ -4134,7 +4126,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "120 4.8 A Young Woman with Thrombocytopenia and Continuing Fever Continuation of the case: A lumbar puncture was performed and yielded clear, colourless cerebrospinal fluid that contained 2 red ceils and 41 white cells Imm l.",
+            "text": "Continuation of the case: A lumbar puncture was performed and yielded clear, colourless cerebrospinal fluid that contained 2 red ceils and 41 white cells Imm l.",
             "pageRef": "Trang 64"
           },
           {
@@ -4309,12 +4301,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "122 4.9 A Tromp with Unconsciousness and Renal Failure be negative. — An oral cholecystographic examination revealed faint opacification of the gall bladder, with multiple gall stones. - Assays for the presence of the human immunodeficiency virus type 1 (HIV-I) in samples of the patient's blood and cerebrospinal fluid were obtained. HIV-I antigen was detected at a level of 9.2 pg/ml in the cerebrospinal fluid but was absent in the serum. Viral cultures of blood and cerebrospinal fluid were positive after 5 days of cocultivation with stimulated normal human peripheral blood leucocytes. An ELISA for HIV-I was weakly positive on repeated tests and was confirmed by Western-blot analysis. - After the results of those diagnostic studies were discussed with the patient, addi -",
+            "text": "be negative. — An oral cholecystographic examination revealed faint opacification of the gall bladder, with multiple gall stones. - Assays for the presence of the human immunodeficiency virus type 1 (HIV-I) in samples of the patient's blood and cerebrospinal fluid were obtained. HIV-I antigen was detected at a level of 9.2 pg/ml in the cerebrospinal fluid but was absent in the serum. Viral cultures of blood and cerebrospinal fluid were positive after 5 days of cocultivation with stimulated normal human peripheral blood leucocytes. An ELISA for HIV-I was weakly positive on repeated tests and was confirmed by Western-blot analysis. - After the results of those diagnostic studies were discussed with the patient, addi - tional history was obtained of a heterosexual contact with an intravenous drug",
             "pageRef": "Trang 65"
           },
           {
             "type": "paragraph",
-            "text": "tional history was obtained of a heterosexual contact with an intravenous drug abuser approximately 4 weeks before the onset of her symptoms. Comment: The patient's findings are compatible with the diagnosis of acute HIV I infection with associated meningoencephalitis. Most symptomatic patients pre."
+            "text": "abuser approximately 4 weeks before the onset of her symptoms. Comment: The patient's findings are compatible with the diagnosis of acute HIV I infection with associated meningoencephalitis. Most symptomatic patients pre."
           },
           {
             "type": "paragraph",
@@ -4338,7 +4330,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "124 4.9 A Tromp with Unconsciousness ond Renal failure patient's forehead, nose, and forearms. He had tattoos on both arms and all of them read \"Jane\". — Specific details of the physical examination: the neck was supple and there was no blood behind the tympanic membranes. The right pupil was smaller than the left: it was deformed and looked white. The patient's teeth were stained brown and exhibited an extremely poor condition of dental health.",
+            "text": "patient's forehead, nose, and forearms. He had tattoos on both arms and all of them read \"Jane\". — Specific details of the physical examination: the neck was supple and there was no blood behind the tympanic membranes. The right pupil was smaller than the left: it was deformed and looked white. The patient's teeth were stained brown and exhibited an extremely poor condition of dental health.",
             "pageRef": "Trang 66"
           },
           {
@@ -4367,12 +4359,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "126 4.9 A Tramp with Unconsciousness and Renal Failure Because of the setting, the patient's smell, his skin changes, and the appear- 2. ance of the liver this might be secondary to alcoholic liver disease.",
+            "text": "Because of the setting, the patient's smell, his skin changes, and the appear- 2. ance of the liver this might be secondary to alcoholic liver disease. 3. A likely explanation for this observation is chronic alcoholism.",
             "pageRef": "Trang 67"
           },
           {
             "type": "paragraph",
-            "text": "3. A likely explanation for this observation is chronic alcoholism. 4. Pain, CNS abnormalities, liver disease, chronic lung disease, and other disture bances can cause accelerated breathing. In this case, the reason is not obvious from the physical examination."
+            "text": "4. Pain, CNS abnormalities, liver disease, chronic lung disease, and other disture bances can cause accelerated breathing. In this case, the reason is not obvious from the physical examination."
           },
           {
             "type": "paragraph",
@@ -4412,7 +4404,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "128 4.9 A Tramp with Unconsciousness and Renal Failure Question With this information how do you put the patient's problems together? Answer This patient turned out to be an alcoholic with alcoholic liver disease and multi • ple alcohol-related old fractures and injuries. He had had an epileptic seizure before admission and this was also related to alcoholism. The elevated CPK was assumed to be caused by rhabdomyolysis, possibly from the epileptic seizure or from lying motionless on the ground for an extended period of time during the unconsciousness. The profound metabolic acidosis explained the initial tachypnea; it caused a search for an etiologic agent and ethylene glycol was detected.",
+            "text": "Question With this information how do you put the patient's problems together? Answer This patient turned out to be an alcoholic with alcoholic liver disease and multi • ple alcohol-related old fractures and injuries. He had had an epileptic seizure before admission and this was also related to alcoholism. The elevated CPK was assumed to be caused by rhabdomyolysis, possibly from the epileptic seizure or from lying motionless on the ground for an extended period of time during the unconsciousness. The profound metabolic acidosis explained the initial tachypnea; it caused a search for an etiologic agent and ethylene glycol was detected.",
             "pageRef": "Trang 68"
           },
           {
@@ -4429,7 +4421,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "130 4.9 A Tramp with Unconsciousness and Renal Failure I take medicine for my bowels I have cramps in my belly the baby hurts in his tummy I have bleeding from my piles my back passage hurts I gained weight around my bottom Specific Medical Terms in Gastrointestinal Disorders stomach, spleen [spli:nl duodenal cap, duodenal C loop [si:] [lu:p] small and large bowel portal vein, bile ducts, gallbladder stages of hepatic coma:",
+            "text": "I take medicine for my bowels I have cramps in my belly the baby hurts in his tummy I have bleeding from my piles my back passage hurts I gained weight around my bottom Specific Medical Terms in Gastrointestinal Disorders stomach, spleen [spli:nl duodenal cap, duodenal C loop [si:] [lu:p] small and large bowel portal vein, bile ducts, gallbladder stages of hepatic coma:",
             "pageRef": "Trang 69"
           },
           {
@@ -4628,7 +4620,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "134 5.3 Physicians, Students, Nurses and other hospital personnel cases. More and more less expensive ancillary staff is employed, like nurse practitioners, physician assistants, nurse anesthesiologists, clinical technologists, respiratory technologists, case managers, social workers and fewer physicians.",
+            "text": "cases. More and more less expensive ancillary staff is employed, like nurse practitioners, physician assistants, nurse anesthesiologists, clinical technologists, respiratory technologists, case managers, social workers and fewer physicians.",
             "pageRef": "Trang 71"
           },
           {
@@ -4653,7 +4645,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "136 5.3 Physicians, Students, Nurses and other hospital personnel Floor team A floor team consists of house officers at different levels of their training. In the US they are named according to their year of graduation from medical school PGY-I (post-graduate year-I) resident, PGY-2 resident etc. The period of postgraduate training is called residency in the US and ends with a board exam. In the UK they are called junior house officer (JHO), senior house officer (SHO) or registrar.",
+            "text": "Floor team A floor team consists of house officers at different levels of their training. In the US they are named according to their year of graduation from medical school PGY-I (post-graduate year-I) resident, PGY-2 resident etc. The period of postgraduate training is called residency in the US and ends with a board exam. In the UK they are called junior house officer (JHO), senior house officer (SHO) or registrar.",
             "pageRef": "Trang 72"
           },
           {
@@ -4801,7 +4793,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "138 5.4 The Teaching Clinic team A major part of medical care is provided in the outpatient clinics. House officers usually have two clinics. They see their patients and present them to an attending who is exclusively assigned to precept. This way every patient's care is supervised by a board certified physician.",
+            "text": "Clinic team A major part of medical care is provided in the outpatient clinics. House officers usually have two clinics. They see their patients and present them to an attending who is exclusively assigned to precept. This way every patient's care is supervised by a board certified physician.",
             "pageRef": "Trang 73"
           },
           {
@@ -4830,7 +4822,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "140 5.5 Access to Medical Information differential diagnosis. Usually an experienced physician has been given a case history plus some laboratory results of an actual (rather difficult) case but not the final diagnosis. He will then have to analyze these data, discuss the differential diagnosis, and propose a diagnosis. Everybody will be excited to learn whether the discussant is right or wrong. At this moment the pathologist will stand up to report and explain the definitive diagnosis. - Medical grand rounds are often given by invited authorities from other medical centers; they will be dedicated to issues of major relevance.",
+            "text": "differential diagnosis. Usually an experienced physician has been given a case history plus some laboratory results of an actual (rather difficult) case but not the final diagnosis. He will then have to analyze these data, discuss the differential diagnosis, and propose a diagnosis. Everybody will be excited to learn whether the discussant is right or wrong. At this moment the pathologist will stand up to report and explain the definitive diagnosis. - Medical grand rounds are often given by invited authorities from other medical centers; they will be dedicated to issues of major relevance.",
             "pageRef": "Trang 74"
           },
           {
@@ -4855,7 +4847,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "142 5.5 Access to Medical Information contains patient information and volume Ill contains information on drug dispensing and is designed for pharmacists. Both are available online. Please see our internet chapter.",
+            "text": "contains patient information and volume Ill contains information on drug dispensing and is designed for pharmacists. Both are available online. Please see our internet chapter.",
             "pageRef": "Trang 75"
           },
           {
@@ -4888,21 +4880,21 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "144 5.5 Access to Medicol Information In the following Internet sources providing access to strictly medical knowl edge (diseases, published articles, diagnostic tools, recent progress, drugs) listed under Medical Libraries. Medline or Cochrane are two frequently used Inter net addresses for such purposes. In addition our list under Medical Journals pro vides access to the articles published in those journals.",
+            "text": "In the following Internet sources providing access to strictly medical knowl edge (diseases, published articles, diagnostic tools, recent progress, drugs) listed under Medical Libraries. Medline or Cochrane are two frequently used Inter net addresses for such purposes. In addition our list under Medical Journals pro vides access to the articles published in those journals.",
             "pageRef": "Trang 76"
           },
           {
             "type": "paragraph",
-            "text": "146 5.5 Access to Medical Information Verzeichnis der Internet-Adressen Medical Associations and Organizations http://www.dh.gov.uk/Homelfs/en UK Department of Health http://www.ahd.com American Hospital Directory http:l/www.who.int World Health Organization http:l/www.acponline.org American College of Physicians http://www.ama-assn.org Official American Medical Association (AMA) http://www.ama-assn.org/ama/pub/category/7634.html National Specialty Societies and Health Related Organizations http://www.rcplondon.ac.uk Royal College of Physicians of London http://www.amc.org.au Australian Medical Council http://www.bma.org.uk British Medical Association (BMA) Medical Education, Examination and Certification http://www.lcme.org LCGME — Liaison Committee on Medical Education",
+            "text": "Verzeichnis der Internet-Adressen Medical Associations and Organizations http://www.dh.gov.uk/Homelfs/en UK Department of Health http://www.ahd.com American Hospital Directory http:l/www.who.int World Health Organization http:l/www.acponline.org American College of Physicians http://www.ama-assn.org Official American Medical Association (AMA) http://www.ama-assn.org/ama/pub/category/7634.html National Specialty Societies and Health Related Organizations http://www.rcplondon.ac.uk Royal College of Physicians of London http://www.amc.org.au Australian Medical Council http://www.bma.org.uk British Medical Association (BMA) Medical Education, Examination and Certification http://www.lcme.org LCGME — Liaison Committee on Medical Education http://www.aamc.org/ AAMC — American Association of Medical Colleges",
             "pageRef": "Trang 77"
           },
           {
             "type": "paragraph",
-            "text": "http://www.aamc.org/ AAMC — American Association of Medical Colleges http://www.fsmb.org FSMB — Federation of State Medical Boards http:/lwww.ecfmg.org ECFMG - Educational Commission for Foreign Medical Gradua tes http://www.nbme.org NBME — National Board of Medical Examiners@ http:/lwww.npdb-hipdb.com/ NPDB - National Practitioner Data Bank http:/lwww.nrmp.org NRMP — National Resident Matching Program http:/lwww.abms.org ABMS Certified Doctor Home Page http:/lwww.ama-assn.org/amalpublcategory/2997.html FREIDA — Fellowship and Residency Electronic Interactive Database http:l/www.aacom.org/ AACOM — American Association of Colleges of Osteopathic Medicine http://www.afmc.ca/ ACMC - Association of Canadian Medical Colleges http://www.who.int/hrh/wdms/en/ WHO - World Directory of Medical Schools"
+            "text": "http://www.fsmb.org FSMB — Federation of State Medical Boards http:/lwww.ecfmg.org ECFMG - Educational Commission for Foreign Medical Gradua tes http://www.nbme.org NBME — National Board of Medical Examiners@ http:/lwww.npdb-hipdb.com/ NPDB - National Practitioner Data Bank http:/lwww.nrmp.org NRMP — National Resident Matching Program http:/lwww.abms.org ABMS Certified Doctor Home Page http:/lwww.ama-assn.org/amalpublcategory/2997.html FREIDA — Fellowship and Residency Electronic Interactive Database http:l/www.aacom.org/ AACOM — American Association of Colleges of Osteopathic Medicine http://www.afmc.ca/ ACMC - Association of Canadian Medical Colleges http://www.who.int/hrh/wdms/en/ WHO - World Directory of Medical Schools http:/lwww.services.aamc.org/memberlistings/index.cfm?fuseaction-home.search&"
           },
           {
             "type": "paragraph",
-            "text": "http:/lwww.services.aamc.org/memberlistings/index.cfm?fuseaction-home.search& US Medical Schools http:llwww.services.aamc.org/memberlistings/index.cfm?fuseaction=home.search& Canadian Medical Schools Dictionaries http://www.scit.wlv.ac.uk/wwlib/american.html American English http://dict.leo.org/?lang=en English Dictionary Encyclopedias and Textbooks http://biotech.icmb.utexas.edu/search/dict-search.html BioTech's Life Science Dictionary http:/lphysician.pdr.net/physician/static.htm?path=controlled/searchstedmans.htm Stedman's Medical Dictionary Search"
+            "text": "US Medical Schools http:llwww.services.aamc.org/memberlistings/index.cfm?fuseaction=home.search& Canadian Medical Schools Dictionaries http://www.scit.wlv.ac.uk/wwlib/american.html American English http://dict.leo.org/?lang=en English Dictionary Encyclopedias and Textbooks http://biotech.icmb.utexas.edu/search/dict-search.html BioTech's Life Science Dictionary http:/lphysician.pdr.net/physician/static.htm?path=controlled/searchstedmans.htm Stedman's Medical Dictionary Search"
           },
           {
             "type": "paragraph",
@@ -4919,16 +4911,16 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "148 5.5 Access to Medical Information http://www.rxlist.com RxList — The Internet Drug Index http://www.pharmweb.netl Pharmaceutical Information Network Home Page http://www.usp.org/ USP DI (US Pharmacopeia Drug Information) Volume I (Health Care Professionals) http://www.intelihealth.com/IH/ihtlH?t=4631&p=-br,lHW:-st,408:-r.WSIHW0()O:-b, USP Dl (US Pharmacopeia Drug Information) Volume II (Patients) http://physician.pdr.net/pdrnetllibrarian PDR — Physicians Desk Reference http://www.rxmed.com/ RXmed: Prescribing Information http://www.physician.pdr.net/physician/static/ htm?path=controlled/searchred=book.htm Drug Pricing Information http:llwww.emea.eu.int/ The European Agency for the Evaluation of Medicinal Pro ducts Radiology http:/lwww.radcentral.com Radiology Central",
+            "text": "http://www.rxlist.com RxList — The Internet Drug Index http://www.pharmweb.netl Pharmaceutical Information Network Home Page http://www.usp.org/ USP DI (US Pharmacopeia Drug Information) Volume I (Health Care Professionals) http://www.intelihealth.com/IH/ihtlH?t=4631&p=-br,lHW:-st,408:-r.WSIHW0()O:-b, USP Dl (US Pharmacopeia Drug Information) Volume II (Patients) http://physician.pdr.net/pdrnetllibrarian PDR — Physicians Desk Reference http://www.rxmed.com/ RXmed: Prescribing Information http://www.physician.pdr.net/physician/static/ htm?path=controlled/searchred=book.htm Drug Pricing Information http:llwww.emea.eu.int/ The European Agency for the Evaluation of Medicinal Pro ducts Radiology http:/lwww.radcentral.com Radiology Central Toxicology",
             "pageRef": "Trang 79"
           },
           {
             "type": "paragraph",
-            "text": "Toxicology http:/lvm.cfsan.fda.gov/-mow/intro.html FDA/CFSAN Introduction to Foodborne Pa thogenic Microorganisms and Natural Toxins http://www.ific.org/ International Food Information Council Foundation (IFIC) http://www.oshweb.com/s/178-01 Environmental Chemicals Data and Information Network (ECDIN) http:l/www.cbiac.apgea.army.mil/ CBIAC - The Chemical Warfare/Chemical and Biological Defense Information Analysis Center http:l/vm.cfsan.fda.gov/-dms/chemist.html Center for Food Safety and Applied Nutrition (CFSAN) Chemistry Information http:llvm.cfsan.fda.gov/-frf/biologic.html Center for Food Safety and Applied Nutrition (CFSAN) Biological Collection Emergency Medicine http://www.emedicine.com/emerg/index.shtml eMedicine Online Text - Emergency"
+            "text": "http:/lvm.cfsan.fda.gov/-mow/intro.html FDA/CFSAN Introduction to Foodborne Pa thogenic Microorganisms and Natural Toxins http://www.ific.org/ International Food Information Council Foundation (IFIC) http://www.oshweb.com/s/178-01 Environmental Chemicals Data and Information Network (ECDIN) http:l/www.cbiac.apgea.army.mil/ CBIAC - The Chemical Warfare/Chemical and Biological Defense Information Analysis Center http:l/vm.cfsan.fda.gov/-dms/chemist.html Center for Food Safety and Applied Nutrition (CFSAN) Chemistry Information http:llvm.cfsan.fda.gov/-frf/biologic.html Center for Food Safety and Applied Nutrition (CFSAN) Biological Collection Emergency Medicine http://www.emedicine.com/emerg/index.shtml eMedicine Online Text - Emergency Medicine"
           },
           {
             "type": "paragraph",
-            "text": "Medicine http://www.ncemi.org/cgi-ncemi/edhome.pl Emergency Medicine Informatics http://www.ncemi.org Emergency Medicine Medical Journals http:/lwww.jama.ama-assn.org/ JAMA — The Journal of the American Medical Association http:/lwww.cdc.gov/mmwr/ MMWR — Morbidity & Mortility Weekly Report http:/lwww.bmj.bmjjournals.com/ BMJ — British Medical Journal http:/lwww.nature.com/index.html Nature Medicine http:/lwww.nejm.org New England Journal of Medicine http://www.thelancet.com The Lancet http://mulford.mco.edu/instr/ Instructions to Authors in the Health Sciences"
+            "text": "http://www.ncemi.org/cgi-ncemi/edhome.pl Emergency Medicine Informatics http://www.ncemi.org Emergency Medicine Medical Journals http:/lwww.jama.ama-assn.org/ JAMA — The Journal of the American Medical Association http:/lwww.cdc.gov/mmwr/ MMWR — Morbidity & Mortility Weekly Report http:/lwww.bmj.bmjjournals.com/ BMJ — British Medical Journal http:/lwww.nature.com/index.html Nature Medicine http:/lwww.nejm.org New England Journal of Medicine http://www.thelancet.com The Lancet http://mulford.mco.edu/instr/ Instructions to Authors in the Health Sciences"
           },
           {
             "type": "paragraph",
@@ -5097,7 +5089,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "150 6.1 Style of Conversation Between Patients and Physicians 6 How to Talk to Patients It is not easy for the doctor — let alone for the foreign doctor - to make himself well understood by his patients. In such conversations the physician will try to use the patient's own language. He will also attempt to present the issues in a kind and reassuring manner. The following chapter is therefore intended to give examples that are applicable in common situations as indicated. First, we will comment on the usual style of conversation between patients and physicians.",
+            "text": "6 How to Talk to Patients It is not easy for the doctor — let alone for the foreign doctor - to make himself well understood by his patients. In such conversations the physician will try to use the patient's own language. He will also attempt to present the issues in a kind and reassuring manner. The following chapter is therefore intended to give examples that are applicable in common situations as indicated. First, we will comment on the usual style of conversation between patients and physicians.",
             "pageRef": "Trang 81"
           },
           {
@@ -5151,7 +5143,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "154 6.1 Style ofConversation Between Patients and Physicians running a fever? How about your flank pain? How often did you get up to pass water during the night? Did you pass a lot of water each time? Did you hillt when you passed the water? Are you still sick to your stomach? Are you still feeling weak and dizzy?\" (Ward rounds meeting a patient with deep vein thrombosis and pulmonary embolus, receiving heparin): \"Hallo, Mrs. Fisher. Is there any improvement in your condition? What about your swollen leg? Is your throbbing pain letting up?",
+            "text": "running a fever? How about your flank pain? How often did you get up to pass water during the night? Did you pass a lot of water each time? Did you hillt when you passed the water? Are you still sick to your stomach? Are you still feeling weak and dizzy?\" (Ward rounds meeting a patient with deep vein thrombosis and pulmonary embolus, receiving heparin): \"Hallo, Mrs. Fisher. Is there any improvement in your condition? What about your swollen leg? Is your throbbing pain letting up?",
             "pageRef": "Trang 83"
           },
           {
@@ -5176,16 +5168,16 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "156 6.1 Style of Conversation Between Patients and Physicians Giving Explanations andlor Getting the Patient's Consent (Explaining the need for a CT-scan in a patient who has weakness of the legs.",
+            "text": "Giving Explanations andlor Getting the Patient's Consent (Explaining the need for a CT-scan in a patient who has weakness of the legs. Neurology consultant speaking): \"I cannot find anything wrong with your legs.",
             "pageRef": "Trang 84"
           },
           {
             "type": "paragraph",
-            "text": "Neurology consultant speaking): \"I cannot find anything wrong with your legs. My bedside evaluation is normal. I expect that you will be all right. However. I think that a CT-scan should be done. This will give you reassurance. The CTscan is a high-tech kind of an X-ray. It shows important details of your brain. It does not hurt and it is not dangerous. During the study you will be lying on your back on a stretcher. The technician will advance your head into a narrow tunnel for about 8 minutes. There is nothing to be worried about. There will be enough breathing space around your head. You will be able to speak to the technician by a microphone in the CT-tunnel. The tunnel serves to bring electronic imaging machinery close to your head. Have you ever been afraid of tun-"
+            "text": "My bedside evaluation is normal. I expect that you will be all right. However. I think that a CT-scan should be done. This will give you reassurance. The CTscan is a high-tech kind of an X-ray. It shows important details of your brain. It does not hurt and it is not dangerous. During the study you will be lying on your back on a stretcher. The technician will advance your head into a narrow tunnel for about 8 minutes. There is nothing to be worried about. There will be enough breathing space around your head. You will be able to speak to the technician by a microphone in the CT-tunnel. The tunnel serves to bring electronic imaging machinery close to your head. Have you ever been afraid of tunnels in your life before?\" (Explaining the need for a central venous catheter): \"We have a little problem"
           },
           {
             "type": "paragraph",
-            "text": "nels in your life before?\" (Explaining the need for a central venous catheter): \"We have a little problem with your veins, Mr. Olsson. During your chemotherapy we had to use your veins quite heavily. Most of them are now irritated and not accessible. In the next few days we will have to give you several i.v. drips and a transfusion of blood. We will therefore have to use a vein in your neck. It is not going to hurt."
+            "text": "with your veins, Mr. Olsson. During your chemotherapy we had to use your veins quite heavily. Most of them are now irritated and not accessible. In the next few days we will have to give you several i.v. drips and a transfusion of blood. We will therefore have to use a vein in your neck. It is not going to hurt."
           },
           {
             "type": "paragraph",
@@ -5355,12 +5347,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "160 6.1 Style of Conversation Between Patients ond Physicians Patient: \"It's o.k.\" Physician: \"So, maybe you cannot take the medication as your doctor prescribed it for you?\" Patient: \"That's possible.\" Physician: \"How about your weight? Any changes?\" Patient: \"My weight has gone up.\" Physician: \"Where do you eat?\" Patient: \"Mostly at fast food restaurants.\" Phsysician: \"Do you smoke?\" Patient: \"Well, yes. 5 to 10 (cigarettes) a day.\" Physician: \"Do you drink?\" Patient: \"l have a beer or two in the evening.\" Physician: \"Have you had a check for diabetes lately?\" Patient: \"No.\" Physician: \"What kind of work do you do?\" Patient: \"l am a salesman.\" Physician: \"Do you enjoy your work?\" Patient: \"It gives me a lot of trouble.\" Physician: \"O.k., let us now do the physical examination.\"",
+            "text": "Patient: \"It's o.k.\" Physician: \"So, maybe you cannot take the medication as your doctor prescribed it for you?\" Patient: \"That's possible.\" Physician: \"How about your weight? Any changes?\" Patient: \"My weight has gone up.\" Physician: \"Where do you eat?\" Patient: \"Mostly at fast food restaurants.\" Phsysician: \"Do you smoke?\" Patient: \"Well, yes. 5 to 10 (cigarettes) a day.\" Physician: \"Do you drink?\" Patient: \"l have a beer or two in the evening.\" Physician: \"Have you had a check for diabetes lately?\" Patient: \"No.\" Physician: \"What kind of work do you do?\" Patient: \"l am a salesman.\" Physician: \"Do you enjoy your work?\" Patient: \"It gives me a lot of trouble.\" Physician: \"O.k., let us now do the physical examination.\" After the physical examination (Physician): \"l am quite satisfied with you, except",
             "pageRef": "Trang 86"
           },
           {
             "type": "paragraph",
-            "text": "After the physical examination (Physician): \"l am quite satisfied with you, except the blood pressure is very high indeed. You also have changes in your eye grounds from the high blood pressure. We will have to do an EKG, some blood work, and a urine test. I can tell you this: We must bring your blood pressure down. I advise you to add a diuretic. We should switch your calcium channelblocker to a long acting preparation. I will give you prescriptions for both drugs„ You must take them religiously. Can you change your diet and lose weight? Can you stop smoking? I want to see you again in two weeks and we will go from there.\" Office visit; 22 y o waitress:"
+            "text": "the blood pressure is very high indeed. You also have changes in your eye grounds from the high blood pressure. We will have to do an EKG, some blood work, and a urine test. I can tell you this: We must bring your blood pressure down. I advise you to add a diuretic. We should switch your calcium channelblocker to a long acting preparation. I will give you prescriptions for both drugs„ You must take them religiously. Can you change your diet and lose weight? Can you stop smoking? I want to see you again in two weeks and we will go from there.\" Office visit; 22 y o waitress:"
           },
           {
             "type": "paragraph",
@@ -5381,7 +5373,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "164 6.1 Style of Conversation Between Patients and Physicians (Weighing patient): \"Step on to the scale and let me weigh you.\" (Positioning the patient): \"Stand up, please. Sit up, please. Bend your knees, please. Lie down on your back, please. Roll over onto your left side, please. Lie on your belly, please.\" (Examining the hands): \"Let me see your hands. Turn them over. Make a fist.\" (Testing the eyes): \"Let me test your eyes. Look at the tip of my nose. I will now use some light to test your pupils.\" (Examination of the mouth): \"Open your mouth wide. Stick out your tongue. Say Aah.\" (Examination of the neck): \"Now I will step behind you to feel your neck. Give a swallow, please. Let me feel your armpits now.\" (Examination of the lungs): \"Breathe in and out deeply, I will listen to your lungs.",
+            "text": "(Weighing patient): \"Step on to the scale and let me weigh you.\" (Positioning the patient): \"Stand up, please. Sit up, please. Bend your knees, please. Lie down on your back, please. Roll over onto your left side, please. Lie on your belly, please.\" (Examining the hands): \"Let me see your hands. Turn them over. Make a fist.\" (Testing the eyes): \"Let me test your eyes. Look at the tip of my nose. I will now use some light to test your pupils.\" (Examination of the mouth): \"Open your mouth wide. Stick out your tongue. Say Aah.\" (Examination of the neck): \"Now I will step behind you to feel your neck. Give a swallow, please. Let me feel your armpits now.\" (Examination of the lungs): \"Breathe in and out deeply, I will listen to your lungs.",
             "pageRef": "Trang 88"
           },
           {
@@ -5619,7 +5611,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "170 7.1 Example of an Oral Presentation patients with recent loss of volume and pathologic orthostatic changes (e.g. following diarrhea or vomiting) were excluded from the study. Patients randomized to the hydration protocol received the same care as described for the placebo group. In addition, they were given 0.51 of 0.45% saline i.v. during the 8 hrs preceding the cardiac catheterization. In patients with mild to moderate left-sided heart failure only 0.31 of 0.45% saline were given. (Next slide).",
+            "text": "patients with recent loss of volume and pathologic orthostatic changes (e.g. following diarrhea or vomiting) were excluded from the study. Patients randomized to the hydration protocol received the same care as described for the placebo group. In addition, they were given 0.51 of 0.45% saline i.v. during the 8 hrs preceding the cardiac catheterization. In patients with mild to moderate left-sided heart failure only 0.31 of 0.45% saline were given. (Next slide).",
             "pageRef": "Trang 91"
           },
           {
@@ -5644,12 +5636,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "172 7.7 Example ofan Oral Presentation However, in the hydration group 3 patients had possible side-effects (worsening of dyspnea in 2 patients, new cardiac arrhythmia in 1 patient). (Next slide).",
+            "text": "However, in the hydration group 3 patients had possible side-effects (worsening of dyspnea in 2 patients, new cardiac arrhythmia in 1 patient). (Next slide). In summary. in a small study of 142 patients at risk, a moderate degree of i.v.",
             "pageRef": "Trang 92"
           },
           {
             "type": "paragraph",
-            "text": "In summary. in a small study of 142 patients at risk, a moderate degree of i.v. hydration using 0.45% saline failed to establish a prophylactic effect for cohtrast induced renal failure. Whereas 4 patients in the placebo control group had acute renal failure there was only one case of acute renal failure in the hydrated group."
+            "text": "hydration using 0.45% saline failed to establish a prophylactic effect for cohtrast induced renal failure. Whereas 4 patients in the placebo control group had acute renal failure there was only one case of acute renal failure in the hydrated group."
           },
           {
             "type": "paragraph",
@@ -5821,7 +5813,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "176 8.1 How to write on article in English detail so that someone else could repeat your work. Again: be as brief as possible, without giving an incomplete description. When possible, use quotations from other publications to abbreviate the description of your techniques. Make sure that your 'methods-section' and your subsequent 'results-section' match exactly (i. e.: do not report parts of study in 'methods' that you later do not wish to present in 'results').",
+            "text": "detail so that someone else could repeat your work. Again: be as brief as possible, without giving an incomplete description. When possible, use quotations from other publications to abbreviate the description of your techniques. Make sure that your 'methods-section' and your subsequent 'results-section' match exactly (i. e.: do not report parts of study in 'methods' that you later do not wish to present in 'results').",
             "pageRef": "Trang 94"
           },
           {
@@ -5896,7 +5888,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "182 8.2 How to present a poster 8.2 How to present a poster Wear comfortable shoes. Be sure to eat breakfast (and lunch). Carry a notebook to take down attendees's questions, suggestions and criticisms.",
+            "text": "8.2 How to present a poster Wear comfortable shoes. Be sure to eat breakfast (and lunch). Carry a notebook to take down attendees's questions, suggestions and criticisms.",
             "pageRef": "Trang 97"
           },
           {
@@ -6276,7 +6268,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "196 10.2 Application letter template 10.2 Application letter template Please do not duplicate this letter. Rather customize thiS template by including your personal details and ideas about what you intend to do and why at the particular location. It is expected that you supplement yourietter with a current curriculum vitae (cv) and have two physicians that you worked with send letters of reference to the program directly.",
+            "text": "10.2 Application letter template Please do not duplicate this letter. Rather customize thiS template by including your personal details and ideas about what you intend to do and why at the particular location. It is expected that you supplement yourietter with a current curriculum vitae (cv) and have two physicians that you worked with send letters of reference to the program directly.",
             "pageRef": "Trang 104"
           },
           {
@@ -6293,12 +6285,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "198 10.3 Application for post-graduate medical training 10.3 Application for post-graduate medical training United Kingdom Medical students and physicians planning to undergo post-graduate medica!",
+            "text": "10.3 Application for post-graduate medical training United Kingdom Medical students and physicians planning to undergo post-graduate medica! training in the UK should contact the Royal College of Physicians RCP (of London):",
             "pageRef": "Trang 105"
           },
           {
             "type": "paragraph",
-            "text": "training in the UK should contact the Royal College of Physicians RCP (of London): Royal College of Physicians of London 11 St Andrews Place Regent's Park, London NWI 4LE On their website (http://www.rcplondon.ac.uk) the RCP provides detailed information for overseas doctors. In general physicians who graduated from a medical school within the European Union only have to register with the General Medical Council (GMC):"
+            "text": "Royal College of Physicians of London 11 St Andrews Place Regent's Park, London NWI 4LE On their website (http://www.rcplondon.ac.uk) the RCP provides detailed information for overseas doctors. In general physicians who graduated from a medical school within the European Union only have to register with the General Medical Council (GMC):"
           },
           {
             "type": "paragraph",
@@ -6446,12 +6438,8 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "202 70.4 Addresses for Information ond Application 10.4 Addresses for Information and Application For general information about work-and-travel-abroad please visit:",
+            "text": "10.4 Addresses for Information and Application For general information about work-and-travel-abroad please visit: http://www.praktikum-usa.org/ http://www.travelworks.de/wat-usa/ http://www.travelworks.de/wat-kanadal http://www.travelworks.de/australien/index.php http://www.travelworks.de/neuseeland/index.php http://www.weltweiser.de/ America Below you will find the addresses of American institutions for educational and cultural exchange in Germany. These institutions will help to apply for US medical examinations. Also, we give the addresses of American and Canadian medical schools.",
             "pageRef": "Trang 107"
-          },
-          {
-            "type": "paragraph",
-            "text": "http://www.praktikum-usa.org/ http://www.travelworks.de/wat-usa/ http://www.travelworks.de/wat-kanadal http://www.travelworks.de/australien/index.php http://www.travelworks.de/neuseeland/index.php http://www.weltweiser.de/ America Below you will find the addresses of American institutions for educational and cultural exchange in Germany. These institutions will help to apply for US medical examinations. Also, we give the addresses of American and Canadian medical schools."
           },
           {
             "type": "paragraph",
@@ -6484,12 +6472,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "204 10.4 Addresses tor Information and Application David Geffen School of Medicine at UCLA, 10833 Le Conte Avenue, 12-138 CHS, Los Angeles, CA 90095 Keck School of Medicine of the University of Southern California, 1975 Zonal Avenue, KAM 500, Los Angeles, CA 90033 University of California, San Francisco School of Medicine, 513 Parnassus Avenue, San Francisco, CA 94143-0410, USA Stanford University School of Medicine, 300 Pasteur Drive, Alway Building M121, Stanford, CA 94305-5119, USA Colorado University of Colorado Health Sciences Center School of Medicine, 4200 East 9th Avenue, Denver, CO 80262, USA Connecticut University of Connecticut, School of Medicine, 263 Farmington Ave, Farmington, cr 060301905, USA Yale University School of Medicine, 333 Cedar Street, P.O. Box 208055, New Ha-",
+            "text": "David Geffen School of Medicine at UCLA, 10833 Le Conte Avenue, 12-138 CHS, Los Angeles, CA 90095 Keck School of Medicine of the University of Southern California, 1975 Zonal Avenue, KAM 500, Los Angeles, CA 90033 University of California, San Francisco School of Medicine, 513 Parnassus Avenue, San Francisco, CA 94143-0410, USA Stanford University School of Medicine, 300 Pasteur Drive, Alway Building M121, Stanford, CA 94305-5119, USA Colorado University of Colorado Health Sciences Center School of Medicine, 4200 East 9th Avenue, Denver, CO 80262, USA Connecticut University of Connecticut, School of Medicine, 263 Farmington Ave, Farmington, cr 060301905, USA Yale University School of Medicine, 333 Cedar Street, P.O. Box 208055, New Haven, cr 06520-8055, USA",
             "pageRef": "Trang 109"
           },
           {
             "type": "paragraph",
-            "text": "ven, cr 06520-8055, USA District of Columbia Georgetown University School of Medicine, 3900 Reservoir Road, N.W., Washington, DC 20007, USA George Washington University, School of Medicine and Health Sciences, 2300 Eye Street N.W., Washington, DC 20037, USA Howard University College of Medicine, 520 West Street, N.W., Washington, DC 20059, USA Florida University of Florida College of Medicine, Box 100215 JHM Health Center, Gaines- Ville, FL 32610, USA University of Miami, Leonhard M. Miller School of Medicine, 1600 N.W. 10th Avenue, Miami, FL 33101, USA University of South Florida College of Medicine, 12901 Bruce B. Downs Boulevard, Tampa, FL 33612-4799, USA Florida State U. College of Medicine, 1115 West Call Street, Tallahassee, FL 32306- 4300, USA"
+            "text": "District of Columbia Georgetown University School of Medicine, 3900 Reservoir Road, N.W., Washington, DC 20007, USA George Washington University, School of Medicine and Health Sciences, 2300 Eye Street N.W., Washington, DC 20037, USA Howard University College of Medicine, 520 West Street, N.W., Washington, DC 20059, USA Florida University of Florida College of Medicine, Box 100215 JHM Health Center, Gaines- Ville, FL 32610, USA University of Miami, Leonhard M. Miller School of Medicine, 1600 N.W. 10th Avenue, Miami, FL 33101, USA University of South Florida College of Medicine, 12901 Bruce B. Downs Boulevard, Tampa, FL 33612-4799, USA Florida State U. College of Medicine, 1115 West Call Street, Tallahassee, FL 32306- 4300, USA"
           },
           {
             "type": "paragraph",
@@ -6502,12 +6490,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "206 10.4 Addresses for Information and Application Kansas University of Kansas School of Medicine, 3901 Rainbow Bld, Kansas City, KS 66160, USA Kentucky University of Kentucky College of Medicine, MN-150, Chandler Medical Center, Lexington, KY 40536-0298, USA University of Louisville School of Medicine, Abell Administration Center, 323 East Chestnut Street, Louisville, KY 40202-3866, USA Louisiana Louisiana State University School of Medicine, 533 Bolivar Street, New Orleans, LA 70112-2822, USA Tulane University School of Medicine, 1430 Tulane Avenue, New Orleans, LA 70112, USA Louisiana State University School of Medicine in Shreveport, P.O. Box 33932, Shreveport, LA 71130-3932, USA Maryland Johns Hopkins University School of Medicine, 733 North Broadway, Baltimore,",
+            "text": "Kansas University of Kansas School of Medicine, 3901 Rainbow Bld, Kansas City, KS 66160, USA Kentucky University of Kentucky College of Medicine, MN-150, Chandler Medical Center, Lexington, KY 40536-0298, USA University of Louisville School of Medicine, Abell Administration Center, 323 East Chestnut Street, Louisville, KY 40202-3866, USA Louisiana Louisiana State University School of Medicine, 533 Bolivar Street, New Orleans, LA 70112-2822, USA Tulane University School of Medicine, 1430 Tulane Avenue, New Orleans, LA 70112, USA Louisiana State University School of Medicine in Shreveport, P.O. Box 33932, Shreveport, LA 71130-3932, USA Maryland Johns Hopkins University School of Medicine, 733 North Broadway, Baltimore, MD 21205, USA University of Maryland School of Medicine, 655 West Baltimore Street, Baltimore,",
             "pageRef": "Trang 111"
           },
           {
             "type": "paragraph",
-            "text": "MD 21205, USA University of Maryland School of Medicine, 655 West Baltimore Street, Baltimore, MD 21201, USA Uniformed Services U of the Health Sci, F Edward Hebert SOM, 4301 Jones Bridge Road, Bethesda, MD 20814-4799, USA Massachusetts Boston University School of Medicine, 715 Albany Street, Boston, MA 02118, USA Harvard Medical School, 25 Shattuck Street, Boston, MA 02115, USA Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA University of Massachusetts Medical School, 55 Lake Avenue North, Worcester, MA 01655, USA Michigan University of Michigan Medical School, 13()1 Catherine Road, Medical Science Building l, Ann Arbor, MI 48109-0624, USA"
+            "text": "MD 21201, USA Uniformed Services U of the Health Sci, F Edward Hebert SOM, 4301 Jones Bridge Road, Bethesda, MD 20814-4799, USA Massachusetts Boston University School of Medicine, 715 Albany Street, Boston, MA 02118, USA Harvard Medical School, 25 Shattuck Street, Boston, MA 02115, USA Tufts University School of Medicine, 136 Harrison Avenue, Boston, MA 02111, USA University of Massachusetts Medical School, 55 Lake Avenue North, Worcester, MA 01655, USA Michigan University of Michigan Medical School, 13()1 Catherine Road, Medical Science Building l, Ann Arbor, MI 48109-0624, USA"
           },
           {
             "type": "paragraph",
@@ -6520,16 +6508,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "208 10.4 Addresses for Information ond Application New Jersey UMDNJ-New Jersey Medical School, 65 Bergen Street, RM 1441, Newark, NI 07107-3001, USA UMDNJ-Robert Wood Johnson Medical School, 675 Hoes Lane, Piscataway, NY 08854-5635, USA New Mexico University of New Mexico School of Medicine, Basic Medical Science Bldg; Room 107, Albuquerque, NM 87131, USA New York Albany Medical College, Mail Code 34, 47 New Scotland Avenue, Albany, NY 12208, USA Albert Einstein College of Medicine of Yeshiva University, 1300 Morris Park Avenue, Bronx, NY 10461, USA State University of New York, Downstate Medical Center College of Medicine, 450 Clarkson Avenue, Brooklyn, NY 11203, USA University at Buffalo State, University of New York School of Medicine & Biomedi-",
+            "text": "New Jersey UMDNJ-New Jersey Medical School, 65 Bergen Street, RM 1441, Newark, NI 07107-3001, USA UMDNJ-Robert Wood Johnson Medical School, 675 Hoes Lane, Piscataway, NY 08854-5635, USA New Mexico University of New Mexico School of Medicine, Basic Medical Science Bldg; Room 107, Albuquerque, NM 87131, USA New York Albany Medical College, Mail Code 34, 47 New Scotland Avenue, Albany, NY 12208, USA Albert Einstein College of Medicine of Yeshiva University, 1300 Morris Park Avenue, Bronx, NY 10461, USA State University of New York, Downstate Medical Center College of Medicine, 450 Clarkson Avenue, Brooklyn, NY 11203, USA University at Buffalo State, University of New York School of Medicine & Biomedical Sciences, 3435 Main Street, Buffalo, NY 14214, USA",
             "pageRef": "Trang 113"
           },
           {
             "type": "paragraph",
-            "text": "cal Sciences, 3435 Main Street, Buffalo, NY 14214, USA Columbia University College of Physicians and Surgeons, 630 West 168th Street, New York, NY 10032, USA Joan & Sanford I. Weill Medical College of Cornell University, 1300 York Avenue, New York, NY 10021, USA Mount Sinai School of Medicine of New York University, One Gustave L Levy Place, New York, NY, 10029-6574, USA New York Medical College, Administration Building, Valhalla, NY 10595, USA New York University School of Medicine, 550 First Avenue, New York, NY 10016, USA University of Rochester School of Medicine and Dentistry, 601 Elmwood Avenue, Box 706, Rochester, NY 14642, USA Stony Brook University Health Sciences Center School of Medicine, Level 4 - Room 169, stony Brook, NY 11794-8430, USA"
-          },
-          {
-            "type": "paragraph",
-            "text": "State University of New York, Upstate Medical University, 750 E Adams Street, Syracuse, NY 13210, USA"
+            "text": "Columbia University College of Physicians and Surgeons, 630 West 168th Street, New York, NY 10032, USA Joan & Sanford I. Weill Medical College of Cornell University, 1300 York Avenue, New York, NY 10021, USA Mount Sinai School of Medicine of New York University, One Gustave L Levy Place, New York, NY, 10029-6574, USA New York Medical College, Administration Building, Valhalla, NY 10595, USA New York University School of Medicine, 550 First Avenue, New York, NY 10016, USA University of Rochester School of Medicine and Dentistry, 601 Elmwood Avenue, Box 706, Rochester, NY 14642, USA Stony Brook University Health Sciences Center School of Medicine, Level 4 - Room 169, stony Brook, NY 11794-8430, USA State University of New York, Upstate Medical University, 750 E Adams Street, Sy-racuse, NY 13210, USA"
           },
           {
             "type": "paragraph",
@@ -6542,12 +6526,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "210 10.4 Addresses for Information and Application Jefferson Medical College of Thomas Jefferson University, 1025 Walnut Street, Philadelphia, PA 19107-5083, USA Drexel University College of Medicine, 2900 Queen Lane, Phildadelphia, PA 19129, USA Temple University School of Medicine, 3400 North Broad Street, Philadelphia, PA 19140. USA University of Pennsylvania School of Medicine, 3620 Hamilton Walk, Suite 295, Philadelphia, PA 19104+55, USA University of Pittsburgh School of Medicine, 401 Scaife Hall, 3550 Terrace Street, Pittsburgh, PA 15261, USA Rhode Island Brown University Medical School, 97 Waterman Street, Providence, RI 02912, USA South Carolina College of Medicine, Medical University of South Carolina, 96 Jonathan Lucas Street, P.O. Box 250617, Charleston, SC 29425, USA",
+            "text": "Jefferson Medical College of Thomas Jefferson University, 1025 Walnut Street, Philadelphia, PA 19107-5083, USA Drexel University College of Medicine, 2900 Queen Lane, Phildadelphia, PA 19129, USA Temple University School of Medicine, 3400 North Broad Street, Philadelphia, PA 19140. USA University of Pennsylvania School of Medicine, 3620 Hamilton Walk, Suite 295, Philadelphia, PA 19104+55, USA University of Pittsburgh School of Medicine, 401 Scaife Hall, 3550 Terrace Street, Pittsburgh, PA 15261, USA Rhode Island Brown University Medical School, 97 Waterman Street, Providence, RI 02912, USA South Carolina College of Medicine, Medical University of South Carolina, 96 Jonathan Lucas Street, P.O. Box 250617, Charleston, SC 29425, USA University of South Carolina School of Medicine, Columbia, SC 29208, USA",
             "pageRef": "Trang 115"
           },
           {
             "type": "paragraph",
-            "text": "University of South Carolina School of Medicine, Columbia, SC 29208, USA South Dakota University of South Dakota School of Medicine, 1400 West 22nd Street, Sioux Falls, SD 57105-1570, USA Tennessee University of Tennessee Health Science Center College of Medicine, 62 South Dunlap, # 400, Memphis, TN 38163, USA Meharry Medical College, D. B. Todd Jr. Boulevard, Nashville, TN 37208, USA Vanderbilt University School of Medicine, 21st Avenue South at Garland Avenue, Nashville, TN 37232, USA East Tennessee State University, James H. Quillen College of Medicine, P.O. Box 70694 Johnson City, TN 37614, USA Texas The University of Texas, Southwestern Medical Center at Dallas, Southwestern Medical School, 5323 Harry Hines Boulevard, Dallas, TX 75390, USA"
+            "text": "South Dakota University of South Dakota School of Medicine, 1400 West 22nd Street, Sioux Falls, SD 57105-1570, USA Tennessee University of Tennessee Health Science Center College of Medicine, 62 South Dunlap, # 400, Memphis, TN 38163, USA Meharry Medical College, D. B. Todd Jr. Boulevard, Nashville, TN 37208, USA Vanderbilt University School of Medicine, 21st Avenue South at Garland Avenue, Nashville, TN 37232, USA East Tennessee State University, James H. Quillen College of Medicine, P.O. Box 70694 Johnson City, TN 37614, USA Texas The University of Texas, Southwestern Medical Center at Dallas, Southwestern Medical School, 5323 Harry Hines Boulevard, Dallas, TX 75390, USA"
           },
           {
             "type": "paragraph",
@@ -6560,12 +6544,21 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "212 10.4 Addresses for Information and Application Wisconsin University of Wisconsin Medical School, 750 Highland Avenue, Madison, WI 53705-2221, USA Medical College of Wisconsin, 8701 Watertown Plank Rd., Milwaukee, WI 53226- 0509. USA Puerto Rico University of Puerto Rico School of Medicine, Medical Sciences Campus, P.O. Box 365067, San Juan, PR 00936-5067, USA Ponce School of Medicine, P.o. Box 7004, Ponce. PR 00732, USA Universidad Central del Caribe School of Medicine, Ramon Ruiz Arnau University Hospital, Laurel Ave, Bayamon, PR 00960-6032, USA Canada Canada welcomes the cultural enrichment that international students bring to its educational institutions. Students who are interested in studying in Canada must obtain a special permit before arrival.",
+            "text": "Wisconsin University of Wisconsin Medical School, 750 Highland Avenue, Madison, WI 53705-2221, USA Medical College of Wisconsin, 8701 Watertown Plank Rd., Milwaukee, WI 53226- 0509. USA Puerto Rico University of Puerto Rico School of Medicine, Medical Sciences Campus, P.O. Box 365067, San Juan, PR 00936-5067, USA Ponce School of Medicine, P.o. Box 7004, Ponce. PR 00732, USA Universidad Central del Caribe School of Medicine, Ramon Ruiz Arnau University Hospital, Laurel Ave, Bayamon, PR 00960-6032, USA Canada Canada welcomes the cultural enrichment that international students bring to its educational institutions. Students who are interested in studying in Canada must obtain a special permit before arrival.",
             "pageRef": "Trang 117"
           },
           {
             "type": "paragraph",
             "text": "For the most up-to-date information please contact the Canadian Embassy in Germany: Embassy of Canada, Leipziger Platz 17, 10117 Berlin; Tel.: (030) 2031 20. Fax:"
+          },
+          {
+            "type": "paragraph",
+            "text": "(030) 20312-121 www.canada.de http:llwww.dfait-maeci.gc.ca/canadaeuropa/germanylstudyincanada-en.asp http:l/www.cic.gc.ca/english/study/index.html Canadian Medical Schools Dalhousie University Faculty of Medicine, Halifax, NS, B3H 4H7, CANADA Laval University Faculty of Medicine, Foy, Qu&c City, QC, GIK 7P4, CANADA McGill University Faculty of Medicine, 3655 Promenade Sir-William-Osler, Montreal, QC. H3G IY6. CANADA McMaster University Faculty of Health Sciences, Health Science Centre, Room 1B7, 1200 Main Street, Hamilton, ON, L8N 3Z5, CANADA Memorial University of Newfoundland Faculty of Medicine, Health Sciences Centre. Prince Philip Drive, St. John's, NL, AIB 3V6, CANADA Northern Ontario School of Medicine, 935 Ramsey Lake Road, Sudbury, ON, P3E 2C6, CANADA"
+          },
+          {
+            "type": "paragraph",
+            "text": "10.4 Addresses for Information and Application Queen's University Faculty of Health Sciences, Macklem House, 18 Barrie Street, Kingston, ON, 1<7L 3N6, CANADA The University of Western Ontario Faculty of Medicine and Dentistry, Health Sciences Addition, Richmond Street North, London, ON, N6A 5C1, CANADA Université de Montreal Faculty of Medicine, 2900 boulevard Edouard-Monpetit, P.O. Box 6128, succ. Centre-Ville, Montreal, QC, H3C 3J7, CANADA Université de Sherbrooke Faculty of Medicine, 3001 12th Avenue North, Sherbrooke, QC, JIH 5N4, CANADA University of Alberta Faculty of Medicine and Dentistry, 2J2 Mackenzie Health Sciences Centre, Edmonton, AB, T6G 2R7, CANADA University of British Columbia Faculty of Medicine, 317-2194 Health Sciences Mall, Vancouver, BC, V6T IZ3, CANADA",
+            "pageRef": "Trang 118"
           }
         ],
         "summary": [],
@@ -6578,15 +6571,6 @@ window.BOOK_CONTENT = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "(030) 20312-121 www.canada.de http:llwww.dfait-maeci.gc.ca/canadaeuropa/germanylstudyincanada-en.asp http:l/www.cic.gc.ca/english/study/index.html Canadian Medical Schools Dalhousie University Faculty of Medicine, Halifax, NS, B3H 4H7, CANADA Laval University Faculty of Medicine, Foy, Qu&c City, QC, GIK 7P4, CANADA McGill University Faculty of Medicine, 3655 Promenade Sir-William-Osler, Montreal, QC. H3G IY6. CANADA McMaster University Faculty of Health Sciences, Health Science Centre, Room 1B7, 1200 Main Street, Hamilton, ON, L8N 3Z5, CANADA Memorial University of Newfoundland Faculty of Medicine, Health Sciences Centre. Prince Philip Drive, St. John's, NL, AIB 3V6, CANADA Northern Ontario School of Medicine, 935 Ramsey Lake Road, Sudbury, ON, P3E 2C6, CANADA"
-          },
-          {
-            "type": "paragraph",
-            "text": "10.4 Addresses for Information and Application Queen's University Faculty of Health Sciences, Macklem House, 18 Barrie Street, Kingston, ON, 1<7L 3N6, CANADA The University of Western Ontario Faculty of Medicine and Dentistry, Health Sciences Addition, Richmond Street North, London, ON, N6A 5C1, CANADA Université de Montreal Faculty of Medicine, 2900 boulevard Edouard-Monpetit, P.O. Box 6128, succ. Centre-Ville, Montreal, QC, H3C 3J7, CANADA Université de Sherbrooke Faculty of Medicine, 3001 12th Avenue North, Sherbrooke, QC, JIH 5N4, CANADA University of Alberta Faculty of Medicine and Dentistry, 2J2 Mackenzie Health Sciences Centre, Edmonton, AB, T6G 2R7, CANADA University of British Columbia Faculty of Medicine, 317-2194 Health Sciences Mall, Vancouver, BC, V6T IZ3, CANADA",
-            "pageRef": "Trang 118"
-          },
-          {
-            "type": "paragraph",
             "text": "University of Manitoba Faculty of Medicine, 260-727 McDermot Avenue, Winnipeg, MB, R3E 3P5, CANADA University of Ottawa Faculty of Medicine, 451 Smyth Road, Ottawa, ON, KI H 8M5, CANADA University of Saskatchewan College of Medicine, B103 Health Sciences Building, 107 Wiggins Road, Saskatoon, SK, S7N 5E5, CANADA University of Toronto Faculty of Medicine, 1 King's College Circle, Toronto, ON, M5S IA8, CANADA University of Calgary Faculty of Medicine, 3330 Hospital Drive, N.W., Calgary, AB, T2N 4N1, CANADA Australia Australia welcomes cultural exchange and seeks skilled professionals. According to their most recent skilled occupation list this includes a variety of medical professionals."
           },
           {
@@ -6595,7 +6579,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "214 10.4 Addresses for Information and Application New Zealand In general, ifyou wish to visit, work or study in New Zealand you will need to obtain a visa before you depart, depending on your purpose for visiting New Zealand. German residents should first request the Self-Assessment Residence Guide from the Visa Section, NZ Embassy in Berlin. Please send a self-adressed A4 envelope, stamped with 1,44 to:",
+            "text": "New Zealand In general, ifyou wish to visit, work or study in New Zealand you will need to obtain a visa before you depart, depending on your purpose for visiting New Zealand. German residents should first request the Self-Assessment Residence Guide from the Visa Section, NZ Embassy in Berlin. Please send a self-adressed A4 envelope, stamped with 1,44 to:",
             "pageRef": "Trang 119"
           },
           {

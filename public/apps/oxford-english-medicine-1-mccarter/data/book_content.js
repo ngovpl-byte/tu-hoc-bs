@@ -1,4 +1,4 @@
-window.BOOK_CONTENT = [
+window.BOOK_CHAPTERS = [
   {
     "id": "1",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
@@ -1004,7 +1004,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Unit2 11 2 Working in general practice Background In the UK, private health care provision exists, but most people are treated within the National Health Service (NHS), which provides free health care. Primary care within the NHS is provided by general practitioners (GPs) who work in practices / clinics called surgeries. Secondary care is provided by hospitals. The general doctors who work in hospitals are called general physicians. Most people in the UK are registered with a GP. There are just over 40,000 GPs in the UK and about 250 million consultations every year. (See pairwork activities on Student's Book p. 114 and 116 for more facts about GPs in the UK.) In some GP practices there is only one GP, but this is increasingly rare as many now work in teams with other",
+            "text": "2 Working in general practice Background In the UK, private health care provision exists, but most people are treated within the National Health Service (NHS), which provides free health care. Primary care within the NHS is provided by general practitioners (GPs) who work in practices / clinics called surgeries. Secondary care is provided by hospitals. The general doctors who work in hospitals are called general physicians. Most people in the UK are registered with a GP. There are just over 40,000 GPs in the UK and about 250 million consultations every year. (See pairwork activities on Student's Book p. 114 and 116 for more facts about GPs in the UK.) In some GP practices there is only one GP, but this is increasingly rare as many now work in teams with other",
             "pageRef": "Trang 12"
           },
           {
@@ -1041,7 +1041,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "12 Unit2 * Tip General /'d3enorol/ is often pronounced as a two-sylla ble word: /'d3enroI/. Note also the difference in emphasis between district nurse and practice nurse.",
+            "text": "* Tip General /'d3enorol/ is often pronounced as a two-sylla ble word: /'d3enroI/. Note also the difference in emphasis between district nurse and practice nurse.",
             "pageRef": "Trang 13"
           },
           {
@@ -1277,7 +1277,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "14 Unit2 * Tip flatus = breaking wind PR = per rectum LIF = left iliac fossa sats = oxygen saturation * Tip (weaker students) Allow students to read the Listening script from Listening 2 or practise reading it aloud.",
+            "text": "* Tip flatus = breaking wind PR = per rectum LIF = left iliac fossa sats = oxygen saturation * Tip (weaker students) Allow students to read the Listening script from Listening 2 or practise reading it aloud.",
             "pageRef": "Trang 15"
           },
           {
@@ -1495,7 +1495,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "16 Unit2 4 Possible answers: Poor diet and stress increase the risk of coronary vascular diseases and cancers. Those who are unemployed or under the threat of unemployment may not be able to afford to eat properly or may be suffering high levels of stress due to uncertainty about their future, therefore are more likely to suffer from these diseases.",
+            "text": "4 Possible answers: Poor diet and stress increase the risk of coronary vascular diseases and cancers. Those who are unemployed or under the threat of unemployment may not be able to afford to eat properly or may be suffering high levels of stress due to uncertainty about their future, therefore are more likely to suffer from these diseases.",
             "pageRef": "Trang 17"
           },
           {
@@ -1642,7 +1642,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Unit3 17 3 Instructions and procedures Background In a training environment, doctors, nurses, and other health professionals need to be able to give and receive instructions about how to perform a wide range of procedures. In such settings, it is possible to be very direct and use the imperative form of the verb: Insert the needle between m. This can be varied by adding the word you:",
+            "text": "3 Instructions and procedures Background In a training environment, doctors, nurses, and other health professionals need to be able to give and receive instructions about how to perform a wide range of procedures. In such settings, it is possible to be very direct and use the imperative form of the verb: Insert the needle between m. This can be varied by adding the word you:",
             "pageRef": "Trang 18"
           },
           {
@@ -1687,7 +1687,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "18 Unit3 Additional activity You can ask groups to prepare a list oftips, on paper or on a computer, and then rank them in order of importance. Each group can then present the information to the whole class and compare their rankings.",
+            "text": "Additional activity You can ask groups to prepare a list oftips, on paper or on a computer, and then rank them in order of importance. Each group can then present the information to the whole class and compare their rankings.",
             "pageRef": "Trang 19"
           },
           {
@@ -1876,7 +1876,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "20 Unit3 * Tip Ask for a volunteer to type up a master list of instructions to share with his / her colleagues. Choose a different student each time you ask for volunteers to type up notes.",
+            "text": "* Tip Ask for a volunteer to type up a master list of instructions to share with his / her colleagues. Choose a different student each time you ask for volunteers to type up notes.",
             "pageRef": "Trang 21"
           },
           {
@@ -2108,7 +2108,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "22 Unit3 * Tip FBC = full blood count epistaxis = nose bleed Writing Case notes • For 1, students discuss in pairs what each note means and what the patient's condition is. Check that students understand the underlined items in 2. Then get them to do 3 on their own.",
+            "text": "* Tip FBC = full blood count epistaxis = nose bleed Writing Case notes • For 1, students discuss in pairs what each note means and what the patient's condition is. Check that students understand the underlined items in 2. Then get them to do 3 on their own.",
             "pageRef": "Trang 23"
           },
           {
@@ -2274,7 +2274,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Unit4 23 4 Explaining and reassuring Background Your students may be used to listening to procedures being described to them but may not be familiar with describing procedures themselves, as they may have to do in teaching settings. They may be even less familiar with explaining procedures to patients.",
+            "text": "4 Explaining and reassuring Background Your students may be used to listening to procedures being described to them but may not be familiar with describing procedures themselves, as they may have to do in teaching settings. They may be even less familiar with explaining procedures to patients.",
             "pageRef": "Trang 24"
           },
           {
@@ -2319,7 +2319,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "24 Unit4 Additional activity Get students in groups to list as many words as possible with the suffixes 1—4 from Pronunciation I. Write their answers on the board, and ask students to explain to you what each procedure or item is.",
+            "text": "Additional activity Get students in groups to list as many words as possible with the suffixes 1—4 from Pronunciation I. Write their answers on the board, and ask students to explain to you what each procedure or item is.",
             "pageRef": "Trang 25"
           },
           {
@@ -2560,7 +2560,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "26 Unit4 Additional activity In groups, ask students to write another sentence describing a different part of each procedure in 2, beginning What .... This can be set as homework.",
+            "text": "Additional activity In groups, ask students to write another sentence describing a different part of each procedure in 2, beginning What .... This can be set as homework.",
             "pageRef": "Trang 27"
           },
           {
@@ -2799,7 +2799,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "28 Unit4 * Tip If students need prompting for 1, refer them to the last section of the Reading text on p.33. * Tip While students are talking about medical matters, listen and use this as a learning opportu nity to build your understanding of the subject.",
+            "text": "* Tip If students need prompting for 1, refer them to the last section of the Reading text on p.33. * Tip While students are talking about medical matters, listen and use this as a learning opportu nity to build your understanding of the subject.",
             "pageRef": "Trang 29"
           },
           {
@@ -3041,7 +3041,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "30 Unit5 Additional activity Ask students to give you additional abbreviations to write on the board and then ask them to give the meaning. Try to limit these to prescribing medication.",
+            "text": "Additional activity Ask students to give you additional abbreviations to write on the board and then ask them to give the meaning. Try to limit these to prescribing medication.",
             "pageRef": "Trang 31"
           },
           {
@@ -3520,7 +3520,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "34 Unit6 6 Lifestyle Background People's lifestyles can have a huge impact on their health. From a lifestyle point of view, the major health issues are obesity, smoking, alcohol, stress, and lack of exercise. If we think from our own personal experience, changing the way people behave is far from easy.",
+            "text": "6 Lifestyle Background People's lifestyles can have a huge impact on their health. From a lifestyle point of view, the major health issues are obesity, smoking, alcohol, stress, and lack of exercise. If we think from our own personal experience, changing the way people behave is far from easy.",
             "pageRef": "Trang 35"
           },
           {
@@ -3719,7 +3719,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "36 Unit6 Additional activity Students can use the grid to ask other students in the class to rank habits they find difficult to change. Additional activity Students can make questions to ask each other using the phrases in 1: Have you taken up any physical activity recently? Do you think it's important to take up some form of physical activity?",
+            "text": "Additional activity Students can use the grid to ask other students in the class to rank habits they find difficult to change. Additional activity Students can make questions to ask each other using the phrases in 1: Have you taken up any physical activity recently? Do you think it's important to take up some form of physical activity?",
             "pageRef": "Trang 37"
           },
           {
@@ -3919,7 +3919,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "38 Unit6 Additional activity Ask students to make more 'barrier' sentences, as in 4. Encourage them to use examples from their own experience. Additional activity As well as having students do 5 in pairs, you can ask for volunteers to do the roleplay in front ofthe class, possibly with you as patient. Choose a different pair each time you do this. Give constructive feedback and always bear in mind that at first 'performing' in front of others can affect fluency.",
+            "text": "Additional activity Ask students to make more 'barrier' sentences, as in 4. Encourage them to use examples from their own experience. Additional activity As well as having students do 5 in pairs, you can ask for volunteers to do the roleplay in front ofthe class, possibly with you as patient. Choose a different pair each time you do this. Give constructive feedback and always bear in mind that at first 'performing' in front of others can affect fluency.",
             "pageRef": "Trang 39"
           },
           {
@@ -3993,7 +3993,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "40 Unit6 Pronunciation Word stress in noun phrases G) Play the recording in 1 so students can identify where the stress falls in each noun phrase. Then ask students to work in pairs to do 2—4, scanning the previous Reading text to find the phrases listed and underlining where the stress falls in each.",
+            "text": "Pronunciation Word stress in noun phrases G) Play the recording in 1 so students can identify where the stress falls in each noun phrase. Then ask students to work in pairs to do 2—4, scanning the previous Reading text to find the phrases listed and underlining where the stress falls in each.",
             "pageRef": "Trang 41"
           },
           {
@@ -4156,7 +4156,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Unit7 41 7 Parents and young children Background This unit looks at the setting in which children are treated. In many cases this may be the same as for adults, but there are settings such as children's wards that can be made more relaxing to put children at ease, for example using bright colours and providing toys. There are often toys and picture books in clinics and GP surgeries for children to use.",
+            "text": "7 Parents and young children Background This unit looks at the setting in which children are treated. In many cases this may be the same as for adults, but there are settings such as children's wards that can be made more relaxing to put children at ease, for example using bright colours and providing toys. There are often toys and picture books in clinics and GP surgeries for children to use.",
             "pageRef": "Trang 42"
           },
           {
@@ -4193,7 +4193,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "42 Unit7 * Tip Create a master list for 4 and ask students to rank them all, or just choose the three most important. This can be done as a whole class or in groups / pairs followed by whole-class feedback. Keep a record on a flipchart for the class wall —you could even ask students to turn it into a poster.",
+            "text": "* Tip Create a master list for 4 and ask students to rank them all, or just choose the three most important. This can be done as a whole class or in groups / pairs followed by whole-class feedback. Keep a record on a flipchart for the class wall —you could even ask students to turn it into a poster.",
             "pageRef": "Trang 43"
           },
           {
@@ -4413,7 +4413,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "44 Unit 7 * Tip If you have access to telephones, or if students have free calls on their mobiles, ask students to telephone each other. They can then sit in different parts of the room so that they can't see each other's facial expressions, which adds to the challenge and makes the role-play more realistic. If you don't have access to telephones, ask the students to sit back to back so they can't see each other's faces.",
+            "text": "* Tip If you have access to telephones, or if students have free calls on their mobiles, ask students to telephone each other. They can then sit in different parts of the room so that they can't see each other's facial expressions, which adds to the challenge and makes the role-play more realistic. If you don't have access to telephones, ask the students to sit back to back so they can't see each other's faces.",
             "pageRef": "Trang 45"
           },
           {
@@ -4601,7 +4601,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "46 Unit7 * Tip Invite the students to ask you questions about language. Don't be afraid to say thatyou don't know the answer if it is a medical question. You could ask the rest of the class, allowing the students time to discuss the question medically from their own experience. Set a time limit, as these discussions can go on for a long time!",
+            "text": "* Tip Invite the students to ask you questions about language. Don't be afraid to say thatyou don't know the answer if it is a medical question. You could ask the rest of the class, allowing the students time to discuss the question medically from their own experience. Set a time limit, as these discussions can go on for a long time!",
             "pageRef": "Trang 47"
           },
           {
@@ -4817,7 +4817,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "48 Unit8 8 Communication Background This unit focuses on a patient-centred approach to communication in medicine, looking from different viewpoints at the communication between doctor and patient.",
+            "text": "8 Communication Background This unit focuses on a patient-centred approach to communication in medicine, looking from different viewpoints at the communication between doctor and patient.",
             "pageRef": "Trang 49"
           },
           {
@@ -4915,7 +4915,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "50 Unit8 Additional activity Get students to do the Speaking exercise with you as the patient. Start with the role-play card from the Student's Book, then give your own answers and see if students can develop it. You can ask the class to do this as a whole or ask several students to do it in turn. Students may want to do the role-play again after this.",
+            "text": "Additional activity Get students to do the Speaking exercise with you as the patient. Start with the role-play card from the Student's Book, then give your own answers and see if students can develop it. You can ask the class to do this as a whole or ask several students to do it in turn. Students may want to do the role-play again after this.",
             "pageRef": "Trang 51"
           },
           {
@@ -5105,12 +5105,8 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "52 Unit8 Additional activity Ask two students to role-play the dialogue in I while the rest of the class watch and listen. You could role-play the patient yourself.",
+            "text": "Additional activity Ask two students to role-play the dialogue in I while the rest of the class watch and listen. You could role-play the patient yourself. When they have finished, ask the rest ofthe class to do the same in pairs, developing the role-play dialogue further in any way they like but encouraging doctors to ask open questions.",
             "pageRef": "Trang 53"
-          },
-          {
-            "type": "paragraph",
-            "text": "When they have finished, ask the rest ofthe class to do the same in pairs, developing the role-play dialogue further in any way they like but encouraging doctors to ask open questions."
           },
           {
             "type": "paragraph",
@@ -5284,7 +5280,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "54 Unit8 * Tip Remind students to varythe type of question so it doesn't sound like an interrogation: Canyou/CouIdyou ... ? What about ... ? And the ... ? Additional activity You could give students words like sip / gulp / buying a round / measure ofalcohol and ask them to find the meanings in a dictionary if they don't know them.",
+            "text": "* Tip Remind students to varythe type of question so it doesn't sound like an interrogation: Canyou/CouIdyou ... ? What about ... ? And the ... ? Additional activity You could give students words like sip / gulp / buying a round / measure ofalcohol and ask them to find the meanings in a dictionary if they don't know them.",
             "pageRef": "Trang 55"
           },
           {
@@ -5507,7 +5503,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "56 Unit9 9 Working in psychiatry Background In psychiatry, students need to be observant of the patient's appearance, behaviour, and manner, as these will help in their diagnosis. Excessively flamboyant clothes or fast speech can suggest mania, while a patient who fails to look at the doctor and says little might suggest depression.",
+            "text": "9 Working in psychiatry Background In psychiatry, students need to be observant of the patient's appearance, behaviour, and manner, as these will help in their diagnosis. Excessively flamboyant clothes or fast speech can suggest mania, while a patient who fails to look at the doctor and says little might suggest depression.",
             "pageRef": "Trang 57"
           },
           {
@@ -5662,7 +5658,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "58 Unit9 Additional activity Ask students to work in groups and explain what they know about the following therapies: group therapy, cognitive behavioural therapy, rational emotional therapy. When they have finished, ask one person from each group to choose one therapy and explain it. Then invite other students in the class to add any additional information. (See Oxford Handbook ofPsychiatryforfurther details.) Additional activity Ask students to write several sentences describing possible steps up to and including the admission of a patient to hospital. Each sentence should contain two steps: one with the verb in the Past Simple and the other in the Past Perfect.",
+            "text": "Additional activity Ask students to work in groups and explain what they know about the following therapies: group therapy, cognitive behavioural therapy, rational emotional therapy. When they have finished, ask one person from each group to choose one therapy and explain it. Then invite other students in the class to add any additional information. (See Oxford Handbook ofPsychiatryforfurther details.) Additional activity Ask students to write several sentences describing possible steps up to and including the admission of a patient to hospital. Each sentence should contain two steps: one with the verb in the Past Simple and the other in the Past Perfect.",
             "pageRef": "Trang 59"
           },
           {
@@ -5839,7 +5835,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "60 Unit9 Additional activity Ask students to underline the stressed syllables in the questions in Patient care I, then read the questions out loud using the correct stress.",
+            "text": "Additional activity Ask students to underline the stressed syllables in the questions in Patient care I, then read the questions out loud using the correct stress.",
             "pageRef": "Trang 61"
           },
           {
@@ -6052,7 +6048,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "62 Unit 10 10 Terminal illness and dying Background Dealing with situations related to terminal illness and dying is difficult in any language, so it follows that dealing with it in a second or even third language is probably more complex. Apart from having to consider appropriate vocabulary (whether to use words like pass away or die), intonation, manner, and turn of phrase are crucial. Other areas that doctors need to pay attention to are recognizing and dealing with patients' emotions, allowing patients to express their emotions, breaking bad news, and establishing a coping mechanism for themselves in dealing with such emotional situations.",
+            "text": "10 Terminal illness and dying Background Dealing with situations related to terminal illness and dying is difficult in any language, so it follows that dealing with it in a second or even third language is probably more complex. Apart from having to consider appropriate vocabulary (whether to use words like pass away or die), intonation, manner, and turn of phrase are crucial. Other areas that doctors need to pay attention to are recognizing and dealing with patients' emotions, allowing patients to express their emotions, breaking bad news, and establishing a coping mechanism for themselves in dealing with such emotional situations.",
             "pageRef": "Trang 63"
           },
           {
@@ -6248,7 +6244,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "64 Unit 10 * Tip As a variation, students can work on their own to write seven negative statements expressing dislikes, e.g. I would prefer not to ... , I don't like .... They then say their statements to a partner, who can question them about what they said.",
+            "text": "* Tip As a variation, students can work on their own to write seven negative statements expressing dislikes, e.g. I would prefer not to ... , I don't like .... They then say their statements to a partner, who can question them about what they said.",
             "pageRef": "Trang 65"
           },
           {
@@ -6409,7 +6405,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "66 Unit 10 Additional activity So that students can appreciate what good practice is, role-play the scenario between Dr Masood and Mrs Mann with a student, deliberately badly or clumsily.",
+            "text": "Additional activity So that students can appreciate what good practice is, role-play the scenario between Dr Masood and Mrs Mann with a student, deliberately badly or clumsily.",
             "pageRef": "Trang 67"
           },
           {
@@ -6607,7 +6603,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "68 Unit 11 11 Working in a team Background In this unit, the value of teamwork in a medical context is explored, along with some of the skills that are required for members of a team to function properly together.",
+            "text": "11 Working in a team Background In this unit, the value of teamwork in a medical context is explored, along with some of the skills that are required for members of a team to function properly together.",
             "pageRef": "Trang 69"
           },
           {
@@ -6831,7 +6827,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "70 Unit 11 Additional activity Once students have done I, you can play the recording again and ask them to give their own responses before you do 2. You could do the same again before doing 3 Additional activity Put students in groups to create their own initial statements or requests matching the polite responses. Then get them to role-play some of the exchanges.",
+            "text": "Additional activity Once students have done I, you can play the recording again and ask them to give their own responses before you do 2. You could do the same again before doing 3 Additional activity Put students in groups to create their own initial statements or requests matching the polite responses. Then get them to role-play some of the exchanges.",
             "pageRef": "Trang 71"
           },
           {
@@ -6956,7 +6952,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "72 Unit 11 Additional activity Elicit other adjectives to describe behaviour. This can be done as a wholeclass, group, or pairwork activity Allow students to use dictionaries. You could turn it into a competition between groups, with a time limit to see who can make the longest list. Then make sentences together using the examples students have come up with.",
+            "text": "Additional activity Elicit other adjectives to describe behaviour. This can be done as a wholeclass, group, or pairwork activity Allow students to use dictionaries. You could turn it into a competition between groups, with a time limit to see who can make the longest list. Then make sentences together using the examples students have come up with.",
             "pageRef": "Trang 73"
           },
           {
@@ -7136,7 +7132,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "74 Unit 12 12 Diversity at work Background In a multicultural society like the United Kingdom, students' awareness of the cultural background of their colleagues and patients is crucial for them to be able to function well at all levels of primary and secondary health care. With the increasing movement around the world of people in general, and of professionals such as doctors and nurses in particular, more and more societies, systems, and institutions of health provision like hospitals have a culturally diverse workforce and patient body. With this comes a need for other people to understand your students' backgrounds and beliefs, and equally for your students to understand the people who they are working with and for.",
+            "text": "12 Diversity at work Background In a multicultural society like the United Kingdom, students' awareness of the cultural background of their colleagues and patients is crucial for them to be able to function well at all levels of primary and secondary health care. With the increasing movement around the world of people in general, and of professionals such as doctors and nurses in particular, more and more societies, systems, and institutions of health provision like hospitals have a culturally diverse workforce and patient body. With this comes a need for other people to understand your students' backgrounds and beliefs, and equally for your students to understand the people who they are working with and for.",
             "pageRef": "Trang 75"
           },
           {
@@ -7344,7 +7340,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "76 Unit 12 * Tip You can link 3 with the mini-presentations suggested in the tip for Check up. Additional activity When you have finished Vocabulary, get students to produce the related nouns and adjectives from the verbs. Then ask them in groups to make their own sentences using the words as adjectives, nouns, or verbs. Then can then share them with the class and transform them, e.g. from verbs to nouns.",
+            "text": "* Tip You can link 3 with the mini-presentations suggested in the tip for Check up. Additional activity When you have finished Vocabulary, get students to produce the related nouns and adjectives from the verbs. Then ask them in groups to make their own sentences using the words as adjectives, nouns, or verbs. Then can then share them with the class and transform them, e.g. from verbs to nouns.",
             "pageRef": "Trang 77"
           },
           {
@@ -7513,7 +7509,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "78 Unit 12 Additional activity You can turn 1 into a debate or a much longer classroom activity. This fuller discussion can be done at the beginning or the end of the Speaking section.",
+            "text": "Additional activity You can turn 1 into a debate or a much longer classroom activity. This fuller discussion can be done at the beginning or the end of the Speaking section.",
             "pageRef": "Trang 79"
           },
           {
@@ -7636,7 +7632,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "80 Instructions for communication activities Instructions for communication activities Unit 1 1 Divide the class into pairs. 2 Give one student in each pair Cards A and D and the other Cards B and C.",
+            "text": "80 Instructions for communication activities Instructions for communication activities 1 Divide the class into pairs. 2 Give one student in each pair Cards A and D and the other Cards B and C.",
             "pageRef": "Trang 81"
           },
           {
@@ -7645,7 +7641,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Unit 2 1 Divide the class into pairs. 2 Give one student Card A and the other Card B. Students with Card A are GPs and students with Card B are receptionists. 3 Tell them they are going to role-play a conversation between the GPs and the receptionists. The GPs want to check if the housekeeping issues in their notes have been dealt with. The receptionists should answer the GPs from the information they have in their notes."
+            "text": "1 Divide the class into pairs. 2 Give one student Card A and the other Card B. Students with Card A are GPs and students with Card B are receptionists. 3 Tell them they are going to role-play a conversation between the GPs and the receptionists. The GPs want to check if the housekeeping issues in their notes have been dealt with. The receptionists should answer the GPs from the information they have in their notes."
           },
           {
             "type": "paragraph",
@@ -7653,11 +7649,11 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Unit 3 1 Divide the class into pairs. 2 Give each pair a copy of the cards placed face down between them. 3 Students take turns to pick up a card and explain or describe in technical terms what is on the card. Their partners have to guess what they are explaining / describing."
+            "text": "1 Divide the class into pairs. 2 Give each pair a copy of the cards placed face down between them. 3 Students take turns to pick up a card and explain or describe in technical terms what is on the card. Their partners have to guess what they are explaining / describing."
           },
           {
             "type": "paragraph",
-            "text": "Unit 4 This activity has two stages. Stage 1 1 Divide the class into pairs. 2 Give each pair a copy of the cards placed face down between them. 3 Students take turns to pick up a card and explain or define the procedure or disease on their card in technical terms, without saying what it is. Their partner should guess what is on the card."
+            "text": "This activity has two stages. Stage 1 1 Divide the class into pairs. 2 Give each pair a copy of the cards placed face down between them. 3 Students take turns to pick up a card and explain or define the procedure or disease on their card in technical terms, without saying what it is. Their partner should guess what is on the card."
           },
           {
             "type": "paragraph",
@@ -7665,11 +7661,11 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Unit 5 Divide the class into pairs. Give one student in each pair Cards A and D and the other Cards B and C. Tell students that they need to check the details on their cards. Tell them that cards A and C have the correct details and Cards B and D have mistakes."
+            "text": "Divide the class into pairs. Give one student in each pair Cards A and D and the other Cards B and C. Tell students that they need to check the details on their cards. Tell them that cards A and C have the correct details and Cards B and D have mistakes."
           },
           {
             "type": "paragraph",
-            "text": "Once they have finished asking questions, students should compare their cards to make sure they have found all the mistakes. Unit 6 Divide the class into pairs, A and B."
+            "text": "Once they have finished asking questions, students should compare their cards to make sure they have found all the mistakes. Divide the class into pairs, A and B."
           },
           {
             "type": "paragraph",
@@ -7681,7 +7677,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Repeat the process for the second scenario. Unit 7 Divide the class into two groups, A and B. Give each student in Group A a copy of Card 1 and each student in Group B a copy of Card 2."
+            "text": "Repeat the process for the second scenario. Divide the class into two groups, A and B. Give each student in Group A a copy of Card 1 and each student in Group B a copy of Card 2."
           },
           {
             "type": "paragraph",
@@ -7704,7 +7700,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Unit 8 1 Divide the class into four groups, A, B, C, D. 2 Give each student in a group a copy of the corresponding card. 3 Tell students to discuss the details on their cards and decide how much of this information a patient might give when the doctor asks: Can you tell me more about this?"
+            "text": "1 Divide the class into four groups, A, B, C, D. 2 Give each student in a group a copy of the corresponding card. 3 Tell students to discuss the details on their cards and decide how much of this information a patient might give when the doctor asks: Can you tell me more about this?"
           },
           {
             "type": "paragraph",
@@ -7724,7 +7720,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "9 Set a time limit offive minutes for each role-play. Unit 9 1 Divide the class into pairs. 2 Give each pair a copy of the cards placed face down between them. 3 Explain that they are going to role-play a review ofa practice interview in psychiatry on setting the scene when meeting a patient for the first time."
+            "text": "9 Set a time limit offive minutes for each role-play. 1 Divide the class into pairs. 2 Give each pair a copy of the cards placed face down between them. 3 Explain that they are going to role-play a review ofa practice interview in psychiatry on setting the scene when meeting a patient for the first time."
           },
           {
             "type": "paragraph",
@@ -7736,7 +7732,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "8 Encourage the trainers to ask questions, such as What did you do after you had ... ? Did you ... after you had ... ? Is there anything you didn't do? Unit 10 Divide the class into small groups."
+            "text": "8 Encourage the trainers to ask questions, such as What did you do after you had ... ? Did you ... after you had ... ? Is there anything you didn't do? Divide the class into small groups."
           },
           {
             "type": "paragraph",
@@ -7748,7 +7744,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "The spokesperson should give a short presentation on the results of their group's discussions. Unit 11 Divide the class into groups of four. Tell students that they are going to solve a problem and come up with a decision / decisions about spending money on improving the waiting room of a GP's surgery."
+            "text": "The spokesperson should give a short presentation on the results of their group's discussions. Divide the class into groups of four. Tell students that they are going to solve a problem and come up with a decision / decisions about spending money on improving the waiting room of a GP's surgery."
           },
           {
             "type": "paragraph",
@@ -7765,7 +7761,7 @@ window.BOOK_CONTENT = [
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Students should follow the preferences stated on their cards. Unit 12 Divide the class into groups of four. Tell students that they are going to solve a problem and come up with a decision / decisions about improving diversity in their hospital."
+            "text": "Students should follow the preferences stated on their cards. Divide the class into groups of four. Tell students that they are going to solve a problem and come up with a decision / decisions about improving diversity in their hospital."
           },
           {
             "type": "paragraph",
@@ -7777,36 +7773,36 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "82 Photocopiable O Oxford University Press 1 Grammar test 1 Complete the sentences with the correct form of the verbs in the box. teach wait check talk get Mrs Milic sitting there.",
+            "text": "1 Grammar test 1 Complete the sentences with the correct form of the verbs in the box. teach wait check talk get Mrs Milic sitting there. to see the consultant for over an hour now. She's still my last class for the day. I'm going home now.",
             "pageRef": "Trang 83"
           },
           {
             "type": "paragraph",
-            "text": "to see the consultant for over an hour now. She's still my last class for the day. I'm going home now. He's not available at the moment. He the case notes to make sure they are up to date."
+            "text": "He's not available at the moment. He the case notes to make sure they are up to date. I can see your rash better. these headaches for the past week now. The pain is so bad I had to come in today."
           },
           {
             "type": "paragraph",
-            "text": "I can see your rash better. these headaches for the past week now. The pain is so bad I had to come in today. Patients usually Nurse Henderson in this area to see the consultant."
+            "text": "Patients usually Nurse Henderson in this area to see the consultant. that class all day. That's why she looks tired now. on the phone to the technician at least once a day."
           },
           {
             "type": "paragraph",
-            "text": "that class all day. That's why she looks tired now. on the phone to the technician at least once a day. He normally Who Dr Singh the test results when they come in?"
+            "text": "He normally Who Dr Singh the test results when they come in? with Nurse Evans on the phone at the moment. Rewrite the questions to make them more gentle. Start with Can you tell me ..."
           },
           {
             "type": "paragraph",
-            "text": "with Nurse Evans on the phone at the moment. Rewrite the questions to make them more gentle. Start with Can you tell me ... 1 Howlong have you had the pain in your chest?"
+            "text": "1 Howlong have you had the pain in your chest? 2 Have you ever had an operation before? 3 How long has your back been troubling you? 4 Where does the pain start off?"
           },
           {
             "type": "paragraph",
-            "text": "2 Have you ever had an operation before? 3 How long has your back been troubling you? 4 Where does the pain start off? 5 What's the pain like? 6 Where do you get the pain?"
+            "text": "5 What's the pain like? 6 Where do you get the pain? 3 You overheard these short questions. Write a direct anda gentle question for each to make it clear what the speaker meant."
           },
           {
             "type": "paragraph",
-            "text": "3 You overheard these short questions. Write a direct anda gentle question for each to make it clear what the speaker meant. What's your address? / EXAMPLE And your address?"
+            "text": "What's your address? / EXAMPLE And your address? Can you tell me what your address is? And your date of birth? And your family name? The time of your appointment?"
           },
           {
             "type": "paragraph",
-            "text": "Can you tell me what your address is? And your date of birth? And your family name? The time of your appointment? Your hospital number? Any brothers and sisters? And your job?"
+            "text": "Your hospital number? Any brothers and sisters? And your job?"
           },
           {
             "type": "image",
@@ -7816,24 +7812,20 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Photocopiable O Oxford University Press 1 Communication Card A Surname: First name: Sex: F Marital Status: Brompton Mar ; anne DOB: 14/07/77 S innle Broad Street, ox40ra, oxq 5RL Card B Surname:",
+            "text": "1 Communication Card A Surname: First name: Sex: F Marital Status: Brompton Mar ; anne DOB: 14/07/77 S innle Broad Street, ox40ra, oxq 5RL Card B Surname: First name:",
             "pageRef": "Trang 84"
           },
           {
             "type": "paragraph",
-            "text": "First name: Sex: F Marital Status: Address: Address: Ward: Brenton Nary-Anne DOB: 4/07/77 S innle (Dba Broad Street, ox40ra, oxq 5RL Hasting IDarc1 at 5.30 a.m."
+            "text": "Sex: F Marital Status: Address: Address: Ward: Brenton Nary-Anne DOB: 4/07/77 S innle (Dba Broad Street, ox40ra, oxq 5RL Hasting IDarc1 at 5.30 a.m. 17th December 2009 Ward: Mast iras LDarc1 at 5.30 p.m."
           },
           {
             "type": "paragraph",
-            "text": "17th December 2009 Ward: Mast iras LDarc1 at 5.30 p.m. 17th December 2009 Hospital no: Tel no: Occupation: Card C Surname: First name: Sex: M Marital Status: Address:"
+            "text": "17th December 2009 Hospital no: Tel no: Occupation: Card C Surname: First name: Sex: M Marital Status: Address: 1710982215 Architect Dr Chatham Severe headache Dalton Patrick DOB: 13/07/60 Harr iea London, SEM 5LE Hospital no:"
           },
           {
             "type": "paragraph",
-            "text": "1710982215 Architect Dr Chatham Severe headache Dalton Patrick DOB: 13/07/60 Harr iea London, SEM 5LE Hospital no: Tel no: Occupation: Card D Surname: First name:"
-          },
-          {
-            "type": "paragraph",
-            "text": "Sex: H Marital Status: Address: ltD7tD982215 01865 227 Architect Dr kassim Severe headache Doulton Patrick DOB: 30/08/60 S innle 19 Rockinghan London, SEA 5LE Ward:"
+            "text": "Tel no: Occupation: Card D Surname: First name: Sex: H Marital Status: Address: ltD7tD982215 01865 227 Architect Dr kassim Severe headache Doulton Patrick DOB: 30/08/60 S innle 19 Rockinghan London, SEA 5LE Ward:"
           },
           {
             "type": "paragraph",
@@ -7845,7 +7837,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "84 Photocopiable O Oxford University Press 2 Grammar test In each sentence one verb has been used incorrectly. Underline and correct it. My children have registered with the GP practice last year, but I have been registered with them longer.",
+            "text": "2 Grammar test In each sentence one verb has been used incorrectly. Underline and correct it. My children have registered with the GP practice last year, but I have been registered with them longer.",
             "pageRef": "Trang 85"
           },
           {
@@ -7975,7 +7967,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "86 Photocopiable O Oxford University Press 3 Grammar test 1 Use the prompts to make instructions about taking blood. Use either the imperative or the Present Simple with you. Re-order the instructions and add additional words where necessary.",
+            "text": "3 Grammar test 1 Use the prompts to make instructions about taking blood. Use either the imperative or the Present Simple with you. Re-order the instructions and add additional words where necessary.",
             "pageRef": "Trang 87"
           },
           {
@@ -7994,33 +7986,29 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Photocopiable O Oxford University Press 87 3 Communication Explain how a lumbar puncture is performed. Explain how to wash your hands effectively. Explain how a blood test is performed.",
+            "text": "3 Communication Explain how a lumbar puncture is performed. Explain how to wash your hands effectively. Explain how a blood test is performed. Describe what is contained in a ward round entry.",
             "pageRef": "Trang 88"
           },
           {
             "type": "paragraph",
-            "text": "Describe what is contained in a ward round entry. Describe the preparation for a ward round. I Explain how to measure I blood pressure. Explain how an arterial blood gas sample is obtained."
+            "text": "Describe the preparation for a ward round. I Explain how to measure I blood pressure. Explain how an arterial blood gas sample is obtained. Explain how to give an 1M injection."
           },
           {
             "type": "paragraph",
-            "text": "Explain how to give an 1M injection. Describe how to administer a local anaesthetic. Describe how to perform IV cannulation."
+            "text": "Describe how to administer a local anaesthetic. Describe how to perform IV cannulation."
           },
           {
             "type": "paragraph",
-            "text": "88 Photocopiable O Oxford University Press 4 Grammar test 1 Circle the correct form. The trolley prepared / is prepared / prepares before the procedure carried / have been carried / is carried out.",
+            "text": "4 Grammar test 1 Circle the correct form. The trolley prepared / is prepared / prepares before the procedure carried / have been carried / is carried out. We rarely are performed / perform / are performing operations like this under general anaesthetic.",
             "pageRef": "Trang 89"
           },
           {
             "type": "paragraph",
-            "text": "We rarely are performed / perform / are performing operations like this under general anaesthetic. The weekly ward rounds are leading / led / are led by a consultant."
+            "text": "The weekly ward rounds are leading / led / are led by a consultant. What is done / is doing / are done next is the most important part of the procedure. The tube inserts / is inserted / is inserting very carefully."
           },
           {
             "type": "paragraph",
-            "text": "What is done / is doing / are done next is the most important part of the procedure. The tube inserts / is inserted / is inserting very carefully. Normally patients are given / give / giving a leaflet about the procedure."
-          },
-          {
-            "type": "paragraph",
-            "text": "She is used / used / use a swab to clean the wound. The doctor is obtaining / obtained / is obtained consent and then anaesthetize / anaesthetized / anaesthetizing the area."
+            "text": "Normally patients are given / give / giving a leaflet about the procedure. She is used / used / use a swab to clean the wound. The doctor is obtaining / obtained / is obtained consent and then anaesthetize / anaesthetized / anaesthetizing the area."
           },
           {
             "type": "paragraph",
@@ -8050,7 +8038,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "4 Communication herniorrhaphy colostomy radical mastectomy appendicitis sciatica Alzheimer's disease tonsillitis colposcopy catheterization colonoscopy Photocopiable O Oxford University Press 89 gastroscopy lumbar puncture biopsy MRSA anaesthesia",
+            "text": "4 Communication herniorrhaphy colostomy radical mastectomy appendicitis sciatica Alzheimer's disease tonsillitis colposcopy catheterization colonoscopy gastroscopy lumbar puncture biopsy MRSA anaesthesia",
             "pageRef": "Trang 90"
           }
         ],
@@ -8125,7 +8113,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "90 Photocopiable O Oxford University Press 5 Grammar test 1 Complete the sentences with one verb and one particle from each box. looked Verbs: got Particles: at into It's not easy to The doctor He quickly get wrote down cuts pointed up out take was taken out out at once.",
+            "text": "5 Grammar test 1 Complete the sentences with one verb and one particle from each box. looked Verbs: got Particles: at into It's not easy to The doctor He quickly get wrote down cuts pointed up out take was taken out out at once.",
             "pageRef": "Trang 91"
           },
           {
@@ -8156,33 +8144,29 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "5 Communication Card A Patient Drug Details 1 Mrs Johnson Dose Freq Route 24h Hax Ibupr04en 4ÖÖmg 4h PO 4.23 2 Mr C Haslam Dose Freq Route 24h Hax Paracetamol lg PO 53 3 Mrs D Hardwick Dose Freq Route 24h Hax Diazepam 2rn52—4) 8/1 X) 21mg 4 Mr T Smith Dose Freq Route 24h Hax Ranitidine 300mg 12h PO (DOOmg Card C Patient Drug Details 5 MrsPTay10r Dose Freq Route 24h Hax Tramadol 200 mg (50-100) 41 POZIH/IV 900mg 6 Mr L Westbrook Dose Freq Route 24h Hax Cyclizine 50 mg 8/1 PO/IV/IM 150mg 7 Mrs C Sheridan Dose Freq Route 24h Hax pethidine 150 (5-100) 4h PO/1h1ZIV 8 Mr M Thomas Dose Freq Route 24h Hax Co-codamol 30/500 2 tablets (1-2) 4-6/1 PO 10 tablets Photocopiable O Oxford University Press 91 Card B Patient Drug Details 1 Mrs Johnson Dose Freq Route 24h Hax",
+            "text": "5 Communication Card A Patient Drug Details 1 Mrs Johnson Dose Freq Route 24h Hax Ibupr04en 4ÖÖmg 4h PO 4.23 2 Mr C Haslam Dose Freq Route 24h Hax Paracetamol lg PO 53 3 Mrs D Hardwick Dose Freq Route 24h Hax Diazepam 2rn52—4) 8/1 X) 21mg 4 Mr T Smith Dose Freq Route 24h Hax Ranitidine 300mg 12h PO (DOOmg Card C Patient Drug Details 5 MrsPTay10r Dose Freq Route 24h Hax Tramadol 200 mg (50-100) 41 POZIH/IV 900mg 6 Mr L Westbrook Dose Freq Route 24h Hax Cyclizine 50 mg 8/1 PO/IV/IM 150mg 7 Mrs C Sheridan Dose Freq Route 24h Hax pethidine 150 (5-100) 4h PO/1h1ZIV 8 Mr M Thomas Dose Freq Route 24h Hax Co-codamol 30/500 2 tablets (1-2) 4-6/1 PO 10 tablets Card B Patient Drug Details 1 Mrs Johnson Dose Freq Route 24h Hax ibupr04en 400mg (Ah PO 2.4g",
             "pageRef": "Trang 92"
           },
           {
             "type": "paragraph",
-            "text": "ibupr04en 400mg (Ah PO 2.4g 2 Mr C Haslam Dose Freq Route 24h Hax Par-ace-tat-rol lg (0.5-1) 4—6/1 PO 4g 3 Mrs D Hardwick Dose Freq Route 24h Hax Diazepam 2m52-4) sh PO 12mg 4 Mr T Smythe Dose Freq Route 24/1 Hax Ranitidine 150mg 12h PO 300mg Card D Patient Drug Details 5 Mrs P Taylor Dose Freq Route 24h Hax Tramadol 50 mg (50-100) 4h POZIH/IV (DOOmg 6 MI L Westbrook Dose Freq Route 24h Hax Cyclizine 50 mg PO/IV/IH 170mg 7 Mrs T Sheridan Dose Freq Route 24h Hax pethidine 50 (5-100) 4h PO/IHZIV n/a 8 Mr N Thomas Dose Freq Route 24h Max Co-codamol 30/500 2 tablets (1-2) 4-(.Dh pO 8 tablets"
+            "text": "2 Mr C Haslam Dose Freq Route 24h Hax Par-ace-tat-rol lg (0.5-1) 4—6/1 PO 4g 3 Mrs D Hardwick Dose Freq Route 24h Hax Diazepam 2m52-4) sh PO 12mg 4 Mr T Smythe Dose Freq Route 24/1 Hax Ranitidine 150mg 12h PO 300mg Card D Patient Drug Details 5 Mrs P Taylor Dose Freq Route 24h Hax Tramadol 50 mg (50-100) 4h POZIH/IV (DOOmg 6 MI L Westbrook Dose Freq Route 24h Hax Cyclizine 50 mg PO/IV/IH 170mg 7 Mrs T Sheridan Dose Freq Route 24h Hax pethidine 50 (5-100) 4h PO/IHZIV n/a 8 Mr N Thomas Dose Freq Route 24h Max Co-codamol 30/500 2 tablets (1-2) 4-(.Dh pO 8 tablets"
           },
           {
             "type": "paragraph",
-            "text": "92 Photocopiable O Oxford University Press 6 Grammar test 1 Underline and correct the mistake in each sentence. You could try get away from your desk at work at least twice a day.",
+            "text": "6 Grammar test 1 Underline and correct the mistake in each sentence. You could try get away from your desk at work at least twice a day. You can to try to cycle once or twice a week.",
             "pageRef": "Trang 93"
           },
           {
             "type": "paragraph",
-            "text": "You can to try to cycle once or twice a week. You should like to try spending more time walking. Do you think you could, for example, took up something more strenuous?"
+            "text": "You should like to try spending more time walking. Do you think you could, for example, took up something more strenuous? You shouldn't to overdo the exercise. People ought be more aware than they are of the damage exercise can cause."
           },
           {
             "type": "paragraph",
-            "text": "You shouldn't to overdo the exercise. People ought be more aware than they are of the damage exercise can cause. You might like try starting by giving up the first cigarette of the day."
+            "text": "You might like try starting by giving up the first cigarette of the day. Decide which of the pieces of advice about giving up smoking are more patientcentred. You ought to stop smoking."
           },
           {
             "type": "paragraph",
-            "text": "Decide which of the pieces of advice about giving up smoking are more patientcentred. You ought to stop smoking. Have you ever thought about how you might give up smoking?"
-          },
-          {
-            "type": "paragraph",
-            "text": "If you can, begin by making small changes. You should begin by making small changes. You could, for example, cut out the first cigarette in the morning. Would that work for you?"
+            "text": "Have you ever thought about how you might give up smoking? If you can, begin by making small changes. You should begin by making small changes. You could, for example, cut out the first cigarette in the morning. Would that work for you?"
           },
           {
             "type": "paragraph",
@@ -8204,7 +8188,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Photocopiable O Oxford University Press 93 6 Communication You are a doctor giving advice to an overweight patient who doesn't see any need to reduce weight. The patient has excuses for your suggestions but try to persuade him / her. Use the BMI chart on p.47 in your Student's Book.",
+            "text": "6 Communication You are a doctor giving advice to an overweight patient who doesn't see any need to reduce weight. The patient has excuses for your suggestions but try to persuade him / her. Use the BMI chart on p.47 in your Student's Book.",
             "pageRef": "Trang 94"
           },
           {
@@ -8311,7 +8295,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "94 Photocopiable O Oxford University Press 7 Grammar test 1 Match the two parts of the sentences. If he were well enough to cope unaided, If we have a bed free on the ward, If her condition changed, If the consultant becomes available, If you ask the receptionist, If these tablets make him dizzy, If I were in any doubt about the job, If James played a bit more, she'll book another appointment.",
+            "text": "7 Grammar test 1 Match the two parts of the sentences. If he were well enough to cope unaided, If we have a bed free on the ward, If her condition changed, If the consultant becomes available, If you ask the receptionist, If these tablets make him dizzy, If I were in any doubt about the job, If James played a bit more, she'll book another appointment.",
             "pageRef": "Trang 95"
           },
           {
@@ -8367,28 +8351,28 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "96 Photocopiable O Oxford UniverSity Press 8 Grammar test 1 Decide whether the questions are open (O) or closed (C). How did it come on? Did it come on suddenly?",
+            "text": "8 Grammar test 1 Decide whether the questions are open (O) or closed (C). How did it come on? Did it come on suddenly? Do you get tired after physical exercise?",
             "pageRef": "Trang 97"
           },
           {
             "type": "paragraph",
-            "text": "Do you get tired after physical exercise? Tell me about the pattern ofthe tiredness. Do you sleep 0K? What about your sleeping pattern? Can you tell me about that?"
+            "text": "Tell me about the pattern ofthe tiredness. Do you sleep 0K? What about your sleeping pattern? Can you tell me about that? You mentioned muscle pain. Can you say something more about that?"
           },
           {
             "type": "paragraph",
-            "text": "You mentioned muscle pain. Can you say something more about that? Do you get pain in your muscles? Are your bowels 0K? What about your bowels ? Tell me about your general health."
+            "text": "Do you get pain in your muscles? Are your bowels 0K? What about your bowels ? Tell me about your general health. Is your general health 0K? Fill each gap with one word to complete the open questions."
           },
           {
             "type": "paragraph",
-            "text": "Is your general health 0K? Fill each gap with one word to complete the open questions. Could When mean? 3 Tell What tell say things more not right work? home, what you your relationship with your colleagues."
+            "text": "Could When mean? 3 Tell What tell say things more not right work? home, what you your relationship with your colleagues. family life? How things there? you describe discomfort in a little accident happen?"
           },
           {
             "type": "paragraph",
-            "text": "family life? How things there? you describe discomfort in a little accident happen? How Can And In your daily routine tell diet? What me. bit more that? detail?"
+            "text": "How Can And In your daily routine tell diet? What me. bit more that? detail? exercise routine? does relaxation help you? 3 Put the conversation in the correct order."
           },
           {
             "type": "paragraph",
-            "text": "exercise routine? does relaxation help you? 3 Put the conversation in the correct order. Patient Patient Patient Doctor Doctor Doctor Patient Doctor Well, they started about a couple of months ago around the knuckles and went away, but they came on suddenly about 10 days ago and the joints are swollen this time."
+            "text": "Patient Patient Patient Doctor Doctor Doctor Patient Doctor Well, they started about a couple of months ago around the knuckles and went away, but they came on suddenly about 10 days ago and the joints are swollen this time."
           },
           {
             "type": "paragraph",
@@ -8406,16 +8390,16 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Photocopiable@ Oxford University Press 97 8 Communication PATIENT A: 'I'm tired all the time.' • tired all the time —tried different things • fatigue not worse in the morning not worried about anything no pain several viral infections — can't shake off fatigue — abrupt onset tired on exertion — sometimes goes with rest • some weight loss breathless / not sleeping well saw locum about six weeks ago — no change feeling low with it like to see someone Possible cause: post-viral fatigue PATIENT C: 'I've been getting the runs and stomach pain.' • diarrhoea with blood mucus • lower abdominal pain — doesn't radiate anywhere • skin changes — slight erythema nodosum • thought just virus • tiredness and malaise • anaemic—run down • weight loss • running a fever",
+            "text": "8 Communication PATIENT A: 'I'm tired all the time.' • tired all the time —tried different things • fatigue not worse in the morning not worried about anything no pain several viral infections — can't shake off fatigue — abrupt onset tired on exertion — sometimes goes with rest • some weight loss breathless / not sleeping well saw locum about six weeks ago — no change feeling low with it like to see someone Possible cause: post-viral fatigue PATIENT C: 'I've been getting the runs and stomach pain.' • diarrhoea with blood mucus • lower abdominal pain — doesn't radiate anywhere • skin changes — slight erythema nodosum • thought just virus • tiredness and malaise • anaemic—run down • weight loss • running a fever • faecal urgency / incontinence",
             "pageRef": "Trang 98"
           },
           {
             "type": "paragraph",
-            "text": "• faecal urgency / incontinence • tenesmus / straining • no mouth ulcers • no clubbing • no eye problems • arthritis no perianal fistulae / pendulous skin tags Possible cause: inflammatory bowel disease PATIENT B: 'I've got this pain in my stomach, Doctor.' • severe pain for week or so • not dehydrated, not pregnant, not diabetic • no other symptoms • wife / husband / partner says should come to doctor • upper abdominal pain • radiates to back / shoulder tip • lasts more than half an hour • taken OTC medications — nothing works • feeling restless • nausea / vomiting • tenderness touch right upper quadrant Possible cause: biliary colic PATIENT D: 'I've got quite bad heartburn, Doctor.' • heartburn • burning epigastric pain • worsens on bending, stooping, or lying"
+            "text": "• tenesmus / straining • no mouth ulcers • no clubbing • no eye problems • arthritis no perianal fistulae / pendulous skin tags Possible cause: inflammatory bowel disease PATIENT B: 'I've got this pain in my stomach, Doctor.' • severe pain for week or so • not dehydrated, not pregnant, not diabetic • no other symptoms • wife / husband / partner says should come to doctor • upper abdominal pain • radiates to back / shoulder tip • lasts more than half an hour • taken OTC medications — nothing works • feeling restless • nausea / vomiting • tenderness touch right upper quadrant Possible cause: biliary colic PATIENT D: 'I've got quite bad heartburn, Doctor.' • heartburn • burning epigastric pain • worsens on bending, stooping, or lying • sometimes after hot drinks"
           },
           {
             "type": "paragraph",
-            "text": "• sometimes after hot drinks • antacids help • sometimes waterbrash — mouth fills with saliva • reflux of acid into mouth — especially lying flat • nausea and vomiting • sometimes cough at night (due to aspiration of refluxed stomach contents) • affecting sleep • making me miserable / irritable Possible cause: Gastro-oesophageal reflux disease (GORD)"
+            "text": "• antacids help • sometimes waterbrash — mouth fills with saliva • reflux of acid into mouth — especially lying flat • nausea and vomiting • sometimes cough at night (due to aspiration of refluxed stomach contents) • affecting sleep • making me miserable / irritable Possible cause: Gastro-oesophageal reflux disease (GORD)"
           }
         ],
         "summary": [
@@ -8489,12 +8473,12 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "98 Photocopiable O Oxford University Press 9 Grammar test 1 Circle the correct form. I wish I contacted / had contacted the hospital sooner. If only we had brought / brought him here yesterday.",
+            "text": "9 Grammar test 1 Circle the correct form. I wish I contacted / had contacted the hospital sooner. If only we had brought / brought him here yesterday. I wish I didn't have to / hadn 't had to repeat the examination tomorrow.",
             "pageRef": "Trang 99"
           },
           {
             "type": "paragraph",
-            "text": "I wish I didn't have to / hadn 't had to repeat the examination tomorrow. Let's suppose we borrowed / had borrowed more money now to finance the clinic. Let's say we allowed/had allowed you to go home. How do you think we would feel if something happened?"
+            "text": "Let's suppose we borrowed / had borrowed more money now to finance the clinic. Let's say we allowed/had allowed you to go home. How do you think we would feel if something happened?"
           },
           {
             "type": "paragraph",
@@ -8528,16 +8512,16 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Photocopiable O Oxford University Press 99 9 Communication Card 1: Introductions • think about meeting someone for the first time — adopting social norms • introduce yourself and accompanying nurse—names and status X • ensure that you know names of any people accompanying the patient and their relationship with the patient • ask if the patient wished these people to be present • do not use the patient's first name except at their request Card 2: Seating avoid traditional 'consultation room' — desk with people on either side inappropriate arrange the room — several comfortable chairs of the same height orient the chairs at an angle to each other —less confrontational, allows eye contact where necessary X use a clipboard to take notes as you go",
+            "text": "9 Communication Card 1: Introductions • think about meeting someone for the first time — adopting social norms • introduce yourself and accompanying nurse—names and status X • ensure that you know names of any people accompanying the patient and their relationship with the patient • ask if the patient wished these people to be present • do not use the patient's first name except at their request Card 2: Seating avoid traditional 'consultation room' — desk with people on either side inappropriate arrange the room — several comfortable chairs of the same height orient the chairs at an angle to each other —less confrontational, allows eye contact where necessary X use a clipboard to take notes as you go along X Card 3: Explanation inform the patient of your status and",
             "pageRef": "Trang 100"
           },
           {
             "type": "paragraph",
-            "text": "along X Card 3: Explanation inform the patient of your status and speciality X explain the purpose of the interview explain the reasons for referral as you understand them explain the information you have been told by the referrer indicate how long the interview will last X advise them you may wish to obtain further information from other sources obtain consent to talk to any informants accompanying them Card 4: Documentation I keep a written record — crucial write up the account as you go along — more accurate record write legibly X sign date X order in a standard fashion initially you may find it helpful to write out the standard headings on sheets of paper beforehand X"
+            "text": "speciality X explain the purpose of the interview explain the reasons for referral as you understand them explain the information you have been told by the referrer indicate how long the interview will last X advise them you may wish to obtain further information from other sources obtain consent to talk to any informants accompanying them Card 4: Documentation I keep a written record — crucial write up the account as you go along — more accurate record write legibly X sign date X order in a standard fashion initially you may find it helpful to write out the standard headings on sheets of paper beforehand X"
           },
           {
             "type": "paragraph",
-            "text": "100 Photocopiable O Oxford UniVersity Press 10 Grammar test 1 Match the question beginnings (1—8) with as many endings (a—h) as you can. Do you like Would you rather Do you dislike Would you like to Do you prefer Would you prefer Do you hate Do you enjoy having to take lots of medication?",
+            "text": "10 Grammar test 1 Match the question beginnings (1—8) with as many endings (a—h) as you can. Do you like Would you rather Do you dislike Would you like to Do you prefer Would you prefer Do you hate Do you enjoy having to take lots of medication?",
             "pageRef": "Trang 101"
           },
           {
@@ -8580,7 +8564,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Photocopiable O Oxford University Press 101 10 Communication",
+            "text": "10 Communication.",
             "pageRef": "Trang 102"
           }
         ],
@@ -8655,7 +8639,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "102 Photocopiable O Oxford University Press 11 Grammar test 1 Match the two parts of the sentences. In two cases there is more than one answer. Is it 0K if I Would you mind if I Do you think I I'm sorry to disturb you, Would you like me Excuse me. Could you I can see you Do you mind if I to open it for you?",
+            "text": "11 Grammar test 1 Match the two parts of the sentences. In two cases there is more than one answer. Is it 0K if I Would you mind if I Do you think I I'm sorry to disturb you, Would you like me Excuse me. Could you I can see you Do you mind if I to open it for you?",
             "pageRef": "Trang 103"
           },
           {
@@ -8690,7 +8674,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Photocopiable O Oxford University Press 103 11 Communication Role Card 1 You are a GP working in a small practice. You have some money to spend to improve the waiting area for patients in your surgery. You like all the suggestions made, but would most like to have the plasma screen for patients to watch TV programmes.",
+            "text": "11 Communication Role Card 1 You are a GP working in a small practice. You have some money to spend to improve the waiting area for patients in your surgery. You like all the suggestions made, but would most like to have the plasma screen for patients to watch TV programmes.",
             "pageRef": "Trang 104"
           },
           {
@@ -8711,32 +8695,32 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "104 Photocopiable O Oxford University Press 12 Grammar test What did the people say? Change the reported speech sentences into direct speech. Dr Jones said that he would finish at 5 p.m.",
+            "text": "12 Grammar test What did the people say? Change the reported speech sentences into direct speech. Dr Jones said that he would finish at 5 p.m. Mrs Dean asked if she could change the appointment.",
             "pageRef": "Trang 105"
           },
           {
             "type": "paragraph",
-            "text": "Mrs Dean asked if she could change the appointment. I enquired when the clinic would start. The caller said her child was very sick. The nurse asked how I got there on my own."
+            "text": "I enquired when the clinic would start. The caller said her child was very sick. The nurse asked how I got there on my own. The receptionist asked what the patient's hospital number was."
           },
           {
             "type": "paragraph",
-            "text": "The receptionist asked what the patient's hospital number was. He said he had had the illness once before. The doctor asked if I had ever had the illness before."
+            "text": "He said he had had the illness once before. The doctor asked if I had ever had the illness before. The patient said that the problem had been getting worse. The consultant said he would come immediately."
           },
           {
             "type": "paragraph",
-            "text": "The patient said that the problem had been getting worse. The consultant said he would come immediately. Change the direct speech sentences into reported speech. Pay particular attention to the verbs."
+            "text": "Change the direct speech sentences into reported speech. Pay particular attention to the verbs. 'I don't want to stay in the hospital overnight,' said Mr Harmen."
           },
           {
             "type": "paragraph",
-            "text": "'I don't want to stay in the hospital overnight,' said Mr Harmen. 'Why didn't you come sooner?' the nurse asked the patient. 'I'll book you another appointment,' said the receptionist."
+            "text": "'Why didn't you come sooner?' the nurse asked the patient. 'I'll book you another appointment,' said the receptionist. 'I haven 't slept very well for several nights,' said Mr Connor."
           },
           {
             "type": "paragraph",
-            "text": "'I haven 't slept very well for several nights,' said Mr Connor. 'When did you last have a drink?' the nurse asked me. 'I want to get up for a while,' said the patient."
+            "text": "'When did you last have a drink?' the nurse asked me. 'I want to get up for a while,' said the patient. 'I didn't bring any bed clothes with me,' said Mrs James."
           },
           {
             "type": "paragraph",
-            "text": "'I didn't bring any bed clothes with me,' said Mrs James. 'How has the wound healed?' the doctor asked. 3 Change the direct speech sentences into reported speech. Pay particular attention to the adverbs of time and the pronouns."
+            "text": "'How has the wound healed?' the doctor asked. 3 Change the direct speech sentences into reported speech. Pay particular attention to the adverbs of time and the pronouns."
           },
           {
             "type": "paragraph",
@@ -8758,7 +8742,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "Photocopiable O Oxford University Press 105 12 Communication Role Card 1 You are the chairperson of a hospital trust who is in favour of the first four items on the agenda. You think item 1 on the agenda is a priority and think the best way to do 5 and 6 is to have open days.",
+            "text": "12 Communication Role Card 1 You are the chairperson of a hospital trust who is in favour of the first four items on the agenda. You think item 1 on the agenda is a priority and think the best way to do 5 and 6 is to have open days.",
             "pageRef": "Trang 106"
           },
           {
@@ -8891,7 +8875,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "106 Grammar tests key Grammar tests key Unit 1 has been waiting 've taught is / 's checking is getting 've been getting wait has been teaching 8 talks checks is talking has been booked finished began have (you) had have (just) performed haven't received caught Have (you) met started . how long you have had the pain in your chest?",
+            "text": "106 Grammar tests key Grammar tests key has been waiting 've taught is / 's checking is getting 've been getting wait has been teaching 8 talks checks is talking has been booked finished began have (you) had have (just) performed haven't received caught Have (you) met started . how long you have had the pain in your chest?",
             "pageRef": "Trang 107"
           },
           {
@@ -8912,7 +8896,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "No, (I wasn't). Have you felt sick ever since you returned? No, (I haven't). When did you start feeling sick? I started feeling sick two weeks ago. Unit 3 Unit 2 have registered registered has gone went Did you live Have you lived didn't receive haven't received were not have not been has given gave have seen saw haye-taken took has suddenly stopped suddenly stopped arrived (You) ask the patient to clench his / her fist several times."
+            "text": "No, (I wasn't). Have you felt sick ever since you returned? No, (I haven't). When did you start feeling sick? I started feeling sick two weeks ago. have registered registered has gone went Did you live Have you lived didn't receive haven't received were not have not been has given gave have seen saw haye-taken took has suddenly stopped suddenly stopped arrived (You) ask the patient to clench his / her fist several times."
           },
           {
             "type": "paragraph",
@@ -8932,7 +8916,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "9 Can you just move a little more towards the edge of the trolley for me, please? 10 Can you stand up for me, please? Unit 4 Grammar tests key 107 Possible answer ACE inhibitors, like all medications, can cause side effects, but this does not mean that you will get them. I am just pointing them out to you so that you are aware of them. For example, some people can get a dry cough when taking them. Sometimes they can also affect people's blood pressure. And in some people, ACE inhibitors can sometimes affect their taste, while others can get hives. Some people's kidneys can be affected and some people can have a high level of potassium in their blood.",
+            "text": "9 Can you just move a little more towards the edge of the trolley for me, please? 10 Can you stand up for me, please? Grammar tests key 107 Possible answer ACE inhibitors, like all medications, can cause side effects, but this does not mean that you will get them. I am just pointing them out to you so that you are aware of them. For example, some people can get a dry cough when taking them. Sometimes they can also affect people's blood pressure. And in some people, ACE inhibitors can sometimes affect their taste, while others can get hives. Some people's kidneys can be affected and some people can have a high level of potassium in their blood.",
             "pageRef": "Trang 108"
           },
           {
@@ -8949,7 +8933,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "The syringe is inserted into the training manikin just here. The / A nurse examines the patient first. to be taken you will be given / we'll give you afterwards is rest for about an hour will be scheduled are written down we insert a tube down into the stomach numbed / going to be numbed we ask you to lie on a couch on your left side facing the wall 1 can 2 may 3 can 4 may Unit 6 5 can 6 can, may 7 may 8 can could try get away could try to get away / could try getting away canto-try can try should like to try might like to try could for example took up could for example take up shouldn't to overdo shouldn't overdo ought be ought to be mightlike.try might like to try You ought to try to eat lean meat where possible."
+            "text": "The syringe is inserted into the training manikin just here. The / A nurse examines the patient first. to be taken you will be given / we'll give you afterwards is rest for about an hour will be scheduled are written down we insert a tube down into the stomach numbed / going to be numbed we ask you to lie on a couch on your left side facing the wall 1 can 2 may 3 can 4 may 5 can 6 can, may 7 may 8 can could try get away could try to get away / could try getting away canto-try can try should like to try might like to try could for example took up could for example take up shouldn't to overdo shouldn't overdo ought be ought to be mightlike.try might like to try You ought to try to eat lean meat where possible."
           },
           {
             "type": "paragraph",
@@ -8961,7 +8945,7 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "You shouldn't fry food. You should steam or bake it. Unit 5 take ... in wrote out got into cuts ... down get up looked at pointed out was taken out Unit 7"
+            "text": "You shouldn't fry food. You should steam or bake it. take ... in wrote out got into cuts ... down get up looked at pointed out was taken out"
           }
         ],
         "summary": [
@@ -9078,15 +9062,15 @@ window.BOOK_CONTENT = [
           },
           {
             "type": "paragraph",
-            "text": "had finished / finished had gone was had treated sectioned had turned moved felt would be doesn't go were will probably admit did 4 1,368 Unit 8 found hadn't done was v/ (had learnt is also possible) Unit 10 were would prepare needed is will keep to have working waiting to move you, me, about, your you, are, at, do me, more, about about, your, are Can (Could), the (this), more did, the (your) Describe, for you, me, a, about, your your, about what, way to follow stay seeing surrounding I didn't enjoy visiting my husband in the hospice Andy would rather be able to return to work Would you prefer to do something different this evening?"
+            "text": "had finished / finished had gone was had treated sectioned had turned moved felt would be doesn't go were will probably admit did 4 1,368 found hadn't done was v/ (had learnt is also possible) were would prepare needed is will keep to have working waiting to move you, me, about, your you, are, at, do me, more, about about, your, are Can (Could), the (this), more did, the (your) Describe, for you, me, a, about, your your, about what, way to follow stay seeing surrounding I didn't enjoy visiting my husband in the hospice Andy would rather be able to return to work Would you prefer to do something different this evening?"
           },
           {
             "type": "paragraph",
-            "text": "Would you prefer to do something physical I can't stand seeing my partner Marina dislikes travelling to work every day she'd love to be at home at the moment I like to work on the early shift Unit 11 Unit 9 Would you mind if had contacted had brought didn't have to borrowed allowed were didn't need to went could do had followed I can see you are busy, but Is it 0K if Excuse me, (but) could"
+            "text": "Would you prefer to do something physical I can't stand seeing my partner Marina dislikes travelling to work every day she'd love to be at home at the moment I like to work on the early shift Would you mind if had contacted had brought didn't have to borrowed allowed were didn't need to went could do had followed I can see you are busy, but Is it 0K if Excuse me, (but) could"
           },
           {
             "type": "paragraph",
-            "text": "5 Do you think I could possibly 6 1'm sorry to disturb you, but could 7 Would you mind if 8 Would you like me to Unit 12 I'll finish at 5 p.m. Can I change the appointment?",
+            "text": "5 Do you think I could possibly 6 1'm sorry to disturb you, but could 7 Would you mind if 8 Would you like me to I'll finish at 5 p.m. Can I change the appointment?",
             "pageRef": "Trang 110"
           },
           {

@@ -558,6 +558,49 @@ async function run() {
     const tgOrderPaid = await db.prepare('SELECT * FROM app_orders WHERE id = ?').get(tgOrder.id);
     assert.strictEqual(tgOrderPaid.status, 'paid');
 
+    console.log('12. Kiểm tra dữ liệu BOOK_CHAPTERS & render thực tế của 3 app Tiếng Anh Y khoa...');
+    const enExpect = [
+      ['medical-english-gross-baumgart', 10],
+      ['oxford-english-medicine-1-mccarter', 15],
+      ['test-your-vocabulary-medicine-collin', 11]
+    ];
+    for (const [slug, expectedCh] of enExpect) {
+      const enHtml = await (await req(comboJar, `/apps/${slug}/index.html`)).text();
+      assert.ok(enHtml.includes('window.BOOK_CHAPTERS'), `${slug}: index.html thiếu window.BOOK_CHAPTERS`);
+
+      const fullJs = await (await req(comboJar, `/apps/${slug}/data/book_content.js`)).text();
+      const fullCtx = { window: {} };
+      vm.runInNewContext(fullJs, fullCtx, { timeout: 5000 });
+      assert.ok(Array.isArray(fullCtx.window.BOOK_CHAPTERS), `${slug}: full BOOK_CHAPTERS không phải mảng`);
+      assert.strictEqual(fullCtx.window.BOOK_CHAPTERS.length, expectedCh, `${slug}: sai số chương`);
+      assert.ok((fullCtx.window.BOOK_CHAPTERS[0].sections[0].blocks || []).length >= 5, `${slug}: bài 1 quá ít blocks`);
+      let totalTxt = 0;
+      for (const ch of fullCtx.window.BOOK_CHAPTERS) {
+        for (const sec of (ch.sections || [])) {
+          for (const b of (sec.blocks || [])) {
+            totalTxt += String(b.text || b.en || '').length;
+          }
+        }
+      }
+      assert.ok(totalTxt > 60000, `${slug}: tổng chữ quá thấp (${totalTxt})`);
+
+      const prevJs = await (await req(null, `/apps/${slug}/data/book_content.js`)).text();
+      const prevCtx = { window: {} };
+      vm.runInNewContext(prevJs, prevCtx, { timeout: 5000 });
+      assert.ok(Array.isArray(prevCtx.window.BOOK_CHAPTERS), `${slug}: preview BOOK_CHAPTERS không phải mảng`);
+      assert.strictEqual(prevCtx.window.BOOK_CHAPTERS.length, expectedCh, `${slug}: preview sai số chương`);
+      assert.ok(!prevCtx.window.BOOK_CHAPTERS[0].__locked, `${slug}: chương 1 không được phép bị khóa`);
+      assert.strictEqual(prevCtx.window.BOOK_CHAPTERS[expectedCh - 1].__locked, true, `${slug}: chương cuối phải bị khóa ở chế độ học thử`);
+    }
+
+    const appsDir = path.join(__dirname, '..', 'public', 'apps');
+    for (const dirName of fs.readdirSync(appsDir)) {
+      const bcFile = path.join(appsDir, dirName, 'data', 'book_content.js');
+      if (!fs.existsSync(bcFile)) continue;
+      const head = fs.readFileSync(bcFile, 'utf8').slice(0, 120);
+      assert.ok(head.includes('window.BOOK_CHAPTERS'), `${dirName}/data/book_content.js phải dùng window.BOOK_CHAPTERS`);
+    }
+
     console.log('\n✅ TẤT CẢ KIỂM THỬ TỰ ĐỘNG ĐÃ ĐẠT 100%!');
   } finally {
     server.close();

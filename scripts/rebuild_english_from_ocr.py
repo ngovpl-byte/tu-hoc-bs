@@ -136,6 +136,14 @@ def merge_ocr_lines_to_paragraphs(lines, page_num: int):
         # Skip isolated page numbers or single-char OCR noise
         if re.fullmatch(r"\d{1,3}", s) or len(s) <= 1:
             continue
+        # Skip repetitive PDF running headers/footers
+        if (
+            re.match(r"^(?:\d{1,3}\s+)?[1IJl]\s+The\s+P[ao]rts\s+of\s+the\s+Body\b.*", s)
+            or re.match(r"^\d[\d\s]{0,3}\s+\d+\.\d+\s+[A-Z].{5,90}$", s)
+            or re.match(r"^(?:\d{1,3}\s+)?Unit\s*\d{1,2}(?:\s+\d{1,3})?$", s)
+            or re.match(r"^(?:\d{1,3}\s+)?Photocopiable\s*.*Oxford.*Press.*$", s, re.I)
+        ):
+            continue
         cleaned.append(s)
 
     if not cleaned:
@@ -190,7 +198,7 @@ def merge_ocr_lines_to_paragraphs(lines, page_num: int):
 def load_book_content(slug: str):
     p = os.path.join(APPS, slug, "data", "book_content.js")
     s = subprocess.check_output(
-        ["git", "-C", r"e:\kiem tien\tu-hoc-bs", "show", f"HEAD:public/apps/{slug}/data/book_content.js"],
+        ["git", "-C", r"e:\kiem tien\tu-hoc-bs", "show", f"f4e1b17:public/apps/{slug}/data/book_content.js"],
         text=True,
         encoding="utf-8",
     )
@@ -316,7 +324,7 @@ def rebuild_book(slug: str):
                 elif b.get("type") == "bilingual":
                     total_chars += len(b.get("en", "")) + len(b.get("vi", ""))
 
-    out_js = "window.BOOK_CONTENT = " + json.dumps(chapters, ensure_ascii=False, indent=2) + ";\n"
+    out_js = "window.BOOK_CHAPTERS = " + json.dumps(chapters, ensure_ascii=False, indent=2) + ";\n"
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(out_js)
 

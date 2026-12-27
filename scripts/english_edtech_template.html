@@ -374,7 +374,9 @@
 <script>
 (function () {
   const META = window.BOOK_META || {};
-  const CHAPTERS = Array.isArray(window.BOOK_CHAPTERS) ? window.BOOK_CHAPTERS : [];
+  const CHAPTERS = Array.isArray(window.BOOK_CHAPTERS)
+    ? window.BOOK_CHAPTERS
+    : (Array.isArray(window.BOOK_CONTENT) ? window.BOOK_CONTENT : []);
   const MCQS = Array.isArray(window.MCQ_DATA) ? window.MCQ_DATA : [];
   const STORE_KEY = (META.storageKey || "thbs_en_reader_v1") + "_edtech";
 
@@ -577,10 +579,13 @@
   }
 
   function renderLesson(searchQuery) {
+    if (!CHAPTERS.length) return;
+    if (state.curChIdx < 0 || state.curChIdx >= CHAPTERS.length) state.curChIdx = 0;
     const ch = CHAPTERS[state.curChIdx];
     if (!ch) return;
     const secs = ch.sections || [];
-    const sec = secs[state.curSecIdx] || secs[0];
+    if (state.curSecIdx < 0 || state.curSecIdx >= secs.length) state.curSecIdx = 0;
+    const sec = secs[state.curSecIdx];
     if (!sec) return;
     const lkey = `${ch.id || state.curChIdx}::${sec.id || state.curSecIdx}`;
 
