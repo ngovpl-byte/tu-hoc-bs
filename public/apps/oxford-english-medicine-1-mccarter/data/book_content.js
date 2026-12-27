@@ -3,602 +3,561 @@ window.BOOK_CHAPTERS = [
     "id": "1",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
     "title": "Unit 1: Khai thác Triệu chứng (Presenting Complaints)",
-    "pageRange": "PDF tr.4–10",
+    "pageRange": "PDF tr.7–11",
     "sections": [
       {
         "id": "u1_s1",
-        "title": "Unit 1: Khai thác Triệu chứng (Presenting Complaints) — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.4–10",
+        "title": "1.1 Bối cảnh Lâm sàng & Khai thác Lý do Khám (Background & Check up)",
+        "pageRange": "PDF tr.7–8",
         "blocks": [
           {
             "type": "callout",
             "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 1: Khai thác Triệu chứng (Presenting Complaints) — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "title": "Mục tiêu giao tiếp lâm sàng — Unit 1",
+            "text": "80% chẩn đoán đến từ khai thác bệnh sử (history-taking). Bác sĩ Việt Nam cần kết hợp câu hỏi lịch sự gián tiếp (Can you tell me...?) với câu hỏi ngắn trực tiếp để tạo sự tin cậy, đồng thời áp dụng quy tắc SOCRATES khi hỏi về đau."
           },
           {
-            "type": "paragraph",
-            "text": "Introduction p.+ — Background, teachlng noter, tlps, and addltional actlvltler — 1 Presenting complaints p.o — 2 Working in general practice p.rr — 3 f nstructions and procedures p.LT — 4 Explaining and reassuring p.zl — 5 Dealing with medication p.zs — 5 Lifestyle p.r+ — 7 Parents and young children p.+r — 8 Communication p.+a — 9 Working in psychiatry p.so — 10 Terminal illness and dying p.oz — 11 Working in a team p.oa — 12 Diversity at work p.z+",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Patients are vulnerable when they come into contact with medical professionals, so when taking a history doctors and nurses need to learn to ask questions in a way that instils confidence in patients and elicits accurate information.",
+            "vi": "Người bệnh thường ở trong tâm thế dễ tổn thương khi tiếp xúc với nhân viên y tế; vì vậy khi khai thác bệnh sử, bác sĩ và điều dưỡng cần đặt câu hỏi theo cách tạo dựng niềm tin và thu thập được thông tin chính xác.",
+            "highlights": [
+              "vulnerable",
+              "taking a history",
+              "instils confidence",
+              "elicits"
+            ],
+            "vocab": [
+              {
+                "term": "presenting complaint (PC)",
+                "ipa": "/prɪˈzentɪŋ kəmˈpleɪnt/",
+                "meaning": "lý do đến khám / triệu chứng chính"
+              },
+              {
+                "term": "take a history",
+                "ipa": "/teɪk ə ˈhɪstri/",
+                "meaning": "khai thác bệnh sử"
+              },
+              {
+                "term": "instil confidence",
+                "ipa": "/ɪnˈstɪl ˈkɒnfɪdəns/",
+                "meaning": "tạo sự tin cậy"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Grammar terts and communicatlon actMties Instructions for communication activities p.ao — 1 Presenting complaints p.az — 2 Working in general practice p.a+ — 3 Instructions and procedures p.s6 — i I — 4 Explaining and reassuring p.aa — 5 Dealing with medication p.so — 5 Lifestyle p.sz — Grammartests key p.roo r — 7 Parents and young children p.sa — 8 Communication p.ee — 9 Working in psychiatry p.e8 — 10 Terminal illness and dying p.roo — 11 Working in a team p.roz — 12 Diversity at work p.ro+ — Symbols and abbreviations p.rro — 4lntroduction — lntroduction",
-            "highlights": []
+            "type": "bilingual",
+            "en": "It is said that 80 per cent of the diagnosis comes from taking the case history and the other 20 per cent from investigations. In a patient-centred approach, all care revolves around the patient as an individual, not as a hospital number.",
+            "vi": "80% chẩn đoán đến từ việc hỏi bệnh sử và 20% còn lại từ các xét nghiệm cận lâm sàng. Theo hướng tiếp cận lấy người bệnh làm trung tâm (patient-centred), mọi hoạt động chăm sóc xoay quanh từng cá nhân người bệnh chứ không xem họ như một mã số hồ sơ.",
+            "highlights": [
+              "patient-centred approach",
+              "investigations",
+              "case history"
+            ],
+            "vocab": [
+              {
+                "term": "patient-centred",
+                "ipa": "/ˈpeɪʃənt ˈsentəd/",
+                "meaning": "lấy người bệnh làm trung tâm"
+              },
+              {
+                "term": "investigation",
+                "ipa": "/ɪnˌvestɪˈɡeɪʃn/",
+                "meaning": "xét nghiệm / thăm dò cận lâm sàng"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Medicine is aimed at preparing trained and trainee doctors, and trained nurses, who intend to get a job in medicine. It presents them with English from a wide variety of medical fields and situations, develops their communication skills, and provides them with background in major medical and care concepts. This Teacher's Book assumes that a teacher of English for medicine is unlikelyto be a doctor, and information is given throughout to help with medical terminology. Check up",
-            "highlights": []
+            "type": "heading",
+            "text": "Hỏi lý do khám & Quy tắc SOCRATES"
           },
           {
-            "type": "paragraph",
-            "text": "This is designed as a warm-up activity to the unit. It usually consists of a number of pictures and often introduces key vocabulary or concepts. It should be used to get students to focus on the topic. It's myjob",
-            "highlights": []
+            "type": "table",
+            "title": "Các mẫu câu hỏi lý do đến khám (Presenting Complaint) & Bộ câu hỏi đau SOCRATES",
+            "headers": [
+              "Kỹ năng / Chữ viết tắt",
+              "Mẫu câu tiếng Anh chuẩn",
+              "Nghĩa & Lưu ý lâm sàng"
+            ],
+            "rows": [
+              [
+                "Mở đầu hỏi PC",
+                "What's brought you here? / What seems to be bothering you?",
+                "Điều gì đưa anh/chị đến khám? / Anh/chị đang khó chịu ở đâu?"
+              ],
+              [
+                "S — Site",
+                "Where do you get the pain?",
+                "Vị trí đau: Bác/anh/chị bị đau ở vùng nào?"
+              ],
+              [
+                "O — Onset",
+                "When did it start? / Is there anything which brings it on?",
+                "Khởi phát: Cơn đau bắt đầu khi nào? Có yếu tố nào khởi phát không?"
+              ],
+              [
+                "C — Character",
+                "Can you tell me what the pain is like? / Can you describe the pain?",
+                "Tính chất đau: Cơn đau như thế nào (âm ỉ, dữ dội, nhói, bỏng rát)?"
+              ],
+              [
+                "R — Radiation",
+                "Does the pain spread anywhere else?",
+                "Hướng lan: Cơn đau có lan ra chỗ nào khác không?"
+              ],
+              [
+                "A — Associations",
+                "Is there anything else associated with the pain?",
+                "Triệu chứng kèm theo: Có triệu chứng nào đi kèm (buồn nôn, vã mồ hôi)?"
+              ],
+              [
+                "T — Timing",
+                "How long have you had the pain? / Is the pain constant?",
+                "Thời gian & nhịp điệu: Đau bao lâu rồi? Đau liên tục hay từng cơn?"
+              ],
+              [
+                "E — Exacerbating / Alleviating",
+                "Is there anything which makes it worse / better?",
+                "Yếu tố tăng/giảm: Có gì làm cơn đau nặng hơn hoặc đỡ hơn không?"
+              ],
+              [
+                "S — Severity",
+                "Does it wake you up at night? / How bad is it compared to the worst pain?",
+                "Mức độ nặng: Đau có làm thức giấc ban đêm không? (Lưu ý tính chủ quan theo tuổi/văn hóa)."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "These occur regularly and are all based on authentic interviews and sources. They are designed to be of interest to the students as they stand with only minimal tasks. Students wiII read about a variety of people in different medical environments and gain insight into the skills required.",
-            "highlights": []
+            "type": "callout",
+            "variant": "tip",
+            "title": "Mẹo thực hành Check up & Personal Details (PDF tr.7–8)",
+            "text": "Khi ghi nhận thông tin hành chính (Listening 1: họ tên, ngày nhập viện, số hồ sơ, ngày sinh, điện thoại, tình trạng hôn nhân, nghề nghiệp, tên bác sĩ gia đình GP), hãy bắt đầu bằng câu hỏi mềm ('Can you tell me your family name?'), xen kẽ câu hỏi ngắn ('And your date of birth?') để vừa lịch sự vừa không mất tự nhiên. Ghi chép sai thông tin hành chính có thể dẫn đến nhầm lẫn điều trị hoặc phẫu thuật sai."
           },
           {
-            "type": "paragraph",
-            "text": "Generalfocus questions for'It's my job'are:What doyou thinh his / her job involves? What skills and experience does he / she need? Wouldyoulike to do it?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "As an ongoing project, encourage the class to build up a portfolio of other'lt's my job'features. For example, if students have contact with someone who is fully qualified and works in medicine, they can write their own 'lt's my job'article or interview, with photos. Patient care",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Increasingly in medicine, it is not enough to have technical skills, qualifications, and knowledge of the field. Doctors and nurses must also be skilled communicators - not only with fellow care professionals, but with patients and their family and friends - often about difficult or sensitive matters. They also need to be able to convey instructions to patients in a sympathetic but clearway, which can be extremely demanding. The Patient care feature gives students practice in these important'soft skills'. Top margin",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This top part ofthe page contains facts, statistics, and quotes. These are optional extras and can be used to add variety and interest to your lessons, or provide additional material for strong students who are'fast finishers'. Ways of exploitation include asking whether your students are surprised by the facts and statistics, or whether they agree, disagree, or can identify with the quotes.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "There are also definitions for difficult words or phrases which are important to understand a text which appears on the same page. Vocabulary",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students meet a large amount of vocabulary during the course.It is important to encourage good learning skills from the start, for example:",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* organizing vocabulary into word sets and word groups rather than simple alphabetical lists",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* understanding the context ofvocabulary and whether it is a key word needed for production or for comprehension",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "x checking and learning the pronunciation of a word or — phrase. [anguage spot",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This focuses on the grammar that is generated by the topic ofthe unit and concentrates on its practical application.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "If your students need revision after completing the Language spot, direct them to the Grammar reference, which provides a handy check.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "There is also one photocopiable Grammar test for each unit inthis Teacher's Resource Book. Listening, Reading, Speaking, Writing",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "These activities give realistic and communicative practice of language skills needed in medicine.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* In the listening activities students are exposed to situations related to medicine, including doctorpatient consultations, conversations with colleagues, and presentations. They also hear a variety ofEnglish accents, both native-speaker and non-native speaker.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "r In the reading sections students meet a variety of — medicine-based texts (see Reading bank).",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "r Inthe speaking sections,tryto ensure use of English",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "during activities, particularly those involving some discussion. Encourage this byteaching or revising anyfunctional language students may need. The photocopiable activities in this Teacher's Resource Book also provide additional, freer discussion activities. r Writing practice inthe units is designed as",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "consolidation and extension of the topic with structured, meaningful writing tasks. Pronunciation",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This practises aspects of pronunciation which are of maximum importance for intelllgibility.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "You can repeat the recordings in Pronunciation as often as you like until you and your students feel confident they have mastered a particular sound or feature. Project",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This encourages students to take an active role in the learning process, both in terms of their English language work andthe subject of medicine itself.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Projects can be set as homework assignments, but it is worth spending time in class preparing students for the task. Students are usuallyrequiredto use search engines such as www.google.com to find information, as well as websites dedicated to medical issues. Help can also be givenbybrainstorming some standard places where they can gather information. Checklist",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This allows students to check their own progress. You may want to get students to grade or assess how well they can perform each of the'Can do' statements, e. g.'easily','with difficulty', or'not at all'. They can also test each other in pairs, by giving examples from the trnit of each of the'Can do'statements. Keywords",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "These are the main items of medical vocabulary introduced inthe unit. A definition of each of these words appears in the Glossary. You should certainly check students' pronunciation, including the stress, of words Iikelyto be used orally. Introduction 5 — Usefulleference",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_82.jpg",
-            "src": "images/oxf_p_82.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 1: Khai thác Triệu chứng (Presenting Complaints) (PDF tr.82)",
-            "pageRef": "PDF tr.82"
+            "type": "bilingual",
+            "en": "Listening 1 Answer Key (Personal Details): 1 Karlson | 2 correct | 3 2 p.m. | 4 19733045 | 5 7953 | 6 correct | 7 correct | 8 Dr Jones. Check up 1 Key: 1a, 2b, 3c, 4d.",
+            "vi": "Đáp án đối chiếu thông tin hành chính (Listening 1): cần kiểm tra kỹ chính tả tên riêng (Karlson), giờ nhập viện (2 p.m.), mã số bệnh viện (19733045), số điện thoại/mã vùng (7953) và tên bác sĩ gia đình (Dr Jones).",
+            "highlights": [
+              "Karlson",
+              "Dr Jones"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 1: Khai thác Triệu chứng (Presenting Complaints).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "80% chẩn đoán dựa vào khai thác bệnh sử (history-taking); tiếp cận patient-centred đặt người bệnh làm trung tâm thay vì chỉ tập trung vào bệnh lý.",
+          "Kết hợp câu hỏi lịch sự gián tiếp (Can you tell me what...?) với câu hỏi ngắn trực tiếp khi hỏi thông tin cá nhân để đảm bảo chính xác và tạo thiện cảm.",
+          "Thuộc lòng bộ câu hỏi đau SOCRATES (Site, Onset, Character, Radiation, Associations, Timing, Exacerbating/Alleviating, Severity) để không bỏ sót triệu chứng."
         ],
         "quiz": [
           {
-            "id": "lq_1_0_0",
-            "question": "Trong bệnh án tiếng Anh, ký hiệu viết tắt 'C/O' (ví dụ: 'C/O chest pain') có nghĩa là gì?",
+            "id": "u1_q1",
+            "question": "Theo tài liệu Oxford Medicine 1, tỷ lệ đóng góp của việc khai thác bệnh sử (case history) vào chẩn đoán là bao nhiêu?",
             "options": [
-              "Complaining of (Than phiền về / Lý do khám)",
-              "Care of (Chăm sóc bởi)",
-              "Cardiac output (Cung lượng tim)",
-              "Clear of obstruction (Không tắc nghẽn)"
+              "Khoảng 80%",
+              "Khoảng 50%",
+              "Khoảng 30%",
+              "Khoảng 95%"
             ],
             "correctIndex": 0,
-            "explanation": "C/O là viết tắt chuẩn của 'complaining of', dùng để ghi nhận triệu chứng chính khiến bệnh nhân đến khám."
+            "explanation": "Sách nêu rõ khoảng 80% chẩn đoán đến từ khai thác bệnh sử (case history) và 20% còn lại từ xét nghiệm, thăm dò cận lâm sàng."
           },
           {
-            "id": "lq_1_0_1",
-            "question": "Tính từ tiếng Anh nào mô tả chính xác nhất cảm giác 'đau quặn từng cơn' thường gặp trong cơn đau quặn thận hoặc tắc ruột?",
+            "id": "u1_q2",
+            "question": "Trong bộ câu hỏi đau SOCRATES, chữ 'R' đại diện cho câu hỏi tiếng Anh nào?",
             "options": [
-              "Throbbing",
-              "Colicky",
-              "Burning",
-              "Dull"
+              "When did it start?",
+              "Does the pain spread anywhere else?",
+              "Is the pain constant?",
+              "Is there anything which makes it worse?"
             ],
             "correctIndex": 1,
-            "explanation": "'Colicky' (hoặc cramping) diễn tả cơn đau quặn lên từng đợt đặc trưng của co thắt cơ trơn tạng rỗng."
+            "explanation": "R = Radiation (Hướng lan): 'Does the pain spread anywhere else?' hỏi xem cơn đau có lan sang vị trí khác không."
           },
           {
-            "id": "lq_1_0_2",
-            "question": "Câu hỏi nào sử dụng thì tiếng Anh chính xác nhất để hỏi một triệu chứng bắt đầu từ tuần trước và vẫn còn đến hôm nay?",
+            "id": "u1_q3",
+            "question": "Cách hỏi nào sau đây vừa tự nhiên vừa lịch sự khi bắt đầu khai thác thông tin hành chính và lý do khám?",
             "options": [
-              "When have you had this cough?",
-              "Did you have this cough since last week?",
-              "How long have you had this cough?",
-              "Are you having this cough last week?"
+              "Give me your surname now.",
+              "Tell me your hospital number immediately.",
+              "Can you tell me what seems to be bothering you?",
+              "You must answer all these questions."
             ],
             "correctIndex": 2,
-            "explanation": "Present Perfect ('How long have you had...?') dùng cho tình trạng bắt đầu trong quá khứ và kéo dài đến hiện tại."
+            "explanation": "Mẫu câu 'Can you tell me what seems to be bothering you?' giúp người bệnh cảm thấy được lắng nghe và tôn trọng."
           }
         ]
       },
       {
         "id": "u1_s2",
-        "title": "Unit 1: Khai thác Triệu chứng (Presenting Complaints) — Bài 2",
-        "pageRange": "PDF tr.4–10",
+        "title": "1.2 Từ vựng Giải phẫu – Mô tả Đau, Phát âm & Thì Ngữ pháp",
+        "pageRange": "PDF tr.8–10",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 1: Khai thác Triệu chứng (Presenting Complaints) — Bài 2",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "rule",
+            "title": "Quy tắc Ngữ pháp & Giao tiếp cốt lõi — Unit 1",
+            "text": "1) Giao tiếp với bệnh nhân dùng từ thông thường (lay terms: tummy, gullet, kneecap) thay cho thuật ngữ chuyên môn (abdomen, oesophagus, patella). 2) Khai thác bệnh sử gần đây phối hợp 4 thì: Present Perfect Continuous (đã và đang kéo dài đến hiện tại), Present Continuous (đang diễn ra quanh thời điểm khám), Present Simple (thói quen/lặp lại), và Present Perfect (tính đến hiện tại)."
           },
           {
-            "type": "paragraph",
-            "text": "This section provides students with useful references to key medical handbooks where they canfind further information on the topics discussed in the unit. Reading bank",
-            "highlights": []
+            "type": "table",
+            "title": "Đối chiếu Thuật ngữ Giải phẫu (Medical Terms) & Ngôn ngữ Đời thường (Lay Terms)",
+            "headers": [
+              "Thuật ngữ Y khoa (Trọng âm)",
+              "Từ thông thường (Lay term)",
+              "Nghĩa tiếng Việt"
+            ],
+            "rows": [
+              [
+                "clavicle /ˈklævɪkl/",
+                "collar bone",
+                "xương đòn"
+              ],
+              [
+                "oesophagus /iːˈsɒfəɡəs/",
+                "gullet",
+                "thực quản"
+              ],
+              [
+                "sternum /ˈstɜːnəm/",
+                "breast bone",
+                "xương ức"
+              ],
+              [
+                "abdomen /ˈæbdəmən/",
+                "tummy / belly",
+                "bụng"
+              ],
+              [
+                "patella /pəˈtelə/",
+                "kneecap",
+                "xương bánh chè"
+              ],
+              [
+                "tibia /ˈtɪbiə/",
+                "shin bone",
+                "xương chày"
+              ],
+              [
+                "calcaneus /kælˈkeɪniəs/",
+                "heel bone",
+                "xương gót"
+              ],
+              [
+                "talus /ˈteɪləs/",
+                "ankle bone",
+                "xương sên / cổ chân"
+              ],
+              [
+                "umbilicus /ʌmˈbɪlɪkəs/ (US: /ˌʌmbɪˈlaɪkəs/)",
+                "navel / belly-button",
+                "rốn"
+              ],
+              [
+                "intestines /ɪnˈtestɪnz/",
+                "gut / bowels",
+                "ruột"
+              ],
+              [
+                "carpus /ˈkɑːpəs/",
+                "wrist (bone)",
+                "xương cổ tay"
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "This is in the middle of the book and gives specific skills practice in reading. The ability to read and understand texts in English has never been more important in medicine than it is today with the amount of written lnformation available on the internet, the majority of which is in English. The reading texts are accompanied by pre-reading tasks and comprehension questions. They can be used throughout the course, either in class, or as selfstudy or homework. There is also an Answer key in the Student's Book to encourage students to check their work. Speaking activities",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Describing pain & differential conditions: 1 tension headache | 2 sub-arachnoid haemorrhage | 3 acute pancreatitis | 4 appendicitis (or burst appendix) | 5 degenerative arthritis. Key tip: mild, severe, and very severe are subjective interpretations affected by age and culture.",
+            "vi": "Mô tả tính chất đau giúp định hướng chẩn đoán phân biệt: đau đầu căng thẳng (tension headache), xuất huyết dưới nhện (sub-arachnoid haemorrhage), viêm tụy cấp (acute pancreatitis), viêm ruột thừa (appendicitis) và thoái hóa khớp (degenerative arthritis). Lưu ý mức độ 'nhẹ' hay 'dữ dội' mang tính chủ quan, chịu ảnh hưởng bởi tuổi tác và văn hóa.",
+            "highlights": [
+              "sub-arachnoid haemorrhage",
+              "acute pancreatitis",
+              "subjective interpretations"
+            ],
+            "vocab": [
+              {
+                "term": "sub-arachnoid haemorrhage",
+                "ipa": "/ˌsʌbəˈræknɔɪd ˈhemərɪdʒ/",
+                "meaning": "xuất huyết dưới nhện"
+              },
+              {
+                "term": "acute pancreatitis",
+                "ipa": "/əˈkjuːt ˌpæŋkriəˈtaɪtɪs/",
+                "meaning": "viêm tụy cấp"
+              },
+              {
+                "term": "appendicitis",
+                "ipa": "/əˌpendəˈsaɪtɪs/",
+                "meaning": "viêm ruột thừa"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "This section contains one or more parts of the information gap activities from Speaking in the main units (see Speaking). Grammar reference",
-            "highlights": []
+            "type": "table",
+            "title": "Cách dùng 4 thì Hiện tại khi khai thác Bệnh sử gần đây (Language Spot)",
+            "headers": [
+              "Thì (Tense)",
+              "Ví dụ lâm sàng",
+              "Ý nghĩa & Ngữ cảnh"
+            ],
+            "rows": [
+              [
+                "Present Perfect Continuous",
+                "He has been having chest pain since Tuesday.",
+                "Nhấn mạnh triệu chứng bắt đầu trước đó và vẫn đang tiếp diễn quanh lúc khám."
+              ],
+              [
+                "Present Continuous",
+                "The pain is getting worse. / I'm not taking anything.",
+                "Nhấn mạnh diễn tiến đang xảy ra tại thời điểm hiện tại."
+              ],
+              [
+                "Present Perfect",
+                "The pain has eased a little.",
+                "Sự việc xảy ra trong quá khứ gần và có kết quả đến hiện tại."
+              ],
+              [
+                "Present Simple",
+                "Do you normally go to the gym? / Does the pain spread?",
+                "Hỏi về thói quen hoặc tính chất lặp đi lặp lại mỗi khi cơn đau xuất hiện."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "This can be used together with the Language spot, as a handy check or revision. It shows the form of a particular grammar point, briefly explains its use, and provides example sentences as well as indicating likely student errors. listening scripts",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This is a complete transcript of all the recordings. Direct students to it for checking answers after they have completed a Listening task, or allow weaker students to read it as they listen to a particular recording, perhaps for afinaltime. Glossary",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This is an alphabetical list of all the Key words. Each word is followed by the pronunciation in phonetic script, the part of speech, and a definition in English.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The section begins with a phonetic chart, with an example word from medicine to illustrate each of the sounds. Abbreviations",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "A list of common medical abbreviations is included at the end ofthis Teacher's Book for easy reference. 6 Unit 1 — Background",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Patients are vulnerable when they come into contact with medical professionals, so when taking a history doctors and nurses need to learn to ask questions in a way that instils confidence in patients and elicits accurate information.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The case history begins with the presenting complaint (PC) and the recent history. Doctors have different ways of asking about the PC and probably stick to one or two ofthese. The tenses that are used in the recent history relate primarily to the present and recent past: the Present Perfect Continuous, the Present Continuous, the Present Simple, the Present Perfect. The Past Simple also occurs, of course, as wlll other tenses. It is as important for doctors to be able to use these tenses effectively at a simple level as it is for doctors to be able to understand patients when they use them. Any misunderstanding can affect the doctor's or nurse's ability to make the correct diagnosis. You will therefore have to balance accuracy with fluency, encouraging the latter without sacrificing the former.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "It is said that 80 per cent of the diagnosis comes from taking the case history and the other 20 per cent from investigations and so on. So being able to ask simple polite questions using the word Can,beingable to ask about — Check up — x Tip — C/o = complaining of",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "personal details, and questions relating to pain are the basic tools of any doctor or nurse.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In a patient-centred approach to history-taking, which is increasinglythe focus of history-taking inthe UK and in many other countries, the patient is at the heart of the health care provision. AII care revolves around the patient, not the doctor. In this situation, taking a history is not just about asking the questions that a doctor or nurse feels they have to ask, but about relating the history to each patient as an individual, not as a hospital number. As your students go through this book, they will learn the skills to be abie to become more patient-centred.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "As the first step in helping your doctors and nurses to become more aware of the patient and of their own behaviour in the patient's eyes, a basic analysis of body language is introduced.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2007) and refer your students to the same pages. The handbooks are very accessible and useful source books for you and your students.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Useful reference: Oxford Handbook of Clinical Medicine, 7th edition, Longmore et aL",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Before students do the matching task in l, ask them to describe what is happening in each picture and to compare the scenes with similar situations in their own countries.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to brainstorm answers to 2 in pairs or groups (e.g. inaccurate information could lead to giving the wrong treatment, performing the wrong operation, etc.). Collate the information on the board. Encourage students to give at least one reason for each answer. Follow on with an open class discussion for 3. Set a time limit. OF la2 b3 cl d4 — listening I Personaldetails",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Q for I and 2, ask students to look at the chart before listening and decide what possible mistakes could be made. Let them listen again to check their answers.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "El ldditional activity Ask students to ask you questions using gentle questions and / or a mixture of gentle and shorter questions as inthe conversation in Iistening 1. Make the names / numbers simple or difficult according to the level ofyour students. Ask them to write dovun the details and then compare them with a partner before you check the answers with the whole ciass. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Look at the Listen ing script to see which type ofquestions the doctor asked.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Experiencewilltellthe students howto mix the more gentle and short questions. A'safe' way is to start with the more gentle o uestions a nd then mix What... ? a nd short questions, ending with gentle Can.../ But it alldepends on the individual!",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "El Additionalactivity With the whole class, allow the students a chance to take a history from you. Start with a volunteer and then choose another student to follow on — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Your students will need to be able to use the q uestions relating to pai n freq uently a nd accurately. To hel p them remem ber, refer them to the mnemonic SOCRATES: site, onset, cha racter, radiation, associations, timing, exacerbating and alleviating factors, severity. Ask them to work i n pairs and do the following exercise or do it with the whole class. Say the letter 5 or'site' a nd ask students to give you the a ppropriate question as quickly as possible. Try it again as a warmer in the next lesson and then several lessons later. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Encourage students to learn two orthree questions initially for the presenting complaint (PC) sothattheydo not mix them and make mistakes.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity You can use a skeleton and attachthe nontechnical names for the various parts of the body, e.g. the ribs, the skuil, the elbow, etc. byway of follow-up. Or ask students to draw an outline of the body and write the names against each part they know in pairs and then compare with other students. From this, make a master diagram labelled with the various parts of the bodv. Presenting complaints 7",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* For 3, ask students to look at the Listening script on page 132. Make sure they write the answers down as they wlll use them inlanguage Spot l. You can get them to use the headings on the chart to ask each other questions, using fictitious details if thev wish. 3 2 p.m. 4 19733045 O? | 1 Karlson — 2 correct 5 7953 6 correct 7 correct 8 DrJones — Language spot Asking short and gentle questions",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do l-l in pairs. Set a time limit of 10 mlnutes for f, and encourage any early finishers to do it again. O'r I Possibleanswers",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Canyoutell me: your family name /whatyourfamily name is? your first name(s) / what your first name is? your address /whatyour address is? when you were admitted? the dateyou were admitted? your hospital number / whatyour hospital number is? your date of birth / what your date of birth is? your telephone number / whatyour telephone number is? whetheryou are married or single? your job /whatyour job islwhatyou do for a living? the name of your CPlwhoyour GP is? 2 a Where dolou getthe pain? b Does the pain spread anywhere else? c Does itwakeyou up at night? d Con you tell me whatthe pain is like? e Can you desoibethe pain for me? f Howlong haveyou hadthe pain? g ls there anything which makes itworse / better? h When did it start? i ls there anything which brings it on? j lsthe pain constant?",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Word stress in medical terms: Group 1 (stress on 1st syllable): sternum, talus, carpus. Group 2 (stress on 1st syllable, 3-syllable): clavicle, abdomen, tibia. Group 3 (stress on 2nd syllable): patella, intestines. Group 4 (stress on 3rd/2nd): umbilicus, calcaneus, oesophagus.",
+            "vi": "Quy tắc trọng âm từ giải phẫu: nhóm 2 âm tiết nhấn âm 1 (sternum, talus, carpus); nhóm 3 âm tiết nhấn âm 1 (clavicle, abdomen, tibia); nhóm nhấn âm 2 (patella, intestines, umbilicus, calcaneus, oesophagus). Lưu ý phát âm Mỹ của umbilicus nhấn âm 3.",
+            "highlights": [
+              "clavicle",
+              "abdomen",
+              "umbilicus",
+              "oesophagus"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 1: Khai thác Triệu chứng (Presenting Complaints).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Phân biệt rõ cặp từ chuyên môn – đời thường (clavicle/collar bone, patella/kneecap, oesophagus/gullet, umbilicus/navel) để giải thích cho bệnh nhân dễ hiểu.",
+          "Đánh giá mức độ đau cần hỏi đối chiếu ('so với cơn đau tệ nhất anh/chị từng trải qua') vì cảm nhận đau phụ thuộc tuổi và văn hóa.",
+          "Sử dụng đúng Present Perfect Continuous cho triệu chứng kéo dài đến hiện tại và Present Simple cho tính chất lặp lại của cơn đau."
         ],
         "quiz": [
           {
-            "id": "lq_1_1_0",
-            "question": "Câu hỏi nào sử dụng thì tiếng Anh chính xác nhất để hỏi một triệu chứng bắt đầu từ tuần trước và vẫn còn đến hôm nay?",
+            "id": "u1_q4",
+            "question": "Từ thông thường (lay term) tương ứng với 'patella' khi nói chuyện với bệnh nhân là gì?",
             "options": [
-              "When have you had this cough?",
-              "Did you have this cough since last week?",
-              "How long have you had this cough?",
-              "Are you having this cough last week?"
-            ],
-            "correctIndex": 2,
-            "explanation": "Present Perfect ('How long have you had...?') dùng cho tình trạng bắt đầu trong quá khứ và kéo dài đến hiện tại."
-          },
-          {
-            "id": "lq_1_1_1",
-            "question": "Để khai thác hướng lan (radiation) của cơn đau với bệnh nhân bằng ngôn ngữ tự nhiên, bác sĩ nên hỏi câu nào?",
-            "options": [
-              "What is your occupation?",
-              "Are you allergic to penicillin?",
-              "When did you last eat?",
-              "Does the pain go anywhere else?"
+              "Collar bone",
+              "Breast bone",
+              "Shin bone",
+              "Kneecap"
             ],
             "correctIndex": 3,
-            "explanation": "'Does the pain go anywhere else?' là cách hỏi bình dân, tự nhiên để xác định hướng lan của cơn đau."
+            "explanation": "Patella là xương bánh chè, từ thông thường là kneecap (collar bone = clavicle, shin bone = tibia, breast bone = sternum)."
           },
           {
-            "id": "lq_1_1_2",
-            "question": "Trong bệnh án tiếng Anh, ký hiệu viết tắt 'C/O' (ví dụ: 'C/O chest pain') có nghĩa là gì?",
+            "id": "u1_q5",
+            "question": "Thì nào nhấn mạnh triệu chứng đã bắt đầu trước lúc khám và vẫn đang tiếp diễn quanh thời điểm hiện tại?",
             "options": [
-              "Complaining of (Than phiền về / Lý do khám)",
-              "Care of (Chăm sóc bởi)",
-              "Cardiac output (Cung lượng tim)",
-              "Clear of obstruction (Không tắc nghẽn)"
+              "Present Perfect Continuous",
+              "Present Simple",
+              "Past Simple",
+              "Future Simple"
             ],
             "correctIndex": 0,
-            "explanation": "C/O là viết tắt chuẩn của 'complaining of', dùng để ghi nhận triệu chứng chính khiến bệnh nhân đến khám."
+            "explanation": "Present Perfect Continuous (ví dụ: 'has been having', 'have been lying') nhấn mạnh hành động kéo dài từ quá khứ gần đến quanh thời điểm khám."
+          },
+          {
+            "id": "u1_q6",
+            "question": "Trong giao tiếp giải phẫu, 'gullet' là cách gọi thông thường của cơ quan nào?",
+            "options": [
+              "Intestines (ruột)",
+              "Oesophagus (thực quản)",
+              "Abdomen (bụng)",
+              "Carpus (cổ tay)"
+            ],
+            "correctIndex": 1,
+            "explanation": "Gullet là từ đời thường chỉ thực quản (oesophagus)."
           }
         ]
       },
       {
         "id": "u1_s3",
-        "title": "Unit 1: Khai thác Triệu chứng (Presenting Complaints) — Bài 3",
-        "pageRange": "PDF tr.4–10",
+        "title": "1.3 Thực hành Cấp cứu, Chữ viết tắt & Viết Bệnh án (Case Report)",
+        "pageRange": "PDF tr.9–11",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 1: Khai thác Triệu chứng (Presenting Complaints) — Bài 3",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "tip",
+            "title": "Trọng tâm thực hành (It's my job, Listening 3 & Writing)",
+            "text": "Trong cấp cứu, nhân viên tiếp nhận (triage nurse, receptionist) đóng vai trò sống còn khi xác minh danh tính và người liên hệ khẩn cấp (next of kin). Khi viết bệnh án (case report), bác sĩ chuyển sang dùng Past Simple để tường thuật diễn biến nhập viện, thăm khám và điều trị."
           },
           {
-            "type": "paragraph",
-            "text": "k Hoveyou hadthe pain before? t 1f 2h 3c(d/e) 4i sb 6dande 7g 8a 9k 10j — Listening 2 Presenting Gomplaints",
-            "highlights": []
+            "type": "bilingual",
+            "en": "It's my job (Triage & Reception): Their work (triage nurses, receptionists) is vital to the team. Next of kin for contact is taken in case of emergency. The potential for confusion is great unless the data that are taken are accurate; information is checked to confirm patients' identity.",
+            "vi": "Vai trò phân loại và tiếp nhận (It's my job): Công việc của điều dưỡng phân loại và nhân viên tiếp đón vô cùng thiết yếu. Thông tin người thân liên hệ khẩn cấp (next of kin) luôn được ghi nhận, và dữ liệu phải được kiểm tra chính xác để xác nhận danh tính người bệnh, tránh nhầm lẫn.",
+            "highlights": [
+              "triage nurses",
+              "next of kin",
+              "confirm their identity"
+            ],
+            "vocab": [
+              {
+                "term": "triage nurse",
+                "ipa": "/ˈtriːɑːʒ nɜːs/",
+                "meaning": "điều dưỡng phân loại cấp cứu"
+              },
+              {
+                "term": "next of kin",
+                "ipa": "/ˌnekst əv ˈkɪn/",
+                "meaning": "người thân liên hệ khẩn cấp"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "O Students give their orrrm answers to l, then complete 2-6. PIay the recording as necessary. O'r 21f 2a 3d 4e 59 6b 7c 8h",
-            "highlights": []
+            "type": "table",
+            "title": "Chữ viết tắt Khám Lâm sàng cơ bản (Listening 3)",
+            "headers": [
+              "Viết tắt",
+              "Tiếng Anh đầy đủ",
+              "Nghĩa tiếng Việt"
+            ],
+            "rows": [
+              [
+                "c/o",
+                "complaining of",
+                "than phiền / lý do vào viện"
+              ],
+              [
+                "O/E",
+                "on examination",
+                "khi thăm khám"
+              ],
+              [
+                "BP",
+                "blood pressure",
+                "huyết áp"
+              ],
+              [
+                "mmHg",
+                "millimetres of mercury",
+                "milimét thủy ngân"
+              ],
+              [
+                "100/min",
+                "100 beats per minute",
+                "100 nhịp/phút (mạch)"
+              ],
+              [
+                "JVP",
+                "jugular venous pressure",
+                "áp lực tĩnh mạch cảnh"
+              ],
+              [
+                "CVS",
+                "cardiovascular system",
+                "hệ tim mạch"
+              ],
+              [
+                "CNS",
+                "central nervous system",
+                "hệ thần kinh trung ương"
+              ],
+              [
+                "NAD",
+                "no abnormality detected",
+                "chưa phát hiện bất thường"
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "3 1 What's broughtyou here? 2 Can you tell mewhat seemsto be botheringyou? 3 Whatcanwedoforyou? I Possibleanswers",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Culture Project — The Calgary-Cambridge Method: It is a patient-centred approach to communicating. It teaches tools such as asking open questions, dealing with patients' concerns and expectations, and non-verbal communication such as body language.",
+            "vi": "Mô hình giao tiếp Calgary-Cambridge: Đây là phương pháp giao tiếp lấy người bệnh làm trung tâm, trang bị các công cụ như đặt câu hỏi mở, giải quyết mối lo lắng và kỳ vọng của bệnh nhân, cũng như nhận diện ngôn ngữ cơ thể (non-verbal communication).",
+            "highlights": [
+              "Calgary-Cambridge method",
+              "open questions",
+              "body language"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "What seems to be troublingyou? What's troublingyou? What bringsyou here? What's the problem? What's the matter? What can I doforyou? 51e 2i 39 4k 5d — x Tip",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Writing — Case Report Key: 1 presented | 2 was | 3 radiated | 4 had | 5 smoked | 6 was | 7 worked. Sample summary: On examination, he was sweaty, but no abnormalities were found in the cardiovascular or respiratory systems. His BP was 138/82 and pulse rate was 110/min regular. He was given analgesia and streptokinase intravenously and his beta blockers were continued. His pain settled and after two days he began to mobilize.",
+            "vi": "Mẫu viết Bệnh án (Case Report): Dùng thì Quá khứ đơn (Past Simple) xuyên suốt để mô tả triệu chứng nhập viện (presented, radiated), tiền sử (smoked, worked), thăm khám (was sweaty, no abnormalities were found), xử trí (was given analgesia and streptokinase IV) và diễn tiến hồi phục (pain settled, began to mobilize).",
+            "highlights": [
+              "presented",
+              "radiated",
+              "analgesia",
+              "streptokinase",
+              "mobilize"
+            ],
+            "vocab": [
+              {
+                "term": "radiate",
+                "ipa": "/ˈreɪdieɪt/",
+                "meaning": "lan (cơn đau)"
+              },
+              {
+                "term": "analgesia",
+                "ipa": "/ˌænəlˈdʒiːziə/",
+                "meaning": "thuốc giảm đau"
+              },
+              {
+                "term": "mobilize",
+                "ipa": "/ˈməʊbəlaɪz/",
+                "meaning": "vận động trở lại"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Note American pronunciation and stress of u m bi I icu s : /,,rmbrl'arkas/.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "fl Additionalactivity Put students into groups and ask each group to choose one ofthe conditions in 1 and describe how they would differentiate between this condition and something similar. Get them to discuss each chosen condition in turn. Set a time Iimit, but allow the discussion to continue if it looks as if it is developing well. Try not to interfere, and use the discussion to build your knowledge, which wiII increase your confidence. Give feedback on points like pronunciation, tenses, question formation, and vocabulary. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Point out to st udents that, with rega rd to pain, what is considered mild by one person may be severe for a nother. There a re ma ny factors involved in assessing pain, such as age a nd cu ltu re; so mild, severe, and very seve re ate su bjective interpretations. i j — shin bone heel bone ankle (bone) — navel, belly-button gut, bowels wrist (bone)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 a collar bone b gullet c breast bone d tummy, belly — E f g h — k — Kneecap — Pronunciation Medical terms: word stress",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O ask students to complete I in pairs, then listen to check their answers. Followonwith3.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do 4 in pairs. The missing words are from t.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For 5, put students in groups of 3 or 4. Set a time limit of 10-15 minutes, but if the discussion is going well, allow it to continue. Make a list of points to correct or discuss at the end. When you have finished discussing any followup, do a quick check of pronunciation by pointing to parts of the body. w — Or | 1 sternum,talus,carpus 3 patella,intestines",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 clavicle, abdomen, tibia 4 umbilicus, calcaneus, oesophagus {a calcaneus d patella f carpus b abdomen e sternum g umbilicus c oesophagus — Vocabulary — Describing pain",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students may give more than one answer for | - the important thing is that they understand the correct meaning of the descriptive words. AIIow them to justify their choices.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Get students to do 2 in pairs and discuss how to differentiate between the",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "different types of pain. They can do this by asking as many pain related questions as possible or by encouraging patlents to talk about the pain following SOCRATES at the top of p.7. See also OHCM7, p.22. Asking about the site of the pain, the nature of the pain, and whether it spreads anywhere else are the most obvious ways to differentiate between types. Students remain in pairs for 3 and 4. Or | lc 2f 3e 49 5h 6d 7i 8a 9b 10j",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2V 3V 45 5V The possible conditions described could be: 1 tension headache 2 sub-arachnoid haemorrhage 3 acute pancreatitis 4 appendicitis (or burst appendix) 5 degenerative arthritis 4 Exampleanswer You can ask the patient to compare it to the worst pain he/she has ever had. 'lM — It's myjob",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* Ask students to discuss I in pairs, then read the text, and complete 2. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Set a time lim it of 15-20 m in utes for the Speaking exercise. Allow students to discuss freely without interfering and use the discussion to build your knowledge. Avoid a nswering q uestions at th is stage a nd collect items for feed back. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Use diagrams 1-4to help explain the tenses. Often the tenses overlap, but the key point is a change of emphasis. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Beforeyour students start, remind them of the mnemonic SOCRATES and the questions relating to the presenting complaint. Encourage them to introduce themselves clearly. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Encourage students to form discussion groups outside the class to discuss the exercises in the units and to do role-plays similarto the scenarios in the class or at work. lf you can, provide a place in the institution where they study. The meeting can either be informal and at anytime or formal at a particulartime each week.The students could rotate the responsibility for orga nization. Presenting complaints 9",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The highlytrained team ... Their work (the triage nurses, receptionists, etc.) is vitalto the ... next of kin for contact (is taken) in case of emergency. ... the potential for confusion is great unless the data that are taken are accurate ... information is checked to make sure it is correct and thatthe patients can confirm their identity. Otr 21 — z 3 45 — Listening 3 A presenting complaint",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O C\"t students to do I in pairs or small groups. For 2, ask them to write notes while listening to the recording and then compare them with a partner or in groups. Let them listen again to check their notes. They will need to keep these to refer to in the Speaking exercises.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or | 100/min l00beatsperminute BP blood pressure mm / Hg millimetres of mercury JVP jugular venous pressure CVS cardiovascular system NAD no abnormality detected O/E onexamination CNS central nervous svstem — Speaking — Get students to discuss l-4 freely in groups.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or Possible answers 2 angina 4 administration of aspirin and oxygen; pain relief 3 Angina or myocardial infarction — Language spot Tenses in the presentint complaint",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to match the statements and diagrams in l, then complete 2 with a partner.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I al b4 c'l d4 el f4 92 h2 i3 2 t has been having 2 Doyou normally go 3 has eased 4 have been lying 5 is getting / has been getting worse Look at the diagroms.The Present Continuous emphasizes that the action is still happening around the time of the presenting complaint.The Present Perfect Continuous emphasizes that it has been happening before and around the presenting complaint. 6 am nottaking 7 Has / Does the pain spread The Present Perfect relates to the time up to now ond covers the recent history.The Present Simple covers the recent history and asks about each time the pain happens.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Speaking Differential Keys: Case a (epigastric pain): acute pancreatitis, gastritis, duodenitis, peptic ulcer. Case b (RIF/abdominal pain): acute appendicitis, cholecystitis, gallstones, ureteric colic. Listening 3 / Speaking 2–4: angina or myocardial infarction; immediate management includes aspirin, oxygen, and pain relief.",
+            "vi": "Gợi ý chẩn đoán phân biệt phần Speaking: Ca (a) đau thượng vị: viêm tụy cấp, viêm dạ dày/tá tràng, loét dạ dày-tá tràng. Ca (b): viêm ruột thừa cấp, viêm túi mật, sỏi mật, cơn đau quặn niệu quản. Ca đau ngực Listening 3: đau thắt ngực hoặc nhồi máu cơ tim (xử trí ban đầu: aspirin, oxy, giảm đau).",
+            "highlights": [
+              "peptic ulcer",
+              "cholecystitis",
+              "ureteric colic",
+              "myocardial infarction"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 1: Khai thác Triệu chứng (Presenting Complaints).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Ghi nhớ các chữ viết tắt hồ sơ bệnh án chuẩn Anh (c/o, O/E, BP, JVP, CVS, CNS, NAD).",
+          "Mô hình Calgary-Cambridge nhấn mạnh xử lý nỗi lo của bệnh nhân và quan sát ngôn ngữ cơ thể (body language).",
+          "Khi viết Case Report, sử dụng Past Simple nhất quán cho bệnh sử, thăm khám thực thể, thuốc đã dùng và quá trình hồi phục."
         ],
         "quiz": [
           {
-            "id": "lq_1_2_0",
-            "question": "Trong bệnh án tiếng Anh, ký hiệu viết tắt 'C/O' (ví dụ: 'C/O chest pain') có nghĩa là gì?",
+            "id": "u1_q7",
+            "question": "Trong ghi chép lâm sàng tiếng Anh, ký hiệu 'NAD' có nghĩa là gì?",
             "options": [
-              "Complaining of (Than phiền về / Lý do khám)",
-              "Care of (Chăm sóc bởi)",
-              "Cardiac output (Cung lượng tim)",
-              "Clear of obstruction (Không tắc nghẽn)"
-            ],
-            "correctIndex": 0,
-            "explanation": "C/O là viết tắt chuẩn của 'complaining of', dùng để ghi nhận triệu chứng chính khiến bệnh nhân đến khám."
-          },
-          {
-            "id": "lq_1_2_1",
-            "question": "Tính từ tiếng Anh nào mô tả chính xác nhất cảm giác 'đau quặn từng cơn' thường gặp trong cơn đau quặn thận hoặc tắc ruột?",
-            "options": [
-              "Throbbing",
-              "Colicky",
-              "Burning",
-              "Dull"
-            ],
-            "correctIndex": 1,
-            "explanation": "'Colicky' (hoặc cramping) diễn tả cơn đau quặn lên từng đợt đặc trưng của co thắt cơ trơn tạng rỗng."
-          },
-          {
-            "id": "lq_1_2_2",
-            "question": "Câu hỏi nào sử dụng thì tiếng Anh chính xác nhất để hỏi một triệu chứng bắt đầu từ tuần trước và vẫn còn đến hôm nay?",
-            "options": [
-              "When have you had this cough?",
-              "Did you have this cough since last week?",
-              "How long have you had this cough?",
-              "Are you having this cough last week?"
+              "Not a diagnosis",
+              "Normal arterial disease",
+              "No abnormality detected",
+              "Needs admission daily"
             ],
             "correctIndex": 2,
-            "explanation": "Present Perfect ('How long have you had...?') dùng cho tình trạng bắt đầu trong quá khứ và kéo dài đến hiện tại."
+            "explanation": "NAD = No abnormality detected (không phát hiện bất thường khi thăm khám)."
+          },
+          {
+            "id": "u1_q8",
+            "question": "Mô hình giao tiếp Calgary-Cambridge tập trung vào yếu tố nào sau đây?",
+            "options": [
+              "Chỉ hỏi câu hỏi đóng để tiết kiệm thời gian",
+              "Chỉ dùng thuật ngữ chuyên môn khi giải thích",
+              "Bỏ qua kỳ vọng của bệnh nhân",
+              "Tiếp cận lấy người bệnh làm trung tâm, hỏi câu hỏi mở và chú ý ngôn ngữ cơ thể"
+            ],
+            "correctIndex": 3,
+            "explanation": "Calgary-Cambridge là mô hình patient-centred, dùng câu hỏi mở, giải quyết lo lắng/kỳ vọng của người bệnh và chú ý giao tiếp phi ngôn ngữ."
+          },
+          {
+            "id": "u1_q9",
+            "question": "Động từ nào phù hợp để điền vào câu bệnh án: 'The pain ___ to his left arm and jaw.'?",
+            "options": [
+              "radiated",
+              "mobilized",
+              "diagnosed",
+              "prescribed"
+            ],
+            "correctIndex": 0,
+            "explanation": "Radiated (lan) là động từ chuẩn để mô tả hướng lan của cơn đau trong Case Report."
           }
         ]
       }
@@ -608,637 +567,417 @@ window.BOOK_CHAPTERS = [
     "id": "2",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
     "title": "Unit 2: Thực hành Bác sĩ Gia đình (Working in General Practice)",
-    "pageRange": "PDF tr.11–16",
+    "pageRange": "PDF tr.12–17",
     "sections": [
       {
         "id": "u2_s1",
-        "title": "Unit 2: Thực hành Bác sĩ Gia đình (Working in General Practice) — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.11–16",
+        "title": "2.1 Mô hình Bác sĩ Gia đình (GP) trong NHS & Đội ngũ Chăm sóc Ban đầu",
+        "pageRange": "PDF tr.12–13",
         "blocks": [
           {
             "type": "callout",
             "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 2: Thực hành Bác sĩ Gia đình (Working in General Practice) — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "title": "Bối cảnh y tế Anh (NHS) & Vai trò Bác sĩ Gia đình — Unit 2",
+            "text": "Tại Anh, chăm sóc ban đầu (Primary care) do General Practitioners (GPs) đảm nhiệm tại phòng khám (surgery). Mặc dù 80% dân số đi khám GP mỗi năm, chỉ 13% được chuyển tuyến lên bệnh viện (Secondary care). GP không chỉ điều trị bệnh mà còn theo dõi bệnh nhân suốt cuộc đời và phối hợp cùng điều dưỡng, nữ hộ sinh, nhân viên y tế cộng đồng."
           },
           {
-            "type": "paragraph",
-            "text": "lO Unit 1 — E ndditionalactivity — lJter Speaking I and 4, ask students to explain to each other what they think the diagnosis is in each case and to give evidence from the patients' answers. Then allow a whole-class discussion at the end aboutthe diagnosis and possible examples of cases - but emphasize the confidentiality of the patient. Set a time Iimit, but allow the discussion to continue if necessary. * Tip",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Primary care within the NHS is provided by general practitioners (GPs) who work in practices or clinics called surgeries. Secondary care is provided by hospitals. GPs diagnose illness, treat minor illness within the community, promote better health, prevent disease, certify disease, monitor chronic disease, and refer patients who need specialist attention to a hospital.",
+            "vi": "Chăm sóc sức khỏe ban đầu trong hệ thống NHS do các bác sĩ đa khoa/gia đình (GP) đảm nhận tại các phòng khám gọi là 'surgery'. Chăm sóc tuyến chuyên khoa do bệnh viện phụ trách. GP chẩn đoán, điều trị bệnh nhẹ tại cộng đồng, nâng cao sức khỏe, phòng bệnh, cấp giấy chứng nhận, theo dõi bệnh mạn tính và chuyển tuyến chuyên khoa khi cần.",
+            "highlights": [
+              "Primary care",
+              "surgeries",
+              "Secondary care",
+              "refer patients"
+            ],
+            "vocab": [
+              {
+                "term": "general practitioner (GP)",
+                "ipa": "/ˈdʒenrəl prækˈtɪʃənə(r)/",
+                "meaning": "bác sĩ gia đình / bác sĩ đa khoa"
+              },
+              {
+                "term": "surgery (GP clinic)",
+                "ipa": "/ˈsɜːdʒəri/",
+                "meaning": "phòng khám bác sĩ gia đình (tại Anh)"
+              },
+              {
+                "term": "refer",
+                "ipa": "/rɪˈfɜː(r)/",
+                "meaning": "chuyển tuyến chuyên khoa"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Do not be afraid to allow free talking here and do not worry about not knowing the medicaldetail. Concentrate on the language and pick up a few relevant details to feed back on. Never be afraid of saying you don't know the answer. The students will respectyou for it.",
-            "highlights": []
+            "type": "table",
+            "title": "Đội ngũ tại Phòng khám GP (Medical Jobs — Check up & Vocabulary)",
+            "headers": [
+              "Chức danh (Trọng âm)",
+              "Vai trò chính trong chăm sóc ban đầu"
+            ],
+            "rows": [
+              [
+                "general practitioner (GP) /ˈdʒenrəl/",
+                "Bác sĩ khám tổng quát, quản lý bệnh mạn và quyết định chuyển tuyến."
+              ],
+              [
+                "practice manager",
+                "Quản lý vận hành, nhân sự và tài chính của phòng khám."
+              ],
+              [
+                "receptionist /rɪˈsepʃənɪst/",
+                "Tiếp đón, đặt lịch hẹn, quản lý hồ sơ và hỗ trợ hành chính."
+              ],
+              [
+                "practice nurse",
+                "Điều dưỡng tại phòng khám: tiêm chủng, thay băng, sàng lọc, tư vấn."
+              ],
+              [
+                "district nurse",
+                "Điều dưỡng cộng đồng: chăm sóc bệnh nhân tại nhà (người già, sau xuất viện)."
+              ],
+              [
+                "health visitor",
+                "Nhân viên y tế cộng đồng chuyên theo dõi sức khỏe trẻ nhỏ và sản phụ tại nhà."
+              ],
+              [
+                "midwife /ˈmɪdwaɪf/",
+                "Nữ hộ sinh: chăm sóc thai kỳ, đỡ sinh và hậu sản."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "E ndditionalactivity Byway of revision, ask students in pairs to role-play one ofthe scenarios from the unit again. Ask them to concentrate on their own and the patient's body language. Ifyou have access to a camera, video some of the role-plays and play them back with and without the sound; concentrate on the body language only. You may find the students will want to do the role-play again.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Listening 1 (A GP's job) Key: 1 T | 2 F | 3 F | 4 T | 5 F. Speaking UK GP Facts Key: Student A: 1 1911 | 2 1948 | 3 free comprehensive care | 4 42,000 | 5 10,500 | 6 quarter. Student B: 1 250 million | 2 15 | 3 2000 | 4 14 | 5 78 | 6 40.",
+            "vi": "Đáp án Listening 1 (1T, 2F, 3F, 4T, 5F) và số liệu hệ thống GP tại Anh: NHS thành lập năm 1948 cung cấp chăm sóc toàn diện miễn phí, có hơn 40.000 bác sĩ GP thực hiện khoảng 250 triệu lượt khám mỗi năm.",
+            "highlights": [
+              "1948",
+              "free comprehensive care",
+              "250 million"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "E ndditionalactivity You can turn the internet research into a project by putting students into groups and asking them in the class or at home to collect information. Ask for volunteers to present the information to the class with or without visuals.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E Additionalactivity As a quick check ofyour students'abilityto make questions, ask them in pairs or as a class to make a verbal list of the questions asked, using the text in l,4/riting l. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* Ask students to work in pairs for I and 2. In 2, questions relating to pain need to be asked for both notes, as well as questions relating to general, family, and social history and to diet and drinking habits. Students remain ln pairs for 3 and 4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O.r I a Possible diagnosis: acute pancreatitis, gastritis, duodenitis, peptic utcer b Possible diagnosis: (acute) appendicitis, cholecystitis, gallstones, ureteric colic — Culture proiect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Before students do t, ask them to explain in their own words what they",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "think is happening. This can be done as a group or pair work exercise. Explain how body language can mean more than one thing and how it can be open to misinterpretation, even within cultures. Refer students to Reading 8 intheReading bank,'What a half-smile reallymeans'.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask each group to produce a list for 2 and then together make a class list. As",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 requires computer access, you can set it as homework and ask students to feed back at the beginning of the next lesson by way of revision.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or lla 2 3 4 5 6 7 | 1 Every area of life where people communicate with each othel for example business, diplomatic service, teaching, counselling, shops, buying and selling, etc. 2 lt is an approach which meansthatthedoctor needstodeal with the patient as a person, rather tha n just the illness, giving them the opportunity to speak and make decisions about their treatment. The doctor needs to be able to interpret the patient!",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "body language and mood, notjusttheir illness. 3 The Calgary Cambridge method is a patient-centred approach to com municating. lt teaches tools such as asking open questions, dealing with patients'concerns and expectations, and nonverbalcommunication such as body language. Writing A case report — Students do I and 2 alone or in pairs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or llpresented 3radiated Ssmoked Tworked 2 was 4 had 6 was On examination, he was sweaty, but no abnormalities were found in the cardiovascular or respiratory systems. His blood pressure was 138 /82 and his pulse ratewas 110/ min regular. Hewas given analgesia and streptokinase intravenouslyand his beta blockers were continued. His pain settled and aftertwodays he beganto mobilize. Checklist, Key wolds",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "See suggestions on p.5. Go throughthe iist of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks. Background",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Inthe UK, private health care provision exists,but most people are treatedwithinthe National Health Service (NHS),which provides free health care. Primary care within the NHS is provided by general practitioners (GPs) who work in practices / clinics called surgeries. Secondary care is provided by hospitals. The general doctors who work in hospitals are cal,ledgeneral physicians.Most people in the UK are registered with a GP. There are just over 40,000 GPs in the UK and about 250 million",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "consultations everyyear. (See pairwork activitles on Student's Book trang 114 and 116 for more facts about GPs in theUK.)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In some GP practices there is only one GB but this is increasingly rare as many now work in teams with other GPs and health professionals like practice nurses, district nurses, and midwives.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "GPs diagnose ilbress, treat minor illness within the community, promote better health, prevent disease, certify disease, monitor chronic disease, and refer patients who need specialist attention or tests to a hospital. General practice is the primary point of access to health care serrrices.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Although 80% of patients have seen their GP within the Iast year, only 137\" arereferred for hospital care. In order to do this GPs must: Check up — E additionalactivity",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "(weaker students) After 2, get students in their pairs to close their books and ask each other questions about the differences between the jobs discussed, e.g. What does a healthvisitor do? * Tip — Vocabulary Medicaljobs",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to compare procedures between cou ntries they have knowledge of. For example, here they could discuss the relativefunctions of medical oersonnel in hospitals / clinics in their own cou ntries. Unit 2 11",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": ",.1 .rrir.l;1u t ::i ,r::lii l{ll ,iti ,];ru ...,iri — r have a working knowledge of the whole breadth of — medicine",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "a maintain ongoing relationships with their patients -",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "they are the only doctors to remain with their patients through sickness and health",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* focus on patients'response to illness rather than the illness itsell taking account of personality, family patterns, and the effect ofthese on the presentation of symptoms — r be interested in the ecology (i.e. the science of",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "organisms as affected by their environments) of health and illness within communities and the cultural determinants of health beliefs",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "r be able to draw on a far wider range of resources than",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "are taught in medical school, including intuition, knowledge of medicine, communication skills, business skills, and human empathy.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "There are three commonly-used definitions of general practice covering many of the points in the list above: Leeuwenhorst 1974, McVt/hinney 1997, Olesen 2000. For further information on these see p.3 of the Oxford Handbook of GeneralPractice (Chantal Simon et al,2nd edition, OUB 2006) and for more general background on the work of GPs inthe UK see trang 1-98 of the same publication.",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_84.jpg",
-            "src": "images/oxf_p_84.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 2: Thực hành Bác sĩ Gia đình (Working in General Practice) (PDF tr.84)",
-            "pageRef": "PDF tr.84"
+            "type": "callout",
+            "variant": "tip",
+            "title": "Lưu ý phát âm chức danh (Pronunciation 1)",
+            "text": "Từ 'general' (/ˈdʒenrəl/) thường được đọc lướt thành 2 âm tiết thay vì 3. Chú ý phân biệt trọng âm cụm danh từ ghép: 'district nurse' và 'practice nurse' nhấn mạnh ở từ đầu tiên để phân biệt loại hình điều dưỡng."
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 2: Thực hành Bác sĩ Gia đình (Working in General Practice).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Phân biệt Primary care (GP tại surgery) và Secondary care (bệnh viện chuyên khoa) trong hệ thống y tế Anh.",
+          "Nắm vững chức năng của 7 vị trí tại phòng khám GP: GP, practice manager, receptionist, practice nurse, district nurse, health visitor, midwife.",
+          "Phát âm chuẩn từ 'general' (2 âm tiết /ˈdʒenrəl/) và trọng âm các chức danh."
         ],
         "quiz": [
           {
-            "id": "lq_2_3_0",
-            "question": "Chọn câu đúng ngữ pháp để hỏi về tiền sử phẫu thuật trong đời của bệnh nhân:",
+            "id": "u2_q1",
+            "question": "Trong hệ thống y tế Anh (NHS), từ 'surgery' khi nói về bác sĩ GP có nghĩa là gì?",
             "options": [
-              "Did you ever have surgery?",
-              "Were you ever having surgery?",
-              "Have you ever had surgery?",
-              "Do you ever had surgery?"
+              "Phòng mổ ngoại khoa",
+              "Phòng khám của bác sĩ gia đình",
+              "Khoa cấp cứu bệnh viện",
+              "Nhà thuốc cộng đồng"
+            ],
+            "correctIndex": 1,
+            "explanation": "Trong ngữ cảnh Primary care tại Anh, 'surgery' dùng để chỉ phòng khám của bác sĩ gia đình (GP practice/clinic)."
+          },
+          {
+            "id": "u2_q2",
+            "question": "Ai là người chuyên đến tận nhà chăm sóc bệnh nhân lớn tuổi hoặc người mới xuất viện?",
+            "options": [
+              "Practice manager",
+              "Receptionist",
+              "District nurse",
+              "Midwife"
             ],
             "correctIndex": 2,
-            "explanation": "Hỏi trải nghiệm trong suốt cuộc đời ('ever') dùng thì Present Perfect: 'Have you ever had surgery?'."
+            "explanation": "District nurse là điều dưỡng cộng đồng chuyên thăm khám và chăm sóc người bệnh tại nhà."
           },
           {
-            "id": "lq_2_3_1",
-            "question": "Cụm từ viết tắt 'SOBOE' trong hồ sơ phòng khám đa khoa có nghĩa là gì?",
+            "id": "u2_q3",
+            "question": "Khoảng bao nhiêu phần trăm bệnh nhân đến khám GP được chuyển tuyến lên bệnh viện?",
             "options": [
-              "Swelling of both ears",
-              "Signs of bowel obstruction",
-              "Sudden onset backache",
-              "Short of breath on exertion (Khó thở khi gắng sức)"
+              "80%",
+              "50%",
+              "5%",
+              "13%"
             ],
             "correctIndex": 3,
-            "explanation": "SOB là Short of Breath; SOBOE là Short of Breath on Exertion (khó thở khi gắng sức)."
-          },
-          {
-            "id": "lq_2_3_2",
-            "question": "Khi hỏi bệnh nhân bản xứ câu 'Are your waterworks OK?', bác sĩ đang muốn kiểm tra hệ cơ quan nào?",
-            "options": [
-              "Hệ tiết niệu (Urinary system)",
-              "Hệ hô hấp",
-              "Hệ cơ xương khớp",
-              "Hệ thần kinh trung ương"
-            ],
-            "correctIndex": 0,
-            "explanation": "'Waterworks' là cách nói bình dân rất phổ biến trong tiếng Anh để hỏi về chức năng đi tiểu và hệ tiết niệu."
+            "explanation": "Dù 80% dân số đi khám GP trong năm, chỉ khoảng 13% được chuyển tuyến (referred) lên bệnh viện."
           }
         ]
       },
       {
         "id": "u2_s2",
-        "title": "Unit 2: Thực hành Bác sĩ Gia đình (Working in General Practice) — Bài 2",
-        "pageRange": "PDF tr.11–16",
+        "title": "2.2 Ngữ pháp Quá khứ – Hiện tại Hoàn thành, Triệu chứng & Câu hỏi ngắn",
+        "pageRange": "PDF tr.13–16",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 2: Thực hành Bác sĩ Gia đình (Working in General Practice) — Bài 2",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "rule",
+            "title": "Phân biệt Past Simple vs Present Perfect & Dấu hiệu (Signs) vs Triệu chứng (Symptoms)",
+            "text": "1) Past Simple dùng cho mốc thời gian đã chấm dứt (five days ago, when you lived in Africa, 20 years ago); Present Perfect dùng cho trải nghiệm hoặc sự việc kéo dài đến hiện tại (since it started, ever... before). 2) Symptom là điều người bệnh tự cảm nhận (đau, mệt); Sign là dấu hiệu khách quan bác sĩ khám thấy (sốt, ran phổi, giảm SpO2)."
           },
           {
-            "type": "paragraph",
-            "text": "Useful referencet Oxford Handbook of General Practice, 2nd edition. Simon et al",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Language Spot Key (Present Perfect vs Past Simple): 1 started / has woken | 2 did the attacks first come on | 3 Has anything made it worse since it started | 4 has never taken | 5 happened | 6 died | 7 Did you get ... when you lived in Africa | 8 Have you ever had | 9 Has anyone in your family ever had.",
+            "vi": "Đáp án bài tập thì Past Simple và Present Perfect: dùng Past Simple với 'five days ago', 'when...', 'over 20 years ago'; dùng Present Perfect với 'since it started', 'never... in his life', 'ever... before'.",
+            "highlights": [
+              "since it started",
+              "when you lived",
+              "ever had"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "r Ask students to work in pairs and discuss the pictures in I and the questions — in 2. This could also form a class discussion.",
-            "highlights": []
+            "type": "table",
+            "title": "Phân biệt Sign vs Symptom & Ca bệnh hô hấp – tiêu hóa (Vocabulary & Speaking)",
+            "headers": [
+              "Bệnh lý",
+              "Triệu chứng cơ năng (Symptoms)",
+              "Dấu hiệu thực thể (Signs) & Xét nghiệm"
+            ],
+            "rows": [
+              [
+                "Diverticular disease (Viêm túi thừa)",
+                "Đau quặn bụng (thường hố chậu trái, đỡ khi đi tiêu), rối loạn đại tiện, trung tiện (flatus), đầy hơi, tiêu máu (PR bleeding).",
+                "Sốt, mạch nhanh, ± tụt huyết áp, ấn đau hố chậu trái (LIF tenderness), ± viêm phúc mạc, chướng bụng."
+              ],
+              [
+                "Pneumonia (Viêm phổi)",
+                "Ho, tăng đờm xanh, đau ngực kiểu màng phổi, khó thở, ho ra máu, sốt, mệt mỏi, lú lẫn.",
+                "Tăng thân nhiệt, tăng nhịp thở (RR), mạch nhanh, giảm SpO2 (sats), rì rào phế nang không đều, thở phế quản, gõ đục."
+              ],
+              [
+                "Asthma / COPD",
+                "Khó thở (breathlessness), khò khè (wheezing), ho khạc đờm (phlegm), nặng ngực sáng sớm/ban đêm.",
+                "PEFR (lưu lượng đỉnh), cấy đờm, FBC, U&E, CRP, khí máu động mạch (ABG)."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "* Ask students to match the job titles to the pictures, and complete the sentences in 2, making sure they use the plural where necessary. They can then do 3 as a pair or group exercise, or discuss as a class.",
-            "highlights": []
+            "type": "table",
+            "title": "Rút gọn Câu hỏi trong Bệnh sử Toàn trạng & Ngữ điệu (Listening 3 & Patient Care)",
+            "headers": [
+              "Câu hỏi đầy đủ (Gentle / Full)",
+              "Câu hỏi rút gọn (Short question)",
+              "Ngữ điệu (Intonation)"
+            ],
+            "rows": [
+              [
+                "Are you eating well? / Is your appetite OK?",
+                "Appetite OK?",
+                "Lên giọng (Rising) ở cuối câu hỏi Yes/No."
+              ],
+              [
+                "Have your bowels been OK?",
+                "Bowels OK?",
+                "Lên giọng để tỏ vẻ thân thiện, không cộc lốc."
+              ],
+              [
+                "Are you passing water a lot?",
+                "Waterworks OK?",
+                "'Waterworks' là từ đời thường chỉ đường tiểu."
+              ],
+              [
+                "Are you sleeping OK?",
+                "Sleeping OK?",
+                "Lên giọng (R) hoặc xuống giọng (F) tùy mục đích xác nhận."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Of, llf 2a 39 4d 5e 6b 7c 2 1 practice manager 5 practice nurse 2 Healthvisitors 6 midwife 3 Receptionists 7 Districtnurses 4 general practitioner — 12 Unit 2 — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ceneral l'd3enaral/ is often pronounced as a two-syllable word: /'dSenral/. Note also the difference in emphasis between district nurse and practice nurse.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity Encourage students to ask each other questions andto develop the conversation by explaining, giving reasons and examples. Time limits exercises like this, but allow some freedom for them to develop. Let students ask you questions - but you don't have to reveal the truth about yourself. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "lf necessary, get students to look back at the questions in Unit 1 Language Spot. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Varythe activity by putting students into groups and askingthem to make a list of their ideas on a flip chart or a computer. Tell groups to appoint one person to feed back to the whole class. Pronunciation I Main stress",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O tn l, ask students to listen and identify the main stress.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to discuss 2 and 3 in groups, then feed back their answers to the class. The best answer is probably that they are all equally important, as the team would not work without everybody performing their respective tasks!",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 district nurse {' o) 6 health visitor (O'r) 7 gggtice nurse (o..)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "GF 1 practice manager (O....) 2 reegptionist (.o..) 3 general prac[tioner (oo rooo) 4 mlelwife (o.) — listening I AGP's job",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O ask students to do I individually, then discuss 2 in pairs and feed back to the whole class. Or 1T 2F 3F 4T 5F — Language spot Present Perfect and Past Simple",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do I on their own and compare their answers wlth a partner or work in pairs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to work in pairs for 2 and ask each other questions, using Have ... andWhat ... etg giving as full answers as they can. Then ask them to make a list of questions for 3. You could then create a master list which the whole class can refer to when doing the role play in 4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O'r t 1 The coughing started five days ago and it has been so bad it has",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "woken me up every night. 2 When did the attacks first come on? 3 Has anything made itworse since it started? 4 He has nevertaken any medication in his life. 5 What happened when you were near animals as a child? 6 Myfather died over 20years ago. 7 Did you getthese problems every daywhenyou lived in Africa? 8 Haveyou ever had coughingattacks likethis before? 9 Has anyone in yourfamily ever had an illness likethis asfar as you are aware? Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do I in pairs and remain in pairs for the discussions in 2. Get them to feed back to the whole class, allowing as many students as possible a chance to speak. Encourage students to talk to each other rather than just to address you as the teacher.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ndditionalactivity Asks your students to research information about asthma, COPD, and pulmonary oedema the day before you do Listening 2 in class. Give them the references for the Oxford Handbooks listed in the answer key to listening 2, exercise 3, or ask them to search on the intemet. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Appoint someone from each group to feed back their a nswers to the whole class. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "COPD = chronic obstructive pulmonary disease PgPB = peak expiratoryflow rate FBC =full blood count U&E = urea and electrolytes CRP = C-reactive protein ABG = arterial blood gas — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students need to be careful when they ask about serious illnesses like malignancy (cancer) because the patient may then th i nk they a re suffering from this. See OHCM7,p.22. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Be prepared for disagreement and allow it to ha ppen. Ask students to check their answers in a medicaltextbook if necessary, e.g. one ofthe Oxford Handbooks. Working in general practice 13",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Student B: 4 42,000 1 250million 414 5 10.500 2 15 5 78 6 quarter 3 2000 6 40 — Or I StudentA: 1 1911 2 1948 3 free comprehensive care — Listening 2 — A case history",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O Before students listen, ask them to work in pairs to discuss the topic in l. Use this as an opportunity to bulld your own knowledge. Then play the recording for 2 so students can complete the notes.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups ofthree or four to discuss the questions in 3 and 4. Set a time limit, but allow extra time if the discussion seems to be going well. Again, use the discussion as an opportunlty to build up your knowledge of the subject. Don't be afraid of saying you don't know specific medical answers. Make a list of grammar and pronunciation mistakes to feed back to the class.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 2lbreathlessness 5atnight. 9 known 2 wheezing 6 in the morning. 10 asthma 3 cough 7 three 11 previous 4 phlegm 8 tightness 12 eczema 3 1 intrinsicand extrinsicasthma,COPD pulmonaryoedema. 2 PEFR, sputum culture, FBC, U&E, CRB ABC analysis. 3 Teach the patientto use a peakflow meterto monitor PEFR twice a day. Use a step-by-step approach:Step 1 B-2 agonist as required for symptom relief. (See O H C M7, p.l 64-1 67). I Example questions: Doyou have any brothers and sisters/children? Arethey in good health / alive and well? Areyour parents/close relatives alive and well/ in good health? Havethey had any major illnesses in the past? Has anyone inyourfamily had anything likethis? Vocabulary — Signs and symptoms",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to do I and 2 in pairs. A sign is an indication of particular disorder that the doctor sees but which is not apparent to the patient. A symptom is what the patient notices him / herself. Sometimes, signs can be classed as symptoms and vice versa. Allow sufficient time for discussion and give feedback about grammar and pronunciation. To help expand your knowledge, ask the class to explain the answers to you afterwards.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students write answers for 3 on their onm, and compare in pairs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I Condition a: Condition b: 1 Symptom 1 Symptom 2 Sign/Symptom 2 Sign 3 Sign/Symptom 3 Symptom 4 Symptom 4 Symptom 5 Symptom 5 Sign",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Non-technical Language Key: 1 start (onset) | 2 precipitate (bring on) | 3 avoid | 4 prone | 5 comes and goes | 6 there all the time | 7 stick to | 8 admitted | 9 booked. Note: Be careful when asking about malignancy (cancer) so as not to alarm the patient unnecessarily.",
+            "vi": "Chuyển đổi sang ngôn ngữ đời thường: dùng 'comes and goes' thay cho intermittent, 'there all the time' thay cho constant, 'bring on' thay cho precipitate. Lưu ý thận trọng khi hỏi tiền sử ung thư (malignancy) để tránh khiến bệnh nhân hoang mang.",
+            "highlights": [
+              "comes and goes",
+              "there all the time",
+              "malignancy"
+            ],
+            "vocab": [
+              {
+                "term": "flatus",
+                "ipa": "/ˈfleɪtəs/",
+                "meaning": "hơi trong ruột / đánh trung tiện"
+              },
+              {
+                "term": "phlegm",
+                "ipa": "/flem/",
+                "meaning": "đờm"
+              },
+              {
+                "term": "wheezing",
+                "ipa": "/ˈwiːzɪŋ/",
+                "meaning": "thở khò khè"
+              }
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 2: Thực hành Bác sĩ Gia đình (Working in General Practice).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Phân biệt rạch ròi Past Simple (mốc quá khứ cụ thể) và Present Perfect (từ quá khứ đến nay hoặc trải nghiệm) khi hỏi bệnh sử.",
+          "Nắm vững danh sách Signs vs Symptoms của bệnh túi thừa (diverticular disease), viêm phổi (pneumonia), hen (asthma).",
+          "Dùng câu hỏi rút gọn ('Bowels OK?', 'Waterworks OK?') với ngữ điệu lên giọng để vừa nhanh gọn vừa lịch sự."
         ],
         "quiz": [
           {
-            "id": "lq_2_4_0",
-            "question": "Khi hỏi bệnh nhân bản xứ câu 'Are your waterworks OK?', bác sĩ đang muốn kiểm tra hệ cơ quan nào?",
+            "id": "u2_q4",
+            "question": "Câu nào sau đây sử dụng đúng thì tiếng Anh khi hỏi tiền sử bệnh nhân?",
             "options": [
-              "Hệ tiết niệu (Urinary system)",
-              "Hệ hô hấp",
-              "Hệ cơ xương khớp",
-              "Hệ thần kinh trung ương"
+              "When did the attacks first come on?",
+              "Did you ever have asthma before?",
+              "Have you seen a doctor five days ago?",
+              "My father has died 20 years ago."
             ],
             "correctIndex": 0,
-            "explanation": "'Waterworks' là cách nói bình dân rất phổ biến trong tiếng Anh để hỏi về chức năng đi tiểu và hệ tiết niệu."
+            "explanation": "'When did the attacks first come on?' dùng Past Simple để hỏi mốc thời gian khởi phát cụ thể trong quá khứ."
           },
           {
-            "id": "lq_2_4_1",
-            "question": "Trong hệ thống y tế Anh, tài liệu nào được bác sĩ gia đình (GP) viết để gửi bệnh nhân lên khám chuyên khoa tại bệnh viện?",
+            "id": "u2_q5",
+            "question": "Trong bảng thuật ngữ đời thường, 'Waterworks OK?' dùng để hỏi về hệ cơ quan nào?",
             "options": [
-              "Discharge summary",
-              "Referral letter",
-              "Death certificate",
-              "Sick note"
+              "Hệ tiêu hóa (đại tiện)",
+              "Hệ tiết niệu (tiểu tiện)",
+              "Hệ hô hấp",
+              "Giấc ngủ"
             ],
             "correctIndex": 1,
-            "explanation": "Referral letter (thư chuyển tuyến) tóm tắt bệnh sử, khám lâm sàng và lý do cần ý kiến chuyên khoa."
+            "explanation": "'Waterworks' là cách nói bình dân ở Anh dùng để hỏi về việc đi tiểu (passing water)."
           },
           {
-            "id": "lq_2_4_2",
-            "question": "Chọn câu đúng ngữ pháp để hỏi về tiền sử phẫu thuật trong đời của bệnh nhân:",
+            "id": "u2_q6",
+            "question": "Yếu tố nào sau đây được xếp là 'Sign' (dấu hiệu thực thể) hơn là 'Symptom'?",
             "options": [
-              "Did you ever have surgery?",
-              "Were you ever having surgery?",
-              "Have you ever had surgery?",
-              "Do you ever had surgery?"
+              "Bệnh nhân cảm thấy đau đầu",
+              "Bệnh nhân thấy buồn nôn",
+              "Gõ đục đáy phổi và giảm SpO2 khi thăm khám",
+              "Bệnh nhân khai khó thở về đêm"
             ],
             "correctIndex": 2,
-            "explanation": "Hỏi trải nghiệm trong suốt cuộc đời ('ever') dùng thì Present Perfect: 'Have you ever had surgery?'."
+            "explanation": "Sign là dấu hiệu khách quan bác sĩ phát hiện khi thăm khám/đo đạc (như gõ đục, giảm SpO2)."
           }
         ]
       },
       {
         "id": "u2_s3",
-        "title": "Unit 2: Thực hành Bác sĩ Gia đình (Working in General Practice) — Bài 3",
-        "pageRange": "PDF tr.11–16",
+        "title": "2.3 Y tế Xã hội & Kỹ năng Viết Thư Chuyển tuyến (Referral Letter)",
+        "pageRange": "PDF tr.15–17",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 2: Thực hành Bác sĩ Gia đình (Working in General Practice) — Bài 3",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "Condition c: 1 Sign 2 Symptom 3 Sign 4 Sign 5 Symptom",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 a sinusitis 6 Sign/Symptom b asthma c gastroenteritis. (See OHFP 2forfurther detoils on eoch of these conditions.) — 14 Unit 2 — rc Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "flatus = breakingwind pp = psr rectum LIF = left iliacfossa sats = oxySen saturation — * Tip — I — a",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "(weaker students) Allow students to read the Listening script f rom Listening 2 or practise reading it aloud.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "El additionalactivity Encourage students to keep a list of technical words and their non-technical equivalents. You could create a master list on a computer, which the whole class adds to periodically as a revision exercise. Every time you update it, an electronic or paper version can be given to each student. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Point out non-technical equivalents of technical words and purely medical words each timeyou come across them. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 = increased PSPB = peak expiratoryflow rate FBC = full blood count U&E = urea and electrolytes CRP = C-reactive protein ABC = arterial blood gas WCC = white cell count",
-            "highlights": []
+            "variant": "tip",
+            "title": "Cấu trúc chuẩn Thư Chuyển tuyến (GP Referral Letter)",
+            "text": "Thư chuyển tuyến của GP gồm 4 phần: (1) Thông tin hành chính (NHS Number, Hospital Number, Re: Họ tên, ngày sinh, giới, địa chỉ); (2) Lý do chuyển tuyến & Bệnh sử (dùng Present Perfect cho diễn tiến đến nay, Past Simple cho tiền sử); (3) Kết quả khám & Điều trị đã thử; (4) Câu kết lịch sự ('I would appreciate your opinion and management...')."
           },
           {
             "type": "bilingual",
-            "en": "I a) Diverticulardisease:5ymptoms: abdominal pain cramps (usually left-sided, improves with bowelopening) irregular bowel habit, flatus, bloating, PR bleeding. Signs: increased temperature, increased pu lse, + decreased BB LIF tenderness, + periton itis, d istension. (See OHFP 2for more information obout this disease.) b) Pneumonia : Symptoms: cough, increased sputum (green), pleuritic chest pain, breathless, haemoptysis, fever, unwell, confusion. Srgns; Increased temperature, increased RR, increased pulse, decreased sats, unequal air entry, bronchial breathing, dull percussion, reduced expansion. Speaking",
-            "vi": "Thuật ngữ cần nhớ: Bowel Habit (Thói quen đại tiện (tần suất, tính chất phân))",
+            "en": "Reading — Social Determinants of Health: Homelessness, sleeping rough, cramped housing, smoking in front of children, unemployment, divorce, and immigration status strongly affect health. One study showed that after a factory closure, GP consultation rates increased by 20% and referral rates by 60%.",
+            "vi": "Các yếu tố xã hội quyết định sức khỏe: Tình trạng vô gia cư, nhà ở chật hẹp, hút thuốc trước mặt trẻ nhỏ, thất nghiệp, ly hôn và tình trạng nhập cư đều tác động mạnh lên bệnh tật. Nghiên cứu cho thấy sau khi một nhà máy đóng cửa, tỷ lệ đến khám GP tăng 20% và tỷ lệ chuyển tuyến tăng 60%.",
+            "highlights": [
+              "sleeping rough",
+              "cramped housing",
+              "consultation rates"
+            ],
             "vocab": [
               {
-                "term": "Bowel Habit",
-                "meaning": "Thói quen đại tiện (tần suất, tính chất phân)",
-                "ipa": ""
+                "term": "sleeping rough",
+                "ipa": "/ˈsliːpɪŋ rʌf/",
+                "meaning": "ngủ ngoài đường / vô gia cư"
+              },
+              {
+                "term": "social class",
+                "ipa": "/ˈsəʊʃl klɑːs/",
+                "meaning": "tầng lớp xã hội"
               }
-            ],
-            "highlights": [
-              "Bowel Habit"
             ]
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to work in pairs to do the role-play in I",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups for 2 and 3. Ask them to make a master list of gentle and short questions for 2 to feed back to the class. Set a time limit and ask one person to be responsible for ensuring the questions are written down. A different student can give feedback to the whole class.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "OF 2 Possible questions: a Canyou describethe painfor me? Haveyou had anyfever? ls there a nyth i n g that ma kes the pa i n better/worse ? b What seemsto be botheringyou? Canyou describethetightness a bit more for me? ls there anything else associated with the tightness? When is the coughing worse? c Areyour bowels OK? Any diarrhoea/vomiting? What is the pain like? 3 Main investigations: a CT scan, but rarely necessary b PEFR, sputum culture, FBC, U&E,CRB blood cultures, ABG analysis c ,IWCC, 4CRB stoolcultures, and possibly an abdominal X-ray — Vocabulary — Non-technical language",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask the whole class to answer t as a warm-up. Then get students to work in pairs for 2 and 3. Listento as many pairs as you can and give feedback on question formation.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "OF llstart 2precipitate 21do 4orone 2 hasgot 5 comesandgoes 3 avoid 6 there allthe time — 7 stickto 8 admitted 9 booked — Listening 3 Short questions in the general history",
-            "highlights": []
           },
           {
             "type": "bilingual",
-            "en": "6) Ask students to listen and write down the questions. 2 Bowels OK? 3 Waterworks OK? 4 Sleeping OK? OF | 1 lsyourappetiteokT",
-            "vi": "Thuật ngữ cần nhớ: Waterworks (Thuật ngữ bình dân chỉ hệ tiết niệu và chức năng đi tiểu)",
-            "vocab": [
-              {
-                "term": "Waterworks",
-                "meaning": "Thuật ngữ bình dân chỉ hệ tiết niệu và chức năng đi tiểu",
-                "ipa": ""
-              }
-            ],
+            "en": "Writing — Referral Letter Key (David Hunt): 1 NHS Number 6784335792 | 2 Hospital Number 10177855 | 3 Re David Hunt 17 May 1975 (M) | 4 18 Greencross Street, London SE17 2PD | 5 ...on and off for more than three months | 6 The rashes have also decreased in frequency | 7 ...to be related to allergy to carpets, nor work or other common factors | 8 The patient spent several years in East Africa working | 9 ...as a teacher in his early 20s.",
+            "vi": "Đáp án điền thông tin Thư Chuyển tuyến (David Hunt): điền chính xác số NHS, số hồ sơ bệnh viện, tiêu đề Re:, địa chỉ và diễn tiến phát ban ngắt quãng ('on and off') hơn 3 tháng, kèm tiền sử từng làm giáo viên tại Đông Phi.",
             "highlights": [
-              "Waterworks"
+              "on and off",
+              "NHS Number",
+              "East Africa"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "E ldditionalactivity Ask students to work in pairs and take a historyfrom each other about pneumonia or another condition oftheir choice. If you can, video one or more of the conversations and playthem back to the students. If this is the first time you use a video with your students, be positive in giving feedback. Allow students to feed back about themselves first.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity Check at the end ofthe class that students can make short questions as automatically as possibie. Ask them to listen out for examples of short questions on TV / radio, etc. Point out that they are used in all types of communication. You can begin your subsequent checking with: Foundany? I — rc Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In some class discussions, you may want to make the d iscussion as free as oossible and not provide feedback at the end. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Socia I class I refers to people with professiona I occupations, e.g. doctors, cha rtered accountants, engi neers. Socia I class ll refers to people with manageria I or technical occupations, e.g. managers, journalists, school teachers. Working in general practice 15 — Patient Gare",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do I on their own, then compare answers with a partner before you check with the whole class.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to work in pairs for 2 and I to practise shortening and lengthening the questions. You may want to play the recording again before they do 4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or | 1 Areyou/ Haveyou been eatingwell? 2 lsyour appetite OK/ Hasyour appetite been OK? 3 Areyou/ Haveyou been sleeping OK? 4 Areyou/ Haveyou been passing water a lot? 5 Areyour periods/ Haveyour periods been OK? 6 Haveyou had anydiarrhoea? 7 Haveyou lost any weight? 8 Haveyou been livingthere long? 9 Haveyou been keepingwellT 10 Areyou/ haveyou been OK inyourself? 11 Areyou/ haveyou been lookingafteryourself?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Pronunciation 2 Questions: rising and falling intonation",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O Read the introduction as a class before students listen to l.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6) llay the recording in 2. Let students compare their answers with a partner before listening again. They can stay in these pairs for 3, reading the questions from the listening script to each other.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 1 The doctor's voice rises. 2lF 2F 3R 4R 5F 6R 7R 8R 9T lOR — Reading",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do I in pairs. For 2, ask them to the scan the text individually for the symbols / abbreviations, then read the text in full, and answer the questions in lwith a partner.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in small groups to discuss 4, and then feed back to the whole class. This can lead into a class discussion of 5. Set a time limit and encourage as many students as possible to participate.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I a homelessness or sleeping rough b cramped housing/accommodation c smoking (in front of children) d eatingtoo much (See OHGP2, trang 222-3.) 21y 24 3< 4) 3 t homelessness, sleeping rough, employment and unemployment, divorce and immigration status 2 80 years ago, tobacco was fashionable and more affordable for those in higher paid jobs. 3 Some general reasons are general anxiety about living conditions, lack of security, worry about the future. 4 Some reasons are they probably have little or no money; no access to cooking facilities; lack of a bala nced d iet with fresh vegetables; no fi xed routine.",
-            "highlights": []
+            "type": "table",
+            "title": "Ngữ pháp trong Thư Chuyển tuyến (Writing Exercise 3)",
+            "headers": [
+              "Động từ trong thư",
+              "Thì / Cấu trúc",
+              "Chức năng trong thư chuyển tuyến"
+            ],
+            "rows": [
+              [
+                "has complained / has erupted / has responded / has had",
+                "Present Perfect",
+                "Mô tả triệu chứng và đáp ứng điều trị kéo dài đến hiện tại."
+              ],
+              [
+                "does not appear",
+                "Present Simple",
+                "Nhận định lâm sàng hiện tại của bác sĩ GP."
+              ],
+              [
+                "spent (several years in East Africa)",
+                "Past Simple",
+                "Tiền sử dịch tễ/công việc đã kết thúc trong quá khứ."
+              ],
+              [
+                "may have",
+                "Modal verb + V",
+                "Nêu giả thuyết chẩn đoán (có thể mắc bệnh nhiệt đới)."
+              ],
+              [
+                "would appreciate",
+                "Second Conditional",
+                "Lời đề nghị lịch sự nhờ bác sĩ chuyên khoa tiếp nhận và xử trí."
+              ]
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 2: Thực hành Bác sĩ Gia đình (Working in General Practice).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Yếu tố kinh tế – xã hội (thất nghiệp, nhà ở, stress) làm tăng đáng kể tỷ lệ khám bệnh và chuyển tuyến.",
+          "Thư chuyển tuyến (Referral Letter) phải đủ mã số NHS/bệnh viện, diễn tiến bệnh sử bằng Present Perfect và tiền sử bằng Past Simple.",
+          "Sử dụng 'I would appreciate...' (câu điều kiện loại 2) để thể hiện sự trang trọng khi nhờ đồng nghiệp tuyến trên."
         ],
         "quiz": [
           {
-            "id": "lq_2_5_0",
-            "question": "Chọn câu đúng ngữ pháp để hỏi về tiền sử phẫu thuật trong đời của bệnh nhân:",
+            "id": "u2_q7",
+            "question": "Trong thư chuyển tuyến, cụm từ 'on and off for more than three months' có nghĩa là gì?",
             "options": [
-              "Did you ever have surgery?",
-              "Were you ever having surgery?",
-              "Have you ever had surgery?",
-              "Do you ever had surgery?"
-            ],
-            "correctIndex": 2,
-            "explanation": "Hỏi trải nghiệm trong suốt cuộc đời ('ever') dùng thì Present Perfect: 'Have you ever had surgery?'."
-          },
-          {
-            "id": "lq_2_5_1",
-            "question": "Cụm từ viết tắt 'SOBOE' trong hồ sơ phòng khám đa khoa có nghĩa là gì?",
-            "options": [
-              "Swelling of both ears",
-              "Signs of bowel obstruction",
-              "Sudden onset backache",
-              "Short of breath on exertion (Khó thở khi gắng sức)"
+              "Liên tục không ngừng trong 3 tháng",
+              "Mới xuất hiện 3 ngày nay",
+              "Đã khỏi hẳn cách đây 3 tháng",
+              "Lúc có lúc không (tái đi tái lại) hơn 3 tháng"
             ],
             "correctIndex": 3,
-            "explanation": "SOB là Short of Breath; SOBOE là Short of Breath on Exertion (khó thở khi gắng sức)."
+            "explanation": "'On and off' (intermittent) diễn tả triệu chứng xuất hiện ngắt quãng, lúc có lúc không."
           },
           {
-            "id": "lq_2_5_2",
-            "question": "Khi hỏi bệnh nhân bản xứ câu 'Are your waterworks OK?', bác sĩ đang muốn kiểm tra hệ cơ quan nào?",
+            "id": "u2_q8",
+            "question": "Cụm động từ nào thường dùng ở cuối thư chuyển tuyến để nhờ bác sĩ chuyên khoa thăm khám giúp bệnh nhân?",
             "options": [
-              "Hệ tiết niệu (Urinary system)",
-              "Hệ hô hấp",
-              "Hệ cơ xương khớp",
-              "Hệ thần kinh trung ương"
+              "I would appreciate your opinion and management.",
+              "I command you to see this patient.",
+              "You have to take this patient.",
+              "The patient will come yesterday."
             ],
             "correctIndex": 0,
-            "explanation": "'Waterworks' là cách nói bình dân rất phổ biến trong tiếng Anh để hỏi về chức năng đi tiểu và hệ tiết niệu."
+            "explanation": "'I would appreciate...' là cấu trúc chuẩn, lịch sự và chuyên nghiệp trong thư chuyển tuyến y khoa."
+          },
+          {
+            "id": "u2_q9",
+            "question": "Theo đoạn Reading Unit 2, sau khi một nhà máy đóng cửa, tỷ lệ chuyển tuyến (referral rates) từ GP tăng bao nhiêu?",
+            "options": [
+              "10%",
+              "60%",
+              "40%",
+              "20%"
+            ],
+            "correctIndex": 1,
+            "explanation": "Nghiên cứu ghi nhận tỷ lệ khám GP tăng 20% và tỷ lệ chuyển tuyến (referral rates) tăng 60%."
           }
         ]
       }
@@ -1247,393 +986,361 @@ window.BOOK_CHAPTERS = [
   {
     "id": "3",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
-    "title": "Unit 3: Hướng dẫn & Thủ thuật (Instructions and Procedures)",
-    "pageRange": "PDF tr.17–21",
+    "title": "Unit 3: Hướng dẫn & Thủ thuật Lâm sàng (Instructions and Procedures)",
+    "pageRange": "PDF tr.18–23",
     "sections": [
       {
         "id": "u3_s1",
-        "title": "Unit 3: Hướng dẫn & Thủ thuật (Instructions and Procedures) — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.17–21",
+        "title": "3.1 Phân biệt Mệnh lệnh Đào tạo vs Yêu cầu Lịch sự với Bệnh nhân",
+        "pageRange": "PDF tr.18–20",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 3: Hướng dẫn & Thủ thuật (Instructions and Procedures) — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "warning",
+            "title": "Nguyên tắc Vàng khi ra y lệnh & hướng dẫn bệnh nhân — Unit 3",
+            "text": "Khi hướng dẫn đồng nghiệp/sinh viên y khoa thực hiện thủ thuật, dùng câu mệnh lệnh trực tiếp ('Insert the needle...') hoặc 'You + Present Simple' là bình thường. Nhưng khi yêu cầu BỆNH NHÂN (đang lo lắng, nhạy cảm), tuyệt đối KHÔNG nói 'Undress!' mà phải dùng 'Could you take your clothes off, please?' hoặc làm mềm bằng 'just', 'for me', 'if you can'."
           },
           {
             "type": "bilingual",
-            "en": "l5 Unit 2 — 4 Possible answers: Poor d iet a nd stress i ncrease the risk of corona ry vascu la r diseases and cancers. Those who are unemployed or underthe threat of unemployment may not be able to afford to eat properly or may be suffering high levels of stress d ue to uncertainty a bout their future, therefore are more likely to suffer from these diseases. Violence and accidents may occur for various reasons like frustration and anger as a result of work loss. One study showed that afterthe announcement of a factory closure, CP consultation rates increased by 2O%and referral ratesby 6O%.(See OHGP2, p.223) — Writing A referral letter",
-            "vi": "Thuật ngữ cần nhớ: Referral Letter (Giấy chuyển tuyến tóm tắt bệnh sử gửi lên bác sĩ chuyên khoa)",
+            "en": "In a training environment, it is possible to use the imperative form: 'Insert the needle between...'. However, when talking to patients, it is essential to take a gentler, indirect approach. It is not advisable to say 'Undress'; instead say 'Could you take your clothes off, please?' and vary requests with 'Just ... for me, if you can' or 'I'd like you to...'.",
+            "vi": "Trong môi trường đào tạo, có thể dùng câu mệnh lệnh trực tiếp ('Chọc kim vào giữa...'). Tuy nhiên với người bệnh, bắt buộc phải dùng cách tiếp cận nhẹ nhàng, gián tiếp. Không nói 'Cởi đồ ra', mà nói 'Anh/chị có thể cởi áo ra giúp tôi được không?' và biến đổi linh hoạt với 'just ... for me, if you can' hoặc 'I'd like you to...'.",
+            "highlights": [
+              "imperative form",
+              "polite conventions",
+              "soften imperatives"
+            ],
             "vocab": [
               {
-                "term": "Referral Letter",
-                "meaning": "Giấy chuyển tuyến tóm tắt bệnh sử gửi lên bác sĩ chuyên khoa",
-                "ipa": ""
+                "term": "consent",
+                "ipa": "/kənˈsent/",
+                "meaning": "sự đồng ý / cam kết thủ thuật"
+              },
+              {
+                "term": "phlebotomist",
+                "ipa": "/fləˈbɒtəmɪst/",
+                "meaning": "kỹ thuật viên lấy máu"
+              },
+              {
+                "term": "ward round",
+                "ipa": "/wɔːd raʊnd/",
+                "meaning": "buổi đi buồng bệnh"
               }
-            ],
-            "highlights": [
-              "Referral Letter"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "Ask students to work in pairs to read the letter and complete I to 5. Encourage them to make notes in 4 for use in completing 5, which could be done in class or as homework.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Patient Care Key (Consent & Preparation): 1 Consent from the patient is a legal requirement where the procedure is invasive (may be necessary in writing). 2 Introduce yourself clearly because the patient may not be wearing glasses or able to read your name badge. 3 Check all necessary equipment is present before starting.",
+            "vi": "Chăm sóc bệnh nhân trước thủ thuật: (1) Xin chấp thuận (consent) là yêu cầu pháp lý với thủ thuật xâm lấn; (2) Tự giới thiệu tên và chức danh rõ ràng vì bệnh nhân có thể không đeo kính để đọc bảng tên; (3) Kiểm tra đủ dụng cụ trước khi bắt đầu.",
+            "highlights": [
+              "legal requirement",
+              "invasive",
+              "name badge"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "O'r t All points in the list are covered except 9,12, and 13. 2 I NHSNumber 6784335792 2 Hospital Number 10177855 3 Re David Hunt17 May1975 (M) 4 l8Creencross Street, London 5E172PD 5 ...on and off for more than three months. 6 The rashes have also decreased in frequencyand 7 ... to be related to allergyto carpets, nor work or other common factors. 8 The patient spent severalyears in EastAfrica working 9 ...as a teacher in his early 20s. I has complained - Present Perfect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "has erupted - Present Perfect has also complained -Present Perfect have also increased* Present Perfect does not appear- Present Simple has responded- Present Perfect has had - Present Perfect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "spent-Past Simple may have-modalverb + infinitive without to wou ld o ppreciate - Second Conditiona I — Proiect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I can be done in class or as homework, individually, in pairs, or in groups. To help structure the activity, make sure students understand they will be requiredto give feedback. In class, set atime llmit and ask students to compete to see who finds the information first. Then use 2 as an opportunity for a whole-class discussion. Checklist, Key words",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "See suggestions on p.5. Go through the list of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks. Background",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In a training environment, doctors, nurses, and other health professionals need to be able to give and receive instructions about how to perform a wide range of procedures. In such settings, it is possible to be very direct and use the imperative form of the verb Insert the needle between.... This can be varied by adding thewordyou: You insert the needle .... The imperative does not sound impolite here, as each command forms a step which is part of an accepted procedure that is learnt like a formula The person receiving the instruction wiil perhaps pass on the steps to someone else as part of their teaching or as part of revising a procedure.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "However, when it comes to talking to patients in a patient-centred environment, it is essential to take a more gentle and more indirect approach to fit in with the conventions of politeness in English. This is especially important when people are feeling vulnerable and perhaps ill at ease. Common ways to express pollte requests when asking patients to follow instructlons are by using Could you / Can you... ? For example, a doctor — Check up — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "lfyou think it betterto concentrate on the students' best experiences, then encourage this. However, it is important for students totalk about difficult situations and cases so that they can learn from them. They might find somebody in their group who faced a similar problem. lt is also important for personal development, as well as in job interviews, to review difficult situations they have dealt with. Unit 3 17",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "may need to ask a patient to get undressed. It is not advisable to say Undress / Take your clothes off aslhis would sound rude in English. Instead, your students need to learn and observe polite conventions in English, for example Could you take your clothes off, please?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In many cases, as in all languages, politeness depends on the speaker. A native speaker may be able to give an instruction which for someone else may seem rude. If a doctor keeps repeating Canyou / Couldyou without any variation it can end up sounding rather artificial and possibly insincere. It is important to encourage students to learn to start with Could you / Can youandthenvary these requests with expressions that soften imperatives like -Iust [lift up your I eg)for me, if you can / please; I'd like you to ... ; or I need you to ..., if you can.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Politeness and gentleness are different in different languages. A literal translation from one language to another can seem strange. Students need to learn that it is the meaning that they need to translate, not the words.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Usefui reference: Oxford Handbookfor the Foundation Programme,2nd edition, Hurley et al",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do I and 2 in pairs and then form groups for the discussion in 3.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I Theyall showa newlyqualified/juniordoctoratwork. 2 a A newly-qualified /juniordoctoris askinga patientto get undressed. The doctor perhaps took a case history before the scene in the picture and afterwards examined the patient. b A newly-qualified /junior doctor is writing up case history notes. The doctor perhaps took a case history, and after writing up the",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "notes, saw a nother patient. c A slightly older doctor is explaining a procedure to newly qua lified / junior doctors. The senior doctor perhaps asked the students what they knew and, after demonstrating, asked for volunteers to show what they learnt. d A newly-qualified / junior doctor is talking with a consultant and the team d uring a ward round. The consultant may have asked thejunior doctor questions about the patients and then advised on treatment, investigations, etc. e A newly-qualified / junior doctor is asking a phlebotomist to take some blood from a patient. A senior doctor may have asked for the test. The junior doctor may have had difficulty and then ca lled the ph lebotom ist to ta ke the blood instead. 18 Unit 3",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity You can ask groups to prepare a list oftips, on paper or on a computer, and then rank them in order ofimportance. Each group can then present the information to the whole class and compare their rankings. Invite students to give examples from their own experience.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "El additional activity To encourage the inclusion of introductions in procedures, whenever you do a role-play, always ask students to introduce themselves and give their title and position in greetings: Good afternoon, Mrs [ ... ], my name is ... , and I'm ... . * Tip — CSF = cerebrosDinal fluid",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity Ask students in pairs to take turns saying the verbs to each other and eliciting the complete instructions. Use this exercise to check vocabularv with the whole class.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 A newly-q ual ified / j unior doctor is ha nd i ng over at the end of a shift. He may have written a list of particular jobs to be done, handed over and gone home. listening I — Preparing for the first ward round",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students in groups to discuss the tips in l, for example, which they have found useful themselves or wish they'd been given, or any they might disagree with or wish to amend. Get feedback from the class for 2, with examples where possible.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6) Students can do 3 on their own, then compare their answers with a partner before forming groups again for the discussion in 4. Encgurage them to discuss other tips from their own experience, in addition to those given.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 3 a familiar with your patients. b lookingfor patients. c refertothem quickly. d the patients on the ward. e access information easilv. Patient care",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Get students to discuss I and 2 in pairs and feed back to the whole class.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or | 1 Consentfromthepatientisa legal requirementwherethe procedure is invasive. The consent may be necessary in writing. (SeeOHCMI p.554.) 2 lt is importantthatthe patient knows whothe doctor is,to put the patient at ease.The doctor may be wearing a name badge, but the patient may not be wearing his /ier glasses;the patient may not be able to read, etc. 3 All necessaryequipment needsto be present. A missing instrument in the middle of a procedure may cause problems, 2 Possible answers Explain the procedure to the patient simply and clearly. Explain why it is necessary Explain what the proced u re will be like for the patient. Think about previous successful procedures you have done. Prepare the procedure by thinking through each step and use this process to check though the equipment. Decide whether vou need an assistant. Vocabulary — Instructions for a procedure",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_86.jpg",
-            "src": "images/oxf_p_86.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 3: Hướng dẫn & Thủ thuật (Instructions and Procedures) (PDF tr.86)",
-            "pageRef": "PDF tr.86"
+            "type": "bilingual",
+            "en": "Listening 1 (Preparing for the first ward round) Key: a familiar with your patients | b looking for patients | c refer to them quickly | d the patients on the ward | e access information easily.",
+            "vi": "Đáp án chuẩn bị cho buổi đi buồng đầu tiên: nắm rõ tình trạng bệnh nhân, biết vị trí giường bệnh để không mất công tìm kiếm, tra cứu nhanh thông tin và hồ sơ xét nghiệm.",
+            "highlights": [
+              "familiar with your patients",
+              "ward round"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 3: Hướng dẫn & Thủ thuật (Instructions and Procedures).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Phân biệt hai thanh điệu: Imperative / You + V cho giảng dạy quy trình y khoa, và Could you / Would you / I'd like you to... cho bệnh nhân.",
+          "Trước mọi thủ thuật xâm lấn, bắt buộc giới thiệu bản thân, giải thích rõ và xin sự đồng thuận (informed consent).",
+          "Chuẩn bị đầy đủ dụng cụ trước khi tiến hành để tránh gián đoạn giữa chừng."
         ],
         "quiz": [
           {
-            "id": "lq_3_6_0",
-            "question": "Cách diễn đạt nào lịch sự và tự nhiên nhất khi hướng dẫn bệnh nhân đứng dậy trong lúc khám?",
+            "id": "u3_q1",
+            "question": "Câu yêu cầu nào sau đây phù hợp và lịch sự nhất khi khám cho bệnh nhân?",
             "options": [
-              "Can you just stand up for me, please?",
-              "Stand up immediately!",
-              "You must stand up now.",
-              "Standing up is required."
-            ],
-            "correctIndex": 0,
-            "explanation": "Kết hợp 'Can you just...', 'for me', và 'please' giúp làm mềm câu yêu cầu trong khám lâm sàng."
-          },
-          {
-            "id": "lq_3_6_1",
-            "question": "Y lệnh 'NBM from midnight' trong sổ bàn giao ca trực trước phẫu thuật có nghĩa là gì?",
-            "options": [
-              "Uống nhiều nước từ nửa đêm",
-              "Nhịn ăn uống hoàn toàn qua đường miệng (Nil By Mouth) từ nửa đêm",
-              "Ngủ sớm từ nửa đêm",
-              "Đo huyết áp mỗi giờ từ nửa đêm"
-            ],
-            "correctIndex": 1,
-            "explanation": "NBM (Nil By Mouth) nghĩa là bệnh nhân không được ăn hoặc uống bất cứ thứ gì qua miệng để chuẩn bị gây mê."
-          },
-          {
-            "id": "lq_3_6_2",
-            "question": "Trước khi lấy máu tĩnh mạch hoặc đo huyết áp, khẩu lệnh nào hướng dẫn bệnh nhân xắn tay áo?",
-            "options": [
-              "Take off your shoes, please.",
-              "Bend your knees slightly.",
-              "Could you roll up your sleeve, please?",
-              "Hold your breath for ten seconds."
+              "Take your clothes off now.",
+              "Undress and lie down.",
+              "Could you just pop behind the screen and get undressed for me, please?",
+              "You must remove your shirt immediately."
             ],
             "correctIndex": 2,
-            "explanation": "'Roll up your sleeve' nghĩa là xắn tay áo lên để bộc lộ vùng cánh tay/cẳng tay."
+            "explanation": "Cấu trúc 'Could you just ... for me, please?' làm mềm mệnh lệnh, thể hiện sự tôn trọng sự riêng tư của bệnh nhân."
+          },
+          {
+            "id": "u3_q2",
+            "question": "Vì sao bác sĩ vẫn phải tự giới thiệu tên dù đã đeo bảng tên (name badge)?",
+            "options": [
+              "Vì quy định bắt buộc của bệnh viện tư",
+              "Để kéo dài thời gian khám",
+              "Vì bảng tên thường bị mờ",
+              "Vì bệnh nhân có thể không đeo kính, khó nhìn hoặc không đọc được bảng tên"
+            ],
+            "correctIndex": 3,
+            "explanation": "Bệnh nhân đang nằm viện có thể không đeo kính hoặc thị lực kém/không đọc được chữ nhỏ trên bảng tên."
+          },
+          {
+            "id": "u3_q3",
+            "question": "Nghề nghiệp 'phlebotomist' trong bệnh viện đảm nhiệm công việc chính nào?",
+            "options": [
+              "Lấy mẫu máu xét nghiệm",
+              "Gây mê hồi sức",
+              "Vật lý trị liệu",
+              "Chụp X-quang"
+            ],
+            "correctIndex": 0,
+            "explanation": "Phlebotomist là nhân viên chuyên lấy máu tĩnh mạch để làm xét nghiệm."
           }
         ]
       },
       {
         "id": "u3_s2",
-        "title": "Unit 3: Hướng dẫn & Thủ thuật (Instructions and Procedures) — Bài 2",
-        "pageRange": "PDF tr.17–21",
+        "title": "3.2 Quy trình Thủ thuật: Chọc dò Tủy sống, Rửa tay & Đặt Kim luồn",
+        "pageRange": "PDF tr.19–22",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 3: Hướng dẫn & Thủ thuật (Instructions and Procedures) — Bài 2",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "rule",
+            "title": "Chuỗi từ nối & Động từ mô tả Quy trình (Language Spot)",
+            "text": "Sử dụng các từ nối trình tự: First, Next, Then, Before, After, Once, Immediately, As soon as kết hợp động từ chính xác (wash, sterilize, withdraw, drain, attach) để mô tả các bước thủ thuật mạch lạc."
           },
           {
-            "type": "paragraph",
-            "text": "Students can do I on their own, then form pairs to discuss 2.",
-            "highlights": []
+            "type": "table",
+            "title": "Quy trình Chọc dò dịch não tủy (Lumbar Puncture) & Rửa tay Ngoại khoa (Speaking)",
+            "headers": [
+              "Thủ thuật",
+              "Các bước chuẩn theo đáp án Oxford Medicine 1"
+            ],
+            "rows": [
+              [
+                "Chọc dò tủy sống (Lumbar puncture — Vocabulary Key)",
+                "a Withdraw (rút) | b Drain (dẫn lưu) | c Mark (đánh dấu) | d Wash (rửa tay) | e Obtain (lấy/xin) | f Sterilize (sát khuẩn) | g Prepare (chuẩn bị) | h Attach (gắn ống đo áp lực)."
+              ],
+              [
+                "Rửa tay 10 bước (Handwashing — Speaking Key)",
+                "a Wet hands and forearms | b Take soap | c Rub palm to palm | d Rub with fingers interlaced | e Massage between fingers (palm over back of hand) | f Rub with fingers locked | g Rub rotationally with thumbs interlocked | h Rinse thoroughly | i Dry with paper towel | j Dispose into pedal bin without touching lid."
+              ],
+              [
+                "Đặt kim luồn tĩnh mạch (IV Cannulation — Listening 2)",
+                "Thứ tự: a4, b7, c2, d3, e5, f6, g1. Câu nói với bệnh nhân: 'Can you sit upright / lie flat?', 'Now I'd like you to roll up your sleeve', 'Just relax and keep nice and still for me', 'Can you clench and unclench your fist?'."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "e Obtain g Prepare f Sterilize h Attach 2 The instructions relate to the first stages of a lumbar puncture. (For the full set of instructions, see OHCMT trang 756-7.) — OF laWithdraw cMark — b Drain d Wash",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Language Spot (Polite Requests) Key: Note that 'c' and 'g' in the original list are inappropriate because they are too abrupt. Better alternatives: 1 Can you just pop behind the screen... | 2 ...so if you could turn onto your stomach (for me), please | 3 Just cough for me | 4 I'd like you to stand up for me | 5 Could you (just) tilt your head... | 6 Can you make a tight fist... | 7 I'd like you to keep nice and still...",
+            "vi": "Sửa câu mệnh lệnh cộc lốc thành yêu cầu lịch sự: thêm 'just', 'for me', 'if you could', 'I'd like you to...' để bệnh nhân hợp tác thoải mái hơn trong lúc thăm khám hoặc làm thủ thuật.",
+            "highlights": [
+              "abrupt",
+              "tilt your head",
+              "tight fist",
+              "nice and still"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "E additionalactivity For homework, ask students to choose their own procedure to explain step by step. If possible, they could do this in pairs or groups. Ask them to present their procedure to the class at the following lesson. Allow 5-10 minutes for presentation and 5 minutes for feedback and discussion.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity As an alternative to asking a studentto talk through the set of instructions, ask for volunteers to do it in front ofthe class or for a student to do it with you. Invite feedback first from the student or from the volunteers themselves; then ask the class and then give your own feedback. Ifyou then have other volunteers, allow several to do it. Always encourage constructive feedback. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Allow about 15 minutes forthe discussion. Setting a time limit encourages students to focus and organize their discussion. lt a lso hel ps you to orga n ize and control the classroom activities.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "El additionalactivity Ask students to use the notes made from their discussion to write r5o words explaining the notes taken. This can be a class or homework activity. Language spot Giving instructions",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Go through the introduction as a class. Ask students to work in groups or pairs to do I using the imperative, and 2 using the present simple with You. Invite students to suggest other linking words: then, before, after, when once, immediately, as soon as.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in small groups for 3. They can write down the instructions together, or they can prepare the list verbally, then write it dornm on their own, and compare with each other. You can check students are using the correct language without needingto knowwhatthese steps are. (The OHFP givesfull descriptions of both IM injections and ABG.) — Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do I on their own, form pairs to compare their answers, and then explain the procedure in 2. Allow students to look at the vocabulary the first time they do this. Then ask them to do it again with reference to the diagram only.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students could be encouraged to think about 3 for homework. Put them into groups of three orfourto discuss.Allow about 15 minutes. One group member should take notes for feedback to the class. Before feedback is given, ask each note-taker to summarize what the group discussed. Give a time warning after 10 minutes. Make sure you vary the note-taker and the group members each time you do this type of activity. Set a time limit for feedback. O? | a Wet hands and forearms under runningwater.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "b Take soap from dispenser. c Soap up, rubbingpalm to palm. d Rub with fingers interlaced. e Massage between fingers, right palm over back of left hand, left",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "palm over back of right hand. f Rubwithfingers locked, includingfi ngertips. g Rub rotationallywith thumbs interlocked. h Rinsethoroughly. i Dry hands thoroughly using a papertowel. j Dispose of towel intofoot-operated pedal bin. Do not — re-contaminate hands bytouchingthe bin lid. Reading",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to do I in pairs. Then for 2 they talk briefly about how the verb and noun pairs might relate to the text. This will help them to predict parts ofthe text and develop the general gist before reading. They can then do I on their ornrn before comparing answers with their partners.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups for 4. Either follow the procedure for group discussion as in the Speaking section or make this a whole-class activity, where a student volunteer writes the notes on the board. When you have finished, ask several students to volunteer to summarize the notes taken. 20 Unit l — rc Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask for a volunteer to type up a master listof instructionsto sharewith his / her colleagues. Choose a different student — r, ask for volunteers to type up — ;:::J'.\"",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity Collect photographs of different procedures or ask students to collect them for you. Use them for group discussion / pairwork / randomtesting / class",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity Before playing the recording, students can use the illustrations to give their own instructions (without referring to the Listening script). x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "lf you have access to a clinical dummy, ask students to use it for role-play.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "El additionalactivity Ask students to give instructions to a patient for a lumbar puncture or primary survey. O; | 1 providefeedback",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 administer medications 6 seek help 7 consider feelings",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 undertake procedures 3 assess competence 4 identify strengths 3 1 various 2 solely 3 created 4 expected — 5 very 6 may 7 considered — Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students describe the steps, either verbally or in writing. They then swap partners and take turns explaining the procedure.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or Possible answers Primary Survey Airwav Protect the cervica I spine. Assess for any signs of obstruction. Ascertain patency, establish a patent airway Breathing Determine respiratory rate. Check bilateral chest movement. (For afuller description, see OHCMT p.767) — listening 2 — Giving instructions",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O Students can do I and 2 on their own, then form pairs to do l. Elicit the answer to 4. Then put students in pairs or groups for 5 and 6. Remind them to use polite requests.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or la4 b7 c2 d3 e5 f6 gl 4lVcannulation 5 Possibleanswers Canyou sit in an upright position for me? That's fine. Can you lie down flatfor me? Now I'd like you to roll up your right sleeve above the elbow. OK, thank you.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "lU li ke you to ra ise you r el bow - that's it. (to a pply the tou rn iq uet) Can you liftyour arm for a second for me? (to put a paper towel underneath to collect any blood spills)I hank you. And just stretch out your a rm a nd relax. Tha n k you. Just relax and keep nice and stillfor me, ifyou can. Can you clench and unclench your fist for me? Can you waitfor a second while I get a senior colleague? (if the connula can't be inserted). (See 1HCMI trang 748*9)",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Reading Key (Clinical Competence): 1 provide feedback | 2 undertake procedures | 3 assess competence | 4 identify strengths | 5 administer medications | 6 seek help | 7 consider feelings. Cloze key: 1 various | 2 solely | 3 created | 4 expected | 5 very | 6 may | 7 considered.",
+            "vi": "Cụm động từ cốt lõi trong thực hành thủ thuật: cung cấp phản hồi (provide feedback), thực hiện thủ thuật (undertake procedures), đánh giá năng lực (assess competence), tìm kiếm hỗ trợ (seek help) và cân nhắc cảm xúc người bệnh (consider feelings).",
+            "highlights": [
+              "undertake procedures",
+              "assess competence",
+              "seek help"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 3: Hướng dẫn & Thủ thuật (Instructions and Procedures).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Ghi nhớ bộ động từ thủ thuật: sterilize (sát khuẩn), mark (đánh dấu), withdraw (rút), drain (dẫn lưu), attach (gắn).",
+          "Thành thạo các cụm hướng dẫn bệnh nhân khi đặt đường truyền: roll up your sleeve, clench/unclench your fist, keep nice and still.",
+          "Trình bày quy trình rửa tay 10 bước và cấp cứu ban đầu (Primary Survey: Airway, Breathing) mạch lạc bằng từ nối trình tự."
         ],
         "quiz": [
           {
-            "id": "lq_3_7_0",
-            "question": "Trước khi lấy máu tĩnh mạch hoặc đo huyết áp, khẩu lệnh nào hướng dẫn bệnh nhân xắn tay áo?",
+            "id": "u3_q4",
+            "question": "Khi chuẩn bị đặt kim luồn tĩnh mạch (IV cannulation), bạn muốn bệnh nhân nắm chặt rồi thả lỏng bàn tay để nổi tĩnh mạch. Bạn nói thế nào?",
             "options": [
-              "Take off your shoes, please.",
-              "Bend your knees slightly.",
-              "Could you roll up your sleeve, please?",
-              "Hold your breath for ten seconds."
+              "Close your hand hard!",
+              "Can you clench and unclench your fist for me?",
+              "Move your fingers quickly.",
+              "Don't touch your arm."
+            ],
+            "correctIndex": 1,
+            "explanation": "'Can you clench and unclench your fist for me?' là câu hướng dẫn chuẩn và lịch sự khi lấy máu hoặc đặt kim luồn."
+          },
+          {
+            "id": "u3_q5",
+            "question": "Trong quy trình rửa tay, bước cuối cùng để tránh tái nhiễm khuẩn là gì?",
+            "options": [
+              "Tắt vòi nước bằng tay không",
+              "Lau tay vào áo blouse",
+              "Vứt khăn giấy vào thùng rác đạp chân, không chạm nắp thùng",
+              "Rửa lại bằng cồn 90 độ"
             ],
             "correctIndex": 2,
-            "explanation": "'Roll up your sleeve' nghĩa là xắn tay áo lên để bộc lộ vùng cánh tay/cẳng tay."
+            "explanation": "'Dispose of towel into foot-operated pedal bin. Do not re-contaminate hands by touching the bin lid.'"
           },
           {
-            "id": "lq_3_7_1",
-            "question": "Hành động nào cần thực hiện ngay trước khi yêu cầu bệnh nhân cởi bớt áo để khám bụng hoặc ngực?",
+            "id": "u3_q6",
+            "question": "Chữ viết tắt 'CSF' trong thủ thuật chọc dò tủy sống (lumbar puncture) là viết tắt của từ nào?",
             "options": [
-              "Rời khỏi phòng ngay",
-              "Bật đèn flash điện thoại",
-              "Gọi thêm toàn bộ sinh viên vào xem mà không hỏi",
-              "Kéo rèm che (draw the curtains) và xin phép bệnh nhân để đảm bảo riêng tư"
+              "Central spinal fluid",
+              "Complete blood count",
+              "Cardiac systemic flow",
+              "Cerebrospinal fluid"
             ],
             "correctIndex": 3,
-            "explanation": "Bảo vệ sự riêng tư (privacy) bằng cách kéo rèm và xin phép là chuẩn mực đạo đức nghề nghiệp."
+            "explanation": "CSF = cerebrospinal fluid (dịch não tủy)."
+          }
+        ]
+      },
+      {
+        "id": "u3_s3",
+        "title": "3.3 Trình bày Ca bệnh (Case Presentation) & Ghi chú Hồ sơ (Case Notes)",
+        "pageRange": "PDF tr.21–23",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "tip",
+            "title": "Kỹ năng Đi buồng & Bảo mật Thông tin Bệnh nhân",
+            "text": "Khi trình bày ca bệnh (Case Presentation) hay thảo luận nhóm, luôn đảm bảo tính bảo mật và ẩn danh (confidentiality and anonymity) — không nêu tên thật hoặc chi tiết nhận dạng người bệnh. Nắm vững các ký hiệu tốc ký trong hồ sơ bệnh án Anh."
           },
           {
-            "id": "lq_3_7_2",
-            "question": "Cách diễn đạt nào lịch sự và tự nhiên nhất khi hướng dẫn bệnh nhân đứng dậy trong lúc khám?",
+            "type": "bilingual",
+            "en": "It's my job (Junior Doctor in a Firm) Key: 1 a firm | 2 two senior doctors | 3 specialist registrars (SpR) | 4 specialist registrars (SpR) | 5 the consultant | 6 the consultants' rounds | 7 the junior doctor.",
+            "vi": "Hệ thống phân cấp đội ngũ bác sĩ nội trú/trẻ tại Anh ('a firm'): đứng đầu là bác sĩ chuyên khoa cố vấn (Consultant), bên dưới là các bác sĩ chuyên khoa đang đào tạo nâng cao (Specialist Registrars - SpR) và bác sĩ trẻ (Junior doctor).",
+            "highlights": [
+              "a firm",
+              "specialist registrars",
+              "consultant"
+            ],
+            "vocab": [
+              {
+                "term": "consultant",
+                "ipa": "/kənˈsʌltənt/",
+                "meaning": "bác sĩ chuyên khoa cao cấp / cố vấn"
+              },
+              {
+                "term": "epistaxis",
+                "ipa": "/ˌepɪˈstæksɪs/",
+                "meaning": "chảy máu cam"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "title": "Giải mã Ký hiệu Ghi chú Lâm sàng (Writing — Case Notes Key)",
+            "headers": [
+              "Ký hiệu tốc ký",
+              "Tiếng Anh đầy đủ",
+              "Nghĩa tiếng Việt"
+            ],
+            "rows": [
+              [
+                "WR",
+                "Ward Round",
+                "Đi buồng bệnh"
+              ],
+              [
+                "RTA / RTC",
+                "Road Traffic Accident / Collision",
+                "Tai nạn giao thông đường bộ"
+              ],
+              [
+                "Obs",
+                "Observation(s)",
+                "Theo dõi dấu hiệu sinh tồn"
+              ],
+              [
+                "T°",
+                "Temperature",
+                "Thân nhiệt"
+              ],
+              [
+                "BP",
+                "Blood Pressure",
+                "Huyết áp"
+              ],
+              [
+                "O/E",
+                "On Examination",
+                "Khi thăm khám"
+              ],
+              [
+                "INR",
+                "International Normalized Ratio",
+                "Chỉ số đông máu INR"
+              ],
+              [
+                "LFT",
+                "Liver Function Test",
+                "Xét nghiệm chức năng gan"
+              ],
+              [
+                "U+E",
+                "Urea and Electrolytes",
+                "Xét nghiệm Ure và điện giải đồ"
+              ],
+              [
+                "(H) mane",
+                "Home tomorrow morning",
+                "Xuất viện về nhà sáng mai"
+              ],
+              [
+                "O/P in 6/52",
+                "Out-patient in 6 weeks",
+                "Tái khám ngoại trú sau 6 tuần"
+              ]
+            ]
+          },
+          {
+            "type": "bilingual",
+            "en": "Primary Survey Speaking Key: Airway — Protect the cervical spine; assess for any signs of obstruction; establish a patent airway. Breathing — Determine respiratory rate; check bilateral chest movement.",
+            "vi": "Khảo sát ban đầu trong cấp cứu (Primary Survey): Đường thở (Airway) — bảo vệ cột sống cổ, kiểm tra tắc nghẽn và khai thông đường thở; Hô hấp (Breathing) — đếm nhịp thở và quan sát di động lồng ngực hai bên.",
+            "highlights": [
+              "cervical spine",
+              "patent airway",
+              "bilateral chest movement"
+            ]
+          }
+        ],
+        "summary": [
+          "Hiểu cấu trúc phân cấp 'a firm' tại bệnh viện Anh: Consultant -> Specialist Registrar (SpR) -> Junior doctor.",
+          "Đọc hiểu thành thạo ký hiệu ghi chú nhanh: WR, RTA/RTC, Obs, INR, LFT, U+E, (H) mane, O/P in 6/52.",
+          "Luôn giữ bảo mật danh tính bệnh nhân (confidentiality) khi trình bày ca bệnh hoặc luyện tập đóng vai."
+        ],
+        "quiz": [
+          {
+            "id": "u3_q7",
+            "question": "Trong hồ sơ bệnh án tiếng Anh, ghi chú 'O/P in 6/52' có nghĩa là gì?",
             "options": [
-              "Can you just stand up for me, please?",
-              "Stand up immediately!",
-              "You must stand up now.",
-              "Standing up is required."
+              "Tái khám ngoại trú sau 6 tuần",
+              "Nhập viện lại sau 6 ngày",
+              "Uống thuốc trong 6 tuần",
+              "Làm xét nghiệm lúc 6 giờ 52"
             ],
             "correctIndex": 0,
-            "explanation": "Kết hợp 'Can you just...', 'for me', và 'please' giúp làm mềm câu yêu cầu trong khám lâm sàng."
+            "explanation": "O/P = Out-patient (ngoại trú), và 6/52 là ký hiệu chỉ 6 tuần (trên tổng số 52 tuần trong năm)."
+          },
+          {
+            "id": "u3_q8",
+            "question": "Ký hiệu '(H) mane' ở cuối ghi chú đi buồng (WR) mang ý nghĩa nào?",
+            "options": [
+              "Chuyển khoa hồi sức",
+              "Xuất viện về nhà vào sáng mai",
+              "Chụp X-quang tại giường",
+              "Ngừng toàn bộ thuốc"
+            ],
+            "correctIndex": 1,
+            "explanation": "(H) = Home, mane (tiếng Latin) = buổi sáng; tức là bệnh nhân có thể xuất viện về nhà sáng hôm sau."
+          },
+          {
+            "id": "u3_q9",
+            "question": "Trong bảng phân cấp bệnh viện Anh, vị trí cao nhất phụ trách chính bệnh nhân là ai?",
+            "options": [
+              "Junior doctor",
+              "Phlebotomist",
+              "Consultant",
+              "Practice manager"
+            ],
+            "correctIndex": 2,
+            "explanation": "Consultant là bác sĩ chuyên khoa cao cấp/cố vấn chịu trách nhiệm cao nhất trong nhóm (firm)."
           }
         ]
       }
@@ -1643,558 +1350,422 @@ window.BOOK_CHAPTERS = [
     "id": "4",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
     "title": "Unit 4: Giải thích & Trấn an Bệnh nhân (Explaining and Reassuring)",
-    "pageRange": "PDF tr.22–27",
+    "pageRange": "PDF tr.24–29",
     "sections": [
       {
         "id": "u4_s1",
-        "title": "Unit 4: Giải thích & Trấn an Bệnh nhân (Explaining and Reassuring) — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.22–27",
+        "title": "4.1 Giải thích Thủ thuật bằng Ngôn ngữ Đời thường & Phát âm Hậu tố",
+        "pageRange": "PDF tr.24–26",
         "blocks": [
           {
             "type": "callout",
             "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 4: Giải thích & Trấn an Bệnh nhân (Explaining and Reassuring) — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "title": "Chuyển đổi 3 tầng Từ vựng & Ngữ pháp Giải thích — Unit 4",
+            "text": "Khi giải thích cho đồng nghiệp, ta dùng từ chuyên môn (diverticulitis, gastroscope) và từ bán chuyên môn (visualize, insert). Nhưng khi nói với bệnh nhân trước khi ký cam kết (informed consent), phải chuyển sang từ đời thường (bendy tube, look at, gullet) và dùng 'be going to' hoặc 'What we're going to do next is...' thay vì câu bị động khô khan."
           },
           {
-            "type": "paragraph",
-            "text": "* Tip — Set a time limit of about an hou r for the whole activity, but be flexible.6o round helping5tudents and give a time reminder every 10 minutes to encourage them to orga nize themselves. * Tip",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Before a patient signs a consent form or gives verbal consent, he or she needs to understand clearly what is going to be done. Using 'be going to' implies the intention depends on the patient giving consent. Structures like 'What we are going to do next is...' help avoid using the passive.",
+            "vi": "Trước khi bệnh nhân ký giấy đồng thuận hoặc đồng ý bằng lời, họ cần hiểu rõ điều gì sắp được thực hiện. Dùng cấu trúc 'be going to' cho thấy dự định thực hiện phụ thuộc vào sự chấp thuận của người bệnh, còn 'What we are going to do next is...' giúp tránh câu bị động nặng nề.",
+            "highlights": [
+              "consent form",
+              "be going to",
+              "avoid using the passive"
+            ],
+            "vocab": [
+              {
+                "term": "sub-technical",
+                "ipa": "/ˌsʌb ˈteknɪkl/",
+                "meaning": "từ bán chuyên môn (insert, visualize)"
+              },
+              {
+                "term": "informed consent",
+                "ipa": "/ɪnˈfɔːmd kənˈsent/",
+                "meaning": "đồng thuận sau khi được giải thích đầy đủ"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Remind students about confidentiality and anonymity at alltimes when talking about particular cases. * Tip",
-            "highlights": []
+            "type": "table",
+            "title": "Chuyển đổi Giải thích Nội soi Dạ dày (Gastroscopy — Listening 2 Key)",
+            "headers": [
+              "Từ chuyên môn / bán chuyên môn",
+              "Từ đời thường giải thích cho Bệnh nhân (Lay terms)",
+              "Nghĩa tiếng Việt"
+            ],
+            "rows": [
+              [
+                "oesophagus",
+                "gullet",
+                "thực quản"
+              ],
+              [
+                "anaesthetize",
+                "numb",
+                "gây tê"
+              ],
+              [
+                "pharynx",
+                "throat",
+                "họng"
+              ],
+              [
+                "flexible",
+                "bendy",
+                "mềm dẻo, uốn cong được"
+              ],
+              [
+                "biopsy",
+                "(take a) tiny tissue sample",
+                "sinh thiết / lấy mẫu mô nhỏ"
+              ],
+              [
+                "sedative",
+                "something to help you relax",
+                "thuốc an thần nhẹ"
+              ],
+              [
+                "visualize",
+                "look at / see",
+                "quan sát / nhìn thấy"
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Encourage students to review their preparation and presentation and keep a log ofany significant points. Ask students to review each other. lfyou have a video camera, record the presentations, play back, and discuss. lnstructions and orocedures 21 — language spot Making polite requests to patients",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Pronunciation (Word stress with suffixes): Words ending in '-scopic' always have stress on the second syllable from the end (endoscopic). Most other multi-syllable medical words stress the third syllable from the end (endoscopy /enˈdɒskəpi/, proctoscope /ˈprɒktəskəʊp/, colposcope /ˈkɒlpəskəʊp/, bronchoscope /ˈbrɒŋkəskəʊp/).",
+            "vi": "Quy tắc trọng âm hậu tố y khoa: Từ tận cùng bằng '-scopic' luôn nhấn âm thứ 2 tính từ cuối (endo'scopic). Phần lớn từ nhiều âm tiết khác nhấn âm thứ 3 từ cuối lên (en'doscopy, 'proctoscope, 'colposcope, 'bronchoscope).",
+            "highlights": [
+              "-scopic",
+              "endoscopy",
+              "proctoscope",
+              "colposcope"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Read through the introduction as a class. Students then do I and 2 in pairs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I cand gare inappropriateastheyareveryabrupt. 2 Possible answers 1 Canyou just pop behind the screen ... 2 ... so if you could turn ontoyour stomach (for me), (please). (Thank you)' 3 Just cough for me. 4 ld likeyoutostand upforme. 5 Could you (just)tiltyour head ... 6 Canyou make a tightfist... 7 ld likeyou to keep nice and still ... listening 3 lnstructions",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O Ask students to listen and correct their sentences fromLanguage spot2. It's myjob",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students read the text in I and find the information. Or | 1 afirm",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 two senior doctors 3 specialist registrars (SpR) 4 specialist registrars (SpR) 5 the consultant 6 the consultants' rounds 7 thejuniordoctor — Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to work in groups for l. Get a student from each group to give feedback from their discussion so that you cover the whole class. When you have gone through the checklist, ask if anyone wants to add anything. Some suggestions for discussion would be why each stage is important and usefui (for audience and presenter), how much information to give and when, and how to handle comments. (See OHFP section on'Case presentation'.)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For 2, put students in groups of three. Encourage themto use as many of the Useful expressfons listed as possible. They will need to refer to the detail of this case in Writing?.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For 3 and 4, each student presents the case history he/she has prepared to a partner in another group, who takes notes while listening. Again, encourage them to use the Useful expressions. The listening students write down questions which they then ask the presenters when invited to do so. For 5, students give constructive feedback to the presenter, considering factors such as organization, clarity, and fluency. 22 Unit 3 — tr Tip — FBC =full blood count epistaxis = nose bleed — Wdting Case notes",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "r For t, students discuss in pairs what each note means and what the",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "patient's condition is. Check that students understand the underlined items in 2. Then get themto do 3 on their own. Or IWR",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ward Round road traffic accident 1 rsad traffic collision Observation(s) temperature — RTA/ RTC Obs (r) BP olE INR LFT U+E (H) mane",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "blood pressure on examination internationa I normalized ratio liver function test urea and electrolytes home tomorrow (O/P in 6/52) Out-patient in 6weeks — Che*list, Key words",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "See suggestions on p.5. Go throughthe list of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Background Your students may be used to listening to procedures being describedto them but maynot be familiarwith describing procedures themselves, as they may have to do inteaching settings. Theymaybe even less familiarwith explaining procedures to patients.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The language used in explaining procedures to patients is very different from that used when one health professional is explaining somethingto another.The most obvious difference that comes to mind is in vocabulary -the use of layterms instead of sub-technicalwords andtechnical words that are pure\"medical terminology. Sub-technical words are words like visua lize,insert,attach, etc., i.e. words that are technical, but which may be found in other nonmedicaltechnical fields such as chemistry or engineering. Medical terminology also consists of technical words lilce",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "diverticulitis, g astroscope, anaesthesia, etc., which are words that you would expect to find only in a medical setting. Check up",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity As a whole-class activity, ask students to discuss the similarities and differences in procedures such as gastroscopy in their own countries.Is the equipment different? Who carries out the procedures? tr Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Remember always to keep patient confi dentiality in mi nd.Tell students when they discuss case details not to use real names or say anything (medical or otherwise) which would identify the patient. Pronunciation Word stress — rc Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Before you start the Pronunciation exercise, check students remember what is meant by word stress and know what a suffix is. a — a — Unit4 23",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "When talking to patients, it is not just the vocabulary which is different, but also the grammatical structures that are used. Before a patient signs a consent form or gives verbal consent, he or she needs to understand clearly whatis goingto be done. Usingbe going toimpliesthat the intention is to carry out the procedure, but it depends on the patient giving written or verbal consent. Another feature of explaining procedures to patients is structures such as What we are going to do next is to / What happens next is we ... . These encourage students to use simple language and help to avoid using the passive.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Some procedures,like colonoscopy or colposcopt involve talking about intimate areas of the body. Medical students should not be embarrassed, so it is important that you are not embarrassed either. Useful referencet Oxford Handbook of Clinical Medicine, 7th edition,longmore et al",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_88.jpg",
-            "src": "images/oxf_p_88.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 4: Giải thích & Trấn an Bệnh nhân (Explaining and Reassuring) (PDF tr.88)",
-            "pageRef": "PDF tr.88"
+            "type": "bilingual",
+            "en": "Listening 1 (Patient care — Pre-gastroscopy advice) Key: 1 Stop anti-acid therapy for two weeks beforehand if possible | 2 Nil by mouth (NBM) for 8 hours before procedure (water up to 4 hours pre-op may be OK) | 3 Do not drive if sedation is involved.",
+            "vi": "Dặn dò bệnh nhân trước nội soi dạ dày (Listening 1): ngưng thuốc kháng acid 2 tuần trước soi nếu có thể; nhịn ăn uống (NBM) 8 giờ trước thủ thuật (có thể uống nước lọc trước 4 giờ); không tự lái xe về nếu có dùng thuốc an thần.",
+            "highlights": [
+              "anti-acid therapy",
+              "nil by mouth",
+              "sedation"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 4: Giải thích & Trấn an Bệnh nhân (Explaining and Reassuring).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Phân biệt 3 nhóm từ: chuyên môn (gastroscope), bán chuyên môn (visualize) và đời thường (bendy tube, look at) để giải thích dễ hiểu.",
+          "Thuộc quy tắc trọng âm: '-scopic' nhấn âm áp chót, đa số từ y khoa dài nhấn âm thứ 3 từ cuối lên.",
+          "Dùng 'What we are going to do next is...' và 'be going to' để xin sự đồng thuận tự nhiên trước thủ thuật."
         ],
         "quiz": [
           {
-            "id": "lq_4_8_0",
-            "question": "Sau khi làm thủ thuật có sử dụng thuốc an thần (sedative), bệnh nhân cần được dặn dò kiêng hoạt động nào trong vòng 24 giờ?",
+            "id": "u4_q1",
+            "question": "Khi giải thích nội soi dạ dày cho bệnh nhân, từ đời thường nào thay thế tốt nhất cho 'biopsy'?",
             "options": [
-              "Lái xe, vận hành máy móc và ký kết văn bản pháp lý",
-              "Uống nước lọc",
-              "Nằm nghỉ ngơi tại nhà",
-              "Nói chuyện với người thân"
+              "Cut your stomach open",
+              "Visualize the gullet",
+              "Inject a strong chemical",
+              "Take a tiny tissue sample"
+            ],
+            "correctIndex": 3,
+            "explanation": "Nói 'take a tiny tissue sample' giúp bệnh nhân hiểu chính xác việc sinh thiết mà không sợ hãi."
+          },
+          {
+            "id": "u4_q2",
+            "question": "Từ nào sau đây có trọng âm rơi vào âm tiết thứ 2 tính từ cuối (theo quy tắc '-scopic')?",
+            "options": [
+              "endoscopic",
+              "endoscopy",
+              "endoscope",
+              "bronchoscope"
             ],
             "correctIndex": 0,
-            "explanation": "Thuốc an thần làm giảm phản xạ và khả năng phán đoán trong 24 giờ, nên tuyệt đối không lái xe hay ký giấy tờ quan trọng."
+            "explanation": "Các tính từ tận cùng bằng '-scopic' (như endo'scopic) luôn nhấn âm tiết ngay trước '-ic'."
           },
           {
-            "id": "lq_4_8_1",
-            "question": "Cách giải thích thuật ngữ 'biopsy' nào dễ hiểu nhất đối với bệnh nhân không có chuyên môn y khoa?",
+            "id": "u4_q3",
+            "question": "Dặn dò nào sau đây đúng khi bệnh nhân chuẩn bị nội soi có dùng thuốc an thần (sedation)?",
             "options": [
-              "A complete surgical removal of the stomach",
-              "Taking a tiny sample of tissue to check under a microscope",
-              "Injecting antibiotics into a vein",
-              "Measuring electrical activity of the heart"
+              "Có thể tự lái xe về ngay sau soi",
+              "Không được tự lái xe nếu có dùng thuốc an thần",
+              "Phải uống thật nhiều nước ngay trước khi soi 15 phút",
+              "Ăn nhẹ trước khi soi 1 giờ"
             ],
             "correctIndex": 1,
-            "explanation": "Mô tả sinh thiết là 'lấy một mẫu mô nhỏ để kiểm tra dưới kính hiển vi' giúp bệnh nhân hiểu đúng và đỡ sợ hãi."
-          },
-          {
-            "id": "lq_4_8_2",
-            "question": "Chọn câu sử dụng thể bị động (Passive voice) chính xác để mô tả quy trình xử trí vết thương:",
-            "options": [
-              "The wound cleans by the nurse.",
-              "The wound is cleaning carefully.",
-              "The wound is cleaned carefully before a dressing is applied.",
-              "Cleaning the wound is carefully."
-            ],
-            "correctIndex": 2,
-            "explanation": "Thể bị động hiện tại đơn dùng 'is/are + V3/ed': 'The wound is cleaned...'."
+            "explanation": "Listening 1 nhấn mạnh: 'The patient is advised not to drive if sedation is involved.'"
           }
         ]
       },
       {
         "id": "u4_s2",
-        "title": "Unit 4: Giải thích & Trấn an Bệnh nhân (Explaining and Reassuring) — Bài 2",
-        "pageRange": "PDF tr.22–27",
+        "title": "4.2 Câu Bị động Hiện tại, Tương lai 'be going to' & Ngôn ngữ Trấn an",
+        "pageRange": "PDF tr.25–27",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 4: Giải thích & Trấn an Bệnh nhân (Explaining and Reassuring) — Bài 2",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "rule",
+            "title": "Khi nào dùng Bị động (Passive) vs Chủ động (be going to)?",
+            "text": "Dùng Present Simple Passive khi mô tả quy trình chuẩn cho đồng nghiệp ('The needle is inserted' — lược bỏ 'by the doctor' trừ khi cần nhấn mạnh ai làm: 'by a nurse'). Dùng 'be going to' + từ giảm nhẹ ('just', 'a little', 'tiny', 'straightforward') để trấn an bệnh nhân."
           },
           {
-            "type": "paragraph",
-            "text": "r Elicit the answer to I from the class. Then put students in pairs to do 2. For",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Language Spot 1 Key (Present Passive): 1 The needle is inserted. 2 This procedure is often performed by a nurse. 3 Gentle pressure is then applied to the puncture site. 4 The procedure is explained to the patient. 5 The skin is cleaned. 6 This emergency procedure is not performed by doctors without training. 7 The vein is tapped. 8 Generally, this procedure is not performed by nurses.",
+            "vi": "Đáp án Present Simple Passive: Ở câu 1, 3, 4, 5, 7 lược bỏ tác nhân (agent) vì ngữ cảnh đã rõ là bác sĩ/điều dưỡng; ở câu 2, 6, 8 giữ lại 'by...' vì mục đích câu là nhấn mạnh ai được phép thực hiện thủ thuật.",
+            "highlights": [
+              "is inserted",
+              "performed by a nurse",
+              "puncture site"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "questions 1-3 of 2, encourage students to think about the patient's physical and emotional reaction compared to their onm. For question 4, encourage students to talk about procedures they have done. Remind them that not only is this good language practice, but also good practice for job interviews, where they need to be able to give specific examples of their own rather than an example from atextbook. OF t anen .Mgpg!msmul ,, r,",
-            "highlights": []
+            "type": "table",
+            "title": "Từ vựng Làm dịu & Trấn an Bệnh nhân (Vocabulary & Listening 3)",
+            "headers": [
+              "Từ gây lo lắng",
+              "Từ trấn an thay thế (Reassuring)",
+              "Ví dụ nhấn âm trấn an (Listening 3)"
+            ],
+            "rows": [
+              [
+                "simple",
+                "straightforward",
+                "It's a very straightforward procedure."
+              ],
+              [
+                "some",
+                "a little",
+                "We're just going to blow a little air in."
+              ],
+              [
+                "slightly",
+                "a little bit",
+                "It might feel a little bit uncomfortable."
+              ],
+              [
+                "tiny",
+                "small / scratch / pinprick",
+                "You'll just feel a tiny pinprick."
+              ],
+              [
+                "only",
+                "just",
+                "It only takes about ten minutes."
+              ],
+              [
+                "hardly",
+                "barely",
+                "You'll barely feel anything at all."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "O Students do I and 2. Then they listen and check their answers for 3.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "4 Types of Consent (Speaking 4 Key): 1 Informed consent: patient is made aware of what will happen and why. 2 Implied consent: clear from patient's actions (e.g. offering their arm for blood test). 3 Expressed verbal consent: verbally agrees after explanation. 4 Expressed written consent: both patient and doctor sign a consent form. 5 Consultant consent: given by two senior doctors when a patient lacks capacity (e.g. severe mental illness).",
+            "vi": "5 hình thức Đồng thuận (Consent): (1) Informed consent (đồng thuận trên cơ sở hiểu biết); (2) Implied consent (ngầm định qua hành động, như chìa tay lấy máu); (3) Expressed verbal consent (đồng ý bằng lời); (4) Expressed written consent (ký văn bản); (5) Consultant consent (hai bác sĩ cao cấp xác nhận khi bệnh nhân mất năng lực hành vi).",
+            "highlights": [
+              "Implied consent",
+              "Expressed written consent",
+              "lacks capacity"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Get students to identify the stress patterns in 4 and then decide which of the statements in I is true. In medicine, many words that students will encounter have more than two syllables, where the stress usually falls on the third syllable from the end. A useful guide is to use this as a'rule'and find exceptions, e.g. endoscopic. With words ending in -scopic the stress is always on the second syllable from the end.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups of three to discuss 5. The instruments are a proctoscope /irrokteskaup/, a colposcope /kolpeskeop/, and a bronchoscope /bro4keskeop/; checkthe pronunciation as students are talking. 24 Unit 4",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "El ldditional activity Get students in groups to list as many words as possible withthe suffixes 1-4 fromPronunciation l. Write their answers on the board, and ask students to explain to you what each procedure or item is. Ask for a volunteer to type up a master list for the whole class. Examples might include appen dectomy, tonsillectomy, lump e ct omy, n e p hr e ct omy, m a st e ct o my, Iap ar ot o my, lap ar o s co py, tr a che oto my,",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "ile e ctomy I iliektemil, ile ostomy, ile oto my, hy st e ro s c o py, hy st e r e ct o my . x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Before the lesson, collect pictures ofthe latest instruments and /orold instruments or ask students each to bring in a picture. Get students to discuss them and decide what they are / were used for. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For a wea ker class, stop the record ing after each piece ofadvice and allow students to compare notes. Then play the whole",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "recording straight through once again. Alternatively, playthe recording and ask students to dictate notes toyou to write on the boa rd. Avoid correcting the a nswers at this stage.Anotherwayto dothis isto write the answers on the board, but adding in some m istakes (e.g. n u m ber 1: stop anti-acid therapyforthree weeks) and ask students to listen and correct.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "tl additional activity Ask students in groups to make similar statements about one ofthe procedures carried out with the instruments in the pictures you brought in for Pronunciation 6. Don't let them write the statements dor,rrn: instead, ask for them to be written outforhomework.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity When students have done Ia nguage spot 3-7, ask them to tell you the verbs used in order. List them vertically on the board, then ask students to make a complete sentence for each verb without referring to the book.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or llc 2d 3a 4b 2 endoscope (o..) endoscopy (roor) endoscopic (rooo) 4 (O..) 2 (ooor) 1,3,5 (..a.) 4,6,7 5 3 is true — listening I Patient care",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "f) Students listen and make notes on their own for l, then compare with a partner for 2. They can stay in pairs to do 3.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or | 1 The patient is asked to stop anti-acid therapyfortwo weeks",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "beforehand if possible. 2 The patient is also advised to take nil by mouth for elght hours before the procedure is done, but note that water up to four hours before the operation (pre-op) may be OK. 3 The patient is advised notto drive if sedation is involved. 3 The most common verb form is the Present Simple Passive.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Language spot Expf aining investigations I procedures with the Present Passive",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Go through the introduction as a class if students have not already read it f.or Listening 1,3. Students can then do l.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs for 2. They can then do 3 on their own before pairing up again for 4 and 5. Don't let them write the answers down for 4 so they have to think about the answers for 5.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do 6 onthelr own,then compare with a partner. They remain in pairs for 7. They may want to add to or expand the steps in the procedure. O? | 1 The needle is inserted (bythe doctor).",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 This procedure is often performed by a nurse / nurses. 3 Centle pressure isthen applied tothe puncture site (bythedoctor). 4 The procedure is explained to the patient (by the sister). 5 The skin is cleaned (bythe nurse). 6 This emergency procedure is not performed by doctors without training. 7 Thevein istapped (bythedoctor). 8 Generally, this procedure is not performed by nurses. ln sentences I ,3,4,5,and 7 the agent is left out when explaining a procedure because it is not necessary: it is clear from the context who the agent is. In 2,6, and 8 the agent is necessary because naming the agent is the purpose ofthe sentence. 2le 2b 3a 4c 5d I 1 consent/obtained",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 airlblown 6 patient/given 7 swallow/section 8 mucosa / biopsied",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 anaesthetized 3 sedated 4 endoscopefadvanced 4 1 Obtain informedconsent. 2 Anaesthetizethe pharynx usinga spray. 3 Sedatethe patientto induce drowsiness. 4 Introducethe endoscope and advance itfurther down...",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "S ldditionalactivity Give students the lay terms for parts of the body, and ask them to give you the medical name. Ask students to write these medical names on pieces of paper and take turns sticking them on to a skeleton. Then ask them to write the lay terms onto the labels (or supply them yourself if necessary). Make sure students distingulsh between fingers and toes. If you don't have a skeleton, you could use a rough outline onthe board or a large sheet of paper. Ask for a volunteer to collate the list and type it up for the whole class. * Tip — A gastroscopy is a type ofendoscopy. * Tip",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Defining Conditions for Patients (Speaking 2 Key): Appendicitis: where the appendix is inflamed and has to be removed. Alzheimer's: where someone has memory loss and mood changes. Haemorrhoidectomy: where piles are tied or cut out. Diverticulitis: where sacs/pouches form at weak points in the gut and become inflamed. Sigmoidoscopy: where we look at the colon and take a sample.",
+            "vi": "Cách định nghĩa bệnh & thủ thuật dễ hiểu cho người bệnh bằng cấu trúc 'It's a condition/procedure where...': ruột thừa viêm phải cắt bỏ; trĩ (piles) được thắt hoặc cắt; túi thừa (sacs/pouches) ở thành ruột bị viêm.",
+            "highlights": [
+              "piles",
+              "sacs or pouches",
+              "colon"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 4: Giải thích & Trấn an Bệnh nhân (Explaining and Reassuring).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Biết khi nào giữ lại hoặc lược bỏ tác nhân 'by...' trong câu bị động Present Simple Passive.",
+          "Thay thế từ gây sợ hãi bằng từ giảm nhẹ (straightforward, pinprick, just, barely) và nhấn giọng đúng từ để trấn an.",
+          "Phân biệt 5 mức độ đồng thuận (Implied, Verbal, Written, Informed, Consultant consent)."
         ],
         "quiz": [
           {
-            "id": "lq_4_9_0",
-            "question": "Chọn câu sử dụng thể bị động (Passive voice) chính xác để mô tả quy trình xử trí vết thương:",
+            "id": "u4_q4",
+            "question": "Bệnh nhân tự động xắn tay áo và chìa tay ra khi thấy bạn cầm ống lấy máu. Đây là hình thức đồng thuận nào?",
             "options": [
-              "The wound cleans by the nurse.",
-              "The wound is cleaning carefully.",
-              "The wound is cleaned carefully before a dressing is applied.",
-              "Cleaning the wound is carefully."
+              "Expressed written consent",
+              "Consultant consent",
+              "Implied consent",
+              "Refusal of consent"
             ],
             "correctIndex": 2,
-            "explanation": "Thể bị động hiện tại đơn dùng 'is/are + V3/ed': 'The wound is cleaned...'."
+            "explanation": "Implied consent (đồng thuận ngầm định) được thể hiện qua hành động tự nguyện hợp tác của bệnh nhân."
           },
           {
-            "id": "lq_4_9_1",
-            "question": "Khi giải thích phẫu thuật mở thông đại tràng (colostomy) bằng từ ngữ bình dân, 'gut' và 'tummy wall' chỉ cấu trúc nào?",
+            "id": "u4_q5",
+            "question": "Từ đời thường nào được dùng trong bài để giải thích 'haemorrhoids' (trĩ) cho bệnh nhân?",
             "options": [
-              "Phổi và lồng ngực",
-              "Thận và vùng thắt lưng",
-              "Não và hộp sọ",
-              "Ruột và thành bụng"
+              "Pouches",
+              "Ulcers",
+              "Scratches",
+              "Piles"
             ],
             "correctIndex": 3,
-            "explanation": "'Gut' là cách nói bình dân của ruột (intestine/bowel) và 'tummy wall' là thành bụng (abdominal wall)."
+            "explanation": "Trong Speaking 2: 'haemorrhoidectomy: it's a procedure where piles are tied or cut out.'"
           },
           {
-            "id": "lq_4_9_2",
-            "question": "Sau khi làm thủ thuật có sử dụng thuốc an thần (sedative), bệnh nhân cần được dặn dò kiêng hoạt động nào trong vòng 24 giờ?",
+            "id": "u4_q6",
+            "question": "Trong câu bị động 'This procedure is often performed by a nurse', vì sao không được lược bỏ 'by a nurse'?",
             "options": [
-              "Lái xe, vận hành máy móc và ký kết văn bản pháp lý",
-              "Uống nước lọc",
-              "Nằm nghỉ ngơi tại nhà",
-              "Nói chuyện với người thân"
+              "Vì mục đích của câu là nhấn mạnh người thực hiện là điều dưỡng chứ không phải bác sĩ",
+              "Vì ngữ pháp bắt buộc luôn phải có 'by'",
+              "Vì động từ 'perform' không đi một mình",
+              "Vì đây là câu quá khứ"
             ],
             "correctIndex": 0,
-            "explanation": "Thuốc an thần làm giảm phản xạ và khả năng phán đoán trong 24 giờ, nên tuyệt đối không lái xe hay ký giấy tờ quan trọng."
+            "explanation": "Chỉ giữ lại tác nhân 'by...' khi việc nêu rõ ai là người thực hiện mang thông tin trọng tâm của câu."
           }
         ]
       },
       {
         "id": "u4_s3",
-        "title": "Unit 4: Giải thích & Trấn an Bệnh nhân (Explaining and Reassuring) — Bài 3",
-        "pageRange": "PDF tr.22–27",
+        "title": "4.3 Giải thích Biến chứng (Complications) & Hướng dẫn Sau Thủ thuật",
+        "pageRange": "PDF tr.27–29",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 4: Giải thích & Trấn an Bệnh nhân (Explaining and Reassuring) — Bài 3",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "warning",
+            "title": "Cân bằng giữa Minh bạch Biến chứng và Trấn an Bệnh nhân",
+            "text": "Để đạt Informed Consent, bác sĩ bắt buộc phải nêu các biến chứng có thể xảy ra (thủng thực quản, nhiễm trùng, chảy máu), nhưng cần dùng trạng từ tần suất chính xác (rarely, on the odd occasion) và câu trấn an ('in most cases the procedure is problem-free') để không làm người bệnh hoảng sợ từ chối điều trị."
           },
           {
-            "type": "paragraph",
-            "text": "Allow weaker students to readthe Listening scnpttogether before they do l.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E add:tionalactivity Take one ofthe sentences 1-8, for example",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "We're just going to take somefluidfrom your backbone. Write the sentence on the board and say it withthe main stress on different words: j ust, fluid, your, b ackbone. Ask students to identifythe main stress and give you the meaning in each case. Once they are familiar with this, ask them to work in groups to vwite their own sentences using words like simple, or other reassuring words. Go round checking the sentences. Ask them to work with a partner from another group and say their sentences to each other. The partner says the word which is being stressed and explains the meaning. Explaining and reassuring 25",
-            "highlights": []
-          },
-          {
-            "type": "bilingual",
-            "en": "5 Blow air into the stomach via the side channel in the endoscooe ... 6 Give the patient a plastic mouth guard to bite on. 7 Askthe patientto swallowthefirst section ofthe endoscope. 8 Biopsy the stomach m ucosa usi ng the thin'grabbing' instrument ... 6 1,2 / 3,6,7 / 4,5, 8 Note: 2 and 3 occur closely together, as do7 and 4. Listening 2 Explaining gastroscopy (endoscopy)",
-            "vi": "Thuật ngữ cần nhớ: Biopsy (Sinh thiết — lấy mẫu mô nhỏ để xét nghiệm mô bệnh học dưới kính hiển vi)",
-            "vocab": [
-              {
-                "term": "Biopsy",
-                "meaning": "Sinh thiết — lấy mẫu mô nhỏ để xét nghiệm mô bệnh học dưới kính hiển vi",
-                "ipa": ""
-              }
+            "type": "table",
+            "title": "Thang Trạng từ Tần suất Giải thích Biến chứng (Vocabulary & Listening 4)",
+            "headers": [
+              "Mức độ",
+              "Trạng từ chính",
+              "Từ đồng nghĩa / Cụm tương đương"
             ],
-            "highlights": [
-              "Biopsy"
+            "rows": [
+              [
+                "0% (Không bao giờ)",
+                "never",
+                "at no time"
+              ],
+              [
+                "Hiếm khi",
+                "rarely",
+                "seldom, almost never, not often, on the odd occasion"
+              ],
+              [
+                "Thỉnh thoảng",
+                "sometimes",
+                "occasionally, now and then"
+              ],
+              [
+                "Thường / Hay gặp",
+                "often",
+                "frequently, regularly"
+              ],
+              [
+                "Thông thường",
+                "usually",
+                "typically, habitually, generally, commonly"
+              ],
+              [
+                "100% (Luôn luôn)",
+                "always",
+                "necessarily (trong ngữ cảnh phủ định: not necessarily)"
+              ]
             ]
           },
           {
-            "type": "paragraph",
-            "text": "O Students listen and do I and 2. For 2, the lay words may be phrases rather than a single word. You may need to play the recording again. They can then do 3-5 in oairs",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O? I Steps 1, 3,2,4,8,and5. 2l gullet 4bendy 2 numb 5 (take)a tinytissue sample 3 throat 6 somethingto helpyou relax — 7 look at 8 belch 9 see",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Listening 4 (Discussing complications) Key: 1 a mild sore throat | 2 you may feel a bit tired afterwards | 3 chest infection or pneumonia | 4 bleeding or infection in the gut | 5 puncture the gullet or stomach. Reassuring phrases: 'I can assure you that in most cases the procedure is problem-free.' / 'But remember this does not mean that you will necessarily get these as well.'",
+            "vi": "Các biến chứng cần giải thích trước nội soi dạ dày: đau họng nhẹ, hơi mệt sau thủ thuật, nhiễm trùng ngực/viêm phổi, chảy máu hoặc nhiễm trùng ruột, hiếm gặp hơn là thủng thực quản hoặc dạ dày. Luôn kèm câu trấn an: 'Đa số trường hợp đều diễn ra suôn sẻ và không biến chứng.'",
+            "highlights": [
+              "problem-free",
+              "puncture the gullet",
+              "not necessarily"
+            ]
           },
           {
             "type": "bilingual",
-            "en": "I o..: flexible, biopsy, sedative, visualize 4 'l We're goingto do something called a gastroscopy. 2 Whatwe are goingtodo isto havea lookatyourgulletandyour stomach to see what's going on there. 3 First, we're goingto giveyou somethingto helpyou relax. 4 We are goingto pass a bendytube,which is nothickerthanyour little finger, down through your throat into your stomach. 5 The tube will have a tiny camera on the end so that we can look at you r stomach. 6 We're also going to blow some air intoyour stomach to help us see a bit better 7 lfwe see anything, whatwe can do istake atinytissue sample. Vocabulary — Reassuring",
-            "vi": "Thuật ngữ cần nhớ: Sedative (Thuốc an thần giúp bệnh nhân thư giãn và giảm lo âu khi làm thủ thuật) · Biopsy (Sinh thiết — lấy mẫu mô nhỏ để xét nghiệm mô bệnh học dưới kính hiển vi)",
+            "en": "Writing — Complications of ABG & IV Injections Key: ABG: bleeding, haematoma, arterial damage and peripheral ischaemia, infection, pain, local tendon/nerve damage. IV injections: anaphylaxis, drug overdose, local irritation, thrombophlebitis, leakage of drug from tissued cannula, haematoma.",
+            "vi": "Biến chứng cần biết của Khí máu động mạch (ABG: chảy máu, tụ máu, tổn thương động mạch/thiếu máu chi, nhiễm trùng, đau, tổn thương gân/thần kinh) và Tiêm tĩnh mạch (IV: sốc phản vệ, quá liều, kích ứng tại chỗ, viêm tắc tĩnh mạch, thoát mạch do chệch kim luồn, tụ máu).",
+            "highlights": [
+              "haematoma",
+              "peripheral ischaemia",
+              "anaphylaxis",
+              "thrombophlebitis"
+            ],
             "vocab": [
               {
-                "term": "Sedative",
-                "meaning": "Thuốc an thần giúp bệnh nhân thư giãn và giảm lo âu khi làm thủ thuật",
-                "ipa": ""
+                "term": "haematoma",
+                "ipa": "/ˌhiːməˈtəʊmə/",
+                "meaning": "khối tụ máu"
               },
               {
-                "term": "Biopsy",
-                "meaning": "Sinh thiết — lấy mẫu mô nhỏ để xét nghiệm mô bệnh học dưới kính hiển vi",
-                "ipa": ""
+                "term": "anaphylaxis",
+                "ipa": "/ˌænəfɪˈlæksɪs/",
+                "meaning": "sốc phản vệ"
+              },
+              {
+                "term": "thrombophlebitis",
+                "ipa": "/ˌθrɒmbəʊfləˈbaɪtɪs/",
+                "meaning": "viêm tắc tĩnh mạch"
               }
-            ],
-            "highlights": [
-              "Sedative",
-              "Biopsy"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "Students do I and 2. You may want to ask them to give reasons for their answers in t, for example, how would each statement make the patient feel, how could it have been said differentlv? O.r t sentences 5and7 2 1 simple *straightforward",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 tinY - small, scratch PinPrick 6 only --+ just 8 hardly + [31s1y — 2 some-alittle 3 slightlY - a little bit — listening 3 Emphasis",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O Students llsten and do I on their own, then discuss 2 in pairs. Ask them what they would say and discuss the need for and implications of explaining detail in such situations. They remain in their pairs for 3. O.r I l simple 3 just 5 ten 6 only 2 just 4 tiny — 7 pleasant 8 anything",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The doctor emphasizes the words to reassure the patient. 25 Unit 4",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity In groups, ask students to write another sentence describing a different part of each procedure in 2, beginningWhat.... This can be set as homework.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity Usingtheir own knowledge, ask groups of students to prepare a brieftalk lasting no more than five minutes on any aspect ofone ofthe procedures in 2. They should appoint someone to lead the discussion and someone to take notes. Give them about 15 minutes to prepare. Then ask each group to present their talk to the class. Allow questions and comments aft er each presentation. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "ERCP = endoscopic retrograde cholangiopancreatography /ke,lrendSieo,pagkridtng refi / — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In role-play practice, remind students to seek consent where necessarv",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Possible answer The doctor could acknowledgethat it is scary and then emphasize that it won't take long or that it isn't as bad as it sounds. The doctor needs to explain the procedure so that he / she can obtain informed consent, but giving all the detail can scare the patient! Possible answer The doctor might talk aboutthe feeling afterwards, point outthe risks of the procedure, and answerthe patient's questions.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Language spot Explaining plocedures with be going to future",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Read the introduction as a class before students do l, either on their own or in pairs, taking turns to say a sentence for their partner to transform. Put them in pairs to do 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O.r I 1 We're going to remove a tiny piece of tissue from your bowel.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Whatwe're goingto dothen is attach the end ofthe gutto an opening in your tummy wall. 3 We're goi ng to ta ke a ti ny piece of tissue from the neck of your wom b. 4 What we're goingto do afterthat is (to) passthistubethrough the urethra. 5 What we're going to do then is (to) remove the glands i n you r a rm pit. 6 What happens next is that a tiny piece ofyour lung is removed ,/ What we are goingto do next is (to) remove a tiny piece ofyour lung. 7 What happens next isatube isthen passed down /Whatweare going to do next is to pass a tube down past the prostate into your bladder. 8 What happens next isthatwe/Whatwe are goingtodo next is (to) inject a dye into the pancreatic and bile ducts so that we can see them. 9 We're goingto use a mesh to repairthe muscle. 2a7 b5 c2 d1 e3 f8 g h6 i9- — Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do l. Encourage them to use What ... / be going to and the Useful expressions. For 2, ask students to expand the notes into full sentences using the expressions listed. They will be practising these sentences with a partner in the next exercise.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students work in pairs for 3, taking turns asking questions about the conditions in 2, and answering using the explanations they have devised. They can remain in pairs to do 4 or you could do it as a whole class.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "OF 2 1 appendicitis: it's a condition wherethe appendix is inflamed and it has to be removed. 2 Alzheimer's disease: it's a condition where someone has memory loss and mood changes, for which the cause is not known. 3 haemorrhoidectomy: it's a proced ure where piles a re tied or cut out. 4 diverticulitis: it's a condition where sacs or pouches form at weak points in the gut. When the sacs are infected, inflammation occurs and causes pain, diarrhoea, and constipation. 5 sigmoidoscopy: it's a procedure where we look at the colon and take a sample if necessary.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Reading Key (Gastroscopy Leaflet): 1 Don't eat (4–6 hours before) | 2 relaxed (sedative) | 3 operate machinery (for 24 hours) | 4 somebody to accompany you home | 5 not foolproof | 6 a mild sore throat.",
+            "vi": "Hướng dẫn bệnh nhân sau nội soi (Reading Key): nhịn ăn 4–6 giờ trước soi; thuốc an thần giúp thư giãn; không vận hành máy móc trong 24 giờ; cần có người thân đưa về; lưu ý xét nghiệm không chính xác tuyệt đối 100% (not foolproof) và có thể đau họng nhẹ.",
+            "highlights": [
+              "operate machinery",
+              "accompany you home",
+              "not foolproof"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 4: Giải thích & Trấn an Bệnh nhân (Explaining and Reassuring).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Sử dụng đúng thang trạng từ tần suất (never -> rarely/seldom -> sometimes -> often -> usually -> always) khi trao đổi nguy cơ.",
+          "Kết hợp nêu biến chứng đầy đủ với câu trấn an ('does not mean you will necessarily get these').",
+          "Nắm chắc các biến chứng của ABG và tiêm truyền tĩnh mạch (haematoma, anaphylaxis, thrombophlebitis) để giải thích bằng ngôn ngữ bình dân."
         ],
         "quiz": [
           {
-            "id": "lq_4_10_0",
-            "question": "Sau khi làm thủ thuật có sử dụng thuốc an thần (sedative), bệnh nhân cần được dặn dò kiêng hoạt động nào trong vòng 24 giờ?",
+            "id": "u4_q7",
+            "question": "Trong giải thích biến chứng cho bệnh nhân, cụm từ nào đồng nghĩa với 'rarely'?",
             "options": [
-              "Lái xe, vận hành máy móc và ký kết văn bản pháp lý",
-              "Uống nước lọc",
-              "Nằm nghỉ ngơi tại nhà",
-              "Nói chuyện với người thân"
-            ],
-            "correctIndex": 0,
-            "explanation": "Thuốc an thần làm giảm phản xạ và khả năng phán đoán trong 24 giờ, nên tuyệt đối không lái xe hay ký giấy tờ quan trọng."
-          },
-          {
-            "id": "lq_4_10_1",
-            "question": "Cách giải thích thuật ngữ 'biopsy' nào dễ hiểu nhất đối với bệnh nhân không có chuyên môn y khoa?",
-            "options": [
-              "A complete surgical removal of the stomach",
-              "Taking a tiny sample of tissue to check under a microscope",
-              "Injecting antibiotics into a vein",
-              "Measuring electrical activity of the heart"
+              "Habitually",
+              "On the odd occasion / Seldom",
+              "Frequently",
+              "Necessarily"
             ],
             "correctIndex": 1,
-            "explanation": "Mô tả sinh thiết là 'lấy một mẫu mô nhỏ để kiểm tra dưới kính hiển vi' giúp bệnh nhân hiểu đúng và đỡ sợ hãi."
+            "explanation": "'Seldom' và 'on the odd occasion' đều có nghĩa tương đương 'rarely' (hiếm khi)."
           },
           {
-            "id": "lq_4_10_2",
-            "question": "Chọn câu sử dụng thể bị động (Passive voice) chính xác để mô tả quy trình xử trí vết thương:",
+            "id": "u4_q8",
+            "question": "Biến chứng 'thrombophlebitis' khi tiêm tĩnh mạch là tình trạng gì?",
             "options": [
-              "The wound cleans by the nurse.",
-              "The wound is cleaning carefully.",
-              "The wound is cleaned carefully before a dressing is applied.",
-              "Cleaning the wound is carefully."
+              "Sốc phản vệ toàn thân",
+              "Thủng thực quản",
+              "Viêm tắc tĩnh mạch",
+              "Thiếu máu ngoại vi"
             ],
             "correctIndex": 2,
-            "explanation": "Thể bị động hiện tại đơn dùng 'is/are + V3/ed': 'The wound is cleaned...'."
+            "explanation": "Thrombophlebitis là tình trạng viêm tĩnh mạch kèm hình thành huyết khối tại vị trí đặt kim truyền."
+          },
+          {
+            "id": "u4_q9",
+            "question": "Sau khi nội soi có dùng thuốc an thần, bệnh nhân được dặn không làm gì trong vòng 24 giờ?",
+            "options": [
+              "Không uống nước",
+              "Không nói chuyện",
+              "Không nằm nghỉ",
+              "Không vận hành máy móc hoặc lái xe"
+            ],
+            "correctIndex": 3,
+            "explanation": "Theo Reading Key: không vận hành máy móc (operate machinery) hoặc lái xe trong 24 giờ sau dùng thuốc an thần."
           }
         ]
       }
@@ -2204,527 +1775,374 @@ window.BOOK_CHAPTERS = [
     "id": "5",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
     "title": "Unit 5: Kê đơn & Quản lý Thuốc (Dealing with Medication)",
-    "pageRange": "PDF tr.28–33",
+    "pageRange": "PDF tr.30–34",
     "sections": [
       {
         "id": "u5_s1",
-        "title": "Unit 5: Kê đơn & Quản lý Thuốc (Dealing with Medication) — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.28–33",
+        "title": "5.1 Nguyên tắc Kê đơn An toàn, Tuân thủ Điều trị (Concordance) & Nhóm thuốc",
+        "pageRange": "PDF tr.30–31",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 5: Kê đơn & Quản lý Thuốc (Dealing with Medication) — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "x Tip — A good introduction to any reading exercise can be to get students to predict the content ofthe text from titles, headings, pictu res. etc.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity At the end ofthis section, ask students in pairs to take turns selecting a procedure and describing the possible complications to a patient. Ask them to describe two or three procedures each. Explaining and reassuring 27",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 anaesthesia: it's a procedure whereyou are given a general anaesthetic to putyou to sleep before an operation and then you come round after it is over. { Informed consent is given afterthe patient has been made aware of what is goingto happen and why. lmplied consent is not explicitly stated but clear from the patient's actions, for example, if the patient offers you their arm when you are about to take blood. Expressed verbal consent is when information about a procedure is explained and the patient verbally agrees to have it done. Expressed written consent is when an extensive explanation is given and the patient and the doctor both sign a consent form. Consultant consent is given bytwo senior doctors where a patient lacks capacityto consentthemselves, for example in cases of severe mentalillness. (Fo r fu rther i nform ation, see OHCMT trang 554- 5.) — Reading",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Get students to predict the content of the text in l, e.g. what information about the preparation, after-effects, reliability, and side-effects of gastroscopy might be givento patients.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do 2 on their own, then form pairs for 3 and 4. Thev should do 4 with books closed.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 2 1 Don't eat 4 somebodyto accompanyyou home 2 relaxed 5 notfoolproof 3 operate machinery 6 a mild sorethroat I 1 What doyou need to dofor 4-6 hours beforethe procedure?",
-            "highlights": []
+            "variant": "warning",
+            "title": "An toàn Kê đơn & Nghĩa vụ Giải thích Cân bằng — Unit 5",
+            "text": "Kê đơn an toàn đòi hỏi chính xác liều (trẻ em vs người lớn), tần suất, đường dùng và kiểm tra dị ứng (phân biệt dị ứng thật vs tác dụng phụ thông thường để không bỏ lỡ thuốc cứu mạng như penicillin). Tuân thủ điều trị (compliance/concordance) phụ thuộc lớn vào cách bác sĩ giải thích lợi ích song song với tác dụng phụ mà không làm bệnh nhân hoảng sợ."
           },
           {
             "type": "bilingual",
-            "en": "2 How will the sedative makeyou feel? 3 What should you not dofor 24hoursafterthe sedative? 4 What doyou need afterthe operation? 5 How successful arethe results ofthetest? 6 What do some people have afterwards? Vocabulary — Explaining complications and leassuring the patient — Students can do I and 2 in pairs.",
-            "vi": "Thuật ngữ cần nhớ: Sedative (Thuốc an thần giúp bệnh nhân thư giãn và giảm lo âu khi làm thủ thuật)",
+            "en": "Explanations about benefits and side effects have to be finely balanced so that the patient can make an informed choice about whether or not they will take the medication. Refer to the dictum 'primum non nocere' (First, do no harm).",
+            "vi": "Việc giải thích lợi ích và tác dụng phụ phải cân bằng tinh tế để người bệnh đưa ra lựa chọn sáng suốt. Luôn ghi nhớ châm ngôn y khoa 'primum non nocere' (Trước hết, không gây hại).",
+            "highlights": [
+              "concordance",
+              "informed choice",
+              "primum non nocere"
+            ],
             "vocab": [
               {
-                "term": "Sedative",
-                "meaning": "Thuốc an thần giúp bệnh nhân thư giãn và giảm lo âu khi làm thủ thuật",
-                "ipa": ""
+                "term": "compliance / concordance",
+                "ipa": "/kəmˈplaɪəns/",
+                "meaning": "sự tuân thủ / đồng thuận dùng thuốc"
+              },
+              {
+                "term": "anaphylaxis",
+                "ipa": "/ˌænəfɪˈlæksɪs/",
+                "meaning": "phản vệ / sốc phản vệ"
+              },
+              {
+                "term": "generic drug",
+                "ipa": "/dʒəˈnerɪk drʌɡ/",
+                "meaning": "thuốc gốc (tên hoạt chất)"
               }
-            ],
-            "highlights": [
-              "Sedative"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "O? llusually 3never 2 often 4 rarelv Order of frequency: never, rarely, sometimes, often, usually, always 2 rarelyr seldom, almost never, not often sometimes: occasionally, now and then often : freq uently, regula rly us ua I ly: typica I ly, ha bitua I ly, gene ra I ly, com mon ly — 5 always 6 sometimes — Listening 4 — Discussing com plications",
-            "highlights": []
+            "type": "table",
+            "title": "8 Thuốc thiết yếu, Phân loại & Phát âm (Check up Key)",
+            "headers": [
+              "Tên thuốc (IPA)",
+              "Nhóm thuốc (IPA)",
+              "Tác dụng chính"
+            ],
+            "rows": [
+              [
+                "paracetamol /ˌpærəˈsiːtəmɒl/",
+                "analgesic /ˌænəlˈdʒiːzɪk/",
+                "Giảm đau, hạ sốt (relieve pain)."
+              ],
+              [
+                "cyclizine /ˈsaɪklɪziːn/",
+                "antiemetic /ˌæntiɪˈmetɪk/",
+                "Chống buồn nôn và nôn (reduce nausea and vomiting)."
+              ],
+              [
+                "salbutamol /sælˈbjuːtəmɒl/",
+                "respiratory /rɪˈspɪrətri/",
+                "Giãn phế quản (widen the bronchi)."
+              ],
+              [
+                "aspirin /ˈæsprɪn/",
+                "analgesic / cardiovascular",
+                "Giảm đau; chống kết tập tiểu cầu, phòng nhồi máu cơ tim."
+              ],
+              [
+                "amoxicillin /əˌmɒksɪˈsɪlɪn/",
+                "antibiotic /ˌæntibaɪˈɒtɪk/",
+                "Kháng sinh điều trị nhiễm khuẩn (fight infection)."
+              ],
+              [
+                "ranitidine /rəˈnɪtɪdiːn/",
+                "gastrointestinal",
+                "Điều trị trào ngược dạ dày-thực quản (GORD)."
+              ],
+              [
+                "chlorphenamine /klɔːˈfenəmiːn/",
+                "antihistamine /ˌæntiˈhɪstəmiːn/",
+                "Kháng histamin điều trị dị ứng, sốc phản vệ."
+              ],
+              [
+                "diazepam /daɪˈæzɪpæm/",
+                "sedative / hypnotic",
+                "An thần, giảm kích động (make patients less agitated)."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "O Students can do t in pairs. They listen and do 2-4 on their own. PIay the recording again if necessary. They then listen again to do 5. 28 Unit4 — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "lf students need prompting for l, refer them to the last section ofthe Readi ng text on p.33. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "While students are talking about medical matters, listen and use this as a learning opportu n ity to bu ild you r understa nd ing of the subiect.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "S ldditionalactivity Collect a range of pictures showing different emotions to bring to the class. Put the students into groups and give each group two or three different pictures. Ask them to discuss the emotions being shown and how they would deal with them. Ask the groups to present their pictures to the ciass and describe how they would deal with each situation. Ask them to taik about visual cues in their own cultures / countries.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity You can ask students to explain the complications to you in lay terms. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "lfstudents are reluctantto'act a oart'in role-plays, remind them that it is betterto oractise now and make mistakes on each otherthan on a real patient!",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 21 amildsorethroat 2 you mayfeel a bittired afterwards 3 [some people can get] a chest infection or pneumonia 4 some bleeding or infection in the gut 5 [it] can also puncture the gullet or stomach I Sothe patient is awareofthem before he signsthe consentform. I occasionallY - on the odd occasion automatically - necessari ly seldom + rarely 5 I I can assureyou that in most cases the procedure is problem-free. 2 But rememberthis does not meanthatyou will necessarily get these as well. 3 ... but this happens very rarely. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do I and 2 on their own or in pairs. Get them to discuss 3 with a partner. Then ask for suggestions from the whole class. They can remain in pairs to do 4. Orlalb6cld2e5f4",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 1b 2e 3c/f 4f/ c 5a 6d { a constipation, infection b abdominal discomfort, perforatlon c pain, bleeding d headache, nausea, paralysis e (dependingonthedrugs):vomiting/ nausea, hair loss f pain, bleeding,collapsed lung g pancreatitis, bleeding — Proiect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "You can suggest students use other websites they know of and suggest",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "other procedures for them to investigate, for example, colonoscopy or bronchoscopy. You could ask them to briefly present their findlngs to the class using some of the language learnt in this unit, as if explaining the procedure to a patient, i.e. gentle, reassuring, etc. Writing",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do I and 2 in pairs and 3 and 4 on their own. For 4, ask them to use layterms and reassuring language.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs for 5, with one of them acting as the patient.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O; l ABG: bleeding, haematoma, arterialdamage and peripheral ischaemia, infection, pain, localtendon / nerve change lV injections: anaphylaxis, drug overdose, local irritation, thrombophlebitis, leakage of d rug from tissued cannula, haematoma — Checklist, Key words",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "See suggestions on p.5. Go throughthe list of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks. Background",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_90.jpg",
-            "src": "images/oxf_p_90.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 5: Kê đơn & Quản lý Thuốc (Dealing with Medication) (PDF tr.90)",
-            "pageRef": "PDF tr.90"
+            "type": "bilingual",
+            "en": "Patient Care Guidelines Key: 1 Check paediatric vs adult doses and consult a senior colleague if unfamiliar. 2 Verify allergy type (true allergy vs predictable adverse reaction) so you don't wrongly withhold life-saving penicillin. 3 Ensure patient understands how to take the drug (avoiding taking all tablets at once). 4 Avoid creating drug dependency.",
+            "vi": "Hướng dẫn an toàn dùng thuốc (Patient Care Key): kiểm tra liều trẻ em/người lớn; phân biệt dị ứng thật với phản ứng phụ thông thường; kiểm tra xem bệnh nhân có hiểu cách uống đúng không (tránh uống dồn toàn bộ viên một lần); và phòng tránh lệ thuộc thuốc.",
+            "highlights": [
+              "true allergy",
+              "drug dependency",
+              "senior colleague"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 5: Kê đơn & Quản lý Thuốc (Dealing with Medication).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Cân bằng giữa lợi ích và tác dụng phụ khi tư vấn để tăng tỷ lệ tuân thủ dùng thuốc (concordance).",
+          "Phân biệt đúng 8 nhóm thuốc cơ bản và phát âm chuẩn tên hoạt chất (paracetamol, salbutamol, amoxicillin, chlorphenamine).",
+          "Luôn kiểm tra loại phản ứng dị ứng trước khi loại bỏ kháng sinh đầu tay như penicillin."
         ],
         "quiz": [
           {
-            "id": "lq_5_11_0",
-            "question": "Cụm động từ 'wear off' trong câu 'You may feel a little sore when the anaesthetic wears off' có nghĩa là gì?",
+            "id": "u5_q1",
+            "question": "Thuốc 'cyclizine' thuộc nhóm thuốc nào và có công dụng gì?",
             "options": [
-              "Thuốc bắt đầu phát huy tác dụng",
-              "Thuốc bị hết hạn sử dụng",
-              "Thuốc hết tác dụng dần",
-              "Thuốc gây dị ứng nặng"
-            ],
-            "correctIndex": 2,
-            "explanation": "'Wear off' nghĩa là tác dụng của thuốc (như thuốc tê, thuốc giảm đau) giảm dần và mất hẳn."
-          },
-          {
-            "id": "lq_5_11_1",
-            "question": "Lời khuyên quan trọng nhất khi kê đơn thuốc kháng sinh đường uống cho bệnh nhân là gì?",
-            "options": [
-              "Ngưng thuốc ngay khi hết sốt",
-              "Chia sẻ thuốc cho người nhà nếu triệu chứng giống nhau",
-              "Uống gấp đôi liều nếu quên một cữ",
-              "Uống đủ toàn bộ liệu trình (complete the full course) ngay cả khi thấy đỡ hơn"
-            ],
-            "correctIndex": 3,
-            "explanation": "Dùng đủ liệu trình giúp tiệt trừ vi khuẩn hoàn toàn và phòng ngừa kháng kháng sinh."
-          },
-          {
-            "id": "lq_5_11_2",
-            "question": "Trên đơn thuốc tiếng Anh, ký hiệu 'tds' (ter die sumendus) hướng dẫn bệnh nhân uống thuốc với tần suất nào?",
-            "options": [
-              "3 lần mỗi ngày",
-              "1 lần mỗi ngày",
-              "2 lần mỗi ngày",
-              "4 lần mỗi ngày"
+              "Antiemetic — giảm buồn nôn và nôn",
+              "Antibiotic — diệt vi khuẩn",
+              "Antihistamine — chống dị ứng",
+              "Analgesic — giảm đau"
             ],
             "correctIndex": 0,
-            "explanation": "od = 1 lần/ngày, bd = 2 lần/ngày, tds = 3 lần/ngày, qds = 4 lần/ngày."
+            "explanation": "Cyclizine là thuốc chống nôn (antiemetic), giúp giảm buồn nôn và nôn."
+          },
+          {
+            "id": "u5_q2",
+            "question": "Châm ngôn Latin 'primum non nocere' trong kê đơn an toàn có nghĩa là gì?",
+            "options": [
+              "Luôn kê thuốc đắt tiền nhất",
+              "Trước hết, không gây hại cho người bệnh",
+              "Chỉ dùng thuốc tiêm tĩnh mạch",
+              "Kê đơn theo yêu cầu của người nhà"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Primum non nocere' = First, do no harm (Trước hết, không gây hại)."
+          },
+          {
+            "id": "u5_q3",
+            "question": "Tại sao cần phân biệt 'dị ứng thật' (true allergy) với 'tác dụng phụ nhẹ' khi bệnh nhân khai dị ứng penicillin?",
+            "options": [
+              "Để tăng liều penicillin lên gấp đôi",
+              "Vì penicillin không bao giờ gây sốc phản vệ",
+              "Để tránh tước mất của bệnh nhân một loại kháng sinh cứu mạng nếu thực chất không phải dị ứng thật",
+              "Để tiết kiệm chi phí xét nghiệm"
+            ],
+            "correctIndex": 2,
+            "explanation": "Nếu phản ứng trước đó chỉ là tác dụng phụ nhẹ không phải dị ứng thật, việc cấm dùng có thể khiến bệnh nhân mất đi thuốc điều trị tối ưu."
           }
         ]
       },
       {
         "id": "u5_s2",
-        "title": "Unit 5: Kê đơn & Quản lý Thuốc (Dealing with Medication) — Bài 2",
-        "pageRange": "PDF tr.28–33",
+        "title": "5.2 Viết tắt Đơn thuốc (Latin Abbreviations), Cụm Động từ & Can / May",
+        "pageRange": "PDF tr.31–33",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 5: Kê đơn & Quản lý Thuốc (Dealing with Medication) — Bài 2",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "rule",
+            "title": "Cảnh báo An toàn Đơn thuốc: Không viết 'μg' bằng tay!",
+            "text": "Trong đơn thuốc viết tay, TUYỆT ĐỐI tránh viết ký hiệu Hy Lạp 'μg' (microgram) vì chữ μ rất dễ bị đọc nhầm thành 'm' (mg — milligram), dẫn đến quá liều gấp 1.000 lần! Hãy viết rõ 'mcg'. Khi giải thích tác dụng phụ, dùng 'can / may' (khả năng có thể xảy ra) thay vì 'will' (chắc chắn xảy ra)."
           },
           {
-            "type": "paragraph",
-            "text": "The administration of drugs requires attention on a number of levels. First of all, there is a need for accuracy about the dosage (for children and adults) and the frequency and the method of delivery. Which patients should be given a drug and whetherthey have any allergies also needs to be taken into consideration. There are safety considerations about drug dependency and possible harm, so doctors need to know when to seek advice about the administration of drugs, especially if they are unfamiliar with them.",
-            "highlights": []
+            "type": "table",
+            "title": "Giải mã Viết tắt Đơn thuốc Latin & Đường dùng (Vocabulary Key)",
+            "headers": [
+              "Viết tắt",
+              "Tiếng Latin / Đầy đủ",
+              "Nghĩa trong Đơn thuốc"
+            ],
+            "rows": [
+              [
+                "od / om / on",
+                "omni die / omni mane / omni nocte",
+                "1 lần/ngày / mỗi sáng / mỗi tối"
+              ],
+              [
+                "bd / tds / qds",
+                "bis die / ter die sumendus / quater die",
+                "2 lần/ngày / 3 lần/ngày / 4 lần/ngày"
+              ],
+              [
+                "prn",
+                "pro re nata",
+                "khi cần (as required)"
+              ],
+              [
+                "stat",
+                "statim",
+                "ngay lập tức (liều đầu tiên)"
+              ],
+              [
+                "po / PR",
+                "per os / per rectum",
+                "đường uống / đường trực tràng"
+              ],
+              [
+                "IV / IM / SC",
+                "intravenous / intramuscular / subcutaneous",
+                "tĩnh mạch / tiêm bắp / tiêm dưới da"
+              ],
+              [
+                "INH / NEB",
+                "by inhalation / by nebuliser",
+                "đường hít / khí dung"
+              ],
+              [
+                "mcg (tránh μg)",
+                "microgram",
+                "1/1.000 mg (viết 'mcg' để tránh nhầm với mg)"
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Another important aspect of drug treatment is compliance, or concordance. It is one thing for a doctor or nurse to prescribe a medicatlon, and another thing for the patient to comply with the advice given. The first factor which has a bearing on compliance is the way in which the doctor presents the benefits and side effects of any medication to the patient. Check up",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Prescription Reading Practice Key: Paracetamol: Give 1 g four times a day by mouth, max 4 g/24h. Loperamide: Give 4 mg as required by mouth, max 16 mg/24h. Ranitidine: Give 150 mg twice a day by mouth, max 300 mg/24h. Atorvastatin: Give 10 mg once a day by mouth, max 80 mg/24h.",
+            "vi": "Đọc hiểu y lệnh chuẩn: Paracetamol 1g uống 4 lần/ngày (tối đa 4g/24h); Loperamide 4mg uống khi cần (tối đa 16mg/24h); Ranitidine 150mg uống 2 lần/ngày (tối đa 300mg/24h); Atorvastatin 10mg uống 1 lần/ngày (tối đa 80mg/24h).",
+            "highlights": [
+              "maximum of 4 grams",
+              "as required",
+              "twice a day"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "S ldditionalactivity Check the pronunciation and stress ofthe medications; a paracetamol /pcrr si:telnol/ b qyclizine /'sarklrzi:nr c salbutamol/siel'bju:tanrnl/ d aspirin/'iesprrn/ e amoxiciliin /a,moksr'srlrn/ f ranitidine /rr'nrtrdi:n/ g chlorphenamine /kb:'fenemi:n/ h diazepam/dar'ezapem/",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or the categories: 1 antibiotic/,&ntibar'otrk/ 2 analgesic,aenel'd3i:zrk 3 antiemetic/,anti:e'metrk/ 4 sedatlve /'sedatrv/, hypnotic /hrp'notrk/ 5 gastroin!99tinal /,grstraorn'testrnl/ 6 antih:igtamine /,tenti:'hrstami:n/ 7 cardiov4gcular /,ko:diaii'veskjala/ 8 respiratory/'resprrtri, res'prratri/",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ndditionalactivity Divide the class into two groups and turn the discussion on generic forms of drugs into a debate, for and against. Patient care — Unit 5 29",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Explanations about benefits and side effects have to be finely balanced so that the patient can make an informed choice about whether or not they will take the medication. If patients understand the benefits to themselves without being frightened offby the side effects, they may be more inclined to take the medication. So it is crucial for doctors to know how to communicate effectively in this area.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "There are, of course, other factors which can affect whether a patient will comply with a prescription, such as the patient's situation or ability to follow a regimen. The elderly, for example, may find compliance difficult. The timing of the doses may also affect the patient beneficially or adversely - see the Readfng text on p.42.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Lastly, safety is of course a major consideration when administering medication, so any mistakes (or potential mistakes), however minor, need to be carefully monitored.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Useful reference: OxJord Handbookfor the Foundation Programme,2nd edition, Hurley et al",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do I on their own. Note that aspirin is considered a cardiovascular drug, which may be a point for discussion. Let them do 2 in pairs. They can discusslasaclass.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "'::, Students discuss 4 in pairs or groups. Points to consider: Ioss of income for",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "drug manufacturers; cost of researching drugs could lead to increased cost to patient or reduction in future research for other drugs; resulting benefits / detriments to poor / wealthy countries.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or t le 2ald 3b 4h 5f 6b/g 7d 8c 2 a relieve pain b reduce nausea and vomiting c widen the bronchi d relieve pain; thin the blood / help the blood flow more easily, and hel p prevent heart attacks e fight infection f treat gastro-oesophageal reflux disease g treat reactions to drugs or anaphylactic shock h make patients less agitated",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students discuss I and 2 in pairs or groups. Ask each group to make a list of all the guidelines on large sheets of paper or flipcharts, or the computer. 30 Unit 5",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "S ndditionalactivity .A.sk students to give you additional abbreviations to write on the board and then ask them to give the meaning. Try to limit these to prescribing medication.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or | 1 Thedosesmaybedifferentforchildrenandadults.lfyouare",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "u nfa m ilia r with a d rug, you may give the wrong dose. 2 lt is important not to use a drug ifyou are unsure about anything. You may give the wrong dosage. A senior colleague can adviseyou. 3 Checkthetype ofthe reaction, e.g.true allergy,toxic effect, predictable adverse reaction, idiosyncratic reaction. lf the reaction is mild, it is possibleyou maydenya patient a life-saving drug, e.g. penicillin. Conversely, giving a drug to which a patient is allergic can cause anaphylaxis, ataxia, etc. Refer to the dictum primum non nocere (= First, do no harm) first advocated by",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Hippocrates; examine the balance between the seriousness of the complaint and the degree of allergic reaction. 4 The patient might not understand howtotakethe medication; for example, he / she could take a ll of the tablets you prescribe at one time. 5 lt is important notto create dependenceon drugs.There may be home remedies available; drugs are expensive, and in some cases advice about lifestyle may work just as well. (Other answers are possible. See OHCMT p.8.) 2 Other possible guidelines might include: . distinguish between minor and major illnesses . decide whetheryour prescription may be misused . listthe benefits, side-effects, and contraindications ofthe medication . tryto ensurethatthe patient understandsthe benefits and side effects so that they will agree to take the medication and then actuallytake it. Vocabulary Abbreviations",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do I on their own, then compare with a partner. They can then remain in pairs for 2 and f.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or l1c(peros) 4g(omnidie) 2 f(prorenata) 5 e 3 d(statim) 6b 2 on (omni nocte): at night — 7 a (omnimane) — bd (bis die): twice a day",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "tds (ter die sumendus): to be taken three times a day qds (quater die sumendus):to be taken four times a day",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8h: every eight hours lV: intravenous 5C: subcutaneous",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4-6h: every4-6 hours 1-4h: every l*4 hours lM: intramuscular — PR (per rectum): bythe rectum INH: by inhalation — NEB: by nebuliser mg: milligram — F8: mlcrogram — ml: millilitre",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Language Spot (Phrasal Verbs & Can/May) Key: Phrasal verbs: 1 pointed out (chỉ ra) | 2 take out (lấy ra) | 3 Writing out (viết đơn) | 4 look at (xem kỹ) | 5 get into a routine (tạo thói quen) | 6 Get in touch with (liên hệ) | 7 cutting down (cắt giảm). Can/May Key: 1 will | 2 probably | 3 may not | 4 possibility | 5 can | 6 may.",
+            "vi": "Cụm động từ dùng thuốc (Phrasal verbs): point out (chỉ ra lợi ích/tác dụng phụ), write out a prescription (kê đơn), get into a routine (tạo thói quen uống thuốc đúng giờ), cut down (giảm tải công việc tim). Dùng 'can/may' để diễn tả tác dụng phụ có thể gặp nhưng không bắt buộc ai cũng bị.",
+            "highlights": [
+              "pointed out",
+              "get into a routine",
+              "cutting down"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 5: Kê đơn & Quản lý Thuốc (Dealing with Medication).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Thuộc lòng các viết tắt đơn thuốc: od, bd, tds, qds, prn, stat, po, IV, IM, SC, INH, NEB.",
+          "Luôn viết 'mcg' thay vì 'μg' trên đơn thuốc viết tay để phòng ngừa quá liều 1.000 lần.",
+          "Dùng 'can/may' + trạng từ tần suất khi tư vấn tác dụng phụ và dùng phrasal verbs tự nhiên (get into a routine, cut down)."
         ],
         "quiz": [
           {
-            "id": "lq_5_12_0",
-            "question": "Trên đơn thuốc tiếng Anh, ký hiệu 'tds' (ter die sumendus) hướng dẫn bệnh nhân uống thuốc với tần suất nào?",
+            "id": "u5_q4",
+            "question": "Ký hiệu 'qds' (quater die sumendus) trên đơn thuốc có nghĩa là gì?",
             "options": [
-              "3 lần mỗi ngày",
-              "1 lần mỗi ngày",
-              "2 lần mỗi ngày",
-              "4 lần mỗi ngày"
+              "Uống 2 lần mỗi ngày",
+              "Uống 3 lần mỗi ngày",
+              "Uống ngay lập tức một liều duy nhất",
+              "Uống 4 lần mỗi ngày"
+            ],
+            "correctIndex": 3,
+            "explanation": "bd = 2 lần/ngày, tds = 3 lần/ngày, qds = 4 lần/ngày."
+          },
+          {
+            "id": "u5_q5",
+            "question": "Vì sao bệnh viện khuyến cáo viết 'mcg' thay cho 'μg' trong y lệnh viết tay?",
+            "options": [
+              "Vì chữ μ viết tay dễ nhầm thành chữ 'm' (mg), gây quá liều gấp 1.000 lần",
+              "Vì máy in không có chữ μ",
+              "Vì 'mcg' là viết tắt tiếng Latin",
+              "Vì 'μg' chỉ dùng cho trẻ em"
             ],
             "correctIndex": 0,
-            "explanation": "od = 1 lần/ngày, bd = 2 lần/ngày, tds = 3 lần/ngày, qds = 4 lần/ngày."
+            "explanation": "Chữ μ viết tay dễ bị đọc nhầm thành 'm' (milligram), dẫn đến sai sót liều gấp 1.000 lần."
           },
           {
-            "id": "lq_5_12_1",
-            "question": "Ký hiệu 'PRN' (pro re nata) trên đơn thuốc giảm đau có nghĩa là gì?",
+            "id": "u5_q6",
+            "question": "Cụm động từ 'get into a routine' khi dặn bệnh nhân uống thuốc có nghĩa là gì?",
             "options": [
-              "Uống trước bữa ăn sáng",
-              "Dùng khi cần thiết (as required)",
-              "Tiêm tĩnh mạch chậm",
-              "Ngừng thuốc ngay lập tức"
+              "Ngừng uống thuốc đột ngột",
+              "Tạo thói quen uống thuốc đều đặn đúng giờ",
+              "Đổi sang thuốc khác",
+              "Uống thuốc lúc đói"
             ],
             "correctIndex": 1,
-            "explanation": "PRN nghĩa là 'as required' — bệnh nhân chỉ dùng thuốc khi có triệu chứng (ví dụ khi đau hoặc sốt)."
-          },
-          {
-            "id": "lq_5_12_2",
-            "question": "Cụm động từ 'wear off' trong câu 'You may feel a little sore when the anaesthetic wears off' có nghĩa là gì?",
-            "options": [
-              "Thuốc bắt đầu phát huy tác dụng",
-              "Thuốc bị hết hạn sử dụng",
-              "Thuốc hết tác dụng dần",
-              "Thuốc gây dị ứng nặng"
-            ],
-            "correctIndex": 2,
-            "explanation": "'Wear off' nghĩa là tác dụng của thuốc (như thuốc tê, thuốc giảm đau) giảm dần và mất hẳn."
+            "explanation": "'Try to get into a routine for taking medication' = cố gắng tạo thói quen uống thuốc đều đặn."
           }
         ]
       },
       {
         "id": "u5_s3",
-        "title": "Unit 5: Kê đơn & Quản lý Thuốc (Dealing with Medication) — Bài 3",
-        "pageRange": "PDF tr.28–33",
+        "title": "5.3 Tư vấn Lợi ích – Tác dụng phụ & Báo cáo Sai sót Thuốc (Incident Report)",
+        "pageRange": "PDF tr.32–34",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 5: Kê đơn & Quản lý Thuốc (Dealing with Medication) — Bài 3",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "tip",
+            "title": "Văn hóa An toàn Người bệnh (Patient Safety) & Báo cáo Sai sót",
+            "text": "Thừa nhận và báo cáo kịp thời sai sót kê đơn (near-miss / incident) không phải là biểu hiện yếu kém mà là trách nhiệm chuyên môn cao nhất trong y khoa lấy người bệnh làm trung tâm. Luôn kiểm tra chéo với dược sĩ và điều dưỡng."
           },
           {
-            "type": "paragraph",
-            "text": "paracetamol: Cive the patient 1 gram of paracetamol fourtimes a day,by mouth, up to a maximum of 4 grams. loperamide: Cive the patient 4 m il ligra ms of loperamide as required, by mouth, upto a maximum of 16 milligrams. ranitidine: Cive the patient 150 milligrams of ranitidine twice a day, by mouth, upto a maximum of 300 milligrams. atorvastatin: Cive the patient 10 milligrams of atorvastatin once a day,by mouth, upto a maximum of 80 milligrams. * Tip",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Listening 1 (Drug Chart) & Listening 2 (Benefits & Side Effects) Keys: Drug Chart: 1 Tramadol | 2 15/10/09 | 3 IM | 4 13/10/09 | 5 11.30 | 6 4h | 7 prn | 8 IM | 9 SN Bond. Aspirin Counselling (Listening 2): 'It thins the blood / helps to prevent further attacks'; possible side effects: upset stomach, dark and smelly stools, bleeding (nose bleeds) or shortness of breath — reassure: 'you may not get any of them'.",
+            "vi": "Tư vấn thuốc sau nhồi máu cơ tim (Listening 2): Giải thích lợi ích của aspirin ('làm loãng máu, ngừa cơn đau tim tái phát') trước, rồi nêu tác dụng phụ cần theo dõi (đau dạ dày, phân đen có mùi hôi, chảy máu cam, khó thở) kèm lời trấn an 'bác có thể không gặp tác dụng phụ nào cả'.",
+            "highlights": [
+              "thins the blood",
+              "dark and smelly stools",
+              "may not get any of them"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "While students a re doing the role-play, watch discreetly, but don't interfere. Make notes about language, pronunciation, body language, etc. Ask students to give feedbacktotheir oartner and remind them whythis is important-to help understand theirstrengths and weaknesses, in orderto help them improve. Students may want to dothe role-playagain. Discuss the role-play with the class as a whole. You cou ld invite students to do the exercise with you -this benefits you both, building upyour confidence and knowledge whilst a llowing the students to interact with a morefluent soeaker. rc Tip — Ml = myocardial infarction — Dea I i ng with medication3l — Listening I A drug chart",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Reading Key (Improving Compliance): 1 Fewer side effects and improved convenience of use | 2 Medicines prescribed for preventive purposes | 3 Younger people | 4 Combined educative, practical, and emotionally/behaviourally supportive interventions | 5 Meeting patients' individual needs | 6 Informed choices | 7 Improving self-management skills.",
+            "vi": "7 yếu tố cải thiện tuân thủ dùng thuốc (Reading Key): ít tác dụng phụ và tiện sử dụng; lưu ý thuốc dự phòng và người trẻ tuổi dễ bỏ thuốc; kết hợp giáo dục + hỗ trợ thực tế (hộp chia thuốc theo ngày) + hỗ trợ tâm lý hành vi.",
+            "highlights": [
+              "preventive purposes",
+              "self-management skills",
+              "individual needs"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "C) irnate sure students understand the chart in l. They then Iisten and do 2. 64h 1 prn 8rM 9 SN Bond — h I 1 Tramadol — 215/10/09 3tM 413/1O/O9 5 r1.30 — Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students into A / B pairs. You may want to put the As and Bs in groups first to study the role-play cards. Check that they understand the procedure and all the answers. It's myjob",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do l, then in groups to discuss 2. Suggest different angles, e.g. safety of the patient, up-to-date knowledge, misuse of medication. Ask students how they might feel if they were patients. Also point out the availability of drugs on the internet.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Still in their groups, students discuss 3. Ask them what they think about other health professionals such as nurses, pharmacists, and dentists being able to prescribe medication.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "yes acute and chronic individualized care To help improve concordance A master's in cardiovascular medicine and training in the diagnosis and management of common medical conditions in this specialty. She provides much of the same basic, non-emergency care as physicians. Or t't — listening 2 Benefits and side effects",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O pr.t students in pairs to do L They then listen and do 2 on their own, comparing with a partner for 3.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O ror 4 and 5, students listen and check answers and compare them with",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "the Listening script.They can work in pairs to do 6.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 2 1 verygoodprogress/letyougohome 2 aboutyour medication 3 feelfreetodoso 4 by mouth once a day after a mealfrom now on 5 itthinsthe blood / helpsto preventfurther attacks 6 asyou may not get anyofthem 7 an upset stomach /the stools of some people dark and smelly/ bleeding (e.g. nose bleeds) or shortness of breath — 32 Unit 5 — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Set a time limit of 2-3 m in utes for the roleplay. Afterwards, discuss it with the whole class, looking at it first from the patient's point of view (i.e. why the patient might behave in a certain way), a nd then how the doctor has to dealwith this",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "EI ldditionalactivity Ask students to select other drugs that they are familiar with and explain the benefits and side effects.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "H ldditionalactivity Your students may want to discuss other drugs such as diuretics, vasodilators, or ACE inhibitors. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "lfnecessary, referthem to p.34for a review ofadverbs offrequency. (See OHCMT trang 100-110 for lists of benefits and side effects.) — Speaking — * Studentsworkinpairsto dol-4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O'r llYes 2Yes 3Yes 4Yes 2 Yes, the doctor does involve the patient in making decisions about taking the medication by asking the following questions: /s eveything OK sofar?/OK. Would you like to go through everything and explain it to me? This is to ensure the patient has understood and that they are happy with takingthe medication, which will increase the likelihood of compliance. I Possible answers The doctor cou ld have asked how the patient felt about taking the",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "medication; whether he wou ld be able to take it every day; whether he was able to keep to a routine in taking medication; whether he always took allthe medication given to him. language spot Phrasalverbs",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Read the introduction as a class before students do the exercise.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O'r 1 The doctor pointed (out)a few benefits and a few side-effects (out). 2 You could keep a pill box with the days of the week on it and take (out) the ta blets (out) each day. 3 Writing (out) a prescription (out) requires great care. 4 Don't forget to look at the instructions on the label. 5 Trytoget intoa routinefortaking medication ifyou can. 6 Get in touch with the hospital immediately if anything changes. 7 lt works by cutting (down)the workload of the heart (down). Language spot Explaining side effects. can / may",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Readthe introduction as a class before students complete I ontheir ornm. Then form pairs to do 2. 3 may not 4 possibility 5 can 6 may — OF | 1 will — 2 probably — Speaking — s — Put students in groups ofthree to discuss l.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For 2 and l, ask two of the students in the group to take turns explaining the medication to each other while the third gives feedback.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For 4, ifyou have access to video recording equipment, let students record their dialogue in 2 and use it as feedback to help them improve.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Writing — Incident Report Key: Case 1: The patient was prescribed flumazenil 200 mcg IV up to 1 mg, despite being epileptic (stated on the drug chart). Noted by Dr Duncan; patient did not take it; alternative drug prescribed. Case 2: The patient was prescribed tetracycline 250–500 mg / 6h despite being photosensitive. Noted by the pharmacist; alternative drug prescribed.",
+            "vi": "Mẫu báo cáo sự cố kê đơn (Writing Key): Ca 1 — Kê nhầm flumazenil cho bệnh nhân động kinh (epileptic), được BS Duncan phát hiện kịp thời; Ca 2 — Kê tetracycline cho bệnh nhân nhạy cảm ánh sáng (photosensitive), được dược sĩ chặn lại trước khi bệnh nhân uống.",
+            "highlights": [
+              "despite being epileptic",
+              "photosensitive",
+              "alternative drug"
+            ],
+            "vocab": [
+              {
+                "term": "epileptic",
+                "ipa": "/ˌepɪˈleptɪk/",
+                "meaning": "mắc bệnh động kinh"
+              },
+              {
+                "term": "photosensitive",
+                "ipa": "/ˌfəʊtəʊˈsensətɪv/",
+                "meaning": "nhạy cảm với ánh sáng"
+              }
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 5: Kê đơn & Quản lý Thuốc (Dealing with Medication).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Khi tư vấn thuốc mới, luôn hỏi lại bệnh nhân để xác nhận họ đã hiểu ('Would you like to go through everything and explain it to me?').",
+          "Nhóm thuốc dự phòng và bệnh nhân trẻ tuổi có nguy cơ không tuân thủ cao hơn; cần kết hợp hỗ trợ giáo dục và nhắc lịch.",
+          "Khi viết báo cáo sự cố thuốc, nêu rõ thuốc/liều đã kê, chống chỉ định trên hồ sơ, người phát hiện và phương án xử trí thay thế."
         ],
         "quiz": [
           {
-            "id": "lq_5_13_0",
-            "question": "Cụm động từ 'wear off' trong câu 'You may feel a little sore when the anaesthetic wears off' có nghĩa là gì?",
+            "id": "u5_q7",
+            "question": "Khi giải thích tác dụng của aspirin liều thấp cho bệnh nhân sau nhồi máu cơ tim, bác sĩ nên nói thế nào cho dễ hiểu?",
             "options": [
-              "Thuốc bắt đầu phát huy tác dụng",
-              "Thuốc bị hết hạn sử dụng",
-              "Thuốc hết tác dụng dần",
-              "Thuốc gây dị ứng nặng"
+              "It inhibits cyclooxygenase irreversibly.",
+              "It causes gastrointestinal haemorrhage.",
+              "It thins the blood and helps prevent further heart attacks.",
+              "It is an analgesic for bone pain."
             ],
             "correctIndex": 2,
-            "explanation": "'Wear off' nghĩa là tác dụng của thuốc (như thuốc tê, thuốc giảm đau) giảm dần và mất hẳn."
+            "explanation": "'It thins the blood and helps to prevent further attacks' là cách giải thích lợi ích rõ ràng, dễ hiểu cho bệnh nhân."
           },
           {
-            "id": "lq_5_13_1",
-            "question": "Lời khuyên quan trọng nhất khi kê đơn thuốc kháng sinh đường uống cho bệnh nhân là gì?",
+            "id": "u5_q8",
+            "question": "Trong phần Reading Unit 5, nhóm bệnh nhân nào thường có tỷ lệ tuân thủ dùng thuốc thấp hơn?",
             "options": [
-              "Ngưng thuốc ngay khi hết sốt",
-              "Chia sẻ thuốc cho người nhà nếu triệu chứng giống nhau",
-              "Uống gấp đôi liều nếu quên một cữ",
-              "Uống đủ toàn bộ liệu trình (complete the full course) ngay cả khi thấy đỡ hơn"
+              "Bệnh nhân dùng thuốc giảm đau cấp tính",
+              "Bệnh nhân chỉ uống 1 viên duy nhất",
+              "Bệnh nhân đang nằm hồi sức tích cực",
+              "Bệnh nhân trẻ tuổi và người dùng thuốc dự phòng (preventive)"
             ],
             "correctIndex": 3,
-            "explanation": "Dùng đủ liệu trình giúp tiệt trừ vi khuẩn hoàn toàn và phòng ngừa kháng kháng sinh."
+            "explanation": "Đáp án Reading chỉ ra người trẻ tuổi (younger people) và thuốc kê cho mục đích dự phòng (preventive purposes) dễ bị bỏ dở."
           },
           {
-            "id": "lq_5_13_2",
-            "question": "Trên đơn thuốc tiếng Anh, ký hiệu 'tds' (ter die sumendus) hướng dẫn bệnh nhân uống thuốc với tần suất nào?",
+            "id": "u5_q9",
+            "question": "Trong Incident Report ca số 2, vì sao bệnh nhân không được dùng tetracycline?",
             "options": [
-              "3 lần mỗi ngày",
-              "1 lần mỗi ngày",
-              "2 lần mỗi ngày",
-              "4 lần mỗi ngày"
+              "Bệnh nhân có tình trạng nhạy cảm ánh sáng (photosensitive)",
+              "Bệnh nhân bị hen phế quản",
+              "Bệnh nhân bị suy thận cấp",
+              "Bệnh nhân dị ứng paracetamol"
             ],
             "correctIndex": 0,
-            "explanation": "od = 1 lần/ngày, bd = 2 lần/ngày, tds = 3 lần/ngày, qds = 4 lần/ngày."
+            "explanation": "Hồ sơ ghi rõ bệnh nhân bị photosensitive (nhạy cảm ánh sáng) — chống chỉ định với tetracycline."
           }
         ]
       }
@@ -2733,563 +2151,323 @@ window.BOOK_CHAPTERS = [
   {
     "id": "6",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
-    "title": "Unit 6: Lối sống & Dự phòng (Lifestyle)",
-    "pageRange": "PDF tr.34–40",
+    "title": "Unit 6: Lối sống & Tư vấn Dự phòng (Lifestyle)",
+    "pageRange": "PDF tr.35–41",
     "sections": [
       {
         "id": "u6_s1",
-        "title": "Unit 6: Lối sống & Dự phòng (Lifestyle) — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.34–40",
+        "title": "6.1 Thương lượng Thay đổi Hành vi & Khai thác Tiền sử Gia đình – Xã hội",
+        "pageRange": "PDF tr.35–37",
         "blocks": [
           {
             "type": "callout",
             "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 6: Lối sống & Dự phòng (Lifestyle) — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "title": "Phỏng vấn Tạo động lực (Negotiation) thay vì Ra lệnh — Unit 6",
+            "text": "Thay đổi thói quen (hút thuốc, rượu bia, ít vận động, béo phì) rất khó. Đừng ép buộc bằng 'You must / You should', mà hãy thương lượng (negotiate) và đưa ra 2–3 lựa chọn thực tế phù hợp hoàn cảnh sống của bệnh nhân (đưa quá nhiều lựa chọn sẽ khiến họ bị 'tê liệt quyết định' — paralysed by indecision)."
           },
           {
-            "type": "paragraph",
-            "text": "* Tip — This is a sensitive issue, as students may not like admitting to making mistakes: it may seem to indicate weakness and a lack of professionalism.You may need to reassure students that in a patient-centred approach to medicine,the opposite is true. * Tip",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Any attempt at modulating patients' behaviour is a matter of negotiation, not through forcing your opinion using should/ought to/must, but by coaxing, encouraging, and presenting options that fit an individual patient's lifestyle.",
+            "vi": "Mọi nỗ lực điều chỉnh hành vi người bệnh đều là quá trình thương lượng, không phải áp đặt bằng 'phải/nên', mà bằng cách thuyết phục nhẹ nhàng, khích lệ và đưa ra những lựa chọn phù hợp với lối sống riêng của từng bệnh nhân.",
+            "highlights": [
+              "negotiation",
+              "coaxing",
+              "individual patient's lifestyle"
+            ],
+            "vocab": [
+              {
+                "term": "sedentary lifestyle",
+                "ipa": "/ˈsedntri ˈlaɪfstaɪl/",
+                "meaning": "lối sống tĩnh tại, ít vận động"
+              },
+              {
+                "term": "paralysed by indecision",
+                "ipa": "/ˈpærəlaɪzd/",
+                "meaning": "bối rối không chọn được vì quá nhiều phương án"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "A microgram (pg)is1/1,0OO,000 of a gram, or 1/1,000 of a milligram.The abbreviation",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Listening 1 (Family & Social History) Keys: Useful questions: Home: 'Do you live on your own? What type of accommodation do you have? Are there any stairs?' | Occupation: 'What do you do for a living? Have you ever been unemployed?' | Alcohol: 'Do you drink alcohol? How many units?' | Stress/Money: 'Is everything OK at home? Do you have any financial difficulties?'",
+            "vi": "Khai thác tiền sử xã hội trước khi khuyên thay đổi lối sống: hỏi về nơi ở (có cầu thang không), nghề nghiệp/thất nghiệp, lượng rượu tính theo đơn vị (units), và khó khăn tài chính/gia đình. Nếu không hỏi hoàn cảnh mà khuyên 'hãy thư giãn đi', lời khuyên sẽ trở nên vô cảm và phản tác dụng.",
+            "highlights": [
+              "accommodation",
+              "How many units",
+              "financial difficulties"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "ltgisoften used in scientific literature, but it is recommended that hospitals do not use this abbreviation in handwritten orders due to the risk that the Creek letter pr could be mistaken for an m, resulting in a thousandfold overdose. The abbreviation mcg is recommended i nstead. Dealing with medication 33 — Reading",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "a Students do I on their own, then work in groups for 2. Encourage them to",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "give their own opinions and reaction to the statistics, and to search for more of their own if possible. They can use examples from their own experience, whilst always maintaining patient confidentiality. Or 11 2",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Fewer side effects and im proved convenience of use Medicines prescribed for preventive purposes Younger people A combined use of educative, practical, and emotionally and behaviou ra I ly su pportive i nterventions Meeting patients' individual needs and priorities Informed choices lmproving self-management skills and compliance in medicine ta ki ng — J 4 — Proiect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to search for the information on the web in class or at home, in particular reiating to how incidents of drugs being prescribed wrongly are dealt with. The questions can be used for discussion or as part of their research. Writing",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do l-3 on their own, then discuss 4 and 5 in groups. In 4, you could highiight the patient's safety and the need to be constantly vigilant. For 5, get students to discuss the relationship between mistakes in medicine and culture.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 3 1 The patient was prescribed flumazenil 200 mcg lV up to 1 mg, despite the patient being epileptic. (This was stated on the drug chart.)This was noted by Dr Duncan. The patient did not take flumazenil. The team doctor responsible was contacted and an a lternative drug was prescri bed. 2 The patient was prescribed tetracycline 25O-5O0 / 6h despite being photosensitive. (This was stated on the drug chart.). This was noted bythe pharmacist.The patientdid nottakethe tetracycline. The team doctor responsible was contacted and a n alternative drug was prescribed. Checklist, Key words",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "See suggestions on p.5. Go throughthe list of words to check students' pronunciation and understandlng. Remind students to transfer useful words and phrases to their vocabulary notebooks. 34 Unit 6 — Background",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "People's lifestyles can have a huge impact on their health. From a lifestyle point of view,the major health issues are obesity, smoking, alcohol, stress, and lack of exercise. If we think from our own personal experience, changing the way people behave is far from easy.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Any attempt at modulating patients'behaviour is a matter of negotiation, using strategies that involve the patients themselves. This is achieved not through forcing one's own opinion on the patient or ordering them to do something by using should / ought to / musl but by coaxing and encouraging patients, and presenting options from which the patient is likelyto make a choice.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Another issue, of course, is whether the patient wants to make the choices being offered. It is worth remembering that if too many options are presented, the patient may be paralysed by indecision.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Choices need to be presented in a way that fits an individual patient's lifestyle. There is no point, for — Check up",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ndditionalactivity You can use the photographs as a resource for student presentations: each group can choose a photograph and do a mlnipresentation on people's attitudes and lifestyles. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "It can be helpfulto set a time limitfor any discussion such as that in l, and set a target forthe number ofanswers vou exoect students to come uo with.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "example, in encouraging a patient to exercise by getting off a bus one stop early when going to work if the patient does not use buses or no buses go near their work. Patients might then begin to lose faith in the doctor's attempts to help them. So the options need to be patient-centred, taking into account the patient's way of life. Another strategy is to involve patients by finding out what they think they can do and / or if what you suggest would work for them, and if not, whether they could adapt it.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Effective negotiation on the part of a doctor or nurse also requires sympathy (feeling for the patlent from your knowledge of other people's experience) and empathy (feeling that is based on personal experience). The distinction between these is often biurred. Care needs to be taken not to make the empathy too personal to oneself, by giving examples from one's own life which may draw attention away from the patient.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Useful reference Oxford Handbook of General Practice, 2nd edition, Simon et ai. e Put students in pairs to do l-5.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O'r I a An office job can lead to a sedentary lifestyle and snacking on u n hea lthy foods. b Buying healthyfood c Smoking and drinking alcohol d Eatingfattyfood e Busyand stressed f Healthy activities and exercise 21f 2a 3b 4d 5e 6c 3 The statements in 1 and 3 show a oositive attitude. I People leading a sedentary lifestyle, eatingtoo manyfattyfoods and smoking might be predisposed to diabetes, hypertension, hea rt d isease, a nd ca ncer. lt is very difficu lt to cha nge people's lifestyle habits because of their daily routine, pressure from work, time management, cost, pace of life, changes in work practices to a more sedentary lifestyle with advances in technology, an i ncrease i n wea lth, a nd the ava i la bi lity of more processed food. Howevel these factors vary from country to cou ntry 5 In the doctor / patientconsultation,the bestways might include engaging the patient in helping to decide what to do; presenting the patient with options to choose from; making suggestions that fit the patient's lifestyle; using language which encourages",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity If possible, keep an eiectronic master list of questions and add to it with students' answers. Give copies to the students. Lifestyle 35",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "the patient rather than gives orders; taking into account the",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "patient's family and financial situation and past history; advising moderate exercise / lifestyle changes and graduated increases; and prescribing exercise. At a government / community level, more leisure centres could be built; sport and exercise could be encouraged in schools; and transport systems could better encourage cycling or walking. Listening I Family history and social history",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6) Read through the introduction as a class before you play the recordrng for l. Students will hear three short conversations and answer the ouestion in each case.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O flay the recording again for 2 then ask students to work in pairs for 3 and make full questions from their notes. If necessary show them the questions from the Iistening script.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students remain in their pairs for 4-7. In 7 they practise asking each other questions about the family / social topics discussed in 5. Allow for variations in the topics if they are appropriate, and remind students they don't have to answer the questions truthfully for this role play. They can even adopt characters if theywish.",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_92.jpg",
-            "src": "images/oxf_p_92.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 6: Lối sống & Dự phòng (Lifestyle) (PDF tr.92)",
-            "pageRef": "PDF tr.92"
+            "type": "bilingual",
+            "en": "Speaking 6 Key (Barriers to Lifestyle Change): 1 Beliefs (from family, peers, internet, culture) | 2 Emotions (rebelling against being told what to do, or using habits for emotional comfort) | 3 Willingness (not seeing a need to change).",
+            "vi": "3 rào cản tâm lý khiến bệnh nhân khó thay đổi lối sống: (1) Niềm tin cố hữu (từ gia đình, bạn bè, mạng xã hội); (2) Cảm xúc (phản kháng khi bị ra lệnh, hoặc dùng đồ ăn/thuốc lá để giải tỏa tâm lý); (3) Thiếu sẵn sàng vì chưa thấy sự cấp thiết.",
+            "highlights": [
+              "Beliefs",
+              "Emotions",
+              "Willingness"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 6: Lối sống & Dự phòng (Lifestyle).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Áp dụng nguyên tắc thương lượng (negotiation) và đưa ra các phương án vừa sức với hoàn cảnh sống của bệnh nhân.",
+          "Luôn khai thác tiền sử xã hội (nhà ở, công việc, tài chính, gia đình) trước khi đưa ra lời khuyên lối sống.",
+          "Nhận diện 3 rào cản thay đổi hành vi: Niềm tin (Beliefs), Cảm xúc (Emotions) và Sự sẵn sàng (Willingness)."
         ],
         "quiz": [
           {
-            "id": "lq_6_14_0",
-            "question": "Cách khuyên bệnh nhân thay đổi cách chế biến thức ăn nào vừa chính xác y khoa vừa thực tế nhất?",
+            "id": "u6_q1",
+            "question": "Theo bài giảng Unit 6, điều gì xảy ra nếu bác sĩ đưa ra quá nhiều lựa chọn thay đổi lối sống cùng lúc?",
             "options": [
-              "You shouldn't fry food; you should steam or bake it.",
-              "Never eat any food again.",
-              "Only drink carbonated beverages.",
-              "Always fry meat in butter."
-            ],
-            "correctIndex": 0,
-            "explanation": "Hấp (steam) hoặc nướng (bake) giúp giảm đáng kể lượng chất béo bão hòa so với chiên rán (fry)."
-          },
-          {
-            "id": "lq_6_14_1",
-            "question": "Mẫu câu nào thể hiện lời khuyên gợi mở nhẹ nhàng nhất trong tư vấn thay đổi lối sống?",
-            "options": [
-              "You must stop eating chocolate today!",
-              "You might like to try cutting out chocolate gradually.",
-              "Stop eating chocolate immediately.",
-              "It is forbidden to eat chocolate."
+              "Bệnh nhân sẽ làm hết tất cả",
+              "Bệnh nhân có thể bị 'tê liệt quyết định' (paralysed by indecision)",
+              "Bệnh nhân sẽ khỏi bệnh nhanh hơn",
+              "Bệnh nhân sẽ tự tìm thêm lựa chọn khác"
             ],
             "correctIndex": 1,
-            "explanation": "'You might like to try...' là cấu trúc khuyên nhủ mềm mỏng, tôn trọng quyền tự chủ của người bệnh."
+            "explanation": "Đưa quá nhiều lựa chọn cùng lúc khiến người bệnh choáng ngợp và không chọn được phương án nào."
           },
           {
-            "id": "lq_6_14_2",
-            "question": "Khi bệnh nhân hút thuốc lá chia sẻ họ từng bỏ nhưng thất bại, thái độ giao tiếp nào của bác sĩ là phù hợp nhất?",
+            "id": "u6_q2",
+            "question": "Vì sao bác sĩ cần hỏi về công việc và hoàn cảnh gia đình trước khi khuyên bệnh nhân 'hãy nghỉ ngơi thư giãn'?",
             "options": [
-              "Chỉ trích bệnh nhân thiếu ý chí",
-              "Kể câu chuyện cá nhân của bác sĩ để so sánh",
-              "Thừa nhận cai thuốc rất khó, động viên và cùng bàn về phương pháp hỗ trợ hoặc đặt ngày bỏ thuốc (quit date)",
-              "Bỏ qua hoàn toàn vấn đề hút thuốc"
+              "Để ghi cho đủ trang bệnh án",
+              "Để tính phí khám bệnh",
+              "Vì lời khuyên không sát thực tế công việc/tài chính có thể gây khó chịu và mất niềm tin",
+              "Vì đó là câu hỏi đóng bắt buộc"
             ],
             "correctIndex": 2,
-            "explanation": "Thừa nhận khó khăn và hỗ trợ lập kế hoạch (NRT, quit date) giúp tăng động lực thay vì gây mặc cảm."
+            "explanation": "Nếu bệnh nhân đang quá tải công việc hoặc áp lực tài chính mà bác sĩ chỉ nói chung chung 'hãy thư giãn', họ sẽ thấy bác sĩ không hiểu mình."
+          },
+          {
+            "id": "u6_q3",
+            "question": "Cụm từ 'sedentary lifestyle' dùng để chỉ lối sống nào?",
+            "options": [
+              "Lối sống năng động, tập thể thao hằng ngày",
+              "Lối sống làm việc ban đêm",
+              "Lối sống ăn chay trường",
+              "Lối sống ngồi nhiều, ít vận động thể lực"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sedentary lifestyle = lối sống tĩnh tại, ngồi nhiều (như nhân viên văn phòng), làm tăng nguy cơ đái tháo đường, tăng huyết áp."
           }
         ]
       },
       {
         "id": "u6_s2",
-        "title": "Unit 6: Lối sống & Dự phòng (Lifestyle) — Bài 2",
-        "pageRange": "PDF tr.34–40",
+        "title": "6.2 Từ vựng Vận động, Mẫu câu Gợi ý & Phân biệt Sympathy vs Empathy",
+        "pageRange": "PDF tr.37–39",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 6: Lối sống & Dự phòng (Lifestyle) — Bài 2",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "rule",
+            "title": "Phân biệt Sympathy (Thương cảm) vs Empathy (Thấu cảm) — Patient Care",
+            "text": "Sympathy là cảm thông từ kiến thức về người khác ('I know it's hard because I've seen many patients in this situation'). Empathy là thấu cảm dựa trên trải nghiệm cá nhân. Tuy nhiên, TRÁNH chia sẻ chuyện cá nhân quá sâu ('I had the same problem...') vì sẽ kéo sự chú ý khỏi bệnh nhân sang bản thân bác sĩ!"
           },
           {
-            "type": "paragraph",
-            "text": "Or 115 2F 35 { 1 open question usingWhat oboutfollowed bythe Present Simple;",
-            "highlights": []
+            "type": "table",
+            "title": "Cụm từ Vận động & Cấu trúc Gợi ý Khích lệ (Vocabulary & Language Spot)",
+            "headers": [
+              "Cụm từ / Cấu trúc",
+              "Ví dụ chuẩn tiếng Anh",
+              "Nghĩa tiếng Việt"
+            ],
+            "rows": [
+              [
+                "settle into a new routine",
+                "Once you settle into a new routine, you'll notice improvement.",
+                "Ổn định vào thói quen mới"
+              ],
+              [
+                "make minor changes",
+                "It's better to make minor changes first.",
+                "Thực hiện các thay đổi nhỏ trước"
+              ],
+              [
+                "stick to a new regime",
+                "Try to stick to a new regime.",
+                "Kiên trì theo chế độ mới"
+              ],
+              [
+                "devise your own programme",
+                "You can devise your own exercise programme.",
+                "Tự thiết kế lịch tập phù hợp"
+              ],
+              [
+                "kick old habits",
+                "Kicking old habits takes time.",
+                "Từ bỏ thói quen cũ"
+              ],
+              [
+                "Have you thought of + V-ing?",
+                "Have you thought of taking it easy for a couple of days?",
+                "Anh/chị đã nghĩ đến việc...?"
+              ],
+              [
+                "You might like to try + V-ing",
+                "You might like to try having a balanced diet.",
+                "Anh/chị có thể thử..."
+              ],
+              [
+                "It's better to ... rather than ...",
+                "It's better to step up the exercise gradually.",
+                "Tốt hơn là ... thay vì ..."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "question with modal verb can. 2 Present Simple; Present Simple 3 Present Simple; Present Simple; Past Simple; Present Perfect; Past Sim ole I Possible questions about home: Where doyou live? Doyou live on your own? Whattype of accommodation doyou have? Arethere any stairs? Possible questions about occupation: Areyou working? What do you do for a living? What'syour occupation/job? Have you ever been unemployed? How long haveyou been unemployed? Possible questions about hobbies: Doyou have any hobbies/leisure activities? What doyou do to relax? Possible questions about alcohol: Doyou drink alcohol? How many units? Whatdoyoudrink? Possible questions about money problems: ls everything OK at home? Do you have any financial d ifficu lties? Possible questions about changes in habits: Haveyou changed anything in your life recently? Areyou doing anything differently from before? 6 The advice might be annoying orworrying if it does nottake into account the patient's family situation, or his/her living or work conditions. In conversation 1, it might not work to advise the patient to relax more if the doctor is unaware of the work situation. In conversation 2, the doctor might appear dismissive of a patient's concerns about lungcancer if thefamily history is nottaken into consideration. In conversation 3, the doctor might not be sympathetic or empathetic to the patient's attempts at giving up smoking if he / she doesn't know how longthey've been smoking and how many times they've tried to give up.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "36 Unit 6 — El Additional activity Students can use the grid to ask other students in the class to rank habits thev find difficult to change. E additionalactivity",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can make questions to ask each other using the phrases in l: Haveyou taken up any physical activity recently? Do you think it's important to take up some — form oJ physical activity? * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Cive feed back to the class on their roleplays, or ask students to give feedback to each other. As part ofthe feedback look at the scenariofrom both the oatient's and the doctor's point of view. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Each time they spea k, encou rage students to expand on what they say by giving examples and reasons. To illustrate this, give them an example of a cause or effect ofstress, using only general ideas. Then use the same ideas again, butthistime expand them, giving specific examples and reasons. Ask the class which version is easierto u ndersta nd. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to do I on their own.If they want to, Iet them rank all of the items. Then get them to compare their answers with a partner for 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For 3, allow students to modifu the statements and add their own answers if theywant.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Encourage discussion of4 in pairs or groups, especially about the effect of body language presented by patients, and oftheir own body language.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In 5, get students to ask their partners to explain the reasons for their answers to I and 3, using the tJseful expressions listed. You can follow this with a class or group discussion of 6.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "OF 6 Beliefs: patients may have certain beliefs that are related to their own knowledge (from books, the internet, leaflets; etc.) and their own experience of their family, peers, community and culture generally. These may be difficu lt for patients (a nd therefore the doctor)to challenge. Emotions: patients may not like being'told what to do'and rebel against change. Or they may find it very difficult to stop themselves from doing what they are doing, as they rely on it for emotiona I comfort. Willingness: patients may not wantto change as they may not see a need to change. U n less they want to cha nge, it is u n likely they will do so. Vocabulary — Language for exercise",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students match the verbs to the noun phrases for l, then add them to the appropriate sentences in 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For 3, put students into groups to decide which are the three most important ideas in 2, giving reasons for their choices. Then for 4, ask them to give more specific examples for each of the general ideas in 2, using th e Useful phrases.Youcould give the following example: Once you settle into a new",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "routine,you'II begin to notice some improvement.If you walk a short distance regularly, after awhileyou'IIbe able towalkfaster and maybe startrunning.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students work in pairs for 5, taking turns as doctor and patient. The doctor should practise advising the patient, explaining the risks and benefits of exercise. The patient can use the phrases inSpeakingl as reasons not to take the doctor's advice. Possible risks include: the dangers of moving from a sedentarylifestyle to strenuous activity, orthe risk of injury. Possible benefits include better mood, improved health in general, reduced weight, greater mobility, and reduced risk of diseases linked to inactivity and obesity.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I la 2b 3a 4b 5a 6b 7a 2 1 settleintoanewroutine 2 make minor changes 3 stick to a new regime 4 deviseyour own exercise programme 5 increasethe amountof exerciseyou do gradually 6 take up some physical activity 7 Kicking old habits",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I n group or class discussions, lea rn to stand back a nd allow students to spea k freely a nd make mistakes-this is part of the learning process. Note down mistakes asyou listen a nd correct them with the whole class at the end (not identifying individuals!) as constructive feed back.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ndditionalactivity You can have a debate about the long hours that doctors work. Divide the class into two groups: one in favour of working long hours to meet demands and gain experience, and one against. Give each group time to prepare,limit the debate to a fixed time, and give a free vote. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "As with anyactivitywhich involves student d iscussion, use this as a way of building up your own knowledge to use with the next cl a ss. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to work in groups to discuss the quotation in l, which comes from trang 94-95inthe Oxford Handbook of GeneralPractice, second edition. You could combine this with 2 and 3, and then ask groups to report back to the whole class. You could start the discussion offby encouraging students to talk about the nature of the work of GPs: the workload, the hours, patients' attitudes, and the concentration required.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In 4, ask students to give information about organizations they know of which help doctors. If there are no organizations, you could have a class discussion about whether they think there should be.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 2 Possible causes of stress, isolation, insecurity, overbooking patients, time management, fast consultation rates, changing demands such as new technology / increased bureaucracy / adm in istration, difficult Datients. Possible effects on ... - a doctor's clinical work: taking short-cuts -the general practice: mistakes, arguments, presgure on colleagues - home life: problems in family relationships. I Possible solutions: taking exercise, enjoying hobbies, taking a holiday, asking friends / colleagues for advice, taking time ofi aski ng to have the workload reduced. Writing Help with stress",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups for I and 2 - you could combine these two situations in the same discussion. If students don't want to talk about their own experiences, ask them to talk about a colleague, but remind them to keep any identities confidential. Students should describe their personal strategies for dealing with stress. You could encourage them to talk about both mental and physical approaches.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For 3, ask students to write a reply email on their own. They should include some of the following points: sympathy for their colleague; understanding of the situation and his difficulties; a recommendation of something that might help and why; an example of a similar situation they have dealt with, what strategies they used, and what the results were. Write these items as a checklist on the board for students to include in their replies. Listening 2 Being sympathetic",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Q nefore playing the recording in l, ask students to consider the statements and decide what the doctor and patient are talking about. Then ask students to listen and decide which are true, and compare their answers with a partner. They can then answer 2 and l.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In 4, students in pairs take turns to role-play the doctor and patient, using the BMI chart to helpthem explain.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Patient Care Keys (Appropriate Empathy & Motivation): Avoid overly personal statements like 1 and 5; rephrase as 'I know it can be hard because I have seen many patients in the same situation.' Motivational prompts: 'Giving up smoking isn't easy, but have you thought of cutting down gradually, say one cigarette a day, and putting the money you save into a jar?'",
+            "vi": "Cách động viên thay đổi hành vi thực tế: thay vì ra lệnh bỏ thuốc ngay, gợi ý giảm dần từng điếu mỗi ngày và bỏ số tiền tiết kiệm được vào lọ; hoặc gợi ý đi thang bộ/đi bộ một đoạn về nhà để lồng ghép vận động vào sinh hoạt hằng ngày.",
+            "highlights": [
+              "cutting down gradually",
+              "same situation",
+              "daily routine"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 6: Lối sống & Dự phòng (Lifestyle).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Ghi nhớ 7 cụm động từ vận động: settle into a routine, make minor changes, stick to a regime, take up physical activity, kick old habits.",
+          "Dùng các mẫu gợi ý mềm mại: Have you thought of...?, You might like to try..., Instead of..., It's better to... rather than...",
+          "Thể hiện thấu cảm chuyên nghiệp, không biến buổi tư vấn thành câu chuyện cá nhân của bác sĩ."
         ],
         "quiz": [
           {
-            "id": "lq_6_15_0",
-            "question": "Khi bệnh nhân hút thuốc lá chia sẻ họ từng bỏ nhưng thất bại, thái độ giao tiếp nào của bác sĩ là phù hợp nhất?",
+            "id": "u6_q4",
+            "question": "Cấu trúc ngữ pháp nào đúng để gợi ý nhẹ nhàng cho bệnh nhân?",
             "options": [
-              "Chỉ trích bệnh nhân thiếu ý chí",
-              "Kể câu chuyện cá nhân của bác sĩ để so sánh",
-              "Thừa nhận cai thuốc rất khó, động viên và cùng bàn về phương pháp hỗ trợ hoặc đặt ngày bỏ thuốc (quit date)",
-              "Bỏ qua hoàn toàn vấn đề hút thuốc"
-            ],
-            "correctIndex": 2,
-            "explanation": "Thừa nhận khó khăn và hỗ trợ lập kế hoạch (NRT, quit date) giúp tăng động lực thay vì gây mặc cảm."
-          },
-          {
-            "id": "lq_6_15_1",
-            "question": "Cụm động từ 'cut down on' trong tư vấn dinh dưỡng có nghĩa là gì?",
-            "options": [
-              "Tăng gấp đôi lượng tiêu thụ",
-              "Cắt nhỏ thức ăn",
-              "Ăn thêm vào ban đêm",
-              "Giảm bớt lượng tiêu thụ (ví dụ đường, muối, rượu)"
-            ],
-            "correctIndex": 3,
-            "explanation": "'Cut down on' nghĩa là giảm bớt (reduce), khác với 'cut out' là bỏ hẳn hoàn toàn."
-          },
-          {
-            "id": "lq_6_15_2",
-            "question": "Cách khuyên bệnh nhân thay đổi cách chế biến thức ăn nào vừa chính xác y khoa vừa thực tế nhất?",
-            "options": [
-              "You shouldn't fry food; you should steam or bake it.",
-              "Never eat any food again.",
-              "Only drink carbonated beverages.",
-              "Always fry meat in butter."
+              "Have you thought of trying to cut down gradually?",
+              "You must to stop eating meat.",
+              "You ought stop smoking today.",
+              "You should to walk more."
             ],
             "correctIndex": 0,
-            "explanation": "Hấp (steam) hoặc nướng (bake) giúp giảm đáng kể lượng chất béo bão hòa so với chiên rán (fry)."
+            "explanation": "'Have you thought of + V-ing?' là cấu trúc gợi ý lịch sự, tôn trọng quyền tự quyết của người bệnh."
+          },
+          {
+            "id": "u6_q5",
+            "question": "Vì sao bác sĩ không nên kể quá nhiều chuyện cá nhân của mình khi thể hiện sự thấu cảm (empathy)?",
+            "options": [
+              "Vì tốn thời gian",
+              "Vì điều đó có thể kéo sự chú ý ra khỏi bệnh nhân sang bản thân bác sĩ",
+              "Vì bệnh nhân không thích nghe tiếng Anh",
+              "Vì vi phạm bản quyền"
+            ],
+            "correctIndex": 1,
+            "explanation": "Sách lưu ý: 'Care needs to be taken not to make the empathy too personal to oneself, which may draw attention away from the patient.'"
+          },
+          {
+            "id": "u6_q6",
+            "question": "Cụm từ 'kicking old habits' có nghĩa là gì?",
+            "options": [
+              "Tập môn đá bóng",
+              "Tăng cường độ tập luyện",
+              "Từ bỏ các thói quen xấu cũ",
+              "Mua giày thể thao mới"
+            ],
+            "correctIndex": 2,
+            "explanation": "'Kick old habits' là thành ngữ nghĩa là từ bỏ thói quen cũ (như hút thuốc, ăn vặt)."
           }
         ]
       },
       {
         "id": "u6_s3",
-        "title": "Unit 6: Lối sống & Dự phòng (Lifestyle) — Bài 3",
-        "pageRange": "PDF tr.34–40",
+        "title": "6.3 Stress Nghề y, Béo phì & Trọng âm Cụm Danh từ",
+        "pageRange": "PDF tr.38–41",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 6: Lối sống & Dự phòng (Lifestyle) — Bài 3",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "tip",
+            "title": "Nhận diện Stress ở Bác sĩ & Trọng âm Cụm Danh từ",
+            "text": "Bác sĩ cũng là nhóm dễ kiệt sức (burnout) vì quá tải bệnh nhân, giấy tờ hành chính và áp lực thời gian. Khi phát âm các cụm danh từ y khoa (cardiovascular disease, lifestyle factors, health surveys), hãy chú ý vị trí trọng âm chính để nói tự nhiên."
           },
           {
-            "type": "paragraph",
-            "text": "O? | Thepatientistalkingto hisdoctoraboutdietingand exercise. 1T 2T 3T 4T 5F 6F 7F 2 Sensitive — 38 Unit 6",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Speaking — Doctors' Stress Key: Causes: isolation, insecurity, overbooking patients, time management, fast consultation rates, bureaucracy/administration, difficult patients. Effects: taking short-cuts in clinical work, mistakes, arguments, strain on family life. Solutions: exercise, hobbies, holidays, asking colleagues for advice, reducing workload.",
+            "vi": "Stress ở bác sĩ (Speaking Key): Nguyên nhân gồm quá tải lịch khám, áp lực hành chính, cô lập nghề nghiệp; hậu quả dễ làm tắt quy trình khám (taking short-cuts), sai sót và mâu thuẫn gia đình; giải pháp là vận động, chia sẻ với đồng nghiệp và giảm tải công việc.",
+            "highlights": [
+              "overbooking",
+              "taking short-cuts",
+              "bureaucracy"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "E additionalactivity Ask students to make more'barrier' sentences, as in 4. Encourage them to use examples from their own experience.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Reading Key (Obesity Epidemic): 1 an energy imbalance where energy intake exceeds energy expended over time | 2 increased consumption of foods high in sugar and saturated fats, plus reduced physical activity | 3 increased risk of diabetes, cardiovascular disease, and some cancers | 4 $21 billion in 2005 | 5 higher prevalence for males than females.",
+            "vi": "Đáp án bài đọc Béo phì (Reading Key): nguyên nhân cốt lõi là mất cân bằng năng lượng (nạp vào > tiêu hao), ăn nhiều đường và chất béo bão hòa, ít vận động; làm tăng nguy cơ đái tháo đường, tim mạch và ung thư.",
+            "highlights": [
+              "energy imbalance",
+              "saturated fats",
+              "cardiovascular disease"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "E ldditionalactivity As well as having students do 5 in pairs, you can ask for volunteers to do the roleplay in front of the class, possibly with you as patient. Choose a different pair each time you do this. Give constructive feedback and always bear in mind that at first 'performing' in front of others can affect fluency.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Not always.The patient may not bewillingto acceptthe changes, and there may be some underlying emotional reasons that stop the patient from listening to the advice.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "language spot Encouraging patients and making suggestions",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Read through the introduction as a class before students do t.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students into groups to discuss 2. Then for 3 they can work in pairs to practise givlng the encouragement they have discussed. You could suggest they use phrases such as: Try to avoid ... If you can ...",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "What about trying to ... You might like to try ,.. Have you ever thought of ... Instead of ...",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "You could have ... instead It's better to ... rather than",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or | 1 Haveyouthoughtoftryingtotakeiteasyforacoupleof",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "days and having a couple ofdays off? 2 lt's better to step up the exercise very gradually. 3 You could spend moretime on a physicallydemandingform of exercise. 4 Instead ofeating red meat, eatwhite meat orfish whereyou can. 5 Try and do something which will getyou out and about. 6 You might (liketo)try havinga balanced ratherthan a crash diet. Patient care",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to do l-5 in pairs. For 4, you could prompt them with some of the following phrases if necessary to help them develop their strategies: But have you thought of the advantages to giving up? Haveyouthought of cutting down gradually?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Trying to make changes like this seems difficult at first, but have you thought abouthow it might help you?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "It's not easy to change things, but how do you think you could do it? Yes. It can be difficult, but what about trying to fit it into your daily routine?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "As a round-up to these exercises, ask students to discuss 6 in groups or as a whole class. Encourage students to come up with suggestions from their own exDerience. Or I I sympathy — 2 empathy 3 empathy — 4 sympathy 2 1 empathetic",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 empathetic 2 sympathetic 4 1 and 5 are very personal. sympathetic sympathetic",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 The personal statements are not appropriate. The patient may not necessarily respond to them. In '1, the reason could simply be left off orthe doctor could add but we ore here to help.ln 5,the statement could be rephrased: I know it can be hard because I have seen many patients in the same situation. tl i I appreciate it's difficult, but haveyou thought of the advantages to giving up? You could, for example, tryto reduce it gradually, say by drinking more slowly or drinking half pints / smaller glasses of wine. And then come backto see me in two weeks' timeto see howyou are getting on. How does that sound? / Doyou think that will work foryou? Speaking — Reading — Lifestyle 39",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Doyou wantto give up? Doyourfamilywantyou to give up? Civing up smoking isnt easy, but haveyou thought of cutting down gradually? For example, ifyou have found it difficult to stop without any help,you can try cutting down one cigarette a day for a week and so on. You could setyourselftargets to achieve and putthe moneyyou save into a jar. 3 Tryingto make changes like this, atfirst, seems difficult, but have you thought about how it might help you ? You might like to try",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "makingyourself stop at a specific time each day, say 5 / 6 pm, and not take any work home. Would you be able to do this? / Would this work foryou, doyou think? I Orwould you find this difficultto do? 4 lt's not easyto changethings, but howdoyou thinkyou could do it? The temptation to eat is all around us. Whatthings doyou think you could cut out each day? / Haveyou thought about what things you could cut out each day? 5 Yes. lt can be difficult, butwhat abouttryingtofit it intoyour daily routine? By climbing stairs where possible orwalking part of the way home? Small changes like this can make a big difference. ls there anything elseyou think you could do?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students into groups ofthree for l-4. You can do 5 as a class or group discussion.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For l, encourage students to think of all the language and strategies they have used so far inthis unit, andto come to an agreement.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In 2, possible criteria to choose from might be sympathy, empathy, negotiation, monitoring progress, accuracy, fluency, encouragement, and motivation.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Before students read the text, ask them to work on their own to complete the sentences in I in their own words. Thev then read the text and compare their answers for 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For the discussion in 3, students in pairs can consider other possible influences such as the media,teachers / schools, politicians, health campaigns, the government, and parents.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or t I an energy imbalance where energy intake exceeds energy expended overtime 2 increased consumption offoods with high levels of sugarand saturated fats, as well as a reduction in physical activity 3 increasingthe riskof chronic illnesses such as diabetes, cardiovascular disease, and some cancers 4 $21 billion in 2005 5 Each ofthe National Health Surveysconducted since1995 has reported ... for males than forfemales 5 the management of healthy bodyweight in adults",
-            "highlights": []
+            "type": "table",
+            "title": "Trọng âm chính trong Cụm Danh từ Y khoa (Pronunciation Key)",
+            "headers": [
+              "Cụm danh từ",
+              "Vị trí nhấn trọng âm chính"
+            ],
+            "rows": [
+              [
+                "epi'demic pro'portions / energy im'balance",
+                "Nhấn vào từ thứ hai (proportions / imbalance)"
+              ],
+              [
+                "'lifestyle factors / 'health surveys",
+                "Nhấn vào danh từ bổ nghĩa đầu tiên (lifestyle / health)"
+              ],
+              [
+                "cardio'vascular di'sease / 'chronic di'sease",
+                "Nhấn vào cardiovascular / chronic & disease"
+              ],
+              [
+                "as'sociated 'illnesses / Aus'tralian so'ciety",
+                "Nhấn vào âm tiết mang trọng âm của tính từ & danh từ chính"
+              ]
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 6: Lối sống & Dự phòng (Lifestyle).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Nhận biết nguyên nhân và hệ lụy của stress nghề y ('taking short-cuts') để chủ động phòng ngừa kiệt sức.",
+          "Hiểu cơ chế mất cân bằng năng lượng (energy imbalance) trong dịch tễ học béo phì.",
+          "Luyện trọng âm cụm danh từ (lifestyle factors, health surveys, energy imbalance)."
         ],
         "quiz": [
           {
-            "id": "lq_6_16_0",
-            "question": "Cách khuyên bệnh nhân thay đổi cách chế biến thức ăn nào vừa chính xác y khoa vừa thực tế nhất?",
+            "id": "u6_q7",
+            "question": "Trong phần Speaking về stress của bác sĩ, cụm từ 'taking short-cuts' cảnh báo nguy cơ gì?",
             "options": [
-              "You shouldn't fry food; you should steam or bake it.",
-              "Never eat any food again.",
-              "Only drink carbonated beverages.",
-              "Always fry meat in butter."
+              "Đi đường tắt đến bệnh viện",
+              "Cắt giảm thuốc của bệnh nhân",
+              "Rút ngắn thời gian nghỉ trưa",
+              "Làm tắt quy trình khám chữa bệnh, dễ dẫn đến sai sót lâm sàng"
+            ],
+            "correctIndex": 3,
+            "explanation": "'Taking short-cuts' trong công việc lâm sàng là làm tắt, bỏ qua bước kiểm tra cần thiết do quá tải."
+          },
+          {
+            "id": "u6_q8",
+            "question": "Theo bài đọc Unit 6, nguyên nhân gốc rễ của tình trạng béo phì là gì?",
+            "options": [
+              "Do mất cân bằng năng lượng (năng lượng nạp vào vượt quá năng lượng tiêu hao theo thời gian)",
+              "Do thiếu ngủ hoàn toàn",
+              "Do uống quá nhiều nước lọc",
+              "Do di truyền 100%"
             ],
             "correctIndex": 0,
-            "explanation": "Hấp (steam) hoặc nướng (bake) giúp giảm đáng kể lượng chất béo bão hòa so với chiên rán (fry)."
+            "explanation": "Reading Key 1: 'an energy imbalance where energy intake exceeds energy expended over time'."
           },
           {
-            "id": "lq_6_16_1",
-            "question": "Mẫu câu nào thể hiện lời khuyên gợi mở nhẹ nhàng nhất trong tư vấn thay đổi lối sống?",
+            "id": "u6_q9",
+            "question": "Trong cụm danh từ 'lifestyle factors', trọng âm chính rơi vào từ nào?",
             "options": [
-              "You must stop eating chocolate today!",
-              "You might like to try cutting out chocolate gradually.",
-              "Stop eating chocolate immediately.",
-              "It is forbidden to eat chocolate."
+              "factors",
+              "lifestyle",
+              "cả hai như nhau",
+              "không có trọng âm"
             ],
             "correctIndex": 1,
-            "explanation": "'You might like to try...' là cấu trúc khuyên nhủ mềm mỏng, tôn trọng quyền tự chủ của người bệnh."
-          },
-          {
-            "id": "lq_6_16_2",
-            "question": "Khi bệnh nhân hút thuốc lá chia sẻ họ từng bỏ nhưng thất bại, thái độ giao tiếp nào của bác sĩ là phù hợp nhất?",
-            "options": [
-              "Chỉ trích bệnh nhân thiếu ý chí",
-              "Kể câu chuyện cá nhân của bác sĩ để so sánh",
-              "Thừa nhận cai thuốc rất khó, động viên và cùng bàn về phương pháp hỗ trợ hoặc đặt ngày bỏ thuốc (quit date)",
-              "Bỏ qua hoàn toàn vấn đề hút thuốc"
-            ],
-            "correctIndex": 2,
-            "explanation": "Thừa nhận khó khăn và hỗ trợ lập kế hoạch (NRT, quit date) giúp tăng động lực thay vì gây mặc cảm."
+            "explanation": "Pronunciation Key: 'lifestyle factors nhấn trọng âm chính ở 'lifestyle'."
           }
         ]
       }
@@ -3299,599 +2477,379 @@ window.BOOK_CHAPTERS = [
     "id": "7",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
     "title": "Unit 7: Giao tiếp với Phụ huynh & Trẻ nhỏ (Parents and Young Children)",
-    "pageRange": "PDF tr.41–47",
+    "pageRange": "PDF tr.42–48",
     "sections": [
       {
         "id": "u7_s1",
-        "title": "Unit 7: Giao tiếp với Phụ huynh & Trẻ nhỏ (Parents and Young Children) — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.41–47",
+        "title": "7.1 Môi trường Nhi khoa, Phẩm chất Bác sĩ Nhi & Tự phản tư (Reflection)",
+        "pageRange": "PDF tr.42–44",
         "blocks": [
           {
             "type": "callout",
             "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 7: Giao tiếp với Phụ huynh & Trẻ nhỏ (Parents and Young Children) — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "title": "Giao tiếp Nhi khoa & Kỹ năng Phản tư (Reflection) — Unit 7",
+            "text": "Khám trẻ nhỏ đòi hỏi không gian thân thiện (đồ chơi, màu sắc tươi sáng, thái độ nhẹ nhàng ngang tầm mắt trẻ) và khả năng trấn an phụ huynh đang hoảng loạn. Ngoài ra, bác sĩ cần biết 'self-reflection' (tự đánh giá điểm mạnh/điểm yếu) — kỹ năng cực kỳ quan trọng trong đào tạo và phỏng vấn xin việc (OSCE & job interviews)."
           },
           {
-            "type": "paragraph",
-            "text": "4O Unit 6 — Pronunciation Word stress in noun phrases",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Check up Key: Paediatric environments need to be gentler and less intimidating so that children are not frightened. Toys, colourful bed coverings, posters, bright colours, and an informal atmosphere can all help children feel relaxed.",
+            "vi": "Môi trường khám nhi cần dịu dàng, ít gây sợ hãi (less intimidating). Đồ chơi, ga giường nhiều màu sắc, tranh ảnh và không khí thân mật giúp trẻ giảm căng thẳng.",
+            "highlights": [
+              "less intimidating",
+              "informal atmosphere",
+              "feel relaxed"
+            ],
+            "vocab": [
+              {
+                "term": "paediatrician",
+                "ipa": "/ˌpiːdiəˈtrɪʃn/",
+                "meaning": "bác sĩ nhi khoa"
+              },
+              {
+                "term": "reflection",
+                "ipa": "/rɪˈflekʃn/",
+                "meaning": "sự tự phản tư, rút kinh nghiệm lâm sàng"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "O elay the recording in I so students can identify where the stress falls in each noun phrase. Then ask students to work in pairs to do 2-4, scanning the previous Reading lertto find the phrases listed and underlining where the stress falls in each.",
-            "highlights": []
+            "type": "table",
+            "title": "Tính từ & Danh từ mô tả Phẩm chất Bác sĩ Nhi (Vocabulary Key)",
+            "headers": [
+              "Tích cực (Tính từ / Danh từ)",
+              "Tiêu cực (Tính từ / Danh từ)",
+              "Nghĩa tiếng Việt"
+            ],
+            "rows": [
+              [
+                "patient / patience",
+                "impatient / impatience",
+                "kiên nhẫn / thiếu kiên nhẫn"
+              ],
+              [
+                "confident / confidence",
+                "diffident (nervous)",
+                "tự tin / rụt rè, thiếu tự tin"
+              ],
+              [
+                "efficient / efficiency",
+                "inefficient",
+                "làm việc hiệu quả / kém hiệu quả"
+              ],
+              [
+                "reliable / reliability",
+                "unreliable / unreliability",
+                "đáng tin cậy / không đáng tin"
+              ],
+              [
+                "sensitive / sensitivity",
+                "insensitive / insensitivity",
+                "tinh tế, nhạy cảm / vô tâm"
+              ],
+              [
+                "honest / honesty",
+                "dishonest",
+                "trung thực / không trung thực"
+              ],
+              [
+                "respectful / respect",
+                "disrespectful",
+                "tôn trọng / thiếu tôn trọng"
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "6) PIay the recording for 5. Students listen and check their answers, then read aloud alternate paragraphs with their partner in 6 to practise word stress.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O-r 5 The main stress of each phrase is identified in bold. 1 epidemic propltions 2 energy imbalance 3 lifestyle fagtors 4 cardioySscular disease",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 asgaciated illnesses 6 Aus!@lian soglety 7 chronic disease 8 health survevs — Proiect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students should use the websites listed as a starting point for their research, not a complete resource. You might want to specify that the project should look at conducting research into the lifestyle topics covered in the unit. You could also encourage the students, individually or in pairs / groups, to prepare short talks based on their research. Checklist, Key wolds",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "See suggestions on p.5. Go through the list of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks. Background",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This unit looks at the setting in which children are treated. In many cases this may be the same as for adults, but there are settings such as children's wards that can be made more relaxing to put children at ease, for example using bright colours and providing toys. There are often toys and picture books in clinics and GP surgeries for children to use.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This unit also covers some common childhood illnesses and talking to anxious parents. The latter requires careful reassurance: with suspected meningitis, for example, it is difficult for parents, who are not medical experts and may be in a state of anxiety, to distinguish between different illnesses. So teaching students to use the symptoms the child doesn't have in order to reassure the parent is useful, e.g. fyour child had...,he / she would have x,y, or z symptoms.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The unit looks also at the checks done on young children. If you have access to the OHGPz, r ef er to trang 814-8 2 3, which give you information about paediatric surveillance. There is also a full table of UK immunizatlons on p.480. Check up",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additlonalactivity As an additional exercise to 2-4, you can ask students to compile a'wish list'of facilities they think should be available for children's wards or when treating children. Students can talk about what facilitie,s they have used themselves in their own work and remember from their ovvn childhood. UnitT 41",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Regarding the world of work and training, the art of reflection and the identification of strengths and weaknesses are looked at in this unit. Your students may not be familiar with assessing their own performances from these viewpoints. Both may be used as useful tools to improve performance. The former allows health professionals to review their performance and perhaps identify areas for improvement;the latter allows them to build on their strengths and tackle their weaknesses through training or seeking advice. As you give constructive feedback and teach feedback skills to your students, it is useful to remind themof. reJlection and strengths and weaknesses on a broader professional scale.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For yourself as a teacher, it is important that you realize that you do not have to know all the medical detail. At all times, use the role-play scenarios as a way of building your background knowledge. However, as you build this knowledge, be careful not to seek to influence the medical knowledge of students as you may not be aware ofthe full details.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Useful reference: Oxford Handbook of General Practice, 2nd edition. Simon et al — Put students in pairs or small groups to do l-4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For l, encourage students to identify photographs where the children are at ease, and say why this might be. The instruments visible may intimidate the patient, but this depends on the doctor's / nurse's manner, even if the procedure is scary for the child or parent.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In 3, students might not know exact figures for their own countries, but they may have a rough idea, and they can talk about reasons why statistics may vary. If possible, you could get statistics for different countries from the internet before the class to discuss.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For 4, encourage the students to defend the priorities that they suggest with reasons and examples from their own countries and experience.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 2 lt needsto begentlerand lessintimidatingsothatchildren are not frightened. Toys, colourful bed coverings, posters, bright colours, and an informal atmosphere can all help children feel relaxed. 42 UnitT — x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Create a master listfor4and ask students to ra nk them a I l, orjust choose the th ree",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "most imoortant. This can be done as a whole class or in groups / pais followed bywhole-classfeedback. Keep a record on a flipcha rt for the class wall -you cou ld even ask students to turn it into a ooster. Alternatively, you could put the master list on the computer and print it out for students' futu re reference. Vocabulary — Qualities of a good paediatrician",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students work in pairs to complete the table ln l, then do 2 and 3 on their onm.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to make a list for 4. Then as a whole class say why each quality is essential. Ask a pair to report back two or three qualities on their list and then have other pairs add to it. Write them on a flipchart or directly onto the computer. Students can use adjectives and nouns already discussed and add some of their orrrm. Other adjectives to describe qualities could be caring, humo r o u s, sy mp ath et i c, e mp ath et i c, h ar dw o rk ing, c o ns cie nt ious, tho r oug h. Students remain in their pairs to do 5. Ort Positive Negative I patient impatient — 2 confident diffident (nervous) — 3 efficient inefficient — 4 reliable unreliable — 5 sensitive insensitive — 6 honest dishonest — 7 respectful disrespectful",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 efficient 2 impatient 3 respectful 1 efficiency 2 impatience 3 respect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 honest 5 insensitive 6 confident 4 honesty 5 insensitivity 6 confidence — 7 unreliable — 7 unreliability",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Possible answer The same qualities are common across the medical profession, but doctors dealing with children perhaps need to be gentler, more patient, and be abletotalkto a child attheir level. It's myjob Dr Nasrin Ahmed — Students do the activity in pairs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 1 nener always + possib{y probably 2 no two 5 All Many 3 fuit}y acutely — listening I Talking about oneself",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_94.jpg",
-            "src": "images/oxf_p_94.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 7: Giao tiếp với Phụ huynh & Trẻ nhỏ (Parents and Young Children) (PDF tr.94)",
-            "pageRef": "PDF tr.94"
+            "type": "bilingual",
+            "en": "Listening 1 (Dr Nasrin Ahmed — Talking about oneself) Key: 1 She found talking about strengths/weaknesses alien to her cultural background. 2 Weakness: over-empathizing with parents. 3 No — she says 'I used to have'. 4 A case where a child almost didn't recover from meningitis (used in an interview). 5 Reflection is a means for self-education and advancement.",
+            "vi": "Bài học từ BS Nasrin Ahmed: Nhiều bác sĩ ngại nói về điểm yếu vì sợ bị xem là thất bại, nhưng trong phỏng vấn y khoa tại Anh, biết nhận diện điểm yếu (như đồng cảm quá mức dẫn đến suy sụp) và rút kinh nghiệm từ ca bệnh (reflection) lại chứng tỏ sự trưởng thành nghề nghiệp.",
+            "highlights": [
+              "over-empathizing",
+              "meningitis",
+              "self-education"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 7: Giao tiếp với Phụ huynh & Trẻ nhỏ (Parents and Young Children).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Thiết kế môi trường nhi khoa thân thiện (giảm tính đe dọa của dụng cụ y tế) và giao tiếp ngang tầm với trẻ.",
+          "Nắm vững 7 cặp tính từ – danh từ phẩm chất nghề y (patient/patience, reliable/reliability, sensitive/sensitivity...).",
+          "Rèn luyện kỹ năng self-reflection (tự phản tư ca bệnh) phục vụ học tập và phỏng vấn xin việc."
         ],
         "quiz": [
           {
-            "id": "lq_7_17_0",
-            "question": "Khi giao tiếp với cha mẹ đang hoảng loạn vì con sốt cao, bác sĩ cần làm gì trước tiên?",
+            "id": "u7_q1",
+            "question": "Tính từ trái nghĩa với 'confident' trong bảng phẩm chất bác sĩ nhi khoa là từ nào?",
             "options": [
-              "Dùng thật nhiều thuật ngữ chuyên khoa khó hiểu",
-              "Trách móc cha mẹ đưa trẻ đến muộn",
-              "Lắng nghe, trấn an bình tĩnh bằng ngôn ngữ rõ ràng và hướng dẫn dấu hiệu cần tái khám (safety-netting)",
-              "Từ chối giải thích bệnh tình"
+              "Impatient",
+              "Insensitive",
+              "Diffident (nervous)",
+              "Dishonest"
             ],
             "correctIndex": 2,
-            "explanation": "Trấn an cảm xúc phụ huynh bằng ngôn ngữ dễ hiểu và dặn dò dấu hiệu báo động giúp tăng an toàn cho trẻ."
+            "explanation": "Vocabulary Key: confident <-> diffident (rụt rè, thiếu tự tin)."
           },
           {
-            "id": "lq_7_17_1",
-            "question": "Từ 'stridor' trong bệnh án nhi khoa dùng để mô tả triệu chứng nào?",
+            "id": "u7_q2",
+            "question": "Trong phỏng vấn xin việc bác sĩ tại Anh, câu trả lời nào KHÔNG nên nói khi được hỏi về điểm yếu?",
             "options": [
-              "Phát ban dạng chấm xuất huyết",
-              "Nôn vọt sau ăn",
-              "Tiêu chảy phân lỏng",
-              "Tiếng rít thanh quản/đường thở trên khi hít vào"
+              "Nêu một điểm yếu thật trước đây và cách bạn đã khắc phục",
+              "Thể hiện tinh thần cầu thị học hỏi",
+              "Chia sẻ bài học rút ra từ một ca lâm sàng khó",
+              "Nói 'I don't have any weaknesses!' (Tôi không có điểm yếu nào)"
             ],
             "correctIndex": 3,
-            "explanation": "Stridor là tiếng thở rít âm sắc cao do hẹp đường thở trên (thanh quản hoặc khí quản)."
+            "explanation": "Sách nhấn mạnh: 'In UK job interviews this is a common question — the answer should not be: I don't have any weaknesses!'"
           },
           {
-            "id": "lq_7_17_2",
-            "question": "Dấu hiệu nào giúp phân biệt viêm nắp thanh quản cấp (epiglottitis) với viêm thanh khí phế quản (croup) ở trẻ nhỏ?",
+            "id": "u7_q3",
+            "question": "Trong phần It's my job, BS Nasrin Ahmed từng gặp khó khăn gì khi làm việc ở khoa Nhi?",
             "options": [
-              "Khởi phát đột ngột, trẻ nhiễm độc nặng và không nuốt được nước bọt (chảy nước dãi)",
-              "Ho ông ổng và khởi phát từ từ qua vài ngày",
-              "Trẻ vẫn ăn uống và chơi đùa bình thường",
-              "Chỉ xảy ra ở người cao tuổi"
+              "Đồng cảm quá mức với phụ huynh và suy sụp khi trẻ bệnh nặng",
+              "Không biết tiêm tĩnh mạch",
+              "Không nói được tiếng Anh",
+              "Sợ trẻ em khóc"
             ],
             "correctIndex": 0,
-            "explanation": "Epiglottitis diễn tiến rất nhanh, trẻ không nuốt được dịch tiết nên chảy nước dãi (drooling) và là cấp cứu đường thở."
+            "explanation": "Điểm yếu trước đây của cô là 'over-empathizing with the parents' khi có ca bệnh nặng."
           }
         ]
       },
       {
         "id": "u7_s2",
-        "title": "Unit 7: Giao tiếp với Phụ huynh & Trẻ nhỏ (Parents and Young Children) — Bài 2",
-        "pageRange": "PDF tr.41–47",
+        "title": "7.2 Bệnh lý Nhi khoa, Câu Điều kiện Loại 1 vs 2 & Trấn an Phụ huynh",
+        "pageRange": "PDF tr.44–47",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 7: Giao tiếp với Phụ huynh & Trẻ nhỏ (Parents and Young Children) — Bài 2",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "rule",
+            "title": "Dùng Câu điều kiện Loại 2 để Loại trừ Bệnh nặng & Trấn an Phụ huynh",
+            "text": "Phụ huynh lo lắng thường không phân biệt được cảm nhẹ với viêm màng não (meningitis) hay viêm thanh thiệt cấp (epiglottitis). Hãy dùng Câu điều kiện loại 2 (giả định không có thật) để trấn an bằng các triệu chứng trẻ KHÔNG có: 'If your child had croup, she would have a really bad barking cough.' Còn Câu điều kiện loại 1 dùng cho tình huống thực tế sắp tới: 'If we have a bed free, we will admit him.'"
           },
           {
-            "type": "paragraph",
-            "text": "O Students listen and answer the questions in l. They don't need to write down the exact words, as long as they understand the meaning.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can discuss 2 and 3 as a class or in groups. They will have their own answers to the questions in 2, but very simply, reflection involves thinking about something. In the medical / educational context it includes students thinking about what they have done in their work and life to see how they can improve on both good and bad experiences. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Duringthe course,you can ask students to discuss cases they have dealt with and explore howthey could have improved on what they did. Always remind them of patient confidentiality, especially if the patient may be easily identified byyou or their colleagues. lf there is any doubt, avoid discussing the situation specifically, or discuss iust part ofthe case. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Many doctors find it difficult to talk about their strengths and weaknesses particularly if it is not part of their culture a nd tradition. Ta lking a bout weaknesses is seen as a sign offailure and talking about strengths is considered boasting. However, from anotherviewpoint, not beingaware of one's weaknesses or acting to improve them can also be viewed as failure. The",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "real weakness lies in not acknowledging anyfailings in oneself and not seekingto expand one's knowledge and experience. As for acknowledging strengths, knowing where they lie is an important part of u nderstanding one's professiona I progress -and students should rememberthatthere — is always room for improvementl",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity A.sk students in pairs to describe to their partner the childhood iilnesses in 2, using their own words. Their partner has to identifythe illness.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity Students can role-play explaining the management of chickenpox to a patient. Before they split into pairs, you could give them five minutes to select the points they would like to talk about.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ndditionalactivity When you have finished the unit, by way of revision you couid select one of the childhood illnesses discussed here and ask students to take the initial case history. This will help you to revise asking questions. Pa rents and you ng child ren 43",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This process is now encouraged in medical training in the UK, as is the recording of one's learning experiences. Students will find it helpful, both for their ornm personal development, and in providing a record of the highlights (good and bad) of their career in preparation for work. However, it might not be the case in other countries; students may have examples of where and why, and you can discuss this as a class.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Bear in mind for 3 that talking about one's strengths and weaknesses may be very difficult in many cultures. The idea that a doctor can admit to a weakness in a particular area may not be professionally acceptable in some places. However, being aware of your own weaknesses so that you can improve yourself should perhaps be seen as a sign of strength. In UK job interviews this is a common question-the answer shouldnotbe:I don't have any weaknesses!",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do 4. Encourage them to talk honestly about genuine qualities that relate to themselves. See the ftp about this if they find it difficult.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 1 She found it alien to her cultural background. 2 Over-empathizing with the parents (and becoming upset when something went wrong with one of the children) 3 No-she saysl usedtohave. 4 A case where a child almostdidn't recoverfrom an attack of meningitis. She used the example in a recent interview 5 A means for self-education and advancement — Vocabulary — Non-technical language",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do I and 2 on their own, then discuss 3-5 in pairs. In 5, some of the childhood illnesses listed (e.g. measles) may be very common or very rare according to whether vaccinations are available. In tropical countries, malaria and otherdiseases mavbe common. Or | 1 varicella",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 morbilli/ rubeola 6 acute laryngotracheobronchitis 7 tetanus",
-            "highlights": []
-          },
-          {
-            "type": "bilingual",
-            "en": "2 rubella 3 pertussis 4 infectious parotitis 2 1 croup 2 mumps 3 Cerman measles 4 measles — 5 lockjaw 6 chickenpox 7 whoopingcough",
-            "vi": "Thuật ngữ cần nhớ: Croup (Viêm thanh khí phế quản cấp ở trẻ nhỏ đặc trưng bởi ho ông ổng và tiếng rít)",
-            "vocab": [
-              {
-                "term": "Croup",
-                "meaning": "Viêm thanh khí phế quản cấp ở trẻ nhỏ đặc trưng bởi ho ông ổng và tiếng rít",
-                "ipa": ""
-              }
+            "type": "table",
+            "title": "Tên Chuyên môn vs Tên Thông thường Bệnh Nhi khoa & Phân biệt Croup vs Epiglottitis",
+            "headers": [
+              "Tên chuyên môn (Medical)",
+              "Tên thông thường (Lay term)",
+              "Nghĩa tiếng Việt & Lưu ý lâm sàng"
             ],
-            "highlights": [
-              "Croup"
+            "rows": [
+              [
+                "varicella",
+                "chickenpox",
+                "Thủy đậu (điều trị hỗ trợ: paracetamol, bù dịch, calamine bôi tổn thương)."
+              ],
+              [
+                "rubella",
+                "German measles",
+                "Bệnh Rubella (sởi Đức)."
+              ],
+              [
+                "morbilli / rubeola",
+                "measles",
+                "Bệnh Sởi."
+              ],
+              [
+                "pertussis",
+                "whooping cough",
+                "Ho gà."
+              ],
+              [
+                "infectious parotitis",
+                "mumps",
+                "Quai bị."
+              ],
+              [
+                "tetanus",
+                "lockjaw",
+                "Uốn ván."
+              ],
+              [
+                "acute laryngotracheobronchitis",
+                "croup",
+                "Viêm thanh khí phế quản cấp: khởi phát vài ngày, ho ông ổng (barking cough), khàn tiếng, nuốt được nước bọt. (Khác Epiglottitis: khởi phát đột ngột, sốt cao >39°C, chảy dãi drooling, không ho nhiều)."
+              ]
             ]
           },
           {
             "type": "bilingual",
-            "en": "3 Croup: onset over a few days; stridor only when upset; stridor sounds harsh; can swallow oral secretions; voice hoarse; likelyto be apyrexial; barking cough Epiglottitis: sudden onset; continuous stridor; stridor softer, snoring; droolingof secretions; voice muffled /whispering; toxic and feverish (e.g. T >39C); cough not prominent Note: The distinction may not be clear cut; if in doubt, admitto hospital. (See Oxford Ha nd book of Cli nica I Specialties, 8th edition, for fu rthe r details.) 4 Ma nagement: supportive - paracetamol, fl u ids, topica I cala mi ne lotion to lesions. Admit if complications are suspected. (See OHGP2 p.494. For more detoil about drugs see OHCS8.) — 44 Unit 7 — x Tip",
-            "vi": "Thuật ngữ cần nhớ: Stridor (Tiếng thở rít thanh quản – khí quản khi hít vào, dấu hiệu hẹp đường thở trên) · Croup (Viêm thanh khí phế quản cấp ở trẻ nhỏ đặc trưng bởi ho ông ổng và tiếng rít) · Epiglottitis (Viêm nắp thanh quản cấp — cấp cứu đường thở gây khó nuốt và chảy nước dãi)",
+            "en": "Meningitis Symptoms & Lay Questions Key: 1 headache (Is his head sore?) | 2 photophobia (Does he shy away from bright lights?) | 3 neck stiffness (Can he move his neck freely?) | 4 abnormal mood | 5 raised temperature (Is he running a temperature?) | 6 rash (What happens when you press a glass on the rash?) | 7 abnormal mood/behaviour | 8 seizures (Is he making any abnormal movements?).",
+            "vi": "8 dấu hiệu gợi ý Viêm màng não & cách hỏi phụ huynh bằng ngôn ngữ đời thường: sợ ánh sáng (shy away from bright lights), cứng cổ (move his neck freely), sốt (running a temperature), phát ban không mất màu khi ấn ly thủy tinh (press a glass on the rash), co giật (abnormal movements).",
+            "highlights": [
+              "photophobia",
+              "press a glass on the rash",
+              "running a temperature"
+            ],
             "vocab": [
               {
-                "term": "Stridor",
-                "meaning": "Tiếng thở rít thanh quản – khí quản khi hít vào, dấu hiệu hẹp đường thở trên",
-                "ipa": ""
+                "term": "photophobia",
+                "ipa": "/ˌfəʊtəˈfəʊbiə/",
+                "meaning": "sợ ánh sáng"
               },
               {
-                "term": "Croup",
-                "meaning": "Viêm thanh khí phế quản cấp ở trẻ nhỏ đặc trưng bởi ho ông ổng và tiếng rít",
-                "ipa": ""
-              },
-              {
-                "term": "Epiglottitis",
-                "meaning": "Viêm nắp thanh quản cấp — cấp cứu đường thở gây khó nuốt và chảy nước dãi",
-                "ipa": ""
+                "term": "drooling",
+                "ipa": "/ˈdruːlɪŋ/",
+                "meaning": "chảy nước dãi (dấu hiệu viêm thanh thiệt cấp)"
               }
-            ],
-            "highlights": [
-              "Stridor",
-              "Croup",
-              "Epiglottitis"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "lfyou have access to telephones, or if students have free calls on their mobiles, ask students to telephone each other. They can then sit in different parts ofthe room so that they ca n't see each other's facia I expressions, which adds to the challenge and makes the role-play more realistic. lf you don't have access to telephones, ask the students to sit back to back so thev ca n't see each other's faces. Students maywantto repeatthe same conversations severaltimes like this. Follow up with a discussion aboutthe differences between face-to-face com m un ication a nd talking on the phone. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Teaching students how to give and receive feedback helos them to understand themselves, not least because it is often easier for them to criticize each other rather than themselves. lt is a skillthey can then develop in'giving feedback' to the patient about their illness, ratherthan always sounding negative. lt also helps to develop self-awareness and the abilitytotalk about oneself in a balanced way. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Discuss the role-play in 4 with the class as a whole, looking at it from different a ngles - what they fou nd enjoya ble, difficult, etc. You can take different angles each time you giveyour own feedback, focusing on one element or several at a time. At first you could focus just on nontechnical vocabulary pronunciation, and the im porta nce offitting into the role ofthe patient, i.e. wh at th i s teaches the stud ent doctor, and its importance in achieving empathywith the patient.You can then build on this each time you do a role-play. Vocabulary Signs and symptoms",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* Students do I and 2 on their own, then form pairs for 3 and 4. When they do the role-play in 4, encourage them to ask other questions using their own knowledge and experience of the illness.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I meningitis 2 'l headache 2 photophobia 3 neck stiffness 4 abnormal mood 3 1 Does he havea headache? ls hisheadsore/hurting? 2 Does he avoid orshyawayfrom bright lights? 3 ls his neck stiff? Can he move his neck freely? 4 How is he generally? ls he his normal self? Has he ever been / had anything like this before? 5 ls hefeverish? ls he runningatemperature? Has hegotatemperature? 6 Has he got a rash ? Where is it? What happens when you press a glass on the rash? 7 Has he been behaving differently in any way? 8 ls he makinganyabnormal movements?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 raised temDerature 6 + /-rash (can also be a symptom) 7 abnormal mood 8 seizures — Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups for the role-play. Each role-play has two parts: Group A students role-play a doctor first and then a patient; Group B role-play a patient first, and then a doctor. Refer to the Tipfor 4inListening 2 below for suggestions about giving feedback on these role-plays. listening 2 Reassuring an anxious parent",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O Students llsten and complete the sentences in l, then compare answers with a partner for 2. Play the recording again for them to add any missing words.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "You could do 3 as a whole class. Ask students which of the statements in I the doctor uses to reassure the patient and which statement shows empathy.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs for 4. While they are doing the role-plays, watch discreetly without interfering. Make notes about language, pronunciation, body language,'role understanding / playl etc. You might want to focus on the empathy that the students role-playing the doctors show. At the end of each role-play, ask students to give each other feedback, ailowing each student to assess his/her own performance first. In giving feedback, students should always begin with the positive points first, followed by constructive criticism for development.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Reassuring vs Dismissive Statements (Project Key): Good reassuring examples: 'Having a rash doesn't mean having meningitis'; 'The evidence suggests it is not a brain tumour.' Bad/dismissive examples: 'You shouldn't worry — I can assure you...' (denying parents' right to worry is patronising); quoting small percentages without context can still frighten parents.",
+            "vi": "Phân biệt câu nói trấn an tốt và câu nói phản tác dụng: Nên giải thích trực tiếp dựa trên bằng chứng ('Có ban không có nghĩa là viêm màng não'); TRÁNH nói 'Bố mẹ không có quyền lo lắng đâu' vì nghe rất trịch thượng (patronising).",
+            "highlights": [
+              "patronising",
+              "reassuring",
+              "dismissive"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 7: Giao tiếp với Phụ huynh & Trẻ nhỏ (Parents and Young Children).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Thuộc cặp tên bệnh nhi khoa: varicella/chickenpox, pertussis/whooping cough, rubella/German measles, tetanus/lockjaw, croup.",
+          "Phân biệt Croup (ho ông ổng, không chảy dãi) với Epiglottitis (sốt cao, chảy dãi, khởi phát đột ngột — cấp cứu).",
+          "Dùng Câu điều kiện loại 2 ('If he had..., he would have...') để giải thích vì sao trẻ không mắc bệnh nặng."
         ],
         "quiz": [
           {
-            "id": "lq_7_18_0",
-            "question": "Dấu hiệu nào giúp phân biệt viêm nắp thanh quản cấp (epiglottitis) với viêm thanh khí phế quản (croup) ở trẻ nhỏ?",
+            "id": "u7_q4",
+            "question": "Tên thông thường (lay term) của bệnh 'pertussis' khi giải thích cho phụ huynh là gì?",
             "options": [
-              "Khởi phát đột ngột, trẻ nhiễm độc nặng và không nuốt được nước bọt (chảy nước dãi)",
-              "Ho ông ổng và khởi phát từ từ qua vài ngày",
-              "Trẻ vẫn ăn uống và chơi đùa bình thường",
-              "Chỉ xảy ra ở người cao tuổi"
-            ],
-            "correctIndex": 0,
-            "explanation": "Epiglottitis diễn tiến rất nhanh, trẻ không nuốt được dịch tiết nên chảy nước dãi (drooling) và là cấp cứu đường thở."
-          },
-          {
-            "id": "lq_7_18_1",
-            "question": "Chọn câu điều kiện loại 1 (First Conditional) đúng ngữ pháp để dặn dò phụ huynh:",
-            "options": [
-              "If he will get worse, we transfer him.",
-              "If he gets worse, we will transfer him to intensive care.",
-              "If he got worse, we will transfer him.",
-              "If he getting worse, we transferred him."
+              "Mumps",
+              "Whooping cough",
+              "Chickenpox",
+              "German measles"
             ],
             "correctIndex": 1,
-            "explanation": "Câu điều kiện loại 1: 'If + Present Simple, will + V-bare'."
+            "explanation": "Pertussis = whooping cough (bệnh ho gà)."
           },
           {
-            "id": "lq_7_18_2",
-            "question": "Khi giao tiếp với cha mẹ đang hoảng loạn vì con sốt cao, bác sĩ cần làm gì trước tiên?",
+            "id": "u7_q5",
+            "question": "Dấu hiệu nào giúp phân biệt Epiglottitis (viêm thanh thiệt cấp) với Croup?",
             "options": [
-              "Dùng thật nhiều thuật ngữ chuyên khoa khó hiểu",
-              "Trách móc cha mẹ đưa trẻ đến muộn",
-              "Lắng nghe, trấn an bình tĩnh bằng ngôn ngữ rõ ràng và hướng dẫn dấu hiệu cần tái khám (safety-netting)",
-              "Từ chối giải thích bệnh tình"
+              "Ho ông ổng (barking cough) nhẹ",
+              "Khởi phát từ từ trong nhiều ngày",
+              "Khởi phát đột ngột, sốt cao >39°C, chảy nước dãi (drooling) và giọng nghẹt",
+              "Trẻ vẫn nuốt nước bọt bình thường"
             ],
             "correctIndex": 2,
-            "explanation": "Trấn an cảm xúc phụ huynh bằng ngôn ngữ dễ hiểu và dặn dò dấu hiệu báo động giúp tăng an toàn cho trẻ."
+            "explanation": "Epiglottitis khởi phát đột ngột, trẻ nhiễm độc, sốt cao >39°C, chảy dãi (drooling of secretions) và tiếng rít êm hơn."
+          },
+          {
+            "id": "u7_q6",
+            "question": "Câu điều kiện nào phù hợp để bác sĩ trấn an phụ huynh dựa trên triệu chứng trẻ KHÔNG có?",
+            "options": [
+              "If your child has meningitis, she will have neck stiffness tomorrow.",
+              "If she were well, she doesn't cry.",
+              "If your child had croup, she will cough.",
+              "If your child had meningitis, she would have a stiff neck and photophobia."
+            ],
+            "correctIndex": 3,
+            "explanation": "Câu điều kiện loại 2 (giả định trái với thực tế hiện tại) cho thấy trẻ không có dấu hiệu đó nên không phải bệnh nặng."
           }
         ]
       },
       {
         "id": "u7_s3",
-        "title": "Unit 7: Giao tiếp với Phụ huynh & Trẻ nhỏ (Parents and Young Children) — Bài 3",
-        "pageRange": "PDF tr.41–47",
+        "title": "7.3 Khám Phát triển Trẻ em (Paediatric Checks), Tiêm chủng & OSCE",
+        "pageRange": "PDF tr.45–48",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 7: Giao tiếp với Phụ huynh & Trẻ nhỏ (Parents and Young Children) — Bài 3",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "tip",
+            "title": "Thi Thực hành Lâm sàng OSCE & Tiêm chủng Cộng đồng",
+            "text": "Kỳ thi OSCE (Objective Structured Clinical Examination) đánh giá qua các trạm 5–10 phút với bệnh nhân giả định: giao tiếp, khám, thủ thuật, kê đơn. Khi tư vấn tiêm chủng (ví dụ vắc-xin sởi/MMR), cần tôn trọng nỗi lo của phụ huynh (sợ tự kỷ, rào cản văn hóa) và giải thích bằng sự thấu cảm."
           },
           {
-            "type": "bilingual",
-            "en": "Or | 'l croup 5 everymothermightfeel 2 'll helpto ease 6 eye on him 3 expect 7 anychanges 4 U maybe have I reassuring: 3,4,7 empathy:5 — Or1 — Project — Patient care — Parents and young children 45",
-            "vi": "Thuật ngữ cần nhớ: Croup (Viêm thanh khí phế quản cấp ở trẻ nhỏ đặc trưng bởi ho ông ổng và tiếng rít)",
-            "vocab": [
-              {
-                "term": "Croup",
-                "meaning": "Viêm thanh khí phế quản cấp ở trẻ nhỏ đặc trưng bởi ho ông ổng và tiếng rít",
-                "ipa": ""
-              }
+            "type": "table",
+            "title": "3 Mốc Khám Sàng lọc Trẻ nhỏ & Phản xạ Vận động (Project Key)",
+            "headers": [
+              "Mốc khám / Nghiệm pháp",
+              "Thời điểm & Nội dung kiểm tra"
             ],
-            "highlights": [
-              "Croup"
+            "rows": [
+              [
+                "1. Neonatal check (Bác sĩ)",
+                "Trong 28 giờ đầu sau sinh: khám toàn diện phát hiện dị tật bẩm sinh."
+              ],
+              [
+                "2. Six-week check (Bác sĩ)",
+                "6 tuần tuổi: khám thực thể, giáo dục sức khỏe, sàng lọc phát triển (vận động thô/tinh, thị giác, thính giác, ngôn ngữ, xã hội)."
+              ],
+              [
+                "3. 8- & 18-month checks (Health Visitor)",
+                "8 và 18 tháng tuổi: tiếp tục đánh giá vận động, ngôn ngữ và hành vi xã hội."
+              ],
+              [
+                "Head control & Moro reflex (0–6m)",
+                "Kéo tay từ tư thế nằm: đầu giữ thẳng không lắc lư. Phản xạ Moro: giang tay rồi khép lại đối xứng, mất sau 6 tháng."
+              ],
+              [
+                "Ventral suspension & Prone position",
+                "Nâng sấp (0–10 tháng): đầu ngang hoặc cao hơn thân. Nằm sấp (từ sơ sinh): tự nhấc đầu thoáng qua."
+              ]
             ]
           },
           {
-            "type": "paragraph",
-            "text": "language spot First Conditional vs Second Conditional",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Speaking Scenarios (Parent Anxiety): 1 Child pricked by a needle in a park (check if skin broken/bleeding, reassure HIV cannot survive long outside body, check tetanus/hepatitis vaccination). 2 MMR & Autism concern (no confirmed connection; weigh danger of measles vs vaccine safety). 3 Swallowed coin (reassure guilty parent, check if X-ray needed, advise watching stool).",
+            "vi": "3 tình huống lâm sàng hay gặp với phụ huynh: (1) Trẻ giẫm kim tiêm ở công viên (hỏi da có trầy chảy máu không, giải thích HIV khó sống ngoài môi trường, kiểm tra lịch tiêm phòng); (2) Lo ngại vắc-xin MMR gây tự kỷ (khẳng định không có liên hệ và phân tích nguy cơ bệnh sởi); (3) Trẻ nuốt đồng xu (trấn an phụ huynh đang tự trách, theo dõi phân hoặc chụp X-quang nếu cần).",
+            "highlights": [
+              "needle in a park",
+              "autism",
+              "swallowed coin"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "s Read the introduction as a class. Then get students to do f on their own.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "she would have a really bad barking cough (hypothetical) it will increase the risk of permanent damage (real) it will be easier to carry out the procedure (real) she will normally stare back (real) I would prepare for the consultation better (hypothetical) we will carry out the 6-week check (real) it will help stop him from bringing it up (real) I would certainly be a lot more sympathetic. (hypothetical)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can work in pairs, groups, or individually to do I and 2, then form pairs to role-play explainlng the checks in 3. (See OHGP2 trang 816-23.)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I 1 The neonatal check (by a doctor): performed within the first",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "28 hours of birth 2 The six-week check (by a doctor): includes physical examination, health education, and developmental screening, i.e. gross motor development, fine motor development, vision, hearing and speech, and social behaviour 3 The 8- and '18-month checks (by a Health Visitor): include physica I exa m i nation, health ed ucation, a nd developmental screening as above. 2 Cross motor development screening: Head controlr pullingthe baby up holding the hands from a lying position. Baby should keep head upright and not wobble. Moro reflex (0-6months): support the head and shoulders about 15cm from the examination couch. Suddenly, allowthe baby's head to drop back slightly.The response-extension of the arms followed by add uction towa rds the chest - shou ld be brisk a nd asymmetrica l. The reflex disappears by 6 months. VentralSuspension (O-10 months): suspend the baby horizontally, face down. The head should be in line or slightly higher from the",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "body and the hips semi-extended. Prone position (from birth): place the babyface down on a flat surface. He/she should be ableto lift his/her head momentarily from the surface.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Fine motor development and vision screening: Stares, follows — horizonta I ly to 90 (degrees).",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups to do L Then let them work on their own to make a list for 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or i Notreassuring.The parentswould probablybeafraidthattheir child would be one of that small percentage. 2 Reassuring.The statement helpsthe parent realizethat having a rash doesn't mean having meningitis. 45 Unit 7 — x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I nvite the students to ask you questions about language. Don't be afraid to say thatyou don't knowthe answer if it is a",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "medical question.You could askthe rest of the class, allowingthe studentstimeto discuss the question medicallyfrom their own experience. Set a time limit, as these discussions can go on for a long timel — x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "An Objective Structured Clinical Examination (OSCE) is usedtotest skills such as communication, clinical examination, medical procedures, prescri bi ng, a nd i nterpretation of results. It normally consists of a number of short (5-10 minute) stations (practicaltests) and each is examined on a one-to-one basis with either real or simulated patients (actors). * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Afterthe role-play in 3,you could offerto act as the patient for the class. This helps you developyour role-play skills within the context of medicine. 6et the whole class to ask you, the patient, q uestions about one of the scenarios. Alternatively, you cou ld ask two students to role-play a scenario in front ofthe class. In this case divide the rest of the class into two groups: one to Sive feedback on the doctor and one on the Datient.set a time-limit and followthe same procedure as abovefor feed back a nd discussion.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Note that as you develop the role-plays, your knowledge of the subject area will increase. However, always remind the students (and yourself) thatyou are not a doctor and thatthey must check any medical details themselves",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Reassuring.The statement isfairlytechnical, but it is reassuring that it is not a problem nory as the child is not six and a half. 4 Reassuring.Thedoctor is sympathizingwith the patient using examples of what is seen in the surgery. 5 Not reassuring.The phrase lcan assureyou may be quite strong, but denying the parents the 'right'to be worried if this is how they feel is very dismissive and patronising. 6 Not reassuring.The parents are likelytothinkthatthis is anothercase. 7 Reassuring. lt istechnical but is sayingthatthe evidence suggests it is not a brain tumour. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students choose five criteria from the list for l. \\ /here possible allow the students to make the choice of criteria they feel are important, but with guidance if necessary.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do 2 and 3. The instruction for the role-play in I says it should be done'without preparation', but judge how much information you need to give the students. Points to consider:",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Scenario 1: The parent is anxious about the child; he/she thinks that the child is at high risk and doesn't know howfragile the virus is. Doctors should think about: Was the skin broken? Did the child bleed? Where is the needle now? Was there blood on the needle? Who uses the park? Was there anyone aroundthe area of the needle? HIVvirus cannot suruive for long outside the body. Is the child high risk or low risk? Is the child fully vaccinated? Booster needed? Is reassurance needed?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Scenario 2: The parent is concerned about autism and whether the vaccine is safe. Doctors should think about: Is there a confirmed connection with autism? Is there a danger to leaving the child unprotected? Is there greater danger from, say, measles? Can you empathize / sympathize?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Scenario 3: The parent is worried about the coin getting stuck or poisoning the child. Doctors should think about: Is the parent feeling guilty? Is reassurance needed? Does this sort of situation happen frequently? What normally happens? Is it better to let nature takes its course? Is an X-ray necessary? What happens if the parent doesn't see the coin come out? Should the parent watch for it coming out?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For f, students give feedback on the role-play using the checklist they created in t. As in Listening 2, they should give positive feedback first, followed by constructive criticism for development. Remind students that giving feedback is a skill that can be developed, and which will help them to develop self-awareness and to give patients feedback about their illness. Listening 3 — O Students listen and do I on their own.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 insensitive 5 well 4 less tense 6 alot He would change his way of doingthings- be more patient, prepare before speakingto a patlent, speaktothe nurse, get basic details right. Or ll — nervous disorganized",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Reading Key (Immunization): Allowing 3 months between doses maximizes response rate (especially under 18 months where maternal antibodies reduce response). Barriers to immunization include culture, literacy, myths/fear of vaccines, and availability; overcome via education, explanation, sympathy, and empathy.",
+            "vi": "Khoảng cách tiêm chủng (Reading Key): giữ khoảng cách 3 tháng giữa các mũi giúp tối đa hóa đáp ứng miễn dịch (trẻ <18 tháng còn kháng thể mẹ truyền). Rào cản tiêm chủng gồm văn hóa, trình độ đọc viết và tin đồn thất thiệt về vắc-xin.",
+            "highlights": [
+              "maternal antibodies",
+              "myths",
+              "empathy"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 7: Giao tiếp với Phụ huynh & Trẻ nhỏ (Parents and Young Children).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Nắm vững 3 mốc khám sàng lọc nhi (28 giờ đầu, 6 tuần, 8–18 tháng) và các nghiệm pháp Moro, Head control, Ventral suspension.",
+          "Xử trí khéo léo các tình huống phụ huynh hoảng loạn (kim tiêm, lo ngại tự kỷ do vắc-xin, nuốt dị vật).",
+          "Áp dụng cấu trúc phản hồi tích cực trước – góp ý xây dựng sau khi luyện tập trạm OSCE."
         ],
         "quiz": [
           {
-            "id": "lq_7_19_0",
-            "question": "Khi giao tiếp với cha mẹ đang hoảng loạn vì con sốt cao, bác sĩ cần làm gì trước tiên?",
+            "id": "u7_q7",
+            "question": "Phản xạ Moro (Moro reflex) ở trẻ sơ sinh bình thường sẽ biến mất vào khoảng thời gian nào?",
             "options": [
-              "Dùng thật nhiều thuật ngữ chuyên khoa khó hiểu",
-              "Trách móc cha mẹ đưa trẻ đến muộn",
-              "Lắng nghe, trấn an bình tĩnh bằng ngôn ngữ rõ ràng và hướng dẫn dấu hiệu cần tái khám (safety-netting)",
-              "Từ chối giải thích bệnh tình"
-            ],
-            "correctIndex": 2,
-            "explanation": "Trấn an cảm xúc phụ huynh bằng ngôn ngữ dễ hiểu và dặn dò dấu hiệu báo động giúp tăng an toàn cho trẻ."
-          },
-          {
-            "id": "lq_7_19_1",
-            "question": "Từ 'stridor' trong bệnh án nhi khoa dùng để mô tả triệu chứng nào?",
-            "options": [
-              "Phát ban dạng chấm xuất huyết",
-              "Nôn vọt sau ăn",
-              "Tiêu chảy phân lỏng",
-              "Tiếng rít thanh quản/đường thở trên khi hít vào"
-            ],
-            "correctIndex": 3,
-            "explanation": "Stridor là tiếng thở rít âm sắc cao do hẹp đường thở trên (thanh quản hoặc khí quản)."
-          },
-          {
-            "id": "lq_7_19_2",
-            "question": "Dấu hiệu nào giúp phân biệt viêm nắp thanh quản cấp (epiglottitis) với viêm thanh khí phế quản (croup) ở trẻ nhỏ?",
-            "options": [
-              "Khởi phát đột ngột, trẻ nhiễm độc nặng và không nuốt được nước bọt (chảy nước dãi)",
-              "Ho ông ổng và khởi phát từ từ qua vài ngày",
-              "Trẻ vẫn ăn uống và chơi đùa bình thường",
-              "Chỉ xảy ra ở người cao tuổi"
+              "Khoảng 6 tháng tuổi",
+              "Ngay sau 28 giờ",
+              "Lúc 18 tháng tuổi",
+              "Lúc 5 tuổi"
             ],
             "correctIndex": 0,
-            "explanation": "Epiglottitis diễn tiến rất nhanh, trẻ không nuốt được dịch tiết nên chảy nước dãi (drooling) và là cấp cứu đường thở."
+            "explanation": "Project Key: 'Moro reflex (0–6 months) ... The reflex disappears by 6 months.'"
+          },
+          {
+            "id": "u7_q8",
+            "question": "Kỳ thi OSCE (Objective Structured Clinical Examination) thường kiểm tra sinh viên/bác sĩ theo hình thức nào?",
+            "options": [
+              "Chỉ thi trắc nghiệm lý thuyết 3 tiếng",
+              "Các trạm thực hành ngắn 5–10 phút (giao tiếp, khám, thủ thuật, kê đơn) với bệnh nhân thật hoặc giả định",
+              "Viết luận văn 50 trang",
+              "Chỉ kiểm tra đọc phim X-quang"
+            ],
+            "correctIndex": 1,
+            "explanation": "OSCE gồm các trạm thực hành ngắn 5–10 phút đánh giá 1-1 kỹ năng lâm sàng và giao tiếp."
+          },
+          {
+            "id": "u7_q9",
+            "question": "Vì sao trẻ dưới 18 tháng tuổi có thể giảm đáp ứng với một số vắc-xin nếu tiêm quá sát nhau?",
+            "options": [
+              "Vì trẻ ngủ nhiều",
+              "Vì trẻ chưa ăn dặm",
+              "Vì còn kháng thể từ mẹ truyền sang (maternal antibodies)",
+              "Vì hệ tiêu hóa chưa hoàn thiện"
+            ],
+            "correctIndex": 2,
+            "explanation": "Reading Key: 'under the age of 18 months where maternal antibodies may reduce the response to vaccination.'"
           }
         ]
       }
@@ -3900,558 +2858,301 @@ window.BOOK_CHAPTERS = [
   {
     "id": "8",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
-    "title": "Unit 8: Kỹ năng Giao tiếp Y khoa (Communication)",
-    "pageRange": "PDF tr.48–55",
+    "title": "Unit 8: Kỹ năng Giao tiếp Lâm sàng (Communication)",
+    "pageRange": "PDF tr.49–56",
     "sections": [
       {
         "id": "u8_s1",
-        "title": "Unit 8: Kỹ năng Giao tiếp Y khoa (Communication) — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.48–55",
+        "title": "8.1 Nhận diện Gợi ý Ngôn ngữ (Verbal Cues) & Làm rõ Thông tin Mơ hồ",
+        "pageRange": "PDF tr.49–52",
         "blocks": [
           {
             "type": "callout",
             "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 8: Kỹ năng Giao tiếp Y khoa (Communication) — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "title": "Lắng nghe 'Ý ẩn' & Kỹ thuật Làm rõ Nhẹ nhàng — Unit 8",
+            "text": "Bệnh nhân thường ngại nói thẳng vấn đề nhạy cảm (ma túy, rượu, bạo lực gia đình) nên hay 'bắn tín hiệu' bằng cách nhấn mạnh một từ (verbal cue), ví dụ: 'I haven't taken any PRESCRIBED drugs' (ám chỉ có dùng chất kích thích không kê đơn), hoặc nói mơ hồ ('a couple of drinks'). Bác sĩ phải tinh tế hỏi lại để làm rõ ('When you say a couple, what do you mean?') chứ không thẩm vấn."
           },
           {
-            "type": "paragraph",
-            "text": "* Tip — Being able to self-analyse is a very important skill, and relevant to job-seeking as it shows that students are aware of their own abilities (strengths) as wellas areas wherethey may need further development or help (wea knesses). How they have dealt / propose to dealwith both these areas is an indication of their potentialabilityto develop on a job and whetherthey would fit into a team environment, learning from and teaching others. Parents and young children — Reading",
-            "highlights": []
+            "type": "bilingual",
+            "en": "If a patient says 'I haven't taken any prescribed drugs', the hint may be 'I do take recreational drugs'. When patients use vague language like 'a couple of drinks' or 'sometimes', doctors need to extract clarification gently: 'When you say a couple, what do you mean?'",
+            "vi": "Nếu bệnh nhân nhấn mạnh 'Tôi không uống thuốc KÊ ĐƠN nào', ẩn ý có thể là họ có dùng chất kích thích ngoài đơn (recreational drugs). Khi họ nói mơ hồ như 'chỉ uống vài ly', hãy hỏi làm rõ nhẹ nhàng: 'Khi anh nói vài ly, cụ thể là khoảng mấy ly ạ?'",
+            "highlights": [
+              "verbal cues",
+              "recreational drugs",
+              "probing gently"
+            ],
+            "vocab": [
+              {
+                "term": "verbal cue",
+                "ipa": "/ˈvɜːbl kjuː/",
+                "meaning": "tín hiệu gợi ý bằng lời nói"
+              },
+              {
+                "term": "recreational drugs",
+                "ipa": "/ˌrekriˈeɪʃənl drʌɡz/",
+                "meaning": "chất kích thích / ma túy giải trí"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "* Put students in pairs for t. They can do 2-4 individually, in groups, or as a class discussion. Orllf2e3b4a5c697d",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "cu ltu re, literacy, myths a bout / ignora nce of / fea r of vacci nes a nd general availability of medications. Measures to overcome this can i ncl ude nationa I ed ucation programmes through schools, the media, and health workers. At an individual level explanation, sympathy, and empathv can also work. Culture proiect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* Students work in pairs to answer I and 2. Encourage them to talk about the different procedures, the ease or difficulty of organizing work, the process of references, and the changing job market in their ornm country and the UK.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "OF t Answers vary by country / culture, but in the UK, the answers would be: I True 2 False 3 False 4 False 5 True — Wfting Reflecting on one's own experiences",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "s* Put students in groups for l, then let them work on their own to do 2. They",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "can help each other, but they need to make this a personal and individual piece of writing. For Writing 2, remind students that there should be no details such as names that could identify any patients. Checklist, Key Words",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* See suggestions on p.5. Go through the list of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks. 48 Unit 8 — Background",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This unit focuses on a patient-centred approach to communication in medicine, looking from different viewpoints at the communication between doctor and patient.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "One way of developing patient-centred communication is to approach any conversation or consultation from a psychological point ofview Students can do this by considering what the patients themselves might be thinking, and what barriers there are to communicating clearly, which apply to all of us. It is not really an option to tell the patient to 'just say it'!",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Patients may want to say something, but they may not have the words to say it, or they may be too embarrassed to say it directly. So, for example, they may hint at something in a way they think is fairly direct, by stressing a word. If students are not sensitive to these verbal cues, they may misunderstand the patient. This ln turn could lead to conflict with the patient if these verbal cues are not acknowledged. One example used in the unit is a patient",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "saying: I haven't taken any pre scribed drug s. If the patient's hint is missed, it is possible that the statement would be taken to mean that the patient doesn't take any drugs at all, but the hint maybe: I do take recreational drugs but I don't know how to say this directly. The patlent might think the doctor may not approve, so is cautious. Patients may also use this as a strategy to test whether they feel comfortable talking with a doctor or not. Raising awareness of this will help students to negotiate patients' language. Check up",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ndditionalactivity Ask students to give examples where they have faced similar situations to those in Check upl. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Askthe studentsto make a list of strategies on a flipchart or on a computer and then print out a copy so that they have this for reference.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Vagueness like this can come in other ways. When patients talk about habits such as smoking or drinking, they may use vague language like a couple of drinks,not",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "many, sometimes. In fact, a couple may mean three or four, and more on certain days of the week. So doctors need to be able to extract clarification by asking: When you say a couple,what do you mean? Seeking clarification like this is probing gently, not prying. These strategies enable the doctor to help the patient be more specific so the doctor can make a diagnosis more easily.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Another way to practise patient-centred communication andhelp improve students'consulting skills is by teaching them about the difference between closed and open questions. In a doctor-centred approach, doctors may be more used to asking closed questions, which can only be answeredyes or no. Asking open questions helps the patient to'paint a picture'of their illness or situation, which the doctor can then expand on by asking closed questions and other open questlons. From the students' point of view, the difficulty initially with asking open questions is what to do with the answers - a lot of information seems 'thrown' at them by the patient in response. They may feel at a loss as to how to continue. Simple strategies can be adopted to overcome this, Iike Iearning to respond appropriately by summarizing and focusing on one main issue or checking specific points using closed questions.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Useful reference: Oxford Handbook of Clinical Specialties, 8th edition, Collier and Longmore.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do I and 2 on their own or in pairs, then form groups for 3_5. For 3, the same strategies might be suitable for more than one situation.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "When students have discussed 4, ask each group to present their suggestions to the class one at a time.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Get the whole class to discuss 5 together. Ask for any personal examples of misunderstanding. As discussed in Unit 7, students may find it difficult to talk about their difficulties or mistakes, but remind them that we all learn from our mistakes and they can become better doctors as a result. Remember to bring body language and facial expression, gender, age, and other relevant factors into the discussion.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O? | Allof the situations will depend on the age and the gender of the",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "doctor and the patient, accompanying parents and relatives, and family status. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ncou rage students to th i n k of exa m ples in their own lives for 3, both inside and outside medicine. The former may be more helpful in gettingthem to understand the d ifficu lty patients have in saying wh at they wa nt to say. Ask them also to th i n k ofthei r own performance in the language class. This will help students empathize with their patients and also helpthem in role-playing patients in pairwork exercises. Encouraging communication 49",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "a Thedoctor might have difficultyencouragingthe patientto speak, even though he has come to see the doctor and probably wants to talk. The patient is embarrassed about his condition and may not know howto articulate what he wants to say. b This situation is similarto a, but the patient may be uncooperative",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "and mayfind it difficult to dealwith an adult. c lt may be difficultto persuadethe patient ofthe need to stay in",
-            "highlights": []
+            "type": "table",
+            "title": "Giải mã Trọng âm Câu (Pronunciation — Stress in the Sentence)",
+            "headers": [
+              "Câu nói của Bệnh nhân (Từ nhấn mạnh IN HOA)",
+              "Ẩn ý (Verbal cue)",
+              "Câu hỏi nối tiếp phù hợp của Bác sĩ"
+            ],
+            "rows": [
+              [
+                "I haven't taken any PRESCRIBED drugs.",
+                "Có dùng thuốc không kê đơn / chất kích thích.",
+                "What about recreational or over-the-counter drugs?"
+              ],
+              [
+                "I didn't take anything RECENTLY.",
+                "Có dùng trong quá khứ.",
+                "Have you taken anything in the past?"
+              ],
+              [
+                "We were sitting in a CAFÉ (khi tim đập nhanh).",
+                "Có thể liên quan đồ uống chứa caffeine.",
+                "What were you eating or drinking in the café?"
+              ],
+              [
+                "My WORK'S fine (giọng ngập ngừng).",
+                "Công việc ổn nhưng gia đình/nhà cửa có vấn đề.",
+                "What about your family or home life?"
+              ],
+              [
+                "I've had a FEW drinks.",
+                "Có thể uống nhiều hơn mức bình thường.",
+                "Can you tell me what 'a few' means for you?"
+              ]
+            ]
           },
           {
             "type": "image",
-            "file": "oxf_p_96.jpg",
-            "src": "images/oxf_p_96.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 8: Kỹ năng Giao tiếp Y khoa (Communication) (PDF tr.96)",
-            "pageRef": "PDF tr.96"
+            "src": "images/img_003.jpg",
+            "caption": "Minh họa 5 bối cảnh giao tiếp đa dạng đối tượng (trẻ em, người cao tuổi ngồi xe lăn, bệnh nhân nội trú, thanh thiếu niên)",
+            "pageRef": "Oxford Medicine 1"
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 8: Kỹ năng Giao tiếp Y khoa (Communication).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Chú ý từ được bệnh nhân nhấn giọng (verbal cues) để phát hiện thông tin nhạy cảm ẩn giấu.",
+          "Làm rõ các từ định lượng mơ hồ (a couple, a few, normal) bằng câu hỏi nhẹ nhàng, không phán xét.",
+          "Điều chỉnh tư thế, ánh mắt và ngôn ngữ phù hợp với từng nhóm đối tượng bệnh nhân."
         ],
         "quiz": [
           {
-            "id": "lq_8_20_0",
-            "question": "Khi bệnh nhân nói 'I haven't taken any PRESCRIBED tablets' (nhấn mạnh từ 'prescribed'), tín hiệu ẩn (cue) cần khai thác tiếp là gì?",
+            "id": "u8_q1",
+            "question": "Khi bệnh nhân nói 'I haven't taken any PRESCRIBED drugs' (nhấn mạnh chữ prescribed), bác sĩ nên nghĩ đến khả năng nào?",
             "options": [
-              "Họ có thể đã tự ý uống thuốc không kê đơn hoặc thuốc của người khác",
-              "Họ bị điếc hoàn toàn",
-              "Họ không biết đọc chữ",
-              "Họ muốn xuất viện ngay"
+              "Bệnh nhân quên tên thuốc",
+              "Bệnh nhân dị ứng với mọi loại thuốc",
+              "Bệnh nhân hoàn toàn khỏe mạnh",
+              "Bệnh nhân có thể đang dùng thuốc không kê đơn hoặc chất kích thích (recreational drugs)"
+            ],
+            "correctIndex": 3,
+            "explanation": "Việc nhấn mạnh từ 'prescribed' là một verbal cue gợi ý bệnh nhân có dùng chất/thuốc không do bác sĩ kê."
+          },
+          {
+            "id": "u8_q2",
+            "question": "Bệnh nhân khai 'I only had a couple of drinks'. Câu hỏi nào của bác sĩ giúp làm rõ mà không gây phòng thủ?",
+            "options": [
+              "When you say 'a couple', what do you mean?",
+              "You are lying, tell me the truth!",
+              "Stop drinking immediately!",
+              "Do you want liver cirrhosis?"
             ],
             "correctIndex": 0,
-            "explanation": "Việc nhấn mạnh từ 'prescribed' gợi ý bệnh nhân đã dùng một loại thuốc khác không do bác sĩ kê."
+            "explanation": "'When you say a couple, what do you mean?' giúp thăm dò nhẹ nhàng (probing gently, not prying)."
           },
           {
-            "id": "lq_8_20_1",
-            "question": "Câu hỏi gián tiếp (Indirect question) nào đúng ngữ pháp khi hỏi thời điểm triệu chứng bắt đầu?",
+            "id": "u8_q3",
+            "question": "Trong tình huống bệnh nhân lên cơn nhịp tim nhanh khi đang ngồi trong quán cà phê, chi tiết nào bác sĩ dễ bỏ sót nếu không hỏi bối cảnh?",
             "options": [
-              "Could you tell me when did the symptoms start?",
-              "Could you tell me when the symptoms started?",
-              "Could you tell me when start the symptoms?",
-              "Do you tell me when did it start?"
+              "Màu áo của bệnh nhân",
+              "Thức uống chứa caffeine mà bệnh nhân đã uống tại quán",
+              "Tên chủ quán cà phê",
+              "Thời tiết hôm đó"
             ],
             "correctIndex": 1,
-            "explanation": "Trong câu hỏi gián tiếp, mệnh đề sau giữ trật tự từ khẳng định (chủ ngữ trước động từ): '...when the symptoms started?'."
-          },
-          {
-            "id": "lq_8_20_2",
-            "question": "Để đánh giá tác động toàn diện của chấn thương đến đời sống bệnh nhân, câu hỏi nào phù hợp nhất?",
-            "options": [
-              "What is your blood group?",
-              "Do you like this hospital?",
-              "Tell me about the way the injury affects your daily life.",
-              "Have you paid the bill yet?"
-            ],
-            "correctIndex": 2,
-            "explanation": "Hỏi về ảnh hưởng của chấn thương đến sinh hoạt hàng ngày giúp đánh giá khía cạnh chức năng và tâm lý xã hội."
+            "explanation": "Patient Care Key: ngồi quán cà phê có thể uống cà phê đặc chứa caffeine gây tăng nhịp tim."
           }
         ]
       },
       {
         "id": "u8_s2",
-        "title": "Unit 8: Kỹ năng Giao tiếp Y khoa (Communication) — Bài 2",
-        "pageRange": "PDF tr.48–55",
+        "title": "8.2 Câu hỏi Mở vs Câu hỏi Đóng & Tầm soát Rượu bia (CAGE & TWEAK)",
+        "pageRange": "PDF tr.51–55",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 8: Kỹ năng Giao tiếp Y khoa (Communication) — Bài 2",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "rule",
+            "title": "Cân bằng Câu hỏi Mở (Open) và Câu hỏi Đóng (Closed)",
+            "text": "Nếu chỉ hỏi câu hỏi đóng (Yes/No), buổi khám sẽ giống như một cuộc thẩm vấn (interrogation) và bỏ sót thông tin quan trọng. Hãy bắt đầu bằng câu hỏi mở ('Tell me about...', 'Describe a typical day for me') để bệnh nhân 'vẽ bức tranh bệnh cảnh', sau đó tóm tắt và dùng câu hỏi đóng để kiểm tra chi tiết."
           },
           {
-            "type": "paragraph",
-            "text": "hospital if she cannot see orfeel anything wrongwith herself. d The patient may be very defensive about his drinking, or in a state of denial. He mayfeeltoo guiltyto admit the extent of the problem and may be fearful of addressing it. e The patient may knowa lotorthinkthat she knowseverything.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Language Spot (Open vs Closed Questions) Keys: Open starters: 'Can you tell me a few more details about the pain?', 'Tell me about the way the injury affects you', 'What happened when you had the accident?', 'Describe a typical day for me.' Listening 2 Keys: 1c, 2c, 3c, 4b, 5b.",
+            "vi": "Mẫu câu hỏi mở hiệu quả: 'Can you tell me a few more details...?', 'Tell me about...', 'Describe a typical day for me.' Đáp án Listening 2 (chọn phản hồi phù hợp): 1c, 2c, 3c, 4b, 5b — tránh lặp lại thông tin bệnh nhân vừa nói hoặc trả lời gạt bỏ cảm xúc.",
+            "highlights": [
+              "interrogation",
+              "overall picture",
+              "Tell me about"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "It may then be difficult or even impossible to convince her of something. This is a common problem resulting from greater access to information, through the internet in particular. f The difficulty here is being impartial.The patient mayfeelthatyou a re coveri n g for your col league, however fa i r you a re tryin g to be. 21b 2d 3c 4e 5f 6a 3 Possible answers Encourage patients to talk by asking open questions; encourage patients to give their own answers to a situation or problem; agree with patients'suggestions where possible and then add your own ideas; listen carefullyto what patients have to say and",
-            "highlights": []
+            "type": "table",
+            "title": "Bộ câu hỏi Tầm soát Nghiện rượu CAGE & TWEAK (Vocabulary & Project)",
+            "headers": [
+              "Thang điểm",
+              "Ý nghĩa từng chữ cái & Tiêu chuẩn dương tính"
+            ],
+            "rows": [
+              [
+                "CAGE (>= 2 câu Có -> nghi ngờ lạm dụng rượu; độ nhạy 43–94%)",
+                "C: Have you ever felt you ought to Cut down on your drinking?\nA: Have people Annoyed you by criticizing your drinking?\nG: Have you ever felt bad or Guilty about your drinking?\nE: Have you ever had an Eye-opener (uống buổi sáng để hết run)?"
+              ],
+              [
+                "TWEAK (>= 2 điểm -> gợi ý vấn đề rượu; nhạy hơn cho thai phụ)",
+                "T (2đ): Increased Tolerance to alcohol?\nW (2đ): Worry about your drinking?\nE (1đ): Eye-opener in the morning?\nA (1đ): Amnesia (quên sự việc) after drinking?\nK (1đ): Need to K(c)ut down?"
+              ],
+              [
+                "Từ vựng mức độ uống rượu (Vocabulary Key)",
+                "1 heavy drinker | 2 annoyed | 3 teetotal (kiêng rượu hoàn toàn) | 4 social drinker | 5 guilty | 6 drink | 7 Binge drinking (uống dồn dập) | 8 moderate."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "invite them to develop anything which appears to be very general or vague; be sympathetic, empathic, and sincere. Patient care",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Read the introduction as a class; Then put students in pairs to do l. The main issue here is to encourage them to adopt a patient-centred approach by trying to understand what the'thinking'is behind the way patients speak.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students work in groups to do 2, then come together as a class for 3. This is a chance for you to clarify the issue and give examples in the front of the class (see Trp). You may want to give examples of your own.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 2 With friends, it is likelythat people are more direct, butthere a re times when people hint at things rather than saythem directly. For example, lt's cold in here could really mean Close the window. Similarly, My tea is cold could be hintingtheyt like another cup. These are simple examples to illustrate that it is not just patients who have difficulty being direct sometimes. In professional situations, students may sometimes find themselves thinking like the patients in 1-6. Listening I Acknowledging verbal cues",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Read the introduction as a class. Then put students in pairs to do I and 2. Ask students to read the text about verbal cues, then decide what they think the context is and which information they would like to ask about in each case.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O PIay the recording for the matching task in 3, then again for students to do 4. They can check their answers against the Iistening scripf on p.137 of the Student's Book. 50 Unit 8",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "lI additionalactivity Get students to do the Speaking exercise with you as the patient. Start with the role-play card from the Student's Book, then give your own answers and see if students can develop it. You can ask the class to do this as a whole or ask several students to do it in turn. Students may want to do the role-play again after this.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E Additionalactivity Ask students in groups to create five simple sentences of their own, e.g.Isaw Mrs lones this morning.Then ask them to show their sentences to a partner in another group. They saythe statements to their partner and the partner identifies the stressed word. a — I",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity You may want to put the list on the board / computer screen to show students. You could also turnthe exercise into a minitalk by writing or revealing the points one at a time and then discussinp them",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "r For 5, students give their own answers to each of the doctor's questions, as",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "if they were the patient. Ask students to prepare one or more answers for each of the questions. If they have difficulty, encourage them to give simple answers or give some suggestions of your own. e Put students in pairs to do 6.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I aalcohol/drinkinghabits d work b weightproblems e weightleating c recreationaldrugs t 1b 2c 3a 4e 5d 5 Possible answers 1 th ree or fou r mea ls a day f several snacks between meals / three orfour bars of chocolate between meals 2 about2or3 days perweek/at leasttwice aweek 3 usually two but sometimes three or four / fou r or five at the weekend 4 He said I wasfat/overweight/that I should lose someweight/ that myfriend is slimmer. 5 There's moreworktodo./People areoff sick./ | run myown business. /l am on my own./ | have just started a new job. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do the role-play. You may want to put the As and Bs in groups first to study the role-play cards. Check that they understand the procedure and all the answers. Encourage the patients to be vague, but not difficult. Encourage the doctors to probe gently until they obtain a satisfactory answer that is specific. Follow the same basic procedure as Speaking inUnit 7 (Teacher's Book p.46). At the end, you can ask patients to tell doctors any pieces of information they didn't manage to get, and ask students to suggest questions which would have elicited that information. Pronunciation — Stress in the sentence",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Q rut students in pairs to do I and Iisten and check for 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students listen and do 3 on their own, then compare with a partner for 4. They should try to respond to the verbal cue given in the emphasis the patient has used.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "They remain in their pairs to do 5. Make sure that the stressed word is clear; students may have to exaggerate slightly at the beginning. Ask them to work with a different partner for 6. 2 prescribed 3 recreational 5 past 4 recently — Or | 1 drugs",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Line 3: becausethe patient indicated he hadtaken something else bystressingtheword prescribed, i.e. not prescribed, butsome other kind. Line 5: the patient stressed recently, i.e. not recently, but perhaps at some time in the past. t1t 3 first 5 me 7 few 2 caf€ 4 work's 6 normal",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity To highlight the difference between open and closed questions, do a role-play with the whole class where you are the patient with (e.g.) a headache, and students have to'diagnose'you. Get them to ask you closed questions, which only have the answersyes or no. Refuse to give answers to open questions. Ask the class to begin with:Are you OK? (No),Have you got a pain? Is the pain ... ? When you have finished, do the role-play again but with open questions. You can emphaslze the point by giving more information in your answers to these. Encouraging communication 5l",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 Possible answers 1 Butwhataboutyour partner? 2 What were you eating / drinking? 3 When wasthefirsttime? How manytimes haveyou had itsince? 4 What about your family / home life? 5 Did your partner attempt to help? 6 Whenyou say'normal',whatdoyou mean bythat? 7 Canyou tell me what'a few' meansforyou? Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do l. Below is a list of some areas to talk about, but you may need to suggest some of these to the whole class as part of the discussion.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do 2 on their own or in pairs, then compare their answers to I and 2 with the whole class for l. Follow the procedure asinSpeakinq above and in Unit 7. Before students start, allow them to ask you any questions. As a way to bulld students' confidence, allow them to do the role-play with you before or after they do the exercise. At the end, you could ask for volunteers to do the role-play in front of the class. Afterwards, allow time for discussion about the content and the performance from the doctor's and the patient's points of view. Emphasize the need to hold a conversation with the patient rather than just thinking about medicine. ; Students remain in their pairs to do 4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I Areas to ask about: work, home, family relationships, stress. Did the depression pre-datethe caraccident? I Some points the patient might be thinking about: his accident; his injury and pain; his low mood; his divorce; its effect on his children and himseli coping with being a single parent; his children's behaviour; their well-being and future; coping with a heavy workload; coping with household chores. Allow the students to explore major issues like those above as well as specific th ings like doing the shopping, iron ing, wash ing, etc. language spot Open and closed questions",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Read the introduction as a class before students do I and 2. Thev can then do 3-5 in groups. Or | 1 Canyoutellmeafewmoredetailsaboutthepain?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Tell me about the way the injury affects you. 3 What happened when you had the accident? 4 How do you think things will develop after this? 5 Canyoutell mewhatworriesyou have here? 6 Describe a typicaldayfor me. 7 What aboutyourjob? How arethingsthere? 2 1 Open 3 Open 5 Open 7 Open 6 Closed 2 Closed 4 Open 3 Open questions are used in a patient-centred approach totaking a history, where patients are encouraged to talk a bout their illness, m uch like creating a na rrative. Th is a llows patients the opportu n ity to say things they might otherwise omit. Therefore, open questions are generally used at the beginning of the history and later, when — 52 Unit 8",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Practical Alcohol Reduction Options (Speaking 3 Key): Give 2–3 realistic options: avoiding situations where alcohol is involved; asking family/friends not to offer alcohol; not keeping alcohol at home; sipping slowly instead of gulping; drinking smaller measures; avoiding buying a round in a bar.",
+            "vi": "Gợi ý thực tế giúp giảm rượu bia (chọn 2–3 phương án): tránh tụ tập có rượu, không trữ rượu ở nhà, nhấp từng ngụm nhỏ thay vì uống cạn (gulping), dùng ly nhỏ hơn, tránh mua lượt cho cả nhóm ở quán.",
+            "highlights": [
+              "teetotal",
+              "Binge drinking",
+              "sipping slowly"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 8: Kỹ năng Giao tiếp Y khoa (Communication).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Mở đầu buổi khám bằng câu hỏi mở (Open questions) để tránh cảm giác thẩm vấn, rồi chốt chi tiết bằng câu hỏi đóng.",
+          "Thuộc lòng 4 câu hỏi CAGE và 5 câu TWEAK cùng định nghĩa 1 đơn vị rượu (unit) để tầm soát lạm dụng rượu.",
+          "Phân biệt đúng từ vựng: teetotal, social drinker, moderate, binge drinking, heavy drinker."
         ],
         "quiz": [
           {
-            "id": "lq_8_21_0",
-            "question": "Để đánh giá tác động toàn diện của chấn thương đến đời sống bệnh nhân, câu hỏi nào phù hợp nhất?",
+            "id": "u8_q4",
+            "question": "Trong bộ câu hỏi tầm soát rượu CAGE, chữ 'E' (Eye-opener) hỏi về hành vi nào?",
             "options": [
-              "What is your blood group?",
-              "Do you like this hospital?",
-              "Tell me about the way the injury affects your daily life.",
-              "Have you paid the bill yet?"
+              "Bị người khác phàn nàn",
+              "Cảm thấy tội lỗi sau khi uống",
+              "Uống rượu ngay buổi sáng để đỡ run/lấy lại bình tĩnh",
+              "Muốn cắt giảm lượng rượu"
             ],
             "correctIndex": 2,
-            "explanation": "Hỏi về ảnh hưởng của chấn thương đến sinh hoạt hàng ngày giúp đánh giá khía cạnh chức năng và tâm lý xã hội."
+            "explanation": "Eye-opener = uống một ly vào sáng sớm để trấn tĩnh thần kinh (steady your nerves in the morning)."
           },
           {
-            "id": "lq_8_21_1",
-            "question": "Kỹ thuật 'Summarizing' (tóm tắt) trong giao tiếp lâm sàng có tác dụng chính là gì?",
+            "id": "u8_q5",
+            "question": "Người 'teetotal' là người có thói quen uống rượu như thế nào?",
             "options": [
-              "Kéo dài thời gian khám không cần thiết",
-              "Ngắt lời để bệnh nhân không nói nữa",
-              "Thể hiện bác sĩ nhớ giỏi hơn bệnh nhân",
-              "Xác nhận độ chính xác của thông tin và chứng tỏ bác sĩ đã lắng nghe thấu đáo"
+              "Uống rất nhiều vào cuối tuần (binge)",
+              "Uống mỗi sáng",
+              "Chỉ uống khi giao tiếp xã hội",
+              "Hoàn toàn không uống rượu bia"
             ],
             "correctIndex": 3,
-            "explanation": "Tóm tắt giúp kiểm chứng hiểu đúng ý bệnh nhân và tạo cầu nối chuyển sang phần khám hoặc tư vấn."
+            "explanation": "Teetotal = không uống bất kỳ đồ uống có cồn nào."
           },
           {
-            "id": "lq_8_21_2",
-            "question": "Khi bệnh nhân nói 'I haven't taken any PRESCRIBED tablets' (nhấn mạnh từ 'prescribed'), tín hiệu ẩn (cue) cần khai thác tiếp là gì?",
+            "id": "u8_q6",
+            "question": "Thang điểm nào được đánh giá là nhạy hơn CAGE ở một số nhóm đặc biệt như phụ nữ mang thai?",
             "options": [
-              "Họ có thể đã tự ý uống thuốc không kê đơn hoặc thuốc của người khác",
-              "Họ bị điếc hoàn toàn",
-              "Họ không biết đọc chữ",
-              "Họ muốn xuất viện ngay"
+              "TWEAK",
+              "SOCRATES",
+              "GCS",
+              "INR"
             ],
             "correctIndex": 0,
-            "explanation": "Việc nhấn mạnh từ 'prescribed' gợi ý bệnh nhân đã dùng một loại thuốc khác không do bác sĩ kê."
+            "explanation": "Project Key: 'TWEAK may be more sensitive than CAGE in certain sections of the population, e.g. pregnant women.'"
           }
         ]
       },
       {
         "id": "u8_s3",
-        "title": "Unit 8: Kỹ năng Giao tiếp Y khoa (Communication) — Bài 3",
-        "pageRange": "PDF tr.48–55",
+        "title": "8.3 Rào cản Phòng bệnh & Viết Hồ sơ Ứng tuyển Y khoa",
+        "pageRange": "PDF tr.55–56",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 8: Kỹ năng Giao tiếp Y khoa (Communication) — Bài 3",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "tip",
+            "title": "Tâm lý học Phòng bệnh & Chính tả Hồ sơ Ứng tuyển",
+            "text": "Hiểu tâm lý và di truyền học giúp cá nhân hóa lời khuyên phòng bệnh. Khi viết hồ sơ xin việc hoặc đào tạo chuyên khoa (Writing), chú ý chính tả các từ dễ sai (accommodation, addiction, psychological, commitment) và luôn dùng ví dụ trải nghiệm cá nhân thật."
           },
           {
-            "type": "paragraph",
-            "text": "El ldditional activity Ask two students to role-play the dialogue in I while the rest of the ciass watch and Iisten. You could role-play the patient yourself. When they have finished, ask the rest of the class to do the same in pairs, developing the role-play dialogue further in any way they like but encouraging doctors to ask open questions.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Reading Key (Barriers to Prevention): Headings: 1 Barriers to prevention | 2 Biological and genetic barriers | 3 Cognitive barriers | 4 Metaphysics at the bedside | 5 Psychological barriers. Key insight: Psychology plays a large role in medicine because lecturing patients on future health benefits often triggers anger and rejection.",
+            "vi": "Các rào cản trong y học dự phòng (Reading Key): rào cản sinh học – di truyền, rào cản nhận thức (giảng giải đạo lý dễ gây tức giận và bác bỏ) và rào cản tâm lý (con người thường khó quan tâm đến sức khỏe tương lai xa).",
+            "highlights": [
+              "Cognitive barriers",
+              "Psychological barriers",
+              "rejection"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "the doctor wants to encourage patients to talk about something vague they have said or hinted at. 4 Cenerally speaking, open questions are used to obtain general information from the patient's point of view, and closed questions are used to check and elicit detail. Closed questions tend to be easier to deal with but they are not as effective as open questions in obtaining an overall picture. 5 lf all the questions in the historyareclosed, itcan sound likean interrogation. lt also doesn't give the patient the chance to ela borate, which may give the doctor important information he/she hadn't specifically asked about. Patient care",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Read the introduction as a class; then put students in pairs to do l. The aim is to get the students to focus on the most significant piece of information. In this case, sitting in the cafe is significant because drinking coffee can lead to raised heart rate, which can be mistaken for a heart problem. Unless the doctor asks open questions and considers context, he/she could miss this vital information. Students often latch on to the wrong information and overlook the important point.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or | 1 No -the patient has already given this information.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 No-the patient has said it'sthefirsttime. 3 Information about whatthe patientwas doing in the caf6; what the patient was drinking. 4 lt could be. For example, the raised heart rate could be from the caffeine in a strong coffee. 5 Yes. The doctor could say somethin glike When these things come on suddenly,they can seemfrightening, but canyou tell me ... Listening 2 Appropriate response",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6) Students listen and do I on their own, then do 2-4 in pairs. Or I lc 21",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2c 3c 4b 5b Alternatives possible, but c seems the most logical next step as the patient has already mentioned a and b. However, the doctor might wantfurther details aboutthe type of pain and appetite a little later. Alternatives not suitable-the patient has already answered a and b. Alternatives not suitable - a is not helpful a nd b is wrong becausethe patient sounds like he does need help. Alternatives not suitable-the patient has already answered a and c. Although a and b are similar, b is the most appropriate; a has already been answered, and whilethe patient maywant painkillers, the statement is rather dismissive and not appropriate. Vocabulary Alcohol",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do I on their own. They can discuss 2-4 in pairs, groups, or as a whole class. Encouraging communication 53",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask them to do 5 on their own. You could suggest they add open questions of their own. El ldditional activity Ask students to work in pairs and describe an imaginary patient to each other without using one of the words 1-8. The partner has to say which word the student is tryingto avoid saying. x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "DTs = Delirium Tremens, a severe form of alcohol withdrawal which causes body tremors and changes in mental state such as confusion, agitation, and anxiety. :x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Be sensitive to cu ltu ra I attitudes to a lcohol at alltimes.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or llheavy 3teetotal 5 2 annoyed 4 social 6 drink 7 Binge guilty 8 moderate 2 CACE is a mnemonicfora screeningtestfor alcoholism. Sentences 2 and 6 relatetoCACE.The letters in CACE standfor: Haveyou everfelt you ought to cut down on your drinking? Have people annoyed you by criticizing your drinking? Hove you everfelt bod or guilty about your drinking? Have you ever had on eye-opener to steady your nerves in the morning? CACE (two or moreyes answers) is quite good at detecting alcohol abuse and dependence (sensitivity 43-94%). (See OHCMT p.274.) 3 lf patients deny to themselves that they have a problem, then it may be difficult to treat it. The first step is to prove to patients that there is a problem. Then they can accept they need to make changes. | 5tudents can ask colleagues howthey have done it. One simple approach is firstto ask the patient if he /she drinks alcohol, and then askan open question aboutthe drinking. Probe anyvague answers or hints to find out how much the patient drinks, what he / she drinks, the regularity of drinking, whether he / she drinks alone or with friends, a nd whether the d rin king pattern is the sa me at weekends. Ask the patient if he / she keeps a count of units (one unit = one small glass of wine, half a pint of beer, a single measure of spirits) and how many units he / shethinks he / she drinks in a week. Compare this to the recommended daily maximum (in the UK, this is three to four units per dayfor men, two to three units per day for women). At a point where the patient appears comfortable with your questions, ask the CACE questions. 5 1 Howwouldyou describeyourdrinking? 2 What kind of drinker would you sayyou were? 3 Tell me aboutyour drinking recently. 4 What about drinking early in the day? When doyou haveyour first drink? 5 Arethere any advantages of cuttingdown? Haveyou ever thought ofthe advantages ofcutting down ? 6 How do your fa mily / friends feel aboutyour drinking? 7 How do you feel about your drinking? Do you want to stop?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Proiect — Ask students to find the information for I and 2. For 2, ask them about similar organizations in their ovrrn countries - if there aren't any, should they exist? Sensitivity to national attitudes towards alcohol should always be borne in mind.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Get students to research 3. Ask them to give examples from other Englishspeaking countries and examples from their own languages. Or I TWEAKstandsfor:",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Have you an increased tolerance to a lcohol? Doyou worry aboutyour drinking? Haveyou ever had alcohol as an eye-opener in the morning? Doyou ever get amnesia after drinking alcohol? Haveyou everfeltthe need to c(k)ut down on your drinking? Two poi nts a re given for a yes' a nswer to the fi rst two q uestions, a nd — 54 Unit 8 — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Rem ind students to va ry the type of ouestion so it doesn't sound like an interrogation: Con you / Could you ... ? What about ... ? And the ... ? s",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Additional activity You could give students words like srp / gulp / buying a round / measure of alcohol and ask them to find the meanings in a dictionary if they don't know them. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Remind students ofthe ouestions about alcohol i n I and ask them to role-play the scenario i n 5, each ta king tu rns at bei ng the patient. During the role-play follow the same procedure as intheSpeaking earlier in this unit. Walk around listening a nd col lecti ng points for discussion. Avoid interfering even ifthe students are facing d ifficu lties (it ca n be very difficult to resist doing this)!",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "one pointforthe otherthree. A score oftwo or more suggests an alcohol problem. lt may be more sensitive than CAGE in certain sections of the population, e.g. pregnant women. 2 AA (Alcoholics Anonymous) and Alcohol Concern are organizations which help alcoholics to recover from alcoholism through group therapy and self-hel p. See www.a lcohol ics-a no nymous.o rg.uk and www.alcoholconcern.org.uk.In the UK, there is also a governmentsponsored helpline called Drinkline. 3 Some words used in the UK for being drunk are: merry (slightly drunk) paralytic (very drunk) sozzled (very drunk) tiddly (slightly drunk) well oiled (very drunk) Someone wh ois on the bottleis a habitualdrinker. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do t-3, then elicit answers from the class for 4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do 5 on their ornm, then work in pairs for the role-play. They can use criteria such asJluency,sympathy / empathy,asking questions,clarity,using non-technical language, probing vague answers, etc. This helps them work out what they need to incorporate in their role-play.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs again for 6. The role-play here is in many respects very similar to the previous one.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "After the feedback on the role-play, do 7 as a whole class.'Doctors'may have difficulty in understanding the exact meaning of the'patients'; not using technical language; and trying to put themselves in the patient's position.'Patients'may have difficulty thinking about the scenario from the patient's and not the doctor's point of view in a role-play; avoiding the use of medical language; and giving answers that are unrealistically direct because of medical knowledge (where a patient would be more vague). Ask the students to give strategies for overcoming these difficulties. Of, | Possible questions",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Can laskyou some questions aboutyour personal history? Can laskyou some questions aboutyour drinking? Can you tell me about your drinking? How much doyou drink? What doyou drink? How often do you drink? Where doyou drink? Doyou drink alone or with friends? Doyou drinkthe same at weekends as duringthe week? Doyou know how many units you drink in a week? Doyou knowwhatthe recommended levels arefor men and women? Doyou thinkyou can cut down? Questionsfrom CACE and /orTWEAK. I Offer options (choices the patient can make) thatfit intothe Management Strategy (the plan for managing the patient). Doctors should givetwo orthree options (more than two orthree may be confusing and counterprod uctive). Ask patients what they think they can do realistically or want to do. Askthem what the difficult situations are forthem, and how they will cope with those situations. Possible options are: * avoiding situations where drinking alcohol is involved. - asking friends and family to help, i.e. notto offer alcohol. - not keeping alcohol at home. - sipping a drink slowly, not gulping.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Writing Key (Accurate Spelling for Work Applications): 1 volunteer; addiction | 2 achievement | 3 interested; psychological | 4 relevant | 5 commitment | 6 communication; developed. Tip: In job applications or interviews, examples must be personal — never use other people's ideas.",
+            "vi": "Đáp án chính tả hồ sơ xin việc y khoa (Writing Key): volunteer, addiction, achievement, psychological, relevant, commitment, communication, developed. Lưu ý luôn dùng trải nghiệm thực tế của chính mình.",
+            "highlights": [
+              "achievement",
+              "psychological",
+              "commitment",
+              "developed"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 8: Kỹ năng Giao tiếp Y khoa (Communication).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Nhận diện 3 nhóm rào cản phòng bệnh: sinh học/di truyền, nhận thức (cognitive) và tâm lý (psychological).",
+          "Tránh giọng điệu giảng giải khiến bệnh nhân phản kháng; thay bằng cá nhân hóa lời khuyên.",
+          "Kiểm tra kỹ chính tả các từ khóa hồ sơ ứng tuyển (achievement, relevant, commitment, psychological)."
         ],
         "quiz": [
           {
-            "id": "lq_8_22_0",
-            "question": "Khi bệnh nhân nói 'I haven't taken any PRESCRIBED tablets' (nhấn mạnh từ 'prescribed'), tín hiệu ẩn (cue) cần khai thác tiếp là gì?",
+            "id": "u8_q7",
+            "question": "Theo bài đọc 'Barriers to prevention', việc bác sĩ giảng giải quá nhiều về lợi ích sức khỏe tương lai thường gây ra rào cản nào?",
             "options": [
-              "Họ có thể đã tự ý uống thuốc không kê đơn hoặc thuốc của người khác",
-              "Họ bị điếc hoàn toàn",
-              "Họ không biết đọc chữ",
-              "Họ muốn xuất viện ngay"
-            ],
-            "correctIndex": 0,
-            "explanation": "Việc nhấn mạnh từ 'prescribed' gợi ý bệnh nhân đã dùng một loại thuốc khác không do bác sĩ kê."
-          },
-          {
-            "id": "lq_8_22_1",
-            "question": "Câu hỏi gián tiếp (Indirect question) nào đúng ngữ pháp khi hỏi thời điểm triệu chứng bắt đầu?",
-            "options": [
-              "Could you tell me when did the symptoms start?",
-              "Could you tell me when the symptoms started?",
-              "Could you tell me when start the symptoms?",
-              "Do you tell me when did it start?"
+              "Cải thiện tức thì hành vi",
+              "Rào cản nhận thức như tức giận và bác bỏ lời khuyên",
+              "Tăng chỉ số huyết áp",
+              "Không có tác động gì"
             ],
             "correctIndex": 1,
-            "explanation": "Trong câu hỏi gián tiếp, mệnh đề sau giữ trật tự từ khẳng định (chủ ngữ trước động từ): '...when the symptoms started?'."
+            "explanation": "Reading Key 3: 'It creates cognitive barriers to prevention, such as anger and rejection of advice.'"
           },
           {
-            "id": "lq_8_22_2",
-            "question": "Để đánh giá tác động toàn diện của chấn thương đến đời sống bệnh nhân, câu hỏi nào phù hợp nhất?",
+            "id": "u8_q8",
+            "question": "Từ nào dưới đây viết ĐÚNG chính tả cho hồ sơ ứng tuyển y khoa?",
             "options": [
-              "What is your blood group?",
-              "Do you like this hospital?",
-              "Tell me about the way the injury affects your daily life.",
-              "Have you paid the bill yet?"
+              "committment",
+              "acheivement",
+              "relevant",
+              "psycological"
             ],
             "correctIndex": 2,
-            "explanation": "Hỏi về ảnh hưởng của chấn thương đến sinh hoạt hàng ngày giúp đánh giá khía cạnh chức năng và tâm lý xã hội."
+            "explanation": "Chính tả đúng là: commitment, achievement, relevant, psychological."
+          },
+          {
+            "id": "u8_q9",
+            "question": "Triệu chứng 'Delirium Tremens (DTs)' trong Unit 8 đề cập đến tình trạng nào?",
+            "options": [
+              "Sốc phản vệ thuốc",
+              "Trầm cảm sau sinh",
+              "Ngộ độc cà phê",
+              "Hội chứng cai rượu nặng gây run, lú lẫn, kích động và lo âu"
+            ],
+            "correctIndex": 3,
+            "explanation": "Tip Unit 8: 'DTs = Delirium Tremens, a severe form of alcohol withdrawal which causes body tremors and confusion.'"
           }
         ]
       }
@@ -4461,442 +3162,314 @@ window.BOOK_CHAPTERS = [
     "id": "9",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
     "title": "Unit 9: Thực hành Tâm thần học (Working in Psychiatry)",
-    "pageRange": "PDF tr.56–61",
+    "pageRange": "PDF tr.57–62",
     "sections": [
       {
         "id": "u9_s1",
-        "title": "Unit 9: Thực hành Tâm thần học (Working in Psychiatry) — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.56–61",
+        "title": "9.1 Quan sát Lâm sàng, Đánh giá Nguy cơ Tự sát & Ngôn ngữ Diện mạo",
+        "pageRange": "PDF tr.57–59",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 9: Thực hành Tâm thần học (Working in Psychiatry) — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "* Tip — Emphasize that any examples students give need to be personal; injob applications or interviews they cannot use other people's ideas. Encouraging communication 55",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "- drinking smaller measures. - not buying oneself a drink when buying 'a round' in a bar. - avoiding drinking on certain days or at certa in times of the day. 4 The options given need tofit intothe patient's lifestyle and Management Strategy. Suggestions that have been tried by the patient before and that have failed may need greater input from the doctor or should be avoided. Reading — Then ask them to do 2 on their own. They can",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs for l. form pairs again for 3, and — you could do 4 as a whole class.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Of, | The text is about the barriers to preventing illness.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 Barriers to prevention 4 Metaphysics at the bedside 2 Biological and genetic barriers 5 Psychological barriers 3 Cognitive barriers 2 1 Not everyone responds to preventive measures in the same wayif we know patients' psychology and genetics, we can assess which different measures are most suitable. 2 To modify advice tothe patient le.g.for you, advice is more i m porta nt than exercise.). 3 lt creates cognitive barriers to prevention, such as anger and rejection ofadvice. 4 The clear benefits of preventive action, but this doesn't work. Coleridge's quote suggests that we find it hard to care about our future health. 5 lt gives the substance a certain appeal. 4 lt is likelythat psychologyhas a large roleto playin medicine, especia lly when it comes to trying to u ndersta nd patients' behaviours and achieving successful communication.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Writing Writing acGurately for training ol work applications",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students form pairs to do l, then work on their own for 2 and 3. Get them to proofread each other's work for 4. Or t I volunteer; addiction",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 achievement 3 interested; psychological 4 relevant 5 commitment 6 communication; developed — Checklist, Key words",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "See suggestions on p.5. Go through the list of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks. 55 Unit 9 — Background",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In psychiatry, students need to be observant ofthe patient's appearance, behaviour, and manner, as these will help in their diagnosis. Excessiveiy flamboyant clothes or fast speech can suggest mania, while a patient who fails to look at the doctor and says little might suggest depression.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "As well as being able to assess visual cues, students in psychiatry need to be able to employ all the communication skills acquired so far in this book. Psychiatry can be particularly demanding of students, as they have to deal more with verbal than physical examination. Students need to be able to carry out standard verbal assessments like checklng for self-harm and the mini-mental state examination, both of which give students good practice in asking questions.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The subject ofsuicide is covered in this unit. Talking about self-harm and suicide does not increase the risk of suicide — Check up",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity Ask students to search for more details about the four people in Check up l. They could also find information about the following people and their specific contributions to medicine in general or psychiatry in particular: Hippocrates, Plato, Descartes, Braid, and Pavlov /See OHCP2.)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ndditionalactivity Give sfudents other nouns (e.g .hallucination, dependence, mood, delusion, depression, hysteia, confusion) and ask them to give adjectives orverbs for each noun.Then ask themto write their ornrn sentences using the words. They could dothis in pairs or groups, or as a class discussion, and you couldwrite allthe sentences onthe board. Or ld 2b 3a 4c — * Tip — Or I Adjective",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Affective disorders are mental disorders which predominantly affect mood and also have an effect on thoughts, behaviours, and emotions. Major depressive disorder, bipolar disorder, and anxiety disorders are the most common. An organic mental disorder is one involving d isease, dysfu nction, or da mage affecti ng the brain.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "itself. It is an important subject to discuss in order to assess whether the patient has had thoughts of suicide, whether these wishes developed into detailed plans, and whether the patient made any actual suicide attempts. This enables the doctor to assess the severity ofthe situation and decide on an appropriate course of action.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students in any field of medicine may find themselves in a situation where they have to talk to patients who want to leave hospital against the doctor's advice.ln some cases, the patient may be able to leave of their ornm free will; in others they will be legaliy detained in hospital. In either case, negotiating skills, such as being able to help the patient imagine situations they might find themselves in if they left, demand hypothetical language (Imagineyou...). Patients might also use hypothetical language in cases of depression, where they might express self-denigration(Iwishlwas a better person) or anhedonia (Iwishlwere happy).",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "U s eful ref ere nc e : Oxfor d Han db o ok of Psy chiatry, 2nd edition, Semple et al",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": ", Put students in groups to do l-3. To help students decide in 2, you could refer",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "them to the Oxford Handbook of Psychiatry for further information.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "r For 3, your students may have different views, which could create a lively",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "discussion. One point to remember is that although history itself may not be of interest to some doctors, knowledge of where developments in medicine and psychiatry have come from helps to put the present in perspective, trigger ideas, and inform our understanding of current practices. Vocabulary Appearance, behaviour, and manner",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": ",, Put students in pairs to do l. They then use the adjectives to complete 2. They can do 3 and 4 on their own or in pairs.",
-            "highlights": []
+            "variant": "warning",
+            "title": "Nguyên tắc Giao tiếp Tâm thần học & Hỏi về Tự sát — Unit 9",
+            "text": "Hỏi thẳng về ý định tự làm hại bản thân hoặc tự sát KHÔNG làm tăng nguy cơ tự sát; trái lại, giúp bác sĩ đánh giá mức độ nghiêm trọng (suy nghĩ -> kế hoạch chi tiết -> hành vi đã thử) để can thiệp kịp thời. Khi khám tâm thần, cần quan sát kỹ diện mạo, giao tiếp mắt, tốc độ nói và mức độ nhận thức bệnh (insight)."
           },
           {
             "type": "bilingual",
-            "en": "1 aggressive 2 restless 3 withdrawn 4 distracted 5 flamboyant 6 anxious 7 careless — * Tip",
-            "vi": "Thuật ngữ cần nhớ: Withdrawn (Thu mình, né tránh tiếp xúc và giao tiếp xã hội)",
+            "en": "In psychiatry, students need to be observant of the patient's appearance, behaviour, and manner: flamboyant clothes or fast speech can suggest mania, while avoiding eye contact and saying little might suggest depression. Talking about self-harm and suicide does not increase the risk of suicide itself.",
+            "vi": "Trong tâm thần học, bác sĩ cần quan sát tinh tế diện mạo, hành vi và tác phong: ăn mặc sặc sỡ hoặc nói nhanh gợi ý hưng cảm (mania), còn tránh giao tiếp mắt và ít nói gợi ý trầm cảm (depression). Trao đổi thẳng thắn về tự làm hại bản thân và tự sát không hề làm tăng nguy cơ tự sát.",
+            "highlights": [
+              "mania",
+              "depression",
+              "self-harm",
+              "insight"
+            ],
             "vocab": [
               {
-                "term": "Withdrawn",
-                "meaning": "Thu mình, né tránh tiếp xúc và giao tiếp xã hội",
-                "ipa": ""
+                "term": "insight",
+                "ipa": "/ˈɪnsaɪt/",
+                "meaning": "nhận thức của bệnh nhân rằng mình đang bị bệnh"
+              },
+              {
+                "term": "anhedonia",
+                "ipa": "/ˌænhiˈdəʊniə/",
+                "meaning": "mất cảm giác vui thích"
+              },
+              {
+                "term": "affective disorder",
+                "ipa": "/əˈfektɪv dɪsˈɔːdə(r)/",
+                "meaning": "rối loạn cảm xúc / khí sắc"
               }
-            ],
-            "highlights": [
-              "Withdrawn"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "Ask the students to work in th ree grou ps and each create a history for one of the three patients in Listening 7. Then ask them to find a pa rtner from a nother grou p a nd take turns taking a history Students should give feedback at the end; it may be helpful to agree criteria to evaluate the role-play with before they start, e.g. body language, question formation, sympathy / empathy. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Insight = doesthe patient understand his / her exoeriences a re the resu lt of i | | ness?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E Additionalactivity At the end ofthe role-play, get students to work in pairs to think of responses to the difficult reactions the patient had. Then repeat the role-play to practise these. Working in psychiatry 57",
-            "highlights": []
+            "type": "table",
+            "title": "Đánh giá Diện mạo, Hành vi & 3 Ca bệnh Tâm thần (Vocabulary & Listening 1 Key)",
+            "headers": [
+              "Bệnh nhân / Khía cạnh",
+              "Biểu hiện quan sát được",
+              "Định hướng chẩn đoán"
+            ],
+            "rows": [
+              [
+                "Mr Jones (Listening 1)",
+                "Self-neglect (bỏ bê bản thân), không giao tiếp mắt, ít tương tác, khí sắc trầm (low mood).",
+                "Depression (Trầm cảm)."
+              ],
+              [
+                "Miss Rigby (Listening 1)",
+                "Mặc đồ sặc sỡ không hợp tuổi (flamboyant), khí sắc hưng phấn, thức trắng đêm, tư duy dồn dập ('thoughts all over the place'), mất insight.",
+                "Mania (Hưng cảm)."
+              ],
+              [
+                "Mr Dickson (Listening 1)",
+                "Ăn mặc chỉnh tề, lo âu, ngồi mép ghế, kích động, bồn chồn không ngồi yên (fidgeting), kém tập trung.",
+                "Anxiety (Rối loạn lo âu)."
+              ],
+              [
+                "7 Tính từ mô tả (Vocab Key)",
+                "1 aggressive | 2 restless | 3 withdrawn (thu mình) | 4 distracted | 5 flamboyant | 6 anxious | 7 careless.",
+                "Rối loạn tâm thần: depression, anxiety, mania, psychosis."
+              ]
+            ]
           },
           {
             "type": "bilingual",
-            "en": "2 I careless 3 restless 5 flamboyant 7 distracted 6 aggressive 2 withdrawn 4 anxious I withdrawal-withdraw",
-            "vi": "Thuật ngữ cần nhớ: Withdrawn (Thu mình, né tránh tiếp xúc và giao tiếp xã hội)",
-            "vocab": [
-              {
-                "term": "Withdrawn",
-                "meaning": "Thu mình, né tránh tiếp xúc và giao tiếp xã hội",
-                "ipa": ""
-              }
-            ],
+            "en": "Patient Care (Assessing Self-harm) Key: 1 harming yourself | 2 feel; future | 3 go; bed | 4 ending or taking; life | 5 made; preparations | 6 end or take; life. Useful questions: 'Have you actually harmed yourself?', 'What stopped you harming yourself?', 'Have you ever thought that life was not worth living?' Asking about past thoughts and detailed plans reveals severity.",
+            "vi": "Bộ câu hỏi đánh giá nguy cơ tự sát (Patient Care Key): hỏi về ý nghĩ bi quan tương lai, mong muốn không thức dậy nữa, ý nghĩ kết thúc cuộc sống, việc chuẩn bị kế hoạch cụ thể và tiền sử tự làm hại bản thân để đánh giá mức độ cấp bách.",
             "highlights": [
-              "Withdrawn"
+              "worth living",
+              "preparations",
+              "self-harm"
             ]
-          },
-          {
-            "type": "paragraph",
-            "text": "distraction - distract 4ldepression 3anxiety 5mania Tpsychosis 2 depression 4 anxiety 6 psychosis Allfour are affective disorders, butthey can all have organic causes. [istening Describing patients",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_98.jpg",
-            "src": "images/oxf_p_98.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 9: Thực hành Tâm thần học (Working in Psychiatry) (PDF tr.98)",
-            "pageRef": "PDF tr.98"
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 9: Thực hành Tâm thần học (Working in Psychiatry).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Phân biệt 3 biểu hiện kinh điển qua quan sát: trầm cảm (bỏ bê bản thân, tránh ánh mắt), hưng cảm (sặc sỡ, nói nhanh, mất insight) và lo âu (bồn chồn, đứng ngồi không yên).",
+          "Chủ động hỏi có hệ thống về ý nghĩ, kế hoạch và hành vi tự sát để lượng giá nguy cơ.",
+          "Hiểu khái niệm 'insight' (nhận thức bệnh) và 'affective disorders' (rối loạn khí sắc)."
         ],
         "quiz": [
           {
-            "id": "lq_9_23_0",
-            "question": "Chọn câu sử dụng thì Past Perfect đúng để diễn tả việc ngừng thuốc xảy ra trước khi tái phát:",
+            "id": "u9_q1",
+            "question": "Trong khám tâm thần, thuật ngữ 'insight' có nghĩa là gì?",
             "options": [
-              "He stopped his tablets after he relapses.",
-              "He was stopping his tablets before he had relapsed.",
-              "He had stopped taking his tablets two weeks before the relapse.",
-              "He has stopped taking his tablets yesterday."
-            ],
-            "correctIndex": 2,
-            "explanation": "Hành động xảy ra trước một mốc quá khứ ('before the relapse') dùng Past Perfect ('had stopped')."
-          },
-          {
-            "id": "lq_9_23_1",
-            "question": "Trong MSE, từ 'withdrawn' mô tả biểu hiện hành vi nào của người bệnh?",
-            "options": [
-              "Vui vẻ quá mức và nói nhiều",
-              "Hung hăng đập phá",
-              "Bồn chồn đi lại không yên",
-              "Thu mình, ít giao tiếp và tách biệt với xung quanh"
-            ],
-            "correctIndex": 3,
-            "explanation": "'Withdrawn' chỉ trạng thái thu mình, né tránh tương tác xã hội thường gặp ở bệnh nhân trầm cảm hoặc tâm thần phân liệt."
-          },
-          {
-            "id": "lq_9_23_2",
-            "question": "Trong khám trạng thái tâm thần (MSE), tính từ 'pressured' khi mô tả 'Mode of speech' có nghĩa là gì?",
-            "options": [
-              "Nói nhanh, dồn dập và khó ngắt lời (thường gặp trong hưng cảm)",
-              "Nói rất nhỏ và chậm",
-              "Không nói một lời nào (câm)",
-              "Nói lặp lại một từ vô nghĩa"
+              "Bệnh nhân có nhận thức được rằng những trải nghiệm/hành vi của mình là do bệnh lý hay không",
+              "Khả năng nhìn rõ vật ở xa",
+              "Tốc độ nói của bệnh nhân",
+              "Tiền sử gia đình bệnh nhân"
             ],
             "correctIndex": 0,
-            "explanation": "Pressured speech là biểu hiện nói nhanh liên tục như bị thúc ép từ bên trong."
+            "explanation": "Tip Unit 9: 'Insight = does the patient understand his/her experiences are the result of illness?'"
+          },
+          {
+            "id": "u9_q2",
+            "question": "Biểu hiện mặc quần áo quá sặc sỡ (flamboyant), thức trắng đêm và nói liên thanh gợi ý tình trạng nào?",
+            "options": [
+              "Depression",
+              "Mania",
+              "Anxiety",
+              "Dementia"
+            ],
+            "correctIndex": 1,
+            "explanation": "Listening 1 Key: Miss Rigby với trang phục sặc sỡ, tăng động, mất ngủ và mất insight gợi ý Mania (hưng cảm)."
+          },
+          {
+            "id": "u9_q3",
+            "question": "Nhận định nào đúng về việc hỏi bệnh nhân tâm thần về ý định tự sát?",
+            "options": [
+              "Không bao giờ được hỏi vì sẽ kích thích bệnh nhân tự sát",
+              "Chỉ hỏi người nhà, không hỏi bệnh nhân",
+              "Hỏi thẳng và nhẹ nhàng không làm tăng nguy cơ tự sát, mà giúp đánh giá mức độ nghiêm trọng để can thiệp",
+              "Chỉ hỏi khi bệnh nhân đã xuất viện"
+            ],
+            "correctIndex": 2,
+            "explanation": "Background Unit 9 khẳng định: 'Talking about self-harm and suicide does not increase the risk of suicide itself.'"
           }
         ]
       },
       {
         "id": "u9_s2",
-        "title": "Unit 9: Thực hành Tâm thần học (Working in Psychiatry) — Bài 2",
-        "pageRange": "PDF tr.56–61",
+        "title": "9.2 Ngữ pháp Past Perfect, Dạng yếu (Weak Forms) & Đàm phán (Wishes)",
+        "pageRange": "PDF tr.59–62",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 9: Thực hành Tâm thần học (Working in Psychiatry) — Bài 2",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "O pr.rt students in pairs to do l. They compare answers with a partner for 2 before listening again to do 3. Orl — Mr Jones Miss Rigby Mr Dickson — 1 Appearance — Self-neglect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Wears really bright clothes, suitable for sorneone much younger — Well-dressed — 2 Eye contact — No eye contact whatsoever",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Looked at doctor when he spoke and was spoken to Worried and anxious, sat on edge of chair, quite agitated, couldn't sit still. Fidgeting, very poor concentration.",
-            "highlights": []
+            "variant": "rule",
+            "title": "Past Perfect trong Bệnh sử & Câu Giả định Đàm phán Xuất viện",
+            "text": "1) Past Perfect ('had + V3') diễn tả sự việc xảy ra TRƯỚC một mốc quá khứ khác trong bệnh sử tâm thần (e.g. 'She had been admitted a year earlier'). 2) Khi bệnh nhân đòi xuất viện trái chỉ định, dùng giả định 'Imagine...', 'Suppose...', 'What if...' để giúp họ hình dung hậu quả, còn bệnh nhân trầm cảm hay dùng 'I wish I were...'."
           },
           {
             "type": "bilingual",
-            "en": "Not paying attention, withdrawn, preoccupied with his own thoughts, hugging himself — Manner 3 — Highly elevated mood, hyperactive, awake all night — Did not interact much with the nurse — 4 Mode of speech — Her thoughts are all overthe",
-            "vi": "Thuật ngữ cần nhớ: Withdrawn (Thu mình, né tránh tiếp xúc và giao tiếp xã hội)",
-            "vocab": [
-              {
-                "term": "Withdrawn",
-                "meaning": "Thu mình, né tránh tiếp xúc và giao tiếp xã hội",
-                "ipa": ""
-              }
-            ],
+            "en": "Language Spot 1 (Past Simple vs Past Perfect) Key: 1 had already finished; telephoned | 2 rushed; had already disappeared | 3 had done; knew | 4 was; had arrested; (had) brought | 5 Had you made up; were | 6 hadn't completed; left | 7 (had) first synthesized; introduced.",
+            "vi": "Đáp án Past Simple vs Past Perfect: chỉ dùng Past Perfect cho hành động xảy ra trước mốc quá khứ chính; nếu hai hành động nối tiếp nhau rõ ràng theo trình tự thì có thể dùng Past Simple.",
             "highlights": [
-              "Withdrawn"
+              "had already finished",
+              "had already disappeared",
+              "had arrested"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "Prace Did not appear to be aware ofanything abnormal in her behaviour — Insight 5 — 6 Doctor's feelings — In quite a low mood — Safe but nervous afterwards — 3 1 depression 2 mania 3 anxiety — Speaking — 58 Unit 9",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Language Spot 2 (Wishes & Consequences in Negotiations) Key: 1 I wish I had come to see him yesterday | 2 If only they would let me go home | 3 Imagine you had a fit when alone in a swimming pool | 4 I wish he would recover completely | 5 Suppose you went home. Who would look after you? | 6 I wish I hadn't lost my temper | 7 I wish the visitors would go away.",
+            "vi": "Đáp án cấu trúc Đàm phán & Ước muốn: dùng 'I wish + Past Perfect' cho sự hối tiếc quá khứ; dùng 'Imagine / Suppose / What if + Past Simple' để giúp bệnh nhân cân nhắc rủi ro nếu tự ý rời viện.",
+            "highlights": [
+              "Imagine you had",
+              "Suppose you went",
+              "I wish I hadn't"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "E ldditionalactivity Ask students to write several sentences describing possible steps up to and including the admission of a patient to hospital. Each sentence should contain two steps: one with the verb in the Past Simple and the other in the Past Perfect. Example pairs to get the students started",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "arc: bring in by police / admit; sedate / calm down. O'r I Orientation",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Beginning of the assessment 1 I need to ask you some routine questions as paft of an assessment. 2 Some of the questions moy seem o bit simple, but if you just bear with me, it won't take long. Introducing each section 3 I'm naw going to askyou some questions about... 4 t'm going to give you... 5 wontyou to... , 2,4,s — It's myjob — Put students in pairs to do I and 2. OF | 1,3,5,6,7",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 1 To re-teach skills of daily living to the patients as they prepare for discharge. 3 Taking time to listen to the patient helps the patient and develops trust. 5 No specific reason is given in the text, but the patient may then be more co-operative and open totreatment. 6 To avoid alienatingthe patient. 7 The healing process takes time, and impatience won't help. Language spot The Past Simple and the Past Perfect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Read the introduction as a class. Then ask students to do I and 2 on their own. They should use the Past Perfect only where it is necessary. O'r t t hadalreadyfinished;telephoned",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 rushed; had alreadydisappeared 3 had done; knew 4 was; had arrested; {had) brought 5 Had you made up; were 6 hadn't completed; left 7 (had) fi rst synthesized; introduced 2 'l finished his wards rounds 2 the patient had already disappeared 3 | had done some assessment tests before 4 they had arrested heronce before 5 made upyour mind aboutyourfuture career 6 hadn't completed his internship 7 had flrst synthesized diazepam — Pronunciation Weakforms",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O Students listen and do l, then form pairs to do 2-4. For 4, encourage students to use phrases from the Uselu/ Language inthe Student's Book to formtheir questions. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Medicine and medical language has lots of secondary stresses with many polysyllabic words (e.g. myoca rdiol i nfa rction) whilst general spoken English is more monosyllabic with lots of unstressed words (Can you tell me how it all came about?). Even at advanced levels, students often either leave the stresses out or trip over them. This exercise should increase their awa reness and offer opportu nities for practice.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity Playthe recording again and get students to underline the other unstressed syllables in the sentences. Then ask students in groups to vwite sentences oftheir own and underline the unstressed syllables. When they have finished, they can read the sentences to the class. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "pre-morbid personality = a patient's persona lity prior to the onset of a psychological disorder * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Afteryou have finished the reading exercises, ask students to practise verba I ly the questions described in the first two paraBra phs. Working in psychiatry — s Ask students to form new pairs to do 5. O.rlrrO",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 After I d learnttotakea detailed historyfrom the patient, 1... z eefore t:d wortea il pryir,,v,!",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 ld worked forfiveyears in myown country inthefield of psychiatry before | ...",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 I dealt with all the new patients as soon as I'd seen ... O 5 Once lU completed my undergggluate degree, | ... O. 6 I hadn't moved into psychiatry because 1...",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "oO 7 When l'd left my home country, 1... I Sample questions Afteryou had finished university, did you find a job immediately? Had you everworked in [e.g. psychiatryorotherfield] beforeyou came here? Beforeyou leftyour country, had you done any postgraduate courses? Hadyou everthought of doing anything else when you wereyounger? Once you had graduated, what did you decide to specialize in? Reading",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do L Then ask them to do 2 on their or,rrn. They can do !-5 in pairs or groups. In 5, allow free talking without interruption. Try to avoid answering questions and correcting; save this until the end of the discussion.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "OF 2 a explaintothepatienthowlongtheinterviewwilltake b what his expectations are c is reluctantto starttalking d ask what the patientthinks about this e be sure it is comprehensive I 1 Do not hurry him.TryaskinB: How areyou /What has been happening toyou? /What arethe most importantthings? Indicate why the CP referred the patient and then ask what the patient thinks about this. 2 everything listed in the bullet points atthe end ofthetext 3 when they are specific 4 early morning waking, decreased appetite and sexual activity, weight loss 5 Students' own answers. (See 2HCMT p.322) 4 Possible questions: How areyou? What has been happening in your life recently? Can you describe what life was like foryou when you wereyounger / a child? Can you tell me what life was like foryou asyou grew up? How would you describe you rself before you became i | | ? 5O Unit 9",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity Ask students to underline the stressed syllables in the questions in Patient carel, then read the questions out loud using the correct stress. Patient care — o Put students inpairs to do l-3. O? | t harmingyourself",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 feel:future 3 go; bed 4 ending ortaking; life 5 made; preparations 6 end ortake: life 2 Possible questions Have you actually harmed yourself? What stopped you harmingyourself? Have you ever thought that I ife was not worth living? 3 You needtoask aboutthe pasttofind out ifthere isa pattern of thoughts about self-harm. Asking about plans, and whether a patient has ever harmed themselves, will tellyou how seriously a patient has thought about doing it. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do the role-play in l. You may want to put the As and Bs in groups first to study the role-play cards. Check that they understand the situations described for both their patient and doctor roles. Encourage students to try to empathize with the patient and think about their body language before they start. Encourage the doctors to probe gently, considering the state of the patient. Give them time to look at the questions and advice on trang 86 and 87 of the unit, to plan what they might say as the doctor.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "While students are doing the role-plays, watch discreetly what is happening without interfering. Make notes about language, pronunciation, body language, empathy, etc to feed back at the end. Discuss the role-play with the class as a whole, Iooking at it from the patient's point of view first, i.e. why the patient in each case might behave in that way, and then how the doctor has to deal with this. Students remain in their pairs for 2 and 3.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Language spot Wishes and consequences in negotiations",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Read the introduction as a class. Students do I on their own, then form pairs to do 2. Before they switch partners for 2, you might want to check the questions for accuracy and you could ask students to say the questions aloud to check the stress is correct. Or | 1 | wish I had come to see him yesterday.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 lf onlytheywould let mego hometo myfamilythisafternoon. 3 lmagineyou had a fit when you were alone in a swimming pool. 4 I wish he would recover / had recovered completely. 5 Supposeyou went home. Whowould look afteryou? 6 lwish I hadn't lost mytemperwith the patient last night. 7 | wish the visitors would go away and leave us in peace.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Pronunciation (Weak forms): General spoken English has many unstressed words with weak forms (e.g., I'd /aɪd/, had /həd/, to /tə/, from /frəm/). Sample: 'After I'd learnt to take a detailed history from the patient...'",
+            "vi": "Luyện dạng yếu (Weak forms): Trong khi thuật ngữ y khoa dài có trọng âm phụ rõ, câu giao tiếp tự nhiên có rất nhiều từ chức năng đọc lướt (I'd, to, from, had). Nhận biết weak forms giúp nghe hiểu bệnh nhân nói nhanh tốt hơn.",
+            "highlights": [
+              "weak forms",
+              "unstressed words"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 9: Thực hành Tâm thần học (Working in Psychiatry).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Dùng Past Perfect để sắp xếp đúng thứ tự thời gian các biến cố tiền sử tâm thần.",
+          "Áp dụng 'Imagine...', 'Suppose...', 'What if...' để thương lượng an toàn khi bệnh nhân muốn xuất viện sớm.",
+          "Luyện nghe và phát âm các weak forms (I'd, to, from) để tăng độ trôi chảy khi giao tiếp."
         ],
         "quiz": [
           {
-            "id": "lq_9_24_0",
-            "question": "Trong khám trạng thái tâm thần (MSE), tính từ 'pressured' khi mô tả 'Mode of speech' có nghĩa là gì?",
+            "id": "u9_q4",
+            "question": "Câu nào dùng đúng thì Past Perfect để diễn tả sự việc xảy ra trước khi cảnh sát đưa bệnh nhân vào viện?",
             "options": [
-              "Nói nhanh, dồn dập và khó ngắt lời (thường gặp trong hưng cảm)",
-              "Nói rất nhỏ và chậm",
-              "Không nói một lời nào (câm)",
-              "Nói lặp lại một từ vô nghĩa"
+              "When the nurse arrived, the patient already disappeared.",
+              "The patient had disappear before.",
+              "The patient has disappeared yesterday.",
+              "When the nurse arrived, the patient had already disappeared."
+            ],
+            "correctIndex": 3,
+            "explanation": "Hành động biến mất xảy ra trước khi điều dưỡng tới nên dùng Past Perfect: 'had already disappeared'."
+          },
+          {
+            "id": "u9_q5",
+            "question": "Khi bệnh nhân hưng cảm đòi về nhà ngay dù chưa ổn định, câu đàm phán nào giúp họ tự nhận ra rủi ro?",
+            "options": [
+              "Suppose you went home today. Who would look after you if you had a relapse?",
+              "You cannot leave, shut up.",
+              "I wish you were healthy.",
+              "You must stay here forever."
             ],
             "correctIndex": 0,
-            "explanation": "Pressured speech là biểu hiện nói nhanh liên tục như bị thúc ép từ bên trong."
+            "explanation": "'Suppose you went home...' giúp bệnh nhân tự hình dung hệ quả mà không gây đối đầu trực diện."
           },
           {
-            "id": "lq_9_24_1",
-            "question": "Cách mở đầu phù hợp nhất trước khi hỏi các câu sàng lọc tâm thần nhạy cảm là gì?",
+            "id": "u9_q6",
+            "question": "Cấu trúc 'I wish I hadn't taken the tablets in the first place' diễn tả điều gì?",
             "options": [
-              "You look crazy today, let me check.",
-              "I need to ask you some routine questions as part of an assessment.",
-              "Don't lie to me about your feelings.",
-              "Why didn't you see a psychiatrist earlier?"
+              "Mong muốn trong tương lai",
+              "Sự hối tiếc về một hành động đã xảy ra trong quá khứ",
+              "Lời khuyên cho bác sĩ",
+              "Thói quen hằng ngày"
             ],
             "correctIndex": 1,
-            "explanation": "Thông báo đây là 'routine questions' (câu hỏi thường quy) giúp bệnh nhân an tâm và không cảm thấy bị kỳ thị."
+            "explanation": "'I wish + Past Perfect' diễn tả sự tiếc nuối về việc đã làm trong quá khứ."
+          }
+        ]
+      },
+      {
+        "id": "u9_s3",
+        "title": "9.3 Khám Trạng thái Tâm thần (MSE), Đọc hiểu & It's my job",
+        "pageRange": "PDF tr.58–62",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "tip",
+            "title": "Khám Trạng thái Tâm thần (MSE) & An toàn cho Nhân viên Y tế",
+            "text": "Khi tiếp xúc bệnh nhân kích động hoặc mất nhận thức bệnh, luôn chú ý an toàn cá nhân ('be careful about being alone with the patient without a clear escape route'). Trước khi bắt đầu đánh giá nhận thức (MMSE), hãy giải thích nhẹ nhàng để bệnh nhân hợp tác."
           },
           {
-            "id": "lq_9_24_2",
-            "question": "Chọn câu sử dụng thì Past Perfect đúng để diễn tả việc ngừng thuốc xảy ra trước khi tái phát:",
+            "type": "bilingual",
+            "en": "Speaking (MMSE / Orientation Phrases) Key: Beginning: 'I need to ask you some routine questions as part of an assessment. Some of the questions may seem a bit simple, but if you just bear with me, it won't take long.' Introducing sections: 'I'm now going to ask you some questions about...' / 'I'm going to give you...'",
+            "vi": "Mẫu câu mở đầu trắc nghiệm tâm thần (MMSE): Giải thích trước để bệnh nhân không tự ái vì câu hỏi đơn giản ('Một số câu hỏi có thể hơi đơn giản, nhưng nếu anh/chị kiên nhẫn giúp tôi, sẽ không mất nhiều thời gian đâu').",
+            "highlights": [
+              "routine questions",
+              "bear with me",
+              "assessment"
+            ]
+          },
+          {
+            "type": "bilingual",
+            "en": "Reading Key (Psychiatric Interview): a explain how long the interview will take | b what his expectations are | c reluctant to start talking | d ask what the patient thinks | e be sure it is comprehensive. Tip: pre-morbid personality = a patient's personality prior to the onset of a psychological disorder.",
+            "vi": "Kỹ năng phỏng vấn tâm thần (Reading Key): thông báo thời lượng buổi khám; tìm hiểu kỳ vọng của bệnh nhân; nếu bệnh nhân ngại nói thì không thúc ép mà hỏi 'Chuyện gì đã xảy ra gần đây?'. Ghi nhớ thuật ngữ 'pre-morbid personality' (nhân cách tiền bệnh lý).",
+            "highlights": [
+              "pre-morbid personality",
+              "expectations",
+              "comprehensive"
+            ]
+          },
+          {
+            "type": "bilingual",
+            "en": "Writing — Extract from a Mental State Examination (MSE) Key: Mr Thompson, 25, found by police at 2 a.m. wandering confused. Had been admitted one year earlier. Aggressive, confused, talking rapidly, poor concentration, dishevelled (previously tidy). Insight impaired; made inappropriate gestures. Staff ensured a clear escape route.",
+            "vi": "Mẫu trích lục Khám Trạng thái Tâm thần (MSE): mô tả rõ hoàn cảnh nhập viện, hành vi (kích động, nói nhanh, kém tập trung), trang phục (luộm thuộm khác hẳn trước đây), insight suy giảm và lưu ý an toàn lối thoát khi tiếp xúc.",
+            "highlights": [
+              "wandering in the street",
+              "talking rapidly",
+              "insight was impaired",
+              "clear escape route"
+            ],
+            "vocab": [
+              {
+                "term": "pre-morbid personality",
+                "ipa": "/priː ˈmɔːbɪd/",
+                "meaning": "nhân cách trước khi khởi phát bệnh"
+              },
+              {
+                "term": "impaired insight",
+                "ipa": "/ɪmˈpeəd ˈɪnsaɪt/",
+                "meaning": "suy giảm nhận thức bệnh"
+              }
+            ]
+          }
+        ],
+        "summary": [
+          "Luôn báo trước cho bệnh nhân khi hỏi các câu đánh giá định hướng (MMSE) để tránh làm họ thấy bị coi thường.",
+          "Khai thác nhân cách tiền bệnh lý (pre-morbid personality) để so sánh với trạng thái hiện tại.",
+          "Viết báo cáo MSE đầy đủ các mục: hoàn cảnh, diện mạo, hành vi, lời nói, tập trung, insight và đánh giá an toàn."
+        ],
+        "quiz": [
+          {
+            "id": "u9_q7",
+            "question": "Thuật ngữ 'pre-morbid personality' trong bệnh án tâm thần nghĩa là gì?",
             "options": [
-              "He stopped his tablets after he relapses.",
-              "He was stopping his tablets before he had relapsed.",
-              "He had stopped taking his tablets two weeks before the relapse.",
-              "He has stopped taking his tablets yesterday."
+              "Tính cách sau khi xuất viện",
+              "Nhân cách chống đối xã hội",
+              "Nhân cách/tính cách của người bệnh trước khi khởi phát rối loạn tâm thần",
+              "Tác dụng phụ của thuốc an thần"
             ],
             "correctIndex": 2,
-            "explanation": "Hành động xảy ra trước một mốc quá khứ ('before the relapse') dùng Past Perfect ('had stopped')."
+            "explanation": "Tip Unit 9: 'pre-morbid personality = a patient's personality prior to the onset of a psychological disorder.'"
+          },
+          {
+            "id": "u9_q8",
+            "question": "Vì sao bác sĩ nên nói 'Some of the questions may seem a bit simple, but if you just bear with me...' trước khi làm MMSE?",
+            "options": [
+              "Để kết thúc buổi khám sớm",
+              "Để kéo dài thời gian khám",
+              "Vì bác sĩ quên câu hỏi",
+              "Để bệnh nhân không cảm thấy bị xúc phạm hoặc coi thường bởi các câu hỏi đơn giản"
+            ],
+            "correctIndex": 3,
+            "explanation": "Câu này giúp trấn an và giữ sự tôn trọng đối với người bệnh khi hỏi các câu kiểm tra định hướng cơ bản."
+          },
+          {
+            "id": "u9_q9",
+            "question": "Chi tiết an toàn nào được nhấn mạnh trong bản MSE của bệnh nhân kích động (Mr Thompson)?",
+            "options": [
+              "Không ở một mình với bệnh nhân khi không có lối thoát rõ ràng (clear escape route)",
+              "Khóa trái cửa phòng khám",
+              "Tắt hết đèn phòng",
+              "Đứng chắn ngay trước cửa ra vào"
+            ],
+            "correctIndex": 0,
+            "explanation": "Writing Key: 'We were careful about being alone with the patient without a clear escape route.'"
           }
         ]
       }
@@ -4905,448 +3478,314 @@ window.BOOK_CHAPTERS = [
   {
     "id": "10",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
-    "title": "Unit 10: Bệnh giai đoạn cuối & Chăm sóc Giảm nhẹ",
-    "pageRange": "PDF tr.62–67",
+    "title": "Unit 10: Bệnh Giai đoạn cuối & Báo Tin xấu (Terminal Illness and Dying)",
+    "pageRange": "PDF tr.63–68",
     "sections": [
       {
         "id": "u10_s1",
-        "title": "Unit 10: Bệnh giai đoạn cuối & Chăm sóc Giảm nhẹ — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.62–67",
+        "title": "10.1 Phản ứng trước Tin xấu, Chăm sóc Giảm nhẹ & Từ vựng về Sự ra đi",
+        "pageRange": "PDF tr.63–65",
         "blocks": [
           {
             "type": "callout",
             "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 10: Bệnh giai đoạn cuối & Chăm sóc Giảm nhẹ — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity Refer students to the second bullet point in the introduction and to the thought bubbles on p.86. Ask them to write more sentences expressing anhedonia and self-denigration relating to a depressed patient, using wish: Iwish I were happy,I wish I didn't feel like this. etc. Working in psychiatry 6l — Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do l-f. For 2, note that the cues are not direct responses to the patient's wishes in l. Encourage students to use a variety of phrases from the lan guage spot:Imagine / Suppose /What if / Let's say. O.r | 1 lwish lcould go home now.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 | wish I hadn'ttaken thetablets in thefirst place. 3 | wish / lf only lcould see myfamily. 4 lwish theywouldn't stop me going home now. 5 | wishthedoctorcould see I am OK. 6 | wish / lfonly I were atwork. 7 lwish lwere out enjoying myself. 2 Possible answers 1 lmagine you collapsed in the street. 2 What ifyou had a relapse on your own at home? 3 Supposeyou fell. 4 Let's supposeyou were driving and collapsed. 5 lmagineyou caused an accident. 6 What if you damaged your liver? 7 Let's supposetherewas nobodyaround andyou passed out. Wdting Extract from a mental state examination — Put students in groups to do I and 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I Aformer patientof mine,MrThompson,whois 25yearsold,was found by police at 2 a.m. wandering in the street, confused. The patient had been ad m itted one year ea rlier u nder similar circumstances. He was aggressive and confused and talking rapidly. He said the transport system was a mess and he needed to fix it now. He had poorconcentration. He was not properly dressed though previously he had always been formally dressed and very tidy. His insightwas impaired and he was not aware of what he was doing. He made inappropriate gestures to the police and nurses. We were careful about being alone with the patient without a clear escaoe route. 2 There are two instances of the Past Perfect in the answer above: had been admitted; he had olways been formally dressed. Checklist, Key words",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "See suggestions on p.5. Go through the Iist of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks. 62 Unit 10 — :iii:i,l — Background",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Dealing with situations related to terminal illness and dying is difficult in any language, so it follows that dealing with it in a second or even third language is probably more complex. Apart from having to consider appropriate vocabulary (whether to use words like pass away or die),intonation, manner, and turn of phrase are crucial. Other areas that doctors needto pay attention to are recognizing and dealing with patients'emotions, allowing patients to express their emotions, breaking bad news, and establishing a coping mechanism for themselves in dealing with such emotional situations. These topics are aII covered in this unit.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "There are a number of established patterns of behaviour and emotional processes associated with dying, which are important for students to be aware of. When patients are faced with unpleasant situations such as dealing with their own or a relative's terminal illness or approaching death, they are Iikely to go through various specific — Check up — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Introduce the idea of community care to the students and askthem to exolain it in — relation to a nuclear or extended familv. Vocabulary — Reactions to bad news",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity As an alternative in 2, get one student in each pair to read aloud the meanings of a-g and his/her partner to give the definitions l-7. For 3, students can read alternate sentences to each other, saying blank where the space lies, and their partner can supplythe missing word in the appropriate form. t — Or l1c 2f 3d I 1 numb — rr: :.:li i;r riaii",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "emotional stages, from shock, to guilt, to acceptance, but this will vary from patient to patient. The reading passage gives a step-by-step approach to breaking bad news.",
-            "highlights": []
+            "title": "Ngôn ngữ, Ngữ điệu & Khoảng lặng khi Báo Tin xấu — Unit 10",
+            "text": "Khi đối diện bệnh giai đoạn cuối (terminal illness), ngữ điệu (xuống giọng chân thành cuối câu) và cách chọn từ ('pass away' nhẹ nhàng hơn 'die' trong nhiều bối cảnh) quan trọng không kém nội dung. Bác sĩ cần nhận diện các giai đoạn cảm xúc (shock, disbelief, denial, guilt, resignation, acceptance) và biết giữ khoảng cách cảm xúc lành mạnh để tránh kiệt sức."
           },
           {
             "type": "bilingual",
-            "en": "The pictures inCheck up andthe Web project onp.92 can help introduce a discussion about care ofthe dying, especially from a social and cultural point of view. Support outside the hospital through community care, such as help from palliative care nurses or hospice care, may take different forms in different cultures, or may not be available at all.",
-            "vi": "Thuật ngữ cần nhớ: Palliative Care (Chăm sóc giảm nhẹ nhằm tối ưu chất lượng sống và kiểm soát đau)",
+            "en": "Listening 1 (Recognizing Emotions) Key: 1 resignation (cam chịu/chấp nhận buông xuôi) | 2 shock, disbelief, denial | 3 shock, panic. Useful phrases: 'I'm afraid it's what we had feared', 'It takes time to come to terms with this', 'Would you like me to stop for a moment?'. Intonation: The doctor's voice goes down at the end, sounding sincere.",
+            "vi": "Nhận diện cảm xúc bệnh nhân (Listening 1): từ bàng hoàng, không tin, phủ nhận đến cam chịu hoặc hoảng loạn. Câu nói chân thành: 'Tôi e rằng điều chúng ta lo ngại đã xảy ra', 'Cần thời gian để chấp nhận điều này', 'Anh/chị có muốn tôi dừng lại một lát không?'. Xuống giọng ở cuối câu tạo cảm giác chân thành.",
+            "highlights": [
+              "come to terms with",
+              "stop for a moment",
+              "sincere"
+            ],
             "vocab": [
               {
-                "term": "Palliative Care",
-                "meaning": "Chăm sóc giảm nhẹ nhằm tối ưu chất lượng sống và kiểm soát đau",
-                "ipa": ""
+                "term": "palliative care",
+                "ipa": "/ˈpæliətɪv keə(r)/",
+                "meaning": "chăm sóc giảm nhẹ"
+              },
+              {
+                "term": "hospice",
+                "ipa": "/ˈhɒspɪs/",
+                "meaning": "cơ sở chăm sóc cuối đời"
+              },
+              {
+                "term": "come to terms with",
+                "ipa": "/kʌm tə tɜːmz wɪð/",
+                "meaning": "dần chấp nhận (sự thật đau buồn)"
               }
-            ],
-            "highlights": [
-              "Palliative Care"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "In all of this, the effect on the doctor or other health professional needs to be taken into consideration. Patients may encounterterminal illness a number of ti.mes throughout their lives, but doctors, nurses, and other health personnel may face this more than once a day in certain specialties.",
-            "highlights": []
+            "type": "table",
+            "title": "Từ vựng Phản ứng Tâm lý & Cách nói giảm về Tử vong (Vocabulary Keys)",
+            "headers": [
+              "Từ / Cụm từ",
+              "Nghĩa tiếng Việt & Cách dùng lâm sàng"
+            ],
+            "rows": [
+              [
+                "numb / shocked / panicked",
+                "Tê liệt cảm xúc / sốc / hoảng loạn."
+              ],
+              [
+                "denies / disbelieve / resigned / isolated",
+                "Phủ nhận / không thể tin / cam chịu / cảm thấy cô độc."
+              ],
+              [
+                "pass away / pass on",
+                "Qua đời (cách nói giảm, lịch sự khi báo tin cho người thân)."
+              ],
+              [
+                "bottle up (feelings)",
+                "Kìm nén cảm xúc (tránh để thân nhân kìm nén quá mức)."
+              ],
+              [
+                "mourn / condolences",
+                "Để tang, thương tiếc / lời chia buồn."
+              ],
+              [
+                "laid out / post-mortem",
+                "Khâm liệm, sắp đặt thi hài / khám nghiệm tử thi (autopsy)."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Us eful refere nce I Oxfor d H andb o ok of P aIIi at iv e C ar e, Watson et al, especially trang 19-25,625-635, and trang 699 onwards.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "o Students can do l-l in pairs. For 3, encourage them to think about issues",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "such as safety, availability of medication and treatment, patient comfort, and strain on the family. You can then do 4 as a whole class.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 21c 2d 3b 4a I To help patients to manage chronic (long-lasting) pain.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do 1 and 2. They can then do 3 on their own.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students discuss 4 in groups or as a whole class. Consider that in some cultures, public expression of grief is considered natural, but in others people do not feel comfortable with it. Ask students to compare and say what the benefits of each are.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4e 59 6b 7a 4 resigned 6 disbelieve 5 isolated 7 panicked — 2 shocked 3 denies — x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "After the students have done 1-4, get them to read the three extracts inthe Listening scri pt to you, usi ng the correct intonation. They can then do it in pairs and then roleplay the sa me situations using their own woros. * Tip — A good innings = a long life",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E Additionalactivity You can turn the arguments for community care / hospice care / hospital care into a class debate. Or you can ask students to discuss whether a service like Marie Curie or Macmillan nurses has a place in their own countries, if similar organizations don't already exist. Terminal illness and dying 63",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "listening I Recognizing and dealing with patients' emotions",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O Students listen to the extracts for l, then form pairs to do 2. They may need to listen again to complete the statements in 3.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Play the recording again for students to listen to the intonation in 4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 2 1 resignation 2 shock, disbelief, denial 3 shock, panic I I wehadfeared",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 cometotermswiththis 3 to stop for a moment I The doctor's voice goes down at the end of each statement.This — makes the doctor sound sincere. It's myjob",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do I and 2 in pairs, then discuss 3 in groups or as a whole class. For 3, students may be able to describe their own professional or personal experience and should expect a range of emotions, often starting with shock and disbelief.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O? | 1 Not keeping enough distance from their emotions and getting",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "personally involved are common problems. 2 lt is a cathartic experience. 3 Marie Curie nurses work in conjunction with Macmillan nurses, CPs, and other health professionals. 4 lt is reward i n g and very va I uable from the family's point of view. 2 teamwork-3 a healing experience- 2 a worthwh ile experience - 4 a difficulty-1 — Web ploiect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For I and 2, ask students to download the information and look at any links. You could suggest particular areas to find out about, for example, what each organization does, their main aims, how they help patients and families, howthey are different from each other.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "You could ask students to do 3 in pairs or restrict them to one or two organizations from each country. Ask them to identify two or more similarities or differences between these UK organizations and any they find.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups for 4. The care may be radically different from that in the UK. You could ask the groups to summarlze their discussions and compare their answers and suggestions with the rest of the class. You may want to combine this with 5: encourage students to think of the best and worst aspects of both community and hospital care and the costs that might be involved in each. O.r 2 palliativecare/careoftheterminallyill — 64 Unit 10 — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_100.jpg",
-            "src": "images/oxf_p_100.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 10: Bệnh giai đoạn cuối & Chăm sóc Giảm nhẹ (PDF tr.100)",
-            "pageRef": "PDF tr.100"
+            "type": "bilingual",
+            "en": "It's my job (Palliative Care Nurse) Key: 1 Common problems: not keeping enough distance from emotions and getting personally involved. 2 It is a cathartic (healing) experience. 3 Marie Curie nurses work with Macmillan nurses, GPs, and other professionals. 4 Rewarding and valuable for the family.",
+            "vi": "Chia sẻ từ Điều dưỡng Chăm sóc Giảm nhẹ: khó khăn lớn nhất là giữ khoảng cách cảm xúc hợp lý để không bị cuốn vào nỗi đau cá nhân; tuy nhiên đây là công việc mang tính giải tỏa (cathartic) và vô cùng ý nghĩa với gia đình người bệnh.",
+            "highlights": [
+              "cathartic",
+              "Macmillan nurses",
+              "rewarding"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 10: Bệnh giai đoạn cuối & Chăm sóc Giảm nhẹ.",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Xuống giọng chân thành ở cuối câu và sẵn sàng dừng lại ('stop for a moment') khi người bệnh sốc.",
+          "Phân biệt các phản ứng tâm lý: numb, shock, disbelief, denial, panic, resignation, isolation.",
+          "Sử dụng linh hoạt các từ nói giảm (pass away, condolences) và giữ ranh giới cảm xúc lành mạnh cho nhân viên y tế."
         ],
         "quiz": [
           {
-            "id": "lq_10_25_0",
-            "question": "Câu mở đầu nào phù hợp như một 'warning shot' (lời báo trước nhẹ nhàng) trước khi thông báo kết quả xét nghiệm xấu?",
+            "id": "u10_q1",
+            "question": "Cụm từ 'come to terms with this' khi trò chuyện với bệnh nhân mắc bệnh nan y có nghĩa là gì?",
             "options": [
-              "You only have two weeks left, sorry.",
-              "Nothing is wrong, wait—actually it's cancer.",
-              "I'm afraid the test results aren't as good as we had hoped.",
-              "Read this report yourself."
+              "Ký hợp đồng điều trị",
+              "Dần chấp nhận và thích nghi với sự thật đau buồn",
+              "Chuyển sang bệnh viện khác",
+              "Ngừng toàn bộ thuốc giảm đau"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Come to terms with' = chấp nhận một thực tế khó khăn, mất mát."
+          },
+          {
+            "id": "u10_q2",
+            "question": "Cụm động từ 'bottle up' khi nói về cảm xúc của người thân bệnh nhân có nghĩa là gì?",
+            "options": [
+              "Bộc lộ cảm xúc ra ngoài bằng cách khóc",
+              "Uống thuốc an thần",
+              "Kìm nén, giấu kín cảm xúc vào bên trong",
+              "Chia sẻ với bác sĩ"
             ],
             "correctIndex": 2,
-            "explanation": "'I'm afraid the test results aren't as good as we had hoped' chuẩn bị tâm lý nhẹ nhàng cho bệnh nhân trước thông tin nặng nề."
+            "explanation": "'Bottle up' = kìm nén cảm xúc, không giải tỏa ra ngoài."
           },
           {
-            "id": "lq_10_25_1",
-            "question": "Mục tiêu cốt lõi của chăm sóc tại cơ sở Hospice là gì?",
+            "id": "u10_q3",
+            "question": "Trong Listening 1, đặc điểm ngữ điệu nào giúp bác sĩ nghe chân thành hơn khi báo tin xấu?",
             "options": [
-              "Kéo dài sự sống bằng mọi thủ thuật xâm lấn dù gây đau đớn",
-              "Chỉ điều trị bệnh nhân gãy xương",
-              "Thử nghiệm thuốc mới trên người khỏe mạnh",
-              "Tối ưu chất lượng sống, kiểm soát triệu chứng và nâng đỡ toàn diện cho bệnh nhân giai đoạn cuối"
+              "Nói thật nhanh và lên giọng ở cuối câu",
+              "Cười nhẹ để giảm căng thẳng",
+              "Nói lớn tiếng và ngắt quãng liên tục",
+              "Giọng đi xuống (falling intonation) ở cuối mỗi câu nói"
             ],
             "correctIndex": 3,
-            "explanation": "Hospice tập trung vào sự thoải mái, phẩm giá và chất lượng sống của người bệnh giai đoạn cuối cùng gia đình."
-          },
-          {
-            "id": "lq_10_25_2",
-            "question": "Dịch vụ 'respite care' trong chăm sóc giảm nhẹ (palliative care) có mục đích chính là gì?",
-            "options": [
-              "Chăm sóc thay thế tạm thời để người thân chăm sóc bệnh nhân được nghỉ ngơi hồi phục sức lực",
-              "Phẫu thuật cấp cứu tim mạch",
-              "Xét nghiệm sàng lọc ung thư hàng loạt",
-              "Tiêm chủng cho trẻ sơ sinh"
-            ],
-            "correctIndex": 0,
-            "explanation": "Respite care giúp giảm kiệt sức (burnout) cho người chăm sóc chính tại gia đình."
+            "explanation": "Listening 1 Key 4: 'The doctor's voice goes down at the end of each statement. This makes the doctor sound sincere.'"
           }
         ]
       },
       {
         "id": "u10_s2",
-        "title": "Unit 10: Bệnh giai đoạn cuối & Chăm sóc Giảm nhẹ — Bài 2",
-        "pageRange": "PDF tr.62–67",
+        "title": "10.2 Quy trình 10 Bước Báo Tin xấu & Diễn đạt Sở thích (Prefer / Would rather)",
+        "pageRange": "PDF tr.64–67",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 10: Bệnh giai đoạn cuối & Chăm sóc Giảm nhẹ — Bài 2",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "rule",
+            "title": "Quy trình 10 Bước Báo Tin xấu (Breaking Bad News — Reading Key)",
+            "text": "Không bao giờ 'dội bom' thông tin y khoa ngay lập tức. Hãy đi từng bước: chuẩn bị không gian -> hỏi xem người bệnh đã biết gì -> bắn 'phát súng cảnh báo' (warning shot: 'I'm afraid the news is not good') -> tôn trọng tốc độ tiếp nhận thông tin của họ -> lắng nghe, chia sẻ cảm xúc và hẹn gặp lại ('leave the door open')."
           },
           {
-            "type": "paragraph",
-            "text": "As a variation, students can work on their own to write seven negative statements expressi ng d isl ikes, e.g. I wo u I d prefer not to... ,ldon't like... .Theythen saytheir statementsto a partner,who can question them about what thev said — * Tip",
-            "highlights": []
+            "type": "table",
+            "title": "10 Bước Báo Tin xấu Chuẩn mực (Reading Key — PDF tr.66)",
+            "headers": [
+              "Bước",
+              "Nội dung thực hành lâm sàng"
+            ],
+            "rows": [
+              [
+                "1–2",
+                "Chuẩn bị buổi gặp riêng tư, yên tĩnh; hỏi thăm xem bệnh nhân/gia đình đã biết đến đâu về tình trạng bệnh."
+              ],
+              [
+                "3–4",
+                "Đưa 'warning shot' (cảnh báo nhẹ trước tin xấu); quan sát mức độ phủ nhận (denial) để điều chỉnh lượng thông tin."
+              ],
+              [
+                "5–6",
+                "Giải thích thêm bằng ngôn ngữ đơn giản, kiểm tra mức độ hiểu và hỏi xem họ có muốn nghe chi tiết thêm không."
+              ],
+              [
+                "7–8",
+                "Lắng nghe các mối bận tâm của bệnh nhân và cho phép họ bộc lộ cảm xúc (im lặng, khóc, giận dữ)."
+              ],
+              [
+                "9–10",
+                "Tóm tắt vấn đề, lập kế hoạch chăm sóc (giảm đau, chăm sóc tại nhà/hospice) và luôn mở ngỏ cơ hội giải đáp thêm."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Mesothelioma = a form of cancerthat affects the lining ofthe lung",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Language Spot (Likes, Dislikes & Preferences) Key: 1 Mrs Jones prefers being/to be in her own home rather than the hospital. 2 Would you like to spend time abroad? 3 I'd hate to live at the hospital. 4 He'd like to go to the respite home. 5 I would prefer not to get up so early. 6 Do you dislike starting early? 7 He'd rather not take anything for the pain at the moment.",
+            "vi": "Ngữ pháp diễn đạt mong muốn chăm sóc cuối đời: 'prefers being/to be at home rather than hospital' (thích ở nhà hơn bệnh viện), 'would rather not + V' (không muốn dùng thuốc giảm đau lúc này), 'would prefer not to + V'.",
+            "highlights": [
+              "respite home",
+              "would rather not",
+              "prefers being"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "E ldditionalactivity Ask students to give a presentation on one ofthe three scenarios in 7. They can prepare it as homework using their own experience or imagination. The presentation can be as long or as brief as you have time for, but set a clear time Iimit and tell students what equipment they can use, e.g. chalkboard, projector, etc.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "language spot Expressing likes, dislikes, and prefelences",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* Read the introduction as a class before students do I and 2 in pairs. Check their questions before asking them to form new pairs for 3.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or | 1 Mrs Jones prefers being / to be in her own home rather than the",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "hospital. 2 Would you liketo spend time abroad overthe next fewyears? 3 ld hate to live at the hospital. 4 He'd like to go to the respite home this weekend. 5 I would prefer not to have to get up so early every morning. 6 Doyou dislike starting early in the morning? 7 HeU rather nottake anythingforthe pain atthe moment. 8 As a rule, I like to get to bed around 10 p.m. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups to do l. Check that they understand the meaning of 'warning shot' (e.g.I'm afraidthe news is not good.) and'leaving the door open' for the future (e.g. PIe as e g et in t ouch if y ou h av e any furthe r questions.).They can remain in groups for 2 and 3.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students choose five criteria for 4, then form pairs to do 5. Check that students all understan dthe Useful phrasesbefore they begin and encourage them to practise using them. As before, while students are doing the role-plays, watch discreetly without interfering. Make notes about language, pronunciation, body language,'role understanding / play', etc.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For 6, at the end of each role-play, ask students to give each other feedback, allowing each student to assess his / her own performance first. In giving feedback, students should always begin with the positive points first, followed by constructive criticism for development. Remind them that giving feedback is a skill that can be developed and which will help them to develop self-awareness and to give patients feedback about their illness.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "If you have time, you could discuss the role-play with the class as a whole, Iooking at it from different angles - what they found enjoyable or difficult, etc.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students remain in their pairs to do 7. Ask them to role-play one of these scenarios for further practice, taking on board the feedback from the previous role-play, and making improvements or trying different phrases where possible.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O.r 2 Some different reactions to discuss might be to stay silent, to say some comforting words, to offer a tissue, to offer to stop for a minute. 3 Possible answer Informing the daughter / son 1 | don't really know what mesothelioma is. 2 Well, I thought it might happen like this. 8 Thankyou forasking,doctor, but I'd ratheryou continued. Length of time left 7 How long has hegot? * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Cive the students a chance to discuss the steps described and to compare with examples from their own experience.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity The photographs on p.95 illustrate a variety of rituals relating to death in different cultures (clockwise from top left): a young Cambodian woman holding a protrait of her grandmother during the funeral, Mexico's'Day of the Dead',a jazz funeral in New Orleans, a cremation in Bali, and a traditional European funeral. You mayfind these useful for stimulating discussion among your students, starting by asking them to identify what is happening in each, and which country it might take place in, and then coming up with othertraditions they mayhave encountered.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity Once students have done 3, give them another word like sympathy or suppress and ask them in groups to find as many forms of the word as they can that can be made from or are reiated to the word. Then ask them to make sentences on a flipchart or an OHI using the word in its different forms. Terminal illness and dying 65",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Sympathizing / empathizing 9 Yes it's very difficult. ljust didn't think it would make me feel so lonely. Care in the home 3 He hates being in hospital. 4 He d rather be at home. 5 lU like to look after him at home. l0 What about nursing help at home?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Pain management 6 lsthereanythingyou can give him forthe pain? Reading",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Before they read the text, put students in pairs to think about the steps in I (these are listed in the key for 3 below). They can do 2 and I on their own or in pairs, then form groups for 4 and 5.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 2 The first phase The second stage Following this The fourth steo Next And then,the seventh step The next step The finaltwo steps (Step 6 has no marker in the text.) I 1 Preparation forthe interviewwith the patient 2 Findingoutwhatthe patient orfamily knows aboutthe situation 3 A'warning shot'to prepare them forwhat is coming 4 Denial -the patient controllingthe situation bythe amount of information he / she wants to be given 5 Furtherexplanation to checkthey understand 6 Asking if theywould likeyou to give more information 7 Listening to the patient's concerns 8 Allowi ng the patient to express thei r feel i n gs 9 Summarizing concerns and making a treatment plan 10 Making sureyou offeryourself forfurther explanation and possibly a family meeting. Vocabulary Words and phrases related to death — Put students in pairs to do l-4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "passed away mourn laid out pass on bottle up condolences — 7 pass 8 bottling up — O-r l1 — died of fading — 2 3 21 2 3 l1 — perform perform fade pass away dead death — b 4 — 7 post-mortem — q — dies 5 died dying — 66 Unit l0",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity So that students can appreciate what good practice is, role-play the scenario between Dr Masood and Mrs Mann with a student, deliberately badly or clumsily. Then ask students to do it as best they can and compare. Discuss as a whole class what went wrong in the first role play. t* Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Encourage students to varythe difficulty ofthe scenario in 4 by making the parents moreor less reluctantto agree.Ask a pair to volunteer to do the role-play in front of the class with other students taking notes. You could ask the volunteers what they would particularly like feedback about. Ask the class to give feedback at the end (remem ber to ask the volu nteers to give the feedback a bout themselves first). E nsu re the feedback is constructive. listening 2 lnforming a relative about a death",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "r 6) Students listen and do I and 2 on their own, then compare with a",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "partner for 3. They remain in pairs to do f-6. For 5, remind them of some of the reactions discussed inVocabulary on p.90 of the Student's Book. Ask them to give feedback for 5 as in the previous Speaking exercise.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "OF 2 1 wegoin 2 The news 3 sorry to say that / able to resuscitate 4 passed away 5 SisterJones or me 6 like usto contact / preferto do so 7 easytocometoterms I Possible questions",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Would you like someone to be with you? Would you like a nurse to be present? Would you like to be alone? Would you like me to stop for a minute? Would you like to see the body / your husband? 5 Possiblequestions 1 The patient probably had an idea that something was wrong and perhaps cried or was in shock. 2*7 The patient perha ps cried, expressed disbel ief, fe lt gu i lty, or remained silent. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students work in groups to do I and 2. There may be an imbalance for one side of the argument orthe other in 2. If this is the case, encourage or nominate some students to argue for the other side.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students discuss 3 as a whole class, then form pairs to do 4 and 5. Remind them to think about how the parents might be feeling, how they might react, why it is important to ask, and what their son may have wanted. O? | For",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "saves lives shortage oforgans gives comfort to bereaved families Against is open to abuse is unethical is unnatural is dangerous is insensitive / traumatic subject to deal with after death I Possible answers",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "'l I haveto askyou a very delicate / sensitive question. 2 Your son David was carrying a donor card in his wallet, but we still need your permission if we are to carry out his wishes. 3 This is a verydilTicult timeforyou andyourfamily, but... 4 Would you like some time to think about it with the family? 5 lf this is distressing,we can talk about it a little laterwhen you are ready.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Listening 2 (Informing a relative about a death) Key: 1 we go in | 2 The news | 3 sorry to say that / able to resuscitate | 4 passed away | 5 Sister Jones or me | 6 like us to contact / prefer to do so | 7 easy to come to terms. Follow-up: 'Would you like someone to be with you?', 'Would you like to see your husband?'",
+            "vi": "Báo tin người bệnh vừa qua đời (Listening 2): mời người nhà vào phòng riêng ('Shall we go in?'), báo tin trực tiếp nhưng dịu dàng ('I'm very sorry to say that we weren't able to resuscitate him. He passed away...'), hỏi xem họ muốn ở một mình hay cần điều dưỡng ở bên, và có muốn nhìn mặt người thân lần cuối không.",
+            "highlights": [
+              "able to resuscitate",
+              "passed away",
+              "see your husband"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 10: Bệnh giai đoạn cuối & Chăm sóc Giảm nhẹ.",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Thực hiện đủ 10 bước báo tin xấu, đặc biệt là bước 'warning shot' và tôn trọng quyền kiểm soát lượng thông tin của bệnh nhân.",
+          "Dùng đúng cấu trúc 'would rather (not) + V' và 'prefer + V-ing/to V' khi thảo luận nơi chăm sóc cuối đời.",
+          "Khi báo tin tử vong, dùng phòng riêng, nói rõ 'passed away' và hỗ trợ nhu cầu tâm lý ngay tại chỗ cho thân nhân."
         ],
         "quiz": [
           {
-            "id": "lq_10_26_0",
-            "question": "Dịch vụ 'respite care' trong chăm sóc giảm nhẹ (palliative care) có mục đích chính là gì?",
+            "id": "u10_q4",
+            "question": "Trong quy trình báo tin xấu, 'warning shot' là gì?",
             "options": [
-              "Chăm sóc thay thế tạm thời để người thân chăm sóc bệnh nhân được nghỉ ngơi hồi phục sức lực",
-              "Phẫu thuật cấp cứu tim mạch",
-              "Xét nghiệm sàng lọc ung thư hàng loạt",
-              "Tiêm chủng cho trẻ sơ sinh"
+              "Một câu báo trước nhẹ nhàng (như 'Tôi e rằng tin không được tốt') để người nghe chuẩn bị tâm lý",
+              "Kê ngay thuốc an thần liều cao",
+              "Đọc thẳng kết quả giải phẫu bệnh",
+              "Gọi bảo vệ đứng cạnh"
             ],
             "correctIndex": 0,
-            "explanation": "Respite care giúp giảm kiệt sức (burnout) cho người chăm sóc chính tại gia đình."
+            "explanation": "Speaking 1: 'warning shot (e.g. I'm afraid the news is not good)' giúp giảm cú sốc đột ngột."
           },
           {
-            "id": "lq_10_26_1",
-            "question": "Chọn câu đúng ngữ pháp khi hỏi nguyện vọng của bệnh nhân bằng cấu trúc 'would rather' hoặc 'would prefer':",
+            "id": "u10_q5",
+            "question": "Câu nào đúng ngữ pháp khi diễn đạt nguyện vọng của bệnh nhân không muốn dùng thuốc giảm đau lúc này?",
             "options": [
-              "Would you rather to stay at home?",
-              "Would you prefer to stay at home or go to the hospice?",
-              "Would you prefer staying at home than go?",
-              "Andy would rather being able to work."
+              "He'd rather not to take anything for the pain.",
+              "He'd rather not take anything for the pain.",
+              "He'd rather doesn't take anything.",
+              "He prefers not taking than take."
             ],
             "correctIndex": 1,
-            "explanation": "'Would prefer' đi với 'to-V' ('prefer to stay'), còn 'would rather' đi với động từ nguyên mẫu không 'to' ('rather stay')."
+            "explanation": "Cấu trúc chuẩn là 'would rather (not) + động từ nguyên mẫu không to'."
           },
           {
-            "id": "lq_10_26_2",
-            "question": "Câu mở đầu nào phù hợp như một 'warning shot' (lời báo trước nhẹ nhàng) trước khi thông báo kết quả xét nghiệm xấu?",
+            "id": "u10_q6",
+            "question": "Từ 'mesothelioma' được chú thích trong Unit 10 là loại bệnh lý nào?",
             "options": [
-              "You only have two weeks left, sorry.",
-              "Nothing is wrong, wait—actually it's cancer.",
-              "I'm afraid the test results aren't as good as we had hoped.",
-              "Read this report yourself."
+              "Viêm phổi thùy",
+              "Hen phế quản dị ứng",
+              "Một dạng ung thư ảnh hưởng đến màng phổi",
+              "Suy tim sung huyết"
             ],
             "correctIndex": 2,
-            "explanation": "'I'm afraid the test results aren't as good as we had hoped' chuẩn bị tâm lý nhẹ nhàng cho bệnh nhân trước thông tin nặng nề."
+            "explanation": "Tip Unit 10: 'Mesothelioma = a form of cancer that affects the lining of the lung.'"
+          }
+        ]
+      },
+      {
+        "id": "u10_s3",
+        "title": "10.3 Hiến tạng (Organ Donation) & Cách Bác sĩ Tự Cân bằng Tâm lý",
+        "pageRange": "PDF tr.66–68",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "tip",
+            "title": "Đề cập Hiến tạng Tế nhị & Bảo vệ Sức khỏe Tinh thần Bác sĩ",
+            "text": "Đặt vấn đề hiến tạng với gia đình vừa mất người thân là tình huống cực kỳ nhạy cảm: cần nhấn mạnh ý nguyện của người mất (donor card), khẳng định gia đình không bị ép buộc và cho họ thời gian suy nghĩ. Đồng thời, bác sĩ cần có cơ chế giải tỏa lành mạnh (coping mechanisms: thể thao, đọc sách, chia sẻ đồng nghiệp)."
+          },
+          {
+            "type": "bilingual",
+            "en": "Speaking (Organ Donation) Key: Arguments For: saves lives, shortage of organs, gives comfort to bereaved families. Arguments Against: open to abuse, unethical/unnatural, traumatic subject to deal with after death. Sensitive phrases: 'Your son David was carrying a donor card, but we still need your permission... Do not feel pressured in any way...'",
+            "vi": "Trao đổi về Hiến tạng (Speaking Key): Lập luận ủng hộ (cứu sống người khác, khan hiếm nguồn tạng, an ủi gia đình); Lập luận phản đối (nguy cơ lạm dụng, nhạy cảm đau thương). Mẫu câu tế nhị: 'Con trai ông bà có mang thẻ hiến tạng, nhưng chúng tôi vẫn cần sự đồng ý của gia đình... Xin đừng cảm thấy bị áp lực.'",
+            "highlights": [
+              "donor card",
+              "bereaved families",
+              "do not feel pressured"
+            ]
+          },
+          {
+            "type": "bilingual",
+            "en": "Writing (Preferred Coping Mechanisms): Doctors face terminal illness far more often than laypeople. Healthy coping mechanisms include reading, sport, visiting friends, and sharing uplifting anecdotes with colleagues rather than suppressing stress.",
+            "vi": "Cơ chế đối phó căng thẳng của bác sĩ (Writing): Bệnh nhân chỉ đối mặt cái chết vài lần trong đời, còn bác sĩ có thể gặp nhiều lần mỗi tuần. Cần duy trì hoạt động giải tỏa cá nhân (thể thao, đọc sách, gặp bạn bè) để tránh kiệt sức nghề nghiệp.",
+            "highlights": [
+              "coping mechanisms",
+              "uplifting anecdotes"
+            ]
+          }
+        ],
+        "summary": [
+          "Biết cách mở lời cực kỳ tế nhị về hiến tạng, tôn trọng thẻ hiến tạng lẫn quyết định không áp lực của gia đình.",
+          "Nhận thức tầm quan trọng của việc chăm sóc sức khỏe tinh thần cho chính bác sĩ khi làm việc ở khoa nặng.",
+          "Hoàn thiện vốn từ vựng chăm sóc giảm nhẹ và giao tiếp cuối đời."
+        ],
+        "quiz": [
+          {
+            "id": "u10_q7",
+            "question": "Khi bệnh nhân qua đời có mang theo thẻ hiến tạng (donor card), bác sĩ nên nói gì với cha mẹ họ?",
+            "options": [
+              "Chúng tôi sẽ lấy tạng ngay mà không cần hỏi ý kiến",
+              "Hiến tạng là bắt buộc ở mọi bệnh viện",
+              "Nếu không đồng ý là vi phạm pháp luật",
+              "Con ông bà có mang thẻ hiến tạng, nhưng chúng tôi vẫn cần sự đồng ý của gia đình và gia đình có thời gian suy nghĩ"
+            ],
+            "correctIndex": 3,
+            "explanation": "Speaking Key: 'Your son was carrying a donor card, but we still need your permission... Do not feel pressured in any way.'"
+          },
+          {
+            "id": "u10_q8",
+            "question": "Cụm từ 'bereaved families' dùng để chỉ nhóm người nào?",
+            "options": [
+              "Gia đình đang chịu nỗi đau mất người thân",
+              "Gia đình có người mới sinh con",
+              "Gia đình bác sĩ",
+              "Gia đình từ chối nhập viện"
+            ],
+            "correctIndex": 0,
+            "explanation": "Bereaved = chịu tang / mất người thân."
+          },
+          {
+            "id": "u10_q9",
+            "question": "Vì sao Unit 10 nhấn mạnh bác sĩ cần có 'coping mechanisms'?",
+            "options": [
+              "Để làm việc không cần nghỉ ngơi",
+              "Vì nhân viên y tế tiếp xúc với bệnh nặng và cái chết thường xuyên hơn người bình thường rất nhiều",
+              "Để tránh phải nói chuyện với bệnh nhân",
+              "Để tăng thu nhập"
+            ],
+            "correctIndex": 1,
+            "explanation": "Background Unit 10: bệnh nhân chỉ gặp ít lần trong đời, nhưng bác sĩ một số chuyên khoa có thể đối mặt nhiều lần mỗi ngày."
           }
         ]
       }
@@ -5356,372 +3795,322 @@ window.BOOK_CHAPTERS = [
     "id": "11",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
     "title": "Unit 11: Làm việc Nhóm Đa chuyên khoa (Working in a Team)",
-    "pageRange": "PDF tr.68–73",
+    "pageRange": "PDF tr.69–74",
     "sections": [
       {
         "id": "u11_s1",
-        "title": "Unit 11: Làm việc Nhóm Đa chuyên khoa (Working in a Team) — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.68–73",
+        "title": "11.1 Hợp tác Nhóm Lâm sàng, Small Talk & Từ vựng Teamwork",
+        "pageRange": "PDF tr.69–71",
         "blocks": [
           {
             "type": "callout",
             "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 11: Làm việc Nhóm Đa chuyên khoa (Working in a Team) — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "title": "Sức mạnh của Giao tiếp Nhỏ (Micro-interactions) trong Đội ngũ Y tế — Unit 11",
+            "text": "Xung đột trong bệnh viện hiếm khi bắt nguồn từ chuyên môn lớn, mà thường từ những giao tiếp nhỏ hằng ngày: cách bác sĩ trẻ ngắt lời điều dưỡng đang bận, cách mượn đồ, hoặc cách gọi điện nhờ bác sĩ cố vấn (consultant) xuống khám gấp. Biết 'small talk' đúng lúc và tôn trọng mọi thành viên giúp nhóm vận hành trơn tru."
           },
           {
-            "type": "paragraph",
-            "text": "x Tip — Whilst it is important and helpfulfor students to colla borate in the writing, remind them that in any job or job application, their work must be persona I to themselves. Terminal illness and dying 67",
-            "highlights": []
+            "type": "bilingual",
+            "en": "It is less often the big issues that cause problems within teams, but the small exchanges with another health professional. Techniques such as engaging in small talk at the appropriate time with colleagues and patients help establish rapport. Qualities required include cooperation, respect, politeness, and taking responsibility.",
+            "vi": "Các vấn đề trong nhóm y tế ít khi đến từ chuyện lớn mà thường từ những trao đổi nhỏ hằng ngày. Trò chuyện xã giao nhẹ nhàng (small talk) đúng thời điểm giúp xây dựng thiện cảm (rapport), bên cạnh tinh thần hợp tác, tôn trọng, lịch sự và nhận trách nhiệm.",
+            "highlights": [
+              "small talk",
+              "rapport",
+              "multidisciplinary"
+            ],
+            "vocab": [
+              {
+                "term": "rapport",
+                "ipa": "/ræˈpɔː(r)/",
+                "meaning": "sự gắn kết, thiện cảm"
+              },
+              {
+                "term": "collective responsibility",
+                "ipa": "/kəˈlektɪv/",
+                "meaning": "trách nhiệm tập thể"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "6 8y donating organs you will be helping other people to live. , 7 But do notfeel pressured in anywayto donateyour son's organs. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups to do I and 2. All the options in 1 are valid answers; some may work better for different students and at different times, and a combination of several is likely to be helpful. As the students discuss, try not to take part in the discussion yourself, but encourage them to give reasons and examples, and give feedback afterwards.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For 3, students report what they have discussed. This is a chance for the whole class to air ideas. Allow full expression, but try to make it as light as possible, because it can be difficult talking about the situations covered in the unit. For example, encourage students to share amusing or uplifting anecdotes of ways they have coped. Note that if the discussion becomes morbid, you should bring it to an end. You might like to warn students of this possibility beforehand. Writing Preferred coping mechanisms",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do I on their own. Ask them to think of familiar mechanisms like reading, sport, and visiting friends, but also activities personal to them. They then form groups for 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Try to encourage students to help each other in 3. If you collect samples of student writing, ask the student's permission.If you use them in future classes as examples, remind students not to copy. Checklist, Key words",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "See suggestions on p.5. Go through the list of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks. 58 Unit 11 — Background",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In this unit, the value of teamwork in a medical context is explored, along with some of the skills that are requrred for members of a team to function properly together.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Surprisingly, it is less often the big lssues that cause problems within teams, but the small exchanges wrth another health professional who may not be a nurse or a doctor, and whom one has perhaps never had contact with before. Learning how to interrupt a work colleague you don't know in order to ask for advrce or borrow something, or learning how to approach a senior colleague such as a consultant, may seem minor interactions, but they are skills that can make or break a professional relationship.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Some students may find it hard to talk to people in different positions, for example, a radiologist or a nurse. Others may find age or gender differences affect their ability to communicate and function well in a team. If students are not used to working in a collaborative framework or as part of a hierarchy, simple techniques such as being able to engage in small talk at the appropriate time with colleagues (and patients) can help — Check up — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "A phlebotomist specializes in extracting blood from patients for laboratory analysis. * Put students in groupsto dol-4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ldditionalactivity 'Small talk'is an important communication skill to put people at ease and help interactions with colleagues and patients to run smoothly. Ask students to work rn pairs and create minidialogues focusing on'safe'small talk subjects like the weather, family, hobbies, etc. Ask them to think what other subjects people make smaII talk about. Discuss the function of small talk, and remind students of its use in putting the patient at ease.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "establish a rapport within the team. The qualities that doctors and nurses require to be team players will vary from situation to sltuation, but there are certain qualities such as cooperation, respect, politeness, and taking responsibility, which are necessary on all occasions.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Any kind of exercise you give your students where they have to work together will help to foster a group orteam mentality. You can give students problems to solve together, such as the photocopiable communication exercise for this unit (p.103). Another technique is to ask a student to act as a monitor when you do group activitles and get them to give feedback on the group's ability to lnteract with each other smoothly. Alternatlvely, if you have access to a video camera, you can record students'work in groups. This allows you to showthem examples of their interactions and give feedback on team collaboration, as well as language. By showing students a video of themselves working in a team, you can ask them to identify for themselves what works well or couldbe improved,which will help themtake this on board in their clinical work.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Useful reference: Oxford Handbookfor the Foundation Programme,2nd edition, Hurley et al",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or I The attitudes of the people to each other are open to interpretation",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "by students.The situations are: a A junior doctor is ta lking to a senior nurse.The doctor is asking for advice. b A you ng doctor is ta lking to a consultant on the phone, asking her to come and see a patient. c Three colleagues are chatting in a relaxed manner. d A junior doctor is trying to interrupt two nurses. 21c 2 a,bandd 3d 4b I Because everybody needs the help ofothers to do theirjob effectively.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E additionalactivity A group discussion ofattitudes to politeness can usefully be linked to this topic to encourage students to think about their interactions with colleagues. For example, ask students to talk about their views of what it means to be polite and howimportant they consider it in different situations. They can malce a list of similarities and differences in perceptions of politeness between cultures. They can think about verbal responses, body language / gestures, and general behaviour.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "El ldditional activity Ask students to write sentences of their own using the nouns and one ofthe adjectives not used inthe sentences in 2: working, effective, moral, public,social, community, joint. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "At the end of Vocabulary,ask students to close their books and recap. Say an adjective and ask students to su pply the noun,e.g.team - spirit, practicol - support. Alternatively, give the nou n and ask students to tel I you at least one su itable adjective. Students could also do this in oairs. * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Write the example given here on the board ifstudents have difficulty getting started in l. Working in a team 69 — Culture proiect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do I and 2, then get themto form new pairs for L Encourage them to develop the conversation as much as they can. Make the aim either to ask all the questions or to develop several fully.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Do 4 as a whole class, and allowthe students a chance to ask youthe questions. Vocabulary Teamwork",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do I and 2 on their oum or in pairs. They may offer other possible answers for l; you can explore what they mean by each suggestion to check their understanding. The important thing is for students to understand each of the adjectives and nouns surrounding teamwork and be able to use them correctly. For 2, the adjectives can be used more than once.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups to do 3. Ask them to think in particular about the elements of teamwork discussed so far, e.g. attitudes towards responsibility, co-operation, support, etc.",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_102.jpg",
-            "src": "images/oxf_p_102.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 11: Làm việc Nhóm Đa chuyên khoa (Working in a Team) (PDF tr.102)",
-            "pageRef": "PDF tr.102"
+            "type": "table",
+            "title": "7 Cụm từ Phối hợp Nhóm Chuẩn (Vocabulary Key)",
+            "headers": [
+              "Cụm từ (Collocation)",
+              "Nghĩa tiếng Việt & Ngữ cảnh sử dụng"
+            ],
+            "rows": [
+              [
+                "1. team spirit",
+                "Tinh thần đồng đội."
+              ],
+              [
+                "2. close cooperation / close partnership",
+                "Sự hợp tác chặt chẽ / quan hệ đối tác gắn bó."
+              ],
+              [
+                "3. multidisciplinary team (MDT)",
+                "Nhóm đa chuyên khoa (bác sĩ, điều dưỡng, KTV, dược sĩ...)."
+              ],
+              [
+                "4. key role",
+                "Vai trò then chốt."
+              ],
+              [
+                "5. collective responsibility",
+                "Trách nhiệm chung của cả tập thể."
+              ],
+              [
+                "6. practical support",
+                "Hỗ trợ thiết thực (cùng làm việc thực tế)."
+              ],
+              [
+                "Reading Key (Good Team Worker)",
+                "Hiểu thông tin nào cần chuyển đến đúng người nào; biết lắng nghe (heed), tôn trọng (respect) và đánh giá cao (appreciate) góc nhìn đồng nghiệp."
+              ]
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 11: Làm việc Nhóm Đa chuyên khoa (Working in a Team).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Chú trọng các tương tác nhỏ hằng ngày với điều dưỡng, kỹ thuật viên lấy máu và bác sĩ tuyến trên.",
+          "Thuộc 7 cụm từ phối hợp teamwork: team spirit, close cooperation, multidisciplinary team, key role, collective responsibility, practical support, close partnership.",
+          "Sử dụng small talk (thời tiết, hỏi thăm nhẹ nhàng) để tạo không khí làm việc cởi mở."
         ],
         "quiz": [
           {
-            "id": "lq_11_27_0",
-            "question": "Hoàn thành câu đề nghị giúp đỡ đồng nghiệp: 'Would you like me ____ the blood results from the lab?'",
+            "id": "u11_q1",
+            "question": "Theo Background Unit 11, nguyên nhân phổ biến gây trục trặc trong làm việc nhóm bệnh viện thường là gì?",
             "options": [
-              "chasing",
-              "chased",
-              "to chase",
-              "chase"
+              "Thiếu máy chụp MRI",
+              "Khác biệt bằng cấp",
+              "Những trao đổi nhỏ thiếu tinh tế hằng ngày (như cách ngắt lời, nhờ vả hoặc gọi điện cho đồng nghiệp)",
+              "Làm việc quá ít giờ"
             ],
             "correctIndex": 2,
-            "explanation": "Cấu trúc chuẩn là 'Would you like me + to-V?'."
+            "explanation": "Sách nêu: 'it is less often the big issues that cause problems within teams, but the small exchanges with another health professional.'"
           },
           {
-            "id": "lq_11_27_1",
-            "question": "Khi bệnh nhân sau đột quỵ có dấu hiệu sặc khi uống nước (nguy cơ rối loạn nuốt), cần hội chẩn thành viên MDT nào?",
+            "id": "u11_q2",
+            "question": "Cụm từ 'multidisciplinary team' viết tắt là MDT có nghĩa là gì?",
             "options": [
-              "Bác sĩ nhãn khoa",
-              "Kỹ thuật viên X-quang",
-              "Dược sĩ cộng đồng",
-              "Chuyên viên Ngôn ngữ trị liệu (Speech and Language Therapist - SLT)"
+              "Đội ngũ chỉ gồm các bác sĩ phẫu thuật",
+              "Phòng hành chính bệnh viện",
+              "Nhóm sinh viên thực tập",
+              "Nhóm đa chuyên khoa gồm nhiều nhân viên y tế khác nhau cùng phối hợp chăm sóc người bệnh"
             ],
             "correctIndex": 3,
-            "explanation": "SLT chuyên đánh giá cơ chế nuốt (dysphagia) và phục hồi khả năng giao tiếp ngôn ngữ."
+            "explanation": "Multidisciplinary team = nhóm đa chuyên khoa."
           },
           {
-            "id": "lq_11_27_2",
-            "question": "Trong nhóm đa chuyên khoa (MDT), chuyên viên 'Occupational Therapist (OT)' đảm nhận vai trò chính nào?",
+            "id": "u11_q3",
+            "question": "Trong phần Reading Unit 11, đặc điểm quan trọng của một người làm việc nhóm tốt là gì?",
             "options": [
-              "Hỗ trợ bệnh nhân phục hồi kỹ năng sinh hoạt hàng ngày và điều chỉnh dụng cụ/môi trường sống",
-              "Gây mê trong phòng mổ",
-              "Đọc phim cộng hưởng từ sọ não",
-              "Pha chế thuốc hóa trị"
+              "Hiểu rõ thông tin nào cần truyền đạt đến đúng người phụ trách",
+              "Tự làm mọi việc một mình",
+              "Không bao giờ hỏi ý kiến ai",
+              "Luôn đổ lỗi cho điều dưỡng"
             ],
             "correctIndex": 0,
-            "explanation": "OT (Hoạt động trị liệu) giúp người bệnh tự lập trong sinh hoạt thường nhật sau bệnh nặng hoặc chấn thương."
+            "explanation": "Reading Key 3: '(A good team worker) understands which piece of information needs to be conveyed to which particular person.'"
           }
         ]
       },
       {
         "id": "u11_s2",
-        "title": "Unit 11: Làm việc Nhóm Đa chuyên khoa (Working in a Team) — Bài 2",
-        "pageRange": "PDF tr.68–73",
+        "title": "11.2 Ngôn ngữ Lịch sự với Đồng nghiệp, Nhờ Hỗ trợ Gấp & Thái độ",
+        "pageRange": "PDF tr.70–73",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 11: Làm việc Nhóm Đa chuyên khoa (Working in a Team) — Bài 2",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "rule",
+            "title": "Cấu trúc Lịch sự khi Ngắt lời & Nhờ Đồng nghiệp (Language Spot)",
+            "text": "Khi đồng nghiệp đang bận, hãy mở đầu bằng sự đồng cảm/xin lỗi nhẹ: 'I can see you are busy, but...', 'I'm really sorry to disturb you, but...', 'Would you mind helping me with this?'. Khi gọi máy nhắn tin (bleep) bác sĩ cố vấn xuống xem ca nặng, trình bày ngắn gọn, rõ mức độ khẩn cấp."
           },
           {
-            "type": "paragraph",
-            "text": "Or | 1 team: key, multidisciplinary, close, working,effectir,e 2 cooperation: practical, public, community,team; social;joint, close, effective 3 spirit: public, community, team, working 4 role: practical, public, community,team, moral,social,joint, key, m ultidisci plinary, effective 5 responsi bi I ity: pu bl ic, com m u nity, tea m, moral, social, joi nl col lective, key, multid isci plinary 6 support: practical, public, communitlr,team, moral,social, m u ltid isci pl i na ry, effective 7 pa rtnersh i p: pu bl ic, socia l, joi nt, key, close, worki n g, effective 2 1 team spirit 2 Closecooperation 3 multidisciplinary team 4 key role 5 collective responsibi lity 6 practicalsupport 7 close partnership — Writing Describing an example of good practice",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Language Spot (Being Polite) Keys: 1 sorry to bother | 2 Excuse me / come and have | 3 Would you mind / closed | 4 I can see / writing | 5 Is it OK / clear | 6 Do you think / use. Urgent Blood Sample Speaking Key: 'Excuse me, I'm sorry to bother you, but would you mind helping me with this? We need an urgent blood sample. The child is in a critical condition. Could you send this priority form off with the sample? Thanks, any problems, just bleep me.'",
+            "vi": "Mẫu câu nhờ vả lịch sự nhưng rõ ràng khi có ca cấp cứu: xin lỗi vì làm phiền -> nêu rõ tính chất khẩn cấp ('We need an urgent blood sample. The child is in a critical condition') -> nhờ gửi kèm phiếu ưu tiên -> cảm ơn và dặn nhắn tin lại ('just bleep me') nếu có trục trặc.",
+            "highlights": [
+              "sorry to bother you",
+              "critical condition",
+              "priority form",
+              "bleep me"
+            ],
+            "vocab": [
+              {
+                "term": "bleep",
+                "ipa": "/bliːp/",
+                "meaning": "gọi qua máy nhắn tin nội bộ bệnh viện"
+              },
+              {
+                "term": "priority form",
+                "ipa": "/praɪˈɒrəti fɔːm/",
+                "meaning": "phiếu xét nghiệm ưu tiên / khẩn"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Students work on their own to do I and 2, then form pairs for 3.",
-            "highlights": []
+            "type": "table",
+            "title": "Tính từ Mô tả Thái độ & Hành vi Đồng nghiệp (Vocabulary Key)",
+            "headers": [
+              "Tính từ đồng nghĩa / Cặp đối chiếu",
+              "Nghĩa tiếng Việt"
+            ],
+            "rows": [
+              [
+                "1. offensive, rude",
+                "thô lỗ, hay xúc phạm người khác"
+              ],
+              [
+                "2. friendly, sociable",
+                "thân thiện, hòa đồng"
+              ],
+              [
+                "3. ambitious, determined",
+                "có hoài bão, quyết tâm"
+              ],
+              [
+                "4. abrupt, blunt",
+                "cộc lốc, thẳng thừng thiếu tế nhị"
+              ],
+              [
+                "5. thoughtful, kind",
+                "chu đáo, tử tế"
+              ],
+              [
+                "6. calm, carefree",
+                "bình tĩnh, điềm đạm"
+              ],
+              [
+                "7. cheerful, lively",
+                "vui vẻ, hoạt bát"
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "An example for I might be: 1 patient admitted to A&E from RTA --+ 2 ambulance crew briefed me (junior doctor) --+ 3 nurse checked vital signs --+ 4 I asked consultant's advice --' 5 surgeon performed emergency surgery... etc.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In 2 they should expand these notes into full sentences and try to build in the words relating to teamwork, e.g. A patient was admitted to Accident & Emergency from a Road Traffic Accident. The ambulance crew briefed me, a junior doctor, then handed over responsibility for the patient's care to me. I worked closely with the nurse while she checked the vital signs - this is a key partnership in caring for patients. I asked the consultant's advice and she was able to offer me practical and moral support... etc. 70 Unit 11",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ndditionalactivity Once students have done t, you can play the recording again and ask them to give their own responses before you do 2. You could do the same again before doing 3.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ndditionalactivity Put students in groups to create their own initial statements or requests matching the polite responses. Then get them to role-play some of the exchanges. Reading",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "r Put students in pairs to do I and 2. They then work on their own for 3. For",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "question 2, encourage students to think of the dynamics of working in a team. For question 4, ask them to consider what happens if one person is acting on their own and what the consequences are for the patient and for colleagues. Does it put pressure on other people?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O'r 2 'l demonstrate 2 outcome 3 perspective 4 appreciate 5 respect 6 heed 7 shape | 1 (Agood team worker) understandswhich pieceof information needs to be conveyed to which particular person. listening I Appropriate responses",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "o O Students listenanddoI and2 ontheirown.Theycando3 and4inpairs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "OF | 1 Asking a colleague for help / interrupting a colleague's work 2 Askingto borrowa pen 3 Apologizing 4 Asking a colleaguetotake blood / interruptinga colleague'swork 5 Checking how someone isfeelingand whetherthey need help 6 Sympathizing / offering help 7 Apologizing / conveying important information 2lb 2a fa 4b 5a 6a 7b I Possible answers 1 Thankyou. /That's really kind of you. 2 Thankyou. /That's really kind of you. 3 Thanks for being so understanding. 4 That would be great. lThat's fine. 5 | hope it stays that way. 5 Not at all./ My pleasure. 7 Thankyou. I Possible answers 1 That's OK, No problem. 2 Actually, I haven't, but it's OK.Thankyou. 3 lam sorry.lwas genuinely held up. 4 | am sorry to ask when you're busy. 5 Oh, sorry to hear that. 6 OK, no problem. 7 Oh l'm really sorry. Shall I call ...?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E ndditionalactivity Students work in pairs and choose a pain relating to one area of the diagram. Their partner takes a history to find out what the problem is and makes a diagnosis. tr Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Allow students to exolore the value of doing other jobs like Dr Noori or doing volunteer work for their own personal — develooment. Working in a team 71 — language spot Being polite",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* Readthe introduction as a class. Students can do l-3 ontheir own or in pairs. For 4, ask them to work separately to underline the important words in each of their statements, and to think of brief polite responses that might be appropriate for each. They then take turns reading their statements aloudto each other. They canthen swap over and read each other's statements, and say the brief responses they thought of for each.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O-r l1a 2b 3a 4b 5a 6a 7a 2 1 sorryto/bother 2 Excuse me / come and have 3 Would you mind / closed 4 | can see / writing 5 ls it OK / clear 6 Doyou think / use t 1 cord — 2 cord I bore 4 borc 5e 6 b,c,or d — Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups to do 1. They find a partner from a different group for 2 and 3. Set time limits:10-15 minutes for preparation in l, 5 minutes for each doctor in 2 and 3. At the end, allow for general discussion ofthe exercise and more open general feedback. Students may want to repeat the exercise; if you have time, allow them to do so to practise and improve. If you have access to telephones, you can use them to add authenticity to the exerclse. It's my job",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students discuss I with a partner before they read the text and do 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or 2 1 Afghanistan 2 information on Health and Safety guidelines, order of draw bottle additives, infection control, labelling and documentation, practising in an out-patient setting and on the wards, assessmenton obtaininga minimum of 50 bloods,good communication skills 3 DariorPushto 4 driving a car, changing gears 5 You need to react quickly and politely, and get on with colleagues, or the iob is unbearable. 72 Unit 11",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E Additionalactivity EIicit other adjectives to describe behaviour. This can be done as a wholeclass, group, or pairwork activity. Allow students to use dictionaries. You could turn it into a competition between groups, with a time limit to see who can make the longest list. Then make sentences together using the examples students have come up with. Vocabulary — Describing attitude and behaviour",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* Put students in pairs to do 1-3. Encourage them to use the Useful phrases given in 3. You can then do 4 as a whole class. Or | 1 offensive,rude",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 friendly, sociable 3 ambitious, determined 4 abrupt,blunt 5 thoughtful, kind 6 calm,carefree 7 cheerful,lively I There can be a variety of cultural, professional, and personal reasons. The concept of talking about both positive and negative qualities may be unusual in some cultures. Speaking — Put students in pairs to do I and 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask them to work with a different partner for 3. At the end of each roleplay, ask students to give each other feedback based on the agreed criteria, allowing each student to assess his/her own performance first. Or I Possible answers",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 Excuse me, l'm sorryto botheryou, but... I'm sorry for interruptingyou, but ... 2 ... would you mind helping me with this? ... could you do this for me when you get a minute? 3 We need an urgent blood sample. The child is in a critical condition. 4 Could you send this priorityform off with the sample? Here's a priority form; it will need to go offwith the sample. 5 Thankyou. lfthereare anyproblems,canyou bleep me? Thanks. Any problems,just bleep me. listening 2 Asking a senior colleague for help",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "C) Students listen and do l, then compare with a partner for 2. Students should work with a different partner for 3 and take turns as consultant and doctor, role-playing the phone call from their notes.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O? | 1 I'm really sorryto disturbyou, but... 2 Thatl perfectly OK. 3 Could you possibly come and see her?",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Listening 2 (Asking a Senior Colleague for Help) Key: 1 'I'm really sorry to disturb you, but...' | 2 'That's perfectly OK.' | 3 'Could you possibly come and see her?'",
+            "vi": "Đáp án gọi điện nhờ bác sĩ cấp trên (Consultant): 'Em rất xin lỗi đã làm phiền anh/chị, nhưng...' -> 'Không sao đâu' -> 'Anh/chị có thể xuống khám cho bệnh nhân nữ này giúp em được không ạ?'.",
+            "highlights": [
+              "sorry to disturb",
+              "Could you possibly"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 11: Làm việc Nhóm Đa chuyên khoa (Working in a Team).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Dùng đúng mẫu câu lịch sự khi ngắt lời: 'I can see you are busy, but...', 'Would you mind...', 'Do you think I could possibly...'.",
+          "Truyền đạt rõ mức độ khẩn cấp ('critical condition', 'urgent blood sample', 'priority form') và để lại thông tin liên lạc ('bleep me').",
+          "Phân biệt các cặp tính từ mô tả hành vi tích cực và tiêu cực (thoughtful vs abrupt/blunt)."
         ],
         "quiz": [
           {
-            "id": "lq_11_28_0",
-            "question": "Trong nhóm đa chuyên khoa (MDT), chuyên viên 'Occupational Therapist (OT)' đảm nhận vai trò chính nào?",
+            "id": "u11_q4",
+            "question": "Khi bạn cần nhờ đồng nghiệp đóng giúp cửa sổ hoặc giúp một việc nhỏ, câu nào sau đây đúng ngữ pháp và lịch sự nhất?",
             "options": [
-              "Hỗ trợ bệnh nhân phục hồi kỹ năng sinh hoạt hàng ngày và điều chỉnh dụng cụ/môi trường sống",
-              "Gây mê trong phòng mổ",
-              "Đọc phim cộng hưởng từ sọ não",
-              "Pha chế thuốc hóa trị"
-            ],
-            "correctIndex": 0,
-            "explanation": "OT (Hoạt động trị liệu) giúp người bệnh tự lập trong sinh hoạt thường nhật sau bệnh nặng hoặc chấn thương."
-          },
-          {
-            "id": "lq_11_28_1",
-            "question": "Khi cần ngắt lời bác sĩ trưởng khoa đang trao đổi để báo cáo một ca bệnh nhân trở nặng, câu mở đầu nào chuẩn mực nhất?",
-            "options": [
-              "Stop talking and listen to me!",
-              "Excuse me, I'm sorry to bother you, but could you review Bed 4 urgently?",
-              "Hey, come here right now.",
-              "I don't care what you're doing, Bed 4 is sick."
+              "Close the window now.",
+              "Would you mind closing the window for me?",
+              "Would you mind to close the window?",
+              "You must close it."
             ],
             "correctIndex": 1,
-            "explanation": "'Excuse me, I'm sorry to bother you, but...' vừa lịch sự vừa truyền đạt tính khẩn cấp rõ ràng."
+            "explanation": "Cấu trúc chuẩn là 'Would you mind + V-ing...?'"
           },
           {
-            "id": "lq_11_28_2",
-            "question": "Hoàn thành câu đề nghị giúp đỡ đồng nghiệp: 'Would you like me ____ the blood results from the lab?'",
+            "id": "u11_q5",
+            "question": "Trong bệnh viện Anh, động từ 'bleep me' có nghĩa là gì?",
             "options": [
-              "chasing",
-              "chased",
-              "to chase",
-              "chase"
+              "Xóa tên tôi khỏi danh sách",
+              "Kê đơn thuốc cho tôi",
+              "Nhắn tin / gọi tôi qua máy nhắn tin nội bộ bệnh viện",
+              "Chụp X-quang khẩn"
             ],
             "correctIndex": 2,
-            "explanation": "Cấu trúc chuẩn là 'Would you like me + to-V?'."
+            "explanation": "Bleep = gọi qua máy nhắn tin (pager/bleep) của bác sĩ trực."
+          },
+          {
+            "id": "u11_q6",
+            "question": "Cặp tính từ 'abrupt, blunt' dùng để mô tả phong cách giao tiếp như thế nào?",
+            "options": [
+              "Chu đáo và ân cần",
+              "Bình tĩnh và kiên nhẫn",
+              "Vui vẻ và hoạt bát",
+              "Cộc lốc, thẳng thừng thiếu tế nhị"
+            ],
+            "correctIndex": 3,
+            "explanation": "Vocabulary Key 4: abrupt, blunt = cộc lốc, nói thẳng thiếu mềm mỏng."
+          }
+        ]
+      },
+      {
+        "id": "u11_s3",
+        "title": "11.3 Trải nghiệm Nghề nghiệp (Dr Noori), Phản hồi & Phỏng vấn Nhóm",
+        "pageRange": "PDF tr.71–74",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "tip",
+            "title": "Giá trị của Công việc Tình nguyện & Kỹ năng Phỏng vấn Tuyển dụng",
+            "text": "Kinh nghiệm làm việc ngoài chuyên môn (như kỹ thuật viên lấy máu, tình nguyện viên) rèn luyện phản xạ giao tiếp nhanh, lịch sự và khả năng hòa nhập nhóm. Trong phỏng vấn hội đồng (interview panel), câu trả lời cần có tổ chức, đúng trọng tâm và trung thực."
+          },
+          {
+            "type": "bilingual",
+            "en": "It's my job (Dr Noori — Phlebotomist) Key: 1 Country of origin: Afghanistan. 2 Training covered: Health & Safety guidelines, order of draw bottle additives, infection control, labelling and documentation, practising in out-patients/wards, minimum of 50 bloods, communication skills. 3 Languages: Dari or Pushto. 4 Analogy: driving a car / changing gears. 5 Key lesson: react quickly and politely, and get on with colleagues.",
+            "vi": "Câu chuyện của BS Noori khi làm KTV lấy máu: được đào tạo bài bản từ an toàn sinh học, thứ tự ống nghiệm (order of draw), kiểm soát nhiễm khuẩn, dán nhãn đến tối thiểu 50 ca lấy máu. Anh ví việc thích ứng giao tiếp với đồng nghiệp như 'lái xe và chuyển số linh hoạt'.",
+            "highlights": [
+              "order of draw",
+              "infection control",
+              "get on with colleagues"
+            ]
+          },
+          {
+            "type": "bilingual",
+            "en": "Writing Key (Good Practice Example): Use teamwork vocabulary to structure a clinical sequence: 'A patient was admitted to A&E from an RTA. The ambulance crew briefed me, then handed over responsibility. I worked closely with the nurse while she checked vital signs — a key partnership. I asked the consultant's advice and she offered practical and moral support.'",
+            "vi": "Mẫu viết kể lại một ca phối hợp nhóm tốt (Writing Key): kết hợp chuỗi sự kiện cấp cứu (nhân viên xe cứu thương bàn giao -> bác sĩ trẻ tiếp nhận -> phối hợp chặt chẽ với điều dưỡng đo sinh hiệu -> xin ý kiến bác sĩ cố vấn) bằng các từ khóa teamwork.",
+            "highlights": [
+              "handed over responsibility",
+              "practical and moral support"
+            ]
+          }
+        ],
+        "summary": [
+          "Ghi nhận giá trị của các công việc hỗ trợ lâm sàng (như phlebotomy) trong việc rèn kỹ năng giao tiếp và kiểm soát nhiễm khuẩn.",
+          "Viết đoạn văn mô tả ca phối hợp nhóm tốt sử dụng đúng thuật ngữ bàn giao (hand over) và hỗ trợ (practical/moral support).",
+          "Chuẩn bị 3 tiêu chí đánh giá khi thi phỏng vấn tuyển dụng: bố cục (organization), đúng trọng tâm (relevance) và trôi chảy (fluency)."
+        ],
+        "quiz": [
+          {
+            "id": "u11_q7",
+            "question": "Trong phần It's my job, BS Noori phải hoàn thành tối thiểu bao nhiêu ca lấy máu đánh giá trước khi được công nhận?",
+            "options": [
+              "50 ca",
+              "25 ca",
+              "10 ca",
+              "100 ca"
+            ],
+            "correctIndex": 0,
+            "explanation": "It's my job Key 2: 'assessment on obtaining a minimum of 50 bloods'."
+          },
+          {
+            "id": "u11_q8",
+            "question": "Thuật ngữ 'order of draw' trong công việc lấy máu xét nghiệm đề cập đến điều gì?",
+            "options": [
+              "Thứ tự gọi bệnh nhân vào phòng",
+              "Thứ tự lấy máu vào các ống nghiệm có chất phụ gia khác nhau để tránh nhiễm chéo",
+              "Thứ tự rút kim ra khỏi tay",
+              "Thứ tự trực đêm của bác sĩ"
+            ],
+            "correctIndex": 1,
+            "explanation": "'Order of draw bottle additives' là quy chuẩn thứ tự ống lấy máu để đảm bảo kết quả xét nghiệm chính xác."
+          },
+          {
+            "id": "u11_q9",
+            "question": "Trong đoạn văn mẫu kể về ca phối hợp nhóm tốt tại A&E, cụm từ 'handed over responsibility' nghĩa là gì?",
+            "options": [
+              "Từ chối nhận bệnh nhân",
+              "Ký giấy xuất viện",
+              "Bàn giao trách nhiệm chăm sóc bệnh nhân",
+              "Đưa thuốc cho bệnh nhân"
+            ],
+            "correctIndex": 2,
+            "explanation": "Hand over = bàn giao ca bệnh / trách nhiệm điều trị giữa các kíp."
           }
         ]
       }
@@ -5730,3100 +4119,1272 @@ window.BOOK_CHAPTERS = [
   {
     "id": "12",
     "partTitle": "Phần I — Giảng dạy, Thực hành & Giao tiếp Lâm sàng (Units 1–12)",
-    "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys)",
-    "pageRange": "PDF tr.74–113",
+    "title": "Unit 12: Đa dạng Văn hóa trong Y tế (Diversity at Work)",
+    "pageRange": "PDF tr.75–80",
     "sections": [
       {
         "id": "u12_s1",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Kiến thức & Thực hành",
-        "pageRange": "PDF tr.74–113",
+        "title": "12.1 Nhận thức Đa dạng Văn hóa & Tránh Nhận xét Thiếu Tế nhị",
+        "pageRange": "PDF tr.75–77",
         "blocks": [
           {
             "type": "callout",
             "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Kiến thức & Thực hành",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "title": "Không Giả định (No Assumptions) & Tôn trọng Cá nhân — Unit 12",
+            "text": "Trong môi trường y tế đa văn hóa, đừng bao giờ mặc định danh xưng (gọi nhầm 'Mrs' cho bà mẹ đơn thân hay 'Miss' cho nữ bác sĩ 'Dr'), thói quen ăn uống (khuyên ăn thịt/kiêng thịt mà không hỏi tôn giáo), hay năng lực của người khuyết tật. Châm ngôn đền Delphi: 'Know yourself' — hiểu bản thân để thấu hiểu người khác."
           },
           {
-            "type": "paragraph",
-            "text": "Speaking — Checklist, Key wordr — Working in a team 73",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Age, gender, race, religion, nationality, professional status, marital status, education, and language ability can all lead to stereotyping and assumptions which cause offence. Never assume a female patient with a newborn is 'Mrs' — she may not be married, or she may be 'Dr'!",
+            "vi": "Tuổi tác, giới tính, chủng tộc, tôn giáo, quốc tịch, vị thế nghề nghiệp, tình trạng hôn nhân, học vấn và ngôn ngữ đều có thể dẫn đến định kiến (stereotyping) gây tổn thương. Đừng mặc định phụ nữ mới sinh là 'Mrs', hoặc bỏ qua chức danh 'Dr' của họ.",
+            "highlights": [
+              "stereotyping",
+              "assumptions",
+              "cause offence"
+            ],
+            "vocab": [
+              {
+                "term": "stereotyping",
+                "ipa": "/ˈsteriətaɪpɪŋ/",
+                "meaning": "rập khuôn, định kiến"
+              },
+              {
+                "term": "teetotal",
+                "ipa": "/ˌtiːˈtəʊtl/",
+                "meaning": "kiêng rượu hoàn toàn"
+              }
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "* Put students in groups to do F3. Encourage them to use the tJsefuI phrases where possible. Set a time limit (suggest 15 minutes) for preparation in I and 2. Ask students to decide on two or three criteria to help them judge the interviewee's performance. Suggested criteria might be organization, relevance, and fluency. They can use the Speaking checklist onp.12O.",
-            "highlights": []
+            "type": "table",
+            "title": "Chuyển đổi Câu nói Thiếu Tế nhị thành Câu hỏi Khéo léo (Listening & Patient Care Keys)",
+            "headers": [
+              "Tình huống dễ gây hiểu lầm",
+              "Cách hỏi khéo léo, tôn trọng (Tactful alternative)"
+            ],
+            "rows": [
+              [
+                "Hỏi về uống rượu",
+                "Can I ask if you drink at all? (thay vì khuyên bỏ rượu ngay khi họ vốn kiêng rượu)."
+              ],
+              [
+                "Hỏi về chế độ ăn kiêng / tôn giáo",
+                "Do you eat meat products, or do you have a special diet?"
+              ],
+              [
+                "Xác nhận tên và danh xưng",
+                "How shall I call you, Miss or Ms? / What is your preferred title? / Have I got your right name here?"
+              ],
+              [
+                "Lịch hẹn trùng ngày lễ tôn giáo",
+                "Are there any days of the week you can't come? / Are there any festivals you need to observe?"
+              ],
+              [
+                "Thuốc có thành phần kiêng kỵ",
+                "Are there any medicines you can't take for any reason?"
+              ],
+              [
+                "Nói với người đau đẻ/trải nghiệm riêng",
+                "It's not easy to go through this (thay vì nam bác sĩ nói 'Tôi hiểu rõ cơn đau đẻ của chị')."
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "The role-play can be done in pairs or in threes as panels of two interviewers and one interviewee. Set a time limit of 7-10 minutes maximum for each candidate. Ask the interviewers to take notes as they interview and give feedback as per the criteria on th efi Speaking checklist. Allow each student to have a turn. At the end, give general feedback and allow class discussion. If you havetime,youcould offeryourself to be interviewedwiththe whole class as the panel.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "r See suggestions on p.5. Go through the list of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks. 74 Unit 12 — Background",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "In a multicultural society like the United Kingdom, students' awareness of the cultural background of their colleagues and patients is crucial for them to be able to function weil at all levels of primary and secondary health care. With the increasing movement around the world of people in general, and of professionals such as doctors and nurses in particular, more and more societies, systems, and institutions of health provision like hospitals have a culturally diverse workforce and patient body. With this comes a need for other people to understand your students'backgrounds and beliefs, and equally for your students to understand the people who they are working with and for.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "For your students, awareness takes the form of understanding everyone they meet as indlviduals, who may have very different cultural and religious backgrounds or belief systems. These may have an impact on the way that patients behave, and the way that they expect your students to behave. The same applies in dealing with colleagues.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Just being aware of the differences is not enough - but it is a start. But which differences do they need to be aware of? Age, gender, race, religion, nationality, professionai status, marital status, and level of education and language — Check up — x Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to bring in pictures that theythink reflectthe culture of theirown countries.They could bring in a selection relating to the themes in Check up.Students could prepare the selection as group ho m ework a nd t hen s how t heir p ictu res to the class as a five-minute presentation. Alternatively,you could link these presentations t ol of Reading on p.108 ofthe Student's Book.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "ability are all areas in which differences can ieadto stereotyping and making assumptions which can cause offence. It is important to rememberthat what may seem smali or insignificant to one person may have enormous importance to another, so it is crucial not to make — 2 q<r lmntrnn <",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "If we take something like names and titles, we can see how offence can be caused and create tension or a breakdown in communication. For example, one of your students may address a female patient with a newborn child as'Mrs'assuming she is married when infact she is not. To retrieve the situation, they may address her as'Ms', oniy to be told that she is not a 'Ms' nor a 'Miss'but in fact a'Dr'!",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "This unit will help your students in the important task of getting to know and understand the different beliefs and cultural backgrounds oftheir patients and colleagues. Being aware of other people andtheir cultures is essential in medicine. It helps health professionals to be sympathetic and empathetic. But above all, students should bear in mind the inscription on the temple of Apollo at Delphi: know yourself. Ultimately, to understand oneself is to understand other humans as well.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Useful referencet Oxford Handbook of General Practice, 2nd edition, Simon et ai. * Put students in groups to do l-4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O; I The pictures represent clothing, religion,festivals, language, and food. 3 Possibleanswer: lt is imoortanttotreat oatientswithin the context of their beliefs because it is possibleto offend them or provide unsuitable treatment options by,for example, making suggestions about food they should eat,which the patient may not be allowed for religious reasons- 4 Possible answers Increased migration has many causes -flexible international job ma rkets a nd more afforda ble travel, for exam ple. I nternational",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "understanding and co-operation are now more desirable than ever as the world'becomes a smaller olace'and different cultures mix and live alongside each other. lt is possiblefor us totryto understand each other more as a result although it can require will and effort to resoect others'beliefs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "El additionalactivity Students take turns saying the statements in the Iistening scrrpt on p.138 of the Student's Book, and saying the responses from 2. You could then play the sentences in the recording one at a time and ask students to give their own response. rc Tip — Teetotal = does not drink alcohol — Diversity at work 75 — Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* Put students in groups to discuss the behaviours in I before they choose the most annoying ones. They can do 2 in pairs, then come together as a class for 3.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "listening Avoiding and responding to tactless comments",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do I in pairs, groups, or as a whole class. Ask them to do 2 with a partner.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O Students listen and do 3 on their own. They can do 4 in groups or as a whole class.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O; I This poster was used to encourage respect and raise awareness about diversity issues like age and gender. 2 a a doctor recommending that a patient either should stop eating meat or should eat more meat b somebody expecting someone of either sex to be married,",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "perhaps addressing a single mother lfemale as Mrs c somebody getting someone's name and title wrong d somebody mistaking a consultantfora patient e a doctor recommending a patient to cut down or give up drinking, or asking how much he / she drinks f somebody assumingthat because someone has a disabilitythat they are not a capable person g someone expressing empathy (e.g. I can understand whatyou're feeling), but not being in a position to do so,for example a male doctortalking to a woman about labour pains h somebody asking someone to do something on a day of worship 3le 2a 3c 4h 5b 6f 7g 8d I Possible answers",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I Can I ask if you drink at all? 2 Doyou eat meat products? Or doyou have a special diet? 3 Have I got your right name here? (Show it written down.) 4 Are there any days of the weekyou can't come? 5 Congratulations on your new baby. 6 Can I ask if you are working or unemployed? 7 lt's not easy to go through this. 8 Excuse me,areyou byany chance [patient's name]? Patient cale",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do I and 2. Encourage them to use the Useful phrases and to develop the conversation as tactfully as possible.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Or t Possible answers 1 Can you tell me who lives with you at home? 2 What about your parents? Are they still alive? 3 How shall I callyou, Miss or Ms? / What is your preferred titleT 4 ls your family name from Africa? 5 | knowyour husband is in a wheelchair, but is he able to work? 6 Arethere anyfestivals or celebrationsthatyou need toobserve? 7 Are there any medicinesyou can't take for any reason? 75 Unit 12 — * Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "You can linklwith the mini-presentations suggested inthetipfor Check up.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "E Additionalactivity When you have finished Vocabulary,geI students to produce the related nouns and adjectives from the verbs. Then ask them in groups to make their ow-n sentences using the words as adjectives, nouns, or verbs. Then can then share them wlth the class and transform them, e.g. from verbs to nouns. Reading",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* Students do I on their own, then form pairs for 2. They can remain in their pairs for 3 or come together as a whole class. O'r 2l respect 3 mainly 2 should not be 4 Some — 5 come too close 6 Some — Proiect",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do l. They then research the names for 2 on their or,rrn.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O? | 1 Misspelling and mispronunciation of names sounds as if the speaker can't be bothered to learn a name properly. lt can be interpreted as a lack of respect. 4 Yes. Some senior colleagues may like to keep a professional distance and prefer to have their title, e.g. Mr, Dr, Professor, used with their name, especially if they do not knowyou welloryou are meeting them for the first time. 5 Students'own answerstothefirst question. In the UK,it is not polite to call people by their surname a lone, except in certain professionalcircles. Vocabulary Awareness of feelings",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students can do l-4 on their own, then form pairs for 5. e; | 1 value — 4 respect 5 regret 6 discriminate — 7 criticize 8 upset — 2 ignore 3 offend — avps r wzotu — p li z v — oh j tq valu e dx — r t w — i g — 5 p — sy — gotv — o — f — n — kmzf — e — w5 — p — f — o — hezx — cl — c — zs — b n q — e dv yeq k -i-?l a — n — of — d z Gp iscriminat — rx — k",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "criticized 4 offend discriminated 5 upset 7 valuable 8 regrets/regretted ignored 6 respect He felt that they were being unjustly critical when he thought he should be praised. No applicants should suffer discrimination because of their background. They were completely ignorant of my sensibilities when drawing upthe rota. He didn't mean to be offensive to the patient by calling her Mrs. What the doctor said was really upsetting to the patient.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "El ldditional activity Ask students to write on strips of paper sentences someone might say. Then dictate them to the class for them to write as reported speech.",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_104.jpg",
-            "src": "images/oxf_p_104.jpg",
-            "caption": "Phiếu bài tập giao tiếp / ngữ pháp thực hành gốc — Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) (PDF tr.104)",
-            "pageRef": "PDF tr.104"
+            "type": "bilingual",
+            "en": "Reading & Project Keys (Cultural Space & Names): 1 respect | 2 should not be | 3 mainly | 4 Some | 5 come too close | 6 Some. Misspelling or mispronouncing a patient's name sounds as if the speaker can't be bothered to learn it properly and can be interpreted as a lack of respect.",
+            "vi": "Không gian giao tiếp và Tên riêng: đứng quá sát có thể gây khó chịu ở một số nền văn hóa; viết sai hoặc phát âm sai tên bệnh nhân dễ bị hiểu là thiếu tôn trọng. Nên hỏi cách đọc đúng và ghi chú lại.",
+            "highlights": [
+              "lack of respect",
+              "come too close",
+              "mispronunciation"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Tránh định kiến (stereotyping) về hôn nhân, giới tính, chức danh, tôn giáo và người khuyết tật.",
+          "Dùng câu hỏi mở khéo léo ('What is your preferred title?', 'Do you have a special diet?') để tôn trọng niềm tin của người bệnh.",
+          "Chú ý viết và phát âm đúng tên riêng của bệnh nhân và đồng nghiệp như một biểu hiện của sự tôn trọng."
         ],
         "quiz": [
           {
-            "id": "lq_12_29_0",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
+            "id": "u12_q1",
+            "question": "Khi không chắc bệnh nhân nữ muốn được xưng hô thế nào, cách hỏi nào lịch sự và tôn trọng nhất?",
             "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
-            ],
-            "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
-          },
-          {
-            "id": "lq_12_29_1",
-            "question": "Vì sao việc phát âm và viết đúng tên bệnh nhân lại quan trọng trong môi trường đa văn hóa?",
-            "options": [
-              "Chỉ để trang trí bìa hồ sơ",
-              "Không có ý nghĩa gì về giao tiếp",
-              "Để giảm chi phí xét nghiệm máu",
-              "Thể hiện sự tôn trọng cá nhân, tránh gây căng thẳng và ngăn ngừa nhầm lẫn danh tính"
+              "I will just call you Mrs.",
+              "Give me your first name only.",
+              "Are you married or single?",
+              "What is your preferred title? / How shall I address you?"
             ],
             "correctIndex": 3,
-            "explanation": "Sai tên hoặc phát âm cẩu thả dễ khiến bệnh nhân cảm thấy bị coi thường và tiềm ẩn nguy cơ sai sót nhận diện người bệnh."
+            "explanation": "Patient Care Key: 'How shall I call you, Miss or Ms? / What is your preferred title?'"
           },
           {
-            "id": "lq_12_29_2",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
+            "id": "u12_q2",
+            "question": "Vì sao nam bác sĩ không nên nói với sản phụ đang chuyển dạ câu 'I understand exactly how painful labour feels'?",
             "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
+              "Vì bản thân bác sĩ nam không thể trực tiếp trải qua cơn đau chuyển dạ nên dễ bị xem là thiếu chân thành",
+              "Vì câu đó sai ngữ pháp",
+              "Vì sản phụ không nghe thấy",
+              "Vì làm chậm cuộc sinh"
             ],
             "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
+            "explanation": "Listening Key 2g: dùng 'It's not easy to go through this' thay vì khẳng định mình hiểu cảm giác chưa từng trải qua."
+          },
+          {
+            "id": "u12_q3",
+            "question": "Theo Project Key Unit 12, việc phát âm hoặc viết sai tên bệnh nhân thường gây ấn tượng gì?",
+            "options": [
+              "Tạo không khí vui vẻ",
+              "Dễ bị hiểu là thiếu tôn trọng và không bận tâm tìm hiểu đúng về họ",
+              "Giúp tiết kiệm thời gian",
+              "Không có ảnh hưởng gì"
+            ],
+            "correctIndex": 1,
+            "explanation": "Project Key: 'it can be interpreted as a lack of respect.'"
           }
         ]
       },
       {
         "id": "u12_s2",
-        "title": "Phần II — Hoạt động Giao tiếp & Đề kiểm tra Ngữ pháp (Units 1–12)",
-        "pageRange": "PDF tr.74–113",
+        "title": "12.2 Từ vựng Cảm xúc – Tôn trọng, Câu Tường thuật (Reported Speech) & Ngắt nhịp",
+        "pageRange": "PDF tr.77–79",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Phần II — Hoạt động Giao tiếp & Đề kiểm tra Ngữ pháp (Units 1–12)",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "variant": "rule",
+            "title": "Quy tắc Lùi thì trong Câu Tường thuật (Reported Speech)",
+            "text": "Khi thuật lại lời nói của bệnh nhân hoặc đồng nghiệp trong hồ sơ/báo cáo (Unit 12 Language Spot), lùi thì động từ (Present -> Past, Past/Present Perfect -> Past Perfect, can -> could, will -> would), đổi đại từ và trạng từ thời gian (today -> that day, tomorrow -> the next day, yesterday -> the day before)."
           },
           {
-            "type": "paragraph",
-            "text": "El ndditional activity Put students in pairs. Using reported speech, get them to relate a short conversation between two doctors or a doctor and patient. Use one of the listening scrrpts at the back ofthe Student's Book for ideas if necessarv. * Tip",
-            "highlights": []
+            "type": "table",
+            "title": "8 Động từ & Danh từ/Tính từ về Cảm xúc & Đãi ngộ (Vocabulary Key)",
+            "headers": [
+              "Động từ",
+              "Tính từ / Danh từ liên quan",
+              "Nghĩa tiếng Việt"
+            ],
+            "rows": [
+              [
+                "value",
+                "valuable / invaluable",
+                "trân trọng / vô giá (all members play an invaluable role)"
+              ],
+              [
+                "ignore",
+                "ignorant (of)",
+                "phớt lờ / thiếu hiểu biết, vô tâm"
+              ],
+              [
+                "offend",
+                "offensive",
+                "xúc phạm / gây phật lòng"
+              ],
+              [
+                "respect",
+                "respectful",
+                "tôn trọng"
+              ],
+              [
+                "regret",
+                "regretful",
+                "hối tiếc"
+              ],
+              [
+                "discriminate (against)",
+                "discrimination",
+                "phân biệt đối xử"
+              ],
+              [
+                "criticize",
+                "critical",
+                "chỉ trích / phê bình"
+              ],
+              [
+                "upset",
+                "upsetting",
+                "làm buồn lòng / gây tổn thương"
+              ]
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "Cet students to practise breathing during sentences in a role-play,e.g.students can simply greet a patient and introduce themselves, but without racing through the i ntrod uction. Diversitv at work 77",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Language Spot (Reported Speech) Key: 1 Nurse Burnes said Mr Jones had just telephoned to say he couldn't come. 2 The nurse asked Mrs Hall if it was OK to call her by her first name. 3 Dr Ono asked Ahmed to tell him how it was done in his home country. 4 Dr Sind advised the patient to give up eating red meat. 5 The nurse asked what his patient number was. 6 Mrs Taylor said she had left her appointment card at home.",
+            "vi": "Đáp án Câu Tường thuật (Reported Speech): dùng 'asked ... if/whether' cho câu hỏi Yes/No, giữ từ hỏi với câu hỏi Wh- (không đảo ngữ: 'asked what his patient number was'), và dùng 'asked/advised + O + to V' cho lời đề nghị/khuyên bảo.",
+            "highlights": [
+              "had just telephoned",
+              "if it was OK",
+              "advised the patient to"
+            ]
           },
           {
-            "type": "paragraph",
-            "text": "6 He respected patients and colleagues alike. 7 All members of the medicalteam playan invaluable role. 8 He felt / was regretful that he didn't check the patient's name before the consu ltation. 4 Possible questions Haveyou ever innocentlycriticized / offended / upset / ignored / discriminated against a colleague? language ipot Repo*ed speech",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Read the introduction as a class. Then put students in pairs to do I and 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "O'r | 1 Nurse Burnes said (that) MrJones had just telephoned to say he",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "couldn't come for the afternoon clinic. 2 The nurse asked Mrs Hall if itwasOKtocall herbyherfirst name. 3 Dr Ono asked Ahmed totell him how it was done in his home country. 4 Dr Sind advised (the patient)to give up eating red meat like pork and beef. 5 The nurse asked what his patient number was. 6 MrsTaylor said that she had left herappointment card at home. 7 He said (that) he wasn't sure how to pronounce his I her name. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do the role-play. Encourage students to examine any assumptions they made during the role-play, for example about the patient's religion, age, or lifestyle, or any of the other things they discussed inSpeaking on p.106 of the Student's Book. Pronunciation — Saying long sentences",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "s Read the introduction as a class. Then put students in pairs to do l.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* O Stud\"r,ts iisten and check for 2 and remain intheir pairs to do 3. O? | Possible answers",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 Doyou think /that itwould bea good idea /todisplay posters / in allthe clinics? 2 He suggested going for weekends away / so that people I could get to know each other. 3 He asked what time / the clinic normally opened / in the afternoon. 4 The patient wanted to know / whether shewas ableto book an interpreter / for her appointment 5 DrWen denied takingtheequipment/outof theward / during the last shift. 6 | thinkyou said earlier /that one wayto promote diversity / is to hold lunchtime displays in the hospital / for patients and",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "medical staff. 7 He apologized for the misunderstan ding I and even bought me some flowers. 78 Unit 12",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "ll additionalactivity You can turn I into a debate or a much longer classroom activity. This fuller discussion can be done at the beginning or the end ofthe Speaking section. r* Tip",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The type of committee exercise in ! is often used in training and in assessmentforjob interviews. Speaking",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in groups of six (three pairs of two) to do these exercises. Encourage students to use the Uselul phrases where possible during the discussion in ! and 4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Set a time limit of 15-20 minutes for the discussion and then 10 minutes for feedback. Stick to the time limit and remind students of the time Ieft and the fact that they must have an outcome at the end. Get students to write down their recommendations and keep them for the following Writing exercise.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Although this is the first time students are likely to have done this type of exercise, they will have done plenty of pairwork and feedback exercises by now. You can ask them to talk to their respective partners individually to give feedback on their participation and then talk together as alarger group. If you have time, allow students to talk about their reactions to this exercise. Or I Possible recommendations — cultural displays / posters talks / workshops — positive discrimination job quotas",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "celebrating positive role models equal opportunity laws / regulations — Writing A response to a report",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students do I and 2 on their own, using the ideas fromSpeaking.They shouldtryto use as many of the phrases in 2 as possible. Theythen form pairs to do 3 and 4.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "If there is time, ask students to read each other's lettefs and check if they reflect what was said in the previous Speaking exercise. If you feel it is appropriate in your class, you could ask one student to read a letter aloud while the others listen and make notes of anything they want to discuss, including any discrepancies from the committee discussion. Patient Gare — Speaking — Checklist, Key words — Diversity at work 79",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "* Put students in pairs to do t. There is more than one possible answer. Avoid giving students the answers in 2 before they have completed this part of the exercise. Students can remain intheir pairs for 2-4. O.r 2 1 yournotesthatyoudescribe",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 spiritualor religious beliefs 3 helpfultoyou 4 thatwecan supportyou 5 we need to know 6 spiritualor religious beliefs 7 you liketo see him / her 8 to arrange a member of your I 1 lcanseefromyournotes/thatyou describeyourreligion as...,l can you tell me about this? 2 Doyou have any spiritual or religious beliefs? / Can you tell me about them? 3 lsyourfaith / spirituality / religion helpfultoyou? / 4 Are there ways that we can support you / in your faith / spirituality / religion? 5 Arethere anythingswe need to know/ aboutyourfaith / spirituality / religion / that would help us in caring foryou? 6 Would you like to talk to someone / about spiritual or religious beliefs? 7 We have a chaplain / who is part of our team, / would you like to see him / her? 8 Would you like us to arrange / a member of your faith community / to come and see vou?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Put students in pairs to do l. They then work with a partner from another pair to do 2, before coming together as a whole class for 3.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "See suggestions on p.5. Go through the list of words to check students' pronunciation and understanding. Remind students to transfer useful words and phrases to their vocabulary notebooks. 80 Instructionsfor communication activities — lnstructions for communication activities — Unit 1 — 1 Divide the class into pairs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Give one student in each pair Cards A and D and the other Cards B and C.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Tell students that they need to check the details on their cards. Tell them that cards A and C have the correct details and Cards B and D have mistakes.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 Once they have finished asking questions, students should compare their cards to make sure they have found allthe mistakes. Unit 2 — 1 Divide the class into pairs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Give one student Card A and the other Card B. Students with Card A are GPs and students with Card B are receptionists.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Tell them they are going to role-play a conversation between the GPs and the receptionists. The GPs want to check if the housekeeping issues in their notes have been dealt with. The receptionists should answerthe GPs from the informationthev have in their notes.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 At the end of each role-play give feedback about tenses and intonation.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Follow-up When they have finished, you could ask the students to work in groups and create a situation for another scenario with or without prompts fromyourself, e.g. asking a health worker / practice nurse / health visitor about a patient. Unit 3 — 1 Divide the class into pairs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Give each pair a copy of the cards placed face down betweenthem.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Students take turns to pick up a card and explain or describe in technical terms what is on the card. Their partners have to guess what they are explaining / describing. Unit 4 — This actMty has two stages. Stage I 1 Divide the class into pairs.",
-            "highlights": []
-          },
-          {
-            "type": "image",
-            "file": "oxf_p_106.jpg",
-            "src": "images/oxf_p_106.jpg",
-            "caption": "Trang đề kiểm tra ngữ pháp và đáp án đối chiếu Oxford Medicine 1 (PDF tr.106)",
-            "pageRef": "PDF tr.106"
+            "type": "bilingual",
+            "en": "Pronunciation (Saying Long Sentences — Chunking) Key: Break long sentences into breath groups: 'The patient wanted to know / whether she was able to book an interpreter / for her appointment.' Tip: Pause and breathe naturally instead of racing through introductions.",
+            "vi": "Kỹ năng ngắt cụm (Chunking) khi nói câu dài: chia câu thành các cụm ý ngắn để lấy hơi tự nhiên thay vì đọc vội vã một hơi khi chào hỏi bệnh nhân.",
+            "highlights": [
+              "book an interpreter",
+              "breath groups"
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Thành thạo chuyển đổi họ từ của 8 động từ chủ đề đa dạng (discriminate/discrimination, offend/offensive, value/invaluable, ignore/ignorant).",
+          "Áp dụng chuẩn xác Reported Speech với câu trần thuật, câu hỏi Yes/No, câu hỏi Wh- và câu đề nghị/khuyên nhủ.",
+          "Ngắt nhịp theo cụm nghĩa (chunking) để nói các câu tiếng Anh dài rõ ràng, bình tĩnh."
         ],
         "quiz": [
           {
-            "id": "lq_12_30_0",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
+            "id": "u12_q4",
+            "question": "Câu tường thuật nào viết ĐÚNG từ câu trực tiếp: 'What is his patient number?' (The nurse asked...)?",
             "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          },
-          {
-            "id": "lq_12_30_1",
-            "question": "Chuyển câu trực tiếp 'I will come immediately' của bác sĩ tư vấn sang câu tường thuật (Reported speech):",
-            "options": [
-              "The consultant said he will came immediately.",
-              "The consultant said he would come immediately.",
-              "The consultant said he is coming immediately.",
-              "The consultant asked would he come immediately."
-            ],
-            "correctIndex": 1,
-            "explanation": "Trong câu tường thuật ở quá khứ, 'will' lùi thì thành 'would'."
-          },
-          {
-            "id": "lq_12_30_2",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
-            "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
+              "The nurse asked what was his patient number.",
+              "The nurse asked if what his patient number is.",
+              "The nurse asked what his patient number was.",
+              "The nurse asked his patient number what was."
             ],
             "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
+            "explanation": "Trong câu hỏi gián tiếp Wh-, giữ trật tự Chủ ngữ + Động từ (không đảo ngữ): 'what his patient number was'."
+          },
+          {
+            "id": "u12_q5",
+            "question": "Tính từ 'invaluable' trong câu 'All members of the medical team play an invaluable role' có nghĩa là gì?",
+            "options": [
+              "Không có giá trị gì",
+              "Đáng hối tiếc",
+              "Thiếu kinh nghiệm",
+              "Vô giá, cực kỳ quý giá"
+            ],
+            "correctIndex": 3,
+            "explanation": "'Invaluable' nghĩa là quý giá đến mức không thể đong đếm được (vô giá), trái với 'valueless'."
+          },
+          {
+            "id": "u12_q6",
+            "question": "Trong câu tường thuật 'Dr Sind advised the patient ___ eating red meat', dạng động từ nào đúng?",
+            "options": [
+              "to give up",
+              "give up",
+              "giving up",
+              "gave up"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cấu trúc 'advise + somebody + to-infinitive': 'advised the patient to give up'."
           }
         ]
       },
       {
         "id": "u12_s3",
-        "title": "Phần II — Đáp án Đầy đủ & Thuật ngữ Viết tắt (Answer Keys)",
-        "pageRange": "PDF tr.74–113",
+        "title": "12.3 Ủy ban Đa dạng Văn hóa & Hỗ trợ Tâm linh (Spiritual Care)",
+        "pageRange": "PDF tr.78–80",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Phần II — Đáp án Đầy đủ & Thuật ngữ Viết tắt (Answer Keys)",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Give each pair a copy of the cards placed face down betweenthem.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Students take turns to pick up a card and explain or define the procedure or disease on their card in",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "technical terms, without saying what it is. Their partner should guess what is onthe card.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Stage 2 1 Mix up the cards and place them face down again.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Students go through the cards again, role-playing conversations between a doctor and a patient. They should alternate roles. The doctors pick up a card and explain in non-technical terms and in a reassuring manner a procedure the patients are about to undergo or the details of a disease they are sufferingfrom. Unit 5 — 1 Divide the class into pairs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Give one student in each pair Cards A and D and the other Cards B and C.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Tell students that they need to check the details on their cards. Tell them that cards A and C have the correct details and Cards B and D have mistakes.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 Once they have finished asking questions, students should compare their cards to make sure they have found allthe mistakes. Unit 5 — 1 Divide the class into pairs, A and B.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Give students two cards each - one doctor card and one patient card. Student A is Doctor L and Patient 2; Student B is Doctor 2 and Patient 1. 3 Set atimelimitforthe role-play.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 ,Ask Doctor 1to give advice to Patient 1 using the notes on the card and adding any advice ofhis / her own. The patient can be as cooperative as he / she wishes. They should try to agree a plan that suits the patient. 5 Repeat the process for the second scenario. Unit 7 — 1 Divide the class into two groups, A and B.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Give each student in GroupAa copyof Cardl and each student in Group B a copy of Card 2.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 In their groups, students should discuss the medical conditions on the card. They should draw up a list of symptoms of the conditions and also discuss other minor conditions that also have some of these symproms.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 When they have finished, students should pair with a student from the other group and role-play the scenarios.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 Students playingthe parents should give some,but not all, of the symptoms typical of the presenting",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "complaint. Students playing the doctors should ask about all the possible symptoms and reassure the parents that, as the child does not have the symptoms, he / she is not seriously ill. Unit 8 — 1 Divide the class into four groups, A, B, C, D.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Give each student in a group a copy of the corresponding card.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Tell students to discuss the details on their cards and decide how much of this information a patient might give when the doctor asks: Can you teII me more aboutthis?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 Give students complete freedom in the discussion to add or discuss information they want relating to the possible diagnosis. Encourage them to give lay terms for any medical conditions and try as far as possible to think how the patient would feel (to help develop empathy). 5 Set a time limit of about ten minutes.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 Ask students to find a partner from another group; one in each pair takes the role of doctor and they role-play taking a history from the patient: introducing themselves, asking what the presenting complaint is, asking the patient to tell them more about the presenting complaint, and then developing the patient's answer.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 When they have finished, they should change roles and repeat the role-play.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 Students should then circulate and find partners from other groups until they have finished roleplaying all the different complaints.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "9 Set a time limit of five minutes for each role-play. Unit 9 — 1 Divide the class into pairs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Give each pair a copy of the cards placed face down betweenthem.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Explain that they are going to role-play a review of a practice interview in psychiatry on setting the scene when meeting a patient for the first time.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 The cards containthe sequence of steps in each of the four stages of setting the scene. The crosses on the cards are things the trainee doctor did not do.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 Students should alternate playing the trainee doctor and the trainer.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 The trainee selects two cards and describes the steps they carried out to the trainer. They then swap roles.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 Encourage the trainees to think aboutusingAfter / When / Once I had ... and I didn't ... to describe what they did, and I wish I had ... to describe the steps they didn't take and wish that they had. Tell them they — Instructions forcommunication activities 81",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "may then develop the description of the interview in anywaytheywish.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 Encourage the trainers to ask questions, such as What did you do after you had ... ? Did you ... afier you had ... ? Is there anything you didn't do? Unit 10 — 1 Divide the class into small groups.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Give each group a copy of the sheet with pictures of the different settings for patients who are terminallv ill.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to analyse the pictures from the patient's viewpoint, thinking about patients' wants and needs: social needs,patients maintaining control of the situation, comfort, patients controlling who is around them, respectfor the patient, safety. Encourage students to comment from their own cultural viewpoint. Set a 2O-minute time limit for the discussions.",
-            "highlights": []
-          }
-        ],
-        "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
-        ],
-        "quiz": [
-          {
-            "id": "lq_12_31_0",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
-            "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
-            ],
-            "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
-          },
-          {
-            "id": "lq_12_31_1",
-            "question": "Vì sao việc phát âm và viết đúng tên bệnh nhân lại quan trọng trong môi trường đa văn hóa?",
-            "options": [
-              "Chỉ để trang trí bìa hồ sơ",
-              "Không có ý nghĩa gì về giao tiếp",
-              "Để giảm chi phí xét nghiệm máu",
-              "Thể hiện sự tôn trọng cá nhân, tránh gây căng thẳng và ngăn ngừa nhầm lẫn danh tính"
-            ],
-            "correctIndex": 3,
-            "explanation": "Sai tên hoặc phát âm cẩu thả dễ khiến bệnh nhân cảm thấy bị coi thường và tiềm ẩn nguy cơ sai sót nhận diện người bệnh."
-          },
-          {
-            "id": "lq_12_31_2",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
-            "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          }
-        ]
-      },
-      {
-        "id": "u12_s4",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 4",
-        "pageRange": "PDF tr.74–113",
-        "blocks": [
-          {
-            "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 4",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask each group to appoint a spokesperson to collect notes on each picture.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The spokesperson should give a short presentation on the results of their group's discussions. Unit 11 — 1 Divide the class into groups of four.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 TeIl students that they are going to solve a problem and come up with a decision / decisions about spending money on improvingthe waiting room of a GP's surgery.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Give each student in the group a different role card, a copy ofthe list of suggestions, and the photograph.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask each group to discuss the options, examining any possible problems, and come to an agreement about how the money should be spent.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Students should followthe preferences stated on their cards. Unit 12 — 1 Divide the class into groups of four.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Tell students that they are going to solve a problem and come up with a decision / decisions about improving diversity in their hospital.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Give each student in the group a role card, a copy of the agenda, andthe photograph.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask students to discuss the items on the agenda and come to decisions about as manv of the items as possible. Set a time limit of 20-30 minutes.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Ask each group to appoint a spokesperson, who should take notes and report back to the whole class at the end ofthe discussion. b — 82 Photocopiable @ Oxford University Press — I Grammal test — 4 I can seeyourrash-better. 4 Where does the pain start off? 5 What'sthepainlike? 6 Where doyou getthe pain? And your family name? 6 f A\"dy\"*j\"btl '-\\-",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I Complete the sentences with the correct form of the verbs in the box. teach wait check talk get",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1MrsMilic-toseetheconsultantforoveranhournow.She,sstiIl sitting there. 2 | -my last class for the day. I'm going home now.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3He'snotavai]ableatthemoment.He-thecasenotestomakesure they are up to date.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5I-theseheadachesforthepastweeknowThepainissobadIhadto come intoday.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 Patients usually - in this area to see the consultant.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7NurseHenderson-thatdassallday.That'swhyshelookstirednow.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8HenormaIly-onthephonetothetechnicianatleastonceaday' — 9 Who - the test results when they come in? 10DrSingh-withNurseEvansonthephoneatthemoment.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Rewrite the questions to make them more gentle. Start with Canyoutellme ... 1 How long have you had the pain in your chest? 2 Have you ever had an operation before? 3 How long has your back been troubling you?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 You overheard these short questions. Write a direct and a gentle question for each to make it clearwhatthe speakermeant.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "EXAMPLE What'syour addfess? / Canyoutell me whatyour address is? I Communication — .9rg.rpi.\".r — Surname: Firstname: flartafte — Sex: F — DoB: l4/O7/77 — MaritdStatus: Sin4te-",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "aa..o....aaaa Address: 2bba Broad Stret, 9.:!.x *].9.11 .93f. ... Ward: Hastinqs Dard — ... aa.uaaa at 5.3O a.m. l?th M,ca,&r 2OO'l — a — t7 b1822t5 — Hospitalno: Ol8(oS 227 11bb — Telno: Occupation: Architect — V Chatham — GP: Severe lea-dac-le — Cloz — Surname: Firstname: S\"*'fl ... Patrick — DoB: l3/O7/bO — MaritalStatus:",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Harrie.d !!.9**!nAn!L*s,.... W,!F!1. 9.fF ... Ward: Luttleton l)ard .J ... Address: at 7.15 Pn. ... J.... 2r-r) Julu 2OOl ... ,J.. Hospitdnoz 15231885t — Telno: 0208 1'll 08872 — Occupation, ?hqfryp_i:! GP: Dr Irelarrl — Coreussion — Cloz — Photocopiable @ Oxford University Press 83 — Surname: Bre.nton n?.rs:n*, DoB: 4/O7/7? Firstname: Se* F ... MaritdStatus: Sir'gle. (o(oa Broad Street, — Address: Oxlord, OX1 5RL — Ward: Hastirvs U)ard ... orotAor. at 5.3O p.m. lb7 (D'18 2215 — Hospitalno: Telno: O|1(DS 227 '18(ob — Arehite-ct — Occupation: Dr /(assi.n — GP: Cloz — Severe headaehe- — Surname: Firstname: Patrick — Sex: H — DoB: 3O/O1/bO — MaritdStatus: Address: 2r+.|*U.?99.1 Hospitalno: t7151<37 — 0207 81t 8872 — Telno: Occupation: Phar,r:p,cist — GP: Cloz — Cort-ussion — 84 Photocopiable @ Oxford Universitv Press — 2 Grammat test — 1 Doctor:be/abroad/thisvear? 2 Patient:yes — 3 Doctor: where / go? 4 Patient:go /India",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 Doctor: be / sickwhile vou / be there? 6 Patient:no — 8 Patient:no — 9 Doctor: when / start feeling sick?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I In each sentence one verb has been used incorrectly. Underline and correct it.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 My children have registered with the GP practice last year, but I have been registered with them longer.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 The health visitor has gone out an hour ago, but she has Ieft this note for you.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Did you live here for a long time now, or did you only arrive last month?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 Eventhoughtheywere sent a week ago, I didn't receive the results yet.",
-            "highlights": []
+            "variant": "tip",
+            "title": "Chăm sóc Toàn diện cả Thể chất lẫn Niềm tin Tâm linh",
+            "text": "Hỗ trợ tâm linh/tôn giáo (chaplaincy hoặc đại diện cộng đồng đức tin của bệnh nhân) là một phần của chăm sóc toàn diện. Bác sĩ cần biết cách hỏi tế nhị về nhu cầu tâm linh dựa trên hồ sơ bệnh nhân mà không áp đặt."
           },
           {
             "type": "bilingual",
-            "en": "5 My waterworks have given me a few problems lately, and my bowels were not regular for some time either.",
-            "vi": "Thuật ngữ cần nhớ: Waterworks (Thuật ngữ bình dân chỉ hệ tiết niệu và chức năng đi tiểu)",
-            "vocab": [
-              {
-                "term": "Waterworks",
-                "meaning": "Thuật ngữ bình dân chỉ hệ tiết niệu và chức năng đi tiểu",
-                "ipa": ""
-              }
-            ],
+            "en": "Speaking (Committee Recommendations for Diversity) Key: Possible actions: cultural displays/posters, talks/workshops, positive discrimination, job quotas, celebrating positive role models, equal opportunity laws/regulations.",
+            "vi": "Các giải pháp thúc đẩy đa dạng văn hóa tại bệnh viện (Speaking Key): triển lãm/áp phích văn hóa, hội thảo nâng cao nhận thức, tôn vinh hình mẫu tích cực và quy định cơ hội bình đẳng (equal opportunity regulations).",
             "highlights": [
-              "Waterworks"
+              "equal opportunity",
+              "role models",
+              "workshops"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "6 First, the student has glven the differential diagnosis, and then she put forward the reasons for her choice.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 Haven't you been feeling well since I last have seen you?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 First I have taken the history from Mrs Simons, and then I examined her.",
-            "highlights": []
+            "type": "bilingual",
+            "en": "Patient Care (Spiritual & Religious Support) Key: 1 'I can see from your notes that you describe your religion as..., can you tell me about this?' | 2 'Do you have any spiritual or religious beliefs?' | 3 'Is your faith helpful to you?' | 4 'Are there ways that we can support you in your faith?' | 5 'Are there any things we need to know that would help us in caring for you?' | 6 'Would you like to talk to someone about spiritual beliefs?' | 7 'We have a chaplain who is part of our team, would you like to see him/her?' | 8 'Would you like us to arrange a member of your faith community to come and see you?'",
+            "vi": "8 mẫu câu hỏi hỗ trợ Niềm tin & Tâm linh chuẩn mực (Patient Care Key): hỏi mở dựa trên thông tin hồ sơ, tìm hiểu cách bệnh viện có thể hỗ trợ đức tin trong quá trình điều trị, và chủ động đề nghị kết nối với tuyên úy bệnh viện (chaplain) hoặc người đại diện tôn giáo của họ.",
+            "highlights": [
+              "chaplain",
+              "faith community",
+              "support you"
+            ],
+            "vocab": [
+              {
+                "term": "chaplain",
+                "ipa": "/ˈtʃæplɪn/",
+                "meaning": "tuyên úy / người phụ trách hỗ trợ tâm linh trong bệnh viện"
+              }
+            ]
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Biết các sáng kiến thúc đẩy bình đẳng và đa dạng trong bệnh viện (hội thảo, quy định cơ hội bình đẳng).",
+          "Sử dụng 8 mẫu câu hỏi tế nhị về nhu cầu tâm linh và kết nối với chaplain hoặc cộng đồng tôn giáo khi bệnh nhân mong muốn.",
+          "Hoàn thành trọn vẹn 12 Unit kỹ năng giao tiếp lâm sàng nền tảng của Oxford Medicine 1."
         ],
         "quiz": [
           {
-            "id": "lq_12_32_0",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
+            "id": "u12_q7",
+            "question": "Trong đội ngũ chăm sóc bệnh viện tại Anh, 'chaplain' là ai?",
             "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          },
-          {
-            "id": "lq_12_32_1",
-            "question": "Chuyển câu trực tiếp 'I will come immediately' của bác sĩ tư vấn sang câu tường thuật (Reported speech):",
-            "options": [
-              "The consultant said he will came immediately.",
-              "The consultant said he would come immediately.",
-              "The consultant said he is coming immediately.",
-              "The consultant asked would he come immediately."
+              "Bác sĩ phẫu thuật chỉnh hình",
+              "Tuyên úy / nhân viên hỗ trợ tinh thần và tôn giáo cho bệnh nhân",
+              "Kỹ thuật viên xét nghiệm",
+              "Giám đốc tài chính"
             ],
             "correctIndex": 1,
-            "explanation": "Trong câu tường thuật ở quá khứ, 'will' lùi thì thành 'would'."
+            "explanation": "Patient Care Key 7: 'We have a chaplain who is part of our team' — người phụ trách hỗ trợ tâm linh/tôn giáo."
           },
           {
-            "id": "lq_12_32_2",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
+            "id": "u12_q8",
+            "question": "Câu hỏi nào phù hợp nhất để tìm hiểu những lưu ý tôn giáo ảnh hưởng đến việc điều trị?",
             "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
+              "Why do you follow that religion?",
+              "You must stop your religious practices while in hospital.",
+              "Are there any things we need to know about your faith that would help us in caring for you?",
+              "We don't allow prayers here."
             ],
             "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
-          }
-        ]
-      },
-      {
-        "id": "u12_s5",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 5",
-        "pageRange": "PDF tr.74–113",
-        "blocks": [
-          {
-            "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 5",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "explanation": "Mẫu câu số 5 thể hiện sự tôn trọng và mong muốn tối ưu việc chăm sóc phù hợp đức tin người bệnh."
           },
           {
-            "type": "paragraph",
-            "text": "9 The pain came and went a lot at the beginning of last month, and then it has suddenly stopped.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "10 Have you given the receptionist the new leaflets which have arrived yesterday?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Complete the sentences with the Past Simple or the Present Perfect form of the verbs in brackets. 1 Mrs Purnell - in hospital for five days now. (be)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2Myhusband-anappointmentformewiththeGPyesterday.(book)",
-            "highlights": []
-          },
-          {
-            "type": "bilingual",
-            "en": "3 Dr Jones has gone. The clinic - at 2 p.m. (finish) — 4 The swelling in my leg - a week ago. (begin) — 5 Howlong (you)-this painnow? (have) — 6 I (just)- my tenth appendectomy. (perform ) — 7 I -a referral letter yet. (not receive) — 8I-allthechildhoodillnessesatanearlyage.(catch) — 9 -you-this patient before? (meet) — 10 She - her ward rounds at 10 a.m. (start)",
-            "vi": "Thuật ngữ cần nhớ: Referral Letter (Giấy chuyển tuyến tóm tắt bệnh sử gửi lên bác sĩ chuyên khoa)",
-            "vocab": [
-              {
-                "term": "Referral Letter",
-                "meaning": "Giấy chuyển tuyến tóm tắt bệnh sử gửi lên bác sĩ chuyên khoa",
-                "ipa": ""
-              }
-            ],
-            "highlights": [
-              "Referral Letter"
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Expand the notes to make questions and answers in a conversation between a doctor and a patient. Make sure the verbs are in the right tense. 7 Doctor: feel / sick ever since vou / return? 10 Patient: I start / feeling sick / two weeks ago — 2 Communication — Card A",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "You are a GP. You need to check with the receptionist if the housekeeping issues in your notes have been dealt with.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": ". patie-nts booked to se-e- gott nextTue;dag (gou uant to ao to a mee-tind?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": ". test results re-ce-ive-cI1or a patient (Hr Hartte-il?",
-            "highlights": []
-          },
-          {
-            "type": "bilingual",
-            "en": "J . referral letter for Mr Hartley sent to the hospital? . time of computer training confirmed? . practicenurse arrived get? . letters arrived lor uou? . lxnchtime tea.m rne-etinq rearranqecl? . ca.se notes lor Hr TocIcL lourr)? Card B",
-            "vi": "Thuật ngữ cần nhớ: Referral Letter (Giấy chuyển tuyến tóm tắt bệnh sử gửi lên bác sĩ chuyên khoa)",
-            "vocab": [
-              {
-                "term": "Referral Letter",
-                "meaning": "Giấy chuyển tuyến tóm tắt bệnh sử gửi lên bác sĩ chuyên khoa",
-                "ipa": ""
-              }
-            ],
-            "highlights": [
-              "Referral Letter"
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "You are a receptionist. The GP needs to check ifthe housekeeping issues in the notes have been deait with. . ne^tT*e-sdag Kept lre-e",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": ". test results lor Hr Hartleg arrive-d this n'orning,",
-            "highlights": []
-          },
-          {
-            "type": "bilingual",
-            "en": "Referral letter not sent out yet . trainer booked for computer training tomorrow at 2p.m. . practice ntlrse a.rrive-d five minutes ago — . six lette-rs received — . neu) time lor lunc-htime te-am me-etinq stilt not — dec-ided",
-            "vi": "Thuật ngữ cần nhớ: Referral Letter (Giấy chuyển tuyến tóm tắt bệnh sử gửi lên bác sĩ chuyên khoa)",
-            "vocab": [
-              {
-                "term": "Referral Letter",
-                "meaning": "Giấy chuyển tuyến tóm tắt bệnh sử gửi lên bác sĩ chuyên khoa",
-                "ipa": ""
-              }
-            ],
-            "highlights": [
-              "Referral Letter"
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": ". case note-s lor a. patie-nt, Hr Todd, put in trag last — niqht — 85 Photocooiable @ Oxford Universitv Press — t Grammar test — 3 tourniquet / apply / near / site / vein — 4 forget / identity / check / patient",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 select / vein / appropriate 7 introduce / patient / yourself — 8 clean / swab I area I alcohol — 4 Pop up onthe couch. (can /just /forme) — 10 Stand up. (can / for me / please)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I Use the prompts to make instructions about taking blood. Use either the",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "imperative or the Present Simple withyou. Re-order the instructions and add additional words where necessarv.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "EXAMnLE hands / wash / non-sterile / gloves / put on",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "(You) wash your hands and put on non-sterile gloves.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 ask / fist / patient / times / clench / several 2 forget / to / equipment / prepare",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 stretch/ out / ask / patient / arm / rest / on / pillow",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Use the words in brackets to make the instructions gentler. Add additional words and change the punctuationwhere necessary. 1 Keep your leg still. (I d like / nice / for me / if you can)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Tilt your head forward. (could / slightly / for me)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Raise your arm a bit more. (now / I d like / for me / if you can) — 5 Roll up your sleeve. (could / for me / please)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 Bring your knees up further fiust / a bit / for me.)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 Tell me what your date of birth is. (Can / please)",
-            "highlights": []
-          },
-          {
-            "type": "bilingual",
-            "en": "8 Leanforward. (if you can / just / slightly / for me) 9 Move more towards the edge of the trolley. (can / just / a little / for me / please) — 3 Communication — I I I .lxr -\"1 — Explain how a lumbar puncture is performed. I I — Explain how to wash your hands effectively. I — Explain how a blood test is performed. Photocopiable @ Oxford University Press 87 — Explain how to measure blood pressure. Explain how an arterial blood gas — ! sample is obtained. Explain how to give an IM injection. F-- t-- rr-rl — Describe what is contained in a ward round entry. I I — Describe the preparation for a ward round. rrrr ---l- — Describe how to administer a local anaesthetic. I I — Describe howto perform IV cannulation. rrr-rl — 88 Photocopiable @ Oxford University Press — 4 Grammar test — I Circle the correct form. 4 patients / rarely /react / instruments — 5 appointments / arrange / receptionist — 6 wound / clean — 7 painkiller / inject / as / required",
-            "vi": "Thuật ngữ cần nhớ: Local Anaesthetic (Thuốc gây tê tại chỗ làm mất cảm giác đau tại vùng thủ thuật)",
-            "vocab": [
-              {
-                "term": "Local Anaesthetic",
-                "meaning": "Thuốc gây tê tại chỗ làm mất cảm giác đau tại vùng thủ thuật",
-                "ipa": ""
-              }
-            ],
-            "highlights": [
-              "Local Anaesthetic"
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": "8 doctor / explain / procedure / patient — 10 nurse / examine / patient / first — A tissue sample needs — 3 Rest is obligatoryfor — What you needto do — After that a follow-up appointment — Next, the various steps — What happens then is — Next, your arm is — 8 Youareaskedtolieon — What happens next is",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 The trolley prepared / is prepared / prepares before the procedure carried / have been carried / is carried out.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 We rarely a re performed / perform / are performing operations like this under general anaesthetic.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 The weekly ward rounds are leading / Ied / are led by a consultant.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 \\ /hat is done / is doing / are done next is the most important part of the procedure.",
-            "highlights": []
-          }
-        ],
-        "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
-        ],
-        "quiz": [
-          {
-            "id": "lq_12_33_0",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
+            "id": "u12_q9",
+            "question": "Trong phần Speaking về ủy ban thúc đẩy đa dạng tại bệnh viện, biện pháp nào sau đây được liệt kê?",
             "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
-            ],
-            "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
-          },
-          {
-            "id": "lq_12_33_1",
-            "question": "Vì sao việc phát âm và viết đúng tên bệnh nhân lại quan trọng trong môi trường đa văn hóa?",
-            "options": [
-              "Chỉ để trang trí bìa hồ sơ",
-              "Không có ý nghĩa gì về giao tiếp",
-              "Để giảm chi phí xét nghiệm máu",
-              "Thể hiện sự tôn trọng cá nhân, tránh gây căng thẳng và ngăn ngừa nhầm lẫn danh tính"
+              "Cấm nói tiếng nước ngoài",
+              "Bỏ qua mọi khác biệt văn hóa",
+              "Chỉ tuyển nhân viên cùng một quốc tịch",
+              "Tổ chức hội thảo, áp phích văn hóa và áp dụng quy định cơ hội bình đẳng"
             ],
             "correctIndex": 3,
-            "explanation": "Sai tên hoặc phát âm cẩu thả dễ khiến bệnh nhân cảm thấy bị coi thường và tiềm ẩn nguy cơ sai sót nhận diện người bệnh."
-          },
-          {
-            "id": "lq_12_33_2",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
-            "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
+            "explanation": "Speaking Key liệt kê: cultural displays/posters, talks/workshops, celebrating role models, equal opportunity laws/regulations."
           }
         ]
-      },
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "partTitle": "Phần II — Hoạt động Giao tiếp, Grammar Tests & Đáp án (tr.80–111)",
+    "title": "Chương 13: Hoạt động Giao tiếp & Grammar Tests (Units 1–6)",
+    "pageRange": "PDF tr.81–94",
+    "sections": [
       {
-        "id": "u12_s6",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 6",
-        "pageRange": "PDF tr.74–113",
+        "id": "p2_u1_2",
+        "title": "13.1 Units 1–2: Khai thác Hồ sơ, GP & Lễ tân (Grammar Tests & Role-play)",
+        "pageRange": "PDF tr.81–86",
         "blocks": [
           {
             "type": "callout",
             "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 6",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "5 The tube inserts / is inserted / is inserting very carefully.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 Normally patients are given / give / giving a leaflet about the procedure.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 She is used / used,/ use a swab to clean the wound.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 The doctor is obtaining / obtained / is obtained consent andthenanaesthetize / anaesthetized / anaesthetizing the area.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "9 Whathappen / happens / is happened next is the labeliing of the bottles.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "10 A considerable amount of time spent / is spend / is spent on planning the operation.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Use the prompts to make sentences in the Present Simple, active or passive. Use the words in the order given.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 procedure / perform / nurse / in / this / practice — 2 nurse / use / spray /numb / patient's / throat",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 doctor / repeat / explanation / patient / if / necessary",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "9 syringe / insert / into / the / training / manikin / just / here",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I Some of the sentences below are technical and some are non-technical. Rewrite the",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "technical sentences as non-technical and the non-technical as technical. 1 What we need to do then is take a tissue sample.",
-            "highlights": []
+            "title": "Hướng dẫn Thực hành Hoạt động Giao tiếp — Units 1 & 2",
+            "text": "Unit 1: Chia cặp — Học viên 1 giữ Thẻ A & D, Học viên 2 giữ Thẻ B & C (Thẻ A, C đúng; Thẻ B, D chứa lỗi sai cần hỏi lại để phát hiện). Unit 2: Đóng vai Bác sĩ GP (Card A) và Lễ tân phòng khám (Card B) để kiểm tra các công việc hành chính phòng khám, chú ý thì và ngữ điệu."
           },
           {
             "type": "bilingual",
-            "en": "2 What we're going to do after that is give you something to help you relax. After that a sedative. about an hour aft erwards.",
-            "vi": "Thuật ngữ cần nhớ: Sedative (Thuốc an thần giúp bệnh nhân thư giãn và giảm lo âu khi làm thủ thuật)",
-            "vocab": [
-              {
-                "term": "Sedative",
-                "meaning": "Thuốc an thần giúp bệnh nhân thư giãn và giảm lo âu khi làm thủ thuật",
-                "ipa": ""
-              }
-            ],
+            "en": "Unit 1 Grammar Test Focus: 1 Present Perfect Continuous / Present Continuous / Present Simple (wait, teach, check, talk, get). 2 Indirect polite questions ('Can you tell me how long you have had the pain in your chest?'). 3 Rewriting direct personal-detail questions into polite forms.",
+            "vi": "Trọng tâm Grammar Test Unit 1: phân biệt các thì hiện tại trong hỏi bệnh sử; chuyển câu hỏi trực tiếp thành câu hỏi lịch sự gián tiếp (không đảo trợ động từ ở mệnh đề sau).",
             "highlights": [
-              "Sedative"
+              "Present Perfect Continuous",
+              "indirect polite questions"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "4 What we're going to do after that is schedule a follow-up appointment",
-            "highlights": []
+            "type": "image",
+            "src": "images/oxf_p_82.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp Unit 1 (Grammar Test 1 — Presenting Complaints)",
+            "pageRef": "tr.82"
           },
           {
-            "type": "paragraph",
-            "text": "5 What happens next is that you write down the various steps. 6 Then atube is inserteddownintothe stomach.",
-            "highlights": []
+            "type": "image",
+            "src": "images/oxf_p_84.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp Unit 2 (Grammar Test 2 — Working in General Practice)",
+            "pageRef": "tr.84"
+          },
+          {
+            "type": "image",
+            "src": "images/oxf_p_86.jpg",
+            "caption": "Hoạt động Giao tiếp Unit 2: Phiếu đóng vai GP & Lễ tân (Card A & Card B)",
+            "pageRef": "tr.86"
+          }
+        ],
+        "summary": [
+          "Luyện kiểm tra chéo thông tin hành chính bệnh nhân (họ tên, số hồ sơ, ngày sinh) qua hoạt động Thẻ A/B/C/D ở Unit 1.",
+          "Thực hành đối thoại giữa GP và lễ tân phòng khám với đúng thì Past Simple vs Present Perfect ở Unit 2.",
+          "Đối chiếu đáp án Grammar Test Units 1–2 tại Chương 15."
+        ],
+        "quiz": [
+          {
+            "id": "p2_q1",
+            "question": "Trong hoạt động giao tiếp Unit 1 (Thẻ A, B, C, D), mục tiêu chính của cặp học viên là gì?",
+            "options": [
+              "Đặt câu hỏi kiểm tra thông tin hành chính để phát hiện các lỗi sai trên Thẻ B và D",
+              "Đọc thuộc lòng bảng chữ cái",
+              "Kê đơn thuốc kháng sinh",
+              "Viết thư chuyển tuyến"
+            ],
+            "correctIndex": 0,
+            "explanation": "Instructions Unit 1: Thẻ A và C có thông tin đúng, Thẻ B và D có lỗi sai để đối tác hỏi và tìm ra."
+          },
+          {
+            "id": "p2_q2",
+            "question": "Trong hoạt động giao tiếp Unit 2, hai vai diễn chính là ai?",
+            "options": [
+              "Bác sĩ phẫu thuật và gây mê",
+              "Bác sĩ gia đình (GP) và nhân viên lễ tân (receptionist)",
+              "Bác sĩ nhi và phụ huynh",
+              "Dược sĩ và điều dưỡng"
+            ],
+            "correctIndex": 1,
+            "explanation": "Instructions Unit 2: Card A là GP, Card B là receptionist trao đổi về các vấn đề vận hành phòng khám."
+          },
+          {
+            "id": "p2_q3",
+            "question": "Lỗi sai ngữ pháp phổ biến nhất trong Grammar Test Unit 2 là gì?",
+            "options": [
+              "Dùng sai giới từ chỉ nơi chốn",
+              "Thiếu mạo từ 'the'",
+              "Nhầm lẫn giữa Past Simple (mốc quá khứ cụ thể) và Present Perfect (kéo dài đến hiện tại)",
+              "Sai chính tả tên thuốc"
+            ],
+            "correctIndex": 2,
+            "explanation": "Grammar Test 2 kiểm tra trọng tâm phân biệt Past Simple và Present Perfect."
+          }
+        ]
+      },
+      {
+        "id": "p2_u3_4",
+        "title": "13.2 Units 3–4: Hướng dẫn Thủ thuật & Giải thích Bệnh lý (Grammar Tests)",
+        "pageRange": "PDF tr.87–90",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "rule",
+            "title": "Hướng dẫn Thực hành Hoạt động Giao tiếp — Units 3 & 4",
+            "text": "Unit 3: Bốc thẻ và mô tả thủ thuật bằng thuật ngữ chuyên môn để bạn học đoán tên thủ thuật. Unit 4 gồm 2 vòng: Vòng 1 giải thích bằng thuật ngữ chuyên môn để đồng nghiệp đoán; Vòng 2 đóng vai bác sĩ giải thích lại chính thủ thuật/bệnh đó bằng ngôn ngữ đời thường trấn an cho bệnh nhân."
           },
           {
             "type": "bilingual",
-            "en": "7 What's going to happen next is we're going to numb your arm. a couch on your Ieft side facing the wall. 4 Communication — JL, — Alzheimer's — herniorrhaphy — disease — tonsillitis — colostomy — radical colposcopy — appendicitis — Photocopiable @ Oxford University Press 89 — gastroscopy — lumbar puncture — biopsy — catheterization MRSA — tt --1 ---1 tt — sciatica colonoscopy anaesthesia — trrr J-- — --L ------rrrt — 90 Photocopiable @ Oxford University Press — 5 Grammat test — Verbs: looked got — Particles: at into — t — dry cough — po.rtural hypoteacion",
-            "vi": "Thuật ngữ cần nhớ: Biopsy (Sinh thiết — lấy mẫu mô nhỏ để xét nghiệm mô bệnh học dưới kính hiển vi)",
-            "vocab": [
-              {
-                "term": "Biopsy",
-                "meaning": "Sinh thiết — lấy mẫu mô nhỏ để xét nghiệm mô bệnh học dưới kính hiển vi",
-                "ipa": ""
-              }
-            ],
+            "en": "Unit 3 & 4 Grammar Focus: Unit 3 trains ordering venepuncture steps using imperatives / 'You + Present Simple' and softening patient requests ('Could you just...', 'I'd like you to...'). Unit 4 practises Present Simple Passive (omitting vs keeping the agent) and patient-friendly explanations.",
+            "vi": "Trọng tâm Grammar Test Units 3–4: sắp xếp thứ tự các bước lấy máu tĩnh mạch (venepuncture), chuyển câu mệnh lệnh thô sang lời yêu cầu lịch sự với bệnh nhân, và chia câu bị động hiện tại đơn trong mô tả quy trình.",
             "highlights": [
-              "Biopsy"
+              "venepuncture",
+              "Present Simple Passive",
+              "reassuring manner"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "I Complete the sentences with one verb and one particle from each box. cuts pointed — take wastaken — get wrote — up out — out out — down in — It's not easy to - all this information - at once. The doctor - - the prescriPtion. He quickly - - the habit of doing the ward rounds.",
-            "highlights": []
+            "type": "image",
+            "src": "images/oxf_p_88.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp & Thẻ Thủ thuật Unit 3 (Grammar Test 3 — Instructions and Procedures)",
+            "pageRef": "tr.88"
           },
           {
-            "type": "paragraph",
-            "text": "This tablet can help because it - the workload of your heart — Are you sure you c;rn --without any help? He - - the patient's notes carefuIly. 7 The nurse the mistake onthe drug chart. 8 His appendix--whenhe was a child.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Use the notes to inform and reassure a patient about the possible side effects of ACE inhibitors. re na I inpa irmext a nd A gperk< laeuia — taste dbturbanee ' ' — .: urttcaria",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Complete the sentences with may or can Where you think side effects are being pointed out, use can.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 In some people, the tablets - make them feel drowsy, so be careful.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 It looks as if you - react to this tablet as well.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Sometimes, this - make people feel dizzy.If that happens, stop taking it.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 There - be some bruising after the blood test, but it will go away.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 With some patients, atenolol penicillin - cause problems.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 Simvastatin - affect the liver, but it - not happen in your case.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 The pain is unlikely to go away, but it - just ease a little. 8 Some of these - cause some mild side effects. 5 Communication — Patient Drug Details l Mrslohnson",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Mse Fre-q P,oute- 24h nax Ibuprole-n looq ah fr a.2g",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Mr C Haslam Dose. Freq Route.24h Hax Paracetalal $*t\"h fr 59",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Mrs D Hardwick Dose. Freq Routc.24h nax Diaze.pa,m 2\"1$:bil th n 214 — 4 Mr T Smith Dose, Fre-q P,oute- 24h Hax — Ranitidir:r-- 3OOny lzh fr tooom3 — Patient Drug Details",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 MrsPTaylor Dose Freq P,oute- 24h Hax Tranpdot 2OO ng{So4od 4h n/rH/rv.tooq",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 MrlWestbrook Dose Fre-g Route.24h Hax Cgc-tizire. 50 ry8h tu/rV/IH t5o4",
-            "highlights": []
+            "type": "image",
+            "src": "images/oxf_p_90.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp & Thẻ Giải thích Unit 4 (Grammar Test 4 — Explaining and Reassuring)",
+            "pageRef": "tr.90"
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Thực hành chuyển đổi linh hoạt cùng một thủ thuật giữa ngôn ngữ chuyên môn (Vòng 1) và ngôn ngữ trấn an bệnh nhân (Vòng 2).",
+          "Sắp xếp đúng 8 bước lấy máu tĩnh mạch và biến đổi 10 câu yêu cầu bệnh nhân sang dạng lịch sự.",
+          "Làm chủ câu bị động mô tả quy trình y khoa ở Unit 4."
         ],
         "quiz": [
           {
-            "id": "lq_12_34_0",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
+            "id": "p2_q4",
+            "question": "Hoạt động giao tiếp Unit 4 có điểm gì đặc biệt ở Stage 2?",
             "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          },
-          {
-            "id": "lq_12_34_1",
-            "question": "Chuyển câu trực tiếp 'I will come immediately' của bác sĩ tư vấn sang câu tường thuật (Reported speech):",
-            "options": [
-              "The consultant said he will came immediately.",
-              "The consultant said he would come immediately.",
-              "The consultant said he is coming immediately.",
-              "The consultant asked would he come immediately."
-            ],
-            "correctIndex": 1,
-            "explanation": "Trong câu tường thuật ở quá khứ, 'will' lùi thì thành 'would'."
-          },
-          {
-            "id": "lq_12_34_2",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
-            "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
-            ],
-            "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
-          }
-        ]
-      },
-      {
-        "id": "u12_s7",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 7",
-        "pageRange": "PDF tr.74–113",
-        "blocks": [
-          {
-            "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 7",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "7 Mrs C Sheridan Dose Fre.q Route- 21h nax pethiaire- t5o (gtod 4h fr/rH/IV — n/a",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 lVkMThomas Dose Freq Route- 24h Hax Co-codatrcl 30 / 5OO 2 tablets U-2) +bh fu lo tablets — Photocopiable @ Oxford University Press 91 — Patient Drug Details l Mrslohnson",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Dose Fre-q Route- 21h tlax Tbuproie-n 4OOmg teSh fr 2.49",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Mr C Haslam Dose fre-q Route- 24h Hax Paraeetatrct $@.gl) *t\"h fr <g",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 MrsDHardwick Dose, F.ug Route- 21h Hax Diaze.p.m 21$:2-q sh tu t2ry",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 MrTSmythe Dose. Freg Route- 21h Hax Ranitidirc. tiomg tzh tu Soory — Patient Drug Details",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 Mrs P Taylor Dose, Fre-g Roatte- 24h Hax Tranpdol 50 mqGGlOO 4h — tu/rH/rv booa",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 MrlWestbrook Dose F.ug Route- 24h nax Cgc-tizire 50 q$h fi/IV/IH t?ory",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 MrsTSheridan Dose. F.eg Routn- 24h Hax Pethidire- 50 (*too th fr/m/rv — n/a",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 MrNThomas Dose Freg Route.24h Hax Co-codarrcl 30 / 5Oo 2 tablets U-2) +(Dh N 8 tabtets — 92 Photocopiable @ Oxford University Press — 6 Grammar test — 2 Youcantotryto cycle once ortwice aweek. 5 You shouldn't to overdo the exercise. centred? Underline and correct the mistake in each sentence.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 You could try get away from your desk at work at least twice a day.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 You should like to try spending more time walking.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 Do you think you could, for example, took up something more strenuous?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 People ought be more aware than they are of the damage exercise can cause.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 You might like try starting by giving up the first cigarette of the day.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Decide which of the pieces of advice about giving up smoking are more patientcentred. 1 a You ought to stop smoking.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "b Have you ever thought about how you might give up smoking? 2 a Ifyoucan,beginbymakingsmallchanges. b You should begin by making small changes.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 a You could, for example, cut out the first cigarette in the morning. Would that workforyou?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "b You shouldn't have the first cigarette in the morning.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 a You oughtn't to stop in one go. You should set yourself targets like reducing by one cigarette a day.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "b Instead of stopping in one go, you might like to try setting yourself targets — like reducing by one cigarette a day.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Rewrite the suggestions using the words in brackets.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 You could try to eat lean meat where possible. (ought to)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Have you ever thought of cutting out chocolate gradually? (might)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 You can, for example, walk up the stairs rather than using the lift. (should)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 It's better to reduce the amount of food you eat gradually. (cbn)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 You might like to try going for a walk with a friend. (could, for example,)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 If you can, always go shopping by bus, or even on foot, rather than by car. (shouldn't; should) 7 Try to get into the habit of walking every day. (might)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 Instead of fryingfood,tryto steam orbake it. (shouldn't; should)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Which of the rewritten statements in 3 can no longer be considered patient- — 6 Communication — Photocopiable @ Oxford University Press",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "StudentA-Doctor 1 Student A-Patient 2 ha You are a doctor gMng advice to an overweight patient who doesn't see any need to reduce weight. The patient has excuses for your suggestions but try to persuade him / her. Use the BMI chart onp.47 in your Student's Book. Suggestions",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": ". eatlessfattyfood . eat morefruit andvegetables . grill ratherthanfrythe food . goonadiet . walk as much as you can . take the bus to work . joinagym . Other",
-            "highlights": []
-          }
-        ],
-        "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
-        ],
-        "quiz": [
-          {
-            "id": "lq_12_35_0",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
-            "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
-            ],
-            "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
-          },
-          {
-            "id": "lq_12_35_1",
-            "question": "Vì sao việc phát âm và viết đúng tên bệnh nhân lại quan trọng trong môi trường đa văn hóa?",
-            "options": [
-              "Chỉ để trang trí bìa hồ sơ",
-              "Không có ý nghĩa gì về giao tiếp",
-              "Để giảm chi phí xét nghiệm máu",
-              "Thể hiện sự tôn trọng cá nhân, tránh gây căng thẳng và ngăn ngừa nhầm lẫn danh tính"
+              "Chỉ dùng tiếng Latin",
+              "Đọc bảng viết tắt",
+              "Viết báo cáo sự cố thuốc",
+              "Chuyển từ giải thích chuyên môn (Stage 1) sang đóng vai giải thích bằng ngôn ngữ bình dân, trấn an cho bệnh nhân"
             ],
             "correctIndex": 3,
-            "explanation": "Sai tên hoặc phát âm cẩu thả dễ khiến bệnh nhân cảm thấy bị coi thường và tiềm ẩn nguy cơ sai sót nhận diện người bệnh."
+            "explanation": "Stage 2 Unit 4 yêu cầu giải thích cùng thủ thuật/bệnh đó 'in non-technical terms and in a reassuring manner'."
           },
           {
-            "id": "lq_12_35_2",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
+            "id": "p2_q5",
+            "question": "Grammar Test Unit 3 phần 1 yêu cầu sắp xếp quy trình thủ thuật nào?",
             "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
+              "Lấy máu tĩnh mạch (taking blood / venepuncture)",
+              "Chọc dò dịch não tủy",
+              "Đặt nội khí quản",
+              "Nội soi dạ dày"
             ],
             "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          }
-        ]
-      },
-      {
-        "id": "u12_s8",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 8",
-        "pageRange": "PDF tr.74–113",
-        "blocks": [
-          {
-            "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 8",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
+            "explanation": "Grammar Test 3 phần 1: 'Use the prompts to make instructions about taking blood.'"
           },
           {
-            "type": "paragraph",
-            "text": "Agreed outcome / management plan: (Would any of these work for you?) — tll tll — Student B-Patient 1",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "You are a patient who needs to lose weight. You are reluctant to make any changes to your lifestyle. Excuses / Barriers",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": ". It's very difficult as I have meat every day. . I d.on't like many fruit or vegetables. . I don't like grilled meat. . I have triedto diet manytimes. . I get out ofbreath easily. . There aren't anybuses. . I can't afford a gym. . Other — Agreed outcome / management plan:",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "(Maybe I'll think about cutting down on fatty food and doing some exercise.)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "You are a patient who is suffering from stress. You are initially reluctant, but willing to trythe doctor's suggestions. Responses",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": ". I can't, because work is too busy at the moment. . Id like to, andmaybe a dayhere andthere is",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "possible. . They won't like it. . I could maybe do that no more than once a week. . I cantrynotto. . It's difficult when it is busy but I could try. o lt's not easy except for weekends, but I could go — swimming. . Other",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Agreed outcome / management plan: (I can definitely try to take a day off now and again and not do overtime more than once a week.) — Student B -Doctor 2",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "You are a doctor giving advice to a patient who is suffering from stress at work. Suggestions",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": ". take aholiday . take time off . talk to your Human Resources Department . don't work overtime - work only from nine to",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "five . don't take work home . take time to have a proper lunch break . set aside time for leisure activities . Other — 94 Photocopiable @ Oxford Universitv Press — 7 Grammal test — I Match the two parts of the sentences. 1 If he were well enough to cope unaided, — 2 If wehave abedfree ontheward, — 3 If her condition changed, — 4 If the consultant becomes available, — 5 If you askthe receptionist, — 6 If these tablets make him dizzy, — 7 If I were in any doubt about thejob, — 8 If James played a bit more, — 1 Jane / develop fever / you / need / be careful — 3 doctor arives / I / let vou know — 3 put the verbs in brackets into the correct tense — she'llbook another appointment. he'll need to stop taking them. b — we'II let you know it's available. c — I'll go in and ask him. d — we d admit her straightaway. e — it would help his coordination. I g — we dtake him out of intensive care. I wouldn't applyfor it.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Use the prompts to write First Conditional sentences.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Timur / lose any more weight / it / be better / bring him in",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 you / notice / change / Amir's condition / switchboard / be able / bleep me",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 Tom / get worse / we / transfer him / intensive care",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 Juan / stabilize / make / speedy recovery / we / discharge him soon",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1Ifitwereappendicitis,Charlie'spain-(be)ontherightside.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 If the rash- (not go) away,we'll sendhimto a specialist.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3Ifit-(be)somethingsinister,theheadachewouldprobablybe constant. 4Ifyourfathergetsanyworse,we-(probablyadmit)him. 5IfI-(do)theoperationagain,Iwouldtakegreatercare.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6Ifit-(be)meningitis,yourchildprobablywouldn'tbesolively.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 If I sat the exam again,I (prepare) myself better.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 If your mother - (need) any medication, we would give it to her.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "9Ifyourchild-(be)verydehydrated,youneedtobringhimintoA&E.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "i0IfyourchiIdstaysinthehospital,we-(keep)acloseeyeonhim.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 In which four statements in I is the doctor reassuring the patient that they are not sufferingfrom a serious illness? 7 Communication — *a — CARD 1",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "SituationA PAREITTT You are worried that your 2-year-old child has chickenpox.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "SituationB PARENT You think your 5-year-old boy has appendicitis, or even peritonitis. as.F — CARD 2",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "SituationA DOCTOR A parent presents with his / her child who he / she thinks has chickenpox. After examining the child, reassure the parent that it is just a rash.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "SituationB DOCTOR A parent presents with his / her 5-yearold boy he / she thinks has appendicitis, or even peritonitis.After examining the child, reassure the parents. Photocccracte 3 3r':': - -",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Situation C DOCTOR A parent presents with his / her child who he / she thinks has asthma. The child has a mild chest infection. Reassure the parent.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "SituationD DOCTOR A parent presents with his / her babywho is bringing back 5-10 mls of each feed during or soon after (posseting).The child is otherwise well and growing normally. The parent is worried that the child has a stomach problem. Reassure her / him.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "SituationC PARTNT Youthinkyour child has developed asthma.",
-            "highlights": []
-          }
-        ],
-        "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
-        ],
-        "quiz": [
-          {
-            "id": "lq_12_36_0",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
+            "id": "p2_q6",
+            "question": "Trong Grammar Test Unit 4, khi câu bị động nói 'This emergency procedure is not performed by doctors without training', vì sao phải giữ 'by doctors...'?",
             "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          },
-          {
-            "id": "lq_12_36_1",
-            "question": "Chuyển câu trực tiếp 'I will come immediately' của bác sĩ tư vấn sang câu tường thuật (Reported speech):",
-            "options": [
-              "The consultant said he will came immediately.",
-              "The consultant said he would come immediately.",
-              "The consultant said he is coming immediately.",
-              "The consultant asked would he come immediately."
+              "Vì câu quá ngắn",
+              "Vì đây là thông tin trọng tâm xác định ai được phép làm thủ thuật",
+              "Vì động từ 'perform' bắt buộc có 'by'",
+              "Vì là câu điều kiện"
             ],
             "correctIndex": 1,
-            "explanation": "Trong câu tường thuật ở quá khứ, 'will' lùi thì thành 'would'."
-          },
-          {
-            "id": "lq_12_36_2",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
-            "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
-            ],
-            "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
+            "explanation": "Khi tác nhân là thông tin chính của câu thì giữ lại 'by...'."
           }
         ]
       },
       {
-        "id": "u12_s9",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 9",
-        "pageRange": "PDF tr.74–113",
+        "id": "p2_u5_6",
+        "title": "13.3 Units 5–6: Kiểm tra Đơn thuốc & Tư vấn Lối sống (Grammar Tests)",
+        "pageRange": "PDF tr.91–94",
         "blocks": [
           {
             "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 9",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "SituationD PARENT You are worried that your baby is bringing back 5-10 mls of each feed during or soon after (posseting). You think your child has a stomach problem. The child is otherwise well and growing normally. L--' rrrl — 95 Photocopiable @ Oxford University Press — 8 Grammal test — b Doyou get pain inyour muscles? 5 a AreyourbowelsOK?-",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "b What aboutyourbowels? - 6 a TeII me about your general health — b Isyour generalhealthOK?- — 10 In- -doesrelaxationhelpyou? I put the conversation in the correct order. h — c — manytablets — g Patient Yes.that'scorrect.-",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I Decide whether the questions are open (O) or closed (C).",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 a Howdiditcomeon? b Did it come on suddenly? - 2 a Doyougettiredafterphysicalexercise?-",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "b Tell me about the pattern of the tiredness. - 3 a DoyousleepOK?-",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "b What about your sleeping pattern? Can you tell me about that?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 a You mentioned muscle pain. Can you say something more about that?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 fill each gap with one word to complete the open questions.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 Could-tell-more- -work? 2 When-saythings-not right-home,what-you mean?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Tell- -yourrelationshipwithyourcolleagues. 4 What- -familylife? How-thingsthere? 5 -you describe - discomfort in a little - detail?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 How- -accidenthappen? 7 -yourdailyroutine-me. 8 Can-tell- -bitmore- -exerciseroutine? 9 And-diet?What-that?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "a Patient Well, they started about a couple of months ago around the",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "knuckles and went away, but they came on suddenly about 10 days — ago and the joints are swollen this time. -",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Patient I've been getting these pains in my hands, Doctor. -",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Patient No. I haven't taken anything for them because I don't like taking too",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "d Doctor So there was no swelling the first time and that was two or three — months ago. Am I right? - — e Doctor Canyoutellmewhatbroughtyouhere?- — f Doctor Canyoutellmeabitmoreaboutthepains?- — h Doctor Haveyoutakenanythingforthepain?- — 8 Communication",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "PATIENT Az'I'm tired all the time.' I I I ),i ' ool a — tired all the time - tried different things",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "fatigue not worse inthe morning not worried about anything no pain several viral infections - can't shake off fatigue - abrupt onset tired on exertion - sometimes goes with rest — a — o — o — o — a",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "some weight loss breathless / not sleeping well saw locum about six weeks ago - no change feelinglowwJhit Iike to see someone — a — a — a — a — a — ! fossible cause: post-viral fatigue — I I I Ir-- — PATIENT Cz 'I've been getting the runs — andstomachpain.'",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "diarrhoea with blood mucus lower abdominal paindoesn't radiate — o — o",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "anywhere skin changes - slight erythema nodosum thought just virus tiredness and malaise anaemic-rundown weight loss running afever faecal urgency / incontinence — o — a — o — a — o — O",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "o o tenesmus / straining o no mouthulcers o no clubbing o no eye problems — arthritis no perianalfistulae / pendulous skintags — o — a — Possible cause: inflammatory bowel disease — rrrr ---l- — Photocopiable O Oxrord lJ6ivgr5irvp'ess 97 — .l — PATIENT B:'I've got this pain in my — stomach,Doctot.'",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "o severe painforweek or so o not dehydrated, not pregnant, not diabetic o no other symptoms o wife / husband / partner says should come",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "to doctor . upper abdominal pain o radiates to back / shouldertip o lasts more than half an hour o taken OTC medications - nothing works",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "feeling restless nausea / vomiting tenderness touch right upper quadrant — o — o — a — Possible cause: biliary colic — PATIENT Dz'I've got quite bad — heartburn,Doctor.'",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "heartburn burning epigastric pain worsens on bending, stooping, or lying sometimes after hot drinks antacids help sometimes waterbrash - mouth fills with saliva reflux of acid into mouthespecially lyingflat nausea andvomiting sometimes cough at night (due to aspiration of refluxed stomach contents) affecting sleep making me miserable / irritable — a — a — o — o — o — a — o — a — a — o",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Possible cause: Gastro-oesophageal reflux disease (GORD) — rrrr-r — 98 Photocopiable @ Oxford University Press — 9 Grammar test — I Circle the correct form. Before the consultant went on her rounds. The nurse ran to the clinic, — The patient had been on the ward before — The staff were able to deal with Mr Wicks because — Two days after he had been discharged, — Bythe time the doctors had finished, — Previously,I had worked in a rural hospital — When she had gained some experience",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 I wish I contacted / had contactedt}:te hospital sooner. 2 If oniywe hadbrought / broughthimhere yesterday.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 I wish I didn't have to / hadn't had to repeat the examination tomorrow.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 [et's suppose we borrowed / had borrowed more money now to finance the clinic.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 Let's say we allowed/had allowedyouto go home. How do you think we would feel if something happened?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 I wish he we re / had beenless anxious at the moment.",
-            "highlights": []
-          }
-        ],
-        "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
-        ],
-        "quiz": [
-          {
-            "id": "lq_12_37_0",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
-            "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
-            ],
-            "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
-          },
-          {
-            "id": "lq_12_37_1",
-            "question": "Vì sao việc phát âm và viết đúng tên bệnh nhân lại quan trọng trong môi trường đa văn hóa?",
-            "options": [
-              "Chỉ để trang trí bìa hồ sơ",
-              "Không có ý nghĩa gì về giao tiếp",
-              "Để giảm chi phí xét nghiệm máu",
-              "Thể hiện sự tôn trọng cá nhân, tránh gây căng thẳng và ngăn ngừa nhầm lẫn danh tính"
-            ],
-            "correctIndex": 3,
-            "explanation": "Sai tên hoặc phát âm cẩu thả dễ khiến bệnh nhân cảm thấy bị coi thường và tiềm ẩn nguy cơ sai sót nhận diện người bệnh."
-          },
-          {
-            "id": "lq_12_37_2",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
-            "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          }
-        ]
-      },
-      {
-        "id": "u12_s10",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 10",
-        "pageRange": "PDF tr.74–113",
-        "blocks": [
-          {
-            "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 10",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "7 I wish my son were OK and didn 't need to / hadn't needed to take antidepressant drugs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 Let's say you went / had gonehome and you weren't fully recovered. What wouldhappen?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "9 I wish I had done / could do things all over again now.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "10 If only I/oIIowe d / had followe d the advice the doctor gave me.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 tvtatch the two parts of the sentences. Then put the verbs in brackets into the Past Simple orthe Past Perfect. a she - (feel) more relaxed on the ward. b thenextshift-(turn) — up. c butthepatient-(go). d andthenl-(move)to — the capital. e so he - (be) aware of whatto do. f she - (finish)her clinic. g the police - (section) himagain. h they-(treat)himonce — before.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Decide which of the underlined verbs are incorrect and correct them.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Once I had graduatedl and finished my training, I had foundz a job in a hospital close to my home very quickly. I devoted3 a lot of time to that new job in psychiatry and I neglected my private life for quite a while. Looking back, I wish I didn't donea that. I keep saying to myself, if only I had taken up5 sport, even just walking. But it meant that by the time I had left the post and moved to my",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "present job,Ihadbeen6confident in dealingwith awide range of assessments. I had doneT many different assessments and worked with a variety of patients with different disorders.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "All this experience has helped further my career. Once the first week had passed in mypresent post,I realized how much I learnts in my previous post. 9 Communication — Photocopiable @ Oxford Universitv Press 99 — Card 1: Introductions Card 2: Seating hi'",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "introduce yourself and accompanying nurse - names and status f",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "ensure thatyouknownames of any people accompanying the patient and their relationship with the patient",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "ask if the patient wished these people to be present",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "do not use the patient's first name except at their request",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "arrange the room - several comfortable chairs of the same height",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "orient the chairs at an angle to each other -less confrontational, allows eye contact where necessary f — use a clipboard to take notes as you go along ,X — Card 3: Explanation Card 4: Documentation",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "think about meeting someone forthe first time - adopting social norms — informthe patient of yourstatus and speciality f — explainthe purpose of the interview",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "explain the reasons for referral as you understandthem",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "explain the information you have been told by the referrer — indicate how long the interview willlast /(",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "advise them you may wish to obtain further information from other sources",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "obtain consent to talk to any informants accompanyingthem",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "avoid traditional'consultation room' - desk with people on either side inappropriate — keep a written record - crucial",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "write up the account as you go alongmore accurate record — vwitelegibly f — sign — date ,X — order in a standard fashion",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "initially you may find it helpful to write out the standard headings on sheets of paperbeforehand f — 100 Photocooiable @ Oxford Universitv Press — lO Grammar test — 1 Do you like -",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Would you rather - 3 Do you dislike - 4 Would you like to - — 5 Doyouprefer- — 6 Wouldyouprefer- — 7 Doyouhate- — 8 Doyouenjoy- — fi/work/like/shift/on — As a general rule,",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 tvtatch the question beginnings (1-8) with as many endings (a-h) as you can — having to take lots of medication? a — having visltors throughout the day? b — to have someone with you during the interview? L — being on this ward? A — administer the painkiller yourself ? e",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "having a Marie Curie nurse coming in to help you at home to being in hospital? f",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "dealing with the challenges of working with terminally ill people? to call another familv member? Put the verbs in brackets into the correct form.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 Do you prefer - (have) everything explained to you or not to be told?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Jennifer dislikes - (work) on her own on the ward at night. 3 I can't stand - (wait) for things to happen.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 Would you iike - (move) into a home for a few weeks? 5 Helikes (follow) hisownroutineinthemorning. 6 I d rather - (stay) here as I feel much safer.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 Dr Medway detests - (see) people suffer unnecessarily.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8Danie]prefers-(surround)himselfwithpeopletobeingaloneat home with occasional visitors.",
-            "highlights": []
-          }
-        ],
-        "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
-        ],
-        "quiz": [
-          {
-            "id": "lq_12_38_0",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
-            "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          },
-          {
-            "id": "lq_12_38_1",
-            "question": "Chuyển câu trực tiếp 'I will come immediately' của bác sĩ tư vấn sang câu tường thuật (Reported speech):",
-            "options": [
-              "The consultant said he will came immediately.",
-              "The consultant said he would come immediately.",
-              "The consultant said he is coming immediately.",
-              "The consultant asked would he come immediately."
-            ],
-            "correctIndex": 1,
-            "explanation": "Trong câu tường thuật ở quá khứ, 'will' lùi thì thành 'would'."
-          },
-          {
-            "id": "lq_12_38_2",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
-            "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
-            ],
-            "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
-          }
-        ]
-      },
-      {
-        "id": "u12_s11",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 11",
-        "pageRange": "PDF tr.74–113",
-        "blocks": [
-          {
-            "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 11",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "Rearrange and expand the prompts in brackets to complete the sentences.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 (husband / not / visit / enjoy /l / my /in / hospice) — even though the environment was very pleasant. 2 (able / Andy / rather / be / work / return) — than spend time in hospital.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 (you / this / evening / prefer / do / something / different?) — I knowyou're fed up with staying in. 4 (you / prefer / do / something physical)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "than to do something mental to help take your mind off things?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 (stand / I / can't / see / my partner) in pain like this",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 (every day / dislike / Marina / to work / travel) by public transport",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 I know (at / the / home / at / moment / she / love / be),",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "but perhaps she should stay with us another day or so. / early) — so I can have the evening free. lO Communication — Photocopiable @ Oxford University Press 101 — 102 Photocooiable @ Oxford Universitv Press — ll Grammar test — l IsitOKifI — 2 Would you mind ifl — 3 Doyouthinkl 4 I'm sorryto disturb you, — 5 Wouldyoulikeme — 6 Excuseme.Couldyou — 7 Icanseeyou — 8 Doyoumindifl — 8 (Would/Iike)",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I Match the two parts of the sentences.In two cases there is more than one answer. a toopenitforyou? b could possibly talk to you for a few minutes? c but could you check this for me? d are busy,but we needyourhelp. e borrowedyourstethoscope? f use this PC? g occupythisdesk? h help me turnthis patient?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Use the prompts in brackets to complete the sentences. 1 (mind/if) — I rescheduled the clinic slightly?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 (I / see / busy / but) I don't quite understand the test results. 3 (oK / if) I borrowyour car during lunch?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 (Excuse / could) you move your chair just alittle?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 (think/l/possibly) use your roomto do some interviews?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 (sorry/disturb/but) you come andlook atthis patient for me?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 (mind / if) I helped them out in the orthopaedics clinic today? help you move the computer?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Complete the dialogues with appropriate questionsfrom 2. I Dr Barker.It's Dr Nizam inJones Ward. Ah. OK. Canyou give me justtwo minutes to finish — this report and I'll look at them for you.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Mmm, I'm sorry but I need to go out into town myself. ll Communication — Photocopiable @ Oxford University Press 103",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "-__!- r'rr-IRole Card 1 I Role Card 2 I You are a GP working in a small practice. You I You are a nurse. You like all the suggestions, but : fi have some moneyto spendto improve the o ot waitine area for patients in vour sursery. Y",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "_-._ -_Do_-_-_^---, ___ I you are not sure that the plasma screen is the i ng area for patients in your surgery. You i best use of money. You would like the money I I likeallthesuggestionsmade,butwouldmost I spentonpostersandleaflets. I ! tite to have t[Jplasma screen for patients to I I I . -- r I 1 watchWprogrammes. I rl",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Role Card 3 You are a receptionist. You think that the plasma screen would drive you mad, with TV or DVDs being on all day. AIso you think that redecoration and new seating / curtains are a priority. ltl",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Role Card4 You are a GP working in a small practrce and think that the plasma screen is not a good idea You think the decoration / refurbishment are priorities, along with new leaflets. --- ---- t! Suggestions forthe waiting area",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 plasma screen for patients to watch TV while waiting — 2 plasma screen for showing health promotion videos",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 new leaflets designed by the people in the surgery",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 new posters reflecting the ethnic mix of the patients — 5 magazine / newspaper rack and daily newspapers — 5 new curtains and seating and decorating — 7 toysforthechildren — I ... ; — i *--*.-'l — * .-. I — '-L:,,:.:, — L--- r_ri — 104 Photocopiable @ Oxford Universitv Press — l2 Grammar test — 3 I enquired when the clinic would start. 4 The caller said her child was very sick.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 Wnat aia the people say? Change the reported speech sentences into direct speech. 1 Dr Jones said that he would finish at 5 p.m.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Mrs Dean asked if she could change the appointment. 5 The nurse asked how I got there on my own.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 The receptionist asked what the patient's hospital number was. 7 He said he had had the illness once before.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 The doctor asked if I had ever had the illness before.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "9 The patient said that the problem had been getting worse. 10 The consultant said he would come immediately.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 Change the direct speech sentences into reported speech. Pay particular attention to the verbs.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 'I don't want to stay in the hospital overnight,'said Mr Harmen.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 'Why didn't you come sooner?'the nurse asked the patlent.",
-            "highlights": []
-          }
-        ],
-        "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
-        ],
-        "quiz": [
-          {
-            "id": "lq_12_39_0",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
-            "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
-            ],
-            "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
-          },
-          {
-            "id": "lq_12_39_1",
-            "question": "Vì sao việc phát âm và viết đúng tên bệnh nhân lại quan trọng trong môi trường đa văn hóa?",
-            "options": [
-              "Chỉ để trang trí bìa hồ sơ",
-              "Không có ý nghĩa gì về giao tiếp",
-              "Để giảm chi phí xét nghiệm máu",
-              "Thể hiện sự tôn trọng cá nhân, tránh gây căng thẳng và ngăn ngừa nhầm lẫn danh tính"
-            ],
-            "correctIndex": 3,
-            "explanation": "Sai tên hoặc phát âm cẩu thả dễ khiến bệnh nhân cảm thấy bị coi thường và tiềm ẩn nguy cơ sai sót nhận diện người bệnh."
-          },
-          {
-            "id": "lq_12_39_2",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
-            "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          }
-        ]
-      },
-      {
-        "id": "u12_s12",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 12",
-        "pageRange": "PDF tr.74–113",
-        "blocks": [
-          {
-            "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 12",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "3 'l'11book you another appointment,'said the receptionist.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 'l haven't slept very well for several nights,'said Mr Connor.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 'When did you last have a drink?'the nurse asked me. 6 'l want to get up for a while,'said the patlent.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 'l didn't bring any bed clothes with me,'said Mrs lames. 8 'How has the wound healed?'the doctor asked.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Change the direct speech sentences into reported speech. Pay particular attention to the adverbs of time and the pronouns.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 'My wife had her operation yesterday,'said Mr Aitkin.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 'I am leaving hospital this afternoon,'said the patient.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 'Take the tablets until tomorrow evenlng,'said the nurse to Mrs Gonzalez.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 'When did you first feel the pain in your left arm, Mr Jones?'asked Dr Clarke.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 'You can book the appointment for tomorrow,'said the consultant to Miss Downs. 6 'We can do the procedure now,'said Dr Brandt.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "7 'Can you do the test today?'the doctor asked the phlebotomist.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 'Why can't I have the operation this morning?'asked Mrs Patel. l2 Communication — ?--- ---.- I l.t r Role Card 1",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "! Vou are the chairperson of a hospital trust F who is in favour of the first four items on the o ot agenda. You think item 1 on the agenda is a",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I priority and think the best way to do 5 and 6 is I; I ronaveopenoays. I",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I I Role Card 3 I .. ; You are a nurse and think item 6 on the agenda r is a priority. You think an open day is a good I idea. You also think that lifts would help — Photocopiable @ Oxford University Press",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Role Card 2 I You are a doctor in a hospital and you are a bit : wary of item 3 because you think consultants i should be appointed according to merit. You I are open to suggestions. You think item 2 on I the agenda is i priority. You don't think an : open day is a good idea for items 5 and 6. I — Role Card4 :",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "You are a doctor in a hospital. You think items i 3 and4 are priorities, but you think too much I money is spent on unnecessary events. You I don't ihinli an open day is a goba idea for items : 5 and 6. Youthinkthere are betterways : ltt — I patients and staff. I I — -rlt — ' Agendaformeeting",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 Building lifts for disabled patients and staff 2 Printing hospital leaflets in Braille and other languages",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Improving the male / female balance in the workforce - there are more men in high positions in consultant posts",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 Improvingthe male /female balance inthe workforce - there are more men in high positions in administration",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 Promoting diversity in the hospital generally 5 Reaching all sectors of the community — 106 Crammartests key — Unit I lr",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "has beenwaiting 've taught is /'s checking is getting 've been getting — 6 wait — 7 hasbeenteaching — 8 talks — 9 checks — 10 istalking — 5 2r — ... how long youhave hadthe painin your chest? ... whetheryou have ever had an operation before? ... howlong yourbackhas beentroubling you? ... where the pain starts off? ... whatthe pain is like? ... where you getthe pain? 6 lr",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "What's your date of birth? / Can you tell me what your date ofbirth is?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "VVhat's your family name? / Can you tell me what yourfamily name is?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "V1/hat's the time of your appointment? / Can you tell me what the time of your appointment is?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "What's your hospital number? / Can you tell me what your hospital number is?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Do you have any brothers and sisters? / Can you tell me whether you have any brothers and sisters?",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "What's your job? / Can you tell me what your job is? Unit 2 — I t haveregisteredregistered — 2 has sonewent — 3 Did vou live Have vou lived — 4 didn't receive haven't received — 5 were not have not been — 6 hassivensave — 7 haveseensaw — 8 havetakentook — t has suddenly stopped suddenly stopped — L0 have arrived arrived — 2t — 6 have fiust)performed 7 haven't received — has been — booked — z — 8 caught — finished — 9 Have (you)met — began — have (you)had — 10 started — 5 lr — Have you been abroad this year? Yes, (I have). Where didyou go? I went to India. Were you sick while you were there? No, (Iwasn't). Have you felt sick ever since you returned? No, (Ihaven't). When didyou start feeling sick? t_0 — I started feeling sick two weeks ago. Unit 3",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "I f (Vou) ask the patient to clench his / her fist several — times. 2 Don't forget to prepare the equipment.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 (You) apply the tourniquet near the vein site. 4 Don't forget to check the identity of the patient.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 (You) ask the patient to stretch out his / her arm and rest it on a pillow.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "(You) select the appropriate vein. (You) introduce yourselfto the patient. (You) clean the area with an alcohol swab.",
-            "highlights": []
-          }
-        ],
-        "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
-        ],
-        "quiz": [
-          {
-            "id": "lq_12_40_0",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
-            "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          },
-          {
-            "id": "lq_12_40_1",
-            "question": "Chuyển câu trực tiếp 'I will come immediately' của bác sĩ tư vấn sang câu tường thuật (Reported speech):",
-            "options": [
-              "The consultant said he will came immediately.",
-              "The consultant said he would come immediately.",
-              "The consultant said he is coming immediately.",
-              "The consultant asked would he come immediately."
-            ],
-            "correctIndex": 1,
-            "explanation": "Trong câu tường thuật ở quá khứ, 'will' lùi thì thành 'would'."
-          },
-          {
-            "id": "lq_12_40_2",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
-            "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
-            ],
-            "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
-          }
-        ]
-      },
-      {
-        "id": "u12_s13",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 13",
-        "pageRange": "PDF tr.74–113",
-        "blocks": [
-          {
-            "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 13",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "I d like you to keep your leg nice and still for me, if youcan. 2t",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Could you tilt your head forward slightly for me? Now,Id like youto raise your arm a bit more for me if you can. Canyou just pop up onthe couch forme? Could you roll up your sleeve for me, please? Iust bring your knees up a bit further for me. Canyoutellme what your date of birth is, please? If you can, just lean forward slightly for me.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "9 Canyou just move a little more towards the edge of the trolleyfor me, please? 10 Canyou standupforme,please? Unit 4 — I t isprepared,iscarriedout — 2 perform — 3 areled — 4 is done — 5 is inserted — 6 are given — 7 used 8 obtained,anaesthetized — t happens — 10 is spent — 2 t theprocedtgeisperformedbyanurseinthis practice.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 The / A nurse uses a spray to numb the patient's throat.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 The / A doctor repeats the explanation to the patient if necessary. 4 Patients rarely react to instruments. 5 Appointments are arrangedbythereceptionist. 6 Thewoundis cleaned. 7 A painkiller is injected as required.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 The / A doctor explains the procedure to the patient.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "9 The syringe is inserted into the training manikin just here. 10 The / A nurse examines the patient first. lr — to be taken — you will be given / we'll give you — afterwards is rest for about an hour — willbe scheduled — arewrittendonm — we insert a tube down into the stomach — numbed / goingto be numbed",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "we askyouto lie on a couch on your left side facingthewall — Unit 5 — | 1 take... in — 5 getup — 2 vwote out 3 got into — 6 Iookedat — 7 pointedout — 4 cuts... dornm — 8 was taken out — Crammartests key 107 — 2 Possible answer",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "ACE inhibitors,like all medications, can cause side effects, but this does not mean that you will get them.I am just pointing them out to you so that you are aware of them. For example, some people can get a drycoughwhentakingthem. Sometimes they can also affect people's blood pressure. And in some people,ACE inhibitors can sometimes affect theirtaste,while others can get hives. Some people's kidneys can be affected and some people can have a high level of potassium intheir blood. 5 can — 31can — 6 can,may 7 may 8 can — 2 may — 3 can — 4 may — Unit 6",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "1 could trv set awav could trv to set awav / could trygetting away",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 cantotrvcantrv 3 should like totrvmisht Iike totrv",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 could for example took up could for example take up — 5 shouldn'tto overdo shouldn't overdo",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 oushtbeoushttobe 7 mipht like trv mieht like to trv — 1b 2a 3a 4b — 1 You ought to try to eat lean meat where possible.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 You might like to try cutting out chocolate gradually.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 You should walk up the stairs ratherthan use the lift. 4 You can reduce the amount of food you eat gradually.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 You could for example go for a walk with a friend.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "6 You shouldn't go shopping by car. You should go by bus, or even on foot. 7 You might like to try getting into the habit of walkingeveryday.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 You shouldn't fry food. You should steam or bake it. L, 3,6, 8 — Unit 7 — f rg 3e 5a 7h — 2c 4d 6b 8f — 108 Grammartests key — 2 t tflane develops afever,you'llneedtobecareful.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 If Timur loses any more weight, it will be better to bringhimin. 3 If the doctor arrives,I'll let you know.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "4 If you notice any change in Amir's condition, the switchboard will be able to bleep me.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "5 If Tom gets worse, we'Il transfer him to intensive care. 6 If Juan stabilizes and makes a speedy recovery we'll discharge him soon. 3r 2 — 6 were — wouldbe — doesn't go — 7 wouldprepare — 8 needed — were — will probably admit — 9is — 10 willkeep — did — Unit 8 I tao — o c c o — 4a — bc — b — 5a — 2aC bo — b — 6a — 3aC bo — c — b — 2 1 you,me,about,your — 2 you,are,at,do — 3 me,more,about — 4 about,your,are — 5 Can (Could),the (this),more — 6 did,the (your) — 7 Describe,for — 8 you, me, a, about, your — 9 your,about — 10 what,way — 7a4 c8 e1 96 b2 d5 f 3 h7 — Unit 9 lr — 6 were — had contacted — 7 didn'tneedto — hadbrought — 8 went — didn't have to — 9 coulddo — borrowed — 10 hadfollowed — allowed — f hadfinished /finished — c hadgone — e was — h hadtreated — g sectioned — b hadturned — 7 e — d moved — a felt — found — hadn't done — was — / (had learnt is also possible) — Unit lO — s b,d,f,g — L a,b,d,g — 6 a,b,c,d,f,g,h — 2e — 7 a,b,d,g — 3 a,b,d,g",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "8 a,b,d,g — 4e — 5 tofollow — L tohave — 6 stay — 2 working — 7 seeing — 3 waiting — 8 surrounding — 4 to move — 1 I didn't enjoy visiting my husband in the hospice — 2 Andy would rather be able to return to work",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 Would you preferto do something different this evening? 4 Would you prefer to do something physical — 5 I can't stand seeing my partner — 6 Marina dislikes travelling to work every day — 7 shedlovetobe at home atthe moment — 8 Iliketowork onthe early shift — Unit 11 — t f tg 3 b — 7d — 5a — 2e 4c — 8 f tg — 6h — 1 Would you mind if — 2 I canseeyouarebusy,but — 3 IsitOKif — 4 Excuse me, (but) could — 5 Doyouthinklcouldpossibly — 6 I'm sorryto disturb you, but could — 7 Would you mind if — 8 Wouldyoulikemeto — L6 2s 32 43 — Unit 12 — 6 3r — I t filfinishat5p.m. 2 Canlchangetheappointment? 3 Whenwillthe clinic start? 4 My child is very sick. 5 Howdidyou gethere onyourown? 6 What'syourhospitalnumber? 7 I have had the illness once before. 8 Have you ever had the illness before? 9 The problernhas been getting worse. 10 I'llcomeimmediately.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 1 Mr Harmen said (that) he didn't want to stay in the hospital overnight.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "2 The nurse asked the patient why he / she hadn't come sooner.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "3 The receptionist said (that) he / she would book another appointment. Crammartests key 109",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Mr Connor said (that) he had not slept verywel for several nights. The nurse asked me when I had last had a drink.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The patient said (that) he / she wanted to get up forawhile.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Mrs James said (that) she hadn't brought anybed clothes with her. The doctor asked howthe wound had healed.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Mr Aitkin said (that) his wife had had her operation the day before.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The patient said (that) he / she was leaving hospital that aft ernoon.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The nurse told Mrs Gonzalez to take the tablets untilthe evening ofthe next day.",
-            "highlights": []
-          }
-        ],
-        "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
-        ],
-        "quiz": [
-          {
-            "id": "lq_12_41_0",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
-            "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
-            ],
-            "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
-          },
-          {
-            "id": "lq_12_41_1",
-            "question": "Vì sao việc phát âm và viết đúng tên bệnh nhân lại quan trọng trong môi trường đa văn hóa?",
-            "options": [
-              "Chỉ để trang trí bìa hồ sơ",
-              "Không có ý nghĩa gì về giao tiếp",
-              "Để giảm chi phí xét nghiệm máu",
-              "Thể hiện sự tôn trọng cá nhân, tránh gây căng thẳng và ngăn ngừa nhầm lẫn danh tính"
-            ],
-            "correctIndex": 3,
-            "explanation": "Sai tên hoặc phát âm cẩu thả dễ khiến bệnh nhân cảm thấy bị coi thường và tiềm ẩn nguy cơ sai sót nhận diện người bệnh."
-          },
-          {
-            "id": "lq_12_41_2",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
-            "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          }
-        ]
-      },
-      {
-        "id": "u12_s14",
-        "title": "Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 14",
-        "pageRange": "PDF tr.74–113",
-        "blocks": [
-          {
-            "type": "callout",
-            "variant": "definition",
-            "title": "🎯 Hướng dẫn học Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys) — Bài 14",
-            "text": "Học trọn vẹn mẫu câu hội thoại bác sĩ – bệnh nhân, ghi chú giảng dạy và bài tập ngữ pháp tiếng Anh từ Oxford Medicine 1 kèm phát âm (🔊) và từ vựng đối chiếu."
-          },
-          {
-            "type": "paragraph",
-            "text": "Dr Clarke asked Mr Jones when he had first felt the pain in his left arm.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The consultant said (that)Miss Downs could book the appointment for the next day / the day after. / The consultant told Miss Downs that she could book...",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Dr Brandt said (that) they could do the procedure then / atthat moment.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "The doctor asked the phlebotomist if he / she could do the test that day.",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Mrs Patel askedwhy she couldn't have the operation that morning. negative and positive, respectively — -ve+ve — tl*",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "increase4 decreased, and normal, respectively (eg serum level) diagnosis; AA means differential diagnosis (Iist of possibilities) — A;AA — antibody — Ab ABC",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "airway, breathing, and circulation: basic life support arterial blood gas — ABG — ante cibum (before food) — Ac",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "ad libitum; as much/as oft en as wanted (Latin for atpleasure) — adlib — AIDS",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "acquired immunodefi cienry syndrome abdominal x-ray (plain) — A)(R Bd",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "bis dfe (twice a day) British Medical loumal/British Medical Association — BM]/BII'IA — British N ational F ormulary — BNF — BP — bloodpressure beats per minute (eg pulse) — bPm Ca ccu — cancer — coronarycareunit — coronaryheart disease contraindications — CHD — CI cNs — centralnervous system",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "chronic obstructive pulmonary disease cardiopulmonary resuscitation — COPD — CPR — chronic renal failure c-reactive protein — CRF — CRP csF — cerebrospinalfluid computertomography — CT cvs cxR d — cardiovascular system — chestx-ray day(s) (also expressed as /7) — dl — decilitre Department of Health (UK) — DoH (orDH) — D&V — diarrhoea and vomiting — deep venous thrombosis electrocardiogram — DvT ECG — echocardiogram ear, nose, and throat — Echo — ENT",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "endoscopic retrograde cholangiopancreatography; see also MRCP — ERCP — examination under anaesthesia — EUA — foreignbody — FB — fullbloodcount fullrange of movements gram — FBC — FroM — g — general anaesthetic — GA — Glasgow coma scde gastrointestinal — GCS — GI — general practitioner — GP cu(M) h TIAV — genitourinary (medicine) — hour — hepatiilsAvirus haemoglobin — Hb — HBsAg/HB\\l hepatitis B surface antigen/hepatitis B — virus — HC\\l(HDV) hepatitisCvirus(HDVishepatitisDvirus) — human immunodefi cienry virus — HIV — hormone replacemerft therapy — HRT — Hs\\I — herpes simplexvirus infl ammatory bowel disease — IBD — IBW IM — idealbodyweight intramuscular — international normalized ratio (prothrombin ratio) — INR — ITU — intensive therapy unit — iu — international unit — intravenous (infusion) — Iv(I) IAMA — Iournal of the American Medical Association — Kg t — kilogram — litre leanbodyweight — I3W — IST — Iiver function test",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Iiver, kidney (R), kidney (t), spleen — TJ(KS I^P tUQ — lumbarpuncture — left upper quadrant — pg — microgram — morning (from Latin; the'e' may be written'6') — mane — MAOI — monoamine oxidase inhibitors — MC&S — microscopy, culture and sensitivity — mg — milligram — MI — myocardial infarction — min(s) — minute(s) — mt — millilitre — mmHg — millimetres of mercury — MND — motorneurone disease — MRCP",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "magnetic imaging cholangiopancreatography (also Member of Royal College of Physicians) — MRI — magnetic resonance imaging — MRSA — methicillin-resistant Stap hylo c o c cus aure us — MS — multiple sclerosis — NAD — nothing abnormal detected — NBM — nilbymouth — ND — notifiable disease — n8 NG(r) — nanoSram — nasogastric (tube) — National Health Service (UK) — NHS — NICE",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "National Institute for Health and Clinical Excellence www.nice.org.uk — Nocte — at night — NR — normalrange — N&V — nausea and/orvomiting — omni die (once daily) — od — OD — overdose — OHCMT",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Oxford Handbook of Clinical Medicine,Te, OUP,Longmore et al — oHcsS",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Oxford Handbook of Clinical Specialties,8e, OUB Collier & Longmore — OHFPz",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Oxford Handbookfor the Foundation Programme,ze, OUP, Hurley et al — OHGPz",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Oxford Handbook of General Practice, ze, OUB Simon et al — OHPz",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "Oxford Handbook of Psychiatry, ze, OUP, Semple et al — OHPC",
-            "highlights": []
+            "variant": "tip",
+            "title": "Hướng dẫn Thực hành Hoạt động Giao tiếp — Units 5 & 6",
+            "text": "Unit 5: Kiểm tra chéo đơn thuốc (Thẻ A, C đúng; Thẻ B, D chứa lỗi sai về tên thuốc, liều mg, tần suất hoặc đường dùng — kỹ năng sống còn để tránh sai sót kê đơn!). Unit 6: Đóng vai Bác sĩ và Bệnh nhân thương lượng kế hoạch thay đổi lối sống thực tế."
           },
           {
             "type": "bilingual",
-            "en": "Oxford Handbook of Palliative Care,OUP, Watson et al — omni mane (in the morning); omni nocte (at night) — om;on — OPD — out-patients department — oRh- — blood group O, Rh negative — OT — occupational therapist — pulmonaryembolism peak expiratory flow (rate) — PE — PEF(R)",
-            "vi": "Thuật ngữ cần nhớ: Palliative Care (Chăm sóc giảm nhẹ nhằm tối ưu chất lượng sống và kiểm soát đau)",
-            "vocab": [
-              {
-                "term": "Palliative Care",
-                "meaning": "Chăm sóc giảm nhẹ nhằm tối ưu chất lượng sống và kiểm soát đau",
-                "ipa": ""
-              }
-            ],
+            "en": "Unit 5 & 6 Grammar Focus: Unit 5 tests medical phrasal verbs (write out, get into, cut down, point out) and hedging side effects with 'can / may'. Unit 6 practises spotting modal verb errors ('shouldn't to overdo' -> 'shouldn't overdo') and giving encouraging lifestyle advice.",
+            "vi": "Trọng tâm Grammar Test Units 5–6: cụm động từ kê đơn, dùng 'can/may' khi giải thích tác dụng phụ thuốc ức chế men chuyển (ACE inhibitors), và sửa lỗi ngữ pháp động từ khuyết thiếu khi khuyên thay đổi lối sống.",
             "highlights": [
-              "Palliative Care"
+              "ACE inhibitors",
+              "modal verb errors",
+              "drug details"
             ]
           },
           {
-            "type": "paragraph",
-            "text": "pupils equal and reactive to light and accommodation past medical history peros (bymouth) — PERI.A — PMH — PO",
-            "highlights": []
+            "type": "image",
+            "src": "images/oxf_p_92.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp & Phiếu Thuốc Bệnh nhân Unit 5 (Grammar Test 5 — Dealing with Medication)",
+            "pageRef": "tr.92"
           },
           {
-            "type": "paragraph",
-            "text": "per rectum (bythe rectum) pro re nata (as required) per vaginam (bythe vagina) — PR — PRN — PV",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "quater die sumendus (to be taken 4x daily); qqhquarta quaque hora: every 4h right rheumatoid arthritis red blood cell randomized control trial respiratory function tests Rh; not an abbreviation, but derived from the rhesus monkey right upper quadrant — qds;qqh — R — RA — RBC — RCT — RFT — Rh — RUQ — second(s) side-effect(s) — S or sec — SE soB",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "short ofbreath (SOB(O)E: short ofbreath on exercise) — slow-release (also called MR, modifiedrelease) — SR — statim (immediately; as initial dose) — Stat",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "sexually-transmitted disease or sexuallytransmitted infection — STD/STI — sv(n) — slmdrome — T\" TB",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "temperature tuberculosis ter die sumendus (to be taken 3 times a day) — tds tid",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "ter in dte (3 times a day) temperature, pulse, and respirations count — TPR u",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "units urea and electrolytes and creatinine ultrasound (scan) — U&E us(s) WBC;WCC",
-            "highlights": []
-          },
-          {
-            "type": "paragraph",
-            "text": "white blood cell:white blood cell count week(s) year(s) — wk(s) vr(s) — tsBN 978-0-1 9-402301 -6 ilililltil — OXFORD ENGLISH",
-            "highlights": []
+            "type": "image",
+            "src": "images/oxf_p_94.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp & Thẻ Tư vấn Lối sống Unit 6 (Grammar Test 6 — Lifestyle)",
+            "pageRef": "tr.94"
           }
         ],
         "summary": [
-          "Nắm vững tình huống giao tiếp lâm sàng và ngữ pháp trọng tâm trong Unit 12: Đa dạng Văn hóa & Đáp án Tổng hợp (Diversity & Answer Keys).",
-          "Thực hành đặt câu hỏi mở, giải thích dễ hiểu và trấn an bệnh nhân chuẩn Oxford."
+          "Thực hành đối chiếu đơn thuốc (tên thuốc, liều, tần suất, đường dùng, liều tối đa 24h) để phát hiện sai sót ở Unit 5.",
+          "Viết lời giải thích tác dụng phụ của nhóm thuốc ACE inhibitors bằng 'can / may' nhẹ nhàng.",
+          "Sửa 7 lỗi ngữ pháp thường gặp với động từ khuyết thiếu (could try, ought to, might like to, shouldn't + V) ở Unit 6."
         ],
         "quiz": [
           {
-            "id": "lq_12_42_0",
-            "question": "Khi khám bệnh qua phiên dịch viên y khoa (medical interpreter), bác sĩ nên hướng ánh nhìn và đặt câu hỏi như thế nào?",
+            "id": "p2_q7",
+            "question": "Hoạt động giao tiếp Unit 5 luyện kỹ năng thực tế nào trong bệnh viện?",
             "options": [
-              "Nhìn và nói trực tiếp với bệnh nhân bằng ngôi thứ hai ('How are you feeling?')",
-              "Chỉ nhìn phiên dịch viên và nói 'Ask him how he feels'",
-              "Nói thật nhanh để phiên dịch viên tự tóm tắt",
-              "Nhờ người thân là trẻ em dịch các thông tin phẫu thuật phức tạp"
-            ],
-            "correctIndex": 0,
-            "explanation": "Nói trực tiếp với bệnh nhân giúp duy trì mối quan hệ thầy thuốc – người bệnh và thể hiện sự tôn trọng."
-          },
-          {
-            "id": "lq_12_42_1",
-            "question": "Chuyển câu trực tiếp 'I will come immediately' của bác sĩ tư vấn sang câu tường thuật (Reported speech):",
-            "options": [
-              "The consultant said he will came immediately.",
-              "The consultant said he would come immediately.",
-              "The consultant said he is coming immediately.",
-              "The consultant asked would he come immediately."
-            ],
-            "correctIndex": 1,
-            "explanation": "Trong câu tường thuật ở quá khứ, 'will' lùi thì thành 'would'."
-          },
-          {
-            "id": "lq_12_42_2",
-            "question": "Chữ viết tắt 'NAD' ghi ở phần khám tim phổi trong bệnh án tiếng Anh có nghĩa là gì?",
-            "options": [
-              "Needs immediate admission",
-              "No antibiotic dosage",
-              "Nothing Abnormal Detected (Không phát hiện bất thường)",
-              "New acute disease"
+              "Đặt lịch hẹn khám",
+              "Tư vấn dinh dưỡng trẻ nhỏ",
+              "Đối chiếu và phát hiện lỗi sai trên phiếu thuốc (liều, đường dùng, tần suất)",
+              "Đọc phim X-quang"
             ],
             "correctIndex": 2,
-            "explanation": "NAD = Nothing Abnormal Detected, dùng khi kết quả thăm khám cơ quan đó bình thường."
+            "explanation": "Instructions Unit 5: đối chiếu Thẻ A/C (đúng) và B/D (sai) về chi tiết đơn thuốc bệnh nhân."
+          },
+          {
+            "id": "p2_q8",
+            "question": "Câu khuyên bệnh nhân nào trong Unit 6 mắc lỗi ngữ pháp và cần sửa lại?",
+            "options": [
+              "You should walk up the stairs.",
+              "You ought to try to eat lean meat.",
+              "You might like to try walking every day.",
+              "You shouldn't to overdo the exercise."
+            ],
+            "correctIndex": 3,
+            "explanation": "Sau 'shouldn't' dùng động từ nguyên mẫu không 'to': 'You shouldn't overdo the exercise.'"
+          },
+          {
+            "id": "p2_q9",
+            "question": "Trong Grammar Test 5, phần giải thích tác dụng phụ yêu cầu thực hành tư vấn nhóm thuốc tim mạch nào?",
+            "options": [
+              "ACE inhibitors (thuốc ức chế men chuyển)",
+              "Beta blockers",
+              "Statins",
+              "Diuretics"
+            ],
+            "correctIndex": 0,
+            "explanation": "Grammar Test 5 Key: giải thích tác dụng phụ của ACE inhibitors (ho khan, hạ huyết áp, thay đổi vị giác, nổi mề đay, tăng kali máu)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "partTitle": "Phần II — Hoạt động Giao tiếp, Grammar Tests & Đáp án (tr.80–111)",
+    "title": "Chương 14: Hoạt động Giao tiếp & Grammar Tests (Units 7–12)",
+    "pageRange": "PDF tr.95–106",
+    "sections": [
+      {
+        "id": "p2_u7_8",
+        "title": "14.1 Units 7–8: Trấn an Phụ huynh & Khai thác Lời kể Mở (Grammar Tests)",
+        "pageRange": "PDF tr.95–98",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "Hướng dẫn Thực hành Hoạt động Giao tiếp — Units 7 & 8",
+            "text": "Unit 7: Nhóm A (Card 1) và Nhóm B (Card 2) đóng vai phụ huynh lo lắng và bác sĩ nhi — phụ huynh chỉ kể một phần triệu chứng, bác sĩ phải hỏi đủ các dấu hiệu nặng để loại trừ và trấn an. Unit 8: 4 nhóm A, B, C, D luyện hỏi câu hỏi mở ('Can you tell me more about this?') để khai thác thông tin bệnh nhân giấu kín."
+          },
+          {
+            "type": "bilingual",
+            "en": "Unit 7 & 8 Grammar Focus: Unit 7 tests First vs Second Conditional ('If Jane develops a fever...' vs 'If he were well enough...'). Unit 8 contrasts closed vs open questions ('Are your bowels OK?' vs 'What about your bowels?') and sequences a full patient-centred consultation.",
+            "vi": "Trọng tâm Grammar Test Units 7–8: phân biệt Câu điều kiện loại 1 (tình huống thực) và loại 2 (giả định) trong nhi khoa; chuyển câu hỏi đóng sang câu hỏi mở khuyến khích người bệnh chia sẻ.",
+            "highlights": [
+              "First vs Second Conditional",
+              "open questions",
+              "reassure the parents"
+            ]
+          },
+          {
+            "type": "image",
+            "src": "images/oxf_p_96.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp & Thẻ Nhi khoa Unit 7 (Grammar Test 7 — Parents and Young Children)",
+            "pageRef": "tr.96"
+          },
+          {
+            "type": "image",
+            "src": "images/oxf_p_98.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp & Thẻ Giao tiếp Unit 8 (Grammar Test 8 — Communication)",
+            "pageRef": "tr.98"
+          }
+        ],
+        "summary": [
+          "Thực hành hỏi loại trừ các dấu hiệu báo động nhi khoa và trấn an phụ huynh ở Unit 7.",
+          "Rèn phản xạ dùng câu hỏi mở ('Tell me more about...', 'In what way...') thay cho câu hỏi Yes/No ở Unit 8.",
+          "Hoàn thành bài tập ghép câu điều kiện và sắp xếp hội thoại tại Grammar Test 7–8."
+        ],
+        "quiz": [
+          {
+            "id": "p2_q10",
+            "question": "Trong hoạt động giao tiếp Unit 7, bác sĩ đóng vai cần làm gì để trấn an phụ huynh?",
+            "options": [
+              "Kê đơn kháng sinh ngay lập tức",
+              "Hỏi hết các triệu chứng nặng có thể có và giải thích vì trẻ không có các dấu hiệu đó nên không quá nghiêm trọng",
+              "Nói phụ huynh tự lên mạng tra cứu",
+              "Từ chối khám bệnh"
+            ],
+            "correctIndex": 1,
+            "explanation": "Instructions Unit 7: hỏi về tất cả triệu chứng nặng và trấn an phụ huynh dựa trên những triệu chứng trẻ không mắc phải."
+          },
+          {
+            "id": "p2_q11",
+            "question": "Câu nào là câu hỏi mở tương ứng với câu hỏi đóng 'Is your general health OK?' trong Grammar Test 8?",
+            "options": [
+              "Are you sick?",
+              "Do you feel fine?",
+              "Tell me about your general health.",
+              "Have you got a fever?"
+            ],
+            "correctIndex": 2,
+            "explanation": "Grammar Test 8: 'Tell me about your general health' khuyến khích bệnh nhân mô tả rộng hơn là chỉ trả lời Yes/No."
+          },
+          {
+            "id": "p2_q12",
+            "question": "Câu điều kiện 'If we have a bed free on the ward, we will admit him' thuộc loại nào?",
+            "options": [
+              "Câu điều kiện loại 0",
+              "Câu điều kiện loại 3",
+              "Câu điều kiện loại 2",
+              "Câu điều kiện loại 1 (tình huống thực tế có thể xảy ra)"
+            ],
+            "correctIndex": 3,
+            "explanation": "Thì hiện tại đơn + will + V là câu điều kiện loại 1 cho khả năng có thật."
+          }
+        ]
+      },
+      {
+        "id": "p2_u9_10",
+        "title": "14.2 Units 9–10: Phỏng vấn Tâm thần & Chăm sóc Cuối đời (Grammar Tests)",
+        "pageRange": "PDF tr.99–102",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "rule",
+            "title": "Hướng dẫn Thực hành Hoạt động Giao tiếp — Units 9 & 10",
+            "text": "Unit 9: Đóng vai bác sĩ thực tập và giảng viên rà soát lại các bước mở đầu buổi khám tâm thần bằng thẻ trình tự (dùng 'After I had...' cho bước đã làm và 'I wish I had...' cho bước bỏ sót có dấu X). Unit 10: Thảo luận nhóm về các bức ảnh môi trường chăm sóc bệnh nhân giai đoạn cuối dưới góc độ nhu cầu xã hội, sự thoải mái và văn hóa."
+          },
+          {
+            "type": "bilingual",
+            "en": "Unit 9 & 10 Grammar Focus: Unit 9 tests Past Simple vs Past Perfect (e.g. 'had contacted', 'had been sectioned') in psychiatric histories. Unit 10 practises verb patterns for expressing preferences ('prefer', 'would rather', 'dislike', 'can't stand', 'would love').",
+            "vi": "Trọng tâm Grammar Test Units 9–10: sử dụng Past Perfect trong bệnh sử tâm thần (nhập viện bắt buộc — sectioned) và chia đúng dạng động từ (V-ing vs to-V vs V nguyên mẫu) sau prefer, would rather, dislike, can't stand.",
+            "highlights": [
+              "sectioned",
+              "would rather",
+              "I wish I had"
+            ]
+          },
+          {
+            "type": "image",
+            "src": "images/oxf_p_100.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp & Thẻ Phỏng vấn Tâm thần Unit 9 (Grammar Test 9 — Psychiatry)",
+            "pageRef": "tr.100"
+          },
+          {
+            "type": "image",
+            "src": "images/oxf_p_102.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp & Thảo luận Chăm sóc Cuối đời Unit 10 (Grammar Test 10 — Terminal Illness)",
+            "pageRef": "tr.102"
+          }
+        ],
+        "summary": [
+          "Thực hành tự đánh giá buổi khám tâm thần bằng 'After I had...' và 'I wish I had...' ở Unit 9.",
+          "Phân tích ưu nhược điểm các môi trường chăm sóc cuối đời (tại nhà, hospice, bệnh viện) theo góc độ văn hóa ở Unit 10.",
+          "Thành thạo cấu trúc ngữ pháp diễn đạt nguyện vọng bệnh nhân ở Grammar Test 10."
+        ],
+        "quiz": [
+          {
+            "id": "p2_q13",
+            "question": "Trong hoạt động giao tiếp Unit 9, các dấu 'X' trên thẻ bước phỏng vấn tâm thần dùng để luyện cấu trúc nào?",
+            "options": [
+              "I wish I had... (diễn tả điều bác sĩ tiếc là đã quên chưa làm)",
+              "If I were you...",
+              "You must...",
+              "I am going to..."
+            ],
+            "correctIndex": 0,
+            "explanation": "Instructions Unit 9: 'and I wish I had... to describe the steps they didn't take and wish that they had.'"
+          },
+          {
+            "id": "p2_q14",
+            "question": "Cấu trúc nào đúng sau động từ 'can't stand' (không thể chịu được) trong Grammar Test 10?",
+            "options": [
+              "I can't stand to seeing my partner in pain.",
+              "I can't stand seeing my partner in pain.",
+              "I can't stand saw my partner.",
+              "I can't stand for see."
+            ],
+            "correctIndex": 1,
+            "explanation": "'Can't stand + V-ing' (Key 10.3: 'I can't stand seeing my partner')."
+          },
+          {
+            "id": "p2_q15",
+            "question": "Trong hoạt động Unit 10, tiêu chí nào KHÔNG nằm trong danh sách phân tích môi trường chăm sóc bệnh nhân giai đoạn cuối?",
+            "options": [
+              "Nhu cầu xã hội và sự thoải mái",
+              "Quyền kiểm soát tình huống và người xung quanh",
+              "Lợi nhuận kinh doanh của phòng khám",
+              "Sự tôn trọng và an toàn cho người bệnh"
+            ],
+            "correctIndex": 2,
+            "explanation": "Instructions Unit 10 liệt kê: social needs, maintaining control, comfort, controlling who is around, respect, safety."
+          }
+        ]
+      },
+      {
+        "id": "p2_u11_12",
+        "title": "14.3 Units 11–12: Giải quyết Vấn đề Nhóm & Đa dạng Văn hóa (Grammar Tests)",
+        "pageRange": "PDF tr.103–106",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "tip",
+            "title": "Hướng dẫn Thực hành Hoạt động Giao tiếp — Units 11 & 12",
+            "text": "Unit 11: Nhóm 4 người đóng vai thảo luận phương án chi ngân sách cải tạo phòng chờ phòng khám GP theo sở thích trên thẻ vai. Unit 12: Nhóm 4 người họp ủy ban cải thiện tính đa dạng văn hóa tại bệnh viện trong 20–30 phút và cử người báo cáo kết quả."
+          },
+          {
+            "type": "bilingual",
+            "en": "Unit 11 & 12 Grammar Focus: Unit 11 tests polite request openings ('Would you mind if...', 'Is it OK if...', 'Do you think I could possibly...'). Unit 12 tests transforming direct speech into reported speech and back (statements, Yes/No questions, Wh-questions, and time shifts like 'yesterday' -> 'the day before').",
+            "vi": "Trọng tâm Grammar Test Units 11–12: ghép và hoàn thành câu yêu cầu lịch sự với đồng nghiệp; chuyển đổi qua lại giữa câu trực tiếp và câu tường thuật (Reported Speech) kèm quy tắc đổi trạng từ thời gian.",
+            "highlights": [
+              "Would you mind if",
+              "reported speech",
+              "the day before"
+            ]
+          },
+          {
+            "type": "image",
+            "src": "images/oxf_p_104.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp & Thẻ Thảo luận Nhóm Unit 11 (Grammar Test 11 — Working in a Team)",
+            "pageRef": "tr.104"
+          },
+          {
+            "type": "image",
+            "src": "images/oxf_p_106.jpg",
+            "caption": "Đề kiểm tra Ngữ pháp & Thẻ Ủy ban Đa dạng Unit 12 (Grammar Test 12 — Diversity at Work)",
+            "pageRef": "tr.106"
+          }
+        ],
+        "summary": [
+          "Luyện kỹ năng thương lượng nhóm (Unit 11) và họp ủy ban ra quyết định (Unit 12) bằng tiếng Anh.",
+          "Sử dụng thành thạo 8 mẫu câu đề nghị lịch sự với đồng nghiệp ở Grammar Test 11.",
+          "Chuyển đổi chính xác câu trực tiếp <-> câu tường thuật ở Grammar Test 12."
+        ],
+        "quiz": [
+          {
+            "id": "p2_q16",
+            "question": "Trong hoạt động giao tiếp Unit 11, nhóm 4 người cùng thảo luận quyết định vấn đề gì?",
+            "options": [
+              "Chọn thuốc kháng sinh mới",
+              "Sa thải nhân viên",
+              "Lịch trực cấp cứu",
+              "Cách chi tiền cải tạo phòng chờ của phòng khám bác sĩ gia đình (GP's surgery)"
+            ],
+            "correctIndex": 3,
+            "explanation": "Instructions Unit 11: 'come up with a decision about spending money on improving the waiting room of a GP's surgery.'"
+          },
+          {
+            "id": "p2_q17",
+            "question": "Khi chuyển câu trực tiếp có từ 'tomorrow' sang câu tường thuật (Grammar Test 12), ta đổi thành gì?",
+            "options": [
+              "the next day / the day after",
+              "the day before",
+              "that morning",
+              "yesterday"
+            ],
+            "correctIndex": 0,
+            "explanation": "Grammar Test 12 Key: 'tomorrow' -> 'the next day / the day after'."
+          },
+          {
+            "id": "p2_q18",
+            "question": "Mẫu câu nào dùng để đề nghị giúp đồng nghiệp một cách lịch sự (Grammar Test 11)?",
+            "options": [
+              "You must open it.",
+              "Would you like me to open it for you?",
+              "Give it to me now.",
+              "Why didn't you open it?"
+            ],
+            "correctIndex": 1,
+            "explanation": "Grammar Test 11: 'Would you like me to open it for you?' là lời đề nghị giúp đỡ lịch sự."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "partTitle": "Phần II — Hoạt động Giao tiếp, Grammar Tests & Đáp án (tr.80–111)",
+    "title": "Chương 15: Đáp án Grammar Tests (Units 1–12) & Bảng Viết tắt Y khoa",
+    "pageRange": "PDF tr.107–112",
+    "sections": [
+      {
+        "id": "p2_key_1_6",
+        "title": "15.1 Đáp án Đầy đủ Grammar Tests Units 1–6",
+        "pageRange": "PDF tr.107–108",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "rule",
+            "title": "Tra cứu & Tự kiểm tra Đáp án Ngữ pháp Units 1–6",
+            "text": "Bảng tổng hợp dưới đây cung cấp đáp án chính thức (Grammar Tests Key) cho các bài tập Unit 1 đến Unit 6, kèm giải thích điểm ngữ pháp trọng tâm để bác sĩ tự đối chiếu sau khi làm bài trên phiếu scan ở Chương 13."
+          },
+          {
+            "type": "table",
+            "title": "Đáp án Chính thức Grammar Tests — Units 1, 2 và 3",
+            "headers": [
+              "Unit",
+              "Bài tập & Đáp án chuẩn"
+            ],
+            "rows": [
+              [
+                "Unit 1",
+                "Ex 1: 1 has been waiting | 2 've taught | 3 is/'s checking | 4 is getting | 5 've been getting | 6 wait | 7 has been teaching | 8 talks | 9 checks | 10 is talking.\nEx 2: 1 ...how long you have had the pain in your chest? | 2 ...whether you have ever had an operation before? | 3 ...how long your back has been troubling you? | 4 ...where the pain starts off? | 5 ...what the pain is like? | 6 ...where you get the pain?\nEx 3: 1 What's your date of birth? / Can you tell me what your date of birth is? | 2 What's your family name? | 3 What's the time of your appointment? | 4 What's your hospital number? | 5 Do you have any brothers and sisters? | 6 What's your job?"
+              ],
+              [
+                "Unit 2",
+                "Ex 1 (Sửa lỗi): 1 registered | 2 went | 3 Have you lived | 4 haven't received | 5 have not been | 6 gave | 7 saw | 8 took | 9 suddenly stopped | 10 arrived.\nEx 2: 1 has been | 2 booked | 3 finished | 4 began | 5 has (just) performed | 6 haven't received | 7 caught | 8 Have (you) met | 9 have (you) had | 10 started.\nEx 3: 1 Have you been abroad this year? | 2 Yes, (I have). | 3 Where did you go? | 4 I went to India. | 5 Were you sick while you were there? | 6 No, (I wasn't). | 7 Have you felt sick ever since you returned? | 8 No, (I haven't). | 9 When did you start feeling sick? | 10 I started feeling sick two weeks ago."
+              ],
+              [
+                "Unit 3",
+                "Ex 1 (Thứ tự lấy máu): 1 Introduce yourself | 2 Check identity | 3 Prepare equipment | 4 Ask patient to stretch out arm and rest on pillow | 5 Apply tourniquet near vein site | 6 Ask patient to clench fist several times | 7 Select appropriate vein | 8 Clean area with alcohol swab.\nEx 2 (Lịch sự): 1 I'd like you to keep your leg nice and still for me, if you can. | 2 Could you tilt your head forward slightly for me? | 3 Now, I'd like you to raise your arm a bit more for me if you can. | 4 Can you just pop up on the couch for me? | 5 Could you roll up your sleeve for me, please? | 6 Just bring your knees up a bit further for me. | 7 Can you tell me what your date of birth is, please? | 8 If you can, just lean forward slightly for me. | 9 Can you just move a little more towards the edge of the trolley for me, please? | 10 Can you stand up for me, please?"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "title": "Đáp án Chính thức Grammar Tests — Units 4, 5 và 6",
+            "headers": [
+              "Unit",
+              "Bài tập & Đáp án chuẩn"
+            ],
+            "rows": [
+              [
+                "Unit 4",
+                "Ex 1: 1 is prepared, is carried out | 2 perform | 3 are led | 4 is done | 5 is inserted | 6 are given | 7 used | 8 obtained, anaesthetized | 9 happens | 10 is spent.\nEx 2: 1 The procedure is performed by a nurse in this practice. | 2 The/A nurse uses a spray to numb the patient's throat. | 3 The/A doctor repeats the explanation... | 4 Patients rarely react to instruments. | 5 Appointments are arranged by the receptionist. | 6 The wound is cleaned. | 7 A painkiller is injected as required. | 8 The/A doctor explains the procedure... | 9 The syringe is inserted into the training manikin just here. | 10 The/A nurse examines the patient first.\nEx 3: 1 to be taken | 2 you will be given / we'll give you | 3 afterwards is rest for about an hour | 4 will be scheduled | 5 are written down | 6 we insert a tube down into the stomach | 7 numbed / going to be numbed | 8 we ask you to lie on a couch on your left side facing the wall."
+              ],
+              [
+                "Unit 5",
+                "Ex 1: 1 take ... in | 2 wrote out | 3 got into | 4 cuts ... down | 5 get up | 6 looked at | 7 pointed out | 8 was taken out.\nEx 2 (ACE inhibitors): 'ACE inhibitors, like all medications, can cause side effects, but this does not mean that you will get them... some people can get a dry cough... affect blood pressure... affect taste... hives... kidneys... high level of potassium.'\nEx 3: 1 can | 2 may | 3 can | 4 may | 5 can | 6 can, may | 7 may | 8 can."
+              ],
+              [
+                "Unit 6",
+                "Ex 1 (Sửa lỗi): 1 could try to get away / getting away | 2 can try | 3 might like to try | 4 could for example take up | 5 shouldn't overdo | 6 ought to be | 7 might like to try.\nEx 2: 1b, 2a, 3a, 4b.\nEx 3: 1 You ought to try to eat lean meat where possible. | 2 You might like to try cutting out chocolate gradually. | 3 You should walk up the stairs rather than use the lift. | 4 You can reduce the amount of food you eat gradually. | 5 You could for example go for a walk with a friend. | 6 You shouldn't go shopping by car. You should go by bus, or even on foot. | 7 You might like to try getting into the habit of walking every day. | 8 You shouldn't fry food. You should steam or bake it. (Câu khuyên lịch sự tự nhiên: 1, 3, 6, 8)."
+              ]
+            ]
+          }
+        ],
+        "summary": [
+          "Đối chiếu chi tiết đáp án Grammar Tests Units 1–6 từ tr.106–107 sách gốc.",
+          "Ôn lại thứ tự 8 bước lấy máu tĩnh mạch (Unit 3) và mẫu câu tư vấn tác dụng phụ ACE inhibitors (Unit 5).",
+          "Ghi nhớ quy tắc không dùng 'to' sau 'shouldn't' và 'could' (Unit 6)."
+        ],
+        "quiz": [
+          {
+            "id": "p2_q19",
+            "question": "Theo đáp án Grammar Test Unit 1, câu nào đúng ngữ pháp khi chuyển thành câu hỏi gián tiếp: 'Can you tell me...'?",
+            "options": [
+              "...how long have you had the pain?",
+              "...how long did you had the pain?",
+              "...how long you have had the pain in your chest?",
+              "...that how long you have the pain?"
+            ],
+            "correctIndex": 2,
+            "explanation": "Grammar Test 1 Key Ex 2: '...how long you have had the pain in your chest?' (không đảo ngữ)."
+          },
+          {
+            "id": "p2_q20",
+            "question": "Theo đáp án Grammar Test Unit 3 Ex 1, bước đầu tiên trong quy trình lấy máu là gì?",
+            "options": [
+              "Apply the tourniquet",
+              "Ask the patient to clench his/her fist",
+              "Clean the area with an alcohol swab",
+              "Introduce yourself to the patient"
+            ],
+            "correctIndex": 3,
+            "explanation": "Bước đầu tiên luôn là tự giới thiệu với bệnh nhân, sau đó kiểm tra danh tính và chuẩn bị dụng cụ."
+          },
+          {
+            "id": "p2_q21",
+            "question": "Theo đáp án Grammar Test Unit 5 Ex 1, cụm động từ nào điền vào câu 'The doctor ___ a few benefits and side effects'?",
+            "options": [
+              "pointed out",
+              "wrote out",
+              "got into",
+              "cut down"
+            ],
+            "correctIndex": 0,
+            "explanation": "Point out = chỉ ra, giải thích rõ lợi ích và tác dụng phụ."
+          }
+        ]
+      },
+      {
+        "id": "p2_key_7_12",
+        "title": "15.2 Đáp án Đầy đủ Grammar Tests Units 7–12",
+        "pageRange": "PDF tr.109–110",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "rule",
+            "title": "Tra cứu & Tự kiểm tra Đáp án Ngữ pháp Units 7–12",
+            "text": "Bảng tổng hợp đáp án chính thức (Grammar Tests Key) cho Units 7 đến 12 — bao gồm Câu điều kiện nhi khoa, Câu hỏi mở, Past Perfect tâm thần, Động từ diễn đạt sở thích, Lời nhờ lịch sự và Câu tường thuật."
+          },
+          {
+            "type": "table",
+            "title": "Đáp án Chính thức Grammar Tests — Units 7, 8 và 9",
+            "headers": [
+              "Unit",
+              "Bài tập & Đáp án chuẩn"
+            ],
+            "rows": [
+              [
+                "Unit 7",
+                "Ex 1: 1g, 2c, 3e, 4d, 5a, 6b, 7h, 8f.\nEx 2: 1 If Jane develops a fever, you'll need to be careful. | 2 If Timur loses any more weight, it will be better to bring him in. | 3 If the doctor arrives, I'll let you know. | 4 If you notice any change in Amir's condition, the switchboard will be able to bleep me. | 5 If Tom gets worse, we'll transfer him to intensive care. | 6 If Juan stabilizes and makes a speedy recovery, we'll discharge him soon.\nEx 3: 1 would be | 2 doesn't go | 3 were | 4 will probably admit | 5 did | 6 were | 7 would prepare | 8 needed | 9 is | 10 will keep. Ex 4: 1, 3, 6, 8."
+              ],
+              [
+                "Unit 8",
+                "Ex 1: 1a, 2b, 3c, 4b, 5a, 6b (ghép câu hỏi mở/đóng phù hợp).\nEx 2: 1 you, me, about, your | 2 you, are, at, do | 3 me, more, about | 4 about, your, are | 5 Can (Could), the (this), more | 6 did, the (your) | 7 Describe, for | 8 you, me, a, about, your | 9 your, about | 10 what, way.\nEx 3 (Thứ tự hội thoại): 1e, 2b, 3f, 4a, 5c, 6g, 7h, 8d."
+              ],
+              [
+                "Unit 9",
+                "Ex 1: 1 had contacted | 2 had brought | 3 didn't have to | 4 borrowed | 5 allowed | 6 were | 7 didn't need to | 8 went | 9 could do | 10 had followed.\nEx 2: 1f had finished/finished | 2c had gone | 3e was | 4h had treated | 5g sectioned | 6b had turned | 7e/d moved | 8a felt.\nEx 3: 1 ✓ | 2 found | 3 ✓ | 4 hadn't done | 5 ✓ | 6 was | 7 ✓ (had learnt also possible)."
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "title": "Đáp án Chính thức Grammar Tests — Units 10, 11 và 12",
+            "headers": [
+              "Unit",
+              "Bài tập & Đáp án chuẩn"
+            ],
+            "rows": [
+              [
+                "Unit 10",
+                "Ex 1: 1 a,b,d,g | 2 e | 3 a,b,d,g | 4 e | 5 b,d,f,g | 6 a,b,c,d,f,g,h | 7 a,b,d,g | 8 a,b,d,g.\nEx 2: 1 to have | 2 working | 3 waiting | 4 to move | 5 to follow | 6 stay | 7 seeing | 8 surrounding.\nEx 3: 1 I didn't enjoy visiting my husband in the hospice | 2 Andy would rather be able to return to work | 3 Would you prefer to do something different this evening? | 4 Would you prefer to do something physical | 5 I can't stand seeing my partner | 6 Marina dislikes travelling to work every day | 7 She'd love to be at home at the moment | 8 I like to work on the early shift."
+              ],
+              [
+                "Unit 11",
+                "Ex 1: 1f/g | 2e | 3b | 4c | 5a | 6h | 7d | 8f/g.\nEx 2: 1 Would you mind if | 2 I can see you are busy, but | 3 Is it OK if | 4 Excuse me, (but) could | 5 Do you think I could possibly | 6 I'm sorry to disturb you, but could | 7 Would you mind if | 8 Would you like me to. Ex 3: 1b, 2e, 3d, 4c..."
+              ],
+              [
+                "Unit 12",
+                "Ex 1 (Chuyển sang trực tiếp): 1 I'll finish at 5 p.m. | 2 Can I change the appointment? | 3 When will the clinic start? | 4 My child is very sick. | 5 How did you get here on your own? | 6 What's your hospital number? | 7 I have had the illness once before. | 8 Have you ever had the illness before? | 9 The problem has been getting worse. | 10 I'll come immediately.\nEx 2: 1 Mr Harmen said he didn't want to stay in the hospital overnight. | 2 The nurse asked the patient why he/she hadn't come sooner. | 3 The receptionist said he/she would book another appointment. | 4 Mr Connor said he had not slept very well for several nights. | 5 The nurse asked me when I had last had a drink. | 6 The patient said he/she wanted to get up for a while. | 7 Mrs James said she hadn't brought any bed clothes with her. | 8 The doctor asked how the wound had healed.\nEx 3: 1 Mr Aitkin said his wife had had her operation the day before. | 2 The patient said he/she was leaving hospital that afternoon. | 3 The nurse told Mrs Gonzalez to take the tablets until the evening of the next day. | 4 Dr Clarke asked Mr Jones when he had first felt the pain in his left arm. | 5 The consultant said Miss Downs could book the appointment for the next day/the day after. | 6 Dr Brandt said they could do the procedure then/at that moment. | 7 The doctor asked the phlebotomist if he/she could do the test that day. | 8 Mrs Patel asked why she couldn't have the operation that morning."
+              ]
+            ]
+          }
+        ],
+        "summary": [
+          "Kiểm tra toàn bộ đáp án Grammar Tests Units 7–12 từ tr.108–109 sách gốc.",
+          "Chú ý sự khác biệt giữa 'didn't need to' / 'didn't have to' và 'had + V3' trong Unit 9.",
+          "Nắm chắc quy tắc lùi thì và đổi trạng từ thời gian (yesterday -> the day before, now -> then) trong Unit 12."
+        ],
+        "quiz": [
+          {
+            "id": "p2_q22",
+            "question": "Theo đáp án Grammar Test Unit 10 Ex 2, dạng động từ nào đúng sau 'Would you rather...' (câu 6)?",
+            "options": [
+              "staying",
+              "stay (nguyên mẫu không to)",
+              "to stay",
+              "stayed"
+            ],
+            "correctIndex": 1,
+            "explanation": "Grammar Test 10 Key Ex 2: 6 'stay' (would rather + V nguyên mẫu không to)."
+          },
+          {
+            "id": "p2_q23",
+            "question": "Theo đáp án Grammar Test Unit 12 Ex 3, câu 'I had my operation yesterday' được tường thuật lại như thế nào?",
+            "options": [
+              "...said his wife had her operation yesterday.",
+              "...said his wife has had her operation the day after.",
+              "...said his wife had had her operation the day before.",
+              "...asked if she had operation."
+            ],
+            "correctIndex": 2,
+            "explanation": "Past Simple ('had') lùi thành Past Perfect ('had had') và 'yesterday' đổi thành 'the day before'."
+          },
+          {
+            "id": "p2_q24",
+            "question": "Trong Grammar Test Unit 9 Ex 2, từ 'sectioned' có nghĩa là gì trong tâm thần học Anh?",
+            "options": [
+              "Phẫu thuật cắt bỏ",
+              "Chia thuốc theo ngày",
+              "Cho xuất viện ngay lập tức",
+              "Nhập viện điều trị tâm thần bắt buộc theo Đạo luật Sức khỏe Tâm thần"
+            ],
+            "correctIndex": 3,
+            "explanation": "Sectioned = bị giữ/nhập viện bắt buộc theo quy định pháp luật tâm thần để đảm bảo an toàn."
+          }
+        ]
+      },
+      {
+        "id": "p2_abbr",
+        "title": "15.3 Bảng Ký hiệu & Viết tắt Y khoa Chuẩn (Symbols and Abbreviations)",
+        "pageRange": "PDF tr.111–112",
+        "blocks": [
+          {
+            "type": "callout",
+            "variant": "definition",
+            "title": "Từ điển Tra cứu Nhanh Ký hiệu & Viết tắt Y khoa (tr.110–111 sách gốc)",
+            "text": "Toàn bộ hệ thống ký hiệu và chữ viết tắt chuẩn trong hồ sơ bệnh án, xét nghiệm và đơn thuốc của Oxford Medicine 1 được làm sạch 100% lỗi OCR và phân nhóm rõ ràng bên dưới để bác sĩ tra cứu nhanh."
+          },
+          {
+            "type": "table",
+            "title": "Nhóm 1: Ký hiệu, Chẩn đoán & Hệ cơ quan – Xét nghiệm (A–L)",
+            "headers": [
+              "Ký hiệu / Viết tắt",
+              "Tiếng Anh đầy đủ",
+              "Nghĩa tiếng Việt"
+            ],
+            "rows": [
+              [
+                "-ve / +ve",
+                "negative / positive",
+                "âm tính / dương tính"
+              ],
+              [
+                "↑ / ↓ / ↔",
+                "increased / decreased / normal",
+                "tăng / giảm / bình thường"
+              ],
+              [
+                "Δ / ΔΔ",
+                "diagnosis / differential diagnosis",
+                "chẩn đoán / chẩn đoán phân biệt"
+              ],
+              [
+                "Ab / ABC",
+                "antibody / airway, breathing, circulation",
+                "kháng thể / cấp cứu đường thở-hô hấp-tuần hoàn"
+              ],
+              [
+                "ABG / AXR / CXR",
+                "arterial blood gas / abdominal X-ray / chest X-ray",
+                "khí máu động mạch / X-quang bụng / X-quang ngực"
+              ],
+              [
+                "BNF / NICE",
+                "British National Formulary / Nat. Inst. for Health & Clinical Excellence",
+                "Dược thư Quốc gia Anh / Viện Chuẩn Y tế Anh"
+              ],
+              [
+                "BP / bpm",
+                "blood pressure / beats per minute",
+                "huyết áp / nhịp mỗi phút"
+              ],
+              [
+                "Ca / CCU / CHD",
+                "cancer / coronary care unit / coronary heart disease",
+                "ung thư / đơn vị mạch vành / bệnh mạch vành"
+              ],
+              [
+                "CI / CNS / CVS",
+                "contraindications / central nervous system / cardiovascular system",
+                "chống chỉ định / thần kinh trung ương / tim mạch"
+              ],
+              [
+                "COPD / CRF / CPR",
+                "chronic obstructive pulmonary disease / chronic renal failure / cardiopulmonary resuscitation",
+                "BPTNMT / suy thận mạn / hồi sinh tim phổi"
+              ],
+              [
+                "CRP / CSF / CT",
+                "C-reactive protein / cerebrospinal fluid / computer tomography",
+                "protein phản ứng C / dịch não tủy / chụp cắt lớp"
+              ],
+              [
+                "D&V / DVT / N&V",
+                "diarrhoea & vomiting / deep venous thrombosis / nausea & vomiting",
+                "tiêu chảy & nôn / huyết khối tĩnh mạch sâu / buồn nôn & nôn"
+              ],
+              [
+                "ECG / Echo / ENT",
+                "electrocardiogram / echocardiogram / ear, nose, and throat",
+                "điện tâm đồ / siêu âm tim / tai mũi họng"
+              ],
+              [
+                "ERCP / EUA / FB",
+                "endoscopic retrograde cholangiopancreatography / exam under anaesthesia / foreign body",
+                "nội soi mật tụy ngược dòng / khám dưới gây mê / dị vật"
+              ],
+              [
+                "FBC / FROM",
+                "full blood count / full range of movements",
+                "công thức máu / tầm vận động khớp đầy đủ"
+              ],
+              [
+                "GA / GCS / GI / GP",
+                "general anaesthetic / Glasgow coma scale / gastrointestinal / general practitioner",
+                "gây mê toàn thân / thang điểm Glasgow / tiêu hóa / BS gia đình"
+              ],
+              [
+                "Hb / HIV / HRT",
+                "haemoglobin / human immunodeficiency virus / hormone replacement therapy",
+                "huyết sắc tố / virus HIV / liệu pháp hormone thay thế"
+              ],
+              [
+                "IBD / INR / ITU",
+                "inflammatory bowel disease / international normalized ratio / intensive therapy unit",
+                "bệnh ruột viêm / chỉ số đông máu INR / hồi sức tích cực"
+              ],
+              [
+                "LFT / LKS / LP",
+                "liver function test / liver, kidney, spleen / lumbar puncture",
+                "chức năng gan / gan-thận-lách / chọc dò tủy sống"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "title": "Nhóm 2: Kê đơn, Đường dùng & Xét nghiệm (M–Y)",
+            "headers": [
+              "Ký hiệu / Viết tắt",
+              "Tiếng Anh đầy đủ",
+              "Nghĩa tiếng Việt"
+            ],
+            "rows": [
+              [
+                "ac / ad lib",
+                "ante cibum (before food) / ad libitum (as much as wanted)",
+                "trước khi ăn / tùy nhu cầu"
+              ],
+              [
+                "bd / tds / tid / qds / qqh",
+                "twice daily / 3x daily / 3x daily / 4x daily / every 4h",
+                "2 lần/ngày / 3 lần/ngày / 4 lần/ngày / mỗi 4 giờ"
+              ],
+              [
+                "od / om / on / mane / nocte",
+                "once daily / in the morning / at night / morning / at night",
+                "1 lần/ngày / buổi sáng / buổi tối"
+              ],
+              [
+                "PO / PR / PV / IV(I) / IM / SC",
+                "by mouth / by rectum / by vagina / intravenous / intramuscular / subcutaneous",
+                "uống / đặt hậu môn / đặt âm đạo / tĩnh mạch / tiêm bắp / dưới da"
+              ],
+              [
+                "PRN / Stat / SR",
+                "pro re nata (as required) / statim (immediately) / slow-release",
+                "khi cần / dùng ngay lập tức / phóng thích chậm"
+              ],
+              [
+                "mcg (μg) / mg / g / kg / ng",
+                "microgram / milligram / gram / kilogram / nanogram",
+                "các đơn vị khối lượng thuốc (tránh viết μg bằng tay)"
+              ],
+              [
+                "MC&S / MRSA / MS / MND",
+                "microscopy, culture & sensitivity / methicillin-resistant S. aureus / multiple sclerosis / motor neurone disease",
+                "soi-cấy-kháng sinh đồ / tụ cầu kháng methicillin / xơ cứng rải rác / bệnh nơ-ron vận động"
+              ],
+              [
+                "MI / NAD / NBM / ND",
+                "myocardial infarction / nothing abnormal detected / nil by mouth / notifiable disease",
+                "nhồi máu cơ tim / không phát hiện bất thường / nhịn ăn uống / bệnh phải khai báo"
+              ],
+              [
+                "NG(T) / NHS / OPD / OT",
+                "nasogastric (tube) / National Health Service / out-patients dept / occupational therapist",
+                "ống thông dạ dày / Dịch vụ Y tế Quốc gia Anh / khoa ngoại trú / chuyên viên hoạt động trị liệu"
+              ],
+              [
+                "PE / PEF(R) / PERLA",
+                "pulmonary embolism / peak expiratory flow rate / pupils equal & reactive to light & accommodation",
+                "thuyên tắc phổi / lưu lượng đỉnh / đồng tử đều phản xạ ánh sáng tốt"
+              ],
+              [
+                "PMH / RA / RBC / RCT",
+                "past medical history / rheumatoid arthritis / red blood cell / randomized control trial",
+                "tiền sử bệnh / viêm khớp dạng thấp / hồng cầu / thử nghiệm ngẫu nhiên có đối chứng"
+              ],
+              [
+                "RUQ / LUQ / SE / SOB(O)E",
+                "right/left upper quadrant / side-effect(s) / short of breath (on exercise)",
+                "hạ sườn phải/trái / tác dụng phụ / khó thở (khi gắng sức)"
+              ],
+              [
+                "TPR / U&E / US(S) / WBC (WCC)",
+                "temperature, pulse, respirations / urea & electrolytes / ultrasound scan / white blood cell (count)",
+                "mạch-nhiệt-nhịp thở / điện giải-ure / siêu âm / bạch cầu"
+              ]
+            ]
+          }
+        ],
+        "summary": [
+          "Tra cứu nhanh hơn 80 ký hiệu và chữ viết tắt y khoa chuẩn Anh (chẩn đoán, cận lâm sàng, đơn thuốc).",
+          "Phân biệt rõ cặp viết tắt dễ nhầm: PE (pulmonary embolism) vs PEFR, MI (myocardial infarction), NBM (nil by mouth), NAD (no abnormality detected).",
+          "Áp dụng bảng viết tắt này khi đọc hiểu hồ sơ bệnh án tiếng Anh và thi chứng chỉ y khoa quốc tế."
+        ],
+        "quiz": [
+          {
+            "id": "p2_q25",
+            "question": "Trong bảng viết tắt y khoa Anh, ký hiệu 'NBM' trước phẫu thuật hoặc nội soi có nghĩa là gì?",
+            "options": [
+              "Nil by mouth (nhịn ăn uống hoàn toàn)",
+              "Normal body mass",
+              "New blood measurement",
+              "No bleeding monitored"
+            ],
+            "correctIndex": 0,
+            "explanation": "NBM = Nil by mouth (nhịn ăn uống qua đường miệng)."
+          },
+          {
+            "id": "p2_q26",
+            "question": "Ký hiệu 'PERLA' khi khám thần kinh/mắt viết tắt của cụm từ nào?",
+            "options": [
+              "Painful eye, red lens area",
+              "Pupils equal and reactive to light and accommodation",
+              "Peripheral ear reflex left area",
+              "Pulmonary embolism risk level assessment"
+            ],
+            "correctIndex": 1,
+            "explanation": "PERLA = Pupils equal and reactive to light and accommodation (đồng tử hai bên đều, phản xạ ánh sáng và điều tiết tốt)."
+          },
+          {
+            "id": "p2_q27",
+            "question": "Ký hiệu 'ΔΔ' (hai hình tam giác) trong ghi chép bệnh án tiếng Anh có nghĩa là gì?",
+            "options": [
+              "Chẩn đoán xác định",
+              "Đau dữ dội",
+              "Chẩn đoán phân biệt (differential diagnosis)",
+              "Tăng gấp đôi liều"
+            ],
+            "correctIndex": 2,
+            "explanation": "Δ = diagnosis (chẩn đoán), ΔΔ = differential diagnosis (chẩn đoán phân biệt)."
           }
         ]
       }
