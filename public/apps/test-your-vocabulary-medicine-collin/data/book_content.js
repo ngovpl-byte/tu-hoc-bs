@@ -130,6 +130,21 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "List of contents Introduction . Adjectives 1 1 3 Symptoms & common illnesses 1 4 Symptoms & common illnesses 2 5 Diagnosis . Talking about patients - nouns 7 Pronunciation - word stress 1 8 Parts of the body crossword 1 9 How it works 1 10 Words with various meanings 11 12 Anagrams I Useful verbs . 13 Instruments & equipment Talking about patients - verbs . 15 The passive voice ...... 16 Parts of the body crossword 2 Adjectives 2 18 How it works 2 19 Nouns & verbs 20 Abbreviations 21 Opposites . . 22 Pronunciation - present tense .. 23 Word association ..... ..... 24 Anagrams 2 25 Two-word expressions .... ... 26 Pronunciation - word stress 2 . 27 Chemistry 28 Gap fill crossword 29 Odd one out . 30 Body parts - categories 31 Pronunciation - past tense . 32 More useful verbs . 33 Good advice . 34 Vocabulary record sheet 35 Communicative Crossword I . 36 Communicative Crossword 2 . 38 Communicative Crossword 3 . 40 Answers . 42 Introduction THE WORKSHEETS IN this book are based on the Peter Collin Publishing Dictionary of Medicine, 2nd ed. They contain a variety of exercises, all appropriate for students working in medicine. They can be used either for self study or in the classroom. The book is aimed at students with at least an intermediate level of English. However, many people who work in medicine have to read in English on a fairly regular basis. This means that you may find lower level students with the passive vocabulary to handle many of the worksheets. Specialist vocabulary Students will sometimes tell you that they have no problem with specialist vocabulary: I know the English of my job. It is not a good idea to take this statement at face value. It can often mean that they understar4 the vocabulary of their job when they read it, in a manual or rQrt for example. But knowing vocabulary involves more than simply recognizing it. Sometimes a student understands the meaning of a word when reading or listening, yet finds it difficult to remember when it is needed for speaking or writing. Students may remember the word, but use it incorrectly. This may be a grammatical problem, such as knowing that 'output' can be used both as a noun and as a verb. Or it may be a question of collocation: the way some words go together and some do not. For example, a surgeon may make an incision during an but when he wants a piece of bread he simply cuts it. Then there is the question of the sound of the word. Can the student pronounce it? And does she or he recognize it when s/he hears it pronounced? For these reasons - memory, use and sound - it is important to give students a chance to practise and play around with specialist vocabulary so that they can learn to use it more confidently and effectively."
+          },
+          {
+            "type": "image",
+            "file": "img_001.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_001.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_003.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_003.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_004.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_004.jpg"
           }
         ]
       }
@@ -267,6 +282,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Symptoms & common illnesses part 1 THESE WORDS ARE all used to talk about diseases: their symptoms and effects. Tick (V) the ones you understand. Check the others in the dictionary. 1 allergic reaction 5 0 9 2 blisters 3 cough 4 fever 0 6 inflammation 10 0 7 itchy 0 11 0 8 malformation 0 12 rash resistance running nose o o 13 14 15 16 spots stillbirth swell swollen Read the descriptions below and match them to the names of illnesses in the box on the right. 2 3 4 5 6 7 8 4 A common illness, the symptoms of which include inflammation of the nasal passages, sneezing, coughing, a running nose and fever. A common infectious viral disease of children, with mild fever, swollen lymph nodes and a rash. It can cause stillbirth or malformation of the unborn baby if it is caught by a mother while she is pregnant. allergic rhinitis co ryza infectious parotitis influenza rubella rubeola varicella pertussis An illness, usually started by a viral infection, whose symptoms include inflammation of the nasal passages, sneezing, coughing, and a running nose. At present there is no cure for it. An infectious disease of children, caused by a herpes virus, and characterised by fever and red which turn to itchy blisters. An infectious disease of children where the body is covered with a red rash. It can weaken the body's resistance to other disease, for example bronchitis and ear infections. If caught by an adult it can be very serious. An infectious disease of children, with fever and swellings in the salivary glands, caused by a paramyxovirus. An infectious disease affecting the bronchial tubes. The patient suffers from a severe cough and makes a loud noise when inhaling after a coughing fit. An inflammation in the nose and eyes caused by a reaction to flowers, their pollen and scent. O Peter Collin Publishing. Baæd on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "img_005.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_005.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_007.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_007.jpg"
           }
         ]
       }
@@ -414,6 +439,21 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Pronunciation word stress 1 ONE OF THE keys to English pronunciation is stress - emphasis. There are three possible patterns for three syllable words: A: •OO car-di-ac B: ex-am-ine C: OO• pre-ma-ture Read these four conversations. find all the three syllable words and classify them by their pronunciation. Put them in the correct sections of the table on the right. Dialogue I o When was she admitted to hospital ? At about four o'clock. O Has there been any improvement? No. Her condition's stable. We're waiting to how things develop. Dialogue 2 o What do you recommend ? Well, first of all: cut down on fatty o Is that all? No. Regular exercise, no smoking and keep alcohol to a minimum. Dialogue 3 O What's the problem? I went to give him his injection and I saw that he'd started to haemmorrhage. O We'll have to operate. Make sure all the equipment's prepared. I'll go down to the theatre and Dialogue 4 o So, is it serious? Don't worry. It's probably just an allergic reaction. O Are you just saying that to reassure me? You're fine. Look, I'm going to give you a prescription for some painkillers... Dialogue 5 O Have you got the test results yet ? Well, they're still incomplete, but it's clear that it's positive. o Any idea when infection took place ? I'd say five or six ago, but that's just an opinion. Do you want to see her medical history? Extension. Practise the dialogues with a partner. O Peter Collin Publishing. Group A: •OO 2 3 4 5 6 7 8 9 10 11 12 13 Group B: 2 3 4 5 6 7 8 9 10 11 Group c: 2 3 8 Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "img_008.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_008.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_009.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_009.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_010.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_010.jpg"
           }
         ]
       }
@@ -509,6 +549,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Useful verbs ON THE LEFT there are examples of twelve useful verbs in medicine, on the right there are definitions of the verbs. Read the examples and match the verbs (in italics) with the definitions. Then write the infinitive forms into the spaces in the definitions on the right. The first one has been done for you as an example. 2 3 4 5 6 7 8 9 EXAMPLES After the accident the passengers were treated in hospital for cuts. He depends on drugs to relieve the pain. He specializes in children with breathing problems. She suffers from headaches. She was vaccinated against smallpox as a child. Some forms of cancer still cannot cured. The calamine lotion will soothe the pain. The doctor diagnosed appendicitis. The doctor prescribed a course of antibiotics. a) b) d) e) g) h) i) k) condition. injured person. healthy. DEFINITIONS means to identify a patient's means to look after a sick or means to make a patient means to put at risk. means to give instructions for a patient to get a certain dosage of a drug. means to study or treat one particular disease or one particular type of patient. long time. means to have an illness for a means to treat a patient by cutting open the body and removing, replacing or repairing a part. means to give a person immunization against a specific disease 10 The drug suppresses the body's natural instinct to reject the transplanted tissue. 11 The operation may endanger the life of the patient. 12 The surgeons decided to operate as the only way of saving the baby's life. something. 1) means to relieve pain means to rely on or need means to remove a symptom. Extension. Work with a partner and test each other. One partner closes the book the other asks questions, For example: Tell me a word which means: to identify a patient's condition. O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X. 13"
+          },
+          {
+            "type": "image",
+            "file": "img_011.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_011.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_013.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_013.jpg"
           }
         ]
       }
@@ -608,6 +658,21 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Adjectives 2 COMPLETE THE SENTENCES using the in the Use each adjective once only. bedridden crippled lame lethal level Car exhaust fumes are He was She from a Adjectives deaf depressed exhausted forbidden infested inflamed obsessive painful persistent premature severed subject tender viable if inhaled. in a car crash and cannot walk. cough. 2. 3. 4. 5. 6. 7. 8. 9. 10. 12. 13. 15. 16. 17. 18. 19. 20. After returning from the tropics he was to attacks of malaria. The child's hair was The skin has become Her has remained His is so A is with lice. around the sore. for the last two hours. he can hardly walk. by about the 28th week of the pregnancy. You have to shout when you speak to Mr Jones trcause he's quite The baby was five weeks The patient was She is not 14. He is He has He has an Her shoulders are still tried to sew the She was Smoking is after the second operation. of what is happening around her. and has to be looked after by a nurse. since damaging his leg in the accident. desire to steal small objects. where she got sunburnt. finger back onto the patient's hand. for weeks after the death of her husband. in the cinema. Extension. Work with a partner, Dictate the sentences to each other. 18 O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "img_014.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_014.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_016.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_016.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_017.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_017.jpg"
           }
         ]
       }
@@ -749,6 +814,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Opposites Exercise 1. Match the words in italics with their opposites in the box on the right. 2. 3. 4. 5 6. 7. 8. 9. 10. The opposite of back is . The opposite of cure is . The opposite of dead is The opposite of improve is The of healthy is The of open is The oprx)site of prevent is The opposite of reduce is The opposite of smooth is The opposite of remove is alive allow closed deteriorate ill front increase kill replace rough Exercise 2. Complete these sentences using the words from exercise I. Use one word from each pair of opposites. Antibodies are created to bacteria. 2. 3. 4. 5. 6. 7. 8. 9. 10. He became causing his pulse rate to He was very ill, but now his condition has begun to She hurt her working in the garden. She put cream on her hands, which were from heavy work. She had an operation to The hospital is her amxndix. to visitors from noon to five o'clock. The too late: the patient was already There's nothing wrong with you: you're completely This treatment is given to the patient's condition from getting worse. Extension. Work with a partner and test each other. One partner closes the book the other asks questions, For example: What's the opposite of back?. 22 O Peter Collin Publishing. Baæd on the Dictionary Of Medicine, 2nd Ed. 194. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "img_019.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_019.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_020.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_020.jpg"
           }
         ]
       }
@@ -848,6 +923,21 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Pronunciation — word stress 2 ONE OF THE keys to English pronunciation is stress - emphasis. There are three normal patterns for II. An four syllable words: A: •OOO vac-ci-na-ted B: O•OO pneu-mo-ni-a C: OO•O in-flu-en-za which pronunciation is correct for each of the verbs in the table on the right and tick (V) the appropriate column. Then complete the sentences using the verbs. The first one has been done for you as an example. She appeared to be improving, but a set in and she died a few 2. 3. 4. 5. 6. 7. 8. 9. 10. 12. 13. 15. 16. 17. 18. 19. 20. hours later. Bell's Palsy causes facial Come right now: it's an The patient was having difficulties breathing so we put him on a She had an cornea. He was given a general the surgeons began work. to replace the anaesthetic analysis circulation communicate compatible complication coordinate dehydration demonstrated disposable emergency experiment independent intolerance malignancy operation paralysis penicillin respirator responsible saturated 1 2 nooo o o o o o o a a o o 3 o o o o o As a against AIDS we use nædles. He can't take aspirin: he has an to it. Rub your hands together to get the going. He couldn't of his arms and legs. the movements was organised to test the drug on a small group of people. Tests confirmed the This is the allergen which was of the growth. for the patient's reaction. showed that the contained bacteria. The surgeons are trying to find a donor. A diet high in The surgeon fats increases the risk of heart disease. how to make the incision to the students. As many as 60-70% of diarrhoeal deaths are caused by The nervous system is Autistic children do not of the consciousness. - even with their parents. Extension. Work with a partner. Dictate the sentences to each other. @ Peter Collin Publishing. Baæd on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-%-X. 27"
+          },
+          {
+            "type": "image",
+            "file": "img_022.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_022.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_023.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_023.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_025.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_025.jpg"
           }
         ]
       }
@@ -943,6 +1033,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Odd one out IN EACH SET of words one is the odd one out: different from the others. Find the word that is different, and circle it. For example: O callosum . cerebellum colliculus is the one out. It is a the others are all parts of the brain. 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 30 aching hand ankle . ear nurse bandage hair accident expiration . cataracts cure .. improve . iris oval window break innominate bone liver gums bite . bleeding . . kidney . eye orderly . forceps . lip damage . inspiration eyelids heal get better lens . . semicircular canals iron crack . nasal bone tongue chew nagging leg knee surgeon . probe . nail harm respiration nearsightedness . mend recover palm . tympanic membrane nickel fracture occipital pancreas . palate . swallow coccyx throbbing . liver forearm nose patient . scalpel mth injure supination . strabismus relapse . pupil . vertebral column . zinc wound zygomatic bone spleen lips taste O Peter Collin Publishing. Baæd on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "img_026.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_026.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_028.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_028.jpg"
           }
         ]
       }
@@ -1033,6 +1133,21 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Good advice THESE SENTENCES ALL give very advice, but they have divided into separate halves. Match the half-sentences in column A with the half-sentences in column B to make twenty sentences which are correct, complete and true. 2. 3. 4. 5. 6. 7. 8. 9. 10. 12. 13. 14. 15. 16. 17. 18. 19. 20. If you do a lot of exercise .. A balanced diet should should A patient in shock should Not taking any exercise is . Reading in bad light can The administration of drugs must . The patient should fast A hard is good You should have your main meal AIDS can be transmitted . Bad IN)sture can . People with fair complexions Surgical instruments must . For patients who have problems with sugar, You should get into the habit of . Babies should . Vitamins help You can obtain most acids A tourniquet should . vital amino burn easily in the sun. cause back pain. you develop strong muscles. swimming every morning IEfore breakfast to keep fit. be against diphtheria. glucose is more easily digestible. be kept out of the reach of children. kept warm and lying down. at midday. from midnight of the night tEfore an operation. to restore strength. for someone with back problems. sterilized before use. supervised by a qualified or nurse. make the eyes ache. provide the protein required by the body. an unhealthy way of living. be used to try and stop the flow of blocxi. by using non-sterile nædles. from your daily diet. Extension. Work with a partner, dictate the sentences to each other. 34 C Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-%-X."
+          },
+          {
+            "type": "image",
+            "file": "img_030.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_030.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_032.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_032.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_034.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_034.jpg"
           }
         ]
       }
@@ -1136,6 +1251,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Communicative crossword 3 sheet B This crossword is not complete: you have only half the words. The other half are on sheet A. Check that you know the words in your crossword. Then work with a partner who has sheet A to complete the two crosswords. Follow these three rules: Speak only in English Don't say the word in the crossword. Don't show your partner the crossword What+s one across? across; down 61 13 17 N c 11 M M 14 18 1 A 16 S 21 B 12 N E 19 1 A A M o R L 15 E 10 N O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X. 41"
+          },
+          {
+            "type": "image",
+            "file": "img_036.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_036.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_037.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_037.jpg"
           }
         ]
       }
@@ -1217,6 +1342,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Answers Adjectives 1 1. safe 2. poisonous 3. compatible 4. inoperable 5. left-handed 6. inborn 7. inadequate 8. inactive 9. sedentary 10. confused 11. motionless 12. hygienic 13. predisposed 14. bitter 15. delicate 16. insanitary 17. highly strung 18. recognized 19. intoxicated 20. hoarse Symptoms & common illnesses - part 1 1. influenza 2. rubella 3. coryza 4. varicella 5. rubeola 6. infectious parotitis 7. pertussis 8. allergic rhinitis Symptoms & common illnesses - part 2 Exercise 1 Part of the body 1 How it works 1 20K 1. 2. 3. 4. 5. 6. 7. 8. Chickenpox is the same as varicella A cold is the same as coryza The flu is the same as influenza German measles is the same as rubella Hay fever is the same as allergic rhinitis Measles is the same as rubeola Mumps is the same as infectious parotitis Whooping cough is the same as pertussis Exercise 2 1. hay fever 2. German measles 3. whcRVing cough 4. influenza 5. mumps 6. chickenpox Diagnosis 1. epilepsy 2. gangrene 3. cataracts 4. Parkinson's disease 5. tuberculosis 6. cystic fibrosis 7. cholera 8. diphtheria 9. cerebral palsy 10. AIDS 11. gastroenteritis Talking about patients - nouns 1. intolerance 2. paroxysm 3. overdose 4. surgery 5. programme 6. recurrence 7. tendency 8. examination 9. injection 10. exercise 11. ambulance 12. intake 13. biopsy 14. consent 15. whisper 16. effort 17. excess 18. accident 19. vaccination 20. rash Pronunciation - word stress 1 Group A hospital regular exercise alcohol minimum haemmorrhage operate serious theatre painkillers positive medical history Group B admitted improvement condition develop injection equipment allergic reaction prescription infection opinion Group C recommend reassure incomplete 42 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. The autonomic nervous system functions independently of the conscious will. Aspirin inhibits the clotting of blood. Bacteria can mutate suddenly and become increasingly able to infect. The bones are joined by a cartilage. The blood vessel is a narrow channel which takes blood to the tissues. The pituitary gland stimulates the secretion of hormones by the adrenal gland. The tip of the femur fits into a s-xket in the pelvis. The arteries provide a continuous supply Of to the oxygenated tissues. Bile circulates from the liver to the intestines via the bile ducts. The colon is divided into four distinct sections. The chest expands as the person breathes in. In holocrine glands the cells disintegrate as they secrete. The prostate tends to enlarge as a man grows older. Impulses are transmitted along the neural pathways. Ultrasound scanning provides a picture of the ovary and the eggs inside it."
+          },
+          {
+            "type": "image",
+            "file": "img_039.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_039.jpg"
+          },
+          {
+            "type": "image",
+            "file": "img_040.jpg",
+            "caption": "Trang sách gốc (Test Your Vocabulary for Medicine) — img_040.jpg"
           }
         ]
       }
