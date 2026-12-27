@@ -1762,6 +1762,27 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 15000,
     sort_order: 77
+  },
+  {
+    slug: 'dermatology-skin-of-color-kelly',
+    category_slug: 'sac-to-da',
+    title: 'Da liễu học cho Làn da Sắc tố (Kelly & Taylor)',
+    short_title: 'Da liễu Da Sắc tố (Kelly & Taylor)',
+    subtitle: 'Dermatology for Skin of Color — Sinh học melanin, bệnh da viêm, sắc tố, tóc, sẹo lồi & thẩm mỹ an toàn',
+    badge: 'Sắc tố Da · Skin of Color',
+    accent: '#9a3412',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 24 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 36 Flashcards · 54 ảnh',
+    description: 'Đại giáo trình kinh điển về da liễu ở người da màu (A. Paul Kelly & Susan C. Taylor): giải phẫu – sinh học melanosome, tăng/giảm sắc tố, mụn và PIH, bệnh da viêm (eczema, vảy nến, lichen phẳng), rụng tóc CCCA/giả viêm nang lông, sẹo lồi và điều trị thủ thuật an toàn.',
+    highlights: [
+      '12 chương hệ thống hóa toàn diện bệnh học & điều trị trên làn da Fitzpatrick IV–VI',
+      '48 câu MCQ cân bằng & 15 ca Spot Test hình ảnh lâm sàng đối chiếu',
+      '24 Slide bài giảng, 10 Tự luận Rubric 10đ và 36 Flashcards Anh–Việt'
+    ],
+    keywords: 'dermatology skin of color paul kelly susan taylor sac to da melanosome pih bach bien nam ccca seo loi',
+    app_type: 'zip',
+    price_vnd: 20000,
+    sort_order: 78
   }
 ];
 
