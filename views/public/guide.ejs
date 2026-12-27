@@ -5,41 +5,59 @@
   const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
 %>
 
-<div class="wrapper-page">
-  <div class="tuhoc-hero">
-    <h1>Hướng dẫn sử dụng &amp; Đóng gói App tự học</h1>
-    <p>Cách học hiệu quả trên mọi thiết bị và cách giảng viên tải lên ứng dụng mới (HTML đơn lẻ hoặc gói ZIP).</p>
-  </div>
+<section class="asps-title-panel">
+  <nav class="breadcrumb" aria-label="Đường dẫn">
+    <a href="<%= homeHref %>">Trang chủ</a>
+    <span>/</span>
+    <span>Hướng dẫn sử dụng</span>
+  </nav>
+  <img src="<%= assetBase %>images/asps-ring-teal.svg" alt="" class="asps-title-ring" width="60" height="60">
+  <h1>Hướng dẫn sử dụng &amp; Đóng gói App tự học</h1>
+  <p class="asps-title-sub">Cách học hiệu quả trên mọi thiết bị và quy trình quản trị viên tải lên ứng dụng mới (HTML đơn lẻ hoặc gói ZIP).</p>
+</section>
 
-  <div class="guide-box">
-    <h2>1. Dành cho Người học</h2>
-    <ul>
-      <li><strong>Tìm nhanh:</strong> Dùng thanh tìm kiếm ở Trang chủ để gõ từ khóa có dấu hoặc không dấu (ví dụ: <code>phan ve</code>, <code>da lieu</code>, <code>co ban</code>).</li>
-      <li><strong>Học tập trung:</strong> Khi mở một ứng dụng, bấm nút <em>Chế độ tập trung</em> để ẩn thanh đầu trang, hoặc bấm <em>Mở toàn màn hình ↗</em> trên điện thoại/máy tính bảng.</li>
-      <li><strong>Lưu tiến độ:</strong> Kết quả trắc nghiệm, thẻ ghi nhớ và ghi chú của các app tương tác được lưu trực tiếp trên trình duyệt của bạn.</li>
-    </ul>
+<section class="asps-nearby-panel">
+  <div class="asps-container">
+    <div class="asps-guide-layout">
+      <aside class="asps-guide-toc" aria-label="Mục lục hướng dẫn">
+        <h4>Nội dung hướng dẫn</h4>
+        <a href="#sec-learner">1. Dành cho Người học</a>
+        <a href="#sec-admin">2. Quản trị viên — Up App</a>
+        <a href="#sec-deploy">3. Vận hành Web 0đ/tháng</a>
+      </aside>
 
-    <h2>2. Dành cho Quản trị viên — Up App lên Website</h2>
-    <ol>
-      <li>Đăng nhập trang <strong>Quản trị</strong> → chọn <strong>+ Upload App mới</strong>.</li>
-      <li>Chọn 1 trong 3 hình thức:
+      <article class="asps-guide-article">
+        <h2 id="sec-learner">1. Dành cho Người học</h2>
         <ul>
-          <li><strong>File <code>.html</code> đơn lẻ:</strong> Phù hợp với các app tự học 1 file độc lập (tự động lưu thành <code>index.html</code>).</li>
-          <li><strong>Gói <code>.zip</code> nhiều file:</strong> Chứa <code>index.html</code> cùng thư mục <code>data/</code>, <code>images/</code>, <code>assets/</code>... Hệ thống tự động bóc 1 lớp thư mục bọc ngoài nếu có.</li>
-          <li><strong>Link ngoài:</strong> Dán liên kết tới app đang lưu trên GitHub Pages hoặc máy chủ khác.</li>
+          <li><strong>Tìm nhanh:</strong> Dùng thanh tìm kiếm ở Trang chủ để gõ từ khóa có dấu hoặc không dấu (ví dụ: <code>phan ve</code>, <code>da lieu</code>, <code>co ban</code>), hoặc bấm phím <code>/</code> để nhảy nhanh vào ô tìm kiếm.</li>
+          <li><strong>Chuyển chế độ hiển thị:</strong> Có thể chuyển giữa <em>Dạng thẻ</em> và <em>Danh sách</em> ở thanh lọc để quét nhanh toàn bộ đầu sách.</li>
+          <li><strong>Học tập trung:</strong> Khi mở một ứng dụng, bấm nút <em>Chế độ tập trung</em> để ẩn thanh đầu trang, hoặc bấm <em>Mở toàn màn hình ↗</em> trên điện thoại/máy tính bảng.</li>
+          <li><strong>Lưu tiến độ:</strong> Kết quả trắc nghiệm, thẻ ghi nhớ và ghi chú của các app tương tác được lưu trực tiếp trên trình duyệt của bạn.</li>
         </ul>
-      </li>
-      <li>Mỗi app đều có thể gán vào chuyên mục, chọn màu viền, mức độ và bật/tắt công khai bất kỳ lúc nào.</li>
-    </ol>
 
-    <h2>3. Đưa Web lên mạng miễn phí (0đ)</h2>
-    <ul>
-      <li><strong>Cách 1 — Mở link ngay từ máy tính này:</strong> Chạy file <code>start-online-tunnel.bat</code> để tạo đường dẫn công khai qua Cloudflare Tunnel.</li>
-      <li><strong>Cách 2 — Web tĩnh 24/7 (GitHub Pages / Cloudflare Pages):</strong> Trong Admin bấm <em>Xuất bản Web Tĩnh</em> (hoặc chạy <code>xuat-ban-web-tinh.bat</code>) để tạo thư mục <code>dist-static/</code> rồi tải lên Cloudflare Pages hoặc GitHub Pages.</li>
-    </ul>
+        <h2 id="sec-admin">2. Dành cho Quản trị viên — Up App lên Website</h2>
+        <ol>
+          <li>Đăng nhập trang <strong>Quản trị</strong> → chọn <strong>Upload App mới</strong>.</li>
+          <li>Chọn 1 trong 3 hình thức:
+            <ul>
+              <li><strong>File <code>.html</code> đơn lẻ:</strong> Phù hợp với các app tự học 1 file độc lập (tự động lưu thành <code>index.html</code>).</li>
+              <li><strong>Gói <code>.zip</code> nhiều file:</strong> Chứa <code>index.html</code> cùng thư mục <code>data/</code>, <code>images/</code>, <code>assets/</code>... Hệ thống tự động bóc 1 lớp thư mục bọc ngoài nếu có.</li>
+              <li><strong>Link ngoài:</strong> Dán liên kết tới app đang lưu trên GitHub Pages hoặc máy chủ khác.</li>
+            </ul>
+          </li>
+          <li>Mỗi app đều có thể gán vào chuyên khoa, chọn mức độ và bật/tắt công khai bất kỳ lúc nào.</li>
+        </ol>
 
-    <p style="margin-top:16px;"><a href="<%= homeHref %>" class="tuhoc-btn-secondary" style="display:inline-block;">← Quay về Trang chủ</a></p>
+        <h2 id="sec-deploy">3. Đưa Web lên mạng miễn phí (0đ)</h2>
+        <ul>
+          <li><strong>Cách 1 — Mở link ngay từ máy tính này:</strong> Chạy file <code>start-online-tunnel.bat</code> để tạo đường dẫn công khai qua Cloudflare Tunnel.</li>
+          <li><strong>Cách 2 — Web tĩnh 24/7 (GitHub Pages / Cloudflare Pages):</strong> Trong Admin bấm <em>Xuất bản Web Tĩnh</em> (hoặc chạy <code>xuat-ban-web-tinh.bat</code>) để tạo thư mục <code>dist-static/</code> rồi tải lên Cloudflare Pages hoặc GitHub Pages.</li>
+        </ul>
+
+        <p style="margin-top:22px;"><a href="<%= homeHref %>" class="btn-asps-primary" style="display:inline-block;width:auto;">← Quay về Trang chủ</a></p>
+      </article>
+    </div>
   </div>
-</div>
+</section>
 
 <%- include('../partials/footer') %>

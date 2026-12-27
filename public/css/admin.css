@@ -1,22 +1,22 @@
 :root {
-  --bg: #f4f6f8;
+  --bg: #f6f8fa;
   --bg-card: #ffffff;
-  --bg-dark: #1e293b;
-  --primary: #23818b;
-  --primary-dark: #1f737c;
-  --primary-light: #61bb95;
-  --navy: #0f2942;
-  --text: #1e293b;
-  --text-muted: #64748b;
-  --border: #e2e8f0;
+  --bg-dark: #0B253C;
+  --primary: #006699;
+  --primary-dark: #004E75;
+  --primary-light: #38BDF8;
+  --navy: #0B253C;
+  --text: #102437;
+  --text-muted: #647789;
+  --border: #dce3ea;
   --danger: #dc2626;
   --success: #16a34a;
   --warning: #d97706;
-  --radius: 8px;
+  --radius: 6px;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: 'Open Sans', 'Segoe UI', Arial, sans-serif; background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.5; }
+body { font-family: 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif; background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.5; }
 a { color: var(--primary); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
@@ -202,7 +202,7 @@ th { font-size: 0.8rem; text-transform: uppercase; color: var(--text-muted); bac
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #0f2942 0%, #1f737c 100%);
+  background: linear-gradient(135deg, #0B253C 0%, #003B5C 100%);
   padding: 1rem;
 }
 .login-card {

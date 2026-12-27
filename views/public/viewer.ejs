@@ -16,62 +16,69 @@
   const comboFmt = typeof comboPriceFormatted !== 'undefined' ? comboPriceFormatted : '199.000đ';
 %>
 
-<div class="wrapper-page" style="margin-top:16px;margin-bottom:28px;">
+<div class="asps-container wrapper-wide viewer-shell">
   <div class="viewer-bar">
-    <div>
-      <h1 style="margin:0;font-size:1.22rem;color:#0f4c81;"><%= app.title %></h1>
+    <div class="viewer-title-block">
+      <div style="font-size:12.5px;color:var(--asps-text-muted);margin-bottom:2px;">
+        <a href="<%= homeHref %>">Trang chủ</a> / <a href="<%= backHref %>"><%= app.category_name || 'Thư viện' %></a>
+      </div>
+      <h1><%= app.title %></h1>
       <% if (app.stats || app.subtitle) { %>
-        <div style="font-size:0.84rem;color:#475569;margin-top:2px;"><%= app.stats || app.subtitle %></div>
+        <div class="viewer-subtitle"><%= app.stats || app.subtitle %></div>
       <% } %>
     </div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-      <% (siblingApps || []).slice(0, 6).forEach(b => { %>
-        <a href="<%= viewerHref(b.slug) %>" style="padding:6px 10px;border-radius:5px;font-size:0.82rem;font-weight:600;text-decoration:none;<%= b.slug === app.slug ? 'background:' + (b.accent || '#0d7377') + ';color:#ffffff;border:1px solid ' + (b.accent || '#0d7377') + ';' : 'background:#ffffff;color:#334155;border:1px solid #cbd5e1;' %>"><%= b.short_title || b.title %></a>
-      <% }) %>
-      <a href="<%= backHref %>" style="padding:7px 12px;border:1px solid #0f4c81;border-radius:5px;color:#0f4c81;font-weight:600;text-decoration:none;font-size:0.85rem;">← <%= app.category_name || 'Trang chủ' %></a>
-      <a href="<%= tgUrl || buyBooksHref %>" target="<%= tgUrl ? '_blank' : '_self' %>" rel="noopener" style="padding:7px 12px;background:#0088cc;border-radius:5px;color:#ffffff;font-weight:600;text-decoration:none;font-size:0.85rem;">✈️ Mua sách dịch</a>
+
+    <div class="viewer-controls">
+      <% if (siblingApps && siblingApps.length > 1) { %>
+        <select class="viewer-sibling-select" aria-label="Chuyển học liệu cùng chuyên khoa" onchange="if (this.value) window.location.href = this.value;">
+          <% siblingApps.forEach(b => { %>
+            <option value="<%= viewerHref(b.slug) %>" <%= b.slug === app.slug ? 'selected' : '' %>><%= b.short_title || b.title %></option>
+          <% }) %>
+        </select>
+      <% } %>
+      <a href="<%= tgUrl || buyBooksHref %>" target="<%= tgUrl ? '_blank' : '_self' %>" rel="noopener" class="viewer-btn">Mua sách dịch</a>
       <% if (!locked) { %>
-        <button type="button" id="btnFocusMode" style="padding:7px 12px;border:1px solid #0d7377;border-radius:5px;background:#fff;color:#0d7377;font-weight:600;cursor:pointer;font-size:0.85rem;">Chế độ tập trung</button>
-        <a href="<%= app.launchUrl %>" target="_blank" rel="noopener" style="padding:7px 12px;background:#0f4c81;border-radius:5px;color:#ffffff;font-weight:600;text-decoration:none;font-size:0.85rem;">Mở toàn màn hình ↗</a>
+        <button type="button" id="btnFocusMode" class="viewer-btn">Chế độ tập trung</button>
+        <a href="<%= app.launchUrl %>" target="_blank" rel="noopener" class="viewer-btn viewer-btn-primary">Mở toàn màn hình ↗</a>
       <% } %>
     </div>
   </div>
 
   <% if (locked) { %>
-    <div style="background:#ffffff;border:1px solid #d8e2e7;border-top:4px solid <%= app.accent || '#0d7377' %>;border-radius:10px;padding:28px;max-width:760px;margin:20px auto;box-shadow:0 4px 16px rgba(15,41,66,0.08);">
-      <span style="display:inline-block;background:#fef3c7;color:#92400e;font-weight:700;font-size:0.82rem;padding:4px 10px;border-radius:999px;margin-bottom:10px;">🔒 Ứng dụng trả phí · Mở khóa <%= app.effectivePriceFormatted %></span>
-      <h2 style="margin:0 0 8px;color:#0f2942;font-size:1.35rem;"><%= app.title %></h2>
-      <p style="color:#475569;margin:0 0 14px;"><%= app.description || app.subtitle %></p>
+    <div class="paywall-dossier">
+      <span class="paywall-status-label">Học liệu trả phí · Mở khóa <%= app.effectivePriceFormatted %></span>
+      <h2><%= app.title %></h2>
+      <p><%= app.description || app.subtitle %></p>
       <% if (app.highlights && app.highlights.length) { %>
-        <ul style="padding-left:20px;margin:0 0 18px;color:#334155;font-size:0.92rem;">
-          <% app.highlights.forEach(h => { %><li style="margin-bottom:5px;"><%= h %></li><% }) %>
+        <ul style="padding-left:20px;margin:10px 0 16px;">
+          <% app.highlights.forEach(h => { %><li><%= h %></li><% }) %>
         </ul>
       <% } %>
 
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:16px;">
-        <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:16px;">
-          <h3 style="margin:0 0 8px;font-size:1rem;color:#0f2942;">1. Thanh toán qua VietQR</h3>
-          <div style="background:#ecfdf5;border:1px solid #86efac;color:#166534;font-size:0.82rem;padding:7px 9px;border-radius:6px;margin-bottom:9px;">
-            🎁 <strong>Tặng kèm Sách dịch (Google Drive):</strong> Nhập Email bên dưới để hệ thống tự động gửi thư cảm ơn, mã mở khóa &amp; link tải sách dịch!
+      <div class="paywall-columns">
+        <div class="paywall-panel">
+          <h3>1. Thanh toán qua VietQR</h3>
+          <div class="paywall-bonus-box">
+            <strong>Tặng kèm Sách dịch (Google Drive):</strong> Nhập Email bên dưới để hệ thống tự động gửi thư xác nhận, mã mở khóa và liên kết tải sách dịch.
           </div>
-          <input type="email" id="pwContact" placeholder="Email nhận mã & link tải sách dịch Google Drive" style="width:100%;padding:8px 10px;border:1px solid #cbd5e1;border-radius:6px;margin-bottom:10px;">
-          <button type="button" id="btnCreateQr" style="width:100%;padding:9px 14px;background:#0d7377;color:#fff;border:none;border-radius:6px;font-weight:700;cursor:pointer;">Tạo mã QR thanh toán (<%= app.effectivePriceFormatted %>)</button>
-          <div id="qrResult" style="display:none;margin-top:12px;text-align:center;">
-            <img id="qrImg" src="" alt="Mã VietQR" style="max-width:210px;border-radius:6px;border:1px solid #cbd5e1;margin:0 auto 8px;display:block;">
-            <div id="qrInfo" style="font-size:0.84rem;color:#334155;text-align:left;background:#fff;padding:8px 10px;border-radius:6px;border:1px solid #e2e8f0;"></div>
-            <div id="qrStatus" style="margin-top:8px;font-size:0.84rem;font-weight:700;color:#0f4c81;">⏳ Đang chờ chuyển khoản...</div>
+          <input type="email" id="pwContact" class="paywall-input" placeholder="Email nhận mã & link tải sách dịch Google Drive">
+          <button type="button" id="btnCreateQr" class="paywall-btn">Tạo mã QR thanh toán (<%= app.effectivePriceFormatted %>)</button>
+          <div id="qrResult" class="paywall-qr-result">
+            <img id="qrImg" src="" alt="Mã VietQR" class="paywall-qr-img">
+            <div id="qrInfo" class="paywall-qr-info"></div>
+            <div id="qrStatus" class="paywall-qr-status">Đang chờ xác nhận chuyển khoản...</div>
           </div>
         </div>
 
-        <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:16px;">
-          <h3 style="margin:0 0 8px;font-size:1rem;color:#0f2942;">2. Đã có mã mở khóa?</h3>
-          <p style="font-size:0.84rem;color:#475569;margin:0 0 10px;">Nhập mã mở khóa đã nhận để truy cập ngay trên thiết bị này.</p>
-          <input type="text" id="pwKeyInput" placeholder="VD: THAB12CD" style="width:100%;padding:8px 10px;border:1px solid #cbd5e1;border-radius:6px;margin-bottom:10px;text-transform:uppercase;">
-          <button type="button" id="btnRedeemKey" style="width:100%;padding:9px 14px;background:#0f4c81;color:#fff;border:none;border-radius:6px;font-weight:700;cursor:pointer;">Mở khóa ngay</button>
-          <div id="redeemMsg" style="margin-top:8px;font-size:0.84rem;color:#dc2626;"></div>
+        <div class="paywall-panel">
+          <h3>2. Đã có mã mở khóa</h3>
+          <p style="font-size:13.5px;margin-bottom:10px;">Nhập mã mở khóa đã nhận để truy cập trọn bộ học liệu ngay trên thiết bị này.</p>
+          <input type="text" id="pwKeyInput" class="paywall-input" style="text-transform:uppercase;" placeholder="VD: THAB12CD">
+          <button type="button" id="btnRedeemKey" class="paywall-btn">Mở khóa ngay</button>
+          <div id="redeemMsg" class="paywall-msg"></div>
           <% if (botUser) { %>
-            <div style="margin-top:12px;padding-top:10px;border-top:1px solid #cbd5e1;">
-              <a href="https://t.me/<%= encodeURIComponent(botUser) %>?start=buy_<%= encodeURIComponent(app.slug) %>" target="_blank" rel="noopener" style="display:block;text-align:center;padding:8px 12px;background:#0088cc;color:#fff;border-radius:6px;font-weight:700;text-decoration:none;font-size:0.84rem;">🤖 Mua mã nhanh qua Bot Telegram ↗</a>
+            <div class="paywall-bot-wrap">
+              <a href="https://t.me/<%= encodeURIComponent(botUser) %>?start=buy_<%= encodeURIComponent(app.slug) %>" target="_blank" rel="noopener" class="paywall-bot-link">Mua mã nhanh qua Bot Telegram ↗</a>
             </div>
           <% } %>
         </div>
@@ -114,7 +121,7 @@
                 '<div><strong>Số tiền:</strong> ' + data.amountFormatted + '</div>' +
                 (data.bankInfo && data.bankInfo.accountNo
                   ? '<div><strong>Tài khoản:</strong> ' + data.bankInfo.bankCode + ' - ' + data.bankInfo.accountNo + ' (' + (data.bankInfo.accountName || '') + ')</div>'
-                  : '<div style="color:#b45309;">Quản trị viên chưa cấu hình tài khoản ngân hàng; hãy dùng mã đơn <code>' + data.orderCode + '</code> để duyệt thủ công.</div>');
+                  : '<div style="color:#d88433;">Quản trị viên chưa cấu hình tài khoản ngân hàng; hãy dùng mã đơn <code>' + data.orderCode + '</code> để duyệt thủ công.</div>');
 
               if (pollTimer) clearInterval(pollTimer);
               pollTimer = setInterval(async function () {
@@ -123,8 +130,8 @@
                   var j = await r.json();
                   if (j.unlocked) {
                     clearInterval(pollTimer);
-                    qrStatus.textContent = '✅ Đã mở khóa! Đang tải ứng dụng...';
-                    qrStatus.style.color = '#16a34a';
+                    qrStatus.textContent = 'Đã mở khóa. Đang tải ứng dụng...';
+                    qrStatus.style.color = '#166534';
                     window.location.reload();
                   }
                 } catch (e) {}
@@ -162,17 +169,18 @@
     </script>
   <% } else { %>
     <% if (preview) { %>
-      <div style="background:linear-gradient(90deg,#0f2942,#0d7377);color:#ffffff;padding:10px 16px;border-radius:8px;margin:10px 0;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;box-shadow:0 2px 8px rgba(15,41,66,0.12);">
-        <div style="font-size:0.9rem;">
-          <strong>🔓 Đang học thử <%= previewPct %>% đầu miễn phí</strong>
-          <span style="opacity:0.9;"> · Mở khóa 100% app này: <strong><%= app.effectivePriceFormatted %></strong> · Combo 56 app: <strong><%= comboFmt %></strong> · 🎁 Tặng Sách dịch Google Drive qua Email</span>
+      <div class="preview-notice-bar">
+        <div class="preview-notice-text">
+          <strong>Chế độ học thử <%= previewPct %>% đầu miễn phí</strong>
+          · Mở khóa 100% app này: <strong><%= app.effectivePriceFormatted %></strong>
+          · Combo toàn bộ app: <strong><%= comboFmt %></strong> (tặng Sách dịch Google Drive qua Email)
         </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        <div class="preview-redeem-group">
           <% if (botUser) { %>
-            <a href="https://t.me/<%= encodeURIComponent(botUser) %>?start=buy_<%= encodeURIComponent(app.slug) %>" target="_blank" rel="noopener" style="padding:6px 12px;background:#0088cc;color:#fff;border-radius:6px;font-weight:700;text-decoration:none;font-size:0.83rem;">🤖 Mua qua Bot Telegram ↗</a>
+            <a href="https://t.me/<%= encodeURIComponent(botUser) %>?start=buy_<%= encodeURIComponent(app.slug) %>" target="_blank" rel="noopener" class="preview-tg-btn">Mua qua Bot Telegram ↗</a>
           <% } %>
-          <input type="text" id="previewKeyInput" placeholder="Nhập mã (VD: TH...)" style="padding:6px 9px;border:none;border-radius:5px;font-size:0.83rem;width:145px;text-transform:uppercase;">
-          <button type="button" id="previewRedeemBtn" style="padding:6px 11px;background:#fbbf24;color:#0f172a;border:none;border-radius:5px;font-weight:700;cursor:pointer;font-size:0.83rem;">Mở khóa</button>
+          <input type="text" id="previewKeyInput" class="preview-key-input" placeholder="Nhập mã (VD: TH...)">
+          <button type="button" id="previewRedeemBtn" class="preview-redeem-btn">Mở khóa</button>
         </div>
       </div>
     <% } %>
@@ -181,15 +189,26 @@
       <iframe src="<%= app.launchUrl %>" class="viewer-frame" title="<%= app.title %>" allowfullscreen></iframe>
     </div>
 
+    <% if (app.description || (app.highlights && app.highlights.length)) { %>
+      <section class="viewer-overview-card">
+        <h2>Giới thiệu học liệu: <%= app.title %></h2>
+        <% if (app.description) { %><p style="margin-bottom:8px;"><%= app.description %></p><% } %>
+        <% if (app.highlights && app.highlights.length) { %>
+          <ul style="padding-left:20px;">
+            <% app.highlights.forEach(h => { %><li><%= h %></li><% }) %>
+          </ul>
+        <% } %>
+      </section>
+    <% } %>
+
     <script>
       (function () {
         var btn = document.getElementById('btnFocusMode');
         if (btn) {
           btn.addEventListener('click', function () {
             var on = document.body.classList.toggle('focus-mode');
+            btn.classList.toggle('is-active', on);
             btn.textContent = on ? 'Thoát chế độ tập trung' : 'Chế độ tập trung';
-            btn.style.background = on ? '#0d7377' : '#fff';
-            btn.style.color = on ? '#fff' : '#0d7377';
           });
         }
 
@@ -224,6 +243,6 @@
   <% } %>
 </div>
 
-<div class="wrapper-page" style="margin-bottom:24px;"><div id="focusMusicDock"></div></div>
-<script src="<%= assetBase %>js/focus-music-player.js" defer></script>
+<div class="asps-container wrapper-wide" style="margin-bottom:28px;"><div id="focusMusicDock"></div></div>
+<script src="<%= assetBase %>js/focus-music-player.js?v=5" defer></script>
 <%- include('../partials/footer') %>

@@ -11,22 +11,22 @@
 <div class="admin-layout">
   <aside class="admin-sidebar">
     <div class="admin-logo">
-      <div class="logo-icon admin-logo-icon">📘</div>
+      <img src="/images/emblem.svg" alt="Biểu trưng" width="32" height="32" style="display:block;flex-shrink:0;">
       <span><%= (settings && settings.site_name) ? settings.site_name : 'Tự học BS' %></span>
     </div>
     <ul class="admin-nav">
-      <li><a href="/admin" class="<%= currentPath === '/admin' ? 'active' : '' %>">📊 Tổng quan</a></li>
-      <li><a href="/admin/apps" class="<%= currentPath === '/admin/apps' ? 'active' : '' %>">📱 Quản lý App học</a></li>
-      <li><a href="/admin/apps/new" class="<%= currentPath === '/admin/apps/new' ? 'active' : '' %>">⬆️ Upload App mới</a></li>
-      <li><a href="/admin/categories" class="<%= currentPath.startsWith('/admin/categories') ? 'active' : '' %>">🗂️ Chuyên mục</a></li>
-      <li><a href="/admin/orders" class="<%= currentPath.startsWith('/admin/orders') ? 'active' : '' %>">💰 Đơn hàng &amp; Thu phí</a></li>
-      <li><a href="/admin/settings" class="<%= currentPath.startsWith('/admin/settings') ? 'active' : '' %>">⚙️ Cài đặt &amp; Mật khẩu</a></li>
+      <li><a href="/admin" class="<%= currentPath === '/admin' ? 'active' : '' %>">Tổng quan</a></li>
+      <li><a href="/admin/apps" class="<%= currentPath === '/admin/apps' ? 'active' : '' %>">Quản lý App học</a></li>
+      <li><a href="/admin/apps/new" class="<%= currentPath === '/admin/apps/new' ? 'active' : '' %>">Upload App mới</a></li>
+      <li><a href="/admin/categories" class="<%= currentPath.startsWith('/admin/categories') ? 'active' : '' %>">Chuyên mục</a></li>
+      <li><a href="/admin/orders" class="<%= currentPath.startsWith('/admin/orders') ? 'active' : '' %>">Đơn hàng &amp; Thu phí</a></li>
+      <li><a href="/admin/settings" class="<%= currentPath.startsWith('/admin/settings') ? 'active' : '' %>">Cài đặt &amp; Mật khẩu</a></li>
       <li class="nav-divider"></li>
-      <li><a href="/" target="_blank">🌐 Xem Trang chủ ↗</a></li>
+      <li><a href="/" target="_blank">Xem Trang chủ ↗</a></li>
       <li>
         <form method="POST" action="/auth/logout" style="margin:0;">
           <input type="hidden" name="_csrf" value="<%= csrfToken %>">
-          <button type="submit" class="admin-logout-btn">🚪 Đăng xuất</button>
+          <button type="submit" class="admin-logout-btn">Đăng xuất</button>
         </form>
       </li>
     </ul>

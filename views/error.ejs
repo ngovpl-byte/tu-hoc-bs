@@ -1,9 +1,16 @@
 <%- include('partials/header') %>
-<div class="wrapper-page">
-  <div class="guide-box" style="text-align:center;padding:40px 24px;">
-    <h1 style="color:#0f2942;margin-bottom:10px;"><%= title %></h1>
-    <p style="color:#475569;margin-bottom:20px;"><%= message %></p>
-    <a href="/" class="tuhoc-btn-primary" style="background:#23818b;display:inline-block;padding:10px 20px;">← Quay về Trang chủ</a>
+<%
+  const assetBase = typeof staticPrefix === 'string' ? staticPrefix : '/';
+  const isStaticMode = typeof isStatic !== 'undefined' && isStatic;
+  const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
+%>
+<section class="asps-nearby-panel">
+  <div class="asps-container">
+    <div class="error-panel">
+      <h1><%= title %></h1>
+      <p style="margin-bottom:20px;"><%= message %></p>
+      <a href="<%= homeHref %>" class="btn-asps-primary" style="display:inline-block;width:auto;">← Quay về Trang chủ</a>
+    </div>
   </div>
-</div>
+</section>
 <%- include('partials/footer') %>

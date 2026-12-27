@@ -3,104 +3,104 @@
   const assetBase = typeof staticPrefix === 'string' ? staticPrefix : '/';
   const isStaticMode = typeof isStatic !== 'undefined' && isStatic;
   const LEVEL_LABELS = { 'co-ban': 'Cơ bản', 'sau-dai-hoc': 'Sau đại học', 'chuyen-sau': 'Chuyên sâu' };
+  const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
   const viewerHref = (slug) => isStaticMode ? `${assetBase}hoc/${slug}/index.html` : `/hoc/${slug}`;
   const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
   const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
   const tgUrl = (settings && settings.telegram_url) ? settings.telegram_url.trim() : '';
-  const catAccent = category.accent || '#0d7377';
 %>
 
-<div class="wrapper-page" data-catalog-root>
-  <div class="tuhoc-hero" style="background: linear-gradient(135deg, #0f2942 0%, <%= catAccent %> 100%);">
-    <h1>Chuyên mục: <%= category.name %></h1>
-    <p><%= category.hero_subtitle || category.description || 'Tổng hợp các ứng dụng tự học tương tác thuộc chuyên mục này.' %></p>
-    <div class="tuhoc-pills">
-      <span class="tuhoc-pill"><%= apps.length %> Ứng dụng</span>
-      <span class="tuhoc-pill"><%= (typeof payCfg !== 'undefined' && payCfg && payCfg.paywallEnabled && payCfg.freePreviewPercent > 0) ? `Học thử ${payCfg.freePreviewPercent}% đầu miễn phí` : 'Miễn phí 100%' %></span>
-      <% categories.filter(c => c.slug !== category.slug).forEach(c => { %>
-        <a href="<%= catHref(c.slug) %>" class="tuhoc-pill"><%= c.name %> ↗</a>
-      <% }) %>
-    </div>
-  </div>
+<section class="asps-title-panel">
+  <nav class="breadcrumb" aria-label="Đường dẫn">
+    <a href="<%= homeHref %>">Trang chủ</a>
+    <span>/</span>
+    <span>Chuyên khoa</span>
+    <span>/</span>
+    <span><%= category.name %></span>
+  </nav>
+  <img src="<%= assetBase %>images/asps-ring-teal.svg" alt="" class="asps-title-ring" width="60" height="60">
+  <h1>Chuyên mục: <%= category.name %></h1>
+  <p class="asps-title-sub"><%= category.hero_subtitle || category.description || 'Tổng hợp các ứng dụng tự học tương tác thuộc chuyên khoa này.' %></p>
+</section>
 
-  <div class="catalog-toolbar">
-    <div class="catalog-search-row">
-      <input type="search" class="catalog-search-input" data-catalog-search placeholder="Tìm nhanh trong chuyên mục <%= category.name %>..." aria-label="Tìm kiếm trong chuyên mục">
-      <span class="catalog-count" data-catalog-count><%= apps.length %>/<%= apps.length %> ứng dụng</span>
-    </div>
-    <div class="catalog-filter-row" role="group" aria-label="Lọc theo mức độ">
-      <span class="catalog-filter-label">Mức độ:</span>
-      <button type="button" class="catalog-chip active" data-filter-level="all" aria-pressed="true">Tất cả</button>
-      <button type="button" class="catalog-chip" data-filter-level="co-ban" aria-pressed="false">Cơ bản</button>
-      <button type="button" class="catalog-chip" data-filter-level="sau-dai-hoc" aria-pressed="false">Sau đại học</button>
-      <button type="button" class="catalog-chip" data-filter-level="chuyen-sau" aria-pressed="false">Chuyên sâu</button>
-    </div>
-  </div>
+<section class="asps-nearby-panel" data-catalog-root>
+  <div class="asps-container">
+    <div class="asps-filter-panel">
+      <div class="asps-filter-top">
+        <input type="search" class="asps-search-input" data-catalog-search placeholder="Tìm nhanh trong chuyên mục <%= category.name %>..." aria-label="Tìm kiếm trong chuyên mục">
+        <span class="asps-count-badge" data-catalog-count><%= apps.length %>/<%= apps.length %> ứng dụng</span>
+        <div class="asps-view-switcher" role="group" aria-label="Chế độ hiển thị">
+          <button type="button" class="view-btn active" data-catalog-view="grid" aria-pressed="true">Dạng thẻ</button>
+          <button type="button" class="view-btn" data-catalog-view="list" aria-pressed="false">Danh sách</button>
+        </div>
+      </div>
 
-  <% if (apps.length === 0) { %>
-    <div class="catalog-empty-state">
-      <p>Chuyên mục này hiện chưa có ứng dụng nào.</p>
+      <div class="asps-filter-row" role="group" aria-label="Lọc theo mức độ">
+        <span class="asps-filter-label">Mức độ:</span>
+        <button type="button" class="catalog-chip active" data-filter-level="all" aria-pressed="true">Tất cả</button>
+        <button type="button" class="catalog-chip" data-filter-level="co-ban" aria-pressed="false">Cơ bản</button>
+        <button type="button" class="catalog-chip" data-filter-level="sau-dai-hoc" aria-pressed="false">Sau đại học</button>
+        <button type="button" class="catalog-chip" data-filter-level="chuyen-sau" aria-pressed="false">Chuyên sâu</button>
+      </div>
+
+      <div class="asps-filter-row" aria-label="Chuyên khoa khác" style="margin-top:12px;">
+        <span class="asps-filter-label">Chuyên khoa khác:</span>
+        <% categories.filter(c => c.slug !== category.slug).forEach(c => { %>
+          <a href="<%= catHref(c.slug) %>" class="catalog-chip" style="text-decoration:none;"><%= c.name %></a>
+        <% }) %>
+      </div>
     </div>
-  <% } else { %>
-    <div class="tuhoc-grid" data-catalog-section>
-      <% apps.forEach(app => {
-        const levelKey = app.level || 'sau-dai-hoc';
-        const levelText = LEVEL_LABELS[levelKey] || 'Sau đại học';
-        const accent = app.accent || catAccent;
-      %>
-        <article class="tuhoc-card" style="border-top: 4px solid <%= accent %>;" data-catalog-item data-topics="<%= category.slug %>" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') %>">
-          <span class="tuhoc-badge" style="background: <%= accent %>;"><%= app.badge || category.name %></span>
-          <h2><%= app.short_title || app.title %></h2>
-          <% if (app.subtitle) { %><div class="tuhoc-subtitle"><%= app.subtitle %></div><% } %>
-          <div class="catalog-meta-tags">
-            <span class="catalog-tag catalog-tag-audience"><%= category.name %></span>
-            <span class="catalog-tag catalog-tag-level"><%= levelText %></span>
-            <% if (typeof payCfg !== 'undefined' && payCfg && payCfg.paywallEnabled && Number(app.is_paid) === 1) { %>
-              <% if (payCfg.freePreviewPercent > 0) { %>
-                <span class="catalog-tag" style="background:#fef3c7;color:#92400e;font-weight:700;">🔓 Học thử <%= payCfg.freePreviewPercent %>% · <%= app.effectivePriceFormatted || '' %></span>
-              <% } else { %>
-                <span class="catalog-tag" style="background:#fef3c7;color:#92400e;font-weight:700;">🔒 Mở khóa <%= app.effectivePriceFormatted || '' %></span>
-              <% } %>
-            <% } else { %>
-              <span class="catalog-tag catalog-tag-free">Miễn phí</span>
+
+    <% if (apps.length === 0) { %>
+      <div class="catalog-empty-state">
+        <p>Chuyên mục này hiện chưa có ứng dụng nào.</p>
+      </div>
+    <% } else { %>
+      <div class="asps-card-grid" data-catalog-section>
+        <% apps.forEach(app => {
+          const levelKey = app.level || 'sau-dai-hoc';
+          const levelText = LEVEL_LABELS[levelKey] || 'Sau đại học';
+          const isPaidApp = typeof payCfg !== 'undefined' && payCfg && payCfg.paywallEnabled && Number(app.is_paid) === 1;
+        %>
+          <article class="tuhoc-card" data-catalog-item data-topics="<%= category.slug %>" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') %>">
+            <div class="asps-card-kicker"><%= levelText %></div>
+            <h2><a href="<%= viewerHref(app.slug) %>"><%= app.short_title || app.title %></a></h2>
+            <% if (app.subtitle) { %><div class="tuhoc-subtitle"><%= app.subtitle %></div><% } %>
+            <% if (app.stats) { %><div class="tuhoc-stats"><%= app.stats %></div><% } %>
+            <% if (app.highlights && app.highlights.length) { %>
+              <ul class="tuhoc-list">
+                <% app.highlights.slice(0, 2).forEach(h => { %><li><%= h %></li><% }) %>
+              </ul>
             <% } %>
-          </div>
-          <% if (app.stats) { %><div class="tuhoc-stats"><%= app.stats %></div><% } %>
-          <% if (app.highlights && app.highlights.length) { %>
-            <ul class="tuhoc-list">
-              <% app.highlights.slice(0, 3).forEach(h => { %><li><%= h %></li><% }) %>
-            </ul>
-          <% } %>
-          <% if (app.description) { %>
-            <details class="catalog-more">
-              <summary>Xem mô tả chi tiết</summary>
-              <p><%= app.description %></p>
-            </details>
-          <% } %>
-          <div class="tuhoc-actions">
-            <a href="<%= viewerHref(app.slug) %>" class="tuhoc-btn-primary" style="background: <%= accent %>;">Vào học ngay →</a>
-            <a href="<%= app.launchUrl %>" target="_blank" rel="noopener" class="tuhoc-btn-secondary">Toàn màn hình ↗</a>
-          </div>
-        </article>
-      <% }) %>
-    </div>
+            <% if (isPaidApp) { %>
+              <div class="asps-card-access">
+                <%= payCfg.freePreviewPercent > 0 ? `Học thử ${payCfg.freePreviewPercent}% · ${app.effectivePriceFormatted || ''}` : `Mở khóa ${app.effectivePriceFormatted || ''}` %>
+              </div>
+            <% } else { %>
+              <div class="asps-card-access free">Miễn phí</div>
+            <% } %>
+            <div class="tuhoc-actions">
+              <a href="<%= viewerHref(app.slug) %>" class="asps-card-link">Vào học ngay →</a>
+              <a href="<%= app.launchUrl %>" target="_blank" rel="noopener" class="asps-card-ext">Toàn màn hình ↗</a>
+            </div>
+          </article>
+        <% }) %>
+      </div>
 
-    <div class="catalog-empty-state" data-catalog-empty hidden>
-      <p>Không tìm thấy ứng dụng phù hợp trong chuyên mục này.</p>
-      <button type="button" class="catalog-chip active" data-catalog-reset>Đặt lại bộ lọc</button>
-    </div>
-  <% } %>
+      <div class="catalog-empty-state" data-catalog-empty hidden>
+        <p>Không tìm thấy ứng dụng phù hợp trong chuyên mục này.</p>
+        <button type="button" class="btn-asps-primary" style="display:inline-block;width:auto;" data-catalog-reset>Đặt lại bộ lọc</button>
+      </div>
+    <% } %>
 
-  <div class="tuhoc-footer-note" style="background:#f0f9ff;border-color:#bae6fd;margin-top:8px;">
-    <div>📘 <strong>Cần mua bản sách dịch tiếng Việt đầy đủ?</strong> Nhắn trực tiếp qua Telegram để được hỗ trợ nhanh.</div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <div class="asps-view-all-wrap" style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
       <% if (tgUrl) { %>
-        <a href="<%= tgUrl %>" target="_blank" rel="noopener" style="padding:7px 14px;background:#0088cc;border-radius:6px;color:#ffffff;font-weight:700;text-decoration:none;white-space:nowrap;">✈️ Liên hệ Telegram ↗</a>
+        <a href="<%= tgUrl %>" target="_blank" rel="noopener" class="btn-asps-lg" style="padding:10px 28px;">Liên hệ Telegram mua sách dịch ↗</a>
       <% } %>
-      <a href="<%= buyBooksHref %>" style="padding:7px 12px;border:1px solid #0088cc;border-radius:6px;color:#0088cc;font-weight:600;text-decoration:none;white-space:nowrap;">Xem danh mục sách dịch →</a>
+      <a href="<%= buyBooksHref %>" class="btn-asps-warning" style="padding:10px 28px;border-radius:5px;font-size:18px;">Xem danh mục sách dịch</a>
     </div>
   </div>
-</div>
+</section>
 
-<script src="<%= assetBase %>js/catalog-filter.js" defer></script>
+<script src="<%= assetBase %>js/catalog-filter.js?v=5" defer></script>
 <%- include('../partials/footer') %>

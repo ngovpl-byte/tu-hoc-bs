@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" preserveAspectRatio="none">
+  <rect width="1440" height="600" fill="#d9eff6"/>
+  <path d="M0 120 Q360 40 720 110 T1440 90 L1440 600 L0 600 Z" fill="#cdeaf3"/>
+  <path d="M0 280 Q420 200 840 270 T1440 240 L1440 600 L0 600 Z" fill="#bfe3ef"/>
+  <path d="M0 440 Q380 390 760 450 T1440 420 L1440 600 L0 600 Z" fill="#e5f4f9" opacity="0.65"/>
+</svg>

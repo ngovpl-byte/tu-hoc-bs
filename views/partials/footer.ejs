@@ -8,22 +8,88 @@
   const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
   const guideHref = isStaticMode ? `${assetBase}huong-dan/index.html` : '/huong-dan';
   const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
+  const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
+  const catList = (typeof categories !== 'undefined' && Array.isArray(categories)) ? categories : [];
 %>
-  <footer id="footer">
-    <div class="wrapper-page footer-inner">
-      <div>
-        <div class="footer-copy">
-          &copy; <%= new Date().getFullYear() %> <%= siteName.toUpperCase() %> — CỔNG TỰ HỌC TƯƠNG TÁC
+  <footer class="asps-footer" id="footer">
+    <div class="asps-container">
+      <div class="asps-footer-grid">
+        <div class="asps-footer-brand-col">
+          <img src="<%= assetBase %>images/asps-ring-white.svg" alt="<%= siteName %>" class="asps-footer-ring" width="88" height="88">
+          <div class="asps-footer-org">
+            <span><%= siteName.toUpperCase() %></span>
+            <small>CỔNG HỌC LIỆU Y KHOA</small>
+          </div>
+
+          <div class="asps-social-grid" aria-label="Liên kết nhanh">
+            <a href="<%= homeHref %>" class="asps-orange-circle" title="Trang chủ" aria-label="Trang chủ">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1v-10.5z"/></svg>
+            </a>
+            <a href="<%= buyBooksHref %>" class="asps-orange-circle" title="Mua sách dịch" aria-label="Mua sách dịch">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </a>
+            <a href="<%= guideHref %>" class="asps-orange-circle" title="Hướng dẫn" aria-label="Hướng dẫn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2c-.9.6-1.5 1.2-1.5 2v1"/><circle cx="12" cy="17" r=".8" fill="currentColor"/></svg>
+            </a>
+            <% if (!isStaticMode) { %>
+              <a href="/admin" class="asps-orange-circle" title="Quản trị" aria-label="Quản trị">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9c0 .7.4 1.3 1.5 1.5H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+              </a>
+            <% } %>
+          </div>
         </div>
-        <p class="footer-notice"><%= footerNotice %></p>
+
+        <div class="asps-footer-links-col">
+          <ul class="asps-footer-primary">
+            <li><a href="<%= homeHref %>">Trang chủ</a></li>
+            <li><a href="<%= homeHref %>#procedure-bands">Nhóm Chuyên khoa</a></li>
+            <li><a href="<%= homeHref %>#catalog-directory">Kho Học liệu</a></li>
+            <li><a href="<%= buyBooksHref %>">Mua sách dịch (Telegram)</a></li>
+            <li><a href="<%= guideHref %>">Hướng dẫn</a></li>
+            <% if (!isStaticMode) { %><li><a href="/admin">Quản trị</a></li><% } %>
+          </ul>
+
+          <div class="asps-footer-group">
+            <strong>CHUYÊN KHOA LÂM SÀNG</strong>
+            <div class="asps-footer-inline-links">
+              <% catList.slice(0, 6).forEach(cat => { %>
+                <a href="<%= catHref(cat.slug) %>"><%= cat.name %></a>
+              <% }) %>
+            </div>
+          </div>
+
+          <div class="asps-footer-group">
+            <strong>CHUYÊN ĐỀ CHUYÊN SÂU</strong>
+            <div class="asps-footer-inline-links">
+              <% catList.slice(6).forEach(cat => { %>
+                <a href="<%= catHref(cat.slug) %>"><%= cat.name %></a>
+              <% }) %>
+            </div>
+          </div>
+
+          <div class="asps-footer-group">
+            <strong>TÀI NGUYÊN &amp; HỖ TRỢ</strong>
+            <div class="asps-footer-inline-links">
+              <a href="<%= homeHref %>">Tất cả ứng dụng tự học</a>
+              <a href="<%= buyBooksHref %>">Sách dịch tiếng Việt</a>
+              <a href="<%= guideHref %>">Hướng dẫn sử dụng</a>
+              <% if (!isStaticMode) { %><a href="/admin">Cổng quản trị hệ thống</a><% } %>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="footer-right">
-        <a href="<%= homeHref %>">Trang chủ</a> · <a href="<%= buyBooksHref %>">Mua sách dịch (Telegram)</a> · <a href="<%= guideHref %>">Hướng dẫn</a>
-        <% if (!isStaticMode) { %> · <a href="/admin">Quản trị</a><% } %>
+
+      <div class="asps-footer-bottom">
+        <div>Copyright &copy; <%= new Date().getFullYear() %> <%= siteName %> — Cổng Tự học Y khoa Tương tác</div>
+        <div class="asps-footer-legal"><%= footerNotice %></div>
       </div>
     </div>
   </footer>
 
-  <button type="button" id="back-top" title="Lên đầu trang" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">↑</button>
+  <button type="button" id="back-top" title="Lên đầu trang" aria-label="Lên đầu trang" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+    <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M8 13V3M3.5 7.5L8 3l4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
 </body>
 </html>

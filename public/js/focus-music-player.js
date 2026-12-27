@@ -118,7 +118,7 @@
           return;
         }
         var btn = document.getElementById('thbsTimerBtn');
-        if (btn) btn.textContent = '⏱ ' + fmtTime(timerSec);
+        if (btn) btn.textContent = 'Pomodoro: ' + fmtTime(timerSec);
       }, 1000);
     }
     updateUiStates();
@@ -126,9 +126,9 @@
 
   function updateUiStates() {
     var playBtn = document.getElementById('thbsPlayBtn');
-    if (playBtn) playBtn.textContent = playing ? '⏸ Tạm dừng' : '▶ Phát nhạc';
+    if (playBtn) playBtn.textContent = playing ? 'Tạm dừng' : 'Phát nhạc';
     var timerBtn = document.getElementById('thbsTimerBtn');
-    if (timerBtn) timerBtn.textContent = timerSec > 0 ? '⏱ ' + fmtTime(timerSec) : '⏱ Hẹn giờ';
+    if (timerBtn) timerBtn.textContent = timerSec > 0 ? 'Pomodoro: ' + fmtTime(timerSec) : 'Hẹn giờ Pomodoro';
     var sel = document.getElementById('thbsTrackSel');
     if (sel && tracks[prefs.trackIdx]) sel.value = String(prefs.trackIdx);
   }
@@ -143,28 +143,29 @@
     }).join('');
 
     host.innerHTML =
-      '<div style="background:#f8fafc;border:1px solid #d8e2e7;border-radius:12px;padding:12px 14px;font-size:0.86rem;color:#0f2942;box-shadow:0 2px 8px rgba(15,41,66,0.05);">' +
-        '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:' + (prefs.collapsed ? '0' : '10px') + ';">' +
-          '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">' +
-            '<strong style="color:#0d7377;">🎧 Nhạc Tập Trung MP3 &amp; Pomodoro</strong>' +
-            '<span style="background:#e6f4f1;color:#0d7377;padding:2px 8px;border-radius:999px;font-size:0.76rem;font-weight:700;">' + tracks.length + ' bản MP3</span>' +
+      '<div class="music-dock-card">' +
+        '<div class="music-dock-head">' +
+          '<div class="music-dock-title">' +
+            '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>' +
+            '<span>Âm thanh Tập trung MP3 &amp; Pomodoro</span>' +
+            '<span class="music-dock-count">' + tracks.length + ' bản MP3</span>' +
           '</div>' +
-          '<div style="display:flex;align-items:center;gap:8px;">' +
-            '<button type="button" id="thbsTimerBtn" style="padding:4px 10px;border-radius:6px;border:1px solid #cbd5e1;background:#fff;color:#0f4c81;font-weight:600;cursor:pointer;">' + (timerSec > 0 ? '⏱ ' + fmtTime(timerSec) : '⏱ Hẹn giờ') + '</button>' +
-            '<button type="button" id="thbsCollapseBtn" style="padding:4px 9px;border-radius:6px;border:1px solid #cbd5e1;background:#fff;color:#475569;font-weight:600;cursor:pointer;">' + (prefs.collapsed ? 'Mở rộng ▾' : 'Thu gọn ▴') + '</button>' +
+          '<div class="music-dock-actions">' +
+            '<button type="button" id="thbsTimerBtn" class="music-btn">' + (timerSec > 0 ? 'Pomodoro: ' + fmtTime(timerSec) : 'Hẹn giờ Pomodoro') + '</button>' +
+            '<button type="button" id="thbsCollapseBtn" class="music-btn">' + (prefs.collapsed ? 'Mở rộng' : 'Thu gọn') + '</button>' +
           '</div>' +
         '</div>' +
         (prefs.collapsed ? '' : (
-          '<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">' +
+          '<div class="music-dock-controls">' +
             (tracks.length
-              ? '<button type="button" id="thbsPrevBtn" title="Bài trước" style="padding:5px 9px;border-radius:6px;border:1px solid #cbd5e1;background:#fff;cursor:pointer;">⏮</button>' +
-                '<button type="button" id="thbsPlayBtn" style="padding:6px 14px;border-radius:6px;border:none;background:#0d7377;color:#fff;font-weight:700;cursor:pointer;">' + (playing ? '⏸ Tạm dừng' : '▶ Phát nhạc') + '</button>' +
-                '<button type="button" id="thbsNextBtn" title="Bài tiếp" style="padding:5px 9px;border-radius:6px;border:1px solid #cbd5e1;background:#fff;cursor:pointer;">⏭</button>' +
-                '<select id="thbsTrackSel" style="flex:1;min-width:210px;padding:5px 8px;border:1px solid #cbd5e1;border-radius:6px;background:#fff;color:#0f2942;font-weight:600;">' + trackOptions + '</select>' +
+              ? '<button type="button" id="thbsPrevBtn" title="Bài trước" class="music-btn">Trước</button>' +
+                '<button type="button" id="thbsPlayBtn" class="music-btn music-btn-primary">' + (playing ? 'Tạm dừng' : 'Phát nhạc') + '</button>' +
+                '<button type="button" id="thbsNextBtn" title="Bài tiếp" class="music-btn">Tiếp</button>' +
+                '<select id="thbsTrackSel" class="music-select" aria-label="Chọn bản nhạc tập trung">' + trackOptions + '</select>' +
                 '<input type="range" id="thbsSeek" min="0" max="1000" value="0" style="width:130px;" title="Tua thời gian">' +
-                '<span id="thbsTime" style="font-size:0.78rem;color:#475569;min-width:86px;">' + fmtTime(audio.currentTime) + ' / ' + fmtTime(audio.duration || 0) + '</span>' +
-                '<label style="display:flex;align-items:center;gap:5px;font-size:0.8rem;">🔊 <input type="range" id="thbsVol" min="0" max="100" value="' + volPct + '" style="width:76px;"></label>'
-              : '<span style="color:#64748b;">' + (loadingTracks ? 'Đang tải danh sách nhạc Focus MP3...' : 'Chưa có file nhạc MP3.') + '</span>') +
+                '<span id="thbsTime" class="music-time">' + fmtTime(audio.currentTime) + ' / ' + fmtTime(audio.duration || 0) + '</span>' +
+                '<label style="display:flex;align-items:center;gap:6px;font-size:12px;color:#425669;">Âm lượng <input type="range" id="thbsVol" min="0" max="100" value="' + volPct + '" style="width:76px;"></label>'
+              : '<span style="color:#647789;">' + (loadingTracks ? 'Đang tải danh sách nhạc Focus MP3...' : 'Chưa có file nhạc MP3.') + '</span>') +
           '</div>'
         )) +
       '</div>';

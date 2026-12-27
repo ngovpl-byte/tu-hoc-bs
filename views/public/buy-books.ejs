@@ -3,6 +3,8 @@
   const assetBase = typeof staticPrefix === 'string' ? staticPrefix : '/';
   const isStaticMode = typeof isStatic !== 'undefined' && isStatic;
   const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
+  const viewerHref = (slug) => isStaticMode ? `${assetBase}hoc/${slug}/index.html` : `/hoc/${slug}`;
+  const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
   const tgUrl = (settings && settings.telegram_url) ? settings.telegram_url.trim() : '';
   const tgHandle = (settings && settings.telegram_handle) ? settings.telegram_handle.trim() : '';
   const purchaseTitle = (settings && settings.book_purchase_title) ? settings.book_purchase_title : 'Cần mua bản sách dịch tiếng Việt đầy đủ?';
@@ -11,58 +13,98 @@
     : 'Toàn bộ ứng dụng trên web là bản tóm tắt tương tác giúp học nhanh và ôn thi hiệu quả. Nếu bạn cần bản dịch tiếng Việt đầy đủ (giữ nguyên cấu trúc và hình minh họa của sách gốc), hãy nhắn trực tiếp qua Telegram để được hỗ trợ.';
 %>
 
-<div class="wrapper-page">
-  <div class="tuhoc-hero" style="background: linear-gradient(135deg, #0f2942 0%, #0077b6 100%);">
-    <h1>📘 <%= purchaseTitle %></h1>
-    <p><%= purchaseNotice %></p>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px;">
-      <% if (tgUrl) { %>
-        <a href="<%= tgUrl %>" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#ffffff;color:#0077b6;padding:10px 20px;border-radius:8px;font-weight:700;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,0.18);">
-          ✈️ Nhắn Telegram đặt sách ngay <%= tgHandle ? `(${tgHandle})` : '' %> ↗
-        </a>
-      <% } else { %>
-        <span style="display:inline-block;background:rgba(255,255,255,0.16);border:1px solid rgba(255,255,255,0.3);color:#fff;padding:8px 14px;border-radius:8px;font-size:0.9rem;">
-          ✈️ Link Telegram chưa được cấu hình — Quản trị viên có thể điền trong <strong>Admin → Cài đặt</strong>.
-        </span>
-      <% } %>
-      <a href="<%= homeHref %>" class="tuhoc-pill">← Quay về kho <%= appsCount || 26 %> ứng dụng</a>
-    </div>
+<section class="asps-title-panel">
+  <nav class="breadcrumb" aria-label="Đường dẫn">
+    <a href="<%= homeHref %>">Trang chủ</a>
+    <span>/</span>
+    <span>Mua sách dịch tiếng Việt</span>
+  </nav>
+  <img src="<%= assetBase %>images/asps-ring-teal.svg" alt="" class="asps-title-ring" width="60" height="60">
+  <h1><%= purchaseTitle %></h1>
+  <p class="asps-title-sub"><%= purchaseNotice %></p>
+  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px;">
+    <% if (tgUrl) { %>
+      <a href="<%= tgUrl %>" target="_blank" rel="noopener" class="btn-asps-primary" style="display:inline-block;width:auto;">
+        Nhắn Telegram đặt sách ngay <%= tgHandle ? `(${tgHandle})` : '' %> ↗
+      </a>
+    <% } else { %>
+      <span style="font-size:14px;color:var(--asps-navy);">Link Telegram chưa được cấu hình trong Admin → Cài đặt.</span>
+    <% } %>
+    <a href="<%= homeHref %>" class="btn-asps-warning" style="display:inline-block;width:auto;">← Quay về kho <%= appsCount || (apps ? apps.length : 0) %> ứng dụng</a>
   </div>
+</section>
 
-  <div class="guide-box">
-    <div style="background:#ecfdf5;border:1px solid #86efac;border-left:5px solid #16a34a;border-radius:8px;padding:16px 18px;margin-bottom:18px;">
-      <h2 style="margin:0 0 6px;color:#166534;font-size:1.1rem;">🎁 Mua App học tặng kèm Sách dịch (Google Drive) qua Email</h2>
-      <p style="margin:0;color:#15803d;font-size:0.93rem;line-height:1.55;">
-        Khi mua mã mở khóa bất kỳ ứng dụng học (hoặc Combo Toàn bộ) và điền địa chỉ <strong>Email</strong> ở bước thanh toán VietQR, hệ thống sẽ tự động gửi <strong>thư cảm ơn, mã mở khóa vĩnh viễn và link thư mục Google Drive</strong> để bạn tải bản sách dịch tiếng Việt về máy.
-      </p>
+<section class="asps-subpage-band">
+  <div class="asps-container">
+    <div style="background:#f5f9fb;border-left:4px solid var(--asps-cerulean);padding:18px 22px;margin-bottom:28px;color:var(--asps-navy);">
+      <strong>Tặng kèm Sách dịch (Google Drive) qua Email:</strong>
+      Khi mở khóa bất kỳ ứng dụng học (hoặc Combo Toàn bộ) qua VietQR và điền địa chỉ Email, hệ thống sẽ tự động gửi thư xác nhận kèm mã mở khóa vĩnh viễn và liên kết thư mục Google Drive để tải bản sách dịch tiếng Việt.
     </div>
 
-    <h2>Sự khác biệt giữa App học trên Web và Bản Sách Dịch Đầy Đủ</h2>
-    <ul>
-      <li><strong>App học trên Web (Miễn phí / Tóm tắt tương tác):</strong> Chắt lọc các ý cốt lõi, bộ câu hỏi trắc nghiệm MCQ, Spot Test hình ảnh, Flashcards và tình huống giả lập để bạn ôn tập nhanh mọi lúc mọi nơi.</li>
-      <li><strong>Bản Sách Dịch Tiếng Việt Đầy Đủ (Liên hệ Telegram):</strong> Dịch trọn vẹn từng chương từ ấn bản gốc, giữ nguyên hệ thống bảng biểu, sơ đồ, hình minh họa đối chiếu và chú thích lâm sàng chi tiết để tra cứu sâu.</li>
-    </ul>
+    <h2 style="font-size:28px;font-weight:300;color:var(--asps-cerulean);margin-bottom:10px;">So sánh App học trên Web và Bản Sách Dịch Đầy Đủ</h2>
+    <table class="asps-table">
+      <thead>
+        <tr>
+          <th>Tiêu chí</th>
+          <th>Ứng dụng Tự học trên Web</th>
+          <th>Bản Sách Dịch Tiếng Việt Đầy Đủ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Mục đích sử dụng</td>
+          <td>Ôn luyện nhanh, ghi nhớ chủ động và thực hành phản xạ lâm sàng.</td>
+          <td>Đọc sâu toàn văn, tra cứu phác đồ, đối chiếu chi tiết từng chương.</td>
+        </tr>
+        <tr>
+          <td>Cấu trúc nội dung</td>
+          <td>Chắt lọc luận điểm cốt lõi, bảng tóm tắt và điểm mấu chốt.</td>
+          <td>Dịch trọn vẹn từng chương từ ấn bản gốc, giữ nguyên bảng biểu và chú thích.</td>
+        </tr>
+        <tr>
+          <td>Công cụ tương tác</td>
+          <td>Trắc nghiệm MCQ, Spot Test hình ảnh, Flashcards, Case giả lập.</td>
+          <td>Tài liệu PDF/Word trình bày chuẩn mực, thuận tiện in ấn hoặc đọc trên tablet.</td>
+        </tr>
+        <tr>
+          <td>Hình thức nhận</td>
+          <td>Học thử 30% miễn phí trực tiếp trên trình duyệt; mở khóa 100% qua VietQR.</td>
+          <td>Liên hệ trực tiếp Telegram hoặc nhận tự động qua Email khi mở khóa App học.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
 
-    <h2>Danh mục sách theo <%= categories.length %> chuyên ngành</h2>
-    <div class="tuhoc-grid" style="margin-top:12px;">
+<section class="asps-nearby-panel">
+  <div class="asps-container">
+    <div class="asps-section-head">
+      <h2>Danh mục sách theo <%= categories.length %> chuyên ngành</h2>
+      <span class="asps-section-meta">Bấm vào tên đầu sách để học thử trực tuyến</span>
+    </div>
+
+    <div class="asps-card-grid">
       <% categories.forEach(cat => {
         const catApps = (apps || []).filter(a => a.category_id === cat.id);
+        if (!catApps.length) return;
       %>
-        <div class="tuhoc-card" style="border-top:4px solid <%= cat.accent || '#0d7377' %>;">
-          <span class="tuhoc-badge" style="background:<%= cat.accent || '#0d7377' %>;"><%= catApps.length %> đầu sách / app</span>
-          <h3><%= cat.name %></h3>
+        <article class="tuhoc-card">
+          <div class="asps-card-kicker"><%= catApps.length %> đầu sách</div>
+          <h3><a href="<%= catHref(cat.slug) %>"><%= cat.name %></a></h3>
           <ul class="tuhoc-list" style="margin-top:8px;">
             <% catApps.forEach(a => { %>
-              <li><%= a.short_title || a.title %></li>
+              <li><a href="<%= viewerHref(a.slug) %>"><%= a.short_title || a.title %></a></li>
             <% }) %>
           </ul>
           <% if (tgUrl) { %>
-            <a href="<%= tgUrl %>" target="_blank" rel="noopener" class="tuhoc-btn-primary" style="background:#0088cc;">✈️ Hỏi mua sách nhóm này qua Telegram ↗</a>
+            <div class="tuhoc-actions">
+              <a href="<%= tgUrl %>" target="_blank" rel="noopener" class="asps-card-link">Hỏi mua nhóm này qua Telegram ↗</a>
+            </div>
           <% } %>
-        </div>
+        </article>
       <% }) %>
     </div>
   </div>
-</div>
+</section>
 
 <%- include('../partials/footer') %>
