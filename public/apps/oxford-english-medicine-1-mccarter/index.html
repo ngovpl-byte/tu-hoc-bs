@@ -212,6 +212,12 @@
     background: var(--surface); border: 1px solid var(--border); border-radius: 8px;
     padding: 4px 10px; font-size: 13px;
   }
+  .hide-vi .bi-vi, .hide-vi .vocab-row { display: none; }
+  .page-ref-badge {
+    float: right; font-size: 11px; padding: 2px 7px; border-radius: 6px;
+    background: var(--surface); border: 1px solid var(--border); color: var(--text-muted);
+    margin-left: 8px; font-weight: 600;
+  }
 
   /* Callout */
   .callout {
@@ -309,6 +315,7 @@
     </div>
     <button class="icon-btn" id="btnFontDown" title="Giảm cỡ chữ">A-</button>
     <button class="icon-btn" id="btnFontUp" title="Tăng cỡ chữ">A+</button>
+    <button class="icon-btn" id="btnEnOnly" title="Chuyển chế độ Song ngữ / Chỉ Tiếng Anh">📖 Song ngữ</button>
     <button class="icon-btn" id="btnTheme" title="Đổi chế độ Sáng / Tối">🌙 Tối</button>
   </div>
 </header>
@@ -406,8 +413,11 @@
 
   function applyDisplayPrefs() {
     document.documentElement.classList.toggle("dark", !!state.dark);
+    document.documentElement.classList.toggle("hide-vi", !!state.enOnly);
     document.documentElement.style.setProperty("--reader-fs", state.fontSize + "px");
     document.getElementById("btnTheme").textContent = state.dark ? "☀️ Sáng" : "🌙 Tối";
+    const enBtn = document.getElementById("btnEnOnly");
+    if (enBtn) enBtn.textContent = state.enOnly ? "🇬🇧 Chỉ Tiếng Anh" : "📖 Song ngữ";
   }
 
   function speakEn(text) {
@@ -595,9 +605,10 @@
         html += `<h3>${esc(b.text)}</h3>`;
       } else if (b.type === "bilingual") {
         if (b.en) enSpeechBuf.push(b.en);
+        const refBadge = b.pageRef ? `<span class="page-ref-badge">${esc(b.pageRef)}</span>` : "";
         html += `<div class="bi-card">
           <div class="bi-en-row">
-            <div class="bi-en">${highlightText(b.en || "", b.highlights, searchQuery)}</div>
+            <div class="bi-en">${refBadge}${highlightText(b.en || "", b.highlights, searchQuery)}</div>
             ${b.en ? `<button class="speak-btn" data-speak="${esc(b.en)}">🔊 Nghe</button>` : ""}
           </div>
           ${b.vi ? `<div class="bi-vi"><strong>Tiếng Việt:</strong> ${highlightText(b.vi, b.highlights, searchQuery)}</div>` : ""}
@@ -606,7 +617,8 @@
       } else if (b.type === "paragraph") {
         const txt = b.text || "";
         if (/[A-Za-z]{4,}/.test(txt)) enSpeechBuf.push(txt);
-        html += `<p>${highlightText(txt, b.highlights, searchQuery)}</p>`;
+        const refBadge = b.pageRef ? `<span class="page-ref-badge">${esc(b.pageRef)}</span>` : "";
+        html += `<p>${refBadge}${highlightText(txt, b.highlights, searchQuery)}</p>`;
       } else if (b.type === "bullets" && Array.isArray(b.items)) {
         html += `<ul>${b.items.map(it => `<li>${highlightText(String(it), b.highlights, searchQuery)}</li>`).join("")}</ul>`;
       } else if (b.type === "callout") {
@@ -731,6 +743,7 @@
   // Controls
   document.getElementById("btnFontDown").onclick = () => { state.fontSize = Math.max(14, state.fontSize - 1); applyDisplayPrefs(); saveState(); };
   document.getElementById("btnFontUp").onclick = () => { state.fontSize = Math.min(22, state.fontSize + 1); applyDisplayPrefs(); saveState(); };
+  document.getElementById("btnEnOnly").onclick = () => { state.enOnly = !state.enOnly; applyDisplayPrefs(); saveState(); };
   document.getElementById("btnTheme").onclick = () => { state.dark = !state.dark; applyDisplayPrefs(); saveState(); };
   document.getElementById("btnToggleSidebar").onclick = () => {
     if (window.innerWidth <= 960) document.getElementById("sidebar").classList.toggle("mobile-open");

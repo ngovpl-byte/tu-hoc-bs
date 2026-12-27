@@ -1,4 +1,4 @@
-window.BOOK_CHAPTERS = [
+window.BOOK_CONTENT = [
   {
     "id": "1",
     "partTitle": "Phần I — Nền tảng Từ vựng, Triệu chứng & Chẩn đoán (Trang 1–13)",
@@ -15,24 +15,6 @@ window.BOOK_CHAPTERS = [
             "variant": "definition",
             "title": "Nguyên tắc cốt lõi của David Riley (Peter Collin)",
             "text": "Đọc hiểu được tài liệu y khoa chỉ là từ vựng thụ động (passive vocabulary). Để giao tiếp và viết bệnh án chuẩn xác (active vocabulary), bác sĩ phải nắm đồng thời 3 trục: (1) Memory — nhớ chủ động để gọi tên; (2) Grammar & Collocation — phân biệt từ loại và kết hợp từ tự nhiên (ví dụ: 'make an incision', không dùng 'cut' trong phẫu thuật); (3) Sound — phát âm và đặt đúng trọng âm."
-          },
-          {
-            "type": "image",
-            "file": "page_01.jpg",
-            "src": "images/page_01.jpg",
-            "caption": "Trang 1 (Bìa trước): Test Your Vocabulary for Medicine — David Riley (Peter Collin Publishing)",
-            "pageRef": "Trang 1"
-          },
-          {
-            "type": "image",
-            "file": "page_02.jpg",
-            "src": "images/page_02.jpg",
-            "caption": "Trang 2: Thông tin ấn bản và hệ thống Từ điển Y khoa chuyên ngành Peter Collin",
-            "pageRef": "Trang 2"
-          },
-          {
-            "type": "heading",
-            "text": "1. Cấu trúc giáo trình & Bốn trụ cột Nắm vững Từ vựng Chuyên ngành (Sách tr. 1–2)"
           },
           {
             "type": "table",
@@ -64,24 +46,6 @@ window.BOOK_CHAPTERS = [
                 "Phân nhóm trọng âm 3–4 âm tiết (tr. 8, 27) và quy tắc đuôi -s/-ed (tr. 23, 32)."
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_03.jpg",
-            "src": "images/page_03.jpg",
-            "caption": "Trang 3 (Sách tr. 1): List of contents & Introduction — Khái niệm Specialist vocabulary",
-            "pageRef": "Trang 3"
-          },
-          {
-            "type": "image",
-            "file": "page_04.jpg",
-            "src": "images/page_04.jpg",
-            "caption": "Trang 4 (Sách tr. 2): Hướng dẫn tự học, làm việc theo cặp và Communicative crosswords",
-            "pageRef": "Trang 4"
-          },
-          {
-            "type": "heading",
-            "text": "2. Bài tập Adjectives 1 — 20 Tính từ Y khoa Cốt lõi (Sách tr. 3)"
           },
           {
             "type": "callout",
@@ -222,11 +186,121 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
+            "type": "heading",
+            "text": "Nguyên văn Sách gốc (WinRT OCR — Trang 4–5)"
+          },
+          {
+            "type": "image",
+            "file": "page_04.jpg",
+            "src": "images/page_04.jpg",
+            "caption": "Trang 4 (Sách tr. 2): Hướng dẫn tự học, làm việc theo cặp và Communicative crosswords",
+            "pageRef": "Trang 4"
+          },
+          {
+            "type": "paragraph",
+            "text": "In some ways, learning specialist vocabulary is simpler than learning general vocabulary. It is rarely necessary to decide if a word is formal or informal in style. And most specialist terms have one single clearly defined meaning.",
+            "pageRef": "Trang 4"
+          },
+          {
+            "type": "paragraph",
+            "text": "But I know nothing about medicine You may be worried about trying to teach terms which you do not know yourself. After all, not many doctors teach English for a living. There is a solution. All the vocabulary taught or practised in this book is in the Peter Collin Publishing Dictionary of Medicine, 2nd ed, which gives definitions in simple English which students can read."
+          },
+          {
+            "type": "paragraph",
+            "text": "Many of the example sentences and definitions are also taken from the dictionary. If you use these worksheets with students who work in the field of medicine and you make sure you have a copy of the dictionary handy for them to consult you should have no problems. Do not hesitate to refer students to a dictionary when they ask vocabulary questions: it is good learner training."
+          },
+          {
+            "type": "paragraph",
+            "text": "Photocopiable materials All the worksheets can be legally photocopied to use in class, though if you intend to use most of the book with a class you will find it more convenient for them to buy a copy each."
+          },
+          {
+            "type": "paragraph",
+            "text": "Extensions Many of the worksheets have extensions - pair work or discussions - based on the language in the main exercise. These worksheets can be set as homework and then followed up in the classroom."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vocabulary Record Sheets Encourage students to note the vocabulary they found useful at the end of each lesson, and to write example sentences showing how words are used and notes about meaning and pronunciation etc. Use photocopies of the Vocabulary Record Sheet, which you will find on page 35."
+          },
+          {
+            "type": "paragraph",
+            "text": "Communicative crosswords At the end of the book there are three communicative crosswords. These are pair work exercises. If you have not previously used this type of exercise, a possible procedure is given below."
+          },
+          {
+            "type": "paragraph",
+            "text": "1. SET UP. Divide the class into A & B groups, with up to four students in each group. Give out the photocopies of the crossword, being careful not to mix up the two versions. Give each group a copy of the dictionary. Go through the rules with them."
+          },
+          {
+            "type": "paragraph",
+            "text": "Point out that some answers may be acronyms or may consist of more than one word. 2. PREPARATION. The students discuss the words in their groups, exchanging information about the words they know and checking words they do not know in the dictionary. Circulate, Students work in groups, checking vocabulary."
+          },
+          {
+            "type": "paragraph",
+            "text": "checking that the work is going well and helping with any problems. This is an important stage: some of the vocabulary in the crosswords is quite difficult. 3. ACTIVITY. Put the students in pairs - one from group A and one from group B. The students help each other to complete the crosswords by giving each other clues - What's one down?"
+          },
+          {
+            "type": "paragraph",
+            "text": "It's a person who works in a hospital - A doctor? - A sort of doctor. He does operations. - A surgeon. Yes, that's right. Students work in pairs, co-operating to solve their crosswords Alternatively, students can work in small groups, each group consisting of two and A and a B team."
+          },
+          {
+            "type": "paragraph",
+            "text": "Make sure students are aware that the idea is to help each other complete the crossword, rather than to produce obscure and difficult clues. We hope you and your students enjoy using this collection of exercises."
+          },
+          {
             "type": "image",
             "file": "page_05.jpg",
             "src": "images/page_05.jpg",
             "caption": "Trang 5 (Sách tr. 3): Adjectives 1 — Hoàn thành 20 câu với tính từ trong khung",
             "pageRef": "Trang 5"
+          },
+          {
+            "type": "paragraph",
+            "text": "Adjectives 1 COMPLETE THE SENTENCES using the adjectives in the box. Use each adjective once only. The first one has been done for you as an example. Adjectives bitter compatible confused delicate highly-strung hoarse hygienic inactive inadequate inborn inoperable insanitary intoxicated left-handed motionless 1.",
+            "pageRef": "Trang 5"
+          },
+          {
+            "type": "paragraph",
+            "text": "2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. This is a poisonous predisposed recognized safe sedentary painkiller, with no harmful side effects."
+          },
+          {
+            "type": "paragraph",
+            "text": "Some mushrooms are good to eat and some are The donor's blood must be with the patients's. The surgeon decided that the cancer had become people need special scissors."
+          },
+          {
+            "type": "paragraph",
+            "text": "The body has an The hospital has This serum makes the poison People in Old people can easily become tendency to resist transplanted organs. staff to deal with a major accident."
+          },
+          {
+            "type": "paragraph",
+            "text": "occupations are liable to have digestive problems. Catatonic patients can sit Don't touch food with dirty hands: it isn't All the members of the family are Oranges are sweet, but quinine is The bones of a baby's skull are very Cholera spread rapidly because of if they are moved from their homes."
+          },
+          {
+            "type": "paragraph",
+            "text": "for hours. to vascular diseases. conditions in the town. She is very Are his qualifications , so don't make comments about her appearance. in Great Britain? He drank six glasses of whisky and became completely He became after shouting too much."
+          },
+          {
+            "type": "paragraph",
+            "text": "Extension. Work with a partner, dictate the sentences to each other. Peter Collin Publishing Based on the Dictionary of Medicine, 2nd ed. ISBN 0-948549-36-X"
+          },
+          {
+            "type": "image",
+            "file": "page_01.jpg",
+            "src": "images/page_01.jpg",
+            "caption": "Trang 1 (Bìa trước): Test Your Vocabulary for Medicine — David Riley (Peter Collin Publishing)",
+            "pageRef": "Trang 1"
+          },
+          {
+            "type": "image",
+            "file": "page_02.jpg",
+            "src": "images/page_02.jpg",
+            "caption": "Trang 2: Thông tin ấn bản và hệ thống Từ điển Y khoa chuyên ngành Peter Collin",
+            "pageRef": "Trang 2"
+          },
+          {
+            "type": "image",
+            "file": "page_03.jpg",
+            "src": "images/page_03.jpg",
+            "caption": "Trang 3 (Sách tr. 1): List of contents & Introduction — Khái niệm Specialist vocabulary",
+            "pageRef": "Trang 3"
           }
         ],
         "summary": [
@@ -291,8 +365,8 @@ window.BOOK_CHAPTERS = [
     "pageRange": "Trang 6–9",
     "sections": [
       {
-        "id": "u2_s1",
-        "title": "Đối chiếu Thuật ngữ Dân gian vs. Hàn lâm, Chẩn đoán & 20 Danh từ Bệnh án",
+        "id": "u2_s1_p1",
+        "title": "Đối chiếu Thuật ngữ Dân gian vs. Hàn lâm, Chẩn đoán & 20 Danh từ Bệnh án (Phần 1/1)",
         "pageRange": "Trang 6–9",
         "blocks": [
           {
@@ -300,10 +374,6 @@ window.BOOK_CHAPTERS = [
             "variant": "tip",
             "title": "Giao tiếp hai chiều: Bác sĩ ↔ Bệnh nhân (Symptoms ~ part 1 & 2)",
             "text": "Trong lâm sàng, bệnh nhân thường nói các từ dân gian (informal) như 'chickenpox', 'whooping cough', 'hay fever', trong khi hồ sơ bệnh án dùng thuật ngữ Latin/Hy Lạp (formal) như 'varicella', 'pertussis', 'allergic rhinitis'. Lưu ý cặp dễ nhầm: 'rubella' (German measles — sởi Đức) khác với 'rubeola' (measles — sởi thường)!"
-          },
-          {
-            "type": "heading",
-            "text": "1. Symptoms & common illnesses ~ part 1 & 2 (Sách tr. 4–5)"
           },
           {
             "type": "table",
@@ -378,24 +448,6 @@ window.BOOK_CHAPTERS = [
               "mumps",
               "swelling"
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_06.jpg",
-            "src": "images/page_06.jpg",
-            "caption": "Trang 6 (Sách tr. 4): Symptoms & common illnesses ~ part 1 (16 từ triệu chứng & 8 mô tả bệnh)",
-            "pageRef": "Trang 6"
-          },
-          {
-            "type": "image",
-            "file": "page_07.jpg",
-            "src": "images/page_07.jpg",
-            "caption": "Trang 7 (Sách tr. 5): Symptoms & common illnesses ~ part 2 (Bảng Informal–Formal & 6 hội thoại)",
-            "pageRef": "Trang 7"
-          },
-          {
-            "type": "heading",
-            "text": "2. Diagnosis — Chẩn đoán 11 Bệnh lý qua Mô tả Lâm sàng (Sách tr. 6)"
           },
           {
             "type": "table",
@@ -474,17 +526,6 @@ window.BOOK_CHAPTERS = [
                 "Viêm niêm mạc ruột và dạ dày do virus, gây tiêu chảy và nôn ói"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_08.jpg",
-            "src": "images/page_08.jpg",
-            "caption": "Trang 8 (Sách tr. 6): Diagnosis — Đọc 11 mô tả và xác định tên bệnh",
-            "pageRef": "Trang 8"
-          },
-          {
-            "type": "heading",
-            "text": "3. Talking about patients ~ nouns — 20 Danh từ Bệnh án (Sách tr. 7)"
           },
           {
             "type": "callout",
@@ -625,11 +666,176 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
+            "type": "heading",
+            "text": "Nguyên văn Sách gốc (WinRT OCR — Trang 6–9)"
+          },
+          {
+            "type": "image",
+            "file": "page_06.jpg",
+            "src": "images/page_06.jpg",
+            "caption": "Trang 6 (Sách tr. 4): Symptoms & common illnesses ~ part 1 (16 từ triệu chứng & 8 mô tả bệnh)",
+            "pageRef": "Trang 6"
+          },
+          {
+            "type": "paragraph",
+            "text": "Symptoms & common illnesses part 1 THESE WORDS ARE all used to talk about diseases: their symptoms and effects. Tick the ones you understand. Check the others in the dictionary.",
+            "pageRef": "Trang 6"
+          },
+          {
+            "type": "paragraph",
+            "text": "1 allergic reaction 0 5 infectious 2 blisters 3 cough 4 fever 0 6 inflammation 0 7 itchy 0 8 malformation 0 10 0 11 rash resistance running nose sneeze 0 13 0 15 0 16 spots stillbirth swell swollen Read the descriptions below and match them to the names of illnesses in the box on the right."
+          },
+          {
+            "type": "paragraph",
+            "text": "A common illness, the symptoms of which include inflammation of the nasal passages, sneezing, coughing, a running nose and fever. A common infectious viral disease of children, with mild fever, swollen lymph nodes and a rash. It can cause stillbirth or malformation of the unborn baby if it is caught by a mother while she is pregnant."
+          },
+          {
+            "type": "paragraph",
+            "text": "allergic rhinitis coryza infectious parotitis influenza rubella rubeola varicella pertussis An illness, usually started by a viral infection, whose symptoms include inflammation of the nasal passages, sneezing, coughing, and a running nose. At present there is no cure for it."
+          },
+          {
+            "type": "paragraph",
+            "text": "An infectious disease of children, caused by a herpes virus, and characterised by fever and red spots which turn to itchy blisters. An infectious disease of children where the body is covered with a red rash. It can weaken the body's resistance to other disease, for example bronchitis and ear infections. If caught by an adult it can be very serious."
+          },
+          {
+            "type": "paragraph",
+            "text": "An infectious disease of children, with fever and swellings in the salivary glands, caused by a paramyxovirus. An infectious disease affecting the bronchial tubes. The patient suffers from a severe cough and makes a loud noise when inhaling after a coughing fit."
+          },
+          {
+            "type": "paragraph",
+            "text": "An inflammation in the nose and eyes caused by a reaction to flowers, their pollen and scent. O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_07.jpg",
+            "src": "images/page_07.jpg",
+            "caption": "Trang 7 (Sách tr. 5): Symptoms & common illnesses ~ part 2 (Bảng Informal–Formal & 6 hội thoại)",
+            "pageRef": "Trang 7"
+          },
+          {
+            "type": "paragraph",
+            "text": "Symptoms & common illnesses part 2 ALL THE ILLNESSES in part I of this exercise also have informal names. Match the informal and formal names. INFORMAL Chickenpox is the same as A cold is the same as The flu is the same as German measles is the same as Hay fever is the same as Measles is the same as Mumps is the same as Whooping cough is the same as FORMAL allergic rhinitis infectious parotitis coryza influenza rubella rubeola pertussis varicella Exercise 2. Complete these six conversations between doctors and patients by writing in the name of the illness. Use the informal terms from the table above.",
+            "pageRef": "Trang 7"
+          },
+          {
+            "type": "paragraph",
+            "text": "1 What seems to be the trouble? My eyes and my nose are running all the time. I feel terrible. When did this begin? At the beginning of July. It's probably just 2 What's the problem?"
+          },
+          {
+            "type": "paragraph",
+            "text": "It's my son. He's got a rash and swelling in his armpits. Does he have a fever? Yes. Hmm. He may have 3 How are you feeling? I've got this terrible cough Mm-hmm."
+          },
+          {
+            "type": "paragraph",
+            "text": "And after I cough I make a noise when I try to breathe. Sounds like Extension. Practise the conversations with a partner. How are you today? Oh, not very well. I've got a cough and a terrible cold."
+          },
+          {
+            "type": "paragraph",
+            "text": "Do you have a fever? Umm, yes I do. It's probably a touch of What's the problem? It's my daughter. She's got a fever and this swelling. Where's the swelling? In her throat."
+          },
+          {
+            "type": "paragraph",
+            "text": "It could be So, what can I do for you? It's the twins. They're covered in these dreadful red spots. Are they experiencing any itching? Yes, they are. It may be @ Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_08.jpg",
+            "src": "images/page_08.jpg",
+            "caption": "Trang 8 (Sách tr. 6): Diagnosis — Đọc 11 mô tả và xác định tên bệnh",
+            "pageRef": "Trang 8"
+          },
+          {
+            "type": "paragraph",
+            "text": "Diagnosis READ THE ELEVEN descriptions which follow, using your dictionary as and when necessary. What is the disease or illness being described in each case? 1.",
+            "pageRef": "Trang 8"
+          },
+          {
+            "type": "paragraph",
+            "text": "2. 3. 4. 5. 6. 7. 8. 9. 10. 11. A disorder of the nervous system in which there are convulsions and loss of consciousness due to disordered discharge of cerebral neurons. In its more severe form, the patient may lose consciousness and fall to the ground in convulsions."
+          },
+          {
+            "type": "paragraph",
+            "text": "A condition where tissues die and decay as a result of bacterial action because the blood supply has been lost through injury or disease of the artery. Infected limbs may have to be amputated."
+          },
+          {
+            "type": "paragraph",
+            "text": "A condition where the lens of the eye gradually becomes hard and opaque. A slow, progressive disorder of elderly people, it affects the parts of the brain which control movement. The symptoms include trembling of the limbs, a shuffling walk and difficulty with srEaking."
+          },
+          {
+            "type": "paragraph",
+            "text": "An infectious disease, its commonest form attacks the lungs, causing patients to lose weight, cough blood and have a fever. It is caught by breathing in germs or eating contaminated food, especially unpasteurised milk."
+          },
+          {
+            "type": "paragraph",
+            "text": "A hereditary disease of the pancreas or mucoviscidosis, leading to malfunction of the exocrine glands. Symptoms include loss of weight, abnormal faeces and bronchitis. If diagnosed early, it can be controlled with vitamins, physiotherapy and pancreatic enzymes."
+          },
+          {
+            "type": "paragraph",
+            "text": "A serious bacterial disease spread through infected food or water. The infected person suffers stomach cramps, diarrhoea, cramp in the intestines and dehydration. The disease is often fatal and vaccination is only effective for a relatively short period."
+          },
+          {
+            "type": "paragraph",
+            "text": "A serious, infectious disease of children, its first symptoms are a sore throat, followed by a slight fever, rapid pulse and swelling of the glands in the neck. A membrane-like structure forms in the throat and can close the air passages, asphyxiating the patient. The disease is often fatal for this reason or because the heart becomes fatally weakened."
+          },
+          {
+            "type": "paragraph",
+            "text": "A disorder of the brain, mainly due to brain damage occurring before birth or due to lack of oxygen during birth. The patient may have bad coordination of muscular movements, impaired speech, hearing and sight, and sometimes mental retardation."
+          },
+          {
+            "type": "paragraph",
+            "text": "A virus disease, it can take a long time, even years, for it to show symptoms. It causes a breakdown of the body's immune system, making the patient susceptible to any infection."
+          },
+          {
+            "type": "paragraph",
+            "text": "Inflammation of the membrane lining the intestines and the stomach, caused by a viral infection, and resulting in diarrhoea and vomiting. Extension. Write a description, in English, of a disease or illness and see if your partner can recognize it."
+          },
+          {
+            "type": "paragraph",
+            "text": "O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
             "type": "image",
             "file": "page_09.jpg",
             "src": "images/page_09.jpg",
             "caption": "Trang 9 (Sách tr. 7): Talking about patients ~ nouns (20 câu điền danh từ)",
             "pageRef": "Trang 9"
+          },
+          {
+            "type": "paragraph",
+            "text": "Talking about patients nouns ALL THESE SENTENCES describe patients and their conditions. Complete the sentences using the nouns in the box. The first one has been done for you as an example.",
+            "pageRef": "Trang 9"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nouns accident ambulance biopsy consent effort examination excess injection intake iRt-eI-eF-eæ-e overdose paroxysm programme rash exercise recurrence surgery tendency vaccination whisper He developed an to penicillin."
+          },
+          {
+            "type": "paragraph",
+            "text": "l. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. He suffered from a She went into a coma after an He had to undergo major of coughing in the night."
+          },
+          {
+            "type": "paragraph",
+            "text": "of heroin. on his heart. She took a He had a There is a The x-ray She had an He doesn't take enough of steroid treatment. of a fever which he had caught in the tropics."
+          },
+          {
+            "type": "paragraph",
+            "text": "to obesity in her family. showed the presence of a tumour in his colon. to ease the pain in her leg. that's why he's fat. The injured man was taken away in an She was advised to reduce her of sugar."
+          },
+          {
+            "type": "paragraph",
+            "text": "The of the tissue from the growth showed that it was benign. The parents gave their for their son's heart to be used in the transplant operation. She has a sore throat and can only speak in a It took her a lot of Her body could not cope with an even to walk a short distance."
+          },
+          {
+            "type": "paragraph",
+            "text": "He has been an invalid since he had the of blood sugar. six years ago. The The has left a little bump on her left arm. has left red marks on his chest and back."
+          },
+          {
+            "type": "paragraph",
+            "text": "Extension. Work with a partner, dictate the sentences to each other. O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
           }
         ],
         "summary": [
@@ -698,10 +904,6 @@ window.BOOK_CHAPTERS = [
         "pageRange": "Trang 10–13",
         "blocks": [
           {
-            "type": "heading",
-            "text": "1. Pronunciation ~ word stress 1 (Từ 3 âm tiết — Sách tr. 8)"
-          },
-          {
             "type": "callout",
             "variant": "rule",
             "title": "Quy tắc 3 nhóm trọng âm từ 3 âm tiết (tr. 8 & Đáp án tr. 42)",
@@ -732,17 +934,6 @@ window.BOOK_CHAPTERS = [
                 "rec-om-MEND, re-as-SURE, in-com-PLETE"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_10.jpg",
-            "src": "images/page_10.jpg",
-            "caption": "Trang 10 (Sách tr. 8): Pronunciation ~ word stress 1 (5 hội thoại & bảng phân loại 3 nhóm)",
-            "pageRef": "Trang 10"
-          },
-          {
-            "type": "heading",
-            "text": "2. Parts of the body crossword 1 — Ô chữ Giải phẫu 1 (Sách tr. 9)"
           },
           {
             "type": "table",
@@ -925,17 +1116,6 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "page_11.jpg",
-            "src": "images/page_11.jpg",
-            "caption": "Trang 11 (Sách tr. 9): Parts of the body crossword 1",
-            "pageRef": "Trang 11"
-          },
-          {
-            "type": "heading",
-            "text": "3. How it works 1 — Ghép 20 Câu Cơ chế Sinh lý (Sách tr. 10)"
-          },
-          {
             "type": "table",
             "title": "20 Câu hoàn chỉnh How it works 1 (tr. 10 & Đáp án tr. 42–43)",
             "headers": [
@@ -1045,17 +1225,6 @@ window.BOOK_CHAPTERS = [
                 "Nghẹt mũi có thể được làm dịu bằng thuốc kháng histamine."
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_12.jpg",
-            "src": "images/page_12.jpg",
-            "caption": "Trang 12 (Sách tr. 10): How it works 1 — Ghép nửa câu A và B",
-            "pageRef": "Trang 12"
-          },
-          {
-            "type": "heading",
-            "text": "4. Words with various meanings — Từ Đa nghĩa trong Y khoa (Sách tr. 11)"
           },
           {
             "type": "table",
@@ -1184,11 +1353,136 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
+            "type": "heading",
+            "text": "Nguyên văn Sách gốc (WinRT OCR — Trang 10–13)"
+          },
+          {
+            "type": "image",
+            "file": "page_10.jpg",
+            "src": "images/page_10.jpg",
+            "caption": "Trang 10 (Sách tr. 8): Pronunciation ~ word stress 1 (5 hội thoại & bảng phân loại 3 nhóm)",
+            "pageRef": "Trang 10"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pronunciation word stress 1 ONE OF THE keys to English pronunciation is stress - emphasis. There are three possible patterns for three syllable words: A: car-di-ac B: ex-am-ine C: pre-ma-ture Read these four conversations. Find all the three syllable words and classify them by their pronunciation. Put them in the correct sections of the table on the right.",
+            "pageRef": "Trang 10"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dialogue 1 o When was she admitted to hospital? At about four o'clock. o Has there been any improvement? No. Her condition's stable. We're waiting to see how things develop."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dialogue 2 O What do you recommend? Well, first of all: cut down on fatty foods. o Is that all? No. Regular exercise, no smoking and keep alcohol to a minimum. Dialogue 3 o What's the problem?"
+          },
+          {
+            "type": "paragraph",
+            "text": "I went to give him his injection and I saw that he'd started to haemmorrhage. O We'll have to operate. Make sure all the equipment's prepared. I'll go down to the theatre and Dialogue 4 So, is it serious?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Don't worry. It's probably just an allergic reaction. Are you just saying that to reassure me? You're fine. Look, I'm going to give you a prescription for some painkillers..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dialogue 5 o Have you got the test results yet? Well, they're still incomplete, but it's clear that it's positive. o Any idea when infection took place? I'd say five or six ago, but that's just an opinion. Do you want to her medical history?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Extension. Practise the dialogues with a partner. @ Peter Collin Publishing. Group A: •OO Group B: Group c: Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_11.jpg",
+            "src": "images/page_11.jpg",
+            "caption": "Trang 11 (Sách tr. 9): Parts of the body crossword 1",
+            "pageRef": "Trang 11"
+          },
+          {
+            "type": "paragraph",
+            "text": "Parts of the body crossword 1 ALL THE ANSWERS in this crossword are parts of the body. ACROSS Joins the femur to the tibia (4) The first part of the small intestine (8) Similar to 1 across, but in the arm (5) It grows on your head (4) The upper chambers of 18 across (5) Breathing organs (5) They carry blood to 1 1 across (5) See you (3) The organ which moves blood around your body (5) Cell in the nervous system which transmits impulses (6) An organ which secretes substances which act elsewhere in the body (5) A substance which stores energy (3) It keeps your outside in (4) Type of nerve ending (8) For hearing with (3) DOWN It cleans your blood (6) A bag (7) Without arms, legs or head (5) A major artery (5) Connected to 8 across, funnily enough",
+            "pageRef": "Trang 11"
+          },
+          {
+            "type": "paragraph",
+            "text": "(7) Cavity in 16 down (5) Narrow part of the body below the chest (5) The major detoxicating organ (5) The hard part of a finger or toe (4) Cheekbone (6) Protects the brain (5) At the end of your arm (4) The throat or neck, major artery (7) Finger joints (8) Bundle of fibres which take impulses from one part of the body to another (5) At the end of your leg (4) O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_12.jpg",
+            "src": "images/page_12.jpg",
+            "caption": "Trang 12 (Sách tr. 10): How it works 1 — Ghép nửa câu A và B",
+            "pageRef": "Trang 12"
+          },
+          {
+            "type": "paragraph",
+            "text": "How it works 1 THESE SENTENCES DESCRIBE the way various systems work, but they have been divided into separate halves. Match the half-sentences in column A with the half-sentences in column B to make twenty sentences which are correct, complete and true. The first one has been done for you as an example.",
+            "pageRef": "Trang 12"
+          },
+          {
+            "type": "paragraph",
+            "text": "I. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 20. The autonomic nervous system functions ... Aspirin inhibits . Bacteria can mutate suddenly The bones are joined The blood vessel is a narrow channel..."
+          },
+          {
+            "type": "paragraph",
+            "text": "The pituitary gland stimulates The tip of the femur fits . The arteries provide . Bile circulates from the liver ... The colon is divided The chest expands . In holocrine glands The prostate tends to enlarge ..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Impulses are transmitted Ultrasound scanning provides ... Oxygen is vital The common carotid divides . The body has a natural instinct . Blood groups are classified Nasal congestion can be relieved by a cartilage."
+          },
+          {
+            "type": "paragraph",
+            "text": "as a man grows older. into a socket in the pelvis. with antihistamines. and become increasingly able to infect. the cells disintegrate as they secrete. the clotting of blood."
+          },
+          {
+            "type": "paragraph",
+            "text": "a continuous supply of blood to the oxygenated tissues. into four distinct sections. independently of the conscious will. a picture of the ovary and the eggs inside it."
+          },
+          {
+            "type": "paragraph",
+            "text": "to protect itself against danger. the secretion of hormones by the adrenal gland. which takes blood to the tissues. to the human system. to the intestines via the bile ducts."
+          },
+          {
+            "type": "paragraph",
+            "text": "along the neural pathways. as the person breathes in. according to the ABO system. into two smaller arteries. Extension. Work with a partner, dictate the sentences to each other."
+          },
+          {
+            "type": "paragraph",
+            "text": "O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
             "type": "image",
             "file": "page_13.jpg",
             "src": "images/page_13.jpg",
             "caption": "Trang 13 (Sách tr. 11): Words with various meanings (Bảng 19 nghĩa của 7 từ)",
             "pageRef": "Trang 13"
+          },
+          {
+            "type": "paragraph",
+            "text": "Words with various meanings SOME WORDS HAVE more than one meaning. For example, the word pulse means the pressure wave in an artery when the heart beats, but it also refers to a certain type of vegetable: beans and peas. In the table below nineteen meanings appear in the column on the left. Match each meaning to one of the seven words across the top. The first one has been done for you as an example.",
+            "pageRef": "Trang 13"
+          },
+          {
+            "type": "paragraph",
+            "text": "cold fit light notice turn Abers6n 2. To an attach an appliance correctly, eg: an artificial hand. 4. To see or observe. 6. Not heavy. ißfiammation Of theol passages which the patiengz 8. The level of how important something is."
+          },
+          {
+            "type": "paragraph",
+            "text": "10. Being able to wait a long time without becoming annoyed. putiihi8a | $99 12. To be the right size or shape. Aslighiilness:xran 14. A sudden attack of a disorder, eg:"
+          },
+          {
+            "type": "paragraph",
+            "text": "epilepsy. 16. A title given to a person who has successfully completed a course of studies. 18. Not warm or hot. Extension. Work with a partner and test each other. One closes the book the other asks questions. For example Tell me a word which means being able to wait a long time without becoming annoyed."
+          },
+          {
+            "type": "paragraph",
+            "text": "O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
           }
         ],
         "summary": [
@@ -1256,10 +1550,6 @@ window.BOOK_CHAPTERS = [
         "title": "Anagrams 1, Useful verbs, Instruments & equipment & Patient Verbs",
         "pageRange": "Trang 14–17",
         "blocks": [
-          {
-            "type": "heading",
-            "text": "1. Anagrams 1 — Đảo chữ 12 Thuật ngữ & Từ Bí ẩn (Sách tr. 12)"
-          },
           {
             "type": "callout",
             "variant": "tip",
@@ -1364,17 +1654,6 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "page_14.jpg",
-            "src": "images/page_14.jpg",
-            "caption": "Trang 14 (Sách tr. 12): Anagrams 1 — 12 từ đảo chữ & Mystery Word: RADIOGRAPHER",
-            "pageRef": "Trang 14"
-          },
-          {
-            "type": "heading",
-            "text": "2. Useful verbs — 12 Động từ Y khoa Cốt lõi (Sách tr. 13)"
-          },
-          {
             "type": "table",
             "title": "12 Động từ Useful verbs & Định nghĩa chuẩn (tr. 13 & tr. 43)",
             "headers": [
@@ -1457,17 +1736,6 @@ window.BOOK_CHAPTERS = [
                 "remove a symptom (hoặc ức chế miễn dịch) — ức chế, dập tắt"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_15.jpg",
-            "src": "images/page_15.jpg",
-            "caption": "Trang 15 (Sách tr. 13): Useful verbs — Ghép ví dụ câu với 12 định nghĩa",
-            "pageRef": "Trang 15"
-          },
-          {
-            "type": "heading",
-            "text": "3. Instruments & equipment — 18 Dụng cụ Y tế (Sách tr. 14)"
           },
           {
             "type": "table",
@@ -1590,17 +1858,6 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "page_16.jpg",
-            "src": "images/page_16.jpg",
-            "caption": "Trang 16 (Sách tr. 14): Instruments & equipment — 18 dụng cụ phẫu thuật & cấp cứu",
-            "pageRef": "Trang 16"
-          },
-          {
-            "type": "heading",
-            "text": "4. Talking about patients ~ verbs — 20 Động từ Quá khứ Lâm sàng (Sách tr. 15)"
-          },
-          {
             "type": "callout",
             "variant": "warning",
             "title": "Phân biệt cặp động từ dễ nhầm trong bệnh sử (tr. 15)",
@@ -1718,11 +1975,140 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
+            "type": "heading",
+            "text": "Nguyên văn Sách gốc (WinRT OCR — Trang 14–17)"
+          },
+          {
+            "type": "image",
+            "file": "page_14.jpg",
+            "src": "images/page_14.jpg",
+            "caption": "Trang 14 (Sách tr. 12): Anagrams 1 — 12 từ đảo chữ & Mystery Word: RADIOGRAPHER",
+            "pageRef": "Trang 14"
+          },
+          {
+            "type": "paragraph",
+            "text": "Anagrams 1 SOLVE THE ANAGRAMS by reading the clues and putting the letters in order to form words. Write your answers in the grid to find the mystery word spelled by their initial letters.",
+            "pageRef": "Trang 14"
+          },
+          {
+            "type": "paragraph",
+            "text": "l. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. Taking in and expelling air Sensitivity to certain substances, eg: pollen Girl child Cut Surgical intervention Study of the process of ageing Becoming worse after becoming better Equipment Give instructions for a patient to receive a dosage of a drug Place where sick people are cared for Physical or mental activity Ability of a person not to get a disease RAEIINOPRST AEGLLRY ADEGHRTU CIIINNOS AEINOOPRT EGGLNOOORTY AEELPRS AAAPPRSTU BCEEIPRRS AHLIOPST CEEEIRSX . ACEEINRSST O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_15.jpg",
+            "src": "images/page_15.jpg",
+            "caption": "Trang 15 (Sách tr. 13): Useful verbs — Ghép ví dụ câu với 12 định nghĩa",
+            "pageRef": "Trang 15"
+          },
+          {
+            "type": "paragraph",
+            "text": "Useful verbs ON THE LEFT there are examples of twelve useful verbs in medicine, on the right there are definitions of the verbs. Read the examples and match the verbs (in italics) with the definitions. Then write the infinitive forms into the spaces in the definitions on the right. The first one has been done for you as an example.",
+            "pageRef": "Trang 15"
+          },
+          {
+            "type": "paragraph",
+            "text": "EXAMPLES After the accident the passengers were treated in hospital for cuts. He depends on drugs to relieve the pain. He specializes in children with breathing problems."
+          },
+          {
+            "type": "paragraph",
+            "text": "She suffers from headaches. She was vaccinated against smallpox as a child. Some forms of cancer still cannot be cured. The calamine lotion will soothe the pain."
+          },
+          {
+            "type": "paragraph",
+            "text": "The doctor diagnosed appendicitis. The doctor prescribed a course of antibiotics. b) c) d) e) i) l) condition. injured person. healthy. DEFINITIONS e means to identify a patient's means to look after a sick or means to make a patient means to put at risk."
+          },
+          {
+            "type": "paragraph",
+            "text": "means to give instructions for a patient to get a certain dosage of a drug. means to study or treat one particular disease or one particular type of patient. long time."
+          },
+          {
+            "type": "paragraph",
+            "text": "means to have an illness for a means to treat a patient by cutting open the body and removing, replacing or repairing a part. means to give a person immunization against a specific disease 10 The drug suppresses the body's natural instinct to reject the transplanted tissue."
+          },
+          {
+            "type": "paragraph",
+            "text": "11 The operation may endanger the life of the patient. 12 The surgeons decided to operate as the only way of saving the baby's life. something. means to relieve pain means to rely on or need means to remove a symptom."
+          },
+          {
+            "type": "paragraph",
+            "text": "Extension. Work with a partner and test each other. One partner closes the book the other asks questions, For example: Tell me a word which means: to identify a patient's condition."
+          },
+          {
+            "type": "paragraph",
+            "text": "O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_16.jpg",
+            "src": "images/page_16.jpg",
+            "caption": "Trang 16 (Sách tr. 14): Instruments & equipment — 18 dụng cụ phẫu thuật & cấp cứu",
+            "pageRef": "Trang 16"
+          },
+          {
+            "type": "paragraph",
+            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 14. 15. 16. 17. 18. Instruments & equipment DO YOU KNOW what the instruments you use are called in English? Read these descriptions. Which item in the list of instruments and equipment does each one refer to? The first one has been done for you as an example.",
+            "pageRef": "Trang 16"
+          },
+          {
+            "type": "paragraph",
+            "text": "List of instruments & equipment bandage; catheter; curette; drain; forceps; gag; hook; pipette; probe; scalpel; sling; splint; stethoscope; stretcher; syringe; thermometer; toumiquet; wheel-ekeiF 13. ."
+          },
+          {
+            "type": "paragraph",
+            "text": "a chair with wheels in which an invalid can sit and move around a small, sharp pointed knife used in surgery an instrument used to explore inside a cavity or wound an instrument similar to a pair of scissors, used for holding and pulling a long spoon, used for scraping the inside of an organ a thin glass tube used for taking and measuring samples of liquids a device used to constrict an artery and reduce the flow of blood an instrument with a bent end, used for holding structures apart a tube used to remove liquid from the body or the site of an operation an instrument which is placed between a patient's teeth to stop him closing his mouth a tube with a plunger which slides inside it, forcing the contents out through a needle a tube which is passed into the body along one of the passages"
+          },
+          {
+            "type": "paragraph",
+            "text": "a piece of cloth which is wrapped wound a wound or injured limb a triangular piece of cloth attached around the neck, used to support a broken arm a folding bed, with handles, on which an injured person can be carried by two people a stiff support attached to a limb to prevent a broken bone from moving two earpieces connected to a tube and a metal disc, used to listen to sounds inside the body a device used for measuring temperature Extension. Work with a partner and test each other. For example What do you call a chair with wheels in which an invalid can sit and move around?"
+          },
+          {
+            "type": "paragraph",
+            "text": "O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
             "type": "image",
             "file": "page_17.jpg",
             "src": "images/page_17.jpg",
             "caption": "Trang 17 (Sách tr. 15): Talking about patients ~ verbs (20 câu thì quá khứ)",
             "pageRef": "Trang 17"
+          },
+          {
+            "type": "paragraph",
+            "text": "Talking about patients verbs ALL THESE SENTENCES patients and their conditions. Complete the sentences using the 10. She 12. She 13. He past tense verbs in the box.",
+            "pageRef": "Trang 17"
+          },
+          {
+            "type": "paragraph",
+            "text": "Past Tense Verbs adapted aggravated broke burnt controlled developed exacerbated overcame picked up prolonged rebuilt received recovered required fractured strained 1."
+          },
+          {
+            "type": "paragraph",
+            "text": "2. 3. 4. 5. 6. 7. 8. 9. 11. 14. 15. 16. 17. 18. 19. 20. He must have He He She suffered trembled underwent weakened the disease when he was travelling in Africa."
+          },
+          {
+            "type": "paragraph",
+            "text": "a new kidney from his brother. his back lifting the table. from her concussion in a few days. The doctors decided that her condition surgery. She She her disabilities and now leads a normal life."
+          },
+          {
+            "type": "paragraph",
+            "text": "from poor circulation, which made her feel the cold. After the accident her pelvis was completely She several operations. well to her new diet. She fell off a wall and her leg."
+          },
+          {
+            "type": "paragraph",
+            "text": "her hand on the hot frying pan. his asthma with a bronchodilator. The sore throat The cold damp weather into an attack of meningitis. his chest condition. in two places."
+          },
+          {
+            "type": "paragraph",
+            "text": "His tibia He was The treatment Playing football only His hands by the disease and could not resist further infection. her life by three years. his knee injury. with the cold."
+          },
+          {
+            "type": "paragraph",
+            "text": "Extension. Work with a partner, dictate the sentences to each other. O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
           }
         ],
         "summary": [
@@ -1791,10 +2177,6 @@ window.BOOK_CHAPTERS = [
         "title": "The Passive Voice, Crossword 2, Adjectives 2 & How it works 2",
         "pageRange": "Trang 18–21",
         "blocks": [
-          {
-            "type": "heading",
-            "text": "1. The Passive Voice — Thể Bị động trong Văn phong Y khoa (Sách tr. 16)"
-          },
           {
             "type": "callout",
             "variant": "rule",
@@ -1886,17 +2268,6 @@ window.BOOK_CHAPTERS = [
                 "He was rejected by the police because of his medical record."
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_18.jpg",
-            "src": "images/page_18.jpg",
-            "caption": "Trang 18 (Sách tr. 16): The Passive Voice — 15 câu chuyển đổi chủ động sang bị động",
-            "pageRef": "Trang 18"
-          },
-          {
-            "type": "heading",
-            "text": "2. Parts of the body crossword 2 — Ô chữ Giải phẫu 2 (Sách tr. 17)"
           },
           {
             "type": "table",
@@ -2055,17 +2426,6 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "page_19.jpg",
-            "src": "images/page_19.jpg",
-            "caption": "Trang 19 (Sách tr. 17): Parts of the body crossword 2",
-            "pageRef": "Trang 19"
-          },
-          {
-            "type": "heading",
-            "text": "3. Adjectives 2 — 20 Tính từ Bệnh lý & Tình trạng Bệnh nhân (Sách tr. 18)"
-          },
-          {
             "type": "table",
             "title": "Đáp án 20 câu Adjectives 2 (tr. 18 & tr. 43)",
             "headers": [
@@ -2198,17 +2558,6 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "page_20.jpg",
-            "src": "images/page_20.jpg",
-            "caption": "Trang 20 (Sách tr. 18): Adjectives 2 — 20 tính từ mô tả lâm sàng",
-            "pageRef": "Trang 20"
-          },
-          {
-            "type": "heading",
-            "text": "4. How it works 2 — 20 Cơ chế Bệnh sinh & Sinh lý (Sách tr. 19)"
-          },
-          {
             "type": "table",
             "title": "20 Câu hoàn chỉnh How it works 2 (tr. 19 & Đáp án tr. 44)",
             "headers": [
@@ -2320,11 +2669,140 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
+            "type": "heading",
+            "text": "Nguyên văn Sách gốc (WinRT OCR — Trang 18–21)"
+          },
+          {
+            "type": "image",
+            "file": "page_18.jpg",
+            "src": "images/page_18.jpg",
+            "caption": "Trang 18 (Sách tr. 16): The Passive Voice — 15 câu chuyển đổi chủ động sang bị động",
+            "pageRef": "Trang 18"
+          },
+          {
+            "type": "paragraph",
+            "text": "The Passive Voice CHANGE THE SENTENCES from active to passive. For example: ACTIVE: Fleming discovered penicillin. PASSIVE: Penicillin was discovered by Fleming It is not always necessary to mention the subject (for example, Fleming) in a passive sentence.",
+            "pageRef": "Trang 18"
+          },
+          {
+            "type": "paragraph",
+            "text": "ACTIVE: They noticed a reduction in body temperature. PASSIVE: A reduction in body temperature was noticed. 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. Work carried out in the USA has influenced the development of the serum."
+          },
+          {
+            "type": "paragraph",
+            "text": "PASSIVE: They injected the patient with morphine. PASSIVE: The doctor is using a bronchoscope to inspect the inside of the lungs. PASSIVE: The police arrested him for misuse of drugs."
+          },
+          {
+            "type": "paragraph",
+            "text": "PASSIVE: They are going to refer the patient to a consultant. PASSIVE: The lab had found traces of the drug in the blood sample. PASSIVE: A blood clot blocked the artery."
+          },
+          {
+            "type": "paragraph",
+            "text": "PASSIVE: Refuse from the factories contaminated supplies of drinking water. PASSIVE: They can treat a high proportion of cancers by surgery. PASSIVE: If gangrene sets in they will have to amputate his toes."
+          },
+          {
+            "type": "paragraph",
+            "text": "PASSIVE: His doctor has banned him from drinking alcohol. PASSIVE: 12. Therapists sometimes hypnotize their patients. PASSIVE: 13. That hospital is developing a new procedure for dealing with Parkinson's disease."
+          },
+          {
+            "type": "paragraph",
+            "text": "PASSIVE: 14. You should heat the solution to 250. PASSIVE: 15. The police rejected him because of his medical record. PASSIVE: O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_19.jpg",
+            "src": "images/page_19.jpg",
+            "caption": "Trang 19 (Sách tr. 17): Parts of the body crossword 2",
+            "pageRef": "Trang 19"
+          },
+          {
+            "type": "paragraph",
+            "text": "Parts of the body crossword 2 ALL THE ANSWERS to this crossword are parts of the body. ACROSS Ligament (5) Basic material of 1 down (4) Organ of hearing (3) Vision, hearing, touch, smell and taste (6) It joins your foot to your leg (5) Thorax (5) Opposite of front (4) Egg producing organ (5) Clavicle (10) One of twenty-four inside 12 across (3) Plural of foot (4) DOWN Structure which supports the body (8) Joins the hand to the arm (5) Branch of a nerve, artery or vein (5) The layer inside the eye which is sensitive to light (6) In the middle of your face (4) Main muscle in 12 across (8) Air passage from the trachea to the lungs (8) Human tail, at the end of the backbone (6) Geometrical shoulder muscle (8) Soft, fat flesh - fight it! (4) Wall between two parts of an organ (6)",
+            "pageRef": "Trang 19"
+          },
+          {
+            "type": "paragraph",
+            "text": "Radix, point from which a limb grows (4) One of ten found on 22 across (3) O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_20.jpg",
+            "src": "images/page_20.jpg",
+            "caption": "Trang 20 (Sách tr. 18): Adjectives 2 — 20 tính từ mô tả lâm sàng",
+            "pageRef": "Trang 20"
+          },
+          {
+            "type": "paragraph",
+            "text": "Adjectives 2 COMPLETE THE SENTENCES using the adjectives in the box. Use each adjective once only. bedridden crippled lame lethal level Car exhaust fumes are He was She suffered from a Adjectives deaf depressed exhausted forbidden infested inflamed obsessive painful persistent premature severed subject tender viable if inhaled.",
+            "pageRef": "Trang 20"
+          },
+          {
+            "type": "paragraph",
+            "text": "in a car crash and cannot walk. cough. l. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. After returning from the tropics he was to attacks of malaria."
+          },
+          {
+            "type": "paragraph",
+            "text": "The child's hair was The skin has become Her temperature has remained His foot is so A foetus is with lice. around the sore. for the last two hours. he can hardly walk."
+          },
+          {
+            "type": "paragraph",
+            "text": "by about the 28th week of the pregnancy. You have to shout when you speak to Mr Jones because he's quite The baby was born five weeks The patient was She is not He is He has been He has an Her shoulders are still Surgeons tried to sew the She was Smoking is after the second operation."
+          },
+          {
+            "type": "paragraph",
+            "text": "of what is happening around her. and has to be looked after by a nurse. since damaging his leg in the accident. desire to steal small objects. where she got sunburnt."
+          },
+          {
+            "type": "paragraph",
+            "text": "finger back onto the patient's hand. for weeks after the death of her husband. in the cinema. Extension. Work with a partner, Dictate the sentences to each other."
+          },
+          {
+            "type": "paragraph",
+            "text": "O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36X."
+          },
+          {
             "type": "image",
             "file": "page_21.jpg",
             "src": "images/page_21.jpg",
             "caption": "Trang 21 (Sách tr. 19): How it works 2 — Ghép 20 câu cơ chế y sinh",
             "pageRef": "Trang 21"
+          },
+          {
+            "type": "paragraph",
+            "text": "How it works 2 THESE SENTENCES GIVE information about various systems, but they have been divided into separate halves. Match the half-sentences in column A with the half-sentences in column B to make twenty sentences which are correct, complete and true.",
+            "pageRef": "Trang 21"
+          },
+          {
+            "type": "paragraph",
+            "text": "l. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 2(). The body needs to conserve .. Blood clots occur in . Fluid collects in the tissue . Adrenaline extracted from the animal's adrenal glands ..."
+          },
+          {
+            "type": "paragraph",
+            "text": "The material used in sutures slowly The heart has to beat more strongly ... Shingles is caused by After the age of 50 . Embolization is ... Bone is ... Casein is precipitated when ."
+          },
+          {
+            "type": "paragraph",
+            "text": "The lungs are connected One of the side-effects of chemotherapy Pain radiates Blind people develop The shoulder joint .. The supply of blood to the sublingual region is ..."
+          },
+          {
+            "type": "paragraph",
+            "text": "The symptoms of hay fever ... Expiration takes place when . The normal adult pulse . from the site of the infection. is that the patient's hair falls out. to the mouth by the trachea."
+          },
+          {
+            "type": "paragraph",
+            "text": "milk comes into contact with an acid. an acute sense of touch. dislocates easily. the chest muscles relax and the lungs become smaller. are a running nose and eyes."
+          },
+          {
+            "type": "paragraph",
+            "text": "derived from the carotid artery. calcified connective tissue. dissolves in body fluids. is used in the treatment of asthma. of patients suffering from dropsy. embolism and thrombosis."
+          },
+          {
+            "type": "paragraph",
+            "text": "heat in cold weather. to compensate for the narrowing of the arteries. an effective treatment for severe haemoptysis. many people's vision begins to fail. is 72 beats a minute."
+          },
+          {
+            "type": "paragraph",
+            "text": "the same virus as chickenpox. Extension. Work with a partner, Dictate the sentences to each other. O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
           }
         ],
         "summary": [
@@ -2392,10 +2870,6 @@ window.BOOK_CHAPTERS = [
         "title": "Nominalization, Medical Abbreviations, Opposites & Present Tense -s/-es",
         "pageRange": "Trang 22–25",
         "blocks": [
-          {
-            "type": "heading",
-            "text": "1. Nouns & Verbs — Danh từ hóa trong Bệnh án (Sách tr. 20)"
-          },
           {
             "type": "callout",
             "variant": "rule",
@@ -2503,17 +2977,6 @@ window.BOOK_CHAPTERS = [
                 "This is the time for withdrawal of the drugs treatment."
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_22.jpg",
-            "src": "images/page_22.jpg",
-            "caption": "Trang 22 (Sách tr. 20): Nouns & Verbs — Chuyển đổi 15 động từ sang danh từ & viết lại câu",
-            "pageRef": "Trang 22"
-          },
-          {
-            "type": "heading",
-            "text": "2. Abbreviations — 25 Từ viết tắt Y khoa Kinh điển (Sách tr. 21)"
           },
           {
             "type": "table",
@@ -2678,17 +3141,6 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "page_23.jpg",
-            "src": "images/page_23.jpg",
-            "caption": "Trang 23 (Sách tr. 21): Abbreviations — 25 từ viết tắt y khoa",
-            "pageRef": "Trang 23"
-          },
-          {
-            "type": "heading",
-            "text": "3. Opposites — 10 Cặp Từ trái nghĩa trong Lâm sàng (Sách tr. 22)"
-          },
-          {
             "type": "table",
             "title": "10 Cặp Từ trái nghĩa & Ứng dụng điền câu (tr. 22 & Đáp án tr. 44)",
             "headers": [
@@ -2750,17 +3202,6 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "page_24.jpg",
-            "src": "images/page_24.jpg",
-            "caption": "Trang 24 (Sách tr. 22): Opposites — Ghép cặp trái nghĩa & điền 10 câu lâm sàng",
-            "pageRef": "Trang 24"
-          },
-          {
-            "type": "heading",
-            "text": "4. Pronunciation ~ present tense — Quy tắc phát âm đuôi -s/-es (Sách tr. 23)"
-          },
-          {
             "type": "callout",
             "variant": "rule",
             "title": "3 Cách đọc đuôi -s/-es cho 27 động từ ngôi thứ 3 số ít (tr. 23 & tr. 44)",
@@ -2793,11 +3234,140 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
+            "type": "heading",
+            "text": "Nguyên văn Sách gốc (WinRT OCR — Trang 22–25)"
+          },
+          {
+            "type": "image",
+            "file": "page_22.jpg",
+            "src": "images/page_22.jpg",
+            "caption": "Trang 22 (Sách tr. 20): Nouns & Verbs — Chuyển đổi 15 động từ sang danh từ & viết lại câu",
+            "pageRef": "Trang 22"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nouns & Verbs A FAST WAY to expand your vocabulary is to make sure you know the different forms of the words you learn. Exercise 1. The words in this list are all verbs.",
+            "pageRef": "Trang 22"
+          },
+          {
+            "type": "paragraph",
+            "text": "What are the noun forms? Write them in the second column. The first one has been done for you as an example. 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. d*4'ayasi.s diagnose examine prescribe suffer operate cure recover analyse infect experience replace degenerate refer exceed withdraw Exercise 2. First, check your answers to exercise one in the key. Then rewrite the sentences below using nouns instead of verbs."
+          },
+          {
+            "type": "paragraph",
+            "text": "Do not change the meanings of the sentences. The first one has been done for you as an example. 1. 2. 3. 4. I diagnosed that the patient had a heart condition. My.... ..... .. ."
+          },
+          {
+            "type": "paragraph",
+            "text": "I examined the patient fully. I made . I prescribed a course of antibiotics. I wrote . . ... He suffered very little. He experienced . 5. 7. 8. 9. 10. 11. 12. 13."
+          },
+          {
+            "type": "paragraph",
+            "text": "14. 15. We operated immediately. The . This disease cannot be cured. There is .... ..... He has recovered fully. He has made . The lab analysed the blood sample."
+          },
+          {
+            "type": "paragraph",
+            "text": "The lab made . We found that the tissue was infected. We found . He has experienced six years of tropical work. He has . We replaced the patient's hip. The patient ."
+          },
+          {
+            "type": "paragraph",
+            "text": "His condition has degenerated. There has been . The patient was referred to a specialist. The patient was given . . . . . . . . The amount of sugar in the blood sample exceeded the norm."
+          },
+          {
+            "type": "paragraph",
+            "text": "There was ... This is the time to withdraw the drugs treatment. This is the time . O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_23.jpg",
+            "src": "images/page_23.jpg",
+            "caption": "Trang 23 (Sách tr. 21): Abbreviations — 25 từ viết tắt y khoa",
+            "pageRef": "Trang 23"
+          },
+          {
+            "type": "paragraph",
+            "text": "Abbreviations TEST YOUR MEDICAL abbreviations. What do the following stand for? Check the ones you don't know in the dictionary. AIDS BMR CAT CHD DOA HAV HIV OTC PM PMA PMT RQ RSI SAD SIDS STD TBI UV VDH WHO Extension. Work with a partner and test each other. One partner closes the book, the other asks questions. For example: What does A and E stand for?",
+            "pageRef": "Trang 23"
+          },
+          {
+            "type": "paragraph",
+            "text": "O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_24.jpg",
+            "src": "images/page_24.jpg",
+            "caption": "Trang 24 (Sách tr. 22): Opposites — Ghép cặp trái nghĩa & điền 10 câu lâm sàng",
+            "pageRef": "Trang 24"
+          },
+          {
+            "type": "paragraph",
+            "text": "Opposites Exercise 1. Match the words in italics with their opposites in the box on the right. 1. 2. 3. 4. 6. 7. 8. 9. 10. The opposite of back is The opposite of cure is .",
+            "pageRef": "Trang 24"
+          },
+          {
+            "type": "paragraph",
+            "text": "The opposite of dead is The opposite of improve is The opposite of healthy is The opposite of open is . The opposite of prevent is The opposite of reduce is The opposite of smooth is The opposite of remove is alive allow closed deteriorate ill front increase kill replace rough Exercise 2. Complete these sentences using the words from exercise 1. Use one word from each pair of opposites."
+          },
+          {
+            "type": "paragraph",
+            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. Antibodies are created to bacteria. He became excited, causing his pulse rate to He was very ill, but now his condition has begun to She hurt her working in the garden."
+          },
+          {
+            "type": "paragraph",
+            "text": "She put cream on her hands, which were from heavy work. She had an operation to The hospital is her aplEndix. to visitors from noon to five o'clock. The dætor arrived too late: the patient was already There's nothing wrong with you: you're completely This treatment is given to the patient's condition from getting worse."
+          },
+          {
+            "type": "paragraph",
+            "text": "Extension. Work with a partner and test each other. One partner closes the book the other asks questions, For example: What's the opposite of back?. O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
             "type": "image",
             "file": "page_25.jpg",
             "src": "images/page_25.jpg",
             "caption": "Trang 25 (Sách tr. 23): Pronunciation ~ present tense — Phân loại 27 động từ đuôi -s/-es",
             "pageRef": "Trang 25"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pronunciation present tense VERBS IN THE present tense add an s in the third person singular: I work, you work, he/she/it works. But the s has three different pronunciations.",
+            "pageRef": "Trang 25"
+          },
+          {
+            "type": "paragraph",
+            "text": "Look at these examples: A: /s/, for example treat: B: /zJ, for example heals C: hzJ, for example changes Find the third person present tense verbs in these sentences and classify them by their pronunciation. Put them in the correct columns in the table on the right. Be careful: some sentences have more than one example. There are 27 examples in total."
+          },
+          {
+            "type": "paragraph",
+            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. The patient breathes with difficulty and coughs and sneezes constantly. This drug helps to alleviate the symptoms and reduces the risk of reinfection."
+          },
+          {
+            "type": "paragraph",
+            "text": "A person whose resistance is low catches diseases more easily. When someone panics his heart beats more rapidly and his temperature rises. After the laboratory analyses the blood sample the doctor examines the results and diagnoses the condition He then recommends a course of treatment and prescribes any necessary drugs."
+          },
+          {
+            "type": "paragraph",
+            "text": "This drug relaxes the muscles and relieves pain. The gland releases hormones into the causing an immediate reaction. The patient now sleeps well and wakes feeling refreshed."
+          },
+          {
+            "type": "paragraph",
+            "text": "She suffers constant pain and only controls it by using morphine. This treatment counteracts the effects of the infection. It is a procedure which cures the condition or kills the patient."
+          },
+          {
+            "type": "paragraph",
+            "text": "If the surgeon operates now the chance of success increases to about 50%. The sinoatrial node regulates the heart beat. Group A: /s/ Group B: /z/ Group C: /IZ/ Extension 1. Work with a partner: dictate the sentences to each other."
+          },
+          {
+            "type": "paragraph",
+            "text": "Extension 2. The same rule applies to plural nouns: Is/ patient:, /zJ doctors, /IZJ nurse:. Work with a partner and find five example nouns for each sound. O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36X."
           }
         ],
         "summary": [
@@ -2866,10 +3436,6 @@ window.BOOK_CHAPTERS = [
         "pageRange": "Trang 26–29",
         "blocks": [
           {
-            "type": "heading",
-            "text": "1. Word association — 6 Nhóm Liên tưởng Thuật ngữ Cốt lõi (Sách tr. 24)"
-          },
-          {
             "type": "table",
             "title": "6 Từ trung tâm kết nối 24 cụm từ y khoa (tr. 24 & Đáp án tr. 44)",
             "headers": [
@@ -2909,17 +3475,6 @@ window.BOOK_CHAPTERS = [
                 "voluntary muscle (cơ vân/tự ý), muscle cramp (chuột rút), involuntary muscle (cơ trơn/không tự ý), muscle relaxant (thuốc giãn cơ)"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_26.jpg",
-            "src": "images/page_26.jpg",
-            "caption": "Trang 26 (Sách tr. 24): Word association — Tìm 1 từ nối 4 thuật ngữ",
-            "pageRef": "Trang 26"
-          },
-          {
-            "type": "heading",
-            "text": "2. Anagrams 2 — Đảo chữ 12 Thuật ngữ & Từ Bí ẩn (Sách tr. 25)"
           },
           {
             "type": "callout",
@@ -3025,17 +3580,6 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "page_27.jpg",
-            "src": "images/page_27.jpg",
-            "caption": "Trang 27 (Sách tr. 25): Anagrams 2 — 12 từ đảo chữ & Mystery Word: CARBOHYDRATE",
-            "pageRef": "Trang 27"
-          },
-          {
-            "type": "heading",
-            "text": "3. Two-word expressions — 15 Cụm Collocation 2 chữ (Sách tr. 26)"
-          },
-          {
             "type": "table",
             "title": "15 Cụm từ 2 chữ & Định nghĩa trong bài (tr. 26 & Đáp án tr. 45)",
             "headers": [
@@ -3136,17 +3680,6 @@ window.BOOK_CHAPTERS = [
                 "Chế độ ăn cân bằng"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_28.jpg",
-            "src": "images/page_28.jpg",
-            "caption": "Trang 28 (Sách tr. 26): Two-word expressions — Ghép 15 cụm từ y khoa",
-            "pageRef": "Trang 28"
-          },
-          {
-            "type": "heading",
-            "text": "4. Pronunciation ~ word stress 2 (Từ 4 Âm tiết — Sách tr. 27)"
           },
           {
             "type": "callout",
@@ -3266,11 +3799,120 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
+            "type": "heading",
+            "text": "Nguyên văn Sách gốc (WinRT OCR — Trang 26–29)"
+          },
+          {
+            "type": "image",
+            "file": "page_26.jpg",
+            "src": "images/page_26.jpg",
+            "caption": "Trang 26 (Sách tr. 24): Word association — Tìm 1 từ nối 4 thuật ngữ",
+            "pageRef": "Trang 26"
+          },
+          {
+            "type": "paragraph",
+            "text": "Word association ONE WORD CONNECTS each set of four below. All the words have medical connections. What are they? transplant rate clot sugar nagging threshold growth therapy compact cranial voluntary cramp Extension. Think of two more words for each group.",
+            "pageRef": "Trang 26"
+          },
+          {
+            "type": "paragraph",
+            "text": "failure disease donor pressure throbbing labour sex replacement spongy metacarpal involuntary relaxant .1 O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_27.jpg",
+            "src": "images/page_27.jpg",
+            "caption": "Trang 27 (Sách tr. 25): Anagrams 2 — 12 từ đảo chữ & Mystery Word: CARBOHYDRATE",
+            "pageRef": "Trang 27"
+          },
+          {
+            "type": "paragraph",
+            "text": "Anagrams 2 SOLVE THE ANAGRAMS by reading the clues and putting the letters in order to form words. Write your answers in the grid to find the mystery word spelled by their initial letters.",
+            "pageRef": "Trang 27"
+          },
+          {
+            "type": "paragraph",
+            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. Main part of the brain . Found by adding quantities and dividing their total by their number . Response . Way of acting To notice, to see, to watch, to look Spasm causing sudden inhalation followed by closure of the glottis Reflex action when tired or sleepy To become worse Reducing strain or stress ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Not asleep Operating room Works well potatoes BCEEMRRU AAEEGRV ACEINORT ABEHIORUV BEEORSV CCHIPU ANWY ADEEEIORRTT AAEILNORTX AAEKW AEEHRTT CEEFFIINT O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_28.jpg",
+            "src": "images/page_28.jpg",
+            "caption": "Trang 28 (Sách tr. 26): Two-word expressions — Ghép 15 cụm từ y khoa",
+            "pageRef": "Trang 28"
+          },
+          {
+            "type": "paragraph",
+            "text": "Two-word expressions MAKE FIFTEEN TWO-WORD expressions connected with medicine by combining words from the two lists: A and B. Match each expression with the appropriate phrase. Use each word once. The first one has been done for you as an example.",
+            "pageRef": "Trang 28"
+          },
+          {
+            "type": "paragraph",
+            "text": "allergic balanced bedside bone brain circadian clinical digestive general general malignant milk plastic surgical Cardiac arrest anaesthetic death diet intervention manner marrow practitioner reaction rhythm surgery system teeth trial tumour A#ae-k No pain."
+          },
+          {
+            "type": "paragraph",
+            "text": "Soft substance found inside calcified connective tissue. Knife instead of drugs. Twenty, to be replaced by thirty-two. Operating on appearances. II Life ends, though the heart beats on."
+          },
+          {
+            "type": "paragraph",
+            "text": "The way a doctor behaves to a patient. The effect of, for example, pollen. Test of a drug on a small group of people. Cancer. Local doctor. Everyday the same old routine."
+          },
+          {
+            "type": "paragraph",
+            "text": "Liver, pancreas, gall bladder, stomach, duodenum, etc. Proteins, carbohydrates, fats, vitamins and mineral: all in the correct proportions O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
             "type": "image",
             "file": "page_29.jpg",
             "src": "images/page_29.jpg",
             "caption": "Trang 29 (Sách tr. 27): Pronunciation ~ word stress 2 (20 từ 4 âm tiết & 20 câu)",
             "pageRef": "Trang 29"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pronunciation word stress 2 ONE OF THE keys to English pronunciation is stress - emphasis. There are three normal patterns for 11. An four syllable words: A: •OOO vac-ci-na-ted B: a•oo pneu-mo-ni-a C: OO•O in-flu-en-za Decide which pronunciation is correct for each of the verbs in the table on the right and tick (V) the appropriate column. Then complete the sentences below using the verbs. The first one has been done for you as an example.",
+            "pageRef": "Trang 29"
+          },
+          {
+            "type": "paragraph",
+            "text": "anaesthetic analysis circulation communicate compatible complication coordinate dehydration demonstrated disposable emergency experiment independent intolerance malignancy operation paralysis penicillin respirator responsible saturated l."
+          },
+          {
+            "type": "paragraph",
+            "text": "2. 3. 4. 5. 6. 7. 8. 9. 10. 12. 13. 15. 16. 17. 18. 19. 2(). She appeared to be improving, but a set in and she died a few hours later. Bell's Palsy causes facial Come right now: it's an The patient was having difficulties breathing so we put him on a She had an cornea."
+          },
+          {
+            "type": "paragraph",
+            "text": "He was given a general to replace the before the surgeons began work. As a precaution against AIDS we use needles. He can't take aspirin: he has an to it. Rub your hands together to get the o•oo oo•o going."
+          },
+          {
+            "type": "paragraph",
+            "text": "He couldn't of his arms and legs. the movements was organised to test the drug on a small group of people. Tests confirmed the This is the allergen which was of the growth."
+          },
+          {
+            "type": "paragraph",
+            "text": "for the patient's reaction. showed that the food contained bacteria. The surgeons are trying to find a donor. A diet high in The surgeon fats increases the risk of heart disease."
+          },
+          {
+            "type": "paragraph",
+            "text": "how to make the incision to the students. As many as 60-70% of diarrhoeal deaths are caused by The nervous system is Autistic children do not of the consciousness."
+          },
+          {
+            "type": "paragraph",
+            "text": "- even with their parents. Extension. Work with a partner. Dictate the sentences to each other. O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
           }
         ],
         "summary": [
@@ -3338,10 +3980,6 @@ window.BOOK_CHAPTERS = [
         "title": "Chemistry, Gap Fill Crossword, Odd One Out & Body Parts Categories",
         "pageRange": "Trang 30–33",
         "blocks": [
-          {
-            "type": "heading",
-            "text": "1. Chemistry — 20 Nguyên tố & Hợp chất Hóa học trong Y khoa (Sách tr. 28)"
-          },
           {
             "type": "table",
             "title": "20 Ký hiệu Hóa học, Tên tiếng Anh & Vai trò Y sinh (tr. 28 & Đáp án tr. 45)",
@@ -3473,17 +4111,6 @@ window.BOOK_CHAPTERS = [
                 "(c) an addictive alkaline — nicotin"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_30.jpg",
-            "src": "images/page_30.jpg",
-            "caption": "Trang 30 (Sách tr. 28): Chemistry — 20 nguyên tố & hợp chất hóa sinh",
-            "pageRef": "Trang 30"
-          },
-          {
-            "type": "heading",
-            "text": "2. Gap fill crossword — Ô chữ Điền khuyết (Sách tr. 29)"
           },
           {
             "type": "table",
@@ -3672,17 +4299,6 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "page_31.jpg",
-            "src": "images/page_31.jpg",
-            "caption": "Trang 31 (Sách tr. 29): Gap fill crossword — Ô chữ điền từ theo ngữ cảnh",
-            "pageRef": "Trang 31"
-          },
-          {
-            "type": "heading",
-            "text": "3. Odd one out — Tìm Từ khác loại trong 20 Nhóm (Sách tr. 30)"
-          },
-          {
             "type": "table",
             "title": "20 Câu Odd one out & Lý giải chuyên môn (tr. 30 & Đáp án tr. 46)",
             "headers": [
@@ -3794,17 +4410,6 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "page_32.jpg",
-            "src": "images/page_32.jpg",
-            "caption": "Trang 32 (Sách tr. 30): Odd one out — 20 nhóm từ tìm ngoại lệ",
-            "pageRef": "Trang 32"
-          },
-          {
-            "type": "heading",
-            "text": "4. Body parts ~ categories — Phân loại 41 Bộ phận Cơ thể (Sách tr. 31)"
-          },
-          {
             "type": "table",
             "title": "Phân nhóm 41 Bộ phận theo 6 vùng: arm, hand, leg, foot, torso, head (tr. 31 & tr. 46)",
             "headers": [
@@ -3839,11 +4444,104 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
+            "type": "heading",
+            "text": "Nguyên văn Sách gốc (WinRT OCR — Trang 30–33)"
+          },
+          {
+            "type": "image",
+            "file": "page_30.jpg",
+            "src": "images/page_30.jpg",
+            "caption": "Trang 30 (Sách tr. 28): Chemistry — 20 nguyên tố & hợp chất hóa sinh",
+            "pageRef": "Trang 30"
+          },
+          {
+            "type": "paragraph",
+            "text": "Chemistry WHAT ARE THE English names for the chemical elements and compounds in the table below? Complete the 'name' column and connect each substance to the notes which refer to it. The first one has been done for you as an example.",
+            "pageRef": "Trang 30"
+          },
+          {
+            "type": "paragraph",
+            "text": "Symbol Name 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. Ca Zn co He Au HCI HCN N20 Notes (a) an acid found in the gastric juices (b) an acid which forms a poisonous salt (c) an addictive alkaline (d) used as a contrast when taking X-ray photographs (f) the basis of a radioactive isotope used to treat cancer (g) a colourless gas used in anaesthetics) (h) a colourless gas which is essential to human life) (i) an essential component in living matter) G) an essential part of red blood cells found in liver & eggs (k) a gas which combines with oxygen to form water (l) a heavy soft metal, poisonous in compounds (m) a light gas used with oxygen to relieve asthma (n) a light metal which does not corrode (o) the main component of air, an essential part of protein)"
+          },
+          {
+            "type": "paragraph",
+            "text": "(p) the major component of bones and teeth (q) a powerful green gas used to sterilize water (r) a soft yellow metal used as a compound in various drugs (s) a white metallic trace element (t) a yellow non-metallic element found in amino acids Extension. Check the pronunciation of the 20 elements and compounds by asking your teacher. Then work with a partner to test each other. One writes the chemical symbols, the other says the names. Use the elements and compounds in the table, and also others that you know."
+          },
+          {
+            "type": "paragraph",
+            "text": "O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_31.jpg",
+            "src": "images/page_31.jpg",
+            "caption": "Trang 31 (Sách tr. 29): Gap fill crossword — Ô chữ điền từ theo ngữ cảnh",
+            "pageRef": "Trang 31"
+          },
+          {
+            "type": "paragraph",
+            "text": "Gap fill crossword COMPLETE THE CROSSWORD with the missing words from the sentences. ACROSS 1. 5. 7. 8. 9. 10. 13. 14. 16. 17. 18. 19. 24. 25. 27. The microscope was century Holland. (8) in 15th Blood were taken from all the staff in the hospital. (7) There is a of names in alphabetical order. (4) He is an ear, specialist. (4) We will and throat the operating theatre with the latest scanning devices. (5) Fear of snakes is a common Sugar is a source of The doctor arm. (3) the patient's broken When she cut her finger it He breathed in the smoke from the fire and it made him He went to see an specialist about his deafness. (3) Anorexic patients may become and may need hospitalization. (10) Can I make an (11) to see Dr Jones?",
+            "pageRef": "Trang 31"
+          },
+          {
+            "type": "paragraph",
+            "text": "The box is so heavy she can't off the floor. (4) it He became hysterical and had to be put under DOWN position. (8) l. 2. 3. 4. 6. 11. 12. 14. 15. 20. 21. 22. 23."
+          },
+          {
+            "type": "paragraph",
+            "text": "25. The catheter is into the passage. (8) How can you afford this treatment? (9) She gave to twins. (5) The surgeon was able to move the organ back to its The doctor put her to with a powerful narcotic. (5) The patient suffers from an allergic to oranges. (8) Her rate was very irregular. (5) The lining of the uterus is at each menstrual period. (4) When you add the reagent, the solution will blue. (4) We have out the extent of the tumour. (6) The drug begins acting after a very short (4) There were two hundred The clinic has a of cholera in the recent outbreak. (5) of 100. (5) The is the ratio of a persons mental age to his chronological age. (2) O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_32.jpg",
+            "src": "images/page_32.jpg",
+            "caption": "Trang 32 (Sách tr. 30): Odd one out — 20 nhóm từ tìm ngoại lệ",
+            "pageRef": "Trang 32"
+          },
+          {
+            "type": "paragraph",
+            "text": "Odd one out IN EACH SET of words one is the odd one out: different from the others. Find the word that is different, and circle it. For example: o callosum cerebellum colliculus Coccyx is the odd one out. It is a bone; the others are all parts of the brain.",
+            "pageRef": "Trang 32"
+          },
+          {
+            "type": "paragraph",
+            "text": "aching hand ankle ear nurse bandage hair accident expiration .. cataracts cure . improve iris oval window copper break innominate bone liver gums bite bleeding ."
+          },
+          {
+            "type": "paragraph",
+            "text": "kidney elbow eye orderly forceps lip damage inspiration eyelids . get better lens semicircular canals iron . crack nasal bone heart tongue chew nagging leg knee face surgeon probe nail harm respiration nearsightedness ."
+          },
+          {
+            "type": "paragraph",
+            "text": "mend recover palm tympanic membrane nickel fracture occipital bone pancreas . palate swallow coccyx throbbing liver forearm nose patient scalpel mth injure supination strabismus treat relapse pupil vertebral column zinc wound zygomatic bone spleen lips taste O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN ()-948549-36-X."
+          },
+          {
             "type": "image",
             "file": "page_33.jpg",
             "src": "images/page_33.jpg",
             "caption": "Trang 33 (Sách tr. 31): Body parts ~ categories — Bảng 41 bộ phận cơ thể",
             "pageRef": "Trang 33"
+          },
+          {
+            "type": "paragraph",
+            "text": "Body parts categories IN THIS TABLE there are 41 words for parts of the body and six categories. Decide which category/ies each part belongs to. The first one has been done for you as an example.",
+            "pageRef": "Trang 33"
+          },
+          {
+            "type": "paragraph",
+            "text": "arm hand leg foot torso head 9bdOhiéiV achilles tendon 4hkl buttock cheek Chest chin elbow eyebrow eyelash eyelid puger forearm gum hip knee knuckle jip nail neck nose rib shoulder temple throat toe tooth O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
           }
         ],
         "summary": [
@@ -3912,10 +4610,6 @@ window.BOOK_CHAPTERS = [
         "pageRange": "Trang 34–37",
         "blocks": [
           {
-            "type": "heading",
-            "text": "1. Pronunciation ~ past tense — Quy tắc phát âm đuôi -ed (Sách tr. 32)"
-          },
-          {
             "type": "callout",
             "variant": "rule",
             "title": "3 Cách đọc đuôi -ed cho 27 động từ có quy tắc (tr. 32 & Đáp án tr. 46)",
@@ -3946,17 +4640,6 @@ window.BOOK_CHAPTERS = [
                 "vaccinated, recommended, consulted, prevented, disinfected, regulated, operated, treated, preceded"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_34.jpg",
-            "src": "images/page_34.jpg",
-            "caption": "Trang 34 (Sách tr. 32): Pronunciation ~ past tense — Phân loại 27 động từ đuôi -ed",
-            "pageRef": "Trang 34"
-          },
-          {
-            "type": "heading",
-            "text": "2. More useful verbs — 12 Động từ Chuyên sâu (Sách tr. 33)"
           },
           {
             "type": "table",
@@ -4041,17 +4724,6 @@ window.BOOK_CHAPTERS = [
                 "do, work — thực hiện/hoạt động (tim ghép hoạt động tốt)"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_35.jpg",
-            "src": "images/page_35.jpg",
-            "caption": "Trang 35 (Sách tr. 33): More useful verbs — Ghép 12 ví dụ và định nghĩa",
-            "pageRef": "Trang 35"
-          },
-          {
-            "type": "heading",
-            "text": "3. Good advice — 20 Lời khuyên Y khoa Thực hành (Sách tr. 34)"
           },
           {
             "type": "table",
@@ -4165,6 +4837,94 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
+            "type": "heading",
+            "text": "Nguyên văn Sách gốc (WinRT OCR — Trang 34–37)"
+          },
+          {
+            "type": "image",
+            "file": "page_34.jpg",
+            "src": "images/page_34.jpg",
+            "caption": "Trang 34 (Sách tr. 32): Pronunciation ~ past tense — Phân loại 27 động từ đuôi -ed",
+            "pageRef": "Trang 34"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pronunciation past tense REGULAR VERBS HAVE three different pronunciations in the past tense (or the past participle). The difference is in the sound you use for the ending.",
+            "pageRef": "Trang 34"
+          },
+          {
+            "type": "paragraph",
+            "text": "Look at these examples: A: /t/, for example placed B: /d/, for example examined C: hd/, for example injected Find the past tense verbs in these sentences and classify them by their pronunciation. Put them in the correct columns in the table on the right."
+          },
+          {
+            "type": "paragraph",
+            "text": "Be careful: some sentences have more than one verb. 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. She was vaccinated against smallpox as a child."
+          },
+          {
+            "type": "paragraph",
+            "text": "The doctor diagnosed him as having hepatitis B. Her condition improved, so we reduced the dose. He consulted a specialist, who recommended surgery. The patient coughed and sneezed all through the consultation."
+          },
+          {
+            "type": "paragraph",
+            "text": "The surgeons replaced the diseased hip with a metal one. The doctor prescribed a course of antibiotics. The doctor's speedy action further complications. The pharmacist mixed the chemicals in this bottle."
+          },
+          {
+            "type": "paragraph",
+            "text": "The surgeons operated immediately on the injured child. 'You can go home,' said the doctor, 'you're cured.' The nurse disinfected and dressed the wound. She's being treated by a heart specialist."
+          },
+          {
+            "type": "paragraph",
+            "text": "The heartbeat is regulated by the sinoatrial node. Hormones are released into the body by glands. His pulse rate increased by 10%. The attack was preceded by a rise in body temperature."
+          },
+          {
+            "type": "paragraph",
+            "text": "Surgical instruments must be sterilized before use. Nobody noticed that the patient's blood pressure had dropped. The surgeon probed the wound with a scalpel. Group A: / t/ Group B: /d/ Group C: /ld/ Extension. Work with a partner: dictate the sentences to each other."
+          },
+          {
+            "type": "paragraph",
+            "text": "O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_35.jpg",
+            "src": "images/page_35.jpg",
+            "caption": "Trang 35 (Sách tr. 33): More useful verbs — Ghép 12 ví dụ và định nghĩa",
+            "pageRef": "Trang 35"
+          },
+          {
+            "type": "paragraph",
+            "text": "More useful verbs ON THE LEFT there are examples of twelve useful verbs in medicine, on the right there are definitions of the verbs. Read the examples and match the verbs (which are in italics) with the definitions. Then write the infinitive forms into the spaces in the definitions on the right. The first one has been done for you as an example.",
+            "pageRef": "Trang 35"
+          },
+          {
+            "type": "paragraph",
+            "text": "EXAMPLES 80% of elderly patients admitted to geriatric units are on medication. The cancer is not responding to drugs. Their diet lacks essential proteins. The doctors saved the little boy from dying of cancer."
+          },
+          {
+            "type": "paragraph",
+            "text": "The end of the broken bone has penetrated the liver. The new heart has performed very well. The patient was transferred to a special unit. She fainted when she saw the blood."
+          },
+          {
+            "type": "paragraph",
+            "text": "The surgeon probed the wound with a scalpel. a) b) c) d) DEFINITIONS means to pass from one place to another. into something. through something. inside of something."
+          },
+          {
+            "type": "paragraph",
+            "text": "means to damage. means to go through or means to make a hole means to investigate the means to stop someone from being damaged or killed. of something. h) means not to have enough means to register someone in a hospital."
+          },
+          {
+            "type": "paragraph",
+            "text": "i) happening. 10 Walking to work every day won't harm you. 11 The treatment is given to prevent the patient's condition from getting worse. 12 The ulcer perforated the duodenum."
+          },
+          {
+            "type": "paragraph",
+            "text": "means to stop something means to react, to begin k) to get better because of treatment. means to lose consciousness for a short time. means to do, to work. Extension. Work with a partner and test each other. One partner closes the book, the other asks questions. For example: Tell me a word which means: to pass from one place to another."
+          },
+          {
+            "type": "paragraph",
+            "text": "O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
             "type": "image",
             "file": "page_36.jpg",
             "src": "images/page_36.jpg",
@@ -4172,18 +4932,52 @@ window.BOOK_CHAPTERS = [
             "pageRef": "Trang 36"
           },
           {
-            "type": "heading",
-            "text": "4. Vocabulary Record Sheet — Mẫu Phiếu Ghi chép Từ vựng (Sách tr. 35)"
+            "type": "paragraph",
+            "text": "Good advice THESE SENTENCES ALL give very good advice, but they have been divided into separate halves. Match the half-sentences in column A with the half-sentences in column B to make twenty sentences which are correct, complete and true.",
+            "pageRef": "Trang 36"
           },
           {
             "type": "paragraph",
-            "text": "Trang 35 cung cấp mẫu bảng 3 cột (Word | Class | Notes: Translation or definition, example...) để bác sĩ tự ghi chép từ mới kèm từ loại và câu ví dụ sau mỗi bài học."
+            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 20. If you do a lot of exercise . A balanced diet should Medicines should . A patient in shæk should Not taking any exercise is Reading in bad light can ."
+          },
+          {
+            "type": "paragraph",
+            "text": "The administration of drugs must . The patient should fast . A hard bed is good You should have your main meal . AIDS can be transmitted Bad posture can . People with fair complexions ..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Surgical instruments must For patients who have problems with sugar, You should get into the habit of ... Babies should . Vitamins help . You can obtain most acids ..."
+          },
+          {
+            "type": "paragraph",
+            "text": "A tourniquet should vital amino burn easily in the sun. cause back pain. you develop strong muscles. swimming every morning before breakfast to keep fit. be inoculated against diphtheria."
+          },
+          {
+            "type": "paragraph",
+            "text": "glucose is more easily digestible. be kept out of the reach of children. be kept warm and lying down. at midday. from midnight of the night before an operation."
+          },
+          {
+            "type": "paragraph",
+            "text": "to restore strength. for someone with back problems. be sterilized before use. tE by a qualified doctor or nurse. make the eyes ache. provide the protein required by the body."
+          },
+          {
+            "type": "paragraph",
+            "text": "an unhealthy way of living. be used to try and stop the flow of blood. by using non-sterile needles. from your daily diet. Extension. Work with a partner, dictate the sentences to each other."
+          },
+          {
+            "type": "paragraph",
+            "text": "O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-WX."
           },
           {
             "type": "image",
             "file": "page_37.jpg",
             "src": "images/page_37.jpg",
             "caption": "Trang 37 (Sách tr. 35): Vocabulary Record Sheet — Mẫu phiếu ghi chép từ vựng",
+            "pageRef": "Trang 37"
+          },
+          {
+            "type": "paragraph",
+            "text": "Peter Collin Publishing Vocabulary Record Sheet WORD CLASS NOTES Translation or definition, example... O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X.",
             "pageRef": "Trang 37"
           }
         ],
@@ -4259,10 +5053,6 @@ window.BOOK_CHAPTERS = [
             "text": "Mỗi bộ ô chữ gồm Sheet A (chỉ điền sẵn một nửa số từ) và Sheet B (điền sẵn nửa còn lại). Hai bác sĩ ngồi đối diện nhau, tuân thủ 3 quy tắc vàng: (1) Chỉ nói tiếng Anh (Speak only in English); (2) Không được nói ra từ đang nằm trong ô chữ (Don't say the word); (3) Không cho đối tác nhìn bảng của mình. Dùng câu hỏi: 'What's 5 across?' (Ngang 5 là gì?) hoặc 'What's 3 down?' (Dọc 3 là gì?) rồi giải thích bằng định nghĩa y khoa đơn giản."
           },
           {
-            "type": "heading",
-            "text": "1. Communicative Crossword 1 — Sheet A & Sheet B (Sách tr. 36–37)"
-          },
-          {
             "type": "table",
             "title": "Tổng hợp Thuật ngữ có sẵn trên Sheet A & Sheet B (Crossword 1, tr. 36–37)",
             "headers": [
@@ -4288,24 +5078,6 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "page_38.jpg",
-            "src": "images/page_38.jpg",
-            "caption": "Trang 38 (Sách tr. 36): Communicative crossword 1 — Sheet A",
-            "pageRef": "Trang 38"
-          },
-          {
-            "type": "image",
-            "file": "page_39.jpg",
-            "src": "images/page_39.jpg",
-            "caption": "Trang 39 (Sách tr. 37): Communicative crossword 1 — Sheet B",
-            "pageRef": "Trang 39"
-          },
-          {
-            "type": "heading",
-            "text": "2. Communicative Crossword 2 — Sheet A & Sheet B (Sách tr. 38–39)"
-          },
-          {
             "type": "table",
             "title": "Tổng hợp Thuật ngữ nổi bật trên Crossword 2 (tr. 38–39)",
             "headers": [
@@ -4325,24 +5097,6 @@ window.BOOK_CHAPTERS = [
                 "Thanh quản (larynx), u hạch bạch huyết (lymphadenoma), hạ thân nhiệt (hypothermia), noãn (ova), ngủ yên/tiềm ẩn (dormant)"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "page_40.jpg",
-            "src": "images/page_40.jpg",
-            "caption": "Trang 40 (Sách tr. 38): Communicative crossword 2 — Sheet A",
-            "pageRef": "Trang 40"
-          },
-          {
-            "type": "image",
-            "file": "page_41.jpg",
-            "src": "images/page_41.jpg",
-            "caption": "Trang 41 (Sách tr. 39): Communicative crossword 2 — Sheet B",
-            "pageRef": "Trang 41"
-          },
-          {
-            "type": "heading",
-            "text": "3. Communicative Crossword 3 — Sheet A & Sheet B (Sách tr. 40–41)"
           },
           {
             "type": "table",
@@ -4366,6 +5120,90 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
+            "type": "heading",
+            "text": "Nguyên văn Sách gốc (WinRT OCR — Trang 38–43)"
+          },
+          {
+            "type": "image",
+            "file": "page_38.jpg",
+            "src": "images/page_38.jpg",
+            "caption": "Trang 38 (Sách tr. 36): Communicative crossword 1 — Sheet A",
+            "pageRef": "Trang 38"
+          },
+          {
+            "type": "paragraph",
+            "text": "Communicative crossword 1 sheet A This crossword is not complete: you have only half the words. The other half are on sheet B. Check that you know the words in your crossword. Then work with a partner who has sheet B to complete the two crosswords. Follow these three rules:",
+            "pageRef": "Trang 38"
+          },
+          {
+            "type": "paragraph",
+            "text": "Speak only in English Don't say the word in the crossword. Don't show your partner the crossword partner What?$ -one across? -+ across, down O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_39.jpg",
+            "src": "images/page_39.jpg",
+            "caption": "Trang 39 (Sách tr. 37): Communicative crossword 1 — Sheet B",
+            "pageRef": "Trang 39"
+          },
+          {
+            "type": "paragraph",
+            "text": "This crossword is not complete: you have only half the words. The other half are on sheet A. Check that you know the words in your crossword. Then work with a partner who has sheet A to complete the two crosswords. Follow these three rules:",
+            "pageRef": "Trang 39"
+          },
+          {
+            "type": "paragraph",
+            "text": "Communicative crossword 1 14 G 16 G 22 F sheet B Speak only in English Don't say the word in the crossword. Don't show your partner the crossword What's one across?"
+          },
+          {
+            "type": "paragraph",
+            "text": "across, down 12 H 17 N 18 A 21 H 27 s 24 T O Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_40.jpg",
+            "src": "images/page_40.jpg",
+            "caption": "Trang 40 (Sách tr. 38): Communicative crossword 2 — Sheet A",
+            "pageRef": "Trang 40"
+          },
+          {
+            "type": "paragraph",
+            "text": "Communicative crossword 2 sheet A This crossword is not complete: you have only half the words. The other half are on sheet B. Check that you know the words in your crossword. Then work with a partner who has sheet B to complete the two crosswords. Follow these three rules:",
+            "pageRef": "Trang 40"
+          },
+          {
+            "type": "paragraph",
+            "text": "14 H 22 M 27 M 28 L Speak only in English Don't say the word in the crossword. Don't show your partner the crossword What's one across? + across, down 23 C 11 A 25 S O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
+            "type": "image",
+            "file": "page_41.jpg",
+            "src": "images/page_41.jpg",
+            "caption": "Trang 41 (Sách tr. 39): Communicative crossword 2 — Sheet B",
+            "pageRef": "Trang 41"
+          },
+          {
+            "type": "paragraph",
+            "text": "This crossword is not complete: you have only half the words. The other half are on sheet A. Check that you know the words in your crossword. Then work with a partner who has sheet A to complete the two crosswords. Follow these three rules:",
+            "pageRef": "Trang 41"
+          },
+          {
+            "type": "paragraph",
+            "text": "Communicative crossword 2 21 c 24 0 26 L sheet B 15 N 20 B 28 L Speak only in English Don't say the word in the crossword. Don't show your partner the crossword •What \"$.one across?"
+          },
+          {
+            "type": "paragraph",
+            "text": "across/ down 16 N @ Peter Collin Publishing. Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X. 14 H"
+          },
+          {
             "type": "image",
             "file": "page_42.jpg",
             "src": "images/page_42.jpg",
@@ -4373,11 +5211,37 @@ window.BOOK_CHAPTERS = [
             "pageRef": "Trang 42"
           },
           {
+            "type": "paragraph",
+            "text": "Communicative crossword 3 Sheet A This crossword is not complete: you have only half the words. The other half are on sheet B. Check that you know the words in your crossword. Then work with a partner who has sheet B to complete the two crosswords. Follow these three rules:",
+            "pageRef": "Trang 42"
+          },
+          {
+            "type": "paragraph",
+            "text": "Speak only in English 2 Don't say the word in the crossword. 3 Don 't show your partner the crossword What's one acröss ? down 14 S 22 c 10 N O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
+          },
+          {
             "type": "image",
             "file": "page_43.jpg",
             "src": "images/page_43.jpg",
             "caption": "Trang 43 (Sách tr. 41): Communicative crossword 3 — Sheet B",
             "pageRef": "Trang 43"
+          },
+          {
+            "type": "paragraph",
+            "text": "This crossword is not complete: you have only half the words. The other half are on sheet A. Check that you know the words in your crossword. Then work with a partner who has sheet A to complete the two crosswords. Follow these three rules:",
+            "pageRef": "Trang 43"
+          },
+          {
+            "type": "paragraph",
+            "text": "Communicative crossword 3 12 N sheet B I Speak only in English 20 Don't say the word in the crossword. Don't show your partner the crossword What@$ pne across? across, down 13 w 17 S 11 M 18 R 16 E O Peter Collin Publishing."
+          },
+          {
+            "type": "paragraph",
+            "text": "Based on the Dictionary of Medicine, 2nd Ed. 1994. ISBN 0-948549-36-X."
           }
         ],
         "summary": [
@@ -4430,8 +5294,8 @@ window.BOOK_CHAPTERS = [
     "pageRange": "Trang 44–49",
     "sections": [
       {
-        "id": "u11_s1",
-        "title": "Bảng Tra cứu Đáp án Toàn bộ 30+ Bài tập (Sách tr. 42–46) & Bìa sau",
+        "id": "u11_s1_p1",
+        "title": "Bảng Tra cứu Đáp án Toàn bộ 30+ Bài tập (Sách tr. 42–46) & Bìa sau (Phần 1/2)",
         "pageRange": "Trang 44–49",
         "blocks": [
           {
@@ -4471,11 +5335,56 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
+            "type": "heading",
+            "text": "Nguyên văn Sách gốc (WinRT OCR — Trang 44–49)"
+          },
+          {
             "type": "image",
             "file": "page_44.jpg",
             "src": "images/page_44.jpg",
             "caption": "Trang 44 (Sách tr. 42): Answers (1/5) — Adjectives 1 đến How it works 1 (1–15)",
             "pageRef": "Trang 44"
+          },
+          {
+            "type": "paragraph",
+            "text": "Answers Adjectives 1 I. safe 2. poisonous 3. compatible 4. inoperable 5. left-handed 6. inborn 7. inadequate 8. inactive 9. sedentary 10. confused II. motionless 12. hygienic 13. predisposed 14.",
+            "pageRef": "Trang 44"
+          },
+          {
+            "type": "paragraph",
+            "text": "bitter 15. delicate 16. insanitary 17. highly strung 18. recognized 19. intoxicated 20. hoarse Symptoms & common illnesses - part 1 1. influenza 2. rubella 3. coryza 4. varicella 5. rubeola 6. infectious parotitis 7. pertussis 8. allergic rhinitis Symptoms & common illnesses - part 2 Exercise 1 I."
+          },
+          {
+            "type": "paragraph",
+            "text": "2. 3. 4. 5. 6. 7. 8. Chickenpox is the same as varicella A cold is the same as coryza The flu is the same as influenza German measles is the same as rubella Hay fever is the same as allergic rhinitis Measles is the same as rubeola Mumps is the same as infectious parotitis Whooping cough is the same as pertussis Part of the body 1 How it works 1 20K ass K Exercise 2 1. hay fever 2. German measles 3. whooping cough 4. influenza 5. mumps 6. chickenpox Diagnosis 1. epilepsy 2. gangrene 3. cataracts 4. Parkinson's disease 5. tuberculosis 6. cystic fibrosis 7. cholera 8. diphtheria 9. cerebral palsy 10. AIDS 11. gastroenteritis Talking about patients - nouns 1. intolerance 2. paroxysm 3. overdose 4."
+          },
+          {
+            "type": "paragraph",
+            "text": "surgery 5. programme 6. recurrence 7. tendency 8. examination 9. injection 10. exercise II. ambulance 12. intake 13. biopsy 14. consent 15. whisper 16. effort 17. excess 18. accident 19. vaccination 20. rash Pronunciation - word stress 1 Group A hospital regular exercise alcohol minimum haemmorrhage operate serious theatre painkillers positive medical history Group B admitted improvement condition develop injection equipment allergic reaction prescription infection opinion Group C recommend reassure incomplete I."
+          },
+          {
+            "type": "paragraph",
+            "text": "2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. The autonomic nervous system functions independently of the conscious will. Aspirin inhibits the clotting of blood."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bacteria can mutate suddenly and become increasingly able to infect. The bones are joined by a cartilage. The blood vessel is a narrow channel which takes blood to the tissues."
+          },
+          {
+            "type": "paragraph",
+            "text": "The pituitary gland stimulates the secretion of hormones by the adrenal gland. The tip of the femur fits into a socket in the pelvis. The arteries provide a continuous supply of blood to the oxygenated tissues."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bile circulates from the liver to the intestines via the bile ducts. The colon is divided into four distinct sections. The chest expands as the person breathes in."
+          },
+          {
+            "type": "paragraph",
+            "text": "In holocrine glands the cells disintegrate as they secrete. The prostate tends to enlarge as a man grows older. Impulses are transmitted along the neural pathways."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ultrasound scanning provides a picture of the ovary and the eggs inside it."
           },
           {
             "type": "image",
@@ -4485,11 +5394,126 @@ window.BOOK_CHAPTERS = [
             "pageRef": "Trang 45"
           },
           {
+            "type": "paragraph",
+            "text": "16. 17. 18. 19. 20. Oxygen is vital to the human system. The common carotid divides into two smaller arteries. The body has a natural instinct to protect itself against danger.",
+            "pageRef": "Trang 45"
+          },
+          {
+            "type": "paragraph",
+            "text": "Blood groups are classified according to the ABO system. Nasal congestion can be relieved with antihistamines. Words with various meanings I. patient 2. fit 3. degree 4. notice 5. turn 6."
+          },
+          {
+            "type": "paragraph",
+            "text": "light 7. cold 8. degree 9. turn 10. patient 11 notice 12. fit 13. turn 14. fit 15. light 16. degree 17. fit 18. cold 19. light Anagrams 1 3. 4. 5. 6. 7. 8. 9. 10."
+          },
+          {
+            "type": "paragraph",
+            "text": "11. 12. 13. 14. 15. A bronchoscope is being used to inspect the inside of the lungs. He was arrested for misuse of drugs. The patient is going to be referred to a consul tant."
+          },
+          {
+            "type": "paragraph",
+            "text": "Traces of the drug had been found in the blood sample. The artery was blocked by a blood clot. Supplies of drinking water were contaminated by refuse from the factories."
+          },
+          {
+            "type": "paragraph",
+            "text": "A high proportion of cancers can be treated by surgery. If gangrene sets in his toes will have to be amputated. He has been banned from drinking alcohol by his doctor."
+          },
+          {
+            "type": "paragraph",
+            "text": "Patients are sometimes hypnotized by therapists. A new procedure for dealing with Parkinson's disease is being developed by that hospital. The solution should be heated to 250."
+          },
+          {
+            "type": "paragraph",
+            "text": "He was rejected by the police because of his medical record. I. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. Respiration Allergy Daughter Incision Operation Gerontology Relapse Apparatus Prescribe Hospital Exercise Resistance Useful verbs a) diagnose b) treat c) cure d) endanger e) prescribe f) specialize g) suffer h) operate i) vaccinate j) soothe k) depend I) suppress Instruments & equipment 1. wheelchair 2. scalpel 3. probe 4. forceps 5. curette 6. pipette 7. tourniquet 8. hook 9."
+          },
+          {
+            "type": "paragraph",
+            "text": "drain 10. gag 11. syringe 12. catheter 13. bandage 14. sling 15. stretcher 16. splint 17. stethoscope 18. thermometer Talking about patients - verbs I. picked up 2. received 3. strained 4."
+          },
+          {
+            "type": "paragraph",
+            "text": "recovered 5. required 6. overcame 7. suffered 8. rebuilt 9. underwent 10. adapted 11. broke 12. burnt 13. controlled 14. developed 15. exacerbated 16. fractured 17. weakened 18."
+          },
+          {
+            "type": "paragraph",
+            "text": "prolonged 19. aggravated 20. trembled Passive voice 1. The development of the serum has been influenced by work carried out in the USA. 2. The patient was injected with morphine."
+          },
+          {
+            "type": "paragraph",
+            "text": "The body 2 Adjectives 2 1. lethal 2. crippled 3. persistent 4. subject 5. infested 6. inflamed 7. level 8. painful 9. viable 10. deaf. 11. premature. 12. exhausted 13. aware 14. bedridden 15. lame 16. obsessive 17. tender 18. severed 19. depressed 20. forbidden"
+          },
+          {
             "type": "image",
             "file": "page_46.jpg",
             "src": "images/page_46.jpg",
             "caption": "Trang 46 (Sách tr. 44): Answers (3/5) — How it works 2 đến Anagrams 2 (1–8)",
             "pageRef": "Trang 46"
+          },
+          {
+            "type": "paragraph",
+            "text": "How it works 2 Abbreviations 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 20. The body needs to conserve heat in cold weather. Blood clots occur in embolism & thrombosis Fluid collects in the tissue of patients suffering from dropsy.",
+            "pageRef": "Trang 46"
+          },
+          {
+            "type": "paragraph",
+            "text": "Adrenaline extracted from the animal's adrenal glands is used in the treatment of asthma. The material used in sutures slowly dissolves in body fluids. The heart has to beat more strongly to compensate for the narrowing of the arteries."
+          },
+          {
+            "type": "paragraph",
+            "text": "Shingles is caused by the same virus as chickenpox. After the age of 50 many people's vision begins to fail. Embolization is an effective treatment for severe haemoptysis."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bone is calcified connective tissue. Casein is precipitated when milk comes into contact with an acid. The lungs are connected to the mouth by the trachea. One of the side-effects of chemotherapy is that the patient's hair falls out."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pain radiates from the site of the infection. Blind people develop an acute sense of touch The shoulder joint dislocates easily. The supply of blood to the sublingual region is derived from the carotid artery."
+          },
+          {
+            "type": "paragraph",
+            "text": "The symptoms of hay fever are a running nose and eyes. Expiration takes place when the chest muscles relax and the lungs become smaller. The normal adult pulse is 72 beats a minute."
+          }
+        ],
+        "summary": [],
+        "quiz": []
+      },
+      {
+        "id": "u11_s1_p2",
+        "title": "Bảng Tra cứu Đáp án Toàn bộ 30+ Bài tập (Sách tr. 42–46) & Bìa sau (Phần 2/2)",
+        "pageRange": "Trang 44–49",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "1. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 20. 21. 22. 23. 24. 25. A&E: Accident & Emergency AIDS: Acquired Immunodeficiency Syndrome BMR: Basal Metabolic Rate CAT: Computerized Axial Tomography CHD: Coronary Heart Disease D&V: Diarrhoea & Vomiting DOA: Dead On Arrival GP: General Practitioner HAV: Hepatitis A Virus HIV: Human Immunodeficiency Virus MD: Doctor of Medicine OTC: Over The Counter PM: Post Mortem PMA: Progressive Muscular Atrophy PMT: Pre-Menstrual Tension RQ: Respiratory Quotient RSI: Repetitive Strain (or Stress) Injury SAD: Affective Depression SIDS: Sudden Infant Death Syndrome STD: Sexually Transmitted Disease T B: Tuberculosis TBI: Total Body Irradiation UV: Ultraviolet VDH: Valvular Disease of the Heart"
+          },
+          {
+            "type": "paragraph",
+            "text": "WHO: World Health Organisation Nouns & Verbs Exercise I I. diagnosis 2. examination 3. prescription 4. suffering 5. operation 6. cure 7. recovery 8. analysis 9. infection 10."
+          },
+          {
+            "type": "paragraph",
+            "text": "experience 11. replacement 12. degeneration 13. referral 14. excess 15. withdrawal Exercise 2 1. 2. 3. 4. 5. 7. 8. 9. 10. II. 12. 13. 14. 15. My diagnosis was that the patient had a heart condition."
+          },
+          {
+            "type": "paragraph",
+            "text": "I made a full examination of the patient. I wrote a prescription for a course of antibiotics. He experienced very little suffering. The operation was performed immediately."
+          },
+          {
+            "type": "paragraph",
+            "text": "There is no cure for this disease. He has made a full recovery. The lab' made an analysis of the blood sample. We found an infection in the tissue. He has six years tropical work experience."
+          },
+          {
+            "type": "paragraph",
+            "text": "The patient was given a hip replacement. There has been a degeneration in his condition. The patient was given a referral to a specialist. There was an excess of sugar in the blood sample."
+          },
+          {
+            "type": "paragraph",
+            "text": "This is the time for withdrawal of the drugs treatment. Opposites Exercise I I. front 2. kill 3. alive 4. deteriorate 5. ill 6. closed 7. allow 8. increase 9. rough 10. replace Exercise 2 1. kill 2. increase 3. improve 4. back 5. rough 6. remove 7. open 8. dead 9. healthy 10. prevent Pronunciation - present tense Group A coughs helps panics beats wakes sleeps counteracts operates regulates Group B breathes examines recommends prescribes relieves suffers controls cures kills Group C sneezes reduces catches rises analyses diagnoses relaxes releases increases Word association I. heart 2. 3. pain 4. hormone 5. bone 6. muscle Anagrams 2 I."
+          },
+          {
+            "type": "paragraph",
+            "text": "2. 3. 4. 5. 6. 7. 8. Cerebrum Average Reaction Behaviour Observe Hiccup Yawn Deteriorate"
           },
           {
             "type": "image",
@@ -4499,6 +5523,27 @@ window.BOOK_CHAPTERS = [
             "pageRef": "Trang 47"
           },
           {
+            "type": "paragraph",
+            "text": "9. 10. II. 12. Relaxation Awake Thea tre Efficient Two-word expressions I. heart attack 2. general anaesthetic 3. bone marrow 4. surgical intervention 5. milk teeth 6.",
+            "pageRef": "Trang 47"
+          },
+          {
+            "type": "paragraph",
+            "text": "plastic surgery 7. brain death 8. bedside manner 9. allergic reaction 10. clinical trial 11. malignant tumour 12. general practitioner 13. circadian rhythm 14. digestive system 15. balanced diet Pronunciation - word stress 2 8."
+          },
+          {
+            "type": "paragraph",
+            "text": "9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. Co, cobalt, (f) the basis of a radioactive isotope used to treat cancer Cl, chlorine, (q) a powerful green gas used to sterilize water He, helium, (m) a light gas used with oxygen to relieve asthma S, sulphur, (t) a yellow non-metallic element found in amino acids Au, gold, (r) a soft yellow metal used as a compound in various drugs O, oxygen, (g) a colourless gas which is essential to human life H, hydrogen, (k) a gas which combines with oxygen to form water HCI, hydrochloric acid, (a) an acid found in the gastric juices n, nitrogen, (o) the main component of air, an essential part of protein HCN, hydrocyanic acid, (b) an acid which forms a poisonous salt C, carbon, (i) an essential component in"
+          },
+          {
+            "type": "paragraph",
+            "text": "living matter N20, nitrous oxide, (g) a colourless gas used in anaesthetics C10H14N2, nicotine, (c) an addictive alkaline Exercise I anaesthetic analysis circulation communicate compatible complica tion coordinate dehydration demonstrated disposable emergency experiment independent intolerance malignancy operation paralysis penicillin respirator responsible saturated Exercise 2 1. complication 2. paralysis 3. emergency 4. respirator 5. operation 6. anaesthetic 7. disposable 8. intolerance 9. circulation 10. coordinate 11. experiment 12. malignancy 13. responsible 14. analysis 15. compatible 16. saturated 17. demonstrated 18. penicillin 19. independent 20. communicate Chemistry Gap fill crossword 24A P P 0 251 N T M E N T 1."
+          },
+          {
+            "type": "paragraph",
+            "text": "2. 3. 4. 5. 6. 7. Na, sodium, (e) the basic substance in salt Ca, calcium, (p) the major component of bones and teeth Pb, lead, (I) heavy soft metal, poisonous in compounds Ba, barium, (d) used as a contrast when taking X-ray photographs Ti, titanium, (n) a light metal which does not corrode Zn, zinc, (s) a white metallic trace element Fe, iron, (j) an essential part of red cells found in liver & eggs"
+          },
+          {
             "type": "image",
             "file": "page_48.jpg",
             "src": "images/page_48.jpg",
@@ -4506,11 +5551,61 @@ window.BOOK_CHAPTERS = [
             "pageRef": "Trang 48"
           },
           {
+            "type": "paragraph",
+            "text": "Odd one out I. 2. 3. 4. 5. 6. 7. 8. 9. 10. II. 12. 13. 14. 15. 16. 17. 18. 19. 20. bleeding; the others are words which describe pains kidney; you have two of all the others forearm; the others are all joints face; the others are all specifically sense organs patient; the others are all jobs bandage; the others are all instruments lip; the others are all without feeling accident; the others are all what happens in accidents supination; the others are all connected to breathing eyelids; the others are all eye conditions treat; the others all mean to make better relapse; the others all mean to return to normal after an illness palm; the others are all part of the eye vertebral column; the others are all part of the ear copper; the others are all found in the body",
+            "pageRef": "Trang 48"
+          },
+          {
+            "type": "paragraph",
+            "text": "wound; the others refer principally to damage to bones innominate bone; the others are all in the head heart; the others are part of the digestive system lips; the other are inside the mouth taste; the others are all physical actions thigh throat thumb toe tongue tooth wrist leg torso hand foot head head arm Pronunciation - past tense Group A reduced coughed replaced mixed dressed released increased noticed dropped Group B diagnosed improved prescribed diseased sneezed injured probed sterilized cured Group C vaccinated recommended consulted prevented disinfected regulated operated treated preceded More useful verbs a) transfer b) harm c) penetrate d) perforate e) probe f) save g) lack h) match i) prevent j) respond k) cut l) perform Good advice"
+          },
+          {
+            "type": "paragraph",
+            "text": "Body parts - categories abdomen torso achilles tendon foot ankle buttock calf cheek chest chin ear elbow eye eyebrow eyelash eyelid finger forearm forehead gum hair hip knee knuckle lip nail navel neck nipple nose palm rib scalp shoulder sole temple leg torso leg head torso head head arm head head head head hand arm head head head torso leg hand head hand/ foot torso torso torso head hand torso head torso foot head 1."
+          },
+          {
+            "type": "paragraph",
+            "text": "2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. If you do a lot of exercise you develop strong muscles. A balanced diet should provide the protein required by the body."
+          },
+          {
+            "type": "paragraph",
+            "text": "Medicines should be kept out of the reach of children. A patient in shock should be kept warm and lying down. Not taking any exercise is an unhealthy way of living."
+          },
+          {
+            "type": "paragraph",
+            "text": "Reading in bad light can make the eyes ache. The administration of drugs must be supervised by a qualified doctor or nurse. The patient should fast from midnight Of the night before an operation."
+          },
+          {
+            "type": "paragraph",
+            "text": "A hard bed is good for someone with back problems. You should have your main meal at midday. AIDS can be transmitted by using nonsterile needles. Bad posture can cause back pain."
+          },
+          {
+            "type": "paragraph",
+            "text": "People with fair complexions burn easily in the sun. Surgical instruments must be sterilized before use. For patients who have problems with sugar, glucose is more easily digestible."
+          },
+          {
+            "type": "paragraph",
+            "text": "You should get into the habit of swimming every morning before breakfast to keep fit. Babies should be inoculated against diphtheria. Vitamins help to restore strength."
+          },
+          {
+            "type": "paragraph",
+            "text": "You can obtain most vital amino acids from your daily diet. A tourniquet should be used to try and stop the flow of blood."
+          },
+          {
             "type": "image",
             "file": "page_49.jpg",
             "src": "images/page_49.jpg",
             "caption": "Trang 49 (Bìa sau): Giới thiệu bộ sách Test Your Vocabulary for Medicine — Peter Collin Publishing",
             "pageRef": "Trang 49"
+          },
+          {
+            "type": "paragraph",
+            "text": "TEST YOUR VOCABULARY FOR MEDICINE a workbook for users This workbook is the only available product that provides material to learn English with medical vocabulary Unique - the only workbook that tests medical vocabulary Self-study exercises and practical speaking activities for classroom use O Based strictly on a single dictionary, eliminating problems of source This workbook contains exercises that will help teach English medical vocabulary.",
+            "pageRef": "Trang 49"
+          },
+          {
+            "type": "paragraph",
+            "text": "The format is clear and easy to use, comes complete with full instructions and combines both self-study and classroom exercises. ISBN 0-948549-59-9 PETER COLLIN PUBLISHING category:ESP/EFL/ELT 9 780948 549595"
           }
         ],
         "summary": [
