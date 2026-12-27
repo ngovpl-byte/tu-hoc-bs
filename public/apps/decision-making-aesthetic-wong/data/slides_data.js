@@ -12,13 +12,12 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kết quả thẩm mỹ tự nhiên bắt nguồn từ việc hiểu nguyên nhân gốc rễ, tôn trọng tỷ lệ giải phẫu và cá nhân hóa kế hoạch điều trị.",
-    "imageFile": "img_003.jpg",
     "imageCaption": "Ra quyết định trong Thực hành Thẩm mỹ (2022)",
     "speakerNotes": "Slide mở đầu tổng quan cấu trúc 11 chương của sách từ tư vấn tâm lý, sinh học da, giải phẫu từng vùng mặt đến da đầu và phối hợp phẫu thuật."
   },
   {
     "chapter": "1",
-    "layout": "two_col_image",
+    "layout": "bullets",
     "title": "Mô hình Tư vấn Thẩm mỹ Lấy Bệnh nhân làm Trung tâm",
     "subtitle": "Chương 1 · Chuyển dịch từ Tư vấn Giao dịch sang Giá trị Gia tăng [tr.14–18]",
     "bullets": [
@@ -29,8 +28,6 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sử dụng câu hỏi 'Có/Không' trong lúc giải thích giúp tạo chuỗi đồng thuận ngầm trước khi trình bày kế hoạch điều trị.",
-    "imageFile": "img_004.jpg",
-    "imageCaption": "Hình 1.1: Bảng câu hỏi sở thích thẩm mỹ phát trước tư vấn [tr.17]",
     "speakerNotes": "Nhấn mạnh vai trò của bảng câu hỏi tiền tư vấn cả trong thấu hiểu nhu cầu lẫn tính KPI phòng khám."
   },
   {
@@ -327,19 +324,17 @@ window.SLIDES_DATA = [
   },
   {
     "chapter": "5",
-    "layout": "two_col_image",
+    "layout": "bullets",
     "title": "Đánh giá Đầu mũi & Nếp nhăn Thỏ (Bunny Lines)",
     "subtitle": "Chương 5 · Tiêm Botulinum Cơ Mũi và Cơ Hạ Vách ngăn [tr.83–85]",
     "bullets": [
       "Nếp nhăn thỏ xuất hiện dọc sống và cánh mũi, dễ rõ hơn sau botox trán/gian mày do co bù trừ.",
-      "Điều trị nếp nhăn thỏ: 4–5 đơn vị botulinum tại điểm co tối đa thành bên mũi, tránh xa rãnh mũi má để không làm sa môi trên.",
+      "Điều trị nếp nhăn sống mũi (bunny lines): 4–5 đơn vị botulinum tại điểm co tối đa thành bên mũi, tránh xa rãnh mũi má để không làm sa môi trên.",
       "Đầu mũi cụp khi cười: tiêm 2 đơn vị vào cơ hạ vách ngăn mũi (depressor septi nasi).",
       "Cánh mũi phập phồng quá mức: tiêm 5–10 đơn vị mỗi bên ở người chủ động mở rộng lỗ mũi được."
     ],
     "table": null,
     "pearl": "Thẩm mỹ mũi nội khoa giúp cải thiện đường nét và che khuyết điểm tinh tế nhưng không thể thu nhỏ kích thước xương sụn thực sự như phẫu thuật.",
-    "imageFile": "img_019.jpg",
-    "imageCaption": "Hình 5.5: Thang đánh giá độ nhô đầu mũi từ 0 đến 4 [tr.84]",
     "speakerNotes": "Nhấn mạnh vai trò quản lý kỳ vọng bệnh nhân trước khi nâng mũi bằng filler."
   },
   {
@@ -429,7 +424,7 @@ window.SLIDES_DATA = [
   },
   {
     "chapter": "7",
-    "layout": "two_col_image",
+    "layout": "bullets",
     "title": "Nếp nhăn vs Nếp gấp Mũi má & Nếp nhăn Khóe miệng (DAO)",
     "subtitle": "Chương 7 · Chiến lược Chọn Lớp Tiêm và Điểm Tiêm Cơ DAO [tr.107–110]",
     "bullets": [
@@ -440,8 +435,6 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ bỏ qua nếp gấp mũi má khi trẻ hóa quanh miệng vì đây là vùng chuyển tiếp quyết định sự cân đối tầng mặt giữa – dưới.",
-    "imageFile": "img_027.jpg",
-    "imageCaption": "Hình 7.6: Thang đánh giá mức độ nghiêm trọng nếp gấp mũi má (0–4) [tr.108]",
     "speakerNotes": "Phân biệt kỹ vị trí tiêm DAO nằm ngoài đường marionette để bảo vệ cơ depressor labii inferioris."
   },
   {
@@ -463,7 +456,7 @@ window.SLIDES_DATA = [
   },
   {
     "chapter": "8",
-    "layout": "two_col_image",
+    "layout": "bullets",
     "title": "Cằm: Đánh giá Tỷ lệ Dọc – Ngang và An toàn Mạch máu",
     "subtitle": "Chương 8 · Mặt phẳng Frankfort, Mặt phẳng Riedel và Động mạch Cằm [tr.118–121]",
     "bullets": [
@@ -474,8 +467,6 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tạo hình cằm lùi thường làm mũi trông nhỏ gọn và hài hòa hơn mà không cần can thiệp quá mức vào mũi.",
-    "imageFile": "img_029.jpg",
-    "imageCaption": "Hình 8.1(b): Hệ động mạch cấp máu vùng cằm và hàm dưới [tr.119]",
     "speakerNotes": "Nhấn mạnh hai đường chuẩn thẩm mỹ nhìn nghiêng (Frankfort và Riedel) và vị trí giải phẫu ĐM cằm."
   },
   {
@@ -639,7 +630,7 @@ window.SLIDES_DATA = [
   },
   {
     "chapter": "11",
-    "layout": "two_col_image",
+    "layout": "bullets",
     "title": "Lão hóa Đa tầng & Thuật toán Ra quyết định Phẫu thuật",
     "subtitle": "Chương 11 · Tích hợp Yếu tố Kỳ vọng, Khám Lâm sàng và Thời gian Nghỉ dưỡng [tr.158–161]",
     "bullets": [
@@ -650,8 +641,6 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hiểu giới hạn của phương pháp không phẫu thuật giúp bác sĩ không lạm dụng filler dẫn tới khuôn mặt sưng phồng giả tạo.",
-    "imageFile": "img_040.jpg",
-    "imageCaption": "Hình 11.2: Thuật toán đề xuất cho bệnh nhân có kỳ vọng từ trung bình đến cao [tr.161]",
     "speakerNotes": "Phân tích hai nhánh trong thuật toán 11.2: da mỏng mất thể tích nhẹ-vừa vs mô mềm nặng phì đại sa trễ nặng."
   },
   {

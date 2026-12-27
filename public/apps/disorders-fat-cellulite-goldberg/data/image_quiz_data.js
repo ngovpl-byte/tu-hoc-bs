@@ -1,1 +1,282 @@
-window.IMAGE_QUIZ_DATA = [{"id": "spot_1", "chapter": "3", "imageFile": "img_006.jpg", "originalFigureCode": "Hình tr.54", "pageRef": "tr.54", "clinicalStem": "Tiêu bản mô bệnh học nhuộm H&E (độ phóng đại 400x) sinh thiết từ một khối u mô mỡ dưới da gây đau nhẹ ở chi.", "question": "Hình ảnh vi thể đặc trưng quan sát được trên tiêu bản này phù hợp với chẩn đoán nào?", "morphologicalClues": "Sự pha trộn giữa các tế bào mỡ trưởng thành và nhiều mạch máu nhỏ hình thành tốt có chứa hồng cầu trong lòng mạch.", "options": ["U mỡ dạng nhầy (Myxolipoma)", "Hibernoma (u mô mỡ nâu)", "U hạt dị vật do silicone", "U mỡ mạch máu (Angiolipoma)"], "correctIndex": 3, "explanation": "Hình ảnh H&E cho thấy mô mỡ trưởng thành xen kẽ nhiều mạch máu nhỏ chứa hồng cầu, đặc trưng của u mỡ mạch máu (angiolipoma).", "followUpQuestion": "Triệu chứng lâm sàng nào giúp phân biệt u mỡ mạch máu với u mỡ thông thường?", "followUpAnswer": "U mỡ mạch máu thường gây đau khi ấn hoặc đau tự nhiên."}, {"id": "spot_2", "chapter": "3", "imageFile": "img_008.jpg", "originalFigureCode": "Hình tr.56", "pageRef": "tr.56", "clinicalStem": "Tiêu bản mô bệnh học nhuộm H&E sinh thiết từ một khối u dưới da vùng cổ sau của bệnh nhân nam 48 tuổi.", "question": "Ba thành phần mô học điển hình tạo nên tổn thương này là gì?", "morphologicalClues": "Kết hợp mô mỡ trưởng thành, các tế bào hình thoi lành tính đồng nhất và các bó collagen dày bắt màu hồng.", "options": ["Hoại tử mỡ kèm tế bào khổng lồ dị vật", "U mỡ nâu nhiều không bào nhỏ", "U hắc tố ác tính xâm lấn mô mỡ", "U mỡ tế bào hình thoi: mô mỡ trưởng thành + tế bào hình thoi lành tính + các bó collagen dày"], "correctIndex": 3, "explanation": "Đây là u mỡ tế bào hình thoi (spindle cell lipoma), thường gặp ở nam 30–60 tuổi tại cổ sau/vai.", "followUpQuestion": "Khối u này có tính chất lành tính hay ác tính?", "followUpAnswer": "Lành tính; phẫu thuật cắt bỏ thường chữa khỏi hoàn toàn."}, {"id": "spot_3", "chapter": "3", "imageFile": "img_011.jpg", "originalFigureCode": "Hình tr.65", "pageRef": "tr.65", "clinicalStem": "Tiêu bản mô bệnh học nhuộm H&E sinh thiết từ một khối u mô mềm có chất nền giàu dịch nhầy.", "question": "Đặc điểm vi thể chính và yêu cầu chẩn đoán phân biệt quan trọng nhất của tổn thương này là gì?", "morphologicalClues": "Các tế bào trung mô nhỏ tròn đến bầu dục nằm trong mô đệm dạng nhầy với hệ mạch máu phân nhánh mảnh mai.", "options": ["Xơ cứng bì khu trú", "U mỡ mạch máu đơn thuần", "U mỡ dạng nhầy (Myxolipoma); cần phân biệt chặt chẽ với liposarcoma dạng nhầy ác tính", "Nang thượng bì vỡ"], "correctIndex": 2, "explanation": "U mỡ dạng nhầy có tế bào trung mô nhỏ trong mô đệm nhầy và mạch máu phân nhánh mảnh mai, cần phân biệt kỹ với myxoid liposarcoma.", "followUpQuestion": "Yếu tố lâm sàng nào gợi ý cần sinh thiết rộng loại trừ ác tính?", "followUpAnswer": "Khối u nằm sâu dưới cân, kích thước lớn hoặc tăng kích thước nhanh."}, {"id": "spot_4", "chapter": "4", "imageFile": "img_016.jpg", "originalFigureCode": "Hình tr.98", "pageRef": "tr.98", "clinicalStem": "Ảnh minh họa kỹ thuật đặt tư thế bệnh nhân trên bàn mổ khi thực hiện hút mỡ vùng bụng bằng dung dịch gây tê phồng (tumescent).", "question": "Ý nghĩa của việc thay đổi từ tư thế nằm ngửa (A) sang tư thế nằm nghiêng (B) trong cùng ca hút mỡ bụng – eo là gì?", "morphologicalClues": "Hai tư thế đặt bệnh nhân khác nhau giúp bộc lộ tối ưu thành bụng trước và vùng hông/eo bên.", "options": ["Để bệnh nhân ngủ sâu hơn", "Giúp tiếp cận đồng đều vùng bụng trước và vùng hông/eo bên để tạo đường nét liên tục mượt mà", "Để tăng áp lực máu chảy vào bình hút", "Chỉ dùng để chụp ảnh sau mổ"], "correctIndex": 1, "explanation": "Đặt tư thế nằm ngửa và nằm nghiêng giúp phẫu thuật viên đánh giá và hút mỡ chuyển tiếp mượt mà giữa bụng và hông/eo.", "followUpQuestion": "Ngưỡng thể tích dịch hút dự kiến bao nhiêu thì nên chia làm nhiều buổi?", "followUpAnswer": "Khi lượng dịch hút dự kiến vượt quá 4.500–5.000 cc."}, {"id": "spot_5", "chapter": "4", "imageFile": "img_017.jpg", "originalFigureCode": "Hình tr.99", "pageRef": "tr.99", "clinicalStem": "Ảnh minh họa cách kê gối và sắp xếp tư thế chi dưới khi thực hiện hút mỡ vùng đùi trong.", "question": "Hai tư thế đặc trưng được sử dụng để bộc lộ tối ưu vùng đùi trong khi phẫu thuật là gì?", "morphologicalClues": "Sử dụng gối định vị cho tư thế bước cao và tư thế chân ếch (frog-leg position).", "options": ["Tư thế đứng thẳng hoàn toàn trên bàn mổ", "Tư thế gập cổ tối đa", "Gối định vị cho tư thế bước cao và tư thế chân ếch để bộc lộ mặt trong đùi an toàn", "Bó chặt hai chân bằng băng chun khi đang hút"], "correctIndex": 2, "explanation": "Hình 4.7 minh họa kê gối tư thế bước cao và tư thế chân ếch giúp bộc lộ mặt trong đùi và kiểm soát độ phẳng.", "followUpQuestion": "Vì sao không được hút mỡ vòng quanh toàn bộ chu vi đùi trong một lần?", "followUpAnswer": "Nguy cơ tổn thương mạch máu và gây ứ trệ bạch huyết (lymphostasis) chi dưới."}, {"id": "spot_6", "chapter": "4", "imageFile": "img_019.jpg", "originalFigureCode": "Hình tr.101", "pageRef": "tr.101", "clinicalStem": "Hình ảnh bình chứa dịch hút mỡ thu được sau khi hoàn tất quy trình hút mỡ bằng kỹ thuật gây tê phồng (tumescent).", "question": "Đặc điểm của dịch hút mỡ đạt chuẩn kỹ thuật và ít gây mất máu là gì?", "morphologicalClues": "Dịch hút trong bình có màu vàng rơm đồng nhất, rất ít hoặc không lẫn máu đỏ.", "options": ["Dịch hút có màu đỏ sẫm toàn bộ như máu tĩnh mạch", "Bình chứa chỉ có nước muối trong suốt không có mỡ", "Dịch hút có màu vàng rơm và rất ít lẫn máu nhờ tác dụng co mạch của epinephrine trong dung dịch tumescent", "Dịch hút có màu đen đặc"], "correctIndex": 2, "explanation": "Hình 4.10 khẳng định dịch hút mỡ đạt chuẩn phải có màu vàng và ít lẫn máu, chứng tỏ gây tê phồng co mạch hiệu quả.", "followUpQuestion": "Dung dịch tumescent thường dùng có nồng độ lidocaine bao nhiêu cho hầu hết các vùng?", "followUpAnswer": "Nồng độ 0,05% (hoặc 0,1% cho vùng mặt trong đùi trên/nhạy cảm)."}, {"id": "spot_7", "chapter": "5", "imageFile": "img_022.jpg", "originalFigureCode": "Hình tr.114", "pageRef": "tr.114", "clinicalStem": "Ảnh hiển vi nhuộm H&E (100x) mô tả đáp ứng mô học của lớp bì và mô dưới da sau thủ thuật phân giải mỡ bằng laser.", "question": "Hiện tượng mô học nào giải thích hiệu quả làm săn chắc da sau điều trị laser tan mỡ?", "morphologicalClues": "Các bó sợi collagen trong lớp bì dày lên rõ rệt kèm biến đổi nhiệt mô đệm.", "options": ["Tăng sinh mô mỡ mới gấp đôi", "Các bó collagen dày lên (tái cấu trúc collagen) kèm co rút mô dưới da", "Lắng đọng tinh thể canxi", "Lớp bì mỏng đi hoàn toàn và mất sợi đàn hồi"], "correctIndex": 1, "explanation": "Hình 5.1 minh họa các bó collagen dày lên sau laser tan mỡ, tạo hiệu quả săn chắc và co rút da.", "followUpQuestion": "Tác động mô học thứ hai của laser lên mạch máu nhỏ dưới da là gì?", "followUpAnswer": "Làm đông/tắc nghẽn nhiệt các tiểu động mạch nhỏ giúp giảm chảy máu."}, {"id": "spot_8", "chapter": "5", "imageFile": "img_025.jpg", "originalFigureCode": "Hình tr.130", "pageRef": "tr.130", "clinicalStem": "Thiết bị đo lường không tiếp xúc được sử dụng liên tục trên bề mặt da trong suốt quá trình thực hiện laser phân giải mỡ.", "question": "Mức nhiệt độ bề mặt mục tiêu và ngưỡng cảnh báo bỏng da khi sử dụng thiết bị này là bao nhiêu?", "morphologicalClues": "Nhiệt kế hồng ngoại đo nhiệt độ bề mặt da vùng đang chiếu laser nội mô.", "options": ["Giữ ở 38–40°C để săn chắc da an toàn; vượt quá 47°C gây nguy cơ bỏng biểu bì và hạ bì", "Giữ ở 20–22°C", "Giữ ở 55–60°C; trên 80°C mới bỏng", "Không cần đo nhiệt độ bề mặt"], "correctIndex": 0, "explanation": "Nhiệt kế hồng ngoại giúp duy trì nhiệt độ bề mặt da 38–40°C và ngừng ngay trước khi chạm ngưỡng nguy hiểm 47°C.", "followUpQuestion": "Ngoài nhiệt độ bề mặt, thông số nào khác cũng được dùng làm điểm cuối an toàn?", "followUpAnswer": "Năng lượng tích lũy (cumulative energy)."}, {"id": "spot_9", "chapter": "6", "imageFile": "img_003.jpg", "originalFigureCode": "Hình tr.142", "pageRef": "tr.142", "clinicalStem": "Cấu trúc hóa học của một phân tử muối mật tự nhiên được xác định là hoạt chất chính phá hủy màng tế bào mỡ trong tiêm phân giải mỡ.", "question": "Tên gọi của phân tử này và cơ chế tác dụng lên tế bào mỡ là gì?", "morphologicalClues": "Cấu trúc steroid khung cyclopentanoperhydrophenanthrene của axit deoxycholic.", "options": ["Axit deoxycholic (deoxycholate) — hoạt động như chất tẩy rửa sinh học ly giải màng tế bào mỡ", "Axit hyaluronic — giữ nước tạo thể tích", "Lidocaine — ức chế kênh natri", "Collagen loại I — làm đầy nếp nhăn"], "correctIndex": 0, "explanation": "Hình 6.6 minh họa phân tử deoxycholate (axit deoxycholic), thành phần muối mật gây ly giải tế bào mỡ trong liệu pháp tiêm tan mỡ.", "followUpQuestion": "Thao tác nào giúp đảm bảo kim tiêm chỉ đi vào lớp mỡ dưới da khi tiêm vùng nọng cằm?", "followUpAnswer": "Véo nâng vùng mô mỡ cần tiêm trước khi đâm kim."}, {"id": "spot_10", "chapter": "7", "imageFile": "img_032.jpg", "originalFigureCode": "Hình tr.166", "pageRef": "tr.166", "clinicalStem": "Ảnh lâm sàng minh họa kỹ thuật bơm/cấy ghép mô mỡ tự thân vào vùng hông – mông bằng ống tiêm gắn cannula đầu tù qua một đường rạch nhỏ.", "question": "Yếu tố kỹ thuật nào quan trọng nhất giúp tối ưu hóa tỷ lệ sống của mô mỡ khi thực hiện bơm ghép bằng ống tiêm như hình minh họa?", "morphologicalClues": "Ống tiêm chứa mô mỡ vàng đã tinh sạch nối với cannula mảnh đưa vào mặt phẳng mô dưới da vùng hông đã đánh dấu.", "options": ["Bơm một khối mỡ lớn duy nhất vào một điểm để tăng thể tích nhanh", "Rải mỡ thành từng đường hầm nhỏ (micro-aliquots) ở nhiều lớp mô khác nhau để tối đa hóa diện tích tiếp xúc mạch máu nuôi", "Sử dụng kim nhọn cỡ lớn bơm trực tiếp vào trong tĩnh mạch", "Pha loãng mỡ với nước cất trước khi bơm"], "correctIndex": 1, "explanation": "Trong ghép mỡ tự thân (lipofilling), việc rải từng dải mỡ nhỏ qua nhiều đường hầm bằng cannula đầu tù giúp các tế bào mỡ tiếp xúc tốt với giường mạch máu nhận, hạn chế hoại tử mỡ và nang dầu.", "followUpQuestion": "Thuốc tê tại chỗ nào cho tỷ lệ sống tế bào mỡ cao nhất (>80%) trong thực nghiệm chương 7?", "followUpAnswer": "Lidocaine 1% cho tỷ lệ sống tế bào mỡ cao nhất (>80%), cao hơn articaine (55%) và prilocaine (26%)."}, {"id": "spot_11", "chapter": "7", "imageFile": "img_033.jpg", "originalFigureCode": "Hình tr.168", "pageRef": "tr.168", "clinicalStem": "Ảnh lâm sàng mu bàn tay hai bên của bệnh nhân nữ sau 3 năm thực hiện thủ thuật trẻ hóa bàn tay bằng mô mỡ tự thân (chú thích gốc: 'Centrifuged, 3 years later').", "question": "Ưu điểm chính của bước ly tâm (centrifugation) mô mỡ thu hoạch trước khi tiêm ghép vùng mu bàn tay trong trường hợp này là gì?", "morphologicalClues": "Mu bàn tay đầy đặn tự nhiên, che phủ tốt gân duỗi và tĩnh mạch nông, duy trì kết quả ổn định sau 3 năm.", "options": ["Tách bỏ lớp dịch tê/máu bên dưới và lớp dầu tự do phía trên, giữ lại khối mỡ tinh khiết giàu tế bào sống", "Làm vỡ toàn bộ màng tế bào mỡ để chỉ còn lại dầu lỏng", "Tăng nồng độ epinephrine trong khối mỡ ghép", "Thay thế hoàn toàn nhu cầu vô trùng khi thu hoạch mỡ"], "correctIndex": 0, "explanation": "Ly tâm chuẩn (ví dụ 3.600 vòng/phút trong 3 phút) giúp tách biệt dịch thừa và dầu tự do khỏi mô mỡ tinh khiết, giảm phản ứng viêm và giúp kết quả ghép mỡ vùng mu bàn tay duy trì bền vững nhiều năm.", "followUpQuestion": "Vì sao không nên để lại lớp dầu tự do trong ống tiêm trước khi ghép?", "followUpAnswer": "Dầu tự do từ tế bào mỡ vỡ làm tăng phản ứng viêm tại chỗ và không góp phần tạo thể tích sống bền vững."}, {"id": "spot_12", "chapter": "7", "imageFile": "img_035.jpg", "originalFigureCode": "Hình tr.174", "pageRef": "tr.174", "clinicalStem": "Sơ đồ/bảng hướng dẫn kỹ thuật cấy ghép mỡ tự thân vào các lớp cơ vùng mặt (FAMI) với mã số ống thông và mặt phẳng tiêm cụ thể.", "question": "Nguyên tắc cốt lõi của kỹ thuật ghép mỡ vào/quanh cơ biểu cảm (FAMI) là gì?", "morphologicalClues": "Phân định rõ mặt phẳng (nông, giữa, sâu) và số hiệu cannula tương ứng từng nhóm cơ như cơ gò má, cơ nâng môi trên, cơ nâng góc miệng.", "options": ["Phá hủy toàn bộ cơ mặt trước khi ghép mỡ", "Chỉ tiêm một khối lớn 50 mL vào khoang miệng", "Đưa mỡ tự thân vào hoặc sát các cơ biểu cảm có nguồn mạch máu nuôi dồi dào để tối ưu hóa tỷ lệ sống của mô mỡ ghép", "Tiêm mỡ vào trong lớp sừng thượng bì"], "correctIndex": 2, "explanation": "Kỹ thuật FAMI tận dụng nguồn tưới máu phong phú của hệ cơ biểu cảm mặt để nuôi sống khối mỡ tự thân theo từng lớp giải phẫu.", "followUpQuestion": "Triệu chứng hậu phẫu thường gặp nhất sau thủ thuật FAMI là gì?", "followUpAnswer": "Phù nề (kèm ban xuất huyết nhẹ đến vừa) và thường giảm dần vào ngày thứ 2–3."}, {"id": "spot_13", "chapter": "8", "imageFile": "img_038.jpg", "originalFigureCode": "Hình tr.195", "pageRef": "tr.195", "clinicalStem": "Hình ảnh lâm sàng vùng đùi – mông cho thấy bề mặt da lồi lõm dạng vỏ cam đặc trưng ở phụ nữ sau dậy thì.", "question": "Nhận định nào sau đây đúng về đáp ứng của tình trạng này với việc giảm cân đơn thuần và các liệu pháp điều trị?", "morphologicalClues": "Bề mặt da không đều dạng lúm đồng tiền/vỏ cam ở vùng đùi – mông.", "options": ["Giảm cân luôn xóa sạch 100% tổn thương trong 1 tuần", "Chỉ điều trị được bằng cách tiêm insulin", "Giảm cân có thể cải thiện ở người BMI cao nhưng lại làm nặng thêm nếu da vốn lỏng lẻo; cần kết hợp sóng cao tần (RF)/tái cấu trúc collagen", "Là bệnh nhiễm trùng cấp tính cần dùng kháng sinh tĩnh mạch"], "correctIndex": 2, "explanation": "Cellulite chịu ảnh hưởng của vách sợi mô liên kết, tiểu thùy mỡ và độ đàn hồi da; RF đa cực/đơn cực giúp làm săn chắc da và cải thiện chu vi.", "followUpQuestion": "Nhóm hoạt chất bôi ngoài da phổ biến nhất dùng hỗ trợ điều trị tình trạng này là gì?", "followUpAnswer": "Các hoạt chất nhóm methylxanthine (caffeine, aminophylline, theobromine, theophylline) có cơ chế ức chế enzym phosphodiesterase."}, {"id": "spot_14", "chapter": "10", "imageFile": "img_040.jpg", "originalFigureCode": "Hình tr.228", "pageRef": "tr.228", "clinicalStem": "Sơ đồ quy trình quản lý lâm sàng toàn diện bệnh nhân đến khám điều trị rối loạn mô mỡ và tạo hình cơ thể.", "question": "Yếu tố tâm lý – thể chất nào bắt buộc phải sàng lọc trước khi chỉ định bất kỳ thủ thuật hút mỡ hay tạo hình cơ thể nào?", "morphologicalClues": "Quy trình đánh giá động cơ, kỳ vọng thực tế, BMI, độ đàn hồi da và dấu hiệu rối loạn hình thể (BDD).", "options": ["Đánh giá động cơ, kỳ vọng thực tế, tiền sử phẫu thuật thẩm mỹ lặp lại và sàng lọc hội chứng rối loạn hình thể (BDD)", "Không cần khám thể chất nếu bệnh nhân tự chọn máy laser", "Chỉ cần hỏi nhóm máu và chiều cao", "Cam kết bảo hành kết quả vĩnh viễn không cần ăn kiêng"], "correctIndex": 0, "explanation": "Quản lý lâm sàng chuẩn đòi hỏi bác sĩ hiểu rõ động cơ, sàng lọc BDD và chọn đúng phương pháp theo BMI và độ đàn hồi da.", "followUpQuestion": "Thời gian vận chuyển thức ăn qua ruột tối ưu cần tư vấn kèm chế độ ăn giàu chất xơ là bao lâu?", "followUpAnswer": "Khoảng 16 đến 24 giờ."}];
+window.IMAGE_QUIZ_DATA = [
+  {
+    "id": "spot_1",
+    "chapter": "3",
+    "imageFile": "img_006.jpg",
+    "originalFigureCode": "Hình tr.54",
+    "pageRef": "tr.54",
+    "clinicalStem": "Tiêu bản mô bệnh học nhuộm H&E (độ phóng đại 400x) sinh thiết từ một khối u mô mỡ dưới da gây đau nhẹ ở chi.",
+    "question": "Hình ảnh vi thể đặc trưng quan sát được trên tiêu bản này phù hợp với chẩn đoán nào?",
+    "morphologicalClues": "Sự pha trộn giữa các tế bào mỡ trưởng thành và nhiều mạch máu nhỏ hình thành tốt có chứa hồng cầu trong lòng mạch.",
+    "options": [
+      "U mỡ dạng nhầy (Myxolipoma)",
+      "U hạt dị vật do silicone",
+      "U mỡ mạch máu (Angiolipoma)",
+      "Hibernoma (u mô mỡ nâu)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hình ảnh H&E cho thấy mô mỡ trưởng thành xen kẽ nhiều mạch máu nhỏ chứa hồng cầu, đặc trưng của u mỡ mạch máu (angiolipoma).",
+    "followUpQuestion": "Triệu chứng lâm sàng nào giúp phân biệt u mỡ mạch máu với u mỡ thông thường?",
+    "followUpAnswer": "U mỡ mạch máu thường gây đau khi ấn hoặc đau tự nhiên."
+  },
+  {
+    "id": "spot_2",
+    "chapter": "3",
+    "imageFile": "img_008.jpg",
+    "originalFigureCode": "Hình tr.56",
+    "pageRef": "tr.56",
+    "clinicalStem": "Tiêu bản mô bệnh học nhuộm H&E sinh thiết từ một khối u dưới da vùng cổ sau của bệnh nhân nam 48 tuổi.",
+    "question": "Ba thành phần mô học điển hình tạo nên tổn thương này là gì?",
+    "morphologicalClues": "Kết hợp mô mỡ trưởng thành, các tế bào hình thoi lành tính đồng nhất và các bó collagen dày bắt màu hồng.",
+    "options": [
+      "U hắc tố ác tính xâm lấn mô mỡ",
+      "U mỡ nâu nhiều không bào nhỏ",
+      "Hoại tử mỡ kèm tế bào khổng lồ dị vật",
+      "U mỡ tế bào hình thoi: mô mỡ trưởng thành + tế bào hình thoi lành tính + các bó collagen dày"
+    ],
+    "correctIndex": 3,
+    "explanation": "Đây là u mỡ tế bào hình thoi (spindle cell lipoma), thường gặp ở nam 30–60 tuổi tại cổ sau/vai.",
+    "followUpQuestion": "Khối u này có tính chất lành tính hay ác tính?",
+    "followUpAnswer": "Lành tính; phẫu thuật cắt bỏ thường chữa khỏi hoàn toàn."
+  },
+  {
+    "id": "spot_3",
+    "chapter": "3",
+    "imageFile": "img_011.jpg",
+    "originalFigureCode": "Hình tr.65",
+    "pageRef": "tr.65",
+    "clinicalStem": "Tiêu bản mô bệnh học nhuộm H&E sinh thiết từ một khối u mô mềm có chất nền giàu dịch nhầy.",
+    "question": "Đặc điểm vi thể chính và yêu cầu chẩn đoán phân biệt quan trọng nhất của tổn thương này là gì?",
+    "morphologicalClues": "Các tế bào trung mô nhỏ tròn đến bầu dục nằm trong mô đệm dạng nhầy với hệ mạch máu phân nhánh mảnh mai.",
+    "options": [
+      "Xơ cứng bì khu trú",
+      "U mỡ dạng nhầy (Myxolipoma); cần phân biệt chặt chẽ với liposarcoma dạng nhầy ác tính",
+      "U mỡ mạch máu đơn thuần",
+      "Nang thượng bì vỡ"
+    ],
+    "correctIndex": 1,
+    "explanation": "U mỡ dạng nhầy có tế bào trung mô nhỏ trong mô đệm nhầy và mạch máu phân nhánh mảnh mai, cần phân biệt kỹ với myxoid liposarcoma.",
+    "followUpQuestion": "Yếu tố lâm sàng nào gợi ý cần sinh thiết rộng loại trừ ác tính?",
+    "followUpAnswer": "Khối u nằm sâu dưới cân, kích thước lớn hoặc tăng kích thước nhanh."
+  },
+  {
+    "id": "spot_4",
+    "chapter": "4",
+    "imageFile": "img_016.jpg",
+    "originalFigureCode": "Hình tr.98",
+    "pageRef": "tr.98",
+    "clinicalStem": "Bệnh nhân nằm ngửa với hai tay đặt sau đầu khi chuẩn bị hút mỡ vùng thân trên/nách.",
+    "question": "Mục đích của tư thế đặt hai tay sau đầu khi chuẩn bị hút mỡ vùng ngực – nách – cánh tay?",
+    "morphologicalClues": "Bệnh nhân nằm ngửa với hai tay đặt sau đầu khi chuẩn bị hút mỡ vùng thân trên/nách.",
+    "options": [
+      "Bộc lộ tối đa vùng cần điều trị và giữ đối xứng hai bên khi đánh dấu",
+      "Tránh phải sát khuẩn vùng da",
+      "Giúp bệnh nhân ngủ sâu hơn",
+      "Ngăn cản máu chảy về tim"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tư thế chuẩn hóa giúp bộc lộ rõ ranh giới mỡ vùng nách, lưng trên và cánh tay.",
+    "followUpQuestion": "Ngưỡng thể tích dịch hút dự kiến bao nhiêu thì nên chia làm nhiều buổi?",
+    "followUpAnswer": "Khi lượng dịch hút dự kiến vượt quá 4.500–5.000 cc."
+  },
+  {
+    "id": "spot_5",
+    "chapter": "4",
+    "imageFile": "img_017.jpg",
+    "originalFigureCode": "Hình tr.99",
+    "pageRef": "tr.99",
+    "clinicalStem": "Bệnh nhân được nâng cao chân trên gối chêm trong quá trình chuẩn bị hút mỡ chi dưới.",
+    "question": "Lợi ích chính của gối chêm kê cao chi dưới khi thực hiện hút mỡ?",
+    "morphologicalClues": "Bệnh nhân được nâng cao chân trên gối chêm trong quá trình chuẩn bị hút mỡ chi dưới.",
+    "options": [
+      "Tối ưu bộc lộ vùng trong đùi/gối và tạo sự thoải mái cho bệnh nhân",
+      "Làm teo nhỏ cơ tứ đầu đùi",
+      "Ngăn ngừa hoàn toàn thuyên tắc mỡ",
+      "Thay thế gây tê tumescent"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kê cao và cố định tư thế hợp lý giúp phẫu thuật viên thao tác đều tay hai bên.",
+    "followUpQuestion": "Vì sao không được hút mỡ vòng quanh toàn bộ chu vi đùi trong một lần?",
+    "followUpAnswer": "Nguy cơ tổn thương mạch máu và gây ứ trệ bạch huyết (lymphostasis) chi dưới."
+  },
+  {
+    "id": "spot_6",
+    "chapter": "4",
+    "imageFile": "img_019.jpg",
+    "originalFigureCode": "Hình tr.101",
+    "pageRef": "tr.101",
+    "clinicalStem": "Hình ảnh cannula hút mỡ đang được đưa qua lỗ rạch nhỏ trên thành bụng.",
+    "question": "Kỹ thuật giữ an toàn khi di chuyển cannula trong lớp mỡ dưới da vùng bụng?",
+    "morphologicalClues": "Hình ảnh cannula hút mỡ đang được đưa qua lỗ rạch nhỏ trên thành bụng.",
+    "options": [
+      "Không cần dùng dung dịch tumescent",
+      "Đâm thẳng đứng vuông góc với lực tối đa",
+      "Chỉ thao tác sát bề mặt biểu bì",
+      "Dùng tay không thuận véo/kiểm soát độ dày mô mỡ và luôn theo dõi đầu cannula để tránh thủng thành bụng"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kiểm soát đầu cannula bằng bàn tay không thuận là nguyên tắc sống còn để tránh biến chứng thủng phúc mạc.",
+    "followUpQuestion": "Dung dịch tumescent thường dùng có nồng độ lidocaine bao nhiêu cho hầu hết các vùng?",
+    "followUpAnswer": "Nồng độ 0,05% (hoặc 0,1% cho vùng mặt trong đùi trên/nhạy cảm)."
+  },
+  {
+    "id": "spot_7",
+    "chapter": "5",
+    "imageFile": "img_022.jpg",
+    "originalFigureCode": "Hình tr.114",
+    "pageRef": "tr.114",
+    "clinicalStem": "Ảnh mô học mạch máu nhỏ (tiểu động mạch) bị đông nhiệt xung quanh là tế bào mỡ.",
+    "question": "Hiện tượng đông nhiệt vi mạch trong mô mỡ dưới da liên quan trực tiếp đến cơ chế nào?",
+    "morphologicalClues": "Ảnh mô học mạch máu nhỏ (tiểu động mạch) bị đông nhiệt xung quanh là tế bào mỡ.",
+    "options": [
+      "Nhiễm nấm sợi xâm nhập",
+      "Thoái hóa khớp gối",
+      "Tác động nhiệt cầm máu của năng lượng laser/RF khi hỗ trợ hút mỡ",
+      "Phản ứng phản vệ toàn thân"
+    ],
+    "correctIndex": 2,
+    "explanation": "Năng lượng laser/RF gây đông nhiệt vi mạch máu nhỏ giúp giảm chảy máu và bầm tím sau hút mỡ.",
+    "followUpQuestion": "Tác động mô học thứ hai của laser lên mạch máu nhỏ dưới da là gì?",
+    "followUpAnswer": "Làm đông/tắc nghẽn nhiệt các tiểu động mạch nhỏ giúp giảm chảy máu."
+  },
+  {
+    "id": "spot_8",
+    "chapter": "5",
+    "imageFile": "img_025.jpg",
+    "originalFigureCode": "Hình tr.130",
+    "pageRef": "tr.130",
+    "clinicalStem": "Quan sát tay cầm và bộ cannula hút mỡ hỗ trợ cơ học (MicroAire PAL-650).",
+    "question": "Ưu điểm lâm sàng chính của hút mỡ hỗ trợ cơ học (PAL — power-assisted liposuction)?",
+    "morphologicalClues": "Quan sát tay cầm và bộ cannula hút mỡ hỗ trợ cơ học (MicroAire PAL-650).",
+    "options": [
+      "Tự động đóng kín vết mổ",
+      "Giảm sức lao động phẫu thuật viên và dễ dàng đi qua vùng mô mỡ xơ chắc",
+      "Chỉ dùng được trên da mặt",
+      "Không cần vô khuẩn dụng cụ"
+    ],
+    "correctIndex": 1,
+    "explanation": "PAL tạo dao động tịnh tiến cơ học giúp tách mô mỡ hiệu quả hơn ở vùng xơ hóa và giảm mệt mỏi cho phẫu thuật viên.",
+    "followUpQuestion": "Ngoài nhiệt độ bề mặt, thông số nào khác cũng được dùng làm điểm cuối an toàn?",
+    "followUpAnswer": "Năng lượng tích lũy (cumulative energy)."
+  },
+  {
+    "id": "spot_9",
+    "chapter": "1",
+    "imageFile": "img_003.jpg",
+    "originalFigureCode": "Hình tr.16",
+    "pageRef": "tr.16",
+    "clinicalStem": "Ảnh mô học nhuộm H&E minh họa mô mỡ nâu với nhiều giọt lipid nhỏ và nhân nằm giữa.",
+    "question": "Đặc điểm mô học phân biệt mô mỡ nâu với mô mỡ trắng điển hình là gì?",
+    "morphologicalClues": "Ảnh mô học nhuộm H&E minh họa mô mỡ nâu với nhiều giọt lipid nhỏ và nhân nằm giữa.",
+    "options": [
+      "Chứa toàn sợi collagen đặc",
+      "Một giọt lipid lớn đẩy nhân dẹt ra sát màng tế bào",
+      "Không có mạch máu nuôi dưỡng",
+      "Nhiều giọt lipid nhỏ (multilocular) và nhân tròn nằm ở trung tâm tế bào"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mô mỡ nâu giàu ty thể, chứa nhiều giọt lipid nhỏ giúp sinh nhiệt không run.",
+    "followUpQuestion": "Vai trò sinh lý chính của mô mỡ nâu ở trẻ sơ sinh và người trưởng thành?",
+    "followUpAnswer": "Sinh nhiệt không run nhờ mật độ ty thể và protein UCP1 cao."
+  },
+  {
+    "id": "spot_10",
+    "chapter": "7",
+    "imageFile": "img_032.jpg",
+    "originalFigureCode": "Hình tr.166",
+    "pageRef": "tr.166",
+    "clinicalStem": "Ảnh lâm sàng minh họa kỹ thuật bơm/cấy ghép mô mỡ tự thân vào vùng hông – mông bằng ống tiêm gắn cannula đầu tù qua một đường rạch nhỏ.",
+    "question": "Yếu tố kỹ thuật nào quan trọng nhất giúp tối ưu hóa tỷ lệ sống của mô mỡ khi thực hiện bơm ghép bằng ống tiêm như hình minh họa?",
+    "morphologicalClues": "Ống tiêm chứa mô mỡ vàng đã tinh sạch nối với cannula mảnh đưa vào mặt phẳng mô dưới da vùng hông đã đánh dấu.",
+    "options": [
+      "Rải mỡ thành từng đường hầm nhỏ (micro-aliquots) ở nhiều lớp mô khác nhau để tối đa hóa diện tích tiếp xúc mạch máu nuôi",
+      "Bơm một khối mỡ lớn duy nhất vào một điểm để tăng thể tích nhanh",
+      "Sử dụng kim nhọn cỡ lớn bơm trực tiếp vào trong tĩnh mạch",
+      "Pha loãng mỡ với nước cất trước khi bơm"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong ghép mỡ tự thân (lipofilling), việc rải từng dải mỡ nhỏ qua nhiều đường hầm bằng cannula đầu tù giúp các tế bào mỡ tiếp xúc tốt với giường mạch máu nhận, hạn chế hoại tử mỡ và nang dầu.",
+    "followUpQuestion": "Thuốc tê tại chỗ nào cho tỷ lệ sống tế bào mỡ cao nhất (>80%) trong thực nghiệm chương 7?",
+    "followUpAnswer": "Lidocaine 1% cho tỷ lệ sống tế bào mỡ cao nhất (>80%), cao hơn articaine (55%) và prilocaine (26%)."
+  },
+  {
+    "id": "spot_11",
+    "chapter": "7",
+    "imageFile": "img_033.jpg",
+    "originalFigureCode": "Hình tr.168",
+    "pageRef": "tr.168",
+    "clinicalStem": "Ảnh kết quả lâm sàng theo dõi lâu dài sau ghép mỡ tự thân đã ly tâm.",
+    "question": "Mục đích của bước ly tâm dịch hút mỡ trước khi ghép mỡ tự thân?",
+    "morphologicalClues": "Ảnh kết quả lâm sàng theo dõi lâu dài sau ghép mỡ tự thân đã ly tâm.",
+    "options": [
+      "Tách lớp dầu tự do và dịch tumescent thừa, giữ lại phần tế bào mỡ sống đậm đặc hơn",
+      "Phá hủy hoàn toàn tế bào mỡ",
+      "Pha loãng tế bào mỡ với cồn 70°",
+      "Làm tăng nguy cơ tắc mạch"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ly tâm giúp làm sạch mẫu mỡ, giảm thể tích dịch thừa để cải thiện tỷ lệ sống của mỡ ghép.",
+    "followUpQuestion": "Vì sao không nên để lại lớp dầu tự do trong ống tiêm trước khi ghép?",
+    "followUpAnswer": "Dầu tự do từ tế bào mỡ vỡ làm tăng phản ứng viêm tại chỗ và không góp phần tạo thể tích sống bền vững."
+  },
+  {
+    "id": "spot_12",
+    "chapter": "7",
+    "imageFile": "img_035.jpg",
+    "originalFigureCode": "Hình tr.174",
+    "pageRef": "tr.174",
+    "clinicalStem": "Ảnh lâm sàng bác sĩ cầm cannula cấy mỡ FAMI đặt trên vùng má bệnh nhân.",
+    "question": "Đặc trưng cốt lõi của kỹ thuật cấy mỡ FAMI (Facial Autologous Muscular Injection)?",
+    "morphologicalClues": "Ảnh lâm sàng bác sĩ cầm cannula cấy mỡ FAMI đặt trên vùng má bệnh nhân.",
+    "options": [
+      "Đặt mỡ tự thân theo giải phẫu sát mặt phẳng cơ biểu cảm nhằm phục hồi thể tích tự nhiên",
+      "Chỉ đặt mỡ ở lớp sừng biểu bì",
+      "Tiêm mỡ thẳng vào trong lòng động mạch mặt",
+      "Dùng mỡ động vật thay thế mỡ tự thân"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kỹ thuật FAMI tuân theo hướng đi và mặt phẳng giải phẫu của các cơ mặt để tối ưu cấp máu và độ bền.",
+    "followUpQuestion": "Triệu chứng hậu phẫu thường gặp nhất sau thủ thuật FAMI là gì?",
+    "followUpAnswer": "Phù nề (kèm ban xuất huyết nhẹ đến vừa) và thường giảm dần vào ngày thứ 2–3."
+  },
+  {
+    "id": "spot_13",
+    "chapter": "8",
+    "imageFile": "img_038.jpg",
+    "originalFigureCode": "Hình tr.195",
+    "pageRef": "tr.195",
+    "clinicalStem": "Hình ảnh lâm sàng vùng đùi – mông cho thấy bề mặt da lồi lõm dạng vỏ cam đặc trưng ở phụ nữ sau dậy thì.",
+    "question": "Nhận định nào sau đây đúng về đáp ứng của tình trạng này với việc giảm cân đơn thuần và các liệu pháp điều trị?",
+    "morphologicalClues": "Bề mặt da không đều dạng lúm đồng tiền/vỏ cam ở vùng đùi – mông.",
+    "options": [
+      "Giảm cân có thể cải thiện ở người BMI cao nhưng lại làm nặng thêm nếu da vốn lỏng lẻo; cần kết hợp sóng cao tần (RF)/tái cấu trúc collagen",
+      "Là bệnh nhiễm trùng cấp tính cần dùng kháng sinh tĩnh mạch",
+      "Giảm cân luôn xóa sạch 100% tổn thương trong 1 tuần",
+      "Chỉ điều trị được bằng cách tiêm insulin"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cellulite chịu ảnh hưởng của vách sợi mô liên kết, tiểu thùy mỡ và độ đàn hồi da; RF đa cực/đơn cực giúp làm săn chắc da và cải thiện chu vi.",
+    "followUpQuestion": "Nhóm hoạt chất bôi ngoài da phổ biến nhất dùng hỗ trợ điều trị tình trạng này là gì?",
+    "followUpAnswer": "Các hoạt chất nhóm methylxanthine (caffeine, aminophylline, theobromine, theophylline) có cơ chế ức chế enzym phosphodiesterase."
+  },
+  {
+    "id": "spot_14",
+    "chapter": "10",
+    "imageFile": "img_040.jpg",
+    "originalFigureCode": "Hình tr.228",
+    "pageRef": "tr.228",
+    "clinicalStem": "Ảnh vùng cánh tay trên trước đánh giá điều trị giảm mỡ/tạo đường nét.",
+    "question": "Yếu tố đánh giá quan trọng nhất trước khi chỉ định giảm mỡ không xâm lấn hay hút mỡ vùng cánh tay?",
+    "morphologicalClues": "Ảnh vùng cánh tay trên trước đánh giá điều trị giảm mỡ/tạo đường nét.",
+    "options": [
+      "Kiểm tra màu mắt",
+      "Bỏ qua tiền sử sẹo lồi",
+      "Chỉ đo cân nặng của bệnh nhân",
+      "Phân biệt tỷ lệ mỡ dư dưới da với mức độ chùng nhão da để tư vấn kỳ vọng chính xác"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nếu da chùng nhão nặng, hút mỡ đơn thuần có thể làm da chảy xệ thêm và cần phối hợp săn chắc da.",
+    "followUpQuestion": "Thời gian vận chuyển thức ăn qua ruột tối ưu cần tư vấn kèm chế độ ăn giàu chất xơ là bao lâu?",
+    "followUpAnswer": "Khoảng 16 đến 24 giờ."
+  }
+];

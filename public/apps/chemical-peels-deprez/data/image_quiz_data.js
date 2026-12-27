@@ -1,282 +1,206 @@
 window.IMAGE_QUIZ_DATA = [
   {
-    "id": "spot_2",
+    "id": "spot_1",
     "chapter": "1",
     "imageFile": "img_003.jpg",
-    "originalFigureCode": "Hình tr.46",
-    "pageRef": "tr.46",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.46) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "C | (a) Nếp nhăn sâu ở môi trên và cằm. (b) Mặt nạ bột bismuth subgallate trong vài ngày đầu sau khi lột da bằng phenol. (c) Kết quả sau khi điều trị các nếp nhăn này bằng công thứ",
+    "originalFigureCode": "Ch.8/5",
+    "clinicalStem": "Quan sát vùng quanh miệng và cằm mịn màng, giảm rõ nếp nhăn tĩnh sau lột da hóa chất sâu.",
+    "question": "Mức độ tái tạo da sâu nhất trong phân loại peel hóa học đạt tới lớp mô nào?",
+    "morphologicalClues": "Nếp nhăn quanh miệng sâu cải thiện đáng kể, đặc trưng cho hiệu quả tái tạo collagen trung bì sâu.",
     "options": [
-      "Minh họa thực hành thuộc chuyên đề Định nghĩa, Phân loại & Các Biến số của Peel Da Hóa học — Không peel quá sâu cho tổn thương nông và không dùng peel nội biểu b",
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề AHA & Easy Phytic",
-      "Biến chứng cấp tính đặc trưng thuộc nhóm TCA & Pha chế",
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Chăm sóc Trước Peel (Pre-peel) và Sau Peel (Post-peel)"
+      "Trung bì lưới (reticular dermis)",
+      "Lớp mỡ dưới da sâu",
+      "Màng xương hàm dưới",
+      "Chỉ lớp sừng bề mặt"
     ],
     "correctIndex": 0,
-    "explanation": "Hình ảnh thuộc chuyên đề Định nghĩa, Phân loại & Các Biến số của Peel Da Hóa học (tr.46). Điểm cốt lõi: Không peel quá sâu cho tổn thương nông và không dùng peel nội biểu bì lặp lại để chữa tổn thương trung bì; mọi peel đều phụ thuộc phân tử, bác sĩ, hóa chất và bệnh nhân.",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Phân loại & Nguyên lý là gì?",
-    "followUpAnswer": "Không peel quá sâu cho tổn thương nông và không dùng peel nội biểu bì lặp lại để chữa tổn thương trung bì; mọi peel đều phụ thuộc phân tử, bác sĩ, hóa chất và bệnh nhân."
+    "explanation": "Peel sâu (phenol/croton oil) tác động tới trung bì lưới, kích thích tân tạo mạnh collagen để xử lý nếp nhăn sâu vùng quanh miệng."
+  },
+  {
+    "id": "spot_2",
+    "chapter": "2",
+    "imageFile": "img_009.jpg",
+    "originalFigureCode": "Ch.3",
+    "clinicalStem": "Bàn tay đeo găng đang nhúng 2 tăm bông vào chén đựng dung dịch peel.",
+    "question": "Mục đích của thao tác vắt bớt dung dịch trên tăm bông trước khi thoa lên da bệnh nhân?",
+    "morphologicalClues": "Hai que tăm bông sử dụng để kiểm soát chính xác diện tích và lượng dung dịch tiếp xúc da.",
+    "options": [
+      "Tăng nồng độ acid lên gấp đôi",
+      "Làm dung dịch bay hơi hoàn toàn trước khi bôi",
+      "Kiểm soát lượng acid đồng đều, tránh chảy tràn vào mắt hoặc vùng nhạy cảm gây bỏng ngoài ý muốn",
+      "Chỉ để giữ vệ sinh bàn tay"
+    ],
+    "correctIndex": 2,
+    "explanation": "Kiểm soát độ ẩm của tăm bông/gạc là kỹ thuật thiết yếu để tránh dung dịch nhỏ giọt vào mắt, mũi hoặc khóe miệng."
   },
   {
     "id": "spot_3",
-    "chapter": "2",
-    "imageFile": "img_004.jpg",
-    "originalFigureCode": "Hình tr.73",
-    "pageRef": "tr.73",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.73) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "Bác sĩ và trợ lý cần theo dõi cẩn thận tất cả các yếu tố. các khu vực được xử lý bằng axit. Bề mặt nào xuất hiện hiện tượng đỏ da cục bộ cần được trung hòa ngay lập tức bằng đầu mũ",
+    "chapter": "3",
+    "imageFile": "img_006.jpg",
+    "originalFigureCode": "Ch.8",
+    "clinicalStem": "Bệnh nhân lớn tuổi có nhiều nếp nhăn sâu và lão hóa ánh sáng nặng vùng quanh miệng.",
+    "question": "Chỉ định peel hóa học nào thường mang lại hiệu quả cải thiện rõ rệt nhất cho nếp nhăn rãnh sâu kiểu này?",
+    "morphologicalClues": "Elastosis nặng vùng môi trên và khóe miệng với rãnh nhăn dọc sâu.",
     "options": [
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Phenol & Độc tính",
-      "Biến chứng cấp tính đặc trưng thuộc nhóm Biến chứng & Phối hợp",
-      "Minh họa thực hành thuộc chuyên đề Chăm sóc Trước Peel (Pre-peel) và Sau Peel (Post-peel) — Chuẩn bị da bằng ức chế tyrosinase 3–4 tuần trước peel kinh điển giú",
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học"
+      "Peel sâu (phenol / dầu croton) kết hợp kiểm soát an toàn tim mạch",
+      "Sữa rửa mặt dịu nhẹ không chứa acid",
+      "Peel rất nông AHA 10% một buổi duy nhất",
+      "Bôi kem dưỡng ẩm thông thường"
     ],
-    "correctIndex": 2,
-    "explanation": "Hình ảnh thuộc chuyên đề Chăm sóc Trước Peel (Pre-peel) và Sau Peel (Post-peel) (tr.73). Điểm cốt lõi: Chuẩn bị da bằng ức chế tyrosinase 3–4 tuần trước peel kinh điển giúp giảm PIH; riêng Easy Phytic® cấm tẩy dầu mỡ/làm mỏng sừng trước peel.",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Chuẩn bị & Hậu peel là gì?",
-    "followUpAnswer": "Chuẩn bị da bằng ức chế tyrosinase 3–4 tuần trước peel kinh điển giúp giảm PIH; riêng Easy Phytic® cấm tẩy dầu mỡ/làm mỏng sừng trước peel."
+    "correctIndex": 0,
+    "explanation": "Nếp nhăn quanh miệng sâu do thoái hóa sợi đàn hồi nặng (elastosis) cần peel sâu tác động đến trung bì lưới."
   },
   {
     "id": "spot_4",
-    "chapter": "2",
-    "imageFile": "img_005.jpg",
-    "originalFigureCode": "Hình tr.83",
-    "pageRef": "tr.83",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.83) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "Quan sát cấu trúc giải phẫu và dấu hiệu thực hành đặc trưng tại trang 83.",
+    "chapter": "4",
+    "imageFile": "img_012.jpg",
+    "originalFigureCode": "Ch.5",
+    "clinicalStem": "Ảnh mu bàn tay có da lão hóa mỏng và nhiều đốm tăng sắc tố.",
+    "question": "Vì sao phải thận trọng hơn khi lột da hóa chất ở vùng mu bàn tay so với da mặt?",
+    "morphologicalClues": "Vùng da mu tay mỏng, ít tuyến bã nhờn và nang lông hơn vùng mặt.",
     "options": [
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Xử trí Biến chứng Peel Da & Phối hợp Kỹ thuật Thẩm mỹ",
-      "Minh họa thực hành thuộc chuyên đề Chăm sóc Trước Peel (Pre-peel) và Sau Peel (Post-peel) — Chuẩn bị da bằng ức chế tyrosinase 3–4 tuần trước peel kinh điển giú",
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Unideep & Jessner",
-      "Biến chứng cấp tính đặc trưng thuộc nhóm TCA & Pha chế"
+      "Mật độ nang lông – tuyến bã ít nên khả năng tái biểu bì chậm và nguy cơ sẹo cao hơn",
+      "Acid không tác dụng lên da vùng tay",
+      "Da mu tay dày hơn da lòng bàn tay",
+      "Vùng mu tay không bao giờ bị tăng sắc tố"
     ],
-    "correctIndex": 1,
-    "explanation": "Hình ảnh thuộc chuyên đề Chăm sóc Trước Peel (Pre-peel) và Sau Peel (Post-peel) (tr.83). Điểm cốt lõi: Chuẩn bị da bằng ức chế tyrosinase 3–4 tuần trước peel kinh điển giúp giảm PIH; riêng Easy Phytic® cấm tẩy dầu mỡ/làm mỏng sừng trước peel.",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm Chuẩn bị & Hậu peel là gì?",
-    "followUpAnswer": "Chuẩn bị da bằng ức chế tyrosinase 3–4 tuần trước peel kinh điển giúp giảm PIH; riêng Easy Phytic® cấm tẩy dầu mỡ/làm mỏng sừng trước peel."
+    "correctIndex": 0,
+    "explanation": "Vùng ngoài mặt (cổ, ngực, mu tay) ít phần phụ da hơn nên hồi phục chậm và dễ tạo sẹo nếu peel quá sâu."
   },
   {
     "id": "spot_5",
-    "chapter": "3",
-    "imageFile": "img_006.jpg",
-    "originalFigureCode": "Hình tr.105",
-    "pageRef": "tr.105",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.105) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "96 Sách giáo khoa về lột da hóa học | Nếu không có vùng Grenz ở giữa, lớp biểu bì sẽ trở nên \"quá lớn\" so với lớp hạ bì bên dưới, và các nếp nhăn xuất hiện – giống như quần áo rộng",
+    "chapter": "5",
+    "imageFile": "img_013.jpg",
+    "originalFigureCode": "Ch.5",
+    "clinicalStem": "Ảnh mu bàn tay với nhiều dát dày sừng ánh sáng và đồi mồi phẳng.",
+    "question": "Vai trò chính của peel TCA nồng độ trung bình hoặc phối hợp điều trị trên tổn thương dày sừng ánh sáng?",
+    "morphologicalClues": "Tổn thương tăng sừng và sắc tố rải rác do tiếp xúc nắng mạn tính.",
     "options": [
-      "Biến chứng cấp tính đặc trưng thuộc nhóm Phân loại & Nguyên lý",
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề TCA Trung bình (Unideep®) & Resorcinol / Dung dịch Jessner",
-      "Minh họa thực hành thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm — Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần",
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Chỉ định & Kỹ thuật Phenol"
+      "Loại bỏ lớp biểu bì tổn thương quang hóa và kích thích tái tạo tế bào lành",
+      "Thay thế hoàn toàn sinh thiết u ác tính",
+      "Làm tăng độ dày lớp sừng bệnh lý",
+      "Điều trị nhiễm khuẩn tụ cầu cấp tính"
     ],
-    "correctIndex": 2,
-    "explanation": "Hình ảnh thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm (tr.105). Điểm cốt lõi: Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ.",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm AHA & Easy Phytic là gì?",
-    "followUpAnswer": "Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ."
+    "correctIndex": 0,
+    "explanation": "Peel trung bình (như TCA) có thể làm bong và tái tạo vùng da tổn thương ánh sáng/dày sừng ánh sáng."
   },
   {
     "id": "spot_6",
-    "chapter": "3",
-    "imageFile": "img_007.jpg",
-    "originalFigureCode": "Hình tr.109",
-    "pageRef": "tr.109",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.109) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "Tăng sắc tố sau viêm sau tai nạn giao thông (xem Chương 5). | Tàn nhang. | Việc bóc tách lớp đáy có thể làm mờ các vết tàn nhang, đôi khi... Chỉ tạm thời. Việc bóc tách vùng Grenz ",
+    "chapter": "5",
+    "imageFile": "img_014.jpg",
+    "originalFigureCode": "Ch.5",
+    "clinicalStem": "Vùng da ngực trên (décolleté) xuất hiện hồng ban đều sau thủ thuật lột da.",
+    "question": "Khuyến cáo nào giúp giảm nguy cơ rối loạn sắc tố và sẹo khi peel vùng ngực trên?",
+    "morphologicalClues": "Da vùng ngực mỏng, phơi nắng nhiều và dễ để lại hồng ban kéo dài.",
     "options": [
-      "Minh họa thực hành thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm — Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần",
-      "Biến chứng cấp tính đặc trưng thuộc nhóm Chuẩn bị & Hậu peel",
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Chỉ định & Kỹ thuật Phenol",
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Định nghĩa, Phân loại & Các Biến số của Peel Da Hóa học"
+      "Đắp băng kín bằng cồn 90° trong 48 giờ",
+      "Dùng phenol nồng độ cao bôi dày nhiều lớp",
+      "Không cần chống nắng sau thủ thuật",
+      "Giới hạn ở độ sâu nông–trung bình nhẹ, chống nắng nghiêm ngặt và dưỡng ẩm phục hồi"
     ],
-    "correctIndex": 0,
-    "explanation": "Hình ảnh thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm (tr.109). Điểm cốt lõi: Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ.",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm AHA & Easy Phytic là gì?",
-    "followUpAnswer": "Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ."
+    "correctIndex": 3,
+    "explanation": "Vùng ngực trên ít tuyến bã nên cần kiểm soát độ sâu thận trọng và chống nắng chặt chẽ."
   },
   {
     "id": "spot_7",
-    "chapter": "3",
-    "imageFile": "img_008.jpg",
-    "originalFigureCode": "Hình tr.117",
-    "pageRef": "tr.117",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.117) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "108 Sách giáo khoa về lột da hóa học",
+    "chapter": "5",
+    "imageFile": "img_015.jpg",
+    "originalFigureCode": "Ch.5",
+    "clinicalStem": "Vùng bụng được băng kín màng nylon sau khi bôi dung dịch tái tạo điều trị rạn da.",
+    "question": "Việc băng kín (occlusion) sau khi thoa dung dịch peel tạo ra thay đổi dược động học gì?",
+    "morphologicalClues": "Màng nylon bao phủ toàn bộ vùng điều trị để ngăn bay hơi và giữ ẩm.",
     "options": [
-      "Biến chứng cấp tính đặc trưng thuộc nhóm Biến chứng & Phối hợp",
-      "Minh họa thực hành thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm — Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần",
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Phenol & Độc tính",
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Ứng dụng TCA: Lão hóa, Nám, Mụn, Bàn tay, Cổ Ngực & Rạn da"
+      "Làm trung hòa hoàn toàn acid ngay lập tức",
+      "Giảm hoàn toàn nguy cơ kích ứng",
+      "Tăng hydrat hóa lớp sừng và đẩy sâu độ thấm của hoạt chất peel vào da",
+      "Ngăn cản mọi sự hấp thụ qua da"
     ],
-    "correctIndex": 1,
-    "explanation": "Hình ảnh thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm (tr.117). Điểm cốt lõi: Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ.",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm AHA & Easy Phytic là gì?",
-    "followUpAnswer": "Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ."
+    "correctIndex": 2,
+    "explanation": "Occlusion làm tăng nhiệt độ và độ ẩm bề mặt, giúp hoạt chất thấm sâu và mạnh hơn."
   },
   {
     "id": "spot_8",
-    "chapter": "3",
-    "imageFile": "img_009.jpg",
-    "originalFigureCode": "Hình tr.124",
-    "pageRef": "tr.124",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.124) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "Quan sát cấu trúc giải phẫu và dấu hiệu thực hành đặc trưng tại trang 124.",
+    "chapter": "6",
+    "imageFile": "img_036.jpg",
+    "originalFigureCode": "Ch.5/6",
+    "clinicalStem": "Hình ảnh bong vảy và hồng ban vùng ngực trên trong giai đoạn hồi phục sau peel TCA.",
+    "question": "Hướng dẫn chăm sóc quan trọng nhất khi bệnh nhân đang ở giai đoạn bong vảy này?",
+    "morphologicalClues": "Các mảng vảy mỏng đang tự tách khỏi nền da hồng mới tái tạo.",
     "options": [
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học",
-      "Biến chứng cấp tính đặc trưng thuộc nhóm Biến chứng & Phối hợp",
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Phenol & Độc tính",
-      "Minh họa thực hành thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm — Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần"
+      "Rửa mặt bằng cồn sát trùng mỗi giờ",
+      "Tuyệt đối không tự cào/bóc vảy, giữ ẩm phục hồi và chống nắng phổ rộng SPF 50+",
+      "Phơi nắng 30 phút mỗi ngày cho khô vảy",
+      "Cạo sạch vảy bằng dao lam để da nhanh đẹp"
     ],
-    "correctIndex": 3,
-    "explanation": "Hình ảnh thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm (tr.124). Điểm cốt lõi: Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ.",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm AHA & Easy Phytic là gì?",
-    "followUpAnswer": "Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ."
+    "correctIndex": 1,
+    "explanation": "Tự bóc vảy sớm gây sang chấn biểu bì mới, làm tăng nguy cơ nhiễm trùng, PIH và sẹo."
   },
   {
     "id": "spot_9",
-    "chapter": "3",
-    "imageFile": "img_010.jpg",
-    "originalFigureCode": "Hình tr.131",
-    "pageRef": "tr.131",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.131) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "122 Sách giáo khoa về lột da hóa học |",
+    "chapter": "7",
+    "imageFile": "img_021.jpg",
+    "originalFigureCode": "Ch.7/8",
+    "clinicalStem": "Bệnh nhân cao tuổi lão hóa ánh sáng nặng toàn mặt trước khi lập kế hoạch peel sâu bằng phenol.",
+    "question": "Cơ quan nào BẮT BUỘC phải được theo dõi điện tâm đồ (ECG) liên tục khi thực hiện peel phenol toàn mặt?",
+    "morphologicalClues": "Chỉ định peel sâu diện rộng cần đánh giá nguy cơ hấp thụ toàn thân.",
     "options": [
-      "Biến chứng cấp tính đặc trưng thuộc nhóm Chỉ định & Kỹ thuật Phenol",
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Định nghĩa, Phân loại & Các Biến số của Peel Da Hóa học",
-      "Minh họa thực hành thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm — Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần",
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Unideep & Jessner"
+      "Khớp thái dương hàm",
+      "Tuyến tụy ngoại tiết",
+      "Hệ cơ xương chi dưới",
+      "Tim (nguy cơ loạn nhịp tim do độc tính phenol)"
     ],
-    "correctIndex": 2,
-    "explanation": "Hình ảnh thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm (tr.131). Điểm cốt lõi: Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ.",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm AHA & Easy Phytic là gì?",
-    "followUpAnswer": "Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ."
+    "correctIndex": 3,
+    "explanation": "Phenol hấp thụ qua da có thể gây loạn nhịp tim nghiêm trọng; cần bù dịch, chia vùng cách quãng 15–20 phút và theo dõi ECG."
   },
   {
     "id": "spot_10",
-    "chapter": "3",
-    "imageFile": "img_011.jpg",
-    "originalFigureCode": "Hình tr.137",
-    "pageRef": "tr.137",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.137) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "Tình trạng mụn trứng cá hoặc nám da được cải thiện sau buổi điều trị đầu tiên. Thông thường, bệnh nhân có thể được đảm bảo sự hài lòng và nhanh chóng. kết quả. Mặt khác, nếu tình h",
+    "chapter": "8",
+    "imageFile": "img_004.jpg",
+    "originalFigureCode": "Ch.8",
+    "clinicalStem": "Bệnh nhân được dán kín mặt bằng băng dính chống thấm sau peel sâu toàn mặt.",
+    "question": "Mục đích của mặt nạ băng kín chống thấm 24 giờ sau peel phenol cổ điển?",
+    "morphologicalClues": "Các dải băng y tế phủ kín mặt, chừa lỗ mắt, mũi và miệng.",
     "options": [
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Chăm sóc Trước Peel (Pre-peel) và Sau Peel (Post-peel)",
-      "Biến chứng cấp tính đặc trưng thuộc nhóm Chỉ định lâm sàng TCA",
-      "Minh họa thực hành thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm — Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần",
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Phân loại & Nguyên lý"
+      "Giúp bệnh nhân ra ngoài phơi nắng ngay",
+      "Tăng độ thấm sâu, thúc đẩy tái tạo mô tối đa và bảo vệ vùng da đang tiết dịch",
+      "Ngăn cản quá trình lành thương",
+      "Chỉ để cố định xương hàm dưới"
     ],
-    "correctIndex": 2,
-    "explanation": "Hình ảnh thuộc chuyên đề Axit Alpha-Hydroxy (AHA) & Phức hợp Giải phóng chậm (tr.137). Điểm cốt lõi: Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ.",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm AHA & Easy Phytic là gì?",
-    "followUpAnswer": "Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ."
+    "correctIndex": 1,
+    "explanation": "Băng kín sau peel phenol làm tăng hiệu quả phá hủy có kiểm soát và độ sâu tái tạo collagen."
   },
   {
     "id": "spot_11",
-    "chapter": "4",
-    "imageFile": "img_012.jpg",
-    "originalFigureCode": "Hình tr.146",
-    "pageRef": "tr.146",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.146) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "Quan sát cấu trúc giải phẫu và dấu hiệu thực hành đặc trưng tại trang 146.",
+    "chapter": "8",
+    "imageFile": "img_027.jpg",
+    "originalFigureCode": "Ch.8",
+    "clinicalStem": "Mô phỏng tiêm phong bế thần kinh vùng mặt trước thủ thuật peel sâu.",
+    "question": "Lợi ích chính của phong bế thần kinh vùng mặt (V1, V2, V3) trong peel phenol?",
+    "morphologicalClues": "Kim tê đặt gần lỗ ra của các nhánh thần kinh cảm giác mặt.",
     "options": [
-      "Minh họa thực hành thuộc chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học — Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh ",
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Chỉ định & Kỹ thuật Phenol",
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Chăm sóc Trước Peel (Pre-peel) và Sau Peel (Post-peel)",
-      "Biến chứng cấp tính đặc trưng thuộc nhóm Biến chứng & Phối hợp"
+      "Giảm đau hiệu quả mà không làm méo bờ giải phẫu hay pha loãng dung dịch trên da",
+      "Làm mất hoàn toàn màu da thật",
+      "Làm tăng nguy cơ loạn nhịp tim",
+      "Thay thế nhu cầu theo dõi ECG"
     ],
     "correctIndex": 0,
-    "explanation": "Hình ảnh thuộc chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học (tr.146). Điểm cốt lõi: Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh lệch nồng độ thực tế rất lớn (ví dụ 50% m/m chứa tới 63,3 g TCA/100 ml).",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm TCA & Pha chế là gì?",
-    "followUpAnswer": "Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh lệch nồng độ thực tế rất lớn (ví dụ 50% m/m chứa tới 63,3 g TCA/100 ml)."
+    "explanation": "Phong bế dây V giúp kiểm soát cảm giác bỏng rát mạnh của peel phenol với lượng thuốc tê tối thiểu."
   },
   {
     "id": "spot_12",
-    "chapter": "4",
-    "imageFile": "img_013.jpg",
-    "originalFigureCode": "Hình tr.149",
-    "pageRef": "tr.149",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.149) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "140 Sách giáo khoa về lột da hóa học | AB",
+    "chapter": "9",
+    "imageFile": "img_040.jpg",
+    "originalFigureCode": "Ch.8/9",
+    "clinicalStem": "Bệnh nhân sưng nề và phủ lớp bột màu vàng (bismuth subgallate — BSG) sau peel sâu bằng phenol.",
+    "question": "Tác dụng lâm sàng của bột bismuth subgallate (BSG) phủ trên vùng da sau peel sâu?",
+    "morphologicalClues": "Lớp vảy bột vàng đặc trưng phủ kín mặt giai đoạn đầu sau mở băng.",
     "options": [
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Unideep & Jessner",
-      "Minh họa thực hành thuộc chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học — Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh ",
-      "Biến chứng cấp tính đặc trưng thuộc nhóm AHA & Easy Phytic",
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Xử trí Biến chứng Peel Da & Phối hợp Kỹ thuật Thẩm mỹ"
-    ],
-    "correctIndex": 1,
-    "explanation": "Hình ảnh thuộc chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học (tr.149). Điểm cốt lõi: Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh lệch nồng độ thực tế rất lớn (ví dụ 50% m/m chứa tới 63,3 g TCA/100 ml).",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm TCA & Pha chế là gì?",
-    "followUpAnswer": "Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh lệch nồng độ thực tế rất lớn (ví dụ 50% m/m chứa tới 63,3 g TCA/100 ml)."
-  },
-  {
-    "id": "spot_13",
-    "chapter": "4",
-    "imageFile": "img_014.jpg",
-    "originalFigureCode": "Hình tr.153",
-    "pageRef": "tr.153",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.153) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "144 Sách giáo khoa về lột da hóa học | Quy trình chăm sóc hàng ngày như sau: từ ngày 1 đến ngày 6, sử dụng Renutriv ACE Lipoic Complex®; vào ngày 6 và 7, sử dụng Vaseline® trắng vô",
-    "options": [
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề AHA & Easy Phytic",
-      "Biến chứng cấp tính đặc trưng thuộc nhóm Chuẩn bị & Hậu peel",
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Xử trí Biến chứng Peel Da & Phối hợp Kỹ thuật Thẩm mỹ",
-      "Minh họa thực hành thuộc chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học — Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh "
-    ],
-    "correctIndex": 3,
-    "explanation": "Hình ảnh thuộc chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học (tr.153). Điểm cốt lõi: Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh lệch nồng độ thực tế rất lớn (ví dụ 50% m/m chứa tới 63,3 g TCA/100 ml).",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm TCA & Pha chế là gì?",
-    "followUpAnswer": "Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh lệch nồng độ thực tế rất lớn (ví dụ 50% m/m chứa tới 63,3 g TCA/100 ml)."
-  },
-  {
-    "id": "spot_14",
-    "chapter": "4",
-    "imageFile": "img_015.jpg",
-    "originalFigureCode": "Hình tr.164",
-    "pageRef": "tr.164",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.164) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "155 Vết rạn da và sẹo: mài da và tẩy tế bào chết",
-    "options": [
-      "Minh họa thực hành thuộc chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học — Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh ",
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề Chỉ định & Kỹ thuật Phenol",
-      "Biến chứng cấp tính đặc trưng thuộc nhóm Phenol & Độc tính",
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề TCA Trung bình (Unideep®) & Resorcinol / Dung dịch Jessner"
+      "Tạo màng bảo vệ kháng khuẩn, thấm hút dịch tiết và hỗ trợ lành thương êm dịu",
+      "Làm sâu thêm vết bỏng hóa chất",
+      "Gây tăng sắc tố vĩnh viễn",
+      "Thay thế kem chống nắng lâu dài"
     ],
     "correctIndex": 0,
-    "explanation": "Hình ảnh thuộc chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học (tr.164). Điểm cốt lõi: Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh lệch nồng độ thực tế rất lớn (ví dụ 50% m/m chứa tới 63,3 g TCA/100 ml).",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm TCA & Pha chế là gì?",
-    "followUpAnswer": "Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh lệch nồng độ thực tế rất lớn (ví dụ 50% m/m chứa tới 63,3 g TCA/100 ml)."
-  },
-  {
-    "id": "spot_15",
-    "chapter": "4",
-    "imageFile": "img_016.jpg",
-    "originalFigureCode": "Hình tr.167",
-    "pageRef": "tr.167",
-    "clinicalStem": "Quan sát hình ảnh lâm sàng/sơ đồ kỹ thuật được trích xuất từ phần thực hành (tr.167) để đánh giá nhận định chuyên môn.",
-    "question": "Hình ảnh trên minh họa trực tiếp cho nội dung chuyên đề trọng tâm nào sau đây?",
-    "morphologicalClues": "158 Sách giáo khoa về lột da hóa học",
-    "options": [
-      "Minh họa kỹ thuật đặc hiệu cho chuyên đề Chỉ định, Gây tê, Băng kín & Peel Mí mắt – Môi bằng Phenol",
-      "Minh họa thực hành thuộc chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học — Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh ",
-      "Tiêu chuẩn chống chỉ định tuyệt đối trong chuyên đề AHA & Easy Phytic",
-      "Biến chứng cấp tính đặc trưng thuộc nhóm Phân loại & Nguyên lý"
-    ],
-    "correctIndex": 1,
-    "explanation": "Hình ảnh thuộc chuyên đề Axit Trichloroacetic (TCA): Công thức Pha chế & Mô học (tr.167). Điểm cốt lõi: Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh lệch nồng độ thực tế rất lớn (ví dụ 50% m/m chứa tới 63,3 g TCA/100 ml).",
-    "followUpQuestion": "Nguyên tắc an toàn và thẩm mỹ cốt lõi cần ghi nhớ khi xử trí tình huống thuộc nhóm TCA & Pha chế là gì?",
-    "followUpAnswer": "Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh lệch nồng độ thực tế rất lớn (ví dụ 50% m/m chứa tới 63,3 g TCA/100 ml)."
+    "explanation": "BSG có đặc tính sát khuẩn nhẹ, se dịch và tạo lớp màng khô bảo vệ lớp biểu bì đang tái tạo."
   }
 ];
