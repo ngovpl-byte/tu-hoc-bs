@@ -18,6 +18,7 @@ const { createPublicRouter } = require('./routes/public');
 const { createAuthRouter } = require('./routes/auth');
 const { createAdminRouter } = require('./routes/admin');
 const { createPaymentsRouter } = require('./routes/payments');
+const { createTtsRouter } = require('./routes/tts');
 
 async function createApp() {
   const db = await initDb();
@@ -132,6 +133,7 @@ async function createApp() {
     }
   });
 
+  app.use('/api/tts', createTtsRouter());
   app.use('/api', createPaymentsRouter());
   app.use('/', createPublicRouter());
   app.use('/auth', createAuthRouter());

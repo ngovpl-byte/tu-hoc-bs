@@ -568,4 +568,17 @@
   } else {
     applyTrackList(getStaticFallbackTracks());
   }
+
+  // Tự động nạp Thanh Đọc Sách AI khi mở app học toàn màn hình
+  try {
+    if (window.self === window.top && !document.getElementById('bookTtsDock') && !window.__THBS_TTS_MOUNTED__) {
+      var ttsSrc = musicBase.replace(/music\/?$/i, 'js/book-tts-reader.js?v=1');
+      if (!document.querySelector('script[src*="book-tts-reader.js"]')) {
+        var s = document.createElement('script');
+        s.src = ttsSrc;
+        s.defer = true;
+        (document.head || document.body || document.documentElement).appendChild(s);
+      }
+    }
+  } catch (e) {}
 })();

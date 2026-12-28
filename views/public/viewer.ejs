@@ -185,6 +185,7 @@
       </div>
     <% } %>
 
+    <div id="bookTtsDock"></div>
     <div class="viewer-frame-wrap">
       <iframe src="<%= app.launchUrl %>" class="viewer-frame" title="<%= app.title %>" allowfullscreen></iframe>
     </div>
@@ -246,4 +247,5 @@
 <div class="asps-container wrapper-wide" style="margin-bottom:28px;"><div id="focusMusicDock"></div></div>
 <script src="<%= assetBase %>music/playlist.js?v=6" defer></script>
 <script src="<%= assetBase %>js/focus-music-player.js?v=6" defer></script>
+<script src="<%= assetBase %>js/book-tts-reader.js?v=1" defer></script>
 <%- include('../partials/footer') %>
