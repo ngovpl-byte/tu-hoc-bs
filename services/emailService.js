@@ -16,6 +16,14 @@ function escHtml(s) {
     .replace(/"/g, '&quot;');
 }
 
+function formatFromHeader(smtpFrom, smtpUser) {
+  const from = String(smtpFrom || '').trim();
+  const user = String(smtpUser || '').trim();
+  if (from.includes('@')) return from;
+  if (from) return `"${from.replace(/"/g, '')}" <${user}>`;
+  return `"Tự học BS" <${user}>`;
+}
+
 async function resolveBonusDriveUrl(db, appSlug, payCfg) {
   const cfg = payCfg || (db ? await getPaymentConfig(db) : {});
   const slug = String(appSlug || '').trim();
@@ -117,7 +125,7 @@ async function sendOrderThankYouEmail(db, order, baseUrl) {
     }
   });
 
-  const from = payCfg.smtpFrom || `Tự học BS <${payCfg.smtpUser}>`;
+  const from = formatFromHeader(payCfg.smtpFrom, payCfg.smtpUser);
   await transporter.sendMail({ from, to, subject, text, html });
 
   if (db && order.id) {
@@ -164,7 +172,7 @@ async function sendTestEmail(db, toEmail, baseUrl) {
     }
   });
 
-  const from = payCfg.smtpFrom || `Tự học BS <${payCfg.smtpUser}>`;
+  const from = formatFromHeader(payCfg.smtpFrom, payCfg.smtpUser);
   await transporter.sendMail({ from, to: cleanTo, subject, text, html });
   return { sent: true, to: cleanTo, driveUrl };
 }

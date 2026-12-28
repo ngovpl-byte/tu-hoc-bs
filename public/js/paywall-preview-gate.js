@@ -55,7 +55,7 @@
     return sliced;
   }
 
-  ['CASE_QUIZ_DATA', 'BOOK_CHAPTERS', 'SLIDES_DATA', 'MCQ_DATA', 'IMAGE_QUIZ_DATA', 'ESSAY_DATA', 'GLOSSARY_DATA'].forEach(function (key) {
+  ['CASE_QUIZ_DATA', 'BOOK_CHAPTERS', 'SLIDES_DATA', 'MCQ_DATA', 'IMAGE_QUIZ_DATA', 'ESSAY_DATA', 'GLOSSARY_DATA', 'CLINICAL_SIM_DATA', 'SIM_CASES'].forEach(function (key) {
     if (key in window) return;
     var internalVal;
     try {
@@ -120,10 +120,11 @@
     var botDeepAll = cfg.telegramBotUsername
       ? 'https://t.me/' + encodeURIComponent(cfg.telegramBotUsername) + '?start=buy_all'
       : '';
+    var appCountLabel = cfg.totalAppsCount ? (cfg.totalAppsCount + ' App') : 'tất cả App';
     var tgPaneHtml = cfg.telegramBotUsername
       ? '<p style="font-size:13px;color:#334155;margin:0 0 12px;">Mua mã trực tiếp qua Bot Telegram tự động — nhận mã mở khóa ngay sau khi thanh toán:</p>' +
         '<a href="' + botDeepApp + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0088cc;margin-bottom:8px;">🤖 Mua App này qua Bot (' + cfg.priceFormatted + ') ↗</a>' +
-        '<a href="' + botDeepAll + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0f4c81;">💎 Mua Combo 71 App qua Bot (' + cfg.comboPriceFormatted + ') ↗</a>'
+        '<a href="' + botDeepAll + '" target="_blank" rel="noopener" class="thbs-primary-btn" style="display:block;text-align:center;text-decoration:none;background:#0f4c81;">💎 Mua Combo ' + appCountLabel + ' qua Bot (' + cfg.comboPriceFormatted + ') ↗</a>'
       : '<p style="font-size:13px;color:#475569;">Bot Telegram chưa được kích hoạt bởi quản trị viên. Vui lòng dùng tab <b>VietQR</b> hoặc vào trang <a href="/mua-sach-dich" target="_blank">Mua sách dịch</a>.</p>';
 
     backdrop.innerHTML =
@@ -139,7 +140,7 @@
       '  <div id="thbs-pane-qr">' +
       '    <div class="thbs-plan-row">' +
       '      <button type="button" class="thbs-plan-btn active" data-plan="single"><strong>App này</strong><br><span style="color:#0d7377;font-weight:700;">' + cfg.priceFormatted + '</span></button>' +
-      '      <button type="button" class="thbs-plan-btn" data-plan="combo"><strong>💎 Combo Toàn bộ 71 App</strong><br><span style="color:#6d28d9;font-weight:700;">' + cfg.comboPriceFormatted + '</span></button>' +
+      '      <button type="button" class="thbs-plan-btn" data-plan="combo"><strong>💎 Combo Toàn bộ ' + appCountLabel + '</strong><br><span style="color:#6d28d9;font-weight:700;">' + cfg.comboPriceFormatted + '</span></button>' +
       '    </div>' +
       '    <div style="background:#ecfdf5;border:1px solid #86efac;color:#166534;font-size:12px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎁 <strong>Mua App Tặng Sách Dịch:</strong> Nhập Email để nhận thư cảm ơn, mã mở khóa &amp; link tải Sách dịch Google Drive ngay sau khi chuyển khoản!</div>' +
       '    <input type="email" id="thbsModalContact" class="thbs-input" placeholder="Email nhận mã & link tải sách dịch Google Drive">' +

@@ -75,6 +75,15 @@ function escHtml(s) {
     .replace(/>/g, '&gt;');
 }
 
+async function getPublishedAppCount(db) {
+  try {
+    const row = await db.prepare('SELECT COUNT(*) AS cnt FROM apps WHERE is_published = 1').get();
+    return Number(row && row.cnt ? row.cnt : 0);
+  } catch (e) {
+    return 0;
+  }
+}
+
 async function createOrderRecord(db, { appSlug, customerContact = '', telegramChatId = '', paidImmediately = false, paymentRef = '' }) {
   const cfg = await getPaymentConfig(db);
   const slug = String(appSlug || '').trim();
@@ -82,7 +91,8 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
   let amountVnd = 0;
 
   if (slug === '*' || slug === 'all') {
-    appTitle = 'Combo Mở khóa Toàn bộ 71 Ứng dụng';
+    const appCount = await getPublishedAppCount(db);
+    appTitle = `Combo Mở khóa Toàn bộ ${appCount ? `${appCount} ` : ''}Ứng dụng`;
     amountVnd = cfg.comboPriceVnd || 199000;
   } else {
     const app = await db.prepare('SELECT * FROM apps WHERE slug = ? AND is_published = 1').get(slug);
@@ -205,8 +215,9 @@ async function notifyAdminPendingOrder(db, cfg, orderInfo, chatId, username, sou
   });
 }
 
-async function sendMainMenu(token, chatId, cfg, baseUrl) {
+async function sendMainMenu(token, chatId, cfg, baseUrl, appCount = 0) {
   const cleanBase = (baseUrl || getBaseUrl(null)).replace(/\/+$/, '');
+  const countLabel = appCount ? `${appCount} App` : 'Tất cả App';
   const text =
     `📘 <b>Tự học BS — Bot Mua Mã Mở Khóa</b>\n\n` +
     `Các ứng dụng trên web cho phép học thử <b>${cfg.freePreviewPercent}% đầu miễn phí</b>.\n` +
@@ -215,8 +226,8 @@ async function sendMainMenu(token, chatId, cfg, baseUrl) {
   return sendMessage(token, chatId, text, {
     reply_markup: {
       inline_keyboard: [
-        [{ text: '📚 Chọn theo 15 Chuyên ngành', callback_data: 'menu:specialties' }],
-        [{ text: `💎 Combo Toàn bộ 71 App (${formatVnd(cfg.comboPriceVnd)})`, callback_data: 'buy:*' }],
+        [{ text: '📚 Chọn theo 16 Chuyên ngành', callback_data: 'menu:specialties' }],
+        [{ text: `💎 Combo Toàn bộ ${countLabel} (${formatVnd(cfg.comboPriceVnd)})`, callback_data: 'buy:*' }],
         [{ text: '🔑 Đơn hàng & Mã của tôi', callback_data: 'menu:orders' }],
         [{ text: '🌐 Mở Web Tự học BS', url: cleanBase }]
       ]
@@ -286,7 +297,8 @@ async function handleTelegramUpdate(db, update, baseUrl) {
     await callTelegramApi(token, 'answerCallbackQuery', { callback_query_id: cq.id });
 
     if (data === 'menu:home') {
-      await sendMainMenu(token, chatId, cfg, cleanBase);
+      const appCount = await getPublishedAppCount(db);
+      await sendMainMenu(token, chatId, cfg, cleanBase, appCount);
       return { handled: true };
     }
 
@@ -308,7 +320,10 @@ async function handleTelegramUpdate(db, update, baseUrl) {
     }
 
     if (data.startsWith('cat:')) {
-      const catSlug = data.slice(4);
+      const rawCat = data.slice(4);
+      const colonIdx = rawCat.lastIndexOf(':');
+      const catSlug = colonIdx > 0 ? rawCat.slice(0, colonIdx) : rawCat;
+      const page = colonIdx > 0 ? Math.max(0, parseInt(rawCat.slice(colonIdx + 1), 10) || 0) : 0;
       const cat = await db.prepare('SELECT * FROM categories WHERE slug = ?').get(catSlug);
       if (!cat) {
         await sendMessage(token, chatId, 'Không tìm thấy chuyên ngành.');
@@ -317,12 +332,28 @@ async function handleTelegramUpdate(db, update, baseUrl) {
       const apps = await db.prepare(
         'SELECT slug, short_title, title, price_vnd FROM apps WHERE category_id = ? AND is_published = 1 ORDER BY sort_order ASC, id ASC'
       ).all(cat.id);
-      const keyboard = apps.slice(0, 20).map((a) => [{
+      const pageSize = 12;
+      const totalPages = Math.max(1, Math.ceil(apps.length / pageSize));
+      const safePage = Math.min(page, totalPages - 1);
+      const slice = apps.slice(safePage * pageSize, (safePage + 1) * pageSize);
+
+      const keyboard = slice.map((a) => [{
         text: `🔓 ${a.short_title || a.title} (${formatVnd(getEffectiveAppPrice(a, cfg))})`,
         callback_data: `buy:${a.slug}`
       }]);
+      if (totalPages > 1) {
+        const navRow = [];
+        if (safePage > 0) {
+          navRow.push({ text: '⬅️ Trang trước', callback_data: `cat:${catSlug}:${safePage - 1}` });
+        }
+        if (safePage < totalPages - 1) {
+          navRow.push({ text: 'Trang sau ➡️', callback_data: `cat:${catSlug}:${safePage + 1}` });
+        }
+        if (navRow.length) keyboard.push(navRow);
+      }
       keyboard.push([{ text: '⬅️ Chọn chuyên ngành khác', callback_data: 'menu:specialties' }]);
-      await sendMessage(token, chatId, `📂 <b>${escHtml(cat.name)}</b> — Chọn ứng dụng:`, {
+      const pageInfo = totalPages > 1 ? ` (Trang ${safePage + 1}/${totalPages})` : '';
+      await sendMessage(token, chatId, `📂 <b>${escHtml(cat.name)}</b>${pageInfo} — Chọn ứng dụng:`, {
         reply_markup: { inline_keyboard: keyboard }
       });
       return { handled: true };
@@ -425,12 +456,14 @@ async function handleTelegramUpdate(db, update, baseUrl) {
         await sendOrderPaymentPrompt(db, token, chatId, username, target === 'all' ? '*' : target, cleanBase, cfg);
         return { handled: true };
       }
-      await sendMainMenu(token, chatId, cfg, cleanBase);
+      const appCount = await getPublishedAppCount(db);
+      await sendMainMenu(token, chatId, cfg, cleanBase, appCount);
       return { handled: true };
     }
 
     if (text === '/menu') {
-      await sendMainMenu(token, chatId, cfg, cleanBase);
+      const appCount = await getPublishedAppCount(db);
+      await sendMainMenu(token, chatId, cfg, cleanBase, appCount);
       return { handled: true };
     }
 
@@ -529,7 +562,8 @@ async function handleTelegramUpdate(db, update, baseUrl) {
       }
     }
 
-    await sendMainMenu(token, chatId, cfg, cleanBase);
+    const appCount = await getPublishedAppCount(db);
+    await sendMainMenu(token, chatId, cfg, cleanBase, appCount);
     return { handled: true };
   }
 

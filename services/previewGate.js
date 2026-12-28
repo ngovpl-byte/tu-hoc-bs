@@ -14,11 +14,19 @@ const {
 const MAX_CACHE_ENTRIES = 150;
 const gatedCache = new Map();
 
-const TOTAL_CHAPTERS_BY_SLUG = {
-  bolognia: 160,
-  rook: 160,
-  harrison: 474
+const CHAPTER_GATE_CONFIG = {
+  bolognia: { total: 160, zeroIndexed: true },
+  rook: { total: 160, zeroIndexed: false },
+  harrison: { total: 474, zeroIndexed: false }
 };
+
+function isChapterLocked(slug, chNum, ratio) {
+  const cfg = CHAPTER_GATE_CONFIG[slug];
+  if (!cfg) return { locked: false, limit: 0, total: 0 };
+  const limit = Math.max(1, Math.ceil(cfg.total * ratio));
+  const locked = cfg.zeroIndexed ? (chNum >= limit) : (chNum > limit);
+  return { locked, limit, total: cfg.total };
+}
 
 function cacheGet(key) {
   if (!gatedCache.has(key)) return null;
@@ -159,13 +167,12 @@ function gateStudySuiteJs(code, ratio, percent) {
 async function gateJsonData(slug, relPath, rawText, ratio, percent, appsRoot) {
   const cleanRel = String(relPath || '').replace(/\\/g, '/');
 
-  if (TOTAL_CHAPTERS_BY_SLUG[slug]) {
-    const m = cleanRel.match(/^\/(?:lessons|imgp)\/c(\d+)\.json$/i);
+  if (CHAPTER_GATE_CONFIG[slug]) {
+    const m = cleanRel.match(/^\/(?:lessons|imgp|figs)\/c(\d+)\.json$/i);
     if (m) {
       const ch = parseInt(m[1], 10);
-      const total = TOTAL_CHAPTERS_BY_SLUG[slug];
-      const limit = Math.max(1, Math.ceil(total * ratio));
-      if (ch >= limit) {
+      const { locked, limit, total } = isChapterLocked(slug, ch, ratio);
+      if (locked) {
         return {
           status: 402,
           body: JSON.stringify({
@@ -299,6 +306,11 @@ function createPreviewGateMiddleware(db, appsRoot) {
 
         const priceVnd = getEffectiveAppPrice(appRow, payCfg);
         const comboPriceVnd = payCfg.comboPriceVnd || 199000;
+        let totalAppsCount = 0;
+        try {
+          const cntRow = await db.prepare('SELECT COUNT(*) AS cnt FROM apps WHERE is_published = 1').get();
+          totalAppsCount = Number(cntRow && cntRow.cnt ? cntRow.cnt : 0);
+        } catch (e) { /* ignore */ }
         const previewConfig = {
           slug,
           title: appRow.title,
@@ -308,6 +320,7 @@ function createPreviewGateMiddleware(db, appsRoot) {
           priceFormatted: formatVnd(priceVnd),
           comboPriceVnd,
           comboPriceFormatted: formatVnd(comboPriceVnd),
+          totalAppsCount,
           telegramBotUsername: payCfg.telegramBotUsername || '',
           unlockPageUrl: `/hoc/${encodeURIComponent(slug)}`
         };
@@ -329,6 +342,17 @@ function createPreviewGateMiddleware(db, appsRoot) {
         res.setHeader('Cache-Control', 'no-store');
         res.setHeader('Content-Type', 'application/javascript; charset=utf-8');
         return res.send(gatedJs);
+      }
+
+      if (CHAPTER_GATE_CONFIG[slug] && /^\/text\/c(\d+)\.txt$/i.test(relPath)) {
+        const tm = relPath.match(/^\/text\/c(\d+)\.txt$/i);
+        const ch = parseInt(tm[1], 10);
+        const { locked, limit, total } = isChapterLocked(slug, ch, ratio);
+        if (locked) {
+          res.setHeader('Cache-Control', 'no-store');
+          res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+          return res.status(402).send(`Nội dung này thuộc phần trả phí sau ${percent}% học thử miễn phí (${limit}/${total} chương đầu).`);
+        }
       }
 
       if (/\.json$/i.test(relPath)) {

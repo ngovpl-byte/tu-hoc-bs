@@ -91,7 +91,9 @@ function assetProxy(prefix) {
         }
 
         const cl = r.headers.get('content-length');
-        if (cl) res.setHeader('content-length', cl);
+        if (cl && !r.headers.get('content-encoding')) {
+          res.setHeader('content-length', cl);
+        }
         Readable.fromWeb(r.body).on('error', () => res.destroy()).pipe(res);
         return;
       } catch (e) {
