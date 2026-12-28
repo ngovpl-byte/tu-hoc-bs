@@ -96,6 +96,8 @@ async function run() {
   const server = await new Promise((resolve) => {
     const s = app.listen(PORT, '127.0.0.1', () => resolve(s));
   });
+  server.keepAliveTimeout = 60000;
+  server.headersTimeout = 65000;
 
   try {
     console.log('1. Kiểm tra /health...');
