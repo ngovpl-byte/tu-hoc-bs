@@ -604,6 +604,22 @@ async function run() {
       assert.ok(head.includes('window.BOOK_CHAPTERS'), `${dirName}/data/book_content.js phải dùng window.BOOK_CHAPTERS`);
     }
 
+    console.log('13. Kiểm tra API Giọng đọc VieNeu Nano (11 giọng) & Thanh đọc sách trong Viewer...');
+    const ttsVoicesRes = await req(null, '/api/tts/voices');
+    assert.strictEqual(ttsVoicesRes.status, 200);
+    const ttsVoicesJson = await ttsVoicesRes.json();
+    assert.strictEqual(ttsVoicesJson.ok, true);
+    assert.strictEqual(ttsVoicesJson.fallbackReady, true, 'Phải có fallbackReady: true');
+    assert.ok(Array.isArray(ttsVoicesJson.nanoVoices) && ttsVoicesJson.nanoVoices.length === 11, 'Phải có đủ 11 giọng VieNeu Nano');
+    assert.strictEqual(ttsVoicesJson.ready, true, 'Model VieNeu Nano phải sẵn sàng trên máy');
+
+    const viewerWithTts = await (await req(null, '/hoc/gia-lap-lam-sang')).text();
+    assert.ok(viewerWithTts.includes('id="bookTtsDock"'), 'Viewer phải có #bookTtsDock');
+    assert.ok(viewerWithTts.includes('book-tts-reader.js?v=2'), 'Viewer phải nhúng book-tts-reader.js?v=2');
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'js', 'book-tts-reader.js')), 'dist-static phải có js/book-tts-reader.js');
+    const staticViewerHtml = fs.readFileSync(path.join(TEST_STATIC, 'hoc', 'goi-sach-zip', 'index.html'), 'utf8');
+    assert.ok(staticViewerHtml.includes('../../js/book-tts-reader.js?v=2'), 'dist-static viewer phải dùng đường dẫn tương đối cho book-tts-reader.js?v=2');
+
     console.log('\n✅ TẤT CẢ KIỂM THỬ TỰ ĐỘNG ĐÃ ĐẠT 100%!');
   } finally {
     server.close();
