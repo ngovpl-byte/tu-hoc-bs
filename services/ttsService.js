@@ -47,7 +47,7 @@ const REQUIRED_MODEL_FILES = [
 
 let daemonProc = null;
 let startPromise = null;
-let remoteCache = { url: '', at: 0 };
+let remoteCache = { url: '', token: '', at: 0 };
 const googleCache = new Map();
 
 function isModelReadyOnDisk() {
@@ -64,25 +64,49 @@ function isModelReadyOnDisk() {
   }
 }
 
-async function getRemoteTtsUrl(db) {
+async function getRemoteTtsConfig(db) {
   const envUrl = String(process.env.TTS_REMOTE_URL || '').trim().replace(/\/+$/, '');
-  if (envUrl) return envUrl;
-  if (process.env.NODE_ENV === 'test' || !db) return '';
-  if (Date.now() - remoteCache.at < 20000) return remoteCache.url;
-  try {
-    const row = await db.prepare("SELECT value FROM settings WHERE key = 'tts_remote_url'").get();
-    const val = row && row.value ? String(row.value).trim().replace(/\/+$/, '') : '';
-    remoteCache = { url: /^https?:\/\//i.test(val) ? val : '', at: Date.now() };
-  } catch (e) {
-    remoteCache = { url: '', at: Date.now() };
+  const envToken = String(process.env.TTS_BRIDGE_TOKEN || '').trim();
+  if (envUrl) return { url: envUrl, token: envToken };
+  if (process.env.NODE_ENV === 'test' || !db) return { url: '', token: envToken };
+  if (Date.now() - remoteCache.at < 20000) {
+    return { url: remoteCache.url, token: remoteCache.token };
   }
-  return remoteCache.url;
+  try {
+    let rawUrl = '';
+    let rawToken = '';
+    if (typeof db.getCachedSettings === 'function') {
+      const settings = await db.getCachedSettings();
+      rawUrl = settings && settings.tts_remote_url ? String(settings.tts_remote_url) : '';
+      rawToken = settings && settings.tts_bridge_token ? String(settings.tts_bridge_token) : '';
+    } else {
+      const rows = await db.prepare("SELECT key, value FROM settings WHERE key IN ('tts_remote_url', 'tts_bridge_token')").all();
+      for (const r of rows || []) {
+        if (r.key === 'tts_remote_url') rawUrl = String(r.value || '');
+        if (r.key === 'tts_bridge_token') rawToken = String(r.value || '');
+      }
+    }
+    const cleanUrl = rawUrl.trim().replace(/\/+$/, '');
+    const cleanToken = rawToken.trim() || envToken;
+    remoteCache = {
+      url: /^https?:\/\//i.test(cleanUrl) ? cleanUrl : '',
+      token: cleanToken,
+      at: Date.now(),
+    };
+  } catch (e) {
+    remoteCache = { url: '', token: envToken, at: Date.now() };
+  }
+  return { url: remoteCache.url, token: remoteCache.token };
 }
 
-async function pingUrl(baseUrl, timeoutMs = 1500) {
+async function pingUrl(baseUrl, timeoutMs = 1500, bridgeToken = '') {
   if (!baseUrl) return null;
   try {
-    const r = await fetch(`${baseUrl}/health`, { signal: AbortSignal.timeout(timeoutMs) });
+    const headers = bridgeToken ? { 'X-TTS-Bridge-Token': bridgeToken } : {};
+    const r = await fetch(`${baseUrl}/health`, {
+      headers,
+      signal: AbortSignal.timeout(timeoutMs),
+    });
     if (!r.ok) return null;
     return await r.json();
   } catch (e) {
@@ -229,9 +253,9 @@ async function getVoicesStatus({ db = null, autostart = false } = {}) {
     } catch (e) {}
   }
 
-  const remoteUrl = await getRemoteTtsUrl(db);
-  if (remoteUrl) {
-    const remoteLive = await pingUrl(remoteUrl, 2500);
+  const remoteCfg = await getRemoteTtsConfig(db);
+  if (remoteCfg.url) {
+    const remoteLive = await pingUrl(remoteCfg.url, 2500, remoteCfg.token);
     if (remoteLive && remoteLive.ok && remoteLive.ready) {
       return { ...remoteLive, mode: 'remote-vieneu', fallbackReady: true };
     }
@@ -256,19 +280,24 @@ async function getVoicesStatus({ db = null, autostart = false } = {}) {
 
 async function triggerDownload() {
   await ensureDaemon();
+  const headers = { 'Content-Type': 'application/json' };
+  const envToken = String(process.env.TTS_BRIDGE_TOKEN || '').trim();
+  if (envToken) headers['X-TTS-Bridge-Token'] = envToken;
   const r = await fetch(`${DAEMON_BASE}/download`, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers,
     body: '{}',
     signal: AbortSignal.timeout(15000),
   });
   return await r.json();
 }
 
-async function forwardSynthesize(baseUrl, payload, timeoutMs = 35000) {
+async function forwardSynthesize(baseUrl, payload, timeoutMs = 35000, bridgeToken = '') {
+  const headers = { 'Content-Type': 'application/json' };
+  if (bridgeToken) headers['X-TTS-Bridge-Token'] = bridgeToken;
   const r = await fetch(`${baseUrl}/synthesize`, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers,
     body: JSON.stringify(payload),
     signal: AbortSignal.timeout(timeoutMs),
   });
@@ -295,20 +324,21 @@ async function synthesizeSpeech({ db = null, text, voice = 'nano:Minh Quân', qu
   const isEnVoice = voice === 'edge:jenny' || voice === 'edge:guy';
 
   // 1. Ưu tiên Python daemon cục bộ nếu máy hiện tại có model VieNeu Nano
+  const envToken = String(process.env.TTS_BRIDGE_TOKEN || '').trim();
   if (isModelReadyOnDisk()) {
     try {
       await ensureDaemon();
-      return await forwardSynthesize(DAEMON_BASE, payload, 45000);
+      return await forwardSynthesize(DAEMON_BASE, payload, 45000, envToken);
     } catch (e) {
       // Thử sang cầu nối hoặc fallback bên dưới
     }
   }
 
   // 2. Nếu đang chạy trên cloud (Render), chuyển tiếp về cầu nối máy tính mở lâu dài
-  const remoteUrl = await getRemoteTtsUrl(db);
-  if (remoteUrl) {
+  const remoteCfg = await getRemoteTtsConfig(db);
+  if (remoteCfg.url) {
     try {
-      return await forwardSynthesize(remoteUrl, payload, 35000);
+      return await forwardSynthesize(remoteCfg.url, payload, 35000, remoteCfg.token);
     } catch (e) {
       // Nếu tunnel tạm ngắt, tự động chuyển sang giọng Việt Node.js bên dưới
     }

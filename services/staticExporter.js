@@ -4,6 +4,17 @@ const fs = require('fs');
 const path = require('path');
 const ejs = require('ejs');
 const { getAppsRoot } = require('./appStorage');
+const { gateStudySuiteJs } = require('./previewGate');
+
+const GATED_DATA_FILES = [
+  'book_content.js',
+  'slides_data.js',
+  'mcq_data.js',
+  'image_quiz_data.js',
+  'essay_data.js',
+  'glossary_data.js',
+  'simulator_data.js',
+];
 
 function copyDirRecursive(srcDir, destDir) {
   if (!fs.existsSync(srcDir)) return 0;
@@ -41,7 +52,8 @@ function buildAppUrl(app, staticPrefix) {
   return `${staticPrefix}apps/${app.slug}/${entry}`;
 }
 
-async function exportStaticSite({ db, outDir } = {}) {
+async function exportStaticSite(opts = {}) {
+  const { db, outDir } = opts;
   const targetOut = path.resolve(outDir || path.join(__dirname, '..', 'dist-static'));
   const viewsDir = path.join(__dirname, '..', 'views', 'public');
   const publicDir = path.join(__dirname, '..', 'public');
@@ -90,7 +102,24 @@ async function exportStaticSite({ db, outDir } = {}) {
     if (app.app_type !== 'external') {
       const srcAppDir = path.join(appsRoot, app.slug);
       if (fs.existsSync(srcAppDir)) {
-        totalFiles += copyDirRecursive(srcAppDir, path.join(targetOut, 'apps', app.slug));
+        const destAppDir = path.join(targetOut, 'apps', app.slug);
+        totalFiles += copyDirRecursive(srcAppDir, destAppDir);
+        if (settings.paywall_enabled === '1' && Number(app.is_paid) === 1 && !(opts && opts.includeFullPaid)) {
+          const percent = Math.max(5, Math.min(90, Number(settings.free_preview_percent || 30) || 30));
+          const ratio = percent / 100;
+          for (const fn of GATED_DATA_FILES) {
+            const dataFile = path.join(destAppDir, 'data', fn);
+            if (fs.existsSync(dataFile)) {
+              try {
+                const rawJs = fs.readFileSync(dataFile, 'utf8');
+                const gatedJs = gateStudySuiteJs(rawJs, ratio, percent);
+                fs.writeFileSync(dataFile, gatedJs, 'utf8');
+              } catch (err) {
+                console.warn(`[StaticExport] Không thể cắt preview ${app.slug}/data/${fn}: ${err.message}`);
+              }
+            }
+          }
+        }
         appsCount += 1;
       }
     } else {

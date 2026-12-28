@@ -117,9 +117,14 @@ function installZipApp(slug, zipFilePath) {
   const rawEntries = zip.getEntries();
 
   const validFiles = [];
+  const seenRel = new Set();
   let totalUncompressed = 0;
 
   for (const entry of rawEntries) {
+    const unixMode = (Number(entry.header && entry.header.attr) >>> 16) & 0o170000;
+    if (unixMode === 0o120000) {
+      throw new Error(`Phát hiện symlink không được phép trong file ZIP: ${entry.entryName}`);
+    }
     if (entry.isDirectory) continue;
     const rawName = String(entry.entryName || '').replace(/\\/g, '/');
     if (!rawName || rawName.includes('\0') || rawName.startsWith('/') || /^[a-zA-Z]:/.test(rawName)) {
@@ -131,6 +136,12 @@ function installZipApp(slug, zipFilePath) {
     }
     const normRel = parts.join('/');
     if (isOsJunk(normRel)) continue;
+
+    const relKey = normRel.toLowerCase();
+    if (seenRel.has(relKey)) {
+      throw new Error(`Phát hiện đường dẫn trùng lặp trong file ZIP: ${normRel}`);
+    }
+    seenRel.add(relKey);
 
     const ext = path.extname(parts[parts.length - 1]).toLowerCase();
     if (BLOCKED_EXTS.has(ext) || (ext && !ALLOWED_EXTS.has(ext))) {

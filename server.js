@@ -2,7 +2,6 @@
 
 require('./db/loadEnv');
 const express = require('express');
-const crypto = require('crypto');
 const session = require('express-session');
 const compression = require('compression');
 const path = require('path');
@@ -10,7 +9,7 @@ const fs = require('fs');
 
 const { initDb } = require('./db/database');
 const SqliteSessionStore = require('./db/sessionStore');
-const { securityHeaders, ensureCsrfToken } = require('./middleware/security');
+const { securityHeaders, ensureCsrfToken, getAppSecret, getSafeBaseUrl } = require('./middleware/security');
 const { getAppsRoot } = require('./services/appStorage');
 const { createPreviewGateMiddleware } = require('./services/previewGate');
 const { assetProxy } = require('./services/assetProxy');
@@ -36,7 +35,7 @@ async function createApp() {
   app.use(express.json({ limit: '1mb' }));
   app.use(express.urlencoded({ extended: true, limit: '2mb' }));
 
-  const sessionSecret = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
+  const sessionSecret = getAppSecret();
   const sessionMiddleware = session({
     store: new SqliteSessionStore(db),
     secret: sessionSecret,
@@ -121,13 +120,7 @@ async function createApp() {
         return next();
       }
 
-      const reqHost = req.get('host');
-      if (reqHost && !/127\.0\.0\.1|localhost/i.test(reqHost)) {
-        const reqProto = String(req.headers['x-forwarded-proto'] || req.protocol || 'https').split(',')[0].trim();
-        res.locals.seoBaseUrl = `${reqProto}://${reqHost}`;
-      } else {
-        res.locals.seoBaseUrl = String(process.env.PUBLIC_BASE_URL || 'https://tu-hoc-bs.onrender.com').replace(/\/+$/, '');
-      }
+      res.locals.seoBaseUrl = getSafeBaseUrl(req);
 
       const settings = await db.getCachedSettings();
       res.locals.settings = settings;

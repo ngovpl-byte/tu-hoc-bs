@@ -1,6 +1,7 @@
 'use strict';
 
 const express = require('express');
+const crypto = require('crypto');
 const bcrypt = require('bcryptjs');
 const { getDb } = require('../db/database');
 const {
@@ -33,7 +34,7 @@ function createAuthRouter() {
       const password = String(req.body.password || '');
 
       const user = await db.prepare('SELECT * FROM users WHERE username = ?').get(username);
-      if (!user || !bcrypt.compareSync(password, user.password_hash)) {
+      if (!user || !(await bcrypt.compare(password, user.password_hash))) {
         recordFailedLogin(req);
         return res.status(401).render('auth/login', {
           error: 'Tên đăng nhập hoặc mật khẩu không đúng.'
@@ -41,14 +42,18 @@ function createAuthRouter() {
       }
 
       clearFailedLogin(req);
-      req.session.user = {
-        id: user.id,
-        username: user.username,
-        display_name: user.display_name
-      };
-      req.session.save((err) => {
-        if (err) return next(err);
-        res.redirect('/admin');
+      req.session.regenerate((regenErr) => {
+        if (regenErr) return next(regenErr);
+        req.session.user = {
+          id: user.id,
+          username: user.username,
+          display_name: user.display_name
+        };
+        req.session.csrfToken = crypto.randomBytes(24).toString('hex');
+        req.session.save((err) => {
+          if (err) return next(err);
+          res.redirect('/admin');
+        });
       });
     } catch (err) {
       next(err);

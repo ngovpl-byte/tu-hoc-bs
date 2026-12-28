@@ -2,6 +2,7 @@
 
 const express = require('express');
 const { getDb } = require('../db/database');
+const { getSafeBaseUrl } = require('../middleware/security');
 const { buildAppUrl, parseHighlights } = require('../services/staticExporter');
 const {
   getPaymentConfig,
@@ -50,12 +51,7 @@ function createPublicRouter() {
   });
 
   function getSeoBaseUrl(req) {
-    const host = req.get('host');
-    if (host && !/127\.0\.0\.1|localhost/i.test(host)) {
-      const proto = String(req.headers['x-forwarded-proto'] || req.protocol || 'https').split(',')[0].trim();
-      return `${proto}://${host}`;
-    }
-    return String(process.env.PUBLIC_BASE_URL || 'https://tu-hoc-bs.onrender.com').replace(/\/+$/, '');
+    return getSafeBaseUrl(req);
   }
 
   function escXml(s) {
@@ -170,7 +166,11 @@ function createPublicRouter() {
         });
       }
 
-      await db.prepare('UPDATE apps SET view_count = COALESCE(view_count, 0) + 1 WHERE id = ?').run(app.id);
+      if (typeof db.incrementAppView === 'function') {
+        db.incrementAppView(app.id);
+      } else {
+        await db.prepare('UPDATE apps SET view_count = COALESCE(view_count, 0) + 1 WHERE id = ?').run(app.id);
+      }
 
       if (req.query && req.query.key) {
         const qKey = String(req.query.key || '').trim().toUpperCase();
