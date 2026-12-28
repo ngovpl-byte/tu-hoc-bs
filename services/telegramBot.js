@@ -230,7 +230,7 @@ async function sendMainMenu(token, chatId, cfg, baseUrl, appCount = 0) {
   return sendMessage(token, chatId, text, {
     reply_markup: {
       inline_keyboard: [
-        [{ text: '📚 Chọn theo 16 Chuyên ngành', callback_data: 'menu:specialties' }],
+        [{ text: '📚 Chọn theo 8 Chuyên ngành', callback_data: 'menu:specialties' }],
         [{ text: `💎 Combo Toàn bộ ${countLabel} (${formatVnd(cfg.comboPriceVnd)})`, callback_data: 'buy:*' }],
         [{ text: '🔑 Đơn hàng & Mã của tôi', callback_data: 'menu:orders' }],
         [{ text: '🌐 Mở Web Tự học BS', url: cleanBase }]

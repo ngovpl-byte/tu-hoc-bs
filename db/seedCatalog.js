@@ -1,133 +1,67 @@
-'use strict';
-
 const SPECIALTIES = [
   {
-    name: 'Nội khoa',
-    slug: 'noi-khoa',
-    accent: '#0f4c81',
-    hero_subtitle: "Đại giáo trình Nội khoa Harrison 2025 (474 chương) và Case Files Nội khoa thực hành.",
-    description: 'Chẩn đoán và điều trị bệnh lý Nội khoa toàn diện từ nền tảng đến ca bệnh lâm sàng.',
+    name: 'Da liễu Bệnh học',
+    slug: 'da-lieu',
+    accent: '#0d7377',
+    hero_subtitle: 'Các đại giáo trình Bolognia, Rook 2024, Fitzpatrick, ca lâm sàng, soi da dermoscopy, Da liễu Nhi khoa, Móng – Tóc, Nhiễm trùng/STI và Sắc tố da.',
+    description: 'Hệ thống toàn diện từ đại giáo trình kinh điển đến ca lâm sàng, soi da và chuyên đề sâu Da liễu Bệnh học.',
     sort_order: 1
   },
   {
-    name: 'Y học Gia đình',
-    slug: 'y-hoc-gia-dinh',
-    accent: '#0369a1',
-    hero_subtitle: 'Chăm sóc ban đầu, sàng lọc dự phòng USPSTF và quản lý bệnh mạn tính tại phòng khám đa khoa.',
-    description: 'Tình huống lâm sàng Y học Gia đình và chăm sóc sức khỏe ban đầu theo chứng cứ.',
+    name: 'Da liễu Thẩm mỹ & Laser',
+    slug: 'tham-my-noi-khoa',
+    accent: '#6d28d9',
+    hero_subtitle: 'Botulinum Toxin, Chất làm đầy HA, Biến chứng Filler, Laser & Thiết bị năng lượng (EBD), Peel hóa học, Mesotherapy và Tế bào gốc.',
+    description: 'Ứng dụng tự học & giả lập tiêm thẩm mỹ an toàn, laser và chăm sóc da thẩm mỹ dựa trên chứng cứ y khoa.',
     sort_order: 2
   },
   {
-    name: 'Tim mạch & Điện tâm đồ',
-    slug: 'tim-mach',
-    accent: '#0284c7',
-    hero_subtitle: 'Giáo trình Baltazar ECG, 150 ca điện tâm đồ Hampton, 22 ca lâm sàng và 4 công cụ tính ECG.',
-    description: 'Đọc và phân tích điện tâm đồ chuyên sâu từ cơ bản đến rối loạn nhịp và nhồi máu cơ tim.',
+    name: 'Nội khoa, Tim mạch & Gia đình',
+    slug: 'noi-khoa',
+    accent: '#0f4c81',
+    hero_subtitle: "Đại giáo trình Nội khoa Harrison 2025 (474 chương), Baltazar & Hampton ECG (150 ca), Case Files Nội khoa & Y học Gia đình.",
+    description: 'Chẩn đoán và điều trị bệnh lý Nội khoa, Tim mạch ECG và Y học Gia đình toàn diện.',
     sort_order: 3
+  },
+  {
+    name: 'Tiếng Anh Bác sĩ & Điều dưỡng',
+    slug: 'tieng-anh-y-khoa',
+    accent: '#4f46e5',
+    hero_subtitle: '2 Bộ ứng dụng tổng hợp thực chiến (Bác sĩ 10 giáo trình · Điều dưỡng 7 giáo trình), Oxford Medicine/Nursing, UMP HCMC và Từ vựng Y khoa.',
+    description: 'Rèn luyện Tiếng Anh Y khoa thực chiến cho Bác sĩ và Điều dưỡng: từ vựng, hội thoại buồng bệnh, bàn giao ISBAR và OET.',
+    sort_order: 4
   },
   {
     name: 'Cấp cứu & Hồi sức',
     slug: 'cap-cuu-hoi-suc',
     accent: '#b91c1c',
-    hero_subtitle: 'First Aid Cấp cứu 3e, Giả lập Cấp cứu 115 (111 ca) và Thực hành Hồi sinh tim phổi nâng cao ACLS 2025–2026.',
+    hero_subtitle: 'First Aid Cấp cứu 3e, Giả lập Cấp cứu 115 (111 ca), Sổ tay thuốc Hồi sức và ACLS 2025–2026.',
     description: 'Huấn luyện xử trí cấp cứu, hồi sinh tim phổi nâng cao và ra quyết định lâm sàng khẩn cấp.',
-    sort_order: 4
-  },
-  {
-    name: 'Da liễu',
-    slug: 'da-lieu',
-    accent: '#0d7377',
-    hero_subtitle: 'Các đại giáo trình Bolognia, Rook 2024, Fitzpatrick, Board Review Sima Jain cùng bộ ca lâm sàng & giả lập Da liễu.',
-    description: 'Hệ thống toàn diện từ đại giáo trình kinh điển đến ca lâm sàng thực hành chuyên ngành Da liễu.',
     sort_order: 5
   },
   {
-    name: 'Da liễu Nhi khoa',
-    slug: 'da-lieu-nhi-khoa',
-    accent: '#0e7490',
-    hero_subtitle: "Đại giáo trình Da liễu Nhi khoa Harper's 4e (177 chương) và Bệnh lý Móng Nhi khoa (Baran).",
-    description: 'Bệnh lý da, phần phụ da và di truyền da liễu ở trẻ sơ sinh, trẻ nhũ nhi và thiếu nhi.',
+    name: 'Ngoại khoa & Phẫu thuật Tạo hình',
+    slug: 'phau-thuat-tao-hinh',
+    accent: '#be123c',
+    hero_subtitle: 'Trọn bộ 6 tập Phẫu thuật Tạo hình Neligan và Atlas Phẫu thuật Mở sọ (Thieme — Andreas Raabe).',
+    description: 'Nguyên lý phẫu thuật tạo hình, thẩm mỹ, sọ mặt, vú, bàn tay và ngoại thần kinh.',
     sort_order: 6
-  },
-  {
-    name: 'Bệnh lý Móng & Tóc',
-    slug: 'mong-va-toc',
-    accent: '#0f766e',
-    hero_subtitle: 'Bệnh lý móng (Baran, Singal), Phẫu thuật móng (Richert) và Bệnh lý tóc – da đầu (Dawber).',
-    description: 'Chuyên khảo chuyên sâu về bệnh lý móng, kỹ thuật phẫu thuật móng và bệnh lý nang tóc.',
-    sort_order: 7
-  },
-  {
-    name: 'Nhiễm trùng Da & Hoa liễu (STI)',
-    slug: 'nhiem-trung-sti',
-    accent: '#115e59',
-    hero_subtitle: 'Mô phỏng phòng khám STI chuẩn CDC/WHO/BYT, Nhiễm trùng da (Hall) và Da liễu – STD (Sardana).',
-    description: 'Chẩn đoán, xét nghiệm và phác đồ điều trị các bệnh nhiễm trùng da và lây truyền qua đường tình dục.',
-    sort_order: 8
-  },
-  {
-    name: 'Rối loạn Sắc tố Da',
-    slug: 'sac-to-da',
-    accent: '#9a3412',
-    hero_subtitle: 'Tiếp cận toàn diện Tăng sắc tố da (Rigopoulos) và Giảm sắc tố – Bạch biến (Nicolaidou).',
-    description: 'Cơ chế melanin, đèn Wood, soi da, mô bệnh học và phác đồ điều trị rối loạn sắc tố.',
-    sort_order: 9
-  },
-  {
-    name: 'Thẩm mỹ Nội khoa & Da liễu Thẩm mỹ',
-    slug: 'tham-my-noi-khoa',
-    accent: '#6d28d9',
-    hero_subtitle: 'Da liễu thẩm mỹ (Baran), Botulinum Toxin, Chất làm đầy, Biến chứng Filler, Ra quyết định & Da sẫm màu.',
-    description: 'Ứng dụng tự học & giả lập tiêm thẩm mỹ an toàn, chăm sóc da thẩm mỹ dựa trên chứng cứ y khoa.',
-    sort_order: 10
-  },
-  {
-    name: 'Laser & Thiết bị Năng lượng',
-    slug: 'laser-thiet-bi-nang-luong',
-    accent: '#b45309',
-    hero_subtitle: 'Laser Da liễu chuyên sâu và Laser, Ánh sáng & Thiết bị Năng lượng EBD (Elizabeth Tanzi 5e).',
-    description: 'Nguyên lý tương tác laser–mô, lựa chọn bước sóng, thông số điều trị an toàn và phòng ngừa tai biến.',
-    sort_order: 11
-  },
-  {
-    name: 'Nghiên cứu Khoa học & Tế bào gốc',
-    slug: 'nghien-cuu-khoa-hoc',
-    accent: '#2563eb',
-    hero_subtitle: 'Lộ trình 10 tuần làm trọn 1 đề tài nghiên cứu khoa học và Liệu pháp tế bào gốc Da liễu.',
-    description: 'Thiết kế nghiên cứu, cỡ mẫu, thống kê Jamovi, viết IMRaD và y học tái tạo.',
-    sort_order: 12
-  },
-  {
-    name: 'Ngoại Thần kinh',
-    slug: 'ngoai-than-kinh',
-    accent: '#1e3a8a',
-    hero_subtitle: 'Atlas Phẫu thuật Mở sọ (Thieme — Andreas Raabe): tư thế, đường mổ và giải phẫu vi phẫu.',
-    description: 'Kỹ thuật mở sọ, định vị mốc giải phẫu và tiếp cận tổn thương nội sọ an toàn.',
-    sort_order: 13
-  },
-  {
-    name: 'Tiếng Anh Bác sĩ',
-    slug: 'tieng-anh-y-khoa',
-    accent: '#4f46e5',
-    hero_subtitle: 'Tiếng Anh chuyên ngành cho Bác sĩ: Giao tiếp lâm sàng (Gross & Baumgart), Oxford Medicine 1, Từ vựng Y khoa (Peter Collin) và Giáo trình ĐH Y Dược TP.HCM (UMP HCMC).',
-    description: 'Rèn luyện tiếng Anh chuyên ngành, từ vựng lâm sàng, hỏi bệnh sử và trình bày ca bệnh bằng tiếng Anh.',
-    sort_order: 14
   },
   {
     name: 'Giải phẫu học',
     slug: 'giai-phau-hoc',
     accent: '#0f766e',
-    hero_subtitle: 'Atlas Màu Giải phẫu Đầu & Cổ (McMinn) và Giải phẫu Đầu & Cổ Netter 3e (Neil S. Norton).',
-    description: 'Hệ thống hóa giải phẫu định khu, mạch máu – thần kinh sọ não và ứng dụng phẫu thuật – nha khoa.',
-    sort_order: 15
+    hero_subtitle: 'Atlas Netter, Sobotta 16e, McMinn Đầu & Cổ, Fehrenbach và Giải phẫu Biểu cảm Khuôn mặt.',
+    description: 'Atlas giải phẫu người, đầu cổ, thần kinh và giải phẫu bề mặt ứng dụng lâm sàng.',
+    sort_order: 7
   },
   {
-    name: 'Phẫu thuật Tạo hình',
-    slug: 'phau-thuat-tao-hinh',
-    accent: '#be185d',
-    hero_subtitle: 'Trọn bộ 6 Tập kinh điển Plastic Surgery (Peter C. Neligan): Nguyên lý, Thẩm mỹ, Sọ mặt, Chi dưới/Thân mình/Bỏng, Vú và Bàn tay.',
-    description: 'Đại giáo trình Phẫu thuật Tạo hình & Tái tạo (Neligan 3e) — 6 tập chuyên sâu kèm hình ảnh phẫu thuật và ca lâm sàng.',
-    sort_order: 16
+    name: 'Nghiên cứu Khoa học (NCKH)',
+    slug: 'nghien-cuu-khoa-hoc',
+    accent: '#2563eb',
+    hero_subtitle: 'NCKH Academy: Lộ trình 10 tuần làm trọn 1 đề tài nghiên cứu khoa học Y – Dược – Sinh học.',
+    description: 'Thiết kế nghiên cứu, cỡ mẫu, thống kê Jamovi, viết IMRaD và liêm chính học thuật.',
+    sort_order: 8
   }
 ];
 
@@ -219,7 +153,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'harper-da-lieu-nhi',
-    category_slug: 'da-lieu-nhi-khoa',
+    category_slug: 'da-lieu',
     title: "Tự học Da Liễu Nhi Khoa (Harper's 4e)",
     short_title: "Harper's Da liễu Nhi 4e",
     subtitle: "Harper's Textbook of Pediatric Dermatology, 4th ed. — 40 phần · 177 chương",
@@ -308,7 +242,7 @@ const STUDY_APPS = [
   // 3. Bệnh lý Móng & Tóc (5)
   {
     slug: 'benh-ly-mong',
-    category_slug: 'mong-va-toc',
+    category_slug: 'da-lieu',
     title: 'Tự học Bệnh Lý Móng (Baran 3e)',
     short_title: 'Bệnh Lý Móng (Baran 3e)',
     subtitle: "Baran's Textbook of Nail Disorders — Ấn bản 3",
@@ -329,7 +263,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'nail-disorders-singal',
-    category_slug: 'mong-va-toc',
+    category_slug: 'da-lieu',
     title: 'Tự học Bệnh Lý Móng: Tiếp Cận Toàn Diện (Singal)',
     short_title: 'Bệnh Lý Móng (Singal)',
     subtitle: 'Nail Disorders: A Comprehensive Approach — Singal, Neema & Kumar (12 Phần · 38 Chương)',
@@ -350,7 +284,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'phau-thuat-mong-richert',
-    category_slug: 'mong-va-toc',
+    category_slug: 'da-lieu',
     title: 'Tự học Phẫu Thuật Móng (Bertrand Richert)',
     short_title: 'Phẫu Thuật Móng (Richert)',
     subtitle: 'Nail Surgery — Bertrand Richert, Nilton Di Chiacchio & Eckart Haneke (15 Chương)',
@@ -371,7 +305,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'benh-ly-mong-nhi-khoa-baran',
-    category_slug: 'da-lieu-nhi-khoa',
+    category_slug: 'da-lieu',
     title: 'Tự học Bệnh Lý Móng Nhi Khoa (Baran)',
     short_title: 'Móng Nhi Khoa (Baran)',
     subtitle: 'Pediatric Nail Disorders — Robert Baran, Smail Hadj-Rabia & Robert Silverman (21 Chương)',
@@ -392,7 +326,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'benh-ly-toc-da-dau',
-    category_slug: 'mong-va-toc',
+    category_slug: 'da-lieu',
     title: 'Tự học Bệnh Lý Tóc & Da Đầu (Dawber & Van Neste)',
     short_title: 'Tóc & Da Đầu (Dawber)',
     subtitle: 'Hair and Scalp Disorders — Dawber & Van Neste',
@@ -415,7 +349,7 @@ const STUDY_APPS = [
   // 4. Nhiễm trùng Da & Bệnh STI (3)
   {
     slug: 'sti-clinic-pro',
-    category_slug: 'nhiem-trung-sti',
+    category_slug: 'da-lieu',
     title: 'STI Clinic Pro — Mô phỏng Phòng khám Da liễu & Hoa liễu',
     short_title: 'STI Clinic Pro (35 Ca)',
     subtitle: 'Mô phỏng phòng khám STI chuẩn thực chứng CDC 2024, WHO 2026 & Bộ Y tế VN (35 Ca · 10 Hội chứng)',
@@ -436,7 +370,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'nhiem-trung-da',
-    category_slug: 'nhiem-trung-sti',
+    category_slug: 'da-lieu',
     title: 'Tự học Nhiễm Trùng Da (Hall & Hall)',
     short_title: 'Nhiễm Trùng Da (Hall)',
     subtitle: 'Skin Infections: Diagnosis and Treatment — Hall & Hall',
@@ -457,7 +391,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'da-lieu-std-sardana',
-    category_slug: 'nhiem-trung-sti',
+    category_slug: 'da-lieu',
     title: 'Tự học Da liễu & Bệnh lây truyền qua đường tình dục (Sardana)',
     short_title: 'Da liễu & STD (Sardana)',
     subtitle: 'Textbook of Dermatology and Sexually Transmitted Diseases — Kabir Sardana & Pooja Agarwal (2e · 32 Chương)',
@@ -480,7 +414,7 @@ const STUDY_APPS = [
   // 5. Rối loạn Sắc tố Da (2)
   {
     slug: 'tang-sac-to-rigopoulos',
-    category_slug: 'sac-to-da',
+    category_slug: 'da-lieu',
     title: 'Tự học Tăng Sắc Tố Da (Rigopoulos & Katoulis)',
     short_title: 'Tăng Sắc Tố Da (Rigopoulos)',
     subtitle: 'Hyperpigmentation — Dimitris Rigopoulos & Alexander C. Katoulis (4 Phần · 35 Chương)',
@@ -501,7 +435,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'giam-sac-to-nicolaidou',
-    category_slug: 'sac-to-da',
+    category_slug: 'da-lieu',
     title: 'Tự học Giảm Sắc Tố Da (Nicolaidou & Dessinioti)',
     short_title: 'Giảm Sắc Tố Da (Nicolaidou)',
     subtitle: 'Hypopigmentation — Electra Nicolaidou, Clio Dessinioti & Andreas D. Katsambas (25 Chương)',
@@ -566,7 +500,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'baltazar-hampton-ecg',
-    category_slug: 'tim-mach',
+    category_slug: 'noi-khoa',
     title: 'Baltazar & Hampton ECG — Giáo trình Đầy đủ, 150 Ca ECG & Công cụ tính',
     short_title: 'Tự học ECG (Baltazar & Hampton)',
     subtitle: '26 chương + Phụ lục sách gốc Baltazar · 150 ca ECG Hampton · 22 ca lâm sàng',
@@ -652,7 +586,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'laser-da-lieu',
-    category_slug: 'laser-thiet-bi-nang-luong',
+    category_slug: 'tham-my-noi-khoa',
     title: 'Nguyên lý & Lựa chọn Điều trị Laser trong Da liễu (Lee 2020)',
     short_title: 'Laser trong Da liễu (Lee 2020)',
     subtitle: 'Principles and Choice of Laser Treatment in Dermatology · 12 chương · Chú trọng da châu Á',
@@ -782,7 +716,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'case-files-family-medicine',
-    category_slug: 'y-hoc-gia-dinh',
+    category_slug: 'noi-khoa',
     title: 'Case Files: Y học Gia đình (Eugene C. Toy & Donald Briscoe)',
     short_title: 'Case Files Y học Gia đình (Toy)',
     subtitle: 'Case Files Family Medicine 5e — Chăm sóc ban đầu, dự phòng & đa chuyên khoa',
@@ -845,7 +779,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'lasers-lights-energy-tanzi',
-    category_slug: 'laser-thiet-bi-nang-luong',
+    category_slug: 'tham-my-noi-khoa',
     title: 'Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)',
     short_title: 'Laser & Thiết bị Năng lượng (Tanzi)',
     subtitle: 'Lasers, Lights, and Energy Devices (5e) — Cập nhật công nghệ & an toàn laser',
@@ -908,7 +842,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'stem-cell-dermatology-ashique',
-    category_slug: 'nghien-cuu-khoa-hoc',
+    category_slug: 'tham-my-noi-khoa',
     title: 'Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)',
     short_title: 'Tế bào gốc Da liễu (Ashique)',
     subtitle: 'Stem Cell Therapy in Dermatological Disorders — Y học tái tạo & ứng dụng lâm sàng',
@@ -931,7 +865,7 @@ const STUDY_APPS = [
   // === 12 APP MỚI TỪ BỘ SÁCH DỊCH RA LÒ ===
   {
     slug: 'craniotomy-atlas-raabe',
-    category_slug: 'ngoai-than-kinh',
+    category_slug: 'phau-thuat-tao-hinh',
     title: 'Atlas Phẫu thuật Mở sọ (Thieme — Andreas Raabe)',
     short_title: 'Atlas Mở sọ (Thieme)',
     subtitle: 'The Craniotomy Atlas — Tư thế, đường rạch da, bộc lộ xương & bảo tồn mạch thần kinh',
@@ -1141,7 +1075,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'stem-cell-therapeutics-madan',
-    category_slug: 'nghien-cuu-khoa-hoc',
+    category_slug: 'tham-my-noi-khoa',
     title: 'Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)',
     short_title: 'Liệu pháp Tế bào gốc (Madan)',
     subtitle: 'Stem Cell Therapeutics — Sinh học tế bào gốc, kỹ thuật mô & ứng dụng lâm sàng chuyển dịch',
@@ -1374,7 +1308,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'atlas-genital-dermoscopy-micali',
-    category_slug: 'nhiem-trung-sti',
+    category_slug: 'da-lieu',
     title: 'Atlas Soi da Vùng Sinh dục (Micali & Lacarrubba)',
     short_title: 'Dermoscopy Sinh dục (Micali)',
     subtitle: 'Atlas of Genital Dermoscopy — Nhiễm trùng STI, tổn thương sắc tố & tiền ung thư sinh dục',
@@ -1752,7 +1686,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'ethnic-dermatology-archer',
-    category_slug: 'sac-to-da',
+    category_slug: 'da-lieu',
     title: 'Da liễu Da màu & Rối loạn Sắc tố Da (Clive B. Archer)',
     short_title: 'Da liễu Da màu & Sắc tố (Archer)',
     subtitle: 'Ethnic Dermatology: Clinical Problems and Skin Pigmentation — Sinh học sắc tố, nám, bạch biến & sẹo lồi',
@@ -1773,7 +1707,7 @@ const STUDY_APPS = [
   },
   {
     slug: 'dermatology-skin-of-color-kelly',
-    category_slug: 'sac-to-da',
+    category_slug: 'da-lieu',
     title: 'Da liễu học cho Làn da Sắc tố (Kelly & Taylor)',
     short_title: 'Da liễu Da Sắc tố (Kelly & Taylor)',
     subtitle: 'Dermatology for Skin of Color — Sinh học melanin, bệnh da viêm, sắc tố, tóc, sẹo lồi & thẩm mỹ an toàn',
@@ -2043,6 +1977,48 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 10000,
     sort_order: 90
+  },
+  {
+    slug: 'tieng-anh-y-khoa-bac-si',
+    category_slug: 'tieng-anh-y-khoa',
+    title: 'Tiếng Anh Y Khoa Thực Chiến — Bác sĩ (10 giáo trình lõi)',
+    short_title: 'Tiếng Anh Y Khoa — Bác sĩ (10 sách)',
+    subtitle: '10 giáo trình chuẩn hóa (giữ 100% nội dung lõi sau lọc râu ria) · 63 hội thoại · 270 Flashcards · 160 MCQ · 22 Case Rubric 10đ',
+    badge: 'Tiếng Anh Bác sĩ · 10 Giáo trình',
+    accent: '#0f2942',
+    level: 'co-ban',
+    stats: '10 giáo trình · 63 hội thoại lâm sàng · 135 mẫu câu · 270 Flashcards SRS · 160 MCQ · 22 Case & OET Writing',
+    description: 'Ứng dụng tự học Tiếng Anh Y khoa thực chiến dành cho bác sĩ từ 10 giáo trình lõi đã lọc bỏ phần râu ria: Khai thác bệnh sử, Thuật ngữ chuyên khoa, Giao tiếp phòng khám, Viết Plain English & luyện thi OET Medicine (kèm phát âm TTS, che lời tự nói và Rubric 10 điểm).',
+    highlights: [
+      'Đọc trọn bộ 10 giáo trình lõi (Language of Medicine, Health Sciences, Professional English in Use, UMP HCMC, Medicine 2, EMHES, Plain English, OET Medicine & Support Pack, Medical English Dialogues)',
+      '63 hội thoại lâm sàng có chế độ che lời bác sĩ để tự phản xạ + phát âm TTS tiếng Anh & 135 mẫu câu phòng khám',
+      '160 MCQ cân bằng 4 đáp án, 270 Flashcards 3D lặp lại ngắt quãng SM-2 và 22 Case lâm sàng / OET Writing Rubric 10 điểm'
+    ],
+    keywords: 'tieng anh y khoa bac si medical english oet medicine plain english terminology dialogues ump hcmc',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 1
+  },
+  {
+    slug: 'tieng-anh-y-khoa-dieu-duong',
+    category_slug: 'tieng-anh-y-khoa',
+    title: 'Tiếng Anh Y Khoa Thực Chiến — Điều dưỡng (7 giáo trình lõi)',
+    short_title: 'Tiếng Anh Y Khoa — Điều dưỡng (7 sách)',
+    subtitle: '7 giáo trình chuẩn hóa (giữ 100% nội dung lõi sau lọc râu ria) · 59 hội thoại buồng bệnh & ISBAR · 175 Flashcards · 100 MCQ · 16 Case',
+    badge: 'Tiếng Anh Điều dưỡng · 7 Giáo trình',
+    accent: '#0f4c5c',
+    level: 'co-ban',
+    stats: '7 giáo trình · 59 hội thoại buồng bệnh · 90 mẫu câu · 175 Flashcards SRS · 100 MCQ · 16 Case ISBAR & Chăm sóc',
+    description: 'Ứng dụng tự học Tiếng Anh Y khoa thực chiến dành cho điều dưỡng từ 7 giáo trình lõi đã lọc bỏ phần râu ria: Tiếp nhận người bệnh, Sinh hiệu & triệu chứng, Đường dùng thuốc – truyền dịch IV, Giáo dục sức khỏe, Bàn giao ca ISBAR và chuẩn bị OET.',
+    highlights: [
+      'Đọc trọn bộ 7 giáo trình lõi (English for Nursing 1, Cambridge English for Nursing, Language of Medicine, Health Sciences, Medicine 2, Medical English Dialogues, OET Support Pack)',
+      '59 hội thoại buồng bệnh & bàn giao ISBAR có chế độ che lời điều dưỡng để tự luyện nói + phát âm TTS & 90 mẫu câu thực chiến',
+      '100 MCQ cân bằng 4 đáp án, 175 Flashcards 3D lặp lại ngắt quãng SM-2 và 16 Case chăm sóc / bàn giao Rubric 10 điểm'
+    ],
+    keywords: 'tieng anh y khoa dieu duong nursing english cambridge isbar handover dialogues oet',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 2
   }
 ];
 

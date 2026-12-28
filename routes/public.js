@@ -151,8 +151,22 @@ function createPublicRouter() {
     }
   });
 
+  const LEGACY_CATEGORY_REDIRECTS = {
+    'da-lieu-nhi-khoa': 'da-lieu',
+    'mong-va-toc': 'da-lieu',
+    'nhiem-trung-sti': 'da-lieu',
+    'sac-to-da': 'da-lieu',
+    'laser-thiet-bi-nang-luong': 'tham-my-noi-khoa',
+    'y-hoc-gia-dinh': 'noi-khoa',
+    'tim-mach': 'noi-khoa',
+    'ngoai-than-kinh': 'phau-thuat-tao-hinh'
+  };
+
   router.get('/chuyen-muc/:slug', async (req, res, next) => {
     try {
+      if (LEGACY_CATEGORY_REDIRECTS[req.params.slug]) {
+        return res.redirect(301, `/chuyen-muc/${LEGACY_CATEGORY_REDIRECTS[req.params.slug]}`);
+      }
       const categoriesList = typeof db.getCachedCategories === 'function'
         ? await db.getCachedCategories()
         : await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();

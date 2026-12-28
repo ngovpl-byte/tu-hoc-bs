@@ -212,7 +212,10 @@ function gateStudySuiteJs(code, ratio, percent) {
     'CASE_QUIZ_DATA',
     'CLINICAL_SIM_DATA',
     'FLASHCARDS_DATA',
-    'CARDS_DATA'
+    'CARDS_DATA',
+    'ROLEPLAY_DATA',
+    'PHRASEBANK_DATA',
+    'CASES_DATA'
   ]) {
     if (Array.isArray(win[key])) {
       const total = win[key].length;
