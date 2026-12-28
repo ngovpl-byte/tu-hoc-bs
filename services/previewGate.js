@@ -11,8 +11,12 @@ const {
   formatVnd
 } = require('./paymentService');
 
-const MAX_CACHE_ENTRIES = 150;
+const MAX_CACHE_ENTRIES = 80;
+const MAX_CACHE_BYTES = 45 * 1024 * 1024;
 const gatedCache = new Map();
+let gatedCacheBytes = 0;
+const STATIC_EXT_RE = /\.(?:jpe?g|png|webp|gif|svg|ico|css|woff2?|ttf|otf|eot|mp3|m4a|wav|ogg|mp4|webm|map)$/i;
+const SAFE_CHAPTER_FIELDS = ['id', 'number', 'num', 'order', 'code', 'part', 'unit', 'category', 'icon', 'color'];
 
 const CHAPTER_GATE_CONFIG = {
   bolognia: { total: 160, zeroIndexed: true },
@@ -28,20 +32,43 @@ function isChapterLocked(slug, chNum, ratio) {
   return { locked, limit, total: cfg.total };
 }
 
+function estimateEntryBytes(val) {
+  if (typeof val === 'string') return Buffer.byteLength(val, 'utf8');
+  if (val && typeof val.body === 'string') return Buffer.byteLength(val.body, 'utf8');
+  return 0;
+}
+
 function cacheGet(key) {
   if (!gatedCache.has(key)) return null;
-  const val = gatedCache.get(key);
+  const entry = gatedCache.get(key);
   gatedCache.delete(key);
-  gatedCache.set(key, val);
-  return val;
+  gatedCache.set(key, entry);
+  return entry.value;
 }
 
 function cacheSet(key, val) {
-  if (gatedCache.size >= MAX_CACHE_ENTRIES) {
-    const firstKey = gatedCache.keys().next().value;
-    if (firstKey !== undefined) gatedCache.delete(firstKey);
+  const bytes = estimateEntryBytes(val);
+  if (bytes > MAX_CACHE_BYTES) return;
+
+  if (gatedCache.has(key)) {
+    const old = gatedCache.get(key);
+    gatedCacheBytes -= old.bytes;
+    gatedCache.delete(key);
   }
-  gatedCache.set(key, val);
+
+  while (
+    gatedCache.size >= MAX_CACHE_ENTRIES ||
+    (gatedCache.size > 0 && gatedCacheBytes + bytes > MAX_CACHE_BYTES)
+  ) {
+    const oldestKey = gatedCache.keys().next().value;
+    if (oldestKey === undefined) break;
+    const oldest = gatedCache.get(oldestKey);
+    gatedCacheBytes -= oldest.bytes;
+    gatedCache.delete(oldestKey);
+  }
+
+  gatedCache.set(key, { value: val, bytes });
+  gatedCacheBytes += bytes;
 }
 
 async function loadAppResource(appsRoot, slug, relPath) {
@@ -56,9 +83,14 @@ async function loadAppResource(appsRoot, slug, relPath) {
   const isText = /\.(html?|js|json)$/i.test(cleanRel);
 
   for (const localFile of candidates) {
-    if (fs.existsSync(localFile) && fs.statSync(localFile).isFile()) {
-      const raw = fs.readFileSync(localFile, 'utf8');
-      return isText ? anonymizeText(raw) : raw;
+    try {
+      const st = await fs.promises.stat(localFile);
+      if (st && st.isFile()) {
+        const raw = await fs.promises.readFile(localFile, 'utf8');
+        return isText ? anonymizeText(raw) : raw;
+      }
+    } catch (e) {
+      // Thử candidate tiếp theo
     }
   }
 
@@ -92,10 +124,16 @@ function gateStudySuiteJs(code, ratio, percent) {
     counts.BOOK_CHAPTERS = { free: limit, total };
     win.BOOK_CHAPTERS = win.BOOK_CHAPTERS.map((ch, idx) => {
       if (idx < limit) return ch;
-      const titleStr = String(ch.title || `Chương ${idx + 1}`);
-      const shortStr = String(ch.shortLabel || ch.label || titleStr);
+      const safeCh = {};
+      if (ch && typeof ch === 'object') {
+        for (const field of SAFE_CHAPTER_FIELDS) {
+          if (ch[field] !== undefined) safeCh[field] = ch[field];
+        }
+      }
+      const titleStr = String((ch && ch.title) || `Chương ${idx + 1}`);
+      const shortStr = String((ch && (ch.shortLabel || ch.label)) || titleStr);
       return {
-        ...ch,
+        ...safeCh,
         __locked: true,
         title: titleStr.startsWith('🔒') ? titleStr : `🔒 ${titleStr}`,
         shortLabel: shortStr.startsWith('🔒') ? shortStr : `🔒 ${shortStr}`,
@@ -147,7 +185,17 @@ function gateStudySuiteJs(code, ratio, percent) {
     win.SLIDES_DATA = sliced;
   }
 
-  for (const key of ['MCQ_DATA', 'IMAGE_QUIZ_DATA', 'ESSAY_DATA', 'GLOSSARY_DATA', 'SIM_CASES']) {
+  for (const key of [
+    'MCQ_DATA',
+    'IMAGE_QUIZ_DATA',
+    'ESSAY_DATA',
+    'GLOSSARY_DATA',
+    'SIM_CASES',
+    'CASE_QUIZ_DATA',
+    'CLINICAL_SIM_DATA',
+    'FLASHCARDS_DATA',
+    'CARDS_DATA'
+  ]) {
     if (Array.isArray(win[key])) {
       const total = win[key].length;
       const limit = Math.max(1, Math.ceil(total * ratio));
@@ -281,13 +329,18 @@ function createPreviewGateMiddleware(db, appsRoot) {
       const slug = String(req.params.slug || '').trim();
       if (!slug) return next();
 
-      const appRow = await db.prepare('SELECT id, slug, title, is_paid, price_vnd FROM apps WHERE slug = ?').get(slug);
+      const appRow = db.getCachedAppBySlug
+        ? await db.getCachedAppBySlug(slug)
+        : await db.prepare('SELECT id, slug, title, is_paid, price_vnd FROM apps WHERE slug = ?').get(slug);
       if (!appRow) return next();
 
       const payCfg = await getPaymentConfig(db);
       const accessMode = getAppAccessMode(appRow, payCfg, req);
 
       if (accessMode === 'full') return next();
+      if (STATIC_EXT_RE.test(req.path || '') && accessMode !== 'locked') {
+        return next();
+      }
 
       if (accessMode === 'locked') {
         if ((req.headers.accept || '').includes('application/json') || req.path.endsWith('.json')) {
@@ -308,8 +361,12 @@ function createPreviewGateMiddleware(db, appsRoot) {
         const comboPriceVnd = payCfg.comboPriceVnd || 199000;
         let totalAppsCount = 0;
         try {
-          const cntRow = await db.prepare('SELECT COUNT(*) AS cnt FROM apps WHERE is_published = 1').get();
-          totalAppsCount = Number(cntRow && cntRow.cnt ? cntRow.cnt : 0);
+          if (db.getCachedPublishedCount) {
+            totalAppsCount = Number(await db.getCachedPublishedCount()) || 0;
+          } else {
+            const cntRow = await db.prepare('SELECT COUNT(*) AS cnt FROM apps WHERE is_published = 1').get();
+            totalAppsCount = Number(cntRow && cntRow.cnt ? cntRow.cnt : 0);
+          }
         } catch (e) { /* ignore */ }
         const previewConfig = {
           slug,

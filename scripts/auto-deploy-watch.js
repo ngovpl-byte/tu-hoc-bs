@@ -319,6 +319,7 @@ async function main() {
   };
 
   for (const rel of WATCH_TARGETS) {
+    if (rel === 'public') continue; // Tránh ngốn handle & I/O Windows trên 15.400+ file; chu kỳ setInterval vẫn kiểm tra public
     const full = path.join(ROOT, rel);
     if (!fs.existsSync(full)) continue;
     const isDir = fs.statSync(full).isDirectory();

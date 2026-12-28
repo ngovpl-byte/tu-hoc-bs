@@ -50,8 +50,28 @@ async function createApp() {
     }
   });
 
-  app.use(sessionMiddleware);
-  app.use(ensureCsrfToken);
+  // Phục vụ các thư mục tĩnh thuần túy trước sessionMiddleware (không đặt public/ tổng lên trước previewGate)
+  app.use('/css', express.static(path.join(__dirname, 'public', 'css'), { maxAge: '7d' }));
+  app.use('/js', express.static(path.join(__dirname, 'public', 'js'), { maxAge: '1d' }));
+  app.use('/images', express.static(path.join(__dirname, 'public', 'images'), { maxAge: '7d' }));
+  app.use('/music', express.static(path.join(__dirname, 'public', 'music'), { maxAge: '7d' }), assetProxy('/music'));
+
+  app.use((req, res, next) => {
+    const hasSid = Boolean(req.headers.cookie && req.headers.cookie.includes('connect.sid='));
+    if (req.path.startsWith('/auth') || req.path.startsWith('/admin') || hasSid) {
+      return sessionMiddleware(req, res, next);
+    }
+    req.session = null;
+    next();
+  });
+
+  app.use((req, res, next) => {
+    if (req.session) {
+      return ensureCsrfToken(req, res, next);
+    }
+    res.locals.csrfToken = '';
+    next();
+  });
 
   // Đảm bảo URL /apps/<slug> luôn có dấu / cuối để đường dẫn tương đối ./data/*.js hoạt động đúng
   app.use('/apps/:slug', (req, res, next) => {
@@ -70,17 +90,13 @@ async function createApp() {
     setHeaders: (res, filePath) => {
       const ext = path.extname(filePath).toLowerCase();
       if (ext === '.html' || ext === '.htm' || ext === '.js' || ext === '.json') {
-        res.setHeader('Cache-Control', 'no-store, private');
+        res.setHeader('Cache-Control', 'private, max-age=3600, must-revalidate');
         res.setHeader('Vary', 'Cookie');
       } else {
-        res.setHeader('Cache-Control', 'public, max-age=86400');
+        res.setHeader('Cache-Control', 'public, max-age=604800');
       }
     }
   }), assetProxy('/apps'));
-
-  app.use('/music', express.static(path.join(__dirname, 'public', 'music'), {
-    maxAge: '7d'
-  }), assetProxy('/music'));
 
   app.use(express.static(path.join(__dirname, 'public'), {
     setHeaders: (res, filePath) => {
@@ -95,11 +111,16 @@ async function createApp() {
 
   app.use(async (req, res, next) => {
     try {
-      res.locals.user = req.session.user || null;
+      res.locals.user = (req.session && req.session.user) || null;
       res.locals.currentPath = req.path;
       res.locals.maintenanceBanner = false;
       res.locals.isStatic = false;
       res.locals.staticPrefix = '/';
+
+      if (req.path === '/health' || req.path === '/api' || req.path.startsWith('/api/')) {
+        return next();
+      }
+
       const reqHost = req.get('host');
       if (reqHost && !/127\.0\.0\.1|localhost/i.test(reqHost)) {
         const reqProto = String(req.headers['x-forwarded-proto'] || req.protocol || 'https').split(',')[0].trim();
@@ -108,18 +129,16 @@ async function createApp() {
         res.locals.seoBaseUrl = String(process.env.PUBLIC_BASE_URL || 'https://tu-hoc-bs.onrender.com').replace(/\/+$/, '');
       }
 
-      const settingsRows = await db.prepare('SELECT key, value FROM settings').all();
-      const settings = {};
-      settingsRows.forEach((r) => { settings[r.key] = r.value; });
+      const settings = await db.getCachedSettings();
       res.locals.settings = settings;
 
-      const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
+      const categories = await db.getCachedCategories();
       res.locals.categories = categories;
 
       const isMaintenance = settings.site_maintenance_mode === '1';
       const isBypass = req.path === '/health' || req.path.startsWith('/auth') || req.path.startsWith('/admin') || req.path.startsWith('/api');
       if (isMaintenance && !isBypass) {
-        if (!req.session.user) {
+        if (!req.session || !req.session.user) {
           return res.status(503).render('error', {
             title: 'Website đang bảo trì',
             message: 'Hệ thống đang tạm khóa để cập nhật học liệu. Vui lòng quay lại sau.'

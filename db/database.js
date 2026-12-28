@@ -39,6 +39,106 @@ function splitSqlStatements(sql) {
   return stmts;
 }
 
+function shouldInvalidateMetaCache(sql) {
+  return (
+    /\b(INSERT|UPDATE|DELETE|REPLACE|ALTER)\b/i.test(sql) &&
+    /\b(settings|categories|apps)\b/i.test(sql) &&
+    !/SET\s+view_count\s*=/i.test(sql)
+  );
+}
+
+function attachMetaCache(db) {
+  let settingsCache = null;
+  let categoriesCache = null;
+  let publishedCountCache = null;
+  const appBySlugCache = new Map();
+  const MAX_APP_CACHE = 200;
+
+  db._pendingViews = new Map();
+  db._viewFlushTimer = null;
+
+  db.invalidateMetaCache = () => {
+    settingsCache = null;
+    categoriesCache = null;
+    publishedCountCache = null;
+    appBySlugCache.clear();
+  };
+
+  db.getCachedSettings = async (ttlMs = 30000) => {
+    const now = Date.now();
+    if (settingsCache && now < settingsCache.expiresAt) {
+      return settingsCache.data;
+    }
+    const rows = await db.prepare('SELECT key, value FROM settings').all();
+    const settings = {};
+    for (const r of rows) {
+      settings[r.key] = r.value;
+    }
+    settingsCache = { data: settings, expiresAt: Date.now() + ttlMs };
+    return settings;
+  };
+
+  db.getCachedCategories = async (ttlMs = 30000) => {
+    const now = Date.now();
+    if (categoriesCache && now < categoriesCache.expiresAt) {
+      return categoriesCache.data;
+    }
+    const rows = await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
+    categoriesCache = { data: rows, expiresAt: Date.now() + ttlMs };
+    return rows;
+  };
+
+  db.getCachedAppBySlug = async (slug, ttlMs = 30000) => {
+    const key = String(slug || '');
+    const now = Date.now();
+    const cached = appBySlugCache.get(key);
+    if (cached && now < cached.expiresAt) {
+      return cached.data;
+    }
+    if (cached) {
+      appBySlugCache.delete(key);
+    }
+    const row = await db.prepare(`
+      SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent
+      FROM apps a
+      LEFT JOIN categories c ON a.category_id = c.id
+      WHERE a.slug = ?
+    `).get(key);
+    if (appBySlugCache.size >= MAX_APP_CACHE) {
+      const oldestKey = appBySlugCache.keys().next().value;
+      appBySlugCache.delete(oldestKey);
+    }
+    appBySlugCache.set(key, { data: row, expiresAt: Date.now() + ttlMs });
+    return row;
+  };
+
+  db.getCachedPublishedCount = async (ttlMs = 30000) => {
+    const now = Date.now();
+    if (publishedCountCache && now < publishedCountCache.expiresAt) {
+      return publishedCountCache.data;
+    }
+    const row = await db.prepare('SELECT COUNT(*) AS cnt FROM apps WHERE is_published = 1').get();
+    const count = Number(row ? row.cnt : 0);
+    publishedCountCache = { data: count, expiresAt: Date.now() + ttlMs };
+    return count;
+  };
+
+  db.incrementAppView = (appId) => {
+    const id = Number(appId);
+    if (!Number.isFinite(id) || id <= 0) return;
+    db._pendingViews.set(id, (db._pendingViews.get(id) || 0) + 1);
+    if (!db._viewFlushTimer) {
+      db._viewFlushTimer = setTimeout(() => {
+        db._viewFlushTimer = null;
+        Promise.resolve(db.flush()).catch((err) => {
+          console.error('[DB] Lỗi xả view_count:', err.message);
+        });
+      }, 20000);
+      if (db._viewFlushTimer.unref) db._viewFlushTimer.unref();
+    }
+  };
+}
+
 class LocalSqlJsWrapper {
   constructor(sqlDb, dbPath) {
     this._db = sqlDb;
@@ -46,6 +146,7 @@ class LocalSqlJsWrapper {
     this.isCloud = false;
     this._saveTimer = null;
     this._dirty = false;
+    attachMetaCache(this);
   }
 
   prepare(sql) {
@@ -60,6 +161,9 @@ class LocalSqlJsWrapper {
           self._db.run(sql);
         }
         self._scheduleSave();
+        if (shouldInvalidateMetaCache(sql)) {
+          self.invalidateMetaCache();
+        }
         return { changes: self._db.getRowsModified() };
       },
       async get(...params) {
@@ -91,6 +195,9 @@ class LocalSqlJsWrapper {
   async exec(sql) {
     this._db.exec(sql);
     this._scheduleSave();
+    if (shouldInvalidateMetaCache(sql)) {
+      this.invalidateMetaCache();
+    }
   }
 
   async batch(statements) {
@@ -111,11 +218,26 @@ class LocalSqlJsWrapper {
     if (this._saveTimer.unref) this._saveTimer.unref();
   }
 
+  _flushPendingViewsSync() {
+    if (!this._pendingViews || this._pendingViews.size === 0) return;
+    if (this._viewFlushTimer) {
+      clearTimeout(this._viewFlushTimer);
+      this._viewFlushTimer = null;
+    }
+    const entries = Array.from(this._pendingViews.entries());
+    this._pendingViews.clear();
+    for (const [id, delta] of entries) {
+      this._db.run('UPDATE apps SET view_count = COALESCE(view_count, 0) + ? WHERE id = ?', [delta, id]);
+    }
+    this._dirty = true;
+  }
+
   async flush() {
     this.flushSync();
   }
 
   flushSync() {
+    this._flushPendingViewsSync();
     if (!this._dirty) return;
     if (this._saveTimer) {
       clearTimeout(this._saveTimer);
@@ -166,6 +288,7 @@ class TursoHttpWrapper {
     this._url = url.replace(/^libsql:\/\//i, 'https://').replace(/\/+$/, '') + '/v2/pipeline';
     this._token = token;
     this.isCloud = true;
+    attachMetaCache(this);
   }
 
   async _pipeline(requests) {
@@ -200,6 +323,9 @@ class TursoHttpWrapper {
           { type: 'close' }
         ]);
         const affected = results[0]?.response?.result?.affected_row_count || 0;
+        if (shouldInvalidateMetaCache(sql)) {
+          self.invalidateMetaCache();
+        }
         return { changes: affected };
       },
       async get(...params) {
@@ -231,6 +357,9 @@ class TursoHttpWrapper {
     const reqs = stmts.map((s) => ({ type: 'execute', stmt: { sql: s, args: [] } }));
     reqs.push({ type: 'close' });
     await this._pipeline(reqs);
+    if (shouldInvalidateMetaCache(sql)) {
+      this.invalidateMetaCache();
+    }
   }
 
   async batch(statements) {
@@ -255,8 +384,37 @@ class TursoHttpWrapper {
     });
   }
 
-  async flush() {}
-  flushSync() {}
+  async _flushPendingViews() {
+    if (!this._pendingViews || this._pendingViews.size === 0) return;
+    if (this._viewFlushTimer) {
+      clearTimeout(this._viewFlushTimer);
+      this._viewFlushTimer = null;
+    }
+    const entries = Array.from(this._pendingViews.entries());
+    this._pendingViews.clear();
+    const stmts = entries.map(([id, delta]) => ({
+      sql: 'UPDATE apps SET view_count = COALESCE(view_count, 0) + ? WHERE id = ?',
+      args: [delta, id]
+    }));
+    try {
+      await this.batch(stmts);
+    } catch (err) {
+      for (const [id, delta] of entries) {
+        this._pendingViews.set(id, (this._pendingViews.get(id) || 0) + delta);
+      }
+      throw err;
+    }
+  }
+
+  async flush() {
+    await this._flushPendingViews();
+  }
+
+  flushSync() {
+    this._flushPendingViews().catch((err) => {
+      console.error('[DB] Lỗi xả view_count khi thoát:', err.message);
+    });
+  }
 }
 
 const SCHEMA_SQL = `
@@ -477,12 +635,18 @@ async function initDb() {
     };
     process.on('exit', flushOnExit);
     process.on('SIGINT', () => {
-      flushOnExit();
-      process.exit(0);
+      if (dbInstance) {
+        Promise.resolve(dbInstance.flush()).catch(() => {}).finally(() => process.exit(0));
+      } else {
+        process.exit(0);
+      }
     });
     process.on('SIGTERM', () => {
-      flushOnExit();
-      process.exit(0);
+      if (dbInstance) {
+        Promise.resolve(dbInstance.flush()).catch(() => {}).finally(() => process.exit(0));
+      } else {
+        process.exit(0);
+      }
     });
   }
 
