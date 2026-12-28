@@ -56,7 +56,7 @@
   var seeking = false;
 
   var audio = new Audio();
-  audio.preload = 'metadata';
+  audio.preload = 'none';
   audio.volume = prefs.muted ? 0 : Math.min(1, Math.max(0, Number(prefs.volume) || 0.55));
 
   function fmtTime(sec) {
@@ -114,6 +114,12 @@
     prefs.lastFile = targetSrc;
     savePrefs();
 
+    if (!autoPlay) {
+      playing = false;
+      onStateChange();
+      return;
+    }
+
     if (audio.getAttribute('data-file') !== targetSrc) {
       audio.src = targetSrc;
       audio.setAttribute('data-file', targetSrc);
@@ -121,18 +127,13 @@
     }
     syncAudioVolume();
 
-    if (autoPlay) {
-      audio.play().then(function () {
-        playing = true;
-        onStateChange();
-      }).catch(function () {
-        playing = false;
-        onStateChange();
-      });
-    } else {
+    audio.play().then(function () {
+      playing = true;
+      onStateChange();
+    }).catch(function () {
       playing = false;
       onStateChange();
-    }
+    });
   }
 
   function toggleMp3() {

@@ -524,7 +524,7 @@
       </div>
     </div>
     <div class="lightbox-stage" id="lbStage">
-      <img id="lbImg" alt="Phóng to hình ECG" title="Nhấn vào ảnh để phóng to 200% / thu về 100%" />
+      <img loading="lazy" decoding="async" id="lbImg" alt="Phóng to hình ECG" title="Nhấn vào ảnh để phóng to 200% / thu về 100%" />
     </div>
     <p class="caption" id="lbCaption"></p>
   </div>
@@ -1064,12 +1064,12 @@
 
       main += '<h2>' + esc(current.promptVi) + '</h2>';
       main += '<div class="ecg-frame">' +
-        '<img decoding="async" src="' + esc(current.ecgSrc) + '" data-zoom-src="' + esc(current.ecgSrc) + '" data-zoom-title="Hampton 150 ECG · Ca #' + current.id + '" data-zoom-caption="' + esc(current.promptVi) + '" alt="ECG Hampton ca ' + current.id + '" />' +
+        '<img loading="lazy" decoding="async" decoding="async" src="' + esc(current.ecgSrc) + '" data-zoom-src="' + esc(current.ecgSrc) + '" data-zoom-title="Hampton 150 ECG · Ca #' + current.id + '" data-zoom-caption="' + esc(current.promptVi) + '" alt="ECG Hampton ca ' + current.id + '" />' +
         '<div class="caption">Nhấn vào hình ECG để phóng to toàn màn hình &amp; đọc lưới 1mm (phím ← / → chuyển ca).</div></div>';
 
       if (current.cxrSrc) {
         main += '<div class="cxr-frame">' +
-          '<img decoding="async" src="' + esc(current.cxrSrc) + '" data-zoom-src="' + esc(current.cxrSrc) + '" data-zoom-title="X-quang / Chụp mạch kèm theo · Ca #' + current.id + '" data-zoom-caption="' + esc(current.promptVi) + '" alt="Phim kèm theo ca ' + current.id + '" />' +
+          '<img loading="lazy" decoding="async" decoding="async" src="' + esc(current.cxrSrc) + '" data-zoom-src="' + esc(current.cxrSrc) + '" data-zoom-title="X-quang / Chụp mạch kèm theo · Ca #' + current.id + '" data-zoom-caption="' + esc(current.promptVi) + '" alt="Phim kèm theo ca ' + current.id + '" />' +
           '<div class="caption" style="color:#cbd5e1">Phim X-quang ngực / chụp mạch kèm theo (nhấn để phóng to).</div></div>';
       }
 
@@ -1222,7 +1222,7 @@
 
     if (q.bedsideClue) main += '<p style="font-size:13px;color:var(--accent-text)"><strong>Gợi ý lâm sàng tại giường:</strong> ' + esc(q.bedsideClue) + '</p>';
     if (q.bookFigureSrc) {
-      main += '<div class="ecg-frame"><img decoding="async" src="' + esc(q.bookFigureSrc) + '" data-zoom-src="' + esc(q.bookFigureSrc) + '" data-zoom-title="' + esc(q.bookFigureRef || 'Baltazar ECG') + '" alt="Hình ECG Baltazar" />' +
+      main += '<div class="ecg-frame"><img loading="lazy" decoding="async" decoding="async" src="' + esc(q.bookFigureSrc) + '" data-zoom-src="' + esc(q.bookFigureSrc) + '" data-zoom-title="' + esc(q.bookFigureRef || 'Baltazar ECG') + '" alt="Hình ECG Baltazar" />' +
         '<div class="caption">' + esc(q.bookFigureRef || '') + ' (nhấn để phóng to)</div></div>';
     }
     main += '<div class="block">';

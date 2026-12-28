@@ -933,7 +933,7 @@
           const cap = [b.caption, b.source].filter(Boolean).join(" — ");
           html += `
             <figure class="book-figure">
-              <img src="${imgSrc(b.file)}" alt="${esc(b.figureCode)}" onclick="openLightbox(this.src, '${esc(cap).replace(/'/g,"\\'")}')">
+              <img loading="lazy" decoding="async" src="${imgSrc(b.file)}" alt="${esc(b.figureCode)}" onclick="openLightbox(this.src, '${esc(cap).replace(/'/g,"\\'")}')">
               <figcaption>${esc(b.caption)}${b.source ? `<br><small>${esc(b.source)}</small>` : ""}</figcaption>
             </figure>
           `;
@@ -1038,7 +1038,7 @@
     const isDark = s.layout === "title" || s.layout === "chapter_divider";
     const imgHtml = s.imageFile ? `
       <div class="slide-img-box">
-        <img src="${imgSrc(s.imageFile)}" onclick="openLightbox(this.src, '${esc(s.imageCaption).replace(/'/g,"\\'")}')" />
+        <img loading="lazy" decoding="async" src="${imgSrc(s.imageFile)}" onclick="openLightbox(this.src, '${esc(s.imageCaption).replace(/'/g,"\\'")}')" />
         <div style="font-size:12px; color:${isDark ? "#cbd5e1" : "var(--text-muted)"}; margin-top:6px; font-style:italic;">${esc(s.imageCaption)}</div>
       </div>` : "";
     let tblHtml = "";
@@ -1261,7 +1261,7 @@
         <div class="card" style="padding:14px;">
           <span class="chip">${esc(chapLabel(im.chapter))} • ${esc(im.figureCode)}</span>
           <div style="text-align:center; margin:10px 0;">
-            <img src="${imgSrc(im.file)}" style="max-width:100%; max-height:240px; width:auto; height:auto; object-fit:contain; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, '${blindGallery ? "Đang bật chế độ che chú thích" : esc(im.caption).replace(/'/g,"\\'")}')">
+            <img loading="lazy" decoding="async" src="${imgSrc(im.file)}" style="max-width:100%; max-height:240px; width:auto; height:auto; object-fit:contain; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, '${blindGallery ? "Đang bật chế độ che chú thích" : esc(im.caption).replace(/'/g,"\\'")}')">
           </div>
           <div style="font-size:13px; color:var(--text-muted);">
             ${blindGallery ? `<button class="btn btn-sm" onclick="this.outerHTML='${esc(im.caption).replace(/'/g,"\\'")}'">Hiện chú thích</button>` : esc(im.caption)}
@@ -1290,7 +1290,7 @@
         </div>
         <div class="grid-2" style="align-items:start;">
           <div style="text-align:center; background:var(--surface-alt); padding:16px; border-radius:12px; border:1px solid var(--border);">
-            <img src="${imgSrc(q.imageFile)}" style="max-width:100%; max-height:380px; width:auto; height:auto; object-fit:contain; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, 'Ca #${spotIdx+1} – Bấm vào đáp án để xem giải thích')" />
+            <img loading="lazy" decoding="async" src="${imgSrc(q.imageFile)}" style="max-width:100%; max-height:380px; width:auto; height:auto; object-fit:contain; border-radius:8px; cursor:zoom-in;" onclick="openLightbox(this.src, 'Ca #${spotIdx+1} – Bấm vào đáp án để xem giải thích')" />
             <div style="font-size:12.5px; color:var(--text-muted); margin-top:8px;">Bấm vào ảnh để phóng to (Kính lúp)</div>
             <div style="margin-top:10px;">
               <button class="btn btn-sm" onclick="document.getElementById('spotClue').style.display='block'">💡 Xem gợi ý hình thái</button>

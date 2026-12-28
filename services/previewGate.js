@@ -306,6 +306,170 @@ async function gateJsonData(slug, relPath, rawText, ratio, percent, appsRoot) {
   return null;
 }
 
+function gateInlineAppHtml(slug, html, ratio, percent) {
+  if (!html || typeof html !== 'string') return html;
+
+  if (slug === 'acls') {
+    const m = html.match(/const CASES = \[[\s\S]*?\n\s*\];/);
+    if (!m) return html;
+    const ctx = {};
+    const expr = m[0].replace(/^const\s+CASES\s*=/, 'CASES =');
+    vm.runInNewContext(expr, ctx, { timeout: 3000 });
+    if (!Array.isArray(ctx.CASES) || !ctx.CASES.length) return html;
+
+    const total = ctx.CASES.length;
+    const limit = Math.max(1, Math.ceil(total * ratio));
+    const gatedCases = ctx.CASES.map((c, idx) => {
+      if (idx < limit) return c;
+      const titleStr = String((c && c.title) || `Ca ${idx + 1}`);
+      return {
+        id: c.id,
+        domain: c.domain,
+        title: titleStr.startsWith('🔒') ? titleStr : `🔒 ${titleStr}`,
+        __locked: true,
+        steps: [
+          {
+            title: '🔒 Nội dung trả phí',
+            prompt: `Ca lâm sàng này thuộc phần trả phí sau ${percent}% học thử miễn phí.`,
+            options: [
+              {
+                text: 'Mua mã mở khóa để học toàn bộ 12 ca ACLS',
+                correct: true,
+                explain: 'Bấm nút Mở khóa ở thanh trên cùng.'
+              }
+            ]
+          }
+        ]
+      };
+    });
+    const replacement = `const CASES = ${JSON.stringify(gatedCases, null, 2)};`;
+    return html.replace(/const CASES = \[[\s\S]*?\n\s*\];/, () => replacement);
+  }
+
+  if (slug === 'cap-cuu-115') {
+    const markerIdx = html.indexOf('window.CASES = []');
+    if (markerIdx === -1) return html;
+    const scriptStart = html.lastIndexOf('<script', markerIdx);
+    const openEnd = html.indexOf('>', scriptStart);
+    const scriptEnd = html.indexOf('</script>', markerIdx);
+    if (scriptStart === -1 || openEnd === -1 || scriptEnd === -1) return html;
+
+    const scriptBody = html.slice(openEnd + 1, scriptEnd);
+    const ctx = {};
+    ctx.window = ctx;
+    vm.runInNewContext(scriptBody, ctx, { timeout: 5000 });
+    if (!Array.isArray(ctx.CASES) || !ctx.CASES.length) return html;
+
+    const total = ctx.CASES.length;
+    const limit = Math.max(1, Math.ceil(total * ratio));
+    const gatedCases = ctx.CASES.map((c, idx) => {
+      if (idx < limit) return c;
+      const titleStr = String((c && c.title) || `Ca ${idx + 1}`);
+      return {
+        id: c.id,
+        order: c.order,
+        title: titleStr.startsWith('🔒') ? titleStr : `🔒 ${titleStr}`,
+        cover: c.cover,
+        group: c.group,
+        difficulty: c.difficulty,
+        patient: c.patient,
+        __locked: true,
+        dispatch: `🔒 Nội dung trả phí sau ${percent}% học thử miễn phí.`,
+        history: [],
+        criticalActions: [],
+        start: 'locked',
+        nodes: {
+          locked: {
+            title: '🔒 Cần mở khóa',
+            text: 'Vui lòng mở khóa để thực hành toàn bộ 111 ca cấp cứu.',
+            choices: []
+          }
+        },
+        diagnosis: '',
+        teaching: '',
+        pitfalls: [],
+        references: []
+      };
+    });
+    const replacement = `<script>window.CASES = ${JSON.stringify(gatedCases)};</script>`;
+    return html.slice(0, scriptStart) + replacement + html.slice(scriptEnd + '</script>'.length);
+  }
+
+  if (slug === 'sti-clinic-pro') {
+    const startIdx = html.indexOf('var Ty=[');
+    const endMarker = 'var wa=[...Ty,...ky,...Sy,...Iy];';
+    const endIdx = startIdx !== -1 ? html.indexOf(endMarker, startIdx) : -1;
+    if (startIdx === -1 || endIdx === -1) return html;
+
+    const seg = html.slice(startIdx, endIdx);
+    const cases = [];
+    let depth = 0;
+    let objStart = -1;
+    let inStr = null;
+    let escaped = false;
+
+    for (let i = 0; i < seg.length; i++) {
+      const ch = seg[i];
+      if (inStr) {
+        if (escaped) {
+          escaped = false;
+        } else if (ch === '\\') {
+          escaped = true;
+        } else if (ch === inStr) {
+          inStr = null;
+        }
+        continue;
+      }
+      if (ch === '"' || ch === "'" || ch === '`') {
+        inStr = ch;
+        continue;
+      }
+      if (ch === '{') {
+        if (depth === 0) objStart = i;
+        depth++;
+      } else if (ch === '}') {
+        depth--;
+        if (depth === 0 && objStart !== -1) {
+          cases.push(seg.slice(objStart, i + 1));
+          objStart = -1;
+        }
+      }
+    }
+
+    if (!cases.length) return html;
+    const total = cases.length;
+    const limit = Math.max(1, Math.ceil(total * ratio));
+
+    const extractLit = (head, key, fallback) => {
+      const m = head.match(new RegExp(`(?:^|[,{])\\s*${key}:("(?:[^"\\\\]|\\\\.)*")`));
+      return m ? m[1] : fallback;
+    };
+    const extractNum = (head, key, fallback) => {
+      const m = head.match(new RegExp(`(?:^|[,{])\\s*${key}:(\\d+)`));
+      return m ? m[1] : fallback;
+    };
+
+    const resultLiterals = cases.map((objStr, idx) => {
+      if (idx < limit) return objStr;
+      const head = objStr.slice(0, 600);
+      const idLit = extractLit(head, 'id', JSON.stringify(`case_${idx + 1}`));
+      const codeLit = extractLit(head, 'code', JSON.stringify(`BN-${idx + 1}`));
+      const nameLit = extractLit(head, 'name', JSON.stringify(`Ca ${idx + 1}`));
+      const ageNum = extractNum(head, 'age', '25');
+      const genderLit = extractLit(head, 'gender', '"Nam"');
+      const branchLit = extractLit(head, 'syndromeBranch', '"urethral_discharge"');
+      const diffLit = extractLit(head, 'difficulty', '"Cơ bản"');
+      const lockMsg = JSON.stringify(`🔒 Nội dung trả phí sau ${percent}% học thử miễn phí.`);
+      return `{id:${idLit},code:${codeLit},name:"🔒 "+${nameLit},age:${ageNum},gender:${genderLit},syndromeBranch:${branchLit},difficulty:${diffLit},chiefComplaint:${lockMsg},triageVitalsPreview:"🔒 Cần mở khóa",hiddenProfile:"",labResults:j({}),audit:{requiredTopics:[],requiredExams:[],requiredLabs:[],correctIcd:"",validRegimens:[]},__locked:!0}`;
+    });
+
+    const replacement = `var Ty=[],ky=[],Sy=[],Iy=[],wa=[${resultLiterals.join(',')}];`;
+    return html.slice(0, startIdx) + replacement + html.slice(endIdx + endMarker.length);
+  }
+
+  return html;
+}
+
 function injectPreviewGateScript(html, config) {
   const safeJson = JSON.stringify(config).replace(/</g, '\\u003c');
   const snippet = `<script>window.__THBS_PREVIEW__=${safeJson};</script><script src="/js/paywall-preview-gate.js?v=1"></script>`;
@@ -382,9 +546,20 @@ function createPreviewGateMiddleware(db, appsRoot) {
           unlockPageUrl: `/hoc/${encodeURIComponent(slug)}`
         };
 
+        let gatedHtml = html;
+        if (slug === 'acls' || slug === 'cap-cuu-115' || slug === 'sti-clinic-pro') {
+          const inlineCacheKey = `inline:${slug}:${relPath}:${percent}`;
+          let cachedInline = cacheGet(inlineCacheKey);
+          if (!cachedInline) {
+            cachedInline = gateInlineAppHtml(slug, html, ratio, percent);
+            cacheSet(inlineCacheKey, cachedInline);
+          }
+          gatedHtml = cachedInline;
+        }
+
         res.setHeader('Cache-Control', 'no-store');
         res.setHeader('Content-Type', 'text/html; charset=utf-8');
-        return res.send(injectPreviewGateScript(html, previewConfig));
+        return res.send(injectPreviewGateScript(gatedHtml, previewConfig));
       }
 
       if (/^\/data\/(book_content|slides_data|mcq_data|image_quiz_data|essay_data|glossary_data|simulator_data)\.js$/i.test(relPath)) {
@@ -445,5 +620,6 @@ function createPreviewGateMiddleware(db, appsRoot) {
 module.exports = {
   createPreviewGateMiddleware,
   gateStudySuiteJs,
-  gateJsonData
+  gateJsonData,
+  gateInlineAppHtml
 };
