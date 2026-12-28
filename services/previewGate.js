@@ -71,6 +71,24 @@ function cacheSet(key, val) {
   gatedCacheBytes += bytes;
 }
 
+function clearPreviewGateCache(slug) {
+  if (!slug) {
+    gatedCache.clear();
+    gatedCacheBytes = 0;
+    return;
+  }
+  const clean = String(slug).trim();
+  const p1 = `${clean}:`;
+  const p2 = `inline:${clean}:`;
+  for (const [key, entry] of gatedCache.entries()) {
+    if (key.startsWith(p1) || key.startsWith(p2)) {
+      gatedCacheBytes -= entry.bytes;
+      gatedCache.delete(key);
+    }
+  }
+  if (gatedCacheBytes < 0) gatedCacheBytes = 0;
+}
+
 async function loadAppResource(appsRoot, slug, relPath) {
   const cleanRel = String(relPath || '/index.html').replace(/\\/g, '/');
   if (cleanRel.includes('..')) return null;
@@ -460,7 +478,7 @@ function gateInlineAppHtml(slug, html, ratio, percent) {
       const branchLit = extractLit(head, 'syndromeBranch', '"urethral_discharge"');
       const diffLit = extractLit(head, 'difficulty', '"Cơ bản"');
       const lockMsg = JSON.stringify(`🔒 Nội dung trả phí sau ${percent}% học thử miễn phí.`);
-      return `{id:${idLit},code:${codeLit},name:"🔒 "+${nameLit},age:${ageNum},gender:${genderLit},syndromeBranch:${branchLit},difficulty:${diffLit},chiefComplaint:${lockMsg},triageVitalsPreview:"🔒 Cần mở khóa",hiddenProfile:"",labResults:j({}),audit:{requiredTopics:[],requiredExams:[],requiredLabs:[],correctIcd:"",validRegimens:[]},__locked:!0}`;
+      return `{id:${idLit},code:${codeLit},name:"🔒 "+${nameLit},age:${ageNum},gender:${genderLit},syndromeBranch:${branchLit},difficulty:${diffLit},chiefComplaint:${lockMsg},triageVitalsPreview:"🔒 Cần mở khóa",hiddenProfile:"",offlineAnswers:{default:${lockMsg}},exams:{vitals:"🔒 Cần mở khóa"},labResults:j({}),visualPlate:{photoContext:"exam",svgKind:"",atlasTitle:"🔒 Cần mở khóa",atlasSubtitle:"",keyFindings:[],revealAt:"exam"},audit:{requiredTopics:[],requiredExams:[],requiredLabs:[],correctIcd:"",validRegimens:[],safetyRules:[],missingCriticalDrugWarnings:[],requiredCounseling:[],standardDiagnosis:"🔒 Cần mở khóa",standardRx:"",standardFollowup:"",evidenceSource:"",clinicalPearl:"",decisionTreeId:""},__locked:!0}`;
     });
 
     const replacement = `var Ty=[],ky=[],Sy=[],Iy=[],wa=[${resultLiterals.join(',')}];`;
@@ -621,5 +639,6 @@ module.exports = {
   createPreviewGateMiddleware,
   gateStudySuiteJs,
   gateJsonData,
-  gateInlineAppHtml
+  gateInlineAppHtml,
+  clearPreviewGateCache
 };

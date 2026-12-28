@@ -2,7 +2,7 @@
 
 const express = require('express');
 const { getDb } = require('../db/database');
-const { getSafeBaseUrl } = require('../middleware/security');
+const { getSafeBaseUrl, createRateLimiter } = require('../middleware/security');
 const { buildAppUrl, parseHighlights } = require('../services/staticExporter');
 const {
   getPaymentConfig,
@@ -16,15 +16,37 @@ function createPublicRouter() {
   const router = express.Router();
   const db = getDb();
 
-  async function loadPublishedApps(whereClause = '', params = []) {
+  const keyQueryLimiter = createRateLimiter({
+    windowMs: 15 * 60 * 1000,
+    max: 20,
+    message: 'Bạn đã thử mã mở khóa quá nhiều lần. Vui lòng thử lại sau 15 phút.'
+  });
+
+  async function loadPublishedApps(categoryId = null) {
     const payCfg = await getPaymentConfig(db);
-    const rows = await db.prepare(`
-      SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent
-      FROM apps a
-      LEFT JOIN categories c ON a.category_id = c.id
-      WHERE a.is_published = 1 ${whereClause}
-      ORDER BY a.is_featured DESC, a.sort_order ASC, a.id DESC
-    `).all(...params);
+    let rows;
+    if (typeof db.getCachedPublishedApps === 'function') {
+      rows = await db.getCachedPublishedApps();
+      if (categoryId !== null && categoryId !== undefined) {
+        rows = rows.filter((a) => Number(a.category_id) === Number(categoryId));
+      }
+    } else if (categoryId !== null && categoryId !== undefined) {
+      rows = await db.prepare(`
+        SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent
+        FROM apps a
+        LEFT JOIN categories c ON a.category_id = c.id
+        WHERE a.is_published = 1 AND a.category_id = ?
+        ORDER BY a.is_featured DESC, a.sort_order ASC, a.id DESC
+      `).all(categoryId);
+    } else {
+      rows = await db.prepare(`
+        SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent
+        FROM apps a
+        LEFT JOIN categories c ON a.category_id = c.id
+        WHERE a.is_published = 1
+        ORDER BY a.is_featured DESC, a.sort_order ASC, a.id DESC
+      `).all();
+    }
 
     return {
       payCfg,
@@ -42,11 +64,13 @@ function createPublicRouter() {
   }
 
   router.get('/health', async (req, res) => {
-    const row = await db.prepare('SELECT COUNT(*) AS cnt FROM apps WHERE is_published = 1').get();
+    const cnt = typeof db.getCachedPublishedCount === 'function'
+      ? await db.getCachedPublishedCount()
+      : Number(((await db.prepare('SELECT COUNT(*) AS cnt FROM apps WHERE is_published = 1').get()) || {}).cnt || 0);
     res.json({
       ok: true,
       mode: db.isCloud ? 'turso-cloud' : 'local-sqlite',
-      appsCount: row ? Number(row.cnt) : 0
+      appsCount: cnt
     });
   });
 
@@ -67,8 +91,12 @@ function createPublicRouter() {
   router.get('/sitemap.xml', async (req, res, next) => {
     try {
       const base = getSeoBaseUrl(req);
-      const cats = await db.prepare('SELECT slug FROM categories ORDER BY sort_order ASC, id ASC').all();
-      const apps = await db.prepare('SELECT slug, updated_at FROM apps WHERE is_published = 1 ORDER BY sort_order ASC, id DESC').all();
+      const cats = typeof db.getCachedCategories === 'function'
+        ? await db.getCachedCategories()
+        : await db.prepare('SELECT slug FROM categories ORDER BY sort_order ASC, id ASC').all();
+      const apps = typeof db.getCachedPublishedApps === 'function'
+        ? await db.getCachedPublishedApps()
+        : await db.prepare('SELECT slug, updated_at FROM apps WHERE is_published = 1 ORDER BY sort_order ASC, id DESC').all();
       const urls = [
         { loc: `${base}/`, priority: '1.0', changefreq: 'daily' },
         { loc: `${base}/mua-sach-dich`, priority: '0.8', changefreq: 'weekly' },
@@ -125,14 +153,17 @@ function createPublicRouter() {
 
   router.get('/chuyen-muc/:slug', async (req, res, next) => {
     try {
-      const category = await db.prepare('SELECT * FROM categories WHERE slug = ?').get(req.params.slug);
+      const categoriesList = typeof db.getCachedCategories === 'function'
+        ? await db.getCachedCategories()
+        : await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
+      const category = categoriesList.find((c) => c.slug === req.params.slug);
       if (!category) {
         return res.status(404).render('error', {
           title: 'Không tìm thấy chuyên mục',
           message: 'Chuyên mục bạn tìm kiếm không tồn tại.'
         });
       }
-      const { apps, payCfg } = await loadPublishedApps('AND a.category_id = ?', [category.id]);
+      const { apps, payCfg } = await loadPublishedApps(category.id);
       res.render('public/category', {
         title: category.name,
         category,
@@ -149,14 +180,21 @@ function createPublicRouter() {
     }
   });
 
-  router.get('/hoc/:slug', async (req, res, next) => {
+  router.get('/hoc/:slug', (req, res, next) => {
+    if (req.query && req.query.key) {
+      return keyQueryLimiter(req, res, next);
+    }
+    return next();
+  }, async (req, res, next) => {
     try {
-      const app = await db.prepare(`
-        SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent
-        FROM apps a
-        LEFT JOIN categories c ON a.category_id = c.id
-        WHERE a.slug = ?
-      `).get(req.params.slug);
+      const app = typeof db.getCachedAppBySlug === 'function'
+        ? await db.getCachedAppBySlug(req.params.slug)
+        : await db.prepare(`
+            SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent
+            FROM apps a
+            LEFT JOIN categories c ON a.category_id = c.id
+            WHERE a.slug = ?
+          `).get(req.params.slug);
 
       const isAdmin = Boolean(req.session && req.session.user);
       if (!app || (!app.is_published && !isAdmin)) {
@@ -190,7 +228,7 @@ function createPublicRouter() {
       const effPrice = getEffectiveAppPrice(app, payCfg);
 
       const { apps: siblingApps } = app.category_id
-        ? await loadPublishedApps('AND a.category_id = ?', [app.category_id])
+        ? await loadPublishedApps(app.category_id)
         : { apps: [] };
 
       const enrichedApp = {

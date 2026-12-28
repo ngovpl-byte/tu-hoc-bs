@@ -18,6 +18,7 @@ const {
   getAppsRoot
 } = require('../services/appStorage');
 const { exportStaticSite, parseHighlights } = require('../services/staticExporter');
+const { clearPreviewGateCache } = require('../services/previewGate');
 const crypto = require('crypto');
 const {
   getPaymentConfig,
@@ -234,6 +235,7 @@ function createAdminRouter() {
         externalUrl, fileSize, fileCount, isFeatured, isPublished, isPaid, priceVnd, freePreviewNote, bookDriveUrl, sortOrder
       );
       await db.flush();
+      clearPreviewGateCache(slug);
 
       setFlash(req, 'success', `Đã tải lên thành công ứng dụng "${title}" (/${slug}).`);
       res.redirect('/admin/apps');
@@ -397,6 +399,8 @@ function createAdminRouter() {
         isPublished, isPaid, priceVnd, freePreviewNote, bookDriveUrl, sortOrder, existing.id
       );
       await db.flush();
+      clearPreviewGateCache(existing.slug);
+      clearPreviewGateCache(newSlug);
 
       setFlash(req, 'success', `Đã cập nhật ứng dụng "${title}".`);
       res.redirect('/admin/apps');
@@ -411,11 +415,12 @@ function createAdminRouter() {
 
   router.post('/apps/:id/toggle-publish', verifyCsrf, async (req, res, next) => {
     try {
-      const app = await db.prepare('SELECT id, is_published, title FROM apps WHERE id = ?').get(req.params.id);
+      const app = await db.prepare('SELECT id, slug, is_published, title FROM apps WHERE id = ?').get(req.params.id);
       if (app) {
         const nextState = app.is_published ? 0 : 1;
         await db.prepare('UPDATE apps SET is_published = ?, updated_at = CURRENT_TIMESTAMP WHERE id = ?').run(nextState, app.id);
         await db.flush();
+        clearPreviewGateCache(app.slug);
         setFlash(req, 'success', `Đã ${nextState ? 'công khai' : 'ẩn'} "${app.title}".`);
       }
       res.redirect('/admin/apps');
@@ -433,6 +438,7 @@ function createAdminRouter() {
         }
         await db.prepare('DELETE FROM apps WHERE id = ?').run(app.id);
         await db.flush();
+        clearPreviewGateCache(app.slug);
         setFlash(req, 'success', `Đã xóa hoàn toàn ứng dụng "${app.title}".`);
       }
       res.redirect('/admin/apps');

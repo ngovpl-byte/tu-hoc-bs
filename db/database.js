@@ -51,6 +51,7 @@ function attachMetaCache(db) {
   let settingsCache = null;
   let categoriesCache = null;
   let publishedCountCache = null;
+  let publishedAppsCache = null;
   const appBySlugCache = new Map();
   const MAX_APP_CACHE = 200;
 
@@ -61,6 +62,7 @@ function attachMetaCache(db) {
     settingsCache = null;
     categoriesCache = null;
     publishedCountCache = null;
+    publishedAppsCache = null;
     appBySlugCache.clear();
   };
 
@@ -121,6 +123,22 @@ function attachMetaCache(db) {
     const count = Number(row ? row.cnt : 0);
     publishedCountCache = { data: count, expiresAt: Date.now() + ttlMs };
     return count;
+  };
+
+  db.getCachedPublishedApps = async (ttlMs = 30000) => {
+    const now = Date.now();
+    if (publishedAppsCache && now < publishedAppsCache.expiresAt) {
+      return publishedAppsCache.data;
+    }
+    const rows = await db.prepare(`
+      SELECT a.*, c.name AS category_name, c.slug AS category_slug, c.accent AS category_accent
+      FROM apps a
+      LEFT JOIN categories c ON a.category_id = c.id
+      WHERE a.is_published = 1
+      ORDER BY a.is_featured DESC, a.sort_order ASC, a.id DESC
+    `).all();
+    publishedAppsCache = { data: rows, expiresAt: Date.now() + ttlMs };
+    return rows;
   };
 
   db.incrementAppView = (appId) => {
