@@ -11,6 +11,7 @@ const TOOLS_DIR = path.join(ROOT, 'tools');
 const CLOUDFLARED_EXE = path.join(TOOLS_DIR, 'cloudflared.exe');
 const DAEMON_SCRIPT = path.join(ROOT, 'scripts', 'vieneu_tts_daemon.py');
 const LOG_FILE = path.join(TOOLS_DIR, 'tts-bridge.log');
+const PID_FILE = path.join(TOOLS_DIR, 'tts-bridge.pid');
 const DAEMON_PORT = Number(process.env.TTS_DAEMON_PORT || 47835);
 const DAEMON_URL = `http://127.0.0.1:${DAEMON_PORT}`;
 
@@ -149,23 +150,29 @@ async function bootBridge() {
   await ensurePythonDaemon();
   const url = await startTunnel();
   log('Tunnel URL: ' + url);
-  // Đợi DNS của trycloudflare.com phân giải xong rồi mới ghi lên Turso Cloud
-  let ok = false;
-  for (let i = 0; i < 12; i++) {
-    const h = await ping(url, 3000);
-    if (h && h.ok) {
-      ok = true;
-      break;
-    }
-    await new Promise((r) => setTimeout(r, 1500));
-  }
-  if (!ok) {
-    log('Cảnh báo: Tunnel chưa phản hồi /health sau 18s, vẫn lưu URL để thử tiếp.');
-  }
+  // Đợi 3s cho Cloudflare Edge đăng ký route rồi ghi lên Turso Cloud (không phụ thuộc DNS nội mạng)
+  await new Promise((r) => setTimeout(r, 3000));
   await saveRemoteUrlToDb(url);
 }
 
+function ensureSingleInstance() {
+  try {
+    fs.mkdirSync(TOOLS_DIR, { recursive: true });
+    if (fs.existsSync(PID_FILE)) {
+      const oldPid = Number(fs.readFileSync(PID_FILE, 'utf8').trim());
+      if (oldPid && oldPid !== process.pid) {
+        try {
+          process.kill(oldPid, 0);
+          try { process.kill(oldPid, 'SIGTERM'); } catch (e) {}
+        } catch (e) {}
+      }
+    }
+    fs.writeFileSync(PID_FILE, String(process.pid), 'utf8');
+  } catch (e) {}
+}
+
 async function main() {
+  ensureSingleInstance();
   await bootBridge();
   setInterval(async () => {
     if (shuttingDown) return;
@@ -175,15 +182,10 @@ async function main() {
         log('Daemon mất phản hồi, đang khởi động lại...');
         await ensurePythonDaemon();
       }
-      if (!currentTunnelUrl || !tunnelProc) {
+      const tunnelAlive = tunnelProc && !tunnelProc.killed && tunnelProc.exitCode === null && !!currentTunnelUrl;
+      if (!tunnelAlive) {
         log('Tunnel bị ngắt, đang mở lại...');
         await bootBridge();
-      } else {
-        const tOk = await ping(currentTunnelUrl, 4000);
-        if (!tOk || !tOk.ok) {
-          log('Tunnel không phản hồi qua mạng, đang khởi động lại tunnel...');
-          await bootBridge();
-        }
       }
     } catch (err) {
       log('Lỗi giám sát cầu nối: ' + (err.message || err));
