@@ -65,7 +65,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Muốn tối ưu hóa liệu pháp tế bào gốc, không chỉ chọn đúng loại tế bào mà phải cải tạo hoặc thích nghi với vi môi trường bệnh lý đích.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_003.jpg",
     "imageCaption": "MY | K | Mel",
     "speakerNotes": "Trong mỗi bệnh cảnh đặc thù (vi môi trường khối u, thoái hóa thần kinh, thiếu máu cơ tim), tế bào gốc vừa là công cụ sửa chữa vừa có thể bị 'lập trình lại' bởi môi trường bệnh."
   },
@@ -119,7 +119,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chỉnh sửa gen trên tế bào soma/iPSC phục vụ điều trị được chấp nhận rộng rãi hơn nhiều so với chỉnh sửa dòng mầm gây tranh cãi đạo đức.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_006.jpg",
     "imageCaption": "Multipotent Stem Cell | Oligopotent Stem Cell | Tế bào gốc đơn năng",
     "speakerNotes": "Chỉnh sửa gen trên iPSC giúp mô hình hóa bệnh, sàng lọc thuốc và hướng tới liệu pháp tế bào cá nhân hóa, nhưng đặt ra yêu cầu quản trị đạo đức nghiêm ngặt."
   },
@@ -212,7 +212,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cơ chế chính giúp tế bào gốc cải thiện chức năng tim sau nhồi máu cơ tim là hiệu ứng cận tiết (paracrine) thúc đẩy tân tạo mạch và giảm xơ hóa – apoptosis.",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_013.jpg",
     "imageCaption": "Tăng sinh tế bào | Đáp ứng tổn thương tăng cường | Cải thiện phục hồi bệnh tim | Cải thiện chức năng tim | Tái tạo mô",
     "speakerNotes": "Nhiều nguồn tế bào (tế bào đơn nhân tủy xương, EPCs, MSCs, ADSCs, tế bào gốc tim, iPSCs) đã được nghiên cứu cho hội chứng vành và suy tim thiếu máu cục bộ."
   },
@@ -265,7 +265,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bên cạnh thay thế nơron bị mất, tế bào gốc thần kinh (NSC) và MSC còn bảo vệ thần kinh, điều hòa miễn dịch và tái tạo bao myelin qua cơ chế cận tiết.",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_015.jpg",
     "imageCaption": "Mesenchymal stem cell | (MSC) | Immune cells",
     "speakerNotes": "Các thử nghiệm lâm sàng (như đánh giá tiêu chí an toàn 12 tháng, theo dõi liều 1 và liều 2) đòi hỏi quy trình đồng ý hiểu biết nghiêm ngặt và kiểm soát nguy cơ tạo u."
   },
@@ -280,7 +280,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cần kiểm soát nguy cơ tác dụng ngoài mục tiêu, phản ứng miễn dịch và suy kiệt tế bào gốc ở môi trường tăng đường huyết mạn.",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_018.jpg",
     "imageCaption": "SCs | Totipotent | SCs",
     "speakerNotes": "Liệu pháp tế bào gốc hướng tới tái tạo tế bào beta tụy sản xuất insulin và cải thiện đề kháng insulin thông qua điều hòa chuyển hóa – viêm."
   },
@@ -328,7 +328,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Các yếu tố tăng trưởng dễ mất hoạt tính sinh học nếu không được giải phóng có kiểm soát từ hệ dẫn vật liệu sinh học.",
-    "imageFile": "img_023.jpg",
+    "imageFile": "img_022.jpg",
     "imageCaption": "REX1 | Apoptotic body | formation",
     "speakerNotes": "Tái tạo mô phức tạp (xương, sụn, tim, gan) đòi hỏi phối hợp chính xác giữa tế bào gốc, khung đỡ vật liệu sinh học và yếu tố tăng trưởng."
   },
@@ -344,7 +344,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phân tích hồ sơ gen và protein từng bệnh nhân giúp thiết kế liệu pháp tế bào gốc cá nhân hóa an toàn và chính xác hơn.",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_028.jpg",
     "imageCaption": "Angiogenesis | in organ and | tissue",
     "speakerNotes": "Hiểu biết về tế bào gốc ung thư (CSCs với các dấu ấn như CD44+, CD133+, CD24-) và đặc tính hướng khối u của MSC mở ra các chiến lược điều trị trúng đích."
   },
@@ -359,7 +359,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tuyệt đối không quảng bá hoặc thương mại hóa các phương pháp điều trị tế bào gốc chưa qua thử nghiệm lâm sàng kiểm chứng như 'phương pháp thần kỳ'.",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_031.jpg",
     "imageCaption": "Reprogramming | Skin Cells for Neurodegenerative | Diseases",
     "speakerNotes": "Phát triển liệu pháp tế bào gốc từ phòng lab đến lâm sàng đối mặt các rào cản về sản xuất quy mô lớn (GMP), chi phí, bản quyền và khác biệt quy định giữa các khu vực."
   },
@@ -374,7 +374,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cân bằng giữa đổi mới khoa học và đạo đức đòi hỏi sự đồng ý có hiểu biết, minh bạch dữ liệu và kiên quyết bác bỏ các 'liệu pháp thần kỳ' chưa được chứng minh.",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_032.jpg",
     "imageCaption": "Thiết lập dòng tế bào iPSC người đầu tiên tại châu Âu | Thử nghiệm liệu pháp AESC đầu tiên cho thoái hóa điểm vàng (AMD)",
     "speakerNotes": "Mọi nghiên cứu tế bào gốc phải bảo đảm sự đồng ý có hiểu biết (informed consent), bảo mật thông tin tình nguyện viên và công bằng tiếp cận điều trị."
   }

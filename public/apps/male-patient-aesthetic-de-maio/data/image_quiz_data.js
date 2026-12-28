@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình 1.6a–b",
     "pageRef": "tr.9",
     "clinicalStem": "Hình ảnh đối chiếu góc nhìn nghiêng khuôn mặt nữ giới (a) và nam giới trưởng thành (b).",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình 1.8",
     "pageRef": "tr.11",
     "clinicalStem": "Ảnh chụp nghiêng minh họa các đường tham chiếu đánh giá tỷ lệ phức hợp môi–cằm ở nam giới.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_010.jpg",
     "originalFigureCode": "Hình 2.3a–b",
     "pageRef": "tr.22",
     "clinicalStem": "Hình ảnh mô học da ở hai độ tuổi: da trẻ (a) và da lão hóa ngoại sinh do ánh nắng (b).",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "4",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_013.jpg",
     "originalFigureCode": "Hình 4.1a–b",
     "pageRef": "tr.53",
     "clinicalStem": "Hình ảnh lâm sàng bệnh nhân nam trẻ tuổi có nhiều sẩn viêm và mụn mủ ở vùng mặt (a) và lan rộng vùng lưng (b).",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "5",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_014.jpg",
     "originalFigureCode": "Hình 5.2a–b",
     "pageRef": "tr.68",
     "clinicalStem": "Hình ảnh vùng trán và đỉnh đầu của bệnh nhân nam trưởng thành bị rụng tóc tiến triển.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "6",
-    "imageFile": "img_043.jpg",
+    "imageFile": "img_016.jpg",
     "originalFigureCode": "Hình 6.4",
     "pageRef": "tr.78",
     "clinicalStem": "Hình ảnh cận cảnh vùng cằm và cổ có râu của bệnh nhân nam với nhiều sẩn nhỏ và tăng sắc tố quanh nang lông.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "7",
-    "imageFile": "img_047.jpg",
+    "imageFile": "img_020.jpg",
     "originalFigureCode": "Hình 7.6a–b",
     "pageRef": "tr.103",
     "clinicalStem": "Ảnh so sánh bệnh nhân nam trước (a) và 5 tháng sau (b) điều trị sẹo lõm sau mụn vùng má.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "7",
-    "imageFile": "img_048.jpg",
+    "imageFile": "img_022.jpg",
     "originalFigureCode": "Hình 7.10a–b",
     "pageRef": "tr.111",
     "clinicalStem": "Ảnh chụp hình xăm nhiều màu trước (a) và ngay tức thì sau khi chiếu tia laser (b).",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "8",
-    "imageFile": "img_066.jpg",
+    "imageFile": "img_024.jpg",
     "originalFigureCode": "Hình 8.2a–d",
     "pageRef": "tr.126",
     "clinicalStem": "Bộ ảnh so sánh bệnh nhân nam tăng động cơ vùng gian mày ở trạng thái nghỉ và cau mày tối đa trước (a, b) và sau tiêm BoNT-A (c, d).",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "8",
-    "imageFile": "img_067.jpg",
+    "imageFile": "img_026.jpg",
     "originalFigureCode": "Hình 8.9",
     "pageRef": "tr.132",
     "clinicalStem": "Hình ảnh vùng trán – mắt của bệnh nhân nam sau khi tiêm một đường BoNT-A vào vùng trán.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "9",
-    "imageFile": "img_072.jpg",
+    "imageFile": "img_030.jpg",
     "originalFigureCode": "Hình 9.3a–b",
     "pageRef": "tr.146",
     "clinicalStem": "Ảnh trước (a) và sau (b) điều trị bù thể tích vùng giữa mặt – gò má ở bệnh nhân nam giới.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "9",
-    "imageFile": "img_073.jpg",
+    "imageFile": "img_035.jpg",
     "originalFigureCode": "Hình 9.15a–b",
     "pageRef": "tr.150",
     "clinicalStem": "Hình ảnh trước (a) và sau (b) khi tiêm 1 mL axit hyaluronic vào môi và 2 mL vào rãnh mũi má cho bệnh nhân nam.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "10",
-    "imageFile": "img_102.jpg",
+    "imageFile": "img_039.jpg",
     "originalFigureCode": "Hình 10.2a–b",
     "pageRef": "tr.195",
     "clinicalStem": "Ảnh trước (a) và sau (b) điều trị trẻ hóa toàn diện khuôn mặt nam giới bằng phương pháp không phẫu thuật.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "11",
-    "imageFile": "img_105.jpg",
+    "imageFile": "img_047.jpg",
     "originalFigureCode": "Hình 11.4a–b",
     "pageRef": "tr.212",
     "clinicalStem": "Ảnh nhìn nghiêng trước (a) và sau (b) thủ thuật thẩm mỹ vùng cổ – cằm ở bệnh nhân nam dưới gây tê tại chỗ.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "11",
-    "imageFile": "img_106.jpg",
+    "imageFile": "img_054.jpg",
     "originalFigureCode": "Hình 11.21",
     "pageRef": "tr.230",
     "clinicalStem": "Hình ảnh biến chứng vết mổ vùng trước tai bị hở một phần sau thủ thuật căng da mặt ở bệnh nhân nam.",

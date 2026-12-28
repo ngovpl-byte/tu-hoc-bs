@@ -66,7 +66,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Độ nhô cằm vuông rộng đóng vai trò then chốt tạo vẻ nam tính trên góc nhìn nghiêng.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_005.jpg",
     "imageCaption": "Tỷ lệ lý tưởng phức hợp môi–cằm ở nam giới trưởng thành",
     "speakerNotes": "Đánh giá góc nghiêng giúp lập kế hoạch tạo hình cằm và hàm dưới chuẩn."
   },
@@ -82,7 +82,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khuyến khích bệnh nhân nam dùng kem chống nắng phổ rộng hàng ngày là bước nền tảng bảo vệ mọi kết quả thẩm mỹ.",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_007.jpg",
     "imageCaption": "Tác động của ánh nắng mặt trời và thời gian lên hai khuôn mặt nam chênh lệch 20 tuổi",
     "speakerNotes": "So sánh trực quan tác động của lão hóa ngoại sinh."
   },
@@ -137,7 +137,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn kiểm soát ổn định mụn viêm hoạt động trước khi tiến hành các thủ thuật tái tạo sẹo hoặc tiêm chất làm đầy.",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_013.jpg",
     "imageCaption": "Mụn trứng cá sẩn mụn mủ ở mặt và vùng lưng ở bệnh nhân nam trẻ",
     "speakerNotes": "Da nam giới có tuyến bã hoạt động mạnh dưới ảnh hưởng của testosterone."
   },
@@ -153,7 +153,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Giải thích rõ cho bệnh nhân rằng ngừng finasteride hoặc minoxidil sẽ khiến tóc rụng trở lại sau 3–6 tháng.",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_014.jpg",
     "imageCaption": "Rụng tóc androgen mức độ Norwood 5 do dùng finasteride không đều đặn",
     "speakerNotes": "Tư vấn tuân thủ điều trị nội khoa là chìa khóa giữ mật độ tóc."
   },
@@ -169,7 +169,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Axit salicylic có tính ưa dầu (lipophilic) nên đặc biệt hiệu quả cho da dầu mụn và vùng râu nam giới.",
-    "imageFile": "img_043.jpg",
+    "imageFile": "img_016.jpg",
     "imageCaption": "Viêm nang lông giả vùng râu ở nam giới – chỉ định tốt của peel axit salicylic/glycolic",
     "speakerNotes": "Lưu ý vùng râu nam giới khi thực hiện tái tạo da hóa học."
   },
@@ -185,7 +185,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở nam giới da sẫm màu (Fitzpatrick IV–V), ưu tiên laser Nd:YAG 1064 nm khi triệt lông để bảo vệ thượng bì.",
-    "imageFile": "img_047.jpg",
+    "imageFile": "img_020.jpg",
     "imageCaption": "Cải thiện sẹo mụn rõ rệt sau điều trị tái tạo bề mặt bằng laser CO2",
     "speakerNotes": "Lựa chọn đúng bước sóng theo chromophore và typ da."
   },
@@ -240,7 +240,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Với bệnh nhân nam có da thừa mí trên nhiều, nên cân nhắc cắt da mí trên hoặc dùng liều trán thật thấp ở vị trí cao.",
-    "imageFile": "img_066.jpg",
+    "imageFile": "img_026.jpg",
     "imageCaption": "Hiện tượng sụp mí mắt rõ rệt khi tiêm BoNT-A trán ở bệnh nhân có da thừa mí trên từ trước",
     "speakerNotes": "Phân tích nguyên nhân sụp mày do đánh giá thiếu da thừa mí trên."
   },
@@ -256,7 +256,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn đánh giá tổng thể đường viền hàm và cằm ở nam giới trước khi chỉ làm đầy rãnh mũi má đơn lẻ.",
-    "imageFile": "img_072.jpg",
+    "imageFile": "img_030.jpg",
     "imageCaption": "Bù thể tích cung gò má tự nhiên không làm tròn nữ tính khuôn mặt nam",
     "speakerNotes": "Nguyên tắc tạo khối góc cạnh cho khuôn mặt nam."
   },
@@ -272,7 +272,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi tiêm môi cho nam giới, chỉ tập trung bù ẩm và nâng đỡ nhẹ viền trong, không tạo môi trái tim dày mọng.",
-    "imageFile": "img_073.jpg",
+    "imageFile": "img_035.jpg",
     "imageCaption": "Minh họa nguy cơ tiêm quá mức 1 mL HA vào môi ở bệnh nhân nam",
     "speakerNotes": "Cảnh báo lỗi lạm dụng filler môi ở nam giới."
   },
@@ -288,7 +288,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thư giãn cơ tăng động bằng BoNT-A trước khi tiêm filler vùng gian mày hoặc cằm giúp giảm nguy cơ xê dịch và tắc mạch.",
-    "imageFile": "img_102.jpg",
+    "imageFile": "img_039.jpg",
     "imageCaption": "Kết quả trẻ hóa toàn mặt nam giới bằng phối hợp BoNT-A và chất làm đầy",
     "speakerNotes": "Minh họa sức mạnh hiệp đồng của liệu pháp phối hợp."
   },
@@ -304,7 +304,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bắt buộc tầm soát và yêu cầu ngưng hút thuốc lá ít nhất 2–4 tuần trước các thủ thuật có bóc tách vạt da.",
-    "imageFile": "img_105.jpg",
+    "imageFile": "img_047.jpg",
     "imageCaption": "Cải thiện đường nét cổ–cằm rõ rệt sau hút mỡ vùng dưới cằm",
     "speakerNotes": "Giới thiệu các tiểu phẫu hỗ trợ khi filler đơn thuần chưa đủ giải quyết mỡ thừa hoặc da dư."
   },
@@ -320,7 +320,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không thực hiện căng da hoặc bóc tách rộng ở bệnh nhân nam hút thuốc lá nặng nếu họ không cam kết ngưng thuốc.",
-    "imageFile": "img_106.jpg",
+    "imageFile": "img_054.jpg",
     "imageCaption": "Biến chứng hở vết mổ trước tai ở bệnh nhân nam hút thuốc lá nặng",
     "speakerNotes": "Hình ảnh cảnh báo trực quan tác hại của hút thuốc đối với lành thương."
   },
@@ -375,7 +375,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phản ứng trắng mờ tức thì (frosting) ngay khi bắn laser là do tạo bọt khí trong bì và tự tan sau vài chục phút.",
-    "imageFile": "img_048.jpg",
+    "imageFile": "img_022.jpg",
     "imageCaption": "Đáp ứng tức thì sau chiếu laser Nd:YAG 1064 nm (mực xanh) và 532 nm (mực đỏ)",
     "speakerNotes": "Ứng dụng nguyên lý quang nhiệt chọn lọc trong xóa xăm."
   },
@@ -391,7 +391,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bôi kem làm dịu và chống nắng kỹ vùng cổ sau triệt lông giúp tránh tăng sắc tố sau viêm.",
-    "imageFile": "img_049.jpg",
+    "imageFile": "img_023.jpg",
     "imageCaption": "Da vùng cổ ngày thứ hai sau triệt lông laser điều trị viêm nang lông giả",
     "speakerNotes": "Chỉ định phổ biến và hiệu quả cao ở bệnh nhân nam."
   },
@@ -407,7 +407,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nam giới thường đánh giá cao kết quả tự nhiên 'trông khỏe khoắn hơn' hơn là xóa sạch 100% nếp nhăn khi cười.",
-    "imageFile": "img_067.jpg",
+    "imageFile": "img_028.jpg",
     "imageCaption": "Bệnh nhân nam trước và sau tiêm 3 điểm BoNT-A vùng đuôi mắt",
     "speakerNotes": "Minh họa sự cân bằng giữa hiệu quả xóa nhăn và tính tự nhiên."
   },
@@ -423,7 +423,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kết hợp kiểm soát cơ động học và tái tạo bề mặt giải quyết đồng thời cả hai nguyên nhân gây nếp nhăn.",
-    "imageFile": "img_103.jpg",
+    "imageFile": "img_043.jpg",
     "imageCaption": "Bệnh nhân sau laser CO2 được phối hợp BoNT-A vùng trán để ngăn tái lập nếp nhăn động",
     "speakerNotes": "Chiến lược phối hợp hai phương pháp kinh điển."
   },
@@ -439,7 +439,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kiểm tra độ đàn hồi sụn mi dưới (snap-back test) trước mọi can thiệp vùng mi dưới nam giới.",
-    "imageFile": "img_107.jpg",
+    "imageFile": "img_051.jpg",
     "imageCaption": "Cải thiện bọng mỡ mí mắt dưới sau phẫu thuật tạo hình mí mắt ở nam giới",
     "speakerNotes": "Tổng kết chuyên đề trẻ hóa vùng quanh mắt nam giới."
   }

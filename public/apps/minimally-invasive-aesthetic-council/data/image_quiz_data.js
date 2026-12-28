@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 1.1",
     "pageRef": "tr.14",
     "clinicalStem": "Ảnh chụp chuẩn hóa bệnh nhân ở tư thế nghiêng chếch (oblique view) trong hồ sơ thẩm mỹ.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình 2.6",
     "pageRef": "tr.41",
     "clinicalStem": "Ảnh đánh dấu kế hoạch tiêm độc tố botulinum vùng gian mày khi bệnh nhân cau mày tối đa (A) và khi nghỉ ngơi (B).",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_009.jpg",
     "originalFigureCode": "Hình 2.12",
     "pageRef": "tr.52",
     "clinicalStem": "Hình ảnh thực hành lâm sàng chuẩn bị tiêm độc tố botulinum điều trị tăng tiết mồ hôi lòng bàn tay.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "3",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_010.jpg",
     "originalFigureCode": "Hình 3.1",
     "pageRef": "tr.71",
     "clinicalStem": "Sơ đồ giải phẫu hệ thống mạch máu vùng mặt phục vụ thực hành tiêm chất làm đầy an toàn.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_012.jpg",
     "originalFigureCode": "Hình 3.6",
     "pageRef": "tr.76",
     "clinicalStem": "Ảnh trước (trái) và sau (phải) khi tiêm 3,6 mL chất làm đầy HA công nghệ Vycross vào vùng giữa mặt và cằm.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_045.jpg",
+    "imageFile": "img_015.jpg",
     "originalFigureCode": "Hình 4.2",
     "pageRef": "tr.96",
     "clinicalStem": "Ảnh lâm sàng vùng má bệnh nhân trước (A) và sau (B) nhiều lần điều trị bằng laser.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_046.jpg",
+    "imageFile": "img_017.jpg",
     "originalFigureCode": "Hình 4.6",
     "pageRef": "tr.102",
     "clinicalStem": "Hình ảnh biến chứng trên da vùng má sau thủ thuật tái tạo bề mặt bằng laser.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "5",
-    "imageFile": "img_067.jpg",
+    "imageFile": "img_020.jpg",
     "originalFigureCode": "Hình 5.5",
     "pageRef": "tr.129",
     "clinicalStem": "Hình ảnh dái tai bệnh nhân trước (A) và 6 tuần sau (B) ba lần điều trị bằng hóa chất tại phòng khám.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "6",
-    "imageFile": "img_089.jpg",
+    "imageFile": "img_021.jpg",
     "originalFigureCode": "Hình 6.2",
     "pageRef": "tr.138",
     "clinicalStem": "Sơ đồ minh họa các mức độ rụng tóc tiến triển từ nhẹ đến nặng ở bệnh nhân nữ giới.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "6",
-    "imageFile": "img_090.jpg",
+    "imageFile": "img_022.jpg",
     "originalFigureCode": "Hình 6.4",
     "pageRef": "tr.145",
     "clinicalStem": "Sơ đồ phân tầng các lớp máu sau ly tâm trong điều chế huyết tương giàu tiểu cầu (PRP).",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "7",
-    "imageFile": "img_102.jpg",
+    "imageFile": "img_030.jpg",
     "originalFigureCode": "Hình 7.9",
     "pageRef": "tr.179",
     "clinicalStem": "Sơ đồ giải phẫu vùng cổ trước và bờ dưới xương hàm dưới phục vụ thủ thuật tiêm giảm mỡ nọng cằm.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "8",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_035.jpg",
     "originalFigureCode": "Hình 8.6",
     "pageRef": "tr.198",
     "clinicalStem": "Bộ ba ảnh lâm sàng minh họa các mức độ bệnh lý tĩnh mạch nông chi dưới.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "10",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_046.jpg",
     "originalFigureCode": "Hình 10.11",
     "pageRef": "tr.268",
     "clinicalStem": "Ảnh chụp vùng mặt dưới của bệnh nhân ngay trong quá trình thực hiện thủ thuật lăn kim y khoa (microneedling).",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "11",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_049.jpg",
     "originalFigureCode": "Hình 11.4",
     "pageRef": "tr.294",
     "clinicalStem": "Minh họa kỹ thuật đánh dấu đường rạch hình elip trước khi phẫu thuật tạo hình mí mắt trên.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "11",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_053.jpg",
     "originalFigureCode": "Hình 11.12",
     "pageRef": "tr.310",
     "clinicalStem": "Cặp ảnh minh họa hai biến chứng thường gặp sau phẫu thuật căng da mặt (facelift).",

@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình tr.37",
     "pageRef": "tr.37",
     "clinicalStem": "Sơ đồ minh họa khả năng biệt hóa đa hướng của tế bào gốc thành các dòng tế bào chuyên biệt khác nhau trong cơ thể như nơron, tế bào mỡ (adipocyte), tế bào sụn (chondrocyte) và tế bào nội mô (endothelial cell).",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "3",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình tr.142",
     "pageRef": "tr.142",
     "clinicalStem": "Sơ đồ phân cấp bậc thang tiềm năng biệt hóa của các loại tế bào gốc từ mức độ rộng nhất đến mức độ chuyên biệt hóa hẹp nhất.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "5",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_009.jpg",
     "originalFigureCode": "Hình tr.233",
     "pageRef": "tr.233",
     "clinicalStem": "Sơ đồ tóm tắt các cơ chế tác động chính của tế bào gốc trong y học tái tạo: tiết cytokine, hỗ trợ chuyển hóa, tín hiệu định vị (homing), điều hòa miễn dịch và cải tạo vi môi trường.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_010.jpg",
     "originalFigureCode": "Hình tr.273",
     "pageRef": "tr.273",
     "clinicalStem": "Sơ đồ sinh học tế bào mô tả quá trình hình thành túi ngoại bào từ hệ thống nội thể sớm (early endosomes) với sự tham gia của Ceramide, ALIX, Rab7, Rab35, Tetraspanin và phức hợp ESCRT.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "5",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_011.jpg",
     "originalFigureCode": "Hình tr.280",
     "pageRef": "tr.280",
     "clinicalStem": "Sơ đồ bệnh sinh cho thấy sự chuyển biến hai chiều giữa tình trạng xơ hóa (fibrosis) và phản ứng viêm (inflammation) trong mô tim bị tổn thương.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "5",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_012.jpg",
     "originalFigureCode": "Hình tr.348",
     "pageRef": "tr.348",
     "clinicalStem": "Hình ảnh đối chiếu quả tim khỏe mạnh và quả tim tổn thương/bệnh lý có hiện tượng chết tế bào theo chương trình (apoptosis) và phì đại cơ tim (hypertrophy) trước và sau can thiệp sửa chữa.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "7",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_015.jpg",
     "originalFigureCode": "Hình tr.384",
     "pageRef": "tr.384",
     "clinicalStem": "Sơ đồ tương tác miễn dịch mô tả tế bào gốc trung mô (MSC) tiếp xúc và điều chỉnh hoạt động của các quần thể tế bào miễn dịch xung quanh.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "7",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_017.jpg",
     "originalFigureCode": "Hình tr.417",
     "pageRef": "tr.417",
     "clinicalStem": "Sơ đồ tổng quan hai đặc tính cốt lõi của tế bào gốc: tự tái tạo (bên trên) và biệt hóa tạo ra 3 lá phôi Ectoderm, Mesoderm, Endoderm cùng tế bào mầm (Germ cells).",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "9",
-    "imageFile": "img_023.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình tr.573",
     "pageRef": "tr.573",
     "clinicalStem": "Sơ đồ kỹ thuật mô mô tả sự kết hợp giữa khung đỡ hydrogel (Hydrogel Scaffold), vật liệu sinh học và các tín hiệu điều chỉnh để định hướng tái tạo cơ quan (organ).",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "9",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_026.jpg",
     "originalFigureCode": "Hình tr.632",
     "pageRef": "tr.632",
     "clinicalStem": "Sơ đồ minh họa hai vòng tuần hoàn và nhánh biệt hóa của Tế bào gốc Trung mô (MSC): tự tái tạo (Self renewal) và biệt hóa (Differentiation) thành tế bào tạo xương, tế bào sụn và nơron.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "9",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_036.jpg",
     "originalFigureCode": "Hình tr.753",
     "pageRef": "tr.753",
     "clinicalStem": "Sơ đồ kỹ thuật mô tim mạch mô tả sự kết hợp giữa vật liệu sinh học (biomaterials) và tế bào để tạo ra mô tim có mạch máu hóa (vascularized heart tissue).",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "2",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_037.jpg",
     "originalFigureCode": "Hình tr.754",
     "pageRef": "tr.754",
     "clinicalStem": "Sơ đồ tóm tắt 3 định hướng trọng tâm của chỉnh sửa hệ gen trong tế bào gốc: nâng cao hiệu quả nhắm đích gen, sửa đột biến gây bệnh trên iPSC tự thân và tranh luận đạo đức công khai.",

@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "2",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 2.1.1",
     "pageRef": "tr.28",
     "clinicalStem": "Hình ảnh giải phẫu bề mặt vùng đáy mũi và đầu mũi với các điểm đánh dấu mốc chuẩn.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 2.1.4B",
     "pageRef": "tr.29",
     "clinicalStem": "Hình ảnh giải phẫu mạch máu 3D vùng mặt – mũi trên góc nhìn thẳng và ba phần tư.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình 2.1.5B",
     "pageRef": "tr.30",
     "clinicalStem": "Sơ đồ các đường kẻ định vị ranh giới thẩm mỹ vùng mũi trên góc nhìn chính diện.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "2",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình 2.2.2",
     "pageRef": "tr.32",
     "clinicalStem": "Minh họa giải phẫu phân tầng các lớp cấu trúc vùng mũi từ bề mặt vào khung xương sụn.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "2",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình 2.2.6",
     "pageRef": "tr.35",
     "clinicalStem": "Mẫu phẫu tích giải phẫu vùng trán – gốc mũi cho thấy các nhánh thần kinh và mạch máu thoát ra từ bờ trên hốc mắt.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "3",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_013.jpg",
     "originalFigureCode": "Hình 3.1.12",
     "pageRef": "tr.47",
     "clinicalStem": "Bảng đối chiếu các lỗi kỹ thuật thường gặp khi chụp ảnh lâm sàng bệnh nhân trước và sau nâng mũi.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_054.jpg",
+    "imageFile": "img_016.jpg",
     "originalFigureCode": "Hình 4.1.4",
     "pageRef": "tr.49",
     "clinicalStem": "Hình ảnh siêu âm chẩn đoán mô mềm (UGD) vùng mũi ở bệnh nhân đã từng tiêm chất làm đầy.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "4",
-    "imageFile": "img_055.jpg",
+    "imageFile": "img_019.jpg",
     "originalFigureCode": "Hình 4.2.16b",
     "pageRef": "tr.62",
     "clinicalStem": "Ảnh chụp cận cảnh tổn thương da vùng mũi ở bệnh nhân lớn tuổi đến tư vấn thẩm mỹ.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "4",
-    "imageFile": "img_056.jpg",
+    "imageFile": "img_020.jpg",
     "originalFigureCode": "Hình 4.3.2",
     "pageRef": "tr.66",
     "clinicalStem": "Hình ảnh lâm sàng tổn thương cụm mụn nước đóng vảy tiết vùng mũi ngày thứ hai.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "6",
-    "imageFile": "img_106.jpg",
+    "imageFile": "img_028.jpg",
     "originalFigureCode": "Hình 6.9b",
     "pageRef": "tr.90",
     "clinicalStem": "Hình ảnh minh họa vị trí đặt kim tiêm trên mô hình xương giải phẫu vùng nền mũi.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "6",
-    "imageFile": "img_107.jpg",
+    "imageFile": "img_032.jpg",
     "originalFigureCode": "Hình 6.17a–b",
     "pageRef": "tr.93",
     "clinicalStem": "Hình ảnh đối chiếu vị trí kim tiêm trên xác và trên bệnh nhân lâm sàng khi điều chỉnh gù sống mũi.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "6",
-    "imageFile": "img_108.jpg",
+    "imageFile": "img_038.jpg",
     "originalFigureCode": "Hình 6.30–6.31",
     "pageRef": "tr.99",
     "clinicalStem": "Hình ảnh thực hành lâm sàng minh họa hai điểm tiêm nền tảng vùng mũi bằng kim 27G.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "9",
-    "imageFile": "img_177.jpg",
+    "imageFile": "img_044.jpg",
     "originalFigureCode": "Hình 9 (Biến chứng)",
     "pageRef": "tr.122",
     "clinicalStem": "Hình ảnh lâm sàng biến chứng nốt sần viêm xuất hiện muộn vùng mũi sau tiêm chất làm đầy.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "10",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_046.jpg",
     "originalFigureCode": "Hình 10.1.4–5",
     "pageRef": "tr.125",
     "clinicalStem": "Chuỗi ảnh theo dõi dài hạn bệnh nhân nâng mũi không phẫu thuật từ trước điều trị đến 2 tháng và 4 năm 6 tháng sau.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "10",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_051.jpg",
     "originalFigureCode": "Hình 10.5.2",
     "pageRef": "tr.137",
     "clinicalStem": "Sơ đồ đánh dấu điểm tiêm trên khuôn mặt và mũi theo kỹ thuật 4 điểm phối hợp nhiều mật độ chất làm đầy.",

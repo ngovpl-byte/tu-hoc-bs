@@ -27,7 +27,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ tiến hành thủ thuật khi chưa có ảnh chụp chuẩn hóa trước điều trị và bảng đồng thuận có chữ ký.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Tiêu chuẩn ảnh chụp nghiêng 45 độ trong hồ sơ thẩm mỹ",
     "speakerNotes": "Chuẩn hóa ảnh chụp giúp đánh giá khách quan kết quả điều trị."
   },
@@ -43,7 +43,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thay kim 30G–32G định kỳ sau mỗi 4–6 mũi tiêm giúp giảm đau và hạn chế bầm tím cho bệnh nhân.",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_006.jpg",
     "imageCaption": "Phác đồ 5 điểm tiêm gian mày khi vận động (A) và khi nghỉ (B)",
     "speakerNotes": "Minh họa đánh dấu điểm tiêm dựa trên giải phẫu động học."
   },
@@ -59,7 +59,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tránh tiêm quá sâu vào mô cơ bàn tay để không gây yếu lực nắm ngón tay tạm thời.",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_009.jpg",
     "imageCaption": "Sử dụng đá lạnh giảm đau khi tiêm BoNT điều trị tăng tiết mồ hôi lòng bàn tay",
     "speakerNotes": "Kỹ thuật đơn giản giúp tăng khả năng dung nạp của bệnh nhân."
   },
@@ -75,7 +75,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sử dụng cannula đầu tù ở vùng nguy cơ cao giúp giảm bầm tím nhưng vẫn phải thao tác nhẹ nhàng không dùng lực đẩy mạnh.",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_010.jpg",
     "imageCaption": "Bản đồ hệ thống động mạch và tĩnh mạch vùng mặt",
     "speakerNotes": "Giải phẫu mạch máu là nền tảng an toàn bắt buộc của mọi bác sĩ tiêm filler."
   },
@@ -91,7 +91,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kết hợp phục hồi thể tích sâu ở giữa mặt và cằm trước khi tinh chỉnh nếp gấp bề mặt giúp khuôn mặt trẻ trung tự nhiên.",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_012.jpg",
     "imageCaption": "Kết quả phục hồi thể tích vùng giữa mặt và cằm bằng 3,6 mL HA Vycross",
     "speakerNotes": "Minh họa hiệu quả nâng đỡ cấu trúc tầng giữa và tầng dưới mặt."
   },
@@ -107,7 +107,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn chọn thông số năng lượng phù hợp với phân loại da Fitzpatrick và bắt buộc đeo kính bảo hộ đúng bước sóng.",
-    "imageFile": "img_045.jpg",
+    "imageFile": "img_016.jpg",
     "imageCaption": "So sánh vùng chiếu laser phủ liên tục toàn phần và công nghệ phân đoạn vi điểm",
     "speakerNotes": "Hiểu cơ chế phân đoạn giúp giảm thiểu tai biến tái tạo bề mặt."
   },
@@ -123,7 +123,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sử dụng chất tiêu sừng nhẹ trước khi quét TCA 35% giúp đạt độ sâu trung bình an toàn hơn là dùng TCA nồng độ quá cao.",
-    "imageFile": "img_067.jpg",
+    "imageFile": "img_020.jpg",
     "imageCaption": "Đóng kín khuyết tật khe hở dái tai sau 3 lần chấm TCA 90%",
     "speakerNotes": "Ứng dụng thông minh và ít xâm lấn của TCA nồng độ cao khu trú."
   },
@@ -139,7 +139,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Điều trị rụng tóc hiệu quả nhất khi phối hợp nội khoa (minoxidil/finasteride), PRP và cấy tóc ở vùng hói ổn định.",
-    "imageFile": "img_089.jpg",
+    "imageFile": "img_022.jpg",
     "imageCaption": "Thành phần PRP tinh khiết và PRP giàu bạch cầu trong kỹ thuật ly tâm một lần và hai lần",
     "speakerNotes": "Giới thiệu các lựa chọn điều trị rụng tóc dựa trên bằng chứng."
   },
@@ -194,7 +194,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn dán lưới định vị tạm thời và giữ khoảng cách an toàn dưới bờ xương hàm để không làm liệt nhánh bờ hàm dưới dây VII.",
-    "imageFile": "img_102.jpg",
+    "imageFile": "img_030.jpg",
     "imageCaption": "Giải phẫu vùng cổ trước và đường đi dây thần kinh bờ hàm dưới (màu vàng)",
     "speakerNotes": "Nhấn mạnh mốc giải phẫu thần kinh tối quan trọng ở vùng dưới cằm."
   },
@@ -210,7 +210,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mang vớ áp lực y khoa liên tục sau tiêm xơ giúp giảm nguy cơ huyết khối bề mặt và thâm da dọc tĩnh mạch.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_035.jpg",
     "imageCaption": "Phân biệt giãn tĩnh mạch (A), tĩnh mạch lưới (B) và giãn mao mạch (C)",
     "speakerNotes": "Khám siêu âm Doppler trước khi tiêm xơ giúp phát hiện suy van tĩnh mạch ẩn."
   },
@@ -265,7 +265,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Giảm áp lực và độ sâu kim lăn tại vùng trán, quanh mắt và sống mũi nơi mô mềm mỏng sát xương.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_046.jpg",
     "imageCaption": "Điểm kết thúc lâm sàng chảy máu li ti (pinpoint bleeding) đạt chuẩn khi lăn kim",
     "speakerNotes": "Nhận diện endpoint chuẩn giúp đạt hiệu quả kích thích collagen mà không gây sẹo."
   },
@@ -281,7 +281,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đánh giá kỹ tình trạng khô mắt và vị trí cung mày trước khi quyết định cắt da mí mắt trên.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_049.jpg",
     "imageCaption": "Đánh dấu đường rạch hình elip tiêu chuẩn trong tạo hình mí mắt trên",
     "speakerNotes": "Đo đạc chính xác trước rạch da quyết định sự cân đối hai bên mắt."
   },
@@ -297,7 +297,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kiểm soát huyết áp chặt chẽ trong 24 giờ đầu sau căng da mặt là yếu tố quan trọng nhất phòng ngừa tụ máu.",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_053.jpg",
     "imageCaption": "Biến chứng tụ máu sau căng da mặt (A) và biến dạng dái tai kiểu tai tiên (B)",
     "speakerNotes": "Nhận diện sớm biến chứng ngoại khoa giúp can thiệp kịp thời."
   },
@@ -313,7 +313,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sử dụng kỹ thuật tiêm ngược dòng (retrograde) với áp lực đều tay giúp rải filler mịn và hạn chế vón cục.",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_014.jpg",
     "imageCaption": "Kết hợp HA đàn hồi cho vùng quanh miệng và HA nâng đỡ cho cằm – viền hàm",
     "speakerNotes": "Ví dụ thực tế về phối hợp hai dòng HA cho tầng mặt dưới."
   },
@@ -329,7 +329,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bớt rượu vang điều trị càng sớm ở giai đoạn phẳng hồng sẽ đáp ứng tốt hơn khi đã dày sừng và sẫm màu.",
-    "imageFile": "img_046.jpg",
+    "imageFile": "img_015.jpg",
     "imageCaption": "Bớt rượu vang trước (A) và sau (B) nhiều lần điều trị bằng laser nhuộm xung",
     "speakerNotes": "Minh họa hiệu quả kinh điển của thuyết quang nhiệt chọn lọc."
   },
@@ -345,7 +345,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Quan sát mức độ frosting đồng nhất màu trắng hồng đến trắng đặc để dừng quét kịp thời.",
-    "imageFile": "img_068.jpg",
+    "imageFile": "img_019.jpg",
     "imageCaption": "Trước (A) và 1 tháng sau (B) lột da độ sâu trung bình bằng CO2 rắn + TCA 35%",
     "speakerNotes": "Phác đồ kinh điển mang lại hiệu quả tái tạo da ấn tượng."
   },
@@ -361,7 +361,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Giữ ẩm liên tục các nang tóc vừa tách trong dung dịch bảo quản lạnh là yếu tố quyết định tỷ lệ sống của mảnh ghép.",
-    "imageFile": "img_090.jpg",
+    "imageFile": "img_023.jpg",
     "imageCaption": "Các đơn vị nang tóc tự nhiên 1–4 sợi dưới kính phóng đại trước khi cấy ghép",
     "speakerNotes": "Chi tiết kỹ thuật đảm bảo đường chân tóc tự nhiên sau cấy."
   },
@@ -377,7 +377,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Giải thích trước cho bệnh nhân về tình trạng sưng nề rõ trong vài ngày đầu do phản ứng viêm ly giải mỡ.",
-    "imageFile": "img_103.jpg",
+    "imageFile": "img_031.jpg",
     "imageCaption": "Dán lưới định vị các điểm tiêm axit deoxycholic vùng dưới cằm",
     "speakerNotes": "Chuẩn hóa khoảng cách điểm tiêm giúp mỡ tan đều không bị lồi lõm."
   },
@@ -393,7 +393,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kết hợp mài da vi điểm nhẹ với chăm sóc cosmeceuticals tại nhà là lựa chọn duy trì an toàn giữa các đợt điều trị chuyên sâu.",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_042.jpg",
     "imageCaption": "Cấu tạo thiết bị mài da vi điểm với đầu mài mòn và hệ thống hút chân không",
     "speakerNotes": "Tổng kết nhóm thủ thuật bổ trợ ít xâm lấn tại phòng khám."
   }

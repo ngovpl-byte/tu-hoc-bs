@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "7",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình tr.20",
     "pageRef": "tr.20",
     "clinicalStem": "Một bệnh nhân nhập cấp cứu sau uống quá liều thuốc giảm đau hạ sốt phổ biến. Bác sĩ đối chiếu nồng độ thuốc huyết tương theo thời gian sau uống trên biểu đồ chuẩn.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "3",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_008.jpg",
     "originalFigureCode": "Hình tr.354",
     "pageRef": "tr.354",
     "clinicalStem": "Quan sát lưu đồ xử trí cấp cứu rối loạn nhịp tim ở người lớn theo hướng dẫn Resuscitation Council (UK) được trích dẫn trong phần Short Notes.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "3",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_011.jpg",
     "originalFigureCode": "Hình tr.355",
     "pageRef": "tr.355",
     "clinicalStem": "Quan sát tài liệu hướng dẫn cấp cứu chuẩn hóa từ Resuscitation Council (UK) năm 2021 được trình bày trong phần Short Notes.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_009.jpg",
     "originalFigureCode": "Hình tr.352",
     "pageRef": "tr.352",
     "clinicalStem": "Quan sát sơ đồ thuật toán hồi sức tim phổi nâng cao (ALS) được đưa vào phần Short Notes.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "5",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_014.jpg",
     "originalFigureCode": "Hình tr.399",
     "pageRef": "tr.399",
     "clinicalStem": "Quan sát ma trận bảng biểu thể hiện mức độ nhạy cảm của các chủng vi khuẩn với từng loại kháng sinh (ký hiệu thường nhạy cảm, nhiều chủng đề kháng, hoặc kháng/không khuyến cáo).",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "8",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_015.jpg",
     "originalFigureCode": "Hình tr.432",
     "pageRef": "tr.432",
     "clinicalStem": "Quan sát phần đầu của lưu đồ tiếp cận chẩn đoán và xử trí một rối loạn điện giải thường gặp tại ICU (bước I: thiết lập chẩn đoán).",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "8",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_016.jpg",
     "originalFigureCode": "Hình tr.433",
     "pageRef": "tr.433",
     "clinicalStem": "Quan sát bước tiếp theo của lưu đồ xử trí hạ natri máu, trong đó phân tầng tốc độ khởi phát (< 12 giờ, 24–48 giờ) và kiểm tra dấu hiệu phù não.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "4",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_013.jpg",
     "originalFigureCode": "Hình tr.381",
     "pageRef": "tr.381",
     "clinicalStem": "Hình ảnh sơ đồ phân loại các thuốc tác động lên điện sinh lý tim nằm ngay sau phần hướng dẫn điều trị dự phòng bệnh não Wernicke.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "2",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_018.jpg",
     "originalFigureCode": "Hình tr.373",
     "pageRef": "tr.373",
     "clinicalStem": "Quan sát bảng/sơ đồ trong mục thuốc tim mạch hồi sức (Short Notes) về thuốc vận mạch và tăng co bóp cơ tim.",
