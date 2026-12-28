@@ -3,13 +3,17 @@ chcp 65001 >nul
 cd /d "%~dp0"
 
 echo ============================================================================
-echo   TU DONG RENDER KHI CO THAY DOI (WATCHER -> GITHUB + TURSO -> RENDER)
+echo   TU DONG RENDER MOI 1 PHUT (CHAY NGAM WINDOWS + THEO DOI TRUC TIEP)
 echo ============================================================================
-echo   - Theo doi: public/, views/, routes/, services/, db/seedCatalog.js, server.js
-echo   - Tu dong:  import-catalog + sync Turso (neu doi catalog) + git push main
-echo   - Nhan Ctrl+C de dung.
+echo   - Dang cai dat/cap nhat tac vu chay ngam moi 1 phut...
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0scripts\install-auto-deploy-task.ps1"
+echo.
+echo   - Dang mo man hinh theo doi truc tiep (co the dong cua so bat ky luc nao,
+echo     tac vu chay ngam moi 1 phut van tiep tuc hoat dong).
+echo   - De tat han chay ngam: chay tat-tu-dong-deploy-render.bat
+echo   - Nhan Ctrl+C de dung theo doi truc tiep.
 echo ============================================================================
 echo.
 
-node scripts\auto-deploy-watch.js --debounce 15
+node scripts\auto-deploy-watch.js --interval 1 --debounce 15
 pause

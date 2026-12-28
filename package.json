@@ -9,7 +9,10 @@
     "export-static": "node scripts/export-static.js",
     "sync-turso": "node scripts/sync-to-turso.js",
     "backup": "node scripts/pull-backup-from-turso.js",
-    "auto-deploy": "node scripts/auto-deploy-watch.js",
+    "auto-deploy": "node scripts/auto-deploy-watch.js --interval 1",
+    "auto-deploy:once": "node scripts/auto-deploy-watch.js --once",
+    "auto-deploy:install": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-auto-deploy-task.ps1",
+    "auto-deploy:stop": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-auto-deploy-task.ps1 -Uninstall",
     "test": "node tests/verify.js"
   },
   "dependencies": {
