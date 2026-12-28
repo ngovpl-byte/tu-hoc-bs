@@ -133,7 +133,7 @@ async function createApp() {
     }
   });
 
-  app.use('/api/tts', createTtsRouter());
+  app.use('/api/tts', createTtsRouter(db));
   app.use('/api', createPaymentsRouter());
   app.use('/', createPublicRouter());
   app.use('/auth', createAuthRouter());

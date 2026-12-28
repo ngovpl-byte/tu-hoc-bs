@@ -12,7 +12,7 @@
   if (window.__THBS_TTS_MOUNTED__) return;
   window.__THBS_TTS_MOUNTED__ = true;
 
-  var PREFS_KEY = 'thbs_book_tts_prefs_v1';
+  var PREFS_KEY = 'thbs_book_tts_prefs_v2';
   var DEFAULT_NANO = [
     { id: 'nano:Minh Quân', label: 'Minh Quân (VieNeu Nano)', desc: 'Nam · Bắc · Tự nhiên', offline: true },
     { id: 'nano:Adam', label: 'Adam (VieNeu Nano)', desc: 'Nam · Nam · Tự nhiên', offline: true },
@@ -35,7 +35,7 @@
     voice: 'nano:Minh Quân',
     speed: 1.2,
     quality: 'fast',
-    enMode: 'en_voice', // 'en_voice' | 'vi_voice' | 'vi_only'
+    enMode: 'vi_voice', // 'vi_voice' | 'en_voice' | 'vi_only'
     autoScroll: true,
     clickToRead: false,
     collapsed: false,
@@ -72,6 +72,10 @@
     checked: false,
     online: false,
     ready: false,
+    mode: '',
+    fallbackReady: false,
+    activeEngine: '',
+    isFallback: false,
     nanoVoices: DEFAULT_NANO,
     edgeVoices: DEFAULT_EDGE,
     lastRtf: 0
@@ -401,6 +405,8 @@
         serverStatus.checked = true;
         serverStatus.online = !!(data && data.ok);
         serverStatus.ready = !!(data && data.ready);
+        serverStatus.mode = String((data && data.mode) || '');
+        serverStatus.fallbackReady = !!(data && data.fallbackReady);
         if (Array.isArray(data && data.nanoVoices) && data.nanoVoices.length) {
           serverStatus.nanoVoices = data.nanoVoices;
         }
@@ -409,7 +415,9 @@
         }
         serverStatus.lastRtf = Number(data && data.lastRtf) || 0;
         if (!serverStatus.ready && prefs.voice.indexOf('nano:') === 0) {
-          reader.statusMsg = 'Model VieNeu Nano chưa tải xong, bấm Tải model hoặc chọn giọng khác.';
+          reader.statusMsg = serverStatus.fallbackReady
+            ? 'VieNeu Nano đang tắt -> dùng giọng Việt dự phòng'
+            : 'Model VieNeu Nano chưa sẵn sàng.';
         }
         updateUi();
         return serverStatus;
@@ -440,15 +448,29 @@
       if (!r.ok) throw new Error('HTTP ' + r.status);
       var rtf = Number(r.headers.get('x-tts-rtf') || 0);
       if (rtf > 0) serverStatus.lastRtf = rtf;
+      serverStatus.activeEngine = r.headers.get('x-tts-engine') || voiceId;
+      serverStatus.isFallback = r.headers.get('x-tts-fallback') === '1';
       return r.blob();
     }).then(function (blob) {
       return URL.createObjectURL(blob);
     });
   }
 
+  function hasMatchingBrowserVoice(lang) {
+    if (!('speechSynthesis' in window)) return null;
+    var voices = window.speechSynthesis.getVoices() || [];
+    var rx = lang === 'en' ? /^en\b/i : /^vi\b/i;
+    return voices.find(function (v) { return v.lang && rx.test(v.lang); }) || null;
+  }
+
   function speakWithBrowser(text, lang, gen) {
     return new Promise(function (resolve) {
-      if (!('speechSynthesis' in window)) {
+      var match = hasMatchingBrowserVoice(lang);
+      if (!match) {
+        if (lang !== 'en') {
+          reader.statusMsg = 'Chưa kết nối được máy chủ giọng tiếng Việt (trình duyệt không có giọng Việt).';
+          updateUi();
+        }
         resolve(false);
         return;
       }
@@ -457,11 +479,9 @@
         var u = new SpeechSynthesisUtterance(text);
         u.lang = lang === 'en' ? 'en-US' : 'vi-VN';
         u.rate = Math.max(0.5, Math.min(2.5, clampSpeed(prefs.speed)));
-        var voices = window.speechSynthesis.getVoices() || [];
-        var match = voices.find(function (v) { return v.lang && v.lang.toLowerCase().indexOf(lang === 'en' ? 'en' : 'vi') === 0; });
-        if (match) u.voice = match;
+        u.voice = match;
         u.onend = function () { resolve(reader.gen === gen); };
-        u.onerror = function () { resolve(reader.gen === gen); };
+        u.onerror = function () { resolve(false); };
         window.speechSynthesis.speak(u);
       } catch (e) {
         resolve(false);
@@ -588,10 +608,18 @@
           if (blobUrl) {
             var ok = await playBlobUrl(blobUrl, gen);
             if (!ok && reader.gen === gen) {
-              await speakWithBrowser(seg.text, seg.lang, gen);
+              var spoke = await speakWithBrowser(seg.text, seg.lang, gen);
+              if (!spoke && seg.lang !== 'en' && reader.gen === gen) {
+                stopPlayback();
+                return;
+              }
             }
           } else {
-            await speakWithBrowser(seg.text, seg.lang, gen);
+            var spoke2 = await speakWithBrowser(seg.text, seg.lang, gen);
+            if (!spoke2 && seg.lang !== 'en' && reader.gen === gen) {
+              stopPlayback();
+              return;
+            }
           }
         }
       }
@@ -847,19 +875,29 @@
     if (reader.statusMsg) {
       ui.pos.textContent = reader.statusMsg;
     } else if (reader.items.length > 0 && reader.cur >= 0) {
-      ui.pos.textContent = 'Câu ' + (reader.cur + 1) + '/' + reader.items.length;
+      var engTag = '';
+      if (serverStatus.isFallback) {
+        engTag = ' · Google VN (máy VieNeu đang tắt)';
+      } else if (serverStatus.activeEngine) {
+        if (serverStatus.activeEngine.indexOf('nano:') === 0) engTag = ' · VieNeu ' + serverStatus.activeEngine.slice(5);
+        else if (serverStatus.activeEngine === 'edge:hoaimy') engTag = ' · Hoài My';
+        else if (serverStatus.activeEngine === 'edge:namminh') engTag = ' · Nam Minh';
+      }
+      ui.pos.textContent = 'Câu ' + (reader.cur + 1) + '/' + reader.items.length + engTag;
     } else {
       ui.pos.textContent = serverStatus.online && serverStatus.ready
-        ? '11 giọng Offline sẵn sàng'
-        : (serverStatus.checked && !serverStatus.online ? 'Dùng giọng trình duyệt' : 'Sẵn sàng');
+        ? '11 giọng VieNeu sẵn sàng'
+        : (serverStatus.online && serverStatus.fallbackReady ? 'Giọng Việt dự phòng sẵn sàng' : 'Sẵn sàng');
     }
 
     if (ui.netNote) {
       if (serverStatus.online && serverStatus.ready) {
-        ui.netNote.textContent = 'Trạng thái: Đã kết nối VieNeu Nano Offline (11 giọng 24 kHz)' +
+        ui.netNote.textContent = 'Trạng thái: Đã kết nối 11 giọng VieNeu Nano (' + (serverStatus.mode === 'remote-vieneu' ? 'qua cầu nối máy tính' : 'Offline tại máy') + ')' +
           (serverStatus.lastRtf ? ' · Tốc độ tạo: ' + Math.round(serverStatus.lastRtf * 100) + '% thời lượng câu.' : '.');
+      } else if (serverStatus.online && serverStatus.fallbackReady) {
+        ui.netNote.textContent = 'Chế độ Cloud dự phòng: Máy chủ VieNeu Nano đang tắt nên tự đọc bằng giọng Google Tiếng Việt (hoặc bật cầu nối VieNeu trên máy tính).';
       } else if (serverStatus.checked && !serverStatus.online) {
-        ui.netNote.textContent = 'Chế độ trình duyệt: Không thấy máy chủ /api/tts, tự động đọc bằng giọng thiết bị (hoặc nhập URL Cloudflare Tunnel ở trên).';
+        ui.netNote.textContent = 'Không kết nối được /api/tts. Hãy nhập URL máy chủ giọng đọc hoặc kiểm tra mạng.';
       } else {
         ui.netNote.textContent = 'Đang kiểm tra máy chủ giọng đọc VieNeu Nano...';
       }

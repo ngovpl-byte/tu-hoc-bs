@@ -47,6 +47,8 @@ const REQUIRED_MODEL_FILES = [
 
 let daemonProc = null;
 let startPromise = null;
+let remoteCache = { url: '', at: 0 };
+const googleCache = new Map();
 
 function isModelReadyOnDisk() {
   try {
@@ -62,9 +64,25 @@ function isModelReadyOnDisk() {
   }
 }
 
-async function pingDaemon(timeoutMs = 1500) {
+async function getRemoteTtsUrl(db) {
+  const envUrl = String(process.env.TTS_REMOTE_URL || '').trim().replace(/\/+$/, '');
+  if (envUrl) return envUrl;
+  if (process.env.NODE_ENV === 'test' || !db) return '';
+  if (Date.now() - remoteCache.at < 20000) return remoteCache.url;
   try {
-    const r = await fetch(`${DAEMON_BASE}/health`, { signal: AbortSignal.timeout(timeoutMs) });
+    const row = await db.prepare("SELECT value FROM settings WHERE key = 'tts_remote_url'").get();
+    const val = row && row.value ? String(row.value).trim().replace(/\/+$/, '') : '';
+    remoteCache = { url: /^https?:\/\//i.test(val) ? val : '', at: Date.now() };
+  } catch (e) {
+    remoteCache = { url: '', at: Date.now() };
+  }
+  return remoteCache.url;
+}
+
+async function pingUrl(baseUrl, timeoutMs = 1500) {
+  if (!baseUrl) return null;
+  try {
+    const r = await fetch(`${baseUrl}/health`, { signal: AbortSignal.timeout(timeoutMs) });
     if (!r.ok) return null;
     return await r.json();
   } catch (e) {
@@ -82,7 +100,7 @@ function getPythonCommand() {
 }
 
 async function ensureDaemon() {
-  const existing = await pingDaemon(1000);
+  const existing = await pingUrl(DAEMON_BASE, 1000);
   if (existing && existing.ok) return existing;
 
   if (startPromise) return startPromise;
@@ -112,7 +130,7 @@ async function ensureDaemon() {
 
       const deadline = Date.now() + 25000;
       while (Date.now() < deadline) {
-        const st = await pingDaemon(1200);
+        const st = await pingUrl(DAEMON_BASE, 1200);
         if (st && st.ok) return st;
         await new Promise((res) => {
           const t = setTimeout(res, 350);
@@ -128,39 +146,108 @@ async function ensureDaemon() {
   return startPromise;
 }
 
-async function getVoicesStatus({ autostart = false } = {}) {
-  const live = await pingDaemon(800);
-  if (live && live.ok) return live;
+function splitForGoogle(text, maxLen = 180) {
+  const clean = String(text || '').replace(/\s+/g, ' ').trim();
+  if (!clean) return [];
+  if (clean.length <= maxLen) return [clean];
+  const parts = [];
+  let rest = clean;
+  while (rest.length > maxLen) {
+    const slice = rest.slice(0, maxLen);
+    let cut = Math.max(slice.lastIndexOf('. '), slice.lastIndexOf(', '), slice.lastIndexOf('; '), slice.lastIndexOf(': '));
+    if (cut < maxLen / 3) cut = slice.lastIndexOf(' ');
+    if (cut <= 0) cut = maxLen;
+    parts.push(rest.slice(0, cut + 1).trim());
+    rest = rest.slice(cut + 1).trim();
+  }
+  if (rest) parts.push(rest);
+  return parts.filter(Boolean);
+}
 
-  if (autostart && process.env.NODE_ENV !== 'test') {
+async function synthesizeGoogleNode(text, lang = 'vi') {
+  const tl = lang === 'en' ? 'en' : 'vi';
+  const key = `${tl}|${text}`;
+  if (googleCache.has(key)) {
+    const cached = googleCache.get(key);
+    googleCache.delete(key);
+    googleCache.set(key, cached);
+    return {
+      buffer: cached,
+      contentType: 'audio/mpeg',
+      engine: `google-${tl}`,
+      rtf: '0',
+      fallback: true,
+    };
+  }
+
+  const chunks = splitForGoogle(text, 180);
+  const bufs = [];
+  for (const ch of chunks) {
+    const url = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${tl}&q=${encodeURIComponent(ch)}`;
+    const r = await fetch(url, {
+      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!r.ok) {
+      throw new Error(`Google TTS HTTP ${r.status}`);
+    }
+    bufs.push(Buffer.from(await r.arrayBuffer()));
+  }
+  const combined = Buffer.concat(bufs);
+  if (combined.length < 100) {
+    throw new Error('Google TTS trả về dữ liệu rỗng.');
+  }
+
+  googleCache.set(key, combined);
+  if (googleCache.size > 120) {
+    const firstKey = googleCache.keys().next().value;
+    if (firstKey !== undefined) googleCache.delete(firstKey);
+  }
+
+  return {
+    buffer: combined,
+    contentType: 'audio/mpeg',
+    engine: `google-${tl}`,
+    rtf: '0',
+    fallback: true,
+  };
+}
+
+async function getVoicesStatus({ db = null, autostart = false } = {}) {
+  const localDiskReady = isModelReadyOnDisk();
+  const localLive = await pingUrl(DAEMON_BASE, 800);
+  if (localLive && localLive.ok) {
+    return { ...localLive, mode: 'local-vieneu', fallbackReady: true };
+  }
+
+  if (localDiskReady && autostart && process.env.NODE_ENV !== 'test') {
     try {
-      return await ensureDaemon();
-    } catch (e) {
-      return {
-        ok: true,
-        ready: isModelReadyOnDisk(),
-        loaded: false,
-        downloading: false,
-        haveBytes: 0,
-        totalBytes: 281699969,
-        error: e.message || 'Chưa kết nối được Python TTS daemon',
-        lastRtf: 0,
-        nanoVoices: NANO_VOICES,
-        edgeVoices: EDGE_VOICES,
-        enVoices: EN_VOICES,
-      };
+      const started = await ensureDaemon();
+      if (started && started.ok) {
+        return { ...started, mode: 'local-vieneu', fallbackReady: true };
+      }
+    } catch (e) {}
+  }
+
+  const remoteUrl = await getRemoteTtsUrl(db);
+  if (remoteUrl) {
+    const remoteLive = await pingUrl(remoteUrl, 2500);
+    if (remoteLive && remoteLive.ok && remoteLive.ready) {
+      return { ...remoteLive, mode: 'remote-vieneu', fallbackReady: true };
     }
   }
 
   return {
     ok: true,
-    ready: isModelReadyOnDisk(),
+    ready: localDiskReady,
     loaded: false,
     downloading: false,
     haveBytes: 0,
     totalBytes: 281699969,
     error: '',
     lastRtf: 0,
+    mode: localDiskReady ? 'local-vieneu' : 'cloud-fallback',
+    fallbackReady: true,
     nanoVoices: NANO_VOICES,
     edgeVoices: EDGE_VOICES,
     enVoices: EN_VOICES,
@@ -178,13 +265,12 @@ async function triggerDownload() {
   return await r.json();
 }
 
-async function synthesizeSpeech({ text, voice = 'nano:Minh Quân', quality = 'fast', modelSpeed = 1.0 }) {
-  await ensureDaemon();
-  const r = await fetch(`${DAEMON_BASE}/synthesize`, {
+async function forwardSynthesize(baseUrl, payload, timeoutMs = 35000) {
+  const r = await fetch(`${baseUrl}/synthesize`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ text, voice, quality, modelSpeed }),
-    signal: AbortSignal.timeout(45000),
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(timeoutMs),
   });
   if (!r.ok) {
     let msg = `TTS lỗi (${r.status})`;
@@ -198,9 +284,38 @@ async function synthesizeSpeech({ text, voice = 'nano:Minh Quân', quality = 'fa
   return {
     buffer: Buffer.from(arrBuf),
     contentType: r.headers.get('content-type') || 'audio/wav',
-    engine: r.headers.get('x-tts-engine') || voice,
+    engine: r.headers.get('x-tts-engine') || payload.voice,
     rtf: r.headers.get('x-tts-rtf') || '0',
+    fallback: false,
   };
+}
+
+async function synthesizeSpeech({ db = null, text, voice = 'nano:Minh Quân', quality = 'fast', modelSpeed = 1.0 }) {
+  const payload = { text, voice, quality, modelSpeed };
+  const isEnVoice = voice === 'edge:jenny' || voice === 'edge:guy';
+
+  // 1. Ưu tiên Python daemon cục bộ nếu máy hiện tại có model VieNeu Nano
+  if (isModelReadyOnDisk()) {
+    try {
+      await ensureDaemon();
+      return await forwardSynthesize(DAEMON_BASE, payload, 45000);
+    } catch (e) {
+      // Thử sang cầu nối hoặc fallback bên dưới
+    }
+  }
+
+  // 2. Nếu đang chạy trên cloud (Render), chuyển tiếp về cầu nối máy tính mở lâu dài
+  const remoteUrl = await getRemoteTtsUrl(db);
+  if (remoteUrl) {
+    try {
+      return await forwardSynthesize(remoteUrl, payload, 35000);
+    } catch (e) {
+      // Nếu tunnel tạm ngắt, tự động chuyển sang giọng Việt Node.js bên dưới
+    }
+  }
+
+  // 3. Dự phòng 100% Node.js: luôn trả tiếng Việt chuẩn (không bao giờ trả 500 khiến trình duyệt đọc giọng Anh)
+  return await synthesizeGoogleNode(text, isEnVoice ? 'en' : 'vi');
 }
 
 function closeTtsService() {
@@ -220,5 +335,6 @@ module.exports = {
   getVoicesStatus,
   triggerDownload,
   synthesizeSpeech,
+  synthesizeGoogleNode,
   closeTtsService,
 };
