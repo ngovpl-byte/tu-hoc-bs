@@ -196,22 +196,52 @@ function createPaymentsRouter() {
     return '🎵 ' + base.replace(/^\d+-/, '').replace(/[-_]+/g, ' ').trim();
   }
 
-  async function handleMusicList(req, res) {
+  function getLocalMusicFiles() {
     const musicDir = path.join(__dirname, '..', 'public', 'music');
+    if (!fs.existsSync(musicDir)) return [];
+    return fs.readdirSync(musicDir).filter((n) => /\.(mp3|m4a|ogg|wav)$/i.test(n)).sort();
+  }
+
+  function makeTrackObj(filename) {
+    const fileUrl = `/music/${encodeURIComponent(filename)}`;
+    return {
+      title: formatTrackTitle(filename),
+      file: fileUrl,
+      url: fileUrl,
+      type: 'audio'
+    };
+  }
+
+  // Nhạc nền ngoài web (/hoc/<slug>): giữ nguyên 9 bản nhạc cũ trước, nối thêm Ghibli
+  router.get('/music', async (req, res) => {
     const seen = new Set();
     const tracks = [];
 
-    if (fs.existsSync(musicDir)) {
-      for (const f of fs.readdirSync(musicDir).filter((n) => /\.(mp3|m4a|ogg|wav)$/i.test(n)).sort()) {
-        seen.add(f);
-        const fileUrl = `/music/${encodeURIComponent(f)}`;
-        tracks.push({
-          title: formatTrackTitle(f),
-          file: fileUrl,
-          url: fileUrl,
-          type: 'audio'
-        });
-      }
+    const remote = await remoteTracks();
+    for (const item of remote) {
+      const f = typeof item === 'string' ? item : item && item.file;
+      if (!f || seen.has(f)) continue;
+      seen.add(f);
+      tracks.push(makeTrackObj(f));
+    }
+
+    for (const f of getLocalMusicFiles()) {
+      if (seen.has(f)) continue;
+      seen.add(f);
+      tracks.push(makeTrackObj(f));
+    }
+
+    res.json({ tracks });
+  });
+
+  // Nhạc nền bên trong app tự học: ưu tiên Buổi hòa âm Ghibli (public/music)
+  router.get('/focus-music', async (req, res) => {
+    const seen = new Set();
+    const tracks = [];
+
+    for (const f of getLocalMusicFiles()) {
+      seen.add(f);
+      tracks.push(makeTrackObj(f));
     }
 
     if (tracks.length === 0) {
@@ -220,21 +250,12 @@ function createPaymentsRouter() {
         const f = typeof item === 'string' ? item : item && item.file;
         if (!f || seen.has(f)) continue;
         seen.add(f);
-        const fileUrl = `/music/${encodeURIComponent(f)}`;
-        tracks.push({
-          title: formatTrackTitle(f),
-          file: fileUrl,
-          url: fileUrl,
-          type: 'audio'
-        });
+        tracks.push(makeTrackObj(f));
       }
     }
 
     res.json({ tracks });
-  }
-
-  router.get('/music', handleMusicList);
-  router.get('/focus-music', handleMusicList);
+  });
 
   return router;
 }

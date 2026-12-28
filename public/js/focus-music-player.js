@@ -234,7 +234,7 @@
           '<div class="music-dock-head">' +
             '<div class="music-dock-title">' +
               '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>' +
-              '<span>Nhạc nền Tự học · Buổi hòa âm Ghibli &amp; Pomodoro</span>' +
+              '<span>Âm thanh Tập trung MP3 &amp; Pomodoro</span>' +
               '<span class="music-dock-count">' + tracks.length + ' bản MP3</span>' +
             '</div>' +
             '<div class="music-dock-actions">' +
@@ -553,7 +553,8 @@
   }
 
   if (loadingTracks) {
-    fetch('/api/music')
+    var apiEndpoint = dockEl ? '/api/music' : '/api/focus-music';
+    fetch(apiEndpoint)
       .then(function (r) { return r.json(); })
       .then(function (data) {
         loadingTracks = false;
