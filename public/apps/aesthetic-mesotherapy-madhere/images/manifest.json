@@ -1,1127 +1,290 @@
 [
   {
+    "file": "img_010.jpg",
+    "width": 424,
+    "height": 323,
+    "chapter": "1",
+    "figureCode": "Hình 1.1",
+    "caption": "Bác sĩ Michel Pistor, người sáng lập liệu pháp mesotherapy tại Pháp năm 1952."
+  },
+  {
     "file": "img_001.jpg",
     "width": 424,
     "height": 346,
     "chapter": "1",
-    "figureCode": "Hình tr.17",
-    "caption": "Hình 1.1 Độ sâu tiêm khác nhau trong phương pháp mesotherapy cổ điển sẽ thay đổi tùy thuộc vào độ dày của da tại vị trí tiêm cụ thể. (Trích dẫn từ Bonnet et al,3 với sự cho phép. Ảnh được Hiệp hội Mesotherapy Pháp, SFM chứng thực cho DIU de Mésothérapie de Par",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "figureCode": "Hình 1.2",
+    "caption": "Phân tầng độ sâu tiêm trong mesotherapy cổ điển: thượng bì (E), trung bì nông (SD), trung bì sâu (DD) và mô dưới da (H)."
   },
   {
     "file": "img_002.jpg",
     "width": 424,
     "height": 526,
-    "chapter": "1",
-    "figureCode": "Hình tr.22",
-    "caption": "Hình 2.2 Sơ đồ quá trình biệt hóa biểu bì. (Ảnh do Tiến sĩ Paul E Bowden, Đại học Cardiff cung cấp.) lớp hạt và lớp sừng (Hình 2.2).",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "2",
+    "figureCode": "Hình 2.1",
+    "caption": "Sơ đồ quá trình biệt hóa của tế bào sừng từ lớp đáy lên lớp hạt và lớp sừng bảo vệ."
   },
   {
     "file": "img_003.jpg",
     "width": 424,
     "height": 550,
-    "chapter": "1",
-    "figureCode": "Hình tr.23",
-    "caption": "Hình 2.3. Ảnh hiển vi điện tử của các tế bào lớp sừng, không có nhân và bào quan. Mũi tên màu đen chỉ vào mảng bám liên kết desmosome. (Ảnh do Tiến sĩ Paul E Bowden, Đại học Cardiff cung cấp.)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "2",
+    "figureCode": "Hình 2.2",
+    "caption": "Ảnh hiển vi điện tử tế bào lớp sừng liên kết chặt qua các cầu nối desmosome (mũi tên đen)."
   },
   {
     "file": "img_004.jpg",
     "width": 424,
     "height": 696,
-    "chapter": "1",
-    "figureCode": "Hình tr.24",
-    "caption": "Hình 2.4 Mẫu sinh thiết được nhuộm đỏ bằng dung dịch ưa lipid (oil red O) và protein được nhuộm xanh lam/xanh lục bằng dung dịch bromocresol green trong nước, làm nổi bật mô mỡ dưới da và tuyến bã nhờn (màu đỏ) và collagen ở lớp hạ bì (màu xanh lục). (Ảnh do T",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "2",
+    "figureCode": "Hình 2.3",
+    "caption": "Mẫu sinh thiết da nhuộm đặc hiệu làm nổi bật sợi collagen trung bì (xanh lục) và mô mỡ dưới da (đỏ)."
   },
   {
     "file": "img_005.jpg",
     "width": 424,
     "height": 198,
-    "chapter": "1",
-    "figureCode": "Hình tr.25",
-    "caption": "Hình 2.5 Sơ đồ cấu tạo của nguyên bào sợi và tế bào sợi. A Nguyên bào sợi chứa nhiều lưới nội chất. cho thấy hoạt động cao của nó trong việc sản xuất chất nền. và collagen trong lớp hạ bì.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "2",
+    "figureCode": "Hình 2.4",
+    "caption": "Cấu tạo siêu thể nguyên bào sợi giàu lưới nội chất hạt phục vụ tổng hợp collagen và chất nền ngoại bào."
   },
   {
     "file": "img_006.jpg",
     "width": 424,
     "height": 463,
-    "chapter": "1",
-    "figureCode": "Hình tr.27",
-    "caption": "Hình 2.6. Mỡ cellulite. Da có nhiều vết lõm, trông giống như \"nệm\" hoặc \"vỏ cam\".",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "2",
+    "figureCode": "Hình 2.5",
+    "caption": "Hình ảnh lâm sàng cellulite vùng đùi – mông với bề mặt da lồi lõm dạng vỏ cam đặc trưng."
   },
   {
     "file": "img_007.jpg",
     "width": 424,
     "height": 554,
-    "chapter": "1",
-    "figureCode": "Hình tr.27",
-    "caption": "Hình 2.7 Lão hóa nội tại. Ảnh chụp một phụ nữ khoảng 60 tuổi với chỉ một chút tăng sắc tố nhẹ và nếp nhăn nhỏ trên mặt.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "2",
+    "figureCode": "Hình 2.6",
+    "caption": "Lão hóa nội sinh ở phụ nữ 60 tuổi: da mỏng, nếp nhăn mảnh và thay đổi sắc tố nhẹ."
   },
   {
     "file": "img_008.jpg",
     "width": 425,
     "height": 646,
-    "chapter": "1",
-    "figureCode": "Hình tr.28",
-    "caption": "Hình 2.8 Lão hóa do tác động bên ngoài. Ảnh chụp một phụ nữ khoảng 60 tuổi với làn da dày và nhiều nếp nhăn sâu trên mặt. Bà hút thuốc nhiều và tiếp xúc quá nhiều với ánh nắng mặt trời.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_009.jpg",
-    "width": 424,
-    "height": 152,
-    "chapter": "1",
-    "figureCode": "Hình tr.28",
-    "caption": "Hình 2.9 Nhuộm Hematoxylin và eosin (H&E) lớp biểu bì cho thấy bảy lớp tế bào biểu bì và sự nhuộm màu melanin. (Ảnh do Tiến sĩ Paul E Bowden, Đại học Cardiff cung cấp.) đẩy nhanh quá trình lão hóa tự nhiên.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_010.jpg",
-    "width": 424,
-    "height": 323,
-    "chapter": "1",
-    "figureCode": "Hình tr.32",
-    "caption": "Hình 3.1. Tiến sĩ Michel Pistor.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "2",
+    "figureCode": "Hình 2.7",
+    "caption": "Lão hóa ngoại sinh nặng do tiếp xúc ánh nắng nhiều và hút thuốc: da dày thô, nếp nhăn sâu."
   },
   {
     "file": "img_011.jpg",
     "width": 424,
     "height": 272,
-    "chapter": "2",
-    "figureCode": "Hình tr.45",
-    "caption": "Hình 5.1 Liệu pháp mesotherapy có hỗ trợ. Sử dụng máy tiêm điện tử trong liệu pháp mesotherapy.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "4",
+    "figureCode": "Hình 4.1",
+    "caption": "Thực hành tiêm mesotherapy với sự hỗ trợ của súng tiêm điện tử (mesogun) giúp kiểm soát đều độ sâu và liều thuốc."
   },
   {
     "file": "img_012.jpg",
     "width": 425,
     "height": 132,
-    "chapter": "2",
-    "figureCode": "Hình tr.45",
-    "caption": "Hình 5.2 Kim tiêm mesotherapy 4 mm.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "4",
+    "figureCode": "Hình 4.2",
+    "caption": "Kim Lebel dài 4 mm tiêu chuẩn dùng cho các kỹ thuật tiêm lớp trung bì."
   },
   {
     "file": "img_013.jpg",
     "width": 425,
     "height": 213,
-    "chapter": "2",
-    "figureCode": "Hình tr.45",
-    "caption": "Hình 5.3 Kim 13 mm trong liệu pháp mesotherapy.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_014.jpg",
-    "width": 426,
-    "height": 365,
-    "chapter": "2",
-    "figureCode": "Hình tr.46",
-    "caption": "Hình 5.4. Ví dụ về một thiết bị phun tự động của Meso- System.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_015.jpg",
-    "width": 423,
-    "height": 371,
-    "chapter": "2",
-    "figureCode": "Hình tr.46",
-    "caption": "Hình 5.5 Các thế hệ thiết bị DHN.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "4",
+    "figureCode": "Hình 4.3",
+    "caption": "Kim dài 13 mm chuyên dụng cho kỹ thuật tiêm tan mỡ sâu vào lớp hạ bì – mô dưới da."
   },
   {
     "file": "img_016.jpg",
     "width": 424,
     "height": 324,
-    "chapter": "2",
-    "figureCode": "Hình tr.47",
-    "caption": "Hình 5.6 Kỹ thuật tiêm trong biểu bì đặc biệt hữu ích. Hữu ích cho da mặt.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "4",
+    "figureCode": "Hình 4.4",
+    "caption": "Kỹ thuật tiêm trong thượng bì (IED) với góc kim rất nông, phù hợp trẻ hóa vùng da mặt nhạy cảm."
   },
   {
     "file": "img_017.jpg",
     "width": 425,
     "height": 308,
-    "chapter": "2",
-    "figureCode": "Hình tr.48",
-    "caption": "Hình 5.7 Sự hình thành của một nốt sẩn.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "4",
+    "figureCode": "Hình 4.5",
+    "caption": "Kỹ thuật tạo sẩn (papule) ở ranh giới thượng bì – trung bì nông."
   },
   {
     "file": "img_018.jpg",
     "width": 425,
     "height": 308,
-    "chapter": "2",
-    "figureCode": "Hình tr.48",
-    "caption": "Hình 5.8. Phương pháp Nappage thường được sử dụng trong điều trị cellulite.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "4",
+    "figureCode": "Hình 4.6",
+    "caption": "Kỹ thuật Nappage thực hiện liên hoàn trên diện rộng trong điều trị cellulite."
   },
   {
     "file": "img_019.jpg",
     "width": 424,
     "height": 326,
-    "chapter": "2",
-    "figureCode": "Hình tr.48",
-    "caption": "Hình 5.9 Kỹ thuật tiêm từng điểm (PPP).",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_020.jpg",
-    "width": 425,
-    "height": 284,
-    "chapter": "2",
-    "figureCode": "Hình tr.58",
-    "caption": "Hình 7.1 Tiến sĩ Michel Louis Paul Pistor, cha của Liệu pháp mesotherapy.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_021.jpg",
-    "width": 424,
-    "height": 326,
-    "chapter": "2",
-    "figureCode": "Hình tr.61",
-    "caption": "Hình 7.2 Tiến sĩ Pistor với súng mesogun Pistormatic.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_022.jpg",
-    "width": 425,
-    "height": 297,
-    "chapter": "2",
-    "figureCode": "Hình tr.62",
-    "caption": "Hình 7.4 Mesogun.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_023.jpg",
-    "width": 424,
-    "height": 613,
-    "chapter": "2",
-    "figureCode": "Hình tr.63",
-    "caption": "Hình minh họa trang 63 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_024.jpg",
-    "width": 424,
-    "height": 322,
-    "chapter": "2",
-    "figureCode": "Hình tr.63",
-    "caption": "Hình 7.5 (A) Các dấu hiệu trên bệnh nhân. (B) Buổi điều trị.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_025.jpg",
-    "width": 426,
-    "height": 298,
-    "chapter": "3",
-    "figureCode": "Hình tr.64",
-    "caption": "Hình minh họa trang 64 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_026.jpg",
-    "width": 426,
-    "height": 298,
-    "chapter": "3",
-    "figureCode": "Hình tr.64",
-    "caption": "Hình 7.6 Kết quả phẫu thuật tạo hình mạc treo. (A) Trước điều trị, (B) sau điều trị.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_027.jpg",
-    "width": 424,
-    "height": 209,
-    "chapter": "3",
-    "figureCode": "Hình tr.64",
-    "caption": "Hình minh họa trang 64 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_028.jpg",
-    "width": 425,
-    "height": 210,
-    "chapter": "3",
-    "figureCode": "Hình tr.64",
-    "caption": "Hình 7.7 Kết quả phẫu thuật tạo hình mạc treo. (A) Trước điều trị, (B) sau điều trị.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_029.jpg",
-    "width": 424,
-    "height": 363,
-    "chapter": "3",
-    "figureCode": "Hình tr.65",
-    "caption": "Hình minh họa trang 65 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_030.jpg",
-    "width": 424,
-    "height": 358,
-    "chapter": "3",
-    "figureCode": "Hình tr.65",
-    "caption": "Hình minh họa trang 65 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_031.jpg",
-    "width": 424,
-    "height": 282,
-    "chapter": "3",
-    "figureCode": "Hình tr.65",
-    "caption": "Hình 7.8 (A) Vết bầm tím tại vị trí tiêm. (B) Nhiễm trùng do vi khuẩn Mycobacterium gây ra do kỹ thuật vô trùng kém và xử lý sai các vật tư vô trùng. (C) Hiện tượng ban đỏ đặc trưng xuất hiện ngay sau khi điều trị. ment.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_032.jpg",
-    "width": 425,
-    "height": 574,
-    "chapter": "3",
-    "figureCode": "Hình tr.74",
-    "caption": "Hình 8.1. Bệnh nhân này đã được hút mỡ bụng. 3 tuần trước. Cô ấy không mặc quần áo bó sát và Đến tái khám vì có các vết lõm dạng đường thẳng. Chỉ những vùng bị lõm được điều trị bằng PPC cộng với collagen-nase, nồng độ 1/10. Tuần sau đó, hầu hết các vùng khác ",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_033.jpg",
-    "width": 424,
-    "height": 327,
-    "chapter": "3",
-    "figureCode": "Hình tr.74",
-    "caption": "Hình 8.2. Một người mẹ 47 tuổi bị giãn cơ bụng sau sinh và loạn dưỡng mỡ vùng bụng, hông và eo. Trái: ảnh trước phẫu thuật. Phải: 6 tuần sau phẫu thuật. Phẫu thuật tạo hình bụng kết hợp tiêm tan mỡ vùng hông và eo. và các ngấn mỡ lưng. Các mũi tiêm này kết hợp",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_034.jpg",
-    "width": 425,
-    "height": 264,
-    "chapter": "3",
-    "figureCode": "Hình tr.77",
-    "caption": "Hình 8.3 Một phụ nữ 41 tuổi phàn nàn về tình trạng đột ngột xuất hiện chứng loạn dưỡng mỡ vùng hông và mỡ thừa vùng lưng sau khi cắt bỏ tử cung. Bên trái: trước khi điều trị. Bên phải: 4 tuần sau lần tiêm thứ ba vào vùng hông và mỡ thừa vùng lưng: các lần điều",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_035.jpg",
-    "width": 873,
-    "height": 646,
-    "chapter": "3",
-    "figureCode": "Hình tr.78",
-    "caption": "Hình 8.4 Một phụ nữ 34 tuổi bị tích mỡ hai bên hông và biến dạng bụng. Cô ấy đã trải qua ba lần tiêm vào vùng bụng và bốn lần điều trị viêm mô tế bào ở đùi. Trái: trước khi tiêm. Phải: 4 tuần sau lần tiêm cuối cùng.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_036.jpg",
-    "width": 424,
-    "height": 311,
-    "chapter": "3",
-    "figureCode": "Hình tr.79",
-    "caption": "Hình 8.5. Một phụ nữ 46 tuổi trước (trái) và 3 tháng sau (phải) khi thực hiện kết hợp phương pháp tiêm tan mỡ và hút mỡ Vaser vùng cổ. Bà cũng đã trải qua phẫu thuật chỉnh hình đầu mũi.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_037.jpg",
-    "width": 872,
-    "height": 657,
-    "chapter": "3",
-    "figureCode": "Hình tr.80",
-    "caption": "Hình 8.6 Một phụ nữ châu Á 38 tuổi trước (trái) và 3 tháng sau (phải) khi tiêm tan mỡ ở vùng cằm, má và đường viền hàm dưới. Chỉ cần hai lần tiêm là đạt được kết quả này, cho thấy sự cải thiện rõ rệt.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_038.jpg",
-    "width": 425,
-    "height": 283,
-    "chapter": "3",
-    "figureCode": "Hình tr.85",
-    "caption": "Hình minh họa trang 85 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_039.jpg",
-    "width": 426,
-    "height": 268,
-    "chapter": "3",
-    "figureCode": "Hình tr.85",
-    "caption": "Hình 9.1 Điều trị bọng mắt dưới ở thời điểm ban đầu (A) và sau 15 ngày theo dõi (B).",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_040.jpg",
-    "width": 426,
-    "height": 621,
-    "chapter": "3",
-    "figureCode": "Hình tr.85",
-    "caption": "Hình 9.2 Điều trị các mô mỡ bằng phosphatidylcholine (PPC). Trên: trước khi điều trị bằng PPC. Dưới: sau khi điều trị. PPC.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_041.jpg",
-    "width": 425,
-    "height": 608,
-    "chapter": "3",
-    "figureCode": "Hình tr.87",
-    "caption": "Hình 9.3. Sự cải thiện về hình dáng khuôn mặt nhờ PPC.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_042.jpg",
-    "width": 424,
-    "height": 596,
-    "chapter": "3",
-    "figureCode": "Hình tr.87",
-    "caption": "Hình 9.4. Hình chiếu bên trái của NSBC trước (trên) và sau (dưới) thủ thuật với PPC.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_043.jpg",
-    "width": 425,
-    "height": 305,
-    "chapter": "3",
-    "figureCode": "Hình tr.88",
-    "caption": "Hình minh họa trang 88 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_044.jpg",
-    "width": 424,
-    "height": 305,
-    "chapter": "3",
-    "figureCode": "Hình tr.88",
-    "caption": "Hình 9.5. Hình chiếu nghiêng bên phải của cùng bệnh nhân được hiển thị trong Hình 9.4.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_045.jpg",
-    "width": 425,
-    "height": 284,
-    "chapter": "3",
-    "figureCode": "Hình tr.88",
-    "caption": "Hình minh họa trang 88 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_046.jpg",
-    "width": 424,
-    "height": 284,
-    "chapter": "3",
-    "figureCode": "Hình tr.88",
-    "caption": "Hình 9.6 Điều trị bọng mắt dưới ở bệnh nhân lớn tuổi bằng PPC. Trái: trước khi điều trị bằng PPC. Phải: sau khi điều trị bằng PPC.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_047.jpg",
-    "width": 422,
-    "height": 302,
-    "chapter": "3",
-    "figureCode": "Hình tr.88",
-    "caption": "Hình minh họa trang 88 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_048.jpg",
-    "width": 424,
-    "height": 301,
-    "chapter": "3",
-    "figureCode": "Hình tr.88",
-    "caption": "Hình 9.7 Điều trị bọng mắt dưới của một bệnh nhân trẻ tuổi trước (trái) và sau (phải) khi thực hiện PPC.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_049.jpg",
-    "width": 425,
-    "height": 265,
-    "chapter": "3",
-    "figureCode": "Hình tr.89",
-    "caption": "Hình minh họa trang 89 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_050.jpg",
-    "width": 424,
-    "height": 265,
-    "chapter": "3",
-    "figureCode": "Hình tr.89",
-    "caption": "Hình 9.8 NSBC: điều trị các nếp gấp và mỡ lưng trước (trái) và sau hai buổi điều trị (phải) bằng PPC.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_051.jpg",
-    "width": 425,
-    "height": 258,
-    "chapter": "3",
-    "figureCode": "Hình tr.89",
-    "caption": "Hình minh họa trang 89 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_052.jpg",
-    "width": 425,
-    "height": 259,
-    "chapter": "3",
-    "figureCode": "Hình tr.89",
-    "caption": "Hình 9.9 Kết quả của cùng một bệnh nhân được hiển thị trong Hình 9.8 sau khi (bên phải) hoàn thành liệu pháp điều trị bằng PPC.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_053.jpg",
-    "width": 425,
-    "height": 287,
-    "chapter": "3",
-    "figureCode": "Hình tr.89",
-    "caption": "Hình minh họa trang 89 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_054.jpg",
-    "width": 424,
-    "height": 287,
-    "chapter": "3",
-    "figureCode": "Hình tr.89",
-    "caption": "Hình minh họa trang 89 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_055.jpg",
-    "width": 425,
-    "height": 278,
-    "chapter": "3",
-    "figureCode": "Hình tr.89",
-    "caption": "Hình minh họa trang 89 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_056.jpg",
-    "width": 426,
-    "height": 326,
-    "chapter": "3",
-    "figureCode": "Hình tr.94",
-    "caption": "Hình 10.1. Ví dụ về thiết bị trị liệu bằng cacbon. (Bài viết được in lại với sự cho phép của BacMed Medical Export.)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_057.jpg",
-    "width": 427,
-    "height": 328,
-    "chapter": "3",
-    "figureCode": "Hình tr.94",
-    "caption": "Hình 10.2 Minh họa kỹ thuật trị liệu bằng cacbon. (Được in lại với sự cho phép của Carbossi USA và NuTec International.) liên quan đến vi tuần hoàn và nhằm mục đích Liệu pháp carboxytherapy cải thiện tình trạng cellulite bằng cách tăng cường lưu thông máu tron",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_058.jpg",
-    "width": 424,
-    "height": 541,
-    "chapter": "3",
-    "figureCode": "Hình tr.97",
-    "caption": "Hình minh họa trang 97 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "4",
+    "figureCode": "Hình 4.7",
+    "caption": "Kỹ thuật tiêm từng điểm sâu (PPP) vuông góc với bề mặt da."
   },
   {
     "file": "img_059.jpg",
     "width": 424,
     "height": 541,
-    "chapter": "3",
-    "figureCode": "Hình tr.97",
-    "caption": "Hình 10.3 Mặt sau (A) và mặt bên (B) của bệnh nhân không có dấu hiệu cellulite (cấp độ 0 theo phân loại của tác giả).",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_060.jpg",
-    "width": 424,
-    "height": 499,
-    "chapter": "3",
-    "figureCode": "Hình tr.97",
-    "caption": "Hình 10.4. Hình ảnh nhìn từ phía sau của một bệnh nhân với tổn thương tối thiểu. Có bằng chứng lâm sàng về cellulite (độ 1). Có sẹo từ lần hút mỡ trước ở mặt sau đùi.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "5",
+    "figureCode": "Hình 5.1",
+    "caption": "Bệnh nhân độ 0 không có dấu hiệu cellulite ở cả tư thế nhìn sau và nhìn nghiêng."
   },
   {
     "file": "img_061.jpg",
     "width": 424,
     "height": 499,
-    "chapter": "3",
-    "figureCode": "Hình tr.97",
-    "caption": "Hình 10.5 Mặt ngoài đùi của bệnh nhân bị bệnh độ 2. cellulite.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "5",
+    "figureCode": "Hình 5.2",
+    "caption": "Cellulite độ 2 vùng mặt ngoài đùi với bề mặt vỏ cam lộ rõ ở tư thế đứng."
   },
   {
     "file": "img_062.jpg",
     "width": 425,
     "height": 534,
-    "chapter": "3",
-    "figureCode": "Hình tr.98",
-    "caption": "Hình 10.6. Hình ảnh mặt bên đùi của bệnh nhân bị cellulite độ 3. Có dấu hiệu da chùng, phù nề, suy tĩnh mạch và cứng da.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "5",
+    "figureCode": "Hình 5.3",
+    "caption": "Cellulite độ 3 kèm da chùng nhão, phù nề và dấu hiệu suy tĩnh mạch nông."
   },
   {
     "file": "img_063.jpg",
     "width": 425,
     "height": 522,
-    "chapter": "3",
-    "figureCode": "Hình tr.98",
-    "caption": "Hình 10.7. Hình ảnh nhìn từ phía sau của bệnh nhân ở mức độ 4. cellulite.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "5",
+    "figureCode": "Hình 5.4",
+    "caption": "Cellulite độ 4 mức độ nặng với các vùng lõm sâu và xơ cứng mô dưới da rõ rệt."
   },
   {
-    "file": "img_064.jpg",
+    "file": "img_024.jpg",
     "width": 424,
-    "height": 534,
-    "chapter": "3",
-    "figureCode": "Hình tr.98",
-    "caption": "Hình 10.8 Mặt ngoài đùi của cùng bệnh nhân (mức độ 4).",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "height": 322,
+    "chapter": "6",
+    "figureCode": "Hình 6.1",
+    "caption": "Đánh dấu vùng mỡ tích tụ và thực hiện tiêm điểm sâu theo lưới ô vuông chuẩn hóa."
   },
   {
-    "file": "img_065.jpg",
-    "width": 425,
-    "height": 508,
-    "chapter": "3",
-    "figureCode": "Hình tr.100",
-    "caption": "Hình minh họa trang 100 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "file": "img_026.jpg",
+    "width": 426,
+    "height": 298,
+    "chapter": "6",
+    "figureCode": "Hình 6.2",
+    "caption": "Kết quả thu gọn đường nét vùng bụng và hông sau liệu trình tạo hình cơ thể không phẫu thuật."
+  },
+  {
+    "file": "img_039.jpg",
+    "width": 426,
+    "height": 268,
+    "chapter": "7",
+    "figureCode": "Hình 7.1",
+    "caption": "Cải thiện bọng mỡ mi dưới sau điều trị bằng tiêm vi liều PPC (trước và sau theo dõi 15 ngày)."
+  },
+  {
+    "file": "img_037.jpg",
+    "width": 872,
+    "height": 657,
+    "chapter": "7",
+    "figureCode": "Hình 7.2",
+    "caption": "Bệnh nhân nữ châu Á trước (trái) và 3 tháng sau (phải) tiêm tan mỡ vùng cằm, má dưới và đường viền hàm."
+  },
+  {
+    "file": "img_033.jpg",
+    "width": 424,
+    "height": 327,
+    "chapter": "7",
+    "figureCode": "Hình 7.3",
+    "caption": "Chỉnh sửa vùng mỡ sót và bất đối xứng bụng – hông sau tạo hình bằng liệu trình tiêm tan mỡ kết hợp."
+  },
+  {
+    "file": "img_050.jpg",
+    "width": 424,
+    "height": 265,
+    "chapter": "7",
+    "figureCode": "Hình 7.4",
+    "caption": "Cải thiện các nếp gấp mỡ vùng lưng trước (trái) và sau hai buổi tiêm PPC/DC (phải)."
   },
   {
     "file": "img_066.jpg",
     "width": 424,
     "height": 508,
-    "chapter": "3",
-    "figureCode": "Hình tr.100",
-    "caption": "Hình 10.9 Hình ảnh nhìn từ phía trước của bệnh nhân trước (A) và sau (B) khi trải qua hai lần điều trị mesotherapy và một lần điều trị khác. Liệu trình tiêm tan mỡ để đạt hiệu quả tổng hợp.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_067.jpg",
-    "width": 425,
-    "height": 508,
-    "chapter": "3",
-    "figureCode": "Hình tr.100",
-    "caption": "Hình minh họa trang 100 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_068.jpg",
-    "width": 424,
-    "height": 508,
-    "chapter": "3",
-    "figureCode": "Hình tr.100",
-    "caption": "Hình 10.10 Hình ảnh nhìn từ phía sau trước (A) và sau (B) của cùng một bệnh nhân như trong Hình 10.9.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_069.jpg",
-    "width": 424,
-    "height": 508,
-    "chapter": "3",
-    "figureCode": "Hình tr.101",
-    "caption": "Hình minh họa trang 101 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_070.jpg",
-    "width": 424,
-    "height": 508,
-    "chapter": "3",
-    "figureCode": "Hình tr.101",
-    "caption": "Hình 10.11 Hình ảnh nhìn từ bên trái của cùng một bệnh nhân trước (A) và sau (B) các phương pháp điều trị được mô tả trong Hình 10.9.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_071.jpg",
-    "width": 424,
-    "height": 399,
-    "chapter": "3",
-    "figureCode": "Hình tr.101",
-    "caption": "Hình minh họa trang 101 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "8",
+    "figureCode": "Hình 8.1",
+    "caption": "Cải thiện tình trạng cellulite và đường nét đùi trước (A) và sau hai buổi mesotherapy kết hợp tạo hình (B)."
   },
   {
     "file": "img_072.jpg",
     "width": 424,
     "height": 399,
-    "chapter": "3",
-    "figureCode": "Hình tr.101",
-    "caption": "Hình 10.12 (A) Bệnh nhân bị cellulite độ 4 theo phân loại mới. (B) Hình ảnh bệnh nhân sau bốn buổi điều trị. Điều trị cellulite bằng PPC/DX làm thành phần chính. Lưu ý sự cải thiện về độ săn chắc, đàn hồi của da và Làm mịn kết cấu da. (Ảnh do Tiến sĩ Diane Dun",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_073.jpg",
-    "width": 424,
-    "height": 327,
-    "chapter": "3",
-    "figureCode": "Hình tr.102",
-    "caption": "Hình minh họa trang 102 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_074.jpg",
-    "width": 426,
-    "height": 326,
-    "chapter": "3",
-    "figureCode": "Hình tr.102",
-    "caption": "Hình 10.13 Ví dụ về vùng đùi và đầu gối phía xa của bệnh nhân được điều trị bằng phương pháp tiêm tan mỡ. (A) Trước khi điều trị. (B) Kết quả sau hai buổi điều trị. Lưu ý rằng có sự cải thiện về kết cấu da và độ săn chắc rõ rệt, mặc dù chỉ điều trị các vùng mỡ",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_075.jpg",
-    "width": 425,
-    "height": 326,
-    "chapter": "3",
-    "figureCode": "Hình tr.102",
-    "caption": "Hình minh họa trang 102 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_076.jpg",
-    "width": 424,
-    "height": 326,
-    "chapter": "3",
-    "figureCode": "Hình tr.102",
-    "caption": "Hình 10.14 Vùng đùi ngoài của bệnh nhân này đã được điều trị bằng một liệu trình tiêm tan mỡ. (A) Trước điều trị. (B) Khoảng 2 tháng sau một buổi điều trị, bệnh nhân đã giảm được 4 cm chu vi đùi. Lưu ý sự cải thiện về độ săn chắc của da, do đó đã cải thiện một",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_077.jpg",
-    "width": 425,
-    "height": 463,
-    "chapter": "4",
-    "figureCode": "Hình tr.103",
-    "caption": "Hình minh họa trang 103 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_078.jpg",
-    "width": 424,
-    "height": 463,
-    "chapter": "4",
-    "figureCode": "Hình tr.103",
-    "caption": "Hình 10.15 Điều trị bằng phương pháp tiêm tan mỡ. (A) Trước khi điều trị. (B) Sau một buổi điều trị, cho thấy sự cải thiện về kích thước (giảm chu vi đùi khoảng 3 cm).",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_079.jpg",
-    "width": 424,
-    "height": 476,
-    "chapter": "4",
-    "figureCode": "Hình tr.110",
-    "caption": "Hình 11.2 Bệnh nhân trước khi điều trị bằng phương pháp mesoglow. Lưu ý các tổn thương do ánh nắng và vẻ ngoài xanh xao của da.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "8",
+    "figureCode": "Hình 8.2",
+    "caption": "Bệnh nhân cellulite độ 4 trước điều trị (A) và đáp ứng làm mịn bề mặt da sau 4 buổi điều trị (B)."
   },
   {
     "file": "img_080.jpg",
     "width": 424,
     "height": 325,
-    "chapter": "4",
-    "figureCode": "Hình tr.110",
-    "caption": "Hình 11.3 Hiệu suất của phương pháp phát sáng trung gian (mesoglow) sử dụng kim 30 gauge và ống tiêm 3 cc thông qua kỹ thuật IED.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "8",
+    "figureCode": "Hình 8.3",
+    "caption": "Thực hành tiêm Mesoglow vùng mặt bằng kim 30G và bơm tiêm 3 mL theo kỹ thuật điểm nông."
   },
   {
     "file": "img_081.jpg",
     "width": 425,
     "height": 533,
-    "chapter": "4",
-    "figureCode": "Hình tr.111",
-    "caption": "Hình 11.4 Bệnh nhân ngay sau khi điều trị bằng phương pháp Mesoglow. Lưu ý sự cải thiện tinh tế nhưng rõ rệt về vẻ ngoài của làn da. Bệnh nhân nhận thấy da mình \"cảm thấy dễ chịu hơn và bớt khô hơn\".",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_082.jpg",
-    "width": 425,
-    "height": 457,
-    "chapter": "4",
-    "figureCode": "Hình tr.111",
-    "caption": "Hình 11.6. Bệnh nhân bị chứng đỏ mặt ảnh hưởng đến vùng mũi và má trước khi điều trị bằng phương pháp mesoglow.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_083.jpg",
-    "width": 424,
-    "height": 533,
-    "chapter": "4",
-    "figureCode": "Hình tr.111",
-    "caption": "Hình 11.5. Cùng một bệnh nhân 2 tuần sau buổi điều trị mesoglow đầu tiên (và tiêm Botox liều thấp [Allergen, Inc., Irvin, California] vào trán, vùng giữa hai lông mày và quanh khóe mắt). Da vẫn giữ được vẻ \"rạng rỡ\".",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_084.jpg",
-    "width": 424,
-    "height": 457,
-    "chapter": "4",
-    "figureCode": "Hình tr.111",
-    "caption": "Hình 11.7. Cùng một bệnh nhân như trong Hình 11.6 ngay sau khi điều trị bằng phương pháp mesoglow. Bệnh nhân cho biết vùng da đỏ quanh mũi và má đã \"biến mất\" tạm thời. (Ngoài ra, bệnh nhân cho biết không bị tái phát bệnh rosacea trong ít nhất 3 tuần sau điều ",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_085.jpg",
-    "width": 860,
-    "height": 430,
-    "chapter": "4",
-    "figureCode": "Hình tr.113",
-    "caption": "Hình minh họa trang 113 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_086.jpg",
-    "width": 357,
-    "height": 770,
-    "chapter": "4",
-    "figureCode": "Hình tr.114",
-    "caption": "Hình minh họa trang 114 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "8",
+    "figureCode": "Hình 8.4",
+    "caption": "Cải thiện độ căng bóng và sắc diện da ngay sau liệu trình Mesoglow."
   },
   {
     "file": "img_087.jpg",
     "width": 433,
     "height": 368,
-    "chapter": "4",
-    "figureCode": "Hình tr.114",
-    "caption": "Hình 12.2B Cấu tạo của thân tóc.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_088.jpg",
-    "width": 411,
-    "height": 433,
-    "chapter": "4",
-    "figureCode": "Hình tr.115",
-    "caption": "Hình 12.3 Mặt cắt ngang của một sợi tóc. 1. Lớp biểu bì ngoài. 2. Lớp biểu bì trong: a, lớp Henlé; b, lớp Huxley; c, lớp biểu bì ngoài. 3. Sợi tóc: d, lớp biểu bì trong; e, lõi trong; f, lớp tủy.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_089.jpg",
-    "width": 427,
-    "height": 1172,
-    "chapter": "4",
-    "figureCode": "Hình tr.115",
-    "caption": "Hình 12.4 Sợi tóc nhìn qua kính hiển vi điện tử (× 1600). (A) Thân tóc. (B) Nang tóc.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_090.jpg",
-    "width": 406,
-    "height": 726,
-    "chapter": "4",
-    "figureCode": "Hình tr.116",
-    "caption": "Hình 12.5. Hình thái của đơn vị tuyến bã nhờn. Cấu tạo giải phẫu của đơn vị tuyến bã nhờn được mô tả.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_091.jpg",
-    "width": 872,
-    "height": 852,
-    "chapter": "4",
-    "figureCode": "Hình tr.117",
-    "caption": "Hình 12.6 Cấu trúc siêu hiển vi của thân tóc. Lưu ý rằng các thể sắc tố chỉ được thể hiện một phần.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "9",
+    "figureCode": "Hình 9.1",
+    "caption": "Cấu trúc giải phẫu vi thể thân sợi tóc gồm lớp biểu bì ngoài, vỏ chứa sắc tố keratin và tủy tóc."
   },
   {
     "file": "img_092.jpg",
     "width": 826,
     "height": 503,
-    "chapter": "4",
-    "figureCode": "Hình tr.118",
-    "caption": "Hình 12.7 Chu kỳ của tóc. Ở giai đoạn anagen, tóc dài ra; phần ngọn tóc được nhuộm màu. Giai đoạn này kéo dài trung bình khoảng 3 năm. Ở giai đoạn catagen, quá trình hình thành tóc bị gián đoạn. Quá trình tạo sắc tố melanin cũng ngừng lại. Giai đoạn này kéo dà",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_093.jpg",
-    "width": 425,
-    "height": 182,
-    "chapter": "4",
-    "figureCode": "Hình tr.118",
-    "caption": "Hình 12.8 Hình dạng của một sợi tóc bị nhổ ở giai đoạn anagen, catagen và telogen.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_094.jpg",
-    "width": 424,
-    "height": 137,
-    "chapter": "4",
-    "figureCode": "Hình tr.119",
-    "caption": "Hình minh họa trang 119 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_095.jpg",
-    "width": 424,
-    "height": 138,
-    "chapter": "4",
-    "figureCode": "Hình tr.119",
-    "caption": "Hình 12.9 Biểu đồ tóc bệnh lý. (A) Giai đoạn tăng trưởng. (B) (C) Tóc ở giai đoạn telogen và anagen loạn dưỡng. (D) Các sợi tóc trong giai đoạn telogen loạn dưỡng.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_096.jpg",
-    "width": 871,
-    "height": 737,
-    "chapter": "4",
-    "figureCode": "Hình tr.120",
-    "caption": "Hình 12.10 Tác động của androgen lên các tế bào thụ thể. Androgen chịu trách nhiệm cho sự phát triển của tóc cũng như sản xuất bã nhờn.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_097.jpg",
-    "width": 870,
-    "height": 568,
-    "chapter": "5",
-    "figureCode": "Hình tr.121",
-    "caption": "Hình 12.11 Hệ thống mạch máu. Việc cung cấp máu cho tóc rất quan trọng vì nhiều lý do: dinh dưỡng cho tóc; kiểm soát sự lưu thông máu; và điều hòa nhiệt độ. Các động mạch nuôi dưỡng nằm sâu trong lớp hạ bì, nơi chúng tạo thành nhiều mạch nối. Mạng lưới mạch má",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_098.jpg",
-    "width": 423,
-    "height": 619,
-    "chapter": "5",
-    "figureCode": "Hình tr.124",
-    "caption": "Hình minh họa trang 124 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_099.jpg",
-    "width": 424,
-    "height": 274,
-    "chapter": "5",
-    "figureCode": "Hình tr.125",
-    "caption": "Hình 12.12 Một ví dụ về rụng tóc loại I theo phân loại Hamilton.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_100.jpg",
-    "width": 425,
-    "height": 302,
-    "chapter": "5",
-    "figureCode": "Hình tr.125",
-    "caption": "Hình 12.13 Một ví dụ về chứng rụng tóc kiểu nam giới loại II.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_101.jpg",
-    "width": 424,
-    "height": 283,
-    "chapter": "5",
-    "figureCode": "Hình tr.125",
-    "caption": "Hình minh họa trang 125 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_102.jpg",
-    "width": 423,
-    "height": 456,
-    "chapter": "5",
-    "figureCode": "Hình tr.125",
-    "caption": "Hình 12.15 Một ví dụ về chứng hói đầu kiểu IV ở nam giới theo phân loại Hamilton.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_103.jpg",
-    "width": 425,
-    "height": 834,
-    "chapter": "5",
-    "figureCode": "Hình tr.125",
-    "caption": "Hình 12.14 Một ví dụ về chứng hói đầu kiểu III ở nam giới. Hình 12.16 Giai đoạn V sau phẫu thuật.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_104.jpg",
-    "width": 424,
-    "height": 298,
-    "chapter": "5",
-    "figureCode": "Hình tr.126",
-    "caption": "Hình minh họa trang 126 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_105.jpg",
-    "width": 423,
-    "height": 574,
-    "chapter": "5",
-    "figureCode": "Hình tr.126",
-    "caption": "Hình 12.17 Phân loại Ludwig giai đoạn I.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_106.jpg",
-    "width": 424,
-    "height": 544,
-    "chapter": "5",
-    "figureCode": "Hình tr.127",
-    "caption": "Hình 12.18 Ví dụ về giai đoạn II rụng tóc theo kiểu Ludwig ở nữ giới.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_107.jpg",
-    "width": 424,
-    "height": 537,
-    "chapter": "5",
-    "figureCode": "Hình tr.127",
-    "caption": "Hình 12.19 Ví dụ về tình trạng rụng tóc theo kiểu nữ giai đoạn III theo phân loại Ludwig.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_108.jpg",
-    "width": 425,
-    "height": 483,
-    "chapter": "5",
-    "figureCode": "Hình tr.128",
-    "caption": "Hình minh họa trang 128 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_109.jpg",
-    "width": 425,
-    "height": 321,
-    "chapter": "5",
-    "figureCode": "Hình tr.128",
-    "caption": "Hình 12.20 (A) Monilethrix, là chứng rụng tóc không hoàn toàn với các chùm nang tóc ở vùng chẩm. (B) Pili torti.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_110.jpg",
-    "width": 426,
-    "height": 256,
-    "chapter": "5",
-    "figureCode": "Hình tr.128",
-    "caption": "Hình 12.21 Một ví dụ về rụng tóc cục bộ.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_111.jpg",
-    "width": 424,
-    "height": 475,
-    "chapter": "5",
-    "figureCode": "Hình tr.129",
-    "caption": "Hình minh họa trang 129 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_112.jpg",
-    "width": 424,
-    "height": 225,
-    "chapter": "5",
-    "figureCode": "Hình tr.129",
-    "caption": "Hình minh họa trang 129 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_113.jpg",
-    "width": 424,
-    "height": 201,
-    "chapter": "5",
-    "figureCode": "Hình tr.129",
-    "caption": "Hình 12.22 Sự phát triển của bệnh rụng tóc từng mảng với triệu chứng rụng tóc và rụng lông mày.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_114.jpg",
-    "width": 424,
-    "height": 466,
-    "chapter": "5",
-    "figureCode": "Hình tr.129",
-    "caption": "Hình 12.23 Hói đầu vùng thái dương.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_115.jpg",
-    "width": 425,
-    "height": 281,
-    "chapter": "5",
-    "figureCode": "Hình tr.130",
-    "caption": "Hình 12.24 Tình trạng hói đầu hoàn toàn.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_116.jpg",
-    "width": 424,
-    "height": 392,
-    "chapter": "5",
-    "figureCode": "Hình tr.131",
-    "caption": "Hình 12.25 Ví dụ về chứng rụng tóc do kéo căng tết tóc.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_117.jpg",
-    "width": 425,
-    "height": 277,
-    "chapter": "5",
-    "figureCode": "Hình tr.131",
-    "caption": "Hình 12.26 Chứng nhổ tóc (Trichotillomania).",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_118.jpg",
-    "width": 424,
-    "height": 273,
-    "chapter": "5",
-    "figureCode": "Hình tr.132",
-    "caption": "Hình minh họa trang 132 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_119.jpg",
-    "width": 425,
-    "height": 276,
-    "chapter": "5",
-    "figureCode": "Hình tr.132",
-    "caption": "Hình 12.27 (A) Mô hình sẹo của chứng rụng tóc, giống như 'những bậc thang trên tuyết'. (B) Lichen planus.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_120.jpg",
-    "width": 424,
-    "height": 296,
-    "chapter": "6",
-    "figureCode": "Hình tr.141",
-    "caption": "Hình minh họa trang 141 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "9",
+    "figureCode": "Hình 9.2",
+    "caption": "Chu kỳ sinh trưởng của nang tóc qua ba giai đoạn anagen, catagen và telogen."
   },
   {
     "file": "img_121.jpg",
     "width": 424,
     "height": 326,
-    "chapter": "6",
-    "figureCode": "Hình tr.141",
-    "caption": "Hình 12.28 Tiêm trong da nông (SID) kỹ thuật (A) và kỹ thuật gấp nếp thủ công (B), sử dụng kim 4 mm Kim tiêm và ống tiêm 10 ml.",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "chapter": "9",
+    "figureCode": "Hình 9.3",
+    "caption": "Kỹ thuật tiêm trong da nông (SID) và gấp nếp da đầu bằng kim 4 mm trong điều trị rụng tóc."
   },
   {
-    "file": "img_122.jpg",
-    "width": 355,
-    "height": 512,
-    "chapter": "10",
-    "figureCode": "Hình tr.193",
-    "caption": "Hình minh họa trang 193 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "file": "img_100.jpg",
+    "width": 425,
+    "height": 302,
+    "chapter": "9",
+    "figureCode": "Hình 9.4",
+    "caption": "Rụng tóc kiểu nam giới giai đoạn II theo phân loại Hamilton với đường chân tóc lùi nhẹ vùng trán – thái dương."
   },
   {
-    "file": "img_123.jpg",
-    "width": 363,
-    "height": 512,
-    "chapter": "10",
-    "figureCode": "Hình tr.193",
-    "caption": "Hình minh họa trang 193 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "file": "img_105.jpg",
+    "width": 423,
+    "height": 574,
+    "chapter": "9",
+    "figureCode": "Hình 9.5",
+    "caption": "Rụng tóc kiểu nữ giới giai đoạn I theo phân loại Ludwig với tình trạng thưa tóc vùng đỉnh đầu."
   },
   {
-    "file": "img_124.jpg",
-    "width": 438,
-    "height": 527,
+    "file": "img_031.jpg",
+    "width": 424,
+    "height": 282,
     "chapter": "10",
-    "figureCode": "Hình tr.194",
-    "caption": "Hình minh họa trang 194 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
-  },
-  {
-    "file": "img_125.jpg",
-    "width": 438,
-    "height": 527,
-    "chapter": "10",
-    "figureCode": "Hình tr.194",
-    "caption": "Hình minh họa trang 194 — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)",
-    "source": "Tài liệu dịch tiếng Việt — Mesotherapy Thẩm mỹ & Tiêm Tiêu mỡ trong Thực hành Lâm sàng (Madhere)."
+    "figureCode": "Hình 10.1",
+    "caption": "Biến chứng tại chỗ sau tiêm mesotherapy: bầm tím thông thường (A) và nhiễm khuẩn Mycobacterium không điển hình tạo nốt viêm loét kéo dài (B)."
   }
 ]

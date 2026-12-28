@@ -3,279 +3,189 @@
     "file": "img_001.jpg",
     "width": 513,
     "height": 783,
-    "chapter": "4",
-    "figureCode": "Hình tr.79",
-    "caption": "Hình 1. Cấu trúc của thuốc gây tê tại chỗ.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
-  },
-  {
-    "file": "img_002.jpg",
-    "width": 683,
-    "height": 458,
-    "chapter": "5",
-    "figureCode": "Hình tr.91",
-    "caption": "Hình 1 Phương pháp một mũi kim: Sau khi gây tê ban đầu, vòng gây tê được mở rộng một cách có hệ thống bằng cách đưa kim vào vùng da đã được gây tê. Quá trình này được tiếp tục từng bước cho đến khi toàn bộ vùng gây tê được bao quanh. Đồng thời, véo da để tạo k",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 1.1",
+    "caption": "Sơ đồ cấu trúc ba phần của phân tử thuốc gây tê tại chỗ: vòng thơm ưa lipid, chuỗi nối ester hoặc amide và nhóm amin bậc ba ưa nước."
   },
   {
     "file": "img_003.jpg",
     "width": 684,
     "height": 220,
-    "chapter": "5",
-    "figureCode": "Hình tr.93",
-    "caption": "Hình 2 U xơ da ở chi dưới (A) trước và (B) sau khi tiêm dung dịch muối kháng khuẩn, tạo ra nốt sẩn căng ở da cần thiết để gây tê hiệu quả bằng chất này.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 4.1",
+    "caption": "Tạo nốt sẩn căng tại trung bì nông trên tổn thương u xơ da chi dưới (A) trước và (B) sau khi tiêm dung dịch tạo vô cảm tại chỗ."
+  },
+  {
+    "file": "img_002.jpg",
+    "width": 683,
+    "height": 458,
+    "figureCode": "Hình 4.2",
+    "caption": "Chuỗi thao tác kỹ thuật một mũi kim: mở rộng vòng gây tê có hệ thống bằng cách đưa kim từ vùng da đã vô cảm tiến dần quanh tổn thương."
   },
   {
     "file": "img_004.jpg",
     "width": 681,
     "height": 220,
-    "chapter": "5",
-    "figureCode": "Hình tr.97",
-    "caption": "Hình 3 (A) Hình ảnh trước phẫu thuật của một khối u biểu mô tế bào đáy xâm nhiễm với các rìa ngoại vi mờ (mũi tên đen). (B) Hình ảnh sau khi tiêm lidocaine 1% có pha epinephrine 1:200.000. Lưu ý: Các rìa dưới sẽ khó phân biệt nếu không được đánh dấu trước phẫu",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 4.3",
+    "caption": "Ung thư biểu mô tế bào đáy xâm nhiễm (A) trước tiêm và (B) sau tiêm lidocaine 1% có epinephrine 1:200.000 làm nhợt trắng da che mờ ranh giới u."
   },
   {
     "file": "img_005.jpg",
     "width": 682,
     "height": 457,
-    "chapter": "5",
-    "figureCode": "Hình tr.98",
-    "caption": "Hình 4. Một nang mềm 2 cm ở cổ, nơi việc vỡ do thuốc gây tê xâm nhập là đặc biệt không mong muốn. (A) Một nốt sẩn nhỏ được tạo ra. (B–D) Kim được đưa vào qua nốt sẩn và tiến sâu qua vùng da đã được gây tê để bao quanh tổn thương mà không đâm trực tiếp vào nang",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
-  },
-  {
-    "file": "img_006.jpg",
-    "width": 677,
-    "height": 220,
-    "chapter": "5",
-    "figureCode": "Hình tr.99",
-    "caption": "Hình 5 (A) Sự chi phối thần kinh cảm giác đến vùng trán trung tâm chủ yếu bắt nguồn từ các nhánh của dây thần kinh trên ròng rọc và trên ổ mắt, chúng uốn cong lên trên qua rìa trên ổ mắt trong và đi lên phía trên (mũi tên). (B) Tiêm một đường thuốc gây tê nằm ",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 4.4",
+    "caption": "Gây tê bao vây trường mổ quanh nang mềm 2 cm ở cổ: (A) tạo sẩn khởi đầu, (B–D) đưa kim bao quanh tổn thương mà không đâm vào lõi nang."
   },
   {
     "file": "img_007.jpg",
     "width": 682,
     "height": 501,
-    "chapter": "5",
-    "figureCode": "Hình tr.101",
-    "caption": "Hình 6. Gây tê vùng mũi để đạt được hiệu quả gây mê cần thiết cho (A) ca phẫu thuật sửa chữa vạt da hai thùy theo kế hoạch (được khoanh viền đen). (B) Các điểm tiêm được đánh dấu bằng chữ “X” và mũi tên đen chỉ hướng tiêm.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 4.5",
+    "caption": "Gây tê vùng mũi chuẩn bị tạo hình vạt hai thùy: (A) thiết kế vạt và (B) các điểm tiêm phong bế bao quanh vùng mũi."
   },
   {
     "file": "img_008.jpg",
     "width": 682,
     "height": 396,
-    "chapter": "6",
-    "figureCode": "Hình tr.111",
-    "caption": "Hình 1. Sự phân bố thần kinh cảm giác vùng mặt; vùng chấm chấm, V1; đường chéo, V2; đường ngang, V3; 1, rãnh trên ổ mắt (điểm vào của dây thần kinh trên ổ mắt); 2, điểm vào của dây thần kinh trên ròng rọc; 3, điểm vào của dây thần kinh gò má thái dương; 4, lỗ ",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 5.1",
+    "caption": "Bản đồ phân bố cảm giác vùng mặt theo V1, V2, V3 và 5 mốc giải phẫu: (1) trên ổ mắt, (2) trên ròng rọc, (3) gò má-thái dương, (4) dưới ổ mắt, (5) lỗ cằm."
   },
   {
     "file": "img_009.jpg",
     "width": 457,
     "height": 514,
-    "chapter": "6",
-    "figureCode": "Hình tr.113",
-    "caption": "Hình 2. Kỹ thuật gây tê cảm giác vùng mũi.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 5.2",
+    "caption": "Kỹ thuật phong bế phối hợp các nhánh cảm giác vùng mũi (nhánh sàng trước, dưới ròng rọc và dưới ổ mắt)."
   },
   {
     "file": "img_010.jpg",
     "width": 558,
     "height": 483,
-    "chapter": "6",
-    "figureCode": "Hình tr.114",
-    "caption": "Hình 3 A, gây tê chỉ vùng dái tai—tiêm dọc theo đường chấm; B, gây tê toàn bộ tai trừ vùng hõm tai—tiêm dọc theo đường chấm và đường liền; C, vùng hõm tai—vùng chấm chấm được chi phối bởi các dây thần kinh sọ não 7, 9 và 10 và được gây tê tốt nhất bằng phương ",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 5.3",
+    "caption": "Phong bế vành tai: tiêm dọc đường bao quanh gốc tai để vô cảm dái tai và vành tai; vùng hõm tai cần tiêm thấm bổ sung riêng."
   },
   {
     "file": "img_011.jpg",
     "width": 683,
     "height": 387,
-    "chapter": "6",
-    "figureCode": "Hình tr.116",
-    "caption": "Hình 4 A, vùng da đầu phía trước—tiêm theo các mũi tên mỏng (nhìn từ phía trước); B, vùng da đầu phía trên— tiêm theo các mũi tên dày (nhìn từ bên cạnh); C, vùng da đầu phía sau—tiêm theo các mũi tên chấm (nhìn từ bên cạnh); D, toàn bộ vùng da đầu—tiêm theo cá",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 5.4",
+    "caption": "Kỹ thuật phong bế vòng da đầu theo từng vùng (trước, đỉnh, sau hoặc toàn bộ da đầu) phục vụ phẫu thuật cắt u lớn hoặc cấy tóc."
   },
   {
     "file": "img_012.jpg",
     "width": 382,
     "height": 540,
-    "chapter": "6",
-    "figureCode": "Hình tr.118",
-    "caption": "Hình 5. Sự phân bố thần kinh ở lòng bàn tay và các ngón tay.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 5.5",
+    "caption": "Sơ đồ vùng chi phối cảm giác của dây thần kinh giữa, trụ và quay ở lòng bàn tay và các ngón tay."
   },
   {
     "file": "img_013.jpg",
     "width": 682,
     "height": 370,
-    "chapter": "6",
-    "figureCode": "Hình tr.118",
-    "caption": "Hình 6. Kỹ thuật gây tê thần kinh cho dây thần kinh giữa và dây thần kinh trụ.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 5.6",
+    "caption": "Vị trí đâm kim phong bế dây thần kinh giữa và dây thần kinh trụ tại nếp gấp cổ tay."
   },
   {
     "file": "img_014.jpg",
     "width": 508,
     "height": 406,
-    "chapter": "6",
-    "figureCode": "Hình tr.120",
-    "caption": "Hình 7. Các mũi tên khoanh tròn chỉ vị trí tiêm dưới da để gây tê vùng \"vòng\" ngón tay.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
-  },
-  {
-    "file": "img_015.jpg",
-    "width": 208,
-    "height": 508,
-    "chapter": "6",
-    "figureCode": "Hình tr.121",
-    "caption": "Hình 8. Sự phân bố thần kinh ở lòng bàn chân và các ngón tay.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 5.7",
+    "caption": "Kỹ thuật phong bế vòng ngón tay: hai điểm tiêm dưới da ở hai bên gốc ngón."
   },
   {
     "file": "img_016.jpg",
     "width": 383,
     "height": 446,
-    "chapter": "6",
-    "figureCode": "Hình tr.122",
-    "caption": "Hình 9. Kỹ thuật phong bế thần kinh cho dây thần kinh bắp chân và dây thần kinh chày sau.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 5.8",
+    "caption": "Kỹ thuật phong bế dây thần kinh bắp chân và dây thần kinh chày sau tại vùng cổ chân cho các thủ thuật ở bàn chân."
   },
   {
     "file": "img_017.jpg",
     "width": 492,
     "height": 303,
-    "chapter": "6",
-    "figureCode": "Hình tr.128",
-    "caption": "Hình 1. Một số yếu tố góp phần cho phép lidocaine hấp thụ chậm, đây là yếu tố then chốt trong gây tê bằng phương pháp làm sưng tấy.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 6.1",
+    "caption": "Các yếu tố dược động học giúp lidocaine hấp thu chậm trong gây tê căng phồng: pha loãng nồng độ thấp, co mạch kéo dài và giữ thuốc trong mô mỡ."
   },
   {
     "file": "img_018.jpg",
     "width": 683,
     "height": 675,
-    "chapter": "7",
-    "figureCode": "Hình tr.139",
-    "caption": "Hình 2 (A) Van đa chức năng gắn vào ống tiêm là một thiết bị hữu ích. Một người thao tác có thể nhanh chóng và dễ dàng nạp lại ống tiêm bằng cách điều chỉnh van và kéo pít tông về phía sau. Bộ dụng cụ này nhỏ gọn và có thể được giữ nguyên trên khay phẫu thuật ",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 6.2",
+    "caption": "Van đa chức năng gắn ống tiêm giúp phẫu thuật viên nạp lại dung dịch gây tê căng phồng nhanh chóng và vô khuẩn trên khay mổ."
   },
   {
     "file": "img_019.jpg",
     "width": 383,
     "height": 506,
-    "chapter": "7",
-    "figureCode": "Hình tr.140",
-    "caption": "Hình 3. Bơm cơ học tốc độ biến đổi với ống thông thấm đa cổng.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 6.3",
+    "caption": "Bơm cơ học tốc độ biến đổi kết nối ống thông thấm đa cổng giúp phân bố đều dung dịch tumescent trên diện tích lớn."
   },
   {
     "file": "img_020.jpg",
     "width": 683,
     "height": 217,
-    "chapter": "7",
-    "figureCode": "Hình tr.144",
-    "caption": "Hình 4 Trước (A) và sau (B) phẫu thuật vi mô Mohs đối với ung thư biểu mô tế bào đáy lan rộng ở ngực. Tổng cộng 310 mL thuốc gây tê sưng phồng (lidocaine 0,1% với epinephrine 1:500.000) đã được sử dụng cùng với 27 mL lidocaine 1% với epinephrine 1:300.000. Ngu",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 6.4",
+    "caption": "Phẫu thuật Mohs điều trị ung thư biểu mô tế bào đáy lan rộng vùng ngực (A) trước và (B) sau khi gây tê căng phồng bằng 310 mL lidocaine 0,1% pha epinephrine 1:500.000."
   },
   {
     "file": "img_021.jpg",
     "width": 686,
     "height": 307,
-    "chapter": "7",
-    "figureCode": "Hình tr.144",
-    "caption": "Hình 5 Trước (A) và sau (B) phẫu thuật vi mô Mohs đối với ung thư biểu mô tế bào đáy xâm lấn tái phát ở mũi. Tổng cộng 130 mL thuốc gây tê sưng phồng (lidocaine 0,1% với epinephrine 1:500.000) đã được sử dụng cùng với 24 mL lidocaine 1% với epinephrine 1:300.0",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 6.5",
+    "caption": "Phẫu thuật Mohs điều trị ung thư biểu mô tế bào đáy xâm lấn tái phát vùng mũi (A) trước và (B) sau khi phối hợp gây tê căng phồng."
   },
   {
     "file": "img_022.jpg",
     "width": 582,
     "height": 338,
-    "chapter": "7",
-    "figureCode": "Hình tr.154",
-    "caption": "Hình 1. Nồng độ bupivacaine tự do và AAG trong huyết thanh ở trẻ sơ sinh dưới sáu tháng tuổi sau khi dùng một liều bupivacaine duy nhất qua đường ngoài màng cứng. Viết tắt: AAG, a1-acid glycoprotein. Nguồn: Chỉnh sửa từ Tài liệu tham khảo 9.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 7.1",
+    "caption": "Biểu đồ nồng độ bupivacaine tự do và protein huyết thanh AAG ở trẻ dưới 6 tháng tuổi: AAG thấp làm tăng nồng độ thuốc tê tự do trong máu."
   },
   {
     "file": "img_023.jpg",
     "width": 683,
     "height": 380,
-    "chapter": "8",
-    "figureCode": "Hình tr.181",
-    "caption": "Hình 1. Sơ đồ mạch điện di ion.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 8.1",
+    "caption": "Sơ đồ mạch điện di ion: điện cực dương đẩy các ion thuốc tê mang điện tích dương (D+) xuyên qua biểu bì tới đầu tận thần kinh."
   },
   {
     "file": "img_024.jpg",
     "width": 682,
     "height": 439,
-    "chapter": "8",
-    "figureCode": "Hình tr.182",
-    "caption": "Hình 2. Hệ thống phân phối ion lidocaine LidoSite™.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 8.2",
+    "caption": "Hệ thống điện di ion LidoSite tích hợp bộ điều khiển vi xử lý và miếng dán chứa lidocaine – epinephrine giúp vô cảm nhanh trong 10 phút."
   },
   {
     "file": "img_025.jpg",
     "width": 685,
     "height": 540,
-    "chapter": "9",
-    "figureCode": "Hình tr.190",
-    "caption": "Hình 1. Sơ đồ cấu tạo của hệ thống cung cấp khí nitơ oxit gồm ba thành phần: (A) Hệ thống an toàn, (B) Lưu lượng kế và (C) Hệ thống định lượng.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 9.1",
+    "caption": "Sơ đồ hệ thống cung cấp khí nitơ oxit gồm ba cụm: (A) hệ thống chốt an toàn bình khí, (B) lưu lượng kế trộn khí và (C) cụm hút xả khí dư."
   },
   {
     "file": "img_026.jpg",
     "width": 533,
     "height": 753,
-    "chapter": "9",
-    "figureCode": "Hình tr.191",
-    "caption": "Hình 2. Hệ thống cung cấp khí nitơ oxit với các bình chứa nitơ oxit và oxy riêng biệt được kết nối với hệ thống cung cấp bằng lưu lượng kế.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
-  },
-  {
-    "file": "img_027.jpg",
-    "width": 704,
-    "height": 433,
-    "chapter": "9",
-    "figureCode": "Hình tr.201",
-    "caption": "Hình 1 ( Tiếp tục )",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
-  },
-  {
-    "file": "img_028.jpg",
-    "width": 705,
-    "height": 1102,
-    "chapter": "9",
-    "figureCode": "Hình tr.202",
-    "caption": "Hình minh họa trang 202 — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 9.2",
+    "caption": "Hệ thống bình chứa nitơ oxit và oxy riêng biệt kết nối qua lưu lượng kế có khóa an toàn luôn đảm bảo nồng độ oxy tối thiểu 30%."
   },
   {
     "file": "img_029.jpg",
     "width": 705,
     "height": 967,
-    "chapter": "10",
-    "figureCode": "Hình tr.204",
-    "caption": "Hình 2. Mẫu thư xác nhận sức khỏe cần điền bởi bác sĩ điều trị chính.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 10.1",
+    "caption": "Mẫu phiếu xác nhận tình trạng sức khỏe và phân loại nguy cơ tiền phẫu do bác sĩ điều trị chính điền trước khi thực hiện an thần ngoại trú."
   },
   {
     "file": "img_030.jpg",
     "width": 473,
     "height": 283,
-    "chapter": "10",
-    "figureCode": "Hình tr.211",
-    "caption": "Hình 3. Tiêu chí xuất viện của bệnh nhân.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 10.2",
+    "caption": "Bảng kiểm tiêu chí xuất viện an toàn cho bệnh nhân sau an thần mức độ vừa tại cơ sở phẫu thuật da liễu ngoại trú."
   },
   {
     "file": "img_031.jpg",
     "width": 708,
     "height": 888,
-    "chapter": "10",
-    "figureCode": "Hình tr.212",
-    "caption": "Hình 4. Hướng dẫn xuất viện cho bệnh nhân ngoại trú sau gây mê vừa phải. Nguồn: Từ Tài liệu tham khảo 50.",
-    "source": "Tài liệu dịch tiếng Việt — Gây tê & Giảm đau trong Phẫu thuật Da liễu (Marwali & Abadir)."
+    "figureCode": "Hình 10.3",
+    "caption": "Phiếu hướng dẫn chăm sóc và theo dõi tại nhà dành cho bệnh nhân và người nhà sau gây mê an thần ngoại trú."
   }
 ]

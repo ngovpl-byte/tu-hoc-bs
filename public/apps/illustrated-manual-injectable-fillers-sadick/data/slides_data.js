@@ -56,7 +56,7 @@ window.SLIDES_DATA = [
   },
   {
     "chapter": "1",
-    "layout": "two_col_image",
+    "layout": "bullets",
     "title": "Tiêu chuẩn Đánh giá Đa văn hóa & Tế bào gốc Mô mỡ",
     "subtitle": "Chương 1 · Trẻ hóa Thể tích Cấu trúc",
     "bullets": [
@@ -67,8 +67,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn khai thác kỳ vọng thẩm mỹ theo văn hóa và giới tính của từng bệnh nhân thay vì áp đặt một khuôn mẫu duy nhất.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "(Glabella) | 1/3 dưới khuôn mặt | (Menton)",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Bác sĩ phải am hiểu khác biệt giải phẫu giữa các giới tính, lứa tuổi và sắc tộc trước khi lập kế hoạch."
   },
   {
@@ -240,8 +240,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Restylane Lyft với lidocaine là chất làm đầy HA đầu tiên được FDA chấp thuận cho tăng thể tích mu bàn tay (năm 2018).",
-    "imageFile": "img_020.jpg",
-    "imageCaption": "Giải phẫu Bàn tay & Đánh giá Trước Thủ thuật",
+    "imageFile": "img_021.jpg",
+    "imageCaption": "Hệ thống mạch máu nuôi dưỡng mu bàn tay",
     "speakerNotes": "Khác với lòng bàn tay da dày nhiều tuyến mồ hôi, da mu bàn tay rất mỏng, ít mô mỡ đệm và dễ lộ tĩnh mạch – gân duỗi."
   },
   {
@@ -366,13 +366,13 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ tiêm chất làm đầy vĩnh viễn ở lần đầu tiên nếu bệnh nhân chưa từng trải nghiệm chất làm đầy tạm thời.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Quy trình Khám, Chụp ảnh & Sàng lọc An toàn Trước Tiêm",
+    "imageFile": "img_002.jpg",
+    "imageCaption": "Bản đồ lập kế hoạch điều trị khuôn mặt theo ba tầng (Trên – Giữa – Dưới)",
     "speakerNotes": "Chuẩn hóa quy trình tiền thủ thuật giúp phòng ngừa sai sót chuyên môn và nâng cao sự hài lòng của người bệnh."
   },
   {
     "chapter": "10",
-    "layout": "two_col_image",
+    "layout": "bullets",
     "title": "Chăm sóc Hậu thủ thuật & Chiến lược Duy trì Theo Vùng",
     "subtitle": "Chương 10 · Lập Kế hoạch & Quản lý Bệnh nhân",
     "bullets": [
@@ -383,8 +383,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ghi chép chính xác tên sản phẩm, số lô, thể tích từng vị trí và dụng cụ (kim/cannula) vào hồ sơ bệnh án mọi ca tiêm.",
-    "imageFile": "img_002.jpg",
-    "imageCaption": "Chăm sóc Hậu thủ thuật & Chiến lược Duy trì Theo Vùng",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Mỗi vùng giải phẫu và vật liệu có tốc độ thoái biến khác nhau, cần lịch tái khám và dặm nhắc cá thể hóa."
   }
 ];

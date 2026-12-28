@@ -28,7 +28,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khác biệt chính giữa da tối và da sáng nằm ở kích thước, sự đóng gói và phân bố melanosome chứ không phải số lượng tế bào hắc tố.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_004.jpg",
     "imageCaption": "Hình 1.1: Đa dạng đặc điểm khuôn mặt giữa các nhóm dân cư [tr. 18]",
     "speakerNotes": "Nhấn mạnh vai trò của bảng phân loại bổ trợ như RSTCS bên cạnh thang Fitzpatrick."
   },
@@ -45,7 +45,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mục tiêu trẻ hóa là khôi phục diện mạo trẻ trung đúng với bản sắc dân tộc của từng bệnh nhân, không đồng hóa theo một khuôn mẫu.",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_005.jpg",
     "imageCaption": "Hình 1.6: Cơ chế độ lồi kép vùng giữa mặt và hình thành rãnh lệ [tr. 22]",
     "speakerNotes": "Xem ảnh thời trẻ của bệnh nhân giúp định hướng phục hồi thể tích chính xác."
   },
@@ -96,7 +96,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở người gốc Phi, vết thâm PIH sau mụn thường là lý do đi khám chính chứ không phải bản thân nốt mụn viêm.",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_014.jpg",
     "imageCaption": "Hình 3.6: Mụn trứng cá kèm tăng sắc tố sau viêm rõ trên vùng má – hàm [tr. 43]",
     "speakerNotes": "Luôn kết hợp sữa rửa mặt dịu nhẹ, dưỡng ẩm phục hồi hàng rào da và chống nắng."
   },
@@ -113,7 +113,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Quan niệm 'không nên tiêm filler cho người da đen vì sợ sẹo lồi' là sai lầm lâm sàng không có bằng chứng.",
-    "imageFile": "img_026.jpg",
+    "imageFile": "img_020.jpg",
     "imageCaption": "Hình 3.4: Triệt lông bằng laser cải thiện hiệu quả lông mọc ngược và PFB [tr. 42]",
     "speakerNotes": "Chú trọng kiểm tra tiền sử bệnh lý có hiện tượng Koebner như bạch biến, lichen phẳng, vảy nến trước thủ thuật."
   },
@@ -130,7 +130,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Người Đông Á lớn tuổi da chùng nhiều không phù hợp tiêm thu nhỏ cơ cắn quá mức vì sẽ làm chảy xệ đường viền hàm.",
-    "imageFile": "img_041.jpg",
+    "imageFile": "img_021.jpg",
     "imageCaption": "Hình 4.1: Tắc động mạch sau tiêm filler và phục hồi sau hyaluronidase [tr. 54]",
     "speakerNotes": "Nhấn mạnh tầm quan trọng của giải phẫu mạch máu và hộp cấp cứu hyaluronidase."
   },
@@ -147,7 +147,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kết hợp đa mô thức năng lượng thấp trong cùng buổi (PDL + picosecond 755 nm + NAFL 1440 nm) rút ngắn nghỉ dưỡng và tăng hài lòng.",
-    "imageFile": "img_042.jpg",
+    "imageFile": "img_023.jpg",
     "imageCaption": "Hình 4.3: Trẻ hóa quanh mắt không bóc tách đa mô thức sau 5 buổi [tr. 55]",
     "speakerNotes": "So sánh độ an toàn của đầu kim RFMN bọc cách điện so với kim trần không cách điện."
   },
@@ -206,7 +206,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ánh sáng nhìn thấy + cận hồng ngoại tạo phần lớn gốc tự do ở FST IV–V → bắt buộc chống nắng phổ rộng có màu chứa oxit sắt.",
-    "imageFile": "img_045.jpg",
+    "imageFile": "img_010.jpg",
     "imageCaption": "Hình 5.6: Độ tuổi khởi phát lão hóa ở 4 nhóm chủng tộc (Alexis và cs.) [tr. 69]",
     "speakerNotes": "Nhấn mạnh con số 2% vs 13% từ nghiên cứu của Taylor."
   },
@@ -223,7 +223,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi bắn laser nhuộm xung (PDL) vùng quanh mắt trị thâm mạch máu, phải che chắn mắt kỹ để tránh rụng lông mày và ruồi bay dịch kính.",
-    "imageFile": "img_046.jpg",
+    "imageFile": "img_033.jpg",
     "imageCaption": "Hình 6.1: Tạo hình góc hàm, đường viền hàm và cằm bằng 3 ml CaHA [tr. 79]",
     "speakerNotes": "Đề cập thêm đường ranh giới sắc tố sinh lý (PDL) gặp ở ~14% người Ả Rập Xê Út khảo sát."
   },
@@ -240,7 +240,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở người Nam Á không dùng TXA đường uống nếu có tiền sử huyết khối, hút thuốc >35 tuổi hoặc đang uống thuốc tránh thai nội tiết.",
-    "imageFile": "img_046.jpg",
+    "imageFile": "img_039.jpg",
     "imageCaption": "Hình 7.1: Phác đồ phối hợp thuốc uống/bôi và PRP trong AGA ở người Ấn Độ [tr. 95]",
     "speakerNotes": "Nhấn mạnh giáo dục bệnh nhân ngưng kem làm trắng chứa thủy ngân/steroid không rõ nguồn gốc."
   },
@@ -321,7 +321,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cảnh giác biến chứng giảm sắc tố dạng giọt (confetti hypopigmentation) không hồi phục khi lạm dụng QS Nd:YAG tần suất dày.",
-    "imageFile": "img_048.jpg",
+    "imageFile": "img_041.jpg",
     "imageCaption": "Hình 9.2: Giảm sắc tố dạng giọt nghiêm trọng do lạm dụng laser toning QS Nd:YAG [tr. 114]",
     "speakerNotes": "Minh họa rõ hậu quả lâm sàng của việc chạy theo làm trắng nhanh bằng laser QS."
   },
@@ -338,7 +338,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong nghiên cứu nửa mặt dùng NAFL 1550 nm so với TCC 15 tuần, 31% bệnh nhân bị PIH ở bên laser và ưa thích kem bôi hơn.",
-    "imageFile": "img_049.jpg",
+    "imageFile": "img_043.jpg",
     "imageCaption": "Hình 9.4: Hiệu quả laser picosecond toning 0,8 J/cm², spot 8 mm sau 6 buổi [tr. 115]",
     "speakerNotes": "Luôn tư vấn trước nguy cơ tái phát sau khi ngưng laser."
   },
@@ -372,7 +372,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Với bệnh nhân có tiền sử mụn rộp (HSV), dự phòng valacyclovir 500–1000 mg từ 1 ngày trước lột da.",
-    "imageFile": "img_053.jpg",
+    "imageFile": "img_046.jpg",
     "imageCaption": "Hình 10.2: Bỏng hóa chất do thực hiện peel SA 20% chỉ cách lần trước 10 ngày [tr. 131]",
     "speakerNotes": "Hình ảnh cảnh báo trực quan về việc tuân thủ khoảng cách giữa các lần peel."
   },
@@ -448,7 +448,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nốt ruồi sắc tố bẩm sinh ở người châu Á có nguy cơ melanoma thấp hơn nhiều người da trắng (0,2 vs 55,8/100.000 nam) nhưng vẫn cần theo dõi sát sau laser.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_051.jpg",
     "imageCaption": "Hình 12.7: Đốm sắc tố mắc phải hai bên giống bớt Ota (ABNOM) trước và sau laser QS [tr. 159]",
     "speakerNotes": "Phân biệt rõ độ tương phản màu thấp giữa đốm nâu và nền da châu Á."
   },
@@ -512,7 +512,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nếu xuất hiện PIH sau một buổi tái tạo bề mặt, đó là dấu hiệu phải kéo dài khoảng cách trước buổi tiếp theo.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_055.jpg",
     "imageCaption": "Hình 14.3: Cải thiện sẹo mụn sau 2 buổi lăn kim tần số vô tuyến (RFMN) [tr. 179]",
     "speakerNotes": "Nhấn mạnh việc chống nắng sớm và kiểm soát ban đỏ sau thủ thuật bằng corticoid bôi ngắn ngày."
   },
@@ -529,7 +529,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Axit mandelic (AHA phân tử lớn) thẩm thấu chậm và đều, ít gây kích ứng nhất cho làn da sẫm màu nhạy cảm.",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_056.jpg",
     "imageCaption": "Hình 15.2: Cải thiện mụn, lỗ chân lông và PIH sau chuỗi peel SA 20% và GA 35% [tr. 190]",
     "speakerNotes": "Phân biệt rõ pseudofrosting (kết tinh SA) với frosting thật (đông tụ protein của TCA)."
   },
@@ -563,7 +563,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cá nhân hóa dựa trên giải phẫu cơ và mong muốn của từng bệnh nhân quan trọng hơn rập khuôn theo chủng tộc.",
-    "imageFile": "img_061.jpg",
+    "imageFile": "img_062.jpg",
     "imageCaption": "Hình 17.2: Hình thái co cơ động vùng gian mày ở phụ nữ gốc Phi [tr. 209]",
     "speakerNotes": "Đề cập liều mở mắt Đông Á (2 U mi dưới cách bờ mi 3 mm + 12 U khóe ngoài) và giảm chu vi bắp chân (160–200 U PraBoNT-A)."
   },
@@ -614,7 +614,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trước khi cấy tóc cho bệnh nhân CCCA: bắt buộc sạch viêm ≥12 tháng, sinh thiết xác nhận và ghép thử nghiệm 5–6 mảnh theo dõi 3–6 tháng.",
-    "imageFile": "img_068.jpg",
+    "imageFile": "img_070.jpg",
     "imageCaption": "Hình 20.2: Quy trình ghép thử nghiệm (test grafting) đánh giá độ sống nang tóc trên nền sẹo CCCA [tr. 238]",
     "speakerNotes": "Nhấn mạnh chọn FUE cho CCCA (dùng mảnh ghép lớn giảm đứt đoạn nang xoăn) và LSE cho TA."
   },
@@ -631,7 +631,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chụp ảnh nền ở 3 góc (chính diện, 45°, 90°) và xem ảnh thời trẻ giúp thiết kế kế hoạch trẻ hóa tôn trọng bản sắc.",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_015.jpg",
     "imageCaption": "Hình 3.7: Trẻ hóa mặt bằng kết hợp độc tố thần kinh, RF và chất làm đầy [tr. 44]",
     "speakerNotes": "Nhấn mạnh việc truyền đạt rõ chi phí và số buổi cần thiết trong buổi tư vấn đầu tiên."
   },

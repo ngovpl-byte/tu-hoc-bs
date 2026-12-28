@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_007.jpg",
     "originalFigureCode": "Hình 1.6",
     "pageRef": "tr. 22",
     "clinicalStem": "Một bệnh nhân nữ trung niên gốc Phi đến tư vấn trẻ hóa tầng giữa mặt. Bác sĩ ghi nhận hình ảnh giải phẫu nhìn nghiêng và nhìn thẳng cho thấy biến đổi đặc trưng của các khoang mỡ mặt theo thời gian.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_009.jpg",
     "originalFigureCode": "Hình 1.8",
     "pageRef": "tr. 23",
     "clinicalStem": "Hình minh họa đường nét giải phẫu vùng nền mũi ở hai nhóm chủng tộc khác nhau (ngăn cách bởi trục đường giữa) phục vụ đánh giá trước khi tạo hình không phẫu thuật.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "3",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_014.jpg",
     "originalFigureCode": "Hình 3.2",
     "pageRef": "tr. 41",
     "clinicalStem": "Một phụ nữ trẻ có quang týp da Fitzpatrick VI đến khám vì nhiều dát nâu sẫm loang lổ vùng má sau các đợt tổn thương da viêm trước đó.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "3",
-    "imageFile": "img_026.jpg",
+    "imageFile": "img_016.jpg",
     "originalFigureCode": "Hình 3.4",
     "pageRef": "tr. 42",
     "clinicalStem": "Một bệnh nhân gốc Phi đến khám vì tình trạng lông xoăn mọc ngược gây sẩn viêm và thâm sạm vùng dưới cằm – cổ kéo dài. Ảnh (A) là tình trạng ban đầu và ảnh (B) là kết quả sau liệu trình can thiệp.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_018.jpg",
     "originalFigureCode": "Hình 3.6",
     "pageRef": "tr. 43",
     "clinicalStem": "Một phụ nữ trẻ người Mỹ gốc Phi đến khám vì nổi các sẩn viêm vùng má – đường viền hàm kèm rất nhiều đốm sẫm màu tồn tại nhiều tháng.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_041.jpg",
+    "imageFile": "img_021.jpg",
     "originalFigureCode": "Hình 4.1",
     "pageRef": "tr. 54",
     "clinicalStem": "Ngay sau khi tiêm chất làm đầy axit hyaluronic vùng gian mày cho một bệnh nhân Đông Á, xuất hiện mảng da trắng bệch rồi chuyển tím lưới kèm đau nhức khu trú (ảnh A trái). Sau xử trí cấp cứu, vùng da phục hồi tuần hoàn ngay (A phải) và lành tốt sau 1 tháng (B phải).",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "5",
-    "imageFile": "img_045.jpg",
+    "imageFile": "img_025.jpg",
     "originalFigureCode": "Hình 5.1",
     "pageRef": "tr. 62",
     "clinicalStem": "Một phụ nữ trẻ thuộc quang týp da Fitzpatrick V đến khám với nhiều dát nâu đen rải rác toàn bộ vùng trán sau đợt mụn trứng cá (ảnh trên). Ảnh dưới ghi nhận kết quả sau liệu trình kết hợp.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "5",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_027.jpg",
     "originalFigureCode": "Hình 5.3",
     "pageRef": "tr. 64",
     "clinicalStem": "Một phụ nữ thuộc quang týp da Fitzpatrick IV có mảng tăng sắc tố màu nâu đối xứng lan tỏa vùng gò má hai bên (ảnh trái). Ảnh phải ghi nhận đáp ứng điều trị rõ rệt.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "6",
-    "imageFile": "img_046.jpg",
+    "imageFile": "img_033.jpg",
     "originalFigureCode": "Hình 6.1",
     "pageRef": "tr. 79",
     "clinicalStem": "Một phụ nữ Trung Đông 34 tuổi mong muốn đường nét phần ba dưới khuôn mặt sắc nét hơn. Bên trái là trước can thiệp và bên phải là kết quả ngay sau thủ thuật tiêm.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "6",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_040.jpg",
     "originalFigureCode": "Hình 7.1",
     "pageRef": "tr. 95",
     "clinicalStem": "Hai bệnh nhân người Ấn Độ (nữ 44 tuổi ở hàng C và nam 40 tuổi ở hàng D) đến khám vì tóc thưa dần vùng đỉnh đầu và đường ngôi giữa. Cột phải cho thấy mật độ tóc phục hồi rõ sau 5–12 tháng.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "8",
-    "imageFile": "img_048.jpg",
+    "imageFile": "img_041.jpg",
     "originalFigureCode": "Hình 9.2",
     "pageRef": "tr. 114",
     "clinicalStem": "Một phụ nữ có quang týp da sẫm đến khám vì xuất hiện dày đặc các đốm trắng mất sắc tố loang lổ trên má sau một chuỗi thủ thuật điều trị nám da bằng thiết bị năng lượng.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "9",
-    "imageFile": "img_053.jpg",
+    "imageFile": "img_046.jpg",
     "originalFigureCode": "Hình 10.2",
     "pageRef": "tr. 131",
     "clinicalStem": "Một phụ nữ gốc Phi xuất hiện các mảng trợt bỏng rộp, đóng vảy sẫm màu vùng trán, cằm và ban đỏ lan tỏa hai má sau hai buổi thủ thuật thẩm mỹ liên tiếp chỉ cách nhau khoảng 10 ngày.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "11",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_048.jpg",
     "originalFigureCode": "Hình 12.1",
     "pageRef": "tr. 154",
     "clinicalStem": "Một bệnh nhân châu Á có mảng tăng sắc tố màu nâu đồng nhất ranh giới rõ kiểu bờ biển ở vùng má (ảnh trái), không có lông rậm trên bề mặt. Ảnh phải là kết quả 2 tháng sau 1 lần laser xung picosecond 532 nm.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "11",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_050.jpg",
     "originalFigureCode": "Hình 12.3",
     "pageRef": "tr. 155",
     "clinicalStem": "Một bệnh nhi Đông Á có mảng sắc tố nâu đen đậm, kích thước lớn, hơi gồ và có từ lúc mới sinh ở vùng quanh mắt – má phải (ảnh trái). Ảnh phải ghi nhận sự nhạt màu rõ rệt sau điều trị laser phối hợp.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "11",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_052.jpg",
     "originalFigureCode": "Hình 12.7",
     "pageRef": "tr. 159",
     "clinicalStem": "Một bệnh nhân Đông Á trưởng thành xuất hiện các mảng đốm sắc tố màu nâu xám – xanh xám mắc phải vùng trán – thái dương (ảnh trái). Ảnh phải cho thấy sự cải thiện rõ sau 4 lần QS Ruby và 1 lần QS Alexandrite.",
@@ -302,7 +302,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_16",
     "chapter": "12",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_055.jpg",
     "originalFigureCode": "Hình 14.3",
     "pageRef": "tr. 179",
     "clinicalStem": "Một phụ nữ châu Á có nhiều sẹo lõm sau mụn trứng cá mức độ nhẹ–trung bình vùng má (ảnh A). Sau 2 buổi điều trị bằng một công nghệ ít tác động vào melanin, bề mặt sẹo phẳng mịn hơn rõ rệt mà không xuất hiện PIH (ảnh B).",
@@ -322,7 +322,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_17",
     "chapter": "14",
-    "imageFile": "img_067.jpg",
+    "imageFile": "img_065.jpg",
     "originalFigureCode": "Hình 18.1",
     "pageRef": "tr. 214",
     "clinicalStem": "Quan sát ảnh trước – sau trẻ hóa vùng mặt dưới phối hợp đa mô thức (filler HA/CaHA và chỉ nâng cơ) trên làn da tối màu.",
@@ -342,7 +342,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_18",
     "chapter": "14",
-    "imageFile": "img_068.jpg",
+    "imageFile": "img_071.jpg",
     "originalFigureCode": "Hình 20.2",
     "pageRef": "tr. 238",
     "clinicalStem": "Một phụ nữ gốc Phi bị rụng tóc tạo sẹo vùng đỉnh đầu đã được điều trị nội khoa ổn định. Ảnh (A) đánh dấu vùng ô vuông nhỏ trên nền sẹo, ảnh (B) ngay sau đặt mảnh ghép nhỏ và ảnh (C) cho thấy tóc mọc tốt tại ô vuông sau vài tháng theo dõi.",
