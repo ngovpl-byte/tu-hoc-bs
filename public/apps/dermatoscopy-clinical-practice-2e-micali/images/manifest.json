@@ -1,0 +1,2459 @@
+[
+  {
+    "file": "img_001.jpg",
+    "width": 408,
+    "height": 274,
+    "chapter": "1",
+    "figureCode": "Hình tr.19",
+    "caption": "HÌNH 1.1 Máy soi da kỹ thuật số.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_002.jpg",
+    "width": 408,
+    "height": 337,
+    "chapter": "1",
+    "figureCode": "Hình tr.19",
+    "caption": "HÌNH 1.2 Máy phân tích soi da kỹ thuật số “thời gian thực”.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_003.jpg",
+    "width": 833,
+    "height": 342,
+    "chapter": "1",
+    "figureCode": "Hình tr.19",
+    "caption": "HÌNH 1.3 (a) Hình ảnh soi da ở độ phân giải 512 × 384 pixel (42,8 KB). (b) Hình ảnh tương tự ở độ phân giải 1024 × 768 pixel (326 KB).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_004.jpg",
+    "width": 833,
+    "height": 254,
+    "chapter": "1",
+    "figureCode": "Hình tr.22",
+    "caption": "HÌNH 1.4 Phần mềm Dermo-Image để lưu trữ hình ảnh (Ergon srl, Siena, Ý; dermoimage@ergonsrl.it).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_005.jpg",
+    "width": 408,
+    "height": 318,
+    "chapter": "1",
+    "figureCode": "Hình tr.23",
+    "caption": "HÌNH 1.5 Hình ảnh có thể được lưu trữ và phân tích (Hệ thống DB-Mips; Biomips srl, Siena, Ý) bằng một thiết bị máy tính cung cấp cơ sở dữ liệu hình ảnh và đánh giá khách quan về các tổn thương da có sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_006.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.27",
+    "caption": "HÌNH 2.1 Đường hầm, dấu hiệu đặc trưng của bệnh ghẻ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_007.jpg",
+    "width": 408,
+    "height": 304,
+    "chapter": "2",
+    "figureCode": "Hình tr.27",
+    "caption": "HÌNH 2.2 Một trường hợp ghẻ bội nhiễm trong HÌNH 2.3 Một trường hợp ghẻ với các tổn thương nhỏ, trong đó xét nghiệm cạo da truyền thống có thể cho kết quả âm tính giả .",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_008.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.27",
+    "caption": "Hình minh họa trang 27 — Soi da trong Thực hành Lâm sàng (Ấn bản 2)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_009.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.28",
+    "caption": "HÌNH 2.4 VD của một hang: có thể quan sát thấy thân hình tròn của Sarcoptes scabiei ở một đầu (vòng tròn) (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_010.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.29",
+    "caption": "HÌNH 2.5 VD của một hang: Sarcoptes scabiei có thể nhìn thấy rõ ràng (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_011.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.29",
+    "caption": "HÌNH 2.6 VD của Sarcoptes scabiei: thân hình tròn trong suốt, trong khi phần trước của ve (đầu và chân trước) có sắc tố (mũi tên) (×500).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_012.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.29",
+    "caption": "HÌNH 2.7 VD của trứng (hình bầu dục và trong suốt) và phân (hình tròn và màu trắng) của Sarcoptes scabiei (×500).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_013.jpg",
+    "width": 833,
+    "height": 630,
+    "chapter": "2",
+    "figureCode": "Hình tr.30",
+    "caption": "HÌNH 2.8 (a) Hình ảnh VD ở độ phóng đại thấp (×20) của một hang: có thể quan sát thấy dấu mũ, tương ứng với đầu và chân trước của cấu trúc ve (mũi tên). (b) Hình ảnh VD ở độ phóng đại ×40 của cùng một hang: luồng khí với cấu trúc vệt khói rõ ràng hơn. (c) Hình",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_014.jpg",
+    "width": 833,
+    "height": 310,
+    "chapter": "2",
+    "figureCode": "Hình tr.30",
+    "caption": "HÌNH 2.9 Bọ ve Sarcoptes scabiei ra khỏi hang. (a) Ở độ phóng đại thấp VD, dấu mũ (mũi tên) hầu như không nhìn thấy được (×20). (b) Con bọ ve tương tự ở độ phóng đại cao hơn dễ dàng nhận ra (×500).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_015.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.33",
+    "caption": "HÌNH 3.1 VD của Pediculus humanus capitis trên lam kính (×80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_016.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "3",
+    "figureCode": "Hình tr.33",
+    "caption": "HÌNH 3.2 VD của một trứng chấy hoàn chỉnh bám chắc vào thân tóc (×80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_017.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.33",
+    "caption": "HÌNH 3.3 VD của một loại bệnh viêm da tiết bã nhờn. tis (giả nit) xuất hiện dưới dạng cấu trúc vô định hình, màu trắng (×80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_018.jpg",
+    "width": 408,
+    "height": 627,
+    "chapter": "3",
+    "figureCode": "Hình tr.33",
+    "caption": "HÌNH 3.4 (a) Hình ảnh VD của trứng ấu trùng trưởng thành, có chứa ấu trùng, xuất hiện dưới dạng cấu trúc hình bầu dục, màu nâu với đầu lồi (×100). (b) Hình ảnh VD của trứng ấu trùng rỗng, trong suốt, thường cho thấy một mặt phẳng và đầu tự do bị nứt (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_019.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.34",
+    "caption": "HÌNH 3.5 VD của Pediculus humanus “đang hoạt động” trong thân tóc (×80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_020.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.34",
+    "caption": "HÌNH 3.6 VD của Phthirus pubis bám chắc vào lông mu (×80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_021.jpg",
+    "width": 408,
+    "height": 328,
+    "chapter": "3",
+    "figureCode": "Hình tr.34",
+    "caption": "HÌNH 3.7 Rận mu (khoanh tròn) ở vùng kín.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_022.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.35",
+    "caption": "HÌNH 3.8 VD của Phthirus pubis (×80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_023.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.35",
+    "caption": "HÌNH 3.9 VD của một trứng hoàn chỉnh của Phthirus pubis (×60).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_024.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.35",
+    "caption": "HÌNH 3.10 Phthirarios palpebrarum. Chèn: VD quan sát chấy và trứng (×80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_025.jpg",
+    "width": 833,
+    "height": 300,
+    "chapter": "3",
+    "figureCode": "Hình tr.35",
+    "caption": "HÌNH 3.11 Mật độ trứng chấy (a) so với vảy da bị viêm da cơ địa (b) ở lông mi (×30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_026.jpg",
+    "width": 833,
+    "height": 629,
+    "chapter": "4",
+    "figureCode": "Hình tr.41",
+    "caption": "HÌNH 4.1 Điều trị ghẻ bằng pyrethrins + piperonyl butoxide. (a, b) Đánh giá VD cho thấy sự hiện diện của Sarcoptes scabiei (mũi tên) ở thời điểm ban đầu. (c, d) Sau 48 giờ điều trị, số lượng ve không còn đáng kể (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_027.jpg",
+    "width": 833,
+    "height": 309,
+    "chapter": "5",
+    "figureCode": "Hình tr.42",
+    "caption": "HÌNH 4.2 Điều trị bệnh rận mi mắt bằng thuốc mỡ chứa thủy ngân. (a) Mật độ rận và trứng rận ở thời điểm ban đầu. (b) Mật độ rận sau 5 ngày điều trị: vẫn còn một vài trứng rận trưởng thành không nhìn thấy bằng mắt thường (×30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_028.jpg",
+    "width": 408,
+    "height": 314,
+    "chapter": "5",
+    "figureCode": "Hình tr.43",
+    "caption": "HÌNH 4.3 VD của một mẫu vật trưởng thành của Pediculus humanus được xử lý bằng cách bôi một hợp chất tại chỗ hoạt động thông qua cơ chế “nghẹt thở” cơ học (×80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_029.jpg",
+    "width": 408,
+    "height": 300,
+    "chapter": "5",
+    "figureCode": "Hình tr.45",
+    "caption": "HÌNH 5.1 Bệnh Tungiasis. (a) Sẩn tròn màu trắng xám vàng nằm trên bàn chân. (b) Khi soi da, tổn thương có màu trắng đến nâu nhạt, với một lỗ màu nâu ở trung tâm tương ứng với phần sau của vỏ ngoài bọ chét; cũng có thể thấy các đốm màu xám xanh và đại diện cho ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_030.jpg",
+    "width": 833,
+    "height": 566,
+    "chapter": "5",
+    "figureCode": "Hình tr.46",
+    "caption": "HÌNH 5.2 Các hình ảnh tuần tự của quy trình loại bỏ bọ chét gây bệnh tungiasis. (a) Hình ảnh lâm sàng của bệnh tungiasis sau khi bóc tách cẩn thận lớp sừng trước khi lấy bọ chét còn nguyên vẹn ra. (b) Soi da ngoài cơ thể không tiếp xúc cho thấy nhiều cấu trúc ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_031.jpg",
+    "width": 833,
+    "height": 632,
+    "chapter": "6",
+    "figureCode": "Hình tr.49",
+    "caption": "HÌNH 6.1 Hai trường hợp ấu trùng di chuyển dưới da xảy ra ở hai bệnh nhân trẻ người Brazil. (a, b) Vùng da đỏ nổi lên hình rắn bò trên các ngón chân (a) và mặt trong của bàn chân phải (b). (c, d) Soi da các trường hợp tương tự cho thấy lần lượt một vùng sắc tố",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_032.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.51",
+    "caption": "HÌNH 7.1 Soi da bệnh leishmaniasis ngoài da: ban đỏ lan rộng, cấu trúc mạch máu, vảy và một số cấu trúc màu vàng giống như giọt nước mắt (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_033.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.51",
+    "caption": "HÌNH 7.2 Soi da bệnh leishmaniasis ngoài da: ban đỏ lan rộng, cấu trúc mạch máu (chủ yếu là giãn mao mạch dạng cành cây) và các cấu trúc màu vàng giống như giọt nước mắt (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_034.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.51",
+    "caption": "HÌNH 7.3 Soi da bệnh leishmaniasis ngoài da ở giai đoạn đầu: ban đỏ lan rộng và cấu trúc mạch máu (mạch máu không điển hình đa hình) (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_035.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.51",
+    "caption": "HÌNH 7.4 Soi da bệnh leishmaniasis ngoài da: ban đỏ lan rộng, cấu trúc mạch máu, vảy xuất huyết và hình dạng giống ngôi sao trắng mới hình thành (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_036.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.51",
+    "caption": "HÌNH 7.5 Soi da bệnh leishmaniasis ngoài da ở trẻ em: ban đỏ toàn thân, cấu trúc mạch máu, vảy xuất huyết và hình dạng giống ngôi sao màu trắng nổi bật (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_037.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.51",
+    "caption": "HÌNH 7.6 Soi da bệnh leishmaniasis ngoài da ở giai đoạn tiến triển: vết loét/ăn mòn trung tâm kết hợp với vảy, hình dạng giống ngôi sao màu trắng và cấu trúc mạch máu ở ngoại vi (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_038.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.52",
+    "caption": "HÌNH 7.7 Soi da bệnh leishmaniasis ngoài da ở tai phải của một phụ nữ 70 tuổi: hai cấu trúc hình bầu dục lớn màu cá hồi, gợi nhớ đến hình dạng giống thạch táo thường thấy trong các bệnh u hạt khác khi soi (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_039.jpg",
+    "width": 815,
+    "height": 261,
+    "chapter": "8",
+    "figureCode": "Hình tr.55",
+    "caption": "HÌNH 8.1 Bệnh sán lá gan: sẩn và mụn nước trên thân (a) và chân (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_040.jpg",
+    "width": 827,
+    "height": 330,
+    "chapter": "8",
+    "figureCode": "Hình tr.55",
+    "caption": "HÌNH 8.2 Soi da giai đoạn ấu trùng của ve Trombiculid trên da bệnh nhân ở độ phóng đại thấp (×30) (a) và độ phóng đại cao (×150) (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_041.jpg",
+    "width": 821,
+    "height": 330,
+    "chapter": "9",
+    "figureCode": "Hình tr.57",
+    "caption": "HÌNH 9.1 Mụn cóc thông thường. (a) Hình ảnh lâm sàng. (b) Soi da cho thấy nhiều nhú nhỏ mọc dày đặc, chứa các mạch máu chấm đỏ ở trung tâm, được bao quanh bởi quầng trắng (×30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_042.jpg",
+    "width": 737,
+    "height": 330,
+    "chapter": "9",
+    "figureCode": "Hình tr.57",
+    "caption": "HÌNH 9.2 Mụn cóc ở lòng bàn chân. (a) Hình ảnh lâm sàng. (b) Soi da cho thấy một vùng sần sùi, màu vàng, không có cấu trúc rõ ràng, với nhiều chấm đỏ đến nâu phân bố không đều. Các đường vân da bị gián đoạn (×30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_043.jpg",
+    "width": 771,
+    "height": 330,
+    "chapter": "9",
+    "figureCode": "Hình tr.57",
+    "caption": "HÌNH 9.3 Mụn cóc phẳng. (a) Hình ảnh lâm sàng. (b) Soi da cho thấy các chấm đỏ nhỏ li ti phân bố đều trên nền màu vàng nhạt (×30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_044.jpg",
+    "width": 805,
+    "height": 313,
+    "chapter": "9",
+    "figureCode": "Hình tr.58",
+    "caption": "HÌNH 9.4 Mụn cóc sinh dục dạng sẩn. (a) Hình ảnh lâm sàng. (b) Soi da cho thấy mạng lưới màu trắng bao quanh các vùng có các mạch máu cầu thận giãn rộng ở trung tâm (×30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_045.jpg",
+    "width": 747,
+    "height": 287,
+    "chapter": "9",
+    "figureCode": "Hình tr.58",
+    "caption": "HÌNH 9.5 Mụn cóc sinh dục dạng súp lơ. (a) Hình ảnh lâm sàng. (b) Soi da cho thấy nhiều phần nhô ra màu trắng không đều, mọc lên từ một gốc chung và bao gồm các mạch máu dài và giãn (×30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_046.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "10",
+    "figureCode": "Hình tr.61",
+    "caption": "HÌNH 10.1 Một số tổn thương của bệnh u nhú lây nhiễm- giosum ở trẻ em.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_047.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "10",
+    "figureCode": "Hình tr.61",
+    "caption": "HÌNH 10.2 Các tổn thương do bệnh u nhú lây nhiễm ở người lớn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_048.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "10",
+    "figureCode": "Hình tr.61",
+    "caption": "HÌNH 10.3 Soi da bệnh u nhú lây nhiễm: cấu trúc đa cầu màu trắng vàng không định hình ở trung tâm và vòng mạch máu ở ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_049.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "10",
+    "figureCode": "Hình tr.61",
+    "caption": "HÌNH 10.4 Soi da cho thấy hình ảnh điển hình của bệnh u nhú lây nhiễm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_050.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "10",
+    "figureCode": "Hình tr.61",
+    "caption": "HÌNH 10.5 Soi da bệnh u nhú lây nhiễm: cấu trúc đa cầu màu trắng vàng không định hình ở trung tâm được bao quanh bởi một vòng mạch máu ngoại vi với các hạt màu đỏ và các vùng ban đỏ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_051.jpg",
+    "width": 833,
+    "height": 312,
+    "chapter": "10",
+    "figureCode": "Hình tr.62",
+    "caption": "HÌNH 10.6 Hai nốt sẩn hình vòm, bóng, có lớp sáp, nằm trên mũi của một người đàn ông 76 tuổi, về mặt lâm sàng có thể giống với ung thư biểu mô tế bào đáy. Soi da cả hai tổn thương cho thấy hình thái đặc trưng của bệnh u nhú lây nhiễm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_052.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "10",
+    "figureCode": "Hình tr.62",
+    "caption": "HÌNH 10.7 Soi da một trường hợp u nhú lây nhiễm không điển hình cho thấy các nốt sần màu trắng vàng riêng lẻ ở ngoại vi (dấu sao) và các mạch máu phân nhánh khắp tổn thương.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_053.jpg",
+    "width": 827,
+    "height": 793,
+    "chapter": "11",
+    "figureCode": "Hình tr.65",
+    "caption": "HÌNH 11.2 Bệnh nấm da đầu dạng vảy ở một bé trai 8 tuổi. (a) Hình ảnh lâm sàng. (b–d) Soi da cho thấy hiện tượng bong vảy, ban đỏ và đóng vảy (mũi tên đen), và các sợi lông hình dấu phẩy (mũi tên xanh) và hình mã Morse (mũi tên trắng) (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_054.jpg",
+    "width": 865,
+    "height": 334,
+    "chapter": "11",
+    "figureCode": "Hình tr.66",
+    "caption": "HÌNH 11.3 Bệnh nấm da đầu dạng vảy ở một bé gái 8 tuổi. (a) Hình ảnh lâm sàng. (b–c) Soi da cho thấy vảy (mũi tên xanh), ban đỏ và lông mọc ngoằn ngoèo (mũi tên trắng) (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_055.jpg",
+    "width": 387,
+    "height": 382,
+    "chapter": "11",
+    "figureCode": "Hình tr.66",
+    "caption": "Hình minh họa trang 66 — Soi da trong Thực hành Lâm sàng (Ấn bản 2)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_056.jpg",
+    "width": 387,
+    "height": 371,
+    "chapter": "11",
+    "figureCode": "Hình tr.66",
+    "caption": "HÌNH 11.4 Bệnh nấm da đầu dạng vảy ở một bé gái 6 tuổi. (a) Hình ảnh lâm sàng. (b) Soi da cho thấy vảy, ban đỏ, lớp vảy cứng (mũi tên xanh), lông hình dấu phẩy (mũi tên trắng) và lông hình zigzag (mũi tên đen) (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_057.jpg",
+    "width": 828,
+    "height": 405,
+    "chapter": "11",
+    "figureCode": "Hình tr.66",
+    "caption": "HÌNH 11.5 Bệnh nấm da đầu dạng vảy ở một bé gái 6 tuổi. (a) Hình ảnh lâm sàng. (b–c) Soi da cho thấy ban đỏ, vảy (mũi tên đen), sợi tóc xoắn ốc (mũi tên đỏ) và sợi tóc ngoằn ngoèo (mũi tên xanh) (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_058.jpg",
+    "width": 813,
+    "height": 764,
+    "chapter": "11",
+    "figureCode": "Hình tr.67",
+    "caption": "HÌNH 11.6 Bệnh nấm da đầu dạng chấm đen ở bé gái 6 tuổi. (a) Hình ảnh lâm sàng. (b–c) Soi da cho thấy ban đỏ, hình dấu phẩy (mũi tên đỏ) và tóc xoắn ốc (mũi tên trắng) (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_059.jpg",
+    "width": 920,
+    "height": 418,
+    "chapter": "11",
+    "figureCode": "Hình tr.67",
+    "caption": "HÌNH 11.7 Kerion ở một bé trai 6 tuổi. (a) Hình ảnh lâm sàng. (b–c) Soi da cho thấy ban đỏ, lông hình dấu phẩy (mũi tên trắng), vảy (mũi tên đỏ) và mụn mủ (mũi tên xanh) (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_060.jpg",
+    "width": 827,
+    "height": 911,
+    "chapter": "11",
+    "figureCode": "Hình tr.68",
+    "caption": "HÌNH 11.8 (a) Bệnh favus và sưng hạch bạch huyết cổ sau (mũi tên trắng) ở một bé trai 8 tuổi. (b–c) Soi da cho thấy ban đỏ, đóng vảy và dịch tiết màu vàng (mũi tên đen) (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_061.jpg",
+    "width": 829,
+    "height": 398,
+    "chapter": "11",
+    "figureCode": "Hình tr.70",
+    "caption": "Hình minh họa trang 70 — Soi da trong Thực hành Lâm sàng (Ấn bản 2)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_062.jpg",
+    "width": 827,
+    "height": 553,
+    "chapter": "11",
+    "figureCode": "Hình tr.70",
+    "caption": "HÌNH 11.9 Hình ảnh soi da bằng video phóng đại cao của bệnh nấm da đầu cho thấy một dải trắng nằm ngang (a), tóc bị cong (b), tóc bị gãy (c) và tóc trong suốt, dễ bị biến dạng (d) (×150).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_063.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.73",
+    "caption": "HÌNH 12.1 Soi da đầu bình thường của bệnh nhân da trắng: màu trắng lan tỏa và các đơn vị nang lông chứa 1–3 sợi tóc cuối cùng (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_064.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.73",
+    "caption": "HÌNH 12.2 Soi da đầu của người da đen: các chấm trắng li ti ở vùng da đầu giữa các nang tóc (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_065.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.73",
+    "caption": "HÌNH 12.3 Soi da vùng hói đầu do di truyền: sự biến đổi của thân tóc và các chấm vàng (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_066.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.73",
+    "caption": "HÌNH 12.4 Soi da vùng hói đầu do di truyền: có hơn 7 sợi lông tơ mỏng, ngắn (20×).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_067.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.74",
+    "caption": "HÌNH 12.5 Soi da vùng rụng tóc từng mảng: các chấm vàng và các sợi tóc bị gãy rụng (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_068.jpg",
+    "width": 408,
+    "height": 542,
+    "chapter": "12",
+    "figureCode": "Hình tr.74",
+    "caption": "HÌNH 12.6 Soi da vùng rụng tóc từng mảng toàn thân ở bệnh nhân da sẫm màu: lỗ chân lông xuất hiện dưới dạng các chấm trắng nhỏ li ti (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_069.jpg",
+    "width": 408,
+    "height": 338,
+    "chapter": "12",
+    "figureCode": "Hình tr.74",
+    "caption": "HÌNH 12.7 Soi da vùng rụng tóc từng mảng: các chấm đen (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_070.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.74",
+    "caption": "HÌNH 12.8 Soi da vùng rụng tóc từng mảng: các sợi tóc hình dấu chấm than (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_071.jpg",
+    "width": 408,
+    "height": 439,
+    "chapter": "12",
+    "figureCode": "Hình tr.75",
+    "caption": "HÌNH 12.9 Soi da vùng rụng tóc từng mảng: các sợi tóc tròn (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_072.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.75",
+    "caption": "HÌNH 12.10 Soi da vùng rụng tóc từng mảng đang hoạt động: các chấm đen và tóc gãy (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_073.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.76",
+    "caption": "HÌNH 12.11 Soi da vùng da quanh nang lông: mất lỗ chân lông và có sự hiện diện của các mảng bám quanh nang lông (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_074.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "12",
+    "figureCode": "Hình tr.76",
+    "caption": "HÌNH 12.12 Soi da vùng da quanh nang lông: mất lỗ chân lông, ban đỏ da đầu và các mảng bám quanh nang lông (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_075.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.76",
+    "caption": "HÌNH 12.13 Soi da vùng trán bị rụng tóc xơ hóa: không có lông tơ và có các mảng bám quanh nang lông (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_076.jpg",
+    "width": 408,
+    "height": 540,
+    "chapter": "12",
+    "figureCode": "Hình tr.77",
+    "caption": "HÌNH 12.14 Soi da vùng trán bị rụng tóc xơ hóa ở bệnh nhân da sẫm màu: không có lông tơ, các mảng trắng quanh nang lông phân bố không đều, các chấm trắng nhỏ li ti và các mảng trắng không đều (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_077.jpg",
+    "width": 408,
+    "height": 543,
+    "chapter": "12",
+    "figureCode": "Hình tr.77",
+    "caption": "HÌNH 12.15 Soi da bệnh lupus ban đỏ dạng đĩa: các mạch máu phân nhánh giãn rộng, mất sắc tố và các nút sừng (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_078.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.77",
+    "caption": "HÌNH 12.16 Soi da bệnh lupus ban đỏ dạng đĩa: hình ảnh chấm đỏ (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_079.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "12",
+    "figureCode": "Hình tr.78",
+    "caption": "HÌNH 12.17 Soi da vùng da đầu bị viêm nang lông dạng vảy: da đầu bong vảy kèm vảy xuất huyết (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_080.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.78",
+    "caption": "HÌNH 12.18 Soi da vùng viêm nang lông dạng vảy: chùm lông mọc sát nhau được bao quanh bởi các vảy đồng tâm (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_081.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.78",
+    "caption": "HÌNH 12.19 Soi da vùng da bị viêm nang lông dạng decalvans: các mạch máu cuộn lại và búi tóc (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_082.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.78",
+    "caption": "HÌNH 12.20 Viêm mô tế bào lan tỏa: các mảng rụng tóc nằm trên các tổn thương dạng nốt sần ở da đầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_083.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.78",
+    "caption": "HÌNH 12.21 Soi da vùng da bị viêm mô tế bào ở bệnh nhân da trắng: rụng tóc không để lại sẹo với các chấm vàng và chấm đen (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_084.jpg",
+    "width": 408,
+    "height": 408,
+    "chapter": "12",
+    "figureCode": "Hình tr.79",
+    "caption": "HÌNH 12.22 Rụng tóc sẹo ly tâm trung tâm: rụng tóc ở vùng da đầu trung tâm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_085.jpg",
+    "width": 408,
+    "height": 542,
+    "chapter": "12",
+    "figureCode": "Hình tr.79",
+    "caption": "HÌNH 12.23 Soi da vùng hói sẹo ly tâm trung tâm: quầng sáng màu xám trắng bao quanh các sợi tóc mới mọc (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_086.jpg",
+    "width": 408,
+    "height": 370,
+    "chapter": "12",
+    "figureCode": "Hình tr.79",
+    "caption": "HÌNH 12.24 Rụng tóc do kéo căng: “dấu hiệu viền tóc.”",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_087.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.80",
+    "caption": "HÌNH 12.25 Soi da vùng rụng tóc do kéo căng: các mảng tóc bao quanh thân tóc ở rìa vùng bị rụng (×40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_088.jpg",
+    "width": 408,
+    "height": 477,
+    "chapter": "12",
+    "figureCode": "Hình tr.80",
+    "caption": "HÌNH 12.26 Bệnh Monilethrix: rụng tóc do tóc gãy rụng, biểu hiện rõ hơn ở vùng gáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_089.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.80",
+    "caption": "HÌNH 12.27 Soi da vùng da bị bệnh monilethrix: hiện tượng tóc vón cục và gãy rụng (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_090.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.81",
+    "caption": "HÌNH 12.28 Soi da cây monilethrix: sự đứt gãy xảy ra ở các đốt thân (×40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_091.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.81",
+    "caption": "HÌNH 12.29 Soi da vùng da bị bệnh trichorrhexis nodosa: tổn thương gần gốc nang tóc do gãi (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_092.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.81",
+    "caption": "HÌNH 12.30 Soi da vùng tóc bị bệnh trichorrhexis nodosa: thân tóc cho thấy nhiều vùng trắng với sự phá hủy sợi tóc (×40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_093.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.82",
+    "caption": "HÌNH 12.31 Soi da vùng trichorrhexis nodosa: các mẩu lông giống như bàn chải (×50).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_094.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.82",
+    "caption": "HÌNH 12.32 Soi da vùng tóc xoắn ở bệnh nhân bị rụng tóc tạo sẹo (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_095.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "12",
+    "figureCode": "Hình tr.82",
+    "caption": "HÌNH 12.33 Soi da vùng tóc xoắn: sự xoắn không đều của thân tóc (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_096.jpg",
+    "width": 408,
+    "height": 418,
+    "chapter": "12",
+    "figureCode": "Hình tr.82",
+    "caption": "HÌNH 12.34 Soi da vùng lông vòng: thân lông có các dải trắng đều đặn (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_097.jpg",
+    "width": 408,
+    "height": 530,
+    "chapter": "12",
+    "figureCode": "Hình tr.83",
+    "caption": "HÌNH 12.35 Soi da vùng pili trianguli và canaliculi: rãnh dọc của thân tóc (×40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_098.jpg",
+    "width": 833,
+    "height": 308,
+    "chapter": "13",
+    "figureCode": "Hình tr.85",
+    "caption": "HÌNH 13.1 Bệnh vảy nến thể mảng: đặc điểm lâm sàng và mô học của giai đoạn đầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_099.jpg",
+    "width": 833,
+    "height": 308,
+    "chapter": "13",
+    "figureCode": "Hình tr.85",
+    "caption": "HÌNH 13.2 Bệnh vảy nến thể mảng: đặc điểm lâm sàng và mô học của giai đoạn ổn định sớm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_100.jpg",
+    "width": 833,
+    "height": 281,
+    "chapter": "13",
+    "figureCode": "Hình tr.85",
+    "caption": "HÌNH 13.3 Bệnh vảy nến thể mảng: đặc điểm lâm sàng và mô học của giai đoạn ổn định muộn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_101.jpg",
+    "width": 833,
+    "height": 312,
+    "chapter": "13",
+    "figureCode": "Hình tr.86",
+    "caption": "HÌNH 13.4 Bệnh vảy nến thể mảng: đặc điểm lâm sàng và mô học của giai đoạn hồi phục.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_102.jpg",
+    "width": 408,
+    "height": 309,
+    "chapter": "13",
+    "figureCode": "Hình tr.87",
+    "caption": "HÌNH 13.5 Mật độ mạch máu của da bình thường: hình dạng \"giống dấu phẩy\" của các vòng mao mạch (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_103.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "13",
+    "figureCode": "Hình tr.87",
+    "caption": "HÌNH 13.7 VD của da bị bệnh vảy nến: các mao mạch ngoằn ngoèo và giãn nở, phân bố đều đặn (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_104.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "13",
+    "figureCode": "Hình tr.87",
+    "caption": "HÌNH 13.8 Mật độ mạch máu của da bị bệnh vảy nến: các mao mạch mọc thành bụi, sắp xếp đồng đều (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_105.jpg",
+    "width": 408,
+    "height": 304,
+    "chapter": "13",
+    "figureCode": "Hình tr.88",
+    "caption": "HÌNH 13.9 VD của vùng da quanh tổn thương vảy nến: các vòng mao mạch cho thấy đường đi song song với bề mặt da, với đầu kéo dài hướng về phía mép tổn thương (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_106.jpg",
+    "width": 807,
+    "height": 300,
+    "chapter": "13",
+    "figureCode": "Hình tr.88",
+    "caption": "HÌNH 13.10 VD của bề mặt da lòng bàn tay bình thường: sự hiện diện của các vòng mao mạch được sắp xếp theo đường thẳng dọc theo các rãnh của vân da ở độ phóng đại ×100 (a) và ×200 (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_107.jpg",
+    "width": 833,
+    "height": 935,
+    "chapter": "13",
+    "figureCode": "Hình tr.89",
+    "caption": "HÌNH 13.11 Bệnh vảy nến lòng bàn chân. (a) Hình ảnh lâm sàng. (b) Khám bằng kính hiển vi mạch máu ở độ phóng đại ×50 cho thấy sự hiện diện của các mao mạch nhỏ li ti được sắp xếp thẳng hàng dọc theo các rãnh của vân da. (c) Ở độ phóng đại ×200, các mao mạch tư",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_108.jpg",
+    "width": 408,
+    "height": 654,
+    "chapter": "13",
+    "figureCode": "Hình tr.90",
+    "caption": "HÌNH 13.12 (a) Viêm da lòng bàn tay không có đặc điểm lâm sàng cụ thể. (b) VD cho thấy sự hiện diện của các mao mạch rậm rạp (×200), gợi ý chẩn đoán bệnh vảy nến, được xác nhận bằng mô học.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_109.jpg",
+    "width": 408,
+    "height": 656,
+    "chapter": "13",
+    "figureCode": "Hình tr.90",
+    "caption": "HÌNH 13.13 (a) Viêm da lòng bàn tay không có đặc điểm lâm sàng cụ thể. (b) VD không cho thấy dấu hiệu của các mao mạch rậm rạp (×200). Trong trường hợp này, có thể loại trừ chẩn đoán bệnh vảy nến.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_110.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "13",
+    "figureCode": "Hình tr.91",
+    "caption": "HÌNH 13.14 Khám VD của quy đầu dương vật bình thường: sự hiện diện của các vòng mao mạch bình thường (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_111.jpg",
+    "width": 833,
+    "height": 646,
+    "chapter": "13",
+    "figureCode": "Hình tr.91",
+    "caption": "HÌNH 13.15 Viêm quy đầu do vảy nến. (a) Hình ảnh lâm sàng. (b) Hình ảnh chụp mạch máu cho thấy các mao mạch giãn rộng và ngoằn ngoèo, có dạng bụi rậm (×100). Hình chèn: các mao mạch bình thường ở cùng độ phóng đại. (c) Các mao mạch dạng bụi rậm tương tự ở độ p",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_112.jpg",
+    "width": 833,
+    "height": 621,
+    "chapter": "13",
+    "figureCode": "Hình tr.92",
+    "caption": "HÌNH 13.16 Viêm quy đầu do vảy nến. (a–c) Hình ảnh lâm sàng. (b–d) Hình ảnh mạch máu cho thấy các mao mạch giãn rộng và ngoằn ngoèo, có dạng bụi rậm (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_113.jpg",
+    "width": 825,
+    "height": 308,
+    "chapter": "13",
+    "figureCode": "Hình tr.92",
+    "caption": "HÌNH 13.17 Viêm bao quy đầu Zoon. (a) Hình ảnh lâm sàng. (b) Hình ảnh VD cho thấy mô hình mạch máu không đặc hiệu với nền màu vàng và các mao mạch giãn, thẳng, phân bố không đều (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_114.jpg",
+    "width": 408,
+    "height": 301,
+    "chapter": "13",
+    "figureCode": "Hình tr.93",
+    "caption": "HÌNH 13.18 VD của bệnh vảy nến da đầu: mô hình vảy nến đồng nhất với các mao mạch ngoằn ngoèo và giãn nở (xuất hiện dưới dạng bụi cây hoặc búi tóc) (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_115.jpg",
+    "width": 408,
+    "height": 331,
+    "chapter": "13",
+    "figureCode": "Hình tr.93",
+    "caption": "HÌNH 13.19 VD của bệnh vảy nến da đầu: các vòng mao mạch có hình dạng rậm rạp (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_116.jpg",
+    "width": 408,
+    "height": 302,
+    "chapter": "13",
+    "figureCode": "Hình tr.93",
+    "caption": "HÌNH 13.20 VD của viêm da tiết bã nhờn ở da đầu: mô hình mạch máu vi mô cục bộ được bảo tồn tương tự như da đầu khỏe mạnh (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_117.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "13",
+    "figureCode": "Hình tr.93",
+    "caption": "HÌNH 13.21 VD của viêm da tiết bã: các mao mạch ngoằn ngoèo nhẹ và chỉ có các bụi mạch riêng lẻ (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_118.jpg",
+    "width": 408,
+    "height": 301,
+    "chapter": "13",
+    "figureCode": "Hình tr.93",
+    "caption": "HÌNH 13.22 Mật độ mạch máu (VD) của da đầu bình thường của người khỏe mạnh (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_119.jpg",
+    "width": 408,
+    "height": 623,
+    "chapter": "13",
+    "figureCode": "Hình tr.94",
+    "caption": "HÌNH 13.23 Mật độ mạch máu (VD) của da bị bệnh vảy nến ở thời điểm ban đầu (a) và sau một lần truyền infliximab (b): số lượng các vòng xoắn rậm rạp giảm rõ rệt (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_120.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "14",
+    "figureCode": "Hình tr.96",
+    "caption": "HÌNH 14.1 Hình ảnh mô bệnh học điển hình của bệnh lichen phẳng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_121.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "14",
+    "figureCode": "Hình tr.96",
+    "caption": "HÌNH 14.2 Bệnh lichen phẳng sắc tố: mô bệnh học cho thấy các tế bào thực bào sắc tố trong lớp hạ bì của một tổn thương lâu năm, tương ứng với các hạt màu xám xanh khi soi da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_122.jpg",
+    "width": 408,
+    "height": 632,
+    "chapter": "14",
+    "figureCode": "Hình tr.98",
+    "caption": "HÌNH 14.3 Bệnh lichen phẳng. (a) Các sẩn và mảng màu tím đang hoạt động, phát triển tốt, nằm trên cánh tay. (b) Soi da cho thấy mạng lưới đa giác của các vệt Wickham đặc trưng được bao quanh bởi các mao mạch đỏ (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_123.jpg",
+    "width": 543,
+    "height": 200,
+    "chapter": "14",
+    "figureCode": "Hình tr.99",
+    "caption": "Hình minh họa trang 99 — Soi da trong Thực hành Lâm sàng (Ấn bản 2)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_124.jpg",
+    "width": 265,
+    "height": 200,
+    "chapter": "14",
+    "figureCode": "Hình tr.99",
+    "caption": "HÌNH 14.5 Soi da các tổn thương lichen planus cho thấy các mao mạch thẳng, tỏa tròn. Các mạch máu tròn cũng có thể xuất hiện nhưng ít đặc trưng hơn (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_125.jpg",
+    "width": 408,
+    "height": 623,
+    "chapter": "14",
+    "figureCode": "Hình tr.99",
+    "caption": "HÌNH 14.6 Mảng lichen phẳng đang hoạt động. (a) Khía cạnh lâm sàng. (b) Soi da cho thấy các vệt Wickham tròn và thẳng được cấu hình thành một mạng lưới đa giác màu trắng phát triển tốt, nổi bật nhất ở ngoại vi và được bao quanh bởi các mao mạch xuyên tâm. Một ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_126.jpg",
+    "width": 408,
+    "height": 627,
+    "chapter": "14",
+    "figureCode": "Hình tr.100",
+    "caption": "HÌNH 14.7 (a) Bệnh lichen phẳng hình vòng lâu năm ở vùng nách. (b) Soi da cho thấy sự lắng đọng sắc tố dạng hạt ở viền (hình ảnh được phóng to kỹ thuật số; độ phóng đại gốc: ×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_127.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "14",
+    "figureCode": "Hình tr.100",
+    "caption": "HÌNH 14.8 Soi da vùng tổn thương lichen phẳng mạn tính, tăng sinh cho thấy các cấu trúc giống mụn đầu đen chứa đầy các nút màu vàng hoặc các cấu trúc hình tròn màu vàng giống giác mạc (“ngọc bắp ngô”) (hình ảnh được phóng to kỹ thuật số; độ phóng đại gốc: ×10)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_128.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "14",
+    "figureCode": "Hình tr.100",
+    "caption": "HÌNH 14.9 Soi da tổn thương lichen planus lâu năm, có sắc tố, cho thấy sắc tố dạng hạt bao quanh đường viền của các vệt Wickham hình đa giác (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_129.jpg",
+    "width": 408,
+    "height": 624,
+    "chapter": "14",
+    "figureCode": "Hình tr.100",
+    "caption": "HÌNH 14.10 Soi da các tổn thương lichen phẳng có sắc tố. Sắc tố dạng hạt bao gồm các chấm hoặc hạt tròn màu xám xanh hoặc nâu, mịn hoặc thô, có thể nằm ở trung tâm hoặc ngoại vi theo các vạch Wickham. Các hạt sắc tố xuất hiện ở trung tâm bên trong các vạch Wic",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_130.jpg",
+    "width": 546,
+    "height": 182,
+    "chapter": "14",
+    "figureCode": "Hình tr.101",
+    "caption": "Hình minh họa trang 101 — Soi da trong Thực hành Lâm sàng (Ấn bản 2)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_131.jpg",
+    "width": 257,
+    "height": 182,
+    "chapter": "14",
+    "figureCode": "Hình tr.101",
+    "caption": "HÌNH 14.11 Bệnh viêm da dạng tro liên quan đến lichen planus. (a) Hình ảnh lâm sàng. (b) Soi da cho thấy các hạt sắc tố nằm trong các vùng đổi màu nâu đồng nhất (×10). (c) Các hạt màu xám xanh và nâu thô và mịn được nhìn thấy rõ hơn khi tăng độ phóng đại bằng ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_132.jpg",
+    "width": 408,
+    "height": 625,
+    "chapter": "14",
+    "figureCode": "Hình tr.101",
+    "caption": "HÌNH 14.12 (a) Soi da vùng bị vảy nến cho thấy nhiều mạch máu tròn, có kích thước và phân bố đồng đều (chấm/hình cầu) (×10). (b) Độ phóng đại kỹ thuật số cao cho thấy những mạch máu có vẻ tròn này thực chất là các mao mạch ngoằn ngoèo, \"cuộn tròn\".",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_133.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "14",
+    "figureCode": "Hình tr.101",
+    "caption": "HÌNH 14.13 Soi da vùng bệnh vảy nến dạng mảng: các vòng mao mạch ít cuộn hơn ở vùng ngoại vi của mảng vảy (hình ảnh được phóng to kỹ thuật số).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_134.jpg",
+    "width": 408,
+    "height": 309,
+    "chapter": "15",
+    "figureCode": "Hình tr.104",
+    "caption": "HÌNH 15.1 Tổn thương viêm mạch nổi mề đay biểu hiện các đặc điểm mô bệnh học của viêm mạch hoại tử bạch cầu: lắng đọng fibrinoid trong thành mạch, bụi nhân, thâm nhiễm bạch cầu trung tính và thoát mạch nhẹ đến vừa phải của hồng cầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_135.jpg",
+    "width": 408,
+    "height": 287,
+    "chapter": "15",
+    "figureCode": "Hình tr.105",
+    "caption": "HÌNH 15.2 Mề đay thông thường: các tổn thương thoáng qua (mẩn ngứa) ở bệnh nhân bị bạch biến.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_136.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "15",
+    "figureCode": "Hình tr.105",
+    "caption": "HÌNH 15.4 Soi da một nốt sẩn mề đay thông thường: mạng lưới mạch máu dạng đường thẳng màu đỏ ở ngoại vi bao quanh một vùng trung tâm âm tính, trong đó các mạch máu bị che khuất bởi vùng phù nề nổi bật (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_137.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "15",
+    "figureCode": "Hình tr.105",
+    "caption": "HÌNH 15.5 Soi da nốt sẩn mề đay thông thường: một số mạch máu tròn giãn dọc theo đường đi của các mạch máu thẳng có thể thấy rõ. Dấu hiệu mạch máu này cần được phân biệt với các cấu trúc xuất huyết thực sự (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_138.jpg",
+    "width": 549,
+    "height": 202,
+    "chapter": "15",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình minh họa trang 105 — Soi da trong Thực hành Lâm sàng (Ấn bản 2)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_139.jpg",
+    "width": 268,
+    "height": 202,
+    "chapter": "15",
+    "figureCode": "Hình tr.105",
+    "caption": "HÌNH 15.3 (a) Soi da phân cực của một nốt mề đay thông thường cho thấy một vùng được khoanh vùng rõ ràng với mạng lưới mạch máu thẳng màu đỏ (×10). (b–c) Hình ảnh ở độ phóng đại lớn hơn, cho thấy một mạng lưới mạch máu thẳng không đều, tương ứng với các mao mạ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_140.jpg",
+    "width": 408,
+    "height": 633,
+    "chapter": "15",
+    "figureCode": "Hình tr.106",
+    "caption": "HÌNH 15.6 Viêm mạch nổi mề đay. (a) Về mặt lâm sàng, các tổn thương không có vùng xuất huyết. (b) Soi da phân cực của một nốt sẩn cho thấy các hạt xuất huyết mờ (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_141.jpg",
+    "width": 828,
+    "height": 306,
+    "chapter": "15",
+    "figureCode": "Hình tr.106",
+    "caption": "HÌNH 15.7 Viêm mạch nổi mề đay. (a) Về mặt lâm sàng, tổn thương bao gồm các mảng nổi mề đay, trong đó mức độ xuất huyết dưới da rất nghiêm trọng đến mức có thể nhìn thấy một số chấm xuất huyết. (b) Soi da cho thấy sự hiện diện của các hạt xuất huyết (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_142.jpg",
+    "width": 408,
+    "height": 303,
+    "chapter": "15",
+    "figureCode": "Hình tr.107",
+    "caption": "HÌNH 15.8 Soi da một dạng ban xuất huyết không viêm: mảng ban xuất huyết đồng nhất, không có cấu trúc, không có các dấu hiệu khác (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_143.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "15",
+    "figureCode": "Hình tr.107",
+    "caption": "HÌNH 15.9 Soi da vùng xuất huyết dưới da do viêm. Hình ảnh cho thấy tổn thương viêm mạch hoại tử bạch cầu, với nhiều nốt xuất huyết mờ, một số nằm trong các mảng màu vàng nâu (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_144.jpg",
+    "width": 408,
+    "height": 304,
+    "chapter": "16",
+    "figureCode": "Hình tr.111",
+    "caption": "HÌNH 16.1 Hình ảnh vi mao mạch móng tay của một người khỏe mạnh: sự sắp xếp đều đặn của các vòng mao mạch dọc theo nền móng (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_145.jpg",
+    "width": 408,
+    "height": 302,
+    "chapter": "16",
+    "figureCode": "Hình tr.111",
+    "caption": "HÌNH 16.2 Hình ảnh soi mao mạch móng tay cho thấy các vòng mao mạch khổng lồ trong bệnh xơ cứng bì (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_146.jpg",
+    "width": 408,
+    "height": 260,
+    "chapter": "16",
+    "figureCode": "Hình tr.111",
+    "caption": "HÌNH 16.3 Soi da vùng móng tay bằng kính hiển vi cầm tay cho thấy một mao mạch khổng lồ riêng biệt trong bệnh xơ cứng bì giai đoạn “sớm” (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_147.jpg",
+    "width": 408,
+    "height": 295,
+    "chapter": "16",
+    "figureCode": "Hình tr.111",
+    "caption": "HÌNH 16.4 Soi da vùng móng tay bằng kính hiển vi cầm tay cho thấy các mao mạch khổng lồ phân tán và xuất huyết trong bệnh xơ cứng bì dạng “hoạt động” (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_148.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "16",
+    "figureCode": "Hình tr.112",
+    "caption": "HÌNH 16.5 Hình ảnh soi mao mạch móng tay cho thấy mao mạch khổng lồ và xuất huyết trong bệnh xơ cứng bì dạng “hoạt động” (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_149.jpg",
+    "width": 408,
+    "height": 300,
+    "chapter": "16",
+    "figureCode": "Hình tr.112",
+    "caption": "HÌNH 16.6 Soi da vùng móng tay bằng kính hiển vi cầm tay cho thấy sự phân bố mao mạch không đều với một vài mao mạch khổng lồ và vùng không có mạch máu trong bệnh xơ cứng bì giai đoạn “muộn” (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_150.jpg",
+    "width": 408,
+    "height": 292,
+    "chapter": "16",
+    "figureCode": "Hình tr.112",
+    "caption": "HÌNH 16.7 Soi da vùng nếp gấp móng tay bằng kính hiển vi cầm tay cho thấy hình ảnh xuất huyết lan tỏa trong bệnh viêm da cơ (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_151.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "16",
+    "figureCode": "Hình tr.112",
+    "caption": "HÌNH 16.8 Soi da bằng tay một mảng tổn thương của bệnh lupus ban đỏ dạng đĩa cho thấy các mao mạch ngoằn ngoèo và không đều, mọc thành bụi (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_152.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "16",
+    "figureCode": "Hình tr.113",
+    "caption": "HÌNH 16.9 Hình ảnh soi mao mạch bằng video của một tổn thương lupus ban đỏ bán cấp cho thấy sự ngoằn ngoèo của mạch máu (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_153.jpg",
+    "width": 408,
+    "height": 310,
+    "chapter": "16",
+    "figureCode": "Hình tr.113",
+    "caption": "HÌNH 16.10 Hình ảnh nội soi mao mạch của một mảng vảy nến cho thấy các mạch máu dạng \"rậm rạp\" phân bố đồng đều (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_154.jpg",
+    "width": 833,
+    "height": 643,
+    "chapter": "17",
+    "figureCode": "Hình tr.115",
+    "caption": "HÌNH 17.1 (a) Soi mao mạch bằng video của da mặt bình thường. (b–d) Soi mao mạch bằng video của bệnh trứng cá đỏ: nền đỏ, tân tạo mạch máu và mạng lưới đa giác với thành mạch dày lên (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_155.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "17",
+    "figureCode": "Hình tr.115",
+    "caption": "HÌNH 17.2 Soi mao mạch bằng video của bệnh trứng cá đỏ: giãn mao mạch (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_156.jpg",
+    "width": 408,
+    "height": 309,
+    "chapter": "17",
+    "figureCode": "Hình tr.116",
+    "caption": "HÌNH 17.3 Soi mao mạch bằng video của bệnh viêm da tiết bã: các bất thường hình đa giác rõ rệt và nền màu hồng (×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_157.jpg",
+    "width": 408,
+    "height": 232,
+    "chapter": "17",
+    "figureCode": "Hình tr.116",
+    "caption": "HÌNH 17.4 Soi da cầm tay vùng da bị bệnh trứng cá đỏ: lưới đa giác (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_158.jpg",
+    "width": 408,
+    "height": 232,
+    "chapter": "17",
+    "figureCode": "Hình tr.116",
+    "caption": "HÌNH 17.5 Soi da bằng tay vùng da bị bệnh trứng cá đỏ: các đa giác mạch máu, với các mạch máu thẳng nổi bật (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_159.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "18",
+    "figureCode": "Hình tr.119",
+    "caption": "HÌNH 18.1 Soi da bệnh Schamberg: các chấm, hạt và mảng màu đỏ không đều, hình tròn đến hình bầu dục, với sắc tố lan tỏa, đồng nhất màu đỏ nâu hoặc đỏ đồng ở nền (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_160.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "18",
+    "figureCode": "Hình tr.119",
+    "caption": "HÌNH 18.2 Soi da bệnh Schamberg: kiểm tra một vùng khác trên cùng bệnh nhân cho thấy sự hiện diện của các cấu trúc mạch máu (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_161.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "18",
+    "figureCode": "Hình tr.119",
+    "caption": "HÌNH 18.3 Soi da bệnh Schamberg ở giai đoạn nặng hơn: các mảng màu đỏ nâu chiếm ưu thế (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_162.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "18",
+    "figureCode": "Hình tr.119",
+    "caption": "HÌNH 18.4 Soi da bệnh viêm da xuất huyết sắc tố Gougerot và Blum: các chấm, hạt và mảng màu đỏ không đều, hình tròn đến hình bầu dục, với sắc tố lan tỏa, đồng nhất màu nâu đỏ hoặc đỏ đồng ở nền; cũng có thể quan sát thấy một mạng lưới các đường màu nâu đến xám",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_163.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "18",
+    "figureCode": "Hình tr.119",
+    "caption": "HÌNH 18.5 Soi da vùng xuất huyết dạng chàm của Doucas và Kapetanakis: các chấm và hạt màu đỏ tròn đến hình bầu dục, có vảy, với nền có sắc tố màu đỏ nâu hoặc đỏ đồng, lan tỏa và đồng nhất (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_164.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "18",
+    "figureCode": "Hình tr.120",
+    "caption": "HÌNH 18.6 Soi da bệnh Majocchi: các chấm, hạt và mảng màu đỏ tròn đến hình bầu dục, với sắc tố màu đỏ nâu, phân tán, đồng nhất, thưa thớt ở nền (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_165.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "18",
+    "figureCode": "Hình tr.120",
+    "caption": "HÌNH 18.7 Soi da bệnh lichen aureus: các chấm, hạt và mảng màu đỏ không đều, hình tròn đến hình bầu dục, với sắc tố đồng nhất, lan tỏa, màu đỏ nâu hoặc đỏ đồng ở nền; cũng có thể quan sát thấy một mạng lưới các đường màu nâu đến xám liên kết với nhau, chủ yếu ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_166.jpg",
+    "width": 408,
+    "height": 267,
+    "chapter": "19",
+    "figureCode": "Hình tr.123",
+    "caption": "HÌNH 19.1 PLEVA: nhiều sẩn đỏ, một số trong đó có lớp vảy hoại tử.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_167.jpg",
+    "width": 408,
+    "height": 286,
+    "chapter": "19",
+    "figureCode": "Hình tr.123",
+    "caption": "HÌNH 19.2 Bệnh vảy phấn dạng lichen mạn tính: một số sẩn màu nâu đỏ, một số trong đó có vảy mica bám dính đặc trưng ở trung tâm (mũi tên).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_168.jpg",
+    "width": 408,
+    "height": 365,
+    "chapter": "19",
+    "figureCode": "Hình tr.123",
+    "caption": "HÌNH 19.3 Mô bệnh học của bệnh vảy phấn dạng lichen mạn tính: thâm nhiễm tế bào viêm mạn tính quanh mạch máu ở lớp hạ bì nông, sự biến mất cục bộ của ranh giới biểu bì-hạ bì, chứng dày sừng cục bộ, chứng dày gai, sự thoát bào lympho và một số hồng cầu thoát mạ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_169.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "19",
+    "figureCode": "Hình tr.124",
+    "caption": "HÌNH 19.4 Soi da một nốt sẩn của PLEVA: sự hiện diện của một cấu trúc màu nâu vô định hình ở trung tâm được bao quanh bởi một vòng cấu trúc mạch máu rõ nét tạo thành hình dạng mục tiêu (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_170.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "19",
+    "figureCode": "Hình tr.124",
+    "caption": "HÌNH 19.5 Soi da một nốt sẩn của PLEVA: ở độ phóng đại cao hơn (×300), các mạch máu xuất hiện giãn rộng và ngoằn ngoèo, một số trong đó cho thấy cấu trúc dạng cầu thận hoặc sắp xếp theo đường thẳng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_171.jpg",
+    "width": 408,
+    "height": 512,
+    "chapter": "19",
+    "figureCode": "Hình tr.124",
+    "caption": "HÌNH 19.6 Mô bệnh học của PLEVA: sự hiện diện của giãn nở và sung huyết mạch máu cùng các vi xuất huyết ở lớp hạ bì nhú.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_172.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "19",
+    "figureCode": "Hình tr.125",
+    "caption": "HÌNH 19.7 Soi da một nốt sẩn của bệnh vảy nến mạn tính: các vùng không có cấu trúc màu vàng cam ở trung tâm tổn thương và các mạch máu phân bố rải rác dạng chấm (vòng tròn đen), dạng đường thẳng không đều (mũi tên trắng) và dạng phân nhánh (mũi tên đen) ở ngoạ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_173.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "19",
+    "figureCode": "Hình tr.125",
+    "caption": "HÌNH 19.8 Soi da bệnh vảy nến thể giọt: các mạch máu dạng chấm đồng nhất phân bố lan tỏa (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_174.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "20",
+    "figureCode": "Hình tr.128",
+    "caption": "HÌNH 20.1 Mô bệnh học của một rối loạn da dạng u hạt không nhiễm trùng (tổn thương da dạng sarcoid với u hạt ở lớp hạ bì trần).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_175.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "20",
+    "figureCode": "Hình tr.129",
+    "caption": "HÌNH 20.2 Soi da tổn thương dạng u hạt cho thấy các mảng màu vàng (các vùng màu vàng cam trong suốt, hình tròn/hình bầu dục) (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_176.jpg",
+    "width": 408,
+    "height": 345,
+    "chapter": "20",
+    "figureCode": "Hình tr.129",
+    "caption": "HÌNH 20.3 Soi da các mảng màu vàng dạng hạt (“hạt cát”), có thể xuất hiện trong các rối loạn da dạng u hạt khác nhau (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_177.jpg",
+    "width": 408,
+    "height": 354,
+    "chapter": "20",
+    "figureCode": "Hình tr.129",
+    "caption": "HÌNH 20.4 Soi da các mảng màu vàng đồng nhất (dấu hiệu “thạch táo”), có thể xuất hiện trong các rối loạn da dạng u hạt khác nhau (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_178.jpg",
+    "width": 817,
+    "height": 309,
+    "chapter": "20",
+    "figureCode": "Hình tr.129",
+    "caption": "HÌNH 20.5 Soi da của một bệnh lý da dạng u hạt. (a) Các mảng vàng có thể bị che khuất bởi các mạch máu nếu chúng nổi rõ. (b) Việc làm trắng chúng bằng kính hiển vi là cần thiết để làm lộ các mảng vàng trong các tổn thương đỏ đậm (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_179.jpg",
+    "width": 823,
+    "height": 303,
+    "chapter": "20",
+    "figureCode": "Hình tr.130",
+    "caption": "HÌNH 20.6 (a) Tổn thương điển hình của bệnh hoại tử mỡ trên chân. (b) Soi da cho thấy sự hiện diện của các mạch máu phân nhánh bên trong các mảng màu vàng (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_180.jpg",
+    "width": 826,
+    "height": 333,
+    "chapter": "20",
+    "figureCode": "Hình tr.130",
+    "caption": "HÌNH 20.7 (a) Bệnh sarcoidosis dạng lichen ở thân mình. (b) Soi da cho thấy sự hiện diện của các mảng màu vàng và không có các vạch Wickham (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_181.jpg",
+    "width": 408,
+    "height": 381,
+    "chapter": "20",
+    "figureCode": "Hình tr.130",
+    "caption": "HÌNH 20.8 Soi da bệnh lichen phẳng: sự hiện diện của các vệt Wickham đặc trưng (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_182.jpg",
+    "width": 827,
+    "height": 526,
+    "chapter": "20",
+    "figureCode": "Hình tr.132",
+    "caption": "HÌNH 20.9 (a) Phản ứng đồng vị Wolf sau khi bị nhiễm herpes ở chân phải. (b) Soi da cho thấy sự hiện diện của các mảng màu vàng (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_183.jpg",
+    "width": 408,
+    "height": 626,
+    "chapter": "21",
+    "figureCode": "Hình tr.135",
+    "caption": "HÌNH 21.1 Nhiều u gai tế bào trong suốt ở chân (mũi tên).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_184.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "21",
+    "figureCode": "Hình tr.135",
+    "caption": "HÌNH 21.2 Hình ảnh lâm sàng cận cảnh của một u gai tế bào sáng: sẩn màu đỏ, giới hạn rõ nét với viền vảy ở ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_185.jpg",
+    "width": 408,
+    "height": 632,
+    "chapter": "21",
+    "figureCode": "Hình tr.135",
+    "caption": "HÌNH 21.3 (a–b) Soi da các u gai tế bào sáng: cấu trúc mạch máu đối xứng và đồng nhất dạng chấm nhỏ với sự sắp xếp giống như hạt ngọc trai (×30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_186.jpg",
+    "width": 408,
+    "height": 632,
+    "chapter": "21",
+    "figureCode": "Hình tr.136",
+    "caption": "HÌNH 21.4 (a–b) Soi da các u gai tế bào sáng: cấu trúc mạch máu đối xứng và đồng nhất dạng chấm nhỏ được sắp xếp theo dạng lưới (×30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_187.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "21",
+    "figureCode": "Hình tr.136",
+    "caption": "HÌNH 21.5 Bản sao video dermatos phóng đại cao của u gai tế bào sáng mô tả hình dạng giống bụi cây của các mao mạch nhỏ li ti (×200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_188.jpg",
+    "width": 408,
+    "height": 294,
+    "chapter": "21",
+    "figureCode": "Hình tr.136",
+    "caption": "HÌNH 21.6 Mô bệnh học của u gai tế bào sáng cho thấy các nếp nhăn biểu bì kéo dài đều đặn và các mao mạch giãn rộng trong nhú bì.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_189.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "22",
+    "figureCode": "Hình tr.139",
+    "caption": "HÌNH 22.1 Soi da u hạt mủ: vùng đồng nhất màu đỏ với các đường kẻ trắng cắt ngang tổn thương, được bao quanh bởi một vòng trắng. Có thể quan sát thấy các vảy bề mặt (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_190.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "22",
+    "figureCode": "Hình tr.139",
+    "caption": "HÌNH 22.2 Soi da u hạt mủ: vùng đồng nhất màu đỏ được bao quanh bởi một vòng trắng. Có thể quan sát thấy vảy và vết loét (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_191.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "22",
+    "figureCode": "Hình tr.139",
+    "caption": "HÌNH 22.3 Soi da u hạt mủ ở môi trên: vùng đồng nhất màu đỏ được bao quanh bởi một viền trắng (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_192.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "22",
+    "figureCode": "Hình tr.139",
+    "caption": "HÌNH 22.4 Soi da u hạt mủ: vùng đồng nhất màu đỏ và các đường trắng cắt ngang tổn thương. Đây là tổn thương có cuống và trong những trường hợp này, khó có thể nhìn thấy vòng trắng trên kính hiển vi soi da tiếp xúc phân cực. Có thể quan sát thấy vảy ở phần bên ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_193.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "22",
+    "figureCode": "Hình tr.140",
+    "caption": "HÌNH 22.5 Soi da u hạt mủ: vùng đồng nhất màu đỏ được bao quanh bởi một viền trắng; cũng có thể quan sát thấy một số cấu trúc mạch máu. Trong những trường hợp này, bắt buộc phải loại bỏ tổn thương để tránh chẩn đoán nhầm thành u hắc tố không sắc tố (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_194.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "22",
+    "figureCode": "Hình tr.140",
+    "caption": "HÌNH 22.6 Soi da u hạt mủ: vùng trung tâm bị loét và đa hình/ Các mạch máu bất thường (mạch máu dạng đường thẳng không đều, hình kẹp tóc và hình cầu). Tổn thương cần được cắt bỏ để tránh chẩn đoán nhầm là u hắc tố không sắc tố (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_195.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "22",
+    "figureCode": "Hình tr.140",
+    "caption": "HÌNH 22.7 Soi da u hạt mủ: vùng đồng nhất màu đỏ với cấu trúc mạch máu và vết loét được bao quanh bởi một vòng trắng (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_196.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "22",
+    "figureCode": "Hình tr.140",
+    "caption": "HÌNH 22.8 Soi da vùng u hắc tố không sắc tố trước đây được chẩn đoán lâm sàng là PG: vùng đồng nhất màu đỏ, mạch máu đa hình/bất thường, các đường trắng không cắt ngang tổn thương (kén), và có thể quan sát thấy tàn dư sắc tố (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_197.jpg",
+    "width": 819,
+    "height": 274,
+    "chapter": "23",
+    "figureCode": "Hình tr.143",
+    "caption": "HÌNH 23.1 U mạch máu đơn độc. (a) Hình ảnh lâm sàng. (b) Soi da cho thấy các vùng lõm màu đỏ và lớp màng trắng (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_198.jpg",
+    "width": 801,
+    "height": 307,
+    "chapter": "23",
+    "figureCode": "Hình tr.143",
+    "caption": "HÌNH 23.2 U mạch sừng ở bìu. (a) Hình ảnh lâm sàng. (b) Soi da cho thấy các hốc đỏ và lớp màng trắng (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_199.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "24",
+    "figureCode": "Hình tr.145",
+    "caption": "HÌNH 24.1 Soi da vùng tăng sản tuyến bã: các hạt cầu màu trắng vàng tập trung ở trung tâm tổn thương (“dấu hiệu cumulus”) với vòng mạch máu bao quanh; cũng có thể quan sát thấy các cấu trúc hình cầu màu nâu có dạng vòng ở trung tâm tổn thương (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_200.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "24",
+    "figureCode": "Hình tr.145",
+    "caption": "HÌNH 24.2 Các đặc điểm soi da điển hình của tăng sản tuyến bã nhờn (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_201.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "24",
+    "figureCode": "Hình tr.145",
+    "caption": "HÌNH 24.3 Đặc điểm soi da điển hình của tăng sản tuyến bã nhờn (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_202.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "24",
+    "figureCode": "Hình tr.145",
+    "caption": "HÌNH 24.4 Soi da vùng tăng sản tuyến bã nhờn: “dấu hiệu kẹo bơ cứng”. Có thể quan sát thấy một vòng mạch máu ngoại vi, đặc trưng của khối u này (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_203.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "24",
+    "figureCode": "Hình tr.145",
+    "caption": "HÌNH 24.5 Soi da vùng tăng sản tuyến bã nhờn: “dấu hiệu kẹo bonbon” và một vòng mạch máu ngoại vi (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_204.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "24",
+    "figureCode": "Hình tr.145",
+    "caption": "HÌNH 24.6 Soi da vùng tăng sản tuyến bã nhờn lớn: sự hiện diện của các hạt màu trắng vàng tập trung và các nhóm mạch máu uốn cong, phân nhánh thưa thớt, nằm rải rác khắp vùng tổn thương (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_205.jpg",
+    "width": 408,
+    "height": 305,
+    "chapter": "24",
+    "figureCode": "Hình tr.146",
+    "caption": "HÌNH 24.7 Đặc điểm soi da điển hình của tăng sản tuyến bã nhờn ở dương vật (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_206.jpg",
+    "width": 408,
+    "height": 613,
+    "chapter": "25",
+    "figureCode": "Hình tr.149",
+    "caption": "HÌNH 25.1 (a) U vàng da dạng phẳng lan tỏa, bình thường về lipid. (b) Khám soi da cho thấy các lắng đọng màu vàng nhạt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_207.jpg",
+    "width": 408,
+    "height": 611,
+    "chapter": "25",
+    "figureCode": "Hình tr.149",
+    "caption": "HÌNH 25.2 (a) U hạt vàng ở trẻ vị thành niên. (b) Soi da cho thấy nền màu vàng cam với các “đám mây” lắng đọng màu vàng nhạt hơn; các mạch máu phân nhánh và thẳng chạy từ ngoại vi vào trung tâm tổn thương cũng có thể nhìn thấy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_208.jpg",
+    "width": 408,
+    "height": 621,
+    "chapter": "25",
+    "figureCode": "Hình tr.150",
+    "caption": "HÌNH 25.3 (a) U mô bào lưới đơn độc. (b) Soi da cho thấy các mạch máu phân nhánh và dạng đường thẳng chủ yếu ở ngoại vi tổn thương trên nền màu vàng cam.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_209.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "25",
+    "figureCode": "Hình tr.150",
+    "caption": "HÌNH 25.4 Soi da các u vàng mí mắt chỉ cho thấy nền màu vàng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_210.jpg",
+    "width": 827,
+    "height": 624,
+    "chapter": "25",
+    "figureCode": "Hình tr.151",
+    "caption": "HÌNH 25.5 Soi da các nốt ruồi tuyến bã (a), nốt ruồi Spitz (b), bệnh Bowen (c) và ung thư biểu mô tế bào đáy (d). Tất cả các tổn thương này đều cho thấy các cấu trúc màu vàng giống với những cấu trúc quan sát được trong các tổn thương u vàng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_211.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "26",
+    "figureCode": "Hình tr.155",
+    "caption": "HÌNH 26.1 Soi da vùng dày sừng lỗ chân lông: vệt trắng ở ngoại vi phân định một vùng trung tâm màu đỏ trắng đồng nhất với các mạch máu và vảy dạng chấm (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_212.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "26",
+    "figureCode": "Hình tr.155",
+    "caption": "HÌNH 26.2 Soi da vùng dày sừng: vệt trắng nâu ở ngoại vi và vùng trung tâm màu trắng đồng nhất; ở một số vùng cũng có thể quan sát thấy cấu trúc mạch máu ngoại vi (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_213.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "26",
+    "figureCode": "Hình tr.155",
+    "caption": "HÌNH 26.3 Soi da vùng dày sừng lỗ chân lông: vệt trắng ở ngoại vi và vùng trung tâm màu trắng đồng nhất, với các mạch chấm nhỏ, các hạt đỏ và mạng lưới sắc tố mỏng manh (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_214.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "26",
+    "figureCode": "Hình tr.155",
+    "caption": "HÌNH 26.4 Soi da vùng dày sừng lỗ chân lông: vệt trắng và vùng trung tâm có các mạch chấm và các hạt đỏ (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_215.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "26",
+    "figureCode": "Hình tr.156",
+    "caption": "HÌNH 26.5 Soi da vùng dày sừng lỗ chân lông: vệt trắng ngoại vi với các loại mạch máu khác nhau (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_216.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "26",
+    "figureCode": "Hình tr.156",
+    "caption": "HÌNH 26.6 Soi da vùng dày sừng lỗ chân lông: vệt trắng ở ngoại vi với bề mặt vảy ở trung tâm (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_217.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "26",
+    "figureCode": "Hình tr.156",
+    "caption": "HÌNH 26.7 Soi da vùng dày sừng lỗ chân lông: bề mặt sần sùi ở trung tâm tổn thương, tương ứng với lớp biểu bì dày sừng (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_218.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "27",
+    "figureCode": "Hình tr.159",
+    "caption": "HÌNH 27.1 U nang tuyến mồ hôi apocrine ở vùng quanh mắt trái của một người đàn ông 48 tuổi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_219.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "27",
+    "figureCode": "Hình tr.159",
+    "caption": "HÌNH 27.2 U nang tuyến mồ hôi apocrine ở mi dưới bên phải của một người đàn ông 65 tuổi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_220.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "27",
+    "figureCode": "Hình tr.159",
+    "caption": "HÌNH 27.3 Soi da u nang tuyến mồ hôi apocrine: vùng đồng nhất màu vàng chiếm toàn bộ tổn thương và các mạch máu nhỏ phân nhánh (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_221.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "27",
+    "figureCode": "Hình tr.159",
+    "caption": "HÌNH 27.4 Soi da u nang tuyến mồ hôi apocrine: vùng đồng nhất màu da chiếm toàn bộ tổn thương và các mạch máu giãn hình cây, không thể phân biệt được với các mạch máu giãn được tìm thấy trong ung thư biểu mô tế bào đáy (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_222.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "27",
+    "figureCode": "Hình tr.159",
+    "caption": "HÌNH 27.5 Soi da hai tổn thương ở một người đàn ông 55 tuổi mắc nhiều u nang tuyến mồ hôi apocrine ở mí mắt: vùng đồng nhất có màu vàng nhạt ở tổn thương lớn và màu trắng ở tổn thương nhỏ. Cả hai đều có giãn mao mạch dạng cành cây (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_223.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "27",
+    "figureCode": "Hình tr.160",
+    "caption": "HÌNH 27.6 Soi da u nang tuyến mồ hôi apo-crine có sắc tố (“hidrocystoma noir”): vùng đồng nhất màu xanh lam chiếm toàn bộ tổn thương và có sự hiện diện của nhộng (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_224.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "27",
+    "figureCode": "Hình tr.160",
+    "caption": "HÌNH 27.7 Soi da hai u nang tuyến mồ hôi apocrine khác của bệnh nhân được thấy trong Hình 27.5.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_225.jpg",
+    "width": 407,
+    "height": 272,
+    "chapter": "28",
+    "figureCode": "Hình tr.162",
+    "caption": "HÌNH 28.1 Bệnh Bowen: mảng da đỏ bong tróc, ranh giới rõ ràng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_226.jpg",
+    "width": 408,
+    "height": 271,
+    "chapter": "28",
+    "figureCode": "Hình tr.162",
+    "caption": "HÌNH 28.2 Hình ảnh mô bệnh học của bệnh Bowen cho thấy sự dày sừng biểu bì với một số tế bào sừng bất thường, thường có đặc điểm của loạn sừng (H&E, ×100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_227.jpg",
+    "width": 408,
+    "height": 272,
+    "chapter": "28",
+    "figureCode": "Hình tr.163",
+    "caption": "HÌNH 28.3 Soi da bệnh Bowen: mạng lưới giả màu nâu, cấu trúc mạch máu dạng chấm và đường thẳng (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_228.jpg",
+    "width": 408,
+    "height": 273,
+    "chapter": "28",
+    "figureCode": "Hình tr.163",
+    "caption": "HÌNH 28.4 Soi da bệnh Bowen: cấu trúc mạch máu dạng chấm, bề mặt có vảy, xuất huyết (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_229.jpg",
+    "width": 408,
+    "height": 271,
+    "chapter": "28",
+    "figureCode": "Hình tr.163",
+    "caption": "HÌNH 28.5 Soi da bệnh Bowen: mô hình toàn thể đa thành phần, sắc tố lan tỏa không đều, không có cấu trúc, mô hình mạch máu dạng chấm (cầu thận) và bề mặt có vảy (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_230.jpg",
+    "width": 408,
+    "height": 272,
+    "chapter": "28",
+    "figureCode": "Hình tr.164",
+    "caption": "HÌNH 28.6 Soi da bệnh Bowen: cấu trúc mạch máu dạng chấm và giảm sắc tố đa ổ (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_231.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "28",
+    "figureCode": "Hình tr.164",
+    "caption": "HÌNH 28.7 Soi da bệnh Bowen (chi tiết phóng đại của Hình 28.6): mao mạch ngoằn ngoèo với hình thái dạng cầu thận, hình kẹp tóc, dạng bụi rậm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_232.jpg",
+    "width": 408,
+    "height": 275,
+    "chapter": "28",
+    "figureCode": "Hình tr.164",
+    "caption": "HÌNH 28.8 Soi da một nốt sần dày sừng của bệnh Bowen: vành các mạch cầu thận bao quanh một nút vảy trung tâm (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_233.jpg",
+    "width": 408,
+    "height": 273,
+    "chapter": "28",
+    "figureCode": "Hình tr.164",
+    "caption": "HÌNH 28.9 Soi da bệnh Bowen: cấu trúc mạch máu dạng chấm, bề mặt có vảy, xuất huyết (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_234.jpg",
+    "width": 408,
+    "height": 273,
+    "chapter": "28",
+    "figureCode": "Hình tr.165",
+    "caption": "HÌNH 28.10 Soi da bệnh Bowen thể sắc tố: bề mặt có vảy, sắc tố lan tỏa không đều và phân bố rải rác các hạt (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_235.jpg",
+    "width": 408,
+    "height": 272,
+    "chapter": "28",
+    "figureCode": "Hình tr.165",
+    "caption": "HÌNH 28.11 Soi da bệnh Bowen thể sắc tố: mạng lưới giả và sắc tố lan tỏa không đều, không có cấu trúc (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_236.jpg",
+    "width": 408,
+    "height": 226,
+    "chapter": "29",
+    "figureCode": "Hình tr.169",
+    "caption": "HÌNH 29.1 Mô bệnh học của dày sừng quang hóa. Lớp biểu bì hơi dày lên và có hiện tượng sừng hóa bất thường khu trú. Ở lớp đáy, nhân tế bào sừng to và bắt màu đậm. Có một hình ảnh phân bào bất thường ở trung tâm trường quan sát.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_237.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "29",
+    "figureCode": "Hình tr.169",
+    "caption": "HÌNH 29.2 Soi da vùng dày sừng quang hóa độ I thường thấy các mạch máu dạng đường thẳng bao quanh lỗ nang lông, tạo thành cái gọi là mạng lưới giả màu đỏ (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_238.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "29",
+    "figureCode": "Hình tr.169",
+    "caption": "HÌNH 29.3 Soi da vùng dày sừng quang hóa độ II đặc trưng bởi nền màu đỏ, bị gián đoạn bởi các lỗ nang lông có thể hơi giãn rộng và chứa đầy các nút sừng (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_239.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "29",
+    "figureCode": "Hình tr.170",
+    "caption": "HÌNH 29.4 Soi da tổn thương dày sừng quang hóa độ III. Vùng dày sừng đặc, nhìn thấy như một khối màu trắng vàng không định hình, thường cản trở việc quan sát các cấu trúc bên dưới (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_240.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "29",
+    "figureCode": "Hình tr.170",
+    "caption": "HÌNH 29.5 Soi da vùng dày sừng quang hóa có sắc tố (PAK) có thể cho thấy màu xám (mũi tên trắng), không cho phép phân biệt với lentigo maligna giai đoạn sớm. Tuy nhiên, việc phát hiện mạng lưới giả màu nâu bị đứt đoạn (mũi tên đen) và sự hiện diện của các lỗ n",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_241.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "29",
+    "figureCode": "Hình tr.171",
+    "caption": "HÌNH 29.6 Mô bệnh học của ung thư biểu mô tế bào vảy biệt hóa tốt, bao gồm các ổ sừng hóa có hình dạng bất thường xâm nhập sâu vào lớp hạ bì.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_242.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "29",
+    "figureCode": "Hình tr.172",
+    "caption": "HÌNH 29.7 Soi da biểu mô tế bào vảy biệt hóa tốt cho thấy màu trắng chiếm ưu thế; sự hiện diện của các vòng tròn trắng (mũi tên) bao quanh các lỗ nang lông là một dấu hiệu đặc trưng cao (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_243.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "29",
+    "figureCode": "Hình tr.172",
+    "caption": "HÌNH 29.8 Hình ảnh soi da điển hình của u sừng gai, bao gồm một khối keratin màu trắng vàng vô định hình ở trung tâm và các mạch máu dạng đường thẳng không đều và/hoặc hình kẹp tóc phân bố ở ngoại vi (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_244.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "29",
+    "figureCode": "Hình tr.172",
+    "caption": "HÌNH 29.9 Soi da biểu mô tế bào vảy kém biệt hóa, hiển thị màu đỏ chủ đạo do sự hiện diện của chảy máu và/hoặc nhiều mạch máu dạng đường thẳng không đều có đường kính nhỏ mà không có dấu hiệu sừng hóa (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_245.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "30",
+    "figureCode": "Hình tr.176",
+    "caption": "HÌNH 30.1 Về mặt mô bệnh học, dị dạng mao mạch được đặc trưng bởi các mạch máu giãn rộng với nội mô dẹt, hầu hết nằm ở lớp hạ bì nhú và phần trên của lớp hạ bì lưới.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_246.jpg",
+    "width": 408,
+    "height": 631,
+    "chapter": "30",
+    "figureCode": "Hình tr.177",
+    "caption": "HÌNH 30.2 (a) Dị dạng mao mạch lâu năm, phẳng, đã được điều trị một phần ở trán. (b) Soi da cho thấy dạng bề mặt loại 1, đặc trưng bởi các mạch máu màu đỏ, tròn, giãn nở rải rác với kích thước khác nhau (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_247.jpg",
+    "width": 408,
+    "height": 302,
+    "chapter": "30",
+    "figureCode": "Hình tr.178",
+    "caption": "HÌNH 30.3 Soi da vùng dị dạng mao mạch cho thấy các mao mạch tròn loại 1 với số lượng nhiều hơn. Sự tương phản với vùng da bình thường xung quanh dễ dàng nhận thấy (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_248.jpg",
+    "width": 408,
+    "height": 301,
+    "chapter": "30",
+    "figureCode": "Hình tr.178",
+    "caption": "HÌNH 30.4 Soi da dị dạng mao mạch cho thấy nhiều mạch tròn loại 1, có kích thước khác nhau (dạng chấm, hình cầu và tương tự như đầm phá) (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_249.jpg",
+    "width": 408,
+    "height": 631,
+    "chapter": "30",
+    "figureCode": "Hình tr.178",
+    "caption": "HÌNH 30.5 (a) Dị dạng mao mạch nằm ở đùi. (b) Soi da cho thấy kiểu mạch máu loại 2: các mạch máu ngoằn ngoèo, mỏng, thẳng tắp được cấu hình thành một mạng lưới không đều (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_250.jpg",
+    "width": 408,
+    "height": 586,
+    "chapter": "30",
+    "figureCode": "Hình tr.179",
+    "caption": "HÌNH 30.6 (a) Dị dạng mao mạch nằm ở chân. (b) Soi da cho thấy kiểu mạch máu loại 2 chiếm ưu thế (mạch máu thẳng) nhưng cũng có các mạch máu loại 1 dạng chấm rải rác và các mạch máu dạng túi loại 3 (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_251.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "30",
+    "figureCode": "Hình tr.179",
+    "caption": "Hình minh họa trang 179 — Soi da trong Thực hành Lâm sàng (Ấn bản 2)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_252.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "30",
+    "figureCode": "Hình tr.179",
+    "caption": "Hình minh họa trang 179 — Soi da trong Thực hành Lâm sàng (Ấn bản 2)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_253.jpg",
+    "width": 406,
+    "height": 308,
+    "chapter": "30",
+    "figureCode": "Hình tr.179",
+    "caption": "HÌNH 30.7 (a) Dị dạng mao mạch nằm trên má đã được điều trị bằng laser trước đó (các vùng trắng bệch dễ dàng nhìn thấy). (b) Soi da cho thấy một mô hình hỗn hợp với các mạch máu thẳng, ngoằn ngoèo, ngắn và hình cây, cũng như các mạch máu tròn, hình cầu (×10). ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_254.jpg",
+    "width": 400,
+    "height": 620,
+    "chapter": "30",
+    "figureCode": "Hình tr.180",
+    "caption": "HÌNH 30.8 (a) Dị dạng mao mạch lâu năm trên mặt, một phần được che phủ bằng mỹ phẩm và một phần được điều trị bằng phương pháp đốt điện. Ở giai đoạn này, các tổn thương có thể trở nên sẫm màu hơn và tím, dày hơn và có thể xuất hiện các bọng nước. (b) Soi da ch",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_255.jpg",
+    "width": 408,
+    "height": 633,
+    "chapter": "30",
+    "figureCode": "Hình tr.180",
+    "caption": "HÌNH 30.9 (a) Bệnh nhân có dị dạng mao mạch dạng “mảng cá hồi” nổi bật ở đường giữa cổ. (b) Soi da cho thấy mô hình mạch máu hình cầu loại 1 đồng nhất, không có mạch máu dạng đường thẳng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_256.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "30",
+    "figureCode": "Hình tr.181",
+    "caption": "HÌNH 30.10 Soi da vùng u mạch máu mắc phải, đặc trưng bởi các vùng lõm hoặc hốc, có màu đỏ đến đỏ xanh hoặc xanh đen đến nâu đỏ, hình tròn đến hình bầu dục, cấu trúc sắc nét, tập trung dày đặc hoặc phân tán rải rác khắp tổn thương.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_257.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "30",
+    "figureCode": "Hình tr.181",
+    "caption": "HÌNH 30.11 Soi da vùng u mạch máu hình rắn mắc phải: nhiều vùng lõm phân tán, sắc nét.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_258.jpg",
+    "width": 408,
+    "height": 628,
+    "chapter": "30",
+    "figureCode": "Hình tr.181",
+    "caption": "HÌNH 30.12 (a) Bệnh nhân có dị dạng mạch máu hỗn hợp ở cánh tay với thành phần sâu nổi bật. (b) Soi da cho thấy các mạch máu hình cầu màu đỏ tập trung dày đặc và các vùng màu xanh lam, có liên quan đến giãn mạch chứ không phải do bệnh lý mạch máu. sự lan rộng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_259.jpg",
+    "width": 819,
+    "height": 316,
+    "chapter": "31",
+    "figureCode": "Hình tr.185",
+    "caption": "HÌNH 31.1 (a) Bệnh xơ cứng lichen ở bụng: các sẩn màu trắng, hình đa giác hợp nhất thành các mảng rộng. (b) Soi da cho thấy ba đặc điểm chính: các mảng màu trắng, các mạch máu phân nhánh dạng đường thẳng và các lỗ giống mụn đầu đen màu vàng; các mạch máu dạng ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_260.jpg",
+    "width": 833,
+    "height": 311,
+    "chapter": "31",
+    "figureCode": "Hình tr.185",
+    "caption": "HÌNH 31.2 Bệnh Morphea. (a) Các mảng xơ cứng với trung tâm màu trắng ngà và viền màu nâu; ban đỏ và giãn mao mạch cũng rõ ràng (dấu hiệu hoạt động). (b) Soi da cho thấy các tia màu trắng (mũi tên) và các mạch máu phân nhánh dạng đường thẳng; một vài đường màu ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_261.jpg",
+    "width": 833,
+    "height": 316,
+    "chapter": "31",
+    "figureCode": "Hình tr.186",
+    "caption": "HÌNH 31.3 Lichen nitidus. (a) Các nốt sẩn nhỏ, màu da, chỉ giới hạn ở bao quy đầu. (b) Soi da cho thấy một số đám mây trắng đồng nhất, mỗi đám mây tương ứng với một nốt sẩn (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_262.jpg",
+    "width": 833,
+    "height": 353,
+    "chapter": "31",
+    "figureCode": "Hình tr.187",
+    "caption": "HÌNH 31.4 Bệnh Darier. (a) Một số nốt sẩn nhờn, dày sừng, màu nâu đỏ trên vùng ngực. (b) Soi da cho thấy các nốt sẩn màu nâu đỏ với các vết lõm nông và các vùng vảy màu nâu nhạt; một nốt sẩn có hình dạng giống ngôi sao (mũi tên) (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_263.jpg",
+    "width": 829,
+    "height": 307,
+    "chapter": "31",
+    "figureCode": "Hình tr.188",
+    "caption": "HÌNH 31.5 Các đốm Fordyce. (a) Nhiều nốt sẩn nhỏ màu vàng nhạt trên thân dương vật. (b) Soi da cho thấy các cấu trúc dạng “tổ chim én” hoặc “hình chai”, chứa chất hình bầu dục màu trắng sữa và được bao quanh bởi các mạch máu không phân nhánh, hình vòng hoa (×1",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_264.jpg",
+    "width": 817,
+    "height": 274,
+    "chapter": "31",
+    "figureCode": "Hình tr.189",
+    "caption": "HÌNH 31.6 Các nốt sần dạng ngọc trai ở dương vật. (a) Các phần nhô ra đối xứng nằm xung quanh vành quy đầu dương vật (mũi tên). (b) Soi da cho thấy hình dạng đặc trưng màu trắng hồng giống như chùm nho (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_265.jpg",
+    "width": 833,
+    "height": 302,
+    "chapter": "31",
+    "figureCode": "Hình tr.189",
+    "caption": "HÌNH 31.7 Nhú tiền đình. (a) Một số tổn thương dạng sợi, màu da, bóng như ngọc trai, đường kính 1–2 mm liên quan đến cửa âm đạo. (b) Soi da cho thấy một số phần nhô ra dạng sợi, mỗi phần đều có một gốc riêng biệt và một trục mạch máu đều đặn (mũi tên) (×20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_266.jpg",
+    "width": 759,
+    "height": 276,
+    "chapter": "31",
+    "figureCode": "Hình tr.190",
+    "caption": "HÌNH 31.8 U sarcom Kaposi. (a) Nhiều vết dát và nốt màu tím đỏ ở bàn chân. (b) Soi da cho thấy hình ảnh “cầu vồng” điển hình (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_267.jpg",
+    "width": 833,
+    "height": 330,
+    "chapter": "31",
+    "figureCode": "Hình tr.192",
+    "caption": "HÌNH 31.9 Bệnh tế bào mast. (a) Các nốt sẩn màu nâu ở chân phải của một đứa trẻ bị nổi mề đay sắc tố. (b) Soi da một tổn thương cho thấy một mạng lưới màu nâu; quầng đỏ do kích thích cơ học cũng rõ ràng (×10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_268.jpg",
+    "width": 833,
+    "height": 305,
+    "chapter": "31",
+    "figureCode": "Hình tr.192",
+    "caption": "HÌNH 31.10 Bệnh tế bào mast. (a) Các vết dát màu nâu đỏ ở chân trái của một phụ nữ mắc TMEP. (b) Soi da cho thấy các mạch máu mỏng và ngoằn ngoèo, một số trong đó giao nhau tạo thành cấu trúc dạng mạng lưới (mũi tên), trên nền màu nâu; một vài mạch máu dạng ch",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_269.jpg",
+    "width": 825,
+    "height": 305,
+    "chapter": "31",
+    "figureCode": "Hình tr.193",
+    "caption": "HÌNH 31.11 (a) Mụn cám thứ phát ở bệnh nhân mắc bệnh pemphigoid bọng nước. (b) Soi da cho thấy sự hiện diện của các cấu trúc hình tròn với màu trắng vàng đồng nhất (×30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_270.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "32",
+    "figureCode": "Hình tr.197",
+    "caption": "HÌNH 32.1 Soi da biểu đồ trên da: các hình đa giác tạo nên các dạng cao nguyên và rãnh nhìn thấy trên bề mặt da (×50, thấu kính phân cực song song).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_271.jpg",
+    "width": 833,
+    "height": 494,
+    "chapter": "32",
+    "figureCode": "Hình tr.197",
+    "caption": "HÌNH 32.2 Soi da biểu đồ vân da ở các vùng cơ thể khác nhau của một người 33 tuổi: mô hình vân da rất rõ rệt ở các vùng da tiếp xúc với ánh sáng so với các vùng da được bảo vệ khỏi ánh sáng (×50, thấu kính phân cực song song).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_272.jpg",
+    "width": 807,
+    "height": 630,
+    "chapter": "32",
+    "figureCode": "Hình tr.198",
+    "caption": "HÌNH 32.3 Hình ảnh soi da của các vết sần trên da tiếp xúc với ánh nắng mặt trời (bàn tay và mu bàn tay) và da được bảo vệ khỏi ánh nắng mặt trời (đùi trên và bụng) từ các đối tượng ở các nhóm tuổi khác nhau: các vết sần trên da cho thấy cả sự mất cấu trúc vi ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  },
+  {
+    "file": "img_273.jpg",
+    "width": 829,
+    "height": 624,
+    "chapter": "32",
+    "figureCode": "Hình tr.199",
+    "caption": "HÌNH 32.4 Hình ảnh soi da của các vết sần trên da bị phơi nhiễm ánh sáng ở thời điểm ban đầu (hình bên trái, a và c) và sau 4 tuần điều trị bằng kem dưỡng ẩm (hình bên phải, b và d): sự phục hồi các vết sần trên da (×50, thấu kính phân cực song song).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da trong Thực hành Lâm sàng (Ấn bản 2)."
+  }
+]

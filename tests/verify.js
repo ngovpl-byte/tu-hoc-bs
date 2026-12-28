@@ -105,10 +105,10 @@ async function run() {
     assert.strictEqual(healthRes.status, 200);
     const healthJson = await healthRes.json();
     assert.strictEqual(healthJson.ok, true);
-    assert.strictEqual(healthJson.appsCount, 92);
+    assert.strictEqual(healthJson.appsCount, 99);
 
-    console.log('2. Kiểm tra các trang công khai (8 chuyên ngành, 92 app, Tiếng Anh BS & ĐD, Telegram)...');
-    for (const p of ['/', '/chuyen-muc/da-lieu', '/chuyen-muc/tham-my-noi-khoa', '/chuyen-muc/noi-khoa', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/phau-thuat-tao-hinh', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/nghien-cuu-khoa-hoc', '/hoc/gia-lap-lam-sang', '/hoc/tieng-anh-y-khoa-bac-si', '/hoc/tieng-anh-y-khoa-dieu-duong', '/apps/tieng-anh-y-khoa-bac-si/index.html', '/apps/tieng-anh-y-khoa-dieu-duong/index.html', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-atlas-human-anatomy/index.html', '/apps/test-your-vocabulary-medicine-collin/index.html', '/apps/illustrated-anatomy-head-neck-fehrenbach/index.html', '/apps/sobotta-head-neck-neuroanatomy-16e/index.html', '/apps/dermatoscopy-non-pigmented-pink-think-blink/index.html', '/apps/dermoscopy-criteria-review-johr-stolz/index.html', '/apps/foot-problems-older-people-menz/index.html', '/apps/anatomy-facial-expression-zarins/index.html', '/apps/oxford-english-nursing-1-grice/index.html', '/mua-sach-dich', '/huong-dan']) {
+    console.log('2. Kiểm tra các trang công khai (8 chuyên ngành, 99 app, Tiếng Anh BS & ĐD, Telegram)...');
+    for (const p of ['/', '/chuyen-muc/da-lieu', '/chuyen-muc/tham-my-noi-khoa', '/chuyen-muc/noi-khoa', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/phau-thuat-tao-hinh', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/nghien-cuu-khoa-hoc', '/hoc/gia-lap-lam-sang', '/hoc/tieng-anh-y-khoa-bac-si', '/hoc/tieng-anh-y-khoa-dieu-duong', '/apps/tieng-anh-y-khoa-bac-si/index.html', '/apps/tieng-anh-y-khoa-dieu-duong/index.html', '/apps/fishman-pulmonary-diseases-5e/index.html', '/apps/passmedicine-mrcp2-endocrine-2025/index.html', '/apps/dermoscopy-hair-nails-2e-tosti/index.html', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-atlas-human-anatomy/index.html', '/apps/test-your-vocabulary-medicine-collin/index.html', '/apps/illustrated-anatomy-head-neck-fehrenbach/index.html', '/apps/sobotta-head-neck-neuroanatomy-16e/index.html', '/apps/dermatoscopy-non-pigmented-pink-think-blink/index.html', '/apps/dermoscopy-criteria-review-johr-stolz/index.html', '/apps/foot-problems-older-people-menz/index.html', '/apps/anatomy-facial-expression-zarins/index.html', '/apps/oxford-english-nursing-1-grice/index.html', '/mua-sach-dich', '/huong-dan']) {
       const r = await req(null, p);
       assert.strictEqual(r.status, 200, `Trang ${p} phải trả 200`);
       const text = await r.text();
@@ -121,7 +121,7 @@ async function run() {
     assert.strictEqual(legRedir.headers.get('location'), '/chuyen-muc/da-lieu');
 
     const homeHtml = await (await req(null, '/')).text();
-    assert.ok(homeHtml.includes('92 Ứng dụng tự học'));
+    assert.ok(homeHtml.includes('99 Ứng dụng tự học'));
     assert.ok(homeHtml.includes('8 Chuyên ngành'));
     assert.ok(homeHtml.includes('Tiếng Anh Bác sĩ &amp; Điều dưỡng'));
     assert.ok(homeHtml.includes('Mua App Học'));

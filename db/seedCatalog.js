@@ -2019,6 +2019,154 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 10000,
     sort_order: 2
+  },
+  {
+    slug: 'dermatoscopy-clinical-practice-2e-micali',
+    category_slug: 'da-lieu',
+    title: 'Soi da trong Thực hành Lâm sàng (Micali 2e)',
+    short_title: 'Dermatoscopy 2e (Micali)',
+    subtitle: 'Dermatoscopy in Clinical Practice: Beyond Pigmented Lesions, 2nd Ed. — 32 chương',
+    badge: 'Soi da · Micali 2e',
+    accent: '#0d7377',
+    level: 'sau-dai-hoc',
+    stats: '32 chương · 65 slide · 96 MCQ · 40 Spot Test · 16 Tự luận · 70 Flashcards · 273 ảnh',
+    description: 'Ứng dụng tự học 100% nội dung và 273 hình ảnh ấn bản thứ 2 của Giuseppe Micali & Francesco Lacarrubba về soi da không sắc tố: ký sinh trùng, nhiễm trùng, bệnh tóc, bệnh viêm, dày sừng quang hóa, Bowen, SCC và dị tật mao mạch.',
+    highlights: [
+      'Trọn bộ 32 chương 100% nội dung tiếng Việt kèm 273 ảnh soi da & lâm sàng sắc nét',
+      '96 câu MCQ cân bằng 4 đáp án, 40 Spot Test soi da ẩn đáp án & 16 bài Tự luận Rubric 10 điểm',
+      '65 Slide bài giảng & 70 Flashcards thuật ngữ Soi da lâm sàng Anh–Việt'
+    ],
+    keywords: 'dermatoscopy clinical practice micali lacarrubba 2e soi da khong sac to trichoscopy entomodermoscopy',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 91
+  },
+  {
+    slug: 'dermoscopy-hair-nails-2e-tosti',
+    category_slug: 'da-lieu',
+    title: 'Soi da của Tóc và Móng tay (Antonella Tosti 2e)',
+    short_title: 'Soi da Tóc & Móng (Tosti 2e)',
+    subtitle: 'Dermoscopy of the Hair and Nails, 2nd Ed. — 29 chương',
+    badge: 'Tóc & Móng · Tosti 2e',
+    accent: '#0f766e',
+    level: 'sau-dai-hoc',
+    stats: '29 chương · 59 slide · 87 MCQ · 40 Spot Test · 15 Tự luận · 70 Flashcards · 388 ảnh',
+    description: 'Ứng dụng tự học 100% nội dung và 388 hình ảnh ấn bản thứ 2 của Antonella Tosti về trichoscopy và onychoscopy: rụng tóc không sẹo/sẹo, bất thường thân tóc, da đầu trẻ em & người da màu, sinh thiết dưới soi da, nấm móng, u móng và melanonychia.',
+    highlights: [
+      'Trọn bộ 29 chương 100% nội dung tiếng Việt kèm 388 ảnh trichoscopy & onychoscopy gốc',
+      '87 câu MCQ chuẩn sau đại học, 40 Spot Test nhận diện dấu hiệu soi tóc/móng & 15 Tự luận Rubric 10 điểm',
+      '59 Slide bài giảng & 70 Flashcards thuật ngữ Trichoscopy & Onychoscopy Anh–Việt'
+    ],
+    keywords: 'dermoscopy hair nails antonella tosti 2e trichoscopy onychoscopy soi da toc mong melanonychia',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 92
+  },
+  {
+    slug: 'hair-loss-principles-shapiro',
+    category_slug: 'da-lieu',
+    title: 'Nguyên tắc Chẩn đoán & Quản lý Rụng tóc (Jerry Shapiro)',
+    short_title: 'Rụng tóc (Shapiro)',
+    subtitle: 'Hair Loss: Principles of Diagnosis and Management of Alopecia — 7 chương',
+    badge: 'Rụng tóc · Shapiro',
+    accent: '#115e59',
+    level: 'sau-dai-hoc',
+    stats: '7 chương · 36 slide · 70 MCQ · 35 Spot Test · 14 Tự luận · 60 Flashcards · 143 ảnh',
+    description: 'Ứng dụng tự học 100% nội dung và 143 hình ảnh từ cẩm nang rụng tóc của Jerry Shapiro: đánh giá bệnh nhân rụng tóc, rụng tóc từng mảng (AA), rụng tóc androgen (AGA), phẫu thuật cấy tóc, rụng tóc do thuốc, telogen effluvium và rụng tóc gây sẹo.',
+    highlights: [
+      'Trọn bộ 7 chương 100% nội dung tiếng Việt kèm 143 hình ảnh lâm sàng & mô bệnh học',
+      '70 câu MCQ tình huống lâm sàng, 35 Spot Test hình ảnh & 14 bài Tự luận Rubric 10 điểm',
+      '36 Slide bài giảng & 60 Flashcards thuật ngữ Bệnh học Tóc Anh–Việt'
+    ],
+    keywords: 'hair loss jerry shapiro alopecia areata androgenetic telogen effluvium cicatricial rung toc',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 93
+  },
+  {
+    slug: 'alopecias-diagnosis-treatments-bouhanna',
+    category_slug: 'da-lieu',
+    title: 'Alopecias: Chẩn đoán và Điều trị (Pierre & Eric Bouhanna)',
+    short_title: 'Alopecias (Bouhanna)',
+    subtitle: 'Alopecias: Diagnosis and Treatments — 19 chương',
+    badge: 'Rụng tóc & Cấy tóc · Bouhanna',
+    accent: '#0d9488',
+    level: 'sau-dai-hoc',
+    stats: '19 chương · 58 slide · 95 MCQ · 38 Spot Test · 19 Tự luận · 70 Flashcards · 335 ảnh',
+    description: 'Ứng dụng tự học 100% nội dung và 335 hình ảnh sách chuyên khảo của Pierre & Eric Bouhanna: sinh học nang tóc, khám & soi da đầu, rụng tóc ở người châu Á & gốc Phi, điều trị nội khoa, cấy tóc FUE/FUT/FUL, PRP và tế bào gốc nang tóc.',
+    highlights: [
+      'Trọn bộ 19 chương 100% nội dung tiếng Việt kèm 335 hình ảnh lâm sàng & phẫu thuật cấy tóc',
+      '95 câu MCQ chuyên sâu, 38 Spot Test hình ảnh & 19 bài Tự luận Rubric 10 điểm',
+      '58 Slide bài giảng & 70 Flashcards thuật ngữ Rụng tóc & Cấy tóc Anh–Việt'
+    ],
+    keywords: 'alopecias bouhanna cay toc fue fut prp te bao goc rung toc chan doan dieu tri',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 94
+  },
+  {
+    slug: 'clinical-cases-internal-medicine-azer',
+    category_slug: 'noi-khoa',
+    title: 'Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)',
+    short_title: 'Ca Lâm sàng Nội khoa (Azer)',
+    subtitle: 'Clinical Cases in Internal Medicine — 7 Phần · 83 mục ca bệnh',
+    badge: 'Ca lâm sàng · Samy Azer',
+    accent: '#0f4c81',
+    level: 'sau-dai-hoc',
+    stats: '7 phần · 36 slide · 70 MCQ · 18 Spot Test · 14 Tự luận · 60 Flashcards · 18 ảnh',
+    description: 'Ứng dụng tự học 100% nội dung sách Ca lâm sàng Nội khoa của Samy Azer qua 7 hệ cơ quan: Tiêu hóa & Gan mật, Tim mạch & Hô hấp, Thần kinh, Nội tiết, Huyết học & Miễn dịch, Cơ xương khớp và Thận – Tiết niệu.',
+    highlights: [
+      'Trọn bộ 7 phần 100% nội dung ca lâm sàng, chẩn đoán phân biệt & xử trí tiếng Việt',
+      '70 câu MCQ tình huống lâm sàng, 18 Spot Test X-quang/lâm sàng & 14 Tự luận Rubric 10 điểm',
+      '36 Slide tóm tắt & 60 Flashcards thuật ngữ Nội khoa Anh–Việt'
+    ],
+    keywords: 'clinical cases internal medicine samy azer ca lam sang noi khoa chan doan phan biet',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 95
+  },
+  {
+    slug: 'passmedicine-mrcp2-endocrine-2025',
+    category_slug: 'noi-khoa',
+    title: 'PassMedicine MRCP Part II 2025 — Nội tiết học (Endocrinology)',
+    short_title: 'MRCP Part II Nội tiết 2025',
+    subtitle: 'PassMedicine MRCP Part II 2025 Endocrinology (Dr. Jamil Alrajhi) — 12 phần',
+    badge: 'MRCP Part II 2025 · Endocrine',
+    accent: '#1e40af',
+    level: 'sau-dai-hoc',
+    stats: '12 phần · 61 slide · 120 MCQ · 40 Spot Test · 18 Tự luận · 80 Flashcards · 341 ảnh',
+    description: 'Ứng dụng tự học 100% nội dung và 341 hình ảnh từ bộ PassMedicine MRCP Part II 2025 chuyên ngành Nội tiết: bệnh lý tuyến giáp, thượng thận, tuyến yên, đái tháo đường, rối loạn canxi – cận giáp, hạ đường huyết và hội chứng MEN.',
+    highlights: [
+      'Trọn bộ 12 phần (254 mục) 100% nội dung câu hỏi & giải thích MRCP 2025 kèm 341 hình ảnh',
+      '120 câu MCQ tình huống lâm sàng chuẩn MRCP Part II, 40 Spot Test & 18 Tự luận Rubric 10 điểm',
+      '61 Slide tổng hợp phác đồ NICE/MRCP & 80 Flashcards thuật ngữ Nội tiết học Anh–Việt'
+    ],
+    keywords: 'passmedicine mrcp part ii 2025 endocrine noi tiet tuyen giap thuong than tuyen yen dai thao duong',
+    app_type: 'zip',
+    price_vnd: 20000,
+    sort_order: 96
+  },
+  {
+    slug: 'fishman-pulmonary-diseases-5e',
+    category_slug: 'noi-khoa',
+    title: 'Bệnh học Phổi & Hô hấp Fishman (Ấn bản 5)',
+    short_title: 'Fishman Hô hấp 5e',
+    subtitle: "Fishman's Pulmonary Diseases and Disorders, 5th Ed. — 20 phần · 153 chương",
+    badge: 'Đại giáo trình · Fishman 5e',
+    accent: '#0369a1',
+    level: 'sau-dai-hoc',
+    stats: '20 phần · 401 mục · 81 slide · 140 MCQ · 50 Spot Test · 20 Tự luận · 100 Flashcards · 1.577 ảnh',
+    description: 'Đại giáo trình Hô hấp kinh điển Fishman Ấn bản 5 trích xuất 100% nội dung tiếng Việt và 1.577 hình ảnh X-quang, CT ngực, giải phẫu bệnh & biểu đồ: sinh lý hô hấp, COPD, hen, bệnh phổi kẽ (ILD), tăng áp phổi, ung thư phổi, nhiễm trùng phổi và hồi sức thông khí cơ học.',
+    highlights: [
+      'Đọc trọn bộ 20 phần (401 mục) 100% nội dung tiếng Việt kèm 1.577 hình ảnh minh họa chất lượng cao',
+      '140 câu MCQ chuyên khoa Hô hấp, 50 Spot Test hình ảnh ngực/bệnh học & 20 Tự luận Rubric 10 điểm',
+      '81 Slide bài giảng trọng tâm & 100 Flashcards thuật ngữ Hô hấp – Hồi sức Anh–Việt'
+    ],
+    keywords: 'fishman pulmonary diseases disorders 5e benh hoc phoi ho hap copd hen ild tang ap phoi tho may',
+    app_type: 'zip',
+    is_featured: true,
+    price_vnd: 30000,
+    sort_order: 97
   }
 ];
 
