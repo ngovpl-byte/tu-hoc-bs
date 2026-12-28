@@ -2,161 +2,113 @@ window.BOOK_CHAPTERS = [
   {
     "id": "1",
     "label": "Chương 1",
+    "shortLabel": "Ch.1",
     "title": "Phân loại Sẹo Mụn, Đánh giá Dụng cụ & Cơ chế Bệnh sinh",
     "sections": [
       {
-        "id": "u1_s1",
+        "id": "sec-1-1",
         "code": "1.1",
-        "title": "Phân loại Sẹo Mụn, Đánh giá Dụng cụ & Cơ chế Bệnh sinh",
+        "title": "Cơ chế hình thành sẹo lõm và sẹo lồi sau mụn",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "Loạt bài về điều trị da liễu Giới thiệu về loạt phim Được xuất bản phối hợp với Tạp chí Điều trị Da liễu, loạt bài viết trong chuyên mục Điều trị Da liễu giúp độc giả cập nhật những liệu pháp lâm sàng mới nhất để cải thiện các vấn đề về da, tóc và móng. Mỗi tập trong loạt bài này được biên soạn riêng biệt và thường tập trung vào một chủ đề thời sự. Các ấn phẩm được xuất bản không thường xuyên, tùy thuộc vào sự xuất hiện của các diễn biến mới. Các rối loạn da mặt Ronald Marks Sách giáo khoa về bệnh viêm da cơ địa của Sakari Reitamo, Thomas A. Unger và Martin Steinhoff."
+            "type": "subheading",
+            "text": "Mất cân bằng tổng hợp và giáng hóa collagen trong phản ứng viêm"
           },
           {
             "type": "paragraph",
-            "text": "Sẹo mụn: Phân loại và điều trị, ấn bản đầu tiên, Antonella Tosti, Maria Pia De Padova và Kenneth R. Beer Các lỗ mở bụng và các bệnh lý da liên quan, ấn bản thứ hai, Callum C. Lyon và Amanda Smith Phẫu thuật móng Bertrand Richert, Nilson Di Chiacchio và Eckart Haneke Soi da trong thực hành lâm sàng, ấn bản thứ hai: Vượt ra ngoài các tổn thương sắc tố Giuseppe Micali và Francesco Lacarrubba Các phác đồ điều trị bằng liệu pháp quang học, ấn bản thứ ba, của Steven R. Feldman và Michael D. Zanolli."
+            "text": "Sẹo mụn hình thành khi phản ứng viêm nặng tại đơn vị nang lông – tuyến bã phá hủy cấu trúc trung bì, khiến quá trình lành thương tạo ra thiếu hụt mô (sẹo lõm, chiếm ~80–90%) hoặc tăng sinh collagen quá mức (sẹo phì đại, sẹo lồi)."
           },
           {
             "type": "paragraph",
-            "text": "Để biết thêm thông tin về loạt sách này, vui lòng truy cập: https://www.crcpress.com/Series-in-Dermatological- Treatment/bookseries/CRCSERDERTRE Sẹo mụn Phân loại và điều trị Được chỉnh sửa bởi Hệ thống Y tế Miami, Miami, Florida, Hoa Kỳ Ấn bản thứ hai Bác sĩ Antonella Tosti Khoa Da liễu và Phẫu thuật Da liễu, Đại học Maria Pia De Padova, MD Khoa Da liễu, Ospedale Privato Nigrisoli, Bologna, Ý Gabriella Fabbrocini, MD Khoa Da liễu, Đại học Naples Federico II, Naples, Ý Kenneth R. Beer, MD, Phòng khám da liễu Beer Dermatology Associates, West Palm Beach và Jupiter, Florida, Hoa Kỳ Không có tuyên bố nào về quyền sở hữu đối với các tác phẩm gốc của Chính phủ Hoa Kỳ."
-          },
-          {
-            "type": "paragraph",
-            "text": "In trên giấy không chứa axit."
-          },
-          {
-            "type": "paragraph",
-            "text": "Mã số sách tiêu chuẩn quốc tế-13: 978-1-138-89422-8 (Bìa cứng) Trừ trường hợp được phép theo Luật Bản quyền Hoa Kỳ, không một phần nào của cuốn sách này được phép in lại, sao chép, truyền tải hoặc sử dụng dưới bất kỳ hình thức nào bằng bất kỳ phương tiện điện tử, cơ khí hoặc phương tiện nào khác, hiện có hoặc sẽ được phát minh trong tương lai, bao gồm cả sao chụp, vi phim và ghi âm, hoặc trong bất kỳ hệ thống lưu trữ hoặc truy xuất thông tin nào, mà không có sự cho phép bằng văn bản từ nhà xuất bản."
-          },
-          {
-            "type": "paragraph",
-            "text": "Thông báo về nhãn hiệu: Tên sản phẩm hoặc tên công ty có thể là nhãn hiệu hoặc nhãn hiệu đã được đăng ký, và chỉ được sử dụng để nhận dạng và giải thích mà không có ý định xâm phạm."
-          },
-          {
-            "type": "paragraph",
-            "text": "Dữ liệu phân loại và xuất bản của Thư viện Quốc hội Nội dung 1 Phân loại sẹo mụn: Đánh giá lâm sàng và dụng cụ ... 1 Giuseppe Micali, Francesco Lacarrubba và Aurora Tedeschi 2. Cơ chế bệnh sinh của sẹo mụn trứng cá ... 9."
-          },
-          {
-            "type": "paragraph",
-            "text": "Enzo Berardesca, Maria Mariano và Norma Cameli 3 Thuốc bôi ngoài da để phòng ngừa và điều trị sẹo mụn ... 14 Jonette Keri 4 Lột da bề ngoài ... 18 Jessica Cervantes, Maria Pia De Padova và Antonella Tosti 5. Tẩy da chết mức độ trung bình và sâu ... 29 Marina Landau 6. Mài da vi điểm và mài da ... 41 Annie Chiu, Deirdre Hooper và Katherine O. Brag 7 chất làm đầy trị sẹo mụn ... 54 Karin Eshagh và Sabrina Fabi 8. Điều trị sẹo mụn bằng phương pháp lăn kim ... 67 Gabriella Fabbrocini, Marianna Donnarumma và Maria Vastarella 9. Axit Hyaluronic, Huyết tương giàu tiểu cầu và Polylactic có khả năng tự tiêu."
-          },
-          {
-            "type": "paragraph",
-            "text": "Chủ đề về sẹo mụn ... 74 Gabriella Fabbrocini, Marianna Donnarumma và Maria Vastarella 10 Liệu pháp quang nhiệt phân đoạn trong điều trị sẹo mụn ..."
-          },
-          {
-            "type": "paragraph",
-            "text": "89 Gillian Beer, Patrick M. Zito, Adrianna Gonzalez và Kenneth R. Beer 11 Thiết bị không xâm lấn và xâm lấn trong điều trị sẹo mụn ... 94 Vic A. Narurkar 12 Kỹ thuật phẫu thuật: Kỹ thuật cắt bỏ, ghép, cắt bỏ và đục lỗ ... 100 Rohit Kakar, Farhaad Riyaz, Megan Pirigyi và Murad Alam 13. Tầm quan trọng lâm sàng của mỹ phẩm che khuyết điểm (che giấu khuyết điểm) và Kết quả chất lượng cuộc sống trong quản lý bệnh nhân bị sẹo mụn và/hoặc tăng sắc tố sau viêm ... 119 Aurora Tedeschi và Giorgia Giuffrida 14 Sẹo mụn và bệnh nhân châu Á ..."
-          },
-          {
-            "type": "paragraph",
-            "text": "124 Evangeline B. Handog, Maria Juliet E. Macarayo và Chee Leok Goh 15 Sẹo mụn và bệnh nhân gốc Phi ... 137 Aldo D. Galvez và Amy J. McMichael 16 Thuật toán điều trị sẹo mụn ..."
-          },
-          {
-            "type": "paragraph",
-            "text": "154 Daniele Innocenzi, Ilaria Proietti, Concetta Potenza, Patrick M. Zito và Kenneth R. Beer Murad Alam, MD, MSCI, MBA Khoa Da liễu, Khoa Tai Mũi Họng và Khoa Phẫu thuật Trường Y Feinberg thuộc Đại học Northwestern Trường đại học Chicago, Illinois Gillian Beer Phòng khám da liễu Beer Dermatology Associates West Palm Beach, Florida Bác sĩ Kenneth R. Beer, Phòng khám Da liễu Beer Dermatology Associates, West Palm Beach và Jupiter, Florida."
-          },
-          {
-            "type": "paragraph",
-            "text": "Enzo Berardesca, MD Viện da liễu San Gallicano IRCCS Rome, Ý Katherine O. Brag, MD Khoa Da liễu Trường Y Đại học Tulane New Orleans, Louisiana Norma Cameli, MD, PhD Viện da liễu San Gallicano IRCCS Rome, Ý Jessica Cervantes, Cử nhân Khoa học Đại học Miami Trường Y khoa Miller Miami, Florida Bác sĩ Annie Chiu Phòng khám tư nhân Bãi biển Redondo, California Maria Pia De Padova, MD Khoa Da liễu Ospedale Privato Nigrisoli Bologna, Ý Bác sĩ Marianna Donnarumma Khoa Da liễu Đại học Naples Federico II Naples, Ý Bác sĩ Karin Eshagh Khoa Da liễu Trường Y Icahn thuộc Bệnh viện Mount Sinai Thành phố New York, New York Gabriella Fabbrocini, MD Khoa Da liễu Đại học Naples Federico II Naples, Ý Sabrina Fabi, MD, FAAD, FAACS Da liễu thẩm mỹ bằng laser La Jolla, California Và Đại học California Trung tâm Y tế San Diego San Diego, California Aldo D. Galvez, MD , Khoa Da liễu, Đại học Cayetano Heredia, Lima, Peru Giorgia Giuffrida, Khoa Y học Lâm sàng và Thực nghiệm, Đơn vị Da liễu, Bệnh viện Đại học “G. Martino” Messina, Ý Và Phòng khám Da liễu Đại học Catania Catania, Ý Chee Leok Goh, MD, MBBS, MRCP Bác sĩ tư vấn cao cấp chuyên khoa da liễu Trung tâm Da liễu Quốc gia Singapore Adrianna Gonzalez, MD Phòng khám da liễu Beer Dermatology Associates West Palm Beach, Florida Evangeline B. Handog, MD, FPDS Khoa Da liễu Bệnh viện và Trung tâm Y tế Asian, Muntinlupa, Philippines Và Trường Y khoa YLL Đại học Quốc gia Singapore Singapore Bác sĩ Deirdre Hooper Khoa Da liễu Đại học Tulane New Orleans, Louisiana Daniele Innocenzi, MD (Đã chết) Đại học Bologna Bologna, Ý Rohit Kakar, Giám đốc điều hành Phòng khám da liễu và điều trị laser Beverly Hills Los Angeles, California Jonette Keri, MD, PhD Khoa Da liễu và Phẫu thuật da liễu Đại học Miami Trường Y khoa Miller và Hệ thống chăm sóc sức khỏe cựu chiến binh Miami Dịch vụ Da liễu Miami, Florida Francesco Lacarrubba, MD Phòng khám Da liễu Đại học Catania Catania, Ý Marina Landau, MD Khoa Da liễu Trung tâm Y tế Wolfson Holon, Israel Maria Juliet E. Macarayo, MD Khoa Da liễu Trung tâm Y tế Đại học Angeles Thành phố Angeles, Pampanga, Philippines Và Đại học Bologna Bologna, Ý Maria Mariano, MD Viện da liễu San Gallicano IRCCS Rome, Ý Amy J. McMichael, MD Khoa Da liễu Trường Y Wake Forest Winston- Salem, Bắc Carolina Bác sĩ Giuseppe Micali Phòng khám Da liễu Đại học Catania Catania, Ý Bác sĩ Vic A. Narurkar, Viện Laser Vùng Vịnh và Khoa Da liễu, Trung tâm Y tế California Pacific, San Francisco, California Và Phó Giáo sư Lâm sàng Da liễu Trường Đại học California Davis Thuốc Sacramento, California Bác sĩ Megan Pirigyi Khoa Da liễu Trường Y Feinberg thuộc Đại học Northwestern Trường đại học Chicago, Illinois Bác sĩ Concetta Potenza Đơn vị Da liễu “Daniele Innocenzi” Khoa Khoa học Y-Phẫu thuật và Công nghệ sinh học Đại học Sapienza Rome Rome, Ý Ilaria Proietti, MD, PhD Đơn vị Da liễu “Daniele Innocenzi” Khoa Khoa học Y-Phẫu thuật và Công nghệ sinh học Đại học Sapienza Rome Rome, Ý Farhaad Riyaz, MD Khoa Da liễu Trường Y Feinberg thuộc Đại học Northwestern Trường đại học Chicago, Illinois Aurora Tedeschi, MD, PhD Phòng khám Da liễu Đại học Catania Catania, Ý Bác sĩ Antonella Tosti Đại học Miami Trường Y khoa Miller Miami, Florida Và Đại học Bologna Bologna, Ý Maria Vastarella Khoa Da liễu Đại học Naples Federico II Naples, Ý Patrick M. Zito, DO, Phòng khám da liễu Beer Dermatology Associates, West Palm Beach, Florida Và Khoa Da liễu Bệnh viện cộng đồng Larkin - Palm Springs Hialeah, Florida"
+            "text": "Can thiệp kiểm soát sớm mụn viêm bằng isotretinoin hoặc kháng sinh – retinoid giúp giảm mạnh tỷ lệ và độ sâu sẹo vĩnh viễn."
           },
           {
             "type": "image",
             "file": "img_001.jpg",
             "width": 176,
             "height": 179,
-            "figureCode": "Hình tr.11",
-            "caption": "Hình minh họa trang 11 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
+            "figureCode": "Hình 1.1",
+            "caption": "Các hình thái sẹo mụn lõm và sẹo phì đại thường gặp trên lâm sàng.",
             "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "1 Phân loại sẹo mụn: Đánh giá lâm sàng và cận lâm sàng Giuseppe Micali, Francesco Lacarrubba và Aurora Tedeschi"
-          },
-          {
-            "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Đã có một số phân loại sẹo mụn được đề xuất nhưng vẫn chưa có sự đồng thuận. • Một phương pháp tiêu chuẩn để đánh giá độ sâu của sẹo là một nhu cầu chưa được đáp ứng và rất cần thiết cho mục đích điều trị và tiên lượng. • Các kỹ thuật không xâm lấn như siêu âm tần số cao và chụp ảnh kỹ thuật số ba chiều có thể giúp đánh giá và phân loại sẹo mụn chính xác hơn và có thể lặp lại. Giới thiệu"
-          },
-          {
-            "type": "paragraph",
-            "text": "Sẹo được định nghĩa là “mô xơ thay thế mô bình thường bị phá hủy do chấn thương hoặc bệnh tật” [1]. Nguyên nhân hình thành sẹo mụn có thể được phân loại rộng rãi là kết quả của sự hình thành mô tăng lên hoặc, phổ biến hơn, mất hoặc tổn thương mô tại chỗ [2]. Các biểu hiện lâm sàng của sẹo mụn và mức độ nghiêm trọng của sẹo thường liên quan đến mức độ phản ứng viêm, tổn thương mô và thời gian trôi qua kể từ khi bắt đầu viêm mô [3,4]. Phân loại lâm sàng của sẹo mụn Đã có một số nỗ lực nhằm phân loại sẹo mụn để chuẩn hóa việc đánh giá mức độ nghiêm trọng và các phương thức điều trị [3,4]. Tuy nhiên, vẫn chưa có sự đồng thuận về danh pháp và phân loại sẹo mụn, ngay cả giữa các chuyên gia về mụn trứng cá [3,5]. Năm 1987, Ellis và Mitchell đề xuất một hệ thống phân loại sẹo mụn và lần đầu tiên sử dụng các thuật ngữ mô tả là sẹo rỗ, sẹo lõm, sẹo lượn sóng, sẹo đường hầm, sẹo nông và sẹo phì đại [6]. Langdon, vào năm 1999, đã phân biệt ba loại sẹo mụn: loại 1—sẹo nông có đường kính nhỏ; loại 2—sẹo rỗ; loại 3—sẹo giãn nở [7]. Gần đây, vào năm 2000, Goodman đề xuất rằng sẹo mụn teo có thể được chia thành sẹo lõm nông, sẹo ở lớp hạ bì sâu hơn, sẹo quanh nang lông và sẹo teo mỡ dựa trên các đặc điểm bệnh lý sinh lý [8]. Theo hệ thống phân loại do Jacob et al. đề xuất, sẹo mụn có thể được phân loại lâm sàng là teo hoặc phì đại [9]. Sẹo teo được phân loại thành ba loại cơ bản tùy thuộc vào chiều rộng, độ sâu và cấu trúc ba chiều:"
-          },
-          {
-            "type": "bullet",
-            "text": "Sẹo rỗ: Hẹp (đường kính <2 mm), sâu, có bờ rõ nét và lõm sâu, kéo dài theo chiều dọc đến lớp hạ bì hoặc mô dưới da. • Vết sẹo hình hộp: Vết lõm tròn đến hình bầu dục với các cạnh thẳng đứng được phân định rõ ràng. Chúng rộng hơn ở bề mặt so với vết sẹo hình mũi dùi và không thu hẹp dần về phía đáy. Những vết sẹo này có thể nông (0,1–0,5 mm) hoặc sâu (≥0,5 mm) và đường kính có thể thay đổi từ 1,5 đến 4,0 mm."
-          },
-          {
-            "type": "bullet",
-            "text": "Sẹo lượn sóng: Xảy ra do sự co kéo của lớp hạ bì ở vùng da trông tương đối bình thường và thường rộng hơn 4-5 mm đường kính. Sự neo giữ bất thường của lớp hạ bì vào mô dưới da dẫn đến hiện tượng bóng mờ trên bề mặt và tạo ra vẻ ngoài lượn sóng hoặc gợn sóng của lớp da bên trên."
-          },
-          {
-            "type": "paragraph",
-            "text": "Các thực thể lâm sàng khác được bao gồm trong phân loại này là sẹo phì đại, sẹo lồi và đường rò [9]. Cả sẹo phì đại và sẹo lồi đều là kết quả của quá trình sửa chữa mô bất thường quá mức: về mặt lâm sàng, sẹo phì đại nổi lên trong giới hạn của tổn thương ban đầu, trong khi sẹo lồi vượt qua ranh giới này và có thể cho thấy sự phát triển kéo dài và liên tục [10]. Đường rò có thể xuất hiện dưới dạng mụn đầu đen mở theo nhóm, về mặt mô học cho thấy một số kênh sừng hóa liên kết với nhau [8]. Một phân loại khác là phân loại do Kadunc và de Almeida đề xuất vào năm 2003 [3]. Sẹo mụn trong hệ thống này được phân loại là nổi, loạn dưỡng hoặc lõm. Các thông số khác bao gồm hình dạng, độ đặc, màu sắc và độ đàn hồi. Hệ thống phân loại này cũng có thể được sử dụng để đánh giá hiệu quả của các lựa chọn điều trị khác nhau dựa trên các loại sẹo mụn [3]. Phân loại của Kadunc được tóm tắt trong Bảng 1.1. Năm 2006, Goodman và Baron đề xuất một hệ thống phân loại định tính phân biệt bốn cấp độ theo mức độ nghiêm trọng của sẹo (Bảng 1.2): cấp độ I tương ứng với tổn thương dạng đốm (bao gồm sẹo đỏ, tăng sắc tố hoặc giảm sắc tố), trong khi các cấp độ II, III và IV tương ứng với các tổn thương teo và phì đại nhẹ, vừa và nặng [11]. Điều thú vị là, các tác giả cũng xem xét mức độ nghiêm trọng của tổn thương theo khả năng nhìn thấy ở khoảng cách xã hội (≥50 cm). Hơn nữa, vì bệnh nhân có thể có nhiều loại sẹo mụn ở nhiều vị trí giải phẫu khác nhau (ví dụ: một bên má, cổ, ngực, v.v.; các khu vực riêng lẻ này được các tác giả định nghĩa là “đơn vị thẩm mỹ”), nên sẹo được chia nhỏ hơn nữa thành bốn cấp độ nghiêm trọng theo các vị trí giải phẫu bị ảnh hưởng: bệnh khu trú (tối đa ba khu vực bị ảnh hưởng) được phân loại là A (khu trú, liên quan đến một đơn vị thẩm mỹ) hoặc B (rời rạc, từ hai đến ba đơn vị thẩm mỹ), trong khi sự liên quan đến nhiều đơn vị thẩm mỹ hơn được phân loại là bệnh lan rộng, đã được mô tả trước đó trong Bảng 1.2. Các tác giả này cũng đề xuất một hệ thống phân loại định lượng bằng số dựa trên số lượng tổn thương (1–10, 11– 20, >20), loại sẹo (teo, dạng đốm, dạng hộp, phì đại, sẹo lồi) và mức độ nghiêm trọng (nhẹ, vừa, nặng). Điểm số cuối cùng phụ thuộc vào việc cộng điểm được phân bổ cho từng hạng mục tương ứng và phản ánh mức độ nghiêm trọng của bệnh, dao động từ mức tối thiểu 0 đến mức tối đa 84 (Bảng 1.3) [12]."
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
           }
         ]
       },
       {
-        "id": "u1_s2",
+        "id": "sec-1-2",
         "code": "1.2",
-        "title": "Phân loại Sẹo Mụn, Đánh giá Dụng cụ & Cơ chế Bệnh sinh (Phần 2)",
+        "title": "Phân loại sẹo lõm của Jacob và Hệ thống Goodman–Baron",
         "blocks": [
           {
             "type": "subheading",
-            "text": "BẢNG 1.1"
+            "text": "Ba hình thái kinh điển: Icepick, Boxcar và Rolling"
           },
           {
             "type": "paragraph",
-            "text": "Phân loại hình thái học sẹo mụn của Kadunc và de Almeida Các loại sẹo Mô tả lâm sàng 1. Nâng cao 1a. Phì đại Tổn thương phì đại nổi lên trên bề mặt da và giới hạn trong vùng bị thương ban đầu. 1b. Sẹo lồi Thường gặp ở những bệnh nhân có khuynh hướng di truyền; kích thước của chúng vượt quá mô bị tổn thương ban đầu. 1c. Sẩn Các vùng da mềm nhô lên, giống như chứng teo da, thường được quan sát thấy ở thân và cằm. khu vực 1d. Cầu 2. Các sợi xơ trên vùng da khỏe mạnh Loạn dưỡng 3. Sẹo có hình dạng bất thường hoặc hình sao, với nền trắng và teo. Trầm cảm 3a.1. Sự co rút có thể giãn nở Sẹo chỉ còn dính ở phần trung tâm sau khi da bị giãn. 3a.2. Các gợn sóng (thung lũng) có thể giãn Tổn thương không biến mất hoàn toàn sau khi làm giãn da. nở 3b.1. Bề mặt không thể giãn nở Các khuyết tật nông, hình dạng như cái đĩa 3b.2. Môi trường không co giãn Có hình dạng giống miệng núi lửa, với phần đáy sẹo tương đối nhẵn, có màu sắc bình thường và kết cấu, và có đường kính rộng 3b.3. Sâu không co giãn Sẹo hẹp và sần sùi, sẹo rỗ hoặc sẹo lõm với các cạnh sắc nhọn vuông góc với bề mặt da, đôi khi có thể xuất hiện như những chỗ lõm biểu mô, thậm chí chạm đến lớp dưới da. 3b.4. Đường hầm Hai hoặc nhiều vết sẹo do vật nhọn đâm xuyên được nối với nhau bằng các dải biểu mô."
+            "text": "Nhận diện đúng từng loại sẹo trên cùng một khuôn mặt là chìa khóa chọn phương pháp điều trị, vì mỗi hình thái đáp ứng với một kỹ thuật khác nhau."
           },
           {
             "type": "paragraph",
-            "text": "Nguồn: Dữ liệu từ Kadunc BV và Trindade de Almeida AD. Phẫu thuật Dermatol. 2003;29:1200–9."
+            "text": "Sẹo đáy nhọn (Icepick) ăn sâu đến hạ bì không đáp ứng tốt với laser tái tạo bề mặt thông thường mà cần chấm TCA CROSS hoặc cắt bỏ bằng punch."
           },
+          {
+            "type": "table",
+            "headers": [
+              "Loại sẹo lõm",
+              "Hình thái & Kích thước",
+              "Lựa chọn điều trị ưu tiên"
+            ],
+            "rows": [
+              [
+                "Đáy nhọn (Icepick)",
+                "Hẹp < 2 mm, miệng nhỏ, ăn sâu hình chữ V tới hạ bì",
+                "TCA CROSS (70–100%), cắt bỏ Punch"
+              ],
+              [
+                "Đáy vuông (Boxcar)",
+                "Rộng 1,5–4 mm, bờ dựng đứng, đáy phẳng (nông hoặc sâu)",
+                "Laser tái tạo bề mặt, mài da, nâng đáy Punch, TCA CROSS"
+              ],
+              [
+                "Đáy lượn sóng (Rolling)",
+                "Rộng > 4–5 mm, bờ thoai thoải, có dải xơ kéo dính đáy",
+                "Cắt đáy sẹo (Subcision), Filler, RF vi kim, Laser phân đoạn"
+              ]
+            ]
+          },
+          {
+            "type": "image",
+            "file": "img_002.jpg",
+            "width": 608,
+            "height": 442,
+            "figureCode": "Hình 1.2",
+            "caption": "Sơ đồ phân biệt ba loại sẹo lõm: Icepick, Boxcar và Rolling.",
+            "chapter": "1",
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-1-3",
+        "code": "1.3",
+        "title": "Đánh giá khách quan bằng dụng cụ và ánh sáng tiếp tuyến",
+        "blocks": [
           {
             "type": "subheading",
-            "text": "BẢNG 1.2"
+            "text": "Chuẩn hóa chụp ảnh và thang điểm định lượng"
           },
           {
             "type": "paragraph",
-            "text": "Hệ thống phân loại sẹo toàn cầu định tính của Goodman và Baron Mức độ bệnh Đặc điểm lâm sàng Ví dụ về sẹo 1 Hoàng điểm • Vùng da đỏ, tăng hoặc giảm sắc tố dấu hiệu • Có thể nhìn thấy được đối với bệnh nhân hoặc người quan sát bất kể khoảng cách 2 Nhẹ • Teo cơ nhẹ hoặc phì đại cơ • Có thể không dễ nhận thấy ở khoảng cách giãn cách xã hội từ 50 cm trở lên. • Có thể được che phủ đầy đủ bằng trang điểm; Bóng mờ bình thường của râu cạo ở nam giới, hoặc lông cơ thể bình thường nếu mọc ngoài mặt. 3 Vừa phải • Teo cơ hoặc phì đại cơ mức độ vừa phải • Dễ nhận thấy ở khoảng cách an toàn 50 cm hoặc lớn hơn • Khó che phủ bằng lớp trang điểm, bóng mờ tự nhiên của râu cạo ở nam giới, hoặc lông trên cơ thể nếu nằm ngoài vùng mặt. • Có thể được hỗ trợ bằng cách kéo giãn bằng tay. da 4 Nghiêm trọng • Sẹo teo hoặc sẹo phì đại nghiêm trọng • Dễ nhận thấy ở khoảng cách an toàn 50 cm hoặc lớn hơn • Khó che phủ bằng lớp trang điểm, bóng mờ tự nhiên của râu cạo ở nam giới, hoặc lông trên cơ thể nếu nằm ngoài vùng mặt. • Không thể điều trị bằng cách kéo giãn thủ công của da"
-          },
-          {
-            "type": "bullet",
-            "text": "Vùng da bị đỏ • Vùng da bị tăng sắc tố • Vùng da bị giảm sắc tố"
-          },
-          {
-            "type": "bullet",
-            "text": "Lăn • Sẩn nhỏ, mềm"
-          },
-          {
-            "type": "bullet",
-            "text": "Lăn tròn đáng kể hơn • Toa xe chở hàng nông • Sẹo phì đại hoặc sẹo dạng sẩn từ nhẹ đến trung bình"
-          },
-          {
-            "type": "bullet",
-            "text": "Bị đục lỗ teo (hình hộp sâu) • Mũi khoan băng • Cầu và đường hầm • Teo cơ nghiêm trọng • Sẹo loạn dưỡng • Phì đại đáng kể • Sẹo lồi do protein"
-          },
-          {
-            "type": "subheading",
-            "text": "BẢNG 1.3"
+            "text": "Khám sẹo mụn phải thực hiện dưới ánh sáng chếch (tangential lighting) và thực hiện nghiệm pháp kéo căng da: sẹo Rolling sẽ phẳng ra khi căng nhẹ da, trong khi sẹo Icepick và Boxcar sâu ít thay đổi."
           },
           {
             "type": "paragraph",
-            "text": "Hệ thống phân loại định lượng sẹo mụn toàn cầu của Goodman và Baron Độ 1 (1–10 tổn thương) Cấp độ/Loại Độ 2 (11– 20 tổn thương) Độ 3 (>20 tổn thương) A) Sẹo nhẹ (mỗi loại 1 điểm) 1 điểm 2 điểm 3 điểm Vùng da đỏ hoặc sẫm màu Dạng đĩa teo nhẹ B) Sẹo mức độ trung bình (2 điểm mỗi loại) 2 điểm 4 điểm 6 điểm Dạng đĩa teo vừa phải Được đục lỗ với đáy nông, vết sẹo nhỏ (<5 mm) Các vùng teo nông nhưng rộng C) Sẹo nghiêm trọng (3 điểm mỗi loại) 3 điểm 6 điểm 9 điểm Vết thương sâu nhưng bình thường, có sẹo nhỏ (<5 mm) Vết thương sâu, bất thường, có sẹo nhỏ (<5 mm) Sẹo da dạng đường thẳng hoặc rãnh Các vùng teo sâu, rộng D) Tăng sản Sẹo dạng sẩn Sẹo lồi/sẹo phì đại 2 điểm Diện tích <5 cm2 6 điểm 4 điểm Diện tích 5–20 cm2 6 điểm Diện tích >20 cm2 12 điểm 18 điểm Nguồn: Trích từ Goodman GJ và Baron JA. J Cosmet Dermatol. 2006;5:48–52, với sự cho phép."
+            "text": "Thang điểm định tính và định lượng Goodman–Baron giúp theo dõi tiến triển khách quan giữa các buổi điều trị."
           },
           {
-            "type": "subheading",
-            "text": "BẢNG 1.4"
-          },
-          {
-            "type": "paragraph",
-            "text": "Thang điểm đánh giá mức độ nghiêm trọng sẹo mụn (SCAR-S) được áp dụng độc lập cho vùng mặt, ngực và lưng; điểm số sẹo tổng thể là tổng điểm của ba vùng này."
+            "type": "callout",
+            "style": "pearl",
+            "text": "Luôn thực hiện nghiệm pháp kéo căng da bằng hai ngón tay trước khi lên phác đồ: sẹo nào biến mất khi kéo căng sẽ đáp ứng ngoạn mục với kỹ thuật cắt đáy (Subcision)."
           }
         ]
       }
@@ -165,285 +117,113 @@ window.BOOK_CHAPTERS = [
   {
     "id": "2",
     "label": "Chương 2",
+    "shortLabel": "Ch.2",
     "title": "Thuốc Bôi Ngoài Da trong Phòng ngừa & Điều trị Sẹo Mụn",
     "sections": [
       {
-        "id": "u2_s1",
+        "id": "sec-2-1",
         "code": "2.1",
-        "title": "Thuốc Bôi Ngoài Da trong Phòng ngừa & Điều trị Sẹo Mụn",
-        "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Loại Điểm Sự miêu tả 0 Không còn sẹo mụn rõ rệt. Thông thoáng Gần như trong suốt 1 Những vết sẹo hầu như không thể nhìn thấy từ khoảng cách 2,5 m. Nhẹ 2 Dễ nhận biết; chỉ có chưa đến một nửa diện tích vùng bị ảnh hưởng (ví dụ: mặt, lưng hoặc ngực) bị tổn thương. Vừa phải 3 Hơn một nửa diện tích vùng bị ảnh hưởng (ví dụ: mặt, lưng hoặc ngực) bị tổn thương. 4 Toàn bộ khu vực đều liên quan Nghiêm trọng 5 Toàn bộ khu vực có sẹo teo hoặc sẹo phì đại rõ rệt Rất nghiêm trọng Nguồn: Trích từ Tan JK et al. J Cutan Med Surg. 2010;14:156–60, với sự cho phép."
-          },
-          {
-            "type": "paragraph",
-            "text": "Theo thang điểm phân loại ECCA (échelle d'évaluation clinique des cicatrices d'acné) của Dreno et al. năm 2007, các khía cạnh hình thái của tổn thương xác định loại sẹo như sau: sẹo teo (hình chữ V, hình chữ U và hình chữ M), tiêu sợi đàn hồi bề mặt, sẹo viêm phì đại (<2 năm kể từ khi khởi phát) và sẹo lồi và sẹo phì đại (>2 năm kể từ khi khởi phát). Mỗi loại sẹo được liên kết với một điểm số định lượng (0, 1, 2 hoặc 3 tùy thuộc vào số lượng tổn thương) nhân với một hệ số trọng số thay đổi theo mức độ nghiêm trọng, sự tiến triển và khía cạnh hình thái. Điểm số tổng thể cuối cùng tương quan trực tiếp với mức độ nghiêm trọng lâm sàng và dao động từ 0 đến 540, tùy thuộc vào loại và số lượng sẹo mụn [4]. Năm 2010, một thang điểm đánh giá mức độ nghiêm trọng của sẹo mụn (SCAR-S) khác đã được đề xuất (Bảng 1.4). Thang điểm này dựa trên thang điểm sáu bậc: 0 = sạch (không có sẹo mụn nhìn thấy được); 1 = gần như sạch (sẹo hầu như không nhìn thấy được từ khoảng cách 2,5 m); 2 = nhẹ (dễ nhận biết, ít hơn một nửa diện tích vùng bị ảnh hưởng [ví dụ: mặt, lưng hoặc ngực] bị ảnh hưởng); 3 = trung bình (hơn một nửa diện tích vùng bị ảnh hưởng [ví dụ: mặt, lưng hoặc ngực] bị ảnh hưởng); 4 = nặng (toàn bộ vùng bị ảnh hưởng); 5 = rất nặng (toàn bộ vùng có sẹo teo hoặc sẹo phì đại rõ rệt) [13]. Thang điểm này được áp dụng độc lập cho mặt, ngực và lưng, và cuối cùng điểm số sẹo tổng hợp (SCAR-S tổng thể) được tính cho mỗi bệnh nhân bằng cách cộng tổng ba điểm số sẹo vùng (phạm vi 0–15). Tương tự như các thang điểm trước đây, nó bao gồm cả sẹo teo và sẹo phì đại, nhưng không liên quan đến việc đếm sẹo mụn [13]. Một nghiên cứu gần đây đánh giá việc phân loại sẹo mụn teo theo hình dạng, kích thước và vị trí nhằm mục đích thiết lập độ tin cậy trong các đánh giá của các bác sĩ da liễu khác nhau, đã chỉ ra rằng việc đánh giá sẹo mụn dựa trên hình dạng là chủ quan và không dễ dàng đạt được sự đồng thuận cao [14]. Vì lý do này, các tác giả đã đề xuất một hệ thống phân loại mới, đơn giản hơn cho sẹo mụn teo chỉ dựa trên kích thước của chúng: <2, 2–4 và >4 mm, ảnh hưởng đến các lựa chọn chẩn đoán và điều trị [14]. Cuối cùng, một số tác giả đã đề xuất bổ sung thêm một loại sẹo mụn vào các sơ đồ phân loại hiện có: sẹo sẩn [15,16]. Chúng là những sẩn mềm, có màu da, rộng 2–4 mm, thường ảnh hưởng đến cằm và mũi, có thể bị chẩn đoán nhầm là mụn đầu đen, mụn viêm và u hạt, do đó dẫn đến sự chậm trễ trong việc điều trị thích hợp [15,16]. Đánh giá bằng dụng cụ đối với sẹo mụn Việc đánh giá và phân loại chính xác sẹo mụn là rất quan trọng để lựa chọn phương pháp điều trị tối ưu. Kiểm tra mô học, phương pháp có thể mô tả chính xác nhất hình thái sẹo, không khả thi trong thực hành lâm sàng thường quy, và các kỹ thuật không xâm lấn có thể hữu ích cho mục đích này. Siêu âm tần số cao (≥20 MHz) là một kỹ thuật đã được sử dụng từ lâu trong da liễu lâm sàng và thực nghiệm [17]. Trong một nghiên cứu nhằm đánh giá và tương quan các đặc điểm hình thái lâm sàng và siêu âm của sẹo mụn, 81 tổn thương (sẹo teo và/hoặc sẹo phì đại, theo phân loại của Jacob et al. [9]) từ 41 bệnh nhân đã được đánh giá [18]. Hình ảnh lâm sàng kỹ thuật số khuôn mặt của mỗi bệnh nhân (toàn cảnh chính diện, bên trái và bên phải) được thu thập bằng Hệ thống Phân tích Da VISIA-CR (Caneld Imaging Systems, Faireld, NJ, USA). Các bản quét B-mode mặt cắt ngang được thu thập bằng hệ thống siêu âm 22 MHz (độ phân giải trục tối đa: 72 µm, độ sâu xuyên thấu: 8 mm, chiều rộng quét: 12,8 mm tuyến tính). Vào cuối nghiên cứu, các tổn thương sẹo được phân loại lâm sàng là dạng hộp (n = 32), dạng lượn sóng (n = 24), Sẹo nhọn (n = 16), sẹo lồi (n = 6) và sẹo phì đại (n = 3)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Siêu âm cho phép đánh giá chính xác hơn hình thái sẹo. Cụ thể:"
-          },
-          {
-            "type": "bullet",
-            "text": "Sẹo teo: Xuất hiện dưới dạng các vết lõm trên da, trong đó tất cả các lớp da đều bình thường. được đại diện bởi: a. Sẹo rỗ (Ice pick scars): Có hình dạng chữ V sắc nét, rõ ràng; đặc trưng bởi đường kính hẹp ở bề mặt (thường <2 mm) và chiều dài thẳng đứng đạt đến độ sâu tương ứng với lớp hạ bì sâu (Hình 1.1). b. Sẹo lõm hình hộp (Boxcar scars): Có hình dạng chữ U sắc nét, rõ ràng; đặc trưng bởi đường kính bề mặt thường từ 2 đến 4 mm và chiều dài thẳng đứng đạt đến độ sâu tương ứng với lớp hạ bì nông hoặc sâu (Hình 1.2). c. Sẹo lượn sóng (Rolling scars): Xuất hiện dưới dạng các vết lõm không rõ ràng trên da hoặc \"sóng\" của lớp biểu bì, khó đánh giá do sự nén lan rộng gây ra bởi đầu dò siêu âm, làm cản trở việc đo kích thước mẫu (Hình 1.3). • Sẹo phì đại và sẹo lồi: Xuất hiện dưới dạng các vùng hình vòm có độ dày da tăng lên (Hình 1.4 và 1.5); lớp hạ bì thường ít phản âm hơn da bình thường."
-          },
-          {
-            "type": "paragraph",
-            "text": "Trong hầu hết các trường hợp, với đầu dò 22 MHz, sẹo lồi không được hiển thị đầy đủ do kích thước lớn của chúng."
-          },
-          {
-            "type": "paragraph",
-            "text": "Nhìn chung, kết quả siêu âm tương quan tốt với các đặc điểm lâm sàng, như mong đợi. Tuy nhiên, một nửa số tổn thương dạng mũi nhọn được chỉ định lâm sàng (tám trong số 16) được phân loại chính xác hơn là tổn thương dạng hộp khi kiểm tra bằng siêu âm. Hơn nữa, kỹ thuật này cho phép đo chiều rộng và chiều sâu chính xác, hữu ích cho mục đích điều trị [18]. Một kỹ thuật không xâm lấn đầy hứa hẹn khác có thể được sử dụng để đánh giá khách quan sẹo mụn là chụp ảnh kỹ thuật số ba chiều (Hình 1.6). Trong một nghiên cứu gần đây, kết quả thu được với thiết bị mô hình hóa khuôn mặt cho phép đo thể tích định lượng do máy tính tạo ra (Hệ thống Clarity 3D Research Ti, BrighTex Bio-Photonics, San Jose, CA, Hoa Kỳ) [19] đã (a)(b) (d) (c)"
-          },
-          {
-            "type": "image",
-            "file": "img_002.jpg",
-            "width": 608,
-            "height": 442,
-            "figureCode": "Hình tr.16",
-            "caption": "HÌNH 1.1 Sẹo do vật nhọn đâm: (a,b) hình ảnh lâm sàng và (c) hình ảnh siêu âm; (d) mặt cắt ngang.",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b) (c) (d)."
-          },
-          {
-            "type": "image",
-            "file": "img_003.jpg",
-            "width": 608,
-            "height": 458,
-            "figureCode": "Hình tr.17",
-            "caption": "HÌNH 1.2 Sẹo Boxcar: (a,b) hình ảnh lâm sàng và (c) hình ảnh siêu âm; (d) mặt cắt ngang.",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b) (c) (d)."
-          },
-          {
-            "type": "image",
-            "file": "img_004.jpg",
-            "width": 608,
-            "height": 472,
-            "figureCode": "Hình tr.17",
-            "caption": "HÌNH 1.3 Sẹo lượn sóng: (a,b) hình ảnh lâm sàng và (c) hình ảnh siêu âm; (d) mặt cắt ngang.",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
-            "type": "image",
-            "file": "img_005.jpg",
-            "width": 708,
-            "height": 308,
-            "figureCode": "Hình tr.18",
-            "caption": "HÌNH 1.4 Sẹo phì đại: (a) hình ảnh lâm sàng và (b) hình ảnh siêu âm.",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
-            "type": "image",
-            "file": "img_006.jpg",
-            "width": 708,
-            "height": 311,
-            "figureCode": "Hình tr.18",
-            "caption": "HÌNH 1.5 Sẹo lồi: (a) hình ảnh lâm sàng và (b) hình ảnh siêu âm.",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(b) (Một)."
-          },
-          {
-            "type": "image",
-            "file": "img_007.jpg",
-            "width": 808,
-            "height": 382,
-            "figureCode": "Hình tr.18",
-            "caption": "HÌNH 1.6 (a) Hình ảnh ba chiều của một vùng trên khuôn mặt có nhiều vết sẹo teo. (b) Vùng tương tự sau khi xử lý kỹ thuật số cho thấy các vùng màu tương ứng với độ sâu khác nhau của sẹo từ đỏ (nông) đến xanh lam (sâu).",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Tuy nhiên, những kết quả sơ bộ này cần được xác nhận thêm bằng các nghiên cứu khác. Kết luận Hiện vẫn chưa có sự đồng thuận trong các tài liệu nghiên cứu về thuật ngữ và phân loại sẹo mụn. Một vấn đề lớn là sự đa dạng về hình thái của các tổn thương này, có thể dẫn đến sự diễn giải khác nhau trong quá trình khám lâm sàng. Một phương pháp tiêu chuẩn để đánh giá độ sâu của sẹo là một nhu cầu chưa được đáp ứng và rất cần thiết cho mục đích điều trị và tiên lượng. Việc sử dụng các công nghệ mới để phân tích khách quan và có thể lặp lại các vết sẹo mụn trứng cá, chẳng hạn như siêu âm và chụp ảnh kỹ thuật số, có thể giúp đánh giá và phân loại chính xác hơn cũng như phục vụ cho các nghiên cứu chất lượng cao. 2 Cơ chế bệnh sinh của sẹo mụn Enzo Berardesca, Maria Mariano và Norma Cameli"
-          },
-          {
-            "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Mụn trứng cá • Viêm • Sẹo • Mũi khoan băng • Toa xe chở hàng Giới thiệu"
-          },
-          {
-            "type": "paragraph",
-            "text": "Mụn trứng cá là một bệnh da rất phổ biến, ảnh hưởng đến 90% nam thanh niên 16-17 tuổi và 80% nữ thanh niên 16-17 tuổi. Mụn trứng cá thường khỏi sau 25 tuổi nhưng ở khoảng 1% nam giới và 5% nữ giới, bệnh này vẫn tồn tại đến 40 tuổi [1-4]. Mụn trứng cá không phải là bệnh chính của tuyến bã nhờn hay nhiễm trùng do vi khuẩn. Thay vào đó, nó được xem là sự tăng sừng bất thường của biểu mô nang lông [5,6] với các tác động thứ cấp lên tuyến bã nhờn do tác động của Propionibacterium acnes và hệ miễn dịch tế bào của vật chủ. Sẹo xuất hiện sớm trong mụn trứng cá và có thể ảnh hưởng đến khoảng 95% bệnh nhân mắc bệnh này. Điều này liên quan đến cả mức độ nghiêm trọng và thời gian trì hoãn điều trị. Tất cả các loại mụn trứng cá, từ mụn sẩn mụn mủ đến mụn nang đều có thể để lại sẹo và cần phải bắt đầu điều trị sớm. Vai trò của viêm nhiễm Sẹo thực sự xảy ra do hậu quả của tình trạng viêm sâu. Viêm trong mụn trứng cá là một quá trình hai giai đoạn, với các tế bào lympho và bạch cầu trung tính ảnh hưởng đến thành nang lông bị suy yếu của mụn đầu đen kín và, nếu thành này bị phá vỡ, sự thoát dịch gây kích ứng từ nang lông vào lớp hạ bì dẫn đến nhiều tổn thương khác nhau [7]. Việc tìm kiếm nguyên nhân gây ra sự phá vỡ thành nang lông đã diễn ra trong một thời gian dài. Ban đầu, người ta cho rằng đó là do các axit béo tự do từ quá trình thủy phân triglyceride của tuyến bã nhờn nhờ các lipase được giải phóng bởi P. acnes. Người ta giả thuyết rằng các chất gây kích ứng này cho phép thâm nhập vào thành nang lông. Tuy nhiên, vẫn còn nghi ngờ về mặt sinh lý rằng có đủ lượng axit béo tự do được sản sinh để gây ra tác dụng viêm này [8,9]. Hơn nữa, P. acnes rất quan trọng trong việc tạo ra tình trạng viêm, với khả năng thu hút bạch cầu đa nhân trung tính bằng cách giải phóng một chất hóa hướng có trọng lượng phân tử thấp [10] có thể khuếch tán qua thành nang lông nguyên vẹn và chịu trách nhiệm cho vị trí bên trong nang lông của bạch cầu. Bạch cầu trung tính trung hòa P. acnes bằng cách giải phóng các enzyme thủy phân nội bào, nhưng dường như không tiêu diệt vi khuẩn [11]. Cũng đã có kháng thể chống lại P. acnes được tìm thấy trong mụn đầu đen nhỏ và sự tương tác với các kháng thể này có thể giải phóng các protease thủy phân làm suy yếu thành nang lông và cho phép đẩy các chất gây kích ứng bên trong nang lông vào lớp hạ bì [7]. Tóc, lipid, keratin và vi khuẩn gây ra phản ứng viêm do dị vật khi chúng xâm nhập vào lớp hạ bì từ nang lông bị tổn thương. Sự phân hủy vi khuẩn và các cấu trúc khác xảy ra nhưng không hoàn toàn trong tế bào."
-          },
-          {
-            "type": "paragraph",
-            "text": "Hậu quả là, bạch cầu trung tính giải phóng các enzym và các yếu tố gây viêm vào môi trường da ngoại bào. Các chất được giải phóng kích hoạt cả con đường bổ thể cổ điển và thay thế, bao gồm cả khi yếu tố hóa hướng bạch cầu trung tính C5a tuyển mộ thêm bạch cầu trung tính để khuếch đại phản ứng viêm [13]. Mức độ nghiêm trọng của viêm trong mụn trứng cá có tương quan với mức độ kháng thể P. acnes [14]. Những bệnh nhân không may bị mụn trứng cá viêm nặng dường như có chỉ số chuyển đổi tế bào lympho thành kháng nguyên P. acnes tăng cao , hóa hướng và thực bào bạch cầu trung tính bất thường, và hoạt hóa quá mức đại thực bào. Có nhiều bằng chứng chống lại P. acnes gây nhiễm trùng da thực sự, vì chúng có xu hướng chết nhanh chóng trong mô người. Dường như việc các sinh vật còn sống hay đã chết cũng không quan trọng về khả năng gây ra phản ứng viêm. Do đó, vai trò của P. acnes là gây ra sự phá vỡ thành nang lông và là một phần của chuỗi phản ứng hóa hướng và gây viêm sau đó [7]. Miễn dịch bẩm sinh và viêm nhiễm Miễn dịch bẩm sinh dường như đóng vai trò trong sẹo mụn. Trong một nghiên cứu gần đây [15], hai đặc điểm khác nhau của miễn dịch bẩm sinh của lớp biểu bì giữa các bệnh nhân bị mụn trứng cá có nguy cơ hình thành sẹo hoặc không đã được xác định. Việc không hình thành sẹo có liên quan (cả ở da bình thường và da bị viêm) với sự biểu hiện thấp ở lớp biểu bì/lớp hạ bì nông của các dấu hiệu gây viêm (thụ thể giống Toll 4 [TLR4], IL-2), các dấu hiệu tái tạo (TIMP-2, cJUN) và cytokine ức chế miễn dịch (IL-10). Sự biểu hiện của IL-2 (một cytokine gây viêm), hai yếu tố tái tạo (TIMP-2, cJUN) và IL-10 cao hơn ở các tổn thương viêm mụn trứng cá tiến triển thành sẹo teo so với các tổn thương viêm mụn trứng cá không hình thành sẹo. Việc xác định các mức độ biểu hiện khác nhau của các dấu hiệu viêm liên quan đến giai đoạn đầu phát triển quá trình lành vết thương ở những bệnh nhân dễ bị sẹo xác nhận dữ liệu cho thấy tình trạng viêm quá mức trong mô lành của lớp hạ bì dẫn đến hình thành sẹo [16]. Sự hoạt hóa của tế bào sừng cũng là một sự kiện sớm trong chuỗi phản ứng viêm xảy ra trước khi viêm da. Các tế bào sừng trong mụn trứng cá được hoạt hóa ngay khi hệ vi sinh vật bị thay đổi bởi P. acnes [17]. Cụ thể, các thụ thể giống Toll kích hoạt sản xuất các cytokine gây viêm như IL-8, TNF-α và IL-12 khuếch tán từ biểu bì đến nang lông ở lớp hạ bì, làm tăng viêm cục bộ ở lớp hạ bì sâu với sự vỡ nang lông [18]. Ngoài ra, biểu hiện của cytokine gây viêm IL-2, đặc trưng cho phản ứng miễn dịch Th1 (CD4), được biểu hiện quá mức đáng kể ở cả lớp biểu bì/lớp hạ bì nông của da bình thường và ở các nốt mụn của bệnh nhân dễ bị sẹo so với bệnh nhân không dễ bị sẹo [15]. Hơn nữa, biểu hiện IL-2 cao hơn đáng kể cả ở vùng da bình thường về mặt lâm sàng và vùng da bị viêm của bệnh nhân đang phát triển sẹo. Cytokine này giúp kích hoạt mạn tính kéo dài của hệ miễn dịch bẩm sinh bằng cách duy trì sự kích hoạt và tăng sinh của tế bào lympho T CD4+ xung quanh nang lông và trong biểu bì [19]. Sự xâm nhập của tế bào T CD4 lớn hơn xung quanh nang lông ở bệnh nhân mụn trứng cá có sẹo so với bệnh nhân không có sẹo [16]. Mức IL-10 cao trong vùng da dường như bình thường của bệnh nhân mụn trứng cá dễ bị sẹo so với bệnh nhân không dễ bị sẹo cũng đã được báo cáo [15]. Biểu hiện IL-10 cao có thể khuyến khích sự phát triển của tình trạng viêm mạn tính được duy trì bởi sự hiện diện của P. acnes, đặc biệt là các chủng P. acnes kháng thuốc [20]. Liên quan đến các dấu hiệu tái tạo, biểu hiện cJUN và AP-1 yếu hơn ở cả da bình thường về mặt lâm sàng và ở các nốt sần của bệnh nhân không dễ bị sẹo như đã được xác nhận trong các nghiên cứu khác nhau [15,21]. Những kết quả này xác nhận rằng, ngay cả ở lớp biểu bì, sự hoạt hóa AP-1 cũng cao hơn ở những bệnh nhân dễ bị sẹo (PS). Các metalloproteinase (MMP) và chất ức chế của chúng (TIMP) quyết định cấu trúc của ma trận ngoại bào. Việc điều chỉnh tỷ lệ TIMP/MMP là vô cùng quan trọng trong quá trình lành vết thương bằng cách kiểm soát sản xuất và chuyển hóa collagen. MMP-9 được báo cáo là tăng lên ở các nốt sẩn so với vùng da bình thường ở những bệnh nhân dễ bị sẹo [15]. Tóm lại, biểu bì bình thường về mặt lâm sàng của bệnh nhân mụn trứng cá dễ bị sẹo có liên quan đến một hồ sơ kích hoạt miễn dịch bẩm sinh khác với những bệnh nhân không dễ bị sẹo. Hồ sơ này được đặc trưng bởi sự gia tăng biểu hiện TLR2, IL-2, cJUN, TIMP-2, MMP-9 và IL-10. Điều thú vị là, hồ sơ protein này ảnh hưởng đến hai tỷ lệ quan trọng liên quan đến sự phát triển của sẹo: một là kiểm soát thời gian viêm (IL-10/IL-2) và tỷ lệ còn lại là tái tạo vết thương (MMP-9/TIMP-2)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Các yếu tố khác như tiểu cầu có thể đóng vai trò quan trọng. Tiểu cầu có vai trò quan trọng hàng đầu trong việc chữa lành vết thương và tiểu cầu được hoạt hóa cũng có thể tương tác với vi khuẩn và tế bào miễn dịch. Tiểu cầu của con người biểu hiện một loạt các thụ thể nhận dạng vi khuẩn như TLR4. Việc hoạt hóa TLR4 trên bề mặt tiểu cầu dẫn đến sản xuất cytokine và chemokine, tuyển mộ bạch cầu trung tính, phân hủy vi khuẩn cũng như kích hoạt miễn dịch thích ứng và kích thích phản ứng viêm qua trung gian miễn dịch [22,23]. Nhiễm trùng P. acnes có thể dẫn đến kích hoạt tiểu cầu. Các tiểu cầu được kích hoạt sẽ thu hút MMP đến vị trí khởi phát tổn thương mụn trứng cá và dẫn đến quá trình lành vết thương kèm theo hình thành sẹo. Mức độ tăng của dấu hiệu kích hoạt tiểu cầu PF4 ở bệnh nhân bị mụn trứng cá nặng cho thấy tầm quan trọng của tiểu cầu trong quá trình lành vết thương bất thường và hình thành sẹo [24]. Sự hình thành sẹo Tổn thương collagen và các mô khác do viêm nhiễm mụn trứng cá dẫn đến thay đổi cấu trúc da vĩnh viễn và xơ hóa. Loại phản ứng miễn dịch của bệnh nhân có khuynh hướng để lại sẹo có thể khác với những người không để lại sẹo [15,16]. Người ta đã báo cáo rằng trong các tổn thương được đặt tên có thời gian xác định, số lượng tế bào T CD4+ có trong các tổn thương của những người để lại sẹo chỉ bằng khoảng một nửa so với số lượng được tìm thấy trong các tổn thương của những người không để lại sẹo [24]. Tuy nhiên, một tỷ lệ cao các tế bào này là tế bào nhớ/tế bào hiệu ứng hướng về da, cho thấy rằng những bệnh nhân để lại sẹo nhạy cảm với kháng nguyên gây bệnh. Trong các tổn thương từ >6 giờ đến 48 giờ, số lượng đại thực bào, mạch máu và phân tử bám dính mạch máu cao và tương đương ở những người để lại sẹo và không để lại sẹo, trong khi số lượng tế bào Langerhans và mức độ hoạt hóa tế bào thấp trong các tổn thương của những người để lại sẹo, cho thấy phản ứng không hiệu quả đối với kháng nguyên gây bệnh. Tuy nhiên, trong quá trình giải quyết các tổn thương do sẹo, phản ứng được điều chỉnh tăng lên với sự kích hoạt tế bào mạnh hơn và sự xâm nhập thêm của đại thực bào và tế bào nhớ/tế bào tác động hướng về da [25]. Sẹo thường trải qua các giai đoạn cụ thể của quá trình lành vết thương: viêm, tạo mô hạt và tái tạo mô. Tổn thương lớp hạ bì dẫn đến sự tăng hoặc giảm mô và thường trở nên xấu hơn theo tuổi tác do những thay đổi bình thường của da. Ngược lại, tổn thương chỉ giới hạn ở lớp biểu bì hoặc lớp hạ bì nhú có thể lành mà không hình thành sẹo. Từ quan điểm mô bệnh học, sẹo thể hiện collagen dày hơn, dồi dào hơn, bị kéo căng và sắp xếp theo cùng một mặt phẳng với biểu bì. Cụ thể hơn, sẹo phì đại có các đảo sợi collagen ở lớp hạ bì, mạch máu nhỏ và nguyên bào sợi trải khắp [26]. Sẹo có tỷ lệ mắc bệnh từ 5–15 lần Vết sẹo lăn trên lớp hạ bì nhú Lớp hạ bì hình chữ nhật Vết sẹo do vật nhọn đâm vào vết sẹo hình toa xe lửa 47 μm Epidermis Dermis Hypodermis 105 μm 1986 μm Người ta ước tính rằng chúng ảnh hưởng đến từ 4,5% đến 16% dân số người Mỹ gốc Phi và người gốc Tây Ban Nha [27]. Sẹo mụn có thể được phân loại là: sẹo rỗ, sẹo lượn sóng và sẹo hình hộp [12,28]. Sẹo rỗ thường có đường kính nhỏ hơn (<2 mm) và sâu, có thể có đường dẫn đến lớp hạ bì hoặc mô dưới da. Mặc dù lỗ nhỏ hơn và có thành dốc, nhưng có thể có đáy rộng có thể phát triển thành sẹo lõm hình hộp. Thường thấy những loại sẹo này ở má. Sẹo lõm hoặc sẹo hình hộp được mô tả là nông (<0,5 mm) hoặc sâu (>0,5 mm) và thường có đường kính 1,5–4 mm. Chúng có các cạnh được xác định rõ ràng với các thành dốc, gần như thẳng đứng. Sẹo lượn sóng mềm có thể hình tròn hoặc hình tuyến tính, thường có đường kính lớn hơn 4 mm và có các cạnh dốc nhẹ nhàng hòa lẫn với vùng da trông bình thường (Hình 2.1). 3 Thuốc bôi ngoài da để phòng ngừa và Điều trị sẹo mụn Jonette Keri"
-          },
-          {
-            "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Thảo luận về cơ chế tác dụng của các thuốc bôi ngoài da đã được chứng minh là có hiệu quả. Trị sẹo mụn. • Xem xét các nghiên cứu lâm sàng cho thấy kết quả tích cực với các phương pháp điều trị tại chỗ. Cải thiện tình trạng sẹo mụn. Giới thiệu"
-          },
-          {
-            "type": "paragraph",
-            "text": "Sẹo mụn là mối quan tâm lớn của hầu hết bệnh nhân bị mụn trứng cá. Bệnh nhân đến gặp bác sĩ da liễu để tìm thuốc bôi giúp điều trị sẹo mụn. Mặc dù có nhiều phương pháp điều trị mụn trứng cá bôi ngoài da, nhưng có rất ít thông tin về cách các loại thuốc này có thể ngăn ngừa và điều trị sẹo mụn, và sẹo xảy ra ở bệnh nhân bị mụn trứng cá khoảng 95% trường hợp [1]. Sẹo mụn teo chiếm phần lớn các trường hợp sẹo mụn, trong khi sẹo phì đại và sẹo lồi ít hơn nhiều. Bằng chứng ủng hộ việc sử dụng retinoid, axit glycolic và benzoyl peroxide bôi ngoài da khi kết hợp với adapalene để điều trị sẹo mụn. Điều đáng ngạc nhiên là có rất ít báo cáo được công bố về việc sử dụng các chất bôi ngoài da để điều trị sẹo mụn. Trong chương này, chúng ta sẽ xem xét các dữ liệu hiện có để các nhà thực hành nắm được những thông tin cần thiết."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sự hình thành sẹo và cơ chế tác dụng của các thuốc bôi ngoài da Sẹo bắt đầu bằng viêm, tiếp theo là hình thành mô hạt, và sau đó là tái tạo ma trận [2]. Giai đoạn tái tạo ma trận được đặc trưng bởi sự tương tác giữa các chất trung gian khác nhau. Sự mất cân bằng giữa tỷ lệ metalloproteinase ma trận (MMP) với chất ức chế metalloproteinase ma trận mô (TIMP) có thể dẫn đến sẹo teo hoặc sẹo phì đại [2]. Phân tích mảng gen của các tổn thương mụn trứng cá cho thấy một số gen được điều hòa tăng lên có liên quan đến viêm và tái tạo ma trận bao gồm MMP ma trận 1 và 3, IL-8, betadefensin 4 của người và granzyme B [3]. Sự quan tâm đến các phương pháp điều trị tại chỗ nhắm vào các điểm dọc theo các con đường trên đại diện cho các lựa chọn điều trị khả thi. Ví dụ, người ta biết rằng retinoid tại chỗ có thể kích thích sản xuất procollagen bởi nguyên bào sợi cũng như làm giảm lượng MMP ma trận 1 [4,5]. Axit glycolic được biết là có tác dụng làm bong tróc lớp sừng [6] và benzoyl peroxide được biết là làm giảm viêm và do đó làm giảm sự hình thành sẹo. Ngăn ngừa sẹo mụn Cách tốt nhất để ngăn ngừa sẹo mụn là điều trị nhanh chóng và hiệu quả các tổn thương viêm nhiễm ngay từ giai đoạn đầu. Thuốc bôi ngoài da là phương pháp điều trị chủ yếu đối với các tổn thương viêm nhiễm. Điều đáng ngạc nhiên là chỉ có một vài tài liệu đề cập đến việc ngăn ngừa sẹo bằng cách sử dụng thuốc bôi ngoài da. Những tài liệu này sẽ được đề cập đến. Các phương pháp điều trị tại chỗ cho sẹo mụn Một đánh giá ban đầu về việc sử dụng vitamin A bôi ngoài da cho thấy sẹo lồi hoặc sẹo phì đại có thể được điều trị thành công phần nào bằng axit vitamin A bôi ngoài da [7]. Tuy nhiên, phải nhiều năm sau trường hợp đầu tiên được báo cáo về sẹo mụn teo được điều trị thành công bằng kem tretinoin bôi ngoài da. Trong báo cáo trường hợp này, một phụ nữ 25 tuổi được cho dùng kem tretinoin 0,05% mỗi đêm và sau 4 tháng đã có sự cải thiện đáng kể về sẹo mụn [8]. Kem axit glycolic 15% được so sánh với phương pháp lột da bằng axit glycolic và được phát hiện không hiệu quả bằng phương pháp lột da nhưng đã mang lại cho một số bệnh nhân phản ứng một phần có ý nghĩa thống kê so với giả dược [9]. Sau thời điểm này, có rất ít bài báo liên quan đến việc sử dụng thuốc bôi ngoài da để điều trị sẹo mụn. Có một số trường hợp sử dụng điện di ion với tretinoin. Trong trường hợp này, tretinoin được bôi và sau đó một mặt nạ điện di ion được đặt lên mặt để tạo điều kiện cho tretinoin thấm sâu hơn vào da. Thủ tục này được thực hiện tại các phòng khám bác sĩ [10,11]. Các tài liệu gần đây hơn sử dụng retinoid kết hợp với các tác nhân khác. Các nghiên cứu còn lại sẽ được xem xét trong các phần tiếp theo. Retinaldehyde và Axit Glycolic Báo cáo đầu tiên là một thử nghiệm mù đôi, có đối chứng bằng dung môi trên 145 bệnh nhân được điều trị bằng kem retinaldehyde 0,1%/ axit glycolic 6% cho bệnh nhân bị mụn trứng cá mức độ trung bình từ ba quốc gia châu Âu: Pháp, Ý và Hy Lạp [12]. Các bệnh nhân được điều trị trong 3 tháng và được đánh giá một số yếu tố bao gồm điểm số sẹo mụn toàn cầu. Mặc dù có sự cải thiện ở cả nhóm dùng dung môi và nhóm dùng hoạt chất, nhưng có xu hướng cải thiện tốt hơn ở nhóm điều trị bằng retinaldehyde/axit glycolic. Các tác giả kết luận rằng bằng cách điều trị các tổn thương viêm, điều này giúp ngăn ngừa sẹo. Các vết sẹo đã tồn tại được điều trị thông qua tác dụng của retinaldehyde lên tế bào sừng bằng cách ảnh hưởng đến sự biệt hóa và tăng sinh. Các vết sẹo cũng được điều trị bằng tác dụng tiêu sừng của axit glycolic. Cụ thể, bệnh nhân có kết quả tốt hơn về tình trạng ban đỏ và tăng sắc tố của sẹo."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sự kết hợp giữa Axit Retinoic và Axit Glycolic Một nghiên cứu liên quan đến 35 bệnh nhân sử dụng axit retinoic 0,025% và axit glycolic 12% tại chỗ đã đánh giá sự xuất hiện của sẹo mụn sau 12 tuần sử dụng [13]. Các bệnh nhân tăng dần thời gian sử dụng từ nửa giờ lên vài giờ rồi qua đêm trong suốt 12 tuần. Các bệnh nhân không sử dụng bất kỳ phương pháp điều trị nào khác. Các bệnh nhân được đánh giá bằng hai phương pháp: một phương pháp đánh giá sẹo mụn teo và một phương pháp đánh giá các tổn thương sắc tố dạng đốm đỏ. Điều này được sử dụng để giúp xác định sự khác biệt giữa sẹo teo và tổn thương dạng đốm sắc tố. Đối với các bệnh nhân được đánh giá về sẹo, hệ thống phân loại sẹo toàn cầu định lượng Goodman và Baron đã được sử dụng trước và sau khi kết thúc giai đoạn 12 tuần. Điểm số được xác định bởi hình dạng và số lượng sẹo. Sau đó, các giá trị số được tổng hợp và chia thành không cải thiện, cải thiện nhẹ, cải thiện vừa, cải thiện tốt và cải thiện rất tốt. Trong số 35 người, có 3 người không có tiến triển gì, 16 người có tiến triển nhẹ, 13 người có tiến triển trung bình, 2 người có tiến triển tốt và 1 người có tiến triển rất tốt. Đối với sự thay đổi sắc tố của các tổn thương điểm vàng, mức độ cải thiện được phân loại là không cải thiện, hoặc cải thiện nhẹ, trung bình, hoặc tốt. Kết quả của phần nghiên cứu này cho thấy 5 trong số 35 người không có sự cải thiện, 2 người có cải thiện nhẹ, 8 người có cải thiện trung bình và 20 người có cải thiện tốt."
-          },
-          {
-            "type": "paragraph",
-            "text": "BẢNG 3.1 Các chất bôi ngoài da được chứng minh là giúp điều trị sẹo mụn Retinaldehyde và axit glycolic Axit retinoic và axit glycolic Adapalene/benzoyl peroxide cho bệnh nhân bị mụn trứng cá bùng phát."
-          },
-          {
-            "type": "paragraph",
-            "text": "Lưu ý: Về mặt lý thuyết, liệu trình ngắn hạn sử dụng steroid bôi ngoài da mạnh có thể được áp dụng Nghiên cứu đưa ra một nhận định xác đáng rằng nhiều người (chủ yếu là bệnh nhân) coi sẹo là những thay đổi về sắc tố da. Do đó, việc đánh giá bổ sung về phát hiện vật lý này là điều hợp lý đối với các tác giả. Adapalene/Benzoyl Peroxide Đánh giá gần đây nhất về sẹo mụn bằng thuốc bôi là một thử nghiệm ngẫu nhiên có đối chứng trên cùng một khuôn mặt sử dụng gel adapalene 0,1%/benzoyl peroxide 2,5% ở bệnh nhân trưởng thành bị mụn trứng cá mức độ trung bình được theo dõi trong 6 tháng [14]. Điều rất quan trọng là nghiên cứu này đã đề cập đến sự phát triển của các vết sẹo mới. Số lượng sẹo teo mới ít hơn được ghi nhận ở nhóm được điều trị, với trung bình ít hơn hai vết sẹo teo trong 6 tháng. Ngoài ra, đánh giá về sẹo cho thấy tỷ lệ bệnh nhân gần như sạch sẹo đã được cải thiện từ 9,7% lên 45,2% sau điều trị, trong khi ở nhóm giả dược, tỷ lệ này vẫn ổn định (9,7%–6,5%). Các tác giả đề xuất tác dụng kép của adapalene/benzoyl peroxide bằng cách cải thiện mức độ nghiêm trọng tổng thể của sẹo mụn teo và giảm sự xuất hiện của các vết sẹo mới, do đó ngăn ngừa sẹo mụn. Mụn trứng cá bùng phát, trường hợp đặc biệt Việc sử dụng steroid bôi tại chỗ mạnh trên tất cả các nốt sần bị loét có thể có một số tác dụng có lợi để giảm viêm trong 7–10 ngày đầu tiên [15]. Về mặt lý thuyết, việc giảm viêm có thể giúp làm chậm quá trình hình thành sẹo. Phần kết luận Có bằng chứng cho thấy retinoid, axit glycolic và benzoyl peroxide kết hợp với adapalene có thể điều trị sẹo mụn (Bảng 3.1). Không có bằng chứng nào hỗ trợ việc ngăn ngừa sẹo ngoại trừ dữ liệu hạn chế từ ba loại thuốc bôi đã đề cập ở trên. Để chuẩn bị cho bài đánh giá này, các phương pháp điều trị mụn trứng cá bôi ngoài da khác và tác dụng của chúng đối với sẹo mụn đã được tìm kiếm trong y văn và không có báo cáo nào được công bố hỗ trợ việc sử dụng axit azelaic, lưu huỳnh, sulfacetamide và dapsone bôi ngoài da. Cuối cùng, có những báo cáo không chính thức về việc steroid bôi ngoài da mạnh giúp điều trị các tổn thương mụn trứng cá bùng phát. 4 Tẩy tế bào chết bề mặt Jessica Cervantes, Maria Pia De Padova và Antonella Tosti"
-          }
-        ]
-      },
-      {
-        "id": "u2_s2",
-        "code": "2.2",
-        "title": "Thuốc Bôi Ngoài Da trong Phòng ngừa & Điều trị Sẹo Mụn (Phần 2)",
+        "title": "Retinoids và Axit Azelaic trong giai đoạn sớm",
         "blocks": [
           {
             "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Rất hữu ích trong điều trị sẹo điểm vàng có sắc tố. • Hữu ích trong việc cải thiện các vết sẹo do ma sát trên toa xe lửa gây ra. • Cải thiện các tổn thương mụn trứng cá đang hoạt động. • Có thể sử dụng cho da sẫm màu. Giới thiệu"
+            "text": "Ngăn ngừa sẹo mới và làm mờ hồng ban/tăng sắc tố sau mụn"
           },
           {
             "type": "paragraph",
-            "text": "Lột da bằng hóa chất bề mặt (SCP) là quá trình sử dụng hóa chất bôi lên da với mục đích phá hủy các lớp da bị tổn thương ngoài cùng và cuối cùng là đẩy nhanh quá trình phục hồi để tái tạo các mô biểu bì và hạ bì [1,2]. Cụ thể, việc sử dụng lột da bằng hóa chất gây tổn thương ở lớp biểu bì và lớp hạ bì nhú, dẫn đến tái tạo biểu bì và hình thành collagen mới sau viêm [3]. Để được phân loại là lột da bằng hóa chất bề mặt, nó phải tẩy tế bào chết các lớp biểu bì mà không xâm nhập quá lớp đáy [4]. Phương pháp điều trị này có nhiều ứng dụng trong da liễu bao gồm trẻ hóa da mặt, lão hóa do ánh nắng, rối loạn sắc tố, nám da, mụn trứng cá nhẹ, sẹo mụn (Hình 4.1), da dầu có lỗ chân lông to và bệnh trứng cá đỏ [3]. Đối với sẹo mụn, việc lựa chọn hóa chất phụ thuộc vào loại da và loại sẹo, cùng với các yếu tố khác [5,6] (Hình 4.2). Axit trichloroacetic (TCA) là chất được sử dụng nhiều nhất để điều trị sẹo mụn nhẹ, trong khi các tổn thương mụn đang hoạt động thường được điều trị bằng axit pyruvic (PA) hoặc TCA kết hợp với axit salicylic (SA). Mức độ cải thiện dự kiến rất khác nhau và phụ thuộc vào bệnh nhân, loại sẹo và hiệu quả điều trị. Vì các phương pháp lột da hóa học bề mặt thường có hiệu quả nhẹ nên cần phải điều trị nhiều lần để đạt được kết quả mong muốn. Trong số các phân loại khác nhau của sẹo mụn, sẹo dạng đốm và sẹo dạng hộp được ghi nhận là đáp ứng tốt nhất với điều trị hóa học [1]. Kết quả điều trị tốt nhất đạt được ở sẹo dạng đốm [1]. Phương pháp lột da hóa học bề mặt được sử dụng rộng rãi trên toàn thế giới cho cả nam và nữ thuộc mọi loại da Fitzpatrick và tương đối an toàn cho cả loại da sáng và tối [3,7]. Cá nhân ở mọi lứa tuổi đều có thể hưởng lợi từ vẻ ngoài và chất lượng được cải thiện của lớp biểu bì sau khi trải qua nhiều lần lột da [7]. Lịch sử Ngay từ năm 1550 trước Công nguyên, các chế phẩm ăn mòn dùng cho quy trình lột da đã được mô tả trong y học Ai Cập [4]. Vào thế kỷ XIX, các bác sĩ da liễu bắt đầu quan tâm đến các quy trình lột da. Năm 1882, Unna đã mô tả các đặc tính làm bong tróc lớp sừng của SA, resorcinol, TCA và phenol [25]. Vào thời điểm đó, việc điều trị sẹo mụn chỉ được thực hiện bằng cách lột da trung bình hoặc sâu. Gần đây hơn, sẹo mụn đã được điều trị bằng nhiều lần lột da bề mặt [4,7]."
-          },
-          {
-            "type": "image",
-            "file": "img_008.jpg",
-            "width": 364,
-            "height": 293,
-            "figureCode": "Hình tr.30",
-            "caption": "HÌNH 4.1 Bệnh nhân có nhiều loại sẹo: sẹo co rút, sẹo rỗ và sẹo lõm hình hộp.",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "text": "Retinoid bôi (tretinoin, adapalene 0.3%, tazarotene) không chỉ kiểm soát nhân mụn mà còn kích thích nguyên bào sợi tổng hợp procollagen typ I và III, giúp cải thiện rõ rệt các sẹo lõm nông."
           },
           {
             "type": "paragraph",
-            "text": "Ưu điểm và nhược điểm Thuận lợi SCP có thể được sử dụng phổ biến trên tất cả các loại da Fitzpatrick mà không có bất kỳ rủi ro lớn nào. Trong quá trình thực hiện, cảm giác khó chịu là tối thiểu, thường kéo dài không quá 30 phút và hầu hết bệnh nhân đều dung nạp tốt. Không cần gây mê cho quá trình này. Thời gian phục hồi sau khi lột da ngắn, chỉ kéo dài vài ngày. Quá trình bong tróc diễn ra được chấp nhận tốt và có thể tránh được bằng cách sử dụng phương pháp lột da vô hình bằng axit glycolic. Tuy nhiên, một số bệnh nhân thích phương pháp tẩy tế bào chết Jessner hoặc các lớp da mỏng màu nâu sau khi lột da bằng TCA. Biến chứng rất hiếm và khi xảy ra thì ở mức độ nhẹ [3]. Nhược điểm Mặc dù đã được chứng minh lâm sàng là có hiệu quả, nhưng không phải tất cả bệnh nhân đều đạt được kết quả mong muốn với SCP. Mức độ cải thiện rất khác nhau và phụ thuộc vào các yếu tố như loại da, loại sẹo và đặc điểm nội tại của bệnh nhân [1,5]. Kỳ vọng của mỗi bệnh nhân là khác nhau, và điều quan trọng cần lưu ý là có thể cần phải thực hiện nhiều lần lột da [3,5]. Nhược điểm cụ thể của từng chất lột da được mô tả trong phần tương ứng của “Chất lột da”. Chống chỉ định Mặc dù nhìn chung có giới hạn, nhưng vẫn tồn tại các chống chỉ định đối với lột da bề mặt. Chúng bao gồm [3,4]:"
-          },
-          {
-            "type": "bullet",
-            "text": "Rối loạn mô liên kết • Viêm da • Sự nhiễm trùng • Ức chế miễn dịch • Có xu hướng hình thành sẹo lồi hoặc chậm/bất thường trong quá trình lành vết thương • Không sử dụng Isotretinoin hoặc bất kỳ loại retinoid toàn thân nào trong vòng 6 tháng trước khi điều trị. • Sử dụng thuốc chống đông máu đường uống, thuốc tránh thai đường uống hoặc tetracycline • Bệnh nhân mang thai hoặc đang cho con bú • Các bệnh lý về da hoặc tình trạng viêm nhiễm đang hoạt động tại vị trí điều trị. • Virus herpes simplex hoạt động • Mẫn cảm với glycolat (chống chỉ định với axit glycolic) Chất tẩy tế bào chết Axit tricloroaxetic"
-          },
-          {
-            "type": "paragraph",
-            "text": "Trong nhiều thập kỷ, TCA đã là tiêu chuẩn vàng trong lột da hóa học. Với cách sử dụng đúng, TCA được coi là một trong những phương pháp điều trị sẹo mụn hiệu quả nhất. Các phác đồ điều trị với TCA 10%–20%, pha với 100 mL nước cất, thường được khuyến nghị cho lột da bề mặt vì nó tạo ra sự đông tụ và biến tính có kiểm soát của protein da (đông sừng) trên lớp hạt [1,3]. Hiệu ứng thu được là lớp sương trắng có thể nhìn thấy, thay đổi tùy thuộc vào nồng độ và độ sâu thâm nhập của dung dịch [8]. Sau tổn thương gây ra này, quá trình trẻ hóa biểu bì và hạ bì diễn ra với sự lắng đọng collagen mới và bình thường hóa mô đàn hồi [3]. Thông thường không cần thiết phải trung hòa TCA, nhưng có thể trung hòa bằng nước lạnh. Nếu sử dụng nồng độ TCA từ 25% đến 35%, dung dịch sẽ thấm sâu xuống dưới lớp hạt để khuếch tán khắp toàn bộ độ dày của biểu bì và tạo ra một lớp lột da có độ sâu trung bình. TCA (25%–30%) được chỉ định cho sẹo lõm không có tổn thương hoạt động, sẹo lượn sóng và sẹo có độ sâu khác nhau (Hình 4.2a,b). Nồng độ trên 35% không được khuyến cáo cho các phương pháp lột da bề mặt thông thường vì có thể dẫn đến sẹo không mong muốn. Tuy nhiên, TCA (35%) là nồng độ được ưu tiên để điều trị sẹo rỗ riêng lẻ [1]. Ở nồng độ 40%–50%, sẽ gây tổn thương lớp hạ bì nhú, và ở nồng độ lớn hơn 50%, tổn thương lan rộng đến lớp hạ bì lưới [1]. Phương pháp tái tạo hóa học sẹo da (CROSS), một kỹ thuật điều trị mới hơn, dựa trên việc áp dụng áp lực cục bộ lên các vết sẹo mụn teo bằng cách ấn thủ công vào các vùng lõm bằng dụng cụ bôi bằng gỗ có chứa TCA. Phương pháp này giúp áp dụng tập trung nồng độ TCA cao hơn từ 65%–100% mà không gây biến chứng đáng kể vì tránh làm tổn thương vùng da lân cận [9]. Ưu điểm của TCA bao gồm chi phí thấp, dễ theo dõi quá trình điều trị (thông qua việc quan sát màu sắc băng giá) và tính đồng nhất của ứng dụng (Hình 4.2b và 4.3a). Cảm giác châm chích và nóng rát trong quá trình bôi và khả năng gây giảm/tăng sắc tố là những nhược điểm đáng chú ý [8]. Các thay đổi da khác dự kiến bao gồm phù nhẹ, ban đỏ và tăng sắc tố tạm thời. Không có phản ứng dị ứng hoặc độc tính toàn thân nào được dự kiến [7]. Nói chung, nồng độ TCA cao không được chỉ định cho da sẫm màu (Fitzpatrick V-VI) do nguy cơ tăng sắc tố cao. Axit Glycolic Axit α-hydroxy (AHA) là một họ axit cacboxylic bao gồm axit glycolic, lactic, malic, oxalic, tartaric và citric. Axit glycolic là AHA phổ biến nhất được sử dụng làm chất lột da [8]. Lột da bằng axit glycolic bề mặt mang lại sự cải thiện tổng thể về vẻ ngoài của da với thời gian phục hồi sau lột da tối thiểu. Tác dụng hóa học của AHA bôi ngoài da là làm giảm sự kết dính của tế bào sừng phía trên lớp hạt và làm giảm số lượng desmosome và các cụm tonolament. Điều này dẫn đến sự bong tróc. (a)(b)"
+            "text": "Phối hợp adapalene 0.3% với benzoyl peroxide 2.5% đã được chứng minh trong thử nghiệm lâm sàng giúp giảm hình thành sẹo teo mới ngay trong quá trình trị mụn."
           },
           {
             "type": "image",
             "file": "img_009.jpg",
             "width": 658,
             "height": 275,
-            "figureCode": "Hình tr.31",
-            "caption": "HÌNH 4.2 Sẹo Boxcar (a) sau lần điều trị đầu tiên và (b) sau lần điều trị thứ ba với phương pháp lột da bằng axit trichloroacetic 25%.",
+            "figureCode": "Hình 2.1",
+            "caption": "Cải thiện bề mặt da và giảm hồng ban sau mụn nhờ phác đồ bôi duy trì retinoid.",
             "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-2-2",
+        "code": "2.2",
+        "title": "Gel Silicone và Corticoid trong sẹo phì đại – sẹo lồi",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Kiểm soát tăng sinh nguyên bào sợi tại vùng quai hàm, ngực, lưng"
           },
           {
             "type": "paragraph",
-            "text": "(Một) (b) (c)."
+            "text": "Miếng dán và gel silicone giúp giữ ẩm lớp sừng, điều hòa tín hiệu TGF-beta và làm mềm phẳng sẹo phì đại mới hình thành vùng thân mình."
+          },
+          {
+            "type": "paragraph",
+            "text": "Với sẹo lồi đã hình thành, tiêm nội tổn thương triamcinolone acetonide (10–40 mg/mL) phối hợp 5-fluorouracil là tiêu chuẩn hàng đầu."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Hoạt chất bôi",
+              "Tác dụng chính",
+              "Đối tượng sẹo phù hợp"
+            ],
+            "rows": [
+              [
+                "Tazarotene / Adapalene 0.3%",
+                "Tăng sinh collagen trung bì, bình thường hóa sừng hóa",
+                "Sẹo lõm nông, phòng ngừa sẹo mới"
+              ],
+              [
+                "Axit Azelaic 15–20% / Vitamin C",
+                "Giảm hồng ban sau viêm (PIE) và tăng sắc tố (PIH)",
+                "Vết thâm đỏ/nâu đi kèm sẹo mụn"
+              ],
+              [
+                "Gel/Miếng dán Silicone",
+                "Tăng hydrat hóa, giảm căng kéo và hoạt động nguyên bào sợi",
+                "Sẹo phì đại, sẹo lồi vùng ngực/vai"
+              ]
+            ]
           },
           {
             "type": "image",
             "file": "img_010.jpg",
             "width": 830,
             "height": 232,
-            "figureCode": "Hình tr.32",
-            "caption": "HÌNH 4.3 Lớp sương trắng sau khi sử dụng dung dịch lột da axit trichloroacetic (a,b) 25% và (c) 30%.",
+            "figureCode": "Hình 2.2",
+            "caption": "Ứng dụng thuốc bôi đặc hiệu kiểm soát tăng sắc tố và sẹo phì đại sau mụn.",
             "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "của lớp sừng với hiện tượng bong tróc tiếp theo trong vòng 24 giờ sau điều trị [3]. Tóm lại, AHA như axit glycolic dẫn đến làm mỏng lớp sừng, thúc đẩy sự bong tróc biểu bì và phân tán melanin lớp đáy [8]. Hơn nữa, sự tiết interleukin-6 tăng lên gây ra sự gia tăng biểu hiện gen axit hyaluronic và collagen ở lớp hạ bì [1]. Ban đỏ, tái nhợt, cảm giác châm chích và hiện tượng đóng băng lốm đốm là dấu hiệu của quá trình bong tróc biểu bì có chủ đích. Axit glycolic nói chung không độc hại và an toàn về mặt hệ thống. Tăng sắc tố, đặc biệt là ở da sẫm màu, và các phản ứng dị ứng đã được báo cáo là các tác dụng phụ có thể xảy ra [2,3]. Các phản ứng không mong muốn khác bao gồm ban đỏ, bong tróc và cảm giác da mặt bị kéo căng [2]. Sẹo đốm hoặc sẹo teo còn sót lại cũng có thể xảy ra do sự thâm nhập nhanh và không đồng đều của axit glycolic. Axit glycolic (30%–70%) được chỉ định cho sẹo đốm, đặc biệt ở những bệnh nhân không có tổn thương mụn trứng cá đang hoạt động. Để có kết quả tốt nhất, nên thực hiện năm liệu trình liên tiếp với thời gian thay đổi (2–20 phút) mỗi 2 tuần với axit glycolic 70% [1,8,10]. Trung hòa bằng dung dịch natri bicarbonat 8%–15% được thực hiện sau khi lột da. Đặc biệt, axit glycolic đã được chứng minh là có hiệu quả trên da người châu Á, với tác dụng phụ tối thiểu [11]. Axit Pyruvic PA là một alpha-ketoacid chuyển hóa sinh lý thành axit lactic. Với đặc tính tiêu sừng, kháng khuẩn và ức chế tiết bã nhờn, PA là một chất lột da rất mạnh có thể được sử dụng cho mọi loại da [8]. Ngoài ra, PA có thể kích thích sản sinh collagen mới và hình thành sợi đàn hồi [1,8]. Quá trình trung hòa được thực hiện bằng dung dịch natri bicarbonat 10%. Sau 5–7 ngày, quá trình lành thương hoàn tất [3]. PA (40%–70%) chủ yếu được chỉ định cho bệnh nhân bị mụn trứng cá hoạt động, sẹo đốm vừa phải và sẹo lõm nông [12] (Hình 4.4a–c). Chế độ này mang lại hiệu quả rất nhanh và tạo ra lớp lột đồng nhất với sự cải thiện đáng kể về kết cấu da [12]. Ưu điểm của phương pháp lột PA bao gồm bong tróc tối thiểu, thâm nhập đồng nhất và thời gian phục hồi ngắn. Do nguy cơ để lại sẹo và tác dụng phụ về hô hấp cao, phương pháp lột da bằng axit peroxidase (PA) thường không phải là lựa chọn ưu tiên. Đã có báo cáo cho thấy hơi cay nồng và gây kích ứng do PA thải ra có thể gây tổn thương đường hô hấp trên. (Một) (b) (c) HÌNH 4.4 Mụn trứng cá đang hoạt động với sẹo rỗ và sẹo hình mũi nhọn (a) trước và (b) sau hai lần điều trị bằng phương pháp lột da với axit pyruvic 60%, và (c) sau hai lần điều trị bằng phương pháp lột da với axit trichloroacetic 25%. (a)(b)"
-          },
-          {
-            "type": "image",
-            "file": "img_011.jpg",
-            "width": 612,
-            "height": 274,
-            "figureCode": "Hình tr.33",
-            "caption": "HÌNH 4.5 Mụn trứng cá đang hoạt động (a) trước và (b) sau bốn lần điều trị bằng phương pháp lột da với axit salicylic 25%.",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "niêm mạc. Vì lý do này, nên đảm bảo thông gió đầy đủ trong quá trình thực hiện [1]. Hơn nữa, lột da PA thường liên quan đến đau dữ dội và đỏ da. Axit salicylic SA là một axit β-hydroxy ưa lipid dẫn đến kích hoạt các tế bào đáy và nguyên bào sợi và bong tróc các lớp trên của lớp sừng bằng cách loại bỏ lipid giữa các tế bào liên kết cộng hóa trị với lớp vỏ bao quanh của các tế bào sừng hóa [1,8]. Để lột da bề mặt, người ta sử dụng dung dịch hydroethanolic hoặc polyethanol glycol với nồng độ SA từ 20%–30%. Để có kết quả tốt nhất, nên thoa dung dịch SA nồng độ 25% từ ba đến năm lần, cách nhau 3– 4 tuần [1,8] (Hình 4.5a,b). Khi thoa, có thể cảm thấy châm chích hoặc nóng rát tăng dần. Cảm giác này sẽ nhanh chóng giảm đi khi tác dụng gây tê bề mặt của SA phát huy. Các tác dụng phụ khác bao gồm ban đỏ và khô da. Có thể thấy kết tủa trắng trên bề mặt da, tương ứng với sự bay hơi của dung dịch. Việc trung hòa thường không cần thiết. Quá trình bong tróc kéo dài đến 7 ngày, thường xuất hiện trong 2–3 ngày đầu tiên, và tạo ra một lớp lột da rất đồng đều. Có thể lặp lại việc bôi thuốc sau mỗi 4 tuần nếu cần [3]. SA (25%) an toàn cho da sẫm màu vì hiếm khi gây tăng sắc tố sau viêm hoặc sẹo [1]. Thuốc này cũng được chỉ định cho mụn trứng cá đang hoạt động và sẹo đốm, mang lại hiệu quả rất nhanh. SA (25%–30%) tiếp theo là TCA (30%) được chỉ định cho bệnh nhân bị mụn trứng cá đang hoạt động, đặc biệt là mụn đầu đen và sẹo lõm. SA (25%) tiếp theo là TCA (25%) là một phác đồ ít mạnh hơn được chỉ định cho mụn trứng cá đang hoạt động, sẹo lõm nông và sẹo đốm. Sự kết hợp này dẫn đến giai đoạn phục hồi sau lột da ngắn hơn [13]. Mặc dù hiếm gặp, nhưng nếu xảy ra ngộ độc SA, các tác dụng phụ như thở nhanh, ù tai, mất thính lực, chóng mặt, chuột rút ở bụng và các triệu chứng hệ thần kinh trung ương có thể xuất hiện. Nhìn chung, SA được coi là một trong những chất lột da tốt nhất [1]. Resorcinol Resorcinol là một chất khử mạnh được sử dụng trong các công thức dạng kem với nồng độ 10%–50%. Nó được thoa hàng ngày trong ba ngày liên tiếp, sau đó cần tránh nước và kem bôi ngoài da trong ít nhất 4–7 ngày để cho phép quá trình làm khô mạnh mẽ diễn ra. Mỗi lần điều trị nên được thoa trong khoảng 25 phút rồi lau sạch. Phương pháp lột da này tốn thời gian và đã có báo cáo về các tác dụng phụ đối với tuyến giáp [3]. Giải pháp của Jessner Dung dịch Jessner (JS) là một chất tẩy tế bào chết bao gồm resorcinol (14 g), axit lactic (85%, 14 g) và SA (14 g) trong nền cồn (ethanol 95%, 100 mL) [8]. Tác dụng hóa học là phá vỡ các liên kết hydro yếu trong keratin và tách lớp sừng, với các tế bào và biểu bì nội biểu mô JS có thể được áp dụng riêng lẻ cho các liệu trình lột da nhẹ, hoặc có thể được áp dụng để chuẩn bị cho liệu trình lột da TCA [8]. JS tiếp theo là TCA (25%–30%) được chỉ định cho mụn trứng cá đang hoạt động và sẹo lõm. Nói chung, có thể xảy ra cảm giác nóng rát dữ dội trong quá trình bôi. Sau khi bôi, thường thấy hiện tượng đỏ nhẹ và trắng bệch như phấn trên da. Hiện tượng trắng bệch trên da là do sự lắng đọng của hóa chất trên da. Có thể lặp lại liệu trình lột da hàng tháng nếu cần. Có thể thoa nhiều lớp dung dịch tùy thuộc vào độ sâu lột da mong muốn. Lột da cấp độ 1 được tạo ra bằng cách thoa từ một đến ba lớp JS và gây ra hiện tượng bong tróc nhẹ trên da sau 1-2 ngày. Lột da cấp độ 2 được tạo ra bằng cách thoa từ bốn đến mười lớp JS và xuất hiện hiện tượng đỏ da và các chấm trắng li ti. Hiện tượng đổi màu nâu đỏ nhẹ và da săn chắc hơn xảy ra sau 1-3 ngày, tiếp theo là bong tróc và lột da vừa phải sau 2-4 ngày. Thêm các lớp JS nữa sẽ tạo ra lột da cấp độ 3, gây ra cảm giác châm chích vừa phải và đỏ da, trắng li ti rõ rệt. Quy trình lột da Phác đồ điều trị Bất kể loại chất tẩy tế bào chết nào được sử dụng, việc điều trị sẹo mụn cần trung bình từ bốn đến bảy buổi, mỗi buổi cách nhau 30-40 ngày. Việc lựa chọn chất tẩy tế bào chết bề mặt phụ thuộc vào loại sẹo, loại da và độ dày của da. Những yếu tố này bị ảnh hưởng bởi các phương pháp điều trị tại chỗ trước đó và các yếu tố môi trường, chẳng hạn như thời tiết lạnh, làm tăng khả năng thẩm thấu của các chất hóa học. Tiền sử bệnh án Điều quan trọng là phải thu thập đầy đủ tiền sử bệnh trước khi thực hiện quy trình SCP để phát hiện bất kỳ yếu tố nào có thể cản trở kết quả tối ưu. Các đặc điểm quan trọng cần tìm kiếm bao gồm các vấn đề trước đây về khả năng lành vết thương và khuynh hướng hình thành sẹo. Bệnh trứng cá đỏ, viêm da tiết bã hoặc viêm da cơ địa và bệnh vảy nến nằm trong số các tình trạng da liễu có thể làm tăng nguy cơ biến chứng sau phẫu thuật. Cũng nên hỏi về các thủ thuật hoặc phẫu thuật tái tạo bề mặt trước đó [14]. Chuẩn bị/Xử lý sơ bộ Hai đến ba tuần trước khi thực hiện quy trình SCP, cần thực hiện một số công việc chuẩn bị trước khi lột da. Những bước này rất cần thiết để đảm bảo chất lột da thẩm thấu đồng đều, giảm thời gian lành vết thương, ngăn ngừa tăng sắc tố sau viêm (PIH) và xác định khả năng dung nạp hóa chất của da cá nhân. Các chất chuẩn bị thường được sử dụng bao gồm axit retinoic (tretinoin 0,05%), SA (1%–2%), PA (2%–3%), axit glycolic (8%–12%), hydroquinone (2%), axit kojic với axit glycolic (5%–10%) và công thức Kligman đã được sửa đổi [3]. Hầu hết các sản phẩm bôi ngoài da nên được sử dụng ba lần một tuần trong 1 tháng và nên ngừng sử dụng 4 ngày trước khi thực hiện quy trình SCP để tránh sự thẩm thấu quá mức của chất lột da [3,4]. Ở những bệnh nhân có loại da tối màu, có thể sử dụng phương pháp điều trị bổ sung bằng chế phẩm gốc hydroquinone để giảm nguy cơ PIH [4,14]. Ở những bệnh nhân có tiền sử nhiễm herpes simplex tái phát, nên bắt đầu điều trị bằng thuốc kháng virus đường uống (ví dụ như Acyclovir) từ 2 ngày trước SCP và kéo dài 7–10 ngày sau SCP vì đã có ghi nhận tình trạng tái phát [3,14]. Bằng lòng Trước khi tiến hành thủ thuật, cần cung cấp cho bệnh nhân bản đồng ý có hiểu biết chi tiết để họ có cơ hội hiểu rõ quy trình và đánh giá các hậu quả tiềm tàng. Điều này cũng tạo cơ hội cho bệnh nhân đặt câu hỏi và bày tỏ bất kỳ mối lo ngại nào. Điều quan trọng là luôn cung cấp thông tin bằng văn bản về quy trình ( Bảng 4.1). Để tránh sự thất vọng hoặc kỳ vọng quá mức, điều quan trọng là phải giải thích rõ ràng cho bệnh nhân rằng lột da bề mặt có thể cải thiện nhưng không thể giải quyết hoàn toàn sẹo mụn [5]."
-          },
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-2-3",
+        "code": "2.3",
+        "title": "Chuẩn bị nền da trước thủ thuật (Priming)",
+        "blocks": [
           {
             "type": "subheading",
-            "text": "BẢNG 4.1"
+            "text": "Giảm nguy cơ tăng sắc tố sau viêm trên bệnh nhân châu Á"
           },
           {
             "type": "paragraph",
-            "text": "Thông tin dành cho bệnh nhân về phương pháp lột da hóa học."
-          },
-          {
-            "type": "bullet",
-            "text": "Tẩy tế bào chết bề mặt là một thủ thuật thẩm mỹ giúp tẩy tế bào chết trên da bằng cách sử dụng các hóa chất kích thích da. giảm kích ứng và cuối cùng cải thiện kết cấu và vẻ ngoài của da. • Bạn có thể cảm thấy bỏng rát dữ dội trong quá trình thực hiện. Tình trạng này thường kéo dài từ 3 đến 4 phút. • Da có thể bị đỏ trong 2-3 ngày. • Từ 2 đến 3 ngày sau khi bong tróc, da sẽ chuyển sang màu nâu đỏ và bắt đầu bong ra. Hiếm khi, có thể xuất hiện mụn nước và vảy. xuất hiện. • Thủ thuật này có thể gây ra các đốm sắc tố hoặc đốm trắng, thường là tạm thời và sẽ biến mất trong vòng 1-3 tháng. Trong một số trường hợp, có thể xảy ra hiện tượng này. Tùy thuộc vào loại da, những thay đổi sắc tố này có thể kéo dài và cần điều trị đặc hiệu. • Trong tuần đầu tiên sau thủ thuật, hãy thoa kem dưỡng ẩm ba đến bốn lần một ngày. • Không nên gãi hoặc bóc vảy vì có thể gây sẹo. • Tránh tiếp xúc trực tiếp với ánh nắng mặt trời vì có thể dẫn đến sự hình thành các đốm sắc tố. Luôn sử dụng kem chống nắng có chỉ số chống nắng cao. trong ít nhất 2 tháng sau khi thực hiện thủ thuật. • Phương pháp lột da bề mặt giúp cải thiện, nhưng không loại bỏ hoàn toàn sẹo mụn. • Bạn có thể cần lặp lại quy trình từ ba đến sáu lần để đạt được kết quả tối ưu. (Một) (b) (c)"
-          },
-          {
-            "type": "image",
-            "file": "img_012.jpg",
-            "width": 828,
-            "height": 227,
-            "figureCode": "Hình tr.35",
-            "caption": "HÌNH 4.6 Bệnh nhân bị mụn trứng cá hoạt động với sẹo dạng đốm (a) trước, (b) trong quá trình điều trị và (c) sau 4 lần điều trị lột da bằng axit pyruvic. Sự hiện diện của ban đỏ đồng nhất cho thấy cần phải trung hòa bằng dung dịch natri bicarbonat 10% (xem b).",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "text": "Bôi kết hợp retinoid và chất ức chế tyrosinase (hydroquinone, arbutin, axit kojic) 2–4 tuần trước khi lột da hóa học hoặc bắn laser giúp giảm mạnh tỷ lệ PIH ở typ da Fitzpatrick III–V."
           },
           {
             "type": "paragraph",
-            "text": "Tài liệu hình ảnh Việc chụp được những bức ảnh chất lượng tốt trước khi bắt đầu quy trình là điều cần thiết. Điều này cung cấp một phương tiện ghi chép hữu ích cho việc theo dõi và so sánh trước/sau [15] (Hình 4.6a–c). Lựa chọn tác nhân, nồng độ và dạng bào chế Khi lựa chọn chất lột da hóa học, điều quan trọng là phải điều chỉnh phác đồ lột da cho phù hợp với nhu cầu riêng của từng bệnh nhân [14]. Các chất SCP được sử dụng phổ biến nhất là axit glycolic, TCA và JS. Nồng độ phụ thuộc vào loại da và độ dày, loại sẹo và vị trí được điều trị, ví dụ như vùng quanh mắt và quanh miệng cần nồng độ thấp hơn hoặc áp dụng phương pháp lột da nhẹ nhàng hơn."
+            "text": "Ngừng retinoid bôi 3–5 ngày trước ngày làm thủ thuật bóc tách để tránh kích ứng quá mức."
           },
           {
-            "type": "paragraph",
-            "text": "Một số gợi ý về việc lựa chọn chất tẩy tế bào chết bao gồm:"
-          },
-          {
-            "type": "bullet",
-            "text": "Axit trichloroacetic: Sẹo Boxcar, đặc biệt ở những bệnh nhân không có tổn thương mụn trứng cá đang hoạt động • Axit glycolic: Sẹo dạng đốm, đặc biệt ở những bệnh nhân không có tổn thương mụn trứng cá đang hoạt động. • Axit pyruvic: Dùng cho các tổn thương mụn trứng cá đang hoạt động, tổn thương dạng đốm và/hoặc sẹo lõm nông. • Axit salicylic: Điều trị các tổn thương mụn trứng cá đang hoạt động và/hoặc sẹo đốm. • Dung dịch Jessner tiếp theo là axit trichloroacetic: Điều trị các tổn thương mụn trứng cá đang hoạt động, sẹo lõm nông và/hoặc sẹo dạng đốm."
+            "type": "callout",
+            "style": "info",
+            "text": "Thuốc bôi đơn thuần không thể làm đầy các sẹo lõm trung bình–nặng nhưng là bước nền bắt buộc để tối ưu kết quả và bảo vệ thành quả của các thủ thuật xâm lấn."
           }
         ]
       }
@@ -452,369 +232,113 @@ window.BOOK_CHAPTERS = [
   {
     "id": "3",
     "label": "Chương 3",
+    "shortLabel": "Ch.3",
     "title": "Lột Da Hóa học Bề mặt, Trung bình, Sâu & Kỹ thuật CROSS",
     "sections": [
       {
-        "id": "u3_s1",
+        "id": "sec-3-1",
         "code": "3.1",
-        "title": "Lột Da Hóa học Bề mặt, Trung bình, Sâu & Kỹ thuật CROSS",
+        "title": "Lột da hóa học bề mặt và trung bình",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "Nhìn chung, hầu hết các hóa chất được sử dụng cho phương pháp lột da bề mặt đều có dạng dung dịch. Một số chất chọn lọc có dạng gel và miếng dán, đây là những dạng bào chế được ưa chuộng hơn vì chúng thẩm thấu chậm hơn và dễ kiểm soát hơn. Khay bóc vỏ Các vật dụng thường có trên khay bao gồm chất tẩy da chết, dung dịch trung hòa, cồn, acetone, nước lạnh, gạc, tăm bông, cọ quạt dùng một lần, mũ trùm tóc dùng một lần, kem oxit kẽm và kem chống nắng. Điều quan trọng là phải hết sức cẩn thận và dán nhãn rõ ràng cho hộp đựng chất tẩy da chết để tránh nhầm lẫn với dung dịch trung hòa hoặc nước. Ngoài ra, điều quan trọng là luôn để hộp đựng chất tẩy da chết ở phía bên cạnh bệnh nhân để tránh làm rơi vãi. Ứng dụng Hướng dẫn bệnh nhân đội mũ trùm tóc dùng một lần và nhắm mắt trong suốt quá trình thực hiện SCP. Trước khi thực hiện quy trình lột da, da cần được làm sạch bằng chất tẩy rửa sát trùng và cồn hoặc acetone để loại bỏ lớp màng hydrolipid trên bề mặt da, cũng như bất kỳ cặn trang điểm, bã nhờn và/hoặc mảnh vụn nào còn sót lại [3]. Điều này sẽ cho phép chất lột da thẩm thấu tối ưu một cách đồng nhất [4]. Đắp miếng đệm oxit kẽm lên khóe môi và mí mắt. Phương thức ứng dụng phụ thuộc vào công thức. Dung dịch lỏng được bôi tốt nhất bằng cọ quạt, trong khi các sản phẩm dạng gel yêu cầu dụng cụ bôi có đầu bông hoặc bôi bằng ngón tay đeo găng. Thời gian tiếp xúc thay đổi tùy thuộc vào tác nhân gây bệnh được sử dụng và độ sâu thâm nhập mong muốn [4]. Bắt đầu thoa dung dịch lột da từ những vùng da dày hơn. Thoa dung dịch lên trán trước, từ hai bên, hai hoặc ba lần, sau đó làm tương tự với má, mũi và cằm. Vùng quanh mắt và quanh miệng nên được điều trị cuối cùng. Các nếp nhăn thường được kéo căng để cho phép axit thấm vào các nếp gấp. Để có được hiệu quả lột da đồng đều, hãy lặp lại việc thoa dung dịch ở những vùng không bị đỏ hoặc đóng vảy. Để có kết quả tốt nhất, hãy ấn mạnh vào vùng da xung quanh vết sẹo trong quá trình điều trị để tăng cường sự thẩm thấu của dung dịch lột da vào vùng da xung quanh. Điều này giúp nâng đỡ vùng bị teo. Đối với sẹo lõm sâu, điều quan trọng là phải nén vùng trung tâm của sẹo bằng tăm bông [9]. Sau khi thoa chất lột da, hãy rửa sạch hoặc trung hòa vùng được điều trị bằng nước hoặc natri bicarbonat [4]. Để chống viêm, nhiều bác sĩ da liễu thoa một loại steroid nhẹ hoặc kem làm mềm da sau khi rửa sạch chất lột da bằng nước lạnh. Có thể sử dụng quạt cầm tay để giảm bớt sự khó chịu cho bệnh nhân ở bất kỳ giai đoạn nào trong quá trình điều trị [3]. Các quy trình ứng dụng chất bóc tách cụ thể"
-          },
-          {
-            "type": "bullet",
-            "text": "Lột da bằng axit trichloroacetic: Bôi TCA ở dạng dung dịch hoặc gel cho đến khi đóng băng. Sử dụng nước lạnh để trung hòa lớp lột da [9,16,17] (Hình 4.7a–c). • Axit glycolic: Bôi dung dịch hoặc gel axit glycolic và để trong 2–3 phút cho đến khi xuất hiện ban đỏ lan rộng. Tiếp theo, trung hòa bằng natri cacbonat 10%. Tránh hình thành lớp băng giá, vì nó có thể là nguyên nhân gây ra các biến chứng sau khi lột da [11]. • Axit pyruvic: Bôi dung dịch hoặc gel PA và để trong 3–4 phút (hoặc cho đến khi đóng băng đối với sẹo rỗ). Sử dụng dung dịch natri cacbonat 10% để trung hòa hiện tượng bong tróc [18,19]. (b) (c) (Một)"
-          },
-          {
-            "type": "paragraph",
-            "text": "HÌNH 4.7 Sẹo hộp và sẹo rỗ vùng trán (a) trước, (b) trong và (c) sau bốn lần điều trị bằng axit trichloroacetic 30%. Lớp phủ trắng trong (b) cho thấy chất này đã thấm đến lớp hạ bì lưới. (a)(b)"
-          },
-          {
-            "type": "image",
-            "file": "img_013.jpg",
-            "width": 612,
-            "height": 249,
-            "figureCode": "Hình tr.37",
-            "caption": "HÌNH 4.8 Mụn trứng cá đang hoạt động với sẹo lõm (a) trước và (b) sau ba lần điều trị bằng axit salicylic 25% và ba lần điều trị bằng axit trichloroacetic 25%.",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(Một) (b)."
-          },
-          {
-            "type": "image",
-            "file": "img_014.jpg",
-            "width": 662,
-            "height": 213,
-            "figureCode": "Hình tr.37",
-            "caption": "HÌNH 4.9 (a,b) Mụn trứng cá đang hoạt động sau khi kết hợp lột da bằng dung dịch Jessner và axit trichloroacetic 25%.",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "bullet",
-            "text": "Axit salicylic: Thoa SA và để trong 2–3 phút cho đến khi dung dịch cồn bay hơi. Loại bỏ phần bột trắng SA còn sót lại trên vùng da được điều trị bằng kem dưỡng ẩm. Điều này giúp cải thiện khả năng thẩm thấu của SA vào da [20]. • Phương pháp lột da kết hợp axit salicylic với axit trichloroacetic: Trước tiên, thoa dung dịch SA và để trong 2-3 phút cho đến khi dung môi cồn bay hơi hết. Loại bỏ phần SA còn sót lại trên vùng da được điều trị bằng nước hoặc kem dưỡng ẩm. Tiếp theo, thoa dung dịch hoặc gel TCA cho đến khi xuất hiện lớp màng mờ. Lớp màng mờ lý tưởng là màu trắng hồng đối với sẹo dạng đốm và trắng xám đối với các loại sẹo khác. Sử dụng nước lạnh để trung hòa dung dịch lột da (Hình 4.8a,b). • Kết hợp dung dịch Jessner với lột da bằng axit trichloroacetic: Bôi JS trước rồi thực hiện theo các bước tương tự như lột da bằng axit salicylic-trichloroacetic kết hợp [21,22] (Hình 4.9a,b). Chăm sóc ngay sau khi lột da"
-          },
-          {
-            "type": "paragraph",
-            "text": "Chế độ chăm sóc sau lột da bao gồm 1-2 ngày làm dịu da bằng cách chườm lạnh, 7 ngày chăm sóc và dưỡng ẩm để phục hồi, 7 ngày tránh các tác nhân gây viêm và 1 tháng bảo vệ da cẩn thận khỏi ánh nắng mặt trời. Để giảm cảm giác nóng rát thường gặp vào ngày đầu tiên, nên chườm lạnh bằng dung dịch axit axetic 1/4 [3]. Bệnh nhân cần được hướng dẫn thoa kem dưỡng ẩm ba đến bốn lần một ngày trong giai đoạn ngay sau khi lột da. Quan trọng nhất, cần thông báo cho bệnh nhân tránh tiếp xúc với ánh nắng mặt trời và sử dụng kem chống nắng trong suốt quá trình điều trị và đến 6 tháng sau lần lột da cuối cùng. Tuyệt đối không được gãi hoặc cố ý bóc vảy hoặc lớp vỏ vì có thể dẫn đến tình trạng đỏ da kéo dài và có thể gây ra hiện tượng sắc tố da không đồng đều. Có thể sử dụng sữa rửa mặt dịu nhẹ mà không cần chà xát. Trong trường hợp đỏ da dữ dội, có thể kê đơn thuốc bôi chứa steroid nồng độ thấp trong 2-3 ngày. Sau 7-10 ngày, khi quá trình tái tạo biểu mô thường hoàn tất, bệnh nhân có thể tiếp tục sử dụng các sản phẩm bôi ngoài da có chứa 1%-2% SA, 2%-3% PA hoặc 0,05% axit retinoic và 4% hydroquinone bôi ngoài da."
-          },
-          {
-            "type": "paragraph",
-            "text": "Lột da bề mặt thường cần từ bốn đến sáu lần thực hiện, thường cách nhau 2–4 tuần [4]. Bệnh nhân có tổn thương mụn trứng cá đang hoạt động có thể sử dụng thuốc kháng sinh tại chỗ và/hoặc benzoyl peroxide."
-          },
-          {
-            "type": "paragraph",
-            "text": "Những điểm quan trọng cần lưu ý sau khi chăm sóc da sau liệu trình lột da."
-          },
-          {
-            "type": "bullet",
-            "text": "Bệnh nhân có thể cảm thấy nóng rát vài giây sau khi bắt đầu thủ thuật. • Sự phát triển của chứng đỏ da lan tỏa đồng nhất cho thấy sự xâm nhập vào lớp biểu bì. • Sự xuất hiện của lớp sương trắng cho thấy hiện tượng hoại tử đông máu ở lớp hạ bì nhú. • Sự hình thành lớp sương giá màu xám trắng cho thấy hiện tượng hoại tử đông máu ở lớp hạ bì dạng lưới. • Bệnh nhân sẽ xuất hiện ban đỏ lan tỏa và phù nề khoảng 1 giờ sau khi thực hiện thủ thuật. • Hiện tượng bong tróc da thường xảy ra sau 3-4 ngày kể từ khi lột da. Tác dụng phụ và biến chứng Tác dụng phụ nhẹ"
-          },
-          {
-            "type": "paragraph",
-            "text": "Các tác dụng phụ nhẹ thường gặp nhưng chỉ là tạm thời. Chúng bao gồm sưng tấy tạm thời, nóng rát, ngứa ngáy, khô da, tăng nhạy cảm da và giảm hoặc tăng sắc tố tạm thời. Sưng tấy, ngứa ngáy và nóng rát thường không cần điều trị và tự khỏi trong vòng 1 tuần [14]. Trong trường hợp nặng, có thể dùng steroid bôi ngoài da nhẹ trong 1-2 ngày. Khô da và tăng nhạy cảm có thể kéo dài đến 2 tuần và cần thoa kem dưỡng ẩm thường xuyên. Thay đổi sắc tố có thể kéo dài 3-4 tuần. Ở những bệnh nhân này, điều rất quan trọng là phải hoàn toàn tránh tiếp xúc với ánh nắng mặt trời. Đối với các đốm tăng sắc tố, có thể kê đơn các chất làm trắng như hydroquinone 4% và axit retinoic 0,05%. Việc lột da bề mặt có thể tạm thời làm trầm trọng thêm tình trạng mụn mủ. Một số bệnh nhân thậm chí có thể phát triển các nốt sẩn và mụn mủ hoạt động ngay sau khi lột da. Những bệnh nhân này có thể được điều trị bằng kháng sinh toàn thân như trong việc điều trị mụn trứng cá hoạt động [23,24]. Đáng chú ý, tình trạng bệnh lý có sẵn, chẳng hạn như mụn cóc, viêm da tiết bã hoặc viêm da cơ địa và bệnh vảy nến, có thể trở nên trầm trọng hơn [3]. Biến chứng Biến chứng từ SCP rất hiếm gặp nhưng vẫn có thể xảy ra. Các biến chứng có thể xảy ra của SCP bao gồm thay đổi sắc tố, nhiễm trùng, ban đỏ kéo dài, phản ứng dị ứng và lỗi kỹ thuật [3]. Cần phải chăm sóc tỉ mỉ để tránh các lỗi của bác sĩ và kỹ thuật viên, chẳng hạn như nhỏ axit vào mắt hoặc sử dụng dung dịch chất lột da quá đậm đặc hoặc không đủ, dẫn đến sự thâm nhập không đồng đều. Nếu không kê đơn phòng ngừa, bệnh herpes simplex có thể tái phát, do đó cần điều trị ngay lập tức bằng thuốc kháng virus toàn thân [14]. Các biến chứng vĩnh viễn bao gồm tổn thương giác mạc, sẹo teo hoặc sẹo phì đại, giảm hoặc tăng sắc tố da lan tỏa hoặc lốm đốm, và các vùng da không đồng nhất có màu sắc khác nhau. Sẹo teo có thể được điều trị bằng chất làm đầy, trong khi sẹo phì đại có thể được điều trị bằng tiêm steroid và băng silicon. Các thay đổi sắc tố da có thể được điều trị bằng các chất làm trắng theo toa. Ở những bệnh nhân có sắc tố da không đồng đều, một vài liệu trình lột da bằng PA 40% hoặc axit retinoic 5% có thể hữu ích. Bệnh nhân cũng phải tuân theo hướng dẫn để tránh các biến chứng do tự mình gây ra. Các hành vi không tuân thủ thường gặp của bệnh nhân bao gồm không sử dụng kem chống nắng hoặc cố tình bóc vảy hoặc lớp vỏ với hy vọng đẩy nhanh quá trình lành bệnh. Định hướng tương lai Tẩy da chết bề mặt bằng hóa chất là một quy trình an toàn và hiệu quả để cải thiện vẻ ngoài và chất lượng của lớp biểu bì [3]. Việc sử dụng rộng rãi phương pháp tẩy da chết kết hợp với các phương thức điều trị khác cho sẹo mụn, Các phương pháp như lăn kim, laser và chất làm đầy cần được nghiên cứu thêm. Cần thiết phải có các nghiên cứu dựa trên bằng chứng để đánh giá hiệu quả của các phương pháp lột da bề mặt khác nhau trong điều trị mụn trứng cá đang hoạt động và sẹo mụn. 5 Tẩy da chết trung bình và sâu Marina Landau"
-          },
-          {
             "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Việc phân biệt giữa di chứng sau mụn và sẹo thật là rất quan trọng để lựa chọn phương pháp điều trị phù hợp. • Các di chứng sau mụn có thể được điều trị bằng phương pháp lột da bề mặt và lột da trung bình, trong khi sẹo thì có thể được khắc phục. Cần có phương pháp tiếp cận sâu hơn hoặc kết hợp nhiều phương thức. • Hiệu quả tốt nhất của phương pháp lột da hóa học thường thấy ở những bệnh nhân lớn tuổi có sẹo, vì các phương pháp lột da sâu hơn cũng giải quyết được các vấn đề lão hóa da mặt. • Mức độ đóng băng trên bề mặt da sau khi lột da bằng TCA tỷ lệ thuận với độ sâu thẩm thấu của dung dịch. • Quá trình lột da mặt toàn diện được thực hiện dưới sự theo dõi tim mạch và hô hấp đầy đủ. Truyền dịch tĩnh mạch. Giới thiệu"
+            "text": "AHA, BHA, Jessner và TCA trong cải thiện kết cấu da và sẹo nông"
           },
           {
             "type": "paragraph",
-            "text": "Lột da bằng hóa chất là một thủ thuật được sử dụng để cải thiện thẩm mỹ làn da hoặc để điều trị một số rối loạn da. Mặc dù vài năm trước, một số người dự đoán sự biến mất của lột da bằng hóa chất để nhường chỗ cho laser, nhưng điều ngược lại đã xảy ra [1]. Theo trang web chính thức của Hiệp hội Phẫu thuật Thẩm mỹ Hoa Kỳ (ASPS), lột da bằng hóa chất vẫn là thủ thuật xâm lấn tối thiểu phổ biến thứ ba với mức tăng 4% từ năm 2015 đến năm 2016 (tương tự như tiêm độc tố Botulinum) và mức tăng được báo cáo là 18% từ năm 2000 đến năm 2016 (http://www.plasticsurgery.org). Cần lưu ý rằng, vào năm 2012, sau nhu cầu về giáo dục về lột da bằng hóa chất trong giới chuyên môn, Hiệp hội Lột da Quốc tế đã được thành lập (http://www.peelingsociety.com). Sự phổ biến của phương pháp lột da hóa học có liên quan đến tính linh hoạt và sự đơn giản tương đối của chúng. Trong quá trình lột da, một chất tẩy tế bào chết hóa học được thoa lên da để phá hủy các phần của lớp biểu bì và/hoặc lớp hạ bì, sau đó là quá trình tái tạo và trẻ hóa các mô. Phương pháp lột da được phân loại là nông, trung bình và sâu theo độ sâu thâm nhập của dung dịch lột da. Độ sâu của quá trình lột da quyết định kết quả cuối cùng, cùng với sự khó chịu của bệnh nhân trong và sau khi thực hiện thủ thuật, thời gian hồi phục và tỷ lệ các tác dụng phụ tiềm ẩn [2]. Mụn trứng cá là một bệnh phổ biến ảnh hưởng đến gần 100% thanh thiếu niên [3,4]. Mụn trứng cá xuất hiện ở nhiều độ tuổi [5]. Sẹo hình thành sớm trong quá trình bị mụn trứng cá và có thể ảnh hưởng đến một số lượng đáng kể bệnh nhân ở cả hai giới [6]. Sẹo mụn nhẹ có thể xảy ra ở tới 95% bệnh nhân và sẹo đáng kể ở 22% [7]. Sự khác biệt trong phản ứng miễn dịch qua trung gian tế bào có liên quan đến khuynh hướng cá nhân phát triển sẹo sau mụn trứng cá [8]. Sẹo mụn trứng cá gây ảnh hưởng tiêu cực đáng kể đến chỉ số chất lượng cuộc sống [9]. Làn da khỏe mạnh bình thường rất cần thiết cho sức khỏe của một người. Một nghiên cứu được công bố gần đây đã chứng minh rằng lòng tự trọng của những bệnh nhân trải qua quá trình lột da hóa học vì cả lý do thẩm mỹ và điều trị đã được cải thiện đáng kể sau khi thực hiện thủ thuật [10]. Điều này có thể được giải thích bởi Bề mặt da vết sẹo lăn vết sẹo toa xe vết sẹo do vật nhọn đâm vào HÌNH 5.1 Các loại sẹo mụn teo."
+            "text": "Lột da bề mặt bằng axit glycolic (30–70%), axit salicylic (20–30%) hoặc dung dịch Jessner giúp làm mịn bề mặt da, thông thoáng lỗ chân lông và mờ thâm sau mụn."
           },
           {
             "type": "paragraph",
-            "text": "thực tế là các tổn thương da được điều trị bằng lột da hóa học có tác động đáng kể đến cảm xúc của bệnh nhân bằng cách ảnh hưởng đến hình ảnh cơ thể mà họ cảm nhận, khiến họ cảm thấy xấu hổ và không xứng đáng [11]. Sẹo mụn được phân loại thành ba loại dựa trên đặc điểm lâm sàng của chúng: sẹo đốm, sẹo teo và sẹo phì đại. Sẹo đốm chủ yếu là các vết đỏ hoặc tăng hoặc giảm sắc tố, không có bất kỳ thay đổi nào về kết cấu [12]. Để lựa chọn phương pháp điều trị, sẹo đốm có thể được coi là di chứng sau mụn trên bề mặt. Do tính chất trên bề mặt của chúng, chúng tương đối dễ điều trị bằng các phương pháp điều trị trên bề mặt, bao gồm cả lột da trên bề mặt [13,14]. Sẹo phì đại có liên quan đến sự tăng sinh không kiểm soát của các sợi collagen được sắp xếp bất thường trong lớp hạ bì và được điều trị bằng các liệu pháp giải quyết những vấn đề này, chẳng hạn như corticosteroid hoặc 5- fluorouracil [15–18]. Sẹo teo liên quan đến cả lớp bề mặt và lớp sâu hơn của da. Chúng là loại sẹo mụn phổ biến nhất trên mặt. Theo hình thái cụ thể của chúng, chúng có thể được chia nhỏ hơn nữa thành sẹo rỗ, sẹo hình hộp và sẹo lượn sóng [19] (Hình 5.1). Không thể phủ nhận rằng việc điều trị sẹo mụn teo là một thách thức đối với các bác sĩ. Thường cần đến các thủ thuật kết hợp. Một số thủ thuật có liên quan đến tỷ lệ biến chứng đáng kể và thời gian hồi phục kéo dài hơn. Do đó, giao tiếp hiệu quả giữa bác sĩ và bệnh nhân là điều thiết yếu để đạt được thành công. Mặc dù nhiều biện pháp can thiệp đã được đề xuất để điều trị sẹo teo trên mặt, một đánh giá hệ thống cơ sở dữ liệu Cochrane được công bố gần đây về các biện pháp can thiệp đối với sẹo mụn đã không tìm thấy phương pháp hiệu quả và an toàn nhất để quản lý tình trạng này [20]. Trong chương này, tôi thảo luận về vai trò của lột da hóa học trong điều trị sẹo teo trên mặt sau mụn trứng cá."
-          },
-          {
-            "type": "paragraph",
-            "text": "Lịch sử sử dụng phương pháp lột da hóa học để điều trị sẹo sau mụn Ngay từ năm 1905, các phương pháp phẫu thuật đã được sử dụng để cải thiện làn da bị sẹo do mụn trứng cá trên mặt. Một trăm năm trước, hai bác sĩ da liễu ở New York, George MacKee và Florentine Karp, đã bắt đầu sử dụng phương pháp lột da bằng phenol để điều trị sẹo sau mụn [21]. Sau đó, theo sự phát triển của các công nghệ y tế mới, các phương pháp khác đã được giới thiệu để điều trị sẹo mụn [22–38]. Các phương pháp lột da hóa học, có liên quan đến việc điều trị sẹo teo sau mụn trứng cá trên mặt, bao gồm lột da trung bình và sâu, sự kết hợp của chúng và kỹ thuật tái tạo sẹo da bằng hóa chất (CROSS) dựa trên việc bôi axit trichloroacetic (TCA) nồng độ cao vào trong sẹo [21,39–52]. Hóa học cơ bản TCA là hóa chất phổ biến nhất được sử dụng trong các liệu trình lột da trung bình. TCA (C[Cl]3COOH) tồn tại dưới dạng tinh thể khan, hút ẩm. TCA là một axit mạnh với pKa là 0,26. Hoạt tính phá hủy của nó liên quan đến độ axit của dung dịch; do đó, dung dịch TCA càng đậm đặc thì tác hại đối với da càng lớn. Các giải pháp tẩy tế bào chết sâu dựa trên sự kết hợp giữa phenol và dầu Croton. Phenol (C5H5OH), hay axit carbolic, là một hydrocacbon thơm có nguồn gốc từ nhựa than đá, nhưng được điều chế tổng hợp trong một quy trình sử dụng monochlorobenzene làm điểm khởi đầu; phenol 98% có dạng tinh thể trong suốt, trong khi phenol hóa lỏng bao gồm dung dịch phenol 88% theo Dược điển Hoa Kỳ trong nước."
-          },
-          {
-            "type": "paragraph",
-            "text": "Dầu Croton là chất chiết xuất từ hạt của cây Croton tiglium và đã được sản xuất thương mại dưới dạng nhựa Croton từ năm 1932. Tác dụng của nó trên da liên quan đến các nhóm hydroxyl tự do gây ra hiện tượng phồng rộp da ngay cả ở liều lượng thấp. Các hóa chất khác được sử dụng trong công thức lột da hóa học sâu bao gồm septisol, nước và dầu thực vật. (glycerin, dầu ô liu, mè). Tất cả các công thức phenol hiện đại đều dựa trên và được sửa đổi từ một số công thức lột da của người dân thường. Các tên như Grade, Coopersmith, Kelsen và Maschek là nguồn gốc của các công thức Baker-Gordon, Brown, Hetter, Stone, Litton, Exoderm và các công thức khác. Tất cả chúng đều dựa trên các thành phần hóa học đã đề cập ở trên với nồng độ khác nhau. Nồng độ phenol dao động từ 45% đến 80%, trong khi nồng độ dầu Croton dao động từ 0,16% đến 2,05%. Người ta thường chấp nhận rằng vai trò của xà phòng lỏng là giảm sức căng bề mặt da và cải thiện khả năng thẩm thấu của dung dịch [47–51]. Mặc dù vậy, septisol không được bao gồm trong tất cả các công thức [52]. Một số công thức có chứa dầu [47–49]. Vai trò của dầu trong công thức vẫn chưa được làm rõ. Kinh nghiệm cá nhân của chúng tôi cho thấy dung dịch phenol có dầu thẩm thấu vào da một cách chậm hơn và có thể kiểm soát được. Kỹ thuật Tẩy da chết độ sâu trung bình TCA là hóa chất phổ biến nhất được sử dụng trong các liệu trình lột da trung bình. Trong khi TCA nồng độ 10%–20% tạo ra sự bong tróc da bề mặt, thì nồng độ 35% sẽ lột da xuống đến các lớp biểu bì trên cùng. Không nên sử dụng nồng độ cao hơn 35% vì kết quả khó dự đoán hơn và nguy cơ để lại sẹo tăng lên đáng kể. Để tăng độ sâu và hiệu quả của phương pháp lột da bằng TCA mà không cần tăng nồng độ axit, người ta đề xuất kết hợp hóa chất này với dung dịch Jessner, axit glycolic 70% hoặc carbon dioxide (CO2) dạng rắn. Có thể kết hợp mài da bằng giấy nhám ở vùng da bị sẹo với phương pháp lột da bằng TCA để cải thiện hơn nữa kết quả điều trị. Dung dịch TCA được pha chế theo tỷ lệ khối lượng trên thể tích. Ba mươi lăm gam tinh thể TCA được hòa tan trong nước để tạo thành tổng thể tích 100 mL. TCA ổn định ở nhiệt độ phòng và không nhạy cảm với ánh sáng. Việc chuẩn bị da rất quan trọng trước khi thực hiện liệu trình lột da bằng TCA. Kem chứa retinoid (0,25%–0,1%), kem dưỡng ẩm gốc axit glycolic hoặc chế phẩm chứa hydroquinone được sử dụng, bắt đầu từ 2–6 tuần trước khi thực hiện thủ thuật. Thuốc kháng herpes toàn thân được bắt đầu sử dụng một ngày trước khi lột da ở những bệnh nhân có tiền sử nhiễm herpes simplex và tiếp tục trong 10 ngày. Trước khi bắt đầu thủ thuật, tất cả bệnh nhân đều được chụp ảnh và ký vào mẫu đơn đồng ý. Trước khi thoa dung dịch lột da, da sẽ được làm sạch kỹ lưỡng bằng dung dịch chất tẩy rửa; sau đó, quá trình loại bỏ chất béo được thực hiện bằng acetone. Phương pháp lột da bằng TCA thường được bệnh nhân dung nạp tốt. Tuy nhiên, trong một số trường hợp, nó có thể được thực hiện dưới gây mê tĩnh mạch, nhưng trong hầu hết các trường hợp, sự kết hợp giữa thuốc an thần đường uống như lorazepam, zolpiderm, alprazolam hoặc diazepam và thuốc giảm đau như tramadol là đủ. Đối với phương pháp lột da bằng TCA, tăm bông hoặc gạc được nhúng vào một hộp nhỏ chứa dung dịch lột da và vắt nhẹ để tránh nhỏ giọt dung dịch lên những vùng da không mong muốn. Sử dụng gạc sẽ tạo ra hiệu ứng mài mòn mạnh hơn. Nếu dùng tăm bông để thoa TCA, hiệu quả sẽ nhẹ nhàng hơn. Tăm bông dùng sẵn thường quá nhỏ và không thấm đủ dung dịch lột da. Tôi thường thêm một lớp bông mềm lên trên tăm bông dùng sẵn. Trong điều trị da mặt bị sẹo, chúng tôi sử dụng cả hai dụng cụ luân phiên trong một lần điều trị tùy thuộc vào mức độ tổn thương ở từng vùng. Dù sử dụng dụng cụ nào, dung dịch TCA cũng được thoa một cách có hệ thống theo đơn vị thẩm mỹ cho đến khi xuất hiện lớp sương trắng. Cần lưu ý rằng lớp sương trắng không xuất hiện ngay lập tức sau khi thoa dung dịch. Việc theo dõi da của bệnh nhân bởi bác sĩ điều trị là cần thiết để thực hiện lột da bằng TCA đúng cách. Mức độ sương trắng cuối cùng tương quan với độ sâu của dung dịch thẩm thấu. Mức độ I có lớp phủ trắng lốm đốm với vùng da hơi đỏ và tương ứng với sự thẩm thấu nông. Mức độ II được đặc trưng bởi lớp phủ trắng đều với vùng da nền đỏ (Hình 5.2). Mức độ phủ trắng này thường được mong muốn đối với các liệu trình lột da có độ sâu trung bình. Nếu không đạt được mức độ phủ trắng II sau 2 phút kể từ khi thoa kỹ dung dịch lột da, cần thoa thêm lớp TCA."
-          },
-          {
-            "type": "image",
-            "file": "img_015.jpg",
-            "width": 408,
-            "height": 307,
-            "figureCode": "Hình tr.43",
-            "caption": "HÌNH 5.2 Lớp phủ mờ cấp độ II đạt được trong quá trình bóc vỏ 35%.",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Nhúng lại dụng cụ bôi hoặc gạc. Mức độ III có lớp sương trắng đục đặc, ít hoặc không có ban đỏ nền, thường đặc trưng cho các trường hợp lột da sâu, và không mong muốn trong quy trình TCA. Hiện tượng đóng băng xuất hiện tương quan với cảm giác nóng rát dữ dội mà bệnh nhân trải qua. Nếu bệnh nhân không được gây mê, khi hiện tượng đóng băng bắt đầu hình thành, việc làm mát vùng bị ảnh hưởng bằng khăn ướt lạnh sẽ giúp giảm triệu chứng và không làm trung hòa TCA. Bệnh nhân thường cảm thấy hoàn toàn thoải mái sau 15-20 phút kể từ khi thực hiện thủ thuật và hiện tượng đóng băng biến mất. Chăm sóc sau khi lột da bao gồm việc giữ ẩm liên tục cho da. Trong vài ngày tiếp theo, bệnh nhân có thể cảm thấy da căng và sưng nhẹ, cùng với sự sẫm màu dần của da do quá trình hình thành vảy. Vào ngày thứ 3 hoặc thứ 5, vảy bắt đầu nứt và bong tróc. Ở giai đoạn này, có thể thoa kem dưỡng ẩm. Quá trình tái tạo biểu mô hoàn toàn sẽ hoàn tất sau 5-7 ngày. Ở giai đoạn này, bệnh nhân được khuyên nên trang điểm che khuyết điểm và tiếp tục các hoạt động thường nhật. Nên sử dụng kem dưỡng ẩm dịu nhẹ và kem chống nắng có chỉ số chống nắng cao trong 2-3 tuần tiếp theo. Trong trường hợp dự kiến bị tăng sắc tố sau viêm, sẽ bắt đầu sử dụng chế phẩm làm trắng da dựa trên sự kết hợp của axit retinoic và hydroquinone. Cơ chế tác dụng của phương pháp lột da trung bình bao gồm việc khôi phục tính phân cực của tế bào sừng và sự gia tăng hàm lượng collagen loại I [53]. Sẹo teo dạng rỗ luôn được coi là cực kỳ khó điều trị và hầu như không có phương pháp điều trị nào mang lại kết quả khả quan. Việc bôi TCA nồng độ cao tại chỗ đã được báo cáo là có hiệu quả trong điều trị các vết sẹo đặc biệt này và được gọi là CROSS [44–46]. Trong kỹ thuật này, dung dịch TCA có trọng lượng/thể tích từ 80%–100% được bôi bằng dụng cụ bôi sắc nhọn (que tăm gỗ là tùy chọn) trực tiếp vào vết sẹo mụn rỗ mà không ảnh hưởng đến các vùng lân cận. Lớp màng trắng xuất hiện bên trong vết sẹo rỗ ngay sau khi bôi dung dịch lột da. Thủ thuật này có thể được kết hợp với lột da toàn mặt ở độ sâu trung bình. Các liệu trình CROSS có thể được lặp lại sau mỗi 6 tuần cho đến khi đạt được mức độ cải thiện mong muốn. Những thay đổi mô học sau các kỹ thuật CROSS đã được ghi nhận [54]. Tẩy da chết kết hợp Phương pháp lột da kết hợp được thực hiện khi cần tác động sâu hơn lên da nhưng lột da sâu không phải là lựa chọn phù hợp."
-          },
-          {
-            "type": "paragraph",
-            "text": "a. Sự kết hợp của Monheit [55] giữa dung dịch Jessner với TCA 35%: Dung dịch Jessner cổ điển bao gồm resorcinol (14%), axit lactic (14%) và axit salicylic (14%) trong dung dịch cồn, và dung dịch Jessner được sửa đổi chứa axit lactic (17%), axit salicylic (17%) và axit citric (8%) trong ethanol. Sau khi rửa mặt, dung dịch lột da được thoa bằng gạc ướt bằng cách phủ đều các vùng da mặt một cách có hệ thống. Thường cần thoa nhiều lớp cho đến khi xuất hiện ban đỏ và các mảng đóng băng. Ở giai đoạn này, TCA được thoa bằng tăm bông hoặc gạc. Một số tác giả khuyên nên đợi 5 phút giữa việc thoa dung dịch Jessner và thoa TCA. Quá trình và chăm sóc sau khi lột da tương tự như lột da bằng TCA."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sự kết hợp của Brody [56]: Làm lạnh da bằng CO2 rắn làm tăng độ thẩm thấu của TCA và cải thiện hiệu quả lâm sàng. Các chỉ định chính mà sự kết hợp này nên được sử dụng là các cạnh phẳng của sẹo mụn lõm, dày sừng do ánh nắng và dày sừng tiết bã, và nếp nhăn. Độ sâu của quá trình làm lạnh da được xác định bởi thời gian tiếp xúc của da với CO2. Thông thường, da được chà xát trong 5 giây (tiếp xúc nhẹ) đến 15 giây (tiếp xúc mạnh). Việc bôi TCA được thực hiện theo cách thông thường. c. Sự kết hợp của Coleman [57]: Axit glycolic ở nồng độ 70% thường được thoa trong 2 phút và trung hòa trước khi thoa TCA tiếp theo."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sự kết hợp này ít có khả năng gây ra các biến chứng về sắc tố. d. Kết hợp với mài da: Để cải thiện hiệu quả của quy trình, có thể kết hợp lột da với mài da cơ học [58]. Dụng cụ đánh bóng đầu dùng sẵn, là thiết bị phẫu thuật vô trùng được thiết kế ban đầu để làm sạch đầu đốt trong quá trình phẫu thuật, hoặc giấy nhám đã được khử trùng trước được sử dụng cho mục đích này. Nếu sử dụng dụng cụ đánh bóng đầu, nó có thể được gắn vào ống tiêm 10 mL để dễ dàng quá trình mài. Việc mài được thực hiện ở những vùng có nhiều sẹo nhất, thường là má. Trước khi mài, nên tiêm thuốc gây tê cục bộ có chứa adrenaline-lidocaine vào vùng đó, trừ khi có chống chỉ định cụ thể. Việc mài được thực hiện cho đến khi chảy máu li ti. Thuốc mỡ kháng sinh được bôi vào vùng bị mài ngay sau khi máu ngừng chảy. Tẩy da chết sâu Tất cả bệnh nhân đều phải thực hiện điện tâm đồ và xét nghiệm công thức máu trước khi tiến hành thủ thuật. Bất kỳ bệnh tim nào cũng cần có những biện pháp phòng ngừa đặc biệt, và luôn luôn nên phối hợp chặt chẽ với bác sĩ tim mạch của bệnh nhân. Thuốc kháng herpes toàn thân dự phòng được chỉ định cho bệnh nhân có tiền sử nhiễm herpes simplex tái phát, bắt đầu một ngày trước khi làm thủ thuật và tiếp tục trong 10 ngày cho đến khi quá trình tái tạo biểu mô hoàn toàn đạt hiệu quả. Vẫn còn tranh cãi về việc có cần chuẩn bị da trước khi thực hiện lột da hóa học sâu hay không. Hình ảnh tiêu chuẩn và mẫu đơn đồng ý luôn được thu thập trước khi tiến hành thủ thuật. Quá trình lột da sâu toàn mặt cần được thực hiện dưới sự theo dõi tim phổi toàn diện và truyền dịch tĩnh mạch trong suốt quá trình. Gây mê tĩnh mạch hoặc gây tê vùng giúp giảm đau trong suốt quá trình thực hiện. Có thể cân nhắc kết hợp thuốc an thần đường uống như lorazepam, zolpiderm, alprazolam hoặc diazepam với thuốc giảm đau như tramadol. Trước khi lột da, cần làm sạch kỹ lưỡng lớp dầu trên da bằng gạc tẩm acetone không chứa dầu. Bước này rất quan trọng để dung dịch thẩm thấu đều vào da. Để thoa dung dịch tẩy da chết, người ta sử dụng tăm bông thủ công (tương tự như đối với phương pháp tẩy da chết bằng TCA). Việc thoa dung dịch phenol được thực hiện bằng tăm bông bán khô. Thông thường, da sẽ chuyển sang màu trắng ngà đến trắng xám (Hình 5.3). Tất cả các đơn vị mỹ phẩm"
-          },
-          {
-            "type": "image",
-            "file": "img_016.jpg",
-            "width": 408,
-            "height": 302,
-            "figureCode": "Hình tr.44",
-            "caption": "HÌNH 5.3 Việc bôi dung dịch phenol tạo ra màu trắng ngà đến trắng xám trên da.",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
+            "text": "Lột da trung bình với TCA 35% (hoặc phối hợp Jessner + TCA 35%) tác động tới trung bì nhú, hiệu quả trên sẹo Boxcar nông và sẹo mất sắc tố nhẹ."
           },
           {
             "type": "image",
             "file": "img_017.jpg",
             "width": 708,
             "height": 260,
-            "figureCode": "Hình tr.45",
-            "caption": "HÌNH 5.4 (a) Tipolisher là thiết bị phẫu thuật vô trùng được thiết kế ban đầu để làm sạch đầu dao đốt điện trong quá trình phẫu thuật. (b) Tipolisher được gắn vào một ống tiêm tiêu chuẩn 10 ml để thực hiện mài mòn da.",
+            "figureCode": "Hình 3.1",
+            "caption": "Kết quả cải thiện sẹo nông và bề mặt da sau liệu trình lột da hóa học.",
             "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-3-2",
+        "code": "3.2",
+        "title": "Kỹ thuật TCA CROSS (Chemical Reconstruction of Skin Scars)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Tiêu chuẩn vàng cho sẹo đáy nhọn Icepick và lỗ chân lông to"
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật CROSS sử dụng tăm gỗ đầu nhọn hoặc kim nhỏ chấm trực tiếp axit trichloroacetic nồng độ cao (70–100%) vào đáy từng nốt sẹo Icepick mà không làm tổn thương vùng da lành xung quanh."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phản ứng đông vón protein ngay lập tức tạo hiện tượng phủ sương trắng (frosting), kích thích tân tạo collagen từ đáy sẹo đẩy đầy lên sau 4–6 tuần."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Nồng độ / Hoạt chất",
+              "Độ sâu tác động",
+              "Chỉ định & Nguy cơ cần lưu ý"
+            ],
+            "rows": [
+              [
+                "Salicylic 20–30% / Glycolic 50–70%",
+                "Thượng bì (Nông)",
+                "Mụn ẩn + thâm + sẹo rất nông; an toàn trên mọi typ da"
+              ],
+              [
+                "TCA 35% toàn mặt",
+                "Trung bì nhú (Trung bình)",
+                "Sẹo Boxcar nông; nguy cơ PIH cao ở da Fitzpatrick IV–V"
+              ],
+              [
+                "TCA CROSS 70–100%",
+                "Khu trú sâu tới trung bì lưới",
+                "Sẹo Icepick, Boxcar hẹp; tránh chảy tràn gây loét rộng miệng sẹo"
+              ]
+            ]
           },
           {
             "type": "image",
             "file": "img_018.jpg",
             "width": 408,
             "height": 310,
-            "figureCode": "Hình tr.45",
-            "caption": "HÌNH 5.5 Quan sát thấy hiện tượng chảy máu sau khi mài da bằng Tipolisher.",
+            "figureCode": "Hình 3.2",
+            "caption": "Kỹ thuật chấm TCA CROSS nồng độ cao vào đáy sẹo Icepick gây hiện tượng phủ sương khu trú.",
             "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "được che phủ dần dần. Trong khi những người khác thực hiện mài mòn cơ học da vào ngày hôm sau [47,48,51], tôi thực hiện ngay sau khi thoa dung dịch lột da. Dụng cụ đánh bóng vô trùng hoặc giấy nhám mềm vô trùng (Hình 5.4) được sử dụng để mài mòn vùng da bị sẹo cho đến khi quan sát thấy chảy máu li ti. Việc bôi lại dung dịch lột da sẽ giúp cầm máu phần lớn vết thương. Mặt được che phủ bằng băng dính không thấm nước trong 24 giờ (Hình 5.5). Sau 24 giờ, tháo băng dính và làm sạch dịch tiết bằng nước muối sinh lý vô trùng. Có thể thực hiện lại việc bôi dung dịch lột da và dán lại băng dính lên các vùng sẹo, để băng dính thêm 4-6 giờ rồi bệnh nhân tự tháo ra. Mặt được phủ bột sát trùng bismuth subgallate trong 7 ngày (Hình 5.6). Vào ngày thứ 8, việc ngâm mình trong nước máy khi đứng dưới vòi hoa sen được thực hiện để làm mềm mặt nạ dạng bột và loại bỏ nó. Tình trạng đỏ da sẽ giảm dần trong vòng 2 tháng. Trong thời gian này, việc sử dụng mỹ phẩm có lớp nền màu xanh lá cây được khuyến khích để giúp bệnh nhân có thể tiếp tục các hoạt động thường nhật. Giai đoạn thứ ba của quá trình điều trị là lột da lại theo vùng, được thực hiện 6–8 tuần sau lần điều trị ban đầu [47–49,51]."
-          },
-          {
-            "type": "paragraph",
-            "text": "So sánh giữa phương pháp lột da bằng TCA và Phenol Có một nghiên cứu duy nhất so sánh kết quả của dung dịch gốc phenol với TCA 20% được thực hiện sau khi kích thích collagen qua da (PCI) trên sẹo mụn teo [42]. Trong khi lột sâu được thực hiện một lần, quy trình TCA– PCI được lặp lại trong bốn chu kỳ, và do đó liên quan đến thời gian hồi phục tích lũy dài hơn đáng kể. Mặc dù cả hai nhóm đều đạt được sự cải thiện tương tự về tổng thể, nhưng ở nhóm TCA–PCI, mức độ cải thiện cao hơn đã đạt được đối với sẹo lượn sóng."
-          },
-          {
-            "type": "image",
-            "file": "img_019.jpg",
-            "width": 508,
-            "height": 380,
-            "figureCode": "Hình tr.46",
-            "caption": "HÌNH 5.6 Khuôn mặt được che phủ bằng mặt nạ băng dính không thấm nước trong 24 giờ.",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Biến chứng Danh sách các biến chứng tiềm ẩn của lột da bằng hóa chất bao gồm thay đổi sắc tố, nhiễm trùng, mụn cám, phát ban dạng mụn trứng cá, sẹo và độc tính tim mạch [59]."
-          },
-          {
-            "type": "paragraph",
-            "text": "1. Thay đổi sắc tố: Tăng sắc tố phản ứng có thể xảy ra sau bất kỳ mức độ lột da hóa học nào. Thông thường, những người có làn da sáng màu có nguy cơ bị tăng sắc tố thấp hơn, nhưng yếu tố di truyền đóng vai trò quan trọng, và đôi khi bệnh nhân da sáng màu vẫn bị tăng sắc tố ngoài dự kiến. Việc chuẩn bị da bằng cách sử dụng hỗn hợp kem hydroquinone và tretinoin (công thức của Kligman) trước khi thực hiện các liệu trình lột da trung bình, và việc sử dụng sớm chế phẩm này sau khi lột da sâu, sẽ làm giảm tỷ lệ biến chứng này. Có thể tránh được các đường ranh giới nếu ranh giới của vùng lột da được che giấu dưới đường viền hàm và được làm mờ dần đến vùng da bình thường. Tình trạng giảm sắc tố sau khi lột da bằng phenol tỷ lệ thuận với độ sâu của quá trình lột da, lượng dung dịch được sử dụng, số giọt dầu Croton trong dung dịch, màu da tự nhiên và phản ứng của da với ánh nắng mặt trời sau khi lột da. Giảm sắc tố là một nhược điểm lớn khi thực hiện các phương pháp lột da trung bình và sâu tại một vị trí cụ thể. Các nốt ruồi trong da có thể bị tăng sắc tố sau khi lột da sâu. 2. Nhiễm trùng: Các biến chứng do vi khuẩn và nấm trong lột da bằng hóa chất rất hiếm gặp. Bệnh nhân có tiền sử nhiễm herpes simplex được điều trị dự phòng bằng acyclovir hoặc valacyclovir trong quá trình lột da trung bình và sâu cho đến khi đạt được sự tái tạo biểu mô hoàn toàn. Hội chứng sốc nhiễm độc đã được báo cáo sau khi lột da bằng hóa chất [60]. 3. Mụn cám/u nang biểu bì: Mụn cám hoặc u nang biểu bì xuất hiện ở tới 20% bệnh nhân sau khi lột da bằng hóa chất, thường là 8-16 tuần sau khi thực hiện thủ thuật. Phẫu thuật điện là một phương pháp đơn giản và hiệu quả để điều trị biến chứng sau lột da này. 4. Viêm da dạng mụn trứng cá: Phát ban dạng mụn trứng cá sau khi lột da bằng hóa chất không phải là hiếm và thường xuất hiện ngay sau khi quá trình tái tạo biểu mô diễn ra. Nguyên nhân của nó rất đa yếu tố và có liên quan đến việc làm trầm trọng thêm tình trạng mụn trứng cá đã có từ trước, hoặc do sự tiết quá nhiều dầu trên lớp da mới hình thành. Biến chứng này không phải là hiếm gặp khi điều trị các trường hợp da dầu, thường gặp ở bệnh nhân bị sẹo mụn. Sử dụng kháng sinh toàn thân ngắn hạn kết hợp với việc ngừng sử dụng bất kỳ chế phẩm chứa dầu nào thường mang lại kết quả khả quan. Nếu không hiệu quả, một liệu trình ngắn hạn isotretinoin đường uống thường sẽ cho kết quả tốt. 5. Sẹo: Sẹo vẫn là biến chứng đáng sợ nhất của phương pháp lột da hóa học. Các yếu tố gây ra sẹo vẫn chưa được hiểu rõ. Vị trí phổ biến nhất của sẹo là..."
-          },
-          {
-            "type": "paragraph",
-            "text": "Tình trạng này thường xuất hiện ở vùng mặt dưới, có thể do điều trị tích cực hơn ở khu vực này, hoặc do sự di chuyển mô nhiều hơn, hoặc do ăn uống và nói chuyện trong quá trình lành vết thương. Quá trình lành vết thương chậm và tình trạng đỏ dai dẳng là những dấu hiệu cảnh báo quan trọng về nguy cơ để lại sẹo. Nên sử dụng kháng sinh bôi ngoài da và các chế phẩm steroid mạnh ngay khi chẩn đoán được xác định. 6. Biến chứng tiềm ẩn quan trọng nhất chỉ có ở các loại peel da gốc phenol là độc tính đối với tim. Phenol có độc tính trực tiếp đối với cơ tim. Các nghiên cứu trên chuột cho thấy sự giảm co bóp cơ tim và hoạt động điện sau khi tiếp xúc toàn thân với phenol [61]. Vì liều gây tử vong dao động rộng rãi trong các nghiên cứu này nên có vẻ như độ nhạy cảm riêng của cơ tim đối với hóa chất này là có thật. Ở người, giới tính, tuổi tác, tiền sử bệnh tim hoặc nồng độ phenol trong máu không phải là yếu tố dự báo chính xác về khả năng dễ bị rối loạn nhịp tim. Rối loạn nhịp tim đã được ghi nhận ở tới 23% bệnh nhân khi thực hiện lột da toàn mặt trong vòng chưa đầy 30 phút. Quản lý bệnh nhân thích hợp làm giảm biến chứng này xuống dưới 7% [62]. Không có độc tính gan thận hoặc hệ thần kinh trung ương nào được báo cáo trong tài liệu khi lột da bằng hóa chất được thực hiện đúng cách."
-          },
-          {
-            "type": "paragraph",
-            "text": "Triển vọng và những phát triển trong tương lai Mặc dù phương pháp lột da hóa học đã mang lại hiệu quả cải thiện cao, nhưng sẹo mụn vẫn là một thách thức, đặc biệt là ở những người trẻ tuổi. Trong hầu hết các trường hợp, việc làm mịn da hoàn toàn là không thể, đặc biệt là ở những vùng da căng như trán và thái dương. Đây là một thông điệp quan trọng cần được truyền đạt rõ ràng cho bệnh nhân trước khi can thiệp để giúp họ có kỳ vọng phù hợp. Bệnh nhân cần được xem ảnh trước và sau điều trị và được hỏi về kỳ vọng của họ (Hình 5.7 và 5.8). Cần tránh mọi kỳ vọng quá mức. Việc cần lặp lại các buổi lột da, chỉ giới hạn ở những vùng da bị sẹo nặng nhất, cũng được thảo luận. Nhìn chung, kết quả tốt nhất đạt được ở bệnh nhân nữ lớn tuổi hơn là ở bệnh nhân nam trẻ tuổi (Hình 5.9 và 5.10). Sẹo teo đáp ứng tốt hơn so với sẹo rỗ và sẹo phì đại, trừ khi kết hợp với CROSS."
-          },
-          {
-            "type": "image",
-            "file": "img_020.jpg",
-            "width": 358,
-            "height": 464,
-            "figureCode": "Hình tr.47",
-            "caption": "HÌNH 5.7 Khuôn mặt được phủ bột sát trùng bismuth subgallate trong 7 ngày.",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
-            "type": "image",
-            "file": "img_021.jpg",
-            "width": 558,
-            "height": 402,
-            "figureCode": "Hình tr.48",
-            "caption": "HÌNH 5.8 Một phụ nữ 32 tuổi: (a) trước và (b) 4 tuần sau khi thực hiện lột da sâu (phương pháp Exoderm) kết hợp với mài da cơ học.",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
-            "type": "image",
-            "file": "img_022.jpg",
-            "width": 558,
-            "height": 428,
-            "figureCode": "Hình tr.48",
-            "caption": "HÌNH 5.9 Một phụ nữ 56 tuổi có làn da trắng: (a) trước và (b) 2 tuần sau khi thực hiện liệu trình lột da sâu kết hợp mài da.",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Kỹ thuật này được kết hợp. Quy trình càng sâu thì kết quả càng rõ rệt. Do đó, trong khi với phương pháp lột da bằng phenol chỉ cần một hoặc hai lần điều trị, bệnh nhân được điều trị bằng TCA dự kiến sẽ cần nhiều lần điều trị hơn. Vùng da không thuộc khuôn mặt là một thách thức đặc biệt. Vì quá trình chữa lành trên vùng da này kém hiệu quả hơn, chỉ những phương pháp điều trị nhẹ nhàng mới có thể được áp dụng. Việc lột da là có thể. Do đó, kết quả thường không được như ý. Theo tôi, những phát triển trong tương lai sẽ bao gồm sự kết hợp giữa phương pháp mài mòn hóa học da mặt với việc ứng dụng tại chỗ các công nghệ ánh sáng phân đoạn hoặc không xâm lấn. Mặc dù đầy hứa hẹn, nhưng bản thân các công nghệ này vẫn chưa mang lại kết quả tương đương với phương pháp lột da bằng hóa chất. Theo thời gian, sự kết hợp phù hợp sẽ được tìm ra. (a)(b)"
-          },
-          {
-            "type": "image",
-            "file": "img_023.jpg",
-            "width": 558,
-            "height": 405,
-            "figureCode": "Hình tr.49",
-            "caption": "HÌNH 5.10 Một phụ nữ 62 tuổi thuộc nhóm Fitzpatrick 4: (a) trước và (b) 4 tuần sau khi thực hiện lột da sâu kết hợp với mài da.",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "6 Tẩy tế bào chết vi điểm và tẩy tế bào chết da Annie Chiu, Deirdre Hooper và Katherine O. Brag"
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
           }
         ]
       },
       {
-        "id": "u3_s2",
-        "code": "3.2",
-        "title": "Lột Da Hóa học Bề mặt, Trung bình, Sâu & Kỹ thuật CROSS (Phần 2)",
+        "id": "sec-3-3",
+        "code": "3.3",
+        "title": "Phòng ngừa biến chứng khi chấm TCA CROSS",
         "blocks": [
           {
             "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Phương pháp mài da (Dermabrasion) và mài da vi điểm (Microdermabrasion) có thể được sử dụng riêng lẻ hoặc kết hợp với nhau để Cải thiện sẹo mụn. • Phương pháp tái tạo da bằng cơ học sử dụng dụng cụ mài mòn cầm tay để loại bỏ các lớp biểu bì, kích thích quá trình lành vết thương và tái tạo collagen nhằm cải thiện vẻ ngoài của sẹo mụn. • Mài da, một thủ thuật xâm lấn hơn và khó thực hiện hơn về mặt kỹ thuật, bao gồm việc loại bỏ lớp da xuống đến lớp hạ bì nhú và rất hiệu quả nhưng đi kèm với nguy cơ biến chứng cao hơn. • Phương pháp mài da vi điểm (Microdermabrasion), một kỹ thuật ít xâm lấn hơn, chỉ tác động đến việc mài mòn lớp biểu bì bề mặt và có thể cải thiện các vết sẹo nhẹ, đặc biệt khi kết hợp với việc truyền dung dịch đồng thời. Hầu hết bệnh nhân bị sẹo mụn sẽ cần nhiều lần điều trị kết hợp với các phương pháp khác như lột da hóa học và laser. Giới thiệu"
+            "text": "Kiểm soát lượng axit và khoảng cách giữa các buổi"
           },
           {
             "type": "paragraph",
-            "text": "Phương pháp làm mới bề mặt da bằng cơ học, bao gồm mài da (dermabrasion) và mài da vi điểm (microdermabrasion), sử dụng dụng cụ mài cầm tay để loại bỏ các lớp biểu bì. Quá trình tẩy tế bào chết vật lý làm tổn thương da, từ đó kích hoạt các giai đoạn chữa lành vết thương. Bằng cách mài mòn vùng da teo hoặc phì đại và gây ra viêm, tái tạo biểu mô, hình thành mô sợi và tái cấu trúc collagen, sự xuất hiện của sẹo mụn có thể được cải thiện. Mài da (dermabrasion), một thủ thuật xâm lấn hơn và khó thực hiện hơn về mặt kỹ thuật, bao gồm việc loại bỏ da xuống đến lớp hạ bì nhú. Mài da vi điểm (microdermabrasion), một kỹ thuật ít xâm lấn hơn, chỉ mài mòn lớp biểu bì nông. Mài da Lịch sử Sự quan tâm của con người đối với việc làm mới bề mặt da đã tồn tại hàng thế kỷ và tiếp tục trải qua cả những cải tiến mới mẻ và những thay đổi mang tính chu kỳ. Vào năm 1500 trước Công nguyên, các thầy thuốc Ai Cập cổ đại đã sử dụng giấy nhám để làm mờ sẹo và tắm sữa chua để làm mịn da khô, thô ráp [1–3]. Năm 1905, Tiến sĩ Kromayer, một bác sĩ da liễu người Đức, lần đầu tiên công bố một bài báo mô tả phương pháp sử dụng dụng cụ làm phẳng da để cải thiện vẻ ngoài của sẹo [4]. Ông mô tả việc xử lý trước da bằng thuốc gây tê cục bộ và “tuyết” carbon dioxide để tạo ra một bề mặt căng mịn hơn để thao tác. Ông đã sử dụng mũi khoan thép cầm tay xoay để làm mịn sẹo đậu mùa và các vết sẹo do chấn thương khác [4,5]. Kỹ thuật của ông đã được Tiến sĩ Iverson, một bác sĩ phẫu thuật thẩm mỹ người Mỹ, mở rộng vào năm 1947 khi ông báo cáo việc loại bỏ thành công hình xăm trên mặt do chấn thương bằng cách sử dụng giấy nhám thợ mộc quấn quanh một miếng gạc [6]. Năm 1948, Tiến sĩ McEvitt đã mô tả những cải thiện đáng kể"
-          },
-          {
-            "type": "image",
-            "file": "img_024.jpg",
-            "width": 606,
-            "height": 316,
-            "figureCode": "Hình tr.53",
-            "caption": "HÌNH 6.1 Các đầu mài da thường dùng. Từ trái sang phải: bàn chải dây, mũi mài kim cương, mũi mài kim cương hình nón. (Từ Harmon CB, Thiele JJ. Trong: Sẹo mụn. Tosti A, De Padova MP, Beer K, eds. London: Informa, 2009, với sự cho phép [44].) cải thiện vẻ ngoài ",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "text": "Tuyệt đối không để giọt TCA chảy lan ra thành sẹo vì sẽ làm sẹo Icepick biến thành sẹo Boxcar rộng hơn. Luôn gạt khô đầu tăm gỗ trên gạc trước khi chấm."
           },
           {
             "type": "paragraph",
-            "text": "Tuy nhiên, chính Tiến sĩ Kurtin, một bác sĩ da liễu ở Thành phố New York, là người đã cải tiến và hiện đại hóa đáng kể phương pháp mài da bắt đầu từ năm 1953 [8]. Tiến sĩ Kurtin và Noel Robbins đã cùng nhau sửa đổi một thiết bị nha khoa để sử dụng trong mài da [1,8]. Phương pháp của Tiến sĩ Kurtin bao gồm xử lý trước bằng ethyl chloride, một chất gây tê và làm cứng da, sau đó mài bằng bàn chải thép có động cơ [8]. Robbins sau đó đã tạo ra dụng cụ mài kim cương, một thiết bị vẫn được sử dụng cho đến ngày nay [1]. Hình 6.1 minh họa một số đầu mài da thường được sử dụng. Năm 1956, Tiến sĩ Burks, một bác sĩ da liễu người Mỹ khác, đã xuất bản cuốn sách Phẫu thuật Bàn chải Dây , trong đó ông mô tả kỹ thuật mới của mình về việc sử dụng bàn chải dây xoay để điều trị nhiều tình trạng bao gồm nếp nhăn, đốm nâu, mụn trứng cá dạng sẹo lồi và sẹo mụn [9] (Hình 6.2). Sau đó, vào năm 1957, ông đã xuất bản một nghiên cứu Counter-clockwise rotation Clockwise rotation"
+            "text": "Thực hiện lặp lại mỗi 4–6 tuần trong 3–5 lần; bắt buộc chống nắng nghiêm ngặt sau thủ thuật."
           },
           {
-            "type": "image",
-            "file": "img_025.jpg",
-            "width": 632,
-            "height": 476,
-            "figureCode": "Hình tr.53",
-            "caption": "HÌNH 6.2 Minh họa kỹ thuật mài da bằng bàn chải sắt. Dụng cụ được di chuyển theo các đường vuông góc với hướng quay của bàn chải sắt. Hình chèn phía trên bên phải: bàn chải sắt quay ngược chiều kim đồng hồ để có phương pháp mạnh mẽ hơn, và bàn chải sắt quay th",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sinh thiết nối tiếp cho thấy sự tái tạo biểu bì từ các cấu trúc phụ và mô liên kết được tái cấu trúc [10]. Sau đó, ông đã báo cáo về việc sử dụng mài da vi mô cho tổn thương do ánh nắng mặt trời [9,10]. Theo thời gian, các nghiên cứu đã tiếp tục điều tra việc sử dụng và loại chất làm lạnh, các ứng dụng của mài da từ điều trị sẹo đến điều trị hình xăm do chấn thương, dự phòng kháng virus ở bệnh nhân có tiền sử herpes môi, điều trị trước da bằng retinoid tại chỗ và thận trọng ở những bệnh nhân mới dùng isotretinoin đường uống [1]. Đến thời điểm này, mài da đã được sử dụng để giảm sự xuất hiện của sẹo thường đã đạt đến độ chín muồi sau 6-12 tháng hình thành sẹo. Tuy nhiên, vào năm 1988, Tiến sĩ Yarborough đã đề xuất mài da sẹo trong giai đoạn sớm sau chấn thương [11,12]. Bằng cách điều trị những vết sẹo còn non và vẫn đang phát triển bằng phương pháp mài da, ông nhận thấy rằng những vết sẹo về cơ bản có thể được xóa mờ hoàn toàn một cách rõ ràng [12]. Sinh lý bệnh Phương pháp mài da loại bỏ các lớp da cho đến khi thấy chảy máu li ti, cho thấy đã đi vào lớp hạ bì nhú. Bằng cách loại bỏ toàn bộ lớp biểu bì, một vết thương mới có độ dày một phần được tạo ra và được để lành theo phương pháp tự nhiên. Sự phát triển tế bào diễn ra từ đáy vết thương hướng lên trên và từ các mép vết thương bên vào trong, với các phần phụ của da là nguồn chính của các tế bào da tái tạo trong quá trình tái tạo biểu mô, do đó tầm quan trọng của việc mài không sâu hơn lớp hạ bì nhú. Bằng cách tạo ra vết thương và kích thích ba giai đoạn chữa lành vết thương (viêm, tăng sinh và tái tạo), da bị buộc phải tự làm mới, với mục tiêu cuối cùng là cải thiện kết cấu và màu sắc [3]. Trong giai đoạn viêm, tiểu cầu và các phân tử ma trận ngoại bào tạo thành cục máu đông, bằng cách giải phóng các chất hóa học thu hút bạch cầu trung tính đến vết thương [13]. Bạch cầu bám vào đáy vết thương và giải phóng các cytokine gây viêm và các yếu tố tăng trưởng tạo mạch, thu hút các tế bào tăng sinh như nguyên bào sợi và tế bào nội mô đến vị trí đó [13]. Ngoài ra, ở giai đoạn đầu của quá trình chữa lành, các tế bào sừng ở mép vết thương mất tính kết dính khi chúng được kích thích di chuyển trên đáy vết thương [13]. Sự tăng sinh của tế bào sừng được kích thích bởi sự giải phóng yếu tố tăng trưởng tế bào sừng và yếu tố tăng trưởng tế bào gan từ biểu bì và lớp hạ bì [13]. Trong giai đoạn tăng sinh, đại thực bào và nguyên bào sợi được hoạt hóa hội tụ để tạo ra mô hạt [13]. Sự hiện diện của đại thực bào và bạch cầu trung tính cũng đóng vai trò quan trọng trong việc chống nhiễm trùng tại vị trí vết thương [13]. Trong giai đoạn tái tạo cuối cùng, yếu tố tăng trưởng chuyển đổi β kích thích nguyên bào sợi trở thành nguyên bào sợi cơ [3,13]. Nguyên bào sợi cơ sản xuất nhiều collagen loại I và III hơn và trong vòng vài tuần đến vài tháng, mô hạt được chuyển đổi thành mô sẹo, tình trạng viêm giảm dần và các cấu trúc mạch máu có thể thoái hóa [13–15]. Trên cấp độ mô học, phương pháp mài da đã được chứng minh là làm tăng mật độ các bó collagen, tăng lượng collagen loại I và III, thúc đẩy sự sắp xếp collagen đều đặn song song với lớp biểu bì, đồng thời đồng nhất hóa và sắp xếp các sợi đàn hồi. Những thay đổi này là cơ sở cho kết cấu và độ săn chắc của da được cải thiện sau khi mài da [14,15]. Chỉ định Mặc dù phương pháp làm phẳng da bằng laser và lột da hóa học ngày càng phổ biến, mài da vẫn là phương pháp điều trị sẹo mụn hiệu quả nhất. Cả sẹo teo và sẹo phì đại đều có thể được mài da hiệu quả (Hình 6.3). Đối với sẹo teo, vết lõm và mô bình thường liền kề được mài mòn để làm phẳng và mịn da, tạo ra kết cấu đồng đều hơn [16]. Đối với sẹo phì đại, mô sẹo thừa được mài mòn và bề mặt phẳng được phục hồi. Sẹo mụn dạng rỗ và sẹo lõm hình hộp có nhiều khả năng cải thiện hơn với phương pháp mài da so với sẹo lõm dạng lượn sóng [3,14]. Sẹo lõm dạng lượn sóng dài, rộng, không rõ ràng và lượn sóng do mô sẹo kéo lớp hạ bì vào mô dưới da [3]. Sẹo lõm dạng lượn sóng có thể được điều trị tốt hơn bằng liệu pháp kết hợp như cắt bỏ mô dưới da hoặc cắt bỏ bằng dụng cụ bấm lỗ sau đó là mài da. Sẹo phẫu thuật hoặc do chấn thương, vết bỏng, hình xăm không đáp ứng với laser, chứng mũi to, nếp nhăn, khối u phụ lành tính, đốm nâu và tổn thương do ánh nắng cũng có thể được điều trị bằng phương pháp mài da [17]. Sẹo phẫu thuật nên được điều trị trong vòng 6-8 tuần sau ca phẫu thuật ban đầu, như Yarborough và các đồng nghiệp đã chỉ ra [11,12]. Nhiều nghiên cứu đã xác nhận điều này, đặc biệt là khi áp dụng cho việc điều trị sẹo phẫu thuật Mohs [18]. Một nghiên cứu mô hình sẹo chia đôi cho thấy kết quả tốt nhất khi sẹo phẫu thuật (a)(d) (b) (c) (e)"
-          },
-          {
-            "type": "image",
-            "file": "img_026.jpg",
-            "width": 558,
-            "height": 874,
-            "figureCode": "Hình tr.55",
-            "caption": "HÌNH 6.3 Mài da trị sẹo mụn (a–e). Sẹo mụn nặng ở một người đàn ông Mỹ gốc Phi trước khi mài da (a), ngay sau khi mài da (b) và 4 tuần sau khi mài da (c). Sẹo mụn mức độ trung bình đến nặng ở một phụ nữ da trắng trước khi mài da (d) và 12 tuần sau khi mài da (",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Điều thú vị là Emsen nhận thấy rằng việc điều trị bỏng bằng phương pháp mài da thủ công nên được thực hiện ngay sau khi bị bỏng và đã báo cáo kết quả ấn tượng sau khi mài da vùng mặt bị bỏng độ hai nông và bỏng một phần sâu ở trẻ em một ngày sau khi bị bỏng [20]. Do đó, thời điểm thực hiện mài da cho sẹo thay đổi tùy theo nguyên nhân - đối với sẹo phẫu thuật, điều trị sau 6-8 tuần sau phẫu thuật mang lại kết quả ấn tượng, còn đối với bỏng, càng sớm càng tốt."
-          },
-          {
-            "type": "paragraph",
-            "text": "Lựa chọn bệnh nhân và những cân nhắc trước phẫu thuật Trước khi thực hiện mài da, có thể áp dụng một số biện pháp để tối ưu hóa kết quả và đảm bảo an toàn cho bệnh nhân và người thực hiện. Trong buổi tư vấn ban đầu, bác sĩ cần giải thích rõ ràng các chi tiết."
-          },
-          {
-            "type": "paragraph",
-            "text": "Các yếu tố cần xem xét bao gồm cả quy trình cũng như mức độ chăm sóc vết thương sau phẫu thuật. Nếu bệnh nhân có tiền sử không tuân thủ điều trị, không đến khám đúng hẹn hoặc không có thói quen bảo vệ da khỏi ánh nắng mặt trời, không nên thực hiện phương pháp mài da. Không nên thực hiện mài da ở những bệnh nhân có tiền sử mắc bất kỳ bệnh nào sau đây: rối loạn sắc tố, hình thành sẹo lồi, rối loạn chảy máu, bệnh da Koebner đang hoạt động, bệnh trứng cá đỏ hoặc mụn trứng cá nặng đang hoạt động, hoặc sử dụng isotretinoin trong 6-12 tháng gần đây. Cần thận trọng khi xem xét mài da ở những bệnh nhân có tiền sử suy giảm miễn dịch hoặc bệnh mãn tính có thể dẫn đến nhiễm trùng vết thương hoặc làm chậm quá trình lành vết thương. Trong những trường hợp này, quyết định tiến hành phải được đưa ra dựa trên từng trường hợp cụ thể. Nếu có nhiễm trùng đang hoạt động hoặc vết thương hở ở vùng điều trị dự định, nên hoãn mài da. Việc điều trị lại vùng đã được mài da trước đó không nên được thực hiện sớm hơn 12 tháng sau lần điều trị trước đó [3,16]. Các bác sĩ có thể cân nhắc cho bệnh nhân sử dụng retinoid bôi ngoài da trong 2–3 tuần trước khi điều trị để kích thích quá trình thay thế tế bào sừng nhanh hơn. Nếu bệnh nhân có tiền sử herpes môi, có thể kê đơn thuốc kháng virus trong 2–3 ngày trước khi mài da để phòng ngừa tái phát. Bệnh nhân lo lắng có thể được hưởng lợi từ thuốc an thần đường uống hoặc tiêm bắp vào ngày thực hiện thủ thuật [3]. Thiết bị và kỹ thuật Mài da có thể được thực hiện bằng tay hoặc bằng máy. Mài da bằng tay, còn được gọi là mài da, sử dụng giấy nhám silicon carbide với độ nhám khác nhau để làm phẳng bề mặt da. Giấy có thể được mua tại cửa hàng phần cứng và khử trùng tại văn phòng, hoặc mua loại đã được khử trùng và niêm phong [21]. Một giải pháp thay thế rẻ tiền tương đương là miếng đệm cào đầu đốt điện—do sử dụng trong môi trường phòng mổ vô trùng, các miếng đệm cào được khử trùng và niêm phong [22,23]. Độ nhám bề mặt của miếng đệm cào nằm giữa độ nhám của giấy nhám 100 và 60 grit [22,23]. Tuy nhiên, không có sự khác biệt về kết quả hoặc khả năng đạt được độ sâu mô học lý tưởng khi sử dụng miếng đệm cào so với giấy nhám [21,24]. Giấy hoặc miếng đệm có thể được cầm trực tiếp trong tay bác sĩ hoặc quấn quanh ống tiêm hoặc miếng gạc để dễ sử dụng [23,25]. Giấy hoặc miếng đệm được làm ẩm bằng nước muối sinh lý trước khi áp dụng lên da. Giấy nhám có nhiều độ nhám khác nhau: loại mịn (#400), trung bình (#220–320) hoặc loại thô (#180) [16]. Giấy loại thô hơn được làm từ các hạt mài lớn hơn và phù hợp hơn cho các lần mài ban đầu trên da [16]. Giấy loại mịn hơn được làm từ các hạt mài nhỏ hơn và phù hợp hơn để làm mịn và làm mờ sau khi đã thực hiện các lần mài mạnh hơn [16]. Có nhiều lợi ích của việc mài da thủ công. Thứ nhất, kỹ thuật này được cho là mang lại sự pha trộn kết cấu tốt hơn, đặc biệt là xung quanh mắt và miệng [16,18,21]. Ngoài ra, không có hiện tượng bắn máu hoặc tạo ra các hạt dạng khí dung khi mài da thủ công. Các vùng nhạy cảm, chẳng hạn như mí mắt, viền môi và thùy tai, không thể bị mắc kẹt trong thiết bị như có thể xảy ra với các dụng cụ cơ giới [16,18,21]. Cuối cùng, thiết bị này không đắt tiền, dễ thiết lập và vận hành, và không cần bảo trì vì nó được vứt bỏ sau mỗi lần sử dụng [16,18]. Mặc dù việc mài da bằng tay đang được ưa chuộng trở lại, sự phát triển của phương pháp mài da bằng động cơ đã cách mạng hóa kỹ thuật này, cho phép làm mới bề mặt da trên diện tích lớn hơn nhanh hơn và ít tốn sức hơn. Quá trình này yêu cầu cả thiết bị có động cơ và đầu mài có thể gắn kèm. Các thiết bị chạy bằng điện phổ biến hơn là Bell Handengine (Bell International), AEV-12 hand engine (Ellis International) và Osada Surgical Handpiece (Osada, Inc.). Các đầu mài phổ biến nhất là đầu mài kim cương và bàn chải dây. Đầu mài là một hình trụ kim loại có chiều cao và chu vi khác nhau được phủ các mảnh kim cương cấp công nghiệp. Bàn chải dây là một hình trụ có các dây kim loại mỏng nhô ra theo chu vi, được đặt nghiêng theo cùng một hướng. Bàn chải được coi là phương pháp mạnh mẽ hơn, đạt được độ mài mòn sâu hơn với mỗi lần đi qua so với đầu mài. Tuy nhiên, vì lý do này, cần phải thận trọng khi sử dụng bàn chải dây để duy trì mức độ tổn thương thích hợp và nhất quán [3,16]. Vào ngày điều trị, bệnh nhân nên đến mà không trang điểm hoặc đeo trang sức ở vùng điều trị. Bệnh nhân nên nằm ngửa. Vùng điều trị cần được làm sạch, sau đó khử dầu bằng cồn để loại bỏ dầu, lớp trang điểm còn sót lại hoặc kem chống nắng trên da. Cả bệnh nhân và người thực hiện đều nên đeo kính bảo hộ mắt. Có thể gây tê bằng phương pháp phong bế thần kinh, tiêm tại chỗ, gây tê sưng tấy hoặc gây tê lạnh. Sau đó, da cần được khử trùng bằng chlorhexidine, lưu ý tránh tiếp xúc với mắt và tai. Cuối cùng, vùng điều trị có thể được che phủ bằng băng gạc."
-          },
-          {
-            "type": "paragraph",
-            "text": "Với kỹ thuật cơ giới hóa, việc xử lý trước khu vực bằng cách phun chất làm lạnh sẽ tạo ra một bề mặt cứng, đồng nhất để làm việc [3,26]. Để điều trị một vùng da, người thực hiện cần giữ căng da giữa hai ngón tay của bàn tay không thuận. Dụng cụ mài mòn, được cầm bằng tay thuận, cần được tiếp xúc với da và sau đó di chuyển theo đường thẳng qua lại hoặc theo chuyển động tròn nhỏ trên vùng điều trị. Nếu sử dụng dụng cụ mài kim cương có động cơ, đầu dụng cụ cần được di chuyển trên vùng điều trị vuông góc với hướng quay của đầu dụng cụ. Nếu sử dụng bàn chải dây, các sợi dây nhô ra ở một góc và đều hướng về cùng một hướng. Việc mài mòn ít mạnh hơn xảy ra khi hướng quay của đầu dụng cụ cùng chiều với góc nghiêng của các sợi dây. Việc mài mòn mạnh hơn xảy ra khi hướng quay của đầu dụng cụ ngược chiều với góc nghiêng của các sợi dây. Cũng giống như với dụng cụ mài kim cương, bàn chải cần được di chuyển trên da vuông góc với hướng quay của bàn chải. Với tất cả các dụng cụ mài mòn, vật liệu mài mòn chỉ nên được di chuyển trên một vùng da cho đến khi thấy chảy máu li ti, cho thấy đã đi vào lớp hạ bì nhú. Các vùng có chảy máu li ti không nên tiếp tục mài mòn để tránh làm mất các cấu trúc phụ và hình thành sẹo. Nếu thấy mảnh vụn xơ, điều này cho thấy có tổn thương ở lớp hạ bì lưới. Trong suốt quá trình thực hiện, máu và mảnh vụn phải được lau sạch liên tục khỏi da bằng khăn bông ướt để giữ cho vùng phẫu thuật sạch sẽ và dễ quan sát. Khi sử dụng giấy nhám, bất kỳ hạt silicon carbide còn sót lại trên da phải được làm sạch để ngăn ngừa hình thành hình xăm sắc tố. Khuôn mặt nên được điều trị theo từng tiểu khu thẩm mỹ, với vùng trung tâm khuôn mặt được điều trị cuối cùng [3]. Những lưu ý sau phẫu thuật Sau khi quá trình mài mòn hoàn tất, toàn bộ bề mặt nên được lau nhẹ nhàng bằng khăn bông. Sau đó, có thể dùng gạc tẩm lidocaine/epinephrine đắp lên da để giảm cảm giác châm chích sau phẫu thuật. Cần giữ chặt vết thương ở những vùng chảy máu nhiều trong ít nhất 10 phút. Sau đó, bôi thuốc mỡ gốc vaseline lên vùng điều trị và băng kín bằng băng bán thấm hoặc mặt nạ che toàn bộ khuôn mặt. Trong 2-3 ngày đầu, bệnh nhân nên đến phòng khám hàng ngày để thay băng. Việc này có thể khá đau và có thể cần gây tê cục bộ. Theo dõi sát sao tại phòng khám trong thời gian đầu là rất cần thiết để theo dõi nhiễm trùng, thay băng, thảo luận về chăm sóc vết thương và đánh giá tiến triển. Sau ngày thứ ba hoặc thứ tư sau phẫu thuật, bệnh nhân có thể bắt đầu chăm sóc vết thương hở tại nhà. Vùng bị thương nên được ngâm trong dung dịch axit axetic 0,25% từ bốn đến sáu lần mỗi ngày, đồng thời nhẹ nhàng làm sạch bằng tăm bông ẩm nếu cần. Dung dịch axit axetic được sử dụng vì cả đặc tính kháng khuẩn và làm sạch nhẹ nhàng mô hoại tử của nó. Sau mỗi lần ngâm, cần bôi lại thuốc mỡ và băng kín bằng gạc không gây bít tắc. Bệnh nhân cần được cảnh báo rằng tình trạng đỏ da và phù nề có thể rất rõ rệt trong vài giờ đến vài ngày đầu sau khi mài da; thuốc chống viêm không steroid và chườm đá có thể giúp giảm sưng và khó chịu. Khi quá trình lành vết thương bắt đầu, có thể xuất hiện ngứa và cần được điều trị bằng thuốc kháng histamine để ngăn ngừa gãi. Khoảng ngày thứ bảy sau phẫu thuật, quá trình tái tạo biểu mô gần như hoàn tất và có thể thay thế thuốc mỡ bằng kem dưỡng ẩm đặc có chỉ số chống nắng SPF30+. kem chống nắng hoặc kem chống nắng vật lý [3]. Bệnh nhân cần được thông báo rằng tình trạng đỏ da ở vùng điều trị có thể kéo dài từ 2 đến 4 tháng do quá trình tái tạo mô. Tình trạng đỏ da không cân đối hoặc sưng tấy, xơ cứng có thể là dấu hiệu của sự hình thành sẹo phì đại. Việc tránh tiếp xúc trực tiếp với ánh nắng mặt trời trong 3–6 tháng sau khi mài da là điều cần thiết [3]. Biến chứng Các biến chứng tiềm ẩn của mài da bao gồm nhiễm trùng, hình thành sẹo, rối loạn sắc tố, mụn trứng cá và hình thành mụn cám. Trong số này, mụn trứng cá và hình thành mụn cám là những biến chứng có khả năng xảy ra nhất nhưng cũng dễ điều trị nhất. Hình thành mụn cám là một biến chứng phổ biến của mài da và thường xảy ra 3-4 tuần sau khi thực hiện thủ thuật. Nặn mụn là một phương pháp điều trị dễ dàng và hiệu quả. Mụn trứng cá có thể được điều trị bằng các loại thuốc thích hợp nhưng nên tránh các phương pháp điều trị tại chỗ gây kích ứng hoặc tẩy tế bào chết cho đến khi quá trình tái tạo biểu mô hoàn toàn xảy ra [3]. Nhiễm trùng và hình thành sẹo là những biến chứng tiềm ẩn đáng lo ngại hơn. Theo dõi sát sao sau phẫu thuật cho phép phát hiện sớm và điều trị các tình trạng này. Các dấu hiệu nhiễm trùng bao gồm:"
-          },
-          {
-            "type": "paragraph",
-            "text": "Các triệu chứng bao gồm mủ, mùi hôi, loét và áp xe rõ rệt. Nếu nghi ngờ, nên bắt đầu điều trị kháng sinh theo kinh nghiệm và giảm liều thích hợp tùy thuộc vào độ nhạy cảm của vi khuẩn nếu thực hiện xét nghiệm nuôi cấy. Khi xuất hiện các dấu hiệu sớm nhất của sẹo, chẳng hạn như da cứng lại hoặc ban đỏ không cân xứng trong 2-3 tuần đầu, vùng da đó nên được điều trị bằng steroid bôi ngoài da cực mạnh. Nếu có ban đỏ dai dẳng hoặc cứng lại sau 2-4 tháng, điều này có thể báo hiệu sự hình thành sẹo phì đại hoặc sẹo lồi và cần điều trị ngay lập tức bằng tiêm triamcinolone nội tổn thương. Nếu nhận thấy tăng sắc tố, bệnh nhân có thể bắt đầu điều trị kết hợp bằng hydroquinone và retinoid bôi ngoài da ngay sau 3-4 tuần sau khi mài da và tiếp tục trong 4-8 tuần. Ở những bệnh nhân có loại da Fitzpatrick sẫm màu hơn, có thể xảy ra giảm sắc tố và có thể được điều trị bằng laser excimer 305 nm (Harmon). Điều này không nên nhầm lẫn với chứng giảm sắc tố giả, trong đó vùng da được điều trị trông sáng hơn vùng da liền kề không được điều trị, bị tổn thương do ánh nắng mặt trời. Một lần nữa, việc bảo vệ da khỏi ánh nắng mặt trời là vô cùng quan trọng để giảm thiểu tình trạng đổi màu lâu dài sau khi mài da. Có thể sử dụng lớp trang điểm che khuyết điểm cho bệnh nhân bị rối loạn sắc tố sau phẫu thuật kéo dài [3]. Kết quả Nếu một bác sĩ phẫu thuật da liễu được đào tạo bài bản thực hiện mài da trên bệnh nhân phù hợp, kết quả sẽ rất tốt. Mài da vẫn là tiêu chuẩn vàng trong điều trị sẹo mụn trên mặt. Tác động lâm sàng và mô học của mài da đã được chứng minh rõ ràng. Sinh thiết trước và sau khi mài da cho thấy sau khi mài da, mật độ bó collagen ở lớp hạ bì tăng lên và các bó collagen được sắp xếp song song với bề mặt da [3]. Các nghiên cứu bổ sung đã xác nhận rằng mài da dẫn đến sự lắng đọng collagen loại I và III tăng lên và sự đồng nhất hóa các sợi đàn hồi trong lớp hạ bì [15]. Phương pháp mài da đã được chứng minh là vượt trội hơn so với lột da bằng axit trichloroacetic (TCA) ở cấp độ mô bệnh học [15]. Mặc dù một số người cho rằng điều trị bằng laser phân đoạn an toàn hơn và gây ra ít ban đỏ hơn so với mài da, nhưng cả hai phương pháp đều được chứng minh là có hiệu quả tương đương trong điều trị sẹo sau phẫu thuật [27]. Các nghiên cứu đã chỉ ra rằng mài da bằng tay và mài da bằng máy có hiệu quả tương đương trong việc giảm sự xuất hiện của sẹo phẫu thuật, nhưng mài da bằng tay có thể tốt hơn ở những vùng nhạy cảm hơn, chẳng hạn như quanh mắt và miệng, và mài da bằng máy có thể tốt hơn cho các vùng bề mặt lớn hơn, chẳng hạn như toàn bộ khuôn mặt hoặc một chi [28,29]. Mài da là một thủ thuật khó về mặt kỹ thuật, có khả năng cho kết quả không tối ưu nếu thực hiện quá nông và để lại sẹo nếu thực hiện quá mạnh. Hiện nay, chủ yếu các bác sĩ da liễu và phẫu thuật thẩm mỹ thực hiện mài da. Các bác sĩ nên trải qua quá trình đào tạo chuyên sâu với người hướng dẫn có kinh nghiệm trước khi tự mình thực hiện kỹ thuật này vì kết quả rất khác nhau tùy thuộc vào kinh nghiệm và khả năng kỹ thuật của người thực hiện. Tẩy tế bào chết vi điểm Lý lịch Phương pháp mài da vi điểm là một phương pháp điều trị làm mới bề mặt da bề mặt được thực hiện phổ biến. Năm 2002, hơn một triệu bệnh nhân đã trải qua phương pháp mài da vi điểm tại Hoa Kỳ [30]. Mặc dù các phương pháp làm mới bề mặt da bằng liệu pháp laser ngày càng tăng và có sẵn, phương pháp mài da vi điểm vẫn là một thủ thuật thẩm mỹ phổ biến, với ước tính trung bình ít nhất 500.000 bệnh nhân được điều trị hàng năm [2]. So với mài da, liệu pháp laser xâm lấn và lột da hóa học sâu hơn, mài da vi điểm tương đối nhanh, rẻ, không xâm lấn và ít rủi ro, tất cả những điều này góp phần vào sự phổ biến bền vững của nó đối với bệnh nhân và nhà cung cấp. Năm 1985, công ty Molimed Engineering của Ý đã tạo ra thiết bị mài da vi điểm áp suất âm đầu tiên. Năm 1988, Monteleone đã mô tả việc sử dụng kỹ thuật mới này để điều trị sẹo trên khuôn mặt. Đến đầu những năm 1990, Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ đã cấp cho các thiết bị mài da vi điểm một trạng thái miễn trừ, dẫn đến sự gia tăng sản xuất và sử dụng thiết bị. Các thiết bị mài da vi điểm hiện nay thường được tìm thấy ở cả phòng khám bác sĩ và spa thẩm mỹ phi y tế, và mài da vi điểm vẫn là một trong những thủ thuật thẩm mỹ được thực hiện thường xuyên nhất ở Hoa Kỳ [30]. Sinh lý bệnh Phương pháp mài da vi điểm nhằm mục đích loại bỏ các lớp bề mặt của biểu bì. Quá trình điều trị bao gồm tẩy tế bào chết trực tiếp bằng dụng cụ mài mòn và hút các mảnh vụn bằng dụng cụ hút chân không. Về lý thuyết, tổn thương da nhẹ được gây ra bởi cả yếu tố mài mòn và hút trong quá trình điều trị [2,16]. Với cài đặt thiết bị phù hợp, lớp sừng, lớp hạt và một phần lớp gai có thể được bong tróc. Với mỗi lần thiết bị mài mòn di chuyển trên bề mặt da, khoảng 10–15 µm lớp biểu bì được loại bỏ [2]. Hai lần di chuyển sẽ loại bỏ lớp sừng, và bốn lần di chuyển sẽ xuyên qua và mài mòn một phần lớp hạt [2] . Phương pháp mài da vi điểm không được thiết kế cũng như không nhằm mục đích mài mòn toàn bộ lớp biểu bì, như trường hợp của phương pháp mài da. Tuy nhiên, cả hai phương pháp đều nhằm mục đích kích hoạt các giai đoạn chữa lành da để tạo ra một bề mặt da mịn màng, đều màu và đồng nhất hơn. Do tính chất nông của phương pháp mài da vi điểm, “vết thương” được tạo ra bởi quá trình điều trị mỏng và tương đối ít chảy máu, do đó phản ứng sửa chữa vết thương là tối thiểu so với phương pháp mài da [2]. Tác động sinh hóa và mô học của mài da vi điểm vẫn còn gây tranh cãi. Mặc dù các nghiên cứu đã liên tục chỉ ra những thay đổi tạm thời về mức độ sinh hóa và cấu trúc biểu bì sau khi mài da vi điểm, nhưng tính vĩnh viễn và độ sâu của những thay đổi này dường như bị hạn chế [31–37]. Trong những ngày ngay sau điều trị, lớp sừng trở nên đặc hơn với chức năng hàng rào được cải thiện [2,31]. Đây có thể là lý do tại sao bệnh nhân và bác sĩ lâm sàng nhận thấy làn da mịn màng và săn chắc hơn trong giai đoạn ngay sau điều trị. Tuy nhiên, những thay đổi này dường như chỉ kéo dài 1–2 tuần sau điều trị [30]. Karimipour và các đồng nghiệp cho rằng không có sự thay đổi nào về chức năng hàng rào biểu bì được chỉ ra bởi mức độ ổn định của acetyl-codenzyme A (CoA) carboxylase và β-Hydroxy β-methylglutaryl-CoA reductase trước và sau điều trị [32]. Các nghiên cứu của Tsai et al. và Shim et al. phân tích sinh thiết da tại các vị trí sau điều trị đã ghi nhận phù nề lớp hạ bì nông và tăng elastin, tương ứng [36,37]. Một số nhà nghiên cứu cho rằng điều này là do thành phần áp suất âm trong quá trình điều trị chứ không phải do thành phần mài mòn, nhưng điều này vẫn chưa được chứng minh. Những thay đổi về loại collagen, mật độ và hình thái sau khi mài da vi điểm cũng đã được báo cáo. Hernandez-Perez và Ibiett đã báo cáo sự gia tăng collagen dạng sợi ở lớp hạ bì, elastin và sự hình thành mạng lưới sau khi mài da vi điểm ở một nhóm bệnh nhân nhỏ [38]. Ngược lại, những người khác đã tìm thấy mức độ gia tăng các chất trung gian sản xuất và tái tạo collagen nhưng không có sự thay đổi về cấu trúc da sau khi điều trị [34,35]. Karimipour và các đồng nghiệp đã nghiên cứu những thay đổi sinh hóa do mài da vi điểm gây ra và nhận thấy rằng có sự gia tăng mức độ các yếu tố chữa lành vết thương bao gồm protein hoạt hóa 1 và yếu tố hạt nhân kappa B sau một lần điều trị mài da vi điểm [32,33]. Họ cũng báo cáo sự gia tăng mức độ metalloproteinase ma trận, chất trung gian tái tạo collagen và ma trận ngoại bào. Tuy nhiên, họ không tìm thấy sự gia tăng collagen loại I hoặc III [32,33]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Lựa chọn bệnh nhân và những cân nhắc trước phẫu thuật Phương pháp mài da vi điểm thường được sử dụng để điều trị các tình trạng sau: da khô hoặc thô ráp, nếp nhăn, tổn thương do ánh nắng mặt trời, tăng sắc tố và sẹo mụn [2,16,33,39]. Do tính chất mài mòn bề mặt của phương pháp này, sẹo mụn rất nông có nhiều khả năng được cải thiện bằng phương pháp mài da vi điểm hơn là sẹo lõm hoặc sẹo phì đại. Ngoài ra, bệnh nhân bị sẹo mụn đang cân nhắc điều trị bằng phương pháp mài da vi điểm nên được tư vấn về kết quả có thể thay đổi và khả năng cần nhiều lần điều trị cách nhau đều đặn [2]. Sẹo mụn có thể được điều trị tốt hơn bằng bất kỳ sự kết hợp nào giữa mài da vi điểm, lột da hóa học và điều trị bằng laser, hoặc bằng mài da vi điểm kết hợp với truyền dung dịch [2,16,40–43] (Hình 6.4 và 6.5). Bệnh nhân thuộc mọi loại Fitzpatrick đều có thể trải qua liệu pháp mài da vi điểm, vì nguy cơ tăng sắc tố sau điều trị thấp [2]. Tuy nhiên, cần thận trọng khi điều trị cho bệnh nhân thuộc loại Fitzpatrick IV–VI vì tình trạng tăng sắc tố có nhiều khả năng xảy ra hơn ở những bệnh nhân này [30]. Bệnh nhân bị nhiễm trùng da đang hoạt động tại vị trí điều trị tiềm năng, có tiền sử sẹo lồi, sử dụng isotretinoin trong vòng 6–12 tháng qua, có tiền sử rối loạn chảy máu, bệnh da Koebner đang hoạt động, bệnh trứng cá đỏ nặng hoặc mụn mủ đang hoạt động, hoặc có thói quen bảo vệ da khỏi ánh nắng mặt trời kém không nên trải qua liệu pháp mài da vi điểm [2]. Bệnh nhân có tiền sử herpes môi có thể được chỉ định dùng thuốc kháng virus dự phòng trong 2-3 ngày trước khi thực hiện mài da vi điểm. Bệnh nhân cần được khuyên sử dụng kem chống nắng một cách thận trọng trong suốt quá trình điều trị."
-          },
-          {
-            "type": "image",
-            "file": "img_027.jpg",
-            "width": 556,
-            "height": 355,
-            "figureCode": "Hình tr.60",
-            "caption": "HÌNH 6.4 Kết quả điều trị mài da vi điểm kết hợp truyền dung dịch. Sự cải thiện về tình trạng mụn và sẹo mụn sau nhiều lần điều trị bằng phương pháp mài da vi điểm và truyền dung dịch Dermalinfusion sử dụng thiết bị SilkPeel. (Ảnh do Envy Medical cung cấp.)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "image",
-            "file": "img_028.jpg",
-            "width": 558,
-            "height": 298,
-            "figureCode": "Hình tr.60",
-            "caption": "HÌNH 6.5 Kết quả điều trị mài da vi điểm kết hợp truyền dung dịch. Sự cải thiện về tình trạng mụn và sẹo mụn sau nhiều lần điều trị bằng phương pháp mài da vi điểm và truyền dung dịch Dermalinfusion sử dụng thiết bị SilkPeel. (Ảnh do Envy Medical cung cấp.)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "liệu trình điều trị và nên tránh bất kỳ liệu trình lột da hóa học, điều trị tẩy lông hoặc tiếp xúc trực tiếp với ánh nắng mặt trời lên vùng điều trị bắt đầu ít nhất 2 tuần trước khi thực hiện mài da vi điểm [2]. Thiết bị Thiết bị mài da vi điểm có hai chức năng thiết yếu: tạo áp lực âm và tẩy tế bào chết. Bộ phận tạo áp suất âm của thiết bị sẽ hút vùng da được điều trị vào bộ phận mài mòn, tạo sự tiếp xúc chặt chẽ giữa da và bộ phận mài mòn, đồng thời hút các hạt bụi bẩn và mảnh vụn da ra khỏi bề mặt da. Những chất này được đổ vào thùng chứa chất thải bên trong thiết bị. Có hai loại hạt mài chính được sử dụng: tinh thể mài hoặc miếng đệm có đầu kim cương. Các tinh thể được sử dụng phổ biến nhất là oxit nhôm, có kích thước 100 µm (Tan). Các hạt rất cứng và không tan này có các cạnh sắc nhọn đa diện, khiến chúng trở thành các tác nhân mài mòn hiệu quả (Tan). Các tinh thể được thổi qua da và sau đó được hút ngược trở lại vào thiết bị cùng với các mảnh vụn tế bào thông qua áp suất âm. Một số thiết bị như vậy là UltraPeel Crystal và UltraPeel II (Mattioli Engineering), MegaPeel Gold (DermaMed International) và ParisianPeel (Aesthetic Technologies). Tinh thể dạng dòng chảy và Áp suất âm có thể được điều chỉnh để thay đổi mức độ điều trị tích cực. Tốc độ chậm hơn và áp suất âm thấp hơn đều làm giảm mức độ mài mòn [2]. Các thiết bị không dùng tinh thể ngày càng phổ biến vì chúng khắc phục được các vấn đề liên quan đến việc sử dụng tinh thể rời, chẳng hạn như bụi bẩn còn sót lại và nguy cơ gây kích ứng mắt. Các miếng đệm đầu kim cương với độ nhám khác nhau có thể được gắn vào thiết bị để đạt được các mức độ mài mòn khác nhau, mặc dù vẫn chỉ là mài mòn bề mặt. Các đầu này thường có thể tái sử dụng sau mỗi lần sử dụng và được khử trùng. Các thiết bị không dùng tinh thể có thể tích hợp thêm bộ phận truyền dịch, trong đó các dung dịch thuốc được thoa lên vùng da đã được mài mòn. Các dung dịch này có thể nhắm đến các vấn đề như tăng sắc tố da (hydroquinone, axit kojic, decapeptide-12), bệnh trứng cá đỏ hoặc mụn trứng cá (erythromycin, axit salicylic), khô/thô ráp (glycerin, axit hyaluronic) hoặc tổn thương do ánh nắng mặt trời (vitamin C). Kỹ thuật này được gọi là truyền dịch qua da và một thiết bị như vậy là SilkPeel Dermalinfusion (Envy Medical). Một thiết bị khác, MegaPeel EX (DermaMed International) cho phép sử dụng cả phương pháp dùng tinh thể hoặc miếng đệm. Một số thiết bị kết hợp đã tích hợp siêu âm hoặc điốt phát quang vào quá trình điều trị [2]. Kỹ thuật Vào ngày điều trị, bệnh nhân nên đến mà không trang điểm hoặc đeo đồ trang sức trên vùng điều trị dự định. Vùng điều trị cần được làm sạch, sau đó tẩy dầu mỡ bằng cồn để loại bỏ dầu, lớp trang điểm còn sót lại hoặc kem chống nắng trên da. Cả bệnh nhân và người thực hiện đều nên đeo kính bảo hộ mắt, đặc biệt nếu đang sử dụng hệ thống tinh thể rời. Khi điều trị vùng mặt, bệnh nhân nên đeo băng đô hoặc mũ phẫu thuật để giữ tóc gọn gàng và cải thiện khả năng quan sát vùng điều trị. Không cần gây tê. Bệnh nhân nên nằm ngửa [2]. Trước khi bắt đầu, cần xác định cẩn thận các cài đặt của thiết bị. Đối với hệ thống tinh thể, tốc độ dòng chảy tinh thể cao hơn, áp suất chân không cao hơn và lực ấn xuống bằng tay mạnh hơn của thiết bị lên da sẽ làm tăng độ sâu mài mòn. Đối với thiết bị sử dụng miếng đệm kim cương, miếng đệm có độ nhám thô hơn và áp suất chân không cao hơn sẽ làm tăng độ sâu mài mòn. Đối với tất cả các thiết bị, số lần di chuyển trên một vùng cụ thể càng nhiều thì độ sâu mài mòn càng tăng. Nếu có sử dụng phương pháp truyền dung dịch, cần lựa chọn các dung dịch phù hợp. Hai giải pháp cho hai tình trạng khác nhau có thể được sử dụng với một giải pháp được áp dụng trong mỗi lần xử lý [2]. Để điều trị một vùng, da nên được căng giữa hai ngón tay của bàn tay không thuận của người thực hiện. Thiết bị, được giữ bằng tay thuận của người thực hiện, nên được tiếp xúc nhẹ nhàng với da và, sử dụng áp lực đều, di chuyển chậm rãi trên vùng điều trị song song với đường căng do căng da tạo ra. Điều quan trọng cần lưu ý là với các thiết bị có miếng đệm kim cương, quá trình tẩy tế bào chết sẽ không xảy ra trừ khi thiết bị đang di chuyển. Nên thực hiện hai lượt di chuyển hoàn chỉnh trên một vùng. Lượt di chuyển thứ hai nên di chuyển theo các đường vuông góc với lượt di chuyển đầu tiên. Các lượt di chuyển được thực hiện bắt đầu từ giữa và kết thúc ở bên ngoài. Không nên điều trị mí mắt và niêm mạc môi. Tình trạng đỏ nhẹ cho thấy vùng đó đã được điều trị đầy đủ. Nếu có đau (ngoài cảm giác khó chịu nhẹ), chảy máu, xuất huyết dưới da hoặc ban xuất huyết, thì việc điều trị quá mạnh [2]. Sau điều trị, bệnh nhân phải thực hiện bảo vệ da khỏi ánh nắng mặt trời một cách thận trọng trong ít nhất 2 tuần. Bệnh nhân có thể nhận thấy tình trạng khô da, đỏ da và ngứa ran kéo dài vài ngày sau điều trị. Thông thường, bệnh nhân sẽ trải qua một liệu trình mài da vi điểm mỗi 2-4 tuần trong sáu lần điều trị. Các liệu trình duy trì có thể được thực hiện với khoảng thời gian dài hơn. Đối với một số tình trạng nhất định, đặc biệt là sẹo mụn, có thể cần mười lăm lần điều trị trở lên để thấy được sự cải thiện [2,16,30]. Kết quả Nhìn chung, bệnh nhân rất hài lòng với kết quả của phương pháp mài da vi điểm và báo cáo về sự cải thiện kết cấu và màu sắc da sau một lần điều trị [30]. Tuy nhiên, cần nhiều lần điều trị để đạt được sự cải thiện lâm sàng rõ rệt hơn. Các nghiên cứu đã chỉ ra rằng bệnh nhân và người dân thường nhưng không phải các bác sĩ lâm sàng nhận thấy sự giảm các nếp nhăn sau tám lần điều trị mỗi tuần một lần [30]. Sự cải thiện về vẻ ngoài của làn da bị tổn thương do ánh nắng mặt trời (nám da do nắng, xỉn màu, nếp nhăn) và mụn trứng cá khi sử dụng phương pháp mài da vi điểm kết hợp với việc thoa dung dịch tại chỗ xảy ra sau ít nhất sáu lần điều trị mài da vi điểm trong hầu hết các báo cáo [2,30,39]. Phương pháp mài da vi điểm kết hợp với truyền dung dịch làm sáng da có thể cải thiện tình trạng tăng sắc tố sau viêm chỉ sau bốn lần điều trị [42] (Hình 6.6)."
-          },
-          {
-            "type": "image",
-            "file": "img_029.jpg",
-            "width": 558,
-            "height": 291,
-            "figureCode": "Hình tr.62",
-            "caption": "HÌNH 6.6 Kết quả điều trị mài da vi điểm kết hợp truyền dung dịch. Cải thiện tình trạng sẹo mụn và tăng sắc tố sau viêm sau nhiều lần điều trị bằng phương pháp mài da vi điểm và truyền dung dịch Dermalinfusion sử dụng thiết bị SilkPeel. (Ảnh do Envy Medical cu",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Để giảm sự xuất hiện của sẹo mụn, thường cần hơn sáu lần điều trị [2,30]. Tsai et al. Nghiên cứu cho thấy bệnh nhân cần trung bình chín lần điều trị khi sử dụng thiết bị tinh thể oxit nhôm để giảm sự xuất hiện của tất cả các loại sẹo trên mặt [36]. Tuy nhiên, để đạt được kết quả tốt đến xuất sắc, nghiên cứu cho thấy bệnh nhân bị sẹo mụn cần trung bình 15 lần điều trị và một số bệnh nhân cần tới 40 lần điều trị mới thấy kết quả [36]. Một nghiên cứu khác của El-Domyati và các đồng nghiệp đã điều tra tác động lâm sàng và mô học của phương pháp mài da vi điểm lên nám da, sẹo mụn và rạn da sau tám buổi điều trị [31]. Trong nhóm nám da, sự cải thiện từ nhẹ đến trung bình về rối loạn sắc tố được ghi nhận trên lâm sàng và giảm sắc tố cũng như sự phân bố đều đặn hơn của các thể sắc tố được ghi nhận về mặt mô học [31]. Trong nhóm sẹo mụn, bệnh nhân bị sẹo mụn đỏ nông cho thấy sự cải thiện lớn nhất so với bệnh nhân bị sẹo lăn, sẹo rỗ hoặc sẹo lõm [31]. Về mặt mô học, những bệnh nhân này có sự sắp xếp bó collagen đều đặn hơn và mật độ collagen tăng lên, nhưng không có sự thay đổi về mật độ hoặc sự sắp xếp sợi đàn hồi [31]. Trong nhóm rạn da, các tổn thương đỏ da đáp ứng tốt hơn các tổn thương giảm sắc tố; không có sự khác biệt đáng kể về mặt thống kê về độ dày biểu bì nhưng một lần nữa, những bệnh nhân này có sự sắp xếp bó collagen đều đặn hơn và mật độ collagen tăng lên [31]. Các phương pháp điều trị tái tạo bề mặt kết hợp, chẳng hạn như kết hợp mài da vi điểm với lột da hóa học, hoặc mài da vi điểm với liệu pháp laser, có thể mang lại kết quả tốt hơn [40–43]. Lee và các đồng nghiệp đã phát hiện ra rằng sự kết hợp giữa laser nhuộm xung 595 nm, laser alexandrite 755 nm và mài da vi điểm đã cải thiện độ thô ráp và sự đổi màu sẫm liên quan đến bệnh dày sừng nang lông [43]. Một nghiên cứu khác cho thấy cả phương pháp điều trị mài da vi điểm và điều trị bằng axit salicylic đều làm tăng collagen ở lớp hạ bì nhưng axit salicylic có hiệu quả hơn một chút [41]. Sự kết hợp giữa mài da vi điểm tiếp theo là lột da bằng axit retinoic 5% được phát hiện là cải thiện vẻ ngoài lâm sàng của làn da bị tổn thương do ánh nắng mặt trời tốt hơn so với chỉ mài da vi điểm đơn thuần và cả hai đều được dung nạp tốt và an toàn [40]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Surg. 1995;21:539–42."
+            "type": "callout",
+            "style": "warning",
+            "text": "Không thực hiện lột da TCA trung bình toàn mặt hoặc chấm TCA CROSS quá dày đặc trên bệnh nhân đang dùng isotretinoin liều cao mà chưa đánh giá kỹ nguy cơ sẹo xấu."
           }
         ]
       }
@@ -823,32 +347,113 @@ window.BOOK_CHAPTERS = [
   {
     "id": "4",
     "label": "Chương 4",
+    "shortLabel": "Ch.4",
     "title": "Mài Da Vi điểm (Microdermabrasion) & Mài Da (Dermabrasion)",
     "sections": [
       {
-        "id": "u4_s1",
+        "id": "sec-4-1",
         "code": "4.1",
-        "title": "Mài Da Vi điểm (Microdermabrasion) & Mài Da (Dermabrasion)",
+        "title": "Mài da vi điểm (Microdermabrasion)",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "Luân Đôn: Informa, 2009. 7 Tiêm filler trị sẹo mụn Karin Eshagh và Sabrina Fabi"
-          },
-          {
             "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Sự ra đời của các loại thuốc làm đầy đã mang đến nhiều phương pháp điều trị mới cho sẹo mụn teo. Đây có thể là một tình trạng gây căng thẳng về mặt tâm lý. • Các đặc tính của mỗi chất làm đầy (ví dụ: kích thước hạt, liên kết ngang, độ cứng của gel) cho phép chúng Phương pháp này có hiệu quả hơn đối với một số loại sẹo nhất định so với các loại sẹo khác. • Axit hyaluronic là chất làm đầy tạm thời được sử dụng phổ biến nhất để điều trị sẹo mụn và có thể được tiêm ngay dưới vết sẹo. • Canxi hydroxylapatite và axit poly-L-lactic là các chất làm đầy bán vĩnh viễn có tác dụng kích thích sinh học, làm tăng sản sinh collagen. Do đó, các chất làm đầy này có thể hữu ích cho các trường hợp teo da ở mức độ lớn hơn. • Polymethylmethacrylate (PMMA), còn được gọi là Bellall, là chất làm đầy da duy nhất trên thị trường được chấp thuận để điều trị sẹo mụn. Do sử dụng collagen từ bò, cần phải thực hiện xét nghiệm da trước khi tiêm. • Cấy ghép mỡ tự thân có thể hữu ích trong điều trị sẹo mụn nếu muốn làm đầy những vùng da bị mất mỡ đáng kể. các vùng thiếu thể tích trên khuôn mặt. Mụn trứng cá và tác động của sẹo"
+            "text": "Cơ chế bào mòn cơ học lớp sừng và giới hạn hiệu quả"
           },
           {
             "type": "paragraph",
-            "text": "Mụn trứng cá là một trong những bệnh viêm da phổ biến nhất, ảnh hưởng đến gần 80% nam và nữ thanh thiếu niên [1]. Thật không may, hầu hết các trường hợp đều dẫn đến sẹo tồn tại đến tuổi trưởng thành, gây ra căng thẳng tâm lý. Mặc dù trước đây đã sử dụng nhiều liệu pháp khác nhau, chẳng hạn như lột da hóa học hoặc lăn kim, sự ra đời của chất làm đầy đã mở ra một lĩnh vực mới trong việc tái tạo thể tích cho các vết sẹo mụn teo, tức là các vết sẹo dạng lượn sóng hoặc hình hộp. Nhiều nghiên cứu đã chứng minh rằng chất làm đầy dạng tiêm có hiệu quả trong điều trị sẹo teo, và một số nghiên cứu đã đánh giá kết quả lâu dài. Trong chương này, chúng ta sẽ tập trung vào các loại chất làm đầy da và kỹ thuật cấy ghép mỡ khác nhau được sử dụng để làm đầy các vết sẹo teo. Có một số biến số góp phần tạo nên các đặc tính độc đáo và hiệu quả lâm sàng của chất làm đầy, bao gồm kích thước hạt, mức độ axit hyaluronic (HA) trọng lượng phân tử cao so với HA trọng lượng phân tử thấp, nồng độ HA trên mỗi mL gel, HA liên kết chéo so với HA tự do, sự sắp xếp của HA, độ nhớt, độ kết dính của gel, lực ép đùn, độ cứng của gel (G′), hoặc các đặc tính lưu biến (độ chảy), được đo bằng năng lượng tích trữ bị trì hoãn khi đi qua ống tiêm và sau đó được phục hồi về trạng thái đàn hồi nhớt giãn nở. Bảng 7.1 liệt kê các đặc tính của các chất làm đầy HA, canxi hydroxylapatite (CaHA), axit poly-L-lactic (PLLA) và polymethylmethacrylate (PMMA) thường được sử dụng và được FDA (Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ) phê duyệt tại Hoa Kỳ. Các chất làm đầy da có thể được chia thành tạm thời (ví dụ: chất làm đầy HA), bán vĩnh viễn (kéo dài đến 2 năm) (ví dụ: CaHA và PLLA) và vĩnh viễn (kéo dài hơn 3 năm) (ví dụ: PMMA), và cũng có lựa chọn cấy ghép mỡ. Do sự khác biệt về cấu trúc khuôn mặt, độ dày da giữa các bệnh nhân và các đặc tính sinh hóa khác nhau của mỗi chất tiêm, một số chất làm đầy da nhất định sẽ phù hợp nhất với từng loại sẹo và vùng trên khuôn mặt."
+            "text": "Mài da vi điểm sử dụng tinh thể oxit nhôm hoặc đầu kim cương kết hợp lực hút chân không để loại bỏ lớp sừng bề mặt."
           },
           {
+            "type": "paragraph",
+            "text": "Phương pháp này hầu như không cần thời gian nghỉ dưỡng, giúp da sáng mịn và giảm thâm nhẹ nhưng không tác động tới trung bì nên không cải thiện được sẹo lõm thực sự."
+          },
+          {
+            "type": "image",
+            "file": "img_025.jpg",
+            "width": 632,
+            "height": 476,
+            "figureCode": "Hình 4.1",
+            "caption": "Thiết bị mài da vi điểm đầu kim cương tác động nông trên lớp thượng bì.",
+            "chapter": "4",
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-4-2",
+        "code": "4.2",
+        "title": "Mài da cổ điển (Dermabrasion)",
+        "blocks": [
+          {
             "type": "subheading",
-            "text": "TABLE 7.1"
+            "text": "Bào phẳng toàn bộ thượng bì và phần trên trung bì nhú"
+          },
+          {
+            "type": "paragraph",
+            "text": "Mài da cổ điển sử dụng đầu mài kim cương quay tốc độ cao hoặc bàn chải sắt để bào bỏ có kiểm soát toàn bộ thượng bì và một phần trung bì nhú đến mức xuất hiện các chấm chảy máu li ti (pinpoint bleeding)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đây là kỹ thuật rất hiệu quả cho sẹo Boxcar bờ sắc và sẹo hỗn hợp trên da sáng màu (Fitzpatrick I–II), đòi hỏi tay nghề bác sĩ cao để tránh mài quá sâu gây sẹo vĩnh viễn."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Tiêu chí",
+              "Microdermabrasion",
+              "Dermabrasion cổ điển"
+            ],
+            "rows": [
+              [
+                "Độ sâu tác động",
+                "Chỉ lớp sừng",
+                "Đến trung bì nhú / lưới nông"
+              ],
+              [
+                "Vô cảm & Nghỉ dưỡng",
+                "Không cần tê; 0–1 ngày đỏ nhẹ",
+                "Cần gây tê vùng/tiền mê; 7–14 ngày lành thương"
+              ],
+              [
+                "Hiệu quả trên sẹo lõm",
+                "Rất thấp (chỉ mờ thâm/mịn da)",
+                "Cao trên sẹo Boxcar bờ sắc, nhưng nguy cơ mất sắc tố ở da sẫm"
+              ]
+            ]
+          },
+          {
+            "type": "image",
+            "file": "img_026.jpg",
+            "width": 558,
+            "height": 874,
+            "figureCode": "Hình 4.2",
+            "caption": "Độ sâu mài da lâm sàng với dấu hiệu rỉ máu mao mạch nhú bì đồng đều.",
+            "chapter": "4",
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-4-3",
+        "code": "4.3",
+        "title": "Lý do laser phân đoạn thay thế dần mài da cổ điển",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "An toàn sinh học và kiểm soát độ sâu chính xác"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ngày nay, mài da cổ điển ít được thực hiện hơn do nguy cơ bắn giọt máu mang mầm bệnh (HIV, viêm gan B/C), thời gian nghỉ dưỡng dài và tỷ lệ rối loạn sắc tố cao ở người châu Á."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật mài tay khu trú (manual dermasanding) bằng giấy nhám y khoa tiệt trùng vẫn hữu ích khi phối hợp cục bộ trên bờ sẹo Boxcar."
+          },
+          {
+            "type": "callout",
+            "style": "pearl",
+            "text": "Khi xử lý bờ sẹo Boxcar cứng chắc, có thể mài vát nhẹ viền sẹo (shoulder) trước khi chiếu laser phân đoạn để làm mềm đường chuyển tiếp với da lành."
           }
         ]
       }
@@ -857,205 +462,113 @@ window.BOOK_CHAPTERS = [
   {
     "id": "5",
     "label": "Chương 5",
+    "shortLabel": "Ch.5",
     "title": "Chất làm đầy (Filler), Axit Hyaluronic, PRP & PLLA Trong Sẹo Mụn",
     "sections": [
       {
-        "id": "u5_s1",
+        "id": "sec-5-1",
         "code": "5.1",
-        "title": "Chất làm đầy (Filler), Axit Hyaluronic, PRP & PLLA Trong Sẹo Mụn",
+        "title": "Chất làm đầy Axit Hyaluronic (HA) cho sẹo lõm",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "20-mg/mL mixture of lowand highmolecular-weight HA, which allows for lidocaine in a physiologic buffer lidocaine in a physiologic buffer microporous with pores of 25–45 µm carboxymethylcellulose carrier gel, particles are not “sized” as they particles are not “sized” as they Juvederm Voluma XC (Allergan, Irvine, CA, USA) 17.5 mg/mL: Juvederm Vollure XC (Allergan, Aesthetics, Inc., Raleigh, NC), Irvine, CA, USA) 20 mg/mL: undergo Vycross tecnhology undergo Vycross tecnhology Radiesse-Microsphere (Merz hydroxylapatite 20–45 µm, microspheres of calcium in size, combined with water, and glycerin Depth Syringe and Needle Size supraperiosteal 25- or 26-gauge Subcutaneous plane, Commonly Used Indications Author Injection Filler Type Compound Approved Indications and Other Use in shallow-to-deep nasolabial fold contour deficiencies and other facial wrinkles such as HIV-related facial lipoatrophy. Lasts up to 25 months Commonly Used FDA-Approved HA, CaHA, PLLA, and PMMA Fillers in the United States water, consists of 367.5 mg of poly-L-lactic heavy molecular weight contributes to slow absorption. Sculptra comes as powder, and Irregular product shape of PLLA as well as once reconstituted with 5–9 mL of sterile acid per 5–9 mL 40–63 µm: particle size 140,000, in a suspension of sodium Sculptra Aesthetic (Galderma, Dallas, TX, USA) microspheres of PLLA carboxymethylcellulose and TABLE 7.1 (Continued) nonpyrogenic mannitol tiêm inch Ống 26G 1/2 0,8 cây mL, kim Dermis 28 G, 1/2 inch needle Dermis. A prior skin hypersensitivity to test is required to bovine collagen check for scars on the check in patients over 21 years Correction of nasolabial folds and moderatetamponade in cases of complicated retinal to-severe, atrophic, distensible facial acne USA) 10 mL vial containing 8.5 mL purified silicone oil without preservatives Indicated for use as a prolonged retinal old. Lasts up to 5 years detachment microspheres. suspended in a water-based collagen, 92.6% buffered, isotonic water, Injectable bovine collagen (sourced from 0.3% lidocaine hydrochloride, 2.7% phosphate buffer, 0.9% sodium chloride carrier gel composed of 3.5% bovine calves) with non-resorbable PMMA Silikon 1000 (Alcon, Fort Worth, TX, Bellafill (SUNEVA, San Diego, CA, USA) PMMA microspheres 30–50 µm in diameter w/w: weight/weight. Chất làm đầy tạm thời Collagen Trong lịch sử, một số chất làm đầy da được các chuyên gia sử dụng trước đây được biết đến là chất làm đầy collagen có nguồn gốc từ người hoặc bò. Zyderm là một chất làm đầy collagen có nguồn gốc từ bò. Nó được tiêm bằng kim cỡ 30 đến 32 vào lớp hạ bì nhú nông, do đó nó hoạt động tốt đối với các nếp nhăn nông. Zyderm không được các chuyên gia tiêm ưa chuộng vì tác dụng ngắn (3-5 tháng) và yêu cầu thử nghiệm da trước khi sử dụng. Cosmoderm và Cosmoplast được làm từ collagen có nguồn gốc từ tế bào gốc của người. Chúng là những chất làm đầy da duy nhất được FDA phê duyệt có chứa collagen người; tuy nhiên, chúng đã được loại bỏ bất kỳ yếu tố quyết định kháng nguyên nào để không cần thử nghiệm da. Thật không may, các triệu chứng giống như viêm da dị ứng đã được ghi nhận ở tới 4% bệnh nhân được điều trị bằng chất làm đầy collagen có nguồn gốc từ người, và không nên tiêm các chất làm đầy này nếu bệnh nhân đã từng bị phản ứng dị ứng với lidocaine trong quá khứ. Trong khi Cosmoderm được tiêm vào lớp hạ bì nhú nông, Cosmoplast được tiêm vào lớp hạ bì lưới giữa đến sâu. Ngoài ra, Cosmoderm được pha loãng với nước muối và cần điều chỉnh quá mức [2]. Do đó, trong khi Cosmoplast có hiệu quả tốt đối với các nếp nhăn trên khuôn mặt và viền môi, Cosmoderm có thể được sử dụng phủ lên trên để điều trị các nếp nhăn còn lại. Hiện nay, hầu hết các bác sĩ thẩm mỹ không sử dụng các loại chất làm đầy này, và không có nghiên cứu nào khuyến cáo sử dụng chúng để điều trị sẹo mụn. Axit Hyaluronic Chất làm đầy HA là chất làm đầy tạm thời được cấu tạo từ polysaccharid glycosaminoglycan. Chúng thường được sử dụng để tăng thể tích cho khuôn mặt lão hóa [3]. HA tổng hợp không có nguồn gốc từ động vật là HA tiêm được sử dụng phổ biến nhất và được tạo ra từ quá trình lên men của vi khuẩn (Streptococcus) . Sau khi được tinh chế, các chuỗi polymer được liên kết chéo để ổn định. Chính quy trình liên kết chéo này, và sự biến đổi của nó cả về tỷ lệ phần trăm và kỹ thuật, quyết định tính chất đơn pha hoặc hai pha của chất tiêm thu được. Khi HA và các polymer liên kết chéo được tổng hợp bằng cách trộn trong một bước duy nhất, chúng là chất làm đầy đơn pha đơn mật độ, chẳng hạn như Juvederm Ultra XC, Juvederm Ultra Plus XC, Juvederm Volbella XC, Juvederm Vollure XC và Juvederm Voluma XC. Nếu thêm HA có mật độ khác nhau sau bước ban đầu, chất làm đầy được coi là đa mật độ, chẳng hạn như Belotero. Các loại gel hai pha được \"phân loại\" bằng một quy trình trong đó HA liên kết chéo được đẩy qua một lưới lọc có kích thước đặc biệt và được chia thành các mảnh nhỏ. Các mảnh nhỏ tạo nên Prevelle Silk và Restylane Silk, các mảnh cỡ trung bình tạo nên Restylane, và các mảnh lớn hơn tạo nên Restylane Lyft. Các hạt này được phân tán trong HA không liên kết chéo, đóng vai trò như chất bôi trơn. Các loại gel HA có cùng nồng độ HA nhưng khác nhau về mức độ chất liên kết chéo được thêm vào, sau đó được lọc qua một lưới để tạo ra gel có hạt nhỏ hơn, tạo nên Restylane Refyne và gel có hạt lớn hơn tạo nên Restylane Defyne. Sự khác biệt đáng kể nhất giữa các chất làm đầy dạng tiêm trong nhóm này là kích thước của các hạt. Đa số các loại gel HA được chấp thuận để điều trị các nếp nhăn và nếp gấp trên khuôn mặt từ mức độ trung bình đến nặng, chẳng hạn như nếp gấp mũi má, trong khi một số loại có chỉ định làm đầy môi và điều chỉnh tình trạng mất thể tích vùng giữa mặt từ mức độ trung bình đến nặng. Gel HA thường được sử dụng cho nhiều chỉ định trên khuôn mặt, bao gồm vùng thái dương và hõm dưới mắt, mất thể tích đường viền hàm và cằm, đường nét mũi, cũng như sẹo mụn (Hình 7.1 và 7.2). Mặc dù chúng được xác định là chất làm đầy tạm thời, việc tiêm chất làm đầy HA vào các lớp sâu của lớp hạ bì đã được chứng minh là kích thích các nguyên bào sợi sản xuất collagen, và điều này có thể dẫn đến lợi ích lâu dài với rất ít hoặc không có tác dụng phụ [4]. Điều thú vị là, ngay cả khi các phân tử HA riêng lẻ bị phân hủy theo thời gian, các phân tử còn lại vẫn có thể liên kết với nhiều nước hơn và do đó duy trì thể tích ban đầu của chất làm đầy cho đến khi phân tử cuối cùng bị phân hủy [2]. Trong một nghiên cứu, một phụ nữ 39 tuổi với tổng cộng 58 vết sẹo, bao gồm các loại sẹo lượn sóng, sẹo hình hộp, sẹo hình mũi nhọn và sẹo teo rộng, đã được điều trị bằng 1,05 mL HA ller, Juvederm Voluma (20 mg/ mL, Allergan Australia, Sydney, New South Wales, Australia). Một kim tiêm 31-gauge trên ống tiêm insulin được đặt ở góc 90° vào lớp hạ bì sâu hơn của mỗi vết sẹo. Khoảng 0,02–0,04 mL sản phẩm được tiêm bằng kỹ thuật “tháp” lắng đọng ngược dần dần khi kim được rút ra để tiêm nhiều sản phẩm hơn gần bề mặt da, tạo thành một cột sản phẩm hình kim tự tháp bên dưới. (a)(b)"
-          },
-          {
-            "type": "image",
-            "file": "img_030.jpg",
-            "width": 640,
-            "height": 492,
-            "figureCode": "Hình tr.70",
-            "caption": "HÌNH 7.1 (a) Hình ảnh bên trái và (b) hình ảnh bên phải của bệnh nhân trước (trên) và sau (dưới) khi kết hợp liệu pháp carbon dioxide phân đoạn với Belotero để cải thiện sẹo lõm hình hộp. (Ảnh do Sabrina Fabi cung cấp).",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "type": "subheading",
+            "text": "Nâng đỡ tức thì sẹo Rolling và sẹo teo mất thể tích"
           },
           {
             "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
-            "type": "image",
-            "file": "img_031.jpg",
-            "width": 646,
-            "height": 272,
-            "figureCode": "Hình tr.70",
-            "caption": "HÌNH 7.2 (a) Trước và (b) sau khi điều trị bằng chất làm đầy gốc HA. (Ảnh do Gabriella Fabbrocini cung cấp).",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "text": "Filler HA liên kết chéo mức độ nhẹ–trung bình được tiêm vào lớp trung bì sâu hoặc ngay dưới đáy sẹo (thường ngay sau khi cắt đáy sẹo) để nâng đỡ bề mặt da và ngăn các dải xơ tái dính."
           },
           {
             "type": "paragraph",
-            "text": "da. Quá trình này được lặp lại sau 2 tuần. Một tháng sau điều trị, số lượng sẹo teo của bệnh nhân đã giảm xuống còn 10, tức là giảm gần 83% số lượng sẹo teo. Trong một nghiên cứu khác, các tác giả đã điều trị tổng cộng 5 bệnh nhân trong nghiên cứu của họ (tuổi từ 19 đến 40), với trung bình 48,8 sẹo teo trước khi điều trị. Sau hai lần điều trị trong một tháng, số lượng sẹo đã giảm 68% xuống còn 15,4 sẹo. Thể tích chất làm đầy trung bình cần thiết để chỉnh sửa sẹo là 1,144 mL trong lần điều trị đầu tiên và 0,525 mL trong lần điều trị thứ hai [5]. Nghiên cứu này đã chứng minh rằng Juvederm Voluma là một công cụ an toàn và hiệu quả để chỉnh sửa tạm thời các sẹo teo do mụn trứng cá. Trong một bài đánh giá của Fife [6], chất làm đầy HA được ưu tiên tiêm trực tiếp dưới các vết sẹo mụn, chẳng hạn như sẹo lõm, trong khi các chất làm đầy tạo thể tích như PLLA hoặc CaHA, sẽ được thảo luận sau trong chương này, tốt hơn để giải quyết tình trạng teo mô sâu làm nổi bật các vết sẹo mụn. Chất làm đầy HA liên kết chéo có thể được tiêm bằng phương pháp đan chéo hoặc tiêm sâu dưới vết sẹo. Các loại sẹo mụn đáp ứng tốt nhất với chất làm đầy HA là các vết sẹo rộng, lõm, có thể giãn nở và mềm. Nếu có tình trạng xơ hóa đáng kể dưới các vết sẹo mụn, chất làm đầy HA nên được tiêm cẩn thận để tránh sự lắng đọng không đều của chất làm đầy, dẫn đến sự xuất hiện không đều của các nốt sần và có thể đẩy vật liệu làm đầy vào mô lân cận [6]. Chất làm đầy bán vĩnh viễn Canxi hydroxylapatit CaHA là một loại cấy ghép mặt màu trắng sữa bao gồm hai thành phần: (1) chất mang dạng gel nước chứa nước, glycerin và natri carboxymethylcellulose, và (2) chất nền. Sau khi chất mang tan hết, chất nền, bao gồm các vi cầu CaHA, sẽ tạo nên sự tăng thể tích. CaHA gốm không xốp và CaHA xốp lớn (có cấu trúc lỗ xốp được tổ chức cao với kích thước lỗ xốp từ 10 đến 500 µm) cho phép tích hợp xương. Xi măng CaHA không gốm được sử dụng rộng rãi trong phẫu thuật tái tạo để sửa chữa các khuyết tật xương vì CaHA là một loại gốm sinh học không gây dị ứng (trơ) giống hệt với thành phần khoáng chất chính được tìm thấy trong xương và răng. Cấy ghép mặt CaHA (Radiesse và Radiesse +) có cấu trúc vi xốp, với kích thước hạt từ 20–45 µm và kích thước lỗ xốp chỉ từ 2–5 µm, quá nhỏ để thúc đẩy sự phát triển mạch máu và hình thành xương. Cho đến nay, chưa có trường hợp nào được ghi nhận về sự hình thành xương khi CaHA được tiêm vào mô dưới da, cũng như khi tiêm dọc theo màng xương. CaHA đã được phát hiện về mặt mô học là có tác dụng thúc đẩy quá trình tân tạo collagen ở lớp hạ bì sâu và lớp dưới da từ 16 đến 78 tuần sau khi tiêm [7,8]. CaHA được chấp thuận để điều chỉnh các nếp nhăn và nếp gấp trên khuôn mặt từ mức độ trung bình đến nặng, chẳng hạn như nếp gấp mũi má [9] nhưng thường được sử dụng cho nhiều chỉ định trên khuôn mặt, bao gồm thái dương, mất thể tích vùng giữa mặt, đường viền hàm và nâng cằm. Nâng môi là một chống chỉ định, vì có xu hướng được công nhận là chất làm đầy CaHA dễ dàng di chuyển dọc theo cơ vòng môi và có xu hướng hình thành u hạt niêm mạc cao hơn. Trong một nghiên cứu của Goldberg et al. [10], 10 bệnh nhân (tuổi từ 18 đến 60), với ít nhất một vết sẹo mụn hình chén, đã được điều trị bằng CaHA (Radiesse; Merz, Raleigh, NC, Hoa Kỳ). Sử dụng kim 27-gauge, chất làm đầy da được tiêm vào lớp trung bì đến lớp sâu của vết sẹo mụn. Tổng lượng chất làm đầy được sử dụng dao động từ 0,1 đến 0,3 mL mỗi lần điều trị và kết quả được đánh giá 12 tháng sau khi tiêm bởi một bác sĩ không điều trị. Các tác giả đã sử dụng ống tiêm 0,8 cc và thêm 0,1–0,2 cc lidocaine để pha loãng sản phẩm. Sáu bệnh nhân được đánh giá là có sự cải thiện 50%–75% về hình dạng sẹo, ba bệnh nhân cho thấy sự cải thiện >75% và một bệnh nhân cho thấy sự cải thiện từ 25% đến 50% ở các vết sẹo hình chén [10]. Do bản chất kích thích sinh học tổng thể và thời gian tác dụng lâu dài của sản phẩm, Radiesse có thể được coi là một lựa chọn hiệu quả để điều trị một số vết sẹo mụn [11]. Axit Poly-L-Lactic PLLA là một polyme tổng hợp tương thích sinh học và có thể phân hủy sinh học của axit lactic. Ban đầu, nó được FDA phê duyệt vào năm 2004 để điều trị chứng teo mỡ do virus gây suy giảm miễn dịch ở người (HIV), tuy nhiên, sau đó vào năm 2009, nó được phê duyệt dưới tên Sculptra Aesthetic (Galderma, Dallas, TX, USA) để điều trị các vấn đề thẩm mỹ như sự thiếu hụt đường nét nếp gấp mũi má từ nông đến sâu và các nếp nhăn khác trên khuôn mặt. PLLA được sản xuất thông qua quá trình lên men dextrose ngô và được điều chế dưới dạng PLLA ưa mỡ dạng vi hạt với kích thước hạt trung bình từ 4–63 µm. Mỗi lọ thủy tinh chứa 367,5 mg PLLA trong hỗn dịch natri carboxymethylcellulose và mannitol không gây sốt. Việc pha loãng với 7–8 cc nước kháng khuẩn và 1 cc lidocaine 1% có hoặc không có epinephrine 1:100.000 luôn được thực hiện ít nhất 2 giờ trước khi tiêm, nhưng lý tưởng nhất là nên thực hiện qua đêm [2,12,13]. Về mặt kỹ thuật, nhà sản xuất khuyến nghị sử dụng nước vô trùng để pha chế Tuy nhiên, phần lớn các bác sĩ sử dụng chất bảo quản (nước kháng khuẩn) vì chất bảo quản giúp quá trình tiêm ít gây đau đớn hơn cho bệnh nhân. Các nghiên cứu đã chứng minh một quá trình phản ứng trong da sau khi tiêm PLLA dẫn đến tăng collagen và độ dày lớp hạ bì kéo dài tới 2-3 năm [14], và do đó đặc trưng cho PLLA như một chất làm đầy kích thích sinh học. Không giống như các chất làm đầy khác, PLLA không có tác dụng tức thì vì nó phụ thuộc vào sự hình thành collagen của chính cơ thể bắt đầu từ 4 đến 6 tuần sau khi tiêm [15]. Các vùng tối ưu để tiêm PLLA bao gồm nếp gấp mũi má, má trong và ngoài, và thái dương. Chất này được tiêm vào lớp dưới da ở nếp gấp mũi má, má trong và ngoài, cũng như trên màng xương ở hố thái dương, hố hình lê và dọc theo xương gò má [2]. Có thể sử dụng kim 25 hoặc 26 gauge với chiều dài khác nhau [16]. Vì teo mô sâu thường làm nổi bật sự xuất hiện của sẹo mụn, nên Sculptra hoặc Radiesse có thể được tiêm lan tỏa vào các vùng bị teo, tương tự như kỹ thuật được sử dụng để điều chỉnh chứng teo mỡ liên quan đến HIV [6]. Một số vùng nhất định như môi, cổ, Vùng quanh mắt và mu bàn tay không nên được điều trị bằng PLLA vì có tỷ lệ tác dụng phụ cao hơn, chẳng hạn như các nốt sần dưới da nhỏ <5 mm [17]. Các lần điều trị liên tiếp nên cách nhau ít nhất 4 tuần để tránh điều chỉnh quá mức. Sau buổi điều trị, bệnh nhân được khuyên nên tuân theo quy tắc “5-5-5”: xoa bóp vùng được điều trị trong “5” phút, “5” lần mỗi ngày và trong “5” ngày. PLLA được đề xuất là có lợi cho việc điều trị sẹo mụn vì PLLA kích thích sản xuất collagen ở những vùng bị teo trước đó, và hành động luồn chỉ/tạo đường hầm trong quá trình tiêm được cho là làm suy yếu sẹo [18] (Hình 7.3 đến 7.5). Trong nghiên cứu nhãn mở của Beer [18], 16 cá nhân (với độ tuổi trung bình là 42,7 ± 10,7 năm) với trung bình 10–16 vết sẹo lõm hoặc sẹo rỗ đã được điều trị hàng tháng bằng PLLA trong tổng cộng bảy buổi điều trị cách nhau 1 tháng. Trong lần điều trị ban đầu, thể tích tiêm trung bình là 0,725 mL cho toàn bộ quá trình điều trị, và sau đó là 0,45 mL mỗi lần điều trị cho mỗi trong sáu buổi theo dõi hàng tháng. Trước mỗi buổi tiêm, PLLA được pha loãng với 4 mL nước vô trùng và 1 mL lidocaine 1% với epinephrine 1:100.000 và để yên trong 2–48 giờ trước buổi điều trị. Trong quá trình tiêm, kim được đưa vào lớp hạ bì sâu bên dưới phần lõm của vết sẹo và PLLA được tiêm cho đến khi bề mặt vết sẹo đạt đến mức độ của vùng da xung quanh. Ngay sau thủ thuật, việc xoa bóp mạnh được thực hiện để ngăn ngừa các nốt sần dưới da, và các đối tượng được khuyên nên tuân theo quy tắc “5-5-5”. Sau tháng đầu tiên, số lượng tổn thương giảm trung bình 20,5%, đạt mức tối đa 46,4% khi được đánh giá vào ngày thăm khám cho buổi điều trị thứ bảy [18]. Do đó, các tác giả cho rằng việc giảm kích thước sẹo mụn có thể đạt đến mức ổn định sau sáu lần điều trị. Tuy nhiên, sự hài lòng của bệnh nhân tăng lên sau mỗi buổi điều trị (p = 0,0899). Mặc dù nghiên cứu này chỉ theo dõi bệnh nhân trong 6 tháng sau lần điều trị đầu tiên, sản phẩm có thể tiếp tục kích thích sản xuất collagen trong nhiều tháng nữa. Do đó, hạn chế của nghiên cứu này là không có nhánh theo dõi dài hạn để chứng minh kết quả lâu dài hơn. Trong nghiên cứu này, các vết sẹo có độ sâu tối đa là 3 mm và chiều rộng ít nhất bằng chiều sâu của chúng. Các tác giả không khuyến nghị sử dụng PLLA cho các vết sẹo rỗ nhỏ (1–2 mm), vì những vết sẹo này có thể được điều trị tốt hơn bằng axit trichloracetic 95%. (a)(b)"
-          },
-          {
-            "type": "image",
-            "file": "img_032.jpg",
-            "width": 608,
-            "height": 282,
-            "figureCode": "Hình tr.72",
-            "caption": "HÌNH 7.3 Sẹo mụn (a) trước và (b) sau khi điều trị bằng Sculptra. (Từ Lowe NJ. J Eur Acad Dermatol Venereol.) Tháng 5 năm 2006;20 (Phụ lục 1):2–6, với sự cho phép [17].)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "text": "Kỹ thuật tiêm vi điểm (microdroplet) giúp làm đầy đều mà không gây hiện tượng vón cục hay ánh xanh Tyndall."
           },
           {
             "type": "image",
             "file": "img_033.jpg",
             "width": 608,
             "height": 246,
-            "figureCode": "Hình tr.72",
-            "caption": "HÌNH 7.4 Sẹo teo (a) trước và (b) sau khi điều trị bằng Sculptra. (Từ Lowe NJ. J Eur Acad Dermatol Venereol. 2006 tháng 5; 20(Suppl 1):2–6, với sự cho phép [17].)",
+            "figureCode": "Hình 5.1",
+            "caption": "Tiêm chất làm đầy HA nâng đỡ vùng sẹo lõm mất thể tích sau mụn.",
             "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-5-2",
+        "code": "5.2",
+        "title": "Chất kích thích sinh học (PLLA, CaHA) và Huyết tương giàu tiểu cầu (PRP)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Tái tạo collagen nội sinh dài hạn"
           },
           {
             "type": "paragraph",
-            "text": "(a)(b) (b) (c) (Một)."
+            "text": "Poly-L-lactic acid (PLLA) và Calcium hydroxylapatite (CaHA) pha loãng (hyperdilute) kích thích nguyên bào sợi sản sinh collagen typ I mới trong nhiều tháng, đặc biệt phù hợp cho vùng má sẹo Rolling lan rộng kèm teo mô mỡ."
+          },
+          {
+            "type": "paragraph",
+            "text": "PRP tự thân chứa các yếu tố tăng trưởng (PDGF, TGF-beta, VEGF) thường được phối hợp cùng lăn kim hoặc laser CO2 phân đoạn để rút ngắn thời gian đỏ da và tăng hiệu quả tái tạo."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Vật liệu",
+              "Cơ chế tác động",
+              "Loại sẹo & Lưu ý kỹ thuật"
+            ],
+            "rows": [
+              [
+                "HA liên kết chéo mềm",
+                "Làm đầy cơ học tức thì + giữ ẩm",
+                "Sẹo Rolling, Boxcar đáy rộng; tránh tiêm quá nông gây hiệu ứng Tyndall"
+              ],
+              [
+                "PLLA / CaHA pha loãng",
+                "Kích thích tân sinh collagen kéo dài 12–24 tháng",
+                "Sẹo teo lan tỏa vùng má; cần xoa bóp sau tiêm (PLLA) tránh u hạt"
+              ],
+              [
+                "PRP tự thân",
+                "Cung cấp yếu tố tăng trưởng, giảm viêm sau thủ thuật",
+                "Phối hợp lăn kim/laser, không hiệu quả cao nếu tiêm đơn độc"
+              ]
+            ]
           },
           {
             "type": "image",
             "file": "img_034.jpg",
             "width": 820,
             "height": 362,
-            "figureCode": "Hình tr.73",
-            "caption": "HÌNH 7.5 (a) Hình bên trái, (b) hình bên phải và (c) hình trung tâm của bệnh nhân trước (trên) và sau (dưới) khi sử dụng hai lọ PLLA và một tia CO2/vbeam phân đoạn để điều trị sẹo. (Ảnh do Sabrina Fabi cung cấp).",
+            "figureCode": "Hình 5.2",
+            "caption": "Phối hợp huyết tương giàu tiểu cầu (PRP) và chất kích thích sinh học trong điều trị sẹo.",
             "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Trong một nghiên cứu trường hợp, một phụ nữ da trắng 60 tuổi đến khám với các vết sẹo mụn sâu ở lớp hạ bì từ mức độ trung bình đến nặng, có độ lõm từ 1 đến 3 mm và chứng loạn dưỡng mỡ ở nếp gấp mũi má, trước đó đã được điều trị bằng nhiều phương pháp khác nhau, chẳng hạn như tái tạo bề mặt da bằng laser carbon dioxide, một số lần điều trị mài da và lột da bằng axit trichloroacetic, nhưng chỉ cải thiện rất ít. Bệnh nhân được điều trị bằng PLLA mỗi 4 tuần, tổng cộng bảy lần điều trị. PLLA được pha loãng với 4–7 cc nước kháng khuẩn và lidocaine 1% đồng thời 24 giờ trước khi thực hiện thủ thuật. Đối với các vùng da mỏng hơn quanh mắt, lượng nước kháng khuẩn được sử dụng nhiều hơn để tăng độ pha loãng của PLLA (6–8 cc) và giảm nguy cơ hình thành nốt sần. Đối với các vết sẹo mụn sâu riêng lẻ, độ pha loãng PLLA thấp hơn được sử dụng (tổng cộng 5 cc) với kim nhỏ hơn, cỡ nửa inch (26-gauge) để đưa sản phẩm vào ngay dưới da. Các mũi tiêm được thực hiện ngay bên dưới vết sẹo, tuy nhiên, các mũi tiêm sẽ sâu hơn một chút nếu có nhiều vết sẹo. Các tác giả không ghi chú lượng thuốc tiêm cho mỗi vết sẹo, tuy nhiên, họ cho biết lượng thuốc được dựa trên đánh giá của bác sĩ tại mỗi lần khám dựa trên hình ảnh chụp. Bệnh nhân nhận thấy vết sẹo mụn được cải thiện trong vòng 6 tháng sau lần điều trị cuối cùng và được điều trị bổ sung 14 tháng sau lần tiêm cuối cùng. Bệnh nhân chỉ báo cáo các tác dụng phụ nhẹ như sưng trong 24– 72 giờ và bầm tím tại các vị trí điều trị kéo dài không quá 7 ngày [16] (xem Hình 7.6). PLLA đã được chứng minh là có hiệu quả trong việc thay thế thể tích da trong các vết sẹo teo hình hộp, như đã được chứng minh trong một nghiên cứu trường hợp của Sadove [19]. Trong nghiên cứu trường hợp này, hai phụ nữ (21 và 45 tuổi) bị teo da nghiêm trọng, sẹo loạn dưỡng và sẹo hình hộp do mụn trứng cá nặng đã trải qua ba liệu trình điều trị bằng PLLA tiêm mỗi 6 tuần. Tại mỗi liệu trình điều trị, PLLA được pha loãng với 5 mL nước vô trùng và để yên trong 24 giờ. Vùng da cần điều trị trên má được làm sạch trước. Vùng da được sát khuẩn bằng cồn, sau đó gây tê bằng lidocaine-epinephrine 1%, tiêm bằng kim 30-gauge. Kim 23- gauge, dài 2 inch được sử dụng để tiêm PLLA vào lớp hạ bì sâu, cho phép tiêm được kiểm soát tốt hơn nhờ kích thước kim lớn hơn. Khoảng 2 mL PLLA được tiêm vào mỗi vùng má, tổng cộng 4 mL cho mỗi lần điều trị. Đối với mỗi bên má, 1 mL được tiêm dưới các vết sẹo cụ thể cho đến khi lớp da ở vùng điều trị được nâng lên ngang bằng với vùng da lân cận, và 1 mL được phân tán trong da tại ranh giới giữa mô hạ bì và mô dưới da bằng kỹ thuật tiêm từng lớp với chuyển động chủ động của kim để ngăn ngừa sự tích tụ PLLA dưới da. Tác giả không thực hiện bất kỳ động tác xoa bóp nào sau khi tiêm và khuyến cáo bệnh nhân không nên làm như vậy tại nhà vì kỹ thuật tiêm đã được thiết kế để đảm bảo sự phân bố đều chất liệu. Không có tác dụng phụ liên quan đến sản phẩm như nốt sần hoặc mụn nhỏ nào được ghi nhận trong lần đánh giá theo dõi 3 năm đối với người 21 tuổi và lần đánh giá theo dõi 6 năm đối với người 45 tuổi. Tác giả đã sử dụng ảnh chụp và khám thực thể để xác định sự cải thiện về đường nét và màu sắc của các vùng được điều trị và nhận thấy rằng kết quả được coi là xuất sắc trong lần theo dõi 1 năm đối với người 21 tuổi và lần theo dõi 4 năm đối với người phụ nữ 45 tuổi, với ít bóng mờ rõ ràng hơn trên da [19]. (a) (b)"
-          },
-          {
-            "type": "image",
-            "file": "img_035.jpg",
-            "width": 508,
-            "height": 466,
-            "figureCode": "Hình tr.74",
-            "caption": "Hình minh họa trang 74 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Chất làm đầy vĩnh viễn Polymethylmethacrylate Trong giai đoạn phát triển ban đầu của chất làm đầy PMMA, các nhà khoa học phát hiện ra rằng kích thước vi cầu nhỏ hơn dẫn đến phản ứng viêm do vật thể lạ với sự hình thành tế bào khổng lồ. Việc tạo ra các vi cầu lớn hơn, 30–50 µm, đã làm giảm đáng kể tỷ lệ hình thành u hạt xuống dưới 0,01%, và do đó dẫn đến sự phát triển của Artell, được đổi tên thành Bellall (Suneva Medical, San Diego, CA, USA) vào năm 2014 [13]. Artell bao gồm 20% vi cầu PMMA không hấp thụ được treo trong 80% dung dịch chủ yếu là collagen bò biến tính, và đã được FDA phê duyệt để điều chỉnh các nếp nhăn khóe miệng. Sau khi sản phẩm được đổi tên thành Bellall vào năm 2014, nó đã được FDA phê duyệt để điều trị sẹo mụn trứng cá trên mặt từ mức độ trung bình đến nặng, teo, có thể giãn nở ở má ở bệnh nhân trên 21 tuổi. Bellall là chất làm đầy da duy nhất trên thị trường được phê duyệt để điều trị sẹo mụn trứng cá. Các nghiên cứu đã chỉ ra tỷ lệ mắc chứng mẫn cảm với collagen bò là 3%, do đó, cần phải thực hiện xét nghiệm da trước khi tiêm [15,20]. Trong khi collagen bò tạo ra thể tích bên dưới các vết sẹo mụn lõm, các vi cầu PMMA tạo ra một ma trận kích thích sản xuất collagen xung quanh các vi cầu, dẫn đến sự hỗ trợ lâu dài bằng mô liên kết tự thân. Vì các vi cầu quá lớn để bị thực bào bởi đại thực bào, chúng tồn tại vĩnh viễn và do đó, Bellall được coi là một chất làm đầy không thể đảo ngược. Ngoài ra, kích thước lớn của vi cầu khiến chất làm đầy này không phù hợp với các vùng mỏng như môi và vùng quanh mắt [13]. Trong một thử nghiệm lâm sàng đa trung tâm, tiến hành theo phương pháp ngẫu nhiên, có đối chứng giả dược, mù đôi, các đối tượng trên 18 tuổi (tuổi trung bình: 44,6 tuổi) được tuyển chọn nếu họ có sẹo mụn teo, đàn hồi từ mức độ trung bình đến nặng ở vùng má. Trong nghiên cứu, 147 đối tượng (57 nam và 90 nữ) có sẹo lõm, đàn hồi dạng lượn sóng đã được điều trị. Sẹo mụn dạng rỗ, dạng hình hộp hoặc dạng dính không được tính là sẹo có thể điều trị, nhưng có thể xuất hiện trong vùng điều trị. Trước khi tham gia nghiên cứu, các đối tượng phải được kiểm tra da để kiểm tra độ nhạy cảm với collagen bò nhằm xác nhận đủ điều kiện tham gia thử nghiệm. Số lượng sẹo được điều trị trung bình bằng Bellall là 8,9, với thể tích tiêm ban đầu trung bình là 0,11 mL mỗi sẹo và 0,93 mL mỗi đối tượng. Khoảng 82,5% bệnh nhân được tiêm bổ sung, với thể tích tiêm trung bình là 0,10 mL mỗi sẹo và 0,69 mL mỗi đối tượng khoảng 4 tuần sau lần tiêm ban đầu. Mục tiêu chính được dựa trên một nghiên cứu mù đôi."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sự cải thiện được định nghĩa là sự cải thiện hai điểm của ít nhất 50% vết sẹo được điều trị dựa trên Thang đánh giá sẹo mụn bốn điểm. Điểm cuối chính đã đạt được ở 64,4% đối tượng sử dụng Bellall (p = 0,0005). Các đối tượng được theo dõi trong 12 tháng sau phiên điều trị ban đầu và dựa trên đánh giá từ Thang đánh giá cải thiện thẩm mỹ toàn cầu của đối tượng, hơn 77% đối tượng sử dụng Bellall cho rằng diện mạo của họ đã được cải thiện so với ban đầu [21]. Bellall được đóng gói sẵn trong ống tiêm dùng một lần vô trùng 0,8 mL với kim 26 gauge và nên được tiêm vào lớp hạ bì sâu hoặc ranh giới giữa lớp hạ bì/dưới da. Có thể tiêm bổ sung một hoặc hai mũi sớm nhất là 2 tuần sau lần tiêm đầu tiên. Tính an toàn của việc tiêm hơn 3,5 mL mỗi vị trí chưa được xác định [22]. Silicone Dạng silicon tinh khiết, không pha tạp được sử dụng ngày nay được gọi là Silikon 1000 (Alcon Laboratories, Fort Worth, TX, USA). Silikon 1000 được FDA chấp thuận cho điều trị bong võng mạc, nhưng nó đã được sử dụng ngoài chỉ định cho chứng teo mỡ liên quan đến HIV. Trong quá khứ, đã có những biến chứng khó lường với việc tiêm silicon do sử dụng quá liều hoặc bị nhiễm dầu khoáng. Tuy nhiên, hiện nay nó được cung cấp dưới dạng lọ 10 mL chứa 8,5 mL dầu silicon tinh khiết không chất bảo quản, làm giảm khả năng gây ra phản ứng u hạt khi tiêm đúng lượng. Để ngăn ngừa nguy cơ di chuyển của sản phẩm, vật liệu được tiêm dưới dạng một vài giọt siêu nhỏ 0,01 cc dưới mỗi vết sẹo riêng lẻ, cách nhau 4-6 tuần, và bệnh nhân thường cần hai đến ba lần điều trị [2]. Khi sản phẩm được tiêm vào lớp hạ bì dưới dạng các giọt siêu nhỏ 0,01 cc, sự hình thành mô liên kết có kiểm soát trong khu vực dẫn đến sự tăng cường mô mềm. Một trong những chỉ định tiêm silicone lỏng vô trùng, tinh khiết, đạt tiêu chuẩn y tế là để che giấu các vết sẹo mụn nông. Để tiêm một lượng nhỏ silicone vào vùng mong muốn, ống tiêm insulin U-100 3/10 cc của Becton Dickinson (Franklin Lakes, NJ, USA) với kim tiêm Micro- Fine IV dài 0,5 inch (12,7 mm) cỡ 28 gauge được ép chặt sẽ tốt hơn các ống tiêm tiêu chuẩn khác [23]. Các giọt nhỏ có thể được đặt cách nhau 2 đến 5 mm trong mỗi lần điều trị. Thể tích điều trị nên được giới hạn ở mức 0,5 mL đối với các vùng bề mặt nhỏ, chẳng hạn như nếp gấp mũi má. Ngoài ra, không nên điều trị tiếp theo sớm hơn 1 tháng sau điều trị để cho phép phản ứng mô xơ xung quanh các giọt silicone nhỏ. Ban đỏ hoặc phù nề sau tiêm là tác dụng phụ thường gặp và thường tự khỏi trong vòng vài ngày. Một tác dụng phụ khác của việc tiêm silicon vào lớp hạ bì là phản ứng viêm đối với silicon có thể dẫn đến tăng sắc tố sau viêm hoặc giãn mao mạch. Cấy ghép mỡ tự thân Mô mỡ Bắt đầu từ đầu những năm 1900, phương pháp cấy ghép mỡ tự thân để chỉnh sửa nếp nhăn trên khuôn mặt đã cho thấy một số lợi ích; tuy nhiên, hiệu quả lâu dài không thể dự đoán được và thay đổi [24,25]. Theo Peer [26], trọng lượng mỡ giảm 45% sau 1 năm, điều này chứng tỏ tầm quan trọng của việc cung cấp máu trong vùng mô nhận [26]. Ngay sau đó, với sự ra đời của phương pháp hút mỡ vào khoảng những năm 1970, nhiều trường hợp cấy ghép mỡ đã được thực hiện để cải thiện thẩm mỹ các đặc điểm trên khuôn mặt. Mỡ có thể được lấy từ mô mỡ của các bộ phận khác nhau trên cơ thể trong quá trình hút mỡ bằng cách sử dụng ống thông nhỏ đầu tù, sau đó được tách ra khỏi phần còn lại của mô. Người ta khuyến cáo nên tiêm quá mức 30%–50% khi tiêm vào mặt vì sẽ có một lượng mỡ bị hấp thụ dự kiến [27]. Ngoài ra, một số tác giả khuyến cáo nên tiêm mỡ trực tiếp vào cơ để tăng cường mạch máu [2]. Phản ứng viêm xảy ra sau đó tạo ra mô xơ, điều này đã được thấy trong các mẫu sinh thiết và có thể giải thích quá trình phục hồi thể tích [27]. Do sẹo quá mức trong trường hợp mụn trứng cá nặng, dẫn đến da bị kéo xuống và mất thể tích vùng giữa mặt, cấy ghép mỡ có thể giúp bù đắp những vùng mất thể tích đáng kể trên khuôn mặt. Do đó, vai trò của cấy ghép mỡ trong điều trị sẹo mụn là tăng thể tích sâu hơn, cho phép bác sĩ tập trung vào thành phần nông hơn của sẹo mụn [28]. Phần kết luận Tóm lại, có thể sử dụng nhiều loại chất làm đầy khác nhau với mức độ thành công khác nhau đối với các loại sẹo mụn khác nhau (Bảng 7.1). Trong khi một số chất làm đầy, chẳng hạn như chất làm đầy HA, có thể được tiêm trực tiếp ngay dưới mỗi vết sẹo mụn, thì các chất làm đầy tạo thể tích khác như PLLA hoặc CaHA phải được tiêm rộng rãi hơn để giải quyết tình trạng teo da lan rộng. Vì bệnh nhân bị sẹo mụn thường có các loại sẹo khác nhau, nên họ có thể được hưởng lợi từ việc sử dụng nhiều loại chất làm đầy khác nhau. Cho đến nay, chỉ có một chất làm đầy được FDA phê duyệt để điều trị sẹo mụn mức độ trung bình ở má, đó là Bellall. Khi các bác sĩ trở nên quen thuộc hơn với việc sử dụng các chất làm đầy khác để điều trị sẹo mụn, các nghiên cứu trong tương lai có thể phê duyệt các chất làm đầy không vĩnh viễn để điều trị sẹo mụn. 8 Điều trị sẹo mụn bằng phương pháp lăn kim."
-          },
-          {
-            "type": "paragraph",
-            "text": "Gabriella Fabbrocini, Marianna Donnarumma và Maria Vastarella"
-          },
-          {
-            "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Phương pháp lăn kim là một liệu pháp da liễu được thực hiện để kích thích sản sinh collagen qua da. Phương pháp này có hiệu quả trong việc cải thiện sẹo mụn lõm. • Tổn thương da này kích thích giải phóng các yếu tố tăng trưởng, từ đó thúc đẩy quá trình sản sinh. sự hình thành collagen và elastin mới ở lớp hạ bì trên. • Số lần điều trị cần thiết sẽ khác nhau tùy thuộc vào phản ứng collagen của từng cá nhân đối với tình trạng mô và kết quả mong muốn, và bác sĩ da liễu sẽ quyết định cần từ hai đến sáu lần điều trị."
-          },
-          {
-            "type": "paragraph",
-            "text": "Liệu pháp lăn kim là một phương pháp điều trị da liễu được thực hiện để kích thích sản sinh collagen qua da (PCI), có hiệu quả trong việc cải thiện sẹo mụn lõm và làm mịn nếp nhăn, cũng như giảm sự xuất hiện của vết rạn da. Phương pháp này được thực hiện bằng cách sử dụng một con lăn da tạo ra nhiều vết châm nhỏ li ti trên lớp hạ bì. Tổn thương da này kích thích giải phóng các yếu tố tăng trưởng, kích thích sản sinh collagen và elastin mới ở lớp hạ bì trên. Liệu pháp lăn kim tạo ra tổn thương da mà không loại bỏ lớp biểu bì khỏe mạnh, điều này xảy ra với các kỹ thuật tái tạo bề mặt khác [3]. Lịch sử Simonin đã công bố kết quả của mình trong cuốn Da liễu thẩm mỹ của Baran vào năm 1994, nhưng kỹ thuật đột phá của ông, mà ông đặt tên là điện châm, vẫn chưa được cộng đồng y khoa biết đến rộng rãi [1]. Năm 1995, Orentreich và Orentreich đã mô tả “sự phục tùng” như một cách để xây dựng mô liên kết bên dưới các vết sẹo và nếp nhăn bị co rút [2]. Fernandes đã điều trị các nếp nhăn ở môi trên bằng cách đưa kim 15-gauge vào da và sau đó tạo đường hầm bên dưới các nếp nhăn theo nhiều hướng khác nhau, song song với bề mặt da [4–6]. Năm 1997, Camirand và Doucet đã mô tả kinh nghiệm của họ trên các bệnh nhân có sẹo giảm sắc tố trên mặt mà ông đã xăm bằng sắc tố màu da [7]. Sau 1–2 năm, họ nhận thấy rằng mặc dù sắc tố đã biến mất từ lâu, nhưng nó đã được thay thế bằng melanin thực sự, trong khi các vết sẹo được cải thiện đáng kể về kết cấu, vẻ ngoài và màu sắc. Vì vậy, ông cho rằng việc khoan sẹo bằng máy xăm đã gây ra sự cải thiện và tái tạo sắc tố cho vết sẹo. PCI là kết quả của phản ứng tự nhiên của da đối với tổn thương, ngay cả khi vết thương rất nhỏ và chủ yếu nằm dưới da. Họ hiểu rằng việc chỉ dùng máy xăm châm vào sẹo mà không dùng mực xăm sẽ làm phá vỡ collagen của sẹo, gây ra sự sắp xếp lại và kích thích quá trình sản sinh melanin. Fernandes et al. cho rằng kim cần phải xuyên sâu tương đối để kích thích sản xuất các sợi elastin hướng từ các lớp sâu của lớp hạ bì lên bề mặt, và ông đã thử nghiệm với một công cụ đặc biệt cho PCI, bao gồm một thùng lăn với các kim siêu nhỏ, ở các khoảng cách đều đặn [4–6]. Sinh lý bệnh PCI kích thích phản ứng tự nhiên đối với tổn thương da, ngay cả khi vết thương nhỏ và chủ yếu ở dưới da. Việc kim đâm vào da thúc đẩy quá trình lành vết thương bình thường diễn ra qua ba giai đoạn [8,9]."
-          },
-          {
-            "type": "paragraph",
-            "text": "1. Quá trình viêm bắt đầu rất sớm sau khi bị thương: Tiểu cầu được hoạt hóa để giải phóng các yếu tố hóa hướng động, gây ra sự xâm nhập của các tiểu cầu, bạch cầu và nguyên bào sợi khác. Sau khi tiểu cầu được hoạt hóa do tiếp xúc với thrombin và collagen, chúng giải phóng nhiều cytokine. Quá trình này liên quan đến một chuỗi phức tạp gồm nhiều yếu tố quan trọng trong việc thu hút nguyên bào sợi đến vùng bị thương: yếu tố tăng trưởng nguyên bào sợi (FGF), yếu tố tăng trưởng có nguồn gốc từ tiểu cầu (PDGF), yếu tố tăng trưởng chuyển dạng (TGF)-α, TGF-β, peptide hoạt hóa mô liên kết III và peptide hoạt hóa bạch cầu trung tính. 2. Khoảng 5 ngày sau khi lăn kim, bạch cầu trung tính được thay thế bởi bạch cầu đơn nhân. Chúng loại bỏ các mảnh vụn tế bào và giải phóng một số yếu tố tăng trưởng, bao gồm PDGF, FGF, TGF-α và TGF-β, kích thích sự di chuyển và tăng sinh của nguyên bào sợi cũng như sản xuất và điều chỉnh ma trận ngoại bào. Tế bào sừng, tế bào chính trong trường hợp này, thay đổi hình thái và trở nên di động để lấp đầy khoảng trống trong màng đáy và bắt đầu sản xuất tất cả các thành phần để tái tạo màng đáy với laminin và collagen loại IV và VII. Một hoặc hai ngày sau PCI, các tế bào sừng bắt đầu tăng sinh và hoạt động nhiều hơn để làm dày lớp biểu bì hơn là lấp đầy khuyết điểm. Ban đầu sau PCI, sự gián đoạn của các mạch máu gây ra tình trạng thiếu oxy ở mức độ vừa phải. Nồng độ oxy thấp kích thích nguyên bào sợi sản xuất nhiều TGF-β, PDGF và yếu tố tăng trưởng nội mô. Axit ribonucleic thông tin procollagen cũng được điều chỉnh tăng lên, nhưng điều này không thể gây ra sự hình thành collagen vì cần oxy, điều này chỉ xảy ra khi quá trình tái tạo mạch máu diễn ra. Quá trình hình thành mạch máu trước khi tiêm xảy ra khá sớm sau khi chọc kim. TGF-β là một chất gây độc hóa học mạnh mẽ đối với các nguyên bào sợi di chuyển vào vết thương khoảng 48 giờ sau khi bị thương và bắt đầu sản xuất collagen loại I và III, elastin, glycosaminoglycans và proteoglycans. Collagen loại III là dạng collagen chiếm ưu thế trong giai đoạn đầu của quá trình lành vết thương và đạt mức tối đa 5-7 ngày sau khi bị thương. Collagen được lắng đọng ở lớp hạ bì trên, ngay dưới lớp đáy của biểu bì. Mặc dù tổn thương trong phương pháp lăn kim da lan sâu hơn các cấu trúc phụ thuộc, nhưng vì các vết thương biểu mô chỉ bị tách ra, nên sự co rút vết thương của nguyên bào sợi có thể không đóng vai trò trong quá trình lành thương. Một số protein và enzyme rất quan trọng cho sự hình thành mô sợi và tân tạo mạch máu phát triển đồng thời. Tình trạng thiếu oxy, TGF-β, FGF và các yếu tố tăng trưởng khác đóng vai trò quan trọng trong tân tạo mạch máu. Các nguyên bào sợi giải phóng yếu tố tăng trưởng giống insulin, một chất kích thích quan trọng cho sự tăng sinh của chính các nguyên bào sợi, tế bào nội mô, tân tạo mạch máu và là một trong những tác nhân hoạt động chính của hormone tăng trưởng. Integrin tạo điều kiện thuận lợi cho sự tương tác giữa các nguyên bào sợi, tế bào nội mô và tế bào sừng. 3. Quá trình tái tạo mô, chủ yếu được điều chỉnh bởi các nguyên bào sợi, tiếp tục diễn ra trong nhiều tháng sau khi bị thương. Giai đoạn tái cấu trúc bắt đầu và tiếp diễn trong vài tháng: Collagen loại III được lắng đọng ở lớp hạ bì trên, ngay bên dưới lớp đáy của biểu bì, và dần dần được thay thế bởi collagen loại I. Các metalloproteinase ma trận (MMP 1, 2 và 3) đóng vai trò thiết yếu trong quá trình này. Kỹ thuật Giai đoạn chuẩn bị Bệnh nhân nên sử dụng sản phẩm bôi ngoài da có chứa axit α- và ω-hydroxy; axit ω-hydroxy nên được sử dụng ít nhất 3 tuần trước khi bắt đầu liệu trình lăn kim. Nếu lớp sừng của da thô ráp, một loạt các liệu trình lột da bằng axit trichloroacetic (TCA) nhẹ (2,5%–5% TCA) sẽ giúp chuẩn bị bề mặt da cho quá trình lăn kim và cải thiện kết quả lâm sàng vì chúng có thể kích thích sự hình thành collagen mới. Ngày điều trị Da mặt được khử trùng và sau đó bôi thuốc gây tê tại chỗ và để trong 60 phút. Sau đó, quá trình điều trị được thực hiện bằng cách lăn dụng cụ kim châm trên các vùng cần điều trị bốn lần theo bốn hướng khác nhau: ngang, dọc và chéo, phải và trái [10]. Dụng cụ chúng tôi sử dụng cho bệnh nhân là một thiết bị có kim dài 1,5–2,0 mm; điều này gây ra hiện tượng chảy máu nhanh và đều trên toàn bộ vùng điều trị. Thực tế, có rất nhiều loại con lăn da dành cho cả sử dụng chuyên nghiệp và tại nhà với nhiều chiều dài, đường kính và số lượng kim khác nhau, điều này có thể gây nhầm lẫn cho người sử dụng. Số lượng kim trên con lăn là yếu tố ít quan trọng nhất, vì việc lăn lặp đi lặp lại gây ra nhiều tổn thương da. Đường kính kim rất quan trọng vì chúng ta muốn tối đa hóa tổn thương da mà không tạo ra sẹo mới. Theo kinh nghiệm của chúng tôi, đường kính kim 0,25 mm là kích thước tối đa có thể sử dụng mà không gây ra sẹo mới trên da. Có thể sử dụng con lăn da có kim đường kính nhỏ hơn nhưng không tối đa hóa tổn thương da và do đó, sẽ chậm cho kết quả hơn. Chiều dài kim cũng là một vấn đề quan trọng. Mục tiêu khi chúng ta dùng kim châm vào lớp hạ bì là một lớp ở thượng bì được gọi là lớp hạ bì lưới trung gian. Lớp hạ bì này chứa số lượng tế bào gốc cao nhất có khả năng sản sinh collagen mới. Lớp biểu bì (lớp ngoài cùng của da) có độ dày khác nhau, từ 0,05 mm ở mí mắt đến 1,5 mm ở lòng bàn chân. Lớp biểu bì của khuôn mặt (ngoại trừ mí mắt) có độ dày từ 0,3 đến 1 mm, do đó, kim dài 0,75–2 mm là quá đủ để chạm đến lớp hạ bì lưới trung gian. Kim sử dụng nên có chiều dài 1,5 mm và đường kính 0,25 mm. Tùy thuộc vào lực ấn (không cần ấn quá mạnh để có kết quả tốt và nếu bạn đang thực hiện lăn kim trên mặt, không nên sử dụng đầu lăn trên mí mắt hoặc môi), kim sẽ xuyên qua mô sẹo ở độ sâu từ 0,1 đến 1,3 mm. Phương pháp lăn kim bao gồm việc di chuyển, với một lực nhất định, bốn lần theo bốn hướng: ngang, dọc và chéo, sang phải và sang trái. Điều này đảm bảo tạo ra một mô hình châm kim đều, dẫn đến khoảng 250–300 vết châm trên mỗi centimet vuông. Các kim siêu nhỏ xuyên qua lớp biểu bì nhưng không loại bỏ nó; do đó, lớp biểu bì chỉ bị châm thủng và sẽ nhanh chóng lành lại (Hình 8.1)."
-          },
-          {
-            "type": "image",
-            "file": "img_036.jpg",
-            "width": 808,
-            "height": 545,
-            "figureCode": "Hình tr.80",
-            "caption": "HÌNH 8.1 Quy trình lăn kim trị sẹo mụn: Da được châm kim theo nhiều hướng với lực liên tục. áp lực.",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Phương pháp lăn kim tự động tạo áp lực đồng đều lên toàn bộ bề mặt da, mang lại hiệu quả tốt hơn trong việc tái tạo collagen và elastin. Do các kim được gắn trên một con lăn, mỗi kim ban đầu sẽ đâm vào da ở một góc nhất định, sau đó đi sâu hơn khi con lăn quay. Cuối cùng, kim được rút ra ở góc ngược lại; do đó, các đường lăn sẽ cong, phản ánh đường đi của kim khi nó lăn vào và ra khỏi da, hoặc khoảng 1,3 mm vào lớp hạ bì. Lớp biểu bì, đặc biệt là lớp sừng, vẫn “nguyên vẹn”, ngoại trừ những lỗ nhỏ li ti này, có đường kính khoảng bốn tế bào. Thời gian điều trị có thể dao động từ 10 đến 60 phút, tùy thuộc vào kích thước vùng cần điều trị. Rõ ràng, da sẽ chảy máu trong một thời gian ngắn, nhưng điều đó sẽ nhanh chóng chấm dứt. Da sẽ hình thành nhiều vết bầm tím nhỏ li ti ở lớp hạ bì, khởi phát chuỗi phản ứng phức tạp của các yếu tố tăng trưởng dẫn đến sản sinh collagen. Số lần điều trị cần thiết sẽ khác nhau tùy thuộc vào phản ứng collagen của từng cá nhân, tình trạng của mô và kết quả mong muốn. Hầu hết bệnh nhân cần khoảng ba lần điều trị, cách nhau khoảng 4 tuần. Chăm sóc sau điều trị Ngay sau khi điều trị, da sẽ trông bầm tím, chảy máu nhẹ. Nên chườm lạnh. Cuối cùng, điều quan trọng là trong 24 giờ đầu tiên sau khi điều trị, bệnh nhân không được sử dụng bất kỳ sản phẩm chăm sóc da nào không phải là sản phẩm không gây tắc nghẽn lỗ chân lông hoặc được thiết kế đặc biệt để sử dụng với phương pháp lăn kim, chẳng hạn như trang điểm, kem chống nắng, kem dưỡng da chống nắng, kem làm nâu da, kem tẩy tế bào chết da mặt, hoặc bất kỳ sản phẩm chăm sóc da nào có chứa các thành phần gây kích ứng và độc hại. Điều quan trọng nữa là tránh sử dụng các sản phẩm có chứa cồn ngay sau khi điều trị vì chúng sẽ làm da rất khô. Sau khi vùng điều trị lành hoàn toàn, bạn có thể tiếp tục các bước chăm sóc da thông thường. Điều rất quan trọng là tiếp tục sử dụng vitamin A và C dạng kem bôi ngoài da trong ít nhất 6 tháng sau thủ thuật để đảm bảo sản sinh collagen và elastin khỏe mạnh. Bệnh nhân nên được nhắc nhở chỉ sử dụng nước ấm vì da sẽ nhạy cảm hơn với nhiệt. Trong khi nước đang chảy trên mặt hoặc cơ thể, bệnh nhân nên nhẹ nhàng xoa bóp vùng da được điều trị cho đến khi loại bỏ hết dịch, máu hoặc dầu. Tầm quan trọng của việc rửa sạch da kỹ lưỡng nhưng nhẹ nhàng vài giờ sau thủ thuật là điều không thể nhấn mạnh đủ. Bệnh nhân nên tránh tiếp xúc trực tiếp với ánh nắng mặt trời trong ít nhất 15 ngày. Vì da có \"trí nhớ\" và sẽ cố gắng trở lại trạng thái trước đó, nên khuyến cáo nên lặp lại liệu trình lăn kim trong khoảng thời gian 1-2 năm."
-          },
-          {
-            "type": "paragraph",
-            "text": "Ngày 1 và 2: Vùng da được điều trị có thể bị đau, đỏ và bầm tím, có dịch bạch huyết chảy ra nhẹ, ngứa có thể xảy ra và vùng da bị châm kim có thể trông giống như \"vết cào của mèo\"."
-          },
-          {
-            "type": "paragraph",
-            "text": "Ngày thứ 3: Vùng da được điều trị có thể xuất hiện lớp vảy. Ngày 4-5: Vết đỏ và lớp vảy đã giảm bớt. Ngày 5-7: Da bị tổn thương. Kết quả lâm sàng Thông thường, kết quả bắt đầu được thấy rõ sau khoảng 6 tuần, nhưng sự cải thiện hoàn toàn có thể mất ít nhất 3 tháng và, do quá trình hình thành collagen mới diễn ra chậm, kết cấu da sẽ tiếp tục được cải thiện trong suốt 12 tháng. Kết quả lâm sàng khác nhau giữa các bệnh nhân, một số đạt được mức cải thiện sẹo lên đến 90% và một số khác dưới 50% (Hình 8.2 và 8.3). Tuy nhiên, tất cả bệnh nhân đều đạt được một số cải thiện nhất định. Số lần điều trị cần thiết sẽ khác nhau tùy thuộc vào phản ứng collagen của từng cá nhân, tình trạng mô và kết quả mong muốn. Bác sĩ da liễu sẽ quyết định cần từ hai đến sáu lần điều trị. Hầu hết mọi người sẽ cần khoảng ba lần điều trị, cách nhau khoảng 4 tuần. Kinh nghiệm của chúng tôi cho thấy chỉ sau hai lần điều trị, mức độ nghiêm trọng của vấn đề đã được cải thiện."
-          },
-          {
-            "type": "image",
-            "file": "img_037.jpg",
-            "width": 768,
-            "height": 571,
-            "figureCode": "Hình tr.82",
-            "caption": "HÌNH 8.2 Sẹo mụn trước lần điều trị đầu tiên; ngay sau khi điều trị và sau 2 tháng kể từ khi điều trị.",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "image",
-            "file": "img_038.jpg",
-            "width": 768,
-            "height": 577,
-            "figureCode": "Hình tr.82",
-            "caption": "HÌNH 8.3 Sẹo mụn trước lần điều trị đầu tiên; ngay sau khi điều trị và sau 2 tháng kể từ khi điều trị.",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Tình trạng sẹo lõm ở tất cả bệnh nhân đều giảm đáng kể: So sánh hình ảnh kỹ thuật số các tổn thương trước và sau PCI CIT cho thấy (không phụ thuộc vào mức độ tổn thương) ở mỗi nhóm bệnh nhân, khi da dày hơn, độ sâu sẹo lõm tương đối giảm đáng kể. Hơn nữa, mức độ không đều của kết cấu da, khi phân tích vi cấu trúc bề mặt của các mẫu da, cho thấy giảm 25% (trung bình; trên cả hai trục) trước và sau PCI CIT. Bên cạnh đó, không có bệnh nhân nào cho thấy dấu hiệu rõ ràng của thủ thuật hoặc tăng sắc tố da. Các nghiên cứu khác nhau báo cáo rằng 6 tháng sau liệu pháp kích thích collagen, mô học cho thấy sự gia tăng đáng kể các sợi collagen và elastin mới [11–13]. Mặc dù khó ước tính, nhưng ít nhất có thêm 400 và 1.000% collagen và elastin sau thủ thuật. Gần đây, Aust et al. đã chỉ ra sự gia tăng đáng kể lượng collagen và elastin lắng đọng sau 6 tháng phẫu thuật. Lớp biểu bì cho thấy sự dày lên 40% của lớp gai và các nếp nhăn có tỷ lệ bình thường sau 1 năm phẫu thuật [6]. Những thay đổi được ghi nhận bằng kính hiển vi confocal cho thấy kỹ thuật này có thể làm tăng số lượng bó sợi xơ, phân bố collagen tốt hơn, tổ chức và phân bố tế bào sắc tố cao hơn, và tăng mật độ cũng như kích thước của nang tóc. Tất cả những dữ liệu này cho thấy việc kích thích sản sinh collagen da có thể là một kỹ thuật phù hợp để điều trị sẹo mụn, và kính hiển vi confocal có thể xác định rõ hơn những thay đổi được tạo ra và sự cải thiện của sẹo. Chống chỉ định và tác dụng phụ Một số tình trạng lâm sàng có thể được coi là chống chỉ định tuyệt đối đối với phương pháp lăn kim:"
-          },
-          {
-            "type": "bullet",
-            "text": "Điều trị bằng isotretinoin trong vòng 3 tháng gần đây • có vết thương hở, vết cắt hoặc vết trầy xước trên da • Điều trị bằng xạ trị trong vòng một năm trở lại đây • Hiện đang bị nhiễm herpes simplex hoặc bất kỳ bệnh nhiễm trùng hoặc bệnh da mãn tính nào khác khu vực cần điều trị • Các vùng da bị tê hoặc mất cảm giác • mang thai hoặc cho con bú • Tiền sử sẹo lồi hoặc sẹo phì đại hoặc khả năng lành vết thương kém"
-          },
-          {
-            "type": "paragraph",
-            "text": "Việc tuân thủ tất cả các biện pháp phòng ngừa trước và sau phẫu thuật cũng như tôn trọng các chống chỉ định sẽ giảm nguy cơ tác dụng phụ, vốn rất ít với loại điều trị này và thường bao gồm tình trạng bong tróc hoặc khô da nhẹ, hiếm khi có thể hình thành vảy, mụn cám và tăng sắc tố da (rất hiếm khi xảy ra và thường tự khỏi sau một tháng). Phù nề và đỏ da là những di chứng thường gặp nhất. Thời gian hồi phục có thể từ 24 giờ đến vài ngày. Hầu hết bệnh nhân có thể trở lại làm việc vào ngày hôm sau. Thời gian hồi phục phụ thuộc vào mức độ điều trị và chiều dài kim. Tác dụng phụ, biến chứng và cách xử lý"
-          },
-          {
-            "type": "bullet",
-            "text": "Ngay sau thủ thuật này, da sẽ nhạy cảm hơn với ánh nắng mặt trời. Điều quan trọng là phải ngăn ngừa tình trạng tăng sắc tố bằng cách tránh tiếp xúc trực tiếp với ánh nắng mặt trời trong 1 tuần sau điều trị. Bệnh nhân cần thoa kem chống nắng có chỉ số SPF 30 trở lên khi ra ngoài. • Da sẽ có cảm giác nhạy cảm khi chạm vào: Nên sử dụng sản phẩm tẩy tế bào chết cho da mặt cho đến khi da hoàn toàn sạch. đã hồi phục. • Sau khi điều trị, da sẽ cảm thấy khô. Điều quan trọng là không sử dụng nước hoa hồng hoặc các sản phẩm bôi ngoài da có chứa các thành phần gây kích ứng như axit glycolic/salicylic/TCA, và không sử dụng các sản phẩm bôi ngoài da có chứa thành phần độc hại như hydroquinone. • Da sẽ bị mất độ ẩm. Tránh các phương pháp điều trị xâm lấn (laser/lột da hóa học/...) (mài da vi điểm) cho đến khi da phục hồi."
-          },
-          {
-            "type": "bullet",
-            "text": "Thủ thuật này cũng có thể gây ra một số tác dụng phụ. Các tác dụng phụ thường gặp bao gồm ban đỏ và kích ứng, khô da và da nhạy cảm, thường sẽ giảm dần trong vài ngày. • Các biến chứng bao gồm tăng sắc tố sau viêm, ban đỏ, làm trầm trọng thêm mụn trứng cá và tái phát phản ứng quá mẫn toàn thân với herpes, phản ứng u hạt dị ứng và nhiễm trùng tại chỗ sau khi sử dụng dụng cụ không vô trùng. Viêm da tiếp xúc dị ứng với các vật liệu được sử dụng trong kim tiêm cũng đã được ghi nhận. • Cách xử lý các biến chứng này khác nhau ở mỗi người. Trong trường hợp tăng sắc tố da, cần điều trị bằng dung dịch axit glycolic (50%) hoặc kem hydroquinone kết hợp với kem chống nắng hoặc liệu pháp laser. Trong trường hợp nhiễm trùng, cần chỉ định liệu pháp kháng sinh: hoặc điều trị tại chỗ bằng thuốc mỡ mupirocin 2%, ba lần mỗi ngày trong 10 ngày, hoặc axit fusidic, và trong trường hợp nặng, điều trị toàn thân bằng amoxicillin và axit clavulanic, hai lần mỗi ngày trong 6 ngày. Nếu tình trạng mụn trứng cá trở nặng, có thể xem xét điều trị kháng sinh tại chỗ hoặc toàn thân, tùy thuộc vào mức độ nghiêm trọng của tình trạng. 9"
-          },
-          {
-            "type": "paragraph",
-            "text": "Axit Hyaluronic, Huyết tương giàu tiểu cầu và Chỉ khâu tự tiêu Polylactic trong điều trị sẹo mụn Gabriella Fabbrocini, Marianna Donnarumma và Maria Vastarella"
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
           }
         ]
       },
       {
-        "id": "u5_s2",
-        "code": "5.2",
-        "title": "Chất làm đầy (Filler), Axit Hyaluronic, PRP & PLLA Trong Sẹo Mụn (Phần 2)",
+        "id": "sec-5-3",
+        "code": "5.3",
+        "title": "Phòng ngừa biến chứng mạch máu khi tiêm vào vùng sẹo xơ",
         "blocks": [
           {
             "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Axit hyaluronic được chỉ định để điều trị sẹo mụn teo: sẹo lõm hình hộp, sẹo rỗ hình mũi nhọn. và các vết sẹo lượn sóng chiếm 30% diện tích khuôn mặt. • Liệu pháp PRP được chỉ định để điều trị sẹo lõm dạng hình hộp, sẹo rỗ và sẹo lượn sóng với diện tích chiếm hơn 30% diện tích khuôn mặt. Thường được kết hợp với các phương pháp điều trị khác (nhũ tương giàu tiểu cầu và laser). • Chỉ khâu tự tiêu polylactic được chỉ định để điều trị sẹo lõm và sẹo lượn sóng có diện tích dưới 30% diện tích khuôn mặt hoặc sẹo mụn đơn lẻ. Axit Hyaluronic Giới thiệu"
+            "text": "Sử dụng cannula đầu tù và tiêm áp lực thấp"
           },
           {
             "type": "paragraph",
-            "text": "Axit hyaluronic (HA) là một glycosaminoglycan được cấu tạo từ các gốc monosaccharide D-glucuronic acid và N-acetyl- D-glucosamine xen kẽ nhau. Chúng được liên kết chéo để tạo thành các chuỗi dài, không phân nhánh, hình thành nên một biopolymer anion. Nhờ sự kết hợp các đặc tính này, HA nội sinh góp phần tạo độ căng và độ đàn hồi cho lớp hạ bì. Khi được tiêm vào da mặt, nó mang lại hiệu quả tăng cường tức thì và ngắn hạn, và dường như tạo ra hiệu quả lâu dài hơn bằng cách kích thích quá trình tạo collagen bởi các nguyên bào sợi tự nhiên [1,2]. HA đã được điều chế ở nhiều dạng khác nhau, với độ nhớt và công thức khác nhau để tận dụng tối đa công dụng và phạm vi ứng dụng của nó. Tính chất đàn hồi nhớt của HA là một hàm của chiều dài chuỗi phân tử của polyme, liên kết chéo, nồng độ và kích thước hạt. HA có độ nhớt trung bình là tốt nhất cho các nếp nhăn vừa phải, chẳng hạn như nếp nhăn giữa trán và nếp gấp mũi má, và được tiêm vào lớp trung bì đến sâu. Các công thức HA mịn hơn có sẵn để điều chỉnh các nếp nhăn trên khuôn mặt, chẳng hạn như nếp nhăn quanh miệng và quanh mắt, và được tiêm vào lớp hạ bì nông [3,4]. Các công thức chuyên biệt được thiết kế để tiêm vào môi, trong khi những công thức khác được chỉ định để phục hồi thể tích bị mất do lão hóa tự nhiên. Với các đặc tính, tiêm nông và kỹ thuật phân phối liều lượng nhỏ, gel HA có độ nhớt thấp có thể là một sản phẩm ứng cử viên tuyệt vời để điều trị sẹo mụn lõm [5]. Chức năng Chức năng tự nhiên của HA trong da là lấp đầy khoảng gian bào, nhờ cấu trúc ưa nước cao, giúp tránh sự sụp đổ của các sợi lưới và thúc đẩy khả năng sống sót và vận động của các tế bào trung mô và tế bào miễn dịch. Liên kết chéo tạo ra một loại gel không tan trong nước, giúp ổn định phân tử."
+            "text": "Mô sẹo xơ dính làm biến đổi giải phẫu mạch máu và tăng nguy cơ đẩy filler vào lòng mạch nếu tiêm bằng kim nhọn áp lực cao."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ưu tiên dùng cannula 25G–27G đi ở mặt phẳng dưới bì, tiêm lượng rất nhỏ từng điểm và luôn theo dõi màu sắc da."
+          },
+          {
+            "type": "callout",
+            "style": "warning",
+            "text": "Tuyệt đối không dùng filler vĩnh viễn (silicone lỏng) cho sẹo mụn vì nguy cơ u hạt dị vật và biến dạng khuôn mặt muộn không thể hòa tan."
           }
         ]
       }
@@ -1064,265 +577,113 @@ window.BOOK_CHAPTERS = [
   {
     "id": "6",
     "label": "Chương 6",
+    "shortLabel": "Ch.6",
     "title": "Liệu pháp Lăn kim Y khoa (Microneedling / PCI)",
     "sections": [
       {
-        "id": "u6_s1",
+        "id": "sec-6-1",
         "code": "6.1",
-        "title": "Liệu pháp Lăn kim Y khoa (Microneedling / PCI)",
+        "title": "Cơ chế cảm ứng tổng hợp collagen qua da (PCI)",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "Nó cũng điều chỉnh sự luân chuyển của các tế bào sừng bằng hai thụ thể HA chính: CD44 và RHAMM (thụ thể cho khả năng vận động trung gian bởi HA); hơn nữa, nó vô hiệu hóa các gốc tự do và các loại oxy phản ứng (ROS) được tạo ra bởi tia cực tím [6]. Vai trò sinh lý của polyme này có thể được phục hồi một cách nhân tạo bằng cách tiêm các chuỗi axit liên kết chéo ở các mức độ khác nhau của lớp biểu bì và dưới da, mang lại cho da độ mềm mại và đàn hồi rất hấp dẫn, với thời gian bán hủy từ 4-6 tháng tùy thuộc vào mức độ trùng hợp thông qua quá trình phân hủy ở gan. Các chất làm đầy gốc HA hoạt động bằng cách trực tiếp bổ sung thể tích cho lớp biểu bì hoặc mô dưới da, và hiệu quả này có thể được tăng cường hơn nữa nhờ khả năng hút nước trong mô của HA. Hơn nữa, axit hyaluronic tự nhiên thúc đẩy sự tăng sinh tế bào và tổng hợp chất nền ngoại bào, đồng thời điều chỉnh đường kính của các sợi collagen. Chỉ định"
-          },
-          {
-            "type": "bullet",
-            "text": "Sẹo mụn teo: sẹo hình hộp, sẹo hình mũi nhọn và sẹo lượn sóng • Sẹo mụn teo da, chiếm 30% diện tích vùng mặt. Các phương thức cấy ghép"
+            "type": "subheading",
+            "text": "Tạo vi tổn thương cơ học mà vẫn bảo tồn nguyên vẹn thượng bì"
           },
           {
             "type": "paragraph",
-            "text": "Gel HA có độ nhớt thấp, có nồng độ 12 hoặc 20 mg/mL, được tiêm bằng kim tiêm định liều, mỗi lần tiêm 10 µL. Để cải thiện sẹo mụn, kinh nghiệm của chúng tôi cho thấy tiêm dưới da bằng kỹ thuật đường thẳng ngắn ngược chiều (kim 30G) có thể là một lựa chọn điều trị. Kỹ thuật này bao gồm một loạt các mũi tiêm nhỏ bằng kim vào lớp trung bì đến lớp sâu (lớp dưới cùng của da)."
-          },
-          {
-            "type": "bullet",
-            "text": "HA 20 mg/mL dùng cho sẹo lõm hình hộp và sẹo rỗ hình mũi nhọn • HA 12 mg/mL dùng cho sẹo lõm"
+            "text": "Lăn kim y khoa tạo hàng nghìn kênh vi tổn thương thẳng đứng xuyên qua thượng bì xuống trung bì, kích hoạt chuỗi lành thương giải phóng yếu tố tăng trưởng và chuyển dần collagen typ III thành typ I bền vững."
           },
           {
             "type": "paragraph",
-            "text": "Các mũi tiêm siêu nhỏ này sẽ tập trung vào các vết sẹo mụn. Trong quá trình thực hiện, một số người có thể cảm thấy khó chịu ở mức độ nhất định. Mỗi buổi điều trị thường kéo dài khoảng 15-20 phút. Có thể lặp lại điều trị sau mỗi 20 ngày (Hình 9.1). Sau điều trị HA độ nhớt thấp là một liệu trình điều trị giúp cải thiện chất lượng da dần dần. Một số hiệu quả sẽ được nhận thấy ngay sau lần điều trị đầu tiên, nhưng để đạt kết quả tốt nhất, cần tối thiểu ba lần điều trị, mỗi lần cách nhau 3-4 tuần (Hình 9.2). Sau điều trị, da có thể bị sưng và xuất hiện vết bầm nhẹ. Tình trạng này sẽ biến mất trong vòng vài ngày. (a)(b)"
-          },
-          {
-            "type": "image",
-            "file": "img_039.jpg",
-            "width": 820,
-            "height": 358,
-            "figureCode": "Hình tr.86",
-            "caption": "HÌNH 9.1 (a,b) Điều trị bằng HA có độ nhớt thấp.",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
-            "type": "image",
-            "file": "img_040.jpg",
-            "width": 820,
-            "height": 370,
-            "figureCode": "Hình tr.87",
-            "caption": "HÌNH 9.2 (a) Trước và (b) ngay sau khi điều trị bằng ller.",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Thuận lợi HA đã trở thành chất làm đầy da hàng đầu nhờ sự kết hợp giữa khả năng gây dị ứng thấp, khả năng tương thích sinh học cao như đã được chứng minh trong các ứng dụng nhãn khoa và nội khớp, và tuổi thọ cao. Là một thành phần tự nhiên của mô mềm, không có phản ứng dị ứng nghiêm trọng nào được báo cáo [7]. Nó có thể được sử dụng trên mọi loại da bất kể loại da nào và có thể được thực hiện trong mọi mùa trong năm. Nhược điểm Tiêm HA độ nhớt thấp không hiệu quả lắm đối với các vết sẹo lõm sâu như sẹo rỗ. Kết quả lâm sàng Dựa trên kinh nghiệm của chúng tôi, bệnh nhân cho thấy sự cải thiện đáng kể về kết cấu da và hình ảnh lâm sàng cho thấy sự cải thiện tổng thể của tất cả các vết sẹo, cả về số lượng và độ rộng. Đánh giá định lượng các vết sẹo cho thấy sự cải thiện đáng kể cả theo thang điểm Goodman và Baron cũng như thông qua Thang điểm Cải thiện Thẩm mỹ Toàn cầu (Hình 9.3 và 9.4). Hơn nữa, hiệu quả đã được chứng minh bằng kính hiển vi confocal. Sau khi điều trị, da có khả năng khúc xạ tốt hơn và chúng tôi quan sát thấy sự phân bố và tổ chức collagen được cải thiện, cũng như sự gia tăng mật độ và kích thước nang tóc [8]. Chống chỉ định"
-          },
-          {
-            "type": "bullet",
-            "text": "Dị ứng nặng kèm tiền sử sốc phản vệ. • Dị ứng nặng với vi khuẩn Gram dương như Streptococcus • Rối loạn đông máu • Mẫn cảm với thuốc gây tê tại chỗ nhóm amide Biến chứng"
-          },
-          {
-            "type": "paragraph",
-            "text": "Hầu hết các tác dụng phụ của tiêm trong da đều nhẹ và thoáng qua, bao gồm đau và sưng tấy không liên tục, phù nề, đỏ da và bầm tím tại chỗ tiêm. Các tác dụng phụ liên quan đến kỹ thuật bao gồm đường nét khuôn mặt không đều và các hạt nhỏ kéo dài do tiêm chất làm đầy quá nông, đến hoại tử da do tắc nghẽn mạch máu. U hạt dị vật do tiêm HA cũng đã được báo cáo. (a)(b)"
+            "text": "Ưu điểm vượt trội của lăn kim là giữ nguyên lớp thượng bì, không gây tổn thương nhiệt nên an toàn rất cao trên làn da sẫm màu (Fitzpatrick IV–VI)."
           },
           {
             "type": "image",
             "file": "img_041.jpg",
             "width": 643,
             "height": 483,
-            "figureCode": "Hình tr.88",
-            "caption": "HÌNH 9.3 (a) Trước và (b) sau khi điều trị bằng ller.",
+            "figureCode": "Hình 6.1",
+            "caption": "Cơ chế tạo vi kênh trung bì kích thích tăng sinh collagen trong liệu pháp lăn kim.",
             "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-6-2",
+        "code": "6.2",
+        "title": "Lựa chọn chiều dài kim và thiết bị phù hợp",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Con lăn thủ công vs Bút lăn kim tự động (Dermapen)"
           },
           {
             "type": "paragraph",
-            "text": "(a)(b)."
+            "text": "Bút lăn kim tự động đâm kim vuông góc với bề mặt da giúp giảm sang chấn xé rách thượng bì (tram-track scarring) so với con lăn hình trụ truyền thống."
+          },
+          {
+            "type": "paragraph",
+            "text": "Độ sâu kim điều chỉnh linh hoạt theo từng vùng giải phẫu: 0,5–1,0 mm ở trán/quanh mắt (da mỏng) và 1,5–2,0 mm ở vùng má dày nhiều sẹo Rolling."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Vùng điều trị",
+              "Độ sâu kim khuyến nghị",
+              "Điểm cuối lâm sàng mong muốn"
+            ],
+            "rows": [
+              [
+                "Trán, mũi, thái dương",
+                "0,5 – 1,0 mm",
+                "Đỏ da đồng đều, xuất hiện rỉ máu lấm tấm nhẹ"
+              ],
+              [
+                "Vùng má (sẹo Rolling/Boxcar)",
+                "1,5 – 2,0 mm",
+                "Chấm xuất huyết đồng đều (pinpoint bleeding)"
+              ],
+              [
+                "Lưng, ngực (da dày)",
+                "2,0 – 2,5 mm",
+                "Đỏ sâu và rỉ máu điểm đều"
+              ]
+            ]
           },
           {
             "type": "image",
             "file": "img_042.jpg",
             "width": 650,
             "height": 400,
-            "figureCode": "Hình tr.88",
-            "caption": "HÌNH 9.4 (a) Trước và (b) sau khi điều trị bằng ller.",
+            "figureCode": "Hình 6.2",
+            "caption": "Điều chỉnh độ sâu kim theo vùng giải phẫu khuôn mặt trong điều trị sẹo mụn.",
             "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Khi kim tiêm HA được đặt quá nông vào lớp hạ bì của bệnh nhân có chỉ số Fitzpatrick 1 hoặc 2, có thể xảy ra hiện tượng đổi màu xanh tím do hiệu ứng Tyndall. Tất cả các biến chứng này đều rất hiếm gặp."
-          },
-          {
-            "type": "paragraph",
-            "text": "Huyết tương giàu tiểu cầu trong điều trị sẹo mụn Giới thiệu Huyết tương giàu tiểu cầu (PRP) là chế phẩm tự thân gồm các tiểu cầu trong huyết tương cô đặc, chứa đầy các yếu tố tăng trưởng, chemokine và cytokine. Liệu pháp PRP là một liệu pháp lâu đời và được sử dụng rộng rãi trong nhiều chuyên khoa."
-          },
-          {
-            "type": "paragraph",
-            "text": "Da liễu, chỉnh hình và nha khoa. PRP nhìn chung được dung nạp tốt; với rất ít biến chứng được báo cáo, việc nghiên cứu thêm có thể được xem xét trong khuôn khổ các thử nghiệm có tổ chức. Lịch sử PRP được phát triển vào những năm 1970 và lần đầu tiên được M. Ferrari quảng bá vào năm 1987 như một thành phần truyền máu tự thân sau ca phẫu thuật tim hở để tránh truyền quá nhiều sản phẩm máu đồng loại [9]. Năm 1990, một chất bịt kín bằng brin tự thân (keo brin) thu được bằng cách trùng hợp brinogen với thrombin hoặc canxi clorua đã được giới thiệu như một chất cầm máu tại chỗ, trong khi chế phẩm đầu tiên của sản phẩm PRP tự thân từ một lượng nhỏ máu đã được mô tả vào năm 1999 [10]. Ban đầu, nó được sử dụng trong nha khoa và phẫu thuật hàm mặt. Hiện nay, PRP có nhiều ứng dụng khác nhau, từ y học thể thao đến thẩm mỹ, phẫu thuật chỉnh hình và nhãn khoa [11,12]. Các ấn phẩm nghiên cứu về hiệu quả của PRP đã tăng lên trong vài thập kỷ qua. Gần đây, nó đã được sử dụng cho nhiều chỉ định da liễu khác nhau bao gồm chữa lành vết thương, ghép mỡ, rụng tóc, chỉnh sửa sẹo và tăng thể tích da [13]. Sinh lý bệnh PRP là một chế phẩm cô đặc tự thân của tiểu cầu người, được chứa trong một lượng nhỏ huyết tương. Tiểu cầu sản sinh ra nhiều yếu tố tăng trưởng có thể kích thích sự tăng sinh của tế bào gốc và sự nhân lên của các tế bào trung mô, nguyên bào sợi, nguyên bào xương và tế bào nội mô. PRP được cấu tạo bởi một số yếu tố tăng trưởng khác nhau: yếu tố tăng trưởng có nguồn gốc từ tiểu cầu (PDGF), yếu tố tăng trưởng chuyển dạng (TGF)-α, yếu tố tăng trưởng nội mô mạch máu (VEGF), yếu tố tăng trưởng giống insulin 1 (IGF-1), yếu tố tăng trưởng biểu bì (EGF), yếu tố tăng trưởng nguyên bào sợi cơ bản (bFGF), TGF-β1 và yếu tố hoạt hóa tiểu cầu (PAF) (Hình 9.5). Sự tiết ra các yếu tố tăng trưởng này bắt đầu từ bên trong EGF Thúc đẩy sự phát triển của tế bào biểu mô sự phát triển, sự hình thành mạch máu và thúc đẩy quá trình lành vết thương"
-          },
-          {
-            "type": "subheading",
-            "text": "PDGF"
-          },
-          {
-            "type": "paragraph",
-            "text": "Sự phát triển của tế bào, thế hệ mới và sửa chữa mạch máu và sản xuất collagen collagen production TGF-β VEGF Sự phát triển và hình thành mới của tế bào biểu mô và mạch máu tế bào nội mô và sự thúc đẩy về quá trình lành vết thương of wound healing FGF Sửa chữa mô, collagen sản xuất và axit hyaluronic sản xuất axit Sự phát triển và thế hệ mới của tế bào nội mô mạch máu HÌNH 9.5 Các yếu tố tăng trưởng chính có trong PRP. (Trích từ Lovreglio R et al. Trong: Kỹ thuật trẻ hóa môi và mắt không phẫu thuật. Fabbrocini G, De Padova MP, Tosti A, eds. Springer, 2016, với sự cho phép.) 10 phút sau khi đông máu và hơn 95% các yếu tố tăng trưởng được tổng hợp trước đó sẽ được tiết ra trong vòng 1 giờ. Việc bổ sung thrombin và canxi clorua kích hoạt tiểu cầu trong PRP và gây ra sự giải phóng các yếu tố từ các hạt α. Các tế bào khác nhau như tế bào gốc trung mô trưởng thành, nguyên bào xương, nguyên bào sợi, tế bào nội mô và tế bào biểu bì thường biểu hiện các thụ thể màng đối với các yếu tố tăng trưởng có trong PRP. Các yếu tố tăng trưởng liên kết với thụ thể của chúng có thể kích thích sự tăng sinh tế bào, hình thành chất nền, sản xuất xương non và tổng hợp collagen. Điều quan trọng cần nhấn mạnh là các yếu tố tăng trưởng PRP không gây đột biến vì chúng không xâm nhập vào tế bào. Tế bào hoặc nhân tế bào; do đó, PRP không gây ra sự hình thành khối u. Do có nồng độ cao các yếu tố tăng trưởng này, PRP đã được sử dụng trong nhiều quy trình phẫu thuật và điều trị lâm sàng, bao gồm điều trị các vết thương khó chữa và khuyết tật xương hàm mặt, phẫu thuật thẩm mỹ và phẫu thuật đường tiêu hóa [14,15]. Chỉ định"
-          },
-          {
-            "type": "bullet",
-            "text": "Sẹo mụn teo: sẹo hình hộp, sẹo hình mũi nhọn và sẹo lượn sóng • Sẹo mụn teo da, chiếm hơn 30% diện tích vùng mặt. • Thường được kết hợp với các phương pháp điều trị khác (nhuộm kim và laser) Ưu điểm của PRP"
-          },
-          {
-            "type": "bullet",
-            "text": "Tạo mạch máu • Đặc tính kháng khuẩn • Kích thích sự hình thành mô liên kết và mô biểu mô • Các chất kích thích tạo xương • An toàn và không gây tổn thương mô độc hại • Có thể là tự thân Chống chỉ định Chống chỉ định tuyệt đối"
-          },
-          {
-            "type": "bullet",
-            "text": "Hội chứng rối loạn chức năng tiểu cầu • Giảm tiểu cầu nghiêm trọng • Mất ổn định huyết động • Nhiễm trùng huyết • Nhiễm trùng tại chỗ ở vị trí thực hiện thủ thuật • Bệnh nhân không muốn chấp nhận rủi ro Chống chỉ định tương đối"
-          },
-          {
-            "type": "bullet",
-            "text": "Sử dụng đều đặn thuốc chống viêm không steroid trong vòng 48 giờ sau thủ thuật. • Tiêm corticosteroid tại vị trí điều trị trong vòng 1 tháng. • Sử dụng corticosteroid toàn thân trong vòng 2 tuần • Sử dụng thuốc lá • Mới bị sốt hoặc ốm • Ung thư, đặc biệt là ung thư máu hoặc ung thư xương • Nồng độ hemoglobin < 10 g/dL • Số lượng tiểu cầu < 105/µL Chuẩn bị gel tiểu cầu tự thân Sự chuẩn bị"
-          },
-          {
-            "type": "paragraph",
-            "text": "Các giai đoạn của quy trình điều trị bằng gel tiểu cầu bao gồm: thu thập máu vào ống nghiệm, làm giàu tế bào, hoạt hóa, kiểm tra chất lượng. Thu thập vào ống nghiệm PRP được thu thập từ mẫu máu của bệnh nhân lấy tại thời điểm điều trị. Lấy 40 cc máu tĩnh mạch sẽ thu được 7–9 cc PRP tùy thuộc vào số lượng tiểu cầu ban đầu của từng người, thiết bị được sử dụng và kỹ thuật được áp dụng. Quá trình lấy máu được thực hiện với việc thêm chất chống đông máu, chẳng hạn như acid citrate dextrose (ACD) để ngăn ngừa sự hoạt hóa tiểu cầu trước khi sử dụng. PRP được điều chế bằng một quy trình gọi là ly tâm phân đoạn. Trong ly tâm phân đoạn, lực gia tốc được điều chỉnh để lắng đọng một số thành phần tế bào nhất định dựa trên trọng lượng riêng khác nhau. Có nhiều cách để điều chế PRP. Nó có thể được điều chế bằng phương pháp PRP. Trong phương pháp PRP, bước ly tâm ban đầu để tách hồng cầu (RBC) được tiếp theo bằng bước ly tâm thứ hai để cô đặc tiểu cầu, được phân tán trong thể tích huyết tương cuối cùng nhỏ nhất. Máu toàn phần (WB) ban đầu được thu thập trong các ống nghiệm có chứa chất chống đông máu. Bước ly tâm đầu tiên được thực hiện ở gia tốc không đổi để tách hồng cầu khỏi thể tích WB còn lại. Sau bước ly tâm đầu tiên, WB tách thành ba lớp: lớp trên cùng chứa chủ yếu là tiểu cầu và bạch cầu (WBC), một lớp mỏng ở giữa được gọi là lớp màng trắng (buffy coat) giàu bạch cầu, và lớp dưới cùng chủ yếu gồm hồng cầu. Để sản xuất PRP tinh khiết, lớp trên cùng và lớp màng trắng được chuyển sang một ống nghiệm vô trùng rỗng. Để sản xuất PRP giàu bạch cầu, toàn bộ lớp màng trắng và một vài hồng cầu được chuyển sang. Sau đó, bước ly tâm thứ hai được thực hiện. Lực ly tâm cho lần quay thứ hai chỉ cần đủ mạnh để hỗ trợ hình thành các viên mềm (tiểu cầu hồng cầu) ở đáy ống nghiệm. Phần thể tích phía trên, chủ yếu bao gồm huyết tương nghèo tiểu cầu (PPP), sẽ được loại bỏ. Các viên tế bào được đồng nhất hóa trong 5 mL huyết tương để tạo ra PRP với nồng độ bạch cầu cao. Phương pháp PRP 1. Lấy máu toàn phần bằng phương pháp chọc tĩnh mạch vào ống ACD. 2. Không được làm lạnh máu ở bất kỳ thời điểm nào trước hoặc trong quá trình tách tiểu cầu. 3. Ly tâm máu bằng chế độ ly tâm nhẹ. 4. Chuyển phần huyết tương chứa tiểu cầu sang một ống nghiệm vô trùng khác (không có...). thuốc kháng đông) 5. Ly tâm ống nghiệm ở tốc độ cao (quay mạnh) để thu được dịch cô đặc tiểu cầu. 6. Phần ba dưới cùng là PRP và hai phần ba trên cùng là PPP. Ở đáy ống nghiệm là các hạt tiểu cầu. được hình thành 7. Loại bỏ PPP và hòa tan các tiểu cầu trong một lượng huyết tương tối thiểu (5–7 mL) bằng cách lắc nhẹ ống Phương pháp lớp tế bào bạch cầu 1. WB nên được bảo quản ở nhiệt độ 20–24°C trước khi ly tâm. 2. Ly tâm WB ở tốc độ cao 3. Do mật độ khác nhau nên huyết tương được chia thành ba lớp: lớp dưới cùng gồm các tế bào hồng cầu, lớp giữa gồm tiểu cầu và bạch cầu, và lớp trên cùng là lớp phosphate (PPP). 4. Loại bỏ phần huyết tương phía trên cùng của bình chứa. 5. Chuyển lớp tế bào bạch cầu sang một ống nghiệm vô trùng khác. 6. Ly tâm ở tốc độ thấp để tách bạch cầu hoặc sử dụng bộ lọc lọc bạch cầu. Bộ dụng cụ PRP có bán trên thị trường Hiện có nhiều hệ thống PRP được bán trên thị trường, giúp chuẩn bị các dung dịch giàu tiểu cầu sẵn sàng sử dụng một cách nhất quán. Tất cả đều hoạt động với một lượng máu nhỏ được lấy ra (20– 60 mL) và dựa trên nguyên lý ly tâm. Các hệ thống này khác nhau rất nhiều về khả năng thu thập và cô đặc tiểu cầu tùy thuộc vào phương pháp và thời gian ly tâm. Kết quả là, thu được các huyền dịch có nồng độ tiểu cầu và bạch cầu khác nhau. Sự khác biệt về nồng độ tiểu cầu và bạch cầu ảnh hưởng đến sự đa dạng về nồng độ yếu tố tăng trưởng. Rất khó để đánh giá bộ dụng cụ nào để chuẩn bị PRP tốt hơn và bộ nào kém hơn. Các thiết bị PRP thường được chia thành loại nồng độ thấp hơn (2,5–3 lần nồng độ cơ bản) và loại nồng độ cao hơn (5–9). lần nồng độ cơ bản) hệ thống. Làm giàu tế bào Theo kinh nghiệm của chúng tôi, để chuẩn bị một khối gel đồng nhất với thể tích phù hợp mà vẫn dễ thao tác, nồng độ tiểu cầu cần đạt 750.000–1.000.000/µL. Với nồng độ tiểu cầu này, gel sẽ hình thành trong khoảng 5–7 phút. Sau khi thu được PRP, tiến hành xét nghiệm công thức máu toàn phần và dựa trên số lượng tiểu cầu, PRP sẽ được pha loãng hoặc cô đặc trong điều kiện vô trùng. Kích hoạt Quá trình sản xuất thrombin tự thân, được sử dụng làm chất hoạt hóa, bao gồm các bước sau: thu thập một mẫu máu khác (trong ACD hoặc natri citrate), ly tâm mẫu trong 10 phút ở tốc độ 3000 vòng/phút, thu thập dịch nổi huyết tương vào một ống nghiệm mới (trong điều kiện vô trùng), thêm 0,2 mL canxi gluconat cho mỗi 1 mL huyết tương, ủ ở 37°C trong 15–30 phút, thu thập dịch nổi chứa tiền chất của thrombin (trong điều kiện vô trùng), và đông lạnh và bảo quản ở 30°C cho đến khi cần sử dụng. Để tạo gel, dịch cô đặc tiểu cầu được đặt trong một đĩa vô trùng và sau đó thêm các chất hoạt hóa—tức là, 1 mL thrombin tự thân và 1 mL canxi gluconat cho mỗi 10 mL PRP. Tại thời điểm này, hỗn hợp được để ủ ở nhiệt độ phòng. Nếu quá trình đông tụ diễn ra lâu hơn dự kiến, có thể ủ hỗn hợp trong khoảng 5 phút ở 37°C để thúc đẩy phản ứng. Chế phẩm tiểu cầu phải được tiệt trùng. Các thành phần máu phải được chuẩn bị theo các nguyên tắc Thực hành Sản xuất Tốt (GMP). Mỗi quy trình phải trải qua các thử nghiệm kiểm soát chất lượng, bao gồm: xác định thể tích, số lượng tiểu cầu, số lượng bạch cầu gây ô nhiễm và xét nghiệm nồng độ brinogen. Ứng dụng lâm sàng của PRP Sau khi ly tâm, thành phần tiểu cầu và huyết thanh (lớp trên cùng) của máu được tách ra và tiêm lại vào vùng cần điều trị."
-          },
-          {
-            "type": "paragraph",
-            "text": "Trong lĩnh vực da liễu và thẩm mỹ, PRP đã được sử dụng để điều trị:"
-          },
-          {
-            "type": "bullet",
-            "text": "Loét tĩnh mạch và động mạch ở chân • Loét bàn chân do tiểu đường • Loét do tỳ đè (loét giường) • Vùng lấy da để ghép • Bỏng nhiệt độ một và độ hai • Các vết thương ngoài da, vết cắt, vết trầy xước và vết thương cần phẫu thuật • Rối loạn rụng tóc — Liệu pháp PRP đã được chứng minh là có khả năng phục hồi các nang tóc đang ngủ yên và kích thích sự phát triển của chúng. tóc mọc mới"
-          },
-          {
-            "type": "bullet",
-            "text": "Sẹo sau chấn thương — Sự kết hợp giữa huyết tương giàu tiểu cầu (PRP) với mô mỡ ly tâm và phương pháp tái tạo bề mặt bằng laser phân đoạn giúp cải thiện vẻ ngoài thẩm mỹ của sẹo. • Trẻ hóa da mặt — Tiêm PRP có thể điều trị nếp nhăn, tổn thương do ánh nắng mặt trời và sự đổi màu da. kết hợp với các phương pháp điều trị khác Chuẩn bị PRP"
-          },
-          {
-            "type": "paragraph",
-            "text": "Máu được lấy ra và thêm chất chống đông. Hỗn hợp được ly tâm và tách thành ba lớp: huyết tương giàu tiểu cầu (PPP), huyết tương giàu tiểu cầu (PRP) và hồng cầu (RBC). Để tạo PRP, hồng cầu được loại bỏ và ly tâm lại. Phần lớn PPP bị loại bỏ, và sản phẩm cuối cùng chủ yếu bao gồm PRP với một lượng nhỏ PPP. Thrombin hoặc canxi clorua được thêm vào như một chất hoạt hóa tiểu cầu."
-          },
-          {
-            "type": "paragraph",
-            "text": "Điều trị da bằng kim và huyết tương giàu tiểu cầu (PRP): Các quy trình Phương pháp lăn kim được sử dụng để kích thích sản sinh collagen qua da nhằm giảm thiểu các khuyết điểm trên da. Cho đến nay, phương pháp lăn kim chủ yếu được đề xuất như một phương pháp hiệu quả để điều trị sẹo và nếp nhăn. Kim siêu nhỏ xuyên qua lớp biểu bì, chỉ gây ra vết châm nhỏ và vết thương sẽ lành nhanh chóng. Phương pháp lăn kim kích hoạt một loạt các yếu tố tăng trưởng, trực tiếp thúc đẩy giai đoạn trưởng thành của quá trình lành vết thương, do đó, sự xuyên thấu của kim siêu nhỏ vào da không tạo ra vết thương theo nghĩa cổ điển, mà gây ra các vết thương giả và quá trình lành vết thương bị rút ngắn, vì cơ thể bằng cách nào đó bị \"đánh lừa\" rằng đã có tổn thương xảy ra. Phương pháp lăn kim có thể tạo ra một kênh thông thoáng giúp các chất bôi ngoài da được hấp thụ hiệu quả hơn qua lớp da trên cùng, ví dụ như huyết tương giàu tiểu cầu (PRP). Công nghệ Đầu tiên, da mặt được khử trùng, sau đó bôi thuốc gây tê tại chỗ (EMLA) trong 60 phút. Phương pháp lăn kim được thực hiện bằng một dụng cụ chuyên dụng cao, một trục lăn rộng 10 mm, được trang bị 96 kim xếp thành 4 hàng. Các kim có chiều dài 1,5 mm và đường kính 0,25 mm. Tùy thuộc vào áp lực tác dụng, chúng xuyên vào mô sẹo từ 0,1 đến 1,3 mm. Trục lăn được lăn trên các vùng bị sẹo mụn theo 4 hướng: ngang, dọc và chéo, phải và trái. Bên trái khuôn mặt chỉ được điều trị bằng kỹ thuật lăn kim. PRP được thoa trước lên bên phải (Hình 9.6) và sau đó dụng cụ lăn kim được lăn tiếp. (a)(b)"
-          },
-          {
-            "type": "image",
-            "file": "img_043.jpg",
-            "width": 820,
-            "height": 325,
-            "figureCode": "Hình tr.93",
-            "caption": "HÌNH 9.6 (a) Châm kim tiếp theo là (b) tiêm PRP. (Với sự cho phép của Springer Science+Business Media: Kỹ thuật trẻ hóa môi và mắt không phẫu thuật, Nâng cơ mặt bằng chỉ không phẫu thuật, 2016, 85–96, Lovreglio R, Fabbrocini G, Delno M.)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
-            "type": "image",
-            "file": "img_044.jpg",
-            "width": 808,
-            "height": 332,
-            "figureCode": "Hình tr.94",
-            "caption": "HÌNH 9.7 Sẹo mụn trước (a) và 6 tháng sau điều trị (b) bằng phương pháp lăn kim kết hợp với PRP.",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Theo dõi lâm sàng."
-          },
-          {
-            "type": "bullet",
-            "text": "Thông thường, chương trình điều trị lão hóa da bao gồm ba buổi lăn kim cách nhau một tháng, và lần kiểm tra tiếp theo đầu tiên được thực hiện sau một tháng kể từ buổi thứ ba, sau đó từ 3 đến 6 tháng sau buổi cuối cùng. • Bệnh nhân được hướng dẫn sử dụng liệu pháp bôi ngoài da với chất làm mềm và kem làm dịu da trong 48 giờ sau mỗi buổi điều trị. Ngoài ra, cần tránh tiếp xúc với ánh nắng mặt trời bằng cách sử dụng kem chống nắng có chỉ số SPF 30 trở lên vào ban ngày. Kết quả lâm sàng"
-          },
-          {
-            "type": "paragraph",
-            "text": "Theo kinh nghiệm của chúng tôi, việc kết hợp sử dụng kim lăn da và PRP hiệu quả hơn trong việc cải thiện sẹo mụn so với chỉ sử dụng kim lăn da đơn thuần. Bệnh nhân lâm sàng đạt được một số cải thiện về độ mịn của da cũng như độ sâu và kích thước của sẹo. Số lần điều trị cần thiết thay đổi tùy thuộc vào phản ứng collagen của từng cá nhân, tình trạng mô và kết quả mong muốn, và bác sĩ da liễu sẽ quyết định cần từ hai đến sáu lần điều trị (Hình 9.7). Chỉ tự tiêu trong điều trị sẹo mụn Giới thiệu Nâng cơ mặt bằng chỉ khâu có gai là một kỹ thuật phẫu thuật xâm lấn tối thiểu được sử dụng rộng rãi để trẻ hóa khuôn mặt. Các thủ thuật này có thể nâng đỡ vùng da chảy xệ. Phương pháp điều trị bằng chỉ tự tiêu là một kỹ thuật tiên tiến hữu ích trong việc nâng đỡ và kéo căng các mô trên khuôn mặt và cơ thể. Việc giới thiệu gần đây các loại chỉ khâu tự tiêu có gai có thể là một lựa chọn thay thế tốt cho các thủ thuật xâm lấn hơn. Nhờ khả năng kích thích tái tạo mô thông qua hoạt hóa nguyên bào sợi, chỉ tự tiêu đã được đề xuất để điều trị sẹo mụn."
-          },
-          {
-            "type": "paragraph",
-            "text": "Trên toàn thế giới có rất nhiều loại gai móc với giá cả và chất liệu khác nhau, có thể chia thành hai loại."
-          },
-          {
-            "type": "paragraph",
-            "text": "1. Polydioxanone (PDO) 2. L-lactide-ε-caprolactone Vào cuối những năm 1990, Giáo sư Marlen Sulamanidze đã sử dụng chỉ khâu có gai hai chiều, được sản xuất bởi... với một polyme không hấp thụ (polypropylene), vào lớp dưới da của mặt [16]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Tuy nhiên, vấn đề phức tạp là các sợi chỉ không tự tiêu sẽ tồn tại vĩnh viễn trong mô mềm vùng mặt. Mức độ rất thấp. Vì lý do này, các thiết kế chỉ khâu có gai, tự tiêu mới đã ra đời. Năm 2008, ông đã tung ra thị trường thế giới ba dòng dây có thể tự tiêu: Nano, Excellence và Light Lift. Ông đã phát minh ra sợi chỉ đầu tiên sử dụng các sợi kéo vĩnh viễn trong polypropylene bằng kỹ thuật nâng không xâm lấn [17–20]. Công nghệ Đây là một phương pháp điều trị ngoại trú bằng phẫu thuật, được thực hiện có hoặc không có gây tê cục bộ tùy theo đánh giá y tế của từng trường hợp. Các sợi chỉ được đưa vào dưới da qua một lỗ nhỏ, dọc theo các đường căng da chính xác, bằng một kim mỏng hoặc kim có đầu tù (hình dạng đầu kim giúp giảm tổn thương cục bộ), tạo một lực kéo nhẹ để nâng các mô bị giãn. Các sợi chỉ bám vào da nhờ sự hiện diện của các neo đặc biệt (nút). Hiệu quả đạt được là do việc đưa sợi chỉ nâng cơ tuân theo lực kéo hình học, không có gì là ngẫu nhiên, và trên thực tế, phương pháp điều trị này đòi hỏi, ngoài kỹ năng thao tác nhất định, còn cần kiến thức sâu rộng về giải phẫu học. Chỉ định"
-          },
-          {
-            "type": "bullet",
-            "text": "Sẹo mụn teo: sẹo hình hộp và sẹo lượn sóng • Sẹo mụn teo với diện tích tổn thương dưới 30% diện tích mặt. • Sẹo mụn đơn lẻ Chỉ PDO Thiên nhiên"
-          },
-          {
-            "type": "paragraph",
-            "text": "PDO là một loại polymer của polylactic p-dioxanone, một vật liệu có khả năng tự phân hủy sinh học và kháng khuẩn, đã được sử dụng trong phẫu thuật và tương thích sinh học với lớp hạ bì. Đặc trưng Tương thích sinh học, khả năng kháng khuẩn nhờ tác động thủy phân trong vòng 6-8 tháng, sử dụng trong y tế và phẫu thuật. Các sợi chỉ tự tiêu PDO (độ dày: 0,05—0,19 mm, và chiều dài: 3–16 cm) được đặt bên trong của kim (26, 29 hoặc 30 gauge). Chức năng Các sợi PDO kích thích sinh học được cấy vào lớp biểu bì có khả năng kích thích các nguyên bào sợi, kích hoạt quá trình tổng hợp collagen tăng lên [21]. Sự dịch chuyển của mô da thông qua sợi chỉ đã được chứng minh là một cơ chế cơ bản trong quá trình phục hồi mô da đối với sẹo mụn. Tế bào được kích thích bởi sự hiện diện của một số hệ thống truyền tín hiệu được bố trí cơ học ở mức màng tế bào, trong đó hệ thống nổi tiếng nhất là integrin. Kích thích cơ học tác động lên ma trận ngoại bào bên ngoài thông qua integrin sẽ tạo ra một số thay đổi sinh học nội bào có thể kích hoạt các gen cụ thể. Các nguyên bào sợi đặc biệt nhạy cảm với các kích thích cơ học, và khi chịu tác động cơ học Sự kích thích này kích hoạt các gen sản sinh collagen và các protein khác. Khoảng thời gian Sau khoảng 6-8 tháng, các sợi chỉ sẽ được cơ thể hấp thụ hoàn toàn một cách tự nhiên và vô hại nhờ tác động thủy phân. Tuy nhiên, sự hỗ trợ cơ học vẫn ổn định trong 6-8 tháng và tạo ra sự kích thích nội sinh đáng kể, mang lại lợi ích lâu dài hơn."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sợi chỉ chứa l-lactide-ε-caprolactone Tính năng Sợi chỉ có chứa axit polylactic tương thích sinh học và có khả năng tự tiêu hoàn toàn. Chất caprolactone cho phép axit polylactic được hấp thụ dần dần và đảm bảo độ bền cơ học cũng như độ đàn hồi của sợi chỉ. Hơn nữa, khả năng kích thích sinh học của chúng có thể khôi phục độ sáng và màu sắc. Chức năng Các mao mạch vi tuần hoàn của các sợi chỉ gần tăng lên về số lượng khi các mao mạch ngoại vi và lòng mạch giãn rộng hơn. Các nghiên cứu đã chỉ ra rằng trong toàn bộ thời gian sau khi cấy chỉ, các mạch máu vẫn giãn rộng với tình trạng sung huyết liên tục, duy trì sự nuôi dưỡng vùng được điều trị bằng cách hình thành collagen, bromide và elastin mới. Các nguyên bào sợi của mô xơ được tạo ra khi đặt các sợi chỉ hoạt động chức năng; điều này có thể thấy từ sự gia tăng nhân và bào tương, với sự lan rộng của chất nhiễm sắc. Lớp mô liên kết, nơi sợi chỉ được cấy ghép, được xử lý bằng thuốc nhuộm xanh toluidine, chứa số lượng tế bào mast tăng lên, và đồng thời chúng tập trung vào các kênh mạch máu của vi tuần hoàn. Các tế bào mast trong các hạt của chúng chứa axit hyaluronic, một phức hợp polysaccharid, là thành phần cấu trúc của lớp hạt hạ bì nhú của biểu bì và cũng có trong các mạch máu nông của da. Có bằng chứng cho thấy việc giảm lượng axit hyaluronic ảnh hưởng đến tình trạng miễn dịch của da, và việc tiêm axit hyaluronic vào lớp hạ bì bên trong giúp cải thiện cấu trúc của da. Trong 40 ngày sau khi trồng, sợi trơn được bao quanh bởi một lớp vỏ mỏng gồm mô xơ liên kết [22–25]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Quá trình tái hấp thu bắt đầu sau khoảng 180 ngày kể từ khi cấy ghép và hoàn tất sau một năm. Kỹ thuật Các sợi chỉ được luồn dưới da qua một lỗ nhỏ, dọc theo các đường chính của sẹo, tạo lực kéo nhẹ để nâng các mô sẹo teo. Số lượng sợi chỉ được cấy ghép có thể thay đổi tùy thuộc vào chất liệu của sợi chỉ được sử dụng và hình dạng do người thực hiện lựa chọn. Để đặt một sợi chỉ riêng lẻ, bác sĩ phẫu thuật sẽ dẫn kim thẳng qua vết rạch và vào lớp dưới da. Đối với một số vị trí giải phẫu, việc uốn cong kim sẽ có lợi hơn vì nó dễ dàng theo sát các đường nét động trên khuôn mặt. Kim được đưa vào mặt phẳng này theo chuyển động zích zắc dọc theo quỹ đạo đã đánh dấu. Sau khi được cố định, việc đặt chỉ theo đường zích zắc này sẽ hạn chế chuyển động ngược chiều dọc theo chỉ và tạo ra một sợi chỉ được cấy ghép dài hơn quỹ đạo đã vẽ. Điều này tối đa hóa số lượng gai trong lớp dưới da và về mặt lý thuyết sẽ mang lại sự ổn định hơn cho vùng da được di chuyển. Sự di chuyển của kim và chỉ qua lớp dưới da thường được bệnh nhân dung nạp tốt. Nếu kim thẳng di chuyển nông hơn vào mặt phẳng này, điều đó sẽ ngay lập tức thể hiện rõ qua các vết lõm thẳng trên da phía trên. Nếu kim đâm vào lớp dưới da sâu hoặc tiếp cận màng cơ hoặc màng xương, bệnh nhân sẽ báo cáo cảm giác đau hoặc áp lực. Tại bất kỳ thời điểm nào, kim thẳng có thể được rút ra một phần hoặc hoàn toàn và đặt lại vị trí. Không cần gây tê và chỉ cần làm mát vùng được điều trị bằng đá khô là đủ [26,27]. Chống chỉ định"
-          },
-          {
-            "type": "bullet",
-            "text": "Mụn trứng cá cấp tính hiện tại hoặc các bệnh về da khác • Nhiễm trùng toàn thân • Tiền sử dị ứng • Điều trị bằng thuốc ức chế miễn dịch • Tăng huyết áp không kiểm soát hoặc phác đồ điều trị chống đông máu • Nhiễm herpes simplex tái phát (cần điều trị dự phòng bằng thuốc kháng virus)"
-          },
-          {
-            "type": "bullet",
-            "text": "Có khuynh hướng hình thành sẹo lồi • Mang thai hoặc đang cho con bú • Rối loạn đông máu • Bệnh tự miễn dịch Thuận lợi"
-          },
-          {
-            "type": "paragraph",
-            "text": "Được thiết kế để ít xâm lấn hơn, phương pháp này có thể làm giảm sẹo mụn nhanh hơn và ít rủi ro hơn so với phương pháp truyền thống. Và trong khi nâng cơ bằng chỉ thường mang lại kết quả rõ rệt gần như ngay lập tức và ít rủi ro cũng như bất tiện hơn so với các thủ thuật xâm lấn hơn, chi phí nâng cơ bằng chỉ lại khá hợp lý so với các lựa chọn truyền thống. Đây là một kỹ thuật tiên tiến trong lĩnh vực thẩm mỹ; quy trình này ít gây đau nhưng cải thiện tông màu da và vẻ ngoài của da. Nhược điểm Những hạn chế của các loại cấy ghép này bao gồm việc chỉ khâu nhô ra khỏi da, hiệu quả thẩm mỹ không đối xứng, thường cần phải chỉnh sửa bằng cách khâu thêm và độ bền của hiệu quả có hạn. Sau điều trị Thời gian hồi phục kéo dài từ 3 đến 4 ngày. Các biến chứng nhẹ như sưng, bầm tím và cảm giác “căng tức” thường tự hết trong vòng 1-3 tuần. Vì kỹ thuật này có thể được giải phóng bằng áp lực mạnh, bệnh nhân ban đầu phải tránh các bài tập thể dục hoặc vận động gắng sức có thể làm bong lớp da đã được siết chặt khỏi hàng trăm gai dọc theo đường khâu. Dữ liệu chưa được bình duyệt từ nhà sản xuất cho thấy ở chuột thí nghiệm, các mũi khâu này phát triển một lớp vỏ xơ, sau đó được tích hợp tốt vào lớp hạ bì và mô dưới da trong vài tháng. Một quá trình tương tự trên da người có thể dẫn đến hiệu quả thẩm mỹ lâu dài. Độ bền lâu dài thực sự của hiệu quả siết chặt của các mũi khâu này vẫn chưa được biết. Những người đầu tiên áp dụng phương pháp này đã chứng minh được việc duy trì hiệu quả thẩm mỹ trong vòng 6 tháng."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sau ca can thiệp, bệnh nhân sẽ phải:"
-          },
-          {
-            "type": "bullet",
-            "text": "Khử trùng các vị trí khâu bằng dung dịch sát khuẩn trong 3 ngày. • Không dùng đồ uống và thức ăn nóng trong 3 ngày. • Không uống đồ uống có cồn trong vòng 2-3 tuần. • Hạn chế hoạt động bắt chước trong 7 ngày • Hạn chế tập gym, xông hơi, bơi lội và tiếp xúc trực tiếp với ánh nắng mặt trời trong 3-5 tuần. • Uống kháng sinh trong 3-5 ngày nếu cần thêm gạc khâu cho ca phẫu thuật. • Nếu phẫu thuật được thực hiện ở vùng mặt, cổ hoặc bụng, hãy nằm ngửa khi ngủ với một chiếc gối kê bên cạnh. Kết quả"
-          },
-          {
-            "type": "paragraph",
-            "text": "Bệnh nhân điều trị lâm sàng đạt được một số cải thiện về độ mịn của da, cũng như độ sâu và kích thước của sẹo. Số lần điều trị cần thiết thay đổi tùy thuộc vào tình trạng mô và kết quả mong muốn của từng cá nhân, và sẽ do bác sĩ da liễu quyết định (Hình 9.8). Sau điều trị Hiệu quả làm mờ sẹo mụn nhanh chóng có thể thấy rõ ngay sau khi kết thúc điều trị. Bệnh nhân có thể trở lại các hoạt động bình thường ngay sau khi kết thúc điều trị. (a) (b)"
-          },
-          {
-            "type": "image",
-            "file": "img_045.jpg",
-            "width": 602,
-            "height": 760,
-            "figureCode": "Hình tr.98",
-            "caption": "HÌNH 9.8 Sẹo mụn trước (a) và hai tháng sau khi điều trị bằng chỉ PDO (b).",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sau 2 tháng Có sự cải thiện rõ rệt sau 1-2 tháng. Da cũng trở nên đều màu hơn. Sản phẩm giúp làm mờ các vết sẹo mụn. Phản ứng bất lợi và cách xử lý biến chứng Phản ứng bất lợi thường gặp nhất là phù nề và đỏ da trong vòng 24-48 giờ sau điều trị và tụ máu nhẹ tạm thời tại vị trí cấy ghép đang cứng lại. Tình trạng nhạy cảm cao ở vùng điều trị thường biến mất trong vòng 1-3 ngày sau điều trị. Trong trường hợp nghiêm trọng, có thể lấy chỉ ra sau 20 ngày bằng một vết rạch nhỏ và dùng kẹp để lấy chỉ. Huyết tương giàu tiểu cầu Fabbrocini G, De Padova MP, Tosti A, eds. Springer, 2016, 85–96. Sợi polylactic tự tiêu Phẫu thuật tái tạo. 2008;121:102e–8e. 10 Liệu pháp quang nhiệt phân đoạn trong điều trị sẹo mụn Gillian Beer, Patrick M. Zito, Adrianna Gonzalez và Kenneth R. Beer"
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
           }
         ]
       },
       {
-        "id": "u6_s2",
-        "code": "6.2",
-        "title": "Liệu pháp Lăn kim Y khoa (Microneedling / PCI) (Phần 2)",
+        "id": "sec-6-3",
+        "code": "6.3",
+        "title": "Chống chỉ định và phối hợp hoạt chất",
         "blocks": [
           {
             "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
+            "text": "Không lăn qua vùng mụn mủ đang hoạt động"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tuyệt đối tránh lăn kim trực tiếp lên các nốt mụn viêm, mụn mủ đang hoạt động hoặc tổn thương Herpes simplex vì sẽ làm phát tán vi khuẩn và virus khắp mặt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chỉ thoa các sản phẩm vô khuẩn, không chứa hương liệu hoặc chất bảo quản gây u hạt (như HA thuần khiết hoặc PRP) ngay trong và sau khi lăn kim."
+          },
+          {
+            "type": "callout",
+            "style": "pearl",
+            "text": "Một liệu trình lăn kim chuẩn cần 4–6 buổi cách nhau mỗi 4 tuần; quá trình tái cấu trúc collagen tiếp tục diễn ra trong 3–6 tháng sau buổi cuối cùng."
           }
         ]
       }
@@ -1331,192 +692,118 @@ window.BOOK_CHAPTERS = [
   {
     "id": "7",
     "label": "Chương 7",
+    "shortLabel": "Ch.7",
     "title": "Laser Phân đoạn & Thiết bị Năng lượng (RF, HIFU, Laser Mạch máu)",
     "sections": [
       {
-        "id": "u7_s1",
+        "id": "sec-7-1",
         "code": "7.1",
-        "title": "Laser Phân đoạn & Thiết bị Năng lượng (RF, HIFU, Laser Mạch máu)",
+        "title": "Nguyên lý quang nhiệt phân đoạn (Fractional Photothermolysis)",
         "blocks": [
           {
-            "type": "bullet",
-            "text": "Sẹo mụn là một vấn đề thẩm mỹ nghiêm trọng đối với nhiều thanh thiếu niên cũng như người lớn. • Phương pháp quang nhiệt phân đoạn chỉ điều trị một phần nhỏ của da. • Có nhiều thiết bị laser phân đoạn khác nhau, mỗi thiết bị lại khác nhau về loại nguồn laser. Các thiết lập điều trị, kích thước điểm và độ sâu điều trị. • Việc lựa chọn thiết bị cắt bỏ phân đoạn nào phù hợp phụ thuộc vào loại và độ sâu của khối u. bao gồm cả mức độ sẹo, loại da và khả năng chịu đựng rủi ro của bệnh nhân. • Có nhiều phát triển laser mới đang được nghiên cứu, bao gồm cả laser CO2 phân đoạn mới. Các hệ thống laser không cần gây mê và được dung nạp tốt. Giới thiệu"
-          },
-          {
-            "type": "paragraph",
-            "text": "Việc sử dụng laser để điều trị sẹo mụn đã có từ nhiều thập kỷ trước. Ban đầu, việc sử dụng laser nhuộm xung được khuyến cáo để giảm mẩn đỏ liên quan đến sẹo mụn. Tuy nhiên, khi công nghệ phát triển, rõ ràng là những cải thiện đáng kể về hình dạng và độ sâu của sẹo mụn (Hình 10.1) có thể đạt được bằng cách sử dụng quang nhiệt phân đoạn. Ban đầu được phát triển bởi Manstein et al., quang nhiệt phân đoạn là một công nghệ loại bỏ các phần của da bằng cách gây ra các vùng tổn thương nhiệt siêu nhỏ [1]. Quang nhiệt phân đoạn loại bỏ các phần của da trong khi quang nhiệt phân đoạn không loại bỏ làm nóng các cột da. Vùng da còn nguyên vẹn sau đó hỗ trợ quá trình chữa lành bằng cách loại bỏ các mảnh vụn hoại tử. Với phương pháp phân nhiệt phân đoạn, tổn thương nhiệt trải rộng trên lớp biểu bì và lớp hạ bì nông. Lớp sừng có thể được bảo tồn tương đối tùy thuộc vào mức năng lượng được sử dụng [2]. Cuối cùng, mức năng lượng được sử dụng sẽ quyết định độ sâu và đường kính. Kể từ khi nhận ra vai trò của nó trong việc tái tạo bề mặt da, cả laser phân đoạn xâm lấn và không xâm lấn đều được sử dụng để điều trị sẹo mụn, ngoài ra còn điều trị sẹo do phẫu thuật và chấn thương. Thêm vào đó, việc sử dụng nhiều phương pháp điều trị bổ trợ khác nhau như yếu tố tăng trưởng, tế bào gốc và các loại laser khác kết hợp với nhiệt phân phân đoạn đã mở ra một kỷ nguyên mới trong điều trị sẹo mụn. Trong khi các phương pháp điều trị sẹo mụn trước đây bao gồm phương pháp tách mô dưới da, lột da bằng axit trichloroacetic (TCA) và phẫu thuật chỉnh hình, thì các loại laser phân đoạn mới hơn hứa hẹn mang lại sự an toàn và hiệu quả, giúp cải thiện đáng kể tình trạng sẹo mụn. Kể từ ấn bản trước của cuốn sách này, các nghiên cứu mới hơn và công nghệ được cải tiến đã đưa việc sử dụng laser lên hàng đầu trong điều trị sẹo mụn. Chương này sẽ xem xét các dữ liệu mới nhất cũng như xem xét một số hướng đi trong tương lai. Vai trò của phương pháp tái tạo bề mặt da bằng laser phân đoạn xâm lấn, phương pháp tái tạo bề mặt da bằng laser phân đoạn không xâm lấn và sự kết hợp của các phương pháp điều trị này với các phương pháp khác sẽ được xem xét."
-          },
-          {
-            "type": "paragraph",
-            "text": "Tái tạo bề mặt bằng phương pháp cắt bỏ từng phần Phương pháp tái tạo bề mặt da bằng laser CO2 đã được sử dụng để điều trị da trong hơn 20 năm. Mặc dù các loại laser ban đầu được sử dụng để điều trị lão hóa do ánh nắng mặt trời, nhưng sau đó chúng đã được sử dụng để điều trị sẹo do chấn thương, phẫu thuật, bỏng và mụn trứng cá. Phương pháp tái tạo bề mặt bằng laser sử dụng năng lượng ánh sáng để phá hủy các lớp tế bào da. Xung quanh... Normal Ice pick Rolling Boxcar Hypertrophic Brown spot hyperpigment"
-          },
-          {
-            "type": "image",
-            "file": "img_046.jpg",
-            "width": 504,
-            "height": 339,
-            "figureCode": "Hình tr.101",
-            "caption": "Hình minh họa trang 101 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Vùng cắt bỏ là vùng mô bị đông tụ do nhiệt. Sau chấn thương, một quá trình sửa chữa xảy ra, tạo ra collagen, sợi đàn hồi và biểu bì mới. Các phiên bản mới hơn của máy laser CO2 sử dụng chùm tia laser phân đoạn thay vì các thiết bị không phân đoạn. Bằng cách đó, các cột tế bào vẫn còn nguyên vẹn. Những cột tế bào không bị tác động này giúp trẻ hóa làn da. Khi được sử dụng trên sẹo mụn, sự hình thành collagen và biểu mô mới có thể cải thiện vẻ ngoài của chúng. Trong vài năm qua, việc sử dụng laser để điều trị sẹo mụn đã có nhiều cải tiến. Bằng cách kết hợp các phương pháp, việc điều trị sẹo mụn đã được cải thiện đáng kể. Có rất nhiều nhà sản xuất laser CO2. Mỗi nhà sản xuất đều có những ưu điểm và rủi ro riêng. Nhiều nhà sản xuất xuất sắc sản xuất laser CO2 và mỗi nhà sản xuất đều có các thiết lập riêng. Tại văn phòng của Tiến sĩ Beer, laser CO2 Lumenis được sử dụng. Phương pháp này sử dụng laser và các cài đặt được đề cập sẽ được cung cấp cho thiết bị đó. Đối với một số vết sẹo nông, đầu điều trị Active FX được sử dụng. Nó có kích thước điểm 1,3 mm, phù hợp với kích thước của nhiều vết sẹo mụn nhỏ và kích thước điểm này có thể được điều chỉnh theo nhiều kiểu và mật độ khác nhau. Điều này cho phép điều chỉnh laser để cung cấp lượng năng lượng khác nhau cho các mật độ khác nhau. Active FX tạo ra “một miệng hố nông, rộng có thể kéo dài vào lớp hạ bì nhú nông” [4]. Sau khi gây tê, có thể sử dụng các cài đặt từ 85 đến 125 mJ với mật độ từ 2 đến 4. Các hình dạng và kích thước khác nhau cho kiểu chùm tia được sử dụng tùy thuộc vào kích thước và sự phân bố của sẹo. Khi sử dụng Active FX, Ramsdell khuyến nghị cài đặt cho mặt khoảng 100–125 mJ với cài đặt mật độ từ 2 đến 4, mật độ cao hơn được sử dụng cho sẹo mụn [4]. Sau quá trình này, collagen và biểu mô mới sẽ phát triển, có tác động đáng kể đến việc làm mờ sẹo. Sẹo sâu hơn có thể được điều trị bằng đầu điều trị DEEP FX, có kích thước chùm tia là 0,12 mm. Khi sử dụng thiết bị này, cài đặt DEEP FX từ 15 đến 22,5 sẽ tạo ra các cột tổn thương hẹp, sâu sẽ được sửa chữa bằng collagen, elastin và biểu mô mới. Độ sâu của phương pháp này đã được chứng minh là 416 µm ở mức 15 mJ, tương ứng tốt với độ sâu của nhiều vết sẹo mụn [5]. Khoảng thời gian lý tưởng giữa các lần điều trị đã là chủ đề tranh luận sôi nổi. Một nhóm tác giả đã so sánh các lần điều trị được thực hiện sau 1 tháng với các lần điều trị được thực hiện sau 3 tháng [6]. Các bệnh nhân được chọn cho lần điều trị này đã được điều trị sẹo mụn bằng laser CO2. Laser được sử dụng là Lumenis Ultra Pulse với DEEP FX ở mức 17,5–22,5 mJ với mật độ 3. Sau đó là điều trị Active FX với mức cài đặt 100 mJ và mật độ 3. Sau điều trị, cả hai nhóm đều có kết quả tương tự nhau và không có sự khác biệt về tác dụng phụ. Mặc dù mẫu nhỏ (13 người), dữ liệu cho thấy cả hai nhóm đều cải thiện nhờ điều trị bằng laser. Nghiên cứu này khẳng định hiệu quả của laser CO2 trong điều trị sẹo mụn. Các phương pháp điều trị kết hợp cho sẹo mụn Một sự kết hợp bao gồm nhiều phương thức sử dụng TCA 20%, cắt bỏ mô dưới da và tái tạo bề mặt bằng laser CO2 phân đoạn [7]. Sự kết hợp này đã được sử dụng trên 114 bệnh nhân chủ yếu có sẹo mụn cuộn. Sau đó Với các phương pháp điều trị này, 90% bệnh nhân được điều trị “hài lòng” với kết quả. Nghiên cứu này không được thực hiện theo phương pháp mù đôi và sử dụng thang điểm bốn bậc đơn giản thay vì phân tích hình ảnh để xác định sự cải thiện. Tuy nhiên, việc 90% bệnh nhân thấy có sự cải thiện là một kết quả đáng kể. Một phương pháp điều trị kết hợp khác xem xét vai trò của laser trong điều trị sẹo mụn đã so sánh việc ghép mỡ tự thân với huyết tương giàu tiểu cầu (PRP) có hoặc không có laser CO2 phân đoạn [8]. Các tác giả này đã sử dụng ghép tự thân với PRP để điều trị sẹo mụn teo ở 30 bệnh nhân và đo mức độ cải thiện bằng thang điểm FACE-Q. Thang điểm FACE-Q là một công cụ đánh giá kết quả do bệnh nhân báo cáo (PRO) được sử dụng để đo lường sự hài lòng về các thủ thuật trên khuôn mặt. Nó bao gồm hơn 40 thang điểm và danh sách kiểm tra được thiết kế để đo lường các tác dụng phụ, ngoại hình, chất lượng cuộc sống liên quan đến sức khỏe. PRP được thu hoạch bằng ống RegenLab THT. Việc sử dụng laser CO2 với sự kết hợp này không mang lại lợi thế nào so với nhóm không sử dụng laser. Các tác giả kết luận rằng cả hai nhóm đều được hưởng lợi từ phương pháp ghép vi mô/PRP mà không có lợi ích nào từ laser. Ramsdell ủng hộ việc sử dụng phương pháp cắt bỏ bằng dụng cụ bấm lỗ trước khi điều trị sẹo rỗ bằng laser CO2. Đối với phương pháp điều trị này, các vết sẹo hình mũi nhọn (Hình 10.1) được gây tê bằng lidocaine 1% và sử dụng các dụng cụ sinh thiết nhỏ (2–3 mm) để cắt sẹo. Sử dụng kẹp, vết sẹo được nâng lên và cố định vào vị trí sao cho bề mặt tiếp xúc với vùng da liền kề. Sau khoảng 7–10 ngày, chỉ khâu có thể được tháo ra và sử dụng laser CO2 để tái tạo bề mặt vùng da đó bằng các thiết lập đã nêu trước đó. Với sự kết hợp này, có thể đạt được những cải thiện đáng kể đối với các vết sẹo khó điều trị. PRP kết hợp với laser CO2 cũng đã được sử dụng để điều trị sẹo mụn. Một nghiên cứu đã so sánh 16 bệnh nhân bị sẹo mụn được điều trị bằng laser CO2 [9]. Trong quá trình điều trị, laser được thực hiện ở cả hai bên và sau đó một nửa khuôn mặt được điều trị bằng PRP trong khi nửa còn lại được điều trị bằng cách tiêm dung dịch muối sinh lý. Các tác giả kết luận rằng cả hai bên đều có kết quả tương tự về cải thiện sẹo nhưng bên được điều trị bằng PRP có nhiều tác dụng phụ hơn đáng kể dưới dạng thời gian ban đỏ và phù nề kéo dài hơn. Phẫu thuật cắt bỏ một phần không xâm lấn Laser phân đoạn không xâm lấn rất hữu ích trong điều trị sẹo mụn. Đối với những bệnh nhân có sẹo mụn nông hoặc không có thời gian cho một quy trình xâm lấn hoàn toàn, phương pháp làm mới bề mặt không xâm lấn là một lựa chọn tuyệt vời. Thông thường, các thiết bị này được sử dụng cho sẹo nông trong một loạt các liệu trình điều trị cách nhau vài tuần hoặc vài tháng. Laser không xâm lấn không làm bốc hơi da. Thay vào đó, chúng làm nóng các mô và kích thích các cơ chế sửa chữa để tái tạo. Tổn thương do laser gây ra ít hơn so với laser xâm lấn và dẫn đến quá trình lành vết thương nhanh hơn. Các phương pháp điều trị bằng laser không xâm lấn đã được sử dụng để điều trị sẹo mụn trên da sẫm màu. Một nghiên cứu đã đánh giá việc sử dụng laser không xâm lấn cho loại Fitzpatrick IV–VI [10]. Các tác giả này đã điều trị cho bệnh nhân có loại da IV–VI bị sẹo mụn bằng laser phân đoạn không xâm lấn (Hình 10.2). Để đủ điều kiện tham gia nghiên cứu, các đối tượng cần có ít nhất năm vết sẹo mụn. Các vết sẹo phải đối xứng mới đủ điều kiện được điều trị. Các nhà nghiên cứu đã sử dụng laser Fraxel 1550 nm với các cài đặt mật độ khác nhau (200 so với 393 vùng điều trị vi nhiệt [MTZ]) nhưng cùng một năng lượng (40 mJ) để điều trị cho bệnh nhân cách nhau 4 tuần. Những bệnh nhân hoàn thành bốn lần điều trị nhận thấy sự cải thiện về ngoại hình của các vết sẹo ở cả hai cài đặt với sự khác biệt tối thiểu giữa các mật độ được sử dụng. Họ kết luận rằng laser này an toàn và hiệu quả trong điều trị sẹo mụn. Tuy nhiên, họ ghi nhận tỷ lệ tăng sắc tố da sau thủ thuật khá cao. Tác dụng phụ này xảy ra nhiều hơn đáng kể ở các mức mật độ laser cao hơn."
-          },
-          {
-            "type": "paragraph",
-            "text": "Phẫu thuật cắt bỏ từng phần so với phẫu thuật cắt bỏ từng phần không cắt bỏ Ai cũng biết rằng phương pháp tái tạo bề mặt da bằng laser phân đoạn mang lại những cải thiện đáng kể trong việc điều trị sẹo mụn. Tuy nhiên, phương pháp điều trị này có liên quan đến nhiều tác dụng phụ bao gồm ban đỏ dai dẳng, sẹo, nhiễm trùng và thay đổi sắc tố. Các nhà nghiên cứu đã nghiên cứu xem liệu những rủi ro biến chứng có đáng để đánh đổi lấy sự cải thiện sẹo mụn hay không. Một nhóm tác giả đã so sánh laser CO2 phân đoạn bóc tách với laser CO2 bóc tách thông thường. (không phân đoạn), Er:YAG và erbium phân đoạn 1550 nm [11]. Các nhà nghiên cứu trong nhóm này đã tiến hành xem xét hồi cứu 58 bệnh nhân được điều trị sẹo mụn. Các thiết lập được sử dụng cho quá trình bào mòn (a)(b) (c)(d)"
-          },
-          {
-            "type": "image",
-            "file": "img_047.jpg",
-            "width": 632,
-            "height": 622,
-            "figureCode": "Hình tr.103",
-            "caption": "Hình minh họa trang 103 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Laser phân đoạn được thiết lập với năng lượng “50 mJ, công suất 30 W và mật độ 150 điểm/cm2”. Tổng cộng có từ ba đến năm buổi điều trị được thực hiện. Đối với laser phân đoạn không xâm lấn, các thiết lập như sau: “30 mJ/MTZ và tổng mật độ 2500 MTZ/cm2. Mức độ điều trị dao động từ 4 đến 6”. Mỗi bệnh nhân được điều trị từ ba đến năm lần. Laser Er:YAG và laser CO2 không phân đoạn cũng được sử dụng trong nghiên cứu này nhưng hiện không còn được sử dụng phổ biến, vì vậy chúng không được mô tả chi tiết ở đây. Các tác giả nhận thấy rằng tất cả các nhóm đều được hưởng lợi từ các phương pháp điều trị mặc dù một số nhóm phải lặp lại sau 6-12 tháng. Dữ liệu cho thấy laser phân đoạn xâm lấn có hiệu quả tương đương với laser CO2 không phân đoạn với tình trạng đỏ da ít hơn đáng kể. Điều thú vị là, những người được điều trị bằng laser phân đoạn không xâm lấn có sự cải thiện ít hơn đáng kể và ít hài lòng hơn so với những bệnh nhân được điều trị bằng laser xâm lấn. Dựa trên nghiên cứu này, có vẻ hợp lý khi sử dụng phương pháp tái tạo bề mặt da bằng laser phân đoạn (ablative fractional resurfacing) làm phương pháp điều trị chính cho sẹo mụn từ mức độ trung bình đến nặng. Các tác giả tin rằng ba lần điều trị với khoảng thời gian 2 tháng giữa mỗi lần là phương pháp điều trị tốt nhất cho loại sẹo mụn này. Bản tóm tắt Việc điều trị sẹo mụn có thể phức tạp, đòi hỏi sự hiểu biết cân bằng về các loại da, phân loại sẹo mụn, độ sâu của sẹo, các thiết lập laser và sự tương tác giữa laser xâm lấn và không xâm lấn trên các loại da khác nhau. Laser phân đoạn không xâm lấn và xâm lấn đều đóng vai trò trong điều trị sẹo mụn. Nhiều phương pháp khác nhau đang được kết hợp với laser phân đoạn như PRP và lột da bằng TCA, nhưng cần nhiều nghiên cứu hơn trước khi đưa ra các khuyến nghị dứt khoát."
-          },
-          {
-            "type": "paragraph",
-            "text": "Các nghiên cứu rất khó so sánh với nhau do các thông số nghiên cứu khác nhau. Vì lý do này, đối với bệnh nhân châu Á, có vẻ như số lượng điều trị nhiều hơn với cài đặt thấp hơn mang lại hiệu quả với nguy cơ tăng sắc tố sau viêm thấp hơn [12]. Ở các loại da Fitzpatrick IV–VI, tái tạo bề mặt phân đoạn không xâm lấn là một phương pháp điều trị hiệu quả cho sẹo mụn; tuy nhiên, cần phải thận trọng để tránh tăng sắc tố [10]. Nên sử dụng nhiệt độ thấp hơn và các biện pháp bảo tồn để ngăn ngừa tăng sắc tố sau viêm. 11 Các thiết bị không xâm lấn và xâm lấn trong điều trị sẹo mụn Vic A. Narurkar"
-          },
-          {
             "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Laser không xâm lấn và laser xâm lấn. • Sẹo mụn. • Các liệu pháp kết hợp. Giới thiệu"
+            "text": "Cột vi nhiệt (MTZ) và cầu da lành xung quanh"
           },
           {
             "type": "paragraph",
-            "text": "Sẹo mụn có nhiều dạng khác nhau và cần một phương pháp điều trị đa chiều để đạt hiệu quả. Sẹo có thể là sẹo teo, sẹo phì đại, sẹo có bờ sắc nét, sẹo không đồng nhất, sẹo giãn được hoặc không giãn được. Các bất thường trên bề mặt da có thể bao gồm ban đỏ, giảm sắc tố và tăng sắc tố. Sự ra đời của laser, nguồn sáng và sóng cao tần đã góp phần đáng kể vào việc điều trị và quản lý sẹo mụn. Điều cần thiết là phải hiểu rõ chỉ định của từng loại thiết bị để xây dựng một phác đồ điều trị hiệu quả cho sẹo mụn. Chương này sẽ xem xét các nguồn sáng, laser không xâm lấn và xâm lấn, cũng như các thiết bị sóng cao tần trong điều trị sẹo mụn."
+            "text": "Laser phân đoạn tạo ra hàng nghìn cột tổn thương nhiệt siêu nhỏ (Microthermal Treatment Zones - MTZ) đi sâu vào trung bì, xen kẽ với các đảo mô lành bao quanh giúp thượng bì tái biểu mô hóa chỉ trong 24–72 giờ."
           },
           {
             "type": "paragraph",
-            "text": "Đèn flash - Laser nhuộm xung ở bước sóng 585 và 595 nm Laser nhuộm xung đèn tro (FPDL) là một trong những loại laser đầu tiên được sử dụng để điều trị sẹo phì đại và sẹo đỏ [1,2]. Mục tiêu chính của FPDL là oxyhemoglobin. Do đó, mục tiêu chính của việc sử dụng thiết bị này là cải thiện tình trạng đỏ da, thường nổi bật ở các vết sẹo mụn trứng cá giai đoạn đầu. Ngoài hiện tượng đỏ da, người ta còn quan sát thấy sự cải thiện về kết cấu của sẹo, dẫn đến giả thuyết rằng phương pháp này tham gia vào quá trình tái tạo da và sản sinh collagen không xâm lấn. Cường độ xung laser xung (FPDL) cao hơn được chỉ định cho sẹo phì đại và cường độ thấp hơn cho sẹo teo. FPDL cũng được chứng minh là có tác dụng cải thiện mụn trứng cá đang hoạt động, mặc dù đây là một chủ đề gây tranh cãi. Cơ chế làm sạch mụn trứng cá liên quan đến tổn thương tuyến bã nhờn và tiêu diệt vi khuẩn Propionibacterium acnes. Nồng độ RNA thông tin (mRNA) của yếu tố tăng trưởng chuyển đổi (TGF)-β1 đã được chứng minh là tăng lên ở bệnh nhân sau khi điều trị bằng FPDL. TGF-β được biết đến là một chất kích thích mạnh mẽ cho quá trình tân tạo collagen và cũng thúc đẩy quá trình giảm viêm, điều này có thể giải thích lợi ích kép của FPDL trong việc giải quyết mụn trứng cá đang hoạt động/giảm đỏ da và cải thiện lâu dài sẹo mụn. Thông thường cần từ ba đến năm buổi điều trị FPDL cách nhau 4-6 tuần (Hình 11.1)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Nguồn sáng băng thông rộng có bộ lọc (Ánh sáng xung cường độ cao) Ánh sáng băng thông rộng sử dụng các bộ lọc chọn lọc, phần lớn nằm trong dải ánh sáng nhìn thấy được. Do đó, việc sử dụng các thiết bị này theo cách tương tự như FPDL để điều trị mụn trứng cá không xâm lấn là phù hợp. (b) (Một)"
-          },
-          {
-            "type": "image",
-            "file": "img_048.jpg",
-            "width": 609,
-            "height": 228,
-            "figureCode": "Hình tr.106",
-            "caption": "HÌNH 11.1 Sẹo mụn đỏ có thể giãn nở (a) trước và (b) sau ba lần điều trị bằng laser nhuộm xung đèn tro 585 nm.",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "sẹo [3]. Cũng như với FPDL, thường cần ba đến năm buổi điều trị và các chỉ định tương tự như với FPDL—chủ yếu là sẹo teo và sẹo phì đại nhẹ, với mục tiêu chính là cải thiện tình trạng đỏ da có thể nhìn thấy. Tình trạng mụn trứng cá đang hoạt động cũng được cải thiện đồng thời. Liệu pháp quang khí nén Liệu pháp quang khí nén sử dụng các photon có bước sóng thấp hơn trong phạm vi 420–500 nm làm nguồn sáng băng thông rộng so với các bộ lọc ánh sáng nhìn thấy truyền thống trong ánh sáng băng thông rộng [4]. Một lực hút chân không đồng thời được áp dụng tại thời điểm chiếu sáng, cho phép các mục tiêu trên da nằm gần bề mặt hơn, cho phép chiếu sáng hiệu quả hơn. Các thiết bị này chủ yếu điều trị mụn trứng cá đang hoạt động, vì mục tiêu là vi khuẩn Propionibacterium acnes. Những cải thiện tinh tế đối với các vết sẹo nông, không giãn nở và đỏ, tương tự như những cải thiện với FPDL và ánh sáng xung cường độ cao (IPL) cũng được ghi nhận (Hình 11.2). Cũng có thể việc kéo căng da bằng lực hút chân không có thể tạo ra một số lực cơ học có thể dẫn đến tái tạo da lâu dài. Laser xung dài 1064 nm Các laser xung dài (LP) 1064 nm ban đầu được phát triển để triệt lông trên da có tông màu tối. Sự cải thiện đồng thời về kết cấu và tông màu da đã được quan sát thấy ở những bệnh nhân triệt lông, dẫn đến việc các bác sĩ sử dụng loại laser này để điều trị sẹo sau mụn. Chất hấp thụ chính của laser LP 1064 nm là nước, với một phần hấp thụ bởi hemoglobin, mặc dù ít hơn đáng kể so với các nguồn FPDL và IPL. Do đó, tương tự như các thiết bị không xâm lấn khác, LP 1064 cũng được chỉ định. (b) (Một)"
+            "text": "Hai nhóm chính gồm laser phân đoạn bóc tách (CO2 10.600 nm, Er:YAG 2.940 nm) cho hiệu quả tái tạo mạnh nhất và không bóc tách (Er:Glass 1.540/1.550 nm) ít nghỉ dưỡng hơn."
           },
           {
             "type": "image",
             "file": "img_049.jpg",
             "width": 612,
             "height": 239,
-            "figureCode": "Hình tr.106",
-            "caption": "HÌNH 11.2 Cải thiện đồng thời tình trạng mụn trứng cá đang hoạt động và sẹo mụn đỏ có thể giãn nở (a) trước và (b) sau năm lần điều trị bằng liệu pháp quang khí nén.",
+            "figureCode": "Hình 7.1",
+            "caption": "So sánh độ sâu cột vi nhiệt của laser phân đoạn bóc tách và không bóc tách.",
             "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-7-2",
+        "code": "7.2",
+        "title": "RF vi kim (Microneedling RF) và Laser Mạch máu",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Giải pháp tối ưu cho da châu Á và sẹo kèm hồng ban (PIE)"
           },
           {
             "type": "paragraph",
-            "text": "Bước sóng vốn có của các thiết bị này cũng khiến chúng trở thành lựa chọn tốt hơn để điều trị các tông màu da sẫm hơn. Điều cần thiết là phải sử dụng năng lượng thấp hơn và khả năng làm mát tốt với các thiết bị này, vì năng lượng cao hơn và khả năng làm mát kém thực sự có thể thúc đẩy hình thành sẹo. Mô học cho thấy sự hình thành collagen mới, tương tự như những gì được thấy với các thiết bị không xâm lấn khác. Khoảng thời gian điều trị là 2-4 tuần và cần ba đến năm buổi điều trị. Laser Q-Switched 1064 nm Laser Q-switched 1064 nm sử dụng màn chắn quang cơ, cho phép phát xung laser trong nano giây ở bước sóng 1064 nm. Laser này ban đầu được phát triển để điều trị hình xăm trang trí bằng mực xanh đen. Cơ chế xóa hình xăm chủ yếu là quang âm, trong khi cơ chế tái tạo da đối với sẹo mụn là sự kết hợp giữa hiệu ứng quang âm và hấp thụ nước, dẫn đến tái tạo collagen da [7]. Đây là loại laser an toàn nhất đối với tông màu da tối hơn và không cần làm mát tiếp xúc. Mức năng lượng thấp hơn được chỉ định cho sẹo mụn, so với việc xóa hình xăm trang trí. Cần từ ba đến năm buổi điều trị, cách nhau 4-6 tuần. Laser xung picosecond 755 và 1064 nm Sự tiến bộ gần đây nhất trong laser điều trị sẹo mụn sử dụng laser xung picosecond có thời lượng 755 và 1064 nm [8,9]. Laser picosecond chủ yếu sử dụng năng lượng quang âm thay vì quang nhiệt. Sự chiếm ưu thế của năng lượng quang âm làm giảm nguy cơ tổn thương nhiệt và do đó tăng tính an toàn, đặc biệt là ở những người có tông màu da tối hơn. Bộ tách chùm tia ba chiều trong miền picosecond và mảng thấu kính nhiễu xạ trong miền picosecond tạo ra chủ yếu các hiệu ứng ở lớp hạ bì dẫn đến sự hình thành collagen mới. Laser 1320 nm Tia laser 1320 nm là tia laser đầu tiên được nghiên cứu đặc biệt để làm phẳng bề mặt nếp nhăn không xâm lấn. Cơ chế là sử dụng bước sóng 1320 nm, có khả năng xuyên sâu vào lớp hạ bì, bỏ qua lớp biểu bì và bảo vệ lớp biểu bì bằng cách làm mát bằng chất làm lạnh. Kết quả đối với nếp nhăn nhìn chung không khả quan, nhưng kết quả đối với sẹo mụn không giãn nở thì tốt hơn [10]. Laser điốt 1450 nm Cũng như laser 1320 nm, laser diode 1450 nm ban đầu được phát triển để làm phẳng bề mặt các nếp nhăn mà không cần xâm lấn. Một quan sát tình cờ về laser 1450 nm là tác dụng của nó lên tuyến bã nhờn, gây hoại tử nhiệt [11]. Do đó, các tổn thương mụn trứng cá hoạt động đã được cải thiện sau một loạt các liệu trình điều trị. Sự hấp thụ nước không chọn lọc và khả năng thâm nhập sâu hơn cho phép tái tạo da và hình thành collagen mới đồng thời, cho phép laser này cũng được sử dụng để điều trị sẹo. Khả năng thâm nhập sâu hơn cho phép điều trị các vết sẹo đáng kể hơn, không giống như một số thiết bị không xâm lấn khác như laser FPDL, IPL và 1064 nm. Sẹo teo, cũng như sẹo phì đại đều có thể được điều trị thành công. Một loạt ba đến năm lần điều trị, cách nhau 4-6 tuần được chỉ định. Việc cải thiện mụn trứng cá đồng thời cũng là một lợi ích bổ sung. Yếu tố hạn chế chính của laser diode 1450 nm là cảm giác khó chịu đáng kể, đòi hỏi phải sử dụng thuốc gây tê tại chỗ mạnh."
+            "text": "Sóng cao tần vi kim (RF microneedling) đưa kim cách điện hoặc không cách điện trực tiếp vào trung bì rồi phát năng lượng nhiệt tại đầu kim, bỏ qua lớp thượng bì giàu melanin nên giảm tối đa nguy cơ PIH."
           },
           {
             "type": "paragraph",
-            "text": "Laser phân đoạn không xâm lấn 1540 và 1550 nm Bước tiến quan trọng nhất trong điều trị sẹo mụn là sự phát triển của phương pháp làm phẳng bề mặt bằng laser phân đoạn không xâm lấn trong vùng hồng ngoại giữa [12,13]. Những laser này ban đầu được phát triển (b) (Một)"
+            "text": "Laser nhuộm xung (PDL 595 nm) hoặc IPL/KTP rất hữu ích để làm mờ nhanh các vết hồng ban sau mụn (PIE) và làm mềm sẹo phì đại."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Thiết bị năng lượng",
+              "Bước sóng / Cơ chế",
+              "Ưu thế và Chỉ định chính"
+            ],
+            "rows": [
+              [
+                "CO2 / Er:YAG phân đoạn",
+                "10.600 nm / 2.940 nm (Bóc tách)",
+                "Hiệu quả cao nhất cho sẹo Boxcar/hỗn hợp; chú ý mật độ thấp trên da sẫm"
+              ],
+              [
+                "Laser 1.540 / 1.550 nm",
+                "Không bóc tách (Non-ablative)",
+                "Nghỉ dưỡng ngắn 2–3 ngày, phù hợp sẹo nông–trung bình"
+              ],
+              [
+                "RF vi kim (MNRF)",
+                "Nhiệt RF trực tiếp trong trung bì",
+                "An toàn cao trên typ da IV–VI, hiệu quả tốt sẹo Rolling + lỗ chân lông"
+              ],
+              [
+                "PDL 595 nm",
+                "Quang nhiệt chọn lọc Hemoglobin",
+                "Điều trị hồng ban sau viêm (PIE) và sẹo phì đại đỏ"
+              ]
+            ]
           },
           {
             "type": "image",
             "file": "img_050.jpg",
             "width": 618,
             "height": 210,
-            "figureCode": "Hình tr.108",
-            "caption": "HÌNH 11.3 Sẹo mụn đa hình (a) trước và (b) sau khi điều trị bằng laser phân đoạn không xâm lấn 1550 nm.",
+            "figureCode": "Hình 7.2",
+            "caption": "Cơ chế phát nhiệt khu trú tại đầu kim của thiết bị RF vi kim bảo vệ thượng bì.",
             "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Laser tái tạo da được ưa chuộng vì phương pháp laser xâm lấn có nhiều rủi ro, trong khi laser không xâm lấn lại cho kết quả tối thiểu. Mặc dù các loại laser này mang lại kết quả tuyệt vời trong việc tái tạo da đối với các tổn thương do ánh nắng mặt trời từ nhẹ đến trung bình, nhưng kết quả ấn tượng nhất được thấy ở các vết sẹo sau mụn. Chất hấp thụ ánh sáng là nước và độ sâu thâm nhập lên đến 1 mm và hơn nữa trong lớp hạ bì. Năng lượng laser được truyền đi dưới dạng một mảng các vi chùm tia, theo kiểu dập khuôn (laser 1540 nm) hoặc kiểu ngẫu nhiên (laser 1550 nm). Chế độ truyền năng lượng phân đoạn tạo ra các vùng tổn thương siêu nhỏ. Mật độ và cường độ điều trị có thể được điều chỉnh dựa trên mức độ sẹo mụn, vị trí giải phẫu và màu da. Tất cả các màu da đều có thể được điều trị an toàn. Chế độ truyền năng lượng phân đoạn làm giảm sự gia nhiệt tổng thể, vốn là nguồn gốc chính gây ra các biến chứng trong cả laser xâm lấn và không xâm lấn. Tất cả các loại sẹo mụn—sẹo rỗ, sẹo lượn sóng, sẹo hộp, sẹo đàn hồi, sẹo không đàn hồi và sẹo đỏ—đều có thể được điều trị thành công (Hình 11.3). Hơn nữa, sẹo giảm sắc tố cũng có thể được điều trị thành công bằng phương pháp tái tạo bề mặt bằng laser phân đoạn không xâm lấn. Nhu cầu điều trị bổ trợ đối với sẹo rỗ và sẹo dính (ví dụ: cắt bỏ mô dưới da) đã giảm đáng kể kể từ khi phương pháp tái tạo bề mặt bằng laser phân đoạn ra đời. Cần từ ba đến bảy buổi điều trị, cách nhau 4-6 tuần. Laser phân đoạn bóc tách 2940 và 10600 nm Việc phát triển laser bóc tách 2940 và 10600 nm [14] được thúc đẩy do nhu cầu cần ít phương pháp điều trị hơn trong việc tái tạo bề mặt da so với laser không bóc tách và để giảm rủi ro với phương pháp tái tạo bề mặt bằng laser bóc tách truyền thống ở các bước sóng này. Các thiết bị này tương đối mới và có dữ liệu hạn chế về hiệu quả đối với sẹo mụn. Bước sóng 2940 nm cho thấy ái lực lớn nhất với nước nhưng với năng lượng cao hơn cần thiết để bóc tách vẫn gây chảy máu nhiều hơn. Bước sóng 10600 nm được sử dụng tốt nhất với năng lượng cao hơn, cho phép thâm nhập sâu hơn. Đã có một số báo cáo về những cải thiện ấn tượng với laser bóc tách phân đoạn 10600 nm đối với sẹo mụn với số lần điều trị ít hơn so với laser phân đoạn không bóc tách [15]. Tần số vô tuyến kết hợp với kim siêu nhỏ Liệu pháp lăn kim với tần số vô tuyến tạo ra các vùng tổn thương nhiệt mà không nhắm vào lớp biểu bì [16]. Việc truyền năng lượng tần số vô tuyến thông qua nguồn kim siêu nhỏ liên quan đến việc sử dụng các kim siêu nhỏ cách điện ngăn ngừa tổn thương điện nhiệt xảy ra ở bất kỳ đâu trong lớp hạ bì ngoại trừ đầu kim. Độ sâu của kim có thể được điều chỉnh từ 0,5 đến 3,5 mm tùy thuộc vào độ sâu của tổn thương. Quá trình tân tạo collagen diễn ra được cho là thông qua việc giải phóng các yếu tố tăng trưởng. Vì lớp biểu bì không bị ảnh hưởng, quá trình lành vết thương được đẩy nhanh và nguy cơ tăng sắc tố sau viêm thấp hơn, đặc biệt là ở những người có làn da sẫm màu."
-          },
-          {
-            "type": "subheading",
-            "text": "BẢNG 11.1"
-          },
-          {
-            "type": "paragraph",
-            "text": "Tóm tắt về các thiết bị laser và ánh sáng dùng trong điều trị sẹo mụn Thiết bị Cách thức Loại sẹo mụn nào phù hợp nhất? Sự đối đãi Laser nhuộm xung đèn tro 585 nm, 595 nm Không xâm lấn Sẹo đỏ và có thể giãn nở Ánh sáng băng thông rộng, liệu pháp quang khí Không xâm lấn Sẹo đỏ, tăng sắc tố và có thể giãn nở Laser xung dài 1064 nm Không xâm lấn Sẹo mụn có thể giãn nở, sẹo rỗ nhẹ Laser xung Q 1064 nm Laser Không xâm lấn Sẹo mụn có thể giãn nở, sẹo rỗ nhẹ 1320 nm Không xâm lấn Sẹo mụn có thể giãn nở, sẹo rỗ nhẹ đến trung bình và sẹo lõm hình hộp. Laser 1450 nm Không xâm lấn Sẹo mụn có thể giãn nở, từ nhẹ đến nặng. vết rỗ vừa phải và sẹo hình hộp Laser 1540 và 1550 nm Phẫu thuật cắt bỏ một phần không xâm lấn Sẹo đa hình Laser 2940 và 10600 nm Cắt bỏ từng phần Sẹo đa hình Laser 2940 và 10600 nm Loại bỏ Sẹo đa hình Laser bóc tách truyền thống 2940 và 10600 nm Phương pháp tái tạo bề mặt bằng laser xâm lấn truyền thống sử dụng bước sóng 2940 hoặc 10600 nm. Các thiết bị này đã mất đi sự phổ biến do thời gian lành vết thương và phục hồi kéo dài, và trong trường hợp tái tạo bề mặt bằng laser xâm lấn 10600 nm, có nguy cơ đáng kể gây giảm sắc tố. Laser xâm lấn 10600 nm truyền thống có ưu điểm hơn laser xâm lấn 2940 nm truyền thống do khả năng cầm máu tốt hơn. Sự ra đời của laser 2940 nm xung dài hơn hiện nay có thể tạo ra khả năng cầm máu tốt hơn. Đối với sẹo mụn, laser xâm lấn 2940 nm có thể mang lại lợi thế hơn so với 10600 nm do khả năng thâm nhập sâu hơn, do đó cho phép điều trị nhiều loại sẹo mụn hơn [17–19]. Liệu pháp kết hợp Bảng 11.1 tóm tắt phương pháp điều trị đơn trị liệu cho sẹo mụn. Rõ ràng là, cũng như trẻ hóa da mặt, việc điều trị sẹo mụn cần một phương pháp đa mô thức. Điều này đặc biệt đúng đối với sẹo rỗ, sẹo sâu và sẹo thông nhau. Phẫu thuật cắt bỏ bằng kim bấm thường cần thiết nếu sẹo rộng và có dạng rỗ, mặc dù nhu cầu này đã giảm đáng kể với sự ra đời của phương pháp làm phẳng bề mặt da bằng laser phân đoạn không xâm lấn. Phẫu thuật tách mô dưới da được chỉ định khi sẹo dính chặt và có các đường rò thông nhau. Tiêm chất làm đầy da được chỉ định khi vẫn còn teo da mặc dù đã điều trị bằng các thiết bị. Kết luận Nhiều loại thiết bị đã được chứng minh là thành công trong điều trị sẹo mụn. Các thiết bị không xâm lấn bao gồm FPDL, IPL, laser LP 1064 nm, laser QS 1064 nm, laser 1320 nm và laser 1450 nm. Những thiết bị không xâm lấn này phù hợp nhất cho các vết sẹo mụn nhẹ, nông và chứng đỏ da do mụn gây ra. Laser 1320 và 1450 nm có thể mang lại lợi ích bổ sung cho các vết sẹo rộng hơn. Các loại laser phân đoạn không xâm lấn bao gồm laser 1540 và 1550 nm được coi là tiêu chuẩn vàng trong điều trị sẹo mụn, điều trị được nhiều loại sẹo mụn đa hình nhất và giảm thiểu nhu cầu cắt bỏ và rạch dưới da. Các loại laser phân đoạn xâm lấn bao gồm laser 2940 và 10600 nm được giới thiệu gần đây hơn và có thể mang lại kết quả tương tự như laser phân đoạn không xâm lấn, nhưng với số lần điều trị ít hơn. Các loại laser bào mòn truyền thống bao gồm laser 2940 và 10600 nm, và mặc dù hiệu quả trong điều trị sẹo sau mụn, nhưng chúng đòi hỏi thời gian phục hồi đáng kể và tiềm ẩn nhiều rủi ro. Thiết bị này được sử dụng tốt nhất trong điều trị sẹo mụn kết hợp với phương pháp cắt bỏ dưới da, rạch da và tiêm chất làm đầy da để đạt hiệu quả điều trị toàn diện. 12 Kỹ thuật phẫu thuật: Cắt bỏ mô dưới da, Ghép mô, Kỹ thuật cắt bỏ và đục lỗ Rohit Kakar, Farhaad Riyaz, Megan Pirigyi và Murad Alam"
-          },
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-7-3",
+        "code": "7.3",
+        "title": "Thông số an toàn trên làn da châu Á",
+        "blocks": [
           {
             "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Phương pháp điều trị sẹo mụn cần được cá nhân hóa và chủ yếu dựa trên đặc điểm hình thái của sẹo ở từng bệnh nhân. • Các can thiệp phẫu thuật được mô tả trong chương này là không thể thiếu trong việc điều trị sẹo mụn sâu và sẹo mụn hoại tử. • Phương pháp cắt bỏ mô dưới da là một thủ thuật đơn giản, dễ dung nạp và có khả năng mang lại hiệu quả lâu dài. Cải thiện tình trạng sẹo mụn dạng lượn sóng. • Ghép da là phương pháp cấy ghép tự thân có thể mang lại hiệu quả tăng thể tích vĩnh viễn. Sẹo mụn lõm. • Kỹ thuật cắt bỏ và bấm huyệt vẫn là phương pháp điều trị được lựa chọn cho các vết thương sâu, sắc nhọn. trị sẹo mụn. • Tất cả các quy trình được mô tả trong chương này có thể được kết hợp vào các quy trình nhiều bước. Các kế hoạch điều trị được thiết kế riêng để đáp ứng nhu cầu cá nhân của từng bệnh nhân. Giới thiệu"
+            "text": "Năng lượng đủ sâu nhưng mật độ phủ (Density) thấp"
           },
           {
             "type": "paragraph",
-            "text": "Kinh nghiệm thực tiễn và các nghiên cứu y khoa đã chỉ ra rằng hầu hết các trường hợp sẹo mụn không thể được giải quyết bằng một phương pháp điều trị “tốt nhất” duy nhất. Sẹo mụn có nhiều cấu trúc và độ sâu khác nhau, và mỗi phương pháp điều trị hiện có đều lý tưởng để giải quyết một phần nhỏ trong phổ này. Trong khi các thủ thuật tái tạo bề mặt hữu ích trong việc giải quyết các bất thường về kết cấu và sắc tố do sẹo mụn nông đến trung bình gây ra, thì các chất làm đầy lại hiệu quả hơn trong việc làm đầy các vết sẹo lõm, có thể giãn nở. Các can thiệp phẫu thuật được mô tả trong chương này, bao gồm kỹ thuật tách mô dưới da, ghép mô da, cắt bỏ và bấm lỗ, thường là những lựa chọn tốt nhất để cải thiện các dạng sẹo mụn sâu nhất và nghiêm trọng nhất, ngoài việc điều chỉnh các vết sẹo nông. Cả phương pháp tách mô dưới da và ghép da đều nhằm mục đích cải thiện lâu dài các vết sẹo mụn lõm có ranh giới không rõ ràng. Phương pháp tách mô dưới da, hay còn gọi là bóc tách mô dưới da, được thiết kế để điều trị các vết sẹo mụn dạng lượn sóng do sự liên kết bất thường của các mô xơ giữa bề mặt sẹo và các cấu trúc sâu hơn. Do cấu tạo sinh lý của chúng, những vết sẹo này không thể được điều trị chỉ bằng chất làm đầy mà có thể được cải thiện khi sử dụng phương pháp tách mô dưới da để phá vỡ các dải mô xơ bên dưới bề mặt của chúng. Ghép da bao gồm việc cấy ghép một dải hoặc một mảng mô da tự thân vào một khoang nhận đã được tách mô dưới da và có thể đạt được hiệu quả cải thiện lâu dài đối với các vết sẹo lõm sâu hơn do mất mô da. Các kỹ thuật cắt bỏ và đục lỗ được sử dụng để thay thế các vết sẹo sâu, có ranh giới rõ nét, chẳng hạn như sẹo rỗ và sẹo lõm sâu, bằng các khuyết tật thứ cấp ít dễ thấy hơn. Trong phương pháp cắt bỏ hình elip và đục lỗ, điều này được thực hiện bằng cách phẫu thuật loại bỏ vết sẹo và khâu cẩn thận khuyết tật tạo ra để tạo thành một vết sẹo phẳng, thẳng nằm dọc theo đường căng da tự nhiên. Ghép da bằng phương pháp đục lỗ bao gồm việc thay thế vết sẹo đã được cắt bỏ."
-          },
-          {
-            "type": "subheading",
-            "text": "BẢNG 12.1"
+            "text": "Khi sử dụng laser CO2 phân đoạn trên da Fitzpatrick III–V, nguyên tắc quan trọng là dùng mức năng lượng đủ để đạt độ sâu trung bì nhưng giảm mật độ điểm bắn (5–10%) để hạn chế tích tụ nhiệt lan tỏa."
           },
           {
             "type": "paragraph",
-            "text": "Đặc điểm của bệnh nhân có thể là chống chỉ định đối với điều trị sẹo phẫu thuật. Đặc điểm Lý do chống chỉ định Tiền sử vết thương khó lành hoặc có xu hướng hình thành sẹo lồi/sẹo phì đại."
+            "text": "Làm mát bề mặt tích cực trước và sau bắn giúp giảm đau và ngăn ngừa tăng sắc tố sau viêm."
           },
           {
-            "type": "paragraph",
-            "text": "Nguy cơ xảy ra lỗi thứ cấp không thể chấp nhận được Kỳ vọng không thực tế về sự cải thiện Việc loại bỏ hoàn toàn sẹo là điều rất khó xảy ra. Để đạt được kết quả tối ưu, có thể cần kết hợp nhiều phương pháp điều trị trong vài tháng."
-          },
-          {
-            "type": "paragraph",
-            "text": "Các tổn thương mụn trứng cá đang hoạt động hoặc mới khỏi Sự phá vỡ các đơn vị tuyến bã nhờn trong quá trình phẫu thuật có thể dẫn đến sự hình thành các nang dạng mụn trứng cá."
-          },
-          {
-            "type": "paragraph",
-            "text": "Với phương pháp ghép da tự thân toàn bộ độ dày và nâng mô bằng dụng cụ bấm lỗ, kỹ thuật này bao gồm việc bảo tồn phần mô sẹo đã được cắt bỏ và cho phép nó nâng lên ngang bằng với vùng da xung quanh. Đối với tất cả các kỹ thuật phẫu thuật được mô tả trong chương này, việc lựa chọn bệnh nhân cẩn thận và liên lạc thường xuyên là vô cùng quan trọng. Mặc dù các thủ thuật này có tiềm năng cải thiện vẻ ngoài của ngay cả những vết sẹo mụn trứng cá nghiêm trọng nhất, bệnh nhân cần có kỳ vọng thực tế và nên được tư vấn về mức độ cải thiện mà họ có thể đạt được. Mặc dù các bất thường về đường nét, kết cấu và sắc tố có thể được cải thiện, nhưng việc xóa bỏ hoàn toàn vết sẹo là rất khó xảy ra. Vì nhiều bệnh nhân có nhiều loại sẹo mụn khác nhau và vì một số phương pháp điều trị này liên quan đến việc tạo ra các khuyết tật thứ cấp, nên thường cần kết hợp nhiều thủ thuật khác nhau trong nhiều tháng để đạt được kết quả tối ưu. Ngoài ra, khi thiết kế chiến lược điều trị, bác sĩ lâm sàng nên cân nhắc cẩn thận sự sẵn lòng chấp nhận thời gian hồi phục của bệnh nhân. Trước khi đề xuất bất kỳ thủ thuật chỉnh sửa sẹo nào, điều quan trọng là phải thu thập đầy đủ tiền sử bệnh lý và phẫu thuật. Bệnh nhân có nguy cơ cao bị sẹo lồi và sẹo phì đại, cũng như những người bị mụn trứng cá đang hoạt động hoặc mới hoạt động không phải là ứng cử viên tốt cho việc chỉnh sửa sẹo bằng phẫu thuật [1] (Bảng 12.1). Cắt bỏ Lịch sử Năm 1995, Orentreich và Orentreich đã giới thiệu kỹ thuật cắt bỏ dưới da như một phương pháp điều trị độc lập cho sẹo lõm và nếp nhăn [2]. Tuy nhiên, việc bóc tách dưới da của sẹo đã được sử dụng từ năm 1957 khi nó được mô tả như một phương pháp chuẩn bị vị trí tiêm bọt brin [3]. Kể từ thời điểm đó, việc bóc tách dưới da đã được sử dụng thường xuyên kết hợp với cấy ghép brel [4,5], tiêm mỡ vi mô [6] và các thủ thuật ghép da [7] . Cấu trúc và chức năng Phương pháp cắt bỏ mô dưới da được thiết kế để giải quyết bệnh lý cơ bản của sẹo mụn lồi lõm. Những vết sẹo này xuất hiện dưới dạng các vết lõm rộng, lượn sóng trên bề mặt da và thiếu các cạnh được phân định rõ ràng như sẹo hình hộp và sẹo hình mũi nhọn. Mặc dù bề ngoài trông có vẻ nông, sẹo lồi lõm là kết quả của các mô xơ sâu neo giữ lớp biểu bì với mô dưới da. Phương pháp cắt bỏ mô dưới da được thiết kế để cắt đứt các dải mô xơ này trong khi gây ra tổn thương tối thiểu cho lớp da bên trên. Thông thường, kỹ thuật này dẫn đến việc nâng vết sẹo lõm lên ngang bằng với vùng da xung quanh. Những người khởi xướng kỹ thuật này, David và Norman Orentreich, đề xuất rằng hiệu ứng tăng cường được thấy sau khi cắt bỏ mô dưới da là kết quả của hai quá trình riêng biệt [2]. Sự nâng lên một phần ngay lập tức là kết quả của việc đáy sẹo được cắt rời khỏi lực kéo xuống của các dây neo [2,8]. Trong những tuần sau khi cắt bỏ mô dưới da, sự tăng cường thêm của khuyết tật lõm thường được quan sát thấy. Sự nâng cao sau đó được cho là kết quả của chấn thương gây ra trong quá trình thực hiện, khởi phát phản ứng chữa lành vết thương dẫn đến sự lắng đọng mô liên kết mới bên dưới bề mặt sẹo [2,9]. Công nghệ Chỉ định Phương pháp cắt bỏ mô dưới da được sử dụng tốt nhất để điều trị sẹo mụn cuộn với lớp da bên trên trông bình thường và không có đường viền rõ ràng [2]. Phương pháp này chống chỉ định đối với các vùng bị nhiễm trùng đang hoạt động và ở những bệnh nhân bị rối loạn đông máu hoặc có xu hướng hình thành sẹo lồi [2]. Các vết lõm trên da khác, chẳng hạn như nếp nhăn, ghép da lõm, vết thương phẫu thuật và vết lõm cellulite cũng được coi là chỉ định hợp lệ cho phương pháp cắt bỏ mô dưới da [2,10]. Ưu điểm/Nhược điểm Ưu điểm chính của phương pháp tách mô dưới da là khả năng cải thiện lâu dài vẻ ngoài của sẹo mụn dạng lõm mà vẫn gây tổn thương tối thiểu cho vùng da bên trên. Thủ thuật này dễ thực hiện, nhìn chung an toàn và dễ dung nạp. Mặc dù có thể gây bầm tím và sưng tấy, thời gian phục hồi ngắn. Hơn nữa, các vật liệu cần thiết đều không đắt tiền và dễ tìm. Một nhược điểm của phương pháp cắt bỏ dưới da là một lần điều trị không đảm bảo mang lại sự cải thiện đáng kể. Vì kết quả cuối cùng của thủ thuật phụ thuộc vào phản ứng lành vết thương riêng của từng cá nhân, nên thường khó dự đoán kết quả của lần điều trị đầu tiên [2]. Để đạt được kết quả tối ưu, một số bệnh nhân cần nhiều buổi điều trị hoặc các thủ thuật bổ trợ như tái tạo bề mặt hoặc tiêm chất làm đầy [2]. Biến chứng Tình trạng đỏ da, bầm tím, phù nề và đau nhức là những di chứng thường gặp và có thể kéo dài tại vị trí cắt bỏ trong 1-2 tuần [2,11]. Một biến chứng tiềm ẩn khác là sự hình thành các tổn thương dạng mụn trứng cá dạng nang, được cho là kết quả của sự gián đoạn các đường rò mụn trứng cá hoặc các đơn vị tuyến bã nhờn [2,11]. Mặc dù việc cải thiện một phần vết sẹo lõm là phổ biến, nhưng phản ứng quá mức hoặc phì đại cũng có thể xảy ra trong 5%–10% trường hợp [2,11]. Phản ứng quá mức thường dẫn đến một vùng cứng nhỏ, có thể sờ thấy được tại vị trí được điều trị [12]. Những vùng cứng như vậy có thể không nhìn thấy được và thường sẽ giảm dần theo thời gian. Bệnh nhân có thể được thông báo rằng những vết sưng có thể sờ thấy nhưng không nhìn thấy được có thể là điều đáng mong muốn vì chúng có xu hướng cải thiện độ mịn màng của đường viền da cuối cùng. Các khả năng kết hợp Phương pháp cắt bỏ mô dưới da có thể dễ dàng kết hợp với các phương pháp điều trị khác như tiêm ller, tái tạo bề mặt bằng laser, lăn kim hoặc lăn lạnh, lăn kim với tần số vô tuyến, lột da bằng axit trichloroacetic hoặc tái tạo hóa học [13–19]. Trong nhiều trường hợp, phác đồ điều trị kết hợp sẽ mang lại kết quả vượt trội, đặc biệt là khi sẹo lõm xen kẽ với các dạng sẹo mụn khác."
-          },
-          {
-            "type": "paragraph",
-            "text": "Lời khuyên thiết thực dành cho bác sĩ lâm sàng Một số chảy máu và bầm tím trong quá trình thực hiện được coi là bình thường và có lợi, vì sự tích tụ máu bên dưới khuyết tật có thể kích thích hình thành collagen mới [11] (Hình 12.1). Trước khi điều trị, điều quan trọng là bệnh nhân cần hiểu rằng khả năng cải thiện hoàn toàn sau một lần điều trị bằng phương pháp tách mô dưới da là không cao và có thể cần nhiều buổi điều trị để đạt được hiệu quả tối đa. Quy trình kỹ thuật Trước khi bắt đầu thủ thuật, da được làm sạch và các vết sẹo lõm được đánh dấu cẩn thận bằng bút đánh dấu phẫu thuật. Sau đó, các vị trí này được gây tê bằng dung dịch lidocaine 1% với epinephrine 1:100.000. Vùng được gây tê cần mở rộng đủ xa ra ngoài ranh giới của mỗi vết sẹo để việc đưa kim vào không gây đau. Sau khi đạt được hiệu quả gây tê và co mạch đầy đủ, một đầu kim ba cạnh được sử dụng."
-          },
-          {
-            "type": "image",
-            "file": "img_051.jpg",
-            "width": 558,
-            "height": 479,
-            "figureCode": "Hình tr.114",
-            "caption": "HÌNH 12.1 Ngay sau khi thực hiện thủ thuật tách dưới da, có thể xảy ra chảy máu và bầm tím tại các vị trí được điều trị. Điều này là bình thường và có thể có lợi trong việc thúc đẩy sự hình thành collagen mới bên dưới các vết sẹo lõm.",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "kim tiêm dưới da [2] hoặc kim Nokor [11,12] (Becton Dickinson, Franklin Lakes, NJ, USA) được đưa vào da liền kề với chỗ lõm và được đẩy vào cho đến khi nó nằm ngay bên dưới vết sẹo (Hình 12.2). Độ sâu của kim châm sẽ phụ thuộc vào mức độ nghiêm trọng của từng vết sẹo, với những vết sẹo nông hơn sẽ được cắt bỏ ở lớp trung bì và những vết sẹo lõm sâu hơn sẽ được làm suy yếu ở lớp hạ bì sâu hoặc mô dưới da [11]. Kim rạch dưới da ban đầu được di chuyển tới lui theo chuyển động đường hầm để xuyên qua mô sẹo xơ (Hình 12.2). Khi khối xơ đã được phân mảnh đủ, kim được di chuyển sang hai bên theo hướng song song với bề mặt da để giải phóng sẹo khỏi các dây chằng (Hình 12.2). Đối với sẹo xơ dày đặc, có thể hữu ích khi sử dụng nhiều vị trí chọc kim để làm suy yếu khuyết tật từ các góc độ khác nhau [1]. Sau khi cắt đứt các dây chằng cuối cùng, da có thể nhô lên rõ rệt. Sau thủ thuật, có thể bôi thuốc mỡ kháng sinh và băng ép [1]. Đã có những đề xuất sửa đổi quy trình này. Việc thay đổi dụng cụ là trọng tâm chính của việc cải tiến kỹ thuật: uốn cong kim cắt dưới da ở góc 90° để ngăn ngừa sự xuyên thủng và/hoặc tổn thương da [20]; sử dụng kẹp kim cho kim Nokor để tạo hướng nằm ngang và tránh rút kim [21]; sử dụng ống thông kim tủy sống bằng kim loại cỡ 18 hoặc 21 (Hakko Co., Chikuma, Nhật Bản) đã chứng minh tỷ lệ chữa khỏi cao [22]; sử dụng lưỡi dao đục thủy tinh thể cỡ 20 do độ sắc bén cao hơn, khả năng kiểm soát độ sâu và độ chính xác tốt hơn, khoảng cách cắt dài hơn và dễ cầm nắm hơn [23]; và tiêm dung dịch gây sưng tấy sau đó sử dụng lưỡi dao cùn để tránh bị kim đâm [24]. Tất cả những sửa đổi này đều đã chứng minh sự cải thiện của sẹo mụn. Một thiết bị cải tiến gần đây là Taylor Liberator, một dụng cụ kim loại dài có tay cầm, thân và đầu hình nĩa. Được đưa vào qua một vết rạch nhỏ trên lớp mô dưới da ở vùng trước tai, dụng cụ này được di chuyển từ điểm duy nhất đó đến vùng dưới sẹo mụn ở giữa má và vùng quanh miệng. Ưu điểm bao gồm cần ít điểm đưa vào hơn và ít tổn thương biểu bì hơn. Dụng cụ phải được giữ ở lớp nông trong suốt quá trình di chuyển để tránh gây tổn thương quá mức và tê bì tạm thời. Một cải tiến được đề xuất bổ sung liên quan đến việc cố gắng nâng vùng điều trị lên về mặt vật lý. Bệnh nhân được hút bằng thiết bị mài da vi mô vào ngày thứ ba sau khi cắt bỏ mô dưới da và tiếp tục cách ngày trong ít nhất 2 tuần đã có sự cải thiện đáng kể [25]. Tương tự, mặc dù chưa được nghiên cứu để sử dụng với sẹo mụn, việc tạo một đường khâu vòng ở trung tâm của vết sẹo teo được kéo thẳng đứng lên trên để tạo ra một mặt phẳng ảo thông qua việc co rút trong quá trình cắt bỏ mô dưới da đã cải thiện sẹo [26]. Các tác giả (a) Biểu bì Lớp hạ bì Các dải xơ kéo xuống bề mặt sẹo (b) Lưỡi dao phải song song với bề mặt da. (c) Kim Nokor bị di chuyển qua lại Dưới da Kim tiêm được di chuyển qua lại dưới vết sẹo. Sẹo nổi Các dải xơ bị đứt HÌNH 12.2 Cắt bỏ mô sẹo. (a) Kim Nokor (Becton Dickinson, Franklin Lakes, NJ, USA) được đưa vào da theo một góc cạnh bên cạnh vết sẹo sao cho lưỡi kim nằm ngay bên dưới vùng lõm và song song với bề mặt da. Đầu tiên, kim được đưa vào theo chuyển động qua lại như đường hầm để xuyên qua mô xơ. (b) Tiếp theo, kim được di chuyển từ bên này sang bên kia bên dưới vết sẹo để đảm bảo tất cả các dây chằng đều bị cắt. (c) Sau khi lành, vết sẹo không còn bị dính chặt vào mô dưới da và bề mặt của nó đã nhô lên."
-          },
-          {
-            "type": "paragraph",
-            "text": "cho rằng việc nâng cơ cho phép giải phóng các dải bị co rút nằm ở mặt phẳng sâu hơn, điều này có thể hữu ích với các vết sẹo mụn sâu hơn, dính chặt hơn và cần nghiên cứu thêm [26]. Quản lý các biến chứng Nếu u nang hình thành tại vị trí rạch da, có thể điều trị bằng cách tiêm steroid nội tổn thương và dùng kháng sinh đường uống. Sự chai cứng do phản ứng tăng sinh thường biến mất mà không cần can thiệp, nhưng quá trình hồi phục có thể được đẩy nhanh bằng cách xoa bóp đầu ngón tay hàng ngày tại các vị trí [12] hoặc tiêm corticosteroid liều thấp vào tổn thương [1,2,11]. Ghép da Lịch sử Ghép mô da và ghép mô mỡ dưới da đã được sử dụng từ những năm 1930 [27] nhưng ban đầu chủ yếu được sử dụng để khắc phục các khuyết tật ở các cơ quan khác ngoài da [11,28,29]. Trong nhiều thập kỷ, việc sử dụng ghép mô da ở da bị hạn chế do xu hướng hình thành u nang và kết quả không nhất quán [28,29]. Những cải tiến gần đây trong kỹ thuật thu hoạch và đặt mô ghép đã cho phép ghép mô da được chấp nhận như một lựa chọn để tăng thể tích vĩnh viễn cho các vùng lõm trên da [29]. Cấu trúc và chức năng Trong quy trình ghép da, vị trí nhận lõm được làm suy yếu ngay trước khi cấy ghép. Bước này nhằm mục đích tạo ra một túi nhận được lót bằng mô hạt có nhiều mạch máu có thể tiếp nhận mô ghép và thúc đẩy sự nối mạch của các mao mạch [28]. Người ta cho rằng điều này khuyến khích sự phục hồi nhanh chóng của tuần hoàn đến mô ghép và do đó chịu trách nhiệm cho tỷ lệ thành công cao của quy trình [28]. Công nghệ Chỉ định Ghép da được chỉ định để điều chỉnh các vết sẹo rộng (đường kính từ 3 mm đến 2 cm) và dạng đường thẳng, mềm và có thể kéo giãn [28,30]. Giống như phương pháp cắt bỏ dưới da, ghép da có thể làm tăng thể tích các vết sẹo lõm trong khi vẫn giữ nguyên phần lớn lớp biểu bì bên trên, vì vậy phương pháp này phù hợp nhất để điều trị các vết sẹo có lớp da bên trên bình thường và không có thành rõ nét. Ghép da cũng đã được sử dụng để làm tăng thể tích các nếp nhăn sâu và rộng hơn như nếp gấp mũi má và nếp nhăn trán [28] và để điều chỉnh các khuyết tật sâu ở viền mũi và cánh mũi do phẫu thuật Mohs gây ra [31]. Ưu điểm và nhược điểm Ghép da là một kỹ thuật hữu ích để khắc phục các khuyết tật đường nét sâu và các mảnh ghép có một số ưu điểm so với các chất làm đầy khác. Chúng có sẵn, không đắt tiền, là các chất cấy ghép không gây dị ứng, tự thân và không dễ bị đào thải [7,29]. Chúng cũng có tiềm năng mang lại sự chỉnh sửa lâu dài hoặc vĩnh viễn [29]. Chúng cũng có thể được tạo ra một cách chính xác để phù hợp với kích thước và hình dạng của hầu hết mọi vùng lõm [7]. Ghép da giúp bảo vệ bề mặt sẹo khỏi bị tổn thương và thường chỉ gây ra vết bầm tím và sưng nhẹ, tương tự như phương pháp cắt bỏ dưới da. Nhược điểm chính của ghép da là cần có vùng lấy da, và bệnh nhân cũng như bác sĩ có thể ngần ngại tạo ra một khuyết tật mới cho mục đích này. Ngoài ra, mặc dù ghép da có một số ưu điểm so với các chất làm đầy khác, nhưng quá trình thu hoạch và cấy ghép da tốn nhiều thời gian và khó khăn hơn đáng kể so với các thủ thuật làm đầy khác. Sự gia tăng gần đây về số lượng các vật liệu làm đầy mô mềm dạng tiêm an toàn và có tác dụng tương đối lâu dài đã dẫn đến việc giảm bớt sự quan tâm đến ghép da. Biến chứng Sau khi ghép da, một số vết bầm tím, phù nề và đóng vảy tại vị trí cấy ghép là điều thường xảy ra [7]. Biến chứng thường gặp nhất là hình thành u nang, với tỷ lệ mắc khoảng 10% [31]. Cách tốt nhất để tránh kết quả này là hết sức cẩn thận để loại bỏ hoàn toàn lớp biểu bì và các cấu trúc phụ trợ khỏi vị trí lấy da trước khi thu hoạch mô ghép [29]. Các khả năng kết hợp Nhiều mảnh ghép da được lấy từ một vị trí hiến tặng duy nhất có thể được cấy ghép vào các vị trí khác nhau trong cùng một quy trình. Bệnh nhân cũng có thể được làm mới bề mặt bằng cách mài da, lột da hóa học hoặc liệu pháp laser tại thời điểm đặt mảnh ghép hoặc sau khi lành vết thương [29,32]. Mặc dù chưa có nghiên cứu chính thức nào được thực hiện với mảnh ghép da, huyết tương giàu tiểu cầu có thể giúp tăng cường kết quả, như đã được chứng minh với mảnh ghép mỡ tự thân có và không có làm mới bề mặt bằng laser cho các loại sẹo khác nhau [33,34]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Lời khuyên thiết thực dành cho bác sĩ lâm sàng Mặc dù ghép da được khuyến cáo để điều trị sẹo có thể giãn nở, một hoặc hai lần cắt bỏ dưới da có thể làm cho một số vết sẹo xơ cứng đủ mềm để chấp nhận ghép da [29]. Khi chọn dụng cụ đục lỗ để lấy mảnh ghép da tròn, cần lưu ý rằng trong khi mảnh ghép da bằng dụng cụ đục lỗ thường được thiết kế lớn hơn một chút so với vị trí nhận để bù lại sự co rút của mảnh ghép, thì mảnh ghép da bằng dụng cụ đục lỗ phải khớp chính xác với kích thước và hình dạng của khuyết tật nhận [29]. Quy trình kỹ thuật Có một số ý kiến khác nhau về phương pháp chuẩn bị tối ưu cho việc ghép da. Trong khi Swinehart khuyến cáo nên làm suy yếu vết sẹo 10–14 ngày trước khi đặt mô ghép và sau đó lại làm một lần nữa vào thời điểm thực hiện thủ thuật [28], những người khác lại thích cắt bỏ phần dưới của vết sẹo chỉ vào thời điểm ghép da [29]. Bất kể có thực hiện bước bổ sung này hay không, vết sẹo cần được kiểm tra cẩn thận bằng ánh sáng chiếu từ trên xuống và ánh sáng chiếu xiên ngay trước khi ghép da, và cả vết sẹo lẫn vùng lấy da cần được đánh dấu cẩn thận bằng bút dạ. Cần chụp ảnh trước và sau khi đánh dấu, và cần có ảnh chụp sau khi đánh dấu để tham khảo trong quá trình thực hiện thủ thuật. Tiếp theo, cả hai vị trí thường được tiêm lidocaine 1%–2% với epinephrine 1:100.000 để gây tê cục bộ và cầm máu. Vị trí lấy da, thường là nếp gấp sau tai, sau đó được loại bỏ lớp biểu bì đến mức dưới lớp hạ bì nhú bằng cách sử dụng phương pháp mài da [7] hoặc laser tái tạo bề mặt [30]. Cần phải cẩn thận loại bỏ tất cả các cấu trúc phụ, đặc biệt là tuyến bã nhờn có thể dẫn đến hình thành u nang nếu còn sót lại [29]. Phương pháp thu hoạch mảnh ghép sau đó được xác định dựa trên kích thước và hình dạng của khuyết tật cần được chỉnh sửa. Có thể sử dụng dao mổ hoặc laser để thu thập các dải hạ bì thẳng, trong khi các dụng cụ đục lỗ có kích thước phù hợp là lý tưởng để tạo ra các mảnh ghép dành cho các vết sẹo nhỏ, tròn. Các mảnh ghép nên được đặt trong dung dịch muối sinh lý vô trùng đã được làm lạnh và, nếu cần, nên được cắt tỉa chính xác cho phù hợp với vị trí sẹo nhận [28]. Sau đó, vết sẹo cần được làm phẳng lại để tạo một khoang bên dưới bề mặt lõm của nó. Đối với những vết sẹo nhỏ, tròn, các mảnh ghép có thể được đưa vào khoang nhận thông qua lỗ mở do kim cắt bỏ tạo ra và được điều chỉnh vào đúng vị trí bằng kẹp thợ kim hoàn đầu kim cương [28] (Hình 12.3). Để chỉnh sửa các vết sẹo thẳng lớn, Goodman đề xuất sử dụng ống thông tĩnh mạch để làm suy yếu vết sẹo và cung cấp phương tiện dẫn hướng mảnh ghép vào đúng vị trí [29]. Ống thông được đưa vào một đầu của khuyết tật thẳng, được đưa tới lui nhiều lần để tạo ra túi nhận, sau đó được đưa ra ngoài qua đầu xa của vết sẹo [29]. Ống nhựa bao quanh dụng cụ được để lại bên trong vết thương khi dụng cụ đưa vào được rút ra sao cho ống nhô ra từ cả hai đầu của túi nhận [30]. Ống này hoạt động như một đường hầm mà người ta có thể kéo mảnh ghép da được gắn bằng chỉ khâu polydioxanone vào một kim thẳng [16]. Kim được đưa qua một đầu của đường hầm cho đến khi mảnh ghép sắp vào trong ống, sau đó đầu cuối của mảnh ghép được giữ bằng kẹp của thợ kim hoàn để có thể dễ dàng thao tác hơn vào vị trí cuối cùng của nó [29]. Trong khi mảnh ghép vẫn được giữ bằng kẹp của thợ kim hoàn, ống và mảnh ghép được kéo qua đường hầm nhận như một khối thống nhất sao cho (a) (b) Kẹp (c) Sẹo lõm Kim Nokor được sử dụng để tạo khoang nhận tín hiệu dưới da. Túi người nhận Ghép da Tình trạng trầm cảm đã gia tăng."
+            "type": "callout",
+            "style": "info",
+            "text": "Laser mạch máu (PDL 595 nm) có thể thực hiện sớm ngay khi bệnh nhân vừa hết mụn mủ để xóa đỏ và giảm cung cấp máu nuôi mô sẹo phì đại."
           }
         ]
       }
@@ -1525,349 +812,121 @@ window.BOOK_CHAPTERS = [
   {
     "id": "8",
     "label": "Chương 8",
+    "shortLabel": "Ch.8",
     "title": "Kỹ thuật Phẫu thuật Sẹo Mụn: Cắt đáy (Subcision) & Punch",
     "sections": [
       {
-        "id": "u8_s1",
+        "id": "sec-8-1",
         "code": "8.1",
-        "title": "Kỹ thuật Phẫu thuật Sẹo Mụn: Cắt đáy (Subcision) & Punch",
+        "title": "Cắt đáy sẹo (Subcision) cho sẹo Rolling",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "Ghép mô bên trong túi HÌNH 12.3 Ghép da. (a) Đầu tiên, vết sẹo lõm được cắt bỏ để tạo khoang nhận ghép. (b) (c) Sử dụng kẹp nha khoa, một mảnh ghép da mới được lấy sẽ được đưa vào khoang nhận thông qua vết rạch do kim tách mô tạo ra. Sau khi hoàn thành thủ thuật, vùng lõm sẽ được nâng lên ngang bằng với vùng da xung quanh."
-          },
-          {
-            "type": "paragraph",
-            "text": "Ống nhựa được tháo ra, và chỉ còn lại mảnh ghép được khâu trong đường hầm [29]. Khi mảnh ghép đã ở vị trí thích hợp, kẹp của thợ kim hoàn được tháo ra và chỉ khâu được cắt ở phía gần [29]. Không cần thiết phải tháo chỉ khâu khỏi mảnh ghép. Nếu cần, các đầu của mảnh ghép có thể được cố định tại chỗ bằng chỉ khâu tự phân hủy cao và các đầu của đường hầm nhận có thể được đóng lại bằng Steri-Strips (3M Corp, St. Paul, MN, USA) hoặc chỉ khâu tự phân hủy [28]. Cuối cùng, vị trí lấy ghép nên được đóng lại bằng mũi khâu đệm ngang liên tục [29]. Sau thủ thuật, bệnh nhân nên được khuyên cố định vị trí ghép càng nhiều càng tốt trong 1-2 ngày để tối đa hóa khả năng sống sót của mô ghép [29]. Kết quả tức thì của việc ghép da thường rất tốt, với sự khắc phục hoàn toàn hoặc gần như hoàn toàn khuyết tật rõ ràng khi tháo băng [28]. Thật không may, những kết quả ban đầu ấn tượng này có thể không kéo dài vì các mô ghép thường bị mất thể tích theo thời gian. Tuy nhiên, trong nghiên cứu năm 1997 của Goodman liên quan đến 11 bệnh nhân với 32 mô ghép da, 84% mô ghép đã mang lại sự cải thiện đáng kể hoặc khắc phục hoàn toàn các khuyết tật trong thời gian theo dõi từ 3 đến 30 tháng [30]. Một kỹ thuật được sửa đổi mô tả việc băm nhỏ các mảnh ghép bằng lưỡi dao phẫu thuật số 15 hoặc kéo cắt mống mắt cong để tạo thành các mảnh ghép da bị dập nát, có thể tạo hình thành bất kỳ hình dạng nào và phù hợp với các vết sẹo hình hộp, cuộn, tuyến tính hoặc hình học không đều [36]. Các mảnh ghép da bị dập nát được hút vào ống tiêm tuberculin 1 mL có kim 18-gauge và được đưa vào bằng kẹp giữ mảnh ghép. Sau đó có thể thực hiện thao tác bên ngoài cho đến khi đạt được sự chỉnh sửa tối đa [36]. Quản lý các biến chứng Trong trường hợp hình thành u nang, có thể sử dụng tiêm corticosteroid nội tổn thương. Ngoài ra, u nang có thể được dẫn lưu hoặc cắt bỏ [28]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Cắt bỏ, nâng mô bằng dụng cụ bấm lỗ và ghép mô bằng dụng cụ bấm lỗ. Lịch sử Các kỹ thuật cắt bỏ và đục lỗ đã được sử dụng trong nhiều thập kỷ để điều trị sẹo mụn sâu, teo [8,36–41]. Những kỹ thuật này vẫn không thể thiếu để điều chỉnh sẹo mụn có độ sâu không cho phép điều chỉnh bằng cách làm phẳng bề mặt và có đáy sẹo không đều và thành sẹo sắc nét khiến chúng không phù hợp để điều chỉnh bằng phương pháp làm phẳng bề mặt. Công nghệ Chỉ định Nên sử dụng phương pháp cắt bỏ hình elip hoặc cắt bỏ bằng đục lỗ khi mục tiêu thẩm mỹ là thay thế một vết sẹo nổi bật bằng một vết sẹo nông, thẳng, ít lộ liễu hơn. Cắt bỏ bằng đục lỗ được chỉ định để điều trị sẹo rỗ và sẹo lõm sâu có đường kính <3,5 mm [1]. Sẹo lớn hơn 3,5 mm nên được loại bỏ bằng phương pháp cắt bỏ hình elip để vết thương sau đó có thể được sửa chữa hiệu quả hơn mà không có nguy cơ hình thành hình nón đứng. Cắt bỏ cũng thường là lựa chọn tốt nhất để điều trị sẹo mụn có cầu da hoặc u nang và đường hầm dai dẳng [42]. Nó cũng có thể là một lựa chọn cho một số loại sẹo mụn phì đại hoặc sẹo lồi [35] (Bảng 12.2). Đối với một số bệnh nhân có sẹo rỗ và sẹo lõm sâu, phương pháp ghép da bằng kim bấm có thể mang lại kết quả thẩm mỹ tốt hơn so với phương pháp cắt bỏ, đặc biệt nếu sẹo nằm ở những vùng trên khuôn mặt mà các khuyết tật dạng đường thẳng không dễ che giấu trong các nếp nhăn do sự căng da tự nhiên. Tuy nhiên, phương pháp ghép da bằng kim bấm chỉ khả thi nếu bệnh nhân có vùng da hiến tặng phù hợp với màu sắc và kết cấu của vùng sẹo. Phương pháp ghép da bằng kim bấm thành công nhất ở những vùng ít vận động trên khuôn mặt như trán và má trên [35] (Bảng 12.2). Phương pháp bấm lỗ chỉ định độ cao vết sẹo rất hẹp đối với các vết sẹo lõm sâu, có đáy nhẵn, sắc tố bình thường và không bị xơ hóa. Vết sẹo cũng phải có thành thẳng đứng, vì vết sẹo thu hẹp dần theo chiều sâu không có đáy đủ lớn để lấp đầy lỗ hở trên bề mặt (Bảng 12.2)."
-          },
-          {
             "type": "subheading",
-            "text": "BẢNG 12.2"
+            "text": "Giải phóng dải xơ kéo dính và tạo khoang máu đông tự thân"
           },
           {
             "type": "paragraph",
-            "text": "Chỉ định cho kỹ thuật cắt bỏ và bấm lỗ Kỹ thuật Các loại sẹo được chỉ định Cắt bỏ bằng đục lỗ Sẹo do vật nhọn đâm; sẹo hình hộp sâu <3,5 mm đường kính Cắt bỏ hình elip Sẹo rỗ; sẹo lõm sâu có đường kính ≥3,5 mm; sẹo có cầu nối, nang hoặc đường hầm."
+            "text": "Cắt đáy sẹo dùng kim Nokor (18G) hoặc cannula đầu tù đưa vào lớp hạ bì nông ngay dưới đáy sẹo Rolling để cắt đứt các dải xơ neo giữ bề mặt da xuống mô dưới da."
           },
           {
             "type": "paragraph",
-            "text": "Ghép đục lỗ Sẹo do vật nhọn đâm; sẹo sâu hình toa xe lửa Độ cao đục lỗ Sẹo lõm sâu, có thành thẳng đứng và đáy sẹo có kết cấu và sắc tố tương đồng với vùng da xung quanh. Ưu điểm và nhược điểm match surrounding skin in texture and pigmentation Các kỹ thuật cắt bỏ và đục lỗ có ưu điểm vượt trội so với các kỹ thuật chỉnh sửa sẹo không phẫu thuật ở khả năng cải thiện đáng kể diện mạo của sẹo rỗ và sẹo lõm sâu. Cho đến khi phát triển kỹ thuật tái tạo hóa học sẹo da bằng axit trichloroacetic khu trú để điều trị sẹo rỗ hẹp [43], các kỹ thuật phẫu thuật bằng thép lạnh là phương pháp điều trị hiệu quả duy nhất cho sẹo mụn sâu, lõm sâu và sẹo có đáy teo không đều. Nhược điểm chính của tất cả các kỹ thuật cắt bỏ và bấm lỗ là chúng đều tạo ra các khuyết tật thứ cấp. Khái niệm thay thế sẹo cũ bằng sẹo mới có thể không hấp dẫn đối với một số bệnh nhân và bác sĩ. Ngoài ra, các thủ thuật này khó có thể mang lại kết quả tối ưu ở những bệnh nhân có xu hướng lành vết thương kém. Cần lưu ý rằng một số bệnh nhân bị sẹo mụn trứng cá nghiêm trọng do khuynh hướng lành vết thương bất thường, và những bệnh nhân này sẽ không phải là ứng cử viên phù hợp cho các can thiệp này. Ngay cả khi được thực hiện trên những ứng cử viên được lựa chọn kỹ lưỡng, các kỹ thuật cắt bỏ và bấm lỗ vẫn tiềm ẩn nguy cơ để lại sẹo lồi hoặc lõm rõ rệt. Ghép da bằng phương pháp bấm lỗ còn có thêm nhược điểm là cần có vùng da cho và tiềm ẩn nguy cơ trồi mảnh ghép hoặc sự không phù hợp về mặt hình ảnh giữa mảnh ghép và da nhận. Biến chứng Sau khi cắt bỏ hình elip, tình trạng lõm và rộng sẹo có thể xảy ra, đặc biệt là ở những vùng có hoạt động tuyến bã nhờn cao [44,45]. Cách tốt nhất để ngăn ngừa kết quả này là lựa chọn bệnh nhân cẩn thận và thực hiện kỹ thuật tỉ mỉ. Cần thận trọng khi cắt bỏ khuyết điểm để bảo tồn càng nhiều mô dưới da càng tốt nhằm tạo nền tảng neo giữ cho vết thương đang lành [44]. Kỹ thuật khâu chính xác [46] và việc sử dụng Steri-Strips (3M Corp., St. Paul, MN, USA) trong tối đa 10 ngày sau khi thực hiện thủ thuật [47] có thể ngăn ngừa sự lan rộng của sẹo. Khi lên kế hoạch điều trị các vùng sẹo lớn hơn, nên tránh các vết cắt lớn mà thay vào đó là một loạt các vết cắt nhỏ được thực hiện cách nhau 4-6 tuần [46]. Một số biến chứng của phương pháp cấy ghép bằng kim bấm bao gồm ghép không thành công, ghép bị đẩy ra ngoài, rãnh lõm xung quanh mép ghép, ghép bị lõm hoặc nhô lên, và sự không phù hợp về màu sắc hoặc kết cấu giữa ghép và da xung quanh. Để ngăn ngừa những kết quả này, vị trí lấy da cần được lựa chọn cẩn thận trước khi thực hiện thủ thuật. Nguy cơ viền lõm xung quanh ghép hoặc lõm hoặc nhô lên của chính ghép có thể được giảm thiểu bằng cách đảm bảo rằng đường kính của ghép lớn hơn một chút so với vị trí nhận và sử dụng băng dính Steri-Strips để giữ ghép tại chỗ trong tối thiểu 5 ngày [48]. Để giảm nguy cơ ghép bị đẩy ra ngoài, bệnh nhân nên được khuyên không chạm hoặc ấn vào vị trí ghép và hạn chế cử động khuôn mặt trong 3 ngày sau phẫu thuật [48]. Ngoài ra, ghép ít có khả năng thành công ở vùng má dưới và vùng quanh miệng do chuyển động của miệng và hàm. Nếu ghép được đặt ở những vùng này, cần phải hết sức cẩn thận để cố định chúng tại chỗ và bệnh nhân nên được khuyên hạn chế nói chuyện và nhai trong vài ngày sau khi thực hiện thủ thuật [48]. Trong thủ thuật nâng nút chặn, biến chứng thường gặp nhất là nút chặn vẫn bị nâng cao quá mức. da xung quanh [48]. Các khả năng kết hợp Các kỹ thuật cắt bỏ và đục lỗ thường được kết hợp với các quy trình tái tạo bề mặt để cải thiện vẻ ngoài của các khuyết tật thứ phát. Theo truyền thống, mài da được thực hiện 4–8 tuần sau khi cắt bỏ hoặc ghép da bằng phương pháp đục lỗ [38]; một phương pháp thay thế mới hơn là thực hiện một quy trình kết hợp duy nhất giữa cắt bỏ hoặc ghép da bằng phương pháp đục lỗ và tái tạo bề mặt bằng laser [49,50]. Một nghiên cứu ngẫu nhiên trên hai nửa khuôn mặt so sánh phương pháp nâng da bằng đục lỗ sau đó là hai lần điều trị bằng laser carbon dioxide (CO2) phân đoạn cách nhau 1 tháng với chỉ sử dụng laser CO2 phân đoạn cho sẹo mụn teo cho thấy sự kết hợp hiệu quả hơn [51]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Lời khuyên thiết thực dành cho bác sĩ lâm sàng Vì các thủ thuật cắt bỏ và bấm lỗ đều tạo ra các khuyết tật thứ cấp, điều cần thiết là bệnh nhân phải có những kỳ vọng thực tế trước khi trải qua các phương pháp điều trị này. Bệnh nhân nên được thông báo đầy đủ về các kết quả có thể xảy ra và nên sẵn sàng chấp nhận khả năng cần thiết phải thực hiện các thủ thuật tiếp theo, chẳng hạn như tái tạo bề mặt bằng laser, để đạt được kết quả tối ưu. Với tất cả các kỹ thuật này, có thể điều trị nhiều khu vực cùng một lúc. Nếu hai hoặc nhiều vết sẹo cần được cắt bỏ, chúng phải cách nhau ít nhất 4–5 mm để tránh lực kéo quá mức trong quá trình lành vết thương [1]. Nếu cần thực hiện nhiều ca ghép da bằng kim bấm với kích thước khác nhau trong một quy trình duy nhất, việc lập kế hoạch sắp xếp và dán nhãn các mảnh ghép trước khi bắt đầu sẽ rất hữu ích. Trong phương pháp ghép da bằng kim bấm, việc lựa chọn vị trí lấy da cẩn thận là rất quan trọng. Vùng sau tai thường được sử dụng nhất, nhưng nếu nó không phù hợp với vị trí nhận da hoặc nếu nó có các tổn thương mụn trứng cá đang hoạt động, các vị trí khác bao gồm vùng trước tai, vùng trên xương đòn, mặt sau cánh tay và đường chân tóc có thể được xem xét [48]. Quy trình kỹ thuật Trước khi tiến hành thủ thuật cắt bỏ hoặc sinh thiết bấm lỗ, các vết sẹo được kiểm tra và đánh dấu, vùng điều trị được làm sạch và mô được gây tê bằng dung dịch lidocaine 1% pha với epinephrine (tỷ lệ 1:100.000). Đối với tất cả các kỹ thuật bấm lỗ, có nhiều loại dụng cụ sinh thiết bấm lỗ dùng một lần với đường kính tăng dần 0,25 mm từ 1,5 đến 3,5 mm (Goodman GJ, công trình chưa được công bố). Thành của các dụng cụ bấm lỗ không có đường nối và thẳng. Đối với phương pháp cắt bỏ bằng đục lỗ, người ta chọn dụng cụ đục lỗ có kích thước vừa đủ để bao trùm vết sẹo và thành của nó [1]. Ngón trỏ và ngón cái được đặt ở hai bên vết sẹo và được sử dụng để tạo lực kéo hướng ra ngoài vuông góc với đường căng da khi nghỉ ngơi [35]. Điều này tạo ra một vết thương dài sẽ được che giấu dọc theo đường nét tự nhiên trên khuôn mặt. Dụng cụ đục lỗ được đưa vào ở góc 90° và đưa vào đến mức mỡ dưới da; vết sẹo sẽ dễ dàng được nhấc lên trừ khi phần đáy quá xơ. Có thể sử dụng kẹp và kéo cắt mống mắt để nhẹ nhàng tách vết sẹo khỏi bất kỳ phần xơ nào nếu cần [1]. Nếu nhỏ hơn 2 mm, vết thương có thể được để tự lành [28] hoặc có thể được khâu lại bằng một hoặc hai mũi khâu đơn giản [1]. Các vị trí đục lỗ lớn hơn 2,5 mm có thể lành tốt hơn khi được khâu lại bằng một mũi khâu sâu [1]. Bất kỳ mũi khâu biểu bì nào cũng được tháo ra trong vòng 7 ngày để ngăn ngừa hình thành vết sẹo [1]. Cắt bỏ hình elip được ưa chuộng hơn cắt bỏ bằng đục lỗ đối với sẹo mụn lớn hơn 3,5 mm. Lưỡi dao mổ được sử dụng để cắt bỏ một hình elip theo chiều dọc dọc theo đường căng da khi nghỉ ngơi. Vết sẹo được bao quanh ở trung tâm của hình elip và góc vết thương là 30 độ hoặc nhỏ hơn để cho phép khâu kín thẩm mỹ [35]. Có thể sử dụng phương pháp bóc tách để di động các mép vết thương nhằm khâu kín vết thương không căng [47]. Các vết cắt nhỏ có thể được khâu kín bằng chỉ khâu da chìm [46] trong khi các vết cắt lớn hơn có thể được khâu kín bằng một số mũi khâu đơn giản, gián đoạn [1] hoặc mũi khâu đệm dọc chìm [35] . Để thực hiện nâng vết sẹo bằng dụng cụ bấm lỗ, người ta chọn dụng cụ bấm lỗ có đường kính chính xác bằng đường kính của đáy sẹo (Hình 12.4). Dụng cụ bấm lỗ được đưa vào đến mức mỡ dưới da để có thể thao tác với mô [48]. Tiếp theo, dùng kẹp để nhẹ nhàng nâng đáy sẹo lên cho đến khi nó nằm cao hơn một chút so với bề mặt xung quanh, và giữ mô ở vị trí đó trong 1 hoặc 2 phút cho đến khi cục máu đông hình thành bên dưới [48] (Hình 12.4). Sau đó, nút chặn được cố định tại chỗ bằng chỉ khâu, Dermabond (2-octyl cyanoacrylate, Ethicon, Inc., Somerville, NJ, USA) hoặc Steri-Strips [19]. Khu vực này được phủ bằng thuốc kháng sinh tại chỗ và (a)"
-          },
-          {
-            "type": "image",
-            "file": "img_052.jpg",
-            "width": 160,
-            "height": 145,
-            "figureCode": "Hình tr.122",
-            "caption": "Hình minh họa trang 122 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(b) (c) Cú đấm chèn vào ở góc 90˚ Vết sẹo mở Đề cương của vết sẹo bên dưới bề mặt Kẹp Vết sẹo ở đáy nhô cao ngồi hơi cao hơn da xung quanh Cải thiện hình dạng sẹo HÌNH 12.4 Nâng cao vết sẹo lõm sâu bằng dụng cụ bấm lỗ. (a) Chọn dụng cụ bấm lỗ có đường kính phù hợp với đáy vết sẹo và đưa vào ở góc 90° xuống đến mức mô dưới da. (b) Sau đó, dùng kẹp để nhẹ nhàng nâng đáy vết sẹo lên sao cho nó nằm cao hơn một chút so với vùng da xung quanh. (c) Phần được nâng lên sẽ tự xẹp xuống trong quá trình lành thương."
-          },
-          {
-            "type": "paragraph",
-            "text": "băng bó bằng gạc và bệnh nhân được hướng dẫn rửa nhẹ nhàng vùng đó và bôi lại thuốc kháng sinh tại chỗ hai lần một ngày [1]. Trước khi ghép da bằng phương pháp bấm lỗ, vùng da cho phù hợp được chuẩn bị và gây tê tương tự như vùng da nhận. Đầu tiên, toàn bộ vết sẹo, bao gồm cả thành sẹo, được cắt bỏ (Hình 12.5). Dụng cụ bấm lỗ nên được đưa vào ở góc 90° so với bề mặt da với chuyển động xoay tròn. Ngược lại với phương pháp cắt bỏ bằng bấm lỗ, phương pháp này khác với phương pháp cắt bỏ bằng bấm lỗ thông thường. (a) (b) (c) Đục lỗ được chèn vào tại 90˚ và xoắn Vết sẹo mở Đề cương của vết sẹo bên dưới bề mặt da Kẹp Nút da với vết sẹo đang được loại bỏ Kẹp Cấy ghép bằng phương pháp đục lỗ được thực hiện như vậy nó nằm cao hơn một chút. hơn vùng da xung quanh HÌNH 12.5 Ghép da bằng kim bấm cho sẹo rỗ. (a) Chọn một kim bấm có kích thước bao trọn sẹo và thành sẹo, sau đó đưa kim vào ở góc 90° với chuyển động xoay tròn xuống đến lớp mô dưới da. (b) Tiếp theo, dùng kẹp để lấy sẹo ra khỏi lỗ nhận da. (c) Dùng kẹp đưa một mảnh ghép da toàn phần có kích thước lớn hơn một chút so với lỗ nhận da vào. Bề mặt của mảnh ghép nên nằm cao hơn một chút so với vùng da xung quanh."
-          },
-          {
-            "type": "paragraph",
-            "text": "Theo quy trình được mô tả trước đó, cần cẩn thận để tránh kéo căng da theo chiều ngang sao cho lỗ nhận được tạo thành sẽ hoàn toàn tròn [42]. Các vết sẹo đã cắt bỏ được loại bỏ và vứt bỏ. Sau đó, một mảnh ghép được lấy bằng cách sử dụng một dụng cụ đục có đường kính lớn hơn 0,25–0,5 mm bằng cùng một quy trình để tạo ra một mảnh ghép hình trụ có độ dày đầy đủ. Nên sử dụng một mảnh ghép lớn hơn một chút vì mảnh ghép có xu hướng co lại trong khi vết thương nhận có thể giãn ra, và điều quan trọng là mảnh ghép phải duy trì tiếp xúc với các mép của lỗ nhận [38,42]. Mảnh ghép được nhẹ nhàng đưa vào và điều chỉnh vào vị trí nhận bằng kẹp sao cho bề mặt của nó nằm cao hơn một chút so với vùng da xung quanh (Hình 12.5). Mảnh ghép được khâu hoặc dán cố định bằng băng dính Steri-Strips và vết mổ lấy mảnh ghép được khâu kín. Bệnh nhân nên được khuyên hạn chế cử động khuôn mặt và tránh chạm vào vùng ghép trong vài ngày đầu. Quản lý các biến chứng Như đã mô tả ở trên, nguy cơ biến chứng từ các thủ thuật cắt bỏ và bấm lỗ có thể được giảm thiểu thông qua kỹ thuật cẩn thận. Với các vết cắt bấm lỗ lớn và vết cắt hình elip, việc khâu tỉ mỉ là cần thiết để tạo ra các khuyết tật thứ phát ít gây chú ý nhất. Trong ghép da bằng phương pháp bấm lỗ, việc lựa chọn vị trí lấy da cẩn thận, kỹ thuật thu hoạch chính xác và đặt mảnh ghép tỉ mỉ đều là những yếu tố không thể thiếu để đạt được kết quả tốt. Khi các khuyết tật thứ phát không thể chấp nhận được về mặt thẩm mỹ, diện mạo của chúng thường có thể được cải thiện bằng các thủ thuật tiếp theo. Vết sẹo do ghép, nút hoặc cắt bỏ bị nhô lên thường được xử lý tốt bằng cách làm phẳng bề mặt bằng laser được thực hiện khoảng 4–8 tuần sau thủ thuật ban đầu [40]. Trong trường hợp mảnh ghép bị đẩy ra ngoài hoặc hình thành sẹo lõm, thủ thuật ban đầu nên được lặp lại [38,42]. Trong trường hợp nâng cao mô sẹo, các mô sẹo ban đầu nhô cao hơn mức da xung quanh thường tự xẹp xuống mà không cần can thiệp, nhưng các mô sẹo nhô cao kéo dài có thể được làm phẳng bằng phương pháp tái tạo bề mặt được thực hiện 4-8 tuần sau thủ thuật ban đầu (Goodman GJ, công trình chưa được công bố)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Các phương thức bổ sung và những phát triển trong tương lai Mặc dù nhiều phương pháp điều trị phẫu thuật sẹo mụn đã được sử dụng trong nhiều thập kỷ, nhưng vẫn còn hạn chế các nghiên cứu đánh giá phản ứng lâu dài đối với các phương pháp điều trị này và so sánh kết quả giữa các phương pháp khác nhau. Trong khi một số phương pháp điều trị, chẳng hạn như mài da, đã không còn được ưa chuộng, các phương pháp điều trị mới, phác đồ mới hơn và nhiều nghiên cứu so sánh hơn vẫn tiếp tục được báo cáo. Những nghiên cứu sâu hơn về các phương pháp đã đề cập trong chương này cùng với việc phát hiện ra các phương pháp điều trị mới có thể cải thiện và/hoặc nâng cao kết quả điều trị trong tương lai. Phương pháp mài da là sử dụng thiết bị cơ giới với vật liệu mài mòn, chẳng hạn như bàn chải tốc độ cao, xi lanh kim cương, giấy nhám fraise hoặc silicon carbide để loại bỏ lớp biểu bì và/hoặc một phần lớp hạ bì và kích thích hình thành collagen [52–54]. Phương pháp này được cho là cho phép bác sĩ lâm sàng khắc các cạnh sẹo với độ chính xác cao hơn, nhưng không gây tổn thương nhiệt [54]. Mài da có vẻ phù hợp nhất với sẹo lượn sóng và sẹo lõm nông, nhưng ít hữu ích hơn đối với sẹo mụn sâu hơn như sẹo rỗ hoặc sẹo lõm sâu [54–56]. Các nghiên cứu trước đây đã chứng minh hiệu quả tương tự như laser phân đoạn [57]. Tuy nhiên, thủ thuật này thường gây đau đớn đáng kể, đỏ da, phù nề, thời gian phục hồi dài, nguy cơ để lại sẹo, rối loạn sắc tố và hình thành mụn thịt [55,57]. Các nghiên cứu gần đây về sinh học tế bào gốc và y học tái tạo cho thấy rằng các phương pháp mới để chỉnh sửa sẹo có thể sẽ khả thi trong tương lai. Những bước tiến lớn đã được thực hiện trong việc làm sáng tỏ sự khác biệt giữa quá trình lành vết thương xơ dẫn đến hình thành sẹo và các con đường tạo ra sự tái tạo hoàn hảo của các mô bị tổn thương, một hiện tượng có thể quan sát thấy ở thai nhi người và các sinh vật khác [58]. Các tế bào tiền thân của da đã được xác định ở động vật có vú, và người ta kỳ vọng rằng bằng cách ghép các tế bào đó vào vùng da bị tổn thương và cung cấp các điều kiện vi môi trường thích hợp, quá trình lành vết thương bằng tái tạo có thể được kích thích [58]. Do đó, cuối cùng có thể cắt bỏ một vết sẹo xơ và thao tác vết thương theo cách mà nó sẽ được thay thế bằng làn da bình thường, khỏe mạnh. Một nghiên cứu can thiệp điều trị được mô tả gần đây liên quan đến việc sử dụng tế bào gốc để trẻ hóa và cải thiện thị giác."
-          },
-          {
-            "type": "paragraph",
-            "text": "Tế bào gốc được tìm thấy trong tủy xương, mô mỡ và máu, nơi chúng hoạt động như các tế bào chưa biệt hóa có thể biệt hóa thành các tế bào chuyên biệt [59]. Ibrahim và cộng sự đã tìm thấy sự cải thiện đáng kể về chất lượng và số lượng ở 14 bệnh nhân được tiêm trực tiếp tế bào gốc tủy xương tự thân vào sẹo mụn [60]. Tương tự, Zhou và các đồng nghiệp đã đánh giá việc sử dụng tế bào gốc có nguồn gốc từ mô mỡ tại chỗ ở thời điểm ban đầu, 1 tuần sau lần điều trị đầu tiên và 1 tháng sau mỗi lần điều trị bằng laser CO2 phân đoạn cho sẹo mụn teo trên mặt và trẻ hóa da [61]. Cả hai nhóm đều thấy sự gia tăng về sự hài lòng của người tham gia, độ đàn hồi và độ ẩm của da, đồng thời giảm mất nước qua biểu bì, độ nhám và chỉ số melanin. Phân tích mô học từ một bệnh nhân cho thấy sự gia tăng mật độ collagen và elastin ở lớp hạ bì [61]. Do đó, việc sử dụng tế bào gốc có thể được xem xét như một phương pháp điều trị duy nhất hoặc kết hợp với quản lý phẫu thuật để có kết quả tốt hơn. Gần đây, các phương pháp điều trị tế bào gốc ngoại trú tại các phòng khám cho nhiều chỉ định lâm sàng khác nhau đã bị Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) xem xét kỹ lưỡng, và các phòng khám đã bị xử phạt vì các hành vi không an toàn và đưa ra những tuyên bố chưa được kiểm chứng. Cấy ghép mỡ tự thân, hay ghép mỡ, là một lựa chọn điều trị gần đây đã được nghiên cứu để sử dụng trong điều trị sẹo mụn. Mặc dù ban đầu được Neuber mô tả vào năm 1893, Coleman vào năm 2006 đã chứng minh sự cải thiện của sẹo mụn ở một bệnh nhân đã trải qua cấy ghép mỡ [62,63]. Hiệu quả của cấy ghép mỡ được cho là có liên quan đến các tế bào gốc có nguồn gốc từ mô mỡ có khả năng biệt hóa, tổng hợp collagen và kích thích sự hình thành mạch máu [64]. Mỡ được lấy và các phần nhỏ mỡ được tiêm vào nhiều đường hầm để tiếp cận tối đa nguồn cung cấp máu [59]. Kết quả được đánh giá tốt nhất khoảng 3 tháng sau khi thực hiện thủ thuật [59]. Seidel và Moy đã đánh giá việc sử dụng huyết thanh yếu tố tăng trưởng biểu bì tổng hợp hai lần mỗi ngày cho sẹo mụn. Sau 12 tuần điều trị ở tám bệnh nhân, 25% có kết quả xuất sắc và 37% có kết quả tốt [65]. Có rất nhiều loại huyết thanh bôi ngoài da bổ sung có chứa tế bào gốc trên thị trường có thể được sử dụng để cải thiện hiệu quả khi kết hợp với các phương pháp điều trị phẫu thuật [59]. Một phương pháp điều trị bổ trợ tiềm năng khác đã được nghiên cứu là sử dụng liệu pháp ánh sáng cường độ thấp (LLLT). Barolet và Boucher đã báo cáo ba bệnh nhân bị sẹo phì đại hoặc sẹo lồi do mụn trứng cá hoặc phẫu thuật đã trải qua điều trị bằng laser CO2 và một trong hai vết sẹo được điều trị bằng điốt phát quang cận hồng ngoại 805 nm không nhiệt, không xâm lấn ở mức 30 mW/cm2 trong 30 ngày [66]. Sau điều trị, cả ba bệnh nhân, bao gồm một bệnh nhân bị sẹo mụn phì đại trên ngực, đều cho thấy sự cải thiện về ấn tượng thị giác, mức độ nghiêm trọng và cấu trúc bề mặt da so với bên không được điều trị. Mặc dù cần nghiên cứu thêm, LLLT được cho là có thể làm giảm interleukin-6 và điều chỉnh yếu tố tăng trưởng chuyển đổi-β, những yếu tố có liên quan đến quá trình lành vết thương bất thường [67]. Ngoài ra, cấy ghép tóc đã được sử dụng để che giấu sẹo mụn hình hộp và sẹo mụn lượn sóng ở vùng râu của một bệnh nhân có loại da Fitzpatrick V [68]. Các tác giả mô tả việc sử dụng phương pháp chiết xuất đơn vị nang tóc với nguồn cung cấp từ vùng dưới hàm và dưới cằm được đặt vào và xung quanh các vết sẹo riêng lẻ [68]. Các vết sẹo mụn được ghi nhận là ít nhìn thấy hơn và có tính thẩm mỹ chấp nhận được [68]. Tóm tắt dành cho bác sĩ lâm sàng Việc điều trị sẹo mụn là một nhiệm vụ phức tạp, trong đó các phác đồ điều trị được thiết kế dựa trên từng trường hợp cụ thể sau khi đánh giá kỹ lưỡng loại sẹo, đặc điểm tổng thể của bệnh nhân và xem xét kỹ lưỡng sở thích, mục tiêu và ngân sách của bệnh nhân [59]. Mỗi kỹ thuật điều trị sẹo phù hợp nhất để giải quyết một nhóm nhỏ các loại sẹo và để có thể điều trị toàn bộ các loại sẹo mụn, cần phải làm quen với nhiều thủ thuật phẫu thuật, không phẫu thuật và tái tạo bề mặt. Các kỹ thuật phẫu thuật được mô tả trong chương này là những thành phần thiết yếu của kho tàng kỹ thuật đó và nằm trong số ít các thủ thuật có khả năng cải thiện sẹo mụn sâu và sẹo viêm (Hình 12.6). Bác sĩ lâm sàng nên xem xét kết hợp các phương pháp phẫu thuật này với các thủ thuật không phẫu thuật và tái tạo bề mặt, có khả năng hoạt động cộng hưởng để mang lại kết quả tốt hơn [59]. Vì sẹo mụn nặng thường là nguồn gốc của sự đau khổ về mặt xã hội và cảm xúc sâu sắc đối với bệnh nhân, nên việc học các kỹ thuật này là điều cần thiết đối với bác sĩ da liễu thẩm mỹ. Đánh giá hình thái sẹo Mũi dùi băng • Chật hẹp • Độ sâu đạt đến lớp hạ bì sâu hoặc dưới da • Thu hẹp dần về phía điểm hẹp nhất điểm ở đáy toa xe chở hàng"
+            "text": "Khoang trống tạo thành sẽ chứa một lượng máu đông nhỏ đóng vai trò giàn giáo sinh học kích thích lắng đọng mô liên kết mới đẩy bề mặt sẹo lên cao."
           },
           {
             "type": "bullet",
-            "text": "Các bức tường thẳng đứng, được phân định rõ ràng • Từ hình tròn đến hình bầu dục • Đường kính đáy xấp xỉ đường kính của lỗ mở Độ sâu Độ sâu 0,5 mm <0,5 mm Chiều rộng 3,5 mm Chiều rộng < 3,5 mm"
-          },
-          {
-            "type": "paragraph",
-            "text": "Phần đáy của vết sẹo có giống với... vùng da xung quanh có khớp không? Vết sẹo hở có kích thước và hình dạng như thế nào? Đúng"
-          },
-          {
-            "type": "subheading",
-            "text": "KHÔNG"
+            "text": "Kim Nokor cắt đứt dải xơ rất sắc nhưng dễ gây bầm tím nhiều hơn; Cannula đầu tù 18G–21G an toàn hơn với mạch máu thần kinh vùng thái dương – rãnh mũi má."
           },
           {
             "type": "bullet",
-            "text": "Trầm cảm trên diện rộng • Thiếu ranh giới rõ ràng biên giới Lăn • Không co giãn • Cơ sở dây buộc xơ"
-          },
-          {
-            "type": "bullet",
-            "text": "Có thể giãn nở • Mềm mại • Gây ra bởi mất da Độ cao đục lỗ Hình elip Da liễu cắt bỏ ghép"
-          },
-          {
-            "type": "paragraph",
-            "text": "HÌNH 12.6 Sơ đồ liên kết các loại sẹo mụn khác nhau với các thủ thuật phẫu thuật thích hợp. Ngoại trừ sẹo lõm nông (<0,5 mm độ sâu), mỗi loại sẹo đều có thể được cải thiện bằng phẫu thuật chỉnh sửa. Cắt bỏ bằng dụng cụ bấm lỗ và ghép da bằng dụng cụ bấm lỗ thích hợp để điều trị sẹo rỗ dạng rỗ và sẹo lõm sâu, nâng da bằng dụng cụ bấm lỗ có thể được sử dụng để chỉnh sửa sẹo lõm sâu có đáy đều, cắt bỏ mô dưới da lý tưởng để điều trị sẹo lượn sóng và ghép da là một lựa chọn để cải thiện sẹo lõm có thể giãn nở."
-          },
-          {
-            "type": "paragraph",
-            "text": "2001;27:300–5. 13 Tầm quan trọng lâm sàng của mỹ phẩm che khuyết điểm (Che giấu) và kết quả chất lượng cuộc sống trong quản lý bệnh nhân bị sẹo mụn và/hoặc tăng sắc tố sau viêm Aurora Tedeschi và Giorgia Giuffrida"
-          },
-          {
-            "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Việc ngụy trang hoặc trang điểm che khuyết điểm dựa trên việc sử dụng các chất che phủ đặc biệt và đã được kiểm nghiệm. các sản phẩm. • Đây là một kỹ thuật không xâm lấn cho phép che phủ tức thì nhiều tình trạng da, bao gồm cả chứng tăng sắc tố sau mụn viêm và sẹo mụn nông. • Nó không gây cản trở đến các liệu pháp dược lý đang được áp dụng trong các quy trình thẩm mỹ. Giới thiệu"
-          },
-          {
-            "type": "paragraph",
-            "text": "Mụn trứng cá là một trong những rối loạn da liễu phổ biến nhất có thể gây ra rất nhiều phiền muộn cho bệnh nhân. Các tổn thương trên mặt có thể gây ra trầm cảm, mất tự tin, suy giảm chất lượng cuộc sống, rối loạn chức năng tình dục và làm tăng tỷ lệ mắc các vấn đề về cảm xúc so với dân số nói chung [1,2]. Hơn nữa, mụn trứng cá viêm nếu không được điều trị kịp thời và đúng cách có thể dẫn đến sẹo với mức độ biến dạng thẩm mỹ khác nhau. Điều này có thể gây ra hoặc làm trầm trọng thêm các vấn đề tâm lý, dẫn đến làm suy giảm chất lượng cuộc sống (QoL) [1]. Sẹo mụn trứng cá là một vấn đề khó điều trị: liệu pháp dài hạn với retinoid bôi tại chỗ có thể mang lại sự cải thiện tối thiểu trong các trường hợp nhẹ [3] trong khi các phương pháp phẫu thuật và thủ thuật y tế, chẳng hạn như cắt bỏ hình elip bằng dụng cụ bấm lỗ hoặc có tay cầm, nâng bằng dụng cụ bấm lỗ, lột da bằng hóa chất, mài da và lăn kim, chỉ có thể điều trị hiệu quả nếu được thực hiện bởi các bác sĩ có kinh nghiệm. Tuy nhiên, các loại sẹo khác nhau có thể xuất hiện cùng lúc ở cùng một bệnh nhân, do đó việc lựa chọn phương pháp điều trị tốt nhất có thể gặp khó khăn và cần các kỹ thuật khác nhau để đạt được kết quả như mong muốn [1,3]. Cuối cùng, bác sĩ cần lựa chọn cẩn thận các phương pháp điều trị hiệu quả nhất cho từng loại sẹo khác nhau. Che khuyết điểm, hay che phủ thẩm mỹ (CCC), có thể được sử dụng như một giải pháp thay thế cho thuốc, thủ thuật và phẫu thuật, và đặc biệt được sử dụng như một lớp che phủ tạm thời sau thủ thuật cho chứng đỏ da do mài da, lăn kim hoặc lột da hóa học [1] (xem Hình 13.1–13.5). Ngoài ra, CCC cũng có thể được sử dụng như một liệu pháp bổ trợ cho liệu pháp da liễu để tăng cường kết quả hơn so với chỉ điều trị đơn thuần [4]. Cuối cùng, CCC được báo cáo là cải thiện sức khỏe tinh thần, lòng tự trọng và sự chấp nhận xã hội [5–14]. Nhiều bác sĩ da liễu ngần ngại sử dụng mỹ phẩm trang điểm cho bệnh nhân bị mụn trứng cá, vì họ lo sợ \"mụn trứng cá do mỹ phẩm\". Đây là một dạng mụn trứng cá đặc biệt, được mô tả vào khoảng những năm 1970 và được gây ra hoặc làm trầm trọng thêm bởi việc sử dụng các loại mỹ phẩm gây tắc nghẽn lỗ chân lông không phù hợp, một hiện tượng mà nếu được điều trị đúng cách sẽ giúp ích cho bệnh nhân. (b) (Một)"
-          },
-          {
-            "type": "image",
-            "file": "img_053.jpg",
-            "width": 614,
-            "height": 215,
-            "figureCode": "Hình tr.131",
-            "caption": "HÌNH 13.1 Các nốt sẩn và tổn thương ban đỏ sau viêm (a) trước và (b) sau khi che phủ.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
-            "type": "image",
-            "file": "img_054.jpg",
-            "width": 602,
-            "height": 220,
-            "figureCode": "Hình tr.131",
-            "caption": "HÌNH 13.2 Tổn thương ban đỏ sau viêm và sẹo (a) trước và (b) sau khi che phủ.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
-            "type": "image",
-            "file": "img_055.jpg",
-            "width": 636,
-            "height": 234,
-            "figureCode": "Hình tr.131",
-            "caption": "HÌNH 13.3 Các nốt sẩn, tổn thương ban đỏ sau viêm và sẹo (a) trước và (b) sau khi che phủ.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
-            "type": "image",
-            "file": "img_056.jpg",
-            "width": 624,
-            "height": 234,
-            "figureCode": "Hình tr.131",
-            "caption": "HÌNH 13.4 Các nốt sẩn, mụn mủ và tổn thương ban đỏ sau viêm (a) trước và (b) sau khi che phủ.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(b) (Một)."
+            "text": "Nên giữ tay giữ căng da liên tục và di chuyển kim theo hình quạt song song bề mặt da."
           },
           {
             "type": "image",
             "file": "img_057.jpg",
             "width": 614,
             "height": 204,
-            "figureCode": "Hình tr.132",
-            "caption": "HÌNH 13.5 Các nốt sẩn, mụn mủ và tổn thương ban đỏ sau viêm (a) trước và (b) sau khi che phủ.",
+            "figureCode": "Hình 8.1",
+            "caption": "Kỹ thuật cắt đáy giải phóng dải xơ dính dưới đáy sẹo lõm dạng lượn sóng.",
             "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "việc tư vấn có thể dễ dàng tránh được [12]. Ngoài ra, khái niệm hiện đại về sức khỏe—ngày nay không chỉ được hiểu là “không có bệnh tật” mà còn là “sức khỏe thể chất và tinh thần”—chỉ ra việc sử dụng CCC như một biện pháp bổ trợ cho các liệu pháp dược lý tiêu chuẩn [6–14]. CCC là một loại mỹ phẩm trang điểm hiệu chỉnh được sử dụng tại Hoa Kỳ từ cuối những năm 1960, dựa trên việc sử dụng các sản phẩm che phủ chống nước và có khả năng che giấu khuyết điểm, giúp hiệu chỉnh và giảm thiểu các khuyết điểm trên da do nhiều bệnh lý da liễu khác nhau gây ra."
-          },
-          {
-            "type": "paragraph",
-            "text": "Bảng 13.1 [6–14] báo cáo các rối loạn da liễu phổ biến nhất có thể có tác dụng có lợi từ CCC. Tại khoa chúng tôi, một đơn vị CCC đã hoạt động từ năm 2001 và điều trị nhiều bệnh da liễu khác nhau, bao gồm cả các bệnh sau... Tình trạng tăng sắc tố do viêm mụn trứng cá và sẹo mụn đã được điều trị thành công [6–14]. Quy trình CCC thường bao gồm hai bước. Bước đầu tiên liên quan đến việc kiểm tra sơ bộ nhằm đánh giá nhu cầu, kỳ vọng và kết quả có thể xảy ra đối với lối sống của bệnh nhân khi sử dụng CCC, đồng thời cung cấp thông tin chi tiết hơn về các sản phẩm. Trong bước này, một bảng câu hỏi về chất lượng cuộc sống được cung cấp để điều tra mối quan hệ giữa sẹo mụn và sự khó chịu về tâm lý [1]. Sau buổi tư vấn sơ bộ này, các bệnh nhân đủ điều kiện tham gia chương trình CCC thường xuyên trải qua các quy trình làm sạch và dưỡng ẩm da bằng các sản phẩm không gây dị ứng và không gây mụn/lỗ chân lông. Hầu hết"
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
           }
         ]
       },
       {
-        "id": "u8_s2",
+        "id": "sec-8-2",
         "code": "8.2",
-        "title": "Kỹ thuật Phẫu thuật Sẹo Mụn: Cắt đáy (Subcision) & Punch (Phần 2)",
+        "title": "Các kỹ thuật dùng dụng cụ Punch",
         "blocks": [
           {
             "type": "subheading",
-            "text": "BẢNG 13.1"
+            "text": "Cắt bỏ (Punch Excision), Nâng đáy (Punch Elevation) và Ghép (Punch Grafting)"
           },
           {
             "type": "paragraph",
-            "text": "Một số bệnh da liễu có thể được điều trị bằng kem che khuyết điểm Corrective Cover Cosmetic."
+            "text": "Nhóm kỹ thuật Punch nhắm vào các sẹo đáy nhọn (Icepick) sâu hoặc sẹo Boxcar đáy sâu có đường kính 2–3,5 mm mà laser không thể san phẳng."
           },
           {
             "type": "paragraph",
-            "text": "Mụn trứng cá Sẹo mụn Acanthosis nigricans Viêm da tiếp xúc dị ứng Nốt ruồi Becker Nốt ruồi xanh Sẹo bỏng Nám da/tàn nhang Giảm sắc tố da vô căn dạng giọt Lentigo Lichen verrucosus Nốt ruồi sắc tố Nevus of Ota Tăng sắc tố mí mắt Tăng sắc tố sau viêm trong các rối loạn bóng nước do miễn dịch (ví dụ như bệnh pemphigus) Bệnh vẩy nến Bệnh trứng cá đỏ Sẹo phẫu thuật Giãn mao mạch Xeroderma pigmentosum Bạch biến Lớp nền phù hợp được thoa lên, với nhiều lựa chọn màu sắc từ nhạt đến rất đậm, có khả năng chống nước hoặc không thấm nước, không gây mụn/không làm tắc nghẽn lỗ chân lông và/hoặc không gây dị ứng, và được cố định bằng phấn phủ. Những thay đổi về sắc tố được điều chỉnh thông qua việc sử dụng lớp nền màu xanh lá cây và/hoặc màu vàng, nhằm trung hòa các khuyết điểm màu đỏ và xám/nâu hoặc xanh lam; đối với chứng tăng sắc tố sau viêm do mụn trứng cá trên mặt, lớp nền màu xanh lá cây thường được sử dụng như một kỹ thuật che phủ [1]. Trong quá trình trang điểm che khuyết điểm, bệnh nhân được hướng dẫn cẩn thận cách sử dụng sản phẩm đúng cách tại nhà. Bệnh nhân được mời quay lại phòng khám CCC sau 2 tuần để kiểm tra chất lượng kỹ thuật CCC của họ và theo dõi tình trạng sức khỏe tổng thể. Theo kinh nghiệm của chúng tôi, mặc dù kết quả CCC trung bình, bệnh nhân bị sẹo mụn và/hoặc tăng sắc tố sau viêm đã báo cáo mức độ hài lòng cao hơn với CCC so với các bệnh nhân khác bị các bệnh da liễu khác [1]. Các sản phẩm CCC mang lại kết quả tức thì về độ che phủ và không quan sát thấy mụn tái phát [12]. Cuộc thảo luận Sau khi được giới thiệu vào cuối những năm 1960, việc sử dụng CCC đã trở nên phổ biến trên toàn thế giới từ những năm 1980 [15–18]. Nó đại diện cho một kỹ thuật không xâm lấn cho phép che phủ ngay lập tức một số bệnh lý da liễu, bao gồm tăng sắc tố sau viêm mụn và sẹo mụn. Các bác sĩ da liễu nên biết về quy trình đơn giản và an toàn này và nên có khả năng đề xuất các sản phẩm che phủ tốt nhất để đáp ứng từng nhu cầu cụ thể cũng như hướng dẫn bệnh nhân cách sử dụng đúng cách [12]. Điều quan trọng là, các sản phẩm CCC không phải là các sản phẩm trang điểm “quyến rũ” hay “thời trang” thông thường. Các công thức tiên tiến không gây mụn và không làm tắc nghẽn lỗ chân lông được phát triển bởi các công ty đáng tin cậy được biết đến trong cộng đồng da liễu chứa tỷ lệ sắc tố cao và nhiều màu sắc để che phủ các loại bệnh ngoài da khác nhau ở các loại da khác nhau [12,19]. Thật không may, các sản phẩm CCC vẫn kém hiệu quả hơn trong việc che phủ sẹo mụn so với các rối loạn da liễu khác, và điều này chủ yếu là do khó khăn trong việc “lấp đầy” sẹo teo, trong khi bóng của những vết sẹo như vậy (tức là sẹo rỗ do mụn) vẫn có thể nhìn thấy [1]. 14 Sẹo mụn và bệnh nhân châu Á Evangeline B. Handog, Maria Juliet E. Macarayo và Chee Leok Goh"
+            "text": "Mục tiêu của các kỹ thuật này là biến một sẹo sâu mất thẩm mỹ thành một đường khâu mảnh phẳng hoặc một mảnh ghép ngang bằng bề mặt da để dễ xử lý tiếp bằng laser."
           },
           {
-            "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Mụn trứng cá vẫn là nguyên nhân hàng đầu gây ra các cuộc tư vấn da liễu ở châu Á. • Sẹo mụn là một di chứng thường gặp của mụn trứng cá không được điều trị, ngay cả ở người châu Á. • Điều trị sớm tất cả các loại mụn trứng cá giúp ngăn ngừa sẹo. • Có nhiều phương pháp điều trị sẹo mụn khác nhau dành cho bệnh nhân châu Á, với kết quả khác nhau. Giới thiệu"
-          },
-          {
-            "type": "paragraph",
-            "text": "Người châu Á, được phân loại vào chủng tộc da nâu [1] và được xác định là có làn da màu [2], là một nhóm đa dạng hơn, xét đến một số yếu tố như di cư và hôn nhân giữa các chủng tộc [1]. Nói chung được phân loại là có loại da Fitzpatrick IV–V và Thang đo sắc tộc Lancer IV [1,3], làn da châu Á hiện nay bao gồm các loại da II–V với tông màu da thay đổi từ sắc độ nâu nhạt nhất đến đậm nhất [4]. Mụn trứng cá và các biến chứng của nó, như tăng sắc tố sau viêm (PIH) và sẹo, không phải là hiếm gặp ở người châu Á. Việc điều trị mụn trứng cá, ở bất kỳ giai đoạn nào, đều là một thực hành phổ biến. Do người châu Á có những phong tục và tín ngưỡng văn hóa khác nhau, nên việc trì hoãn điều trị đã được ghi nhận. Tuy nhiên, kể từ khi chúng tôi viết chương này lần đầu tiên cách đây 7 năm, nhận thức của người dân châu Á về mối nguy hiểm mà mụn trứng cá có thể gây ra nếu không được điều trị đã tăng lên đáng kể. Do đó, số lượng bệnh nhân đến khám mụn trứng cá tại hầu hết các bệnh viện và phòng khám trên khắp châu Á đã tăng lên. Các phương pháp điều trị đang ngày càng phát triển, nhưng sẹo mụn vẫn là một vấn đề nan giải. Với sự ra đời của các thiết bị laser và ánh sáng thế hệ mới, nhiều khả năng điều trị sẹo mụn đã được mở ra. Nhiều bác sĩ da liễu châu Á, nhờ tiếp cận với các thiết bị này, đã tự tiến hành các thử nghiệm nghiên cứu và tích lũy kinh nghiệm để phù hợp với làn da người châu Á."
-          },
-          {
-            "type": "paragraph",
-            "text": "Mụn trứng cá ở người châu Á: Các nghiên cứu gần đây cho thấy điều gì?"
-          },
-          {
-            "type": "paragraph",
-            "text": "Có nhiều bệnh về da đặc trưng cho từng chủng tộc [2] nhưng mụn trứng cá là một tình trạng phổ biến ở tất cả mọi người, kể cả người châu Á. Nó được coi là một trong những lý do hàng đầu khiến bệnh nhân đến khám tại các phòng khám da liễu [2,4–6]. Từ năm 2011 đến năm 2016, có 475.967 lượt khám tại 11 cơ sở đào tạo của Hiệp hội Da liễu Philippines; trong số đó, có 45.085 (9,47%) bệnh nhân người Philippines được khám và điều trị mụn trứng cá, với 32.948 trường hợp mới (6,9%). Hai phần ba là nữ và chỉ một phần ba là nam, với độ tuổi từ dưới một tuổi đến 67 tuổi [7]. Một tỷ lệ cao các bác sĩ da liễu người Philippines khám cho ít nhất 10 bệnh nhân bị mụn trứng cá mỗi tuần với nhiều loại và mức độ khác nhau tại phòng khám của họ, khiến đây trở thành một trong những lý do phổ biến nhất khiến bệnh nhân tìm đến tư vấn (Handog EB, dữ liệu chưa được công bố). Tương tự, trong các nghiên cứu tại Singapore, mụn trứng cá luôn nằm trong số mười bệnh lý hàng đầu mà bệnh nhân tìm kiếm điều trị [8–10]. Trong một nghiên cứu dịch tễ học kéo dài mười năm (2004–2013) trên thanh thiếu niên (<25 tuổi) [11], cho thấy số lượng và tỷ lệ các trường hợp mụn trứng cá ngày càng tăng với số lượng cao hơn ở nữ giới so với nam giới. Tuy nhiên, phân tích nhóm nhỏ cho thấy nhóm bệnh nhân nam bị mụn trứng cá ở tuổi vị thành niên nhiều hơn (61,3% nam so với 38,8% nữ). Mụn trứng cá sau tuổi vị thành niên chiếm 30% tổng số ca bệnh, với số nữ nhiều hơn nam (69,0% nữ so với 31,0% nam). Về các loại mụn trứng cá, mụn đầu đen phổ biến hơn ở tuổi vị thành niên và mụn nang phổ biến hơn ở nhóm sau tuổi vị thành niên. Điều thú vị là, 40,5% số người bị mụn trứng cá sau tuổi vị thành niên cho biết mụn trứng cá từ tuổi vị thành niên kéo dài đến tuổi trưởng thành. Trong nhóm mụn trứng cá dai dẳng ở người lớn và nhóm mụn trứng cá khởi phát ở người lớn, mụn trứng cá ở thân mình xảy ra thường xuyên hơn ở nhóm trước, và tổn thương mụn mủ thường gặp hơn ở nhóm sau. Singapore là một ví dụ điển hình về một quốc gia có sự pha trộn các chủng tộc châu Á (ví dụ: người Hoa, người Mã Lai, người Ấn Độ). Mặc dù nghiên cứu ghi nhận sự gia tăng số ca mụn trứng cá ở tất cả các chủng tộc, nhưng người Hoa có số lượng và tỷ lệ mụn trứng cá thông thường cao nhất. Một nghiên cứu gần đây được công bố về mụn trứng cá thông thường ở Nepal [12] cho thấy tần suất mụn trứng cá thấp là 1,068%. Độ tuổi của bệnh nhân dao động từ 13 đến 45 tuổi, với nhiều bệnh nhân hơn trong nhóm 16-20 tuổi (tuổi trung bình 19,78 năm). Mặc dù tỷ lệ nam-nữ là 1,25:1, nhưng mụn trứng cá ở các nhóm tuổi lớn hơn cho thấy số lượng nữ giới mắc bệnh cao hơn và mức độ mụn trứng cá nghiêm trọng hơn. Thời gian mắc mụn trứng cá dao động từ 1 tháng đến 25 năm, với trung bình là 45,55 tháng. Tương tự như các nghiên cứu khác, bệnh nhân Nepal mắc mụn trứng cá trong thời gian dài hơn thường có loại mụn nghiêm trọng hơn. Mụn trứng cá ở mặt chiếm ưu thế nhưng cũng bị ảnh hưởng ở lưng, ngực và cổ. Mụn đầu đen được quan sát thấy ở tất cả các bệnh nhân và tỷ lệ tổn thương không viêm so với tổn thương viêm là 8,55:1. Một nghiên cứu dịch tễ học đa trung tâm về mụn trứng cá ở Hàn Quốc với sự tham gia của 1.236 người [13] cho thấy tỷ lệ nam-nữ đáng kể là 1:1,6 với nhiều nữ giới hơn ở nhóm tuổi lớn hơn (19–35 tuổi) và có thời gian bị mụn lâu hơn (trung bình 7,7 năm). Mụn trứng cá trên mặt ảnh hưởng đến cả hai giới nhưng vùng quanh miệng lại phổ biến hơn ở nữ giới. Mụn trứng cá ở mũi, cổ, ngực và lưng phổ biến hơn ở nam giới. Một nghiên cứu đa trung tâm kéo dài 10 năm gần đây hơn (2004–2013) trên 180.782 bệnh nhân bị mụn trứng cá do Hiệp hội Nghiên cứu Mụn trứng cá Hàn Quốc hoàn thành [14] đã tiết lộ một con số tương tự cao hơn ở nữ giới. Mụn trứng cá ở người lớn (>18 tuổi) vẫn chiếm phần lớn các trường hợp (83,8%) với 14,4% thuộc nhóm mụn trứng cá ở tuổi vị thành niên (13–18 tuổi). Mụn trứng cá ở trẻ em (<13 tuổi) chiếm tỷ lệ 1,8%, có tỷ lệ nam/nữ là 4:6. Trong nghiên cứu kéo dài 10 năm, tổng số bệnh nhân bị mụn trứng cá đã tăng 60% và các tác giả cho rằng sự gia tăng đáng kể này là do người Hàn Quốc ngày càng nhận thức rõ hơn về mụn trứng cá và các biến chứng của nó. Điều thú vị là trong số các nghiên cứu về mụn trứng cá ở bệnh nhân châu Á, các hệ thống phân loại mức độ nghiêm trọng của mụn trứng cá khác nhau đã được sử dụng [12,15–17]. Do đó, không có sự thống nhất, ngay cả giữa các chuyên gia, về cách đánh giá mức độ nghiêm trọng của mụn trứng cá. Mặc dù mỗi hệ thống đều có cơ sở vững chắc, nhưng sự nhầm lẫn có thể phát sinh khi các cấp độ và thuật ngữ khác nhau được áp dụng. Tác động tâm lý xã hội của mụn trứng cá không bao giờ có thể bị đánh giá thấp [6,15,17–20]. Trong số 429 người Singapore, từ 17 đến 35 tuổi, hơn một nửa bày tỏ sự xấu hổ và tự ti về tình trạng mụn trứng cá của họ, với một phần ba coi đó là sự cản trở trong các hoạt động xã hội hoặc giải trí của họ [6]. Ngay cả nhận thức về mức độ nghiêm trọng của mụn trứng cá cũng khác nhau rất nhiều so với đánh giá khách quan thực tế của bác sĩ, ảnh hưởng đến hành vi tìm kiếm điều trị của bệnh nhân [6,15]. Nguyên nhân gây bệnh của mụn trứng cá thông thường được biết là có nhiều yếu tố và điều này đúng với tất cả các chủng tộc và dân tộc [4,6]. Người châu Á có thể gặp phải tất cả các dạng và mức độ mụn trứng cá nhưng dạng mụn nang nặng xảy ra ở mức độ ít hơn [21] và PIH, mặt khác, hầu như luôn là một di chứng đáng chú ý [4,5,12, 15,16,21–23]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sẹo mụn ở người châu Á: Dữ liệu cho thấy điều gì?"
-          },
-          {
-            "type": "paragraph",
-            "text": "Sẹo là một hậu quả đáng sợ của mụn trứng cá và có thể xảy ra ở mọi mức độ nghiêm trọng của mụn trứng cá [24]. Nếu mụn trứng cá ảnh hưởng đến chất lượng cuộc sống của người mắc bệnh, thì sẹo còn ảnh hưởng nhiều hơn nữa [25]. Mụn trứng cá viêm, nếu không được điều trị hoặc điều trị bị trì hoãn, rất có thể dẫn đến sẹo (Hình 14.1 và 14.2). Hơn nữa, các nghiên cứu đã chỉ ra rằng kết cục đáng sợ này thậm chí có thể xảy ra ở mụn trứng cá không viêm hoặc ở mụn trứng cá được phân loại là nhẹ [24–27]. Trong ba thập kỷ qua, một số hệ thống phân loại sẹo mụn đã được đề xuất và sử dụng [28]. Tương tự như việc đánh giá mức độ nghiêm trọng của mụn trứng cá, các nghiên cứu về sẹo mụn khác nhau đã sử dụng các phương pháp đánh giá khác nhau."
+            "type": "table",
+            "headers": [
+              "Kỹ thuật Punch",
+              "Chỉ định sẹo",
+              "Cách thực hiện cốt lõi"
+            ],
+            "rows": [
+              [
+                "Punch Excision (Cắt khâu)",
+                "Sẹo Icepick / Boxcar sâu ≤ 3 mm",
+                "Cắt trọn cột sẹo bằng punch vừa khít và khâu đóng chỉ mảnh 6-0"
+              ],
+              [
+                "Punch Elevation (Nâng đáy)",
+                "Sẹo Boxcar đáy phẳng, bờ sắc, màu đáy bình thường",
+                "Cắt vòng quanh vách sẹo, nâng đáy lên ngang mặt da lành và cố định bằng băng dính/keo"
+              ],
+              [
+                "Punch Grafting (Ghép da)",
+                "Sẹo Icepick quá sâu không khâu đóng được",
+                "Lấy mảnh da lành sau tai cùng cỡ (lớn hơn 0,25–0,5 mm) ghép vào hốc sẹo"
+              ]
+            ]
           },
           {
             "type": "image",
             "file": "img_058.jpg",
             "width": 508,
             "height": 512,
-            "figureCode": "Hình tr.137",
-            "caption": "HÌNH 14.1 Mụn trứng cá nặng dẫn đến sẹo.",
+            "figureCode": "Hình 8.2",
+            "caption": "Minh họa kỹ thuật cắt bỏ, nâng đáy và ghép da bằng dụng cụ Punch.",
             "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-8-3",
+        "code": "8.3",
+        "title": "Giải phẫu vùng nguy hiểm khi cắt đáy sẹo",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Bảo vệ nhánh thần kinh mặt và tuyến mang tai"
           },
           {
             "type": "paragraph",
-            "text": "bệnh nhân sẹo mụn của họ. Nói một cách đơn giản hơn, sẹo mụn thực sự có thể là kết quả của sự mất mát hoặc dư thừa trong quá trình hình thành mô [1]. Trường hợp sau được coi là sẹo phì đại hoặc sẹo lồi và được ghi nhận có tỷ lệ mắc cao hơn ở người châu Á so với người da trắng [29] (Hình 14.3 và 14.4). Sẹo teo, được biểu hiện bằng sẹo rỗ, sẹo lượn sóng và sẹo hình hộp, là loại sẹo mụn phổ biến nhất được thấy ở nhiều chủng tộc và dân tộc, bao gồm cả người châu Á (Hình 14.5). Sẹo sau mụn được quan sát thấy ở 39,5% bệnh nhân người Nepal trong nghiên cứu của Jha, với vùng má bị ảnh hưởng trong tất cả các trường hợp. Sẹo rỗ là loại phổ biến nhất. Thời gian mắc bệnh kéo dài hơn 3 năm được ghi nhận là một yếu tố dẫn đến xu hướng hình thành sẹo mụn [12]. Trong số các bệnh nhân mụn trứng cá tuổi vị thành niên ở Hồng Kông, sẹo và sắc tố, được coi là phản ánh mức độ nghiêm trọng của mụn trứng cá, được ghi nhận là cao hơn so với dân số phương Tây và thường gặp hơn ở nữ giới [20]. Hazarika và"
-          },
-          {
-            "type": "image",
-            "file": "img_059.jpg",
-            "width": 508,
-            "height": 382,
-            "figureCode": "Hình tr.137",
-            "caption": "HÌNH 14.2 Mụn trứng cá dạng sẩn mụn mủ.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "image",
-            "file": "img_060.jpg",
-            "width": 508,
-            "height": 382,
-            "figureCode": "Hình tr.138",
-            "caption": "HÌNH 14.3 Sẹo phì đại.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "text": "Khi cắt đáy ở vùng thái dương (nhánh thái dương thần kinh VII) hoặc vùng rìa xương hàm dưới (nhánh bờ hàm dưới), luôn đi thật nông ngay dưới lớp bì và ưu tiên cannula đầu tù."
           },
           {
             "type": "paragraph",
-            "text": "Tuy nhiên, Rajaprabha, trong một nghiên cứu được thực hiện trên một quần thể ngoại ô Ấn Độ, đã lưu ý rằng sẹo ảnh hưởng đến nam giới nhiều hơn nữ giới (86 so với 38%) [30]. Sẹo mụn thường được quan sát thấy cùng với các tổn thương do mụn ở nhiều bệnh nhân người Philippines. Tất cả các loại sẹo mụn đều được các bác sĩ da liễu người Philippines điều trị, trong đó sẹo teo chiếm ưu thế, chủ yếu được điều trị bằng laser và ánh sáng, tẩy tế bào chết hóa học và lăn kim. Mặt khác, sẹo phì đại được điều trị chủ yếu bằng cách tiêm corticosteroid nội tổn thương có hoặc không có sự hỗ trợ của thiết bị laser và ánh sáng, và bôi silicon tại chỗ. Thay đổi tăng sắc tố sau mụn được thấy nhiều hơn so với giảm sắc tố. Lột da hóa học bằng axit trichloroacetic (TCA), axit glycolic hoặc axit salicylic là một lựa chọn phổ biến để điều trị sẹo mụn. Thủ thuật này được thực hiện một hoặc hai lần , mỗi tháng bởi phần lớn bệnh nhân với tỷ lệ cải thiện đáng kể là 50% (Handog EB, dữ liệu chưa được công bố)."
+            "text": "Tránh tạo khoang cắt quá rộng cùng lúc trên một vùng để hạn chế tụ máu lớn hoặc hình thành cục xơ cứng kéo dài."
           },
           {
-            "type": "image",
-            "file": "img_061.jpg",
-            "width": 382,
-            "height": 507,
-            "figureCode": "Hình tr.138",
-            "caption": "HÌNH 14.4 Sẹo lồi.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "image",
-            "file": "img_062.jpg",
-            "width": 382,
-            "height": 507,
-            "figureCode": "Hình tr.139",
-            "caption": "HÌNH 14.5 Sẹo teo.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sẹo mụn dạng sẩn ở mũi và cằm được đề xuất như một thực thể riêng biệt, khác với sẹo tiêu sợi đàn hồi chủ yếu thấy ở ngực và thân [31,32]. Thực thể này không phải là hiếm gặp ở bệnh nhân châu Á. Tuy nhiên, việc điều trị bằng phương pháp đốt laser CO2 hoặc đốt điện có thể dẫn đến giảm sắc tố. Lee, et al [33] đã trình bày hai trường hợp nữ giới người Hàn Quốc, 34 và 20 tuổi, được điều trị bằng phương pháp lỗ kim sử dụng laser erbium:yttrium–nhôm garnet (Er:YAG) với băng hydrocolloid được áp dụng trong một tuần sau điều trị. Trường hợp đầu tiên có kết quả thẩm mỹ tốt sau một lần điều trị duy nhất mà không có dấu hiệu tái phát ngay cả sau một năm sau khi điều trị bằng laser. Trường hợp thứ hai có hai lần điều trị với khoảng thời gian 1 tháng và kết quả thẩm mỹ đáng kể. Gần đây, Chaudhary và cộng sự [34] đã so sánh kết quả điều trị của các phương pháp lột da hóa học và phẫu thuật khác nhau trong việc điều trị sẹo mụn ở 80 bệnh nhân Ấn Độ. Họ nhận thấy tỷ lệ nam-nữ là 1,2:1 với 62% thuộc nhóm tuổi vị thành niên và thời gian xuất hiện sẹo mụn từ 2-5 năm. Sẹo hình hộp là loại phổ biến nhất, tiếp theo là sẹo lượn sóng và sẹo hình mũi nhọn. Bốn nhóm, mỗi nhóm gồm 20 bệnh nhân, được chỉ định điều trị bằng (A) axit glycolic với nồng độ tăng dần từ 35% đến 70% hai tuần một lần trong tối thiểu 10 buổi, (B) tái tạo sẹo da bằng hóa chất TCA 95% (CROSS) mỗi tháng trong tối thiểu bốn buổi, (C) lăn kim/lăn da mỗi 6 tuần trong tối thiểu ba lần điều trị, và (D) cắt bỏ dưới da mỗi tháng trong tối thiểu bốn lần điều trị. Lăn kim cho thấy tỷ lệ giảm điểm sẹo mụn cao nhất, tiếp theo là TCA CROSS, cắt bỏ dưới da và lột da bằng axit glycolic. Hiệu quả điều trị sẹo mụn bằng phẫu thuật so với lột da bằng hóa chất có ý nghĩa thống kê. Chỉ có 7 trong số 80 bệnh nhân báo cáo tác dụng phụ. Các tác dụng phụ thường gặp là ban đỏ kéo dài và tụ máu đối với phương pháp phẫu thuật, còn thay đổi sắc tố da là do lột da bằng hóa chất. Giải quyết sẹo mụn ở người châu Á Một khi sẹo đã hình thành, rất khó điều trị. Không thể phục hồi làn da trở lại bình thường. Hiện nay, tất cả các phương pháp điều trị sẹo mụn đều không loại bỏ hoàn toàn chúng. Đa số bệnh nhân lo ngại về PIH và chứng ban đỏ sau viêm (PIE) (Hình 14.6). và 14.7). Điều trị tại chỗ bằng các chất làm sáng da kết hợp với kem chống nắng hàng ngày, một phương pháp phổ biến trong giới bác sĩ da liễu châu Á, thường là đủ. Trên thực tế, PIH có thể mờ dần theo thời gian."
-          },
-          {
-            "type": "image",
-            "file": "img_063.jpg",
-            "width": 382,
-            "height": 507,
-            "figureCode": "Hình tr.140",
-            "caption": "HÌNH 14.6 Tăng sắc tố sau viêm.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "image",
-            "file": "img_064.jpg",
-            "width": 468,
-            "height": 620,
-            "figureCode": "Hình tr.140",
-            "caption": "HÌNH 14.7 Ban đỏ sau viêm.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Tẩy da chết bằng hóa chất vẫn là phương pháp được nhiều bác sĩ da liễu ưa chuộng để điều trị tăng sắc tố sau viêm (PIH), tăng sắc tố sau viêm (PIE) và sẹo mụn, đặc biệt là ở châu Á. Điều này có thể là do chi phí của phương pháp này thấp hơn. Tuy nhiên, hiệu quả của nó bị ảnh hưởng bởi nhiều yếu tố như loại sẹo mụn hiện có, tuổi tác và loại da của bệnh nhân. Khi điều trị sẹo mụn, điều cần thiết là phải phân biệt sẹo (teo và phì đại) với các vết thâm (PIH và PIE). Loại sau tự giới hạn và biến mất theo thời gian, nhưng sẹo teo, phì đại và sẹo lồi có xu hướng tồn tại nếu không được điều trị. Các lựa chọn điều trị bao gồm các công nghệ dựa trên năng lượng hoặc không dựa trên năng lượng [35]. Các thiết bị dựa trên năng lượng bao gồm laser xâm lấn và không xâm lấn, tần số vô tuyến phân đoạn, ánh sáng xung cường độ cao và tái tạo da bằng plasma. Các công nghệ không dựa trên năng lượng là phẫu thuật không rạch dưới da hoặc cắt bỏ dưới da, mài da và mài da vi mô, lăn kim, chất làm đầy da và lột da hóa học. Nhiều phương pháp phẫu thuật, laser và thiết bị dựa trên năng lượng đã được sử dụng để điều trị sẹo mụn ở người châu Á [36]. Hiệu quả điều trị sẹo mụn ở người châu Á rất khác nhau, có thể dao động từ 10 đến 50%. Biến chứng không phải là hiếm gặp. Bệnh nhân châu Á có thể bị sẹo phì đại và sẹo lồi, đặc biệt là những người có làn da sẫm màu hơn. Tuy nhiên, PIH là biến chứng phổ biến nhất từ các phương pháp điều trị sẹo mụn [37,38]. Hơn 40% bệnh nhân châu Á trải qua điều trị laser mạnh cho sẹo mụn sẽ bị PIH ở mức độ nào đó. Mặc dù đã có nhiều biện pháp được thử nghiệm để giảm PIH sau điều trị laser, việc sử dụng các chất làm trắng da trước và sau laser (ví dụ: hydroquinone) vẫn còn gây tranh cãi [39,40]. Tuy nhiên, việc tránh nắng và sử dụng kem chống nắng đã được chứng minh là có hiệu quả. Sẹo phì đại và sẹo lồi Sẹo phì đại thường tự khỏi theo thời gian, nhưng sẹo lồi được điều trị tốt nhất bằng cách tiêm triamcinolone nội tổn thương. Phẫu thuật có xu hướng làm trầm trọng thêm sẹo lồi. Laser xung nhuộm, được đặt ở mức năng lượng thấp nhất để tạo ra chứng xuất huyết dưới da nhẹ, đã được sử dụng để giảm thể tích sẹo phì đại. Kết cấu và độ đàn hồi của da được ghi nhận là cải thiện cùng với việc giảm mức độ đỏ da [41]. Thiết bị này đã được các bác sĩ da liễu châu Á thử nghiệm, với tỷ lệ thành công khác nhau đối với sẹo phì đại. Sẹo teo Kỹ thuật phẫu thuật Sẹo rỗ, sẹo hình hộp và sẹo lượn sóng thường xuất hiện đồng thời [36] (Hình 14.8 và 14.9). Các kỹ thuật phẫu thuật thường được sử dụng cho sẹo teo bao gồm cắt bỏ dưới da, cắt bỏ bằng đục lỗ hoặc hình elip và nâng bằng đục lỗ. Kỹ thuật tách mô dưới da nhằm mục đích giải phóng các dải xơ bên trong sẹo và chủ yếu được sử dụng cho các vết sẹo lồi. Việc đưa kim Norkor hoặc kim 18-gauge vào lớp hạ bì sâu theo chiều ngang với chuyển động quét sẽ giải phóng các dải xơ và cho phép da trở nên đàn hồi trở lại. Bầm tím và tụ máu là những biến chứng thường gặp. Phương pháp cắt bỏ bằng kim bấm hoặc hình elip được sử dụng cho sẹo rỗ và sẹo lõm hình hộp có đường kính <3 mm. Toàn bộ vết sẹo được loại bỏ đến tận lớp mỡ dưới da bằng dụng cụ sinh thiết bấm dưới gây tê tại chỗ. Sau đó, vết thương được khâu lại bằng chỉ 6-0, tránh kéo căng quá mức. Các biến chứng bao gồm sẹo và nhiễm trùng. Phương pháp nâng vết sẹo bằng dụng cụ bấm lỗ được thực hiện cho các vết sẹo hình hộp có đường kính >4 mm. Quy trình bao gồm việc cắt bỏ một phần vết sẹo xung quanh thành vết sẹo xuống đến lớp mỡ dưới da. Phần mô được cắt bỏ sau đó được cố định ở vị trí hơi cao hơn so với vùng da xung quanh bằng chỉ khâu hoặc băng dính y tế. Các biến chứng bao gồm để lại sẹo và nhiễm trùng. Chất làm đầy da Chất làm đầy da có thể được sử dụng để điều chỉnh sẹo mụn teo nhẹ có thể giãn nở [42]. Các chất làm đầy da phù hợp bao gồm chất làm đầy tạm thời (ví dụ: axit hyaluronic) và chất làm đầy lâu dài hơn (ví dụ: axit poly-L-lactic và canxi hydroxylapatite). Cấy ghép mỡ tự thân là một lựa chọn khác. Thời gian tác dụng khác nhau tùy thuộc vào loại chất làm đầy được sử dụng. Axit hyaluronic là một lựa chọn an toàn hơn trong số các chất làm đầy da nhưng tác dụng ngắn."
-          },
-          {
-            "type": "image",
-            "file": "img_065.jpg",
-            "width": 374,
-            "height": 497,
-            "figureCode": "Hình tr.142",
-            "caption": "HÌNH 14.8 Sẹo rỗ.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "image",
-            "file": "img_066.jpg",
-            "width": 482,
-            "height": 640,
-            "figureCode": "Hình tr.142",
-            "caption": "HÌNH 14.9 Sẹo lõm.",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Các thiết bị dựa trên laser, ánh sáng và năng lượng Laser và các thiết bị dựa trên năng lượng đã được coi là tiêu chuẩn vàng để điều trị sẹo mụn, với nhiều thiết bị được giới thiệu trong hai thập kỷ qua. Thật không may, chưa có thiết bị nào được chứng minh là có thể loại bỏ hoàn toàn sẹo mụn. Sự cải thiện sẹo mụn sau điều trị dao động từ rất ít đến khoảng 50% ở bệnh nhân châu Á. Tỷ lệ PIH sau thủ thuật cao được ghi nhận ở người châu Á và mặc dù nhiều biện pháp phòng ngừa đã được thử nghiệm bao gồm sử dụng chất làm trắng da trước và sau điều trị [43,44], nhưng hiệu quả đạt được không đồng đều."
-          },
-          {
-            "type": "paragraph",
-            "text": "Laser tái tạo bề mặt da bằng phương pháp bóc tách Phương pháp làm phẳng bề mặt da bằng laser với máy quét là thủ thuật laser đầu tiên được giới thiệu để điều trị sẹo mụn. Phương pháp này từng được xem là tiêu chuẩn vàng, mang lại kết quả tốt nhất với tỷ lệ cải thiện sẹo từ 50%–60% [45]. Hiện nay, phương pháp này hiếm khi được sử dụng do thời gian hồi phục kéo dài và các biến chứng liên quan. Hai đến ba tuần sau khi tái tạo bề mặt, tình trạng đỏ da và rỉ dịch vẫn còn rõ rệt, mang theo nguy cơ cao nhiễm trùng thứ phát do vi khuẩn và virus herpes simplex (HSV). Ngay cả sau 3–6 tháng điều trị, tình trạng đỏ da vẫn tồn tại. Hơn 40% bệnh nhân châu Á có xu hướng phát triển PIH sau thủ thuật [46]. Ngoài ra, điều trị quá mức có thể dẫn đến sẹo thêm và làm chậm quá trình giảm sắc tố da. Các loại laser bào mòn được sử dụng phổ biến nhất cho mục đích này là laser CO2 (10600 nm) và laser Er:YAG (2940 nm). Việc bào mòn toàn bộ độ dày của biểu bì và lớp hạ bì nhú trên dẫn đến sự tái tạo làn da khỏe mạnh hơn với kết cấu da được cải thiện. Thông thường, chỉ cần một lần điều trị là đủ. Bệnh nhân muốn cải thiện thêm tình trạng sẹo có thể được điều trị thêm, sau 12 tháng hoặc hơn. Các biến chứng từ thủ thuật này bao gồm ban đỏ kéo dài (lên đến 12 tháng), quá trình lành vết thương kéo dài, rối loạn sắc tố (tăng sắc tố sau viêm và giảm sắc tố muộn), mụn cám, nổi mụn trứng cá, nhiễm trùng, giãn mao mạch và sẹo. Những người có tiền sử nhiễm HSV ở mặt nên được điều trị dự phòng bằng thuốc kháng virus. Laser không xâm lấn Để giảm thiểu thời gian hồi phục và các biến chứng từ phương pháp tái tạo bề mặt bằng laser xâm lấn, một số loại laser không xâm lấn đã được giới thiệu. Chúng bao gồm laser diode, laser neodymium-doped:YAG và các loại laser khác không gây tổn thương biểu bì. Nhiệt được truyền vào lớp hạ bì với nước là chất hấp thụ ánh sáng mục tiêu, làm tổn thương collagen trong lớp hạ bì. Điều này sẽ kích thích sản xuất collagen mới và cải thiện sẹo mụn. Trong quy trình này, lớp biểu bì được bảo vệ khỏi tổn thương nhiệt bằng cách làm mát biểu bì. Ví dụ về các loại laser như vậy bao gồm Smoothbeam (1450 nm) và Cooltouch (1320 nm). Thật không may, kết quả điều trị kém [47] nên các loại laser này ít được sử dụng. Các biến chứng (ví dụ: đỏ da và PIH) không phổ biến. Laser quang nhiệt phân đoạn Liệu pháp quang nhiệt phân đoạn hiện nay là phương pháp được ưa chuộng và là tiêu chuẩn vàng trong điều trị sẹo mụn. Phương pháp này mang lại hiệu quả trung gian giữa tái tạo da bằng laser xâm lấn và laser không xâm lấn trong điều trị sẹo mụn. Liệu pháp quang nhiệt phân đoạn tạo ra tổn thương da có kiểm soát và hiệu quả với thời gian phục hồi ngắn hơn so với tái tạo da bằng laser xâm lấn, nhưng mang lại sự cải thiện sẹo mụn rõ rệt hơn so với laser không xâm lấn. Tuy nhiên, như dự đoán, hiệu quả điều trị từ liệu pháp quang nhiệt phân đoạn kém hơn so với tái tạo da bằng laser xâm lấn. Laser phân đoạn tạo ra các cột vùng điều trị vi nhiệt với mô xung quanh không bị ảnh hưởng, được gọi là quang nhiệt phân đoạn. Kết quả là vết thương mau lành hơn, thời gian phục hồi ngắn hơn và ít nguy cơ biến chứng hơn, đặc biệt là tăng sắc tố sau viêm (PIH). Mô da (biểu bì và hạ bì) được loại bỏ ở độ sâu lớn hơn nhiều (đến tận lớp hạ bì sâu), theo các cột có đường kính vài trăm micromet, giữ lại lớp biểu bì và hạ bì không được điều trị ở giữa để đóng vai trò như một kho dự trữ mô bình thường giúp tăng cường quá trình lành vết thương. Quy trình này kích thích quá trình tái tạo collagen ở hạ bì và hình thành collagen mới theo dạng cột. Các thiết bị quang nhiệt phân đoạn có thể là loại bào mòn hoặc không bào mòn. Loại không bào mòn gây ra hiện tượng quang nhiệt phân đoạn trên da mà không gây nhiều tổn thương nhiệt cho lớp biểu bì."
-          },
-          {
-            "type": "paragraph",
-            "text": "Hoại tử đông máu có thể được quan sát thấy ở cả hai lớp da nhưng lớp biểu bì vẫn còn nguyên vẹn. Những tổn thương như vậy đủ để làm tổn thương một phần collagen ở lớp hạ bì, kích thích quá trình tạo collagen mới với thời gian hồi phục và biến chứng tương đối ngắn. Có hiện tượng đóng vảy và đỏ da tối thiểu. Thời gian hồi phục ngắn cho phép bệnh nhân trở lại làm việc sau 3-4 ngày điều trị [48]. Laser erbium (1550 nm) và laser ber pha tạp thulium (1927 nm) là một số thiết bị làm mới bề mặt bằng laser phân đoạn không xâm lấn. Bệnh nhân thường cần một loạt ba đến bốn lần điều trị cách nhau mỗi tháng để đạt được kết quả tối ưu. Các thiết bị tái tạo bề mặt da bằng laser phân đoạn xâm lấn (ví dụ: laser CO2 phân đoạn 10.600 nm) được giới thiệu ngay sau các thiết bị tái tạo bề mặt da không xâm lấn đầu tiên. Người ta tin rằng tổn thương nhiệt nhiều hơn ở lớp hạ bì sẽ kích thích sự hình thành collagen mới nhiều hơn và mang lại kết quả điều trị tốt hơn cho sẹo mụn. Trong phương pháp tái tạo bề mặt da bằng laser phân đoạn xâm lấn, tổn thương nhiệt với sự phá vỡ ở lớp biểu bì và hạ bì mạnh hơn, kèm theo hoại tử mô rõ rệt và tổn thương cột sống ở cả hai lớp da. Điều này liên quan đến thời gian phục hồi lâu hơn và các biến chứng. Vảy đóng lại xuất hiện 1-2 ngày sau khi tái tạo bề mặt da bằng laser và ban đỏ kéo dài hơn. Bệnh nhân chỉ có thể trở lại làm việc sau 5-7 ngày. Kết quả điều trị khi so sánh phương pháp làm phẳng bề mặt da bằng laser phân đoạn không xâm lấn và xâm lấn là không đồng nhất. Một số báo cáo cho thấy cả hai đều mang lại hiệu quả tương tự trong khi những báo cáo khác cho thấy phương pháp tái tạo bề mặt bằng laser phân đoạn bóc tách mang lại kết quả điều trị tốt hơn [49]. Mức độ cải thiện được báo cáo từ phương pháp tái tạo bề mặt bằng laser phân đoạn dao động từ 20 đến 30% sau ba lần điều trị. Phương pháp tái tạo da bằng laser phân đoạn gây ra ít tăng sắc tố sau viêm hơn so với phương pháp tái tạo da bằng laser bóc tách, ngay cả trên làn da người châu Á. Tăng sắc tố sau viêm (PIH) cũng ít nghiêm trọng và ngắn hạn hơn. Do đó, phương pháp tái tạo da bằng laser phân đoạn có thể được thực hiện an toàn trên loại da sẫm màu. Tỷ lệ mắc PIH do laser phân đoạn được báo cáo dao động từ 5 đến 90% ở người châu Á. Thiết bị tần số vô tuyến phân số Tần số vô tuyến (RF) bao gồm các tần số sóng điện từ từ 3 kHz đến 300 GHz. Các thiết bị RF lưỡng cực phân đoạn cung cấp năng lượng để tạo ra sự gia nhiệt phân đoạn dưới lớp hạ bì, tạo ra các vùng mô được điều trị và không được điều trị thông qua các điện cực nhỏ tiếp xúc với da. Bước sóng RF tạo ra nhiệt bên dưới lớp biểu bì ở lớp hạ bì trên, làm nóng collagen trong khu vực này. Điều này kích thích sự hình thành và tái tạo collagen ở lớp hạ bì với sự gián đoạn và tổn thương biểu bì tối thiểu. Ví dụ về các thiết bị tái tạo bề mặt bằng RF phân đoạn bao gồm eMatrix và eTwo. Để tăng cường hiệu quả và khả năng truyền năng lượng RF vào lớp hạ bì, các kim siêu nhỏ được gắn vào tay cầm của các thiết bị này để năng lượng RF có thể được truyền trực tiếp vào lớp hạ bì. ePrime và Inny là hai thiết bị như vậy (Hình 14.10 và 14.11)."
+            "type": "callout",
+            "style": "warning",
+            "text": "Luôn đánh dấu ranh giới từng nốt sẹo dưới ánh sáng nghiêng khi bệnh nhân đang ngồi thẳng trước khi gây tê, vì thuốc tê sẽ làm phồng và xóa mờ hình dáng sẹo."
           }
         ]
       }
@@ -1876,349 +935,109 @@ window.BOOK_CHAPTERS = [
   {
     "id": "9",
     "label": "Chương 9",
+    "shortLabel": "Ch.9",
     "title": "Ngụy trang Y khoa & Điều trị Sẹo Mụn trên Da Sẫm màu",
     "sections": [
       {
-        "id": "u9_s1",
+        "id": "sec-9-1",
         "code": "9.1",
-        "title": "Ngụy trang Y khoa & Điều trị Sẹo Mụn trên Da Sẫm màu",
+        "title": "Chiến lược an toàn trên làn da Fitzpatrick IV–VI",
         "blocks": [
           {
-            "type": "image",
-            "file": "img_067.jpg",
-            "width": 508,
-            "height": 344,
-            "figureCode": "Hình tr.144",
-            "caption": "HÌNH 14.10 Trước khi điều trị bằng sóng RF phân đoạn lưỡng cực (thiết bị eTwo) 80 mJ/pin, đầu tip 64 chân, ba lần quét cách nhau một tháng (loại da 5).",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "image",
-            "file": "img_068.jpg",
-            "width": 508,
-            "height": 362,
-            "figureCode": "Hình tr.145",
-            "caption": "HÌNH 14.11 Sau khi điều trị bằng sóng RF phân đoạn lưỡng cực.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Kết quả điều trị của các thiết bị RF phân đoạn tương đương với điều trị bằng laser quang nhiệt phân đoạn, với mức cải thiện từ 20%–35% sau ba lần điều trị [50]. Ưu điểm bao gồm các biến chứng và thời gian hồi phục tối thiểu. Vì lớp biểu bì không bị tổn thương nên tình trạng đỏ da sau điều trị là tối thiểu. Bệnh nhân thường có thể trở lại làm việc vào ngày hôm sau. Nguy cơ PIH rất thấp. Do đó, nó đặc biệt phù hợp với loại da sẫm màu, đặc biệt là bệnh nhân châu Á [50]. Tuy nhiên, không nên sử dụng các thiết bị này ở những bệnh nhân có cấy ghép tim/máy tạo nhịp tim vì bước sóng có thể gây nhiễu với các thiết bị cấy ghép. Những lời khuyên quý giá để sống theo Thật thích hợp để kết thúc chương này bằng những lời khuyên quý giá mà chúng tôi đã học được và áp dụng trong quá trình hành nghề da liễu tại châu Á."
-          },
-          {
-            "type": "bullet",
-            "text": "Phòng bệnh hơn chữa bệnh. • Để ngăn ngừa sẹo mụn, cần bắt đầu bằng việc điều trị mụn tích cực nhưng đúng cách. • Mỗi bệnh nhân đều độc nhất vô nhị, bất kể màu da của họ là gì. • Khi bệnh nhân bị mụn trứng cá đến phòng khám, việc đánh giá từ khâu hỏi bệnh sử đến khám thực thể phải được thực hiện kỹ lưỡng. • Việc điều trị mụn trứng cá, dù nhẹ đến đâu, cũng cần được tiến hành. • Để điều trị thành công, cần phải xem xét nguyện vọng của bệnh nhân, nhưng phải có sự đồng thuận của bác sĩ. Quyết định cuối cùng về điều gì là tốt nhất cho tình trạng của mỗi người. • Không một ai nên phải mang vết sẹo suốt đời. • Cần phải đặt ra những mục tiêu thực tế ngay từ đầu. • Những gì không thể đạt được thì không nên bị tuyên bố một cách sai trái. • Cần giải thích cặn kẽ những gì có thể đạt được, đồng thời đưa ra khung thời gian ước tính. kết quả dự kiến. • Không bao giờ được bỏ sót bất kỳ phản ứng phụ nào có thể xảy ra. • Như vậy, bệnh nhân có thể tuân thủ phác đồ điều trị khi đã có đầy đủ các thẻ. Đặt đúng cách. • Khoa học luôn luôn phát triển. • Luôn luôn sẽ có những người mới xuất hiện. • Hãy sử dụng phương pháp mà bạn cho là tốt nhất cho từng bệnh nhân, dựa trên kinh nghiệm của bạn và ý kiến chuyên môn y tế. Bằng chứng đang được trình bày. 15 Sẹo mụn và bệnh nhân gốc Phi Aldo D. Galvez và Amy J. McMichael"
-          },
-          {
             "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Mụn trứng cá là vấn đề thường gặp ở mọi chủng tộc và sắc tộc. Những người có làn da sẫm màu có nguy cơ cao hơn bị tăng sắc tố sau viêm và sẹo phì đại như sẹo lồi. • Về cách giảm thiểu những rủi ro này ở bệnh nhân gốc Phi, điều quan trọng là phải xem xét việc phòng ngừa và điều trị kịp thời mụn viêm mà không gây kích ứng da. • Việc điều trị y tế chứng tăng sắc tố sau viêm thường được thực hiện bằng Các sản phẩm chứa retinoid, kem làm trắng da và phương pháp lột da hóa học. • Các loại sẹo: sẹo teo (sẹo rỗ, sẹo lượn sóng và sẹo hình hộp) và sẹo phì đại (sẹo phì đại) (sẹo và sẹo lồi). • Việc điều trị sẹo phì đại ở bệnh nhân gốc Phi bao gồm sử dụng steroid tiêm và các chất gây độc tế bào, băng gạc silicon và liệu pháp laser với laser xung nhuộm. • Việc điều trị sẹo rỗ do đâm xuyên da chỉ có hai lựa chọn hạn chế: cắt bỏ bằng dụng cụ bấm lỗ và kỹ thuật tái tạo sẹo bằng hóa chất. • Việc điều trị sẹo lõm dạng lượn sóng và sẹo lõm dạng hình hộp ở bệnh nhân gốc Phi có nhiều lựa chọn điều trị hơn. Bao gồm: lột da hóa học, lăn kim, cắt bỏ mô dưới da (chỉ dành cho sẹo lõm dạng lượn sóng), tiêm chất làm đầy da và liệu pháp laser với laser phân đoạn không xâm lấn và xâm lấn. Giới thiệu"
+            "text": "Tránh kích hoạt tế bào hắc tố quá mức"
           },
           {
             "type": "paragraph",
-            "text": "Mụn trứng cá là một chứng rối loạn phổ biến ảnh hưởng đến tới 45 triệu người ở Hoa Kỳ [1] với tỷ lệ mắc bệnh là 80% ở những người từ 11 đến 30 tuổi và xảy ra ở 5% người lớn tuổi hơn [2,3]. Đây là bệnh về da được các bác sĩ điều trị phổ biến nhất [3] và xảy ra ở người thuộc mọi dân tộc và chủng tộc. Hiện nay, người ta chấp nhận rằng sinh lý bệnh, biểu hiện và điều trị mụn trứng cá tương tự nhau ở tất cả các loại da. Tuy nhiên, mụn trứng cá ở da sẫm màu có đặc điểm là tỷ lệ mắc chứng tăng sắc tố sau viêm (PIH) và sẹo cao hơn. Chương này sẽ tập trung vào hai di chứng chính của mụn trứng cá, chủ yếu xảy ra ở những người gốc Phi. Sẹo mụn và PIH có thể gây ra tác động tâm lý xã hội đáng kể đối với bệnh nhân. Sẹo có thể dẫn đến suy nhược tinh thần, xấu hổ, lòng tự trọng thấp, cô lập xã hội, trầm cảm và nhiều tác động khác [4]. Mặc dù những tác động này không thể dễ dàng định lượng về mặt bệnh nhân, ảnh hưởng đến chăm sóc sức khỏe hoặc chi phí xã hội, nhưng sẹo là một vấn đề quan trọng cần được chú ý, đặc biệt là ở những người có làn da sẫm màu hơn, vì tỷ lệ mắc sẹo phì đại cao hơn ở nhóm dân số này [5,6] (Hình 15.1). Dịch tễ học Khi dân số thế giới ngày càng đa dạng, việc hiểu rõ sự khác biệt về chủng tộc và sắc tộc trong các bệnh lý da liễu ngày càng trở nên quan trọng. Các yếu tố di truyền, môi trường, kinh tế xã hội,"
+            "text": "Bệnh nhân da sẫm màu (bao gồm phần lớn người Việt Nam thuộc typ III–V) có nguy cơ tăng sắc tố sau viêm (PIH) và sẹo lồi cao hơn hẳn người da trắng sau các thủ thuật nhiệt bóc tách."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các phương pháp cơ học không sinh nhiệt bề mặt như Cắt đáy (Subcision), Lăn kim, RF vi kim, Filler và TCA CROSS thận trọng được ưu tiên hàng đầu."
           },
           {
             "type": "image",
-            "file": "img_069.jpg",
-            "width": 508,
-            "height": 341,
-            "figureCode": "Hình tr.149",
-            "caption": "HÌNH 15.1 Tổn thương mụn viêm (sẩn và nốt sần) và tăng sắc tố sau viêm (PIH). Cả hai tổn thương này đều là lý do khiến bệnh nhân đến khám.",
+            "file": "img_065.jpg",
+            "width": 374,
+            "height": 497,
+            "figureCode": "Hình 9.1",
+            "caption": "Lựa chọn mô thức ít tổn thương nhiệt thượng bì cho sẹo mụn trên da sẫm màu.",
             "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "và các yếu tố văn hóa có thể góp phần vào những khác biệt này [7]. Hiện nay, vẫn còn thiếu các nghiên cứu đáng tin cậy điều tra sự khác biệt về chủng tộc và sắc tộc trong dịch tễ học của bệnh da liễu [6]. Hầu hết dữ liệu chúng ta có được dựa trên các cuộc khảo sát thực hành và kinh nghiệm lâm sàng cá nhân [7,8]. Hầu hết các cuộc khảo sát cho thấy rối loạn da này luôn đứng đầu trong số các chẩn đoán da liễu ở các quần thể có mọi loại da [6–8] và cho thấy rằng sắc tộc có thể ảnh hưởng đến biểu hiện bệnh [9]. Theo Nghiên cứu Cơ sở dữ liệu Khảo sát Chăm sóc Y tế Ngoại trú Quốc gia từ năm 1993 đến năm 2009, các lượt khám da liễu ở người Mỹ gốc Phi có liên quan đến mụn trứng cá ở 22,1% [1]. Dựa trên đánh giá hồ sơ bệnh án hồi cứu được thực hiện từ tháng 8 năm 2004 đến tháng 7 năm 2005, sáu chẩn đoán phổ biến nhất được quan sát thấy ở bệnh nhân da đen là mụn trứng cá, rối loạn sắc tố, viêm da tiếp xúc và các bệnh chàm khác, rụng tóc, viêm da tiết bã và tổn thương không xác định. Nghiên cứu này cũng cho thấy các lượt khám da liễu do mụn trứng cá là phổ biến nhất ở cả bệnh nhân da đen (28,4%) và da trắng (21,0%) [7]. Yếu tố chủng tộc có thể ảnh hưởng đến tỷ lệ mắc mụn trứng cá và một số đặc điểm của nó. Một nghiên cứu khảo sát được công bố bởi Perkins và cộng sự vào năm 2011, được thực hiện tại bốn thành phố (ở Hoa Kỳ, Anh, Nhật Bản và Ý) với mẫu gồm 2895 phụ nữ từ 10 đến 70 tuổi, trong đó 385 người (13,3%) là người da đen, đã cho thấy những dữ liệu thú vị. Các nhóm dân số khác được đưa vào được phân loại là người da trắng, người gốc Tây Ban Nha, người châu Á và người Ấn Độ lục địa. Nghiên cứu này ước tính tỷ lệ mắc mụn trứng cá là 37% ở nhóm người Mỹ gốc Phi, cao nhất trong các nhóm được đưa vào. Tăng sắc tố, sẹo phì đại và sẹo teo phổ biến hơn ở phụ nữ Mỹ gốc Phi so với các nhóm khác [9]. Chất lượng cuộc sống và kỳ vọng điều trị ở người da trắng và người không phải da trắng (bao gồm cả người Mỹ gốc Phi và các nhóm khác) cũng được Callender và các đồng nghiệp nghiên cứu trong một nghiên cứu được công bố năm 2014. Họ không tìm thấy bất kỳ sự khác biệt nào có ý nghĩa thống kê về chất lượng cuộc sống giữa các nhóm này. Tuy nhiên, họ nhận thấy rằng bệnh nhân không phải người da trắng lo lắng hơn về PIH và hai trong ba bệnh nhân trong nhóm này muốn phương pháp điều trị mụn trứng cá được thiết kế phù hợp với nhu cầu da cụ thể của họ [10] (Hình 15.2). Như đã được xem xét trước đó, PIH là một di chứng chính của mụn trứng cá ở da màu. Trong một cuộc khảo sát 2.000 bệnh nhân da đen được các bác sĩ da liễu khám, PIH là bệnh da liễu phổ biến thứ ba, được thấy ở 9% bệnh nhân (mụn trứng cá 28% và chàm 20%) so với 2% bệnh nhân da trắng [8,11]. Tỷ lệ PIH cao cũng được ghi nhận trong một cuộc khảo sát năm 2002 đối với bệnh nhân người Mỹ gốc Phi, người gốc Tây Ban Nha và người châu Á. Mụn trứng cá và các đốm tăng sắc tố được tìm thấy lần lượt ở 65%, 53% và 47% số bệnh nhân thuộc các nhóm dân số này [12]. Rõ ràng là mặc dù tỷ lệ mắc mụn trứng cá khá tương đương giữa các loại da khác nhau, nhưng PIH của mụn trứng cá là mối lo ngại lớn hơn nhiều đối với bệnh nhân da màu so với bệnh nhân da trắng [6,13]. Sẹo phì đại và sẹo lồi không phổ biến trong dân số nói chung như PIH và sẹo teo; tuy nhiên, nó thường gặp hơn ở da màu và có thể lâu dài và gây biến dạng hơn [9]. Nói chung, sự phát triển quá mức của mô sẹo lồi được thấy thường xuyên hơn từ 5 đến 16 lần ở bệnh nhân da màu [14]. Những tổn thương này có thể rất dai dẳng và có tỷ lệ mắc bệnh như nhau ở cả hai giới. Chúng ít phổ biến hơn ở người rất trẻ hoặc người già. Ảnh hưởng gia đình và di truyền với cả đặc điểm trội và lặn trên nhiễm sắc thể thường đều liên quan đến những tổn thương này [5,14]."
-          },
-          {
-            "type": "image",
-            "file": "img_070.jpg",
-            "width": 508,
-            "height": 341,
-            "figureCode": "Hình tr.150",
-            "caption": "HÌNH 15.2 Một bệnh nhân đến khám vì tăng sắc tố sau viêm và sẹo mụn. Mặc dù các phát hiện trong khám lâm sàng không nghiêm trọng, nhưng chúng gây khó chịu cho bệnh nhân và làm giảm chất lượng cuộc sống của cô ấy.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Bệnh tật do mụn trứng cá gây ra là do chính các tổn thương, có thể gây đau và nhạy cảm, cũng như do sẹo còn sót lại và PIH sau khi các nốt sần và u nang biến mất. Bệnh tật cũng có thể do tác dụng phụ của các phương pháp điều trị. Nó có thể ảnh hưởng rất lớn đến chất lượng cuộc sống, đặc biệt là về mặt bệnh lý tâm lý. Ước tính người tiêu dùng chi 100 triệu đô la mỗi năm cho các phương pháp điều trị mụn trứng cá không cần kê đơn. Khi tính cả tổn thất năng suất và thất nghiệp, chi phí trực tiếp của mụn trứng cá có thể vượt quá 1 tỷ đô la mỗi năm ở Hoa Kỳ [1]. Do đó, điều quan trọng là phải ghi nhớ không chỉ các tổn thương (viêm và không viêm) mà còn cả hậu quả của chúng (PIH và sẹo) và tác động tổng hợp của chúng đến chất lượng cuộc sống của bệnh nhân. Hiểu biết sâu hơn về mụn trứng cá ở những người có làn da sẫm màu có thể dẫn đến phương pháp điều trị phù hợp hơn và kết quả thuận lợi hơn [15]. Lịch sử PIH và sẹo là hai di chứng khó coi nhất của mụn trứng cá viêm [6]. Việc sử dụng các chất bôi ngoài da để điều trị rối loạn sắc tố đã tồn tại hàng thế kỷ. Người Ai Cập cổ đại đã bôi dầu động vật, muối, thạch cao và sữa chua lên da để cải thiện thẩm mỹ [16]. Các bác sĩ da liễu đã tiếp tục phát triển các phương pháp điều trị trước đó. Chính các bác sĩ da liễu là những người tiên phong trong việc lột da để điều trị. Ngay từ năm 1871, Fox, một bác sĩ da liễu, đã điều trị những thay đổi sắc tố bằng phenol để điều trị tàn nhang [17]. Trong những năm qua, đã có nhiều nỗ lực nhằm cải thiện sẹo mụn. Các kỹ thuật xâm lấn như lột da hóa học sâu, mài da và gần đây hơn là các quy trình tái tạo bề mặt da bằng laser với carbon dioxide (CO2) và/hoặc erbium:yttrium–aluminum garnet (Er:YAG) cũng như laser phân đoạn đã được sử dụng [18]. Các quy trình xâm lấn như điều trị bằng laser đã được thử nghiệm để chỉnh sửa sẹo từ những năm 1990 [19,20]. Tăng sắc tố sau viêm PIH đại diện cho phản ứng của da đối với bất kỳ loại chấn thương hoặc tổn thương da nào và thường là di chứng chính của mụn trứng cá. Nó rõ ràng hơn ở những người có làn da sẫm màu. PIH có thể là ở lớp biểu bì hoặc lớp hạ bì. Mụn trứng cá thường dẫn đến dạng tăng sắc tố ở lớp biểu bì, trong đó có sự gia tăng sản xuất melanin và/hoặc chuyển đến tế bào sừng. Nhiều chất trung gian gây viêm như prostaglandin E2 và D2 đã được chứng minh là làm tăng sản xuất sắc tố ở mô hình động vật và có thể có vai trò tương tự ở người [21]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sự phát triển của PIH trong bối cảnh mụn trứng cá có thể do nhiều yếu tố gây ra. Bản thân các tổn thương do mụn trứng cá, bao gồm mụn đầu đen, mụn sẩn, mụn mủ và nốt sần, gây ra hiện tượng tăng sắc tố, nhưng việc bệnh nhân tự tác động lên các tổn thương hoặc các phác đồ điều trị mụn trứng cá quá mạnh và gây kích ứng có thể kích hoạt phản ứng da không mong muốn này. Nhìn chung, mụn đầu đen ở da trắng được đặc trưng là không viêm. Trong các mẫu sinh thiết mụn đầu đen ở da đen, các tổn thương mụn đầu đen biểu hiện tình trạng viêm rõ rệt với sự xâm nhập của bạch cầu đa nhân trung tính [22]. Sự khác biệt về tình trạng viêm mô học giữa da đen và da trắng này giúp giải thích xu hướng những người có làn da sẫm màu hơn dễ bị PIH (Hình 15.3). Đặc điểm lâm sàng Đối với nhiều bệnh nhân có làn da sẫm màu, PIH (tăng sắc tố sau viêm) gây mất thẩm mỹ hơn so với các tổn thương mụn ban đầu. Sau đó, tình trạng tăng sắc tố dạng đốm trên mặt thường là lời phàn nàn chính của bệnh nhân bị mụn trứng cá có làn da sẫm màu khi đến khám bác sĩ da liễu. PIH biểu hiện dưới dạng các mảng hoặc đốm màu nâu nhạt đến nâu sẫm không có triệu chứng tương ứng với các vùng bị tổn thương. Sự đổi màu thường tồn tại lâu hơn các tổn thương do mụn trứng cá và có thể kéo dài từ vài tháng đến vài năm, do đó gây ra vấn đề dai dẳng cho bệnh nhân. Trong một cuộc khảo sát 239 người Mỹ gốc Phi bị mụn trứng cá, 27,2% đã thử sử dụng các chế phẩm hydroquinone 1%–2% không cần kê đơn trước khi đến gặp bác sĩ da liễu [23]. Một báo cáo khác cho biết 80% bệnh nhân người Mỹ gốc Phi bị mụn trứng cá sử dụng các chất làm sáng da [24]. Các chất thường được bệnh nhân sử dụng với mục đích làm sáng da bao gồm nhiều loại sữa rửa mặt trị mụn không cần kê đơn, giấm, bơ ca cao và hydroquinone; rõ ràng PIH là một di chứng chính cần điều trị (Hình 15.4). Sự đối đãi Điều quan trọng cần hiểu là việc phòng ngừa PIH (tăng sắc tố sau viêm) sẽ hiệu quả hơn là điều trị nó. Phương pháp điều trị mụn trứng cá tích cực sẽ thuận tiện hơn và các sản phẩm được sử dụng cho mục đích đó (retinoid và kháng sinh) đều tương tự nhau đối với tất cả các loại da Fitzpatrick. Tuy nhiên, điều quan trọng là phải tránh gây kích ứng da, vì điều này có thể làm trầm trọng thêm PIH. Việc nhận biết loại da của bệnh nhân, tức là da khô/nhạy cảm dễ bị kích ứng, da thường ít bị kích ứng, da dầu hoặc da hỗn hợp, có thể giúp lựa chọn phác đồ phù hợp với mức độ kích ứng thấp nhất [23]. Ngoài ra, nhiều bệnh nhân cho rằng da của họ “nhạy cảm”. Điều quan trọng là phải xác định “nhạy cảm” nghĩa là gì và liệu có thực sự bị dị ứng, phản ứng kích ứng hay chỉ đơn giản là khô da khi điều trị hay không."
-          },
-          {
-            "type": "image",
-            "file": "img_071.jpg",
-            "width": 508,
-            "height": 340,
-            "figureCode": "Hình tr.151",
-            "caption": "HÌNH 15.3 Bệnh nhân bị tăng sắc tố sau viêm (PIH) do tổn thương mụn trứng cá đã khỏi vào thời điểm khám bệnh.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "image",
-            "file": "img_072.jpg",
-            "width": 508,
-            "height": 341,
-            "figureCode": "Hình tr.152",
-            "caption": "HÌNH 15.4 Mụn trứng cá dạng sẩn và nốt ở lưng bệnh nhân, sau đó xuất hiện tăng sắc tố da sau viêm.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Thuốc bôi ngoài da Các loại thuốc bôi được sử dụng để điều trị PIH được tóm tắt trong Bảng 15.1. Khi sử dụng các loại thuốc này, bác sĩ da liễu cần phải giải thích rõ ràng cho bệnh nhân. Việc thông báo cho bệnh nhân trước khi bắt đầu điều trị rằng sẽ mất 3 tháng hoặc hơn để PIH được cải thiện sẽ giúp bệnh nhân tuân thủ điều trị. Ngoài ra, bệnh nhân cần hiểu rằng việc bảo vệ da khỏi ánh nắng mặt trời là đặc biệt quan trọng, bao gồm tránh tiếp xúc trực tiếp với ánh nắng mặt trời, sử dụng mũ rộng vành phù hợp và kem chống nắng nếu được bác sĩ kê đơn. Kích ứng là một tác dụng phụ đã được ghi nhận rõ ràng với các loại thuốc này ở mọi loại da. Ở da bị nám, việc giảm thiểu tác dụng phụ có thể dự đoán được này phụ thuộc vào việc lựa chọn đúng chất dẫn, bắt đầu với nồng độ thấp hơn, xem xét việc dùng thuốc cách ngày, hướng dẫn bệnh nhân đúng cách về cách sử dụng và lựa chọn dạng thuốc dễ dung nạp. Điều trị chứng tăng sắc tố da có thể là một quá trình lâu dài và khó khăn ngay cả khi được điều trị, đòi hỏi sự kiên nhẫn và tuân thủ. Cần thảo luận về các mục tiêu thực tế với bệnh nhân. Các retinoid, như tretinoin, adapalene và tazarotene, đại diện cho một nhóm thuốc bôi không chỉ điều trị mụn trứng cá mà còn cả chứng tăng sắc tố da, do đó nên được bắt đầu điều trị sớm và duy trì như liệu pháp điều trị duy trì. Việc giải thích cho bệnh nhân về vai trò kép của retinoid trong điều trị là rất có lợi."
-          },
-          {
-            "type": "subheading",
-            "text": "BẢNG 15.1"
-          },
-          {
-            "type": "paragraph",
-            "text": "Các thuốc điều trị chứng tăng sắc tố da theo mức độ nghiêm trọng Nhẹ Hydroquinone 2, 3 và 4% Axit azelaic 20% Axit Kojic 2%–4% Axit glycolic Tretinoin và các retinoid khác Vừa phải Hydroquinone 4%–10% Axit Kojic Axit azelaic/tretinoin Hydroquinone/tretinoin Axit hydroquinone/axit glycolic Liệu pháp kết hợp Tẩy da chết hóa học: axit salicylic 20%–30%, axit salicylic/mandelic Nghiêm trọng Liệu pháp kết hợp Tẩy da chết hóa học: axit salicylic 20%–30%, axit salicylic/mandelic Retinoid không chỉ được biết đến với tác dụng đối với mụn trứng cá không viêm và viêm mà chúng còn có thể tác động trực tiếp đến PIH ở những người da sẫm màu [25–27]. Axit azelaic, một axit dicarboxylic thu được từ Pityrosporum ovale, là một loại thuốc bôi khác có tác dụng điều trị mụn trứng cá và tăng sắc tố da. Nó ức chế quá trình tổng hợp melanin bằng cách can thiệp vào tyrosinase và có tác dụng gây độc trực tiếp lên tế bào hắc tố. Nó không ảnh hưởng đến da có sắc tố bình thường và được coi là có tính kích ứng thấp, vì vậy có thể hữu ích cho những người có làn da nhạy cảm và tiền sử tăng sắc tố sau viêm (PIH). Nó có thể được sử dụng kết hợp với retinoid. Một số cá nhân, đặc biệt là những người bị PIH rõ rệt, cũng sẽ cần các chất làm sáng da ngoài phác đồ điều trị mụn trứng cá truyền thống để chống lại chứng tăng sắc tố. Hydroquinone, một hydroxylphenol, đã là tiêu chuẩn vàng trong điều trị chứng tăng sắc tố trong hơn 50 năm [28]. Có rất nhiều chất làm sáng da khác có sẵn và có thể được sử dụng thay thế cho hydroquinone. Một vài trong số các chất này sẽ được đề cập ngắn gọn. Hydroquinone làm giảm sản xuất melanin bằng cách ức chế tyrosinase, enzyme chịu trách nhiệm chuyển đổi L-3,4- dihydroxyphenylalanine (DOPA) thành melanin. Các cơ chế tác dụng khác, bao gồm phá hủy tế bào hắc tố, phân hủy thể hắc tố và ức chế tổng hợp axit deoxyribonucleic và axit ribonucleic, cũng được cho là do hydroquinone gây ra. Thuốc có sẵn ở nồng độ không cần kê đơn là 1%–2%, nồng độ theo toa là 3%–4% và được pha chế ở nồng độ 5%– 10%. Nên bắt đầu điều trị sau khi mụn trứng cá được kiểm soát, hoặc thậm chí sau 2–4 tuần điều trị mụn trứng cá và nên được bôi sau khi sử dụng thuốc trị mụn tại chỗ. Có thể sử dụng thuốc bôi tại chỗ hoặc bôi lan tỏa một đến hai lần một ngày. Kết quả có thể được nhận thấy trong vòng 8–12 tuần [6]. Các tác dụng phụ bao gồm viêm da kích ứng và dị ứng, giảm sắc tố tạm thời ở vùng da bình thường xung quanh, tạo ra vẻ ngoài quầng sáng, và chứng ochronosis ngoại sinh gây tranh cãi khi sử dụng kéo dài. Hướng dẫn về cách thoa sản phẩm hydroquinone lên toàn bộ vùng trang điểm sẽ giúp tránh tác dụng phụ quầng sáng cục bộ. Có nhiều công thức khác nhau; một số có thêm các chất phụ gia như axit glycolic, tretinoin, vitamin C, steroid, kem chống nắng và vi xốp giúp tăng cường khả năng phân phối và hiệu quả của hydroquinone [29]. Mequinol, còn được gọi là 4-hydroxyanisole, methoxyphenol, hydroquinone monomethyl ether và p-hydroxyanisole, được chấp thuận tại Hoa Kỳ và Châu Âu và là lựa chọn thay thế chính theo toa cho hydroquinone [29]. Cơ chế hoạt động chính xác vẫn chưa được biết. Nó không gây hại cho tế bào hắc tố, không giống như hydroquinone. Axit Kojic, một dẫn xuất nấm tự nhiên, đang được sử dụng ngày càng nhiều ở Nhật Bản để điều trị chứng tăng sắc tố. Nó có sẵn không cần kê đơn. Nó cũng ức chế tyrosinase bằng cách liên kết với đồng, với hiệu quả được báo cáo tương tự như hydroquinone không cần kê đơn [28]. Arbutin, có bán không cần kê đơn, là một dẫn xuất của hydroquinone được sử dụng trong PIH. Được chiết xuất từ lá cây dâu tây, nó làm giảm hoạt động của tyrosinase và ức chế sự trưởng thành của melanosome. Aleosin là một glycoprotein có nguồn gốc từ lô hội , ức chế tyrosinase mà không gây độc tế bào. Nó có khả năng thẩm thấu vào da hạn chế do đặc tính ưa nước. Nó thường được sử dụng cùng với Arbutin. Chiết xuất cam thảo được coi là chất làm sáng sắc tố an toàn nhất [29]. Cơ chế hoạt động của nó tương tự như axit kojic. Thành phần chính là glabridin. Hiện có nhiều chất làm sáng da dạng dược phẩm với các tác dụng khác nhau, bao gồm N-acetylglucosamine, chất ức chế trypsin từ đậu nành và axit ascorbic. Một số thành phần bôi ngoài da có nguồn gốc thực vật khác cũng được đưa vào mỹ phẩm để điều trị chứng tăng sắc tố da, bao gồm: resveratrol, niacinamide, chiết xuất từ quả cà phê, đậu nành, trà xanh, hoa lan và hạt nho. Tẩy da chết hóa học Phương pháp lột da bằng hóa chất cũng có thể được sử dụng để điều trị tình trạng này, nhưng điều quan trọng là phải chọn các loại axit có khả năng gây tăng sắc tố sau viêm (PIH) thấp nhất. Chiến lược này nhằm điều trị lớp biểu bì hơn là lớp hạ bì. Axit salicylic là một axit β-hydroxy có thể điều trị cả mụn viêm và PIH, hoặc chỉ PIH [30]. Một nghiên cứu đã so sánh phương pháp lột da hóa học với axit glycolic 35% so với dung dịch axit salicylic 20%–axit mandelic 10% (SM) để điều trị mụn trứng cá, sẹo và PIH; họ nhận thấy rằng dung dịch SM hiệu quả hơn đối với các tổn thương do mụn trứng cá, PIH và có ít tác dụng phụ hơn [31]. Một số tác giả cũng đề xuất sử dụng axit trichloroacetic (TCA) 25% và dung dịch Jessner [32], nhưng cần thận trọng khi điều trị các loại da Fitzpatrick sẫm màu hơn bằng các chất lột da mạnh này. Nguyên tắc \"không gây hại\" nên là kim chỉ nam khi lựa chọn phương pháp điều trị PIH. Sẹo phì đại và sẹo teo Sẹo mụn có thể được chia thành sẹo teo và sẹo phì đại, loại sau bao gồm sẹo phì đại và sẹo lồi [33]. Tài liệu báo cáo tỷ lệ 3:1 giữa sẹo teo và sẹo phì đại [34]. Tuy nhiên, ở bệnh nhân gốc Phi, tỷ lệ này có thể thấp hơn vì sẹo lồi được coi là phổ biến hơn ở nhóm dân số này [35]. Sẹo lồi là đặc điểm riêng của con người và có thể được mô tả là sự hình thành không cân xứng và sự lắng đọng quá mức collagen bên ngoài ranh giới của vết thương ban đầu [5]. Các vị trí phổ biến bao gồm ngực, lưng, vai và tai. Về mặt lâm sàng, có thể có đau, ngứa, nóng rát hoặc hạn chế phạm vi chuyển động [35] (Hình 15.5). Mô học cho thấy lớp hạ bì có vẻ bình thường với collagen thư giãn, sắp xếp ngẫu nhiên. Cả sẹo phì đại và sẹo lồi đều cho thấy collagen dày hơn, dồi dào hơn, bị kéo căng và sắp xếp trên cùng một mặt phẳng với lớp biểu bì. Có thể thấy các đảo sợi collagen ở lớp hạ bì, mạch máu nhỏ và nguyên bào sợi trong suốt các vết sẹo phì đại [36]. Cơ chế bệnh sinh của chúng liên quan đến sự lắng đọng collagen quá mức và hoạt động collagenase giảm [34]. Mặt khác, sẹo mụn teo được Jacob phân loại thành ba loại khác nhau: sẹo rỗ, sẹo lượn sóng và sẹo hình hộp. Sẹo rỗ là loại sẹo teo phổ biến nhất được tìm thấy ở bệnh nhân bị mụn trứng cá [37]. Đôi khi bệnh nhân có thể xuất hiện những vết sẹo trên mặt khó phân loại, ngay cả đối với các chuyên gia. Đối với tất cả các loại sẹo này, cơ chế bệnh sinh của chúng có liên quan đến sự gia tăng hoạt động của collagenase và thiếu sự lắng đọng collagen [34]. Điều trị sẹo mụn có thể là một trong những thủ thuật phẫu thuật thẩm mỹ khó khăn nhất hiện có [38]. Khó khăn trong việc khắc phục hoàn toàn tổn thương do mụn trứng cá viêm nặng gây ra là lớp biểu bì, lớp hạ bì và lớp mỡ bên dưới thường bị ảnh hưởng. Mục tiêu điều trị nên là đạt được sự cải thiện nhiều nhất có thể chứ không phải là sự hoàn hảo [39]. Các lựa chọn điều trị y tế, phẫu thuật và thủ thuật sẽ được thảo luận để quản lý sẹo. Chúng được tóm tắt trong Bảng 15.2."
-          },
-          {
-            "type": "image",
-            "file": "img_073.jpg",
-            "width": 382,
-            "height": 570,
-            "figureCode": "Hình tr.154",
-            "caption": "HÌNH 15.5 Sẹo mụn giai đoạn muộn có biến đổi dạng xơ.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "subheading",
-            "text": "BẢNG 15.2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Phân loại sẹo mụn và đề xuất phương pháp điều trị cho bệnh nhân có làn da sẫm màu Sẹo phì đại Sẹo phì đại Steroid bôi tại chỗ và tiêm nội tổn thương, steroid tiêm nội tổn Sẹo lồi thương kết hợp với 5-FU, băng silicon, laser xung nhuộm."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sẹo teo vết sẹo do vật nhọn đâm vào Kỹ thuật CROSS, cắt bỏ bằng dụng cụ bấm lỗ vết sẹo toa xe Nâng cơ bằng phương pháp bấm lỗ hoặc ghép da (kiểu hộp nhỏ), tách mô dưới da (phương pháp lăn), lăn kim, lột da hóa học, tiêm chất làm những vết sẹo lăn đầy da, laser phân đoạn có và không xâm lấn."
-          },
-          {
-            "type": "paragraph",
-            "text": "Quản lý sẹo phì đại Steroid bôi ngoài da và tiêm nội tổn thương Steroid là một trong những lựa chọn phổ biến hơn cho liệu pháp điều trị y tế đối với sẹo phì đại và sẹo lồi [40]. Phản ứng lâm sàng có thể khác nhau vì steroid có thể được sử dụng tại chỗ có hoặc không có băng che. Các tác dụng phụ có thể xảy ra của steroid tại chỗ đã được biết đến và bao gồm giãn mao mạch, bầm tím, teo, đau hoặc thay đổi sắc tố [41]. Tiêm steroid nội tổn thương là một phương pháp khác; phương pháp này vẫn là phương pháp điều trị hàng đầu cho sẹo phì đại và sẹo lồi trong nhiều năm [40]. Để điều trị sẹo lồi, nên sử dụng nồng độ triamcinolone acetonide (TAC) từ 10 đến 20 mg/cc. Có thể tiêm nhắc lại sau mỗi 2–4 tuần [6]. Với tiêm nội tổn thương, thường cần nhiều mũi tiêm cách nhau một hoặc vài tháng để xác định kết quả cuối cùng và ngăn ngừa teo quá mức [5]. Thuốc steroid tiêm nội tổn thương cũng có thể được sử dụng để tạo teo mô ở vùng đã bị điều chỉnh quá mức bằng chất làm đầy vĩnh viễn để tăng thể tích. Các tác dụng phụ khác của steroid tiêm bao gồm không dung nạp, hoại tử, dị ứng, bầm tím, tăng sắc tố hoặc giảm sắc tố, đau tại chỗ tiêm và giãn mao mạch. Trong số các tác dụng phụ này, giảm sắc tố có thể là mối lo ngại lớn đối với bệnh nhân da màu. Giảm thiểu lượng steroid tiêm, chọn một vài tổn thương để thử nghiệm và giãn cách các lần tiêm ít nhất 4 tuần có thể giúp ngăn ngừa giảm sắc tố. Chọn các tổn thương nằm ở những vùng kín đáo cho lần điều trị đầu tiên cũng có thể cho biết da sẽ phản ứng như thế nào với nồng độ steroid tiêm nhất định."
-          },
-          {
-            "type": "paragraph",
-            "text": "Tiêm 5-Fluorouracil nội tổn thương kết hợp với Steroid Các đánh giá bằng chứng cập nhật hỗ trợ việc sử dụng 5-fluorouracil (5-FU) tiêm nội tổn thương kết hợp với corticoid để có được phương pháp điều trị hiệu quả và giảm tác dụng phụ của steroid đã đề cập trước đó [40]. Chiến lược điều trị này đã tăng cường hiệu quả điều trị khi so sánh với laser nhuộm xung (PDL) [42] và phẫu thuật cắt bỏ + steroid tiêm nội tổn thương [43]. Nồng độ được sử dụng cho mục đích này có thể đạt được bằng cách trộn 4 mg TAC (0,1 mL TAC 40 mg/mL) với 45 mg 5-FU (0,9 mL 50 mg/mL 5-FU) [44]. Phương pháp điều trị này cũng có thể được sử dụng sau phẫu thuật để ngăn ngừa sự phát triển của sẹo lồi [40]. Băng gạc silicon Băng gạc silicon là một lựa chọn điều trị khác cho sẹo phì đại và ở mức độ ít hơn là cho sẹo lồi. Những thứ này hoàn toàn an toàn để sử dụng trên các loại da sẫm màu hơn, mặc dù kết quả điều trị này có thể khác nhau. Kết quả có thể là do sự bít kín hoặc dưỡng ẩm. Áp lực, nhiệt độ, tăng nồng độ oxy, đặc tính tĩnh điện và tác dụng miễn dịch đều là những lý do khác cho việc sử dụng băng gạc silicon. Có những báo cáo trái ngược nhau về hiệu quả của nó [5]. Trong một thử nghiệm đối chứng ngẫu nhiên, người ta báo cáo có sự cải thiện về ngứa, đau và độ mềm dẻo, nhưng không thấy sự cải thiện về sắc tố, độ cao trung bình hoặc độ cao tối thiểu của sẹo [45]. Một thử nghiệm khác Về mặt dễ sử dụng, băng gạc silicon không phù hợp với sẹo trên mặt vì chúng sẽ dễ nhìn thấy nếu được đeo ở nơi công cộng. Do đó, những loại băng gạc này có thể phù hợp nhất với các vùng rộng trên ngực hoặc lưng, những vùng có thể dễ dàng che giấu bằng quần áo. Một mối lo ngại khác với những loại băng gạc này là hầu hết các nghiên cứu đều ủng hộ việc sử dụng chúng cho các vết sẹo mới hình thành hơn là các vết sẹo muộn [5]. Laser nhuộm xung Điều trị sẹo phì đại bằng PDL trước đây đã được chứng minh hiệu quả ở những bệnh nhân có tông màu da sáng hơn. Những tiến bộ công nghệ trong thiết bị laser (cải tiến công nghệ laser và làm mát biểu bì) và các phác đồ điều trị cho bệnh nhân có làn da sẫm màu cho phép thử nghiệm phương pháp này một cách thận trọng ở những bệnh nhân kháng trị. Mật độ năng lượng PDL tương đối thấp (4,5–5,0 J/cm2, 10 mm/điểm) thường được áp dụng cho sẹo phì đại và sẹo lồi với khoảng thời gian 2 tháng [46]. PIH thoáng qua là tác dụng phụ phổ biến nhất của điều trị PDL đối với các tổn thương mạch máu và sẹo trên da có sắc tố [47] (Hình 15.6)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Quản lý sẹo teo do vết đâm thủng Kỹ thuật tái tạo sẹo da bằng hóa chất Phương pháp tái tạo hóa học các vết sẹo trên da (CROSS) bao gồm việc bôi TCA 100% cục bộ bằng dụng cụ bôi bằng gỗ được mài nhọn vào các vết sẹo rỗ. Quá trình điều trị được thực hiện cho đến khi đạt được hiện tượng đóng băng cục bộ (thường trong vòng 10 giây) mỗi 1-3 tháng. Đây là một kỹ thuật không yêu cầu nhiều thiết bị và mang lại kết quả tốt [48]. Khunger và các đồng nghiệp đã thực hiện một nghiên cứu vào năm 2011 chứng minh tính an toàn của nó trên 30 bệnh nhân có loại da Fitzpatrick IV và V, trong đó việc chuẩn bị được thực hiện trước khi tiến hành thủ thuật bằng cách sử dụng kem chứa 4% hydroquinone vào buổi sáng và 0,025% tretinoin vào buổi tối. Thủ thuật được lặp lại sau mỗi 2 tuần, tổng cộng bốn lần. Kết quả xuất sắc đã đạt được ở hơn 70% bệnh nhân; tình trạng giảm sắc tố tạm thời được ghi nhận ở hai bệnh nhân và tăng sắc tố ở một bệnh nhân [49]. Cắt bỏ bằng đục lỗ Điều này thể hiện một cách để phẫu thuật loại bỏ vết sẹo do mũi khoan, thay thế nó bằng một vết sẹo ít dễ nhận thấy hơn. Vết sẹo sau này có thể được điều trị bằng laser tái tạo bề mặt để cải thiện vẻ ngoài thẩm mỹ của nó [50]. Chúng tôi"
-          },
-          {
-            "type": "image",
-            "file": "img_074.jpg",
-            "width": 508,
-            "height": 340,
-            "figureCode": "Hình tr.156",
-            "caption": "HÌNH 15.6 Bệnh nhân có sẹo do vật nhọn đâm.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Cần lưu ý rằng bệnh nhân gốc Phi dễ bị sẹo lồi, vì vậy bác sĩ cần theo dõi sát sao. Cần ghi nhớ các chiến lược điều trị sẹo phì đại đã được xem xét trước đó."
-          },
-          {
-            "type": "paragraph",
-            "text": "Quản lý các vết sẹo teo khác Ghép da bằng phương pháp đục lỗ và nâng cao (đối với sẹo lõm nhỏ) Ghép da bằng phương pháp đục lỗ là một biến thể của kỹ thuật cắt bỏ bằng phương pháp đục lỗ. Da ghép thường được lấy từ vùng sau tai. Kỹ thuật này phụ thuộc rất nhiều vào kỹ năng của bác sĩ phẫu thuật. Nâng da bằng phương pháp đục lỗ là kỹ thuật trung gian giữa cắt bỏ bằng phương pháp đục lỗ và ghép da. Vết sẹo được đục lỗ và da được nâng lên và cố định vào vị trí trên một mặt phẳng ngang bằng với bề mặt da [50]. Cũng như tất cả các kỹ thuật xâm lấn, có thể xảy ra thêm sẹo và cần được thảo luận với bệnh nhân trước khi thực hiện thủ thuật như vậy (Hình 15.7)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Phương pháp cắt bỏ mô dưới da (đối với sẹo lõm) Sẹo lượn sóng thường có các mối nối xơ từ lớp hạ bì đến mô dưới da. Cắt bỏ mô dưới da là một kỹ thuật sử dụng kim để thao tác và giải phóng các mối nối đó và cần có sự hình thành cục máu đông tại chỗ để giải phóng mô sẹo. Có thể cần nhiều lần điều trị để đạt được kết quả mong muốn. Các biến chứng bao gồm bầm tím, chảy máu và nhiễm trùng; kỹ thuật này nên được thực hiện khi mụn trứng cá của bệnh nhân không còn hoạt động để tránh tái phát. Một số tác giả đề xuất sử dụng chất làm đầy da để nâng lớp hạ bì mà không cần hình thành cục máu đông [50]. Tẩy da chết hóa học Khác với những gì đã thảo luận về PIH, để điều trị sẹo mụn teo, cần phải xử lý thành phần da. Điều này khiến bệnh nhân có làn da sẫm màu có nguy cơ PIH cao hơn. Việc thoa kem hydroquinone vài tuần trước đó rất hữu ích để tránh PIH do thủ thuật. Kết hợp gel axit glycolic 70% được đề xuất với việc thoa TCA 25% cục bộ lên trên gel vào các vết sẹo teo. Hiện tượng đóng băng sẽ được ghi nhận nhưng bác sĩ không nên để nó kết thúc, chỉ cần giữ dung dịch tác dụng trong 2-4 phút trước khi trung hòa da mặt bằng dung dịch natri bicarbonate 1% [30]."
-          },
-          {
-            "type": "image",
-            "file": "img_075.jpg",
-            "width": 532,
-            "height": 357,
-            "figureCode": "Hình tr.157",
-            "caption": "HÌNH 15.7 Bệnh nhân có sẹo mụn dạng hình hộp và hình mũi nhọn.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "lăn kim Liệu pháp lăn kim là một kỹ thuật cho phép bác sĩ tạo ra nhiều vết châm kim nhanh chóng giúp lành vết thương, kích thích hình thành collagen và elastin như một phản ứng chữa lành vết thương. Các tác dụng phụ như nhiễm trùng hoặc PIH là rất ít vì nó giữ cho lớp biểu bì vẫn còn nguyên vẹn một phần [51]. Liệu pháp lăn kim thường được thực hiện bằng một thiết bị gọi là Dermaroller, với hầu hết các phác đồ đề xuất lăn thiết bị theo bốn đến sáu hướng khác nhau trên vùng cần điều trị. Các thủ thuật này thường được thực hiện 6 tuần một lần và an toàn cho bệnh nhân có làn da sẫm màu [52]. Một số phác đồ ở bệnh nhân có loại da VI và V kết hợp điều trị lăn kim với lột da hóa học với nồng độ cao tới 35% được thực hiện 6 tuần một lần giữa các giai đoạn nghỉ ngơi của liệu pháp lăn kim, đạt được kết quả tốt hơn so với chỉ lăn kim đơn thuần và không có nguy cơ đáng kể về PIH [53]. Chất làm đầy da Đối với những bệnh nhân có ít sẹo, phương pháp nâng ngực là một lựa chọn khác để điều trị sẹo mụn. Thập kỷ qua đã chứng kiến sự ra đời của vô số chất làm đầy dạng tiêm bao gồm collagen người, axit polylactic và axit hyaluronic trong số các chất ngắn hạn và nhiều chất có tính chất dài hạn hơn với sự tái giới thiệu silicon và các biến thể của polyacrylamide để chỉnh sửa lâu dài hơn. Các chất có thể là dị ghép, tự ghép, đồng ghép hoặc tổng hợp [54]. Đối với những người có ít sẹo, việc tăng cường da đơn giản bằng chất làm đầy chứa axit hyaluronic sẽ là phù hợp nhất. Ở những bệnh nhân có sẹo mụn hạn chế, nên tránh chỉnh sửa quá mức. Có rất ít hoặc không có nghiên cứu nào xem xét cụ thể việc sử dụng các chất làm đầy trên da màu. Tính an toàn và việc sử dụng Restylane (Galderma Laboratories), một loại axit hyaluronic, đã được nghiên cứu ngoài nhãn hiệu ở những bệnh nhân có loại da Fitzpatrick IV đến VI trong các trường hợp riêng lẻ. Không có kết quả bất lợi tạm thời hoặc vĩnh viễn nào ở những đối tượng loại IV đến VI trong những trường hợp đó. Nếu sử dụng kỹ thuật tiêm thích hợp, bệnh nhân có loại da Fitzpatrick IV đến VI có thể hưởng lợi từ loại điều trị này [55]. Laser phân đoạn không xâm lấn và xâm lấn Khi sử dụng ánh sáng và laser trong điều trị sẹo mụn, nguy cơ tác dụng phụ cao hơn ở những bệnh nhân có làn da sẫm màu do sự hấp thụ năng lượng không đặc hiệu bởi lượng melanin tương đối lớn ở lớp đáy của biểu bì. Các tác dụng phụ này bao gồm mất sắc tố vĩnh viễn, thay đổi cấu trúc da, teo cục bộ và sẹo. Melanin ở biểu bì cũng có thể cạnh tranh hấp thụ năng lượng và làm giảm tổng lượng năng lượng đến các tổn thương ở lớp hạ bì sâu hơn. Điều vô cùng quan trọng là phải xem xét cả mức công suất lẫn bước sóng của tia laser khi điều trị da sẫm màu. Việc thiết lập công suất nên được thực hiện một cách thận trọng, sử dụng ngưỡng năng lượng tối thiểu cần thiết để tạo ra hiệu ứng mô mong muốn ở từng cá nhân cụ thể. Nên thực hiện các điểm thử nghiệm bất cứ khi nào có thể. Trong điều trị da sẫm màu, tốt nhất là nên thận trọng hơn là mạo hiểm gây tổn thương nhiệt quá mức. Tất cả những điều này khiến việc đạt được kết quả lâm sàng mong muốn trở nên khó khăn hơn [56,57]. Hệ số hấp thụ của melanin giảm theo cấp số nhân khi bước sóng tăng [58]. Do đó, để tạo ra một hệ thống laser an toàn hơn, nó cần tạo ra các bước sóng ít bị melanin nội sinh hấp thụ hiệu quả hơn nhưng vẫn có thể đạt được kết quả mong muốn [59]. Phương pháp tái tạo bề mặt da bằng laser có thể là một cách tiếp cận hiệu quả để cải thiện vẻ ngoài của sẹo teo ở những bệnh nhân có loại da sẫm màu hơn. Một số báo cáo ghi nhận sự an toàn lâu dài của laser CO2 năng lượng cao, xung và quét, cũng như laser Er:YAG xung ngắn và xung dài để điều trị cho những bệnh nhân có sắc tố da sẫm màu hơn [60]. Laser phân đoạn được ưu tiên hơn laser không phân đoạn truyền thống ở những bệnh nhân có loại da sẫm màu hơn vì lớp biểu bì còn nguyên vẹn cho phép thời gian phục hồi nhanh hơn và giảm thiểu tác dụng phụ [33]. Điều trị tái tạo da bằng laser CO2 vẫn là công nghệ tiêu chuẩn vàng để tạo ra sự cải thiện rõ rệt nhất về mặt lâm sàng và mô học trên da mặt bị sẹo. Việc sử dụng laser CO2 để tái tạo da còn mang lại lợi ích bổ sung là làm săn chắc collagen thông qua việc làm nóng collagen ở lớp hạ bì. Để giảm thiểu nguy cơ tác dụng phụ, tốt nhất nên tránh chồng chéo hoặc tích tụ các lần quét hoặc xung laser. Nếu bệnh nhân có sẹo ở cổ hoặc ngực, tốt nhất nên tránh tái tạo da ở những vùng này do khả năng phục hồi thấp."
-          },
-          {
-            "type": "paragraph",
-            "text": "Bước sóng của laser CO2 là 10.600 nm và chất hấp thụ ánh sáng mục tiêu là nước ngoại bào và nội bào. Tăng sắc tố được quan sát thấy ở tất cả các loại da sau khi chiếu tia laser CO2, tuy nhiên, với tỷ lệ mắc cao hơn ở những người có tông màu da tối hơn [61]. Laser Er:YAG cố gắng tạo ra kết quả tương tự như laser CO2 nhưng giảm thiểu tối đa các tác dụng phụ. Bước sóng phát ra được thiết kế để hấp thụ hiệu quả hơn và nông hơn, và các xung ngắn hạn chế lượng hoại tử nhiệt. Do đó, Er:YAG có thể mang lại thời gian phục hồi ngắn hơn, giảm chứng đỏ da sau điều trị và giảm nguy cơ rối loạn sắc tố [62,63]. Tác dụng phụ phổ biến nhất sau khi tái tạo bề mặt da bằng laser là tăng sắc tố tạm thời và nó ảnh hưởng đến khoảng một phần ba số bệnh nhân. Điều quan trọng cần lưu ý là tỷ lệ mắc bệnh tăng lên 68%–100% ở những bệnh nhân có loại da tối nhất [64]. Một nghiên cứu từ Hàn Quốc được thực hiện trên nhóm bệnh nhân có làn da sẫm màu (phân loại da Fitzpatrick III– V) để đánh giá hiệu quả lâm sàng và mô học của phương pháp điều trị sẹo mụn rỗ trên mặt bằng laser Er:YAG xung dài. Trong nghiên cứu này, 35 bệnh nhân bị sẹo mụn rỗ trên mặt đã được điều trị bằng laser Er:YAG xung dài. Kết quả điều trị sẹo mụn rỗ trên mặt bằng laser Er:YAG xung dài cho thấy kết quả xuất sắc ở 10 bệnh nhân (36%), tốt ở 16 bệnh nhân (57%) và khá ở 2 bệnh nhân (7%). Tình trạng đỏ da xảy ra ở tất cả các bệnh nhân sau điều trị laser và kéo dài hơn 3 tháng ở 15 bệnh nhân (54%). Tăng sắc tố sau viêm (PIH) xảy ra ở 8 bệnh nhân (29%). Tuy nhiên, tình trạng tăng sắc tố đã mờ dần hoặc biến mất trong vòng 3 tháng. Không quan sát thấy sẹo, nhiễm trùng hoặc viêm da tiếp xúc. Nghiên cứu này cho thấy rằng việc tái tạo bề mặt bằng laser Er:YAG xung dài có thể là phương pháp điều trị an toàn và hiệu quả cho sẹo mụn rỗ trên mặt ở những người có làn da sẫm màu vừa phải thuộc loại III–V [65]. Vì không có dữ liệu về bệnh nhân gốc Phi được điều trị bằng laser này, nên cần có thêm nhiều nghiên cứu trước khi nó có thể được coi là một lựa chọn khả thi cho bệnh nhân có làn da sẫm màu. Điều đặc biệt quan trọng là phải tránh tiếp xúc quá nhiều với ánh nắng mặt trời và sử dụng kem chống nắng phổ rộng một cách nhất quán trước và sau khi điều trị bằng laser [66]. Một số phương pháp điều trị tại chỗ trước phẫu thuật có thể tăng cường kết quả sau phẫu thuật bằng cách giảm nguy cơ PIH. Có những ý kiến trái chiều về việc điều trị trước bằng hydroquinone, tretinoin hoặc axit glycolic để giảm tỷ lệ tăng sắc tố sau khi tái tạo bề mặt bằng laser bào mòn ở bất kỳ loại da nào [67]. Tuy nhiên, tretinoin bôi tại chỗ, hydroquinone và steroid bôi tại chỗ nhẹ được cho là quan trọng sau thủ thuật laser, đặc biệt là ở những bệnh nhân có làn da sẫm màu hơn [65]. Axit retinoic bôi tại chỗ dường như làm tăng tốc độ tái tạo biểu mô và có thể làm giảm tốc độ sản xuất melanin sau khi giai đoạn lành vết thương ban đầu hoàn tất và da có thể dung nạp axit retinoic [68]. Điều quan trọng ở những bệnh nhân có làn da sẫm màu hơn là, ngay cả khi axit retinoic không làm giảm tỷ lệ PIH sau điều trị thực tế, nó có thể làm giảm mức độ nghiêm trọng và thời gian của nó. Một phương pháp khác là công nghệ laser không xâm lấn mới hơn, có thể mang lại hiệu quả và độ an toàn cao hơn cho bệnh nhân có làn da sẫm màu. Chúng có nguy cơ thay đổi sắc tố thấp hơn so với các công nghệ xâm lấn, làm tăng sức hấp dẫn của chúng đối với các loại da sẫm màu. Các phương pháp này ít xâm lấn hơn, tác dụng phụ được giảm thiểu (PIH, thời gian phục hồi) nhưng không hiệu quả bằng các thiết bị xâm lấn và cần nhiều lần điều trị hơn [64]. Thông thường, bệnh nhân sẽ được điều trị nhiều lần mỗi tháng. Các phương pháp điều trị này tạo ra tổn thương nhiệt có kiểm soát ở lớp hạ bì, dẫn đến viêm, tăng cường sản xuất cytokine và tăng sinh nguyên bào sợi để cải thiện sẹo. Quang nhiệt phân đoạn, một khái niệm hiện đại hơn, lần đầu tiên được giới thiệu và thảo luận vào năm 2004 [69]. Đây là một trong những công nghệ mới nhất được giới thiệu để tái tạo bề mặt da bằng laser và điều trị sẹo teo mà không có nguy cơ tác dụng phụ đáng kể [64]. Nó tạo ra các cột tổn thương nhiệt nhỏ trong lớp hạ bì được gọi là vùng điều trị vi mô (MTZ) chứa các vùng hoại tử biểu bì cục bộ và biến tính collagen. Quá trình lành thương nhanh chóng xảy ra từ các tế bào biểu bì và hạ bì còn sống nằm trong mô nguyên vẹn xung quanh mỗi MTZ. Vì có sự bảo tồn da có chọn lọc thay vì loại bỏ hoàn toàn, nên nhìn chung có xu hướng ít gặp vấn đề hơn so với laser CO2 [70]. Một nghiên cứu trên 53 bệnh nhân (Fitzpatrick I–V) sử dụng laser phân đoạn pha tạp erbium 1550 nm trên da mặt bị mụn trứng cá teo nhẹ đến trung bình được điều trị bằng nhiều liệu trình. Đánh giá mù về ảnh chụp cho thấy 91% bệnh nhân có sự cải thiện từ 25%–50% sau một lần điều trị, trong khi 87% bệnh nhân trải qua ba lần điều trị có sự cải thiện từ 51%–75%. Tuổi tác, giới tính và loại da (I–V) không làm thay đổi kết quả và kết quả được duy trì sau 6 tháng theo dõi [71]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Alajlan và Alsuwaidan đã công bố một nghiên cứu hồi cứu ở Nam Ả Rập vào năm 2011, trong đó họ so sánh 45 bệnh nhân được điều trị bằng laser erbium ber 1550 nm phân đoạn không xâm lấn (NAF) với 37 bệnh nhân được điều trị bằng laser CO2 phân đoạn xâm lấn (AF) cho sẹo mụn teo. Tất cả bệnh nhân đều có loại da Fitzpatrick từ III đến V, điều trị bằng NAF được thực hiện hàng tháng (số lần điều trị trung bình: 5) và bằng AF cứ 2 tháng một lần (số lần điều trị trung bình: 2,5), kem làm trắng gốc hydroquinone được bắt đầu sử dụng vào giữa quá trình điều trị. Thông thường, những bệnh nhân có sẹo sâu hơn thường được điều trị bằng AF hơn là NAF. Các nhà đánh giá đã so sánh sự cải thiện về mặt hình ảnh, sự hài lòng của bệnh nhân và các tác dụng phụ. Mức độ cải thiện và điểm số hài lòng của bệnh nhân tương tự nhau ở cả hai nhóm, kem hydroquinone làm giảm đáng kể mức độ PIH, và chỉ có một bệnh nhân được điều trị bằng AF bị PIH thoáng qua, đã khỏi trong vòng 3 tháng [72]. Một lần nữa, do không có dữ liệu về da của bệnh nhân gốc Phi, phương pháp này không được khuyến cáo để điều trị sẹo ở nhóm đối tượng này (Hình 15.8)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Những lưu ý đặc biệt về điều trị mụn trứng cá ở da sẫm màu Mụn trứng cá dạng nang dường như ít phổ biến hơn ở người gốc Phi so với người da trắng và người gốc Tây Ban Nha. Điều này đã được báo cáo trong nhiều cuộc khảo sát [1,12,73]. Các nghiên cứu cũng cho thấy isotretinoin được kê đơn ít thường xuyên hơn cho người Mỹ gốc Phi so với người da trắng [74]. Có 35 triệu lượt khám bác sĩ để điều trị mụn trứng cá từ năm 1990 đến năm 1997, và isotretinoin được kê đơn trong 5,8 triệu lượt (17%) trong số các lượt khám này. Tỷ lệ khám bệnh mụn trứng cá bình quân đầu người ở người da trắng cao gấp 2,3 lần so với người da đen, và người da trắng có khả năng được kê đơn isotretinoin trong các lần khám mụn trứng cá cao gấp 1,8 lần [75]. Mụn trứng cá dạng nang có ảnh hưởng đến bệnh nhân vì nó có nhiều khả năng dẫn đến sẹo. Retinoid toàn thân như isotretinoin là phương pháp điều trị được lựa chọn cho mụn trứng cá dạng nang ở bệnh nhân có làn da thuộc chủng tộc [6]. Tuy nhiên, các nghiên cứu đã chỉ ra rằng việc sử dụng isotretinoin tương đối thấp ở bệnh nhân da màu [74]. Điều trị sớm bằng isotretinoin ở bệnh nhân da màu bị mụn trứng cá mức độ vừa hoặc nhẹ có thể được biện minh trong một số trường hợp như một cách để ngăn ngừa sự phát triển của PIH và sẹo lồi [76]. Khô da, một tác dụng phụ thường gặp của isotretinoin, đặc biệt quan trọng đối với bệnh nhân da màu vì nó có thể dẫn đến PIH. Có thể sử dụng chất làm mềm da và corticosteroid bôi ngoài da để giảm thiểu tác dụng phụ này [6]. Như đã thảo luận trước đó, điều trị mụn trứng cá sớm và tích cực ở bệnh nhân có làn da sẫm màu làm giảm khả năng xuất hiện tăng sắc tố sau viêm (PIH) và sẹo. Mục tiêu là thực hiện điều này một cách an toàn, không gây kích ứng da cho bệnh nhân. Có một số chiến lược có thể được thực hiện ở bệnh nhân có làn da sẫm màu (Bảng 15.3)."
-          },
-          {
-            "type": "image",
-            "file": "img_076.jpg",
-            "width": 508,
-            "height": 379,
-            "figureCode": "Hình tr.160",
-            "caption": "HÌNH 15.8 Mụn do dùng pomade trên trán. Nếu không giải quyết các thói quen làm trầm trọng thêm các tổn thương mụn đang hoạt động, hiệu quả điều trị hậu quả của nó sẽ bị giảm.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
           }
         ]
       },
       {
-        "id": "u9_s2",
+        "id": "sec-9-2",
         "code": "9.2",
-        "title": "Ngụy trang Y khoa & Điều trị Sẹo Mụn trên Da Sẫm màu (Phần 2)",
+        "title": "Ngụy trang y khoa (Medical Camouflage)",
         "blocks": [
           {
             "type": "subheading",
-            "text": "BẢNG 15.3"
+            "text": "Giải pháp tâm lý và thẩm mỹ tức thì trong thời gian điều trị"
           },
           {
             "type": "paragraph",
-            "text": "Mục tiêu điều trị ở bệnh nhân bị mụn trứng cá và da sẫm màu Bản tóm tắt 1. Tích cực điều trị các dấu hiệu và triệu chứng mụn hiện tại. 2. Giảm thiểu sự xuất hiện của các nốt mụn mới. 3. Giảm nguy cơ tăng sắc tố sau viêm và sẹo lồi 4. Tối đa hóa khả năng dung nạp 5. Quản lý kỳ vọng của bệnh nhân về thời gian đạt được lợi ích điều trị. 6. Nhận biết và tránh các thói quen trang điểm gây mụn (mụn do dùng pomade)."
+            "text": "Mỹ phẩm ngụy trang y khoa có độ che phủ cao, kháng nước, không sinh nhân mụn giúp bệnh nhân che giấu sẹo đỏ, sẹo thâm và vết bầm sau thủ thuật, cải thiện đáng kể chất lượng sống."
           },
           {
             "type": "paragraph",
-            "text": "Trong điều trị sẹo mụn ở bệnh nhân gốc Phi, phòng ngừa mụn là yếu tố then chốt. Mặc dù sắc tố sâu đóng vai trò lớn trong tình trạng tăng sắc tố sau viêm (PIH) ở nhóm đối tượng này, nhưng tất cả các yếu tố góp phần gây sẹo ở bệnh nhân gốc Phi vẫn chưa được biết rõ, nhưng có thể còn ảnh hưởng sâu rộng hơn cả sắc tố đơn thuần. Những bệnh nhân này có nguy cơ cao bị PIH, sẹo teo, sẹo phì đại và sẹo lồi. Việc điều trị tăng sắc tố sau viêm (PIH) và sẹo thật do mụn trứng cá cần cân nhắc nhiều yếu tố từ phía bác sĩ: chi phí, mức độ nghiêm trọng của tổn thương, mục tiêu của bác sĩ, kỳ vọng của bệnh nhân, khả năng tác dụng phụ và ảnh hưởng tâm lý hoặc cảm xúc đến bệnh nhân. Khả năng tác dụng phụ cần được cân nhắc cẩn thận so với lợi ích, đặc biệt là ở những người có làn da sẫm màu, những người có thể dễ bị phản ứng bất lợi hơn với các phương pháp điều trị sẹo mụn thông thường. Theo dõi sát sao, nhấn mạnh sự tuân thủ và tư vấn về việc sử dụng các sản phẩm chăm sóc da và tóc không gây tắc nghẽn lỗ chân lông và không gây kích ứng sẽ giúp mang lại kết quả tốt hơn. Quan trọng nhất, bác sĩ và bệnh nhân phải thống nhất về mục tiêu điều trị thực tế. Vì sẹo mụn là một trong những tình trạng khó điều trị nhất, đặc biệt là ở những người có làn da sẫm màu, nên mục tiêu thường là cải thiện chứ không phải là làm cho sẹo mụn hoàn hảo."
+            "text": "Nguyên tắc bù màu đối lập: dùng kem nền lót màu xanh lá để trung hòa hồng ban sau mụn (PIE), màu cam/đào để che quầng thâm nâu xanh."
           },
           {
-            "type": "paragraph",
-            "text": "2007;5:175–80. 16 Quy trình điều trị sẹo mụn Daniele Innocenzi*, Ilaria Proietti, Concetta Potenza, Patrick M. Zito và Kenneth R. Beer"
+            "type": "table",
+            "headers": [
+              "Tình trạng sắc tố",
+              "Màu hiệu chỉnh (Color Corrector)",
+              "Lưu ý chọn sản phẩm"
+            ],
+            "rows": [
+              [
+                "Hồng ban sau mụn / sẹo đỏ",
+                "Tông xanh lá (Green)",
+                "Chọn công thức non-comedogenic, không dầu khoáng"
+              ],
+              [
+                "Tăng sắc tố nâu / xám",
+                "Tông cam hoặc vàng đào",
+                "Kết hợp chống nắng phổ rộng có sắt oxit (ánh sáng khả kiến)"
+              ],
+              [
+                "Sẹo lõm đổ bóng",
+                "Phấn tán sáng nhẹ không nhũ",
+                "Tránh phấn bắt sáng có nhũ (shimmer) vì làm lộ rõ độ sâu sẹo"
+              ]
+            ]
           },
+          {
+            "type": "image",
+            "file": "img_066.jpg",
+            "width": 482,
+            "height": 640,
+            "figureCode": "Hình 9.2",
+            "caption": "Nguyên tắc hiệu chỉnh màu sắc trong ngụy trang y khoa cho hồng ban và tăng sắc tố.",
+            "chapter": "9",
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-9-3",
+        "code": "9.3",
+        "title": "Chống nắng toàn diện trước ánh sáng khả kiến",
+        "blocks": [
           {
             "type": "subheading",
-            "text": "CÁC TÍNH NĂNG CHÍNH"
-          },
-          {
-            "type": "bullet",
-            "text": "Sẹo do mụn trứng cá gây ra là một vấn đề rất khó chịu và khó giải quyết đối với cả bác sĩ và bệnh nhân. Loại sẹo sau khi nổi mụn cũng rất đa dạng và mỗi loại đòi hỏi một chiến lược điều trị khác nhau. Các tổn thương vĩnh viễn phổ biến nhất là sẹo lõm, lan tỏa. Các dạng bất thường khác bao gồm giảm hoặc tăng sắc tố, phì đại, sẹo lồi và sẹo da. Để điều trị cho bệnh nhân bị sẹo, cần phải hiểu rõ về sinh lý bệnh và giải phẫu của các loại sẹo khác nhau. Mặc dù sinh lý bệnh kinh điển này là giống nhau, nhưng sự tiến triển tiếp theo của tổn thương mụn trứng cá và mức độ viêm nhiễm khi khám lâm sàng có thể khác nhau giữa các cá nhân tùy thuộc vào từng loại da. Hình thái của mỗi loại sẹo phải được đánh giá và phương pháp điều trị phải được thiết kế phù hợp. • Liệu pháp cần phản ánh các đặc điểm của bệnh nhân như tuổi tác, giới tính, tình trạng dậy thì, lối sống, động lực và các bệnh lý đi kèm. Sẹo mụn có thể gây ảnh hưởng tiêu cực về mặt tâm lý đến đời sống xã hội và các mối quan hệ. • Gần đây, các kỹ thuật mới hơn và những cải tiến so với các kỹ thuật cũ có thể giúp giải quyết vấn đề khó khăn này dễ dàng hơn. Các lựa chọn và thuật toán điều trị để xử lý sẹo sau điều trị được nghiên cứu và một đánh giá có hệ thống về tài liệu được thực hiện. Sự ra đời của laser phân đoạn là một trong những công cụ quan trọng nhất để điều trị mụn trứng cá. Tùy thuộc vào việc sẹo bao phủ một phần lớn khuôn mặt hay chỉ một vài vùng, các phương pháp điều trị có thể được điều chỉnh cho từng trường hợp. • Sự đa dạng của các phương pháp điều trị mới cho sẹo mụn bao gồm sự ra đời của kỹ thuật làm suy yếu mô, các dụng cụ tái tạo bề mặt mới hơn, và có thể cả một số kỹ thuật phẫu thuật và laser trong tương lai. Có nhiều thiết bị y tế và phẫu thuật hữu ích trong điều trị sẹo mụn. Nhiều kỹ thuật trong số này có thể được thực hiện trong một lần điều trị, nhưng thường cần nhiều lần điều trị. Giới thiệu"
+            "text": "Vai trò của kem chống nắng chứa Iron Oxide"
           },
           {
             "type": "paragraph",
-            "text": "Sẹo xuất hiện ở tất cả các loại mụn trứng cá, không liên quan đến bệnh u nang tuyến bã, nhưng mức độ sẹo khác nhau tùy thuộc vào mức độ nghiêm trọng và thời gian trì hoãn cho đến khi có phương pháp điều trị hiệu quả. Một số mức độ sẹo sau mụn là kết quả ở 95% bệnh nhân bị mụn trứng cá [1,2]. Sẹo mụn có thể đặc biệt nghiêm trọng và thậm chí có thể gây ra ý nghĩ tự tử [3]. Cần có các biện pháp can thiệp để hạn chế quá trình tiến triển của bệnh, và do đó, hậu quả lâu dài của nó là cả sẹo về thể chất và tinh thần. Điều trị tích cực mụn trứng cá dễ để lại sẹo đôi khi ngăn ngừa được kết quả này [3–5]. Một khi sẹo đã hình thành, bệnh nhân và bác sĩ sẽ phải vật lộn với những lựa chọn hiện có để cải thiện vẻ ngoài của da."
+            "text": "Ánh sáng xanh và ánh sáng khả kiến gây tăng sắc tố kéo dài đặc biệt trên typ da IV–V. Kem chống nắng có màu chứa oxit sắt (Iron Oxide) giúp bảo vệ vượt trội so với kem chống nắng chỉ lọc tia UV thông thường."
           },
           {
-            "type": "bullet",
-            "text": "Đã qua đời"
-          },
-          {
-            "type": "paragraph",
-            "text": "Theo Fulton, điều trị sẹo mụn “có lẽ là thủ thuật phẫu thuật thẩm mỹ khó khăn nhất hiện có” [6]. Việc khắc phục hoàn toàn sự phá hủy mô do mụn viêm nặng gây ra thực sự rất khó khăn, vì nó có thể phá hủy lớp biểu bì, lớp hạ bì và lớp mỡ bên dưới. Mục tiêu điều trị chính là đạt được sự cải thiện tối đa có thể chứ không phải sự hoàn hảo. Phương pháp điều trị khuếch tán Mụn trứng cá là một chứng rối loạn phổ biến ở những người thuộc mọi loại da. Căn bệnh phổ biến này ở giai đoạn đầu và giữa cuộc đời xảy ra trên toàn bộ phạm vi các loại da, từ trắng nhạt đến nâu sẫm hoặc đen (ở 95%–100% nam sinh 16-17 tuổi và 83%–85% nữ sinh 16-17 tuổi) [7]. Mụn trứng cá được chứng minh là có thể tồn tại đến tuổi trưởng thành và một nghiên cứu gần đây về người lớn trên 25 tuổi cho thấy ít nhất 3% nam giới và 12% phụ nữ mắc bệnh ở mức độ nhẹ [8]. Trong những năm gần đây, các tài liệu đã bắt đầu thừa nhận rằng chủng tộc và dân tộc cũng là những thông số cần được xem xét trong việc quản lý mụn trứng cá. Cơ sở bằng chứng hiện tại (rất hạn chế) cho thấy có lẽ không có sự khác biệt cơ bản nào về dịch tễ học, sinh lý bệnh của mụn trứng cá (ngoại trừ cái gọi là mụn trứng cá do pomade ở bệnh nhân người Mỹ gốc Phi) [9] hoặc các lựa chọn điều trị cơ bản trên toàn bộ phổ các loại da. Tuy nhiên, do sự chênh lệch về chủng tộc và sắc tộc hiện hành trong việc tiếp cận chăm sóc sức khỏe [10], nên kết quả khảo sát như vậy cần được diễn giải một cách thận trọng. Một số khác biệt chính liên quan đến di chứng của mụn trứng cá nổi bật—đặc biệt là nguy cơ tăng sắc tố và hình thành sẹo lồi cao hơn ở những người có làn da sẫm màu hơn [11,12]. Các bác sĩ lâm sàng cần phải nhận thức được những khác biệt này vì chúng có thể yêu cầu bổ sung vào các thuật toán điều trị “tiêu chuẩn” để phù hợp với bệnh nhân có làn da sẫm màu hơn. Khi dân số Hoa Kỳ có làn da sẫm màu tiếp tục tăng lên (ví dụ, tỷ lệ dân số Hoa Kỳ là người da trắng, không phải gốc Tây Ban Nha, được dự báo sẽ giảm dần từ 70% vào năm 2003 xuống 50% vào năm 2060) [13], những vấn đề này sẽ sớm lan rộng ra ngoài phạm vi của các bác sĩ da liễu chuyên về da của các dân tộc khác nhau đến tất cả các bác sĩ da liễu và bác sĩ chăm sóc sức khỏe ban đầu. Đối với hầu hết bệnh nhân, mụn trứng cá vẫn là một phiền toái với những vùng da thỉnh thoảng xuất hiện các nốt mụn đầu đen, mụn mủ và nốt sần khó coi. Đối với những người kém may mắn hơn, phản ứng viêm nghiêm trọng đối với vi khuẩn Propionibacterium acnes có thể gây ra vấn đề. kết quả là để lại sẹo biến dạng vĩnh viễn. Sẹo mụn được ghi nhận ở 14% phụ nữ và 11% nam giới [14]. Lịch sử Ngay từ năm 1905, các phương pháp phẫu thuật đã được sử dụng để cải thiện làn da bị sẹo do mụn trứng cá trên mặt [15]. Công trình của bác sĩ da liễu Kromayer vào đầu thế kỷ XX [16,17] đóng vai trò quan trọng trong sự phát triển của phương pháp mài da, từng là phương pháp điều trị chính để tái tạo bề mặt da [18]. Những tiến bộ về thiết bị, kỹ thuật và gây tê đã liên tục diễn ra trong ba thập kỷ qua với việc sử dụng bàn chải dây, lưỡi mài gắn kim cương và bánh xe răng cưa [19,20]. Năm 1941, Eller và Wolff [21] lần đầu tiên thực hiện lột da bằng phenol. Các cơ chế được sử dụng để tái tạo bề mặt biểu bì và làm săn chắc collagen ở lớp hạ bì bao gồm laser tái tạo da bằng carbon dioxide (CO2) [22,23] và laser erbium:yttrium– nhôm garnet (Er:YAG) [24] hoặc sự kết hợp của chúng [25]. Việc loại bỏ hoặc làm phẳng (hoặc cả hai) các vết sẹo riêng lẻ đã được thực hiện thông qua cắt bỏ, cắt bỏ bằng dụng cụ bấm lỗ, nâng bằng dụng cụ bấm lỗ, ghép da, ghép bằng dụng cụ bấm lỗ và cắt dưới da [26,27]. Nhiều phương pháp khác đã được bổ sung vào các kỹ thuật cắt bỏ, bao gồm tiêm collagen [28], silicon [29] hoặc mỡ, nâng mặt [30] và châm kim [31,32]. Các phương pháp tiêm thẩm mỹ vĩnh viễn mới hơn như methylmethacrylate cũng hữu ích trong việc điều trị sẹo mụn. Các chất kích thích collagen như axit poly-L-lactic đã được sử dụng trên cơ sở hạn chế để điều trị sẹo mụn [33]. Các tác giả khác nhau cũng đã cố gắng tạo điều kiện thuận lợi cho việc điều trị sẹo mụn bằng cách đề xuất các sơ đồ liên quan đến hình thái sẹo và phương pháp điều trị [34,35], trong khi những người khác đã sử dụng các kế hoạch điều trị tuần tự để điều trị những vết sẹo này. Một số bài đánh giá xuất sắc về các phương pháp chỉnh sửa sẹo này đã được công bố [36–40]. Tuy nhiên, theo tài liệu, kết quả của các kỹ thuật cắt bỏ riêng lẻ rất khác nhau, cho thấy hiệu quả của các kết quả dao động từ 25 đến 81,4% [41]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Cấu trúc, chức năng và những phát triển trong sinh lý bệnh học Yếu tố đầu tiên trong quá trình tiến triển của sẹo mụn là sự tiến triển của chính mụn trứng cá. Mụn trứng cá thường bắt đầu bằng một mụn đầu đen không viêm của đơn vị tuyến bã nhờn. Ở phần dưới của thành nang lông, các tế bào sừng trở nên dính hơn, gây tắc nghẽn các tế bào sừng này và giãn nở nang tuyến bã nhờn [42]. Hơn nữa, trong tình trạng da mụn trứng cá, vi khuẩn Propionibacterium acnes nuôi dưỡng và kích thích sản sinh mụn. ở giai đoạn viêm của mụn trứng cá. Trong những trường hợp không phức tạp, mụn đầu đen tự vỡ ra để giải phóng bã nhờn và các mảnh vụn sừng bên trong và có thể phát triển thành một tổn thương mụn trứng cá có tên như sẩn, mụn mủ, nốt sần hoặc u nang, có khả năng dẫn đến sẹo (Hình 16.1). Áp xe quanh nang lông là do vỡ qua phần dưới phễu bị suy yếu của nang lông. Nếu áp xe nhanh chóng được bao bọc và thông với lớp sừng, vẫn có thể thoát ra hoàn toàn trong vòng 7-10 ngày mà không để lại di chứng [43,44]. Sẹo hình thành khi quá trình này không hoàn chỉnh hoặc bị trì hoãn. Việc không bao bọc được sẽ dẫn đến tình trạng viêm nhiễm tiến triển và vỡ thêm. Với sự bùng nổ nang lông này, tóc, lipid, keratin, axit béo tự do và vi khuẩn Propionibacterium acnes được giải phóng sẽ kích hoạt cả con đường bổ sung cổ điển và thay thế, khuếch đại tình trạng viêm nhiễm [45] ở lớp hạ bì và dẫn đến kích ứng trong môi trường mới của chúng [46]. Do đó, mụn đầu đen mở theo nhóm hoặc các đường rò đa kênh với các đường hầm sừng hóa liên kết có thể xuất hiện [46]. Viêm kéo dài của đơn vị nang lông cũng thúc đẩy quá trình biểu mô tăng sinh, được phản ánh trên lâm sàng dưới dạng sẹo rỗ [47]. Các vết sẹo khác xuất hiện là do mức độ và độ sâu của tình trạng viêm hoặc sự hình thành áp xe quanh nang lông có thể lan rộng theo hướng ra khỏi bề mặt da. Nếu tình trạng viêm da nghiêm trọng và không được điều trị, hiện tượng bong tróc sẽ xảy ra đáng kể với sự hoại tử hoàn toàn của nang lông, dẫn đến sẹo da nghiêm trọng như một di chứng. Sự tham gia thêm của các cấu trúc lân cận trong mô dưới da cho thấy sự di chuyển viêm dọc theo tuyến mồ hôi và sự phá hủy mô mỡ dưới da. Khi tình trạng viêm sâu như vậy xảy ra và việc tống xuất áp xe qua da không được thực hiện, các nốt sần và u nang sẽ xuất hiện [47]. Nhiễm trùng sâu kéo dài và điều hòa viêm của các đơn vị tuyến bã nhờn thường dẫn đến sẹo teo (Hình 16.2) hoặc sẹo tăng sinh (sẹo phì đại hoặc sẹo lồi) [48] (Hình 16.3 và 16.4). Khi các vết sẹo trưởng thành, cùng với sự co rút của biểu mô cơ do quá trình lành vết thương gây ra, chúng sẽ hút vào bên trong."
-          },
-          {
-            "type": "image",
-            "file": "img_077.jpg",
-            "width": 508,
-            "height": 381,
-            "figureCode": "Hình tr.167",
-            "caption": "HÌNH 16.1 Sẹo mụn độ I. Bệnh nhân có tình trạng mụn đang được kiểm soát nhờ điều trị các tổn thương đỏ.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "image",
-            "file": "img_078.jpg",
-            "width": 508,
-            "height": 382,
-            "figureCode": "Hình tr.168",
-            "caption": "HÌNH 16.2 Các tổn thương viêm và sẹo teo cùng tồn tại ở cùng một bệnh nhân.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "các lớp bề mặt và gây teo, tạo thành các hố lõm hoặc vết lõm. Ít phổ biến hơn, sẹo mụn có thể trở nên dày (tăng sinh hoặc sẹo lồi) thay vì teo. Một số đặc điểm cá nhân dường như khiến bệnh nhân dễ bị loại sẹo mụn này. Chúng bao gồm tiền sử gia đình, độ tuổi từ 10 đến 30 tuổi, và mức độ nghiêm trọng cũng như vị trí của viêm. Sự hình thành sẹo lồi cũng phổ biến hơn sau mụn trứng cá ở bệnh nhân người Mỹ gốc Phi, người gốc Tây Ban Nha và người châu Á so với bệnh nhân da trắng. Sự phát triển quá mức của mô sẹo lồi này được thấy thường xuyên hơn từ 5 đến 16 lần ở bệnh nhân có làn da sẫm màu [2]. Nếu hoạt động dạng mụn trứng cá chỉ giới hạn ở lớp biểu bì và lớp hạ bì nông, thì vẻ ngoài khó chịu có thể chỉ là rối loạn sắc tố. Người ta thường quan sát thấy các quá trình chưa trưởng thành dưới dạng các vết ban đỏ, đặc biệt là trong năm đầu tiên kể từ khi bắt đầu. Sự trở lại sắc tố bình thường thường kéo dài hơn ở những tổn thương này so với các tổn thương da khác. Viêm vết ban mãn tính có thể dẫn đến giảm sắc tố hoặc tăng sắc tố vĩnh viễn (đặc biệt thấy ở các loại da Fitzpatrick IV đến VI) [2]."
-          },
-          {
-            "type": "image",
-            "file": "img_079.jpg",
-            "width": 508,
-            "height": 382,
-            "figureCode": "Hình tr.168",
-            "caption": "HÌNH 16.3 Sẹo mụn độ II.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "image",
-            "file": "img_080.jpg",
-            "width": 508,
-            "height": 449,
-            "figureCode": "Hình tr.169",
-            "caption": "HÌNH 16.4 Sẹo mụn độ III.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sự đối đãi Việc can thiệp điều trị sẹo sau mụn trứng cá từ trước đến nay bị hạn chế bởi tỷ lệ mắc bệnh đáng kể của hầu hết các phương pháp điều trị mà chỉ mang lại sự cải thiện bệnh ở mức độ nhỏ [49]. Trong thập kỷ qua, một yêu cầu để phát triển các phương pháp điều trị thành công cho sẹo sau mụn là hiểu rõ hơn về cơ chế bệnh sinh và sự biến đổi của các chất trung gian gây viêm ở những cá nhân bị ảnh hưởng [49]. Các kỹ thuật mới đã được bổ sung và các kỹ thuật cũ được điều chỉnh nhằm cải thiện tỷ lệ rủi ro/lợi ích và giảm thời gian hồi phục. Cần đánh giá cả hình thức tổng thể và hình thái của từng vết sẹo và điều chỉnh phương pháp điều trị cho phù hợp. Trong y văn, các tác giả đã sử dụng các thuật ngữ riêng của họ để phân loại sẹo mụn. Có rất nhiều phương pháp bao gồm phần lớn các loại sẹo mụn và liên quan đến các tổn thương cũng như các kỹ thuật cụ thể được sử dụng để sửa chữa chúng [50,51]. Để xây dựng thuật toán điều trị sẹo sau mụn, chúng tôi sử dụng hệ thống phân loại định tính của Goodman và Baron (Bảng 16.1–16.3), theo chúng tôi, hệ thống này được dùng làm khuôn mẫu để mô tả các kỹ thuật phù hợp nhất nhằm cải thiện tình trạng bệnh của bệnh nhân."
-          },
-          {
-            "type": "subheading",
-            "text": "BẢNG 16.1"
-          },
-          {
-            "type": "paragraph",
-            "text": "Phân loại sẹo sau mụn Lớp và cấp độ Đặc trưng I. Vùng hoàng điểm Vùng da bị đỏ, tăng hoặc giảm sắc tố có thể nhìn thấy rõ bởi bệnh nhân hoặc người quan sát ở bất kỳ khoảng cách nào. II. Nhẹ Teo nhẹ hoặc phì đại, có thể không dễ nhận thấy ở khoảng cách xã hội từ 50 cm trở lên và có thể được che phủ tốt bằng trang điểm hoặc bóng mờ tự nhiên của râu cạo ở nam giới hoặc lông cơ thể bình thường nếu ở ngoài vùng mặt. III. Trung bình Sẹo teo hoặc sẹo phì đại mức độ trung bình, dễ nhận thấy ở khoảng cách xã hội từ 50 cm trở lên và không dễ che phủ bằng trang điểm hoặc bóng mờ bình thường của râu cạo ở nam giới hoặc lông trên cơ thể nếu ở ngoài vùng mặt, nhưng vẫn có thể được điều trị bằng cách kéo căng da bằng tay (nếu là sẹo teo). IV. Nghiêm trọng Sẹo teo hoặc sẹo phì đại nghiêm trọng, dễ nhận thấy ở khoảng cách xã hội trên 50 cm và khó che phủ bằng trang điểm hoặc bóng râu cạo thông thường ở nam giới hoặc lông trên cơ thể nếu ở ngoài vùng mặt, và không thể điều trị bằng cách kéo căng da bằng tay."
-          },
-          {
-            "type": "subheading",
-            "text": "BẢNG 16.2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Phân loại sẹo mụn toàn cầu: Các loại sẹo cấu thành nên các cấp độ phân loại Lớp và cấp độ Ví dụ về sẹo I. Vùng hoàng điểm Vùng da bị đỏ, tăng hoặc giảm sắc tố. II. Nhẹ Nhẹ nhàng lăn tròn, dạng sẩn nhỏ mềm III. Trung bình Sẹo lồi lõm nông, dạng hộp, mức độ nhẹ đến trung bình hoặc sẹo dạng sẩn rõ rệt hơn. IV. Nghiêm trọng Teo lõm sâu (hình hộp), hình mũi nhọn, hình cầu và đường hầm, teo rõ rệt, phì đại đáng kể loạn dưỡng hoặc sẹo lồi. significant hypertrophy or keloid"
-          },
-          {
-            "type": "subheading",
-            "text": "BẢNG 16.3"
-          },
-          {
-            "type": "paragraph",
-            "text": "Phân loại sẹo mụn toàn cầu và các lựa chọn điều trị khả thi Lớp và cấp độ Ví dụ về sẹo I. Vùng hoàng điểm Thời gian, chăm sóc da tại nhà tối ưu, lột da bằng ánh sáng, mài da vi điểm, điều trị các vấn đề về mạch máu hoặc sắc tố. laser, hay IPL II. Nhẹ Laser không xâm lấn, truyền máu, lăn kim hoặc lăn da, mài da vi điểm, chất làm đầy da. III. Trung bình Các phương pháp điều trị bao gồm: laser bóc tách, mài da, lăn da y tế, tái tạo bề mặt phân đoạn, tiêm chất làm đầy da nếu khu trú, cắt bỏ mô dưới da và truyền máu. Tiêm corticosteroid nội tổn thương, steroid hoặc fluorouracil và/hoặc laser mạch máu nếu tổn thương phì đại. IV. Nghiêm trọng Các kỹ thuật bấm lỗ (ghép da bằng phương pháp cắt bỏ), sử dụng axit trichloroacetic khu trú (kỹ thuật CROSS) có Sẹo và vết thâm do mụn (Sẹo mụn độ 1) hoặc không kèm theo các kỹ thuật tái tạo bề mặt (bao gồm cả tái tạo bề mặt phân đoạn); cấy ghép mỡ; đôi khi phẫu thuật xóa nếp nhăn nếu teo da nghiêm trọng; tiêm corticosteroid nội tổn thương, steroid hoặc fluorouracil và/hoặc laser mạch máu nếu phì đại."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sẹo giai đoạn đầu là sự thay đổi màu sắc dạng đốm chứ không phải hình dạng. Sẹo có thể nhìn thấy bất kể khoảng cách và có thể có màu đỏ, trắng hoặc các sắc thái khác nhau từ nâu đến đen. Các vết ban đỏ Các khía cạnh lâm sàng Nếu quá trình hình thành sẹo diễn ra tương đối nông, chỉ có lớp biểu bì và lớp hạ bì nông bị ảnh hưởng. Sẹo có thể hình thành dưới dạng các đốm có thể bị đỏ nếu được đặt tên và là sẹo tương đối sớm hoặc trẻ (dưới 1 năm) hoặc có sắc tố thay đổi [44] (Hình 16.5). Thường thì các vết đỏ sẽ tự cải thiện trong những tháng tiếp theo. Liệu pháp laser mạch máu rất hữu ích cho các vết đỏ vì những thay đổi màu đỏ được nhắm mục tiêu khá tốt bởi các nguồn sáng này. Về lý thuyết, laser có thể hữu ích cho quá trình trưởng thành của những vết sẹo này nhanh hơn và hữu ích trong việc ngăn ngừa sự tiến triển thành sẹo của các tổn thương mụn trứng cá đang lành [52]. Bệnh nhân bị mụn trứng cá trầy xước kèm theo các vết ban đỏ có thể được điều trị bằng liệu pháp tâm lý kết hợp với laser (ví dụ: neodymium-doped:YAG [Nd:YAG], Er:YAG, diode và ánh sáng xung cường độ cao [IPL]) với hiệu quả [66]. Các đốm tăng sắc tố Các khía cạnh lâm sàng Sắc tố của sẹo có thể tăng lên ở những bệnh nhân có làn da ô liu hơn và chủ yếu là phản ứng sau viêm sẽ mờ dần trong vòng 3–18 tháng [53]."
-          },
-          {
-            "type": "image",
-            "file": "img_081.jpg",
-            "width": 382,
-            "height": 507,
-            "figureCode": "Hình tr.171",
-            "caption": "HÌNH 16.5 Sẹo mụn độ IV.",
-            "chapter": "9",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sự đối đãi Những vết sẹo này cần được bảo vệ nghiêm ngặt khỏi ánh nắng mặt trời để ngăn ngừa tình trạng tăng sắc tố trở nên trầm trọng hơn, thường không cần điều trị phục hồi thêm. Nếu bệnh nhân tìm kiếm điều trị, liệu pháp y tế với kem phục hồi tại chỗ như retinol (vitamin A), tretinoin (axit retinoic) hoặc axit hydroxyl kết hợp với corticosteroid tại chỗ, hydroquinone, huyết thanh yếu tố tăng trưởng biểu bì tổng hợp tại chỗ, axit kojic và axit azelaic được sử dụng trong các trường hợp sắc tố sau viêm khác có thể hữu ích [53–55]. Ngoài ra, hoặc bổ sung thêm, các phương pháp lột da nhẹ với axit glycolic và retinoic và dung dịch Jessner hoặc các biến thể của nó cũng có thể được sử dụng hiệu quả [56,57], mặc dù hiệu quả của chúng trong điều trị vết thâm mụn sau viêm chưa được xác định. Ngay cả khi có nguy cơ gây ra chứng tăng sắc tố sau viêm (PIH) với laser tổn thương sắc tố hoặc nguồn sáng như Nd:YAG, Q-switching hoặc IPL, những thiết bị này đôi khi có thể hữu ích cho các trường hợp kháng thuốc [58]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Các đốm tăng sắc tố trên da người thuộc các chủng tộc khác nhau Các khía cạnh lâm sàng PIH biểu hiện lâm sàng dưới dạng các đốm tăng sắc tố tương ứng với vùng viêm [2]. Những tổn thương này có thể lan rộng hoặc khu trú và chúng có thể xảy ra kèm theo hoặc không kèm theo trầy xước thứ phát. Sự đổi màu kéo dài từ vài tháng đến vài năm—lâu hơn nhiều so với chính các tổn thương mụn trứng cá. Đối với nhiều bệnh nhân, PIH kéo dài gây khó chịu về mặt tâm lý hơn cả mụn trứng cá ban đầu hoặc còn sót lại [2]. Sự đối đãi Ở những bệnh nhân có làn da sẫm màu, việc điều trị tích cực sớm mụn viêm kết hợp với việc cân nhắc cẩn thận nguy cơ kích ứng của bệnh nhân sẽ giúp các bác sĩ loại bỏ tình trạng tăng sắc tố sau viêm (PIH). Các bác sĩ có thể đạt được sự cân bằng này ở những bệnh nhân có làn da thuộc các chủng tộc khác nhau bằng cách sử dụng và kê đơn một cách hợp lý các sản phẩm dễ tìm. Ngoài ra, cần sử dụng các biện pháp phòng ngừa (ví dụ: kem chống nắng), các chất làm giảm sắc tố đặc biệt (ví dụ: hydroquinone). Mụn trứng cá nhẹ và PIH cục bộ Retinoid bôi ngoài da +/- thuốc kháng sinh bôi ngoài da hoặc Gia công quy trình kinh doanh (BPO)"
+            "type": "callout",
+            "style": "pearl",
+            "text": "Ở bệnh nhân da sẫm màu có nhiều sẹo Rolling, phối hợp Cắt đáy (Subcision) + Lăn kim/RF vi kim mang lại tỷ lệ hài lòng cao hơn và ít biến chứng sắc tố hơn hẳn so với bắn laser CO2 năng lượng cao."
           }
         ]
       }
@@ -2227,164 +1046,122 @@ window.BOOK_CHAPTERS = [
   {
     "id": "10",
     "label": "Chương 10",
+    "shortLabel": "Ch.10",
     "title": "Thuật toán Điều trị Sẹo Mụn & Phối hợp Đa mô thức",
     "sections": [
       {
-        "id": "u10_s1",
+        "id": "sec-10-1",
         "code": "10.1",
-        "title": "Thuật toán Điều trị Sẹo Mụn & Phối hợp Đa mô thức",
+        "title": "Nguyên tắc 'Không có một phương pháp duy nhất cho mọi sẹo'",
         "blocks": [
           {
+            "type": "subheading",
+            "text": "Cá thể hóa phác đồ theo từng hình thái sẹo trên cùng bệnh nhân"
+          },
+          {
             "type": "paragraph",
-            "text": "4% hydroquinone 4% hydroquinone “Điều trị tại chỗ” Sự cải tiến Sự cải tiến Ngừng hoạt động HQ Liệu pháp duy trì Sự cải tiến retinoid bôi ngoài da +/- Gia công quy trình kinh doanh (BPO) Ngừng hoạt động HQ Mức độ vừa/nặng mụn trứng cá và PIH Retinoid bôi ngoài da +/- thuốc kháng sinh bôi ngoài da hoặc Gia công quy trình kinh doanh (BPO) Sau 4-6 tuần Sau 4-6 tuần Sau 6-8 tuần (nếu không có sự cải thiện) Ngừng hoạt động HQ 5%–10% hydroquinone +/- mài da vi điểm hoặc lột da bằng hóa chất or chemical peels"
+            "text": "Hầu hết bệnh nhân có đồng thời nhiều loại sẹo trên mặt (Rolling ở má, Icepick ở mũi – giữa má, Boxcar ở thái dương và hồng ban PIE). Do đó phối hợp đa mô thức trong cùng một buổi hoặc nối tiếp theo lộ trình cho kết quả tối ưu nhất."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trước khi bắt đầu điều trị sẹo, mụn trứng cá hoạt động phải được kiểm soát ổn định tối thiểu 1–2 tháng."
           },
           {
             "type": "image",
-            "file": "img_082.jpg",
-            "width": 722,
-            "height": 654,
-            "figureCode": "Hình tr.172",
-            "caption": "HÌNH 16.6 Thuật toán điều trị mụn trứng cá và tăng sắc tố sau viêm. BPO, benzoyl peroxide; HQ, hydroquinone. (Được điều chỉnh từ Callender VD. Cutis. 2005;76(2 Suppl):19–23.) và thậm chí các liệu pháp bổ trợ (ví dụ: lột da hóa học hoặc mài da vi điểm) cũng có ",
+            "file": "img_073.jpg",
+            "width": 382,
+            "height": 570,
+            "figureCode": "Hình 10.1",
+            "caption": "Phác đồ phối hợp đa mô thức xử lý đồng thời nhiều hình thái sẹo trên khuôn mặt.",
             "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-10-2",
+        "code": "10.2",
+        "title": "Lộ trình 3 bước chuẩn trong thực hành lâm sàng",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Giải phóng xơ đáy -> Thu hẹp sẹo sâu -> Tái tạo bề mặt"
           },
           {
             "type": "paragraph",
-            "text": "Theo Callender, chúng tôi đề xuất thuật toán đơn giản hóa trong Hình 16.6 [60]. Các đốm giảm sắc tố Các khía cạnh lâm sàng Các đốm trắng có thể nhìn thấy trong sẹo sau mụn có thể là sẹo thật hoặc chứng bạch biến sau viêm. Sự đối đãi Việc điều trị các tổn thương này rất khó khăn và thường không mang lại kết quả đáng kể. Trong tài liệu có mô tả về một bệnh nhân nữ da trắng 11 tuổi được điều trị thành công bằng phương pháp mài da thủ công cho vết sẹo giảm sắc tố trên cẳng tay trái [61]. Các báo cáo về việc cải thiện các tổn thương này bằng phương pháp mài da bằng kim sử dụng súng xăm không có sắc tố [62] và các thủ thuật chuyển sắc tố đã được thử nghiệm. Sẹo thoái hóa điểm vàng giảm sắc tố, còn gọi là sẹo quanh nang lông, nhìn chung khá khó điều trị. để điều trị. Viêm mụn quanh nang lông có thể dẫn đến sẹo đốm giảm sắc tố nhỏ do phá hủy các thành phần da xung quanh nang lông và hiện tại chúng hầu như không thể điều trị được [63]. Phương pháp ghép da nhỏ cũng được sử dụng để điều trị bệnh bạch biến, hứa hẹn có hiệu quả trong điều trị sẹo sau mụn trứng cá [64]. Hầu hết các huyền dịch biểu bì được biết đến đều được nuôi cấy trong 24 giờ, nhưng một phương pháp tự động Bộ dụng cụ thương mại để tách biểu bì da bằng trypsin có thể cải thiện sự dễ dàng của kỹ thuật ghép da nhỏ và cho phép có sẵn ngay lập tức dịch treo biểu bì tự thân, không nuôi cấy (Re-Cell, Clinical Cell Culture Americas, Coral Springs, FL, USA). Đây hiện là phương pháp hiệu quả nhất [65]. Teo da nhẹ (Sẹo mụn độ 2) Các khía cạnh lâm sàng Mức độ sẹo này bao gồm những vết sẹo có thể không dễ nhận thấy ở khoảng cách xã hội từ 50 cm trở lên và có thể được che phủ tốt bằng lớp trang điểm hoặc bóng mờ tự nhiên của râu cạo ở nam giới hoặc lông cơ thể bình thường nếu ở ngoài vùng mặt (Hình 16.7). Điều này tương đương với một loại sẹo teo nông hoặc sẹo lượn sóng nhẹ. Sẹo lượn sóng nhẹ thường rộng hơn 4–5 mm và có sự neo xơ bất thường của lớp hạ bì vào mô dưới da. Việc điều chỉnh thành phần dưới da là điều cần thiết để điều trị thành công [33]."
+            "text": "Bước 1 (Nền tảng): Cắt đáy (Subcision) giải phóng các sẹo Rolling kèm tiêm HA/PLLA hoặc PRP nếu teo mô nặng."
           },
           {
             "type": "paragraph",
-            "text": "Điều trị bệnh nhân có ít sẹo Tăng thể tích mô Nhóm có ít sẹo được hưởng lợi từ các phương pháp điều trị khá đơn giản. Thập kỷ qua đã chứng kiến sự ra đời của nhiều chất tăng cường mô sinh học không tự thân và không sinh học có thể được sử dụng để chỉnh sửa đường viền sẹo teo. Việc đạt được sự chỉnh sửa an toàn, lâu dài hoặc vĩnh viễn bằng cách sử dụng chất tăng cường mô là một lĩnh vực được quan tâm ngày càng nhiều [66]. (a) (c) (b)"
+            "text": "Bước 2 (Xử lý điểm sâu): Chấm TCA CROSS hoặc cắt/nâng Punch cho các sẹo Icepick và Boxcar sâu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bước 3 (Hoàn thiện bề mặt): RF vi kim, Lăn kim hoặc Laser phân đoạn để làm mịn toàn bộ bề mặt da và đồng đều màu sắc."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Tình huống lâm sàng chính",
+              "Phác đồ phối hợp gợi ý",
+              "Khoảng cách buổi"
+            ],
+            "rows": [
+              [
+                "Chủ yếu sẹo Rolling + teo má",
+                "Cắt đáy (Cannula) + Filler HA/PLLA + RF vi kim",
+                "Mỗi 4–6 tuần (3–4 buổi)"
+              ],
+              [
+                "Chủ yếu sẹo Icepick + lỗ chân lông to",
+                "TCA CROSS 70–85% + Laser không bóc tách / Lăn kim",
+                "Mỗi 4–6 tuần (4–5 buổi)"
+              ],
+              [
+                "Sẹo Boxcar hỗn hợp + hồng ban PIE",
+                "PDL 595 nm sớm + Punch Elevation + Laser phân đoạn",
+                "Mỗi 4–8 tuần"
+              ],
+              [
+                "Sẹo phì đại / Sẹo lồi hàm – ngực",
+                "Tiêm nội tổn thương TAC + 5-FU ± Laser PDL",
+                "Mỗi 3–4 tuần đến khi phẳng"
+              ]
+            ]
           },
           {
             "type": "image",
-            "file": "img_083.jpg",
-            "width": 820,
-            "height": 602,
-            "figureCode": "Hình tr.173",
-            "caption": "HÌNH 16.7 (a) Đặc điểm lâm sàng và (b) đặc điểm mô học của các tổn thương mụn trứng cá được nêu tên. Giai đoạn I (6–24 giờ): sự gia tăng các tế bào bạch cầu trung tính trong nang lông (viêm nang lông mủ) và các tế bào lympho xung quanh đơn vị tuyến bã nhờn (vi",
+            "file": "img_074.jpg",
+            "width": 508,
+            "height": 340,
+            "figureCode": "Hình 10.2",
+            "caption": "Minh họa trình tự phối hợp cắt đáy, chấm TCA CROSS và tái tạo bề mặt.",
             "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+          }
+        ]
+      },
+      {
+        "id": "sec-10-3",
+        "code": "10.3",
+        "title": "Tư vấn kỳ vọng thực tế cho bệnh nhân",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Mục tiêu cải thiện 50–75%, không thể xóa sẹo 100%"
           },
           {
             "type": "paragraph",
-            "text": "Các chất làm đầy tạm thời đang được sử dụng bao gồm chất làm đầy dạng tiêm, trong đó có collagen bò trộn với các hạt methylmethacrylate, axit polylactic và axit hyaluronic hoặc axit agarose. Thông thường cần hai hoặc ba liệu trình điều trị để đạt được hiệu quả làm đầy da tốt nhất, quá trình này có thể cần từ 6 tháng đến 1 hoặc 2 năm để đạt được kết quả mong muốn. Các biến thể silicon của polyacrylamide và polytetrafluoroethylene mở rộng là các tác nhân được sử dụng để chỉnh sửa lâu dài hơn [33]. Chúng không đủ chính xác để cải thiện sẹo nhẹ do các sự kiện miễn dịch cục bộ quan trọng. Tuy nhiên, tất cả các chất làm đầy da đều có thể gây ra các tác dụng phụ do cơ chế miễn dịch hoặc đơn giản là không gây ra tác dụng phụ nào. được đặt ở vị trí hoàn hảo [33]. Goodman [67] đã mô tả việc chuyển máu để tăng cường mô bằng cách sử dụng toàn bộ máu của bệnh nhân. Chất này đã được nghiên cứu về khả năng trình bày một chất tạo màu ngoại sinh có thể được sử dụng bởi tia laser đơn sắc hoặc ánh sáng đa sắc làm mục tiêu thích hợp. Máu được tiêm ngay sau khi lấy mẫu bằng phương pháp tiêm đơn giản với ống tiêm 1 ml có gắn kim 30 gauge vào sâu trong lớp hạ bì, làm giãn vết sẹo tạo thành một bọng nước có vẻ ngoài bầm tím. Phương pháp điều trị này có thể được lặp lại hàng tháng cho đến khi đạt được sự cải thiện thích hợp. Tác động quá mức có thể phản tác dụng vì có thể gây ra sự lắng đọng collagen nhiều hơn do tổn thương nhiệt ở mức độ thấp."
+            "text": "Bác sĩ cần giải thích rõ ngay từ đầu rằng điều trị sẹo mụn là quá trình kiên trì kéo dài 6–12 tháng, nhằm cải thiện cấu trúc sẹo khoảng 50–75% chứ không thể đưa làn da trở về nguyên vẹn như chưa từng bị mụn."
           },
           {
             "type": "paragraph",
-            "text": "Điều trị bệnh nhân có nhiều vết sẹo Tẩy tế bào chết vi điểm Mài da là kỹ thuật làm mới bề mặt da đầu tiên giúp ích cho bệnh nhân mắc chứng bệnh này. Trong ba thập kỷ qua, chúng ta đã chứng kiến những tiến bộ về kỹ thuật, thiết bị và gây tê, cũng như sự vượt trội của phương pháp mài da thủ công. Các tay cầm mới với tốc độ 20.000–30.000 vòng/phút đã giúp kiểm soát độ sâu của tổn thương và khả năng tái tạo của quá trình điều trị. Được thực hiện trên da mặt bị đông cứng hoặc sưng tấy, mài da loại bỏ mô đến mức lớp hạ bì nhú hoặc trong trường hợp sẹo đáng kể, lớp hạ bì lưới trên [68]. Phương pháp mài da vi điểm sử dụng tinh thể oxit nhôm đã thu hút được sự chú ý đáng kể trong điều trị sẹo mụn [68]. Các tinh thể oxit nhôm nhỏ được phun lên da từ vòi phun có hệ thống nén và hút; điều này gây ra nhiều vết rách nhỏ, và các tinh thể đã sử dụng được hút ngược trở lại từ bề mặt da và loại bỏ. Cần nhiều lần điều trị. Trước khi bắt đầu bất kỳ quy trình tái tạo bề mặt nào, điều đặc biệt quan trọng là phải thảo luận với bệnh nhân về các kết quả có thể xảy ra, bao gồm bản chất của quá trình lành vết thương, chăm sóc sau phẫu thuật và các biến chứng tiềm ẩn. Cần phải hỏi cụ thể về tình trạng nhiễm trùng, các đợt bùng phát herpes trước đó, hình thành sẹo lồi, rối loạn đông máu và điều trị isotretinoin trước đó [68]. Mặc dù mài da là một thủ thuật tiềm ẩn rủi ro và có thể dẫn đến sẹo và rối loạn sắc tố da, và kết quả cho thấy sự khác biệt đáng kể về hiệu quả lâm sàng, nhưng nó thực sự là một lựa chọn thay thế chi phí thấp cho liệu pháp laser và là một phần không thể thiếu trong kho công cụ của các bác sĩ điều trị sẹo mụn. Liệu pháp lăn kim Phương pháp lăn kim là một phương pháp hiệu quả để điều trị sẹo mụn vì nó liên quan đến việc châm kim nhiều lần vào da bằng một cây kim nhỏ để kích thích sự phát triển collagen. Từ năm 1995, Orentreich và Orentreich [26] đã sử dụng kỹ thuật này để đạt được sự kích thích collagen qua da. Desmond Fernandes [31], đồng thời và độc lập, đã sử dụng lăn kim để điều trị môi trên bằng cách đưa kim 15-gauge vào da và sau đó tạo đường hầm dưới các nếp nhăn theo nhiều hướng khác nhau. Sẹo được điều trị bằng máy xăm để “mài mòn bằng kim”. Mặc dù kỹ thuật này có thể được sử dụng trên nhiều vùng, nhưng nó rất chậm và các lỗ trên lớp biểu bì quá gần và quá nông. Tất cả các kỹ thuật này đều có hiệu quả vì kim làm đứt các sợi collagen cũ ở lớp nông nhất của lớp hạ bì, những sợi này liên kết sẹo hoặc nếp nhăn. Người ta cho rằng quá trình này thúc đẩy việc loại bỏ sự phát triển collagen bị hư hại và kích thích sản sinh thêm collagen ngay dưới lớp biểu bì. Một thiết bị đặc biệt mới được phủ bằng kim cỡ 30 (Dermaroller) hiện đã có mặt trên thị trường. Thiết bị này có thể được lăn theo chiều ngang, chiều dọc và đường chéo, sang phải và sang trái, trên các vùng da bị sẹo mụn."
+            "text": "Chụp ảnh chuẩn hóa cùng góc sáng trước mỗi buổi giúp bệnh nhân nhận thấy rõ tiến bộ tích lũy."
           },
           {
-            "type": "paragraph",
-            "text": "Kim siêu nhỏ xuyên qua lớp biểu bì và sâu khoảng 1,5–2 mm vào lớp hạ bì. Lớp biểu bì chỉ bị châm thủng và nhanh chóng lành lại. Sau khi điều trị, da sẽ chảy máu trong thời gian ngắn. Khi máu ngừng chảy, dịch tiết hình thành có thể được loại bỏ khỏi bề mặt da bằng dung dịch nước muối sinh lý vô trùng. Sau mỗi buổi điều trị, da mặt của bệnh nhân xuất hiện đỏ và sưng nhưng tình trạng đỏ và sưng sẽ biến mất trong vòng 2-3 ngày. Không có tác dụng phụ nào được mô tả hoặc phát hiện và mọi vùng trên mặt và cơ thể đều có thể được điều trị [32,69]. Với kỹ thuật này, việc lăn được tiếp tục và thực hiện mỗi tháng một lần cho đến khi xuất hiện vết bầm tím. Cơ chế hoạt động của liệu pháp kích thích collagen (CIT) dựa trên các sự thật khoa học rằng các tế bào da giao tiếp bằng tín hiệu điện. Khi da được lăn kim, các tế bào phản ứng với sự xâm nhập này bằng cách thay đổi điện thế bên trong của chúng. Điện tích này lần lượt kích thích các tế bào da giải phóng các hợp chất hóa học, protein và các yếu tố tăng trưởng. Các tế bào da tăng sinh, chẳng hạn như nguyên bào sợi, di chuyển đến điểm bị tổn thương và biến đổi thành các sợi collagen [69]. CIT là một kỹ thuật đơn giản và có thể mang lại “hiệu quả tức thì” trong việc cải thiện sẹo mụn dạng lõm. Theo các tài liệu nghiên cứu, kết quả hoàn chỉnh sau điều trị CIT có thể được quan sát thấy sau 8-12 tháng do quá trình hình thành collagen mới diễn ra chậm. So với các phương pháp xâm lấn khác, CIT có nhiều ưu điểm. Quan trọng nhất là lớp biểu bì vẫn còn nguyên vẹn vì không bị tổn thương, loại bỏ hầu hết các rủi ro và tác dụng phụ tiêu cực của lột da hóa học, tái tạo da bằng laser hoặc mài da. Phương pháp điều trị này có vẻ hiệp đồng với các phương pháp khác như laser không xâm lấn, chuyển máu và laser mạch máu. Goodman và Barron [49] đề xuất luôn bổ sung quy trình lăn da bằng các quy trình khác, đồng thời (chuyển máu, laser mạch máu và cắt bỏ dưới da đối với các vết sẹo lớn hơn) và tuần tự bắt đầu 1 tháng sau quy trình và tiếp tục hàng tháng trong ba lần điều trị (laser diode 1450 nm không xâm lấn). Một loại laser mới được giới thiệu sử dụng khái niệm “quang nhiệt phân đoạn” tạo ra các vùng nhỏ, thẳng đứng gây tổn thương nhiệt toàn bộ độ dày bằng laser hồng ngoại giữa [70,71]. Đây là một phương pháp tái tạo bề mặt bằng cách bào mòn mà không cần giai đoạn lành thương rõ rệt và kéo dài, và về mặt khái niệm, nó có thể là phương pháp tương đương với lăn kim trên da bằng laser. Laser không xâm lấn Phương pháp tái tạo bề mặt da bằng laser đã trở thành một phương pháp điều trị phổ biến để khắc phục sẹo mụn, nhưng nó không phải lúc nào cũng hiệu quả với tất cả các loại sẹo mụn. Phương pháp tái tạo da không xâm lấn đã được chấp nhận trong điều trị sẹo teo và có vai trò đặc biệt trong điều trị sẹo lượn sóng và sẹo lõm nông. Đối với sẹo rỗ và sẹo lõm sâu, laser xâm lấn là lựa chọn điều trị tốt hơn [72]. Mặc dù có sự cải thiện khi sử dụng laser không xâm lấn, hầu hết các nhà nghiên cứu đều kết luận rằng kết quả không thể sánh bằng laser xâm lấn, vốn đòi hỏi quá trình tái tạo biểu mô sau đó. Đối với bệnh nhân, sự đánh đổi là giữa hiệu quả cải thiện ít hơn và thời gian phục hồi lâu hơn, vì cần thời gian phục hồi dài hơn để đảm bảo vết thương lành đúng cách. Các loại laser chính được sử dụng cho mục đích này là laser hồng ngoại tầm trung như laser diode, laser xung ngắn, laser biến đổi... laser Er:YAG, Nd:YAG xung và chế độ kép, và quang nhiệt phân đoạn [73,74]. Trái ngược với phương pháp làm phẳng bề mặt bằng laser CO2, các loại laser này giảm thiểu tổn thương biểu bì bằng cách làm mát lớp biểu bì trong khi nhắm mục tiêu vào nước trong lớp hạ bì để tạo ra tổn thương hạ bì lan tỏa bằng cách làm nóng trên 501°C. Kết quả là, quá trình tái tạo biểu bì được tránh trong giai đoạn phục hồi. Ngoài ra, các mô hình mới trong lĩnh vực này còn giảm thiểu hơn nữa tổn thương biểu bì bằng cách làm mát da bằng tia phun chất làm lạnh (CoolTouch, Laser Aesthetics) để duy trì nhiệt độ biểu bì từ 42 đến 481°C [75,76]. Cần thực hiện các liệu trình điều trị lặp lại với tỷ lệ lợi ích/rủi ro cao hơn phù hợp, nhưng kết quả sẽ bền vững hơn. Vẫn còn phần lớn chưa được biết đến. Nhiều suy đoán xoay quanh cơ chế tái tạo da không xâm lấn, mặc dù hiệu quả lâm sàng và mô học của nó trong điều trị nếp nhăn đã được ghi nhận [77]. Khái niệm về tổn thương biểu bì dưới lâm sàng có lợi đã được nêu ra với phương pháp làm mới bề mặt bằng laser không xâm lấn [78]. Tổn thương mạch máu dưới da nông và giải phóng cytokine như vậy, với khả năng tăng cường tái tạo da, có thể giải thích kết quả."
-          },
-          {
-            "type": "paragraph",
-            "text": "Các kỹ thuật tách mô dưới da hoặc lăn kim kết hợp với laser không xâm lấn có thể được sử dụng ở bệnh nhân. Biểu hiện sẹo từ nhẹ đến hơi nặng. Teo cơ mức độ trung bình (Bệnh giai đoạn 3) Các khía cạnh lâm sàng Mức độ sẹo này dễ nhận thấy ở khoảng cách xã hội từ 50 cm trở lên và khó che giấu bằng trang điểm hoặc bóng mờ tự nhiên của râu cạo ở nam giới hoặc lông trên cơ thể nếu ở ngoài vùng mặt, nhưng vẫn có thể được khắc phục bằng cách kéo căng da bằng tay (Bảng 16.1; Hình 16.8). Nó tương đương với các vết sẹo teo dạng lượn sóng sâu và dạng hình hộp nông. Sẹo teo dạng hình hộp nông (0,1–0,5 mm) là những vết lõm tròn đến hình bầu dục với các cạnh thẳng đứng được phân định rõ ràng, tương tự như sẹo thủy đậu. Về mặt lâm sàng, chúng rộng hơn ở bề mặt so với sẹo rỗ và không thu hẹp dần về phía đáy. Điều trị bệnh nhân có ít sẹo Nếu có ít sẹo, việc làm đầy chúng bằng các chất tự thân hoặc chất ngoại sinh tạm thời hoặc lâu dài có thể là phương pháp phù hợp. Sự kết hợp các kỹ thuật như cắt bỏ mô dưới da, truyền máu, laser không xâm lấn hoặc laser mạch máu và lăn kim có thể hữu ích cho những vết sẹo lớn hơn. Cắt bỏ Kỹ thuật rạch dưới da, hay còn gọi là cắt bỏ mô dưới da, được sử dụng để giải phóng các dải xơ gây ra sẹo lõm sâu và sẹo lõm nông dạng hình hộp. Đối với quy trình này, toàn bộ khu vực cần cắt bỏ sẽ được đánh dấu và gây tê dưới da sẽ được thực hiện. Có thể sử dụng kim tiêm dưới da (18–26 gauge, tùy thuộc vào kích thước và độ sâu của sẹo) để cắt các dải dính bên dưới da. Có thể đạt được kết quả tuyệt vời bằng cách sử dụng kim NoKor Admix 18-gauge, 11/2 inch (Becton Dickinson and Co, Franklin Lakes, NJ, USA). Đầu hình tam giác (tương tự như lưỡi dao số 11) cho phép tách các dây xơ một cách trơn tru và triệt để. Các thao tác bao gồm tạo đường hầm song song với bề mặt da bằng chuyển động nhẹ nhàng như pít-tông để đưa kim xuyên qua các dải xơ nhằm giải phóng lớp biểu bì khỏi lớp hạ bì trên [26]. Quá trình này dẫn đến sự tích tụ máu dưới vùng tổn thương, ngăn cản lớp đáy sẹo bám dính ngay lập tức vào các lớp bề mặt. Máu tích tụ dưới vùng tổn thương và quá trình tổ chức tiếp theo của nó. (a)(b)"
-          },
-          {
-            "type": "image",
-            "file": "img_084.jpg",
-            "width": 807,
-            "height": 304,
-            "figureCode": "Hình tr.176",
-            "caption": "HÌNH 16.8 (a) Giai đoạn II (48 giờ). Sự vỡ qua phần dưới phễu bị suy yếu của nang lông gây ra áp xe quanh nang lông (viêm quanh nang lông mủ). (b) Hình ảnh lâm sàng của sẹo teo.",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Phương pháp này được cho là dẫn đến sự hình thành mô liên kết. Hầu hết các vết sẹo mụn teo đều cải thiện tốt sau một đến ba lần điều trị. Kỹ thuật này có thể dễ dàng kết hợp với phương pháp tái tạo bề mặt da, dẫn đến việc khắc phục khuyết điểm lâu dài. Kỹ thuật làm suy yếu sẹo đã được thực hiện như một phương pháp bổ trợ cho bọt biển hoặc collagen. cấy ghép, ghép da và tiêm mỡ vi mô [79]. Các rủi ro của phương pháp tách mô dưới da bao gồm chảy máu (hiếm gặp nếu được gây tê đúng cách và băng ép) và tăng sinh mô sợi quá mức dẫn đến hình thành nốt sần. Tình trạng hiếm gặp này có thể được cải thiện bằng cách tiêm steroid liều thấp vào tổn thương, nhưng thường tự khỏi mà không cần điều trị trong vòng 2-3 tháng. Vết bầm tím sau thủ thuật sẽ mờ dần trong vòng 1-2 tuần. Là một kỹ thuật đơn giản có vẻ mang lại hiệu quả lâu dài trong việc khắc phục các khuyết tật về đường viền, nó xứng đáng được coi là phương pháp điều trị hàng đầu cho nhiều vết sẹo teo vừa phải riêng lẻ [79]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Điều trị bệnh nhân có nhiều vết sẹo Phương pháp làm mới bề mặt nhạy cảm với kỹ thuật (Laser, Tần số vô tuyến, (Tẩy tế bào chết cường độ trung bình, plasma và mài mòn) Các dạng teo da trong nhóm này được cải thiện nhờ phương pháp tái tạo bề mặt bằng laser nếu phát hiện tình trạng teo da lan rộng. Laser CO2 là hệ thống laser đầu tiên được sử dụng để điều trị sẹo sau mụn, thường thay thế phương pháp mài da (màn hình chà nhám thạch cao/vữa [80] hoặc giấy nhám silicon carbide được làm ẩm và lột da bằng hóa chất mạnh). Những phương pháp cải tiến mới dựa trên các kỹ thuật cũ vẫn còn gặp phải vấn đề là thời gian hồi phục kéo dài và tỷ lệ biến chứng cao. Mặc dù các loại laser khác đã được bổ sung vào kho vũ khí, nhưng không chắc chắn liệu chúng có làm tăng hiệu quả đáng kể hay không [80,81]. Việc điều chỉnh laser erbium khiến nó hoạt động giống laser CO2 hơn với cấu hình an toàn được cho là tốt hơn. Một phương pháp phổ biến khác là kết hợp laser erbium và CO2 đồng thời hoặc tuần tự [81]. Tuy nhiên, những nhận định nêu trên về tỷ lệ mắc bệnh cao của các kỹ thuật làm phẳng bề mặt là không chính xác. gần như đúng với những tia laser mới hơn này [82]. Nỗi sợ hãi lớn nhất đối với những người thực hiện tái tạo bề mặt bằng laser là tỷ lệ mắc chứng giảm sắc tố. Việc sử dụng tế bào biểu bì hiến tặng được tiêu hóa bằng trypsin sau khi tái tạo bề mặt có thể giúp bảo vệ khỏi biến chứng này và thúc đẩy quá trình biểu mô hóa nhanh hơn. Trong nỗ lực tăng độ sâu thâm nhập và hướng tới việc co rút collagen và làm săn chắc da, bước sóng tần số vô tuyến (RF) đã được sử dụng rộng rãi [105]. Các thiết bị RF và RF vi kim phân đoạn tạo ra năng lượng điện làm nóng lớp hạ bì mà không tạo ra khói và ở nhiệt độ tương đối thấp [83]. Nguồn năng lượng đầu tiên trong lĩnh vực này là thiết bị RF đơn cực, ThermaCool (Thermage, Inc, Hayward, CA, USA), đã chứng minh sự cải thiện độ đàn hồi của da và sẹo mụn. Sự phát triển gần đây nhất là thiết bị Accent (Alma Lasers, Ltd, Caesarea, Israel), cung cấp các chế độ RF lưỡng cực và đơn cực mới [84]. Việc điều trị lão hóa da do ánh sáng thông qua trẻ hóa da không xâm lấn bao gồm việc sử dụng liệu pháp quang động [85,86]. Việc sử dụng các chất nhạy cảm ánh sáng tại chỗ, cụ thể là axit 5-5-aminolevulinic (ALA), trong thời gian ủ ngắn kết hợp với các nguồn laser và ánh sáng mới hơn đã được chứng minh là an toàn và hiệu quả. Nó có thể đóng vai trò trong sự phát triển collagen và do đó cải thiện sẹo teo. Phương pháp điều trị được mô tả trong nhóm nhẹ hơn cũng có thể mang lại lợi ích, đặc biệt là lăn kim y tế. kết hợp đồng thời với cắt bỏ dưới da và sau đó bằng laser không xâm lấn [87]. Teo mô nghiêm trọng (Sẹo mụn độ 4) Các khía cạnh lâm sàng Tình trạng này được biểu hiện bằng sẹo teo nghiêm trọng, dễ nhận thấy ở khoảng cách xã hội từ 50 cm trở lên và khó che giấu bằng trang điểm hoặc bóng mờ bình thường của râu cạo ở nam giới hoặc lông trên cơ thể nếu ở ngoài vùng mặt, và không thể khắc phục bằng cách kéo căng da bằng tay (Bảng 16.1; Hình 16.9 và 16.10). (a)(b)"
-          },
-          {
-            "type": "image",
-            "file": "img_085.jpg",
-            "width": 808,
-            "height": 302,
-            "figureCode": "Hình tr.178",
-            "caption": "HÌNH 16.9 (a) Đặc điểm lâm sàng và (b) đặc điểm mô học của sẹo phì đại.",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
-            "type": "image",
-            "file": "img_086.jpg",
-            "width": 808,
-            "height": 304,
-            "figureCode": "Hình tr.178",
-            "caption": "HÌNH 16.10 (a) Đặc điểm lâm sàng và (b) đặc điểm mô học của sẹo lồi.",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Vết sẹo do vật nhọn đâm vào Sẹo rỗ sâu là loại sẹo hẹp (<2 mm) và sần sùi, với các cạnh sắc nhọn vuông góc với da. Chúng là những chỗ lõm biểu mô có thể chạm đến lớp dưới da. Lỗ mở trên bề mặt thường rộng hơn phần phễu sâu hơn, nhưng không phải lúc nào cũng vậy, vì vết sẹo thu hẹp dần từ bề mặt đến đỉnh sâu nhất của nó. Teo cơ thể do đấm thủng Sẹo lõm dạng khoét lỗ hoặc sẹo lõm sâu hình hộp là những vết lõm (=0,5 mm) với các cạnh thẳng đứng, được phân định rõ ràng (1,5–4,0 mm). Các đường hầm được cấu tạo bởi hai hoặc nhiều mũi nhọn băng được nối với nhau bằng một đường biểu mô. Chúng phải được cắt bỏ nhưng cũng có thể được sửa chữa bằng cách ghép đục lỗ [88]. Sẹo loạn dưỡng Những loại sẹo này có thể có hình dạng bất thường hoặc hình sao với đáy màu trắng và teo. Chúng cũng có thể được biểu hiện bằng các khối xơ hóa với các đường dẫn đa nhánh chứa chất bã nhờn hoặc mủ. Teo rõ rệt Teo mô rõ rệt là một thiếu hụt thường thấy ở bệnh nhân bị mụn trứng cá, trong đó các nang lông và u nang bị phá vỡ giải phóng các chất trung gian gây viêm phá hủy mô mỡ trên khuôn mặt. U nang cũng là những tổn thương chiếm không gian, để lại một khoảng trống sau khi chúng biến mất mà các mô dưới da bị teo không thể lấp đầy."
-          },
-          {
-            "type": "paragraph",
-            "text": "Quá trình lão hóa làm trầm trọng thêm tình trạng teo mỡ này và làm tăng sự lõm ở vùng trước tai, thái dương, dưới gò má, và Mô quanh miệng trở nên dày lên và sẹo ở những vùng này trông càng nghiêm trọng hơn. Sự đối đãi Các vết sẹo đục lỗ lớn hơn (sẹo hộp sâu và sẹo đục lỗ lớn hơn) phải được cắt bỏ bằng các dụng cụ đục lỗ hình trụ [88], phải đủ lớn để bao phủ toàn bộ tổn thương và bằng kỹ thuật nâng hoặc kỹ thuật hình yến mạch. Chúng có thể được để lành tự nhiên hoặc được thay thế bằng các mảnh ghép toàn bộ độ dày từ vùng sau tai, lớn hơn 25%–50% so với khuyết tật (kỹ thuật ghép đục lỗ). Việc đóng trực tiếp các lỗ nhỏ này rất thường dẫn đến sẹo to và khó coi, trừ khi chúng được điều trị bằng phương pháp tiêm sâu trong da. Việc sử dụng axit trichloroacetic cục bộ ở nồng độ cao (60%–100%, kỹ thuật tái tạo hóa học sẹo da) [89], đặc biệt là trong điều trị các vết sẹo dạng mũi nhọn và dạng lỗ nhỏ hơn, luôn gặp khó khăn. Kỹ thuật này đòi hỏi nhiều phiên điều trị cho đến khi thấy trung tâm của vết sẹo phẳng ra, về cơ bản là tạo sẹo bên trong vết sẹo hình trụ, giúp nó trông đẹp mắt hơn về mặt thẩm mỹ. Sẹo loạn dưỡng được điều trị bằng cách cắt bỏ trực tiếp theo đường viền hình elip hoặc đường đứt đoạn, và đôi khi thậm chí cần phẫu thuật tạo hình “M”, “Z” hoặc “W” để điều trị cho họ [90]. Trong điều trị teo rõ rệt, mỡ là một vật liệu tăng thể tích sâu tuyệt vời vì nó rẻ và dễ kiếm. Kỹ thuật này cũng được gọi là lipolling, không gây ra hiện tượng đào thải hoặc phản ứng dị ứng. Mỡ có lẽ là một kỹ thuật tăng thể tích vĩnh viễn (hơn 50% lượng mỡ được cấy ghép sống sót), và nếu được cấy ghép đúng cách, nó sẽ tạo ra sự điều chỉnh chính xác, lâu dài và tự thân [91]. Việc kết hợp phương pháp tăng thể tích này với hầu hết các kỹ thuật bề mặt khác như tái tạo bề mặt hoặc cắt bỏ dưới da là rất hữu ích. Mỡ được tiêm qua một vết rạch nhỏ được tạo ra bằng kim có lỗ thông hơi (Nokor, Becton Dickinson), lưỡi dao 11-gauge hoặc dụng cụ tương tự. Để đạt được độ chính xác trong việc chỉnh sửa, phương pháp bóc tách hoặc cắt bỏ dưới da [92] được sử dụng để giải phóng mô sẹo khỏi các mối liên kết với các mô sâu hơn. Lượng mỡ còn lại luôn có thể được đông lạnh và có thể được sử dụng trong ít nhất 12 tháng sau khi thực hiện thủ thuật. Hầu hết bệnh nhân bị sẹo mụn đều được hưởng lợi từ các liệu trình bổ sung sau 3 tháng kể từ lần điều trị đầu tiên. Việc điều chỉnh quá mức không nên vượt quá 10%. Quá trình lão hóa làm trầm trọng thêm các vấn đề về sẹo mụn trên khuôn mặt và khiến bệnh nhân tìm đến phẫu thuật chỉnh sửa. Axit polylactic và axit hyaluronic có thể được sử dụng để làm đầy các vết sẹo mụn lõm sâu nếu không có sẵn mỡ tự thân. Bệnh phì đại nhẹ, vừa và nặng Các khía cạnh lâm sàng Tuy nhiên, ít phổ biến hơn, sẹo mụn có thể trở nên dày hơn (sẹo sẩn, sẹo cầu, sẹo phì đại hoặc sẹo lồi) thay vì teo lại. Một số đặc điểm cá nhân dường như làm tăng nguy cơ mắc loại sẹo mụn này ở bệnh nhân. Sẹo dạng sẩn Sẹo dạng sẩn có thể nhỏ, mềm, dạng sẩn nổi (độ 2 nhẹ) hoặc sẹo dạng sẩn rõ rệt hơn (độ 3 trung bình). Sẩn là những chỗ lồi mềm, giống như chứng teo da, thường thấy ở vùng thân và cằm. Sự đối đãi Hiện tại, chúng hầu như không thể điều trị được, nhưng nếu sẹo ở trên mặt, chúng có thể được điều trị bằng cách làm bay hơi bằng laser CO2 có kiểm soát hoặc đốt điện nhẹ từng nốt sần [93]. Cầu Sẹo cầu, một loại sẹo lồi khác, là một dải xơ trên vùng da khỏe mạnh (mức độ 4 nghiêm trọng). Loại sẹo này thường gặp ở mặt."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sự đối đãi Chúng được điều trị bằng phương pháp cắt bỏ tiếp tuyến. Sẹo phì đại và sẹo lồi Sẹo phì đại cũng là những vùng da dày lên, nhưng vẫn nằm trong phạm vi tổn thương mụn ban đầu, quá trình phát triển của sẹo diễn ra trong vài tháng rồi chậm lại trước khi thoái triển sau vài năm. Về mặt mô học, sẹo phì đại cho thấy nhiều nguyên bào sợi nhưng tương đối ít bó collagen, tuy nhiên có một số nguyên bào sợi cơ, và điều này có thể giải thích hiện tượng co rút sẹo (mức độ 4 nghiêm trọng). Sẹo lồi lan ra ngoài các góc của vết thương ban đầu. Chúng có sự khác biệt về kích thước và hoạt động của nguyên bào sợi, hoạt động của tế bào miễn dịch và sự mất cân bằng giữa sản xuất và phân hủy collagen dư thừa. Chúng thường xuất hiện ở cung hàm, vai và vùng xương ức và dễ tái phát (mức độ 4 nghiêm trọng) [93]. Sự đối đãi Phương pháp đắp gel silicon tại chỗ: Đắp gel silicon tại chỗ, đơn thuần hoặc kết hợp với steroid tiêm trong tổn thương, là những hình thức điều trị duy nhất dựa trên bằng chứng và được khuyến nghị để kiểm soát chất lượng sẹo. Ưu điểm và nhược điểm của cả hai đều đã được biết đến. Signorini và Clementoni [94] lần đầu tiên xác minh hiệu quả của một loại gel silicon tự khô, dễ thoa mới (Dermatix®, Valeant Pharmaceuticals, Milan, Ý) trong một thử nghiệm tiền cứu liên quan đến một nhóm 160 bệnh nhân. Xét đến kết quả hiệu quả thu được và sự tuân thủ tốt của bệnh nhân, các tác giả đã đánh giá phương pháp điều trị này là lựa chọn hàng đầu để ngăn ngừa sự phì đại của các vết sẹo mới (chẳng hạn như sẹo phì đại và sẹo lồi sau mụn trứng cá)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Liệu pháp gây độc tế bào trong tổn thương Việc sử dụng tiêm corticosteroid cho đến nay là phương pháp điều trị cốt lõi hiện có để quản lý tình trạng sản sinh mô quá mức trong sẹo. Hiện tại, phác đồ hiệu quả và an toàn nhất để điều trị mụn trứng cá phì đại và sẹo lồi dường như là sử dụng liệu pháp tiêm corticosteroid trong da (triamcinolone acetonide 10 hoặc 40 mg/mL hoặc betamethasone sodium phosphate và betamethasone acetate 5,7 mg/mL). Thông thường, tốt nhất nên bắt đầu với triamcinolone acetonide (10 mg/mL) hoặc betamethasone sodium phosphate và betamethasone acetate (5,7 mg/mL), dành triamcinolone acetonide (40 mg/mL) cho các trường hợp kháng thuốc [95]. Gần đây cũng có sự quan tâm đến việc sử dụng thuốc gây độc tế bào fluorouracil và bleomycin sulfate tiêm trực tiếp vào tổn thương để điều trị các tổn thương này. Fluorouracil thường được sử dụng ở nồng độ 50 mg/mL và được trộn theo tỷ lệ 80:20 với steroid tiêm trực tiếp vào tổn thương có nồng độ thấp. Tuy nhiên, nó cũng có thể được sử dụng riêng lẻ. Thông thường, khoảng 1 mL được sử dụng trong mỗi lần điều trị và thường chỉ cần 0,1–0,3 mL cho một vết sẹo riêng lẻ. Gần đây, cơ sở phân tử của hoạt động của fluorouracil đã được làm sáng tỏ. Fluorouracil dường như là một chất ức chế mạnh mẽ của tín hiệu protein yếu tố tăng trưởng chuyển đổi β/SMAD [96,97]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Laser mạch máu Alster và Williams lần đầu tiên báo cáo về việc điều trị sẹo lồi do phẫu thuật mở xương ức bằng laser xung nhuộm bơm đèn tro 585 nm với sự cải thiện về chiều cao sẹo, kết cấu da, chứng đỏ da và ngứa ở những vết sẹo được điều trị bằng laser [98]."
-          },
-          {
-            "type": "paragraph",
-            "text": "Các liệu pháp khác Rusciani et al. đã điều trị 135 bệnh nhân để đánh giá hiệu quả của liệu pháp lạnh trong điều trị sẹo lồi với kết quả tốt. Các tác dụng phụ chính được báo cáo là sẹo lõm teo và giảm sắc tố còn sót lại nhưng không có trường hợp tái phát nào xảy ra trong thời gian theo dõi [99]. Việc kết hợp liệu pháp lạnh với các phương pháp khác như phẫu thuật hoặc corticosteroid rất hữu ích. Các tác giả khác đã mô tả việc cắt bỏ bằng phẫu thuật và sử dụng bổ trợ ngay sau phẫu thuật bằng bức xạ ion hóa với tia X hoặc 1200 Gy trong ba hoặc bốn lần. Tuy nhiên, tỷ lệ tái phát cao và đề xuất sử dụng như một lựa chọn cuối cùng [100,101]. Verapamil tiêm nội tổn thương ở nồng độ 2,5 mg/ mL (thể tích tiêm 0,5–2 mL tùy thuộc vào kích thước của vết sẹo) hoặc imiquimod bôi tại chỗ đã được đề xuất như một phương pháp điều trị bổ trợ sau phẫu thuật cắt bỏ sẹo lồi [102,103]. Triển vọng: Những phát triển trong tương lai Trong thực tiễn lâm sàng, người ta thường quan sát thấy một số bệnh nhân bị mụn viêm có sẹo đáng kể, trong khi những người khác có mức độ nghiêm trọng tương tự lại có thể khỏi mà không để lại sẹo. Người ta biết rằng cả yếu tố miễn dịch dịch thể và miễn dịch tế bào đều liên quan đến mức độ nghiêm trọng của mụn trứng cá và kháng nguyên của vi khuẩn Propionibacterium acnes đóng vai trò trung tâm, đồng thời mức độ phản ứng này được phát hiện là khác nhau giữa các bệnh nhân. Holland et al. [104] đã kiểm tra điều này bằng cách đánh giá xem có sự khác biệt nào trong phản ứng miễn dịch qua trung gian tế bào ở các thời điểm khác nhau trong quá trình phát triển tổn thương inamed giữa quá trình giải quyết ở những bệnh nhân dễ bị và những bệnh nhân có cùng mức độ mụn trứng cá inamed nhưng không dễ bị sẹo. Ở những bệnh nhân không để lại sẹo, diễn biến theo thời gian điển hình của phản ứng quá mẫn muộn loại IV, với sự hình thành mạch máu đáng kể và sự huy động ưu tiên các đại thực bào và tế bào Langerhans có biểu hiện cao kháng nguyên bạch cầu người loại DR (HLA-DR), cho thấy sự loại bỏ kháng nguyên gây bệnh. Ngoài ra, những bệnh nhân này không quá mẫn cảm với kháng nguyên gây mụn trứng cá vì họ có tế bào T CD4+, với số lượng thậm chí còn ít hơn nữa là các tế bào T đặc hiệu hướng đến da. Do đó, kháng nguyên gây bệnh được loại bỏ hiệu quả và tình trạng viêm được giải quyết một cách thỏa đáng. Ở những bệnh nhân có tổn thương để lại sẹo, tình hình lại khác. Trong các tổn thương giai đoạn sớm, chúng có biểu hiện HLA-DR tế bào thấp và phản ứng viêm sớm không hiệu quả. Trong các tổn thương đang hồi phục, số lượng tế bào T CD4+ trong dịch thâm nhiễm và sự hình thành mạch máu vẫn cao, dẫn đến quá trình lành vết thương bất thường và hình thành sẹo bệnh lý ở những bệnh nhân này. Do đó, dựa trên tình trạng viêm khó hồi phục, hình thành sẹo là kết quả dễ xảy ra hơn, cho thấy cần thiết phải sử dụng thuốc chống viêm. Ngoài ra, quá trình hình thành mạch máu kéo dài có thể đóng vai trò quan trọng trong sự phát triển của sẹo teo sau mụn trứng cá. Để các mạch máu tạo đường đi và xâm nhập vào lớp dưới da cần có sự gia tăng metalloproteinase (MMP). MMP ma trận là một họ metallo endopeptidase kẽm (MMP 1F collagenase loại 1, MMP 2F collagenase loại 4 và MMP 3F stromelysin-1) có thể cùng nhau phân cắt tất cả các thành phần của ma trận ngoại bào và cho phép tăng sinh mạch máu [105]. Quá trình lành vết thương gây ra nhiều thay đổi về hàm lượng collagen của vết thương; cả loại collagen và vị trí của các sợi đều bị thay đổi khi mô sẹo phát triển. Các chất ức chế mô của MMP (TIMP) kiểm soát hoạt động của chúng vì nếu MMP hoạt động quá mức hoặc hoạt động trong thời gian dài hơn mức cần thiết để hỗ trợ quá trình hình thành mạch máu kéo dài, sự hòa tan của lớp nâng đỡ da hoặc sự phá vỡ cân bằng bình thường của quá trình sản xuất collagen có thể xảy ra. Vì vậy, nếu chúng ta can thiệp bằng các liệu pháp vật lý, việc nhắm mục tiêu vào tình trạng tân sinh mạch máu khó điều trị cũng có vẻ hợp lý, và cần lưu ý rằng laser mạch máu và các nguồn sáng có thể được xem xét như những lựa chọn điều trị khả thi. Các chất thường dùng như axit retinoic, imiquimod, calcipotriol, corticosteroid, fluorouracil liều thấp, diclofenac, tetracycline, axit hyaluronic, estrogen, chất chuyển hóa, genestein, heparin, cyclosporine A, steroid và chất ức chế COX2 đều được cho là có tác dụng chống tân sinh mạch máu. Nhiều tác nhân này có cả đặc tính chống viêm và chống hình thành mạch máu và có thể đáng được nghiên cứu để giúp ngăn ngừa sẹo mụn sớm [106]. Tóm tắt dành cho bác sĩ lâm sàng Mụn trứng cá thường dẫn đến tổn thương thứ phát dưới dạng sẹo. Ngay cả khi phòng ngừa và nỗ lực tốt, sẹo vẫn có thể xuất hiện. Mục đích của bài viết này là cung cấp cái nhìn tổng quan về nhiều lựa chọn điều trị, dù là bằng thuốc, phẫu thuật hay các thủ thuật khác. Điều quan trọng nữa là phải đảm bảo bệnh nhân có thể tuân thủ liệu pháp, và cần cung cấp hướng dẫn rõ ràng về điều trị, các tác dụng phụ có thể xảy ra và kỳ vọng thực tế trước khi bắt đầu điều trị."
-          },
-          {
-            "type": "paragraph",
-            "text": "1986;12:260–5. 89. Lee JB, Chung WG, Kwahck H, Lee KH. Điều trị tại chỗ sẹo mụn bằng axit trichloroacetic:"
-          },
-          {
-            "type": "paragraph",
-            "text": "Phương pháp tái tạo sẹo da bằng hóa chất. Phẫu thuật Da liễu. 2002;28:1017–21. 90. Kroep L, Emer JJ. Liệu pháp kết hợp điều trị sẹo mụn: Kinh nghiệm cá nhân và gợi ý lâm sàng."
-          },
-          {
-            "type": "paragraph",
-            "text": "27. 93. Ogawa R. Sẹo lồi và sẹo phì đại là kết quả của tình trạng viêm mãn tính ở lớp hạ bì lưới."
-          },
-          {
-            "type": "paragraph",
-            "text": "Roques C, Téot L. Việc sử dụng corticosteroid để điều trị sẹo lồi: Một bài đánh giá. Tạp chí quốc tế về vết thương chi dưới."
-          },
-          {
-            "type": "paragraph",
-            "text": "Mol Pharmacol. 2003;64:707–13. 98. Alster TS, Williams CM. Điều trị sẹo lồi sau phẫu thuật mở xương ức bằng xung ánh sáng bơm bằng đèn tro 585 nm."
-          },
-          {
-            "type": "paragraph",
-            "text": "Giả thuyết Y học. 2016;96:51–60."
-          },
-          {
-            "type": "paragraph",
-            "text": "Laser 1320 nm, 96 Laser 1450 nm, 96 Laser phân đoạn không bào mòn 1540 nm, 96–97 Laser phân đoạn không bào mòn 1550 nm, 96–97 A Laser phân đoạn mài mòn, 147–149 Laser phân đoạn bóc tách 2940, 97 Laser phân đoạn bóc tách 10600, 97 Laser tái tạo bề mặt da bằng phương pháp bào mòn, 132 ACD, xem Axit citrat dextrose Axit citrat dextrose (ACD), 80 Mụn trứng cá, 54 Mụn trứng cá bùng phát, 16 Sẹo mụn, bệnh nhân gốc Phi và, 137 dịch tễ học của, 137–139 tiền sử của, 139 sẹo phì đại và teo, 143–149 mụn trứng cá dạng nang, 149– 150 tăng sắc tố sau viêm, 139– 142 Sẹo mụn, 29, 94, 119 sự xuất hiện của, 11 và bệnh nhân châu Á, 124–134 sẹo lõm hình hộp, 1, 12 phân loại, 90 phân loại lâm sàng, 1–4, 30 điều trị kết hợp cho, 90–91 mài da cho, 44 sự hình thành, 11–12 Sẹo toàn cầu định tính của Goodman và Baron Hệ thống chấm điểm cho, 2, 3 Sẹo phì đại, 2 sẹo rỗ, 1, 12 viêm nhiễm, 9– 10 miễn dịch bẩm sinh, 10–11 đánh giá bằng dụng cụ, 4–8 Phân loại hình thái của Kadunc và de Almeida về sẹo lồi, 2 sẹo lồi, 2 tế bào sừng trong, 10 sinh lý bệnh của, 9–12 và bệnh nhân gốc Phi, 137–150 sẹo lõm, 2, 12 điểm mức độ nghiêm trọng, 4 sẹo nông, 1 đường rò xoang, 2 châm kim da trong, 67–73 thuốc bôi ngoài da để phòng ngừa, 14–16 điều trị, 15–16 Mụn trứng cá, 124–125, 155 Adapalene/benzoyl peroxide, dùng cho sẹo mụn, 16 Mô mỡ, 64 AHA, xem Axit alpha-hydroxy Aleosin, 142 Lô hội, 142 Axit alpha-hydroxy (AHAs), 20–21 Hiệp hội Phẫu thuật Thẩm mỹ Hoa Kỳ (ASPS), 29 Arbutin, 142 ASPS, xem Hiệp hội Phẫu thuật Thẩm mỹ Hoa Kỳ. Sẹo teo, 5, 7–8, 30, 130, 143 lột da hóa học cho, 146 CROSS cho, 145 kim tiêm dưới da cho, 147 kim tiêm vi điểm cho, 147 laser phân đoạn không xâm lấn và xâm lấn cho, 147–149 cắt bỏ bằng dụng cụ bấm lỗ cho, 145–146 ghép và nâng da bằng dụng cụ bấm lỗ cho, 146 cắt bỏ dưới da cho, 146 Kích hoạt gel tiểu cầu tự thân, phương pháp lớp tế bào bạch cầu 81 , làm giàu tế bào 80 , thu thập vào ống nghiệm 81, chuẩn bị 80 Bộ dụng cụ PRP, 81 Phương pháp PRP cho, 80 Axit azelaic, 142 B Bellall, 57 Belotero, 55 Benzoyl peroxide, 14 Chất làm đầy collagen có nguồn gốc từ bò, 58 Vết sẹo trên toa xe lửa, 1, 5, 6, 12 Cầu, 168–169 Ánh sáng băng thông rộng, 94–95 Phương pháp lớp tế bào bạch cầu, 80 C CaHA, xem Canxi hydroxylapatite Canxi hydroxylapatite (CaHA), 60 Che khuyết điểm, xem Mỹ phẩm che phủ hiệu chỉnh (CCC) Axit carbolic, 30 CCC, xem Điều chỉnh lớp phủ mỹ phẩm Lột da hóa học, 29–30, 142, 146 hóa học cơ bản của, 30–31 biến chứng của, 35–36 triển vọng và phát triển trong tương lai, 36–38 cho sẹo sau mụn, 30 kỹ thuật lột da kết hợp, 32–33 lột da sâu, 33–34 lột da trung bình, 31–32 lột da TCA so với lột da phenol, 34 Tái tạo da bằng hóa chất. (THẬP GIÁ), 145 Laser CO2 , 90, 91 Collagen, 58 Các liệu trình lột da kết hợp, 32–33 Trang điểm che khuyết điểm (CCC), 119–124 Cosmoderm, 58 Cosmoplast, 58 CROSS, xem Tái tạo hóa học các vết sẹo da Dầu Croton, 30, 31 Liệu pháp lạnh, 169 Cytokine, 10 D Đầu đốt DEEP FX, 90 Lột da sâu, 33–34 Mài da, 41, 113 cho sẹo mụn, 44 biến chứng của, 46–47 thiết bị và kỹ thuật, 45–46 tiền sử, 41–43 chỉ định của, 43–44 sinh lý bệnh của, 43 lựa chọn bệnh nhân, 44–45 những cân nhắc sau phẫu thuật, 46 những cân nhắc trước phẫu thuật, 44–45 kết quả, 47 Bệnh ngoài da, 54, 130, 131, 147 Kỹ thuật ghép da, 100 ưu điểm, 105 khả năng kết hợp, 106 biến chứng, 106 nhược điểm, 105 lịch sử , 105 chỉ định, 105 xử lý biến chứng, 108 lời khuyên thực tiễn cho bác sĩ lâm sàng, 106 cấu trúc và chức năng, 105 quy trình kỹ thuật, 106–108 Truyền dịch qua da, 50 Dermaroller, 147 Chà nhám da, xem thêm phần Chà nhám da thủ công. Sẹo loạn dưỡng, 167 E Các vết ban đỏ, 159 Kỹ thuật cắt bỏ, nâng mô bằng đục lỗ và ghép mô bằng đục lỗ, 100 ưu điểm, 109 khả năng kết hợp, 110 biến chứng, 109 nhược điểm, 109 lịch sử, 108 chỉ định, 108– 109 xử lý biến chứng, 113 lời khuyên thực tiễn cho bác sĩ lâm sàng, 110 quy trình kỹ thuật, 110–113 F Thang đo FACE-Q, 91 Cấy ghép mỡ, 114 Laser nhuộm xung đèn flash (FPDL), 94 FPDL, xem Flash lamp-pulsed dye laser Laser bóc tách từng phần, 91–92 Laser phân đoạn không xâm lấn, 91–92 Liệu pháp quang nhiệt phân đoạn trong điều trị sẹo mụn, 89, 132–133 89–90 tái tạo bề mặt bằng phương pháp bào mòn, 90 phân loại sẹo mụn, 90 phương pháp điều trị kết hợp, 90–91 laser bào mòn phân đoạn so với laser không bào mòn phân đoạn, 91–92 laser không bào mòn phân đoạn, 91 Thiết bị tần số vô tuyến phân đoạn, 133–134 G Phân loại sẹo mụn toàn cầu, 159 Axit glycolic, 14, 20–21, 24, 25 cho sẹo mụn, 15 axit retinoic và, 15–16 Sẹo toàn cầu định tính của Goodman và Baron Hệ thống chấm điểm, 2, 3 Sẹo mụn trứng cá độ 1, 156, 159–162 Sẹo mụn trứng cá độ 2, 157, 162–165 Sẹo mụn độ 3, 165–166 Sẹo mụn trứng cá độ 4, 160, 166–168 Mức độ sẹo sau mụn, 158 H HA, xem Axit Hyaluronic Axit hyaluronic (HA), 58–59, 74 ưu điểm, 76 sau điều trị, 75 kết quả lâm sàng, 76 biến chứng, 76–77 chống chỉ định, 76 nhược điểm, 76 chức năng, 74–75 chỉ định, 75 phương thức cấy ghép, 75 Hydroquinone, 142 Các vết đốm tăng sắc tố, khía cạnh lâm sàng của, 159 trên da người thuộc các chủng tộc khác nhau, 160–161 điều trị, 160 Sẹo phì đại, 143 tiêm 5- fluorouracil nội tổn thương kết hợp với steroid, 144 laser nhuộm xung, 145 băng silicon, 144–145 steroid bôi tại chỗ và tiêm nội tổn thương, 144 Sẹo phì đại, 2, 5, 7, 30, 130, 169 Các đốm giảm sắc tố, 161–162 I Vết sẹo do dùi đâm, 1, 5, 12, 167 Viêm trong sẹo mụn, 9–10 khả năng miễn dịch bẩm sinh và 10–11 Cytokine gây viêm IL-2, 10 Miễn dịch bẩm sinh, trong sẹo mụn, 10–11 Liệu pháp gây độc tế bào tại chỗ tổn thương, 169 Steroid tiêm nội tổn thương, 144 J Giải pháp của Jessner (JS), 22–23, 24, 26 JS, xem giải pháp của Jessner Juvederm Ultra XC, 56 Juvederm Volbella XC, 56 Juvederm Vollure XC, 56 Juvederm Voluma XC, 56 K Phân loại hình thái sẹo mụn của Kadunc và de Almeida, 2 Sẹo lồi, 2, 5, 7, 130, 157, 169 Axit Kojic, 142 L Laser và các thiết bị dựa trên năng lượng, 132 Chiết xuất cam thảo, 142 LLLT, xem Liệu pháp ánh sáng cường độ thấp Laser xung dài (LP) 1064 nm, 95–96 Liệu pháp ánh sáng cường độ thấp (LLLT), 114 M Sẹo hoàng điểm, 30 Tẩy tế bào chết da bằng tay, 45 Teo rõ rệt, 167–168 Các metalloproteinase ma trận (MMP), 10, 11 Tái tạo bề mặt da bằng cơ học, 41 Lột da ở độ sâu trung bình, 31–32 Mequinol, 142 Tẩy da chết vi điểm, 41, 163 bối cảnh, 47 thiết bị, 49–50 sinh lý bệnh của, 48 lựa chọn bệnh nhân, 48–49 những cân nhắc trước phẫu thuật, 48–49 kết quả, 50–51 kỹ thuật, 50 Liệu pháp lăn kim, 147 Điều trị bằng kim siêu nhỏ kết hợp với sóng tần số vô tuyến, 97 vùng xử lý vi mô (MTZ), 148 MMPs, xem Matrix metalloproteinases Phương pháp điều trị đơn lẻ, đối với sẹo mụn, 98 Phương pháp mài da bằng máy, 45 MTZ, xem các vùng điều trị vi mô N Mụn trứng cá dạng nốt nang, 149–150 Kim Nokor, 104 Laser phân đoạn không xâm lấn, 147–149 Laser không xâm lấn, 91, 132, 164–165 P PA, xem Axit Pyruvic Sẹo dạng sẩn, 168 PCI, xem Gây cảm ứng collagen qua da PDL, xem thêm: Laser nhuộm xung Chỉ PDO, 84 Kích thích collagen qua da (PCI), 34, 67, 68 Phenol, 30 Liệu pháp quang khí nén, 95 Laser xung picosecond 755 và 1064 nm, 96 PIE, xem thêm chứng ban đỏ sau viêm. PIH, xem Tăng sắc tố sau viêm Pityrosporum ovale, 142 Huyết tương giàu tiểu cầu (PRP), 77– 78 ưu điểm của, 79 gel tiểu cầu tự thân, 80–81 theo dõi lâm sàng, 83 kết quả lâm sàng, 83 ứng dụng lâm sàng của, 81–82 chống chỉ định của , 79 các yếu tố tăng trưởng trong, 78–79 tiền sử của, 78 chỉ định của, 79 bộ dụng cụ, 81 sinh lý bệnh của, 78–79 chuẩn bị, 82 kim châm da và, 82 công nghệ, 82–83 PLLA, xem Axit Poly-L-lactic PMMA, xem Polymethylmethacrylate Axit poly-L-lactic (PLLA), 60–63 Polymethylmethacrylate (PMMA), 63–64 Sẹo mụn đa dạng, 97 Ban đỏ sau viêm (PIE), 128, 130 Tăng sắc tố sau viêm (PIH), 23, 125, 128, 130, 132, 133, 139–142 lột da hóa học, 142 đặc điểm lâm sàng của, 140 thuốc bôi ngoài da dùng cho, 141–142 điều trị, 140–142 Lụa Prevelle, 55 Propionibacterium acnes, 9, 94, 156 PRP, viết tắt của Platelet-rich plasma (huyết tương giàu tiểu cầu). Laser nhuộm xung (PDL), 145 Sẹo teo hình lỗ, 167 Cắt bỏ bằng dụng cụ bấm lỗ, 145–146 Ghép đục lỗ và nâng cao, 146 Axit pyruvic (PA), 18, 21–22, 24, 25 Q Laser xung Q 1064 nm, 96 Tăm bông, 31 R Radiesse-Microspher, 56 Sợi chỉ tự tiêu, trong điều trị sẹo mụn, 83– 84 ưu điểm, 86 phản ứng phụ và cách xử lý biến chứng, 87 Chỉ tự tiêu trong điều trị sẹo mụn (Tiếp theo) sau điều trị, 86–87 chống chỉ định, 85–86 nhược điểm, 86 chỉ định, 84 với l- lactide-ε- caprolactone, 85 Chỉ PDO, 84 lần điều trị sau phẫu thuật, 86 kết quả, 86 công nghệ, 84, 85 Resorcinol, 22 Restylane, 55 Restylane Defyne, 56 Restylane L, 55 Restylane lyft-L, 55 Restylane Refyne, 55 Restylane lụa, 55 Retinaldehyde, dùng để trị sẹo mụn, 15 Axit retinoic trị sẹo mụn, 15–16 axit glycolic và, 15–16 Retinoid, 141–142 Những vết sẹo lăn, 2, 5, 6, 12 S SA, xem Axit salicylic Axit salicylic (SA), 18, 22, 24, 26 Sẹo ở người châu Á, 125–128 xử lý, 128– 134 Sẹo, 1; xem thêm Sẹo đặc hiệu teo, 30, 130 hình hộp, 1, 5, 6, 12 hình thành, 11– 12 phì đại, 2, 5, 7, 30, 130 hình mũi nhọn, 1, 5, 12 sẹo lồi, 2, 5, 7, 130 hình đốm, 30 hình lượn sóng, 2, 5, 6, 12 nông, 1 SCP, xem thêm phần lột da hóa học bề mặt. Sculptra Aesthetic, 57 Sẹo nông, 1 Silicone, 64 Băng gạc silicon, 144–145 Silicon 1000, 57, 64 Đường xoang, 2 Phương pháp lăn kim điều trị sẹo mụn, 67–73, 163–164 tác dụng phụ của, 72 kết quả lâm sàng, 70–72 chống chỉ định, 72 ngày điều trị, 69–70 tiền sử bệnh, 67 sinh lý bệnh của, 68 huyết tương giàu tiểu cầu và, 82 chăm sóc sau điều trị, 70 giai đoạn chuẩn bị của, 68 tác dụng phụ, biến chứng và cách xử lý, 72–73 Thuốc steroid, 144 Kỹ thuật cắt bỏ mô dưới niêm mạc, 100, 146 ưu điểm của, 102 khả năng kết hợp, 102 biến chứng của, 102 nhược điểm của, 102 lịch sử, 101 chỉ định, 102 xử lý biến chứng, 105 lời khuyên thực tiễn cho bác sĩ lâm sàng, 102 cấu trúc và chức năng, 101 quy trình kỹ thuật của, 102–105 Tẩy da chết hóa học bề mặt (SCP), 18 ưu điểm, 19 chất tẩy, 20–23 cách sử dụng, 25– 26 biến chứng, 27 nồng độ, chất tẩy và công thức, lựa chọn, 24 chống chỉ định, 19 nhược điểm, 19 tiền sử bệnh, 18 sự đồng ý có hiểu biết, 23–24 tiền sử bệnh trước khi thực hiện, 23 tài liệu hình ảnh và, 24 chăm sóc sau khi tẩy da chết, 26– 27 chuẩn bị/tiền xử lý, 23 quy trình, 23–27 tác dụng phụ, 27 khay, 25 phác đồ điều trị, 23 Điều trị sẹo phẫu thuật, 100–101 các phương thức bổ sung, 113–114 chống chỉ định đối với, 101 kỹ thuật ghép da, 100, 105–108 kỹ thuật cắt bỏ và bấm lỗ, 100, 108–113 sơ đồ quy trình, 115 những phát triển trong tương lai, 113–114 đặc điểm bệnh nhân và, 101 kỹ thuật cắt bỏ dưới da, 100, 101– 105 T TCA, xem Axit tricloroaxetic TGF, xem Yếu tố tăng trưởng chuyển đổi TIMPs, xem thêm các chất ức chế metalloproteinase ma trận trong mô. Các chất ức chế mô của metalloproteinase ma trận (TIMPs), 10, 14 TLR4, xem thụ thể giống Toll 4 Thụ thể giống Toll 4 (TLR4), 10, 11 Tấm gel silicon dùng ngoài da, 169 Các laser bóc tách truyền thống 2940 và 10600 nm, 98 Yếu tố tăng trưởng chuyển đổi (TGF), 94 Thuật toán điều trị sẹo mụn, 154–155; xem thêm Điều trị lan tỏa sẹo mụn , 155 những phát triển trong tương lai, 170 sẹo mụn độ 1, 156, 159– 162 sẹo mụn độ 2, 157, 162–165 sẹo mụn độ 3, 165–166 Sẹo mụn trứng cá độ 4, 160, 166 –168 tiền sử bệnh, 155 bệnh phì đại, 168 –169 sinh lý bệnh, cấu trúc, chức năng và sự phát triển của bệnh, 156 –158 điều trị, 158 –159 Axit tricloroaxetic (TCA), 18, 20, 24, 25, 30 –32 V Laser mạch máu, 169 Z Zyderm, 58"
-          },
-          {
-            "type": "image",
-            "file": "img_087.jpg",
-            "width": 716,
-            "height": 1130,
-            "figureCode": "Hình tr.191",
-            "caption": "Hình minh họa trang 191 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
-            "chapter": "10",
-            "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+            "type": "callout",
+            "style": "info",
+            "text": "Một số thủ thuật như Cắt đáy sẹo có thể kết hợp an toàn ngay trong cùng buổi với Lăn kim hoặc Laser phân đoạn mật độ nhẹ để rút ngắn tổng thời gian điều trị cho bệnh nhân."
           }
         ]
       }

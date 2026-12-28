@@ -4,782 +4,296 @@
     "width": 176,
     "height": 179,
     "chapter": "1",
-    "figureCode": "Hình tr.11",
-    "caption": "Hình minh họa trang 11 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 1.1",
+    "caption": "Các hình thái sẹo mụn lõm và sẹo phì đại thường gặp trên lâm sàng.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_002.jpg",
     "width": 608,
     "height": 442,
-    "chapter": "2",
-    "figureCode": "Hình tr.16",
-    "caption": "HÌNH 1.1 Sẹo do vật nhọn đâm: (a,b) hình ảnh lâm sàng và (c) hình ảnh siêu âm; (d) mặt cắt ngang.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_003.jpg",
-    "width": 608,
-    "height": 458,
-    "chapter": "2",
-    "figureCode": "Hình tr.17",
-    "caption": "HÌNH 1.2 Sẹo Boxcar: (a,b) hình ảnh lâm sàng và (c) hình ảnh siêu âm; (d) mặt cắt ngang.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_004.jpg",
-    "width": 608,
-    "height": 472,
-    "chapter": "2",
-    "figureCode": "Hình tr.17",
-    "caption": "HÌNH 1.3 Sẹo lượn sóng: (a,b) hình ảnh lâm sàng và (c) hình ảnh siêu âm; (d) mặt cắt ngang.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_005.jpg",
-    "width": 708,
-    "height": 308,
-    "chapter": "2",
-    "figureCode": "Hình tr.18",
-    "caption": "HÌNH 1.4 Sẹo phì đại: (a) hình ảnh lâm sàng và (b) hình ảnh siêu âm.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_006.jpg",
-    "width": 708,
-    "height": 311,
-    "chapter": "2",
-    "figureCode": "Hình tr.18",
-    "caption": "HÌNH 1.5 Sẹo lồi: (a) hình ảnh lâm sàng và (b) hình ảnh siêu âm.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_007.jpg",
-    "width": 808,
-    "height": 382,
-    "chapter": "2",
-    "figureCode": "Hình tr.18",
-    "caption": "HÌNH 1.6 (a) Hình ảnh ba chiều của một vùng trên khuôn mặt có nhiều vết sẹo teo. (b) Vùng tương tự sau khi xử lý kỹ thuật số cho thấy các vùng màu tương ứng với độ sâu khác nhau của sẹo từ đỏ (nông) đến xanh lam (sâu).",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_008.jpg",
-    "width": 364,
-    "height": 293,
-    "chapter": "2",
-    "figureCode": "Hình tr.30",
-    "caption": "HÌNH 4.1 Bệnh nhân có nhiều loại sẹo: sẹo co rút, sẹo rỗ và sẹo lõm hình hộp.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "chapter": "1",
+    "figureCode": "Hình 1.2",
+    "caption": "Sơ đồ phân biệt ba loại sẹo lõm: Icepick, Boxcar và Rolling.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_009.jpg",
     "width": 658,
     "height": 275,
     "chapter": "2",
-    "figureCode": "Hình tr.31",
-    "caption": "HÌNH 4.2 Sẹo Boxcar (a) sau lần điều trị đầu tiên và (b) sau lần điều trị thứ ba với phương pháp lột da bằng axit trichloroacetic 25%.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 2.1",
+    "caption": "Cải thiện bề mặt da và giảm hồng ban sau mụn nhờ phác đồ bôi duy trì retinoid.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_010.jpg",
     "width": 830,
     "height": 232,
     "chapter": "2",
-    "figureCode": "Hình tr.32",
-    "caption": "HÌNH 4.3 Lớp sương trắng sau khi sử dụng dung dịch lột da axit trichloroacetic (a,b) 25% và (c) 30%.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_011.jpg",
-    "width": 612,
-    "height": 274,
-    "chapter": "2",
-    "figureCode": "Hình tr.33",
-    "caption": "HÌNH 4.5 Mụn trứng cá đang hoạt động (a) trước và (b) sau bốn lần điều trị bằng phương pháp lột da với axit salicylic 25%.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_012.jpg",
-    "width": 828,
-    "height": 227,
-    "chapter": "2",
-    "figureCode": "Hình tr.35",
-    "caption": "HÌNH 4.6 Bệnh nhân bị mụn trứng cá hoạt động với sẹo dạng đốm (a) trước, (b) trong quá trình điều trị và (c) sau 4 lần điều trị lột da bằng axit pyruvic. Sự hiện diện của ban đỏ đồng nhất cho thấy cần phải trung hòa bằng dung dịch natri bicarbonat 10% (xem b).",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_013.jpg",
-    "width": 612,
-    "height": 249,
-    "chapter": "3",
-    "figureCode": "Hình tr.37",
-    "caption": "HÌNH 4.8 Mụn trứng cá đang hoạt động với sẹo lõm (a) trước và (b) sau ba lần điều trị bằng axit salicylic 25% và ba lần điều trị bằng axit trichloroacetic 25%.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_014.jpg",
-    "width": 662,
-    "height": 213,
-    "chapter": "3",
-    "figureCode": "Hình tr.37",
-    "caption": "HÌNH 4.9 (a,b) Mụn trứng cá đang hoạt động sau khi kết hợp lột da bằng dung dịch Jessner và axit trichloroacetic 25%.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_015.jpg",
-    "width": 408,
-    "height": 307,
-    "chapter": "3",
-    "figureCode": "Hình tr.43",
-    "caption": "HÌNH 5.2 Lớp phủ mờ cấp độ II đạt được trong quá trình bóc vỏ 35%.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_016.jpg",
-    "width": 408,
-    "height": 302,
-    "chapter": "3",
-    "figureCode": "Hình tr.44",
-    "caption": "HÌNH 5.3 Việc bôi dung dịch phenol tạo ra màu trắng ngà đến trắng xám trên da.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 2.2",
+    "caption": "Ứng dụng thuốc bôi đặc hiệu kiểm soát tăng sắc tố và sẹo phì đại sau mụn.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_017.jpg",
     "width": 708,
     "height": 260,
     "chapter": "3",
-    "figureCode": "Hình tr.45",
-    "caption": "HÌNH 5.4 (a) Tipolisher là thiết bị phẫu thuật vô trùng được thiết kế ban đầu để làm sạch đầu dao đốt điện trong quá trình phẫu thuật. (b) Tipolisher được gắn vào một ống tiêm tiêu chuẩn 10 ml để thực hiện mài mòn da.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 3.1",
+    "caption": "Kết quả cải thiện sẹo nông và bề mặt da sau liệu trình lột da hóa học.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_018.jpg",
     "width": 408,
     "height": 310,
     "chapter": "3",
-    "figureCode": "Hình tr.45",
-    "caption": "HÌNH 5.5 Quan sát thấy hiện tượng chảy máu sau khi mài da bằng Tipolisher.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_019.jpg",
-    "width": 508,
-    "height": 380,
-    "chapter": "3",
-    "figureCode": "Hình tr.46",
-    "caption": "HÌNH 5.6 Khuôn mặt được che phủ bằng mặt nạ băng dính không thấm nước trong 24 giờ.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_020.jpg",
-    "width": 358,
-    "height": 464,
-    "chapter": "3",
-    "figureCode": "Hình tr.47",
-    "caption": "HÌNH 5.7 Khuôn mặt được phủ bột sát trùng bismuth subgallate trong 7 ngày.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_021.jpg",
-    "width": 558,
-    "height": 402,
-    "chapter": "3",
-    "figureCode": "Hình tr.48",
-    "caption": "HÌNH 5.8 Một phụ nữ 32 tuổi: (a) trước và (b) 4 tuần sau khi thực hiện lột da sâu (phương pháp Exoderm) kết hợp với mài da cơ học.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_022.jpg",
-    "width": 558,
-    "height": 428,
-    "chapter": "3",
-    "figureCode": "Hình tr.48",
-    "caption": "HÌNH 5.9 Một phụ nữ 56 tuổi có làn da trắng: (a) trước và (b) 2 tuần sau khi thực hiện liệu trình lột da sâu kết hợp mài da.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_023.jpg",
-    "width": 558,
-    "height": 405,
-    "chapter": "3",
-    "figureCode": "Hình tr.49",
-    "caption": "HÌNH 5.10 Một phụ nữ 62 tuổi thuộc nhóm Fitzpatrick 4: (a) trước và (b) 4 tuần sau khi thực hiện lột da sâu kết hợp với mài da.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_024.jpg",
-    "width": 606,
-    "height": 316,
-    "chapter": "3",
-    "figureCode": "Hình tr.53",
-    "caption": "HÌNH 6.1 Các đầu mài da thường dùng. Từ trái sang phải: bàn chải dây, mũi mài kim cương, mũi mài kim cương hình nón. (Từ Harmon CB, Thiele JJ. Trong: Sẹo mụn. Tosti A, De Padova MP, Beer K, eds. London: Informa, 2009, với sự cho phép [44].) cải thiện vẻ ngoài ",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 3.2",
+    "caption": "Kỹ thuật chấm TCA CROSS nồng độ cao vào đáy sẹo Icepick gây hiện tượng phủ sương khu trú.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_025.jpg",
     "width": 632,
     "height": 476,
-    "chapter": "3",
-    "figureCode": "Hình tr.53",
-    "caption": "HÌNH 6.2 Minh họa kỹ thuật mài da bằng bàn chải sắt. Dụng cụ được di chuyển theo các đường vuông góc với hướng quay của bàn chải sắt. Hình chèn phía trên bên phải: bàn chải sắt quay ngược chiều kim đồng hồ để có phương pháp mạnh mẽ hơn, và bàn chải sắt quay th",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "chapter": "4",
+    "figureCode": "Hình 4.1",
+    "caption": "Thiết bị mài da vi điểm đầu kim cương tác động nông trên lớp thượng bì.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_026.jpg",
     "width": 558,
     "height": 874,
-    "chapter": "3",
-    "figureCode": "Hình tr.55",
-    "caption": "HÌNH 6.3 Mài da trị sẹo mụn (a–e). Sẹo mụn nặng ở một người đàn ông Mỹ gốc Phi trước khi mài da (a), ngay sau khi mài da (b) và 4 tuần sau khi mài da (c). Sẹo mụn mức độ trung bình đến nặng ở một phụ nữ da trắng trước khi mài da (d) và 12 tuần sau khi mài da (",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_027.jpg",
-    "width": 556,
-    "height": 355,
-    "chapter": "3",
-    "figureCode": "Hình tr.60",
-    "caption": "HÌNH 6.4 Kết quả điều trị mài da vi điểm kết hợp truyền dung dịch. Sự cải thiện về tình trạng mụn và sẹo mụn sau nhiều lần điều trị bằng phương pháp mài da vi điểm và truyền dung dịch Dermalinfusion sử dụng thiết bị SilkPeel. (Ảnh do Envy Medical cung cấp.)",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_028.jpg",
-    "width": 558,
-    "height": 298,
-    "chapter": "3",
-    "figureCode": "Hình tr.60",
-    "caption": "HÌNH 6.5 Kết quả điều trị mài da vi điểm kết hợp truyền dung dịch. Sự cải thiện về tình trạng mụn và sẹo mụn sau nhiều lần điều trị bằng phương pháp mài da vi điểm và truyền dung dịch Dermalinfusion sử dụng thiết bị SilkPeel. (Ảnh do Envy Medical cung cấp.)",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_029.jpg",
-    "width": 558,
-    "height": 291,
-    "chapter": "3",
-    "figureCode": "Hình tr.62",
-    "caption": "HÌNH 6.6 Kết quả điều trị mài da vi điểm kết hợp truyền dung dịch. Cải thiện tình trạng sẹo mụn và tăng sắc tố sau viêm sau nhiều lần điều trị bằng phương pháp mài da vi điểm và truyền dung dịch Dermalinfusion sử dụng thiết bị SilkPeel. (Ảnh do Envy Medical cu",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_030.jpg",
-    "width": 640,
-    "height": 492,
-    "chapter": "5",
-    "figureCode": "Hình tr.70",
-    "caption": "HÌNH 7.1 (a) Hình ảnh bên trái và (b) hình ảnh bên phải của bệnh nhân trước (trên) và sau (dưới) khi kết hợp liệu pháp carbon dioxide phân đoạn với Belotero để cải thiện sẹo lõm hình hộp. (Ảnh do Sabrina Fabi cung cấp).",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_031.jpg",
-    "width": 646,
-    "height": 272,
-    "chapter": "5",
-    "figureCode": "Hình tr.70",
-    "caption": "HÌNH 7.2 (a) Trước và (b) sau khi điều trị bằng chất làm đầy gốc HA. (Ảnh do Gabriella Fabbrocini cung cấp).",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_032.jpg",
-    "width": 608,
-    "height": 282,
-    "chapter": "5",
-    "figureCode": "Hình tr.72",
-    "caption": "HÌNH 7.3 Sẹo mụn (a) trước và (b) sau khi điều trị bằng Sculptra. (Từ Lowe NJ. J Eur Acad Dermatol Venereol.) Tháng 5 năm 2006;20 (Phụ lục 1):2–6, với sự cho phép [17].)",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "chapter": "4",
+    "figureCode": "Hình 4.2",
+    "caption": "Độ sâu mài da lâm sàng với dấu hiệu rỉ máu mao mạch nhú bì đồng đều.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_033.jpg",
     "width": 608,
     "height": 246,
     "chapter": "5",
-    "figureCode": "Hình tr.72",
-    "caption": "HÌNH 7.4 Sẹo teo (a) trước và (b) sau khi điều trị bằng Sculptra. (Từ Lowe NJ. J Eur Acad Dermatol Venereol. 2006 tháng 5; 20(Suppl 1):2–6, với sự cho phép [17].)",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 5.1",
+    "caption": "Tiêm chất làm đầy HA nâng đỡ vùng sẹo lõm mất thể tích sau mụn.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_034.jpg",
     "width": 820,
     "height": 362,
     "chapter": "5",
-    "figureCode": "Hình tr.73",
-    "caption": "HÌNH 7.5 (a) Hình bên trái, (b) hình bên phải và (c) hình trung tâm của bệnh nhân trước (trên) và sau (dưới) khi sử dụng hai lọ PLLA và một tia CO2/vbeam phân đoạn để điều trị sẹo. (Ảnh do Sabrina Fabi cung cấp).",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_035.jpg",
-    "width": 508,
-    "height": 466,
-    "chapter": "5",
-    "figureCode": "Hình tr.74",
-    "caption": "Hình minh họa trang 74 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_036.jpg",
-    "width": 808,
-    "height": 545,
-    "chapter": "5",
-    "figureCode": "Hình tr.80",
-    "caption": "HÌNH 8.1 Quy trình lăn kim trị sẹo mụn: Da được châm kim theo nhiều hướng với lực liên tục. áp lực.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_037.jpg",
-    "width": 768,
-    "height": 571,
-    "chapter": "5",
-    "figureCode": "Hình tr.82",
-    "caption": "HÌNH 8.2 Sẹo mụn trước lần điều trị đầu tiên; ngay sau khi điều trị và sau 2 tháng kể từ khi điều trị.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_038.jpg",
-    "width": 768,
-    "height": 577,
-    "chapter": "5",
-    "figureCode": "Hình tr.82",
-    "caption": "HÌNH 8.3 Sẹo mụn trước lần điều trị đầu tiên; ngay sau khi điều trị và sau 2 tháng kể từ khi điều trị.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_039.jpg",
-    "width": 820,
-    "height": 358,
-    "chapter": "6",
-    "figureCode": "Hình tr.86",
-    "caption": "HÌNH 9.1 (a,b) Điều trị bằng HA có độ nhớt thấp.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_040.jpg",
-    "width": 820,
-    "height": 370,
-    "chapter": "6",
-    "figureCode": "Hình tr.87",
-    "caption": "HÌNH 9.2 (a) Trước và (b) ngay sau khi điều trị bằng ller.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 5.2",
+    "caption": "Phối hợp huyết tương giàu tiểu cầu (PRP) và chất kích thích sinh học trong điều trị sẹo.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_041.jpg",
     "width": 643,
     "height": 483,
     "chapter": "6",
-    "figureCode": "Hình tr.88",
-    "caption": "HÌNH 9.3 (a) Trước và (b) sau khi điều trị bằng ller.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 6.1",
+    "caption": "Cơ chế tạo vi kênh trung bì kích thích tăng sinh collagen trong liệu pháp lăn kim.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_042.jpg",
     "width": 650,
     "height": 400,
     "chapter": "6",
-    "figureCode": "Hình tr.88",
-    "caption": "HÌNH 9.4 (a) Trước và (b) sau khi điều trị bằng ller.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_043.jpg",
-    "width": 820,
-    "height": 325,
-    "chapter": "6",
-    "figureCode": "Hình tr.93",
-    "caption": "HÌNH 9.6 (a) Châm kim tiếp theo là (b) tiêm PRP. (Với sự cho phép của Springer Science+Business Media: Kỹ thuật trẻ hóa môi và mắt không phẫu thuật, Nâng cơ mặt bằng chỉ không phẫu thuật, 2016, 85–96, Lovreglio R, Fabbrocini G, Delno M.)",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_044.jpg",
-    "width": 808,
-    "height": 332,
-    "chapter": "6",
-    "figureCode": "Hình tr.94",
-    "caption": "HÌNH 9.7 Sẹo mụn trước (a) và 6 tháng sau điều trị (b) bằng phương pháp lăn kim kết hợp với PRP.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_045.jpg",
-    "width": 602,
-    "height": 760,
-    "chapter": "6",
-    "figureCode": "Hình tr.98",
-    "caption": "HÌNH 9.8 Sẹo mụn trước (a) và hai tháng sau khi điều trị bằng chỉ PDO (b).",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_046.jpg",
-    "width": 504,
-    "height": 339,
-    "chapter": "7",
-    "figureCode": "Hình tr.101",
-    "caption": "Hình minh họa trang 101 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_047.jpg",
-    "width": 632,
-    "height": 622,
-    "chapter": "7",
-    "figureCode": "Hình tr.103",
-    "caption": "Hình minh họa trang 103 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_048.jpg",
-    "width": 609,
-    "height": 228,
-    "chapter": "7",
-    "figureCode": "Hình tr.106",
-    "caption": "HÌNH 11.1 Sẹo mụn đỏ có thể giãn nở (a) trước và (b) sau ba lần điều trị bằng laser nhuộm xung đèn tro 585 nm.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 6.2",
+    "caption": "Điều chỉnh độ sâu kim theo vùng giải phẫu khuôn mặt trong điều trị sẹo mụn.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_049.jpg",
     "width": 612,
     "height": 239,
     "chapter": "7",
-    "figureCode": "Hình tr.106",
-    "caption": "HÌNH 11.2 Cải thiện đồng thời tình trạng mụn trứng cá đang hoạt động và sẹo mụn đỏ có thể giãn nở (a) trước và (b) sau năm lần điều trị bằng liệu pháp quang khí nén.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 7.1",
+    "caption": "So sánh độ sâu cột vi nhiệt của laser phân đoạn bóc tách và không bóc tách.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_050.jpg",
     "width": 618,
     "height": 210,
     "chapter": "7",
-    "figureCode": "Hình tr.108",
-    "caption": "HÌNH 11.3 Sẹo mụn đa hình (a) trước và (b) sau khi điều trị bằng laser phân đoạn không xâm lấn 1550 nm.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_051.jpg",
-    "width": 558,
-    "height": 479,
-    "chapter": "7",
-    "figureCode": "Hình tr.114",
-    "caption": "HÌNH 12.1 Ngay sau khi thực hiện thủ thuật tách dưới da, có thể xảy ra chảy máu và bầm tím tại các vị trí được điều trị. Điều này là bình thường và có thể có lợi trong việc thúc đẩy sự hình thành collagen mới bên dưới các vết sẹo lõm.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_052.jpg",
-    "width": 160,
-    "height": 145,
-    "chapter": "8",
-    "figureCode": "Hình tr.122",
-    "caption": "Hình minh họa trang 122 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_053.jpg",
-    "width": 614,
-    "height": 215,
-    "chapter": "8",
-    "figureCode": "Hình tr.131",
-    "caption": "HÌNH 13.1 Các nốt sẩn và tổn thương ban đỏ sau viêm (a) trước và (b) sau khi che phủ.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_054.jpg",
-    "width": 602,
-    "height": 220,
-    "chapter": "8",
-    "figureCode": "Hình tr.131",
-    "caption": "HÌNH 13.2 Tổn thương ban đỏ sau viêm và sẹo (a) trước và (b) sau khi che phủ.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_055.jpg",
-    "width": 636,
-    "height": 234,
-    "chapter": "8",
-    "figureCode": "Hình tr.131",
-    "caption": "HÌNH 13.3 Các nốt sẩn, tổn thương ban đỏ sau viêm và sẹo (a) trước và (b) sau khi che phủ.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_056.jpg",
-    "width": 624,
-    "height": 234,
-    "chapter": "8",
-    "figureCode": "Hình tr.131",
-    "caption": "HÌNH 13.4 Các nốt sẩn, mụn mủ và tổn thương ban đỏ sau viêm (a) trước và (b) sau khi che phủ.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 7.2",
+    "caption": "Cơ chế phát nhiệt khu trú tại đầu kim của thiết bị RF vi kim bảo vệ thượng bì.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_057.jpg",
     "width": 614,
     "height": 204,
     "chapter": "8",
-    "figureCode": "Hình tr.132",
-    "caption": "HÌNH 13.5 Các nốt sẩn, mụn mủ và tổn thương ban đỏ sau viêm (a) trước và (b) sau khi che phủ.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 8.1",
+    "caption": "Kỹ thuật cắt đáy giải phóng dải xơ dính dưới đáy sẹo lõm dạng lượn sóng.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_058.jpg",
     "width": 508,
     "height": 512,
     "chapter": "8",
-    "figureCode": "Hình tr.137",
-    "caption": "HÌNH 14.1 Mụn trứng cá nặng dẫn đến sẹo.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_059.jpg",
-    "width": 508,
-    "height": 382,
-    "chapter": "8",
-    "figureCode": "Hình tr.137",
-    "caption": "HÌNH 14.2 Mụn trứng cá dạng sẩn mụn mủ.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_060.jpg",
-    "width": 508,
-    "height": 382,
-    "chapter": "8",
-    "figureCode": "Hình tr.138",
-    "caption": "HÌNH 14.3 Sẹo phì đại.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_061.jpg",
-    "width": 382,
-    "height": 507,
-    "chapter": "8",
-    "figureCode": "Hình tr.138",
-    "caption": "HÌNH 14.4 Sẹo lồi.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_062.jpg",
-    "width": 382,
-    "height": 507,
-    "chapter": "8",
-    "figureCode": "Hình tr.139",
-    "caption": "HÌNH 14.5 Sẹo teo.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_063.jpg",
-    "width": 382,
-    "height": 507,
-    "chapter": "8",
-    "figureCode": "Hình tr.140",
-    "caption": "HÌNH 14.6 Tăng sắc tố sau viêm.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_064.jpg",
-    "width": 468,
-    "height": 620,
-    "chapter": "8",
-    "figureCode": "Hình tr.140",
-    "caption": "HÌNH 14.7 Ban đỏ sau viêm.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 8.2",
+    "caption": "Minh họa kỹ thuật cắt bỏ, nâng đáy và ghép da bằng dụng cụ Punch.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_065.jpg",
     "width": 374,
     "height": 497,
-    "chapter": "8",
-    "figureCode": "Hình tr.142",
-    "caption": "HÌNH 14.8 Sẹo rỗ.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "chapter": "9",
+    "figureCode": "Hình 9.1",
+    "caption": "Lựa chọn mô thức ít tổn thương nhiệt thượng bì cho sẹo mụn trên da sẫm màu.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_066.jpg",
     "width": 482,
     "height": 640,
+    "chapter": "9",
+    "figureCode": "Hình 9.2",
+    "caption": "Nguyên tắc hiệu chỉnh màu sắc trong ngụy trang y khoa cho hồng ban và tăng sắc tố.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+  },
+  {
+    "file": "img_073.jpg",
+    "width": 382,
+    "height": 570,
+    "chapter": "10",
+    "figureCode": "Hình 10.1",
+    "caption": "Phác đồ phối hợp đa mô thức xử lý đồng thời nhiều hình thái sẹo trên khuôn mặt.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+  },
+  {
+    "file": "img_074.jpg",
+    "width": 508,
+    "height": 340,
+    "chapter": "10",
+    "figureCode": "Hình 10.2",
+    "caption": "Minh họa trình tự phối hợp cắt đáy, chấm TCA CROSS và tái tạo bề mặt.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+  },
+  {
+    "file": "img_013.jpg",
+    "width": 612,
+    "height": 249,
+    "chapter": "3",
+    "figureCode": "Hình 3",
+    "caption": "Lột Da Hóa học Bề mặt (AHA, BHA) & Trung bình (TCA)",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+  },
+  {
+    "file": "img_014.jpg",
+    "width": 662,
+    "height": 213,
+    "chapter": "3",
+    "figureCode": "Hình 3",
+    "caption": "Kỹ thuật TCA CROSS & Lột Sâu Phenol",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+  },
+  {
+    "file": "img_030.jpg",
+    "width": 640,
+    "height": 492,
+    "chapter": "5",
+    "figureCode": "Hình 5",
+    "caption": "Chất làm đầy Axit Hyaluronic (HA) trong Sẹo Teo",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+  },
+  {
+    "file": "img_031.jpg",
+    "width": 646,
+    "height": 272,
+    "chapter": "5",
+    "figureCode": "Hình 5",
+    "caption": "PLLA Kích thích Sinh học & Huyết tương Giàu Tiểu cầu (PRP)",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+  },
+  {
+    "file": "img_039.jpg",
+    "width": 820,
+    "height": 358,
+    "chapter": "6",
+    "figureCode": "Hình 6",
+    "caption": "Liệu pháp Lăn kim Y khoa (Microneedling / PCI)",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+  },
+  {
+    "file": "img_046.jpg",
+    "width": 504,
+    "height": 339,
+    "chapter": "7",
+    "figureCode": "Hình 7",
+    "caption": "Laser Phân đoạn Bóc tách & Không Bóc tách",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+  },
+  {
+    "file": "img_047.jpg",
+    "width": 632,
+    "height": 622,
+    "chapter": "7",
+    "figureCode": "Hình 7",
+    "caption": "RF Vi kim & Laser Xung dài cho Ban đỏ Sau mụn",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+  },
+  {
+    "file": "img_052.jpg",
+    "width": 160,
+    "height": 145,
     "chapter": "8",
-    "figureCode": "Hình tr.142",
-    "caption": "HÌNH 14.9 Sẹo lõm.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 8",
+    "caption": "Phẫu thuật Cắt đáy Sẹo (Subcision)",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
     "file": "img_067.jpg",
     "width": 508,
     "height": 344,
     "chapter": "9",
-    "figureCode": "Hình tr.144",
-    "caption": "HÌNH 14.10 Trước khi điều trị bằng sóng RF phân đoạn lưỡng cực (thiết bị eTwo) 80 mJ/pin, đầu tip 64 chân, ba lần quét cách nhau một tháng (loại da 5).",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "figureCode": "Hình 9",
+    "caption": "Ngụy trang Y khoa & Trung hòa Sắc tố",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
-    "file": "img_068.jpg",
-    "width": 508,
-    "height": 362,
-    "chapter": "9",
-    "figureCode": "Hình tr.145",
-    "caption": "HÌNH 14.11 Sau khi điều trị bằng sóng RF phân đoạn lưỡng cực.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "file": "img_003.jpg",
+    "width": 608,
+    "height": 458,
+    "chapter": "1",
+    "figureCode": "Hình 1",
+    "caption": "Hình ảnh lâm sàng và siêu âm của một tổn thương sẹo gồ cao, chắc, màu hồng đỏ sau mụn trứng cá.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
-    "file": "img_069.jpg",
-    "width": 508,
-    "height": 341,
-    "chapter": "9",
-    "figureCode": "Hình tr.149",
-    "caption": "HÌNH 15.1 Tổn thương mụn viêm (sẩn và nốt sần) và tăng sắc tố sau viêm (PIH). Cả hai tổn thương này đều là lý do khiến bệnh nhân đến khám.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "file": "img_004.jpg",
+    "width": 608,
+    "height": 472,
+    "chapter": "1",
+    "figureCode": "Hình 1",
+    "caption": "Ảnh chụp từ phần mềm phân tích địa hình bề mặt da vùng má của bệnh nhân sẹo mụn.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
-    "file": "img_070.jpg",
-    "width": 508,
-    "height": 341,
-    "chapter": "9",
-    "figureCode": "Hình tr.150",
-    "caption": "HÌNH 15.2 Một bệnh nhân đến khám vì tăng sắc tố sau viêm và sẹo mụn. Mặc dù các phát hiện trong khám lâm sàng không nghiêm trọng, nhưng chúng gây khó chịu cho bệnh nhân và làm giảm chất lượng cuộc sống của cô ấy.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "file": "img_015.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình 3",
+    "caption": "Hình ảnh bệnh nhân nữ 32 tuổi trước (a) và sau 4 tuần (b) thực hiện lột da sâu toàn vùng má.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   },
   {
-    "file": "img_071.jpg",
-    "width": 508,
-    "height": 340,
-    "chapter": "9",
-    "figureCode": "Hình tr.151",
-    "caption": "HÌNH 15.3 Bệnh nhân bị tăng sắc tố sau viêm (PIH) do tổn thương mụn trứng cá đã khỏi vào thời điểm khám bệnh.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_072.jpg",
-    "width": 508,
-    "height": 341,
-    "chapter": "9",
-    "figureCode": "Hình tr.152",
-    "caption": "HÌNH 15.4 Mụn trứng cá dạng sẩn và nốt ở lưng bệnh nhân, sau đó xuất hiện tăng sắc tố da sau viêm.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_073.jpg",
-    "width": 382,
-    "height": 570,
-    "chapter": "9",
-    "figureCode": "Hình tr.154",
-    "caption": "HÌNH 15.5 Sẹo mụn giai đoạn muộn có biến đổi dạng xơ.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_074.jpg",
-    "width": 508,
-    "height": 340,
-    "chapter": "9",
-    "figureCode": "Hình tr.156",
-    "caption": "HÌNH 15.6 Bệnh nhân có sẹo do vật nhọn đâm.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_075.jpg",
-    "width": 532,
-    "height": 357,
-    "chapter": "9",
-    "figureCode": "Hình tr.157",
-    "caption": "HÌNH 15.7 Bệnh nhân có sẹo mụn dạng hình hộp và hình mũi nhọn.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_076.jpg",
-    "width": 508,
-    "height": 379,
-    "chapter": "9",
-    "figureCode": "Hình tr.160",
-    "caption": "HÌNH 15.8 Mụn do dùng pomade trên trán. Nếu không giải quyết các thói quen làm trầm trọng thêm các tổn thương mụn đang hoạt động, hiệu quả điều trị hậu quả của nó sẽ bị giảm.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_077.jpg",
-    "width": 508,
-    "height": 381,
-    "chapter": "9",
-    "figureCode": "Hình tr.167",
-    "caption": "HÌNH 16.1 Sẹo mụn độ I. Bệnh nhân có tình trạng mụn đang được kiểm soát nhờ điều trị các tổn thương đỏ.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_078.jpg",
-    "width": 508,
-    "height": 382,
-    "chapter": "9",
-    "figureCode": "Hình tr.168",
-    "caption": "HÌNH 16.2 Các tổn thương viêm và sẹo teo cùng tồn tại ở cùng một bệnh nhân.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_079.jpg",
-    "width": 508,
-    "height": 382,
-    "chapter": "9",
-    "figureCode": "Hình tr.168",
-    "caption": "HÌNH 16.3 Sẹo mụn độ II.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_080.jpg",
-    "width": 508,
-    "height": 449,
-    "chapter": "9",
-    "figureCode": "Hình tr.169",
-    "caption": "HÌNH 16.4 Sẹo mụn độ III.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_081.jpg",
-    "width": 382,
-    "height": 507,
-    "chapter": "9",
-    "figureCode": "Hình tr.171",
-    "caption": "HÌNH 16.5 Sẹo mụn độ IV.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_082.jpg",
-    "width": 722,
-    "height": 654,
-    "chapter": "10",
-    "figureCode": "Hình tr.172",
-    "caption": "HÌNH 16.6 Thuật toán điều trị mụn trứng cá và tăng sắc tố sau viêm. BPO, benzoyl peroxide; HQ, hydroquinone. (Được điều chỉnh từ Callender VD. Cutis. 2005;76(2 Suppl):19–23.) và thậm chí các liệu pháp bổ trợ (ví dụ: lột da hóa học hoặc mài da vi điểm) cũng có ",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_083.jpg",
-    "width": 820,
-    "height": 602,
-    "chapter": "10",
-    "figureCode": "Hình tr.173",
-    "caption": "HÌNH 16.7 (a) Đặc điểm lâm sàng và (b) đặc điểm mô học của các tổn thương mụn trứng cá được nêu tên. Giai đoạn I (6–24 giờ): sự gia tăng các tế bào bạch cầu trung tính trong nang lông (viêm nang lông mủ) và các tế bào lympho xung quanh đơn vị tuyến bã nhờn (vi",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_084.jpg",
-    "width": 807,
-    "height": 304,
-    "chapter": "10",
-    "figureCode": "Hình tr.176",
-    "caption": "HÌNH 16.8 (a) Giai đoạn II (48 giờ). Sự vỡ qua phần dưới phễu bị suy yếu của nang lông gây ra áp xe quanh nang lông (viêm quanh nang lông mủ). (b) Hình ảnh lâm sàng của sẹo teo.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_085.jpg",
-    "width": 808,
-    "height": 302,
-    "chapter": "10",
-    "figureCode": "Hình tr.178",
-    "caption": "HÌNH 16.9 (a) Đặc điểm lâm sàng và (b) đặc điểm mô học của sẹo phì đại.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_086.jpg",
-    "width": 808,
-    "height": 304,
-    "chapter": "10",
-    "figureCode": "Hình tr.178",
-    "caption": "HÌNH 16.10 (a) Đặc điểm lâm sàng và (b) đặc điểm mô học của sẹo lồi.",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
-  },
-  {
-    "file": "img_087.jpg",
-    "width": 716,
-    "height": 1130,
-    "chapter": "10",
-    "figureCode": "Hình tr.191",
-    "caption": "Hình minh họa trang 191 — Sẹo Mụn: Phân loại & Điều trị (Tosti)",
-    "source": "Tài liệu dịch tiếng Việt — Sẹo Mụn: Phân loại & Điều trị (Tosti)."
+    "file": "img_005.jpg",
+    "width": 708,
+    "height": 308,
+    "chapter": "4",
+    "figureCode": "Hình 4",
+    "caption": "Hình ảnh lâm sàng trước và sau liệu trình mài da vi điểm (microdermabrasion) kết hợp truyền dung dịch dưỡng chất.",
+    "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
   }
 ]
