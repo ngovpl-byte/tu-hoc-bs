@@ -14,6 +14,10 @@ const GATED_DATA_FILES = [
   'essay_data.js',
   'glossary_data.js',
   'simulator_data.js',
+  'cases_data.js',
+  'flashcards_data.js',
+  'roleplay_data.js',
+  'phrasebank_data.js',
 ];
 
 function copyDirRecursive(srcDir, destDir) {
@@ -169,10 +173,19 @@ async function exportStaticSite(opts = {}) {
   // 2b. Trang mua sách dịch: mua-sach-dich/index.html
   {
     const prefix = '../';
+    const comboPriceVnd = parseInt(settings.combo_price_vnd, 10) >= 1000 ? parseInt(settings.combo_price_vnd, 10) : 199000;
+    const payCfg = {
+      paywallEnabled: settings.paywall_enabled === '1',
+      freePreviewPercent: parseInt(settings.free_preview_percent, 10) || 30,
+      comboPriceVnd,
+      telegramBotUsername: String(settings.telegram_bot_username || '').replace(/^@+/, '').trim()
+    };
     const html = await ejs.renderFile(path.join(viewsDir, 'buy-books.ejs'), {
       ...baseLocals(prefix, '/mua-sach-dich', 'Mua sách dịch tiếng Việt'),
       apps,
-      appsCount: apps.length
+      appsCount: apps.length,
+      payCfg,
+      comboPriceFormatted: `${comboPriceVnd.toLocaleString('vi-VN')}đ`
     });
     const dir = path.join(targetOut, 'mua-sach-dich');
     fs.mkdirSync(dir, { recursive: true });

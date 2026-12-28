@@ -236,19 +236,26 @@ function createPublicRouter() {
       }
 
       const payCfg = await getPaymentConfig(db);
+      const forcePreview = Boolean(req.query && req.query.preview === '1');
       const accessMode = getAppAccessMode(app, payCfg, req);
       const isLocked = accessMode === 'locked';
       const isPreview = accessMode === 'preview';
+      const isAdminBypass = Boolean(isAdmin && !forcePreview && payCfg.paywallEnabled && Number(app.is_paid) === 1 && accessMode === 'full');
       const effPrice = getEffectiveAppPrice(app, payCfg);
 
       const { apps: siblingApps } = app.category_id
         ? await loadPublishedApps(app.category_id)
         : { apps: [] };
 
+      let launchUrl = buildAppUrl(app, '/');
+      if (forcePreview && launchUrl && !/[?&]preview=1(?:&|$)/.test(launchUrl)) {
+        launchUrl += (launchUrl.includes('?') ? '&' : '?') + 'preview=1';
+      }
+
       const enrichedApp = {
         ...app,
         highlights: parseHighlights(app.highlights_json),
-        launchUrl: buildAppUrl(app, '/'),
+        launchUrl,
         effectivePrice: effPrice,
         effectivePriceFormatted: formatVnd(effPrice)
       };
@@ -261,6 +268,8 @@ function createPublicRouter() {
         accessMode,
         isLocked,
         isPreview,
+        isAdminBypass,
+        forcePreview,
         comboPriceFormatted: formatVnd(payCfg.comboPriceVnd || 199000),
         payCfg,
         canonicalPath: `/hoc/${app.slug}`,
@@ -289,11 +298,13 @@ function createPublicRouter() {
 
   router.get('/mua-sach-dich', async (req, res, next) => {
     try {
-      const { apps } = await loadPublishedApps();
+      const { apps, payCfg } = await loadPublishedApps();
       res.render('public/buy-books', {
         title: 'Mua sách dịch tiếng Việt',
         apps,
         appsCount: apps.length,
+        payCfg,
+        comboPriceFormatted: formatVnd(payCfg.comboPriceVnd || 199000),
         canonicalPath: '/mua-sach-dich',
         metaDescription: `Danh mục ${apps.length} sách y khoa dịch tiếng Việt đầy đủ & bộ app tự học tương tác tại Tự học BS.`,
         isStatic: false,

@@ -10,6 +10,9 @@
   const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
   const tgUrl = (settings && settings.telegram_url) ? settings.telegram_url.trim() : '';
   const tgHandle = (settings && settings.telegram_handle) ? settings.telegram_handle.trim() : '';
+  const botUser = (typeof payCfg !== 'undefined' && payCfg && payCfg.telegramBotUsername) ? payCfg.telegramBotUsername.trim() : '';
+  const effectiveTgUrl = tgUrl || (botUser ? `https://t.me/${encodeURIComponent(botUser)}?start=buy_all` : '');
+  const effectiveTgHandle = tgHandle || (botUser ? `@${botUser}` : '');
   const purchaseTitle = (settings && settings.book_purchase_title) ? settings.book_purchase_title : 'Cần mua bản sách dịch tiếng Việt đầy đủ?';
   const purchaseNotice = (settings && settings.book_purchase_notice) ? settings.book_purchase_notice : 'Liên hệ trực tiếp qua Telegram để đặt bản dịch tiếng Việt đầy đủ.';
   const halfCat = Math.ceil(categories.length / 2);
@@ -230,8 +233,8 @@
         <p><%= purchaseNotice %></p>
         <div style="display:flex;flex-wrap:wrap;gap:10px;">
           <a href="<%= buyBooksHref %>" class="btn-asps-lg" style="padding:10px 24px;font-size:16px;">Mua sách dịch &amp; Ưu đãi</a>
-          <% if (tgUrl) { %>
-            <a href="<%= tgUrl %>" target="_blank" rel="noopener" class="btn-asps-warning" style="padding:10px 20px;font-size:16px;">Telegram <%= tgHandle ? `(${tgHandle})` : '' %> ↗</a>
+          <% if (effectiveTgUrl) { %>
+            <a href="<%= effectiveTgUrl %>" target="_blank" rel="noopener" class="btn-asps-warning" style="padding:10px 20px;font-size:16px;">Telegram <%= effectiveTgHandle ? `(${effectiveTgHandle})` : '' %> ↗</a>
           <% } %>
         </div>
       </div>

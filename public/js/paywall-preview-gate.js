@@ -9,8 +9,14 @@
   // 1. Intercept fetch 402 responses (for chapter/case JSON apps)
   if (typeof window.fetch === 'function') {
     var origFetch = window.fetch.bind(window);
-    window.fetch = function () {
-      return origFetch.apply(null, arguments).then(function (res) {
+    window.fetch = function (input, init) {
+      var target = input;
+      if (cfg.forcePreview && typeof input === 'string' && !/[?&]preview=1(?:&|$)/.test(input)) {
+        if (/(?:^|\/)(?:lessons|cases|data|text)\//i.test(input) || /\.(?:json|txt)(?:\?|$)/i.test(input)) {
+          target = input + (input.indexOf('?') === -1 ? '?preview=1' : '&preview=1');
+        }
+      }
+      return origFetch.call(null, target, init).then(function (res) {
         if (res && res.status === 402) {
           setTimeout(function () {
             openUnlockModal('Bạn đã học hết ' + percent + '% đầu miễn phí. Vui lòng mua mã mở khóa để xem tiếp.');
@@ -55,7 +61,7 @@
     return sliced;
   }
 
-  ['CASE_QUIZ_DATA', 'BOOK_CHAPTERS', 'SLIDES_DATA', 'MCQ_DATA', 'IMAGE_QUIZ_DATA', 'ESSAY_DATA', 'GLOSSARY_DATA', 'CLINICAL_SIM_DATA', 'SIM_CASES'].forEach(function (key) {
+  ['CASE_QUIZ_DATA', 'BOOK_CHAPTERS', 'SLIDES_DATA', 'MCQ_DATA', 'IMAGE_QUIZ_DATA', 'ESSAY_DATA', 'GLOSSARY_DATA', 'CLINICAL_SIM_DATA', 'SIM_CASES', 'CASES_DATA', 'FLASHCARDS_DATA', 'ROLEPLAY_DATA', 'PHRASEBANK_DATA'].forEach(function (key) {
     if (key in window) return;
     var internalVal;
     try {

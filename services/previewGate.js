@@ -129,18 +129,14 @@ async function loadAppResource(appsRoot, slug, relPath) {
   return null;
 }
 
-function gateStudySuiteJs(code, ratio, percent) {
-  const ctx = { window: {} };
-  vm.runInNewContext(code, ctx, { timeout: 5000 });
+function gateDataArray(key, arr, ratio, percent, counts) {
+  if (!Array.isArray(arr)) return arr;
+  const total = arr.length;
+  const limit = Math.max(1, Math.ceil(total * ratio));
+  if (counts) counts[key] = { free: limit, total };
 
-  const counts = {};
-  const win = ctx.window || {};
-
-  if (Array.isArray(win.BOOK_CHAPTERS)) {
-    const total = win.BOOK_CHAPTERS.length;
-    const limit = Math.max(1, Math.ceil(total * ratio));
-    counts.BOOK_CHAPTERS = { free: limit, total };
-    win.BOOK_CHAPTERS = win.BOOK_CHAPTERS.map((ch, idx) => {
+  if (key === 'BOOK_CHAPTERS') {
+    return arr.map((ch, idx) => {
       if (idx < limit) return ch;
       const safeCh = {};
       if (ch && typeof ch === 'object') {
@@ -183,11 +179,8 @@ function gateStudySuiteJs(code, ratio, percent) {
     });
   }
 
-  if (Array.isArray(win.SLIDES_DATA)) {
-    const total = win.SLIDES_DATA.length;
-    const limit = Math.max(1, Math.ceil(total * ratio));
-    counts.SLIDES_DATA = { free: limit, total };
-    const sliced = win.SLIDES_DATA.slice(0, limit);
+  if (key === 'SLIDES_DATA') {
+    const sliced = arr.slice(0, limit);
     if (limit < total) {
       sliced.push({
         chapter: 0,
@@ -200,10 +193,22 @@ function gateStudySuiteJs(code, ratio, percent) {
         speakerNotes: ''
       });
     }
-    win.SLIDES_DATA = sliced;
+    return sliced;
   }
 
+  return arr.slice(0, limit);
+}
+
+function gateStudySuiteJs(code, ratio, percent) {
+  const ctx = { window: {} };
+  vm.runInNewContext(code, ctx, { timeout: 5000 });
+
+  const counts = {};
+  const win = ctx.window || {};
+
   for (const key of [
+    'BOOK_CHAPTERS',
+    'SLIDES_DATA',
     'MCQ_DATA',
     'IMAGE_QUIZ_DATA',
     'ESSAY_DATA',
@@ -218,10 +223,7 @@ function gateStudySuiteJs(code, ratio, percent) {
     'CASES_DATA'
   ]) {
     if (Array.isArray(win[key])) {
-      const total = win[key].length;
-      const limit = Math.max(1, Math.ceil(total * ratio));
-      counts[key] = { free: limit, total };
-      win[key] = win[key].slice(0, limit);
+      win[key] = gateDataArray(key, win[key], ratio, percent, counts);
     }
   }
 
@@ -325,6 +327,70 @@ async function gateJsonData(slug, relPath, rawText, ratio, percent, appsRoot) {
   }
 
   return null;
+}
+
+function extractBalancedLiteral(str, startIdx, openCh, closeCh) {
+  if (!str || startIdx < 0 || str[startIdx] !== openCh) return -1;
+  let depth = 0;
+  let inStr = null;
+  let escaped = false;
+  for (let i = startIdx; i < str.length; i++) {
+    const ch = str[i];
+    if (inStr) {
+      if (escaped) {
+        escaped = false;
+      } else if (ch === '\\') {
+        escaped = true;
+      } else if (ch === inStr) {
+        inStr = null;
+      }
+      continue;
+    }
+    if (ch === '"' || ch === "'" || ch === '`') {
+      inStr = ch;
+      continue;
+    }
+    if (ch === openCh) {
+      depth++;
+    } else if (ch === closeCh) {
+      depth--;
+      if (depth === 0) return i;
+    }
+  }
+  return -1;
+}
+
+function parseJsLiteral(literalText) {
+  try {
+    return JSON.parse(literalText);
+  } catch (e) {
+    const ctx = {};
+    vm.runInNewContext(`__val = (${literalText});`, ctx, { timeout: 5000 });
+    return ctx.__val;
+  }
+}
+
+function gateInlineArrayAssignments(html, keys, ratio, percent) {
+  let out = html;
+  for (const key of keys) {
+    const rx = new RegExp(`window\\.${key}\\s*=\\s*\\[`);
+    const m = rx.exec(out);
+    if (!m) continue;
+    const arrStart = m.index + m[0].length - 1;
+    const arrEnd = extractBalancedLiteral(out, arrStart, '[', ']');
+    if (arrEnd === -1) continue;
+    const rawArr = out.slice(arrStart, arrEnd + 1);
+    try {
+      const parsed = parseJsLiteral(rawArr);
+      if (Array.isArray(parsed)) {
+        const gated = gateDataArray(key, parsed, ratio, percent, null);
+        out = out.slice(0, arrStart) + JSON.stringify(gated) + out.slice(arrEnd + 1);
+      }
+    } catch (e) {
+      // Giữ nguyên nếu parse thất bại
+    }
+  }
+  return out;
 }
 
 function gateInlineAppHtml(slug, html, ratio, percent) {
@@ -488,16 +554,77 @@ function gateInlineAppHtml(slug, html, ratio, percent) {
     return html.slice(0, startIdx) + replacement + html.slice(endIdx + endMarker.length);
   }
 
+  if (slug === 'nckh') {
+    const m = /window\.COURSE\s*=\s*\{/.exec(html);
+    if (!m) return html;
+    const objStart = m.index + m[0].length - 1;
+    const objEnd = extractBalancedLiteral(html, objStart, '{', '}');
+    if (objEnd === -1) return html;
+    try {
+      const course = parseJsLiteral(html.slice(objStart, objEnd + 1));
+      if (!course || typeof course !== 'object') return html;
+
+      if (course.docs && typeof course.docs === 'object') {
+        const docKeys = Object.keys(course.docs);
+        const docLimit = Math.max(1, Math.ceil(docKeys.length * ratio));
+        const gatedDocs = {};
+        docKeys.forEach((k, idx) => {
+          const item = course.docs[k] || {};
+          if (idx < docLimit) {
+            gatedDocs[k] = item;
+          } else {
+            const titleStr = String(item.title || k);
+            gatedDocs[k] = {
+              ...item,
+              __locked: true,
+              title: titleStr.startsWith('🔒') ? titleStr : `🔒 ${titleStr}`,
+              content: `# 🔒 Nội dung trả phí\n\nBạn đã xem hết ${percent}% đầu miễn phí. Vui lòng bấm nút **Mua mã VietQR** hoặc **Bot Telegram** ở thanh trên cùng để mở khóa toàn bộ 100% học liệu NCKH.`
+            };
+          }
+        });
+        course.docs = gatedDocs;
+      }
+
+      if (course.quizzes && typeof course.quizzes === 'object') {
+        const qKeys = Object.keys(course.quizzes);
+        const qLimit = Math.max(1, Math.ceil(qKeys.length * ratio));
+        const gatedQuizzes = {};
+        qKeys.forEach((k, idx) => {
+          gatedQuizzes[k] = idx < qLimit ? course.quizzes[k] : [];
+        });
+        course.quizzes = gatedQuizzes;
+      }
+
+      return html.slice(0, objStart) + JSON.stringify(course) + html.slice(objEnd + 1);
+    } catch (e) {
+      return html;
+    }
+  }
+
+  if (slug === 'chat-lam-day-filler') {
+    return gateInlineArrayAssignments(
+      html,
+      ['BOOK_CHAPTERS', 'GLOSSARY_DATA', 'SLIDES_DATA', 'MCQ_DATA', 'IMAGE_QUIZ_DATA', 'ESSAY_DATA', 'CLINICAL_SIM_DATA'],
+      ratio,
+      percent
+    );
+  }
+
+  if (slug === '100-ca-lam-sang-da-lieu') {
+    return gateInlineArrayAssignments(html, ['CASE_QUIZ_DATA'], ratio, percent);
+  }
+
   return html;
 }
 
 function injectPreviewGateScript(html, config) {
   const safeJson = JSON.stringify(config).replace(/</g, '\\u003c');
-  const snippet = `<script>window.__THBS_PREVIEW__=${safeJson};</script><script src="/js/paywall-preview-gate.js?v=1"></script>`;
+  const snippet = `<script>window.__THBS_PREVIEW__=${safeJson};</script><script src="/js/paywall-preview-gate.js?v=2"></script>`;
   // Force fresh fetch of data/*.js in preview mode so 7-day cached unlocked copies are bypassed
+  const previewQs = config.forcePreview ? '&preview=1' : '';
   const bustedHtml = html.replace(
     /(<script[^>]+src=["'](?:\.?\/)?data\/[^"'?]+\.js)(?:\?[^"']*)?(["'])/gi,
-    `$1?thbs_preview=${encodeURIComponent(String(config.percent || 30))}$2`
+    `$1?thbs_preview=${encodeURIComponent(String(config.percent || 30))}${previewQs}$2`
   );
   if (/<head[^>]*>/i.test(bustedHtml)) {
     return bustedHtml.replace(/<head[^>]*>/i, (m) => `${m}\n${snippet}`);
@@ -558,6 +685,7 @@ function createPreviewGateMiddleware(db, appsRoot) {
           title: appRow.title,
           percent,
           ratio,
+          forcePreview: Boolean(req.query && req.query.preview === '1'),
           priceVnd,
           priceFormatted: formatVnd(priceVnd),
           comboPriceVnd,
@@ -568,7 +696,7 @@ function createPreviewGateMiddleware(db, appsRoot) {
         };
 
         let gatedHtml = html;
-        if (slug === 'acls' || slug === 'cap-cuu-115' || slug === 'sti-clinic-pro') {
+        if (['acls', 'cap-cuu-115', 'sti-clinic-pro', 'nckh', 'chat-lam-day-filler', '100-ca-lam-sang-da-lieu'].includes(slug)) {
           const inlineCacheKey = `inline:${slug}:${relPath}:${percent}`;
           let cachedInline = cacheGet(inlineCacheKey);
           if (!cachedInline) {
@@ -583,7 +711,7 @@ function createPreviewGateMiddleware(db, appsRoot) {
         return res.send(injectPreviewGateScript(gatedHtml, previewConfig));
       }
 
-      if (/^\/data\/(book_content|slides_data|mcq_data|image_quiz_data|essay_data|glossary_data|simulator_data)\.js$/i.test(relPath)) {
+      if (/^\/data\/(book_content|slides_data|mcq_data|image_quiz_data|essay_data|glossary_data|simulator_data|cases_data|flashcards_data|roleplay_data|phrasebank_data)\.js$/i.test(relPath)) {
         const cacheKey = `${slug}:${relPath}:${percent}`;
         let gatedJs = cacheGet(cacheKey);
         if (!gatedJs) {

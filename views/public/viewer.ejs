@@ -11,6 +11,8 @@
   const tgUrl = (settings && settings.telegram_url) ? settings.telegram_url.trim() : '';
   const locked = typeof isLocked !== 'undefined' && isLocked;
   const preview = typeof isPreview !== 'undefined' && isPreview;
+  const adminBypass = typeof isAdminBypass !== 'undefined' && isAdminBypass;
+  const forcedPreview = typeof forcePreview !== 'undefined' && forcePreview;
   const botUser = (typeof payCfg !== 'undefined' && payCfg && payCfg.telegramBotUsername) ? payCfg.telegramBotUsername : '';
   const previewPct = (typeof payCfg !== 'undefined' && payCfg && payCfg.freePreviewPercent) ? payCfg.freePreviewPercent : 30;
   const comboFmt = typeof comboPriceFormatted !== 'undefined' ? comboPriceFormatted : '199.000đ';
@@ -176,11 +178,23 @@
           · Combo toàn bộ app: <strong><%= comboFmt %></strong> (tặng Sách dịch Google Drive qua Email)
         </div>
         <div class="preview-redeem-group">
+          <% if (forcedPreview && typeof user !== 'undefined' && user) { %>
+            <a href="/hoc/<%= encodeURIComponent(app.slug) %>" class="preview-tg-btn" style="background:#334155;">Thoát xem thử (100%)</a>
+          <% } %>
           <% if (botUser) { %>
             <a href="https://t.me/<%= encodeURIComponent(botUser) %>?start=buy_<%= encodeURIComponent(app.slug) %>" target="_blank" rel="noopener" class="preview-tg-btn">Mua qua Bot Telegram ↗</a>
           <% } %>
           <input type="text" id="previewKeyInput" class="preview-key-input" placeholder="Nhập mã (VD: TH...)">
           <button type="button" id="previewRedeemBtn" class="preview-redeem-btn">Mở khóa</button>
+        </div>
+      </div>
+    <% } else if (adminBypass) { %>
+      <div class="preview-notice-bar" style="background:#eff6ff;border-color:#bfdbfe;color:#1e3a8a;">
+        <div class="preview-notice-text">
+          <strong>Đang đăng nhập Quản trị</strong> (mở 100% nội dung · khách truy cập đang bị khóa sau <%= previewPct %>% đầu).
+        </div>
+        <div class="preview-redeem-group">
+          <a href="/hoc/<%= encodeURIComponent(app.slug) %>?preview=1" class="preview-tg-btn">Xem thử chế độ khách (khóa <%= previewPct %>%)</a>
         </div>
       </div>
     <% } %>

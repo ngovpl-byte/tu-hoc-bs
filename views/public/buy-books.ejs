@@ -7,10 +7,15 @@
   const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
   const tgUrl = (settings && settings.telegram_url) ? settings.telegram_url.trim() : '';
   const tgHandle = (settings && settings.telegram_handle) ? settings.telegram_handle.trim() : '';
-  const purchaseTitle = (settings && settings.book_purchase_title) ? settings.book_purchase_title : 'Cần mua bản sách dịch tiếng Việt đầy đủ?';
+  const botUser = (typeof payCfg !== 'undefined' && payCfg && payCfg.telegramBotUsername) ? payCfg.telegramBotUsername.trim() : '';
+  const effectiveTgUrl = tgUrl || (botUser ? `https://t.me/${encodeURIComponent(botUser)}?start=buy_all` : '');
+  const effectiveTgHandle = tgHandle || (botUser ? `@${botUser}` : '');
+  const comboFmt = typeof comboPriceFormatted !== 'undefined' ? comboPriceFormatted : '500.000đ';
+  const totalCount = appsCount || (apps ? apps.length : 0);
+  const purchaseTitle = (settings && settings.book_purchase_title) ? settings.book_purchase_title : 'Mua Sách dịch Tiếng Việt Đầy Đủ & Mở khóa App';
   const purchaseNotice = (settings && settings.book_purchase_notice)
     ? settings.book_purchase_notice
-    : 'Toàn bộ ứng dụng trên web là bản tóm tắt tương tác giúp học nhanh và ôn thi hiệu quả. Nếu bạn cần bản dịch tiếng Việt đầy đủ (giữ nguyên cấu trúc và hình minh họa của sách gốc), hãy nhắn trực tiếp qua Telegram để được hỗ trợ.';
+    : 'Toàn bộ ứng dụng trên web là bản tóm tắt tương tác giúp học nhanh và ôn thi hiệu quả. Khi mở khóa 100% hoặc mua Combo qua VietQR / Bot Telegram, bạn sẽ nhận ngay mã mở khóa vĩnh viễn kèm link tải bản sách dịch tiếng Việt đầy đủ trên Google Drive qua Email.';
 %>
 
 <section class="asps-title-panel">
@@ -23,16 +28,101 @@
   <h1><%= purchaseTitle %></h1>
   <p class="asps-title-sub"><%= purchaseNotice %></p>
   <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px;">
-    <% if (tgUrl) { %>
-      <a href="<%= tgUrl %>" target="_blank" rel="noopener" class="btn-asps-primary" style="display:inline-block;width:auto;">
-        Nhắn Telegram đặt sách ngay <%= tgHandle ? `(${tgHandle})` : '' %> ↗
+    <% if (!isStaticMode) { %>
+      <a href="#buy-checkout" class="btn-asps-primary" style="display:inline-block;width:auto;">
+        Mua ngay qua VietQR (Tự động 24/7) ↓
       </a>
-    <% } else { %>
-      <span style="font-size:14px;color:var(--asps-navy);">Link Telegram chưa được cấu hình trong Admin → Cài đặt.</span>
     <% } %>
-    <a href="<%= homeHref %>" class="btn-asps-warning" style="display:inline-block;width:auto;">← Quay về kho <%= appsCount || (apps ? apps.length : 0) %> ứng dụng</a>
+    <% if (effectiveTgUrl) { %>
+      <a href="<%= effectiveTgUrl %>" target="_blank" rel="noopener" class="btn-asps-warning" style="display:inline-block;width:auto;">
+        <%= tgUrl ? `Nhắn Telegram đặt sách ngay ${effectiveTgHandle ? `(${effectiveTgHandle})` : ''}` : `Mua qua Bot Telegram (${effectiveTgHandle})` %> ↗
+      </a>
+    <% } %>
+    <a href="<%= homeHref %>" class="btn-asps-warning" style="display:inline-block;width:auto;">← Quay về kho <%= totalCount %> ứng dụng</a>
   </div>
 </section>
+
+<% if (!isStaticMode) { %>
+<section class="asps-subpage-band" id="buy-checkout" style="padding-bottom:10px;">
+  <div class="asps-container">
+    <div class="paywall-dossier" style="margin-top:0;">
+      <span class="paywall-status-label">Thanh toán tự động 24/7 · Tặng kèm Sách dịch Google Drive qua Email</span>
+      <h2>Đặt mua Sách dịch &amp; Mã mở khóa 100% App học</h2>
+      <p>Chọn mua trọn bộ <strong>Combo <%= totalCount %> đầu sách (<%= comboFmt %>)</strong> hoặc chọn lẻ từng đầu sách. Sau khi chuyển khoản VietQR, hệ thống tự động xác nhận sau vài giây và gửi mã mở khóa + link Google Drive qua Email.</p>
+
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 18px;">
+        <button type="button" id="buyPlanCombo" class="paywall-btn" style="width:auto;padding:10px 18px;">
+          💎 Combo Toàn bộ <%= totalCount %> sách + App (<%= comboFmt %>)
+        </button>
+        <button type="button" id="buyPlanSingle" class="paywall-btn" style="width:auto;padding:10px 18px;background:#ffffff;color:var(--asps-navy);border:1px solid #cbd5e1;">
+          📘 Chọn mua lẻ từng đầu sách
+        </button>
+      </div>
+
+      <div id="buySinglePicker" style="display:none;margin-bottom:16px;">
+        <label for="buyBookSelect" style="display:block;font-size:13.5px;font-weight:700;margin-bottom:6px;color:var(--asps-navy);">Chọn đầu sách muốn mua:</label>
+        <select id="buyBookSelect" class="paywall-input" style="margin-bottom:0;background:#ffffff;">
+          <% categories.forEach(cat => {
+            const catApps = (apps || []).filter(a => a.category_id === cat.id);
+            if (!catApps.length) return;
+          %>
+            <optgroup label="<%= cat.name %>">
+              <% catApps.forEach(a => { %>
+                <option value="<%= a.slug %>" data-price="<%= a.effectivePriceFormatted || '10.000đ' %>" data-title="<%= a.short_title || a.title %>">
+                  <%= a.short_title || a.title %> (<%= a.effectivePriceFormatted || '10.000đ' %>)
+                </option>
+              <% }) %>
+            </optgroup>
+          <% }) %>
+        </select>
+      </div>
+
+      <div class="paywall-columns">
+        <div class="paywall-panel">
+          <h3>1. Thanh toán qua VietQR</h3>
+          <div class="paywall-bonus-box">
+            <strong>Tặng kèm Sách dịch (Google Drive):</strong> Nhập Email bên dưới để hệ thống tự động gửi thư xác nhận, mã mở khóa và liên kết tải bản sách dịch tiếng Việt.
+          </div>
+          <input type="email" id="buyBookEmail" class="paywall-input" placeholder="Email nhận mã & link tải sách dịch Google Drive">
+          <button type="button" id="btnBuyBookQr" class="paywall-btn">Tạo mã QR thanh toán Combo (<%= comboFmt %>)</button>
+          <div id="buyBookQrResult" class="paywall-qr-result">
+            <img id="buyBookQrImg" src="" alt="Mã VietQR" class="paywall-qr-img">
+            <div id="buyBookQrInfo" class="paywall-qr-info"></div>
+            <div id="buyBookQrStatus" class="paywall-qr-status">Đang chờ xác nhận chuyển khoản...</div>
+          </div>
+        </div>
+
+        <div class="paywall-panel">
+          <h3>2. Bot Telegram &amp; Kích hoạt mã</h3>
+          <p style="font-size:13.5px;margin-bottom:10px;">Mua nhanh qua Bot Telegram tự động hoặc nhập mã mở khóa bạn đã nhận để kích hoạt ngay trên trình duyệt này.</p>
+          <% if (botUser) { %>
+            <div class="paywall-bot-wrap" style="margin-top:0;margin-bottom:10px;">
+              <a href="https://t.me/<%= encodeURIComponent(botUser) %>?start=buy_all" target="_blank" rel="noopener" class="paywall-bot-link">
+                🤖 Mua Combo <%= totalCount %> sách qua Bot Telegram (<%= comboFmt %>) ↗
+              </a>
+            </div>
+            <div class="paywall-bot-wrap" style="margin-top:0;margin-bottom:14px;">
+              <a id="buyBookBotSingle" href="https://t.me/<%= encodeURIComponent(botUser) %>?start=buy_<%= apps && apps[0] ? encodeURIComponent(apps[0].slug) : '' %>" target="_blank" rel="noopener" class="paywall-bot-link" style="background:var(--asps-cerulean);">
+                📘 Mua đầu sách đang chọn qua Bot Telegram ↗
+              </a>
+            </div>
+          <% } %>
+          <% if (tgUrl) { %>
+            <div class="paywall-bot-wrap" style="margin-top:0;margin-bottom:14px;">
+              <a href="<%= tgUrl %>" target="_blank" rel="noopener" class="paywall-bot-link" style="background:#0088cc;">
+                💬 Nhắn trực tiếp Telegram <%= tgHandle ? `(${tgHandle})` : '' %> ↗
+              </a>
+            </div>
+          <% } %>
+          <input type="text" id="buyBookKeyInput" class="paywall-input" style="text-transform:uppercase;" placeholder="Nhập mã mở khóa (VD: THAB12CD)">
+          <button type="button" id="btnBuyBookRedeem" class="paywall-btn">Kích hoạt mã mở khóa ngay</button>
+          <div id="buyBookRedeemMsg" class="paywall-msg"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<% } %>
 
 <section class="asps-subpage-band">
   <div class="asps-container">
@@ -69,7 +159,7 @@
         <tr>
           <td>Hình thức nhận</td>
           <td>Học thử 30% miễn phí trực tiếp trên trình duyệt; mở khóa 100% qua VietQR.</td>
-          <td>Liên hệ trực tiếp Telegram hoặc nhận tự động qua Email khi mở khóa App học.</td>
+          <td>Tự động nhận link Google Drive qua Email sau khi thanh toán hoặc nhắn Bot Telegram.</td>
         </tr>
       </tbody>
     </table>
@@ -80,7 +170,7 @@
   <div class="asps-container">
     <div class="asps-section-head">
       <h2>Danh mục sách theo <%= categories.length %> chuyên ngành</h2>
-      <span class="asps-section-meta">Bấm vào tên đầu sách để học thử trực tuyến</span>
+      <span class="asps-section-meta">Bấm vào tên đầu sách để học thử 30% hoặc bấm Mua để nhận trọn bộ</span>
     </div>
 
     <div class="asps-card-grid">
@@ -93,18 +183,184 @@
           <h3><a href="<%= catHref(cat.slug) %>"><%= cat.name %></a></h3>
           <ul class="tuhoc-list" style="margin-top:8px;">
             <% catApps.forEach(a => { %>
-              <li><a href="<%= viewerHref(a.slug) %>"><%= a.short_title || a.title %></a></li>
+              <li style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                <a href="<%= viewerHref(a.slug) %>"><%= a.short_title || a.title %></a>
+                <% if (!isStaticMode) { %>
+                  <button type="button" data-buy-slug="<%= a.slug %>" style="flex-shrink:0;border:1px solid #cbd5e1;background:#f8fafc;color:var(--asps-cerulean);border-radius:4px;padding:2px 7px;font-size:11.5px;font-weight:700;cursor:pointer;">
+                    Mua <%= a.effectivePriceFormatted || '10.000đ' %>
+                  </button>
+                <% } %>
+              </li>
             <% }) %>
           </ul>
-          <% if (tgUrl) { %>
-            <div class="tuhoc-actions">
-              <a href="<%= tgUrl %>" target="_blank" rel="noopener" class="asps-card-link">Hỏi mua nhóm này qua Telegram ↗</a>
-            </div>
-          <% } %>
+          <div class="tuhoc-actions">
+            <% if (!isStaticMode) { %>
+              <a href="#buy-checkout" data-buy-combo="1" class="asps-card-link">Mua Combo <%= totalCount %> sách (<%= comboFmt %>)</a>
+            <% } else if (effectiveTgUrl) { %>
+              <a href="<%= effectiveTgUrl %>" target="_blank" rel="noopener" class="asps-card-link">Mua qua Telegram ↗</a>
+            <% } %>
+          </div>
         </article>
       <% }) %>
     </div>
   </div>
 </section>
+
+<% if (!isStaticMode) { %>
+<script>
+  (function () {
+    var plan = 'combo';
+    var btnCombo = document.getElementById('buyPlanCombo');
+    var btnSingle = document.getElementById('buyPlanSingle');
+    var picker = document.getElementById('buySinglePicker');
+    var selectEl = document.getElementById('buyBookSelect');
+    var btnQr = document.getElementById('btnBuyBookQr');
+    var qrResult = document.getElementById('buyBookQrResult');
+    var qrImg = document.getElementById('buyBookQrImg');
+    var qrInfo = document.getElementById('buyBookQrInfo');
+    var qrStatus = document.getElementById('buyBookQrStatus');
+    var botSingleLink = document.getElementById('buyBookBotSingle');
+    var botUser = <%- JSON.stringify(botUser) %>;
+    var comboFmt = <%- JSON.stringify(comboFmt) %>;
+    var pollTimer = null;
+
+    function updatePlanUi() {
+      var isSingle = plan === 'single';
+      if (picker) picker.style.display = isSingle ? 'block' : 'none';
+      if (btnCombo) {
+        btnCombo.style.background = isSingle ? '#ffffff' : '';
+        btnCombo.style.color = isSingle ? 'var(--asps-navy)' : '';
+        btnCombo.style.border = isSingle ? '1px solid #cbd5e1' : 'none';
+      }
+      if (btnSingle) {
+        btnSingle.style.background = isSingle ? '' : '#ffffff';
+        btnSingle.style.color = isSingle ? '' : 'var(--asps-navy)';
+        btnSingle.style.border = isSingle ? 'none' : '1px solid #cbd5e1';
+      }
+      if (btnQr && !btnQr.disabled) {
+        if (isSingle && selectEl && selectEl.options.length) {
+          var opt = selectEl.options[selectEl.selectedIndex];
+          var price = (opt && opt.getAttribute('data-price')) || '10.000đ';
+          btnQr.textContent = 'Tạo mã QR thanh toán (' + price + ')';
+        } else {
+          btnQr.textContent = 'Tạo mã QR thanh toán Combo (' + comboFmt + ')';
+        }
+      }
+      if (botSingleLink && botUser && selectEl && selectEl.value) {
+        botSingleLink.href = 'https://t.me/' + encodeURIComponent(botUser) + '?start=buy_' + encodeURIComponent(selectEl.value);
+      }
+    }
+
+    if (btnCombo) btnCombo.addEventListener('click', function () { plan = 'combo'; updatePlanUi(); });
+    if (btnSingle) btnSingle.addEventListener('click', function () { plan = 'single'; updatePlanUi(); });
+    if (selectEl) selectEl.addEventListener('change', updatePlanUi);
+
+    document.querySelectorAll('[data-buy-slug]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var slug = btn.getAttribute('data-buy-slug');
+        if (selectEl && slug) selectEl.value = slug;
+        plan = 'single';
+        updatePlanUi();
+        var box = document.getElementById('buy-checkout');
+        if (box) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    document.querySelectorAll('[data-buy-combo]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        plan = 'combo';
+        updatePlanUi();
+        var box = document.getElementById('buy-checkout');
+        if (box) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    if (btnQr) {
+      btnQr.addEventListener('click', async function () {
+        btnQr.disabled = true;
+        btnQr.textContent = 'Đang tạo mã QR...';
+        try {
+          var appSlug = (plan === 'single' && selectEl && selectEl.value) ? selectEl.value : '*';
+          var email = document.getElementById('buyBookEmail').value.trim();
+          var res = await fetch('/api/paywall/orders', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ app_slug: appSlug, customer_contact: email })
+          });
+          var data = await res.json();
+          if (!res.ok) throw new Error(data.error || 'Không tạo được đơn hàng');
+
+          qrResult.style.display = 'block';
+          if (data.qrUrl) {
+            qrImg.src = data.qrUrl;
+            qrImg.style.display = 'block';
+          } else {
+            qrImg.style.display = 'none';
+          }
+          qrInfo.innerHTML =
+            '<div><strong>Gói:</strong> ' + data.appTitle + '</div>' +
+            '<div><strong>Mã đơn / Nội dung CK:</strong> <code>' + data.orderCode + '</code></div>' +
+            '<div><strong>Số tiền:</strong> ' + data.amountFormatted + '</div>' +
+            (data.bankInfo && data.bankInfo.accountNo
+              ? '<div><strong>Tài khoản:</strong> ' + data.bankInfo.bankCode + ' - ' + data.bankInfo.accountNo + ' (' + (data.bankInfo.accountName || '') + ')</div>'
+              : '');
+
+          qrStatus.textContent = '⏳ Đang chờ xác nhận chuyển khoản...';
+          qrStatus.style.color = '';
+
+          if (pollTimer) clearInterval(pollTimer);
+          pollTimer = setInterval(async function () {
+            try {
+              var r = await fetch('/api/paywall/orders/' + encodeURIComponent(data.orderCode));
+              var j = await r.json();
+              if (j.unlocked) {
+                clearInterval(pollTimer);
+                var targetHref = (j.appSlug && j.appSlug !== '*') ? ('/hoc/' + encodeURIComponent(j.appSlug)) : '/';
+                qrStatus.innerHTML =
+                  '✅ Đã thanh toán & mở khóa thành công! Mã: <code>' + (j.unlockKey || '') + '</code>' +
+                  (j.driveUrl ? '<br><a href="' + j.driveUrl + '" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;padding:7px 14px;background:#16a34a;color:#fff;border-radius:6px;text-decoration:none;">🎁 Mở thư mục Sách dịch Google Drive ↗</a>' : '') +
+                  '<br><a href="' + targetHref + '" style="display:inline-block;margin-top:8px;color:#0f4c81;text-decoration:underline;">Vào học ngay →</a>';
+                qrStatus.style.color = '#166534';
+              }
+            } catch (e) {}
+          }, 4000);
+        } catch (err) {
+          alert(err.message);
+        } finally {
+          btnQr.disabled = false;
+          updatePlanUi();
+        }
+      });
+    }
+
+    var btnRedeem = document.getElementById('btnBuyBookRedeem');
+    if (btnRedeem) {
+      btnRedeem.addEventListener('click', async function () {
+        var key = document.getElementById('buyBookKeyInput').value.trim();
+        var msgEl = document.getElementById('buyBookRedeemMsg');
+        msgEl.textContent = '';
+        msgEl.style.color = '#b91c1c';
+        try {
+          var res = await fetch('/api/paywall/redeem', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ unlock_key: key })
+          });
+          var data = await res.json();
+          if (!res.ok) throw new Error(data.error || 'Mã không hợp lệ');
+          var targetHref = (data.appSlug && data.appSlug !== '*') ? ('/hoc/' + encodeURIComponent(data.appSlug)) : '/';
+          msgEl.style.color = '#166534';
+          msgEl.innerHTML = '✅ Đã kích hoạt thành công: <strong>' + (data.appTitle || 'Tất cả ứng dụng') + '</strong>. <a href="' + targetHref + '" style="text-decoration:underline;font-weight:700;">Vào học ngay →</a>';
+        } catch (err) {
+          msgEl.textContent = err.message;
+        }
+      });
+    }
+
+    updatePlanUi();
+  })();
+</script>
+<% } %>
 
 <%- include('../partials/footer') %>
