@@ -1,0 +1,4754 @@
+[
+  {
+    "file": "img_001.jpg",
+    "width": 716,
+    "height": 196,
+    "chapter": "1",
+    "figureCode": "Hình tr.3",
+    "caption": "Hình minh họa trang 3 — Soi da A-Z (Dermatoscopy A-Z",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_002.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.15",
+    "caption": "HÌNH 1.1 Màu đen trong soi da. Trong ví dụ này, nó tương ứng với máu đông (u mạch).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_003.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "1",
+    "figureCode": "Hình tr.15",
+    "caption": "HÌNH 1.3 Màu xanh lam trong soi da. Trong ví dụ này, nó tương ứng với melanin (nốt ruồi).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_004.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.15",
+    "caption": "HÌNH 1.5 Màu trắng trong soi da. Trong ví dụ này, nó tương ứng với bệnh xơ hóa (lichen sclerosus).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_005.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.15",
+    "caption": "HÌNH 1.2 Màu nâu trong soi da. Trong ví dụ này, nó tương ứng với melanin (nốt ruồi).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_006.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "1",
+    "figureCode": "Hình tr.15",
+    "caption": "HÌNH 1.4 Màu xám trong soi da. Trong ví dụ này, nó tương ứng với melanin (nốt ruồi).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_007.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.15",
+    "caption": "HÌNH 1.6 Màu đỏ trong soi da. Trong ví dụ này, nó tương ứng với các mạch máu (ung thư biểu mô tế bào vảy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_008.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.16",
+    "caption": "HÌNH 1.7 Màu vàng trong soi da. Trong ví dụ này, đó là do bã nhờn (nang tuyến bã).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_009.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "1",
+    "figureCode": "Hình tr.16",
+    "caption": "HÌNH 1.9 Tổn thương này chỉ có một phần sắc tố (màu xanh). Tuy nhiên, các cấu trúc có sắc tố này rất có giá trị chẩn đoán (ung thư biểu mô tế bào đáy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_010.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.16",
+    "caption": "HÌNH 1.8 Màu vàng cam trong soi da. Trong ví dụ này, nó tương ứng với các u hạt ở da (bệnh sarcoidosis).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_011.jpg",
+    "width": 407,
+    "height": 178,
+    "chapter": "1",
+    "figureCode": "Hình tr.16",
+    "caption": "HÌNH 1.10 Tùy thuộc vào độ sâu của da, melanin có thể xuất hiện màu đen, nâu, xám hoặc xanh lam khi soi da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_012.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.17",
+    "caption": "HÌNH 1.11 Melanin trong tế bào sắc tố (nốt ruồi).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_013.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.17",
+    "caption": "HÌNH 1.13 Melanin trong các tế bào tân sinh đáy (ung thư tế bào đáy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_014.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.17",
+    "caption": "HÌNH 1.15 Melanin tự do trong lớp hạ bì và trong các tế bào thực bào melanin (viêm da dạng tro).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_015.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.17",
+    "caption": "HÌNH 1.12 Melanin trong tế bào sừng (viêm sừng tiết bã).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_016.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.17",
+    "caption": "HÌNH 1.14 Melanin trong đại thực bào-tế bào sắc tố (bệnh dày sừng dạng lichen).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_017.jpg",
+    "width": 410,
+    "height": 229,
+    "chapter": "1",
+    "figureCode": "Hình tr.17",
+    "caption": "HÌNH 1.16 Tùy thuộc vào độ sâu của vị trí, sự hiện diện của hemoglobin tương ứng với màu đỏ hoặc xanh lam trong soi da, chuyển sang màu đen trong trường hợp huyết khối: (a) u mạch máu; (b) u mạch máu thể hang; (c) u mạch máu bị huyết khối.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_018.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.18",
+    "caption": "HÌNH 1.17 Hemoglobin trong mạch máu (bệnh trứng cá đỏ).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_019.jpg",
+    "width": 407,
+    "height": 275,
+    "chapter": "1",
+    "figureCode": "Hình tr.18",
+    "caption": "HÌNH 1.19 Hemoglobin được chiết xuất, hiển thị màu tím (bệnh Schamberg).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_020.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.18",
+    "caption": "HÌNH 1.18 Hemoglobin thoát mạch trong xuất huyết (xuất huyết dưới lớp sừng).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_021.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "1",
+    "figureCode": "Hình tr.18",
+    "caption": "HÌNH 1.20 Màu vàng là kết quả của sự hiện diện của bã nhờn (nang biểu bì).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_022.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.19",
+    "caption": "HÌNH 1.21 Màu trắng là kết quả của sự hiện diện của keratin (keratoacanthoma).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_023.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "1",
+    "figureCode": "Hình tr.19",
+    "caption": "HÌNH 1.23 Màu vàng cam do sự xuất hiện của các u hạt trên da (phản ứng thuốc dạng u hạt).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_024.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.19",
+    "caption": "Hình minh họa trang 19 — Soi da A-Z (Dermatoscopy A-Z",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_025.jpg",
+    "width": 556,
+    "height": 419,
+    "chapter": "1",
+    "figureCode": "Hình tr.19",
+    "caption": "HÌNH 1.24 Màu trắng do chứng tăng sinh hạt (lichen planus).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_026.jpg",
+    "width": 403,
+    "height": 305,
+    "chapter": "1",
+    "figureCode": "Hình tr.20",
+    "caption": "HÌNH 1.26 Màu nâu nhạt đồng nhất, HÌNH 1.27 Mạng lưới sắc tố (nốt ruồi). Các vùng màu nâu, xanh lam và xám không có cấu trúc hình thái rõ rệt (nốt ruồi).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_027.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.20",
+    "caption": "FIGURE 1.27 Pigment network (nevus).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_028.jpg",
+    "width": 409,
+    "height": 275,
+    "chapter": "1",
+    "figureCode": "Hình tr.21",
+    "caption": "HÌNH 1.28 Nhiều khối cầu kết tụ (nốt ruồi).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_029.jpg",
+    "width": 405,
+    "height": 305,
+    "chapter": "1",
+    "figureCode": "Hình tr.21",
+    "caption": "HÌNH 1.30 Nhiều vệt ngoại vi (hình vuông) và chân giả (hình tròn) (nốt ruồi Spitz).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_030.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.21",
+    "caption": "HÌNH 1.32 “Các vùng giống lá” (ung thư tế bào đáy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_031.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.21",
+    "caption": "HÌNH 1.29 Nhiều chấm/hạt màu xám (dạng dày sừng lichen).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_032.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.21",
+    "caption": "HÌNH 1.31 Nhiều ổ tế bào hình tròn và hình bầu dục màu xanh xám (ung thư biểu mô tế bào đáy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_033.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.21",
+    "caption": "HÌNH 1.33 Vùng “hình nan hoa” (ung thư biểu mô tế bào đáy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_034.jpg",
+    "width": 409,
+    "height": 308,
+    "chapter": "1",
+    "figureCode": "Hình tr.22",
+    "caption": "HÌNH 1.34 Cấu trúc đồng tâm (ung thư tế bào đáy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_035.jpg",
+    "width": 409,
+    "height": 308,
+    "chapter": "1",
+    "figureCode": "Hình tr.22",
+    "caption": "HÌNH 1.36 Dấu vân tay (tăng sinh sừng tiết bã). HÌNH 1.37 Mô hình dạng não bộ gồm các nếp cuộn và rãnh (tăng sinh",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_036.jpg",
+    "width": 409,
+    "height": 308,
+    "chapter": "1",
+    "figureCode": "Hình tr.22",
+    "caption": "HÌNH 1.35 Nhiều lỗ nhỏ hình tròn hoặc hình bầu dục giống như lỗ hài kịch (mũi tên) (viêm sừng tiết bã).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_037.jpg",
+    "width": 409,
+    "height": 308,
+    "chapter": "1",
+    "figureCode": "Hình tr.22",
+    "caption": "Hình minh họa trang 22 — Soi da A-Z (Dermatoscopy A-Z",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_038.jpg",
+    "width": 409,
+    "height": 324,
+    "chapter": "1",
+    "figureCode": "Hình tr.23",
+    "caption": "HÌNH 1.38 Vùng màu trắng không có hình dạng xác định được- Cấu trúc sinh lý (ung thư biểu mô tế bào vảy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_039.jpg",
+    "width": 405,
+    "height": 305,
+    "chapter": "1",
+    "figureCode": "Hình tr.23",
+    "caption": "HÌNH 1.39 Nhiều mạch máu được biểu thị dưới dạng các chấm (bệnh vảy nến).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_040.jpg",
+    "width": 411,
+    "height": 310,
+    "chapter": "1",
+    "figureCode": "Hình tr.24",
+    "caption": "HÌNH 1.40 Nhiều mạch máu cầu thận hoặc mạch máu xoắn (bệnh Bowen).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_041.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.24",
+    "caption": "HÌNH 1.42 Các mạch máu hình dấu phẩy (vòng tròn) (nốt ruồi ở da).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_042.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.24",
+    "caption": "HÌNH 1.44 Các mạch máu hình kẹp tóc (ung thư biểu mô tế bào vảy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_043.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.24",
+    "caption": "HÌNH 1.41 Các mạch máu thẳng, một số mạch cong và có ít nhánh (ung thư biểu mô tế bào đáy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_044.jpg",
+    "width": 405,
+    "height": 306,
+    "chapter": "1",
+    "figureCode": "Hình tr.24",
+    "caption": "HÌNH 1.43 Các mạch máu phân nhánh (ung thư tế bào đáy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_045.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.24",
+    "caption": "HÌNH 1.45 Các mạch máu không đều dạng đường thẳng (u hắc tố).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_046.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.25",
+    "caption": "HÌNH 1.46 Nhiều hốc mạch máu được phân định rõ ràng (u mạch).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_047.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.25",
+    "caption": "HÌNH 1.48 Quầng sáng trắng bao quanh các cấu trúc mạch máu (ung thư biểu mô tế bào vảy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_048.jpg",
+    "width": 407,
+    "height": 283,
+    "chapter": "1",
+    "figureCode": "Hình tr.25",
+    "caption": "HÌNH 1.50 Vết loét lớn (ung thư tế bào đáy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_049.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.25",
+    "caption": "HÌNH 1.47 Nhiều nang nhỏ bóng loáng giống như mụn thịt (mũi tên) (tăng sinh sừng tiết bã).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_050.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.25",
+    "caption": "HÌNH 1.49 Các vòng tròn màu trắng bao quanh lỗ nang lông (ung thư biểu mô tế bào vảy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_051.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.25",
+    "caption": "HÌNH 1.51 Nhiều vết loét nhỏ nông trên bề mặt (ung thư biểu mô tế bào đáy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_052.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.26",
+    "caption": "HÌNH 1.52 Vệt trắng bóng (vòng tròn) (u hắc tố).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_053.jpg",
+    "width": 406,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.26",
+    "caption": "HÌNH 1.54 Các cụm tế bào hình hoa hồng (hình tròn) (tổn thương tiền ung thư do ánh nắng).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_054.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình tr.26",
+    "caption": "HÌNH 1.53 Các đốm/sợi trắng bóng (vòng tròn) (ung thư biểu mô tế bào đáy).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_055.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.27",
+    "caption": "HÌNH 1.55 Một khối u ác tính được soi dưới kính hiển vi da liễu, hiển thị các vệt trắng bóng (vòng tròn), chỉ nhìn thấy được bằng ánh sáng phân cực (bên phải).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_056.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.27",
+    "caption": "HÌNH 1.56 Một tổn thương dày sừng tiết bã điển hình khi soi da bằng kính hiển vi với các lỗ giống mụn đầu đen (vòng tròn) và các nang giống mụn cám (hình vuông), chỉ có thể nhìn thấy bằng kính hiển vi soi da không phân cực (bên trái).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_057.jpg",
+    "width": 388,
+    "height": 292,
+    "chapter": "2",
+    "figureCode": "Hình tr.28",
+    "caption": "HÌNH 1.57 Một khối u biểu bì đáy với các mạch máu rõ rệt, nổi bật hơn và có màu đỏ nhạt dưới kính hiển vi soi da phân cực (bên phải).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_058.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.31",
+    "caption": "HÌNH 2.1 Mẫu lưới.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_059.jpg",
+    "width": 408,
+    "height": 379,
+    "chapter": "2",
+    "figureCode": "Hình tr.31",
+    "caption": "HÌNH 2.3 Nốt ruồi với sự kết hợp giữa các dạng lưới và dạng cầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_060.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.31",
+    "caption": "HÌNH 2.2 Mẫu hình cầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_061.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.31",
+    "caption": "HÌNH 2.4 Mẫu hình “hình sao”, đặc trưng của nốt ruồi Spitz.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_062.jpg",
+    "width": 408,
+    "height": 369,
+    "chapter": "2",
+    "figureCode": "Hình tr.32",
+    "caption": "HÌNH 2.5 Mẫu màu xanh đồng nhất của nốt ruồi xanh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_063.jpg",
+    "width": 406,
+    "height": 345,
+    "chapter": "2",
+    "figureCode": "Hình tr.32",
+    "caption": "HÌNH 2.6 Mẫu lưới được xác định bởi các đường màu nâu giao nhau tạo thành một mạng lưới.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_064.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.32",
+    "caption": "HÌNH 2.7 Mạng lưới sắc tố trong nốt ruồi tương đối đồng nhất về màu sắc, độ dày của các đường và sự phân bố sắc tố, và mờ dần một cách mượt mà ở vùng ngoại vi của nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_065.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.33",
+    "caption": "HÌNH 2.8 Một nốt ruồi dạng lưới có các vùng sắc tố sẫm màu hơn và các đường mạng lưới dày lên cục bộ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_066.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.33",
+    "caption": "HÌNH 2.9 Một kiểu hình cầu đặc trưng bởi các cấu trúc tròn hoặc hình bầu dục, màu nâu, được phân định rõ ràng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_067.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.34",
+    "caption": "HÌNH 2.10 Một nốt ruồi trong da điển hình với Các hạt hình cầu có kích thước lớn nhưng đồng nhất về kích thước, màu sắc và sự phân bố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_068.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.34",
+    "caption": "HÌNH 2.12 Một nốt ruồi có nhiều hạt nhỏ li ti, có thể được mô tả như những chấm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_069.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.34",
+    "caption": "HÌNH 2.14 Các mạch máu hình dấu phẩy thường hiển thị không rõ nét hoặc mờ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_070.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.34",
+    "caption": "HÌNH 2.11 Mẫu “đá cuội” bao gồm các khối cầu lớn và có hình dạng gần như đa giác.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_071.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.34",
+    "caption": "HÌNH 2.13 Các mạch máu dạng “dấu phẩy” là những cấu trúc mạch máu thẳng, ngắn, dày và cong.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_072.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.34",
+    "caption": "HÌNH 2.15 Thông thường, các mạch hình dấu phẩy nằm bên trong các giọt sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_073.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.35",
+    "caption": "HÌNH 2.16 Trong nốt ruồi giảm sắc tố, các mạch hình dấu phẩy không liên quan đến các hạt cầu, vì các hạt cầu không thể nhìn thấy được.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_074.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.35",
+    "caption": "HÌNH 2.18 Một nốt ruồi có cấu trúc kết hợp gồm các hạt hình cầu ở trung tâm và mạng lưới ở ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_075.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.35",
+    "caption": "HÌNH 2.17 Một nốt ruồi được quan sát bằng kính hiển vi da liễu cho thấy các mạch máu phân nhánh dài, thẳng, trông tương tự như cấu trúc mạch máu thường thấy trong ung thư biểu mô tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_076.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.35",
+    "caption": "HÌNH 2.19 Một nốt ruồi có đặc điểm là dạng lưới và viền ngoài gồm các hạt màu nâu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_077.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.35",
+    "caption": "HÌNH 2.20 Một nốt ruồi có đặc điểm là hình cầu và viền ngoài gồm các hạt cầu màu nâu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_078.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.36",
+    "caption": "HÌNH 2.21 Các sợi lông tận cùng là dấu hiệu rất rõ ràng của một nốt ruồi bẩm sinh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_079.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.36",
+    "caption": "HÌNH 2.23 Giảm sắc tố quanh nang lông là một dấu hiệu điển hình khác của nốt ruồi bẩm sinh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_080.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.36",
+    "caption": "HÌNH 2.22 Một nốt ruồi bẩm sinh điển hình với dạng hình viên đá (các khối đa giác lớn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_081.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.36",
+    "caption": "HÌNH 2.24 Mạng lưới \"mục tiêu\" của nốt ruồi bẩm sinh được đặc trưng bởi sự hiện diện của các chấm/hạt màu nâu bên trong các lỗ của mạng lưới.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_082.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.37",
+    "caption": "HÌNH 2.25 Các “khối cầu mục tiêu” của nốt ruồi bẩm sinh được đặc trưng bởi sự hiện diện của một chấm tối hơn ở trung tâm của khối cầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_083.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.37",
+    "caption": "HÌNH 2.26 Quầng sáng trắng bao quanh các nốt sần hoặc mạch máu dạng chấm là một đặc điểm phổ biến khác của nốt ruồi bẩm sinh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_084.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.38",
+    "caption": "HÌNH 2.27 Một nốt ruồi trên da đầu được đặc trưng bởi hình dạng hình cầu khi soi da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_085.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.38",
+    "caption": "HÌNH 2.29 Một ví dụ điển hình về nốt ruồi “hình nhật thực”, đặc trưng bởi vùng giảm sắc tố trung tâm và mạng lưới sắc tố ở ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_086.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.38",
+    "caption": "HÌNH 2.31 Một nốt ruồi ở da mặt, được đặc trưng bởi hình dạng hình cầu khi soi da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_087.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.38",
+    "caption": "HÌNH 2.28 Một nốt ruồi dạng nhú ở da, khi soi dưới kính hiển vi cho thấy hiện tượng giảm sắc tố và các mạch máu hình dấu phẩy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_088.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.38",
+    "caption": "HÌNH 2.30 Một nốt ruồi da đầu dạng “nhật thực” khác với vùng giảm sắc tố trung tâm và hình cầu ở ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_089.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.38",
+    "caption": "HÌNH 2.32 Một nốt ruồi tăng sắc tố trên mặt, khi soi dưới kính hiển vi cho thấy sắc tố không có cấu trúc bị gián đoạn bởi các lỗ nang lông màu trắng (mạng lưới giả).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_090.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.39",
+    "caption": "HÌNH 2.33 Da vùng đầu chi được quan sát bằng kính hiển vi soi da. Các rãnh mỏng hơn các gờ, và các lỗ tiết của tuyến mồ hôi ngoại tiết nằm trên các gờ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_091.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.39",
+    "caption": "HÌNH 2.35 Ở các nốt ruồi tăng sắc tố, phần trung tâm có thể được đặc trưng bởi sự tăng sắc tố lan tỏa trên các rãnh và gờ. Ở vùng ngoại vi, rõ ràng là sắc tố có xu hướng theo các rãnh và không ảnh hưởng đến các gờ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_092.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.39",
+    "caption": "HÌNH 2.34 Mẫu rãnh song song được đặc trưng bởi sắc tố trên các rãnh chứ không phải trên các gờ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_093.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.39",
+    "caption": "HÌNH 2.36 Mẫu rãnh song song hai đường bao gồm hai đường màu song song trên mỗi rãnh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_094.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.40",
+    "caption": "HÌNH 2.37 Một nốt ruồi bẩm sinh ở vùng đầu chi được đặc trưng bởi hình dạng “hạt đậu trong vỏ”, bao gồm sắc tố trên các rãnh và các chấm sắc tố bên trong các lỗ tuyến mồ hôi trên các gờ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_095.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.40",
+    "caption": "HÌNH 2.38 Hoa văn dạng lưới thực chất là một mạng lưới gồm các đường rãnh song song và các đường màu thẳng đứng cắt ngang các gờ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_096.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.40",
+    "caption": "HÌNH 2.39 Mẫu sợi bao gồm các đường sắc tố song song định hướng vuông góc với hướng của các rãnh và gờ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_097.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.41",
+    "caption": "HÌNH 2.40 Một nốt ruồi dưới móng nhô ra như một dải móng che phủ chưa đến một phần ba móng tay. Tấm này có màu sắc tương đối đồng đều.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_098.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.41",
+    "caption": "HÌNH 2.41 U hắc tố dưới móng dạng dải móng che phủ hơn một nửa móng và bao gồm các vùng có cường độ sắc tố khác nhau.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_099.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.42",
+    "caption": "HÌNH 2.42 Một nốt ruồi ở âm hộ được đặc trưng bởi hình dạng hình cầu khi soi da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_100.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.42",
+    "caption": "HÌNH 2.43 Một nốt ruồi trên quy đầu dương vật được đặc trưng bằng kính hiển vi da liễu bởi một mô hình màu nâu không có cấu trúc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_101.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.42",
+    "caption": "HÌNH 2.44 Một nốt ruồi “không điển hình” trên quy đầu dương vật, về mặt lâm sàng có hình dạng bất đối xứng và khi soi da có đặc điểm là vùng đen không có cấu trúc và các hạt màu nâu và đen phân bố không đều.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_102.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.43",
+    "caption": "HÌNH 2.45 Mẫu điển hình của nốt ruồi Spitz không sắc tố bao gồm nhiều mạch máu dạng chấm phân bố tương đối đều đặn, được bao quanh bởi màu trắng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_103.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.43",
+    "caption": "HÌNH 2.46 Trong nốt ruồi Spitz không sắc tố này, các mạch máu lớn hơn và nhô ra như những giọt đỏ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_104.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.43",
+    "caption": "HÌNH 2.47 Một nốt ruồi Spitz không sắc tố hiển thị các mạch máu hình cầu, hình kẹp tóc và ngoằn ngoèo.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_105.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.44",
+    "caption": "HÌNH 2.48 Một nốt ruồi Spitz có sắc tố đặc trưng bởi mô hình hình cầu với mạng lưới màu trắng (sự mất sắc tố dạng lưới) giữa các hình cầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_106.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.44",
+    "caption": "HÌNH 2.50 Mẫu hình sao tỏa điển hình của nốt ruồi Reed bao gồm một trung tâm có sắc tố đậm và các vệt tỏa ra xung quanh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_107.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.44",
+    "caption": "HÌNH 2.49 Một nốt ruồi có các hạt hình cầu với màu sắc và kích thước khác nhau, và mạng lưới màu trắng giữa chúng, nhiều khả năng là nốt ruồi Spitz hơn là nốt ruồi hình cầu thông thường.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_108.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.44",
+    "caption": "HÌNH 2.51 Các vệt tỏa tròn và chân giả ở ngoại vi là đặc trưng của nốt ruồi Reed.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_109.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.45",
+    "caption": "HÌNH 2.52 Một nốt ruồi Reed “cũ” được soi dưới kính hiển vi cho thấy sắc tố đen đồng nhất.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_110.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.45",
+    "caption": "HÌNH 2.53 Quá trình tiến hóa được đề xuất của nốt ruồi Reed: một dạng hình cầu phát triển thành dạng hình sao điển hình và cuối cùng là tăng sắc tố trung tâm và mạng lưới ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_111.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.45",
+    "caption": "HÌNH 2.54 Mẫu hình soi da điển hình của nốt ruồi xanh bao gồm sắc tố xanh đồng nhất hoặc không có cấu trúc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_112.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.45",
+    "caption": "HÌNH 2.55 Khá thường xuyên, nốt ruồi xanh có thể hiển thị các vùng màu trắng khi soi da cùng với màu xanh chủ đạo.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_113.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.46",
+    "caption": "HÌNH 2.56 Một ví dụ về nốt ruồi kết hợp với vùng trung tâm màu xanh đồng nhất, tương ứng với nốt ruồi xanh, trên nền dạng lưới tương ứng với nốt ruồi giao nhau.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_114.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.47",
+    "caption": "HÌNH 2.57 Nốt ruồi hemosiderotic dạng mục tiêu: quầng thâm xuất hiện ở ngoại vi của một nốt ruồi đã có từ trước.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_115.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.47",
+    "caption": "HÌNH 2.59 Vết sẹo còn lại sau khi lành vết thương nghiêm trọng ở nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_116.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.47",
+    "caption": "HÌNH 2.61 Soi da cho thấy các lớp vảy huyết thanh màu vàng ở vùng ngoại vi, rất gợi ý phản ứng chàm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_117.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.47",
+    "caption": "HÌNH 2.58 Soi da cho thấy các nốt sần hình cầu của nốt ruồi ở trung tâm và vùng da đỏ do chấn thương ở ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_118.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.47",
+    "caption": "HÌNH 2.60 Nốt ruồi Meyerson: quầng đỏ kèm vảy nhẹ xuất hiện ở rìa của một nốt ruồi có sẵn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_119.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.47",
+    "caption": "HÌNH 2.62 Nốt ruồi Sutton: quầng giảm sắc tố xuất hiện ở rìa của một nốt ruồi đã có từ trước.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_120.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.48",
+    "caption": "HÌNH 2.63 Soi da cho thấy một nốt ruồi dạng lưới ở trung tâm được bao quanh bởi màu trắng, rõ ràng là trắng hơn vùng da xung quanh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_121.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.48",
+    "caption": "HÌNH 2.64 Một nốt ruồi Sutton ở giai đoạn cuối, khi soi dưới kính hiển vi cho thấy màu trắng và các mạch máu nhỏ, thẳng tương ứng với đám rối mạch máu dưới da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_122.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "2",
+    "figureCode": "Hình tr.48",
+    "caption": "HÌNH 2.65 Một nốt ruồi tế bào hình bóng được đặc trưng về mặt soi da bởi các cấu trúc tròn màu vàng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_123.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.49",
+    "caption": "HÌNH 2.66 Một nốt ruồi xơ cứng được đặc trưng về mặt lâm sàng bởi một vùng tăng sắc tố lệch tâm và khi soi da cho thấy các cấu trúc thoái hóa màu xanh xám và trắng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_124.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.49",
+    "caption": "HÌNH 2.67 Một nốt ruồi tái phát sau khi cắt bỏ bằng phương pháp cạo: soi da cho thấy sắc tố tái phát vẫn nằm trong phạm vi rìa của vết sẹo.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_125.jpg",
+    "width": 411,
+    "height": 290,
+    "chapter": "3",
+    "figureCode": "Hình tr.53",
+    "caption": "HÌNH 3.1 Soi da cho thấy sự bất đối xứng về hình thái của khối u ác tính trước khi nó có thể nhìn thấy bằng mắt thường.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_126.jpg",
+    "width": 407,
+    "height": 294,
+    "chapter": "3",
+    "figureCode": "Hình tr.53",
+    "caption": "HÌNH 3.2 U hắc tố giai đoạn sớm, biểu hiện lâm sàng là một vết đốm nhỏ, đồng nhất, màu nâu nhạt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_127.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.54",
+    "caption": "HÌNH 3.3 U hắc tố ở giai đoạn muộn, đặc trưng bởi phần trung tâm sẫm màu hơn và hình dạng không đều.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_128.jpg",
+    "width": 405,
+    "height": 308,
+    "chapter": "3",
+    "figureCode": "Hình tr.54",
+    "caption": "HÌNH 3.4 U hắc tố ở giai đoạn tiến triển, biểu hiện dưới dạng khối u xuất huyết dạng nốt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_129.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "3",
+    "figureCode": "Hình tr.54",
+    "caption": "HÌNH 3.5 Các nốt ruồi có đặc điểm là màu sắc và hình dạng đối xứng (a, b, c). Ngược lại, u hắc tố có đặc điểm là các phần nhô cao hoặc dạng nốt sần và có nhiều hơn một màu (d).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_130.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.55",
+    "caption": "HÌNH 3.6 Các tổn thương tiền ung thư da dạng dày sừng tiết bã được đặc trưng về mặt lâm sàng bởi bề mặt sần sùi (a), ranh giới rõ nét (b) và vẻ ngoài dính chặt đặc trưng (c, d).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_131.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.55",
+    "caption": "HÌNH 3.7 Ung thư biểu mô tế bào đáy có sắc tố với vùng ngoại vi hơi nhô cao và trong suốt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_132.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.56",
+    "caption": "HÌNH 3.8 Mạng lưới sắc tố không điển hình: Vùng bên trong vòng tròn được đặc trưng bởi mạng lưới sẫm màu hơn với các đường dày hơn và các lỗ nhỏ hơn so với các phần khác của tổn thương.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_133.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.56",
+    "caption": "HÌNH 3.9 Mạng lưới sắc tố không điển hình: Ở phần bên phải, mạng lưới tối hơn, với các đường dày hơn và các lỗ nhỏ hơn so với phần bên trái.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_134.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.57",
+    "caption": "HÌNH 3.10 Sự thoái triển trong giai đoạn đầu của u hắc tố: nhiều hạt màu xám, tương ứng với các tế bào thực bào sắc tố phân tán ở lớp hạ bì trên.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_135.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.57",
+    "caption": "HÌNH 3.12 Các hạt hình cầu không đều về kích thước, màu sắc và sự phân bố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_136.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "3",
+    "figureCode": "Hình tr.57",
+    "caption": "HÌNH 3.14 Vết loang nằm lệch tâm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_137.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.57",
+    "caption": "HÌNH 3.11 Sự thoái triển của u hắc tố ác tính giai đoạn tiến triển: ở vùng thoái triển, màu sắc quan sát được nhạt hơn màu da xung quanh vùng tổn thương (mất sắc tố giống sẹo). Một số hạt màu xám cũng có thể được tìm thấy trong vùng thoái triển.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_138.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.57",
+    "caption": "HÌNH 3.13 Các hạt hình cầu màu xám và nâu không đều, phân bố bất đối xứng trong tổn thương.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_139.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "3",
+    "figureCode": "Hình tr.57",
+    "caption": "HÌNH 3.15 Các vệt và giả túc ngoại vi phân bố không đối xứng do chúng chỉ xuất hiện ở một số phần ngoại vi của tổn thương.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_140.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.58",
+    "caption": "HÌNH 3.16 Các vệt trắng sáng phân bố không đều (vòng tròn). Tiêu chí này chỉ hiển thị rõ khi soi dưới ánh sáng phân cực.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_141.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.58",
+    "caption": "HÌNH 3.18 Lớp màng xanh trắng trong bệnh ung thư hắc tố giai đoạn tiến triển. Màu xanh được nhìn thấy rõ hơn dưới ánh sáng không phân cực.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_142.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.58",
+    "caption": "HÌNH 3.17 Nhiều vệt trắng sáng bóng, chỉ nhìn thấy được dưới ánh sáng phân cực.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_143.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.58",
+    "caption": "HÌNH 3.19 Màn che màu xanh trắng ở giai đoạn nâng cao ung thư hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_144.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.58",
+    "caption": "HÌNH 3.20 Mẫu mạch máu đa dạng: nhiều mạch máu ngoằn ngoèo (vòng tròn), mạch máu dạng chấm và dạng thẳng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_145.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.61",
+    "caption": "HÌNH 3.21 U hắc tố tại chỗ đặc trưng bởi sự thoái triển theo từng giai đoạn gián đoạn: phần lớn tổn thương đã thoái triển nhưng không phát triển xơ hóa. (Có hiện tượng mất sắc tố, nhưng màu sắc không trắng hơn vùng da xung quanh.) Cũng có sự hiện diện của các ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_146.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.61",
+    "caption": "HÌNH 3.22 Các vùng nhỏ, không đều, tăng sắc tố (mũi tên) trong một khối u ác tính tại chỗ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_147.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.62",
+    "caption": "HÌNH 3.23 U hắc tố tại chỗ với các dấu hiệu rõ rệt trên da: các nếp gấp da bên trong tổn thương bị giảm sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_148.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.62",
+    "caption": "HÌNH 3.24 Các đường góc cạnh (đa giác) màu xám đậm/đen trong khối u ác tính tại chỗ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_149.jpg",
+    "width": 407,
+    "height": 299,
+    "chapter": "3",
+    "figureCode": "Hình tr.62",
+    "caption": "HÌNH 3.25 U ác tính dạng đốm nâu ở giai đoạn sớm, biểu hiện dưới dạng một đốm nhỏ, đồng nhất, màu nâu nhạt (a). Khi u ác tính lan rộng ra ngoại vi, nhiều sắc thái nâu hơn sẽ hiện rõ và ranh giới giữa các sắc thái bị mất đi (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_150.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.62",
+    "caption": "HÌNH 3.26 U ác tính dạng nốt sần (Lentigo maligna) ở giai đoạn tiến triển sẽ phát triển thành phần nổi hoặc dạng nốt, tương tự như các loại u hắc tố khác.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_151.jpg",
+    "width": 405,
+    "height": 286,
+    "chapter": "3",
+    "figureCode": "Hình tr.63",
+    "caption": "HÌNH 3.27 Các nốt ruồi trên mặt của người cao tuổi chủ yếu là nốt ruồi ở lớp hạ bì và nổi lên (a). Khi soi da, chúng cho thấy dấu vết của các hạt sắc tố và mạch máu hình dấu phẩy (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_152.jpg",
+    "width": 407,
+    "height": 295,
+    "chapter": "3",
+    "figureCode": "Hình tr.63",
+    "caption": "HÌNH 3.28 Chẩn đoán phân biệt của một đốm sắc tố phẳng trên mặt bao gồm lentigo maligna (a), dày sừng quang hóa có sắc tố (b) và lentigo do ánh nắng mặt trời. dày sừng tiết bã (c).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_153.jpg",
+    "width": 407,
+    "height": 290,
+    "chapter": "3",
+    "figureCode": "Hình tr.63",
+    "caption": "HÌNH 3.29 Mạng lưới giả: sắc tố đồng nhất màu nâu bị gián đoạn bởi các lỗ nang lông không có sắc tố. Nó được tìm thấy trong các tổn thương tế bào hắc tố như lentigo maligna (a), cũng như trong chứng dày sừng tiết bã không giống tế bào hắc tố (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_154.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.63",
+    "caption": "HÌNH 3.30 Bốn tiêu chí chính của LM xuất hiện tuần tự khi khối u tiến triển: các chấm xám (a), các khối cầu xám (b), các lỗ nang không đối xứng (c) và các cấu trúc hình thoi (d).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_155.jpg",
+    "width": 407,
+    "height": 292,
+    "chapter": "3",
+    "figureCode": "Hình tr.64",
+    "caption": "HÌNH 3.31 U ác tính dạng nốt ruồi tiến triển: nhiều cấu trúc hình thoi làm tắc nghẽn các lỗ nang lông (a) và màu xanh cùng các mạch máu bất thường trong phần dạng nốt của tổn thương (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_156.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "3",
+    "figureCode": "Hình tr.64",
+    "caption": "Hình minh họa trang 64 — Soi da A-Z (Dermatoscopy A-Z",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_157.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "3",
+    "figureCode": "Hình tr.64",
+    "caption": "HÌNH 3.33 Màu xám, dưới dạng các chấm, hình cầu, hình tròn, vệt hoặc hình đa giác, là dấu hiệu soi da thường gặp nhất của lentigo maligna.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_158.jpg",
+    "width": 658,
+    "height": 496,
+    "chapter": "3",
+    "figureCode": "Hình tr.65",
+    "caption": "HÌNH 3.34 Mô hình tiến triển soi da của lentigo maligna: (a) các chấm và hạt màu xám bao quanh lỗ nang lông, (b) các hình bán nguyệt trong đường viền của lỗ nang lông, (c) các vòng tròn nang lông màu xám và cấu trúc hình thoi, (d) “vòng tròn trong vòng tròn”, ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_159.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.66",
+    "caption": "HÌNH 3.35 Một tổn thương tiền ung thư da dạng dày sừng tiết bã, hiển thị rõ các nang giống mụn thịt (vòng tròn) và các cấu trúc giống dấu vân tay ở vùng ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_160.jpg",
+    "width": 407,
+    "height": 292,
+    "chapter": "3",
+    "figureCode": "Hình tr.66",
+    "caption": "HÌNH 3.36 Các tổn thương tiền ung thư da có sắc tố (actinic keratoses) có những đặc điểm soi da tương tự với lentigo maligna, chẳng hạn như các chấm xám trên đường viền nang lông (a) và các nang lông có sắc tố không đối xứng và các cấu trúc hình thoi (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_161.jpg",
+    "width": 407,
+    "height": 298,
+    "chapter": "3",
+    "figureCode": "Hình tr.66",
+    "caption": "HÌNH 3.37 U hắc tố da lòng bàn chân giai đoạn sớm biểu hiện dưới dạng một đốm nâu nhỏ đồng nhất (a) và u hắc tố da lòng bàn tay giai đoạn tiến triển hơn với đường viền không đều và nhiều màu sắc (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_162.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.66",
+    "caption": "HÌNH 3.38 U hắc tố lòng bàn tay giai đoạn tiến triển, đặc trưng bởi sự phát triển của phần dạng nốt, loét và xuất huyết.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_163.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.67",
+    "caption": "HÌNH 3.39 Một nốt ruồi lòng bàn tay có đường kính tối đa 5 mm và đối xứng về hình thái.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_164.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình tr.67",
+    "caption": "Hình minh họa trang 67 — Soi da A-Z (Dermatoscopy A-Z",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_165.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.67",
+    "caption": "HÌNH 3.40 Dấu hiệu đặc trưng nhất của xuất huyết dưới móng là đường ranh giới rõ nét ở vùng ngoại vi. Việc loại bỏ lớp sừng bằng phương pháp cơ học thường Cải thiện khả năng chẩn đoán.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_166.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.67",
+    "caption": "HÌNH 3.42 Da bình thường của lòng bàn tay và lòng bàn chân được quan sát dưới kính hiển vi da liễu, với các đường vân và rãnh song song xen kẽ điển hình. Có thể nhìn thấy cả các lỗ tuyến mồ hôi trên các đường vân.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_167.jpg",
+    "width": 387,
+    "height": 272,
+    "chapter": "4",
+    "figureCode": "Hình tr.68",
+    "caption": "HÌNH 3.43 Mẫu rãnh song song của nốt ruồi ở vùng chi (a), và mẫu gờ song song của u hắc tố ở vùng chi (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_168.jpg",
+    "width": 387,
+    "height": 292,
+    "chapter": "4",
+    "figureCode": "Hình tr.68",
+    "caption": "HÌNH 3.45 Nốt ruồi đầu chi. “Dạng lưới” \"Mẫu hình\" này được đặc trưng bởi sự kết hợp của các đường sắc tố song song chạy ngang qua các rãnh và, ngoài ra, các đường sắc tố thẳng đứng trên các gờ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_169.jpg",
+    "width": 387,
+    "height": 293,
+    "chapter": "4",
+    "figureCode": "Hình tr.68",
+    "caption": "HÌNH 3.47 Nốt ruồi đầu chi. “Sợi” Hoa văn này bao gồm các đường sắc tố song song định hướng vuông góc với các rãnh và gờ. Hoa văn này thường thấy ở các vùng chịu trọng lượng của đế giày.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_170.jpg",
+    "width": 387,
+    "height": 292,
+    "chapter": "4",
+    "figureCode": "Hình tr.68",
+    "caption": "HÌNH 3.44 Nốt ruồi ở vùng đầu chi. “Mẫu đường đôi” là một biến thể phổ biến của mẫu rãnh song song, và nó được đặc trưng bởi sự hiện diện của hai đường sắc tố song song trong mỗi rãnh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_171.jpg",
+    "width": 387,
+    "height": 292,
+    "chapter": "4",
+    "figureCode": "Hình tr.68",
+    "caption": "HÌNH 3.46 Nốt ruồi ở vùng đầu chi. \"Kiểu hình hạt đậu trong vỏ\" kết hợp các đường sắc tố song song trên các rãnh với các hạt màu nâu bên trong các lỗ tuyến mồ hôi trên các gờ. Kiểu hình này rất gợi ý đến nốt ruồi bẩm sinh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_172.jpg",
+    "width": 387,
+    "height": 293,
+    "chapter": "4",
+    "figureCode": "Hình tr.68",
+    "caption": "HÌNH 3.48 Nốt ruồi vùng ngoại vi. Ở những nốt ruồi có nhiều sắc tố, việc đánh giá phần ngoại vi có thể cho thấy xu hướng sắc tố lan theo các rãnh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_173.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.69",
+    "caption": "HÌNH 3.49 Mẫu vân song song trong bệnh u hắc tố ở vùng đầu chi. Các đường sắc tố màu nâu dày hơn các đường không có sắc tố. Do đó, sắc tố tập trung trên các vân.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_174.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.69",
+    "caption": "HÌNH 3.50 U hắc tố ở lòng bàn chân không có dạng đường vân song song. Quan sát thấy các mạch máu dạng chấm và sắc tố nâu với sự phân bố không đặc hiệu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_175.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.70",
+    "caption": "HÌNH 3.51 Một khối u ác tính không hiển thị mô hình đường vân song song nhưng có thể được phát hiện bằng thuật toán BRAAFF, do tính bất đối xứng về màu sắc và cấu trúc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_176.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.70",
+    "caption": "HÌNH 3.53 Một khối u ác tính khác không có dạng đường vân song song. Một lần nữa, nó có thể được chẩn đoán bằng thuật toán BRAAFF, do tính bất đối xứng của màu sắc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_177.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.70",
+    "caption": "HÌNH 3.52 Một khối u ác tính không có dạng đường vân song song nhưng vẫn có thể được phát hiện bằng thuật toán BRAAFF, nhờ sự hiện diện của một đốm tăng sắc tố lệch tâm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_178.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.70",
+    "caption": "HÌNH 3.54 U hắc tố ở lòng bàn chân. Việc phát hiện sắc tố trên các rãnh ở rìa tổn thương có thể dẫn đến chẩn đoán nhầm là nốt ruồi ở đầu chi. Tuy nhiên, khi sử dụng thuật toán BRAAFF, sự bất đối xứng của các cấu trúc và sự hiện diện của một đốm không đều lệch ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_179.jpg",
+    "width": 387,
+    "height": 292,
+    "chapter": "4",
+    "figureCode": "Hình tr.71",
+    "caption": "HÌNH 3.55 U hắc tố ở lòng bàn chân. Ở phía bên phải của tổn thương, có thể thấy một mô hình rãnh song song. Tuy nhiên, việc đánh giá tổn thương bằng thuật toán BRAAFF cho thấy sự bất đối xứng của các cấu trúc và một đốm không đều lệch tâm, gợi ý chẩn đoán là u",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_180.jpg",
+    "width": 387,
+    "height": 292,
+    "chapter": "4",
+    "figureCode": "Hình tr.71",
+    "caption": "HÌNH 3.57 Bệnh loạn dưỡng móng do u hắc tố ở mầm móng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_181.jpg",
+    "width": 387,
+    "height": 292,
+    "chapter": "4",
+    "figureCode": "Hình tr.71",
+    "caption": "HÌNH 3.59 U hắc tố ác tính giai đoạn tiến triển bắt nguồn từ mầm móng và lan rộng đến giường móng và vùng da xung quanh (dấu hiệu Hutchinson).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_182.jpg",
+    "width": 387,
+    "height": 292,
+    "chapter": "4",
+    "figureCode": "Hình tr.71",
+    "caption": "HÌNH 3.56 Bệnh tăng sắc tố móng theo chiều dọc luôn bắt nguồn từ nếp gấp móng gần và dần dần lan rộng theo đường thẳng đến nếp gấp móng xa.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_183.jpg",
+    "width": 387,
+    "height": 292,
+    "chapter": "4",
+    "figureCode": "Hình tr.71",
+    "caption": "HÌNH 3.58 Một khối u ác tính hắc tố tiến triển bắt nguồn từ mầm móng nhưng nay đã lan rộng đến giường móng, gây loét và chảy máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_184.jpg",
+    "width": 387,
+    "height": 292,
+    "chapter": "4",
+    "figureCode": "Hình tr.71",
+    "caption": "HÌNH 3.60 Bệnh tăng sắc tố móng do thuốc gây ra. Việc có từ hai móng trở lên bị ảnh hưởng cho thấy nguyên nhân rất có thể là do toàn thân và hầu như loại trừ khả năng ung thư hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_185.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.72",
+    "caption": "HÌNH 3.61 Một nốt ruồi ở mầm móng được thể hiện dưới dạng chứng tăng sắc tố móng theo chiều dọc, che phủ chưa đến một phần ba móng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_186.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.72",
+    "caption": "HÌNH 3.62 Một nốt ruồi dưới móng bẩm sinh che phủ hơn hai phần ba móng tay.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_187.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.72",
+    "caption": "HÌNH 3.63 Màu xám của dải móng trên ảnh soi da cho thấy sắc tố phản ứng hoặc đốm nâu dưới móng, làm giảm khả năng mắc khối u tế bào hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_188.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.72",
+    "caption": "HÌNH 3.64 Xuất huyết dưới móng: màu đỏ trong soi da giúp đánh giá chính xác tổn thương.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_189.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.73",
+    "caption": "HÌNH 3.65 Xuất huyết dưới móng. Ở một số vùng tổn thương, màu sắc là đen, nhưng ranh giới rõ ràng cho phép nhận biết được tình trạng xuất huyết.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_190.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "4",
+    "figureCode": "Hình tr.73",
+    "caption": "HÌNH 3.67 Xuất huyết dưới móng, dễ dàng nhận biết nhờ màu đỏ và vị trí không xuất phát từ nếp gấp móng gần gốc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_191.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.73",
+    "caption": "HÌNH 3.66 Xuất huyết dưới móng. Các giọt đỏ ở vùng ngoại vi của tổn thương là dấu hiệu rõ ràng của xuất huyết dưới móng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_192.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "4",
+    "figureCode": "Hình tr.73",
+    "caption": "HÌNH 3.68 Xuất huyết dưới móng: màu đen có thể gây nhầm lẫn, nhưng việc tổn thương không xuất phát từ nếp gấp móng gần gốc là dấu hiệu rất rõ ràng của xuất huyết dưới móng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_193.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.74",
+    "caption": "HÌNH 3.69 Nốt ruồi dưới móng. Khi soi da, dải sắc tố bao gồm các đường mỏng song song có màu sắc và độ dày đồng nhất.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_194.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.74",
+    "caption": "HÌNH 3.71 U hắc tố dưới móng, đặc biệt là ở giai đoạn tiến triển, có thể chảy máu. Vì vậy, việc phát hiện xuất huyết không loại trừ khả năng mắc u hắc tố. Ở phía bên phải của tổn thương, có thể thấy hiện tượng tăng sắc tố móng theo chiều dọc không đều.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_195.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.74",
+    "caption": "HÌNH 3.70 U hắc tố dưới móng. Về mặt soi da, các đường song song được đặc trưng bởi sự bất đối xứng về cường độ sắc tố, độ dày và khoảng cách giữa chúng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_196.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.74",
+    "caption": "HÌNH 3.72 U hắc tố dưới móng bao phủ toàn bộ bề mặt giường móng và lan rộng ra vùng da xung quanh. Soi da vùng quanh móng cho thấy sắc tố tập trung ở các đường vân.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_197.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.75",
+    "caption": "HÌNH 3.73 Bệnh tăng sắc tố ở niêm mạc thường có tính chất đa ổ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_198.jpg",
+    "width": 409,
+    "height": 296,
+    "chapter": "4",
+    "figureCode": "Hình tr.75",
+    "caption": "HÌNH 3.75 Một nốt ruồi (a) và một u mạch sừng (b) ở vùng sinh dục: cả hai khối u này đều nằm trong chẩn đoán phân biệt với u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_199.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "4",
+    "figureCode": "Hình tr.75",
+    "caption": "HÌNH 3.77 Mẫu đường song song hầu như loại trừ chẩn đoán u hắc tố và là dấu hiệu rất rõ ràng của bệnh hắc tố niêm mạc lành tính.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_200.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.75",
+    "caption": "HÌNH 3.74 Bệnh tăng sắc tố lành tính: trong trường hợp này, việc chẩn đoán phân biệt lâm sàng với u hắc tố ác tính rất khó khăn, vì tổn thương đơn độc và lan rộng ra ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_201.jpg",
+    "width": 405,
+    "height": 296,
+    "chapter": "4",
+    "figureCode": "Hình tr.75",
+    "caption": "HÌNH 3.76 Hầu hết các khối u ác tính ở niêm mạc khi soi da đều có cấu trúc không đều (a), trong khi hầu hết các nốt ruồi có đặc điểm là hình cầu (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_202.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "4",
+    "figureCode": "Hình tr.75",
+    "caption": "HÌNH 3.78 U hắc tố ở môi dưới: việc phát hiện màu xám bằng kính hiển vi soi da nên làm dấy lên nghi ngờ về u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_203.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.76",
+    "caption": "HÌNH 3.79 Bệnh tăng sắc tố lành tính: “mẫu đường song song” và màu nâu là màu duy nhất trong soi da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_204.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.76",
+    "caption": "HÌNH 3.80 U hắc tố dạng nốt biểu hiện dưới dạng một nốt đỏ có đường kính 1 cm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_205.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.76",
+    "caption": "HÌNH 3.81 U hắc tố dạng nốt giai đoạn tiến triển Biểu hiện loét và xuất huyết.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_206.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.77",
+    "caption": "HÌNH 3.82 U hắc tố dạng nốt biểu hiện dưới dạng một nốt đen và một di căn vệ tinh nhỏ bên dưới.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_207.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.77",
+    "caption": "HÌNH 3.84 U hắc tố dạng nốt giai đoạn tiến triển. Sau khi phẫu thuật cắt bỏ, độ dày Breslow là 14 mm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_208.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.77",
+    "caption": "HÌNH 3.83 U hắc tố không sắc tố dạng nốt kèm loét và chảy máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_209.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.77",
+    "caption": "HÌNH 3.85 U hắc tố dạng nốt thường phát triển ở những người không có yếu tố nguy cơ (ví dụ: số lượng nốt ruồi thấp, không có tiền sử gia đình, v.v.).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_210.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.78",
+    "caption": "HÌNH 3.86 U hắc tố có bề mặt sần sùi, dày sừng, rất khó nhận biết trên lâm sàng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_211.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.78",
+    "caption": "HÌNH 3.87 U hắc tố dạng nốt: soi da cho thấy màu xanh và đen, không có bất kỳ đặc điểm nào khác đặc trưng của u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_212.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.78",
+    "caption": "HÌNH 3.88 U hắc tố dạng nốt: soi da cho thấy màu xanh và đen, không có bất kỳ đặc điểm nào khác đặc trưng của u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_213.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.78",
+    "caption": "HÌNH 3.89 U hắc tố dạng nốt: soi da cho thấy màu xanh và đen, không có bất kỳ đặc điểm nào khác đặc trưng của u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_214.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.79",
+    "caption": "HÌNH 3.90 U hắc tố dạng nốt: soi da cho thấy màu xanh và đen, không có bất kỳ đặc điểm nào khác đặc trưng của u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_215.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.79",
+    "caption": "HÌNH 3.92 U hắc tố dạng nốt: mô hình mạch máu đa dạng, bao gồm các mạch máu dạng đường thẳng không điển hình, mạch máu dạng chấm và dạng dấu phẩy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_216.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.79",
+    "caption": "HÌNH 3.91 U hắc tố dạng nốt: các mạch máu dạng đường thẳng không điển hình và không đều.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_217.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.79",
+    "caption": "HÌNH 3.93 Màu đỏ sữa (hồng) theo định nghĩa là dấu hiệu nghi ngờ của u hắc tố. Trong tổn thương này, có thể thấy các mạch máu dạng chấm và cầu thận, các hạt màu nâu và mạng lưới sắc tố ở phía bên trái của tổn thương.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_218.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "4",
+    "figureCode": "Hình tr.80",
+    "caption": "HÌNH 3.94 Một dấu hiệu lâm sàng hữu ích cho Dấu hiệu nhận biết u hắc tố không sắc tố dạng phẳng là bề mặt bóng loáng của nó.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_219.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "4",
+    "figureCode": "Hình tr.80",
+    "caption": "HÌNH 3.95 U hắc tố dạng nốt không sắc tố Thường phát triển thành một nốt sần màu hồng hoặc đỏ phát triển nhanh chóng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_220.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.81",
+    "caption": "HÌNH 3.96 Việc phát hiện các vết tích sắc tố còn sót lại bằng kính hiển vi da liễu giúp tăng cường đáng kể khả năng nhận biết loại u hắc tố không sắc tố này trên lâm sàng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_221.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.81",
+    "caption": "HÌNH 3.98 Ung thư biểu mô tế bào đáy nông được đặc trưng về mặt soi da bởi các mạch máu ngắn dạng đường thẳng và nhiều vết loét.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_222.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.81",
+    "caption": "HÌNH 3.99: Quan sát dưới kính hiển vi thấy dày sừng quang hóa biểu hiện ban đỏ quanh nang lông lan tỏa (hình dạng quả dâu tây).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_223.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.81",
+    "caption": "HÌNH 3.100 Ung thư nội biểu bì (bệnh Bowen) cũng có các mạch máu dạng chấm, nhưng chúng thường có đường kính lớn hơn và cuộn lại (mạch cầu thận). Ngoài ra, các vảy vàng/khối sừng cũng cùng tồn tại.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_224.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.82",
+    "caption": "HÌNH 3.101 U hắc tố không sắc tố dạng phẳng. Dấu hiệu soi da duy nhất là mô hình mạch máu đa dạng, bao gồm các mạch máu dạng chấm và dạng đường thẳng ngắn. Không có hiện tượng xói mòn và khối sừng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_225.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.82",
+    "caption": "HÌNH 3.103 U hắc tố không sắc tố dạng nốt. Một mô hình mạch máu bất thường bao gồm chủ yếu là các mạch máu thẳng, rất ngoằn ngoèo và có đường kính khác nhau.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_226.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.82",
+    "caption": "HÌNH 3.102 Tổn thương dạng dày sừng giống lichen planus. Hình ảnh soi da rất giống với hình ảnh thấy trong u hắc tố không sắc tố phẳng, vì nó bao gồm các mạch máu dạng chấm và ngắn. Không thấy dấu vết của tổn thương dày sừng tiết bã/tàn nhang do ánh nắng mặt t",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_227.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.82",
+    "caption": "HÌNH 3.104 Ung thư biểu mô tế bào vảy kém biệt hóa. Mô hình mạch máu tương tự như trường hợp u hắc tố không sắc tố trước đó. Một số khối keratin cũng có thể được nhìn thấy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_228.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.83",
+    "caption": "HÌNH 3.105 U sarcom da (còn được gọi là u mô bào sợi ác tính). Mô hình mạch máu soi da tương tự như trường hợp u hắc tố không sắc tố trước đó.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_229.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.89",
+    "caption": "HÌNH 4.1 Hình ảnh lâm sàng của các đốm nâu do ánh nắng mặt trời điển hình.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_230.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.89",
+    "caption": "HÌNH 4.3 Một đốm nâu do ánh nắng mặt trời được quan sát bằng kính hiển vi da liễu, hiển thị các đường cong, song song, màu nâu (cấu trúc giống như dấu vân tay).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_231.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.89",
+    "caption": "HÌNH 4.2 Một đốm nâu do ánh nắng mặt trời trên lưng, đặc trưng khi soi da bằng kính hiển vi bởi một mô hình lưới màu nâu tinh tế.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_232.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.89",
+    "caption": "HÌNH 4.4 Một đốm tàn nhang do ánh nắng mặt trời với đường ranh giới rõ nét như \"mọt ăn\". Các cấu trúc màu nâu giống như dấu vân tay và mô hình dạng lưới được quan sát thấy trên vùng da xung quanh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_233.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.89",
+    "caption": "HÌNH 4.6 Các cấu trúc màu xám (vòng tròn xám, chấm xám và đường xám/nâu) được quan sát bằng kính hiển vi da liễu rất đáng nghi ngờ là u hắc tố tại chỗ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_234.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.90",
+    "caption": "HÌNH 4.7 Hình ảnh soi da của một đốm sắc tố hình giọt mực hiển thị mạng lưới sắc tố màu nâu sẫm/đen bị gián đoạn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_235.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.90",
+    "caption": "HÌNH 4.9 Hình ảnh cận cảnh lâm sàng của một tổn thương dày sừng tiết bã điển hình.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_236.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.90",
+    "caption": "HÌNH 4.8 Hình ảnh lâm sàng của bệnh dày sừng tiết bã điển hình.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_237.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.90",
+    "caption": "HÌNH 4.10 Nhiều nang nhỏ giống mụn thịt trong một trường hợp dày sừng tiết bã điển hình.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_238.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.91",
+    "caption": "HÌNH 4.11 Các lỗ giống mụn đầu đen trong bệnh dày sừng tiết bã điển hình.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_239.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.91",
+    "caption": "HÌNH 4.13 Ranh giới rõ nét của tổn thương dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_240.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "4",
+    "figureCode": "Hình tr.91",
+    "caption": "HÌNH 4.12 Mô hình dạng não bộ trong bệnh dày sừng tiết bã điển hình.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_241.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "4",
+    "figureCode": "Hình tr.91",
+    "caption": "HÌNH 4.14 Viêm dày sừng tiết bã kích ứng kèm theo Các mạch hình kẹp tóc và các mạch dày có chấm li ti bao quanh bởi quầng trắng nhạt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_242.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.91",
+    "caption": "HÌNH 4.16 Bệnh dày sừng tiết bã dạng gai với nhiều nang nhỏ và lỗ giống mụn đầu đen.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_243.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.92",
+    "caption": "HÌNH 4.17 Viêm sừng tiết bã dạng lưới với Các đường kẻ dày, thẳng hàng dày đặc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_244.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.92",
+    "caption": "HÌNH 4.18 Bệnh dày sừng tiết bã nhờn Với khối u sừng màu trắng đến vàng che khuất các cấu trúc bên dưới.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_245.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.93",
+    "caption": "HÌNH 4.19 Bệnh lichen phẳng gần như thoái triển hoàn toàn – Hình ảnh giống như dày sừng với các hạt màu nâu xám phân tán khi soi da. Có thể thấy cả phần còn lại của dày sừng tiết bã đã có từ trước.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_246.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.93",
+    "caption": "HÌNH 4.20 U mạch máu hình quả anh đào với các hốc và khối cầu màu đỏ đến tím điển hình. Có thể thấy các đường màu trắng giữa các cấu trúc này.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_247.jpg",
+    "width": 407,
+    "height": 284,
+    "chapter": "5",
+    "figureCode": "Hình tr.94",
+    "caption": "HÌNH 4.21 Hình ảnh lâm sàng của một u mạch máu không điển hình (a). Soi da cho thấy hình thái điển hình của u mạch máu và xác nhận chẩn đoán (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_248.jpg",
+    "width": 407,
+    "height": 289,
+    "chapter": "5",
+    "figureCode": "Hình tr.94",
+    "caption": "HÌNH 4.22 Máu đông trong u mạch máu (angiokera-toma), được quan sát dưới kính hiển vi da liễu dưới dạng các giọt đen. Cũng có thể thấy các khoảng trống màu xanh tím.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_249.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.95",
+    "caption": "HÌNH 4.23 Hình ảnh soi da của u hạt mủ hiển thị các vùng màu đỏ tươi không có cấu trúc liên quan đến các giao điểm màu trắng (các đường trắng).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_250.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.95",
+    "caption": "HÌNH 4.25 Xuất huyết dưới lớp sừng, khi soi da biểu hiện dưới dạng sắc tố đen không có cấu trúc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_251.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.95",
+    "caption": "HÌNH 4.24 Hình ảnh lâm sàng của một vết xuất huyết dưới lớp sừng ở gót chân của một thanh niên (gót chân đen), biểu hiện dưới dạng một vết đỏ đen đồng nhất, có ranh giới rõ ràng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_252.jpg",
+    "width": 405,
+    "height": 290,
+    "chapter": "5",
+    "figureCode": "Hình tr.95",
+    "caption": "HÌNH 4.26 Hình ảnh lâm sàng (a) và hình ảnh soi da (b) của vết xuất huyết được thể hiện trong Hình 4.25 sau khi tiến hành kiểm tra bằng dao mổ, vết thương cho thấy có xuất huyết.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_253.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.96",
+    "caption": "HÌNH 4.27 Hình ảnh lâm sàng của xuất huyết dưới móng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_254.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.96",
+    "caption": "HÌNH 4.29 Hình ảnh lâm sàng của u xơ da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_255.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.96",
+    "caption": "HÌNH 4.31 U xơ da có phần trung tâm màu trắng (Vết sẹo) dạng mảng, được bao quanh bởi một mạng lưới sắc tố màu nâu nhạt tinh tế.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_256.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.96",
+    "caption": "HÌNH 4.28 Soi da vùng xuất huyết dưới móng chỉ bao phủ một phần móng cho thấy một vùng màu đỏ không có cấu trúc và các đốm máu nhỏ xung quanh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_257.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.96",
+    "caption": "HÌNH 4.30 Dấu hiệu lõm hoặc hình cờ sau khi nén ngang vùng tổn thương.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_258.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.96",
+    "caption": "HÌNH 4.32 Một khối u xơ da được quan sát dưới kính hiển vi cho thấy các hạt nhỏ, tròn, màu nâu nhạt nằm trong vùng trắng trung tâm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_259.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.97",
+    "caption": "HÌNH 4.33 Một u xơ da được đặc trưng bởi các đường mạng lưới màu trắng ở trung tâm bao quanh các cấu trúc mạch máu khi soi da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_260.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.97",
+    "caption": "HÌNH 4.34 Một khối u xơ da được quan sát dưới kính hiển vi cho thấy các mạch máu dạng chấm và dạng đường thẳng ngắn bên trong phần trung tâm màu trắng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_261.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.98",
+    "caption": "HÌNH 4.35 Hình ảnh lâm sàng của chứng tăng sản tuyến bã nhờn tương tự như ung thư biểu mô tế bào đáy dạng nốt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_262.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.98",
+    "caption": "HÌNH 4.37 U tuyến mồ hôi ngoại tiết có sắc tố nâu lan tỏa, mô phỏng u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_263.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.98",
+    "caption": "HÌNH 4.36 Soi da vùng tăng sản tuyến bã nhờn cho thấy trung tâm màu trắng lõm, đa thùy, được bao quanh bởi các mạch máu dài, phân nhánh thưa (mạch máu hình vương miện).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_264.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.98",
+    "caption": "HÌNH 4.38 U tuyến mồ hôi ngoại tiết có sắc tố xanh xám, mô phỏng ung thư biểu mô tế bào đáy dạng nốt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_265.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.98",
+    "caption": "HÌNH 4.40 U gai tế bào sáng biểu hiện lâm sàng dưới dạng nốt sần màu hồng đỏ trên thân.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_266.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.99",
+    "caption": "HÌNH 4.41 Soi da cho thấy các chấm đỏ phân bố theo đường thẳng như chuỗi ngọc trai tạo thành hình đa giác, một kiểu hình đặc trưng của u gai tế bào sáng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_267.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.103",
+    "caption": "HÌNH 5.2 Một ví dụ khác về các mạch máu phân nhánh điển hình của ung thư biểu mô tế bào đáy dạng nốt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_268.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.103",
+    "caption": "HÌNH 5.3 Một khối u biểu mô tế bào đáy dạng nốt với các mạch máu phân nhánh dạng cây trên nền mờ và một vết loét ở phần trên.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_269.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.104",
+    "caption": "HÌNH 5.4 Hình ảnh soi da của BCC dạng xơ cứng bì với các mạch máu phân nhánh, các vùng trắng không có cấu trúc và các đốm/sợi trắng bóng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_270.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.104",
+    "caption": "HÌNH 5.6 Soi da một khối u biểu mô tế bào đáy nông ở cẳng chân cho thấy các mạch cầu thận, vảy trắng và các đốm/sợi trắng bóng (vòng tròn đen).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_271.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.104",
+    "caption": "HÌNH 5.5 Ung thư biểu mô tế bào đáy nông, đặc trưng khi soi da là nền trắng đỏ, nhiều vết loét nhỏ và các mạch máu giãn nhỏ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_272.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.104",
+    "caption": "HÌNH 5.7 Một khối u biểu mô tế bào đáy nông ở cẳng chân, được đặc trưng bởi các mạch máu dạng chấm, một vết loét nhỏ ở phần trên của tổn thương và nhiều đốm/ sợi trắng bóng (vòng tròn đen).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_273.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.105",
+    "caption": "HÌNH 5.8 U xơ biểu mô của Pinkus được đặc trưng bằng kính hiển vi da liễu bởi các mạch máu dạng chấm ở ngoại vi và các mạch máu dạng đường thẳng ở trung tâm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_274.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.105",
+    "caption": "HÌNH 5.10 Soi da một khối u tế bào đáy dạng nốt cho thấy các mạch máu phân nhánh, vết loét và một ổ hình bầu dục lớn màu xanh xám (vòng tròn đen).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_275.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.105",
+    "caption": "HÌNH 5.12 Một khối u biểu mô tế bào đáy nông có sắc tố với các vùng hình lá màu nâu nhạt ở ngoại vi (vòng tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_276.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.105",
+    "caption": "HÌNH 5.9 Một khối u ung thư tế bào đáy dạng nốt có sắc tố, khi soi da cho thấy các mạch máu phân nhánh và các chấm, hạt màu xanh xám.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_277.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.105",
+    "caption": "HÌNH 5.11 Nhiều cụm và ổ màu xanh lam là đặc điểm soi da duy nhất của ung thư biểu mô tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_278.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.105",
+    "caption": "HÌNH 5.13 Một khối u biểu mô tế bào đáy nông được quan sát dưới kính hiển vi da liễu, hiển thị nhiều vết loét nhỏ và các vùng hình lá (vòng tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_279.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.106",
+    "caption": "HÌNH 5.14 Các vùng hình nan hoa (mũi tên đỏ) và cấu trúc đồng tâm (mũi tên đen) trong một khối u biểu mô tế bào đáy nông.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_280.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.106",
+    "caption": "HÌNH 5.15 Soi da một khối u ung thư tế bào đáy hỗn hợp cho thấy các mạch máu phân nhánh và màu xanh ở trung tâm, tương ứng với thành phần dạng nốt, và các vùng hình lá màu nâu ở ngoại vi, tương ứng với thành phần bề mặt (mũi tên).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_281.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.108",
+    "caption": "HÌNH 5.18 Hình ảnh soi da của các hố lòng bàn tay với các mạch máu đặc trưng trong hội chứng Gorlin–Goltz.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_282.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.108",
+    "caption": "HÌNH 5.17 Soi da vùng khối u trước đó cho thấy các mạch máu phân nhánh và các chấm, ổ màu xanh xám, gợi ý chẩn đoán ung thư biểu mô tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_283.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.108",
+    "caption": "HÌNH 5.19 Ung thư biểu mô tế bào đáy trước (a) và sau (b) điều trị bằng imiquimod. Sự hiện diện của các cấu trúc sắc tố (vòng tròn) là dấu hiệu đặc trưng của bệnh còn sót lại.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_284.jpg",
+    "width": 408,
+    "height": 292,
+    "chapter": "5",
+    "figureCode": "Hình tr.108",
+    "caption": "HÌNH 5.20 Một khối u tế bào đáy trước (a) và sau (b) khi điều trị bằng imiquimod. Sự biến mất của tất cả các tiêu chí soi da cho thấy rõ ràng khối u đã được loại bỏ hoàn toàn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_285.jpg",
+    "width": 406,
+    "height": 292,
+    "chapter": "5",
+    "figureCode": "Hình tr.109",
+    "caption": "HÌNH 5.21 Ung thư biểu mô tế bào đáy trước (a) và sau (b) điều trị bằng imiquimod. Soi da sau điều trị cho thấy các mạch máu ngắn dạng đường thẳng và màu trắng. Những đặc điểm này không cung cấp nhiều thông tin vì chúng có thể tương ứng với bệnh còn sót lại ho",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_286.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.110",
+    "caption": "HÌNH 5.22 Nhiều tổn thương tiền ung thư do ánh nắng mặt trời trong vùng mô bị ung thư.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_287.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.110",
+    "caption": "HÌNH 5.24 Hình ảnh lâm sàng của tổn thương tiền ung thư da độ II đặc trưng bởi tình trạng đỏ da dữ dội và bong vảy nhẹ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_288.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.110",
+    "caption": "HÌNH 5.26 Soi da vùng dày sừng quang hóa độ I cho thấy mạng lưới giả màu đỏ và các vảy trắng riêng biệt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_289.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.110",
+    "caption": "HÌNH 5.23 Hình ảnh lâm sàng của tổn thương tiền ung thư da độ I. Chỉ thấy một vùng da hơi đỏ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_290.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.110",
+    "caption": "HÌNH 5.25 Hình ảnh lâm sàng của tổn thương dày sừng quang hóa độ III với bề mặt dày sừng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_291.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.110",
+    "caption": "HÌNH 5.27 Một tổn thương dày sừng quang hóa độ I–II được quan sát dưới kính hiển vi da liễu cho thấy nền đỏ xen kẽ với các lỗ nang lông màu trắng (hình dạng quả dâu tây).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_292.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.111",
+    "caption": "HÌNH 5.28 Một tổn thương dày sừng quang hóa độ II, được đặc trưng bằng hình dạng quả dâu tây điển hình khi soi da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_293.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.111",
+    "caption": "HÌNH 5.30 Soi da vùng dày sừng quang hóa độ II–III, cho thấy hình dạng giống quả dâu tây ở một số vùng tổn thương, trong khi các vùng khác được bao phủ bởi lớp vảy dày.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_294.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.111",
+    "caption": "HÌNH 5.32 Mẫu hình soi da điển hình của dày sừng quang hóa có sắc tố bao gồm các nang lông màu trắng và to, cùng với màu nâu ở giữa chúng (mạng lưới giả màu nâu).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_295.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.111",
+    "caption": "HÌNH 5.29 Các cụm tế bào hình hoa thị trong dày sừng quang hóa chỉ nhìn thấy được bằng kính hiển vi phân cực (vòng tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_296.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.111",
+    "caption": "HÌNH 5.31 Một tổn thương dày sừng quang hóa độ III được bao phủ bởi các vảy dày ở trung tâm. Ở vùng ngoại vi, có thể thấy nền đỏ và các lỗ nang lông màu trắng. đã xem.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_297.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.111",
+    "caption": "HÌNH 5.33 Một tổn thương tiền ung thư da (AK) có sắc tố được quan sát bằng kính hiển vi da liễu với các chấm xám (mũi tên), cấu trúc hình thoi (vòng tròn), lỗ nang lông có sắc tố không đối xứng và nang lông to.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_298.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.112",
+    "caption": "HÌNH 5.34 Các chấm xám ở đường viền của nang lông trong tổn thương tiền ung thư da có sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_299.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.112",
+    "caption": "HÌNH 5.35 Hình ảnh lâm sàng của bệnh Bowen.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_300.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.113",
+    "caption": "HÌNH 5.36 Hình ảnh soi da của bệnh Bowen cho thấy các vảy trắng trên bề mặt và các mạch máu dạng chấm và cầu thận phân bố thành từng cụm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_301.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.113",
+    "caption": "HÌNH 5.38 Các cụm mạch máu dạng chấm (hình vuông) và một cụm mạch máu cầu thận (hình tròn) trong bệnh Bowen.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_302.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.113",
+    "caption": "HÌNH 5.37 Các mạch máu cầu thận ở độ phóng đại cao.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_303.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "5",
+    "figureCode": "Hình tr.113",
+    "caption": "HÌNH 5.39 Bệnh Bowen sắc tố được đặc trưng bằng soi da bởi các hạt và chấm màu nâu phân bố thành từng cụm (hình vuông) và thành các đường ngoại vi (hình tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_304.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.114",
+    "caption": "HÌNH 5.40 Một khối u biểu mô vảy phát triển dưới dạng một nốt sần bị loét ở trung tâm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_305.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.114",
+    "caption": "HÌNH 5.42 Vảy trắng vàng trong ung thư biểu mô tế bào vảy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_306.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.114",
+    "caption": "HÌNH 5.41 Một khối u biểu mô vảy phát triển thành dạng mảng cứng và loét.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_307.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.114",
+    "caption": "HÌNH 5.43 Khối keratin màu trắng vàng vô định hình trong ung thư biểu mô tế bào vảy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_308.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.115",
+    "caption": "HÌNH 5.46 Các vòng tròn màu trắng bao quanh các lỗ nang lông trong ung thư biểu mô tế bào vảy (mũi tên).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_309.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.115",
+    "caption": "HÌNH 5.48 Các mạch máu dạng chấm và cầu thận trong ung thư biểu mô tế bào vảy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_310.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.115",
+    "caption": "HÌNH 5.45 Quầng sáng trắng bao quanh các mạch máu trong ung thư biểu mô tế bào vảy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_311.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.115",
+    "caption": "HÌNH 5.47 Các mạch máu hình kẹp tóc trong ung thư biểu mô tế bào vảy (vòng tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_312.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.115",
+    "caption": "HÌNH 5.49 Các mạch máu dạng đường thẳng không đều trong ung thư biểu mô tế bào vảy (vòng tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_313.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.116",
+    "caption": "HÌNH 5.50 Các đốm máu trong khối keratin của ung thư biểu mô tế bào vảy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_314.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.116",
+    "caption": "HÌNH 5.52 Soi da vùng sừng gai thường thấy một khối sừng ở trung tâm và các mạch máu hình kẹp tóc ở ngoại vi, thường được bao quanh bởi màu trắng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_315.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.116",
+    "caption": "HÌNH 5.51 Một ví dụ điển hình về ung thư biểu mô tế bào vảy biệt hóa tốt, hiển thị dưới kính hiển vi da liễu các khối keratin vô định hình, các vòng tròn trắng bao quanh nang lông (hình vuông) và quầng trắng bao quanh mạch máu (hình tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_316.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.116",
+    "caption": "HÌNH 5.53 Một khối u sừng (keratoacanthoma) hiển thị khối sừng trung tâm, các mạch máu hình kẹp tóc ở ngoại vi (mũi tên) và các vòng tròn màu trắng bao quanh nang lông ở ngoại vi (vòng tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_317.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.117",
+    "caption": "HÌNH 5.56 Sự xuất hiện của các mạch máu dạng chấm và cầu thận cho thấy sự tổn thương toàn bộ độ dày thành mạch. của lớp biểu bì (bệnh Bowen).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_318.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.117",
+    "caption": "HÌNH 5.55 Trong bệnh dày sừng quang hóa, các mạch máu thường không được nhìn thấy hoặc nếu có, chúng rất ít, ngắn và thẳng nằm giữa các nang tóc (mạng lưới giả màu đỏ).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_319.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.117",
+    "caption": "HÌNH 5.57 Sự xuất hiện của các mạch máu dạng đường thẳng không đều cho thấy sự xâm lấn vào lớp hạ bì.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_320.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.118",
+    "caption": "HÌNH 5.58 Một khối u biểu mô vảy biệt hóa trung bình có vảy màu trắng vàng (mũi tên đỏ), các vùng trắng không có cấu trúc (mũi tên đen) và các mạch máu hình kẹp tóc ở ngoại vi. Quan sát thấy một vết loét trung tâm (vòng tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_321.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.118",
+    "caption": "HÌNH 5.59 Một nốt sần không sắc tố ở đầu mũi được chẩn đoán lâm sàng là ung thư biểu mô tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_322.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.118",
+    "caption": "HÌNH 5.60 Soi da nốt sần trước đó cho thấy các mạch máu phân nhánh và các hạt màu xanh xám (vòng tròn), đây là những đặc điểm gợi ý ung thư biểu mô tế bào đáy, nhưng cũng có các vòng tròn màu trắng quanh nang lông (hình vuông), đây là đặc điểm gợi ý ung thư bi",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_323.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.119",
+    "caption": "HÌNH 5.61 Một khối u tế bào Merkel đang phát triển nhanh chóng dưới dạng một nốt đỏ (a). Soi da cho thấy nền màu đỏ sữa và các đốm và sợi trắng bóng (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_324.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.119",
+    "caption": "HÌNH 5.62 Một khối u ung thư tế bào Merkel biểu hiện dưới dạng một nốt sần loét, phát triển nhanh chóng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_325.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.119",
+    "caption": "HÌNH 5.63 Soi da khối u trong Hình 5.62 cho thấy mô hình mạch máu đa dạng, nền màu đỏ sữa và các khối keratin.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_326.jpg",
+    "width": 405,
+    "height": 295,
+    "chapter": "6",
+    "figureCode": "Hình tr.120",
+    "caption": "HÌNH 5.64 U xơ vàng không điển hình (a) và u mô bào sợi ác tính (b) biểu hiện lâm sàng dưới dạng các nốt sần không sắc tố bị loét.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_327.jpg",
+    "width": 405,
+    "height": 292,
+    "chapter": "6",
+    "figureCode": "Hình tr.120",
+    "caption": "HÌNH 5.65 Soi da của cả hai khối u cho thấy các vùng màu đỏ và trắng, loét và mô hình mạch máu đa dạng (a,b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_328.jpg",
+    "width": 404,
+    "height": 280,
+    "chapter": "6",
+    "figureCode": "Hình tr.121",
+    "caption": "HÌNH 5.66 Một ví dụ điển hình về bệnh sarcoma Kaposi biểu hiện lâm sàng với các vết và mảng màu tím lan rộng (a). Soi da cho thấy các vùng không có cấu trúc với màu đỏ, tím, xanh lam và trắng (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_329.jpg",
+    "width": 407,
+    "height": 281,
+    "chapter": "6",
+    "figureCode": "Hình tr.121",
+    "caption": "HÌNH 5.67 Biểu hiện lâm sàng điển hình của u mạch máu ác tính vùng đầu và da đầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_330.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.121",
+    "caption": "HÌNH 5.68 Soi da cho thấy các màu đỏ, tím và xanh lam cùng các đường màu trắng (a,b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_331.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.125",
+    "caption": "HÌNH 6.1 Một mảng vảy nến được quan sát dưới kính hiển vi da liễu, hiển thị các mạch máu dạng chấm, phân bố đối xứng và đều đặn, cùng với các vảy trắng trên nền đỏ nhạt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_332.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.125",
+    "caption": "HÌNH 6.3 Mẫu “vòng tròn đỏ” trong mảng vảy nến.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_333.jpg",
+    "width": 405,
+    "height": 295,
+    "chapter": "6",
+    "figureCode": "Hình tr.125",
+    "caption": "HÌNH 6.5 Vảy trắng dày trong tổn thương vảy nến ở da đầu (a), và các mạch máu dạng chấm có thể nhìn thấy được phân bố đối xứng sau khi loại bỏ vảy (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_334.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.125",
+    "caption": "HÌNH 6.2 Các giọt máu nhỏ màu đỏ (dấu hiệu Auspitz) và các mạch máu dạng chấm sau khi loại bỏ vảy trong tổn thương vảy nến tăng sừng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_335.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.125",
+    "caption": "HÌNH 6.4 Viêm quy đầu do vảy nến được quan sát dưới kính hiển vi da liễu cho thấy mô hình mạch máu điển hình với các mạch máu dạng chấm được sắp xếp đều đặn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_336.jpg",
+    "width": 405,
+    "height": 291,
+    "chapter": "6",
+    "figureCode": "Hình tr.125",
+    "caption": "HÌNH 6.6 Vảy trắng dày trong bệnh vảy nến lòng bàn tay và bàn chân (a), và các mạch máu dạng chấm có thể nhìn thấy được sắp xếp đối xứng sau khi loại bỏ vảy (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_337.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.126",
+    "caption": "HÌNH 6.7 Tổn thương vảy nến ở bệnh nhân đang điều trị bằng thuốc sinh học. Soi da cho thấy sự hiện diện của các chấm xuất huyết, cho thấy đáp ứng điều trị tốt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_338.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.126",
+    "caption": "HÌNH 6.8 Phát hiện các mạch máu ngắn, thẳng, cho thấy tình trạng teo da do sử dụng corticosteroid mãn tính.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_339.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.127",
+    "caption": "HÌNH 6.9 Hình ảnh soi da của bệnh viêm da biểu hiện các mạch máu dạng chấm, sắp xếp không đối xứng và không đều (phân bố dạng mảng).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_340.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.127",
+    "caption": "HÌNH 6.10 Vảy vàng, lan tỏa, nông trên bề mặt da trong bệnh viêm da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_341.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.127",
+    "caption": "HÌNH 6.11 Vảy vàng và các mạch máu chấm li ti phân bố rải rác trong bệnh chàm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_342.jpg",
+    "width": 546,
+    "height": 411,
+    "chapter": "6",
+    "figureCode": "Hình tr.127",
+    "caption": "HÌNH 6.12 Hình ảnh lâm sàng của bệnh lichen phẳng ở lòng bàn tay và lòng bàn chân, trông giống như bệnh vảy nến.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_343.jpg",
+    "width": 405,
+    "height": 291,
+    "chapter": "6",
+    "figureCode": "Hình tr.128",
+    "caption": "HÌNH 6.13 Soi da cho thấy dấu hiệu đặc trưng của bệnh lichen planus, đó là các vệt Wickham. Các mạch máu dạng chấm hoặc dạng đường thẳng cũng được nhìn thấy ở vùng ngoại vi (a,b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_344.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.128",
+    "caption": "HÌNH 6.15 Hình ảnh soi da của bệnh vảy phấn hồng cho thấy các vảy trắng mịn ở ngoại vi (vòng cổ) và các mạch máu dạng chấm phân bố không đều.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_345.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.129",
+    "caption": "HÌNH 6.16 Soi da vùng đầu của bệnh lupus ban đỏ dạng đĩa cho thấy các nút nang lông và quầng trắng quanh nang lông là những đặc điểm nổi bật.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_346.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.129",
+    "caption": "HÌNH 6.19 Các vùng trắng không có cấu trúc và giãn mao mạch trong tổn thương lâu năm của bệnh lupus ban đỏ dạng đĩa.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_347.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.130",
+    "caption": "HÌNH 6.20 Soi da vùng sinh dục của bệnh xơ cứng lichen cho thấy vùng da đỏ trung tâm với các mạch máu dạng chấm và ngắn, bao quanh bởi các vùng trắng không có cấu trúc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_348.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.130",
+    "caption": "HÌNH 6.21 Hình ảnh soi da của bệnh xơ cứng lichen ngoài sinh dục cho thấy các vùng trắng không có cấu trúc, các mạch máu dạng đường thẳng và các nút sừng đặc trưng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_349.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.131",
+    "caption": "HÌNH 6.22 Bệnh sarcoidosis da, đặc trưng khi soi da bằng kính hiển vi là các vùng màu vàng/cam trong suốt và các mạch máu ngắn dạng đường thẳng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_350.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.131",
+    "caption": "HÌNH 6.24 Hình ảnh soi da của bệnh hoại tử mỡ cho thấy mô hình mạch máu nổi bật đặc trưng gồm các mạch máu nhỏ, thẳng, phân nhánh, dạng mạng lưới trên nền vàng (a,b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_351.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.131",
+    "caption": "HÌNH 6.23 Bệnh sarcoidosis da, đặc trưng khi soi da bằng kính hiển vi bởi các vùng màu vàng/cam trong suốt và các mạch máu ngắn dạng đường thẳng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_352.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.131",
+    "caption": "HÌNH 6.25 Hình ảnh soi da của u hạt hình vòng cho thấy các mạch máu dạng đường thẳng và nền ban đỏ. Không xác định được mô hình soi da cụ thể nào. Quan sát thấy các mạch máu dạng chấm hoặc đường thẳng trên nền ban đỏ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_353.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.132",
+    "caption": "HÌNH 6.26 Hình ảnh soi da cho thấy u hạt hình vòng với các mạch máu dạng đường thẳng trên nền trắng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_354.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.132",
+    "caption": "HÌNH 6.27 Hình ảnh soi da cho thấy u hạt hình vòng có các mạch máu dạng đường thẳng trên nền hơi trắng và các cấu trúc sắc tố khu trú.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_355.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.132",
+    "caption": "HÌNH 6.28 Bệnh trứng cá đỏ được đặc trưng bởi hình thái mạch máu đặc trưng bao gồm các mạch máu thẳng tạo thành hình đa giác (mạch máu đa giác).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_356.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.132",
+    "caption": "HÌNH 6.29 Một trường hợp bệnh ghẻ Demodex liên quan đến bệnh trứng cá đỏ. Soi da cho thấy các mạch máu đa giác nổi bật và các cấu trúc gai nang lông màu trắng nhô ra từ các lỗ nang lông (vòng tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_357.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.133",
+    "caption": "HÌNH 6.30 Một trường hợp nhiễm Demodex với các cấu trúc gai màu trắng nhô ra từ lỗ nang lông ( đuôi Demodex) có thể quan sát rõ bằng kính hiển vi da liễu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_358.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.133",
+    "caption": "HÌNH 6.32 Hình ảnh lâm sàng của bệnh lupus ban đỏ dạng đĩa.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_359.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.133",
+    "caption": "HÌNH 6.31 Hình ảnh lâm sàng của bệnh trứng cá đỏ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_360.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.133",
+    "caption": "HÌNH 6.33 Soi da giúp phân biệt bệnh trứng cá đỏ dạng sẩn mụn mủ với bệnh lupus ban đỏ dạng đĩa bằng cách làm nổi bật các mụn mủ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_361.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.133",
+    "caption": "HÌNH 6.34 Hình ảnh soi da của bệnh dày sừng lỗ chân lông, đặc trưng bởi viền trắng rõ nét ở ngoại vi (lớp sừng). Quan sát thấy các mạch máu dạng chấm và dạng đường thẳng ở trung tâm tổn thương do teo da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_362.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.134",
+    "caption": "HÌNH 6.35 Các vùng không có mạch máu do phù nề trong bệnh mề đay.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_363.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.134",
+    "caption": "HÌNH 6.36 Các chấm và hạt xuất huyết trong viêm mạch nổi mề đay.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_364.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.135",
+    "caption": "HÌNH 6.37 Một đốm màu vàng cam dưới kính hiển vi da liễu trong một khối u tế bào mast đơn độc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_365.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.135",
+    "caption": "HÌNH 6.38 Bệnh giãn mao mạch dạng đốm dai dẳng, đặc trưng về mặt soi da bởi các mạch máu dạng lưới trên nền đỏ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_366.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.136",
+    "caption": "HÌNH 6.39 Các chấm/hạt màu đỏ, tím tái trên nền nâu đến màu đồng gợi ý chẩn đoán bệnh viêm da xuất huyết sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_367.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.136",
+    "caption": "HÌNH 6.40 Các vùng màu vàng hình tròn/hình bầu dục được bao quanh bởi các mạch máu dạng đường thẳng và chấm trong bệnh vảy phấn đỏ dạng nang lông.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_368.jpg",
+    "width": 409,
+    "height": 309,
+    "chapter": "7",
+    "figureCode": "Hình tr.137",
+    "caption": "HÌNH 6.41 Hình ảnh soi da cho thấy các đường trắng hình sao (các đường trắng xếp theo hình tia) của bệnh ngứa nốt sần kết hợp với vết loét trung tâm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_369.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.137",
+    "caption": "HÌNH 6.42 “Mẫu hình đồng tâm ba vùng” thường gặp trong các bệnh da liễu xuyên thấu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_370.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.138",
+    "caption": "HÌNH 6.43 Hiện tượng “xói mòn hình sao” của bệnh Grover: một vùng bị xói mòn màu vàng hoặc nâu ở trung tâm với các phần nhô ra theo hình tia.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_371.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.138",
+    "caption": "HÌNH 6.44 Bệnh nấm da dạng mảng, hiển thị rõ các mạch máu ngắn dạng đường thẳng dưới kính hiển vi da liễu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_372.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.138",
+    "caption": "HÌNH 6.45 Các “cấu trúc giống tinh trùng”, bao gồm một mạch máu ngắn, cong, thẳng xuất phát từ một mạch máu dạng chấm, trong bệnh u lympho tế bào T ở da (mycosis fungoides).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_373.jpg",
+    "width": 412,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.139",
+    "caption": "HÌNH 6.46 Soi da tổn thương hoại tử của bệnh u nhú dạng lympho biểu hiện lớp vảy màu nâu vàng ở trung tâm và các mạch máu ở ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_374.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.145",
+    "caption": "HÌNH 7.2 Mẫu “Máy bay phản lực với vệt khói”. Ký sinh trùng xuất hiện dưới dạng một cấu trúc hình tam giác nhỏ màu đen/nâu (mũi tên) nằm ở cuối một đường lượn sóng màu trắng (hang).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_375.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.145",
+    "caption": "HÌNH 7.3 Các cấu trúc nhỏ, màu trắng, hình bầu dục được sắp xếp theo đường thẳng dọc theo hang tương ứng với trứng của ký sinh trùng (mũi tên).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_376.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.146",
+    "caption": "HÌNH 7.4 Khía cạnh soi da của viêm bao quy đầu ở người.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_377.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.146",
+    "caption": "HÌNH 7.6 Trứng rận rỗng được nhìn thấy dưới dạng các cấu trúc hình bầu dục màu trắng/xám, bán trong suốt, bám trên thân tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_378.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.146",
+    "caption": "HÌNH 7.5 Soi da các trứng chấy bám chặt vào sợi tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_379.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.146",
+    "caption": "HÌNH 7.7 Trứng sống có màu nâu sẫm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_380.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.147",
+    "caption": "HÌNH 7.8 Hình ảnh soi da của Phthirus pubis.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_381.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.147",
+    "caption": "HÌNH 7.9 Trứng sống (màu nâu) và lớp vỏ trong suốt rỗng (mũi tên) trên cùng một sợi lông, bên trong có một ký sinh trùng non mới sinh (dấu hoa thị).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_382.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.148",
+    "caption": "HÌNH 7.10 Hình ảnh lâm sàng của một trường hợp u nhú lây nhiễm điển hình.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_383.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.148",
+    "caption": "HÌNH 7.12 Soi da vùng da bị bệnh u nhú lây nhiễm cho thấy trung tâm có nhiều thùy, màu trắng vàng và \"mạch máu hình vương miện\" ở ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_384.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.148",
+    "caption": "HÌNH 7.11 Hình ảnh lâm sàng của nhiều tổn thương u nhú lây nhiễm điển hình ở vùng bẹn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_385.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.148",
+    "caption": "HÌNH 7.13 Hình ảnh soi da của bệnh u nhú lây nhiễm cho thấy trung tâm có màu trắng vàng và các mạch máu dạng đường thẳng ở ngoại vi, không cắt ngang trung tâm của tổn thương.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_386.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.149",
+    "caption": "HÌNH 7.14 Hình ảnh lâm sàng của mụn cóc sinh dục, liên quan đến lỗ niệu đạo. Do kích thước của tổn thương và vị trí bị ảnh hưởng, không thể xác định chắc chắn chẩn đoán.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_387.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.149",
+    "caption": "Hình minh họa trang 149 — Soi da A-Z (Dermatoscopy A-Z",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_388.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.149",
+    "caption": "HÌNH 7.15 Nhiều mụn cóc màu trắng nằm trên quy đầu dương vật.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_389.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.150",
+    "caption": "HÌNH 7.17 Hình ảnh soi da của tổn thương được trình bày lâm sàng trong Hình 7.14. Việc thiếu lớp sừng dày ở vùng niêm mạc cho phép quan sát được... Các mạch cầu thận và mạch hình kẹp tóc được bao quanh bởi quầng trắng trên nền trắng đỏ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_390.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.150",
+    "caption": "HÌNH 7.18 Mẫu hình soi da đặc trưng của quầng trắng bao quanh mạch máu (1).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_391.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.150",
+    "caption": "HÌNH 7.19 Mẫu hình soi da đặc trưng của quầng trắng bao quanh mạch máu (2).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_392.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.151",
+    "caption": "HÌNH 7.20 Khía cạnh lâm sàng của một trường hợp điển hình thường gặp mụn cóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_393.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.151",
+    "caption": "HÌNH 7.22 Hình ảnh soi da của mụn cóc thông thường cho thấy nhiều nhú với các chấm đỏ được bao quanh bởi quầng trắng tương ứng với các mạch máu định hướng vuông góc trong lớp hạ bì nhú.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_394.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.151",
+    "caption": "HÌNH 7.24 Xuất huyết và các đốm đỏ trong mụn cóc ở lòng bàn chân.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_395.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.151",
+    "caption": "HÌNH 7.23 Mẫu hình soi da phổ biến nhất của mụn cóc thông thường bao gồm các mạch máu dạng chấm được bao quanh bởi màu trắng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_396.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.151",
+    "caption": "HÌNH 7.25 Nhiều chấm đỏ nhỏ li ti, khi soi da, là đặc điểm điển hình của mụn cóc phẳng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_397.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.152",
+    "caption": "HÌNH 7.26 Phần sau của thân ve và các cặp chân sau của nó được quan sát bằng kính hiển vi soi da; đầu của ký sinh trùng cắm vào da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_398.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.153",
+    "caption": "HÌNH 7.27 Khía cạnh lâm sàng của bệnh ghẻ Demodex biểu hiện dưới dạng phát ban sẩn mụn mủ đỏ trên mặt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_399.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.153",
+    "caption": "HÌNH 7.29 Hình ảnh soi da của bệnh leishmaniasis bao gồm các vùng màu vàng cam lan tỏa, vảy trắng, mạch máu dạng đường thẳng và các cục trắng (nút nang lông).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_400.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.153",
+    "caption": "HÌNH 7.28 Các phần nhô ra dạng vảy màu trắng (\" đuôi Demodex\"), nhô ra khỏi các lỗ nang lông là dấu hiệu của bệnh ghẻ Demodex.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_401.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.153",
+    "caption": "HÌNH 7.30 Dấu hiệu đặc trưng khi soi da của bệnh nấm da toàn thân là các vảy ở vùng ngoại vi di chuyển từ trong ra ngoài (mũi tên).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_402.jpg",
+    "width": 524,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.157",
+    "caption": "HÌNH 8.1 Kết quả soi da đầu ở vùng thái dương (a) và vùng chẩm (b), nơi chúng ta thường quan sát thấy tóc mỏng với tỷ lệ thấp hơn so với tóc dày vừa phải. Tóc dày, chắc khỏe chiếm ưu thế ở những vùng này của da đầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_403.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.157",
+    "caption": "HÌNH 8.2 Lông tơ là một hiện tượng bình thường ở vùng trán (mũi tên).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_404.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.157",
+    "caption": "HÌNH 8.3 Các sợi tóc mới mọc lại ở vị trí thẳng đứng và có đầu nhọn ở phía xa (mũi tên).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_405.jpg",
+    "width": 407,
+    "height": 288,
+    "chapter": "7",
+    "figureCode": "Hình tr.158",
+    "caption": "HÌNH 8.4 Các ví dụ lâm sàng về chứng rụng tóc do di truyền ở bệnh nhân nam: (a) đường chân tóc phía trước bị lùi, chủ yếu ở vùng thái dương và (b) tóc mỏng ở vùng đỉnh đầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_406.jpg",
+    "width": 407,
+    "height": 325,
+    "chapter": "7",
+    "figureCode": "Hình tr.158",
+    "caption": "HÌNH 8.5 Ví dụ lâm sàng về chứng rụng tóc do di truyền ở bệnh nhân nữ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_407.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.158",
+    "caption": "HÌNH 8.6 Mẫu rụng tóc hình cây thông Noel ở một phụ nữ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_408.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.159",
+    "caption": "HÌNH 8.7 Rụng tóc do di truyền với hiện tượng teo nang tóc, tăng sắc tố quanh nang tóc (vòng tròn màu vàng) và sự hiện diện của lông tơ (mũi tên màu đỏ).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_409.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.159",
+    "caption": "HÌNH 8.9 Soi da đầu ở bệnh nhân rụng tóc do di truyền cho thấy các chấm vàng (mũi tên đỏ), nang tóc có một hoặc hai sợi tóc (mũi tên vàng) và nhiều lông tơ (ở giữa).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_410.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.159",
+    "caption": "HÌNH 8.8 Rụng tóc do di truyền (Androgenetic alopecia - AGA) được đặc trưng bằng kính hiển vi soi da đầu bởi sự thu nhỏ nang tóc, các chấm vàng (mũi tên đen), nang tóc chỉ có một hoặc hai sợi tóc (mũi tên đỏ) và nhiều lông tơ trong AGA.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_411.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.159",
+    "caption": "HÌNH 8.10 Soi da đầu ở bệnh nhân rụng tóc do di truyền cho thấy các chấm vàng, nang tóc có một hoặc hai sợi tóc, lông tơ và tăng sắc tố quanh nang tóc (vòng tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_412.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.160",
+    "caption": "HÌNH 8.11 So sánh hình ảnh soi da đầu vùng trán (a) và vùng chẩm (b) ở bệnh rụng tóc do nội tiết tố nam.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_413.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.162",
+    "caption": "HÌNH 8.12 Soi da đầu của chứng rụng tóc do di truyền sau 6 tháng điều trị, cho thấy rõ sự giảm số lượng các chấm vàng và sự gia tăng tương ứng số lượng nang tóc có nhiều sợi tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_414.jpg",
+    "width": 407,
+    "height": 317,
+    "chapter": "7",
+    "figureCode": "Hình tr.162",
+    "caption": "HÌNH 8.14 Biểu hiện lâm sàng của bệnh rụng tóc từng mảng ảnh hưởng đến râu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_415.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.162",
+    "caption": "HÌNH 8.16 Ở bệnh nhân trong Hình 8.15, các chi trên cũng bị ảnh hưởng bởi chứng rụng tóc từng mảng lan tỏa.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_416.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.162",
+    "caption": "HÌNH 8.13 Biểu hiện lâm sàng của bệnh rụng tóc từng mảng ảnh hưởng đến da đầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_417.jpg",
+    "width": 407,
+    "height": 288,
+    "chapter": "7",
+    "figureCode": "Hình tr.162",
+    "caption": "HÌNH 8.15 Biểu hiện lâm sàng của bệnh rụng tóc từng mảng lan tỏa ở da đầu (a,b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_418.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.162",
+    "caption": "HÌNH 8.17 Tóc hình dấu chấm than trong chứng rụng tóc từng mảng vùng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_419.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.163",
+    "caption": "HÌNH 8.18 Tóc hình dấu chấm than (ngôi sao màu vàng) và tóc thon (mũi tên màu đen) trong bệnh rụng tóc từng mảng. Ngoài ra, còn có các chấm vàng (vòng tròn đỏ) và tóc đuôi ngựa (mũi tên đỏ).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_420.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.163",
+    "caption": "HÌNH 8.20 Tóc gãy và các chấm đen (vòng tròn đen) trong bệnh rụng tóc từng mảng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_421.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình tr.163",
+    "caption": "HÌNH 8.19 Các sợi tóc hình tròn trong bệnh rụng tóc từng mảng (a,b— (mũi tên đỏ).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_422.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.163",
+    "caption": "HÌNH 8.21 Tóc đuôi ngựa và các chấm vàng trong bệnh rụng tóc từng mảng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_423.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.164",
+    "caption": "HÌNH 8.22 Biểu hiện lâm sàng của chứng nhổ tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_424.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.164",
+    "caption": "HÌNH 8.23 Bệnh nhổ tóc trong chứng nhổ tóc tự phát.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_425.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.165",
+    "caption": "HÌNH 8.24 Tóc xoắn (vòng tròn màu vàng) và tóc \"móc\" (mũi tên màu đỏ) trong chứng nhổ tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_426.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.165",
+    "caption": "HÌNH 8.26 Tóc đỏ rực như ngọn lửa trong chứng nhổ tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_427.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.165",
+    "caption": "HÌNH 8.28 Dấu hiệu chữ V trong chứng nhổ tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_428.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.165",
+    "caption": "HÌNH 8.25 Tóc hình \"móc câu\" (mũi tên đỏ) và dấu hiệu chữ V (vòng tròn vàng) trong chứng nhổ tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_429.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.165",
+    "caption": "HÌNH 8.27 Tóc hình hoa tulip (mũi tên đỏ) và tóc hình ngọn lửa (vòng tròn vàng) trong chứng nhổ tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_430.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.165",
+    "caption": "HÌNH 8.29 Các chấm đen tạo thành \"bụi tóc\" trong chứng nhổ tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_431.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.166",
+    "caption": "HÌNH 8.30 Xuất huyết khu trú do chấn thương trong chứng nhổ tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_432.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.166",
+    "caption": "HÌNH 8.31 Biểu hiện lâm sàng của bệnh nấm da đầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_433.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.166",
+    "caption": "HÌNH 8.32 Lông mọc bất thường trong bệnh nấm da đầu (mũi tên màu vàng).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_434.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.166",
+    "caption": "HÌNH 8.33 Tóc xoắn ốc trong bệnh nấm da đầu (mũi tên đỏ).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_435.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.167",
+    "caption": "HÌNH 8.34 Hình ảnh phóng đại hơn của hình trước đó, làm nổi bật các vảy dày đặc bao quanh các sợi lông xoắn ốc (mũi tên màu vàng).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_436.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.167",
+    "caption": "HÌNH 8.36 Hình ảnh phóng đại hơn của hình trước đó, làm nổi bật các sợi lông \"hình zích zắc\".",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_437.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.167",
+    "caption": "HÌNH 8.35 Lông mọc ngoằn ngoèo trong bệnh nấm da đầu (mũi tên đỏ).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_438.jpg",
+    "width": 407,
+    "height": 295,
+    "chapter": "8",
+    "figureCode": "Hình tr.167",
+    "caption": "HÌNH 8.37 (a,b) Soi da vùng da đầu cho thấy các sợi tóc hình mã Morse và “sợi tóc i” (vòng tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_439.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.168",
+    "caption": "HÌNH 8.38 “Lông i” trong bệnh nấm da đầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_440.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.168",
+    "caption": "HÌNH 8.40 Biểu hiện lâm sàng của chứng rụng tóc xơ hóa vùng trán.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_441.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.168",
+    "caption": "HÌNH 8.39 Biểu hiện lâm sàng điển hình của bệnh lichen planopilaris.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_442.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.168",
+    "caption": "HÌNH 8.41 Hội chứng Graham-Little-Piccardi-Lassueur. Biểu hiện lâm sàng ở da đầu giống hệt bệnh lichen planopilaris.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_443.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.169",
+    "caption": "HÌNH 8.42 Soi da đầu của bệnh lichen planopilaris điển hình cho thấy các vùng màu hồng trắng và trắng “trống” nang lông (mũi tên) và các vùng hiển thị hiện tượng đóng vảy quanh nang lông, dạng ống đặc trưng (vòng tròn).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_444.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.169",
+    "caption": "HÌNH 8.44 Vảy quanh nang lông mỏng và các vùng màu hồng trắng tương ứng với tình trạng xơ hóa vùng trán trong bệnh rụng tóc xơ hóa vùng trán.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_445.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.169",
+    "caption": "HÌNH 8.43 Hiện tượng đóng vảy quanh nang lông và dạng ống điển hình của bệnh lichen planopilaris.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_446.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.169",
+    "caption": "HÌNH 8.45 Vùng da đỏ nhẹ và các mạch máu dài hình tuyến xung quanh nang tóc bị ảnh hưởng trong bệnh lichen. planopilaris.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_447.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.170",
+    "caption": "HÌNH 8.46 Một sợi tóc đơn lẻ, tách biệt ở khu vực đường chân tóc ban đầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_448.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.170",
+    "caption": "HÌNH 8.48 Soi da bệnh lupus ban đỏ dạng đĩa cho thấy các nút nang lông, vảy trắng, mạch máu ngoằn ngoèo phân nhánh và các vùng trắng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_449.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.170",
+    "caption": "HÌNH 8.47 Biểu hiện lâm sàng của bệnh lupus ban đỏ dạng đĩa ở da đầu, với tình trạng thiếu nang tóc và có ban đỏ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_450.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.170",
+    "caption": "HÌNH 8.49 Các nút nang lông, được nhìn thấy dưới dạng các chấm vàng, vùng trắng và một số mạch máu trong một trường hợp lupus ban đỏ dạng đĩa.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_451.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.171",
+    "caption": "HÌNH 8.50 Soi da tổn thương của bệnh lupus ban đỏ dạng đĩa cho thấy một vài nút nang lông, mạch máu dạng đường thẳng và các vùng màu nâu xám, vùng màu nâu xám này tương ứng với tình trạng mất kiểm soát sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_452.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.171",
+    "caption": "HÌNH 8.52 Soi da vùng da bị viêm nang lông rụng tóc cho thấy các vùng “trống”, mụn mủ quanh nang lông, tóc mọc thành chùm và các ổ xuất huyết.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_453.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.171",
+    "caption": "HÌNH 8.51 Biểu hiện lâm sàng của viêm nang lông rụng tóc: mảng rụng tóc với mụn mủ quanh nang lông và tóc mọc thành chùm ở vùng ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_454.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.171",
+    "caption": "HÌNH 8.53 Các nang tóc mọc thành từng chùm rõ rệt, với nhiều sợi tóc mọc ra từ một nang tóc duy nhất, và vảy quanh nang tóc màu vàng đậm trong bệnh viêm nang lông rụng tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_455.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.172",
+    "caption": "HÌNH 8.54 Các vùng “trống”, vảy vàng quanh nang lông và mụn mủ nang lông (vòng tròn) trong bệnh viêm nang lông rụng tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_456.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.174",
+    "caption": "HÌNH 8.55 Tình trạng rụng tóc một bên ở vùng thái dương trán trong một trường hợp rụng tóc hình tam giác ở vùng thái dương.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_457.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.175",
+    "caption": "HÌNH 8.56 Ví dụ lâm sàng (a) và hình ảnh hiển vi (b) của monilethrix.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_458.jpg",
+    "width": 407,
+    "height": 297,
+    "chapter": "8",
+    "figureCode": "Hình tr.175",
+    "caption": "HÌNH 8.57 Soi da đầu của cây monilethrix. (Ảnh do Tiến sĩ Rakowska cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_459.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.175",
+    "caption": "HÌNH 8.58 Soi da đầu vùng tóc bị bệnh xoắn tóc dạng nốt ở độ phóng đại thấp (a) và cao hơn (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_460.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.175",
+    "caption": "HÌNH 8.59 Hình ảnh hiển vi của trichorrhexis invaginata.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_461.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.176",
+    "caption": "HÌNH 8.60 Hình ảnh soi da đầu của bệnh tóc xoắn ngược trong hội chứng Netherton.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_462.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.176",
+    "caption": "HÌNH 8.62 Hình ảnh trước đó về bệnh rụng tóc từng mảng ở độ phóng đại cao hơn (a,b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_463.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.176",
+    "caption": "HÌNH 8.61 Soi da vùng đầu xa của sợi tóc cho thấy hiện tượng chẻ ngọn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_464.jpg",
+    "width": 407,
+    "height": 297,
+    "chapter": "8",
+    "figureCode": "Hình tr.176",
+    "caption": "HÌNH 8.63 Soi da vùng lông xoắn (a,b). (Ảnh do Tiến sĩ Rakowska cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_465.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.177",
+    "caption": "HÌNH 8.64 Soi da vùng lông vòng cho thấy các sợi lông có vùng màu trắng dọc theo thân lông.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_466.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.177",
+    "caption": "HÌNH 8.65 Khía cạnh lâm sàng của chứng rụng tóc liên quan đến chứng lông vòng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_467.jpg",
+    "width": 409,
+    "height": 298,
+    "chapter": "8",
+    "figureCode": "Hình tr.183",
+    "caption": "HÌNH 9.1 Hình ảnh lâm sàng và soi da điển hình của nốt ruồi ở người lớn. Chúng là nốt ruồi ở lớp hạ bì và có dạng nốt sần về mặt lâm sàng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_468.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.183",
+    "caption": "HÌNH 9.3 Giai đoạn sớm của u hắc tố ác tính dạng lentigo maligna. Các tiêu chí soi da (các chấm/hạt màu xám) rất khó nhận biết và khó phát hiện.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_469.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.183",
+    "caption": "HÌNH 9.5 Tổn thương tiền ung thư da dạng dày sừng sắc tố, quan sát dưới kính hiển vi thấy nhiều chấm xám.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_470.jpg",
+    "width": 399,
+    "height": 301,
+    "chapter": "8",
+    "figureCode": "Hình tr.183",
+    "caption": "HÌNH 9.2 Chẩn đoán phân biệt các tổn thương sắc tố phẳng trên mặt người lớn bao gồm lentigo u hắc tố ác tính (a), dày sừng quang hóa có sắc tố (b) và dày sừng tiết bã phẳng/ lentigo do ánh nắng mặt trời (c).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_471.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.183",
+    "caption": "HÌNH 9.4 U hắc tố ác tính dạng nốt ruồi giai đoạn tiến triển. Các đặc điểm soi da lúc này đã rõ ràng, nhưng ở giai đoạn này, chẩn đoán không được xem là sớm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_472.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.183",
+    "caption": "HÌNH 9.6 Các chấm và hạt màu xám cũng được nhìn thấy trong chứng dày sừng tiết bã phẳng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_473.jpg",
+    "width": 405,
+    "height": 290,
+    "chapter": "8",
+    "figureCode": "Hình tr.184",
+    "caption": "HÌNH 9.7 Trong bệnh dày sừng quang hóa có sắc tố, (a) các lỗ nang lông không bị nhiễm sắc tố, trái ngược với những gì được thấy trong bệnh lentigo maligna (b).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_474.jpg",
+    "width": 407,
+    "height": 294,
+    "chapter": "8",
+    "figureCode": "Hình tr.184",
+    "caption": "HÌNH 9.8 Các đường mảnh song song màu nâu giống như dấu vân tay, cho thấy bệnh dày sừng tiết bã/tàn nhang do ánh nắng mặt trời.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_475.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.185",
+    "caption": "HÌNH 9.9 Mạng lưới sắc tố điển hình giữa các lỗ nang lông, cho thấy bệnh dày sừng tiết bã. Tàn nhang do ánh nắng mặt trời.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_476.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.185",
+    "caption": "HÌNH 9.11 Đường viền được phân định rõ ràng hoặc bị mối ăn, cho thấy dày sừng tiết bã/đốm nâu do ánh nắng mặt trời (2).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_477.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.185",
+    "caption": "HÌNH 9.13 Các lỗ nang lông rộng, không có sắc tố, một số bị tắc nghẽn bởi keratin, cho thấy chứng dày sừng quang hóa có sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_478.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.185",
+    "caption": "HÌNH 9.10 Đường viền được phân định rõ ràng hoặc bị mối ăn, cho thấy dày sừng tiết bã/đốm nâu do ánh nắng mặt trời (1).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_479.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.185",
+    "caption": "HÌNH 9.12 Các nang giống mụn thịt, biểu hiện của dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_480.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.185",
+    "caption": "HÌNH 9.14 Các cụm tế bào hình hoa thị bên trong các lỗ nang lông rộng, không có sắc tố, cho thấy chứng dày sừng quang hóa có sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_481.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.186",
+    "caption": "HÌNH 9.15 Vảy mịn và ban đỏ, cả hai đều cho thấy chứng dày sừng quang hóa có sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_482.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "8",
+    "figureCode": "Hình tr.186",
+    "caption": "HÌNH 9.17 Các đường song song màu nâu giống như dấu vân tay phân bố khắp phần lớn tổn thương là một “đặc điểm quan trọng” trong soi da, cho thấy rõ ràng đó là dày sừng tiết bã/tàn nhang do ánh nắng mặt trời.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_483.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.186",
+    "caption": "Hình minh họa trang 186 — Soi da A-Z (Dermatoscopy A-Z",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_484.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "9",
+    "figureCode": "Hình tr.186",
+    "caption": "HÌNH 9.18 Các đường song song màu nâu giống như dấu vân tay chỉ xuất hiện ở một phần nhỏ của tổn thương (vòng tròn). Kiểu phân bố này không đủ để phân loại tổn thương một cách chắc chắn là dày sừng tiết bã. Tàn nhang do ánh nắng mặt trời. Thực chất, đây là một",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_485.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.187",
+    "caption": "HÌNH 9.19 Trong tổn thương này, không tìm thấy bất kỳ tiêu chí nào trong sáu tiêu chí không phải u hắc tố; do đó, nó được coi là đáng ngờ. Tuy nhiên, đây là một dạng dày sừng giống lichen planus.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_486.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.187",
+    "caption": "HÌNH 9.21 Trong trường hợp này, một trong sáu tiêu chí không phải u hắc tố nổi bật, đó là các nang lông màu trắng, rất có thể là dấu hiệu của dày sừng quang hóa có sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_487.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.187",
+    "caption": "HÌNH 9.20 Trong tổn thương này, không tìm thấy bất kỳ tiêu chí nào trong sáu tiêu chí không phải u hắc tố; do đó, nó được coi là đáng ngờ. Mặc dù hầu như không có đặc điểm soi da nào của lentigo maligna, đây vẫn là một u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_488.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.187",
+    "caption": "HÌNH 9.22 Sự hiện diện rõ ràng của một trong sáu tiêu chí không phải u hắc tố là nổi bật, cụ thể là mạng lưới điển hình giữa các nang lông, đặc trưng cho đốm nâu do ánh nắng mặt trời này.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_489.jpg",
+    "width": 408,
+    "height": 308,
+    "chapter": "9",
+    "figureCode": "Hình tr.187",
+    "caption": "HÌNH 9.23 Mặc dù về mặt lâm sàng, tổn thương này khá đáng ngờ, nhưng soi da cho thấy các vòng tròn màu trắng là đặc điểm nổi bật. Đây là chứng dày sừng quang hóa có sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_490.jpg",
+    "width": 395,
+    "height": 298,
+    "chapter": "9",
+    "figureCode": "Hình tr.188",
+    "caption": "HÌNH 9.24 Trong tổn thương này, không tìm thấy bất kỳ tiêu chí nào trong sáu tiêu chí không phải u hắc tố; do đó, nó được coi là đáng ngờ. Mặc dù hầu như không phát hiện thấy bất kỳ đặc điểm soi da nào của lentigo maligna, đây vẫn là một u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_491.jpg",
+    "width": 395,
+    "height": 298,
+    "chapter": "9",
+    "figureCode": "Hình tr.188",
+    "caption": "HÌNH 9.26 Sự hiện diện của các nang lông không sắc tố và ban đỏ cho phép chẩn đoán dày sừng quang hóa.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_492.jpg",
+    "width": 395,
+    "height": 298,
+    "chapter": "9",
+    "figureCode": "Hình tr.188",
+    "caption": "HÌNH 9.25 Trong trường hợp này, một trong sáu tiêu chí không phải u hắc tố nổi bật: đường viền được phân định rõ ràng. Đây là chứng dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_493.jpg",
+    "width": 395,
+    "height": 298,
+    "chapter": "9",
+    "figureCode": "Hình tr.188",
+    "caption": "HÌNH 9.27 Có thể thấy một mạng lưới sắc tố điển hình ở vùng ngoại vi của tổn thương. Tuy nhiên, đây không phải là đặc điểm nổi bật của tổn thương; do đó, nó không đủ để phân loại chính xác tổn thương này. Đây được gọi là dày sừng tiết bã/tàn nhang do ánh nắng ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_494.jpg",
+    "width": 396,
+    "height": 298,
+    "chapter": "9",
+    "figureCode": "Hình tr.188",
+    "caption": "HÌNH 9.28 Trong tổn thương này, một trong sáu tiêu chí không phải u hắc tố nổi bật: mạng lưới điển hình giữa các nang lông. Đây là một đốm nâu do ánh nắng mặt trời.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_495.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.189",
+    "caption": "HÌNH 9.29 Không thể xác định được bất kỳ tiêu chí nào trong sáu tiêu chí không phải u hắc tố của thuật toán. Do đó, tổn thương này phải được coi là đáng ngờ, mặc dù không thể thấy bất kỳ đặc điểm soi da nào của lentigo maligna. Thực tế, đây là một u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_496.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.189",
+    "caption": "HÌNH 9.30 Sự hiện diện của các nang lông không sắc tố và ban đỏ cho phép chẩn đoán dày sừng quang hóa.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_497.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.191",
+    "caption": "HÌNH 9.31 Mẫu hình “tia sáng” trên kính hiển vi da liễu, bao gồm vùng trung tâm có sắc tố đậm và các vệt ở ngoại vi bắt đầu từ trung tâm tổn thương và lan rộng ra phía ngoại vi theo hình tia.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_498.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "9",
+    "figureCode": "Hình tr.191",
+    "caption": "HÌNH 9.33 Mẫu đồng nhất trong nốt ruồi Reed. Ở giai đoạn này, nốt ruồi này giống với nốt ruồi \"đen\" thường thấy ở những người có làn da sẫm màu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_499.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.191",
+    "caption": "HÌNH 9.32 Một hình ảnh tương tự như hình trước. Sự khác biệt duy nhất (và không đáng kể) là sự hiện diện của các khối cầu ở đầu xa của các vệt (chân giả).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_500.jpg",
+    "width": 407,
+    "height": 308,
+    "chapter": "9",
+    "figureCode": "Hình tr.191",
+    "caption": "HÌNH 9.34 Mẫu lưới trong nốt ruồi Reed. Nhiều nốt ruồi Reed có hoa văn hình sao sau khi ổn định sẽ trông giống như nốt ruồi này.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_501.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.192",
+    "caption": "HÌNH 9.35 Nhiều hạt màu nâu được bao quanh bởi một mạng lưới màu trắng. Đây là hình thái điển hình của nốt ruồi Spitz có sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_502.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.192",
+    "caption": "HÌNH 9.37 Đây là một nốt ruồi Reed đặc trưng bởi cấu trúc đa thành phần và các hạt hình cầu bất thường. Hình ảnh soi da cho thấy tổn thương này giống u hắc tố hơn là nốt ruồi, và vì lý do đó, việc cắt bỏ tổn thương là hoàn toàn hợp lý.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_503.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.192",
+    "caption": "HÌNH 9.36 Nhiều hạt màu nâu được bao quanh bởi một mạng lưới màu trắng trong nốt ruồi Spitz có sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_504.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.192",
+    "caption": "HÌNH 9.38 Mẫu hình soi da của một nốt ruồi Spitz không sắc tố điển hình bao gồm nhiều mạch máu dạng chấm được bao quanh bởi màu trắng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_505.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.193",
+    "caption": "HÌNH 9.39 Nốt ruồi Spitz: Nhiều mạch máu dạng chấm nhỏ được bao quanh bởi màu trắng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_506.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.193",
+    "caption": "HÌNH 9.41 Một nốt ruồi Spitz không điển hình, khi soi dưới kính hiển vi trông giống như u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_507.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.193",
+    "caption": "HÌNH 9.43 Một nốt ruồi Spitz không điển hình, khi soi dưới kính hiển vi giống hệt một nốt ruồi Spitz không sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_508.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.193",
+    "caption": "HÌNH 9.40 Soi da một nốt ruồi Spitz dạng nốt sần cho thấy các mạch máu hình \"dấu phẩy\" hoặc hình \"kẹp tóc\" hoặc thậm chí là các mạch máu bất thường dạng đường thẳng, luôn được bao quanh bởi màu trắng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_509.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.193",
+    "caption": "HÌNH 9.42 Một nốt ruồi Spitz không điển hình, khi soi dưới kính hiển vi da liễu có hình dạng giống u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_510.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.193",
+    "caption": "HÌNH 9.44 U hắc tố dạng Spitz được đặc trưng về mặt soi da bởi cấu trúc đa thành phần, nhiều hạt cầu và các đường trắng bóng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_511.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.194",
+    "caption": "HÌNH 9.45 U hắc tố dạng Spitz giống với nốt ruồi Reed.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_512.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.194",
+    "caption": "HÌNH 9.46 U hắc tố dạng Spitz với nhiều khối cầu được bao quanh bởi một mạng lưới màu trắng \"ngụy trang\" như một nốt ruồi Spitz.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_513.jpg",
+    "width": 598,
+    "height": 411,
+    "chapter": "9",
+    "figureCode": "Hình tr.196",
+    "caption": "HÌNH 9.47 Một bệnh nhân có nhiều nốt ruồi, tất cả đều có biểu hiện bất thường về hình thái da liễu, nhưng các tổn thương này có hình dạng tương tự nhau. Không có tổn thương nào trông khác biệt so với những tổn thương khác.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_514.jpg",
+    "width": 598,
+    "height": 419,
+    "chapter": "9",
+    "figureCode": "Hình tr.196",
+    "caption": "HÌNH 9.48 Đây là một bệnh nhân có nhiều nốt ruồi không điển hình. Tất cả các tổn thương, trừ một tổn thương (mũi tên), đều có hình thái soi da tương tự. Tổn thương này đã được cắt bỏ và chẩn đoán là u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_515.jpg",
+    "width": 580,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.197",
+    "caption": "HÌNH 9.49 Hình ảnh toàn thân của một bệnh nhân 60 tuổi trong lần khám theo dõi cho thấy một tổn thương mới chưa từng có trước đó.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_516.jpg",
+    "width": 407,
+    "height": 297,
+    "chapter": "9",
+    "figureCode": "Hình tr.197",
+    "caption": "Hình minh họa trang 197 — Soi da A-Z (Dermatoscopy A-Z",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_517.jpg",
+    "width": 407,
+    "height": 296,
+    "chapter": "9",
+    "figureCode": "Hình tr.197",
+    "caption": "HÌNH 9.51 Sự gia tăng đáng kể về kích thước của tổn thương này trong vòng 3 tháng cho thấy cần phải phẫu thuật cắt bỏ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_518.jpg",
+    "width": 548,
+    "height": 382,
+    "chapter": "9",
+    "figureCode": "Hình tr.198",
+    "caption": "HÌNH 9.52 Ở một bệnh nhân 65 tuổi, quan sát thấy kích thước tổn thương tăng dần trong khoảng thời gian từ 6 đến 12 tháng. Việc cắt bỏ tổn thương là bắt buộc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_519.jpg",
+    "width": 407,
+    "height": 316,
+    "chapter": "9",
+    "figureCode": "Hình tr.198",
+    "caption": "HÌNH 9.53 Sự phát triển không đối xứng của một tổn thương, bất kể tuổi tác, đều đáng nghi ngờ là u hắc tố, (a) lúc nhỏ (b) lúc lớn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_520.jpg",
+    "width": 407,
+    "height": 295,
+    "chapter": "9",
+    "figureCode": "Hình tr.198",
+    "caption": "HÌNH 9.54 Một tổn thương có các tiêu chí soi da (các hạt cầu) mà trước đó không tồn tại là dấu hiệu nghi ngờ ung thư hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_521.jpg",
+    "width": 558,
+    "height": 420,
+    "chapter": "9",
+    "figureCode": "Hình tr.200",
+    "caption": "HÌNH 9.55 Đây là một tổn thương nhỏ (đường kính 2 mm) ở mặt trong đùi của một bệnh nhân 65 tuổi (a), về mặt lâm sàng không có dấu hiệu nghi ngờ (b). Tuy nhiên, khám bằng kính hiển vi da liễu (c) đã phát hiện ra sự bất đối xứng về hình thái của nó bằng cách cho",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_522.jpg",
+    "width": 833,
+    "height": 298,
+    "chapter": "9",
+    "figureCode": "Hình tr.200",
+    "caption": "HÌNH 9.57 Đây là một khối u ác tính nằm ở nếp gấp bẹn. Về cả khám lâm sàng (a) và soi da (b), việc chẩn đoán không khó; tuy nhiên, nó có thể bị bỏ sót nếu không khám toàn thân.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_523.jpg",
+    "width": 407,
+    "height": 293,
+    "chapter": "9",
+    "figureCode": "Hình tr.201",
+    "caption": "HÌNH 9.58 Sự hiện diện của hơn 20 nốt ruồi trên cánh tay cho thấy có nhiều nốt ruồi trên thân.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_524.jpg",
+    "width": 407,
+    "height": 292,
+    "chapter": "9",
+    "figureCode": "Hình tr.201",
+    "caption": "HÌNH 9.59 Một tổn thương sắc tố không điển hình về mặt lâm sàng (a). Tổn thương này biểu hiện giảm sắc tố ở trung tâm và tăng sắc tố khu trú ở ngoại vi (b). Những tiêu chí này chưa đủ để chẩn đoán chắc chắn đó là nốt ruồi hay u hắc tố. Tuy nhiên, vì đây là tổn",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_525.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.202",
+    "caption": "HÌNH 9.60 Đây là một khối u tế bào hắc tố khá nhỏ và đối xứng về mặt lâm sàng (a,b), trên kính hiển vi da liễu được đặc trưng bởi sự tăng sắc tố ở trung tâm và mạng lưới ngoại vi (c). Nhìn chung và xét đến độ tuổi của bệnh nhân (25 tuổi), chẩn đoán nốt ruồi là",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_526.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "9",
+    "figureCode": "Hình tr.202",
+    "caption": "HÌNH 9.61 Về mặt lâm sàng, đây là một khối u tế bào hắc tố khá nhỏ (a,b) mà khi soi da được đặc trưng bởi một mạng lưới sắc tố với mức độ bất thường nhẹ (c). Hình thái có thể phù hợp với chẩn đoán nốt ruồi, nhưng việc bệnh nhân 85 tuổi và tổn thương này không ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_527.jpg",
+    "width": 448,
+    "height": 337,
+    "chapter": "9",
+    "figureCode": "Hình tr.202",
+    "caption": "HÌNH 9.62 Hình ảnh lâm sàng (a,b) và hình ảnh soi da của tổn thương (c) cho thấy rất có thể đó là một khối u ác tính (melanoma) phát triển trên một nốt ruồi có sẵn. Tuy nhiên, báo cáo mô bệnh học ban đầu kết luận chẩn đoán là một nốt ruồi. Một cuộc hội chẩn lâ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  },
+  {
+    "file": "img_528.jpg",
+    "width": 716,
+    "height": 1130,
+    "chapter": "9",
+    "figureCode": "Hình tr.213",
+    "caption": "Hình minh họa trang 213 — Soi da A-Z (Dermatoscopy A-Z",
+    "source": "Tài liệu dịch tiếng Việt — Soi da A-Z (Dermatoscopy A-Z."
+  }
+]

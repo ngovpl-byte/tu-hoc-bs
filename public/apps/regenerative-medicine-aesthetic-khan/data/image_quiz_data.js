@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình tr.14",
     "pageRef": "tr.14",
     "clinicalStem": "Hình ảnh sơ đồ mô học – di truyền minh họa cấu trúc nhiễm sắc thể trong nhân tế bào (phía trên) và sự biến đổi ở đầu mút nhiễm sắc thể qua các chu kỳ phân chia tế bào theo thời gian (phía dưới).",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "3",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_022.jpg",
     "originalFigureCode": "Hình tr.33",
     "pageRef": "tr.33",
     "clinicalStem": "Bệnh nhân nữ 28 tuổi, loại da Fitzpatrick II, đến khám vì tình trạng tổn thương viêm da mặt kéo dài sau tuổi dậy thì.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "7",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_083.jpg",
     "originalFigureCode": "Hình tr.61",
     "pageRef": "tr.61",
     "clinicalStem": "Quan sát bệnh nhân ở ngày thứ nhất sau laser tái tạo bề mặt da (mặt đỏ, tiết dịch và phủ thuốc mỡ bảo vệ).",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "7",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_084.jpg",
     "originalFigureCode": "Hình tr.85",
     "pageRef": "tr.85",
     "clinicalStem": "Quan sát bác sĩ đang đánh dấu các điểm và hình tam giác hướng dẫn trên vùng má bệnh nhân.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "10",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_183.jpg",
     "originalFigureCode": "Hình tr.91",
     "pageRef": "tr.91",
     "clinicalStem": "Quan sát bàn tay đeo găng đang cầm ống tiêm kép tách chiết huyết tương giàu tiểu cầu (PRP).",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "5",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_043.jpg",
     "originalFigureCode": "Hình tr.95",
     "pageRef": "tr.95",
     "clinicalStem": "Quan sát vùng má nam giới sau 6 tháng điều trị — bề mặt da sạch, không còn sẩn viêm hoạt động.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "9",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_150.jpg",
     "originalFigureCode": "Hình tr.98",
     "pageRef": "tr.98",
     "clinicalStem": "Bệnh nhân nữ khoảng 50 tuổi, làn da sẫm màu (Fitzpatrick tuýp V–VI), đến khám vì tình trạng sạm da không đều màu và dấu hiệu lão hóa mặt.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "9",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_151.jpg",
     "originalFigureCode": "Hình tr.100",
     "pageRef": "tr.100",
     "clinicalStem": "Bệnh nhân nữ khoảng 50 tuổi, da loại II, có tình trạng bọng mắt và nếp nhăn vùng má, đã quyết định phẫu thuật căng da mặt nhưng lo ngại sẹo dưới mi mắt.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "10",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_184.jpg",
     "originalFigureCode": "Hình tr.115",
     "pageRef": "tr.115",
     "clinicalStem": "Bệnh nhân nữ khoảng 70 tuổi, da loại II–III, đến khám với biểu hiện mô mặt xoay xuống dưới, quầng thâm hốc mắt, rãnh mũi má sâu và mất đường nét viền hàm.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "9",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_152.jpg",
     "originalFigureCode": "Hình tr.118",
     "pageRef": "tr.118",
     "clinicalStem": "Bệnh nhân nữ khoảng 30 tuổi, da loại II, đến khám vì các dấu hiệu lão hóa sớm tập trung chủ yếu ở nếp nhăn dưới mắt và quanh mắt.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "9",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_153.jpg",
     "originalFigureCode": "Hình tr.120",
     "pageRef": "tr.120",
     "clinicalStem": "Quan sát đánh dấu xanh và đầu cannula thao tác tại vùng hõm dưới mắt / rãnh lệ.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "8",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_116.jpg",
     "originalFigureCode": "Hình tr.129",
     "pageRef": "tr.129",
     "clinicalStem": "Bệnh nhân nữ đầu 60 tuổi, da loại I–II, có tình trạng da chảy xệ, nếp nhăn lão hóa, thoái hóa mô dưới da và tổn thương nhẹ do ánh nắng; được chỉ định phẫu thuật nâng cơ mặt và cổ.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "7",
-    "imageFile": "img_038.jpg",
+    "imageFile": "img_085.jpg",
     "originalFigureCode": "Hình tr.142",
     "pageRef": "tr.142",
     "clinicalStem": "Sơ đồ/hình ảnh lâm sàng minh họa kỹ thuật tiêm chất làm đầy kích thích sinh học (CMC kết hợp vi cầu PCL) vào vùng sống mũi và đầu cằm.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "7",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_086.jpg",
     "originalFigureCode": "Hình tr.146",
     "pageRef": "tr.146",
     "clinicalStem": "Quan sát bệnh nhân nằm ngửa dưới săng mổ xanh trong khi bác sĩ tiến hành tiêm vùng má bằng cannula.",

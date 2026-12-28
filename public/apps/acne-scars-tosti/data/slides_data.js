@@ -27,7 +27,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phân biệt chính xác 3 nhóm sẹo teo quyết định lựa chọn đúng phương pháp (CROSS cho ice pick, laser/punch cho boxcar, subcision cho rolling).",
-    "imageFile": "img_045.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Sơ đồ phân loại hình thái sẹo mụn và rối loạn sắc tố sau viêm",
     "speakerNotes": "Sơ đồ trực quan phân biệt 5 nhóm sẹo và tăng sắc tố."
   },
@@ -43,7 +43,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn chụp ảnh dưới ánh sáng nghiêng (tangential lighting) để thấy rõ bóng đổ của sẹo rolling.",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Phân tích địa hình bề mặt da 3D định lượng thể tích sẹo mụn",
     "speakerNotes": "Ứng dụng công nghệ đo lường khách quan trong nghiên cứu và lâm sàng."
   },
@@ -158,7 +158,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong TCA CROSS, tránh để axit tràn ra vùng da lành xung quanh để không làm rộng miệng sẹo.",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_014.jpg",
     "imageCaption": "Hiệu quả tái tạo sẹo mụn lan tỏa sau lột da sâu",
     "speakerNotes": "Nhấn mạnh an toàn tim mạch khi sử dụng phenol."
   },
@@ -174,7 +174,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi mài da cơ học, luôn làm mờ ranh giới (feathering) ở viền hàm để tránh tạo đường ranh sắc tố rõ.",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Cải thiện bề mặt da sau mài da vi điểm kết hợp truyền dưỡng chất",
     "speakerNotes": "Phân biệt rõ mài da vi điểm (nông) và mài da cơ học (trung bì)."
   },
@@ -190,7 +190,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn có sẵn hyaluronidase khi tiêm chất làm đầy HA để xử lý kịp thời nếu tiêm quá nông hoặc tắc mạch.",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_030.jpg",
     "imageCaption": "Cải thiện vùng má lõm do sẹo mụn sau điều trị bằng chất làm đầy",
     "speakerNotes": "Lựa chọn filler theo độ sâu và mức độ xơ dính của đáy sẹo."
   },
@@ -222,7 +222,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chỉ dùng dung dịch vô khuẩn chuyên dụng khi thực hiện lăn kim; tránh mỹ phẩm thông thường gây u hạt dị vật.",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_039.jpg",
     "imageCaption": "Diễn tiến trước (T0), ngay sau lăn kim (T1) và sau phục hồi (T3)",
     "speakerNotes": "Điểm dừng lâm sàng của lăn kim là ban đỏ đều và rỉ máu chấm li ti."
   },
@@ -277,7 +277,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Giảm mật độ tia (coverage) ở bệnh nhân da sẫm màu để tránh tích nhiệt khối gây tăng sắc tố sau viêm.",
-    "imageFile": "img_043.jpg",
+    "imageFile": "img_046.jpg",
     "imageCaption": "Cải thiện sẹo mụn teo vùng má sau liệu trình laser phân đoạn",
     "speakerNotes": "So sánh ưu nhược điểm giữa AFL và NAFL."
   },
@@ -293,7 +293,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đầu kim RF cách điện giúp bảo vệ thượng bì khỏi bỏng nhiệt và giảm thiểu nguy cơ PIH.",
-    "imageFile": "img_048.jpg",
+    "imageFile": "img_047.jpg",
     "imageCaption": "Liệu pháp quang khí nén (photopneumatic) cải thiện mụn trứng cá viêm hoạt động và hồng ban sau mụn.",
     "speakerNotes": "RF vi kim là cầu nối an toàn giữa hiệu quả nhiệt sâu và bảo vệ sắc tố."
   },
@@ -309,7 +309,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đánh dấu sẹo dưới ánh sáng nghiêng ở tư thế ngồi thẳng trước khi bệnh nhân nằm lên giường thủ thuật.",
-    "imageFile": "img_050.jpg",
+    "imageFile": "img_052.jpg",
     "imageCaption": "Đánh dấu bản đồ các điểm sẹo lõm trước khi tiến hành thủ thuật phẫu thuật",
     "speakerNotes": "Tư thế nằm làm căng da tự nhiên khiến sẹo rolling khó quan sát hơn."
   },
@@ -364,7 +364,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chỉ bắt đầu sử dụng mỹ phẩm che phủ sau khi bề mặt da đã tái biểu mô hóa hoàn toàn.",
-    "imageFile": "img_054.jpg",
+    "imageFile": "img_067.jpg",
     "imageCaption": "Cải thiện thẩm mỹ trên nền ban đỏ sau viêm và sẹo mụn nhờ ngụy trang y khoa",
     "speakerNotes": "Hỗ trợ tâm lý là một phần không thể thiếu trong quản lý sẹo mụn."
   },

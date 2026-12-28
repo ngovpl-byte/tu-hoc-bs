@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 1-1",
     "pageRef": "tr.12",
     "clinicalStem": "Quan sát sơ đồ cấu trúc đại phân tử của độc tố Botulinum loại A (BTX-A) trước khi tách protein bảo vệ.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 1-4",
     "pageRef": "tr.16",
     "clinicalStem": "Quan sát sơ đồ phân loại mô học các loại mô cơ và vị trí bám của cơ vùng đầu mặt.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_011.jpg",
     "originalFigureCode": "Hình 1-6",
     "pageRef": "tr.21",
     "clinicalStem": "Quan sát buổi tư vấn trực tiếp giữa bác sĩ và bệnh nhân trước khi lên kế hoạch tiêm Botulinum toxin.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "2",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_012.jpg",
     "originalFigureCode": "Hình 1-14",
     "pageRef": "tr.29",
     "clinicalStem": "Quan sát biểu đồ ống tiêm và bảng so sánh liều lượng giữa Botox và Xeomin.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_026.jpg",
     "originalFigureCode": "Hình 2-5",
     "pageRef": "tr.38",
     "clinicalStem": "Quan sát hai ảnh chính diện bệnh nhân ở tư thế môi khép kín và môi thả lỏng tự nhiên.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "3",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_027.jpg",
     "originalFigureCode": "Hình 2-10",
     "pageRef": "tr.45",
     "clinicalStem": "Quan sát hai hình chữ nhật có chiều dài bằng nhau được đặt trên ảnh chính diện để phân tích tỷ lệ tầng mặt.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_051.jpg",
     "originalFigureCode": "Hình 2-15",
     "pageRef": "tr.50",
     "clinicalStem": "Quan sát ảnh cận cảnh nụ cười tự nhiên lộ cung răng trên cân đối.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "5",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_085.jpg",
     "originalFigureCode": "Hình 3-3",
     "pageRef": "tr.74",
     "clinicalStem": "Quan sát sơ đồ đánh dấu các điểm tiêm và vùng cảnh báo trên một cơ nhai lớn ở vùng bên sọ.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "5",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_086.jpg",
     "originalFigureCode": "Hình 3-6",
     "pageRef": "tr.78",
     "clinicalStem": "Quan sát sơ đồ đánh dấu điểm tiêm ở vùng đầu trong cung mày và cảnh báo nguy cơ giải phẫu đi kèm.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "6",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_104.jpg",
     "originalFigureCode": "Hình 3-10",
     "pageRef": "tr.87",
     "clinicalStem": "Quan sát bảng thông số kỹ thuật tiêm BTX-A cho cơ nằm ngay cạnh cánh mũi và phía trong rãnh mũi-má.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "6",
-    "imageFile": "img_022.jpg",
+    "imageFile": "img_105.jpg",
     "originalFigureCode": "Hình 3-12",
     "pageRef": "tr.90",
     "clinicalStem": "Quan sát sơ đồ xác định gờ trước cơ cắn bằng động tác cắn – thả lỏng và đường đo ra phía ngoài 15 mm về phía xương gò má.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "8",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_135.jpg",
     "originalFigureCode": "Hình 3-16",
     "pageRef": "tr.98",
     "clinicalStem": "Quan sát sơ đồ phân tách ranh giới các cơ vùng cằm tạo thành một vùng hình tam giác nhỏ ở giữa.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "7",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_120.jpg",
     "originalFigureCode": "Hình 3-24",
     "pageRef": "tr.111",
     "clinicalStem": "Quan sát ảnh phẫu tích trên xác tươi đông lạnh vùng bên mặt bộc lộ cơ nhai chính và cơ gò má lớn.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "11",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_223.jpg",
     "originalFigureCode": "Hình 3-27",
     "pageRef": "tr.116",
     "clinicalStem": "Quan sát ảnh phẫu tích xác tươi đông lạnh vùng cổ trước – bên bộc lộ lớp cơ rất mỏng ngay dưới da.",

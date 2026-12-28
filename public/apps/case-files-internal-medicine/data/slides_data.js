@@ -102,7 +102,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đoạn ST chênh lên tồn tại kéo dài sau nhồi máu gợi ý biến chứng phình thành thất trái.",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_005.jpg",
     "imageCaption": "Hình 1–2: Chuỗi biến đổi ĐTĐ theo thời gian trong nhồi máu cơ tim cấp [tr.38]",
     "speakerNotes": "Chỉ rõ chuỗi tiến triển từ sóng T cao nhọn tối cấp đến sóng Q hoại tử và T đảo."
   },
@@ -136,7 +136,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Rung nhĩ mạn đơn độc (lone AF, < 60 tuổi, CHADS2 < 2, không bệnh tim thực thể) nguy cơ đột quỵ thấp có thể dùng aspirin.",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_006.jpg",
     "imageCaption": "Hình 3–2: Sóng delta và PR ngắn đặc trưng trong hội chứng WPW [tr.60]",
     "speakerNotes": "Giải thích vì sao thuốc ức chế nút AV làm tăng dẫn truyền nghịch lý qua đường phụ gây rung thất."
   },
@@ -227,7 +227,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nhầm viêm màng ngoài tim cấp với STEMI và dùng tiêu sợi huyết có thể gây tràn máu màng ngoài tim tử vong.",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hình 18–1: ST chênh lên lan tỏa và PR chênh xuống trong viêm màng ngoài tim cấp [tr.185]",
     "speakerNotes": "So sánh trực tiếp tiêu chuẩn phân biệt trên ECG giữa viêm màng ngoài tim cấp và NMCT cấp."
   },
@@ -244,7 +244,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch nghịch là dấu hiệu nhạy trong chèn ép tim cấp nhưng thường vắng mặt trong viêm màng ngoài tim co thắt.",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Hình 32–1: Bóng tim to hình bầu nước sau xạ trị trung thất [tr.300]",
     "speakerNotes": "Nhấn mạnh phân biệt viêm màng ngoài tim co thắt (chữa được bằng phẫu thuật) với bệnh cơ tim hạn chế."
   },
@@ -261,7 +261,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Lao tiềm ẩn điều trị đơn trị liệu INH trong 9 tháng; luôn bổ sung pyridoxine ngừa bệnh thần kinh ngoại biên.",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_007.jpg",
     "imageCaption": "Hình 31–1: X-quang ngực tổn thương thâm nhiễm tạo hang phổi trái [tr.293]",
     "speakerNotes": "Lưu ý lao ngoài phổi (hạch, màng phổi ADA > 43 U/L, màng não dịch lympho/glucose thấp)."
   },
@@ -335,7 +335,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Suy tim sung huyết là nguyên nhân phổ biến nhất gây tràn dịch màng phổi (dịch thấm đối xứng 2 bên).",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_007.jpg",
     "imageCaption": "Hình 45–1A: Tràn dịch màng phổi trái tư thế thẳng (PA) [tr.407]",
     "speakerNotes": "Kết hợp Hình 45–1A và 45–1B trong phần giảng về lượng dịch tối thiểu thấy trên X-quang nghiêng (~50 mL)."
   },
@@ -579,7 +579,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở bệnh nhân AIDS có ổ choán chỗ não không đáp ứng sau 2 tuần trị Toxoplasma, xét nghiệm EBV PCR dịch não tủy hoặc sinh thiết tìm u lympho TKTW.",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hình 7–1: Thâm nhiễm kẽ lan tỏa hai bên phổi trong viêm phổi PCP [tr.89]",
     "speakerNotes": "Nhấn mạnh chỉ định steroid bổ trợ giúp cải thiện tiên lượng ở PCP giảm oxy máu nặng."
   },
@@ -721,7 +721,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chẩn đoán RA dựa trên lâm sàng; tổn thương bào mòn xương trên X-quang thường xuất hiện muộn.",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hình 22–1: Đối chiếu phân bố khớp tổn thương giữa RA và OA [tr.219]",
     "speakerNotes": "Lưu ý biến dạng cổ thiên nga, ngón Boutonnière và hội chứng Felty trong RA nặng."
   },
@@ -800,7 +800,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "U thần kinh thính giác (dây VIII) phát triển chậm nên ít gây chóng mặt dữ dội mà biểu hiện mất thăng bằng mơ hồ và điếc tiếp nhận 1 bên.",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_014.jpg",
     "imageCaption": "Hình 60–1: Nghiệm pháp Dix–Hallpike chẩn đoán BPPV [tr.530]",
     "speakerNotes": "Hướng dẫn chi tiết kỹ thuật đặt đầu nghiêng 45° và hạ nhanh đầu thấp hơn mặt bàn."
   },
@@ -817,7 +817,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "BPPV là nguyên nhân gây chóng mặt phổ biến nhất và đáp ứng ngoạn mục với thủ thuật tái định vị tại phòng khám.",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_015.jpg",
     "imageCaption": "Hình 60–2: Các bước A–F của thủ thuật Epley cải tiến [tr.531]",
     "speakerNotes": "Giải thích cơ chế vật lý trọng lực di chuyển sỏi tai qua các bước giữ 30 giây."
   },

@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "3",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 18–1",
     "pageRef": "tr.185",
     "clinicalStem": "Một phụ nữ 27 tuổi đau ngực kiểu màng phổi 2 ngày, giảm đau khi ngồi cúi người ra trước, nghe tim có tiếng cọ thô ráp ở bờ trái xương ức kèm giảm 3 dòng tế bào máu. Điện tâm đồ 12 chuyển đạo khi nhập viện được ghi lại như hình.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "3",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 32–1",
     "pageRef": "tr.300",
     "clinicalStem": "Một người đàn ông 42 tuổi điều trị xạ trị vùng trung thất cách đây 1 tuần vì u lympho không Hodgkin, nay khó thở nhiều, tĩnh mạch cổ nổi tới góc hàm, tiếng tim mờ và tụt huyết áp tâm thu 22 mmHg mỗi khi hít vào.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "4",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_007.jpg",
     "originalFigureCode": "Hình 31–1",
     "pageRef": "tr.293",
     "clinicalStem": "Một người đàn ông 62 tuổi nhập cư từ vùng dịch tễ cao đến khám vì ho khạc đờm xanh kéo dài 3 tháng, chán ăn, sụt 5,5 kg và sốt nhẹ 38°C. Nghe giữa phổi trái có ran nổ rải rác.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 45–1A",
     "pageRef": "tr.407",
     "clinicalStem": "Một phụ nữ 32 tuổi sốt cao 39,7°C, ho đờm và đau ngực trái kiểu màng phổi dù đã uống azithromycin 2 ngày. Khám thấy hội chứng 3 giảm (giảm rì rào phế nang, gõ đục) ở nửa dưới phổi trái.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình 45–1B",
     "pageRef": "tr.407",
     "clinicalStem": "Đây là phim chụp lồng ngực tư thế nghiêng bổ sung cho bệnh nhân nữ 32 tuổi có hội chứng 3 giảm bên phổi trái sau điều trị viêm phổi không cải thiện.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "8",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình 7–1",
     "pageRef": "tr.89",
     "clinicalStem": "Một người đàn ông 32 tuổi có tiền sử suy giảm miễn dịch mắc phải (đã tự ngưng thuốc điều trị 10 tháng), nhập viện vì sốt, ho khan và khó thở ngày càng nặng 3 tuần nay, SpO2 89% khi nghỉ tụt xuống 80% khi đi 30 mét, khám miệng có mảng trắng và LDH máu 540 U/L.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "10",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình 22–1",
     "pageRef": "tr.219",
     "clinicalStem": "Sơ đồ đối chiếu hai bệnh lý khớp mạn tính thường gặp ở người trưởng thành, thể hiện sự khác biệt về phân bố khớp trên toàn bộ bộ xương và bàn tay.",

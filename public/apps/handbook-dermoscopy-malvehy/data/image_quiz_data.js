@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 1.1",
     "pageRef": "tr.13",
     "clinicalStem": "Sơ đồ mô tả sự thay đổi màu sắc của sắc tố eumelanin khi quan sát qua kính hiển vi soi da tùy theo độ sâu trong cấu trúc da.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 2.2",
     "pageRef": "tr.18",
     "clinicalStem": "Ảnh soi da một tổn thương da dày 0,85 mm không có mạng lưới sắc tố, khối cầu hay vệt, cũng không có tiêu chí của SK, BCC hay u mạch.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "7",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình A1",
     "pageRef": "tr.82",
     "clinicalStem": "Ảnh soi da phân cực đối chiếu hai tổn thương đều mang cấu trúc mạng lưới sắc tố (trái và phải).",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "7",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình A3",
     "pageRef": "tr.83",
     "clinicalStem": "Hai hình ảnh soi da phân cực của nhóm tổn thương tế bào hắc tố tăng trưởng nhanh.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "8",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình A5",
     "pageRef": "tr.84",
     "clinicalStem": "Ảnh soi da phân cực một tổn thương sắc tố trên thân mình người trưởng thành.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "8",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình A11",
     "pageRef": "tr.88",
     "clinicalStem": "Ảnh đối chiếu hai tổn thương sắc tố phẳng trên vùng da mặt chịu tác động ánh nắng.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "8",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_007.jpg",
     "originalFigureCode": "Hình A12",
     "pageRef": "tr.88",
     "clinicalStem": "Ảnh soi da một tổn thương sắc tố vùng mặt nghi ngờ giai đoạn tại chỗ.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "8",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_008.jpg",
     "originalFigureCode": "Hình A17",
     "pageRef": "tr.90",
     "clinicalStem": "Ảnh soi da một tổn thương sắc tố lớn ở vùng da lòng bàn chân.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "8",
-    "imageFile": "img_022.jpg",
+    "imageFile": "img_009.jpg",
     "originalFigureCode": "Hình A19",
     "pageRef": "tr.91",
     "clinicalStem": "Ảnh soi da phân cực hai trường hợp tăng sắc tố móng dạng dải dọc (melanonychia striata).",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "4",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_010.jpg",
     "originalFigureCode": "Hình A25",
     "pageRef": "tr.94",
     "clinicalStem": "Ảnh soi da một nốt sẩn chắc màu nâu nhạt ở cẳng chân, khi ép hai bên tạo dấu hiệu lõm (trái: không phân cực; phải: phân cực).",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "4",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_011.jpg",
     "originalFigureCode": "Hình A27",
     "pageRef": "tr.95",
     "clinicalStem": "Ảnh soi da phân cực một nốt sẩn có sắc tố nhẹ ở vùng đầu cổ.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "9",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_025.jpg",
     "originalFigureCode": "Hình A30",
     "pageRef": "tr.97",
     "clinicalStem": "Ảnh soi da phân cực một sẩn ngứa nhỏ ở kẽ ngón tay.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "9",
-    "imageFile": "img_030.jpg",
+    "imageFile": "img_026.jpg",
     "originalFigureCode": "Hình A31",
     "pageRef": "tr.97",
     "clinicalStem": "Ảnh soi da hai tổn thương dạng sẩn màu trắng vàng/hồng trên mặt (trái) và vùng rốn lõm (phải).",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "9",
-    "imageFile": "img_031.jpg",
+    "imageFile": "img_027.jpg",
     "originalFigureCode": "Hình A32",
     "pageRef": "tr.98",
     "clinicalStem": "Ảnh soi da phân cực hai mảng hồng ban có vảy mạn tính (trái ở khuỷu tay, phải ở cẳng chân).",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "9",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_028.jpg",
     "originalFigureCode": "Hình A33",
     "pageRef": "tr.98",
     "clinicalStem": "Ảnh soi da phân cực một mảng đỏ đóng vảy khu trú lâu năm ở vùng da hở ánh nắng.",

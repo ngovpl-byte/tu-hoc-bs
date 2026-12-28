@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "2",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 2.1",
     "pageRef": "tr.14",
     "clinicalStem": "Mẫu giải phẫu đốt sống thắt lưng nhìn từ trên xuống cho thấy thân đốt sống, ống sống và cung sau.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_051.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 2.6",
     "pageRef": "tr.20",
     "clinicalStem": "Phim X-quang cột sống thắt lưng tư thế nghiêng thực hiện sau khi bơm thuốc cản quang vào ba tầng đĩa đệm.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình 2.10",
     "pageRef": "tr.27",
     "clinicalStem": "Ảnh chụp kính hiển vi điện tử cắt dọc mô cơ xương bình thường vùng cạnh sống.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "3",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_015.jpg",
     "originalFigureCode": "Hình 3.1",
     "pageRef": "tr.32",
     "clinicalStem": "Phim MRI cột sống thắt lưng chuỗi xung T2W mặt phẳng dọc ở bệnh nhân đau thắt lưng.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_016.jpg",
     "originalFigureCode": "Hình 3.9",
     "pageRef": "tr.38",
     "clinicalStem": "Phim chụp cắt lớp vi tính (CT) mặt phẳng trục (a) và dọc (b) cột sống thắt lưng.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "3",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 3.18",
     "pageRef": "tr.46",
     "clinicalStem": "Phim MRI T2W mặt phẳng trục tại tầng L4–L5 ở bệnh nhân đau rễ thần kinh hai chi dưới.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_017.jpg",
     "originalFigureCode": "Hình 4.9",
     "pageRef": "tr.58",
     "clinicalStem": "Phim MRI chuỗi xung T2W mặt phẳng dọc (a) và mặt phẳng ngang (b) cột sống thắt lưng.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "4",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_018.jpg",
     "originalFigureCode": "Hình 4.13",
     "pageRef": "tr.64",
     "clinicalStem": "Mặt cắt dọc giải phẫu bệnh cột sống từ L4 đến xương cùng sau chấn thương nén mạnh.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "5",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_019.jpg",
     "originalFigureCode": "Hình 5.5",
     "pageRef": "tr.73",
     "clinicalStem": "Phim CT (trên) và MRI T2W (dưới) mặt phẳng cắt ngang cột sống thắt lưng.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "6",
-    "imageFile": "img_049.jpg",
+    "imageFile": "img_046.jpg",
     "originalFigureCode": "Hình 6.5",
     "pageRef": "tr.91",
     "clinicalStem": "Mặt cắt dọc đại thể cột sống thắt lưng cùng ở bệnh nhân đau lưng mạn tính.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "6",
-    "imageFile": "img_053.jpg",
+    "imageFile": "img_047.jpg",
     "originalFigureCode": "Hình 6.13",
     "pageRef": "tr.96",
     "clinicalStem": "Phim X-quang cột sống ngực tư thế nghiêng ở bệnh nhân thiếu niên có tư thế gù lưng cứng.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "7",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_060.jpg",
     "originalFigureCode": "Hình 7.6",
     "pageRef": "tr.109",
     "clinicalStem": "Phim MRI T1W dọc (a), mật độ proton (b) và mặt phẳng ngang (c) của bệnh nhân có tiền sử ung thư phổi.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "8",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_079.jpg",
     "originalFigureCode": "Hình 8.1",
     "pageRef": "tr.115",
     "clinicalStem": "Phim MRI cột sống thắt lưng mặt phẳng dọc ở bệnh nhân sốt và đau lưng dữ dội.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "9",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_103.jpg",
     "originalFigureCode": "Hình 8.5",
     "pageRef": "tr.133",
     "clinicalStem": "Phim X-quang cột sống thắt lưng tư thế thẳng (a) và nghiêng (b) sau phẫu thuật cố định cột sống.",

@@ -43,7 +43,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ đè mạnh kính tiếp xúc khi tìm mạch máu của u hắc tố không sắc tố hoặc BCC.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Nốt ruồi lành tính đối xứng với mạng lưới đều mờ dần ra ngoại vi (0–1 điểm)",
     "speakerNotes": "Minh họa hình ảnh lành tính đạt 0–1 điểm."
   },
@@ -59,7 +59,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn hoàn thành Bước 1 trước khi áp dụng quy tắc ABCD để tránh chẩn đoán nhầm dày sừng tiết bã thành melanoma.",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_034.jpg",
     "imageCaption": "Tổn thương tế bào hắc tố có vùng sắc tố đen lệch tâm cần cắt bỏ",
     "speakerNotes": "Thuật toán 2 bước là nền tảng tư duy của mọi bác sĩ soi da."
   },
@@ -119,7 +119,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sự xuất hiện vùng thoái triển rộng (>10% diện tích) hoặc hạt tiêu trên nốt sắc tố là dấu hiệu cảnh báo mạnh của melanoma.",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_071.jpg",
     "imageCaption": "Vùng thoái triển trắng xám hạt tiêu (*) ở trung tâm khối u hắc tố",
     "speakerNotes": "Tương quan độ sâu mô học theo màu sắc."
   },
@@ -168,7 +168,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi tổn thương dạng Spitz mới xuất hiện ở người lớn (>12–15 tuổi) đều nên được cắt bỏ để loại trừ melanoma.",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_109.jpg",
     "imageCaption": "Tổn thương dạng Spitz cần đánh giá kỹ theo tuổi bệnh nhân",
     "speakerNotes": "Quản lý an toàn các tổn thương spitzoid."
   },
@@ -184,7 +184,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở nốt hồng phát triển nhanh không rõ sắc tố, luôn dùng soi da phân cực không tiếp xúc để tìm mạch máu đa hình thái.",
-    "imageFile": "img_026.jpg",
+    "imageFile": "img_148.jpg",
     "imageCaption": "U hắc tố lan nông điển hình với màn che xanh trắng (*) và rìa bất đối xứng",
     "speakerNotes": "Nhận diện cả thể có sắc tố và không sắc tố."
   },
@@ -217,7 +217,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu hình cây sắc nét như cành cây trên nền trắng hồng là dấu hiệu đặc trưng nhất của BCC dạng nốt.",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_216.jpg",
     "imageCaption": "Mạch máu phân nhánh và cấu trúc đặc trưng của tổn thương nghi ngờ BCC",
     "speakerNotes": "Phân biệt BCC với melanoma và dày sừng tiết bã."
   },

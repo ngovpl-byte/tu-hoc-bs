@@ -66,7 +66,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nắm vững giải phẫu phức hợp ba khớp giúp giải thích vì sao xẹp đĩa đệm luôn đi kèm thoái hóa khớp diện phía sau.",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Đốt sống thắt lưng nhìn từ trên xuống: hai diện khớp sau và tấm tận cùng thân đốt sống",
     "speakerNotes": "Minh họa cấu trúc giải phẫu của phức hợp ba khớp."
   },
@@ -82,7 +82,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đĩa đệm bình thường không có mạch máu ở vùng trung tâm và chỉ có đầu tận thần kinh ở 1/3 ngoài vòng xơ.",
-    "imageFile": "img_051.jpg",
+    "imageFile": "img_003.jpg",
     "imageCaption": "Chụp đĩa đệm cản quang ba tầng bình thường ở tư thế nghiêng",
     "speakerNotes": "Đánh giá hình thái đĩa đệm và phản ứng đau khi chụp đĩa đệm."
   },
@@ -98,7 +98,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "HIZ trên MRI T2W là dấu hiệu gợi ý đau gốc đĩa đệm, nhưng cần phối hợp thăm khám lâm sàng để khẳng định.",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_015.jpg",
     "imageCaption": "MRI T2W mặt phẳng dọc minh họa vùng cường độ tín hiệu cao (HIZ) ở vòng xơ sau",
     "speakerNotes": "Nhận diện dấu hiệu sớm của thoái hóa đĩa đệm trên MRI."
   },
@@ -114,7 +114,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nang khớp liên mấu hay gặp nhất ở tầng L4–L5 do đây là tầng chịu vận động xoay và trượt lớn nhất vùng thắt lưng.",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_016.jpg",
     "imageCaption": "MRI T2W nang khớp liên mấu L4–L5 bên trái chèn ép bao màng cứng",
     "speakerNotes": "Phân biệt nang khớp liên mấu với thoát vị đĩa đệm trên MRI."
   },
@@ -130,7 +130,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mức độ đau rễ không chỉ phụ thuộc vào kích thước khối thoát vị mà còn do phản ứng viêm hóa học quanh rễ thần kinh.",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_017.jpg",
     "imageCaption": "Thoát vị đĩa đệm trung tâm qua vết rách vòng xơ",
     "speakerNotes": "Giải thích cơ chế giải phẫu bệnh của thoát vị đĩa đệm."
   },
@@ -146,7 +146,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn đọc đồng thời cả lát cắt dọc (sagittal) và lát cắt ngang (axial) để không bỏ sót thoát vị di trú hoặc ngoài lỗ liên hợp.",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_018.jpg",
     "imageCaption": "MRI T2W thoát vị đĩa đệm L5–S1 lệch trái chèn ép rễ S1",
     "speakerNotes": "Kỹ năng đọc MRI thoát vị đĩa đệm thắt lưng."
   },
@@ -162,7 +162,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mảnh xương thành sau thân đốt sống đẩy lồi vào ống sống là dấu hiệu cảnh báo mất vững và nguy cơ tổn thương thần kinh.",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_017.jpg",
     "imageCaption": "Gãy xương do nén L5 với mảnh xương di lệch ra sau gây hẹp ống sống trung tâm",
     "speakerNotes": "Phân biệt gãy lún đơn thuần với gãy vỡ mất vững chèn ép ống sống."
   },
@@ -178,7 +178,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tư thế ưỡn lưng làm dây chằng vàng phồng vào ống sống nhiều hơn, khiến triệu chứng hẹp ống sống nặng lên khi đi xuống dốc.",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_019.jpg",
     "imageCaption": "CT và MRI T2W cắt ngang minh họa hẹp nặng ống sống trung tâm",
     "speakerNotes": "Đánh giá hẹp ống sống đa tầng và chỉ định giải ép."
   },
@@ -194,7 +194,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nghỉ ngơi tại giường kéo dài gây hại nhiều hơn lợi; khuyến khích vận động sớm có kiểm soát giúp bảo tồn cơ cạnh sống.",
-    "imageFile": "img_041.jpg",
+    "imageFile": "img_020.jpg",
     "imageCaption": "Vi thể mô cơ teo nhỏ rõ rệt sau 4 tuần bất động",
     "speakerNotes": "Cơ sở mô học giải thích vì sao cần tránh bất động kéo dài."
   },
@@ -210,7 +210,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trên X-quang chếch 3/4, khuyết eo đốt sống tạo hình ảnh 'cổ chó Scottie bị gãy'.",
-    "imageFile": "img_049.jpg",
+    "imageFile": "img_046.jpg",
     "imageCaption": "Mặt cắt dọc trượt đốt sống eo L5–S1 kèm khuyết tật eo đốt sống",
     "speakerNotes": "Phân biệt trượt đốt sống do khuyết eo và trượt đốt sống thoái hóa."
   },
@@ -265,7 +265,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đau lưng ban đêm đáp ứng ngoạn mục với aspirin ở thanh thiếu niên là gợi ý kinh điển của u xương dạng xương.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_060.jpg",
     "imageCaption": "MRI T1 và T2 mặt phẳng dọc u nguyên sống (chordoma) lớn ở phần xa xương cùng",
     "speakerNotes": "Nhận diện u xương dạng xương và chordoma vùng cùng cụt."
   },
@@ -281,7 +281,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khác với nhiễm trùng đĩa đệm, di căn cột sống thường tôn trọng khoang đĩa đệm trong giai đoạn đầu.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_061.jpg",
     "imageCaption": "MRI ung thư phổi di căn thân đốt sống L5 chèn ép bao màng cứng",
     "speakerNotes": "Phân biệt di căn cột sống với nhiễm trùng đĩa đệm trên MRI."
   },
@@ -297,7 +297,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tổn thương phá hủy đồng thời hai thân đốt sống liền kề và đĩa đệm ở giữa là dấu hiệu đặc trưng của nhiễm trùng cột sống.",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_079.jpg",
     "imageCaption": "MRI viêm đĩa đệm – thân đốt sống L4–L5 do tụ cầu vàng",
     "speakerNotes": "Chẩn đoán sớm spondylodiscitis để phòng ngừa áp-xe ngoài màng cứng."
   },
@@ -313,7 +313,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Lao cột sống tiến triển âm thầm; cần tầm soát lao toàn thân và đánh giá nguy cơ chèn ép tủy trước khi xẹp đốt sống nặng.",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_080.jpg",
     "imageCaption": "Xẹp thân đốt sống cổ do lao và kết quả phẫu thuật giải ép hàn xương lối trước",
     "speakerNotes": "Nhận diện hình ảnh lao cột sống và chẩn đoán phân biệt với Brucellosis."
   },
@@ -329,7 +329,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phục hồi chiều cao khoang đĩa đệm giúp gián tiếp mở rộng đường kính lỗ liên hợp hai bên.",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_103.jpg",
     "imageCaption": "Phẫu thuật hàn xương liên đốt sống lối trước L5–S1 bằng lồng titan",
     "speakerNotes": "Nguyên lý và ưu điểm của hàn xương liên đốt sống lối trước."
   },
@@ -345,7 +345,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chỉ định phẫu thuật luôn dựa trên sự tương xứng giữa triệu chứng thần kinh lâm sàng và vị trí chèn ép trên phim.",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_104.jpg",
     "imageCaption": "X-quang sau mở cung sống L4–S1 và hàn xương sau bên đến cánh xương cùng",
     "speakerNotes": "Đánh giá phim X-quang hậu phẫu mở cung sống và hàn xương."
   },

@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "2",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình tr.18",
     "pageRef": "tr.18",
     "clinicalStem": "Sơ đồ lập bản đồ khuôn mặt chia vùng điều trị thành 3 tầng theo chiều dọc trước khi lựa chọn loại chất làm đầy phù hợp.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình tr.19",
     "pageRef": "tr.19",
     "clinicalStem": "Minh họa một kỹ thuật tiêm cơ bản sử dụng kim tiêm đâm vào da ở góc nông khoảng 10 độ song song với chiều dài nếp nhăn.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình tr.20",
     "pageRef": "tr.20",
     "clinicalStem": "Sơ đồ minh họa kỹ thuật rải chất làm đầy trên một diện tích rộng từ một điểm đâm kim duy nhất bằng cách xoay chuyển hướng kim theo nhiều tia.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "3",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình tr.36",
     "pageRef": "tr.36",
     "clinicalStem": "Hình ảnh giải phẫu vùng quanh mắt cho thấy mối liên hệ giữa cơ vòng mi, dây thần kinh mặt và các cấu trúc nâng đỡ.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình tr.40",
     "pageRef": "tr.40",
     "clinicalStem": "Hình ảnh so sánh giải phẫu vùng lông mày ở người trẻ (a) và người lớn tuổi (b) trong đánh giá lão hóa phần ba trên khuôn mặt.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình tr.58",
     "pageRef": "tr.58",
     "clinicalStem": "Ảnh chụp 3D trước điều trị (a) và 2 tháng sau khi tiêm axit hyaluronic ưa nước dọc rìa hốc mắt dưới (b) ở bệnh nhân than phiền quầng thâm mắt.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_007.jpg",
     "originalFigureCode": "Hình tr.62",
     "pageRef": "tr.62",
     "clinicalStem": "Quan sát ảnh tái tạo 3D Vectra đo độ lồi/hõm bề mặt vùng giữa mặt. Mục đích lâm sàng chính của chụp 3D trước và sau tiêm filler là gì?",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "6",
-    "imageFile": "img_022.jpg",
+    "imageFile": "img_020.jpg",
     "originalFigureCode": "Hình tr.109",
     "pageRef": "tr.109",
     "clinicalStem": "Quan sát sơ đồ giải phẫu động mạch mu bàn tay. Khi tiêm chất làm đầy trẻ hóa mu bàn tay, mặt phẳng tiêm an toàn nhất là gì?",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "6",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_021.jpg",
     "originalFigureCode": "Hình tr.113",
     "pageRef": "tr.113",
     "clinicalStem": "Ảnh lâm sàng trước điều trị (a, b) và 7 tháng sau điều trị (c, d) ở một phụ nữ 64 tuổi được tiêm 1,5 cc chất làm đầy HA vào mỗi mu bàn tay.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "7",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_025.jpg",
     "originalFigureCode": "Hình tr.144",
     "pageRef": "tr.144",
     "clinicalStem": "Ảnh lâm sàng vùng đùi/mông minh họa tình trạng bề mặt da sần lõm trở nên rõ rệt hơn khi mô da bị chảy xệ theo tuổi.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "9",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_008.jpg",
     "originalFigureCode": "Hình tr.172",
     "pageRef": "tr.172",
     "clinicalStem": "Ảnh bệnh nhân 36 tuổi sau 2 năm điều trị phối hợp đa mô thức: tiêm HA vùng giữa mặt, cằm, góc hàm và rãnh lệ; duy trì BTX-A mỗi 6 tháng; kết hợp IPL toàn mặt và laser CO2 quanh mắt.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "9",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_009.jpg",
     "originalFigureCode": "Hình tr.173",
     "pageRef": "tr.173",
     "clinicalStem": "Ảnh lâm sàng phụ nữ 63 tuổi sau 5 năm điều trị bằng siêu âm hội tụ vi điểm (MFU-V) phối hợp cùng ngày với IPL và tiếp theo là tiêm chất làm đầy axit hyaluronic.",

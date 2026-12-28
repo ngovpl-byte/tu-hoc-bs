@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 3.28B–C",
     "pageRef": "tr.30",
     "clinicalStem": "Đối chiếu hình ảnh soi da của cùng một tổn thương sắc tố dưới hai chế độ ánh sáng không phân cực (trái) và phân cực (phải).",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_030.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 3.26a",
     "pageRef": "tr.28",
     "clinicalStem": "Tổ hợp ảnh lâm sàng, ảnh soi da và lát cắt mô bệnh học H&E của một tổn thương sắc tố nghi ngờ.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_061.jpg",
     "originalFigureCode": "Hình 5b.2",
     "pageRef": "tr.41",
     "clinicalStem": "Hình ảnh soi da một mảng đỏ bong vảy nhẹ không sắc tố trên vùng da mặt tổn thương do nắng.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "2",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_062.jpg",
     "originalFigureCode": "Hình 5c.24–26",
     "pageRef": "tr.50",
     "clinicalStem": "Hình ảnh soi da một sẩn tăng sắc tố bề mặt sần sùi ở lưng bệnh nhân trung niên.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "2",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_063.jpg",
     "originalFigureCode": "Hình 5d.2",
     "pageRef": "tr.55",
     "clinicalStem": "Ảnh lâm sàng (trái) và ảnh soi da (phải) của một sẩn màu đỏ tím hình bán cầu trên thân mình.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "2",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_064.jpg",
     "originalFigureCode": "Hình 5e.19",
     "pageRef": "tr.62",
     "clinicalStem": "Tổ hợp ảnh lâm sàng, soi da và sơ đồ minh họa một sẩn chắc màu nâu nhạt ở cẳng chân.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "3",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_189.jpg",
     "originalFigureCode": "Hình 6e.8b",
     "pageRef": "tr.93",
     "clinicalStem": "Hình ảnh soi da một tổn thương sắc tố không đều được chấm điểm theo bảng kiểm nghi ngờ u hắc tố.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "4",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_292.jpg",
     "originalFigureCode": "Hình 7c.16",
     "pageRef": "tr.120",
     "clinicalStem": "Hình ảnh soi da một nốt ruồi sắc tố nhỏ đồng nhất trên thân mình của bệnh nhi.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "4",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_293.jpg",
     "originalFigureCode": "Hình 3.24A–B",
     "pageRef": "tr.25",
     "clinicalStem": "Hình ảnh soi da một nốt ruồi sẫm màu xuất hiện ở người trẻ tuổi với đường viền có các tia tỏa ra.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "5",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_351.jpg",
     "originalFigureCode": "Hình 6b.28b",
     "pageRef": "tr.107",
     "clinicalStem": "Hình ảnh soi da một mảng sắc tố không đối xứng có nhiều màu sắc trên lưng người lớn.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "6",
-    "imageFile": "img_039.jpg",
+    "imageFile": "img_414.jpg",
     "originalFigureCode": "Hình 9a.23",
     "pageRef": "tr.215",
     "clinicalStem": "Ảnh lâm sàng (A) và ảnh soi da (B) một tổn thương sắc tố ở mặt lòng ngón tay.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "6",
-    "imageFile": "img_041.jpg",
+    "imageFile": "img_415.jpg",
     "originalFigureCode": "Hình 9b.17",
     "pageRef": "tr.229",
     "clinicalStem": "Ảnh lâm sàng (A) và ảnh soi da (B, C) tổn thương sắc tố bản móng ngón tay.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "7",
-    "imageFile": "img_045.jpg",
+    "imageFile": "img_537.jpg",
     "originalFigureCode": "Hình 9d.17",
     "pageRef": "tr.264",
     "clinicalStem": "Ảnh soi da da đầu (trichoscopy) ở bệnh nhân than phiền rụng tóc thưa dần vùng đỉnh đầu.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "8",
-    "imageFile": "img_050.jpg",
+    "imageFile": "img_665.jpg",
     "originalFigureCode": "Hình 11.12",
     "pageRef": "tr.332",
     "clinicalStem": "Đối chiếu hai hình ảnh soi da của hai bệnh lý ban đỏ có vảy thường gặp trong da liễu tổng quát.",

@@ -38,7 +38,7 @@
         <input type="number" name="free_preview_percent" min="0" max="100" step="5" value="<%= payCfg.freePreviewPercent %>">
       </div>
       <div class="form-group">
-        <label>Giá gói Combo Toàn bộ 37 App (VNĐ)</label>
+        <label>Giá gói Combo Toàn bộ 71 App (VNĐ)</label>
         <input type="number" name="combo_price_vnd" min="1000" step="1000" value="<%= payCfg.comboPriceVnd %>">
       </div>
       <div class="form-group full">
@@ -132,7 +132,7 @@
       <div class="form-group">
         <label>Chọn ứng dụng</label>
         <select name="app_slug" required>
-          <option value="*">💎 Combo Mở khóa Toàn bộ 56 Ứng dụng (<%= formatVnd(payCfg.comboPriceVnd) %>)</option>
+          <option value="*">💎 Combo Mở khóa Toàn bộ 71 Ứng dụng (<%= formatVnd(payCfg.comboPriceVnd) %>)</option>
           <% apps.forEach(a => { %>
             <option value="<%= a.slug %>"><%= a.title %> (<%= Number(a.is_paid) === 1 ? 'Thu phí' : 'Miễn phí' %>)</option>
           <% }) %>

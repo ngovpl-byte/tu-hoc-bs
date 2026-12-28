@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình tr.31",
     "pageRef": "tr.31",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 31) để đánh giá nhận định chuyên môn.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình tr.35",
     "pageRef": "tr.35",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 35) để đánh giá nhận định chuyên môn.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "1",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình tr.47",
     "pageRef": "tr.47",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 47) để đánh giá nhận định chuyên môn.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "1",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình tr.59",
     "pageRef": "tr.59",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 59) để đánh giá nhận định chuyên môn.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "1",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình tr.63",
     "pageRef": "tr.63",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 63) để đánh giá nhận định chuyên môn.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "1",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình tr.89",
     "pageRef": "tr.89",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 89) để đánh giá nhận định chuyên môn.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "2",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_036.jpg",
     "originalFigureCode": "Hình tr.99",
     "pageRef": "tr.99",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 99) để đánh giá nhận định chuyên môn.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "2",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_037.jpg",
     "originalFigureCode": "Hình tr.118",
     "pageRef": "tr.118",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 118) để đánh giá nhận định chuyên môn.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "2",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_038.jpg",
     "originalFigureCode": "Hình tr.121",
     "pageRef": "tr.121",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 121) để đánh giá nhận định chuyên môn.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "2",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_039.jpg",
     "originalFigureCode": "Hình tr.157",
     "pageRef": "tr.157",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 157) để đánh giá nhận định chuyên môn.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "2",
-    "imageFile": "img_023.jpg",
+    "imageFile": "img_040.jpg",
     "originalFigureCode": "Hình tr.166",
     "pageRef": "tr.166",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 166) để đánh giá nhận định chuyên môn.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "3",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_077.jpg",
     "originalFigureCode": "Hình tr.175",
     "pageRef": "tr.175",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 175) để đánh giá nhận định chuyên môn.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "3",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_078.jpg",
     "originalFigureCode": "Hình tr.186",
     "pageRef": "tr.186",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 186) để đánh giá nhận định chuyên môn.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "3",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_079.jpg",
     "originalFigureCode": "Hình tr.200",
     "pageRef": "tr.200",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 200) để đánh giá nhận định chuyên môn.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "3",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_080.jpg",
     "originalFigureCode": "Hình tr.217",
     "pageRef": "tr.217",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 217) để đánh giá nhận định chuyên môn.",
@@ -302,7 +302,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_16",
     "chapter": "3",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_081.jpg",
     "originalFigureCode": "Hình tr.230",
     "pageRef": "tr.230",
     "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 230) để đánh giá nhận định chuyên môn.",

@@ -27,7 +27,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn kết hợp NPD và PD vì hai chế độ cung cấp thông tin chẩn đoán bổ sung lẫn nhau.",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Cơ chế quang học của soi da không phân cực (NPD) tiếp xúc",
     "speakerNotes": "Giải thích giảm phản xạ bề mặt bằng chất lỏng tiếp xúc."
   },
@@ -43,7 +43,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đường trắng bóng (shiny white lines) và rosettes là dấu hiệu đặc quyền của ánh sáng phân cực.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Nguyên lý soi da phân cực (PD) với bộ lọc phân cực chéo",
     "speakerNotes": "So sánh độ xuyên sâu của PD so với NPD."
   },
@@ -59,7 +59,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bác sĩ soi da giỏi luôn xoay chuyển nút chuyển đổi PD/NPD để không bỏ lỡ manh mối đặc hiệu.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Sự khác biệt hiển thị giữa PD và NPD trên u hắc tố không/giảm sắc tố",
     "speakerNotes": "Minh họa tính phụ thuộc thiết bị."
   },
@@ -75,7 +75,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cấu trúc rosettes không đặc hiệu cho duy nhất một bệnh, nhưng rất hay gặp ở dày sừng quang hóa và SCC.",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Nang nhỏ màu trắng sáng trong dày sừng tiết bã dưới kính soi da",
     "speakerNotes": "Phân biệt nang milia và cấu trúc rosettes."
   },
@@ -146,7 +146,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Quy tắc số 1 của soi da tổn thương hồng: Đặt kính nhẹ như đặt cánh bướm lên da.",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Ảnh hưởng của áp lực tấm tiếp xúc cao làm mờ mạch máu trên BCC",
     "speakerNotes": "So sánh trực quan áp lực cao và thấp."
   },
@@ -162,7 +162,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Một tổn thương 'vô mạch' khi soi tiếp xúc mạnh có thể là u ác tính giàu mạch bị đè ép xẹp.",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Áp suất tiếp xúc thấp giữ nguyên vẹn mạch máu rõ nét trên BCC",
     "speakerNotes": "Nhấn mạnh thao tác lâm sàng đơn giản nhưng sống còn."
   },
@@ -210,7 +210,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Soi da không thay thế khám lâm sàng mà khuếch đại sức mạnh chẩn đoán của bác sĩ.",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_004.jpg",
     "imageCaption": "So sánh soi da hai mảng da có vảy không sắc tố tương đồng",
     "speakerNotes": "Giải thích bẫy chẩn đoán khi tách rời lâm sàng."
   },
@@ -226,7 +226,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thứ tự vàng: Nhìn lâm sàng -> Sờ mật độ -> Soi da không đè ép -> Đối chiếu toàn thân.",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_005.jpg",
     "imageCaption": "So sánh lâm sàng của cùng cặp tổn thương minh họa",
     "speakerNotes": "Tăng cường tư duy tổng hợp."
   },
@@ -242,7 +242,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thành thạo 6 hình thái mạch máu cơ bản là chìa khóa đọc hiểu toàn bộ u da không sắc tố.",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_008.jpg",
     "imageCaption": "Sơ đồ 6 loại hình thái mạch máu phổ biến nhất trên soi da",
     "speakerNotes": "Định nghĩa hình học từng loại mạch máu."
   },
@@ -258,7 +258,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu đa hình (polymorphous = ≥ 2 hình thái) luôn phải cảnh giác cao với u ác tính.",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_008.jpg",
     "imageCaption": "Hình ảnh soi da thực tế của 6 hình thái mạch máu điển hình",
     "speakerNotes": "Áp dụng nhanh vào nhận diện bệnh."
   },
@@ -274,7 +274,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hình thái cho biết 'cái gì', còn sự sắp xếp cho biết 'điều gì đang xảy ra'.",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_009.jpg",
     "imageCaption": "Sơ đồ 6 kiểu sắp xếp không gian của mạch máu",
     "speakerNotes": "Ví dụ: cùng là mạch máu chấm nhưng xếp đều gặp ở vảy nến, xếp cụm gặp ở Bowen."
   },
@@ -290,7 +290,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kiến trúc sắp xếp mạch máu có giá trị chẩn đoán ngang bằng hình thái đơn lẻ.",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_010.jpg",
     "imageCaption": "Hình ảnh soi da minh họa các kiểu sắp xếp mạch máu",
     "speakerNotes": "Ghi nhớ quy tắc kết hợp Hình thái + Sắp xếp."
   },
@@ -306,7 +306,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nhận diện mẫu đặc hiệu giúp rút ngắn tối đa thời gian chẩn đoán tại phòng khám.",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Sơ đồ các mẫu soi da đặc hiệu của u da không sắc tố",
     "speakerNotes": "Cầu nối từ hình thái đơn giản sang chẩn đoán 'nháy mắt'."
   },
@@ -322,7 +322,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi không khớp bất kỳ mẫu lành tính đặc hiệu nào, hãy nghĩ tới sinh thiết.",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Minh họa soi da của 6 mẫu đặc hiệu thường gặp",
     "speakerNotes": "Củng cố khả năng nhận diện mẫu."
   },
@@ -338,7 +338,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn tìm các dấu hiệu màu trắng và loét trước khi vội kết luận dựa trên mạch máu.",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_012.jpg",
     "imageCaption": "Vết loét là manh mối mạnh gợi ý ác tính trên ung thư tế bào đáy",
     "speakerNotes": "Trình bày cách tiếp cận Kittler."
   },
@@ -354,7 +354,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kết hợp manh mối mạch máu và không phải mạch máu cho độ đặc hiệu cao nhất.",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_013.jpg",
     "imageCaption": "Mạch máu đa hình (đường thẳng + chấm) trên u hắc tố không sắc tố xâm lấn",
     "speakerNotes": "Tóm tắt logic chẩn đoán không sắc tố."
   },
@@ -370,7 +370,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sự chuyển dịch từ mạch máu chấm sang đa hình tuyến tính phản ánh tiến triển độ sâu Breslow.",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_015.jpg",
     "imageCaption": "Biến đổi hình thái mạch máu từ u phẳng đến u dày trên mặt cắt",
     "speakerNotes": "Giải thích cơ chế 3D của mạch máu."
   },
@@ -386,7 +386,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Một u hắc tố không sắc tố mỏng có thể chỉ biểu hiện toàn mạch máu chấm tinh tế.",
-    "imageFile": "img_026.jpg",
+    "imageFile": "img_016.jpg",
     "imageCaption": "So sánh u hắc tố không sắc tố ở các độ dày khối u khác nhau",
     "speakerNotes": "Cảnh báo bẫy bỏ sót melanoma mỏng."
   },
@@ -402,7 +402,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu hình dấu phẩy là đặc trưng kinh điển của nốt ruồi trong bì lành tính.",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_017.jpg",
     "imageCaption": "Nốt ruồi trong bì dạng nhú (Unna) điển hình",
     "speakerNotes": "Phân biệt nốt ruồi Miescher và BCC nốt trên mặt."
   },
@@ -418,7 +418,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tiền sử tồn tại lâu năm và ổn định giúp củng cố chẩn đoán nốt ruồi trong bì.",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_018.jpg",
     "imageCaption": "Đặc điểm soi da của nốt ruồi trong bì vùng mặt",
     "speakerNotes": "Nhắc lại quy tắc thận trọng."
   },
@@ -434,7 +434,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở người da sáng tóc đỏ, nốt ruồi Clark thường có màu hồng gây khó phân biệt với melanoma sớm.",
-    "imageFile": "img_030.jpg",
+    "imageFile": "img_019.jpg",
     "imageCaption": "Nốt ruồi Clark giảm sắc tố trên bệnh nhân da sáng màu",
     "speakerNotes": "Tầm quan trọng của khám so sánh."
   },
@@ -466,7 +466,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu chấm đều + mạng lưới trắng đối xứng là dấu ấn cổ điển của nốt ruồi Spitz hồng.",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_020.jpg",
     "imageCaption": "Nốt ruồi Spitz không sắc tố với mạch máu dạng chấm phân bố đều",
     "speakerNotes": "Phân biệt Spitz lành và melanoma."
   },
@@ -482,7 +482,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đừng bao giờ chủ quan chẩn đoán 'nốt ruồi Spitz' bằng mắt thường ở bệnh nhân trên 12 tuổi.",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_021.jpg",
     "imageCaption": "Biến thể soi da của nốt ruồi Spitz",
     "speakerNotes": "Quy tắc cắt bỏ an toàn theo tuổi."
   },
@@ -498,7 +498,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi u dạng Spitz không điển hình cần cắt bỏ trọn vẹn với rìa thích hợp.",
-    "imageFile": "img_038.jpg",
+    "imageFile": "img_023.jpg",
     "imageCaption": "U tân sinh dạng Spitz không điển hình trên soi da",
     "speakerNotes": "Lưu ý giới hạn soi da và nhu cầu giải phẫu bệnh."
   },
@@ -514,7 +514,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tích hợp lâm sàng – soi da – giải phẫu bệnh giúp giảm thiểu cả chẩn đoán quá mức lẫn bỏ sót.",
-    "imageFile": "img_039.jpg",
+    "imageFile": "img_024.jpg",
     "imageCaption": "Minh họa biến thể không điển hình dạng Spitz",
     "speakerNotes": "Quản lý đa mô thức."
   },
@@ -530,7 +530,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khám sàng lọc định kỳ toàn thân là bắt buộc ở nhóm nguy cơ di truyền này.",
-    "imageFile": "img_044.jpg",
+    "imageFile": "img_027.jpg",
     "imageCaption": "Tổn thương nốt ruồi hồng trên bệnh nhân có yếu tố di truyền đặc biệt",
     "speakerNotes": "Cảnh giác với BAPoma và melanoma ở người bạch tạng."
   },
@@ -562,7 +562,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu đa hình kết hợp vùng hồng sữa là báo động đỏ hàng đầu của melanoma không sắc tố.",
-    "imageFile": "img_045.jpg",
+    "imageFile": "img_034.jpg",
     "imageCaption": "U hắc tố không sắc tố với mạch máu đa hình và vùng hồng sữa",
     "speakerNotes": "Nhấn mạnh tỷ lệ tử vong cao do chẩn đoán muộn."
   },
@@ -578,7 +578,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chưa bao giờ được cắt bỏ/đốt một 'u hạt mủ' nghi ngờ mà không gửi giải phẫu bệnh.",
-    "imageFile": "img_046.jpg",
+    "imageFile": "img_035.jpg",
     "imageCaption": "Soi da u hắc tố không sắc tố giúp phát hiện dấu hiệu ác tính sớm",
     "speakerNotes": "Cảnh báo lâm sàng thiết yếu."
   },
@@ -594,7 +594,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Quy tắc bất di bất dịch: Nếu còn thấy dù chỉ 1% sắc tố, hãy phân tích sắc tố trước tiên.",
-    "imageFile": "img_053.jpg",
+    "imageFile": "img_039.jpg",
     "imageCaption": "U hắc tố giảm sắc tố còn lưu giữ vùng sắc tố mờ ngoại vi",
     "speakerNotes": "Tìm sắc tố ẩn trên PD/NPD."
   },
@@ -610,7 +610,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Điều trị nhầm melanoma thành sBCC bằng kem bôi tại chỗ là sai lầm nghiêm trọng nhất.",
-    "imageFile": "img_055.jpg",
+    "imageFile": "img_040.jpg",
     "imageCaption": "Đặc điểm mạch máu đa hình trên tổn thương giảm sắc tố lớn",
     "speakerNotes": "An toàn bệnh nhân."
   },
@@ -626,7 +626,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trên bệnh nhân có tiền sử melanoma, mọi nốt hồng mới đều là di căn cho đến khi chứng minh ngược lại.",
-    "imageFile": "img_062.jpg",
+    "imageFile": "img_044.jpg",
     "imageCaption": "Di căn u hắc tố da đa ổ vùng da đầu",
     "speakerNotes": "Theo dõi hậu phẫu bệnh nhân melanoma."
   },
@@ -642,7 +642,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sinh thiết kim nhỏ hoặc cắt bỏ ngay các nốt mới nghi ngờ cạnh sẹo melanoma.",
-    "imageFile": "img_064.jpg",
+    "imageFile": "img_045.jpg",
     "imageCaption": "Nốt nhỏ kích thước 3 mm cạnh sẹo mổ melanoma nguy cơ cao",
     "speakerNotes": "Minh họa phát hiện sớm."
   },
@@ -658,7 +658,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu không cắt qua trung tâm giúp phân biệt tăng sản tuyến bã với BCC dạng nốt.",
-    "imageFile": "img_072.jpg",
+    "imageFile": "img_051.jpg",
     "imageCaption": "Mạch máu vương miện bao quanh các tiểu thùy vàng trắng",
     "speakerNotes": "So sánh BCC và tăng sản tuyến bã."
   },
@@ -674,7 +674,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Vị trí trán/má ở người trung niên với nhiều sẩn vàng tương tự củng cố tính lành tính.",
-    "imageFile": "img_071.jpg",
+    "imageFile": "img_052.jpg",
     "imageCaption": "Hình ảnh lâm sàng nhiều sẩn tăng sản tuyến bã nhờn",
     "speakerNotes": "Tự tin trấn an bệnh nhân."
   },
@@ -690,7 +690,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dấu hiệu 'chuỗi hạt ngọc' gần như là đặc trưng tuyệt đối của u gai tế bào sáng (CCA).",
-    "imageFile": "img_075.jpg",
+    "imageFile": "img_062.jpg",
     "imageCaption": "Hình ảnh soi da của mảng đỏ có vảy biểu bì lành tính",
     "speakerNotes": "Nhấn mạnh phân biệt CCA với melanoma."
   },
@@ -706,7 +706,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nếu mạch máu chấm xếp ngẫu nhiên thay vì thành chuỗi ngọc, hãy cảnh giác SCC tại chỗ hoặc melanoma.",
-    "imageFile": "img_076.jpg",
+    "imageFile": "img_063.jpg",
     "imageCaption": "Sẩn hồng nhỏ với mẫu mạch máu đặc trưng",
     "speakerNotes": "Phân biệt sắp xếp mạch máu."
   },
@@ -722,7 +722,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thể u xơ da dạng phình mạch có thể tạo 'mẫu cầu vồng' (rainbow pattern) giả u sarcoma Kaposi.",
-    "imageFile": "img_078.jpg",
+    "imageFile": "img_069.jpg",
     "imageCaption": "U xơ da không sắc tố với vùng trung tâm trắng nhạt đồng nhất",
     "speakerNotes": "Giới thiệu các thể biến dị của u xơ da."
   },
@@ -738,7 +738,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dấu hiệu véo lõm là mẹo lâm sàng đơn giản nhưng cực kỳ hữu ích khi nghi u xơ da.",
-    "imageFile": "img_080.jpg",
+    "imageFile": "img_070.jpg",
     "imageCaption": "U xơ da dạng phình mạch với mẫu cầu vồng dưới soi da phân cực",
     "speakerNotes": "Cảnh báo bẫy rainbow pattern."
   },
@@ -754,7 +754,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "U hạt mủ có thể giống hệt melanoma dạng nốt — bắt buộc gửi giải phẫu bệnh mọi ca.",
-    "imageFile": "img_081.jpg",
+    "imageFile": "img_075.jpg",
     "imageCaption": "Các hồ máu đỏ rõ nét của u mạch máu hình quả anh đào",
     "speakerNotes": "Phân biệt rõ tổn thương mạch máu."
   },
@@ -770,7 +770,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cắt trọn + mô bệnh học là tiêu chuẩn vàng đối với tổn thương nghi ngờ u hạt mủ.",
-    "imageFile": "img_084.jpg",
+    "imageFile": "img_076.jpg",
     "imageCaption": "Hình ảnh lâm sàng và soi da của u hạt mủ với viền cổ vảy trắng",
     "speakerNotes": "Nguyên tắc sống còn."
   },
@@ -786,7 +786,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi không phân biệt chắc chắn u phần phụ lành tính với BCC, chỉ định sinh thiết.",
-    "imageFile": "img_086.jpg",
+    "imageFile": "img_080.jpg",
     "imageCaption": "Soi da nốt ruồi bã nhờn với các hạt màu nâu vàng",
     "speakerNotes": "Nhóm u phần phụ đa dạng."
   },
@@ -802,7 +802,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu hình cây không độc quyền cho BCC mà còn gặp ở u tuyến mồ hôi và nang lông.",
-    "imageFile": "img_093.jpg",
+    "imageFile": "img_081.jpg",
     "imageCaption": "U nang tuyến mồ hôi với mạch máu giãn phân nhánh trên nền nâu đồng nhất",
     "speakerNotes": "Mở rộng chẩn đoán phân biệt."
   },
@@ -818,7 +818,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu BCC nét căng như chụp qua kính hiển vi vì nằm rất nông trên bề mặt u.",
-    "imageFile": "img_094.jpg",
+    "imageFile": "img_087.jpg",
     "imageCaption": "Mạch máu phân nhánh sắc nét trên BCC dạng nốt",
     "speakerNotes": "Phân biệt nBCC và sBCC."
   },
@@ -834,7 +834,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tổn thương BCC xơ cứng trên mũi thường lan rộng dưới da hơn nhiều so với giới hạn lâm sàng.",
-    "imageFile": "img_096.jpg",
+    "imageFile": "img_088.jpg",
     "imageCaption": "BCC nông với nhiều vết ăn mòn nhỏ và mạch máu ngắn mảnh",
     "speakerNotes": "Chọn đúng phương pháp điều trị."
   },
@@ -850,7 +850,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Vòng tròn trắng (white circles) quanh nang lông là tiêu chí soi da nhạy và đặc hiệu của SCC xâm lấn.",
-    "imageFile": "img_103.jpg",
+    "imageFile": "img_097.jpg",
     "imageCaption": "Mẫu quả dâu tây kinh điển trên dày sừng quang hóa độ II",
     "speakerNotes": "Chuỗi tiến triển liên tục AK -> Bowen -> SCC."
   },
@@ -866,7 +866,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "SCC xâm lấn luôn yêu cầu phẫu thuật cắt bỏ trọn vẹn, không dùng kem bôi tại chỗ.",
-    "imageFile": "img_105.jpg",
+    "imageFile": "img_098.jpg",
     "imageCaption": "Mạch máu cầu thận xếp cụm trong bệnh Bowen",
     "speakerNotes": "Tránh điều trị thiếu sót."
   },
@@ -882,7 +882,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Quy tắc AEIOU: Không đau (A), Lớn nhanh (E), Suy giảm miễn dịch (I), Tuổi trên 50 (O), Vùng da phơi nắng (U).",
-    "imageFile": "img_113.jpg",
+    "imageFile": "img_103.jpg",
     "imageCaption": "Đặc điểm soi da của ung thư tế bào Merkel trên nền hồng sữa",
     "speakerNotes": "Cảnh giác u phát triển nhanh không đau."
   },
@@ -914,7 +914,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mẫu cầu vồng (rainbow pattern) gợi ý Kaposi nhưng vẫn có thể gặp ở u xơ da hoặc sẹo phì đại.",
-    "imageFile": "img_115.jpg",
+    "imageFile": "img_113.jpg",
     "imageCaption": "Minh họa đặc điểm soi da của khối u ác tính mạch máu/mô xơ",
     "speakerNotes": "Tổng quan các u hiếm nguy hiểm."
   },
@@ -930,7 +930,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi tổn thương mạch máu 'giống vết bầm' tự phát lan rộng ở người già cần loại trừ angiosarcoma.",
-    "imageFile": "img_116.jpg",
+    "imageFile": "img_114.jpg",
     "imageCaption": "Hình ảnh lâm sàng và soi da của u ác tính loét hiếm gặp",
     "speakerNotes": "Chẩn đoán sớm cứu sống bệnh nhân."
   },
@@ -946,7 +946,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Một mảng đỏ có vảy ĐƠN ĐỘC dai dẳng phải luôn được nghi ngờ là sBCC hoặc bệnh Bowen trước tiên.",
-    "imageFile": "img_124.jpg",
+    "imageFile": "img_118.jpg",
     "imageCaption": "Vảy nến với mạch máu dạng chấm phân bố đều đặn",
     "speakerNotes": "Phân biệt kinh điển mảng đỏ có vảy."
   },
@@ -962,7 +962,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hình thái mạch máu + màu sắc vảy + kiểu phân bố giải quyết hầu hết các mảng đỏ có vảy.",
-    "imageFile": "img_125.jpg",
+    "imageFile": "img_119.jpg",
     "imageCaption": "Ung thư biểu mô tế bào đáy nông giả mảng viêm đỏ có vảy",
     "speakerNotes": "Áp dụng hàng ngày tại phòng khám."
   },
@@ -978,7 +978,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đánh dấu rìa dưới ánh sáng phân cực nhẹ nhàng để không làm mờ mạch máu vùng biên.",
-    "imageFile": "img_129.jpg",
+    "imageFile": "img_123.jpg",
     "imageCaption": "Đánh giá ranh giới phẫu thuật khó trên BCC vùng mũi",
     "speakerNotes": "Ứng dụng ngoại khoa da liễu."
   },
@@ -994,7 +994,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Soi da tiền phẫu giúp bác sĩ nhìn thấy những nhánh u vô hình với mắt thường.",
-    "imageFile": "img_130.jpg",
+    "imageFile": "img_124.jpg",
     "imageCaption": "Vòng tròn trắng quanh nang lông định hướng ranh giới SCC da đầu",
     "speakerNotes": "Hiệu quả thực tế."
   },
@@ -1010,7 +1010,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không chọn imiquimod hay PDT nếu soi da còn thấy mạch máu phân nhánh dày hoặc vòng tròn trắng.",
-    "imageFile": "img_131.jpg",
+    "imageFile": "img_129.jpg",
     "imageCaption": "Lựa chọn điều trị tối ưu dựa trên đặc điểm soi da",
     "speakerNotes": "Tối ưu hóa chi phí và thẩm mỹ."
   },
@@ -1026,7 +1026,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chỉ điều trị tại chỗ khi lâm sàng và soi da đều đồng thuận là tổn thương nông.",
-    "imageFile": "img_133.jpg",
+    "imageFile": "img_130.jpg",
     "imageCaption": "SCC xâm lấn biệt hóa tốt bắt buộc chỉ định phẫu thuật",
     "speakerNotes": "Cảnh giác tái phát."
   },
@@ -1042,7 +1042,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Soi da là công cụ theo dõi chuẩn sau imiquimod, 5-FU hoặc quang động liệu pháp (PDT).",
-    "imageFile": "img_134.jpg",
+    "imageFile": "img_136.jpg",
     "imageCaption": "Theo dõi đáp ứng của BCC dưới điều trị bằng kem imiquimod 5%",
     "speakerNotes": "Đánh giá định lượng theo thời gian."
   },
@@ -1058,7 +1058,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chụp ảnh soi da trước và sau điều trị là tiêu chuẩn vàng trong quản lý u da không phải hắc tố.",
-    "imageFile": "img_138.jpg",
+    "imageFile": "img_137.jpg",
     "imageCaption": "Phát hiện sớm dấu hiệu tái phát BCC sau điều trị tại chỗ",
     "speakerNotes": "Quy trình hậu kiểm."
   },
@@ -1074,7 +1074,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi nốt hồng đơn độc phát triển nhanh hoặc không rõ chẩn đoán phải được sinh thiết loại trừ ác tính.",
-    "imageFile": "img_139.jpg",
+    "imageFile": "img_142.jpg",
     "imageCaption": "Sự sắp xếp mạch máu quyết định chẩn đoán phân biệt nhóm chấm/cuộn",
     "speakerNotes": "Tổng hợp các luật vàng Zalaudek."
   },
@@ -1090,7 +1090,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thà cắt bỏ nhầm một BCC còn hơn điều trị tại chỗ nhầm một u hắc tố ác tính.",
-    "imageFile": "img_141.jpg",
+    "imageFile": "img_143.jpg",
     "imageCaption": "So sánh song song melanoma giai đoạn sớm và BCC nông",
     "speakerNotes": "Khắc sâu thông điệp an toàn."
   },
@@ -1106,7 +1106,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Confocal là bước đệm hoàn hảo giữa soi da và sinh thiết cho các tổn thương hồng ranh giới ở vùng thẩm mỹ.",
-    "imageFile": "img_145.jpg",
+    "imageFile": "img_148.jpg",
     "imageCaption": "Đối chiếu soi da và kính hiển vi confocal trên u hắc tố phẳng",
     "speakerNotes": "Giới hạn kỹ thuật và chỉ định vàng."
   },
@@ -1122,7 +1122,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Lâm sàng + Soi da + Confocal tạo nên tam giác chẩn đoán chính xác cao nhất hiện nay.",
-    "imageFile": "img_146.jpg",
+    "imageFile": "img_149.jpg",
     "imageCaption": "Soi da và confocal khẳng định ung thư tế bào đáy nông",
     "speakerNotes": "Kết thúc khóa học 34 chương."
   }

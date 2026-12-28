@@ -78,10 +78,11 @@ async function exportStaticSite({ db, outDir } = {}) {
   let totalFiles = 1; // .nojekyll
   let pagesCount = 0;
 
-  // Chép CSS, JS, Images
+  // Chép CSS, JS, Images, Music
   totalFiles += copyDirRecursive(path.join(publicDir, 'css'), path.join(targetOut, 'css'));
   totalFiles += copyDirRecursive(path.join(publicDir, 'js'), path.join(targetOut, 'js'));
   totalFiles += copyDirRecursive(path.join(publicDir, 'images'), path.join(targetOut, 'images'));
+  totalFiles += copyDirRecursive(path.join(publicDir, 'music'), path.join(targetOut, 'music'));
 
   // Chép thư mục các app đang công khai
   let appsCount = 0;

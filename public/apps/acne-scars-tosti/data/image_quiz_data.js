@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_045.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 1.1",
     "pageRef": "tr.2",
     "clinicalStem": "Sơ đồ mô học cắt dọc minh họa các hình thái sẹo mụn thường gặp so với cấu trúc da bình thường.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 1.2",
     "pageRef": "tr.6",
     "clinicalStem": "Hình ảnh phối hợp giữa thăm khám lâm sàng vùng má và phương tiện chẩn đoán hình ảnh không xâm lấn.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "1",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 1.4",
     "pageRef": "tr.8",
     "clinicalStem": "Hình ảnh lâm sàng và siêu âm của một tổn thương sẹo gồ cao, chắc, màu hồng đỏ sau mụn trứng cá.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "1",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình 1.3",
     "pageRef": "tr.9",
     "clinicalStem": "Ảnh chụp từ phần mềm phân tích địa hình bề mặt da vùng má của bệnh nhân sẹo mụn.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "3",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_014.jpg",
     "originalFigureCode": "Hình 3.2",
     "pageRef": "tr.45",
     "clinicalStem": "Quan sát hình ảnh lâm sàng bệnh nhân trong quá trình lột da hóa chất với vùng trắng đục (frosting) trên trán/mũi và đỏ da vùng má.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "3",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_015.jpg",
     "originalFigureCode": "Hình 3.3",
     "pageRef": "tr.48",
     "clinicalStem": "Hình ảnh bệnh nhân nữ 32 tuổi trước (a) và sau 4 tuần (b) thực hiện lột da sâu toàn vùng má.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "4",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình 4.1",
     "pageRef": "tr.60",
     "clinicalStem": "Hình ảnh lâm sàng trước và sau liệu trình mài da vi điểm (microdermabrasion) kết hợp truyền dung dịch dưỡng chất.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "5",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_030.jpg",
     "originalFigureCode": "Hình 5.1",
     "pageRef": "tr.70",
     "clinicalStem": "Hình ảnh hai bên má của bệnh nhân sẹo mụn teo nặng trước (trên) và sau (dưới) điều trị bằng chất làm đầy.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "6",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_039.jpg",
     "originalFigureCode": "Hình 6.2",
     "pageRef": "tr.82",
     "clinicalStem": "Chuỗi ảnh theo dõi bệnh nhân sẹo mụn qua 3 mốc thời gian: T0 (trước điều trị), T1 (ngay sau thủ thuật) và T3 (sau liệu trình).",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "7",
-    "imageFile": "img_043.jpg",
+    "imageFile": "img_046.jpg",
     "originalFigureCode": "Hình 7.1",
     "pageRef": "tr.94",
     "clinicalStem": "Hình ảnh lâm sàng vùng má trước (a) và sau (b) liệu trình điều trị bằng thiết bị laser phân đoạn.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "8",
-    "imageFile": "img_050.jpg",
+    "imageFile": "img_052.jpg",
     "originalFigureCode": "Hình 8.1",
     "pageRef": "tr.109",
     "clinicalStem": "Hình ảnh bệnh nhân đã được sát khuẩn và đánh dấu các điểm sẹo lõm bằng bút phẫu thuật trước khi tiến hành thủ thuật.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "9",
-    "imageFile": "img_054.jpg",
+    "imageFile": "img_067.jpg",
     "originalFigureCode": "Hình 9.2",
     "pageRef": "tr.131",
     "clinicalStem": "Hình ảnh vùng má bệnh nhân có ban đỏ sau viêm và sẹo mụn trước (a) và sau (b) ứng dụng mỹ phẩm ngụy trang y khoa.",

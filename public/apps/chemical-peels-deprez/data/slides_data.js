@@ -72,7 +72,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cảnh báo: dùng axit glycolic 70% không đệm trên làn da mỏng đã bôi tretinoin trong 10–15 phút có thể gây thảm họa thẩm mỹ tương đương peel trung bình-sâu.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hiệu quả mịn da quanh miệng và cằm sau peel sâu",
     "speakerNotes": "Cùng một tên hoạt chất nhưng có thể tạo ra độ sâu từ rất nông đến sẹo sâu nếu bỏ qua các biến số hóa học và lâm sàng."
   },
@@ -89,7 +89,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dùng hydroquinone nồng độ cao kéo dài có thể gây chứng ochronosis hoặc mất sắc tố dạng mảnh vụn (confetti-like depigmentation), đặc biệt trên da sẫm màu.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_029.jpg",
     "imageCaption": "Băng kín chống thấm toàn mặt sau peel sâu phenol",
     "speakerNotes": "Mức độ chuẩn bị da phụ thuộc chặt chẽ vào công thức peel được chọn; chuẩn bị sai có thể làm tăng biến chứng hoặc đảo ngược cơ chế an toàn."
   },
@@ -105,7 +105,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chuẩn bị da bằng ức chế tyrosinase 3–4 tuần trước peel kinh điển giúp giảm PIH; riêng Easy Phytic® cấm tẩy dầu mỡ/làm mỏng sừng trước peel.",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_030.jpg",
     "imageCaption": "Minh họa đánh giá lâm sàng các tuýp tổn thương trước và sau peel",
     "speakerNotes": "Sau peel, da tăng tính thấm mạnh; lựa chọn đúng sản phẩm dưỡng và chống nắng SPF 50+ quyết định chất lượng tái tạo và phòng sẹo."
   },
@@ -160,7 +160,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hiệu quả AHA phụ thuộc nồng độ axit tự do (liên quan pH và pKa); cần lặp lại nhiều lần và trung hòa kịp thời bằng natri bicarbonat khi thấy ban đỏ.",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_054.jpg",
     "imageCaption": "Tăng sắc tố sau viêm (PIH) và tàn nhang — đánh giá chỉ định peel",
     "speakerNotes": "Easy Phytic® (pH 0,5) kết hợp axit glycolic, lactic, mandelic và phytic, giải phóng chậm cho phép lớp đệm tự nhiên của biểu bì tự trung hòa."
   },
@@ -214,7 +214,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sự nhầm lẫn giữa cách pha TCA theo m/m, m/v và m+100ml tạo ra chênh lệch nồng độ thực tế rất lớn (ví dụ 50% m/m chứa tới 63,3 g TCA/100 ml).",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_104.jpg",
     "imageCaption": "Dày sừng ánh sáng và đồi mồi mu bàn tay",
     "speakerNotes": "Quan sát mức độ sương trắng (frost) là kim chỉ nam xác định độ sâu khi peel TCA."
   },
@@ -231,7 +231,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kết hợp mài mòn cơ học (giấy nhám P220) + Easy TCA® giúp mở đường thấm đến trung bì nhú để điều trị rạn da và sẹo mụn hiệu quả.",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_188.jpg",
     "imageCaption": "Quy trình thoa đều từng lớp dung dịch peel để đạt lớp phủ đồng nhất",
     "speakerNotes": "Easy TCA® (kết hợp saponin và vitamin chống oxy hóa) cho phép kiểm soát độ sâu an toàn trên cả mặt và vùng da ngoài mặt."
   },
@@ -296,7 +296,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Unideep® đưa TCA tác động tới trung bì nhú nhưng giữ quá trình tái biểu mô hóa nhanh hơn TCA-SAS cổ điển; thuốc mỡ Unna phải dùng mới pha vì dễ oxy hóa.",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_234.jpg",
     "imageCaption": "Đánh giá bệnh nhân lớn tuổi trước peel sâu phenol",
     "speakerNotes": "Unideep® là phát triển từ công nghệ Easy TCA® nhằm đạt độ sâu trung bình (trung bì nhú) với độ an toàn cao và chuẩn bị trước peel đơn giản hơn."
   },
@@ -312,7 +312,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Unideep® đưa TCA tác động tới trung bì nhú nhưng giữ quá trình tái biểu mô hóa nhanh hơn TCA-SAS cổ điển; thuốc mỡ Unna phải dùng mới pha vì dễ oxy hóa.",
-    "imageFile": "img_022.jpg",
+    "imageFile": "img_235.jpg",
     "imageCaption": "Minh họa kỹ thuật lột da hóa chất trong thực hành lâm sàng",
     "speakerNotes": "Resorcinol là dẫn xuất phenolic có tác dụng tiêu sừng và kháng khuẩn, được dùng dưới dạng dung dịch Jessner hoặc thuốc mỡ Unna."
   },
@@ -328,7 +328,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phenol thải trừ qua thận và phổi nhưng có thể gây rối loạn nhịp tim nếu hấp thu quá nhanh; chia vùng mặt thực hiện chậm rãi >1 giờ giúp loại bỏ nguy cơ loạn nhịp.",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_294.jpg",
     "imageCaption": "Phong bế thần kinh cảm giác vùng mặt trước peel sâu",
     "speakerNotes": "Phenol (hydroxybenzen / axit carbolic) là chất peel sâu duy nhất có thể xóa nếp nhăn sâu và tái tạo mạnh mẽ collagen/elastin trung bì lưới."
   },
@@ -344,7 +344,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Quy tắc vàng với phenol toàn mặt: thời gian thực hiện tối thiểu >60 phút, truyền dịch đủ và theo dõi ECG liên tục.",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_295.jpg",
     "imageCaption": "Hướng dẫn cuộn que tăm bông chuẩn cho dung dịch peel",
     "speakerNotes": "Nghiên cứu kinh điển của Truppman và Ellenby cho thấy 10/48 bệnh nhân peel phenol toàn mặt xuất hiện rối loạn nhịp tim (ngoại tâm thu thất, nhịp đôi, nhịp nhanh kịch phát/thất) khi thoa quá nhanh."
   },
@@ -361,7 +361,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Peel phenol không giới hạn tuổi (từng điều trị thành công ở bệnh nhân 82 tuổi); sau tháo băng kín 24 giờ, lớp dịch hóa lỏng biểu bì được phủ bột bismuth subgallate tạo mặt nạ bảo vệ.",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_367.jpg",
     "imageCaption": "Chườm lạnh gel làm dịu da sau thủ thuật",
     "speakerNotes": "Phenol chỉ định hàng đầu cho lão hóa da nặng do ánh nắng (nếp nhăn sâu quanh miệng, quanh mắt), sẹo mụn và tổn thương dày sừng quang hóa lan tỏa."
   },
@@ -378,7 +378,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Peel phenol không giới hạn tuổi (từng điều trị thành công ở bệnh nhân 82 tuổi); sau tháo băng kín 24 giờ, lớp dịch hóa lỏng biểu bì được phủ bột bismuth subgallate tạo mặt nạ bảo vệ.",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_368.jpg",
     "imageCaption": "Hồng ban và bong vảy vùng ngực trên sau peel TCA",
     "speakerNotes": "Chăm sóc hậu peel phenol quyết định trực tiếp kết quả thẩm mỹ và phòng tránh nhiễm trùng hay sẹo."
   },
@@ -438,7 +438,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ban đỏ khu trú kéo dài bất thường là dấu hiệu cảnh báo sớm hình thành sẹo; phải điều trị ngay bằng corticosteroid mạnh tại chỗ, tấm silicon 24/24 và tiêm nội sẹo đúng lớp.",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_448.jpg",
     "imageCaption": "Lớp bột BSG vàng bảo vệ mặt sau peel sâu phenol",
     "speakerNotes": "Không có một kỹ thuật đơn lẻ nào giải quyết mọi vấn đề lão hóa: peel cải thiện chất lượng bề mặt da, độc tố botulinum xử lý nếp nhăn động và filler bù thể tích."
   }

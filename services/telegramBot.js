@@ -82,7 +82,7 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
   let amountVnd = 0;
 
   if (slug === '*' || slug === 'all') {
-    appTitle = 'Combo Mở khóa Toàn bộ 56 Ứng dụng';
+    appTitle = 'Combo Mở khóa Toàn bộ 71 Ứng dụng';
     amountVnd = cfg.comboPriceVnd || 199000;
   } else {
     const app = await db.prepare('SELECT * FROM apps WHERE slug = ? AND is_published = 1').get(slug);
@@ -179,11 +179,16 @@ async function notifyTelegramOrderPaid(db, order, baseUrl) {
   });
 }
 
-async function notifyAdminPendingOrder(db, cfg, orderInfo, chatId, username) {
+async function notifyAdminPendingOrder(db, cfg, orderInfo, chatId, username, sourceLabel = 'Bot Telegram') {
   if (!cfg.telegramBotToken || !cfg.telegramAdminChatId) return;
-  const buyerLabel = username ? `@${username}` : `Chat ID ${chatId}`;
+  const buyerLabel = sourceLabel === 'Website'
+    ? (username || 'Khách Web')
+    : (username ? `@${username}` : `Chat ID ${chatId}`);
+  const headerText = sourceLabel === 'Website'
+    ? '🔔 <b>Đơn mua mã mới từ Website</b>'
+    : '🔔 <b>Đơn mua mã mới qua Bot Telegram</b>';
   const text =
-    `🔔 <b>Đơn mua mã mới qua Bot Telegram</b>\n` +
+    `${headerText}\n` +
     `• Mã đơn: <code>${escHtml(orderInfo.orderCode)}</code>\n` +
     `• Ứng dụng: ${escHtml(orderInfo.appTitle)}\n` +
     `• Số tiền: <b>${escHtml(orderInfo.amountFormatted)}</b>\n` +
@@ -211,7 +216,7 @@ async function sendMainMenu(token, chatId, cfg, baseUrl) {
     reply_markup: {
       inline_keyboard: [
         [{ text: '📚 Chọn theo 15 Chuyên ngành', callback_data: 'menu:specialties' }],
-        [{ text: `💎 Combo Toàn bộ 56 App (${formatVnd(cfg.comboPriceVnd)})`, callback_data: 'buy:*' }],
+        [{ text: `💎 Combo Toàn bộ 71 App (${formatVnd(cfg.comboPriceVnd)})`, callback_data: 'buy:*' }],
         [{ text: '🔑 Đơn hàng & Mã của tôi', callback_data: 'menu:orders' }],
         [{ text: '🌐 Mở Web Tự học BS', url: cleanBase }]
       ]
@@ -571,6 +576,7 @@ module.exports = {
   callTelegramApi,
   createOrderRecord,
   notifyTelegramOrderPaid,
+  notifyAdminPendingOrder,
   handleTelegramUpdate,
   setupTelegramWebhook
 };

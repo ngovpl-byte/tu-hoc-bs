@@ -71,7 +71,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi tổn thương có cả vùng sắc tố và vùng không sắc tố, luôn ưu tiên đánh giá vùng có sắc tố trước vì giá trị chẩn đoán cao hơn.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hemoglobin thoát mạch trong xuất huyết dưới lớp sừng tạo màu đỏ đen ranh giới rõ",
     "speakerNotes": "Nhận diện đúng chất tạo màu giúp suy luận nhanh bản chất mô học."
   },
@@ -87,7 +87,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nốt ruồi ở da đầu thường có kiểu 'nhật thực' với vùng giảm sắc tố ở trung tâm và khối cầu nâu ở ngoại vi.",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_055.jpg",
     "imageCaption": "Mẫu hình sao tỏa (starburst) điển hình của nốt ruồi Reed",
     "speakerNotes": "Phân biệt các nốt ruồi bị biến đổi do chấn thương hoặc chàm hóa giúp tránh cắt bỏ nhầm."
   },
@@ -103,7 +103,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dày sừng quang hóa có sắc tố cũng có thể có chấm xám quanh nang; cần tìm thêm cấu trúc hình thoi và tắc lỗ nang để nghi ngờ LM.",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_123.jpg",
     "imageCaption": "Lentigo maligna tiến triển với cấu trúc hình thoi bít tắc lỗ nang và mạch máu bất thường",
     "speakerNotes": "Đánh giá tuần tự quanh lỗ nang lông là chìa khóa chẩn đoán LM."
   },
@@ -173,7 +173,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Xuất huyết dưới móng có ranh giới rất sắc nét và giọt máu vệ tinh, nhưng u hắc tố móng cũng có thể chảy máu nên không được chủ quan.",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_124.jpg",
     "imageCaption": "U hắc tố không sắc tố dạng nốt với mạch máu thẳng ngoằn ngoèo bất thường",
     "speakerNotes": "Quy tắc xanh – đen giúp nhận diện nhanh u hắc tố dạng nốt vốn không theo ABCD."
   },
@@ -189,7 +189,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "U hạt mủ sinh có vùng đỏ tách bởi vách trắng như cổ áo vảy, nhưng luôn phải sinh thiết loại trừ u hắc tố vô sắc dạng nốt.",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_165.jpg",
     "imageCaption": "Nhiều u nang nhỏ óng ánh giống mụn thịt trong dày sừng tiết bã",
     "speakerNotes": "Nắm vững nhóm lành tính không hắc tố giúp giảm mạnh tỷ lệ sinh thiết thừa."
   },
@@ -205,7 +205,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "U xơ biểu mô của Pinkus là biến thể BCC hiếm gặp đặc trưng bởi mạch máu chấm ở ngoại vi và mạch đường thẳng ở trung tâm.",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_242.jpg",
     "imageCaption": "BCC dạng nốt với mạch máu phân nhánh dạng cây và tổ xám xanh",
     "speakerNotes": "Phân biệt BCC nông và nốt giúp chọn lựa phương pháp điều trị nội khoa hay phẫu thuật."
   },
@@ -221,7 +221,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sự xuất hiện vòng tròn trắng quanh lỗ nang lông và khối keratin trung tâm là dấu hiệu chuyển tiếp từ AK sang SCC xâm lấn.",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_243.jpg",
     "imageCaption": "Khối sừng trung tâm và mạch kẹp tóc viền quầng trắng trong u tế bào vảy biệt hóa tốt",
     "speakerNotes": "Theo dõi phổ tiến triển AK–SCC giúp can thiệp kịp thời trước khi xâm lấn sâu."
   },
@@ -276,7 +276,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đánh giá đồng thời 4 thông số (mạch máu, màu vảy, nang lông, cấu trúc đặc hiệu) giúp phân biệt hầu hết các bệnh da đỏ vảy.",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_304.jpg",
     "imageCaption": "Vảy trắng dày (a) và mạch chấm đỏ đối xứng sau cạo vảy trong vảy nến da đầu (b)",
     "speakerNotes": "Màu vảy (trắng vs vàng) và kiểu phân bố mạch (đồng đều vs cụm) là chìa khóa phân biệt vảy nến và chàm."
   },
@@ -292,7 +292,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi thấy vùng đồng nhất màu vàng cam trên soi da, luôn nghĩ đến thâm nhiễm u hạt ở trung bì (sarcoidosis, lupus vulgaris, leishmaniasis).",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_305.jpg",
     "imageCaption": "U hạt hình vòng với mạch máu thẳng trên nền trắng hơi vàng",
     "speakerNotes": "Màu vàng cam là dấu ấn của u hạt da."
   },
@@ -308,7 +308,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Soi da phân biệt dễ dàng mụn cóc lòng bàn chân (có chấm huyết khối) với chai chân cơ học (không có chấm mạch).",
-    "imageFile": "img_041.jpg",
+    "imageFile": "img_368.jpg",
     "imageCaption": "Mụn cóc thông thường với các nhú sừng chứa chấm đỏ có quầng trắng bao quanh",
     "speakerNotes": "Entomodermoscopy giúp chẩn đoán nhanh tại chỗ không cần cạo tìm ký sinh trùng bằng kính hiển vi."
   },
@@ -324,7 +324,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sự hiện diện của tóc mã Morse (Morse code hairs) và tóc dấu phẩy là dấu hiệu rất đặc hiệu cho nấm da đầu.",
-    "imageFile": "img_043.jpg",
+    "imageFile": "img_423.jpg",
     "imageCaption": "Rụng tóc nội tiết tố (AGA) với thu nhỏ nang tóc, nang 1 sợi và chấm vàng",
     "speakerNotes": "Trichoscopy giúp phân biệt nhanh rụng tóc từng mảng với chứng nhổ tóc ở trẻ em."
   },
@@ -340,7 +340,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Viêm nang lông Decalvans đặc trưng bởi chùm ≥ 6 sợi tóc mọc từ một lỗ nang lông duy nhất (tufted hairs).",
-    "imageFile": "img_047.jpg",
+    "imageFile": "img_424.jpg",
     "imageCaption": "Lupus ban đỏ dạng đĩa da đầu với nút nang lông chấm vàng lớn và vùng trắng mất nang",
     "speakerNotes": "Phát hiện sớm rụng tóc sẹo giúp điều trị chống viêm kịp thời bảo tồn nang tóc còn lại."
   },
@@ -356,7 +356,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ theo dõi chờ đợi một tổn thương dạng nốt mang hình thái Spitz ở người trưởng thành.",
-    "imageFile": "img_050.jpg",
+    "imageFile": "img_484.jpg",
     "imageCaption": "Cụm hoa hồng (rosettes) trong lỗ nang lông rộng ở dày sừng quang hóa sắc tố",
     "speakerNotes": "Ngưỡng tuổi 12 là mốc thực hành rất quan trọng khi tiếp cận tổn thương dạng Spitz."
   },
@@ -419,7 +419,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Điều trị phản ứng chàm quanh nốt ruồi Meyerson bằng corticoid bôi nhẹ giúp phục hồi hình ảnh nốt ruồi nền rõ ràng.",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_056.jpg",
     "imageCaption": "Nốt ruồi chàm hóa (Meyerson) với vảy huyết thanh vàng ở ngoại vi",
     "speakerNotes": "Nhận biết nốt ruồi Meyerson và Sutton giúp trấn an bệnh nhân."
   },
@@ -435,7 +435,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mảng sẹo trắng trung tâm kết hợp mạng lưới nâu nhạt mịn ở rìa là dấu hiệu kinh điển của u xơ bì.",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_166.jpg",
     "imageCaption": "U xơ bì với mảng trắng trung tâm và mạng lưới nâu nhạt ở ngoại vi",
     "speakerNotes": "Ôn lại ngoại lệ mạng lưới sắc tố của u xơ bì."
   },
@@ -451,7 +451,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trichoscopy giúp chẩn đoán các dị tật thân tóc ngay tại phòng khám mà không cần làm tiêu bản nhổ tóc.",
-    "imageFile": "img_048.jpg",
+    "imageFile": "img_425.jpg",
     "imageCaption": "Trichorrhexis nodosa trên trichoscopy ở độ phóng đại thấp và cao",
     "speakerNotes": "Phát hiện dị tật thân tóc giúp tư vấn chăm sóc tóc và tầm soát hội chứng di truyền."
   },
@@ -467,7 +467,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn ghi rõ tuổi bệnh nhân và hình ảnh soi da trên phiếu gửi giải phẫu bệnh đối với mọi tổn thương dạng Spitz.",
-    "imageFile": "img_053.jpg",
+    "imageFile": "img_485.jpg",
     "imageCaption": "Nốt ruồi Spitz dạng nốt sần với mạch máu bất thường bao quanh bởi màu trắng",
     "speakerNotes": "Tổng kết mối liên hệ chặt chẽ giữa lâm sàng – soi da – giải phẫu bệnh."
   }

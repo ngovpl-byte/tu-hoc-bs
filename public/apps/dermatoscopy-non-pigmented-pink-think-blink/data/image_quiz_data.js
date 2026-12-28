@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 1.2",
     "pageRef": "Ch.1",
     "clinicalStem": "Sơ đồ nguyên lý quang học của một kỹ thuật soi da tiếp xúc.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 1.3",
     "pageRef": "Ch.1",
     "clinicalStem": "Sơ đồ nguyên lý quang học của một kỹ thuật soi da không tiếp xúc.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 2.4",
     "pageRef": "Ch.2",
     "clinicalStem": "Hình ảnh soi da của một sẩn biểu bì lành tính dưới chế độ không phân cực tiếp xúc.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "4",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình 4.1",
     "pageRef": "Ch.4",
     "clinicalStem": "Hình ảnh soi da vùng da đầu khi bác sĩ đặt tấm kính tiếp xúc với áp lực cao.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "4",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình 4.2",
     "pageRef": "Ch.4",
     "clinicalStem": "Hình ảnh soi da cùng tổn thương da đầu khi giảm tối đa áp lực tiếp xúc.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "6",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình 6.2",
     "pageRef": "Ch.6",
     "clinicalStem": "Hình ảnh lâm sàng đặt cạnh nhau của hai mảng da hồng có vảy không sắc tố.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "7",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_008.jpg",
     "originalFigureCode": "Hình 7.1",
     "pageRef": "Ch.7",
     "clinicalStem": "Sơ đồ minh họa sáu hình thái mạch máu cơ bản trong soi da.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "8",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_009.jpg",
     "originalFigureCode": "Hình 8.1",
     "pageRef": "Ch.8",
     "clinicalStem": "Sơ đồ minh họa sáu kiểu sắp xếp không gian của mạch máu trên soi da.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "10",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_012.jpg",
     "originalFigureCode": "Hình 10.2",
     "pageRef": "Ch.10",
     "clinicalStem": "Hình ảnh lâm sàng (a) và soi da (b) của một tổn thương không sắc tố vùng phơi nắng.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "10",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_013.jpg",
     "originalFigureCode": "Hình 10.6",
     "pageRef": "Ch.10",
     "clinicalStem": "Hình ảnh soi da một tổn thương không sắc tố có nhiều dạng mạch máu đan xen.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "11",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_015.jpg",
     "originalFigureCode": "Hình 11.1",
     "pageRef": "Ch.11",
     "clinicalStem": "Sơ đồ mặt cắt mô học giải thích sự biến đổi hình thái mạch máu theo độ dày khối u.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "12",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_017.jpg",
     "originalFigureCode": "Hình 12.1",
     "pageRef": "Ch.12",
     "clinicalStem": "Hình ảnh soi da một sẩn mềm dạng nhú vùng thân mình tồn tại lâu năm.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "17",
-    "imageFile": "img_054.jpg",
+    "imageFile": "img_034.jpg",
     "originalFigureCode": "Hình 18.2",
     "pageRef": "Ch.17",
     "clinicalStem": "Hình ảnh soi da một mảng màu hồng nhạt lớn vùng lưng trên của nam giới 80 tuổi.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "19",
-    "imageFile": "img_062.jpg",
+    "imageFile": "img_044.jpg",
     "originalFigureCode": "Hình 19.1",
     "pageRef": "Ch.19",
     "clinicalStem": "Nhiều nốt hồng đến xanh tím mới xuất hiện vùng da đầu ở nam giới khoảng 70 tuổi.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "20",
-    "imageFile": "img_072.jpg",
+    "imageFile": "img_051.jpg",
     "originalFigureCode": "Hình 20.2",
     "pageRef": "Ch.20",
     "clinicalStem": "Hình ảnh soi da một sẩn nhỏ màu vàng trắng ở vùng trán của người trung niên.",
@@ -302,7 +302,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_16",
     "chapter": "21",
-    "imageFile": "img_075.jpg",
+    "imageFile": "img_062.jpg",
     "originalFigureCode": "Hình 21.3",
     "pageRef": "Ch.21",
     "clinicalStem": "Ảnh lâm sàng và soi da một mảng đỏ có vảy đơn độc vùng đùi.",
@@ -322,7 +322,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_17",
     "chapter": "22",
-    "imageFile": "img_078.jpg",
+    "imageFile": "img_069.jpg",
     "originalFigureCode": "Hình 22.1",
     "pageRef": "Ch.22",
     "clinicalStem": "Hình ảnh soi da một sẩn chắc ở chi dưới có vùng trung tâm trắng nhạt đồng nhất.",
@@ -342,7 +342,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_18",
     "chapter": "22",
-    "imageFile": "img_080.jpg",
+    "imageFile": "img_070.jpg",
     "originalFigureCode": "Hình 22.3",
     "pageRef": "Ch.22",
     "clinicalStem": "Hình ảnh soi da phân cực của một tổn thương mô xơ mạch ở chi dưới.",
@@ -362,7 +362,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_19",
     "chapter": "23",
-    "imageFile": "img_081.jpg",
+    "imageFile": "img_075.jpg",
     "originalFigureCode": "Hình 23.1",
     "pageRef": "Ch.23",
     "clinicalStem": "Hình ảnh soi da nhiều sẩn đỏ nhỏ ranh giới rõ trên thân mình.",
@@ -382,7 +382,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_20",
     "chapter": "23",
-    "imageFile": "img_084.jpg",
+    "imageFile": "img_076.jpg",
     "originalFigureCode": "Hình 23.4",
     "pageRef": "Ch.23",
     "clinicalStem": "Ảnh lâm sàng (a) và soi da (b) một nốt đỏ hồng phát triển nhanh, dễ chảy máu.",
@@ -402,7 +402,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_21",
     "chapter": "24",
-    "imageFile": "img_086.jpg",
+    "imageFile": "img_080.jpg",
     "originalFigureCode": "Hình 24.1",
     "pageRef": "Ch.24",
     "clinicalStem": "Hình ảnh soi da một tổn thương bẩm sinh có màu nâu vàng trên da đầu.",
@@ -422,7 +422,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_22",
     "chapter": "24",
-    "imageFile": "img_093.jpg",
+    "imageFile": "img_081.jpg",
     "originalFigureCode": "Hình 24.8",
     "pageRef": "Ch.24",
     "clinicalStem": "Hình ảnh soi da một sẩn mờ vùng mặt có mạch máu phân nhánh rõ trên nền nâu đồng nhất.",
@@ -442,7 +442,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_23",
     "chapter": "25",
-    "imageFile": "img_094.jpg",
+    "imageFile": "img_087.jpg",
     "originalFigureCode": "Hình 25.1",
     "pageRef": "Ch.25",
     "clinicalStem": "Ảnh lâm sàng và soi da một sẩn màu hồng bóng hơi nổi lên vùng má.",
@@ -462,7 +462,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_24",
     "chapter": "25",
-    "imageFile": "img_096.jpg",
+    "imageFile": "img_088.jpg",
     "originalFigureCode": "Hình 25.3",
     "pageRef": "Ch.25",
     "clinicalStem": "Ảnh lâm sàng và soi da một mảng hồng nhạt phẳng kích thước nhỏ trên lưng.",
@@ -482,7 +482,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_25",
     "chapter": "26",
-    "imageFile": "img_103.jpg",
+    "imageFile": "img_097.jpg",
     "originalFigureCode": "Hình 26.3",
     "pageRef": "Ch.26",
     "clinicalStem": "Ảnh lâm sàng và soi da một mảng sần sùi vùng mặt phơi nắng mạn tính.",
@@ -502,7 +502,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_26",
     "chapter": "26",
-    "imageFile": "img_105.jpg",
+    "imageFile": "img_098.jpg",
     "originalFigureCode": "Hình 26.5",
     "pageRef": "Ch.26",
     "clinicalStem": "Ảnh lâm sàng và soi da một mảng đỏ có vảy dai dẳng trên chi dưới.",
@@ -522,7 +522,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_27",
     "chapter": "29",
-    "imageFile": "img_124.jpg",
+    "imageFile": "img_118.jpg",
     "originalFigureCode": "Hình 29.3",
     "pageRef": "Ch.29",
     "clinicalStem": "Hình ảnh soi da một mảng ban đỏ có vảy trắng đơn độc.",
@@ -542,7 +542,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_28",
     "chapter": "29",
-    "imageFile": "img_126.jpg",
+    "imageFile": "img_119.jpg",
     "originalFigureCode": "Hình 29.5",
     "pageRef": "Ch.29",
     "clinicalStem": "Hình ảnh soi da một mảng ban đỏ có vảy vàng trắng đơn độc ở người lớn tuổi.",
@@ -562,7 +562,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_29",
     "chapter": "30",
-    "imageFile": "img_130.jpg",
+    "imageFile": "img_123.jpg",
     "originalFigureCode": "Hình 30.2",
     "pageRef": "Ch.30",
     "clinicalStem": "Hình ảnh soi da đánh giá vùng biên của một tổn thương sừng hóa xâm lấn ở da đầu.",
@@ -582,7 +582,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_30",
     "chapter": "32",
-    "imageFile": "img_134.jpg",
+    "imageFile": "img_136.jpg",
     "originalFigureCode": "Hình 32.1",
     "pageRef": "Ch.32",
     "clinicalStem": "Chuỗi ảnh soi da theo dõi đáp ứng của một tổn thương da điều trị bằng kem imiquimod 5%.",
@@ -602,7 +602,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_31",
     "chapter": "33",
-    "imageFile": "img_139.jpg",
+    "imageFile": "img_142.jpg",
     "originalFigureCode": "Hình 33.1",
     "pageRef": "Ch.33",
     "clinicalStem": "Hình ảnh so sánh sự sắp xếp khác nhau của cùng nhóm mạch máu dạng chấm/cuộn.",
@@ -622,7 +622,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_32",
     "chapter": "34",
-    "imageFile": "img_145.jpg",
+    "imageFile": "img_148.jpg",
     "originalFigureCode": "Hình 34.1",
     "pageRef": "Ch.34",
     "clinicalStem": "Đối chiếu hình ảnh soi da (a) và hình ảnh kính hiển vi confocal (b) của một tổn thương phẳng.",

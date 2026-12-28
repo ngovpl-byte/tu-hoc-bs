@@ -1,281 +1,2351 @@
 [
   {
+    "file": "img_001.jpg",
+    "width": 835,
+    "height": 776,
+    "chapter": "1",
+    "figureCode": "Hình tr.6",
+    "caption": "Hình 1. Kỹ thuật PINCH cho quy trình tiêm chất làm đầy.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
     "file": "img_002.jpg",
+    "width": 204,
+    "height": 261,
+    "chapter": "1",
+    "figureCode": "Hình tr.10",
+    "caption": "Hình minh họa trang 10 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_003.jpg",
+    "width": 203,
+    "height": 261,
+    "chapter": "1",
+    "figureCode": "Hình tr.11",
+    "caption": "Hình minh họa trang 11 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_004.jpg",
+    "width": 204,
+    "height": 262,
+    "chapter": "1",
+    "figureCode": "Hình tr.12",
+    "caption": "Hình minh họa trang 12 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_005.jpg",
+    "width": 203,
+    "height": 261,
+    "chapter": "1",
+    "figureCode": "Hình tr.13",
+    "caption": "Hình minh họa trang 13 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_006.jpg",
     "width": 834,
     "height": 556,
     "chapter": "1",
     "figureCode": "Hình tr.19",
-    "caption": "Hình minh họa trang 19 — Nghệ thuật, Khoa học Thẩm mỹ & Khác biệt Á – Âu",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
-  },
-  {
-    "file": "img_004.jpg",
-    "width": 403,
-    "height": 601,
-    "chapter": "2",
-    "figureCode": "Hình tr.33",
-    "caption": "Hình minh họa trang 33 — Phân loại Chất làm đầy & Tính chất Lưu biến học",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "caption": "Hình 1.1 Sự khác biệt về tiêu chuẩn vẻ đẹp theo chủng tộc và văn hóa. 1. Rhee SC. Khuôn mặt hấp dẫn trung bình của người Hàn Quốc. Phẫu thuật thẩm mỹ 2006;30:729–730.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_007.jpg",
-    "width": 834,
-    "height": 307,
-    "chapter": "2",
-    "figureCode": "Hình tr.48",
-    "caption": "Hình 2.27 Hạt polycaprolactone (được sự cho phép của công ty Sinclair)",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 623,
+    "height": 343,
+    "chapter": "1",
+    "figureCode": "Hình tr.22",
+    "caption": "Hình minh họa trang 22 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_008.jpg",
-    "width": 623,
-    "height": 399,
-    "chapter": "3",
-    "figureCode": "Hình tr.55",
-    "caption": "Hình 3.6. Các dây thần kinh vận động của mặt.",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 834,
+    "height": 452,
+    "chapter": "1",
+    "figureCode": "Hình tr.23",
+    "caption": "Hình 1.3 Tỷ lệ lý tưởng và đường nét của mũi và môi",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_009.jpg",
-    "width": 431,
-    "height": 291,
-    "chapter": "3",
-    "figureCode": "Hình tr.64",
-    "caption": "Ở vùng thái dương có khoang thái dương trên và khoang thái dương dưới. Khoang thái dương trên được giới hạn bởi vách ngăn thái dương trên (S",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 835,
+    "height": 416,
+    "chapter": "1",
+    "figureCode": "Hình tr.23",
+    "caption": "Hình 1.4 Sự khác biệt về đường Ricketts giữa người da trắng và người châu Á",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_010.jpg",
+    "width": 283,
+    "height": 272,
+    "chapter": "1",
+    "figureCode": "Hình tr.24",
+    "caption": "Hình 1.6 Đường nét 4S trên khuôn mặt để tạo Khuôn mặt trẻ trung: sự hài hòa cân đối giữa độ lồi và độ lõm. nên đường nét khuôn mặt lý tưởng",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_011.jpg",
+    "width": 378,
+    "height": 298,
+    "chapter": "1",
+    "figureCode": "Hình tr.24",
+    "caption": "Hình minh họa trang 24 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_012.jpg",
-    "width": 836,
-    "height": 618,
-    "chapter": "4",
-    "figureCode": "Hình tr.77",
-    "caption": "Hình 3.31 Tiêm 2 loại gel có tính chất khác nhau",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 625,
+    "height": 381,
+    "chapter": "1",
+    "figureCode": "Hình tr.25",
+    "caption": "Hình minh họa trang 25 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_013.jpg",
-    "width": 363,
-    "height": 472,
-    "chapter": "4",
-    "figureCode": "Hình tr.86",
-    "caption": "4.1.3 Hình chiếu xiên—Đường chữ S/Hình chiếu ngược Đường cong chữ S/Đường cong Ogee | Thứ ba, hãy kiểm tra hình dáng của má bên và hình dáng",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 303,
+    "height": 154,
+    "chapter": "1",
+    "figureCode": "Hình tr.29",
+    "caption": "Hình 2.2 Cấu trúc phân tử của axit hyaluronic (vẽ lại)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_014.jpg",
-    "width": 316,
-    "height": 413,
-    "chapter": "4",
-    "figureCode": "Hình tr.89",
-    "caption": "trên hốc mắt dây thần kinh dây thần kinh trên ròng rọc | nhánh mũi ngoài của dây thần kinh sàng trước dây thần kinh tâm thần dây thần kinh |",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 539,
+    "height": 205,
+    "chapter": "1",
+    "figureCode": "Hình tr.30",
+    "caption": "Hình minh họa trang 30 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_015.jpg",
-    "width": 403,
-    "height": 291,
-    "chapter": "4",
-    "figureCode": "Hình tr.91",
-    "caption": "4.2.6 Dây thần kinh tâm thần (Hình 4.18) | Phương pháp phong bế thần kinh cằm tương tự như phong bế thần kinh dưới ổ mắt và có thể được thực",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 835,
+    "height": 559,
+    "chapter": "1",
+    "figureCode": "Hình tr.30",
+    "caption": "Hình 2.4 Sự hòa tan của axit hyaluronic (được sự cho phép của S. THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_016.jpg",
-    "width": 624,
-    "height": 231,
-    "chapter": "5",
-    "figureCode": "Hình tr.95",
-    "caption": "Hình 4.24 Thử nghiệm hút chất làm đầy bằng kim (được sự cho phép của DAEHAN medbook) | Hình 4.25 Dòng chảy ngược của chất độn",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 834,
+    "height": 558,
+    "chapter": "1",
+    "figureCode": "Hình tr.31",
+    "caption": "Hình 2.5 Quy trình liên kết chéo BDDE (được sự cho phép của S. THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_017.jpg",
+    "width": 539,
+    "height": 471,
+    "chapter": "1",
+    "figureCode": "Hình tr.31",
+    "caption": "Hình 2.6 a, b Trạng thái sau (b) (Một) hoàn thành quá trình liên kết chéo (Với sự cho phép của S. THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_018.jpg",
-    "width": 403,
-    "height": 279,
-    "chapter": "5",
-    "figureCode": "Hình tr.103",
-    "caption": "Hình 4.36 Tiêm dọc vùng thái dương bằng kim (với sự cho phép của MANIAMIND)",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 834,
+    "height": 559,
+    "chapter": "1",
+    "figureCode": "Hình tr.32",
+    "caption": "Hình 2.7. Thẩm tách máu (với sự cho phép của S. THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_019.jpg",
-    "width": 623,
-    "height": 441,
-    "chapter": "5",
-    "figureCode": "Hình tr.105",
-    "caption": "Hình 4.43 Độ sâu tiêm an toàn vào vùng nếp gấp dưới hốc mắt bằng ống thông (được sự cho phép của DAEHAN medbook)",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 403,
+    "height": 601,
+    "chapter": "1",
+    "figureCode": "Hình tr.33",
+    "caption": "Hình 2.8 Quy trình cắt (được sự cho phép của S. THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_020.jpg",
-    "width": 837,
-    "height": 378,
-    "chapter": "5",
-    "figureCode": "Hình tr.108",
-    "caption": "Hình 4.49 Thiết bị đặc biệt dùng để tạo hình cuộn xương cổ chân trước",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 834,
+    "height": 559,
+    "chapter": "1",
+    "figureCode": "Hình tr.34",
+    "caption": "Hình 2.9 Hệ thống chiết rót (được sự cho phép của S. THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_021.jpg",
-    "width": 836,
-    "height": 368,
-    "chapter": "5",
-    "figureCode": "Hình tr.111",
-    "caption": "Hình 4.55 Trước khi trộn so với sau 5 phút trộn | Hình 4.56 Trước khi trộn so với sau 5 phút trộn",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 834,
+    "height": 558,
+    "chapter": "1",
+    "figureCode": "Hình tr.34",
+    "caption": "Hình 2.10 Hệ thống chiết rót sản phẩm (được sự cho phép của S. THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_022.jpg",
+    "width": 834,
+    "height": 559,
+    "chapter": "1",
+    "figureCode": "Hình tr.35",
+    "caption": "Hình 2.11 Quy trình tiệt trùng bằng nồi hấp (với sự cho phép của S. THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_023.jpg",
-    "width": 622,
-    "height": 818,
-    "chapter": "6",
-    "figureCode": "Hình tr.124",
-    "caption": "Hình minh họa trang 124 — Vùng Dưới Mắt, Rãnh lệ & Nâng Gò má – Má bên",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 403,
+    "height": 202,
+    "chapter": "2",
+    "figureCode": "Hình tr.35",
+    "caption": "Hình 2.12 4 Các loại lực tác dụng bên ngoài lên chất độn",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_024.jpg",
-    "width": 439,
-    "height": 342,
-    "chapter": "6",
-    "figureCode": "Hình tr.127",
-    "caption": "Người phương Tây tin rằng vị trí và khối lượng Hình dáng của mắt và lông mày ảnh hưởng đến tổng thể. ấn tượng mà chúng tạo ra. Thông thường,",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 835,
+    "height": 637,
+    "chapter": "2",
+    "figureCode": "Hình tr.36",
+    "caption": "Hình 2.13 a, b, c. Ở các chất làm đầy có độ kết dính thấp, khi chất làm đầy được ấn và thả ra bằng lưỡi, phần chất làm đầy bị nứt ở vùng bị ấn sẽ vẫn còn là một lỗ mà không dính vào nhau. (Với sự cho phép của DAEHAN medbook)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_025.jpg",
-    "width": 360,
-    "height": 279,
-    "chapter": "6",
-    "figureCode": "Hình tr.131",
-    "caption": "Cuộn trước cổ chân nếp gấp mí mắt dưới | Lower eyelid crease | rãnh mũi má",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 834,
+    "height": 635,
+    "chapter": "2",
+    "figureCode": "Hình tr.37",
+    "caption": "Hình 2.15 Cấu trúc của BDDE",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_026.jpg",
-    "width": 404,
-    "height": 328,
-    "chapter": "7",
-    "figureCode": "Hình tr.133",
-    "caption": "Hình 5.29 Tiêm bằng kim (với sự cho phép của DAEHAN medbook). | Hình 5.30 Độ sâu của động mạch mi dưới (sâu hơn cơ vòng mi) / (với sự cho ph",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 846,
+    "height": 515,
+    "chapter": "2",
+    "figureCode": "Hình tr.38",
+    "caption": "Hình minh họa trang 38 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_027.jpg",
-    "width": 836,
-    "height": 468,
-    "chapter": "7",
-    "figureCode": "Hình tr.137",
-    "caption": "Hình minh họa trang 137 — Tạo hình Mũi & Xử lý Rãnh Mũi Má – Vùng Cạnh mũi",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 622,
+    "height": 678,
+    "chapter": "2",
+    "figureCode": "Hình tr.39",
+    "caption": "Hình 2.17 So sánh giữa biến đổi liên kết chéo và biến đổi treo.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_028.jpg",
-    "width": 622,
-    "height": 515,
-    "chapter": "7",
-    "figureCode": "Hình tr.145",
-    "caption": "Nếu thể tích mô ở vùng má trước không đủ, chỉ tiêm nông thôi sẽ không giải quyết được vấn đề. Trong trường hợp này, chỉ tiêm sâu mới giải qu",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 539,
+    "height": 270,
+    "chapter": "2",
+    "figureCode": "Hình tr.39",
+    "caption": "Hình minh họa trang 39 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_029.jpg",
-    "width": 345,
-    "height": 389,
-    "chapter": "7",
-    "figureCode": "Hình tr.150",
-    "caption": "- Vùng lõm giữa má và rãnh giữa má: Nằm sâu trong các lớp mỡ má phía trên các cơ mặt sâu. - Nâng gò má: Hướng tới khoảng trước gò má - Vùng ",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 539,
+    "height": 344,
+    "chapter": "2",
+    "figureCode": "Hình tr.41",
+    "caption": "Hình minh họa trang 41 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_030.jpg",
-    "width": 834,
-    "height": 314,
-    "chapter": "8",
-    "figureCode": "Hình tr.153",
-    "caption": "Hình 5.56 Khoang dưới SMAS ở vùng má bên",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 539,
+    "height": 344,
+    "chapter": "2",
+    "figureCode": "Hình tr.41",
+    "caption": "Hình minh họa trang 41 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_031.jpg",
-    "width": 622,
-    "height": 779,
-    "chapter": "8",
-    "figureCode": "Hình tr.158",
-    "caption": "Hình 5.64 Phương pháp tiêm bằng ống thông để nâng mũi. a Ống thông được đưa vào đường giữa của mũi. b Độ sâu của ống thông nằm trên lớp sụn ",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 539,
+    "height": 352,
+    "chapter": "2",
+    "figureCode": "Hình tr.43",
+    "caption": "Hình minh họa trang 43 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_032.jpg",
-    "width": 394,
-    "height": 514,
-    "chapter": "8",
-    "figureCode": "Hình tr.163",
-    "caption": "Hình 5.71 Động mạch mặt trên nếp gấp mũi má sử dụng kỹ thuật luồn chỉ ngược chiều và kỹ thuật xòe chỉ (Hình 5.72 và 5.73).",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 834,
+    "height": 487,
+    "chapter": "2",
+    "figureCode": "Hình tr.44",
+    "caption": "Hình 2.22 Tác dụng của chất chống oxy hóa đến thời gian tác dụng của chất làm đầy (với sự cho phép của VIVACY, công ty Chong Keun Dang. DAEHAN Medbook) c.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_033.jpg",
-    "width": 622,
-    "height": 339,
-    "chapter": "8",
-    "figureCode": "Hình tr.166",
-    "caption": "Kỹ thuật tiêm | 1. Trung tâm của các không gian hình tam giác cần thể tích 2. Tiêm bolus với kỹ thuật phân lớp và phun tia vào vùng cạnh mũi",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 420,
+    "height": 320,
+    "chapter": "2",
+    "figureCode": "Hình tr.45",
+    "caption": "Hình 2.24 Canxi hydroxyl-apatit bị phân hủy và loại bỏ thông qua các quá trình trao đổi chất trong cơ thể.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_034.jpg",
     "width": 834,
-    "height": 324,
-    "chapter": "8",
-    "figureCode": "Hình tr.171",
-    "caption": "Hình 5.83 Kỹ thuật tiêm để làm đầy môi | Có thể bôi thuốc gây tê tại chỗ (kem EMLA) chứa lidocaine và prilocaine lên vùng cần điều trị trong",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "height": 487,
+    "chapter": "2",
+    "figureCode": "Hình tr.46",
+    "caption": "Hình 2.25 Chất độn canxi (được sự cho phép của DAEHAN medbook)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_035.jpg",
-    "width": 380,
-    "height": 397,
-    "chapter": "9",
-    "figureCode": "Hình tr.176",
-    "caption": "Hình 5.90 Kỹ thuật tiêm cho đường viền khóe miệng | Hình 5.91 Bề mặt và lớp mỡ sâu ở phía trong marionette đường kẻ | Hình 5.92. Cơ hạ góc. ",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "width": 834,
+    "height": 842,
+    "chapter": "2",
+    "figureCode": "Hình tr.47",
+    "caption": "Hình 2.26 a Chuyển hóa chất độn canxi, b chuyển hóa chất độn canxi (với sự cho phép của công ty Merz)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
     "file": "img_036.jpg",
+    "width": 834,
+    "height": 432,
+    "chapter": "2",
+    "figureCode": "Hình tr.48",
+    "caption": "Hình 2.27 Hạt polycaprolactone (được sự cho phép của công ty Sinclair)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_037.jpg",
+    "width": 834,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.48",
+    "caption": "Hình 2.28. Những thay đổi sau khi tiêm chất làm đầy PCL (được sự cho phép của công ty Sinclair)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_038.jpg",
+    "width": 834,
+    "height": 349,
+    "chapter": "2",
+    "figureCode": "Hình tr.49",
+    "caption": "Hình 2.29 Thí nghiệm trộn chất độn PCL và dung dịch muối sinh lý a. Sau 1 phút b. Sau 24 giờ",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_039.jpg",
+    "width": 835,
+    "height": 441,
+    "chapter": "2",
+    "figureCode": "Hình tr.52",
+    "caption": "Hình 3.1 Các động mạch vùng mặt",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_040.jpg",
+    "width": 404,
+    "height": 576,
+    "chapter": "2",
+    "figureCode": "Hình tr.53",
+    "caption": "Hình 3.3 Các dây thần kinh cảm giác của mặt",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_041.jpg",
+    "width": 622,
+    "height": 414,
+    "chapter": "2",
+    "figureCode": "Hình tr.53",
+    "caption": "Hình minh họa trang 53 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_042.jpg",
+    "width": 623,
+    "height": 470,
+    "chapter": "2",
+    "figureCode": "Hình tr.54",
+    "caption": "Hình 3.5 Tai-thái dương dây thần kinh",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_043.jpg",
+    "width": 623,
+    "height": 415,
+    "chapter": "2",
+    "figureCode": "Hình tr.54",
+    "caption": "Hình minh họa trang 54 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_044.jpg",
+    "width": 623,
+    "height": 399,
+    "chapter": "2",
+    "figureCode": "Hình tr.55",
+    "caption": "Hình minh họa trang 55 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_045.jpg",
+    "width": 836,
+    "height": 447,
+    "chapter": "2",
+    "figureCode": "Hình tr.56",
+    "caption": "Hình 3.7. Khoang mỡ nông và sâu.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_046.jpg",
+    "width": 623,
+    "height": 666,
+    "chapter": "2",
+    "figureCode": "Hình tr.57",
+    "caption": "Hình minh họa trang 57 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_047.jpg",
+    "width": 622,
+    "height": 671,
+    "chapter": "2",
+    "figureCode": "Hình tr.58",
+    "caption": "Hình minh họa trang 58 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_048.jpg",
+    "width": 622,
+    "height": 671,
+    "chapter": "2",
+    "figureCode": "Hình tr.59",
+    "caption": "Hình minh họa trang 59 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_049.jpg",
+    "width": 438,
+    "height": 554,
+    "chapter": "3",
+    "figureCode": "Hình tr.63",
+    "caption": "Hình minh họa trang 63 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_050.jpg",
+    "width": 559,
+    "height": 318,
+    "chapter": "3",
+    "figureCode": "Hình tr.64",
+    "caption": "Hình 3.13 Gelatin trong khoang dưới vỏ não trán",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_051.jpg",
+    "width": 431,
+    "height": 291,
+    "chapter": "3",
+    "figureCode": "Hình tr.64",
+    "caption": "Hình minh họa trang 64 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_052.jpg",
+    "width": 624,
+    "height": 636,
+    "chapter": "3",
+    "figureCode": "Hình tr.65",
+    "caption": "Hình minh họa trang 65 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_053.jpg",
+    "width": 836,
+    "height": 457,
+    "chapter": "3",
+    "figureCode": "Hình tr.66",
+    "caption": "Hình 3.15 Gelatin trong lớp mỡ thái dương nông",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_054.jpg",
+    "width": 403,
+    "height": 417,
+    "chapter": "3",
+    "figureCode": "Hình tr.66",
+    "caption": "Hình 3.16 Lớp mỡ thái dương sâu bên dưới vùng thái dương sâu màng bao cơ",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_055.jpg",
+    "width": 835,
+    "height": 391,
+    "chapter": "3",
+    "figureCode": "Hình tr.67",
+    "caption": "Hình 3.17 MÁI nhà bên dưới cơ vòng mi",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_056.jpg",
+    "width": 435,
+    "height": 390,
+    "chapter": "3",
+    "figureCode": "Hình tr.67",
+    "caption": "Hình minh họa trang 67 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_057.jpg",
+    "width": 203,
+    "height": 283,
+    "chapter": "3",
+    "figureCode": "Hình tr.68",
+    "caption": "Hình minh họa trang 68 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_058.jpg",
+    "width": 423,
+    "height": 285,
+    "chapter": "3",
+    "figureCode": "Hình tr.69",
+    "caption": "Hình minh họa trang 69 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_059.jpg",
+    "width": 732,
+    "height": 244,
+    "chapter": "3",
+    "figureCode": "Hình tr.70",
+    "caption": "Hình 3.22 Dây chằng Dây chằng gò má-da gò má-da",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_060.jpg",
+    "width": 390,
+    "height": 292,
+    "chapter": "3",
+    "figureCode": "Hình tr.70",
+    "caption": "Hình minh họa trang 70 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_061.jpg",
+    "width": 835,
+    "height": 279,
+    "chapter": "3",
+    "figureCode": "Hình tr.71",
+    "caption": "Hình 3.23 Gelatin trong khoang trước tuyến mang tai và trước cơ cắn",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_062.jpg",
+    "width": 623,
+    "height": 350,
+    "chapter": "3",
+    "figureCode": "Hình tr.71",
+    "caption": "Hình 3.24 Trước và sau điều trị tình trạng lõm má bên.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_063.jpg",
+    "width": 478,
+    "height": 271,
+    "chapter": "3",
+    "figureCode": "Hình tr.72",
+    "caption": "Hình 3.25 Phần mở rộng của mô mỡ má",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_064.jpg",
+    "width": 243,
+    "height": 372,
+    "chapter": "3",
+    "figureCode": "Hình tr.72",
+    "caption": "Hình minh họa trang 72 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_065.jpg",
+    "width": 371,
+    "height": 553,
+    "chapter": "3",
+    "figureCode": "Hình tr.73",
+    "caption": "Hình 3.27 Gelatin trong khoang trước cằm",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_066.jpg",
+    "width": 384,
+    "height": 573,
+    "chapter": "3",
+    "figureCode": "Hình tr.73",
+    "caption": "Hình minh họa trang 73 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_067.jpg",
+    "width": 195,
+    "height": 220,
+    "chapter": "3",
+    "figureCode": "Hình tr.75",
+    "caption": "Hình minh họa trang 75 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_068.jpg",
+    "width": 191,
+    "height": 220,
+    "chapter": "3",
+    "figureCode": "Hình tr.75",
+    "caption": "Hình minh họa trang 75 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_069.jpg",
+    "width": 835,
+    "height": 426,
+    "chapter": "3",
+    "figureCode": "Hình tr.76",
+    "caption": "Hình 3.30 Sự thay đổi vùng mặt dưới do SSRT",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_070.jpg",
+    "width": 836,
+    "height": 324,
+    "chapter": "3",
+    "figureCode": "Hình tr.77",
+    "caption": "Hình 3.31 Tiêm 2 loại gel có tính chất khác nhau",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_071.jpg",
+    "width": 836,
+    "height": 618,
+    "chapter": "3",
+    "figureCode": "Hình tr.77",
+    "caption": "Hình 3.32. Ngăn của lớp mỡ bề mặt.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_072.jpg",
+    "width": 836,
+    "height": 483,
+    "chapter": "3",
+    "figureCode": "Hình tr.78",
+    "caption": "Hình 3.33 Dây chằng gò má-da căng",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_073.jpg",
+    "width": 622,
+    "height": 275,
+    "chapter": "3",
+    "figureCode": "Hình tr.79",
+    "caption": "Hình minh họa trang 79 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_074.jpg",
+    "width": 404,
+    "height": 423,
+    "chapter": "4",
+    "figureCode": "Hình tr.84",
+    "caption": "Hình 4.1 Tỷ lệ khuôn mặt lý tưởng",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_075.jpg",
+    "width": 835,
+    "height": 344,
+    "chapter": "4",
+    "figureCode": "Hình tr.84",
+    "caption": "Hình 4.2 Kiểm tra tỷ lệ khuôn mặt bằng dụng cụ (BEAUTIPHICATION™ Caliper)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_076.jpg",
+    "width": 836,
+    "height": 344,
+    "chapter": "4",
+    "figureCode": "Hình tr.85",
+    "caption": "Hình 4.3 Kiểm tra tỷ lệ khuôn mặt bằng bút vẽ thiết kế",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_077.jpg",
+    "width": 363,
+    "height": 472,
+    "chapter": "4",
+    "figureCode": "Hình tr.86",
+    "caption": "Hình 4.4 Đường chữ S và đường chữ S đảo ngược trong góc nhìn xiên (45°)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_078.jpg",
+    "width": 303,
+    "height": 433,
+    "chapter": "4",
+    "figureCode": "Hình tr.87",
+    "caption": "Hình 4.5 Đường Ricketts",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_079.jpg",
+    "width": 623,
+    "height": 373,
+    "chapter": "4",
+    "figureCode": "Hình tr.87",
+    "caption": "Hình 4.7. Dấu hiệu vùng nguy hiểm - Thái dương. Đường chấm xanh: Tĩnh mạch thái dương giữa. Các đường màu xanh: Các nhánh của tĩnh mạch cảnh báo. Đường chấm đỏ: Động mạch thái dương nông. Chấm xanh: điểm vào",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_080.jpg",
+    "width": 355,
+    "height": 437,
+    "chapter": "4",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình minh họa trang 88 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_081.jpg",
+    "width": 622,
+    "height": 214,
+    "chapter": "4",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình 4.8. Đánh dấu vùng nguy hiểm - Trán. Đường chấm xanh: Mạch máu. Vùng màu đỏ: Vùng tiêm. Chấm xanh lá cây: Điểm vào.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_082.jpg",
+    "width": 284,
+    "height": 425,
+    "chapter": "4",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình 4.9 Phân bố vùng da chi phối bởi dây thần kinh tam thoa",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_083.jpg",
+    "width": 403,
+    "height": 291,
+    "chapter": "4",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình 4.11 Phong bế dây thần kinh trên ổ mắt",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_084.jpg",
+    "width": 316,
+    "height": 413,
+    "chapter": "4",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình minh họa trang 89 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_085.jpg",
+    "width": 403,
+    "height": 291,
+    "chapter": "4",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình 4.12 Phong bế dây thần kinh trên ròng rọc",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_086.jpg",
+    "width": 403,
+    "height": 290,
+    "chapter": "4",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình 4.13 Phong bế dây thần kinh trên ròng rọc và dây thần kinh trên ổ mắt cho cảm giác ở vùng lông mày bên và vùng thái dương.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_087.jpg",
+    "width": 403,
+    "height": 291,
+    "chapter": "4",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình 4.14 Phong bế dây thần kinh gò má thái dương",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_088.jpg",
+    "width": 403,
+    "height": 290,
+    "chapter": "4",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình 4.15 Phong bế thần kinh gò má mặt",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_089.jpg",
+    "width": 403,
+    "height": 291,
+    "chapter": "4",
+    "figureCode": "Hình tr.91",
+    "caption": "Hình 4.16. Phong bế nhánh mũi ngoài của dây thần kinh sàng trước.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_090.jpg",
+    "width": 403,
+    "height": 291,
+    "chapter": "4",
+    "figureCode": "Hình tr.91",
+    "caption": "Hình 4.17 Phong bế dây thần kinh dưới ổ mắt",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_091.jpg",
+    "width": 403,
+    "height": 291,
+    "chapter": "4",
+    "figureCode": "Hình tr.91",
+    "caption": "Hình 4.18 Phong bế dây thần kinh cằm hoặc được dùng qua đường miệng.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_092.jpg",
+    "width": 403,
+    "height": 291,
+    "chapter": "4",
+    "figureCode": "Hình tr.92",
+    "caption": "Hình 4.19 Phong bế dây thần kinh tai lớn",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_093.jpg",
+    "width": 836,
+    "height": 280,
+    "chapter": "4",
+    "figureCode": "Hình tr.92",
+    "caption": "Hình 4.20 Ống thông",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_094.jpg",
+    "width": 404,
+    "height": 230,
+    "chapter": "4",
+    "figureCode": "Hình tr.93",
+    "caption": "Hình 4.21 Thử nghiệm hút chất làm đầy bằng ống thông",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_095.jpg",
+    "width": 832,
+    "height": 622,
+    "chapter": "4",
+    "figureCode": "Hình tr.94",
+    "caption": "Hình 4.23 Điểm mà chất độn thực sự thoát ra ngoài nằm bên trong mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_096.jpg",
+    "width": 830,
+    "height": 402,
+    "chapter": "4",
+    "figureCode": "Hình tr.95",
+    "caption": "Hình 4.25 Dòng chảy ngược của chất độn",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_097.jpg",
+    "width": 624,
+    "height": 231,
+    "chapter": "4",
+    "figureCode": "Hình tr.95",
+    "caption": "Hình minh họa trang 95 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_098.jpg",
+    "width": 836,
+    "height": 532,
+    "chapter": "4",
+    "figureCode": "Hình tr.96",
+    "caption": "Hình 4.26 Kỹ thuật tiêm tùy thuộc vào hướng (được sự cho phép của S. THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_099.jpg",
+    "width": 836,
+    "height": 535,
+    "chapter": "4",
+    "figureCode": "Hình tr.97",
+    "caption": "Hình 4.27 Kỹ thuật tiêm cho vùng rộng (được sự cho phép của S. THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_100.jpg",
+    "width": 835,
+    "height": 514,
+    "chapter": "4",
+    "figureCode": "Hình tr.97",
+    "caption": "Hình 4.28 a Kỹ thuật tiêm bolus. b Minh họa sơ đồ. Sau khi tiêm vuông góc một lượng lớn Để làm đầy, cần phải dàn đều chất làm đầy bằng cách dùng lực (với sự cho phép của DAEHAN medbook).",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_101.jpg",
+    "width": 836,
+    "height": 1076,
+    "chapter": "5",
+    "figureCode": "Hình tr.99",
+    "caption": "Hình 4.29 Kỹ thuật tiêm tùy thuộc vào thể tích tiêm đơn (được sự cho phép của S. THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_102.jpg",
+    "width": 836,
+    "height": 601,
+    "chapter": "5",
+    "figureCode": "Hình tr.100",
+    "caption": "Hình 4.30 Kỹ thuật tháp. Đây là một biến thể của phương pháp kéo vuông góc và bao gồm việc bơm chất làm đầy vào các lớp khác nhau một cách không liên tục (với sự cho phép của DAEHAN medbook).",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_103.jpg",
+    "width": 834,
+    "height": 253,
+    "chapter": "5",
+    "figureCode": "Hình tr.100",
+    "caption": "Hình 4.31 Minh họa sơ đồ kỹ thuật DPS. a Phương pháp tiêm bolus truyền thống. b Kỹ thuật DPS (Chọc sâu và tách) (với sự cho phép của DAEHAN medbook)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_104.jpg",
+    "width": 403,
+    "height": 240,
+    "chapter": "5",
+    "figureCode": "Hình tr.101",
+    "caption": "Hình 4.32 Phẫu thuật bóc tách vùng trán để tiêm chất làm đầy với ống thông c.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_105.jpg",
+    "width": 634,
+    "height": 353,
+    "chapter": "5",
+    "figureCode": "Hình tr.101",
+    "caption": "Hình minh họa trang 101 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_106.jpg",
+    "width": 352,
+    "height": 216,
+    "chapter": "5",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình 4.33 Ấn vành hốc mắt trên xuống vùng mắt sao cho đầu ống thông hướng lên trên.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_107.jpg",
+    "width": 322,
+    "height": 194,
+    "chapter": "5",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình 4.34 Ấn vành hốc mắt trên xuống vùng mắt sao cho đầu ống thông hướng lên trên.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_108.jpg",
+    "width": 404,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình 4.35. Ấn nhẹ vào vùng thái dương.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_109.jpg",
+    "width": 836,
+    "height": 383,
+    "chapter": "5",
+    "figureCode": "Hình tr.103",
+    "caption": "Hình 4.36 Tiêm dọc vùng thái dương bằng kim (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_110.jpg",
+    "width": 403,
+    "height": 279,
+    "chapter": "5",
+    "figureCode": "Hình tr.103",
+    "caption": "Hình 4.37 Tiêm bằng kim cannula (được sự cho phép của DAEHAN medbook)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_111.jpg",
+    "width": 404,
+    "height": 309,
+    "chapter": "5",
+    "figureCode": "Hình tr.103",
+    "caption": "Hình 4.38 Tiêm kim bằng kỹ thuật véo",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_112.jpg",
+    "width": 363,
+    "height": 469,
+    "chapter": "5",
+    "figureCode": "Hình tr.103",
+    "caption": "Hình 4.39 Điểm vào trên đường kéo dài nếp gấp mũi má bằng ống thông c.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_113.jpg",
+    "width": 363,
+    "height": 470,
+    "chapter": "5",
+    "figureCode": "Hình tr.104",
+    "caption": "Hình 4.40 Điểm vào vuông góc với nếp gấp mũi má",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_114.jpg",
+    "width": 229,
+    "height": 338,
+    "chapter": "5",
+    "figureCode": "Hình tr.104",
+    "caption": "Hình 4.41 Không gian Ristow đồng thời.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_115.jpg",
+    "width": 405,
+    "height": 299,
+    "chapter": "5",
+    "figureCode": "Hình tr.104",
+    "caption": "Hình 4.42 Tiêm dưới da kiểu dương xỉ",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_116.jpg",
+    "width": 623,
+    "height": 441,
+    "chapter": "5",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình minh họa trang 105 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_117.jpg",
+    "width": 400,
+    "height": 218,
+    "chapter": "5",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình 4.44 Vùng lỗ dưới ổ mắt và tiêm chất làm đầy",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_118.jpg",
+    "width": 400,
+    "height": 221,
+    "chapter": "5",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình 4.45 Vùng lỗ dưới ổ mắt và tiêm chất làm đầy (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_119.jpg",
+    "width": 394,
+    "height": 207,
+    "chapter": "5",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình 4.46. Đau do kích thích động mạch góc (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_120.jpg",
+    "width": 401,
+    "height": 189,
+    "chapter": "5",
+    "figureCode": "Hình tr.106",
+    "caption": "Hình 4.47 Điểm vào của chất làm đầy cằm bằng ống thông.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_121.jpg",
+    "width": 401,
+    "height": 187,
+    "chapter": "5",
+    "figureCode": "Hình tr.107",
+    "caption": "Hình 4.48 Điểm vào của chất làm đầy cằm bằng ống thông (được sự cho phép của MANIAMIND) i.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_122.jpg",
+    "width": 836,
+    "height": 435,
+    "chapter": "5",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình 4.49 Thiết bị đặc biệt dùng để tạo hình cuộn xương cổ chân trước",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_123.jpg",
+    "width": 837,
+    "height": 378,
+    "chapter": "5",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình 4.50 Cách sử dụng thiết bị dẫn hướng. (Với sự cho phép của DAEHAN medbook)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_124.jpg",
+    "width": 837,
+    "height": 387,
+    "chapter": "5",
+    "figureCode": "Hình tr.109",
+    "caption": "Hình 4.51 Thiết bị tạo hình vùng má bên.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_125.jpg",
+    "width": 404,
+    "height": 281,
+    "chapter": "5",
+    "figureCode": "Hình tr.109",
+    "caption": "Hình 4.52 Tạo hình má bên",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_126.jpg",
+    "width": 836,
+    "height": 278,
+    "chapter": "5",
+    "figureCode": "Hình tr.110",
+    "caption": "Hình 4.53 Trước khi trộn so với sau 5 phút trộn",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_127.jpg",
+    "width": 833,
+    "height": 279,
+    "chapter": "5",
+    "figureCode": "Hình tr.110",
+    "caption": "Hình 4.54 Trước khi trộn so với sau 5 phút trộn b.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_128.jpg",
+    "width": 836,
+    "height": 325,
+    "chapter": "5",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình 4.55 Trước khi trộn so với sau 5 phút trộn",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_129.jpg",
+    "width": 836,
+    "height": 355,
+    "chapter": "5",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình 4.56 Trước khi trộn so với sau 5 phút trộn",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_130.jpg",
+    "width": 836,
+    "height": 368,
+    "chapter": "5",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình 4.57 Trước khi trộn so với sau 5 phút",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_131.jpg",
+    "width": 836,
+    "height": 384,
+    "chapter": "5",
+    "figureCode": "Hình tr.112",
+    "caption": "Hình 4.58 Trước khi trộn so với sau 5 phút",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_132.jpg",
+    "width": 836,
+    "height": 278,
+    "chapter": "5",
+    "figureCode": "Hình tr.112",
+    "caption": "Hình 4.59 Trước khi trộn so với sau 5 phút so với sau khi trộn 1 giờ",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_133.jpg",
+    "width": 836,
+    "height": 394,
+    "chapter": "5",
+    "figureCode": "Hình tr.112",
+    "caption": "Hình 4.5.60 Trước khi trộn so với sau 24 giờ trộn",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_134.jpg",
+    "width": 835,
+    "height": 385,
+    "chapter": "5",
+    "figureCode": "Hình tr.115",
+    "caption": "Hình 5.1 Trán và cơ trán (STS: Vách ngăn thái dương trên)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_135.jpg",
+    "width": 835,
+    "height": 378,
+    "chapter": "5",
+    "figureCode": "Hình tr.115",
+    "caption": "Hình 5.2 Cơ supercilii Corrugator và cơ Procerus",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_136.jpg",
+    "width": 836,
+    "height": 239,
+    "chapter": "5",
+    "figureCode": "Hình tr.116",
+    "caption": "Hình 5.3 Động mạch trên ròng rọc (bên trái) và động mạch trên ổ mắt (bên phải)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_137.jpg",
+    "width": 835,
+    "height": 505,
+    "chapter": "5",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình 5.4 Các khoang mỡ vùng trán (CTS: Vách ngăn thái dương trung tâm, STS: Vách ngăn thái dương trên)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_138.jpg",
+    "width": 622,
+    "height": 809,
+    "chapter": "5",
+    "figureCode": "Hình tr.118",
+    "caption": "Hình 5.5 Các điểm vào của phẫu thuật nâng trán",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_139.jpg",
+    "width": 834,
+    "height": 327,
+    "chapter": "5",
+    "figureCode": "Hình tr.118",
+    "caption": "Hình 5.6. Nâng trán bằng chất làm đầy",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_140.jpg",
+    "width": 835,
+    "height": 502,
+    "chapter": "6",
+    "figureCode": "Hình tr.120",
+    "caption": "Hình 5.7 Giải phẫu vùng thái dương (TT - đường hầm thái dương, SI - khoảng trên) lớp mỡ thái dương nông ở giữa.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_141.jpg",
+    "width": 835,
+    "height": 498,
+    "chapter": "6",
+    "figureCode": "Hình tr.121",
+    "caption": "Hình 5.8 Vị trí nhánh thái dương của dây thần kinh mặt",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_142.jpg",
+    "width": 835,
+    "height": 627,
+    "chapter": "6",
+    "figureCode": "Hình tr.123",
+    "caption": "Hình 5.9 Chất độn giữa màng cân thái dương nông (STF) và màng cân thái dương sâu (DTF)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_143.jpg",
+    "width": 622,
+    "height": 818,
+    "chapter": "6",
+    "figureCode": "Hình tr.124",
+    "caption": "Hình 5.10 Các điểm vào của phần mở rộng đền thờ",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_144.jpg",
+    "width": 835,
+    "height": 286,
+    "chapter": "6",
+    "figureCode": "Hình tr.124",
+    "caption": "Hình 5.11 Trước và sau điều trị chứng lõm vùng trên hốc mắt.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_145.jpg",
+    "width": 836,
+    "height": 557,
+    "chapter": "6",
+    "figureCode": "Hình tr.125",
+    "caption": "Hình 5.12 Các lớp của vùng trên hốc mắt",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_146.jpg",
+    "width": 623,
+    "height": 322,
+    "chapter": "6",
+    "figureCode": "Hình tr.126",
+    "caption": "Hình 5.13 Các mạch máu vùng hốc mắt",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_147.jpg",
+    "width": 428,
+    "height": 419,
+    "chapter": "6",
+    "figureCode": "Hình tr.126",
+    "caption": "Hình 5.14 Vùng lõm trên hốc mắt: Kỹ thuật tiêm (ống thông)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_148.jpg",
+    "width": 475,
+    "height": 427,
+    "chapter": "6",
+    "figureCode": "Hình tr.127",
+    "caption": "Hình 5.15 Khoang trước vách ngăn",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_149.jpg",
+    "width": 439,
+    "height": 342,
+    "chapter": "6",
+    "figureCode": "Hình tr.127",
+    "caption": "Hình minh họa trang 127 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_150.jpg",
+    "width": 404,
+    "height": 413,
+    "chapter": "6",
+    "figureCode": "Hình tr.128",
+    "caption": "Hình 5.17 Vị trí và hình dạng lý tưởng của lông mày",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_151.jpg",
+    "width": 834,
+    "height": 283,
+    "chapter": "6",
+    "figureCode": "Hình tr.128",
+    "caption": "Hình 5.19 MÁI nhà ở khu vực lông mày",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_152.jpg",
+    "width": 404,
+    "height": 230,
+    "chapter": "6",
+    "figureCode": "Hình tr.129",
+    "caption": "Hình 5.21 Độ đầy đặn vùng trước sụn mi khi không biểu lộ cảm xúc. Hình 5.22 Thể hiện độ đầy đặn vùng trước sụn mi khi cười.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_153.jpg",
+    "width": 465,
+    "height": 348,
+    "chapter": "6",
+    "figureCode": "Hình tr.129",
+    "caption": "Hình minh họa trang 129 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_154.jpg",
+    "width": 403,
+    "height": 230,
+    "chapter": "6",
+    "figureCode": "Hình tr.129",
+    "caption": "Fig. 5.22 Shows the pre-tarsal fullness when smiling",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_155.jpg",
+    "width": 487,
+    "height": 475,
+    "chapter": "6",
+    "figureCode": "Hình tr.131",
+    "caption": "Hình 5.25 Giải phẫu mạch máu quanh mí mắt",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_156.jpg",
+    "width": 360,
+    "height": 279,
+    "chapter": "6",
+    "figureCode": "Hình tr.131",
+    "caption": "Hình minh họa trang 131 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_157.jpg",
+    "width": 622,
+    "height": 308,
+    "chapter": "6",
+    "figureCode": "Hình tr.131",
+    "caption": "Hình minh họa trang 131 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_158.jpg",
+    "width": 404,
+    "height": 364,
+    "chapter": "6",
+    "figureCode": "Hình tr.132",
+    "caption": "Hình 5.26 Hình ảnh vùng da trước khớp cổ chân.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_159.jpg",
+    "width": 404,
+    "height": 324,
+    "chapter": "6",
+    "figureCode": "Hình tr.132",
+    "caption": "Hình 5.27 Hình ảnh vùng cuộn trước xương cổ chân (đã loại bỏ da và lớp mỡ bề mặt) / (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_160.jpg",
+    "width": 404,
+    "height": 322,
+    "chapter": "6",
+    "figureCode": "Hình tr.132",
+    "caption": "Hình 5.28 Hình ảnh vùng cuộn trước xương cổ chân (đã loại bỏ cơ)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_161.jpg",
+    "width": 623,
+    "height": 579,
+    "chapter": "6",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình 5.29 Tiêm bằng kim (với sự cho phép của DAEHAN medbook).",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_162.jpg",
+    "width": 404,
+    "height": 354,
+    "chapter": "6",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình 5.30 Độ sâu của động mạch mi dưới (sâu hơn cơ vòng mi) / (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_163.jpg",
+    "width": 404,
+    "height": 328,
+    "chapter": "6",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình 5.31 Độ sâu của động mạch mi dưới (sâu hơn cơ vòng mi) / (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_164.jpg",
+    "width": 622,
+    "height": 478,
+    "chapter": "6",
+    "figureCode": "Hình tr.134",
+    "caption": "Hình 5.33 Tiêm chất làm đầy vào nếp cuộn trước xương cổ chân bằng ống thông.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_165.jpg",
+    "width": 623,
+    "height": 474,
+    "chapter": "6",
+    "figureCode": "Hình tr.134",
+    "caption": "Hình minh họa trang 134 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_166.jpg",
+    "width": 834,
+    "height": 288,
+    "chapter": "6",
+    "figureCode": "Hình tr.135",
+    "caption": "Hình 5.34 Huấn luyện tiêm ngược dòng",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_167.jpg",
+    "width": 836,
+    "height": 531,
+    "chapter": "6",
+    "figureCode": "Hình tr.135",
+    "caption": "Hình 5.35. Những thay đổi ở vùng dưới hốc mắt ở người cao tuổi, được sự cho phép của DAEHAN medbook.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_168.jpg",
+    "width": 836,
+    "height": 598,
+    "chapter": "6",
+    "figureCode": "Hình tr.136",
+    "caption": "Hình 5.36 3 rãnh và 3 đoạn ở tuổi già. A Đoạn mí mắt – má, B Đoạn gò má (gò gò má/vòng cung gò má), C Đoạn rãnh mũi má (với sự cho phép của DAEHAN medbook)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_169.jpg",
+    "width": 836,
+    "height": 468,
+    "chapter": "6",
+    "figureCode": "Hình tr.137",
+    "caption": "Hình 5.37 Mặt cắt dọc của vùng dưới ổ mắt trong",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_170.jpg",
+    "width": 836,
+    "height": 553,
+    "chapter": "6",
+    "figureCode": "Hình tr.138",
+    "caption": "Hình 5.38 Mặt cắt dọc của vùng dưới hốc mắt bên. Đường chấm xanh lá cây: Dây chằng rãnh lệ, đường chấm vàng: Rãnh mi mắt, đường chấm đỏ: Rãnh giữa má (vạch Ấn Độ). SOOF: Mỡ dưới cơ vòng mi.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_171.jpg",
+    "width": 655,
+    "height": 334,
+    "chapter": "7",
+    "figureCode": "Hình tr.141",
+    "caption": "Hình 5.40 Tiêm sâu và tiêm nông để điều chỉnh rãnh lệ (hình chiếu ngang). a Vùng màu xanh lam — tiêm sâu. b Vùng màu hồng — tiêm nông.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_172.jpg",
+    "width": 622,
+    "height": 631,
+    "chapter": "7",
+    "figureCode": "Hình tr.142",
+    "caption": "Hình minh họa trang 142 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_173.jpg",
+    "width": 835,
+    "height": 647,
+    "chapter": "7",
+    "figureCode": "Hình tr.143",
+    "caption": "Hình 5.41 Tiêm sâu để điều chỉnh rãnh lệ. a. Đưa ống thông vào dưới rãnh lệ. b. Kiểm tra xem... Ống thông nằm ở lớp sâu chứ không phải lớp nông.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_174.jpg",
+    "width": 835,
+    "height": 329,
+    "chapter": "7",
+    "figureCode": "Hình tr.143",
+    "caption": "Hình 5.42 So sánh độ sâu của ống thông trong quá trình tiêm sâu Tiêm sâu và tiêm nông để điều chỉnh rãnh lệ. a Tiêm sâu – kim tiêm được đặt dưới cơ.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_175.jpg",
+    "width": 380,
+    "height": 297,
+    "chapter": "7",
+    "figureCode": "Hình tr.144",
+    "caption": "Hình minh họa trang 144 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_176.jpg",
+    "width": 622,
+    "height": 515,
+    "chapter": "7",
+    "figureCode": "Hình tr.145",
+    "caption": "Hình minh họa trang 145 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_177.jpg",
+    "width": 834,
+    "height": 493,
+    "chapter": "7",
+    "figureCode": "Hình tr.147",
+    "caption": "Hình 5.45 Sự khác biệt về vị trí gò má giữa người phương Tây và người châu Á",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_178.jpg",
+    "width": 836,
+    "height": 437,
+    "chapter": "7",
+    "figureCode": "Hình tr.147",
+    "caption": "Hình 5.46 Động mạch dưới ổ mắt và động mạch gò má mặt mặt dưới bên của khu vực điều trị và điều trị Sử dụng kim hoặc ống thông.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_179.jpg",
+    "width": 623,
+    "height": 446,
+    "chapter": "7",
+    "figureCode": "Hình tr.148",
+    "caption": "Hình 5.48 Thân dưới ổ mắt của động mạch mặt loại kép",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_180.jpg",
+    "width": 623,
+    "height": 412,
+    "chapter": "7",
+    "figureCode": "Hình tr.148",
+    "caption": "Hình minh họa trang 148 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_181.jpg",
+    "width": 408,
+    "height": 401,
+    "chapter": "7",
+    "figureCode": "Hình tr.149",
+    "caption": "Hình 5.49 Vùng hõm má giữa và má quả táo: Kỹ thuật tiêm",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_182.jpg",
+    "width": 836,
+    "height": 309,
+    "chapter": "7",
+    "figureCode": "Hình tr.150",
+    "caption": "Hình 5.50 Trước và sau điều trị vùng lõm má trước trong.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_183.jpg",
+    "width": 345,
+    "height": 389,
+    "chapter": "7",
+    "figureCode": "Hình tr.150",
+    "caption": "Hình minh họa trang 150 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_184.jpg",
+    "width": 405,
+    "height": 430,
+    "chapter": "7",
+    "figureCode": "Hình tr.151",
+    "caption": "Hình 5.52 Vùng lõm má và má bên: kỹ thuật tiêm nông",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_185.jpg",
+    "width": 835,
+    "height": 321,
+    "chapter": "7",
+    "figureCode": "Hình tr.151",
+    "caption": "Hình 5.53 Trước và sau điều trị vùng lõm má.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_186.jpg",
+    "width": 835,
+    "height": 284,
+    "chapter": "7",
+    "figureCode": "Hình tr.152",
+    "caption": "Hình 5.55 Trước và sau điều trị vùng lõm má.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_187.jpg",
+    "width": 403,
+    "height": 349,
+    "chapter": "7",
+    "figureCode": "Hình tr.152",
+    "caption": "Hình minh họa trang 152 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_188.jpg",
+    "width": 835,
+    "height": 764,
+    "chapter": "7",
+    "figureCode": "Hình tr.153",
+    "caption": "Hình 5.56 Khoang dưới SMAS ở vùng má bên",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_189.jpg",
+    "width": 834,
+    "height": 314,
+    "chapter": "7",
+    "figureCode": "Hình tr.153",
+    "caption": "Hình 5.57 Trước và sau điều trị lõm má bên.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_190.jpg",
+    "width": 431,
+    "height": 377,
+    "chapter": "7",
+    "figureCode": "Hình tr.154",
+    "caption": "Hình minh họa trang 154 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_191.jpg",
+    "width": 349,
+    "height": 460,
+    "chapter": "7",
+    "figureCode": "Hình tr.154",
+    "caption": "Hình 5.59 Tiêu chí cho một chiếc mũi lý tưởng",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_192.jpg",
+    "width": 305,
+    "height": 403,
+    "chapter": "7",
+    "figureCode": "Hình tr.155",
+    "caption": "Hình 5.60 Năm phần của mũi",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_193.jpg",
+    "width": 836,
+    "height": 583,
+    "chapter": "7",
+    "figureCode": "Hình tr.155",
+    "caption": "Hình 5.61 Mặt cắt ngang của da mũi (được sự cho phép của DAEHAN medbook)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_194.jpg",
+    "width": 835,
+    "height": 521,
+    "chapter": "7",
+    "figureCode": "Hình tr.156",
+    "caption": "Hình 5.62 Cấu trúc xương và sụn mũi (được sự cho phép của DAEHAN medbook)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_195.jpg",
+    "width": 836,
+    "height": 477,
+    "chapter": "7",
+    "figureCode": "Hình tr.157",
+    "caption": "Hình 5.63 Hệ thống mạch máu nuôi dưỡng mũi. Các động mạch màu hồng phân nhánh từ động mạch cảnh trong và các động mạch màu đỏ phân nhánh từ động mạch cảnh ngoài. Động mạch mũi lưng phân nhánh từ động mạch cảnh trong (được sự cho phép của MANIAMIND).",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_196.jpg",
+    "width": 622,
+    "height": 779,
+    "chapter": "7",
+    "figureCode": "Hình tr.158",
+    "caption": "Hình minh họa trang 158 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_197.jpg",
+    "width": 403,
+    "height": 378,
+    "chapter": "7",
+    "figureCode": "Hình tr.159",
+    "caption": "Hình minh họa trang 159 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_198.jpg",
+    "width": 622,
+    "height": 502,
+    "chapter": "8",
+    "figureCode": "Hình tr.161",
+    "caption": "Hình 5.68 Lớp dưới da xung quanh nếp gấp mũi má",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_199.jpg",
+    "width": 622,
+    "height": 319,
+    "chapter": "8",
+    "figureCode": "Hình tr.161",
+    "caption": "Hình minh họa trang 161 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_200.jpg",
+    "width": 624,
+    "height": 351,
+    "chapter": "8",
+    "figureCode": "Hình tr.162",
+    "caption": "Hình 5.69 Các cơ nâng môi trên ở nếp gấp mũi má",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_201.jpg",
+    "width": 622,
+    "height": 198,
+    "chapter": "8",
+    "figureCode": "Hình tr.162",
+    "caption": "Hình 5.70 Mối quan hệ giữa các cơ mặt với các cấu trúc khác trên khuôn mặt ở vùng nếp gấp mũi má",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_202.jpg",
+    "width": 394,
+    "height": 514,
+    "chapter": "8",
+    "figureCode": "Hình tr.163",
+    "caption": "Hình minh họa trang 163 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_203.jpg",
+    "width": 834,
+    "height": 328,
+    "chapter": "8",
+    "figureCode": "Hình tr.164",
+    "caption": "Hình 5.73 Trước và sau điều trị nếp nhăn rãnh mũi má nếp gấp.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_204.jpg",
+    "width": 413,
+    "height": 502,
+    "chapter": "8",
+    "figureCode": "Hình tr.164",
+    "caption": "Hình minh họa trang 164 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_205.jpg",
+    "width": 314,
+    "height": 432,
+    "chapter": "8",
+    "figureCode": "Hình tr.165",
+    "caption": "Hình 5.74 Vị trí của động mạch mặt quanh nếp gấp mũi má",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_206.jpg",
+    "width": 429,
+    "height": 235,
+    "chapter": "8",
+    "figureCode": "Hình tr.165",
+    "caption": "Hình minh họa trang 165 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_207.jpg",
+    "width": 834,
+    "height": 435,
+    "chapter": "8",
+    "figureCode": "Hình tr.166",
+    "caption": "Hình 5.76 Kỹ thuật tiêm vào vùng lõm cạnh mũi",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_208.jpg",
+    "width": 622,
+    "height": 339,
+    "chapter": "8",
+    "figureCode": "Hình tr.166",
+    "caption": "Hình 5.77 Không gian Ristow cho tiêm ức chế xoang cạnh mũi",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_209.jpg",
+    "width": 834,
+    "height": 258,
+    "chapter": "8",
+    "figureCode": "Hình tr.167",
+    "caption": "Hình 5.78 Trước và sau điều trị nếp gấp mũi má sâu kèm lõm xoang cạnh mũi.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_210.jpg",
+    "width": 419,
+    "height": 437,
+    "chapter": "8",
+    "figureCode": "Hình tr.167",
+    "caption": "Hình minh họa trang 167 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_211.jpg",
+    "width": 623,
+    "height": 492,
+    "chapter": "8",
+    "figureCode": "Hình tr.168",
+    "caption": "Hình minh họa trang 168 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_212.jpg",
+    "width": 623,
+    "height": 647,
+    "chapter": "8",
+    "figureCode": "Hình tr.169",
+    "caption": "Hình minh họa trang 169 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_213.jpg",
+    "width": 623,
+    "height": 764,
+    "chapter": "8",
+    "figureCode": "Hình tr.170",
+    "caption": "Hình minh họa trang 170 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_214.jpg",
+    "width": 834,
+    "height": 273,
+    "chapter": "8",
+    "figureCode": "Hình tr.171",
+    "caption": "Hình 5.83 Kỹ thuật tiêm để làm đầy môi",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_215.jpg",
+    "width": 834,
+    "height": 324,
+    "chapter": "8",
+    "figureCode": "Hình tr.171",
+    "caption": "Hình 5.84. Nâng môi bằng chất làm đầy",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_216.jpg",
+    "width": 403,
+    "height": 435,
+    "chapter": "8",
+    "figureCode": "Hình tr.172",
+    "caption": "Hình 5.85 Vị trí của modiolus châu Á",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_217.jpg",
+    "width": 835,
+    "height": 277,
+    "chapter": "8",
+    "figureCode": "Hình tr.173",
+    "caption": "Hình 5.86 Trước và sau khi điều trị nếp nhăn khóe miệng.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_218.jpg",
+    "width": 836,
+    "height": 216,
+    "chapter": "8",
+    "figureCode": "Hình tr.173",
+    "caption": "Hình 5.87 Loại đường viền khóe miệng",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_219.jpg",
+    "width": 622,
+    "height": 512,
+    "chapter": "8",
+    "figureCode": "Hình tr.174",
+    "caption": "Hình minh họa trang 174 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_220.jpg",
+    "width": 388,
+    "height": 435,
+    "chapter": "8",
+    "figureCode": "Hình tr.175",
+    "caption": "Hình 5.89 Kỹ thuật tiêm cho đường khóe miệng và nếp gấp môi má",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_221.jpg",
+    "width": 623,
+    "height": 285,
+    "chapter": "8",
+    "figureCode": "Hình tr.176",
+    "caption": "Hình 5.92. Cơ hạ góc. cơ oris",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_222.jpg",
+    "width": 380,
+    "height": 397,
+    "chapter": "8",
+    "figureCode": "Hình tr.176",
+    "caption": "Hình minh họa trang 176 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_223.jpg",
+    "width": 622,
+    "height": 391,
+    "chapter": "8",
+    "figureCode": "Hình tr.176",
+    "caption": "Hình minh họa trang 176 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_224.jpg",
+    "width": 485,
+    "height": 236,
+    "chapter": "8",
+    "figureCode": "Hình tr.177",
+    "caption": "Hình 5.94. Lớp tiêm chất làm đầy thích hợp để điều chỉnh nếp nhăn quanh miệng là lớp nông (lớp hạ bì sâu hoặc lớp dưới da) / (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_225.jpg",
+    "width": 622,
+    "height": 318,
+    "chapter": "8",
+    "figureCode": "Hình tr.178",
+    "caption": "Hình minh họa trang 178 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_226.jpg",
+    "width": 437,
+    "height": 522,
+    "chapter": "8",
+    "figureCode": "Hình tr.178",
+    "caption": "Hình minh họa trang 178 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_227.jpg",
+    "width": 403,
+    "height": 226,
+    "chapter": "8",
+    "figureCode": "Hình tr.179",
+    "caption": "Hình 5.96 Đường chữ S ngược từ môi dưới đến cằm",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_228.jpg",
     "width": 403,
     "height": 274,
     "chapter": "9",
     "figureCode": "Hình tr.180",
-    "caption": "Tip of nose | Lower lip | Tip of chin",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "caption": "Hình 5.97 Đường thẩm mỹ – Đường Ricketts",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
-    "file": "img_038.jpg",
+    "file": "img_229.jpg",
+    "width": 835,
+    "height": 243,
+    "chapter": "9",
+    "figureCode": "Hình tr.180",
+    "caption": "Hình 5.98 Lớp tiêm để nâng cằm. a Chất làm đầy được tiêm vào lớp trên màng xương. b Có thể tiêm thêm chất làm đầy vào lớp mỡ nông phía trên cơ cằm (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_230.jpg",
+    "width": 399,
+    "height": 275,
+    "chapter": "9",
+    "figureCode": "Hình tr.181",
+    "caption": "Hình 5.99 Các điểm vào để nâng cằm. a Điểm vào để tiêm bằng kim. b Điểm vào để tiêm bằng ống thông.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_231.jpg",
+    "width": 403,
+    "height": 246,
+    "chapter": "9",
+    "figureCode": "Hình tr.181",
+    "caption": "Hình 5.100 Các điểm tiêm độc tố vào cơ cằm (được sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_232.jpg",
+    "width": 835,
+    "height": 326,
+    "chapter": "9",
+    "figureCode": "Hình tr.182",
+    "caption": "Hình 5.101 Tạo hình đường viền hàm – tiêm bằng kim. a Kim xuyên vào cơ hạ góc miệng và cơ platysma. b Chất làm đầy được tiêm vào lớp trên màng xương (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_233.jpg",
+    "width": 834,
+    "height": 591,
+    "chapter": "9",
+    "figureCode": "Hình tr.183",
+    "caption": "Hình 5.102 Tạo hình đường viền hàm – tiêm bằng ống thông. a 2 Các điểm vào để đưa ống thông. Điểm vào đầu tiên là Được tạo ở phía trong ranh giới giữa cằm và thân xương hàm dưới. Sau đó, ống thông được đưa vào phía thân xương hàm dưới. Điểm vào thứ hai được tạ",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_234.jpg",
+    "width": 403,
+    "height": 297,
+    "chapter": "9",
+    "figureCode": "Hình tr.183",
+    "caption": "Hình 5.103 Nâng đường viền hàm bằng độc tố botulinum – phương pháp nâng Nefer-titi. Các chấm màu xanh: điểm tiêm độc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_235.jpg",
+    "width": 634,
+    "height": 182,
+    "chapter": "9",
+    "figureCode": "Hình tr.188",
+    "caption": "Hình minh họa trang 188 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_236.jpg",
+    "width": 831,
+    "height": 237,
+    "chapter": "10",
+    "figureCode": "Hình tr.199",
+    "caption": "Hình 6.1 Thử nghiệm hút dịch – trong ống nghiệm. a. Pít tông được rút ra dưới áp suất âm (ống tiêm Restylane Perlain nối với kim 27 G/13 mm). Máu được hút ra trong 1 giây. b. Pít tông được rút ra dưới áp suất âm.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_237.jpg",
+    "width": 835,
+    "height": 421,
+    "chapter": "10",
+    "figureCode": "Hình tr.202",
+    "caption": "Hình 6.2. Tác dụng của hyaluronidase",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_238.jpg",
+    "width": 835,
+    "height": 580,
+    "chapter": "10",
+    "figureCode": "Hình tr.202",
+    "caption": "Hình 6.3 Vị trí hoạt động của hyaluronidase",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_239.jpg",
+    "width": 415,
+    "height": 318,
+    "chapter": "10",
+    "figureCode": "Hình tr.203",
+    "caption": "Hình minh họa trang 203 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_240.jpg",
+    "width": 835,
+    "height": 291,
+    "chapter": "10",
+    "figureCode": "Hình tr.203",
+    "caption": "Hình 6.4 Thử nghiệm độ hòa tan chất độn. Chất độn 1 cc + HU 75 đơn vị (1 cc), a 5 phút, b 1 giờ, c 24 giờ",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_241.jpg",
+    "width": 836,
+    "height": 276,
+    "chapter": "10",
+    "figureCode": "Hình tr.204",
+    "caption": "Hình 6.5 Thử nghiệm độ hòa tan chất độn. Chất độn 1 cc + HU 300 đơn vị (1 cc) a 5 phút, b 1 giờ, c 24 giờ",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_242.jpg",
     "width": 835,
     "height": 291,
     "chapter": "10",
     "figureCode": "Hình tr.204",
-    "caption": "Hình 6.5 Thử nghiệm độ hòa tan chất độn. Chất độn 1 cc + HU 300 đơn vị (1 cc) a 5 phút, b 1 giờ, c 24 giờ",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "caption": "Hình 6.6 Thử nghiệm độ hòa tan chất độn. Chất độn 1 cc + HU 750 đơn vị (1 cc) a 5 phút, b 1 giờ, c 24 giờ",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
-    "file": "img_039.jpg",
+    "file": "img_243.jpg",
+    "width": 836,
+    "height": 265,
+    "chapter": "10",
+    "figureCode": "Hình tr.204",
+    "caption": "Hình 6.7 Thử nghiệm độ hòa tan chất độn. Chất độn 1 cc + HU 1500 đơn vị (1 cc) a 5 phút, b 1 giờ, c 24 giờ",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_244.jpg",
+    "width": 404,
+    "height": 217,
+    "chapter": "10",
+    "figureCode": "Hình tr.205",
+    "caption": "Hình 6.8 Sơ đồ ca tiêm chất làm đầy nội mạch.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_245.jpg",
+    "width": 623,
+    "height": 349,
+    "chapter": "10",
+    "figureCode": "Hình tr.205",
+    "caption": "Hình 6.10 Khoảng cách tiêm hyaluronidase",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_246.jpg",
+    "width": 622,
+    "height": 446,
+    "chapter": "10",
+    "figureCode": "Hình tr.206",
+    "caption": "Hình minh họa trang 206 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_247.jpg",
+    "width": 403,
+    "height": 411,
+    "chapter": "10",
+    "figureCode": "Hình tr.206",
+    "caption": "Hình 6.11 Sự phân hủy chất làm đầy axit hyaluronic trong mạch máu do sự xâm nhập của hyaluronidase",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_248.jpg",
     "width": 539,
     "height": 251,
     "chapter": "10",
     "figureCode": "Hình tr.207",
-    "caption": "(7) Khi tiêm vào một khối u hoặc u hạt, hãy đảm bảo | xuyên qua lớp vỏ và tiêm vào trung tâm của khối u. | Các nốt sần hoặc u hạt được gây r",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "caption": "Hình 6.12 So sánh việc sử dụng hyaluronidase trong thử nghiệm in vitro. a 750 đơn vị một lần + 1cc chất làm đầy HA. b 250 đơn vị 3 lần, cách nhau 15 phút (với sự cho phép của S.THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   },
   {
-    "file": "img_040.jpg",
+    "file": "img_249.jpg",
+    "width": 539,
+    "height": 293,
+    "chapter": "10",
+    "figureCode": "Hình tr.208",
+    "caption": "Hình 6.13 Sự khác biệt về mức độ phân hủy giữa nhóm không massage và nhóm massage sau 24 giờ trộn 750 đơn vị hyaluronidase. a Nhóm massage. b Nhóm không massage (với sự cho phép của S.THEPHARM)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_250.jpg",
+    "width": 303,
+    "height": 426,
+    "chapter": "10",
+    "figureCode": "Hình tr.208",
+    "caption": "Hình 6.14 Khi tiêm bên ngoài khối u: hyaluronitase không thể đi qua lớp vỏ xơ dày của khối u và do đó không thể loại bỏ khối u.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_251.jpg",
+    "width": 245,
+    "height": 279,
+    "chapter": "10",
+    "figureCode": "Hình tr.208",
+    "caption": "Hình 6.15. Hyaluronidase được tiêm và hòa tan ở trung tâm khối u. Hyaluronidase được tiêm trực tiếp qua bao xơ bằng kim tiêm và sau đó trực tiếp vào bên trong.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_252.jpg",
+    "width": 540,
+    "height": 643,
+    "chapter": "10",
+    "figureCode": "Hình tr.209",
+    "caption": "Hình minh họa trang 209 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_253.jpg",
+    "width": 404,
+    "height": 494,
+    "chapter": "10",
+    "figureCode": "Hình tr.210",
+    "caption": "Hình 6.17 Điểm tiêm sau nhãn cầu (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_254.jpg",
+    "width": 405,
+    "height": 521,
+    "chapter": "10",
+    "figureCode": "Hình tr.210",
+    "caption": "Hình 6.19 Điểm tiêm sau nhãn cầu Điểm vào: Mép bên dưới của hốc mắt (với sự cho phép) (của Tâm Thần)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_255.jpg",
     "width": 405,
     "height": 506,
     "chapter": "10",
     "figureCode": "Hình tr.210",
-    "caption": "Hình 6.17 Điểm tiêm sau nhãn cầu (với sự cho phép của MANIAMIND) | Hình 6.19 Điểm tiêm sau nhãn cầu Điểm vào: Mép bên dưới của hốc mắt (với ",
-    "source": "Hong G, Oh S, Kim B, Lee Y. The Art and Science of Filler Injection (Based on Clinical Anatomy and the Pinch Technique). Springer Nature Singapore, 2020."
+    "caption": "Hình 6.18 Điểm tiêm sau nhãn cầu (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_256.jpg",
+    "width": 403,
+    "height": 439,
+    "chapter": "10",
+    "figureCode": "Hình tr.210",
+    "caption": "Hình 6.20 Điểm tiêm sau nhãn cầu",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_257.jpg",
+    "width": 403,
+    "height": 552,
+    "chapter": "10",
+    "figureCode": "Hình tr.211",
+    "caption": "Hình 6.21 Điểm tiêm sau nhãn cầu (với sự cho phép của MANIAMIND)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_258.jpg",
+    "width": 403,
+    "height": 538,
+    "chapter": "10",
+    "figureCode": "Hình tr.211",
+    "caption": "Hình 6.22 Điểm tiêm sau nhãn cầu. Điểm vào: Mép bên dưới của hốc mắt (được sự cho phép của MANIAMIND) bị tắc nghẽn và gây ra các triệu chứng.",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_259.jpg",
+    "width": 540,
+    "height": 788,
+    "chapter": "10",
+    "figureCode": "Hình tr.212",
+    "caption": "Hình minh họa trang 212 — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_260.jpg",
+    "width": 831,
+    "height": 351,
+    "chapter": "10",
+    "figureCode": "Hình tr.213",
+    "caption": "Hình 6.24 Kỹ thuật tiêm vùng sau nhãn cầu & Vị trí mục tiêu tiêm vùng sau nhãn cầu",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
+  },
+  {
+    "file": "img_261.jpg",
+    "width": 403,
+    "height": 505,
+    "chapter": "10",
+    "figureCode": "Hình tr.213",
+    "caption": "Hình 6.25 Tiêm thuốc vào vùng sau nhãn cầu (vùng màu xanh lục)",
+    "source": "Tài liệu dịch tiếng Việt — Nghệ thuật & Khoa học Tiêm Filler theo Giải phẫu & Kỹ thuật Kẹp (Giwoong Hong)."
   }
 ]

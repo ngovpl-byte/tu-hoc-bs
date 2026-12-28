@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "2",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 2.5",
     "pageRef": "tr.27",
     "clinicalStem": "Mẫu sinh thiết da vùng thường xuyên tiếp xúc ánh nắng mặt trời của một người lớn tuổi được nhuộm đặc hiệu sợi đàn hồi và quan sát dưới kính hiển vi quang học (độ phóng đại ×20).",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "3",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình 3.6",
     "pageRef": "tr.58",
     "clinicalStem": "Một bệnh nhân nam 32 tuổi còn nếp nhăn tĩnh vùng trán dù đã được làm giãn cơ ở buổi trước. Ảnh trên minh họa phác đồ đánh dấu hướng đưa kim/cannula ở buổi thứ hai; ảnh dưới là kết quả sau hoàn tất liệu trình.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "3",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_007.jpg",
     "originalFigureCode": "Hình 3.9",
     "pageRef": "tr.60",
     "clinicalStem": "Bệnh nhân nữ 49 tuổi mong muốn cải thiện các nếp nhăn ngang mức độ nặng ở vùng trán nhưng vẫn giữ được nét cử động tự nhiên của cung mày. Ảnh trên đánh dấu 4 chấm xanh tại vùng điều trị; ảnh dưới cho thấy kết quả đạt mức độ 0.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "4",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_008.jpg",
     "originalFigureCode": "Hình 4.3",
     "pageRef": "tr.64",
     "clinicalStem": "Hình ảnh lâm sàng cận cảnh vùng quanh mắt của một bệnh nhân trung niên có hai đường đánh dấu giải phẫu quan trọng ở vùng mi dưới.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "6",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_032.jpg",
     "originalFigureCode": "Hình 6.2(c)",
     "pageRef": "tr.92",
     "clinicalStem": "Quan sát ảnh giải phẫu các túi mỡ sâu và nông vùng má (minh họa màu vàng và xanh).",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "5",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_018.jpg",
     "originalFigureCode": "Hình 5.8",
     "pageRef": "tr.87",
     "clinicalStem": "Bệnh nhân nữ 47 tuổi có tình trạng đầu mũi xoay chúc xuống nặng (độ 4) và độ nhô đầu mũi tối thiểu (độ 0). Ảnh trên minh họa sơ đồ tiêm 1 ml HA liên kết chéo cao; ảnh dưới cho thấy đầu mũi nâng ngang tự nhiên (độ 2).",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "6",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_033.jpg",
     "originalFigureCode": "Hình 6.7",
     "pageRef": "tr.94",
     "clinicalStem": "Sơ đồ lập kế hoạch điều trị tình trạng sa trễ giả mô mềm vùng má bằng một thủ thuật không dùng chất làm đầy thể tích.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "6",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_034.jpg",
     "originalFigureCode": "Hình 6.10",
     "pageRef": "tr.97",
     "clinicalStem": "Bệnh nhân nữ 70 tuổi có mất thể tích tầng mặt giữa mức độ rất nặng (độ 4). Ảnh trên đánh dấu kế hoạch tiêm tổng cộng 4,5 ml HA ở buổi đầu tiên; ảnh dưới cho thấy vùng dưới mắt và má đầy đặn hài hòa.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "7",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_053.jpg",
     "originalFigureCode": "Hình 7.1(a)",
     "pageRef": "tr.103",
     "clinicalStem": "Mô hình giải phẫu 3D minh họa hệ cơ biểu cảm vùng mặt giữa và quanh miệng — vùng vận động năng động nhất và có nguy cơ biến chứng chức năng cao nếu tiêm sai lớp.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "7",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_054.jpg",
     "originalFigureCode": "Hình 7.13",
     "pageRef": "tr.114",
     "clinicalStem": "Bệnh nhân nữ 70 tuổi có tình trạng lão hóa nặng toàn bộ tầng mặt dưới và quanh miệng (môi rất mỏng độ 0, rãnh mũi má, nếp nhăn quanh miệng và marionette đều độ 4). Ảnh dưới là kết quả sau liệu trình phối hợp 4 buổi.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "9",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_079.jpg",
     "originalFigureCode": "Hình 9.1(a)",
     "pageRef": "tr.130",
     "clinicalStem": "Quan sát sơ đồ giải phẫu 3D vùng đầu – cổ với mũi tên chỉ vào cơ bám da cổ (platysma).",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "8",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_067.jpg",
     "originalFigureCode": "Hình 8.9",
     "pageRef": "tr.125",
     "clinicalStem": "Bệnh nhân nam 35 tuổi có bề mặt da vùng cằm lồi lõm gồ ghề giống vỏ cam khi biểu cảm hoặc nói chuyện. Ảnh trên đánh dấu 1 điểm tiêm chấm xanh; ảnh dưới cho thấy bề mặt cằm mịn màng trở lại.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "9",
-    "imageFile": "img_031.jpg",
+    "imageFile": "img_080.jpg",
     "originalFigureCode": "Hình 9.7",
     "pageRef": "tr.135",
     "clinicalStem": "Bệnh nhân nam 35 tuổi có góc hàm bành rộng hai bên kèm triệu chứng nghiến răng khi ngủ. Ảnh trên đánh dấu 5 chấm xanh ở mỗi bên góc hàm; ảnh dưới chụp sau điều trị vài tuần cho thấy tầng mặt dưới thon gọn rõ rệt.",
@@ -302,7 +302,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_16",
     "chapter": "9",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_081.jpg",
     "originalFigureCode": "Hình 9.10",
     "pageRef": "tr.137",
     "clinicalStem": "Bệnh nhân nữ 48 tuổi có các dải cơ dọc vùng cổ và mất nét đường viền hàm dưới. Sau buổi 1 tiêm làm giãn dải cơ cổ, ảnh trên minh họa kỹ thuật đặt dụng cụ ở buổi 2 và ảnh dưới là kết quả sau hoàn tất.",
@@ -322,7 +322,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_17",
     "chapter": "10",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_093.jpg",
     "originalFigureCode": "Hình 10.4",
     "pageRef": "tr.153",
     "clinicalStem": "Bệnh nhân nữ 32 tuổi bị mất tóc nặng kèm mô sẹo rộng trên da đầu (hàng trên: góc nhìn trước và sau). Hàng dưới là hình ảnh sau 3 buổi thực hiện một thủ thuật ngụy trang y khoa.",
@@ -342,7 +342,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_18",
     "chapter": "11",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_099.jpg",
     "originalFigureCode": "Hình 11.8",
     "pageRef": "tr.166",
     "clinicalStem": "Quan sát 3 ảnh liên tiếp trước mổ, sau 2 năm và sau 4 năm căng da mặt phẫu thuật lớp SMAS phối hợp duy trì không phẫu thuật.",

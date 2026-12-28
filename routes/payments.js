@@ -16,6 +16,7 @@ const {
   getBaseUrl,
   createOrderRecord,
   notifyTelegramOrderPaid,
+  notifyAdminPendingOrder,
   handleTelegramUpdate
 } = require('../services/telegramBot');
 const {
@@ -42,6 +43,8 @@ function createPaymentsRouter() {
       if (created.error) {
         return res.status(created.status || 400).json({ error: created.error });
       }
+      const cfg = await getPaymentConfig(db);
+      notifyAdminPendingOrder(db, cfg, created, '', customerContact || 'Khách Web', 'Website').catch(() => {});
       res.status(201).json({
         orderCode: created.orderCode,
         unlockKey: created.unlockKey,
@@ -137,6 +140,9 @@ function createPaymentsRouter() {
       }
 
       const body = req.body || {};
+      if (body.transferType && String(body.transferType).toLowerCase() !== 'in') {
+        return res.json({ ok: true, matched: false, reason: 'not_incoming' });
+      }
       const amount = body.transferAmount ?? body.amount ?? body.value ?? 0;
       const content = body.content ?? body.description ?? body.transferContent ?? '';
       const reference = body.referenceCode ?? body.id ?? body.transactionId ?? '';
@@ -170,7 +176,11 @@ function createPaymentsRouter() {
   });
 
   function formatTrackTitle(filename) {
-    const base = String(filename || '').replace(/\.(mp3|ogg|wav)$/i, '');
+    const base = String(filename || '').replace(/\.(mp3|m4a|ogg|wav)$/i, '');
+    if (/Buoi-Hoa-Am-Ghibli/i.test(base)) {
+      const p = (base.match(/P(\d+)/i) || [])[1];
+      return `🎶 Buổi hòa âm Ghibli${p ? ` (Phần ${p})` : ''}`;
+    }
     if (/Calm-Piano-Rainy-Shibuya/i.test(base)) {
       const p = (base.match(/P(\d+)/i) || [])[1];
       return `🎹 Calm Piano · Rainy Shibuya${p ? ` (Phần ${p})` : ''}`;
@@ -186,36 +196,45 @@ function createPaymentsRouter() {
     return '🎵 ' + base.replace(/^\d+-/, '').replace(/[-_]+/g, ' ').trim();
   }
 
-  router.get('/music', async (req, res) => {
+  async function handleMusicList(req, res) {
     const musicDir = path.join(__dirname, '..', 'public', 'music');
     const seen = new Set();
     const tracks = [];
 
     if (fs.existsSync(musicDir)) {
-      for (const f of fs.readdirSync(musicDir).filter((n) => /\.(mp3|ogg|wav)$/i.test(n)).sort()) {
+      for (const f of fs.readdirSync(musicDir).filter((n) => /\.(mp3|m4a|ogg|wav)$/i.test(n)).sort()) {
         seen.add(f);
+        const fileUrl = `/music/${encodeURIComponent(f)}`;
         tracks.push({
           title: formatTrackTitle(f),
-          file: `/music/${encodeURIComponent(f)}`,
+          file: fileUrl,
+          url: fileUrl,
           type: 'audio'
         });
       }
     }
 
-    const remote = await remoteTracks();
-    for (const item of remote) {
-      const f = typeof item === 'string' ? item : item && item.file;
-      if (!f || seen.has(f)) continue;
-      seen.add(f);
-      tracks.push({
-        title: formatTrackTitle(f),
-        file: `/music/${encodeURIComponent(f)}`,
-        type: 'audio'
-      });
+    if (tracks.length === 0) {
+      const remote = await remoteTracks();
+      for (const item of remote) {
+        const f = typeof item === 'string' ? item : item && item.file;
+        if (!f || seen.has(f)) continue;
+        seen.add(f);
+        const fileUrl = `/music/${encodeURIComponent(f)}`;
+        tracks.push({
+          title: formatTrackTitle(f),
+          file: fileUrl,
+          url: fileUrl,
+          type: 'audio'
+        });
+      }
     }
 
     res.json({ tracks });
-  });
+  }
+
+  router.get('/music', handleMusicList);
+  router.get('/focus-music', handleMusicList);
 
   return router;
 }

@@ -1,84 +1,93 @@
 [
   {
-    "file": "img_002.jpg",
+    "file": "img_001.jpg",
     "width": 622,
     "height": 459,
     "chapter": "1",
     "figureCode": "Hình tr.37",
-    "caption": "Nơron | Adipocyte | Chondrocyte Endothelial cell",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 1.1 Tế bào gốc trung mô (MSC) có khả năng đa tiềm năng biệt hóa thành các tế bào phụ thuộc vào các con đường tín hiệu nhất định, chẳng hạn như nguyên bào xương (tế bào tạo xương), tế bào nội mô (lớp lót mạch máu), tế bào sụn (tế bào tạo sụn), tế bào mỡ (t",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
-    "file": "img_003.jpg",
+    "file": "img_002.jpg",
     "width": 682,
     "height": 426,
     "chapter": "1",
     "figureCode": "Hình tr.38",
-    "caption": "MY | K | Mel",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 1.2. Các tiếp xúc phân tử khác loại trong ổ tế bào gốc ở động vật có vú.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
-    "file": "img_004.jpg",
+    "file": "img_003.jpg",
     "width": 681,
     "height": 327,
     "chapter": "1",
     "figureCode": "Hình tr.73",
-    "caption": "Cas 9 | NEC | Phức hợp Cas 9:gRNA",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 2.1 Cơ chế hoạt động của CRISPR-Cas9.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
-    "file": "img_005.jpg",
+    "file": "img_004.jpg",
     "width": 682,
     "height": 390,
     "chapter": "2",
     "figureCode": "Hình tr.94",
-    "caption": "cells | Transplantation | Disease modeling Screening",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 2.2 CRISPR-Cas9 trong liệu pháp tế bào gốc.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
-    "file": "img_006.jpg",
+    "file": "img_005.jpg",
     "width": 599,
     "height": 360,
     "chapter": "2",
     "figureCode": "Hình tr.142",
-    "caption": "Multipotent Stem Cell | Oligopotent Stem Cell | Tế bào gốc đơn năng",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 3.1 Các loại tế bào gốc phôi dựa trên khả năng sinh trưởng của chúng.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
-    "file": "img_007.jpg",
+    "file": "img_006.jpg",
     "width": 514,
     "height": 345,
     "chapter": "2",
     "figureCode": "Hình tr.147",
-    "caption": "Tế bào gốc, hay MSCs, có khả năng biệt hóa thành nhiều dòng tế bào khác nhau đồng thời tự tái tạo. MSCs được tách biệt từ nhiều loại mô khác",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 3.2. Các nguồn MSC mới khác nhau.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_007.jpg",
+    "width": 520,
+    "height": 364,
+    "chapter": "3",
+    "figureCode": "Hình tr.148",
+    "caption": "Hình 3.3 Khả năng tự tái tạo của tế bào gốc thần kinh.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_008.jpg",
-    "width": 520,
-    "height": 364,
-    "chapter": "2",
-    "figureCode": "Hình tr.148",
-    "caption": "Bên trong da có các lớp tế bào da được gọi là tế bào sừng (keratinocytes). Các tế bào tách rời chỉ có thể được tìm thấy ở lớp đáy, nằm sát l",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "width": 683,
+    "height": 457,
+    "chapter": "3",
+    "figureCode": "Hình tr.233",
+    "caption": "Hình 4.1 Hình này minh họa sự tích hợp của vật liệu sinh học nano với tế bào gốc và tế bào CAR-T cho các chiến lược điều trị tiên tiến. Sơ đồ phác thảo ba lĩnh vực chính: (1) vật liệu sinh học nano để tăng cường liệu pháp tế bào gốc, bao gồm tăng cường sự tăng",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_009.jpg",
-    "width": 683,
-    "height": 457,
-    "chapter": "4",
-    "figureCode": "Hình tr.233",
-    "caption": "Cytokine Delivery Metabolic Support | Homing Signals Immune Modulation | Microenvironment Modulation Restoration and Repair",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
-  },
-  {
-    "file": "img_010.jpg",
     "width": 682,
     "height": 611,
     "chapter": "4",
     "figureCode": "Hình tr.273",
-    "caption": "Early endosomes | Ceramide, ALIX, Rab 7, Rab 35, Tetraspanin, ESCRT | Nucleus",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 5.1 Tổng quan về cơ chế sinh tổng hợp, giải phóng và hấp thụ của exosome. Các vi túi được tiết ra thông qua sự nảy chồi vào bên trong màng tế bào. Các thành phần ngoại bào và protein bề mặt tế bào được nội hóa để tạo thành các thể nội bào phân loại sớm (E",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_010.jpg",
+    "width": 388,
+    "height": 601,
+    "chapter": "4",
+    "figureCode": "Hình tr.275",
+    "caption": "Hình 5.2 Một số dấu ấn bề mặt, microRNA, yếu tố tăng trưởng và cytokine tham gia vào quá trình hình thành khối u, tạo mạch máu, xuất bào, tạo máu và các hoạt động xuất bào của exosome có nguồn gốc từ khối u.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_011.jpg",
@@ -86,26 +95,26 @@
     "height": 395,
     "chapter": "4",
     "figureCode": "Hình tr.280",
-    "caption": "Fibrosis and inflammation | Fibrosis | Inflammation",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 5.3 Cấu hình tiêu biểu của exosome, thành phần và vai trò sinh học của chúng.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_012.jpg",
-    "width": 615,
+    "width": 629,
     "height": 519,
     "chapter": "5",
     "figureCode": "Hình tr.348",
-    "caption": "Healthy heart Diseased/injured | Apoptosis Hypertrophy | repair",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 6.1 Cơ chế điều trị tiềm năng của tế bào gốc.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_013.jpg",
     "width": 677,
     "height": 466,
-    "chapter": "5",
+    "chapter": "6",
     "figureCode": "Hình tr.358",
-    "caption": "proliferation, and | Enhanced injury response Improve heart disease recovery Improvement in cardiac function Regeneration of infarcted myoca",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 6.2 Tế bào gốc biến đổi gen để điều trị bệnh tim mạch.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_014.jpg",
@@ -113,8 +122,8 @@
     "height": 425,
     "chapter": "6",
     "figureCode": "Hình tr.383",
-    "caption": "ESCs differentiate into all cell types | 5 | Neuron Oligodendrocyte Astrocyte",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 7.1 Các loại tế bào gốc và sự biệt hóa của chúng.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_015.jpg",
@@ -122,8 +131,8 @@
     "height": 425,
     "chapter": "6",
     "figureCode": "Hình tr.384",
-    "caption": "Mesenchymal stem cell | (MSC) | Immune cells",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 7.2 Cơ chế hoạt động của tế bào gốc.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_016.jpg",
@@ -131,8 +140,8 @@
     "height": 318,
     "chapter": "6",
     "figureCode": "Hình tr.415",
-    "caption": "8 9 | 97 126 155 184 212 241 268 297 | Nồng độ glucose (mg/dL)",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 8.1 Mức đường huyết tính bằng mg/dL và điểm HbA1c (%), được phân loại thành phạm vi bình thường (màu xanh lá cây), tiền tiểu đường (màu vàng) và tiểu đường (màu đỏ) [18].",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_017.jpg",
@@ -140,17 +149,17 @@
     "height": 519,
     "chapter": "6",
     "figureCode": "Hình tr.417",
-    "caption": "Khả năng tự tái tạo của tế bào gốc | Sự biệt hóa của tế bào gốc | Ectoderm Mesoderm Endoderm Germ cells",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 8.2 Sự biệt hóa của tế bào gốc vạn năng trong ngoại bì (tế bào thần kinh và tế bào sắc tố), trung bì (tế bào cơ, máu và thận), nội bì (tế bào beta, phổi và tuyến tụy) và tế bào mầm (tế bào trứng và tinh trùng). Hình ảnh được tạo ra bằng Biorender (https:/",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_018.jpg",
     "width": 508,
     "height": 507,
-    "chapter": "7",
+    "chapter": "6",
     "figureCode": "Hình tr.442",
-    "caption": "SCs | Totipotent | SCs",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 9.1 SCs.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_019.jpg",
@@ -158,8 +167,8 @@
     "height": 346,
     "chapter": "7",
     "figureCode": "Hình tr.497",
-    "caption": "Ảnh hưởng của hệ vi sinh vật đường ruột Ghép tạng ở bệnh nhân mắc hội chứng ruột kích thích | Tế bào gốc ruột | Đặc điểm",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 10.1 Mối liên hệ giữa hệ vi sinh vật đường ruột và tế bào gốc [31].",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_020.jpg",
@@ -167,151 +176,214 @@
     "height": 493,
     "chapter": "8",
     "figureCode": "Hình tr.536",
-    "caption": "508 Liệu pháp tế bào gốc | Biopsy",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 11.1 Quá trình tái tạo mô.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_021.jpg",
+    "width": 682,
+    "height": 480,
+    "chapter": "8",
+    "figureCode": "Hình tr.544",
+    "caption": "Hình 11.2 Sự biệt hóa của tế bào gốc thành các mô động vật khác nhau.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_022.jpg",
+    "width": 508,
+    "height": 516,
+    "chapter": "8",
+    "figureCode": "Hình tr.573",
+    "caption": "Hình 12.2 Các thành phần của kỹ thuật mô.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_023.jpg",
     "width": 683,
     "height": 441,
     "chapter": "9",
     "figureCode": "Hình tr.604",
-    "caption": "REX1 | Apoptotic body | formation",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 13.1 Tương tác của tế bào gốc với các yếu tố đầu vào khác nhau được cung cấp bởi môi trường vi mô. Sự tương tác giữa các phân tử hòa tan, chất nền ngoại bào (ECM), các liên kết giữa các tế bào và các lực sinh lý cùng nhau định hình số phận của tế bào gốc.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
-    "file": "img_023.jpg",
+    "file": "img_024.jpg",
     "width": 624,
     "height": 408,
     "chapter": "9",
     "figureCode": "Hình tr.606",
-    "caption": "Pathogenesis research | Hepatocytes | Diseases modelling",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 13.2. Liệu pháp cá nhân hóa cho bệnh nhân sử dụng tế bào gốc và chỉnh sửa gen.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
-    "file": "img_024.jpg",
+    "file": "img_025.jpg",
     "width": 496,
     "height": 419,
     "chapter": "9",
     "figureCode": "Hình tr.610",
-    "caption": "Modification of cell behaviour | actin | Liên kết thụ thể Cơ sinh học lực lượng",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 13.3 Sự kiểm soát hành vi tế bào thông qua trung gian ECM. Điều hòa hành vi tế bào bởi ECM. Các tác động lên tế bào bởi chất nền ngoại bào (ECM) có thể được thực hiện thông qua nhiều cơ chế. Chất nền ngoại bào (ECM) thể hiện ái lực liên kết trực tiếp với ",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_026.jpg",
+    "width": 671,
+    "height": 345,
+    "chapter": "9",
+    "figureCode": "Hình tr.612",
+    "caption": "Hình 13.4 Các loại phân tử hòa tan khác nhau tạo ra những tác động riêng biệt lên hoạt động của tế bào ở cả cấp độ tế bào riêng lẻ và mô. Trong nghiên cứu kỹ thuật mô, sự phân bố chính xác của các thành phần này và sự hiện diện phối hợp của chúng trong môi trư",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_027.jpg",
     "width": 672,
     "height": 328,
     "chapter": "9",
     "figureCode": "Hình tr.632",
-    "caption": "Mesenchymal stem cell (MSC) Self renewal | Differentiation | Tế bào tạo xương Tế bào sụn Nơron",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 14.1 Quá trình biệt hóa của tế bào gốc trung mô (MSC) từ trạng thái tự tái tạo thành các loại tế bào chuyên biệt, chẳng hạn như tế bào cơ, tế bào mỡ, nguyên bào xương, tế bào sụn và tế bào thần kinh. Quá trình biệt hóa này bị ảnh hưởng bởi cả các yếu tố n",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_028.jpg",
-    "width": 682,
-    "height": 578,
-    "chapter": "10",
-    "figureCode": "Hình tr.665",
-    "caption": "Angiogenesis | in organ and | tissue",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "width": 539,
+    "height": 468,
+    "chapter": "9",
+    "figureCode": "Hình tr.633",
+    "caption": "Hình 14.2 Quá trình biệt hóa của tế bào gốc thần kinh (NSC) từ trạng thái tự tái tạo thành các loại tế bào thần kinh khác nhau, chẳng hạn như tế bào thần kinh, tế bào hình sao và tế bào oligodendroglia. Sự phát triển và duy trì hệ thần kinh trung ương (CNS) ph",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_029.jpg",
     "width": 682,
-    "height": 509,
+    "height": 578,
     "chapter": "10",
-    "figureCode": "Hình tr.678",
-    "caption": "Viral infection | Increase immune | response and autoimmunity",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "figureCode": "Hình tr.665",
+    "caption": "Hình 15.1 Ứng dụng tế bào gốc trong điều trị ung thư.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_030.jpg",
+    "width": 682,
+    "height": 509,
+    "chapter": "10",
+    "figureCode": "Hình tr.678",
+    "caption": "Hình 15.2 Các yếu tố ảnh hưởng đến liệu pháp tế bào gốc và các tác dụng phụ liên quan.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_031.jpg",
     "width": 508,
     "height": 507,
     "chapter": "10",
     "figureCode": "Hình tr.701",
-    "caption": "Cell survival | Dose 1 Dose 2 | Primary endpoint: Safety at 12 months",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
-  },
-  {
-    "file": "img_031.jpg",
-    "width": 678,
-    "height": 410,
-    "chapter": "11",
-    "figureCode": "Hình tr.736",
-    "caption": "Reprogramming | Skin Cells for Neurodegenerative | Diseases",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 16.1 Quy trình công nghệ tế bào gốc được sử dụng trong điều trị bệnh Parkinson (được điều chỉnh từ Kirkeby et al. 2023).",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_032.jpg",
-    "width": 678,
-    "height": 425,
-    "chapter": "11",
-    "figureCode": "Hình tr.736",
-    "caption": "Initial Derivation of Human iPSCs lines in Europe | First AESC Therapy Trail | for AMD",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "width": 637,
+    "height": 260,
+    "chapter": "10",
+    "figureCode": "Hình tr.715",
+    "caption": "Hình 16.2 Quá trình phục hồi thần kinh bằng tế bào gốc trung mô (MSC) (được điều chỉnh từ Najafi S. et al. 2023).",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_033.jpg",
     "width": 678,
-    "height": 466,
+    "height": 410,
     "chapter": "11",
-    "figureCode": "Hình tr.738",
-    "caption": "Stem Cell Research | Asia Regenerative | Medicine Consortium For India & Japan",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "figureCode": "Hình tr.736",
+    "caption": "Hình 17.1 Những tiến bộ toàn cầu trong nghiên cứu tế bào gốc ở Bắc Mỹ. Dòng thời gian nghiên cứu tế bào gốc nêu bật các cột mốc quan trọng từ năm 1981 đến năm 2021 trong năm hạng mục. Một số chủ đề bao gồm khám phá tế bào gốc ban đầu, tế bào gốc phôi chuột/ngư",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_034.jpg",
     "width": 678,
-    "height": 430,
+    "height": 425,
     "chapter": "11",
-    "figureCode": "Hình tr.739",
-    "caption": "Stem Cell Bank | Establishment | Mesenchymal Stem Cells for Neurological Diseases",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "figureCode": "Hình tr.736",
+    "caption": "Hình 17.2 Những đổi mới trong nghiên cứu tế bào gốc ở châu Âu. Nghiên cứu tế bào gốc đã có những tiến bộ vượt bậc trong giai đoạn 1999–2016: tế bào gốc phôi người vào năm 2000, phát hiện tế bào gốc đa năng cảm ứng vào năm 2006, hơn 400 thử nghiệm tế bào gốc và",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_035.jpg",
+    "width": 678,
+    "height": 466,
+    "chapter": "11",
+    "figureCode": "Hình tr.738",
+    "caption": "Hình 17.3 Tiến trình nghiên cứu tế bào gốc tại khu vực châu Á - Thái Bình Dương. Dòng thời gian nghiên cứu tế bào gốc trên khắp khu vực châu Á - Thái Bình Dương từ năm 2007 đến năm 2022: Hướng dẫn của Ấn Độ năm 2017, các thử nghiệm lâm sàng của Trung Quốc, sự ",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_036.jpg",
+    "width": 678,
+    "height": 430,
+    "chapter": "11",
+    "figureCode": "Hình tr.739",
+    "caption": "Hình 17.4 Sự phát triển của nghiên cứu tế bào gốc ở Mỹ Latinh. Các cột mốc quan trọng trong nghiên cứu tế bào gốc tại ba quốc gia Mỹ Latinh. Hình ảnh cũng nhấn mạnh việc thành lập các viện nghiên cứu và mạng lưới nghiên cứu, cũng như các ứng dụng lâm sàng chín",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_037.jpg",
+    "width": 680,
+    "height": 191,
+    "chapter": "11",
+    "figureCode": "Hình tr.740",
+    "caption": "Hình 17.5 Sơ đồ quy trình nghiên cứu tế bào gốc ở châu Phi và Trung Đông. Châu Phi và Trung Đông đang tích cực tiến bộ trong lĩnh vực nghiên cứu tế bào gốc thông qua các mối quan hệ đối tác, quy tắc đạo đức và giải quyết các thách thức về tài chính và cơ sở hạ",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_038.jpg",
     "width": 676,
     "height": 305,
     "chapter": "11",
     "figureCode": "Hình tr.753",
-    "caption": "tissue Vascularized heart | tissue Biomaterials and | cells",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 17.6 Các công nghệ mới nổi trong nghiên cứu tế bào gốc. Các vòng tròn liên kết của các công nghệ bao gồm chỉnh sửa bộ gen, tế bào gốc, cơ quan nhân tạo và công nghệ in ấn, tất cả đều vừa là yếu tố hỗ trợ vừa là động lực. Điều quan trọng cần lưu ý là các k",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
-    "file": "img_037.jpg",
+    "file": "img_039.jpg",
     "width": 603,
     "height": 648,
     "chapter": "11",
     "figureCode": "Hình tr.754",
-    "caption": "Enhance efficiency of stem cell genome targeting with new tools | Edit pathogenic mutations in iPSCs for non-malignant self-transplantation ",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
-  },
-  {
-    "file": "img_038.jpg",
-    "width": 682,
-    "height": 361,
-    "chapter": "11",
-    "figureCode": "Hình tr.755",
-    "caption": "Spinal cord injuries | Economic impact | Scalable manufacturing",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
-  },
-  {
-    "file": "img_039.jpg",
-    "width": 514,
-    "height": 364,
-    "chapter": "11",
-    "figureCode": "Hình tr.765",
-    "caption": "These cells have the ability to divide and differentiate infinitely, and they generate the embryo, non-embryonic membranes, and all bodily t",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 17.7 Những tiến bộ của Fortune trong nghiên cứu tế bào gốc trong thập kỷ tới. Thông qua mối liên hệ phức tạp giữa ba lĩnh vực trọng tâm bao gồm ứng dụng lâm sàng trong phát triển các liệu pháp mới, mô hình hóa bệnh bằng cách sử dụng các cơ quan nhân tạo v",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   },
   {
     "file": "img_040.jpg",
     "width": 682,
+    "height": 361,
+    "chapter": "11",
+    "figureCode": "Hình tr.755",
+    "caption": "Hình 17.8 Tác động toàn cầu và tiềm năng phát triển trong nghiên cứu tế bào gốc. Với những tiến bộ trong chỉnh sửa bộ gen, mô hình organoid và trí tuệ nhân tạo trong nghiên cứu tế bào gốc, đã có sự hỗ trợ cho các cơ chế và cơ hội về quy định và an toàn, chẳng ",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_041.jpg",
+    "width": 514,
+    "height": 364,
+    "chapter": "11",
+    "figureCode": "Hình tr.765",
+    "caption": "Hình 18.1 Ba loại tế bào gốc được xác định bởi quá trình phát triển này: tế bào gốc toàn năng, tế bào gốc đa năng và tế bào gốc vạn năng (Mitalipov và Wolf, 2009).",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_042.jpg",
+    "width": 682,
     "height": 1057,
     "chapter": "11",
     "figureCode": "Hình tr.766",
-    "caption": "Hình minh họa trang 766 — Thử nghiệm Lâm sàng, Khung Pháp lý Toàn cầu & Đạo đức (ELSI)",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
+    "caption": "Hình 18.2 Các nguồn tế bào gốc.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
+  },
+  {
+    "file": "img_043.jpg",
+    "width": 575,
+    "height": 473,
+    "chapter": "11",
+    "figureCode": "Hình tr.774",
+    "caption": "Hình 18.3 Phương pháp nghiên cứu tế bào gốc.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc Toàn diện (Madan, Ashique & Arora)."
   }
 ]

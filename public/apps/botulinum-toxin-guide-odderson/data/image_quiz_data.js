@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 1 (Nhập môn)",
     "pageRef": "tr.xvi",
     "clinicalStem": "Hình ảnh minh họa chuẩn bị ống tiêm dung dịch độc tố botulinum đã pha loãng với nước muối sinh lý 0,9%.",
@@ -20,7 +20,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "3",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_030.jpg",
     "originalFigureCode": "Hình 1.5 (Ch.1)",
     "pageRef": "tr.18",
     "clinicalStem": "Sơ đồ giải phẫu hệ thống các cơ vùng mặt dưới, xương hàm và sàn miệng liên quan đến loạn trương lực miệng – hàm.",
@@ -38,7 +38,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "5",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_056.jpg",
     "originalFigureCode": "Hình 2.5 (Ch.2)",
     "pageRef": "tr.49",
     "clinicalStem": "Sơ đồ giải phẫu các cơ vận động ngón tay cái và bàn tay trong điều trị biến dạng ngón cái quặp vào lòng bàn tay (thumb-in-palm).",
@@ -56,7 +56,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "7",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_083.jpg",
     "originalFigureCode": "Hình 4.1 (Ch.4)",
     "pageRef": "tr.93",
     "clinicalStem": "Sơ đồ các điểm tiêm BoNT (chấm tròn đen) ở vùng cổ sau, vai và lưng trên trong điều trị đau cơ màng mạn tính.",
@@ -74,7 +74,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "2",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_010.jpg",
     "originalFigureCode": "Hình 1.3 (Ch.1)",
     "pageRef": "tr.12",
     "clinicalStem": "Sơ đồ định vị các điểm tiêm BoNT quanh ổ mắt trong điều trị co thắt mí mắt (blepharospasm).",
@@ -92,7 +92,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "3",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_031.jpg",
     "originalFigureCode": "Hình 1.8 (Ch.1)",
     "pageRef": "tr.26",
     "clinicalStem": "Sơ đồ giải phẫu các cơ vùng cổ trong đánh giá và điều trị loạn trương lực cổ (cervical dystonia).",
@@ -110,7 +110,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_046.jpg",
     "originalFigureCode": "Hình 2.1 (Ch.2)",
     "pageRef": "tr.32",
     "clinicalStem": "Sơ đồ giải phẫu các cơ vùng vai trước và nách trong điều trị co cứng vai khép / xoay trong.",
@@ -128,7 +128,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "4",
-    "imageFile": "img_022.jpg",
+    "imageFile": "img_047.jpg",
     "originalFigureCode": "Hình 2.2 (Ch.2)",
     "pageRef": "tr.36",
     "clinicalStem": "Sơ đồ giải phẫu mặt trước cánh tay và cẳng tay trên trong điều trị co cứng gập khuỷu tay.",
@@ -146,7 +146,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "6",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_065.jpg",
     "originalFigureCode": "Hình 3.2 (Ch.3)",
     "pageRef": "tr.61",
     "clinicalStem": "Sơ đồ giải phẫu nhóm cơ mặt trong đùi trong điều trị co cứng đùi khép bắt chéo hai chân.",
@@ -164,7 +164,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "6",
-    "imageFile": "img_039.jpg",
+    "imageFile": "img_066.jpg",
     "originalFigureCode": "Hình 3.5 (Ch.3)",
     "pageRef": "tr.73",
     "clinicalStem": "Quan sát sơ đồ tư thế bàn chân biến dạng vẹo trong – gập lòng (equinovarus) do co cứng chi dưới.",
@@ -183,7 +183,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "6",
-    "imageFile": "img_038.jpg",
+    "imageFile": "img_067.jpg",
     "originalFigureCode": "Hình 3.6 (Ch.3)",
     "pageRef": "tr.76",
     "clinicalStem": "Sơ đồ giải phẫu mặt ngoài cẳng chân minh họa cơ mác dài và cơ mác ngắn.",
@@ -201,7 +201,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "7",
-    "imageFile": "img_044.jpg",
+    "imageFile": "img_084.jpg",
     "originalFigureCode": "Hình 4.3 (Ch.4)",
     "pageRef": "tr.96",
     "clinicalStem": "Sơ đồ giải phẫu vùng mông sâu minh họa cơ hình lê (piriformis) và liên quan với dây thần kinh tọa.",
@@ -219,7 +219,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "8",
-    "imageFile": "img_047.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 5.2 (Ch.5)",
     "pageRef": "tr.108",
     "clinicalStem": "Quan sát sơ đồ các điểm tiêm trong da phân bố đều trên vùng trán để điều trị tăng tiết mồ hôi (hyperhidrosis).",
@@ -238,7 +238,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "8",
-    "imageFile": "img_051.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 5.5 (Ch.5)",
     "pageRef": "tr.115",
     "clinicalStem": "Sơ đồ giải phẫu vị trí phong bế thần kinh tại vùng cổ tay hỗ trợ tiêm tăng tiết mồ hôi lòng bàn tay.",

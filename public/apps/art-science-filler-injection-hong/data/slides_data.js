@@ -85,7 +85,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phân biệt hai nhóm lâm sàng quan trọng nhất: HA có thể giải thể cấp cứu bằng hyaluronidase, trong khi CaHA/PCL/PMMA không thể hòa tan ngay.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_023.jpg",
     "imageCaption": "Sản xuất HA, Liên kết chéo BDDE & Quy trình Lọc thẩm tách",
     "speakerNotes": "Axit hyaluronic (HA) tự nhiên bị phân hủy nhanh nên cần liên kết chéo bằng BDDE/DVS/PAG để kéo dài thời gian tồn tại trong mô."
   },
@@ -151,7 +151,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mặt trước của ranh giới mặt bên – mặt trước là nơi nhánh dây thần kinh mặt đi sâu xuống dưới SMAS: phải hết sức thận trọng khi thao tác sâu tại đây.",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_049.jpg",
     "imageCaption": "Hình 3.6. Các dây thần kinh vận động của mặt.",
     "speakerNotes": "Nhận diện các mốc giải phẫu giúp dự đoán vị trí động – tĩnh mạch và ranh giới dây chằng giữ trước khi đâm kim."
   },
@@ -168,7 +168,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "SSRT không chỉ làm đầy tại chỗ mà tạo hiệu ứng kéo căng (tenting/lifting) truyền lực qua màng SMAS tới các vùng giải phẫu kế cận.",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_050.jpg",
     "imageCaption": "Ở vùng thái dương có khoang thái dương trên và khoang thái dương dưới. Khoang thái dương trên được giới hạn bởivách ngăn giải phẫu.",
     "speakerNotes": "Nghiên cứu tiêm gelatin nhuộm màu trên xác chết xác định rõ các khoang mỡ nông – sâu và cơ chế nâng mô của kỹ thuật SSRT."
   },

@@ -1,0 +1,2405 @@
+[
+  {
+    "file": "img_001.jpg",
+    "width": 477,
+    "height": 321,
+    "chapter": "1",
+    "figureCode": "Hình tr.13",
+    "caption": "Hình 2.1 Dụng cụ soi da kỹ thuật số.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_002.jpg",
+    "width": 476,
+    "height": 394,
+    "chapter": "1",
+    "figureCode": "Hình tr.13",
+    "caption": "Hình 2.2. Máy phân tích soi da kỹ thuật số “thời gian thực”.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_003.jpg",
+    "width": 970,
+    "height": 398,
+    "chapter": "1",
+    "figureCode": "Hình tr.14",
+    "caption": "Hình 2.3 A: Hình ảnh ở độ phân giải 512 x 384 pixel (42,8 KB). B: Hình ảnh tương tự ở độ phân giải 1.024 x 768 pixel (326 KB).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_004.jpg",
+    "width": 972,
+    "height": 297,
+    "chapter": "1",
+    "figureCode": "Hình tr.14",
+    "caption": "Hình 2.4 Phần mềm Dermoimage để lưu trữ hình ảnh (Ergon srl, Strada Massetana Romana 50/A 53.100 Siena, e-mail: dermoim-age@ergonsrl.it).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_005.jpg",
+    "width": 476,
+    "height": 372,
+    "chapter": "2",
+    "figureCode": "Hình tr.15",
+    "caption": "Hình 2.5. Hình ảnh có thể được lưu trữ và phân tích bằng Hệ thống DB-Mips (Biomips Engineering, SRL, Siena, Ý), với thiết bị máy tính cung cấp cơ sở dữ liệu trực quan và đánh giá khách quan về các tổn thương da sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_006.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.19",
+    "caption": "Hình 3.1 Đường hầm, dấu hiệu đặc trưng của bệnh ghẻ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_007.jpg",
+    "width": 477,
+    "height": 385,
+    "chapter": "2",
+    "figureCode": "Hình tr.20",
+    "caption": "Hình 3.2. Rận mu (vòng tròn) ở vùng kín.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_008.jpg",
+    "width": 477,
+    "height": 357,
+    "chapter": "2",
+    "figureCode": "Hình tr.22",
+    "caption": "Hình 3.3 Một trường hợp ghẻ nhiễm trùng, trong đó việc xét nghiệm VD có thể bị cản trở và cho kết quả âm tính giả.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_009.jpg",
+    "width": 476,
+    "height": 367,
+    "chapter": "2",
+    "figureCode": "Hình tr.22",
+    "caption": "Hình 3.4 Một trường hợp ghẻ với tổn thương tối thiểu trong đó Phương pháp lấy mẫu da truyền thống có thể cho kết quả âm tính giả.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_010.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.23",
+    "caption": "Hình 3.5 Quan sát hang ở VD: Có thể quan sát thấy thân hình tròn của Sarcoptes scabiei (vòng tròn) ở một đầu của hang (X100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_011.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "2",
+    "figureCode": "Hình tr.23",
+    "caption": "Hình 3.7 Quan sát Sarcoptes scabiei dưới kính hiển vi (X500): thân hình tròn, trong suốt, trong khi phần trước của ve (đầu và chân trước) có sắc tố (mũi tên).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_012.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "2",
+    "figureCode": "Hình tr.23",
+    "caption": "Hình 3.8 Trứng (hình bầu dục và trong suốt) và phân (hình tròn và màu trắng) của Sarcoptes scabiei khi quan sát bằng kính hiển vi sinh học (X500).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_013.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.24",
+    "caption": "Hình 3.9a Quan sát hang ở độ phóng đại thấp bằng kính hiển vi: Có thể quan sát thấy “dấu mũ” tương ứng với đầu và chân trước của cấu trúc ve (mũi tên) (X20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_014.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.24",
+    "caption": "Hình 3.9c. Cùng một hang với độ phóng đại X400: cả con ve (bên trái) và trứng (bên phải) đều hiện rõ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_015.jpg",
+    "width": 476,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.24",
+    "caption": "Hình 3.9b. Cùng một hang động ở độ phóng đại X40: Cấu trúc \"tia phản lực kèm vệt khói\" hiện rõ hơn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_016.jpg",
+    "width": 476,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.24",
+    "caption": "Hình 3.9d. Những quả trứng tương tự ở độ phóng đại X600.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_017.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.25",
+    "caption": "Hình 3.10a Sarcoptes scabiei (mũi tên) ra khỏi hang ở độ phóng đại thấp khi quan sát bằng kính hiển vi quang học: Dấu mũ hầu như không nhìn thấy được (X20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_018.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.27",
+    "caption": "Hình 3.11 Quan sát VD của Pediculus humanus capitis trên lam kính (X80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_019.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.27",
+    "caption": "Hình 3.12 Nit được gắn vào thân tóc (X80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_020.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "2",
+    "figureCode": "Hình tr.27",
+    "caption": "Hình 3.13 Vảy của viêm da tiết bã (trứng giả) xuất hiện dưới dạng cấu trúc vô định hình, màu trắng (X80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_021.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.28",
+    "caption": "Hình 3.14a. Trứng trưởng thành, chứa ấu trùng, có hình dạng bầu dục, màu nâu với đầu lồi (X100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_022.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.28",
+    "caption": "Hình 3.14b. Trứng rỗng có màu trong suốt và thường có bề mặt phẳng và phần cuối bị nứt (X100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_023.jpg",
+    "width": 476,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.28",
+    "caption": "Hình 3.15 Cuống lông người “đang hoạt động” trong thân tóc (X80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_024.jpg",
+    "width": 476,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.28",
+    "caption": "Hình 3.16 Bọ ve Phthirus pubis bám chắc vào lông mu (X80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_025.jpg",
+    "width": 476,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.28",
+    "caption": "Hình 3.17 Quan sát Phthirus pubis ở tư thế VD (X80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_026.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.29",
+    "caption": "Hình 3.18 Một trứng hoàn chỉnh của Phthirus pubis (X60).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_027.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.29",
+    "caption": "Hình 3.19 Phthirarios palpebrarum. Chèn: VD quan sát chấy và trứng (X80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_028.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.29",
+    "caption": "Hình minh họa trang 29 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_029.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "2",
+    "figureCode": "Hình tr.29",
+    "caption": "Hình 3.20a–b Trứng chấy trên lông mi (a) so với vảy da của bệnh viêm da cơ địa (b) khi quan sát bằng kính hiển vi quang học (X50).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_030.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "3",
+    "figureCode": "Hình tr.37",
+    "caption": "Hình minh họa trang 37 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_031.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "3",
+    "figureCode": "Hình tr.37",
+    "caption": "Hình 3.21a–b Đánh giá VD cho thấy sự hiện diện của Sarcoptes scabiei (mũi tên) ở thời điểm ban đầu (X100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_032.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "3",
+    "figureCode": "Hình tr.37",
+    "caption": "Hình minh họa trang 37 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_033.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "3",
+    "figureCode": "Hình tr.37",
+    "caption": "Hình 3.22a–b Sau 48 giờ điều trị, số lượng ve không còn đáng kể (X100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_034.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "3",
+    "figureCode": "Hình tr.38",
+    "caption": "Hình minh họa trang 38 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_035.jpg",
+    "width": 476,
+    "height": 360,
+    "chapter": "3",
+    "figureCode": "Hình tr.38",
+    "caption": "Hình 3.23a–b Bệnh chấy mí mắt. A: Chấy và trứng chấy khi quan sát bằng kính hiển vi sinh học (X60). B: Đánh giá kính hiển vi sinh học sau 5 ngày điều trị bằng thuốc mỡ thủy ngân: còn sót lại một vài trứng chấy trưởng thành không nhìn thấy bằng mắt thường (X60)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_036.jpg",
+    "width": 477,
+    "height": 367,
+    "chapter": "3",
+    "figureCode": "Hình tr.38",
+    "caption": "Hình 3.24 Kiểm tra VD của một mẫu vật trưởng thành của Pediculus humanus được xử lý bằng cách bôi một hợp chất tại chỗ hoạt động thông qua tác động cơ học \"làm nghẹt thở\" (X80).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_037.jpg",
+    "width": 476,
+    "height": 318,
+    "chapter": "3",
+    "figureCode": "Hình tr.40",
+    "caption": "Hình 3.25 Khi soi da, tổn thương xuất hiện dưới dạng sẩn màu trắng đến nâu vàng nhạt với một lỗ màu nâu ở trung tâm. Lỗ này tương ứng với phần sau của bộ xương ngoài của bọ chét. Các đốm màu xám xanh, đôi khi có hình dạng như dấu phẩy, cũng có thể được nhìn th",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_038.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "3",
+    "figureCode": "Hình tr.41",
+    "caption": "Hình 3.26 Một hình ảnh khác về bệnh tungiasis được quan sát bằng kính hiển vi soi da, cho thấy các đốm màu xám xanh hình dấu phẩy, cùng với các cấu trúc màu trắng tạo thành cấu trúc dạng chuỗi và trứng bị đẩy ra ngoài (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_039.jpg",
+    "width": 476,
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.42",
+    "caption": "Hình 4.1 Da đầu bình thường của một bệnh nhân da trắng. Lưu ý màu trắng lan tỏa của da đầu và các đơn vị nang tóc chứa từ 1 đến 3 sợi tóc trưởng thành (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_040.jpg",
+    "width": 476,
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.42",
+    "caption": "Hình 4.2 Soi da đầu của bệnh nhân da sẫm màu. Lưu ý mạng lưới sắc tố hình tổ ong xung quanh các đơn vị nang lông (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_041.jpg",
+    "width": 477,
+    "height": 361,
+    "chapter": "4",
+    "figureCode": "Hình tr.43",
+    "caption": "Hình 4.3 Các hạt bụi, bột và mảnh vụn có thể được nhìn thấy dưới dạng các chấm bẩn trong hình ảnh soi da đầu của bệnh nhân da trắng này (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_042.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "4",
+    "figureCode": "Hình tr.43",
+    "caption": "Hình 4.4 Quan sát thấy các chấm bẩn nhỏ trên da đầu của đứa trẻ người Mỹ gốc Phi này (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_043.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "4",
+    "figureCode": "Hình tr.43",
+    "caption": "Hình 4.5. Sự biến đổi về đường kính sợi tóc ở hơn 20% số sợi tóc là dấu hiệu chẩn đoán rụng tóc do nội tiết tố nam (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_044.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.43",
+    "caption": "Hình 4.6 Quan sát rõ sự thay đổi về đường kính sợi tóc, cũng như nhiều đơn vị nang tóc được cấu tạo từ các sợi tóc riêng lẻ (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_045.jpg",
+    "width": 477,
+    "height": 373,
+    "chapter": "4",
+    "figureCode": "Hình tr.44",
+    "caption": "Hình 4.8 Soi da của bệnh nhân bị rụng tóc từng mảng lâu năm Biểu hiện tình trạng rụng tóc khu trú với sự vắng mặt của lỗ nang lông (x40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_046.jpg",
+    "width": 477,
+    "height": 357,
+    "chapter": "4",
+    "figureCode": "Hình tr.44",
+    "caption": "Hình 4.9 Các chấm tròn, đa giác màu vàng đỏ tương ứng với các lỗ nang lông giãn nở không có thân lông (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_047.jpg",
+    "width": 476,
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.45",
+    "caption": "Hình 4.10 Một bệnh nhân người Mỹ gốc Phi bị rụng tóc từng mảng, trong đó các chấm vàng khó quan sát rõ. Lông tơ và những sợi tóc ngắn bị gãy cũng được quan sát thấy bên trong mảng rụng tóc (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_048.jpg",
+    "width": 476,
+    "height": 356,
+    "chapter": "4",
+    "figureCode": "Hình tr.45",
+    "caption": "Hình 4.11. Quan sát các sợi tóc đã chết, dưới dạng các chấm đen, các sợi tóc ngắn bị gãy và các sợi tóc hình dấu chấm than bên trong một mảng rụng tóc từng mảng đang hoạt động (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_049.jpg",
+    "width": 477,
+    "height": 355,
+    "chapter": "4",
+    "figureCode": "Hình tr.45",
+    "caption": "Hình 4.13. Lông hình dấu chấm than có đặc điểm là đầu lông ở xa và rộng hơn so với phần gần gốc của thân lông (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_050.jpg",
+    "width": 477,
+    "height": 356,
+    "chapter": "4",
+    "figureCode": "Hình tr.46",
+    "caption": "Hình 4.14 Sự thay đổi về đường kính của sợi tóc, do quá trình viêm nhiễm gián đoạn ảnh hưởng đến nang tóc, tạo nên sợi tóc giống monilethrix (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_051.jpg",
+    "width": 477,
+    "height": 355,
+    "chapter": "4",
+    "figureCode": "Hình tr.46",
+    "caption": "Hình 4.15. Lông tơ ngắn, có chiều dài dưới 10mm, bên trong mảng rụng tóc từng mảng được tìm thấy trong cả bệnh cấp tính và mãn tính (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_052.jpg",
+    "width": 476,
+    "height": 516,
+    "chapter": "4",
+    "figureCode": "Hình tr.46",
+    "caption": "Hình 4.16 Bệnh rụng tóc từng mảng không rõ nguyên nhân. Một bệnh nhân nữ bị rụng tóc cấp tính và nghiêm trọng. Về mặt lâm sàng, khó phân biệt với chứng rụng tóc do nội tiết tố nam và rụng tóc giai đoạn telogen.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_053.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "4",
+    "figureCode": "Hình tr.47",
+    "caption": "Hình 4.17 Bệnh rụng tóc từng mảng không rõ nguyên nhân. Quan sát thấy các chấm vàng bên trong lỗ nang lông của cả nang lông rỗng và nang lông có lông. Lông mọc lại ngắn cũng là một đặc điểm đặc trưng của loại rụng tóc từng mảng này (x40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_054.jpg",
+    "width": 476,
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.47",
+    "caption": "Hình 4.18 Bệnh rụng tóc từng mảng không rõ nguyên nhân. Lưu ý sự vắng mặt của mảng rụng tóc điển hình và sự hiện diện của các sợi tóc ngắn, gãy rụng, phân bố rải rác (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_055.jpg",
+    "width": 477,
+    "height": 354,
+    "chapter": "4",
+    "figureCode": "Hình tr.47",
+    "caption": "Hình 4.19 Chứng nhổ tóc. Các sợi tóc bị gãy với độ dài khác nhau là những phát hiện thường gặp. Mặc dù có sự tương đồng với chứng rụng tóc từng mảng, nhưng không quan sát thấy tóc hình dấu chấm than trong chứng nhổ tóc (x40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_056.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.47",
+    "caption": "Hình 4.20 Một bệnh nhân người Mỹ gốc Phi với đặc điểm tách dọc thân tóc trong chứng nhổ tóc (x30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_057.jpg",
+    "width": 477,
+    "height": 353,
+    "chapter": "4",
+    "figureCode": "Hình tr.48",
+    "caption": "Hình 4.21 Bệnh rụng tóc tam giác bẩm sinh. Soi da cho thấy nhiều sợi lông tơ và lỗ chân lông bình thường. Các sợi tóc trưởng thành của da đầu bình thường được quan sát rõ xung quanh vùng bị rụng tóc (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_058.jpg",
+    "width": 476,
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.48",
+    "caption": "Hình 4.22 Bệnh lichen phẳng nang lông. Soi da cho thấy các mảng bám quanh nang lông điển hình và các vùng không có lỗ mở nang lông (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_059.jpg",
+    "width": 476,
+    "height": 356,
+    "chapter": "4",
+    "figureCode": "Hình tr.49",
+    "caption": "Hình 4.23 Bệnh lichen phẳng nang lông. Các mạch máu phân nhánh là nguyên nhân gây ra chứng đỏ quanh nang lông quan sát thấy ở những bệnh nhân này. Sự vắng mặt của lỗ nang lông cũng rất rõ ràng (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_060.jpg",
+    "width": 477,
+    "height": 358,
+    "chapter": "4",
+    "figureCode": "Hình tr.49",
+    "caption": "Hình 4.24 Soi da của một bệnh nhân da sẫm màu mắc LPP. Mạng lưới sắc tố và các chấm trắng phân bố đều đặn được quan sát rõ hơn bên trong mảng rụng tóc (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_061.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.49",
+    "caption": "Hình 4.25 Bệnh liche planopilaris ở một bệnh nhân người Mỹ gốc Phi. Sự phân bố đều đặn của các chấm trắng rất dễ nhận thấy, đặc biệt là khi so sánh với các lỗ trắng tròn và rộng hơn đại diện cho lỗ mở của nang lông (x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_062.jpg",
+    "width": 477,
+    "height": 354,
+    "chapter": "4",
+    "figureCode": "Hình tr.49",
+    "caption": "Hình 4.26 Các chấm màu xanh xám được quan sát thấy trong LPP, biểu thị sự rò rỉ sắc tố bên trong tổn thương (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_063.jpg",
+    "width": 472,
+    "height": 356,
+    "chapter": "4",
+    "figureCode": "Hình tr.50",
+    "caption": "Hình 4.27 Bệnh nhân da sẫm màu mắc LPP trong đó Các chấm màu xanh xám tạo thành một “mẫu hình mục tiêu” đặc biệt xung quanh các đơn vị nang lông (x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_064.jpg",
+    "width": 463,
+    "height": 349,
+    "chapter": "4",
+    "figureCode": "Hình tr.50",
+    "caption": "Hình 4.28 Rụng tóc xơ hóa vùng trán. Các đặc điểm soi da tương tự như quan sát thấy ở LPP cổ điển, như vảy quanh nang lông và ban đỏ (x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_065.jpg",
+    "width": 476,
+    "height": 360,
+    "chapter": "4",
+    "figureCode": "Hình tr.50",
+    "caption": "Hình 4.29 Trong bệnh lupus ban đỏ dạng đĩa ở da đầu, một mảng trắng được nhìn thấy rõ ở vùng rìa hoạt động, kèm theo các mạch máu ngoằn ngoèo, có sắc tố (x40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_066.jpg",
+    "width": 477,
+    "height": 353,
+    "chapter": "4",
+    "figureCode": "Hình tr.50",
+    "caption": "Hình 4.30 Quan sát thấy các chấm đỏ đa vòng phân bố xung quanh các lỗ nang lông bên trong tổn thương DLE ở da đầu cùng với các mạch máu phân nhánh (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_067.jpg",
+    "width": 477,
+    "height": 355,
+    "chapter": "4",
+    "figureCode": "Hình tr.51",
+    "caption": "Hình 4.31. Hiện tượng són phân sắc tố được biểu thị bằng các chấm màu xanh xám theo dạng lốm đốm bên trong mảng DLE (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_068.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.51",
+    "caption": "Hình 4.32 Sự vắng mặt của các đơn vị nang lông, ban đỏ lan tỏa và các mạch máu phân nhánh ở bệnh nhân mắc FD (x40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_069.jpg",
+    "width": 477,
+    "height": 361,
+    "chapter": "4",
+    "figureCode": "Hình tr.51",
+    "caption": "Hình 4.33 Sự hình thành mạch máu mới là một đặc điểm điển hình của FD, được quan sát thấy dưới dạng nhiều vòng mao mạch xoắn và các đường màu đỏ phân nhánh trên da đầu (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_070.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.51",
+    "caption": "Hình 4.34 Tổn thương dạng mụn mủ bên trong mảng bám của FD (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_071.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.52",
+    "caption": "Hình 4.35 Viêm nang lông dạng chùm thường được quan sát thấy ở bệnh FD mãn tính. Đặc điểm của nó là nhiều sợi tóc mọc ra từ cùng một lỗ chân lông (x40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_072.jpg",
+    "width": 477,
+    "height": 358,
+    "chapter": "4",
+    "figureCode": "Hình tr.52",
+    "caption": "Hình 4.36 Một bệnh nhân nữ bị rụng tóc ở rìa da đầu do bệnh rụng tóc từng mảng – thể sisaipho.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_073.jpg",
+    "width": 477,
+    "height": 638,
+    "chapter": "4",
+    "figureCode": "Hình tr.52",
+    "caption": "Hình 4.37 Soi da của bệnh nhân trước đó cho thấy các đặc điểm đặc trưng của AA: các chấm vàng, tóc loạn dưỡng và lông tơ (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_074.jpg",
+    "width": 476,
+    "height": 291,
+    "chapter": "4",
+    "figureCode": "Hình tr.52",
+    "caption": "Hình 4.38. Tình trạng tụt đường chân tóc vùng thái dương trán và rụng lông mày ở bệnh nhân bị rụng tóc xơ hóa vùng trán.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_075.jpg",
+    "width": 477,
+    "height": 634,
+    "chapter": "5",
+    "figureCode": "Hình tr.53",
+    "caption": "Hình 4.39 Rụng tóc do kéo căng ở đường chân tóc thái dương trán ở một bệnh nhân người Mỹ gốc Phi, với một số sợi tóc tơ còn sót lại ở phần trán của vùng bị rụng tóc.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_076.jpg",
+    "width": 476,
+    "height": 359,
+    "chapter": "5",
+    "figureCode": "Hình tr.53",
+    "caption": "Hình 4.40 Soi da vùng rụng tóc do kéo căng cho thấy các sợi tóc bị teo nhỏ bên trong vùng da bị rụng, cũng như mạng lưới sắc tố và các chấm trắng thường thấy ở bệnh nhân da sẫm màu (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_077.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "5",
+    "figureCode": "Hình tr.53",
+    "caption": "Hình 4.41 Rụng tóc do kéo căng. Một chấm đen biểu thị vết gãy thân tóc do lực kéo căng mạnh (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_078.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "5",
+    "figureCode": "Hình tr.53",
+    "caption": "Hình 4.42 Rụng tóc rìa sẹo. Một bệnh nhân da trắng bị rụng tóc ở vùng rìa da đầu – rìa chẩm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_079.jpg",
+    "width": 477,
+    "height": 361,
+    "chapter": "5",
+    "figureCode": "Hình tr.54",
+    "caption": "Hình 4.43 Soi da vùng rìa hói cho thấy sự mất lỗ chân lông và giảm số lượng nang tóc. trên mỗi đơn vị nang (x40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_080.jpg",
+    "width": 477,
+    "height": 520,
+    "chapter": "5",
+    "figureCode": "Hình tr.54",
+    "caption": "Hình 4.44 Rụng tóc rìa sẹo. Tình trạng rụng tóc ở vùng thái dương trán giống với chứng rụng tóc xơ hóa vùng trán.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_081.jpg",
+    "width": 476,
+    "height": 356,
+    "chapter": "5",
+    "figureCode": "Hình tr.54",
+    "caption": "Hình 4.45 Rụng tóc rìa sẹo. Soi da cũng cho thấy ban đỏ quanh nang lông dưới dạng các mạch máu phân nhánh (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_082.jpg",
+    "width": 477,
+    "height": 357,
+    "chapter": "5",
+    "figureCode": "Hình tr.57",
+    "caption": "Hình 5.1 Soi da móng tay ở bệnh nhân vảy nến. Hình ảnh soi da cho thấy hiện tượng bong móng đặc trưng bởi vùng da trắng đồng nhất với nhiều vệt trắng mỏng, dọc theo chiều dài móng. Các hố có hình dạng và kích thước không đều được lấp đầy bởi gel và có viền trắ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_083.jpg",
+    "width": 477,
+    "height": 355,
+    "chapter": "5",
+    "figureCode": "Hình tr.57",
+    "caption": "Hình 5.2 Soi da vùng dưới móng ở bệnh nhân vảy nến. Hình ảnh soi da cho thấy mật độ mao mạch tăng lên với các mao mạch giãn rộng, ngoằn ngoèo và kéo dài, phân bố không đều (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_084.jpg",
+    "width": 477,
+    "height": 357,
+    "chapter": "5",
+    "figureCode": "Hình tr.58",
+    "caption": "Hình 5.3 Móng giòn. Soi da móng cho thấy các vết nứt và rãnh dọc không đều. Sự nhiễm sắc tố là do sự lắng đọng của các hạt ngoại sinh (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_085.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "5",
+    "figureCode": "Hình tr.59",
+    "caption": "Hình 5.4 Bệnh nấm móng. Soi da móng cho thấy các vệt trắng vàng và hữu ích để xác định mức độ tiến triển gần gốc móng (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_086.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "5",
+    "figureCode": "Hình tr.59",
+    "caption": "Hình 5.5 U máu. Soi da móng tay cho thấy một vùng không đều, màu tím đến nâu, với các đốm đỏ tròn ở ngoại vi và đầu xa dạng \"sợi\" (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_087.jpg",
+    "width": 477,
+    "height": 357,
+    "chapter": "5",
+    "figureCode": "Hình tr.59",
+    "caption": "Hình 5.6 U nhú móng. Soi da móng cho thấy một dải màu đỏ nhạt chạy dọc từ nếp gấp móng gần gốc đến mép xa. Dải này chứa một vệt màu nâu sẫm chạy dọc (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_088.jpg",
+    "width": 477,
+    "height": 358,
+    "chapter": "5",
+    "figureCode": "Hình tr.60",
+    "caption": "Hình 5.7 U nhú móng. Soi da vùng rìa xa của móng cho thấy sự giãn nở lớp sừng của nền móng với một số đốm nhỏ màu nâu tương ứng với các vết xuất huyết (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_089.jpg",
+    "width": 476,
+    "height": 358,
+    "chapter": "5",
+    "figureCode": "Hình tr.60",
+    "caption": "Hình 5.8 U cầu thận. Soi da móng tay cho thấy một vùng màu đỏ không đều với các sợi dọc nhô ra (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_090.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "5",
+    "figureCode": "Hình tr.61",
+    "caption": "Hình 5.9 Sự hoạt hóa tế bào sắc tố do thuốc gây ra. Soi da móng tay cho thấy nền màu xám với các đường mỏng, màu xám, đều đặn, dọc theo chiều dài và song song (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_091.jpg",
+    "width": 477,
+    "height": 358,
+    "chapter": "5",
+    "figureCode": "Hình tr.61",
+    "caption": "Hình 5.10 Nốt ruồi. Soi da móng tay cho thấy một dải màu nâu với các đường song song, dọc theo chiều dài móng (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_092.jpg",
+    "width": 477,
+    "height": 358,
+    "chapter": "5",
+    "figureCode": "Hình tr.61",
+    "caption": "Hình 5.11 U hắc tố. Soi da móng tay cho thấy một dải màu nâu sẫm với các đường dọc không đều. Lưu ý sự không đều về độ dày, khoảng cách và màu sắc (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_093.jpg",
+    "width": 477,
+    "height": 357,
+    "chapter": "5",
+    "figureCode": "Hình tr.62",
+    "caption": "Hình 5.12 U hắc tố. Soi da vùng dưới móng cho thấy dấu hiệu micro- Hutchinson (x20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_094.jpg",
+    "width": 477,
+    "height": 361,
+    "chapter": "5",
+    "figureCode": "Hình tr.64",
+    "caption": "Hình 6.2. Hình ảnh soi da bằng video, độ phóng đại x70. Da bị bệnh vảy nến: các mao mạch \"rậm rạp\".",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_095.jpg",
+    "width": 477,
+    "height": 358,
+    "chapter": "5",
+    "figureCode": "Hình tr.65",
+    "caption": "Hình 6.4. Hình ảnh mao mạch đồ, độ phóng đại x200. Da bị bệnh vảy nến cho thấy nhiều mao mạch ngoằn ngoèo được sắp xếp đồng đều.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_096.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "5",
+    "figureCode": "Hình tr.65",
+    "caption": "Hình 6.5. Hình ảnh vi mao mạch, độ phóng đại x200. Da bị bệnh vảy nến cho thấy nhiều mao mạch giãn nở được sắp xếp đồng đều.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_097.jpg",
+    "width": 477,
+    "height": 356,
+    "chapter": "5",
+    "figureCode": "Hình tr.65",
+    "caption": "Hình 6.6. Hình ảnh vi mao mạch, độ phóng đại x200. Vùng da quanh tổn thương do bệnh vảy nến: các vòng mao mạch có hướng song song với bề mặt da, với đỉnh kéo dài hướng về vùng rìa của tổn thương.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_098.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "5",
+    "figureCode": "Hình tr.66",
+    "caption": "Hình 6.7. Hình ảnh mao mạch đồ, độ phóng đại x200. Da bị bệnh vảy nến chưa được điều trị.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_099.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "6",
+    "figureCode": "Hình tr.66",
+    "caption": "Hình 6.8. Hình ảnh mao mạch đồ, độ phóng đại x200. Số lượng các vòng mao mạch \"rậm rạp\" giảm rõ rệt sau khi dùng infliximab. sự đối đãi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_100.jpg",
+    "width": 972,
+    "height": 360,
+    "chapter": "6",
+    "figureCode": "Hình tr.68",
+    "caption": "Hình 6.9. Đặc điểm lâm sàng và mô học của giai đoạn ban đầu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_101.jpg",
+    "width": 972,
+    "height": 358,
+    "chapter": "6",
+    "figureCode": "Hình tr.69",
+    "caption": "Hình 6.10 Đặc điểm lâm sàng và mô học của giai đoạn ổn định sớm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_102.jpg",
+    "width": 972,
+    "height": 328,
+    "chapter": "6",
+    "figureCode": "Hình tr.70",
+    "caption": "Hình 6.12. Đặc điểm lâm sàng và mô học của giai đoạn ổn định muộn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_103.jpg",
+    "width": 458,
+    "height": 346,
+    "chapter": "6",
+    "figureCode": "Hình tr.70",
+    "caption": "Hình 6.13 Hình ảnh soi da bằng video của một mảng vảy nến ở giai đoạn ổn định muộn (X200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_104.jpg",
+    "width": 972,
+    "height": 364,
+    "chapter": "6",
+    "figureCode": "Hình tr.70",
+    "caption": "Hình 6.14. Đặc điểm lâm sàng và mô học của giai đoạn hồi phục.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_105.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "6",
+    "figureCode": "Hình tr.72",
+    "caption": "Hình 6.15A–6.15B Khám nghiệm mạch máu (VD) trên bề mặt da lòng bàn tay bình thường: sự hiện diện của các vòng mao mạch được sắp xếp theo đường thẳng dọc theo... Các đường vân da ở độ phóng đại X100 (A) và X200 (B).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_106.jpg",
+    "width": 477,
+    "height": 714,
+    "chapter": "6",
+    "figureCode": "Hình tr.73",
+    "caption": "Hình minh họa trang 73 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_107.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "6",
+    "figureCode": "Hình tr.73",
+    "caption": "Hình minh họa trang 73 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_108.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "6",
+    "figureCode": "Hình tr.73",
+    "caption": "Hình 6.16A–6.16D Bệnh vảy nến lòng bàn chân. A: biểu hiện lâm sàng. B: Khám bằng kính hiển vi sinh học cho thấy ở độ phóng đại X50 sự hiện diện của các mao mạch nhỏ li ti được sắp xếp thẳng hàng dọc theo các rãnh của vân da. C: ở độ phóng đại X200, các mao mạc",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_109.jpg",
+    "width": 477,
+    "height": 387,
+    "chapter": "6",
+    "figureCode": "Hình tr.74",
+    "caption": "Hình minh họa trang 74 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_110.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "6",
+    "figureCode": "Hình tr.74",
+    "caption": "Hình 6.17A–6.17B A: Viêm da lòng bàn tay không có đặc điểm lâm sàng cụ thể. B: Khám VD cho thấy ở độ phóng đại X200 sự hiện diện của các mao mạch \"rậm rạp\", gợi ý chẩn đoán bệnh vảy nến, sau đó được xác nhận bằng mô học.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_111.jpg",
+    "width": 477,
+    "height": 389,
+    "chapter": "6",
+    "figureCode": "Hình tr.74",
+    "caption": "Hình 6.18A–6.18B A: Viêm da lòng bàn tay không có đặc điểm lâm sàng cụ thể: B: Khám VD cho thấy các mao mạch bình thường ở độ phóng đại X200. Trong trường hợp này, chẩn đoán bệnh vảy nến đã được loại trừ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_112.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "6",
+    "figureCode": "Hình tr.75",
+    "caption": "Hình 6.19 Khám VD của quy đầu dương vật bình thường: sự hiện diện của các vòng mao mạch bình thường (X100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_113.jpg",
+    "width": 477,
+    "height": 385,
+    "chapter": "6",
+    "figureCode": "Hình tr.75",
+    "caption": "Hình 6.20 (tiếp theo)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_114.jpg",
+    "width": 478,
+    "height": 378,
+    "chapter": "6",
+    "figureCode": "Hình tr.75",
+    "caption": "Hình 6.20 Viêm quy đầu do vảy nến – A: biểu hiện lâm sàng. B: Khám VD cho thấy các mao mạch giãn rộng và ngoằn ngoèo, có hình dạng “rậm rạp” (X100). Hình chèn: các mao mạch bình thường ở cùng độ phóng đại (X100). C: các mao mạch “rậm rạp” tương tự ở độ phóng đ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_115.jpg",
+    "width": 477,
+    "height": 722,
+    "chapter": "6",
+    "figureCode": "Hình tr.76",
+    "caption": "Hình minh họa trang 76 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_116.jpg",
+    "width": 477,
+    "height": 725,
+    "chapter": "6",
+    "figureCode": "Hình tr.76",
+    "caption": "Hình 6.21–6.22 Viêm quy đầu do vảy nến––A: biểu hiện lâm sàng. B: Khám VD cho thấy các mao mạch giãn rộng và ngoằn ngoèo, có vẻ “rậm rạp” (X200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_117.jpg",
+    "width": 972,
+    "height": 367,
+    "chapter": "6",
+    "figureCode": "Hình tr.77",
+    "caption": "Hình 6.23 Lichen ruber planus – A: biểu hiện lâm sàng. B: Khám VD cho thấy hình ảnh mạch máu không đặc hiệu với các mao mạch giãn, thẳng, phân bố không đều (X200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_118.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "6",
+    "figureCode": "Hình tr.78",
+    "caption": "Hình 6.24 Các vòng mao mạch ngoằn ngoèo có thể nhìn thấy bằng kính soi da cầm tay (x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_119.jpg",
+    "width": 477,
+    "height": 350,
+    "chapter": "6",
+    "figureCode": "Hình tr.78",
+    "caption": "Hình 6.25 Hình ảnh nội soi mao mạch của các vòng mao mạch trong vùng tổn thương vảy nến da đầu (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_120.jpg",
+    "width": 476,
+    "height": 352,
+    "chapter": "6",
+    "figureCode": "Hình tr.78",
+    "caption": "Hình 6.26. Mô hình bệnh vảy nến đồng nhất với các mao mạch ngoằn ngoèo và giãn rộng (xuất hiện dưới dạng bụi cây hoặc búi tóc) và cấu trúc vi mạch hoàn toàn bị rối loạn (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_121.jpg",
+    "width": 477,
+    "height": 388,
+    "chapter": "6",
+    "figureCode": "Hình tr.79",
+    "caption": "Hình 6.27 Các vòng mao mạch có hình thái \"rậm rạp\" trong bệnh vảy nến (x200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_122.jpg",
+    "width": 477,
+    "height": 354,
+    "chapter": "6",
+    "figureCode": "Hình tr.79",
+    "caption": "Hình 6.28 Viêm da tiết bã nhờn vùng da đầu bị tổn thương kèm theo... Hình 6.30 Da đầu bình thường của người khỏe mạnh (x100). Cung cấp cấu trúc vi mạch cục bộ tương tự như da đầu khỏe mạnh (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_123.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "6",
+    "figureCode": "Hình tr.79",
+    "caption": "Hình 6.29 Mao mạch ngoằn ngoèo nhẹ và chỉ có các mao mạch \"rậm rạp\" riêng lẻ trong bệnh viêm da tiết bã (x200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_124.jpg",
+    "width": 477,
+    "height": 353,
+    "chapter": "6",
+    "figureCode": "Hình tr.79",
+    "caption": "Figure 6.30 Normal scalp skin of healthy subject (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_125.jpg",
+    "width": 477,
+    "height": 734,
+    "chapter": "6",
+    "figureCode": "Hình tr.81",
+    "caption": "Hình 6.31 Nhiều động mạch cảnh chung (CCA) ở chân (mũi tên).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_126.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "6",
+    "figureCode": "Hình tr.81",
+    "caption": "Hình 6.32 Hình ảnh lâm sàng cận cảnh của CCA: sẩn màu đỏ, giới hạn rõ nét với viền vảy ở ngoại vi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_127.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "6",
+    "figureCode": "Hình tr.82",
+    "caption": "Hình 6.33 Khám nghiệm VD của CCA: sự hiện diện của các cấu trúc mạch máu nhỏ, đối xứng, đồng nhất với sự sắp xếp giống như chuỗi hạt (X30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_128.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "6",
+    "figureCode": "Hình tr.82",
+    "caption": "Hình 6.34 Khám nghiệm VD của CCA: sự hiện diện của các cấu trúc mạch máu nhỏ, đối xứng, đồng nhất với hình dạng giống như ngọc trai. sự sắp xếp (X30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_129.jpg",
+    "width": 476,
+    "height": 359,
+    "chapter": "6",
+    "figureCode": "Hình tr.82",
+    "caption": "Hình 6.35 Khám nghiệm VD của CCA: sự hiện diện của các cấu trúc mạch máu nhỏ, đối xứng, đồng nhất được sắp xếp theo dạng lưới (X30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_130.jpg",
+    "width": 476,
+    "height": 359,
+    "chapter": "6",
+    "figureCode": "Hình tr.82",
+    "caption": "Hình 6.36 Khám nghiệm VD của CCA: sự hiện diện của các cấu trúc mạch máu nhỏ, đối xứng, đồng nhất được sắp xếp theo dạng lưới (X30).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_131.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "6",
+    "figureCode": "Hình tr.83",
+    "caption": "Hình 6.37 Chi tiết ở độ phóng đại cao mô tả hình dạng giống bụi cây của các mao mạch nhỏ li ti trong CCA (X200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_132.jpg",
+    "width": 477,
+    "height": 344,
+    "chapter": "6",
+    "figureCode": "Hình tr.83",
+    "caption": "Hình 6.38. Mô hình VD của CCA tương ứng với khía cạnh mô học của các nếp nhăn biểu bì kéo dài đều đặn và các mao mạch mở rộng trong nhú bì.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_133.jpg",
+    "width": 476,
+    "height": 317,
+    "chapter": "7",
+    "figureCode": "Hình tr.84",
+    "caption": "Hình 6.39 Mụn cóc sinh dục hậu môn: Mô hình mạch máu quan sát được có dạng chấm nhỏ, có thể được mô tả là \"giống như khảm\" (X20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_134.jpg",
+    "width": 477,
+    "height": 315,
+    "chapter": "7",
+    "figureCode": "Hình tr.84",
+    "caption": "Hình 6.40 Mụn cóc sinh dục hậu môn: mô hình mạch máu dạng chấm ở độ phóng đại X40 (X20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_135.jpg",
+    "width": 477,
+    "height": 313,
+    "chapter": "7",
+    "figureCode": "Hình tr.85",
+    "caption": "Hình 6.41. Mẫu chấm được tạo thành bởi các mao mạch ngắn vuông góc với bề mặt da, khi soi dưới kính hiển vi da liễu có màu đỏ tươi và phân bố đều đặn (X20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_136.jpg",
+    "width": 477,
+    "height": 320,
+    "chapter": "7",
+    "figureCode": "Hình tr.85",
+    "caption": "Hình 6.43 Mẫu mạch máu hình kẹp tóc trong các nốt sần dạng ngọc trai (X20).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_137.jpg",
+    "width": 477,
+    "height": 315,
+    "chapter": "7",
+    "figureCode": "Hình tr.85",
+    "caption": "Hình 6.42 Mụn cóc sinh dục hậu môn: mô hình mạch máu dạng \"khảm\" thường được quan sát thấy ở cả vùng xung quanh tổn thương (X40).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_138.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.86",
+    "caption": "Hình 6.44 Hình ảnh lâm sàng của một dị dạng tĩnh mạch (VM) phẳng, đã được điều trị một phần và tồn tại lâu năm ở vùng trán.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_139.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.86",
+    "caption": "Hình 6.45 Soi da của VM này cho thấy một mô hình VM nông, thể hiện các mạch máu giãn loại 1 phân tán (mạch máu tròn màu đỏ) với kích thước khác nhau (độ phóng đại gốc: X10). Mô hình này có liên quan đến các vòng mao mạch nông của nhú. Các cấu trúc hình tròn có",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_140.jpg",
+    "width": 476,
+    "height": 354,
+    "chapter": "7",
+    "figureCode": "Hình tr.86",
+    "caption": "Hình 6.46 Soi da vùng VM cho thấy các mao mạch tròn loại 1 với số lượng nhiều hơn. Sự tương phản với vùng da bình thường xung quanh rất rõ rệt. Một số tác giả mô tả kiểu hình này là dấu hiệu đáp ứng tốt hơn với liệu pháp laser. Các yếu tố tiên lượng chính là đ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_141.jpg",
+    "width": 477,
+    "height": 353,
+    "chapter": "7",
+    "figureCode": "Hình tr.87",
+    "caption": "Hình 6.47 Soi da VM cho thấy nhiều mạch tròn loại 1, có kích thước khác nhau (dạng chấm, hình cầu và tương tự như đầm phá) (độ phóng đại gốc: X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_142.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "7",
+    "figureCode": "Hình tr.87",
+    "caption": "Hình 6.48 Hình ảnh lâm sàng của một dị dạng mạch máu (VM) nằm ở đùi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_143.jpg",
+    "width": 449,
+    "height": 338,
+    "chapter": "7",
+    "figureCode": "Hình tr.87",
+    "caption": "Hình 6.50 Soi da vùng ranh giới của cùng một tổn thương (độ phóng đại cao hơn), cho thấy rõ hơn sự tương phản giữa các mạch VM và vùng da bình thường xung quanh. Không thấy các mạch tròn loại 1.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_144.jpg",
+    "width": 477,
+    "height": 305,
+    "chapter": "7",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình 6.51. Hình ảnh lâm sàng của một dị dạng mạch máu (VM) nằm ở chân.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_145.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình 6.52 Soi da vùng tổn thương này cho thấy không chỉ có kiểu mạch máu chủ yếu là loại 2 (mạch máu thẳng) mà còn có các mạch máu loại 1 rải rác, rõ nét, dạng chấm (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_146.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình 6.53 Hình ảnh soi da của cùng một tổn thương, với độ phóng đại cao hơn sau khi áp dụng zoom kỹ thuật số cho camera gắn kèm. Các mạch máu tròn, chấm nhỏ được thể hiện rõ ràng cùng với các mạch máu thẳng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_147.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình 6.54 Hình ảnh lâm sàng của một VM nằm trên má. Tổn thương này trước đây đã được điều trị bằng laser. Các vùng trắng bệch có thể thấy rõ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_148.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "7",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình 6.55 Soi da (độ phóng đại thấp) cho thấy một mô hình hỗn hợp với các mạch máu thẳng, ngoằn ngoèo, ngắn và hình cây, cũng như các mạch máu tròn, hình cầu (độ phóng đại gốc: X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_149.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình 6.56. Hình ảnh soi da của cùng một tổn thương với độ phóng đại cao hơn. Hình ảnh này cho thấy các mạch máu dạng đường thẳng ngoằn ngoèo và các mạch máu hình cầu, bất chấp phương pháp điều trị trước đó.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_150.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình 6.57. Tổn thương tiền ung thư da lâu năm ở mặt, một phần được che phủ bằng mỹ phẩm và một phần được điều trị bằng điện phân. Ở giai đoạn này, các tổn thương có thể trở nên sẫm màu hơn, tím tái, dày hơn và có thể xuất hiện các bọng nước, trái ngược với bện",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_151.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình 6.58 Soi da vùng tổn thương trước đó cho thấy một mô hình không rõ ràng, với nền màu tím đậm; các vệt đỏ; và một mạng lưới màu trắng mỏng manh (độ phóng đại gốc: X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_152.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình 6.59 Hình ảnh lâm sàng cho thấy một bệnh nhân có vết bớt bẩm sinh nổi bật ở đường giữa cổ, được phân loại riêng biệt với vết bớt rượu vang ở hai bên.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_153.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình 6.60 Soi da tổn thương này cho thấy các mô hình mạch máu hình cầu đồng nhất, loại 1, không có mạch máu dạng đường thẳng (độ phóng đại ban đầu: X10). Các vùng quanh nang lông dường như không bị ảnh hưởng. Quầng trắng quanh nang lông là một phát hiện soi da",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_154.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình 6.61 Soi da của một u mạch máu mắc phải. U mạch máu được đặc trưng bởi các vùng lõm hoặc khoảng trống, có màu đỏ đến đỏ xanh hoặc xanh đen đến nâu đỏ, hình tròn đến hình bầu dục và là các cấu trúc sắc nét, tập trung dày đặc hoặc phân tán lỏng lẻo khắp tổn",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_155.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.91",
+    "caption": "Hình 6.62 Soi da vùng u mạch hình rắn mắc phải cho thấy nhiều rãnh sắc nhọn, rải rác (độ phóng đại gốc: X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_156.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.91",
+    "caption": "Hình 6.63 Hình ảnh lâm sàng của một bệnh nhân bị dị dạng mạch máu hỗn hợp ở cánh tay với thành phần sâu nổi bật, khác với dị dạng tĩnh mạch.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_157.jpg",
+    "width": 477,
+    "height": 358,
+    "chapter": "7",
+    "figureCode": "Hình tr.91",
+    "caption": "Hình 6.64 Soi da vùng tổn thương này cho thấy các mạch máu hình cầu màu đỏ tập trung dày đặc và các vùng màu xanh lam (độ phóng đại gốc: X10). Các cấu trúc này liên quan đến chứng giãn mạch chứ không phải sự tăng sinh mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_158.jpg",
+    "width": 477,
+    "height": 316,
+    "chapter": "7",
+    "figureCode": "Hình tr.93",
+    "caption": "Hình minh họa trang 93 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_159.jpg",
+    "width": 476,
+    "height": 318,
+    "chapter": "7",
+    "figureCode": "Hình tr.93",
+    "caption": "Hình 6.65 (a) Mảng ban đỏ bong tróc có ranh giới rõ ràng. (b) Tăng sinh biểu bì với một số tế bào sừng bất thường, thường có đặc điểm của loạn sừng (nhuộm ematoxylin-eosin, độ phóng đại x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_160.jpg",
+    "width": 477,
+    "height": 319,
+    "chapter": "7",
+    "figureCode": "Hình tr.94",
+    "caption": "Hình 6.66 Cấu trúc mạch máu dạng mạng lưới giả màu nâu, dạng chấm và dạng đường thẳng (độ phóng đại gốc, x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_161.jpg",
+    "width": 477,
+    "height": 319,
+    "chapter": "7",
+    "figureCode": "Hình tr.94",
+    "caption": "Hình 6.67 Cấu trúc mạch máu dạng chấm, bề mặt có vảy, xuất huyết (độ phóng đại gốc, x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_162.jpg",
+    "width": 477,
+    "height": 318,
+    "chapter": "7",
+    "figureCode": "Hình tr.94",
+    "caption": "Hình 6.68 Mẫu toàn cầu đa thành phần, sắc tố phân tán không đều, không có cấu trúc, mẫu mạch máu dạng chấm (cầu thận) và bề mặt có vảy (độ phóng đại gốc, x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_163.jpg",
+    "width": 477,
+    "height": 319,
+    "chapter": "7",
+    "figureCode": "Hình tr.94",
+    "caption": "Hình minh họa trang 94 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_164.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.94",
+    "caption": "Hình 6.69 (a) Cấu trúc mạch máu dạng chấm và giảm sắc tố đa ổ (độ phóng đại gốc, x10). (b) Chi tiết phóng đại của Hình 6.69a. Mao mạch ngoằn ngoèo với hình thái dạng cầu thận, hình kẹp tóc, dạng bụi rậm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_165.jpg",
+    "width": 477,
+    "height": 319,
+    "chapter": "7",
+    "figureCode": "Hình tr.95",
+    "caption": "Hình 6.70 Cấu trúc mạch máu dạng chấm, bề mặt có vảy, xuất huyết (độ phóng đại gốc, x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_166.jpg",
+    "width": 477,
+    "height": 318,
+    "chapter": "7",
+    "figureCode": "Hình tr.95",
+    "caption": "Hình 6.71 Bề mặt có vảy, sắc tố phân tán không đều và sự phân bố lốm đốm của các hạt (độ phóng đại gốc, x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_167.jpg",
+    "width": 477,
+    "height": 319,
+    "chapter": "7",
+    "figureCode": "Hình tr.95",
+    "caption": "Hình 6.72 Mạng lưới giả và sắc tố khuếch tán không đều, không có cấu trúc (độ phóng đại gốc, x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_168.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "7",
+    "figureCode": "Hình tr.97",
+    "caption": "Hình 6.73. Đặc điểm soi da của u hạt mủ bao gồm một vùng đồng nhất màu đỏ được bao quanh bởi một viền trắng. Chúng ta cũng có thể quan sát thấy các vảy bề mặt và các dải \"đường ray trắng\" (thay vì các đường thẳng) cắt ngang tổn thương (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_169.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "7",
+    "figureCode": "Hình tr.97",
+    "caption": "Hình 6.74 Một đặc điểm khác của u hạt mủ với vùng đồng nhất màu đỏ được bao quanh bởi một vòng trắng. Chúng ta cũng có thể thấy vảy và vết loét (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_170.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "7",
+    "figureCode": "Hình tr.98",
+    "caption": "Hình 6.75 Hình ảnh cho thấy mô hình soi da đặc trưng trong một u hạt mủ nằm ở môi trên (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_171.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "7",
+    "figureCode": "Hình tr.98",
+    "caption": "Hình minh họa trang 98 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_172.jpg",
+    "width": 476,
+    "height": 360,
+    "chapter": "8",
+    "figureCode": "Hình tr.98",
+    "caption": "Hình 6.77 Hình minh họa cho thấy mô hình đặc trưng của u hạt mủ (một vùng đồng nhất màu đỏ được bao quanh bởi một vòng trắng), nhưng có một số cấu trúc mạch máu. Trong những trường hợp này, điều quan trọng là phải loại bỏ các tổn thương để tránh chẩn đoán nhầm",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_173.jpg",
+    "width": 476,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.98",
+    "caption": "Hình 6.78 Hình ảnh soi da không điển hình của u hạt mủ với vùng trung tâm bị loét và các mạch máu đa hình/không điển hình (mạch máu dạng đường thẳng không đều, hình kẹp tóc và hình cầu thận). Nên cắt bỏ tổn thương để tránh chẩn đoán nhầm là u hắc tố không sắc ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_174.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "8",
+    "figureCode": "Hình tr.99",
+    "caption": "Hình 6.79 Hình ảnh hiển vi da liễu cho thấy một khối u ác tính không sắc tố trước đây được chẩn đoán lâm sàng là u hạt mủ. Dưới kính hiển vi da liễu, chúng ta có thể quan sát thấy các tế bào đa hình/ Các mạch máu bất thường, vùng mất sắc tố có hình dạng không ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_175.jpg",
+    "width": 463,
+    "height": 348,
+    "chapter": "8",
+    "figureCode": "Hình tr.101",
+    "caption": "Hình 7.1. Hình ảnh lâm sàng của một bệnh nhân mắc bệnh lichen ruber planus với các sẩn và mảng màu tím đang hoạt động, phát triển tốt, nằm trên cánh tay.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_176.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.101",
+    "caption": "Hình 7.2 Soi da ở độ phóng đại thấp của cùng bệnh nhân. Một mạng lưới đa giác gồm các vệt Wickham màu trắng đặc trưng, được bao quanh bởi các mao mạch đỏ, được thể hiện trong các tổn thương LP đang hoạt động. Các cấu trúc mạch máu được nhìn thấy vì chúng chứa ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_177.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình 7.3 Soi da các tổn thương LP đang hoạt động (hình ảnh được phóng to kỹ thuật số). Đường viền của các vệt Wickham cho thấy sự phân nhánh rộng, tạo thành cấu hình dạng lưới ở tổn thương lớn nhất. Các vết rạn Wickham được bao quanh bởi các mao mạch xuyên tâm",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_178.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình 7.4 Soi da các tổn thương LP đang hoạt động (hình ảnh được phóng to kỹ thuật số). Có thể quan sát WS bằng cả kính soi da phân cực và không phân cực. Trong các tổn thương LP, kính soi da phân cực giúp hiển thị WS chính xác hơn, nhưng hình ảnh xuất hiện lốm",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_179.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình 7.6 Soi da các tổn thương LP cho thấy các mao mạch hình tia, thẳng. Các mạch máu tròn cũng có thể xuất hiện nhưng ít đặc trưng hơn (độ phóng đại gốc: X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_180.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.103",
+    "caption": "Hình 7.7. Hình ảnh lâm sàng của một mảng lichen phẳng đang hoạt động.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_181.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "8",
+    "figureCode": "Hình tr.103",
+    "caption": "Hình 7.8 Soi da vùng mảng da này cho thấy các tổn thương dạng sợi tròn và thẳng được cấu tạo thành một mạng lưới đa giác màu trắng phát triển tốt, nổi bật nhất ở vùng ngoại vi và được bao quanh bởi các mao mạch tỏa tròn. Một số mẫu WS có vùng màu vàng nâu (độ ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_182.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.103",
+    "caption": "Hình 7.9. Hình ảnh lâm sàng của bệnh LP dạng vòng lâu năm ở vùng nách.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_183.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "8",
+    "figureCode": "Hình tr.103",
+    "caption": "Hình 7.10 Soi da (với độ phóng đại kỹ thuật số cao) cho thấy sự lắng đọng sắc tố dạng hạt ở rìa của tổn thương LP hình vòng trước đó.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_184.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.104",
+    "caption": "Hình 7.11 Soi da vùng mảng LP lâu năm (độ phóng đại kỹ thuật số cao), cho thấy \"hạt bắp\". Các cấu trúc giống mụn đầu đen chứa đầy các nút màu vàng hoặc các cấu trúc hình tròn, màu vàng giống giác mạc (hạt bắp) có thể xuất hiện bên trong một số tổn thương LP th",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_185.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.104",
+    "caption": "Hình 7.12 Soi da các tổn thương LP sắc tố lâu năm, cho thấy sắc tố dạng hạt bao quanh đường viền của WS đa giác (độ phóng đại gốc: X10). Các vết đốm LP màu xám tro hoặc nâu không teo có thể xuất hiện trên hình ảnh soi da dưới dạng một mô hình màu nâu nhạt đồng",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_186.jpg",
+    "width": 476,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.104",
+    "caption": "Hình 7.13 Soi da các tổn thương LP có sắc tố. Sắc tố dạng hạt bao gồm các chấm hoặc hạt tròn màu xám xanh hoặc nâu, mịn hoặc thô. Chúng tạo thành đường viền của WS theo các mô hình dễ nhận biết, chẳng hạn như \"lỗ tro\", cho thấy các hạt tập trung thành các \"lỗ\"",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_187.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "8",
+    "figureCode": "Hình tr.104",
+    "caption": "Hình 7.14 Hình ảnh phóng đại hơn của tổn thương này. Các \"lỗ màu tro\" và sự phân bố \"giống như máy may\" của các hạt sắc tố được thể hiện rõ ràng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_188.jpg",
+    "width": 477,
+    "height": 344,
+    "chapter": "8",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình 7.15. Hình ảnh lâm sàng của bệnh viêm da dạng tro liên quan đến bệnh lichen phẳng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_189.jpg",
+    "width": 477,
+    "height": 307,
+    "chapter": "8",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình 7.16. Soi da các tổn thương LP dạng tro tương tự. Các hạt sắc tố nằm trong các vùng đổi màu nâu đồng nhất (độ phóng đại gốc: X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_190.jpg",
+    "width": 477,
+    "height": 336,
+    "chapter": "8",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình 7.17 Các hạt hình cầu màu xám xanh và nâu, cả thô và mịn, được quan sát rõ hơn trong tổn thương trước đó bằng cách tăng độ phóng đại bằng chức năng thu phóng (Dermlite Foto).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_191.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình 7.18 Soi da vùng tổn thương vảy nến (độ phóng đại gốc: X10), cho thấy nhiều mạch máu tròn (chấm/hình cầu) có kích thước và phân bố đồng đều. Màu sắc của nền xung quanh có thể thay đổi từ hồng đến đỏ đậm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_192.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "8",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình 7.19 Soi da vùng bệnh vảy nến (trung tâm tổn thương). Độ phóng đại kỹ thuật số cao cho thấy những mạch máu có vẻ tròn này thực chất là các mao mạch hình xoắn ốc, cuộn tròn.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_193.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.106",
+    "caption": "Hình 7.20 Soi da vùng da bị bệnh vảy nến dạng mảng (vùng ngoại vi của tổn thương). Các vòng mao mạch ít cuộn xoắn hơn ở rìa các mảng vảy (độ phóng đại kỹ thuật số cao).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_194.jpg",
+    "width": 477,
+    "height": 335,
+    "chapter": "8",
+    "figureCode": "Hình tr.107",
+    "caption": "Hình 7.21. Biểu hiện lâm sàng của các tổn thương thoáng qua (mụn nước) của bệnh mề đay thông thường (CU) ở bệnh nhân bị bạch biến.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_195.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.107",
+    "caption": "Hình 7.22 Soi da phân cực (độ phóng đại thấp) của một nốt sẩn (CU), cho thấy một vùng hình bầu dục, có ranh giới rõ ràng, với mạng lưới mạch máu dạng đường thẳng màu đỏ (độ phóng đại gốc: X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_196.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.107",
+    "caption": "Hình 7.23 Soi da với độ phóng đại lớn hơn, cho thấy một mạng lưới mạch máu màu đỏ không đều, dạng đường thẳng, tương ứng với các mao mạch da giãn nở tạm thời, định hướng theo chiều ngang.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_197.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình 7.24 Hình ảnh soi da của cùng một tổn thương sau khi tăng độ phóng đại. Độ phóng đại của hình ảnh soi da thu được bằng Dermlite Foto có thể được tăng lên bằng cách sử dụng chức năng thu phóng kỹ thuật số của camera đi kèm, mặc dù chất lượng hình ảnh sẽ gi",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_198.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình 7.25 cho thấy một mạng lưới mạch máu màu đỏ ở ngoại vi bao quanh một vùng trung tâm âm tính trong tổn thương CU. Các mạch máu bị che khuất bởi vùng phù nề rõ rệt (độ phóng đại gốc: X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_199.jpg",
+    "width": 476,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình 7.26 Soi da tổn thương CU, cho thấy mạng lưới mạch máu dạng đường thẳng màu đỏ. Ngoài ra, có thể nhận thấy các mạch máu tròn, màu đỏ, sắc nét dọc theo chiều dài của chúng. Cần phân biệt dấu hiệu mạch máu này với các cấu trúc xuất huyết thực sự (độ phóng đ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_200.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.109",
+    "caption": "Hình 7.27 Hình ảnh lâm sàng của một bệnh nhân bị viêm mạch nổi mề đay (UV). Các tổn thương không biểu hiện vùng xuất huyết dưới da trên lâm sàng, nhưng có thể nghi ngờ mắc UV sau khi sàng lọc bằng soi da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_201.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "8",
+    "figureCode": "Hình tr.109",
+    "caption": "Hình 7.28 Soi da phân cực của một tổn thương do tia cực tím cho thấy các hạt xuất huyết mờ (PG). Các tổn thương do tia cực tím có xuất huyết nhẹ cũng có thể cho thấy một mạng lưới mạch máu dạng đường thẳng xung quanh (độ phóng đại ban đầu: X10). Những PG này c",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_202.jpg",
+    "width": 477,
+    "height": 359,
+    "chapter": "8",
+    "figureCode": "Hình tr.109",
+    "caption": "Hình 7.29 Hình ảnh lâm sàng của một bệnh nhân bị viêm mạch nổi mề đay. Tổn thương bao gồm các mảng mề đay nổi lên, ngứa, nhưng có nhiều chấm xuất huyết rõ rệt. Trong trường hợp này, mức độ xuất huyết dưới da nghiêm trọng đến mức có thể thấy rõ trên lâm sàng ng",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_203.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "8",
+    "figureCode": "Hình tr.109",
+    "caption": "Hình 7.30 Soi da vùng tổn thương trước đó. Các hạt xuất huyết nhỏ nằm trong các mảng xuất huyết: Có thể quan sát thấy chúng bằng phương pháp soi da với độ phóng đại thấp và cả trên lâm sàng (độ phóng đại gốc: X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_204.jpg",
+    "width": 477,
+    "height": 355,
+    "chapter": "8",
+    "figureCode": "Hình tr.110",
+    "caption": "Hình 7.31 Soi da của một dạng xuất huyết dưới da không viêm. Hình ảnh cho thấy một mảng xuất huyết đồng nhất, không có cấu trúc rõ ràng và không có các dấu hiệu khác (độ phóng đại gốc: X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_205.jpg",
+    "width": 477,
+    "height": 358,
+    "chapter": "8",
+    "figureCode": "Hình tr.110",
+    "caption": "Hình 7.32 Soi da vùng xuất huyết viêm. Hình ảnh cho thấy tổn thương viêm mạch hoại tử bạch cầu, với nhiều nốt xuất huyết mờ, rải rác. Một số nốt nằm trong các mảng màu vàng nâu (độ phóng đại gốc: X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_206.jpg",
+    "width": 477,
+    "height": 351,
+    "chapter": "8",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình 7.33 Sự sắp xếp đều đặn của các vòng mao mạch dọc theo nền móng (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_207.jpg",
+    "width": 477,
+    "height": 352,
+    "chapter": "8",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình 7.34 Hình ảnh nội soi mao mạch của vòng mao mạch khổng lồ (x200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_208.jpg",
+    "width": 477,
+    "height": 354,
+    "chapter": "8",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình 7.35 Phân bố mao mạch không đều với một vài mao mạch khổng lồ và vùng không có mạch máu trong bệnh xơ cứng bì giai đoạn “muộn” (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_209.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "8",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình 7.36 Mao mạch khổng lồ và xuất huyết có thể nhìn thấy bằng kính soi da cầm tay (x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_210.jpg",
+    "width": 477,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.112",
+    "caption": "Hình 7.37 Mao mạch khổng lồ và xuất huyết có thể nhìn thấy bằng kính hiển vi soi mao mạch (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_211.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "9",
+    "figureCode": "Hình tr.112",
+    "caption": "Hình 7.38 Các mao mạch ngoằn ngoèo và \"rậm rạp\" trong bệnh lupus ban đỏ dạng đĩa có thể nhìn thấy bằng kính soi da cầm tay (x10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_212.jpg",
+    "width": 476,
+    "height": 353,
+    "chapter": "9",
+    "figureCode": "Hình tr.112",
+    "caption": "Hình 7.39 Cấu trúc vi mạch bị rối loạn hoàn toàn với sự mất mao mạch và sự hình thành mạch máu rõ rệt trong bệnh lupus ban đỏ dạng đĩa (x200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_213.jpg",
+    "width": 476,
+    "height": 355,
+    "chapter": "9",
+    "figureCode": "Hình tr.112",
+    "caption": "Hình 7.40. Sự ngoằn ngoèo của mạch máu với sự tôn trọng một phần đối với mô hình lưới bình thường trong bệnh lupus ban đỏ bán cấp (x200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_214.jpg",
+    "width": 473,
+    "height": 364,
+    "chapter": "9",
+    "figureCode": "Hình tr.114",
+    "caption": "Hình 7.41 Hình ảnh nội soi mao mạch bằng video của da mặt bình thường (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_215.jpg",
+    "width": 472,
+    "height": 351,
+    "chapter": "9",
+    "figureCode": "Hình tr.114",
+    "caption": "Hình 7.42 Nền đỏ trong bệnh trứng cá đỏ giãn mạch (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_216.jpg",
+    "width": 472,
+    "height": 347,
+    "chapter": "9",
+    "figureCode": "Hình tr.114",
+    "caption": "Hình 7.43 Các đa giác lớn hơn với thành mạch dày lên trong bệnh trứng cá đỏ (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_217.jpg",
+    "width": 472,
+    "height": 361,
+    "chapter": "9",
+    "figureCode": "Hình tr.115",
+    "caption": "Hình 7.44 Sự hình thành mạch máu mới và mạng lưới đa giác trong bệnh trứng cá đỏ (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_218.jpg",
+    "width": 472,
+    "height": 366,
+    "chapter": "9",
+    "figureCode": "Hình tr.115",
+    "caption": "Hình 7.45 Các mạch máu giãn và mạch máu lớn hơn trong bệnh trứng cá đỏ (x200).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_219.jpg",
+    "width": 472,
+    "height": 353,
+    "chapter": "9",
+    "figureCode": "Hình tr.115",
+    "caption": "Hình 7.47 Độ ngoằn ngoèo của mạch máu trong bệnh viêm da tiết bã (x100).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_220.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "9",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình 7.48 Hình ảnh lâm sàng của một trường hợp điển hình bệnh u nhú lây nhiễm ở trẻ em.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_221.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "9",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình 7.50 cho thấy hình thái điển hình của bệnh u nhú da (molluscum). contagiosum (cấu trúc vô định hình màu trắng vàng ở trung tâm và vòng mạch ngoại vi) (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_222.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "9",
+    "figureCode": "Hình tr.118",
+    "caption": "Hình 7.52 Hình vẽ cho thấy cấu trúc trung tâm, đa cầu, màu trắng vàng, vô định hình được bao quanh bởi một vòng mạch ngoại vi với các hạt màu đỏ và các vùng ban đỏ (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_223.jpg",
+    "width": 972,
+    "height": 364,
+    "chapter": "9",
+    "figureCode": "Hình tr.118",
+    "caption": "Hình 7.53 Hình ảnh cho thấy hai nốt sần hình vòm, bóng, có lớp sáp, nằm trên mũi của một người đàn ông 76 tuổi, được chẩn đoán lâm sàng là ung thư biểu mô tế bào đáy. Tuy nhiên, hình ảnh soi da của cả hai tổn thương đều cho thấy mô hình đặc trưng của bệnh u nh",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_224.jpg",
+    "width": 477,
+    "height": 360,
+    "chapter": "9",
+    "figureCode": "Hình tr.119",
+    "caption": "Hình 7.54 Trường hợp không điển hình của bệnh u nhú lây nhiễm. Hình ảnh soi da cho thấy các nốt sần màu trắng vàng riêng lẻ, nằm ở ngoại vi (hình sao) và các mạch máu phân nhánh khắp tổn thương (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_225.jpg",
+    "width": 473,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.120",
+    "caption": "Hình 7.55 Hình ảnh soi da điển hình của tăng sản tuyến bã nhờn với các hạt cầu màu trắng vàng tập trung ở trung tâm tổn thương (“dấu hiệu cumulus”) cùng với vòng bao quanh các mạch máu. Chúng ta cũng có thể quan sát thấy các cấu trúc hình cầu màu nâu có dạng v",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_226.jpg",
+    "width": 472,
+    "height": 357,
+    "chapter": "9",
+    "figureCode": "Hình tr.120",
+    "caption": "Hình 7.56 Hình ảnh soi da đặc trưng của tăng sản tuyến bã nhờn (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_227.jpg",
+    "width": 472,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.120",
+    "caption": "Hình 7.57 Một hình ảnh soi da khác về tăng sản tuyến bã nhờn (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_228.jpg",
+    "width": 472,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.121",
+    "caption": "Hình 7.58 “Dấu hiệu kẹo Bonbon Toffee” là sự kết hợp của một vùng lõm trung tâm được bao quanh bởi các đám mây hình cầu. Chúng ta cũng có thể thấy một vòng mạch máu ngoại vi, đặc trưng của khối u này (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_229.jpg",
+    "width": 472,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.121",
+    "caption": "Hình 7.59 Một trường hợp tăng sản tuyến bã nhờn khác với “dấu hiệu kẹo Bonbon Toffee” (lõm trung tâm được bao quanh bởi các hạt màu trắng vàng tập trung) và vòng mạch máu ngoại vi (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_230.jpg",
+    "width": 472,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.121",
+    "caption": "Hình 7.60 Tăng sản tuyến bã nhờn lớn. Hình ảnh cho thấy các khối cầu màu trắng vàng tập trung và các nhóm mạch máu uốn cong, phân nhánh thưa thớt, nằm rải rác khắp vùng tổn thương (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_231.jpg",
+    "width": 472,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.121",
+    "caption": "Hình 7.61 Hình ảnh cho thấy mô hình soi da đặc trưng của chứng tăng sản tuyến bã nhờn ở dương vật (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_232.jpg",
+    "width": 477,
+    "height": 357,
+    "chapter": "9",
+    "figureCode": "Hình tr.123",
+    "caption": "Hình 7.62 Hình ảnh soi da đặc trưng của PPD (bệnh Schamberg). Mô hình gồm các chấm, hạt và mảng màu đỏ không đều, hình tròn đến hình bầu dục, với sắc tố lan tỏa, đồng nhất màu đỏ nâu hoặc đỏ đồng ở nền (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_233.jpg",
+    "width": 477,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.123",
+    "caption": "Hình 7.63 Một vùng đặc trưng khác ở cùng bệnh nhân, nơi chúng ta cũng có thể tìm thấy các cấu trúc mạch máu (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_234.jpg",
+    "width": 477,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.123",
+    "caption": "Hình 7.64 Giai đoạn tiến triển hơn của bệnh viêm da xuất huyết sắc tố (bệnh Schamberg) trong đó các mảng màu đỏ nâu chiếm ưu thế (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_235.jpg",
+    "width": 477,
+    "height": 357,
+    "chapter": "9",
+    "figureCode": "Hình tr.123",
+    "caption": "Hình 7.65 cho thấy sự hiện diện của các chấm, hạt và mảng màu đỏ không đều, hình tròn đến hình bầu dục, với sắc tố lan tỏa, đồng nhất màu đỏ nâu hoặc đỏ đồng trên nền trong một trường hợp bệnh da liễu dạng lichen có sắc tố, xuất huyết, của Gougerot và Blum. Tr",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_236.jpg",
+    "width": 477,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.124",
+    "caption": "Hình 7.66 cho thấy sự hiện diện của các chấm và hạt tròn đến hình bầu dục màu đỏ, cùng với các vảy, có màu nâu đỏ hoặc đỏ đồng. Sắc tố lan tỏa, đồng nhất trên nền da trong một trường hợp xuất huyết dạng chàm của Doucas và Kapetanakis (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_237.jpg",
+    "width": 477,
+    "height": 357,
+    "chapter": "9",
+    "figureCode": "Hình tr.124",
+    "caption": "Hình 7.67 Sự hiện diện của các chấm, hạt và mảng màu đỏ tròn đến hình bầu dục, với sắc tố màu nâu đỏ, phân tán, đồng nhất, thưa thớt trên nền trong một trường hợp bệnh Majocchi (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_238.jpg",
+    "width": 477,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.124",
+    "caption": "Hình 7.68 cho thấy mô hình soi da đặc trưng của PPD (lichen aureus) với các chấm, hạt và mảng màu đỏ không đều, hình tròn đến hình bầu dục, trên nền có sắc tố màu đỏ nâu hoặc đỏ đồng, lan tỏa và đồng nhất. Trong hình ảnh, chúng ta cũng có thể quan sát thấy một",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_239.jpg",
+    "width": 473,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.126",
+    "caption": "Hình 7.69 Hình ảnh soi da điển hình của bệnh dày sừng do ánh nắng với một “vệt trắng” ở ngoại vi phân định một vùng trung tâm màu đỏ trắng đồng nhất với các mạch máu và vảy dạng chấm (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_240.jpg",
+    "width": 472,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.126",
+    "caption": "Hình 7.70 cho thấy một vệt màu trắng nâu ở ngoại vi và một vùng trung tâm đồng nhất, màu trắng. Chúng ta cũng có thể quan sát thấy các cấu trúc mạch máu ngoại vi ở một số khu vực (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_241.jpg",
+    "width": 472,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.126",
+    "caption": "Hình 7.71 Hình vẽ cho thấy một vệt trắng ở ngoại vi và một vùng trung tâm màu trắng đồng nhất, với các mạch chấm nhỏ, các hạt màu đỏ và một mạng lưới sắc tố mỏng manh (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_242.jpg",
+    "width": 472,
+    "height": 357,
+    "chapter": "9",
+    "figureCode": "Hình tr.127",
+    "caption": "Hình 7.73 Hình vẽ cho thấy một vệt trắng ở ngoại vi với nhiều loại mạch máu khác nhau (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_243.jpg",
+    "width": 472,
+    "height": 356,
+    "chapter": "9",
+    "figureCode": "Hình tr.127",
+    "caption": "Hình 7.74 Hình minh họa cho thấy một vệt trắng ở ngoại vi với bề mặt có vảy ở trung tâm (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_244.jpg",
+    "width": 472,
+    "height": 357,
+    "chapter": "9",
+    "figureCode": "Hình tr.127",
+    "caption": "Hình 7.75 Trong trường hợp dày sừng do ánh nắng này, biểu mô ở trung tâm bị dày sừng và do đó chúng ta có thể quan sát thấy bề mặt sần sùi ở trung tâm tổn thương (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_245.jpg",
+    "width": 472,
+    "height": 721,
+    "chapter": "10",
+    "figureCode": "Hình tr.129",
+    "caption": "Hình 7.76 U mô bào lưới đơn độc. Soi da cho thấy các mạch máu phân nhánh và thẳng chủ yếu ở ngoại vi tổn thương trên nền màu vàng cam (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_246.jpg",
+    "width": 473,
+    "height": 355,
+    "chapter": "10",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình 7.77 U vàng mí mắt. Soi da chỉ thấy nền màu vàng (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_247.jpg",
+    "width": 473,
+    "height": 711,
+    "chapter": "10",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình 7.78 U vàng da lan tỏa, phẳng, bình thường về lipid. Khám soi da chỉ thấy các lắng đọng màu vàng nhạt (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_248.jpg",
+    "width": 472,
+    "height": 709,
+    "chapter": "10",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình 7.79 U hạt vàng ở trẻ vị thành niên. Hình ảnh soi da đặc trưng bởi nền màu vàng cam với các “đám mây” lắng đọng màu vàng nhạt hơn. Hơn nữa, có các mạch máu phân nhánh và thẳng chạy từ ngoại vi vào trung tâm tổn thương (X10).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_249.jpg",
+    "width": 973,
+    "height": 366,
+    "chapter": "10",
+    "figureCode": "Hình tr.132",
+    "caption": "Hình 8.1 Da khô ở cẳng chân, trước (A) và sau 14 ngày điều trị (B) bằng kem dưỡng ẩm có chứa bột yến mạch. Hình ảnh cho thấy sự cải thiện rõ rệt về kết cấu da, bao gồm tình trạng khô và bong tróc sau 2 tuần sử dụng kem dưỡng da bảo vệ có chứa bột yến mạch (100",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_250.jpg",
+    "width": 477,
+    "height": 475,
+    "chapter": "10",
+    "figureCode": "Hình tr.132",
+    "caption": "Hình minh họa trang 132 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_251.jpg",
+    "width": 477,
+    "height": 476,
+    "chapter": "10",
+    "figureCode": "Hình tr.132",
+    "caption": "Hình 8.2 (Tiếp theo)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_252.jpg",
+    "width": 477,
+    "height": 475,
+    "chapter": "10",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình minh họa trang 133 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_253.jpg",
+    "width": 477,
+    "height": 475,
+    "chapter": "10",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình minh họa trang 133 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_254.jpg",
+    "width": 477,
+    "height": 475,
+    "chapter": "10",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình minh họa trang 133 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_255.jpg",
+    "width": 477,
+    "height": 475,
+    "chapter": "10",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình 8.2 Soi da rất hữu ích khi nghiên cứu độ ẩm trên da màu: (A, D) ban đầu, (B, E) Ngày 1, và (C, F) Ngày 14, ở hai bệnh nhân (AC và DF). Hình ảnh cho thấy sự cải thiện rõ rệt về tình trạng da bị xám và bong vảy ở bệnh nhân da màu, cũng như sự cải thiện rõ r",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_256.jpg",
+    "width": 477,
+    "height": 407,
+    "chapter": "10",
+    "figureCode": "Hình tr.134",
+    "caption": "Hình minh họa trang 134 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_257.jpg",
+    "width": 477,
+    "height": 407,
+    "chapter": "10",
+    "figureCode": "Hình tr.134",
+    "caption": "Hình minh họa trang 134 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_258.jpg",
+    "width": 477,
+    "height": 407,
+    "chapter": "10",
+    "figureCode": "Hình tr.134",
+    "caption": "Hình minh họa trang 134 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_259.jpg",
+    "width": 477,
+    "height": 407,
+    "chapter": "10",
+    "figureCode": "Hình tr.134",
+    "caption": "Hình 8.3 Tình trạng da xám xịt (A, ban đầu) đã được cải thiện đáng kể sau khi điều trị bằng một phác đồ bao gồm thoa kem dưỡng ẩm chứa bột yến mạch hai lần mỗi ngày và tẩy tế bào chết chứa bột yến mạch hàng tuần cho một phụ nữ Mỹ gốc Phi (B, 1 ngày; C, 7 ngày;",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_260.jpg",
+    "width": 477,
+    "height": 477,
+    "chapter": "10",
+    "figureCode": "Hình tr.135",
+    "caption": "Hình minh họa trang 135 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_261.jpg",
+    "width": 472,
+    "height": 472,
+    "chapter": "10",
+    "figureCode": "Hình tr.135",
+    "caption": "Hình minh họa trang 135 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_262.jpg",
+    "width": 477,
+    "height": 477,
+    "chapter": "10",
+    "figureCode": "Hình tr.135",
+    "caption": "Hình 8.4 Ghi nhận sự thay đổi sắc tố sau viêm (PIH) theo thời gian bằng kính hiển vi da liễu: (A) ban đầu, (B) 4 tuần và (C) 8 tuần. Với sự chú ý tỉ mỉ đến từng chi tiết, các vết PIH trên cẳng chân của phụ nữ Mỹ gốc Phi được theo dõi theo thời gian, như ở bệnh",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_263.jpg",
+    "width": 473,
+    "height": 356,
+    "chapter": "10",
+    "figureCode": "Hình tr.136",
+    "caption": "Hình minh họa trang 136 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_264.jpg",
+    "width": 472,
+    "height": 355,
+    "chapter": "10",
+    "figureCode": "Hình tr.136",
+    "caption": "Hình minh họa trang 136 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_265.jpg",
+    "width": 472,
+    "height": 355,
+    "chapter": "10",
+    "figureCode": "Hình tr.136",
+    "caption": "Hình minh họa trang 136 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_266.jpg",
+    "width": 473,
+    "height": 357,
+    "chapter": "10",
+    "figureCode": "Hình tr.136",
+    "caption": "Hình 8.5 Soi da vùng mụn trứng cá trên mặt của nam giới người Mỹ gốc Phi mắc chứng viêm nang lông giả (PFB). Phương pháp soi da được sử dụng để minh họa (A) (20X) da bình thường và các ví dụ khác nhau về phổ triệu chứng của PFB, bao gồm (B) (20X) vùng má với t",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  },
+  {
+    "file": "img_267.jpg",
+    "width": 374,
+    "height": 942,
+    "chapter": "10",
+    "figureCode": "Hình tr.146",
+    "caption": "Hình minh họa trang 146 — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Lâm sàng: Ngoài Tổn thương Sắc tố (Micali & Lacarrubba)."
+  }
+]

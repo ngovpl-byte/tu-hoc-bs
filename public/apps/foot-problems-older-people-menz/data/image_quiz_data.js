@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "3",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.3",
     "clinicalStem": "Bệnh nhân cao tuổi có da gan chân khô ráp, bong vảy nhẹ đến nứt nẻ sâu.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "3",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.3",
     "clinicalStem": "Ảnh chuẩn hóa gồm 4 bàn chân có mức độ biến dạng khớp bàn–ngón I tăng dần.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "4",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_009.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.4",
     "clinicalStem": "Bệnh nhân nữ 72 tuổi đau tức lan tỏa vùng gan bàn chân dưới các chỏm xương bàn khi đứng lâu.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "4",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_010.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.4",
     "clinicalStem": "Bệnh nhân cao tuổi mang giày mũi thấp, than đau chói trên lưng ngón chân tư và đỉnh ngón ba.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "4",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_011.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.4",
     "clinicalStem": "Bệnh nhân than đau buốt ở kẽ ngón chân khi mang giày kín, đặc biệt tăng khi ép ngang bàn chân.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_012.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.4",
     "clinicalStem": "Bệnh nhân 78 tuổi có vùng da gót chân dày vàng, khô cứng và nứt nẻ đau khi bước đi.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_013.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.4",
     "clinicalStem": "Bệnh nhân có dày sừng gan chân kèm đau nhói tại điểm chịu lực đang được bác sĩ chăm sóc bàn chân xử trí.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "5",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_022.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.5",
     "clinicalStem": "Bệnh nhân 80 tuổi than ngứa nhiều vùng cẳng chân vào mùa lạnh, hay tắm nước nóng.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "5",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_023.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.5",
     "clinicalStem": "Bệnh nhân có tiền sử phù hai chân cuối ngày, xuất hiện mảng da đỏ nâu ngứa quanh vùng mắt cá chân trong.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "5",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_024.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.5",
     "clinicalStem": "Bệnh nhân có các mảng đỏ ranh giới rõ phủ vảy trắng dày ở mặt trước cẳng chân và mu bàn chân.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "5",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_025.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.5",
     "clinicalStem": "Bệnh nhân cao tuổi nhập viện vì bàn chân sưng tấy, nóng đỏ lan nhanh và đau nhức dữ dội sau một vết nứt gan chân.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "5",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_026.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.5",
     "clinicalStem": "Bệnh nhân mang giày kín thường xuyên, than bàn chân có mùi hôi nặng và da gan chân sần sùi.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "5",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_027.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.5",
     "clinicalStem": "Bệnh nhân ngứa rát kéo dài vùng kẽ ngón và mặt gan chân kèm bong vảy da dai dẳng.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "5",
-    "imageFile": "img_023.jpg",
+    "imageFile": "img_028.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.5",
     "clinicalStem": "Bệnh nhân 76 tuổi có một cấu trúc sừng cứng nhô cao hình nón ở lòng bàn chân, không đau nhiều.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "5",
-    "imageFile": "img_031.jpg",
+    "imageFile": "img_029.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.5",
     "clinicalStem": "Bệnh nhân lớn tuổi có một mảng sắc tố thay đổi kích thước và màu sắc bất thường ở vùng chi dưới.",
@@ -302,7 +302,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_16",
     "chapter": "6",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_053.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.6",
     "clinicalStem": "Tập hợp các hình ảnh cho thấy biến màu vàng đục, dày mủn từ bờ tự do, đầu gần hoặc trắng trên bề mặt móng.",
@@ -322,7 +322,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_17",
     "chapter": "6",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_054.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.6",
     "clinicalStem": "Bệnh nhân đau nhói bờ móng ngón chân cái, vùng da bên cạnh sưng đỏ và dễ chảy máu khi chạm.",
@@ -342,7 +342,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_18",
     "chapter": "6",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_055.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.6",
     "clinicalStem": "Bệnh nhân 84 tuổi gặp khó khăn khi tự cắt móng vì bản móng ngày càng dày và xoắn lệch sang một bên.",
@@ -362,7 +362,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_19",
     "chapter": "6",
-    "imageFile": "img_038.jpg",
+    "imageFile": "img_056.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.6",
     "clinicalStem": "Bệnh nhân có khối cứng nâng đội bản móng ngón chân cái gây đau nhiều khi mang giày.",
@@ -382,7 +382,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_20",
     "chapter": "6",
-    "imageFile": "img_041.jpg",
+    "imageFile": "img_057.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.6",
     "clinicalStem": "Bệnh nhân có nhiều móng chân đổi màu, tách nhẹ bờ móng và dày sừng dưới móng kèm tổn thương mảng vảy trên da.",
@@ -402,7 +402,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_21",
     "chapter": "7",
-    "imageFile": "img_042.jpg",
+    "imageFile": "img_062.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.7",
     "clinicalStem": "Bệnh nhân nam 75 tuổi hút thuốc lá lâu năm, đau bắp chân khi đi bộ 100 m và chân thường lạnh.",
@@ -422,7 +422,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_22",
     "chapter": "7",
-    "imageFile": "img_043.jpg",
+    "imageFile": "img_063.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.7",
     "clinicalStem": "Bệnh nhân có vết loét nhỏ nhưng đau dữ dội ở đầu ngón chân thứ ba, đặc biệt tăng khi kê cao chân lúc ngủ.",
@@ -442,7 +442,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_23",
     "chapter": "7",
-    "imageFile": "img_044.jpg",
+    "imageFile": "img_064.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.7",
     "clinicalStem": "Bệnh nhân cao tuổi nhập viện với đầu ngón chân đổi màu đen khô hoàn toàn, ranh giới rõ.",
@@ -462,7 +462,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_24",
     "chapter": "7",
-    "imageFile": "img_047.jpg",
+    "imageFile": "img_065.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.7",
     "clinicalStem": "Bệnh nhân nữ có chân sưng nhẹ, da vùng cổ chân trong sẫm màu xơ cứng kèm vết loét nông tái phát nhiều lần.",
@@ -482,7 +482,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_25",
     "chapter": "7",
-    "imageFile": "img_049.jpg",
+    "imageFile": "img_066.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.7",
     "clinicalStem": "Bệnh nhân đái tháo đường 20 năm, mất cảm giác bảo vệ hai chân, có vết loét sâu không đau dưới đầu xương bàn chân I.",
@@ -502,7 +502,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_26",
     "chapter": "8",
-    "imageFile": "img_052.jpg",
+    "imageFile": "img_084.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.8",
     "clinicalStem": "Bệnh nhân nữ 76 tuổi gặp khó khăn chọn giày và mất thăng bằng nhẹ khi đi lại.",
@@ -522,7 +522,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_27",
     "chapter": "8",
-    "imageFile": "img_055.jpg",
+    "imageFile": "img_085.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.8",
     "clinicalStem": "Bệnh nhân nam 68 tuổi đau nhói mặt lưng khớp ngón chân cái khi đẩy bước đi lên dốc.",
@@ -542,7 +542,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_28",
     "chapter": "8",
-    "imageFile": "img_057.jpg",
+    "imageFile": "img_086.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.8",
     "clinicalStem": "Tổ hợp ảnh minh họa sự gập bất thường tại các khớp liên đốt gần và xa của các ngón chân nhỏ.",
@@ -562,7 +562,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_29",
     "chapter": "10",
-    "imageFile": "img_063.jpg",
+    "imageFile": "img_098.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.10",
     "clinicalStem": "Bệnh nhân đau và sưng đỏ ở mặt sau trên xương gót, tăng đau nhiều khi mang giày có phần gót cứng.",
@@ -582,7 +582,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_30",
     "chapter": "12",
-    "imageFile": "img_070.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "",
     "pageRef": "Ch.12",
     "clinicalStem": "Hình ảnh ghi nhận các đôi giày dép thực tế mà bệnh nhân cao tuổi thường mang hàng ngày.",

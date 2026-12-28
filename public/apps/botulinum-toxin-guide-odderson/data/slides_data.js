@@ -27,7 +27,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ xóc mạnh lọ thuốc đã pha và luôn tránh tiêm dặm liên tục trong vòng vài tuần.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Ống tiêm pha loãng tiêu chuẩn 50 U/ống (5 U/0,1 mL)",
     "speakerNotes": "Nhấn mạnh nguyên tắc pha thuốc và phòng kháng thể."
   },
@@ -118,7 +118,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tiêm vùng dưới cằm và tuyến dưới hàm đòi hỏi liều thận trọng để phòng ngừa biến chứng khó nuốt.",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_030.jpg",
     "imageCaption": "Giải phẫu nhóm cơ nhai: cơ cắn, cơ thái dương và cơ chân bướm",
     "speakerNotes": "Phân biệt cơ mục tiêu của hai thể loạn trương lực hàm."
   },
@@ -214,7 +214,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Với chuột rút người viết (writer's cramp), luôn dùng EMG liều thấp để giữ nguyên sức cầm bút của các ngón lành.",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_056.jpg",
     "imageCaption": "Giải phẫu cơ gấp ngón cái dài, cơ khép và các cơ nội tại bàn tay",
     "speakerNotes": "Hướng dẫn tiêm co cứng cổ tay và bàn tay."
   },
@@ -306,7 +306,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong hội chứng cơ hình lê, sử dụng EMG hoặc siêu âm giúp đặt kim đúng bụng cơ mà không chạm dây thần kinh tọa.",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_083.jpg",
     "imageCaption": "Các điểm tiêm thường dùng trong đau cơ màng vùng cổ – vai – lưng",
     "speakerNotes": "Ứng dụng BoNT trong hội chứng đau mạn tính."
   },

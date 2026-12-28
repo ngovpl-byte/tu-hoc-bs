@@ -1,272 +1,1100 @@
 [
   {
-    "file": "img_003.jpg",
-    "width": 471,
-    "height": 501,
+    "file": "img_001.jpg",
+    "width": 695,
+    "height": 406,
     "chapter": "1",
-    "figureCode": "Hình tr.29",
-    "caption": "Epidermis | Dermis | Mạch máu",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "figureCode": "Hình tr.2",
+    "caption": "Hình minh họa trang 2 — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_002.jpg",
+    "width": 901,
+    "height": 406,
+    "chapter": "1",
+    "figureCode": "Hình tr.22",
+    "caption": "Hình 1.1 Phổ điện từ. Phổ điện từ là tập hợp các bước sóng mà photon di chuyển trong không gian. (Trích từ Sakamoto FH, Avram MM, Anderson RR. Laser và các công nghệ dựa trên năng lượng khác—nguyên lý và tương tác với da. Trong: Bolognia JL, Schaffer JV, Cerro",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_003.jpg",
+    "width": 368,
+    "height": 138,
+    "chapter": "1",
+    "figureCode": "Hình tr.23",
+    "caption": "Hình 1.2 Cấu tạo của một bộ cộng hưởng quang học. Nguồn năng lượng (hệ thống bơm) kích thích môi trường laser phát ra photon. Các gương ở hai đầu khoang cộng hưởng phản xạ các photon đang di chuyển cho đến khi chúng thẳng hàng với bộ lọc của bề mặt phản xạ một",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
     "file": "img_004.jpg",
-    "width": 757,
-    "height": 476,
+    "width": 180,
+    "height": 180,
     "chapter": "1",
-    "figureCode": "Hình tr.36",
-    "caption": "A B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "figureCode": "Hình tr.23",
+    "caption": "Hình 1.3 Các đặc tính của ánh sáng laser. (A) Một bóng đèn thông thường phát ra ánh sáng bao gồm nhiều bước sóng, di chuyển theo các pha khác nhau của thời gian và không gian, và chuyển động theo nhiều hướng. (B) Tia laser phát ra ánh sáng đơn sắc, kết hợp và ",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_005.jpg",
+    "width": 881,
+    "height": 468,
+    "chapter": "1",
+    "figureCode": "Hình tr.25",
+    "caption": "Hình minh họa trang 25 — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
     "file": "img_006.jpg",
+    "width": 897,
+    "height": 462,
+    "chapter": "1",
+    "figureCode": "Hình tr.28",
+    "caption": "Hình minh họa trang 28 — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_007.jpg",
+    "width": 471,
+    "height": 501,
+    "chapter": "2",
+    "figureCode": "Hình tr.29",
+    "caption": "Hình 1.7. Phun chất làm lạnh tự động. Hệ thống phun chất làm lạnh tự động thường được sử dụng với laser nhuộm xung (PDL) để ngăn ngừa tổn thương biểu bì. (Trích từ Chun Yin Chan J và Hin Lee Chan H. Điều trị bằng laser và ánh sáng đối với các tổn thương mạch m",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_008.jpg",
+    "width": 931,
+    "height": 505,
+    "chapter": "2",
+    "figureCode": "Hình tr.33",
+    "caption": "Hình 2.2 (A, B) Vết bớt màu rượu vang phì đại chưa được điều trị.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_009.jpg",
+    "width": 620,
+    "height": 457,
+    "chapter": "2",
+    "figureCode": "Hình tr.35",
+    "caption": "Hình 2.3 Vết bớt màu rượu vang: (A) trước và (B) sau khi điều trị bằng PDL.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_010.jpg",
+    "width": 757,
+    "height": 476,
+    "chapter": "2",
+    "figureCode": "Hình tr.36",
+    "caption": "Hình 2.4 Vết bớt màu tím sẫm, phì đại dạng rượu vang: (A) trước và (B) sau khi điều trị bằng laser alexandrite. Lưu ý sự cải thiện về màu sắc và độ dày. (Ảnh do Tiến sĩ R. Rox Anderson cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_011.jpg",
+    "width": 507,
+    "height": 969,
+    "chapter": "2",
+    "figureCode": "Hình tr.38",
+    "caption": "Hình 2.5 U mạch máu thoái hóa cho thấy sự tiến triển trước (A,B) và sau nhiều lần điều trị bằng laser nhuộm xung (C,D).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_012.jpg",
+    "width": 896,
+    "height": 565,
+    "chapter": "2",
+    "figureCode": "Hình tr.39",
+    "caption": "Hình 2.6 U mạch máu thoái hóa trước (A) và sau (B) hai lần điều trị bằng laser riêng biệt: laser nhuộm xung để cải thiện tình trạng đỏ da và giãn mao mạch, và laser CO2 phân đoạn để cải thiện cấu trúc và giảm mô mỡ xơ.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_013.jpg",
+    "width": 881,
+    "height": 224,
+    "chapter": "2",
+    "figureCode": "Hình tr.40",
+    "caption": "Hình 2.7 Dị dạng tĩnh mạch: (A) trước và (B) sau khi điều trị bằng laser diode. Kích thước giảm đáng kể và màu sắc được cải thiện. Bệnh nhân đang được điều trị tiếp tục. (Ảnh do Tiến sĩ R. Rox Anderson cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_014.jpg",
+    "width": 884,
+    "height": 550,
+    "chapter": "2",
+    "figureCode": "Hình tr.41",
+    "caption": "Hình 2.8 Bệnh trứng cá đỏ: (A) trước và (B) sau bốn lần điều trị bằng PDL.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_015.jpg",
+    "width": 883,
+    "height": 414,
+    "chapter": "2",
+    "figureCode": "Hình tr.42",
+    "caption": "Hình 2.9 U mạch máu hình quả anh đào: (A) trước và (B) ngay sau khi điều trị bằng PDL với dấu hiệu xuất huyết dưới da dự kiến.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_016.jpg",
     "width": 758,
     "height": 867,
     "chapter": "2",
     "figureCode": "Hình tr.53",
-    "caption": "A | B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 3.1 Các đốm tàn nhang do ánh nắng mặt trời trên mu bàn tay (A) đã được cải thiện đáng kể sau hai lần điều trị bằng thiết bị xung Q 532nm (B).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_007.jpg",
+    "file": "img_017.jpg",
+    "width": 785,
+    "height": 508,
+    "chapter": "2",
+    "figureCode": "Hình tr.54",
+    "caption": "Hình 3.2. Các đốm nâu do ánh nắng mặt trời và tổn thương do ánh sáng trên khuôn mặt được quan sát ở thời điểm ban đầu (A) và 1 tháng sau bốn lần điều trị bằng thiết bị xung picosecond 755nm (B).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_018.jpg",
+    "width": 922,
+    "height": 309,
+    "chapter": "2",
+    "figureCode": "Hình tr.55",
+    "caption": "Hình 3.3 Nhiều đốm tàn nhang nhỏ ở niêm mạc môi đỏ do hội chứng Peutz-Jeghers gây ra (A) trước phẫu thuật và (B) 6 tuần sau ba lần điều trị bằng laser ruby xung ngắn, cho thấy hiệu quả làm mờ tuyệt vời mà không để lại sẹo.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_019.jpg",
     "width": 757,
     "height": 518,
     "chapter": "2",
     "figureCode": "Hình tr.58",
-    "caption": "A B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 3.4. Tình trạng nám da hai bên má được quan sát ở thời điểm ban đầu (A) và 6 tháng sau một lần điều trị bằng laser picosecond 755nm kết hợp với axit tranexamic đường uống (B).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_010.jpg",
+    "file": "img_020.jpg",
+    "width": 766,
+    "height": 340,
+    "chapter": "2",
+    "figureCode": "Hình tr.60",
+    "caption": "Hình 3.5. U nevus Ota được quan sát trước phẫu thuật (A) và sau hai lần điều trị bằng laser alexandrite 755nm xung ngắn, cho thấy sự cải thiện đáng kể (B).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_021.jpg",
+    "width": 764,
+    "height": 237,
+    "chapter": "2",
+    "figureCode": "Hình tr.62",
+    "caption": "Hình 3.6. Sắc tố Minocycline (A) được điều trị thành công bằng một lần điều trị sử dụng thiết bị alexandrite 755nm xung ngắn (B).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_022.jpg",
+    "width": 759,
+    "height": 204,
+    "chapter": "2",
+    "figureCode": "Hình tr.62",
+    "caption": "Hình 3.7 Hình xăm màu đen (A) được xử lý bằng thiết bị xung picosecond 755nm cho thấy độ trong suốt tuyệt vời mà không bị rối loạn sắc tố hoặc để lại sẹo (B).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_023.jpg",
+    "width": 468,
+    "height": 351,
+    "chapter": "2",
+    "figureCode": "Hình tr.63",
+    "caption": "Hình 3.9 Hình xăm nhiều màu cho thấy dị ứng với mực vàng. Vùng da này đã được điều trị thành công bằng corticosteroid bôi ngoài da loại I, nhờ đó tránh được việc phải xóa hình xăm bằng laser.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_024.jpg",
+    "width": 763,
+    "height": 238,
+    "chapter": "2",
+    "figureCode": "Hình tr.64",
+    "caption": "Hình 3.10 Hình xăm nhiều màu được nhìn thấy trước phẫu thuật (A) và sau ba lần điều trị bằng thiết bị xung Q 532nm, 755nm và 1064nm (B), cho thấy sự loại bỏ gần như hoàn toàn mà không để lại sẹo.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_025.jpg",
+    "width": 633,
+    "height": 331,
+    "chapter": "2",
+    "figureCode": "Hình tr.65",
+    "caption": "Hình 3.11 Điều trị hình xăm bằng laser sử dụng miếng đệm gel perfluorodecalin, cho phép thực hiện các lần điều trị tiếp theo ngay lập tức đồng thời.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_026.jpg",
+    "width": 411,
+    "height": 788,
+    "chapter": "2",
+    "figureCode": "Hình tr.75",
+    "caption": "Hình 4.1 Cấu trúc giải phẫu nang tóc. (Trích từ Tsao SS, Hruza GJ. Triệt lông bằng laser. Trong: Robinson JK, Hanke CW, Sengelmann RD, Siegel DM, eds. Phẫu thuật da liễu. Philadelphia, PA: Elsevier Mosby; 2005:575–588.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_027.jpg",
     "width": 938,
     "height": 731,
     "chapter": "2",
     "figureCode": "Hình tr.76",
-    "caption": "C D | Gây ra trạng thái giống như giai đoạn catagen trong các nang tóc có sắc tố. Triệt lông tạm thời bằng laser dễ thực hiện hơn nhiều so v",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 4.2 Triệt lông bằng laser (LHR) an toàn và hiệu quả. (A) Vùng da môi trên của một phụ nữ nhiều lông. (B) Hình ảnh của cùng đối tượng sau chỉ ba lần điều trị bằng laser alexandrite xung dài 755 nm với kích thước điểm 12 mm, 16 J/ cm2. , Thời lượng xung 3 m",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_012.jpg",
+    "file": "img_028.jpg",
+    "width": 757,
+    "height": 231,
+    "chapter": "3",
+    "figureCode": "Hình tr.82",
+    "caption": "Hình 4.3 Hiệu quả LHR có thể đạt được đối với tóc sẫm màu, có sắc tố nhưng không hiệu quả đối với tóc trắng: (A) trước và (B) sau khi điều trị.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_029.jpg",
+    "width": 470,
+    "height": 315,
+    "chapter": "3",
+    "figureCode": "Hình tr.84",
+    "caption": "Hình 4.4. Sự hình thành ban đỏ và phù nề quanh nang lông ngay sau khi điều trị bằng laser.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_030.jpg",
+    "width": 221,
+    "height": 361,
+    "chapter": "3",
+    "figureCode": "Hình tr.85",
+    "caption": "Hình 4.5. Làm mát tiếp xúc không đầy đủ dẫn đến giảm sắc tố sau viêm ở bệnh nhân có loại da V. (Ảnh do Nathan Uebelhoer cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_031.jpg",
+    "width": 469,
+    "height": 315,
+    "chapter": "3",
+    "figureCode": "Hình tr.87",
+    "caption": "Hình 4.6. Tổn thương biểu bì với hiện tượng đóng vảy cục bộ do cường độ laser quá cao.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_032.jpg",
+    "width": 628,
+    "height": 437,
+    "chapter": "3",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình 4.7 Ví dụ về tình trạng tăng sắc tố da (A) và giảm sắc tố da vĩnh viễn (B) do triệt lông bằng laser (LHR).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_033.jpg",
     "width": 461,
     "height": 348,
     "chapter": "3",
     "figureCode": "Hình tr.88",
-    "caption": "A B | Hình 4.7 Ví dụ về tình trạng tăng sắc tố da (A) và giảm sắc tố da vĩnh viễn (B) do triệt lông bằng laser (LHR).",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 4.8. Điều trị vùng da vừa được rám nắng dẫn đến sự phát triển của tình trạng giảm sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_013.jpg",
+    "file": "img_034.jpg",
+    "width": 314,
+    "height": 521,
+    "chapter": "3",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình 4.9 Các vùng da chưa được điều trị do thiếu sự chồng lấp thích hợp.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_035.jpg",
+    "width": 922,
+    "height": 503,
+    "chapter": "3",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình 4.10 Chứng rậm lông nghịch lý. Sự chuyển đổi từ lông tơ mịn (A) sang lông cứng màu sẫm (B) sau một lần điều trị triệt lông bằng laser (LHR).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_036.jpg",
     "width": 757,
     "height": 504,
     "chapter": "3",
     "figureCode": "Hình tr.94",
-    "caption": "Hiện có nhiều thiết bị triệt lông bằng tia cực tím (IPL) được bán trên thị trường. Phần này sẽ cung cấp tổng quan về một số thành phần phổ b",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 5.1 Trước và sau một lần điều trị bằng BBL HERO cho tình trạng lão hóa da vùng ngực do ánh nắng.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_015.jpg",
+    "file": "img_037.jpg",
+    "width": 632,
+    "height": 291,
+    "chapter": "3",
+    "figureCode": "Hình tr.98",
+    "caption": "Hình 5.2 Kết quả không đồng đều sau điều trị bằng ánh sáng xung cường độ cao (IPL) cho thấy các vệt sọc vằn và ranh giới rõ nét giữa vùng được điều trị và vùng không được điều trị. Lưu ý làn da rám nắng của bệnh nhân.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_038.jpg",
+    "width": 757,
+    "height": 252,
+    "chapter": "3",
+    "figureCode": "Hình tr.100",
+    "caption": "Hình 5.4. Tình trạng bệnh rosacea được cải thiện sau điều trị bằng ánh sáng xung cường độ cao. (Hình ảnh được xuất bản với sự cho phép của Cynosure.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_039.jpg",
+    "width": 758,
+    "height": 204,
+    "chapter": "3",
+    "figureCode": "Hình tr.101",
+    "caption": "Hình 5.5. Giảm lượng lông sau khi điều trị bằng ánh sáng xung cường độ cao. (Hình ảnh được xuất bản với sự cho phép của Cynosure.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_040.jpg",
+    "width": 853,
+    "height": 248,
+    "chapter": "3",
+    "figureCode": "Hình tr.106",
+    "caption": "Hình 6.1 Sơ đồ thể hiện sự khác biệt giữa phương pháp tái tạo bề mặt da truyền thống bằng laser xâm lấn, laser phân đoạn không xâm lấn và laser phân đoạn xâm lấn. Với công nghệ laser phân đoạn, các vùng điều trị vi nhiệt được tạo ra với các đảo mô không bị ảnh",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_041.jpg",
+    "width": 634,
+    "height": 470,
+    "chapter": "4",
+    "figureCode": "Hình tr.109",
+    "caption": "Hình 6.2. Sự cải thiện các nếp nhăn vừa phải sau 1 tháng điều trị bằng hai liệu trình Fraxel 1927nm. (Ảnh lịch sự của Solta Medical.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_042.jpg",
+    "width": 634,
+    "height": 469,
+    "chapter": "4",
+    "figureCode": "Hình tr.110",
+    "caption": "Hình 6.3. Sự cải thiện các nếp nhăn và tình trạng rối loạn sắc tố sau 1 tháng điều trị với ba lần chăm sóc bằng Fraxel re:store. (Ảnh do Solta Medical cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_043.jpg",
     "width": 634,
     "height": 356,
-    "chapter": "3",
+    "chapter": "4",
     "figureCode": "Hình tr.110",
-    "caption": "A B | Hình 6.3. Sự cải thiện các nếp nhăn và tình trạng rối loạn sắc tố sau 1 tháng điều trị với ba lần chăm sóc bằng Fraxel re:store. (Ảnh ",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 6.4. Sự cải thiện các nếp nhăn và tình trạng rối loạn sắc tố da tay sau 1 tháng điều trị bằng hai lần Fraxel re:store. (Ảnh do Solta Medical cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_016.jpg",
+    "file": "img_044.jpg",
+    "width": 634,
+    "height": 468,
+    "chapter": "4",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình 6.5. Cải thiện đáng kể về kết cấu và sẹo mụn dạng lượn sóng sau 2 tháng điều trị bốn lần bằng Fraxel 1550 nm.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_045.jpg",
+    "width": 634,
+    "height": 463,
+    "chapter": "4",
+    "figureCode": "Hình tr.112",
+    "caption": "Hình 6.6. Một tháng sau năm lần điều trị bằng Fraxel 1550 nm cho thấy sự cải thiện đáng kể về sẹo mụn ở bệnh nhân có làn da sẫm màu. (Ảnh do Solta Medical cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_046.jpg",
     "width": 941,
     "height": 315,
-    "chapter": "3",
+    "chapter": "4",
     "figureCode": "Hình tr.113",
-    "caption": "A B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 6.7. Sự cải thiện của sẹo giảm sắc tố sau 1 tháng điều trị với ba lần xử lý bằng Fraxel 1927 nm.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_017.jpg",
+    "file": "img_047.jpg",
+    "width": 708,
+    "height": 502,
+    "chapter": "4",
+    "figureCode": "Hình tr.113",
+    "caption": "Hình 6.8. Sự cải thiện tình trạng giảm sắc tố da do triệt lông bằng laser sau bốn lần điều trị bằng Fraxel 1927-nm NAFR kết hợp với bimatoprost bôi tại chỗ.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_048.jpg",
+    "width": 634,
+    "height": 456,
+    "chapter": "4",
+    "figureCode": "Hình tr.120",
+    "caption": "Hình 6.9 Trước khi điều trị (A) và ngay sau khi thực hiện phương pháp tái tạo bề mặt da bằng laser phân đoạn không xâm lấn (B) cho thấy tình trạng đỏ da.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_049.jpg",
     "width": 936,
     "height": 656,
     "chapter": "4",
     "figureCode": "Hình tr.126",
-    "caption": "A B | Epidermal thickening | Increased dermal density",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 7.1 Da người (A) trước và (B) 4 tháng sau điều trị bằng Thermage, cho thấy sự dày lên của lớp biểu bì và tăng mật độ mô hạ bì. (Ảnh do Solta cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_018.jpg",
+    "file": "img_050.jpg",
+    "width": 936,
+    "height": 610,
+    "chapter": "4",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình 7.2 Nâng cung mày sau điều trị Thermage: (A) trước điều trị và (B) 4 tuần sau điều trị, với độ nâng trung bình là 3,42mm (cung mày phải) và 3,41mm (cung mày trái). (Ảnh do Solta cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_051.jpg",
+    "width": 926,
+    "height": 445,
+    "chapter": "4",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình 7.3 Trẻ hóa vùng quanh mắt sau điều trị Thermage: (A) trước điều trị, (B) 2 tháng sau điều trị và (C) 4 tháng sau điều trị. (Ảnh do Solta cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_052.jpg",
     "width": 948,
     "height": 437,
     "chapter": "4",
     "figureCode": "Hình tr.131",
-    "caption": "A B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 7.4 Trẻ hóa vùng quanh mắt sau điều trị Thermage: (A) trước điều trị và (B) 4 tháng sau điều trị. (Ảnh do Trung tâm Thẩm mỹ Y tế Solta cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_019.jpg",
+    "file": "img_053.jpg",
+    "width": 942,
+    "height": 410,
+    "chapter": "4",
+    "figureCode": "Hình tr.131",
+    "caption": "Hình 7.5. Làm săn chắc da vùng mặt dưới sau điều trị Thermage: (A) trước điều trị và (B) 3 tháng sau điều trị. (Ảnh do Tiến sĩ Ivan Rosales cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_054.jpg",
+    "width": 468,
+    "height": 708,
+    "chapter": "4",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình 7.6. Trước và sau khi điều trị bằng sóng tần số vô tuyến lưỡng cực qua kim tiêm Profound.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_055.jpg",
     "width": 468,
     "height": 883,
     "chapter": "4",
     "figureCode": "Hình tr.134",
-    "caption": "A | B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 7.7. Trước và sau khi điều trị bằng sóng tần số vô tuyến lưỡng cực qua kim tiêm Profound.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_021.jpg",
+    "file": "img_056.jpg",
+    "width": 468,
+    "height": 833,
+    "chapter": "4",
+    "figureCode": "Hình tr.134",
+    "caption": "Hình 7.8. Trước và sau khi điều trị bằng sóng tần số vô tuyến lưỡng cực qua kim tiêm Profound.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_057.jpg",
+    "width": 965,
+    "height": 314,
+    "chapter": "4",
+    "figureCode": "Hình tr.138",
+    "caption": "Hình 7.10 Làm săn chắc da vùng cổ và đường viền hàm: (A) trước và (B) ngay sau một lần điều trị bằng phương pháp Accent. (Ảnh do Tiến sĩ Alexiades cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_058.jpg",
+    "width": 939,
+    "height": 457,
+    "chapter": "4",
+    "figureCode": "Hình tr.141",
+    "caption": "Hình 7.11 Trẻ hóa vùng quanh mắt: (A) trước và (B) 3 tháng sau bốn lần điều trị bằng máy Accent. (Ảnh do Tiến sĩ Alexiades cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_059.jpg",
+    "width": 468,
+    "height": 330,
+    "chapter": "4",
+    "figureCode": "Hình tr.142",
+    "caption": "Hình 7.12. Điều trị cellulite ở chân phải sau năm lần điều trị bằng máy Accent; chân trái được dùng làm đối chứng không điều trị. (Ảnh do Tiến sĩ Alexiades cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_060.jpg",
     "width": 936,
     "height": 320,
     "chapter": "4",
     "figureCode": "Hình tr.142",
-    "caption": "Sau vài tháng, sự cải thiện được ghi nhận ở 93% bệnh nhân được các chuyên gia đánh giá mù xác định, và 85% bệnh nhân hài lòng với kết quả. K",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 7.13 Trẻ hóa vùng quanh mắt và nâng cung mày sau điều trị Ultherapy: (A) trước điều trị và (B) sau điều trị một độ sâu duy nhất bằng đầu dò 3,0 mm hoặc 4,5 mm, tùy thuộc vào vùng quanh mắt. (Ảnh do Tiến sĩ Jeffrey Dover cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_022.jpg",
+    "file": "img_061.jpg",
+    "width": 926,
+    "height": 443,
+    "chapter": "4",
+    "figureCode": "Hình tr.143",
+    "caption": "Hình 7.14. Làm săn chắc da vùng mặt dưới sau điều trị Ultherapy: (A) trước điều trị và (B) sau điều trị hai độ sâu ở 3,0 mm và 4,5 mm. (Ảnh do Ulthera Inc. cung cấp)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_062.jpg",
+    "width": 936,
+    "height": 470,
+    "chapter": "4",
+    "figureCode": "Hình tr.143",
+    "caption": "Hình minh họa trang 143 — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_063.jpg",
     "width": 895,
     "height": 470,
     "chapter": "5",
     "figureCode": "Hình tr.152",
-    "caption": "ÁNH SÁNG XANH 5-AMINOLEVULINIC ỨNG DỤNG TRONG ĐIỀU TRỊ DẠNG DA DO ÁNH SÁNG | Bài viết này trình bày các biến thể phác đồ điều trị ALA PDT ng",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 8.1. Tổn thương tiền ung thư da do ánh nắng mặt trời được điều trị bằng liệu pháp quang động (PDT) sử dụng axit 5-aminolevulinic (ALA). Bệnh nhân trước (A) và sau (B) một buổi điều trị PDT với Levulan và BLU-U. (Macrene Alexiades.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_024.jpg",
+    "file": "img_064.jpg",
+    "width": 854,
+    "height": 412,
+    "chapter": "5",
+    "figureCode": "Hình tr.154",
+    "caption": "Hình 8.2 Mụn trứng cá và sẹo mụn được điều trị bằng liệu pháp quang động (PDT) sử dụng axit 5-aminolevulinic (kết hợp với ALA). Bệnh nhân trước (A) và sau (B) điều trị bằng ALA và PDL xung dài ở mức 7J/cm2. , 10 mili giây, 10 mm, thời gian đông lạnh 30 mili gi",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_065.jpg",
+    "width": 469,
+    "height": 197,
+    "chapter": "5",
+    "figureCode": "Hình tr.159",
+    "caption": "Hình minh họa trang 159 — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_066.jpg",
+    "width": 469,
+    "height": 195,
+    "chapter": "5",
+    "figureCode": "Hình tr.159",
+    "caption": "Hình minh họa trang 159 — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_067.jpg",
+    "width": 472,
+    "height": 167,
+    "chapter": "5",
+    "figureCode": "Hình tr.159",
+    "caption": "Hình 9.1 (A) Phương pháp làm phẳng bề mặt bằng laser truyền thống (toàn vùng). (B) Điều trị phân đoạn. (C) Điều trị laser phân đoạn bóc tách.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_068.jpg",
+    "width": 468,
+    "height": 364,
+    "chapter": "5",
+    "figureCode": "Hình tr.162",
+    "caption": "Hình 9.2 Điều trị vùng quanh mắt — một phụ nữ 38 tuổi (A) trước và (B) 3 năm sau khi điều trị bằng laser Er:YAG toàn trường với độ rộng xung thay đổi ở mi dưới.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_069.jpg",
+    "width": 968,
+    "height": 342,
+    "chapter": "5",
+    "figureCode": "Hình tr.163",
+    "caption": "Hình 9.3 Điều trị vùng quanh miệng - một phụ nữ 71 tuổi (A) trước và (B) 2 tháng sau khi điều trị BBL, laser Erbium 2940 toàn trường và laser Erbium phân đoạn. (Ảnh do Joel L. Cohen, MD. Denver, Colorado cung cấp).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_070.jpg",
     "width": 468,
     "height": 707,
     "chapter": "5",
     "figureCode": "Hình tr.164",
-    "caption": "A | B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 9.4 (A và B) Bệnh nhân này có sẹo ở trán được điều trị bằng phương pháp tái tạo bề mặt bằng laser phân đoạn.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_025.jpg",
+    "file": "img_071.jpg",
+    "width": 940,
+    "height": 452,
+    "chapter": "5",
+    "figureCode": "Hình tr.165",
+    "caption": "Hình 9.5. Một phụ nữ 68 tuổi được điều trị kết hợp bằng laser Er:YAG phân đoạn và laser 1540 phân đoạn. Phương pháp tái tạo bề mặt không xâm lấn nm với độ phủ toàn phần 55%. Thời gian biểu mô hóa là 4 ngày. Thời gian ban đỏ kéo dài 11 ngày. (A) Trước và (B) 6 ",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_072.jpg",
+    "width": 634,
+    "height": 376,
+    "chapter": "5",
+    "figureCode": "Hình tr.165",
+    "caption": "Hình 9.6 (A) Trước và (B) 30 ngày sau điều trị bằng laser phân đoạn lai.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_073.jpg",
     "width": 468,
     "height": 361,
     "chapter": "5",
     "figureCode": "Hình tr.167",
-    "caption": "Các biến chứng và cách điều trị Sự nhiễm trùng Nhiễm trùng sau điều trị laser tái tạo bề mặt da có thể do virus, vi khuẩn hoặc nấm gây ra. B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 9.7. Nhiễm herpes sau khi điều trị tái tạo da bằng laser. Bệnh nhân không dùng thuốc kháng virus theo toa và nhận thấy các tổn thương này. Bệnh nhân được điều trị bằng valacyclovir 1000mg ba lần một ngày và đáp ứng tốt mà không để lại sẹo.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_026.jpg",
+    "file": "img_074.jpg",
+    "width": 469,
+    "height": 290,
+    "chapter": "5",
+    "figureCode": "Hình tr.168",
+    "caption": "Hình 9.8. Bệnh nhân nữ 64 tuổi với tình trạng giảm sắc tố da giống như sứ vài năm sau khi điều trị tái tạo bề mặt da bằng CO2 toàn diện (Ảnh do Joel L. Cohen, MD, Denver, Colorado cung cấp).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_075.jpg",
+    "width": 737,
+    "height": 381,
+    "chapter": "5",
+    "figureCode": "Hình tr.169",
+    "caption": "Hình 9.9 Tình trạng tăng sắc tố da 5 tuần sau điều trị tái tạo bề mặt da bằng laser phân đoạn ở bệnh nhân người gốc Tây Ban Nha 43 tuổi, người trước đây khá lơ là trong việc bảo vệ da khỏi ánh nắng mặt trời. (Ảnh do Joel L. Cohen, MD, Denver, Colorado cung cấp",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_076.jpg",
     "width": 635,
     "height": 420,
     "chapter": "5",
     "figureCode": "Hình tr.170",
-    "caption": "A B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 9.10 Một phụ nữ 64 tuổi bị sẹo phì đại sau khi điều trị bằng laser tái tạo bề mặt da: (A) trước và (B) sau khi điều trị bằng corticosteroid tiêm nội tổn thương và IPL.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_027.jpg",
+    "file": "img_077.jpg",
+    "width": 467,
+    "height": 177,
+    "chapter": "5",
+    "figureCode": "Hình tr.175",
+    "caption": "Hình 10.3 Hình ảnh trực quan về cấu trúc ba chiều (3D) của các vách sợi trong mô mỡ dưới da: (A) phụ nữ bị cellulite, (B) phụ nữ bình thường và (C) nam giới. (Trích từ Querleux B, Cornillon C, Jolivet O, Bittoun J. Giải phẫu và sinh lý học của mô mỡ dưới da bằ",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_078.jpg",
+    "width": 634,
+    "height": 468,
+    "chapter": "6",
+    "figureCode": "Hình tr.179",
+    "caption": "Hình 10.4 Một phụ nữ 47 tuổi (A) trước và (B) sau sáu lần điều trị bằng thiết bị VelaShape. Ảnh do Neil S. Sadick, MD cung cấp. Trích từ Sadick NS. VelaSmooth và VelaShape. Trong Goldman MP, Hexsel D, eds. Cellulite: Pathophysiology and Treatment. Ấn bản thứ 2",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_079.jpg",
+    "width": 936,
+    "height": 321,
+    "chapter": "6",
+    "figureCode": "Hình tr.180",
+    "caption": "Hình 10.5 Một phụ nữ 37 tuổi (A) trước và (B) sau bảy lần điều trị bằng thiết bị VelaShape. Ảnh do Neil S. Sadick, MD cung cấp. Trích từ Sadick NS. VelaSmooth và VelaShape. Trong Goldman MP, Hexsel D, eds. Cellulite: Pathophysiology and Treatment. Ấn bản thứ 2",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_080.jpg",
     "width": 643,
     "height": 434,
-    "chapter": "5",
+    "chapter": "6",
     "figureCode": "Hình tr.180",
-    "caption": "A B | Hình 10.5 Một phụ nữ 37 tuổi (A) trước và (B) sau bảy lần điều trị bằng thiết bị VelaShape. Ảnh do Neil S. Sadick, MD cung cấp. Trích ",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 10.6. Ban xuất huyết sau điều trị bằng (A) Triactive và (B) Velasmooth. Trích dẫn từ: Nootheti PK, Magpantay A, Yosowitz G, Calderon S, Goldman MP. Một nghiên cứu lâm sàng tiền cứu, ngẫu nhiên, so sánh, tại một trung tâm duy nhất nhằm xác định hiệu quả củ",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_028.jpg",
-    "width": 960,
-    "height": 394,
+    "file": "img_081.jpg",
+    "width": 643,
+    "height": 397,
+    "chapter": "6",
+    "figureCode": "Hình tr.182",
+    "caption": "Hình 10.7 Điều trị cellulite bằng Triactive: đối tượng (A) trước và (B) sau 10 lần điều trị. (Trích dẫn từ Boyce S, Pabby A, Chuchaltkaren P, Brazzini B, Goldman MP. Đánh giá lâm sàng một thiết bị điều trị cellulite: Triactive. Am J Cosmet Surg. 2005;22:233–23",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_082.jpg",
+    "width": 957,
+    "height": 780,
+    "chapter": "6",
+    "figureCode": "Hình tr.184",
+    "caption": "Hình 10.8 Một bệnh nhân nữ đến điều trị tình trạng tích tụ mỡ thừa cục bộ dưới rốn. (A) Bác sĩ điều trị đã khoanh vùng điều trị. (B) Sau đó, bác sĩ điều trị so sánh kích thước của thiết bị điều trị với vùng điều trị dự kiến. Trong trường hợp này, với kích thướ",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_083.jpg",
+    "width": 632,
+    "height": 841,
+    "chapter": "6",
+    "figureCode": "Hình tr.191",
+    "caption": "Hình 11.1 Tư thế bệnh nhân khi điều trị vùng bụng và cơ tứ đầu bằng kích thích điện thần kinh cơ (NMES).",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_084.jpg",
+    "width": 970,
+    "height": 399,
     "chapter": "6",
     "figureCode": "Hình tr.192",
-    "caption": "A B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 11.2 Một phụ nữ 43 tuổi: (A) trước và (B) 4 tuần sau bốn lần điều trị bằng thiết bị truSculpt flex®. (Ảnh do Leah Spring, DO cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_029.jpg",
+    "file": "img_085.jpg",
+    "width": 973,
+    "height": 395,
+    "chapter": "6",
+    "figureCode": "Hình tr.192",
+    "caption": "Hình 11.3 Một người đàn ông 27 tuổi: (A) trước và (B) 4 tuần sau bốn lần điều trị bằng thiết bị truSculpt flex®. (Ảnh do Leah Spring, DO cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_086.jpg",
+    "width": 695,
+    "height": 400,
+    "chapter": "6",
+    "figureCode": "Hình tr.198",
+    "caption": "Hình 12.1 Mạch điện tần số vô tuyến đơn cực. Bệnh nhân là một phần của mạch điện, và độ dẫn điện của mô ảnh hưởng đến vùng đông máu. (Trích từ Hong K, Georgiades C. Điều trị bằng sóng tần số vô tuyến: cơ chế hoạt động và thiết bị. J Vasc Interv Radiol. 2010;21",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_087.jpg",
     "width": 881,
     "height": 476,
     "chapter": "6",
     "figureCode": "Hình tr.198",
-    "caption": "Hình 12.1 Mạch điện tần số vô tuyến đơn cực. Bệnh nhân là một phần của mạch điện, và độ dẫn điện của mô ảnh hưởng đến vùng đông máu. (Trích ",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 12.2 (A) Tần số vô tuyến đơn cực. (B) Tần số vô tuyến lưỡng cực. (C) Kim siêu nhỏ không cách điện cho thấy sự đông máu ở lớp biểu bì và lớp hạ bì. (D) Kim siêu nhỏ cách điện chỉ cho thấy sự đông máu ở lớp hạ bì. (Trích từ Weiner SF. Bài đánh giá về tần số",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_030.jpg",
+    "file": "img_088.jpg",
+    "width": 369,
+    "height": 383,
+    "chapter": "6",
+    "figureCode": "Hình tr.199",
+    "caption": "Hình 12.3 Phản hồi và điều khiển nhiệt độ và trở kháng tổn thương theo thời gian thực. Diện tích đông máu lớn hơn được quan sát thấy khi thời gian tiếp xúc lâu hơn.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_089.jpg",
+    "width": 834,
+    "height": 482,
+    "chapter": "6",
+    "figureCode": "Hình tr.199",
+    "caption": "Hình 12.4 (Từ trái sang phải) Kim siêu nhỏ tần số vô tuyến (RF), tần số vô tuyến phân đoạn không xâm lấn đơn cực và lưỡng cực, và laser bóc tách phân đoạn. Lưu ý: RF đơn cực và lưỡng cực là các thiết bị tần số vô tuyến phân đoạn không xâm lấn, tạo ra sự đông m",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_090.jpg",
     "width": 605,
     "height": 379,
     "chapter": "6",
     "figureCode": "Hình tr.200",
-    "caption": "RFMN khác với laser bóc tách ở một số khía cạnh. Laser hoạt động dựa trên lý thuyết quang nhiệt phân hủy chọn lọc, theo đó các chất hấp thụ ",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 12.5. Mặt cắt mô học của mô người cho thấy quá trình đông máu được kiểm soát trong lớp hạ bì ở các độ sâu khác nhau. (Ảnh do Tiến sĩ Sung Bin Cho cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_031.jpg",
+    "file": "img_091.jpg",
+    "width": 763,
+    "height": 508,
+    "chapter": "6",
+    "figureCode": "Hình tr.201",
+    "caption": "Hình minh họa trang 201 — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_092.jpg",
+    "width": 764,
+    "height": 507,
+    "chapter": "6",
+    "figureCode": "Hình tr.201",
+    "caption": "Hình minh họa trang 201 — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_093.jpg",
     "width": 465,
     "height": 295,
     "chapter": "6",
     "figureCode": "Hình tr.202",
-    "caption": "Hình minh họa trang 202 — Làm săn chắc Da, Quang động (PDT) & Tạo hình Cơ thể",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 12.8 (Bên trái) Kim siêu nhỏ tần số vô tuyến (RF) không cách điện truyền tần số vô tuyến dọc theo toàn bộ chiều dài của kim, dẫn đến đông máu ở lớp biểu bì và lớp hạ bì. (Bên phải) Kim siêu nhỏ RF bán cách điện chỉ truyền tần số vô tuyến ở đầu xa, chỉ dẫn",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_033.jpg",
+    "file": "img_094.jpg",
+    "width": 956,
+    "height": 462,
+    "chapter": "6",
+    "figureCode": "Hình tr.203",
+    "caption": "Hình 12.9 Trẻ hóa vùng mặt dưới và cổ. (A) Trước khi điều trị. (B) 4 tháng sau hai lần điều trị bằng phương pháp lăn kim tần số vô tuyến. (Ảnh do Shilpi Khetarpal, MD cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_095.jpg",
+    "width": 754,
+    "height": 399,
+    "chapter": "6",
+    "figureCode": "Hình tr.204",
+    "caption": "Hình 12.10. Phương pháp lăn kim tần số vô tuyến (RFMN) có thể được kết hợp an toàn với các phương pháp điều trị khác. Bệnh nhân này bị mất thể tích và viêm da do xạ trị sau phẫu thuật cắt tuyến mang tai và xạ trị. (A) Trước khi điều trị. (B) 1 tháng sau khi th",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_096.jpg",
+    "width": 970,
+    "height": 436,
+    "chapter": "6",
+    "figureCode": "Hình tr.205",
+    "caption": "Hình 12.12 Sẹo mụn. (A) Trước khi điều trị. (B) 3 tháng sau buổi điều trị RFMN thứ ba với huyết tương giàu tiểu cầu. (Ảnh do Jennifer MacGregor, MD cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_097.jpg",
+    "width": 983,
+    "height": 422,
+    "chapter": "6",
+    "figureCode": "Hình tr.205",
+    "caption": "Hình minh họa trang 205 — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_098.jpg",
     "width": 507,
     "height": 337,
     "chapter": "6",
     "figureCode": "Hình tr.206",
-    "caption": "Hình minh họa trang 206 — Làm săn chắc Da, Quang động (PDT) & Tạo hình Cơ thể",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 12.14 Điều trị chứng tăng tiết mồ hôi vùng nách bằng phương pháp vi kim tần số vô tuyến. Thử nghiệm iốt- tinh bột cho thấy sự giảm đáng kể chứng tăng tiết mồ hôi vùng nách sau ba lần điều trị ở vùng nách trái (đã điều trị) so với vùng nách phải (chưa điều",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_034.jpg",
+    "file": "img_099.jpg",
+    "width": 472,
+    "height": 431,
+    "chapter": "6",
+    "figureCode": "Hình tr.207",
+    "caption": "Hình 12.15 Các vết lưới và chấm xuất huyết. (A) Ngày thứ nhất sau RFMN. (B) 1 ngày sau khi điều trị chấm xuất huyết bằng laser nhuộm xung 595 nm. (Ảnh do Claire Chang, MD cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_100.jpg",
+    "width": 990,
+    "height": 300,
+    "chapter": "6",
+    "figureCode": "Hình tr.208",
+    "caption": "Hình 12.16. Ban xuất huyết sau điều trị do tiếp xúc lâu với ánh sáng nhân tạo. Vitamin C bôi ngoài da và kem dưỡng ẩm chứa ceramide được sử dụng hai lần mỗi ngày như một phần của chăm sóc sau điều trị. (A) Ngày thứ 1 sau RFMN. (B) Ngày thứ 3 sau RFMN. (C) Ngày",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_101.jpg",
     "width": 473,
     "height": 292,
     "chapter": "6",
     "figureCode": "Hình tr.208",
-    "caption": "A B C | Hình 12.16. Ban xuất huyết sau điều trị do tiếp xúc lâu với ánh sáng nhân tạo. Vitamin C bôi ngoài da và kem dưỡng ẩm chứa ceramide ",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 12.17. Mô hình dạng lưới vào ngày thứ 6 sau điều trị RFMN. Chế độ chăm sóc sau điều trị bao gồm vaseline trắng, sữa rửa mặt dịu nhẹ không mùi và kem chống nắng vật lý. Các tổn thương đã khỏi vào ngày thứ 10. (Ảnh do Jennifer MacGregor, MD cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_035.jpg",
+    "file": "img_102.jpg",
+    "width": 862,
+    "height": 507,
+    "chapter": "6",
+    "figureCode": "Hình tr.217",
+    "caption": "Hình 13.1. Điều trị bớt rượu vang ở bệnh nhân có loại da IV sau 10 lần điều trị bằng laser xung nhuộm 595 nm.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_103.jpg",
+    "width": 963,
+    "height": 385,
+    "chapter": "6",
+    "figureCode": "Hình tr.218",
+    "caption": "Hình 13.2. Điều trị chứng rậm lông ở bệnh nhân có loại da IV sau một lần điều trị bằng laser Nd:YAG 1064 nm.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_104.jpg",
     "width": 508,
     "height": 500,
     "chapter": "6",
     "figureCode": "Hình tr.219",
-    "caption": "Laser: Các bước sóng bao gồm 532nm, 670nm, 730nm, 785nm, 1064nm. Chỉ định: Điều trị nám, tăng sắc tố sau viêm, xóa hình xăm, tổn thương sắc ",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 13.3 (A) trước khi điều trị bằng laser xung giây có năng lượng thấp, (B) Sau lần điều trị đầu tiên bằng laser xung giây có năng lượng thấp, (C) Sau 2 lần điều trị bằng laser xung giây có năng lượng thấp.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_036.jpg",
+    "file": "img_105.jpg",
+    "width": 757,
+    "height": 497,
+    "chapter": "6",
+    "figureCode": "Hình tr.222",
+    "caption": "Hình 13.4 Bệnh nhân loại da V với sẹo được điều trị bằng lăn kim trước (A) và sau (B) bốn lần điều trị.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_106.jpg",
+    "width": 758,
+    "height": 566,
+    "chapter": "7",
+    "figureCode": "Hình tr.223",
+    "caption": "Hình 13.5. Tiền xử lý bằng tần số vô tuyến plasma phân đoạn (A) và ngay sau khi xử lý (B) ở bệnh nhân có loại da IV.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_107.jpg",
     "width": 507,
     "height": 297,
     "chapter": "7",
     "figureCode": "Hình tr.228",
-    "caption": "Hình minh họa trang 228 — Lăn kim RF Vi điểm, Da Châu Á, Mụn trứng cá & Biến chứng",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 14.1. Việc sử dụng axit aminolevulinic (ALA) bỏ qua tác động quyết định tốc độ của heme lên ALAsynthase. Hoạt động PBG-deaminase tăng lên và hoạt động ferrochelatase giảm xuống trong các tế bào tăng sinh nhanh dẫn đến sự tích lũy cao protoporphyrin IX tro",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_037.jpg",
+    "file": "img_108.jpg",
+    "width": 657,
+    "height": 493,
+    "chapter": "7",
+    "figureCode": "Hình tr.228",
+    "caption": "Hình minh họa trang 228 — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_109.jpg",
+    "width": 549,
+    "height": 371,
+    "chapter": "7",
+    "figureCode": "Hình tr.229",
+    "caption": "Hình minh họa trang 229 — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_110.jpg",
     "width": 508,
     "height": 681,
     "chapter": "7",
     "figureCode": "Hình tr.231",
-    "caption": "A | B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 14.4 Điều trị đồng thời bằng ánh sáng đỏ và xanh lam (A). Luồng khí mát được hướng vào bệnh nhân để duy trì sự thoải mái (B). (Ảnh do Tiến sĩ Goldman cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_038.jpg",
+    "file": "img_111.jpg",
+    "width": 978,
+    "height": 767,
+    "chapter": "7",
+    "figureCode": "Hình tr.233",
+    "caption": "Hình 14.5. Diễn biến sau một tuần điều trị mụn trứng cá bằng liệu pháp quang động học axit aminolevulinic (ALA-PDT). (Ảnh do Tiến sĩ Goldman cung cấp.) các tổn thương không viêm.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_112.jpg",
+    "width": 473,
+    "height": 343,
+    "chapter": "7",
+    "figureCode": "Hình tr.234",
+    "caption": "Hình 14.6 Tình trạng bệnh nhân 17 tuổi sau hai lần điều trị quang động học cách nhau 1 năm, với thời gian theo dõi 1 năm sau lần điều trị thứ hai. Bệnh nhân được điều trị bằng cách ủ axit aminolevulinic trong 1 giờ, sau đó là laser xung nhuộm và ánh sáng đỏ và",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_113.jpg",
     "width": 519,
     "height": 779,
     "chapter": "7",
     "figureCode": "Hình tr.235",
-    "caption": "A | B",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 14.7 Trước khi điều trị bằng liệu pháp xanh (A). Sau khi điều trị bằng liệu pháp xanh (B). (Ảnh do Tiến sĩ Goldman cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_039.jpg",
+    "file": "img_114.jpg",
+    "width": 758,
+    "height": 504,
+    "chapter": "7",
+    "figureCode": "Hình tr.236",
+    "caption": "Hình 14.8 Bệnh nhân bị mụn viêm ở lưng đã được điều trị thành công bằng ba lần điều trị bằng laser xung nhuộm (PDL). (Ảnh do Tiến sĩ Goldman cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_115.jpg",
+    "width": 472,
+    "height": 308,
+    "chapter": "7",
+    "figureCode": "Hình tr.243",
+    "caption": "Hình 15.1 Teo cơ và tăng sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_116.jpg",
     "width": 472,
     "height": 316,
     "chapter": "7",
     "figureCode": "Hình tr.243",
-    "caption": "Trong khi thuốc arnica dạng uống giúp giảm bầm tím sau phẫu thuật ở bệnh nhân trải qua phẫu thuật xóa nếp nhăn, thì thuốc arnica bôi tại chỗ",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 15.2. Tăng sắc tố da sau khi sử dụng laser 532nm trên da sẫm màu.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   },
   {
-    "file": "img_040.jpg",
+    "file": "img_117.jpg",
+    "width": 473,
+    "height": 325,
+    "chapter": "7",
+    "figureCode": "Hình tr.244",
+    "caption": "Hình 15.3 Sẹo và teo cơ.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_118.jpg",
+    "width": 472,
+    "height": 326,
+    "chapter": "7",
+    "figureCode": "Hình tr.244",
+    "caption": "Hình 15.4 Sẹo do IPL gây ra.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_119.jpg",
     "width": 473,
     "height": 317,
     "chapter": "7",
     "figureCode": "Hình tr.244",
-    "caption": "Hình 15.3 Sẹo và teo cơ. | Hình 15.4 Sẹo do IPL gây ra.",
-    "source": "Procedures in Cosmetic Dermatology: Lasers, Lights, and Energy Devices, 5th ed. (Elizabeth L. Tanzi, Jeffrey S. Dover)."
+    "caption": "Hình 15.5 Teo da, ban đỏ và tăng sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_120.jpg",
+    "width": 473,
+    "height": 324,
+    "chapter": "7",
+    "figureCode": "Hình tr.244",
+    "caption": "Hình 15.6. Bỏng do IPL gây ra.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_121.jpg",
+    "width": 473,
+    "height": 356,
+    "chapter": "7",
+    "figureCode": "Hình tr.244",
+    "caption": "Hình 15.7 Sẹo vĩnh viễn do IPL gây ra.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
+  },
+  {
+    "file": "img_122.jpg",
+    "width": 473,
+    "height": 324,
+    "chapter": "7",
+    "figureCode": "Hình tr.244",
+    "caption": "Hình 15.8 Sẹo vĩnh viễn do laser Nd:YAG gây ra.",
+    "source": "Tài liệu dịch tiếng Việt — Laser, Ánh sáng & Thiết bị Năng lượng (Elizabeth L. Tanzi)."
   }
 ]

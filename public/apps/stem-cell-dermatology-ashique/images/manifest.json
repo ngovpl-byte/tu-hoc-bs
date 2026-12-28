@@ -1,92 +1,101 @@
 [
   {
-    "file": "img_002.jpg",
+    "file": "img_001.jpg",
     "width": 682,
     "height": 473,
-    "chapter": "2",
-    "figureCode": "Hình 2.1",
-    "caption": "Hình 2.1: Các lĩnh vực ứng dụng chính của liệu pháp tế bào gốc trong bệnh lý da liễu [tr.23]",
-    "source": "Chương 2"
+    "chapter": "1",
+    "figureCode": "Hình tr.40",
+    "caption": "Hình 2.1. Các ứng dụng khác nhau của thân cây trong điều trị các bệnh ngoài da.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)."
   },
   {
-    "file": "img_003.jpg",
+    "file": "img_002.jpg",
     "width": 683,
     "height": 440,
     "chapter": "3",
-    "figureCode": "Hình 3.1",
-    "caption": "Hình 3.1: Cơ chế miễn dịch bệnh vảy nến và tác động điều hòa của liệu pháp MSC [tr.49]",
-    "source": "Chương 3"
+    "figureCode": "Hình tr.65",
+    "caption": "Hình 3.1 Ứng dụng MSC trong điều trị bệnh vảy nến [78].",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)."
+  },
+  {
+    "file": "img_003.jpg",
+    "width": 675,
+    "height": 329,
+    "chapter": "6",
+    "figureCode": "Hình tr.139",
+    "caption": "Hình 5.1 Minh họa cách liệu pháp tế bào gốc giúp điều trị bệnh AD bằng cách điều hòa phản ứng miễn dịch và thúc đẩy quá trình phục hồi da.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)."
   },
   {
     "file": "img_004.jpg",
-    "width": 675,
-    "height": 329,
-    "chapter": "5",
-    "figureCode": "Hình 5.1",
-    "caption": "Hình 5.1: Các nguồn tế bào gốc điều trị viêm da cơ địa và cơ chế ức chế IgE – mast cell – eosinophil [tr.123]",
-    "source": "Chương 5"
+    "width": 653,
+    "height": 419,
+    "chapter": "7",
+    "figureCode": "Hình tr.168",
+    "caption": "Hình 6.1 Sự đào thải miễn dịch biến đổi và các mối lo ngại về an toàn.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)."
   },
   {
     "file": "img_005.jpg",
-    "width": 653,
-    "height": 419,
-    "chapter": "6",
-    "figureCode": "Hình 6.1",
-    "caption": "Hình 6.1: Quy trình tạo iPSC, chỉnh sửa gen và kiểm soát đào thải miễn dịch biến thiên [tr.153]",
-    "source": "Chương 6"
+    "width": 636,
+    "height": 425,
+    "chapter": "8",
+    "figureCode": "Hình tr.184",
+    "caption": "Hình 7.1 Cơ chế tái tạo của tế bào gốc trong điều trị lão hóa da.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)."
   },
   {
     "file": "img_006.jpg",
-    "width": 636,
-    "height": 425,
-    "chapter": "7",
-    "figureCode": "Hình 7.1",
-    "caption": "Hình 7.1: Cơ chế tái tạo mô và tân tạo mạch máu của tế bào gốc trong chống lão hóa da [tr.170]",
-    "source": "Chương 7"
-  },
-  {
-    "file": "img_007.jpg",
     "width": 462,
     "height": 369,
     "chapter": "8",
-    "figureCode": "Hình 8.1",
-    "caption": "Hình 8.1: Các yếu tố cận tiết từ MSC thúc đẩy tái tạo và trẻ hóa cấu trúc da [tr.199]",
-    "source": "Chương 8"
+    "figureCode": "Hình tr.212",
+    "caption": "Hình 8.1 Cơ chế tái tạo và trẻ hóa của tế bào gốc trung mô (được điều chế bằng Biorender).",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)."
   },
   {
-    "file": "img_008.jpg",
+    "file": "img_007.jpg",
     "width": 616,
     "height": 564,
     "chapter": "9",
-    "figureCode": "Hình 9.1",
-    "caption": "Hình 9.1: Bốn cơ chế phối hợp của liệu pháp tế bào gốc trong da liễu [tr.226]",
-    "source": "Chương 9"
+    "figureCode": "Hình tr.238",
+    "caption": "Hình 9.1 Cơ chế hoạt động của liệu pháp tế bào gốc trong da liễu. 1) Phân hóa trong phục hồi da: tế bào gốc biểu bì và nang lông phân hóa để tạo thành các loại tế bào da cụ thể, chẳng hạn như tế bào sừng và nguyên bào sợi, thúc đẩy sự hình thành mạch máu và tá",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)."
+  },
+  {
+    "file": "img_008.jpg",
+    "width": 603,
+    "height": 326,
+    "chapter": "11",
+    "figureCode": "Hình tr.295",
+    "caption": "Hình 10.1 Ý nghĩa lâm sàng và các khía cạnh pháp lý của liệu pháp tế bào gốc.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)."
   },
   {
     "file": "img_009.jpg",
-    "width": 603,
-    "height": 326,
-    "chapter": "10",
-    "figureCode": "Hình 10.1",
-    "caption": "Hình 10.1: Tổng quan tiềm năng tái tạo, điều hòa miễn dịch và định vị của tế bào gốc [tr.284]",
-    "source": "Chương 10"
+    "width": 682,
+    "height": 202,
+    "chapter": "12",
+    "figureCode": "Hình tr.315",
+    "caption": "Hình 11.1. Sơ đồ mô tả cơ chế tế bào gốc trong quá trình tái tạo và chữa lành da.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)."
   },
   {
-    "file": "img_011.jpg",
+    "file": "img_010.jpg",
     "width": 682,
     "height": 432,
     "chapter": "12",
-    "figureCode": "Hình 12.1",
-    "caption": "Hình 12.1: Khung lý thuyết phát triển mô hình in vitro và in vivo trong bệnh lý da liễu [tr.328]",
-    "source": "Chương 12"
+    "figureCode": "Hình tr.337",
+    "caption": "Hình 12.1 Khung lý thuyết để phát triển mô hình bệnh lý da liễu.",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)."
   },
   {
-    "file": "img_012.jpg",
+    "file": "img_011.jpg",
     "width": 615,
     "height": 540,
     "chapter": "13",
-    "figureCode": "Hình 13.1",
-    "caption": "Hình 13.1: Tương tác miễn dịch, cấu trúc đích tại da và dấu ấn phân tử trong bệnh da tự miễn [tr.348]",
-    "source": "Chương 13"
+    "figureCode": "Hình tr.356",
+    "caption": "Hình 13.1 Các chất trung gian gây viêm cytokine điều hòa miễn dịch [7]. Đây là bài báo truy cập mở được phân phối theo các điều khoản của Giấy phép Ghi công của Creative Commons (CC BY).",
+    "source": "Tài liệu dịch tiếng Việt — Liệu pháp Tế bào gốc trong Bệnh lý Da liễu (Ashique & Dey)."
   }
 ]

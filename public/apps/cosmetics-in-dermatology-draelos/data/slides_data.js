@@ -67,7 +67,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Benzoyl peroxide 2,5% dạng hạt nhỏ có hiệu quả tương đương 5–10% nhưng ít kích ứng hơn và không gây kháng thuốc C. acnes; axit salicylic tan trong dầu nên thâm nhập lỗ chân lông tốt hơn glycolic acid.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "23 Kem dưỡng ẩm da mặt và bệnh chàm",
     "speakerNotes": "Chuyên khảo FDA công nhận 4 hoạt chất trị mụn OTC (dùng đơn lẻ): benzoyl peroxide, axit salicylic, lưu huỳnh và lưu huỳnh + resorcinol."
   },
@@ -83,7 +83,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nguyên tắc vàng: ngừng trang điểm và các sản phẩm chăm sóc cá nhân trên vùng da đang viêm da cấp cho đến khi tình trạng viêm khỏi hẳn.",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_019.jpg",
     "imageCaption": "Hình minh họa: Chăm sóc da Trứng cá đỏ (Rosacea) & Da Chàm (Eczema)",
     "speakerNotes": "Cả rosacea và chàm đều có hàng rào bảo vệ da suy yếu và dễ phản ứng thần kinh cảm giác (châm chích, nóng rát)."
   },
@@ -99,7 +99,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bệnh nhân rosacea bị khô căng ngay sau rửa mặt nhưng đổ dầu lại sau 2–4 giờ là do làm sạch quá mức phá hủy lipid gian bào; không trang điểm lên vùng da đang viêm da cấp.",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_020.jpg",
     "imageCaption": "HÌNH 6.2 Một loại kem nền che phủ khuyết điểm trên da mặt, giúp che giấu các bất thường về sắc tố da, có thể dễ dàng đượ",
     "speakerNotes": "Nhận diện đúng cơ chế phản ứng giúp lựa chọn thử nghiệm kiểm tra và hướng dẫn bệnh nhân tránh tác nhân gây hại."
   },
@@ -218,7 +218,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Da người Mỹ gốc Phi có lớp sừng ~20 lớp tế bào (so với 16 lớp ở người da trắng), tốc độ bong tróc gấp 2,5 lần nhưng hàm lượng ceramide thấp hơn.",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_074.jpg",
     "imageCaption": "Hình minh họa: Mỹ phẩm Che khuyết điểm & Phấn phủ Kiểm soát dầu",
     "speakerNotes": "Mỹ phẩm che khuyết điểm (camouflage) giúp ngụy trang sẹo, rối loạn sắc tố bẩm sinh/mắc phải hoặc vùng da sau phẫu thuật."
   },
@@ -235,7 +235,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hiệu quả kem chống nắng phụ thuộc nồng độ chất lọc, độ bám dính trên da, độ dày lớp thoa, mồ hôi/độ ẩm; SPF cao hơn không đồng nghĩa với kích ứng hơn.",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_096.jpg",
     "imageCaption": "Kem chống nắng phổ rộng SPF 55 (Neutrogena Ultra Sheer)",
     "speakerNotes": "Lớp sừng là tuyến phòng thủ đầu tiên chống tia UV; kem chống nắng bổ sung hai cơ chế lọc hóa học (hữu cơ) và vật lý (vô cơ)."
   },
@@ -250,7 +250,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Da mí mắt mỏng nhất cơ thể và 12% phản ứng mỹ phẩm xảy ra ở mí mắt; thuốc nhuộm lông mày vĩnh viễn có nguy cơ gây mù lòa và viêm da tiếp xúc nặng.",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_107.jpg",
     "imageCaption": "Son môi sắc tố cổ điển và lưu ý kích ứng vùng viền môi",
     "speakerNotes": "Môi là biểu mô chuyển tiếp giữa da khô sừng hóa và niêm mạc ẩm ướt; lão hóa làm mất mỡ khiến môi mỏng và thụt vào."
   },
@@ -351,7 +351,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chất chống mồ hôi (antiperspirant) chứa muối nhôm làm bít tạm thời ống tuyến mồ hôi ngoại tiết, khác với chất khử mùi (deodorant) chỉ át mùi hoặc diệt khuẩn.",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_165.jpg",
     "imageCaption": "Sơ đồ cấu trúc mô mỡ dưới da và vách xơ trong cellulite",
     "speakerNotes": "Cellulite và rạn da là những vấn đề cấu trúc trung bì-hạ bì phổ biến nhưng đáp ứng hạn chế với mỹ phẩm bôi thông thường."
   },
@@ -368,7 +368,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Một người phải rụng khoảng 50% lượng tóc mới thấy rõ sự thưa mỏng bằng mắt thường; một khi thân tóc đã hư tổn thì không thể tự phục hồi sinh học mà chỉ có thể cắt bỏ và dưỡng tạm.",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_192.jpg",
     "imageCaption": "Chăm sóc tóc bao gồm làm sạch, sấy khô, chải, vuốt và tạo kiểu tóc. Mặc dù bất kỳ tác động nào lên sợi tóc đều có thể gâ",
     "speakerNotes": "Các quy trình tạo kiểu vĩnh viễn tác động lên liên kết disulfide và lớp biểu bì (cuticle) của thân tóc."
   },
@@ -399,7 +399,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Móng là mô không sống: mất 3–6 tháng để mọc mới một móng tay và 6–12 tháng cho móng chân; móng giả đắp (sculptured nails) là nguyên nhân thẩm mỹ phổ biến nhất gây bong móng (onycholysis).",
-    "imageFile": "img_038.jpg",
+    "imageFile": "img_224.jpg",
     "imageCaption": "Cách tiếp cận vấn đề theo định hướng giải quyết các vấn đề về móng tay 261",
     "speakerNotes": "Móng cần duy trì độ ẩm (nước là chất làm mềm móng) để dẻo dai; quá khô hoặc ngâm nước quá nhiều đều gây nứt tách móng (onychorrhexis)."
   },
@@ -415,7 +415,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Móng là mô không sống: mất 3–6 tháng để mọc mới một móng tay và 6–12 tháng cho móng chân; móng giả đắp (sculptured nails) là nguyên nhân thẩm mỹ phổ biến nhất gây bong móng (onycholysis).",
-    "imageFile": "img_039.jpg",
+    "imageFile": "img_225.jpg",
     "imageCaption": "Móng giả với đầu móng được tạo hình sẵn | Đầu móng giả định hình sẵn cho phép tạo ra những móng tay quá dài, làm tăng ng",
     "speakerNotes": "Mọi thay đổi chăm sóc móng đều cần 3–6 tháng để quan sát kết quả trên bản móng mới."
   }

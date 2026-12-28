@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "3",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_018.jpg",
     "originalFigureCode": "Hình tr.54",
     "pageRef": "tr.54",
     "clinicalStem": "Tiêu bản mô bệnh học nhuộm H&E (độ phóng đại 400x) sinh thiết từ một khối u mô mỡ dưới da gây đau nhẹ ở chi.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "3",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_019.jpg",
     "originalFigureCode": "Hình tr.56",
     "pageRef": "tr.56",
     "clinicalStem": "Tiêu bản mô bệnh học nhuộm H&E sinh thiết từ một khối u dưới da vùng cổ sau của bệnh nhân nam 48 tuổi.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "3",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_020.jpg",
     "originalFigureCode": "Hình tr.65",
     "pageRef": "tr.65",
     "clinicalStem": "Tiêu bản mô bệnh học nhuộm H&E sinh thiết từ một khối u mô mềm có chất nền giàu dịch nhầy.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "4",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_031.jpg",
     "originalFigureCode": "Hình tr.98",
     "pageRef": "tr.98",
     "clinicalStem": "Bệnh nhân nằm ngửa với hai tay đặt sau đầu khi chuẩn bị hút mỡ vùng thân trên/nách.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "4",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_032.jpg",
     "originalFigureCode": "Hình tr.99",
     "pageRef": "tr.99",
     "clinicalStem": "Bệnh nhân được nâng cao chân trên gối chêm trong quá trình chuẩn bị hút mỡ chi dưới.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_033.jpg",
     "originalFigureCode": "Hình tr.101",
     "pageRef": "tr.101",
     "clinicalStem": "Hình ảnh cannula hút mỡ đang được đưa qua lỗ rạch nhỏ trên thành bụng.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "5",
-    "imageFile": "img_022.jpg",
+    "imageFile": "img_035.jpg",
     "originalFigureCode": "Hình tr.114",
     "pageRef": "tr.114",
     "clinicalStem": "Ảnh mô học mạch máu nhỏ (tiểu động mạch) bị đông nhiệt xung quanh là tế bào mỡ.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "5",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_036.jpg",
     "originalFigureCode": "Hình tr.130",
     "pageRef": "tr.130",
     "clinicalStem": "Quan sát tay cầm và bộ cannula hút mỡ hỗ trợ cơ học (MicroAire PAL-650).",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình tr.16",
     "pageRef": "tr.16",
     "clinicalStem": "Ảnh mô học nhuộm H&E minh họa mô mỡ nâu với nhiều giọt lipid nhỏ và nhân nằm giữa.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "7",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_066.jpg",
     "originalFigureCode": "Hình tr.166",
     "pageRef": "tr.166",
     "clinicalStem": "Ảnh lâm sàng minh họa kỹ thuật bơm/cấy ghép mô mỡ tự thân vào vùng hông – mông bằng ống tiêm gắn cannula đầu tù qua một đường rạch nhỏ.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "7",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_067.jpg",
     "originalFigureCode": "Hình tr.168",
     "pageRef": "tr.168",
     "clinicalStem": "Ảnh kết quả lâm sàng theo dõi lâu dài sau ghép mỡ tự thân đã ly tâm.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "7",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_068.jpg",
     "originalFigureCode": "Hình tr.174",
     "pageRef": "tr.174",
     "clinicalStem": "Ảnh lâm sàng bác sĩ cầm cannula cấy mỡ FAMI đặt trên vùng má bệnh nhân.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "8",
-    "imageFile": "img_038.jpg",
+    "imageFile": "img_085.jpg",
     "originalFigureCode": "Hình tr.195",
     "pageRef": "tr.195",
     "clinicalStem": "Hình ảnh lâm sàng vùng đùi – mông cho thấy bề mặt da lồi lõm dạng vỏ cam đặc trưng ở phụ nữ sau dậy thì.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "10",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình tr.228",
     "pageRef": "tr.228",
     "clinicalStem": "Ảnh vùng cánh tay trên trước đánh giá điều trị giảm mỡ/tạo đường nét.",

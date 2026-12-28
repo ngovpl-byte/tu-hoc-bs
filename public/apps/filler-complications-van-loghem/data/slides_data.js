@@ -12,7 +12,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phòng ngừa là chìa khóa số một, nhưng nhận diện sớm và hành động đúng trong 'cửa sổ vàng' quyết định bảo tồn mô và thị lực.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Giải phẫu động mạch vùng mặt – nền tảng phòng ngừa tắc mạch",
     "speakerNotes": "Slide mở đầu tổng hợp cấu trúc 12 chương từ cuốn sách Soft Tissue Filler Complications (Jani van Loghem & Philippe Snozzi)."
   },
@@ -137,7 +137,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thể tích cần để cục tắc đi ngược dòng tới nhánh động mạch võng mạc trung tâm chỉ 0,04–0,12 mL; giữ bolus ≤ 0,025 mL giúp giảm nguy cơ mù xuống gần như bằng không.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_003.jpg",
     "imageCaption": "Hình 2: Ép chặn tạm thời động mạch gốc mũi khi tiêm cannula [tr.22]",
     "speakerNotes": "Nhấn mạnh không bao giờ dựa hoàn toàn vào kết quả hút ngược âm tính."
   },
@@ -216,7 +216,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Laser phân đoạn (CO2 / Er:YAG) là giải pháp hiệu quả thay thế cắt bỏ phẫu thuật cho lắng đọng CaHA nông vùng rãnh lệ.",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_004.jpg",
     "imageCaption": "Hình 5: Cặn CaHA nông vùng rãnh lệ trước và sau xử trí bằng laser phân đoạn [tr.35]",
     "speakerNotes": "Trình bày ca lâm sàng minh họa hiệu quả của laser phân đoạn trên lắng đọng CaHA."
   },
@@ -267,7 +267,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phù gò má dễ gặp hơn ở bệnh nhân có tiền sử phù dưới mắt buổi sáng hoặc đặt filler hút ẩm quá nhiều vùng rãnh lệ.",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_006.jpg",
     "imageCaption": "Hình 8: Phù nề vùng gò má 1 tuần sau tiêm CaHA vùng rãnh lệ và diễn biến hồi phục [tr.38]",
     "speakerNotes": "Giải thích giải phẫu dây chằng ORL và ZCL trong cơ chế ứ trệ bạch huyết."
   },
@@ -375,7 +375,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bắt buộc phải có nốt sần rõ mới chẩn đoán LIRS; các vùng tiêm filler trước đó có thể đồng loạt sưng đỏ khi hệ miễn dịch bị kích hoạt.",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_018.jpg",
     "imageCaption": "Hình 11: Diễn tiến lâm sàng hội chứng LIRS sau tiêm HA [tr.41]",
     "speakerNotes": "Trình bày tiêu chuẩn 2/4 dấu hiệu và mốc thời gian ≥ 3 tuần."
   },
@@ -409,7 +409,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kiểm tra thời gian hồi phục mao mạch (capillary refill) và phân biệt livedo reticularis với bầm tím ngay tại ghế thủ thuật.",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_023.jpg",
     "imageCaption": "Hình 14: Thiếu máu cục bộ môi trên – dễ nhầm với khối tụ máu [tr.47]",
     "speakerNotes": "So sánh trực quan hình ảnh thiếu máu môi với bầm tím để học viên không bỏ sót."
   },
@@ -426,7 +426,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không tiêm hyaluronidase chỉ một lần rồi cho bệnh nhân về; phải lặp lại MỖI GIỜ tới khi thời gian hồi phục mao mạch bình thường.",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_024.jpg",
     "imageCaption": "Hình 18: Tắc mạch vùng gian mày hồi phục hoàn toàn nhờ phác đồ hyaluronidase tích cực [tr.53]",
     "speakerNotes": "Nhấn mạnh vai trò pha hyaluronidase bằng lidocaine 2% không adrenaline để vừa giảm đau vừa giãn mạch."
   },
@@ -443,7 +443,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hyaluronidase vẫn có ích trong tắc mạch do CaHA nhờ giảm áp lực phù nề mô kẽ và kháng viêm.",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_025.jpg",
     "imageCaption": "Hình 20: Tắc mạch mặt do CaHA hồi phục hoàn toàn không sẹo vĩnh viễn [tr.57]",
     "speakerNotes": "Làm rõ lý do vẫn dùng hyaluronidase dù CaHA không bị phân hủy bởi enzyme này."
   },
@@ -477,7 +477,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phác đồ hạ nhãn áp + xoa bóp nhãn cầu + tăng CO2 áp dụng thống nhất cho CẢ tắc mạch võng mạc do HA lẫn CaHA.",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_026.jpg",
     "imageCaption": "Hình 21b: Kỹ thuật xoa bóp nhãn cầu ấn nhẹ 1–3 mm, tần số 2–3 lần/giây [tr.58]",
     "speakerNotes": "Hướng dẫn chi tiết tần số, độ sâu ấn và tư thế mắt khi xoa bóp nhãn cầu."
   },
@@ -494,7 +494,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn chuẩn bị sẵn ít nhất 2 lọ hyaluronidase 1.500 U (tổng 3.000 U) và liên hệ sẵn bác sĩ nhãn khoa hỗ trợ khẩn cấp.",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_027.jpg",
     "imageCaption": "Hình 19: Mô phỏng cấp cứu mất thị lực cấp tính sau tiêm HA [tr.55]",
     "speakerNotes": "Trình bày cân bằng giữa lợi ích tiềm năng và rủi ro của tiêm sau nhãn cầu."
   },
@@ -568,7 +568,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn dùng nguồn sáng chiếu xiên khi đánh giá các nốt sần nông vùng mi dưới và gò má sau tiêm PLLA.",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hình 22: Nốt sần/u hạt PLLA nổi rõ khi chụp dưới ánh sáng chiếu xiên [tr.63]",
     "speakerNotes": "Đối chiếu hình chụp ánh sáng xiên và ánh sáng thường trong bài đọc."
   },
@@ -585,7 +585,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khai thác kỹ tiền sử tiêm thẩm mỹ nhiều năm trước giúp tránh thảm họa bùng phát GFBR do tiêm chồng lên filler vĩnh viễn.",
-    "imageFile": "img_023.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hình 24: Phân độ mô bệnh học GFBR theo F. Duranti từ Độ I đến Độ IV [tr.71]",
     "speakerNotes": "Giải thích ngưỡng kích thước hạt 15–20 µm và ý nghĩa 4 cấp độ mô học."
   },
@@ -677,7 +677,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thấy hình ảnh bóng cản âm phía sau hay dạng 'bão tuyết' giúp cảnh báo ngay filler không phải HA (không thể tan bằng hyaluronidase).",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hình 26: Dải tăng âm không đồng nhất kèm bóng cản âm phía sau đặc trưng của CaHA [tr.85]",
     "speakerNotes": "So sánh Hình 25 (HA anechoic) và Hình 26 (CaHA hyperechoic + shadowing)."
   },
@@ -694,7 +694,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tiêm dưới hướng dẫn siêu âm biến phác đồ liều cao mù thành can thiệp trúng đích chỉ 15–75 U hyaluronidase.",
-    "imageFile": "img_026.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Hình 27: Siêu âm Doppler màu cho thấy động mạch giãn bên cạnh khối filler giảm âm [tr.86]",
     "speakerNotes": "Trình bày nguyên tắc bố trí kim, đầu dò và màn hình trên một đường thẳng."
   },

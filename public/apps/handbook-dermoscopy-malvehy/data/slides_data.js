@@ -27,7 +27,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi thấy sắc tố màu xanh lam hoặc xám trong tổn thương, luôn nghĩ đến melanin hoặc khối u nằm sâu ở lớp trung bì.",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Màu sắc của melanin biến đổi theo từng tầng giải phẫu từ lớp sừng đến trung bì",
     "speakerNotes": "Quy luật độ sâu là chìa khóa đọc nhanh vị trí mô bệnh học chỉ qua màu sắc."
   },
@@ -87,7 +87,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tổn thương không có đặc điểm (featureless) kèm mạch máu bất thường có thể là u hắc tố xâm lấn sớm — tuyệt đối không bỏ qua.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "U hắc tố xâm lấn 0,85 mm không mang cấu trúc sắc tố điển hình nhưng có mạch máu bất thường",
     "speakerNotes": "Luôn đi qua Bước 1 trước khi áp dụng thang điểm tế bào hắc tố ở Bước 2."
   },
@@ -103,7 +103,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu hình kẹp tóc trong dày sừng tiết bã thường xếp cụm như chùm nho và có quầng sáng trắng bao quanh từng vòng mạch.",
-    "imageFile": "img_023.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Dày sừng tiết bã với đầy đủ nang mụn cám, lỗ mụn đầu đen, hốc rãnh và mạch kẹp tóc",
     "speakerNotes": "Dày sừng tiết bã có sắc tố đậm rất dễ giả dạng u hắc tố trên lâm sàng."
   },
@@ -119,7 +119,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "U sừng mạch máu huyết khối toàn bộ thường có sắc tố xanh đen đồng nhất ranh giới cực sắc nét kèm quầng đỏ ngoại vi.",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Hốc đỏ trong u mạch máu anh đào (trái) và vùng đen huyết khối trong u mạch sừng (phải)",
     "speakerNotes": "Kiểm tra kỹ các hốc đỏ ngoại vi khi gặp khối sẩn đen khởi phát đột ngột."
   },
@@ -135,7 +135,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dưới ánh sáng phân cực, mảng trắng trung tâm của u xơ bì có thể hiện rõ cấu trúc mạng lưới trắng (white network).",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "U xơ bì với mảng trắng trung tâm và mạng lưới nâu nhạt tinh tế ngoại vi",
     "speakerNotes": "Nhớ hai ngoại lệ có mạng lưới nhưng không phải tế bào hắc tố: u xơ bì và núm vú phụ."
   },
@@ -151,7 +151,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chỉ cần thiếu mạng lưới sắc tố và có ít nhất 1 trong 6 tiêu chí dương tính là đủ hướng mạnh đến chẩn đoán BCC.",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "BCC sắc tố với mạch máu phân nhánh dạng cây, hạt xám xanh và tổ hình bầu dục lớn",
     "speakerNotes": "Mạch máu phân nhánh dạng cây (arborizing) là dấu hiệu kinh điển của BCC dạng nốt."
   },
@@ -251,7 +251,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nốt ruồi loạn sản dạng 'không xác định' mất trật tự kiến trúc hoặc có dấu hiệu hồi quy cần chụp ảnh theo dõi định kỳ hoặc cắt bỏ.",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Mạng lưới sắc tố điển hình đều đặn ở nốt ruồi liên kết (trái) so với mạng lưới bất thường ở u hắc tố tại chỗ (phải)",
     "speakerNotes": "Phân biệt 5 mẫu loạn sản lành tính giúp giảm rất nhiều ca cắt bỏ không cần thiết."
   },
@@ -267,7 +267,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi tổn thương có mẫu tia sao ở người trưởng thành hoặc mẫu Spitz không điển hình đều phải cảnh giác cao loại trừ u hắc tố.",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Mẫu tia sao đối xứng (trái) và mẫu hình cầu (phải) ở nốt ruồi Spitz/Reed",
     "speakerNotes": "Luôn hỏi tiền sử phẫu thuật cắt nốt ruồi cũ khi thấy sắc tố trên nền sẹo."
   },
@@ -283,7 +283,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Các tiêu chí soi da của u hắc tố hầu như luôn xuất hiện sớm hơn các tiêu chí ABCD trên lâm sàng.",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_003.jpg",
     "imageCaption": "U hắc tố lan rộng bề mặt với mẫu đa thành phần, đa sắc màu và vùng thoái triển",
     "speakerNotes": "Phát hiện ở giai đoạn tại chỗ hoặc xâm lấn mỏng quyết định tiên lượng sống còn."
   },
@@ -299,7 +299,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Lỗ nang lông bị sắc tố bao quanh không đối xứng và chấm xám đá phiến là gợi ý chọn vị trí sinh thiết chính xác nhất trên mặt.",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_004.jpg",
     "imageCaption": "Lentigo solaris (trái) đối chiếu với Lentigo maligna melanoma xâm lấn nang lông (phải)",
     "speakerNotes": "Dày sừng quang hóa sắc tố và dày sừng dạng lichen là hai chẩn đoán phân biệt dễ nhầm với LMM."
   },
@@ -315,7 +315,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Quan sát vùng rìa tổn thương và tìm lỗ tuyến mồ hôi trên gờ rộng giúp phân biệt chính xác sắc tố nằm trên gờ hay dưới rãnh.",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_005.jpg",
     "imageCaption": "U hắc tố đầu chi với mẫu đường vân song song (parallel ridge) và sắc tố lan tỏa",
     "speakerNotes": "ALM là thể u hắc tố phổ biến nhất ở người châu Á và người da sẫm màu."
   },
@@ -331,7 +331,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sắc tố móng dạng dải màu xám đồng nhất trên nhiều móng thường do thuốc hoặc chủng tộc, không phải khối u tế bào hắc tố.",
-    "imageFile": "img_022.jpg",
+    "imageFile": "img_006.jpg",
     "imageCaption": "Nốt ruồi mầm móng đều đặn (trái) và u hắc tố móng có dấu hiệu Hutchinson (phải)",
     "speakerNotes": "Soi da bộ phận móng giúp tránh các ca sinh thiết mầm móng gây loạn dưỡng vĩnh viễn không cần thiết."
   },
@@ -347,7 +347,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dấu hiệu 'máy bay phản lực và vệt khói' giúp chẩn đoán xác định bệnh ghẻ tại phòng khám chỉ trong vài giây.",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_025.jpg",
     "imageCaption": "Soi da bệnh ghẻ với cấu trúc tam giác xám ở đầu đường hầm",
     "speakerNotes": "Entomodermoscopy là ứng dụng rất thiết thực trong da liễu tổng quát và nhi khoa."
   },
@@ -363,7 +363,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "U gai tế bào sáng (clear cell acanthoma) rất dễ nhận biết nhờ các chấm đỏ xếp thẳng hàng giống chuỗi ngọc trai.",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_026.jpg",
     "imageCaption": "Bệnh Bowen với cụm mạch cầu thận đặc trưng và lớp sừng bề mặt",
     "speakerNotes": "Mạch máu cầu thận và kẹp tóc là chìa khóa nhận diện nhóm u tế bào sừng."
   },
@@ -379,7 +379,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sự phân bố đồng nhất của mạch chấm đỏ trong vảy nến giúp phân biệt nhanh với chàm/viêm da (thường mạch cụm không đều kèm vảy vàng).",
-    "imageFile": "img_031.jpg",
+    "imageFile": "img_027.jpg",
     "imageCaption": "Mạch chấm đỏ đồng nhất trong mảng vảy nến (trái) và mạch cầu thận trong viêm da ứ huyết (phải)",
     "speakerNotes": "Inflammoscopy giúp giảm sinh thiết trong các mảng hồng ban có vảy mạn tính."
   },

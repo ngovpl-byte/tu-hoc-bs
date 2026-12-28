@@ -1,236 +1,344 @@
 [
   {
-    "file": "img_003.jpg",
-    "width": 830,
-    "height": 470,
-    "chapter": "2",
-    "figureCode": "Hình 1",
-    "caption": "Hình 1: Giải phẫu hệ thống động mạch vùng mặt với hướng dòng chảy chung giúp định hướng điểm vào cho cannula [tr.18].",
-    "source": ""
+    "file": "img_001.jpg",
+    "width": 927,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.5",
+    "caption": "Hình minh họa trang 5 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
-    "file": "img_004.jpg",
+    "file": "img_002.jpg",
+    "width": 830,
+    "height": 470,
+    "chapter": "1",
+    "figureCode": "Hình tr.18",
+    "caption": "Hình minh họa trang 18 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_003.jpg",
     "width": 831,
     "height": 471,
     "chapter": "2",
-    "figureCode": "Hình 2",
-    "caption": "Hình 2: Kỹ thuật dùng tay không thuận đè ép điểm gốc mũi để tạm thời chặn dòng chảy thông nối lên động mạch mắt khi tiêm vùng mũi [tr.22].",
-    "source": ""
+    "figureCode": "Hình tr.22",
+    "caption": "Hình minh họa trang 22 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
-    "file": "img_006.jpg",
+    "file": "img_004.jpg",
+    "width": 927,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.26",
+    "caption": "Hình minh họa trang 26 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_005.jpg",
     "width": 589,
     "height": 893,
     "chapter": "3",
-    "figureCode": "Hình 5",
-    "caption": "Hình 5: Lắng đọng CaHA màu vàng tại rãnh lệ sau tiêm nông (1), ngay sau một lần điều trị laser phân đoạn (2) và kết quả cải thiện rõ vùng mí dưới (3) [tr.35].",
-    "source": ""
+    "figureCode": "Hình tr.35",
+    "caption": "Hình minh họa trang 35 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
-    "file": "img_007.jpg",
+    "file": "img_006.jpg",
     "width": 956,
     "height": 434,
     "chapter": "4",
-    "figureCode": "Hình 8",
-    "caption": "Hình 8: Phù nề vùng gò má 1 tuần sau tiêm CaHA vùng rãnh lệ và diễn tiến hồi phục sau xử trí [tr.38].",
-    "source": ""
+    "figureCode": "Hình tr.38",
+    "caption": "Hình minh họa trang 38 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_007.jpg",
+    "width": 648,
+    "height": 315,
+    "chapter": "4",
+    "figureCode": "Hình tr.41",
+    "caption": "Hình minh họa trang 41 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_008.jpg",
-    "width": 648,
-    "height": 315,
-    "chapter": "6",
-    "figureCode": "Hình 11",
-    "caption": "Hình 11: Diễn tiến lâm sàng hội chứng đáp ứng viêm muộn (LIRS) sau tiêm chất làm đầy HA vùng mặt [tr.41].",
-    "source": ""
+    "width": 636,
+    "height": 431,
+    "chapter": "5",
+    "figureCode": "Hình tr.47",
+    "caption": "Hình minh họa trang 47 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_009.jpg",
-    "width": 636,
-    "height": 431,
-    "chapter": "7",
-    "figureCode": "Hình 14",
-    "caption": "Hình 14: Thiếu máu cục bộ môi trên do tắc nhánh động mạch môi trên – lưu ý rất dễ nhầm với vết tụ máu/bầm tím [tr.47].",
-    "source": ""
+    "width": 727,
+    "height": 961,
+    "chapter": "5",
+    "figureCode": "Hình tr.50",
+    "caption": "Hình minh họa trang 50 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_010.jpg",
-    "width": 727,
-    "height": 961,
-    "chapter": "7",
-    "figureCode": "Hình 15",
-    "caption": "Hình 15: Bốn giai đoạn tiến triển suy giảm tuần hoàn dẫn đến hoại tử da vùng mặt sau biến cố tắc mạch [tr.50].",
-    "source": ""
+    "width": 395,
+    "height": 227,
+    "chapter": "5",
+    "figureCode": "Hình tr.51",
+    "caption": "Hình minh họa trang 51 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_011.jpg",
     "width": 395,
-    "height": 227,
-    "chapter": "7",
-    "figureCode": "Hình 16a",
-    "caption": "Hình 16a: Tắc động mạch trụ mũi sau tiêm HA vùng mũi với mảng tái nhợt và livedo reticularis vùng nhân trung/môi trên [tr.51].",
-    "source": ""
+    "height": 226,
+    "chapter": "5",
+    "figureCode": "Hình tr.51",
+    "caption": "Hình minh họa trang 51 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_012.jpg",
     "width": 395,
     "height": 226,
-    "chapter": "7",
-    "figureCode": "Hình 16b",
-    "caption": "Hình 16b: Cùng bệnh nhân 1 ngày sau tiêm hyaluronidase liều cao – tuần hoàn cải thiện rõ [tr.51].",
-    "source": ""
+    "chapter": "5",
+    "figureCode": "Hình tr.51",
+    "caption": "Hình minh họa trang 51 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_013.jpg",
-    "width": 395,
-    "height": 226,
-    "chapter": "7",
-    "figureCode": "Hình 16c",
-    "caption": "Hình 16c: Bệnh nhân 2 ngày sau điều trị – màu sắc da hồi phục gần hoàn toàn [tr.51].",
-    "source": ""
+    "width": 677,
+    "height": 331,
+    "chapter": "5",
+    "figureCode": "Hình tr.52",
+    "caption": "Hình minh họa trang 52 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_014.jpg",
-    "width": 677,
+    "width": 676,
     "height": 331,
-    "chapter": "7",
-    "figureCode": "Hình 17a",
-    "caption": "Hình 17a: Giai đoạn tiến triển livedo reticularis lan rộng vùng cánh mũi và môi trên sau tắc động mạch trụ mũi [tr.52].",
-    "source": ""
+    "chapter": "5",
+    "figureCode": "Hình tr.52",
+    "caption": "Hình minh họa trang 52 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_015.jpg",
-    "width": 676,
-    "height": 331,
-    "chapter": "7",
-    "figureCode": "Hình 17b",
-    "caption": "Hình 17b: Xuất hiện vết loét đóng vảy bờ môi trên và lành thương hoàn toàn sau điều trị bảo tồn (hyaluronidase, chườm ấm, PRP) [tr.52].",
-    "source": ""
+    "width": 552,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.53",
+    "caption": "Hình minh họa trang 53 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_016.jpg",
-    "width": 584,
-    "height": 1268,
-    "chapter": "7",
-    "figureCode": "Hình 18",
-    "caption": "Hình 18: Tắc mạch ngoại biên vùng gian mày dù điều trị muộn – sử dụng phác đồ hyaluronidase tích cực giúp hồi phục sau 1–2 tháng không để lại loét hoại tử [tr.53].",
-    "source": ""
-  },
-  {
-    "file": "img_018.jpg",
-    "width": 703,
-    "height": 436,
-    "chapter": "7",
-    "figureCode": "Hình 20",
-    "caption": "Hình 20: Biến cố tắc mạch mặt sau tiêm CaHA vùng rãnh mũi má và kết quả hồi phục hoàn toàn không di chứng [tr.57].",
-    "source": ""
+    "width": 701,
+    "height": 398,
+    "chapter": "5",
+    "figureCode": "Hình tr.55",
+    "caption": "Hình minh họa trang 55 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_017.jpg",
-    "width": 701,
-    "height": 398,
-    "chapter": "8",
-    "figureCode": "Hình 19",
-    "caption": "Hình 19: Mô phỏng thao tác cấp cứu tại chỗ tình trạng mất thị lực cấp tính sau tiêm chất làm đầy HA [tr.55].",
-    "source": ""
+    "width": 703,
+    "height": 436,
+    "chapter": "5",
+    "figureCode": "Hình tr.57",
+    "caption": "Hình minh họa trang 57 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_018.jpg",
+    "width": 442,
+    "height": 252,
+    "chapter": "6",
+    "figureCode": "Hình tr.58",
+    "caption": "Hình minh họa trang 58 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_019.jpg",
-    "width": 442,
+    "width": 443,
     "height": 252,
-    "chapter": "8",
-    "figureCode": "Hình 21a",
-    "caption": "Hình 21a: Mô phỏng xử trí mất thị lực cấp tính sau tiêm CaHA (tập trung hạ nhãn áp và đẩy cục tắc cơ học, không tiêm sau nhãn cầu) [tr.58].",
-    "source": ""
+    "chapter": "6",
+    "figureCode": "Hình tr.58",
+    "caption": "Hình minh họa trang 58 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_020.jpg",
-    "width": 443,
-    "height": 252,
-    "chapter": "8",
-    "figureCode": "Hình 21b",
-    "caption": "Hình 21b: Kỹ thuật xoa bóp nhãn cầu ấn nhẹ 1–3 mm tần số 2–3 lần/giây qua mi mắt nhắm để hạ nhãn áp và đẩy cục tắc võng mạc [tr.58].",
-    "source": ""
+    "width": 831,
+    "height": 450,
+    "chapter": "6",
+    "figureCode": "Hình tr.63",
+    "caption": "Hình minh họa trang 63 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_021.jpg",
-    "width": 831,
-    "height": 450,
-    "chapter": "9",
-    "figureCode": "Hình 22",
-    "caption": "Hình 22: Các nốt sần/u hạt vùng dưới mắt – gò má sau tiêm PLLA quan sát rõ dưới ánh sáng chiếu xiên [tr.63].",
-    "source": ""
+    "width": 838,
+    "height": 514,
+    "chapter": "6",
+    "figureCode": "Hình tr.63",
+    "caption": "Hình minh họa trang 63 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_022.jpg",
-    "width": 838,
-    "height": 514,
-    "chapter": "9",
-    "figureCode": "Hình 23",
-    "caption": "Hình 23: Cùng bệnh nhân chụp dưới ánh sáng phẳng bình thường – tổn thương khó nhận diện hơn nhiều [tr.63].",
-    "source": ""
+    "width": 458,
+    "height": 884,
+    "chapter": "6",
+    "figureCode": "Hình tr.71",
+    "caption": "Hình minh họa trang 71 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_023.jpg",
-    "width": 458,
-    "height": 884,
-    "chapter": "10",
-    "figureCode": "Hình 24",
-    "caption": "Hình 24: Phân độ mô bệnh học phản ứng u hạt do dị vật (GFBR) theo F. Duranti từ Độ I (thâm nhiễm nhẹ) đến Độ IV (u hạt bao bọc rõ dạng sarcoid) [tr.71].",
-    "source": ""
+    "width": 741,
+    "height": 549,
+    "chapter": "7",
+    "figureCode": "Hình tr.85",
+    "caption": "Hình minh họa trang 85 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_024.jpg",
     "width": 741,
-    "height": 549,
-    "chapter": "11",
-    "figureCode": "Hình 25",
-    "caption": "Hình 25: Hình ảnh siêu âm chất làm đầy HA: ba ổ túi không phản âm (anechoic) ở lớp dưới da vùng giữa mặt và một ổ lớn hơn sát màng xương [tr.85].",
-    "source": ""
+    "height": 637,
+    "chapter": "7",
+    "figureCode": "Hình tr.85",
+    "caption": "Hình minh họa trang 85 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_025.jpg",
-    "width": 741,
-    "height": 637,
-    "chapter": "11",
-    "figureCode": "Hình 26",
-    "caption": "Hình 26: Hình ảnh siêu âm chất làm đầy CaHA: dải tăng âm không đồng nhất kèm bóng cản âm phía sau che khuất lớp sâu (bên phải là mô dưới da bình thường) [tr.85].",
-    "source": ""
+    "width": 738,
+    "height": 478,
+    "chapter": "7",
+    "figureCode": "Hình tr.86",
+    "caption": "Hình minh họa trang 86 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_026.jpg",
-    "width": 738,
-    "height": 478,
-    "chapter": "11",
-    "figureCode": "Hình 27",
-    "caption": "Hình 27: Siêu âm Doppler màu trong biến cố mạch máu: động mạch giãn với tín hiệu xanh-đỏ nằm sát khối filler giảm âm bên trái [tr.86].",
-    "source": ""
+    "width": 952,
+    "height": 758,
+    "chapter": "8",
+    "figureCode": "Hình tr.99",
+    "caption": "Hình minh họa trang 99 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_027.jpg",
+    "width": 955,
+    "height": 436,
+    "chapter": "8",
+    "figureCode": "Hình tr.100",
+    "caption": "Hình minh họa trang 100 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_028.jpg",
-    "width": 955,
-    "height": 436,
-    "chapter": "12",
-    "figureCode": "Hình 29",
-    "caption": "Hình 29: Phổ điện từ (Tử ngoại – Khả kiến – Hồng ngoại) và vị trí bước sóng các thiết bị laser y tế thông dụng [tr.100].",
-    "source": ""
+    "width": 808,
+    "height": 398,
+    "chapter": "8",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình minh họa trang 102 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_029.jpg",
     "width": 808,
     "height": 398,
-    "chapter": "12",
-    "figureCode": "Hình 30a",
-    "caption": "Hình 30a: Chụp MRA 3 Tesla không cản quang lập bản đồ mạch máu mặt trước khi dựng mô hình 3D [tr.102].",
-    "source": ""
+    "chapter": "8",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình minh họa trang 102 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   },
   {
     "file": "img_030.jpg",
-    "width": 808,
-    "height": 398,
+    "width": 927,
+    "height": 1200,
     "chapter": "12",
-    "figureCode": "Hình 30b",
-    "caption": "Hình 30b: Lưới 3D động mạch mặt được chiếu phủ Thực tế tăng cường (AR) trực tiếp trên điện thoại thông minh theo thời gian thực [tr.102].",
-    "source": ""
+    "figureCode": "Hình tr.111",
+    "caption": "Hình minh họa trang 111 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_031.jpg",
+    "width": 297,
+    "height": 442,
+    "chapter": "12",
+    "figureCode": "Hình tr.115",
+    "caption": "Hình minh họa trang 115 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_032.jpg",
+    "width": 295,
+    "height": 385,
+    "chapter": "12",
+    "figureCode": "Hình tr.116",
+    "caption": "Hình minh họa trang 116 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_033.jpg",
+    "width": 213,
+    "height": 213,
+    "chapter": "12",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình minh họa trang 117 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_034.jpg",
+    "width": 195,
+    "height": 195,
+    "chapter": "12",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình minh họa trang 117 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_035.jpg",
+    "width": 194,
+    "height": 194,
+    "chapter": "12",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình minh họa trang 117 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_036.jpg",
+    "width": 196,
+    "height": 197,
+    "chapter": "12",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình minh họa trang 117 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_037.jpg",
+    "width": 198,
+    "height": 198,
+    "chapter": "12",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình minh họa trang 117 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
+  },
+  {
+    "file": "img_038.jpg",
+    "width": 927,
+    "height": 1200,
+    "chapter": "12",
+    "figureCode": "Hình tr.118",
+    "caption": "Hình minh họa trang 118 — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)",
+    "source": "Tài liệu dịch tiếng Việt — Biến chứng Chất làm đầy Mô mềm (Jani van Loghem)."
   }
 ]

@@ -1,0 +1,3341 @@
+[
+  {
+    "file": "img_001.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "1",
+    "figureCode": "Hình tr.8",
+    "caption": "Hình 1. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_002.jpg",
+    "width": 667,
+    "height": 454,
+    "chapter": "1",
+    "figureCode": "Hình tr.8",
+    "caption": "Hình 2. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_003.jpg",
+    "width": 667,
+    "height": 503,
+    "chapter": "1",
+    "figureCode": "Hình tr.9",
+    "caption": "Hình 3. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_004.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "1",
+    "figureCode": "Hình tr.9",
+    "caption": "Hình 4. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_005.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "1",
+    "figureCode": "Hình tr.10",
+    "caption": "Hình 5. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_006.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "1",
+    "figureCode": "Hình tr.10",
+    "caption": "Hình 6. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_007.jpg",
+    "width": 660,
+    "height": 492,
+    "chapter": "1",
+    "figureCode": "Hình tr.11",
+    "caption": "Hình 7. Viêm mô liên kết tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_008.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "1",
+    "figureCode": "Hình tr.11",
+    "caption": "Hình 8. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_009.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "1",
+    "figureCode": "Hình tr.12",
+    "caption": "Hình 9. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_010.jpg",
+    "width": 665,
+    "height": 477,
+    "chapter": "1",
+    "figureCode": "Hình tr.12",
+    "caption": "Hình 10. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_011.jpg",
+    "width": 665,
+    "height": 446,
+    "chapter": "1",
+    "figureCode": "Hình tr.13",
+    "caption": "Hình 11. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_012.jpg",
+    "width": 666,
+    "height": 444,
+    "chapter": "1",
+    "figureCode": "Hình tr.13",
+    "caption": "Hình 12. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_013.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "1",
+    "figureCode": "Hình tr.14",
+    "caption": "Hình 13. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_014.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "1",
+    "figureCode": "Hình tr.14",
+    "caption": "Hình 14. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_015.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "1",
+    "figureCode": "Hình tr.15",
+    "caption": "Hình 15. Ung thư biểu mô tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_016.jpg",
+    "width": 666,
+    "height": 501,
+    "chapter": "1",
+    "figureCode": "Hình tr.15",
+    "caption": "Hình 16. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_017.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "1",
+    "figureCode": "Hình tr.16",
+    "caption": "Hình 17. Ung thư biểu mô tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_018.jpg",
+    "width": 668,
+    "height": 503,
+    "chapter": "1",
+    "figureCode": "Hình tr.16",
+    "caption": "Hình 18. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_019.jpg",
+    "width": 665,
+    "height": 477,
+    "chapter": "1",
+    "figureCode": "Hình tr.17",
+    "caption": "Hình 19. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_020.jpg",
+    "width": 665,
+    "height": 477,
+    "chapter": "1",
+    "figureCode": "Hình tr.17",
+    "caption": "Hình 20. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_021.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "1",
+    "figureCode": "Hình tr.18",
+    "caption": "Hình 21. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_022.jpg",
+    "width": 665,
+    "height": 477,
+    "chapter": "1",
+    "figureCode": "Hình tr.18",
+    "caption": "Hình 22. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_023.jpg",
+    "width": 665,
+    "height": 477,
+    "chapter": "1",
+    "figureCode": "Hình tr.19",
+    "caption": "Hình 23. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_024.jpg",
+    "width": 657,
+    "height": 438,
+    "chapter": "1",
+    "figureCode": "Hình tr.19",
+    "caption": "Hình 24. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_025.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "1",
+    "figureCode": "Hình tr.20",
+    "caption": "Hình 25. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_026.jpg",
+    "width": 665,
+    "height": 477,
+    "chapter": "1",
+    "figureCode": "Hình tr.20",
+    "caption": "Hình 26. Ung thư biểu mô tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_027.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "1",
+    "figureCode": "Hình tr.21",
+    "caption": "Hình 27. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_028.jpg",
+    "width": 666,
+    "height": 500,
+    "chapter": "1",
+    "figureCode": "Hình tr.21",
+    "caption": "Hình 28. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_029.jpg",
+    "width": 665,
+    "height": 477,
+    "chapter": "1",
+    "figureCode": "Hình tr.22",
+    "caption": "Hình 29. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_030.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "1",
+    "figureCode": "Hình tr.22",
+    "caption": "Hình 30. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_031.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "1",
+    "figureCode": "Hình tr.23",
+    "caption": "Hình 31. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_032.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "1",
+    "figureCode": "Hình tr.23",
+    "caption": "Hình 32. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_033.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "1",
+    "figureCode": "Hình tr.24",
+    "caption": "Hình minh họa trang 24 — Soi da Căn bản: Dermoscopy The Essentials (Soyer)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_034.jpg",
+    "width": 665,
+    "height": 477,
+    "chapter": "2",
+    "figureCode": "Hình tr.24",
+    "caption": "Hình 34. Ung thư biểu mô tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_035.jpg",
+    "width": 665,
+    "height": 477,
+    "chapter": "2",
+    "figureCode": "Hình tr.25",
+    "caption": "Hình 35. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_036.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "2",
+    "figureCode": "Hình tr.25",
+    "caption": "Hình 36. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_037.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "2",
+    "figureCode": "Hình tr.26",
+    "caption": "Hình 37. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_038.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "2",
+    "figureCode": "Hình tr.26",
+    "caption": "Hình 38. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_039.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "2",
+    "figureCode": "Hình tr.27",
+    "caption": "Hình 39. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_040.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "2",
+    "figureCode": "Hình tr.27",
+    "caption": "Hình 40. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_041.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "2",
+    "figureCode": "Hình tr.28",
+    "caption": "Hình 41. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_042.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "2",
+    "figureCode": "Hình tr.28",
+    "caption": "Hình 42. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_043.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "2",
+    "figureCode": "Hình tr.29",
+    "caption": "Hình 43. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_044.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "2",
+    "figureCode": "Hình tr.29",
+    "caption": "Hình 44. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_045.jpg",
+    "width": 665,
+    "height": 465,
+    "chapter": "2",
+    "figureCode": "Hình tr.30",
+    "caption": "Hình 45. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_046.jpg",
+    "width": 665,
+    "height": 446,
+    "chapter": "2",
+    "figureCode": "Hình tr.30",
+    "caption": "Hình 46. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_047.jpg",
+    "width": 665,
+    "height": 477,
+    "chapter": "2",
+    "figureCode": "Hình tr.31",
+    "caption": "Hình 47. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_048.jpg",
+    "width": 665,
+    "height": 860,
+    "chapter": "2",
+    "figureCode": "Hình tr.31",
+    "caption": "Hình minh họa trang 31 — Soi da Căn bản: Dermoscopy The Essentials (Soyer)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_049.jpg",
+    "width": 666,
+    "height": 502,
+    "chapter": "2",
+    "figureCode": "Hình tr.32",
+    "caption": "Hình 49. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_050.jpg",
+    "width": 665,
+    "height": 479,
+    "chapter": "2",
+    "figureCode": "Hình tr.32",
+    "caption": "Hình 50. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_051.jpg",
+    "width": 593,
+    "height": 502,
+    "chapter": "2",
+    "figureCode": "Hình tr.33",
+    "caption": "Hình 51. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_052.jpg",
+    "width": 666,
+    "height": 502,
+    "chapter": "2",
+    "figureCode": "Hình tr.33",
+    "caption": "Hình 52. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_053.jpg",
+    "width": 667,
+    "height": 469,
+    "chapter": "2",
+    "figureCode": "Hình tr.34",
+    "caption": "Hình 53. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_054.jpg",
+    "width": 666,
+    "height": 501,
+    "chapter": "2",
+    "figureCode": "Hình tr.34",
+    "caption": "Hình 54. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_055.jpg",
+    "width": 666,
+    "height": 502,
+    "chapter": "2",
+    "figureCode": "Hình tr.35",
+    "caption": "Hình 55. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_056.jpg",
+    "width": 666,
+    "height": 479,
+    "chapter": "2",
+    "figureCode": "Hình tr.35",
+    "caption": "Hình 56. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_057.jpg",
+    "width": 665,
+    "height": 502,
+    "chapter": "2",
+    "figureCode": "Hình tr.36",
+    "caption": "Hình 57. Ung thư biểu mô tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_058.jpg",
+    "width": 665,
+    "height": 445,
+    "chapter": "2",
+    "figureCode": "Hình tr.36",
+    "caption": "Hình 58. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_059.jpg",
+    "width": 666,
+    "height": 478,
+    "chapter": "2",
+    "figureCode": "Hình tr.37",
+    "caption": "Hình 59. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_060.jpg",
+    "width": 593,
+    "height": 431,
+    "chapter": "2",
+    "figureCode": "Hình tr.37",
+    "caption": "Hình 60. Ung thư biểu mô tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_061.jpg",
+    "width": 667,
+    "height": 449,
+    "chapter": "2",
+    "figureCode": "Hình tr.39",
+    "caption": "Hình 61. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_062.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "2",
+    "figureCode": "Hình tr.39",
+    "caption": "Hình 62. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_063.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "2",
+    "figureCode": "Hình tr.40",
+    "caption": "Hình 63. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_064.jpg",
+    "width": 667,
+    "height": 447,
+    "chapter": "2",
+    "figureCode": "Hình tr.40",
+    "caption": "Hình 64. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_065.jpg",
+    "width": 665,
+    "height": 447,
+    "chapter": "2",
+    "figureCode": "Hình tr.41",
+    "caption": "Hình 65. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_066.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "2",
+    "figureCode": "Hình tr.41",
+    "caption": "Hình 66. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_067.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "2",
+    "figureCode": "Hình tr.42",
+    "caption": "Hình 67. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_068.jpg",
+    "width": 655,
+    "height": 493,
+    "chapter": "2",
+    "figureCode": "Hình tr.42",
+    "caption": "Hình 68. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_069.jpg",
+    "width": 655,
+    "height": 493,
+    "chapter": "2",
+    "figureCode": "Hình tr.43",
+    "caption": "Hình 69. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_070.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "2",
+    "figureCode": "Hình tr.43",
+    "caption": "Hình minh họa trang 43 — Soi da Căn bản: Dermoscopy The Essentials (Soyer)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_071.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "3",
+    "figureCode": "Hình tr.44",
+    "caption": "Hình 71. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_072.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "3",
+    "figureCode": "Hình tr.44",
+    "caption": "Hình 72. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_073.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "3",
+    "figureCode": "Hình tr.45",
+    "caption": "Hình 73. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_074.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "3",
+    "figureCode": "Hình tr.45",
+    "caption": "Hình 74. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_075.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "3",
+    "figureCode": "Hình tr.46",
+    "caption": "Hình 75. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_076.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "3",
+    "figureCode": "Hình tr.46",
+    "caption": "Hình 76. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_077.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "3",
+    "figureCode": "Hình tr.47",
+    "caption": "Hình 77. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_078.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "3",
+    "figureCode": "Hình tr.47",
+    "caption": "Hình 78. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_079.jpg",
+    "width": 667,
+    "height": 449,
+    "chapter": "3",
+    "figureCode": "Hình tr.48",
+    "caption": "Hình 79. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_080.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "3",
+    "figureCode": "Hình tr.48",
+    "caption": "Hình 80. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_081.jpg",
+    "width": 667,
+    "height": 501,
+    "chapter": "3",
+    "figureCode": "Hình tr.49",
+    "caption": "Hình 81. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_082.jpg",
+    "width": 667,
+    "height": 501,
+    "chapter": "3",
+    "figureCode": "Hình tr.49",
+    "caption": "Hình 82. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_083.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "3",
+    "figureCode": "Hình tr.50",
+    "caption": "Hình 83. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_084.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "3",
+    "figureCode": "Hình tr.50",
+    "caption": "Hình 84. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_085.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "3",
+    "figureCode": "Hình tr.51",
+    "caption": "Hình 85. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_086.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "3",
+    "figureCode": "Hình tr.51",
+    "caption": "Hình 86. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_087.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "3",
+    "figureCode": "Hình tr.52",
+    "caption": "Hình 87. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_088.jpg",
+    "width": 665,
+    "height": 445,
+    "chapter": "3",
+    "figureCode": "Hình tr.52",
+    "caption": "Hình 88. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_089.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "3",
+    "figureCode": "Hình tr.53",
+    "caption": "Hình 89. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_090.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "3",
+    "figureCode": "Hình tr.53",
+    "caption": "Hình 90. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_091.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "3",
+    "figureCode": "Hình tr.54",
+    "caption": "Hình 91. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_092.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "3",
+    "figureCode": "Hình tr.54",
+    "caption": "Hình 92. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_093.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "3",
+    "figureCode": "Hình tr.55",
+    "caption": "Hình 93. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_094.jpg",
+    "width": 666,
+    "height": 502,
+    "chapter": "3",
+    "figureCode": "Hình tr.55",
+    "caption": "Hình 94. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_095.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "3",
+    "figureCode": "Hình tr.56",
+    "caption": "Hình 95. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_096.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "3",
+    "figureCode": "Hình tr.56",
+    "caption": "Hình 96. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_097.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "3",
+    "figureCode": "Hình tr.57",
+    "caption": "Hình 97. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_098.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "3",
+    "figureCode": "Hình tr.57",
+    "caption": "Hình 98. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_099.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "3",
+    "figureCode": "Hình tr.58",
+    "caption": "Hình 99. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_100.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "3",
+    "figureCode": "Hình tr.58",
+    "caption": "Hình 100. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_101.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "3",
+    "figureCode": "Hình tr.59",
+    "caption": "Hình 101. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_102.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "3",
+    "figureCode": "Hình tr.59",
+    "caption": "Hình 102. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_103.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "3",
+    "figureCode": "Hình tr.60",
+    "caption": "Hình 103. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_104.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "3",
+    "figureCode": "Hình tr.60",
+    "caption": "Hình 104. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_105.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "3",
+    "figureCode": "Hình tr.61",
+    "caption": "Hình 105. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_106.jpg",
+    "width": 665,
+    "height": 447,
+    "chapter": "3",
+    "figureCode": "Hình tr.61",
+    "caption": "Hình 106. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_107.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "3",
+    "figureCode": "Hình tr.62",
+    "caption": "Hình 107. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_108.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "3",
+    "figureCode": "Hình tr.62",
+    "caption": "Hình 108. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_109.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "4",
+    "figureCode": "Hình tr.63",
+    "caption": "Hình 109. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_110.jpg",
+    "width": 665,
+    "height": 447,
+    "chapter": "4",
+    "figureCode": "Hình tr.63",
+    "caption": "Hình 110. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_111.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "4",
+    "figureCode": "Hình tr.64",
+    "caption": "Hình 111. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_112.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "4",
+    "figureCode": "Hình tr.64",
+    "caption": "Hình 112. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_113.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "4",
+    "figureCode": "Hình tr.65",
+    "caption": "Hình 113. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_114.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "4",
+    "figureCode": "Hình tr.65",
+    "caption": "Hình 114. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_115.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "4",
+    "figureCode": "Hình tr.66",
+    "caption": "Hình 115. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_116.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "4",
+    "figureCode": "Hình tr.66",
+    "caption": "Hình 116. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_117.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "4",
+    "figureCode": "Hình tr.67",
+    "caption": "Hình 117. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_118.jpg",
+    "width": 665,
+    "height": 447,
+    "chapter": "4",
+    "figureCode": "Hình tr.67",
+    "caption": "Hình 118. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_119.jpg",
+    "width": 668,
+    "height": 503,
+    "chapter": "4",
+    "figureCode": "Hình tr.68",
+    "caption": "Hình 119. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_120.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "4",
+    "figureCode": "Hình tr.68",
+    "caption": "Hình 120. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_121.jpg",
+    "width": 664,
+    "height": 447,
+    "chapter": "4",
+    "figureCode": "Hình tr.69",
+    "caption": "Hình 121. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_122.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "4",
+    "figureCode": "Hình tr.69",
+    "caption": "Hình 122. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_123.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "4",
+    "figureCode": "Hình tr.70",
+    "caption": "Hình 123. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_124.jpg",
+    "width": 669,
+    "height": 504,
+    "chapter": "4",
+    "figureCode": "Hình tr.70",
+    "caption": "Hình 124. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_125.jpg",
+    "width": 664,
+    "height": 447,
+    "chapter": "4",
+    "figureCode": "Hình tr.71",
+    "caption": "Hình 125. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_126.jpg",
+    "width": 666,
+    "height": 449,
+    "chapter": "4",
+    "figureCode": "Hình tr.71",
+    "caption": "Hình 126. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_127.jpg",
+    "width": 593,
+    "height": 431,
+    "chapter": "4",
+    "figureCode": "Hình tr.72",
+    "caption": "Hình 127. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_128.jpg",
+    "width": 665,
+    "height": 441,
+    "chapter": "4",
+    "figureCode": "Hình tr.72",
+    "caption": "Hình 128. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_129.jpg",
+    "width": 666,
+    "height": 448,
+    "chapter": "4",
+    "figureCode": "Hình tr.73",
+    "caption": "Hình 129. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_130.jpg",
+    "width": 665,
+    "height": 445,
+    "chapter": "4",
+    "figureCode": "Hình tr.73",
+    "caption": "Hình 130. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_131.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "4",
+    "figureCode": "Hình tr.74",
+    "caption": "Hình 131. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_132.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "4",
+    "figureCode": "Hình tr.74",
+    "caption": "Hình 132. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_133.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "4",
+    "figureCode": "Hình tr.75",
+    "caption": "Hình 133. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_134.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "4",
+    "figureCode": "Hình tr.75",
+    "caption": "Hình 134. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_135.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "4",
+    "figureCode": "Hình tr.76",
+    "caption": "Hình 135. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_136.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "4",
+    "figureCode": "Hình tr.76",
+    "caption": "Hình 136. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_137.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "4",
+    "figureCode": "Hình tr.77",
+    "caption": "Hình 137. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_138.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "4",
+    "figureCode": "Hình tr.77",
+    "caption": "Hình 138. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_139.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "4",
+    "figureCode": "Hình tr.78",
+    "caption": "Hình 139. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_140.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "4",
+    "figureCode": "Hình tr.78",
+    "caption": "Hình 140. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_141.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "4",
+    "figureCode": "Hình tr.79",
+    "caption": "Hình 141. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_142.jpg",
+    "width": 664,
+    "height": 447,
+    "chapter": "4",
+    "figureCode": "Hình tr.79",
+    "caption": "Hình 142. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_143.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "4",
+    "figureCode": "Hình tr.80",
+    "caption": "Hình 143. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_144.jpg",
+    "width": 667,
+    "height": 501,
+    "chapter": "4",
+    "figureCode": "Hình tr.80",
+    "caption": "Hình 144. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_145.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "4",
+    "figureCode": "Hình tr.81",
+    "caption": "Hình 145. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_146.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "4",
+    "figureCode": "Hình tr.81",
+    "caption": "Hình 146. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_147.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "4",
+    "figureCode": "Hình tr.82",
+    "caption": "Hình 147. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_148.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "5",
+    "figureCode": "Hình tr.82",
+    "caption": "Hình 148. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_149.jpg",
+    "width": 672,
+    "height": 453,
+    "chapter": "5",
+    "figureCode": "Hình tr.84",
+    "caption": "Hình 149. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_150.jpg",
+    "width": 665,
+    "height": 502,
+    "chapter": "5",
+    "figureCode": "Hình tr.84",
+    "caption": "Hình 150 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_151.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "5",
+    "figureCode": "Hình tr.85",
+    "caption": "Hình 151 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_152.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "5",
+    "figureCode": "Hình tr.85",
+    "caption": "Hình 152. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_153.jpg",
+    "width": 667,
+    "height": 449,
+    "chapter": "5",
+    "figureCode": "Hình tr.86",
+    "caption": "Hình 153 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_154.jpg",
+    "width": 667,
+    "height": 451,
+    "chapter": "5",
+    "figureCode": "Hình tr.86",
+    "caption": "Hình 154 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_155.jpg",
+    "width": 667,
+    "height": 450,
+    "chapter": "5",
+    "figureCode": "Hình tr.87",
+    "caption": "Hình 155 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_156.jpg",
+    "width": 669,
+    "height": 451,
+    "chapter": "5",
+    "figureCode": "Hình tr.87",
+    "caption": "Hình 156. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_157.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "5",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình 157 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_158.jpg",
+    "width": 667,
+    "height": 449,
+    "chapter": "5",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình 158 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_159.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "5",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình 159 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_160.jpg",
+    "width": 666,
+    "height": 501,
+    "chapter": "5",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình 160 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_161.jpg",
+    "width": 666,
+    "height": 445,
+    "chapter": "5",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình 161 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_162.jpg",
+    "width": 667,
+    "height": 449,
+    "chapter": "5",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình 162. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_163.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "5",
+    "figureCode": "Hình tr.91",
+    "caption": "Hình 163 U ác tính hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_164.jpg",
+    "width": 669,
+    "height": 451,
+    "chapter": "5",
+    "figureCode": "Hình tr.91",
+    "caption": "Hình 164 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_165.jpg",
+    "width": 666,
+    "height": 445,
+    "chapter": "5",
+    "figureCode": "Hình tr.92",
+    "caption": "Hình 165 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_166.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "5",
+    "figureCode": "Hình tr.92",
+    "caption": "Hình 166 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_167.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "5",
+    "figureCode": "Hình tr.93",
+    "caption": "Hình 167 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_168.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "5",
+    "figureCode": "Hình tr.93",
+    "caption": "Hình 168 U hắc tố. Tổn thương có sắc tố đậm này dễ dàng được nhận biết là u hắc tố hoặc ung thư biểu mô tế bào đáy có sắc tố. Việc phân biệt giữa hai tổn thương ác tính này thường không thể xác định chỉ dựa trên các tiêu chí soi da, như quan sát này đã chứng m",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_169.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "5",
+    "figureCode": "Hình tr.94",
+    "caption": "Hình 169 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_170.jpg",
+    "width": 669,
+    "height": 451,
+    "chapter": "5",
+    "figureCode": "Hình tr.94",
+    "caption": "Hình 170 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_171.jpg",
+    "width": 669,
+    "height": 450,
+    "chapter": "5",
+    "figureCode": "Hình tr.95",
+    "caption": "Hình 171 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_172.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "5",
+    "figureCode": "Hình tr.95",
+    "caption": "Hình 172. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_173.jpg",
+    "width": 669,
+    "height": 450,
+    "chapter": "5",
+    "figureCode": "Hình tr.96",
+    "caption": "Hình 173 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_174.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "5",
+    "figureCode": "Hình tr.96",
+    "caption": "Hình 174 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_175.jpg",
+    "width": 646,
+    "height": 487,
+    "chapter": "5",
+    "figureCode": "Hình tr.97",
+    "caption": "Hình 175 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_176.jpg",
+    "width": 646,
+    "height": 486,
+    "chapter": "5",
+    "figureCode": "Hình tr.97",
+    "caption": "Hình 176 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_177.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "5",
+    "figureCode": "Hình tr.99",
+    "caption": "Hình 177 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_178.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "5",
+    "figureCode": "Hình tr.99",
+    "caption": "Hình 178 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_179.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "5",
+    "figureCode": "Hình tr.100",
+    "caption": "Hình 179 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_180.jpg",
+    "width": 665,
+    "height": 448,
+    "chapter": "5",
+    "figureCode": "Hình tr.100",
+    "caption": "Hình 180 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_181.jpg",
+    "width": 669,
+    "height": 450,
+    "chapter": "5",
+    "figureCode": "Hình tr.101",
+    "caption": "Hình 181 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_182.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "6",
+    "figureCode": "Hình tr.101",
+    "caption": "Hình 182. U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_183.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "6",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình 183. Tổn thương tiền ung thư da do ánh nắng mặt trời có sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_184.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "6",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình 184. Tàn nhang do ánh nắng mặt trời.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_185.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "6",
+    "figureCode": "Hình tr.103",
+    "caption": "Hình 185. Tàn nhang do ánh nắng mặt trời.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_186.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "6",
+    "figureCode": "Hình tr.103",
+    "caption": "Hình 186. Tàn nhang do ánh nắng mặt trời.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_187.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "6",
+    "figureCode": "Hình tr.104",
+    "caption": "Hình 187. Tổn thương dày sừng tiết bã phát triển từ đốm nâu do ánh nắng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_188.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "6",
+    "figureCode": "Hình tr.104",
+    "caption": "Hình 188. Tổn thương tiền ung thư da do ánh nắng mặt trời có sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_189.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "6",
+    "figureCode": "Hình tr.106",
+    "caption": "Hình 189. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_190.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "6",
+    "figureCode": "Hình tr.106",
+    "caption": "Hình 190. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_191.jpg",
+    "width": 634,
+    "height": 477,
+    "chapter": "6",
+    "figureCode": "Hình tr.107",
+    "caption": "Hình 191. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_192.jpg",
+    "width": 634,
+    "height": 478,
+    "chapter": "6",
+    "figureCode": "Hình tr.107",
+    "caption": "Hình 192. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_193.jpg",
+    "width": 646,
+    "height": 486,
+    "chapter": "6",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình 193. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_194.jpg",
+    "width": 646,
+    "height": 486,
+    "chapter": "6",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình 194. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_195.jpg",
+    "width": 666,
+    "height": 448,
+    "chapter": "6",
+    "figureCode": "Hình tr.109",
+    "caption": "Hình 195. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_196.jpg",
+    "width": 666,
+    "height": 449,
+    "chapter": "6",
+    "figureCode": "Hình tr.109",
+    "caption": "Hình 196. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_197.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "6",
+    "figureCode": "Hình tr.110",
+    "caption": "Hình 197. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_198.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "6",
+    "figureCode": "Hình tr.110",
+    "caption": "Hình 198. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_199.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "6",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình 199 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_200.jpg",
+    "width": 663,
+    "height": 443,
+    "chapter": "6",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình 200 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_201.jpg",
+    "width": 669,
+    "height": 450,
+    "chapter": "6",
+    "figureCode": "Hình tr.113",
+    "caption": "Hình 201 Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_202.jpg",
+    "width": 667,
+    "height": 451,
+    "chapter": "6",
+    "figureCode": "Hình tr.113",
+    "caption": "Hình 202. Ung thư biểu mô tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_203.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "6",
+    "figureCode": "Hình tr.114",
+    "caption": "Hình 203. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_204.jpg",
+    "width": 664,
+    "height": 443,
+    "chapter": "6",
+    "figureCode": "Hình tr.114",
+    "caption": "Hình 204 Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_205.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "6",
+    "figureCode": "Hình tr.115",
+    "caption": "Hình 205. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_206.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "6",
+    "figureCode": "Hình tr.115",
+    "caption": "Hình 206. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_207.jpg",
+    "width": 666,
+    "height": 444,
+    "chapter": "6",
+    "figureCode": "Hình tr.116",
+    "caption": "Hình 207. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_208.jpg",
+    "width": 667,
+    "height": 503,
+    "chapter": "6",
+    "figureCode": "Hình tr.116",
+    "caption": "Hình 208. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_209.jpg",
+    "width": 665,
+    "height": 445,
+    "chapter": "6",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình 209. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_210.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "6",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình 210. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_211.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "6",
+    "figureCode": "Hình tr.118",
+    "caption": "Hình 211 Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_212.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "6",
+    "figureCode": "Hình tr.118",
+    "caption": "Hình 212. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_213.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "6",
+    "figureCode": "Hình tr.119",
+    "caption": "Hình 213. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_214.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "6",
+    "figureCode": "Hình tr.119",
+    "caption": "Hình 214. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_215.jpg",
+    "width": 666,
+    "height": 452,
+    "chapter": "6",
+    "figureCode": "Hình tr.120",
+    "caption": "Hình 215. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_216.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.120",
+    "caption": "Hình 216. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_217.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "7",
+    "figureCode": "Hình tr.121",
+    "caption": "Hình 217. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_218.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.121",
+    "caption": "Hình 218. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_219.jpg",
+    "width": 667,
+    "height": 446,
+    "chapter": "7",
+    "figureCode": "Hình tr.122",
+    "caption": "Hình 219. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_220.jpg",
+    "width": 666,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.122",
+    "caption": "Hình 220. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_221.jpg",
+    "width": 667,
+    "height": 450,
+    "chapter": "7",
+    "figureCode": "Hình tr.123",
+    "caption": "Hình 221. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_222.jpg",
+    "width": 666,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.123",
+    "caption": "Hình 222. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_223.jpg",
+    "width": 667,
+    "height": 450,
+    "chapter": "7",
+    "figureCode": "Hình tr.124",
+    "caption": "Hình 223. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_224.jpg",
+    "width": 667,
+    "height": 451,
+    "chapter": "7",
+    "figureCode": "Hình tr.124",
+    "caption": "Hình 224. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_225.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.125",
+    "caption": "Hình 225. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_226.jpg",
+    "width": 667,
+    "height": 451,
+    "chapter": "7",
+    "figureCode": "Hình tr.125",
+    "caption": "Hình 226. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_227.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.126",
+    "caption": "Hình 227. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_228.jpg",
+    "width": 667,
+    "height": 451,
+    "chapter": "7",
+    "figureCode": "Hình tr.126",
+    "caption": "Hình 228. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_229.jpg",
+    "width": 667,
+    "height": 450,
+    "chapter": "7",
+    "figureCode": "Hình tr.127",
+    "caption": "Hình 229. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_230.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "7",
+    "figureCode": "Hình tr.127",
+    "caption": "Hình 230. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_231.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.128",
+    "caption": "Hình 231. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_232.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.128",
+    "caption": "Hình 232. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_233.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.129",
+    "caption": "Hình 233. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_234.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "7",
+    "figureCode": "Hình tr.129",
+    "caption": "Hình 234. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_235.jpg",
+    "width": 666,
+    "height": 501,
+    "chapter": "7",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình 235. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_236.jpg",
+    "width": 667,
+    "height": 445,
+    "chapter": "7",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình 236. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_237.jpg",
+    "width": 691,
+    "height": 522,
+    "chapter": "7",
+    "figureCode": "Hình tr.131",
+    "caption": "Hình 237. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_238.jpg",
+    "width": 667,
+    "height": 451,
+    "chapter": "7",
+    "figureCode": "Hình tr.131",
+    "caption": "Hình 238. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_239.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.132",
+    "caption": "Hình 239. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_240.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "7",
+    "figureCode": "Hình tr.132",
+    "caption": "Hình 240. Viêm mô dày sừng tiết bã. Đây là trường hợp cuối cùng trong loạt bài về dày sừng tiết bã và rõ ràng chúng tôi muốn chia sẻ với các bạn một ví dụ gây tranh cãi. Tương tự như Hình 233, dày sừng tiết bã này bao gồm một vùng sắc tố lan tỏa với các vùng m",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_241.jpg",
+    "width": 667,
+    "height": 450,
+    "chapter": "7",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình 241. U mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_242.jpg",
+    "width": 666,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình 242. U mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_243.jpg",
+    "width": 667,
+    "height": 449,
+    "chapter": "7",
+    "figureCode": "Hình tr.134",
+    "caption": "Hình 243. U mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_244.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "7",
+    "figureCode": "Hình tr.134",
+    "caption": "Hình 244. U mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_245.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "7",
+    "figureCode": "Hình tr.135",
+    "caption": "Hình 245 U xơ mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_246.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "8",
+    "figureCode": "Hình tr.135",
+    "caption": "Hình 246. U mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_247.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "8",
+    "figureCode": "Hình tr.136",
+    "caption": "Hình 247. U mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_248.jpg",
+    "width": 665,
+    "height": 446,
+    "chapter": "8",
+    "figureCode": "Hình tr.136",
+    "caption": "Hình 248. U mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_249.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "8",
+    "figureCode": "Hình tr.137",
+    "caption": "Hình 249. U mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_250.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "8",
+    "figureCode": "Hình tr.137",
+    "caption": "Hình 250. U mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_251.jpg",
+    "width": 664,
+    "height": 463,
+    "chapter": "8",
+    "figureCode": "Hình tr.138",
+    "caption": "Hình 251. U mạch máu.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_252.jpg",
+    "width": 667,
+    "height": 451,
+    "chapter": "8",
+    "figureCode": "Hình tr.138",
+    "caption": "Hình 252. U hạt mủ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_253.jpg",
+    "width": 667,
+    "height": 449,
+    "chapter": "8",
+    "figureCode": "Hình tr.139",
+    "caption": "Hình 253. U sarcom Kaposi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_254.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "8",
+    "figureCode": "Hình tr.139",
+    "caption": "Hình 254. U mạch máu. Đây là một ví dụ khác cho thấy hình ảnh lâm sàng và soi da rất đáng ngờ, vì vậy chúng tôi đã gióng lên hồi chuông cảnh báo. Giống như các hình ảnh trước, tổn thương mạch máu này biểu hiện các khoảng trống màu đỏ- xanh với các vùng xơ hóa ",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_255.jpg",
+    "width": 667,
+    "height": 450,
+    "chapter": "8",
+    "figureCode": "Hình tr.140",
+    "caption": "Hình 255 U xơ da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_256.jpg",
+    "width": 667,
+    "height": 451,
+    "chapter": "8",
+    "figureCode": "Hình tr.140",
+    "caption": "Hình 256 U xơ da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_257.jpg",
+    "width": 667,
+    "height": 450,
+    "chapter": "8",
+    "figureCode": "Hình tr.141",
+    "caption": "Hình 257 U xơ da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_258.jpg",
+    "width": 667,
+    "height": 451,
+    "chapter": "8",
+    "figureCode": "Hình tr.141",
+    "caption": "Hình 258 U xơ da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_259.jpg",
+    "width": 667,
+    "height": 502,
+    "chapter": "8",
+    "figureCode": "Hình tr.142",
+    "caption": "Hình 260 U xơ da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_260.jpg",
+    "width": 664,
+    "height": 446,
+    "chapter": "8",
+    "figureCode": "Hình tr.144",
+    "caption": "Hình 261. Nốt ruồi bẩm sinh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_261.jpg",
+    "width": 665,
+    "height": 446,
+    "chapter": "8",
+    "figureCode": "Hình tr.144",
+    "caption": "Hình 262. U hắc tố tại chỗ phát sinh từ một nốt ruồi bẩm sinh nhỏ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_262.jpg",
+    "width": 591,
+    "height": 445,
+    "chapter": "8",
+    "figureCode": "Hình tr.145",
+    "caption": "Hình 263. Nốt ruồi Spitz có sắc tố (Nốt ruồi Reed).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_263.jpg",
+    "width": 670,
+    "height": 448,
+    "chapter": "8",
+    "figureCode": "Hình tr.145",
+    "caption": "Hình 264. Nốt ruồi Spitz phẳng không sắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_264.jpg",
+    "width": 666,
+    "height": 446,
+    "chapter": "8",
+    "figureCode": "Hình tr.146",
+    "caption": "Hình 265. U Spitz không sắc tố không điển hình.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_265.jpg",
+    "width": 666,
+    "height": 480,
+    "chapter": "8",
+    "figureCode": "Hình tr.146",
+    "caption": "Hình 266 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_266.jpg",
+    "width": 919,
+    "height": 615,
+    "chapter": "8",
+    "figureCode": "Hình tr.147",
+    "caption": "Hình 267. Các nốt ruồi thông thường.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_267.jpg",
+    "width": 689,
+    "height": 460,
+    "chapter": "8",
+    "figureCode": "Hình tr.149",
+    "caption": "Hình 268. Chẩn đoán lâm sàng của bạn là gì?",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_268.jpg",
+    "width": 658,
+    "height": 482,
+    "chapter": "8",
+    "figureCode": "Hình tr.149",
+    "caption": "Hình 269. Chẩn đoán lâm sàng của bạn là gì?",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_269.jpg",
+    "width": 692,
+    "height": 482,
+    "chapter": "8",
+    "figureCode": "Hình tr.150",
+    "caption": "Hình 270 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_270.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "8",
+    "figureCode": "Hình tr.150",
+    "caption": "Hình 271 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_271.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "8",
+    "figureCode": "Hình tr.151",
+    "caption": "Hình 272. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_272.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "8",
+    "figureCode": "Hình tr.151",
+    "caption": "Hình 273. Nốt ruồi Spitz.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_273.jpg",
+    "width": 676,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.153",
+    "caption": "Hình 274. Tàn nhang dạng đốm mực.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_274.jpg",
+    "width": 676,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.153",
+    "caption": "Hình 275. Tàn nhang dạng đốm mực.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_275.jpg",
+    "width": 676,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.154",
+    "caption": "Hình 276. Tàn nhang do mực.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_276.jpg",
+    "width": 675,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.154",
+    "caption": "Hình 277. Tàn nhang dạng đốm mực.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_277.jpg",
+    "width": 641,
+    "height": 482,
+    "chapter": "8",
+    "figureCode": "Hình tr.155",
+    "caption": "Hình 278. Nốt ruồi Clark (loạn sản).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_278.jpg",
+    "width": 676,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.155",
+    "caption": "Hình 279 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_279.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "8",
+    "figureCode": "Hình tr.157",
+    "caption": "Hình 280 U hắc tố dạng nốt trên mặt.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_280.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "8",
+    "figureCode": "Hình tr.157",
+    "caption": "Hình 281. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_281.jpg",
+    "width": 674,
+    "height": 454,
+    "chapter": "8",
+    "figureCode": "Hình tr.158",
+    "caption": "Hình 282 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_282.jpg",
+    "width": 675,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.158",
+    "caption": "Hình 283. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_283.jpg",
+    "width": 666,
+    "height": 444,
+    "chapter": "8",
+    "figureCode": "Hình tr.159",
+    "caption": "Hình 284 Di căn u hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_284.jpg",
+    "width": 676,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.159",
+    "caption": "Hình 285. Nốt ruồi xanh.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_285.jpg",
+    "width": 676,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.161",
+    "caption": "Hình 286 U hắc tố tại chỗ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_286.jpg",
+    "width": 676,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.161",
+    "caption": "Hình 287. Nốt ruồi Clark (loạn sản).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_287.jpg",
+    "width": 641,
+    "height": 483,
+    "chapter": "8",
+    "figureCode": "Hình tr.162",
+    "caption": "Hình 288. Nốt ruồi Clark (loạn sản).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_288.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "8",
+    "figureCode": "Hình tr.162",
+    "caption": "Hình 289 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_289.jpg",
+    "width": 676,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.163",
+    "caption": "Hình 290 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_290.jpg",
+    "width": 677,
+    "height": 486,
+    "chapter": "8",
+    "figureCode": "Hình tr.163",
+    "caption": "Hình 291 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_291.jpg",
+    "width": 676,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.165",
+    "caption": "Hình 292. Nốt ruồi Spitz.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_292.jpg",
+    "width": 674,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.165",
+    "caption": "Hình 293 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_293.jpg",
+    "width": 677,
+    "height": 486,
+    "chapter": "8",
+    "figureCode": "Hình tr.166",
+    "caption": "Hình 294. Nốt ruồi Spitz.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_294.jpg",
+    "width": 675,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.166",
+    "caption": "Hình 295 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_295.jpg",
+    "width": 676,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.167",
+    "caption": "Hình 296. Nốt ruồi Spitz.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_296.jpg",
+    "width": 676,
+    "height": 484,
+    "chapter": "8",
+    "figureCode": "Hình tr.167",
+    "caption": "Hình 297 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_297.jpg",
+    "width": 666,
+    "height": 446,
+    "chapter": "8",
+    "figureCode": "Hình tr.169",
+    "caption": "Hình. 298 Sutton nevus (quầng nevus).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_298.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "8",
+    "figureCode": "Hình tr.169",
+    "caption": "Hình 299. Nốt ruồi Meyerson.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_299.jpg",
+    "width": 666,
+    "height": 446,
+    "chapter": "9",
+    "figureCode": "Hình tr.170",
+    "caption": "Hình 300. Nốt ruồi hình bia chứa hemosiderin.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_300.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.170",
+    "caption": "Hình 301. Nốt ruồi tái phát.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_301.jpg",
+    "width": 666,
+    "height": 447,
+    "chapter": "9",
+    "figureCode": "Hình tr.171",
+    "caption": "Hình 302. Nốt ruồi kết hợp.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_302.jpg",
+    "width": 665,
+    "height": 445,
+    "chapter": "9",
+    "figureCode": "Hình tr.171",
+    "caption": "Hình 303. Nốt ruồi mào.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_303.jpg",
+    "width": 658,
+    "height": 874,
+    "chapter": "9",
+    "figureCode": "Hình tr.173",
+    "caption": "Hình 304. Nhiều nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_304.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.174",
+    "caption": "Hình 305. Nốt ruồi Clark (loạn sản).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_305.jpg",
+    "width": 657,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.174",
+    "caption": "Hình 306. Nốt ruồi Clark (loạn sản).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_306.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.175",
+    "caption": "Hình 307. Nốt ruồi Clark (loạn sản).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_307.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.175",
+    "caption": "Hình 308 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_308.jpg",
+    "width": 921,
+    "height": 651,
+    "chapter": "9",
+    "figureCode": "Hình tr.177",
+    "caption": "Hình 309. Nốt ruồi đang phát triển.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_309.jpg",
+    "width": 923,
+    "height": 698,
+    "chapter": "9",
+    "figureCode": "Hình tr.178",
+    "caption": "Hình minh họa trang 178 — Soi da Căn bản: Dermoscopy The Essentials (Soyer)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_310.jpg",
+    "width": 923,
+    "height": 690,
+    "chapter": "9",
+    "figureCode": "Hình tr.179",
+    "caption": "Hình minh họa trang 179 — Soi da Căn bản: Dermoscopy The Essentials (Soyer)",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_311.jpg",
+    "width": 666,
+    "height": 444,
+    "chapter": "9",
+    "figureCode": "Hình tr.181",
+    "caption": "Hình 312 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_312.jpg",
+    "width": 666,
+    "height": 502,
+    "chapter": "9",
+    "figureCode": "Hình tr.181",
+    "caption": "Hình 313. Nốt ruồi Clark (loạn sản).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_313.jpg",
+    "width": 666,
+    "height": 501,
+    "chapter": "9",
+    "figureCode": "Hình tr.182",
+    "caption": "Hình 314 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_314.jpg",
+    "width": 666,
+    "height": 445,
+    "chapter": "9",
+    "figureCode": "Hình tr.182",
+    "caption": "Hình 315. Nốt ruồi Clark (loạn sản).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_315.jpg",
+    "width": 658,
+    "height": 437,
+    "chapter": "9",
+    "figureCode": "Hình tr.183",
+    "caption": "Hình 316 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_316.jpg",
+    "width": 658,
+    "height": 482,
+    "chapter": "9",
+    "figureCode": "Hình tr.183",
+    "caption": "Hình 317. Nốt ruồi Clark (loạn sản).",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_317.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.185",
+    "caption": "Hình. 318 Lentigo ác tính trên má.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_318.jpg",
+    "width": 666,
+    "height": 502,
+    "chapter": "9",
+    "figureCode": "Hình tr.185",
+    "caption": "Hình 319. Tàn nhang do ánh nắng mặt trời.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_319.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.186",
+    "caption": "Hình 320. Tổn thương dày sừng tiết bã dạng phẳng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_320.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.186",
+    "caption": "Hình 321. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_321.jpg",
+    "width": 636,
+    "height": 480,
+    "chapter": "9",
+    "figureCode": "Hình tr.187",
+    "caption": "Hình 322. Tổn thương dạng dày sừng giống lichen planus.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_322.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.187",
+    "caption": "Hình 323. U ác tính dạng đốm.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_323.jpg",
+    "width": 666,
+    "height": 478,
+    "chapter": "9",
+    "figureCode": "Hình tr.189",
+    "caption": "Hình 324 Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_324.jpg",
+    "width": 666,
+    "height": 478,
+    "chapter": "9",
+    "figureCode": "Hình tr.189",
+    "caption": "Hình 325. Nốt ruồi trên da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_325.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.190",
+    "caption": "Hình 326. Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_326.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.190",
+    "caption": "Hình 327. Nốt ruồi trên da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_327.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "9",
+    "figureCode": "Hình tr.191",
+    "caption": "Hình 328 U sừng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_328.jpg",
+    "width": 666,
+    "height": 501,
+    "chapter": "9",
+    "figureCode": "Hình tr.191",
+    "caption": "Hình 329 U sừng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_329.jpg",
+    "width": 666,
+    "height": 478,
+    "chapter": "9",
+    "figureCode": "Hình tr.193",
+    "caption": "Hình 330. Nốt ruồi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_330.jpg",
+    "width": 665,
+    "height": 477,
+    "chapter": "9",
+    "figureCode": "Hình tr.193",
+    "caption": "Hình 331 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_331.jpg",
+    "width": 666,
+    "height": 478,
+    "chapter": "9",
+    "figureCode": "Hình tr.194",
+    "caption": "Hình 332 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_332.jpg",
+    "width": 665,
+    "height": 444,
+    "chapter": "9",
+    "figureCode": "Hình tr.194",
+    "caption": "Hình 333 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_333.jpg",
+    "width": 666,
+    "height": 478,
+    "chapter": "9",
+    "figureCode": "Hình tr.195",
+    "caption": "Hình 334. Xuất huyết dưới lớp sừng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_334.jpg",
+    "width": 666,
+    "height": 502,
+    "chapter": "9",
+    "figureCode": "Hình tr.195",
+    "caption": "Hình 335. Xuất huyết dưới lớp sừng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_335.jpg",
+    "width": 600,
+    "height": 452,
+    "chapter": "9",
+    "figureCode": "Hình tr.197",
+    "caption": "Hình 336. Xuất huyết dưới móng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_336.jpg",
+    "width": 657,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.197",
+    "caption": "Hình 337. Xuất huyết dưới móng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_337.jpg",
+    "width": 666,
+    "height": 478,
+    "chapter": "9",
+    "figureCode": "Hình tr.198",
+    "caption": "Hình 338. Xuất huyết dưới móng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_338.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.198",
+    "caption": "Hình 339. Chảy máu do mảnh vụn dưới móng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_339.jpg",
+    "width": 595,
+    "height": 447,
+    "chapter": "9",
+    "figureCode": "Hình tr.199",
+    "caption": "Hình 340. U nevus ở móng tay.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_340.jpg",
+    "width": 605,
+    "height": 456,
+    "chapter": "9",
+    "figureCode": "Hình tr.199",
+    "caption": "Hình 341 U hắc tố ở móng tay.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_341.jpg",
+    "width": 666,
+    "height": 501,
+    "chapter": "9",
+    "figureCode": "Hình tr.201",
+    "caption": "Hình 342. Tàn nhang môi.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_342.jpg",
+    "width": 666,
+    "height": 446,
+    "chapter": "9",
+    "figureCode": "Hình tr.201",
+    "caption": "Hình 343. Hồ tĩnh mạch.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_343.jpg",
+    "width": 666,
+    "height": 446,
+    "chapter": "9",
+    "figureCode": "Hình tr.202",
+    "caption": "Hình 344. Các đốm sắc tố ở môi âm hộ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_344.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.202",
+    "caption": "Hình 345. Các đốm nâu ở môi âm hộ.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_345.jpg",
+    "width": 666,
+    "height": 501,
+    "chapter": "9",
+    "figureCode": "Hình tr.203",
+    "caption": "Hình 346. Nốt ruồi sinh dục.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_346.jpg",
+    "width": 666,
+    "height": 478,
+    "chapter": "9",
+    "figureCode": "Hình tr.203",
+    "caption": "Hình 347 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_347.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.205",
+    "caption": "Hình 348. Nốt ruồi trên da.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_348.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.205",
+    "caption": "Fig. 349 Clark (dysplastic) nevus.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_349.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.206",
+    "caption": "Hình 350. Nốt ruồi Spitz.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_350.jpg",
+    "width": 539,
+    "height": 483,
+    "chapter": "9",
+    "figureCode": "Hình tr.206",
+    "caption": "Hình 351 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_351.jpg",
+    "width": 666,
+    "height": 501,
+    "chapter": "9",
+    "figureCode": "Hình tr.207",
+    "caption": "Hình 352 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_352.jpg",
+    "width": 666,
+    "height": 501,
+    "chapter": "9",
+    "figureCode": "Hình tr.207",
+    "caption": "Hình 353 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_353.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.208",
+    "caption": "Hình 354 Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_354.jpg",
+    "width": 666,
+    "height": 478,
+    "chapter": "9",
+    "figureCode": "Hình tr.208",
+    "caption": "Hình 355 U sừng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_355.jpg",
+    "width": 665,
+    "height": 500,
+    "chapter": "9",
+    "figureCode": "Hình tr.209",
+    "caption": "Hình 356. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_356.jpg",
+    "width": 665,
+    "height": 501,
+    "chapter": "9",
+    "figureCode": "Hình tr.209",
+    "caption": "Hình 357. Viêm mô dày sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_357.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.210",
+    "caption": "Hình 358 Bệnh Bowen.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_358.jpg",
+    "width": 660,
+    "height": 496,
+    "chapter": "9",
+    "figureCode": "Hình tr.210",
+    "caption": "Hình 359. U gai tế bào sáng.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_359.jpg",
+    "width": 669,
+    "height": 449,
+    "chapter": "9",
+    "figureCode": "Hình tr.212",
+    "caption": "Hình 360 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_360.jpg",
+    "width": 698,
+    "height": 470,
+    "chapter": "9",
+    "figureCode": "Hình tr.212",
+    "caption": "Hình 361 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_361.jpg",
+    "width": 658,
+    "height": 437,
+    "chapter": "9",
+    "figureCode": "Hình tr.213",
+    "caption": "Hình 362 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_362.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.213",
+    "caption": "Hình 363 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_363.jpg",
+    "width": 683,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.214",
+    "caption": "Hình 364 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_364.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.214",
+    "caption": "Hình 365 U hắc tố.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_365.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.216",
+    "caption": "Hình 366. Thử nghiệm băng dính.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_366.jpg",
+    "width": 658,
+    "height": 495,
+    "chapter": "9",
+    "figureCode": "Hình tr.216",
+    "caption": "Hình 367. Thử nghiệm băng dính.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_367.jpg",
+    "width": 666,
+    "height": 446,
+    "chapter": "9",
+    "figureCode": "Hình tr.217",
+    "caption": "Hình 368 Thử nghiệm cạo.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_368.jpg",
+    "width": 666,
+    "height": 446,
+    "chapter": "9",
+    "figureCode": "Hình tr.218",
+    "caption": "Hình 370. Thử nghiệm chần.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_369.jpg",
+    "width": 666,
+    "height": 447,
+    "chapter": "9",
+    "figureCode": "Hình tr.218",
+    "caption": "Hình 371. Thử nghiệm chần.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_370.jpg",
+    "width": 665,
+    "height": 446,
+    "chapter": "9",
+    "figureCode": "Hình tr.219",
+    "caption": "Hình 372. Biển báo lắc lư.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  },
+  {
+    "file": "img_371.jpg",
+    "width": 665,
+    "height": 446,
+    "chapter": "9",
+    "figureCode": "Hình tr.219",
+    "caption": "Hình 373. Biển báo lắc lư.",
+    "source": "Tài liệu dịch tiếng Việt — Soi da Căn bản: Dermoscopy The Essentials (Soyer)."
+  }
+]

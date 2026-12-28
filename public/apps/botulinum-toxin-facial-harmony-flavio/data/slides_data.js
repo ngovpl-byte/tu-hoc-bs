@@ -67,7 +67,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Vì tác dụng BTX tạm thời không thể đảo ngược cho đến khi tái tạo thần kinh, không có bằng chứng laser, thuốc nhỏ mắt alpha-adrenergic hay kích thích điện đảo ngược được sụp mi do BTX.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hình minh họa: Động học tác dụng, An toàn sinh học & Mô học cơ mặt",
     "speakerNotes": "BTX chỉ tác động chọn lọc lên đầu dây thần kinh cholinergic ngoại biên, không vượt qua hàng rào máu não và không ảnh hưởng các giác quan (xúc giác, thị giác, thính giác, vị giác, khứu giác)."
   },
@@ -136,7 +136,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn yêu cầu bệnh nhân tẩy trang sạch toàn bộ khuôn mặt trước khi đánh dấu điểm tiêm để đảm bảo vô khuẩn và quan sát chính xác nếp nhăn.",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_011.jpg",
     "imageCaption": "Hình minh họa: Quy trình 11 bước chăm sóc bệnh nhân & Phân loại nếp nhăn",
     "speakerNotes": "Chuẩn hóa quy trình từ tiếp đón, tẩy trang toàn bộ khuôn mặt, phân tích – đánh dấu vị trí tiêm đến hủy kim vào hộp chứa vật sắc nhọn chuyên dụng."
   },
@@ -206,7 +206,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phát hiện sớm abfraction, mòn răng nanh và nứt men khi khám nha khoa là chỉ dấu quan trọng để sàng lọc tăng động cơ cắn và cơ thái dương.",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_051.jpg",
     "imageCaption": "Hình minh họa: Dấu hiệu rối loạn Khớp thái dương hàm (TMD) và Cận chức năng",
     "speakerNotes": "Thói quen nghiến răng, siết chặt răng (bruxism/clenching) gây quá tải hệ thống nhai và tổn thương cấu trúc răng – phục hình."
   },
@@ -238,7 +238,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Điểm tiêm trán càng nằm ra phía ngoài (lateral) và xuống thấp thì càng gần cơ nâng mi trên, làm tăng nguy cơ sụp mí mắt.",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_085.jpg",
     "imageCaption": "Cơ Chẩm-Trán (Occipitofrontalis – Bụng trước) & Cơ Vòng mắt",
     "speakerNotes": "Cơ chẩm-trán là cơ duy nhất nâng cung mày (tạo nếp nhăn ngang trán), trong khi cơ vòng mắt (Orbicularis oculi) nhắm mắt và tạo nếp nhăn chân chim."
   },
@@ -303,7 +303,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cơ mũi tiêm kim 8 mm song song với da với liều chỉ 1U mỗi điểm; cơ hạ vách mũi cực mỏng (0,2 mm), tiêm góc 70°.",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_104.jpg",
     "imageCaption": "Liều lượng khuyến cáo (mỗi điểm) | Vị trí tiêm Phần giữa của cơ, một đến hai điểm ở mỗi bên, tại vị trí cao nhất của da.",
     "speakerNotes": "Hai cơ vùng mũi đóng vai trò xóa nếp nhăn thỏ (bunny lines) trên sống mũi và kiểm soát tình trạng đầu mũi bị kéo chúc xuống khi cười."
   },
@@ -499,7 +499,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi thay đổi dáng cung mày đều dựa trên nguyên tắc: bất kỳ phần nào của cơ chẩm-trán không bị ức chế sẽ co bù trừ để kéo phần lông mày tương ứng lên cao.",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_170.jpg",
     "imageCaption": "Hình minh họa: Quản lý Cung mày: Duy trì, Nâng đuôi mày và Xử lý bất đối xứng",
     "speakerNotes": "Các ca lâm sàng 1–5 minh họa cách biến đổi linh hoạt hình dạng cung mày thông qua phân bố điểm tiêm trên cơ chẩm-trán và nhóm cơ quanh mắt."
   },
@@ -529,7 +529,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tiêm các điểm thẳng hàng dọc theo cùng một bó cơ cắn dễ tạo hiện tượng phồng cục bộ các sợi cơ không bị ức chế khi bệnh nhân cắn chặt.",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_203.jpg",
     "imageCaption": "Hình minh họa: Phì đại Cơ cắn (Trường hợp 7 & 8): Đánh giá tỷ lệ và Kỹ thuật tránh lồi sợi cơ",
     "speakerNotes": "Phì đại cơ cắn làm tầng dưới khuôn mặt rộng hơn khoảng cách hai gò má, tạo dáng mặt vuông và thường đi kèm cận chức năng nhai."
   },
@@ -559,7 +559,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Giảm hoạt động dải cơ platysma tăng động sẽ giải phóng lực kéo xuống, giúp nâng mức ngang của môi dưới và khóe miệng.",
-    "imageFile": "img_039.jpg",
+    "imageFile": "img_223.jpg",
     "imageCaption": "Hình minh họa: Giảm cơ vùng Môi dưới & Phối hợp đa cơ (Trường hợp 11 & 12)",
     "speakerNotes": "Các trường hợp phức tạp đòi hỏi đánh giá toàn diện từ trán đến cổ để thiết lập bảng liều lượng và độ sâu kim chuyên biệt cho từng cơ."
   },
@@ -575,7 +575,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cơ platysma chỉ dày 0,5 mm trên xác tươi; luôn tiêm rất nông trong lớp cơ dưới da và tránh vùng đường giữa cổ sát sụn thanh quản để ngừa khó nuốt và khàn giọng.",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_224.jpg",
     "imageCaption": "Hình minh họa: Chỉ định Platysma (Trường hợp 13) & Cảnh báo Biến chứng Thanh quản – Nuốt",
     "speakerNotes": "Giải phẫu trên xác tươi cho thấy cơ platysma rất mỏng (0,5 mm), nằm ngay dưới da cổ và lớp mỡ dưới cằm, rất gần các cấu trúc hầu họng."
   }

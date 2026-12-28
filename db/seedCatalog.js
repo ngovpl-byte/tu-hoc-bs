@@ -705,7 +705,7 @@ const STUDY_APPS = [
     badge: 'Đại giáo trình · Board Review',
     accent: '#3d3a9e',
     level: 'sau-dai-hoc',
-    stats: '7 chương · 15 slide · 46 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 39 ảnh',
+    stats: '7 chương · 15 slide · 46 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 769 ảnh',
     description: 'Hệ thống hóa toàn diện kiến thức thi chuyên khoa Da liễu của Sima Jain: khoa học cơ bản, vùng màng đáy BMZ, nhi khoa & di truyền, bọng nước tự miễn, nhiễm trùng da, ung thư da và cấp cứu phản ứng thuốc nặng.',
     highlights: [
       'Tổng hợp trọng tâm High-Yield kèm bảng đối chiếu DIF, tự kháng thể & bệnh di truyền',
@@ -747,7 +747,7 @@ const STUDY_APPS = [
     badge: 'Cấp cứu · First Aid 3e',
     accent: '#b91c1c',
     level: 'sau-dai-hoc',
-    stats: '6 chương · 12 slide · 49 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 38 ảnh',
+    stats: '6 chương · 12 slide · 49 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 283 ảnh',
     description: 'Cẩm nang ôn thi chuyên khoa Cấp cứu toàn diện: hồi sức đường thở RSI, sốc, tim mạch cấp cứu, chấn thương ATLS, hội chứng khoang, nhi – sản – thần kinh cấp cứu, độc chất học và siêu âm eFAST.',
     highlights: [
       'Hệ thống hóa phác đồ cấp cứu trọng tâm kèm bảng huyết động và thuốc giải độc',
@@ -768,7 +768,7 @@ const STUDY_APPS = [
     badge: 'Nội khoa · Case Files',
     accent: '#0f4c81',
     level: 'sau-dai-hoc',
-    stats: '11 chương · 38 slide · 56 MCQ · 10 Spot Test · 12 Tự luận · 54 Flashcards · 10 ảnh',
+    stats: '11 chương · 38 slide · 56 MCQ · 10 Spot Test · 12 Tự luận · 54 Flashcards · 15 ảnh',
     description: 'Thực hành tư duy Nội khoa qua hệ thống ca bệnh mẫu chuẩn Case Files: tim mạch, hô hấp, tiêu hóa – gan mật, thận – điện giải, nội tiết, huyết học, thấp khớp và truyền nhiễm.',
     highlights: [
       '11 chuyên đề Nội khoa hệ thống hóa quy trình tiếp cận từ triệu chứng đến xử trí',
@@ -789,11 +789,11 @@ const STUDY_APPS = [
     badge: 'Y học Gia đình · Case Files',
     accent: '#0369a1',
     level: 'co-ban',
-    stats: '6 chương · 13 slide · 48 MCQ · 6 Spot Test · 10 Tự luận · 40 Flashcards · 6 ảnh',
-    description: 'Ứng dụng tự học Y học Gia đình và phòng khám đa khoa ban đầu: sàng lọc ung thư USPSTF, tăng huyết áp, đái tháo đường, hen/COPD, tiêu hóa, cơ xương khớp, sức khỏe phụ nữ và lão khoa.',
+    stats: '6 chương (60 Ca bệnh + Phần I & III) · 13 slide · 48 MCQ · 10 Spot Test · 10 Tự luận · 40 Flashcards · 10 ảnh',
+    description: 'Ứng dụng tự học Y học Gia đình đầy đủ 100% nội dung và hình ảnh từ Case Files: Family Medicine 5e: Phần I tiếp cận lâm sàng, trọn vẹn 60 ca bệnh thực hành, Phần III câu hỏi ôn tập cùng 10 hình ảnh & sơ đồ chuẩn từ sách.',
     highlights: [
-      '6 chuyên đề chăm sóc ban đầu kèm bảng mốc sàng lọc dự phòng thực chứng',
-      '48 câu MCQ phòng khám cân bằng đáp án & 9 câu Spot Test hình ảnh',
+      'Đầy đủ 100% nội dung sách: Phần I, 60 Trường hợp lâm sàng và Phần III Ôn tập',
+      '48 câu MCQ phòng khám cân bằng đáp án & 10 câu Spot Test hình ảnh/sơ đồ gốc',
       '13 Slide bài giảng, 10 câu Tự luận/Case Rubric 10đ và 40 Flashcards'
     ],
     keywords: 'case files family medicine y hoc gia dinh cham soc ban dau sang loc uspstf',
@@ -810,7 +810,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Biến chứng Filler',
     accent: '#be185d',
     level: 'chuyen-sau',
-    stats: '12 chương · 37 slide · 60 MCQ · 18 Spot Test · 12 Tự luận · 50 Flashcards · 32 ảnh',
+    stats: '12 chương · 37 slide · 60 MCQ · 18 Spot Test · 12 Tự luận · 50 Flashcards · 38 ảnh',
     description: 'Chuyên khảo phòng ngừa và xử trí biến chứng chất làm đầy mô mềm: tắc mạch, mù mắt, hoại tử da, biofilm, u hạt muộn, hiệu ứng Tyndall và phác đồ hyaluronidase khẩn cấp.',
     highlights: [
       '12 chương phân tích chi tiết cơ chế, dấu hiệu sớm và phác đồ xử trí từng biến chứng',
@@ -831,7 +831,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Thực hành',
     accent: '#7c3aed',
     level: 'sau-dai-hoc',
-    stats: '11 chương · 37 slide · 55 MCQ · 18 Spot Test · 12 Tự luận · 52 Flashcards · 34 ảnh',
+    stats: '11 chương · 37 slide · 55 MCQ · 18 Spot Test · 12 Tự luận · 52 Flashcards · 108 ảnh',
     description: 'Hướng dẫn đánh giá khuôn mặt toàn diện, lựa chọn đúng thủ thuật cho từng nhóm bệnh nhân, thiết lập kỳ vọng thực tế và phối hợp liệu trình an toàn trong thực hành thẩm mỹ.',
     highlights: [
       '11 chương tư duy lâm sàng từ đánh giá tỷ lệ khuôn mặt đến lập phác đồ cá thể hóa',
@@ -852,7 +852,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Laser & EBD',
     accent: '#b45309',
     level: 'sau-dai-hoc',
-    stats: '7 chương · 15 slide · 48 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 30 ảnh',
+    stats: '7 chương · 15 slide · 48 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 122 ảnh',
     description: 'Giáo trình chuẩn về laser mạch máu, sắc tố, xóa xăm pico-giây, triệt lông, IPL, laser vi điểm xâm lấn/không xâm lấn, RF vi điểm, MFU nâng cơ, PDT và phòng ngừa tai biến.',
     highlights: [
       '7 chuyên đề trọng tâm kèm bảng thông số sắc thể đích và làm mát biểu bì',
@@ -873,7 +873,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Da sẫm màu',
     accent: '#9a3412',
     level: 'chuyen-sau',
-    stats: '14 chương · 32 slide · 56 MCQ · 18 Spot Test · 14 Tự luận · 52 Flashcards · 38 ảnh',
+    stats: '14 chương · 32 slide · 56 MCQ · 18 Spot Test · 14 Tự luận · 52 Flashcards · 72 ảnh',
     description: 'Chuyên khảo thiết yếu về đặc điểm sinh học làn da giàu sắc tố, điều chỉnh thông số peel, laser, thiết bị năng lượng, tiêm botox/filler và xử trí PIH, sẹo lồi trên da sẫm màu.',
     highlights: [
       '14 chương chuyên sâu giúp giảm thiểu tối đa rủi ro PIH, mất sắc tố và sẹo lồi',
@@ -894,7 +894,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Baran & Maibach',
     accent: '#6d28d9',
     level: 'chuyen-sau',
-    stats: '6 chương · 9 slide · 48 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 36 ảnh',
+    stats: '6 chương · 9 slide · 48 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 264 ảnh',
     description: 'Kinh điển về sinh lý hàng rào da, TEWL, dược mỹ phẩm (AHA/BHA/PHA, retinoid, vitamin C), chống nắng UVA/UVB/HEV, thẩm mỹ móng – tóc, dị ứng mỹ phẩm và peel/laser.',
     highlights: [
       '6 chuyên đề cốt lõi về khoa học hàng rào da, hoạt chất chống lão hóa và chống nắng',
@@ -915,7 +915,7 @@ const STUDY_APPS = [
     badge: 'NCKH · Tế bào gốc',
     accent: '#2563eb',
     level: 'chuyen-sau',
-    stats: '13 chương · 40 slide · 52 MCQ · 10 Spot Test · 13 Tự luận · 52 Flashcards · 10 ảnh',
+    stats: '13 chương · 40 slide · 52 MCQ · 10 Spot Test · 13 Tự luận · 52 Flashcards · 11 ảnh',
     description: 'Tổng quan chuyên sâu về tế bào gốc trung mô (MSC), tế bào gốc biểu bì/nang tóc, exosome và ứng dụng trong lành thương mạn tính, bạch biến, rụng tóc, sẹo và trẻ hóa da.',
     highlights: [
       '13 chương kết nối sinh học tế bào gốc với nghiên cứu chuyển dịch và thử nghiệm lâm sàng',
@@ -938,7 +938,7 @@ const STUDY_APPS = [
     badge: 'Ngoại Thần kinh · Thieme',
     accent: '#1e3a8a',
     level: 'chuyen-sau',
-    stats: '10 chương · 21 slide · 50 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 39 ảnh',
+    stats: '10 chương · 21 slide · 50 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 449 ảnh',
     description: 'Atlas thực hành phẫu thuật mở sọ kinh điển của Thieme: nguyên tắc tư thế đầu, đường mở pterional, trán–thái dương, dưới chẩm, đường giữa và xử trí biến chứng xoang tĩnh mạch.',
     highlights: [
       '10 chương kỹ thuật mở sọ kèm 40 hình ảnh giải phẫu – phẫu thuật Thieme phóng to',
@@ -959,7 +959,7 @@ const STUDY_APPS = [
     badge: 'Hồi sức · Thuốc A–Z 2025',
     accent: '#b91c1c',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 21 slide · 50 MCQ · 12 Spot Test · 10 Tự luận · 44 Flashcards · 13 ảnh',
+    stats: '10 chương · 21 slide · 50 MCQ · 12 Spot Test · 10 Tự luận · 44 Flashcards · 15 ảnh',
     description: 'Tra cứu nhanh thuốc hồi sức tích cực cập nhật 2025: vận mạch, an thần – giảm đau, kháng sinh ICU, chống đông, điều chỉnh liều suy thận/CRRT và tương kỵ đường truyền.',
     highlights: [
       '10 chuyên đề thuốc ICU A–Z kèm bảng pha truyền và hiệu chỉnh liều CRRT/ECMO',
@@ -980,7 +980,7 @@ const STUDY_APPS = [
     badge: 'Cấp cứu · Ca lâm sàng',
     accent: '#dc2626',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 21 slide · 48 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 39 ảnh',
+    stats: '10 chương · 21 slide · 48 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 61 ảnh',
     description: 'Hệ thống ca lâm sàng cấp cứu đa chuyên khoa: đau ngực cấp, khó thở, sốc nhiễm khuẩn, chấn thương sọ não, cấp cứu sản – nhi và ngộ độc cấp.',
     highlights: [
       '10 chuyên đề ca bệnh cấp cứu kèm 40 hình ảnh ECG, X-quang, CT và siêu âm gốc',
@@ -1001,7 +1001,7 @@ const STUDY_APPS = [
     badge: 'Da liễu · Phẫu thuật da',
     accent: '#0d7377',
     level: 'chuyen-sau',
-    stats: '10 chương · 20 slide · 49 MCQ · 15 Spot Test · 10 Tự luận · 43 Flashcards · 38 ảnh',
+    stats: '10 chương · 20 slide · 49 MCQ · 15 Spot Test · 10 Tự luận · 43 Flashcards · 142 ảnh',
     description: 'Atlas màu hướng dẫn từng bước phẫu thuật cắt bỏ tổn thương da và tạo hình đóng khuyết hổng: đường căng da RSTL, đóng trực tiếp, vạt trượt, vạt xoay, vạt chuyển vị và ghép da.',
     highlights: [
       '10 chương kỹ thuật phẫu thuật da kèm 40 ảnh minh họa phẫu thuật thực tế phóng to',
@@ -1022,7 +1022,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Chemical Peels',
     accent: '#6d28d9',
     level: 'chuyen-sau',
-    stats: '9 chương · 19 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 41 Flashcards · 39 ảnh',
+    stats: '9 chương · 19 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 41 Flashcards · 484 ảnh',
     description: 'Kinh điển về thay da sinh học (peel hóa học): AHA, BHA, Jessner, TCA 15–50%, phenol, chuẩn bị da trước peel, điểm dừng lâm sàng (frosting) và xử trí tăng sắc tố sau viêm.',
     highlights: [
       '9 chương chuyên sâu từ peel nông đến trung bình/sâu kèm 40 ảnh lâm sàng gốc',
@@ -1043,7 +1043,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Dược mỹ phẩm',
     accent: '#9333ea',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 20 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 40 Flashcards · 34 ảnh',
+    stats: '10 chương · 20 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 40 Flashcards · 238 ảnh',
     description: 'Tiếp cận theo vấn đề về mỹ phẩm và dược mỹ phẩm trong da liễu: làm sạch, dưỡng ẩm, chống nắng, trang điểm che khuyết điểm, sản phẩm cho da mụn, rosacea, da nhạy cảm và dị ứng mỹ phẩm.',
     highlights: [
       '10 chương ứng dụng dược mỹ phẩm trên từng tình trạng da kèm 40 hình ảnh minh họa',
@@ -1064,7 +1064,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Filler Pinch Tech',
     accent: '#0369a1',
     level: 'chuyen-sau',
-    stats: '10 chương · 21 slide · 48 MCQ · 14 Spot Test · 10 Tự luận · 42 Flashcards · 32 ảnh',
+    stats: '10 chương · 21 slide · 48 MCQ · 14 Spot Test · 10 Tự luận · 42 Flashcards · 261 ảnh',
     description: 'Hướng dẫn tiêm chất làm đầy dựa trên giải phẫu phân lớp khuôn mặt và kỹ thuật kẹp da (Pinch Technique): vùng trán, thái dương, rãnh lệ, gò má, rãnh mũi má, môi và cằm.',
     highlights: [
       '10 chương kỹ thuật kẹp & giải phẫu mạch máu nguy hiểm kèm 40 ảnh giải phẫu – tiêm thật',
@@ -1085,7 +1085,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Injectable Fillers',
     accent: '#7c3aed',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 21 slide · 48 MCQ · 13 Spot Test · 10 Tự luận · 42 Flashcards · 32 ảnh',
+    stats: '10 chương · 21 slide · 48 MCQ · 13 Spot Test · 10 Tự luận · 42 Flashcards · 33 ảnh',
     description: 'Cẩm nang trực quan về các dòng chất làm đầy (HA, CaHA, PLLA, PMMA), đánh giá lão hóa thể tích, kỹ thuật kim nhọn/cannula và xử trí biến chứng thường gặp.',
     highlights: [
       '10 chương thực hành tiêm chất làm đầy kèm 35 hình ảnh minh họa lâm sàng',
@@ -1106,7 +1106,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Mô mỡ & Cellulite',
     accent: '#be185d',
     level: 'chuyen-sau',
-    stats: '10 chương · 21 slide · 48 MCQ · 14 Spot Test · 10 Tự luận · 42 Flashcards · 35 ảnh',
+    stats: '10 chương · 21 slide · 48 MCQ · 14 Spot Test · 10 Tự luận · 42 Flashcards · 109 ảnh',
     description: 'Chuyên khảo về sinh lý mô mỡ dưới da, phân độ cellulite, hủy mỡ lạnh (cryolipolysis), sóng siêu âm/RF, tiêm tan mỡ, cắt vách xơ (subcision) và tạo hình cơ thể không xâm lấn.',
     highlights: [
       '10 chương cơ chế & công nghệ điều trị mô mỡ – cellulite kèm 40 ảnh lâm sàng',
@@ -1127,7 +1127,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · PRP & Tái tạo',
     accent: '#0f766e',
     level: 'chuyen-sau',
-    stats: '10 chương · 21 slide · 50 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 39 ảnh',
+    stats: '10 chương · 21 slide · 50 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 197 ảnh',
     description: 'Ứng dụng y học tái tạo trong thẩm mỹ: huyết tương giàu tiểu cầu (PRP), fibrin giàu tiểu cầu (PRF), phân đoạn mạch máu mô đệm (SVF), ghép mỡ tự thân và phục hồi nang tóc – sẹo.',
     highlights: [
       '10 chương quy trình tách chiết PRP/PRF/SVF & chỉ định lâm sàng kèm 40 ảnh gốc',
@@ -1148,7 +1148,7 @@ const STUDY_APPS = [
     badge: 'NCKH · Tế bào gốc',
     accent: '#2563eb',
     level: 'chuyen-sau',
-    stats: '11 chương · 20 slide · 49 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 35 ảnh',
+    stats: '11 chương · 20 slide · 49 MCQ · 14 Spot Test · 10 Tự luận · 44 Flashcards · 43 ảnh',
     description: 'Tổng quan chuyên sâu về tế bào gốc phôi, iPSC, tế bào gốc trung mô (MSC), exosome, vật liệu sinh học scaffold và ứng dụng điều trị bệnh lý tim mạch, thần kinh, miễn dịch & da liễu.',
     highlights: [
       '11 chương kết nối sinh học phân tử tế bào gốc với thử nghiệm lâm sàng kèm 40 ảnh',
@@ -1190,7 +1190,7 @@ const STUDY_APPS = [
     badge: 'Giải phẫu · McMinn Atlas',
     accent: '#0f766e',
     level: 'sau-dai-hoc',
-    stats: '11 chương · 24 slide · 50 MCQ · 15 Spot Test · 11 Tự luận · 46 Flashcards · 19 ảnh',
+    stats: '11 chương · 24 slide · 50 MCQ · 15 Spot Test · 11 Tự luận · 46 Flashcards · 317 ảnh',
     description: 'Atlas màu giải phẫu đầu cổ kinh điển của McMinn dựa trên ảnh phẫu tích xác thật: xương sọ, hố chân bướm khẩu cái, tam giác cổ, tuyến giáp, xoang hang, 12 đôi dây thần kinh sọ và gây tê nha khoa.',
     highlights: [
       '11 chương giải phẫu định khu đầu – cổ kèm ảnh phẫu tích thật & bảng đối chiếu lâm sàng',
@@ -1211,7 +1211,7 @@ const STUDY_APPS = [
     badge: 'Giải phẫu · Netter 3e',
     accent: '#0d7377',
     level: 'sau-dai-hoc',
-    stats: '11 chương · 24 slide · 51 MCQ · 14 Spot Test · 11 Tự luận · 46 Flashcards · 30 ảnh',
+    stats: '11 chương · 24 slide · 51 MCQ · 14 Spot Test · 11 Tự luận · 46 Flashcards · 1071 ảnh',
     description: 'Giáo trình Giải phẫu Đầu & Cổ Netter 3e: hộp sọ, cổ, hố thái dương – dưới thái dương, khớp thái dương hàm (TMJ), ổ mắt, mũi – xoang, khoang miệng, hầu – thanh quản và 12 dây thần kinh sọ.',
     highlights: [
       '11 chương minh họa Netter trực quan kèm 40 hình giải phẫu màu độ nét cao',
@@ -1232,7 +1232,7 @@ const STUDY_APPS = [
     badge: 'Giải phẫu · Netter Atlas',
     accent: '#0f766e',
     level: 'co-ban',
-    stats: '11 chương · 23 slide · 50 MCQ · 14 Spot Test · 11 Tự luận · 46 Flashcards · 38 ảnh',
+    stats: '11 chương · 23 slide · 50 MCQ · 14 Spot Test · 11 Tự luận · 46 Flashcards · 603 ảnh',
     description: 'Đại atlas giải phẫu người kinh điển của Frank H. Netter bao quát toàn bộ 7 vùng cơ thể: Đầu & Cổ, Lưng & Tủy sống, Ngực, Bụng, Chậu & Đáy chậu, Chi trên và Chi dưới.',
     highlights: [
       '11 chương giải phẫu toàn thân kèm 40 hình vẽ Netter kinh điển phóng to',
@@ -1253,7 +1253,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Botulinum Toxin',
     accent: '#6d28d9',
     level: 'sau-dai-hoc',
-    stats: '11 chương · 24 slide · 49 MCQ · 14 Spot Test · 11 Tự luận · 45 Flashcards · 37 ảnh',
+    stats: '11 chương · 24 slide · 49 MCQ · 14 Spot Test · 11 Tự luận · 45 Flashcards · 237 ảnh',
     description: 'Hướng dẫn ứng dụng Botulinum Toxin để tạo hài hòa khuôn mặt: giải phẫu cơ bám da mặt, liều chuẩn theo từng vùng, chỉnh bất đối xứng, cười hở lợi, phì đại cơ cắn và xử trí biến chứng.',
     highlights: [
       '11 chương lâm sàng kèm 40 hình minh họa điểm tiêm & giải phẫu cơ mặt',
@@ -1276,7 +1276,7 @@ const STUDY_APPS = [
     badge: 'Tiếng Anh Bác sĩ · Từ vựng Y khoa',
     accent: '#4f46e5',
     level: 'co-ban',
-    stats: '11 chương · 23 slide · 50 MCQ · 14 Spot Test · 11 Tự luận · 48 Flashcards · 39 ảnh',
+    stats: '11 chương · 23 slide · 50 MCQ · 14 Spot Test · 11 Tự luận · 48 Flashcards · 35 ảnh',
     description: 'Sách bài tập từ vựng tiếng Anh chuyên ngành Y khoa của Peter Collin (OCR & hệ thống hóa song ngữ Anh–Việt): tiền tố/hậu tố, giải phẫu, triệu chứng, khoa phòng, dụng cụ, thuốc và giao tiếp bệnh nhân.',
     highlights: [
       '11 chuyên đề luyện từ vựng y khoa song ngữ Anh–Việt bám sát bài tập gốc',
@@ -1297,7 +1297,7 @@ const STUDY_APPS = [
     badge: 'Giải phẫu · Fehrenbach',
     accent: '#0f766e',
     level: 'sau-dai-hoc',
-    stats: '12 chương · 25 slide · 51 MCQ · 15 Spot Test · 12 Tự luận · 48 Flashcards · 34 ảnh',
+    stats: '12 chương · 25 slide · 51 MCQ · 15 Spot Test · 12 Tự luận · 48 Flashcards · 290 ảnh',
     description: 'Giáo trình giải phẫu đầu cổ trực quan của Margaret J. Fehrenbach: vùng mặt, xương sọ, khớp thái dương hàm, tuyến nước bọt, dây thần kinh sọ, mạch máu, hạch bạch huyết và khoang cổ sâu.',
     highlights: [
       '12 chương giải phẫu đầu cổ chi tiết kèm 40 hình minh họa độ nét cao',
@@ -1318,7 +1318,7 @@ const STUDY_APPS = [
     badge: 'Giải phẫu · Sobotta 16e',
     accent: '#0369a1',
     level: 'sau-dai-hoc',
-    stats: '12 chương · 25 slide · 50 MCQ · 15 Spot Test · 11 Tự luận · 48 Flashcards · 35 ảnh',
+    stats: '12 chương · 25 slide · 50 MCQ · 15 Spot Test · 11 Tự luận · 48 Flashcards · 901 ảnh',
     description: 'Đại atlas Sobotta ấn bản 16 về Đầu, Cổ & Giải phẫu Thần kinh: xương sọ, mặt, hốc mũi – miệng – hầu – thanh quản, ổ mắt – tai, não bộ, thân não, đường dẫn truyền và 12 dây sọ.',
     highlights: [
       '12 chương bao quát Giải phẫu Đầu Cổ & Thần kinh học kèm 40 bản vẽ Sobotta',
@@ -1360,7 +1360,7 @@ const STUDY_APPS = [
     badge: 'Da liễu · Sẹo mụn',
     accent: '#0d7377',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 20 slide · 40 MCQ · 14 Spot Test · 10 Tự luận · 32 Flashcards · 56 ảnh',
+    stats: '10 chương · 20 slide · 40 MCQ · 14 Spot Test · 10 Tự luận · 32 Flashcards · 87 ảnh',
     description: 'Giáo trình chuyên sâu phân loại sẹo mụn (ice-pick, boxcar, rolling, sẹo lồi) và phối hợp điều trị đa mô thức: cắt đáy sẹo, TCA CROSS, lăn kim, laser vi điểm, RF và chất làm đầy.',
     highlights: [
       '10 chương hệ thống hóa phân loại & phác đồ phối hợp từng loại sẹo mụn',
@@ -1381,7 +1381,7 @@ const STUDY_APPS = [
     badge: 'STI · Genital Dermoscopy',
     accent: '#be123c',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 20 slide · 40 MCQ · 14 Spot Test · 10 Tự luận · 32 Flashcards · 54 ảnh',
+    stats: '10 chương · 20 slide · 40 MCQ · 14 Spot Test · 10 Tự luận · 32 Flashcards · 190 ảnh',
     description: 'Atlas soi da (dermoscopy) chuyên biệt cho bệnh lý vùng sinh dục: sùi mào gà, giang mai, molluscum, lichen sclerosus, Zoon balanitis, tiền ung thư và u hắc tố.',
     highlights: [
       '10 chương chẩn đoán hình ảnh soi da vùng sinh dục nam & nữ',
@@ -1402,7 +1402,7 @@ const STUDY_APPS = [
     badge: 'Da liễu · Dermoscopy',
     accent: '#0369a1',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 20 slide · 40 MCQ · 14 Spot Test · 10 Tự luận · 32 Flashcards · 56 ảnh',
+    stats: '10 chương · 20 slide · 40 MCQ · 14 Spot Test · 10 Tự luận · 32 Flashcards · 371 ảnh',
     description: 'Giáo trình kinh điển về soi da (dermoscopy) của H. Peter Soyer: thuật toán 2 bước, cấu trúc mạch máu, melanoma, ung thư biểu mô tế bào đáy/gai, dày sừng ánh sáng và bệnh da viêm.',
     highlights: [
       '10 chương nền tảng đến nâng cao về phân tích hình ảnh dermoscopy',
@@ -1444,7 +1444,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Mesotherapy',
     accent: '#7c3aed',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 22 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    stats: '10 chương · 22 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 0 ảnh',
     description: 'Hướng dẫn thực hành Mesotherapy thẩm mỹ và tiêm tiêu mỡ (PC/DC): cơ chế dược lý, lựa chọn hoạt chất, kỹ thuật tiêm vi điểm trẻ hóa – rụng tóc – cellulite và kiểm soát biến chứng.',
     highlights: [
       '10 chương lâm sàng Mesotherapy & Injection Lipolysis chuẩn hóa',
@@ -1465,7 +1465,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Augmentation Fillers',
     accent: '#6d28d9',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 20 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    stats: '10 chương · 20 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 113 ảnh',
     description: 'Giáo trình chuyên sâu về chất làm đầy tạo hình (Augmentation Fillers): đặc tính lưu biến học, kỹ thuật tiêm đa lớp phục hồi thể tích vùng má, thái dương, rãnh mũi má, môi và xử trí biến chứng.',
     highlights: [
       '10 chương thực hành tiêm tạo hình & trẻ hóa toàn khuôn mặt',
@@ -1486,7 +1486,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Botulinum Toxin',
     accent: '#4f46e5',
     level: 'sau-dai-hoc',
-    stats: '9 chương · 20 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    stats: '9 chương · 20 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 101 ảnh',
     description: 'Cẩm nang thực hành tiêm Botulinum Toxin: giải phẫu từng nhóm cơ mục tiêu, cách pha loãng, liều đơn vị chuẩn, vùng tránh tiêm ngừa sụp mí/bất đối xứng và ứng dụng điều trị tăng tiết mồ hôi.',
     highlights: [
       '9 chương bản đồ điểm tiêm & liều chuẩn từng nhóm cơ',
@@ -1507,7 +1507,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Nâng mũi Nội khoa',
     accent: '#9333ea',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 22 slide · 44 MCQ · 15 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    stats: '10 chương · 22 slide · 44 MCQ · 15 Spot Test · 10 Tự luận · 34 Flashcards · 202 ảnh',
     description: 'Chuyên khảo nâng mũi bằng chất làm đầy: giải phẫu mạch máu mũi và thông nối động mạch mắt, lớp tiêm sát màng xương/màng sụn an toàn, chỉnh gồ sống mũi – nâng đầu mũi và xử trí tắc mạch cấp cứu.',
     highlights: [
       '10 chương chuyên sâu giải phẫu mạch máu mũi & kỹ thuật tiêm an toàn',
@@ -1528,7 +1528,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Nam giới',
     accent: '#1d4ed8',
     level: 'sau-dai-hoc',
-    stats: '12 chương · 22 slide · 44 MCQ · 15 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    stats: '12 chương · 22 slide · 44 MCQ · 15 Spot Test · 10 Tự luận · 34 Flashcards · 131 ảnh',
     description: 'Hướng dẫn tiếp cận thẩm mỹ riêng biệt cho bệnh nhân nam từ Mauricio de Maio & Berthold Rzany: tránh nữ tính hóa khuôn mặt, tạo đường hàm góc cạnh, tiêm Botulinum/Filler theo giải phẫu nam giới.',
     highlights: [
       '12 chương phân tích cấu trúc khuôn mặt nam giới & phác đồ tiêm chuẩn',
@@ -1549,7 +1549,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Thủ thuật Tổng hợp',
     accent: '#0d9488',
     level: 'sau-dai-hoc',
-    stats: '11 chương · 22 slide · 44 MCQ · 15 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    stats: '11 chương · 22 slide · 44 MCQ · 15 Spot Test · 10 Tự luận · 34 Flashcards · 121 ảnh',
     description: 'Cẩm nang thực hành tổng hợp các thủ thuật thẩm mỹ ít xâm lấn: peel da hóa học, độc tố Botulinum, chất làm đầy, laser – ánh sáng, lăn kim, PRP và xử trí tai biến thường gặp.',
     highlights: [
       '11 chương bao quát toàn bộ thủ thuật thẩm mỹ nội khoa hiện đại',
@@ -1570,7 +1570,7 @@ const STUDY_APPS = [
     badge: 'Nội khoa · Cơ Xương Khớp',
     accent: '#0369a1',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 22 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 53 ảnh',
+    stats: '10 chương · 22 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 76 ảnh',
     description: 'Cẩm nang thực hành tiêm khớp và mô mềm (ấn bản 3 — Stephanie Saunders): nguyên tắc vô khuẩn, liều corticosteroid/gây tê, mốc giải phẫu và đường kim chuẩn cho khớp vai, khuỷu, cổ tay, háng, gối và cổ chân.',
     highlights: [
       '10 chương chi tiết mốc giải phẫu & kỹ thuật tiêm khớp ngoại biên – cột sống',
@@ -1633,7 +1633,7 @@ const STUDY_APPS = [
     badge: 'Thẩm mỹ · Cellulite',
     accent: '#7c3aed',
     level: 'sau-dai-hoc',
-    stats: '12 chương · 22 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 55 ảnh',
+    stats: '12 chương · 22 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 2 ảnh',
     description: 'Chuyên khảo toàn diện về Cellulite (Mitchel P. Goldman, Gustavo Leibaschoff, Doris Hexsel): giải phẫu vách xơ mô mỡ dưới da, vi tuần hoàn, thang điểm phân độ, siêu âm – MRI đánh giá, hoạt chất bôi, mesotherapy, cắt vách xơ (subcision), laser/RF/sóng xung kích và hút mỡ.',
     highlights: [
       '12 chương lâm sàng chuyên sâu kèm 55 hình minh họa mô học, siêu âm & kỹ thuật',
@@ -1654,7 +1654,7 @@ const STUDY_APPS = [
     badge: 'Nội khoa · Cơ Xương Khớp',
     accent: '#0369a1',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 53 ảnh',
+    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 137 ảnh',
     description: 'Atlas lâm sàng và hình ảnh học về đau lưng – bệnh lý cột sống (Scott D. Haldeman): giải phẫu chức năng cột sống thắt lưng, thoát vị đĩa đệm, đau rễ thần kinh, trượt đốt sống, gãy lún loãng xương và dấu hiệu cờ đỏ.',
     highlights: [
       '10 chương hệ thống hóa giải phẫu, khám lâm sàng & chẩn đoán MRI/CT cột sống',
@@ -1675,7 +1675,7 @@ const STUDY_APPS = [
     badge: 'Da liễu · Dermoscopy',
     accent: '#0f766e',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 54 ảnh',
+    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 871 ảnh',
     description: 'Đại atlas soi da kinh điển của Ashfaq A. Marghoob & Ralph P. Braun: tiêu chuẩn mô học tương ứng soi da, mạng lưới sắc tố, mẫu mạch máu, melanoma mặt – lòng bàn tay chân – móng, BCC, SCC và trichoscopy.',
     highlights: [
       '10 chương đối chiếu trực tiếp hình ảnh dermoscopy và giải phẫu bệnh',
@@ -1696,7 +1696,7 @@ const STUDY_APPS = [
     badge: 'Da liễu · Dermatoscopy',
     accent: '#0d7377',
     level: 'sau-dai-hoc',
-    stats: '9 chương · 22 slide · 48 MCQ · 15 Spot Test · 9 Tự luận · 36 Flashcards · 54 ảnh',
+    stats: '9 chương · 22 slide · 48 MCQ · 15 Spot Test · 9 Tự luận · 36 Flashcards · 528 ảnh',
     description: 'Cẩm nang tra cứu nhanh hình ảnh soi da theo hệ thống A–Z: các dấu hiệu kinh điển của nốt ruồi lành tính, dày sừng tiết bã, u mạch, BCC, bệnh Bowen, melanoma và bệnh da viêm.',
     highlights: [
       '9 chương tổng hợp các dấu hiệu soi da đặc trưng dễ tra cứu khi khám bệnh',
@@ -1717,7 +1717,7 @@ const STUDY_APPS = [
     badge: 'Da liễu · Dermoscopy',
     accent: '#1d4ed8',
     level: 'chuyen-khoa',
-    stats: '9 chương · 20 slide · 48 MCQ · 15 Spot Test · 9 Tự luận · 36 Flashcards · 43 ảnh',
+    stats: '9 chương · 20 slide · 48 MCQ · 15 Spot Test · 9 Tự luận · 36 Flashcards · 42 ảnh',
     description: 'Sổ tay thực hành soi da bỏ túi (Josep Malvehy, Ralph P. Braun, Susana Puig): nguyên lý quang học phân cực/không phân cực, thuật toán 2 bước, quy tắc ABCD, 7-point checklist, Menzies và theo dõi bệnh nhân nguy cơ cao.',
     highlights: [
       '9 chương thực hành chuẩn hóa các thuật toán chẩn đoán soi da quốc tế',
@@ -1738,7 +1738,7 @@ const STUDY_APPS = [
     badge: 'Da liễu · Inflammoscopy',
     accent: '#0f766e',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 52 ảnh',
+    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 267 ảnh',
     description: 'Ứng dụng soi da ngoài tổn thương sắc tố (Giuseppe Micali & Francesco Lacarrubba): entodermoscopy ký sinh trùng (ghẻ, chấy rận), nhiễm trùng (molluscum, HPV), bệnh da viêm (vảy nến, lichen phẳng, eczema), lupus, bệnh lý tóc và móng.',
     highlights: [
       '10 chương ứng dụng soi da thực hành trong bệnh da viêm, nhiễm trùng & ký sinh trùng',
@@ -1759,7 +1759,7 @@ const STUDY_APPS = [
     badge: 'Sắc tố Da · Ethnic Dermatology',
     accent: '#b45309',
     level: 'sau-dai-hoc',
-    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 52 ảnh',
+    stats: '10 chương · 21 slide · 44 MCQ · 14 Spot Test · 10 Tự luận · 34 Flashcards · 457 ảnh',
     description: 'Giáo trình chuyên sâu về da liễu ở người da màu (Fitzpatrick IV–VI): sinh học melanosome, tăng sắc tố sau viêm, nám má, bạch biến, bệnh lý tóc da đầu (CCCA, giả viêm nang lông vùng râu), sẹo lồi và an toàn laser trên da sẫm màu.',
     highlights: [
       '10 chương bệnh học sắc tố, tóc, sẹo lồi & điều trị an toàn trên da sẫm màu',
@@ -1780,7 +1780,7 @@ const STUDY_APPS = [
     badge: 'Sắc tố Da · Skin of Color',
     accent: '#9a3412',
     level: 'sau-dai-hoc',
-    stats: '12 chương · 24 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 36 Flashcards · 54 ảnh',
+    stats: '12 chương · 24 slide · 48 MCQ · 15 Spot Test · 10 Tự luận · 36 Flashcards · 904 ảnh',
     description: 'Đại giáo trình kinh điển về da liễu ở người da màu (A. Paul Kelly & Susan C. Taylor): giải phẫu – sinh học melanosome, tăng/giảm sắc tố, mụn và PIH, bệnh da viêm (eczema, vảy nến, lichen phẳng), rụng tóc CCCA/giả viêm nang lông, sẹo lồi và điều trị thủ thuật an toàn.',
     highlights: [
       '12 chương hệ thống hóa toàn diện bệnh học & điều trị trên làn da Fitzpatrick IV–VI',
@@ -1948,7 +1948,7 @@ const STUDY_APPS = [
     badge: 'Da liễu · Dermoscopy',
     accent: '#0d7377',
     level: 'sau-dai-hoc',
-    stats: '34 chương · 69 slide · 48 MCQ · 32 Spot Test · 12 Tự luận · 42 Flashcards · 148 ảnh',
+    stats: '34 chương · 69 slide · 48 MCQ · 32 Spot Test · 12 Tự luận · 42 Flashcards · 152 ảnh',
     description: 'Chuyên khảo chuyên sâu về soi da các tổn thương da không sắc tố (Pink – Think – Blink): hình thái và phân bố mạch máu, dấu hiệu đặc hiệu của BCC, SCC, u hắc tố không sắc tố, dày sừng ánh sáng và các khối u hiếm gặp.',
     highlights: [
       'Đủ 34 chương theo 3 phần kinh điển (Kỹ thuật, Nguyên tắc chung, Mô hình bệnh học) kèm 148 ảnh soi da chọn lọc',
@@ -1969,7 +1969,7 @@ const STUDY_APPS = [
     badge: 'Da liễu · Dermoscopy',
     accent: '#0f766e',
     level: 'sau-dai-hoc',
-    stats: '6 chương · 25 slide · 48 MCQ · 30 Spot Test · 12 Tự luận · 49 Flashcards · 60 ảnh',
+    stats: '6 chương · 25 slide · 48 MCQ · 30 Spot Test · 12 Tự luận · 49 Flashcards · 536 ảnh',
     description: 'Cẩm nang đối chiếu nhanh các tiêu chí soi da (Robert Johr & Wilhelm Stolz): từ bảng thuật ngữ A–Z, tiêu chí toàn thể và cục bộ đến phân biệt tổn thương hắc tố lành/ác, bệnh da liễu viêm (Inflammoscopy) và soi da đầu – tóc (Trichoscopy).',
     highlights: [
       '6 chương hệ thống hóa toàn bộ tiêu chí soi da & trichoscopy kèm 60 hình minh họa sắc nét',
@@ -1990,7 +1990,7 @@ const STUDY_APPS = [
     badge: 'Nội khoa · Lão khoa & Bàn chân',
     accent: '#0f4c81',
     level: 'sau-dai-hoc',
-    stats: '12 chương · 37 slide · 60 MCQ · 30 Spot Test · 12 Tự luận · 48 Flashcards · 74 ảnh',
+    stats: '12 chương · 37 slide · 60 MCQ · 30 Spot Test · 12 Tự luận · 48 Flashcards · 126 ảnh',
     description: 'Giáo trình toàn diện về chăm sóc bàn chân ở người cao tuổi (Hylton B. Menz): dịch tễ học, biến đổi sinh lý khi lão hóa, thăm khám bàn chân, bệnh lý da – móng, biến dạng bàn chân, đái tháo đường, viêm khớp, té ngã, giày dép và dụng cụ chỉnh hình.',
     highlights: [
       '12 chương đầy đủ từ giải phẫu – sinh lý lão hóa đến bệnh lý da, móng, cơ xương khớp & phòng ngừa té ngã',
@@ -2011,7 +2011,7 @@ const STUDY_APPS = [
     badge: 'Giải phẫu · Biểu cảm Khuôn mặt',
     accent: '#0f766e',
     level: 'co-ban',
-    stats: '8 chương · 33 slide · 44 MCQ · 30 Spot Test · 10 Tự luận · 48 Flashcards · 54 ảnh',
+    stats: '8 chương · 33 slide · 44 MCQ · 30 Spot Test · 10 Tự luận · 48 Flashcards · 210 ảnh',
     description: 'Atlas giải phẫu trực quan về biểu cảm khuôn mặt (Uldis Zarins): mốc xương sọ – hàm dưới, hệ cơ vùng trán – mắt – mũi – miệng – cổ, túi mỡ và dây chằng giữ, ứng dụng trong thẩm mỹ nội khoa và tạo hình gương mặt.',
     highlights: [
       '8 chương giải phẫu định khu & cơ chế biểu cảm kèm 54 bản vẽ 3D độ phân giải cao',

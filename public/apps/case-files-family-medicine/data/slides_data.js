@@ -70,7 +70,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong Y học Gia đình, mọi lần khám đều là cơ hội kết hợp giải quyết lý do đến khám với dự phòng cấp 1 và sàng lọc sớm.",
-    "imageFile": "img_007.jpg",
+    "imageFile": "fig_05_1a.jpg",
     "imageCaption": "Clinical Cases | PHẦN II",
     "speakerNotes": "Khám vị thành niên đòi hỏi bảo mật thông tin phù hợp, đánh giá toàn diện tâm lý – xã hội – hành vi nguy cơ."
   },
@@ -86,7 +86,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bệnh nhân Đái tháo đường có kèm albumin niệu cần ưu tiên ức chế men chuyển (ACEi) hoặc chẹn thụ thể (ARB) để bảo vệ thận.",
-    "imageFile": "img_005.jpg",
+    "imageFile": "fig_13_1.jpg",
     "imageCaption": "Quản lý Tăng huyết áp & Rối loạn Lipid máu",
     "speakerNotes": "Điều trị tăng huyết áp nguyên phát dựa trên phân tầng nguy cơ tim mạch và bệnh đồng mắc; 4 nhóm đầu tay gồm thiazide, ACEi, ARB và chẹn kênh canxi."
   },
@@ -102,7 +102,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bệnh nhân Đái tháo đường có kèm albumin niệu cần ưu tiên ức chế men chuyển (ACEi) hoặc chẹn thụ thể (ARB) để bảo vệ thận.",
-    "imageFile": "img_006.jpg",
+    "imageFile": "fig_15_1.jpg",
     "imageCaption": "A | D | C",
     "speakerNotes": "Ngoài kiểm soát HbA1c, lựa chọn thuốc ĐTĐ hiện đại ưu tiên nhóm SGLT2i và GLP-1 RA cho người có bệnh tim mạch hoặc thận mạn."
   },
@@ -133,7 +133,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong hen phế quản, corticoid hít (ICS) là nền tảng kiểm soát viêm đường thở; không dùng đơn độc LABA hoặc SABA kéo dài không có ICS.",
-    "imageFile": "img_009.jpg",
+    "imageFile": "fig_22_1.jpg",
     "imageCaption": "A | B",
     "speakerNotes": "Áp dụng thang điểm Centor hiệu chỉnh để tránh lạm dụng kháng sinh trong nhiễm trùng hô hấp trên do virus."
   },
@@ -208,7 +208,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở người cao tuổi có lú lẫn cấp tính, luôn phân biệt mê sảng (delirium - khởi phát cấp, dao động) với sa sút trí tuệ (dementia - tiến triển chậm) và tìm nguyên nhân nhiễm trùng hoặc thuốc.",
-    "imageFile": "img_010.jpg",
+    "imageFile": "fig_57_1.jpg",
     "imageCaption": "LỚP 1 LỚP 2 LỚP 3 LỚP 4 | PHÂN LOẠI MALLAMPATI | LỚP 1: Vòm miệng mềm, họng, lưỡi gà, trụ mũi LỚP 2: Vòm miệng mềm, họng",
     "speakerNotes": "Tư vấn biện pháp tránh thai dựa trên tiêu chuẩn an toàn y khoa (US MEC) và bổ sung acid folic trước mang thai."
   },
@@ -223,7 +223,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở người cao tuổi có lú lẫn cấp tính, luôn phân biệt mê sảng (delirium - khởi phát cấp, dao động) với sa sút trí tuệ (dementia - tiến triển chậm) và tìm nguyên nhân nhiễm trùng hoặc thuốc.",
-    "imageFile": "img_005.jpg",
+    "imageFile": "fig_18_1.jpg",
     "imageCaption": "Review Questions | PHẦN III",
     "speakerNotes": "Rà soát danh mục thuốc theo tiêu chuẩn Beers giúp loại bỏ thuốc kháng cholinergic và an thần gây lú lẫn, té ngã."
   }

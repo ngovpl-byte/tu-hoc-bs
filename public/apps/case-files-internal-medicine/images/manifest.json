@@ -1,92 +1,137 @@
 [
   {
-    "file": "img_008.jpg",
-    "width": 656,
-    "height": 431,
-    "chapter": "3",
-    "figureCode": "Hình 18–1",
-    "caption": "Điện tâm đồ trong viêm màng ngoài tim cấp tính: đoạn ST chênh lên lan tỏa (hình lõm) ở nhiều chuyển đạo ngoại biên và trước tim (V2–V6) kèm đoạn PR chênh xuống, không có ST chênh xuống soi gương hay sóng Q bệnh lý.",
-    "source": "Nguồn: Ca 18, Hình 18–1 [tr.185]"
+    "file": "img_001.jpg",
+    "width": 852,
+    "height": 270,
+    "chapter": "1",
+    "figureCode": "Hình tr.2",
+    "caption": "Hình minh họa trang 2 — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
   },
   {
-    "file": "img_011.jpg",
-    "width": 496,
-    "height": 401,
-    "chapter": "3",
-    "figureCode": "Hình 32–1",
-    "caption": "Ảnh chụp X-quang ngực thẳng ở bệnh nhân u lympho sau xạ trị trung thất: bóng tim giãn rộng cân đối gợi ý tràn dịch màng ngoài tim lượng lớn gây chèn ép tim cấp.",
-    "source": "Nguồn: Ca 32, Hình 32–1 [tr.300]"
+    "file": "img_002.jpg",
+    "width": 852,
+    "height": 280,
+    "chapter": "1",
+    "figureCode": "Hình tr.16",
+    "caption": "Hình minh họa trang 16 — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
   },
   {
-    "file": "img_010.jpg",
-    "width": 508,
-    "height": 577,
-    "chapter": "4",
-    "figureCode": "Hình 31–1",
-    "caption": "Ảnh chụp X-quang ngực thẳng cho thấy thâm nhiễm kèm tổn thương tạo hang ở vùng phổi trái ở bệnh nhân ho đờm kéo dài và sụt cân do lao phổi.",
-    "source": "Nguồn: Ca 31, Hình 31–1 [tr.293]"
+    "file": "img_003.jpg",
+    "width": 852,
+    "height": 270,
+    "chapter": "1",
+    "figureCode": "Hình tr.32",
+    "caption": "Hình minh họa trang 32 — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
   },
   {
-    "file": "img_013.jpg",
-    "width": 435,
-    "height": 532,
-    "chapter": "4",
-    "figureCode": "Hình 45–1A",
-    "caption": "Ảnh chụp X-quang ngực tư thế thẳng (PA) cho thấy mờ đồng nhất nửa dưới phổi trái kèm bờ trên lõm hướng lên nách (đường cong Damoiseau) của tràn dịch màng phổi trái lượng nhiều.",
-    "source": "Nguồn: Ca 45, Hình 45–1A [tr.407]"
+    "file": "img_004.jpg",
+    "width": 525,
+    "height": 601,
+    "chapter": "1",
+    "figureCode": "Hình tr.38",
+    "caption": "Hình 1–2. Diễn biến theo thời gian của các thay đổi điện tâm đồ trong nhồi máu cơ tim cấp tính. Lưu ý sóng T cao và tăng đột ngột, mất biên độ sóng R, tiếp theo là đoạn ST chênh lên, sóng T đảo ngược và xuất hiện sóng Q. Đoạn ST chênh lên kéo dài gợi ý phình đ",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
   },
   {
-    "file": "img_014.jpg",
-    "width": 436,
-    "height": 532,
-    "chapter": "4",
-    "figureCode": "Hình 45–1B",
-    "caption": "Ảnh chụp X-quang ngực tư thế nghiêng của cùng bệnh nhân xác nhận tràn dịch màng phổi xóa mờ góc sườn hoành sau.",
-    "source": "Nguồn: Ca 45, Hình 45–1B [tr.407]"
+    "file": "img_005.jpg",
+    "width": 256,
+    "height": 355,
+    "chapter": "2",
+    "figureCode": "Hình tr.60",
+    "caption": "Hình minh họa trang 60 — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
+  },
+  {
+    "file": "img_006.jpg",
+    "width": 482,
+    "height": 396,
+    "chapter": "2",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình minh họa trang 89 — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
   },
   {
     "file": "img_007.jpg",
-    "width": 482,
-    "height": 396,
-    "chapter": "8",
-    "figureCode": "Hình 7–1",
-    "caption": "Ảnh chụp X-quang ngực thẳng ở bệnh nhân HIV tiến triển: hình ảnh thâm nhiễm kẽ – phế nang lan tỏa hai bên phổi đặc trưng cho viêm phổi do Pneumocystis jirovecii (PCP).",
-    "source": "Nguồn: Ca 7, Hình 7–1 [tr.89]"
+    "width": 656,
+    "height": 431,
+    "chapter": "4",
+    "figureCode": "Hình tr.185",
+    "caption": "Hình minh họa trang 185 — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
   },
   {
-    "file": "img_012.jpg",
-    "width": 508,
-    "height": 418,
-    "chapter": "9",
-    "figureCode": "Hình 36–1",
-    "caption": "Ảnh chụp X-quang sọ nghiêng cho thấy nhiều ổ khuyết xương bờ rõ ('hình lỗ đục' — punched-out lytic lesions) điển hình của bệnh đa u tủy xương.",
-    "source": "Nguồn: Ca 36, Hình 36–1 [tr.333]"
+    "file": "img_008.jpg",
+    "width": 637,
+    "height": 939,
+    "chapter": "5",
+    "figureCode": "Hình tr.219",
+    "caption": "Hình 22–1. Viêm khớp dạng thấp so với thoái hóa khớp.",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
   },
   {
     "file": "img_009.jpg",
-    "width": 637,
-    "height": 939,
-    "chapter": "10",
-    "figureCode": "Hình 22–1",
-    "caption": "So sánh phân bố khớp tổn thương giữa Viêm khớp dạng thấp (bên trái: đối xứng MCP, PIP, cổ tay, lệch trục trụ, biến dạng cổ thiên nga) và Thoái hóa khớp (bên phải: ưu thế khớp liên đốt xa DIP với nốt Heberden, khớp gối, háng, cột sống).",
-    "source": "Nguồn: Ca 22, Hình 22–1 [tr.219]"
+    "width": 508,
+    "height": 577,
+    "chapter": "6",
+    "figureCode": "Hình tr.293",
+    "caption": "Hình minh họa trang 293 — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
   },
   {
-    "file": "img_015.jpg",
+    "file": "img_010.jpg",
+    "width": 496,
+    "height": 401,
+    "chapter": "6",
+    "figureCode": "Hình tr.300",
+    "caption": "Hình 32–1. Ảnh chụp X-quang ngực. (Ảnh do Tiến sĩ Jorge Albin cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
+  },
+  {
+    "file": "img_011.jpg",
+    "width": 508,
+    "height": 418,
+    "chapter": "7",
+    "figureCode": "Hình tr.333",
+    "caption": "Hình 36–1. Ảnh chụp X-quang sọ cho thấy các tổn thương tiêu xương.",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
+  },
+  {
+    "file": "img_012.jpg",
+    "width": 435,
+    "height": 532,
+    "chapter": "9",
+    "figureCode": "Hình tr.407",
+    "caption": "Hình minh họa trang 407 — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
+  },
+  {
+    "file": "img_013.jpg",
+    "width": 436,
+    "height": 532,
+    "chapter": "9",
+    "figureCode": "Hình tr.407",
+    "caption": "Hình 45–1. (A) Phim chụp tư thế trước-sau cho thấy tràn dịch màng phổi bên trái. (B) Phim chụp ngực tư thế nghiêng của cùng bệnh nhân. (Ảnh do Tiến sĩ Jorge Albin cung cấp.)",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
+  },
+  {
+    "file": "img_014.jpg",
     "width": 523,
     "height": 372,
     "chapter": "11",
-    "figureCode": "Hình 60–1",
-    "caption": "Nghiệm pháp Dix–Hallpike: bác sĩ xoay đầu bệnh nhân 45° về một bên rồi hạ nhanh từ tư thế ngồi xuống nằm ngửa với đầu thấp hơn mặt bàn, quan sát rung giật nhãn cầu xuất hiện sau vài giây để chẩn đoán chóng mặt tư thế kịch phát lành tính.",
-    "source": "Nguồn: Ca 60, Hình 60–1 [tr.530]"
+    "figureCode": "Hình tr.530",
+    "caption": "Hình 60–1. Thủ thuật Dix-Hallpike. Người khám bệnh giữ đầu bệnh nhân và nhanh chóng di chuyển bệnh nhân từ tư thế ngồi sang tư thế cúi đầu, đầu nghiêng về một bên rồi sau đó nghiêng về bên kia. Những người bị chóng mặt tư thế lành tính sẽ biểu hiện rung giật n",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
   },
   {
-    "file": "img_016.jpg",
+    "file": "img_015.jpg",
     "width": 673,
     "height": 948,
     "chapter": "11",
-    "figureCode": "Hình 60–2",
-    "caption": "Thủ thuật Epley cải tiến (A–F): sau khi xác định bên tai tổn thương, xoay đầu và thân bệnh nhân tuần tự qua các tư thế (giữ mỗi bước 30 giây) để đưa mảnh sỏi tai rời khỏi ống bán nguyệt sau về lại soan nang (utricle).",
-    "source": "Nguồn: Ca 60, Hình 60–2 [tr.531]"
+    "figureCode": "Hình tr.531",
+    "caption": "Hình 60–2. Thủ thuật Epley cải tiến. Đầu tiên, thực hiện thủ thuật Dix-Hallpike để xác định tai bị ảnh hưởng. Sau đó, xoay đầu bệnh nhân một cách có hệ thống để các hạt rời rạc trượt ra khỏi ống bán nguyệt sau vào túi tiền đình.",
+    "source": "Tài liệu dịch tiếng Việt — Case Files: Nội khoa (Eugene C. Toy & John T. Patlan)."
   }
 ]

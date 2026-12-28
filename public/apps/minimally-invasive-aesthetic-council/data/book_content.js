@@ -1,76 +1,457 @@
 window.BOOK_CHAPTERS = [
   {
     "id": "1",
-    "order": 1,
     "label": "Chương 1",
-    "shortLabel": "Ch.1",
     "title": "Tiếp cận Bệnh nhân Thẩm mỹ & Tiêu chuẩn Nhiếp ảnh Y khoa",
-    "meta": "Ch.1 · Tư vấn kỳ vọng thực tế, đánh giá lão hóa đa tầng và tiêu chuẩn chụp ảnh 45°",
     "sections": [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Quy trình Khám & Đánh giá Bệnh nhân Thẩm mỹ",
+        "title": "Tiếp cận Bệnh nhân Thẩm mỹ & Tiêu chuẩn Nhiếp ảnh Y khoa",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Xây dựng kế hoạch điều trị cá thể hóa"
+            "type": "image",
+            "file": "img_001.jpg",
+            "width": 608,
+            "height": 165,
+            "figureCode": "Hình tr.2",
+            "caption": "Hình minh họa trang 2 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           },
           {
             "type": "paragraph",
-            "text": "Tiếp cận bệnh nhân thẩm mỹ thành công bắt đầu bằng việc lắng nghe mục tiêu ưu tiên của người bệnh, khai thác tiền sử bệnh lý nội khoa, dị ứng thuốc, thuốc chống đông và các thủ thuật thẩm mỹ đã thực hiện trước đó."
+            "text": "Biên tập viên phụ trách mua bản quyền : Colleen Dietzler Biên tập viên phát triển: Eric McDermott Điều phối viên biên tập: Cody Adams Quản lý dự án sản xuất: Kim Cox Điều phối viên thiết kế: Steve Druding Điều phối viên sản xuất: Beth Welsh Nhà cung cấp dịch vụ chuẩn bị trước khi in: TNQ Technologies Bản quyền © 2021 Wolters Kluwer."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "Đánh giá đa tầng: Phân tích đồng thời chất lượng bề mặt da (sắc tố, giãn mạch), nếp nhăn động do cơ và sự mất thể tích mô mềm – tiêu xương theo tuổi."
+            "type": "paragraph",
+            "text": "Mọi quyền được bảo lưu. Cuốn sách này được bảo vệ bởi bản quyền. Không một phần nào của cuốn sách này được phép sao chép hoặc truyền tải dưới bất kỳ hình thức nào hoặc bằng bất kỳ phương tiện nào, bao gồm cả bản sao chụp, bản sao quét hoặc các bản sao điện tử khác, hoặc được sử dụng bởi bất kỳ hệ thống lưu trữ và truy xuất thông tin nào mà không có sự cho phép bằng văn bản của chủ sở hữu bản quyền, ngoại trừ các trích dẫn ngắn gọn trong các bài báo và bài đánh giá phê bình. Các tài liệu xuất hiện trong cuốn sách này do các cá nhân chuẩn bị trong quá trình thực hiện nhiệm vụ chính thức của họ với tư cách là nhân viên chính phủ Hoa Kỳ không thuộc phạm vi bản quyền nêu trên. Để yêu cầu quyền sử dụng, vui lòng liên hệ với Wolters Kluwer tại Two Commerce Square, 2001 Market Street, Philadelphia, PA 19103, qua email tại permissions@lww.com. hoặc thông qua trang web của chúng tôi tại lww.com (sản phẩm và dịch vụ). 9 8 7 6 5 4 3 2 1 In tại Trung Quốc Dữ liệu phân loại và xuất bản của Thư viện Quốc hội ISBN-13: 978-1-975141-28-8 Thông tin về việc lập danh mục ấn phẩm có sẵn theo yêu cầu từ nhà xuất bản."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "Sàng lọc tâm lý: Nhận diện sớm các trường hợp kỳ vọng phi thực tế hoặc rối loạn mặc cảm cơ thể (BDD) để tránh can thiệp không phù hợp."
+            "type": "paragraph",
+            "text": "Tác phẩm này được cung cấp \"nguyên trạng\", và nhà xuất bản từ chối mọi bảo đảm, dù rõ ràng hay ngụ ý, bao gồm bất kỳ bảo đảm nào về tính chính xác, đầy đủ hoặc tính cập nhật của nội dung tác phẩm này."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tài liệu này không thể thay thế cho việc đánh giá bệnh nhân cá nhân dựa trên sự thăm khám của các chuyên gia y tế đối với từng bệnh nhân và xem xét các yếu tố như tuổi tác, cân nặng, giới tính, tình trạng sức khỏe hiện tại hoặc trước đây, tiền sử sử dụng thuốc, kết quả xét nghiệm và các yếu tố khác đặc thù của bệnh nhân. Nhà xuất bản không cung cấp lời khuyên hoặc hướng dẫn y tế và tài liệu này chỉ là một công cụ tham khảo. Các chuyên gia y tế, chứ không phải nhà xuất bản, chịu trách nhiệm hoàn toàn về việc sử dụng tài liệu này, bao gồm tất cả các phán đoán y tế và mọi chẩn đoán và điều trị phát sinh."
+          },
+          {
+            "type": "paragraph",
+            "text": "Với những tiến bộ liên tục và nhanh chóng trong khoa học y tế và thông tin sức khỏe, việc xác minh độc lập các chẩn đoán y tế, chỉ định, lựa chọn thuốc và liều lượng phù hợp, cũng như các phương án điều trị cần được thực hiện bởi các chuyên gia y tế, và các chuyên gia chăm sóc sức khỏe nên tham khảo nhiều nguồn thông tin khác nhau. Khi kê đơn thuốc, các chuyên gia chăm sóc sức khỏe nên tham khảo tờ thông tin sản phẩm (tờ hướng dẫn sử dụng của nhà sản xuất) đi kèm với mỗi loại thuốc để xác minh, trong số những điều khác, các điều kiện sử dụng, cảnh báo và tác dụng phụ, và xác định bất kỳ thay đổi nào về liều lượng hoặc chống chỉ định, đặc biệt nếu thuốc cần sử dụng là thuốc mới, ít được sử dụng hoặc có phạm vi điều trị hẹp. Trong phạm vi tối đa được pháp luật hiện hành cho phép, nhà xuất bản không chịu trách nhiệm đối với bất kỳ thương tổn và/hoặc thiệt hại nào về người hoặc tài sản, theo luật trách nhiệm sản phẩm, luật sơ suất hoặc bất kỳ luật nào khác, hoặc từ bất kỳ sự tham khảo hoặc sử dụng nào của bất kỳ người nào đối với tác phẩm này. shop.lww.com Sự cống hiến Gửi đến những người thầy hướng dẫn của tôi: Elizabeth McBurney, Murad Alam và George Hruza."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cảm ơn bạn vì sự hỗ trợ, hướng dẫn và tình bạn vô điều kiện."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thẩm mỹ xâm lấn tối thiểu là một trong những lĩnh vực y học phát triển nhanh nhất hiện nay. Một khảo sát năm 2017 của Hiệp hội Phẫu thuật Da liễu Hoa Kỳ (ASDS) cho thấy chỉ riêng các thành viên của hiệp hội đã thực hiện hơn 8 triệu ca phẫu thuật thẩm mỹ, tăng 19% so với năm trước. Khi nhu cầu và sự đa dạng của các thủ thuật này tiếp tục tăng lên, việc cập nhật những tiến bộ trong lĩnh vực y học thẩm mỹ là vô cùng quan trọng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mục đích của cuốn cẩm nang về các thủ thuật thẩm mỹ xâm lấn tối thiểu này là cung cấp những kiến thức cơ bản cần thiết để hiểu cách sử dụng độc tố botulinum, chất làm đầy mô mềm, axit deoxycholic, thiết bị laser và ánh sáng, liệu pháp xơ cứng mạch máu và các thủ thuật phẫu thuật xâm lấn tối thiểu trong y học thẩm mỹ. Chúng tôi hy vọng bạn sẽ thích đọc cuốn sách này cũng như chúng tôi đã thích thú khi biên soạn nó. Hội đồng M. Laurin Marc Avram, MD Giáo sư lâm sàng, Khoa Da liễu, Trường Y Weill Cornell, New York, New York John J. Chi, MD, MPHS , Phó Giáo sư, Đồng Giám đốc Chương trình Học bổng Phẫu thuật Tạo hình và Tái tạo Khuôn mặt AAFPRS, Khoa Phẫu thuật Tạo hình và Tái tạo Khuôn mặt, Bộ môn Tai Mũi Họng - Phẫu thuật Đầu và Cổ, Đại học Washington tại St. Louis - Trường Y, St. Louis, Missouri Dillon Clarey, MD Nghiên cứu sinh sau tiến sĩ, Khoa Da liễu, Trung tâm Y tế Đại học Nebraska, Omaha, Nebraska M. Laurin Council, MD, Phó Giáo sư Y học (Da liễu), Khoa Nội khoa, Phân khoa Da liễu, Đại học Washington tại St. Louis, St. Louis, Missouri Charles E. Crutchfield III, MD, Giáo sư kiêm nhiệm, Khoa Da liễu, Đại học Minnesota, Minneapolis, Minnesota Bác sĩ Jessica B. Dietert, chuyên khoa Da liễu Snyder, Austin, Texas."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ronda S. Farah, MD, Trợ lý Giáo sư, Khoa Da liễu, Đại học Minnesota, Minneapolis, Minnesota Tiến sĩ Dee Anna Glaser, Giáo sư các Khoa Da liễu, Nội khoa và Tai Mũi Họng, Chủ nhiệm lâm thời Khoa Da liễu, Trường Y Đại học Saint Louis, St. Louis, Missouri Katherine Glaser, MD Bác sĩ nội trú chuyên ngành Phẫu thuật vi mô và Ung bướu da liễu, Khoa Da liễu, Đại học California, Irvine Trường Y khoa, Irvine, California Rachit Gupta, Cử nhân Khoa học Sinh viên Y khoa, Khoa Y học, Đại học Minnesota, Minneapolis, Minnesota Bác sĩ Michelle Henry Giảng viên lâm sàng, Khoa Da liễu, Bệnh viện New York-Presbyterian/Trung tâm Y tế Weill Cornell, New York. New York Bác sĩ Deirdre Hooper Đồng sáng lập Audubon Dermatology, Phó Giáo sư lâm sàng, Khoa Da liễu, Đại học Tulane và Đại học Tiểu bang Louisiana Đại học, New Orleans, Louisiana Maria K. Hordinsky, MD Giáo sư, Chủ tịch, Đại học Minnesota, Khoa Da liễu, Minneapolis, Minnesota Bác sĩ Eva A. Hurst Phòng khám da liễu Distinctive Dermatology, Fairview Heights, Illinois Noora S. Hussain, Sinh viên Y khoa BS, Đại học Minnesota, Khoa Y, Minneapolis, Minnesota Bác sĩ Ethan C. Levin, chuyên khoa Da liễu tại Golden State Dermatology, Mountain View, California."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bác sĩ Christopher J. Rizzi, chuyên khoa phẫu thuật thẩm mỹ vùng mặt, Phòng khám Premier ENT Associates, Dayton, Ohio."
+          },
+          {
+            "type": "paragraph",
+            "text": "Frankie G. Rholdon, MD , Phó Giáo sư Lâm sàng, Khoa Da liễu, Trung tâm Khoa học Y tế Đại học Tiểu bang Louisiana, New Orleans, Louisiana Bác sĩ Nazanin Saedi Phó giáo sư, Khoa Da liễu và Phẫu thuật Da liễu, Đại học Thomas Jefferson, Philadelphia. Pennsylvania Neil S. Sadick, MD , Giáo sư kiêm nhiệm, Khoa Da liễu, Đại học Minnesota, Minneapolis, Minnesota Bác sĩ Samantha L. Schneider, Viện Ung thư Da và Da liễu, Reno, Nevada Javed A. Shaik, Tiến sĩ, Thạc sĩ, Trợ lý Giáo sư, Đại học Minnesota, Khoa Da liễu, Minneapolis, Minnesota Nikhil Shyam, MD Bác sĩ da liễu được chứng nhận bởi hội đồng chuyên khoa, Long Island, New York Hema Sundaram, MA, MD Bác sĩ da liễu được chứng nhận bởi hội đồng chuyên khoa, Giám đốc y khoa, Phòng khám da liễu, phẫu thuật thẩm mỹ và laser Sundaram, Rockville, Maryland và Fairfax, Virginia."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lindsey M. Voller, Cử nhân Y khoa, Khoa Y học, Đại học Minnesota, Minneapolis, Minnesota Jordan V. Wang, MD, MBE, MBA , Bác sĩ da liễu, Khoa Da liễu và Sinh học Da liễu, Đại học Thomas Jefferson, Philadelphia, Pennsylvania Ashley Wysong, MD, MS, Chủ nhiệm sáng lập và Phó Giáo sư, Chủ nhiệm danh dự William W. Bruce MD về Da liễu, Khoa Da liễu, Trung tâm Y tế Đại học Nebraska, Omaha, Nebraska Nội dung 1. Cách tiếp cận bệnh nhân thẩm mỹ 2. Độc tố Botulinum 3. Nâng mô mềm 4. Các thiết bị laser và ánh sáng trong y học thẩm mỹ 5. Lột da bằng hóa chất 6. Rụng tóc: Các phương pháp điều trị đã được chứng minh và các liệu pháp mới nổi 7. Điều trị mỡ thừa 8. Điều trị mạch máu chi dưới 9. Mỹ phẩm chức năng 10. Các thủ thuật thẩm mỹ khác 11. Các thủ thuật phẫu thuật thẩm mỹ xâm lấn tối thiểu"
+          },
+          {
+            "type": "subheading",
+            "text": "CHƯƠNG 1"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cách tiếp cận bệnh nhân thẩm mỹ Bác sĩ Deirdre Hooper Những điểm nổi bật của chương Đào tạo nhân viên một cách bài bản. Cân nhắc thành lập một đội ngũ chuyên về thẩm mỹ để hướng dẫn bệnh nhân về các sản phẩm và dịch vụ mà bạn cung cấp. Đặt lịch hẹn hiệu quả với những kỳ vọng rõ ràng. Tạo ấn tượng đầu tiên hoàn hảo với phòng chờ và phòng khám tiện nghi và hấp dẫn. Hãy bắt đầu bằng một lời giới thiệu tự tin và thân thiện. Hãy lắng nghe và hiểu sâu sắc hơn nhu cầu và mong muốn của bệnh nhân. Hãy đánh giá cả tính cách và cấu tạo cơ thể của bệnh nhân. Cung cấp thông tin và đưa ra những khuyến nghị rõ ràng. Hãy minh bạch khi làm việc với ngân sách. Hãy nêu rõ các bước tiếp theo. Luôn luôn theo dõi sát sao."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đánh giá kỹ năng và kỹ thuật hiệu quả, an toàn là quá trình học tập suốt đời và rất quan trọng đối với sự thành công của bạn với tư cách là một bác sĩ da liễu thẩm mỹ. Tuy nhiên, để xây dựng một phòng khám thẩm mỹ thành công, bạn cần nhiều hơn chỉ là đôi tay và đôi mắt khéo léo, bạn cần phải tiếp cận và giữ chân được loại bệnh nhân mà bạn muốn điều trị. Hãy nhận ra rằng trải nghiệm mà bệnh nhân thẩm mỹ có được với bạn bao gồm nhiều điểm tiếp xúc, nhiều trong số đó xảy ra trước khi hai người gặp nhau. Khi bạn tiếp thị hiệu quả, bố trí phòng khám hấp dẫn và đào tạo nhân viên tốt, bạn sẽ tạo ra toàn bộ trải nghiệm cho bệnh nhân mà họ muốn quay lại suốt đời. Điều quan trọng nữa là tìm những bệnh nhân sẽ thành công với bạn và không điều trị những người sẽ không thành công vì nhiều lý do khác nhau. Chương này sẽ đóng vai trò như một hướng dẫn trong việc tạo ra các buổi tư vấn thành công dẫn đến việc có được bệnh nhân trung thành suốt đời. Hãy bắt đầu bằng cách xem xét những dịch vụ bạn sẽ cung cấp và loại bệnh nhân bạn muốn điều trị. Hãy tự hỏi: Tôi thích làm gì? Chi phí của tôi khi cung cấp các dịch vụ này là bao nhiêu? Bạn có thể muốn cung cấp các sản phẩm, quy trình và thiết bị để cải thiện kết cấu, sắc tố và chất lượng tổng thể của da. Nếu bạn thích sử dụng con mắt nghệ thuật và đôi bàn tay khéo léo của mình để khôi phục sự trẻ trung hoặc cải thiện tỷ lệ khuôn mặt, bạn sẽ cung cấp các chất làm đầy và chất điều chỉnh thần kinh dạng tiêm. Thị trường thẩm mỹ rất lớn. Có rất nhiều bệnh nhân tiềm năng và thị trường đang phát triển. Dựa trên dữ liệu năm 2019, 165 triệu người ở Hoa Kỳ là \"người đang cân nhắc\", có nghĩa là họ đã nghĩ đến việc thực hiện một thủ thuật thẩm mỹ. Năm 2019, Bốn triệu người đã được điều trị bằng phương pháp tiêm, một con số được dự đoán sẽ tăng gấp đôi vào năm 2025. Đối tượng bệnh nhân cũng đang đa dạng hóa, với số lượng nam giới được điều trị ngày càng tăng mỗi năm, cũng như sự phân bố độ tuổi ngày càng rộng hơn – cả bệnh nhân trẻ và lớn tuổi đều đang tham gia điều trị. Điều này có nghĩa là nhu cầu đang rất lớn. Đừng tập trung vào cạnh tranh, hãy tập trung vào việc trở nên xuất sắc và sẽ có bệnh nhân đến với bạn. Làm thế nào để bạn tuyển dụng bệnh nhân? Rất có thể, nhiều bệnh nhân thẩm mỹ tốt nhất của bạn đã có mặt tại phòng khám của bạn, khám bệnh với bạn hoặc đưa người thân đến khám. Làn da khỏe mạnh và làn da đẹp là hai thuật ngữ tương đương nhau, và không ai hiểu rõ về sức khỏe làn da hơn bác sĩ da liễu. Thực hiện các thủ thuật thẩm mỹ là một bước phát triển tự nhiên từ việc chăm sóc bệnh nhân hiện tại của bạn. Hãy cân nhắc sử dụng bảng câu hỏi (Bảng 1.1) để sàng lọc sự quan tâm hoặc không quan tâm của bệnh nhân đối với các dịch vụ thẩm mỹ của bạn. Thông tin này có thể rất hữu ích trong việc khám phá nhu cầu và mong muốn của bệnh nhân và xem trước các lựa chọn phù hợp cho họ. Tiếp thị nội bộ (cho bệnh nhân trong phòng khám hoặc cơ sở dữ liệu của bạn) rất hiệu quả. Bạn có thể đặt thông tin trên tờ rơi hoặc màn hình trong phòng khám, có thực đơn dịch vụ để mọi người biết bạn cung cấp những gì, và tất nhiên là có một trang web hấp dẫn và đầy đủ thông tin. Bạn có thể tổ chức các sự kiện tại phòng khám để giới thiệu về các dịch vụ của mình. Để tiếp cận bệnh nhân mới, truyền miệng sẽ giúp bạn, nhưng bạn cũng nên cân nhắc một số hình thức tiếp thị bên ngoài. Mạng xã hội hiệu quả và tiết kiệm chi phí nếu được sử dụng cẩn thận và chân thực. Bên cạnh mạng xã hội, hãy thực sự hòa nhập! Tích cực tham gia cộng đồng y tế và địa phương, bạn chính là quảng cáo tốt nhất cho chính mình. Hãy thận trọng trước khi sử dụng quảng cáo trả phí, bao gồm quảng cáo trực tuyến, quảng cáo trên báo in, biển quảng cáo, v.v. Bất kể bạn sử dụng phương tiện tiếp thị nào, hãy đảm bảo bạn có cách theo dõi xem nó có mang lại lợi nhuận hay không. Khi thiết kế bất kỳ tài liệu tiếp thị nào, hãy luôn ghi nhớ thương hiệu của mình. Hãy khẳng định bản thân là một chuyên gia, sử dụng ngôn ngữ và hình ảnh truyền tải trải nghiệm mà mọi người sẽ có với bạn, và hãy nhất quán. Thương hiệu (trong trường hợp này là bạn và phòng khám của bạn) không chỉ là logo hay khẩu hiệu. Nó thực sự là những gì mọi người nghĩ đến khi nghe tên bạn, và mọi điểm tiếp xúc mà bệnh nhân thẩm mỹ của bạn có với bạn và phòng khám của bạn đều nên phản ánh thương hiệu của bạn một cách có chủ đích. Bảng 1.1 Bảng câu hỏi dành cho bệnh nhân Hôm nay bạn muốn thảo luận về vấn đề gì? (khoanh tròn tất cả các lựa chọn phù hợp) Chăm sóc da Chất độn Các phương pháp điều trị tiêm khác Vết đen mặt trời Các mạch máu bị vỡ Sẹo Nếp nhăn Lông không mong muốn Khác Bạn đã từng trải qua những phương pháp điều trị nào trước đây? (khoanh tròn tất cả các phương pháp phù hợp) Chất độn lăn kim Độc tố/chất điều biến thần kinh Triệt lông bằng laser Liệu pháp trẻ hóa da bằng ánh sáng Các phương pháp điều trị laser khác lột da bằng hóa chất Phẫu thuật thẩm mỹ (giải thích ) Bạn kỳ vọng thời gian hồi phục sau thủ thuật sẽ như thế nào? (khoanh tròn một đáp án) Tôi có thể giảm thiểu hoặc loại bỏ hoàn toàn thời gian chết. Tôi có thể có 1-2 ngày nghỉ phép. Tôi có thể nghỉ phép 1 tuần."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bạn biết đến chúng tôi bằng cách nào?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Bác sĩ của tôi Bạn bè hoặc người thân của tôi Internet Quảng cáo Hãy đào tạo nhân viên của bạn thật tốt. Hãy hiểu rằng trải nghiệm của bệnh nhân thẩm mỹ với bạn bắt đầu từ rất lâu trước khi bạn bước vào phòng khám. Nếu bạn đã tiếp thị hiệu quả, bệnh nhân sẽ có ấn tượng về phòng khám thẩm mỹ của bạn và phong cách của bạn. Nhân viên của bạn cũng là hình ảnh phản chiếu trực tiếp của bạn. Việc đào tạo nhân viên hiệu quả sẽ giúp bạn tiếp cận đúng bệnh nhân và làm cho toàn bộ trải nghiệm trở nên thành công hơn cho tất cả mọi người. Hãy bắt đầu bằng cách đảm bảo nhân viên của bạn hiểu rõ về bạn. Tôi khuyên bạn nên cho tất cả nhân viên của mình thường xuyên theo dõi và quan sát bạn. Trong phòng khám của tôi, tôi yêu cầu mỗi nhân viên không thường xuyên có mặt trong phòng khám phải dành nửa ngày mỗi quý chỉ để theo dõi và quan sát tôi. Điều này giúp nhân viên của tôi hiểu rõ hơn về tính cách của tôi và cách tôi tương tác với bệnh nhân, đồng thời họ cũng học được về các sản phẩm tôi khuyên dùng và các thủ thuật tôi thực hiện chỉ bằng cách lắng nghe. Những câu hỏi mà bệnh nhân hỏi bạn thường cũng chính là những câu hỏi họ hỏi nhân viên của bạn. Việc quan sát bạn tiêm hoặc sử dụng thiết bị sẽ giúp làm sáng tỏ các thủ thuật và cho nhân viên của bạn cái nhìn sâu sắc hơn về những gì bạn làm và cách bạn làm. Bạn nên đối đãi với tất cả nhân viên của mình và đảm bảo họ đang thực hiện các chế độ chăm sóc da hiệu quả, vì họ là hiện thân của chuyên môn của bạn và cũng có thể dạy bạn về trải nghiệm hàng ngày của bệnh nhân với các chế độ và thủ thuật mà bạn khuyên dùng. Khi xem xét việc đào tạo cho các vai trò cụ thể, hãy bắt đầu với người đặt lịch hẹn. Nhân viên này vô cùng quan trọng. Thường thì đây là lần tiếp xúc đầu tiên của bệnh nhân với phòng khám và trải nghiệm đó cần phải thân thiện, ấm áp, chuyên nghiệp và cung cấp đầy đủ thông tin. Mục tiêu là làm cho bệnh nhân cảm thấy được chào đón và tự tin khi lựa chọn đến khám với bạn. Hãy đào tạo những người đặt lịch hẹn để xác nhận năng lực của bạn, đặt lịch hẹn cho bệnh nhân với thời gian phù hợp với nhu cầu của họ và thiết lập kỳ vọng cho buổi khám. Để xác nhận năng lực của bạn một cách chính xác, nhân viên của bạn cần biết trình độ học vấn, số năm kinh nghiệm và số lượng các thủ thuật bạn đã thực hiện. Họ nên biết về quá trình học tập liên tục của bạn, bao gồm các bài báo đã xuất bản, các bài giảng đã thuyết trình và những tài năng đặc biệt mà bạn có. Khi hướng dẫn nhân viên của bạn cách chứng nhận năng lực của bạn, hãy dạy họ rằng mục tiêu là để tạo sự khác biệt cho bạn và phòng khám của bạn, và để bệnh nhân biết tại sao phòng khám của bạn là nơi họ muốn đến. Họ có thể đưa ra phản hồi về bạn, kỹ thuật của bạn, hoặc về trải nghiệm cá nhân của họ từ thủ thuật. Khi nhân viên và bệnh nhân thảo luận về loại hình chứng nhận nào phù hợp..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khi đặt lịch hẹn, họ có thể nói, “Ồ, bác sĩ X vừa trở về từ một hội nghị về chủ đề này,” hoặc họ có thể nói, “Bác sĩ X tiêm rất giỏi! Cô ấy vừa xuất bản một bài báo về kỹ thuật này.” Hãy yêu cầu nhân viên của bạn cố gắng lồng ghép một bằng cấp hoặc kinh nghiệm của bạn vào mỗi cuộc trò chuyện. Khi tiếp nhận bệnh nhân, hãy đảm bảo nhân viên của bạn ghi nhận chính xác lý do bệnh nhân đến và hướng dẫn bệnh nhân về những điều cần biết trong suốt buổi khám. Bạn có thể tách riêng tư vấn và dịch vụ hoặc cung cấp dịch vụ trong cùng một ngày. Nhiều bệnh nhân muốn được điều trị ngay trong ngày đến. Họ đã tìm hiểu thông tin, ước tính ngân sách và sẵn sàng điều trị. Một số khác hoàn toàn không biết mình muốn gì, và nhiều người ở giữa hai thái cực này. Hãy đào tạo nhân viên của bạn đặt những câu hỏi phù hợp và hướng dẫn bệnh nhân về những điều cần biết trong cuộc hẹn. Chúng tôi cung cấp chi phí trung bình và thời gian trung bình tại phòng khám, lưu ý rằng những điều này luôn thay đổi. Nếu bệnh nhân không có đủ ngân sách cho các thủ thuật, họ có thể chỉ đặt lịch tư vấn chăm sóc da. Nếu bệnh nhân muốn thực hiện các thủ thuật trong cùng ngày, chúng tôi cung cấp tài liệu lập kế hoạch trước điều trị bao gồm các chống chỉ định điều trị và thời gian hồi phục dự kiến. Khi bệnh nhân được thông báo đầy đủ, hầu hết những người đặt lịch tư vấn và thực hiện thủ thuật trong cùng một ngày đều được điều trị, nhưng chúng tôi luôn khuyên bệnh nhân rằng việc điều trị trong ngày hôm đó hoàn toàn phụ thuộc vào quyết định của bác sĩ. Như tôi sẽ thảo luận sau trong chương này, bạn có thể nhận thấy rằng việc đó không có lợi cho cả hai bên khi đến lúc cần thiết. Sau khi bệnh nhân được đặt lịch hẹn, nhân viên của bạn nên kết thúc quá trình đặt lịch bằng cách tóm tắt những gì họ sẽ trải nghiệm tại phòng khám. Ví dụ, tại phòng khám của tôi, tôi sử dụng chuyên gia chăm sóc da và các chuyên viên thẩm mỹ vận hành các thiết bị, vì vậy hầu hết các lần khám thẩm mỹ đều có sự tham gia của nhiều người hơn là chỉ riêng tôi. Nhân viên của tôi sẽ nói với bệnh nhân rằng, bạn sẽ dành khoảng 60 phút tại phòng khám. Bạn sẽ bắt đầu bằng việc nói chuyện với trợ lý y tế về tiền sử bệnh của mình. Bạn sẽ được chụp ảnh. Bác sĩ sẽ đến, lắng nghe bạn và thảo luận về mục tiêu của bạn. Bác sĩ sẽ đánh giá tình trạng của bạn và đưa ra các khuyến nghị. Tiếp theo, bạn sẽ gặp chuyên viên chăm sóc da và các chuyên viên thẩm mỹ của chúng tôi, những người sẽ xem xét chi tiết và đảm bảo bạn được giải đáp mọi thắc mắc. Cuối cùng, chúng tôi sẽ xem xét các chính sách và kỳ vọng thanh toán. Bệnh nhân biết trước những gì sẽ xảy ra sẽ luôn hài lòng hơn, trở thành những bệnh nhân tốt hơn, và bạn sẽ có nhiều niềm vui hơn khi làm công việc mình yêu thích. Cuối cùng, đã đến lúc hẹn khám! Lúc này, bệnh nhân của bạn có lẽ đã xem trang web và mạng xã hội của bạn. Họ đã nói chuyện với nhân viên của bạn. Họ đã có kỳ vọng về những gì sẽ xảy ra và cảm giác của họ sẽ như thế nào. Hãy đảm bảo môi trường phòng khám của bạn đáp ứng những kỳ vọng đó—đây chính là thương hiệu của bạn. Khi bệnh nhân bước vào phòng khám, chỉ mất vài giây để hình thành ấn tượng tích cực hoặc tiêu cực. Bạn không cần phải chi một khoản tiền lớn, nhưng khu vực tiếp tân phải sạch sẽ và hấp dẫn. Hãy cân nhắc hợp tác với một nhà thiết kế nội thất để chọn màu sắc và đảm bảo đồ nội thất phù hợp với không gian. Hoa tươi, nước và trà có thể tạo nên bầu không khí hoàn hảo. Nội thất phòng khám cần sạch sẽ và trong tình trạng tốt, cho thấy bệnh nhân (và nhân viên của bạn) rằng các chi tiết rất quan trọng đối với phòng khám. Hãy thường xuyên nhắc nhở nhân viên lễ tân rằng họ là người tạo ấn tượng đầu tiên và hãy nhớ cảm ơn họ vì thái độ tốt khi bạn nghe thấy họ nói chuyện tử tế, hoặc khi bệnh nhân đưa ra phản hồi tích cực. Nhân viên lễ tân cần biết rằng nhiệm vụ của họ là chào đón bệnh nhân và trả lời mọi câu hỏi. Hy vọng bạn không bị chậm trễ, nhưng nếu có, hãy nhắc nhở nhân viên lễ tân của bạn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bạn có thể cung cấp cho bệnh nhân mật khẩu Wi-Fi, đồ uống lạnh hoặc nóng, và tất nhiên là thông tin về các dịch vụ bạn cung cấp để họ tham khảo. Thông tin về triết lý hoạt động của phòng khám, các bác sĩ và kinh nghiệm của họ, cũng như các dịch vụ được cung cấp là rất cần thiết. Các mẫu thông tin bệnh nhân được trình bày rõ ràng, chuyên nghiệp là điều bắt buộc! Điều này cho thấy phòng khám quan tâm đến từng chi tiết. Bệnh nhân có thể hiểu những tài liệu cẩu thả là dấu hiệu cho thấy phòng khám thiếu cẩn trọng trong các chi tiết y tế. Khi đến lúc, trợ lý của bạn nên làm thủ tục cho bệnh nhân, chào đón họ và nắm bắt những mong muốn của họ. Một phần của quy trình làm thủ tục nên bao gồm việc chụp ảnh chất lượng. Để có những bức ảnh đẹp cần có thiết bị tốt và sự nhất quán. Việc tái tạo lại các thiết lập của ảnh trước và sau khi can thiệp cho phép đánh giá kết quả điều trị chính xác hơn. Các tiêu chuẩn về studio, máy ảnh, nhiếp ảnh gia, bệnh nhân và bố cục đều là một phần của quá trình. Phông nền của bạn nên là một màu đơn sắc (tôi thích màu đen) và không có thiết bị hoặc đồ nội thất nào ở phía sau. Chỉ nên sử dụng ánh sáng nhân tạo. Ánh sáng tự nhiên bị ảnh hưởng bởi điều kiện thời tiết và sự thay đổi theo mùa. Yêu cầu bệnh nhân tháo khuyên tai và trang điểm. Sử dụng băng đô để buộc tóc ra sau khỏi mặt và yêu cầu bệnh nhân ngồi hoặc đứng trước phông nền của bạn. Căn chỉnh khuôn mặt của bệnh nhân; nó phải thẳng. Chụp một loạt ảnh, áp dụng các quy trình chụp ảnh tùy thuộc vào mối quan tâm của bệnh nhân và phương pháp điều trị bạn sẽ cung cấp. Nói chung, đối với bệnh nhân tiêm, hãy chụp ảnh chính diện và ảnh nghiêng (45° và 90° sang trái và phải). Đối với ảnh nghiêng (45°), mũi có thể được căn chỉnh với gò má hoặc xương gò má (Hình 1.1) để dễ dàng tái tạo ảnh. Khi chụp toàn bộ khuôn mặt, nhiếp ảnh gia phải lấy nét vào vùng giữa đường chân tóc và mép dưới cằm (Hình 1.2). Đối với ảnh chụp phần trên khuôn mặt, nhiếp ảnh gia phải lấy nét vào vùng giữa đầu mũi và đường chân tóc (Hình 1.3A); đối với phần giữa khuôn mặt, giữa lông mày và miệng (Hình 1.3B); và đối với ảnh chụp phần dưới khuôn mặt, từ đầu mũi đến mép dưới cằm (Hình 1.3C). Có thể chụp thêm ảnh các vùng cụ thể khác. Lưu ý, khi mục đích của các bức ảnh là ghi lại sự tiến triển của một phương pháp điều trị nếp nhăn động, cần phải thực hiện hai chuỗi ảnh với tất cả các tư thế khác nhau: một chuỗi với các cơ mặt thư giãn và một chuỗi khác với các cơ mặt của từng vùng được co lại cùng một lúc (Bảng 1.2). Nếu có thể, hãy bố trí một phòng chụp ảnh với một nhân viên chuyên trách. Chụp ảnh rất cần thiết khi đánh giá kết quả với bệnh nhân và khi công bố hoặc trình bày dữ liệu. Thường thì việc cho bệnh nhân xem ảnh trước và sau điều trị rất thú vị, và trong trường hợp có bệnh nhân không hài lòng, bạn sẽ tự cảm ơn mình hết lời khi bệnh nhân quay lại nói rằng họ trông vẫn y hệt như trước. Nếu bạn giỏi tạo ra kết quả tự nhiên, khuôn mặt của họ sẽ hoàn toàn quen thuộc – chỉ khác là cách đây 5 năm! Chụp ảnh cũng rất hữu ích trong việc cho bệnh nhân thấy sự thay đổi của họ qua nhiều năm điều trị."
+          },
+          {
+            "type": "image",
+            "file": "img_002.jpg",
+            "width": 997,
+            "height": 750,
+            "figureCode": "Hình tr.14",
+            "caption": "HÌNH 1.1 Tiêu chuẩn ảnh chụp nghiêng (45°). Đầu mũi phải thẳng hàng với má.",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "cheek."
+          },
+          {
+            "type": "image",
+            "file": "img_003.jpg",
+            "width": 997,
+            "height": 750,
+            "figureCode": "Hình tr.15",
+            "caption": "HÌNH 1.2 Tiêu chuẩn ảnh chụp toàn bộ khuôn mặt. Thẻ có thể được đặt ở vị trí khác. Khuôn mặt cần được căn chỉnh và nằm ở trung tâm.",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "face should be aligned and centralized."
+          },
+          {
+            "type": "image",
+            "file": "img_004.jpg",
+            "width": 525,
+            "height": 1200,
+            "figureCode": "Hình tr.16",
+            "caption": "HÌNH 1.3 Bộ ảnh tiêu chuẩn chụp riêng từng phần ba khuôn mặt: (A) phần trên, (B) phần giữa và (C) phần",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bảng 1.2 Danh sách kiểm tra chụp ảnh dưới khuôn mặt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khu vực Biểu cảm khuôn mặt Toàn bộ khuôn mặt Thư giãn (không cử động cơ bắp) Glabella Cau mày Trán nhướn mày Vết chân chim nheo mắt Nếp nhăn mũi Đường thỏ Đường quanh miệng Chu môi Cổ Nghiến răng Khi bước vào phòng gặp bệnh nhân, hãy nhớ rằng họ cũng đang đánh giá bạn. Hãy quan tâm đến ngoại hình của chính mình. Luôn luôn giữ thái độ tử tế và lịch sự với nhân viên. Sự tương tác của bạn với nhân viên văn phòng sẽ được bệnh nhân ghi nhận. Hãy tự giới thiệu và chào đón bệnh nhân đến phòng khám của bạn. Đây là thời điểm để thiết lập mối quan hệ và sự tin tưởng. Hãy là chính mình và nhớ rằng ấn tượng đầu tiên rất quan trọng. Khi bắt đầu cuộc gặp với bệnh nhân, hãy nhận ra rằng một phần quan trọng của buổi tư vấn là lắng nghe bệnh nhân. Việc lấy bệnh sử từ một bệnh nhân thẩm mỹ thực chất không khác gì các cuộc phỏng vấn bệnh nhân khác mà bạn đã thực hiện. Phỏng vấn y tế là một trụ cột của y học một phần vì nó cho phép bạn xây dựng mối quan hệ với bệnh nhân của mình. Việc tìm hiểu và nắm bắt được mục tiêu của bệnh nhân sẽ tăng cường và tạo điều kiện thuận lợi cho giao tiếp. Khi bạn hiểu được những gì bệnh nhân đang tìm kiếm, và bệnh nhân hiểu được những gì bạn có thể cung cấp, sẽ dễ dàng hơn để lập kế hoạch dẫn đến việc chăm sóc tập trung, hiệu quả và lấy bệnh nhân làm trung tâm. Thật không may, các kỹ năng giao tiếp cơ bản đôi khi bị mất đi ở các bác sĩ khi chúng ta ngắt lời và đưa ra lời khuyên trước khi thực sự lắng nghe. Trong một nghiên cứu giao tiếp lâm sàng mang tính bước ngoặt được công bố năm 1984, Beckman và cộng sự đã phát hiện ra rằng trong 69% các lần khám tại phòng khám chăm sóc ban đầu, bác sĩ đã ngắt lời bệnh nhân, với thời gian trung bình ngắt lời là 18 giây. 4 phát hiện nhân hoàn thành lời trình bày ban ra rằng trong các cuộc khám bệnh tổng quát, chỉ có 26% bệnh đầu mà không bị gián đoạn, và thời gian trung bình bị gián đoạn là 16,5 giây. Việc không nắm bắt được mục tiêu của bệnh nhân có liên quan đến việc bác sĩ giảm 24% khả năng hiểu được lý do chính của cuộc tư vấn. Những nghiên cứu này, được thực hiện cách nhau hàng thập kỷ, cho thấy các bác sĩ lâm sàng thường không nắm bắt được mục tiêu của bệnh nhân và ngay cả khi họ làm được điều đó, họ thường nhanh chóng ngắt lời bệnh nhân, dẫn đến các cuộc tư vấn kém hiệu quả hơn. Trong môi trường thẩm mỹ, việc không nhận ra điều bệnh nhân muốn có thể dẫn đến sự không hài lòng của bệnh nhân. Khi được khảo sát về những gì họ muốn từ các nhà cung cấp dịch vụ chăm sóc sức khỏe nói chung, mục tiêu của bệnh nhân bao gồm sự kịp thời, lòng tốt, hy vọng và sự chắc chắn. Họ muốn được coi trọng và trước hết là được thấu hiểu, sau đó mới là thấu hiểu người khác. Lắng nghe là một bước quan trọng trong quá trình này, bởi vì nó tạo thành nền tảng của mọi giao tiếp. Nếu được thực hiện tốt, nó sẽ cung cấp thông tin cần thiết từ bệnh nhân để cho phép bạn đáp ứng nhu cầu của bệnh nhân và khám phá Động cơ. Hiếm khi bệnh nhân cảm thấy mình không được lắng nghe lại lên lịch thực hiện thủ thuật. Chìa khóa để lắng nghe tốt bao gồm không phán xét, tránh ngắt lời và duy trì giao tiếp bằng mắt với bệnh nhân. Sử dụng hành vi phi ngôn ngữ, chẳng hạn như mỉm cười và gật đầu trong khi bệnh nhân đang nói. Những tín hiệu này cho bệnh nhân biết rằng bạn đang chú ý lắng nghe và đang khuyến khích giao tiếp. Đặt câu hỏi mở để thu thập thông tin và thu hút bệnh nhân tham gia vào quá trình. Phần quan trọng nhất của việc đặt câu hỏi mở là việc lắng nghe cần thiết sau khi câu hỏi được đặt ra. Ví dụ về câu hỏi mở bao gồm: “Bạn đang cố gắng đạt được điều gì?” “Điều gì làm bạn khó chịu nhất?” “Bạn có thể giúp tôi hiểu rõ hơn một chút về điều đó không?” “Bạn có phiền khi cho tôi biết một chút về chế độ chăm sóc da hiện tại của bạn không?” Việc thừa nhận những lo ngại của bệnh nhân cho bệnh nhân thấy rằng bạn hiểu suy nghĩ của họ và giúp giảm bớt lo lắng cho bệnh nhân. Việc ghi nhận bao gồm tóm tắt và lặp lại bằng lời nói những điều bệnh nhân đã nói, sử dụng các cụm từ như “Tôi nghe bạn nói rằng…” hoặc “Hãy để tôi chắc chắn rằng tôi hiểu những gì bạn đang nói…”, và thể hiện sự đồng cảm với những lo lắng của bệnh nhân, sử dụng các câu như “Tôi hiểu tại sao bạn lại lo lắng về điều đó…”. Nếu bệnh nhân thực sự cảm thấy được thấu hiểu, họ sẽ dễ tiếp thu thông tin được truyền đạt hơn. Điều quan trọng là phải tìm hiểu động cơ của bệnh nhân để giúp bạn đưa ra lời khuyên phù hợp. Bệnh nhân thẩm mỹ có nhiều mục tiêu khác nhau. Trong một nghiên cứu khảo sát động cơ tìm kiếm các phương pháp điều trị thẩm mỹ,<sup> 5</sup> những lý do phổ biến nhất được đưa ra là đạt đến điểm bùng phát của sự thất vọng với một vấn đề, không thể che giấu một vấn đề hoặc một sự kiện sắp tới. Bệnh nhân thường đưa ra lý do tâm lý xã hội khi đến khám và nhiều lý do trong số đó có liên quan trực tiếp đến cấu trúc giải phẫu mà bạn có thể đánh giá. Khi bệnh nhân nói, “Tôi trông giận dữ”, thường thì vùng trán/giữa hai lông mày của họ cần được điều trị, trong khi những người nói rằng họ trông mệt mỏi hoặc buồn bã thường cần điều trị vùng giữa hoặc dưới khuôn mặt tương ứng. Lắng nghe những tín hiệu từ bệnh nhân có thể giúp bạn xem xét hiệu quả phương pháp điều trị nào sẽ mang lại tác động lớn nhất cho họ. Khi lập kế hoạch, hãy luôn ghi nhớ mục tiêu của bệnh nhân. Nếu bạn cho họ điều họ không muốn, ngay cả khi đó là một kết quả tốt, họ cũng sẽ không hài lòng. Nếu bạn không đồng ý với mục tiêu của bệnh nhân, hoặc ưu tiên chúng khác nhau, hãy đưa điều đó vào cuộc trò chuyện. Nếu bạn không cùng quan điểm, hãy nhớ rằng bạn luôn có thể nói không và giới thiệu bệnh nhân đến chung giữa các bệnh nhân có người khác. Khi cân nhắc nên làm gì trước tiên, có một số điểm thể giúp bạn định hướng. Một cuộc khảo sát cho thấy những đặc điểm gây khó chịu nhất cho bệnh nhân cũng là những đặc điểm có nhiều khả năng được điều trị đầu tiên, nhấn mạnh ý tưởng rằng bạn nên lắng nghe và giải quyết mối quan tâm chính của bệnh nhân. Nếp nhăn khóe mắt là những nếp nhăn gây khó chịu nhất và được điều trị đầu tiên (82%), tiếp theo là khóe miệng (74%), rãnh lệ (72%), nếp nhăn trán (66%) và nếp nhăn giữa hai lông mày (65%). Ở phụ nữ dưới 45 tuổi, các đặc điểm ở vùng mặt trên có nhiều khả năng được điều trị trước tiên, trong khi phụ nữ từ 50 tuổi trở lên có xu hướng ưu tiên điều trị các đặc điểm ở vùng mặt dưới hơn, và giảm ưu tiên điều trị vùng mặt trên. Điều thú vị là, trong nghiên cứu này, chỉ có 22% bệnh nhân phàn nàn về má của họ, một vùng mà tôi thường xuyên điều trị sớm trong quá trình điều trị. Trong quá trình tư vấn, hãy chắc chắn rằng bạn đang đánh giá cả tính cách lẫn thể trạng của bệnh nhân. Hãy nhớ rằng có rất nhiều bệnh nhân tiềm năng ngoài kia, và bạn muốn xây dựng một nhóm bệnh nhân sẽ vui vẻ đến khám bạn trong nhiều năm tới. Bạn thích ai nhất trong số họ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bạn đang làm việc với ai? Ai sẽ vui vẻ trả đúng giá trị của bạn? Ai sẽ nhận được kết quả tuyệt vời từ các dịch vụ bạn cung cấp? Hãy vun đắp mối quan hệ với những người này và những người họ giới thiệu, và bạn sẽ giảm thiểu số lượng bệnh nhân mà bạn ngại gặp. Đây là lĩnh vực thẩm mỹ và bạn có quyền (cũng như trách nhiệm trong một số trường hợp) loại bỏ những người gây rắc rối. Một số nhóm bạn nên tránh bao gồm những người hay bấm nút, những bệnh nhân tiêu cực/luôn không hài lòng, và những người hay mặc cả/quay lại. Khi mới bắt đầu hành nghề, bạn sẽ rất muốn nhận tất cả bệnh nhân đến khám, nhưng hãy nhớ rằng một phần của việc thực hiện các thủ thuật là khả năng xử lý các biến chứng. Nếu ai đó nói với bạn rằng họ đã gặp tất cả các chuyên gia tiêm thẩm mỹ trong thành phố mà vẫn không hài lòng, thì có thể bạn cũng không thể làm hài lòng họ! Nếu một bệnh nhân liên tục trả lại sản phẩm, yêu cầu giảm giá hoặc cố gắng mặc cả với bạn, hãy nhận ra rằng điều này sẽ không bao giờ thay đổi và hãy quyết định xem đây có phải là bệnh nhân mà bạn muốn tiếp tục điều trị hay không. Nếu ai đó làm bạn khó chịu theo bất kỳ cách nào, hãy sử dụng từ viết tắt PURR: tạm dừng, hiểu chuyện gì đang xảy ra, suy nghĩ xem đây có phải là bệnh nhân mà bạn muốn xây dựng mối quan hệ hay không, và sau đó đưa ra kế hoạch, có thể là giới thiệu bệnh nhân đến nơi khác. Bạn cần phải có khả năng nhận biết những bệnh nhân mắc chứng rối loạn mặc cảm ngoại hình. Rối loạn mặc cảm ngoại hình (BDD) là một rối loạn tâm lý trong đó người bệnh bị ám ảnh bởi những khiếm khuyết mà họ cảm nhận hoặc tưởng tượng về ngoại hình của mình. Chúng ta cần nhận thức về BDD để xác định và giới thiệu những bệnh nhân này đến các chuyên gia sức khỏe tâm thần. Những người mắc BDD dường như chủ yếu tìm kiếm sự điều trị từ những người không phải là bác sĩ tâm thần, thường là bác sĩ da liễu. 7Bệnh nhân BDD thường không hài lòng với kết quả điều trị thẩm mỹ vì trên thực tế, họ tìm kiếm giải pháp thẩm mỹ cho một vấn đề tâm thần. Mặc dù tỷ lệ mắc BDD trong các mẫu dựa trên dân số là khoảng 2%, 8nhưng trong số bệnh nhân da liễu, tỷ lệ này dao động từ 8,5% đến 15,0%, và trong số những bệnh nhân tìm kiếm điều trị thẩm mỹ từ 2,9% đến 53,6%. Do đó, bác sĩ đầu tiên tiếp xúc với những bệnh nhân này rất có thể là bác sĩ da liễu hoặc bác sĩ phẫu thuật thẩm mỹ. Ngày càng cần nâng cao nhận thức về chứng rối loạn này trong số các chuyên gia thực hiện các thủ thuật y tế thẩm mỹ, vì các phương pháp điều trị không liên quan đến tâm thần thường không được coi là có lợi cho những bệnh nhân này. Việc điều trị cho những bệnh nhân này có thể cũng không mang lại lợi ích cho doanh nghiệp của bạn. Trong một đánh giá gần đây, 9 tỷ lệ mắc BDD cao (14,2%) ở những người tìm kiếm các thủ thuật thẩm mỹ, và dường như những bệnh nhân mắc BDD có nhiều khả năng không hài lòng với kết quả của các thủ thuật y tế thẩm mỹ. Việc điều trị cho bệnh nhân mắc chứng rối loạn biến dạng cơ thể (BDD) có thể rất khó khăn. Bệnh nhân mắc BDD thường đã đi khám nhiều bác sĩ vì những khiếm khuyết mà họ tự nhận thấy và thường không hài lòng với các phương pháp điều trị trước đó. Họ có thể yêu cầu những phương pháp điều trị không phù hợp và đôi khi quá mạnh tay đối với những khiếm khuyết mà họ cho là mình có. Họ thường bị coi là khó tính hoặc hay đòi hỏi, đặc biệt là khi xét đến khiếm khuyết nhỏ hoặc thậm chí không tồn tại của họ. Làm thế nào để phát hiện BDD? Bài kiểm tra rối loạn biến dạng cơ thể (BDDE) (Hình 1.4). Bảng 10 câu hỏi đầy đủ bao gồm 34 mục đánh giá là một phép đo cụ thể chỉ liên quan đến hình ảnh cơ thể. mức độ không hài lòng và hỗ trợ bác sĩ trong việc chẩn đoán BDD. Hãy cân nhắc sử dụng bảng câu hỏi sàng lọc này để giảm thiểu sự không hài lòng và phàn nàn, và ít nhất, hãy nhận biết chứng rối loạn này và chuẩn bị sẵn sàng đề nghị chuyển bệnh nhân đến chuyên khoa tâm thần. Khi bạn sàng lọc những bệnh nhân mắc chứng rối loạn biến dạng cơ thể (BDD) và những người không phù hợp với phòng khám của mình, bạn có thể mong chờ một ngày làm việc hiệu quả! Các thủ thuật thẩm mỹ có thể rất hữu ích trong việc cải thiện lòng tự trọng ở những bệnh nhân phù hợp. Trong cùng một nghiên cứu, 9khi bệnh nhân không mắc chứng BDD, họ đã thể hiện Cải thiện không chỉ về ngoại hình mà còn cả lòng tự trọng và chất lượng cuộc sống. Khi được hỏi về động cơ thực hiện các thủ thuật thẩm mỹ, 5 bệnh nhân thường cho biết động cơ của họ không chỉ đơn giản là để trông hấp dẫn hơn, mà còn để giải quyết các vấn đề tâm lý và cảm xúc. Các vấn đề về cảm xúc có thể nghiêm trọng hoặc nhẹ hơn, chẳng hạn như thiếu tự tin trong giao tiếp xã hội. Nhu cầu củng cố sự tự tin, điều mà khi hoàn toàn thiếu có thể gây ra những ảnh hưởng nghiêm trọng, đã được 69,5% người tham gia khảo sát này ghi nhận."
+          },
+          {
+            "type": "image",
+            "file": "img_005.jpg",
+            "width": 997,
+            "height": 1087,
+            "figureCode": "Hình tr.20",
+            "caption": "HÌNH 1.4 Bảng câu hỏi về rối loạn mặc cảm ngoại hình.",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nếu bạn quyết định đây là bệnh nhân bạn muốn điều trị, và bạn cảm thấy mình đã lắng nghe và hiểu được mục tiêu của họ, thì đây là lúc để hoàn tất việc đánh giá và đưa ra các khuyến nghị điều trị. Việc đánh giá thể chất bệnh nhân nên bắt đầu ngay khi bạn bước vào và tiếp tục trong suốt quá trình trò chuyện với họ. Hãy chú ý đến sự thay đổi trên khuôn mặt khi cử động và những đặc điểm nào nổi bật, theo hướng tốt hoặc xấu. Sử dụng gương để minh họa những gì bạn nhận thấy. Một số bác sĩ giữ các đạo cụ trong phòng, bao gồm các ví dụ về chất liệu gel làm đầy, hình minh họa giải phẫu và ảnh trước và sau khi điều trị. Khi đưa ra khuyến nghị, hãy luôn nhẹ nhàng và tích cực. Ai cũng có những phẩm chất tốt, hãy chắc chắn chỉ ra những điểm đó. Giải thích lý do đằng sau các khuyến nghị của bạn. Thông thường, bệnh nhân đến với một quan niệm định sẵn về những gì họ cần để đạt được mục tiêu, và khuyến nghị của bạn, mặc dù giúp họ đạt được mục tiêu, lại là một sản phẩm hoặc thủ thuật hoàn toàn khác. Ví dụ, một số bệnh nhân muốn điều trị môi, trong khi thực tế họ cần nâng cằm, hoặc họ yêu cầu tiêm chất làm đầy vào nếp gấp mũi má trong khi thực tế cần nâng vùng giữa mặt bên. Khi các thủ thuật thẩm mỹ ngày càng trở nên phổ biến và được nhắc đến nhiều hơn trên các phương tiện truyền thông và Internet, bệnh nhân có thể hình thành những quan niệm sai lầm và kỳ vọng không thực tế về các thủ thuật này. Điều cần thiết là phải đặt ra những kỳ vọng thực tế và giáo dục bệnh nhân về thủ thuật thẩm mỹ nào có thể phù hợp nhất với nhu cầu cá nhân của họ. Thông thường, các thủ thuật thẩm mỹ mà bệnh nhân ban đầu cân nhắc trên thực tế lại không phải là những phương pháp hiệu quả nhất để đạt được kết quả mà họ mong muốn. Trong cuộc khảo sát người tiêu dùng năm 2014 của Hiệp hội Phẫu thuật Da liễu Hoa Kỳ (ASDS), 15 người tiêu dùng đã đánh giá mức độ hài lòng tổng thể cao nhất đối với phương pháp điều trị nếp nhăn bằng tiêm (93%) và phương pháp điều trị làm đầy bằng tiêm (91%). Trong cuộc khảo sát này, các thủ thuật mà bệnh nhân thực sự hài lòng nhất (tiêm) lại không phải là các thủ thuật mà họ ban đầu cân nhắc (các thiết bị dựa trên năng lượng). Khi đưa ra lời khuyên, hãy chứng minh tầm nhìn thẩm mỹ của bạn và sử dụng những từ ngữ như tự nhiên, tươi tắn và kín đáo. Điều này sẽ giúp bạn vượt qua một rào cản phổ biến khiến bệnh nhân ngại điều trị: nỗi sợ trông không tự nhiên. Hãy nhấn mạnh rằng bạn không muốn bệnh nhân của mình trông bị chỉnh sửa quá mức. Đừng quên đề cập đến một mối lo ngại phổ biến khác – đau đớn. Thảo luận về các lựa chọn gây tê và những điều cần biết trong và sau bất kỳ thủ thuật nào. Hãy nhận biết rằng bệnh nhân có một số nỗi sợ hãi và hãy đảm bảo bạn giúp họ cảm thấy thoải mái. Khi bạn đề xuất các lựa chọn điều trị, hãy nhận ra rằng mỗi bệnh nhân sẽ phản ứng tốt hơn với các phong cách trò chuyện khác nhau. Một cách để xem xét điều này là nghĩ đến bốn kiểu tương tác 11 tính cách cơ bản. mà bạn sẽ gặp phải, mỗi trường hợp đòi hỏi một phong cách hơi khác nhau. Bệnh nhân “an toàn” thường hoài nghi, chú trọng chi tiết và am hiểu kỹ thuật. Họ cần dữ liệu, thông tin sẵn có, sự đảm bảo và số liệu thống kê. Họ muốn biết về phòng khám và trình độ chuyên môn của bác sĩ. Những câu hỏi bạn sẽ nghe được từ bệnh nhân “an toàn” là: Có biến chứng nào không? Có tác dụng phụ nào không? Thời gian hồi phục là bao lâu? Bác sĩ đã hoàn thành khóa đào tạo ở đâu? Bác sĩ có tự thực hiện thủ thuật không? Bác sĩ đã thực hiện bao nhiêu thủ thuật tương tự? Mặt khác, bệnh nhân “gắn bó” rất quan tâm đến mối quan hệ với bạn. Những người này thường rất thân thiện, hướng về gia đình và tin tưởng. Họ thường muốn được gọi bằng tên riêng với bạn. Họ thích sự quan tâm về mặt cảm xúc và sẽ tránh đối đầu. Hãy nhận biết những bệnh nhân này khi bạn nghe thấy: Lông mi của bạn trông tuyệt vời, bạn làm thế nào vậy? Bạn tôi đã đến gặp bạn tháng trước và cô ấy nghĩ bạn rất tuyệt. Bạn có biết bạn tôi, Leslie Crane không? Những bệnh nhân này cần sự tiếp xúc – họ muốn điều đó."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sự kết nối. Họ cần cảm thấy bạn thực sự quan tâm đến họ. Những người thuộc nhóm “Người theo chủ nghĩa hiện thực” thì hướng đến kết quả cuối cùng. Mối quan hệ rất quan trọng đối với họ (họ muốn biết những người khác mà bạn điều trị) và họ muốn cập nhật các xu hướng. Những bệnh nhân này cần sự cởi mở và chân thành, sự thừa nhận rằng họ là người đầu tiên. Bạn sẽ nghe những câu hỏi từ những bệnh nhân này như: Tôi sẽ thấy kết quả nhanh như thế nào? Kỹ thuật mới nhất đang được sử dụng là gì? Cuối cùng là nhóm bệnh nhân “quyền lực”. Những người này hung hăng, độc đoán và chỉ tập trung vào bản thân. Họ có xu hướng chi phối cuộc trò chuyện. Nhu cầu của họ bao gồm sự chấp thuận từ bên ngoài, sự công nhận và những vị trí cao cấp. Buổi tư vấn của bạn với những bệnh nhân này cần toát lên sự tự tin. Những bệnh nhân thuộc nhóm \"quyền lực\" thường nói những câu như: “Tôi có một cuộc họp/sự kiện cần tham dự và phải trông thật chỉnh tề. Công việc của tôi yêu cầu tôi phải luôn trông thật chỉn chu. Bác sĩ Smith có thể trực tiếp theo dõi tiến trình hồi phục của tôi không?”. Nếu bạn có thể điều chỉnh cuộc trò chuyện và phong cách tư vấn của mình cho phù hợp với từng loại bệnh nhân, bạn sẽ đạt được nhiều thành công hơn. Điều này đòi hỏi bạn phải rèn luyện \"EQ\", hay chỉ số trí tuệ cảm xúc, và rất đáng để bạn nghiên cứu thêm ngoài chương này. Bệnh nhân nam cần một phương pháp tiếp cận khác so với bệnh nhân nữ. Mặc dù nam giới vẫn chiếm một thiểu số nhỏ (khoảng 10%-20%) trong số những người tìm kiếm các thủ thuật thẩm mỹ không phẫu thuật, nhưng lĩnh vực này đang phát triển, đặc biệt là đối với tiêm chất độc thần kinh. 16Tất nhiên, bạn phải quen thuộc với các đặc điểm giải phẫu và sinh lý đặc thù giới tính trong thẩm mỹ nam. Ngoài ra, các yếu tố hành vi và tâm lý sẽ ảnh hưởng đến các buổi tư vấn của bạn với nam giới. Nam giới ít chịu đựng được thời gian hồi phục, có lẽ do sự kết hợp giữa định kiến xã hội và các vấn đề nghề nghiệp. Nam giới cũng có xu hướng bảo thủ hơn và có xu hướng chỉ chọn một thủ thuật tại một thời điểm, đặc biệt là trong các buổi điều trị đầu tiên. Mặc dù chưa được nghiên cứu, nhưng tỷ lệ bệnh nhân nam điều trị thẩm mỹ có thể thiếu kinh nghiệm và do đó hiểu biết không rõ ràng về các thủ thuật mà họ có thể được hưởng lợi. Họ ít có khả năng được nghe về các thủ thuật cụ thể từ những người cùng giới. Do đó, có thể bệnh nhân nam mới điều trị thẩm mỹ cần được tư vấn nhiều hơn so với bệnh nhân nữ. Các rào cản chính đối với việc thử các phương pháp điều trị thẩm mỹ, chẳng hạn như lo ngại về kết quả không tự nhiên và tác dụng phụ, xuất phát từ sự thiếu hiểu biết. Do đó, việc cung cấp giáo dục tại nơi làm việc cho nam giới về hiệu quả và độ an toàn của các phương pháp điều trị thẩm mỹ là cần thiết. Điều này có thể đặc biệt quan trọng đối với các chất làm đầy da, vì nam giới có mức độ nhận thức thấp nhất về phương pháp điều trị thẩm mỹ này. Ngoài ra, một rào cản chính khác đối với việc điều trị là \"nghĩ rằng họ chưa cần đến nó\". Một số lời giải thích cho điều này bao gồm việc nam giới có thể không chú trọng đến những thay đổi liên quan đến tuổi tác nhiều như phụ nữ, và/hoặc họ có thể không nhận thức được lợi ích của việc bắt đầu điều trị bằng độc tố botulinum loại A ở độ tuổi sớm hơn để giúp ngăn ngừa nếp nhăn. Nam giới thường tập trung vào những mối quan tâm cụ thể, thường là tạo hình cơ thể, rụng tóc hoặc lão hóa da mặt. Hãy lắng nghe mối quan tâm chính của người đàn ông và luôn ưu tiên điều trị vấn đề đó trước, và khi đã xây dựng được mối quan hệ, bạn có thể đề cập đến các vấn đề khác và hỏi xem anh ấy có muốn điều trị những vấn đề đó nữa không. Khi đưa ra các khuyến nghị tiêm cụ thể, hãy nhận ra rằng vùng quanh mắt, đặc biệt là nếp nhăn khóe mắt và rãnh lệ, là những vùng được quan tâm nhất và có khả năng được ưu tiên điều trị ở những người đàn ông quan tâm đến thẩm mỹ. Trong một cuộc khảo sát những người đàn ông quan tâm đến thẩm mỹ, nếp nhăn khóe mắt và rãnh lệ được đánh giá là những vùng có khả năng được điều trị đầu tiên cao nhất (80% lựa chọn đầu tiên), tiếp theo là nếp nhăn trán (74%), cằm đôi (70%) và nếp nhăn giữa hai lông mày (60%). Khi tư vấn cho bệnh nhân nam, tôi thấy họ đang tìm kiếm ngôn ngữ cụ thể và các con số dự đoán hiệu quả. Họ cần được hướng dẫn nhiều hơn và ít cuộc trò chuyện qua lại hơn là được ưu tiên điều trị."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các bệnh nhân nữ của tôi. Khi bạn thiết lập được mối quan hệ khiến bệnh nhân nam cảm thấy thoải mái, họ có thể là những bệnh nhân dễ điều trị và đáng tin cậy nhất. Một nhóm dân số khác cần có cách tiếp cận khác biệt là thế hệ Millennials, những người sinh từ năm 1982 đến năm 2000. Là thế hệ lớn nhất trong lịch sử Hoa Kỳ, họ chi tiêu cho chăm sóc cá nhân gấp đôi so với thế hệ Baby Boomers, và khảo sát thường niên ASDS năm 2016 cho thấy, trong năm trước đó, bệnh nhân dưới 30 tuổi đã chứng kiến mức tăng trưởng 20% trong các liệu pháp điều chỉnh thần kinh và tăng trưởng 100% trong các thủ thuật tiêm chất làm đầy. Do đó, họ đại diện cho một phân khúc đáng kể trong cơ sở bệnh nhân da liễu và việc hiểu cách giao tiếp tốt nhất với nhóm này là chìa khóa để mang lại chất lượng và trải nghiệm chăm sóc tốt nhất trong phòng khám thẩm mỹ của bạn. Thế hệ Millennials có xu hướng coi các thương hiệu mà họ lựa chọn là những dấu hiệu nhận biết quan trọng trong cuộc sống của họ. Họ muốn hiểu các giá trị của bạn và giá trị mà bạn mang lại cho họ. Thế hệ Millennials nghiên cứu rất nhiều trên mạng và sẽ đặt câu hỏi về chuyên môn của bạn nhiều hơn các bệnh nhân khác. Họ thích cảm thấy có sự hợp tác với bạn. Chăm sóc cá nhân là một phần quan trọng trong cuộc sống hàng ngày của thế hệ Millennials. Trong mỗi lần hẹn, bạn nên thảo luận với họ về cách chăm sóc da nói chung và sức khỏe tổng thể. Hãy tự tin và cụ thể khi đưa ra lời khuyên về sản phẩm và quy trình. Hãy hiểu rằng nhóm khách hàng này tìm kiếm các phương pháp điều trị phòng ngừa và có nhiều khả năng sử dụng đồng thời chất điều chỉnh thần kinh và chất làm đầy hơn các nhóm khách hàng khác. Họ là cơ hội tuyệt vời để đạt được kết quả đẹp khi bạn xây dựng được mối quan hệ tốt với họ. Nếu bạn muốn phát triển lượng khách hàng thuộc thế hệ Millennials, các chương trình khách hàng thân thiết, mẫu thử và giảm giá sẽ được nhóm này đá Tôi chia các khuyến nghị của mình thành ba lĩnh vực chính: chăm sóc da, tiêm thẩm mỹ và các thủ thuật khác. Là một bác sĩ da liễu, tôi nhấn mạnh rằng một làn da khỏe mạnh thực sự là nền tảng của vẻ ngoài trẻ trung và xinh đẹp. Tôi thảo luận về cách các tác nhân gây hại từ môi trường ảnh hưởng đến sức khỏe làn da và giải quyết bất kỳ tình trạng bệnh lý nào ảnh hưởng đến làn da. Khi đề xuất các thủ thuật, tôi đưa ra một kế hoạch ngắn gọn với cả mục tiêu ngắn hạn và dài hạn. Có vô số kỹ thuật, sản phẩm và vấn đề. Điều này có thể khiến bệnh nhân và cả bạn cảm thấy choáng ngợp. Hãy cẩn thận với những bệnh nhân muốn \"tất cả mọi thứ\" ngay lập tức. Đây là một cuộc đua đường dài, không phải chạy nước rút. Kế hoạch ngắn hạn của bạn cần tập trung vào vấn đề và tạo ra hiệu quả ấn tượng. Ví dụ bao gồm tiêm chất điều chỉnh thần kinh vùng trán hoặc khóe mắt, điều trị bằng ánh sáng xung cường độ cao, hoặc tiêm chất làm đầy xương gò má. Kế hoạch dài hạn cần tập trung vào phòng ngừa và duy trì. Kế hoạch dài hạn nên đề cập đến số lần thăm khám dự kiến mỗi năm, nhấn mạnh vai trò của bạn là chuyên gia tư vấn. Tôi coi kế hoạch dài hạn của mình là toàn diện theo thời gian. Nó cho phép đạt được kết quả tự nhiên và có thể dự đoán được. Tôi thường trao đổi với bệnh nhân về việc duy trì vẻ ngoài rạng rỡ theo thời gian – không chỉ cho một sự kiện hay sinh nhật đặc biệt nào đó. Ví dụ về kế hoạch dài hạn là: mỗi 3 đến 4 tháng hãy đến gặp tôi để tiêm chất điều chỉnh thần kinh. Trong mỗi lần khám, tôi sẽ trao đổi với bạn về chế độ chăm sóc da, và cứ cách một lần khám, chúng ta sẽ tiêm từ một đến hai ống chất làm đầy vào những vùng cần thiết nhất. Thêm vào đó, tôi muốn bạn đặt lịch ba buổi điều trị laser cho các đốm nâu và giãn mao mạch hiện có, cùng một loạt các liệu trình điều trị bằng sóng cao tần cho vùng hàm. Tất nhiên, các phương pháp điều trị là vô tận. Việc điều chỉnh các lựa chọn cho bệnh nhân của bạn sẽ được đánh giá cao và dẫn đến thành công. 12Những khuyến nghị của bạn dựa trên kinh nghiệm, chuyên môn và những gì bạn nghe được từ bệnh nhân. Hãy thảo luận các phương án thay thế để đảm bảo tính đầy đủ nhưng hãy đề xuất những gì bạn cho là tốt nhất. Bạn là chuyên gia và bệnh nhân muốn nhận được ý kiến chuyên môn từ bạn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tôi khuyên bạn không nên thảo luận về ngân sách cụ thể trước khi trình bày tổng thể kế hoạch."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các khuyến nghị. Tất nhiên, không phải tất cả bệnh nhân đều có thời gian và tiền bạc không giới hạn, nhưng tôi tin rằng họ sẽ được phục vụ tốt nhất bằng cách lắng nghe ý kiến chuyên gia của bạn trước khi thảo luận về những hạn chế. Sau khi bạn trình bày kế hoạch của mình, hãy tìm hiểu những hạn chế chung của bệnh nhân. Rào cản đối với việc tiếp cận các phương pháp điều trị mà bạn cung cấp không chỉ giới hạn ở chi phí, mà còn cả thời gian dành cho việc điều trị tại phòng khám và thời gian hồi phục cũng như sự khó chịu mà bệnh nhân có thể chịu đựng được. Khi tôi trình bày kế hoạch ngắn hạn và dài hạn lý tưởng của mình, tôi sẽ ưu tiên cho bệnh nhân những khía cạnh nào của kế hoạch mà tôi khuyến nghị hơn. Tôi luôn nói với họ rằng tôi tôn trọng tiền bạc và thời gian của họ và tôi không muốn bệnh nhân của mình không hài lòng hoặc thất vọng. Như đã đề cập trước đó, những bệnh nhân biết trước những gì sẽ xảy ra thường hài lòng hơn. Sobanko và cộng sự 13 đã chỉ ra rằng những hạn chế về tài chính là trở ngại lớn nhất khiến bệnh nhân không thể theo đuổi điều trị. Hầu hết thời gian, bạn sẽ phải làm việc với những hạn chế về tài chính và quản lý kỳ vọng trong phạm vi những hạn chế đó. Hãy nói rõ nếu bạn không thể giải quyết những lo ngại của bệnh nhân trong ngân sách của họ. Một phần chuyên môn thẩm mỹ của bạn là ưu tiên các khuyến nghị và đưa ra những kỳ vọng rõ ràng, thực tế. Giáo dục bệnh nhân càng trở nên quan trọng hơn khi làm việc trong những hạn chế về ngân sách. Khi làm việc với ngân sách, một lời khuyên là luôn luôn giải quyết mối quan tâm chính của bệnh nhân. 14 Bạn phải cân bằng giữa việc tạo ra hiệu quả tức thì và điều trị nguyên nhân gốc rễ. Hãy xem xét điều trị toàn diện một khu vực để tránh phân tán nguồn lực quá mỏng. Luôn luôn có lựa chọn trì hoãn điều trị cho đến khi ngân sách cho phép. Điều quan trọng là phải nói với bệnh nhân rằng nếu họ không chi đủ tiền, họ có thể không hài lòng. Nếu ai đó chỉ có đủ khả năng mua một ống tiêm chất làm đầy và họ cần sáu ống, thì nhiệm vụ của bạn là nói “vậy thì, chúng ta hãy xem xét làm điều gì khác”. Đừng để các buổi tư vấn trở thành sự lãng phí thời gian khổng lồ của bạn. Hãy tận dụng đội ngũ của mình để đạt hiệu quả cao nhất. Tôi tự coi mình là người định hướng tổng thể/chuyên gia thẩm mỹ, còn đội ngũ hỗ trợ của tôi có nhiệm vụ cung cấp chi tiết, thông tin bổ sung, giá cả và lịch hẹn. Nếu bạn trang bị cho đội ngũ của mình những chứng chỉ phù hợp, bệnh nhân sẽ tin tưởng họ cung cấp thông tin hữu ích và bạn có thể dành thời gian làm những việc mình giỏi nhất – đánh giá và điều trị. Tôi trình bày ngắn gọn kế hoạch ngắn hạn và dài hạn của mình, bao gồm những gì tôi sẽ ưu tiên nếu thời gian hoặc tiền bạc hạn chế các lựa chọn, sau đó nói với bệnh nhân rằng tôi sẽ chuyển họ cho chuyên viên chăm sóc da và chuyên viên thẩm mỹ của tôi, những người sẽ trả lời mọi câu hỏi của họ về lịch trình, chi phí, cách thức, thời điểm và lý do sử dụng sản phẩm, và những gì cần mong đợi từ các liệu trình. Tôi đảm bảo bệnh nhân biết rằng tôi luôn sẵn sàng trả lời thêm câu hỏi, tôi cố gắng dễ tiếp cận và chu đáo mà không để bị lợi dụng. Tôi đưa ra ước tính sơ bộ về giá cả, đặc biệt nếu bệnh nhân hỏi trực tiếp, nhưng tôi cho phép đội ngũ thẩm mỹ của mình ngồi lại với bệnh nhân, thảo luận về giá cả và hoàn thiện kế hoạch. Tôi tin rằng điều này giúp bệnh nhân cảm thấy bớt áp lực hơn và có thể đặt câu hỏi cho đội ngũ của tôi để giúp họ đưa ra quyết định. Tất nhiên, điều này đòi hỏi phải đào tạo đội ngũ của bạn thật tốt. Sau khi bệnh nhân có cơ hội thảo luận chi tiết với nhóm của tôi, chúng ta có thể thực hiện kế hoạch cụ thể và (cuối cùng!) tiến hành điều trị cho bệnh nhân hoặc lên lịch hẹn. Sau bất kỳ cuộc tư vấn hoặc điều trị nào, điều cần thiết là bệnh nhân phải rời khỏi phòng khám với hiểu biết về các bước tiếp theo. Tôi luôn nói với bệnh nhân rằng họ nên gọi cho tôi bất cứ lúc nào nếu có bất kỳ thắc mắc nào. Trước hết, tôi không muốn bỏ sót bất kỳ biến chứng nào, nhưng đồng thời, tôi cũng muốn bệnh nhân của mình hài lòng và biết rằng họ nên đến gặp tôi hoặc nhân viên của tôi (chứ không phải tìm kiếm trên Internet hay với bạn bè) nếu có bất kỳ thắc mắc nào. Trước khi bệnh nhân rời đi, hãy nhờ trợ lý của bạn trả lời mọi câu hỏi của họ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hãy giải đáp thắc mắc của bệnh nhân và cung cấp hướng dẫn bằng văn bản. Nếu bệnh nhân sắp trải qua một thủ thuật, hãy giải thích kỹ lưỡng những gì họ sẽ cảm nhận hoặc nhìn thấy trong vài giờ hoặc vài ngày tới. Nếu bệnh nhân mua sản phẩm, hãy cung cấp hướng dẫn sử dụng cụ thể, bao gồm tần suất, liều lượng và thứ tự sử dụng. In hoặc gửi email các phác đồ chăm sóc da, khuyến nghị trước và sau phẫu thuật, và giá cả. Việc cung cấp cả thông tin bằng lời nói và bằng văn bản rất quan trọng, vì tỷ lệ ghi nhớ thông tin sẽ tăng cao khi cả hai phương pháp được sử dụng. Ngoài ra, việc giáo dục bệnh nhân tốt sẽ hạn chế số lượng câu hỏi và cuộc gọi sau khi khám. Cuối cùng, tôi khuyên mọi bệnh nhân nên đặt lịch hẹn tiếp theo trước khi rời khỏi phòng khám. Điều này giúp tăng cường sự tuân thủ, cho phép bệnh nhân linh hoạt hơn trong việc đến khám vào thời gian hoặc ngày họ muốn, và tạo ra sự liên tục trong quá trình điều trị. Luôn luôn theo dõi sát sao bệnh nhân. Thời gian theo dõi sẽ phụ thuộc vào phương pháp điều trị đã thực hiện. Hãy xây dựng quy trình theo dõi cho từng phương pháp điều trị. Cũng nên theo dõi cả các sản phẩm mới, điều này giúp tăng cường sự tuân thủ điều trị cũng như sự hài lòng của bệnh nhân. Xem xét ảnh trước và sau điều trị, và khi bạn hiểu rõ bệnh nhân hơn, bạn sẽ hiểu rõ hơn điều gì thúc đẩy họ đến gặp bạn. Một số bệnh nhân muốn theo đuổi sự hoàn hảo, một số khác lại hài lòng miễn là bạn kiểm soát được các đốm nâu của họ. Hàng năm, hãy so sánh ảnh hiện tại với ảnh từ lần khám đầu tiên. Điều này có thể rất có lợi, vì bệnh nhân sẽ được nhắc nhở về hình ảnh ban đầu của họ và nhận ra những cải thiện đã đạt được. Những cuộc tư vấn thành công nhất sẽ tạo ra một bệnh nhân trung thành suốt đời. Tóm lại, cách tiếp cận của bạn đối với bệnh nhân thẩm mỹ không chỉ đơn thuần là kỹ thuật tốt và an toàn. Đừng bao giờ đánh giá thấp sức mạnh của đội ngũ nhân viên được đào tạo bài bản và phòng khám được trang bị tốt trong việc nâng cao trải nghiệm của bệnh nhân. Những bệnh nhân được hướng dẫn để đưa ra lựa chọn đúng đắn và biết mình cần làm gì sẽ trông đẹp hơn, cảm thấy tự tin hơn và giới thiệu cho bạn nhiều khách hàng tiềm năng. Chúc bạn thành công trong công việc thẩm mỹ!"
           }
         ]
       },
       {
         "id": "u1_s2",
         "code": "1.2",
-        "title": "Chuẩn hóa Nhiếp ảnh Y khoa Trước & Sau Thủ thuật",
+        "title": "Tiếp cận Bệnh nhân Thẩm mỹ & Tiêu chuẩn Nhiếp ảnh Y khoa (Phần 2)",
         "blocks": [
           {
             "type": "subheading",
-            "text": "Đảm bảo tính khách quan khi so sánh kết quả"
+            "text": "CHƯƠNG 2"
           },
           {
             "type": "paragraph",
-            "text": "Hồ sơ ảnh chuẩn hóa cần duy trì cố định ánh sáng, phông nền trung tính, khoảng cách máy ảnh và các góc chụp chuẩn (chính diện, nghiêng 45 độ, nghiêng 90 độ) ở cả trạng thái nghỉ và biểu cảm động."
+            "text": "Độc tố Botulinum Katherine Glaser, MD, Dee Anna Glaser, MD Những điểm nổi bật của chương Độc tố Botulinum ức chế sự giải phóng acetylcholine từ khớp thần kinh cơ, dẫn đến tình trạng liệt mềm các cơ, với nhiều ứng dụng trong y học và thẩm mỹ. Hiện có bốn loại độc tố botulinum được bán trên thị trường Hoa Kỳ để sử dụng trong thẩm mỹ: ® ® onabotulinumtoxinA (Botox), abobotulinumtoxinA ), prabotulinumtoxinA (Jeuveau ), ® ® (Dysport). Chống chỉ định tuyệt đối ) và incobotulinumtoxinA (Xeomin ). và tương đối đối với liệu pháp này bao gồm quá mẫn cảm với chế phẩm và nhiễm trùng tại chỗ tiêm, cũng như mang thai, cho con bú, tuổi dưới 18, rối loạn thần kinh cơ và tương tác thuốc."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lịch sử Sự ra đời của các chất độc thần kinh đã cách mạng hóa nền y học hiện đại với vô số ứng dụng lâm sàng và thẩm mỹ trong nhiều chuyên khoa. Việc phát hiện ra các chất độc thần kinh bắt nguồn từ đầu những năm 1800 khi dịch ngộ độc thực phẩm thường gây tử vong, được gọi là \"ngộ độc xúc xích\", lan rộng khắp châu Âu. Năm 1895, Emile Pierre Van Ermengem đã xác định vi khuẩn Clostridium botulinum, một loại vi khuẩn gram dương, kỵ khí, tạo bào tử , là thủ phạm gây ra bệnh ngộ độc botulinum. Trong số bảy loại huyết thanh độc tố botulinum khác nhau, loại huyết thanh mạnh nhất là độc tố botulinum A 1 (BoNT-A) được phân lập và tinh chế lần đầu tiên vào năm 1946 bởi Tiến sĩ Edward Shantz. Trong lịch sử, việc uống độc tố botulinum dẫn đến liệt mềm và do đó được đề xuất sử dụng với liều lượng nhỏ trong các rối loạn cơ hoạt động quá mức. Bác sĩ Alan Scott lần đầu tiên thử nghiệm BoNT-A trên người bị lác mắt vào năm 1980 với kết quả rất khả quan. Sản phẩm onabotulinumtoxinA, khi đó được gọi là Oculinum, đã được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) phê duyệt vào năm 1989 để điều trị một số rối loạn cơ bao gồm lác mắt, co thắt mí mắt và co thắt nửa mặt. Ngay sau đó, công thức này đã được Allergan Inc. mua lại và đổi tên thành Botox. ® . 1-3 Trong khi sử dụng BoNT-A để điều trị chứng co thắt mí mắt, bác sĩ nhãn khoa tài ba Jean Carruthers đã bắt đầu nhận ra tác dụng phụ của nó là giảm nếp nhăn, và bà đã tiến hành hai thử nghiệm lâm sàng xác nhận mang tính bước ngoặt. 2,3 Nhiều thử nghiệm bổ sung đã chứng thực tính an toàn và hiệu quả của Botox trong việc giảm nếp nhăn, dẫn đến việc FDA phê duyệt điều trị bằng Botox."
+          },
+          {
+            "type": "paragraph",
+            "text": "các nếp nhăn giữa trán từ mức độ trung bình đến nặng vào năm 2002. 4,5Kể từ đó, sản phẩm đã có thêm nhiều chỉ định khác và được sử dụng ngoài chỉ định cho nhiều mục đích thẩm mỹ khác nhau."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khoa học cơ bản Bảy loại huyết thanh của độc tố botulinum được gọi là A đến G đã được phân lập từ các chủng khác nhau của C. botulinum. 1,3,6,7 Mặc dù mỗi loại huyết thanh đều gây mất cảm giác thần kinh, nhưng có một số khác biệt về cấu trúc tế bào và cơ chế hoạt động của chúng. 6,7 Các loại mạnh 7 nhất, A và B, được sử dụng chủ yếu trong thực hành lâm sàng. Về cấu trúc, độc tố botulinum đều là các polypeptide 150 kDa bao gồm một chuỗi nặng 100 kDa và một chuỗi nhẹ 50 kDa độc nhất, được liên kết với nhau bằng các liên kết disulfide không bền nhiệt. Sau đó, độc tố được kết hợp với các protein không độc hại, chủ yếu là hemagglutinin, bằng các liên kết cộng hóa trị và được nhị hợp hóa để tạo thành hợp chất cuối cùng lớn hơn. 3,6,7 Tại Hoa Kỳ, có bốn loại BoNT-A được ® bán trên thị trường: onabotulinumtoxinA (Botox), prabotulinumtoxinA ) nặng 900 kDa, ® ® (Jeuveau) có trọng lượng 500 ) có trọng lượng 900-kDa, abobotulinumtoxinA (Dysport ) ® kDa và incobotulinumtoxinA (Xeomin) là protein đơn phân tử ) nặng 150 kDa vì nó là một không chứa bất kỳ protein phức hợp nào. 4,5,8-10Trong bài viết này, các sản phẩm này sẽ được gọi tương ứng là onabotA, prabotA, abobotA và incobotA. Cơ chế mà độc tố botulinum ức chế sự co cơ xương là do ức chế sự giải phóng acetylcholine từ khớp thần kinh cơ (NMJ). 1,3,6,7Sau khi tiêm, phức hợp này nhanh chóng và không thể đảo ngược liên kết với synaptotagmin, một thụ thể neo đậu trên đầu tận cùng tiền synap của NMJ. Sau đó, độc tố được đưa vào bên trong tế bào thông qua quá trình nội bào, và các liên kết disulfide bị cắt đứt cho phép chuỗi nhẹ tự do di chuyển vào tế bào chất. Sự ức chế giải phóng acetylcholine xảy ra khi chuỗi nhẹ tự do kết hợp với các protein trong phức hợp hợp nhất synap và làm bất hoạt phức hợp này bởi một endopeptidase phụ thuộc kẽm có chức năng phân giải protein. Một số protein quan trọng tạo nên phức hợp hợp nhất khớp thần kinh, được gọi là SNARE ( protein thụ thể gắn yếu tố nhạy cảm với N-ethylmaleimide hòa tan). Cụ thể, độc tố botulinum loại A, C và E phân cắt protein liên kết synaptosomal 25-kDa (SNAP25), trong khi độc tố loại B, D, F và G phân cắt synaptobrevin, còn được gọi là protein màng liên kết túi. 6,7 Cuối cùng, quá trình gắn kết, hợp nhất và giải phóng các túi acetylcholine bị gián đoạn vĩnh viễn, ức chế sự co cơ ở hạ lưu (Hình 2.1)."
           },
           {
             "type": "image",
-            "file": "img_002.jpg",
-            "figureCode": "Hình 1.1",
-            "caption": "Tiêu chuẩn ảnh chụp nghiêng 45 độ: đầu mũi phải thẳng hàng với đường viền má đối bên.",
-            "source": ""
+            "file": "img_006.jpg",
+            "width": 732,
+            "height": 1200,
+            "figureCode": "Hình tr.29",
+            "caption": "HÌNH 2.1 Cơ chế hoạt động của độc tố botulinum. (A) Sự lắp ráp của cơ chế SNARE, cơ chế này làm trung gian cho sự hợp nhất của các túi chứa acetylcholine với màng tế bào và giải phóng acetylcholine vào khớp thần kinh cơ sau các kích thích hưng phấn bình thường",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           },
           {
-            "type": "callout",
-            "style": "info",
-            "text": "Nguyên tắc 45 độ chuẩn: Khi chụp góc chếch 45 độ, đỉnh đầu mũi phải nằm thẳng hàng với rìa ngoài gò má để đánh giá chính xác sự thay đổi thể tích vùng giữa mặt."
+            "type": "paragraph",
+            "text": "(B) Tác động của độc tố botulinum: phân giải protein của synaptobrevin, syntaxin hoặc SNAP-25 (các thành phần chính của phức hợp SNARE). (Với sự cho phép của Engleberg C, Dermody T, DiRita V."
+          },
+          {
+            "type": "paragraph",
+            "text": "Schaechter's Mechanisms of Microbial Disease. Ấn bản thứ 5. Philadelphia, PA: Lippincott Williams and Wilkins; 2013.) Wilkins; 2013.) Về mặt lâm sàng, tình trạng yếu cơ thường xuất hiện sau 2 đến 3 ngày tiêm, và đáp ứng đầy đủ được thấy sau 8 đến 10 ngày, mặc dù thời gian có thể thay đổi tùy thuộc vào liều lượng, vùng điều trị và từng cá nhân. 3Mặc dù việc làm tê liệt thần kinh bằng hóa chất được coi là vĩnh viễn, nhưng hoạt động cơ bắp thường trở lại sau 3 đến 6 tháng tiêm do quá trình tái tạo thần kinh. 3,7Các chồi sợi trục ngoại vi hình thành, tạo ra các kết nối mới với cơ bắp, và ở mức độ thấp hơn, protein SNAP25 tái tạo trong khớp thần kinh cơ ban đầu, cho phép phục hồi chức năng cơ bắp. 7Vì lý do này, việc tiêm độc tố botulinum được thực hiện định kỳ 3 đến 6 tháng một lần để điều trị nếp nhăn trên khuôn mặt. 3Một số dữ liệu cho thấy rằng với các lần điều trị lặp lại, có xu hướng khoảng thời gian giữa các lần điều trị tiếp theo sẽ dài hơn. 11 Tính sinh miễn dịch là một chủ đề gây tranh cãi trong y văn, nhưng nhìn chung, mặc dù đã có báo cáo về sự hình thành kháng thể trung hòa chống lại BoNT-A, hiện tượng này hiếm khi, nếu có, được chứng kiến với liều lượng được sử dụng cho mục đích thẩm mỹ. 3,7 Tuy nhiên, bệnh nhân được điều trị với 150 đến 300 đơn vị cho các bệnh thần kinh cơ khác đã phát triển khả năng kháng lại tác dụng của độc tố. 7 Trong những trường hợp này, việc chuyển sang độc tố botulinum loại B (BoNT-B), có sẵn trong ® Hoa Kỳ dưới dạng rimabotulinumtoxinB (Myobloc), liều lượng hiệu quả ), có thể hữu ích. 3,6,7Sử dụng mức thấp nhất và khoảng thời gian dài hơn giữa các lần tiêm có thể giảm thiểu khả năng hình thành kháng thể. 3,7 Các loại độc tố có sẵn trên thị trường tại Hoa Kỳ Hiện nay, có bốn sản phẩm BoNT-A và một sản phẩm BoNT-B được FDA Hoa Kỳ phê duyệt (Bảng 2.1). 4,5,8-10,12 Có một số điểm tương đồng, nhưng mỗi công thức đều có các đặc tính hóa học riêng biệt và do đó không thể thay thế cho nhau. Liều lượng giữa các sản phẩm không thể được chuẩn hóa hoặc tính toán bằng bất kỳ tỷ lệ chuyển đổi chính xác nào vì một đơn vị độc tố tương ứng với liều gây chết trung bình trong phúc mạc (LD50) được tính toán ở chuột, liều này thay đổi giữa các nhà sản xuất. 7 Điều quan trọng là các bác sĩ phải hiểu những khác biệt này để đạt được kết quả an toàn và hiệu quả về mặt lâm sàng. Bảng 2.1 Các loại độc tố Botulinum có bán trên thị trường tại Hoa Kỳ OnabotulinumtoxinA AbobotulinumtoxinA IncobotulinumtoxinA PrabotulinumtoxinA Rimabotulin ® Tên thương mại Botox, Botox Xeomin Dysport Mỹ phẩm Nhà sản xuất: Allergan Inc. Galderma, Ipsen Dược phẩm sinh học Jeuveau Myobloc Công ty Dược phẩm Merz Evolus Thần kinh Solstice 1989 2009 2010 2019 2000 50, 100, 200a 300, 500 50, 100, 200 100 2500, BoNT-B, hu albumin, natri clorua, natri succinate FDA-- Nếp nhăn giữa lông mày, nếp Loạn sản cổ tử chỉ định cung mãn tính được phê duyệt BoNT-A, phức hợp độc tố botulinum loại A; BoNT-B, phức hợp độc tố botulinum loại B; FDA, Cục Quản lý Thực phẩm và Dược phẩm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chỉ có dạng Botox thông thường, không có dạng Botox thẩm mỹ."
+          },
+          {
+            "type": "paragraph",
+            "text": "® OnabotA (Botox OnabotA (ban đầu được phê duyệt vào năm 1989) là một loại độc tố ngoại bào Botulinum A đông khô vô trùng, được phân phối dưới dạng lọ dùng một lần sấy chân không không chứa chất bảo quản. Mỗi lọ chứa 0,5 mg albumin người và 0,9 mg natri clorua. OnabotA có nhiều chỉ định được FDA chấp thuận nhất, bao gồm điều trị các nếp nhăn giữa lông mày, nếp nhăn khóe mắt, nếp nhăn trán và chứng tăng tiết mồ hôi vùng nách. 4,5 ® AbobotA (Dysport IncobotA (Xeomin), ban đầu được phê duyệt vào năm 2009, cũng là một loại ngoại độc tố botulinum A đông khô vô trùng nhưng được sản xuất bằng các kỹ thuật tinh chế khác nhau. Mỗi lọ chứa 0,125 mg albumin người và 2,5 mg lactose. 8Hầu hết các nghiên cứu cho thấy hiệu quả tương tự khi sử dụng tỷ lệ chuyển đổi 2-3:1 (abobotA:onabotA). 13Chỉ định thẩm mỹ duy nhất của FDA là điều trị các nếp nhăn giữa hai lông ® mày. 8 IncobotA (Xeomin) IncobotA (được phê duyệt năm 2011) là một loại độc tố ngoại bào botulinum A đông khô vô trùng, không chứa bất kỳ protein phức hợp nào, do đó về mặt lý thuyết ít gây phản ứng miễn dịch hơn. Mỗi lọ chứa 1 mg albumin người và 4,7 mg sucrose. Dữ liệu lâm sàng và tiền lâm sàng cho thấy hiệu lực tương tự giữa incobotA và onabotA khi sử dụng tỷ lệ chuyển đổi 1:1 hoặc 1,2:1. Giống như onabotA, chỉ định thẩm mỹ duy nhất được FDA phê duyệt là điều trị các nếp nhăn giữa hai ® PrabotA (Jeuveau lông mày. OnabotA (được phê duyệt năm 2019) là một loại độc tố ngoại bào botulinum A đông khô vô trùng khác được phân phối dưới dạng lọ dùng một lần sấy chân không không có chất bảo quản. Tương tự như onabotA, mỗi lọ chứa 0,5 mg albumin người và 0,9 mg natri clorua. 10Dữ liệu so sánh hiệu quả của nó với onabotA còn hạn chế, nhưng tính không thua kém đã được thiết lập bằng cách sử dụng tỷ lệ chuyển đổi 1:1 trong các thử nghiệm lâm sàng giai đoạn 3 đối với các nếp nhăn giữa trán và khóe mắt. 14,15Chỉ định duy nhất của FDA là ® điều trị các nếp nhăn giữa trán. 10 RimabotulinumtoxinB (Myobloc (được phê duyệt năm 2000) là BoNT-B duy nhất hiện có và là chế phẩm dạng lỏng ổn định không đông khô duy nhất. Tùy thuộc vào kích thước lọ, mỗi lọ chứa nồng độ albumin người, natri clorua và natri succinat. 12Liều lượng có thể thay đổi với tỷ lệ chuyển đổi cao tới 1:100 (onabotA:rimabotB) đã được báo cáo."
+          },
+          {
+            "type": "paragraph",
+            "text": "1989 Năm phê duyệt ban đầu Đơn vị mỗi 50, 100, 200 một lọ thuốc dùng một lần Thành phần BoNT-A, albumin người, natri clorua BoNT-A, albumin người, lactose (có thể chứa một lượng nhỏ protein sữa bò) nhăn khóe mắt ngoài, nếp nhăn trán, bàng quang hoạt động quá mức, chứng đau nửa đầu mãn tính, loạn trương lực cơ cổ, co cứng cơ, tăng tiết mồ hôi nách, co thắt mí mắt, lác mắt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nếp nhăn giữa trán, loạn trương lực cơ cổ, co cứng cơ BoNT-A, albumin người, sucrose BoNT-A, albumin người, natri clorua Nếp nhăn giữa lông mày, loạn trương lực cơ cổ, co cứng cơ, co thắt mí mắt, tăng tiết nước bọt mãn tính Đường giữa trán các bệnh về cơ. Tiêm RimabotB thường gây đau hơn, thời gian tác dụng ngắn hơn và có nhiều tác dụng phụ lên hệ thần kinh tự chủ hơn. 16Không có chỉ định thẩm mỹ. 12,16 Khuếch tán Sự khuếch tán độc tố thần kinh đề cập đến sự phân tán chậm của độc tố ra khỏi vị trí ban đầu. 17 Tiêm. Tăng Trong một số trường hợp, khả năng khuếch tán cao hơn là điều mong muốn, chẳng hạn như trong quá trình điều trị. tiết mồ hôi. Ngược lại, sự khuếch tán tối thiểu có thể được ưu tiên cho việc tiêm vào các cơ mặt để giảm thiểu các tác dụng phụ không mong muốn. Một số yếu tố góp phần vào tốc độ khuếch tán bao gồm liều lượng, loại da, vị trí giải phẫu và mật độ thụ thể độc tố botulinum. 17Dữ liệu chính xác còn thiếu, mặc dù một số nghiên cứu sử dụng chứng không tiết mồ hôi vùng trán làm điểm cuối đã gợi ý sự khuếch tán cao hơn với abobotA so với onabotA với thể tích tiêm tương đương. 18,19 Sự tái tạo Tất cả các sản phẩm có sẵn tại Hoa Kỳ, ngoại trừ rimabotB, đều cần được pha loãng trước khi tiêm. 4,5,8-10,12 FDA khuyến nghị pha loãng với dung dịch muối sinh lý không chứa chất bảo quản; tuy nhiên, hầu hết người tiêm thích sử dụng dung dịch muối sinh lý kháng khuẩn do chất bảo quản benzyl alcohol và đặc tính gây tê của nó. 20 Lượng dung dịch pha loãng được thêm vào rất khác nhau giữa các người tiêm. Thể tích pha loãng phổ biến nhất cho onabotA, prabotA và incobotA dao động từ 1 đến 5 mL cho mỗi lọ 100 đơn vị so với abobotA, trong đó thể tích dao động từ 1,5 đến 6 mL cho mỗi lọ 300 đơn vị (Bảng 2.2). Một số nghiên cứu đã đánh giá mối liên hệ giữa thể tích pha loãng và sự khuếch tán, nhưng kết quả hiếm khi có ý nghĩa lâm sàng hoặc có thể tái lập ở bệnh nhân. 17 Vì hiệu quả lâm sàng và thời gian tác dụng dường như không tương quan với độ pha loãng, nên ban đầu có thể dễ dàng nhất là chọn một độ pha loãng. Bảng 2.2 Thể tích pha loãng thông thường của độc tố Botulinum (A) OnabotulinumtoxinA, IncobotulinumtoxinA và PrabotulinumtoxinA Chất pha loãng được thêm vào trên mỗi 100 đơn vị lọ (mL) Nồng độ (đơn vị trên 0,1 mL) 10 1 2 5 b 2,5 4 4 2,5 5 2 (B) AbobotulinumtoxinA Chất pha loãng được thêm vào mỗi lọ 300 đơn vị (mL) : Nồng độ (đơn vị trên 0,1 mL) 50 0,6 b 1,5 20 b 12 2,5 3 10 6 5 FDA, Cục Quản lý Thực phẩm và Dược phẩm. Dung dịch natri clorua 0,9% không chứa chất bảo quản là chất pha loãng duy nhất được FDA chấp thuận."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pha loãng theo đúng hướng dẫn của FDA."
+          },
+          {
+            "type": "paragraph",
+            "text": "Để thêm dung dịch pha loãng vào độc tố botulinum, trước tiên hãy tháo nắp nhựa và lau sạch phần trên của lọ bằng cồn, để khô hoàn toàn. Sau đó, dùng kim cỡ 18 đến 23 để đâm xuyên qua nắp lọ. Vì lọ được niêm phong chân không, dung dịch pha loãng sẽ dễ dàng được hút vào lọ. 4,5,8-10 Sau khi thêm dung dịch pha loãng, nhẹ nhàng xoay tròn lọ cho đến khi tất cả các chất rắn được trộn đều. Tránh lắc mạnh hoặc làm sủi bọt sản phẩm. 3,17 Ghi lại ngày và giờ pha chế cũng như nồng độ cuối cùng trên nhãn. Tất cả các dữ liệu này, cùng với số lô và ngày hết hạn của lọ, cần được ghi vào hồ sơ bệnh nhân trong quá trình điều trị. Hướng dẫn sử dụng an toàn: Các lọ neurotoxin chưa mở nắp cần được bảo quản đông lạnh hoặc làm lạnh ở nhiệt độ từ 2°C đến 8°C và sử dụng trước ngày hết hạn ghi trên nhãn. 4,5,8,10,12 IncobotA là trường hợp ngoại lệ, có thể được bảo quản ở nhiệt độ phòng (20°C-25°C) trong tối đa 36 tháng hoặc cho đến ngày hết hạn. 9Sau khi pha loãng, hướng dẫn sử dụng cho tất cả các neurotoxin đều khuyến cáo bảo quản trong tủ lạnh (2°C-8°C) và sử dụng trong vòng 24 giờ. 4,5,8-10,12Những hướng dẫn về thời hạn sử dụng ngắn này được coi là không thực tế và hiếm khi được tuân thủ. Các nghiên cứu lâm sàng gần đây đã chứng minh tính an toàn và hiệu quả của sản phẩm được duy trì trong tối đa 6 tuần sau khi pha loãng với các kỹ thuật bảo quản thích hợp. 21Mặc dù điều này làm giảm lãng phí sản phẩm và do đó giảm chi phí, nhưng vẫn cần phải sử dụng các kỹ thuật xử lý và bảo quản an toàn để ngăn ngừa ô nhiễm. Chống chỉ định Chỉ có hai chống chỉ định tuyệt đối được liệt kê trong tờ hướng dẫn sử dụng được FDA phê duyệt: (1) quá mẫn cảm đã biết với bất kỳ chế phẩm độc tố botulinum nào hoặc bất kỳ thành phần nào trong công thức và (2) nhiễm trùng tại vị trí tiêm. 4,5,8-10,12Tuy nhiên, có nhiều chống chỉ định tương đối cần được xem xét, đặc biệt khi cân nhắc giữa rủi ro và lợi ích của việc sử dụng trong thẩm mỹ. Dữ liệu an toàn hạn chế ở người khi sử dụng trong thời kỳ mang thai, cho con bú hoặc ở trẻ em dưới 18 tuổi, vì vậy nói chung nên tránh sử dụng ở những đối tượng bệnh nhân này. Dựa trên dữ liệu trên động vật, độc tố thần kinh được xếp vào loại C trong phân loại thai kỳ. 4,5,8-10,12 Cần thận trọng ở những bệnh nhân có tiền sử rối loạn thần kinh cơ, khó nuốt hoặc khó thở do nguy cơ suy yếu cơ nghiêm trọng, khó nuốt và suy hô hấp. 4,5,8-10,12 Những biến cố có khả năng đe dọa tính mạng này đã được báo cáo từ vài giờ đến vài tuần sau khi điều trị và trong hầu hết các trường hợp đều xảy ra trong bối cảnh các chỉ định không phải thẩm mỹ. 22Tuy nhiên, FDA đã đưa ra cảnh báo hộp đen nêu rõ nguy cơ lây lan độc tố thần kinh ngoài ý muốn và cần được thảo luận với tất cả bệnh nhân. Việc đối chiếu thuốc cũng rất quan trọng vì có một số tương tác thuốc có thể làm tăng tác dụng của độc tố. Các tác nhân gây bệnh phổ biến bao gồm aminoglycoside, thuốc kháng cholinergic, thuốc gây mê toàn thân và thuốc giãn cơ. 4,5,7-10,12 Kỹ thuật tiêm: Việc chuẩn bị trước khi điều trị nhìn chung là tối thiểu đối với cả bệnh nhân và bác sĩ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Theo truyền thống, bệnh nhân được khuyên nên tránh sử dụng aspirin, thuốc chống viêm không steroid, vitamin E và các chất bổ sung khác một tuần trước khi điều trị để giảm thiểu nguy cơ bầm tím. 23Tuy nhiên, độc tố botulinum vẫn có thể được sử dụng ở những bệnh nhân đang dùng các loại thuốc này. Nếu tiêm chất điều biến thần kinh là thủ thuật duy nhất được lên kế hoạch cho lần khám này thì thường không cần gây tê. Có thể chườm đá hoặc bôi thuốc gây tê tại chỗ trước khi tiêm để giảm thiểu sự khó chịu ở những người nhạy cảm hơn. Sau khi tham khảo ý kiến bệnh nhân, cần xác định rõ tất cả các vị trí điều trị và ghi rõ liều lượng dự kiến cho từng vùng. Có thể sử dụng bút đánh dấu hoặc bút chì kẻ mày màu trắng để đánh dấu chính xác từng vị trí tiêm, đặc biệt đối với người mới tiêm. Sau đó, dùng kim tiêm cỡ 18 đến 23 hút độc tố botulinum đã pha loãng bằng ống tiêm Luer-Lok 1 ml. Có thể giữ nguyên ống tiêm này để tiêm hoặc chuyển sang ống tiêm insulin BD siêu nhỏ, cả hai đều có vạch chia rõ ràng giúp dễ dàng quan sát lượng tiêm nhỏ. Có loại ống tiêm có pít tông được thiết kế để giảm lãng phí và được các tác giả sử dụng (Hình 2.2). Hút hết thuốc ra khỏi đầu kim sẽ giúp giảm thiểu lãng phí trước khi chuyển sang kim tiêm cỡ 30 đến 32 (nửa inch) để tiêm. Một mẹo khác để giảm thiểu lãng phí là tháo nắp và nút chai, sau đó nghiêng chai 45° để hút hết những giọt còn sót lại (Hình 2.3). Việc phân loại ống tiêm theo vị trí điều trị có thể giúp tiêm hiệu quả và chính xác hơn, đồng thời giảm nguy cơ làm cùn kim, từ đó nâng cao sự hài lòng của bệnh nhân."
+          },
+          {
+            "type": "image",
+            "file": "img_007.jpg",
+            "width": 787,
+            "height": 1200,
+            "figureCode": "Hình tr.35",
+            "caption": "HÌNH 2.2 Các loại ống tiêm được các tác giả sử dụng để tiêm độc tố botulinum. Từ trái sang phải: Ống tiêm Luer-Lok 1",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "mL, ống tiêm Luer-Slip 1 mL với pít tông không có khoảng trống chết, và ống tiêm BD Insulin 1 mL."
+          },
+          {
+            "type": "image",
+            "file": "img_008.jpg",
+            "width": 997,
+            "height": 1187,
+            "figureCode": "Hình tr.36",
+            "caption": "HÌNH 2.3 Việc loại bỏ nút chặn độc tố botulinum giúp giảm thiểu lãng phí sản phẩm khi hút sản phẩm đã pha loãng.",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "reconstituted product."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vùng cần điều trị cần được làm sạch bằng khăn tẩm cồn hoặc chất sát trùng khác và để khô hoàn toàn trước khi tiến hành tiêm. Bệnh nhân thường được ngồi thẳng lưng, đầu tựa vào ghế làm thủ thuật. 3 Điều cần thiết là cả bệnh nhân và người tiêm đều phải ở tư thế thoải mái về mặt công thái học trong suốt quá trình điều trị. Thông thường, ống tiêm được giữ vuông góc với bề mặt da, mặc dù kỹ thuật chắc chắn sẽ khác nhau tùy thuộc vào vùng điều trị và sở thích của người tiêm (Hình 2.4). Thuốc được tiêm chậm vào lớp cơ hoặc ở một số vùng là tiêm trong da hoặc dưới da. 3,22Gạc hoặc tăm bông nên được chuẩn bị sẵn để dễ dàng lấy ra trong trường hợp chảy máu, lúc đó có thể ấn nhẹ để giảm thiểu bầm tím."
+          },
+          {
+            "type": "image",
+            "file": "img_009.jpg",
+            "width": 997,
+            "height": 611,
+            "figureCode": "Hình tr.37",
+            "caption": "HÌNH 2.4 Kỹ thuật tiêm độc tố botulinum vào vùng trán. Tay không thuận được dùng để đỡ bệnh nhân và",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "ống tiêm nhằm đạt được vị trí tiêm tối ưu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc tái khám định kỳ từ 2 đến 4 tuần sau thủ thuật có thể được xem là thông lệ tiêu chuẩn trong các trường hợp thẩm mỹ để cho phép chỉnh sửa nhỏ nếu cần. Bệnh nhân cũng nên được cung cấp thông tin liên hệ và quy trình của phòng khám nếu họ có thắc mắc hoặc gặp biến chứng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều trị nếp nhăn động Nếp nhăn hình thành do sự co thắt lặp đi lặp lại của các cơ mặt hoạt động quá mức. Nói chung, nếp nhăn phát triển vuông góc với hướng lực của cơ. 3,7 Làm suy yếu các cơ bằng độc tố botulinum có thể giúp làm phẳng các nếp nhăn động và thậm chí ngăn ngừa sự hình thành trong tương lai. Tuy nhiên, điều quan trọng cần nhớ là các nếp nhăn tĩnh, tức là các nếp nhăn có thể nhìn thấy khi nghỉ ngơi, thường không bị ảnh hưởng và có thể cần thêm các phương pháp điều trị khác để giải quyết vấn đề lão hóa."
+          },
+          {
+            "type": "paragraph",
+            "text": "24 Sự mất đi tính đàn hồi của da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hiểu rõ giải phẫu khuôn mặt là rất quan trọng để tiêm thuốc an toàn và đúng cách (Hình 2.5). Tuy nhiên, có sự khác biệt về giải phẫu giữa các cá nhân ở các độ tuổi, giới tính và chủng tộc khác nhau, vì vậy các bác sĩ lâm sàng nên quan sát cẩn thận chuyển động cơ của từng bệnh nhân trước khi thiết kế chiến lược điều trị. 25Các nhóm cơ được nhắm mục tiêu trong các vùng điều trị thẩm mỹ thường gặp nhất đối với nếp nhăn được nêu trong Bảng 2.3. Mỗi vùng điều trị sẽ được thảo luận riêng, mặc dù nhiều bệnh nhân mong muốn và cần điều trị nhiều vị trí cùng một lúc. Một lần nữa, nhiều phương pháp điều trị được coi là sử dụng độc tố botulinum ngoài chỉ định. OnabotA đã được FDA chấp thuận để điều trị các nếp nhăn giữa hai lông mày, trán và khóe mắt, trong khi abobotA, incobotA và prabotA chỉ được chấp thuận cho vùng giữa hai lông mày. 4,5,8-10 Trong phần này, các khuyến nghị về liều lượng được nêu bằng đơn vị onabotA trừ khi có quy định khác, nhưng trong thực hành lâm sàng, các độc tố thần kinh khác cũng được sử dụng hiệu quả tương tự với tỷ lệ chuyển đổi thích hợp."
+          },
+          {
+            "type": "image",
+            "file": "img_010.jpg",
+            "width": 997,
+            "height": 931,
+            "figureCode": "Hình tr.39",
+            "caption": "HÌNH 2.5 Giải phẫu các cơ mặt thường được điều trị bằng độc tố botulinum. (Được sử dụng với...) Được sự cho phép của Giordano CN, Matarasso SL, Ozog DM. Độc tố thần kinh dạng tiêm và bôi ngoài da trong",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Da liễu: khoa học cơ bản, giải phẫu và các tác nhân điều trị. Tạp chí Học viện Da liễu Hoa Kỳ. Bảng 2.3 Các nhóm cơ được nhắm mục tiêu trong các liệu pháp thẩm mỹ sử dụng độc tố Botulinum Phức hợp vùng trán Supercilii lượn sóng, supercilii giảm, procerus và phần quỹ đạo của cơ vòng mắt Đường vân trán Frontalis Đường viền khóe mắt bên, “vết chân chim” Mặt trên tiêm Vùng giữa mặt tiêm Nasalis Nếp nhăn mũi hình \"nếp nhăn thỏ\" Đầu mũi bị sụp Depressor septi nasi Mặt dưới Đường quanh miệng tiêm Nụ cười hở lợi Cơ vòng môi Levator labii superioris alaeque nasi Phần bên của cơ vòng mi mắt Nếp nhăn trán “Nếp nhăn hình con rối” Depressor anguli oris Masseter phì đại cơ hàm nếp nhăn tinh thần Tâm thần Cằm lúm đồng tiền Tâm thần Tiêm vào vùng cổ, các dải cơ platysma. Cơ bắp chân cơ của phức hợp vùng trán đóng vai trò là các cơ chính làm hạ lông mày, góp phần tạo nên các nếp nhăn ngang và dọc giữa hai lông mày. Phức hợp vùng trán Các Phức hợp này bao gồm cơ procerus, cơ corrugator supercilii hai bên, cơ depressor supercilii và một phần đóng góp của phần ổ mắt của cơ orbicularis oculi. 26 Nằm ở đường giữa là cơ procerus hình chóp, bắt nguồn từ xương mũi, bám vào lớp hạ bì phía trên và xen kẽ với các sợi của các cơ glabellar khác đã đề cập ở trên. Nằm ở phía ngoài cơ procerus là các cơ corrugator supercilii sâu hơn, bắt nguồn từ xương trán ngay phía trên vành hốc mắt, bám vào lớp hạ bì phía trên và xen kẽ với các cơ phức hợp glabellar khác cũng như cơ trán. Các cơ corrugator dài, hẹp và hướng ở một góc xiên. 26Mặc dù cơ depressor supercilii mỏng được cho là nằm ngay nông và ở phía trong các cơ corrugator với hướng thẳng đứng, nhưng việc xác định vị trí của nó có thể khó khăn ngay cả trên các mẫu giải phẫu xác chết. 27Việc sờ nắn vành hốc mắt và quan sát chuyển động của cơ khi cau mày là cần thiết để xác định các cơ phức hợp glabellar. Lông mày không nên được sử dụng làm mốc thay thế vì chúng thường bị chảy xệ theo tuổi tác và có thể bị ảnh hưởng bởi việc chải chuốt. 28 Việc điều trị các cơ vùng trán bao gồm từ ba đến bảy điểm tiêm, mỗi điểm được thực hiện tiêm bắp với ống tiêm được giữ nằm ngang so với bề mặt da. 3Điểm tiêm đầu tiên nằm ở trung tâm để vô hiệu hóa cơ trán, thường được xác định bằng cách đánh dấu điểm giao nhau giữa hai đường thẳng kéo dài từ lông mày trong đến khóe mắt trong đối diện. 25Sau đó, thực hiện từ một đến ba điểm tiêm mỗi bên để vô hiệu hóa các cơ cau mày và cơ hạ mi. 25Điểm tiêm ở phía trong hơn thường cách vành hốc mắt 1 cm, thẳng hàng với khóe mắt trong, đặt ngay phía trên màng xương. Điểm tiêm ở phía ngoài cùng, nếu có, được đặt hơi hơn 1 cm phía trên vành hốc mắt, thẳng hàng với đường giữa đồng tử (Hình 2.6). 26Cách tiếp cận cá nhân hóa cho phép thay đổi số lượng điểm tiêm, được xác định bởi hình dạng, chiều dài và sức mạnh của các cơ cau mày, cũng như nhu cầu của bệnh nhân."
+          },
+          {
+            "type": "image",
+            "file": "img_011.jpg",
+            "width": 997,
+            "height": 394,
+            "figureCode": "Hình tr.41",
+            "caption": "HÌNH 2.6 Tiêm điều trị nếp nhăn giữa hai lông mày. Một người đàn ông trong khi vận động (A) và khi nghỉ ngơi (B) với năm điểm tiêm đã được lên kế hoạch. Bệnh nhân có mức độ hoạt động cơ bắp như vậy sẽ cần liều khởi",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "đầu cao hơn, chẳng hạn như 25 đơn vị onabotA hoặc 60 đơn vị abobotA."
+          },
+          {
+            "type": "paragraph",
+            "text": "Liều lượng sử dụng rất khác nhau, nhưng nhìn chung, nam giới được cho là cần liều cao hơn nữ giới. 3,25Mặc dù hướng dẫn sử dụng của onabotA khuyến cáo tổng cộng 20 đơn vị vào vùng giữa hai lông mày với 4 đơn vị ở mỗi trong năm vị trí, nhưng bác sĩ có thể sử dụng liều cao hơn. 4Một số tác giả nổi tiếng đã công bố một bài báo đồng thuận đề xuất liều khởi đầu từ 10 đến 30 đơn vị cho nữ giới và từ 20 đến 60 đơn vị cho nam giới. 25Các thực hành tương tự cũng được nêu ra đối với các loại độc tố khác được FDA phê duyệt. Nếp nhăn trán Các nếp nhăn ngang trên trán hình thành từ các vectơ căng thẳng theo chiều dọc của cơ trán chẻ đôi rộng, hoạt động như cơ nâng lông mày chính. Phía trên, nó bắt nguồn từ màng cân da đầu, phía dưới bám vào xương trán và xen kẽ với các cơ của phức hợp glabellar. 26 Có sự khác biệt về đường kính hoạt động của cơ; một số cá nhân có lực chủ yếu tập trung ở trung tâm, trong khi những người khác có sự co cơ và các nếp nhăn do đó lan rộng ra ngoài lông mày hai bên. 29 Việc điều trị vùng này có thể gặp khó khăn vì điều trị quá mức một chút có thể dẫn đến sụp mí mắt và việc đặt độc tố không đúng vị trí có thể dẫn đến sự bất đối xứng khá rõ rệt. Dựa trên phạm vi hoạt động của cơ, 4 đến 10 điểm tiêm được phân bố rải rác trên trán bằng các mũi tiêm trong cơ hoặc dưới da nông, hướng ngang lên bề mặt da. 25 Các mũi tiêm thường nên được đặt ít nhất 2 cm phía trên viền hốc mắt để tránh làm lõm mí mắt. 25,26 Theo kinh điển, nên tiêm phía trên nếp nhăn trán thấp nhất. Cần hết sức thận trọng ở vùng lông mày hai bên vì cả hai thái cực đều có thể gây ra hậu quả. Liều cao hoặc vị trí tiêm thấp có thể dẫn đến tình trạng sụp mí mắt nghiêm trọng, nhưng điều trị không đủ liều có thể dẫn đến biểu cảm không tự nhiên mà nhiều người gọi là \"lông mày Spock\". 30Vì lý do này, tốt nhất nên bắt đầu với liều lượng nhỏ, vị trí tiêm cao hơn và theo dõi sát sao để có thể dặm lại nếu cần. Liều lượng cũng thay đổi tùy thuộc vào hoạt động cơ bắp và mong muốn của bệnh nhân. Hướng dẫn sử dụng OnabotA khuyến cáo tiêm tổng cộng 20 đơn vị vào năm vị trí, mỗi vị trí 4 đơn vị. Nhiều tác giả đề xuất liều khởi đầu thấp hơn, khoảng 5 đến 15 đơn vị chia đều cho 4 đến 10 lần tiêm."
+          },
+          {
+            "type": "paragraph",
+            "text": "các vị trí. 25Những mũi tiêm này nên được thực hiện đồng thời hoặc ngay sau khi điều trị vùng giữa hai lông mày để giúp duy trì vị trí lông mày trung tính và giảm thiểu sự nâng lên hoặc hạ xuống không đối xứng. 26 Đường viền khóe mắt bên \"Nếp nhăn khóe mắt,\" thuật ngữ dùng để mô tả các đường nhăn ở khóe mắt ngoài, là kết quả của sự căng giãn từ các sợi cơ bên của cơ vòng mi. Cơ này là một dải cơ tròn lớn, nằm nông, bao quanh hốc mắt để hỗ trợ việc nhắm mắt và hạ lông mày. Kích thước và sự phân bố của cơ này quanh mắt có thể khác nhau ở các bệnh 26 nhân. Việc điều trị vùng này thường được thực hiện trong da với hai đến năm nốt nhỏ mỗi bên, cách nhau khoảng 1 cm theo hình vòng cung, đặt cách rìa hốc mắt ngoài ít nhất 1 cm về phía bên (Hình 2.7). 25Tiêm nông cho phép làm tê liệt cơ đầy đủ đồng thời giảm thiểu nguy cơ bầm tím, vốn rất cao do có nhiều mạch máu gần đó. 31Cần thận trọng ở phần dưới để tránh tiêm nhầm vào phức hợp cơ gò má, có thể vô tình dẫn đến sụp môi trên. 31Có thể tiêm thêm một mũi nông ở đường giữa đồng tử, cách đường lông mi dưới khoảng 0,3 cm, điều này có thể giúp giảm nếp gấp dưới hốc mắt và tạo vẻ ngoài rộng hơn cho mắt . 32 Nếu sử dụng kỹ thuật này, bệnh nhân nên được tư vấn về nguy cơ khô mắt, không thể nhắm mắt hoàn toàn và khả năng sưng phù dưới hốc mắt."
+          },
+          {
+            "type": "image",
+            "file": "img_012.jpg",
+            "width": 997,
+            "height": 373,
+            "figureCode": "Hình tr.42",
+            "caption": "HÌNH 2.7 Tiêm điều trị nếp nhăn khóe mắt hoặc “vết chân chim”. Điều quan trọng là phải quan sát sự biến đổi tự nhiên trong hoạt động cơ, không chỉ giữa các bệnh nhân mà còn ở cùng một bệnh nhân.",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Như ở người đàn ông này, kiểu chuyển động khác nhau giữa bên trái (A) và bên phải (B). Các chữ số cho biết số đơn vị onabotA được sử dụng tại mỗi điểm tiêm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hướng dẫn sử dụng thuốc onabotA khuyến cáo tổng cộng 24 đơn vị chia đều cho ba vị trí tiêm mỗi bên, mỗi vị trí tiêm 4 đơn vị. 4Các tác giả của bài báo đồng thuận nêu trên cho rằng tổng cộng từ 10 đến 30 đơn vị chia đều cho 2 đến 5 vị trí tiêm mỗi bên có thể là đủ. 25 Việc tiêm vào đường giữa đồng tử hoàn toàn không được chỉ định và không nên vượt quá 2 đến 3 đơn vị mỗi bên. 32 Nâng cung mày Brow Lift Sự tương tác giữa các cơ trán, phức hợp glabellar và cơ vòng mi giúp thiết lập vị trí lông mày tự nhiên. 26 Việc nâng lông mày, đặc biệt là ở phần giữa và hai bên, có thể mang lại vẻ ngoài trẻ trung và thẩm mỹ hơn. Độc tố botulinum có thể được sử dụng như một phương pháp nâng lông mày tạm thời bằng hóa chất. 31 Tiêm độc tố botulinum vào các cơ hạ lông mày sẽ làm thay đổi sự cân bằng lực theo hướng nâng lông mày không bị cản trở. Ngoài việc điều trị phức hợp glabellar, một mũi tiêm bổ sung vào các sợi trên bên của cơ vòng mi có thể mang lại lợi ích bổ sung. 30 Trong một nghiên cứu, kỹ thuật này đã đạt được mức tăng trung bình 1 mm độ nâng ở đường giữa đồng tử và 4,8 mm độ nâng ở khóe mắt ngoài. 33 Thông thường, một mũi tiêm nông từ 2 đến 4 đơn vị vào phần đuôi bên của lông mày ở cả hai bên là đủ. 25 Nếp nhăn mũi Các nếp nhăn hình thỏ ở hai bên gốc mũi là kết quả của sự co cơ mũi bên dưới. Cơ này được chia thành hai vùng bao gồm phần ngang gần và phần cánh mũi, lần lượt chịu trách nhiệm tạo ra các nếp nhăn hình thỏ và làm mũi to ra. 26Có thể làm mềm các nếp nhăn hình thỏ bằng cách tiêm từ 2 đến 4 đơn vị độc tố botulinum nông vào phần gần của cơ mũi, thường chỉ cần một điểm tiêm mỗi bên (Hình 2.8). Điều này giúp giảm thiểu việc điều trị vô tình cơ nâng môi trên dẫn đến sụp môi. 30Việc điều trị các nếp 22,34 Nên tiêm thuốc vào vị trí phía trên rãnh mũi mặt để nhăn hình thỏ thường được kết hợp với tiêm vào vùng giữa hai lông mày để ngăn ngừa sự co cơ mũi thêm. 26"
+          },
+          {
+            "type": "image",
+            "file": "img_013.jpg",
+            "width": 997,
+            "height": 579,
+            "figureCode": "Hình tr.44",
+            "caption": "HÌNH 2.8 Tiêm thuốc làm mờ nếp nhăn mũi hoặc “nếp nhăn thỏ”. Một phụ nữ khi cử động (A) và khi nghỉ ngơi (B).",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các chữ số chỉ số lượng đơn vị onabotA được tiêm, vị trí tiêm nằm ở phía trong rãnh mũi mặt để giảm thiểu sự khuếch tán vào cơ nâng môi trên và tình trạng sa môi không mong muốn."
+          },
+          {
+            "type": "paragraph",
+            "text": "ptosis."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sụp đầu mũi: Sự sụp xuống của đầu mũi là hiện tượng phổ biến khi tuổi tác tăng lên và có thể dẫn đến tình trạng lộ rõ hơn phần trụ mũi. Việc sử dụng quá mức hoặc co thắt lặp đi lặp lại cơ hạ vách mũi có thể làm trầm trọng thêm tình trạng sụp đầu mũi. Cơ này bắt nguồn từ xương hàm trên, chạy dọc theo trụ mũi và bám vào phần cánh mũi. 22,26 Các phương pháp điều trị được đề xuất cho tình trạng sụp đầu mũi bao gồm tiêm axit hyaluronic, phẫu thuật cắt bỏ cơ hạ vách mũi hoặc tiêm độc tố 35 botulinum vào cơ hạ vách mũi. Tiêm độc tố botulinum vào gốc trụ Tiêm 2 đến 3 đơn vị mũi thường đủ để đạt được sự nâng nhẹ, tạm thời nhưng đáng kể ở đầu mũi. 22,35 Việc tiêm vào vùng nhạy cảm này có thể gây đau và do đó có thể cần chườm đá hoặc thuốc gây tê. Đường quanh miệng Các nếp nhăn dọc quanh miệng, còn được gọi là \"nếp nhăn của người hút thuốc\" hoặc \"nếp nhăn mã vạch\", thường rõ rệt hơn ở môi trên. Mặc dù có một số yếu tố di truyền và môi trường góp phần vào sự phát triển của các nếp nhăn quanh miệng, nhưng thủ phạm chính là cơ vòng môi hoạt động quá mức. Cơ vòng môi có hình elip bao quanh lỗ miệng với các điểm bám bên ở trung tâm xương hàm và các điểm bám phía trước ở ranh giới môi khô-ướt. Cơ này rất quan trọng đối với việc nói và hỗ trợ nhiều hành động cần mím môi. 22,26 Vì lý do này, cần tránh điều trị quá mức bằng độc tố botulinum. Liều lượng và kỹ thuật tiêm có thể khác nhau, mặc dù thông thường một lượng nhỏ 1 đơn vị được tiêm nông dọc theo viền môi bằng 2 đến 4 điểm tiêm mỗi môi (Hình)."
           }
         ]
       },
       {
         "id": "u1_s3",
         "code": "1.3",
-        "title": "Bảng Đồng thuận & Giáo dục Bệnh nhân Sau Thủ thuật",
+        "title": "Tiếp cận Bệnh nhân Thẩm mỹ & Tiêu chuẩn Nhiếp ảnh Y khoa (Phần 3)",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Minh bạch hóa lợi ích, giới hạn và tác dụng phụ"
+            "type": "paragraph",
+            "text": "2.9). 22Việc tránh tiêm vào đường giữa môi trên có thể giúp ngăn ngừa tình trạng môi trên bị phẳng, một vẻ ngoài không đẹp mắt đối với hầu hết bệnh nhân. Cũng cần thận trọng ở vùng khóe miệng để giảm thiểu tình trạng môi chảy xệ hoặc trong trường hợp nặng là chảy nước dãi. 22,26Bệnh nhân nên được thông báo rằng tiêm quanh môi có thể gây đau hơn và có thể cần khoảng thời gian điều trị dài hơn so với vùng mặt trên. Ngoài ra, những người có sự kết hợp giữa nếp nhăn sâu và nông có thể không đạt được hiệu quả chỉnh sửa đáng kể chỉ với độc tố thần kinh và có thể cần các phương pháp điều trị bổ sung như chất làm đầy mô mềm hoặc các thủ thuật tái tạo bề mặt. 22"
+          },
+          {
+            "type": "image",
+            "file": "img_014.jpg",
+            "width": 997,
+            "height": 349,
+            "figureCode": "Hình tr.45",
+            "caption": "HÌNH 2.9 Tiêm để xóa nếp nhăn quanh miệng. Một phụ nữ đang chu môi (A) và ở trạng thái nghỉ ngơi (B). Các tác giả đã tiêm tổng cộng 5 đơn vị onabotA vào môi trên ngay phía trên đường viền môi.",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân cần được giải thích rõ thời gian phát huy tác dụng (ví dụ 3–14 ngày với độc tố botulinum), số buổi điều trị cần thiết và các tác dụng phụ dự kiến như bầm tím hay sưng nề nhẹ trước khi ký cam kết."
+            "text": "Lưu ý rằng kiểu tiêm và liều lượng dựa trên hoạt động cơ của từng cá nhân."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nụ cười hở lợi Nụ cười hở lợi được định nghĩa là tình trạng lộ quá nhiều lợi (>3 mm) khi cười. 36Một số cơ góp phần nâng môi bao gồm cơ nâng môi trên và cánh mũi (LLSAN), cơ nâng môi trên và cơ gò má lớn. 26Sự hoạt động quá mức của các cơ này dẫn đến nụ cười hở lợi, có thể gây khó chịu về mặt thẩm mỹ cho bệnh nhân. Các phương pháp điều trị thường tập trung vào việc vô hiệu hóa cơ LLSAN, có thể đạt được bằng cách tiêm 1 đến 2 đơn vị thuốc vào vị trí sâu hơn ở mỗi bên nếp gấp mũi má, cách khoảng 1 cm về phía bên và 22 thấp hơn cánh mũi. Mazzuco và cộng sự đã phân loại nụ cười hở lợi thành bốn kiểu khác nhau, mỗi kiểu cuối cùng sẽ quyết định những cơ nào cần tiêm độc tố botulinum. Bệnh nhân được phát hiện có nụ cười hở lợi phía trước, phía sau, hỗn hợp hoặc không đối xứng. Những người có nụ cười hở lợi phía trước được tiêm từ 2,5 đến 5 đơn vị abobotA ở mỗi bên nếp gấp mũi má bằng cách sử dụng điểm tiêm đã đề cập trước đó vào cơ LLSAN. Nụ cười hở lợi phía sau được điều trị bằng hai điểm tiêm mỗi bên vào cơ gò má: 2,5 đơn vị abobotA mỗi vị trí được tiêm vào nếp gấp mũi má bên và khoảng 2 cm về phía bên và phía trên ở má gò má ngang mức bình tai. Nụ cười hở lợi hỗn hợp được điều trị bằng bốn điểm tiêm tương tự như bệnh nhân phía sau nhưng giảm liều 50%. Nụ cười không đối xứng cũng được điều trị tương tự với 2,5 đơn vị abobotA vào hai điểm tiêm ở bên mạnh hơn nhưng chỉ một điểm tiêm ở nếp gấp mũi má bên ở phía đối diện."
+          },
+          {
+            "type": "paragraph",
+            "text": "mặt. 36Bất kể kỹ thuật hay loại độc tố thần kinh nào được ưa chuộng, nên sử dụng liều thấp hơn ở vùng quanh miệng. 22 Nếp nhăn trán “Nếp nhăn khóe miệng” hay nếp nhăn cau mày là hiện tượng nếp gấp cằm-môi nổi bật do cơ hạ khóe miệng (DAO) hoạt động quá mức. Cơ DAO là một cơ hình quạt sâu, bắt nguồn từ xương hàm dưới ngay phía ngoài khóe miệng và bám vào phần trên của xương trụ môi. Cơ này có chức năng hạ thấp khóe miệng, do đó, điều trị bằng độc tố botulinum dẫn đến sự nâng lên không bị cản trở. Tiêm từ 2 đến 7 đơn vị mỗi bên vào cơ DAO ngay phía trên… 22,26 cơ gò má. góc của xương hàm dưới, cách khóe miệng khoảng 1 cm về phía ngoài (Hình 2.10). 22Việc yêu cầu bệnh nhân để lộ răng dưới hoặc cau mày sẽ giúp dễ dàng quan sát cơ DAO và giảm thiểu việc tiêm không mong muốn vào cơ hạ môi dưới (DLI) ở phía trong hơn. 25,26Theo thời gian, bệnh nhân thường được nhận thấy có biểu cảm khi nghỉ ngơi mềm mại hơn; tuy nhiên, tương tự như các nếp nhăn quanh miệng, kết quả tốt nhất đạt được khi sử dụng kết hợp nhiều phương pháp điều trị. 22"
+          },
+          {
+            "type": "image",
+            "file": "img_015.jpg",
+            "width": 997,
+            "height": 408,
+            "figureCode": "Hình tr.46",
+            "caption": "HÌNH 2.10 Tiêm chất làm đầy nếp nhăn trán hoặc “nếp nhăn khóe miệng”. Một phụ nữ đang cau mày (A) và ở trạng thái nghỉ ngơi (B).",
+            "chapter": "1",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các tác giả đã tiêm 4 đơn vị onabotA vào mỗi cơ ức chế góc oris (DAO). Việc tiêm nhiều hơn về phía bên sẽ giúp tránh tác dụng lên cơ ức chế môi dưới ở phía trong hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tăng sinh cơ hàm (Masseter Hypertrophy) : Độ rộng của vùng mặt dưới được xác định bởi kích thước xương hàm dưới, độ dày của cơ hàm và thể tích mô dưới da phía trên. 37Sự rộng ra của vùng mặt dưới thường liên quan đến vẻ ngoài nam tính hơn và kém trẻ trung hơn. Phụ nữ, đặc biệt là phụ nữ gốc Á, thường cảm thấy khó chịu về mặt thẩm mỹ bởi đường nét khuôn mặt tròn trịa và có nhiều khả năng tìm kiếm phương pháp điều trị. 30Tiêm độc tố botulinum vào cơ hàm bị tăng sinh được coi là một lựa chọn điều trị an toàn, không xâm lấn và dễ dàng thực hiện với tỷ lệ hài lòng của bệnh nhân cực kỳ cao. 37 Cơ cắn là những cơ nhai lớn hơn, có hình dạng thoi, bắt nguồn từ sâu bên trong cơ thể."
+          },
+          {
+            "type": "paragraph",
+            "text": "góc hàm dưới và bám vào phía trên xương gò má. 26 Việc xác định cơ có thể được thực hiện chính xác hơn khi bệnh nhân được yêu cầu nghiến răng. Các mũi tiêm nên được đặt ở phía ngoài cơ duỗi ngón tay (DAO) và phía dưới cơ cười (risorius), có thể được xác định một cách tùy ý bằng một đường kéo dài từ dái tai đến khóe miệng. 30 Liều khởi đầu điển hình từ 20 đến 30 đơn vị mỗi bên được tiêm vào 3 đến 6 điểm trong cơ cắn tùy thuộc vào thể tích cơ. Cả thành phần sâu và nông đều cần được điều trị. 38 Điều trị lặp lại bằng độc tố thần kinh có thể dẫn đến teo cơ ngay cả sau khi trương lực cơ trở lại, được thể hiện rõ qua các phép đo siêu âm. 37 Các tác dụng phụ không thường gặp cần theo dõi bao gồm hình thành khối máu tụ, đau đầu, yếu khi nhai, phồng cơ nghịch lý, cười không đối xứng, khô miệng và má hai bên hóp lại. 38 Nếp gấp cằm Nếp nhăn ngang ở chỗ nối giữa môi dưới và cằm được gọi là nếp nhăn cằm. Các rãnh cằm sâu hơn có thể là do cơ cằm hoạt động quá mức, giúp nâng và lật môi dưới. Hai cơ cằm bắt nguồn từ đường giữa xương hàm dưới và tạo thành một hình tam giác chữ V xen kẽ với các cơ vòng môi và cơ gấp môi dưới. 26Việc làm mềm nếp nhăn này có thể đạt được bằng cách tiêm độc tố botulinum và thường được kết hợp với việc tăng thể tích mô mềm. 22Thông thường, 3 đến 5 đơn vị độc tố botulinum được tiêm vào phần dưới của cơ cằm trên phần xương nhô ra của cằm. 22Cần thận trọng gần chính nếp nhăn cằm vì cơ vòng môi hoặc cơ gấp môi dưới bị suy yếu có thể dẫn đến miệng không khép kín. 22,25 Cằm lúm đồng tiền Tương tự như sự hình thành nếp nhăn cằm, hoạt động quá mức của cơ cằm cũng có thể dẫn đến vẻ ngoài lúm đồng tiền hoặc \"da cam\" ở cằm, có thể rõ hơn khi nói chuyện. 22,26Tiêm độc tố botulinum có thể rất hiệu quả trong việc làm mềm kết cấu da sần sùi và có thể được sử dụng kết hợp với chất làm đầy mô mềm. 22Giống điều trị nếp nhăn cằm, độc tố botulinum nên được tiêm ở phía dưới và phía trong trên phần xương nhô ra của cằm để giảm thiểu sự khuếch tán vào cơ vòng môi hoặc DLI xung quanh. 22,25Tổng liều từ 5 đến 10 đơn vị được tiêm vào một hoặc hai điểm trong cơ cằm và được xoa bóp vào đúng vị trí. 22 Các phương pháp điều trị lão hóa vùng cổ đang không ngừng phát triển. như các phương pháp Một số phương pháp điều trị ít xâm lấn hơn đã được xác định với hy vọng trì hoãn nhu cầu thực hiện các kỹ thuật phẫu thuật tốn kém hơn như nâng cơ mặt. Tuy nhiên, lựa chọn điều trị phù hợp nhất phụ thuộc vào đặc điểm lão hóa nổi bật, từ lão hóa da do ánh nắng mặt trời đến tình trạng da chảy xệ và các dải cơ. 28Tiêm độc tố botulinum có thể hữu ích để chống lại tình trạng dải cơ platysma, làm sắc nét đường viền hàm và làm mềm các nếp nhăn ngang ở cổ. 22Những đặc điểm này thường xuất hiện trong trường hợp hoạt động quá mức của cơ platysma, khiến nó có thể được điều trị bằng độc tố thần kinh. Cơ platysma là một cơ mỏng trải rộng theo hình quạt trên vùng cổ và vùng ngực. Phía dưới, nó bắt nguồn từ lớp cân nông của ngực trên, phía trên bám vào xương hàm dưới và xen kẽ với nhiều cơ ở vùng mặt dưới."
+          },
+          {
+            "type": "paragraph",
+            "text": "bao gồm cả hệ thống cơ màng ngoài da (SMAS). 26Bên dưới cơ platysma là một số cấu trúc giải phẫu quan trọng bao gồm các cơ nuốt, thanh quản và cơ gập cổ. 22,26Điều trị ở khu vực này nhìn chung được coi là an toàn, nhưng điều quan trọng là phải nhận thức được nguy cơ khuếch tán độc tố botulinum, có thể dẫn đến yếu cơ cổ và khó nuốt. 4,5,22Hầu hết các tác giả khuyến cáo liều lượng không vượt quá 75 đến 100 đơn vị onabotA vào vùng cổ; tuy nhiên, vẫn có các báo cáo trường hợp về các tác dụng phụ được ghi nhận ngay cả ở liều thấp hơn. 22,39 Những người làm các nghề nghiệp đòi hỏi cơ cổ khỏe như nhạc sĩ hoặc vận động viên và những bệnh nhân đã có sẵn các vấn đề về hô hấp hoặc nuốt sẽ không phải là ứng cử viên tốt cho thủ thuật này. 22 Nếu các dải cơ platysma là trọng tâm điều trị chính, thì liều khởi đầu điển hình là 30 đến 60 đơn vị chia đều cho nhiều điểm tiêm. 25Dải cơ platysma được đánh giá tốt nhất khi bệnh nhân được yêu cầu nhăn mặt. Nhiều bệnh nhân sẽ có hai dải lớn rõ rệt gần đường giữa cổ, trong khi những người khác có nhiều dải nhỏ hơn ở hai bên. Các dải lớn dễ điều trị hơn bằng cách nắm lấy dải giữa ngón tay cái và ngón trỏ. Trong khi nâng dải ra khỏi các cấu trúc sâu hơn, tiêm từ 2 đến 5 đơn vị vào nông dải. Thông thường, ba điểm tiêm được sử dụng cho mỗi dải cách nhau 1 đến 2 cm, nhưng việc đánh giá từng bệnh nhân cụ thể là rất quan trọng. 22 Đối với điều trị các nếp nhăn ngang nông ở vùng cổ, một phương pháp hơi khác được khuyến nghị. Tiêm trong da một lượng nhỏ từ 1 đến 2 đơn vị ở vị trí cách da khoảng 1 cm. 22 Tiêm botulinum theo từng khoảng cách dọc theo các đường ngang trên cổ, sau Việc tiêm chích nên được duy trì đó xoa bóp nhẹ nhàng. Tiêm nông để giảm thiểu sự lan tỏa đến các cấu trúc giải phẫu sâu hơn. Liều lượng tổng cộng từ 15 đến 20 đơn vị thường được sử dụng cho mỗi lần điều trị. Có thể điều trị các dải cơ platysma trong cùng một buổi; tuy nhiên, cần hết sức thận trọng khi sử dụng liều cao hơn. Nhìn chung, các nếp nhăn ngang không cải thiện nhiều như các dải cơ platysma khi tiêm botulinum. Cuối cùng, một kỹ thuật tiêm độc tố botulinum mới hơn đã được mô tả để làm sắc nét thêm đường viền hàm. Phương pháp nâng cơ Nefertiti được đặt tên theo nữ hoàng Ai Cập, Nefertiti, người được miêu tả là có đường viền hàm dưới hoàn hảo. 40Phương pháp điều trị tập trung vào các điểm bám của cơ platysma dọc theo và bên dưới xương hàm dưới. Bằng cách làm suy yếu các sợi cơ platysma phía sau trên, các cơ nâng của vùng mặt dưới sẽ không bị cản trở, giúp làm săn chắc và nâng đỡ. 30,40Để thực hiện phương pháp nâng cơ Nefertiti, các mũi tiêm từ 2 đến 3 đơn vị được đặt dọc theo xương hàm dưới và vào phần trên của các dải cơ platysma phía sau. Trong một nghiên cứu, bảy vị trí tiêm được chọn cho mỗi bên, với hai vị trí được đặt vào một dải và năm vị trí dọc theo xương hàm dưới, bắt đầu ngay phía sau nếp gấp cằm-môi và kết thúc ở góc hàm dưới. Tổng liều lượng từ 15 đến 20 đơn vị được sử 40 dụng cho mỗi bên với chỉ một số tác dụng phụ nhỏ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều trị chứng tăng tiết mồ hôi Chứng tăng tiết mồ hôi (HH) ảnh hưởng đến khoảng 5% dân số. 41Chứng tăng tiết mồ hôi khu trú nguyên phát có thể ảnh hưởng đến nhiều vị trí khác nhau trên cơ thể bao gồm nách, lòng bàn tay, lòng bàn chân, vùng dưới vú, háng, da đầu và mặt. 41,42Giảm tiết mồ hôi và cải thiện chất lượng cuộc sống có thể đạt được bằng cách tiêm độc tố botulinum. 41OnabotA được FDA chấp thuận để điều trị chứng tăng tiết mồ hôi vùng nách, nhưng tất cả các sản phẩm BoNT-A cùng với BoNT-B đều có thể giảm tiết mồ hôi. 4,5Như đã thảo luận trước đó, sự giải phóng acetylcholine tiền synap bị chặn bởi BoNT-A và BoNT-B. Điều này xảy ra khô"
           }
         ]
       }
@@ -78,92 +459,413 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "2",
-    "order": 2,
     "label": "Chương 2",
-    "shortLabel": "Ch.2",
     "title": "Độc tố Botulinum: Dược lý, Kỹ thuật Tiêm & Tăng tiết Mồ hôi",
-    "meta": "Ch.2 · Chuẩn bị ống tiêm không khoảng chết, tiêm gian mày, bunny lines, mặt dưới và nách–tay",
     "sections": [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Dược lý, Pha loãng & Tối ưu Dụng cụ Tiêm",
+        "title": "Độc tố Botulinum: Dược lý, Kỹ thuật Tiêm & Tăng tiết Mồ hôi",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Giảm thiểu hao hụt thuốc bằng ống tiêm không khoảng chết"
-          },
-          {
             "type": "paragraph",
-            "text": "Độc tố botulinum type A ức chế giải phóng acetylcholine tại khớp thần kinh cơ; trong thực hành phòng khám, việc chọn ống tiêm Luer-Slip không khoảng trống chết hoặc ống tiêm insulin giúp rút thuốc chính xác và giảm lãng phí."
+            "text": "43 Không chỉ ở khớp thần kinh cơ mà còn ở khớp thần kinh-tuyến ngoại tiết. Mấu chốt trong việc điều trị chứng tăng tiết mồ hôi ở bất kỳ vùng cơ thể nào là xác định vùng bị ảnh hưởng và tiêm độc tố botulinum vào tuyến mồ hôi ngoại tiết, thường nằm ở lớp hạ bì. 42 Vùng tiếp giáp dưới da. Các mũi tiêm được đặt cách nhau khoảng 1 đến 1,5 cm, cho phép... Sự khuếch tán của thuốc. 42,43Ống tiêm Luer-lock và kim cỡ 30 đến 31 thường được sử dụng. Thử nghiệm iốt tinh bột là một phương pháp đo màu đơn giản để xác định vùng đổ mồ hôi (Hình 2.11). 41,42Cường độ màu không tương quan với mức độ nghiêm trọng. Nên chụp ảnh lại để tham khảo trong tương lai."
           },
           {
             "type": "image",
-            "file": "img_005.jpg",
-            "figureCode": "Hình 2.1",
-            "caption": "Thao tác rút thuốc đúng kỹ thuật giúp giảm thiểu hao hụt sản phẩm đã pha loãng trong lọ.",
-            "source": ""
+            "file": "img_016.jpg",
+            "width": 997,
+            "height": 1150,
+            "figureCode": "Hình tr.50",
+            "caption": "HÌNH 2.11 Hướng dẫn từng bước thực hiện xét nghiệm iốt tinh bột. Quy trình tương tự có thể được sử dụng trong bất kỳ vùng điều trị nào. Hình minh họa của Albert Ganss cho Hiệp hội Tăng tiết mồ hôi",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           },
           {
-            "type": "bullet",
-            "level": 1,
-            "text": "Dùng kim 30G–32G siêu mảnh giúp giảm đau khi đâm da và thay kim định kỳ mỗi 4–6 mũi tiêm để tránh tù đầu kim."
+            "type": "paragraph",
+            "text": "Quốc tế (www.SweatHelp.org). Được sử dụng với sự cho phép."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đối với chứng HH ở nách, liều dùng được FDA phê duyệt là 100 đơn vị onabotA, trong đó 50 đơn vị được tiêm vào mỗi nách (Bảng 2.4). 4,5Khuyến cáo pha loãng với 4 mL dung dịch muối sinh lý cho mỗi 100 đơn vị, và các tác giả sử dụng dung dịch muối sinh lý có chất bảo quản. 4,5 Các mũi tiêm nên cách nhau khoảng 1,5 cm: số lượng mũi tiêm sẽ thay đổi tùy thuộc vào kích thước của nách và vùng được xác định bằng xét nghiệm iốt tinh bột. 41,42 Nếu xét nghiệm iốt tinh bột âm tính hoặc không được thực hiện, vùng có lông thường được điều trị. Kết quả thường kéo dài khoảng 6 tháng với một số sự gia Thời gian hiệu quả khi tiêm nhắc lại. 44 Nếu thời gian ngắn hơn đáng kể, các tác giả Sẽ tăng liều lên 100 đơn vị mỗi bên nách, tổng cộng là 200 đơn vị. Bảng 2.4 Các vùng da bị tăng tiết mồ hôi được điều trị bằng độc tố Botulinum. Khu vực của Sự đối đãi OnabotulinumtoxinA Liều dùng mỗi bên (đơn vị) Độc tố AbobotulinumA Liều dùng mỗi bên (đơn vị) Nách 150 50 một Không thường xuyên cần thiết Cây cọ 100-150 300-450 Đá Rung động Phong bế thần kinh Kiểm soát cơn đau - Những cân nhắc đặc biệt Không cần cạo râu Tiêm mỗi 1 cm yếu cơ ngón tay cái Đá Tiêm mỗi 1 cm Rung động Độ sâu thay đổi tùy theo tầng địa chất. Phong bế thần kinh độ dày sừng Trán/thái dương - Tổng cộng 100 Tổng cộng 300 Không có Sụp mí mắt Trán không đối xứng sự chuyển động Trán/thái dương Tổng cộng 200 Tổng cộng 600 + kiểu hình ophiasis Không có Tiêm vào vùng rộng 4-6 cm trong bệnh ophiasis. mẫu Da đầu toàn cầu Tổng cộng 300 Tổng cộng 900 Không có Tiêm mỗi 2 cm Khuôn mặt như mũi, tại chỗ gây mê nếu môi trên, má 100-150 250-400 Dưới vú Không có Tiêm vào phía trên và phía dưới nếp gấp 100 250-300 Bẹn tại chỗ Tiêm cách nếp gấp 4-6 cm về phía bên và cách nếp gấp 2-3 cm về phía trong. Mông Biến Biến tại chỗ Tránh vùng quanh trực tràng FDA, Cục Quản lý Thực phẩm và Dược phẩm; HH, chứng tăng tiết mồ hôi; onabotA, onabotulinumtoxinA."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chỉ định duy nhất được FDA chấp thuận cho điều trị HH là tiêm onabotA vào vùng nách với liều 50 đơn vị mỗi bên."
+          },
+          {
+            "type": "paragraph",
+            "text": "U nang lông không ở vùng nách có thể được điều trị ngoài chỉ định bằng bất kỳ sản phẩm BoNT-A nào, mặc dù Các tác giả có nhiều kinh nghiệm nhất trong việc sử dụng OnabotA. Lòng bàn tay và lòng bàn chân sẽ đổ mồ hôi toàn thân. bề mặt lòng bàn tay; do đó, xét nghiệm iốt tinh bột trước khi tiêm không phù hợp. Tuy nhiên, nó có thể hữu ích. Nếu bệnh nhân không cải thiện đáng kể sau khi tiêm, cần xác định các vùng nào bị ảnh hưởng. Vẫn còn đổ mồ hôi và sẽ được lợi ích từ việc điều trị lại cục bộ. Kiểm soát cơn đau là điều then chốt. 41-43 Phong bế thần kinh Có thể thực hiện trước khi tiêm, nhưng các tác giả thường sử dụng đá và áp lực (Hình). 2.12). 45 Liều dùng dao động từ 100 đến 200 đơn vị mỗi lòng bàn tay hoặc lòng bàn chân tùy thuộc vào kích thước (Bảng 2.12). 41,43 2.4). Để đạt kết quả tốt nhất, cần tiêm thuốc cách nhau 1 cm. 41,43 Vùng mô cái cần được tiêm rất nông để giúp giảm ảnh hưởng của cơ và nguy cơ ngón tay cái bị tổn thương. yếu cơ. 43Các biến chứng bao gồm đau, bầm tím và yếu cơ, đặc biệt là ở ngón tay cái bị đau có thể kéo dài từ vài tuần đến vài tháng. 41,43 Đế giày 150-200 450-600 Biến Biến 1-2 cm 2-6 cm cần thiết Cơ mặt bên dưới và điểm yếu tiềm tàng"
+          },
+          {
+            "type": "image",
+            "file": "img_017.jpg",
+            "width": 997,
+            "height": 669,
+            "figureCode": "Hình tr.52",
+            "caption": "HÌNH 2.12 Sử dụng đá lạnh để kiểm soát cơn đau trong quá trình tiêm độc tố botulinum điều trị chứng tăng tiết mồ hôi lòng bàn tay.",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đá được nén chặt và đẩy đi trước mỗi lần tiêm."
+          },
+          {
+            "type": "paragraph",
+            "text": "42 Tăng tiết mồ hôi vùng mặt cũng là một vấn đề thường được điều trị bằng độc tố botulinum. Việc giúp bệnh nhân xác định vị trí bắt đầu đổ mồ hôi rất hữu ích vì mồ hôi cuối cùng sẽ lan ra khắp da đầu và mặt. Các kiểu đổ mồ hôi phổ biến nhất mà các tác giả quan sát được là ở trán (thường bao gồm vùng trán và thái dương), kiểu ophiasis (thường bao gồm vùng trán), hoặc đổ mồ hôi toàn thân. Liều lượng thay đổi tùy theo vị trí (Bảng 2.4). Khi điều trị vùng trán, tiêm nông sẽ giúp giảm ảnh hưởng của cơ. Tuy nhiên, giảm hoặc chuyển động cơ trán không đối xứng vẫn có thể xảy ra, dẫn đến sụp mí mắt. 42Chứng đổ mồ hôi do vị giác hoặc hội chứng Frey đáp ứng rất tốt với liệu pháp độc tố botulinum. 42,46Một xét nghiệm iốt tinh bột được thực hiện để giúp xác định vùng bị ảnh hưởng và tính toán số lượng đơn vị cần thiết. Toàn bộ vùng má nên được bôi iốt và phủ bột tinh bột trước khi cho bệnh nhân ăn thức ăn dễ gây đổ mồ hôi. 42Vùng đổ mồ hôi có thể dao động từ vài centimet đến >50 cm2. Các tác giả sử dụng khoảng 2,5 đơn vị onabotA hoặc chất tương đương, tiêm nông mỗi 1 đến 2 cm để tránh ảnh hưởng đến các cơ mặt bên dưới. Thời gian hiệu . quả có thể kéo dài từ 6 tháng đến 3 năm. 42 Đối với các vùng cơ thể khác như háng, dưới vú, lưng dưới và mông, xét nghiệm iốt tinh bột rất hữu ích để xác định vị trí tiêm và số lượng đơn vị có thể cần thiết (Bảng 2.4). 42Các tác giả sử dụng trung bình 2,5 đơn vị cho mỗi 1,5 cm. Nếu xét nghiệm iốt tinh bột âm tính, chúng tôi sẽ sử dụng khoảng 200 đơn vị onabotA hoặc chất tương đương cho vùng háng hai bên. Việc tiêm được thực hiện cách nếp gấp bẹn 4 đến 6 cm về phía ngoài và 2 đến 3 cm về phía trong. 42Tương tự, vùng da phía trên và phía dưới nếp gấp vú cũng được điều trị, và liều lượng thay đổi tùy thuộc vào kết quả xét nghiệm iốt tinh bột, nhưng thông thường là 200 đến 300 đơn vị onabot hoặc một liều khác."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lượng tương đương được chia đều giữa bên phải và bên trái. 42Tình trạng đổ mồ hôi mông có thể thay đổi nhiều nhất trong thực tiễn của chúng tôi và thường liên quan đến khe giữa hai mông. Xét nghiệm iốt tinh bột đặc biệt hữu ích và sẽ cần một người trợ giúp giữ hai mông tách ra trong quá trình bôi và làm khô iốt. Suy chức năng trực tràng và rò rỉ phân có thể xảy ra nếu tiêm quá gần cơ trực tràng. 42 Cải thiện làn da : Hộp công cụ thẩm mỹ ngày càng mở rộng với vô số sản phẩm, thiết bị và phương pháp điều trị để lựa chọn. Mặc dù các chất điều biến thần kinh là một công cụ điều trị cực kỳ phổ biến, nhưng chúng không giải quyết được tất cả các khía cạnh của lão hóa da mặt. 28 Chất làm đầy mô mềm và nhiều liệu pháp laser hoặc ánh sáng đã được sử dụng kết hợp với các chất điều biến thần kinh để giải quyết tốt hơn tình trạng mất thể tích và các bất thường về kết cấu da. 30 Sự kết hợp các phương pháp điều trị có thể mang lại những cải thiện hiệp đồng và lâu dài hơn mà có thể không đạt được với liệu pháp đơn lẻ. 22 Điều này đặc biệt đúng đối với các nếp nhăn tĩnh, tình trạng da chảy xệ và làn da kém sắc. Việc tối ưu hóa làn da nhằm mục đích giảm hoạt động của tuyến mồ hôi và tuyến bã nhờn, thu nhỏ lỗ chân lông và cải thiện kết cấu da. Một số nghiên cứu đã chứng minh việc sử dụng độc tố thần kinh pha loãng với kỹ thuật tiêm vi giọt trong da để đạt được hiệu quả mong muốn. Tiêm vào lớp trong da, nơi các sợi cơ 47-49 Cải thiện sắc tố da. Tiêm vào lớp dưới da, cho phép làm suy yếu các sợi cơ bề mặt mà không gây tê liệt hoàn toàn, tạo hiệu ứng săn chắc da nhẹ nhàng. Teo tuyến bã nhờn và tuyến mồ hôi cũng được quan sát thấy khi tiêm trong da, giúp da mịn màng và sạch sẽ hơn. 47 kết cấu. Microtox là thuật ngữ được đặt ra cho kỹ thuật tiêm độc tố thần kinh dạng giọt siêu nhỏ. Trong một nghiên cứu, độc tố được điều chế bằng cách sử dụng 20 đơn vị onabotA (0,5 ml với 2,5 ml trên mỗi lọ 100 đơn vị) và một lượng lidocaine tương đương với epinephrine (0,5 ml). Mỗi ống tiêm 1 ml được ước tính có thể tiêm từ 100 đến 120 mũi riêng biệt, với 2 đến 3 ống tiêm được sử dụng cho mỗi buổi điều trị. Các mũi tiêm được đặt rất nông ở lớp nội bì và so le nhau với khoảng cách xấp xỉ 1 cm. Bệnh nhân được điều trị trước bằng thuốc gây tê tại chỗ để giảm đau. 47 Phương pháp điều trị đã được thực hiện ở vùng mặt trên, mặt giữa, mặt dưới và cổ, tất cả đều cho kết quả khả quan và tỷ lệ hài lòng của bệnh nhân cao. Độc tố thần kinh có thể được sử dụng riêng lẻ cho kỹ thuật vi giọt hoặc kết hợp với axit hyaluronic. 49 Biến chứng: Các chất độc thần kinh đã được chứng minh là các thủ thuật an toàn tại phòng khám với tỷ lệ biến chứng cực thấp. 22,25,30May mắn thay, hầu hết các biến chứng có thể tránh được bằng cách lựa chọn bệnh nhân phù hợp, kỹ thuật tiêm đúng cách và hiểu biết vững chắc về giải phẫu. Nhìn chung, hầu hết các tác dụng phụ được coi là nhẹ và thoáng qua với tỷ lệ mắc liên tục giảm. 30Nhiều mối lo ngại của bệnh nhân liên quan đến hiệu quả điều trị như co cứng cơ dai dẳng, đổ mồ hôi hoặc nếp nhăn và do đó không phải là biến chứng thực sự. 25Tham vấn trước khi thực hiện thủ thuật có thể giúp thiết lập kỳ vọng và tạo cơ hội để xem xét lại các điều dự định và các kết quả không mong muốn. Ảnh chụp trước điều trị ở trạng thái nghỉ ngơi và vận động rất quan trọng để có thể so sánh bất kỳ tác dụng phụ chủ quan nào với tình trạng ban đầu (Hình 2.13). 22,25Ví dụ, nhiều bất đối xứng khuôn mặt đã xuất hiện ở tình trạng ban đầu nhưng chỉ được bệnh nhân nhận thấy sau khi tiêm độc tố thần kinh."
+          },
+          {
+            "type": "image",
+            "file": "img_018.jpg",
+            "width": 997,
+            "height": 387,
+            "figureCode": "Hình tr.54",
+            "caption": "HÌNH 2.13 Ảnh tư vấn của một phụ nữ yêu cầu điều trị các nếp nhăn ngang trên trán. Ảnh chụp ở trạng thái nghỉ ngơi (A) và khi vận động (B). Quan sát thấy sự bất đối xứng rõ rệt về chiều cao lông mày và tình trạng sụp mí mắt khi nghỉ ngơi, cùng với tình trạng d",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc tiêm độc tố botulinum không được thực hiện ở vùng trán để giảm thiểu tình trạng sụp mí mắt thêm nữa. Thay vào đó, các mũi tiêm được thực hiện ở vùng giữa hai lông mày và hai bên lông mày để tối ưu hóa độ cao của lông mày."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các tác dụng phụ thường gặp của chất độc thần kinh bao gồm khó chịu tại chỗ tiêm, đỏ da, bầm tím và đau đầu tạm thời. 22,25,30,31Như đã thảo luận trước đó, một số kỹ thuật có thể được sử dụng trước và trong quá trình thực hiện thủ thuật để giảm thiểu đau và bầm tím. Nếu bị bầm tím, việc sử dụng laser 50 nhuộm xung có thể đẩy nhanh quá trình phục hồi. Mỗi vùng điều trị cũng đi kèm với những rủi ro riêng biệt, nhiều rủi ro trong số đó đã được xem xét trong các phần trước. Tóm lại, các tác dụng phụ không phổ biến của việc tiêm chất độc thần kinh vào vùng mặt trên bao gồm sụp mí mắt, nhìn đôi, sụp lông mày và lông mày không tự nhiên hoặc \"lông mày sần 30,31 sùi\", cười Tiêm chất làm đầy vào vùng giữa mặt và vùng mặt dưới hiếm khi dẫn đến tình trạng sa môi. không đối xứng, khô miệng hoặc miệng không hoạt động bình thường (ví dụ: khó nhai, khó nói, chảy nước dãi, v.v.). 22,30 Điều trị ở vùng cổ đôi khi có thể gây yếu cơ cổ, khó nuốt hoặc khó thở. 22,30 Một lần nữa, liều lượng thích hợp và vị trí tiêm chính xác có thể làm giảm đáng kể nguy cơ xảy ra những biến cố đôi khi nghiêm trọng này. Sụp mí mắt, một biến chứng hiếm gặp, thường do liệt cơ nâng mi trên gây ra bởi sự khuếch tán độc tố qua vách ngăn hốc mắt. Tiêm thuốc ở vị trí ít nhất 1 cm phía trên vành hốc mắt và phía trong đường giữa đồng tử có thể giảm thiểu nguy cơ này. 25,30 Nếu xảy ra sụp mí mắt, theo dõi cẩn thận là một lựa chọn hợp lý. Một số bệnh nhân thích điều trị bằng thuốc nhỏ mắt alpha adrenergic để tạm thời kích thích sự co cơ Müller của mí mắt. 30Thuốc nhỏ mắt theo toa là hiệu quả nhất, bao gồm thuốc nhỏ mắt apraclonidine hoặc phenylephrine. Các lựa chọn không cần kê đơn như Naphcon-A® hoặc Lumify cũng có thể được sử dụng. ® có sẵn, nhưng các tác giả nhận thấy chúng Hiệu quả hơi kém hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cuối cùng, mặc dù cực kỳ hiếm gặp, nhưng đã có báo cáo về các phản ứng quá mẫn dị ứng nghiêm trọng đối với độc tố botulinum và các thành phần không hoạt động của nó. 4,5,8-10,12 Nếu xảy ra phản ứng, bệnh nhân cần được điều trị phù hợp và theo dõi chặt chẽ dưới sự giám sát trực tiếp của bác sĩ. Bạn nên tránh tuyệt đối việc tiêm bất kỳ sản phẩm chứa độc tố botulinum nào trong tương lai. Tuy nhiên, phản ứng dị ứng thực sự rất hiếm gặp và hầu hết các biến chứng đều do dụng cụ tiêm gây ra."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trên đường chân trời, tương lai của các chất điều biến thần kinh rất thú vị và đang phát triển nhanh chóng. Nghiên cứu hiện tại chứng minh nhiều hành vi sinh học thú vị của độc tố botulinum trên các quá trình tế bào khác nhau. 6,7 Cơ chế hoạt động rộng rãi cho thấy nhiều ứng dụng trong tương lai. 51- bao gồm các vai trò trong quá trình hình thành sẹo, sản xuất bã nhờn và sắc tố da do tia cực tím gây ra."
+          },
+          {
+            "type": "paragraph",
+            "text": "53Ngoài ra, một số sản phẩm tiêm độc đáo khác cũng đang trong quá trình phát triển. DaxibotulinumtoxinA, NivobotulinumtoxinA, LetibotulinumtoxinA và BotulinumtoxinE mới nằm trong số những sản phẩm đầy hứa hẹn nhất. 54Khi sự mở rộng toàn cầu của độc tố botulinum trở nên rõ rệt hơn, các công ty dược phẩm sẽ được khuyến khích phát triển các sản phẩm có ưu điểm vượt trội để duy trì khả năng cạnh tranh, điều này cuối cùng dẫn đến các lựa chọn thay thế và bệnh nhân hài lòng hơn. DaxibotulinumtoxinA (Revance Therapeutics) là một loại BoNT-A mới đang trong giai đoạn phát triển lâm sàng, hứa hẹn mang lại hiệu quả kéo dài đến 6 tháng. Hai nghiên cứu đa trung tâm, ngẫu nhiên, mù đôi, đối chứng giả dược, giai đoạn 3 đã được công bố (SAKURA1 và SAKURA2) và một nghiên cứu an toàn dài hạn (SAKURA 3) đã chứng minh hiệu quả và thời gian tác dụng kéo dài hơn của thuốc trong điều trị nếp nhăn vùng trán. Protein tinh khiết 150 kDa này không chứa bất kỳ protein phụ nào và được bào chế với một peptide ổn định độc quyền, cho phép bột đông khô không chứa albumin người và được bảo quản an toàn ở nhiệt độ phòng trước khi pha loãng. Chế phẩm gel bôi ngoài da 55A chứa daxibotulinumtoxinA cũng đã được giới thiệu với kết quả ban đầu khả quan trong điều trị nếp nhăn khóe mắt; tuy nhiên, thử nghiệm giai đoạn 3 cho thấy kết quả không như mong đợi, do đó việc phát triển đã bị ngừng lại. 56,57 NivobotulinumtoxinA, tên thương hiệu Innotox, hiện đang có mặt tại Hàn Quốc và được tiếp thị là BoNT-A dạng tiêm lỏng đầu tiên trên thế giới. Trước đây thuộc sở hữu của Medytox, ® giấy phép sản phẩm gần đây đã được Allergan mua lại. 58Phức hợp protein 900-kDa không chứa albumin hoặc , các nguyên liệu có nguồn gốc từ động vật khác và được đóng gói tiện lợi trong ống tiêm vô trùng đã được bơm sẵn. Các thử nghiệm tại Hoa Kỳ vẫn chưa được công bố nhưng một nghiên cứu pha 3 ngẫu nhiên, mù đôi tại Hàn Quốc so sánh nivobotulinumtoxinA với onabotA cho thấy kết quả tương tự trong điều trị các nếp nhăn vùng trán. 59Tại thời điểm viết bài này, Galderma cũng đang tiến hành các thử nghiệm lâm sàng để điều trị các nếp nhăn vùng trán và khóe mắt bằng công thức độc tố dạng lỏng độc quyền không chứa albumin và các protein có nguồn gốc từ động vật khác. 60Các công thức dạng lỏng mang lại sự tiện lợi, tăng thời hạn sử dụng và giảm thiểu mọi sự không nhất quán hoặc chất gây ô nhiễm trong quá trình pha chế lại. Tuy nhiên, nhược điểm rõ ràng là không thể thay đổi độ pha loãng dựa trên phương pháp điều trị."
+          },
+          {
+            "type": "paragraph",
+            "text": "khu vực hoặc loại kim tiêm ưa thích."
+          },
+          {
+            "type": "paragraph",
+            "text": ", LetibotulinumtoxinA (Hugel), tên thương hiệu Botulax ® là một loại BoNT-A khác hiện có ở Hàn Quốc. Sản phẩm này được phát triển từ một chủng vi khuẩn mới, CBFC26, và được cho là có chất lượng cao hơn do các bước xử lý tinh chế bổ sung không sử dụng enzyme giúp loại bỏ axit nucleic. Các nghiên cứu ở Hoa Kỳ còn thiếu, nhưng các thử nghiệm lâm sàng giai đoạn 3, mù đôi, ngẫu nhiên ở Hàn Quốc đã chứng minh tính không thua kém so với onabotA trong điều trị nếp nhăn vùng trán. 61 Độc tố botulinum E có nhiều điểm tương đồng với BoNT-A; tuy nhiên, vẫn tồn tại những khác biệt nhỏ về dược động học. Tài liệu cho thấy tác dụng khởi phát nhanh hơn, thời gian đạt đỉnh hoạt động nhanh hơn và thời gian tác 6 dụng ngắn hơn so với BoNT-A. đã sản xuất loại độc tố botulinum tái tổ hợp serotype E đầu Ipsen tiên và duy nhất được đưa vào thử nghiệm lâm sàng. Một nghiên cứu nhỏ giai đoạn 1, ngẫu nhiên, có đối chứng giả dược được tiến hành ở Châu Âu đã xác minh tính an toàn và khả năng dung nạp của sản phẩm khi tiêm vào cơ duỗi ngón tay ngắn của nam giới khỏe mạnh. 62. Các thử nghiệm đối với chỉ định thẩm mỹ hiện chưa được tiến hành."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kết luận: Độc tố Botulinum đã cách mạng hóa y học kể từ khi được phê duyệt vào năm 1989. Tiêm các độc tố này hiện được sử dụng hiệu quả như một phương pháp điều trị cho vô số chỉ định y tế và thẩm mỹ. Quan trọng hơn, các chất này an toàn, dễ sử dụng, ít xâm lấn và dung nạp tốt. Tuy nhiên, hiểu biết sâu sắc về giải phẫu khuôn mặt và phương pháp tiếp cận cá nhân hóa là điều cần thiết để đạt được kết quả thẩm mỹ như mong muốn. Khi mong muốn có vẻ ngoài trẻ trung hơn ngày càng tăng, việc sử dụng các chất điều biến thần kinh sẽ vẫn là một phần thiết yếu trong thực tiễn hàng ngày của nhiều chuyên khoa. Các độc tố thần kinh mới đang tiếp tục được phát triển với nhiều ứng dụng thú vị trong tương lai."
           }
         ]
       },
       {
         "id": "u2_s2",
         "code": "2.2",
-        "title": "Kỹ thuật Tiêm Vùng Mặt Trên, Mũi & Quanh Miệng",
+        "title": "Độc tố Botulinum: Dược lý, Kỹ thuật Tiêm & Tăng tiết Mồ hôi (Phần 2)",
         "blocks": [
           {
             "type": "subheading",
-            "text": "Lập bản đồ điểm tiêm động học"
+            "text": "CHƯƠNG 3"
           },
           {
             "type": "paragraph",
-            "text": "Ở vùng gian mày, phác đồ 5 điểm tiêu chuẩn nhắm vào cơ procerus và hai cơ cau mày khi bệnh nhân cau mày tối đa; vùng mũi điều trị nếp nhăn thỏ (bunny lines) bằng tiêm nông hai bên sống mũi tránh lan xuống cơ nâng môi trên."
+            "text": "Tăng thể tích mô mềm Những điểm nổi bật của chương Samantha L. Schneider, MD, Hema Sundaram, MD M. Laurin Council, MD Nâng mô mềm hiện là thủ thuật thẩm mỹ xâm lấn tối thiểu phổ biến thứ hai tại Hoa Kỳ. Có rất nhiều loại chất làm đầy mô mềm được bán trên thị trường, nhưng các sản phẩm được sử dụng phổ biến nhất được làm từ axit hyaluronic. Phẫu thuật nâng mô mềm thường được thực hiện nhất ở vùng mặt; các vị trí giải phẫu khác bao gồm mu bàn tay và bộ phận sinh dục. Các tác dụng phụ thường gặp bao gồm phù nề và bầm tím. Các tác dụng phụ nghiêm trọng bao gồm tắc nghẽn mạch máu, dẫn đến hoại tử mô, mù lòa và di chứng thần kinh trung ương. Hiểu biết vững chắc về giải phẫu và được đào tạo bài bản là điều tối quan trọng để ngăn ngừa biến chứng và tối đa hóa kết quả thẩm mỹ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Y học thẩm mỹ tiếp tục phát triển mạnh mẽ tại Hoa Kỳ và trên toàn thế giới. Bệnh nhân ngày càng quan tâm đến các thủ thuật xâm lấn tối thiểu như nâng mô mềm bằng chất làm đầy, phương pháp này đã được chứng 1 Năm 2011, minh là cải thiện trạng thái tâm lý xã hội của bệnh nhân. Người Mỹ đã chi 10,4 tỷ đô la cho các thủ thuật phẫu thuật và không phẫu thuật tự chọn, <sup>1</sup> trong đó tiêm chất làm đầy mô mềm là thủ thuật xâm lấn tối thiểu phổ biến thứ hai sau độc tố botulinum.<sup> 2</sup> Số ca bác sĩ thực hiện tiêm chất làm đầy mô mềm đã tăng hơn gấp đôi, từ 1,3 triệu ca năm 2007 lên 2,7 triệu ca năm 2017, <sup>3</sup> và số lượng ca điều trị được thực hiện hàng năm đã tăng hơn 300% từ năm 2000 đến năm 2017. <sup>4</sup> Tất cả những số liệu thống kê này đều chứng minh tầm quan trọng của chất làm đầy trong thực hành da liễu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lịch sử: Trong gần một thế kỷ, bệnh nhân đã quan tâm đến việc tăng thể tích mô mềm. Ngay từ đầu thế kỷ 20, các bác sĩ đã cung cấp phương pháp cấy ghép mỡ để tăng thể tích; tuy nhiên, phương pháp này có hạn chế về thời gian hiệu quả và là một thủ thuật xâm lấn hơn so với các chất làm đầy mô mềm mà chúng ta có ngày nay. Những hạn chế này đã thúc đẩy nghiên cứu các lựa chọn khác để tăng thể tích mô, dẫn đến việc sử dụng các sản phẩm silicon dạng lỏng tiêm trong phẫu thuật thẩm mỹ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Những năm 1950. 5Với các sản phẩm silicone dạng lỏng tiêm ban đầu, đã có những vấn đề về độ tinh khiết và sự hình thành u hạt, phản ứng dị vật và sự trồi sản phẩm qua da. 6Do những tác dụng phụ này, Cục Quản lý Thực phẩm và Dược phẩm (FDA) đã cấm bán silicone dạng lỏng tiêm cho mục đích thẩm mỹ vào những năm 1960. 5Những vấn đề này đã thúc đẩy việc tìm kiếm các sản phẩm tiêm khác và cuối cùng là sự ra đời của các sản phẩm collagen vào những năm 1970. 6Thuốc tiêm collagen đầu tiên là collagen bò; tuy nhiên, nó chỉ mang lại kết quả ngắn hạn. Ngoài ra, cần phải thử nghiệm da trước khi sử dụng chất làm đầy collagen bò để xác định những người có nguy cơ bị phản ứng dị ứng. Những lo ngại này đã dẫn đến sự phát triển của các chất làm 6 đầy mô mềm khác, bao gồm một số chất làm đầy hyaluronic, vào những năm 1990 và đầu những năm 2000."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tính chất lưu biến và sinh lý học Để lựa chọn sản phẩm chất làm đầy mô mềm phù hợp với nhu cầu cụ thể của bệnh nhân, điều quan trọng là phải hiểu các tính chất vật lý của sản phẩm. Lưu biến học là nghiên cứu về cách vật liệu phản ứng và biến dạng dưới tác động của ứng suất cơ học, điều này cuối cùng giúp các bác sĩ hiểu được lý do cho hành vi của một số chất làm đầy mô mềm nhất định. 7Điều này bao gồm nhiều chất làm đầy hiện có sẵn cho mục đích thẩm mỹ, đặc biệt là axit hyaluronic (HA) và canxi hydroxylapatite (CaHA). Có bốn thông số chính cần xem xét—G′, Độ nhớt, G* và tanδ, cũng như độ kết dính của sản phẩm. G′ (modulus đàn hồi) là thước đo các đặc tính đàn hồi của sản phẩm, định lượng khả năng phục hồi hình dạng ban đầu của chất làm đầy khi chịu tác động của lực. 7Một cách khác để giải thích G′ là nó thể hiện khả năng chống biến dạng của chất làm đầy sau khi được đưa vào trong da. 8G′ thường liên quan đến lượng liên kết chéo của axit hyaluronic có trong sản phẩm, với càng nhiều liên kết chéo thì giá trị G′ càng cao. 9Các sản phẩm có G′ cao hơn giúp nâng và tạo thể tích, đặc biệt hữu ích cho việc cấy ghép dưới da ở những vùng có hoạt động cơ bắp cao hơn vì chúng hiệu quả hơn trong việc chống biến dạng. 10,11Các sản phẩm có G′ cao hơn có thể có giá trị ở các vùng như nếp gấp mũi má, má trên, sống mũi và cằm, nơi các sản phẩm này tạo độ nhô ra ngoài. 12Chất làm đầy mềm, với G′ thấp hơn, ít có khả năng chống biến dạng hơn và có thể mang lại cảm giác mềm mại hơn ở những vùng da mỏng, dễ vận động như rãnh lệ và môi. 12G″ (modulus nhớt) là thước đo độ nhớt của chất làm đầy. 10Độ nhớt, cũng có thể được đo bằng độ nhớt phức hợp, xác định khả năng lan rộng của sản phẩm trong mô, cũng như khả năng chống chảy (lực ép) trong quá trình tiêm. Sản phẩm có độ nhớt cao hơn sẽ tập trung tại vị trí tiêm, trong khi sản phẩm có độ nhớt thấp hơn có nhiều khả năng lan rộng hơn. 9,10G* (modulus phức hợp) đo độ đàn hồi nhớt của sản phẩm làm đầy. Nó là thước đo lượng năng lượng được lưu trữ so với lượng năng lượng bị tiêu tán. 13Chất làm đầy có G* cao hơn biểu thị chất làm đầy cứng hơn, cần được tiêm sâu hơn. 13Tanδ là tỷ lệ giữa độ nhớt và độ đàn hồi của sản phẩm, mô tả sự cân bằng giữa tính lưu động (liên quan đến độ nhớt) và độ đàn hồi của chất làm đầy. 13Cuối cùng, độ kết dính mô tả khả năng của pha rắn và pha lỏng của gel chất làm đầy để duy trì sự liên kết với nhau. 14,15Đối với chất làm đầy axit hyaluronic, ái lực giữa pha rắn và pha lỏng có thể góp phần vào sự giãn nở mô ba chiều thay vì chỉ là sự nhô ra của mô ra bên ngoài. 12Ghi nhớ những khái niệm này có thể giúp bác sĩ lựa chọn sản phẩm phù hợp nhất cho vị trí tiêm và mục tiêu của bệnh nhân."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chất độn Hiện nay trên thị trường có rất nhiều lựa chọn để tăng thể tích mô mềm, bao gồm: Axit hyaluronic, axit poly-l-lactic (PLLA), CaHA và các chất làm đầy vĩnh viễn bao gồm polymethymethacrylate (PMMA). Bảng 3.1 cung cấp tổng quan toàn diện về các sản phẩm . có sẵn trên thị trường Hoa Kỳ và chỉ định của FDA. 16-19 Bảng 3.1 Các chất độn có sẵn trên thị trường tại Hoa Kỳ Tên thương mại Năm của Công ty FDA Sự chấp thuận Bellafill® (trước đây được biết đến với tên gọi Artefill) Công ty TNHH Y tế Suneva, 2015 (2006) Bố cục Liên kết chéo gây tê 20% PMMA vi cầu, 3,5% collagen bò 0,3% Lidocaine Không áp dụng Belotero Balance® BDDE-liên kết chéo Công ty dược phẩm Merz năm 2011 22,5 mg/mL HA Không có gắn kết HA đa phân tử Juvéderm® Ultra™ Allergan 2006 HA 24 mg/mL Không có BDDE-liên kết chéo Hylacross HA 2006 BDDE-liên kết chéo Allergan HA 24 mg/mL Không có Hylacross HA Juvéderm® Ultra Plus XC™ Juvéderm® Ultra XC™ Juvéderm® Volbella XC™ Allergan 2010 HA 24 mg/mL 0,3% Lidocaine BDDE-liên kết chéo Hylacross HA 2010 0,3% Allergan HA 24 mg/mL Lidocaine BDDE-liên kết chéo Hylacross HA Allergan 2016 15 mg/mL HA 0,3% Lidocaine BDDE-liên kết chéo Vycross HA Juvéderm® Vollure 2017 0,3% BDDE-liên kết chéo Allergan 17,5 mg/mL HA Juvéderm® Ultra Plus™ XC™ Lidocaine Vycross HA 2013 0,3% Allergan HA 20 mg/mL Lidocaine Radiesse®Radiesse® (+) Merz Dược phẩmMerz Dược phẩm 2006 (Sự chấp thuận vào năm 2015 cho (bàn tay) 2015 Canxi hydroxylapatite Canxi hydroxylapatite Không có 0,3% lidocaine Không áp dụng BDDE-liên kết chéo HA 20 mg/mL Không có NASHA Galderma 2012 Restylane-L® Phòng thí nghiệm, LP Juvéderm® Voluma™ XC Galderma Restylane® Phòng thí nghiệm, LP Restylane® Defyne Galderma Phòng thí nghiệm, LP Restylane® Lyft với lidocaine (trước đây) (còn được gọi là Perlane) Galderma Phòng thí nghiệm, LP BDDE-liên kết chéo Vycross HA 2011 (2003) 0,3% HA 20 mg/mL Lidocaine BDDE-liên kết chéo NASHA 2016 HA 20 mg/mL 3mg/mL lidocaine BDDE-liên kết chéo XpresHAn HA 2018 0,3% HA 20 mg/mL Lidocaine BDDE-liên kết chéo NASHA Restylane® Refyne Galderma Phòng thí nghiệm, LP Restylane® Silk Galderma Phòng thí nghiệm, LP Galderma Restylane® Kysse Phòng thí nghiệm, LP RHA2® Teoxane SA/Revance Liệu pháp RHA3® Teoxane SA/Revance Liệu pháp RHA4® Teoxane SA/Revance Liệu pháp 2016 HA 20 mg/mL 3mg/mL lidocaine BDDE-liên kết chéo XpresHAn HA 2014 HA 20 mg/mL 0,3% Lidocaine BDDE-liên kết chéo NASHA 2020 HA 20 mg/mL 3mg/mL lidocaine BDDE-liên kết chéo XpresHAn HA 2017 0,3% 23 mg/g Lidocaine BDDE-liên kết chéo HA kiên cường 2017 0,3% 23 mg/g Lidocaine BDDE-liên kết chéo HA kiên cường 2017 0,3% 23 mg/g Lidocaine BDDE-liên kết chéo HA kiên cường Revanesse VersaRevanesse Versa (+) Prollenium Medical Công nghệ Prollenium Công nghệ y tế 2017 2018 22-28 mg/mL 22-28 mg/mL Không có Lidocaine 0,3% BDDE- liên kết chéo BDDE- liên kết chéo BDDE, 1,4-butanediol diglycidyl ether; HA, axit hyaluronic; NASHA, axit hyaluronic ổn định không có nguồn gốc động vật; NLF, nếp gấp mũi má; PLLA, axit poly-l-lactic."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tất cả đều được FDA Hoa Kỳ phê duyệt cho bệnh nhân trên 21 tuổi. Axit Hyaluronic Các sản phẩm chứa axit hyaluronic (HA) lần đầu tiên được phê duyệt sử dụng tại Hoa Kỳ vào năm 2003. 6Glycosaminoglycans xuất hiện tự nhiên trong cơ thể để tạo cấu trúc nâng đỡ và tăng thể tích. Theo thời gian và do tiếp xúc nhiều hơn với tia cực tím, lượng HA tự nhiên của bệnh nhân sẽ giảm đi. Ngoài ra còn có sự mất mát tất cả các mô cứng và mô mềm, bao gồm cả mỡ, khiến các bác sĩ lâm sàng phải bổ sung bằng chất làm đầy mô mềm vùng mặt. 20A Sự giảm thể tích khuôn mặt của bệnh nhân do mất xương, mỡ và các thành phần dưới da và da khác dẫn đến sự nổi bật của các nếp nhăn và vùng lõm trên khuôn mặt. Chất làm đầy HA tự phục hồi thể tích và có khả năng thúc đẩy tổng hợp collagen và elastin mới. Việc tạo thể tích bằng chất làm đầy HA chủ yếu dựa vào khả năng hút ẩm vốn có của chúng, có thể hấp thụ lượng nước gấp 1000 lần trọng lượng phân tử của chúng, cho phép quá trình hydrat hóa làm tăng thể tích mô. 20Chúng là các polysaccharid được cấu tạo từ các gốc d-glucuronic và N-acetyl-d- glucosamine xen kẽ nhau. 6,7Quá trình lên men của vi khuẩn của monosaccharide axit Và Streptococcus được sử dụng để phát triển hầu hết các chất làm đầy HA. 6Vì chất làm đầy HA không có bất kỳ thành phần protein nào, nên thông thường sẽ có rất ít hoặc không có phản ứng miễn dịch khi chúng được tiêm vào bệnh nhân. 20,21 HA không liên kết chéo có thời gian bán hủy ngắn trong da, khoảng 1 đến 2 ngày. 20Chất làm đầy HA có mức độ liên kết chéo khác nhau để làm chậm quá trình phân hủy của chúng. 20Một số sản phẩm 20 thương mại hiện có sử dụng chất liên kết chéo 1,4-butanediol diglycidyl ether (BDDE). Hiểu rõ các đặc tính của các loại chất làm đầy HA khác nhau cho phép bác sĩ lựa chọn sản phẩm phù hợp nhất cho từng bệnh nhân. Để tạo ra mạng lưới khung đỡ giúp tăng thể tích, nhiều sản phẩm kết hợp HA có trọng lượng phân tử thấp và HA có trọng lượng phân tử cao. Sản phẩm có nồng độ HA cao hơn có độ cứng cao hơn và có thời gian lưu lại trong mô lâu hơn. HA có trọng lượng phân tử cao hơn cho phép nâng đỡ tốt hơn. Các sản phẩm ít liên kết chéo hơn dễ tiêm vào bệnh nhân hơn nhưng có thể bị phân hủy nhanh hơn, mặc dù các phương pháp sản xuất HA mới hơn cho phép giảm sự liên kết chéo."
+          },
+          {
+            "type": "paragraph",
+            "text": "Liên kết trong khi vẫn duy trì độ bền. Như đã thảo luận trước đó, chất làm đầy HA dựa vào khả năng hút nước để tạo ra thể tích tối đa. Do đó, bệnh nhân có thể thấy thể tích tăng lên trong những ngày và tuần sau khi tiêm chất làm đầy. 20Điều này rất quan trọng cần xem xét trong quá trình thực hiện tại phòng khám để tránh tiêm quá nhiều chất làm đầy cho bệnh nhân. Các sản phẩm HA rất đa năng và có thể được sử dụng ở hầu hết các vị trí giải phẫu. Chúng rất dễ uốn nắn, và các bác sĩ lâm sàng đôi khi định hình chất làm đầy ngay sau khi tiêm để tối ưu hóa vẻ ngoài và giảm thiểu các nốt sần. 20Các sản phẩm HA mềm hơn, ít nhớt hơn hữu ích cho môi, rãnh lệ và các nếp nhăn nông, trong khi các sản phẩm HA cứng hơn, nhớt hơn được tiêm vào các vùng mất thể tích sâu như má và thái dương. 7,13Hầu hết các sản phẩm HA đều được FDA phê duyệt để điều chỉnh nếp gấp mũi má. Do sự đa dạng của các sản phẩm, nhiều nhà cung cấp phát triển một phương pháp tiếp cận đa diện, lấy bệnh nhân làm trung tâm, trong đó các sản phẩm khác nhau được sử dụng theo lớp để mang lại kết quả thẩm mỹ tốt nhất. Sử dụng kỹ thuật này, các sản phẩm có G′ cao hơn, nhớt hơn được đặt sâu hơn để đạt được thể tích tối đa, trong khi các nếp nhăn nhỏ được xử lý bằng các sản phẩm có G′ thấp hơn, ít nhớt hơn ở lớp nông hơn. 12HA có tác dụng từ 6 đến 18 tháng, hoặc lâu hơn, tùy thuộc vào sản phẩm và vị trí cấy ghép. Các sản phẩm 6,7,22HA cũng có ưu điểm là có thể đảo ngược tác dụng với liều lượng hyaluronidase khác nhau. 23-26 Poly-l-axit lactic (PLLA) được các nhà hóa học người Pháp phát triển lần đầu tiên vào những năm 1950 và cuối cùng được FDA phê duyệt vào năm 2004. 6,27 Đây là một loại polymer tổng hợp ở dạng bột và được pha loãng bằng nước vô trùng từ 48 đến 72 giờ trước khi tiêm. Sau khi tiêm, các hạt sẽ lắng xuống mô dưới da và nước được cơ thể hấp thụ. 7,28 Các hạt trong mô dưới da được coi là các vật thể lạ nhỏ tương tự như PMMA, gây ra xơ hóa và hình thành collagen. 5- 7,28 Điều quan trọng là phải ghi nhớ điều này trong quá trình tiêm vì bệnh nhân ban đầu sẽ mất một lượng thể tích nhất định do nước được hấp thụ lại, sau đó sẽ tăng thể tích hơn trong vài tháng tiếp theo nhờ quá trình tạo collagen. 7,28 Các kỹ thuật để tránh làm tắc kim tiêm khi tiêm hỗn dịch PLLA bao gồm sử dụng kim tiêm cỡ 25 hoặc ống thông rộng hơn để tiêm, pha loãng các hạt với thể tích lớn hơn so với khuyến cáo trong tờ hướng dẫn sử dụng, bảo quản sản phẩm đã pha loãng từ 48 đến 72 giờ trước khi tiêm và trộn kỹ hỗn dịch sản phẩm ngay trước khi tiêm. 7,28 7 PLLA được tiêm vào mô dưới da. Phương pháp này lần đầu tiên được FDA phê duyệt cho chứng teo mỡ do HIV, nơi nó đã cho thấy sự cải thiện về độ dày da, sự tự tin, nhận thức về bản thân và chất lượng cuộc sống, cũng như giảm lo âu và trầm cảm. 5,6,29 Đối với bệnh nhân thẩm mỹ, PLLA thường được sử dụng ở má nhưng cũng có thể được sử dụng ở các vùng khác trên khuôn mặt. 6 Sau khi được FDA phê duyệt cho chứng teo mỡ do HIV, chỉ định của FDA đối với PLLA đã được mở rộng để bao gồm các nếp nhăn rãnh mũi má từ nông đến sâu và các nếp nhăn khác trên khuôn mặt có thể điều trị bằng phương pháp tiêm lưới sâu dưới da. 27 Bệnh nhân thường cần ba mũi tiêm cách nhau 4 đến 8 tuần. 5,7,28 Độ bền của kết quả từ PLLA trung bình là 18 đến 24 tháng, 5,6,28,29 mặc dù một số báo cáo 29 cho thấy độ bền lên đến 3 năm. PLLA có khả năng gây ra tác dụng phụ là nổi cục muộn, đó là lý do tại sao nhiều bác sĩ lâm sàng cho rằng sản phẩm này chống chỉ định ở môi và rãnh lệ. 5,6 Tỷ lệ nổi cục đã giảm đáng kể khi sử dụng thể tích pha loãng lớn hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "29 Pha loãng dung dịch 48 đến 72 giờ trước khi tiêm và trộn đều trước khi tiêm. Ngoài ra, một TRONG số bác sĩ lâm sàng khuyên bệnh nhân nên xoa bóp vùng tiêm năm lần mỗi ngày trong 5 ngày để ngăn ngừa hình thành nốt sần. 5,7,28,30 Các bác sĩ lâm sàng khác chỉ khuyên nên xoa bóp vào ngày tiêm. 28 Không có bằng chứng khách quan nào chứng minh xoa bóp là phương pháp hiệu quả để ngăn ngừa nốt sần. 30 Canxi Hydroxylapatite (CaHA), một thành phần tự nhiên của xương, hiện cũng được sử dụng làm chất làm đầy thương mại. 5,7 Tương tự như PMMA và PLLA, CaHA là dung dịch có nồng độ 30% các hạt hình cầu nhỏ (đường kính khoảng 25-45 μm) của CaHA tổng hợp trong ma trận gel trung tính bao gồm natri carboxymethylcellulose, được hấp thụ sau khi tiêm. 6,7 Sau khi gel được hấp thụ, các vi hạt vẫn còn trong mô và kích thích sự hình thành collagen. 5,6Theo thời gian, cơ thể phân giải các vi cầu thành canxi và photphat, sau đó được bài tiết ra khỏi cơ thể. 5,6 7 CaHA được tiêm vào mô dưới da sâu. Thông thường được thực hiện bằng kim 27-gauge hoặc ống thông đầu tù. 6,31CaHA hiện đã được FDA phê duyệt, có hoặc không có lidocaine 0,3%, để sử dụng cho bệnh nhân bị teo mỡ do HIV 6,32-34 cũng như cho các nếp nhăn và nếp gấp 33 Năm 2015, CaHA trên khuôn mặt từ mức độ trung bình đến nhiều (như nếp gấp mũi má) cho phép tiêm dưới da. Nó trở thành chất làm đầy đầu tiên được FDA phê duyệt cho mu bàn tay. 5,6,33,35Đối với bệnh nhân thẩm mỹ, nó có thể được sử dụng cho cằm, đường viền hàm dưới, nếp gấp mũi má, nếp nhăn khóe miệng và vùng giữa mặt cũng như cho các vết sẹo teo. Một số người thích trộn CaHA với hỗn dịch lidocaine và/hoặc nước muối sinh lý để giảm G' và độ nhớt, làm cho nó mềm hơn và dễ lan hơn khi tiêm vào tay, mặt hoặc các vùng khác. CaHA có thể tạo thành các nốt dưới da, do đó cần tránh sử dụng ở môi và rãnh lệ. Vì chưa có chất đối kháng, các nốt này được xử lý bằng cách phân tán nước muối sinh lý hoặc lidocaine hoặc bằng cách cắt bỏ. 5-7,10Robinson đã báo cáo trong một nghiên cứu chứng minh khái niệm rằng natri thiosulfat tiêm nội tổn thương, natri metabisulfit bôi tại chỗ dưới lớp băng kín, hoặc sự kết hợp của cả hai có thể hòa tan chất làm đầy CaHA trong các mẫu da lợn đã chết. 36Rullan và cộng sự đã áp dụng các khái niệm này cho hai trường hợp bệnh nhân và minh họa tính hữu ích của natri thiosulfat tiêm nội tổn thương để hòa tan các nốt CaHA in vivo. 37Độ bền của kết quả từ CaHA thường là 1 đến 2 năm tùy thuộc vào vị trí tiêm. 5-7,32CaHA có hình ảnh cản quang trên ảnh chụp X-quang và CT 7 vì nó được cấu tạo từ một thành phần của xương. Cấy ghép mỡ/Chất làm đầy tự thân Cấy ghép mỡ tự thân đã là một lựa chọn để tăng thể tích mô mềm từ đầu thế kỷ 20. Cấy ghép mỡ hoạt động dựa trên nguyên tắc rằng một số tế bào mỡ được lấy từ bệnh nhân sẽ sống sót sau khi cấy ghép và được tái tạo mạch máu tại vị trí nhận. Người ta giả thuyết rằng một số tế bào mỡ này được cấy ghép cùng với các tế bào gốc đa năng có thể biệt hóa thành các tế bào mỡ khác sau khi được cấy ghép. Kỹ thuật này thành công nhất khi tiêm một lượng nhỏ mỡ để tăng cơ hội cho từng tế bào nhận được đủ nguồn cung cấp máu. Cấy ghép mỡ tự thân có ưu điểm là tiết kiệm chi phí, hiệu quả trong việc làm đầy các vùng có thể tích lớn hơn và đạt được sự cải thiện đáng kể về chất lượng mô khi được thực hiện đúng cách. Tuy nhiên, nó đòi hỏi bệnh nhân phải có lượng mỡ dự trữ để lấy và phải đồng ý thực hiện thủ thuật bổ sung này. 6Fat Cấy ghép mô thích hợp cho các vùng như nếp gấp mũi má, má, nếp nhăn khóe miệng, bàn tay, đường viền hàm và cằm. Hiệu quả có thể kéo dài đến một năm hoặc hơn tùy thuộc vào bệnh nhân, vị trí điều trị và kỹ 38 thuật lấy mô và tiêm. Chất làm đầy vĩnh viễn PMMA là chất làm đầy vĩnh viễn được FDA phê duyệt năm 2006 để tăng thể tích mô mềm. 7Chế phẩm thương mại hiện có bao gồm hỗn hợp 20% vi cầu PMMA lơ lửng trong 3,5% collagen bò và 0,3% lidocaine. Các vi cầu có đường kính từ 30 đến 50 μm. 5-7,39Vì sản phẩm được lơ lửng trong collagen bò, nên cần phải thử nghiệm da ít nhất 4 tuần trước khi tiêm để loại trừ dị ứng. 5,6Thử nghiệm được thực hiện trên cẳng tay và ống tiêm thử nghiệm được cung cấp kèm theo sản phẩm. Phản ứng dương tính được coi là bất kỳ mức độ nào của ban đỏ, chai cứng, đau hoặc sưng tấy có hoặc không kèm theo ngứa xuất hiện ngay sau khi cấy ghép và kéo dài hơn 24 giờ, hoặc xuất hiện hơn 24 giờ sau khi cấy ghép sau khi tiêm chất gây dị ứng. Kết quả thử nghiệm dương tính là chống chỉ định sử dụng sản phẩm này. Phản ứng không rõ ràng (tức là không có phản ứng da cục bộ nhưng có thể có các triệu chứng toàn thân như đau khớp hoặc đau cơ) tại bất kỳ thời điểm nào trong suốt thời gian quan sát 4 tuần đều yêu cầu phải thực hiện thêm một xét nghiệm trên cánh tay đối diện. Hai kết quả xét nghiệm không rõ ràng cũng là chống chỉ định sử dụng sản phẩm này. Các sản phẩm 5PMMA đã được FDA phê duyệt để sử dụng trong các nếp gấp mũi má cũng như đối với sẹo mụn trứng cá teo ở mặt từ mức độ trung bình đến nặng. Tất cả các chỉ định khác sẽ được coi là ngoài phạm vi ghi nhãn của FDA. 5,6,39-41PMMA chống chỉ định đối với việc tăng thể tích 6 mô mềm ở môi. Sau khi tiêm sản phẩm, collagen bò sẽ được hấp thụ trong vòng một tháng. Độ bền của sản phẩm trong mô là do quá trình xơ hóa xảy ra xung quanh các hạt polymer. Các vi cầu PMMA quá lớn để thực bào bởi đại thực bào, vì vậy chúng vẫn tồn tại trong mô, nơi chúng tạo thành nhân cho quá trình hình thành collagen. Quá trình này dẫn đến sự tăng thể tích lâu dài hoặc vĩnh viễn. 5,6 Để đạt được kết quả tốt nhất, bệnh nhân cần từ hai đến ba lần điều trị, cách nhau từ 8 đến 16 tuần. 6 Các sản phẩm không được FDA chấp thuận để tăng thể tích mô mềm \"vĩnh viễn\" hoặc lâu dài bao gồm silicone dạng lỏng tiêm, một nhóm polyme không đồng nhất của nguyên tố silicone. 5Hai sản phẩm silicone dạng lỏng trên thị trường được FDA chấp thuận sử dụng trong điều trị bong võng mạc, nhưng không phải để 5 tăng thể tích mô mềm. Sản phẩm này được cho là nguyên Ban đầu, silicone dạng tiêm không phải là một chất hoàn toàn tinh khiết. nhân gây ra u hạt, phản ứng dị vật và đào thải sản phẩm. Nếu tiêm silicone, nên sử dụng kỹ thuật tiêm vi mô thay vì tiêm từng liều lớn để giảm thiểu các tác dụng phụ này. 6Ngoài ra, tiêm vi giọt được cho là góp phần vào tính vĩnh viễn của chất làm đầy vì xơ hóa được tạo ra xung quanh các giọt sản phẩm. 6 Kỹ thuật tiêm: Các bác sĩ lâm sàng sử dụng nhiều kỹ thuật khác nhau để đưa sản phẩm chất làm đầy vào đúng vị trí cần thiết. Tất cả các mũi tiêm phải được thực hiện cẩn thận với áp lực đều và chậm lên pít tông để tránh lực đẩy mạnh và sự lắng đọng cục bộ. Ngoài ra, bác sĩ lâm sàng phải xem xét..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc tiêm sản phẩm theo hướng thuận hay ngược dòng là hai kỹ thuật thường được kết hợp trên cùng một bệnh nhân và cùng một vùng để đạt được hiệu quả mong muốn. Tiêm thuận chiều: Khi bác sĩ tiêm sản phẩm trong khi đưa kim vào mô, đó là tiêm thuận chiều. Mục đích là để sản phẩm làm đầy chảy phía trước kim và xuyên qua mô. 6,16 Ưu điểm của tiêm thuận chiều bao gồm giảm thiểu tổn thương mô về mặt lý thuyết khi sử dụng kim để tiêm vì chính sản phẩm làm đầy xuyên qua mô chứ không phải kim tạo ra đường dẫn. 16 Tiêm ngược chiều: Ngược lại với tiêm thuận chiều, tiêm ngược chiều là khi bác sĩ tiêm sản phẩm làm đầy khi kim hoặc ống thông được rút ra khỏi đường dẫn mà nó đã tạo ra trong mô. Ưu điểm chính xác cao hơn trong việc đặt chất làm đầy. của kỹ thuật này là cho phép độ Hơn nữa, vì chất làm đầy được tiêm vào một đường dẫn đã được tạo sẵn, nên việc tiêm cần ít áp lực hơn. 16 Phương pháp tiêm thẳng (Linear Threading ) mô tả cách bác sĩ tiêm đưa kim vào da ở một góc nhọn (ví dụ: <90°) và đẩy kim hoặc ống thông theo chiều ngang bên dưới da. Khi kim hoặc ống thông đã vào đúng vị trí, bác sĩ có thể chọn tiêm sản phẩm theo chiều thuận hoặc ngược. Ưu điểm của phương pháp tiêm thẳng bao gồm ít điểm tiêm hơn và phân phối chất làm đầy đồng đều hơn. Ngoài ra, vì có ít lần đưa kim vào da hơn, nên nguy cơ tiêm nhầm vào lớp biểu bì cũng thấp hơn. 6,16 Đâm thủng liên tiếp Như tên gọi cho thấy, kỹ thuật tiêm nhiều điểm liên tiếp yêu cầu bác sĩ thực hiện nhiều điểm tiêm, mỗi điểm nhận một lượng nhỏ chất làm đầy. Kỹ thuật này không dựa vào bất kỳ chuyển động ngang nào của kim sau khi đã vào mô. Nó có ưu điểm là ít gây tổn thương hơn vì kim không xuyên qua mô theo chiều dọc. Ngoài ra, độ chính xác trong việc định vị sản phẩm cũng rất cao, điều này đặc biệt hữu ích cho các khuyết tật nhỏ. 6,16 Kỹ thuật đan chéo Kỹ thuật đan chéo mô tả việc đặt các hàng sợi chất làm đầy song song, tiếp theo là một hàng sợi chất làm đầy song song vuông góc thứ hai. Kỹ thuật này hữu ích nhất ở các vùng lớn hơn và/ hoặc các vùng có khuyết tật mô mềm sâu như má. Thông thường, việc tiêm sẽ giảm thiểu tổn thương cho mô bằng cách xòe kim thay vì tiêm nhiều lần. 6,16 Tiêm chất làm đầy dạng tiêm sâu : Với phương pháp tiêm chất làm đầy dạng tiêm sâu, các bác sĩ sẽ tiêm một lượng chất làm đầy vào sâu bên trong vùng khuyết điểm. Sau khi rút kim, sản phẩm được định hình bằng tay thành hình dạng phù hợp để đạt được kết quả mong muốn. Kỹ thuật này đã được sử dụng cho các vùng lớn hơn với các khuyết tật mô mềm sâu hơn như má. Mặc dù số lần châm kim được giảm thiểu, giúp hạn chế bầm tím và đau đớn, nhưng việc định hình sản phẩm có thể gây khó chịu cho bệnh nhân."
+          },
+          {
+            "type": "paragraph",
+            "text": "và có thể dẫn đến bầm tím. 6,16Quan điểm hiện tại nhấn mạnh việc tránh tiêm liều lớn vì điều này có thể làm tăng nguy cơ biến chứng dạng nốt và mạch máu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Những cân nhắc về giải phẫu học: Buổi tư vấn thẩm mỹ là vô cùng quan trọng khi điều trị bệnh nhân bằng chất làm đầy. Điều cần thiết là phải xác định được những lo ngại của bệnh nhân và những vùng họ muốn cải thiện. Hình ảnh trước và sau khi tiêm cũng rất hữu ích trong việc chứng minh sự cải thiện và kết quả. Ngoài ra, trong quá trình tư vấn, bác sĩ lâm sàng cần lưu ý rằng có thể cần nhiều sản phẩm khác nhau để đạt được kết quả mong muốn của bệnh nhân. Người tiêm có thể cần sản phẩm có độ nhớt cao hơn (G′) để khắc phục tình trạng mất thể tích, cũng như sản phẩm có độ nhớt thấp hơn (G′) để sử dụng cho các nếp nhăn nông hơn. Điều này rất quan trọng để giải thích cho 16 bệnh nhân nhằm giúp họ quản lý kỳ vọng về kết quả cũng như chi phí. Tăng thể tích mô mềm vùng mặt trên bao gồm lông mày, trán và thái dương. Vùng giữa hai lông mày được coi là vùng có nguy cơ cao hơn về biến chứng mạch máu do cấu trúc giải phẫu bên dưới; tuy nhiên, hiểu biết về giải phẫu khuôn mặt và sử dụng kỹ thuật tiêm tốt có thể mang lại kết quả khả quan. Tại vùng giữa hai lông mày và trán, các lớp mô từ nông đến sâu như sau: biểu bì, hạ bì, mô dưới da, màng cân nông, cơ, mô liên kết dưới màng cứng, màng xương và xương. 42Bó mạch thần kinh trên ổ mắt xuất phát từ hộp sọ qua lỗ trên ổ mắt, thường nằm cách đường giữa 2,7 cm, tương ứng với ranh giới giữa một phần ba trong và hai phần ba ngoài của bờ trên xương hốc mắt (Hình 3.1). 42Ngoài ra, dây thần kinh trên ròng rọc, một nhánh của dây thần kinh trán, nằm ở phía trong dây thần kinh trên ổ mắt, thường cách đường giữa 1,7 cm. Các động mạch trên ròng rọc, là nhánh của động mạch mắt, cả hai đều xuất phát cùng với các dây thần 42 kinh tương ứng. Vì các mạch máu này là nhánh của động (Hình 3.2). Vùng trên hốc mắt và mạch mắt, nên có nguy cơ dòng chảy ngược của cục huyết khối chất làm đầy nếu vô tình tiêm vào mạch máu, điều này cuối cùng có thể dẫn đến mù lòa. Điều quan trọng là, có một vùng tương đối an toàn nằm ở khu vực này giữa màng xương và màng galea, đây nên là mặt phẳng mục tiêu khi tiêm sâu vào khu vực này. 20"
           },
           {
             "type": "image",
-            "file": "img_006.jpg",
-            "figureCode": "Hình 2.2",
-            "caption": "Lập kế hoạch 5 điểm tiêm vùng gian mày đối chiếu giữa trạng thái vận động (A) và nghỉ ngơi (B).",
-            "source": ""
+            "file": "img_019.jpg",
+            "width": 997,
+            "height": 667,
+            "figureCode": "Hình tr.71",
+            "caption": "HÌNH 3.1 Hệ mạch máu vùng mặt.",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           },
           {
             "type": "image",
-            "file": "img_007.jpg",
-            "figureCode": "Hình 2.3",
-            "caption": "Điều trị nếp nhăn mũi (bunny lines) ở bệnh nhân nữ khi cử động (A) và khi nghỉ (B).",
-            "source": ""
+            "file": "img_020.jpg",
+            "width": 997,
+            "height": 672,
+            "figureCode": "Hình tr.72",
+            "caption": "HÌNH 3.2 Sự chi phối thần kinh vùng mặt.",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           },
           {
-            "type": "callout",
-            "style": "warning",
-            "text": "Lưu ý vùng quanh miệng: Bất kể loại độc tố nào được chọn, luôn dùng liều khởi đầu thấp ở vùng quanh miệng để tránh nói ngọng hoặc mất cân xứng nụ cười."
+            "type": "paragraph",
+            "text": "Carruthers và cộng sự khuyến nghị sử dụng ba điểm tiêm ở vùng giữa trán và hai bên lông mày. Khu vực này thích hợp nhất cho việc tăng thể tích mô mềm bằng ống thông. Trong quá trình tiêm, da được nâng lên khỏi màng xương để tránh các động mạch trên ròng rọc và trên ổ mắt bên dưới. Ống thông hoặc kim được đưa vào mặt phẳng trượt dưới da đầu và được đẩy sâu hơn để tiêm ngược dòng hoặc xuôi dòng, sau đó dùng dụng cụ định hình để điều chỉnh sản phẩm. 43 Khi tiêm filler vùng trán, vùng lõm trên lông mày là một khu vực cần quan tâm. Vùng này được giới hạn bởi gờ lông mày của xương trán ở phía dưới và gờ trán ở phía trên. Về phía hai bên, nó có thể kéo dài đến thái dương. Do cấu trúc giải phẫu bên dưới, điều quan trọng là không được tiêm quá vào phía trong để tránh dây thần kinh trên ổ mắt. Nguy cơ này có thể được giảm thiểu bằng cách sử dụng ống thông. Nên giữ vị trí tiêm cách ít nhất 1 cm về phía ngoài so với vị trí dự kiến của rãnh và lỗ trên ổ mắt, thường nằm cách đường giữa 2,7 cm. 42,44 Mũi tiêm này được đặt sâu bên dưới lớp mỡ màng cứng ở tất cả các vị trí ngoại trừ những vị trí gần lỗ trên ổ mắt, nơi mũi tiêm nên được đặt nông hơn trong lớp mô dưới da (Hình 3.3). Tiêm ngược chiều với massage sau tiêm để 44 tạo hình sản phẩm (Hình 3.4). Nên tiêm thuốc. 42,44"
+          },
+          {
+            "type": "image",
+            "file": "img_021.jpg",
+            "width": 997,
+            "height": 375,
+            "figureCode": "Hình tr.73",
+            "caption": "HÌNH 3.3 Một phụ nữ 62 tuổi trước (trái) và sau (phải) khi tiêm 0,9 mL chất làm đầy axit hyaluronic dạng ma trận đa đặc kết dính vào các nếp nhăn giữa hai lông mày và trán. Kỹ thuật tiêm ngược dòng làm trắng bề mặt vào lớp hạ bì và mô dưới da đã được sử dụng. ",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sundaram, MD.)."
+          },
+          {
+            "type": "image",
+            "file": "img_022.jpg",
+            "width": 997,
+            "height": 349,
+            "figureCode": "Hình tr.73",
+            "caption": "HÌNH 3.4 Một phụ nữ 56 tuổi trước (trái) và sau (phải) khi tiêm 2 mL chất làm đầy axit hyaluronic ổn định không có nguồn gốc động vật (NASHA) vào nếp gấp mũi má và lông mày, và 1 mL chất làm đầy axit hyaluronic hạt lớn có độ nhớt cao (G′) vào vùng giữa mặt.",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật tiêm ngược dòng trên màng xương và dưới da đã được sử dụng. Độc tố botulinum loại A cũng được tiêm vào để nhắm mục tiêu vào các cơ hạ lông mày bên và giữa để nâng lông mày và cơ vòng mi trước để mở mắt, vùng khóe mắt ngoài và vùng giữa hai lông mày. (Ảnh do bác sĩ Hema Sundaram cung cấp.) MD.) Cũng như với vùng lông mày, khi làm đầy vùng thái dương, việc căng da có thể giúp xác định đúng mặt phẳng để tiêm chất làm đầy. 44Khi xem xét tiêm vào vùng thái dương, có ba mặt phẳng lý tưởng để nhắm mục tiêu: trên xương, trên màng cân thái dương sâu và dưới da. Các mặt phẳng này tránh động mạch và tĩnh mạch thái dương nông quan trọng cũng như nhánh trán của dây thần kinh mặt, vốn nằm bên trong màng cân thái dương đỉnh. Nếu tiêm vào..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ở lớp dưới da hoặc trên màng cân thái dương sâu, nên sử dụng ống thông. 20Tất cả các mũi tiêm ở vùng thái dương phải nằm trong một giới hạn nhất định. Đường hợp nhất thái dương, nằm ở đuôi bên của lông mày, đại diện cho ranh giới trên-trong. 1,5 cm phía trên cung gò má đại diện cho ranh giới dưới. Các mũi tiêm phải nằm ngoài viền hốc mắt. 20 Vùng giữa mặt Vùng giữa mặt bao gồm rãnh lệ, má, nếp gấp mũi má và mũi. Tình trạng rãnh lệ có thể được khắc phục ở vùng da dày hơn, trẻ hơn về mặt sinh lý với chỉ số G′ cao hơn và sản phẩm có độ nhớt cao hơn so với vùng da mỏng hơn, lớn tuổi hơn về mặt sinh lý, nơi có nguy cơ hình thành nốt sần và hiệu ứng Tyndall (tán xạ Rayleigh) cao hơn. Có một số kỹ thuật để khắc phục tình trạng mất thể tích ở vùng này, bao gồm kỹ thuật luồn chỉ thẳng bằng ống thông. Kỹ thuật này được cho là giúp giảm thiểu bầm tím do số điểm tiêm ít hơn. 16Kỹ thuật chọc kim nối tiếp là một kỹ thuật hiệu quả khác ở vùng này, với các giọt nhỏ chất làm đầy được đưa vào lớp mỡ dưới cơ vòng mắt. Người ta cho rằng kết quả tốt nhất thường đạt được ở những bệnh nhân trẻ tuổi có làn da 45 dày Ngoài kỹ thuật, điều quan trọng là phải xem xét thể trạng của bệnh nhân và và vùng lõm rõ rệt. 45 Má là vị trí thường được sử dụng để tiêm chất làm đầy mặt. Điều quan trọng là phải xem xét mục tiêu tăng thể tích mô mềm ở vùng này (Hình 3.5). Nếu mục tiêu điều trị là khắc phục tình trạng mất thể tích, việc sử dụng chất làm đầy có độ nhớt cao hơn sẽ mang lại sự ổn định đường nét tốt hơn và góp phần vào hiệu ứng làm đầy thể tích; Tuy nhiên, nếu có các nếp nhăn nhỏ, bác sĩ có thể cần thoa thêm một lớp sản phẩm có độ nhớt thấp hơn lên trên để giải quyết những vấn đề đó. Các kỹ thuật hữu ích ở vùng má trên bao gồm tạo các đường chéo, tạo hình quạt và/hoặc tiêm sâu. Ngoài việc mất thể tích, má là vị trí thường bị sẹo mụn, có thể được điều trị 16(Hình 3.6). Trong bằng chất làm đầy da mặt. Các loại sẹo có thể được điều trị hiệu quả bằng chất làm đầy da mặt bao gồm sẹo mụn teo hoặc sẹo mụn dạng lượn sóng. 6Kỹ thuật chọc kim nhiều lần với các liều nhỏ được tiêm vào lớp hạ bì lưới và mô dưới da là một kỹ thuật hữu ích để điều trị sẹo mụn. 16"
+          },
+          {
+            "type": "image",
+            "file": "img_023.jpg",
+            "width": 997,
+            "height": 741,
+            "figureCode": "Hình tr.75",
+            "caption": "HÌNH 3.5 Trước (A) và sau (B) khi tiêm 4 mL chất làm đầy axit hyaluronic Vycross vào vùng giữa mặt và đường viền hàm. Tiêm ngược dòng dưới da và trên màng xương được thực hiện bằng kim cannula 22G 50 mm (CE). Điều trị bằng chất làm đầy thường được chia thành n",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "image",
+            "file": "img_024.jpg",
+            "width": 997,
+            "height": 1023,
+            "figureCode": "Hình tr.76",
+            "caption": "HÌNH 3.6 (A) Trước (trái) và sau (phải) khi tiêm 3,6 mL chất làm đầy axit hyaluronic Vycross vào vùng giữa mặt và cằm. Tiêm ngược dòng dưới da và trên màng xương được thực hiện bằng kim cannula 22G 50 mm để tạo hiệu ứng thu hẹp vùng giữa mặt và tăng độ nhô của",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bệnh nhân này sẽ được hưởng lợi từ việc tiêm chất làm đầy tiếp theo vào vùng thái dương, gốc mũi, nếp gấp môi cằm và nếp gấp mũi má. (B) Cùng bệnh nhân đó ở góc nhìn nghiêng trước (trái) và sau (phải) khi tiêm 3,6 mL chất làm đầy Vycross HA vào vùng giữa mặt và cằm. Có thể thấy sự cải thiện thứ cấp ở đường viền hàm dưới và đường viền dưới cằm do sự phục hồi cấu trúc nâng đỡ mô. (Ảnh do bác sĩ Hema Sundaram cung cấp.) Vùng nếp gấp mũi má là một khu vực phổ biến để làm đầy mô mềm. Do khả năng vận động hạn chế hơn so với các vùng khác trên khuôn mặt, bệnh nhân thường cảm thấy sản phẩm ở vị trí này có độ bền cao hơn. 6Các kỹ thuật hữu ích bao gồm luồn chỉ thẳng, đan chéo hoặc 16 chọc kim liên tiếp vào động mạch (Hình 3.7 và 3.8). Do lượng mô dưới da thay đổi góc hướng về khóe mắt trong, có nguy cơ tắc nghẽn mạch máu."
+          },
+          {
+            "type": "paragraph",
+            "text": "khi tiêm vào nếp gấp mũi má. 20Điều này có thể dẫn đến hoại tử da hoặc mù lòa và các di chứng mạch máu não khác nếu cục huyết khối chất làm đầy đến động mạch võng mạc trung tâm."
+          },
+          {
+            "type": "image",
+            "file": "img_025.jpg",
+            "width": 997,
+            "height": 465,
+            "figureCode": "Hình tr.77",
+            "caption": "HÌNH 3.7 Trước (trái) và sau (phải) khi tiêm 2 mL hai sản phẩm axit hyaluronic ma trận đa phân tử kết dính được chỉ định tiêm dưới da và trên màng xương vào vùng giữa mặt, nếp gấp mũi má và khóe miệng. Tiêm ngược dòng được thực hiện bằng kim cannula 22G 50 mm.",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "of Hema Sundaram, MD.)."
+          },
+          {
+            "type": "image",
+            "file": "img_026.jpg",
+            "width": 997,
+            "height": 649,
+            "figureCode": "Hình tr.78",
+            "caption": "HÌNH 3.8 Sau khi tiêm dưới da vùng nếp gấp mũi má phải, vùng giữa mặt và khóe miệng với 1 mL NASHA hạt lớn và trước khi tiêm vào bên trái. Kỹ thuật tiêm thuận chiều đã được sử dụng. Bệnh nhân này sẽ được hưởng lợi từ việc tiêm chất làm đầy tiếp theo vào cằm, n",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Ảnh do Hema Sundaram, MD cung cấp.) Vùng mũi, bao gồm cả gốc mũi, là khu vực có nguy cơ cao khi tiêm chất làm đầy và các bác sĩ cần hết sức thận trọng. Lớp da mỏng, nhiều mạch máu nối liền nhau và các khoang mô hẹp có thể dẫn đến tăng nguy cơ biến chứng như tắc nghẽn và hoại tử da ở khu vực này. Mù lòa và/hoặc các di chứng mạch máu não khác cũng có thể xảy ra. Ngoài ra, bệnh nhân có thể báo cáo kết quả không như ý do nhìn thấy chất làm đầy dưới lớp da mỏng. 6 Trên vùng mũi, chất làm đầy được sử dụng để thay đổi hình dáng và đường nét, cũng như để làm đầy các vết sẹo. Mặt dưới Vùng mặt dưới bao gồm môi, cằm, nếp nhăn khóe miệng và đường viền hàm dưới. Có thể áp dụng nhiều kỹ thuật khác nhau để đạt được kết quả thẩm mỹ mong muốn ở vùng này, chẳng hạn như kỹ thuật tạo đường chéo, tạo hình quạt và/hoặc tiêm sâu quanh môi. Các bác 16 sĩ lâm sàng nên xem xét điều trị các nếp nhăn quanh miệng, tình trạng mất (Hình 3.9). Để giải quyết vấn đề mất thể tích thể tích tổng thể và phục hồi đường viền trắng ở môi trên ( Hình 3.10). Việc làm đầy các nếp nhăn khóe miệng thường mang lại sự hài lòng cao cho bệnh nhân và có thể có hiệu quả lâu dài nếu lựa chọn sản phẩm phù hợp. Đối với độ nhô của cằm, chất làm đầy có độ đàn hồi cao (G′) có thể hiệu quả ở đúng bệnh nhân. Khi bệnh nhân già đi, sự tiêu xương làm thay đổi góc hàm dưới. Có thể phục hồi đường nét khuôn mặt bằng cách sử dụng chất làm đầy mô mềm ."
+          },
+          {
+            "type": "image",
+            "file": "img_027.jpg",
+            "width": 997,
+            "height": 574,
+            "figureCode": "Hình tr.79",
+            "caption": "HÌNH 3.9 (A) Sau khi tiêm dưới da vùng giữa mặt phải, nếp gấp mũi má, vùng trước tai và vùng mặt dưới với 1,5 mL canxi hydroxylapatite được tiêm dưới da và trên màng xương, và 1 mL axit hyaluronic ma trận đa phân tử kết dính được tiêm trong da. Trước khi điều ",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hema Sundaram, MD.)."
+          },
+          {
+            "type": "image",
+            "file": "img_028.jpg",
+            "width": 997,
+            "height": 268,
+            "figureCode": "Hình tr.80",
+            "caption": "HÌNH 3.10 Trước (trái) và sau (phải) khi tiêm trong da vùng nếp nhăn quanh miệng và rãnh môi trên với 1 mL axit hyaluronic đàn hồi và tiêm dưới da vùng cằm, đường viền hàm và khóe miệng với 2 mL axit hyaluronic đàn hồi.",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Ảnh do bác sĩ Hema Sundaram cung cấp.) Ngoài mặt Khi nhu cầu và sở thích thẩm mỹ của bệnh nhân ngày càng mở rộng, việc tăng thể tích mô mềm đang phát triển vượt ra ngoài phạm vi mô mềm của khuôn mặt để bao gồm các vùng cơ thể như bàn tay, cổ, vùng ngực và bộ phận sinh dục. Vùng mu bàn tay trông gầy hơn với sự mất thể tích rõ rệt khi bệnh nhân già đi. CaHA đã được FDA phê duyệt để điều trị vùng mu bàn tay vào năm 2015, và NASHA hạt lớn được phê duyệt vào năm 2018. Để điều trị vùng mu bàn tay, các bác sĩ lâm sàng nên căng da ra khỏi các gân và mạch máu bên dưới và đưa kim vào giữa lớp dưới da và lớp cân nông. Các bác sĩ lâm sàng cần phải hết sức cẩn trọng về mặt phẳng tiêm để tránh tiêm chất làm đầy quá sâu, điều này làm tăng nguy cơ viêm và sưng. Việc phân tán các liều nhỏ chất làm đầy hoặc sợi chỉ bằng ống thông có nguy cơ làm dịch chuyển chất làm đầy xuống lớp mô sâu hơn thấp hơn so với phương pháp tiêm sâu có massage được ưa chuộng trước đây (Hình 3.11)."
+          },
+          {
+            "type": "image",
+            "file": "img_029.jpg",
+            "width": 997,
+            "height": 501,
+            "figureCode": "Hình tr.81",
+            "caption": "HÌNH 3.11 Trước (trái) và sau (phải) khi tiêm dưới da nông mu bàn tay 0,75 mL canxi hydroxyapatite pha loãng tỷ lệ 1:1 với 0,75 mL dung dịch lidocaine 1%. Tiêm ngược dòng theo kiểu quạt gió được thực hiện bằng kim cannula 22G 50 mm. (Ảnh do bác sĩ Hema",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sundaram cung cấp.) Việc tăng thể tích mô mềm ở bộ phận sinh dục nam và nữ hiện không được FDA chấp thuận. Cần có các nghiên cứu có đối chứng để đánh giá đầy đủ về tính an toàn, khả năng dung nạp và hiệu quả. Nam giới thường tìm đến tư vấn để tăng chu vi dương vật, điều này được cho là đã đạt được bằng cách tiêm chất làm đầy mô mềm. Sản phẩm được đưa vào lớp màng bao của thân dương vật bằng ống thông và sau đó được định hình tại chỗ bằng con lăn sau khi tiêm. 46 Chất làm đầy axit hyaluronic là lựa chọn phổ biến hơn; tuy nhiên, PMMA cũng đã được sử dụng trong lĩnh vực này và đã có báo cáo về các nốt sần dễ nhận thấy hơn do thiếu mỡ dưới da ở dương vật để che giấu. 47 Bệnh nhân thường nhận được 2 đến 3 buổi điều trị với các mũi tiêm cách nhau 6 tuần. 47 Nữ giới có thể lo ngại về sự mất thể tích do tuổi tác ở vùng mu và môi lớn, trước đây được giải quyết bằng phương pháp ghép mỡ và hiện nay có thể được điều trị bằng chất làm đầy HA. 48Như khi điều trị dương vật, một số tác giả khuyến cáo sử dụng ống thông để giảm thiểu tổn thương mô và biến chứng mạch máu, với tiêm ngược vào mô dưới da. Một điểm tiêm ở trung tâm vùng mu có thể điều trị khu vực này cũng như phần trên của môi lớn hai bên. 48Để điều trị môi lớn phía sau, có thể thực hiện một điểm tiêm mỗi bên tại vị trí rạch tầng sinh môn theo hướng giữa-bên và đưa ống thông vào sâu hơn. 48Do nguy cơ tiềm tàng nghiêm trọng của việc tiêm nhầm vào mạch máu, người thực hiện cần phải hiểu rõ về giải phẫu và kỹ thuật trước khi thử bất kỳ cách sử dụng sản phẩm chất làm đầy nào ngoài chỉ định."
+          },
+          {
+            "type": "paragraph",
+            "text": "Những lưu ý đặc biệt dành cho nam giới: Phẫu thuật thẩm mỹ khuôn mặt ở nam giới đang ngày càng phổ biến. Các thủ thuật thẩm mỹ dành cho bệnh nhân nam đã tăng 273% từ năm 1997 đến năm 2014, trong đó tiêm độc tố botulinum và chất làm đầy là những thủ thuật được yêu cầu phổ biến nhất. 49Khi xem xét bệnh nhân thẩm mỹ nam, cần lưu ý rằng..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều quan trọng cần ghi nhớ là sự khác biệt về hình thái khuôn mặt giữa nam giới và nữ giới. Khuôn mặt nam giới có vẻ vuông vức hơn với vầng trán rộng hơn và đường viền lông mày phẳng hơn dọc theo vành hốc mắt. 11,49 Mũi nam giới lý tưởng nên rộng và thẳng. 49 Má nam giới đầy đặn hơn ở phía trước và giữa với các mấu trán và gò má rộng hơn, tạo nên vẻ ngoài phẳng hơn cho má. 49 Nam giới có môi trên nhô ra khoảng 2 mm so với môi dưới và hàm dưới vuông vức hơn. 49 Ngoài ra, hệ thống mạch máu trên khuôn mặt nam giới mạnh mẽ hơn, khiến bệnh nhân nam có nguy cơ bị bầm tím cao hơn sau khi tiêm. 49-52 Bệnh nhân nam có lớp biểu bì và lớp hạ bì dày hơn so với bệnh nhân nữ, điều này khiến các nếp nhăn nhỏ và các biểu hiện khác của lão hóa khuôn mặt ít rõ ràng hơn. 11,49 Lớp biểu bì và lớp hạ bì dày hơn cũng là yếu tố quan trọng cần xem xét khi lựa chọn sản phẩm phù hợp. Để hỗ trợ mô dày hơn, bệnh nhân nam có thể cần các sản phẩm có G′ cao hơn. 11 Vùng giữa mặt là khu vực phổ biến nhất để tăng thể tích mô mềm ở nam giới. 49Vì nam giới có độ nhô má từ trong ra ngoài cân đối hơn, 11nviệc đặt chất làm đầy rất quan trọng để tối ưu hóa kết quả thẩm mỹ. Để xác định gò má ở bệnh nhân nam, phương pháp Hinderer hoặc phương pháp Wilkinson được khuyến nghị. Phương pháp Hinderer vẽ một đường từ điểm giao nhau của khóe mắt ngoài hướng về phía mống mắt ngoài cùng bên và một đường thứ hai từ cánh mũi đến hõm dưới tai cùng bên. Gò má nằm ở điểm giao nhau của hai đường này. Phương pháp Wilkinson vẽ một đường thẳng đứng từ khóe mắt ngoài đến mép xương hàm dưới, với gò má nằm ở vị trí một phần ba chiều dài đường thẳng này. 11. Nếu sử dụng các kỹ thuật này, cần phải cẩn thận để tránh tình trạng thể tích quá mức ở hai bên. Lý tưởng nhất là nên sử dụng các mốc xương để xác định thể tích, vì mô mềm có thể thay đổi theo tuổi tác. Khi thực hiện tiêm vùng thái dương, kỹ thuật tương tự như đối với nữ giới. Tiêm chất làm đầy vùng này giúp làm đầy lông mày, tạo vẻ ngoài nam tính hơn. Kỹ thuật tiêm an toàn bao gồm tiêm chậm vào vùng thái dương. 11 Tiêm chất làm đầy mũi có thể giúp tạo hình dáng mũi lý tưởng cho bệnh nhân nam. Vì đây là vị trí tiêm có rủi ro cao, các bác sĩ nên tiêm chậm với lượng nhỏ vào lớp màng xương hoặc màng sụn. Chất làm đầy ở khu vực này có thể làm phẳng các chỗ gồ ghề trên mũi bằng cách tiêm phía trên và phía dưới vùng bị ảnh hưởng. Ngoài ra, mũi rộng có thể trông thon gọn hơn khi chất làm đầy được tiêm dọc theo sống mũi. 11 Vùng mặt dưới là một khu vực thường được nam giới quan tâm về mặt thẩm mỹ. Độ nhô của cằm có thể được điều chỉnh bằng chất làm đầy da mặt. Kết quả lý tưởng cho độ nhô của cằm được mô tả là mặt phẳng Riedel, đặt độ nhô phía trước của cằm cân đối với độ nhô của môi và đầu mũi.<sup> 11</sup> Độ nhô bên của hàm được khuyến nghị là thẳng hàng với xương gò má bên, điều này mang lại cho nam giới một khuôn mặt vuông vức hơn. <sup>11 </sup> Đối với cả nam và nữ, điều quan trọng cần lưu ý là sự khác biệt về chủng tộc trong các tiêu chuẩn lý tưởng về hình thái và tỷ lệ khuôn mặt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Biến chứng của tiêm chất làm đầy Quá trình lấy sự đồng ý có hiểu biết đối với việc nâng mô mềm là rất quan trọng. Mặc dù tất cả các thủ thuật đều có những rủi ro và lợi ích nhất định, nhưng việc hiểu rõ sự cân bằng giữa rủi ro và lợi ích là điều cần thiết đối với một thủ thuật tự chọn. Điều quan trọng là phải tiết lộ tất cả các rủi ro cho bệnh nhân, bao gồm cả các biến cố bất lợi hiếm gặp nhưng có khả năng nghiêm trọng. Các rủi ro cần thảo luận bao gồm bầm tím, đỏ, sưng, ngứa và đau ở mặt cũng như hình thành nốt sần, dịch chuyển chất làm đầy, nhiễm trùng, và phản ứng dị ứng. Bệnh nhân cần được cảnh báo về sẹo, tiêm vào mạch máu, hoại tử da, mù lòa và đột quỵ. 3,4,6 Cũng nên thông báo cho bệnh nhân nếu sản phẩm được sử dụng ngoài chỉ định của FDA. Các trường hợp liên quan đến 6 tăng thể tích mô mềm được phát hiện có liên quan Điều quan trọng là, 10 trên 11 trường hợp sai phạm y khoa. đến sự đồng ý không đầy đủ hoặc không có sự đồng ý được thông báo. 3 Khi xem xét các biến cố bất lợi trong các thủ thuật thẩm mỹ da liễu nói chung, một số xu hướng đã xuất hiện. Vị trí thường gặp nhất được báo cáo là ở má, tiếp theo là môi, nếp gấp mũi má và mí mắt. 3,53 Các biến cố bất lợi thường gặp nhất được báo cáo khi sử dụng chất làm đầy là các cục u, nốt sần và hiện tượng vón cục. 53 Hyaluronidase được sử dụng trong 39,1% các biến chứng được báo cáo. 3 Có một số ấn phẩm hữu ích liên quan đến việc phòng tránh và xử lý các biến chứng do chất làm đầy, trong đó một vài ấn phẩm được đề cập trong danh sách tài liệu tham khảo của chương này. 54-56 Các biến chứng tạm thời sau tiêm chất làm đầy bao gồm phản ứng tại chỗ tiêm, phù nề, bầm tím và đau. Sưng là biến chứng được báo cáo thường gặp nhất, chiếm 60,1% các biến chứng. Sưng có liên quan đáng kể đến các sản phẩm HA, nhưng điều này có thể là do chúng được sử dụng nhiều hơn, trong hơn 95% các thủ thuật tiêm chất làm đầy trên toàn thế giới. Mức độ sưng phụ thuộc vào các yếu tố như thể tích sản phẩm, kỹ thuật được sử dụng, vị trí tiêm và đôi khi là các đặc tính lưu biến của sản phẩm. Để giảm thiểu sưng và các tác dụng phụ khác, nên tiêm thể tích nhỏ hơn và lên kế hoạch dặm lại các vùng cần thiết sau vài tuần. 7 Vết bầm tím thường xảy ra nhiều hơn ở vùng quanh miệng và quanh mắt do có nhiều mạch máu nhỏ hơn. 7Để giảm thiểu bầm tím, người ta khuyến cáo sử dụng ống thông vì chúng tránh được các tổn thương sắc nhọn. 7Hơn nữa, vitamin K, arnica và bromelain có thể giúp ngăn ngừa và điều trị vết bầm tím sau tiêm, mặc dù dữ liệu chủ yếu mang tính giai thoại. 7,57-61Sử dụng laser nhuộm xung (595 nm) ở chế độ không gây xuất huyết cho bất kỳ vết bầm tím nào ngay lập tức có thể giúp đẩy nhanh quá trình hồi phục. 61,62 Nên điều trị vào ngày thứ 2 đến thứ 3 sau thủ thuật 61và thậm chí đến 10 ngày sau thủ thuật. 63Dữ liệu về laser nhuộm xung để giải quyết vết bầm tím có phần trái chiều. 58,61,63Narurkar đã báo cáo việc sử dụng các thiết bị ánh sáng xung cường độ cao trong việc cải thiện vết bầm tím sau thủ thuật được ghi nhận trong vòng 24 đến 48 giờ. 64,65Bệnh nhân có thể chườm đá hoặc túi chườm lạnh sau khi tiêm chất làm đầy nhằm giảm thiểu vết bầm tím. 6 Đau là một kết quả thường được báo cáo. Trong một nghiên cứu khảo sát hơn 2800 trường hợp, đau được báo cáo chiếm 22,6% các biến chứng.<sup> 3</sup> Hầu hết các sản phẩm chất làm đầy, bao gồm cả những sản phẩm chứa axit hyaluronic, CaHA và PMMA, đều có sẵn dạng trộn sẵn với lidocaine để giúp giảm đau trong các lần tiêm tiếp theo. <sup>7</sup> Như đã đề cập trước đó, PLLA có thể được pha loãng với lidocaine mà không làm thay đổi các đặc tính cơ bản của nó để giảm bớt sự khó chịu.<sup> 31</sup> Các bác sĩ lâm sàng có thể cân nhắc sử dụng thêm lidocaine để hỗ trợ gây tê, mặc dù một số người khuyên không nên tiêm lidocaine liền kề để giảm thiểu sự biến dạng mô.<sup> 7</sup> Các phương pháp khác để giảm thiểu đau trong quá trình tiêm bao gồm sử dụng đá hoặc túi chườm lạnh, thuốc gây tê tại chỗ (bôi 30-60 phút trước khi làm thủ thuật), thiết bị rung, phong bế thần kinh vùng, kim nhỏ, có thể sử dụng ống thông lớn hơn và phương pháp gây xao nhãng bằng âm thanh.<sup> 6,7,66-68</sup> Ống thông rộng hơn thực tế có thể ít gây đau hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chúng được sử dụng mỏng hơn vì giúp phân tách mô chính xác hơn và ít bị cong vênh bên trong mô. Bất đối xứng khuôn mặt là một phàn nàn phổ biến của bệnh nhân thẩm mỹ. Hầu hết bệnh nhân có thể không nhận ra rằng họ bị bất đối xứng ở thời điểm trước điều trị, điều này nhấn mạnh tầm quan trọng của việc chụp ảnh và tư vấn trước khi thực hiện thủ thuật. Nên chụp một bộ ảnh tiêu chuẩn đầy đủ trước khi điều trị, với các góc chụp chính diện, xiên và nghiêng. 6,7 Nên chụp ảnh cả khi khuôn mặt ở trạng thái nghỉ ngơi và khi biểu cảm. Sự đối xứng hoàn hảo có thể khó đạt được. Điều quan trọng là phải thiết lập kỳ vọng phù hợp với bệnh nhân trước khi thực hiện thủ thuật. Nếu bệnh nhân lo ngại về sự bất đối xứng, nên đợi đến 2 tuần để tình trạng phù nề giảm bớt trước khi tiến hành chỉnh sửa. 7 Các tác giả này khuyến nghị nên đợi đến 4 tuần. Nhiễm trùng Mặc dù các dấu hiệu nhiễm trùng rõ ràng, chẳng hạn như áp xe, được báo cáo là không phổ biến sau khi tiêm chất làm đầy, nhưng nhiễm khuẩn là một nguyên nhân chính và thường bị chẩn đoán sai gây ra các biến chứng viêm nhiễm. Trong một nghiên cứu khảo sát hơn 2800 ca thủ thuật thẩm mỹ, nhiễm trùng được báo cáo trong 301 trường hợp (chiếm 10,7% các biến chứng).3 Bệnh nhân được kê đơn kháng sinh trong 48,3% các biến chứng được báo cáo.3 Vị trí giải phẫu phổ biến nhất của nhiễm trùng là ở má.3 Màng sinh học được cho là nguyên nhân gây ra các biến chứng viêm sau khi tiêm chất làm đầy. 16Màng sinh học được định nghĩa là sự kết hợp của các tế bào chứa vi sinh vật nằm trong chất ngoại bào tự tiết ra. 69 Điều thú vị là, nhìn chung, màng sinh học không gây ra phản ứng miễn dịch. 69Trong phạm vi chất ngoại bào dạng polymer, vi khuẩn của màng sinh học có thể tránh được kháng sinh và hệ thống miễn dịch và nằm im bất động. Trong giai đoạn ngủ đông này, các tế bào bên trong màng sinh học về cơ bản ngừng hoạt động và màng sinh học chuyển sang trạng thái “tồn tại dai dẳng”. 69 Trạng thái tồn tại dai dẳng này có tính bảo vệ vì nó có xu hướng gây ra kết quả nuôi cấy vi khuẩn âm tính và giảm thiểu tác dụng của thuốc kháng sinh, vốn nhắm vào các tế bào hoạt động trao đổi chất. 69 Những thay đổi trong môi trường xung quanh màng sinh học được cho là góp phần vào sự tái hoạt động của nó, dẫn đến viêm u hạt, áp xe, nốt sần và nhiễm trùng. 55,69 Nhiễm khuẩn nên được xem là nguyên nhân đầu tiên gây ra bất kỳ nốt viêm nào sau khi tiêm chất làm đầy, vì da không bao giờ có thể được khử trùng hoàn toàn và do đó ngay cả khi tiêm chất làm đầy được thực hiện bằng kỹ thuật vô trùng cũng có thể đưa vi khuẩn vào bên dưới lớp biểu bì. Nguy cơ dịch chuyển chất làm đầy: Để giảm thiểu nguy cơ dịch chuyển chất làm đầy, điều quan trọng là phải xem xét đặc tính lưu biến của sản phẩm trong bối cảnh vùng cần điều trị. Bệnh nhân nên được khuyên không nên xoa bóp hoặc tác động vào vùng đã tiêm vì điều này có thể làm dịch chuyển sản phẩm. Một số bác sĩ khuyên bệnh nhân nên tránh tập thể dục ngay sau khi điều trị để giảm thiểu nguy cơ dịch chuyển chất làm đầy. Các nốt sần Việc tăng thể tích mô mềm bằng chất làm đầy vùng mặt đòi hỏi các bác sĩ lâm sàng phải xem xét vùng giải phẫu cần điều trị cũng như đặc tính lưu biến của sản phẩm được sử dụng. Chất làm đầy có độ nhớt cao hơn nên được tiêm sâu hơn vào mô dưới da. Khi tiêm quá nông (tức là vào lớp hạ bì), bệnh nhân có nguy cơ bị nổi cục. 7,16 Một yếu tố nguy cơ khác dẫn đến nổi cục là tiêm một lượng lớn sản phẩm. 7 Trong số 2800 trường hợp được nghiên cứu, các nốt sần chiếm 33,7% các biến chứng.3May mắn thay , các nốt sần thường cải thiện khi xoa bóp vùng bị ảnh hưởng. Chúng cũng có thể được điều trị bằng hyaluronidase, phẫu thuật cắt bỏ, thiết bị tần số vô tuyến hoặc laser, và kháng sinh đường uống.7,22,30,70Một số người ủng hộ điều trị bằng steroid, trong khi nhiều người khác khuyên nên tránh cho đến khi nhiễm trùng hoặc ô nhiễm được loại trừ một cách chắc chắn. Điều này là do, khi điều trị các nốt sần do chất làm đầy xuất hiện muộn từ bất kỳ sản phẩm nào, nhiễm trùng cận lâm sàng, ô nhiễm hoặc màng sinh học nghi ngờ luôn phải được xem xét là các nguyên nhân có thể xảy ra. Kháng sinh đường uống như macrolide có hoạt tính chống viêm và điều hòa miễn dịch đa phương thức có thể có giá trị, cũng như hyaluronidase - ngay cả đối với các chất làm đầy không phải HA, nơi nó có thể tạo điều kiện cho sự phân tán nốt sần trong mô. 69 Các nốt sần xuất hiện muộn có thể kháng thuốc điều trị bằng hyaluronidase hơn, đòi hỏi phải điều trị thêm. 7 Nhiều lần điều trị, mỗi lần vài trăm đơn vị. Sử dụng chất làm Trong hơn 4700 ca điều trị được thực hiện với đầy hyaluronic với công nghệ Vycross, 23 bệnh nhân báo cáo xuất hiện các nốt sần muộn (0,5%). Thời gian trung bình từ khi tiêm đến khi hình thành nốt sần là 4 tháng và hầu hết biến mất sau khoảng 6 tuần. 71 Điều thú vị là, 9/23 (39%) bệnh nhân có tác nhân kích hoạt miễn dịch có thể xác định được, chẳng hạn như các triệu chứng giống cúm hoặc các thủ thuật nha khoa. 71Khi quy kết các biến chứng của chất làm đầy cho bất kỳ sản phẩm cụ thể nào, cần phải xem xét rằng các sản phẩm được sử dụng thường xuyên nhất đương nhiên sẽ dẫn đến nhiều báo cáo về biến chứng hơn. Việc so sánh dựa trên bằng chứng giữa các sản phẩm về nguy cơ biến chứng đòi hỏi các nghiên cứu có đối chứng, tiến cứu. U hạt thực sự, cần chẩn đoán mô học, có thể được điều trị bằng 6 Điều trị bằng corticosteroid tiêm nội tổn thương hoặc phẫu thuật cắt bỏ. Tóm lại, nguy cơ hình thành nốt sần có thể giảm thiểu bằng cách lựa chọn sản phẩm chất làm đầy phù hợp với vùng mô mong muốn và thực hiện tiêm với thể tích nhỏ, phân tán sản phẩm đều khắp mô. Hiệu ứng Tyndall: Tiêm HA hoặc các chất làm đầy trong suốt khác ở lớp nông có thể dẫn đến hiệu ứng Tyndall, là hiện tượng da bị đổi màu xanh do sự tán xạ ánh sáng bởi sản phẩm chất làm đầy được tiêm ở lớp nông. 6,16,72 Điều này dễ xảy ra hơn ở những vùng da mỏng như rãnh lệ và các nếp nhăn quanh miệng. 72 Hiệu ứng Tyndall rõ rệt hơn khi tiêm một lượng lớn chất làm đầy vào mô. Để giảm thiểu nguy cơ hiệu ứng Tyndall, nên tránh tiêm quá nông, tiêm một lượng nhỏ chất làm đầy và lựa chọn các sản phẩm có G′ thấp hơn và độ kết dính cao hơn. 12,72 Các lựa chọn điều trị bao gồm sử dụng hyaluronidase, rạch da và đẩy sản phẩm ra ngoài bằng kim nhỏ, và massage mô. 6,72 Các biến cố bất lợi nghiêm trọng Các biến cố bất lợi nghiêm trọng đã được báo cáo có liên quan đến chất làm đầy da mặt bao gồm tổn thương hoặc tắc nghẽn mạch máu dẫn đến hoại tử da, mù lòa và tổn thương thần kinh trung ương."
+          },
+          {
+            "type": "paragraph",
+            "text": "các biến cố hệ thần kinh trung ương (CNS). Một số vị trí giải phẫu khiến bệnh nhân có nguy cơ cao hơn gặp phải các biến chứng nghiêm trọng này, bao gồm vùng giữa hai lông mày, trán, thái dương, nếp gấp mũi má và mũi. 3,73,74Tuy nhiên, tắc mạch máu, hoại tử và di chứng về mắt có thể xảy ra sau khi tiêm vào hầu hết mọi vùng trên mặt. Việc tiêm nhầm vào mạch máu đã được báo cáo rộng rãi trong y văn. 22,53,74-79 Năm 2015, FDA đã ban hành thông báo an toàn liên quan đến việc tiêm nhầm vào mạch máu. 73,80 Việc vô tình tạo ống thông thiếu máu trong động mạch có thể cho phép tiêm chất làm đầy vào hệ thống mạch máu, dẫn đến phản ứng cục bộ hoặc tắc mạch. Người ta đã chứng minh rằng tiêm nhầm vào mạch máu có thể xảy ra với kim và ống thông, 4mặc dù nhiều người cho rằng việc sử dụng ống thông cỡ 22 thích hợp sẽ làm giảm nguy cơ này. Thiếu máu cục bộ mô biểu hiện bằng sự đổi màu từ tím sang xám xanh kèm theo đau không tương xứng với kết quả khám, tiếp theo là sự đổi màu da và/hoặc vết loét. 6,78 Để ngăn ngừa tiêm nhầm vào mạch máu, các bác sĩ lâm sàng đã khuyến cáo nên kéo ngược pít tông để quan sát xem có máu chảy ra không; tuy nhiên, do tính chất nhớt của các sản phẩm chất làm đầy và kim tiêm cỡ nhỏ được sử dụng để tiêm, điều này có thể cho kết quả âm tính giả. 7,75,76Các phương pháp khác được đề xuất để ngăn ngừa tiêm vào mạch máu bao gồm sử dụng áp lực ngón tay lên các vùng có nguy cơ cao hơn, 73giảm thiểu áp lực tiêm, tiêm thể tích nhỏ, sử dụng ống thông 22G bất cứ khi nào có thể hoặc kim có đường kính nhỏ hơn, tiêm epinephrine đồng thời và sử dụng ống tiêm nhỏ hơn để giảm áp lực tiêm. than phiền về cơn đau dữ dội. 4,73,74,76 Việc tiêm thuốc nên dừng ngay lập tức nếu có bất kỳ 76 Gần đây, kỹ thuật siêu âm tần số cao đã được khuyến nghị sử dụng trong quá trình... Các thủ thuật tiêm chất làm đầy nhằm giúp tránh tiêm nhầm vào mạch máu. Hoại tử có thể xảy ra do tiêm vào mạch máu cũng như do chèn ép hoặc tổn thương mô liên quan đến 81 sản phẩm chất làm đầy. Các triệu chứng thị giác là một tác dụng phụ đáng sợ khi tiêm chất làm đầy. Trường hợp mù lòa đầu tiên do tiêm vào da đầu được báo cáo vào năm 1963. 76,82Cơ chế của thị giác 73 Tình trạng tổn thương thị lực được cho là do tiêm nhầm sản phẩm vào động mạch nhãn dẫn đến sự thoái lui cầu và/hoặc động mạch võng mạc trung tâm, cuối cùng dẫn đến hình thành các vi tắc mạch lan rộng đến võng mạc. 7,83 Đã có một số trường hợp được báo cáo trong y văn về mất thị lực một phần hoặc toàn bộ, một số trường hợp kèm theo các triệu chứng thần kinh trung ương. 3,4,76Beleznay và cộng sự đã xác định được 48 trường hợp mới trong y văn từ tháng 1 năm 2015 đến tháng 9 năm 2018. Các vùng có nguy cơ cao gây tổn thương thị lực bao gồm vùng mũi (56,3%), vùng giữa hai lông mày (27,1%), trán (18,8%) và nếp gấp mũi má (14,6%), trong đó chất làm đầy axit hyaluronic là sản phẩm được sử dụng phổ biến nhất (81,3%) - phản ánh thực tế là phần lớn các mũi tiêm chất làm đầy trên toàn thế giới đều là axit hyaluronic. Các nghiên cứu trước đây đã xác định mỡ tự thân là sản phẩm phổ biến nhất gây tổn thương thị lực, 4,74,76 điều này có thể liên quan đến các kỹ thuật gây chấn thương nhiều hơn và liều lượng lớn hơn được sử dụng trong những ngày đầu của phương pháp ghép mỡ. Các triệu chứng suy giảm thị lực phổ biến nhất bao gồm mất thị lực, đau, liệt vận nhãn và sụp mí mắt. Khoảng 43,8% bệnh nhân có kèm theo các thay đổi về da và 18,8% bệnh nhân cũng có các thay đổi ở hệ thần kinh trung ương như các triệu chứng giống đột quỵ hoặc nhồi máu não trên hình ảnh chụp chiếu. 4Mười bệnh nhân hồi phục hoàn toàn và tám bệnh nhân hồi phục một phần thị lực. 4 Điều quan trọng là phải phân biệt giữa các cơn co thắt thị giác do mạch máu và các cơn tắc nghẽn/ thuyên tắc mạch máu. Các cơn co thắt thị giác tương tự như chứng đau nửa đầu hoặc đau nửa đầu kèm theo các triệu chứng khác."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các triệu chứng tiền triệu chứng thường tự khỏi, trong khi các biến cố tắc mạch/thuyên tắc mạch máu nghiêm trọng 84 hơn và thường gây ra hậu quả lâu dài và tàn phá. Võng mạc được cho là chỉ có thể tồn tại khoảng 90 phút nếu không được cung cấp đủ máu, mặc dù một số người cho rằng chỉ cần 15 phút cũng có thể dẫn đến tổn thương vĩnh viễn. 4,85Do đó, các bác sĩ lâm sàng nên có sẵn kế hoạch hành động để xử lý bất kỳ hậu quả bất lợi nghiêm trọng nào. Phương pháp tiêm hyaluronidase vào sau nhãn cầu đã được đề xuất như một phương pháp điều trị mù lòa do tắc nghẽn động mạch võng mạc; tuy nhiên, cho đến nay, chưa có báo cáo nào được xác minh với mức độ bằng chứng cao về việc mù lòa được đảo ngược bằng kỹ thuật này. 56,86Các phác đồ đã được phát triển bao gồm thở vào túi giấy để thúc đẩy giãn mạch, xoa bóp mắt, tiêm heparin, steroid toàn thân và kháng sinh. 4,87Timolol bôi tại chỗ cũng đã được khuyến cáo. Các lựa chọn bổ sung mà các bác sĩ nhãn khoa hoặc các chuyên gia khác có thể xem xét bao gồm chọc hút dịch tiền phòng, glyceryl trinitrate dưới lưỡi, oxy cao áp, tiêm trực tiếp hyaluronidase vào mạch máu hoặc tĩnh mạch cùng với urokinase, acetazolamide tiêm tĩnh mạch, mannitol hoặc prostaglandin. 4Việc sử dụng thuốc mỡ nitroglycerin gây tranh cãi, với một số khuyến cáo bôi thuốc lên vùng bị ảnh hưởng hai đến ba lần mỗi ngày miễn là bệnh nhân không bị đau đầu hoặc chóng mặt 6,81,88 và những lo ngại khác rằng nó có thể làm chuyển hướng máu ra khỏi vùng thiếu máu cục bộ. Bệnh nhân gặp phải các biến cố bất lợi nghiêm trọng như suy giảm thị lực nên được đánh giá toàn diện về nhãn khoa và thần kinh, vì gần đây có lo ngại rằng nhồi máu não và các bệnh lý thần kinh trung ương khác có thể phổ biến hơn so với nhận thức trước đây. 89-96Trong trường hợp thích hợp, những bệnh nhân không đáp ứng tốt với điều trị nên được chuyển ngay đến phòng cấp cứu. Việc xác định phương pháp điều trị nào hiệu quả và phương pháp nào không hiệu quả bị cản trở bởi thực tế là... Việc phân tích các biến chứng thủ thuật về bản chất là hồi cứu và dựa trên kinh nghiệm cá nhân. 97 Quy trình xử lý tắc nghẽn mạch máu bằng chất làm đầy Mỗi bác sĩ lâm sàng cần có quy trình cụ thể để xử lý các trường hợp tiêm chất làm đầy vào mạch máu, hoại tử da và/hoặc các triệu chứng thị giác. Điều quan trọng là nhân viên phòng khám phải được đào tạo bài bản về các dấu hiệu và triệu chứng cần lưu ý trong trường hợp bệnh nhân gọi điện bày tỏ lo ngại sau khi tiêm chất làm đầy. 7 Cho đến nay, chưa có tiêu chuẩn chăm sóc được chấp nhận dựa trên bằng chứng nào để điều trị cho những bệnh nhân này; tuy nhiên, có những khuyến nghị của chuyên gia và sự đồng thuận. 4,54 Việc tiêm nên dừng ngay lập tức nếu có bất kỳ lo ngại nào về các tác dụng phụ nghiêm trọng. Nếu có các triệu chứng về thị giác, lý tưởng nhất là đánh giá và ghi lại những thay đổi về thị giác và xác nhận chẩn đoán trước khi can thiệp, mặc dù điều này không nên làm trì hoãn đáng kể các can thiệp. 4,96 Khi xem xét tắc nghẽn mạch máu với nguy cơ hoại tử da sắp xảy ra, nên tiêm hyaluronidase nhanh chóng với liều lượng từ 10 đến 20 đơn vị trên 0,1 mL chất làm đầy HA được tiêm, tối đa vài trăm đơn vị. 20,78,81 Hyaluronidase nên được tiêm tại vị trí đặt chất làm đầy. 96 Có thể tiêm hyaluronidase lặp lại mỗi giờ cho đến khi khỏi bệnh. 98 Hiện tại, vẫn chưa chắc chắn liệu động học của việc tiêm hyaluronidase vào vùng sau nhãn cầu và quá trình vận chuyển qua động mạch sau đó có thể đạt được nồng độ hyaluronidase cục bộ cần thiết và duy trì nó để hòa tan cục tắc mạch do chất làm đầy trong hệ thống động mạch võng mạc-nhãn cầu hay không. 86,99 Đối với bệnh nhân có triệu chứng về thị giác, cũng có thể thử tiêm hyaluronidase vào các hõm trên ổ mắt và trên ròng rọc, với mục đích đặt ống thông động mạch và đẩy hyaluronidase ngược dòng đến vị trí tác dụng cần thiết. 4,83,96,100 Kết luận: Phẫu thuật nâng mô mềm là một phần quan trọng trong lĩnh vực thẩm mỹ. Có nhiều lựa chọn khác nhau để đưa ra quyết định tối ưu cho từng tình trạng lâm sàng cụ thể. Các sản phẩm chất làm đầy được các cơ quan quản lý như FDA Hoa Kỳ phê duyệt đều an toàn và hiệu quả trong việc đạt được kết quả thẩm mỹ mong muốn. Việc tiêm chất làm đầy nên được thực hiện bởi các bác sĩ được đào tạo bài bản và có hiểu biết sâu sắc về giải phẫu khuôn mặt. Hơn nữa, người thực hiện tiêm cần phải nhận thức rõ về các tác dụng phụ có thể xảy ra và phải có kế hoạch xử lý, đặc biệt là đối với tắc nghẽn mạch máu và hoại tử da nghiêm trọng."
           }
         ]
       },
       {
         "id": "u2_s3",
         "code": "2.3",
-        "title": "Ứng dụng Điều trị Chứng Tăng tiết Mồ hôi Lòng bàn tay & Nách",
+        "title": "Độc tố Botulinum: Dược lý, Kỹ thuật Tiêm & Tăng tiết Mồ hôi (Phần 3)",
         "blocks": [
           {
             "type": "subheading",
-            "text": "Giảm đau bằng chườm lạnh và định vị theo nghiệm pháp Minor"
+            "text": "CHƯƠNG 4"
           },
           {
             "type": "paragraph",
-            "text": "Tiêm độc tố botulinum trong bì vùng nách hoặc lòng bàn tay mang lại hiệu quả giảm tiết mồ hôi kéo dài nhiều tháng; tại lòng bàn tay rất nhạy cảm, sử dụng đá lạnh áp trực tiếp trước mỗi mũi tiêm giúp kiểm soát cơn đau hiệu quả."
+            "text": "Các thiết bị laser và ánh sáng trong thẩm mỹ Thuốc Những điểm nổi bật của chương Jordan V. Wang, MD, MBE, MBA, Nazanin Saedi, MD Việc sử dụng laser, ánh sáng và các thiết bị dựa trên năng lượng trong y học thẩm mỹ đã phát triển theo cấp số nhân trong những năm gần đây. Công nghệ ánh sáng xung cường độ cao (IPL) là một trong những thiết bị đa năng và được sử dụng rộng rãi nhất trong da liễu thẩm mỹ, với các ứng dụng trong điều trị lão hóa da do ánh nắng mặt trời, giãn mao mạch, triệt lông và nhiều tình trạng da khác. Liệu pháp quang nhiệt chọn lọc là quá trình sử dụng tia laser với bước sóng năng lượng cụ thể để nhắm mục tiêu vào một cấu trúc nhất định trong mô. Các loại laser thẩm mỹ bao gồm thiết bị xâm lấn và không xâm lấn, cả hai đều có thể được chia nhỏ để giảm thời gian phục hồi. Bên cạnh các thiết bị laser và ánh sáng, các thiết bị năng lượng sử dụng công nghệ tần số vô tuyến, siêu âm và vi sóng cũng có ứng dụng thẩm mỹ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lĩnh vực y học thẩm mỹ đã tiếp tục phát triển trong những năm gần đây, đặc biệt là khi công nghệ đằng sau các thiết bị laser, ánh sáng và năng lượng ngày càng được cải tiến. Những thủ thuật từng được coi là mang tính cách mạng và tiên phong nay đã trở thành những phương pháp điều trị thẩm mỹ hiện đại chủ yếu. Năm 2017, các thành viên của Hiệp hội Phẫu thuật Da liễu Hoa Kỳ (ASDS) đã thực hiện gần 3,3 triệu ca thủ thuật laser, ánh sáng và năng lượng, tăng đáng kể so với 2 triệu ca vào năm 2012. <sup>1</sup> Với việc áp dụng rộng rãi và sử dụng thường xuyên các thiết bị này, các bác sĩ thẩm mỹ cần phải làm quen với các công nghệ thường được sử dụng trong lĩnh vực này. Chương này sẽ cung cấp tổng quan về các thiết bị laser, ánh sáng và năng lượng thường được sử dụng trong y học thẩm mỹ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bối cảnh Việc sử dụng công nghệ laser trong y học thẩm mỹ bắt nguồn từ những năm 1960 khi Theodore Maiman phát triển chiếc laser đầu tiên để ứng dụng lâm sàng. Vài năm sau, Tiến sĩ Leon Goldman đã chứng minh việc sử dụng laser cho một số ứng dụng da liễu, bao gồm xóa hình xăm và phá hủy tổn thương da. Vào những năm 1980, các bác sĩ R. Rox Anderson và John Parrish đã công bố lý thuyết về quang nhiệt phân chọn lọc, một quá trình mà bước sóng có năng lượng cụ thể có thể được sử dụng để nhắm mục tiêu và phá hủy một cấu trúc cụ thể trong da một cách có chọn lọc. 2,3Kể từ đó, kho công cụ da liễu đã mở rộng theo cấp số nhân để bao gồm vô số thiết bị laser, ánh sáng và năng lượng với các ứng dụng trong da liễu thẩm mỹ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Công nghệ ánh sáng xung cường độ cao (IPL) là một trong những thiết bị được sử dụng phổ biến và đa năng nhất trong y học thẩm mỹ. Công nghệ IPL sử dụng đèn flash xenon để phát ra xung ánh sáng khả kiến cường độ cao, phổ rộng, thường nằm trong phạm vi phổ điện từ từ 400 đến 1200 nm. Làm mát lớp biểu bì bằng phương pháp tiếp xúc, gel nước và/hoặc luồng khí lạnh cưỡng bức từ bên ngoài là rất quan trọng để bảo vệ lớp biểu bì bên trên trong quá trình điều trị. Trái ngược với laser chỉ phát ra một bước sóng năng lượng duy nhất, IPL có thể được sử dụng để điều trị nhiều bệnh lý về da nhờ vào dải bước sóng rộng được phát ra trong quá trình điều trị. Tuy nhiên, tính không chọn lọc này chính là lý do tại sao IPL thường không phải là phương pháp điều trị hoàn hảo cho bất kỳ rối loạn da cụ thể nào. Vì IPL có thể cải thiện nhiều vấn đề về da, bao gồm cả giãn mao mạch và rối loạn sắc tố, nên nó thường được sử dụng để điều trị các dấu hiệu tổn thương da do ánh nắng mặt trời (Hình 4.1). Các nghiên cứu đã báo cáo sự cải thiện khoảng 50% đến 75% ở cả thành phần mạch máu và sắc tố với tỷ lệ tác dụng phụ tương đối thấp và có thể chấp nhận được. 4Bộ lọc cắt cũng có thể được sử dụng để nhắm mục tiêu vào các cấu trúc và chất hấp thụ ánh sáng cụ thể, chẳng hạn như bộ lọc 550 hoặc 560 nm để điều trị giãn mao mạch. Các ứng dụng phổ biến khác của IPL bao gồm triệt lông bằng ánh sáng, trị mụn trứng cá, bệnh trứng cá đỏ và nám da. Các bác sĩ phải đảm bảo sự chồng chéo thích hợp của các xung để tránh \"vệt sọc\", có thể biểu hiện ở sự hiện diện của vùng da không được điều trị giữa các vùng được điều trị. Vệt sọc có thể đặc biệt dễ thấy với các kỹ thuật điều trị một lần; Việc sử dụng nhiều lần chiếu tia ở các góc độ khác nhau có thể giúp giảm thiểu nguy cơ này. Cần thận trọng ở những người có làn da sẫm màu hoặc da rám nắng, vì những bệnh nhân này dễ bị bỏng da và thay đổi sắc tố da hơn khi điều trị bằng IPL. Thông thường, bệnh nhân sẽ cảm thấy thoải mái hơn nhờ làm mát bằng tiếp xúc hoặc gây tê tại chỗ. Đối với hầu hết các trường hợp, cần một loạt các liệu trình điều trị IPL để đạt được kết quả mong muốn. Các liệu trình thường được thực hiện cách nhau 4 đến 6 tuần cho đến khi đạt được kết quả tối ưu, và có thể cần điều trị bổ sung vài tháng một lần sau đó."
           },
           {
             "type": "image",
-            "file": "img_009.jpg",
-            "figureCode": "Hình 2.4",
-            "caption": "Sử dụng đá lạnh làm tê tại chỗ để giảm đau khi tiêm độc tố botulinum điều trị tăng tiết mồ hôi lòng bàn tay.",
-            "source": ""
+            "file": "img_030.jpg",
+            "width": 997,
+            "height": 480,
+            "figureCode": "Hình tr.95",
+            "caption": "HÌNH 4.1 (A) Tổn thương do ánh sáng trên ngực được điều trị bằng một liệu trình ánh sáng xung cường độ cao sử dụng bộ lọc 515 nm với các thiết lập sau: mật độ năng lượng 12 J/cm2 , độ rộng xung 10 ms, làm mát 18°C. (B) Theo dõi sau 4 tuần. Lưu ý hiện tượng “sọ",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép từ Chung KC. Grabb và Smith's Plastic Surgery. Ấn bản thứ 8.) Philadelphia, PA: Wolters Kluwer; 2019.)"
+          },
+          {
+            "type": "image",
+            "file": "img_031.jpg",
+            "width": 997,
+            "height": 401,
+            "figureCode": "Hình tr.95",
+            "caption": "HÌNH 4.2 Vết bớt rượu vang trước (A) và sau (B) nhiều lần điều trị bằng laser nhuộm xung.",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép từ Chung KC. Phẫu thuật thẩm mỹ của Grabb và Smith. Ấn bản thứ 8. Philadelphia, PA: Wolters Kluwer; 2019.) Điều trị tổn thương mạch máu bằng laser: Tổn thương mạch máu là những vấn đề thường gặp ở bệnh nhân thẩm mỹ. Những vấn đề này có thể bao gồm ban đỏ nền, giãn mao mạch, chứng rối loạn sắc tố da Civatte, tĩnh mạch nhỏ ở chân và bớt rượu vang. Theo truyền thống, laser nhuộm xung (PDL) là loại laser điển hình được sử dụng để điều trị những vấn đề này (Hình 4.2). Tuy nhiên, các loại laser khác cũng có thể được sử dụng, bao gồm cả laser kali 532 nm."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép của Hall JC, Hall JB. Cẩm nang bệnh da liễu của Sauer. Ấn bản thứ 11. Philadelphia, PA: Wolters Kluwer; 2017.)"
+          },
+          {
+            "type": "image",
+            "file": "img_032.jpg",
+            "width": 997,
+            "height": 349,
+            "figureCode": "Hình tr.96",
+            "caption": "Hình minh họa trang 96 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "2",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           }
         ]
       }
@@ -171,80 +873,455 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "3",
-    "order": 3,
     "label": "Chương 3",
-    "shortLabel": "Ch.3",
     "title": "Nâng Mô mềm & Chất làm đầy: Giải phẫu Mạch máu, HA & An toàn",
-    "meta": "Ch.3 · Bản đồ mạch máu mặt, kỹ thuật tiêm thuận/ngược chiều và phục hồi thể tích đa vùng",
     "sections": [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Bản đồ Hệ Mạch máu Mặt & Vùng Nguy hiểm",
+        "title": "Nâng Mô mềm & Chất làm đầy: Giải phẫu Mạch máu, HA & An toàn",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Phòng ngừa thuyên tắc mạch máu và mù lòa"
+            "type": "paragraph",
+            "text": "HÌNH 4.3 Hình xăm tự làm trước (A) và sau (B) khi xóa bằng laser."
           },
           {
             "type": "paragraph",
-            "text": "Trước khi tiêm chất làm đầy, bác sĩ bắt buộc phải thuộc lòng đường đi của động mạch mặt, động mạch góc, động mạch mũi bên, động mạch môi trên/dưới và các nhánh trên ổ mắt – trên ròng rọc thuộc hệ động mạch mắt."
+            "text": "Công nghệ PDL ban đầu được phát triển để điều trị dị dạng mao mạch và bớt rượu vang, nhưng việc sử dụng nó đã mở rộng sang điều trị các tổn thương mạch máu có nhiều nguyên nhân khác nhau. Các laser ban đầu phát ra ánh sáng 577 nm; các thiết bị hiện đại phát ra 585 hoặc 595 nm để cho phép thâm nhập sâu hơn vào mô (lên đến 1,2 mm). Các thông số điều trị có thể được điều chỉnh để tạo ra các phản ứng cụ thể theo thời gian phục hồi sau điều trị và hiệu quả lâm sàng mong muốn. Ví dụ, thời gian xung ngắn hơn có thể gây ra xuất huyết dưới da do đông máu nội mạch, nhưng cũng có thể hiệu quả hơn trong điều trị các tổn thương. Ngược lại, thời gian xung dài hơn có thể mang lại thời gian phục hồi ngắn hơn, nhưng có thể cần nhiều lần điều trị để đạt được kết quả lâm sàng mong muốn. Việc bổ sung xếp chồng xung cũng có thể giúp cải thiện hiệu quả lâm sàng. Các bác sĩ phải đảm bảo sự chồng chéo thích hợp của các xung để tránh \"dấu chân\", xuất hiện dưới dạng mô hình giống như tổ ong khi có vùng da không được điều trị giữa các vòng tròn được điều trị. Gần đây, ánh sáng 585 nm đã được phát triển với laser diode, để tránh sử dụng bộ dụng cụ nhuộm, và 6 kết hợp với tay cầm quét. Laser KTP ban đầu được tạo ra bằng cách cho ánh sáng của laser Nd:YAG 1064 nm đi qua tinh thể KTP, làm tăng gấp đôi tần số và giảm một nửa bước sóng. Bước sóng thu được sẽ bị hấp thụ cạnh tranh bởi melanin, oxyhemoglobin và sắc tố hình xăm. Do đó, rối loạn sắc tố sau thủ thuật có thể là một tác dụng phụ, đặc biệt khi điều trị cho da sẫm màu hoặc những người rám nắng. Đối với nhiều loại laser KTP, một tấm sapphire lạnh hoặc cửa sổ kính được sử dụng để làm mát bề mặt da và bảo vệ khỏi tổn thương biểu bì. Đường kính chùm tia nhỏ thường gây ra ít tác dụng phụ hơn so với PDL, bao gồm bầm tím, sưng tấy, đau và đỏ da. Mặc dù PDL xung dài đã được chứng minh là đạt hiệu quả tốt hơn trong việc loại bỏ các mao mạch giãn trên mặt, nhưng bệnh nhân thường thích điều trị nhiều lần bằng KTP hơn do ít 8 tác dụng phụ hơn. Laser Nd:YAG là một loại laser khác thường được sử dụng để điều trị các tổn thương mạch máu, do khả năng xuyên sâu hơn và ái lực với melanin thấp hơn. Tuy nhiên, bước sóng 1064 nm có khả năng hấp thụ hemoglobin thấp hơn đáng kể so với laser PDL và KTP, điều này làm tăng hiệu quả điều trị."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc sử dụng nhiều liều năng lượng hoặc nhiều lần điều trị thường là cần thiết. Khả năng xuyên sâu hơn cho phép điều trị các mạch máu có đường kính lớn hơn, thường có màu sẫm hơn và nằm sâu hơn trong mô. Ví dụ về các mục tiêu thích hợp bao gồm các tĩnh mạch nhỏ trên môi và giãn mao mạch quanh mắt. Sự hấp thụ hạn chế của melanin biểu bì làm cho laser Nd:YAG an toàn đối với tông màu da sẫm, trong khi các bước sóng khác có thể dẫn đến thay đổi sắc tố sau điều trị ở những người này. Khi sử dụng liều năng lượng cao hơn và thời gian xung dài hơn, các bác sĩ phải thận trọng với khả năng làm nóng thể tích và gây tổn thương mô lân cận. Điều này làm cho việc làm mát càng trở nên quan trọng hơn để bảo vệ lớp biểu bì khỏi tổn thương nhiệt và sẹo, đồng thời kiểm soát sự khó chịu cho bệnh nhân."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều trị tổn thương sắc tố bằng laser: Với sự phổ biến rộng rãi của laser chuyển mạch chất lượng, hay laser Q-switch (QS), vào những năm 1980, việc điều trị các tổn thương sắc tố trên da đã được cách mạng hóa. Những loại laser này nhanh chóng trở thành phương pháp điều trị tiêu chuẩn và vẫn được duy trì cho đến nhiều thập kỷ sau đó. Với phương pháp quang nhiệt phân hủy chọn lọc, cần phải cung cấp đủ năng lượng cho vùng hấp thụ ánh sáng mục tiêu với thời lượng xung ngắn hơn hoặc bằng thời gian thư giãn nhiệt của nó. Một xung năng lượng mạnh được cung cấp trong khoảng thời gian ngắn này gây ra sự giãn nở và co lại nhanh chóng của vùng mục tiêu, tiếp theo là sự phân mảnh cơ học của các hạt sắc tố thông qua hiệu ứng quang âm. Các hạt sắc tố sau đó được giải phóng vào không gian ngoại bào và được loại bỏ qua hệ thống bạch huyết. Laser xung ngắn (QS) cung cấp khả năng nhắm mục tiêu chính xác vào các thể sắc tố để phá hủy. Laser QS từ lâu đã là một phương pháp điều trị hiệu quả để làm sáng các đốm nâu trên da. Ở những người có tông da trung bình đến tối, nên sử dụng mức năng lượng thấp hơn để giảm nguy cơ tăng hoặc giảm sắc tố sau viêm. Laser Nd:YAG 1064 nm QS cũng có thể được sử dụng cho tông da tối hơn. Mục tiêu điều trị là làm xám hoặc trắng da ngay lập tức do làm nóng nhanh chất hấp thụ ánh sáng mục tiêu. Các đốm nâu sau đó sẽ sẫm màu hơn trong vài ngày trước khi nhạt dần hoặc biến mất. Việc điều trị các đốm nâu dạng cà phê sữa thường cho kết quả không đồng nhất, do đó bệnh nhân cần được tư vấn phù hợp. Các tổn thương ban đầu có thể mờ đi, nhưng thường tái phát theo thời gian. Mặc dù có những tiến bộ trong y học và laser, nám da vẫn là một rối loạn sắc tố khó điều trị với kết quả chỉ ở mức khiêm tốn. Mặc dù liệu pháp laser có thể làm sáng sắc tố liên quan đến nám da, nhưng vẫn khó đạt được sự thuyên giảm lâu dài ngay cả khi kết hợp với việc bảo vệ da khỏi ánh nắng mặt trời nghiêm ngặt và sử dụng các chất làm sáng da tại chỗ. Các nghiên cứu quy mô lớn hơn có thể tập trung vào việc kết hợp điều trị nám da bằng laser với axit kojic, bakuchiol và các chế phẩm axit tranexamic dạng uống, tiêm trong da và bôi ngoài da."
           },
           {
             "type": "image",
-            "file": "img_010.jpg",
-            "figureCode": "Hình 3.1",
-            "caption": "Sơ đồ giải phẫu hệ thống động mạch và tĩnh mạch vùng mặt liên quan đến an toàn tiêm filler.",
-            "source": ""
+            "file": "img_033.jpg",
+            "width": 997,
+            "height": 561,
+            "figureCode": "Hình tr.98",
+            "caption": "HÌNH 4.4 So sánh giữa phương pháp phủ laser liên tục (hoàn toàn) và phương pháp phủ laser từng phần.",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           },
           {
-            "type": "callout",
-            "style": "warning",
-            "text": "Nguyên tắc an toàn: Luôn tiêm chậm với áp lực thấp, giữ đầu kim/cannula di chuyển liên tục (trừ bolus sát xương đã kiểm soát) và trang bị sẵn hyaluronidase."
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép từ Chung KC. Phẫu thuật thẩm mỹ của Grabb và Smith. Ấn bản thứ 7. Philadelphia, PA: Wolters Kluwer; 2014.) Gần đây, laser picosecond (PS) đã được phát triển và thương mại hóa rộng rãi để điều trị các tổn thương sắc tố và hình xăm. Loại laser này cung cấp năng lượng trong phạm vi picosecond, tức là một phần nghìn tỷ giây. Mặc dù laser PS đã có mặt trên thị trường vài năm nay, nhưng chi phí cao là rào cản lớn đối với việc ứng dụng rộng rãi của chúng. Hiện nay, lĩnh vực này đang chứng kiến sự gia tăng các nghiên cứu khoa học trong y văn chứng minh hiệu quả lâm sàng của chúng. Laser PS đã được chứng minh là có hiệu quả trong điều trị nhiều tổn thương và rối loạn sắc tố khác nhau, bao gồm các đốm nâu do ánh nắng mặt trời, nevus of Ota, nám da và các đốm cà phê sữa. 9-13 Xóa hình xăm bằng laser Các liệu pháp xóa hình xăm bằng laser gần đây đã chứng kiến sự gia tăng nhu cầu. Năm 2017, chỉ riêng các thành viên của ASDS đã thực hiện khoảng 85.000 ca xóa hình xăm bằng laser, ánh sáng và năng lượng. <sup>1</sup> Với công nghệ được cải tiến và kiến thức ngày càng tăng về điều trị sắc tố hình xăm, kết quả lâm sàng tiếp tục được cải thiện. Bước đầu tiên trong điều trị hình xăm là đánh giá đúng sắc tố vì các sắc tố khác nhau hấp thụ ưu tiên các bước sóng ánh sáng cụ thể. Do đó, mục tiêu tối ưu hóa điều trị là nhắm mục tiêu chính xác vào màu sắc phù hợp. Sự tăng nhiệt độ nhanh chóng của chất hấp thụ ánh sáng được nhắm mục tiêu dẫn đến sóng áp suất vượt quá độ bền kéo của hạt sắc tố, khiến nó vỡ thành các mảnh nhỏ hơn. Thời gian xung ngắn cho phép phá hủy sắc tố bằng quang âm và quang cơ học đồng thời tránh gây ra tổn thương nhiệt đáng kể. So với melanin, sắc tố hình xăm có thời gian thư giãn nhiệt ngắn hơn đáng kể, vì vậy thời gian xung ngắn hơn, đặc biệt là trong phạm vi picosecond, có thể chứng tỏ hiệu quả hơn.<sup> 14,15</sup> Trong nhiều năm, laser xung nano giây QS được coi là tiêu chuẩn điều trị cho việc xăm hình."
+          },
+          {
+            "type": "paragraph",
+            "text": "xóa. 16Các bước sóng phổ biến nhất của thiết bị laser để xóa hình xăm là 1064, 532, 694 và 755 nm. 17-19Laser Nd:YAG 1064 nm có thể điều trị hình xăm màu đen, xanh đậm và nâu, trong khi laser 532 nm với tần số gấp đôi có thể điều trị hình xăm màu nâu, đỏ, cam và vàng. Laser alexandrite 755 nm có thể điều trị hiệu quả các màu đen, xanh dương và xanh lá cây, trong khi laser ruby 694 nm có thể loại bỏ màu đen, xanh dương, xanh lá cây và tím. Một số màu khác có thể cho kết quả không đồng nhất, bao gồm tím, xanh lá cây, vàng và đỏ. Các sắc tố màu da rất khó điều trị. Một hiện tượng thường gặp khi điều trị chúng là hiện tượng sẫm màu bất thường ngay sau một xung laser duy nhất. Điều này là do sự chuyển đổi từ trạng thái oxy hóa sang trạng thái khử trong sắc tố hình xăm. Sự phát triển và thương mại hóa gần đây của laser PS được cho là đã dẫn đến kết quả điều trị tốt hơn trong việc xóa hình xăm 9 (Hình 4.3). Ngay cả những sắc tố hình xăm cứng đầu trước đây cũng đã được chứng minh là có phản ứng tốt hơn. Công nghệ này tận dụng thời gian thư giãn nhiệt ngắn của sắc tố hình xăm bằng cách cung cấp năng lượng trong thời gian ngắn hơn so với laser nano giây QS truyền thống. Với laser PS, có thể sử dụng mức năng lượng thấp hơn với số lần điều trị tổng thể ít hơn cho hầu hết các hình xăm. 20-22Tuy nhiên, một nghiên cứu gần đây cho thấy không có sự khác biệt về kết quả lâm sàng giữa laser QS và PS, mặc dù ít đau hơn với laser PS. 23Cần có thêm các nghiên cứu ngẫu nhiên và có đối chứng quy mô lớn hơn để xác định vai trò của laser PS trong việc xóa hình xăm bằng laser."
+          },
+          {
+            "type": "image",
+            "file": "img_034.jpg",
+            "width": 997,
+            "height": 672,
+            "figureCode": "Hình tr.100",
+            "caption": "HÌNH 4.5 Tái tạo bề mặt da bằng laser. Điều trị nếp nhăn quanh miệng và rối loạn sắc tố bằng laser CO2 phân đoạn. Ngay sau khi điều trị, có hiện tượng chảy máu li ti do điều trị vi mô.",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "khu vực."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép từ Chung KC. Phẫu thuật thẩm mỹ của Grabb và Smith. Ấn bản thứ 7. Philadelphia, PA: Wolters Kluwer; 2014.) Việc sử dụng perfluorodecalin bôi ngoài da cũng đã được nghiên cứu để cải thiện hiệu quả xóa hình xăm bằng laser. Thuốc này đã được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) phê duyệt để sử dụng với nhiều bước sóng khác nhau của laser QS và PS. Perfluorodecalin có dạng miếng dán tẩm thuốc, giúp bảo vệ biểu bì khỏi tổn thương nhiệt. Nó cũng làm giảm sự tán xạ ánh sáng quang học để cho phép laser thâm nhập sâu hơn vào mô. Với miếng dán này, có thể thực hiện nhiều lần chiếu laser trong một buổi điều trị, dẫn đến việc xóa hình xăm nhanh hơn và tăng sự hài lòng của bệnh nhân. 24,25 Triệt lông bằng laser Lông mặt và lông cơ thể không mong muốn hoặc quá nhiều là mối lo ngại phổ biến của bệnh nhân. Mặc dù theo truyền thống, các khiếu nại này xuất phát từ bệnh nhân nữ, nhưng nam giới cũng chiếm một bộ phận quan trọng. Tình trạng mọc lông quá mức có thể là dấu hiệu của rối loạn nội tiết, mất cân bằng hormone và tác dụng phụ của thuốc, và các bác sĩ nên nhớ đánh giá bệnh nhân về những nguyên nhân tiềm ẩn này trước khi thực hiện bất kỳ thủ thuật triệt lông bằng laser nào. Bệnh nhân có thể đã thử các phương pháp tạm thời trước khi tư vấn, chẳng hạn như cạo, nhổ, waxing và sử dụng kem tẩy lông hóa học, và thiết bị laser có thể mang lại giải pháp triệt lông hiệu quả, đáng tin cậy và lâu dài hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khái niệm triệt lông bằng ánh sáng xoay quanh việc truyền năng lượng một cách chọn lọc đến vùng da nhạy cảm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tia laser này tác động lên nang tóc. Nó làm nóng vùng mục tiêu nhằm phá hủy các tế bào gốc nang tóc. Tổn thương không chọn lọc đến các mô xung quanh cũng được giảm thiểu. Thân tóc, lớp vỏ ngoài của ống dẫn tóc và ma trận nang tóc cũng là mục tiêu của melanin. Tia laser alexandrite xung dài 755 nm, ruby xung dài 694 nm, Nd:YAG xung dài 1064 nm, diode xung dài 810 nm và IPL đều có thể 26 được sử dụng để nhắm đến mục tiêu thích hợp. Lông dày và sẫm màu dễ triệt hơn bằng phương pháp quang triệt lông, trong khi lông mỏng và nhạt màu khó triệt hơn. Màu da của bệnh nhân cũng ảnh hưởng đến hiệu quả và tác dụng phụ. Màu da sáng hơn có thể giúp nhắm mục tiêu chính xác hơn vào melanin liên quan đến nang tóc thay vì cạnh tranh với melanin của lớp biểu bì liền kề hoặc phía trên. Vì lý do này, không nên điều trị cho bệnh nhân có làn da rám nắng để giảm nguy cơ bỏng, sẹo và rối loạn sắc tố. Làm mát lớp biểu bì đầy đủ rất quan trọng để bảo vệ các mục tiêu không mong muốn khỏi nhiệt độ quá cao. Laser Nd:YAG 1064 nm có thể được sử dụng cho các kiểu hình da tối màu hơn do khả năng hấp thụ melanin ở lớp biểu bì giảm. 27Tuy nhiên, có thể cần năng lượng cao hơn, điều này có thể gây đau nhiều hơn và giảm hiệu quả. Vì chất hấp thụ ánh sáng mục tiêu là melanin trong tóc, bệnh nhân nên được hướng dẫn tránh tẩy lông bằng sáp, nhổ lông và dùng chỉ trước khi điều trị. Nên cạo lông trước khi thực hiện thủ thuật để giữ cho mục tiêu nằm trong lớp hạ bì và loại bỏ lớp lông phủ trên bề mặt da, vì lông phủ có thể gây nhiệt và tổn thương không mong muốn cho lớp biểu bì. Điểm kết thúc của điều trị là phù nề quanh nang lông. Hiện tượng bạc màu của lớp biểu bì là dấu hiệu đáng ngại của tổn thương nhiệt không đặc hiệu, có thể cho thấy sự phồng rộp và hoại tử sau đó. Một liệu trình điều trị điển hình cần nhiều lần điều trị, chẳng hạn như từ 3 đến 8 lần điều trị cách nhau từ 4 đến 10 tuần. Sau 6 tháng theo dõi, đã chứng minh được hiệu quả giảm lông từ 70% đến 90%. 28"
+          },
+          {
+            "type": "image",
+            "file": "img_035.jpg",
+            "width": 997,
+            "height": 987,
+            "figureCode": "Hình tr.102",
+            "caption": "HÌNH 4.6 Sẹo dạng sàng sau thủ thuật tái tạo bề mặt.",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép của Krakowski AC, Shumaker PR. Cuốn sách về vết sẹo. Ấn bản lần thứ nhất. Philadelphia, PA: Wolters Kluwer; 2018.) Vì triệt lông bằng laser là thủ thuật được thực hiện phổ biến nhất trong các vụ kiện liên quan đến tổn thương thứ phát do phẫu thuật laser trên da, nên các bác sĩ cần hết sức thận trọng. 29Sự an toàn và hiệu quả phụ thuộc vào người thực hiện, dựa trên kiến thức, đào tạo và kinh nghiệm sử dụng thiết bị. Một trong những thông số quan trọng nhất là thời lượng xung, cần phải phù hợp với thời gian thư giãn nhiệt của nang lông (10-100 ms). 30Thời lượng xung lớn hơn có thể gây tổn thương nhiệt không mong muốn và có khả năng dẫn đến sẹo. Bệnh nhân cũng nên được cảnh báo về nguy cơ rậm lông nghịch lý, không phải là hiếm gặp và đã được báo cáo ở 0,6% đến 10% bệnh nhân được điều trị bằng laser diode và alexandrite cũng như IPL. 31-33Mặc dù cơ chế chính xác vẫn chưa được biết, nhưng các yếu tố nguy cơ bao gồm tông màu da sẫm hơn, tóc sẫm màu và dày hơn, và mất cân bằng nội tiết tố. Nếu gặp phải, bệnh nhân nên được trấn an, vì việc tiếp tục điều trị đã có hiệu quả trong việc Giảm sự phát triển của lông không mong muốn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Laser tái tạo bề mặt bằng phương pháp bào mòn (Ablative Resurfacing Lasers) từng là tiêu chuẩn vàng trong trẻ hóa da mặt. Laser carbon dioxide (CO2) 10.600 nm là nguyên mẫu được sử dụng ban đầu. Loại laser này cung cấp phương pháp điều trị không đặc hiệu bằng cách nhắm mục tiêu vào nước trong da, dẫn đến sự bay hơi có kiểm soát khi được chiếu xạ với ngưỡng thích hợp. Sau đó, laser erbium-doped:yttriumaluminum-garnet (Er:YAG) 2940 nm được sử dụng và nó cung cấp khả năng hấp thụ hiệu quả hơn bởi các mô chứa nước. Điều này làm giảm tổn thương nhiệt cho các mô được điều trị xung quanh, dẫn đến quá trình lành vết thương tốt hơn, giảm ban đỏ và rối loạn sắc tố. Tuy nhiên, do thời gian hồi phục kéo dài vì cần phải tái tạo biểu mô hoàn toàn, nguy cơ rối loạn sắc tố vĩnh viễn và tăng nguy cơ nhiễm trùng trong giai đoạn lành vết thương, các phương pháp điều trị laser loại bỏ hoàn toàn lớp biểu bì ngày càng ít được bệnh nhân ưa chuộng. Phương pháp quang nhiệt phân đoạn, được giới thiệu vào năm 2004, đã thay đổi cách thức thực hiện phương pháp làm mới bề mặt răng bằng cách bào mòn. 34 Thay vì điều trị toàn bộ lớp biểu bì, laser phân đoạn chỉ điều trị một phần lớp biểu bì thông qua tổn thương nhiệt vi mô, tạo ra các vùng điều trị vi mô (MTZ) (Hình 4.4). Các thông số của MTZ có thể được kiểm soát, chẳng hạn như mật độ, độ sâu và chiều rộng. Mỗi hình trụ da bị tổn thương được bao quanh bởi vùng da bình thường không bị ảnh hưởng, đóng vai trò như một kho chứa để chữa lành các vết thương vi mô. Điều này cho phép điều trị tương đối an toàn các vùng trước đây khó điều trị bằng các phương pháp tái tạo bề mặt hoàn toàn bằng cách bào mòn. Laser CO2 10.600 nm, laser Er:YAG 2940 nm và laser yttrium-scandium-galium-garnet (YSGG) 2790 nm là các thiết bị bào mòn phân đoạn, có bước sóng được nước trong mô hấp thụ. Laser YSGG cho phép gây ra nhiều tổn thương nhiệt lan rộng hơn so với laser Er:YAG, nhưng ít hơn so với laser CO2, do hệ số hấp thụ nước trung gian của nó."
+          },
+          {
+            "type": "image",
+            "file": "img_036.jpg",
+            "width": 997,
+            "height": 475,
+            "figureCode": "Hình tr.104",
+            "caption": "HÌNH 4.7 (A) Mô học sau điều trị bằng laser phân đoạn không xâm lấn 1550 nm cho thấy sự đông máu ở lớp hạ bì nhưng không có các đường dẫn. (B) Mô học sau điều trị bằng laser phân đoạn xâm lấn Er:YAG",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "2940 nm cho thấy các kênh mở tạo ra con đường cho sự thẩm thấu thuốc, tế bào và mỹ phẩm vào lớp hạ bì."
+          },
+          {
+            "type": "paragraph",
+            "text": "cosmeceuticals into the dermal compartment."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép của Krakowski AC, Shumaker PR. Cuốn sách về vết sẹo. Ấn bản lần thứ nhất. Philadelphia, PA: Wolters Kluwer; 2018.) Với các vùng da bình thường không được điều trị, phương pháp tái tạo bề mặt bằng laser phân đoạn mang lại thời gian lành vết thương nhanh hơn so với laser bóc tách truyền thống. Sau khi điều trị bằng laser phân đoạn, hiện tượng chảy máu li ti và dịch tiết lẫn máu là điều thường gặp (Hình 4.5). Sau đó, chúng sẽ khô lại thành một lớp vảy mỏng, trong khi tình trạng đỏ da sẽ cải thiện trong vài ngày. Tuy nhiên, tình trạng đỏ da nhẹ và phù nề có thể kéo dài vài tuần ở một số bệnh nhân. Có thể sử dụng corticosteroid bôi tại chỗ sau thủ thuật để giúp giảm bớt một số tác dụng phụ thường gặp này. Điều quan trọng cần lưu ý là vùng cổ và ngực là những vùng da nhạy cảm, không thể chịu được năng lượng và mật độ cao do lớp hạ bì mỏng hơn với cấu trúc phụ ít hơn. Điều trị quá mạnh có thể dẫn đến sẹo lâm sàng. Mỗi vùng điều trị cần được đánh giá riêng khi lựa chọn các thông số điều trị (Hình 4.6)."
+          },
+          {
+            "type": "image",
+            "file": "img_037.jpg",
+            "width": 889,
+            "height": 1200,
+            "figureCode": "Hình tr.105",
+            "caption": "HÌNH 4.8 Cải thiện tình trạng rối loạn sắc tố. Liệu pháp phân đoạn không xâm lấn với laser năng lượng",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "thấp, mật độ thấp 1927 nm được sử dụng với mật độ năng lượng 7 mJ ở mức 10%."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép của Chung KC, Thorne CH, Sinno S. Kỹ thuật phẫu thuật trong phẫu thuật thẩm mỹ khuôn mặt. Ấn bản lần thứ nhất. Philadelphia, PA: Wolters Kluwer; 2020.) Laser thẩm mỹ không xâm lấn: Liệu pháp laser không xâm lấn được phát triển như một phương pháp để giảm thời gian phục hồi sau các quy trình trẻ hóa da bằng ánh sáng. Trong điều trị không xâm lấn, năng lượng nhiệt được sử dụng để tạo ra tổn thương có kiểm soát trong lớp hạ bì, cho phép hình thành collagen mới, đồng thời duy trì lớp biểu bì nguyên vẹn và hoạt động bình thường. Mặc dù các phương pháp điều trị này được dung nạp tốt, nhưng kết quả lâm sàng khá khiêm tốn so với các phương pháp điều trị tái tạo bề mặt da xâm lấn thông thường. Phương pháp tái tạo bề mặt phân đoạn không xâm lấn (NAFR) sử dụng các chùm tia năng lượng hẹp nhắm vào nước trong mô để gây tổn thương nhiệt theo các cột phân đoạn mà không ảnh hưởng đến mô liền kề với vùng chuyển tiếp vi mô (MTZ). Các mảnh vụn hoại tử biểu bì vi mô (MEND) nằm trên MTZ chứa nhiều thành phần tế bào khác nhau, được đào thải từ từ trong khoảng thời gian từ 1 đến 2 tuần. Mặc dù có hiện tượng hoại tử rõ rệt ở lớp biểu bì và lớp hạ bì trong MTZ, lớp sừng vẫn còn nguyên vẹn về mặt mô học và chức năng (Hình 4.7). Nhiều bước sóng khác nhau đã được sử dụng, bao gồm 1550 và 1927 nm, và có thể đạt được độ sâu lên đến 1,5 mm. NAFR đã được nghiên cứu để điều trị nhiều bệnh lý về da, bao gồm lão hóa da mặt và các vùng da khác, sẹo mụn, sẹo do chấn thương, rạn da, rối loạn sắc tố và dày sừng quang hóa. Tính linh hoạt đáng kể của các thiết bị NAFR khiến chúng trở nên phổ biến trong giới chuyên gia điều trị laser (Hình 4.8). Trái ngược với phương pháp điều trị xâm lấn, laser phân đoạn không xâm lấn gây ra rất ít hoặc không cần thời gian nghỉ dưỡng, và tình trạng đỏ da và phù nề dự kiến sẽ giảm dần trong vòng 1 đến 2 ngày sau điều trị. Điều quan trọng là người thực hiện phải tránh làm nóng quá mức mô để tránh bất kỳ biến chứng tiềm ẩn nào, bao gồm cả sẹo. Việc điều trị lặp đi lặp lại cùng một vùng, đặc biệt là không cho phép đủ thời gian để làm nguội, có thể gây mất toàn bộ lớp da và tổn thương mô không mong muốn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các thiết bị làm săn chắc da: Các thiết bị y tế sử dụng năng lượng tần số vô tuyến (RF) và siêu âm đã trở thành lựa chọn điều trị phổ biến cho những người muốn làm săn chắc da với thời gian phục hồi ngắn hơn so với các thủ thuật phẫu thuật xâm lấn hơn. Do nhu cầu tăng cao, nhiều nghiên cứu và nguồn lực đã được đầu tư vào việc phát triển các thiết bị dựa trên công nghệ này. Công nghệ RF có thể được sử dụng như một phương pháp làm nóng mô ở các độ sâu và khu vực được chọn bằng cách kiểm soát tần số và thiết kế truyền dẫn. Độ sâu thâm nhập tỷ lệ nghịch với tần số. Các thiết bị này tạo ra nhiệt do sự kháng cự của mô đối với sự chuyển động của các electron trong trường RF. Tổn thương nhiệt cục bộ giúp kích thích sự hình thành collagen và elastin mới, dẫn đến làm săn chắc da và cải thiện tình trạng chảy xệ. Kính hiển vi điện tử đã chứng minh đường kính của các sợi collagen tăng lên sau điều trị. Ứng dụng trong tạo hình đường nét cơ thể. 36 Nó cũng có thể được sử dụng để làm nóng mô mỡ trong các quy trình phẫu thuật. Các thiết bị RF có thể là đơn cực, lưỡng cực hoặc đơn cực. Thiết bị đơn cực sử dụng một tấm nối đất. Năng lượng được truyền qua da, vào cơ thể bệnh nhân, và sau đó đến tấm nối đất. Ngược lại, thiết bị lưỡng cực sử dụng hai điện cực, thường nằm trên tay cầm. Năng lượng RF truyền giữa các cực dương và âm xen kẽ nhau."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khoảng cách giữa chúng quyết định độ sâu thâm nhập. Gần đây, sóng RF cũng được kết hợp với phương pháp lăn kim, trong đó đầu kim đóng vai trò truyền năng lượng RF. Điều này cho phép tác động sâu hơn vào lớp hạ bì, bên cạnh tác dụng làm phẳng bề mặt biểu bì thông thường của phương pháp lăn kim. Với sự ra đời của các hệ thống giám sát thời gian thực và các cơ chế an toàn tích hợp, các thiết bị RF đã trở thành một lựa chọn điều trị tương đối an toàn. Các bác sĩ có thể điều chỉnh công suất nhiệt theo các phép đo thời gian thực để tránh quá nhiệt hoặc làm nóng quá mức mô đích, điều này có thể dẫn đến phồng rộp và hoại tử. Việc điều trị chính xác và đồng đều hơn có thể đạt được dễ dàng hơn. Các tác dụng phụ thường gặp nhất thường là ban đỏ và phù nề thoáng qua. Thế hệ thiết bị mới hơn được bệnh nhân dung nạp tốt. Năng lượng siêu âm là một công nghệ khác được sử dụng để làm săn chắc/nâng cơ da và tạo hình cơ thể. Siêu âm hội tụ có thể được truyền sâu vào mô đích, bảo tồn các cấu trúc bên trên và bên dưới. Trường siêu âm làm rung mô, từ đó tạo ra ma sát giữa các phân tử và sinh nhiệt. Khi muốn làm săn chắc da, lớp hạ bì hoặc màng cơ là mô đích. Khi muốn tạo hình cơ thể/giảm mỡ, mô mỡ là mục tiêu. Các thiết bị hiện có sử dụng siêu âm hội tụ cường độ cao. Đầu dò tần số thấp hơn có tác dụng sâu hơn vào mô so với đầu dò tần số cao hơn. Tăng nhiệt cục bộ trực tiếp gây co thắt collagen và phân giải tế bào mỡ, đồng thời kích hoạt quá trình sửa chữa và tạo collagen mới. Nhìn chung, các liệu pháp này được dung nạp tốt, chỉ gây đau nhẹ trong quá trình thực hiện kèm theo đỏ và sưng tạm thời. Ưu điểm chính của công nghệ này là khả năng thâm nhập sâu hơn của năng lượng mà không gây tổn thương đáng kể cho lớp biểu bì."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều trị chứng tăng tiết mồ hôi bằng thiết bị: Chứng tăng tiết mồ hôi lâm sàng có thể là một rối loạn khó khăn đối với cả bệnh nhân và bác sĩ, do ảnh hưởng sâu sắc đến chất lượng cuộc sống và khó điều trị hiệu quả. Không hiếm trường hợp bệnh nhân không đáp ứng với các phương pháp điều trị tại chỗ (ví dụ: nhôm clorua), điều trị trong da (ví dụ: độc tố botulinum) và điều trị bằng đường uống (ví dụ: glycopyrrolate). Năm 2011, Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã phê duyệt hệ thống miraDry® (Miramar Labs, Sunnyvale, CA) để điều trị chứng tăng tiết mồ hôi vùng nách. Thiết bị miraDry® cung cấp năng lượng vi sóng được kiểm soát bên dưới da vùng nách, làm nóng tuyến mồ hôi và gây ra hiện tượng phân hủy nhiệt. Sóng vi sóng gây ra sự quay vật lý của các phân tử lưỡng cực, từ đó tạo ra nhiệt. Lớp da trên cùng được làm mát để bảo vệ, tạo ra một giao diện nơi nhiệt được giới hạn trong vùng nhỏ nơi có tuyến mồ hôi. Thường cần nhiều lần điều trị. Kết quả được chứng minh là bền vững sau 1 và 2 năm điều trị. 37,38 Các tác dụng phụ thường gặp bao gồm ban đỏ, sưng, đau và tê. Mặc dù các biến cố bất lợi nghiêm trọng rất hiếm gặp, nhưng đã có báo cáo về tình trạng 39 sẹo và tổn thương đám rối thần kinh cánh tay."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kết luận: Lĩnh vực thẩm mỹ là nơi ứng dụng rộng rãi các thiết bị dựa trên laser, ánh sáng và năng lượng. Trong những năm gần đây, sự cải tiến liên tục và sự mở rộng nhanh chóng của công nghệ thiết bị y tế đã..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều này chỉ càng làm tăng thêm con số đó. Mặc dù nhiều thiết bị đã chứng minh được hiệu quả lâm sàng đáng kể, nhưng một số thiết bị khác vẫn còn tương đối mới và vai trò của chúng vẫn chưa được xác định. Nhu cầu của người tiêu dùng đối với các thủ thuật sử dụng thiết bị y tế dự kiến sẽ tiếp tục tăng trong tương lai gần. Các bác sĩ thẩm mỹ cần phải quen thuộc với các thiết bị hiện có và biết thiết bị nào có thể được sử dụng để điều trị các bệnh lý về da cụ thể. Việc đào tạo đầy đủ và bài bản về các thiết bị laser, ánh sáng và năng lượng là cần thiết để cung cấp dịch vụ chăm sóc bệnh nhân an toàn và hiệu quả."
           }
         ]
       },
       {
         "id": "u3_s2",
         "code": "3.2",
-        "title": "Lựa chọn Công nghệ Gel HA & Kỹ thuật Rải Filler",
+        "title": "Nâng Mô mềm & Chất làm đầy: Giải phẫu Mạch máu, HA & An toàn (Phần 2)",
         "blocks": [
           {
             "type": "subheading",
-            "text": "NASHA hạt chắc vs công nghệ Vycross và kỹ thuật thuận/ngược chiều"
+            "text": "CHƯƠNG 5"
           },
           {
             "type": "paragraph",
-            "text": "Chất làm đầy axit hyaluronic ổn định không nguồn gốc động vật (NASHA) có độ nâng đỡ cao phù hợp cho rãnh mũi má và giữa mặt sâu, trong khi dòng Vycross hoặc gel đàn hồi mềm mại hòa nhập mượt mà vào vùng môi, cằm và nếp nhăn quanh miệng."
+            "text": "Tẩy da chết hóa học Frankie G. Rholdon, MD Những điểm nổi bật của chương Theo truyền thống, lột da bằng hóa chất được phân loại thành lột da nông (biểu bì), lột da trung bình (lớp nhú bì) và lột da sâu (lớp lưới bì). Việc lựa chọn loại lột da hóa học phụ thuộc vào kỳ vọng của bệnh nhân, kết quả mong muốn và thời gian nghỉ dưỡng có sẵn. Việc điều trị trước bằng retinoid bôi ngoài da có thể đảm bảo chất tẩy tế bào chết thẩm thấu đều vào da. Trong quá trình điều trị, cần hết sức cẩn thận để tránh gây tổn thương mắt, chẳng hạn như sử dụng vaseline ở khóe mắt trong và ngoài, tránh để dung dịch lột da bắn vào người bệnh, và luôn chuẩn bị sẵn dung dịch rửa mắt trong suốt quá trình thực hiện thủ thuật. Các phương pháp lột da hóa học bề mặt phổ biến bao gồm axit glycolic, axit salicylic và dung dịch Jessner. Các phương pháp lột da hóa học có độ sâu trung bình thường kết hợp axit trichloroacetic 35% với dung dịch Jessner, axit glycolic 70% hoặc carbon dioxide rắn. Phương pháp lột da bằng phenol là phương pháp lột da hóa học sâu phổ biến nhất."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tẩy da chết bằng hóa chất (chemoexfoliation) là phương pháp sử dụng hóa chất bôi lên da để gây phá hủy có kiểm soát các phần của lớp biểu bì và có thể cả lớp hạ bì. Điều này dẫn đến việc bong tróc và loại bỏ các tổn thương bề mặt, cũng như tái tạo và định hình lại các mô biểu bì và hạ bì. Phương pháp tẩy da chết bằng hóa chất để cải thiện thẩm mỹ đã phát triển qua lịch sử, bắt đầu từ người Ai Cập cổ đại sử dụng dầu động vật, muối, thạch cao và sữa chua. Thành phần hoạt tính trong sữa chua là axit lactic, một axit alpha hydroxy, vẫn được sử dụng trong tẩy da chết bằng hóa chất ngày nay. Các bác sĩ da liễu đã sử dụng các kỹ thuật tẩy da chết hiện đại từ cuối những năm 1800. Những tiến bộ lớn đến từ mô tả của PG Unna về axit salicylic (SA), resorcinol, phenol và axit trichloroacetic (TCA) vào năm 1882. Phương pháp tẩy da chết sâu bằng hóa chất đã được hoàn thiện vào những năm 1960 và 1970 bởi các bác sĩ Thomas Baker và Harold Gordon bằng cách sử dụng công thức xà phòng hóa của phenol và dầu croton. Phương pháp lột da hóa học ở mức độ trung bình được các bác sĩ Harold Brody, Gary Monheit và William Coleman tiên phong phát triển vào những năm 1980.<sup> 1</sup> Các kỹ thuật lột da này đã được tối ưu hóa, và hiện nay có rất nhiều công thức độc quyền được bán trên thị trường. Các bác sĩ da liễu đã thực hiện 434.000 ca lột da hóa học vào năm 2017, <sup>2</sup> so với 425.000 ca vào năm 2016.<sup> 3</sup> Mong muốn có vẻ ngoài trẻ trung hơn của xã hội đang thúc đẩy sự gia tăng nhu cầu về phương pháp lột da hóa học."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mục tiêu của lột da hóa học là loại bỏ một lớp da có độ dày đồng đều để loại bỏ các tế bào bị tổn thương hoặc không mong muốn và kích thích quá trình tái tạo thông qua việc chữa lành vết thương. Các chất ăn mòn được sử dụng trong lột da hóa học gây ra hiện tượng bong tróc thông qua quá trình đông tụ sừng, biến tính protein và/hoặc phá vỡ sự kết dính giữa các tế bào. Việc loại bỏ lớp biểu bì giúp cải thiện sắc tố và kết cấu da, đồng thời phá hủy các khối u biểu bì không mong muốn. Vết thương cũng gây ra sự giải phóng các cytokine và chemokine gây viêm, kích hoạt chuỗi phản ứng viêm. Quá trình viêm có mục tiêu này kích thích sự hình thành collagen và elastin mới, tái cấu trúc mô liên kết ở lớp hạ bì và tái tạo tế bào sừng. Điều này dẫn đến sự dày lên của lớp biểu bì và lớp hạ bì, có thể cải thiện vẻ ngoài lâm sàng của các nếp nhăn và sẹo mụn. Độ sâu của tổn thương mô tương quan với mức độ tái tạo mô, do đó, lột da hóa học theo truyền thống được phân loại theo độ sâu của vết thương thành lột da hóa học nông, trung bình và sâu (Bảng 5.1). Bảng 5.1 Các loại lột da hóa học Tẩy tế bào chết bề mặt Tẩy da chết độ sâu trung bình Tẩy tế bào chết sâu Độ sâu của vết thương Biểu bì Từ lớp nhú đến lớp lưới trên của lớp hạ bì Chỉ định Bất thường về sắc tố Mụn trứng cá Kết cấu da bề mặt không mong muốn (không bao gồm nếp nhăn hoặc sẹo) Bất thường về sắc tố Nếp nhăn bề mặt Sẹo nông Các khối u biểu bì nông Bất thường về sắc tố Từ nếp nhăn nông đến nếp nhăn sâu Sẹo Các khối u biểu bì nông Nhiễm trùng đang hoạt động vết thương hở Viêm da không kiểm soát Tiền sử sẹo bất thường Kỳ vọng không thực tế của bệnh nhân Bệnh nhân không thể chịu đựng được thủ thuật và quá trình hồi phục. Bệnh nhân không thể tránh tiếp xúc với ánh phục. nắng mặt trời. Trước đó, đã có phẫu thuật bóc tách mô dưới nắng mặt trời. da mặt trong vòng chưa đầy 6 tháng tại khu vực điều trị. Isotretinoin trong 6 tháng trước đó 6 tháng tại khu vực điều trị. Lịch sử xạ trị vùng mặt trong khu vực điều trị trước đó Hút thuốc (có thể cản trở quá trình lành vết thương) vực điều trị Loại da Fitzpatrick IV-VI Tiền sử bệnh tim mạch hoặc bệnh gan thận vết thương) nếu lượng kem dưỡng da được sử dụng nhiều hơn một đơn vị. Loại da Fitzpatrick IV-VI Axit salicylic Đại lý TCA 50% dưới dạng sương giá đơn lẻ Axit glycolic CO2 rắn tiếp theo là 35% Giải pháp Jessner TCA Tretinoin Giải pháp Jessner tiếp theo là Axit glycolic 35% TCA Axit lactic Chống chỉ định: Nhiễm trùng đang hoạt động vết thương hở Viêm da không kiểm soát Tiền sử sẹo bất thường Kỳ vọng không thực tế của bệnh nhân Bệnh nhân không thể chịu đựng được thủ thuật và quá trình hồi phục. Bệnh nhân không thể tránh tiếp xúc với ánh nắng mặt trời. Lớp hạ bì lưới giữa Nhiễm trùng đang hoạt động vết thương hở Viêm da không kiểm soát Tiền sử sẹo bất thường Kỳ vọng không thực tế của bệnh nhân Bệnh nhân không thể chịu đựng được thủ thuật và quá trình hồi Bệnh nhân không thể tránh tiếp xúc với ánh Trước đó, đã có phẫu thuật bóc tách mô dưới da mặt trong vòng chưa đầy Isotretinoin trong 6 tháng Tiền sử xạ trị vùng mặt tại khu Hút thuốc (có thể cản trở quá trình lành Tẩy tế bào chết bằng phenol-dầu croton Dung dịch axit glycolic được thoa lên và rửa sạch, sau đó dùng dung dịch TCA 35%. Phenol nguyên chất, USP 88% Biến chứng Thay đổi sắc tố sau viêm Ban đỏ kéo dài Nhiễm trùng (do vi khuẩn, nấm, virus) Sự tái hoạt động của HSV Phản ứng dị ứng Tăng độ nhạy cảm của da TCA 10%-35% Axit mandelic Axit pyruvic Người khác Thay đổi sắc tố sau viêm Ban đỏ kéo dài Nhiễm trùng (do vi khuẩn, nấm, virus) Sự tái hoạt động của HSV Phản ứng dị ứng Tăng độ nhạy cảm của da Phát ban dạng mụn trứng cá Sự hình thành mụn thịt Sẹo Thay đổi sắc tố sau viêm Ban đỏ kéo dài Nhiễm trùng (do vi khuẩn, nấm, virus) Sự tái hoạt động của HSV Phản ứng dị ứng Tăng độ nhạy cảm của da Phát ban dạng mụn trứng cá Sự hình thành mụn thịt Sẹo Độc tính tim mạch/loạn nhịp tim (do hấp thu phenol toàn thân) Độc tính gan Độc tính thận Phương pháp lột da hóa học nông gây tổn thương ở các lớp khác nhau của biểu bì. Lột da trung bình xuyên suốt toàn bộ độ dày của biểu bì và vào lớp hạ bì nhú. Lột da hóa học sâu đi sâu vào lớp hạ bì lưới. Độ sâu của phương pháp lột da hóa học có thể bị ảnh hưởng bởi nhiều yếu tố, bao gồm loại hóa chất được sử dụng, nồng độ hóa chất, phương pháp bôi, số lần bôi và thời gian hóa chất tác động lên da. Độ sâu của vết thương có mối tương quan trực tiếp với thời gian lành vết thương, nguy cơ biến chứng và ảnh hưởng đến thẩm mỹ. Kết quả. Bảng 5.2 Trước phẫu thuật Tiền sử bệnh. a."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tiền sử hình thành sẹo bất thường, bao gồm sẹo lồi. b. Đang mang thai hoặc cho con bú. c. Đã từng phẫu thuật thẩm mỹ vùng mặt, mài da hoặc lột da bằng hóa chất. d. Sử dụng thuốc lá. e. Đã từng tiếp xúc với bức xạ. f. Xác định các mối quan tâm chủ quan, mục tiêu và ngoại lệ của bệnh nhân."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khám tổng quát."
+          },
+          {
+            "type": "paragraph",
+            "text": "a. Phân loại da theo Fitzpatrick (Bảng 5.3). b. Đánh giá mức độ lão hóa do ánh nắng mặt trời và mục tiêu điều trị để xác định loại lột da hóa học. c. Có nhiễm trùng đang hoạt động (đặc biệt là HSV). Kê đơn thuốc kháng virus dự phòng (nếu cần). Chuẩn bị da bằng cách thoa tretinoin và kem chống nắng trước khi thực hiện thủ thuật theo lịch trình. Lấy sự đồng ý của bệnh nhân. Chụp ảnh bệnh nhân. Các tổn thương dày sừng có thể được loại bỏ trước khi lột da bằng hóa chất. Làm sạch và loại bỏ dầu thừa trên da mặt đúng cách bằng sữa rửa mặt, acetone, cồn hoặc kết hợp các sản phẩm này. Đảm bảo có sẵn thiết bị rửa mắt thích hợp trong trường hợp dung dịch lột da vô tình dính vào mắt. Trước phẫu thuật (Bảng 5.2) Khám bệnh/Tiền sử bệnh/Khám thực thể: Việc tư vấn bệnh nhân rất quan trọng đối với sự thành công của thủ thuật và nên bắt đầu bằng việc đánh giá mục tiêu và động lực của bệnh nhân. Có một số yếu tố của bệnh nhân sẽ ảnh hưởng đến sự thành công của điều trị, bao gồm kỳ vọng không thực tế, không thể chịu đựng được thủ thuật hoặc không thể sắp xếp thời gian nghỉ dưỡng, và không thể tránh ánh nắng mặt trời. Tiền sử bệnh cụ thể cần bao gồm tình trạng mang thai và cho con bú, bất kỳ thủ thuật tái tạo bề mặt da mặt nào trước đây, tình trạng hút thuốc, phẫu thuật mặt gần đây, xạ trị trước đây ở vùng điều trị, tiền sử hình thành sẹo hoặc sắc tố bất thường, điều trị bằng isotretinoin trong 6 tháng trước đó, và tiền sử bệnh gan, thận hoặc tim (chỉ liên quan đến lột da sâu). Khám thực thể bao gồm đánh giá các vùng bệnh nhân quan tâm, mức độ lão hóa do ánh nắng mặt trời, loại da Fitzpatrick (Bảng 5.3), cũng như xác định bất kỳ chống chỉ định nào như nhiễm trùng đang hoạt động, viêm da không kiểm soát, vết thương hở hoặc sẹo bất thường. Bảng 5.3 Các loại da theo phân loại Fitzpatrick TÔI Luôn bị cháy nắng, không bao giờ rám nắng. II Luôn bị cháy nắng, ít khi rám nắng. III Cháy nắng vừa phải, rám nắng dần dần. IV Ít bị cháy nắng, luôn rám nắng đều màu. V Ít bị cháy nắng, dễ bắt nắng. VI Không bao giờ bị cháy, có màu sắc đậm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tư vấn Việc tư vấn đúng cách cho bệnh nhân là điều cần thiết đối với cả kết quả điều trị và sự hài lòng của bệnh nhân (Bảng 5.4). Mục tiêu và kỳ vọng của bệnh nhân cần được truyền đạt và thống nhất với phương pháp điều trị đã chọn. Người cung cấp dịch vụ cần đảm bảo bệnh nhân hiểu rõ kết quả mong muốn và những hạn chế của phương pháp điều trị. Thông tin chi tiết về việc chuẩn bị cần thiết trước khi thực hiện thủ thuật, cũng như kỹ thuật thực hiện, sự khó chịu dự kiến, thời gian hồi phục dự kiến, quy trình chăm sóc sau điều trị và các biến chứng tiềm ẩn, cần được xem xét kỹ lưỡng với bệnh nhân. Bệnh nhân cần hiểu về quá trình lành vết thương bình thường và được giáo dục về các tác dụng phụ tiềm ẩn để có thể phát hiện sớm và can thiệp kịp thời trong trường hợp xảy ra biến chứng. Sau khi bệnh nhân được giáo dục và có cơ hội đặt câu hỏi, cần thu thập văn bản xác nhận sự đồng ý có hiểu biết của bệnh nhân. Bảng 5.4 Hướng dẫn dành cho bệnh nhân về liệu trình lột da hóa học độ sâu trung bình Hướng dẫn trước khi xử lý:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Bạn không nên thực hiện liệu pháp này nếu bạn đang mang thai hoặc nếu bạn đã dùng isotretinoin (Accutane) trong vòng 6 tháng trước đó. Ngừng sử dụng retinoid hoặc retinol bôi ngoài da 1 ngày trước khi điều trị."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tránh tiếp xúc quá nhiều với ánh nắng mặt trời ít nhất 2 tuần trước khi thực hiện thủ thuật. Tránh thực hiện mài da vi điểm, tẩy lông bằng sáp, tẩy da chết mạnh hoặc bất kỳ phương pháp điều trị nào khác có thể gây kích ứng da ít nhất 1 tuần trước khi thực hiện thủ thuật. Bác sĩ có thể khuyên bạn dùng thuốc kháng virus trước khi điều trị để giúp ngăn ngừa nổi mụn rộp sau thủ thuật. Nếu vậy, hãy dùng thuốc theo hướng dẫn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Những điều bạn cần biết trong quá trình điều trị:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Hãy đến với vùng cần điều trị sạch sẽ, không trang điểm, không thoa kem dưỡng da và đã cạo sạch lông. Một nhân viên y tế sẽ chụp ảnh trước khi điều trị để theo dõi kết quả. Da sẽ được chuẩn bị cho quá trình lột da hóa học bằng cồn và acetone. Bác sĩ sẽ dùng CO2 rắn (đá khô) chà xát lên da. Chất này lạnh và có thể gây rát ở một số vùng. Khi dung dịch tẩy tế bào chết được thoa lên da, bạn có thể cảm thấy tê, nóng, châm chích hoặc bỏng rát. Hiện tượng này chỉ tạm thời và sẽ kéo dài khoảng 5-10 phút. Sau đó, sẽ dùng khăn lạnh để làm mát da và mang lại cảm giác dễ chịu. Sau đó, một loại thuốc mỡ làm dịu da sẽ được thoa lên vùng da đó. Da bạn sẽ trông trắng bệch với lớp màu hồng/đỏ bên dưới. Màu trắng sẽ mờ dần trong vòng 1-2 giờ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hướng dẫn sau điều trị:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau 24 giờ, rửa mặt hai lần mỗi ngày với sữa rửa mặt dịu nhẹ. Tránh chà xát mạnh. Thoa một lớp mỏng vaseline trắng ngay sau khi rửa mặt. Thoa lại khi cần thiết để giảm ngứa và cảm giác căng da. Tình trạng sưng mặt sẽ xảy ra trong vòng 1-4 ngày sau khi lột da. Sưng sẽ nặng hơn vào buổi sáng và giảm dần trong suốt cả ngày. Quá trình bong tróc sẽ bắt đầu vào ngày thứ 3 hoặc thứ 4 và tiếp tục cho đến ngày thứ 9 hoặc thứ 10. Tránh chà xát, cạy hoặc bóc da trong quá trình lành vết thương. Tránh tiếp xúc trực tiếp với ánh nắng mặt trời trong quá trình hồi phục. Sau khi quá trình bong tróc hoàn tất, hãy thoa kem chống nắng hàng ngày và bảo vệ da khỏi ánh nắng mặt trời trong ít nhất 6 tháng. Sau khi quá trình bong tróc hoàn tất và da không còn cảm giác nhạy cảm, hãy tiếp tục chế độ chăm sóc da theo hướng dẫn của bác sĩ. Trong quá trình này, bạn không nên cảm thấy đau, đỏ hơn hoặc chảy dịch. Nếu các triệu chứng này xảy ra, hãy gọi điện cho phòng khám."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chăm sóc da trước khi thực hiện thủ thuật Để đảm bảo kết quả tối ưu, nên thực hiện chế độ chăm sóc da trước khi điều trị ít nhất 4 tuần trước khi lột da hóa học. Việc bệnh nhân tuân thủ chế độ chăm sóc da trước khi điều trị sẽ giúp da chuẩn bị cho sự thẩm thấu đồng đều của chất lột da, rút ngắn thời gian lành vết thương, đảm bảo khả năng dung nạp và tuân thủ việc sử dụng thuốc bôi ngoài da, và giảm nguy cơ biến chứng. Bất kỳ nhiễm trùng, viêm da hoặc viêm da nào trong vùng điều trị cần được xử lý và điều trị thích hợp. Bệnh nhân nên được khuyên bảo vệ vùng điều trị khỏi ánh nắng mặt trời một cách tích cực bằng cách thoa kem chống nắng phổ rộng hàng ngày và thực hiện các biện pháp bảo vệ da khỏi ánh nắng mặt trời (quần áo chống tia UV, mũ, tránh tiếp xúc quá nhiều với ánh nắng mặt trời, v.v.). Không nên để lông mặt ở vùng điều trị; bệnh nhân nên được hướng dẫn cạo lông vùng này từ 12 đến 24 giờ trước khi thực hiện thủ thuật nếu cần thiết. Bệnh nhân cũng nên được hướng dẫn đến vào ngày thực hiện thủ thuật với làn da sạch sẽ và không đeo kính áp tròng. Nên sử dụng các chế phẩm vitamin A bôi ngoài da trước khi thực hiện thủ thuật. Retinoid tác động lên lớp hạ bì nhú trên bằng cách tăng sản xuất collagen loại I và giảm sự phá hủy collagen do metalloproteinase ma trận gây ra. Chúng cũng được chứng minh là làm mờ nếp nhăn thông qua tăng sinh biểu bì, làm đặc lớp sừng và làm dày da."
+          },
+          {
+            "type": "paragraph",
+            "text": "của lớp tế bào hạt của biểu bì. 4Tretinoin, hay axit all-trans-retinoic, là một retinoid tự nhiên thế hệ đầu tiên và được nghiên cứu rộng rãi nhất trong y học thẩm mỹ. Việc sử dụng tretinoin bôi tại chỗ trước phẫu thuật làm giảm thời gian lành vết thương sau khi lột da hóa học. Ngừng sử dụng 24 giờ trước khi thực hiện thủ thuật lột da hóa học. Mặc dù 5 chưa Nên thoa kem tretinoin 0,05% hoặc 0,1% hàng ngày trong 4 tuần trước khi... được nghiên cứu trước khi lột da hóa học, tazarotene là một retinoid tổng hợp đã được chứng minh là cải thiện vẻ ngoài thẩm mỹ của lão hóa do ánh nắng mặt trời. Kem tazarotene 0,05% đã được chứng minh là tương đương với kem tretinoin 0,05% trong điều trị chứng tăng sắc tố loang lổ và nếp nhăn nhỏ của da bị tổn thương do ánh nắng mặt trời. 6 Trong trường hợp nhạy cảm với retinoid, bệnh nhân có thể sử dụng adapalene bôi tại chỗ. Adapalene là một loại retinoid tổng hợp thế hệ thứ ba với tỷ lệ gây viêm da do retinoid thấp hơn. Mặc dù thiếu các nghiên cứu so sánh tretinoin với retinol, nhưng nhìn chung người ta tin rằng retinol không hiệu quả về mặt lâm sàng trong việc chống lão hóa như các loại retinoid kê đơn. Tăng sắc tố da là một dấu hiệu thường gặp của phương pháp lột da hóa học. Các chế phẩm bôi ngoài da thường được sử dụng để giảm sắc tố da cả trước và sau khi lột da hóa học. Hydroquinone, chất được sử dụng phổ biến nhất, làm giảm sản sinh sắc tố thông qua ức chế tyrosinase, enzyme giới hạn tốc độ trong quá trình tổng hợp melanin. Mặc dù nghiên cứu về việc sử dụng hydroquinone bôi ngoài da trước khi lột da hóa học còn chưa đầy đủ, nhưng nó thường được sử dụng khi tình trạng tăng sắc tố da là lý do cần thiết phải lột da hóa học. Sự tái hoạt động của virus herpes simplex (HSV) là một biến chứng thường gặp của phương pháp lột da hóa học. Nhiễm trùng herpes sau khi lột da hóa học dẫn đến tăng tỷ lệ mắc bệnh, chậm tái tạo biểu mô và để lại sẹo. Nguy cơ tái hoạt động này tỷ lệ thuận với độ sâu của vết thương. Nên đánh giá tiền sử herpes môi miệng của bệnh nhân trước khi phẫu thuật. Trong trường hợp lột da nông, điều trị dự phòng bằng thuốc kháng virus là tùy chọn và nên được xem xét ở những bệnh nhân có tiền sử bùng phát HSV tái phát. Liệu pháp kháng virus dự phòng nên được bắt đầu trước tất cả các thủ thuật lột da hóa học trung bình và sâu, bất kể tiền sử bệnh của bệnh nhân. Valacyclovir với liều 500 mg hai lần mỗi ngày, bắt đầu từ sáng ngày thực hiện thủ thuật, được chứng minh là có hiệu quả trong việc dự phòng tái hoạt động HSV. Việc ngừng sử dụng thuốc được cho là an toàn sau khi quá trình tái tạo biểu mô hoàn tất. 7 Trong nghiên cứu này, quá trình điều trị được tiếp tục trong 14 ngày, nhưng nhìn chung thì... Isotretinoin (axit 13-cis-retinoic) là một chất chuyển hóa của vitamin A, được FDA phê duyệt để điều trị mụn trứng cá nặng và mụn nang. Hướng dẫn sử dụng thuốc khuyến cáo không nên thực hiện các thủ thuật thẩm mỹ, bao gồm lột da hóa học, trong vòng 6 tháng sau khi điều trị do nguy cơ để lại sẹo. 8Những khuyến cáo này dựa trên các tác dụng phụ không thường xuyên. Một đánh giá có hệ thống về các tài liệu đã đưa ra khuyến nghị đồng thuận rằng không có đủ bằng chứng để khuyến cáo trì hoãn việc lột da hóa học bề mặt ở những bệnh nhân được điều trị bằng isotretinoin. 9Nhóm đặc nhiệm hướng dẫn của Hiệp hội Phẫu thuật Da liễu Hoa Kỳ đã đưa ra các khuyến nghị đồng thuận về sự an toàn của các thủ thuật thẩm mỹ sau khi sử dụng isotretinoin vào năm 2017, trong đó nêu rõ rằng “có thể thực hiện lột da bề mặt một cách an toàn cho bệnh nhân đang dùng isotretinoin trong vòng 6 tháng sau khi điều trị bằng isotretinoin”. Không có khuyến nghị nào về việc sử dụng lột da hóa học trung bình hoặc sâu do thiếu dữ liệu. 10 Do đó, khuyến cáo nên trì hoãn việc lột da hóa học trung bình và sâu ít nhất 6 tháng sau khi điều trị bằng isotretinoin."
+          },
+          {
+            "type": "paragraph",
+            "text": "Độc tố botulinum loại A có sẵn dưới dạng thuốc tiêm để điều trị các nếp nhăn động trên khuôn mặt, với độ an toàn và hiệu quả đã được chứng minh. Nên xem xét điều trị trước các nếp nhăn vùng giữa lông mày, trán và quanh mắt bằng độc tố botulinum trước khi lột da bằng hóa chất. Điều này không chỉ là một phương pháp điều trị hỗ trợ cho các nếp nhăn trên khuôn mặt mà còn có thể cải thiện kết quả thẩm mỹ của quá trình lột da bằng hóa chất tiếp theo. Một yếu tố quan trọng trong việc hình thành sẹo là sức căng tác động lên vết thương trong giai đoạn lành thương. Bằng cách ngăn chặn sự giải phóng chất dẫn truyền thần kinh acetylcholine tại khớp thần kinh cơ, độc tố botulinum ức chế sức căng cơ tại vị trí vết thương đang lành. Điều trị trước bằng độc tố botulinum đã được chứng minh là cải thiện vẻ ngoài thẩm mỹ của sẹo sau các thủ thuật phẫu thuật trên mặt và cổ cũng như cải thiện các nếp nhăn động trên khuôn mặt sau khi tái tạo bề mặt bằng laser. 12. Nếu mục tiêu của phương pháp lột da hóa học là cải thiện nếp nhăn, cần thảo luận với bệnh nhân về việc điều trị trước bằng độc tố botulinum trong giai đoạn trước phẫu thuật. Các phương pháp lột da nông và trung bình thường dễ dung nạp và không cần gây tê. Trước khi tiến hành thủ thuật, bệnh nhân cần được đánh giá về mức độ lo lắng và khả năng chịu đau. Đối với các liệu trình lột da hóa học gây khó chịu hơn, chẳng hạn như lột da trung bình và lột da bằng TCA nồng độ cao, việc sử dụng thuốc an thần 30 phút trước khi thực hiện thủ thuật là tùy chọn. Nếu được kê đơn thuốc này, bệnh nhân không nên lái xe đến hoặc từ nơi thực hiện thủ thuật. Ghi chép bằng hình ảnh: Vùng điều trị cần được chụp ảnh trước khi thực hiện quy trình lột da hóa học. Đảm bảo vùng da được làm sạch và không trang điểm. Cần giảm thiểu các yếu tố gây xao nhãng; do đó, nên dùng băng đô để giữ tóc gọn gàng khỏi khuôn mặt và tháo bỏ đồ trang sức. Ảnh chụp cần được chuẩn hóa bằng cách sử dụng vị trí và ánh sáng nhất quán. Ảnh chụp là một phần của hồ sơ y tế, yêu cầu lưu trữ tuân thủ Đạo luật Bảo mật và Trách nhiệm Giải trình Thông tin Y tế (HIPAA), và nên được sử dụng trong chăm sóc bệnh nhân như một phần của hồ sơ y tế. Nếu muốn sử dụng hình ảnh có thể nhận dạng được cho các ấn phẩm hoặc quảng cáo, cần phải có sự đồng ý bằng văn bản của bệnh nhân. Bảng 5.5 Phẫu thuật (Lột da nông và trung bình) Chuẩn bị cho bệnh nhân."
+          },
+          {
+            "type": "paragraph",
+            "text": "a. Đảm bảo khu vực điều trị sạch sẽ. b. Dùng băng đô hoặc mũ trùm đầu để giữ tóc tránh xa khu vực điều trị. c. Đặt bệnh nhân ở tư thế thích hợp (đối với liệu trình lột da mặt, nên đặt ở góc 30°-45° và nhắm mắt). d. Chuẩn bị sẵn chai dung dịch nước muối sinh lý để rửa mắt. Làm sạch và loại bỏ chất nhờn trên da bằng cồn và/hoặc acetone trên miếng gạc. Bôi Vaseline lên những vùng da cần bảo vệ khi cần thiết. Kiểm tra nhãn dung dịch để đảm bảo đúng chất và nồng độ trước khi chuyển vào lọ thủy tinh nhỏ. Thoa dung dịch tẩy tế bào chết."
+          },
+          {
+            "type": "paragraph",
+            "text": "a. Thoa hóa chất nhanh chóng bằng dụng cụ thích hợp (tăm bông, cọ lông chồn, gạc). b. Tránh tạo đường viền bằng cách thoa nhẹ ở rìa vùng điều trị. c. Số lần thoa và điểm kết thúc tùy thuộc vào loại lột da hóa học. Kết thúc quá trình hóa trị (tùy thuộc vào loại lột da hóa học)."
+          },
+          {
+            "type": "paragraph",
+            "text": "a. Axit glycolic: trung hòa với dung dịch natri bicacbonat loãng. b. Axit lactic. c. Axit mandelic. d. Axit pyruvic. e. TCA tự trung hòa; tuy nhiên, có thể dùng gạc lạnh chườm sau khi đạt được độ sâu cần thiết để ngăn ngừa tổn thương sâu hơn không mong muốn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đắp khăn lạnh để giúp bệnh nhân cảm thấy dễ chịu hơn. Thoa kem dưỡng ẩm và kem chống nắng vật lý."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phẫu thuật (Bảng 5.5) Trước khi bắt đầu liệu trình lột da hóa học, tất cả các dụng cụ cần thiết (Bảng 5.6) phải được chuẩn bị sẵn sàng và dễ dàng tiếp cận. Cần đảm bảo rằng chất lột da hóa học đúng loại và nồng độ đã được lựa chọn và dán nhãn chính xác. Bệnh nhân nên rửa mặt bằng sữa rửa mặt dịu nhẹ và dùng băng đô hoặc mũ để giữ tóc tránh xa vùng điều trị. Đối với liệu trình lột da mặt, đặt bệnh nhân nằm ngửa ở góc 30° đến 45° và nhắm mắt. Cồn và/hoặc acetone trên miếng gạc được sử dụng để làm sạch và tẩy dầu mỡ vùng điều trị. Quạt có thể hữu ích để bảo vệ bệnh nhân khỏi khói độc hại. Bảng 5.6 Vật tư gọt vỏ Các chất tẩy tế bào chết được dán nhãn chính xác, bao gồm cả nồng độ. Sữa rửa mặt dịu nhẹ cho da Cồn và axeton Nước lạnh Bình rửa mắt chứa dung dịch nước muối sinh lý. Lọ thủy tinh nhỏ để đựng dung dịch tẩy tế bào chết. Quạt giúp bệnh nhân thoải mái hơn Găng tay Gai Que tăm bông yếm ăn chống thấm nước dùng một lần Dụng cụ để thoa dung dịch tẩy tế bào chết (cọ lông chồn, gạc, tăm bông) Bộ hẹn giờ (cho liệu trình lột da bằng axit alpha hydroxy) Để tránh vô tình làm đổ dung dịch tẩy tế bào chết, tuyệt đối không được để dung dịch tiếp xúc trực tiếp với bệnh nhân. Cần hết sức cẩn thận để tránh nhỏ giọt hoặc tràn dung dịch gần vùng mắt, và bệnh nhân phải nhắm mắt trong suốt quá trình thực hiện thủ thuật. Luôn phải có sẵn một chai dung dịch rửa mắt nước muối sinh lý trong phòng thủ thuật để đề phòng trường hợp dung dịch vô tình tiếp xúc với mắt. Có thể bôi vaseline trắng để bảo vệ các vùng da nhạy cảm. Vùng khóe mắt trong và nếp gấp mũi má có thể tích tụ dung dịch lột da, dẫn đến vết thương sâu hơn mong muốn. Khóe mắt trong và ngoài cũng có thể được bảo vệ bằng vaseline để ngăn nước mắt tiếp xúc với dung dịch lột da. Điều này có thể dẫn đến việc trung hòa dung dịch lột da quá sớm hoặc dung dịch thấm vào mắt. Nên sử dụng gạc sạch hoặc tăm bông để tránh các biến chứng do chảy nước mắt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cách sử dụng chất tẩy da chết hóa học khác nhau tùy thuộc vào loại da cần tẩy (xem bên dưới). Chất này Có thể thoa bằng cọ, gạc hoặc tăm bông. Nói chung, đối với các phương pháp lột da hóa học nông và trung bình, hóa chất được thoa lên da nhanh chóng theo từng vùng da được điều trị thẩm mỹ. Khi điều trị toàn bộ khuôn mặt, trình tự thường được thực hiện nhất là trán, má, mũi, cằm, mí mắt dưới và vùng quanh miệng. Một số phương pháp lột da hóa học cần trung hòa. Sau khi lột da hoàn tất, thường sử dụng khăn lạnh để giúp bệnh nhân dễ chịu hơn. Có thể thoa kem chống nắng vật lý và/ hoặc thuốc mỡ dịu nhẹ sau khi thực hiện thủ thuật. Bảng 5.7 Chăm sóc hậu phẫu (Lột da nông và trung bình) Rửa mặt hai lần mỗi ngày với sữa rửa mặt dịu nhẹ. Thoa một lớp mỏng vaseline trắng ngay sau khi rửa mặt và thoa lại khi cần thiết. Tránh chà xát, cạy hoặc bóc da trong quá trình lành vết thương. Tránh tiếp xúc trực tiếp với ánh nắng mặt trời trong quá trình hồi phục. Sau khi quá trình bong tróc hoàn tất, hãy thoa kem chống nắng hàng ngày và bảo vệ da khỏi ánh nắng mặt trời. Sau khi quá trình bong tróc hoàn tất và da không còn cảm giác nhạy cảm, bệnh nhân có thể tiếp tục chế độ chăm sóc da thường quy. Hãy hướng dẫn bệnh nhân thông báo cho bác sĩ nếu họ bị đau, đỏ da nặng hơn, chảy dịch hoặc nổi mụn mủ trong quá trình lành vết thương, vì đây có thể là dấu hiệu của nhiễm trùng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau phẫu thuật (Bảng 5.7) Mục tiêu của chăm sóc hậu phẫu là thúc đẩy quá trình lành vết thương đúng cách. Điều này sẽ giảm thiểu các biến chứng và hỗ trợ phục hồi sớm. Giai đoạn sau khi lột da bao gồm hiện tượng đỏ da, phù nề và bong tróc, thường được gọi là “thời gian nghỉ dưỡng”. Mức độ nghiêm trọng của các triệu chứng và thời gian phục hồi tương quan với độ sâu của vết thương. Thời gian phục hồi đối với lột da hóa học nông dao động từ 1 đến 7 ngày, lột da trung bình từ 7 đến 10 ngày và lột da sâu từ 10 đến 14 ngày. Trong thời gian này, cần phải hướng dẫn rõ ràng cho bệnh nhân để đảm bảo chăm sóc đúng cách. Vùng điều trị nên được rửa hai lần mỗi ngày bằng sữa rửa mặt dịu nhẹ. Nên tránh chà xát, tẩy tế bào chết hoặc lột da một cách có chủ đích. Nên thoa kem dưỡng ẩm dịu nhẹ ngay sau khi rửa và thoa lại khi cần thiết. Tránh tiếp xúc với ánh nắng mặt trời là điều vô cùng quan trọng sau khi lột da hóa học. Trong trường hợp không thể tránh khỏi tiếp xúc với ánh nắng mặt trời, có thể sử dụng kem chống nắng vật lý. Nên tránh tất cả các phương pháp chăm sóc da khác và các chế phẩm bôi ngoài da cho đến khi thời gian phục hồi hoàn tất. Cảm giác “da căng” và ngứa nhẹ là phổ biến trong giai đoạn hậu phẫu; Có thể sử dụng gạc lạnh và kem dưỡng ẩm dịu nhẹ để giúp bệnh nhân dễ chịu hơn trong thời gian này. Ngứa dữ dội, đỏ da nặng hơn, tiết dịch hoặc đau không phải là dấu hiệu của quá trình lành vết thương bình thường và thường báo hiệu biến chứng. Nếu những triệu chứng này xảy ra, người chăm sóc sức khỏe cần nhanh chóng đánh giá tình trạng bệnh nhân để đảm bảo can th Sau khi quá trình bong tróc da kết thúc và da không còn nhạy cảm, bạn có thể bắt đầu chế độ chăm sóc da sau lột da. Một chương trình duy trì phù hợp là rất cần thiết để giữ vững kết quả của phương pháp lột da hóa học. Lột da hóa học bề mặt Phương pháp lột da nông được thực hiện bằng cách chỉ gây tổn thương lớp biểu bì, từ việc bong tróc nhẹ lớp tế bào sừng đến lột da hóa học toàn bộ lớp biểu bì đến lớp tế bào đáy. Mục tiêu là điều trị các vấn đề về biểu bì bao gồm sắc tố (nám da, rối loạn sắc tố sau viêm, đốm nâu, tàn nhang), kết cấu bề mặt và mụn trứng cá (mụn đầu đen, mụn viêm, mụn trứng cá trầy xước) đồng thời giảm thiểu thời gian phục hồi. Lột da hóa học bề mặt là loại lột da phổ biến nhất do có nhiều ưu điểm như chi phí thấp, thời gian phục hồi tối thiểu, độ an toàn cao, ít gây khó chịu và tính linh hoạt trên mọi loại da Fitzpatrick và nhiều vùng da khác nhau trên cơ thể. Thường được sử dụng trên mặt, lột da bề mặt cũng có thể được thực hiện trên các vùng da khác trên cơ thể bao gồm mu bàn tay, cánh tay, cổ, ngực và lưng. Lột da sâu hơn thường chống chỉ định trên cơ thể do nguy cơ để lại sẹo cao hơn. Lột da hóa học bề mặt được chỉ định để điều trị các bất thường về sắc tố (nám da, thay đổi sắc tố sau viêm (PIPA), tàn nhang và đốm nâu), mụn trứng cá (mụn đầu đen, mụn viêm, mụn trứng cá trầy xước) và các bất thường về cấu trúc bề mặt. Có một số hạn chế do độ sâu của vết thương nông, vì phương pháp này không hiệu quả trong điều trị các tổn thương biểu bì toàn bộ độ dày (dày sừng tiết bã dạng đốm và dày sừng quang hóa), nếp nhăn và sẹo. Thường cần phải lột da hóa học nhiều lần để đạt được kết quả thẩm mỹ mong muốn, ngay cả khi điều trị đúng chỉ định. Các biến chứng thường hạn chế (Bảng 5.1) và có thể bao gồm PIPA, ban đỏ kéo dài, nhiễm trùng và tăng độ nhạy cảm với gió, nắng và thay đổi nhiệt độ. Lột da hóa học thực hiện không đúng cách có thể dẫn đến các biến chứng nghiêm trọng hơn như để lại sẹo. Các chất tẩy da chết rất đa dạng, bao gồm axit alpha hydroxy (AHA) (axit lactic, axit glycolic, axit mandelic), axit beta hydroxy (axit salicylic), axit trichloroacetic 10% đến 35%, tretinoin và axit pyruvic. Dung dịch Jessner (JS) là một loại tẩy da chết hóa học thường được sử dụng, chứa hỗn hợp các hóa chất bao gồm axit lactic, axit salicylic và resorcinol. Ngoài ra, còn có nhiều loại tẩy da chết hóa học thương mại chứa các hỗn hợp độc quyền của nhiều hóa chất khác nhau. Axit Alpha Hydroxy (AHA) AHA là các axit cacboxylic có tự nhiên trong trái cây, rau củ và sữa chua. Chúng là một trong những hóa chất đầu tiên được sử dụng trong liệu pháp lột da thẩm mỹ trong lịch sử được ghi nhận. Việc thoa các chất này lên da gây ra hiện tượng bong tróc da thông qua việc giảm các desmosome và sự tập hợp các sợi tonofilament. 13 AHA phổ biến nhất được sử dụng trong lột da hóa học là axit glycolic (GA). Các sản phẩm lột da GA có bán trên thị trường dưới dạng axit tự do, trung hòa một phần (độ pH cao hơn), dung dịch đệm hoặc dung dịch este hóa, với nhiều nồng độ khác nhau từ 20% đến 70%. Độ pH được xác định bởi hàm lượng axit tự do. Các yếu tố ảnh hưởng đến mức độ lột da bao gồm nồng độ, độ pH, công thức chất dẫn, điều kiện sử dụng, lượng axit được thoa và thời gian axit lưu lại trên da, đây là yếu tố quan trọng nhất. Nhiều yếu tố ảnh hưởng đến lột da GA khiến việc chuẩn hóa các quy trình và kết quả trở nên khó khăn. Nói chung, lột da bằng GA với nồng độ từ 30% đến 50% trong 1 đến 3 phút sẽ tạo ra sự bong tróc tối thiểu. Lột da với nồng độ từ 50% đến 70% trong 1 đến 4 phút sẽ tạo ra sự bong tróc nhẹ, điều trị các tình trạng như mụn trứng cá hoặc nám da. Việc thoa GA 70% trong 3 đến 7 phút sẽ tạo ra sự bong tróc mạnh hơn và được sử dụng để Điều trị lão hóa da do ánh nắng, cải thiện kết cấu da và các đốm nâu do ánh nắng mặt trời. Khi sử dụng peel GA, nên bắt đầu với nồng độ thấp hơn và thời gian tiếp xúc ngắn, sau đó tăng dần nồng độ trong các lần điều trị tiếp theo, theo chỉ dẫn, cứ 2 đến 4 tuần một lần. Khi chuẩn bị da cho liệu trình lột da bằng axit GA, không nên tẩy dầu thừa mạnh như khuyến cáo đối với các liệu trình lột da hóa học khác. Chỉ cần làm sạch da nhẹ nhàng và lau một lần bằng acetone hoặc cồn là đủ. Chà xát da có thể dẫn đến kết quả không đều hoặc khó dự đoán. Axit được thoa bằng tăm bông lớn, gạc hoặc bông gòn để nhanh chóng phủ kín vùng điều trị, và hẹn giờ. Sau khi hết thời gian đã định, dung dịch lột da được trung hòa bằng gạc thấm nước. Bệnh nhân sau đó có thể rửa sạch vùng da bằng nước để đảm bảo trung hòa hoàn toàn và loại bỏ hết axit còn sót lại. Axit salicylic (SA) Axit salicylic (SA) là một axit beta hydroxy ưa lipid. Khi thoa lên da, nó làm giảm sự bám dính của tế bào sừng và thúc đẩy quá trình tẩy tế bào chết. Là một dẫn xuất của aspirin (axit acetylsalicylic), SA cũng thể hiện các đặc tính chống viêm. Trong lột da hóa học, SA thường được sử dụng ở nồng độ từ 20% đến 30% trong dung môi cồn ethyl hoặc polyethylene glycol để điều trị các bất thường về sắc tố, mụn đầu đen và mụn viêm, và bệnh rosacea. Công thức trong dung môi polyethylene glycol làm giảm sự hấp thụ toàn thân và đã được chứng minh là có tác dụng giảm thiểu cảm giác châm chích và tăng sắc tố sau điều trị. 15Tính chất ưa lipid của SA cho phép nó thâm nhập vào đơn vị nang lông và mụn đầu đen. Đặc tính này giải thích hiệu quả của lột da bằng SA trong điều trị mụn trứng cá thông thường. Kết quả từ một nghiên cứu so sánh các lần lột da SA 30% liên tiếp với các lần lột da JS liên tiếp trong điều trị mụn trứng cá cho thấy SA vượt trội hơn trong việc giảm mụn đầu đen và tương đương với JS trong việc cải thiện các tổn thương viêm. 16Lột da bằng SA được dung nạp rất tốt và có hồ sơ an toàn đã được thiết lập trên tất cả các loại da Fitzpatrick. Nồng độ cao hơn trên diện tích bề mặt cơ thể lớn tiềm ẩn nguy cơ hấp thu toàn thân gây ngộ độc salicylat. Vì lý do này, cần thận trọng khi sử dụng các sản phẩm tẩy da chết chứa salicylat trong thời kỳ mang thai. SA được bôi lên da bằng tăm bông, gạc hoặc cọ. Bệnh nhân có thể cảm thấy nóng rát hoặc châm chích, nhưng cảm giác này sẽ nhanh chóng biến mất vì SA có đặc tính gây tê. Sự bay hơi của dung môi để lại một lớp kết tủa trắng trên bề mặt da, giúp dễ dàng đánh giá sự đồng đều của lớp phủ. Quá trình lột da tự giới hạn và không cần trung hòa hay canh thời gian. Sau khoảng 3 đến 5 phút, vùng da được điều trị được rửa sạch bằng nước máy. Tình trạng đỏ và sưng tấy sau khi lột da là tối thiểu. Quá trình bong tróc thường bắt đầu 2 đến 3 ngày sau khi lột da và kéo dài đến 7 ngày. Việc lặp lại quá trình lột da mỗi 2 đến 4 tuần là phổ biến để đạt được kết quả thẩm mỹ mong muốn. Axit tricloroaxetic (TCA) TCA đã là một thành phần thiết yếu trong lột da hóa học kể từ khi các thí nghiệm của Đại học Monash được công bố. 1 1945. Nó là một dẫn xuất của axit axetic, khi được thoa lên da sẽ gây đông tụ protein. Dung dịch TCA được sử dụng trong lột da hóa học được tạo ra bằng cách trộn 100% tinh thể TCA khan với nước cất. Nồng độ được tính theo trọng lượng/thể tích. <sup>17</sup> Dung dịch trong suốt, không màu và không có kết tủa. Nó không nhạy cảm với ánh sáng và không cần bảo quản lạnh. <sup>17</sup> Axit này sẽ phá hủy các vật chứa bằng nhựa làm bằng polycarbonate hoặc polyetylen tetrathalate mật độ thấp, do đó nên được đổ từ chai chính vào một vật chứa thủy tinh nhỏ, chẳng hạn như ly nhỏ. <sup>18</sup> TCA dùng trong lột da hóa học không cần trung hòa, vì huyết thanh từ các mạch máu dưới da sẽ trung hòa dung dịch."
+          },
+          {
+            "type": "paragraph",
+            "text": "TCA 10% đến 35% được sử dụng để thực hiện lột da hóa học bề mặt. Nồng độ tỷ lệ thuận với độ sâu thẩm thấu. TCA 35% có thể đạt đến lớp hạ bì nhú với nhiều lần bôi và do đó được một số người coi là phương pháp lột da có độ sâu trung bình. Khả năng thẩm thấu của axit bị cản trở đáng kể bởi dầu trên da. Do đó, điều bắt buộc là phải làm sạch hoàn toàn lớp dầu trên da bằng cồn và/hoặc acetone trên gạc ma sát để đảm bảo dung dịch tẩy da chết thẩm thấu đều. Axit thường được thoa bằng gạc ẩm hoặc tăm bông. TCA gây biến tính protein dẫn đến hiện tượng da bị trắng bệch, được gọi là \"hiện tượng đóng băng\" (Hình 5.1). Có ba mức độ đóng băng: Mức độ I là hiện tượng đóng băng dạng lưới nhẹ trên nền da đỏ, Mức độ II là hiện tượng đóng băng trắng liên tục với một chút ban đỏ, và Mức độ III là trắng đục không có ban đỏ. Vì TCA thẩm thấu chậm, nên khuyến cáo nên đợi 5 phút để đánh giá điểm kết thúc của quá trình đóng băng trước khi thoa thêm dung dịch lên các vùng cần thiết. 18Mặc dù không cần trung hòa, nhưng có thể dùng khăn lạnh chườm sau khi đạt được điểm kết thúc/quá trình đóng băng mong muốn để ngăn chặn sự thẩm thấu thêm và giúp bệnh nhân cảm thấy thoải mái hơn."
           },
           {
             "type": "image",
-            "file": "img_012.jpg",
-            "figureCode": "Hình 3.2",
-            "caption": "Kết quả phục hồi thể tích vùng giữa mặt và cằm bằng 3,6 mL HA Vycross đặt sâu dưới da và trên màng xương.",
-            "source": ""
+            "file": "img_038.jpg",
+            "width": 852,
+            "height": 1200,
+            "figureCode": "Hình tr.122",
+            "caption": "HÌNH 5.1 Sương giá cấp độ II quan sát được sau khi sử dụng TCA 35%.",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Giải pháp Jessner (JS) JS bao gồm 14% resorcinol, 14% SA và 14% axit lactic trong 95% ethanol (Bảng 5.8). Được sử dụng từ những năm 1900, mỗi thành phần đều có tác dụng cụ thể lên da. SA là một hợp chất ưa lipid, loại bỏ lipid giữa các tế bào, gây phá vỡ sự bám dính của tế bào sừng. Tác dụng này gây ra hiện tượng bong tróc và đồng thời tăng cường khả năng thẩm thấu của các chất khác. Axit lactic là một AHA, làm giảm sự bám dính của tế bào sừng, dẫn đến bong tróc da. Resorcinol có cấu trúc và hóa học tương tự như phenol. Nó phá vỡ các liên kết hydro yếu của keratin biểu bì. Do tính chất gây kích ứng và có khả năng gây dị ứng của resorcinol, một \"dung dịch Jessner cải tiến\" đã được tạo ra, trong đó resorcinol được thay thế bằng axit citric (Bảng 5.8). Bảng 5.8 Thành phần của dung dịch Jessner và dung dịch Jessner cải tiến Giải pháp Jessner Giải pháp Jessner đã được sửa đổi Axit lactic 14% 17% Axit lactic Axit salicylic 14% Axit salicylic 17% 14% Resorcinol 8% Axit citric Trong ethanol 95% Trong ethanol 95% JS trong suốt, có màu hổ phách nhạt, nhạy cảm với cả ánh sáng và không khí, và ổn định ở nhiệt độ phòng. Nó thường được thoa lên da bằng cọ lông chồn với hai đến ba lớp, mỗi lớp cách nhau 3 đến 4 phút. Bệnh nhân sẽ cảm thấy nóng rát khi thoa. Kết tủa trắng xuất hiện trên da khi ethanol bay hơi, tạo thành hiện tượng giống như sương giá. Quá trình bong tróc thường kéo dài từ 5 đến 10 ngày tùy thuộc vào lượng dung dịch được thoa, áp lực sử dụng và số lớp thoa. Có thể lặp lại quá trình bong tróc sau mỗi 4 tuần nếu cần. Nên bắt đầu một cách thận trọng và tăng dần khi cần thiết trong các lần điều trị tiếp theo. 18JS cũng có thể được sử dụng kết hợp với TCA, tạo ra quá trình lột da trung bình (xem phần lột da trung bình bên dưới)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lột da hóa học độ sâu trung bình: Lột da độ sâu trung bình bao gồm việc làm tổn thương da đến lớp nhú hoặc lớp lưới trên của hạ bì. Sự phá hủy hoàn toàn lớp biểu bì này dẫn đến cải thiện các bất thường về sắc tố (nám da, PIPA, đốm nâu và tàn nhang) và các khối u biểu bì (dày sừng tiết bã dạng đốm và dày sừng quang hóa) (Hình 5.2). Sự thâm nhập vào lớp nhú của hạ bì kích thích sự phát triển collagen, do đó cải thiện các nếp nhăn và sẹo nông. Chất lột da hóa học độ sâu trung bình đầu tiên được mô tả là TCA 50%, nhưng hiệu quả không thể dự đoán được. Sự thâm nhập không đều dẫn đến loét, PIPA và sẹo. Các phương pháp lột da kết hợp mang lại cách tiếp cận an toàn và dễ dự đoán hơn đối với lột da hóa học độ sâu trung bình. Với các phương pháp lột da kết hợp, việc điều trị vật lý hoặc hóa học ban đầu trên da gây ra sự phá vỡ lớp biểu bì, cho phép sự thâm nhập sâu hơn và đều hơn của TCA 35% được thoa sau đó. Phương pháp lột da kết hợp đầu tiên được Harold Brody mô tả vào năm 1986, kết hợp khí carbon dioxide rắn (CO2 ) tiếp theo là dung dịch TCA 35%. Đây là phương pháp lột da sâu nhất trong số các phương pháp lột da có độ sâu trung bình."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phương pháp lột da hóa học này được gọi là \"lột da Brody\". 20Gary Monheit đã mô tả việc sử dụng JS tiếp theo là TCA 35%, được gọi là \"lột da Monheit\" vào năm 1989. 21\"Lột da Coleman\" sử dụng GA 70% tiếp theo là TCA 35%. 22Kết quả của phương pháp lột da trung bình có thể kéo dài từ vài tháng đến vài năm tùy thuộc vào các yếu tố cá nhân của bệnh nhân. Thông thường không nên thực hiện lại quy trình lột da trong vòng 6 tháng."
           },
           {
             "type": "image",
-            "file": "img_014.jpg",
-            "figureCode": "Hình 3.3",
-            "caption": "Phối hợp HA đàn hồi trong da cho nếp nhăn quanh miệng và HA nâng đỡ dưới da cho cằm – viền hàm.",
-            "source": ""
+            "file": "img_039.jpg",
+            "width": 997,
+            "height": 615,
+            "figureCode": "Hình tr.124",
+            "caption": "HÌNH 5.2 Trước (A) và 1 tháng sau khi thực hiện lột da hóa học độ sâu trung bình (B) bằng khí carbon dioxide rắn tiếp theo là TCA 35%.",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "dioxide followed by 35% TCA."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phương pháp lột da bằng CO2 dạng lỏng Brody Peel thường được sử dụng vào những năm 1980 như một liệu pháp vật lý để làm tổn thương lớp biểu bì, thúc đẩy quá trình bong tróc trong điều trị mụn trứng cá. Phương pháp này bao gồm việc chà xát da bằng CO2 rắn (78,5°C) được nhúng trong dung dịch acetone và cồn tỷ lệ 3:1, cho phép đá khô di chuyển tự do trên da và làm mát bề mặt da. Khi được sử dụng kết hợp với lột da hóa học, sự giảm nhiệt độ da này tạo ra các bọng nước nhỏ trên biểu bì, cho phép dung dịch TCA thẩm thấu sâu hơn sau đó. Áp lực và thời gian tiếp xúc của CO2 với da (3-15 giây) có thể được điều chỉnh để tạo ra vết thương sâu hơn trên da. Khi áp dụng CO2 mạnh trong 8 đến 15 giây, độ sâu vết thương có thể đạt tới 0,62 mm, khiến nó trở thành phương pháp lột da hóa học có độ sâu trung bình sâu nhất. Cũng như tất cả các phương pháp lột da bằng TCA, việc làm sạch và loại bỏ dầu thừa trên da kỹ lưỡng là rất cần thiết để dung dịch lột da thẩm thấu đều. Quy trình sử dụng TCA thường được mô tả theo trình tự ngược lại cho liệu trình lột da này, bắt đầu từ vùng mí mắt dưới và viền môi bằng tăm bông ẩm. Sau đó, thoa lên má, cằm và trán bằng tăm bông."
+          },
+          {
+            "type": "paragraph",
+            "text": "Băng gạc ẩm. Sau khi quá trình đóng băng diễn ra đầy đủ, đặt các túi đá lên để giúp bệnh nhân cảm thấy dễ chịu hơn. Cảm giác châm chích dữ dội sẽ giảm dần trong vòng 5 đến 9 phút. Khi bệnh nhân cảm thấy thoải mái, có thể bỏ túi đá và bôi thuốc mỡ gốc dầu khoáng. Tình trạng phù nề mặt đáng kể sẽ xảy ra trong vài ngày đầu; tuy nhiên, cảm giác khó chịu chỉ ở mức nhẹ. Quá trình bong tróc da thường bắt đầu vào ngày thứ 3 hoặc thứ 4 sau khi lột da và hoàn tất 20 vào ngày thứ 10 (Hình 5.3)."
+          },
+          {
+            "type": "image",
+            "file": "img_040.jpg",
+            "width": 997,
+            "height": 944,
+            "figureCode": "Hình tr.125",
+            "caption": "HÌNH 5.3 Quá trình lành thương bình thường sau khi lột da hóa học độ sâu trung bình bằng CO2 rắn tiếp theo là TCA 35%. (A) Trước khi điều trị, (B) ngày 1, (C) ngày 2, (D) ngày 3, (E) ngày 4, (F) ngày 5, (G) ngày 6, (H) ngày 7, (I) ngày 8, (J) ngày 10. Bệnh nhâ",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           }
         ]
       },
       {
         "id": "u3_s3",
         "code": "3.3",
-        "title": "Xử trí Phản ứng Phụ & Tai biến Chất làm đầy",
+        "title": "Nâng Mô mềm & Chất làm đầy: Giải phẫu Mạch máu, HA & An toàn (Phần 3)",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Từ hiệu ứng Tyndall đến cấp cứu tắc mạch"
+            "type": "paragraph",
+            "text": "Monheit Peel lột da và bong tróc da trong 3-10 ngày. (Ảnh do bác sĩ Hema Sundaram cung cấp.) Lần đầu tiên được mô tả vào năm 1989, phương pháp lột da kết hợp độ sâu trung bình này bao gồm sử dụng JS tiếp theo là TCA 35%. JS hoạt động như một chất làm bong tróc tế bào sừng để tăng cường sự hấp thụ và thẩm thấu của TCA sau đó. Quy trình thường được thực hiện với thuốc an thần nhẹ trước phẫu thuật và thuốc chống viêm không steroid. Làm sạch và loại bỏ dầu thừa kỹ lưỡng là cần thiết để dung dịch lột da thẩm thấu đều. Đầu tiên, JS được thoa đều bằng tăm bông ẩm hoặc gạc. Bắt đầu thoa từ trán, sau đó đến má, mũi, cằm và cuối cùng là mí mắt dưới. Cần một hoặc hai lớp để đạt được hiệu ứng mờ nhẹ. Hiệu ứng mờ đạt được với JS nhẹ hơn nhiều so với TCA. Khi đạt được kết quả mong muốn, TCA 35% được thoa theo cùng một cách. Hiệu ứng mờ trắng từ việc thoa TCA thường mất từ 30 giây đến 2 phút. Hiệu ứng mờ cấp độ II là điều mong muốn. Việc thoa đều dung dịch lột da sẽ tạo ra lớp màng mờ đồng đều; tuy nhiên, sau 3 đến 4 phút, những vùng chưa hoàn thiện có thể được thoa lại. Chỉ nên thoa lại TCA vào những vùng cần thiết. Khi đạt được kết quả mong muốn, đắp khăn lạnh hoặc khăn tẩm dung dịch muối sinh lý trong 5 đến 10 phút cho đến khi bệnh nhân cảm thấy thoải mái. Tình trạng phù nề sau phẫu thuật dự kiến kéo dài từ 2 21 đến 4 ngày và quá trình bong tróc da sẽ kéo dài từ 7 đến 10 ngày. Coleman Peel William Coleman III đã mô tả một phương pháp lột da kết hợp sử dụng GA 70% tiếp theo là TCA 35%. Theo các nghiên cứu mô học, phương pháp lột da này tạo ra vết thương nông nhất trong số các phương pháp lột da trung bình. 21Không cần tẩy dầu mỡ mạnh trước khi thực hiện thủ thuật này. Sau khi rửa mặt bằng sữa rửa mặt dịu nhẹ và lau khô, dung dịch GA 70% được thoa lên toàn bộ khuôn mặt bằng tăm bông dày (như tăm bông trực tràng). Sau 2 phút, dung dịch lột da được trung hòa bằng nước máy. Lau khô mặt và thoa TCA 35% bằng tăm bông hoặc gạc. Khi đạt được độ mờ đục cấp độ II mong muốn, chườm lạnh cho đến khi bệnh nhân cảm thấy thoải mái. Quá trình hồi phục sau phẫu thuật tương tự như các phương pháp lột da hóa học trung bình khác. 22 Lột da hóa học sâu (Deep Chemical Peels) Phương pháp lột da sâu gây tổn thương lớp hạ bì lưới và được chỉ định để điều trị các nếp nhăn sâu và sẹo. Phenol (axit carbolic) hiện là hóa chất duy nhất được sử dụng để hỗ trợ lột da hóa học sâu. Phenol gây đông tụ sừng ở lớp biểu bì và hạ bì. Khi được sử dụng riêng lẻ (phenol 88%) trong lột da hóa học, sự đông tụ sừng ở lớp biểu bì hạn chế sự thâm nhập sâu hơn, dẫn đến lột da hóa học ở độ sâu trung bình. Dầu croton là một chất làm bong tróc biểu bì, cho phép phenol thẩm thấu sâu hơn khi được thêm vào công thức. Điều này tạo ra một lớp lột da hóa học sâu. Phương pháp lột da hóa học sâu truyền thống lần đầu tiên được mô tả bởi Baker và Gordon 23 và vẫn được sử dụng cho đến ngày nay. Công thức (Bảng 5.9) là sự kết hợp của phenol, nước cất, Septisol© và dầu croton. 24Septisol© là chất nhũ hóa trong tất cả các công thức lột da phenol-dầu croton được mô tả trong tài liệu. Chất tẩy rửa này chứa triclosan, chất đã bị Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ cấm, khiến Septisol© không còn được bán trên thị trường. Các thử nghiệm lâm sàng để thay thế chất nhũ hóa bằng một 24 chất tẩy rửa khác đang được tiến hành. Bảng 5.9 Công thức Baker-Gordon Peel Phenol 49,3% 3 mL (phenol 88%) Dầu Croton 2,1% 3 giọt Nước 2 mL Septisol© 8 giọt Biến chứng thường gặp hơn với phương pháp lột da hóa học sâu, bao gồm độc tính tim mạch, ban đỏ kéo dài, sẹo, giảm sắc tố và nhiễm trùng. Lột da hóa học sâu thường chỉ dành cho các loại da Fitzpatrick I-III do nguy cơ bất thường về sắc tố. Cần áp dụng các biện pháp phòng ngừa kháng khuẩn, kháng virus và chống nấm men thích hợp dựa trên tình trạng bong tróc da và tiền sử bệnh của bệnh nhân. Phenol được hấp thụ nhanh chóng qua da. Nó được chuyển hóa bởi gan và bài tiết qua thận. Độc tính đối với tim là một tác dụng toàn thân đã được chứng minh của phenol. Cần đánh giá chức năng gan, chức năng thận và điện tâm đồ (EKG) cơ bản trước khi thực hiện lột da bằng phenol. Loạn nhịp tim là bất thường tim mạch thường gặp nhất. 25Điều này phổ biến hơn ở những bệnh nhân đang dùng thuốc gây kéo dài khoảng QT, chẳng hạn như thuốc hạ huyết áp và thuốc chống trầm cảm. An toàn tim mạch là mối quan ngại đối với các thủ thuật liên quan đến nhiều hơn một vùng thẩm mỹ. Một vùng thẩm mỹ được coi là <0,5% diện tích bề mặt cơ thể (tương đương với kích thước của lòng bàn tay không tính ngón tay). Khuôn mặt được chia thành các vùng thẩm mỹ sau: trán, quanh miệng, quanh mắt, mũi, má phải và má trái. Để giảm thiểu nguy cơ nhiễm độc tim do phenol, cần thực hiện các biện pháp phòng ngừa sau: bù nước (uống cho một vùng thẩm mỹ hoặc truyền tĩnh mạch cho nhiều vùng thẩm mỹ), tạm dừng an toàn từ 10 đến 15 phút giữa các vùng thẩm mỹ và theo dõi điện tâm đồ liên tục. 24Phenol cũng gây kích ứng đường hô hấp; do đó, nên thông gió phòng đúng cách và sử dụng khẩu trang cho người thực hiện. 26Cần đeo găng tay neoprene, như 24 Phenol có thể thấm qua latex và nitrile. Phenol có đặc tính giảm đau, nhưng các liệu trình lột da hóa học sâu cần thêm thuốc gây tê. Nhiều phương pháp giảm đau trước, trong và sau phẫu thuật được áp dụng. Chúng bao gồm thuốc chống viêm không steroid, opioid, benzodiazepine, phong bế thần kinh vùng và phong bế toàn vùng. Đối với lột da hóa học sâu toàn mặt, thuốc giảm đau thường được sử dụng kết hợp dưới sự hướng dẫn của bác sĩ gây mê hoặc y tá gây mê. 26 Phương pháp lột da bằng hỗn hợp phenol-dầu croton rất đa dạng, tùy thuộc vào nồng độ dầu croton, nồng độ phenol, việc sử dụng băng che phủ, áp lực sử dụng, số lần chà xát và số ngày điều trị liên tiếp. Gần đây, Hetter đã mô tả các công thức phenol cải tiến với dầu croton trong khoảng từ 0,1% đến 1,1%. Nồng độ dầu croton thấp hơn (dưới 1%) có nguy cơ gây ra các bất thường về sắc tố và chậm lành vết thương thấp hơn. Chăm sóc trước phẫu thuật, kỹ thuật trong phẫu thuật và chăm sóc sau phẫu thuật rất phức tạp và đòi hỏi đào tạo chuyên sâu thông qua chương trình đào tạo nội trú hoặc giáo dục y khoa liên tục có giám sát thực 24 hành. Phương pháp lột da theo từng vùng thường được sử dụng để tối ưu hóa kết quả. Khuôn mặt được chia thành sáu vùng thẩm mỹ: trán, quanh mắt, quanh miệng, mũi, má trái và má phải. Các vùng thẩm mỹ này có thể được điều trị riêng biệt. Ví dụ, vùng quanh miệng có thể được điều trị bằng phương pháp lột da sâu để giải quyết các nếp nhăn nghiêm trọng, trong khi phần còn lại của khuôn mặt được điều trị bằng phương pháp lột da trung bình để giải quyết các nếp nhăn nhỏ hơn và lão hóa do ánh nắng mặt trời."
           },
           {
             "type": "paragraph",
-            "text": "Bầm tím và phù nề nhẹ thường tự hết sau vài ngày; nếu lộ ánh xanh Tyndall hoặc vón cục, tiêm hyaluronidase giải thể khu trú; nếu xuất hiện tái trắng da kèm đau nhói, phải cấp cứu hyaluronidase xung liều cao ngay lập tức."
+            "text": "Nồng độ TCA trên 35% chỉ được sử dụng để điều trị cục bộ các tổn thương riêng lẻ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vì sẹo và các biến chứng về sắc tố thường xảy ra khi sử dụng trên diện tích lớn. TCA (>80%) có thể được sử dụng cục bộ để điều trị các tình trạng da cụ thể bao gồm chứng mũi to, u vàng mí mắt, 28vết rách dái tai, 29và sẹo mụn 30 đầu đen. TCA được sử dụng để điều trị sẹo mụn bằng phương pháp tái tạo hóa học sẹo da (CROSS) lần đầu tiên được mô tả bởi Lee và cộng sự vào năm 2002.30Kỹ thuật này sử dụng một que gỗ hoặc tăm nhọn để bôi TCA 65% đến 100% tập trung vào các vết sẹo mụn dạng rỗ hoặc hình hộp, cũng như các lỗ chân lông giãn nở (Hình 5.4). CROSS an toàn cho tất cả các loại da Fitzpatrick và không cần phòng ngừa HSV. Chăm sóc sau điều trị rất đơn giản, chỉ cần làm sạch da nhẹ nhàng hai lần mỗi ngày, sử dụng kem dưỡng ẩm và chống nắng. Quá trình lành vết thương nhanh chóng, chỉ cần 5 đến 7 ngày nghỉ dưỡng. Cần điều trị lặp lại vì mức độ cải thiện tỷ lệ thuận với số lần điều trị CROSS. Hầu hết các trường hợp cần 3 đến 6 liệu trình với khoảng thời gian 4 đến 6 tuần giữa các lần điều trị."
+          },
+          {
+            "type": "image",
+            "file": "img_041.jpg",
+            "width": 997,
+            "height": 583,
+            "figureCode": "Hình tr.128",
+            "caption": "HÌNH 5.4 Ứng dụng TCA CROSS để điều trị sẹo mụn dạng rỗ.",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "TCA 90% cũng đã được báo cáo là có hiệu quả trong việc sửa chữa khe hở dái tai không hoàn toàn (Hình 5.5). TCA được bôi vào bên trong khe hở dái tai cho đến khi xuất hiện hiện tượng đóng băng. Không cần trung hòa. Sau đó, dái tai được che phủ bằng băng dính vi xốp cho đến khi vết thương liền sẹo hoàn toàn. Việc điều trị bằng TCA được lặp lại hàng tuần cho đến khi toàn bộ lớp biểu bì trong khe hở được loại bỏ bởi TCA, cho phép các mép của khe hở liền lại hoàn toàn. Trung bình cần 3,8 lần điều trị để sửa chữa hoàn toàn. Hiện tượng lõm thẳng ở khe hở đã được sửa chữa là phổ biến và có thể được điều trị bằng cách bôi thêm TCA 90% vào chỗ lõm thẳng đó. Thủ thuật này nhìn chung được dung nạp tốt. 29"
+          },
+          {
+            "type": "image",
+            "file": "img_042.jpg",
+            "width": 997,
+            "height": 373,
+            "figureCode": "Hình tr.129",
+            "caption": "HÌNH 5.5 Khuyết tật khe hở dái tai không hoàn chỉnh trước (A) và 6 tuần sau (B) ba lần điều trị bằng TCA 90%.",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "TCA 90%."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tẩy da chết bằng hóa chất trên cơ thể: Phương pháp tẩy da chết bằng hóa chất truyền thống chỉ giới hạn ở vùng mặt, vì các vùng da không phải mặt khó dự đoán hơn và có tỷ lệ biến chứng cao hơn. So với vùng mặt, da ở các vùng không phải mặt có ít nang lông, tuyến bã nhờn và mạch máu hơn, dẫn đến khả năng phục hồi kém hơn. Do đó, nên hạn chế việc tẩy da chết bằng hóa chất ở các vùng da không phải mặt chỉ ở mức độ nông. Thường cần nhiều liệu trình điều trị để đạt được mục tiêu thẩm mỹ. TCA 20% đến 25% thường được sử dụng để điều trị lão hóa da do ánh nắng mặt trời ở bàn tay, cánh tay, cổ, ngực và lưng trên. Nên điều trị vùng da này bằng tretinoin ít nhất 4 tuần trước khi thực hiện lột da hóa học. Điều này sẽ rút ngắn thời gian lành vết thương cũng như rút ngắn thời gian cần thiết để đạt được hiệu ứng \"lạnh\" (frost) cuối cùng. Hiệu ứng \"lạnh\" cấp độ 18A I hoặc II là mong muốn. Có thể lặp lại liệu trình lột da này sau mỗi 14 đến 60 ngày, khi tình trạng đỏ da đã hoàn toàn biến mất. Khi điều trị chứng dày sừng tiết bã dạng đốm ở chi trên, dung dịch TCA 25% hoặc 35% được bôi cục bộ lên các vùng dày sừng. Khi lớp màng mờ xuất hiện (thường sau 3-5 phút), toàn bộ vùng da được điều trị bằng dung dịch TCA loãng hơn, từ 20% đến 25%. Điều này sẽ giúp da có vẻ ngoài đồng đều hơn. 18 Kim và William Cook đã báo cáo hơn 3000 trường hợp sử dụng GA tiếp theo là TCA trên vùng da không phải mặt. 31 Được gọi là “Phương pháp lột da toàn thân Cook”, các vùng điều trị tiềm năng bao gồm cánh tay, bàn tay, ngực, cổ, lưng và chân. Đầu tiên, gel GA 70% được bôi lên vùng điều trị bằng gạc, ngay sau đó là TCA 40% theo cùng cách. Điểm cuối mong muốn là lớp màng mờ cấp độ I (lớp màng mờ lốm đốm trên nền đỏ). Khi đạt được điểm cuối, dung dịch lột da được trung hòa bằng một lượng lớn dung dịch natri bicarbonate 10%. Điều quan trọng là phải sử dụng gel GA chứ không phải dung dịch, vì gel hoạt động như một lớp màng ngăn cách với TCA sau đó. Sử dụng dung dịch GA có thể dẫn đến sự thâm nhập sâu hơn và hình thành sẹo. Biến chứng Nỗi đau Cảm giác đau và nóng rát là điều thường gặp trong quá trình lột da bằng hóa chất. Cường độ đau khác nhau tùy thuộc vào từng bệnh nhân và tăng lên theo độ sâu của lớp lột da. Một số trường hợp lột da trung bình và tất cả các trường hợp lột da sâu đều cần thuốc giảm đau để giảm bớt sự khó chịu cho bệnh nhân trong suốt quá trình thực hiện. Bệnh nhân nên cảm thấy không đau khi kết thúc quá trình lột da bằng hóa chất. Không nên có đau sau phẫu thuật ngoại trừ trong vòng 8 đến 12 giờ sau khi lột da sâu. Nếu bệnh nhân cảm thấy đau trong quá trình hồi phục, họ cần được kiểm tra xem có bị nhiễm trùng hoặc viêm da tiếp xúc hay không. Tổn thương mắt: Việc vô tình để dung dịch lột da tiếp xúc với mắt có thể gây đau, để lại sẹo và suy giảm thị lực. Để tránh tiếp xúc với mắt, đầu bệnh nhân nên được đặt ở góc 30° đến 45° và tuyệt đối không được để dung dịch lột da chảy qua mắt bệnh nhân. Cần chú ý thấm hết dung dịch lột da thừa khỏi tăm bông hoặc gạc để tránh nhỏ giọt trong quá trình thoa. Dung dịch lột da cũng có thể \"thấm\" vào mắt qua tiếp xúc với nước mắt. Nên nhờ người trợ giúp thấm khô nước mắt của bệnh nhân bằng tăm bông hoặc gạc sạch để tránh điều này. Nếu dung dịch dính vào mắt, cần có sẵn chai dung dịch rửa mắt bằng nước muối sinh lý để rửa ngay lập tức. Trong trường hợp có phenol, nên sử dụng dầu khoáng để rửa mắt. Tình trạng lật mi dưới do sẹo đã được ghi nhận sau khi thực hiện lột da hóa học sâu. Các yếu tố tiền đề bao gồm tiền sử phẫu thuật tạo hình mí mắt và tình trạng giãn mí mắt do tuổi già. 25Tình trạng này thường tự khỏi trong vòng vài tháng. Điều trị bao gồm dưỡng ẩm mắt đầy đủ và xoa bóp nhẹ nhàng vùng da mí mắt dưới. Ngứa Ngứa là hiện tượng thường gặp trong quá trình bong tróc và tái tạo biểu mô. Đây là một phần bình thường của quá trình lành vết thương và thường tự khỏi trong vòng 1 đến 4 tuần. Ngứa dữ dội có thể là dấu hiệu của viêm da tiếp xúc dị ứng và cần được thăm khám. Điều trị bao gồm thuốc kháng histamine đường uống, kem dưỡng ẩm bôi ngoài da và steroid bôi ngoài da nhẹ. Sự nhiễm trùng Do hệ thống phòng vệ vật lý của cơ thể bị suy yếu, nên nguy cơ nhiễm trùng có thể xảy ra. Nhiễm trùng do vi khuẩn, virus và nấm Candida có thể xảy ra khi lột da bằng hóa chất. Nhiễm trùng do vi khuẩn thường do các loài Staphylococcus, Streptococcus hoặc Pseudomonas gây ra. 32Bệnh nhân có thể biểu hiện đau, vết thương chậm lành, mụn mủ, loét, chảy dịch hoặc đóng vảy. Nếu nghi ngờ nhiễm trùng do vi khuẩn, cần lấy mẫu cấy để xác định vi khuẩn và độ nhạy cảm với kháng sinh, đồng thời bắt đầu điều trị kháng sinh theo kinh nghiệm. Một số bác sĩ khuyên nên dùng gạc tẩm dung dịch axit axetic 0,5% pha loãng ba lần mỗi ngày hoặc sử dụng chất tẩy rửa kháng khuẩn để ngăn ngừa nhiễm trùng; tuy nhiên, nghiên cứu về vấn đề này còn thiếu. Tái hoạt động của virus Herpes simplex (HSV) là một biến chứng thường gặp của phương pháp lột da hóa học. Nên xem xét điều trị dự phòng kháng virus ở những bệnh nhân trải qua lột da hóa học nông với tiền sử nhiễm HSV vùng miệng và môi tái phát, và luôn luôn chỉ định đối với lột da hóa học trung bình và sâu. Nhiễm HSV thường biểu hiện bằng đau và loét. Nếu nghi ngờ, nên lấy mẫu bệnh phẩm để xét nghiệm PCR HSV và bắt đầu điều trị bằng valacyclovir ngay lập tức. Sẹo là một biến chứng thường gặp."
+          },
+          {
+            "type": "paragraph",
+            "text": "có thể xảy ra sau khi virus HSV tái hoạt động."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nhiễm nấm Candida có thể biểu hiện bằng tình trạng ban đỏ ngày càng nặng, mụn mủ, đau và ngứa. Phương pháp điều trị bao gồm dùng fluconazole đường uống. Hội chứng sốc nhiễm độc (TSS) đã được báo cáo khi sử dụng phương pháp lột da bằng hỗn hợp phenol-croton và băng kín. Các triệu chứng của TSS bao gồm sốt, hạ huyết áp, nôn mửa, tiêu chảy, đau cơ và phát ban. Cần nhập viện ngay lập tức, truyền dịch tĩnh mạch và điều trị kháng sinh thích hợp nếu nghi ngờ mắc TSS. Phản ứng dị ứng Viêm da tiếp xúc dị ứng (ACD) có thể xảy ra với các dung dịch lột da (resorcinol, SA, axit kojic và axit lactic) cũng như các chế phẩm bôi ngoài da được sử dụng trong chăm sóc sau điều trị, chẳng hạn như lanolin, neomycin và các chất phụ gia (hương liệu hoặc chất bảo quản). ACD thường mất 48 giờ để phát triển và được đặc trưng bởi ngứa dữ dội, đỏ da, sưng tấy và nổi mụn nước (đôi khi). Phản ứng dị ứng nên được điều trị bằng cách tránh tiếp xúc với chất gây dị ứng, sử dụng thuốc kháng histamine và steroid (bôi ngoài da hoặc toàn thân tùy thuộc vào mức độ nghiêm trọng của phản ứng). Ban đỏ dai dẳng Ban đỏ là hiện tượng thường gặp với tất cả các loại lột da hóa học. Thông thường, nó sẽ hết trong vòng 3 đến 5 ngày sau khi lột da nông, 15 đến 30 ngày sau khi lột da trung bình và 60 đến 90 ngày sau khi lột da sâu. 25 Ban đỏ kéo dài hơn thời gian dự kiến cần được đánh giá. Một số nguyên nhân bao gồm nhiễm trùng, viêm da tiếp xúc (bao gồm viêm da do retinoid) và các bệnh lý da có sẵn (bệnh trứng cá đỏ, viêm da cơ địa). Ban đỏ kéo dài cũng có thể là dấu hiệu của sẹo sắp xảy ra. Các phương pháp điều trị bao gồm chống nắng, steroid bôi ngoài da và điều trị bằng ánh sáng (ánh sáng xung cường độ cao, laser nhuộm xung hoặc laser KTP). Thay đổi sắc tố Các biến chứng về sắc tố thường gặp hơn ở những người có loại da Fitzpatrick IV-VI. Nhìn chung, lột da hóa học sẽ làm giảm sắc tố. Vùng rìa của vùng lột da hóa học có thể tạo thành một đường ranh giới do điểm kết thúc mong muốn của việc cải thiện sắc tố nằm ngay sát vùng da chưa được điều trị. Điều này có thể tránh được bằng cách tán đều dung dịch lột da ở các cạnh của vùng lột da hóa học. Tình trạng giảm sắc tố da thường xảy ra sau khi lột da bằng hóa chất do loại bỏ các tế bào biểu bì chứa melanin, cũng như các tế bào hắc tố trong các phương pháp lột da trung bình và sâu. Tình trạng này thường chỉ tạm thời. Các phương pháp lột da sâu sử dụng lượng dầu croton cao hơn có nguy cơ gây giảm sắc tố da vĩnh viễn cao hơn. Tăng sắc tố da là biến chứng phổ biến nhất của lột da hóa học. Các yếu tố nguy cơ bao gồm loại da III-VI, tiếp xúc với ánh nắng mặt trời và sử dụng hormone ngoại sinh. 25Phương pháp điều trị bao gồm bảo vệ da khỏi ánh nắng mặt trời một cách tích cực bằng cách sử dụng kem chống nắng vật lý hàng ngày và tránh tiếp xúc trực tiếp với ánh nắng mặt trời, cùng với các chất ức chế sản sinh melanin bôi ngoài da (hydroquinone, axit kojic, axit ascorbic và axit azelaic). Lột da hóa học bề mặt (AHA hoặc SA) cũng có thể được sử dụng để điều trị tăng sắc tố da. Milia Milia là những u nang nhỏ nằm trong nang lông, có thể xuất hiện từ 1 đến 3 tháng sau khi lột da bằng hóa chất. Chúng thường chỉ là tạm thời và có thể được điều trị bằng retinoid bôi ngoài da và nặn mụn nếu cần thiết."
+          },
+          {
+            "type": "paragraph",
+            "text": "mong muốn của bệnh nhân."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các nốt sẩn viêm dạng mụn trứng cá có thể xuất hiện ngay sau khi lột da. Điều này có thể do chính quá trình lột da hóa học hoặc do sử dụng các chất làm mềm gây tắc nghẽn lỗ chân lông. Thuốc kháng sinh chống viêm đường uống (nhóm tetracycline) có thể hữu ích. Sẹo là một biến chứng hiếm gặp nhưng cực kỳ không mong muốn của phương pháp lột da bằng hóa chất. Các vùng có nguy cơ cao bao gồm cổ và cơ thể, vì ở đó có ít đơn vị tuyến bã nhờn hơn để tạo điều kiện cho quá trình tái tạo biểu mô. Mặc dù không phổ biến, nhưng sẹo do lột da bằng hóa chất ở độ sâu trung bình và sâu thường gặp hơn ở những vùng vận động nhiều (đường viền hàm và vùng quanh miệng). 18Tình trạng đỏ da dai dẳng có thể dự báo sớm hình thành sẹo, cho phép can thiệp sớm. Điều trị bao gồm steroid bôi tại chỗ, steroid tiêm nội tổn thương, tấm silicon, laser mạch máu và laser tái tạo bề mặt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tóm tắt: Phương pháp lột da bằng hóa chất đã chứng minh hiệu quả lâm sàng và độ an toàn tuyệt vời khi điều trị các chỉ định phù hợp bằng kỹ thuật lý tưởng. Mức độ tổn thương do việc bôi dung dịch hóa chất quyết định thời gian phục hồi, kết quả và các biến chứng tiềm ẩn. Tư vấn tiền phẫu đúng cách là điều cần thiết để giảm thiểu rủi ro, tối ưu hóa kết quả và sự hài lòng của bệnh nhân. Bác sĩ cần nắm rõ loại hóa chất được lựa chọn để đảm bảo kỹ thuật phẫu thuật phù hợp. Các biến chứng có thể được giảm thiểu bằng cách chuẩn bị da trước phẫu thuật, lựa chọn quy trình chính xác, sử dụng kỹ thuật bôi đúng cách và thực hiện chăm sóc hậu phẫu thích hợp. Bác sĩ cần nắm rõ các biến chứng tiềm ẩn để nhận biết và điều trị kịp thời. Việc sử dụng lột da bằng hóa chất để cải thiện thẩm mỹ đã được thực hiện trong nhiều thế kỷ và sẽ vẫn là một phần thiết yếu trong kho công cụ của bác sĩ phẫu thuật thẩm mỹ."
+          },
+          {
+            "type": "subheading",
+            "text": "CHƯƠNG 6"
+          },
+          {
+            "type": "paragraph",
+            "text": "Rụng tóc: Các phương pháp điều trị đã được chứng minh và Các liệu pháp mới nổi Marc Avram, MD, Và Những điểm nổi bật của chương Nikhil Shyam, MD Rụng tóc ảnh hưởng đến một số lượng đáng kể nam giới và phụ nữ, và có tác động sâu sắc đến chất lượng cuộc sống. Rụng tóc do di truyền là nguyên nhân phổ biến nhất gây rụng tóc và có thể được điều trị bằng thuốc bôi, thuốc uống hoặc liệu pháp ánh sáng. Huyết tương giàu tiểu cầu là một liệu pháp mới nổi cho chứng rụng tóc, mặc dù các chế phẩm và phác đồ tối ưu vẫn cần được làm rõ. Cấy ghép tóc là một lựa chọn khác dành cho những bệnh nhân bị rụng tóc mà các phương pháp điều trị khác không hiệu quả."
+          },
+          {
+            "type": "paragraph",
+            "text": "Rụng tóc, hay chứng hói đầu, ảnh hưởng đến một tỷ lệ đáng kể dân số thế giới và có thể gây ra nhiều hậu quả về tâm lý và xã hội. Chứng hói đầu được biết là có liên quan đến trầm cảm, tính hướng nội và lòng tự trọng thấp. Mặc dù có nhiều loại rụng tóc khác nhau, nhưng nhìn chung chúng được phân loại thành hai dạng: không để lại sẹo (bảo tồn nang tóc) và để lại sẹo (mất lỗ chân lông). Loại rụng tóc phổ biến nhất là chứng hói đầu do nội tiết tố nam (AGA) và ảnh hưởng đến 80% nam giới và 50% phụ nữ trong suốt cuộc đời của họ. 1-3 Rụng tóc do di truyền (Androgenetic Alopecia - AGA) là tình trạng rụng tóc phụ thuộc vào androgen, xảy ra ở cả nam và nữ có khuynh hướng di truyền. Androgen, đặc biệt là dihydrotestosterone (DHT), được chứng minh đóng vai trò quan trọng trong sự tiến triển của AGA. Testosterone được chuyển hóa thành DHT bởi isoenzyme loại II của 5-alpha reductase, được biểu hiện trong nhú bì của nang tóc. Nồng độ DHT tăng cao dẫn đến nhiều đặc điểm kinh điển của AGA, bao gồm sự teo nhỏ của các sợi tóc trưởng thành thành các sợi tóc tơ và giai đoạn telogen kéo dài với sự rút ngắn giai đoạn tăng trưởng anagen. 4-6Một số biến thể đa hình của thụ thể androgen đã đã được ghi nhận, nhấn mạnh đây là một tình trạng đa gen cũng như di truyền trội trên nhiễm sắc thể thường. 7,8 Một số nghiên cứu cũng đã báo cáo về các đa hình đơn nucleotide tại các vị trí gen khác nhau liên quan đến rụng tóc, bao gồm vị trí AR/EDA2R và vị trí 20p11. 9 Về mặt lâm sàng, nam giới và nữ giới thường biểu hiện các kiểu rụng tóc khác nhau, được mô tả lần lượt là rụng tóc kiểu nam (MPHL) và rụng tóc kiểu nữ (FPHL). Tuy nhiên, sự chồng chéo về phân bố rụng tóc cũng có thể xảy ra. Rụng tóc theo kiểu nam giới Rụng tóc do phụ thuộc androgen là hiện tượng phổ biến ở nam giới và thường biểu hiện bằng tình trạng tóc mỏng dần ở vùng đỉnh đầu cùng với sự tụt lùi của đường chân tóc vùng thái dương trán. Thông thường, vùng da đầu phía sau gáy và vùng đỉnh đầu không bị ảnh hưởng. Theo truyền thống, thang đo Hamilton-Norwood (Hình 6.1) được sử dụng để mô tả mức độ nghiêm trọng của MPHL."
+          },
+          {
+            "type": "image",
+            "file": "img_043.jpg",
+            "width": 858,
+            "height": 1200,
+            "figureCode": "Hình tr.136",
+            "caption": "HÌNH 6.1 Thang đo rụng tóc theo kiểu nam giới Hamilton-Norwood.",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc chẩn đoán thường được thực hiện thông qua bệnh sử và khám lâm sàng với các dấu hiệu đáng chú ý."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mật độ tóc giảm ở vùng thái dương và đỉnh đầu, trong khi vùng chẩm và đỉnh đầu vẫn giữ nguyên tình trạng này. Rụng tóc theo kiểu nữ Vai trò của androgen trong sự tiến triển của chứng rụng tóc kiểu nữ (FPHL) chưa được xác định rõ ràng. Tuy nhiên, có một khuynh hướng di truyền mạnh mẽ với 40% đến 54% bệnh nhân báo cáo tiền sử gia đình bị rụng tóc kiểu này. Tần suất mắc FPHL tăng theo tuổi, với 12% phụ nữ báo cáo có triệu chứng ở tuổi 29, 25% ở tuổi 49 và hơn 50% 10 ở tuổi 79. Mặc dù FPHL và MPHL có chung cơ chế bệnh sinh dẫn đến sự teo nhỏ nang tóc dần dần từ tóc trưởng thành đến tóc tơ và giảm giai đoạn tăng trưởng anagen, nhưng nguyên nhân gây ra FPHL vẫn chưa rõ ràng. Điều thú vị là, không giống như MPHL, sự teo nhỏ nang tóc trong FPHL không đồng đều và dữ dội, với tương đối ít vùng bị rụng tóc hoàn toàn. Trong khi androgen là yếu tố chính gây ra MPHL, nhiều phụ nữ mắc FPHL lại không có nồng độ androgen cao. Tuy nhiên, có thể tồn tại khuynh hướng di truyền trong đó nồng độ androgen lưu hành bình thường tác động lên các thụ thể nang trứng rất nhạy cảm. Ngoài ra, cũng có thể tồn tại các con đường không phụ thuộc androgen mà vẫn chưa được làm rõ. 11-13 Hội chứng buồng trứng đa nang và hội chứng chuyển hóa là hai bệnh lý đi kèm thường gặp nhất với FPHL. Sự liên quan giữa nồng độ sắt thấp và rối loạn tuyến giáp cũng được ghi nhận có liên quan đến FPHL. Một số nghiên cứu đã chỉ ra rằng liệu pháp kháng androgen hiệu quả hơn ở những bệnh nhân có nồng độ ferritin >40 µg/L. 14,15 Việc chẩn đoán FPHL chủ yếu dựa trên tiền sử bệnh và khám lâm sàng. Các chi tiết bao gồm thời điểm bắt đầu rụng tóc, liệu đó là rụng tóc từ từ hay đột ngột, và bất kỳ yếu tố gây căng thẳng về thể chất, tinh thần hoặc cảm xúc nào liên quan trong vòng 3 đến 6 tháng trước khi rụng tóc đều rất quan trọng để loại trừ rụng tóc telogen cấp tính và mãn tính. Các chi tiết liên quan đến các dấu hiệu có thể của tăng androgen bao gồm rậm lông, rối loạn kinh nguyệt, mụn trứng cá, vô sinh và bất thường buồng trứng cần được xác định là các dấu hiệu dương tính và có thể cần đến xét nghiệm trong phòng thí nghiệm. Khám lâm sàng thường cho thấy phần trung tâm đầu rộng ra với sự giảm mật độ tóc lan tỏa trên vùng da đầu phía trước (Hình 6.2). Nếu có bất kỳ nghi ngờ nào về chẩn đoán rụng tóc, sinh thiết da đầu có thể cung cấp thông tin có giá trị."
+          },
+          {
+            "type": "image",
+            "file": "img_044.jpg",
+            "width": 997,
+            "height": 445,
+            "figureCode": "Hình tr.138",
+            "caption": "HÌNH 6.2 Phân loại rụng tóc theo thang Ludwig ở nữ giới.",
+            "chapter": "3",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các phương pháp điều trị rụng tóc do nội tiết tố nam đã được chứng minh Điều trị bước đầu Hiện tại, các loại thuốc duy nhất được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) phê duyệt để điều trị chứng rụng tóc theo kiểu di truyền là minoxidil cho cả nam và nữ, và finasteride chỉ dành cho nam giới. Thiết bị duy nhất được FDA cấp phép là liệu pháp ánh sáng cường độ thấp, còn được gọi là liệu pháp quang sinh học (PBMT). Một phân tích tổng hợp gần đây về điều trị chứng rụng tóc theo kiểu di truyền (AGA) được công bố trên Tạp chí... 16 Học viện Da liễu Hoa Kỳ năm 2017 đã ủng hộ những phát hiện này."
+          },
+          {
+            "type": "paragraph",
+            "text": "Minoxidil Minoxidil là một chất giãn mạch mạnh, ban đầu được FDA phê duyệt để điều trị tăng huyết áp vào năm 1979. Các chế phẩm bôi ngoài da với nồng độ 2% và 5% sau đó đã được phê duyệt để điều trị chứng rụng tóc kiểu nam giới (AGA) lần lượt vào năm 1988 và 1991. Năm 1991, FDA đã phê duyệt minoxidil 2% để điều trị chứng rụng tóc kiểu nữ (FPHL) và gần đây nhất đã phê duyệt bọt minoxidil 5% để sử dụng một lần mỗi ngày vào năm 2014. Minoxidil là một tiền chất được chuyển hóa thành minoxidil sulfate bởi các enzyme sulfotransferase trong lớp vỏ ngoài của nang tóc. Nó hoạt động bằng cách mở các kênh kali và kích thích sự phát triển của tóc bằng cách tăng giai đoạn anagen của chu kỳ tóc. Nó cũng cải thiện sự hình thành mạch máu quanh nang tóc. Liều điều trị được khuyến cáo là 1 mL dung dịch 2% hai lần mỗi ngày lên vùng da bị ảnh hưởng (nam giới cũng có thể sử dụng dung dịch 5%) hoặc 1 mL bọt 5% một lần mỗi ngày lên vùng da bị ảnh hưởng. Cần thời gian điều trị tối thiểu 12 tháng để xác định hiệu quả. Trên lâm sàng, khoảng 40% bệnh nhân cho thấy sự cải thiện đáng kể sau 3 đến 6 tháng điều trị. Tuy nhiên, đáp ứng chỉ được duy trì khi điều trị liên tục và việc ngừng thuốc có thể gây rụng tóc telogen trong vòng 4 đến 6 tháng. Ngoài ra, bệnh nhân có thể bị rụng tóc tạm thời trong vài tháng đầu điều trị. Mặc dù nhìn chung được dung nạp tốt, nhưng một số ít bệnh nhân có thể bị viêm da tiếp xúc dị ứng hoặc kích ứng, liên quan đến propylene glycol có trong dung dịch nhưng không có trong dạng bọt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Finasteride Về phương pháp điều trị toàn thân, finasteride là loại thuốc duy nhất được FDA phê duyệt để điều trị chứng rụng tóc kiểu nam giới (AGA) và đã được phê duyệt vào năm 1997. Finasteride ức chế enzyme 5-alpha reductase loại II, do đó ngăn chặn sự chuyển đổi testosterone thành DHT mạnh hơn. Về mặt lâm sàng, thuốc được dùng đường uống với liều 1 mg mỗi ngày để điều trị MPHL. Các nghiên cứu đã chỉ ra rằng việc sử dụng thuốc đều đặn trong 5 năm có thể làm giảm rụng tóc từ 50% đến 90%, đồng thời làm tăng đáng kể đường kính và tốc độ mọc tóc. <sup>17</sup> Khả năng mọc lại tóc cao hơn ở những người trẻ tuổi và bị rụng tóc nhẹ. Tuy nhiên, tương tự như minoxidil, hiệu quả của finasteride phụ thuộc vào việc sử dụng liên tục. Điều quan trọng là, mặc dù có thể thấy sự cải thiện lâm sàng sớm nhất là sau 3 tháng, nhưng cần phải sử dụng thuốc đều đặn trong 6 đến 12 tháng để đánh giá những người không đáp ứng (20%-30%). Việc sử dụng finasteride ở phụ nữ chưa được FDA chấp thuận và chống chỉ định ở phụ nữ mang thai do nguy cơ gây nữ hóa thai nhi nam. Trong khi Shum và cộng sự nhận thấy 1,25 mg/ngày finasteride cải thiện chứng rụng tóc kiểu nữ ở phụ nữ bị tăng androgen, thì không có sự cải thiện nào ở những người không bị tăng androgen. <sup>18</sup> Ngoài ra, Price và cộng sự đã chỉ ra rằng 1 mg/ngày finasteride dùng trong 12 tháng không hiệu quả ở phụ nữ mãn kinh bị chứng rụng tóc kiểu nữ. <sup>19</sup> Mặc dù một số bác sĩ lâm sàng kê đơn 1 đến 5 mg finasteride mỗi ngày cho phụ nữ mãn kinh, nhưng hiệu quả của nó rất khác nhau. Cần có các nghiên cứu ngẫu nhiên có đối chứng quy mô lớn hơn để xác định liều lượng và hiệu quả của finasteride trong điều trị chứng rụng tóc kiểu nữ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hội chứng hậu Finasteride: Mặc dù finasteride đã được FDA phê duyệt cho nam giới và nhìn chung thuốc được dung nạp tốt, nhưng một số tác dụng phụ đã được báo cáo. Các tác dụng phụ thường gặp nhất bao gồm giảm ham muốn tình dục, rối loạn cương dương và giảm lượng tinh dịch xuất ra, xảy ra ở khoảng 1% đến 4% nam giới. Nồng độ kháng nguyên đặc hiệu tuyến tiền liệt (PSA) có thể giảm khoảng 50% trong quá trình điều trị do giảm nồng độ DHT. Điều này có thể che giấu việc chẩn đoán sớm ung thư tuyến tiền liệt và việc đo nồng độ PSA cơ bản được khuyến cáo ở nam giới trên 50 tuổi trước khi bắt đầu điều trị. 20,21Các tác dụng phụ khác được báo cáo bao gồm chứng vú to ở nam giới, liệt dương, lo lắng, trầm cảm và rối loạn trí nhớ. Mặc dù những tác dụng phụ này thường biến mất sau khi ngừng thuốc, nhưng ngày càng có nhiều báo cáo về sự tồn tại dai dẳng của nhiều triệu chứng này sau khi ngừng thuốc, được gọi là \"hội chứng hậu finasteride\". Các triệu chứng thường gặp nhất được báo cáo bao gồm rối loạn chức năng tình dục và các rối loạn tâm lý, bao gồm cả trầm cảm. Bằng chứng gần đây cho thấy finasteride có thể ảnh hưởng đến quá trình chuyển hóa steroid trong não và gây ra sự mất cân bằng axit γ-aminobutyric, điều này có thể giải thích các triệu chứng được ghi nhận trong hội chứng hậu finasteride. 22Tuy nhiên, cần nghiên cứu thêm để hiểu rõ hơn về hội chứng này cũng như các yếu tố nguy cơ tiềm ẩn đối với những bệnh nhân có thể phát triển các triệu chứng này. Trước khi bắt đầu điều trị bằng finasteride, điều quan trọng là tất cả bệnh nhân cần được thông báo về các rủi ro liên quan đến hội chứng hậu finasteride, ngoài ra còn có nguy cơ thấp bị chứng vú to ở nam giới, các tác dụng phụ về tình dục có thể hồi phục và tác động của finasteride đối với PSA và ung thư tuyến tiền liệt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Liệu pháp quang sinh học ( PBMT), còn được gọi là liệu pháp ánh sáng cường độ thấp hoặc liệu pháp laser cường độ thấp, là một phương pháp điều trị tương đối mới được FDA phê duyệt cho chứng rụng tóc kiểu nam giới (AGA) nhưng có nguồn gốc từ những năm 1960. Bác sĩ Endre Mester là người đầu tiên nhận thấy điều này."
+          },
+          {
+            "type": "paragraph",
+            "text": "những tác dụng có lợi của việc tăng tốc độ mọc tóc ở chuột sau khi sử dụng laser ruby công suất thấp 694 nm vào năm 1967. 23Sự hoài nghi ban đầu do thiếu các nghiên cứu về PBMT đã dần tan biến trong thập kỷ qua với nhiều bằng chứng chứng minh hiệu quả của nó trong điều trị rụng tóc. FDA lần đầu tiên cấp phép cho thiết bị PBMT để điều trị chứng rụng tóc kiểu nam giới (AGA) vào năm 2007. Sau đó, thị trường bán lẻ trực tiếp các thiết bị điều trị rụng tóc đã phát triển nhanh chóng với số lượng ngày càng tăng các thiết bị PBMT được FDA phê duyệt, bao gồm lược, băng đô, mũ và nón bảo hiểm. Những thiết bị này có giá cả phải chăng và độ an toàn cao. Hiện nay, có 29 thiết bị được FDA phê duyệt để điều trị chứng rụng tóc kiểu nam giới (AGA) ở nam và nữ (Fitzpatrick I-IV), trong đó 13 thiết bị được bán trên thị trường để sử dụng tại nhà. Tất cả các thiết bị PBMT đều chứa laser diode hoặc điốt phát quang (LED) phát ra ánh sáng liên tục hoặc theo các xung ngắn, nhanh. So với laser, thiết bị LED có thể hấp dẫn hơn vì chúng dễ sử dụng và an toàn hơn, ít nguy cơ bị bỏng hơn do phát ra ánh sáng không kết hợp. Chúng cũng có thể cung cấp năng lượng cho một vùng da đầu rộng hơn và có giá thành thấp hơn. Hầu hết các thiết bị sử dụng bước sóng từ 650 đến 700 nm và chứa từ 7 đến 272 laser diode/LED, cho tổng công suất đầu ra từ 35 đến 1360 mW. 24Thông tin chi tiết của từng thiết bị được FDA phê duyệt để sử dụng tại nhà được liệt kê trong Bảng 6.1. Bảng 6.1 Máy laser được FDA chứng nhận an toàn để sử dụng tại nhà Điều trị bằng các thông số ánh sáng Xấp xỉ Giá bán lẻ : Chế độ tập Laser HairMax Prima 7 Cái lược 295 đô la Cái lược Laser HairMax Ultima 9 Cái lược HairMax Ultima 12 Lược Laser NutraStim Laser Hair Cái lược Cái lược 9 LD; một tuần. 655 + 10 nm CW $395 Cái lược 12 LD; 8 phút; 3 lần một 655 + 10 nm CW tuần $495 Cái lược 12 LD; 8 phút; 3 lần một 655 + 10 nm CW tuần $279 Mũ bảo hiểm Theradome LH80 PRO 80 LD; 20 phút; 2 lần một 678 + 8 nm CW tuần iRestore Hair Growth Hệ thống iRestore Hair Growth System Mũ bảo hiểm 21 LD; 650 + 10 nm CW 30 đèn LED; PE 660 + 5 nm Tăng trưởng tóc iGrow Hệ thống Mũ bảo hiểm 21 LD; 655 nm CW 30 đèn LED; 655 nm Thể dục 25 phút; cách ngày $595 25 phút; cách ngày. $695 Mũ laser Capillus82 Mũ thể thao 82 LD; 30 phút; 3-4 lần một tuần 30 Mũ lưỡi trai thể thao Capillus202 Laser Cap 202 LD; 650 nm Thể dục Máy laser Capillus272 Pro Mũ Mũ thể thao 272 LD; 650 nm Thể dục phút; 3-4 lần một tuần $1999 30 phút; 3-4 lần một tuần $3000 LaserCap LCPRO Mũ thể thao 224 LD; 650 nm 36 phút; mỗi 3000 đô la Thiết bị PBMT Thiết kế thiết bị 7 LD; luyện 15 phút; 3 655 + 10 nm CW lần $295 $895 $799 Cách ngày Thể dục Băng đô HairMax LaserBand 41; người dùng tự điều chỉnh mỗi 30 giây."
+          },
+          {
+            "type": "paragraph",
+            "text": "Băng đô HairMax LaserBand 82; người dùng tự điều chỉnh mỗi 30 giây."
+          },
+          {
+            "type": "paragraph",
+            "text": "82 LD; 90 giây; 3 lần 655 + 10 nm CW một tuần $795"
           }
         ]
       }
@@ -252,75 +1329,571 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "4",
-    "order": 4,
     "label": "Chương 4",
-    "shortLabel": "Ch.4",
     "title": "Thiết bị Laser & Ánh sáng trong Y học Thẩm mỹ",
-    "meta": "Ch.4 · Quang nhiệt chọn lọc, laser nhuộm xung trị bớt rượu vang và laser phân đoạn vs toàn phần",
     "sections": [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Nguyên lý Quang nhiệt Chọn lọc & Laser Mạch máu",
+        "title": "Thiết bị Laser & Ánh sáng trong Y học Thẩm mỹ",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Nhắm đích oxyhemoglobin bằng laser nhuộm xung (PDL)"
+            "type": "paragraph",
+            "text": "Cơ chế tác dụng Liệu pháp quang sinh học (Photobiomodulation - PBMT) sử dụng ánh sáng năng lượng thấp để gây ra phản ứng quang hóa ở cấp độ tế bào. Mặc dù cơ chế chính xác tạo nên lợi ích điều trị của PBMT vẫn đang được làm rõ, nhưng một số giả thuyết đã được đề xuất. PBMT kích thích tín hiệu ty thể thông qua việc hoạt hóa các thụ thể ánh sáng nằm trong chuỗi hô hấp ty thể, cụ thể là cytochrome C oxidase. Nitric oxide được biết là có tác dụng ức chế hô hấp tế bào và PBMT giúp giải phóng sự ức chế này, từ đó tăng cường hô hấp ty thể. Sự gia tăng ATP sau đó dẫn đến tăng sản xuất các yếu tố tăng trưởng, lắng đọng chất nền ngoại bào và tăng sinh tế bào, bao gồm cả sự phát triển của tóc. Liệu pháp quang sinh học kéo dài pha tăng trưởng anagen, tăng đường kính sợi tóc hiện có và đảo ngược hiện tượng teo nhỏ tóc trong chứng rụng tóc kiểu nam giới (AGA). Điều thú vị là, liệu pháp quang sinh học (photobiomodulation) thể hiện khái niệm về hiện tượng kích thích quá mức (hormesis) liên quan đến sự hoạt hóa chuỗi hô hấp ty thể. Ở liều thấp, PMBT kích thích ty thể, nhưng ở một ngưỡng nhất định, liều cao có thể dẫn đến sự hoạt động quá mức của hệ hô hấp, gây ra hiện tượng apoptosis (chết tế bào theo chương trình). Điều này có thể giải thích sự khác biệt trong kết quả điều trị và nhấn mạnh quan điểm rằng các thiết bị mạnh hơn hoặc thời gian điều trị dài hơn không nhất thiết mang lại kết quả tốt hơn."
           },
           {
             "type": "paragraph",
-            "text": "Thuyết quang nhiệt chọn lọc cho phép chọn bước sóng và độ rộng xung phù hợp để phá hủy chọn lọc sắc tố đích (melanin, hemoglobin hoặc nước) mà không gây tổn thương nhiệt lan rộng sang mô lành lân cận."
+            "text": "Hiệu quả và tác dụng phụ: Bệnh nhân bị rụng tóc nhẹ đến trung bình có nhiều khả năng được hưởng lợi từ PBMT, nhưng hiện chưa có bằng chứng về việc sử dụng phương pháp này trong điều trị chứng rụng tóc do di truyền (AGA). Hiệu quả của PBMT tương đương với minoxidil và có đến 80% bệnh nhân hài lòng với kết quả. Thời gian đáp ứng điều trị có thể mất từ 12 đến 16 tuần. Tương tự như minoxidil và finasteride, hiệu quả phụ thuộc vào việc sử dụng thiết bị liên tục. Quan trọng hơn, PBMT cung cấp cho bệnh nhân một lựa chọn điều trị tại nhà cho chứng rụng tóc của họ. Chống chỉ định đối với PBMT bao gồm phụ nữ mang thai và cho con bú, chủ yếu là do thiếu các nghiên cứu trên các nhóm này. Tác dụng phụ hiếm gặp và thường gặp nhất bao gồm khô da (5,1%), ngứa (2,5%) và đau da đầu (1,3%). Kích ứng, đỏ da, nổi mề đay nhẹ và cảm giác nóng cũng đã được báo cáo. Hiện tại chưa có bằng chứng về độc tính hoặc 41 LD; 3 phút; 3 lần một tuần 655 + 10 nm CW $595 Do nguy cơ gây ung thư, cần thận trọng khi sử dụng PBMT ở những vùng da đã từng bị ung thư (như ung thư hắc tố và ung thư da không phải hắc tố trên da đầu). Ngoài ra, hiện chưa có báo cáo nào về tổn thương mắt do bất kỳ thiết bị nào được FDA phê duyệt, nhưng bệnh nhân nên được khuyên tránh tiếp xúc với mắt do nguy cơ lý thuyết về tổn thương võng mạc do tiếp xúc với ánh sáng. 24 Cần tiến hành thêm các nghiên cứu để xác định các thông số tối ưu cho từng thiết bị PBMT. bao gồm cài đặt công suất, bước sóng và tần suất sử dụng để điều trị chứng rụng tóc kiểu nam giới (AGA)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các phương pháp điều trị bậc hai cho chứng rụng tóc do nội tiết tố nam Spironolactone là loại thuốc kháng androgen được sử dụng phổ biến nhất ngoài chỉ định để điều trị chứng rụng tóc kiểu nữ (FPHL) và rậm lông. Nó là một chất đối kháng cấu trúc của aldosterone và cũng là một thuốc lợi tiểu giữ kali. Thuốc hoạt động thông qua cơ chế cạnh tranh ức chế thụ thể androgen cũng như ức chế sản xuất androgen ở buồng trứng. Mặc dù các nghiên cứu đã công bố hỗ trợ hiệu quả của spironolactone còn hạn chế, liều điều trị được khuyến cáo dao động từ 100 đến 200 mg mỗi ngày. Mặc dù hầu hết bệnh nhân dung nạp thuốc tốt, các tác dụng phụ có thể xảy ra bao gồm hạ huyết áp, rối loạn điện giải (đặc biệt là ở bệnh nhân suy thận), rối loạn kinh nguyệt, đau vú, mệt mỏi và nổi mề đay. Do tác dụng kháng androgen, thuốc có thể dẫn đến hiện tượng nữ hóa thai nhi nam và nên tránh sử dụng trong thời kỳ mang thai và cho con bú."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phương pháp điều trị mới cho chứng rụng tóc do di truyền Huyết tương giàu tiểu cầu Gần đây, huyết tương giàu tiểu cầu (PRP) đã thu hút sự quan tâm đáng kể trong điều trị chứng rụng tóc. PRP là một phần huyết tương chứa nồng độ tiểu cầu cao hơn so với máu toàn phần, thường gấp ba đến bảy lần. Tiểu cầu chứa các hạt alpha và khi được hoạt hóa, chúng tiết ra nhiều yếu tố tăng trưởng (Bảng 6.2). Bảng 6.2 Các yếu tố tăng trưởng chính bên trong các hạt alpha của tiểu cầu Thúc đẩy quá trình tạo mạch máu; chất kích thích phân chia tế bào trung mô; điều hòa tăng cường con đường tín hiệu Erk liên quan đến sự tăng sinh và biệt hóa tế bào. yếu tố tăng trưởng biểu bì (EGF) hóa tế bào."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kích thích sự biệt hóa của tế bào biểu mô; điều hòa tăng cường con đường ERK liên quan đến sự tăng sinh và biệt Yếu tố tăng trưởng chuyển Thúc đẩy sự tăng sinh và biệt hóa của tế bào trung mô; thúc đẩy quá trình tổng hợp collagen. đổi beta Promotes proliferation and differentiation of mesenchymal cells; promotes collagen synthesis yếu tố tăng trưởng nguyên bào sợi Kích thích và điều hòa quá trình phân bào của tế bào trung mô; kích thích sự biệt hóa tế bào. Yếu tố tăng trưởng giống insulin Kích thích sự tăng sinh và biệt hóa của tế bào trung mô; thúc đẩy tổng hợp collagen; gây ra và kéo dài 1 giai đoạn tăng trưởng anagen. yếu tố tăng trưởng nội mô mạch máu Liệu pháp PRP có thể kích thích sự hình thành mạch máu quanh nang lông, thúc đẩy sự tăng sinh tế bào nhú bì và kéo dài giai đoạn tăng trưởng anagen, do đó mang lại một lựa chọn hấp dẫn trong điều trị."
+          },
+          {
+            "type": "paragraph",
+            "text": "Yếu tố tăng trưởng có nguồn gốc từ tiểu cầu (PDGF) Thúc đẩy sự hình thành mạch máu; sự biệt hóa của tế bào nội mô; tăng tính thấm của tế bào nội mô."
+          },
+          {
+            "type": "paragraph",
+            "text": "điều trị chứng rụng tóc kiểu nam giới (AGA). Tuy nhiên, cơ chế chính xác mà PRP thúc đẩy sự phát triển của tóc vẫn đang được tích cực nghiên cứu. Mặc dù có rất nhiều kỹ thuật xử lý PRP thương mại và thủ công, phương pháp cơ bản vẫn giữ nguyên. Thông thường, 10 đến 60 mL máu toàn phần được lấy từ bệnh nhân vào ngày điều trị. Các chất chống đông máu, như acid citrate dextrose hoặc sodium citrate, được thêm vào để ngăn ngừa đông máu và sự tiết sớm các hạt alpha. Sau đó, máu được ly tâm để tách các loại tế bào dựa trên trọng lượng riêng. Sau khi ly tâm, có thể thấy ba lớp (Hình 6.3): lớp trên cùng là huyết tương chứa chủ yếu là tiểu cầu và một số ít bạch cầu (WBC), lớp giữa là lớp màng trắng dày đặc bạch cầu (buffy coat), và lớp dưới cùng là hồng cầu (RBC)."
           },
           {
             "type": "image",
-            "file": "img_015.jpg",
-            "figureCode": "Hình 4.1",
-            "caption": "Cải thiện rõ rệt bớt rượu vang (port-wine stain) sau nhiều lần điều trị bằng laser nhuộm xung (PDL).",
-            "source": ""
+            "file": "img_045.jpg",
+            "width": 997,
+            "height": 1008,
+            "figureCode": "Hình tr.144",
+            "caption": "Hình minh họa trang 144 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Để sản xuất PRP tinh khiết (P-PRP) (Hình 6.4), chỉ thu thập lớp tế bào bạch cầu đơn nhân (buffy coat) ở bề mặt cùng với phần huyết tương phía dưới. Khi cần PRP giàu bạch cầu (L-PRP), toàn bộ lớp tế bào bạch cầu đơn nhân được thu thập cùng với lớp huyết tương phía dưới. Đôi khi, người ta thực hiện ly tâm lần thứ hai để cô đặc tiểu cầu hơn nữa. Cuối cùng, có thể thêm canxi gluconat, canxi clorua hoặc thrombin trước khi truyền để hoạt hóa PRP (PRP hoạt hóa tự thân; AA-PRP). Sự tiết các yếu tố tăng trưởng hoạt động bắt đầu trong vòng 10 phút sau khi hoạt hóa. Ngoài ra, huyết tương giàu tiểu cầu không hoạt hóa (huyết tương giàu tiểu cầu tự thân không hoạt hóa; NA-PRP) sử dụng collagen và thrombin của da chủ làm chất hoạt hóa nội sinh."
+          },
+          {
+            "type": "image",
+            "file": "img_046.jpg",
+            "width": 997,
+            "height": 453,
+            "figureCode": "Hình tr.145",
+            "caption": "Hình minh họa trang 145 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bản quyền © 2019 thuộc về Học viện Da liễu Hoa Kỳ. (Được phép sử dụng.) Magalon và cộng sự (2016) đã đề xuất bốn thông số để báo cáo quá trình xử lý PRP với hy vọng tạo ra một giao thức tiêu chuẩn hóa. Nhìn chung, điều này được gọi là DEPA: liều lượng, hiệu quả, độ tinh khiết và hoạt hóa. Liều lượng được tính bằng cách nhân nồng độ tiểu cầu trong PRP với thể tích PRP thu được (được đo bằng tỷ hoặc triệu tiểu cầu). Hiệu quả là tỷ lệ phần trăm tiểu cầu được thu hồi trong PRP từ máu toàn phần. Độ tinh khiết đề cập đến thành phần của tiểu cầu, bạch cầu và hồng cầu trong chế phẩm PRP cuối cùng. Hoạt hóa biểu thị chất được sử dụng để hoạt hóa PRP. 25Kỹ thuật thu thập PRP tối ưu nhất mang lại kết quả lâm sàng tốt nhất vẫn cần được xác định. PRP nhìn chung được coi là an toàn với tác dụng phụ tối thiểu và ít chống chỉ định như đã nêu dưới đây (Bảng 6.3). Bảng 6.3 Chống chỉ định đối với PRP Chống chỉ định tuyệt đối Chống chỉ định tương đối Giảm tiểu cầu nghiêm trọng Rối loạn chức năng tiểu cầu Tình trạng huyết động không ổn định Nhiễm trùng huyết Nhiễm trùng cục bộ tại vị trí tiêm huyết tương giàu tiểu cầu. Bệnh nhân không muốn chấp nhận rủi ro Liệu pháp PRP đơn trị trong điều trị rụng tóc do di truyền Sử dụng thuốc NSAID trong vòng 48 giờ Tiêm glucocorticoid tại vị trí điều trị trong vòng 1 tháng. Sử dụng glucocorticoid toàn thân trong vòng 2 tuần Sử dụng thuốc lá Mới bị ốm hoặc sốt Ung thư, đặc biệt là ung thư xương hoặc ung thư máu và bạch huyết. Thiếu máu với nồng độ hemoglobin <10 gm/dL Giảm tiểu cầu xuống dưới <105 tiểu cầu/μL Đã có nhiều nghiên cứu đánh giá việc sử dụng cả AA-PRP và NA-PRP trong điều trị chứng rụng tóc kiểu nam giới (AGA). Mặc dù tiêm NA-PRP đơn lẻ dường như không hiệu quả, một nghiên cứu gần đây của Kachhawa et al. (2017) đã cho thấy kết quả đầy hứa hẹn với NA-PRP giàu bạch cầu khi được sử dụng như một liệu trình điều trị. Cụ thể, bệnh nhân báo cáo sự cải thiện chủ quan về chất lượng tóc khi tiêm PRP được thực hiện định kỳ 3 tuần một lần, tổng cộng sáu lần. Bệnh nhân mắc chứng rụng tóc từng mảng nhẹ hơn có kết quả tốt hơn so với bệnh nhân mắc chứng rụng tóc từng mảng nặng hơn. Bệnh nhân cho biết chất lượng/độ dày tóc được cải thiện rõ rệt và 55% cho biết mật độ tóc tăng lên. 26 Một số nghiên cứu đã đánh giá PRP sau khi được kích hoạt bằng canxi gluconat hoặc canxi clorua. Gentile và cộng sự (2017) đã điều trị cho 20 nam giới mắc chứng rụng tóc kiểu nam (AGA) cứ 30 ngày một lần với tổng cộng ba lần tiêm. <sup>27</sup> Sau 3 tháng, nhóm điều trị bằng PRP cho thấy sự gia tăng đáng kể hơn về số lượng tóc trung bình và mật độ tóc cuối cùng so với nhóm dùng giả dược. Bệnh nhân được theo dõi trong 16 tháng, thời gian theo dõi dài nhất được ghi nhận cho đến nay. Về mặt mô học, da được điều trị bằng PRP cho thấy sự gia tăng độ dày biểu bì và số lượng nang tóc, chỉ số Ki67 cao hơn ở tế bào sừng đáy và tế bào phình nang tóc, và sự gia tăng mạch máu quanh nang tóc, so với ban đầu. Sau 12 tháng, bệnh tái phát được quan sát thấy ở 20% bệnh nhân, cần phải điều trị lại sau 16 tháng. Alves và Grimalt (2016) đã điều trị 22 bệnh nhân bằng AA-PRP trong một loạt ba lần tiêm hàng tháng. So với nhóm đối chứng, bệnh nhân được điều trị bằng PRP cho thấy sự gia tăng mật độ tóc tổng thể trung bình ở cả tháng thứ 3 và tháng thứ 6. 28Tawfik và cộng sự (2018) đã đánh giá L-PRP hoạt hóa ở 30 phụ nữ bị rụng tóc kiểu nữ (FPHL) trong các liệu trình điều trị hàng tuần trong bốn tuần liên tiếp. Bệnh nhân được theo dõi sau 6 tháng và các phép đo bằng kính soi nang tóc cho thấy sự gia tăng đáng kể cả về mật độ tóc và độ dày tóc ở vùng da đầu được điều trị bằng PRP so với giả dược. Sau 6 tháng, thử nghiệm kéo tóc đã cải thiện ở 83% vùng được điều trị bằng PRP và bệnh nhân báo cáo mức độ hài lòng tổng thể cao với điểm trung bình là 7,0 trên 10. 29 Liệu pháp PRP hỗ trợ điều trị rụng tóc do di truyền (Androgenetic Alopecia) : Do lợi ích của PRP khi được sử dụng đơn độc trong điều trị AGA, nhiều nghiên cứu đã tập trung vào việc sử dụng PRP kết hợp với các phương pháp điều trị hiện có, chẳng hạn như minoxidil hoặc finasteride. Điều quan trọng là, nhiều bệnh nhân mắc AGA không đáp ứng với các phương pháp điều trị đầu tay này và PRP có thể là một liệu pháp hỗ trợ có giá trị trong nhóm bệnh nhân này. Alves và Grimalt (2017) đã thực hiện một nghiên cứu ngẫu nhiên, mù đôi, có đối chứng giả dược, chia đôi da đầu trên 24 đối tượng (11 nam; 13 nữ) được điều trị ba lần mỗi tháng bằng huyết tương giàu tiểu cầu (PRP) không hoạt hóa tiêm nội tổn thương vào một nửa da đầu và dung dịch muối sinh lý vào nửa còn lại. Các bệnh nhân này được phân ngẫu nhiên vào nhóm điều trị kết hợp với minoxidil 5% bôi tại chỗ hai lần một ngày hoặc nhóm uống finasteride 1 mg mỗi ngày. Sau 6 tháng, số lượng tóc trung bình, mật độ tóc và mật độ tóc trưởng thành tăng đáng kể hơn ở nhóm điều trị bằng PRP so với nhóm điều trị bằng dung dịch muối sinh lý. Đáng chú ý, sự kết hợp PRP/minoxidil mang lại sự cải thiện đáng kể hơn về số lượng tóc trung bình, mật độ tóc, tỷ lệ phần trăm giai đoạn tăng trưởng/giảm trưởng và tỷ lệ tăng trưởng/giảm trưởng trung bình so với liệu pháp kết hợp 30 PRP/finasteride."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đề xuất phác đồ điều trị rụng tóc do di truyền (Androgenetic Alopecia): Bằng chứng hiện tại về việc sử dụng PRP trong điều trị AGA rất hứa hẹn. Nhiều nghiên cứu đã ghi nhận những lợi ích bằng cách sử dụng nhiều phương pháp đo lường kết quả khác nhau, bao gồm chụp ảnh, độ dày tóc trung bình."
+          },
+          {
+            "type": "paragraph",
+            "text": "Số lượng và mật độ tóc, tỷ lệ giai đoạn tăng trưởng/giảm trưởng, thử nghiệm kéo tóc và khảo sát mức độ hài lòng của bệnh nhân. Mặc dù PRP có thể được sử dụng như một liệu pháp đơn lẻ, nhưng hiệu quả tối ưu của nó nằm ở liệu pháp kết hợp với các liệu pháp hàng đầu khác như minoxidil và/hoặc finasteride. Trong các tài liệu hiện có, có sự khác biệt rộng rãi trong việc chuẩn bị PRP – sử dụng các kỹ thuật thương mại so với kỹ thuật thủ công, ly tâm một lần so với ly tâm hai lần, AA-PRP so với NA-PRP, nồng độ tiểu cầu khác nhau, thể tích tiêm dao động từ 2 đến 12 mL, và sự khác nhau về độ sâu tiêm (dưới da so với trong da). Dựa trên việc xem xét các tài liệu hiện có, hầu hết các nghiên cứu tích cực đều sử dụng nồng độ tiểu cầu trung bình gấp ba đến sáu lần nồng độ tiểu cầu trung bình của máu toàn phần với các buổi điều trị hàng tháng trong 3 đến 4 tháng. Mặc dù cả tiêm dưới da và trong da đều cho kết quả khả quan, nhưng tiêm trong da ít gây đau hơn, cũng như tăng khả năng khuếch tán, có thể giảm thiểu số lần tiêm cần thiết cho mỗi vùng điều trị. Mặc dù hầu hết các nghiên cứu không theo dõi diễn biến lâm sàng của bệnh nhân sau 6 tháng, Gkini et al. (2014) đã ghi nhận sự giảm mật độ tóc ở tháng thứ 6 và 12. Ngoài ra, Gentile et al. (2015) đã ghi nhận sự tái phát ở tháng thứ 16. Điều này phù hợp với thực hành lâm sàng hiện tại là tiêm duy trì từ 3 đến 6 tháng sau loạt điều trị ban đầu gồm 3 đến 4 lần điều trị hàng tháng. Các liệu trình điều trị tiếp theo nên được thực hiện dựa trên từng trường hợp cụ thể do thiếu dữ liệu lâm sàng hiện tại. PRP được dung nạp tốt, chỉ gây đỏ da hoặc đau thoáng qua tại thời điểm tiêm và sẽ biến mất trong vòng 24 giờ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cấy ghép tóc là một phương pháp điều trị ngoại trú, gây tê cục bộ, phẫu thuật dành cho cả phụ nữ và nam giới bị rụng tóc. Với những tiến bộ trong hai thập kỷ qua, bệnh nhân có thể kỳ vọng mái tóc được cấy ghép sẽ trông tự nhiên hơn so với trước đây (Hình 6.5)."
+          },
+          {
+            "type": "image",
+            "file": "img_047.jpg",
+            "width": 997,
+            "height": 370,
+            "figureCode": "Hình tr.147",
+            "caption": "HÌNH 6.5 (A) Trước và (B) sau khi cấy ghép tóc sử dụng các đơn vị nang tóc để khôi phục lại vẻ ngoài đường chân tóc tự nhiên.",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "hairline appearance."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều này là do sự tiến hóa trong kỹ thuật, từ việc sử dụng các \"mảnh\" chứa từ 10 đến 20 nang tóc được thu hoạch từ vùng da đầu phía sau gáy, đến việc chỉ sử dụng từ 1 đến 4 đơn vị nang tóc tự nhiên mọc trên da đầu, được thu hoạch thông qua hình elip ở vùng da đầu hiến tặng hoặc bằng phương pháp chiết tách đơn vị nang tóc (FUE) (Hình 6.6)."
+          },
+          {
+            "type": "image",
+            "file": "img_048.jpg",
+            "width": 997,
+            "height": 832,
+            "figureCode": "Hình tr.148",
+            "caption": "HÌNH 6.6 Hình ảnh phóng đại cho thấy quá trình cấy ghép các đơn vị nang tóc tự nhiên, bao gồm từ một đến bốn sợi tóc.",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "four hairs."
+          },
+          {
+            "type": "paragraph",
+            "text": "Việc lựa chọn ứng viên và kỹ thuật phẫu thuật là vô cùng quan trọng đối với sự thành công của ca phẫu thuật. Tuyển chọn ứng viên Cũng như tất cả các thủ thuật phẫu thuật khác, việc lựa chọn bệnh nhân là chìa khóa thành công của cấy ghép tóc. Bệnh nhân phải có mật độ nang tóc đủ ở vùng da đầu phía sau để hiến tặng lấp đầy các vùng da đầu phía trước bị thưa tóc. Mật độ nang tóc càng cao (số đơn vị nang tóc trên mỗi cm2 ), lượng tóc có sẵn để cấy ghép càng nhiều. Nếu bệnh nhân có mật độ nang tóc thấp, hiệu quả của việc cấy ghép sẽ rất hạn chế. Đối với tất cả bệnh nhân, cả hai phương pháp FUE (có hoặc không dùng robot) và phương pháp lấy tóc vùng hiến hình elip đều được xem xét. Cả hai phương pháp lấy tóc vùng hiến hình elip và FUE đều là những kỹ thuật lấy tóc hiện đại nhất và nên được thảo luận với bệnh nhân như những lựa chọn. Cả hai đều tạo ra các đơn vị nang tóc riêng lẻ, khi được cấy vào vùng nhận sẽ tạo ra mái tóc cấy ghép trông tự nhiên. Đối với FUE, tóc vùng hiến của bệnh nhân cần được cắt tỉa ngắn còn 1 mm để lấy tóc, dù được thực hiện thủ công hay bằng robot. Đối với nhiều nam giới có kiểu tóc ngắn, đây là một sự bất tiện nhỏ. Họ thường chọn FUE bằng robot để tránh sẹo dài có thể nhìn thấy với kiểu tóc ngắn của họ và do tính chất xâm lấn tối thiểu của kỹ thuật này."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong trường hợp không cần khâu. Đối với hầu hết phụ nữ và một số nam giới, việc cắt tóc ngắn xuống còn 1 mm là một hạn chế thực tế lớn khi thực hiện cấy ghép nang tóc FUE. Họ lựa chọn phương pháp lấy nang tóc hình elip, phương pháp này để lại một vết sẹo thẳng và sẽ được che giấu bởi tóc của họ. MPHL và FPHL là những bệnh mãn tính với tình trạng rụng tóc liên tục suốt đời. Tốc độ và mức độ rụng tóc khác nhau ở mỗi người nhưng nó luôn tiếp diễn. Đây là một khái niệm quan trọng cần thảo luận với tất cả bệnh nhân. Bác sĩ phải lên kế hoạch cho kết quả thẩm mỹ tối ưu trong ngắn hạn và dài hạn. Việc thảo luận về liệu pháp điều trị y tế để duy trì lượng tóc hiện có được thực hiện với tất cả bệnh nhân. Rõ ràng, việc giảm thiểu rụng tóc trong tương lai thông qua liệu pháp điều trị y tế cho phép đạt được hiệu quả thẩm mỹ tối đa từ cấy ghép tóc. Sự kết hợp giữa liệu pháp điều trị y tế thành công và phẫu thuật sẽ tạo ra mật độ tóc cao nhất có thể. Bác sĩ luôn nên lên kế hoạch cho thủ thuật với giả định rằng bệnh nhân có thể muốn ngừng điều trị y tế trong tương lai và nên xem xét điều đó sẽ ảnh hưởng như thế nào đến vẻ ngoài thẩm mỹ của ca cấy ghép. Vùng da đầu phía trước đối với cả nam và nữ là vùng có tác động thẩm mỹ lớn nhất với rủi ro thẩm mỹ dài hạn thấp nhất đối với hầu hết bệnh nhân. Việc chăm sóc vết thương và các hoạt động trước và sau phẫu thuật cần được xem xét lại với bệnh nhân (Bảng 6.4). Bảng 6.4 Hướng dẫn trước và sau phẫu thuật Hướng dẫn trước phẫu thuật: Xem lại Hướng dẫn sau phẫu thuật: Trở lại các giấy đồng ý và hướng dẫn bằng văn bản đã gửi cho bệnh nhân trước khi tiến hành thủ thuật. Nếu có bất kỳ điều gì chưa rõ, hãy liên hệ với văn phòng. Vào ngày làm thủ thuật, ăn uống bình thường. Đã xem xét lại giấy đồng ý bằng văn bản/hướng dẫn bằng lời nói sau phẫu thuật. Khu vực cần cấy ghép đã được đánh dấu và chụp ảnh. Bác sĩ sẽ xem xét quy trình với bệnh nhân."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bệnh nhân cần hiểu rõ về số lượng tóc hiến tặng có hạn, tính chất lâu dài của MPHL và FPHL, và điều đó sẽ ảnh hưởng như thế nào đến mật độ và vẻ ngoài thẩm mỹ của tóc theo thời gian. Khả năng cấy tóc sao cho trông tự nhiên cả trong ngắn hạn và dài hạn cũng rất quan trọng khi xác định xem bệnh nhân có phù hợp với phương pháp cấy tóc hay không. Cũng như tất cả các thủ thuật tự chọn khác, nếu bệnh nhân không hiểu rõ những hạn chế của thủ thuật, thì không nên thực hiện. Kỹ thuật phẫu thuật Kỹ thuật lấy tóc hình elip: Vùng da đầu giữa gáy lý tưởng cho cả nam và nữ là vùng lấy tóc tối ưu. Vùng này có mật độ tóc cao nhất và ít có khả năng bị mỏng tự nhiên trong tương lai. Vùng lấy tóc được cắt tỉa ngắn còn 1 mm. Phần tóc phía trên được dán băng keo để sau khi thực hiện thủ thuật, nó sẽ che phủ vùng lấy tóc. chỉ khâu."
+          },
+          {
+            "type": "paragraph",
+            "text": "hoạt động thường ngày ngay lập tức. Tránh vận động mạnh trong vòng 5-7 ngày sau phẫu thuật. Uống Prednisone 40 mg mỗi ngày trong 3 ngày. Dùng thuốc giảm đau trong 12-24 giờ đầu. Băng vết thương qua đêm được tháo ra vào ngày hôm sau. Tắm rửa vào ngày sau phẫu thuật. Tránh cạy vảy vết thương. Hãy để thời gian/tắm rửa giúp làm bong vảy trong vòng 5-8 ngày. Thoa kem dưỡng ẩm lên vùng lấy da hai lần mỗi ngày trong 5-10 ngày. Tóc được cấy ghép bắt đầu mọc sau 3-6 tháng. Tóc mọc đầy đủ trong vòng 9-18 tháng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bệnh nhân được đặt ở tư thế nằm sấp và gây tê bằng lidocaine kết hợp với epinephrine. Chiều dài và chiều rộng của hình elip phụ thuộc vào số lượng nang tóc cần cấy ghép vào vùng da đầu phía trước. Sau khi loại bỏ hình elip, vết thương được khâu lại bằng một lớp kim bấm hoặc chỉ khâu, và các chỉ này sẽ được tháo ra sau 7 đến 10 ngày phẫu thuật."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật phẫu thuật cấy ghép nang tóc bằng robot: Đối với phương pháp cấy ghép tóc bằng robot, việc cắt tỉa tóc ở vùng hiến tặng xuống còn 1 mm trước khi tiến hành thủ thuật là bắt buộc. Tóc được cắt tỉa xuống còn 1 mm bởi các trợ lý phẫu thuật bằng máy tỉa ria mép (Hình 6.7)."
+          },
+          {
+            "type": "image",
+            "file": "img_049.jpg",
+            "width": 956,
+            "height": 1200,
+            "figureCode": "Hình tr.151",
+            "caption": "HÌNH 6.7 Vùng lấy tóc được cắt tỉa còn 1 mm khi sử dụng kỹ thuật trích xuất đơn vị nang tóc.",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "technique."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tóc dài sẽ cản trở robot hoạt động với hiệu suất tối đa. Máy quét quang học của robot dùng để nhận diện và thu hoạch các đơn vị nang tóc cần phải nhìn thấy sắc tố trong nang tóc để hoạt động. Đối với bệnh nhân có tóc bạc, vàng hoặc đỏ, các nang tóc sẽ được trợ lý nhuộm đen sau khi cắt tỉa. Điều này không ảnh hưởng đến thẩm mỹ vì tóc vẫn giữ nguyên trạng thái ban đầu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chỉ dài 1 mm. Bệnh nhân nằm sấp trong khi vùng hiến tóc được gây tê. Sau khi hoàn tất, bệnh nhân được chuyển đến robot để thu hoạch nang tóc. Bệnh nhân ngồi trên ghế được thiết kế cho robot, đầu nghiêng về phía trước và cằm chạm vào phần trên của ngực. Điều này cho phép robot quan sát và thu hoạch các nang tóc một cách tối ưu. Một lưới 3 cm × 3 cm được đặt vào vùng đã được gây tê ở phía sau da đầu. Lưới này có các điểm đánh dấu để hướng dẫn robot thu hoạch các đơn vị nang tóc trong lưới đó. Robot hiệu chỉnh và lấy từ 90 đến 110 đơn vị nang tóc từ mỗi lưới (Hình 6.8)."
+          },
+          {
+            "type": "image",
+            "file": "img_050.jpg",
+            "width": 557,
+            "height": 1200,
+            "figureCode": "Hình tr.153",
+            "caption": "HÌNH 6.8 Một lưới 3 cm × 3 cm đóng vai trò là điểm đánh dấu tham chiếu để hướng dẫn quá trình thu hoạch nang trứng bằng robot trong phạm vi lưới đó.",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "units within that grid."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tùy thuộc vào số lượng nang tóc cần thiết cho quy trình, từ 5 đến 20 lưới được sử dụng cho mỗi lần thực hiện. Robot sử dụng hai mũi đục – một mũi sắc để cắt xuyên qua lớp hạ bì, tiếp theo là một mũi đục “cùn” bắn sâu hơn vào mô dưới da bề mặt để tách từng nang tóc riêng lẻ ra khỏi da. Robot có thuật toán không cho phép nó lấy cạn kiệt một vùng da đầu. Robot sẽ không thu hoạch các nang tóc có khoảng cách giữa các nang tóc nhỏ hơn 1,6 mm. Sau khi robot tạo ra các nang tóc, một trợ lý phẫu thuật sẽ lấy các đơn vị nang tóc ra và đặt chúng vào dung dịch bảo quản cho đến khi được cấy vào vị trí cần cấy (Hình 6.9)."
+          },
+          {
+            "type": "image",
+            "file": "img_051.jpg",
+            "width": 997,
+            "height": 724,
+            "figureCode": "Hình tr.154",
+            "caption": "HÌNH 6.9 Sau khi robot tạo ra các nang tóc, trợ lý phẫu thuật sẽ lấy các đơn vị nang tóc ra và đặt vào dung dịch bảo quản để ngăn ngừa khô.",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "assistant and placed into a holding solution to prevent desiccation."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều tối quan trọng là các sợi lông không được khô héo. Nếu chúng khô héo, chúng sẽ không mọc được. Sau khi lấy hết các nang tóc từ vùng hiến tặng, một băng ép tạm thời sẽ được đặt lên da đầu. Bệnh nhân có thể đứng dậy, duỗi người và nghỉ ngơi, có thể kiểm tra tin nhắn hoặc ăn nhẹ. Sau khi nghỉ ngơi, bệnh nhân trở lại phòng để tiến hành cấy ghép tóc vào vùng nhận."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tạo vùng nhận nang tóc và cấy ghép: Robot có khả năng tạo vùng nhận nang tóc và cấy ghép nang tóc, cũng như thu hoạch các đơn vị nang tóc từ vùng cho nang tóc. Tuy nhiên, có một số trở ngại thực tế khiến việc tạo vùng nhận nang tóc và cấy ghép nang tóc bằng robot ít phổ biến hơn so với việc thu hoạch nang tóc từ vùng cho nang tóc. Những trở ngại đó bao gồm:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cần phải tỉa tóc ở vùng trán xuống còn 1 mm để tạo các vùng nhận cấy ghép và đặt nang tóc. Tốc độ cấy ghép chậm hơn so với nhân viên được đào tạo bài bản. So với kim đan cỡ #19-#21 truyền thống, khả năng tạo đường chân tóc tùy chỉnh kém hơn."
           }
         ]
       },
       {
         "id": "u4_s2",
         "code": "4.2",
-        "title": "Laser Tái tạo Bề mặt Toàn phần vs Laser Phân đoạn (Fractional)",
+        "title": "Thiết bị Laser & Ánh sáng trong Y học Thẩm mỹ (Phần 2)",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Cân bằng giữa hiệu quả tái cấu trúc và nguy cơ biến chứng"
+            "type": "paragraph",
+            "text": "Nhiều người đàn ông sẽ tỉa bớt phần da đầu phía sau để thực hiện cấy ghép tóc FUE, nhưng nhiều người lại ngần ngại tỉa toàn bộ da đầu xuống còn 1 mm để thu hoạch, tạo vị trí cấy ghép và đặt nang tóc. Nếu có lợi thế rõ ràng về chất lượng hoặc tốc độ, một số người sẽ sẵn lòng tuân thủ, nhưng với công nghệ hiện tại, không có lợi thế rõ ràng nào so với bác sĩ và đội ngũ phẫu thuật được đào tạo bài bản trong việc tạo vị trí cấy ghép và đặt nang tóc thủ công. Đối với các bác sĩ không có kinh nghiệm tạo vị trí cấy ghép hoặc không có đội ngũ phẫu thuật giàu kinh nghiệm, robot có thể hữu ích nhưng không mang lại lợi thế rõ ràng nào cho bệnh nhân của họ. Các vị trí cấy ghép được tạo thủ công bằng nhiều loại kim khác nhau, có kích thước từ #19 đến #21. Các vị trí được tạo ra ở góc 30° đến 40° song song với các nang tóc hiện có. Nhiều bác sĩ sử dụng đèn LED phân cực phóng đại để dễ quan sát và hỗ trợ tạo các vị trí cấy ghép mà không làm đứt các nang tóc hiện có (Hình 6.10)."
+          },
+          {
+            "type": "image",
+            "file": "img_052.jpg",
+            "width": 997,
+            "height": 751,
+            "figureCode": "Hình tr.156",
+            "caption": "HÌNH 6.10 Các vị trí cấy ghép được tạo thủ công dưới kính hiển vi ở các góc song song với các nang tóc hiện có.",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           },
           {
             "type": "paragraph",
-            "text": "Laser phủ toàn phần bóc tách 100% lớp thượng bì mang lại kết quả mạnh mẽ nhưng thời gian hồi phục lâu và có nguy cơ để lại sẹo hoặc rối loạn sắc tố dạng sàng; trong khi laser phân đoạn chỉ tác động theo các cột vi nhiệt, giữ lại mô lành giúp lành thương nhanh và an toàn hơn."
+            "text": "existing hair follicles."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau đó, nhóm phẫu thuật sẽ đặt các mảnh ghép bằng kẹp vi mạch."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chăm sóc vết thương sau phẫu thuật: Sau khi cấy ghép nang tóc cuối cùng được thực hiện bằng robot hoặc bởi đội ngũ phẫu thuật, một lớp băng gạc sẽ được đặt lên vết thương qua đêm. Lớp băng gạc này có tác dụng bảo vệ các nang tóc được cấy ghép trong quá trình lành lại qua đêm. Bệnh nhân có thể tiếp tục các hoạt động thường ngày ngay lập tức nhưng được khuyên tránh tập thể dục gắng sức trong 7 ngày. Bệnh nhân được kê đơn thuốc steroid đường uống trong thời gian ngắn để ngăn ngừa phù nề vùng trán và một vài viên thuốc giảm đau nhẹ. Trừ khi có chỉ định y tế, thuốc kháng sinh sẽ không được kê đơn. Ngày hôm sau, bệnh nhân tự tháo băng và có thể tắm. Sau đó, bệnh nhân được hướng dẫn thoa kem dưỡng ẩm lên vùng lấy tóc trong 5 đến 7 ngày. Bệnh nhân có thể tiếp tục các hoạt động thể thao và vận động mạnh sau 1 tuần kể từ khi thực hiện thủ thuật. Hiện tượng đóng vảy xuất huyết quanh nang tóc sau phẫu thuật sẽ biến mất trong vòng 6 đến 8 ngày nếu tắm hàng ngày. Tóc được cấy ghép sẽ bước vào giai đoạn nghỉ ngơi telogen từ 3 đến 6 tháng sau phẫu thuật. Các nang tóc bắt đầu phát triển từ 3 đến 9 tháng sau phẫu thuật và mang lại hiệu quả thẩm mỹ cho bệnh nhân từ 9 đến 14 tháng sau phẫu thuật."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật cấy ghép bằng robot so với kỹ thuật thủ công: Trong hai thập kỷ qua, cả nam và nữ đều có thể kỳ vọng vào mái tóc được cấy ghép trông tự nhiên một cách nhất quán. Điều này là do việc sử dụng các đơn vị nang tóc riêng lẻ thay vì..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trước đây, người ta sử dụng các mảnh ghép lớn hơn. Thách thức đối với các bác sĩ thực hiện phẫu thuật cấy tóc hiện đại là khả năng thu hoạch và cấy ghép hàng trăm đến hàng nghìn nang tóc trong một lần phẫu thuật. Để thực hiện điều này, cần có một nhóm trợ lý phẫu thuật được đào tạo bài bản để thực hiện thủ thuật một cách hiệu quả. Kỹ thuật thu hoạch nang tóc hình elip và FUE, dù được thực hiện bằng robot hay không, đều là những kỹ thuật tiên tiến nhất để thu hoạch nang tóc. Đối với các bác sĩ không thường xuyên thực hiện cấy tóc, việc tạo ra hàng trăm hoặc hàng nghìn đơn vị nang tóc từ hình elip là một thách thức. Robot có thể thực hiện phần lớn công việc mà một nhóm phẫu thuật được đào tạo bài bản đã từng làm trước đây. Đối với một số bác sĩ, đây là một công cụ mới mang tính cách mạng. Những thách thức còn lại bao gồm việc lựa chọn ứng viên phù hợp, kỳ vọng thực tế, liệu pháp y tế thành công để duy trì tóc hiện có và lập kế hoạch cho cả tình trạng rụng tóc ngắn hạn và dài hạn trong tương lai. Hơn nữa, robot là một công cụ hiện đại nhưng không có khả năng phán đoán và năng khiếu nghệ thuật của một bác sĩ phẫu thuật cấy tóc giàu kinh nghiệm. PRP và Cấy Ghép Tóc Gần đây, đã có hai nghiên cứu khám phá tiện ích của PRP khi kết hợp với phẫu thuật cấy ghép tóc FUE. Các yếu tố tăng trưởng trong PRP có thể đóng vai trò vừa là giải pháp bảo tồn nang tóc tối ưu, vừa kích thích vùng tiếp nhận trước khi cấy ghép nang tóc. Suruchi Garg (2016) đã thực hiện một nghiên cứu ngẫu nhiên, mù đơn, có triển vọng trên 40 bệnh nhân trải qua phương pháp cấy tóc FUE. Huyết tương giàu tiểu cầu không hoạt hóa, giàu bạch cầu (NA-L- PRP) được tiêm vào lớp hạ bì và mô dưới da đầu của bệnh nhân trong nhóm PRP ngay sau khi tạo các vết rạch ở vùng nhận cấy tóc. Nhóm đối chứng được tiêm dung dịch nước muối sinh lý. Việc đánh giá được thực hiện sau 2, 4 và 8 tuần cũng như 3 và 6 tháng. Sau 6 tháng, tất cả 20 bệnh nhân trong nhóm PRP đều có tỷ lệ mọc tóc lại >75% so với chỉ bốn bệnh nhân trong nhóm đối chứng. So với nhóm đối chứng, nhóm điều trị bằng PRP cho thấy thời gian đạt được mật độ tóc cao nhanh hơn, giảm rụng tóc ở giai đoạn thoái hóa của tóc được cấy ghép, thời gian hồi phục sau phẫu thuật nhanh hơn và kích hoạt các nang tóc ngủ đông. Bệnh nhân trong nhóm PRP cũng ghi nhận chiều dài tóc tăng 31 lên so với nhóm đối chứng. Gần đây nhất, Navarro và cộng sự (2018) đã đánh giá 30 bệnh nhân cấy ghép tóc (19 nam, 11 nữ), trong đó 15 bệnh nhân được phẫu thuật FUE kết hợp với PRP so với chỉ phẫu thuật FUE thông thường. Nhóm điều trị kết hợp được điều trị vùng nhận bằng cách tiêm 3 đến 4 cm3 PRP tinh khiết đã được hoạt hóa (AA-P-PRP). Ngoài ra, trong giai đoạn thu hoạch, các đơn vị chuyển nang tóc được ngâm trong AA-P- PRP với sự hình thành cục máu đông fibrin xung quanh các nang tóc như một vật liệu sinh học bảo quản trong ba giờ trước khi cấy ghép. Bệnh nhân được điều trị kết hợp cho thấy quá trình lành vết thương sau phẫu thuật và khả năng giữ tóc nhanh hơn so với nhóm đối chứng (9 ± 1 ngày so với 18 ± 5 ngày, tương ứng). Nhóm được điều trị bằng PRP cho thấy tỷ lệ rụng nang tóc sau phẫu thuật giảm so với nhóm đối chứng. Ngoài ra, thời gian viêm sau phẫu thuật cũng giảm đáng kể, bao gồm đau da đầu, ngứa và đỏ, dẫn đến thời gian phục hồi sau phẫu thuật nhanh hơn. Quan trọng hơn, không có tác dụng phụ nào được ghi nhận 32 ở bất kỳ nhóm điều trị nào."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tóm tắt: Trong vài thập kỷ qua, đã có những tiến bộ đáng kể trong điều trị chứng rụng tóc do di truyền (AGA). Cấy ghép tóc vẫn là phương pháp điều trị hiệu quả nhất cho chứng rụng tóc do di truyền. Với các phương pháp điều trị mới nổi như PRP và quang sinh học, liệu pháp kết hợp có khả năng trở thành nền tảng trong điều trị chứng rụng tóc theo kiểu di truyền."
+          },
+          {
+            "type": "subheading",
+            "text": "CHƯƠNG 7"
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều trị mỡ thừa Những điểm nổi bật của chương Ethan C. Levin, MD, Jessica B. Dietert , Bác sĩ Bác sĩ Eva A. Hurst Phương pháp hút mỡ bằng dung dịch gây tê đã tạo ra một cuộc cách mạng trong việc cung cấp liệu pháp giảm mỡ ngay tại phòng khám. Các phương pháp điều trị khác như hút mỡ bằng laser có thể giúp làm săn chắc da hơn và cải thiện kết quả thẩm mỹ. Tính nhạy cảm của tế bào mỡ với nhiệt độ thấp dẫn đến hiện tượng apoptosis chọn lọc trong quá trình đông lạnh mỡ. Các thiết bị sóng tần số vô tuyến và siêu âm tập trung cường độ cao cũng đã nổi lên như những công nghệ không xâm lấn để giảm mỡ. Axit deoxycholic là một liệu pháp tiêm dùng để điều trị mỡ tích tụ cục bộ dưới cằm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hút mỡ (Liposuction ) được phát triển ở châu Âu vào cuối những năm 1970 như một kỹ thuật loại bỏ mỡ cục bộ. Lần đầu tiên nó được thực hiện tại Hoa Kỳ vào năm 1982 bởi bác sĩ tai mũi họng Norman Martin. Tuy nhiên, cho đến thời điểm đó, thủ thuật này được thực hiện bằng gây mê toàn thân hoặc gây tê tĩnh mạch. Mãi đến năm 1987, khi bác sĩ da liễu Jeffrey Klein lần đầu tiên mô tả kỹ thuật gây tê bằng dung dịch gây tê (tumescent technique), thì hút mỡ mới được thực hiện hoàn toàn bằng gây tê tại chỗ.<sup> 1</sup> Sự phát triển này đã làm tăng đáng kể tính an toàn và khả năng dung nạp của hút mỡ. Trong những năm tiếp theo, những người tiên phong trong lĩnh vực này đã báo cáo tỷ lệ biến chứng tổng thể thấp trên hàng nghìn trường hợp được điều trị với tổng liều lidocaine lên đến 55 mg/kg.<sup> 2-5</sup> Kỹ thuật gây tê tại chỗ bằng phương pháp làm căng mô (Tumescent Technique): Thuật ngữ \"làm căng mô\" mô tả tình trạng mô săn chắc và sưng lên khi được tiêm một lượng lớn chất lỏng. Kỹ thuật này cho phép đưa một lượng đáng kể dung dịch lidocaine, epinephrine và natri bicarbonate pha loãng vào da và mô dưới da. Bằng cách pha loãng nồng độ thuốc gây tê, sự hấp thu toàn thân được làm chậm lại. 4,5 Lượng lớn Thể tích dịch kẽ tạo ra một kho dự trữ mô cục bộ, kéo dài thời gian tác dụng và giảm nhu cầu sử dụng thuốc giảm đau sau phẫu thuật. Một lợi ích khác của hiện tượng sưng tấy là nó nâng đỡ mô mỡ cần điều trị, tạo ra hiệu ứng tách mô bằng nước. Điều này cho phép loại bỏ mô mỡ một cách đồng đều và chính xác trong quá trình hút mỡ. Trước khi sử dụng epinephrine trong dung dịch gây mê, lượng máu toàn phần trong dịch hút mỡ chiếm gần một nửa thể tích. Khi sử dụng epinephrine, tỷ lệ này giảm xuống còn 1% đến 3%. Kết quả là, tình trạng bầm tím giảm, đau sau phẫu thuật giảm và nhu cầu truyền dịch trong phẫu thuật giảm đáng kể. Cũng như các loại thuốc gây tê tại chỗ khác, natri bicarbonate được thêm vào để giảm cảm giác khó chịu khi tiêm. Lidocaine không đệm có độ pH từ 3,5 đến 5,5, có thể gây ra cảm giác nóng rát và châm chích đáng kể khi tiêm vào da. Việc thêm bicarbonate làm tăng độ pH lên phạm vi sinh lý, giảm thiểu các tác dụng phụ này. Mặc dù nguyên tắc gây tê sưng phồng có thể áp dụng cho nhiều loại thuốc gây mê, lidocaine là loại được sử dụng phổ biến nhất và có độ an toàn cao nhất. 4,6-10 Theo thông tin kê đơn đầy đủ, liều lidocaine tối đa được khuyến cáo là 7 mg/kg ở người lớn. Nói chung, tổng liều không nên vượt quá 500 mg. 11 Tuy nhiên, có thể sử dụng an toàn tới 35 đến 55 mg/kg trong gây tê sưng phồng. 4,5 Dược động học có thể được giải thích bằng tác động của gradient nồng độ lên tốc độ khuếch tán. Lidocaine là một phân tử kỵ nước khuếch tán nhanh chóng qua màng tế bào. Nồng độ trong máu tương quan với các dấu hiệu nhiễm độc toàn thân. Lượng lidocaine di chuyển từ mô bị tiêm vào không gian mạch máu tỷ lệ thuận với độ chênh lệch nồng độ. Nói cách khác, nồng độ lidocaine càng cao thì nồng độ trong máu càng cao và nguy cơ nhiễm độc càng tăng. Trong một nghiên cứu trên gần 10.000 lần gây tê thần kinh, tất cả tám trường hợp nhiễm độc đều do tiêm nhầm vào mạch máu. Tiêm 12 dưới da, liều gây chết càng thấp Trong các nghiên cứu trên chuột, nồng độ tiêm càng cao thì kết quả càng tốt. (Bảng 7.1). 13Do đó, nồng độ loãng cho phép sử dụng tổng liều lidocaine cao hơn. Bảng 7.1 13 Ảnh hưởng của việc pha loãng Lidocaine đến độc tính gây tử vong ở chuột sau khi tiêm dưới da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nồng độ Lidocaine (%) LD50 của Lidocaine ở chuột (gam/kg) 0,5 1.07 0,72 1.0 2.0 0,59 4.0 0,42 Lidocaine được chuyển hóa bởi hệ thống cytochrome P450 trong gan. Những bệnh nhân có tiền sử bệnh gan hoặc chức năng gan bất thường có thể có nguy cơ cao bị ngộ độc lidocaine. Cần xem xét lại các loại thuốc được biết là ức chế hệ thống cytochrome P450. Nếu không thể ngừng sử dụng các loại thuốc này một cách an toàn, cần điều chỉnh liều tối đa của lidocaine. Các biểu hiện ban đầu của ngộ độc lidocaine bao gồm dị cảm quanh miệng, chóng mặt và hưng phấn. Khi nồng độ lidocaine tăng lên, các triệu chứng tiến triển bao gồm buồn nôn, nôn mửa, nhìn mờ, co giật và suy hô hấp và tim mạch (Bảng 7.2). Bảng 7.2 4 Nồng độ Lidocaine và độc tính 3-6 μg/mL Độc tính chủ quan Cảm giác choáng váng, hưng phấn Tê bì ngón tay và quanh miệng Bồn chồn, buồn ngủ 5-9 Độc tính khách quan Buồn nôn, nôn mửa, run rẩy, nhìn mờ Ù tai, lú lẫn, kích động, rối loạn tâm thần Sự co giật cơ 8-12 Co giật, suy hô hấp tim mạch 12 Hôn mê 20 Ngừng hô hấp 26 Tim ngừng đập Trong gây tê bằng dung dịch sưng tấy, nồng độ lidocaine dao động từ 0,05% đến 0,15%. Nồng độ thấp nhất, 0,05%, mang lại hiệu quả cương cứng mạnh nhất và là liều lượng được khuyến nghị trong sách của Klein. nghiên cứu quan trọng. 4Tuy nhiên, một số tác giả lưu ý rằng nồng độ cao hơn là 0,1% hoặc 0,15% Cung cấp khả năng gây tê tốt hơn cho các vùng nhạy cảm như mặt trong đùi, bụng, hông và vú. Một chiến lược để tối đa hóa hiệu quả của mỗi lần điều trị là tiêm dung dịch 0,05%. Dung dịch lidocaine và luôn chuẩn bị sẵn dung dịch 0,1% trong suốt buổi điều trị để sử dụng cho bất kỳ vùng nào cần thiết. Cần thêm thuốc gây tê để bệnh nhân cảm thấy thoải mái hơn. Công thức pha dung dịch lidocaine gây sưng tấy, Thể tích liều dùng mẫu và cách tính liều tối đa được trình bày trong Bảng 7.3, 7.4 và 7.5. Lần lượt là 7,5 . Bảng 7.3 4 Công thức pha chế dung dịch Lidocaine gây tê (Lidocaine 0,05%, Epinephrine 1:1.000.000) Lidocaine 500 mg (50 mL dung dịch Lidocaine 1%) Epinephrine 1 mg (1 mg dung dịch epinephrine 1:1000) Natri bicacbonat 12,5 mEq (12,5 mL dung dịch NaH2CO3 8,4%) nước muối sinh lý 1000 mL dung dịch NaCl 0,9% Dung dịch thu được là lidocaine (0,047%), epinephrine (1:1.063.500) và natri bicarbonate 11,8 mEq/L. 1063,6 mL dung dịch muối sinh lý 0,84%. Bảng 7.4 4 Thể tích ước tính của dung dịch Lidocaine gây tê cục bộ theo vị trí giải phẫu."
+          },
+          {
+            "type": "paragraph",
+            "text": "500-2000 mL Vùng bụng trên và dưới 400-1000 Hông 600-1200 Đùi, bên ngoài và bên trong Đầu gối 200-500 Ngực nam 400-1200 Cằm dưới cằm 100-200 500-1200 Cánh tay trên Bảng 7.5 Tính toán liều lượng tối đa cho dung dịch Lidocain 0,05% sưng tấy ở bệnh nhân nặng 70 kg (55 mg/kg) (70 kg) = 3850 mg (3850 mg)/(0,5 mg/mL a ) = 7700 mL Dung dịch lidocaine 1% có nồng độ 10 mg/mL; dung dịch lidocaine 0,05% có nồng độ 0,5 mg/mL."
+          },
+          {
+            "type": "paragraph",
+            "text": "Liều lượng thuốc gây tê tối đa giới hạn lượng mỡ có thể hút được trong một lần điều trị bằng phương pháp gây tê cục bộ. Khi cần nhiều hơn một lần điều trị để duy trì liều lượng an toàn, chúng tôi khuyến nghị khoảng thời gian 1 tháng giữa các lần điều trị. Tuy nhiên, một số bác sĩ phẫu thuật điều trị thêm các vùng khác trong vòng vài ngày. Để tối đa hóa hiệu quả của mỗi lần điều trị, điều quan trọng là phải hút dịch trong vòng 10 đến 30 phút sau khi tiêm thuốc. Trong khi tác dụng của lidocaine gần như tức thì, epinephrine cần thời gian lâu hơn để đạt đến ngưỡng điều trị. Vùng da phía trên bị trắng bệch là dấu hiệu rõ ràng cho thấy sự co mạch đã xảy ra. Chờ quá lâu sau khi tiêm thuốc tê sẽ làm giảm hiệu quả của lidocaine và làm tăng khả năng cần thêm thuốc gây tê. Prilocaine không được chỉ định sử dụng trong gây tê sưng phồng ở Hoa Kỳ, nhưng được sử dụng ở Đức và các nước châu Âu khác. Dữ liệu lâm sàng hạn chế cho thấy nó hiệu quả và dung nạp tốt. 14-16 So với lidocaine, prilocaine ít gây độc cho tim hơn và được thải trừ nhanh hơn. Một số bác sĩ phẫu thuật ủng hộ việc sử dụng kết hợp lidocaine và prilocaine khi cần lượng lớn thuốc gây tê sưng phồng để giảm nguy cơ tác dụng phụ. 14Một nhược điểm của prilocaine là nó dẫn đến sự hình thành methemoglobin phụ thuộc vào liều lượng. Tuy nhiên, điều này chưa được chứng minh là có ý nghĩa lâm sàng trong việc gây ra bất kỳ tác dụng phụ nào khi được sử dụng trong quá trình hút mỡ sưng phồng. 16Không có dữ liệu về các thuốc gây tê khác, bao gồm cả bupivacaine, để sử dụng trong gây tê sưng phồng trong quá trình hút mỡ. Lựa chọn bệnh nhân và tư vấn trước phẫu thuật: Những người phù hợp để phẫu thuật hút mỡ thường có sức khỏe tốt và cân nặng lý tưởng hoặc gần lý tưởng. Có thể nhắm mục tiêu vào các vùng tích tụ mỡ thừa cục bộ. Bệnh nhân cần hiểu rằng hút mỡ không phải là phương pháp điều trị thích hợp cho bệnh béo phì toàn thân. Bệnh sử được thu thập kỹ lưỡng, đặc biệt chú trọng đến tiền sử rối loạn đông máu, bệnh gan và dị ứng với lidocaine. Các loại thuốc đang sử dụng được xem xét và điều chỉnh liều lượng đối với những thuốc ức chế cytochrome P450. Bác sĩ sẽ tiến hành khám tổng quát. Trong quá trình này, bác sĩ sẽ lập kế hoạch điều trị cùng bệnh nhân dựa trên các vùng cần ưu tiên điều trị và lượng thuốc gây tê dự kiến cần sử dụng. Ảnh chụp trước phẫu thuật sẽ được thực hiện. Nếu cần thiết dựa trên tiền sử bệnh, khám tổng quát các hệ cơ quan hoặc phạm vi điều trị dự kiến, các xét nghiệm cận lâm sàng trước phẫu thuật có thể được tiến hành, bao gồm xét nghiệm công thức máu toàn phần với phân tích bạch cầu, xét nghiệm sinh hóa cơ bản, xét nghiệm chức năng gan, thời gian prothrombin và thời gian thromboplastin một phần. Sàng lọc viêm gan và HIV cũng có thể được thực hiện. Sau khi kế hoạch điều trị được thống nhất với bệnh nhân, các kỳ vọng về quá trình điều trị và giai đoạn hậu phẫu sẽ được xem xét lại. Bệnh nhân được hướng dẫn mặc quần áo tối màu, rộng rãi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Quần áo vừa vặn. Họ có thể ăn sáng và uống thuốc bình thường vào ngày phẫu thuật. Các chất bổ sung làm tăng nguy cơ chảy máu hoặc ức chế quá trình chuyển hóa lidocaine sẽ bị ngừng sử dụng. Mặc dù không có dữ liệu nào hỗ trợ khuyến nghị này, hầu hết các bác sĩ phẫu thuật đều kê đơn kháng sinh bắt đầu từ tối hôm trước khi phẫu thuật và kéo dài từ 5 đến 7 ngày sau đó. Chúng tôi ưu tiên sử dụng kháng sinh cephalosporin thế hệ đầu tiên. Trimethoprim/sulfamethoxazole hoặc doxycycline là những lựa chọn thay thế phù hợp nếu có chống chỉ định hoặc bệnh nhân có tiền sử nhiễm tụ cầu vàng kháng methicillin. Để giúp kiểm soát cơn đau và tạo sự thoải mái cho bệnh nhân, có thể dùng lorazepam trước khi làm thủ thuật. Thiết bị phẫu thuật Có ba loại thiết bị được sử dụng để gây tê bằng dung dịch sưng tấy: bơm truyền, ống tiêm và vòng bít. Bơm điện là cách thiết thực nhất để cung cấp lượng dung dịch lớn (Hình 7.1). Ống tiêm có thể được ưu tiên sử dụng cho các vùng nhỏ cần kiểm soát tốt hơn. Băng ép tim là lựa chọn thứ ba. Chúng có giá thành thấp và không cần nguồn điện để hoạt động."
           },
           {
             "type": "image",
-            "file": "img_016.jpg",
-            "figureCode": "Hình 4.2",
-            "caption": "So sánh mô học giữa vùng chiếu laser phủ liên tục toàn phần và công nghệ phủ phân đoạn vi điểm.",
-            "source": ""
+            "file": "img_053.jpg",
+            "width": 997,
+            "height": 750,
+            "figureCode": "Hình tr.164",
+            "caption": "HÌNH 7.1 Máy bơm điện (Công ty Wells Johnson, Tucson, AZ) với ống dẫn và kim tủy sống cỡ 22 để",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "gây tê bằng dung dịch gây tê sưng phồng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tất cả các thiết bị này đều được kết nối với kim hoặc ống thông để đưa dung dịch gây tê vào mô. Mặc dù ống thông cho phép thời gian truyền nhanh hơn, nhưng kim tiêm được ưu tiên sử dụng cho các vùng mô cứng hoặc nhiều xơ. Kim tiêm tủy sống cỡ 20 hoặc 22 gauge, dài 3,5 inch là một lựa chọn tốt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đây là lựa chọn tốt vì chiều dài và tính linh hoạt của chúng (Hình 7.2). Do đầu bịt, ống thông mang lại cảm giác thoải mái hơn cho bệnh nhân trong quá trình thay đổi tư thế. Chúng thường có nhiều cổng ở đầu xa, cho phép gây tê một vùng rộng hơn và giảm nhu cầu thay đổi tư thế. Khi rút ống thông, hiện tượng áp suất ngược có thể khiến dung dịch gây tê bắn ra từ các cổng không còn nằm bên trong cơ thể bệnh nhân. Để ngăn chặn điều này xảy ra, người ta sử dụng van khóa hoặc gập đầu xa của ống truyền dịch trước khi rút ống thông."
           },
           {
             "type": "image",
-            "file": "img_017.jpg",
-            "figureCode": "Hình 4.3",
-            "caption": "Biến chứng sẹo dạng sàng có thể gặp sau thủ thuật tái tạo bề mặt năng lượng quá mức.",
-            "source": ""
+            "file": "img_054.jpg",
+            "width": 997,
+            "height": 620,
+            "figureCode": "Hình tr.165",
+            "caption": "HÌNH 7.2 Kim chọc tủy sống cỡ 22 gauge, dài 3,5 inch.",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau khi các vùng cần điều trị đã được gây tê đầy đủ, việc hút dịch được thực hiện bằng máy hút dịch cơ học hoặc hút bằng ống tiêm đối với các vùng nhỏ. Có nhiều loại máy hút dịch điện có sẵn để mua. Hầu hết các máy đều có hệ thống hút chân không tạo ra áp suất âm 1 atmosphere. Các núm điều chỉnh được sử dụng để giảm áp suất ở các vùng nhạy cảm. Ống tiêm là cách đơn giản nhất để thực hiện hút dịch. Chúng tạo ra áp suất âm bằng cách rút pít tông bằng tay trên một ống tiêm có thể tích lớn. Thông thường, người ta sử dụng ống tiêm Toomey 60 ml (Hình 7.3). Một khóa được đặt trên pít tông đã được rút ra để duy trì chân không trong quá trình hút dịch."
+          },
+          {
+            "type": "image",
+            "file": "img_055.jpg",
+            "width": 997,
+            "height": 750,
+            "figureCode": "Hình tr.166",
+            "caption": "HÌNH 7.3 Ống tiêm Toomey 60 mililit.",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ống hút mỡ được sản xuất với nhiều kích cỡ, hình dạng đầu, đường kính và cấu hình lỗ khác nhau (Hình 7.4). Tùy thuộc vào vị trí điều trị, kích thước điển hình dao động từ 10 đến 25 cm chiều dài và từ 2 đến 4 mm đường kính. Đầu ống có thể là hình tù, hình viên đạn, hình thìa hoặc hình chữ “V”. Phương pháp điều trị ít xâm lấn hơn bắt đầu với các ống có đường kính nhỏ hơn, đầu tù và một cổng duy nhất. Khi tăng đường kính ống, số lượng cổng hoặc thay đổi hình dạng đầu ống, phương pháp điều trị sẽ xâm lấn hơn."
+          },
+          {
+            "type": "image",
+            "file": "img_056.jpg",
+            "width": 997,
+            "height": 619,
+            "figureCode": "Hình tr.167",
+            "caption": "HÌNH 7.4 Ví dụ về các loại ống thông và tay cầm khác nhau được sử dụng trong phương pháp hút mỡ bằng dung dịch gây tê.",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Có các ống thông có động cơ hỗ trợ bác sĩ phẫu thuật trong chuyển động hút dịch qua lại. Một lợi ích là các thiết bị này cho phép sử dụng các ống thông có đường kính nhỏ hơn (ví dụ: 2 mm) trong toàn bộ quy trình. Phương pháp thực hiện: Việc đánh dấu cẩn thận khi bệnh nhân ở tư thế đứng bằng mực không phai sẽ giúp xác định rõ các vùng điều trị và các phần của vùng da cần làm mỏng (Hình 7.5). Điều này rất quan trọng để giúp bệnh nhân hiểu rõ các vùng điều trị và đánh dấu bất kỳ sự bất đối xứng nào cũng như các vùng mô mỡ mong muốn chính xác trước khi da bị sưng do thuốc gây tê."
+          },
+          {
+            "type": "image",
+            "file": "img_057.jpg",
+            "width": 997,
+            "height": 667,
+            "figureCode": "Hình tr.168",
+            "caption": "HÌNH 7.5 Đánh dấu trước khi hút mỡ vùng hông/lưng dưới. Các vòng tròn chỉ ra các vùng mô mỡ, với các vùng đầy đặn nhất được đánh dấu bằng chữ “x” và các đường thẳng để chỉ ra các vùng mỡ thừa.",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "sự đối đãi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Để tiếp cận mô mỡ dưới da, các vết rạch được thực hiện trên da bằng lưỡi dao 15, lưỡi dao 11 hoặc dụng cụ sinh thiết bấm lỗ. Kích thước vết rạch phải phù hợp với ống thông. Ví dụ, nếu sử dụng ống thông 2 mm, có thể sử dụng dụng cụ bấm lỗ 2 mm. Các điểm vào có thể được gây tê bằng dung dịch gây tê tương tự như đã sử dụng cho khoang mỡ, nhưng một số người sử dụng tiêm 0,5 đến 1 mL lidocaine 1% với epinephrine 1:100.000. Việc bóc tách mô dưới da có thể hữu ích để tạo điều kiện thuận lợi cho việc đưa ống thông vào. Số lượng vết rạch phụ thuộc vào vùng điều trị và tầm với của ống thông. Các vết rạch nên được định hướng để cho phép ống thông di chuyển dọc theo trục dài của vị trí và cho phép điều trị chồng chéo theo hình tam giác. Sau phẫu thuật, một số bác sĩ phẫu thuật khâu các điểm vào, nhưng thường thì những vết thương này được để hở để tự lành và tạo điều kiện dẫn lưu. Sau khi đã tạo các điểm chọc kim, dung dịch gây tê được truyền vào khoang mỡ. Một tay được đặt lên vùng cần điều trị để cảm nhận sự sưng tấy của mô. Điểm kết thúc đạt được khi lượng thuốc gây tê tối đa đã được truyền vào và/hoặc mô được nhận thấy đã sưng tấy thích hợp, chuyển sang màu trắng nhạt và có vẻ ngoài sần sùi như vỏ cam. Để tối đa hóa sự thoải mái cho bệnh nhân, việc truyền thuốc được bắt đầu chậm (ví dụ: 1 mL/phút) và tăng dần tùy theo khả năng chịu đựng của bệnh nhân. Toàn bộ vùng cần điều trị được gây tê theo một mô hình sao cho giảm thiểu việc phải điều chỉnh vị trí kim. Thuốc gây tê nên được truyền vào vài centimet vượt ra ngoài rìa vùng điều trị. Sau khi tiêm thuốc tê xong, chờ ít nhất 10 phút trước khi hút dịch, hoặc bắt đầu với vùng đầu tiên đã được gây tê. Điều này cho phép epinephrine phát huy hết tác dụng co mạch."
+          },
+          {
+            "type": "paragraph",
+            "text": "Quá trình hút mỡ được thực hiện tương tự như gây tê, thường theo kiểu hình quạt chồng chéo. Để đảm bảo kết quả đồng đều, hãy tạo các đường hầm giao nhau ở các độ sâu khác nhau trong lớp mỡ. Điều này thường đòi hỏi nhiều lần đi qua vùng điều trị từ mỗi điểm tiếp cận với các ống thông có kích thước tăng dần. Khi cầm ống thông, tay thuận gần nhất được dùng để di chuyển ống thông qua lại, còn tay “an toàn” hơn được đặt phía trên vùng điều trị để ước lượng vị trí và độ sâu. Dùng tay xa nắm lấy lớp mỡ có thể giúp di chuyển ống thông đến các vùng khác nhau. Ống thông được liên tục định vị lại ở các góc độ hơi khác nhau trên cả mặt phẳng xuyên tâm và mặt phẳng trục để tạo ra các đường hầm nhỏ khắp vùng điều trị. Ống thông được luồn nhẹ nhàng vào các mô liền kề để đảm bảo sự hòa trộn tốt. Điểm kết thúc đạt được khi đạt được thể tích hút mỡ mục tiêu. Có thể dùng ngón tay cái và ngón trỏ véo nhẹ da để đánh giá mức độ loại bỏ mỡ. Các tác giả khuyến cáo nên cẩn thận cho bệnh nhân đứng thẳng một đến hai lần trong suốt quá trình điều trị để đánh giá tính đối xứng bằng cách sử dụng các dấu hiệu đã được đặt ban đầu. Chăm sóc và phục hồi sau thủ thuật Sau khi thủ thuật hoàn tất, vết thương được băng bó bằng băng ép vô trùng. Thiết bị này bao gồm một miếng đệm thấm hút, lưới và một lớp băng hoặc áo nịt định hình. Bệnh nhân có thể thấy dịch tiết ra nhiều trong ngày đầu tiên, và lượng dịch sẽ giảm dần trong vài ngày tiếp theo. Họ sẽ cần làm sạch các điểm xâm nhập bằng xà phòng kháng khuẩn và thay băng khi chúng bị thấm ướt, có thể nhiều lần mỗi ngày trong 48 giờ đầu tiên sau điều trị. Có thể sử dụng băng ép trong vài ngày và hiệu quả kéo dài đến 2 tuần. Các tác dụng phụ thường gặp nhất của hút mỡ bao gồm sưng, bầm tím, ngứa và tê ở vùng được điều trị. Những triệu chứng này thường giảm dần trong vòng 1 đến 2 tuần. Một số bệnh nhân có thể bị tê cục bộ kéo dài cũng như sờ thấy các cục u hoặc nốt sần trong mô mỡ, có thể xoa bóp và điều trị bằng chườm ấm. Không có báo cáo nào về trường hợp tử vong ở bệnh nhân được các bác sĩ da liễu thực hiện hút mỡ bằng phương pháp gây tê tại chỗ bằng dung dịch gây tê. Tỷ lệ biến cố bất lợi nghiêm trọng nói chung (mỗi ca) dao động từ 0% đến 0,16%. 2,3,7,17-20 Các biến chứng được báo cáo bao gồm nhiễm trùng, huyết khối tĩnh mạch, hình thành tụ máu/tụ dịch và phản ứng dị ứng với thuốc sự kiện bao gồm kháng sinh hoặc quần áo. Một phân tích tổng hợp của 24 nghiên cứu về hút mỡ cho thấy gây tê tại chỗ bằng dung dịch gây tê có tỷ lệ biến cố bất lợi nghiêm trọng thấp nhất so với các phương pháp khác kết hợp gây tê toàn thân. 21 Hút mỡ hỗ trợ bằng laser (LAL) bổ sung cho phương pháp hút mỡ thủ công bằng cách sử dụng quang nhiệt chọn lọc để nhắm mục tiêu vào mô mỡ và thúc đẩy sự co thắt collagen. 22Phương pháp này có thể được thực hiện trong quá trình hút mỡ hoặc trước đó như một thủ thuật riêng biệt. Các loại laser được sử dụng bao gồm diode 980 nm, neodymium-doped yttrium aluminum garnet (Nd:YAG) 1064 nm, Nd:YAG 1064/1320 nm và 1440 nm. Có nhiều thiết bị khác nhau được bán trên thị trường. Nhiều thiết bị sử dụng sự kết hợp của các bước sóng để vừa nhắm mục tiêu vào mạch máu trong mô mỡ vừa kích thích sự hình thành collagen và làm săn chắc da. Ống thông laser nhỏ và ít xâm lấn. Những \"ống thông siêu nhỏ\" này có đường kính khoảng 1 mm và chứa một sợi laser nhỏ hơn bên trong ống thông."
+          },
+          {
+            "type": "paragraph",
+            "text": "Một phân tích tổng hợp gần đây so sánh LAL với phương pháp hút mỡ truyền thống cho thấy LAL có hiệu quả tốt hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "giảm mỡ, làm săn chắc da và sự hài lòng của bệnh nhân. 23Tuy nhiên, nhiều nghiên cứu được đưa vào có nguy cơ sai lệch cao. Tỷ lệ và mức độ nghiêm trọng của biến chứng từ LAL không khác biệt đáng kể so với 19 hút mỡ truyền thống. Tổng quan và phát triển lâm sàng về phương pháp đông lạnh mỡ (Cryolipolysis) : Mặc dù hút mỡ bằng dung dịch gây tê vẫn là lựa chọn phổ biến để loại bỏ mỡ thừa, nhưng đây là một thủ thuật phẫu thuật xâm lấn. Trong những năm gần đây, công nghệ tạo hình cơ thể không xâm lấn đã có những tiến bộ đáng kể. Điều này bao gồm phương pháp đông lạnh mỡ, sóng cao tần và các thiết bị siêu âm. Các thiết bị này nhắm vào các đặc tính vật lý vốn có của mỡ. Chúng hứa hẹn sẽ giảm nguy cơ tác dụng phụ và rút ngắn thời gian phục hồi. Liệu pháp đông lạnh mỡ (Cryolipolysis) là phương pháp mới nhất và phổ biến nhất trong số các phương pháp điều trị giảm mỡ không xâm lấn. Sự ra đời của liệu pháp đông lạnh mỡ bắt nguồn từ việc quan sát chứng viêm mô mỡ do lạnh gây ra. 24-26Còn được gọi là “viêm mô mỡ do kem que”, trường hợp này lần đầu tiên được báo cáo ở một đứa trẻ có biểu hiện mảng cứng riêng biệt trên má, sau đó là teo tạm thời các mô dưới da sau khi ăn kem que. Điều này dẫn đến phát hiện ra rằng các tế bào mỡ nhạy cảm với tổn thương do lạnh hơn các mô xung quanh. Năm 2007, Anderson và các đồng nghiệp đã giới thiệu thiết bị đầu tiên nhằm mục đích giảm mỡ thông qua quá trình apoptosis do lạnh gây ra. 27Được gọi là liệu pháp đông lạnh mỡ, kỹ thuật này bao gồm việc áp dụng một thiết bị làm lạnh ở nhiệt độ và thời gian nhất định lên vùng mục tiêu, dẫn đến tổn thương tế bào mỡ có chọn lọc. Điều này kích hoạt 27 Phản ứng viêm và sự mất tế bào mỡ do apoptosis. Liệu pháp đông lạnh mỡ (CoolSculpting™; Zeltiq, Pleasanton, CA) đã được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) phê duyệt để điều trị vùng bụng, hông, đùi, cánh tay trên và vùng dưới cằm ở những người có chỉ số BMI từ 30 trở xuống. Các vùng khác đã được điều trị bao gồm lưng dưới và nếp gấp dưới vú. Những người cần giảm mỡ ở mức độ nhẹ đến trung bình là đối tượng phù hợp cho liệu pháp đông lạnh mỡ. Các nghiên cứu lâm sàng được thực hiện cho đến nay báo cáo giảm 10% đến 30% thể tích mỡ trong vòng 2 đến 6 tháng theo dõi. 28-37 Phương pháp phổ biến nhất để định lượng lượng mỡ giảm là sử dụng siêu âm hoặc thước kẹp. Mặc dù sự thay đổi lớn nhất về thể tích mỡ là sau lần điều trị đầu tiên, nhưng lần điều trị thứ hai có thể mang lại kết quả giảm khoảng một nửa so với lần điều trị đầu tiên. 34,36 Một số người có thể được hưởng lợi từ hơn hai buổi điều trị, tùy thuộc vào phản ứng và khả năng dung nạp. Các lần điều trị nên cách nhau ít nhất 6 tuần. Quy trình thực hiện Hệ thống CoolSculpting ™ bao gồm một đầu bôi được đặt lên vùng da cần điều trị và được giữ cố định bằng lực hút chân không. Đầu bôi có nhiều kích cỡ khác nhau tùy thuộc vào vùng điều trị (Bảng 7.6). Một lớp gel bôi trơn được thoa trước khi đặt đầu bôi lên da. Một dụng cụ lọc dùng một lần được sử dụng để ngăn gel bị hút vào máy hút chân không. Sau khi đầu bôi được đặt đúng vị trí, lực hút chân không được bật lên và quá trình điều trị bắt đầu. Thiết bị duy trì nhiệt độ làm mát đã được cài đặt trước trong suốt thời gian điều trị. Dây đai hỗ trợ được gắn từ đầu hút chân không đến gối đỡ để cố định dụng cụ và tăng sự thoải mái cho bệnh nhân. Nhiệt độ và thời gian điều trị thay đổi tùy thuộc vào..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vị trí giải phẫu và dụng cụ bôi thuốc được sử dụng. Bảng 7.6"
+          },
+          {
+            "type": "image",
+            "file": "img_058.jpg",
+            "width": 479,
+            "height": 469,
+            "figureCode": "Hình tr.171",
+            "caption": "Hình minh họa trang 171 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thiết bị Coolsculpting (A) và các đầu bôi (B) A Sự đối đãi B: Dụng cụ bôi thuốc Các khu vực: TM Ưu điểm mát mẻ CoolAdvantage ™Plus Vùng bụng, hai bên sườn, mặt trong đùi (kích thước lớn hơn)"
+          },
+          {
+            "type": "image",
+            "file": "img_059.jpg",
+            "width": 474,
+            "height": 361,
+            "figureCode": "Hình tr.171",
+            "caption": "Hình minh họa trang 171 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "TM CoolMini Vùng dưới cằm Vùng bụng, hai bên sườn, mặt trong đùi TM CoolSmooth PRO TM CoolAdvantage Petite (Bản quyền © 2020 Allergan. Được sử dụng với sự cho phép.) Mỡ không thể véo được (ví dụ: mỡ đùi ngoài) Cánh tay trên"
+          },
+          {
+            "type": "image",
+            "file": "img_060.jpg",
+            "width": 474,
+            "height": 1092,
+            "figureCode": "Hình tr.172",
+            "caption": "Hình minh họa trang 172 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Máy có “Hệ số cường độ làm mát” (CIF), là thước đo tốc độ loại bỏ nhiệt từ mô cơ thể. Các nghiên cứu lâm sàng báo cáo việc sử dụng CIF là 34 hoặc 42, tương ứng với nhiệt độ mỡ là -5°C và -10°C. Thời gian điều trị từ 30 đến 60 phút. Các đầu điều trị mới nhất, CoolAdvantage Plus và CoolAdvantage Petite, báo cáo nhiệt độ điều trị là -11°C trong 45 và 35 phút tương ứng. 38 Chăm sóc và phục hồi sau thủ thuật: Sau khi điều trị hoàn tất và dụng cụ được tháo ra, mô sẽ cứng và lạnh khi chạm vào. Hiện tượng biến dạng \"hình que bơ\" do mô nổi lên và phù nề là điều bình thường và sẽ tự hết trong vòng 6 phút. 30 (Hình 7.6). Những thay đổi tức thì trên da sau điều trị bao gồm:"
+          },
+          {
+            "type": "paragraph",
+            "text": "ban đỏ, phù nề và xuất huyết dưới da. Massage từ hai đến năm phút sau điều trị có thể tăng cường giảm mỡ. 35Các tác giả nghiên cứu cho rằng massage có thể làm tăng tổn thương tái tưới máu đối với tế bào mỡ."
+          },
+          {
+            "type": "image",
+            "file": "img_061.jpg",
+            "width": 997,
+            "height": 673,
+            "figureCode": "Hình tr.173",
+            "caption": "HÌNH 7.6 A, Biến dạng “que bơ” của mô bị sưng tấy, phù nề ngay sau khi làm lạnh mỡ, tiếp theo là sự hồi phục sau 2 (B), 4 (C) và 6 (D) phút. (Được mượn với sự cho phép từ Dierickx CC, Mazer JM, Sand M, et al. An toàn, khả năng dung nạp và sự hài lòng của bệnh ",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau điều trị, hầu hết bệnh nhân đều bị phù nề, đỏ da và xuất huyết dưới da, các triệu chứng này sẽ tự khỏi trong vòng 1 đến 2 tuần. Trong số 60 bệnh nhân được điều trị trong nghiên cứu thí điểm ban đầu, chỉ có ba người bị sưng nhẹ 1 tuần sau điều trị. Một nửa số bệnh nhân báo cáo bị tê và 20% báo cáo bị ngứa ran vào thời điểm đó. Các triệu chứng này đã biến mất ở tất cả bệnh nhân vào lần khám theo dõi sau 12 tuần. Một nghiên cứu đã thực hiện phân tích mô học để kiểm tra thêm tác dụng phụ được báo cáo này. Sinh thiết trước và sau điều trị không cho thấy bất kỳ thay đổi nào về số lượng hoặc chất lượng đối với các dây thần 29 kinh ngoại biên. Các tác dụng phụ ít phổ biến hơn bao gồm ê buốt tạm thời, ngứa và đau nhức. Một bệnh nhân bị tăng sắc tố da tạm thời và tình trạng này đã khỏi sau 1 tháng. 39Đã có một báo cáo duy nhất về tổn thương dây thần kinh hàm dưới (MMN) sau khi điều trị vùng dưới cằm, dẫn đến nụ cười không đối xứng. 40Các triệu chứng đã hoàn toàn biến mất sau 8 tuần điều trị. Nhiều nghiên cứu đã xem xét tác động của điều trị lên mức lipid và transaminase. Không có tác động nào đến cholesterol, triglyceride hoặc các xét nghiệm chức năng gan. 31,33 Một tác dụng phụ hiếm gặp khác được mô tả là tăng sinh mô mỡ nghịch lý (PAH). Ban đầu Báo cáo ước tính tỷ lệ mắc bệnh là 0,0051%. 41Tuy nhiên, điều này có thể phản ánh việc báo cáo thiếu chính xác vì các tác giả khác đã ghi nhận tỷ lệ mắc bệnh cao hơn đáng kể (0,47%-0,78%). 41-46Mặc dù có đáp ứng ban đầu, những bệnh nhân này xuất hiện khối mỡ không đau ở vùng được điều trị sau 2 đến 3 tháng điều trị. Điều này đặt ra thách thức trong quản lý vì nó trở nên trầm trọng hơn khi tiếp tục điều trị bằng phương pháp đông lạnh mỡ và không giảm theo thời gian. Bệnh nhân thường cần hút mỡ chỉnh sửa nếu muốn cải thiện. Tỷ lệ mắc bệnh dường như cao hơn ở nam giới và người gốc Tây Ban Nha, và cơ chế bệnh sinh vẫn chưa được biết. Các giả thuyết bao gồm sự hoạt hóa các tế bào mỡ có sẵn bởi tế bào gốc hoặc sự tăng sinh phản hồi do thiếu oxy mô. Karcher và cộng sự khuyến cáo không nên điều trị vùng bụng dưới ở nam giới và khi điều trị vùng này ở phụ nữ, nên sử dụng hai đầu bôi nhỏ thay vì một đầu bôi lớn. 42Không có dữ liệu nào được công bố để hỗ trợ những khuyến cáo này. Cần có các nghiên cứu đa trung tâm quy mô lớn để xác định tỷ lệ mắc phải tác dụng phụ khó kiểm soát này và để phát triển các chiến lược nhằm giảm thiểu sự xuất hiện của nó. Rủi ro, Lợi ích và Hạn chế tiềm tàng: Phương pháp đông lạnh mỡ (Cryolipolysis) cung cấp một giải pháp an toàn và không xâm lấn để giảm mỡ mà không cần thời gian nghỉ dưỡng đáng kể. Tất cả các tác dụng phụ được báo cáo đều là tạm thời, ngoại trừ tăng áp phổi (PAH). Chưa có báo cáo nào về các biến cố bất lợi nghiêm trọng hoặc toàn thân kéo dài. Một vấn đề tiềm ẩn trong quá trình điều trị là sự nhiễu sóng từ thiết bị. Điều này xảy ra khi các cảm biến của cốc hút chân không phát hiện sự thay đổi nhiệt độ bất ngờ, khiến thiết bị ngừng chu kỳ điều trị. Các tác nhân gây nhiễu có thể bao gồm chuyển động của bệnh nhân, nhiễu điện hoặc ngưng tụ. 39 Nếu phiên điều trị dừng lại sớm và lực hút chân không bị vô hiệu hóa, cần phải sử dụng một bẫy gel dùng một lần mới để khởi động lại quá trình hút, làm tăng đáng kể chi phí vật tư tiêu hao. Để giảm thiểu khả năng nhiễu sóng, bệnh nhân nên giữ nguyên tư thế và không nói chuyện trong suốt chu kỳ điều trị. Dây đeo để cố định đầu hút chân không giúp tăng thêm độ ổn định. Cần đảm bảo sự thoải mái cho bệnh nhân trước khi bắt đầu điều trị. Nhìn chung, thiết bị này dễ vận hành và yêu cầu bác sĩ can thiệp tối thiểu trong quá trình điều trị. Khác với các phương pháp điều trị tiêm hoặc phẫu thuật khác, điều này mang lại cho người thực hiện nhiệm vụ y tế lợi thế là có thể làm các công việc khác đồng thời sử dụng liệu pháp này. Điều quan trọng cần lưu ý là vùng điều trị bị giới hạn bởi kích thước của đầu bôi và các phương pháp tiêm thay thế đôi khi có thể cho phép kiểm soát và tùy chỉnh tốt hơn cả liều lượng và vùng điều trị. Các thiết bị khác Tần số vô tuyến ( Radiofrequency) là dòng điện xoay chiều nhanh, truyền nhiệt đến mô dựa trên lượng dòng điện được áp dụng và điện trở của mục tiêu. Liệu pháp được thực hiện thông qua một hoặc nhiều điện cực được giữ cách da khoảng 1 cm. Việc làm nóng mô biểu bì và mô dưới da có thể dẫn đến sự biến tính collagen và hình thành collagen mới. Điều này có thể tạo ra hiệu ứng làm săn chắc, nhưng không trực tiếp gây mất mỡ. 47,48 Một thiết bị như vậy, Thermacool TC (Thermage, Hayward, CA) đã được cấp phép để điều trị không xâm lấn vùng mặt."
           }
         ]
       },
       {
         "id": "u4_s3",
         "code": "4.3",
-        "title": "An toàn Bảo vệ Mắt & Phòng ngừa Biến chứng Laser",
+        "title": "Thiết bị Laser & Ánh sáng trong Y học Thẩm mỹ (Phần 3)",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Kính bảo hộ theo bước sóng và chăm sóc sau chiếu"
+            "type": "paragraph",
+            "text": "49 và các nếp nhăn không liên quan đến khuôn mặt."
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân và nhân viên phòng laser bắt buộc phải đeo kính bảo vệ chuyên dụng đúng bước sóng (OD phù hợp), đồng thời làm mát da và chống nắng nghiêm ngặt sau thủ thuật để ngừa tăng sắc tố sau viêm."
+            "text": "Các thiết bị tần số vô tuyến cũng đã được sử dụng để điều trị vùng đùi và mông. Do hàm lượng nước trong mỡ thấp hơn so với các mô xung quanh, nó hoạt động như một chất cách điện. Khi năng lượng truyền qua mô mỡ, các vách ngăn xơ dẫn nhiều dòng điện hơn do trở kháng thấp hơn của chúng. 49 Việc siết chặt ở những vùng này có hiệu quả khác nhau. Siêu âm Phương pháp điều trị làm săn chắc da bằng siêu âm (Ulthera, Inc., Mesa, AZ) sử dụng siêu âm vi tiêu điểm với khả năng hiển thị hình ảnh. Công nghệ này xuyên sâu đến 5 mm để kích thích hình thành collagen mới trong lớp hạ bì và hệ thống cơ màng ngoài da. Giống như tần số vô tuyến, loại điều trị siêu âm này không gây mất mỡ. Tuy nhiên, các thiết bị siêu âm tập trung cường độ cao được sử dụng để điều trị mô mỡ không mong muốn ở vùng sườn và bụng. Các thiết bị này làm nóng chọn lọc lớp mỡ dưới da gây ra hoại tử đông máu. 51,52Một phương pháp thay thế là siêu âm tập trung không sinh nhiệt (UltraShape; Syneron Medical Ltd, Yokneam, Israel) sử dụng năng lượng cơ học để gây ra hiện tượng tạo bọt khí và phân giải tế bào mỡ. Điều này cho phép phá hủy chọn lọc hơn so với làm nóng mô, vốn tiềm ẩn nguy cơ làm tổn thương các cấu trúc lân cận bao gồm mạch máu, mạch bạch huyết, mô liên kết, dây thần kinh và cơ bắp. 53Dữ liệu lâm sàng cho phương pháp này còn hạn chế ở các vị trí không phải vùng đầu và cổ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tổng quan về Axit Deoxycholic:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tình trạng mỡ thừa vùng dưới cằm là một phàn nàn phổ biến ở những bệnh nhân thẩm mỹ. Một chiếc cổ trẻ trung và đẹp mắt có đường viền xương hàm rõ nét, góc cổ-cằm từ 105° đến 120°, và các mốc giải phẫu có thể nhìn thấy bao gồm bờ trước của cơ ức đòn chẩm, sụn giáp và hõm dưới xương móng. 54Sự tích tụ mỡ dưới cằm làm che khuất đường viền xương hàm và góp phần tạo nên vẻ ngoài thừa cân và già nua. Đây có thể là một vùng tích tụ mỡ cứng đầu, thường không đáp ứng với chế độ ăn kiêng và tập thể dục. Yếu tố di truyền dẫn đến tích tụ mô mỡ dưới cằm, cũng như quá trình lão hóa bình thường, có thể tạo ra sự không phù hợp giữa tình trạng mỡ thừa vùng dưới cằm và chỉ số khối cơ thể tổng thể. Giảm mỡ thừa có thể cải thiện đáng kể sự hài lòng của bệnh nhân về ngoại hình. 55Điều trị tình trạng mỡ thừa vùng dưới cằm bằng axit deoxycholic (DCA) nhắm vào mô mỡ dư thừa trong khoang trước cơ platysma. Nếu mỡ tích tụ dưới lớp cơ platysma, thường cần đến phương pháp phẫu thuật bao gồm hút mỡ có hoặc không kèm 55-57 theo phẫu thuật tạo hình cằm. DCA nội sinh là một loại axit mật quan trọng trong quá trình hòa tan, phân giải và hấp thụ chất béo trong chế độ ăn uống ở đường tiêu hóa. Phân tử ATX-101 (Kybella™ [Hoa Kỳ], Allergan, Inc.) là một dạng DCA tổng hợp dạng tiêm được FDA phê duyệt vào năm 2015 để điều trị tình trạng tích mỡ dưới cằm từ mức độ trung bình đến nặng. Việc điều trị ngoài chỉ định đã được mở rộng sang vùng cổ bên và má. Khi được tiêm vào mô mỡ dưới da, DCA tổng hợp gây ra sự phân giải tế bào mỡ bằng cách phá vỡ màng tế bào. Sau đó, các đại thực bào và nguyên bào sợi trong mô được kích hoạt để dọn sạch các mảnh vụn tế bào và kích thích quá trình xơ hóa 54 (Hình 7.7). Do sự phá hủy các tế bào mỡ sau khi điều trị, kết quả là Hiệu quả lâu dài. Trong các thử nghiệm lâm sàng giai đoạn III, việc giảm tình trạng đầy mỡ dưới cằm đã được chứng minh trên tất cả các chỉ số kết quả, bao gồm đánh giá của bệnh nhân, đo bằng thước kẹp và chụp cộng hưởng 58-62 từ."
+          },
+          {
+            "type": "image",
+            "file": "img_062.jpg",
+            "width": 997,
+            "height": 710,
+            "figureCode": "Hình tr.176",
+            "caption": "HÌNH 7.7 Cơ chế tác dụng của axit deoxycholic. (Được mượn với sự cho phép từ Dayan SH, Humphrey S,",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jones DH, et al. Tổng quan về ATX-101 (tiêm axit deoxycholic): một phương pháp không phẫu thuật để giảm mỡ dưới cằm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lựa chọn bệnh nhân và tư vấn trước phẫu thuật: Những bệnh nhân có tình trạng tích tụ mỡ trước cơ platysma ở mức độ vừa phải hoặc nặng hơn ở vùng dưới cằm là những ứng cử viên thích hợp cho phẫu thuật DCA. Điều này có thể được đánh giá bằng cách yêu cầu bệnh nhân co cơ platysma trong khi sờ nắn lớp mỡ trước cơ platysma ở vùng dưới cằm. Nên tránh tiêm DCA ở những bệnh nhân bị đầy đặn vùng dưới cằm do da chùng nhão chứ không phải do tích tụ mỡ. Những bệnh nhân có da chùng nhão đáng kể có thể phù hợp hơn với các thiết bị làm săn chắc không phẫu thuật hoặc can thiệp phẫu thuật. Bệnh nhân có tiền sử phẫu thuật vùng dưới cằm/cổ trước hoặc tiền sử liệt dây thần kinh mặt hoặc khó nuốt không phải là ứng cử viên tối ưu cho tiêm DCA. Các bác sĩ lâm sàng cũng nên tránh tiêm vào mô đang bị viêm hoặc cứng. Trước khi điều trị, bệnh nhân cần được kiểm tra xem có sự hiện diện của các dải cơ platysma nổi bật hay không. Những dải cơ này có thể trở nên rõ hơn sau khi giảm lượng mỡ trước cơ platysma và có thể được giải quyết 63 bằng thuốc điều chỉnh thần kinh hoặc can thiệp phẫu thuật (ví dụ: phẫu thuật tạo hình cơ platysma)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khi khám bệnh nhân để tiêm DCA, vùng dưới cằm được kiểm tra kỹ lưỡng để loại trừ các nguyên nhân khác gây đầy vùng dưới cằm như phì đại tuyến giáp, phì đại tuyến nước bọt hoặc hạch bạch huyết. Bệnh nhân được khám ở cả tư thế đứng và nằm ngửa để đánh giá đầy đủ tình trạng đầy vùng cổ. Trước khi điều trị, khả năng nuốt được đánh giá để loại trừ chứng khó nuốt, và sự đối xứng của nụ cười được ghi nhận. Sự bất đối xứng có thể cho thấy rối loạn 64 chức năng thần kinh vận động cằm (MMN). Những kỳ vọng hợp lý sẽ được thảo luận trước khi điều trị. Có thể cần từ một đến sáu lần điều trị để đạt được kết quả như mong muốn, và hầu hết bệnh nhân cần ít nhất hai lần điều trị. Số lượng buổi điều trị dựa trên mức độ tích mỡ dưới cằm trước khi bắt đầu điều trị. Tình trạng tích mỡ dưới cằm có thể được đánh giá định lượng bằng Thang đánh giá mỡ dưới cằm do bác sĩ báo cáo 61 (Hình 7.8). Hầu hết bệnh nhân sẽ thấy sự khác biệt rõ rệt sau hai đến bốn lần điều trị. 54"
+          },
+          {
+            "type": "image",
+            "file": "img_063.jpg",
+            "width": 997,
+            "height": 567,
+            "figureCode": "Hình tr.177",
+            "caption": "HÌNH 7.8 Thang đánh giá mỡ dưới cằm do bác sĩ lâm sàng báo cáo đã được xác thực. (Trích dẫn từ McDiarmid J, Ruiz JB, Lee D, et al. Kết quả từ phân tích tổng hợp của hai nghiên cứu giai đoạn 3 ngẫu nhiên, có đối chứng giả dược ở châu Âu về ATX-101 để giảm lượng",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Aesthet Plast Surg. 2014;38:849-860. Bản quyền © 2014 Tác giả(các tác giả). Bài báo này được xuất bản với quyền truy cập mở tại Springerlink.com.) Các buổi điều trị được cách nhau ít nhất 1 tháng, và theo kinh nghiệm của các tác giả, 6 tuần là khoảng thời gian tối ưu. Các tác dụng phụ thường gặp, được thảo luận chi tiết hơn bên dưới, sẽ được trao đổi với bệnh nhân. Điều trị DCA có thể tốn từ một đến hai nghìn đô la mỗi lần điều trị, và nếu cần nhiều lần điều trị, chi phí có thể quá cao đối với một số bệnh nhân. Kiến thức về giải phẫu học liên quan là rất cần thiết cho việc điều trị đúng cách. Dây thần kinh MMN dễ bị tổn thương sau khi tiêm DCA. Dây thần kinh này chi phối các cơ làm hạ môi dưới."
+          },
+          {
+            "type": "paragraph",
+            "text": "bao gồm cơ ức chế góc oris, cơ ức chế môi dưới, cơ orbicularis oris và cơ tâm thần. Dây thần kinh hàm dưới (MMN) thoát ra từ bên dưới cơ cắn tại hõm trước góc hàm, uốn cong nhẹ xuống dưới bờ xương hàm dưới trước khi đi lên để chi phối các cơ mặt dưới (Hình 7.9). Dây thần kinh đi qua xương hàm dưới cùng với động mạch và tĩnh mạch mặt tại hõm trước góc hàm, có thể sờ thấy ở bờ trước của cơ cắn khi siết chặt dọc theo giữa xương hàm dưới. Khi tuổi tác tăng lên, dây thần kinh hàm dưới có thể tụt xuống dưới bờ xương hàm dưới, khiến nó dễ bị tổn thương hơn. Cần tránh tiêm trực tiếp thuốc hoạt tính vào đường đi của dây thần kinh này. Tổn thương sẽ dẫn đến tình trạng tạm thời không thể hạ môi dưới ở bên 65 bị tổn thương và gây ra sự bất đối xứng khi cười."
+          },
+          {
+            "type": "image",
+            "file": "img_064.jpg",
+            "width": 997,
+            "height": 1132,
+            "figureCode": "Hình tr.179",
+            "caption": "HÌNH 7.9 Giải phẫu vùng cổ trước với các mốc giải phẫu quan trọng. Dây thần kinh hàm dưới được thể hiện bằng màu vàng. Động mạch và tĩnh mạch mặt được thể hiện bằng màu đỏ và xanh lam tương ứng.",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chuẩn bị và định vị (Được in lại với sự cho phép của Công ty Anatomical Charts.)"
+          },
+          {
+            "type": "image",
+            "file": "img_065.jpg",
+            "width": 997,
+            "height": 546,
+            "figureCode": "Hình tr.180",
+            "caption": "HÌNH 7.10 Ranh giới giải phẫu của mô mỡ trước cơ platysma, được đánh dấu trước khi tiêm axit deoxycholic. Các ranh giới bao gồm nếp gấp dưới cằm ở phía trên, phần kéo dài về phía đuôi của nếp gấp môi hàm ở hai bên và xương móng ở phía dưới. Không nên thực hiện",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "marginal mandibular nerve is greater in this region."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bệnh nhân được đặt ở tư thế thoải mái, nửa ngồi thẳng, đầu hơi ngả ra sau và tựa vào gối đỡ đầu. Da được làm sạch kỹ lưỡng bằng dung dịch sát trùng. Các ranh giới giải phẫu của lớp mỡ trước cơ platysma được đánh dấu bằng bút phẫu thuật (Hình 7.10): Ranh giới trên: bờ dưới xương hàm dưới và nếp gấp dưới cằm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Một đường kẻ cách bờ xương hàm dưới từ 1 đến 1,5 cm về phía dưới đánh dấu vùng cần tránh vì dây thần kinh hàm dưới (MMN) có thể chạy bên dưới xương hàm dưới khi nó đi qua chỗ lõm trước góc hàm. Ranh giới dưới: xương móng. Ranh giới bên: phần kéo dài xuống dưới của nếp gấp môi hàm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nồng độ tối ưu cho mỗi vùng điều trị là 2 mg/cm2 . Nồng độ cao hơn 4 mg/cm2 có nguy cơ gây ra các tác dụng phụ cao hơn mà không mang lại hiệu quả cao hơn. Kybella™ được cung cấp trong các lọ 10 mg/mL. Thuốc được tiêm từng lượng 0,2 mL cách nhau 1 cm, dẫn đến nồng độ 2 mg/cm2 . Một lưới hình xăm tạm thời được chồng lên vùng điều trị để định vị chính xác khoảng cách tiêm (Hình 7.11). Để tính toán thể tích DCA cần thiết tính bằng mililit, hãy chia số điểm trên lưới hình xăm nằm trong ranh giới điều trị đã vẽ cho năm. Ví dụ, nếu có 20 điểm tiêm, cần 4 mL DCA. Phương pháp tiêm được đề xuất là sử dụng ống tiêm 1 mL với kim 30 gauge dài nửa inch. 64Các biện pháp giảm đau được nêu chi tiết trong phần Phục hồi chức năng và Hồi phục."
+          },
+          {
+            "type": "image",
+            "file": "img_066.jpg",
+            "width": 997,
+            "height": 369,
+            "figureCode": "Hình tr.181",
+            "caption": "HÌNH 7.11 Các vạch lưới hình xăm tạm thời trong khu vực điều trị để tiêm axit deoxycholic được",
+            "chapter": "4",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật tiêm hiển thị trước, trong và ngay sau khi tiêm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chuẩn bị bệnh nhân như trên với các dấu hiệu giải phẫu và lưới hình xăm tạm thời được cung cấp để xác định khoảng cách tiêm (Hình 7.11). Bắt đầu từ điểm ngoài cùng trên hàng dưới cùng. Kẹp lớp mỡ trước cơ platysma giữa hai ngón tay, đưa kim vuông góc với da vào lớp mỡ dưới da ở giữa. Tránh kẹp da hoặc tiêm quá nông, vì có thể dẫn đến hoại tử da. Tiêm 0,2 mL dung dịch đầu tiên vào vị trí tiêm đầu tiên. Tiếp tục tiêm từng lượng 0,2 mL vào mỗi điểm tiêm, di chuyển theo chiều ngang dọc theo hàng dưới cùng. Sau khi hoàn thành hàng dưới cùng, hãy di chuyển lên từng hàng một cho đến khi hoàn tất mọi điểm tiêm. Việc tiêm nên kết thúc ở mép ngoài của hàng trên cùng. Thể tích tiêm tối đa được khuyến nghị là 10 mL mỗi lần điều trị. 54,66 Lặp lại các buổi điều trị với khoảng thời gian tối thiểu 28 ngày."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tình trạng viêm mô bệnh học đã được 54 giải quyết vào thời điểm này. Nhìn thấy Video 7.1."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chăm sóc và phục hồi sau thủ thuật Các phản ứng thường gặp sau khi tiêm DCA bao gồm đau, sưng, bầm tím, đỏ da, tê và chai cứng. 59,60 Các phản ứng bất lợi xảy ra ở 2% hoặc nhiều hơn số bệnh nhân được tiêm DCA và với tỷ lệ mắc cao hơn so với giả dược được thể hiện trong Bảng 7.7. 67 Tình trạng phù nhẹ và chai cứng có thể kéo dài đến 4 tuần. Bệnh nhân nên liên hệ với phòng khám nếu gặp phải tình trạng cười không đối xứng hoặc khó nuốt. Bảng 7.7 Phản ứng bất lợi trong các thử nghiệm gộp 1 và 2 67,a ® Phản ứng bất lợi Kybella (N = 513) n(%) Giả dược (N = 506) N(%) Phản ứng tại chỗ tiêm 492 (96%) 411 (81%) Phù nề/sưng tấy 448 (87) 218 (43) Tụ máu/vết bầm tím 368 (72) 353 (70) Nỗi đau 356 (70) 160 (32) Tê bì 341 (66) 29 (6) Ban đỏ 136 (27) 91 (18) Sự cứng lại 120 (23) 13 (3) Dị cảm 70 (14) 20 (4) Nốt sần 68 (13) 14 (3) Ngứa 64 (12) 30 (6) Độ săn chắc của da 24 (5) 6 (1) Độ ấm của địa điểm 22 (4) 8 (2) b Tổn thương thần kinh 20 (4) 1 (<1) Đau đầu 41 (8) 20 (4) Đau vùng hầu họng 15 (3) 7 (1) Tăng huyết áp 13 (3) 7 (1) Buồn nôn 12 (2) 3 (1) Khó nuốt 10 (2) 1 (<1) ® aCác phản ứng bất lợi xảy ra ở ≥2% bệnh nhân dùng Kybella -ở những người được điều trị và với tỷ lệ mắc bệnh cao hơn so với nhóm dùng giả dược."
+          },
+          {
+            "type": "paragraph",
+            "text": "Liệt dây thần kinh hàm dưới khu trú."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cơn đau có thể từ nhẹ đến nặng. Các biện pháp giảm đau bao gồm chườm lạnh. băng gạc, thuốc gây tê tại chỗ và tiêm, thuốc giảm đau đường uống, thuốc kháng histamine đường uống, và việc sử dụng dây đeo cằm sau điều trị. Trong một nghiên cứu trên 83 bệnh nhân, việc sử dụng cả thuốc bôi tại chỗ đã cho thấy hiệu quả. và thuốc gây tê dạng tiêm làm giảm cơn đau tối đa 17% so với chườm lạnh. một mình. Việc bổ sung ibuprofen đường uống và loratadine đường uống trước khi điều trị, ngoài ra còn... Thuốc gây tê tại chỗ và tiêm, giúp giảm thêm 40% mức độ đau tối đa. 64Biện pháp giảm 66 Các triệu chứng đau được trình bày chi tiết trong Bảng 7.8. Bảng 7.8 66 Các biện pháp giảm đau sau điều trị bằng thuốc tiêm axit deoxycholic Sự đối đãi Bình luận Chườm lạnh Áp dụng phương pháp tiền xử lý và hậu xử lý trong 10-15 phút. Thuốc gây tê tại chỗ Bôi kem lidocaine 4% dưới lớp băng kín 45 phút trước đó. Thuốc gây tê dạng tiêm"
           }
         ]
       }
@@ -328,68 +1901,507 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "5",
-    "order": 5,
     "label": "Chương 5",
-    "shortLabel": "Ch.5",
     "title": "Lột da Hóa chất: Nông, Trung bình, Sâu & Tạo hình Dái tai",
-    "meta": "Ch.5 · Phác đồ Monheit/Brody, TCA 35% kết hợp CO2 rắn và kỹ thuật đóng khe hở dái tai bằng TCA 90%",
     "sections": [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Phân tầng Lột da Hóa chất & Phác đồ Phối hợp Trung bình",
+        "title": "Lột da Hóa chất: Nông, Trung bình, Sâu & Tạo hình Dái tai",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Lột da Brody (CO2 rắn + TCA 35%) và lột da Monheit (Jessner + TCA 35%)"
+            "type": "paragraph",
+            "text": "Thuốc kháng histamine đường uống thuốc giảm đau đường uống Oral analgesic Bôi dung dịch lidocaine 1% có pha epinephrine (1:100.000) vào vùng cần điều trị 15-30 phút trước khi bôi thuốc. Tiêm trực tiếp vào mô mỡ dưới da hoặc tiêm thấm bằng kim cannula."
           },
           {
             "type": "paragraph",
-            "text": "Để đạt độ sâu trung bình đồng đều hơn mà không cần dùng TCA nồng độ quá cao gây nguy cơ sẹo, các phác đồ kinh điển phối hợp chất làm tiêu sừng nhẹ trước (như dung dịch Jessner hoặc CO2 rắn) rồi mới quét TCA 35%."
+            "text": "Loratadine 10 mg uống mỗi ngày một lần trong 7 ngày trước và sau điều trị."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ibuprofen 600 mg, uống 1 giờ trước khi điều trị, tiếp tục 3 lần mỗi ngày trong 3 ngày sau điều trị. Uống acetaminophen 650 mg, 1 giờ trước khi điều trị."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dây đeo cằm Được thoa sau 15 phút điều trị và đeo trong ít nhất 24 giờ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tình trạng bầm tím xảy ra ở phần lớn bệnh nhân. Các thuốc uống làm tăng nguy cơ chảy máu nên được ngừng sử dụng từ 7 đến 10 ngày trước khi tiêm. 68Chúng tôi không khuyến cáo ngừng sử dụng thuốc làm loãng máu cần thiết về mặt y tế đối với những bệnh nhân đã từng bị các biến cố tim mạch hoặc đông máu. Tác dụng co mạch của thuốc gây tê tiêm có chứa epinephrine có thể làm giảm nguy cơ hình thành ban xuất huyết đáng kể. Tình trạng bầm tím khó chịu có thể được xử lý trong giai đoạn sau điều trị bằng laser xung nhuộm. Kết quả lâm sàng Tính an toàn và hiệu quả của ATX-101 đã được nghiên cứu trong hơn 15 thử nghiệm lâm sàng, bao gồm bốn nghiên cứu Giai đoạn III ngẫu nhiên, mù đôi, có đối chứng giả dược ở Châu Âu, Hoa Kỳ và Canada. 58-62,69-71Bệnh nhân trong các nghiên cứu giai đoạn III cần phải có “tình trạng đầy đặn từ vừa đến nặng” (Hình 7.2) để được xem xét đưa vào nghiên cứu. Nhìn chung, 52% số bệnh nhân đạt được sự cải thiện từ 1 cấp độ trở lên về tình trạng đầy đặn vùng dưới cằm sau lần điều trị thứ hai bằng DCA. Sau lần điều trị thứ tư, con số này tăng lên 72% số bệnh nhân. Trong hai thử nghiệm giai đoạn III, REFINE-1 và 2, MRI cho thấy sự giảm đáng kể lượng mỡ dưới cằm (46,3% và 40,2%; P < 0,001 cho cả hai). 59,60Điều này tương ứng với sự giảm độ dày mỡ dưới cằm so với mức ban đầu trung bình là 21,9 và 17,8 mm (P < 0,001). Bảng 7.9 trình bày tổng quan về các thử nghiệm lâm sàng giai đoạn III . Hình minh họa thể hiện các kết quả tiêu biểu. 7.12. Bảng 7.9 Tổng quan về thử nghiệm lâm sàng giai đoạn III đối với ATX-101 57 Số lượng tác giả Học Chủ đề 119 Nồng độ của ATX-101, mg/cm2 Tỷ lệ bệnh nhân có mức độ cải thiện từ một điểm trở lên trên thang điểm 5 là 59,2%. P 1 <.001 121 2 65,3 <.001 121 1 58,2 <.001 Châu Âu Giai đoạn III Rzany et al."
+          },
+          {
+            "type": "paragraph",
+            "text": "62 122 2 68,3 <.001 Giai đoạn Hoa Kỳ/Canada 256 2 III (REFINE-1) Châu Âu giai đoạn III Ascher et al. 58 Jones và 60 al. Giai đoạn Hoa Kỳ/Canada III (REFINE-2) Humphrey 59 và cộng sự 256 2 70.0 <.001 258 2 66.5 <.001"
           },
           {
             "type": "image",
-            "file": "img_019.jpg",
-            "figureCode": "Hình 5.1",
-            "caption": "Kết quả sau 1 tháng thực hiện lột da độ sâu trung bình bằng CO2 rắn kết hợp TCA 35%.",
-            "source": ""
+            "file": "img_067.jpg",
+            "width": 997,
+            "height": 741,
+            "figureCode": "Hình tr.184",
+            "caption": "HÌNH 7.12 Kết quả điều trị từ các thử nghiệm lâm sàng ngẫu nhiên giai đoạn III. (Được điều chỉnh từ",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Được phép.) Các nghiên cứu giai đoạn IIIb đối với ATX-101 đang được tiến hành, trong đó những bệnh nhân đáp ứng một phần và hoàn toàn sau 12 tuần điều trị đang được theo dõi để đánh giá đáp ứng bền vững. Phần lớn bệnh nhân cho thấy duy trì đáp ứng một phần (87,5%-95,4%) hoặc hoàn toàn (87,4%-90,4%) ở các khoảng thời gian theo dõi một và hai năm. 72Xét đến kết quả DCA dẫn đến chết tế bào mỡ, có thể dự đoán rằng việc giảm mỡ sau điều trị sẽ được duy trì. Rủi ro, Lợi ích và Hạn chế tiềm tàng Tác dụng phụ phổ biến nhất của DCA là đau sau điều trị, có thể từ mức độ trung bình đến nặng. Tình trạng này thường chỉ kéo dài một ngày hoặc ít hơn và có thể được giảm thiểu bằng các biện pháp được nêu trong Bảng 7.8. 64,68 Liệt MMN là một yếu tố nguy cơ đã biết khi tiêm DCA và xảy ra ở 4% (11/258) bệnh nhân được điều trị bằng ATX-101 trong các thử nghiệm giai đoạn III REFINE. 59,60 Tất cả các trường hợp đều được mô tả là nhẹ đến trung bình về mức độ nghiêm trọng. Thời gian hồi phục rất khác nhau, từ 7 đến 60 ngày. Một trường hợp liệt MMN nghiêm trọng đã xảy ra và được giải quyết sau 85 ngày điều trị. Một bệnh nhân bị loét da, có thể do tiêm vào lớp biểu bì chứ không phải lớp dưới da giữa, và 2% (6/258) bị khó nuốt tạm thời do sưng sau tiêm."
+          },
+          {
+            "type": "paragraph",
+            "text": "nỗi đau."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mặc dù đã giảm mỡ vùng cằm, tình trạng da chùng nhão tăng lên không thường xuyên được ghi nhận. Nghịch lý thay, hầu hết bệnh nhân (93%) trong thử nghiệm REFINE-1 báo cáo không có sự thay đổi hoặc cải thiện về tình trạng da chùng nhão vùng cằm, có thể là do xơ hóa và hình thành collagen mới. Một tác dụng phụ tiềm ẩn ở nam giới là rụng tóc ở vùng điều trị. Trong một nghiên cứu, điều này đã được chứng minh. 39 Hiện tượng này xảy ra ở 8 trong số 39 nam giới và đã khỏi hoàn toàn ở tất cả bệnh nhân vào thời điểm khám theo dõi sau 6 tuần. Không có tác dụng phụ toàn thân nào được báo cáo sau khi tiêm DCA dưới da, mặc dù nồng độ DCA nội sinh trong huyết tương tăng tạm thời từ 12 đến 24 giờ sau khi tiêm. Trong hai thử nghiệm lâm sàng giai đoạn I, không có sự khác biệt đáng kể nào về nhịp tim, nồng độ lipid trong huyết tương, cytokine gây viêm, men gan hoặc nồng độ creatinine. 69,70 Một nghiên cứu giai đoạn 1 riêng biệt đã chứng minh không có thay đổi nào về khoảng QT hoặc các thông số điện tâm đồ khác sau khi tiêm ATX-101 dưới da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tóm tắt Việc bổ sung các kỹ thuật không xâm lấn vào kho vũ khí điều trị giảm mỡ đã làm tăng đáng kể số lượng các thủ thuật loại này được thực hiện bởi các nhà cung cấp dịch vụ y tế. Khi công nghệ tiếp tục được cải thiện, chúng sẽ ngày càng trở nên phổ biến hơn. So với hút mỡ và tiêm DCA, phương pháp đông lạnh mỡ có thời gian phục hồi ngắn hơn và ít tác dụng phụ hơn, nhưng yêu cầu người thực hiện phải mua và bảo trì thiết bị. Do đó, nếu kích thước vùng điều trị phù hợp với dụng cụ hút chân không, đông lạnh mỡ là một điểm khởi đầu tốt. Tuy nhiên, đối với các vùng tích tụ mỡ lớn hơn, hút mỡ vẫn là phương pháp được ưu tiên, vì đông lạnh mỡ trên nhiều vùng hoặc vùng lớn có thể rất tốn thời gian và tốn kém. Sử dụng kỹ thuật gây tê cục bộ, thủ thuật này có thể được thực hiện an toàn tại phòng khám ngoại trú, mà không cần gây mê toàn thân. Đối với các vùng mỡ dưới cằm nhỏ hoặc tăng sinh mô mỡ không đối xứng, tiêm DCA cung cấp một phương pháp điều trị nhắm mục tiêu và phù hợp hơn. Nó cũng có thể được sử dụng để loại bỏ các vùng mỡ không đối xứng nhỏ hoặc tích tụ mỡ dai dẳng sau khi hút mỡ dưới cằm hoặc đông lạnh mỡ. Tất cả các lựa chọn khả thi cần được xem xét kỹ lưỡng với bệnh nhân để họ có thể đưa ra quyết định sáng suốt dựa trên khả năng chấp nhận rủi ro và mục tiêu điều trị."
+          },
+          {
+            "type": "paragraph",
+            "text": "Video 7.1. Chuẩn bị bệnh nhân, định vị tư thế và kỹ thuật tiêm axit deoxycholic."
+          },
+          {
+            "type": "subheading",
+            "text": "CHƯƠNG 8"
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều trị mạch máu vùng hạ lưu Chi Những điểm nổi bật của chương Dillon Clarey, MD, và Ashley Wysong, MD, MS Bệnh suy tĩnh mạch mạn tính do trào ngược van tĩnh mạch là một vấn đề phổ biến và ngày càng gia tăng. Có nhiều yếu tố nguy cơ, bao gồm tuổi tác ngày càng tăng, tiền sử gia đình, sinh nhiều con và chỉ số khối cơ thể. Căn bệnh này có tác động đáng kể đến chất lượng cuộc sống của người bệnh, đồng thời làm gia tăng gánh nặng kinh tế cho xã hội. Việc thu thập đầy đủ thông tin bệnh sử (đau nhức/mệt mỏi, đau, sưng tấy, phù nề) và khám thực thể (giãn tĩnh mạch, tĩnh mạch mạng lưới, giãn mao mạch, phù nề) là rất quan trọng trước khi lựa chọn phương pháp điều trị. Liệu pháp xơ hóa là phương pháp điều trị chính cho chứng giãn mao mạch không triệu chứng. Phương pháp triệt mạch nội tĩnh mạch đã thay thế phần lớn phương pháp thắt tĩnh mạch cao và bóc tách tĩnh mạch trong điều trị giãn tĩnh mạch hiển. Phẫu thuật cắt bỏ tĩnh mạch ngoại trú (cắt bỏ tĩnh mạch nhỏ) đã được thay thế rộng rãi bằng các kỹ thuật xâm lấn tối thiểu, nhưng vẫn được sử dụng ở một số bệnh nhân nhất định và trên các vùng nằm trên các chỗ xương nhô ra."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nhìn chung, bệnh suy tĩnh mạch mãn tính (CVD) đề cập đến tình trạng máu không thể lưu thông trở lại tim từ các chi dưới. 1,2 Trong một tĩnh mạch hoạt động bình thường, máu được đẩy từ chân lên tim nhờ sự co cơ bắp chân (bơm cơ) và được ngăn không cho trào ngược bởi các van tĩnh mạch hai lá. 3Sự kết hợp này cho phép dòng chảy một chiều. 4Dòng chảy tĩnh mạch bị ảnh hưởng bởi cả các yếu tố nội tại (sự co thắt tĩnh mạch, dòng chảy động mạch, áp lực lồng ngực/bụng, tính toàn vẹn của van, sự đàn hồi của thành tĩnh mạch) và các yếu tố bên ngoài (trọng lực, áp suất khí quyển, lực ly tâm, sự nén). 4 Tình trạng tĩnh mạch không thể dẫn máu trở lại thường xảy ra do rối loạn chức năng tĩnh mạch. 5 van. 5Điều này thường là thứ phát do suy van nguyên phát. Kết quả thứ phát do chấn Sự thiếu năng lực cũng có thể thương, huyết khối tĩnh mạch sâu (DVT), thiếu bơm cơ hoặc dị tật bẩm sinh (May-Thurner, Ehlers-Danlos, Von Hippel- Lindau). 5Các yếu tố nguy cơ đối với bệnh tim mạch bao gồm tuổi tác ngày càng tăng (khối lượng cơ bắp chân giảm dẫn đến giảm co cơ, thành tĩnh mạch yếu đi, thoái hóa viêm tiến triển của van), 1 gia đình tiền sử bệnh (nguy cơ cao tới 90% nếu cả bố và mẹ đều bị ảnh hưởng), 6và sinh nhiều con (do tác động của hormone gây giãn cơ trơn và tăng áp lực ổ bụng trong thai kỳ). 6-10Máu trào ngược di chuyển từ hệ thống tĩnh mạch sâu qua hệ thống tĩnh mạch xuyên và cuối cùng vào hệ thống tĩnh 5 mạch nông. Ước tính gần 60% đến 70% dân số (nữ > nam) mắc một mức độ bệnh tim mạch nào đó, với tỷ lệ mắc chứng giãn tĩnh mạch khoảng 2% mỗi năm.<sup> 11</sup> Tỷ lệ mắc bệnh thường cao hơn ở những khu vực công nghiệp hóa hơn, chẳng hạn như các nước phương Tây. <sup>2</sup> Trên toàn thế giới, 12 bệnh tim mạch ở chi dưới gây thiệt hại hàng tỷ đô la mỗi năm. Ngoài tác động về mặt tài TRONG chính, tác động tâm lý của bệnh tim mạch đến chất lượng cuộc sống cũng rất đáng kể, đặc biệt là 12 trong trường hợp loét tĩnh mạch."
+          },
+          {
+            "type": "paragraph",
+            "text": "Giải phẫu chi dưới: Thành tĩnh mạch ở chi dưới mỏng hơn nhiều so với động mạch. Chúng bao gồm các lớp nội mạc, trung mạc và ngoại mạc. 13Mỗi lớp này đều đóng vai trò quan trọng trong chức năng của tĩnh mạch. Vai trò chính của lớp nội mạc là thực hiện chức năng chống đông máu; nó thực hiện điều này thông qua một số cơ chế (sản xuất prostaglandin I2, sản xuất chất hoạt hóa plasminogen loại mô [t-PA], và các cơ chế khác).3 Hoạt động chống đông máu này có thể bị rối loạn khi lớp nội mạc bị tổn thương, dẫn đến tăng khả năng hình thành huyết khối.3 Lớp giữa được cấu tạo bởi cơ trơn, collagen và elastin.3,14 Lớp ngoài cùng , chủ yếu bao gồm collagen, tạo thành lớp ngoài và có chức năng cung cấp cho tĩnh mạch một độ cứng nhất định cho phép cơ bắp chân bơm máu.3 Hệ thống tĩnh mạch chi dưới được chia thành ba khoang khác nhau: sâu, nông (tĩnh mạch hiển) và xuyên (Hình 8.1). 15,16"
+          },
+          {
+            "type": "image",
+            "file": "img_068.jpg",
+            "width": 997,
+            "height": 384,
+            "figureCode": "Hình tr.190",
+            "caption": "HÌNH 8.1 Sơ đồ mô tả ba khoang khác nhau cấu thành chi dưới.",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "lower extremity."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Trích dẫn từ Bergan J, Pascarella L. Chương 4: Giải phẫu, sinh lý và bệnh lý tĩnh mạch. Trong: Sách về tĩnh mạch. Elsevier; 2007:39-45. Bản quyền © 2007 Elsevier. Với) sự cho phép.) Khoang tĩnh mạch sâu permission.) Các tĩnh mạch của hệ tĩnh mạch sâu nằm bên dưới lớp màng cơ và chạy cùng với các động mạch liên quan (Hình 8.1). 3Do vị trí này, chúng có chức năng dẫn lưu các cơ ở chi dưới. 3Khoang tĩnh mạch sâu dựa vào sự co và giãn của cơ bắp chân để đẩy máu trở lại tim. 3Các van hai lá hoạt động của hệ tĩnh mạch sâu và hệ tĩnh mạch xuyên ngăn ngừa hiện tượng trào ngược. 3 Bắt đầu từ bàn chân, các tĩnh mạch ngón chân và tĩnh mạch đốt bàn chân dẫn lưu để tạo thành cung tĩnh mạch gan bàn chân sâu. 17Cung tĩnh mạch gan bàn chân sâu chạy về phía gần bàn chân để tạo thành các tĩnh mạch gan bàn chân trong và ngoài (Hình 8.2). 17Tại mắt cá chân, các tĩnh mạch gan bàn chân trong và ngoài dẫn lưu vào tĩnh mạch chày sau. Tĩnh mạch chày trước được hình thành từ tĩnh mạch mu bàn chân. 3Tĩnh mạch chày sau chịu trách nhiệm dẫn máu từ phần sau cẳng chân và phần giữa và lòng bàn chân, trong khi tĩnh mạch chày trước chịu trách nhiệm dẫn máu từ phần trước cẳng chân và mu bàn chân. 3Tĩnh mạch mác dẫn máu từ phần bên của bàn chân. 18Tĩnh mạch chày sau nhận máu dẫn lưu từ tĩnh mạch mác gần xương mác sau trong. 18Tĩnh mạch chày trước và tĩnh mạch chày sau hợp nhất ở phần dưới của khớp gối sau để tạo thành thân chày mác và tĩnh mạch khoeo. 3Tĩnh mạch khoeo đi lên qua hố khoeo và trở thành tĩnh mạch đùi khi đi vào khe cơ khép. 3Tĩnh mạch đùi hợp nhất với tĩnh mạch đùi sâu để tạo thành tĩnh mạch đùi chung. 3Chỗ nối tĩnh mạch hiển - tĩnh mạch đùi (SFJ), nằm cách 4 cm về phía dưới và bên ngoài củ mu, được hình thành từ sự dẫn lưu của tĩnh mạch hiển lớn (GSV) vào tĩnh mạch đùi chung. 18. Tĩnh mạch đùi chung trở thành tĩnh 18 mạch chậu ngoài tại dây chằng bẹn."
+          },
+          {
+            "type": "image",
+            "file": "img_069.jpg",
+            "width": 997,
+            "height": 821,
+            "figureCode": "Hình tr.191",
+            "caption": "Hình minh họa trang 191 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "image",
+            "file": "img_070.jpg",
+            "width": 997,
+            "height": 752,
+            "figureCode": "Hình tr.192",
+            "caption": "HÌNH 8.2 Hệ thống tĩnh mạch sâu chi dưới.",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Trích từ Mozes G, Gloviczhi P. Chương 2: Phôi học và giải phẫu tĩnh mạch. Trong: Sách về tĩnh mạch. Elsevier; 2007:15-25. Bản quyền © 2007 Elsevier. Được sự cho phép.) Khoang tĩnh mạch nông Vị trí của hệ thống tĩnh mạch nông nằm phía trên lớp cân sâu cho phép các tĩnh mạch này dẫn lưu tuần hoàn da. 19Bệnh tĩnh mạch mãn tính (CVD) phổ biến nhất ở các tĩnh mạch nông của chi dưới do khả năng nâng đỡ cơ kém hơn so với các tĩnh mạch sâu hơn. 3Các mạch máu chính của khoang này bao gồm các tĩnh mạch thân (ví dụ: tĩnh mạch hiển lớn (GSV) và tĩnh mạch hiển nhỏ) cũng như các nhánh phụ của hệ thống tĩnh mạch hiển (ví dụ: nhánh phụ trước và sau của GSV). 3,20Các tĩnh mạch lưới là một nhóm tĩnh mạch nằm giữa lớp hạ bì và lớp cân hiển, có chức năng dẫn lưu da và mô mềm (Hình 8.3). 3,20Hệ thống tĩnh mạch xuyên cho phép các tĩnh mạch lưới thông với cả hệ thống tĩnh mạch sâu và các nhánh phụ của tĩnh mạch hiển. 3,20"
+          },
+          {
+            "type": "image",
+            "file": "img_071.jpg",
+            "width": 997,
+            "height": 652,
+            "figureCode": "Hình tr.193",
+            "caption": "HÌNH 8.3 Sơ đồ mô tả hệ thống tĩnh mạch sâu, xuyên và nông.",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "systems."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tĩnh mạch hiển lớn (GSV) nằm trong khoang hiển, một khu vực trong khoang nông được giới hạn ở bề mặt và sâu bởi màng hiển và màng cơ tương ứng (Hình 8.1). 3,20Khoang hiển cũng chứa các dây thần kinh và động mạch liên quan đến tĩnh mạch hiển nhưng không chứa các tĩnh mạch lưới (nông hơn). 3,21GSV bắt nguồn từ cung tĩnh mạch mu bàn chân ở mặt trong mu bàn chân. 3,20-22Từ đó, tĩnh mạch đi lên phía trước mắt cá trong. 3Tại điểm giao nhau giữa phần giữa và phần xa bắp chân, tĩnh mạch bắt chéo và đi đến đầu gối phía sau trong. 3 Sau đó, nó tiếp tục đi lên phía trong đùi đến một điểm cách củ mu 3 đến 4 cm về phía dưới và bên. Tại đây, nó xuyên qua màng sâu để hợp lưu với tĩnh mạch đùi chung tại khớp tĩnh mạch hiển nhỏ (SFJ). 3Tại SFJ, có tĩnh mạch chậu ngoài nông (dẫn lưu vùng bẹn), tĩnh mạch thượng vị nông (dẫn lưu thành bụng) (Hình 8.4) và tĩnh mạch sinh dục ngoài (dẫn lưu vùng chậu)."
+          },
+          {
+            "type": "image",
+            "file": "img_072.jpg",
+            "width": 997,
+            "height": 385,
+            "figureCode": "Hình tr.193",
+            "caption": "Hình minh họa trang 193 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "image",
+            "file": "img_073.jpg",
+            "width": 971,
+            "height": 1200,
+            "figureCode": "Hình tr.194",
+            "caption": "HÌNH 8.4 Xác định vị trí laser ở xa tĩnh mạch thượng vị nông. (Trích từ Caggiati A, Bergan",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Được phép.) Khi tĩnh mạch hiển chạy dọc theo phần giữa và xa của đùi, nó có thể xuyên qua màng cân hiển để trở nên nông hơn. 22Sự thiếu hụt hỗ trợ màng cân đã được đề xuất như một lời giải thích khả dĩ cho sự xuất hiện thường xuyên hơn của chứng giãn tĩnh mạch ở những khu vực này. 3,20Tĩnh mạch hiển lớn (GSV) cũng đã được chứng minh là có sự phân đôi ở đùi (8%) và ở bắp chân (25%). 3,21Những Các mạch máu nhân đôi nằm trong khoang tĩnh mạch hiển và sau đó hợp nhất lại. 22Cần lưu ý rằng dây thần kinh hiển nằm ở phía trước tĩnh mạch hiển lớn (GSV) ở bắp chân và cần được theo dõi trong các trường hợp suy chức năng GSV lan đến bắp chân. 3 3,23 Tĩnh mạch hiển nhỏ xuất phát từ cung bàn chân mu (Hình 8.5). Nó đi lên phía sau bên của mắt cá ngoài và có điểm tận cùng thay đổi vào tĩnh mạch khoeo. 3Sáu mươi phần trăm tĩnh mạch hiển ngắn (SSV) hợp nhất với tĩnh mạch khoeo trong vòng 8 cm tính từ đầu gối, 20% hợp nhất với GSV và 20% hợp nhất với một tĩnh mạch sâu khác (tĩnh mạch đùi sâu, tĩnh mạch đùi, tĩnh mạch chậu trong). 3SSV cũng có thể tiếp tục đi lên trên như tĩnh mạch Giacomini và đổ vào GSV qua tĩnh mạch vòng đùi sau. 3,24Dây thần kinh sural, chịu trách nhiệm về cảm giác da ở mặt ngoài bàn chân và mặt sau bên cẳng chân, nằm ở phía ngoài tĩnh mạch hiển và gân Achilles trong khoang hiển. Nó xuyên qua màng cơ trước khi kết thúc. 3"
+          },
+          {
+            "type": "image",
+            "file": "img_074.jpg",
+            "width": 882,
+            "height": 1200,
+            "figureCode": "Hình tr.196",
+            "caption": "HÌNH 8.5 Hệ thống tĩnh mạch nông chi dưới.",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Trích từ Mozes G, Gloviczhi P. Chương 2: Phôi học và giải phẫu tĩnh mạch. Trong: Sách về tĩnh mạch. Elsevier; 2007:15-25. Bản quyền © 2007 Elsevier. Được sự cho phép.) Hệ thống tĩnh mạch xuyên Các tĩnh mạch của hệ thống tĩnh mạch xuyên (trung bình 64 tĩnh mạch từ mắt cá chân đến háng) chạy xuyên qua màng cơ và có chức năng kết nối các khoang tĩnh mạch nông và sâu (Hình 8.3). 3Điều này cho phép máu chảy một chiều từ nông vào sâu. 21Có bốn nhóm tĩnh mạch xuyên có ý nghĩa lâm sàng dựa trên vị trí: bàn chân, bắp chân trong và ngoài, và đùi. 3Những tĩnh mạch này ngăn chặn dòng chảy ngược bằng cách đóng van của chúng trong quá trình bơm cơ bắp chân, thời điểm áp lực tĩnh mạch sâu tăng cao. 3Ngược lại, các van mở ra khi cơ bắp chân giãn ra để cho phép máu chảy từ nông vào sâu theo gradient áp lực. 3Hệ thống tĩnh mạch xuyên duy nhất không hướng máu từ nông vào sâu là hệ thống ở bàn chân. 3 Chẩn đoán và điều trị bệnh suy tĩnh mạch mạn tính: Cần thu thập đầy đủ thông tin bệnh sử khi khám ban đầu. <sup>1</sup> Điều này bao gồm mô tả và thời gian xuất hiện các triệu chứng, các yếu tố gây ra và làm giảm nhẹ, số lần mang thai, các triệu chứng vùng chậu (nặng hơn khi hành kinh, quan hệ tình dục, đứng), tiền sử huyết khối tĩnh mạch (VTE), tiền sử gia đình mắc chứng giãn tĩnh mạch, loét, VTE, rối loạn đông máu, <sup>25</sup> bệnh mạch máu ngoại biên, <sup>26</sup> bệnh động mạch vành, <sup>26</sup> và các phương pháp điều trị trước đó. <sup>1</sup> Bệnh suy tĩnh mạch mạn tính có nhiều biểu hiện khác nhau. <sup>27,28</sup> Triệu chứng thường gặp nhất là đau nhức/mỏi chân, mặc dù cũng có thể cảm thấy đau (nhói, nóng rát, kéo, căng), sưng (triệu chứng đặc hiệu nhất), đau khi ấn vào tĩnh mạch và hội chứng chân không yên.<sup> 3</sup> Các triệu chứng nặng hơn khi ngồi hoặc đứng lâu và cải thiện khi tập thể dục, nâng cao chân, dùng thuốc chống viêm không steroid 29,30 (NSAID) và liệu pháp ép. Sau khi hỏi bệnh sử kỹ lưỡng, cần tiến hành khám thực thể tập trung. 1Khi khám, điều bắt buộc là phải kiểm tra mạch đập động mạch. 31Cần xác nhận lưu lượng máu động mạch đầy đủ trước khi sử dụng bất kỳ liệu pháp ép nào. 31Các phát hiện khi khám bao gồm giãn tĩnh mạch (3-8 mm, Hình 8.6A), tĩnh mạch lưới (2-4 mm, màu xanh lam, Hình 8.6B), giãn mao mạch (0.2-1 mm, màu đỏ, “tĩnh mạch mạng nhện,” Hình 8.6C), phù nề, loét (Hình 8.7) và thay đổi màu da (Hình 8.8). 1Việc ghi nhận vị trí cụ thể của các tĩnh mạch giãn và/hoặc vết loét có thể hữu ích trong việc xác định kiểu suy giảm chức năng tiềm ẩn (Bảng 8.1). Điều quan trọng cần lưu ý là giãn tĩnh mạch ở bụng, trên xương mu, âm hộ, đùi trong hoặc mông là dấu hiệu đáng lo ngại về khả năng tắc nghẽn/huyết khối động mạch chậu đùi và có thể cần phải tiến hành thêm các xét nghiệm và chẩn đoán hình ảnh. 37Sự giãn nở của các tĩnh mạch vùng chậu (Hình 8.9) và tĩnh mạch trong ổ bụng ở những khu vực này có thể gây đau ở vùng lưng dưới, vùng chậu, âm hộ và vùng đùi trên. Hội chứng này, được gọi là hội chứng sung huyết vùng chậu, được đặc trưng bởi chứng đau vùng chậu mãn tính kéo dài hơn 6 tháng. 36Tiền sử đa thai và tiền sử gia đình mắc chứng giãn 32 tĩnh mạch chi dưới là những yếu tố thường gặp."
+          },
+          {
+            "type": "image",
+            "file": "img_075.jpg",
+            "width": 942,
+            "height": 1200,
+            "figureCode": "Hình tr.198",
+            "caption": "HÌNH 8.6 (A) Giãn tĩnh mạch, (B) tĩnh mạch dạng lưới, và (C) giãn mao mạch.",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "image",
+            "file": "img_076.jpg",
+            "width": 997,
+            "height": 1168,
+            "figureCode": "Hình tr.199",
+            "caption": "HÌNH 8.7 Thay đổi da kèm loét ở các u nang biểu bì ở vùng phân bố của tĩnh mạch hiển lớn.",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "saphenous vein."
+          },
+          {
+            "type": "image",
+            "file": "img_077.jpg",
+            "width": 865,
+            "height": 1200,
+            "figureCode": "Hình tr.200",
+            "caption": "HÌNH 8.8 Các thay đổi trên da biểu hiện viêm da ứ huyết cấp tính và mãn tính. (Ảnh do Tiến sĩ Ryan",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "M Trowbridge, MD cung cấp.) Bảng 8.1 Các biểu hiện lâm sàng giúp xác định tĩnh mạch bị suy yếu tiềm ẩn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vị trí trên da Tĩnh mạch bị ảnh hưởng Tĩnh mạch hiển lớn (GSV) Vùng đùi trong/bắp chân Mắt cá chân trong GSV Mắt cá chân bên Tĩnh mạch hiển ngắn (SSV) bắp chân sau SSV Đùi trong/gần Vùng chậu (tầng sinh môn, âm hộ) Môi âm hộ dây thần kinh sinh dục ngoài, dây thần kinh chậu Iliofemoral Bụng/trên xương mu"
+          },
+          {
+            "type": "image",
+            "file": "img_078.jpg",
+            "width": 997,
+            "height": 1171,
+            "figureCode": "Hình tr.201",
+            "caption": "Hình minh họa trang 201 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "image",
+            "file": "img_079.jpg",
+            "width": 997,
+            "height": 442,
+            "figureCode": "Hình tr.202",
+            "caption": "HÌNH 8.9 Dòng chảy ngược trong các tĩnh mạch buồng trứng dẫn đến sự giãn nở của các tĩnh mạch vùng chậu sâu",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(tương đương với chứng giãn tĩnh mạch tinh hoàn ở nữ giới) gây ra hội chứng sung huyết vùng chậu. 32 Sau khi hoàn thành việc hỏi bệnh sử và khám thực thể, thuật toán trong Hình 8.10 có thể được sử dụng để hỗ trợ các quyết định chẩn đoán. Bất kỳ bệnh nhân nào có triệu chứng đều nên được siêu âm Doppler mạch máu hai bên bởi kỹ thuật viên mạch máu được chứng nhận. Siêu âm thang xám được sử dụng để xác định kích thước và cấu trúc giải phẫu tĩnh mạch (lập bản đồ, dị tật bẩm sinh, loại trừ tắc nghẽn). Siêu âm Doppler màu được sử dụng để xác định hướng dòng chảy và sự thay đổi tần số, và dòng chảy màu khi nén giúp loại trừ huyết khối tĩnh mạch sâu (DVT) hoặc các tắc nghẽn khác. Siêu âm Doppler sóng xung có thể xác định trào ngược bất thường: >0,5 giây trong hệ thống nông, 33>1 giây trong hệ thống sâu, 33và >0,35 giây trong các tĩnh mạch xuyên. 34Các phương thức chẩn đoán hình ảnh khác bao gồm chụp tĩnh mạch thông thường, chụp cắt lớp vi tính và chụp tĩnh mạch/động mạch cộng hưởng từ (MRV/MRA). Tuy nhiên, nếu bệnh nhân không có triệu chứng và phát hiện những dấu hiệu đáng lo ngại khi khám (sưng chi dưới, giãn tĩnh mạch lan rộng, thay đổi da), thì cần thực hiện lập bản đồ tĩnh mạch toàn diện và siêu âm Doppler mạch máu. Nếu không có triệu chứng và dấu hiệu nào xuất hiện, phương pháp xơ hóa tĩnh mạch có thể được sử dụng để điều trị các tĩnh mạch dạng lưới và giãn mao mạch."
+          },
+          {
+            "type": "image",
+            "file": "img_080.jpg",
+            "width": 997,
+            "height": 489,
+            "figureCode": "Hình tr.203",
+            "caption": "HÌNH 8.10 Thuật toán quản lý bệnh lý tĩnh mạch mãn tính.",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phân loại Lâm sàng-Nguyên nhân-Giải phẫu-Sinh lý bệnh (CEAP) (Bảng 8.2) là một hệ thống chuẩn hóa việc phân tích CVD và các phương án quản lý. 35 Nó không được sử dụng như một thước đo mức độ nghiêm trọng lâm sàng của bệnh tĩnh mạch hoặc như một thước đo đáp ứng với liệu pháp. 35Các dấu hiệu lâm sàng (C) của CEAP được sử dụng để phân loại các dấu hiệu có thể quan sát được của CVD. Những người mắc bệnh C0-C3 hoặc C4 thường không có triệu chứng. 35 Bảng 8.2 Nguyên nhân lâm sàng - Giải phẫu - Sinh lý bệnh (CEAP) Dấu hiệu lâm sàng (C) Nguyên nhân (E) Giải phẫu học (A) Sinh lý bệnh (P) C0 Không có dấu hiệu của bệnh lý tĩnh mạch Ec Congenital Hệ thống tĩnh mạch nông C1 Chỉ có các tĩnh mạch mạng nhện dạng giãn/lưới C1 Ep Primary Ap Tĩnh mạch xuyên Po Tắc nghẽn tĩnh mạch Hệ thống tĩnh mạch sâu Pr,o Trào ngược tĩnh mạch và tắc nghẽn C3 Phù nề do nguyên nhân tĩnh mạch Nguyên nhân chưa được xác định Sắc tố hemosiderin C4a hoặc bệnh chàm C4b Bệnh xơ cứng da mỡ C5 Vết loét tĩnh mạch đã lành C6 Loét tĩnh mạch hoạt động Điều trị bệnh lý tĩnh mạch mãn tính Quản lý y tế Cũng như nhiều bệnh khác, việc điều trị bệnh tim mạch ban đầu thường mang tính bảo thủ, bắt đầu bằng việc sử dụng vớ nén bên ngoài, nâng cao chân và liệu pháp tập thể dục, đôi khi được gọi là..."
+          },
+          {
+            "type": "paragraph",
+            "text": "C2 Chỉ giãn tĩnh mạch đơn giản Trường trung học Es Pr Trào ngược tĩnh mạch Một giải phẫu học không được chỉ định Pn Reflux không được chỉ định “EEE.” 1 Ngoài ra, bệnh nhân béo phì hoặc thừa cân cũng được khuyến khích tập trung vào các chiến lược giảm cân. Tất cả những nỗ lực này nhằm giảm sự ứ đọng máu ở chân, giúp giảm nhẹ các triệu chứng của bệnh lý tĩnh mạch trung tâm (CVD). 1Có thể sử dụng thêm các loại thuốc toàn thân, bao gồm NSAID rutoside (giảm đau nhức/sưng tấy), (giảm bớt đau/viêm), 36chiết xuất hạt dẻ ngựa (tăng trương lực tĩnh mạch, giảm lọc, thay đổi prostaglandin/histamine), 37và pentoxifylline (cải thiện lưu lượng máu). 38Đối với các triệu chứng liên quan đến viêm da ứ đọng, có thể bổ sung điều trị tại chỗ (chất làm mềm da, corticosteroid). 39 Bất chấp những nỗ lực này, việc điều trị nội khoa bảo tồn khó có thể chữa khỏi chứng rối loạn chức năng van tim và suy tĩnh mạch tiềm ẩn trong tĩnh mạch thân lớn. Nhờ những tiến bộ công nghệ, việc điều trị dứt điểm bệnh lý tĩnh mạch mãn tính (CVD) đã chuyển từ phương pháp thắt và bóc tách tĩnh mạch sang các phương pháp xâm lấn tối thiểu và nội mạch hơn (Bảng 8.3). 40Cách tiếp cận tổng thể đối với các phương pháp điều trị tĩnh mạch xâm lấn tối thiểu có thể được thấy trong Hình 8.10. Các thủ thuật được sử dụng phổ biến nhất, bao gồm đốt nhiệt nội mạch (EVTA), liệu pháp xơ hóa (có hướng dẫn bằng hình ảnh và siêu âm) và phẫu thuật cắt bỏ tĩnh mạch ngoại trú, sẽ được thảo luận bên dưới. 40 Bảng 8.3 Chỉ định chuyển bệnh nhân đến bác sĩ chuyên khoa tĩnh mạch Loét tĩnh mạch (đang hoạt động hoặc đã lành) Bệnh C4 (các thay đổi trên da như viêm da ứ huyết, xơ cứng da mỡ, bệnh mạch máu với kết quả xét nghiệm âm tính, hoặc bệnh mạch máu dạng lưới) Bệnh C 2/3 với chứng giãn tĩnh mạch lan rộng. Bệnh nhân V1 có triệu chứng (ngay cả khi chỉ có giãn mao mạch hoặc tĩnh mạch dạng lưới) Thất bại của liệu pháp xơ hóa Điều trị nội tĩnh mạch: Phương pháp nhiệt và không nhiệt Phương pháp triệt mạch nội tĩnh mạch, một cách điều trị bệnh lý tĩnh mạch mới, đã thay thế phương pháp thắt và bóc tách tĩnh mạch cao (HL và S) trở thành tiêu chuẩn vàng trong điều trị giãn tĩnh mạch hiển. 40 Triệt mạch nội tĩnh mạch mang lại nhiều lợi ích hơn so với HL và S, bao gồm kỹ thuật xâm lấn tối thiểu, khả năng thực hiện ngoại trú, hiệu quả điều trị tương đương, giảm tác dụng phụ (đau, nhiễm trùng vết thương, hình thành tụ máu), 40 Nó thường giảm tỷ lệ tái phát và khả năng cho phép bệnh nhân nhanh chóng trở lại hoạt động. Phương pháp này được sử dụng kết hợp với liệu pháp xơ hóa hoặc phẫu thuật cắt bỏ tĩnh mạch, vì việc giải quyết tình trạng suy tĩnh mạch hiển là điều bắt buộc trước khi điều trị giãn mao mạch chi dưới hoặc tĩnh mạch lưới để giảm nguy cơ tái phát. 41 Hai phương pháp chính để truyền năng lượng bao gồm triệt mạch nội tĩnh mạch: nhiệt (triệt mạch tần số vô tuyến (RFA) và liệu pháp laser nội tĩnh mạch [EVLT]) và không nhiệt (keo 42 cyanoacrylate, VenaSeal, triệt mạch cơ học [MOCA])."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sự phá hủy bằng nhiệt EVLT và RFA bao gồm phương pháp triệt mạch máu nội tĩnh mạch bằng nhiệt. Năng lượng laser trong EVLT được tạo ra từ sợi laser đầu trần (bước sóng 810-1470 nm). EVLT hoạt động bằng cách làm nóng/đun sôi máu gần thành tĩnh mạch, từ đó gây ra sự hình thành các bong bóng hơi nước. 43Những bong bóng hơi nước này, kết hợp với hemoglobin trong hồng cầu và nước trong thành tĩnh mạch, tạo ra hiệu ứng quang nhiệt."
+          },
+          {
+            "type": "paragraph",
+            "text": "sự hấp thụ dẫn đến tổn thương mạch máu. 44Điều này dẫn đến mất chức năng chống đông máu của lớp nội mạc, xơ hóa, tắc nghẽn do mất collagen lớp giữa và cuối cùng là sự phá hủy tĩnh mạch. 40Tổn thương mạch máu có thể tăng lên bằng cách giảm khoảng cách giữa thành mạch và sợi laser (gây tê sưng phồng) và bằng cách tăng lượng và chiều dài tiếp xúc nhiệt. 44,45 RFA sử dụng năng lượng tần số vô tuyến từ ống thông tần số vô tuyến lưỡng cực để làm tổn thương nội mô tĩnh mạch. 40Một điện cực gắn vào đầu ống thông được đặt vào tĩnh mạch bị ảnh hưởng. Điện cực này tiếp xúc với nội mô của tĩnh mạch, năng lượng tần số vô tuyến được truyền vào và huyết khối tĩnh mạch xảy ra cùng với sự phá hủy nội mô. 46 Cả hai phương pháp triệt mạch máu nội tĩnh mạch bằng nhiệt đều đã được chứng minh là hiệu quả. 47EVLT đã được chứng minh là có tỷ lệ đóng mạch cao hơn so với RFA, đặc biệt là ở bước sóng cao hơn (1320 nm), mặc dù sự khác biệt là nhỏ. 48-57Tỷ lệ tái phát/tái thông tĩnh mạch giãn sau điều trị ban đầu thấp hơn với EVLT so với RFA. 58Một số nghiên cứu đã ghi nhận sự khác biệt về các biến chứng nhỏ, mặc dù đau sau phẫu thuật có nhiều khả năng liên quan đến EVLT hơn. 50,52,55,59-63 Người ta đã đưa ra giả thuyết rằng sự gia tăng đau này là do nhiệt độ tối đa tăng lên và thời gian đạt đến nhiệt độ tối đa ngắn hơn được thấy ở EVLT. 52-56,60,61,64,65Bầm tím phổ biến hơn với EVLT so với RFA. 66Các tác dụng phụ nghiêm trọng (huyết khối tĩnh mạch sâu [DVT], thuyên tắc phổi [PE], huyết khối do nhiệt nội tĩnh mạch) liên quan đến EVTA rất hiếm, mặc dù chúng thường gặp hơn khi sử dụng HL và S. 52- 56,59,64,67 Kỹ thuật đốt nhiệt nội tĩnh mạch Để bắt đầu, siêu âm Doppler được thực hiện để xác định vị trí tĩnh mạch bị bệnh. 51,54,55,60-62,64,68Sử dụng kỹ thuật Seldinger, tĩnh mạch được đưa vào dưới sự hướng dẫn của siêu âm bằng kim 18-G và vị trí nội tĩnh mạch được xác nhận bằng cách kéo ngược ống tiêm cho thấy máu và dung dịch nước muối sinh lý (Hình 8.11). Ống tiêm được rút ra để cho phép đặt dây dẫn qua kim 18-G. Một vết rạch nhỏ được thực hiện bằng lưỡi dao 11 trên da tại vị trí đưa kim vào để tạo không gian cho ống thông. Kim được rút ra và một ống thông được đưa vào và đưa về phía gần trong tĩnh mạch bị bệnh qua dây dẫn. Sau đó, sợi laser hoặc thiết bị tần số vô tuyến được đặt vào tĩnh mạch. Điều cần thiết là phải xác nhận vị trí của thiết bị nhiệt nằm ở phía xa tĩnh mạch thượng vị nông, thường là cách SFJ từ 2 đến 3 cm về phía xa (Hình 8.12). 40Sau khi xác nhận vị trí đặt thiết bị nhiệt, ống thông sẽ được rút ra khỏi tĩnh mạch."
+          },
+          {
+            "type": "image",
+            "file": "img_081.jpg",
+            "width": 997,
+            "height": 924,
+            "figureCode": "Hình tr.206",
+            "caption": "HÌNH 8.11 Điều trị tĩnh mạch bằng laser nội mạch (EVLA). (A) Đường vào tĩnh mạch hiển được thực hiện dưới sự hướng dẫn của siêu âm và được quan sát bằng kim trong lòng mạch (B). Một bộ dụng cụ phẫu thuật điển hình cho EVLA (C).",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "typical surgical tray setup for EVLA (C)."
+          },
+          {
+            "type": "image",
+            "file": "img_082.jpg",
+            "width": 997,
+            "height": 937,
+            "figureCode": "Hình tr.207",
+            "caption": "HÌNH 8.12 Thiết bị nhiệt nằm ở vị trí xa tĩnh mạch thượng vị nông, thường cách chỗ nối tĩnh mạch hiển và tĩnh",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           }
         ]
       },
       {
         "id": "u5_s2",
         "code": "5.2",
-        "title": "Ứng dụng TCA Nồng độ Cao Điều trị Khe hở Dái tai",
+        "title": "Lột da Hóa chất: Nông, Trung bình, Sâu & Tạo hình Dái tai (Phần 2)",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Kỹ thuật không cần khâu vá cho lỗ khuyên tai giãn rộng"
+            "type": "paragraph",
+            "text": "mạch đùi từ 2 đến 3 cm về phía xa."
           },
           {
             "type": "paragraph",
-            "text": "Các khiếm khuyết khe hở dái tai không hoàn chỉnh do đeo khuyên nặng có thể được làm đầy đóng kín tự nhiên bằng cách chấm cẩn thận TCA 90% vào mặt trong đường rách để phá hủy biểu mô lót và kích thích mô hạt co kéo liền lại sau vài buổi."
+            "text": "Tại thời điểm này, người cung cấp dịch vụ hoặc kỹ thuật viên siêu âm được đào tạo sẽ sử dụng lại siêu âm Doppler để đảm bảo sợi laser nằm ở vị trí mong muốn để điều trị. 40Sau đó, thuốc gây tê (lidocaine) được tiêm vào khoang quanh tĩnh mạch (khoang tĩnh mạch hiển) để bao quanh tĩnh mạch hiển (Hình 8.13). 40Điều này có một số chức năng, đáng chú ý là làm tăng khoảng cách giữa tĩnh mạch và da cũng như mô mềm bên trên (giảm tổn thương da), tăng diện tích tiếp xúc giữa thành tĩnh mạch và sợi laser cho phép đốt hiệu quả hơn và giảm đau. 40,69"
           },
           {
             "type": "image",
-            "file": "img_020.jpg",
-            "figureCode": "Hình 5.2",
-            "caption": "Khuyết tật khe hở dái tai không hoàn chỉnh trước (A) và 6 tuần sau (B) ba lần chấm TCA 90%.",
-            "source": ""
+            "file": "img_083.jpg",
+            "width": 997,
+            "height": 745,
+            "figureCode": "Hình tr.208",
+            "caption": "HÌNH 8.13 Gây tê bằng dung dịch làm mềm xung quanh sợi laser.",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau khi sợi laser được đặt đúng vị trí và gây tê tại chỗ, năng lượng nhiệt được bật lên. 40Khi năng lượng được truyền vào, ống thông được từ từ rút về phía xa, hướng về vị trí ban đầu. 40Điều này cho phép gây tổn thương nhiệt cho lớp nội mạc dọc theo toàn bộ chiều dài của tĩnh mạch bị ảnh hưởng, làm tắc nghẽn toàn bộ tĩnh mạch một cách hiệu quả. 40Sợi laser được rút ra khỏi điểm vào ban đầu, vết thương được khâu kín đúng cách và băng ép được đặt lên chân bị ảnh hưởng trước khi rời khỏi phòng khám. 40Thủ thuật này thường kéo dài từ 1 đến 2 giờ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phương pháp loại bỏ không nhiệt Keo cyanoacrylate được đưa vào thông qua Hệ thống đóng VenaSeal và MOCA là những lựa chọn điều trị không dùng nhiệt hiện nay. Keo cyanoacrylate (“keo siêu dính”) gây tắc nghẽn thành tĩnh mạch bằng cách thúc đẩy phản ứng viêm thứ phát do quá trình trùng hợp khi tiêm. 68MOCA đưa một ống thông có dây xoay vào tĩnh mạch, làm tổn thương hiệu quả lớp nội mô tĩnh mạch. Điều này dẫn đến co thắt thành tĩnh mạch. 46Sau đó, ống thông được rút ra từ từ, và trong khi rút ra, việc tiêm đồng thời chất làm xơ hóa sẽ gây tổn thương nội mô hơn nữa và làm tắc nghẽn tĩnh mạch. 46 Phương pháp đốt không dùng nhiệt mang lại hiệu quả điều trị tương tự như đốt dùng nhiệt, đồng thời tránh được gây mê và các biến chứng liên quan đến năng lượng nhiệt, đặc biệt là về việc tắc 69 nghẽn tĩnh mạch. Việc giảm biến chứng này đã dẫn đến tỷ lệ tổn thương thần kinh thấp hơn. Liệu pháp xơ hóa Liệu pháp xơ hóa (sclero = cứng, therapy = điều trị) là một thủ thuật ngoại trú bao gồm việc bơm chất gây xơ hóa (dạng lỏng hoặc bọt) vào tĩnh mạch bị bệnh. 70Điều này được thực hiện để làm tổn thương lớp nội mạc dẫn đến xơ hóa và làm tắc nghẽn mạch máu thông qua huyết khối. 12Liệu pháp xơ hóa được coi là phương pháp điều trị tiêu chuẩn cho các tĩnh mạch nông ở mức da và cho các tĩnh mạch lưới nhỏ riêng lẻ và chứng giãn mao mạch không có 71 nguyên nhân Nó được sử dụng cho các vấn đề thẩm mỹ và điều trị y tế. suy yếu thân mạch. 72Liệu pháp xơ hóa có hướng dẫn siêu âm với thể tích và hiệu lực cao (cắt bỏ hóa học nội tĩnh mạch) cũng có thể được sử dụng với các mạch thân (GSV, SSV) khi EVTA chống chỉ định. Cắt bỏ hóa học nội tĩnh mạch thường được sử dụng trong điều trị các 72 nhánh lớn, ngoằn ngoèo, không thể điều trị bằng EVTA. Liệu pháp xơ hóa được hướng dẫn bởi nguyên tắc nồng độ chất gây xơ hóa tối thiểu, tức là nồng độ chất gây xơ hóa cần thiết để tạo ra sự xơ hóa hiệu quả với mức độ biến chứng tối thiểu. 72Khi chất gây xơ hóa được tiêm vào, nó sẽ khuếch tán và bị pha loãng bởi máu có trong mạch máu. 72Do đó, các mạch máu có đường kính lớn hơn sẽ không thấy chất gây xơ hóa di chuyển xa dọc theo chiều dài của mạch máu (Hình 8.14). 72Để khắc phục điều này, bệnh nhân được đặt ở tư thế lý tưởng với chân nâng cao hoặc nằm ngửa, giúp giảm kích thước mạch máu và cho phép chất gây xơ hóa khuếch tán dọc theo chiều dài lớn hơn của mạch 73 máu (Hình 8.15)."
+          },
+          {
+            "type": "image",
+            "file": "img_084.jpg",
+            "width": 997,
+            "height": 543,
+            "figureCode": "Hình tr.209",
+            "caption": "HÌNH 8.14 Thể tích dung dịch pha loãng so với khoảng cách từ điểm tiêm dựa trên tư thế cơ thể. (Trích từ Goldman MP, Weiss RA. Liệu pháp xơ hóa: Điều trị chứng giãn tĩnh mạch và giãn mao mạch ở chân.)",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(New York, NY: Elsevier Health Science; .)."
+          },
+          {
+            "type": "image",
+            "file": "img_085.jpg",
+            "width": 997,
+            "height": 369,
+            "figureCode": "Hình tr.210",
+            "caption": "HÌNH 8.15 Ảnh hưởng của tư thế cơ thể đến kích thước mạch máu tĩnh mạch. (Từ Goldman MP, Weiss RA.) Liệu pháp xơ hóa: Điều trị chứng giãn tĩnh mạch và giãn mao mạch ở chân. (New York, NY: Elsevier Health",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Science; 2016.) Hiện nay có ba loại chất làm xơ hóa chính: chất tẩy rửa, chất thẩm thấu và chất xơ hóa. 72 các chất gây kích ứng hóa học. 12Chúng được phân biệt dựa trên cơ chế hoạt động của chúng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chất làm xơ hóa bằng chất tẩy rửa là các axit béo/rượu kết tụ thành các lớp màng lipid (micelle) khi tiêm vào, dẫn đến sự biến tính của các protein bề mặt tế bào nội mô tĩnh mạch thông qua cơ chế biến tính do đánh cắp protein. <sup>12</sup> Điều này phá vỡ màng bề mặt tế bào của lớp nội mô, làm giảm sức căng bề mặt và khiến lớp nội mô bị bong tróc.<sup> 12</sup> Ví dụ về chất làm xơ hóa bằng chất tẩy rửa bao gồm natri tetradecyl sulfat (STS, tên thương mại Sotradechol®) và polidocanol (tên thương mại Asclera®)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các chất gây xơ hóa thẩm thấu hoạt động bằng cách gây mất nước tế bào do thẩm thấu, dẫn đến tế bào chết. 72,74 Tiêm chất gây xơ hóa có nồng độ cao hơn khiến dịch chuyển ra khỏi tế bào, dẫn đến biến tính protein bề mặt tế bào nội mô, huyết khối và hình thành xơ hóa. 72Loại này thường gây khó chịu vừa phải và chuột rút cơ do thoát mạch và hoại tử. 72Các chất gây xơ hóa thẩm thấu cũng nhanh chóng mất hiệu quả và nồng độ do pha loãng nhanh trong máu. 72,75Một ưu điểm của việc sử dụng dung dịch ưu trương là chúng không gây dị ứng. Do nhiều nhược điểm được liệt kê ở trên, việc sử dụng loại chất gây xơ hóa này đã giảm trong những năm gần đây. 72 Các chất gây xơ hóa hóa học gây phá vỡ các liên kết hóa học, dẫn đến sự chết của protein bề mặt tế bào và sau đó là sự chết của tế bào. 72Ví dụ bao gồm iốt đa iốt (có hiệu lực cao nhất), etanol và glycerin. 72Glycerin có sẵn dưới dạng dung dịch 72% và được trộn với lidocaine 1% và epinephrine; các thành phần này được thêm vào để giảm đau khi tiêm và tăng co mạch, tương ứng. 72Ethanol và iốt đa iốt hiếm khi được sử dụng. 72Bảng 8.4 cung cấp tóm tắt các chất gây xơ hóa . Bảng 8.4 Tóm tắt việc sử dụng chất làm xơ hóa theo kích thước mạch máu Kích thước của mạch máu Chất làm xơ Hiệu quả tối thiểu Hiệu quả tối đa Có bọt? 0,1% 0,25% Dạng lưới (1-3 mm) cứng Natri tetradecyl sulfat (STS) Đúng Polidocanol 0,25% 0,5% Đúng Giãn mao mạch (0,2-1 mm) STS 0,1% 0,2% KHÔNG Polidocanol 0,2% 0,5% KHÔNG Glycerin 72% 72% KHÔNG Sclerodex 10% HS + 25% dextrose Liệu pháp xơ hóa đã được chứng minh là hiệu quả hơn nhờ những tiến bộ gần đây, bao gồm việc sử dụng siêu âm duplex, các quy trình hình ảnh hóa tốt hơn và khả năng sử dụng chất xơ hóa dạng bọt. 71,72,76-78 Chất xơ hóa dạng bọt là loại chất xơ hóa duy nhất có khả năng được tiêm dưới dạng bọt. 12,72 Bọt cho phép diện tích bề mặt lớn hơn, đẩy nhiều máu hơn, cho phép tăng tiếp xúc của chất xơ hóa với nội mô. 74 Điều này cho phép chất xơ hóa dạng bọt hiệu quả hơn nhiều (gấp đôi hiệu lực và độc tính ít hơn bốn lần) với thể tích cần thiết ít hơn so với dạng lỏng. 72 Việc tạo bọt được thực hiện bằng cách trộn chất lỏng với khí. 74 Cách được sử dụng nhiều nhất là sử dụng hai ống tiêm, một ống chứa không khí ở nhiệt độ phòng và một ống chứa chất xơ hóa dạng lỏng (thường là tỷ lệ 1:4 giữa dung dịch và không khí). 72 Tiếp theo, một van ba chiều được nối với hai ống tiêm (Tessari)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau đó, các ống tiêm được nhấn xuống và thả ra khoảng 10 đến 15 lần để trộn hai ống tiêm cho đến khi đạt được độ đặc bọt lý tưởng. 72,79 Vì các thành phần trong bọt dễ bị phân hủy trong vòng 1 đến 2 phút, nên việc trộn chúng ngay trước khi tiêm là cần thiết. 72,79 Nếu cần, có thể sử dụng đèn soi tĩnh mạch và siêu âm Doppler để có được hình ảnh rõ nét hơn về tĩnh mạch vì bọt có khả năng phản xạ âm tốt hơn chất lỏng. 72 Bọt đã được chứng minh là có liên quan đến tỷ lệ đóng mạch tốt hơn. 72,80 Liệu pháp xơ hóa trong việc bằng bọt thường chỉ dành cho các tĩnh mạch >1 mm và chứng giãn tĩnh mạch (Bảng 8.5). hoặc có hiệu lực điều trị các mạch máu nhỏ (<1 mm) vì có nguy cơ tăng sắc tố và vỡ mạch cao hơn. 72,81,82Trước khi sử dụng, điều quan trọng là phải hỏi về tiền sử bệnh lý của lỗ thông liên nhĩ (PFO) hoặc các luồng thông tim từ phải sang trái khác và 72 chứng đau nửa đầu có hào quang (nguy cơ cao Nó thường bị giữ lại và/hoặc được sử dụng với số lượng nhỏ hơn. hơn về luồng thông tim chưa được chẩn đoán) vì bệnh nhân có PFO có thể bị tắc mạch do khí. 83,84Những người bị đau nửa đầu có hào quang nên được siêu âm tim kèm theo nghiên cứu bong bóng trước khi tiêm xơ hóa bằng bọt. 12 Bảng 8.5 Tóm tắt các lựa chọn điều trị xơ hóa bằng bọt dựa trên kích thước mạch máu Loại tĩnh mạch Kích thước mạch máu, loại dụng cụ, phương pháp xơ hóa mạch máu. Các nhánh lớn tách ra từ tĩnh mạch hiển lớn/tĩnh mạch hiển nhỏ. 3-6 mm Màu xanh da trời Tĩnh mạch lưới 2-4 mm Màu xanh da trời 0,2-1 mm Giãn mao mạch/mạch máu nhỏ Màu đỏ 10% HS + 25% dextrose"
+          },
+          {
+            "type": "subheading",
+            "text": "KHÔNG"
+          },
+          {
+            "type": "paragraph",
+            "text": "Siêu âm Bọt Bọt hoặc chất lỏng Ánh sáng tĩnh mạch Vòng lặp Ánh sáng phân cực Chất lỏng Chống chỉ định sử dụng phương pháp xơ hóa tĩnh mạch bao gồm bệnh nhân bị trào ngược tĩnh mạch hiển/tĩnh mạch mu bàn chân, những người nằm liệt giường hoặc bất động; có tiền sử huyết khối tĩnh mạch nông hoặc sâu, chấn thương, nhiễm trùng tại chỗ; đang mang thai hoặc cho con bú; không có khả năng đi lại, rối loạn đông máu và tiền sử phản ứng dị 85,86 ứng với chất gây xơ hóa."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật xơ hóa tĩnh mạch: Phương pháp triệt mạch bằng hóa chất nội tĩnh mạch và xơ hóa tĩnh mạch trực tiếp bằng thị giác. Trước khi bắt đầu điều trị xơ hóa tĩnh mạch, điều quan trọng cần lưu ý là các mạch máu có áp lực cao nhất nên được điều trị trước (tĩnh mạch hiển/tĩnh mạch thân [GSV/SSV], các nhánh lớn của tĩnh mạch hiển/ tĩnh mạch thân, giãn tĩnh mạch, tĩnh mạch lưới, và sau đó là các tĩnh mạch sâu hơn). Nếu không làm như vậy, dự kiến mạch lưới sâu hơn. chứng giãn mao mạch sẽ tiếp tục tái phát do hiện tượng trào ngược ở các tĩnh mạch hiển và tĩnh 72 Phương pháp triệt mạch bằng hóa chất nội tĩnh mạch là một thủ thuật không vô trùng, sử dụng liệu pháp xơ hóa dạng bọt có hiệu lực cao dưới sự hướng dẫn của siêu âm để làm tắc các nhánh lớn, ngoằn ngoèo của các tĩnh mạch thân chính không thể điều trị bằng EVTA. Sau khi xác định dưới sự hướng dẫn của siêu âm một nhánh bị giãn, suy yếu với hiện tượng trào ngược đã được ghi nhận, một đoạn tương đối thẳng, không nằm trên chỗ lồi xương, được xác định là vị trí vào. Khu vực này được làm sạch bằng cồn hoặc chlorhexidine; cách thiết lập được thể hiện trong Hình 8.16A. Sau đó, một kim bướm được đặt dưới sự hướng dẫn của siêu âm và vị trí được xác nhận bằng cách bơm không khí và nước muối sinh lý. Điều quan trọng là phải sử dụng siêu âm để xác định và đánh dấu các tĩnh mạch xuyên, và để đảm bảo rằng việc tiêm liệu pháp xơ hóa dạng bọt (Hình 8.16B) là trong lòng mạch vì thủ thuật này sử dụng chất xơ hóa dạng bọt có hiệu lực cao, thường là 5 đến 10 mL polidocanol 0,5% đến 1%."
+          },
+          {
+            "type": "image",
+            "file": "img_086.jpg",
+            "width": 997,
+            "height": 336,
+            "figureCode": "Hình tr.212",
+            "caption": "HÌNH 8.16 (A) Thiết lập cho phương pháp triệt mạch máu bằng hóa chất nội tĩnh mạch. (B) Có thể sử dụng bọt trong phương pháp",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "triệt mạch máu bằng hóa chất nội tĩnh mạch."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các tĩnh mạch dạng lưới và giãn mao mạch (“tĩnh mạch mạng nhện”) còn lại được điều trị bằng phương pháp xơ hóa trực tiếp dưới sự quan sát trực tiếp. Bước đầu tiên là làm sạch vùng bị ảnh hưởng bằng cồn. Tiếp theo, bệnh nhân được đặt ở tư thế nằm ngửa. Đối với tĩnh mạch dạng lưới, nên sử dụng kim tiêm cỡ 27/30 gắn vào ống tiêm 3 mL, trong khi giãn mao mạch cần ống tiêm lớn hơn (5 mL). Do tính chất nông của giãn mao mạch, kim tiêm có thể được uốn cong ở góc 10° đến 30° với đầu vát hướng lên trên. Có thể sử dụng kính lúp có hoặc không có ánh sáng phân cực để giúp xác định các mạch máu cần tiêm. Ống tiêm được giữ giữa ngón trỏ và ngón giữa, ngón cái đặt trên pít tông. Ngón áp út và ngón trỏ cùng ngón giữa giữ ống tiêm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Có thể đặt tay lên chi dưới để giảm cử động trong quá trình tiêm. Thuốc làm xơ hóa nên được tiêm chậm với áp lực tối thiểu lên ống tiêm. Đối với mỗi vị trí, nên tiêm khoảng 0,1 đến 0,2 mL. Dự kiến sẽ thấy hiện tượng trắng bệch trong bán kính khoảng 2 cm từ vị trí tiêm. Nếu bất cứ lúc nào xuất hiện bọng nước, thoát xơ hóa mạch hoặc đau, cần phải dừng tiêm ngay lập tức. Trong điều trị giãn mao mạch, nồng độ thuốc làm phải được giảm xuống: ví dụ bao gồm STS 0,1% đến 0,2%, polidocanol 0,2% đến 0,4%, glycerin 72% và Sclerodex® (dung dịch muối ưu trương 10%/dextrose 25%). Với giãn mao mạch, ống tiêm lớn hơn (30G) sẽ tạo áp lực thấp hơn ở đầu kim. Thông thường không sử dụng bọt. Sau bất kỳ thủ thuật xơ hóa nào, bệnh nhân nên đi bộ khoảng 20 đến 30 phút. Mang vớ nén để đưa thành mạch máu lại gần nhau hơn, cho phép tổn thương nội mô triệt để hơn. Điều này dẫn đến tăng tắc nghẽn tĩnh mạch và giảm nguy cơ viêm tắc tĩnh mạch, phù nề, bầm tím và tái thông mạch. 89Nên mang vớ nén mọi lúc trong 88 24 đến 48 giờ tiếp theo và sau đó trong Nó cũng có tác dụng làm giảm sự hình thành các mao mạch giãn. giờ thức giấc trong 2 đến 3 tuần tiếp theo. 90Vớ nén cao đến đùi thường được sử dụng để kiểm soát toàn bộ vùng bị ảnh hưởng. 72Đối với giãn mao mạch, có thể sử dụng áp lực nén từ 15 đến 20 mm Hg, trong khi 20 đến 30 mm Hg được khuyến nghị cho tĩnh mạch lưới. 91Trong thời gian này, nên tập thể dục, nhưng điều quan trọng là tránh các động tác kháng lực nặng hoặc co cơ mạnh vì chúng sẽ làm tăng áp lực ổ bụng và cuối cùng là áp lực tĩnh mạch. 91 Nếu kết quả ban đầu không đạt yêu cầu, không nên điều trị lại cùng một vùng trong ít nhất 4 đến 8 tuần vì ngay sau điều trị, tình trạng bầm tím, vón cục và thay đổi sắc tố dự kiến sẽ biến mất trong vòng 2 đến 4 tuần tiếp theo. Nếu bệnh nhân tiếp tục đáp ứng kém với điều trị, cần đánh giá lại các mạch máu dạng lưới, giãn tĩnh mạch thân, trào ngược sâu hơn và tĩnh mạch xuyên không hoạt động hiệu quả, vì một nghiên cứu đã báo cáo rằng 46% phụ nữ chỉ bị giãn tĩnh mạch mạng nhện có trào ngược tĩnh mạch hiển lớn (GSV) hoặc tĩnh mạch hiển nhỏ (SSV). 92 Hai đến bốn tuần sau khi điều trị xơ hóa, có thể thực hiện vi phẫu thuật lấy huyết khối để loại bỏ cục máu đông tại vị trí tiêm và giảm tác dụng phụ (Hình 8.17). 93"
+          },
+          {
+            "type": "image",
+            "file": "img_087.jpg",
+            "width": 906,
+            "height": 1200,
+            "figureCode": "Hình tr.214",
+            "caption": "HÌNH 8.17 Loại bỏ cục máu đông 2-4 tuần sau điều trị xơ hóa tĩnh mạch. Dùng lưỡi dao nhỏ cạo lớp biểu bì để quan sát cục máu đông (trên).",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cục máu đông được quan sát thấy bên dưới lớp biểu bì (dưới)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các tác dụng phụ cần theo dõi bao gồm tăng sắc tố da, sưng tạm thời, giãn mao mạch, đau, nổi mề đay tại chỗ và tái phát. 91Tình trạng tăng sắc tố da hiện tại là do Tại cái của Sự lắng đọng hemosiderin sau khi tiêm máu thoát mạch. 91Tăng sắc tố da thường gặp nhất với địa điểm 94 STS và thấp nhất với glycerin. Tỷ lệ mắc bệnh có thể giảm bằng cách loại bỏ cục máu đông sau điều trị xơ hóa và có thể Của nó được điều trị bằng laser xung Q (ví dụ: Nd:YAG). 95 Các biến chứng của liệu pháp xơ hóa tĩnh mạch như sau: hoại tử da (polidocanol ít độc hại nhất nhưng hoại tử có thể xảy ra do tắc nghẽn tiểu động mạch); viêm tĩnh mạch huyết khối nông; rối loạn thị giác thoáng qua (thường thấy với liệu pháp xơ hóa bằng bọt ở những người có tiền sử đau nửa đầu hoặc lỗ thông liên nhĩ); phản ứng dị ứng (cao nhất với natri morrhuate 3% và thấp nhất với STS 0,3%); tổn thương thần kinh (thần kinh hiển, thần kinh bắp chân); huyết khối tĩnh mạch sâu (DVT); tắc mạch phổi (PE); đột quỵ do tắc mạch; tiểu máu (thường thấy với glycerin); và tiêm động mạch, thường thấy nhất ở động mạch chày sau trên 96 mắt cá trong sau, động mạch sinh dục ngoài ở háng (đau, dị cảm, hoại tử, hội chứng khoang), và động mạch mác ở đầu gối. 97 Phẫu thuật cắt bỏ tĩnh mạch ngoại trú Phẫu thuật cắt bỏ tĩnh mạch ngoại trú, hay bóc tách tĩnh mạch nhỏ, phần lớn đã được thay thế bằng các kỹ thuật xâm lấn tối thiểu nêu trên; Tuy nhiên, phương pháp này vẫn thỉnh thoảng được sử dụng ở những vùng nằm trên các chỗ lồi xương (không thích hợp với liệu pháp xơ hóa) hoặc ở những bệnh nhân bị dị ứng hoặc chống chỉ định với liệu pháp xơ hóa, bao gồm cả phương pháp triệt tĩnh mạch nội mạch và liệu pháp xơ hóa, và trong phác đồ điều trị của chúng tôi (Hình 8.10), nó thường được dành cho bước cuối cùng. 40 Phương pháp này có thể được kết hợp thành công với các lựa chọn quản lý bệnh tim mạch khác. 98 Kỹ thuật phẫu thuật lấy tĩnh mạch ngoại trú Bước đầu tiên của thủ thuật là tiêm thuốc gây tê cục bộ tại các vị trí rạch da mong muốn. 99Có thể sử dụng thuốc gây tê dạng dung dịch để tăng cường sự chèn ép tĩnh mạch và giảm mất máu. 98Tiếp theo, tạo các vết rạch nhỏ (1-3 mm) trên bề mặt da gần tĩnh mạch. 100Một số dụng cụ, chẳng hạn như lưỡi dao số 11 hoặc kim cắt 18 gauge, có thể được sử dụng để tạo các vết rạch trên bề mặt da. 98Sau đó, sử dụng móc để kẹp tĩnh mạch và đưa nó qua các vết rạch trên da. 98Móc có nhiều kích thước, hình dạng và độ sắc bén khác nhau; chúng bao gồm Muller và Oesch cùng nhiều loại khác. 98Sau đó, kẹp được đưa vào cả hai đầu của móc. 98,101Kẹp nên có đầu nhọn để có thể kẹp sát bề mặt da. 98Sử dụng kéo để tách tĩnh mạch giữa hai kẹp. 98Một đầu của tĩnh mạch sau đó được kéo ra khỏi vị trí vết mổ bằng kẹp. 98Khi tĩnh mạch được kéo ra, các kẹp được liên tục đặt lên nó vì nó có thể bị rách. 98Có thể thực hiện thắt tĩnh mạch nhưng thường không được thực hiện. 98,102Các vị trí vết mổ nhỏ sau đó được khâu lại bằng chỉ hoặc có thể được che phủ bằng Steri-Strips™, băng bó và sau đó quấn bằng gạc mềm. 98Nên mang vớ nén (30-40 mm Hg) trong tối thiểu 2 tuần. 98Vì các vết mổ trên da rất nhỏ nên sẹo rất ít. 98Các biến chứng và tác dụng phụ liên quan đến thủ thuật này rất hiếm gặp. 98.102 Điều trị loét tĩnh mạch mãn tính Loét tĩnh mạch mãn tính (Hình 8.18) gây ra đau đớn đáng kể và ảnh hưởng sâu sắc đến chất lượng cuộc sống của người bệnh. 1Các phương pháp điều trị truyền thống được sử dụng trong quản lý suy tĩnh mạch mãn tính hiếm khi có hiệu quả chữa khỏi. 1"
+          },
+          {
+            "type": "image",
+            "file": "img_088.jpg",
+            "width": 997,
+            "height": 627,
+            "figureCode": "Hình tr.216",
+            "caption": "HÌNH 8.18 Loét tĩnh mạch nằm trên mắt cá trong, thuộc vùng phân bố của tĩnh mạch hiển lớn. Vị trí đặt dây dẫn (phía dưới).",
+            "chapter": "5",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "saphenous vein. Guidewire placement (bottom)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các hướng dẫn tiêu chuẩn hóa hiện có sẵn cho việc quản lý loét tĩnh mạch. 103Nên băng bó vết loét tĩnh mạch bằng băng không dính. 103Liệu pháp ép (ép nhiều lớp, ép cường độ cao) đã được chứng minh là hiệu quả trong việc quản lý 103 Băng ép loét tĩnh mạch. không đàn hồi (kéo giãn ngắn) và băng Unna hiệu quả hơn về chức năng bơm so với băng ép đàn hồi (kéo giãn dài). 103 Pentoxifylline (400 mg ba lần mỗi ngày trong tối đa 6 tháng) có lợi khi được sử dụng kết hợp với liệu pháp băng ép. 103 Thuốc kháng sinh được chỉ định khi có dấu hiệu nhiễm trùng điển hình. 103 Các bài tập cơ bắp chân được khuyến cáo để giúp tăng cường chức năng bơm cơ bắp chân. 103 Hiện tại không có bằng chứng nào cho thấy lợi ích của liệu pháp laser cường độ thấp trong việc cải thiện loét tĩnh mạch. 103 Các biện pháp hỗ trợ khác, bao gồm oxy cao áp, ghép da và đóng vết thương bằng hút chân không, có mức độ bằng chứng thấp hơn. 103 Điều trị phẫu thuật và các chiến lược xâm lấn tối thiểu (như mô tả trong Hình 8.10) có thể rất hiệu quả đối với bệnh nhân bị loét tĩnh mạch chân mãn tính và bệnh tĩnh mạch nông (Hình 8.19 ). Nếu điều trị thành công, ngăn ngừa tái phát là bước quan trọng tiếp theo. 103 Có nhiều bằng chứng cho thấy việc sử dụng vớ nén từ đầu gối trở xuống là hiệu quả."
+          },
+          {
+            "type": "paragraph",
+            "text": "HÌNH 8.19 Trước khi điều trị bằng laser nội mạch (EVLA) (trái) và sau 4 tháng theo dõi EVLA (phải)."
           }
         ]
       },
       {
         "id": "u5_s3",
         "code": "5.3",
-        "title": "Chăm sóc Sau Lột da & Phòng ngừa Tăng sắc tố Sau Viêm",
+        "title": "Lột da Hóa chất: Nông, Trung bình, Sâu & Tạo hình Dái tai (Phần 3)",
         "blocks": [
           {
             "type": "subheading",
-            "text": "Dưỡng ẩm phục hồi và chống nắng tuyệt đối"
+            "text": "CHƯƠNG 9"
           },
           {
             "type": "paragraph",
-            "text": "Tuyệt đối không tự ý bóc vảy da đang bong tróc sau peel vì dễ gây sẹo và thâm; bệnh nhân cần dưỡng ẩm dịu nhẹ, rửa mặt bằng sữa rửa mặt không xà phòng và bôi kem chống nắng phổ rộng liên tục."
+            "text": "Mỹ phẩm dược liệu Bác sĩ Michelle Henry Những điểm nổi bật của chương Mỹ phẩm dược liệu là các sản phẩm chăm sóc da bôi ngoài da, không cần kê đơn, chứa các thành phần hoạt tính chính. Kem chống nắng là các chế phẩm bôi ngoài da có tác dụng phản xạ hoặc hấp thụ tia cực tím và có thể là sản phẩm vật lý, hóa học hoặc kết hợp cả hai. Để được dán nhãn \"phổ rộng\", kem chống nắng phải ngăn chặn cả tia cực tím A và tia cực tím B. Retinoid là dẫn xuất của vitamin A được sử dụng trong các chế phẩm bôi ngoài da nhờ tác dụng chống lão hóa. Nhiều chất làm sáng da, bao gồm hydroquinone, retinoid và axit ascorbic, có bán không cần kê đơn. Những người có làn da nhạy cảm cần phải làm quen và tránh các chất gây dị ứng thường gặp trong các sản phẩm chăm sóc da; những người này có thể được hưởng lợi từ việc thử nghiệm dị ứng trên một vùng da nhỏ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ngày càng nhiều bệnh nhân tìm kiếm các phương pháp không xâm lấn, hiệu quả về chi phí để ngăn ngừa và đảo ngược các dấu hiệu lão hóa da. Các sản phẩm chăm sóc da không cần kê đơn, được bôi ngoài da và chứa các thành phần hoạt tính chính, thường được gọi là mỹ phẩm chức năng, là tuyến phòng thủ đầu tiên chống lại lão hóa và được sử dụng rộng rãi cho nhiều mục đích thẩm mỹ khác nhau. So với các phương pháp không xâm lấn hoặc xâm lấn tối thiểu khác như thiết bị dựa trên năng lượng, chất làm đầy và chất độc thần kinh, việc sử dụng mỹ phẩm chức năng chiếm phần lớn thị trường nhờ tính dễ sử dụng và khả năng tiếp cận của người tiêu dùng bất kể địa vị kinh tế xã hội. Theo dữ liệu mới nhất, thị trường mỹ phẩm chức năng toàn cầu đạt 45,47 tỷ USD vào năm 2017 và ước tính sẽ đạt 72,99 tỷ USD vào năm 2023 với tốc độ tăng trưởng kép hàng năm là 8,21% trong giai đoạn dự báo. Trên thực tế, thị trường mỹ phẩm chức năng toàn cầu đang vượt trội so với tất cả các phân khúc sản phẩm khác trong ngành sản phẩm chăm sóc cá nhân và mỹ phẩm. 1 Albert Kligman đã đặt ra thuật ngữ “mỹ phẩm chức năng” vào năm 1984 để chỉ các chất có cả lợi ích làm đẹp và điều trị. Theo Kligman, một sản phẩm cần trả lời ba câu hỏi chính để được coi là mỹ phẩm chức năng. Thứ nhất, hoạt chất có thẩm thấu qua lớp sừng và đạt đến nồng độ đủ cao tại vị trí cần tác động trên da hay không? Thứ hai, liệu nó có cơ chế tác dụng sinh hóa cụ thể nào đã được biết đến trong tế bào hoặc mô đích ở da người hay không? Cuối cùng, đã có các nghiên cứu được công bố, được bình duyệt, mù đôi, có đối chứng giả dược chưa?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Liệu có các thử nghiệm lâm sàng có kiểm soát, có ý nghĩa thống kê để chứng minh các tuyên bố về hiệu quả? Vì mỹ phẩm chức năng là sự kết hợp giữa mỹ phẩm và dược phẩm, ngoại trừ kem chống nắng, chúng vẫn là một danh mục chưa được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) công nhận và không có các quy trình quản lý nghiêm ngặt để hướng dẫn nghiên cứu và tiếp thị. Chỉ gần đây mới có những nỗ lực để giải quyết vấn đề kiểm soát chất lượng, chứng minh các tuyên bố tiếp thị và thiết lập các tiêu chuẩn ngành, vì mỹ phẩm chức năng hướng đến việc mang lại kết quả ở mức độ cao hơn so với mỹ phẩm chỉ đơn thuần tạo màu và mùi hương cho da. 3 Ứng dụng của mỹ phẩm chức năng có thể bao gồm cải thiện độ rạng rỡ và kết cấu da, giảm mụn trứng cá, giảm sắc tố da, và chỉ định được tìm kiếm nhiều nhất là chống lão hóa. Hầu hết các mỹ phẩm chức năng được làm từ tảo biển, trái cây, thảo mộc, thực vật hoặc chiết xuất nuôi cấy tế bào. Chương này sẽ tập trung vào các mỹ phẩm chức năng được sử dụng để bảo vệ da, retinoid chống lão hóa, công thức làm sáng da và các sản phẩm an toàn khi sử dụng cho da nhạy cảm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kem chống nắng là các chế phẩm bôi ngoài da có chứa các bộ lọc phản xạ hoặc hấp thụ bức xạ trong phạm vi bước sóng tia cực tím (UV). Mặc dù ánh nắng mặt trời rất cần thiết cho quá trình tổng hợp vitamin D và có thể tăng cường sức khỏe, nhưng việc tiếp xúc mãn tính hoặc cấp tính với bức xạ UV (290-400 nm) có thể gây ra những tác hại nghiêm trọng cho da người như cháy nắng, lão hóa da do ánh nắng và ung thư da. Bức xạ UV chiếu đến bề mặt trái đất chứa 5% tia cực tím B (UVB) (290-320 nm) và 95% tia cực tím A (UVA) (320-400 nm). Bức xạ UVB bao gồm các bước sóng hoạt động sinh học mạnh nhất, gây ra cháy nắng, viêm nhiễm và ung thư da, trong khi tia UVA là những tia góp phần đáng kể vào quá trình lão hóa da do ánh nắng và đóng vai trò chính trong sự hình thành các đốm nâu, rối loạn sắc tố và nếp nhăn. 4-6 Chống nắng tại chỗ chủ yếu hoạt động thông qua việc tán xạ và phản xạ năng lượng tia cực tím hoặc hấp thụ năng lượng tia cực tím. Nhiều loại kem chống nắng hiện nay chứa các thành phần hoạt động thông qua cả hai cơ chế này để bảo vệ da khỏi tia cực tím. Tại Hoa Kỳ, nơi kem chống nắng được coi là thuốc không cần kê đơn và cần được FDA phê duyệt, có 17 loại bộ lọc tia cực tím khác nhau, trong khi nhiều bộ lọc tia cực tím khác có sẵn ở Châu Âu, Canada và Úc. 7-9Chúng được phân loại là hữu cơ (trước đây gọi là kem chống nắng hóa học) và vô cơ (trước đây gọi là kem chống nắng vật lý). Vì không có một chất nào có thể bảo vệ hiệu quả khỏi cả bức xạ UVA và UVB, nên hầu hết các sản phẩm kem chống nắng thương mại đều chứa các chất thuộc cả hai nhóm. Hai hoặc nhiều thành phần hoạt tính chống nắng có thể được kết hợp với nhau trong một sản phẩm duy nhất khi được sử dụng ở nồng độ được FDA phê duyệt cho mỗi chất. Kem chống nắng phổ rộng thường là sự kết hợp của các sản phẩm chống nắng có khả năng hấp thụ cả bức xạ UVB và UVA. Các bộ lọc hữu cơ (Bảng 9.1) bao gồm nhiều hợp chất thơm bảo vệ da bằng cách hấp thụ năng lượng tia cực tím và chuyển hóa nó thành một lượng năng lượng nhiệt không đáng kể. 19Cụ thể, chất chống nắng, sau khi được kích thích lên trạng thái năng lượng cao hơn từ trạng thái cơ bản thông qua việc hấp thụ bức xạ tia cực tím, sẽ trở lại trạng thái cơ bản phát ra năng lượng dưới dạng bước sóng dài hơn, thường là ánh sáng đỏ rất yếu hoặc tia hồng ngoại nhẹ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bức xạ. Các chất chống nắng hữu cơ phổ biến nhất, salicylat và cinnamat, đều hấp thụ tia UVB. Salicylat là chất hấp thụ hóa học tia UV đầu tiên được sử dụng trong các chế phẩm chống nắng thương mại với khả năng hấp thụ tia UV ở khoảng 300 nm. Nhóm chất chống nắng salicylat bao gồm octyl salicylat và homomenthyl salicylat. Trong số các cinnamat, octinoxat là chất lọc UVB được sử dụng rộng rãi nhất trên toàn thế giới. Cinnamat, có liên quan về mặt hóa học với nhựa thơm Peru, lá coca, aldehyd cinnamic và dầu cinnamic, có bước sóng hấp thụ cực đại khoảng 305 nm. Cấu trúc hóa học của nhóm cinnamat khiến phân tử không tan trong nước, đòi hỏi phải thoa lại sản phẩm thường xuyên hơn. Bảng 9.1 Kem chống nắng Kem chống nắng Phạm vi bảo vệ Hữu cơ Salicylat Octisalate (octyl salicylate) Homosalate Trolamin salicylat Quế Octinoxate Cinoxate Benzophenones Oxybenzone Sulisobenzone Dioxybenzone Người khác Octocrylene Ensulizole Avobenzone Ecamsule Drometrizole Meradimate Bemotrizinol Bisoctrizole tia cực tím tia cực tím UVB"
+          },
+          {
+            "type": "subheading",
+            "text": "UVB, UVA2"
+          },
+          {
+            "type": "paragraph",
+            "text": "tia cực tím tia cực tím UVA1 UVB, UVA2 UVB, UVA2 UVA2 UVB, UVA2 UVB, UVA2 Vô cơ Titan dioxit UVB, UVA1, UVA2 Kẽm oxit UVB, UVA1, UVA2 Các dẫn xuất benzophenone và anthranilat có hiệu quả trong việc hấp thụ bức xạ UVA. Mặc dù phạm vi bảo vệ chính của benzophenone nằm trong dải UVA, nhưng nó cũng có một dải bảo vệ thứ cấp trong dải UVB. Các chất benzophenone được sử dụng phổ biến nhất là oxybenzone và dioxybenzone. Mặc dù các thành phần này ít gây hại hơn nhiều."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mặc dù ít gây dị ứng hơn kem chống nắng thế hệ đầu tiên, chúng vẫn tiềm ẩn nguy cơ dị ứng tiếp xúc. Các thành phần khác như avobenzone có thể được kết hợp với các bộ lọc UVB như homosalate và octisalate để tạo ra khả năng bảo vệ phổ rộng. Các chất lọc vô cơ (Bảng 9.1) là các hợp chất khoáng, phổ biến nhất là oxit kẽm và dioxit titan. Chúng được cho là phản xạ và tán xạ tia UV trên một dải bước sóng rộng, hoạt động hiệu quả như một rào cản vật lý đối với tia UV và ánh sáng nhìn thấy. Tuy nhiên, các nghiên cứu đã chỉ ra rằng các hợp chất này, đặc biệt là các chế phẩm dạng vi hạt, hấp thụ chứ không phải phản xạ bức xạ UV. Sự phổ biến của chúng đã tăng lên trong những năm gần đây chủ yếu là do độc tính thấp. Bên cạnh hiệu quả bảo vệ chống lại cả UVA và UVB, các chất này khá bền vững với ánh sáng và chưa được chứng minh là gây ra các phản ứng quang độc hoặc dị ứng quang. Các công thức ban đầu của các chất chống nắng vật lý không được chấp nhận rộng rãi vì các chất dạng hạt phải được kết hợp ở nồng độ cao, dẫn đến một lớp màng mờ trên da không được chấp nhận về mặt thẩm mỹ. Các công thức mới hơn cung cấp các thành phần \"vi hạt\" cho phép bảo vệ đầy đủ trong khi vẫn có vẻ ngoài trong suốt, dẫn đến kết quả thẩm mỹ tốt hơn. Xét về oxit kẽm và dioxit titan, oxit kẽm đã được chứng minh là cung cấp khả năng bảo vệ vượt trội đối với tia UVA trong phạm vi 340 đến 380 nm và ít gây bết dính trên da hơn. Khi đánh giá hiệu quả của kem chống nắng, chỉ số quan trọng nhất là chỉ số chống nắng (SPF). SPF thể hiện tỷ lệ giữa liều bức xạ mặt trời tối thiểu gây ra hiện tượng đỏ da có thể nhận biết được (liều gây đỏ da tối thiểu) trên vùng da được bảo vệ bằng kem chống nắng so với vùng da không được bảo vệ. Do đó, nó đo lường khả năng của kem chống nắng trong việc ngăn ngừa sự phát triển của hiện tượng đỏ da và cháy nắng khi tiếp xúc chủ yếu với bức xạ UVB. Giá trị SPF được đánh giá trong điều kiện thí nghiệm sử dụng nguồn sáng mô phỏng bức xạ mặt trời trên da của những người tình nguyện có làn da sáng đã thoa một lượng kem chống nắng tương ứng với 2 mg/cm2 . Vì chỉ số SPF không đo lường đầy đủ khả năng bảo vệ khỏi tia UVA, FDA đã ban hành các quy định mới, có hiệu lực từ năm 2012, về việc ghi nhãn sản phẩm kem chống nắng. Theo các quy định mới này, chỉ những sản phẩm kem chống nắng vượt qua được bài kiểm tra của FDA về khả năng bảo vệ chống lại cả tia UVA và UVB mới được dán nhãn là “phổ rộng”. Các sản phẩm kem chống nắng phổ rộng có chỉ số SPF từ 15 trở lên có thể ghi trên nhãn như sau: “Nếu sử dụng đúng cách kết hợp với các biện pháp chống nắng khác, sản phẩm sẽ làm giảm nguy cơ ung thư da và lão hóa da sớm do ánh nắng mặt trời gây ra.” Những sản phẩm không đạt tiêu chuẩn phổ rộng hoặc có chỉ số SPF <15 phải thêm dòng chữ sau vào nhãn: “Cảnh báo ung thư da/lão hóa da: Tiếp xúc với ánh nắng mặt trời làm tăng nguy cơ ung thư da và lão hóa da sớm. Sản phẩm này chỉ được chứng minh là giúp ngăn ngừa cháy nắng, không ngăn ngừa ung thư da hoặc lão hóa da sớm.” Hơn nữa, FDA không còn cho phép các sản phẩm kem chống nắng được dán nhãn “chống mồ hôi” hoặc “chống nước”. Kem chống nắng có thể được dán nhãn “chống nước” hoặc “chống nước rất tốt” nếu chúng duy trì chỉ số SPF sau 40 hoặc 80 phút bơi lội hoặc đổ mồ hôi tương ứng. Các sản phẩm kem chống nắng có chỉ số SPF 15 thường được khuyến cáo sử dụng hàng ngày, trong khi các sản phẩm mỹ phẩm có chứa kem chống nắng (ví dụ: kem dưỡng ẩm da mặt, kem nền) có thể giúp tăng cường khả năng chống nắng. 21Hầu hết các sản phẩm mỹ phẩm được bào chế để cung cấp chỉ số chống nắng (SPF) từ 15 đến 30 và có thể được hoặc không được dán nhãn là phổ rộng. Các sản phẩm kem chống nắng phổ rộng với SPF 30 trở lên được khuyến nghị cho những người làm việc ngoài trời, chơi thể thao hoặc tham gia các hoạt động giải trí."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lợi ích của kem chống nắng trong việc bảo vệ chống lại sự phát triển của một số tình trạng, từ lão hóa do ánh nắng mặt trời đến ung thư da, đã được ghi nhận trong các nghiên cứu lâm sàng. Ví dụ, cả các thử nghiệm quan sát và thử nghiệm ngẫu nhiên đều cho thấy kem chống nắng ngăn ngừa sự phát triển của dày sừng quang hóa và ung thư biểu mô tế bào vảy. 22-25Bằng cách bảo vệ da chống lại các tác nhân bên ngoài dẫn đến lão hóa, kem chống nắng cũng có thể bảo vệ da chống lại các thay đổi trên da như nám và nếp nhăn. 26Kem chống nắng phổ rộng với chỉ số SPF cao thường được sử dụng để ngăn ngừa các bệnh ngoài da do ánh nắng mặt trời, có thể do tia UVB hoặc UVA gây ra. Mặc dù có vai trò quan trọng trong việc bảo vệ da và ngăn ngừa các bệnh về da, việc tuân thủ sử dụng kem chống nắng vẫn còn là một thách thức. Những lý do phổ biến dẫn đến việc không tuân thủ bao gồm độ dính của sản phẩm, đặc biệt là với chỉ số SPF cao hơn, trong khi sự tinh tế về mặt thẩm mỹ, bao gồm kết cấu, khả năng hấp thụ, không gây nhờn rít và mùi dễ chịu, là những đặc điểm tích cực phổ biến nhất của một sản phẩm chống nắng được người tiêu dùng đề cập. 27,28 Vì các thành phần chống nắng tan trong dầu, nên các sản phẩm chống nắng được thương mại hóa rộng rãi nhất là nhũ tương dầu trong nước, trong đó các giọt nhỏ li ti của vật liệu dầu được phân tán trong một pha nước liên tục, thường cũng chứa các thành phần phân cực khác như glycerin hoặc glycol. 29 Sữa dưỡng thể mỏng hơn và ít nhờn hơn kem và thường được ưa chuộng hơn khi thoa lên các vùng da rộng trên cơ thể. Việc áp dụng các kỹ thuật thoa kem chống nắng đơn giản có thể được tích hợp vào thói quen hàng ngày của mỗi cá nhân cũng có thể giúp tăng cường sự tuân thủ. Ví dụ, cái gọi là “quy tắc thìa cà phê” bao gồm việc thoa khoảng một thìa cà phê kem chống nắng lên mặt, cổ và mỗi chi trên, và hai thìa cà phê lên phần thân trước, thân sau và mỗi chi dưới có thể giúp thoa kem chống nắng đầy đủ. 30-32Thời điểm thoa cũng rất quan trọng, vì kem chống nắng nên được thoa từ 15 đến 30 phút trước khi tiếp xúc với ánh nắng mặt trời để cho phép hình thành một lớp màng bảo vệ trên da và nên được thoa lại ít nhất 2 giờ một lần. 33 Retinoid trong điều trị lão hóa: Retinoid đã được sử dụng trong nhiều thập kỷ trong cả lĩnh vực điều trị và mỹ phẩm. Thuật ngữ retinoid đề cập đến một nhóm các chất bao gồm vitamin A (retinol) và các dẫn xuất của nó, cả tự nhiên và tổng hợp. Tiền chất của retinol là các este retinyl và retinaldehyde có thể bị oxy hóa thành axit retinoic, là dạng hoạt động sinh học của vitamin A. 34,35 Retinol cũng có thể được este hóa với axit béo để tạo thành các este retinyl. Vì retinoid là các phân tử ưa lipid, chúng có thể khuếch tán qua màng huyết tương hoặc vượt qua hàng rào da khi bôi tại chỗ. Bên trong tế bào, retinol và các chất chuyển hóa hoạt động của nó có thể liên kết với các thụ thể hạt nhân (thụ thể axit retinoic [RAR] hoặc thụ thể retinoid X [RXR]). Sau đó, các phức hợp phối tử-thụ thể liên kết với trình tự DNA yếu tố đáp ứng RAR, dẫn đến điều chỉnh sự biểu hiện của các gen liên quan đến sự biệt hóa và tăng sinh tế bào. 36-38 Điều này dẫn đến tăng sản xuất procollagen, ức chế giải phóng chất trung gian gây viêm, giảm các enzyme phân hủy collagen như MMP và cải thiện mạch máu dưới da. Các chuỗi phản ứng sinh học phụ thuộc retinol có thể dẫn đến tăng cường sự đổi mới tế bào biểu bì, mở rộng các lớp tế bào, tăng cường hàng rào bảo vệ da và tái tạo collagen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các retinoid điều trị thường là các chất gắn kết với thụ thể RAR hoặc RXR được kê đơn để điều trị bệnh."
+          },
+          {
+            "type": "paragraph",
+            "text": "các bệnh lý như mụn trứng cá, bệnh vảy nến, dày sừng quang hóa và một số loại ung thư. 39Các chất chuyển hóa retinol khác có thể liên kết với thụ thể retinoid và ảnh hưởng đến biểu hiện gen như tretinoin, alitretinoin, isotretinoin, adapalene và tazarotene được coi là retinoid điều trị. 40 Mặt khác, các tiền chất của axit retinoic, chẳng hạn như este retinyl; retinol; retinaldehyde; 4- oxoretinol, 4-oxoretinal và axit 4-oxoretinoic không liên kết với thụ thể retinoid hạt nhân, được xem xét và sử dụng trong các sản phẩm mỹ phẩm bôi ngoài da. 38Những chất này đã được sử dụng để ngăn ngừa và điều trị lão hóa da trong nhiều thập kỷ, trong đó axit retinoic có hoạt tính mạnh nhất, tiếp theo là retinaldehyde, retinol và cuối cùng là este retinyl. Axit retinoic được coi là tiêu chuẩn vàng trong liệu pháp chống lão hóa bôi ngoài da. Đây là loại retinoid bôi ngoài da được nghiên cứu rộng rãi nhất và hồ sơ an toàn của nó đã được thiết lập tốt. Tại Hoa Kỳ, axit retinoic được bán theo đơn và có mặt dưới dạng kem, gel, gel vi cầu và các công thức nền dưỡng ẩm dưới tên thương hiệu và thuốc generic. Nồng độ tối ưu cần thiết để có lợi ích chống lão hóa vẫn chưa được xác định, nhưng các sản phẩm thương mại hiện có sẵn ở các công thức 0,025%, 0,05% và 0,1%. Trước khi bắt đầu điều trị bằng retinoid bôi ngoài da, bệnh nhân nên được cảnh báo rằng các tác dụng phụ tại chỗ như kích ứng da, đỏ da, bong tróc, khô da, nóng rát, châm chích và lột da có thể xảy ra, đạt đỉnh điểm trong 2 tuần đầu và giảm dần sau đó. 41Tretinoin, tazarotene và adapalene có thể được sử dụng để điều trị lão hóa do ánh nắng mặt trời và cả ba chất này đều đã được xác nhận trong các nghiên cứu lâm sàng. Trong một phân tích tổng hợp của 12 thử nghiệm ngẫu nhiên, người ta đã chứng minh rằng việc bôi kem tretinoin mỗi ngày một lần với nồng độ từ 0,02% đến 0,1% trong 16 đến 48 tuần hiệu quả hơn giả dược trong việc cải thiện tổng thể các tổn thương do ánh nắng mặt trời. 41Một thử nghiệm gần đây hơn đánh giá hiệu quả và độ an toàn lâu dài của việc bôi kem tretinoin 0,05% hàng ngày trên 204 đối tượng bị lão hóa da do ánh nắng mặt trời từ mức độ trung bình đến nặng đã chứng minh sự cải thiện đáng kể ở tất cả các dấu hiệu tổn thương do ánh nắng mặt trời so với giả dược. 42Tazarotene, thường chỉ dành cho những người không bị nhạy cảm da, cũng đã được chứng minh là an toàn và hiệu quả trong điều trị lão hóa da do ánh nắng mặt trời ở nồng độ từ 0,05% đến 0,1%. 43Adapalene là loại axit retinoic kê đơn nhẹ nhất đã được chứng minh ở nồng độ từ 0,1% đến 0,3% giúp cải thiện sự xuất hiện của lão hóa da do ánh nắng mặt trời và các nếp nhăn nhỏ. 44Axit retinoic cải thiện một số biểu hiện của lão hóa do ánh nắng mặt trời, bao gồm thay đổi cấu trúc da, rối loạn sắc tố và nếp nhăn nhỏ trong vài tuần đầu sử dụng. Những thay đổi như cải thiện nếp nhăn chỉ được thấy rõ sau ít nhất 2 đến 4 tháng sử dụng liên tục. Các retinoid tự nhiên, chẳng hạn như retinol, retinaldehyde và este retinyl, được sử dụng trong vô số chế phẩm mỹ phẩm để điều trị da lão hóa do ánh nắng mặt trời. Tuy nhiên, vì các hợp chất này không được quản lý như thuốc nên không có dữ liệu về chỉ định và chống chỉ định. Retinol, ít gây kích ứng hơn so với axit retinoic, đã được chứng minh trong một số nghiên cứu lâm sàng và mô học quy mô nhỏ là cải thiện các dấu hiệu lão hóa. Tuy nhiên, bằng chứng liên kết việc sử dụng retinol với quá trình sản sinh collagen vẫn còn thiếu. Một nghiên cứu đánh giá tác dụng của all-trans-retinol, alltrans-retinoic acid và chất nền khi được thoa lên da người. Nghiên cứu này cho thấy retinol 1,6% làm tăng đáng kể độ dày biểu bì đến mức tương đương với axit retinoic 0,025% nhưng không gây ra hiện tượng đỏ da liên quan đến axit retinoic. 45 Trong một nghiên cứu khác, việc thoa retinol 1% tại chỗ trên 53 người trong một tuần đã dẫn đến tăng tổng hợp collagen và giảm enzyme MMP. 46 Retinol cũng đã được kết hợp thành công với các chất khác như vitamin C, hydroquinone và các chất khác."
+          },
+          {
+            "type": "paragraph",
+            "text": "các phân tử trong công thức, giúp tăng cường hiệu quả chống lão hóa. 47,48 Nhìn chung, các chế phẩm mỹ phẩm dường như có nồng độ retinol dao động từ 0,1% đến 1%, với những sản phẩm có nồng độ cao hơn thì hiệu quả hơn, nhưng thông tin này thường bị thiếu. Hơn nữa, vì retinol cực kỳ không ổn định và dễ bị phân hủy, nên việc tiếp xúc với ánh sáng và không khí, cũng như chất dẫn được sử dụng để đưa retinol vào, đóng vai trò quan trọng trong việc phát huy hiệu quả của nó. Retinaldehyde là một loại retinoid khác được sử dụng trong các chế phẩm mỹ phẩm nhờ đặc tính dung nạp tốt và hiệu quả trong điều trị da lão hóa và lão hóa do ánh nắng mặt trời. Nồng độ 0,05% dường như có hiệu quả và dung nạp tốt, cho phép sử dụng kéo dài trên các vùng da nhạy cảm như mặt. Có ít nghiên cứu đánh giá hiệu quả của retinaldehyde so với các retinoid khác; tuy nhiên, bằng chứng hiện có ủng hộ việc sử dụng nó như một chất chống lão hóa. Trong một nghiên cứu đánh giá tác dụng của retinaldehyde 0,05% trên 32 đối tượng bị lão hóa da nhẹ đến trung bình do ánh nắng mặt trời, đã quan sát thấy sự giảm đáng kể độ nhám bề mặt và nếp nhăn sâu sau 4 tháng theo dõi. Sự gia tăng độ dày biểu bì và hạ bì, cũng như độ đàn hồi của da, đã được quan sát thấy sau khi sử dụng 49 retinaldehyde 0,05% ở 40 bệnh nhân. Trong một nghiên cứu khác, đáng kể 50 Các este retinyl như retinyl-acetate và retinyl-palmitate được coi là các retinoid bôi ngoài da kém hiệu quả nhất. Mặc dù chúng được sử dụng rộng rãi trong các sản phẩm mỹ phẩm, nhưng có rất ít dữ liệu hỗ trợ việc sử dụng chúng như một chất chống lão hóa. Hơn nữa, khả năng thẩm thấu qua lớp sừng của chúng giảm đáng kể so với các retinoid khác. Trong một thử nghiệm mù đôi, ngẫu nhiên, có đối chứng giả dược với 80 bệnh nhân sử dụng công thức bôi ngoài da có chứa este retinyl, không có sự cải thiện nào được ghi nhận ở thời điểm theo dõi 24 hoặc 48 tuần. Hơn nữa, không có bằng chứng mô học nào cho thấy vai trò của este retinyl trong việc tái tạo ma trận ngoại bào. 51 Các chất làm trắng da Các chất mỹ phẩm nhắm mục tiêu chọn lọc vào các tế bào hắc tố tăng sinh và ức chế các bước điều hòa quan trọng trong quá trình tổng hợp melanin đã được phát triển để điều trị nhiều tình trạng sắc tố da khác nhau như nám da, tăng sắc tố sau viêm và đốm nâu do nắng. Chất được coi là tiêu chuẩn vàng và hiệu quả nhất để làm sáng sắc tố là hydroquinone; tuy nhiên, do tác dụng phụ và hồ sơ an toàn của nó, việc sử dụng nó đã bị hạn chế trong mỹ phẩm. 52Như một giải pháp thay thế, nhiều loại vitamin và thực vật đã được nghiên cứu và đánh giá như các chất làm sáng da. Bảng 9.2 trình bày tóm tắt các chất và nghiên cứu lâm sàng về giảm sắc tố . Bảng 9.2 Mỹ phẩm chức năng chứa Niacinamide, amin hoạt tính của vitamin C, có tác dụng làm sáng da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kết quả điều trị Thẩm quyền giải quyết Sự quản lý Con số 5% Vitamin 16 _ Nám da C so với 4% HQ tại chỗ 16 tuần 62,5% so với 93% cải thiện 6,2% so với Tích cực Nguyên liệu Bệnh nhân dùng giả dược Được kiểm soát Nghiên cứu các điểm cuối của lộ trình 10 68,7% tác dụng phụ Niacinamide 18 + Tăng sắc tố da tại chỗ 4 tuần Có ý nghĩa giảm tăng sắc tố da Axit Kojic so với trụ sở chính 80 _ Nhẹ/vừa phải rối loạn sắc tố"
           }
         ]
       }
@@ -397,82 +2409,362 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "6",
-    "order": 6,
     "label": "Chương 6",
-    "shortLabel": "Ch.6",
     "title": "Điều trị Rụng tóc: Nội khoa, PRP & Cấy ghép Nang tóc Robot",
-    "meta": "Ch.6 · Thang Ludwig ở nữ giới, ly tâm PRP tinh khiết, đơn vị nang tóc và cấy tóc tự động",
     "sections": [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Đánh giá Rụng tóc ở Nam & Nữ (Thang Norwood & Ludwig)",
+        "title": "Điều trị Rụng tóc: Nội khoa, PRP & Cấy ghép Nang tóc Robot",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Khác biệt phân bố rụng tóc androgen theo giới tính"
+            "type": "paragraph",
+            "text": "12 tại chỗ 12 tuần Tương đương hiệu quả 13 12 _ Nám da Miệng 6 tháng Có ý nghĩa sự cải tiến 14 48 _ Nám da, đốm nâu tại chỗ 8 tuần Tương đương hiệu quả 15 30 + 6 tuần Toàn cầu Tăng sắc tố da tại chỗ cải thiện trong làm sáng da Đậu nành kem dưỡng ẩm 65 + Vừa phải tổn thương do ánh sáng 15 12 tuần tại chỗ Có ý nghĩa sự cải tiến 16 20 _ Nám da 4 tuần tại chỗ Có ý nghĩa sự cải tiến 17 202 + 8 tuần Tăng sắc tố da tại chỗ Có ý nghĩa sự cải tiến 18 56 _ Tăng sắc tố da tại chỗ 12 tháng Tương đương cải thiện với đơn thuốc Retinoid. Ngoài đặc tính chống lão hóa như đã đề cập ở trên, retinoid còn có thể tác động đến cơ thể. Thông qua nhiều cơ chế khác nhau như các chất làm sáng da. Chúng bao gồm ức chế tyrosinase, ức chế sự phân tán melanin ở biểu bì, cản trở quá trình chuyển sắc tố đến tế bào sừng. 53 cũng như đẩy nhanh quá trình mất sắc tố bằng cách tăng tốc độ luân chuyển tế bào biểu bì. Trong một một nghiên cứu lâm sàng, trong đó tretinoin được sử dụng trên 38 bệnh nhân bị nám da trong khoảng thời gian 40 tuần, Đã ghi nhận sự cải thiện 68%, cũng như các tác dụng phụ như ban đỏ và bong tróc da. 54A bệnh nhân ở thời điểm ban đầu và sau 3 tháng sử dụng hàng ngày sản phẩm chứa retinoid Sản phẩm mỹ phẩm chức năng được thể hiện trong Hình 9.1."
           },
           {
             "type": "paragraph",
-            "text": "Trong khi nam giới rụng tóc theo hình chữ M ở trán–thái dương và đỉnh đầu (thang Norwood), nữ giới thường bị thưa tóc lan tỏa ở vùng đường ngôi giữa đỉnh đầu nhưng vẫn giữ được đường chân tóc trán (phân loại Ludwig I–III)."
+            "text": "Hạt nho chiết xuất Hoa lan chiết xuất so với 3% vitamin C Cà phê quả mọng chiết xuất Cam thảo chiết xuất 2% NAG + 4% iacinamide Tự nhiên nguyên liệu sản phẩm so với trụ sở chính"
           },
           {
             "type": "image",
-            "file": "img_021.jpg",
-            "figureCode": "Hình 6.1",
-            "caption": "Phân loại mức độ rụng tóc androgen theo thang Ludwig ở bệnh nhân nữ giới.",
-            "source": ""
+            "file": "img_089.jpg",
+            "width": 997,
+            "height": 736,
+            "figureCode": "Hình tr.231",
+            "caption": "HÌNH 9.1 Nữ, 58 tuổi, trước (A) và sau (B) 3 tháng sử dụng mỹ phẩm chứa retinoid hàng ngày.",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "containing cosmeceutical."
+          },
+          {
+            "type": "paragraph",
+            "text": "Arbutin. Arbutin, một hợp chất được tìm thấy trong lá khô của nhiều loài thực vật khác nhau (bao gồm việt quất, nam việt quất, lê), là một trong những chất làm sáng da và giảm sắc tố phổ biến nhất trên toàn thế giới. Arbutin có nguồn gốc từ hydroquinone và có thể ức chế hoạt động của tyrosinase và sự trưởng thành của tế bào hắc tố. 55Mặc dù có rất ít thử nghiệm về hiệu quả của arbutin đối với chứng tăng sắc tố, nhưng một thử nghiệm sử dụng arbutin tổng hợp bôi ngoài da (deoxyarbutin) đã cho thấy sự cải thiện bền vững hơn, làm sáng da nói chung và độ an toàn tương đương với hydroquinone. 56 Axit ascorbic (Vitamin C). Vitamin C, một chất chống oxy hóa tự nhiên, đã được chứng minh là có tác dụng 57 can thiệp vào... Vitamin C có đặc tính sinh học làm giảm hoạt động của tyrosinase và tổng hợp melanin, ức chế sản xuất sắc tố bằng cách tương tác với các ion đồng tại vị trí hoạt động của tyrosinase và giảm sản xuất dopaquinone. Vì vitamin C bôi ngoài da có nguồn gốc từ trái cây và rau quả không ổn định, nên các dẫn xuất như magie-ascorbyl-phosphate đã được phát triển để ổn định và duy trì hoạt động làm sáng da. 58Các chế phẩm vitamin C bôi ngoài da có thể bảo vệ chống lại độc tính quang học do bức xạ UVB gây ra và cải thiện các rối loạn tăng sắc tố, chẳng hạn như nám da và tăng sắc tố sau viêm 59 Về mặt (PIH). Về khả năng dung nạp, vitamin C nhìn chung không gây kích ứng và do đó hữu ích cho các nhóm dân tộc da sẫm màu, những người quan tâm đến PIH. Alpha-Tocopherol (Vitamin E): Vitamin E là một chất chống oxy hóa ưa lipid quan trọng được tìm thấy trong huyết tương, màng tế bào và các mô. Có tám phân tử tự nhiên sở hữu..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vitamin E có nhiều hoạt tính, trong đó alpha-tocopherol là dạng dồi dào nhất, tiếp theo là gamma-tocopherol. Vitamin E đã được chứng minh là có đặc tính làm sáng da, và có rất nhiều bằng chứng thực nghiệm chứng minh tác dụng bảo vệ da khỏi ánh nắng mặt trời. 60 Nó gây ra hiện tượng mất sắc tố bằng cách can thiệp vào quá trình peroxy hóa lipid của màng tế bào hắc tố, làm tăng hàm lượng glutathione nội bào và ức chế tyrosinase. 61 Vitamin E kết hợp với vitamin C đã được chứng minh là có tác dụng hiệp đồng trong việc làm sáng da. Trong một nghiên cứu mù đôi về tác dụng điều trị của chế phẩm kết hợp vitamin E và C so với chế phẩm vitamin C đơn lẻ trong điều trị nám da hoặc viêm da tiếp xúc có sắc tố, điều trị kết hợp mang lại kết quả cải thiện lâm sàng tốt hơn đáng kể so với điều trị bằng vitamin C đơn độc ở cả hai bệnh. 62 Phản ứng dị ứng hoặc tác dụng phụ rất hiếm gặp với vitamin E, và hầu hết các sản phẩm trên thị trường đều chứa alpha-tocopherol ở nồng độ tối đa 5%. Niacinamide: Niacinamide, amin hoạt tính của vitamin B3, thường được tìm thấy trong các sản phẩm mỹ phẩm và đã được chứng minh là có khả năng can thiệp vào sự tương tác giữa tế bào sừng và tế bào hắc tố, từ đó ức chế quá trình sản sinh melanin. <sup>11</sup> Bên cạnh đặc tính làm sáng da, niacinamide có thể làm giảm sự mất nước qua biểu bì, cải thiện chức năng hàng rào bảo vệ da và có thể được sử dụng để điều trị tổn thương do ánh nắng mặt trời. Các thử nghiệm lâm sàng sử dụng niacinamide 2% đã cho thấy nó làm giảm đáng kể tổng diện tích tăng sắc tố và tăng độ sáng của da sau 4 tuần điều trị. Mặc dù niacinamide đã được chứng minh là ít gây kích ứng hơn hydroquinone, như đã được chứng minh trong một nghiên cứu so sánh niacinamide 4% với hydroquinone 4% trong điều trị nám da, nhưng nó cần thời gian điều trị lâu hơn để tạo ra kết quả rõ rệt, và sự cải thiện tình trạng tăng sắc tố không tốt hơn đáng kể so với hydroquinone.<sup> 63</sup> Các sản phẩm mỹ phẩm có chứa niacinamide có thể có nồng độ lên đến 5%. Axit Kojic : Axit kojic là một chất làm giảm sắc tố có nguồn gốc từ các loài nấm Acetobacter, Aspergillus và Penicillium . Nó làm giảm sắc tố bằng cách ức chế sản xuất tyrosinase tự do. 64Ngoài việc can thiệp vào tyrosinase, axit kojic còn kích thích sản xuất IL-6 trong tế bào hắc tố, một cytokine có tác dụng chống tạo sắc tố. 65Axit kojic có sẵn ở nồng độ từ 1% đến 4%, nhưng do hiệu quả khiêm tốn, nó thường được kết hợp với arbutin, axit glycolic, chiết xuất cam thảo, chiết xuất dâu tằm và vitamin C. Axit kojic cũng có thể được sử dụng cùng với hydroquinone và axit glycolic để điều trị tăng sắc tố. Sử dụng các chất này cùng nhau có thể làm giảm viêm da tiếp xúc kích ứng, một trong những tác dụng phụ thường gặp của axit kojic. Chiết xuất thực vật: Nhiều chiết xuất thực vật đã được nghiên cứu và cho thấy tiềm năng trong việc giảm sắc tố. Chúng thường có đặc tính chống oxy hóa tự nhiên, có thể ức chế tyrosinase và không gây tác dụng phụ. 66Các chất này và nguồn gốc của chúng bao gồm anthocyanin (có trong nho đỏ, việt quất, dâu tây, bắp cải đỏ), quercetin (có trong hành tây, vỏ táo, các loại quả mọng, bông cải xanh), catechin (có trong trà xanh, ca cao), isoflavone (có trong đậu nành), carotenoid (có trong cà rốt, ớt ngọt, cam), lycopene (có trong cà chua) và oligomeric proanthocyanidin hoặc procyanidin (có trong chiết xuất hạt nho). 14,15,67 N-Acetyl Glucosamine: N-acetylglucosamine (NAG) là một monosaccharide có tác dụng ức chế. Trong một 68 Chuyển hóa protyrosinase thành tyrosinase, do đó làm giảm sắc tố. nghiên cứu lâm sàng, 68 Một nghiên cứu lâm sàng khác kéo dài 10 tuần đã chỉ ra rằng NAG 2% giúp giảm tình trạng tăng sắc tố da TRONG mặt sau 8 tuần sử dụng. Một công thức chứa sự kết hợp của các thành phần khác cũng cho thấy kết quả tương tự."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sự kết hợp giữa niacinamide và NAG đã được chứng minh là giúp giảm sự xuất hiện của các vết nám không đều màu, 17 bao gồm cả chứng tăng sắc tố, mang lại hiệu quả vượt trội so với kem chống nắng SPF 15."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sản phẩm dành cho da nhạy cảm Da nhạy cảm được định nghĩa là sự xuất hiện của các triệu chứng như ban đỏ, ngứa, châm chích, nóng rát hoặc cảm giác tê sau khi tiếp xúc với các yếu tố vật lý, hóa học, tâm lý hoặc nội tiết tố khác nhau. 69,70 Da nhạy cảm là hiện tượng thường gặp và các nghiên cứu dịch tễ học đã chỉ ra rằng một nửa dân số trên toàn thế giới bị ảnh hưởng bởi da nhạy cảm. Các nghiên cứu này cho thấy tỷ lệ giới tính bị ảnh hưởng xấp xỉ 60% là nữ và 40% là nam, và các triệu chứng đạt đỉnh điểm vào mùa hè hơn là mùa đông. 71 Những người có làn da nhạy cảm thể hiện phản ứng mạnh hơn của hệ thống cảm giác da, điều này không liên quan trực tiếp đến bất kỳ cơ chế miễn dịch hay dị ứng nào. Mặc dù nghiên cứu về da nhạy cảm ban đầu tập trung vào vùng mặt, nơi da vốn dĩ mỏng manh hơn, nhưng các vùng khác cũng cho thấy các triệu chứng tương tự, chủ yếu là da đầu và bàn tay. 72 Do cơ chế gây ra phản ứng da chưa được hiểu rõ, việc điều trị vẫn còn là một thách thức và chưa được chuẩn hóa. Các yếu tố có thể làm trầm trọng thêm ngưỡng nhạy cảm của da bao gồm chức năng hàng rào bảo vệ da bị suy giảm, cùng với sự gia tăng mất nước qua biểu bì, vì những điều này làm tăng sự tiếp xúc với các chất gây kích ứng. 73Do đó, chìa khóa để quản lý làn da nhạy cảm là tăng cường lớp sừng, dưỡng ẩm và tăng khả năng chống oxy hóa của biểu bì chống lại các tác nhân gây hại từ bên ngoài và bên trong. Các sản phẩm như mỹ phẩm chức năng có thể mang lại lợi ích rất lớn cho làn da nhạy cảm, miễn là chúng không chứa các chất gây kích ứng và các chất có thể gây ra phản ứng dị ứng. Để đạt được mục đích này, các thành phần gây kích ứng cần tránh bao gồm cồn, ketone và xylene. Các chất quá axit hoặc quá kiềm cũng cần tránh, và nên ưu tiên những chất có độ pH khoảng 5,5. Các thành phần phổ biến trong các chế phẩm mỹ phẩm là các chất thực vật có thể làm tăng nguy cơ kích ứng vì chúng có khả năng gây dị ứng cao. Một số loại thực vật đã được chứng minh là có khả năng gây dị ứng cao là dầu cây trà, keo ong, bạc hà, oải hương, địa y và lá henna. 74,75 Các hợp chất khác có khả năng gây ra tác dụng quang độc, dẫn đến bỏng rát và ban đỏ, bao gồm bergapten (còn gọi là 5-methoxypsoralen) và psoralen trong lá sung, và một furanocoumarin tự nhiên có trong dầu bergamot gây ra độc tính quang. 76-78 Các phản ứng dị ứng nghiêm trọng đã được quan sát thấy với hoa cúc La Mã (Matricaria recutita), ớt cayenne (Capsicum annuum) và echinacea (Echinacea angustifolia). 79,80Đối với những người có làn da nhạy cảm, nên tiến hành thử nghiệm an toàn trước khi sử dụng sản phẩm mỹ phẩm, chẳng hạn như Thử nghiệm phản ứng kích ứng lặp lại (Repeat Insult Patch Test). Đây là thử nghiệm kéo dài 1 tháng, đo lường các phản ứng kích ứng trong 10 ngày đầu và sự mẫn cảm dị ứng trong 10 ngày cuối. Các thành phần mỹ phẩm đã được chứng minh là an toàn trong các trường hợp như bệnh trứng cá đỏ, chàm và viêm da cơ địa cũng được cho là có lợi cho những người có làn da nhạy cảm. Chúng bao gồm niacinamide, chiết xuất cam thảo, cúc dại, trà xanh và lô hội. 81 Điều trị tại chỗ bằng niacinamide đã được chứng minh là cải thiện chức năng hàng rào lớp sừng và cũng làm giảm tình trạng mẩn đỏ ở những bệnh nhân bị lão hóa do ánh nắng mặt trời. 82Hydroxypropyl Chitosan và bột yến mạch dạng keo là những chất mỹ phẩm phổ biến khác có tác dụng bảo vệ hàng rào da và chống viêm. 83,84Các chất mỹ phẩm có đặc tính chống oxy hóa cũng có thể có lợi cho da nhạy cảm vì chúng làm giảm lượng phân tử gây stress oxy hóa trong da và kiềm chế cường độ của các chuỗi phản ứng gây viêm. Các chất này bao gồm vitamin C, chiết xuất trà (xanh, đỏ, trắng, đen), chiết xuất quả cà phê và caffeine, lô hội, nghệ, hoa cúc (bisabolol) và nấm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cuộc thảo luận Dữ liệu từ phòng thí nghiệm và lâm sàng cho thấy việc sử dụng mỹ phẩm chức năng là một lĩnh vực rất triển vọng, và tiềm năng ứng dụng của chúng trong điều trị nhiều bệnh lý và vấn đề thẩm mỹ là vô cùng phong phú. Các sản phẩm mỹ phẩm chức năng tuyên bố ảnh hưởng đến cấu trúc và chức năng của da phải đáp ứng các tiêu chuẩn chứng minh khoa học cao hơn so với các sản phẩm mỹ phẩm thông thường. Các tiêu chuẩn này bao gồm tối thiểu khả năng chứng minh ba câu hỏi chính do Tiến sĩ Albert Kligman đề xuất: hiểu rõ thành phần đó thẩm thấu vào da, cơ chế hoạt động được xác định rõ ràng và có tác dụng lâm sàng cụ thể khi sử dụng tại chỗ liên tục. Vì các sản phẩm mỹ phẩm chức năng chỉ được kỳ vọng mang lại những cải thiện nhỏ về vẻ ngoài của da, điều này tạo ra thách thức trong việc chứng minh hiệu quả so với nhóm đối chứng. Tuy nhiên, nhìn chung, các bằng chứng đều chỉ ra tác dụng có lợi của chúng trong việc bảo vệ chống lại tác hại của ánh nắng mặt trời, đảo ngược các dấu hiệu lão hóa, bảo vệ làn da nhạy cảm và làm sáng da. Quan trọng hơn, ngoài việc là các tác nhân độc lập, các liệu pháp mỹ phẩm cũng có thể được sử dụng như liệu pháp hỗ trợ cho lột da hóa học, laser và tiêm, giúp các liệu trình chống lão hóa ít đau hơn và cần ít thời gian hồi phục sau thủ thuật hơn. 85 Tình trạng tăng sắc tố sau viêm (PIH) có thể được giảm bớt với một số loại mỹ phẩm đã mô tả, chẳng hạn như axit ascorbic. 86 Retinoid bôi ngoài da được sử dụng trước 87 khi điều trị bằng laser xâm lấn có thể hỗ trợ tái tạo biểu mô và giảm ban đỏ. Bất chấp mọi hạn chế, việc nghiên cứu các hoạt chất được sử dụng trong các sản phẩm mỹ phẩm vẫn mang lại nhiều kết quả khả quan và hấp dẫn. Nghiên cứu đang diễn ra có thể nâng cao hiểu biết chung về cơ chế truyền tín hiệu ở da và cung cấp những hiểu biết sâu sắc hơn về cơ chế hoạt động của các quy trình thẩm mỹ hiện có. Các nghiên cứu về mỹ phẩm có thể cải thiện lĩnh vực này không chỉ bằng cách cung cấp bằng chứng về hiệu quả lâm sàng mà còn bằng cách sử dụng bằng chứng về gen, protein và mô học để xác định hiệu quả của chúng. Người tiêu dùng có thể tiếp cận nhiều lựa chọn không xâm lấn, tiết kiệm chi phí và thời gian hơn, phù hợp với nhu cầu và tình trạng da cụ thể của họ, và các bác sĩ lâm sàng có thể tiếp cận thông tin toàn diện để tư vấn và điều trị bệnh nhân của họ một cách phù hợp."
+          },
+          {
+            "type": "subheading",
+            "text": "CHƯƠNG 10"
+          },
+          {
+            "type": "paragraph",
+            "text": "Các thủ thuật thẩm mỹ khác Lindsey M. Voller, BA, Rachit Gupta, BS, Noora S. Hussain, BS, Charles E. Crutchfield III, MD, Javed A."
+          },
+          {
+            "type": "paragraph",
+            "text": ". Những điểm nổi bật của chương Shaik, PhD, MS, Maria K. Hordinsky, MD, Neil S. Sadick, MD, và Ronda S. Farah, MD Phương pháp mài da vi điểm sử dụng lực mài mòn cơ học nhẹ nhàng để làm phẳng lớp biểu bì bên ngoài, thúc đẩy quá trình trẻ hóa da và cải thiện thẩm mỹ. Tình trạng cellulite là một vấn đề thường gặp ở các bệnh nhân nữ tìm kiếm dịch vụ thẩm mỹ; các phương pháp điều trị bao gồm thuốc bôi, thuốc tiêm, phương pháp tách mô dưới da và sử dụng các thiết bị năng lượng khác nhau. Phương pháp lăn kim là một kỹ thuật thẩm mỹ sử dụng tổn thương cục bộ mô để kích thích tái tạo và hình thành collagen mới. Huyết tương giàu tiểu cầu có nhiều ứng dụng trong y học thẩm mỹ, bao gồm trẻ hóa da, điều trị rụng tóc và cải thiện vẻ ngoài của sẹo. Tẩy tế bào chết vi điểm Giới thiệu Phương pháp mài da vi điểm (Microdermabrasion - MDA) là một quy trình tẩy tế bào chết đơn giản, không phẫu thuật, sử dụng lực mài mòn cơ học nhẹ để làm phẳng lớp biểu bì bên ngoài.<sup> 1</sup> Những tổn thương bề mặt do MDA gây ra thúc đẩy quá trình trẻ hóa da và cải thiện vẻ ngoài thẩm mỹ khi mô lành lại. Monteleone lần đầu tiên mô tả việc sử dụng lâm sàng của MDA vào năm 1988 sau khi phương pháp này được phát triển tại Ý vào năm 1985. 2Kể từ đó, MDA đã trở thành một thủ thuật xâm lấn tối thiểu được thực hiện phổ biến trong nhiều môi trường lâm sàng khác nhau. Hiệp hội Phẫu thuật Thẩm mỹ Hoa Kỳ ước tính rằng MDA là thủ thuật trẻ hóa da được sử dụng rộng rãi thứ ba sau lột da hóa học và ánh sáng xung cường độ cao (IPL). 3MDA đã được sử dụng để giải quyết nhiều vấn đề thẩm mỹ, bao gồm tổn thương do ánh nắng mặt trời, nếp nhăn, tông màu và kết cấu da không đều, nám da, rạn da, lỗ chân lông, xóa hình xăm và sẹo mụn nông. 1,4,5MDA cũng đã được chứng minh là cải thiện khả năng hấp thụ qua da của một số loại thuốc thông qua việc tăng tính thấm của hàng rào da. 6Phần này cung cấp tổng quan về mài da vi điểm và tiện ích hiện tại của nó trong thực hành lâm sàng. Thiết bị Các thiết bị MDA được phân loại là thiết bị loại I và được Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) miễn trừ. 7MDA truyền thống bao gồm hai yếu tố chính tạo thành một vòng kín."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hệ thống bao gồm: một bộ phận mài mòn, tẩy tế bào chết và một bơm chân không hoặc nguồn khí nén (Hình 10.1). 5Bộ phận mài mòn có thể chứa các tinh thể trơ—thường là oxit nhôm—được bắn lên da dưới áp suất âm từ một tay cầm có thể khử trùng hoặc dùng một lần. Các tinh thể được bắn ra sau đó truyền năng lượng động học của chúng đến lớp sừng, gây ra sự bong tróc tế bào sừng và loại bỏ các mảnh vụn trên bề mặt. 1,5Ngoài ra, các hệ thống không chứa tinh thể sử dụng tay cầm hoặc lông bàn chải có gắn kim cương hoặc tinh thể làm chất kích thích mài mòn (Bảng 10.1). Mức độ mài mòn có thể thay đổi tùy thuộc vào độ thô của tay cầm. Lực hút chân không đồng thời thu gom các mảnh vụn khi thiết bị di chuyển dọc theo da."
+          },
+          {
+            "type": "image",
+            "file": "img_090.jpg",
+            "width": 997,
+            "height": 600,
+            "figureCode": "Hình tr.240",
+            "caption": "HÌNH 10.1 Sơ đồ mô tả một thiết bị mài da vi điểm điển hình.",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Ảnh do Tiến sĩ Ronda S. Farah, Khoa Da liễu, Đại học Minnesota, MN, Hoa Kỳ cung cấp.) Bảng 10.1 So sánh giữa thiết bị có tinh thể và thiết bị không có tinh thể Các thiết bị tinh Thiết bị không tinh thể Môi trường mài mòn thể: Tinh thể trơ (ví dụ: oxit nhôm hoặc clorua natri) Tay cầm được đính kim cương hoặc pha lê Đầu mài mòn trực tiếp tẩy tế bào chết và làm tổn thương bề mặt da. Rủi ro phải các hạt nhỏ, trầy xước giác mạc."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ngoài việc loại bỏ lớp sừng, MDA còn gây ra sự phân bố lại các thể sắc tố trong da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cơ chế Các tinh thể bắn vào da, gây bong tróc tế bào sừng. Tăng nguy cơ hít Không có nguy cơ hít phải bụi mịn hoặc trầy xước giác mạc."
+          },
+          {
+            "type": "paragraph",
+            "text": "bì và làm phẳng ranh giới biểu bì-hạ bì cũng đã được báo cáo. 1,8-10 Tăng mật độ collagen biểu 1,8,11Rajan et al. đã chứng minh sự gia tăng độ ẩm của lớp sừng đồng thời giảm mất nước qua biểu bì 1 tuần sau MDA, cho thấy chức năng hàng rào da được cải thiện liên quan đến thủ thuật 12 này. Chức năng thông qua việc tăng cường sản xuất ceramide cũng Cải thiện hàng rào lipid đã được ghi nhận. 13Tác dụng kết hợp của MDA cải thiện tính thẩm mỹ khi da trải qua quá trình tái tạo. Kể từ khi hệ thống MDA đầu tiên được giới thiệu vào năm 1985, các thiết bị đã phát triển đáng kể. Các hệ thống không sử dụng tinh thể đang dần thay thế các thiết bị phun sương tinh thể truyền thống do giảm nguy cơ kích ứng mắt và hít phải các hạt.<sup> 14</sup> Một số thiết bị cũng tích hợp việc sử dụng thuốc bôi ngoài da để tăng cường khả năng hấp thụ thuốc qua da. Một số tác giả đã sử dụng các hợp chất có trọng lượng phân tử thấp như vitamin C và 5-fluorouracil kết hợp với MDA; tuy nhiên, cần thêm các nghiên cứu để điều tra mục đích này. <sup>6,15</sup> Đặc biệt, các thiết bị sử dụng tại nhà đang trở nên vô cùng phổ biến đối với người tiêu dùng sản phẩm chăm sóc da, và hiện nay có rất nhiều lựa chọn trên thị trường. Mặc dù các thiết bị này thường được coi là ít xâm lấn hơn so với các hệ thống điều trị tại phòng khám, bệnh nhân nên cân nhắc thực hiện một buổi khám tiền điều trị với bác sĩ da liễu được chứng nhận để đảm bảo họ là ứng cử viên phù hợp. Một phương pháp thay thế không dùng tinh thể khác là kỹ thuật hydradermabrasion đang được phát triển gần đây. Hydradermabrasion sử dụng hệ thống mài mòn bao gồm dung dịch gốc oxy và nước, làm sạch bằng áp lực hút và MDA để tẩy tế bào chết lớp biểu bì ngoài. <sup>16</sup> Thông qua hydradermabrasion, các vi kênh được mở rộng trong lớp biểu bì và lớp hạ bì đồng thời cung cấp độ ẩm cho da. Tác dụng của hydradermabrasion đã được nghiên cứu trong một thử nghiệm năm 2008 của Freedman và cộng sự.<sup> 17</sup> Mười tình nguyện viên nữ khỏe mạnh đã trải qua sáu buổi điều trị hydradermabrasion với huyết thanh chống oxy hóa polyphenol cách nhau 7 đến 10 ngày, trong khi 10 tình nguyện viên khác chỉ nhận được huyết thanh chống oxy hóa. Sinh thiết da cho thấy độ dày biểu bì và lớp hạ bì nhú tăng lên đáng kể so với trước khi điều trị ở nhóm hydradermabrasion + huyết thanh chống oxy hóa; sự thay đổi không đáng kể ở nhóm chỉ dùng huyết thanh. <sup>17</sup> Việc sử dụng chất chống oxy hóa polyphenol tại chỗ trong trường hợp này có thể tăng cường hiệu quả điều trị tổng thể của MDA, dẫn đến những cải thiện lâm sàng tốt hơn về nếp nhăn, kết cấu da, kích thước lỗ chân lông và tăng sắc tố. 18. Khi phương pháp mài da bằng nước ngày càng phổ biến, nó có thể sẽ trở thành một phương pháp thay thế thường quy cho phương pháp MDA Tuy nhiên, các tài liệu hiện có về kỹ thuật này còn rất ít và cần được nghiên cứu thêm. Các trường hợp sử dụng được báo cáo: Nhiều bệnh nhân là ứng cử viên phù hợp cho phương pháp MDA do tính chất ít xâm lấn và độ an toàn tổng thể tuyệt vời của nó. Thật vậy, MDA có thể được thực hiện an toàn trên bất kỳ loại da Fitzpatrick nào (I-VI), mặc dù các tác giả đã đề xuất nên tiến hành thận trọng hơn đối với những bệnh nhân có tông màu da sẫm hơn (loại IV-VI) để giảm nguy cơ thay đổi 5 sắc tố sau viêm. Vì hiệu quả của thủ thuật phụ thuộc phần lớn vào vấn đề da hiện tại, các bác sĩ nên lựa chọn bệnh nhân dựa trên khả năng đáp ứng điều trị dự kiến. Tuy nhiên, hiện có rất ít thử nghiệm lâm sàng được thiết kế tốt để đánh giá MDA và so sánh hiệu quả của nó với các thủ thuật xâm lấn tối thiểu khác. 1Trong số các bằng chứng hiện có, dường như bệnh nhân có Các vấn đề về da bề ngoài—như nếp nhăn trên mặt, nếp nhăn nhỏ, da xỉn màu, lỗ chân lông to và/hoặc các vấn đề về kết cấu da—có khả năng được hưởng lợi nhiều nhất từ phương pháp điều trị MDA. 7,19,20MDA có thể hữu ích trong điều trị một số trường hợp sẹo mụn nhưng có thể cần thời gian điều trị dài hơn và/ hoặc loại bỏ mô sâu hơn. 9,21Cũng đã có báo cáo về những cải thiện nhẹ đến trung bình đối với rạn da. 1Bằng chứng về hiệu quả của MDA trong điều trị mụn trứng cá, rối loạn sắc tố như nám da và các rối loạn ban đỏ bao gồm bệnh trứng cá đỏ và giãn mao mạch còn chưa thống nhất. 14,19,22,23Do đó, bệnh nhân quan tâm đến việc điều trị MDA nên được tư vấn thích hợp về chỉ định điều trị, các lựa chọn thay thế, rủi ro và lợi ích; điều quan trọng là phải đặt ra những kỳ vọng thực tế trước buổi điều trị đầu tiên của bệnh nhân. Hơn nữa, cần tiến hành khai thác kỹ lưỡng tiền sử bệnh và khám da liễu để đảm bảo không có chống chỉ định nghiêm trọng nào đối với việc điều trị. Một yếu tố cần cân nhắc thêm khi lập kế hoạch điều trị đa thuốc (MDA) với những bệnh nhân quan tâm là chi phí điều trị. Là một thủ thuật thẩm mỹ, MDA thường không được các công ty bảo hiểm chi trả và giá cả có thể khác nhau tùy thuộc vào nhà cung cấp dịch vụ, khu vực địa lý và phạm vi/thời gian điều trị. Chi phí điều trị ước tính có thể từ 100 đô la trở lên và giá cả rất khác nhau trên khắp Hoa Kỳ. Ngoài ra, nên thực hiện nhiều buổi điều trị để đạt hiệu quả tối đa. 14Chi phí ước tính tổng cộng cần được thảo luận trước với bệnh nhân để đảm bảo họ hiểu rõ các vấn đề tài chính trước khi bắt đầu kế hoạch điều trị. Kỹ thuật MDA được thực hiện trong môi trường lâm sàng và phi lâm sàng ngoại trú (ví dụ: phòng khám, thẩm mỹ viện và spa y tế) bởi nhiều chuyên gia được đào tạo—bao gồm bác sĩ da liễu, bác sĩ phẫu thuật thẩm mỹ, y tá và chuyên viên thẩm mỹ được cấp phép (Hình 10.2). Không cần gây tê tại chỗ, và nên ngừng thủ thuật nếu bệnh nhân cảm thấy khó chịu quá mức. Quy trình vận hành chung được điều chỉnh từ Small et al. và Karimipour et al. được nêu trong Bảng 10.2, 14,19 mặc dù kỹ thuật tiêu chuẩn có thể khác nhau đáng kể tùy thuộc vào người thực hiện. Kỹ thuật điều trị cũng sẽ khác nhau tùy thuộc vào khuyến nghị của nhà sản xuất thiết bị. Lưu ý rằng quá trình bào mòn bề mặt có thể được điều chỉnh thông qua việc thay đổi kích thước đầu thiết bị, kích thước hạt, số lần đi qua, tốc độ di chuyển của đầu dò, độ sâu mài mòn, tốc độ dòng tinh thể, thời 6 gian tiếp xúc và áp suất chân không."
+          },
+          {
+            "type": "image",
+            "file": "img_091.jpg",
+            "width": 997,
+            "height": 666,
+            "figureCode": "Hình tr.243",
+            "caption": "HÌNH 10.2 Ảnh chụp mô tả quy trình mài da vi điểm điển hình. (Ảnh do Tiến sĩ cung cấp)",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Charles E Crutchfield III, Phòng khám Da liễu Crutchfield, Eagan, MN.) Bảng 10.2 Mô tả các bước chuẩn bị và kỹ thuật điều trị mài da vi điểm điển hình."
+          },
+          {
+            "type": "paragraph",
+            "text": "1-2 tuần trước khi tiến Hãy cân nhắc ngừng sử dụng các sản phẩm gây kích ứng da (ví dụ: retinoid, axit glycolic). hành thủ thuật Cân nhắc điều trị dự phòng herpes và thủy đậu ở những bệnh nhân có tiền sử nhiễm virus herpes simplex (HSV) hoặc virus varicella zoster (VZV). Ngày tiến hành thủ thuật Bệnh nhân đồng ý Xác nhận bệnh nhân không tắm nắng gần đây. Kiểm tra da xem có nhiễm trùng đang hoạt động, mụn mủ nặng, khối u ác tính trên da tại khu vực điều trị và các bệnh lý da liễu khác hay không. Thu thập ảnh chụp cơ bản. Nên thử nghiệm trên một vùng da nhỏ không được điều trị (đặc biệt là đối với những người có loại da Fitzpatrick cao hơn)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thủ tục Cung cấp kính bảo hộ. Làm sạch sự chuẩn bị da và loại bỏ chất béo trên vùng điều trị. Để vùng điều trị khô hoàn toàn. Chọn cài đặt điều trị của thiết bị. Các thông số được khuyến nghị tùy thuộc vào thiết bị đang sử dụng; hãy làm theo hướng dẫn của nhà sản xuất. Thủ tục Xác nhận cài đặt điều trị của thiết bị Đặt tay cầm của thiết bị lên da. Hãy xem xét việc áp dụng lực căng và áp lực đều, liên tục. Thực hiện các lượt đi theo khuyến nghị của nhà sản xuất; người ta đề xuất sử dụng ba lượt đi theo các 18 hướng khác nhau. Theo dõi bệnh nhân Nên giảm lực hút và áp suất ở những vùng da mỏng hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Theo dõi liên tục bệnh nhân để phát hiện các dấu hiệu khó chịu quá mức, kích ứng hoặc xuất hiện ngay các nốt xuất huyết/ban xuất huyết. Tiếp tục cho đến khi kết thúc điều trị với tình trạng ban đỏ nhẹ. Sau thủ thuật Dùng khăn ẩm lau sạch bụi bẩn. Thoa kem dưỡng ẩm và kem chống nắng phổ rộng. Khuyên bệnh nhân tránh các chất gây kích ứng da (ví dụ: retinoid, axit glycolic) trong 1-2 tuần. Khử trùng hoặc tiệt trùng thiết bị theo khuyến cáo của nhà sản xuất."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hướng dẫn chăm sóc sau điều trị cũng có thể khác nhau tùy thuộc vào các thông số điều trị. Tương tự như các phương pháp điều trị bằng laser, việc sử dụng kem dưỡng ẩm, kem chống nắng, tránh các chất gây kích ứng và tránh tiếp xúc trực tiếp với ánh nắng mặt trời thường được khuyến cáo. Kết quả rõ rệt hơn có thể đạt được thông qua nhiều buổi điều trị trong thời gian dài hơn; điều trị hàng tuần hoặc hai tuần một lần trong 4 đến 6 tuần thường được khuyến cáo để thấy được sự cải thiện rõ rệt. Sau khi hoàn thành kế hoạch điều trị, các buổi điều trị bổ sung có thể được thực hiện riêng cho từng cá nhân để duy trì và/hoặc tăng cường kết quả. Những lời khuyên hữu ích về điều trị Trong các lần điều trị riêng biệt, bệnh nhân có thể được đề nghị các thủ thuật thẩm mỹ bổ trợ, bao gồm các thiết bị dựa trên ánh sáng, chất tiêm, lột da hóa học và làm săn chắc da. Điều này có thể tăng cường hiệu quả điều trị tổng thể. Tuy nhiên, các tác giả không khuyến cáo thực hiện các thủ thuật này cùng ngày với MDA. Rủi ro và chống chỉ định Là một thủ thuật xâm lấn tối thiểu, MDA nhìn chung rất an toàn với nguy cơ biến cố bất lợi nghiêm trọng thấp. Các biến chứng nhỏ bao gồm đau nhức tại vị trí điều trị, phù nề và bầm tím. Bệnh nhân nên được tư vấn rằng có thể xuất hiện tình trạng đỏ nhẹ ngay sau thủ thuật, nhưng tình trạng này sẽ giảm dần trong vòng 1 đến 5 ngày. <sup>14</sup> Đối với tình trạng đỏ da nghiêm trọng, có thể chườm đá và xem xét sử dụng steroid tại chỗ. Bệnh nhân cũng có thể cảm thấy khó chịu và tê nhẹ thoáng qua. Tuy nhiên, không nên mong đợi cảm giác đau và cần báo ngay cho bác sĩ điều trị. Thiếu biện pháp bảo vệ mắt thích hợp có thể dẫn đến kích ứng giác mạc. <sup>19</sup> Tương tự như các thủ thuật phẫu thuật da liễu khác, có thể xảy ra bầm tím quá mức nếu bệnh nhân có làn da đặc biệt mỏng hoặc đang dùng thuốc chống kết tập tiểu cầu hoặc thuốc chống đông máu tại thời điểm thực hiện thủ thuật. Sẹo và trầy xước hiếm gặp nhưng có thể xảy ra nếu MDA được thực hiện với các thiết lập điều trị quá mạnh. Cũng như bất kỳ thủ thuật da liễu nào khác, bác sĩ nên cảnh báo bệnh nhân về nguy cơ giảm sắc tố và tăng sắc tố. Tự lây nhiễm các bệnh nhiễm trùng do virus (ví dụ: virus herpes simplex, mụn cóc, u nhú lây nhiễm) có thể xảy ra; một số tác giả đề xuất điều trị dự phòng trước bằng acyclovir hoặc valacyclovir ở những bệnh nhân có tiền sử nhiễm herpes simplex hoặc thủy đậu. 14 Các thiết bị luôn phải được làm sạch kỹ lưỡng hoặc khử trùng sau khi sử dụng để tránh lây truyền bệnh truyền nhiễm. Đối với nhân viên Thưa các thành viên, đã có ý kiến cho rằng việc hít phải tinh thể oxit nhôm có thể liên quan đến nguy cơ mắc bệnh xơ phổi hoặc chứng mất trí nhớ Alzheimer. Cần nghiên cứu thêm để xác 9,19 định mối quan hệ trực tiếp này. Các chống chỉ định đối với MDA bao gồm, nhưng không giới hạn ở, mang thai hoặc cho con bú, nhiễm trùng đang hoạt động, tổn thương đang phát triển hoặc chảy máu, tiền sử sẹo lồi hoặc sẹo phì đại, suy giảm miễn dịch, teo da, rối loạn đông máu, các bệnh da liễu ở vùng điều trị, ung thư da ở vùng điều trị và mụn trứng cá mủ nặng. 14Mặc dù mài da đã được thảo luận trong hướng dẫn đồng thuận về isotretinoin năm 2017 của Waldman và cộng sự trên tạp chí Phẫu thuật 24 Da liễu, nhưng việc sử dụng isotretinoin kết hợp với MDA lại không được đề cập rõ ràng. Phần kết luận Phần này đã nêu bật hiệu quả lâm sàng của phương pháp mài da vi điểm (microdermabrasion), một thủ thuật xâm lấn tối thiểu sử dụng lực mài cơ học để tái tạo lớp ngoài cùng của biểu bì, thúc đẩy sự hình thành collagen và cải thiện thẩm mỹ khi da lành lại. Từ khi được giới thiệu lần đầu, MDA đã nhanh chóng trở thành một thủ thuật thẩm mỹ thường quy có thể được áp dụng trong nhiều môi trường ngoại trú khác nhau. Nhiều bệnh nhân là ứng cử viên phù hợp cho MDA do nguy cơ tác dụng phụ thấp, mặc dù các thử nghiệm lâm sàng còn hạn chế do tình trạng miễn trừ của FDA. Cần nghiên cứu thêm để xác định nhóm bệnh nhân phù hợp nhất có thể hưởng lợi từ điều trị. Điều trị cellulite Giới thiệu Còn được gọi là chứng loạn dưỡng mỡ kiểu nữ, chứng phù nề mỡ, chứng xơ cứng mô mỡ phù nề và chứng xơ cứng mô mỡ dạng nốt, cellulite được đặc trưng bởi sự lõm hoặc nổi cục không đều trên da (Hình 10.3). 25-28 Cellulite cực kỳ phổ biến ở phụ nữ; tài liệu đã chỉ ra rằng khoảng 85% đến 98% phụ nữ thuộc mọi chủng tộc đều trải qua một số dạng cellulite trong đời. 25,29,30 Tuy nhiên, các ấn phẩm gốc nghiên cứu về tỷ lệ mắc cellulite còn thiếu. Cellulite xảy ra ít thường xuyên hơn ở nam giới với tỷ lệ mắc từ 1% đến 2%, thường chỉ xảy ra ở nam giới mắc các bệnh lý có biểu hiện thiếu hụt androgen tương đối như hội chứng Klinefelter và suy sinh dục bẩm sinh. 30-33 Mặc dù tỷ lệ mắc cellulite cao, dữ liệu về dịch tễ học lại rất ít; tuy nhiên, người ta cho rằng nó phổ biến hơn ở phụ nữ da trắng so với phụ nữ châu Á. 30. Tình trạng cellulite thường xuất hiện ở phụ nữ trong độ tuổi từ 20 đến 30, nhưng một số phụ nữ cũng có thể nhận thấy ngay sau tuổi dậy thì, thậm chí sớm nhất là từ 15 tuổi. 31"
+          },
+          {
+            "type": "image",
+            "file": "img_092.jpg",
+            "width": 997,
+            "height": 801,
+            "figureCode": "Hình tr.246",
+            "caption": "HÌNH 10.3 Hình ảnh này minh họa một phụ nữ 34 tuổi bị cellulite, biểu hiện bằng các vết lõm và nốt sần không đều. (Ảnh do Tiến sĩ Charles E Crutchfield III, Crutchfield Dermatology, Eagan, MN cung cấp.)",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khi tìm kiếm trên PubMed, các bài báo gốc nghiên cứu về ảnh hưởng của cellulite đến chất lượng cuộc sống còn hạn chế. Trong một nghiên cứu do Hexsel và cộng sự thực hiện (được xuất bản trong Cellulite: Pathophysiology and Treatment của Goldman) đánh giá 62 bệnh nhân nữ bị cellulite trong độ tuổi từ 18 đến 45, 70% số người tham gia báo cáo rằng cellulite “ảnh hưởng rất nhiều đến cuộc sống của họ” .34 Được công bố dưới dạng tóm tắt và cũng được xuất bản trong Cellulite: Pathophysiology and Treatment của Goldman, Hexsel và cộng sự một lần nữa đánh giá 50 tình nguyện viên nữ và nhận thấy rằng cellulite khiến phụ nữ phải hạn chế các hoạt động ngoài trời, loại quần áo mặc, dẫn đến cảm giác tự ti và gây ra nỗi sợ hãi về sự chú ý và phán xét của chồng.35 Tuy nhiên, thông tin chi tiết đầy đủ của nghiên cứu này không có sẵn. Cần có thêm các nghiên cứu để định lượng ảnh hưởng của cellulite đến chất lượng cuộc sống. Mặc dù thuật ngữ “cellulite” lần đầu tiên được người Pháp đặt ra vào giữa những năm 1800, nhưng tình trạng này lần đầu tiên được nghiên cứu vào năm 1920 và được các nhà khoa học Pháp Alquier và Paviot cho là một bất thường trong quá trình chuyển hóa nước. 32,36 Phải mất thêm 50 năm nữa, khái niệm về cellulite mới đến được với các hộ gia đình trên khắp Hoa Kỳ, nhờ một cuốn sách vô cùng nổi tiếng có tựa đề Cellulite: Those Lumps, Bump, and Bulges You Couldn't Lose Before, về cellulite do Nicole Ronsard, chủ một thẩm mỹ viện ở New York, xuất bản. 37,38 Cellulite đã trở thành một phần của văn hóa đại chúng vào những năm 1970, thúc đẩy sự phát triển của cả một ngành công nghiệp tập trung vào việc điều trị cellulite."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều trị tình trạng này. Các phương pháp điều trị cellulite sớm nhất tập trung vào việc cải thiện lưu thông bạch huyết và tuần hoàn máu đến các vùng bị ảnh hưởng, thường bao gồm sự kết hợp của các liệu pháp vật lý, chẳng hạn như massage và kem chống cellulite bôi ngoài da. 31Các phương pháp điều trị đã dần phát triển để tập trung vào các bất thường về cấu trúc được thấy trong cellulite. 31 Trong thế kỷ 21, điều trị cellulite đã trở thành một ngành công nghiệp lớn và vẫn đang phát triển nhanh chóng trên toàn thế giới. Một số loại phương pháp điều trị chính đã phát triển trong vài thập kỷ qua: giảm áp vật lý, liệu pháp bôi ngoài da, sóng cao tần, liệu pháp sóng âm, siêu âm vi mô, đông lạnh mỡ, tiêm và cắt bỏ mô dưới da. Mặc dù nhiều phương pháp điều trị này đã được chứng minh hiệu quả trong điều trị cellulite, nhưng một số phương pháp khác được sử dụng ngoài chỉ định và bao gồm một số loại chính: sự kết hợp giữa liệu pháp vật lý và bôi ngoài da, thiết bị sóng cao tần, cắt bỏ mô dưới da và các phương pháp điều trị bằng tiêm. Chi phí điều trị cho bệnh nhân có thể khá cao. Hiện chưa có dữ liệu được đánh giá bởi các chuyên gia về chi phí trung bình của bệnh nhân khi điều trị cellulite. Tuy nhiên, các trang web trực tuyến đăng tải đánh giá của cộng đồng và chi phí cho các thủ thuật thẩm mỹ phổ biến cho thấy trung bình mỗi bệnh nhân điều trị cellulite chi khoảng 1.650 đô la, nhưng có thể lên đến 5.000 đô 39 la. Goldman và Hexsel mô tả cellulite là một trạng thái sinh lý hơn là bệnh lý; người ta cho rằng mục đích của cellulite là để đảm bảo lượng mô mỡ dự trữ đầy đủ ở phụ nữ sau tuổi dậy thì nhằm đảm bảo đủ calo cho các trạng thái cần nhiều năng lượng như mang thai và cho con bú. 40Nguyên nhân gây ra cellulite vẫn chưa được hiểu rõ, nhưng có rất nhiều yếu tố nguy cơ đã biết gây ra khuynh hướng phát triển cellulite. Ngoài yếu tố di truyền, tuổi tác ngày càng tăng, giới tính nữ khi sinh, chủng tộc da trắng, estrogen, thai kỳ, các thay đổi nội tiết tố khác, chế độ ăn quá nhiều carbohydrate và lối sống ít vận động cũng là những yếu tố nguy cơ. 27,31,36 Tất cả đều có liên quan đến sự phát triển của cellulite (Bảng 10.3). Bảng 10.3 Các yếu tố nguy cơ được đề xuất đối với chứng cellulite 31,36 Di truyền học 41 Sự biến đổi trong ACE và HIF1A 42 Khả năng giảm biểu hiện gen adiponectin Thông tin nhân khẩu học 31,33 Bệnh nhân sau tuổi dậy thì 43 Tuổi tác tăng lên Giới tính nữ khi sinh 32,33,40,43 Hormones 36 Estrogen, có thể thúc đẩy quá trình tạo mỡ. 36 Mang thai và cho con bú 36 Insulin thúc đẩy quá trình sản sinh mô mỡ ròng."
+          },
+          {
+            "type": "paragraph",
+            "text": "36 Prolactin làm trầm trọng thêm tình trạng cellulite thông qua hiện tượng phù nề cục bộ. Dinh dưỡng Chế độ ăn nhiều carbohydrate 30,36 31,36 Tăng cao hơn ở phụ nữ da trắng (so với phụ nữ châu Á hoặc người Mỹ gốc Phi) Chế độ ăn nhiều muối làm trầm trọng thêm tình trạng cellulite do tăng khả năng giữ nước 36,44 Các yếu tố xã hội 36 Lối sống ít vận động Sử dụng rượu 36 36,43 Chỉ số khối cơ thể (BMI) tăng cao 36 Việc sử dụng thuốc lá có liên quan đến sự gia tăng tỷ lệ mắc chứng cellulite."
+          },
+          {
+            "type": "paragraph",
+            "text": "ACE, enzyme chuyển đổi angiotensin; HIF1A, yếu tố gây cảm ứng thiếu oxy 1-alpha."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cơ chế bệnh sinh của sự hình thành cellulite vẫn còn gây tranh cãi và chưa được làm sáng tỏ một cách dứt khoát, mặc dù đã có một số giả thuyết chính: sự khác biệt về mặt giải phẫu giữa hai giới, sự lỏng lẻo của mô liên kết, và rối loạn chức năng mạch máu và bạch huyết. 30Ban đầu được mô tả bởi Nürnberger và Müller, các tiểu thùy mỡ dưới da nhô ra lớp biểu bì bên trên được gọi là \"nhú mỡ\" ở phụ nữ có kích thước lớn hơn và nằm thẳng đứng hơn so với các tiểu thùy mỡ ở nam giới. 33,43Tuy nhiên, các nghiên cứu khác đã tìm thấy mối tương quan không rõ ràng giữa mức độ thoát vị của tiểu thùy mỡ và sự xuất hiện của cellulite. 33,45-47Pierard và cộng sự đề xuất rằng thay vào đó, sự kéo căng theo chiều dọc của lớp hạ bì dẫn đến sự lỏng lẻo của mô liên kết, tạo điều kiện thuận lợi cho sự hình thành nhú mỡ và sự xuất hiện của cellulite. 45Trong khi đó, các nghiên cứu khác đề xuất vai trò của các bất thường trong dòng chảy bạch huyết, viêm mãn tính và phù nề cục bộ trong sự phát triển của cellulite. 30,36,48,49 Trên thực tế, sự phát triển của cellulite khá phức tạp và có thể liên quan đến sự kết hợp của cả ba con đường này."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đánh giá lâm sàng và khám thực thể Theo mô tả của Goldman và Hexsel, cellulite là một tình trạng sinh lý phổ biến hơn ở phụ nữ. 25,29,40 Cellulite thường không có triệu chứng ở phụ nữ; tuy nhiên, hội chứng XXY, suy sinh dục và liệu pháp hormone cho bệnh ung thư tuyến tiền liệt có thể dẫn đến cellulite ở nam giới. 30-33 Trong quá trình khám thực thể, vùng da nghi ngờ bị cellulite cần được bác sĩ đánh giá để phân biệt với béo phì hoặc các quá trình khác bắt chước cellulite. Mặc dù béo phì và cellulite có thể trông giống nhau, nhưng cellulite có xu hướng xuất hiện nhiều hơn ở da vùng bụng, vùng chậu, mông và chi dưới. 27 Các bất thường khác có thể trông giống cellulite và cần được xem xét trong chẩn đoán phân biệt bao gồm phù mỡ, phù bạch huyết, teo mỡ hoặc nếp gấp dưới mông. 31,50 Điều quan trọng là các bác sĩ cần hiểu rõ sự khác biệt giữa cellulite và các biểu hiện trên da liên quan đến các quá trình bắt chước cellulite, vì các phương pháp điều trị cellulite có thể dẫn đến tình trạng các bệnh lý về da khác trở nên trầm trọng hơn. 31 Có một số phương pháp để đánh giá bệnh nhân bị cellulite. Khám bệnh nhân khi đứng có thể làm cho cellulite bên dưới trở nên rõ ràng hơn. 26Một thử nghiệm véo hoặc co cơ cũng có thể được thực hiện để làm cho cellulite bên dưới nổi bật hơn. 26Nên chụp ảnh độ phân giải cao trước khi bắt đầu bất kỳ phương pháp điều trị nào, để ghi lại hiệu quả hoặc sự thiếu đáp ứng với điều trị. và tư thế cơ thể trong khi chụp ảnh 31 được giữ càng nhất quán càng tốt; Nikolas và Điều quan trọng là phải đảm bảo ánh sáng, phông nền, cộng sự đã phác thảo một phương pháp chụp ảnh tiêu chuẩn cho cellulite. 31,51,52Các công cụ chẩn đoán như chụp cộng hưởng từ hai chiều (2D) và siêu âm cũng đã được sử dụng để đánh giá cellulite. 26 Phân loại mức độ cellulite Mức độ nghiêm trọng của cellulite có thể được phân loại bằng nhiều thang đo khác nhau; hai thang đo thường được sử dụng là Thang đo Nürnberger-Müller và Thang đo Khảo sát Cellulite (CSS). 33,53,54 Thang đo Nürnberger-Müller, một trong những thang đo đầu tiên được thiết kế để phân loại cellulite, mô tả mức độ nghiêm trọng của cellulite dựa trên vị trí có thể nhìn thấy và dựa trên phản ứng với thử nghiệm véo hoặc co cơ. 33,47 CSS là một thang đo mới hơn, kết hợp các đặc điểm hình thái khác ngoài các đặc điểm được đánh giá như một phần của Thang đo Nürnberger-Müller. CSS kết hợp năm yếu tố vào điểm số tổng thể: số lượng vết lõm, độ sâu của vết lõm, độ chùng da, hình thái của các thay đổi trên da và Thang đo Nürnberger-Müller. 54 Dựa trên điểm số CSS tổng thể, các phương pháp điều trị khác nhau có thể được xem xét cho từng bệnh nhân. Gần đây nhất, các thang đo mới được gọi là “Vết lõm cellulite - Khi nghỉ ngơi” và “Vết lõm cellulite - Khi vận động” đã được Hexsel và cộng sự phát triển và xác nhận. 55Tác động của cellulite đối với bệnh nhân cũng có thể được đo lường thông qua ảnh hưởng đến chất lượng cuộc sống; một cách để đánh giá điều này là khảo sát CelluQOL, được Hexsel và cộng sự tạo ra vào năm 2011. 35,56 Các biện pháp can thiệp (Bảng 10.4) Bảng 10.4 Tổng quan về các phương pháp điều trị cellulite Giải nén vật lý Thuốc bôi ngoài da Tần số vô tuyến Sóng âm Massage Massage bằng phương pháp hút chân không và tác động lên mô (ví dụ: Endermologie®) Methylxanthine Retinoid kem thảo dược Điện cực đơn cực (ví dụ: Thermage®, Exilis®, TruScuplt®) Lưỡng cực (ví dụ: Profound®, VelaShape®, VelaSmooth®) Đa cực (ví dụ: Venus Freeze®, Venus Legacy®) Đơn cực (ví dụ: Accent®) Ví dụ: Cellactor®, Z-wave® Siêu âm vi tiêu điểm có hình ảnh hóa Ví dụ: UltraShape®, Ultherapy® Cryolipolysis Thuốc tiêm Liệu pháp Carboxy Cắt bỏ Ví dụ, CoolSculpt® Collagenase Chất độn Phosphatidylcholine Hút chân không bằng tay (ví dụ: Cellfina®) Laser (Cellulaze®) Lưu ý: Mặc dù nhiều phương pháp điều trị này đã được FDA (Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ) phê duyệt cụ thể để điều trị cellulite, nhưng một số phương pháp khác thì không và thay vào đó được sử dụng ngoài chỉ định để điều trị cellulite."
+          },
+          {
+            "type": "paragraph",
+            "text": "Liệu pháp giảm áp vật lý Một trong những phương pháp điều trị cellulite lâu đời nhất chỉ đơn giản là bằng thao tác vật lý, bao gồm massage truyền thống. Những tiến bộ gần đây về thiết bị đang kết hợp massage áp lực dương với áp lực âm được cung cấp bởi công nghệ hỗ trợ hút chân không. 26,47Với tác dụng phụ và chống chỉ định tối thiểu, liệu pháp massage được cho là giúp dẫn lưu dịch bạch huyết và cải thiện lưu lượng máu cục bộ, cải thiện vẻ ngoài của cellulite. 26Thiết bị massage được FDA chấp thuận phổ biến nhất trên thị trường để điều trị cellulite là Endermologie® (LPG Systems, Valence, Pháp), một thiết bị bao gồm sự kết hợp giữa massage mô, lăn và thao tác. 57,58Thuật ngữ Endermologie® bắt nguồn từ các từ “ende” và “derm”, có nghĩa là bên dưới và da, tương ứng. 58Endermologie®, một thiết bị cầm tay bao gồm một ngăn hút chân không và hai con lăn mô, nhằm mục đích huy động mô sâu và mỡ dưới da bằng cách cung cấp áp lực âm và thao tác mô. 57,58Phương pháp điều trị điển hình bao gồm mười buổi, mỗi buổi 45 phút, hai lần một tuần, cho đến khi thấy sự cải thiện về tình trạng cellulite. 30,57,58Mặc dù là một phương pháp điều trị cellulite phổ biến, nhưng dữ liệu về hiệu quả còn hạn chế. Một số nghiên cứu cho thấy sự cải thiện nhẹ về cellulite, 57,58trong khi những nghiên cứu khác lại cho thấy không có sự khác biệt đáng kể về mặt thống kê. 59Collis và cộng sự đã tiến hành một nghiên cứu trên 52 phụ nữ bị cellulite, phân ngẫu nhiên họ vào hai nhóm điều trị gồm Endermologie® và kem bôi aminophylline. Chỉ có 10 trong số 35 phụ nữ được điều trị bằng Endermologie® cho thấy sự cải thiện về tình trạng cellulite khi được đánh giá bởi chính những người tham gia nghiên cứu. Không tìm thấy ý nghĩa thống kê nào đối với cả kem bôi aminophylline hoặc Endermologie®. 59Việc đánh giá sự cải thiện của các nhà nghiên cứu không đạt đến mức hiệu quả này. Kutlubay và cộng sự mô tả sự giảm đáng kể về mặt thống kê trong mức độ cellulite, cũng như chu vi cơ thể trung bình. Gulec cũng chứng minh sự giảm nhẹ đáng kể về mặt thống kê trong mức độ cellulite. Tình trạng giảm cân và hydrat hóa của bệnh nhân cũng có thể ảnh hưởng đến kết quả của các nghiên cứu này; Cần có thêm các nghiên cứu để xác định rõ hiệu quả của liệu pháp này. Liệu pháp bôi ngoài da: Các phương pháp điều trị dược lý sớm nhất và ít xâm lấn nhất cho chứng cellulite là mỹ phẩm chức năng. Tuy nhiên, vì đây là các sản phẩm bôi ngoài da, hiệu quả của chúng bị hạn chế bởi khả năng thẩm thấu qua da. 28Mặc dù mỹ phẩm chức năng được quảng cáo rầm rộ cho người tiêu dùng để điều trị cellulite, nhưng hiệu quả lại hạn chế và chưa có loại thuốc bôi ngoài da nào được biết là có thể chữa khỏi cellulite. 57Mặc dù cơ chế hoạt động chưa được xác định rõ, nhưng mỹ phẩm chức năng được cho là có tác dụng tăng cường lưu thông máu, thúc đẩy quá trình phân giải lipid, kích thích sản xuất collagen và giảm viêm. 31,60,61 Mặc dù có rất nhiều lựa chọn thuốc bôi ngoài da, nhưng các phương pháp điều trị được sử dụng phổ biến nhất và được đánh giá tốt nhất là các dẫn xuất methylxanthine, chẳng hạn như caffeine và aminophylline, và các hợp chất retinoid. Methylxanthine được xếp vào nhóm chất chủ vận beta và phát huy tác dụng bằng cách thúc đẩy quá trình phân giải lipid và giảm quá trình tổng hợp lipid. Ngoài ra, methylxanthine còn được cho là làm tăng mức độ của..."
+          },
+          {
+            "type": "paragraph",
+            "text": "cAMP thông qua ức chế phosphodiesterase. 31,62 Theo kinh nghiệm, caffeine được cho là methylxanthine an toàn và hiệu quả nhất, nhưng việc tìm kiếm tài liệu hỗ trợ việc sử dụng methylxanthine còn hạn chế. 60,63 Retinoid bôi ngoài da được cho là làm giảm sự xuất hiện của cellulite chủ yếu bằng cách tăng sự hình thành mạch máu và khuyến khích tổng hợp collagen và các mô liên kết khác. 28,62 Trong một nghiên cứu của Kligman et al. đánh giá tác dụng của kem retinol 0,3% trên 19 bệnh nhân, gần 70% bệnh nhân báo cáo sự cải thiện ở các vùng được điều trị so với nhóm đối chứng. 64 Tuy nhiên, một nghiên cứu của Piérard-Franchimont kết luận rằng mặc dù có sự cải thiện về độ đàn hồi và độ nhớt của da, nhưng vẻ ngoài sần sùi tổng thể của cellulite hầu như không được cải thiện. 65 Ngoài methylxanthine và retinoid, các loại mỹ phẩm khác cũng đã được nghiên cứu để điều trị cellulite. 60Hexsel và Soirefmann đã công bố một bài đánh giá tài liệu vào năm 2011 thảo luận về các lựa chọn mỹ phẩm khác, bao gồm: Ginkgo biloba, pentoxifylline, Centella asiatica, Ruscus aculeatus, silicium, đu đủ (Carica papaya), dứa (Ananas sativus), nho đỏ (Vitis vinifera), Cynara Scolymus, cây thường xuân, Melilotus officinalis, vitamin E và vitamin C. 60Cũng như với methylxanthine và retinoid, hiện nay có rất ít dữ liệu hỗ trợ việc sử dụng chúng để điều trị 60 cellulite. Nhìn chung, hầu hết bệnh nhân đều dung nạp rất tốt các phương pháp điều trị tại chỗ. Tuy nhiên, bệnh nhân cần được tư vấn về kết quả không đồng nhất và thường gây thất vọng của các phương pháp điều trị này, cũng như nguy cơ phản ứng dị ứng như viêm da tiếp xúc. 61,66Ngoài ra, hiệu quả lâu dài của các phương pháp điều trị này chưa được xác định rõ ràng vì hầu hết các ấn 28 phẩm nghiên cứu về các loại thuốc này đều bị hạn chế bởi quy mô mẫu và thời gian theo dõi. Liệu pháp thiết bị tần số vô tuyến Việc sử dụng các thiết bị y tế để điều trị cellulite đã bùng nổ trong vài thập kỷ qua. Tần số vô tuyến (RF) từ lâu đã là một lựa chọn được FDA chấp thuận để điều trị cellulite. Các thiết bị RF có nhiều ứng dụng khác trong da liễu thẩm mỹ, bao gồm nhưng không giới hạn ở việc làm săn chắc da chảy xệ, tạo đường nét cơ thể, làm giảm sự xuất hiện của sẹo và giảm cellulite. 67-69 Các thiết bị RF tạo ra năng lượng nhiệt và truyền năng lượng này một cách có mục tiêu đến vùng bị cellulite. 28 Người ta cho rằng RF hoạt động bằng cách tăng nhiệt độ cục bộ của mô cơ thể, kích thích sản xuất collagen mới đồng thời phân hủy và tái tạo collagen hiện có. 28 Có một số loại thiết bị RF khác nhau dựa trên số lượng điện cực được sử dụng. Các thế hệ thiết bị tần số vô tuyến đầu tiên bao gồm các tùy chọn đơn cực, đơn cực, lưỡng cực và tam cực. Các thế hệ thiết bị RF gần đây hơn đang được phát hành với các tùy chọn đa cực, đa máy phát và điều khiển nhiệt độ (Hình 10.4). Các thiết bị 28,70RF cũng có thể được kết hợp với các liệu pháp khác, bao gồm hút chân không, massage, siêu âm, năng lượng áp lực có mục tiêu, và nhiều hơn nữa. 28,71,72"
+          },
+          {
+            "type": "image",
+            "file": "img_093.jpg",
+            "width": 997,
+            "height": 316,
+            "figureCode": "Hình tr.252",
+            "caption": "HÌNH 10.4 Minh họa các đầu dò và sóng tần số vô tuyến trong các thiết bị tần số vô tuyến đơn cực, lưỡng cực và đa cực.",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "and multipolar radiofrequency devices."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Ảnh do Tiến sĩ Ronda S. Farah, Khoa Da liễu, Đại học Minnesota, MN, Hoa Kỳ cung cấp.) Liệu pháp RF đơn cực được đặc trưng bởi dòng điện được truyền giữa một điện cực duy nhất 68,73 và một tấm nối lưỡng cực, điều này có thể đất. Nói chung, các thiết bị đơn cực thâm nhập sâu hơn các thiết bị lưỡng cực hoặc dẫn đến việc bệnh nhân cảm thấy đau hơn. 68Thermage® (Solta Medical, Hayward, CA) là thiết bị RF đơn cực đầu tiên được FDA chấp thuận điều trị cellulite (năm 2002), nhưng kể từ đó, nhiều thiết bị mới được FDA chấp thuận điều trị cellulite đã được tung ra thị trường như Exilis® (BTL Aesthetics, Prague, Cộng hòa Séc), TruSculpt® (Cutera, Brisbane, CA), và nhiều thiết bị khác. 68Liệu pháp RF đơn cực có các nghiên cứu hỗ trợ chứng minh khả năng dung nạp và cải thiện. 72 Công nghệ tần số vô tuyến lưỡng cực liên quan đến dòng điện được truyền giữa hai cực trên một đầu dò cầm tay duy nhất, với độ sâu thâm nhập được xác định bởi khoảng cách giữa hai cực. 68,73 Liệu pháp lưỡng cực có xu hướng thâm nhập ít sâu hơn và do đó có thể được bệnh nhân dung nạp tốt hơn, nhưng trong một số trường hợp, hiệu quả lại kém hơn. 68 Như Beasley và Weiss đã đánh giá vào năm 2014, có rất nhiều thiết bị RF lưỡng cực trên thị trường, mỗi thiết bị có biến thể riêng của công nghệ RF lưỡng cực. 68 Ví dụ, thiết bị Profound® RF (Syneron/Candela, CA, USA) bao gồm cả phương pháp lăn kim ngoài RF lưỡng cực phân đoạn, trong khi VelaShape® và VelaSmooth® (Syneron/Candela, CA, USA) kết hợp ánh sáng hồng ngoại ngoài RF lưỡng cực. 74 Cả ba thiết bị này đều đã được FDA chấp thuận để điều trị cellulite. Phần lớn các tài liệu tập trung vào các thiết bị này là về tạo hình cơ thể, chứ không phải cellulite. Các thiết bị VelaSmooth® và VelaShape®, kết hợp sóng RF lưỡng cực với ánh sáng hồng ngoại, hút chân không và massage, đã được chứng minh hiệu quả trong các nghiên cứu lâm sàng về việc giảm cellulite. 31,68,75-77 Trong một nghiên cứu đánh giá việc sử dụng VelaSmooth® trên cellulite đùi ở 16 bệnh nhân, hơn một nửa số bệnh nhân đã cải thiện 25% về tình trạng cellulite. 75 Trong một nghiên cứu riêng biệt đánh giá 35 bệnh nhân được điều trị bằng VelaSmooth®, Sadick và cộng sự nhận thấy rằng 70% tổng số bệnh nhân đã giảm chu vi đùi và 100% bệnh nhân đã giảm cellulite ở một mức độ nào đó. Tuy nhiên, sự cải thiện trong cả hai nghiên cứu này đều được đánh giá dựa Trong một trên đánh giá của bác sĩ. 31,76 Hơn nữa, không rõ mức độ cải thiện này có liên quan đến sóng RF hay các công nghệ khác được kết hợp như đã thảo luận trước đó. Hơn nữa, đây là những nghiên cứu được tài trợ bởi ngành công nghiệp."
           }
         ]
       },
       {
         "id": "u6_s2",
         "code": "6.2",
-        "title": "Huyết tương Giàu Tiểu cầu (PRP) trong Phục hồi Nang tóc",
+        "title": "Điều trị Rụng tóc: Nội khoa, PRP & Cấy ghép Nang tóc Robot (Phần 2)",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Kỹ thuật ly tâm mềm một lần vs ly tâm hai lần"
+            "type": "paragraph",
+            "text": "Các thiết bị tần số vô tuyến đa cực sử dụng cùng một nguyên lý như các thiết bị đơn cực và lưỡng cực."
           },
           {
             "type": "paragraph",
-            "text": "PRP cung cấp các yếu tố tăng trưởng (PDGF, VEGF, TGF-beta) kích thích tế bào mầm nang tóc và kéo dài pha anagen; quy trình ly tâm chuẩn giúp tách hồng cầu và kiểm soát nồng độ bạch cầu tùy theo kỹ thuật ly tâm một lần hay hai lần."
+            "text": "các thiết bị tần số vô tuyến, nhưng sử dụng tối thiểu ba điện cực. 78,79Như được mô tả trong bài đánh giá về tần số vô tuyến của Sadick et al., các thiết bị tần số vô tuyến đa cực luân phiên điện cực nào đóng vai trò là cực dương, với tất cả các điện cực khác đóng vai trò là cực âm. 79Sự luân phiên các cực dương giữa nhiều điện cực này được cho là ngăn ngừa tổn thương mô không mong muốn trong khi vẫn cung cấp cùng một lượng năng lượng nhiệt nhắm mục tiêu đến các vùng da bị ảnh hưởng. 78,79Cũng như các loại tần số vô tuyến khác, tần số vô tuyến đa cực có thể được kết hợp với các công nghệ khác như trường điện từ xung (PEMF), hút và chân không. 79Các thiết bị thường được sử dụng trên thị trường để điều trị cellulite bao gồm thiết bị Venus Freeze® (không được FDA chấp thuận cho điều trị cellulite) và Venus Legacy® (được FDA chấp thuận cho điều trị cellulite), được phát triển bởi Venus Concept (Ontario, Canada) (Hình 10.5). 70Các nghiên cứu đánh giá thiết bị Venus Legacy®, kết hợp RF đa cực, PEMF và hút, đã cho thấy kết quả khả quan; Trong một nghiên cứu của Wanitphakdeedecha và cộng sự, trên 25 phụ nữ trải qua 8 tuần điều trị bằng máy Venus Legacy mỗi tuần một lần để giảm cellulite vùng bụng, sự cải thiện đáng kể về tình trạng cellulite đã được ghi nhận chỉ sau 1 tuần điều trị và duy trì trong 12 tuần ở nhiều bệnh nhân. Tác dụng phụ rất ít và 60% bệnh nhân hài lòng với kết quả điều trị. 80"
           },
           {
             "type": "image",
-            "file": "img_022.jpg",
-            "figureCode": "Hình 6.2",
-            "caption": "So sánh thành phần PRP tinh khiết và PRP giàu bạch cầu thu được từ kỹ thuật ly tâm một lần và hai lần.",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u6_s3",
-        "code": "6.3",
-        "title": "Kỹ thuật Cấy ghép Đơn vị Nang tóc (FUE) & Hỗ trợ Robot",
-        "blocks": [
-          {
-            "type": "subheading",
-            "text": "Thu hoạch chính xác từng đơn vị 1–4 sợi tóc"
+            "file": "img_094.jpg",
+            "width": 997,
+            "height": 562,
+            "figureCode": "Hình tr.253",
+            "caption": "HÌNH 10.5 A, Hình minh họa thiết bị Venus Legacy® (Venus Concept, Ontario, Canada), một thiết bị sử dụng công nghệ tần số vô tuyến đa cực (RF).",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
           },
           {
             "type": "paragraph",
-            "text": "Cấy tóc hiện đại tách lấy từng đơn vị nang tóc tự nhiên (chứa 1–4 sợi) bằng tay hoặc hệ thống robot sử dụng hai mũi đục (mũi sắc rạch bì và mũi tù bóc tách nang), sau đó bảo quản ngay trong dung dịch giữ ẩm lạnh trước khi cấy vào vùng hói."
+            "text": "B, Hình ảnh mô phỏng công nghệ hút Varipulse được sử dụng trong thiết bị Venus Legacy. C, Hình ảnh thể hiện sự cải thiện tình trạng cellulite ở mông sau sáu lần điều trị. D, Hình ảnh thể hiện sự cải thiện tình trạng cellulite ở đùi sau tám lần điều trị. (Hình ảnh (A) và (B) do Venus Concept cung cấp. Hình ảnh (C) và (D) do Revive Wellness và Body Care by Angie cung cấp, được lấy thông qua Venus Concept.) Concept.) Các thiết bị đơn cực có một điện cực duy nhất và không có miếng nối đất, sử dụng tần số vô tuyến."
+          },
+          {
+            "type": "paragraph",
+            "text": "được truyền tải dưới dạng bức xạ điện từ thay vì dòng điện. 68,73Thiết bị được FDA phê duyệt phổ biến nhất để điều trị cellulite bằng công nghệ RF đơn cực là thiết bị Accent® (Alma Lasers, Caesarea, Israel), sử dụng sự kết hợp của RF đơn cực và lưỡng cực. 73Một nghiên cứu của Goldberg và cộng sự cho thấy 27 trong số 30 người tham gia điều trị bằng RF đơn cực đã cho thấy sự cải thiện lâm sàng về cellulite. 81Một nghiên cứu khác do Alexiades-Armenakas và cộng sự thực hiện, đánh giá hiệu quả của cùng thiết bị trên 10 đối tượng, cho thấy sự cải thiện rõ rệt về cellulite ở tất cả những người tham gia, nhưng không có ý nghĩa thống kê. 73Nhìn chung, kết quả của liệu pháp RF đơn cực rất đáng khích lệ, nhưng việc xem xét tài liệu còn hạn chế do thiếu nghiên cứu. Nhìn chung, các thiết bị RF được dung nạp tốt. 68Chúng có lợi ích đã được chứng minh rõ ràng, với những người tham gia trong nhiều nghiên cứu cho thấy sự săn chắc da và cải thiện cellulite có ý nghĩa rõ rệt. 53Các thiết bị RF thường được sử dụng kết hợp với các liệu pháp khác bao gồm massage và năng lượng hồng ngoại, do cơ chế khác nhau nhưng bổ sung cho nhau. 47Bản chất và mục đích của thủ thuật, các rủi ro liên quan, hậu quả có thể xảy ra, biến chứng và các phương pháp điều trị thay thế cần được giải thích kỹ lưỡng và chi tiết cho bệnh nhân. Điều này bao gồm nhưng không giới hạn ở cảm giác nóng, đỏ da, sưng tấy, đau, bầm tím, bỏng, sẹo, phồng rộp và đổi màu da. 73,81Kết quả có thể là bất kỳ điều nào sau đây: không cải thiện, cải thiện nhẹ và cần nhiều lần điều trị. Ảnh trước và sau điều trị cần được chuẩn hóa và thu thập cùng với cân nặng ban đầu và cân nặng cuối cùng vì sự thay đổi cân nặng có thể ảnh hưởng đến diện mạo cuối cùng. Các bác sĩ lâm sàng cần phải hiểu rõ thiết bị của họ và các công nghệ được tích hợp trong đó. Các bác sĩ lâm sàng cần phải nhận thức được giải phẫu, cấu trúc bên dưới và sàng lọc các tương tác với máy tạo nhịp tim/máy khử rung tim, cấy ghép/tấm, ốc vít, nam châm hoặc đồ trang sức trong khu vực được nhắm mục tiêu. Nhiệt độ là yếu tố vô cùng quan trọng và cần được theo dõi chính xác do nguy cơ bị bỏng khi sử dụng các thiết bị này. Nhìn chung, quy trình này lặp đi lặp lại và cần nhiều lần điều trị. Các bác sĩ cũng có thể cần mua gel hoặc các thiết bị dùng một lần khác để vận hành thiết bị. Nhìn chung, kết quả rất khả quan và bệnh nhân có thể thấy những cải thiện về mặt lâm sàng, nhưng kết quả vẫn còn xa so với việc chữa khỏi hoàn toàn. Cần nhiều nghiên cứu được thiết kế tốt hơn để đánh giá các thiết bị RF vì phần lớn 82 các tài liệu đánh giá về thiết bị RF hiện nay có chất lượng kém. Liệu pháp sóng âm Sóng âm, còn được gọi là sóng xung kích ngoài cơ thể, gần đây đã được phát hiện có nhiều ứng dụng trong da liễu thẩm mỹ, bao gồm cả việc giảm cellulite. 26Mặc dù cơ chế chính xác vẫn chưa rõ ràng, nhưng người ta giả thuyết rằng nó bao gồm sự kết hợp của các yếu tố sau: (1) phá vỡ và làm suy yếu các vách ngăn xơ, (2) giảm phù bạch huyết cục bộ, (3) kích thích phân giải lipid, (4) tăng lưu lượng máu cục bộ và khuyến khích hình thành collagen và elastin mới. 26,28,83Có hai loại liệu pháp sóng âm mà 28 Một số phương pháp đã được chứng minh là hiệu quả trong điều trị cellulite: sóng xung kích ngoại bào tập trung và xuyên tâm. Các thiết bị thường được sử dụng trên thị trường và được FDA cấp phép để điều trị cellulite là Cellactor® (Storz Medical AG, Thụy Sĩ) và Z-wave® (Zimmer Biomet, Warsaw, Indiana, Hoa Kỳ). 28Một nghiên cứu của Hexsel và cộng sự sử dụng hệ thống Cellactor® trên 25 bệnh nhân đã tìm thấy sự giảm đáng kể về mặt thống kê trên Thang đo Mức độ Nghiêm trọng của Cellulite từ 11,1 xuống 9,5 sau 12 buổi điều trị, cho thấy sự giảm tỷ lệ bệnh nhân bị cellulite nặng."
+          },
+          {
+            "type": "paragraph",
+            "text": "cellulite. 84Ngoài ra, 89% bệnh nhân hài lòng với kết quả điều trị. 84Một phân tích tổng hợp do Knobloch và Kraemer thực hiện đã xác định 11 nghiên cứu lâm sàng, trong đó có 5 thử nghiệm đối chứng ngẫu nhiên, đánh giá liệu pháp sóng âm, cho thấy bằng chứng rằng cả liệu pháp sóng âm xuyên tâm và tập trung đều có hiệu quả trong điều trị cellulite. 85 Tương tự như sóng tần số vô tuyến, phương pháp điều trị này cũng không xâm lấn, ít gây đau đớn và thời gian phục hồi ngắn. Tất cả các thử nghiệm cho đến nay đều bao gồm khoảng một đến hai buổi mỗi tuần, tổng cộng sáu đến tám buổi cho bệnh nhân, với thời gian theo dõi trung bình khoảng 3 đến 6 tháng. 85 Liệu pháp sóng âm có thể được sử dụng kết hợp với các liệu pháp khác, bao gồm sóng tần số vô tuyến, liệu pháp đông lạnh mỡ và liệu pháp laser. Các báo cáo về tác dụng phụ ở bệnh nhân rất hiếm; các bác sĩ thực hiện điều trị này cho biết tiếng ồn có thể gây khó chịu, vì vậy nên sử dụng thiết bị bảo hộ. 83 Siêu âm vi tập trung với hình ảnh trực quan Trong lịch sử, siêu âm vi điểm có hình ảnh hóa (MFU-V) được sử dụng để làm săn chắc da mặt, ngực, cánh tay, đùi và mông, là một phương pháp điều trị không xâm lấn khác cho chứng cellulite. 31,62,86,87 Như đã thảo luận trong một bài đánh giá của Khan et al., sóng siêu âm được cho là gây ra sự phá hủy mô mỡ cục bộ bằng một số cơ chế bao gồm tổn thương nhiệt, phá vỡ cấu trúc vi mô của mô và tạo bọt khí. 62Thành phần hình ảnh hóa của liệu pháp này cho phép người thực hành xác nhận vị trí đặt đầu dò siêu âm chính xác và do đó truyền sóng siêu âm hiệu quả và chính xác hơn. 31Hiệu quả của liệu pháp siêu âm chưa được thiết lập rõ ràng, nhưng một số 62,71,82 Các nghiên cứu cho thấy có sự cải thiện vừa phải về tình trạng cellulite. Hai thiết bị MFU-V thường được sử dụng bao gồm Ultherapy® (Ulthera Inc, AZ, USA) và UltraShape® (Syneron/Candela, CA, USA), mặc dù cả hai đều chưa được FDA cấp phép cụ thể để điều trị cellulite. Moreno-Moraga và cộng sự đã đánh giá 30 bệnh nhân với ba lần điều trị UltraShape®, mỗi lần cách nhau 1 tháng. 88Tất cả 30 bệnh nhân đều cho thấy sự giảm độ dày lớp mỡ, với sự giảm đáng kể về mặt thống kê trong chu vi vòng bụng trung bình là 3,95 cm. 88Không ghi nhận sự thay đổi về cân nặng của bệnh nhân, do đó sự cải thiện độ dày lớp mỡ được cho là do trực tiếp liệu pháp UltraShape®. Đáng chú ý, sự cải thiện này được ghi nhận cụ thể ở nhóm bệnh nhân không béo phì, cho thấy liệu pháp này có thể phù hợp hơn với những bệnh nhân gầy hơn. 88Davis và cộng sự đóng góp kinh nghiệm của họ trong điều trị cellulite bằng MFU-V, lưu ý rằng nó mang lại lợi ích đáng kể trong việc làm săn chắc da và do đó cải thiện tổng thể diện mạo của cellulite. 31Liệu pháp MFU-V có hồ sơ tác dụng phụ rất thân thiện với bệnh nhân. Trong nhiều nghiên cứu, các tác dụng phụ rất hiếm gặp và thường chỉ bao gồm bầm tím nhẹ, đỏ da và đau nhức tự khỏi trong vòng 2 đến 3 ngày. 88-90 Liệu pháp đông lạnh mô mỡ (Cryolipolysis ), hay làm đông lạnh mô mỡ dưới da cục bộ, đã được FDA chấp thuận để giảm mỡ và điều trị cellulite trong những năm gần đây (ví dụ: CoolSculpting®, Zeltiq Aesthetics, CA, USA) và được cho là làm giảm sự xuất hiện của cellulite bằng cách tạo ra tình trạng viêm mô mỡ cục bộ do lạnh gây ra. 91,92Như đã thảo luận trong một bài đánh giá về liệu pháp đông lạnh mô mỡ của Ingargiola et al., các chống chỉ định đối với liệu pháp đông lạnh mô mỡ bao gồm các tình trạng trở nên trầm trọng hơn do tiếp xúc với nhiệt độ thấp, bao gồm nhưng không giới hạn ở chứng tiểu ra huyết sắc tố lạnh kịch phát, bệnh cryoglobulinemia và nổi mề đay do lạnh. 91Bằng chứng về hiệu quả của phương pháp đông lạnh mỡ còn hạn chế; một số nghiên cứu đã chỉ ra lợi ích khiêm tốn. 62Tất cả 19 nghiên cứu được Ingargiola và cộng sự phân tích đều cho thấy sự giảm mỡ cục bộ ở các vùng được điều trị, nhưng không đánh giá bệnh nhân dựa trên sự giảm xuất hiện của cellulite. 91Phương pháp đông lạnh mỡ cũng đã được chứng minh là có một số lợi ích khi được sử dụng kết hợp với các phương pháp điều trị khác, bao gồm liệu pháp tần số vô tuyến, sóng âm và siêu âm vi tập trung. 31Một lợi ích của phương pháp đông lạnh mỡ là tác dụng phụ tối thiểu như đau và đỏ da, so với các liệu pháp khác điều trị cellulite. 91Vì các thủ thuật đông lạnh mỡ để điều trị cellulite còn rất mới, nên các phác đồ điều trị chưa được thiết lập và nghiên cứu đang được tiến hành để phân tích hiệu quả lâu dài. 26,91 Liệu pháp tiêm Do cellulite phổ biến rộng rãi, nên có một lượng lớn nghiên cứu đang được tiến hành về các phương pháp điều trị mới. Một trong những phương pháp điều trị đó là liệu pháp tiêm, chẳng hạn như collagenase tiêm; Được sản xuất bởi Clostridium histolyticum. Qwo đã được FDA phê duyệt vào năm 2020 và là collagenase Clostridium histolyticum đầu tiên nhận được sự phê duyệt này. 28,31Trong quá trình điều trị này, collagenase Clostridium histolyticum được tiêm trực tiếp vào các vùng cellulite ở mông hoặc đùi. 93Collaborase dạng tiêm được cho là cải thiện vẻ ngoài của cellulite bằng cách phá vỡ cấu trúc xoắn ba của collagen, đặc biệt là trong các vách sợi kết dính lớp biểu bì của da với lớp màng liên kết bên 93 dưới. 93Tác dụng phụ bao gồm bầm tím và phản ứng tại chỗ tiêm, bao gồm đau tại vị trí tiêm. Một phương pháp điều trị mới nổi khác cho chứng cellulite là tiêm chất làm đầy da, thường bao gồm canxi hydroxyapatite hoặc axit poly-L-lactic. 28,31Tuy nhiên, việc sử dụng các chất làm đầy này để điều trị cellulite là ngoài chỉ định và cần có các nghiên cứu chứng minh sự pha loãng thích hợp, sự cải thiện, và hậu quả cũng như kết quả lâu dài. Các lựa chọn tiêm khác cần được nghiên cứu thêm để điều trị cellulite bao gồm phosphatidylcholine và liệu pháp carboxytherapy. Phosphatidylcholine được cho là cải thiện vẻ ngoài của cellulite bằng cách gây ra hiện tượng apoptosis của mô mỡ và phân giải lipid, có thể thông qua con đường yếu tố hoại tử khối u (TNF)-α. 94,95 Ngược lại, liệu pháp carboxytherapy liên quan đến việc tiêm khí carbon dioxide vào da bằng máy. 26 Carbon dioxide tiêm trong da hoạt động như một chất giãn mạch, giúp cải thiện vẻ ngoài của cellulite bằng cách tăng cường lưu thông máu và bạch huyết, cải thiện độ đàn hồi của da và giảm lượng mỡ tích tụ. 26 Một nghiên cứu của Eldsouky et al. chỉ ra rằng cả hai đều có hiệu quả tương tự trong điều trị cellulite, nhưng cần các nghiên cứu lớn hơn với thời gian theo dõi dài hơn để hiểu rõ hơn vai 96 trò của các liệu pháp này. Liệu pháp Subcision là một thủ thuật xâm lấn tối thiểu, trong đó kim được đưa trực tiếp vào lớp mô mỡ dưới da, với mục đích phá vỡ các vách ngăn xơ. Duy trì độ sâu thích hợp của thiết bị subcision là rất quan trọng để có kết quả tốt. Subcision quá sâu so với mô đích có thể chỉ mang lại sự cải thiện tối thiểu đối với tình trạng lõm bề mặt của cellulite, trong khi subcision quá nông có thể dẫn đến hoại tử da. 47Trước đây, subcision được phân loại là thủ công, hỗ trợ hút chân không và hỗ trợ laser. 26,31,47 Subcision thủ công cũng đã được đánh giá để điều trị cellulite (Hình 10.6). Trong quá trình này, các vùng bị cellulite sẽ được gây tê bằng thuốc gây tê tại chỗ."
+          },
+          {
+            "type": "paragraph",
+            "text": "(thuốc co mạch có lidocaine), một kim (18 G) được đưa vào dưới da, và kỹ thuật quạt được sử dụng để giải phóng các sợi xơ của cellulite. Trong một nghiên cứu được thực hiện bởi Hexsel và Mazzuco, gần 80% bệnh nhân rất hài lòng với thủ thuật và 20% bệnh nhân khác có phản ứng một phần với điều trị. 97Ngoài ra, gần 10% bệnh nhân trải nghiệm kết quả duy trì trong suốt 2 năm theo dõi sau khi chỉ trải qua một lần điều trị subcision. 97Mặc dù hiệu quả, nhược điểm chính của phương pháp điều trị này là các tác dụng phụ, bao gồm phù nề, khó chịu, đau và bầm tím. 97Do nguy cơ kết quả không nhất quán và các tác dụng phụ đáng kể như đau và bầm tím, phương pháp subcision thủ công đã trở nên ít phổ biến hơn trong những năm gần đây so với các phương pháp subcision hỗ trợ bằng chân không và laser. 31,47"
           },
           {
             "type": "image",
-            "file": "img_023.jpg",
-            "figureCode": "Hình 6.3",
-            "caption": "Hình ảnh phóng đại các đơn vị nang tóc tự nhiên (1–4 sợi tóc) trước khi cấy ghép.",
-            "source": ""
+            "file": "img_095.jpg",
+            "width": 997,
+            "height": 637,
+            "figureCode": "Hình tr.257",
+            "caption": "HÌNH 10.6 Hình ảnh trước và sau khi điều trị cellulite bằng phương pháp tách mô dưới da của một bệnh nhân nữ.",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Ảnh do Tiến sĩ Neil Sadick cung cấp.) Gần đây, một hệ thống cắt bỏ mô ổn định có hướng dẫn (TS-GS) mới (Hệ thống Cellfina® ; Merz North America, Inc., Raleigh, NC) đã được phát triển và được FDA chấp thuận để cải thiện tình trạng cellulite ở vùng mông và đùi của phụ nữ trưởng thành. 26Lợi ích của Cellfina® so với phương pháp cắt bỏ mô thủ công truyền thống bằng kim là khả năng kiểm soát chính xác độ sâu điều trị và diện tích mô (vách ngăn xơ) và thiết kế hỗ trợ hút chân không độc đáo. Vì thiết bị này được hỗ trợ hút chân không, nên nó được quảng cáo là chính xác và có thể tái tạo, với hiệu quả lâu dài hơn so với phương pháp cắt bỏ mô thủ công truyền thống. 26Cellfina® đã được chứng minh trong các nghiên cứu lâm sàng đa trung tâm là cải thiện tình trạng cellulite với kết quả kéo dài 3 98 năm. Trong một nghiên cứu lâm sàng, 55 đối tượng đã được theo dõi trong thời gian dài tới 3 Trong phiên bản mới nhất năm sau khi nhận một lần điều trị bằng hệ thống TS-GS. Một nghiên cứu khác được hoàn thành bởi Geronemus và cộng sự đã chứng minh sự cải thiện đáng kể về ngoại hình cellulite được đánh giá bởi những người tham gia nghiên cứu và các bác sĩ, cũng như sự cải thiện đáng kể về mặt thống kê về chất lượng cuộc sống chỉ sau một buổi điều trị TS-GS. 99Kết quả của thử nghiệm này đã hỗ trợ việc FDA cấp phép cho thiết bị này để giảm lâu dài sự xuất hiện của cellulite sau điều trị TS-GS. 31,98 Công nghệ cắt bỏ mô dưới da cũng đã phát triển để bao gồm các thiết bị laser. Cellulaze® (Cynosure Inc, MA, USA) là một thiết bị cắt bỏ mô dưới da hỗ trợ laser được sử dụng phổ biến trên thị trường, đã được FDA cấp phép để điều trị cellulite. Thiết bị này là laser Nd:YAG có bước sóng 1440 nm. 28,82Các liệu pháp laser như Cellulaze® cải thiện sự xuất hiện của cellulite bằng cách cung cấp năng lượng một cách có mục tiêu đến lớp hạ bì và mô dưới da; điều này kích thích sự hình thành collagen mới và thúc đẩy lưu lượng máu cục bộ. 28Nhiều nghiên cứu đã chứng minh lợi ích đã được thiết lập của các thiết bị hỗ trợ laser, với tỷ lệ lên đến 90% bệnh nhân trải nghiệm sự cải thiện bền vững trong vòng 6 tháng. 47,100,101 Người ta cho rằng các thiết bị hỗ trợ bằng laser giúp giảm đau và bầm tím so với phương pháp cắt bỏ mô mỡ bằng tay và bằng chân không. 47Tuy nhiên, việc tái tạo các vách ngăn xơ và phân giải mỡ bị hạn chế với công nghệ này. Nhìn chung, dữ liệu về các thiết bị subcision và thiết bị kết hợp subcision rất khả quan, và khi công nghệ và độ chính xác phát triển, nhóm phương pháp điều trị cellulite này có khả năng sẽ tiếp tục đóng vai trò quan trọng trong điều trị bệnh nhân. Phần kết luận Tình trạng cellulite rất khó điều trị do bản chất đa yếu tố và cá nhân hóa, cùng với sinh lý bệnh phức tạp của bệnh. Ngày càng có nhiều phương pháp điều trị xuất hiện trên thị trường, với xu hướng chung là hướng tới các liệu pháp nhắm mục tiêu. Mỗi phương pháp điều trị đều có nhược điểm riêng và ngay cả những phương pháp hiệu quả nhất cũng chỉ mang lại sự cải thiện hạn chế và thường chỉ trong thời gian ngắn, do đó việc tư vấn cho bệnh nhân và thiết lập kỳ vọng là rất quan trọng. 62,102Việc phân loại, đánh giá mức độ cellulite và lựa chọn bệnh nhân phù hợp cũng rất quan trọng để đạt được kết quả tốt nhất; các bác sĩ điều trị nên thu thập tiền sử bệnh và khám thực thể kỹ lưỡng để lựa chọn phương pháp điều trị có cơ hội thành công cao nhất. Với sự xuất hiện của những bằng chứng mới, nhiều công nghệ và thiết bị mới đang được đưa vào sử dụng để điều trị cellulite. Tương lai của việc điều trị cellulite rất hứa hẹn và phương pháp điều trị có thể nằm ở sự kết hợp các liệu pháp; cần khuyến khích thêm các nghiên cứu và phát triển trong lĩnh vực này. lăn kim Giới thiệu Liệu pháp lăn kim, còn được gọi là kích thích sản sinh collagen qua da (PCI) hoặc liệu pháp kích thích sản sinh collagen, là một phương pháp điều trị da liễu mới nổi, trong đó một loạt kim nhỏ tạo ra các vết châm nhỏ li ti trên da. Một phiên bản ban đầu của phương pháp này đã được chú ý vào năm 1995 khi Orentreich và Orentreich mô tả phương pháp tách mô dưới da.<sup> 102</sup> Trong phương pháp này, kim được sử dụng để tác động lên mô liên 103 kết nằm dưới các nếp nhăn và sẹo. TRONG Năm 1997, Camirand và Doucet điều trị sẹo bằng phương pháp mài da bằng kim sử dụng \"súng xăm\". 104Fernandes sau đó đã hoàn thiện kỹ thuật này vào năm 2006 để tạo nền tảng cho phương pháp điều trị sẹo hiện đại."
+          },
+          {
+            "type": "paragraph",
+            "text": "Các thiết bị lăn kim sử dụng một con lăn hình trống được phủ các kim nhúng để tạo ra nhiều kênh siêu nhỏ trong lớp biểu bì và lớp hạ bì. 105Các thiết bị hiện tại tiếp tục sử dụng quá trình tạo tổn thương vi mô cục bộ này để kích thích tái tạo da, dẫn đến sự xáo trộn biểu bì hạn chế và chữa lành mô với nguy cơ để lại sẹo thấp. 106Từ đó, lăn kim đã được công nhận là một lựa chọn thay thế khả thi cho các phương pháp điều trị bằng ánh sáng không xâm lấn đối với sẹo, rạn da và nếp nhăn trên khuôn mặt. Gần đây hơn, lăn kim cũng được đề xuất cho chứng rụng tóc và đưa thuốc qua da. Phần này thảo luận về vị trí mà lăn kim chiếm giữ trong thực tiễn lâm sàng hiện nay và mô tả hướng dẫn thực hành về cách sử dụng nó. Thiết bị Hiện nay có rất nhiều thiết bị lăn kim trên thị trường và đã được đăng ký với FDA Hoa Kỳ. Theo FDA, thiết bị lăn kim là những dụng cụ có kim, đầu kim hoặc ghim được lăn hoặc dập trên da. 107Chúng có thể có chiều dài kim khác nhau và có thể cùn hoặc sắc nhọn. Những thiết bị này có thể được gọi là dụng cụ lăn kim, dụng cụ kim, con lăn da, con lăn kim siêu nhỏ, con dấu kim siêu nhỏ hoặc con dấu da. 107Các thiết bị chủ yếu được chia thành hai loại chính: con lăn kim thủ công và bút điện. 108Con lăn kim cố định là các thiết bị hình trụ có kim được gắn bên trong, đâm xuyên qua da theo cơ chế xoay khi thiết bị di chuyển trên vùng điều trị mong muốn. Ngược lại, bút điện sử dụng kim lò xo để tạo ra các chuyển động \"dập\" lặp đi lặp lại, theo chiều dọc với tốc độ và độ sâu có thể điều chỉnh (Hình 10.7). 109Nhìn chung, con lăn và bút được di chuyển trên da theo chiều vuông góc với điểm cuối gây chảy máu chính xác. 110Tuy nhiên, các tài liệu liên quan đến độ sâu, thời gian và số lần di chuyển chính xác là khác nhau. Số lượng kim, chiều dài kim, đường kính và hướng kim cũng có thể khác nhau giữa các thiết bị. Ngoài ra, áp lực của người vận hành cũng có thể ảnh hưởng đến quá trình điều trị và điểm kết thúc."
+          },
+          {
+            "type": "paragraph",
+            "text": "HÌNH 10.7 Ví dụ về mảng đầu kim hình tròn. (Hình ảnh do Eclipse cung cấp.) Cả hai loại thiết bị đều tạo ra các vết thương siêu nhỏ trong lớp biểu bì và lớp hạ bì (Hình 10.8), dẫn đến các tổn thương có kiểm soát, kích thích sự hình thành mạch máu mới và giải phóng các yếu tố tăng trưởng ở lớp hạ bì như yếu tố tăng trưởng có nguồn gốc từ tiểu cầu (PDGF), yếu tố tăng trưởng nguyên bào sợi (FGF) và các yếu tố tăng trưởng chuyển đổi (TGF) alpha và beta. 111,112Sự hoạt hóa nguyên bào sợi cùng với sự lắng đọng collagen và elastin sau đó trong lớp hạ 112-114 bì nhú dẫn đến cải thiện vẻ ngoài thẩm mỹ khi mô lành lại."
           },
           {
             "type": "image",
-            "file": "img_024.jpg",
-            "figureCode": "Hình 6.4",
-            "caption": "Thu hoạch đơn vị nang tóc bằng hệ thống robot và đặt vào dung dịch bảo quản tránh khô nang.",
-            "source": ""
+            "file": "img_096.jpg",
+            "width": 978,
+            "height": 1066,
+            "figureCode": "Hình tr.262",
+            "caption": "HÌNH 10.8 Sơ đồ mô tả các kênh siêu nhỏ được tạo ra trong lớp biểu bì và lớp hạ bì thông qua phương pháp lăn kim. (Hình ảnh được cung cấp bởi Sarika Uppaluri, Khoa Da liễu, Đại học Minnesota.)",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Department of Dermatology.) Bút điện có một số ưu điểm lý thuyết so với con lăn thủ công truyền thống, bao gồm khả năng kiểm soát chính xác hơn ở các vùng điều trị tập trung, độ sâu điều trị có thể điều chỉnh và giảm nguy cơ nhiễm trùng do đầu kim dùng một lần (Bảng 10.5). 110Bút điện cũng có thể cho phép điều trị các vùng hoặc tổn thương nhỏ hơn như sẹo hoặc tổn thương da môi trên. 110Cả thiết bị sử dụng tại nhà và thiết bị y tế đều tồn tại, sự khác biệt chính dựa trên độ sâu thâm nhập vào da. 114,115Các thiết bị sử dụng tại nhà đang ngày càng phổ biến đối với người tiêu dùng chăm sóc da và thường có chiều dài kim ngắn hơn; tuy nhiên, các thiết bị có độ thâm nhập cao hơn cũng có sẵn để mua từ nhiều nhà sản xuất khác nhau. Những người đang cân nhắc Cần thận trọng khi điều trị bằng thiết bị tại nhà vì có nguy cơ chảy máu, nhiễm trùng và để lại sẹo. Do việc sử dụng thiết bị phụ thuộc vào áp lực và người sử dụng, nên hiện nay độ an toàn của các thiết bị sử dụng tại nhà vẫn chưa rõ ràng. Bảng 10.5 So sánh hai loại thiết bị lăn kim chính Con lăn thủ công Bút điện Phương pháp Con lăn kim hình trống cố định vi tổn thương Thiết bị hình bút điện tử với kim dùng một lần có lò xo. Những chiếc kim nhỏ li ti tạo ra các vết thương siêu nhỏ ở lớp biểu bì và lớp hạ bì."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cơ chế Những chiếc kim nhỏ li ti tạo ra các vết thương siêu nhỏ ở lớp biểu bì và lớp hạ bì. Xuyên thấu qua da Đa hướng Thẳng đứng Thuận lợi Thời gian phục hồi tối thiểu Nguy cơ rối loạn sắc tố thấp Năm 2017, Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) đã ban hành dự thảo hướng dẫn cho ngành công nghiệp và nhân viên FDA về phương pháp lăn kim và thời điểm phương pháp này được phân loại là thiết bị y tế. 107Theo dự thảo này, các loại kim lăn được quảng cáo là điều trị sẹo, nếp nhăn, đường nhăn sâu trên khuôn mặt, cellulite, vết rạn da, các bệnh ngoài da, mụn trứng cá hoặc rụng tóc đáp ứng tiêu chí thiết bị. Những loại kim lăn kích thích collagen, kích thích sự hình thành mạch máu hoặc thúc đẩy quá trình lành vết thương cũng thuộc loại thiết bị y tế. Các thiết bị lăn kim không xuyên qua lớp biểu bì hoặc lớp hạ bì không được coi là thiết bị. Điều này bao gồm cả những thiết bị được quảng cáo là tẩy tế bào chết; cải thiện vẻ ngoài của da; hoặc mang lại cho da vẻ ngoài mịn màng hơn, cảm giác mềm mại hơn hoặc vẻ ngoài rạng rỡ hơn. Giấy phép tiếp thị có thể được cấp cho thiết bị loại I hoặc loại II. Các bác sĩ lâm sàng nên lưu ý đến tình trạng FDA của thiết bị khi tìm mua. 107 Ứng dụng lâm sàng Phương pháp lăn kim đã được nghiên cứu như một phương pháp điều trị không xâm lấn thay thế cho nhiều bệnh lý khác nhau, với những ứng dụng ngày càng phát triển khi các bác sĩ lâm sàng tích lũy thêm kinh nghiệm với quy trình này. Các tiểu mục sau đây trình bày chi tiết một số ứng dụng chọn lọc của phương pháp lăn kim với các tài liệu liên quan đến chủ đề này. Đáng chú ý, các nghiên cứu chủ yếu bao gồm các báo cáo ca bệnh và chuỗi ca bệnh, ngoài ra còn có các thử nghiệm lâm sàng ngẫu nhiên quy mô nhỏ hơn; cần có các nghiên cứu lớn hơn để xác định rõ hơn về tính an toàn và hiệu quả của phương pháp lăn kim và so sánh kết quả của nó với các phương pháp thay thế thiểu. 108 Điều trị sẹo Lăn kim được biết đến rộng rãi trong điều trị sẹo mụn teo. 116 Nhiều nghiên cứu đã nhấn mạnh hiệu quả của con lăn kim cố định trong việc giảm mức độ nghiêm trọng của sẹo dựa trên một số thang đo sẹo đã được thiết lập, thường sử dụng phân loại sẹo mụn toàn cầu của Goodman và Baron. xâm lấn tối Một trong những nghiên cứu mạnh mẽ hơn bao gồm một thử nghiệm tiền cứu, so sánh hai bên mặt của Alam et al., đã chứng minh mức cải thiện trung bình 41% ở 15 bệnh nhân bị sẹo mụn sau 6 tháng sử dụng con lăn kim thủ công. 117 Hiệu quả này dường như Thời gian phục hồi tối thiểu Nguy cơ mất sắc tố thấp Độ sâu điều trị có thể tùy chỉnh Độ chính xác cao hơn trong việc xác định các tổn thương/vùng nhỏ khu trú. Nguy cơ nhiễm trùng có thể giảm do sử dụng kim tiêm dùng một lần."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phương pháp này cũng có thể áp dụng cho bệnh nhân có loại da Fitzpatrick sẫm màu hơn (IV-VI), với nguy cơ rối loạn sắc tố và sẹo giảm so với các thiết bị tái tạo bề mặt truyền thống như điều trị laser xâm lấn và 118 không xâm lấn cũng như lột da hóa học. Tỷ lệ sẹo rỗ do kim Người ta đã đề xuất cải tiến châm thấp hơn so với sẹo lõm hình hộp hoặc sẹo lượn sóng khi sử dụng phương pháp lăn kim. 110,115 Kết quả lâm sàng đã được xác nhận về mặt mô học. El-Domyati và cộng sự đã thực hiện sinh thiết bấm lỗ trên bệnh nhân được điều trị lăn kim cho sẹo sau mụn trứng cá ở tháng thứ 1 và thứ 3; sự gia tăng đáng kể collagen loại I và III ở lớp hạ bì đã được ghi nhận ở tháng thứ 3. 119 Các loại sẹo khác có thể đáp ứng với lăn kim bao gồm rạn da, sẹo bỏng teo và sẹo sau phẫu thuật. 113,120,121 Lăn kim dường như là một phương pháp điều trị thay thế đầy hứa hẹn cho những mục đích này với tác dụng phụ hạn chế. Trẻ hóa da và xóa nếp nhăn : Phương pháp lăn kim đã trở thành một lựa chọn hấp dẫn đối với những bệnh nhân tìm kiếm sự trẻ hóa da nhờ thời gian phục hồi tối thiểu và hiệu quả trong việc giảm các nếp nhăn nhỏ. Fabbrocini và cộng sự đã thực hiện hai liệu trình lăn kim cách nhau 8 tuần trên 10 phụ nữ có nếp nhăn ở môi trên; mức độ nghiêm trọng của nếp nhăn giảm đáng kể sau điều trị bằng cách sử dụng Thang đánh giá mức độ nghiêm trọng của nếp nhăn. <sup>122</ sup> Một nghiên cứu khác của El Domyati và cộng sự đã sử dụng con lăn kim cố định trên 10 bệnh nhân có nếp nhăn Glogau loại II-III cách nhau 2 tuần. Tất cả bệnh nhân đều cho thấy sự cải thiện lâm sàng khách quan về vẻ ngoài của nếp nhăn và kết cấu da, và chủ quan báo cáo mức độ hài lòng cao với các liệu trình lăn kim. Thay đổi mô học bao gồm độ dày biểu bì tăng đáng kể với sự phát triển của các nếp nhăn biểu bì sau 1 và 3 tháng.<sup> 123</sup> Fabbrocini và cộng sự đã chứng minh sự giảm độ sâu của các nếp nhăn ở cổ đồng thời với sự tăng độ dày của da sau hai liệu trình điều trị lăn kim dựa trên hình ảnh siêu âm.<sup> 124</ sup> Kết quả dường như có tính tích lũy cho mục đích trẻ hóa da; Alster và cộng sự. đã mô tả từ ba đến sáu buổi điều trị, mỗi buổi cách nhau từ 2 đến 4 tuần. 110 Nám da Nám da, một chứng rối loạn sắc tố mãn tính, có thể là một tình trạng khác có thể điều trị bằng phương pháp lăn kim (Hình 10.9A và B). Trong một nghiên cứu, Lima đã chứng minh rằng lăn kim – sau đó là sử dụng công thức làm giảm sắc tố 24 giờ sau – đã mang lại sự hài lòng 100% cho 22 bệnh nhân bị nám da kháng trị.<sup> 125</sup> Fabbrocini và cộng sự đã thực hiện hai liệu trình lăn kim trên 20 bệnh nhân nữ bị nám da kết hợp với serum làm giảm sắc tố (chứa rucinol và sephora-alpha) trên một nửa khuôn mặt; chỉ sử dụng serum làm giảm sắc tố trên nửa còn lại. Liệu pháp kết hợp đã mang lại hiệu quả giảm chỉ số mức độ nghiêm trọng vùng nám (MASI) cao hơn so với chỉ sử dụng serum bôi tại chỗ.<sup> 126</sup> Một thử nghiệm ngẫu nhiên có đối chứng lớn hơn do Budamakuntla và cộng sự thực hiện đã sử dụng phương pháp lăn kim kết hợp với tiêm vi điểm axit tranexamic so với chỉ tiêm đơn thuần trên 60 bệnh nhân người Trung Quốc. Cả hai nhóm đều thấy điểm MASI giảm, với mức giảm cao hơn được thể hiện ở nhóm kết hợp. Chưa rõ liệu các nghiên cứu kết hợp này có đạt được những kết quả tương tự nếu không sử dụng thuốc hỗ trợ hay không, tuy 127 Đó là nhiên những báo cáo sơ bộ này rất đáng khích lệ cho việc điều trị nám da trong tương lai."
+          },
+          {
+            "type": "image",
+            "file": "img_097.jpg",
+            "width": 997,
+            "height": 337,
+            "figureCode": "Hình tr.265",
+            "caption": "HÌNH 10.9 Ảnh bệnh nhân trước (A) và sau (B) một buổi điều trị lăn kim trị nám. (Ảnh do Ronda S. Farah, MD, Khoa Da liễu Đại học Minnesota, MN, Hoa Kỳ cung cấp.)",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dermatology, MN, USA.) Liệu pháp lăn kim (Microneedling) điều trị rụng tóc gần đây đã được đề cập trong các tài liệu như một công cụ tiềm năng để cải thiện một số loại rụng tóc, thường được kết hợp với thuốc bôi ngoài da. Dhurat và cộng sự nhận thấy rằng việc sử dụng minoxidil kết hợp với lăn kim hàng tuần dẫn đến sự thay đổi trung bình về số lượng tóc lớn hơn sau 12 tuần so với chỉ sử dụng minoxidil bôi ngoài da ở 100 nam giới tham gia mắc chứng rụng tóc do nội tiết tố nam. <sup>128</sup> Tuy nhiên, việc so sánh với nhóm chỉ sử dụng lăn kim còn thiếu và các đối tượng được hướng dẫn sử dụng minoxidil giữa các lần điều trị, làm dấy lên khả năng chỉ có tác dụng của minoxidil. Trong một nghiên cứu khác, bốn người đàn ông mắc chứng rụng tóc do nội tiết tố nam kháng trị đang sử dụng finasteride và dung dịch minoxidil 5% đã được thực hiện lăn kim. 129 Sau hơn 6 tháng, người ta ghi nhận sự cải thiện về mức độ hài lòng và mật độ tóc. Phương Năm 2012, những ảnh hưởng của pháp lăn kim điều trị rụng tóc theo kiểu nữ giới đã được nghiên cứu cùng với việc sử dụng các yếu tố tăng trưởng ở 11 phụ nữ Hàn Quốc. Trong nghiên cứu này, kim siêu nhỏ được sử dụng để tăng cường sự thẩm thấu của các yếu tố tăng trưởng qua lớp sừng trên một nửa da đầu và người ta nhận thấy mật độ sợi tóc tăng lên đáng kể. 130 Các bài báo khác đã cung cấp bằng chứng sơ bộ hỗ trợ việc sử dụng lăn kim ở những bệnh nhân bị rụng tóc từng mảng. Tài liệu này chỉ giới hạn ở các báo cáo và chuỗi ca bệnh; cần nghiên cứu thêm cho mục đích này. 131,132 Phương pháp đưa thuốc qua da : Lăn kim cũng mới được nghiên cứu như một phương pháp đưa thuốc vì nó làm phá vỡ hàng rào da mà không cần sử dụng năng lượng ánh sáng. Việc đưa thuốc có thể được thực hiện thông qua việc bôi thuốc tại chỗ sau khi lăn kim, dùng thuốc qua kim rỗng hoặc sử dụng chính kim siêu nhỏ được phủ thuốc. 133 Đáng chú ý, các tác giả đã đề xuất nên thận trọng khi sử dụng các loại thuốc không được khử trùng do nguy cơ lý thuyết về sự xâm nhập của vi sinh vật gây bệnh tăng lên. 108Điều làm phức tạp thêm quá trình đưa thuốc là khả năng hấp thu toàn thân của các loại thuốc bôi ngoài da, có thể dẫn đến độc tính tiềm tàng. Cần nhiều nghiên cứu hơn để chứng minh hiệu quả của việc đưa thuốc qua da và điều tra các tác dụng toàn thân tiềm tàng trước khi kỹ thuật này được sử dụng rộng rãi hơn. Kỹ thuật Cũng như tất cả các thủ thuật lâm sàng khác, bệnh nhân quan tâm đến việc điều trị bằng phương pháp lăn kim cần được tư vấn đầy đủ về chỉ định điều trị, các lựa chọn thay thế, cũng như các rủi ro và lợi ích liên quan. Cần tiến hành khám bệnh sử và kiểm tra thể chất kỹ lưỡng để xác nhận không có chống chỉ định chính nào đối với việc thực hiện lăn kim. Một cuộc gặp mặt hoặc gọi điện thoại ngắn trước khi điều trị nên được thực hiện với bệnh nhân từ 1 đến 2 tuần trước khi làm thủ thuật để đảm bảo truyền đạt đúng các hướng dẫn cần thiết. Cụ thể, các bác sĩ lâm sàng nên xem xét việc bệnh nhân sử dụng các sản phẩm hoặc thuốc gây kích ứng, bao gồm retinol, axit glycolic, axit salicylic, tẩy lông, mài da vi điểm và các chất tẩy tế bào chết mài mòn. Đáng chú ý, Alster và cộng sự đã khuyến cáo không nên ngừng sử dụng retinoid, chất chống oxy hóa, thuốc chống đông máu và các yếu tố tăng trưởng trước khi làm thủ thuật. Một số bác sĩ lâm sàng đề xuất dự phòng trước điều trị bằng acyclovir/valacyclovir đường uống ở những bệnh nhân có tiền sử nhiễm herpes simplex hoặc thủy đậu. 110Bệnh nhân nên được hướng dẫn tránh tiếp xúc quá nhiều với ánh nắng mặt trời và/hoặc tắm nắng trước khi thực hiện thủ thuật do nguy cơ tăng sắc tố d Dưới đây là bản phác thảo đề xuất cho bút điện (Bảng 10.6). 110Các bước thực hiện này có thể không áp dụng cho tất cả các thiết bị lăn kim điện tử cầm tay; hơn nữa, các bước có thể khác nhau tùy thuộc vào sở thích của người thực hiện (Hình 10.10 và 10.11). Bảng 10.6 Hướng dẫn chuẩn bị và thực hiện quy trình lăn kim thông thường Chuẩn bị: Cân nhắc sử dụng thuốc kháng virus dự phòng trước khi thực hiện thủ thuật. Hãy chụp ảnh tiêu chuẩn ban đầu. Hướng dẫn bệnh nhân nằm ngửa trên bàn điều trị, hoặc tư thế khác sao cho có thể quan sát rõ nhất khu vực điều trị. Dùng khăn hoặc dây buộc tóc để vén tóc ra khỏi vùng điều trị. Cung cấp các biện pháp bảo vệ mắt, chẳng hạn như kính bảo hộ có keo dán. Dùng sữa rửa mặt dịu nhẹ để loại bỏ mỹ phẩm và lớp trang điểm trên da. Xem xét tiền sử dị ứng của bệnh nhân. Cân nhắc sử dụng thuốc gây tê tại chỗ trước khi thực hiện thủ thuật để kiểm soát cơn đau. Làm sạch da bằng dung dịch sát khuẩn dùng trong phẫu thuật. Chọn cài đặt điều trị của thiết bị. Các thông số được khuyến nghị phụ thuộc vào thiết bị đang sử dụng, áp lực của người vận hành và số lần thực hiện; hãy tuân theo các cài đặt cụ thể dựa trên hướng dẫn của nhà sản xuất và nghiên cứu tài liệu. Hãy thử nghiệm trên một vùng da nhỏ trước khi tiến hành xử lý toàn bộ bề mặt. Đảm bảo tất cả nhân viên trong phòng điều trị đều đeo thiết bị bảo hộ cá nhân như kính bảo hộ, găng tay và khẩu trang. Sự đối đãi Kiểm tra lại cài đặt điều trị của thiết bị. Thoa gel làm mềm da như gel axit hyaluronic hoặc sản phẩm khác theo hướng dẫn của nhà sản xuất. Đặt thiết bị lăn kim vuông góc với vùng điều trị. Hướng dẫn sử dụng thiết bị lăn kim di chuyển liên tục trên vùng điều trị. Theo truyền thống, người ta thực hiện ba lượt lăn trên các vùng được chọn 110 theo các hướng khác nhau (ví dụ: ngang, dọc và xiên). Lặp lại quá trình điều trị cho đến khi đạt được kết quả mong muốn (ví dụ: chảy máu điểm; Hình 10.10 và 10.11) . Tiếp tục điều trị ở vùng mới. Tiếp tục cho đến khi tất cả các vùng mong muốn đã được điều trị. Ghi số hiệu và hướng đi của các lần truyền dịch vào hồ sơ y tế. Loại bỏ các mảnh vụn và/hoặc lượng máu chảy thừa bằng gạc vô trùng và dung dịch sát trùng. Dung dịch làm mát phải được vô trùng để giảm thiểu sự xâm nhập của vi khuẩn hoặc các tác nhân gây bệnh khác. Ấn mạnh vào vết thương đang chảy máu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thoa một lớp mỏng thuốc bôi ngoài da sau phẫu thuật (axit hyaluronic) theo hướng dẫn của nhà sản xuất."
+          },
+          {
+            "type": "image",
+            "file": "img_098.jpg",
+            "width": 997,
+            "height": 831,
+            "figureCode": "Hình tr.267",
+            "caption": "HÌNH 10.10 Ảnh bệnh nhân trước khi điều trị bằng phương pháp lăn kim (A) và tại thời điểm kết thúc điều trị lâm sàng (B) với hiện tượng chảy máu li ti. Có dịch tiết huyết thanh nhẹ sau thủ thuật ở má phải kèm theo ban đỏ nhẹ. (Ảnh do Ronda S. Farah, MD, Khoa D",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hoa Kỳ cung cấp.)."
+          },
+          {
+            "type": "image",
+            "file": "img_099.jpg",
+            "width": 997,
+            "height": 874,
+            "figureCode": "Hình tr.268",
+            "caption": "HÌNH 10.11 Ảnh bệnh nhân minh họa điểm kết thúc lâm sàng của tình trạng chảy máu li ti ở vùng mặt dưới. (Ảnh do Ronda S. Farah, MD, Khoa Da liễu Đại học Minnesota, MN, Hoa Kỳ cung cấp.)",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dermatology, MN, USA.) Về độ sâu của kim, các mô dày hơn có thể được điều trị bằng kim dài hơn. Trên mặt, má và vùng quanh miệng, Alster và cộng sự đã đề xuất độ sâu kim từ 1,5 đến 3 mm.<sup> 110</sup> Độ sâu ít xâm lấn hơn, từ 0,5 đến 1 mm, thường được ưu tiên cho vùng da mỏng hơn bao gồm mí mắt và sống mũi. Các bác sĩ lâm sàng nên thận trọng khi thực hiện lăn kim ở vùng quanh mắt do nguy cơ kim đâm vào mắt. Ngoài ra, về mặt lý thuyết, có thể có nguy cơ cao hơn khi lăn kim trên các vùng xương nhô ra. Gel bôi trơn, thường được cấu tạo từ axit hyaluronic, rất cần thiết để bảo vệ lớp biểu bì. Mặc dù không có hướng dẫn chính thức nào về chăm sóc sau khi thực hiện liệu trình lăn kim, nhưng các bác sĩ có thể cân nhắc cho bệnh nhân thoa kem chống nắng vật lý, phổ rộng hàng ngày sau khi vùng điều trị đã lành. Nên tránh trang điểm cho đến 48 giờ sau khi thực hiện thủ thuật. 110Vùng điều trị có thể được làm sạch bằng sữa rửa mặt dịu nhẹ hàng ngày, mặc dù các bác sĩ có thể cân nhắc ngừng sử dụng các sản phẩm chăm sóc da không kê đơn mạnh – đặc biệt là các loại tẩy tế bào chết hoặc nước hoa hồng – vì chúng có thể gây kích ứng quá mức cho da trong những ngày tiếp theo. Tình trạng đỏ da, sưng tấy và bong tróc da tạm thời trong vòng 72 giờ đầu tiên là điều bình thường. 110Bệnh nhân Xin lưu ý rằng việc điều trị lặp lại có thể cần thiết để đạt được kết quả tối ưu. 110 Rủi ro và Chống chỉ định Là một thủ thuật xâm lấn tối thiểu, lăn kim thường được dung nạp tốt với nguy cơ tác dụng phụ thấp. Có thể giảm thiểu sưng tấy bằng cách chườm lạnh và ngủ ở tư thế nghiêng vào đêm đầu tiên sau khi thực hiện thủ thuật. Nguy cơ tăng sắc tố da do lăn kim thấp, nhưng có thể giảm hơn nữa bằng cách tránh tiếp xúc với ánh nắng mặt trời đúng cách. Cũng như tất cả các thủ thuật dựa trên ánh sáng, bệnh nhân đang bị rám nắng không nên điều trị. Đã có báo cáo về các triệu chứng như bỏng rát, bầm tím, chảy dịch huyết thanh, đóng vảy và đóng vảy. 116Bất kỳ dấu hiệu hoặc triệu chứng nào của phồng rộp, bầm tím, mụn mủ, đau, đóng vảy, chảy máu tích cực hoặc khó chịu ngày càng tăng đều cần được thông báo và xử lý ngay lập tức cho bác sĩ. Một trường hợp sẹo hình đường ray xe điện không mong muốn—hoặc sẹo có hình dạng xen kẽ theo hướng “chéo”—sau hai lần điều trị bằng phương pháp lăn kim cũng đã được mô tả. 134Ngoài kem chống nắng hàng ngày, bệnh nhân nên được khuyên tránh sử dụng các sản phẩm bôi ngoài da không được bác sĩ khuyến cáo do nguy cơ phản ứng quá mẫn tăng cao. 110 Thực tế, đã có báo cáo về các phản ứng quá mẫn và sự hình thành u hạt dị vật khi sử 135 dụng vitamin C bôi ngoài da. Các bác sĩ lâm sàng nên thận trọng hoặc tránh thực hiện lăn kim ở những bệnh nhân có tổn thương mụn trứng cá đang hoạt động, tiền sử sẹo lồi, sẹo phì đại, bệnh da Koebner, mụn cóc trên mặt, nhiễm trùng đang hoạt động, khối u chưa được điều trị, đang hóa trị, sử dụng thuốc chống đông máu, mang thai, tiểu đường không kiểm soát hoặc suy giảm miễn dịch. Các bác sĩ lâm sàng cũng nên thận trọng khi thực hiện lăn kim gần các vùng da vừa được tiêm độc tố botulinum, vì điều trị kết hợp có thể dẫn đến sự khuếch tán độc tố. 110Không nên bôi bất cứ thứ gì được coi là không vô trùng lên da có các kênh vi mô hở. Nguy cơ nhiễm trùng nhìn chung thấp, vì đầu kim dùng một lần hoặc có thể khử trùng và thiết bị được làm sạch giữa các bệnh nhân. Tuy nhiên, đã có trường hợp một bệnh nhân bị nhiễm virus gây suy giảm miễn dịch ở người (HIV) có thể liên quan đến liệu trình \"mặt nạ ma cà rồng\" (huyết tương giàu tiểu cầu [PRP] được truyền qua lăn kim) tại một spa ở New Mexico. 136Bệnh nhân nên đảm bảo rằng họ đang đến các trung tâm uy tín có chứng nhận phù hợp trước khi tiến hành điều trị bằng lăn kim. Phần kết luận Liệu pháp lăn kim là một phương pháp điều trị tương đối mới trong lĩnh vực da liễu và thẩm mỹ y khoa. Với hiệu quả tổng thể đầy hứa hẹn, ít tác dụng phụ và thời gian phục hồi tối thiểu, liệu pháp lăn kim đang được ứng dụng rộng rãi trong nhiều cơ sở lâm sàng. Các ứng dụng phổ biến bao gồm điều trị sẹo mụn teo và trẻ hóa da, mặc dù các ứng dụng mới hơn như rụng tóc do di truyền và đưa thuốc qua da cũng đang được nghiên cứu. Cần có thêm nghiên cứu để xác định các thông số điều trị chính xác hơn và tập trung vào các tác dụng lâu dài của phương pháp lăn kim trong tương lai. Huyết tương giàu tiểu cầu Giới thiệu Huyết tương giàu tiểu cầu (PRP) được mô tả là huyết tương tự thân có số lượng tiểu cầu cao hơn máu toàn phần sau 137 khi ly tâm. Ban đầu được các nhà huyết học định nghĩa vào những năm 1970, định nghĩa rộng này không nêu rõ nồng độ tiểu cầu chính xác cần thiết để sản phẩm được coi là PRP. Tuy nhiên, việc sử dụng PRP kể từ đó đã lan rộng sang nhiều chuyên khoa y tế khác nhau với các phương pháp điều trị liên quan đến chữa lành vết thương, tái tạo xương, chấn thương cơ xương khớp và chống viêm. 137 Được sử dụng từ lâu trong y học chỉnh hình và trở nên phổ biến trên mạng xã hội, PRP cũng có cơ sở khoa học hỗ trợ việc sử dụng nó trong da liễu. 138 Điều này bao gồm, nhưng không giới hạn ở, các ứng dụng ngoài chỉ định để điều trị rụng tóc, lão hóa do ánh nắng mặt trời, tái tạo thể tích khuôn mặt, quản lý sẹo và loét. 137 Vì những ứng dụng đa dạng này đầy hứa hẹn và đang phát triển nhanh chóng tại Hoa Kỳ, nên các tài liệu liên quan đã tăng vọt. Tuy nhiên, cơ chế hoạt động chính xác của PRP và các thông số tối ưu trong nhiều trường hợp này vẫn chưa được biết. Trong bài viết này, chúng tôi cung cấp tổng quan về liệu pháp PRP và thảo luận về các tài liệu về các ứng dụng hiện tại của nó trong da liễu và thẩm mỹ. Cơ chế Mặc dù cơ chế chính xác của PRP vẫn chưa rõ ràng, nhưng người ta giả thuyết rằng PRP cải thiện sự phát triển của tế bào và sửa chữa mô thông qua việc hoạt hóa tiểu cầu và giải phóng một hỗn hợp các yếu tố tăng trưởng kích hoạt các con đường tín hiệu hạ nguồn. Giả thuyết cho rằng nồng độ tiểu cầu cao, thường ở mức hơn 1.000.000 tiểu cầu/μL, có thể đóng vai trò quan trọng trong việc điều hòa sửa chữa mô, làm lành vết thương và kích thích sự hình thành mạch máu. 139Tiểu cầu được hoạt hóa thông qua một quá trình hai bước bao gồm sự giải phóng hạt tiểu cầu và sau đó giải phóng các yếu tố tăng trưởng từ các hạt alpha, tiếp theo là sự phân cắt fibrinogen. 140Sau khi hoạt hóa xảy ra, hàng trăm yếu tố tăng trưởng có thể được tiết ra từ các hạt alpha, bao gồm PDGF, TGF-β, yếu tố tăng trưởng nội mô mạch máu (VEGF), yếu tố tăng trưởng giống insulin 1 (IGF-1) và FGF. 139Đáng chú ý, sự biến đổi nồng độ các yếu tố tăng trưởng trong PRP là một trong nhiều yếu tố được cho là ảnh hưởng đến hiệu quả của tiêm PRP."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chuẩn bị huyết tương giàu tiểu cầu (PRP) Thông qua quy trình 510(k), nhiều thiết bị đã được FDA cấp phép để tạo ra PRP từ máu toàn phần. 138Tuy nhiên, việc tiêm PRP hiện không được FDA quản lý. Có nhiều quy trình khác nhau để sản xuất nồng độ PRP tự thân. Hiện tại không có quy trình chuẩn hóa nào cho điều trị PRP, nhưng tất cả các quy trình đều tuân theo một nguyên tắc tương tự để thu được PRP (Hình 10.12). Quá trình này bắt đầu bằng cách lấy khoảng 10 đến 60 mL máu toàn phần của bệnh nhân vào ống nghiệm với dung dịch chất chống đông máu như natri citrat hoặc dextrose citrat axit, chất này cũng ngăn ngừa sự hoạt hóa tiểu cầu trước khi tiêm. 141Trọng lượng riêng quyết định sự phân tách các loại tế bào. 141,142Có hai phương pháp ly tâm chung được sử dụng để tách các loại tế bào khi thu được PRP. Chúng được gọi là phương pháp ly tâm một lần và ly tâm hai lần (Hình 10.13). Trong phương pháp ly tâm một lần, một bước ly tâm duy nhất sẽ tách thành ba thành phần: huyết tương nghèo tiểu cầu (PPP), huyết tương giàu tiểu cầu (PRP) và hồng cầu (RBC) từ trên xuống dưới. PPP được tách ra và PRP được thu thập. Trong phương pháp ly tâm hai lần, cần hai bước ly tâm. Trong bước ly tâm đầu tiên, mẫu máu toàn phần được tách thành hai phần. Thành phần chứa huyết tương nằm ở phần trên và thành phần chứa hồng cầu nằm ở phần dưới."
+          },
+          {
+            "type": "paragraph",
+            "text": "phần. 143Thành phần chứa huyết tương được tách ra và chuyển sang ống thứ hai và bước ly tâm thứ hai được hoàn thành. Phần PPP (lớp trên) được rút ra, để lại PRP (lớp dưới) cho bác sĩ lâm sàng hoặc nhà nghiên cứu. Một số nghiên cứu đã gợi ý rằng phương pháp ly tâm kép vượt trội hơn phương pháp ly tâm đơn và có thể hiệu quả hơn trong việc cô đặc tiểu cầu. 143Mặc dù có hai phương pháp này, nhưng vẫn còn một số yếu tố thay đổi trong quá trình chuẩn bị PRP. Loại thiết bị, chất chống đông máu được sử dụng, lượng máu toàn phần được lấy và nhiệt độ của sản phẩm máu đều có thể là những biến số bổ sung cần được nghiên cứu thêm. Nồng độ PRP tối ưu cho các ứng dụng khác nhau trong da liễu, bao gồm rụng tóc và thẩm mỹ khuôn mặt, vẫn chưa được biết. Một số báo cáo cho rằng nồng độ tiểu cầu tối ưu để kích thích sự hình thành mạch máu trong tế bào nội mô của người là 1,5 × 10^6 tiểu cầu trên microlít.<sup> 144</sup> Những báo cáo khác cho rằng 145 nồng độ tiểu cầu gấp ba lần nồng độ tiểu cầu trong mẫu máu toàn phần là tối ưu."
+          },
+          {
+            "type": "image",
+            "file": "img_100.jpg",
+            "width": 997,
+            "height": 855,
+            "figureCode": "Hình tr.271",
+            "caption": "HÌNH 10.12 Chuẩn bị huyết tương giàu tiểu cầu (PRP) bằng hệ thống ly tâm đơn. PPP, huyết tương nghèo tiểu cầu.",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Hình ảnh do Eclipse cung cấp.)."
+          },
+          {
+            "type": "image",
+            "file": "img_101.jpg",
+            "width": 997,
+            "height": 640,
+            "figureCode": "Hình tr.272",
+            "caption": "HÌNH 10.13 Sơ đồ so sánh phương pháp ly tâm một lần (trên) với phương pháp ly tâm hai lần (dưới). PRP, huyết",
+            "chapter": "6",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Ảnh do Tiến sĩ Ronda S. Farah, Khoa Da liễu, Đại học Minnesota, MN, Hoa Kỳ cung cấp.) tương giàu tiểu cầu; PPP, huyết tương nghèo tiểu cầu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trước khi tiêm, cần xem xét đến tình trạng hoạt hóa tiểu cầu nội sinh hoặc ngoại sinh. Sự hoạt hóa tiểu cầu dẫn đến việc các hạt alpha giải phóng các yếu tố tăng trưởng, được cho là cơ sở của sự cải thiện lâm sàng. Các chất hoạt hóa nội sinh bao gồm các thành phần của ma trận ngoại bào (ECM) kích hoạt tiểu cầu sau khi tiêm, chẳng hạn như collagen da của vật chủ và thrombin. 141Các chất hoạt hóa ngoại sinh như canxi clorua, canxi gluconat, thrombin bò, một sản phẩm ECM được gọi là A-cell MatriStemR và các vi hạt như Dalteparin protamine cũng có thể được thêm vào PRP trước khi tiêm. , 146-150Việc bổ sung tế bào gốc có nguồn gốc từ mô mỡ và tế bào gốc nang lông có thể thúc đẩy quá trình tái tạo mô sau khi được kích thích bằng các yếu tố tăng trưởng khác nhau. 151-153Vấn đề nan giải về việc nên kích hoạt bằng sản phẩm ngoại sinh hay cho phép hoạt hóa tiểu cầu nội sinh đã được thảo luận trong tài liệu. 141,142,146,148Tuy nhiên, cần nhiều nghiên cứu hơn để hiểu đầy đủ cơ chế của PRP và xác định xem kích hoạt ngoại sinh có hiệu quả hơn hay không, và nếu có thì trong những tình huống lâm sàng nào và với chất kích hoạt nào. Cần lưu ý rằng PRP là một chế phẩm máu và do đó, tiềm ẩn nguy cơ phơi nhiễm các mầm bệnh lây truyền qua đường máu đối với nhân viên và bệnh nhân. Nguy cơ này bao gồm phơi nhiễm viêm gan B, viêm gan C và HIV. Đã có báo cáo về việc người tiêu dùng nhiễm HIV do các thực hành không an toàn liên quan đến PRP ở New Mexico vào năm 2018. 154Các bác sĩ và người tiêu dùng cần nhận thức được sự cần thiết của việc đào tạo thích hợp về các mầm bệnh lây truyền qua đường máu. Cũng như khi sử dụng các chế phẩm máu khác trong cơ sở y tế, cần tuân thủ các quy trình nghiêm ngặt về bảo vệ khỏi các mầm bệnh lây truyền qua đường máu cùng với việc khử trùng, tiệt trùng đúng cách và sử dụng vật liệu đúng cách trong quá trình thực hiện quá trình."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cũng như bất kỳ thủ thuật xâm lấn tối thiểu mới nào, việc sử dụng PRP trong môi trường lâm sàng đòi hỏi sự đánh giá và áp dụng nghiêm ngặt của bác sĩ lâm sàng. Cần thu thập tiền sử bệnh lý ban đầu và chụp ảnh theo tiêu chuẩn. Cần xem xét các rủi ro, bao gồm nhưng không giới hạn ở nguy cơ chảy máu, nhiễm trùng, đau, bầm tím, phù nề, sưng tấy, ban đỏ, tổn thương thần kinh, tê bì, đau đầu, tắc nghẽn mạch máu và mù lòa. 155Cần thảo luận về khả năng không cải thiện, cải thiện nhẹ, xấu đi và cần nhiều lần điều trị. Bất kỳ việc sử dụng ngoài chỉ định nào cũng cần được tiết lộ. Nhiều bác sĩ ủng hộ việc lấy mẫu máu toàn phần trước khi tiêm. Bệnh nhân có tiền sử rối loạn đông máu, dùng thuốc làm loãng máu, thiếu máu, ung thư đang hoạt động, sử dụng hóa trị, xạ trị tại chỗ, thay đổi cấu trúc giải phẫu hoặc các bệnh lý huyết học khác nên tránh PRP hoặc ít nhất cần thảo luận kỹ lưỡng với bác sĩ huyết học hoặc bác sĩ điều trị khác. Ngoài ra, cần hết sức thận trọng ở những người bị suy giảm miễn dịch, sử dụng thuốc chống viêm không steroid (NSAID), có tổn thương da tiền ung thư hoặc đang được điều trị bằng corticosteroid. Garg et al. 139 gợi ý các chống chỉ định tuyệt đối bao gồm tình trạng huyết động không ổn định, sử dụng thuốc chống đông máu, hội chứng rối loạn chức năng tiểu cầu, bệnh gan, nhiễm trùng đang hoạt động tại vị trí thực hiện thủ thuật, nhiễm trùng huyết và nồng độ fibrinogen thấp. Đau là điều thường gặp trong quá trình thực hiện thủ thuật và các bác sĩ lâm sàng đã sử dụng thuốc gây tê tại chỗ bôi và tiêm, rung, xoa bóp, đồ chơi cảm giác, âm nhạc và các thiết bị làm mát cục bộ để giảm bớt sự khó chịu trong quá trình điều trị. Huyết tương giàu tiểu cầu và chứng rụng tóc Việc sử dụng huyết tương giàu tiểu cầu (PRP) ngoài chỉ định để điều trị chứng rụng tóc đã phát triển nhanh chóng trong thập kỷ qua. Nhìn chung, nhiều nghiên cứu trong tài liệu đã chứng minh hiệu quả của nó, đặc biệt là trong điều trị chứng rụng tóc do nội tiết tố nam. 139,140,147,156-162 Mặc dù việc sử dụng PRP trong điều trị chứng rụng tóc không để lại sẹo rất hứa hẹn, nhưng vẫn còn ít ấn phẩm nghiên cứu về ứng dụng của nó trong điều trị chứng rụng tóc để lại sẹo. Cơ chế mà PRP mang lại sự cải thiện lâm sàng ở những người bị rụng tóc vẫn chưa được làm rõ. Người ta giả thuyết rằng việc giải phóng các yếu tố tăng trưởng và cytokine kích thích nang tóc và thúc đẩy sự phát triển tóc mới. 157Các yếu tố tăng trưởng, bao gồm PDGF, VEGF, TGF-β, yếu tố tăng trưởng biểu bì (EGF) và FGF, tương tác với các thụ thể bề mặt trên tế bào nhú bì, làm tăng sự hình thành mạch máu và thúc đẩy sự hình thành nang tóc. 163Hơn nữa, các yếu tố tăng trưởng này thúc đẩy sự tăng sinh và biệt hóa tế bào nhú bì, do đó làm tăng các hiệu ứng tín hiệu hạ lưu, cho phép chuyển từ pha telogen sang pha anagen được cho là giai đoạn phát triển tóc. Tuy nhiên, vào năm 2019, Rodrigues et al. đã đặt câu hỏi về giả thuyết yếu tố tăng trưởng, vì nghiên cứu của họ thiếu sự tương quan với số lượng tiểu cầu hoặc mức độ yếu tố tăng trưởng. 160Hơn nữa, Li et al. đã báo cáo sự gia tăng khả năng sống sót của nang tóc thông qua việc kích hoạt tín hiệu kinase điều hòa tín hiệu ngoại bào (ERK) và tín hiệu Akt. 164Cơ chế chính xác của PRP và tác dụng của nó đối với sự phát triển tóc vẫn cần được xác định; Do đó, cần tiến hành điều tra thêm. Rụng tóc không để lại sẹo là một nhóm bệnh rụng tóc có thể hồi phục mà không để lại sẹo ở lỗ chân lông. Các chẩn đoán bao gồm rụng tóc do nội tiết tố nam (AGA), rụng tóc từng mảng (AA), rụng tóc giai đoạn telogen (TE) và chứng nhổ tóc (trichotillomania). Việc sử dụng PRP để điều trị"
           }
         ]
       }
@@ -480,113 +2772,483 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "7",
-    "order": 7,
     "label": "Chương 7",
-    "shortLabel": "Ch.7",
     "title": "Điều trị Mỡ thừa: Hút mỡ Tumescent, Đông hủy mỡ & Axit Deoxycholic",
-    "meta": "Ch.7 · Dung dịch gây tê Tumescent, giới hạn lidocaine 55 mg/kg, CoolMini và giải phẫu vùng cổ trước",
     "sections": [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Kỹ thuật Gây tê Làm căng mô (Tumescent Liposuction)",
+        "title": "Điều trị Mỡ thừa: Hút mỡ Tumescent, Đông hủy mỡ & Axit Deoxycholic",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Công thức pha loãng Lidocaine 0,05% và giới hạn liều an toàn"
-          },
-          {
             "type": "paragraph",
-            "text": "Kỹ thuật gây tê tumescent bơm lượng lớn dung dịch muối sinh lý pha lidocaine cực loãng (0,05–0,15%), epinephrine (1:1.000.000) và natri bicarbonate vào khoang mỡ dưới da, giúp co mạch giảm mất máu tối đa và nâng ngưỡng liều lidocaine an toàn lên tới 55 mg/kg."
-          },
-          {
-            "type": "table",
-            "caption": "Nồng độ lidocaine huyết tương và biểu hiện ngộ độc toàn thân cần nhận biết",
-            "headers": [
-              "Nồng độ huyết tương",
-              "Mức độ",
-              "Triệu chứng lâm sàng cảnh báo"
-            ],
-            "rows": [
-              [
-                "3–6 µg/mL",
-                "Độc tính chủ quan",
-                "Choáng váng, tê bì ngón tay và quanh miệng, bồn chồn"
-              ],
-              [
-                "5–9 µg/mL",
-                "Độc tính khách quan",
-                "Buồn nôn, nôn, run rẩy, nhìn mờ, ù tai, nói lắp"
-              ],
-              [
-                "8–12 µg/mL",
-                "Độc tính nặng",
-                "Co giật toàn thân, suy hô hấp và tụt huyết áp tim mạch"
-              ],
-              [
-                "≥ 20 µg/mL",
-                "Nguy kịch",
-                "Hôn mê sâu, ngừng hô hấp và ngừng tim"
-              ]
-            ]
+            "text": "Bệnh rụng tóc không để lại sẹo đã trở nên phổ biến hơn trong thập kỷ qua. AGA nhận được nhiều tài liệu và bằng chứng hỗ trợ nhất về hiệu quả. 165Có một số thử nghiệm đối chứng ngẫu nhiên đánh giá PRP cho AGA. 158-160,162,166Phần lớn các tài liệu báo cáo sự cải thiện tình trạng rụng tóc theo kiểu sau khi điều trị bằng PRP. Một nghiên cứu của Gentile et al. 167đã so sánh PRP không hoạt hóa và PRP hoạt hóa ở bệnh nhân mắc AGA. Họ đã sử dụng phương pháp nửa đầu, trong đó một nửa đầu của bệnh nhân được điều trị bằng PRP không hoạt hóa hoặc hoạt hóa, và nửa còn lại được dùng giả dược. Số lượng tóc và mật độ tóc được cải thiện về mặt lâm sàng đã được tìm thấy ở phía được điều trị đối với cả PRP không hoạt hóa và hoạt hóa so với giả dược. Nghiên cứu này cũng cho thấy sự khác biệt về nồng độ tiểu cầu giữa các hệ thống thu thập khác nhau. 167 Cần lưu ý rằng cũng đã có những báo cáo cho thấy sự thiếu hiệu quả. 166Mức độ nghiêm trọng của bệnh, liệu pháp điều trị đồng thời, quy mô nghiên cứu, thiết kế nghiên cứu, nồng độ tiểu cầu và phác đồ điều trị chỉ là một vài trong số những lý do có thể dẫn đến sự khác biệt về hiệu quả. Gần đây nhất, Hausauer và cộng sự đã đề xuất một phác đồ điều trị thống nhất gồm tiêm hàng tháng trong 3 tháng, sau đó tiêm nhắc lại 3 tháng sau đó. 159Các nghiên cứu tiếp tục tập trung vào các biến số này có thể sẽ dẫn đến các phác đồ điều trị được cải thiện và kết quả điều trị tốt hơn cho bệnh nhân. Đối với các chứng rụng tóc không để lại sẹo khác, một số ấn phẩm đã nghiên cứu việc sử dụng PRP trong AA. AA được đặc trưng là một bệnh tự miễn dịch qua trung gian tế bào T của nang tóc. 168Một đánh giá tài liệu và phân tích tổng hợp của Marchitto et al. đã gợi ý PRP là một lựa chọn điều trị đầy hứa hẹn và tiềm năng cho AA. 169Ngay cả với các thử nghiệm lâm sàng ngẫu nhiên xác nhận điều trị PRP cho AA, việc sử dụng nó vẫn còn gây tranh cãi. Các nghiên cứu đã chỉ ra rằng PRP không hiệu quả trong việc kích thích mọc tóc ở một số bệnh nhân mắc AA. 170Những lý do cơ bản cho sự khác biệt về kết quả lâm sàng vẫn chưa được xác định. Cũng như với AGA, các yếu tố góp phần có thể bao gồm đặc điểm lâm sàng của rụng tóc, thời gian mắc bệnh, mức độ nghiêm trọng của bệnh, tiền sử bệnh và thành phần của PRP. Dữ liệu về việc sử dụng PRP trên các chứng rụng tóc không để lại sẹo khác, chẳng hạn như rụng tóc telogen hoặc chứng nhổ tóc, còn thiếu (Hình 10.14)."
           },
           {
             "type": "image",
-            "file": "img_027.jpg",
-            "figureCode": "Hình 7.1",
-            "caption": "Đánh dấu bản đồ vùng mỡ thừa hông – lưng dưới trước khi gây tê tumescent và hút mỡ.",
-            "source": ""
+            "file": "img_102.jpg",
+            "width": 997,
+            "height": 505,
+            "figureCode": "Hình tr.275",
+            "caption": "HÌNH 10.14 Ảnh trước (A) và sau (B) điều trị bằng huyết tương giàu tiểu cầu (PRP) cho chứng rụng tóc do di truyền ở nam giới.",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Ảnh do Tiến sĩ Charles E Crutchfield III, Crutchfield Dermatology, Eagan, MN cung cấp.) Rụng tóc do sẹo (Cicatricial Alopecias) là tình trạng phá hủy lỗ chân lông và theo truyền thống, dẫn đến mất nang tóc vĩnh viễn. Tuy nhiên, các bác sĩ lâm sàng có thể nhận thấy tóc mọc lại nếu can thiệp sớm. Ngoài các triệu chứng về thể chất, bệnh nhân còn có thể bị căng thẳng tâm lý và cảm xúc nghiêm trọng. 171Hiện nay, việc điều trị rụng tóc do sẹo rất khó khăn vì các phương pháp điều trị hiện tại như steroid bôi ngoài da, steroid tiêm nội tổn thương, thuốc ức chế miễn dịch, hydroxychloroquine và kháng sinh đường uống còn rất xa mới có thể chữa khỏi hoàn toàn. Trong y văn da liễu, rụng tóc do sẹo bao gồm lichen planopilaris (LPP), rụng tóc xơ hóa vùng trán (FFA), lupus ban đỏ dạng đĩa, rụng tóc do sẹo ly tâm trung tâm (CCCA), viêm mô tế bào lan rộng và viêm nang lông bong tróc. Cũng như với AGA, việc sử dụng PRP để điều trị rụng tóc do sẹo chưa được FDA chấp thuận. Ít nghiên cứu nào điều tra việc điều trị chứng rụng tóc do sẹo bằng PRP, hầu hết các tài liệu tập trung vào LPP. Có ít nhất bốn báo cáo trường hợp sử dụng PRP trong điều trị LPP. Năm 2016, có một báo cáo trường hợp ban đầu về một bệnh nhân được chẩn đoán mắc LPP được điều trị bằng PRP và thiết bị lăn kim.<sup> 172</sup> Một bệnh nhân được điều trị bằng ba lần điều trị PRP hàng tháng liên tiếp với sự thoái lui hoàn toàn các triệu chứng LPP đang hoạt động trước khi điều trị. Nghiên cứu trường hợp này là nghiên cứu đầu tiên báo cáo sự thành công của PRP trong điều trị LPP,<sup> 172</sup> mặc dù không rõ liệu sự cải thiện này có liên quan đến PRP, thủ thuật lăn kim hay sự kết hợp của cả hai. Trong ba trường hợp còn lại được báo cáo vào năm 2018 và 2019, sự phát triển tóc và làm dày tóc đã được chứng minh.<sup> 173-175</sup> Tuy nhiên, có mối lo ngại về việc thiếu hình ảnh tiêu chuẩn hóa trong ít nhất hai trong số các báo cáo trường hợp này. Cần nghiên cứu thêm với số lượng bệnh nhân lớn hơn và các nghiên cứu dài hạn hơn. Có hai báo cáo trường hợp bổ sung điều tra việc điều trị chứng rụng tóc do sẹo bằng PRP. Trong trường hợp CCCA, được mô tả là rụng tóc ở đỉnh đầu lan tỏa ra ngoài theo hình tròn, có một bệnh nhân được báo cáo là đã có sự cải thiện. 175Về FFA, một loại rụng tóc do sẹo dẫn đến mất đường chân tóc phía trước và lông mày, có một Báo cáo trường hợp từ năm 2019 cho thấy sự cải thiện được ghi nhận sau 5 tháng theo dõi sau khi điều trị bằng PRP. Điều trị 176 . Huyết tương giàu tiểu cầu và thẩm mỹ Mặc dù chưa được FDA chấp thuận, việc sử dụng PRP để điều trị các vấn đề thẩm mỹ đã trở nên phổ biến. Nhiều nghiên cứu và báo cáo thực tế của các bác sĩ lâm sàng đã ghi nhận sự cải thiện về lão hóa da do ánh nắng, kết cấu, tông màu, tái tạo thể tích và sẹo. Trong một bài tổng quan tài liệu tập trung vào tổn thương do ánh nắng, một nghiên cứu của Alam et al. đã điều tra xem liệu một mũi tiêm PRP duy nhất có thể cải thiện vẻ ngoài của làn da bị tổn thương do ánh nắng ở 27 bệnh nhân hay không. <sup>177</sup> Mỗi bệnh nhân được tiêm PRP vào một bên má và tiêm dung dịch muối sinh lý vô trùng vào bên má còn lại. Sau 6 tháng điều trị bằng PRP, bệnh nhân tự báo cáo sự cải thiện đáng kể về nếp nhăn và kết cấu da ở bên được điều trị bằng PRP so với bên má được điều trị bằng dung dịch muối sinh lý. Tuy nhiên, đánh giá của bác sĩ cho thấy không có sự khác biệt đáng kể giữa PRP và dung dịch muối sinh lý. <sup>177</sup> Một nghiên cứu khác của Redaelli et al. đã đánh giá tác dụng của việc tiêm PRP mỗi 3 tháng trên mặt và cổ.<sup> 178</sup> Hình ảnh từ kính soi da, máy ảnh kỹ thuật số và hệ thống hình ảnh chụp ảnh đã được sử dụng để đánh giá vẻ ngoài của mặt và cổ sau khi điều trị bằng PRP. Họ báo cáo mức cải thiện trung bình là 24% đối với nếp gấp mũi má, 33% đối với độ đồng nhất và kết cấu da, 22,5% đối với độ săn chắc da và 30% đối với nếp nhăn quanh mắt. 178Mặc dù những nghiên cứu này đầy hứa hẹn, nhưng cần có thêm các nghiên cứu khác để hiểu đầy đủ tác động của PRP đối với lão hóa do ánh nắng mặt trời và kết cấu da. PRP cũng được đề xuất là có ích cho tình trạng thiếu thể tích vùng mặt. Giả thuyết cho rằng quá trình tái tạo thể tích xảy ra thông qua việc sử dụng các yếu tố tăng trưởng trong PRP để kích thích hoạt động của nguyên bào sợi và thúc đẩy sản xuất collagen. 179Một nghiên cứu của Elnehrawy và cộng sự đã kiểm tra tác dụng của một mũi tiêm PRP duy nhất trên 20 phụ nữ có nếp nhăn trên mặt. 180Kết quả của họ cho thấy sự cải thiện đáng kể về mặt thống kê trong sự xuất hiện của nếp gấp mũi má. 180 Việc sử dụng PRP kết hợp với các liệu pháp thẩm mỹ đã được chứng minh khác cũng đã được báo cáo. Một nghiên cứu của Willemsen và cộng sự cho thấy rằng PRP, khi được thêm vào quy trình cấy mỡ vùng mặt, làm giảm thời gian phục hồi tổng thể và cải thiện kết quả thẩm mỹ. 181Yuksel và cộng sự đã kiểm tra tác dụng của PRP trên da mặt người. 182PRP được thoa bằng con lăn da ba lần, cách nhau 2 tuần trên trán, gò má và hàm, đồng thời được tiêm vào các nếp nhăn khóe mắt. Các bác sĩ da liễu đã đánh giá kết quả và nhận thấy sự cải thiện đáng kể về mặt thống kê về độ săn chắc và chảy xệ của da sau ba lần điều trị bằng PRP. 182Shin và cộng sự đã so sánh liệu pháp kết hợp PRP với laser phân đoạn so với chỉ sử dụng laser phân đoạn ở phụ nữ Hàn Quốc và nhận thấy sự cải thiện về kết cấu da và độ đàn hồi của da. 183Một nghiên cứu tiền cứu của Hersant và cộng sự đã kiểm tra hiệu quả của việc kết hợp PRP với axit hyaluronic thông qua tiêm nội bì vùng mặt. 184Sự cải thiện đáng kể được đánh giá trên thang điểm FACE-Q đã được ghi nhận sau 6 tháng, so với thời điểm ban đầu. 184Tuy nhiên, thiếu nhóm so sánh với chỉ sử dụng axit hyaluronic. Nhìn chung, mặc dù các phương pháp điều trị kết hợp này trong lĩnh vực thẩm mỹ rất hứa hẹn, nhưng cần tiếp tục nghiên cứu để hiểu đầy đủ về hiệu quả và các thông số ứng dụng lâm sàng. sử dụng. Sẹo do mụn trứng cá là mối lo ngại của nhiều bệnh nhân, và PRP cũng đã được sử dụng để điều trị vấn đề này. PRP là một lựa chọn điều trị bổ trợ cho bệnh nhân bị sẹo mụn trứng cá và đã được sử dụng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Được sử dụng như một liệu pháp bổ trợ cho các quy trình chỉnh sửa sẹo mụn hiện tại. Deshmukh và cộng sự đã so sánh hiệu quả của PRP và phương pháp tách dưới da so với chỉ tách dưới da đơn thuần trong điều trị sẹo mụn. 185 bệnh nhân được tiêm PRP vào sẹo sau khi tách dưới da ở bên phải khuôn mặt và bên trái chỉ được tách dưới da. PRP kết hợp với tách dưới da cho thấy hiệu quả cải thiện sẹo mụn là 32,08% so với 8,33% khi chỉ tách dưới da đơn thuần. 185Nofal và cộng sự đã đưa ra những kết quả đầy hứa hẹn cho việc tiêm PRP trong da khi điều trị sẹo mụn teo ở các mức độ khác nhau. 186Sẹo do chấn thương cũng có thể được hưởng lợi từ PRP. 187PRP cũng được sử dụng như một công cụ trị liệu để hỗ trợ phục hồi nhờ đặc tính chữa lành vết thương của nó. Lee và cộng sự đã kiểm tra tác dụng của PRP trong việc tăng cường khả năng chữa lành vết thương sau điều trị tái tạo bề mặt bằng laser carbon dioxide cho sẹo mụn ở 14 bệnh nhân Hàn Quốc. 188Họ nhận thấy rằng nửa khuôn mặt được điều trị bằng PRP sau khi điều trị tái tạo bề mặt bằng laser phục hồi nhanh hơn và tình trạng đỏ da được cải thiện nhanh hơn. 188 Tình trạng phù nề giảm cũng được ghi nhận nhưng không đạt mức ý nghĩa thống kê. Nhìn chung, các ứng dụng của PRP trong lĩnh vực thẩm mỹ còn mới mẻ và đang phát triển nhanh chóng. Tuy nhiên, hiện vẫn thiếu nhiều thử nghiệm lâm sàng ngẫu nhiên có đối chứng quy mô lớn. Hơn nữa, sự hiểu biết toàn diện về việc sử dụng PRP trong thẩm mỹ—bao gồm khâu chuẩn bị tối ưu, khoảng thời gian điều trị, cũng như tính an toàn và hiệu quả lâu dài—vẫn chưa được xác định rõ ràng. Kết luận: Khi việc sử dụng PRP trong môi trường lâm sàng ngày càng mở rộng, việc thử nghiệm nó trong các tình huống y tế da liễu mới cũng tăng lên. Cho đến nay, những ứng dụng này bao gồm PRP kết hợp với cấy ghép tóc, điều trị loét và quản lý bệnh bạch biến. 189-192Nhìn chung, tiềm năng của PRP trong lĩnh vực y tế là rất lớn và hứa hẹn nhiều triển vọng trong điều trị các bệnh ở người. Tuy nhiên, nhiều biến số vẫn cần được làm rõ trước khi phát triển một phác đồ PRP tiêu chuẩn và hiệu quả cho từng ứng dụng. Việc thiếu tiêu chuẩn hóa trong chuẩn bị và sử dụng PRP, cùng với sự hiểu biết hạn chế về khoa học cơ bản, khiến PRP trở thành mục tiêu tuyệt vời cho các nghiên cứu trong tương lai. Cần có thêm các nghiên cứu để hiểu đầy đủ về việc sử dụng liệu pháp tiêm PRP cho bệnh nhân của chúng ta."
+          },
+          {
+            "type": "subheading",
+            "text": "CHƯƠNG 11"
+          },
+          {
+            "type": "paragraph",
+            "text": "Phẫu thuật thẩm mỹ xâm lấn tối thiểu Quy trình Những điểm nổi bật của chương Christopher J. Rizzi, MD, John J. Chi, MD, MPHS Mặc dù xu hướng thẩm mỹ ít xâm lấn ngày càng phổ biến, nhưng đôi khi để đạt được sự cải thiện đáng kể về ngoại hình, cần đến phương pháp phẫu thuật xâm lấn hơn. Phẫu thuật tạo hình mí mắt, căng da mặt và căng da cổ là những thủ thuật phẫu thuật có thể mang lại hiệu quả trẻ hóa rõ rệt hơn so với các kỹ thuật không xâm lấn. Nâng cơ bằng chỉ đang ngày càng phổ biến và là một giải pháp thay thế cho các phương pháp phẫu thuật hở để giải quyết các vấn đề lão hóa vùng mặt và cổ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trẻ hóa khuôn mặt có thể đạt được bằng các phương pháp không phẫu thuật, không xâm lấn với kết quả đáng kinh ngạc; tuy nhiên, những bệnh nhân có dấu hiệu lão hóa nặng hơn sẽ thấy kết quả hạn chế từ các can thiệp đó. Dù tốt hay xấu, những bệnh nhân này cần can thiệp phẫu thuật. Điều quan trọng là bác sĩ phẫu thuật thẩm mỹ khuôn mặt phải thành thạo nhiều kỹ thuật phẫu thuật để điều trị lão hóa khuôn mặt. Điều trị phẫu thuật lão hóa khuôn mặt có thể mang lại kết quả sau phẫu thuật ấn tượng, nhưng cũng đòi hỏi sự đầu tư nhiều hơn từ bệnh nhân và người cung cấp dịch vụ—thời gian, công sức, chi phí và rủi ro. Việc áp dụng các kỹ thuật phẫu thuật này vào thực tiễn đòi hỏi kiến thức sâu rộng về giải phẫu học cơ bản và các thao tác kỹ thuật cụ thể cho từng phương pháp điều trị. Chương này sẽ thảo luận ngắn gọn về một số thủ thuật quan trọng dành cho bác sĩ phẫu thuật thẩm mỹ khuôn mặt—phẫu thuật mí mắt, nâng cơ mặt, trẻ hóa cổ và nâng cơ bằng chỉ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phẫu thuật tạo hình mí mắt: Tầm quan trọng của việc chăm sóc vùng quanh mắt trong quá trình lão hóa khuôn mặt là không thể phủ nhận. Vùng mí mắt và lông mày thường là nơi xuất hiện những dấu hiệu lão hóa sớm nhất, và vẻ ngoài của vùng này có thể làm giảm hiệu quả của các can thiệp thẩm mỹ khác trên khuôn mặt. <sup>1</sup> Vì vậy, điều cần thiết là bác sĩ thẩm mỹ phải thành thạo trong việc đánh giá và điều trị vùng quanh mắt. Phẫu thuật tạo hình mí mắt (blepharoplasty) là một phương pháp tuyệt vời để giải quyết tình trạng da chùng nhão và mí mắt đầy đặn, cũng như định hình lại nếp mí mắt. Cả phẫu thuật tạo hình mí mắt trên và mí mắt dưới đều có khả năng tạo ra những cải thiện đáng kể về vẻ ngoài của vùng quanh mắt và vùng giữa mặt.<sup> 1</sup> Kỹ thuật và giải phẫu của phẫu thuật tạo hình mí mắt trên bao gồm ..."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phẫu thuật tạo hình mí mắt trên tương đối đơn giản với độ biến thiên tối thiểu. Ngược lại, giải phẫu, kỹ thuật và các biến chứng có thể xảy ra của phẫu thuật tạo hình mí mắt dưới đòi hỏi sự hiểu biết và kinh nghiệm sâu rộng hơn nhiều. Chương này chỉ thảo luận về phẫu thuật tạo hình mí mắt trên. Với việc đánh giá trước phẫu thuật thích hợp, sự chú ý đến từng chi tiết và kỹ thuật phẫu thuật đúng đắn, kết quả ấn tượng có thể đạt được với rủi ro tối thiểu. Đánh giá trước phẫu thuật Để tối đa hóa kết quả thẩm mỹ và giảm thiểu các biến chứng sau phẫu thuật, việc đánh giá kỹ lưỡng trước phẫu thuật đối với các ứng viên phẫu thuật mí mắt là vô cùng quan trọng. Không chỉ cần đánh giá xem bệnh nhân có đủ điều kiện để thực hiện phẫu thuật hay không, mà còn phải chú ý đến nguy cơ biến chứng tiềm ẩn liên quan đến sức khỏe của mắt. Những bệnh nhân có nguy cơ bị khô mắt, hở mi và sụp mí sau phẫu thuật có thể được xác định trước phẫu thuật. 2 được tư vấn phù hợp. phức Điều quan trọng nữa là phải hiểu về đôi mắt trong bối cảnh rộng hơn của... hợp lông mày-mí mắt. 3Việc giải quyết phần da thừa ở mí mắt trên mà không giải quyết tình trạng sụp mí lông mày có thể dẫn đến bệnh nhân không hài lòng và cần phải thực hiện các thủ thuật chỉnh sửa. Tình trạng sụp mí lông mày luôn cần được chỉnh sửa trước khi chỉnh sửa mí mắt trên vì việc chỉnh sửa sụp mí lông mày sẽ ảnh hưởng đến mí mắt trên. Một số bác sĩ lựa chọn thực hiện các thủ thuật này trong cùng một lần phẫu thuật, trong khi những người khác sẽ thực hiện nâng lông mày trước, sau đó là phẫu thuật tạo hình mí mắt trên theo từng giai đoạn. 4 Các ứng viên phẫu thuật mí mắt trên thường có da mí mắt trên thừa và mí mắt trên bị đầy đặn, đồng thời phàn nàn về vẻ ngoài mệt mỏi. Tình trạng da mí mắt trên mỏng và dư thừa thường xảy ra theo tuổi tác. Sự lỏng lẻo của vách ngăn hốc mắt kèm theo thoát vị mỡ và phì đại cơ vòng mi thường dẫn đến tình trạng mí mắt trên bị đầy đặn. Cũng như bất kỳ thủ thuật thẩm mỹ nào khác, điều quan trọng là phải hiểu động cơ phẫu thuật của bệnh nhân để giải quyết thỏa đáng những lo ngại cụ thể của họ. Cần phải thu thập tiền sử nhãn khoa, đặc biệt là về các triệu chứng khô mắt, các vấn đề về mắt khác và các thủ thuật đã thực hiện trước đó. Nếu có bất kỳ lo ngại nào phát sinh, cần phải tiến hành đánh giá nhãn khoa chính thức. Khám lâm sàng: Việc khám không chỉ tập trung vào bệnh lý tiềm ẩn mà còn đánh giá nguy cơ biến chứng sau phẫu thuật hoặc kết quả thẩm mỹ không như ý của bệnh nhân. Vùng quanh mắt cũng cần được đánh giá trong bối cảnh trẻ hóa khuôn mặt tổng thể. Tình trạng da chùng mí mắt trên (da thừa ở mí mắt trên) xuất hiện ở mức độ khác nhau ở phần lớn bệnh nhân lớn tuổi. Tình trạng này cần được phân biệt rõ ràng trên lâm sàng với chứng chùng mí mắt (blepharochalasis). Đây là một bệnh lý viêm tái phát của mí mắt dẫn đến phù nề và sưng tấy tái phát ở mí mắt trên. Chứng chùng mí mắt dẫn đến sự giãn, mỏng và dư thừa mô mí mắt trên thông qua một cơ chế khác. Mặc dù bệnh nhân mắc cả hai bệnh lý này đều có thể được hưởng lợi từ phẫu thuật tạo hình mí mắt trên, nhưng cần phải khai thác tiền sử bệnh và khám lâm sàng kỹ lưỡng để phân biệt giữa hai nguyên nhân. Trong quá trình đánh giá mí mắt trên, cần đánh giá sự hiện diện của da thừa ở mí mắt trên, phì đại cơ vòng mi và thoát vị giả mỡ hốc mắt. Với sự mỏng đi của vách ngăn hốc mắt, thoát vị giả của các khoang mỡ trung tâm và giữa thường dẫn đến sưng tấy mí mắt trên và cần được xử lý để đạt được kết quả tối ưu. Vị trí các vùng sưng tấy ở mí mắt trên cần được ghi nhận trong quá trình chuẩn bị trước phẫu thuật."
+          },
+          {
+            "type": "paragraph",
+            "text": "thăm khám và ghi nhận bất kỳ sự bất đối xứng nào."
+          },
+          {
+            "type": "paragraph",
+            "text": "Để tránh các biến chứng sau phẫu thuật, cần chú ý đến chức năng của mắt. Khám mắt tổng quát được chỉ định, đặc biệt nếu bệnh nhân có bất kỳ phàn nàn nào liên quan đến mắt. 5Tình trạng sụp mí trên không được phát hiện có thể dẫn đến kết quả chức năng kém, cần phẫu thuật chỉnh sửa và làm trầm trọng thêm tình trạng sụp mí. Các dấu hiệu thứ phát của sụp mí có thể bao gồm cơ trán hoạt động quá mức ở bên bị ảnh hưởng. Nên yêu cầu bệnh nhân nhắm mắt và nhẹ nhàng mở mắt mà không nâng lông mày quá mạnh để phát hiện tình trạng sụp mí đã được bù trừ. Nếu có tình trạng sụp mí, bệnh nhân nên được giới thiệu đến bác sĩ phẫu thuật tạo hình mắt trước khi thực hiện phẫu thuật tạo hình mí trên. Mặc dù điều này có thể dẫn đến mất bệnh nhân được giới thiệu, nhưng sụp mí sau phẫu thuật tạo hình mí trên là một biến chứng đáng sợ của phẫu thuật tạo hình mí trên. 4 Nếu có lo ngại về mặt lâm sàng, cần chỉ định kiểm tra khô mắt và thị trường, và việc điều chỉnh có thể khó khăn. Xét nghiệm Schirmer thường được sử dụng để đánh giá tình trạng khô mắt. Bệnh nhân cũng có thể được giới thiệu để kiểm tra thị trường chính thức trước khi phẫu thuật tạo hình mí trên nếu cần. Điều này thường là yêu cầu bắt buộc trước khi bảo hiểm chấp thuận cho phẫu thuật tạo hình mí mắt chức năng. Việc ghi chép hình ảnh thích hợp là rất cần thiết trong việc đánh giá tất cả bệnh nhân phẫu thuật thẩm mỹ, và phẫu thuật mí mắt cũng không ngoại lệ. Ảnh chụp trước và sau phẫu thuật nên bao gồm năm góc nhìn tiêu chuẩn được minh họa trong Hình 11.1. Ngoài ra, cần chụp cận cảnh mắt từ phía trước và bên cạnh, với các tư thế mắt nhìn thẳng, nheo mắt, nhìn lên và nhắm mắt. 6"
+          },
+          {
+            "type": "image",
+            "file": "img_103.jpg",
+            "width": 997,
+            "height": 984,
+            "figureCode": "Hình tr.290",
+            "caption": "HÌNH 11.1 Mảng ảnh tiêu chuẩn cho bệnh nhân đang trải qua quá trình trẻ hóa khuôn mặt. (A) Ảnh chụp nghiêng bên phải, (B) ảnh chụp nghiêng",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "bên phải, (C) ảnh chụp chính diện, (D) ảnh chụp nghiêng bên trái và (E) ảnh chụp nghiêng bên trái."
+          },
+          {
+            "type": "paragraph",
+            "text": "Giải phẫu học Hiểu biết thấu đáo về giải phẫu của mí mắt trên là rất quan trọng để thực hiện phẫu thuật tạo hình mí mắt hiệu quả. Kiến thức đầy đủ về giải phẫu học cơ bản là cần thiết để xác định những bệnh nhân nào sẽ được hưởng lợi từ can thiệp phẫu thuật và để lập kế hoạch phẫu thuật toàn diện. Các lớp giải phẫu của mí mắt được mô tả trong Hình 11.2. Các lớp của mi mắt trên thay đổi tùy thuộc vào vị trí so với tấm sụn mi. Nhìn chung, tất cả các đường rạch và bóc tách trong phẫu thuật tạo hình mí mắt đều được thực hiện phía trên mốc giải phẫu quan trọng này. Các lớp của mí mắt trên ở vùng này bao gồm da, cơ vòng mi, màng gân cơ nâng mi và cơ Muller. Phía trên màng gân cơ nâng mi, vách ngăn hốc mắt và các khoang mỡ hốc mắt nằm sâu bên dưới cơ vòng mi. Nếp gấp trên sụn mi, thường cách mép mí mắt từ 8 đến 10 mm, là một mốc giải phẫu quan trọng trên bề mặt trong phẫu thuật tạo hình mí mắt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nếp gấp mí mắt được tạo ra bởi sự chèn các sợi từ màng gân cơ nâng mí vào da. Nếp gấp này hiện diện rất ít ở mí mắt người châu Á và thường được tái tạo để tạo hình mí mắt trên theo kiểu phương Tây. Nằm sâu bên trong vách ngăn hốc mắt ở mí mắt trên là các lớp mỡ giữa (mũi) và trung tâm, và phía ngoài là tuyến lệ (Hình 11.3). Mỡ trong khoang trung tâm thường phủ lên khoang mỡ giữa, do đó việc kéo lớp mỡ trung tâm lên trên sẽ cho phép quan sát được lớp mỡ giữa. Ngoài ra, lớp mỡ giữa thường có màu nhạt hơn so với lớp mỡ trung tâm màu vàng."
+          },
+          {
+            "type": "image",
+            "file": "img_104.jpg",
+            "width": 997,
+            "height": 825,
+            "figureCode": "Hình tr.291",
+            "caption": "HÌNH 11.2 Giải phẫu mí mắt. Mặt cắt dọc qua mí mắt mô tả cấu trúc lớp.",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lưu ý rằng việc bóc tách qua mi trên sẽ tiến hành xuyên qua da, cơ vòng mi, vách ngăn hốc mắt và vào lớp mỡ hốc mắt. Lớp mỡ hốc mắt nằm trên màng gân cơ nâng mi và cơ Muller, những phần này không được phép bị tác động trong quá trình phẫu thuật tạo hình mi trên."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép từ Chung KC, van Aalst J, Mehrara B, et al. Các vạt da trong phẫu thuật tạo hình và tái tạo."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ấn bản lần thứ nhất. Philadelphia, PA: Wolters Kluwer; 2019.)"
+          },
+          {
+            "type": "image",
+            "file": "img_105.jpg",
+            "width": 997,
+            "height": 783,
+            "figureCode": "Hình tr.292",
+            "caption": "HÌNH 11.3 Các khoang mỡ hốc mắt. Vách ngăn hốc mắt và các lớp mỡ trước màng gân ở hốc mắt bên phải.",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "sided orbit."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép từ Chun KC, Disa JJ, Gosain A, et al. Kỹ thuật phẫu thuật trong phẫu thuật thẩm mỹ. Ấn bản lần thứ nhất. Philadelphia, PA: Wolters Kluwer; 2019.) Kỹ thuật phẫu thuật Thiết bị đo lường Một bộ dụng cụ phẫu thuật mô mềm thông thường bao gồm dao mổ lưỡi số 15, kéo cắt mô cong, móc banh da, kìm kẹp kim và kẹp phẫu thuật là đủ cho phẫu thuật tạo hình mí mắt trên. Nhiều bác sĩ phẫu thuật thích sử dụng kéo phẫu thuật Westcott vì chúng cho độ chính xác khi cắt cao hơn và cảm giác xúc giác tốt hơn. Cần có thêm một máy đốt điện đơn cực hoặc lưỡng cực."
+          },
+          {
+            "type": "paragraph",
+            "text": "Gây tê Thông thường, gây tê tại chỗ là đủ cho phẫu thuật tạo hình mí mắt trên, mặc dù gây mê toàn thân có thể được sử dụng tùy thuộc vào sự thoải mái của bệnh nhân hoặc nhu cầu thực hiện các thủ thuật đồng thời. Khoảng 1 đến 2 ml lidocaine có pha epinephrine nên được tiêm vào lớp dưới da trên cả hai mí mắt. Nếu sử dụng tấm chắn giác mạc, có thể nhỏ thuốc nhỏ mắt tetracaine tại chỗ để giúp bệnh nhân thoải mái hơn. Đánh dấu vết rạch Đánh dấu chính xác vùng da cần cắt bỏ là một phần quan trọng của quy trình phẫu thuật tạo hình mí mắt. Cắt bỏ không đủ da mí mắt trên có thể dẫn đến kết quả thẩm mỹ không tối ưu hoặc cần phải phẫu thuật chỉnh sửa. Cắt bỏ da quá mức có thể dẫn đến các biến chứng đáng kể bao gồm hở mi, hở củng mạc và viêm giác mạc. Việc đánh dấu luôn phải được thực hiện khi bệnh nhân ở tư thế đứng thẳng và trước khi tiêm thuốc gây tê cục bộ. Đường rạch phía dưới nên được đặt ở ngang mức nếp gấp trên mi, thường là 8 đến 10 mm phía trên mép mí mắt ở giữa đồng tử. Trong phẫu thuật tạo hình mí mắt kiểu châu Á, đường rạch này được đặt ở nếp gấp trên mi mong muốn. Sau đó, có thể sử dụng kỹ thuật kẹp để xác định lượng da thừa. Để làm điều này, phần da thừa được kẹp bằng kẹp mềm và kéo đến điểm ngay trước khi lật mí mắt. Sau đó, đường rạch phía trên và vùng da cần cắt bỏ được đánh dấu. Điều này nên được thực hiện ở nhiều điểm dọc theo mí mắt để xác định lượng da cần cắt bỏ phù hợp. Theo nguyên tắc chung, cần có khoảng 20 mm da giữa mép mí mắt và vùng da dày hơn ở lông mày để tránh tình trạng hở mi. Sau đó, vết rạch da hình elip được đánh dấu bằng cách sử dụng các dấu hiệu phía trên và phía dưới đã được thực hiện trước đó. Vết rạch nên thu hẹp dần về phía trong và không kéo dài quá khóe mắt trong để tránh tạo thành màng da ở vùng này. Về phía ngoài, vết rạch có thể kéo dài đến rìa hốc mắt ngoài và có thể hơi cong lên trên thành nếp gấp da nếu cần thiết để cắt bỏ dị dạng hình nón đứng. Các dấu hiệu cần được đánh giá về tính đối xứng. Một ví dụ về cách đánh dấu da thích hợp được minh họa trong Hình 11.4."
+          },
+          {
+            "type": "image",
+            "file": "img_106.jpg",
+            "width": 997,
+            "height": 775,
+            "figureCode": "Hình tr.294",
+            "caption": "HÌNH 11.4 Đánh dấu đường rạch trong phẫu thuật tạo hình mí mắt trên. Đánh dấu đường rạch hình elip cho phẫu thuật tạo hình mí mắt trên tiêu chuẩn. Đường rạch phía dưới được thực hiện dọc theo nếp gấp trên mi mắt. Hình elip thu hẹp dần về phía trong và không ké",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "ngoài và thu hẹp dần tại hoặc ngay sau rìa hốc mắt ngoài."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép của Larrabe e WF Jr, Ridgway J, Patel S. Kỹ thuật bậc thầy trong Tai Mũi Họng - Phẫu thuật Đầu và Cổ: Phẫu thuật Tạo hình Khuôn mặt. Ấn bản thứ nhất. Philadelphia, PA:) (Wolters Kluwer; 2017.) Thủ tục Sau khi xác định vị trí da thích hợp, bác sĩ sẽ tiêm thuốc gây tê cục bộ và rạch da. Đường rạch chỉ được thực hiện xuyên qua da, bảo tồn cơ vòng mi bên dưới. Việc cắt bỏ cơ vòng mi có thể dẫn đến lõm hốc mắt ở một số bệnh nhân, vì vậy cần luôn cân nhắc việc bảo tồn cơ này. Bắt đầu từ phía ngoài, da được tách khỏi cơ vòng mi bên dưới và được loại bỏ. Tại thời điểm này, một dải cơ vòng mi có thể được loại bỏ ở giữa vết rạch da nếu cần thiết để giảm độ đầy đặn của mí mắt trên. Cầm máu được thực hiện bằng dao điện. Nếu chỉ thực hiện cắt bỏ da, vết mổ sẽ được khâu lại vào thời điểm này (Hình 11.5)."
+          },
+          {
+            "type": "image",
+            "file": "img_107.jpg",
+            "width": 811,
+            "height": 1200,
+            "figureCode": "Hình tr.295",
+            "caption": "HÌNH 11.5 Phẫu thuật tạo hình mí mắt trong quá trình mổ. (A) Đánh dấu vị trí cắt bỏ trước phẫu thuật, (B) sau",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "khi cắt bỏ da với phần da đã cắt bỏ được minh họa ở trên, và (C) sau khi khâu da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nếu đã xác định bệnh nhân cần phẫu thuật cắt bỏ mỡ, vách ngăn hốc mắt sẽ được xác định và rạch ở phía trong. Đường rạch này có thể được kéo dài sang hai bên trên phần trung tâm của mí mắt. Lớp mỡ trung tâm sau đó sẽ dễ dàng được xác định và có thể được loại bỏ nếu cần thiết. Việc loại bỏ mỡ trung tâm một cách thận trọng sẽ làm giảm nguy cơ biến dạng hình chữ A sau phẫu thuật và mí mắt trên bị lõm. 8Có thể ấn nhẹ vào nhãn cầu để quan sát lượng mỡ thừa. Trước khi loại bỏ mỡ, nên tiêm thuốc gây tê cục bộ trực tiếp vào lớp mỡ và sử dụng dao điện để cầm máu. Kéo lớp mỡ trung tâm lên trên và sang hai bên sẽ làm lộ ra lớp mỡ nhạt màu ở phía trong. Một lần nữa, ấn nhẹ vào nhãn cầu và lớp mỡ ở phía trong được đốt điện và cắt bỏ. Sau đó, thường thực hiện khâu một lớp bằng chỉ prolene 6-0 theo kiểu khâu liên tục. Cần phải cẩn thận thực hiện khâu tỉ mỉ cả ở phía trong và phía ngoài để ngăn ngừa tình trạng dính da ở phía trong và biến dạng hình nón đứng. Để tránh biến dạng hình nón đứng bên, nhiều bác sĩ phẫu thuật khâu kín góc bên của vết mổ trước – vì tính thẩm mỹ của phần trung tâm vết mổ có thể chấp nhận được tình trạng da thừa nhẹ đến vừa phải. Sau đó, thuốc mỡ kháng sinh nhỏ mắt được bôi lên vết mổ. Hình ảnh trước và sau phẫu thuật được minh họa trong Hình 11.6."
+          },
+          {
+            "type": "image",
+            "file": "img_108.jpg",
+            "width": 618,
+            "height": 1200,
+            "figureCode": "Hình tr.297",
+            "caption": "HÌNH 11.6 Phẫu thuật tạo hình mí mắt trước và sau phẫu thuật. Cả hai bệnh nhân đều được phẫu thuật tạo hình mí mắt trên. (A và C) Ảnh chụp trước phẫu thuật. (B và D) Kết quả sau phẫu thuật.",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lưu ý sự cải thiện về tình trạng sụp mí mắt bên và lộ sụn mi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chăm sóc hậu phẫu: Bệnh nhân có thể được xuất viện sau khi phẫu thuật. Việc chườm lạnh trong 24 giờ đầu tiên rất cần thiết để giảm sưng và bầm tím. Nên bôi thuốc mỡ kháng sinh nhỏ mắt lên vết mổ ba đến bốn lần mỗi ngày để giảm nguy cơ nhiễm trùng. Nên kiểm soát cơn đau bằng acetaminophen và có thể cần dùng đến thuốc giảm đau nhóm opioid liều thấp. Nên tránh dùng thuốc chống viêm không steroid (NSAIDs) trong 7 ngày sau phẫu thuật. Nên tránh vận động thể chất trong ít nhất 10 ngày. Chỉ khâu Prolene nên được tháo ra sau khoảng 5 ngày. Khi tháo chỉ, cần chú ý kỹ vết mổ vì tình trạng bung chỉ một phần không phải là hiếm gặp. Có thể dán băng dính y tế (steri-strip) lên phần bên của vết mổ sau khi tháo chỉ để hỗ trợ thêm trong 24 đến 48 giờ sau khi tháo chỉ. Biến chứng Hầu hết các biến chứng có thể được ngăn ngừa bằng cách đánh giá tiền phẫu thích hợp, đánh dấu phẫu thuật và cầm máu trong phẫu thuật. Viêm vết mổ, cảm giác căng tức mi trên, chảy nước mắt và hở mi nhẹ thường tự khỏi. Tụ máu hiếm gặp sau phẫu thuật tạo hình mi trên nhưng có thể được báo hiệu bằng đau và sưng tăng dần ngay sau phẫu thuật (Hình 11.7). Hở mi tạm thời không phải là hiếm gặp sau phẫu thuật tạo hình mi và nên được điều trị bằng thuốc nhỏ mắt bôi trơn và băng mắt. Có thể cần chuyển bệnh nhân đến bác sĩ nhãn khoa nếu bệnh nhân có các triệu chứng ngày càng nặng và hở mi kéo dài có thể cần ghép da thứ phát. 9Mù lòa sau phẫu thuật tạo hình mi trên thường là do tụ máu không được phát hiện. 10Cắt bỏ hiếm và mỡ quá mức, đặc biệt là ở khoang trung tâm, có thể dẫn đến lõm hình chữ A ở mi mắt trung là tâm. Đây là một vấn đề khó khắc phục và có thể cần phẫu thuật chỉnh sửa, tiêm mỡ hoặc chất làm đầy."
+          },
+          {
+            "type": "image",
+            "file": "img_109.jpg",
+            "width": 997,
+            "height": 669,
+            "figureCode": "Hình tr.299",
+            "caption": "HÌNH 11.7 Tụ máu sau phẫu thuật tạo hình mí mắt. Tụ máu trước vách ngăn sau phẫu thuật tạo hình mí mắt trên và dưới.",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "blepharoplasty."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Trích dẫn có sự cho phép của Rosen CA, Johnson JT. Bailey's Head and Neck Surgery – Otolaryngology Review. Ấn bản thứ nhất. Philadelphia, PA: Wolters Kluwer; 2014.) Nâng cơ mặt: Trẻ hóa vùng giữa và dưới khuôn mặt có thể được thực hiện bằng cả kỹ thuật không xâm lấn và phương pháp phẫu thuật. Kể từ những ca nâng cơ mặt đầu tiên được thực hiện vào đầu những năm 1900, sự hiểu biết của chúng ta về giải phẫu và kỹ thuật phẫu thuật đã phát triển. Các kỹ thuật ban đầu chỉ bao gồm việc bóc tách và treo lại da mặt. Cách tiếp cận hạn chế này dẫn đến vẻ ngoài không tự nhiên sau phẫu thuật và sự tái phát nhanh chóng của tình trạng sụp mí mắt. Lambros đã nói một cách đơn giản: “Một khuôn mặt trẻ không phải là một khuôn mặt già với làn da má căng cứng.” <sup>11</sup> Bước đột phá lớn trong hiểu biết về nâng cơ mặt xảy ra vào những năm 1970 khi hệ thống cơ màng ngoài da (SMAS) được Mitz và Peyronie mô tả vào năm 1976. <sup>12</sup> Kể từ khi cấu trúc mô giải phẫu này được mô tả, các kỹ thuật nâng cơ mặt đã tập trung vào việc bóc tách và treo nó. Với sự phát triển này, phẫu thuật nâng cơ mặt hiện đại có thể tạo ra kết quả tự nhiên, lâu dài và ấn tượng ở những bệnh nhân được lựa chọn phù hợp. Nhiều kỹ thuật khác nhau đã được phát triển và càng làm tăng thêm sự bí ẩn và nhầm lẫn xung quanh việc nâng cơ mặt. Điều quan trọng cần nhận ra là kết quả hiệu quả có thể đạt được với nhiều kỹ thuật khác nhau. 13 Phẫu thuật thẩm mỹ. Các kỹ thuật và triết lý nâng cơ mặt khác nhau. Đối với bác sĩ phẫu thuật thẩm mỹ đang phát triển, kỹ thuật nâng cơ mặt cụ thể được thực hiện không quan trọng bằng việc nắm vững giải phẫu học, chú trọng đến từng chi tiết và lựa chọn bệnh nhân phù hợp."
+          },
+          {
+            "type": "paragraph",
+            "text": "Đánh giá bệnh nhân Cũng như với tất cả bệnh nhân phẫu thuật thẩm mỹ, điều quan trọng là phải hiểu và giải quyết một cách thích hợp những mối quan tâm thẩm mỹ cụ thể của bệnh nhân. Nhiều bệnh nhân yêu cầu nâng cơ mặt có thể phù hợp hơn với phương pháp điều trị không phẫu thuật bằng chất làm đầy tiêm hoặc chất điều chỉnh thần kinh. Ngược lại, những bệnh nhân khác có thể có những dấu hiệu lão hóa rõ rệt trên khuôn mặt, đòi hỏi phương pháp phẫu thuật mở mạnh mẽ hơn để đạt được kết quả thẩm mỹ hợp lý. Điều quan trọng là phải hiểu mục tiêu cụ thể và khả năng chấp nhận rủi ro của bệnh nhân. Khác với nhiều kỹ thuật xâm lấn tối thiểu, bệnh nhân nâng cơ mặt có thể cần thời gian hồi phục đáng kể và cần thảo luận về nguy cơ biến chứng nghiêm trọng. Cần phải thu thập đầy đủ tiền sử bệnh lý của mỗi bệnh nhân, bao gồm các can thiệp trước đó, các bệnh lý đi kèm có thể làm tăng nguy cơ biến chứng, và bất kỳ loại thuốc nào có thể làm tăng nguy cơ chảy máu. Bệnh nhân có các bệnh lý có thể ảnh hưởng đến quá trình lành vết thương cần được tư vấn về điều này, mặc dù phẫu thuật vẫn có thể được tiến hành. Hút thuốc lá làm tăng nguy cơ gặp các vấn đề về lành vết thương và hoại tử vạt da. Hầu hết các bác sĩ phẫu thuật sẽ không thực hiện phẫu thuật căng da mặt cho bệnh nhân đang hút thuốc và sẽ yêu cầu bệnh nhân phải... 14 Bệnh nhân cần kiêng tất cả các sản phẩm chứa nicotine trong giai đoạn phẫu thuật. Khám tổng quát cần bao gồm đánh giá diện mạo khuôn mặt và chất lượng da của bệnh nhân. Cần đặc biệt chú ý đến vùng cằm và vùng trước cằm, vì vùng này có thể được cải thiện đáng kể với hầu hết các kỹ thuật nâng cơ mặt. Vùng cổ cũng cần được kiểm tra để xác định xem bệnh nhân có thể được hưởng lợi từ phẫu thuật tạo hình cằm hoặc nâng cổ trực tiếp đồng thời hay không. Các mô mềm vùng giữa mặt rất khó điều trị bằng các kỹ thuật nâng cơ mặt được mô tả trong chương này và bệnh nhân cần được tư vấn về điều đó. Những người lý tưởng để phẫu thuật nâng cơ mặt là những người có cấu trúc xương mặt rõ nét và độ đàn hồi da tốt. Cụ thể, những bệnh nhân có gò má nổi bật và cằm nhô ra phù hợp có nhiều khả năng đạt được kết quả tốt nhất. Những bệnh nhân không có cấu trúc xương hàm phù hợp có thể là ứng cử viên cho việc nâng gò má hoặc cằm bằng silicon. Điều quan trọng là phải nhận biết những bệnh nhân này trước khi phẫu thuật, vì kết quả chỉ từ việc định vị lại mô mềm có thể không tối ưu. Giải phẫu học: Hiểu rõ các lớp mô trên khuôn mặt là điều vô cùng quan trọng để thực hiện phẫu thuật nâng cơ mặt an toàn và hiệu quả. Các lớp của khuôn mặt trong vùng tuyến mang tai bao gồm da, mô mỡ dưới da, lớp SMAS, màng bao tuyến mang tai và tuyến mang tai. Phía trước tuyến mang tai là cơ cắn nằm bên dưới lớp SMAS. Sâu bên dưới cơ cắn là màng xương và xương. Các dây chằng giữ vùng mặt đi xuyên qua các lớp này và gắn trực tiếp màng xương vào da. Chúng bao gồm các dây chằng vòng mi, gò má và xương hàm dưới. 15Việc giải phóng các dây chằng này ở mặt phẳng dưới SMAS dẫn đến tăng mức độ nâng đỡ đạt được. Các lớp này được mô tả trong Hình 11.8."
+          },
+          {
+            "type": "image",
+            "file": "img_110.jpg",
+            "width": 997,
+            "height": 1108,
+            "figureCode": "Hình tr.301",
+            "caption": "Hình minh họa trang 301 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "image",
+            "file": "img_111.jpg",
+            "width": 997,
+            "height": 496,
+            "figureCode": "Hình tr.302",
+            "caption": "HÌNH 11.8 Các lớp mô mặt. Các lớp mô mềm trên khuôn mặt. Các nhánh thần kinh mặt chạy ngay sâu bên dưới lớp SMAS.",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "immediately deep to the SMAS plane."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép của Brown DL, Borschel GH, Levi B. Cẩm nang Phẫu thuật Thẩm mỹ Michigan. Ấn bản thứ 2. Philadelphia, PA: Wolters Kluwer; 2014.) Các dây thần kinh vận động của mặt đều nằm sâu bên dưới lớp SMAS. Chúng đi bên trong tuyến mang tai ở phía sau và trên cơ cắn ở phía trước tuyến mang tai. Các nhánh thái dương và nhánh hàm dưới có nguy cơ bị tổn thương cao nhất vì các dây thần kinh này thoát ra khỏi tuyến mang tai ở vị trí phía sau hơn và không có nhiều nhánh dư thừa. Cả hai dây thần kinh đều nằm sâu bên dưới lớp SMAS trong suốt quá trình đi của chúng. Nhánh thái dương đi ngang qua cung gò má khoảng 1,5 đến 2,0 cm trước tai và nằm ngay sâu bên dưới lớp SMAS. Vị trí của dây thần kinh cũng có thể được ước tính bằng đường Pitanguy. Đây là một đường kẻ bắt đầu từ 5 mm dưới bình tai và kéo dài lên trên đến một điểm cách 1,5 cm phía trên điểm tận cùng bên của lông mày. 16Với các kỹ thuật bóc tách dưới SMAS bảo tồn được mô tả trong chương này, các dây thần kinh này sẽ không bị chạm vào. Với các kỹ thuật bóc tách dưới SMAS mạnh mẽ hơn, đặc biệt là các kỹ thuật bóc tách lớp sâu, các dây thần kinh này có nguy cơ bị tổn thương cao hơn và cần phải hết sức cẩn thận để xác định hoặc tránh các cấu trúc này. Dây thần kinh tai lớn là dây thần kinh bị tổn thương phổ biến nhất trong các thủ thuật nâng mặt. <sup>17</sup> Dây thần kinh này cung cấp cảm giác cho vùng da sau tai, vành tai và thùy tai. Nó nằm ngay dưới lớp SMAS, nông hơn so với cơ ức đòn chẩm ở vùng sau tai. Cần phải hết sức cẩn thận khi nâng vạt da phía sau để tránh làm tổn thương dây thần kinh này. Kỹ thuật phẫu thuật Thiết bị đo lường Có thể sử dụng bộ dụng cụ phẫu thuật mô mềm tiêu chuẩn để thực hiện phẫu thuật căng da mặt. Tầm quan trọng của một chiếc kéo căng da mặt chất lượng là không thể phủ nhận vì nó giúp tăng cả hiệu quả và độ chính xác trong việc bóc tách các lớp mô. Nên sử dụng dụng cụ banh vết mổ có đèn hoặc đèn đội đầu để chiếu sáng trường phẫu thuật khi nâng các vạt da mặt. Sử dụng dao điện và cầm máu cẩn thận là rất cần thiết để giảm nguy cơ tụ máu và bầm tím sau phẫu thuật."
+          },
+          {
+            "type": "paragraph",
+            "text": "Gây tê Phẫu thuật căng da mặt có thể được thực hiện bằng sự kết hợp giữa gây tê tại chỗ và gây mê tĩnh mạch."
           }
         ]
       },
       {
         "id": "u7_s2",
         "code": "7.2",
-        "title": "Đông hủy mỡ (Cryolipolysis) & Giảm mỡ Không Xâm lấn",
+        "title": "Điều trị Mỡ thừa: Hút mỡ Tumescent, Đông hủy mỡ & Axit Deoxycholic (Phần 2)",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Nguyên lý nhạy cảm lạnh của tế bào mỡ (Adipocyte)"
+            "type": "paragraph",
+            "text": "Cần theo dõi tình trạng tim mạch và hô hấp của bệnh nhân trong suốt quá trình phẫu thuật bất cứ khi nào sử dụng thuốc an thần. Các thủ thuật nhỏ hơn, ít xâm lấn hơn như \"tẩy tế bào chết\" có thể được thực hiện với thuốc an thần đường uống và gây tê tại chỗ trên bệnh nhân tỉnh táo. Do diện tích phẫu thuật lớn và thời gian thực hiện thủ thuật, lượng thuốc gây tê tại chỗ phải được ghi lại để tránh ngộ độc lidocaine. Việc sử dụng dung dịch gây tê làm phồng mô để tách mô bằng dung dịch, gây tê và co mạch rất hữu ích. Nhiều bác sĩ phẫu thuật thích gây mê toàn thân hơn để bệnh nhân thoải mái hơn. Điều này phải được thực hiện mà không sử dụng thuốc giãn cơ vì hoạt động của dây thần kinh mặt phải được quan sát rõ ràng trong quá trình phẫu thuật."
           },
           {
             "type": "paragraph",
-            "text": "Đông hủy mỡ làm lạnh có kiểm soát mô mỡ dưới da khiến tế bào mỡ chết theo chương trình (apoptosis) rồi được đại thực bào dọn sạch dần trong 2–3 tháng mà không làm tổn thương lớp da bên trên, với nhiều đầu điều trị chuyên biệt cho bụng, hông và vùng dưới cằm (CoolMini)."
+            "text": "Đánh dấu đường rạch Nhiều dấu hiệu bất thường của phẫu thuật căng da mặt có thể tránh được bằng cách đánh dấu đường rạch cẩn thận. Cần đặc biệt chú ý đến búi tóc thái dương, vùng da trước tai và rãnh sau tai. 18,19 Đường rạch phía trước được thực hiện xung quanh búi tóc thái dương và kéo dài về phía sau đến chân vành tai. Đường rạch phía trước sau đó nên kéo dài xuống dưới trong nếp gấp da trước tai. Ở bệnh nhân nữ, có thể sử dụng đường rạch sau bình tai để che giấu đường rạch trước tai. Ở bệnh nhân nam có tóc mai, nên thực hiện đường rạch trước bình tai để tránh chuyển vùng da có tóc vào ống tai. Đường rạch sau đó nên vòng quanh dái tai. Nên để lại 1 đến 2 mm da giữa chỗ bám của dái tai và đường rạch để bảo tồn chỗ bám của dái tai. Đường rạch sau tai sau đó được đánh dấu dọc theo phần sau của vành tai, phía trên rãnh sau tai. Do đó, khi vết thương lành và sẹo co rút, vết rạch sẽ nằm trong rãnh. Sau đó, vết rạch được kéo dài về phía sau dọc theo đường chân tóc (Hình 11.9)."
           },
           {
             "type": "image",
-            "file": "img_028.jpg",
-            "figureCode": "Hình 7.2",
-            "caption": "Đầu hút đông hủy mỡ chuyên biệt cho vùng dưới cằm (nọng cằm).",
-            "source": ""
+            "file": "img_112.jpg",
+            "width": 901,
+            "height": 1200,
+            "figureCode": "Hình tr.304",
+            "caption": "HÌNH 11.9 Các biến thể đường rạch thường gặp trong phẫu thuật căng da mặt. Sự khác biệt có thể xảy ra liên quan đến",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "búi tóc thái dương, đường rạch trước tai và đường rạch chân tóc phía sau."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép từ Chung KC. Phẫu thuật thẩm mỹ của Grabb và Smith. Ấn bản thứ 8. Philadelphia, PA: Wolters Kluwer; 2019.) Thủ tục Sau khi đánh dấu vị trí phẫu thuật, cần tiêm dung dịch gây tê tại chỗ vào lớp dưới da mặt dọc theo vùng dự kiến phẫu thuật. Tiêm nhiều vào vùng này có thể giúp tách mô dưới da một phần và phân bố chất co mạch khắp vùng phẫu thuật. Sau đó, rạch da toàn bộ. Có thể vát mép vết rạch ở đường chân tóc phía sau để tránh làm tổn thương nang tóc. Sau đó, vạt da được nâng lên ở mặt phẳng dưới da. Bắt đầu từ phía sau, dùng dao mổ để đi vào mặt phẳng dưới da và bắt đầu nâng vạt da. Với sự hỗ trợ của lực kéo, có thể dùng kéo nâng mặt để nâng vạt da ra khỏi cơ ức đòn chẩm bên dưới. Da ở vùng sau tai bám chặt hơn vào màng xương chũm và thường cần phải bóc tách sắc bén. Dây thần kinh tai lớn có thể được nhìn thấy vào lúc này và tất cả các thao tác bóc tách nên được thực hiện ở lớp nông hơn cấu trúc này. Việc bóc tách nên tiến hành xuống dưới và ra phía trước trong mặt phẳng này đến chỗ bám của thùy tai. Vạt da phía trước sau đó được nâng lên theo cách tương tự. Việc kéo căng đầy đủ và lực đối kháng hỗ trợ là rất cần thiết để thực hiện thao tác này một cách hiệu quả. Vạt da trước tai nên được nâng lên phía trước vượt quá đường nối giữa khóe mắt ngoài và góc hàm dưới. Phía dưới, túi dưới da này được nối với túi sau tai đã được bóc tách trước đó (Hình 11.10B). Nếu đã thực hiện phẫu thuật bóc tách vùng dưới cằm, thì tiếp tục bóc tách về phía trước để nối liền các khoang bóc tách vùng dưới cằm và vùng sau tai. Sau đó, cần cầm máu cẩn thận bằng dao điện lưỡng cực. Sau khi vạt da được nâng lên hoàn toàn, lớp SMAS bên dưới sẽ hiện ra và có thể được thao tác. Có nhiều kỹ thuật khác nhau để thao tác với lớp SMAS. 13"
+          },
+          {
+            "type": "image",
+            "file": "img_113.jpg",
+            "width": 788,
+            "height": 1200,
+            "figureCode": "Hình tr.306",
+            "caption": "HÌNH 11.10 Phẫu thuật nâng cơ mặt SMAS. (A) Đánh dấu đường rạch, (B) Nâng vạt da với đánh dấu đường rạch SMAS, (C) Nâng vạt SMAS, (D) Gấp mép phần SMAS thừa ra phía trước, (E) Di chuyển phần SMAS thừa ra phía sau đến màng xương chũm, (F) Cắt tỉa da, và (G) Khâ",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "(G) final incision closure with drain placement."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật gấp/đệ quy hệ thống cơ màng ngoài (SMAS): Một kỹ thuật đơn giản nhưng hiệu quả để nâng và nâng SMAS là gấp hoặc đệ quy. Kỹ thuật gấp nếp SMAS được thực hiện bằng cách nắm lấy phần SMAS phía trước và nâng lên theo hướng sau - trên. Phần SMAS thừa sau đó được gấp lại và cố định bằng nhiều mũi khâu vĩnh viễn 3-0, cách bình tai khoảng 1 cm về phía trước. Sau đó, có thể đặt một mũi khâu liên tục ngang qua chỗ gấp nếp để tránh biến dạng đường nét bên ngoài. Kỹ thuật này có lợi vì nó không liên quan đến việc rạch SMAS hoặc gây nguy hiểm cho các nhánh của dây thần kinh mặt. Kỹ thuật chồng ghép SMAS bao gồm việc cắt bỏ phần SMAS thừa và khâu các mép đối diện lại với nhau theo cách tương tự (Hình 11.10). Kỹ thuật này cũng được gọi là cắt bỏ SMAS với việc cắt bỏ phần SMAS thừa và khâu lại các mép đã cắt. Để nâng SMAS hiệu quả hơn, có thể thực hiện bóc tách dưới SMAS ở phía trước vết rạch SMAS. Điều này giúp vạt SMAS có độ linh hoạt cao hơn. Bóc tách SMAS phía trước rộng rãi có thể tạo ra hiệu quả nâng ấn tượng nhất và cần thiết để tác động đến nếp gấp mũi má và vùng mặt trong (Hình 11.11). Kỹ thuật nâng cơ mặt sâu mở rộng này làm tăng nguy cơ tổn thương các nhánh thần kinh mặt và chỉ nên được thực hiện bởi các bác sĩ phẫu thuật có kinh nghiệm với cấu trúc giải phẫu này."
+          },
+          {
+            "type": "image",
+            "file": "img_114.jpg",
+            "width": 997,
+            "height": 738,
+            "figureCode": "Hình tr.308",
+            "caption": "HÌNH 11.11 Trước và sau phẫu thuật nâng cơ mặt. (A) Ảnh trước phẫu thuật và (B) ảnh sau phẫu thuật của một bệnh nhân trải qua phẫu thuật nâng cơ mặt sâu với tiêm mỡ tự thân vào mô mỡ gò má.",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hãy lưu ý sự cải thiện về độ đầy đặn ở vùng giữa khuôn mặt, cùng với việc làm mịn đường viền cổ."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép của Chung KC, Thorne CH, Sinno S. Kỹ thuật phẫu thuật trong phẫu thuật thẩm mỹ khuôn mặt. Ấn bản lần thứ nhất. Philadelphia, PA: Wolters Kluwer; 2020.) Nâng cơ SMAS bằng kỹ thuật khâu thắt nút. Kỹ thuật khâu thắt nút cũng có thể được sử dụng để nâng cơ SMAS. Kỹ thuật khâu thắt nút đầu tiên được Saylan mô tả vào năm 1999 với ưu điểm là vết mổ nhỏ ở trước tai và sử dụng thuốc gây tê tại chỗ mà không cần an thần. <sup>20</sup> Kỹ thuật này bao gồm việc đặt hai mũi khâu thắt nút đồng tâm bên trong cơ SMAS để nâng đỡ. Các mũi khâu được neo vào màng xương của cung gò má sau. Mũi khâu thắt nút đầu tiên được đặt theo hình chữ U từ cung gò má xuống dưới để giữ lấy cơ platysma trên. Mũi khâu thắt nút thứ hai được đặt xuyên qua màng xương của cung gò má và nhiều mũi khâu nhỏ được thực hiện trên cơ SMAS và màng bao tuyến mang tai theo hình chữ O. Sau đó, phần này được cố định để tạo độ nâng SMAS. Phần SMAS thừa có thể được cắt bỏ ngay sau đó. Brandy đã mô tả những sửa đổi đối với kỹ thuật này vào năm 2004, bao gồm cả việc bóc tách vùng sau tai và nâng theo hướng thẳng đứng hơn.<sup> 21</sup> Những sửa đổi này cho phép khả năng xử lý tốt hơn vùng cằm và cổ trên."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nâng cơ sọ bằng phương pháp xâm lấn tối thiểu (MACS) với vết sẹo ngắn được Tonnard mô tả lần đầu tiên vào năm 2007. <sup>22</sup> Phương pháp nâng này bao gồm một vết rạch trước tai kéo dài xung quanh búi tóc thái dương."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sau đó, vạt da dưới da được nâng lên theo cách tương tự như các kỹ thuật nâng cơ mặt khác đã được mô tả. Sau đó, ba mũi khâu thắt nút riêng biệt được thực hiện. Khác với phương pháp nâng cơ thắt nút truyền thống, các mũi khâu này được neo vào màng cân thái dương sâu thay vì cung gò má. Một mũi khâu dọc hình chữ U được thực hiện, tiếp theo là một mũi khâu xiên hình chữ O. Ngoài hai mũi khâu thắt nút này, phương pháp nâng cơ MACS còn sử dụng thêm một vòng nâng gò má thứ ba. Vòng nâng này được neo vào màng cân thái dương sâu ngay phía ngoài rìa hốc mắt và có tác dụng nâng lớp mỡ gò má. Sau đó, da được kéo căng theo chiều dọc để tránh phải rạch da sau tai. Phương pháp nâng cơ MACS sử dụng hướng nâng theo chiều dọc nhiều hơn so với các kỹ thuật thắt nút hoặc SMAS tiêu chuẩn. Những người ủng hộ phương pháp này cho rằng hướng nâng theo chiều dọc làm giảm nguy cơ xuất hiện các vết sẹo do kéo căng da sang hai bên liên quan đến các kỹ thuật nâng cơ mặt khác. Thủ thuật này cũng có thể được thực hiện dưới gây tê tại chỗ với thời gian phục hồi và tỷ lệ biến chứng thấp hơn so với các thủ thuật nâng cơ mặt xâm lấn hơn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Khâu da Bất kể kỹ thuật SMAS nào được sử dụng, việc cắt tỉa và khâu da tỉ mỉ là tối quan trọng để đạt được kết quả thẩm mỹ tốt. Sau khi SMAS được cố định, da cần được trải phẳng mà không bị căng để cắt tỉa. Dùng kéo cắt phần da thừa vuông góc với vết mổ ban đầu (Hình 11.10G). Có thể thực hiện thao tác này ở nhiều điểm và khâu da tạm thời bằng kim bấm. Sau khi xác định lượng da thừa cần loại bỏ, da được cắt tỉa và khâu nhiều lớp. Có thể đặt một ống dẫn lưu hút nhỏ vào vết thương nhưng không phải lúc nào cũng cần thiết. Điều quan trọng là không được khâu da trong tình trạng căng. Thay vào đó, da cần được trải phẳng và không bị kéo căng khi cắt bỏ. Căng da quá mức có thể dẫn đến sẹo rộng và trông như đã phẫu thuật. Có thể cần phải cắt bỏ dị dạng hình nón đứng ở vùng thái dương. Nếu cần, vết rạch có thể được kéo dài về phía trước dọc theo đường chân tóc cho mục đích này. Cắt bỏ da một cách thận trọng với lực căng tối thiểu là điều quan trọng nhất ở vùng dái tai để tránh làm biến dạng dái tai. Cần chú ý để đảm bảo hình dạng dái tai được phục hồi như trước khi phẫu thuật. Ở phía sau, đường chân tóc cần được chỉnh lại để tránh tạo ra những bậc thang rõ rệt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Băng bó: Có thể quấn một lớp băng ép quanh đầu sau phẫu thuật căng da mặt. Điều này giúp giảm phù nề, bầm tím và nguy cơ tụ máu sau phẫu thuật. Nên thay băng vào ngày đầu tiên sau phẫu thuật để kiểm tra xem có tụ máu hoặc các biến chứng khác hay không. Biến chứng: Tụ máu là biến chứng phổ biến nhất, xảy ra ở 1% đến 15% bệnh nhân và cần được phát hiện kịp thời (Hình 11.12A). 23,24 Điều này có thể được báo hiệu bằng việc tăng đau trong giai đoạn hậu phẫu kèm theo cảm giác đầy tức. Bất kỳ cơn đau hoặc sưng không đối xứng nào cũng cần được đánh giá kỹ lưỡng để tìm tụ máu. Cầm máu cẩn thận trong quá trình phẫu thuật là cần thiết nhưng không phải lúc nào cũng đủ để ngăn ngừa hình thành tụ máu. Phần lớn các trường hợp tụ máu cấp tính có thể được điều trị bằng cách chọc hút bằng kim 25 và băng ép nhưng có thể cần phải phẫu thuật lại."
+          },
+          {
+            "type": "image",
+            "file": "img_115.jpg",
+            "width": 997,
+            "height": 736,
+            "figureCode": "Hình tr.310",
+            "caption": "HÌNH 11.12 Biến chứng sau phẫu thuật căng da mặt. (A) Tụ máu ngay sau phẫu thuật căng da mặt. (B) Biến dạng tai sau phẫu thuật kiểu tai tiên với sự dịch chuyển xuống dưới của dái tai và vết mổ trước tai có thể nhìn thấy.",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "incision."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép của Larrabee WF Jr, Ridgway J, Patel S. Kỹ thuật bậc thầy trong Tai Mũi Họng – Phẫu thuật Đầu và Cổ: Phẫu thuật Tạo hình Khuôn mặt. Ấn bản thứ nhất. Philadelphia, PA:) (Wolters Kluwer; 2017.) Tụ máu không được phát hiện và điều trị có thể dẫn đến hoại tử vạt da, gây chậm lành vết thương và để lại sẹo xấu. Giới tính nam, tăng huyết áp, hút thuốc và sử dụng thuốc chống kết tập tiểu cầu trong giai đoạn phẫu thuật có liên quan đến tăng nguy cơ tụ máu. 26Kiểm soát huyết áp trong giai đoạn phẫu 27 thuật cũng rất quan trọng để ngăn ngừa biến chứng này. Hoại tử vạt da có thể do tụ máu, căng quá mức khi khâu vết thương, nâng vạt quá mỏng hoặc các yếu tố khác liên quan đến bệnh nhân. Kỹ thuật vạt sâu giảm nguy cơ hoại tử vạt da vì lớp SMAS vẫn được gắn liền với vạt da ở phía xa vết rạch SMAS. Hút thuốc làm tăng nguy cơ hoại tử da lên gấp 12 lần, do đó bệnh nhân nên kiêng sử dụng nicotine trong giai đoạn trước và sau phẫu thuật. Một số bác sĩ phẫu thuật thực hiện xét nghiệm cotinine trong nước tiểu vào ngày phẫu thuật trước khi mổ để đảm bảo bệnh nhân tuân thủ. Hoại tử da thường được điều trị bảo tồn bằng cách chăm sóc vết thương và để vết thương tự lành theo phương pháp liền sẹo thứ cấp. Phẫu thuật chỉnh sửa sẹo hoặc tái tạo bề mặt da có thể được thực hiện sau đó nếu cần thiết. Tránh những dấu vết sau phẫu thuật căng da mặt là một yếu tố quan trọng cần xem xét. Mặc dù bệnh nhân có thể đạt được diện mạo tổng thể tốt hơn, nhưng vẻ ngoài không tự nhiên là điều không mong muốn. Hầu hết các dấu vết này có thể tránh được bằng cách đánh dấu đường rạch thích hợp và khâu tỉ mỉ. Cần đặc biệt chú ý đến việc nâng búi tóc thái dương lên trên chân tóc xoắn ốc vì điều này Hình dạng tai trông không tự nhiên và là dấu hiệu của phẫu thuật căng da mặt. Tai hình quỷ (tai yêu tinh) có thể xảy ra nếu dái tai bị khép lại dưới sức căng (Hình 11.12B). Khi quá trình lành thương và co rút diễn ra, dái tai bị kéo xuống dưới. Đây là một biến chứng khó khắc phục và sẽ cần phải phẫu thuật lại. Đường chân tóc phía sau cũng phải được khâu kín một cách tỉ mỉ để tránh tạo ra khoảng trống không đều ở vùng này. Những bệnh nhân có đường chân tóc phía sau không tự nhiên sẽ cần phải thay đổi kiểu tóc để làm cho khuyết điểm này bớt lộ rõ. Biến dạng nâng mặt theo hướng ngang phổ biến hơn nhiều trong thời kỳ chỉ thực hiện nâng da và phần lớn được ngăn ngừa bằng cách sử dụng các kỹ thuật SMAS. 28Tuy nhiên, sự căng da quá mức theo hướng ngang có thể dẫn đến vẻ ngoài mặt bị kéo lệch nếu không được phát hiện trong quá trình phẫu thuật. Tổn thương thần kinh hiếm gặp sau phẫu thuật căng da mặt nhưng lại là một trong những biến chứng đáng sợ nhất. Dây thần kinh bị tổn thương phổ biến nhất trong phẫu thuật căng da mặt là dây thần kinh tai lớn. Dây thần kinh này cung cấp cảm giác da cho vành tai, dái tai và vùng da sau tai. Tình trạng tê bì sẽ cải thiện theo thời gian; tuy nhiên, nếu dây thần kinh bị đứt, có thể dẫn đến tê bì vĩnh viễn ở dái tai. Tổn thương dây thần kinh vận động ít phổ biến hơn nhiều, trong đó các nhánh thần kinh thái dương và thần kinh hàm dưới là những nhánh bị ảnh hưởng nhiều nhất. Nếu phát hiện trong quá trình phẫu thuật, cần tiến hành sửa chữa vi mô; tuy nhiên, điều này hiếm khi xảy ra. Nếu phát hiện sau phẫu thuật, khoảng 85% sẽ tự khỏi. 29Do đó, việc trấn an bệnh nhân là rất cần thiết. Các thủ thuật bổ trợ: Lão hóa khuôn mặt không chỉ liên quan đến sự chảy xệ của các mô mềm trên khuôn mặt mà còn cả sự mất thể tích khuôn mặt. <sup>1</ sup> Điều này xảy ra cả ở mô mềm và ở cấp độ xương. Tiêm mỡ thường được thực hiện cùng lúc với phẫu thuật căng da mặt để tạo thể tích cho vùng gò má, thái dương và quanh mắt. Cấy ghép gò má hoặc cằm có thể được thực hiện cùng lúc với phẫu thuật căng da mặt để cải thiện độ nhô của xương. Tái tạo da bằng laser cũng có thể được thực hiện đồng thời với phẫu thuật căng da mặt. Phương pháp tái tạo bề mặt da bằng laser chỉ nên được thực hiện trong trường hợp chỉ cần nâng một vạt da nhỏ 30 (khoảng 3,0 cm) để giảm thiểu nguy cơ hoại tử da, sau khi Việc tiến hành sửa chữa bề mặt theo từng giai đoạn là phù hợp cho đến khi vết thương vùng mặt đã lành để bảo toàn tính toàn vẹn mạch máu của vạt da."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nâng cơ cổ Để đạt được kết quả cân bằng trong việc trẻ hóa khuôn mặt lão hóa, việc đánh giá và xử lý vùng cổ là vô cùng quan trọng. Trên thực tế, nhiều bệnh nhân đến khám chủ yếu để cải thiện vẻ ngoài và đường nét của vùng cổ. Điều quan trọng đối với bất kỳ bác sĩ phẫu thuật thẩm mỹ khuôn mặt nào là phải thành thạo trong việc xử lý mô thừa dưới cằm và tình trạng chùng nhão. Nhiều kỹ thuật phẫu thuật đã được mô tả và phương pháp được lựa chọn nên dựa trên bệnh lý của bệnh nhân và mức độ tự tin của bác sĩ phẫu thuật. Nhiều phương pháp làm săn chắc da không xâm lấn cũng có sẵn; tuy nhiên, những phương pháp này nằm ngoài phạm vi của chương này. Đánh giá bệnh nhân Vùng cổ và vùng dưới cằm cần được đánh giá ở mọi bệnh nhân có lo ngại về tình trạng lão hóa khuôn mặt. Một số bệnh nhân sẽ tự nêu ra những lo ngại cụ thể về vẻ ngoài của vùng cổ. Những người khác, với các bệnh lý nghiêm trọng hơn, có thể bị phân tâm bởi các khía cạnh khác của quá trình lão hóa khuôn mặt. Việc không chú trọng đến vùng cổ trong khi chỉ điều trị các vùng còn lại của khuôn mặt có thể dẫn đến hậu quả nghiêm trọng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Điều này có thể dẫn đến vẻ ngoài không tự nhiên và kết quả không tối ưu. Cần phải hỏi kỹ tiền sử về các can thiệp trẻ hóa vùng cổ trước đây, cũng như xạ trị hoặc phẫu thuật tuyến mang tai trước đó. Bệnh nhân cần được kiểm tra xem có bất kỳ vết sẹo nào có thể cho thấy sự can thiệp trước đó hay không. Cần lưu ý đến tình trạng dải cơ platysma, độ chùng da quá mức và lượng mỡ dưới da dư thừa. Bệnh nhân có lượng da thừa lớn có thể là ứng cử viên tốt hơn cho phương pháp nâng cổ trực tiếp. Chất lượng và độ dày của da cũng cần được đánh giá để xác định khả năng che giấu vết mổ. Góc cằm-cổ phải được đánh giá trên ảnh chụp nghiêng vì đây là vùng mà dấu hiệu lão hóa rõ rệt nhất. Cần lưu ý vị trí của xương móng vì bệnh nhân có xương móng nằm tương đối thấp và phía trước có thể không phải là ứng cử viên tối ưu cho phẫu thuật tạo hình cằm. Khám cũng nên bao gồm sờ nắn các mô mềm vùng cổ để xác định độ đàn hồi và độ mềm dẻo của da cổ. Cần chụp ảnh thẩm mỹ theo tiêu chuẩn. Ngoài trình tự chụp tiêu chuẩn, ảnh chụp nghiêng với đầu ở tư thế gập và duỗi có thể hữu ích nếu có kế hoạch can thiệp vào vùng cổ. Giải phẫu học Các lớp giải phẫu của vùng cổ tương tự như các lớp gặp trong phẫu thuật căng da mặt. Cơ platysma là phần mở rộng của lớp SMAS vùng mặt và nằm sâu bên dưới lớp mỡ dưới da. Cơ này thường bị thiếu hụt hoặc bị tách rời ở đường giữa. Với hầu hết các kỹ thuật tạo hình cằm dưới, trước tiên sẽ tạo một lớp dưới da, sau đó là một lớp dưới cơ platysma. Điều này tương tự như các mặt phẳng được tạo ra trong phẫu thuật nâng cơ mặt dưới lớp SMAS. Cũng như ở vùng mặt, tất cả các cấu trúc thần kinh mạch máu quan trọng đều nằm sâu bên dưới lớp cơ này. Chúng bao gồm nhánh thần kinh hàm dưới của dây thần kinh mặt, tĩnh mạch cảnh ngoài và tĩnh mạch cảnh trước. Trong vùng dưới cằm, các cơ nhị đầu nằm sâu bên dưới lớp cơ platysma. Ở đường giữa giữa hai cơ nhị đầu là lớp mỡ dưới cằm sâu. 31Khoang mỡ sâu này tách biệt với lớp mỡ dưới da và thường cần được xử lý. Tuyến dưới hàm cũng nằm sâu bên dưới cơ platysma, giữa phần bụng trước và bụng sau của cơ nhị đầu. Việc xử lý tuyến dưới hàm có thể cần thiết để đạt được đường nét phù hợp cho vùng mặt dưới và cổ. Phẫu thuật cắt bỏ một phần tuyến dưới hàm được thực hiện ở các mức độ khác nhau. 14 Quy trình Hút mỡ vùng cằm: Bệnh nhân trẻ tuổi với lượng mỡ dưới da vùng cằm vừa phải là những ứng cử viên tuyệt vời cho phương pháp hút mỡ vùng cằm. Thủ thuật này bao gồm một vết rạch nhỏ ở vùng cằm, có thể được thực hiện thoải mái dưới gây tê tại chỗ, thời gian hồi phục tối thiểu và có thể mang lại kết quả tuyệt vời cho đúng đối tượng bệnh nhân. Việc lựa chọn bệnh nhân rất quan trọng vì khả năng co rút và định hình lại của da sau khi hút mỡ vùng cằm sẽ dẫn đến kết quả tốt nhất. Bệnh nhân lớn tuổi với lượng da chùng quá mức không phải là ứng cử viên tốt cho thủ thuật này. Những ứng cử viên lý tưởng cho hút mỡ vùng cằm là những người có làn da đàn hồi, khỏe mạnh và vị trí xương móng sau cao."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật: Trước khi tiêm thuốc gây tê cục bộ, cần đánh dấu các vùng mỡ thừa cần loại bỏ. Dung dịch gây tê cục bộ được tiêm vào toàn bộ vùng cổ trước."
+          },
+          {
+            "type": "paragraph",
+            "text": "Giữa các cơ ức đòn chẩm. Nếp gấp dưới cằm được đánh dấu và một vết rạch nhỏ (4-8 mm) được thực hiện ở giữa nếp gấp này. Sau đó, một lớp dưới da được nâng lên bằng ống hút mỡ 4 hoặc 6 mm giữa các cơ ức đòn chẩm và phía dưới sụn nhẫn. Phạm vi của việc bóc tách này phụ thuộc vào sự phân bố mỡ thừa của bệnh nhân. Sau khi các đường hầm được tạo ra, áp lực âm được áp dụng vào ống hút mỡ và mỡ dưới da được loại bỏ. Mặt sắc nhọn của ống hút mỡ nên hướng ra xa lớp hạ bì, hướng về phía lớp mỡ dưới da để ngăn ngừa sự mỏng đi của lớp hạ bì bên trên, sự nhăn nheo và hình thành sẹo. Sau khi các vùng mỡ thừa đã được xử lý, ống hút mỡ được rút ra và vết rạch được khâu kín theo từng lớp. Có thể đặt băng ép cổ sau phẫu thuật để giảm bầm tím và phù nề."
+          },
+          {
+            "type": "paragraph",
+            "text": "Phẫu thuật tạo hình cằm/cơ platysma: Đối với những bệnh nhân có lượng mỡ dưới da dư thừa và cơ platysma bị chùng nhão, chỉ hút mỡ cằm đơn thuần sẽ không mang lại kết quả lý tưởng. Để đạt được kết quả tối ưu ở những bệnh nhân này, cần phải xử lý trực tiếp vùng cơ platysma và mỡ dưới cằm. Việc kết hợp phẫu thuật tạo hình cơ platysma với hút mỡ cằm giúp tái tạo và làm săn chắc dải cơ nâng đỡ các cấu trúc sâu bên trong cổ. Thủ thuật này thường được thực hiện kết hợp với phẫu thuật căng da mặt, cho phép cắt bỏ phần da thừa ở hai bên cổ. Ở những bệnh nhân có da đàn hồi tốt hơn, có thể thực hiện phẫu thuật tạo hình cằm kết hợp với tạo hình cơ platysma và để phần da thừa co lại trong quá trình lành thương. Ở một số bệnh nhân, có thể cần phải cắt bỏ trực tiếp phần da thừa ở phía trước cổ. Nếu không xử lý phần da thừa này, có thể dẫn đến biến dạng cổ hình mỏ gà tây."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật Trước khi gây tê cục bộ, cần đánh dấu nếp gấp dưới cằm và các dải cơ platysma phía trước. Tiêm dung dịch gây tê cục bộ khắp vùng cổ phía trước, tương tự như trong phẫu thuật hút mỡ dưới cằm. Ngoài ra, cần tiêm thuốc gây tê cục bộ đậm đặc vào nếp gấp dưới cằm. Rạch một đường ngang dài 3-4 cm ở nếp gấp dưới cằm, xuyên qua lớp biểu bì và lớp hạ bì. Sau đó, nâng cao một lớp mô dưới da, nằm nông hơn so với cơ platysma, theo cách tương tự như phẫu thuật căng da mặt. Tiến hành hút mỡ dưới cằm hở vào thời điểm này. Dùng kẹp gắp cơ platysma, rạch và tạo một lớp mô dưới cơ platysma sắc nét. Việc này nên được thực hiện dưới sự quan sát trực tiếp nếu có thể, được hỗ trợ bằng cách đặt dụng cụ banh vết mổ ở vết rạch dưới cằm. Các mạch máu nổi rõ có thể xuất hiện ngay tại lớp mô dưới cơ platysma và cần cầm máu bằng dao điện lưỡng cực. Giới hạn của cuộc mổ xẻ này là các bờ trước của cơ SCM ở phía ngoài và sụn nhẫn ở phía dưới. Sau khi vạt cơ platysma được nâng lên, phần cơ platysma thừa có thể được cắt bỏ hoặc gấp lại ở đường giữa (Hình 11.13). Nếu cần cắt bỏ mỡ dưới cằm sâu, các cơ nhị đầu trước được xác định vào thời điểm này. Mỡ cổ sâu có thể được cắt bỏ giữa các cơ này xuống đến cơ mylohyoid. Sau đó, tiến hành phẫu thuật tạo hình cơ platysma theo chiều dọc. Các mép trong của cơ platysma được khâu lại với nhau theo kiểu khâu liên tục. Đường khâu liên tục bắt đầu từ phía trên ở vùng dưới cằm, đi xuống phía dưới đến giới hạn của đường mổ, và quay trở lại phía trên để buộc lại. Bất kỳ phần cơ platysma thừa nào sau đó được cắt bỏ ở đường giữa để ngăn ngừa biến dạng đường viền phía trước (Hình 11.14). Sau đó, vết mổ dưới cằm được đóng lại theo từng lớp và đặt băng ép vùng cổ."
+          },
+          {
+            "type": "image",
+            "file": "img_116.jpg",
+            "width": 917,
+            "height": 1200,
+            "figureCode": "Hình tr.314",
+            "caption": "Hình minh họa trang 314 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "image",
+            "file": "img_117.jpg",
+            "width": 997,
+            "height": 296,
+            "figureCode": "Hình tr.315",
+            "caption": "HÌNH 11.13 Phẫu thuật tạo hình cơ platysma. Phẫu thuật tạo hình cơ platysma kiểu corset dọc. Cơ platysma được khâu lại ở đường giữa và phần cơ platysma thừa được loại bỏ. Có thể thực hiện các vết rạch nhỏ ở hai bên cơ platysma để chia các dải cơ platysma.",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "made to divide platysmal bands."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Được in lại với sự cho phép từ Chung KC, Thorne CH, Sinno S. Kỹ thuật phẫu thuật trong phẫu thuật thẩm mỹ khuôn mặt. Ấn bản lần thứ nhất. Philadelphia, PA: Wolters Kluwer; 2020.)"
+          },
+          {
+            "type": "image",
+            "file": "img_118.jpg",
+            "width": 997,
+            "height": 1003,
+            "figureCode": "Hình tr.316",
+            "caption": "HÌNH 11.14 Phẫu thuật tạo hình cằm với khâu gấp cơ platysma. (A) Xác định phần cơ platysma và mỡ thừa sau khi nâng lớp dưới da. (B) Phần cơ platysma dư thừa được kẹp ngang và khâu cố định phần cơ platysma còn lại ở đường giữa. (C) Phần cơ platysma dư thừa được",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "excised after reapproximation."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép của Larrabee WF Jr, Ridgway J, Patel S. Kỹ thuật bậc thầy trong Tai Mũi Họng – Phẫu thuật Đầu và Cổ: Phẫu thuật Tạo hình Khuôn mặt. Ấn bản thứ nhất. Philadelphia, PA:) (Wolters Kluwer; 2017.) Nâng cổ trực tiếp Phương pháp mạnh mẽ nhất để giải quyết tình trạng da chùng nhão vùng cổ là phẫu thuật nâng cổ trực tiếp. Phương pháp này bao gồm việc cắt bỏ trực tiếp phần da thừa và mô dưới da bằng một đường rạch giữa phía trước cổ. Việc lựa chọn bệnh nhân rất quan trọng khi xem xét phẫu thuật nâng cổ trực tiếp vì vết rạch sẽ nhìn thấy được và khả năng lành vết thương kém có thể dẫn đến kết quả thẩm mỹ không như ý. Phẫu thuật nâng cổ trực tiếp đặc biệt giải quyết phần da thừa ở giữa cổ mà phương pháp rạch dưới cằm không thể xử lý. Bệnh nhân nam lớn tuổi thường là những người phù hợp nhất cho thủ thuật này."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mặc dù một số bệnh nhân nữ cũng có thể được hưởng lợi. Thủ thuật này cũng có thể được thực hiện như một bước điều trị thứ hai nếu độ đàn hồi của da không tối ưu dẫn đến tình trạng da thừa ở vùng cổ trước sau phẫu thuật tạo hình cơ platysma."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kỹ thuật Trước khi tiêm thuốc gây tê cục bộ, phần da thừa ở phía trước cổ được đánh dấu bằng hai đường rạch dọc hình elip. Sau đó, các đường rạch ngang được đánh dấu tại nếp gấp dưới cằm và nếp gấp dưới cổ ngay phía trên hõm xương ức (Hình 11.15A). Thuốc gây tê cục bộ sau đó được tiêm vào các vết rạch đã đánh dấu và lớp dưới da. Các vết rạch xuyên suốt độ dày của da được thực hiện và phần da thừa được cắt bỏ (Hình 11.15B và C). Phương pháp này cung cấp khả năng tiếp cận tuyệt vời đến lớp mỡ dưới da và cơ platysma để chỉnh sửa như đã mô tả đối với phẫu thuật tạo hình cơ platysma. Sau khi cơ platysma được khâu lại, vết rạch ở cổ được khâu kín (Hình 11.15D). Có nhiều kỹ thuật để cắt bỏ các biến dạng hình nón đứng phát triển liền kề với các vết rạch ngang. 32Để ngăn ngừa tình trạng dính da sau phẫu thuật ở vết rạch dọc, việc tạo hình chữ Z ở góc cằm-cổ để khâu da là rất có lợi. Điều này định hướng lại vết sẹo về vị trí nằm ngang, ngăn ngừa tình trạng dính da sau phẫu thuật và giúp xác định góc cằm-cổ. Việc khâu cẩn thận, không căng là cần thiết để giảm thiểu sự xuất hiện của vết sẹo (Hình 11.16)."
+          },
+          {
+            "type": "image",
+            "file": "img_119.jpg",
+            "width": 997,
+            "height": 904,
+            "figureCode": "Hình tr.317",
+            "caption": "Hình minh họa trang 317 — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "image",
+            "file": "img_120.jpg",
+            "width": 997,
+            "height": 566,
+            "figureCode": "Hình tr.318",
+            "caption": "HÌNH 11.15 Nâng cổ trực tiếp. (A) Đánh dấu đường rạch. Vùng cần cắt bỏ được đánh dấu bằng hai đường rạch dọc. Một đường rạch được đánh dấu ở nếp gấp dưới cằm và các đường rạch hình chữ Z được đánh dấu ở hai bên. (B) Các đường rạch da được thực hiện và một lớp ",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "at the cervicomental angle."
+          },
+          {
+            "type": "image",
+            "file": "img_121.jpg",
+            "width": 997,
+            "height": 499,
+            "figureCode": "Hình tr.318",
+            "caption": "HÌNH 11.16 Ảnh trước và sau phẫu thuật nâng cổ. Bệnh nhân này đã trải qua phẫu thuật tạo hình cằm kết hợp với nâng cơ mặt. Lưu ý sự cải thiện về độ chùng da cổ và đường viền hàm. (A) Trước",
+            "chapter": "7",
+            "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Thủ thuật Thẩm mỹ Ít xâm lấn (Council)."
+          },
+          {
+            "type": "paragraph",
+            "text": "phẫu thuật, (B) hình ảnh kỹ thuật số, và (C) ảnh sau phẫu thuật."
+          },
+          {
+            "type": "paragraph",
+            "text": "(Tái bản với sự cho phép của Larrabee WF Jr, Ridgway J, Patel S. Kỹ thuật bậc thầy trong Tai Mũi Họng – Phẫu thuật Đầu và Cổ: Phẫu thuật Tạo hình Khuôn mặt. Ấn bản thứ nhất. Philadelphia, PA:) Biến chứng (Wolters Kluwer; 2017.) Tụ máu là một biến chứng tương đối hiếm gặp của phẫu thuật tạo hình cằm, xảy ra trong 1% đến 3% trường hợp. 33,34Cũng như trong phẫu thuật căng da mặt, cầm máu cẩn thận, tránh sử dụng thuốc chống kết tập tiểu cầu và kiểm soát huyết áp trong và sau phẫu thuật là rất quan trọng để phòng ngừa tụ máu. Trái ngược với phẫu thuật căng da mặt, hoại tử da do tụ máu hiếm gặp trong phẫu thuật tạo hình cằm. Khi tụ máu xảy ra, nó có thể dẫn đến chậm lành vết thương và tăng nguy cơ nhiễm trùng. Cần dẫn lưu tụ máu khi phát hiện bằng cách chọc hút bằng kim hoặc bằng cách phẫu thuật dẫn lưu kèm theo đặt băng ép. Tình trạng bất thường về đường nét khuôn mặt thường gặp hơn sau phẫu thuật trẻ hóa vùng cổ so với nhiều thủ thuật thẩm mỹ khuôn mặt khác. Các dải cơ platysma sẽ tồn tại dai dẳng nếu không được xử lý ngay từ lần phẫu thuật đầu tiên bằng phương pháp tạo hình cơ platysma. Việc loại bỏ quá nhiều mỡ dưới da có thể dẫn đến biến dạng cổ hình rắn hổ mang. Biến dạng này biểu hiện bằng các dải cơ platysma phía trước hai bên tồn tại dai dẳng trong trường hợp loại bỏ quá nhiều mỡ ở vùng cằm. Điều này thường đòi hỏi phẫu thuật chỉnh sửa bằng phương pháp tạo hình cơ platysma để khắc phục. Việc loại bỏ mỡ dưới da không đều cũng có thể dẫn đến bất thường về đường nét và sự vón cục của các mô mỡ, dẫn đến vẻ ngoài không tự nh Điều này có thể được ngăn ngừa bằng cách sử dụng ống hút mỡ có đường kính nhỏ (4-6 mm) và chú ý đến sự đồng đều của quá trình hút mỡ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nâng cơ bằng chỉ là một kỹ thuật tương đối nhanh chóng và tiết kiệm chi phí để nâng vùng giữa mặt, được phát triển vào đầu những năm 1990. Kỹ thuật này bao gồm việc đặt nhiều mũi khâu treo ở lớp dưới da để trẻ hóa khuôn mặt, chủ yếu bằng cách nâng vùng giữa mặt. Khác với nhiều thủ thuật trẻ hóa khuôn mặt khác, nâng cơ bằng chỉ không bao gồm việc loại bỏ mô thừa. Việc nâng chỉ được thực hiện ở lớp dưới da mà không nâng lớp SMAS hoặc cơ mặt bên dưới. Nhiều kỹ thuật đã được mô tả để thực hiện thủ thuật nâng cơ bằng chỉ, với hầu hết các biến thể và sự phát triển liên quan đến các loại chỉ khâu khác nhau được sử dụng cho thủ thuật này. 14Hiện nay có rất nhiều loại chỉ khâu khác nhau. Loại được sử dụng phổ biến nhất hiện nay là chỉ khâu có gai vĩnh viễn; tuy nhiên, chỉ khâu tạm thời cũng đã được sử dụng. Những mũi chỉ khâu có gai này bám vào các mô dưới da dọc theo nhiều gai một chiều hoặc hai chiều để phân bổ lực căng nâng dọc theo toàn bộ chiều dài của chỉ khâu. Sau đó, một lượng xơ hóa tối thiểu sẽ xảy ra xung quanh chỉ khâu, được cho là sẽ dẫn đến kết quả lâu dài ngay cả khi chỉ khâu bị tuột. 35 không còn hiện diện nữa. Đánh giá bệnh nhân Cũng như bất kỳ đánh giá trẻ hóa khuôn mặt nào khác, cần thực hiện phân tích khuôn mặt toàn diện và hiểu rõ kỳ vọng của bệnh nhân. Bất kỳ tiền sử phẫu thuật thẩm mỹ khuôn mặt nào trước đây cũng cần được làm rõ vì mô sẹo dưới da có thể gây khó khăn trong việc luồn chỉ. Vì nâng cơ bằng chỉ không mang lại kết quả ấn tượng như phẫu thuật căng da mặt, nên những người phù hợp sẽ có tình trạng sa trễ mô mềm ở giai đoạn đầu, từ nhẹ đến trung bình. Bệnh nhân dưới 50 tuổi sẽ có kết quả tốt nhất. 36Tình trạng dư thừa mô mềm quá mức sẽ không được khắc phục tốt bằng phương pháp nâng cơ bằng chỉ vì mô dưới da dư thừa không được loại bỏ. Phương pháp nâng cơ bằng chỉ chủ yếu có thể điều trị các nếp gấp môi má và môi hàm, giúp cải thiện tình trạng của bệnh nhân."
           }
         ]
       },
       {
         "id": "u7_s3",
         "code": "7.3",
-        "title": "Tiêm Axit Deoxycholic Giảm mỡ Dưới cằm & Mốc Thần kinh",
+        "title": "Điều trị Mỡ thừa: Hút mỡ Tumescent, Đông hủy mỡ & Axit Deoxycholic (Phần 3)",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Ly giải màng tế bào mỡ và bảo vệ nhánh bờ hàm dưới dây VII"
+            "type": "paragraph",
+            "text": "Những người có triệu chứng chính liên quan đến vùng này sẽ là ứng cử viên tốt nhất. Bất kỳ phản ứng nào với chất liệu chỉ khâu hoặc tiền sử xơ hóa quá mức đều cần được thảo luận. Kỹ thuật: Lợi ích chính của phương pháp nâng cơ bằng chỉ là giảm thiểu sự khó chịu cho bệnh nhân, thời gian hồi phục ngắn và hiệu quả thực hiện nhanh chóng. Thông thường, thủ thuật có thể hoàn thành trong vòng 1 giờ và bệnh nhân có thể trở lại làm việc ngay trong ngày. Vị trí đặt chỉ và góc treo sẽ tùy thuộc vào từng bệnh nhân và cần được quyết định trước khi thực hiện thủ thuật. Bệnh nhân bị sa hàm dưới chủ yếu ở vùng mặt dưới sẽ cần hướng treo cao hơn. Một lượng nhỏ thuốc gây tê cục bộ được tiêm vào da mặt cách vành tai 1 đến 2 cm về phía trước. Sau đó, một vết chích được tạo ra ở vùng này bằng kim lớn (18-21 gauge). Một ống thông dài chứa sợi chỉ được đưa vào qua vết chích và luồn trong lớp dưới da đến vùng cách nếp gấp cần chỉnh sửa khoảng 1 cm. Ống thông sau đó được rút ra từ từ, để lại sợi chỉ tại chỗ. Phần chỉ thừa có thể được kéo nhẹ để hình dung hướng nâng đã đạt được. Ấn nhẹ dọc theo sợi chỉ để các gai chỉ bám vào da. Sau đó, sợi chỉ được cắt sát với da để loại bỏ phần thừa. Biến chứng Biến chứng của phương pháp nâng cơ bằng chỉ có thể liên quan đến cả kỹ thuật phẫu thuật và phản ứng của cơ thể với các sợi chỉ được cấy ghép. Các biến chứng ngay sau thủ thuật bao gồm bầm tím và phù nề dọc theo đường chỉ. Tình trạng này thường tự khỏi và giảm dần. Da cũng có thể bị nhăn do chỉ được đặt quá nông. 37Do tính chất năng động của cơ mặt, sự giãn hoặc đứt chỉ có thể xảy ra theo thời gian. Điều này có thể dẫn đến sự bất đối xứng và khả năng cần đến các thủ thuật chỉnh sửa. Một vấn đề lớn với phương pháp nâng cơ bằng chỉ là việc loại bỏ các sợi chỉ có gai rất khó khăn và có thể cần đến một thủ thuật phức tạp hơn hoặc gây biến dạng. Kết quả Nâng cơ bằng chỉ bị hạn chế bởi cả mức độ hiệu quả đạt được và thời gian duy trì hiệu quả. Mặc dù tình trạng xơ hóa tối thiểu và tái tạo collagen xảy ra xung quanh các sợi chỉ được cho là làm tăng tuổi thọ của kết quả sau khi chỉ được nâng lên, nhưng thời gian hiệu quả kéo dài vẫn còn gây tranh cãi. Một vài nghiên cứu đánh giá thời gian hiệu quả của phương pháp nâng cơ bằng chỉ đã cho kết quả trái ngược nhau. Một nghiên cứu như vậy, được công bố bởi Sulamanidze et al. 38, đã đánh giá 186 bệnh nhân trải qua phương pháp nâng cơ bằng chỉ với chỉ khâu vĩnh viễn và kết luận rằng sự cải thiện vẫn duy trì ở hầu hết các bệnh nhân với thời gian theo dõi từ 2 đến 30 tháng. Tuy nhiên, không có tiêu chí khách quan nào để đánh giá hoặc dữ liệu cụ thể nào được trình bày. Ngược lại, một nghiên cứu của Bertossi et al. 39 trên 160 bệnh nhân được điều trị bằng phương pháp nâng cơ bằng chỉ cho thấy rằng mặc dù hiệu quả tức thì của phương pháp nâng cơ bằng chỉ là rõ ràng, nhưng sự cải thiện tình trạng sụp mí mắt không còn rõ rệt sau 1 năm. Hiện tại, đây là một lĩnh vực còn nhiều tranh cãi và có rất ít dữ liệu. Quan điểm chung hiện nay là phương pháp nâng cơ bằng chỉ mang lại lợi ích ngắn hạn; Tuy nhiên, hiệu quả lâu dài của phương pháp này không thể so sánh với phẫu thuật căng da mặt."
           },
           {
             "type": "paragraph",
-            "text": "Axit deoxycholic phá hủy trực tiếp màng tế bào mỡ tạo phản ứng viêm dọn sạch mỡ thừa vùng nọng cằm; bắt buộc phải dán lưới định vị và tránh xa đường đi của nhánh bờ hàm dưới dây thần kinh mặt (marginal mandibular nerve) để phòng liệt lệch môi dưới."
+            "text": "Kết luận: Đối với những bệnh nhân có lượng da thừa và sa trễ mô mềm đáng kể, các phương pháp phẫu thuật mở có thể cần thiết để mang lại sự chỉnh sửa mong muốn. Phẫu thuật mí mắt, căng da mặt và nâng cổ mỗi loại đều tác động đến các vùng khác nhau trên khuôn mặt và có thể mang lại sự cải thiện đáng kể. Nâng cơ bằng chỉ là một phương pháp khác có thể được sử dụng; tuy nhiên, thời gian duy trì hiệu quả và các biến chứng tiềm ẩn đã khiến phương pháp này chưa được áp dụng rộng rãi như một lựa chọn thay thế cho phẫu thuật căng da mặt. Việc đánh giá bệnh nhân một cách thích hợp, kiến thức về giải phẫu và khả năng kỹ thuật đều cần thiết để mang lại kết quả lý tưởng cho bệnh nhân."
           },
           {
-            "type": "image",
-            "file": "img_030.jpg",
-            "figureCode": "Hình 7.3",
-            "caption": "Giải phẫu vùng cổ trước: vị trí dây thần kinh bờ hàm dưới (vàng) cần tránh khi tiêm axit deoxycholic.",
-            "source": ""
-          },
-          {
-            "type": "image",
-            "file": "img_031.jpg",
-            "figureCode": "Hình 7.4",
-            "caption": "Dán lưới xăm tạm thời chia đều các điểm tiêm axit deoxycholic cách nhau chuẩn hóa ở vùng dưới cằm.",
-            "source": ""
+            "type": "paragraph",
+            "text": "Lưu ý: Số trang có ký hiệu “f” chỉ hình ảnh và ký hiệu “t” chỉ bảng biểu. A AA-P-PRP ( Huyết tương giàu tiểu cầu tinh khiết được hoạt hóa tự thân (AA-P-PRP)) Laser tái tạo bề mặt bằng phương pháp bào mòn, 73–74, 73f–75f AbobotA, 19 ACD Xem Viêm da tiếp xúc dị ứng (ACD) A-cell MatriStem®, 209 Ức chế giải phóng acetylcholine, 16 Mụn trứng cá, 99 Sẹo mụn, huyết tương giàu tiểu cầu (PRP), 214 Acyclovir, 188 Adapalene, 85, 173, 174 Bệnh phù mỡ (Adiposis edematosa) Xem thêm cellulite Bệnh nhân thẩm mỹ đặt lịch hẹn, 3–4 appointment booking, 3–4 rối loạn biến dạng cơ thể (BDD), 9 quy trình đăng ký, 4 check-​in process, 4 buổi đào tạo nhân viên hiệu quả, 3 ảnh chụp toàn bộ khuôn mặt, entire face photographs, 4, 5f, 6f theo dõi 4, 5f, 6f, 14 hình ảnh mặt trước và mặt bên, 4, 5 đặc điểm giải phẫu và sinh lý theo giới tính, 11–12 phỏng vấn y tế, 7 medical interview, 7 thế hệ millennials, 12 động lực, 8 motivation, 8 câu hỏi mở, 8 giao tiếp giữa bệnh nhân và bác sĩ, 7–8 bảng câu hỏi bệnh nhân, 2, 2t patient questionnaire, 2, 2t Đánh giá tính cách và giải phẫu, danh sách kiểm tra ảnh 8-9 , 5, 7t photography checklist, 5, 7t tuyển dụng, 2 tự chăm sóc bản thân, 12 self-​care, 12 mạng xã hội, 3 chi phí điều trị, 13 treatment cost, 13 các lựa chọn điều trị, 11 AGA Xem rụng tóc nội tiết tố nam (AGA) Viêm da tiếp xúc dị ứng (ACD), 98 Quá mẫn cảm dị ứng, 37 Rụng tóc Xem thêm Rụng tóc do di truyền (AGA) điều trị bằng kim siêu nhỏ, 204 microneedling, 204 huyết tương giàu tiểu cầu (PRP), 211–211 Axit alpha hydroxy (AHA), 89 Alpha-tocopherol, 175 Phẫu thuật cắt bỏ tĩnh mạch ngoại trú, 162–163 Hiệp hội Phẫu thuật Da liễu Hoa Kỳ (ASDS), 10 Aminophylline, 193 Rụng tóc do di truyền (AGA), 211, 212 Đa hình thụ thể androgen, 102–103 rụng tóc theo kiểu nữ (FPHL), 103–104 female pattern hair loss (FPHL), 103–104 finasteride, 105 Cấy ghép tóc Xem Cấy ghép tóc rụng tóc theo kiểu nam giới (MPHL), 103 male pattern hair loss (MPHL), 103 minoxidil, 105 Liệu pháp quang sinh học (PBMT) chống chỉ định và tác dụng phụ, 108 contraindications and side effects, 108 hiệu quả, 107–108 Các thiết bị được Cục Quản lý Thực phẩm và Dược phẩm (FDA) phê duyệt, 106 thiết bị điốt phát quang (LED), 106, 107t light-​emitting diodes (LEDs) devices, 106, 107t cơ chế hoạt động, 106–107 sở thích của bệnh nhân, 106 patient preference, 106 Huyết tương giàu tiểu cầu (PRP) Xem Huyết tương giàu tiểu cầu (PRP) spironolactone, 108 spironolactone, 108 Đa hình thụ thể androgen, 102 Androgen, 102 Anthocyanin, 177 Arbutin, làm sáng da, 175 Axit ascorbic, 175 Huyết tương giàu tiểu cầu tinh khiết được hoạt hóa tự thân (AA-P-PRP), 109 Cấy ghép mỡ tự thân, 48 Avobenzone, 171 Tăng tiết mồ hôi vùng nách (HH), 32, 34t B Các dòng mã vạch, 28, 29f BDDE Xem bài kiểm tra rối loạn biến dạng cơ thể (BDDE) Benzophenone, 171 Liệu pháp thiết bị tần số vô tuyến (RF) lưỡng cực, 194 Blepharochalasis, 223 Phẫu thuật tạo hình mí mắt gây mê, 226 anesthesia, 226"
           }
         ]
       }
@@ -594,73 +3256,17 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "8",
-    "order": 8,
     "label": "Chương 8",
-    "shortLabel": "Ch.8",
     "title": "Điều trị Mạch máu Chi dưới: Tĩnh mạch, Xơ hóa & Laser Nội mạch",
-    "meta": "Ch.8 · Phân loại giãn tĩnh mạch vs mao mạch, siêu âm dòng trào ngược và liệu pháp xơ hóa lỏng/bọt",
     "sections": [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Giải phẫu Tĩnh mạch Chi dưới & Phân loại Tổn thương",
+        "title": "Điều trị Mạch máu Chi dưới: Tĩnh mạch, Xơ hóa & Laser Nội mạch",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Tĩnh mạch sâu, tĩnh mạch hiển và giãn mao mạch bề mặt"
-          },
-          {
             "type": "paragraph",
-            "text": "Hệ tĩnh mạch chi dưới chia thành hệ sâu, hệ nông (tĩnh mạch hiển lớn và hiển bé) và các tĩnh mạch xuyên nối thông; trên lâm sàng cần phân biệt rõ giãn tĩnh mạch lớn (> 3 mm), tĩnh mạch dạng lưới (1–3 mm) và giãn mao mạch mạng nhện (< 1 mm)."
-          },
-          {
-            "type": "image",
-            "file": "img_035.jpg",
-            "figureCode": "Hình 8.1",
-            "caption": "Phân biệt hình thái lâm sàng giữa giãn tĩnh mạch (A), tĩnh mạch dạng lưới (B) và giãn mao mạch (C).",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u8_s2",
-        "code": "8.2",
-        "title": "Liệu pháp Xơ hóa (Sclerotherapy) Dạng Lỏng & Dạng Bọt",
-        "blocks": [
-          {
-            "type": "subheading",
-            "text": "Nguyên tắc điều trị từ tĩnh mạch nguồn lớn đến nhánh nhỏ"
-          },
-          {
-            "type": "paragraph",
-            "text": "Liệu pháp xơ hóa bơm chất gây xơ (như polidocanol hoặc sodium tetradecyl sulfate) dạng lỏng hoặc dạng bọt vào lòng tĩnh mạch bệnh lý để gây tổn thương nội mạc và xơ tắc mạch; luôn xử lý dòng trào ngược gốc trước khi tiêm các nhánh mao mạch nhỏ."
-          },
-          {
-            "type": "image",
-            "file": "img_040.jpg",
-            "figureCode": "Hình 8.2",
-            "caption": "Thiết lập kỹ thuật triệt mạch hóa chất nội tĩnh mạch bằng dung dịch hoặc bọt gây xơ.",
-            "source": ""
-          },
-          {
-            "type": "callout",
-            "style": "pearl",
-            "text": "Ngọc lâm sàng: Mang vớ áp lực y khoa sau liệu pháp xơ hóa giúp ép sát thành tĩnh mạch, giảm tụ máu đông nội mạch (coagulum) và hạn chế tăng sắc tố dọc đường đi tĩnh mạch."
-          }
-        ]
-      },
-      {
-        "id": "u8_s3",
-        "code": "8.3",
-        "title": "Triệt mạch Nhiệt Nội tĩnh mạch (EVLT/RFA) & Biến chứng Loét",
-        "blocks": [
-          {
-            "type": "subheading",
-            "text": "Xử lý suy van tĩnh mạch hiển lớn bằng laser hoặc RF"
-          },
-          {
-            "type": "paragraph",
-            "text": "Khi có suy van tĩnh mạch hiển lớn gây ứ huyết mạn tính hoặc loét tĩnh mạch trên mắt cá trong, triệt mạch nhiệt nội tĩnh mạch bằng laser/RF dưới hướng dẫn siêu âm là phương pháp ít xâm lấn thay thế phẫu thuật rút tĩnh mạch cổ điển."
+            "text": "biến chứng, 229–230 trẻ hóa khuôn mặt, 224, 224f facial rejuvenation, 224, 224f cắt bỏ mỡ, 227 đánh dấu vết rạch, 226–227, 227f incision marking, 226–227, 227f thiết bị đo lường, 225 phẫu thuật tạo hình mí mắt trong quá trình mổ, 227, 228f khám sức khỏe, 223–224, 224f physical examination, 223–224, 224f chăm sóc hậu phẫu, 228 ảnh trước và sau phẫu thuật, 228, 229f đánh giá trước phẫu thuật, 223 preoperative evaluation, 223 Giải phẫu mí mắt trên, 224–225, 225f, 226f Co thắt mí mắt, 15 Mù lòa, phẫu thuật tạo hình mí mắt trên, 230 Khám rối loạn biến dạng cơ thể (BDDE), 9 Bảng câu hỏi về rối loạn mặc cảm ngoại hình, 10f Tẩy da chết toàn thân, 97 BoNT Xem Độc tố Botulinum (BoNT) BoNT-A Xem Độc tố Botulinum A (BoNT-A) Độc tố Botulinum (BoNT) cải thiện làn da, 35–36 biến chứng, 36– complexion enhancement, 35–36 37, 36f phát hiện, 15 discovery, 15 lịch sử, 15–16 chứng tăng tiết mồ hôi (HH) Xem Tăng tiết mồ hôi (HH) khả năng sinh miễn immunogenicity, 16 dịch, 16 tác dụng ức chế, 16, 17f kỹ thuật tiêm phức hợp vùng trán, 23f glabellar complex, 23f chuẩn bị tiền xử lý, 21 ống tiêm, 21, 22f syringes, 21, 22f cơ chế hoạt động, 16, 17f yếu cơ, 16 muscle weakness, 16 rhytides Xem kiểu huyết thanh Rhytides, 16 serotype, 16 cấu trúc, 16 độc tố, Hoa Kỳ, 18t toxins, United States, 18t chống chỉ định, 21 khuếch tán, 19 diffusion, 19 liều lượng, 17, 19 thể tích tái tạo, 19–20, 20t reconstitution volumes, 19–20, 20t rimabotulinumtoxinB, 19 xử lý an toàn, 20 safe handling, 20 Độc tố Botulinum A (BoNT-A) Xem thêm OnabotulinumtoxinA (OnabotA) co thắt mí mắt, 15 blepharospasm, 15 lột da hóa học, 86 có sẵn trên thị trường, 16 commercially available, 16 Độc tố Daxibotulinum A, 37 khả năng sinh miễn dịch, 16 immunogenicity, 16 LetibotulinumtoxinA (Rất lớn), 38 NivobotulinumtoxinA, 37–38 Độc tố Botulinum B (BoNT-B), 16 Độc tố Botulinum E (BoNT-E), 38 Brody peel, 92–93, 93f Đường kẻ hình thỏ, 27, 28f Biến dạng que bơ, 129, 131f Đổ mồ hôi vùng mông, 35 C Caffeine, 193 Xem Canxi hydroxylapatit ( CaHA ) Canxi hydroxylapatit (CaHA), 47–48, 197 Bài tập cơ bắp chân, 163 Liệu pháp Carboxy, 197–198 Carotenoid, 177 Catechin, 177 CCCA Xem chứng rụng tóc sẹo ly tâm trung tâm (CCCA) Cellactor®, 196 Cellfina®, 198–199 Cellulaze®, 199 Mỡ cellulite liệu pháp sóng âm, 196 liệu acoustic wave therapy, 196 pháp đông lạnh mỡ, 187 tình trạng lõm và sần sùi, 188, 189f nguyên nhân, 190 phân loại, 191 grading, 191 liệu pháp tiêm, 197–198 siêu âm vi tiêu điểm có hình ảnh (MFU-V), 196–197 sinh lý bệnh, 190 pathophysiology, 190 giải nén vật lý, 191–192, 192t khám sức khỏe, 191 tỷ lệ mắc bệnh, 188 prevalence, 188 liệu pháp thiết bị tần số vô tuyến (RF) liệu pháp lưỡng cực, bipolar therapy, 194 194 xoa bóp và năng lượng hồng ngoại, 195 thiết bị đơn cực, 193 đa cực, 194–195, 195f multipolar, 194–195, 195f đầu dò và sóng tần số vô tuyến, 193, 194f tạo năng lượng nhiệt, 193 thermal energy generation, 193 thiết bị đơn cực, 195 các yếu tố rủi ro, 190, 190t risk factors, 190, 190t liệu pháp cắt bỏ dưới da, 198–199, 198f liệu pháp tại chỗ, 192–193, 192t topical therapies, 192–193, 192t điều trị, 189, 192t Thang đo vết lõm cellulite khi nghỉ ngơi, 191 Thang đo động về vết lõm cellulite, 191 Thang đo khảo sát cellulite (CSS), 191 Rụng tóc sẹo ly tâm trung tâm (CCCA), 212–213 Góc cằm-cổ, 239 Tẩy da chết hóa học, 80 tẩy da chết toàn thân, 97 body peeling, 97 tác nhân ăn mòn, 81 biến chứng complications 99 mụn trứng cá, 99 viêm da tiếp xúc dị ứng (ACD), 98 nhiễm trùng, 98 mụn cám, 99 infection, 98 milia, 99 chấn thương mắt, 97–98 đau đớn, 97 pain, 97 ban đỏ dai dẳng, 98–99 thay đổi sắc tố, 99 pigmentary changes, 99 ngứa, 98 sẹo, 99 scarring, 99 lột da hóa học sâu, 80 biến chứng, 94–95 complications, 94–95 dầu croton, 94, 95 phenol, 94, 95 phenol, 94, 95 lột da từng phần, 95 axit tricloroaxetic (TCA), 95–96, 96f trichloroacetic acid (TCA), 95–96, 96f lột da hóa học độ sâu trung bình Brody peel, 92–93, 93f Monheit peel, 94 hướng dẫn bệnh nhân, 84t patient instructions, 84t cacbon dioxit rắn, 92, 92f thủ tục phẫu thuật, 87 operative procedure, 87 sự cố tràn đổ ngoài ý muốn, 87 lột da mặt, 86 nếp facial peeling, 86 gấp khóe mắt trong và nếp gấp mũi má, 87 vật tư gọt vỏ, 86, 87t peeling supplies, 86, 87t lột da hóa học nông và trung bình, 88 chăm sóc hậu phẫu, 88, 88t postoperative care, 88, 88t thủ tục trước phẫu thuật, 83t adapalene, 85 adapalene, 85 độc tố botulinum loại A, 86 Các loại da theo phân loại Fitzpatrick, 84t nhiễm trùng herpes, 85 liệu pháp isotretinoin, 85–86 isotretinoin therapy, 85–86 tiền sử bệnh, 81 tư vấn cho bệnh nhân, 81, 83 bảo vệ da patient counseling, 81, 83 khỏi ánh nắng mặt trời, 85 sắc tố da, 85 quy pigmentation, 85 trình chăm sóc da trước điều trị, 85 lột da nông và trung bình, 86 superficial and medium-​depth peels, 86 các chế phẩm vitamin A bôi ngoài da, 85 tretinoin và tazarotene, 85 lột da hóa học bề mặt superficial chemical peels ưu điểm, 89 axit alpha hydroxy (AHA), 89 alpha hydroxy acids (AHAs), 89 Giải pháp Jessner (JS), 91–92, 91t những hạn chế và biến chứng, 89 limitations and complications, 89 axit salicylic (SA), 90 axit tricloroaxetic (TCA), 90, 91f trichloroacetic acid (TCA), 90, 91f các loại, 81–82, 82t bị thương, 81 wounding, 81 Tái tạo hóa học các vết sẹo trên da (CROSS), 95 Các chất làm xơ hóa hóa học, 158–159 Bệnh suy tĩnh mạch mãn tính (CVD) phẫu thuật cắt bỏ tĩnh mạch ngoại trú, 162–163 Phân loại lâm sàng-nguyên nhân-giải phẫu-sinh lý bệnh (CEAP), 150, 154t triệt mạch máu nội tĩnh mạch endovenous ablation lợi ích, 152 sự phá hủy không do nhiệt, 155–156 nonthermal ablation, 155–156 sự phá hủy nhiệt, 154–155, 156f, 157f thuật toán đánh giá, 149, 153f phương evaluation algorithm, 149, 153f thức hình ảnh, 149 van tĩnh mạch hoạt động không bình thường, malfunctioning venous valves, 144 144 tiền sử bệnh, 149 quản lý y tế, 151 medical management, 151 hội chứng sung huyết vùng chậu, 149, 153f khám sức khỏe, 149, 150f physical examination, 149, 150f các yếu tố rủi ro, 144–145 Liệu pháp xơ hóa tĩnh mạch. Xem các thay đổi trên da sau liệu pháp xơ hóa tĩnh mạch. skin changes viêm da, 149, 152f loét, 149, 151f ulceration, 149, 151f triệu chứng, 149 giãn tĩnh mạch, 145 varicose veins, 145 lưu lượng tĩnh mạch, 144 Rụng tóc do sẹo, 212–213 CIF ( Xem Hệ số cường độ lạnh) Cinnamates, 171 Phân loại lâm sàng-nguyên nhân-giải phẫu-sinh lý bệnh (CEAP), 150, 154t Thang đánh giá mỡ dưới cằm do bác sĩ lâm sàng báo cáo, 135f Clostridium botulinum,15 Clostridium histolyticum,197 Coleman peel, 94 Liệu pháp kích thích sản sinh collagen. Xem thêm về lăn kim. Mặt nạ lột da toàn thân Cook, 97 Hệ số cường độ lạnh (CIF), 128 TM CoolSculpting hệ thống, 128, 129f–130f Cơ gấp trán, 25 Mỹ phẩm dược liệu ứng dụng, 170 thị applications, 170 trường toàn cầu, 169 retinoid, 173–174 sản retinoids, 173–174 phẩm dành cho da nhạy cảm, 178–179 chất tẩy trắng da, 175, 176t, 177–178, 177f skin bleaching agents, 175, 176t, 177–178, 177f kem chống nắng, 170–173, 171t Đơn vị mỹ phẩm, 95 Đổ mồ hôi vùng sọ mặt, 33 CROSS Xem Tái tạo hóa học các vết sẹo trên da (CROSS) Kỹ thuật gạch chéo, 50 Dầu Croton, 94 Nếp nhăn khóe mắt, 26, 27f Cryolipolysis, 128, 187 Hệ số cường độ lạnh (CIF), 128 TM CoolSculpting hệ thống, 128, 129f–130f những hạn chế, 132 limitations, 132 chăm sóc và phục hồi sau thủ thuật, 129, 130–131, 131f rủi ro và lợi ích, 132 risks and benefits, 132 CSS ( Xem Thang đo khảo sát cellulite - CSS) CVD Xem Bệnh suy tĩnh mạch mãn tính (CVD)"
           }
         ]
       }
@@ -668,54 +3274,17 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "9",
-    "order": 9,
     "label": "Chương 9",
-    "shortLabel": "Ch.9",
     "title": "Mỹ phẩm Chức năng (Cosmeceuticals): Chống nắng, Retinoid & Chống Oxy hóa",
-    "meta": "Ch.9 · Xây dựng phác đồ chăm sóc da tại nhà hỗ trợ và duy trì kết quả thủ thuật",
     "sections": [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Kem Chống nắng Phổ rộng & Cơ chế Bảo vệ Quang học",
+        "title": "Mỹ phẩm Chức năng (Cosmeceuticals): Chống nắng, Retinoid & Chống Oxy hóa",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Lá chắn UVA, UVB và ánh sáng khả kiến"
-          },
-          {
             "type": "paragraph",
-            "text": "Kem chống nắng phổ rộng SPF ≥ 30 chứa bộ lọc vật lý (kẽm oxit, titan dioxit) hoặc hóa học là nền tảng không thể thiếu để ngăn ngừa lão hóa ánh nắng và bảo vệ làn da sau các thủ thuật laser, lột da hóa chất."
-          }
-        ]
-      },
-      {
-        "id": "u9_s2",
-        "code": "9.2",
-        "title": "Retinoid Tại chỗ & Hoạt chất Tăng sinh Collagen",
-        "blocks": [
-          {
-            "type": "subheading",
-            "text": "Tretinoin, Retinol và kiểm soát kích ứng"
-          },
-          {
-            "type": "paragraph",
-            "text": "Retinoid tại chỗ gắn thụ thể nhân RAR giúp điều hòa sừng hóa, tăng sinh collagen type I, mờ nếp nhăn mảnh và giảm rối loạn sắc tố; nên hướng dẫn bệnh nhân bôi lượng bằng hạt đậu vào buổi tối và tăng tần suất từ từ."
-          }
-        ]
-      },
-      {
-        "id": "u9_s3",
-        "code": "9.3",
-        "title": "Chất Chống Oxy hóa, Peptid & Làm sáng Da An toàn",
-        "blocks": [
-          {
-            "type": "subheading",
-            "text": "Vitamin C, Vitamin E, Axit Ferulic và Niacinamide"
-          },
-          {
-            "type": "paragraph",
-            "text": "Phối hợp L-ascorbic acid (10–20%) cùng alpha-tocopherol và axit ferulic vào buổi sáng giúp trung hòa gốc tự do xuyên qua hàng rào chống nắng và ức chế men tyrosinase làm đều màu da."
+            "text": "Keo cyanoacrylate, 155 D Dalteparin protamine, 209 Độc tố Daxibotulinum A, 37 DCA Xem Axit deoxycholic (DCA) Tẩy da chết hóa học sâu/lột da, 80–81 Các nốt sần xuất hiện muộn, 61 Tác dụng phụ của axit deoxycholic (DCA), 140 adverse effects, 140 vùng cổ trước và các mốc giải phẫu, 136f kết quả lâm sàng, 139 clinical results, 139 nội sinh, kỹ thuật tiêm 133 , 136, 137f injection technique, 136, 137f cơ chế hoạt động, 134f Lựa chọn bệnh nhân và tư vấn trước phẫu thuật, 133–134 chăm sóc và phục hồi sau thủ thuật, 137–138, 137f, 138f chuẩn bị và định vị, 135, 137f preparation and positioning, 135, 137f rủi ro và lợi ích, 140–141 tổng hợp, 133 synthetic, 133 Thang đo đánh giá mỡ dưới cằm do bác sĩ lâm sàng báo cáo đã được xác thực, 135f Tiêm tác dụng kéo dài, 50 Cơ ức chế góc oris (DAO), 29–30, 30f Da chùng, 223 Chất làm xơ cứng chất tẩy rửa, 158 DHT Xem Dihydrotestosterone (DHT) Dihydrotestosterone (DHT), 102 Cằm lúm đồng tiền, 31 Nâng cổ trực tiếp, 241, 243, 243f Rối loạn sắc tố, 75, 77f E Vết bầm tím, 59 Bệnh lý xơ cứng phù nề (Edematous fibroclerotic paniculopathy ) Xem Cellulite Bút điện, 200, 202t Cắt bỏ da hình elip, 226, 227f Endermologie®, 191–192 Cắt bỏ bằng laser nội mạch (EVLA), 163, 164f Liệu pháp laser nội mạch (EVLT), 154, 155, 156f Laser pha tạp Erbium:yttrium-nhôm-garnet (Er:YAG), 73 Laser Er:YAG Xem laser Erbium pha tạp:yttri-nhôm-garnet (Er:YAG) Ban đỏ, dai dẳng, 98–99 EVLA ( Xem thêm: Điều trị tĩnh mạch bằng laser nội mạch) EVLT Xem Liệu pháp laser nội mạch (EVLT) Điều trị mỡ thừa cryolipolysis, 128–132, 129f–131f cryolipolysis, 128–132, 129f–131f axit deoxycholic (DCA), 133–140, 134f–137f, 138t–139t, 140f hút mỡ liposuction Hút mỡ bằng laser (LAL), kỹ thuật gây tê cục bộ 127 Xem Hút mỡ gây tê cục bộ tần số vô tuyến, 132 radiofrequency, 132 điều trị bằng siêu âm, 132 Exilis®, 193 Sụp mí mắt, 37 F Nâng cơ mặt biến chứng, 237–238 các lớp mô mặt, 231, 232f tiêm facial tissue planes, 231, 232f mỡ, 238 tái tạo bề mặt da bằng laser, 238 laser skin resurfacing, 238 cấy ghép gò má/cằm, 238 tiền sử bệnh án, 231 medical history, 231 đánh giá bệnh nhân, 230–231 khám sức khỏe, 231 Nâng cơ mặt (Tiếp physical examination, 231 Facelift (Continued) theo) hệ thống cơ màng ngoài da (SMAS), 231, 232f kỹ thuật phẫu thuật surgical technique gây mê, 232 đánh dấu phía trước, anterior marking, 233 băng bó 233 , 237 sự chồng chéo/gấp nếp, 234, 236f imbrication/plication, 234, 236f treo sọ tối thiểu (MACS), 234, 236 vết rạch sau tai, 233 posttragal incision, 233 vết rạch trước và sau tai, 233 vết rạch trước tai, 233 pretragal incision, 233 thủ thuật, 233–234, 235f Nâng bằng dây rút, 234 khâu da, 236–237 skin closure, 236–237 Cấy ghép mỡ, 48 Tiêm mỡ, 238 Rụng tóc theo kiểu nữ (FPHL), 103–104 Finasteride rụng tóc do di truyền (AGA), 105 androgenetic alopecia (AGA), 105 hội chứng hậu finasteride, 105–106 Loại da Fitzpatrick, 84t Liệt mềm, 15 Liệu pháp xơ hóa bằng bọt, 159–160 Chiết xuất đơn vị nang (FUE), 112 FPHL Xem Rụng tóc theo kiểu nữ (FPHL) Phân tích quang nhiệt từng phần, 73 Hội chứng Frey, 33–34 Kem phủ, 90, 91 độ F Nếp nhăn giữa trán, 29–30, 30f G Galderma, 37 Glycerin, 159 Tẩy da chết bằng axit glycolic (GA), 89 U hạt, 61 Tĩnh mạch hiển lớn (GSV), 146, 147 Nụ cười tươi tắn, 29 tuổi Đổ mồ hôi do vị giác, 33–34 Chứng vú to ở nam giới, 106 Loạn dưỡng mỡ vùng kín (Gynoid lipodystrophy) Xem thêm cellulite H Chất làm đầy HA Xem Chất làm đầy axit hyaluronic (HA) Rụng tóc. Xem chứng rụng tóc do di truyền (Androgenetic alopecia - AGA). Cấy ghép tóc lựa chọn ứng viên candidate selection mật độ người hiến, 112 thu hoạch tế bào gốc hình elip, 112 elliptical donor harvesting, 112 rụng tóc theo kiểu nữ (FPHL), 113 phương pháp cấy ghép nang tóc (FUE), 112, 112f follicular unit extraction (FUE), 112, 112f rụng tóc theo kiểu nam giới (MPHL), 113 đơn vị nang tự nhiên, 112, 113f natural follicular units, 112, 113f Chăm sóc vết thương trước và sau phẫu thuật và các hoạt động, 113, 113t thu hoạch mô hiến tặng hình elip, 114 elliptical donor harvesting, 114 và huyết tương giàu tiểu cầu (PRP), 118 vị trí nhận và đặt mô ghép recipient sites and graft placement tạo thủ công, 115, 117f chăm sóc vết thương sau phẫu thuật, 117 postsurgical wound care, 117 những trở ngại thực tế, 115 kỹ thuật robot so với kỹ thuật thủ công, 117 kỹ thuật phẫu thuật cấy ghép nang tóc bằng robot (FUE), 114, 115f, 116 Thang đo Hamilton-Norwood, 103, 103f khối máu tụ Hematoma nâng cơ mặt, 237 nâng cổ, 242 neck lift, 242 phẫu thuật tạo hình mí mắt trên, 229, 230f HH Xem Tăng tiết mồ hôi (HH) Phương pháp Hinderer, 58 Chất làm đầy axit hyaluronic (HA), 46 Tẩy da chết bằng nước, 185 Hiệu ứng thủy phân, 121 Hydroquinone, 85 Tăng androgen, 104 Tăng tiết mồ hôi (HH) nách, 32, 34t axillary, 32, 34t đổ mồ hôi mông, 35 đổ mồ hôi vùng sọ mặt, 33 craniofacial sweating, 33 liệu pháp thiết bị, 77 đổ mồ hôi vị giác, 33–34 không ở nách, 32, 35f nonaxillary, 32, 35f khu trú nguyên phát, 32 thử nghiệm iốt tinh bột, 32, 33f, 34, 35 khu vực điều trị, 32, 34t treatment areas, 32, 34t Tăng sắc tố da, 99, 161 Giảm sắc tố da, 99 I Điều trị sẹo mụn dạng mũi nhọn, 95, 96f IncobotA, 19 Thiết bị ánh sáng xung cường độ cao (IPL), 68–69 Isoflavone, 177 Liệu pháp Isotretinoin, 85–86 J Giải pháp Jessner (JS), 91–92, 91t K Axit Kojic, 177 Laser KTP Xem Laser kali titanyl photphat (KTP) L Lagophthalmos, 229–230 LAL ( Laser-assisted lipesuction) Thiết bị laser và ánh sáng laser tái tạo bề mặt bằng phương pháp bào mòn, 73–74, 73f–75f tẩy lông, 72–73 thiết hair removal, 72–73 bị ánh sáng xung cường độ cao (IPL), 68–69 laser thẩm mỹ không xâm lấn, 74–75, 76f–77f nonablative aesthetic lasers, 74–75, 76f–77f laser điều trị tổn thương sắc tố, 70–71 thiết bị làm săn chắc da, 75–76 xóa hình xăm, 71–72, 71f tattoo removal, 71–72, 71f tia laser điều trị tổn thương mạch máu, 69–70 Hút mỡ bằng laser (LAL), 127 Nếp nhăn khóe mắt ngoài, 26, 27f Lentigines, 69 LetibotulinumtoxinA (Rất lớn), 38 Cơ nâng aponeuros, 225 Levator labii superioris alaeque nasi (LLSAN), 29 Lichen planopilaris, 212 Dung dịch Lidocaine, 121 giới hạn liều gây mê, pha anesthetic dosing limits, 123 loãng 123 , 121, 121t mức độ và độc tính, 121, 122t levels and toxicity, 121, 122t tính toán liều lượng tối đa, 121, 122t công thức, 121, recipe, 121, 122t 122t thể tích liều lượng mẫu, 121, 122t Các thiết bị điốt phát quang (LED), 106 Ren tuyến tính, 49 Hút mỡ hút mỡ bằng laser (LAL), 127 laser-​assisted liposuction (LAL), 127 kỹ thuật hút mỡ Tumescent Xem kỹ thuật hút mỡ Tumescent Sản phẩm silicone dạng lỏng tiêm, 42, 48 LLSAN Xem Levator labii superioris alaeque nasi (LLSAN) Chi dưới lớp áo ngoài, 145 bệnh adventitial layer, 145 suy tĩnh mạch mãn tính (CVD) Xem Bệnh suy tĩnh mạch mãn tính (CVD) loét tĩnh mạch mãn tính, 163–164, 163f, 164f chronic venous ulcers, 163–164, 163f, 164f hệ thống tĩnh mạch sâu, 145–146, 145f, 146f lớp nội mạc, 145 intimal layer, 145 lớp giữa, 145 hệ thống tĩnh mạch xuyên, 149 perforating venous system, 149 hệ thống tĩnh mạch nông tĩnh mạch hiển lớn (GSV), 147, 148f great saphenous vein (GSV), 147, 148f vị trí, 146 tĩnh mạch lưới, 146–147 reticular veins, 146–147 tĩnh mạch hiển ngắn (SSV), 147 dây thần kinh bắp chân, 147 sural nerve, 147 Phân loại theo thang Ludwig, rụng tóc theo kiểu nữ, 104, 104f Ống tiêm Luer-lock, 32 Lycopene, 177 M Nâng MACS Xem Nâng treo sọ tối thiểu (MACS) Cấy ghép gò má/cằm, 238 Rụng tóc theo kiểu nam giới (MPHL), 103 Các đường kẻ hình con rối, 29–30, 30f MASI ( Xem Chỉ số Mức độ Nghiêm trọng Vùng Nám da)"
           }
         ]
       }
@@ -723,82 +3292,21 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "10",
-    "order": 10,
     "label": "Chương 10",
-    "shortLabel": "Ch.10",
     "title": "Thủ thuật Khác: Mài da Vi điểm, Tách Cellulite, Lăn kim & PRP",
-    "meta": "Ch.10 · MDA tinh thể vs kim cương, tách dải xơ cellulite, lăn kim trị nám và điểm kết thúc chảy máu li ti",
     "sections": [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Mài da Vi điểm (Microdermabrasion) & Tách Sợi Cellulite",
+        "title": "Thủ thuật Khác: Mài da Vi điểm, Tách Cellulite, Lăn kim & PRP",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Tẩy sừng cơ học và giải phóng vách xơ mô mỡ dưới da"
+            "type": "paragraph",
+            "text": "Phì đại cơ hàm, 30 MDA Xem Microdermabrasion (MDA) Nám da lăn kim, 203, 203f microneedling, 203, 203f Laser xung nano giây Q-switch (QS), 69 Chỉ số mức độ nghiêm trọng vùng nám da (MASI), 203 Nếp nhăn tinh thần, 30–31 Hội chứng chuyển hóa, 104 Methylxanthine, 193 Cầm máu tỉ mỉ, 234 MFU-V Xem siêu âm vi tiêu điểm có hình ảnh hóa (MFU-V) Tẩy tế bào chết vi điểm (MDA) Sẹo mụn, 185 mối quan tâm về thẩm mỹ, 183 aesthetic concerns, 183 hệ thống vòng kín, 184, 184f biến chứng, 187–188 complications, 187–188 chống chỉ định, 188 các thiết bị tinh thể và không tinh thể, 184, 185t mài da bằng nước, 185 hydradermabrasion, 185 mài mòn cơ học, 183 sự phân bố lại melanosome, 184 melanosome redistribution, 184 các cơ sở khám chữa bệnh ngoại trú và phi lâm sàng, 186 hướng dẫn sau thủ postprocedure instructions, 186 thuật, 186 loại bỏ lớp sừng, 184 các bệnh ngoài da bề mặt, 185 superficial skin conditions, 185 phân phối qua da, 183 chi phí điều trị, 186 treatment cost, 186 Kỹ thuật độc tố thần kinh dạng giọt nhỏ, 35–36 Siêu âm vi tiêu điểm có hình ảnh (MFU-V), 196–197 lăn kim Microneedling rụng tóc, 204 mảng đầu kim tròn, 200, 201f điểm circular needle tip array, 200, 201f cuối lâm sàng chảy máu, 206f công dụng lâm sàng, 202 clinical uses, 202 hướng dẫn dự thảo, 200 bút điện, 200, 202t electric-​powered pens, 200, 202t con lăn kim cố định, 200 nhạc cụ, 200 instruments, 200 con lăn thủ công, 200, 202 tấn bệnh sử và khám sức khỏe, 204 nám da, 203, 203f melasma, 203, 203f kênh vi mô, 200, độ sâu kim 201f , 205 needle depth, 205 mài da bằng kim, 199–200 chảy máu li ti, 206f pinpoint bleeding, 206f trẻ hóa và nếp nhăn, 203 rủi ro và chống chỉ định, 207 risks and contraindications, 207 sẹo, 202 phân phối thuốc qua da, 204 transdermal drug delivery, 204 Mảnh vụn hoại tử biểu bì vi mô (MEND), 74 Milia, 99 Nâng đỡ sọ não bằng phương pháp xâm lấn tối thiểu (MACS), 234, 236 Các thủ thuật phẫu thuật thẩm mỹ xâm lấn tối thiểu Phẫu thuật tạo hình mí mắt. Xem Phẫu thuật tạo hình mí mắt."
           },
           {
             "type": "paragraph",
-            "text": "Mài da vi điểm sử dụng đầu kim cương hoặc tinh thể oxit nhôm kết hợp lực hút chân không để loại bỏ lớp sừng xỉn màu; trong khi điều trị cellulite (da sần vỏ cam) đòi hỏi dùng kim 18G tách đứt các vách xơ kéo lõm mô dưới da (subcision)."
-          },
-          {
-            "type": "image",
-            "file": "img_042.jpg",
-            "figureCode": "Hình 10.1",
-            "caption": "Sơ đồ nguyên lý hoạt động của thiết bị mài da vi điểm kết hợp đầu mài mòn và bơm chân không.",
-            "source": ""
-          },
-          {
-            "type": "image",
-            "file": "img_044.jpg",
-            "figureCode": "Hình 10.2",
-            "caption": "Cải thiện tình trạng lõm da cellulite sau thủ thuật tách giải phóng vách xơ mô dưới da.",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u10_s2",
-        "code": "10.2",
-        "title": "Lăn kim Y khoa (Microneedling) & Điểm Kết thúc Lâm sàng",
-        "blocks": [
-          {
-            "type": "subheading",
-            "text": "Tạo vi tổn thương kích thích collagen và điều trị nám – sẹo"
-          },
-          {
-            "type": "paragraph",
-            "text": "Lăn kim y khoa tạo hàng ngàn kênh vi tổn thương thẳng đứng kích thích giải phóng yếu tố tăng trưởng mà không phá hủy hoàn toàn thượng bì nên rất an toàn cho người da sẫm màu bị nám hoặc sẹo mụn; điểm kết thúc chuẩn là xuất hiện ban đỏ và chảy máu li ti đều (pinpoint bleeding)."
-          },
-          {
-            "type": "image",
-            "file": "img_045.jpg",
-            "figureCode": "Hình 10.3",
-            "caption": "Cải thiện sắc tố nám má sau một buổi điều trị lăn kim y khoa.",
-            "source": ""
-          },
-          {
-            "type": "image",
-            "file": "img_046.jpg",
-            "figureCode": "Hình 10.4",
-            "caption": "Hình ảnh điểm kết thúc lâm sàng chảy máu li ti (pinpoint bleeding) đạt chuẩn khi lăn kim vùng mặt dưới.",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u10_s3",
-        "code": "10.3",
-        "title": "Tần số Vô tuyến (RF) & Ứng dụng PRP Trẻ hóa Da",
-        "blocks": [
-          {
-            "type": "subheading",
-            "text": "Đơn cực, lưỡng cực, đa cực và tăng sinh collagen nhiệt"
-          },
-          {
-            "type": "paragraph",
-            "text": "Thiết bị tần số vô tuyến (RF đơn cực, lưỡng cực hoặc đa cực) tạo nhiệt sâu trong trung bì và vách xơ dưới da giúp co gọn sợi collagen tức thì và kích thích tái tạo da săn chắc, thường phối hợp cùng PRP để tăng tốc độ phục hồi."
+            "text": "Nâng cơ mặt Xem Nâng cơ mặt nâng cổ, 239–243, 241f–243f neck lift, 239–243, 241f–243f nâng cơ bằng chỉ, 244–245 Minoxidil, 204 Thiết bị MiraDry®, 77 Giải pháp Jessner đã được sửa đổi (JS), 91, 91t Monheit peel, 94 Liệu pháp thiết bị tần số vô tuyến (RF) đơn cực, 193 Tổn thương dây thần kinh vận động, phẫu thuật căng da mặt, 238 MPHL Xem Rụng tóc theo kiểu nam giới (MPHL) Cách tiếp cận đa chiều lấy bệnh nhân làm trung tâm, 46 Thiết bị tần số vô tuyến (RF) đa cực, 194–195, 195f N N-acetylglucosamine (NAG), 178 Nếp nhăn mũi, 27, 28f Nâng cổ giải phẫu, 239 anatomy, 239 biến chứng, 242–243 nâng cổ trực tiếp, 241, 243, 243f direct neck lift, 241, 243, 243f đánh giá bệnh nhân, 239 hút mỡ vùng dưới cằm, 239–240 submental liposuction, 239–240 phẫu thuật tạo hình cằm dưới/cơ platysma, 240–241, 241f, 242f Hoại tử, 62 Thang máy Nefertiti, 32 Laser Neodymium:yttrium-nhôm-garnet (Nd:YAG) tẩy lông, 72 tổn hair removal, 72 thương sắc tố, 69 xóa hình xăm, 71–72, 71f tattoo removal, 71–72, 71f Phong bế thần kinh, 32 Tổn thương dây thần kinh, phẫu thuật căng da mặt, 238 Khớp thần kinh cơ (NMJ), 16 Khám phá chất độc thần kinh, 15 Niacinamide, 177, 178 Thuốc mỡ nitroglycerin, 62 NivobotulinumtoxinA, 37–38 Xơ cứng mô mỡ dạng nốt Xem thêm Cellulite Laser thẩm mỹ không xâm lấn, 74–75, 76f–77f Tái tạo bề mặt phân đoạn không xâm lấn (NAFR), 74–75, 77f Huyết tương giàu tiểu cầu, không hoạt hóa, giàu bạch cầu (NA-L-PRP), 118 Huyết tương giàu tiểu cầu không hoạt hóa (NA-PRP), 109 Tăng tiết mồ hôi không ở vùng nách (HH), 32, 35f Rụng tóc không để lại sẹo, 211–212 Thuốc chống viêm không steroid (NSAID), 151, 228 Thang đo Nürnberger-Müller, 191 O Tổn thương mắt, lột da bằng hóa chất, 97–98 Oculinum, 15 OnabotulinumtoxinA (OnabotA) cải thiện làn da, 35 complexion enhancement, 35 khuếch tán, 19 Chỉ định của Cục Quản lý Thực phẩm và Dược phẩm (FDA), 19 tăng tiết mồ hôi hyperhidrosis nách, 32 đổ mồ hôi do vị giác, 34 gustatory sweating, 34 các tập tái tạo, 19 nhịp điệu rhytides nếp nhăn trên trán, 26 phức hợp vùng trán, 25, 25f glabellar complex, 25, 25f đường viền khóe mắt bên, 26, 27f các đường kẻ rối, 29, 30f marionette lines, 29, 30f nếp nhăn mũi, 27, 28f nếp nhăn quanh miệng, 28, 29f cơ perioral rhytides, 28, 29f platysma, 31 Các khoang mỡ quanh hốc mắt, 225, 226f Các chất gây xơ cứng thẩm thấu, 158 P Papillae adiposae, 190 Tăng sinh mô mỡ nghịch lý (PAH), 131 PBMT Xem liệu pháp quang sinh học (PBMT) PDL Xem Laser nhuộm xung (PDL) Hội chứng sung huyết vùng chậu, 149 Pentoxifylline, 151, 163 Kích thích sản sinh collagen qua da (PCI) Xem thêm về lăn kim Perfluorodecalin, 71 Sự hình thành mạch máu quanh nang lông, 108 Nếp nhăn quanh miệng, 28, 29f Phenol, 94 Phosphatidylcholine, 197 Liệu pháp quang sinh học (PBMT), 104 Triệt lông bằng ánh sáng, 72 Quang nhiệt phân, 68 Laser xung picosecond (PS) tổn thương sắc tố, 70 xóa pigmented lesion, 70 hình xăm, 71–72, 71f Thay đổi sắc tố da, lột da hóa học, 99 Laser điều trị tổn thương sắc tố, 69–70, 69f Kỹ thuật kẹp, 226 Thử nghiệm véo, 191 Chiết xuất thực vật, 177 Huyết tương giàu tiểu cầu (PRP) sẹo mụn, 214 thẩm mỹ, 213–214 aesthetics, 213–214 quản lý chứng rụng tóc rụng tóc do sẹo, 212–213 cicatricial alopecia, 212–213 rụng tóc không để lại sẹo, 211–212 rụng tóc do di truyền (AGA) androgenetic alopecia (AGA) huyết tương giàu tiểu cầu hoạt hóa tự thân (AA-PRP), 109 kích hoạt canxi gluconat, 111 calcium gluconate activation, 111 chống chỉ định, 110t tiêm dưới da và dưới da, 111 dermal and subdermal injections, 111 liều lượng, hiệu quả, độ tinh khiết và kích hoạt (DEPA), 110 yếu tố tăng trưởng, 108, 109t growth factors, 108, 109t huyết tương giàu tiểu cầu giàu bạch cầu (L-PRP), 109, 110f sự kết hợp minoxidil, 111 minoxidil combination, 111 như liệu pháp đơn trị, 110–111 huyết tương giàu tiểu cầu không hoạt hóa (NA-PRP), 109 sự hình thành mạch máu quanh nang lông, perifollicular angiogenesis, 108 108 kỹ thuật xử lý, 108, 109f huyết tương giàu tiểu cầu tinh khiết (P-PRP), 109, 110f với các liệu pháp thẩm mỹ, 213 with cosmetic therapies, 213 cơ chế, 208 sự chuẩn bị preparation sản phẩm máu, 210 chống chỉ định, 211 contraindications, 211 phương pháp quay kép, 208–209, 209f hoạt hóa tiểu cầu, 209 rủi ro, platelet activation, 209 210 phương pháp spin đơn, 208, 209f, 210f single-​spin method, 208, 209f, 210f tái thể tích, 213 Các dải cơ platysma, 31–32 Phẫu thuật tạo hình cơ platysmaplasty, 240–241, 241f PMMA Xem Poly-methymethacrylate (PMMA) Hội chứng buồng trứng đa nang, 104 Axit poly-l-lactic (PLLA), 46–47 Polymethymethacrylate (PMMA), 48 Viêm mô mỡ do kem que, 128 Sụp mí mắt sau phẫu thuật tạo hình mí mắt, 224 Hội chứng hậu finasteride, 105–106 Laser kali titan photphat (KTP), 69 PrabotA, 19 Prilocaine, 123 Thiết bị tần số vô tuyến (RF) Profound®, 194 PRP ( Huyết tương giàu tiểu cầu) Ngứa, lột da hóa học, 98 Laser PS Xem laser picosecond (PS) Psoralens, 178 Laser nhuộm xung (PDL), 69 Kỹ thuật thắt dây ví, 234 Q Laser xung nano giây Q-switch (QS) tổn thương sắc tố, 69 pigmented lesion, 69 xóa hình xăm, 71–72 Quercetin, 177 R Phương pháp đốt sóng cao tần (RFA), 155 Thiết bị tần số vô tuyến (RF), 75–76 Lặp lại thử nghiệm dán miếng dán gây kích ứng, 178 Tĩnh mạch lưới, 149, 150f Retinaldehyde, 174 Retinoid, 193 tự nhiên, 174 natural, 174 chiết xuất thực vật, 177 retinaldehyde, 174 retinaldehyde, 174 axit retinoic, 173 retinol, 173, 174 retinol, 173, 174 este retinyl, 174 làm sáng da, 175"
           }
         ]
       }
@@ -806,82 +3314,17 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "11",
-    "order": 11,
     "label": "Chương 11",
-    "shortLabel": "Ch.11",
     "title": "Phẫu thuật Thẩm mỹ Xâm lấn Tối thiểu: Mí mắt, Căng da & Cổ",
-    "meta": "Ch.11 · Giải phẫu mí mắt, đánh dấu cắt da mí trên, căng da mặt và tạo hình cơ platysma kiểu corset",
     "sections": [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "Giải phẫu & Phẫu thuật Tạo hình Mí mắt (Blepharoplasty)",
+        "title": "Phẫu thuật Thẩm mỹ Xâm lấn Tối thiểu: Mí mắt, Căng da & Cổ",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Bảo tồn chức năng đóng mi và cân đối nếp mí"
-          },
-          {
             "type": "paragraph",
-            "text": "Tạo hình mí mắt trên đòi hỏi nắm vững cấu trúc lớp từ da, cơ vòng mi, vách ngăn hốc mắt đến cân cơ nâng mi; đường rạch dưới thường đặt trùng nếp mí tự nhiên và đo lượng da thừa bằng nghiệm pháp kẹp (pinch test) để tránh hở mi sau mổ."
-          },
-          {
-            "type": "image",
-            "file": "img_048.jpg",
-            "figureCode": "Hình 11.1",
-            "caption": "Mặt cắt đứng dọc mô tả cấu trúc phân lớp giải phẫu vùng mí mắt.",
-            "source": ""
-          },
-          {
-            "type": "image",
-            "file": "img_049.jpg",
-            "figureCode": "Hình 11.2",
-            "caption": "Kỹ thuật đánh dấu đường rạch hình elip tiêu chuẩn trong phẫu thuật tạo hình mí mắt trên.",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u11_s2",
-        "code": "11.2",
-        "title": "Biến chứng Phẫu thuật Căng da mặt & Cách Phòng tránh",
-        "blocks": [
-          {
-            "type": "subheading",
-            "text": "Kiểm soát tụ máu và tránh biến dạng dái tai 'tai tiên'"
-          },
-          {
-            "type": "paragraph",
-            "text": "Tụ máu sau căng da mặt là biến chứng cấp cứu cần dẫn lưu sớm để tránh hoại tử vạt da; đồng thời cần khâu neo SMAS vững chắc tránh lực kéo căng lên da gây kéo trễ dái tai (pixie ear deformity)."
-          },
-          {
-            "type": "image",
-            "file": "img_053.jpg",
-            "figureCode": "Hình 11.3",
-            "caption": "Biến chứng tụ máu cấp sau căng da mặt (A) và biến dạng dái tai kéo trễ kiểu 'tai tiên' (B).",
-            "source": ""
-          }
-        ]
-      },
-      {
-        "id": "u11_s3",
-        "code": "11.3",
-        "title": "Tạo hình Cơ Bám da Cổ (Platysmaplasty) Kiểu Corset",
-        "blocks": [
-          {
-            "type": "subheading",
-            "text": "Khâu khép dải cơ platysma tái lập góc cổ–cằm"
-          },
-          {
-            "type": "paragraph",
-            "text": "Đối với tình trạng dải cơ cổ platysma tách rộng và da cổ chùng nhiều, kỹ thuật khâu khép cơ platysma theo đường giữa kiểu corset kết hợp loại bỏ phần cơ thừa giúp tái lập đường nét góc cổ–cằm sắc nét và bền vững."
-          },
-          {
-            "type": "image",
-            "file": "img_054.jpg",
-            "figureCode": "Hình 11.4",
-            "caption": "Kỹ thuật tạo hình cơ platysma kiểu corset dọc ở đường giữa vùng cổ.",
-            "source": ""
+            "text": "skin-​lightning, 175 Este retinyl, 174 Hyaluronidase sau nhãn cầu, 62 Nhịp điệu nâng cung mày, 27 brow lift, 27 Cằm lúm đồng tiền, 31 cơ mặt, 23, 24f nếp nhăn trán, 26 forehead lines, 26 nếp nhăn giữa lông mày, 29–30, 30f cơ phức hợp vùng trán, 23, 25, 25f nụ cười tươi tắn, 29 đường viền khóe mắt bên, 26, 27f lateral canthal lines, 26, 27f phì đại cơ cắn, nếp nhăn cằm 30 , lăn kim 30– mental crease, 30–31 31 , 203 nhóm cơ, 23, 24t muscle groups, 23, 24t nếp nhăn mũi, 27 đầu mũi bị sụp xuống, 27–28 nasal tip droop, 27–28 các nếp nhăn quanh miệng, 28, 29f các dải cơ platysma, 31–32 platysmal bands, 31–32 RimabotulinumtoxinB (Myobloc®), 16, 19 Kỹ thuật phẫu thuật cấy ghép nang tóc bằng robot (FUE), 114, 115f Rutoside, 151 S SA Xem Axit salicylic (SA) Salicylat, 170–171 Axit salicylic (SA), 90 Khớp nối tĩnh mạch hiển-đùi (SFJ), 146 Ngộ độc xúc xích, 15 Sẹo lột da hóa học, 99 chemical peels, 99 lăn kim, 202 Xét nghiệm Schirmer, 224 Liệu pháp xơ hóa tư thế cơ thể, kích thước mạch máu tĩnh mạch, 158, 159f các chất làm xơ hóa hóa học, 158–159 chemical sclerosing agents, 158–159 biến chứng, 162 vớ nén, 161 compression stockings, 161 chống chỉ định, 160 hoại tử da, 162 cutaneous necrosis, 162 chất tẩy rửa gây xơ cứng, 158, 159 liệu pháp xơ cứng trực tiếp bằng thị giác, 160–161 phương pháp triệt đốt hóa chất nội tĩnh mạch, 160, 161f tăng sắc tố, 161 hyperpigmentation, 161 nồng độ chất gây xơ hóa tối thiểu, 158 chăm sóc da ở cấp độ da, 156 skin-​level care, 156 quy trình hình ảnh hóa có hướng dẫn siêu âm, 156–157 , 159 visualization procedure, 159 Kỹ thuật Seldinger, 155 Sản phẩm dành cho da nhạy cảm, 178–179 © Septisol , 94 SFJ Xem khớp nối tĩnh mạch hiển-đùi (SFJ) Tĩnh mạch hiển ngắn (SSV), 147 Chất làm trắng da alpha-tocopherol, 175 alpha-​tocopherol, 175 arbutin, 175 axit ascorbic, 175 ascorbic acid, 175 axit kojic, 177 N-acetylglucosamine (NAG), 178 niacinamide, 177 niacinamide, 177 retinoid, 175 tác dụng làm sáng da, 176t skin-​lightning actions, 176t Cảnh báo về ung thư da/lão hóa da, 172 Hoại tử vạt da, phẫu thuật căng da mặt, 238 Các thiết bị làm săn chắc da, 75–76 Nâng SMAS Xem Nâng hệ thống cơ màng ngoài (SMAS) Đường kẻ dành cho người hút thuốc, 28, 29f Tăng thể tích mô mềm tiêm thuận chiều, 49 anterograde injection, 49 tính chất sinh lý, 42 kỹ thuật gạch chéo, 50 cross-hatching technique, 50 tiêm tác dụng kéo dài, 50 mô đun đàn hồi, 42 elastic modulus, 42 ngoài mặt, 57–58, 57f mạch máu mặt, 50, 51f face vasculature, 50, 51f sự chi phối thần kinh mặt, 51, 52f chất làm đầy fillers các sự kiện bất lợi, 61–63 sự bất đối xứng, 60 asymmetry, 60 canxi hydroxylapatit (CaHA), 47–48 dung tích, 60 displacement, 60 cấy ghép mỡ/chất làm đầy tự thân, 48 Chỉ định của FDA, 43t–45t axit hyaluronic (HA), 46 hyaluronic acid (HA), 46 nhiễm trùng, 60 nốt sần, 60–61 nodules, 60–61 chất làm đầy vĩnh viễn, 48–49 axit poly-l-lactic (PLLA), 46–47 di chứng tạm thời, 59 transient sequelae, 59 Hiệu ứng Tyndall, 61 tắc nghẽn mạch máu, 63 vascular occlusion, 63 triệu chứng thị giác, 62 nếp nhăn trán, 51, 52f forehead rhytids, 51, 52f lịch sử, 41–42 ren tuyến tính, 49 linear threading, 49 mặt dưới, 54, 56f, 57f nam giới, 58 males, 58 vùng giữa mặt, 53–54, 54f–56f nếp gấp mũi má và lông mày, 51, 53f tiêm ngược dòng, 49 retrograde injection, 49 lưu biến học, 42 chọc kim liên tiếp, 49–50 chất làm đầy mô mềm, 41 soft tissue fillers, 41 lông mày trên mặt, 51 brow, 51 điểm giữa trán, 50 bó mạch thần kinh trên ổ mắt, 50 dây thần kinh trên ròng rọc, 50 supratrochlear nerve, 50 đường hợp nhất thời gian, 52 độ nhớt đàn hồi, 42 viscoelasticity, 42 độ nhớt, 42 Các thụ thể protein gắn yếu tố nhạy cảm với N-ethylmaleimide hòa tan (SNARE), 16 SPF Xem chỉ số chống nắng (SPF) Spironolactone, 108 SSVs Xem tĩnh mạch hiển ngắn (SSVs) Thử nghiệm iốt tinh bột, 32, 33f, 34, 35 Liệu pháp cắt bỏ mô dưới da, cellulite, 198–199, 198f Tích tụ mỡ dưới cằm, 133 Hút mỡ vùng dưới cằm, 239–240 Phẫu thuật tạo hình cằm dưới, 240–241, 242f Chỉ số chống nắng (SPF): 172 Kem chống nắng các thành phần hoạt tính, active ingredients, 170 170 thời gian sử dụng, 173 lợi ích, 172 benefits, 172 sản phẩm thương mại hóa, 173 bộ lọc vô cơ, 171–172 kem dưỡng da, 173 lotions, 173 không tuân thủ, 172 bộ lọc hữu cơ, 170–171 organic filters, 170–171 bảo vệ khỏi ánh nắng mặt trời, 170 ánh nắng mặt sunlight, 170 trời, chỉ số chống nắng (SPF) 170 , 172 Bức xạ tia cực tím, 170 Lột da bằng hóa chất bề mặt, 81 Giải phẫu nâng hệ thống cơ màng ngoài da (SMAS), 231, 232f , xếp chồng/gấp nếp, anatomy, 231, 232f 234, 236f kỹ thuật thắt nút túi, 234 purse-​string technique, 234 khâu da, 236 Dây thần kinh bắp chân, 147 Protein liên kết với synaptosomal 25-kDa (SNAP25), 16 T Xóa hình xăm, 71–72, 71f Tazarotene, 85, 173, 174 TCA Xem Axit tricloroaxetic (TCA) Quy tắc thìa cà phê, 173 Giãn mao mạch, 149, 150f, 160–161 Thermage®, 193 Sự phá hủy bằng nhiệt, 154–155 Nâng cơ bằng chỉ lợi ích, 244 benefits, 244 biến chứng, 245 kết quả, 245 outcomes, 245 đánh giá bệnh nhân, thủ tục 244 , 244–245 procedure, 244–245 mặt phẳng dưới da, 244 Timolol, 62 Hệ thống cắt bỏ mô có định hướng ổn định mô (TS-GS), 198–199 Titan dioxit, 172 Ống tiêm Toomey, 125, 125f Sẹo do chấn thương, huyết tương giàu tiểu cầu (PRP), 214 Tretinoin, 85, 173, 174 Axit tricloroaxetic (TCA), 90, 91f Sẹo mụn dạng mũi nhọn, 95, 96f Sửa chữa khe hở dái tai không hoàn chỉnh, 96, 96f dày sừng tiết bã ở điểm vàng, 97 macular seborrheic keratoses, 97 điều trị lão hóa do ánh nắng mặt trời, 97 TruSculpt®, 193 Hệ thống TS-GS Xem Hệ thống cắt bỏ mô có định hướng ổn định (TS-GS) Hút mỡ bằng phương pháp gây tê cục bộ ống thông và tay cầm, 125, 125f cannulas and handles, 125, 125f epinephrine, 121 dịch kẽ, 120 interstitial fluid, 120 lidocaine, 121, 121t, 122t, 123 lựa chọn bệnh nhân, 123 patient selection, 123 chăm sóc và phục hồi sau thủ thuật, 127 Tư vấn trước phẫu thuật, 123 prilocaine, 123 prilocaine, 123 phương pháp thủ tục, 126–127, 126f thiết bị phẫu thuật, 123–125, 124f–125f surgical equipment, 123–125, 124f–125f sự sưng tấy, 120–121 Hiệu ứng Tyndall, 53, 61 U Liệu pháp UltraShape®, 196–197 Năng lượng siêu âm, 76 Chiếc ủng Unna, 163 V Valacyclovir, 85, 188 Giãn tĩnh mạch, 149, 150f Laser điều trị tổn thương mạch máu khiếu nại, 69 complaints, 69 laser neodymium:yttrium-nhôm-garnet (Nd:YAG), 69 laser kali titan photphat (KTP), 69 laser nhuộm potassium titanyl phosphate (KTP) laser, 69 xung (PDL), 69, 69f Tắc nghẽn mạch máu, 63 Thiết bị tần số vô tuyến (RF) VelaShape®, 194 Thiết bị tần số vô tuyến (RF) VelaSmooth®, 194 Hệ thống đóng kín VenaSeal, 155 Loét tĩnh mạch mạn tính, 163–164, 163f, 164f Thiết bị tần số vô tuyến (RF) Venus Legacy®, 194, 195f Chế phẩm vitamin A, 85 Vitamin C, 175 Vitamin E, 175 W Phương pháp Wilkinson, 58 Thang đánh giá mức độ nghiêm trọng của nếp nhăn, 203 Y Laser Yttrium-scandium-gallium-garnet (YSGG), 74 Z Oxit kẽm, 172"
           }
         ]
       }

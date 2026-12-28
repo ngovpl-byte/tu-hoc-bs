@@ -71,7 +71,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chống chỉ định tuyệt đối: bệnh lý ác tính tiến triển, nhiễm trùng cấp tính tại chỗ hoặc toàn thân chưa kiểm soát, và bệnh nhân rối loạn hình thể (BDD).",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Lão hóa 5 Lớp Khuôn mặt & An toàn Lâm sàng",
     "speakerNotes": "Lão hóa khuôn mặt diễn tiến đồng thời trên cả 5 lớp giải phẫu: da, mô mỡ, cơ, dây chằng/gân và xương. Sàng lọc toàn diện trước thủ thuật giúp giảm thiểu biến chứng."
   },
@@ -87,7 +87,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn phân biệt rõ chế phẩm tế bào sống được cấp phép và các sản phẩm vô bào/exosome khi tư vấn pháp lý cho bệnh nhân.",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_015.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Cơ sở Khoa học của Tế bào gốc Nhau thai",
     "speakerNotes": "Nhau thai và màng ối là nguồn cung cấp dồi dào tế bào gốc trung mô (MSC) trẻ hóa, giàu yếu tố tăng trưởng và cytokine chống viêm mà không xâm lấn người hiến."
   },
@@ -173,7 +173,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ưu điểm cốt lõi của ADSC tự thân là không gây phản ứng thải ghép và tương thích sinh học hoàn toàn với mô nhận.",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_029.jpg",
     "imageCaption": "Cấu trúc Mô mỡ & Sinh học ADSC",
     "speakerNotes": "Mô mỡ bình thường gồm tế bào mỡ (adipocytes) và thành phần mạch máu mô đệm (SVF) nằm trong chất nền ngoại bào, chứa mật độ tế bào gốc trung mô cao gấp nhiều lần tủy xương."
   },
@@ -189,7 +189,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tế bào mỡ trưởng thành chiếm phần lớn thể tích nhưng chỉ chiếm < 40% tổng số lượng tế bào của mô mỡ; phần còn lại là kho báu tiền thân trung mô và tế bào miễn dịch.",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_030.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Kỹ thuật Thu hoạch, Xử lý & Phòng tránh Biến chứng",
     "speakerNotes": "Kỹ thuật hút mỡ nhẹ nhàng với áp lực âm thấp và cannula đầu tù giúp bảo toàn tối đa sức sống tế bào trước khi ly tâm hoặc xử lý."
   },
@@ -243,7 +243,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "SVF hoạt động mạnh nhờ hiệu ứng cận tiết (paracrine): tiết VEGF, TGF-β, FGF thúc đẩy tân tạo mạch máu tại vùng ghép.",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_043.jpg",
     "imageCaption": "Chỉ định Lâm sàng & Kiểm soát Nguy cơ",
     "speakerNotes": "SVF phát huy hiệu quả cao trong trẻ hóa da lão hóa nặng, cải thiện sẹo xơ, viêm nang lông mạn tính và ghép mỡ tăng tỷ lệ sống."
   },
@@ -259,7 +259,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không lạm dụng yếu tố tăng trưởng nồng độ cao trên vùng da có tổn thương tiền ung thư hoặc nghi ngờ ác tính.",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_050.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Cơ sở Khoa học & Ba Chỉ định Chính",
     "speakerNotes": "Các yếu tố tăng trưởng tái tổ hợp (EGF, FGF, PDGF, VEGF) được tổng hợp chính xác nhằm truyền tín hiệu đặc hiệu đến thụ thể tế bào đích."
   },
@@ -274,7 +274,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Yếu tố tăng trưởng tái tổ hợp phát huy tối đa khi kết hợp đánh giá toàn diện tiền sử bệnh, lối sống, dinh dưỡng và trạng thái tâm lý bệnh nhân.",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_051.jpg",
     "imageCaption": "HÌNH 17 Sáu tuần sau điều trị.",
     "speakerNotes": "Chỉnh sửa gen mở ra hướng điều trị tận gốc các rối loạn biểu hiện gen liên quan lão hóa và bệnh lý da di truyền, nhưng cần khung đạo đức chặt chẽ."
   },
@@ -290,7 +290,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn đánh dấu đường treo và vector nâng cơ khi bệnh nhân ở tư thế đứng thẳng, mặt hướng về trước và ở cả trạng thái thư giãn lẫn biểu cảm.",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_083.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Chiến lược Phối hợp 5 Lớp Khuôn mặt",
     "speakerNotes": "Các ca lâm sàng phức tạp đòi hỏi phối hợp nhiều công cụ trên cả 5 lớp giải phẫu thay vì chỉ kéo căng bề mặt da."
   },
@@ -305,7 +305,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phẫu thuật nâng cơ kết hợp tiêm sâu SVF và PRP giúp vừa bù thể tích bị mất vừa giảm nguy cơ sẹo xơ cứng collagen tuýp III.",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_084.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Quản lý Hậu phẫu & Diễn tiến Lành thương",
     "speakerNotes": "Phản ứng đỏ và viêm nhẹ sau tiêm chất làm đầy sinh học hoặc đặt chỉ là sinh lý bình thường; hiệu quả thể tích rõ dần sau 6 tuần đến 3–6 tháng."
   },
@@ -364,7 +364,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "PRF đóng vai trò vừa là nguồn yếu tố tăng trưởng vừa là khung sinh học tạm thời nâng đỡ mô mềm.",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_116.jpg",
     "imageCaption": "HÌNH X4 Trước khi điều trị.",
     "speakerNotes": "Chất lượng PRP/PRF phụ thuộc trực tiếp vào quy trình lấy máu vô khuẩn, thông số ly tâm chuẩn xác và thể trạng bệnh nhân."
   },
@@ -380,7 +380,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nguyên tắc đạo đức nghề nghiệp: chọn phương pháp phối hợp dựa trên nhu cầu thực sự của người bệnh, không chạy theo công nghệ đơn thuần.",
-    "imageFile": "img_030.jpg",
+    "imageFile": "img_150.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Hiệp đồng giữa Tổn thương Có kiểm soát & Tái tạo Tế bào",
     "speakerNotes": "Các thủ thuật truyền thống (lột da hóa học, laser, sóng cao tần, phẫu thuật cắt bỏ) tạo tổn thương có kiểm soát; khi phối hợp PRP/SVF, quá trình lành thương được định hướng tái tạo thay vì xơ sẹo."
   },
@@ -395,7 +395,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kết hợp các hoạt chất peel ở nồng độ thấp theo nhiều lớp giúp giảm tác dụng phụ và đạt hiệu quả cao hơn so với dùng đơn độc một hoạt chất nồng độ cao.",
-    "imageFile": "img_031.jpg",
+    "imageFile": "img_151.jpg",
     "imageCaption": "Phối hợp Botulinum Toxin Type A & Chất làm đầy",
     "speakerNotes": "Vùng quanh mắt và nửa trên khuôn mặt cần phối hợp thư giãn cơ động bằng Botulinum Toxin Type A và bù thể tích bằng chất làm đầy/tái tạo sinh học."
   },
@@ -411,7 +411,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bệnh nhân hiện đại không chỉ muốn trông trẻ hơn mà còn muốn cảm thấy khỏe mạnh và trẻ trung từ bên trong — đó là sứ mệnh hội tụ của y học tái tạo và y học dự phòng.",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_183.jpg",
     "imageCaption": "HÌNH MM2 Sau ngày 1.",
     "speakerNotes": "Hồ sơ ca bệnh kéo dài từ bệnh nhân trẻ (mụn trứng cá, sẹo) đến bệnh nhân 60–70 tuổi (lão hóa đa tầng, mất đường nét hàm, quầng thâm hốc mắt) chứng minh tính linh hoạt của tiếp cận đa mô thức."
   },
@@ -426,7 +426,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Điều trị một con người toàn diện chứ không chỉ xử lý một nếp nhăn hay khuyết điểm đơn lẻ.",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_184.jpg",
     "imageCaption": "Tầm nhìn Tương lai: Hội tụ Sinh học & Thẩm mỹ",
     "speakerNotes": "Tương lai của thẩm mỹ là sự kết hợp giữa trí thông minh tế bào, kỹ thuật mô 3D, hồ sơ gen học cá nhân hóa và can thiệp lối sống toàn diện."
   }

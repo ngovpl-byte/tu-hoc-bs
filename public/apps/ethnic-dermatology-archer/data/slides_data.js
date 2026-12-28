@@ -51,7 +51,7 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Sự khác biệt sắc tố da chủ yếu do kích thước, cách đóng gói và phân bố melanosome trong tế bào sừng.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Lichen phẳng da đen: tăng và giảm sắc tố sau viêm",
     "speakerNotes": "Giải thích cơ sở sinh học của bảo vệ tia UV tự nhiên và xu hướng rối loạn sắc tố."
   },
@@ -68,7 +68,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tránh 'khám da liễu qua cửa sổ' một vùng nhỏ; luôn khám toàn bộ da dưới ánh sáng ban ngày tốt.",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Đèn Wood phát hiện huỳnh quang xanh lục nấm da đầu",
     "speakerNotes": "Nhấn mạnh vai trò đèn Wood trong phân biệt độ sâu sắc tố và nhiễm nấm/vi khuẩn."
   },
@@ -110,7 +110,7 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Cần hỏi thêm tiền sử giác hơi hoặc nhuộm henna móng để tránh nhầm với tăng sắc tố bệnh lý.",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_003.jpg",
     "imageCaption": "Vảy phấn hồng trên da sẫm màu: nhận diện qua phân bố",
     "speakerNotes": "Nhận biết biến thể bình thường giúp bác sĩ tự tin tư vấn trấn an bệnh nhân."
   },
@@ -127,7 +127,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Vảy nến mụn mủ khu trú lòng bàn tay–bàn chân có mụn mủ vô trùng giàu bạch cầu trung tính.",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_031.jpg",
     "imageCaption": "Vảy nến mặt và loạn dưỡng móng do vảy nến",
     "speakerNotes": "Chú ý phân biệt vảy nến mặt với viêm da tiết bã vùng rãnh mũi má."
   },
@@ -144,7 +144,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Viêm nang lông lan tỏa và tái phát là thể bệnh ngứa quanh nang lông gần như đặc hiệu ở da đen.",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_032.jpg",
     "imageCaption": "Giảm sắc tố quanh miệng/mặt: bạch biến vs viêm da tiết bã",
     "speakerNotes": "So sánh chẩn đoán phân biệt các dát giảm sắc tố vùng mặt ở da sẫm màu."
   },
@@ -161,7 +161,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ngưng cạo sát râu (dùng tông đơ chừa chân râu nhẹ) là biện pháp căn bản trị giả viêm nang lông.",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_066.jpg",
     "imageCaption": "Viêm da quanh miệng & mụn dạng cụm trên da sẫm màu",
     "speakerNotes": "Nhấn mạnh điều trị mụn sớm ở da sẫm màu để phòng tăng sắc tố và sẹo lồi."
   },
@@ -178,7 +178,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dấu hiệu 'tua tóc' (fringe sign — còn một hàng tóc mảnh ở rìa trán trước vùng hói) gợi ý rụng tóc do kéo.",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_067.jpg",
     "imageCaption": "Rụng tóc từng mảng: mảng hói tròn nhẵn không sẹo",
     "speakerNotes": "Tư vấn thay đổi kiểu tóc sớm là chìa khóa bảo tồn nang tóc ở bệnh nhân gốc Phi."
   },
@@ -195,7 +195,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Melanin rơi xuống hạ bì trên do tổn thương lớp đáy giải thích tình trạng tăng sắc tố dai dẳng trong LP.",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_127.jpg",
     "imageCaption": "Loạn dưỡng móng nặng với rãnh dọc trong bệnh lichen phẳng",
     "speakerNotes": "Luôn kiểm tra niêm mạc miệng, móng và da đầu khi chẩn đoán lichen phẳng."
   },
@@ -238,7 +238,7 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Ngưng ngay thuốc nghi ngờ và chăm sóc hỗ trợ bỏng là ưu tiên số một trong TEN.",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_183.jpg",
     "imageCaption": "Ly thượng bì bọng nước loạn dưỡng gây mất móng",
     "speakerNotes": "Nhấn mạnh phân biệt bọng nước mềm dễ vỡ (pemphigus) với bọng nước căng (pemphigoid)."
   },
@@ -255,7 +255,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tránh phẫu thuật cắt bỏ sẹo lồi đơn thuần vì tỷ lệ tái phát tạo sẹo lớn hơn rất cao nếu không phối hợp tiêm/xạ.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_249.jpg",
     "imageCaption": "Sẹo lồi sau phẫu thuật và sẹo lồi tự phát trên da sẫm màu",
     "speakerNotes": "Tư vấn tránh xỏ khuyên hoặc thủ thuật thẩm mỹ không cần thiết ở người có cơ địa sẹo lồi."
   },
@@ -272,7 +272,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bất kỳ mảng giảm sắc tố dai dẳng không đáp ứng kháng nấm/steroid nhẹ ở da sẫm màu cần sinh thiết loại trừ MF.",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_250.jpg",
     "imageCaption": "Hội chứng Sézary: đỏ da toàn thân kèm tăng sắc tố lan tỏa",
     "speakerNotes": "Sinh thiết đa vị trí kết hợp hóa mô miễn dịch giúp chẩn đoán xác định MF."
   },
@@ -289,7 +289,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Loét nhiệt đới khởi phát tại vị trí chấn thương nhỏ ở chi dưới người sống tại vùng nhiệt đới.",
-    "imageFile": "img_030.jpg",
+    "imageFile": "img_292.jpg",
     "imageCaption": "Loét nhiệt đới xuất hiện tại vị trí chấn thương chi dưới",
     "speakerNotes": "Luôn đánh giá mạch ngoại vi và chỉ số ABI trước khi băng ép loét chân."
   },
@@ -306,7 +306,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Amyloidosis da khu trú nguyên phát rất phổ biến ở bệnh nhân châu Á, Trung Đông và Mỹ Latinh.",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_340.jpg",
     "imageCaption": "Lichen amyloidosus: sẩn tăng sắc tố ngứa ở cẳng chân",
     "speakerNotes": "Phân biệt rõ amyloidosis da khu trú (lành tính) với amyloidosis hệ thống liên quan đa u tủy."
   },
@@ -323,7 +323,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cần tầm soát sarcoidosis phổi, mắt (viêm màng bồ đào) và tim khi chẩn đoán sarcoidosis da.",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_341.jpg",
     "imageCaption": "Sarcoidosis thể dát giảm sắc tố trên lưng bệnh nhân da sẫm màu",
     "speakerNotes": "Sinh thiết da cho thấy u hạt không bã đậu trần điển hình của sarcoidosis."
   },
@@ -340,7 +340,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dưới đèn Wood, dát bạch biến mất sắc tố biểu bì phát sáng trắng rực với bờ cực kỳ sắc nét.",
-    "imageFile": "img_039.jpg",
+    "imageFile": "img_381.jpg",
     "imageCaption": "Nám má trên nền da sẫm màu và nốt ruồi Becker",
     "speakerNotes": "Luôn khai thác tiền sử dùng kem làm trắng da trôi nổi ở bệnh nhân tăng sắc tố vùng má."
   },
@@ -357,7 +357,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khám kỹ lòng bàn tay, lòng bàn chân và bản móng là bước bắt buộc trong tầm soát ung thư da ở người da sẫm màu.",
-    "imageFile": "img_042.jpg",
+    "imageFile": "img_382.jpg",
     "imageCaption": "U hắc tố ác tính dạng nốt và thể không sắc tố",
     "speakerNotes": "U hắc tố không sắc tố càng dễ bị chẩn đoán nhầm thành loét hoặc u hạt sinh mủ."
   },
@@ -374,7 +374,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sinh thiết sớm bất kỳ vết loét mạn tính nào sùi lên, chảy máu hoặc không lành dù đã chăm sóc chuẩn.",
-    "imageFile": "img_044.jpg",
+    "imageFile": "img_454.jpg",
     "imageCaption": "Ung thư biểu mô tế bào vảy (SCC) và bệnh Bowen",
     "speakerNotes": "DPN có cấu trúc mô học tương tự dày sừng tiết bã, chỉ xử trí thẩm mỹ nhẹ nhàng tránh sẹo."
   },
@@ -391,7 +391,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kiểm tra cảm giác nông (nóng–lạnh, sờ nhẹ) tại các dát giảm sắc tố là thao tác lâm sàng vô giá.",
-    "imageFile": "img_047.jpg",
+    "imageFile": "img_455.jpg",
     "imageCaption": "Bệnh phong thể u với nhiều nốt thâm nhiễm trên da sẫm màu",
     "speakerNotes": "Điều trị đa hóa trị liệu (MDT) sớm giúp ngăn ngừa tàn tật thần kinh vĩnh viễn."
   },
@@ -408,7 +408,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Viêm nang lông do Pityrosporum tạo sẩn mụn mủ ngứa vùng ngực–lưng, đáp ứng với kháng nấm hơn là kháng sinh.",
-    "imageFile": "img_048.jpg",
+    "imageFile": "img_456.jpg",
     "imageCaption": "Kerion: phản ứng viêm cấp tính sâu trong nấm da đầu",
     "speakerNotes": "Rạch tháo mủ nhầm trên kerion sẽ gây sẹo rụng tóc vĩnh viễn và làm nặng thêm tình trạng viêm."
   },
@@ -426,7 +426,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kỹ năng thị giác trong da liễu chỉ hoàn thiện khi bác sĩ thành thạo nhận diện bệnh trên mọi tuýp da I–VI.",
-    "imageFile": "img_049.jpg",
+    "imageFile": "img_457.jpg",
     "imageCaption": "Lang ben và viêm nang lông do Pityrosporum trên thân mình",
     "speakerNotes": "Khép lại chương trình 10 chuyên đề Da liễu Theo Chủng tộc."
   }

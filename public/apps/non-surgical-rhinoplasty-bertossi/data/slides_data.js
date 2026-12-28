@@ -71,7 +71,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Xác định điểm dưới mũi (subnasale) và hai đáy mũi (Rnb–Lnb) trên lưới giúp lập kế hoạch nâng nền mũi cân đối hai bên.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_003.jpg",
     "imageCaption": "Lưới tọa độ và ranh giới giải phẫu chuẩn hóa vùng mũi",
     "speakerNotes": "Sử dụng lưới tọa độ là thói quen lâm sàng giúp giảm sai số bất đối xứng."
   },
@@ -87,7 +87,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bơm áp lực cao vào nhánh động mạch mũi lưng hoặc động mạch góc có thể đẩy cột filler trào ngược vào động mạch trung tâm võng mạc gây mù lòa.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_004.jpg",
     "imageCaption": "Mạng lưới động mạch mũi lưng, động mạch góc và động mạch mũi bên",
     "speakerNotes": "Nhấn mạnh mặt phẳng tiêm sâu sát xương ở đường giữa để tránh lớp mạch nông."
   },
@@ -103,7 +103,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ảnh selfie điện thoại góc rộng làm mũi trông to hơn 30% so với thực tế; luôn dùng ảnh y khoa chuẩn để tư vấn trung thực cho bệnh nhân.",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_029.jpg",
     "imageCaption": "Các lỗi thường gặp về ánh sáng, góc đầu và tiêu cự trong nhiếp ảnh mũi",
     "speakerNotes": "Chụp ảnh chuẩn vừa phục vụ chuyên môn vừa là bằng chứng pháp lý quan trọng."
   },
@@ -158,7 +158,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Với bệnh nhân không nhớ rõ loại filler đã tiêm ở cơ sở khác, siêu âm trước thủ thuật là bước kiểm tra an toàn vô giá.",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_054.jpg",
     "imageCaption": "Hình ảnh siêu âm mô mềm xác định lớp lắng đọng chất làm đầy vùng mũi",
     "speakerNotes": "UGD đang trở thành tiêu chuẩn hỗ trợ chẩn đoán và xử trí biến chứng."
   },
@@ -174,7 +174,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi tổn thương da vùng mũi nghi ngờ ác tính hoặc loét kéo dài phải được sinh thiết loại trừ trước khi cân nhắc can thiệp thẩm mỹ.",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_055.jpg",
     "imageCaption": "Nhiễm Herpes simplex hoạt động vùng mũi – cần hoãn tiêm và điều trị kháng virus",
     "speakerNotes": "Đảm bảo nền da khỏe mạnh trước tiêm giúp tránh nhiễm trùng và bỏ sót ung thư da."
   },
@@ -190,7 +190,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trên mũi đã mổ cũ, độ giãn nở khoang mô rất kém: chỉ tiêm lượng cực nhỏ từng bước và theo dõi sát tưới máu da đầu mũi.",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_076.jpg",
     "imageCaption": "Đường sẹo trụ mũi sau phẫu thuật hở làm biến đổi mặt phẳng giải phẫu và mạch máu",
     "speakerNotes": "Hiểu giới hạn của filler so với phẫu thuật giúp chỉ định đúng đắn."
   },
@@ -245,7 +245,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không tiêm trực tiếp lên đỉnh gù xương mà luôn làm đầy hai khoảng trũng phía trên và phía dưới gù để tạo đường thẳng.",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_106.jpg",
     "imageCaption": "Vị trí kim tiêm sâu sát xương điều chỉnh gù sống mũi",
     "speakerNotes": "Minh họa nguyên lý quang học làm thẳng sống mũi bằng bù thể tích."
   },
@@ -261,7 +261,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn cố định trụ mũi giữa hai ngón tay khi tiêm để cảm nhận chính xác độ sâu và tránh lệch sang mạch máu cánh mũi.",
-    "imageFile": "img_038.jpg",
+    "imageFile": "img_107.jpg",
     "imageCaption": "Kỹ thuật tiêm gai mũi trước và vùng đáy cánh mũi",
     "speakerNotes": "Gia cố nền móng (Sn và hố lê) giúp nâng đầu mũi bền vững hơn."
   },
@@ -277,7 +277,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đôi khi chỉ cần thêm 1–2 mL filler vào cằm và hố lê đã giúp tổng thể chiếc mũi trông thanh thoát hơn mà không cần tiêm nhiều lên sống mũi.",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_140.jpg",
     "imageCaption": "Đánh giá tỷ lệ hài hòa giữa mũi, môi và cằm trên góc nhìn nghiêng",
     "speakerNotes": "Nhìn toàn diện khuôn mặt thay vì chỉ tập trung vào một đơn vị giải phẫu."
   },
@@ -293,7 +293,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đánh giá độ đàn hồi da trước tiêm: da quá chùng nhão mất đàn hồi nặng cần phẫu thuật cắt da thay vì cố gắng bơm đầy.",
-    "imageFile": "img_049.jpg",
+    "imageFile": "img_161.jpg",
     "imageCaption": "Hiệu quả nâng đỡ và làm gọn đường nét mô mềm mũi không phẫu thuật",
     "speakerNotes": "Kỹ thuật này đặc biệt hữu ích ở bệnh nhân trung niên có đầu mũi sa trễ nhẹ."
   },
@@ -348,7 +348,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hyaluronidase khuếch tán qua thành mạch nên tiêm xung quanh vùng thiếu máu vẫn giải thể hiệu quả cục tắc HA nội mạch.",
-    "imageFile": "img_044.jpg",
+    "imageFile": "img_177.jpg",
     "imageCaption": "Biến chứng nốt viêm liên quan màng sinh học (biofilm) cần điều trị phối hợp kháng sinh và giải thể gel",
     "speakerNotes": "Tốc độ xử trí trong những giờ đầu quyết định khả năng phục hồi hoàn toàn không để lại sẹo."
   },
@@ -364,7 +364,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không tiêm dặm quá sớm khi gel cũ còn tồn lưu nhiều để tránh tích tụ làm bè rộng sống mũi theo thời gian.",
-    "imageFile": "img_046.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Theo dõi kết quả nâng mũi không phẫu thuật từ trước tiêm đến 4 năm 6 tháng sau",
     "speakerNotes": "Chứng minh độ bền lâm sàng thực tế của nâng mũi HA khi đặt đúng lớp."
   },
@@ -380,7 +380,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tiêm chậm với thể tích tối thiểu đạt hiệu quả thẩm mỹ (thường < 1 mL toàn mũi) là chìa khóa cho kết quả tự nhiên và an toàn.",
-    "imageFile": "img_051.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Sơ đồ kỹ thuật 4 điểm vùng mũi phối hợp hai loại chất làm đầy HA khác mật độ",
     "speakerNotes": "Tổng kết kỹ thuật thực hành tinh gọn từ các ca lâm sàng chuyên gia."
   },
@@ -396,7 +396,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phối hợp BoNT trước hoặc cùng lúc với filler giúp giảm lực co cơ đẩy xê dịch khối gel ở đầu mũi và trụ mũi.",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Các mốc vùng đầu mũi, cánh mũi và trụ mũi trong phối hợp tiêm BoNT – HA",
     "speakerNotes": "BoNT là trợ thủ đắc lực cho kết quả nâng mũi động học tự nhiên."
   },
@@ -412,7 +412,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hạn chế tiêm thuốc tê thấm có adrenaline trực tiếp vào đầu mũi vì làm co mạch gây trắng da, dễ che lấp dấu hiệu tắc mạch sớm.",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_005.jpg",
     "imageCaption": "Đường đi của dây thần kinh trên ròng rọc và trên ổ mắt tại vùng gốc mũi – trán",
     "speakerNotes": "Nhắc lại quy tắc không dùng thuốc tê co mạch che lấp dấu hiệu thiếu máu."
   },
@@ -428,7 +428,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Giữ góc mũi–môi vuông vức (90–95°) ở nam giới và mềm mại hơn (95–105°) ở nữ giới.",
-    "imageFile": "img_048.jpg",
+    "imageFile": "img_108.jpg",
     "imageCaption": "Ca lâm sàng nam giới nâng mũi không phẫu thuật với 1,5 mL HA giữ nét thẳng nam tính",
     "speakerNotes": "Tôn trọng chuẩn thẩm mỹ giới tính và nhân trắc học từng bệnh nhân."
   },
@@ -444,7 +444,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "An toàn không phải là may mắn: đó là kết quả của giải phẫu chính xác, áp lực bơm thấp, thể tích tiết chế và khả năng xử trí cấp cứu tức thì.",
-    "imageFile": "img_054.jpg",
+    "imageFile": "img_003.jpg",
     "imageCaption": "Kỹ thuật nâng đầu mũi tinh tế kết hợp kiểm soát an toàn mạch máu vùng sống mũi",
     "speakerNotes": "Tóm tắt 6 bước thực hành an toàn cho bác sĩ lâm sàng."
   }

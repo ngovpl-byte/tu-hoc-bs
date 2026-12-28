@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_023.jpg",
     "originalFigureCode": "Hình tr.48",
     "pageRef": "tr.48",
     "clinicalStem": "Quan sát ảnh mô học (a) và kính hiển vi phân cực (b) của vi cầu PCL (polycaprolactone, thước đo 50 µm) trong mô.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "3",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_049.jpg",
     "originalFigureCode": "Hình tr.55",
     "pageRef": "tr.55",
     "clinicalStem": "Sơ đồ giải phẫu vùng mặt cho thấy mạng lưới phân nhánh của dây thần kinh sọ số VII đi qua tuyến mang tai và chi phối các cơ biểu cảm.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_050.jpg",
     "originalFigureCode": "Hình tr.77",
     "pageRef": "tr.77",
     "clinicalStem": "Quan sát sơ đồ giải phẫu các khoang mỡ nông vùng mặt và hệ thống dây chằng giữ (ORL, STS, ITS).",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_074.jpg",
     "originalFigureCode": "Hình tr.86",
     "pageRef": "tr.86",
     "clinicalStem": "Hình ảnh đánh giá thẩm mỹ khuôn mặt ở góc nhìn nghiêng xiên (oblique view) trước khi lập bản đồ tiêm chất làm đầy.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_075.jpg",
     "originalFigureCode": "Hình tr.91",
     "pageRef": "tr.91",
     "clinicalStem": "Bệnh nhân chuẩn bị nâng cằm bằng filler nhạy cảm đau được thực hiện thủ thuật phong bế thần kinh cảm giác vùng cằm.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "4",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_076.jpg",
     "originalFigureCode": "Hình tr.100",
     "pageRef": "tr.100",
     "clinicalStem": "Quan sát ảnh MRI mặt phẳng trục (axial) vùng giữa mặt với mũi tên đỏ chỉ độ sâu cannula gần tĩnh mạch góc.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "5",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_101.jpg",
     "originalFigureCode": "Hình tr.116",
     "pageRef": "tr.116",
     "clinicalStem": "Quan sát đĩa Petri so sánh hỗn hợp gel HA trước và sau khi khuấy trộn 5 phút.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "6",
-    "imageFile": "img_026.jpg",
+    "imageFile": "img_140.jpg",
     "originalFigureCode": "Hình tr.133",
     "pageRef": "tr.133",
     "clinicalStem": "Hình ảnh giải phẫu vùng dưới hốc mắt minh họa tương quan giữa kim tiêm, cơ vòng mi và hệ thống tĩnh mạch mi dưới.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "7",
-    "imageFile": "img_031.jpg",
+    "imageFile": "img_171.jpg",
     "originalFigureCode": "Hình tr.158",
     "pageRef": "tr.158",
     "clinicalStem": "Chuỗi hình ảnh hướng dẫn nâng mũi bằng ống thông (cannula) từ điểm vào ở vùng đầu mũi đi dọc theo sống mũi.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "8",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_198.jpg",
     "originalFigureCode": "Hình tr.176",
     "pageRef": "tr.176",
     "clinicalStem": "Sơ đồ giải phẫu vùng quanh miệng mô tả kỹ thuật tiêm rải tạo khung nâng đỡ cho nếp nhăn khóe miệng và cơ hạ góc miệng.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "10",
-    "imageFile": "img_038.jpg",
+    "imageFile": "img_236.jpg",
     "originalFigureCode": "Hình tr.204",
     "pageRef": "tr.204",
     "clinicalStem": "Quan sát thử nghiệm hòa tan cục filler HA bằng hyaluronidase liều cao (750 đơn vị).",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "10",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_237.jpg",
     "originalFigureCode": "Hình tr.210",
     "pageRef": "tr.210",
     "clinicalStem": "Quan sát mô hình 3D mạch máu và khoang mỡ nông toàn mặt (ô đỏ khoanh vùng giữa mặt – dưới ổ mắt).",

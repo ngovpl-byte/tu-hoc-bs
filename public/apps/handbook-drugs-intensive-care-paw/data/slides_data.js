@@ -71,7 +71,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phân biệt chính xác 'made up to 50 ml' (tổng thể tích cuối đúng 50 ml) với 'dilute with 50 ml' (tổng thể tích có thể > 50 ml); không lưu thuốc đã pha quá 24 giờ.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Time (hours) | Drugs: An A-Z Guide 7",
     "speakerNotes": "Suy đa tạng, tăng thể tích phân bố do phù/truyền dịch và thay đổi gắn kết protein huyết tương làm biến thiên mạnh nồng độ thuốc và chất chuyển hóa có hoạt tính."
   },
@@ -163,7 +163,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong phản vệ nặng theo hướng dẫn Resuscitation Council UK 2021, lấy mẫu tryptase huyết tương tại 3 mốc: sớm nhất có thể (< 1 giờ), tại 3 giờ và tại 24 giờ (mẫu chứng).",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Định lượng nồng độ thuốc trong máu sau liều đầu tiên để xác định khoảng cách liều tiếp theo | Các biểu đồ liều lượng thay thế khác cũng được sử dụng.",
     "speakerNotes": "Tăng kali máu nặng đe dọa ngừng tim do rung thất đòi hỏi bảo vệ màng tế bào cơ tim tức thì bằng canxi IV trước khi chuyển kali vào nội bào và thải trừ kali."
   },
@@ -250,7 +250,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hiệu quả của vancomycin phụ thuộc thời gian nồng độ vượt trên MIC (T > MIC) chứ không phải đỉnh cao; truyền liên tục giúp đạt mục tiêu ổn định và dễ theo dõi hơn.",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Amphotericin B Liposome (AmBisome) & Cảnh báo Fluoroquinolone",
     "speakerNotes": "Dạng bào chế liposome giúp giảm độc tính thận của amphotericin; nhóm fluoroquinolone có các hạn chế mới về an toàn cần cân nhắc kỹ."
   },
@@ -266,7 +266,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở bệnh nhân suy thận, tránh dùng Acetazolamide nếu có thể vì nguy cơ toan chuyển hóa nặng (nếu bắt buộc, giảm liều 250 mg mỗi 6–24 giờ tùy CC).",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_003.jpg",
     "imageCaption": "Short Notes 339",
     "speakerNotes": "Mức độ suy thận được đánh giá qua độ thanh thải creatinine (CC/GFR); khi bệnh nhân chạy CVVH, tốc độ siêu lọc quyết định mức độ đào thải thuốc."
   },
@@ -282,7 +282,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chống đông vùng bằng Citrate trong lọc máu liên tục (CVVH) hoạt động nhờ chelat hóa canxi ở vòng tuần hoàn ngoài cơ thể và hoàn trả canxi clorua/gluconat trước khi máu về bệnh nhân.",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_004.jpg",
     "imageCaption": "Short Notes | 341",
     "speakerNotes": "Citrate thay thế dần heparin trong CVVH vì chỉ chống đông tại màng lọc ngoài cơ thể mà không làm tăng nguy cơ chảy máu toàn thân."
   },
@@ -341,7 +341,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong ngộ độc paracetamol, phác đồ Acetylcysteine 21 giờ gồm 3 pha liên tiếp: 150 mg/kg (60 phút) → 50 mg/kg (4 giờ) → 100 mg/kg (16 giờ) pha trong Glucose 5%.",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_010.jpg",
     "imageCaption": "Các yếu tố nguy cơ bổ sung: Thời gian khởi phát < 12 giờ có nguy cơ rất thấp khi điều chỉnh nhanh, ít nguy cơ hội chứng hủy myelin thẩm thấu (ODS).",
     "speakerNotes": "Tranexamic acid cầm máu hiệu quả nhưng phải truyền chậm; Acetazolamide giúp điều chỉnh kiềm chuyển hóa do lợi tiểu quai hoặc hỗ trợ giảm sung huyết suy tim."
   },

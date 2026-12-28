@@ -1,12 +1,21 @@
 [
   {
-    "file": "img_002.jpg",
+    "file": "img_001.jpg",
     "width": 516,
     "height": 341,
     "chapter": "1",
     "figureCode": "Hình tr.12",
-    "caption": "Hình 1.1. Hình ảnh siêu âm vùng thượng vị bên phải (trục dọc) của bệnh nhân cho thấy gan có kích thước và độ phản âm bình thường. Trên siêu ",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình minh họa trang 12 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_002.jpg",
+    "width": 516,
+    "height": 348,
+    "chapter": "1",
+    "figureCode": "Hình tr.13",
+    "caption": "Hình minh họa trang 13 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_003.jpg",
@@ -14,340 +23,529 @@
     "height": 345,
     "chapter": "1",
     "figureCode": "Hình tr.13",
-    "caption": "Chẩn đoán Viêm túi mật cấp tính kèm theo viêm tụy cấp tính. | Thảo luận về | Hình 1.2. Hình ảnh siêu âm vùng bụng trên bên phải của bệnh nhâ",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình 1.3. Siêu âm ống mật chủ của bệnh nhân cho thấy đường kính 5,4 mm, phù hợp với chẩn đoán viêm túi mật cấp tính. Đường kính ống mật chủ bình thường tăng khoảng 1 mm mỗi thập kỷ, do đó bệnh nhân 43 tuổi của chúng ta lẽ ra phải có ống mật chủ đường kính khoả",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_004.jpg",
     "width": 515,
-    "height": 358,
+    "height": 318,
     "chapter": "1",
     "figureCode": "Hình tr.31",
-    "caption": "Hình 1.4. Siêu âm bàng quang của bệnh nhân cho thấy bàng quang giãn nở đáng kể, không có khối u nào đáng kể. | Hình 1.5. Siêu âm thận hai bê",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình 1.5. Siêu âm thận hai bên xác nhận tình trạng giãn đài bể thận.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_005.jpg",
+    "width": 515,
+    "height": 358,
+    "chapter": "1",
+    "figureCode": "Hình tr.31",
+    "caption": "Hình minh họa trang 31 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_006.jpg",
     "width": 359,
     "height": 358,
     "chapter": "1",
     "figureCode": "Hình tr.35",
-    "caption": "Hình 1.6. Hình ảnh cắt ngang vùng bụng và khung chậu của bệnh nhân sau khi tiêm thuốc cản quang đường uống và đường tĩnh mạch cho thấy ruột ",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình minh họa trang 35 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
-    "file": "img_006.jpg",
+    "file": "img_007.jpg",
+    "width": 359,
+    "height": 358,
+    "chapter": "1",
+    "figureCode": "Hình tr.47",
+    "caption": "Hình minh họa trang 47 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_008.jpg",
     "width": 355,
     "height": 373,
     "chapter": "2",
     "figureCode": "Hình tr.60",
-    "caption": "Hình minh họa trang 60 — Triệu chứng chính: Sốt (Fever)",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình 2.1. Ảnh chụp X-quang ngực này cho thấy một dị vật cản quang trong thực quản, có thể là một đồng xu.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
-    "file": "img_007.jpg",
+    "file": "img_009.jpg",
+    "width": 358,
+    "height": 401,
+    "chapter": "2",
+    "figureCode": "Hình tr.72",
+    "caption": "Hình minh họa trang 72 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_010.jpg",
     "width": 358,
     "height": 389,
     "chapter": "2",
     "figureCode": "Hình tr.78",
-    "caption": "Hình 2.3. Hình ảnh CT ngực này cho thấy các nốt ở thùy trên hai bên, nghi ngờ là viêm phổi không điển hình.",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình minh họa trang 78 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
-    "file": "img_008.jpg",
+    "file": "img_011.jpg",
     "width": 358,
     "height": 407,
-    "chapter": "3",
+    "chapter": "2",
     "figureCode": "Hình tr.98",
-    "caption": "Hình 3.2. Tràn khí màng phổi bên phải, gần như toàn bộ phổi phải. Có sự dịch chuyển nhẹ của trung thất sang bên trái, cho thấy tình trạng nà",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình minh họa trang 98 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
-    "file": "img_009.jpg",
+    "file": "img_012.jpg",
     "width": 515,
     "height": 399,
     "chapter": "3",
     "figureCode": "Hình tr.102",
-    "caption": "Hình minh họa trang 102 — Triệu chứng chính: Đau ngực (Chest Pain)",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình minh họa trang 102 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
-    "file": "img_010.jpg",
+    "file": "img_013.jpg",
+    "width": 515,
+    "height": 314,
+    "chapter": "3",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình minh họa trang 105 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_014.jpg",
     "width": 516,
     "height": 447,
     "chapter": "3",
     "figureCode": "Hình tr.109",
-    "caption": "Hình 3.5. X-quang ngực cho thấy thâm nhiễm thùy dưới bên phải. Vẫn có thể nhìn thấy bờ tim phải và cơ hoành, cho thấy sự đông đặc nằm ở thùy",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình minh họa trang 109 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
-    "file": "img_011.jpg",
+    "file": "img_015.jpg",
+    "width": 359,
+    "height": 343,
+    "chapter": "3",
+    "figureCode": "Hình tr.116",
+    "caption": "Hình minh họa trang 116 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_016.jpg",
     "width": 763,
     "height": 424,
     "chapter": "3",
     "figureCode": "Hình tr.132",
-    "caption": "Hình minh họa trang 132 — Triệu chứng chính: Đau ngực (Chest Pain)",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình 4.1. Điện tâm đồ này cho thấy nhịp tim nhanh xoang với máy tạo nhịp thất.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
-    "file": "img_012.jpg",
+    "file": "img_017.jpg",
     "width": 359,
     "height": 391,
     "chapter": "3",
     "figureCode": "Hình tr.133",
-    "caption": "Hình 4.2. Ảnh chụp X-quang ngực cho thấy phổi trong sạch. Bệnh nhân có hình ảnh tim to (giống chai nước). tim) trên phim chụp PA, và hình ản",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_013.jpg",
-    "width": 359,
-    "height": 302,
-    "chapter": "4",
-    "figureCode": "Hình tr.141",
-    "caption": "Hình 4.4. Hình ảnh CT này cho thấy khối u lớn trong phúc mạc bên trái. khối máu tụ, có lẽ bắt nguồn từ mảnh vỡ lách. Có một khối u quanh gan",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_014.jpg",
-    "width": 515,
-    "height": 539,
-    "chapter": "4",
-    "figureCode": "Hình tr.148",
-    "caption": "Hình 4.6. Ảnh chụp X-quang vùng cổ cho thấy hẹp đường thở dưới thanh quản đối xứng, còn được gọi là dấu hiệu hình tháp.",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_015.jpg",
-    "width": 763,
-    "height": 404,
-    "chapter": "4",
-    "figureCode": "Hình tr.160",
-    "caption": "Hình minh họa trang 160 — Triệu chứng chính: Khó thở (Shortness of Breath)",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_016.jpg",
-    "width": 359,
-    "height": 359,
-    "chapter": "4",
-    "figureCode": "Hình tr.161",
-    "caption": "Hình 4.9. Hình ảnh CT ngực này cho thấy bằng chứng về khuyết tật lấp đầy lòng mạch ở cả hai động mạch phổi.",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_017.jpg",
-    "width": 515,
-    "height": 393,
-    "chapter": "4",
-    "figureCode": "Hình tr.166",
-    "caption": "Hình 4.11. Ảnh chụp X-quang ngực này . cho thấy dấu hiệu của bệnh tim to. và phù phổi. Trong trường hợp này hình ảnh, bệnh nhân đã được Đặt ",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình minh họa trang 133 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_018.jpg",
-    "width": 365,
-    "height": 299,
-    "chapter": "4",
-    "figureCode": "Hình tr.174",
-    "caption": "Hình 5.1. Ảnh chụp X-quang vùng chậu này cho thấy nhiều tổn thương vùng chậu. gãy xương, bao gồm cả cánh chậu trái và bên trái ổ khớp háng. ",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 358,
+    "height": 382,
+    "chapter": "3",
+    "figureCode": "Hình tr.136",
+    "caption": "Hình minh họa trang 136 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_019.jpg",
-    "width": 515,
-    "height": 369,
-    "chapter": "4",
-    "figureCode": "Hình tr.175",
-    "caption": "Hình 5.2. Hình ảnh siêu âm này cho thấy dịch (màu đen, hoặc không phản âm) xung quanh thận phải, trong túi Morison. Với tiền sử bệnh như vậy",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 359,
+    "height": 302,
+    "chapter": "3",
+    "figureCode": "Hình tr.141",
+    "caption": "Hình minh họa trang 141 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_020.jpg",
-    "width": 359,
-    "height": 462,
-    "chapter": "5",
-    "figureCode": "Hình tr.179",
-    "caption": "Hình minh họa trang 179 — Triệu chứng chính: Chấn thương (Trauma)",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 516,
+    "height": 405,
+    "chapter": "3",
+    "figureCode": "Hình tr.145",
+    "caption": "Hình minh họa trang 145 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_021.jpg",
-    "width": 358,
-    "height": 513,
-    "chapter": "5",
-    "figureCode": "Hình tr.198",
-    "caption": "Hình minh họa trang 198 — Triệu chứng chính: Chấn thương (Trauma)",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 515,
+    "height": 539,
+    "chapter": "3",
+    "figureCode": "Hình tr.148",
+    "caption": "Hình minh họa trang 148 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_022.jpg",
-    "width": 359,
-    "height": 358,
-    "chapter": "5",
-    "figureCode": "Hình tr.205",
-    "caption": "Hình minh họa trang 205 — Triệu chứng chính: Chấn thương (Trauma)",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 515,
+    "height": 422,
+    "chapter": "4",
+    "figureCode": "Hình tr.152",
+    "caption": "Hình minh họa trang 152 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_023.jpg",
     "width": 359,
-    "height": 294,
-    "chapter": "5",
-    "figureCode": "Hình tr.205",
-    "caption": "Hình 5.8. Hình ảnh CT cột sống cổ của bệnh nhân cho thấy sự tổn thương thân đốt sống C5.",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "height": 359,
+    "chapter": "4",
+    "figureCode": "Hình tr.161",
+    "caption": "Hình minh họa trang 161 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_024.jpg",
-    "width": 358,
-    "height": 413,
-    "chapter": "5",
-    "figureCode": "Hình tr.206",
-    "caption": "Hình 5.10. Phim chụp X-quang khớp gối của bệnh nhân cho thấy một vết gãy hở nghiêm trọng ở phần gần xương chày và xương mác, với độ lệch hơn",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 515,
+    "height": 393,
+    "chapter": "4",
+    "figureCode": "Hình tr.166",
+    "caption": "Hình minh họa trang 166 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_025.jpg",
-    "width": 515,
-    "height": 536,
-    "chapter": "6",
-    "figureCode": "Hình tr.231",
-    "caption": "Hình 6.2. Ảnh chụp CT này cho thấy một dị vật kim loại ở phần sau nhãn cầu bên phải của bệnh nhân.",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 359,
+    "height": 434,
+    "chapter": "4",
+    "figureCode": "Hình tr.169",
+    "caption": "Hình minh họa trang 169 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_026.jpg",
-    "width": 515,
-    "height": 323,
-    "chapter": "6",
-    "figureCode": "Hình tr.252",
-    "caption": "Hình 7.1. Siêu âm tinh hoàn của bệnh nhân cho thấy hai tinh hoàn có kích thước đối xứng và độ phản âm đồng nhất. Có hiện tượng tràn dịch màn",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 365,
+    "height": 299,
+    "chapter": "4",
+    "figureCode": "Hình tr.174",
+    "caption": "Hình minh họa trang 174 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_027.jpg",
-    "width": 505,
-    "height": 346,
-    "chapter": "6",
-    "figureCode": "Hình tr.256",
-    "caption": "Hình 7.2. Tình trạng của bệnh nhân Siêu âm cho thấy khối u phần phụ bên trái phức tạp, với kết quả xét nghiệm thai kỳ dương tính và không có",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 515,
+    "height": 369,
+    "chapter": "4",
+    "figureCode": "Hình tr.175",
+    "caption": "Hình 5.3. Hình ảnh siêu âm này cho thấy dịch giữa thận trái và lá lách, phù hợp với tình trạng chảy máu trong ổ bụng.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_028.jpg",
-    "width": 359,
-    "height": 289,
-    "chapter": "7",
-    "figureCode": "Hình tr.261",
-    "caption": "Hình 7.4. Hình ảnh CT không tiêm thuốc cản quang vùng bụng và khung chậu của bệnh nhân cho thấy một viên sỏi gây tắc nghẽn nhẹ ở cực dưới củ",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 515,
+    "height": 369,
+    "chapter": "4",
+    "figureCode": "Hình tr.175",
+    "caption": "Hình minh họa trang 175 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_029.jpg",
-    "width": 516,
-    "height": 401,
-    "chapter": "7",
-    "figureCode": "Hình tr.269",
-    "caption": "Hình 7.6. Hình ảnh CT vùng bụng và khung chậu cho thấy đại tràng sigma dày lên (mũi tên trên) kèm theo dịch tích tụ quanh đại tràng (mũi tên",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 359,
+    "height": 462,
+    "chapter": "4",
+    "figureCode": "Hình tr.179",
+    "caption": "Hình 5.4. Hình ảnh X-quang này cho thấy quá trình lành vết gãy xương sườn sau bên phải, được thể hiện bằng sự hình thành mô sẹo xương.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_030.jpg",
     "width": 359,
-    "height": 304,
-    "chapter": "7",
-    "figureCode": "Hình tr.276",
-    "caption": "Hình 7.7. Hình ảnh X-quang bụng của bệnh nhân cho thấy đại tràng bị giãn do ứ đọng phân (mũi tên). Điều này phù hợp với tình trạng táo bón.",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "height": 530,
+    "chapter": "4",
+    "figureCode": "Hình tr.179",
+    "caption": "Hình 5.5. Hình ảnh chụp X-quang này cho thấy vết gãy xương quay bên phải.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_031.jpg",
     "width": 358,
-    "height": 435,
-    "chapter": "7",
-    "figureCode": "Hình tr.300",
-    "caption": "Hình minh họa trang 300 — Triệu chứng chính: Khó chịu Vùng chậu (Pelvic Discomfort)",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "height": 513,
+    "chapter": "4",
+    "figureCode": "Hình tr.198",
+    "caption": "Hình minh họa trang 198 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_032.jpg",
-    "width": 359,
-    "height": 359,
-    "chapter": "8",
-    "figureCode": "Hình tr.303",
-    "caption": "Hình 8.2. Hình ảnh CT sọ não không tiêm thuốc cản quang của bệnh nhân xác nhận có khối u ở vùng đỉnh đầu bên phải kèm theo phù nề xung quanh",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 358,
+    "height": 393,
+    "chapter": "5",
+    "figureCode": "Hình tr.199",
+    "caption": "Hình minh họa trang 199 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_033.jpg",
     "width": 359,
-    "height": 426,
-    "chapter": "8",
-    "figureCode": "Hình tr.323",
-    "caption": "Hình 8.4. Bệnh nhân không có dấu hiệu chảy máu trên phim CT sọ não không tiêm thuốc cản quang. Cô ấy có các tâm thất não giãn rộng. | Câu hỏ",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "height": 358,
+    "chapter": "5",
+    "figureCode": "Hình tr.205",
+    "caption": "Hình 5.8. Hình ảnh CT cột sống cổ của bệnh nhân cho thấy sự tổn thương thân đốt sống C5.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_034.jpg",
-    "width": 515,
-    "height": 750,
-    "chapter": "8",
-    "figureCode": "Hình tr.333",
-    "caption": "Hình 9.1 Hình ảnh siêu âm động mạch chủ bụng tại giường, mặt cắt dọc và ngang.",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 359,
+    "height": 294,
+    "chapter": "5",
+    "figureCode": "Hình tr.205",
+    "caption": "Hình 5.9. Hình ảnh X-quang vùng chậu cho thấy gãy cành trên và cành dưới bên trái, cũng như tổn thương khớp mu và có khả năng là gãy xương chậu kiểu \"sách mở\".",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_035.jpg",
-    "width": 359,
-    "height": 296,
-    "chapter": "9",
-    "figureCode": "Hình tr.348",
-    "caption": "Hình minh họa trang 348 — Triệu chứng chính: Đau lưng (Back Pain)",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 358,
+    "height": 297,
+    "chapter": "5",
+    "figureCode": "Hình tr.206",
+    "caption": "Hình 5.10. Phim chụp X-quang khớp gối của bệnh nhân cho thấy một vết gãy hở nghiêm trọng ở phần gần xương chày và xương mác, với độ lệch hơn 100%.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_036.jpg",
-    "width": 360,
-    "height": 667,
-    "chapter": "9",
-    "figureCode": "Hình tr.362",
-    "caption": "Hình 9.5. Ảnh chụp X-quang ngực cho thấy một khối u ở phổi.",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 358,
+    "height": 413,
+    "chapter": "5",
+    "figureCode": "Hình tr.206",
+    "caption": "Hình 5.11. Hình ảnh chụp X-quang bàn tay của bệnh nhân cho thấy nhiều vết gãy và trật khớp ở tất cả các ngón tay trừ ngón cái, cũng như xương trụ và một số xương cổ tay.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_037.jpg",
-    "width": 763,
-    "height": 410,
-    "chapter": "9",
-    "figureCode": "Hình tr.376",
-    "caption": "Hình minh họa trang 376 — Triệu chứng chính: Đau lưng (Back Pain)",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 359,
+    "height": 394,
+    "chapter": "5",
+    "figureCode": "Hình tr.223",
+    "caption": "Hình minh họa trang 223 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_038.jpg",
-    "width": 763,
-    "height": 425,
-    "chapter": "9",
-    "figureCode": "Hình tr.384",
-    "caption": "Hình minh họa trang 384 — Triệu chứng chính: Đau lưng (Back Pain)",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "width": 515,
+    "height": 536,
+    "chapter": "5",
+    "figureCode": "Hình tr.231",
+    "caption": "Hình minh họa trang 231 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_039.jpg",
     "width": 359,
-    "height": 359,
-    "chapter": "10",
-    "figureCode": "Hình tr.389",
-    "caption": "Hình 10.5. Ảnh chụp CT sọ não cho thấy xuất huyết nội sọ diện rộng lan vào các tâm thất và tràn dịch não nhẹ.",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "height": 361,
+    "chapter": "5",
+    "figureCode": "Hình tr.247",
+    "caption": "Hình minh họa trang 247 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   },
   {
     "file": "img_040.jpg",
+    "width": 515,
+    "height": 323,
+    "chapter": "6",
+    "figureCode": "Hình tr.252",
+    "caption": "Hình minh họa trang 252 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_041.jpg",
+    "width": 505,
+    "height": 346,
+    "chapter": "6",
+    "figureCode": "Hình tr.256",
+    "caption": "Hình 7.3. Tình trạng của bệnh nhân Siêu âm cho thấy một khối u lớn. Lượng dịch tự do trong vùng chậu.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_042.jpg",
+    "width": 506,
+    "height": 346,
+    "chapter": "6",
+    "figureCode": "Hình tr.256",
+    "caption": "Hình minh họa trang 256 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_043.jpg",
+    "width": 359,
+    "height": 289,
+    "chapter": "6",
+    "figureCode": "Hình tr.261",
+    "caption": "Hình minh họa trang 261 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_044.jpg",
+    "width": 359,
+    "height": 411,
+    "chapter": "6",
+    "figureCode": "Hình tr.265",
+    "caption": "Hình minh họa trang 265 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_045.jpg",
+    "width": 516,
+    "height": 401,
+    "chapter": "6",
+    "figureCode": "Hình tr.269",
+    "caption": "Hình minh họa trang 269 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_046.jpg",
+    "width": 359,
+    "height": 406,
+    "chapter": "6",
+    "figureCode": "Hình tr.276",
+    "caption": "Hình 7.7. Hình ảnh X-quang bụng của bệnh nhân cho thấy đại tràng bị giãn do ứ đọng phân (mũi tên). Điều này phù hợp với tình trạng táo bón.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_047.jpg",
+    "width": 359,
+    "height": 304,
+    "chapter": "6",
+    "figureCode": "Hình tr.276",
+    "caption": "Hình 7.8. Hình ảnh chụp cắt lớp vi tính của bệnh nhân cho thấy tình trạng tắc nghẽn phân nghiêm trọng (mũi tên).",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_048.jpg",
+    "width": 358,
+    "height": 435,
+    "chapter": "7",
+    "figureCode": "Hình tr.300",
+    "caption": "Hình 8.1. Hình ảnh chụp CT sọ não không tiêm thuốc cản quang của bệnh nhân cho thấy xuất huyết dưới màng não cấp tính.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_049.jpg",
+    "width": 359,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.303",
+    "caption": "Hình 8.2. Hình ảnh CT sọ não không tiêm thuốc cản quang của bệnh nhân xác nhận có khối u ở vùng đỉnh đầu bên phải kèm theo phù nề xung quanh và làm lệch đường giữa sang trái.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_050.jpg",
+    "width": 359,
+    "height": 359,
+    "chapter": "7",
+    "figureCode": "Hình tr.303",
+    "caption": "Hình 8.3. Hình ảnh chụp mạch CT vùng đầu của bệnh nhân cho thấy sự gia tăng mạch máu xung quanh khối u nội sọ, một phát hiện thường thấy ở các khối u ác tính.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_051.jpg",
+    "width": 359,
+    "height": 403,
+    "chapter": "7",
+    "figureCode": "Hình tr.323",
+    "caption": "Hình 8.4. Bệnh nhân không có dấu hiệu chảy máu trên phim CT sọ não không tiêm thuốc cản quang. Cô ấy có các tâm thất não giãn rộng.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_052.jpg",
+    "width": 359,
+    "height": 426,
+    "chapter": "7",
+    "figureCode": "Hình tr.323",
+    "caption": "Hình 8.5. Hình ảnh chụp mạch CT vùng đầu và cổ cho thấy phình động mạch nội sọ đã được cuộn xoắn hoàn toàn. Không phát hiện thấy bất kỳ bất thường mạch máu nào khác.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_053.jpg",
+    "width": 515,
+    "height": 750,
+    "chapter": "7",
+    "figureCode": "Hình tr.333",
+    "caption": "Hình minh họa trang 333 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_054.jpg",
+    "width": 358,
+    "height": 253,
+    "chapter": "8",
+    "figureCode": "Hình tr.344",
+    "caption": "Hình minh họa trang 344 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_055.jpg",
+    "width": 359,
+    "height": 296,
+    "chapter": "8",
+    "figureCode": "Hình tr.348",
+    "caption": "Hình 9.3. Ảnh chụp CT ngực cho thấy vạt tách có dòng chảy máu ở một bên (màu xám) và chảy máu nội mạc ở bên kia (màu trắng).",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_056.jpg",
+    "width": 353,
+    "height": 785,
+    "chapter": "8",
+    "figureCode": "Hình tr.355",
+    "caption": "Hình 9.4. Hình ảnh chụp X-quang cột sống thắt lưng tư thế nghiêng và hình ảnh cộng hưởng từ T2-weighted mặt phẳng dọc cho thấy các vết nứt do chèn ép.",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_057.jpg",
+    "width": 360,
+    "height": 667,
+    "chapter": "8",
+    "figureCode": "Hình tr.362",
+    "caption": "Hình minh họa trang 362 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_058.jpg",
+    "width": 359,
+    "height": 359,
+    "chapter": "9",
+    "figureCode": "Hình tr.389",
+    "caption": "Hình minh họa trang 389 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_059.jpg",
+    "width": 359,
+    "height": 361,
+    "chapter": "9",
+    "figureCode": "Hình tr.393",
+    "caption": "Hình minh họa trang 393 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_060.jpg",
     "width": 359,
     "height": 358,
-    "chapter": "10",
+    "chapter": "9",
     "figureCode": "Hình tr.401",
-    "caption": "Hình 10.7. Hình ảnh CT vùng bụng và khung chậu này cho thấy giãn tĩnh mạch thực quản.",
-    "source": "Jeanmonod R., Tomassi M., Mayer D., Case Studies in Emergency Medicine, Cambridge University Press (2010) — Bản dịch tiếng Việt"
+    "caption": "Hình minh họa trang 401 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
+  },
+  {
+    "file": "img_061.jpg",
+    "width": 359,
+    "height": 462,
+    "chapter": "9",
+    "figureCode": "Hình tr.410",
+    "caption": "Hình minh họa trang 410 — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)",
+    "source": "Tài liệu dịch tiếng Việt — Ca lâm sàng Cấp cứu (Rebecca Jeanmonod & Michelle Tomassi)."
   }
 ]

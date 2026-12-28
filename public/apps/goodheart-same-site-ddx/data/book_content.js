@@ -1,1 +1,4465 @@
-window.BOOK_CHAPTERS = [{"id": "1", "order": 1, "label": "Chương 1", "shortLabel": "Ch.1 · Da đầu & Tóc", "title": "Da đầu và Tóc: Rụng tóc Không sẹo, Có sẹo và Bệnh lý Viêm", "meta": "Chương 1 · Tiếp cận phân biệt các rối loạn da đầu từ rụng tóc đến u nang", "sections": [{"id": "1-1", "code": "1.1", "title": "Rụng tóc Không sẹo: Rụng tóc Androgen, Lan tỏa và Từng mảng", "blocks": [{"type": "subheading", "text": "Tiếp cận lâm sàng rụng tóc không sẹo"}, {"type": "paragraph", "text": "Rụng tóc không sẹo bảo tồn nguyên vẹn nang tóc nên có khả năng hồi phục nếu điều trị đúng nguyên nhân nền. Khai thác bệnh sử cần làm rõ tốc độ khởi phát, kiểu phân bố rụng tóc, tiền sử gia đình, thuốc đang dùng, chế độ dinh dưỡng và các biến cố căng thẳng thể chất hoặc tinh thần trong 3 tháng trước đó."}, {"type": "bullet", "level": 1, "text": "Rụng tóc androgen (AGA) ở nam biểu hiện lùi đường chân tóc hình chữ M vùng trán-thái dương và thưa đỉnh đầu; ở nữ thường giãn rộng đường rẽ ngôi giữa theo dạng cây thông Noel mà vẫn giữ đường chân tóc trán."}, {"type": "bullet", "level": 1, "text": "Rụng tóc lan tỏa (telogen effluvium) xảy ra sau sốt cao, hậu sản, phẫu thuật, sụt cân nhanh, thiếu sắt hoặc rối loạn tuyến giáp, khiến sợi tóc đồng loạt chuyển sang pha nghỉ và rụng sau 2–4 tháng."}, {"type": "bullet", "level": 1, "text": "Rụng tóc từng mảng (alopecia areata) là bệnh tự miễn đặc trưng bởi mảng tròn nhẵn bóng hoàn toàn, không vảy, có thể thấy tóc dấu chấm than ở rìa mảng tiến triển và rỗ móng đi kèm."}, {"type": "callout", "style": "pearl", "text": "Điểm mấu chốt: Nghiệm pháp kéo tóc (hair pull test) dương tính lan tỏa gợi ý telogen effluvium hoặc anagen effluvium, trong khi dương tính khu trú rìa mảng nhẵn gợi ý alopecia areata đang hoạt động."}, {"type": "table", "title": "Phân biệt ba nguyên nhân rụng tóc không sẹo thường gặp", "rows": [[{"text": "Bệnh lý", "colspan": 1}, {"text": "Kiểu phân bố & Da đầu", "colspan": 1}, {"text": "Xét nghiệm & Điều trị đầu tay", "colspan": 1}], [{"text": "Rụng tóc androgen", "colspan": 1}, {"text": "Thưa đỉnh/trán (nam) hoặc rẽ ngôi (nữ), da đầu bình thường", "colspan": 1}, {"text": "Minoxidil tại chỗ 2%–5%; Finasteride đường uống (nam) hoặc kháng androgen (nữ)", "colspan": 1}], [{"text": "Telogen effluvium", "colspan": 1}, {"text": "Thưa lan tỏa toàn bộ da đầu, giữ nguyên đường chân tóc trước", "colspan": 1}, {"text": "TSH, công thức máu, ferritin huyết thanh; điều trị nguyên nhân nền và trấn an", "colspan": 1}], [{"text": "Alopecia areata", "colspan": 1}, {"text": "Mảng tròn nhẵn, không sẹo, có tóc dấu chấm than ở rìa", "colspan": 1}, {"text": "Tiêm corticosteroid nội tổn thương (triamcinolone 2,5–5 mg/mL) hoặc bôi steroid mạnh", "colspan": 1}]], "source": "Tổng hợp chẩn đoán da liễu theo vị trí"}]}, {"id": "1-2", "code": "1.2", "title": "Rụng tóc Có sẹo, Nấm da đầu và Viêm nang lông Da đầu", "blocks": [{"type": "subheading", "text": "Nhận diện sớm rụng tóc có sẹo và nhiễm nấm ở trẻ em"}, {"type": "paragraph", "text": "Rụng tóc có sẹo (cicatricial alopecia) phá hủy vĩnh viễn tế bào gốc nang tóc và thay thế bằng mô xơ, đòi hỏi sinh thiết da đầu sớm để chẩn đoán xác định và điều trị tích cực nhằm ngăn lan rộng. Ở trẻ em có mảng rụng tóc kèm vảy và hạch cổ sau, nấm da đầu (tinea capitis) luôn là chẩn đoán ưu tiên hàng đầu cần loại trừ."}, {"type": "bullet", "level": 1, "text": "Nấm da đầu (tinea capitis) biểu hiện mảng bong vảy, tóc gãy sát chân (dấu chấm đen) hoặc khối viêm sưng nề chảy mủ (kerion) dễ nhầm với áp-xe vi khuẩn."}, {"type": "bullet", "level": 1, "text": "Lupus ban đỏ dạng đĩa (DLE) và lichen phẳng nang lông (lichen planopilaris) gây mảng teo da mất lỗ nang tóc, tăng hoặc giảm sắc tố trung tâm kèm dày sừng nang lông ở rìa."}, {"type": "bullet", "level": 1, "text": "Viêm nang lông trụi tóc (folliculitis decalvans) tạo sẩn mủ quanh nang tóc tụm thành chùm tóc búp bê (tufted folliculitis) và sẹo teo tiến triển."}, {"type": "callout", "style": "warning", "text": "Cảnh báo điều trị: Nấm da đầu bắt buộc phải điều trị bằng thuốc kháng nấm đường uống (griseofulvin, terbinafine hoặc itraconazole); thuốc bôi đơn thuần không thấm đủ sâu vào thân nang tóc."}]}, {"id": "1-3", "code": "1.3", "title": "Viêm da Tiết bã, Vảy nến Da đầu và Khối u Vùng Da đầu", "blocks": [{"type": "subheading", "text": "Phân biệt mảng đỏ bong vảy và tổn thương dạng u trên da đầu"}, {"type": "paragraph", "text": "Viêm da tiết bã và vảy nến da đầu là hai bệnh lý viêm mạn tính thường xuyên chồng lấp trên lâm sàng nhưng khác nhau về ranh giới mảng tổn thương và tính chất vảy. Bên cạnh đó, da đầu tiếp xúc ánh nắng nhiều ở người hói đầu là vị trí hay gặp của dày sừng ánh sáng, ung thư biểu mô tế bào vảy và nang chân tóc (pilar cyst)."}, {"type": "bullet", "level": 1, "text": "Viêm da tiết bã tạo mảng hồng ban ranh giới mờ, vảy nhờn vàng nhạt khu trú vùng giàu tuyến bã như da đầu, cung mày, rãnh mũi má và sau tai."}, {"type": "bullet", "level": 1, "text": "Vảy nến da đầu đặc trưng bởi mảng đỏ ranh giới rất rõ, gồ cao, phủ vảy bạc dày khô, thường vượt quá đường chân tóc ra vùng trán hoặc gáy và không gây rụng tóc vĩnh viễn."}, {"type": "bullet", "level": 1, "text": "Nang chân tóc (pilar/trichilemmal cyst) là khối tròn chắc, di động dưới da đầu, không có điểm lỗ mở trung tâm như nang thượng bì (epidermoid cyst) và thường có tính chất gia đình."}]}]}, {"id": "2", "order": 2, "label": "Chương 2", "shortLabel": "Ch.2 · Trán & Mí mắt", "title": "Trán, Thái dương, Mí mắt và Vùng Quanh hốc mắt", "meta": "Chương 2 · Tổn thương tiền ung thư, ung thư da và bệnh lý mi mắt", "sections": [{"id": "2-1", "code": "2.1", "title": "Dày sừng Ánh sáng và Ung thư Da Vùng Trán – Thái dương", "blocks": [{"type": "subheading", "text": "Đánh giá tổn thương mạn tính do tia cực tím"}, {"type": "paragraph", "text": "Vùng trán và thái dương chịu tác động tích lũy của tia cực tím suốt nhiều thập kỷ, đặc biệt ở người lớn tuổi có làn da sáng màu. Việc sờ nắn tổn thương đôi khi quan trọng hơn quan sát đơn thuần vì dày sừng ánh sáng sớm thường có bề mặt thô nhám như giấy nhám trước khi nhìn thấy rõ bằng mắt thường."}, {"type": "bullet", "level": 1, "text": "Dày sừng ánh sáng (actinic keratosis) biểu hiện mảng nhỏ hồng hoặc nâu nhạt, vảy dính khô nhám; khoảng 5%–10% có nguy cơ tiến triển thành ung thư biểu mô tế bào vảy (SCC) xâm lấn."}, {"type": "bullet", "level": 1, "text": "Ung thư biểu mô tế bào đáy (BCC) dạng nốt là khối bóng mờ ánh ngọc trai, có giãn mạch nhỏ hình cành cây trên bề mặt và dễ loét chảy máu ở trung tâm."}, {"type": "bullet", "level": 1, "text": "Nốt ruồi ác tính (lentigo maligna) ở vùng thái dương – má biểu hiện dát sắc tố nâu đen không đồng nhất bờ bất đối xứng, cần sinh thiết loại trừ melanoma tại chỗ."}, {"type": "callout", "style": "warning", "text": "Cảnh báo lâm sàng: Bất kỳ tổn thương dày sừng ánh sáng nào có nền cứng thâm nhiễm, tăng kích thước nhanh, đau hoặc loét chảy máu tái diễn đều phải sinh thiết loại trừ SCC xâm lấn."}]}, {"id": "2-2", "code": "2.2", "title": "Viêm da Cơ địa, Viêm da Tiếp xúc và Viêm bờ mi Quanh mắt", "blocks": [{"type": "subheading", "text": "Chẩn đoán phân biệt đỏ ngứa vùng da mỏng mí mắt"}, {"type": "paragraph", "text": "Da mí mắt mỏng nhất cơ thể nên rất dễ phù nề, ngứa và nhạy cảm với cả dị nguyên tiếp xúc trực tiếp lẫn các chất bay hơi hoặc truyền gián tiếp qua ngón tay. Khai thác kỹ mỹ phẩm, thuốc nhỏ mắt, sơn móng tay và tiền sử cơ địa dị ứng là chìa khóa xác định nguyên nhân."}, {"type": "bullet", "level": 1, "text": "Viêm da tiếp xúc dị ứng mí mắt thường khởi phát cấp tính với phù nề, ban đỏ, ngứa dữ dội do nhựa sơn móng tay, nước hoa, chất bảo quản trong mỹ phẩm hoặc thuốc nhỏ mắt chứa neomycin."}, {"type": "bullet", "level": 1, "text": "Viêm da cơ địa quanh mắt ở trẻ em và người lớn hay kèm nếp gấp Dennie-Morgan dưới mi mắt và quầng thâm dị ứng (allergic shiners)."}, {"type": "bullet", "level": 1, "text": "Viêm da tiết bã mí mắt (seborrheic blepharitis) gây đỏ bờ mi và vảy nhờn bám chân lông mi, thường phối hợp với tổn thương ở cung mày và da đầu."}, {"type": "callout", "style": "pearl", "text": "Nguyên tắc an toàn: Chỉ dùng corticosteroid bôi hiệu lực nhẹ (hydrocortisone 1%) ngắn ngày hoặc thuốc ức chế calcineurin (tacrolimus, pimecrolimus) cho vùng mí mắt để tránh đục thủy tinh thể và tăng nhãn áp."}]}, {"id": "2-3", "code": "2.3", "title": "U lành Quanh mắt: U vàng mi, U ống tuyến mồ hôi và Hạt kê", "blocks": [{"type": "subheading", "text": "Phân biệt các sẩn và mảng lành tính vùng quanh hốc mắt"}, {"type": "paragraph", "text": "Các tổn thương lành tính quanh hốc mắt thường gây quan ngại thẩm mỹ và cần phân biệt rõ để lựa chọn phương pháp loại bỏ phù hợp mà không để lại sẹo co kéo bờ mi. Một số tổn thương còn là dấu hiệu chỉ điểm rối loạn chuyển hóa toàn thân cần tầm soát."}, {"type": "bullet", "level": 1, "text": "U vàng mi mắt (xanthelasma palpebrarum) là mảng mềm màu vàng cam hơi gồ ở góc trong mi trên hoặc mi dưới; khoảng 50% bệnh nhân có rối loạn lipid máu đi kèm."}, {"type": "bullet", "level": 1, "text": "U ống tuyến mồ hôi (syringoma) là các sẩn nhỏ 1–3 mm màu da hoặc vàng nhạt phân bố đối xứng ở mi dưới, thường gặp ở phụ nữ trẻ."}, {"type": "bullet", "level": 1, "text": "Hạt kê (milia) là nang nhỏ chứa keratin màu trắng đục dưới biểu bì, nông và chắc, dễ loại bỏ bằng trích rạch đầu kim vô khuẩn."}]}]}, {"id": "3", "order": 3, "label": "Chương 3", "shortLabel": "Ch.3 · Tai & Mũi", "title": "Tai, Mũi và Vùng Quanh mũi: Viêm, Nhiễm trùng và Ung thư", "meta": "Chương 3 · Bệnh lý vành tai, mũi sư tử, rosacea và ung thư da", "sections": [{"id": "3-1", "code": "3.1", "title": "Tổn thương Vành tai: Viêm sụn nốt, Hạt tophi và Ung thư Biểu mô", "blocks": [{"type": "subheading", "text": "Phân biệt các nốt đau và không đau trên vành tai"}, {"type": "paragraph", "text": "Vành tai có lớp da mỏng nằm sát ngay trên sụn tai và thường xuyên tiếp xúc ánh nắng cũng như tì đè khi nằm nghiêng. Chẩn đoán phân biệt tại đây tập trung vào việc tách biệt các nốt viêm đau lành tính do tì đè với các nốt lắng đọng tinh thể và khối u ác tính."}, {"type": "bullet", "level": 1, "text": "Viêm da sụn vành tai mạn tính dạng nốt (chondrodermatitis nodularis helicis) là nốt nhỏ rất đau khi nằm đè lên tai bệnh, nằm trên gờ vành tai hoặc đối vành tai, có vảy hoặc lõm trung tâm."}, {"type": "bullet", "level": 1, "text": "Hạt tophi Gout ở vành tai biểu hiện nốt cứng màu trắng vàng nhạt dưới da, không đau trừ khi bội nhiễm, đôi khi tiết chất bột phấn chứa tinh thể urat."}, {"type": "bullet", "level": 1, "text": "Ung thư biểu mô tế bào vảy (SCC) và tế bào đáy (BCC) vùng tai thường không đau ở giai đoạn đầu, dễ di căn hạch hơn các vùng khác nếu ở vành tai trên và cần sinh thiết chẩn đoán sớm."}]}, {"id": "3-2", "code": "3.2", "title": "Trứng cá đỏ (Rosacea), Mũi sư tử và Rãnh mũi – má", "blocks": [{"type": "subheading", "text": "Phân biệt rosacea, viêm da tiết bã và lupus vùng mũi"}, {"type": "paragraph", "text": "Vùng mũi và rãnh mũi–má là điểm hội tụ của nhiều bệnh da viêm mạn tính có hình thái ban đỏ tương tự nhau. Quan sát sự hiện diện của nhân mụn, giãn mạch, vảy nhờn và mức độ chừa rãnh mũi–má giúp định hướng chẩn đoán nhanh ngay tại giường bệnh."}, {"type": "bullet", "level": 1, "text": "Trứng cá đỏ (rosacea) gây đỏ bừng mặt trung tâm, giãn mao mạch, sẩn mủ nhưng hoàn toàn không có nhân mụn (comedone); thể phì đại tuyến bã lâu năm dẫn đến mũi sư tử (rhinophyma)."}, {"type": "bullet", "level": 1, "text": "Viêm da tiết bã (seborrheic dermatitis) tập trung mảng đỏ vảy nhờn ngay trong rãnh mũi–má và hai bên cánh mũi, thường kèm gàu da đầu."}, {"type": "bullet", "level": 1, "text": "Ban cánh bướm của lupus ban đỏ hệ thống (SLE) lan ngang sống mũi và hai gò má nhưng đặc trưng bởi dấu hiệu chừa lại rãnh mũi–má."}, {"type": "table", "title": "Chẩn đoán phân biệt ban đỏ vùng mũi – má trung tâm", "rows": [[{"text": "Tiêu chí", "colspan": 1}, {"text": "Trứng cá đỏ (Rosacea)", "colspan": 1}, {"text": "Viêm da tiết bã", "colspan": 1}, {"text": "Lupus ban đỏ hệ thống", "colspan": 1}], [{"text": "Rãnh mũi – má", "colspan": 1}, {"text": "Có thể lan nhẹ", "colspan": 1}, {"text": "Tổn thương điển hình ngay rãnh", "colspan": 1}, {"text": "Chừa rãnh mũi – má", "colspan": 1}], [{"text": "Đặc trưng bề mặt", "colspan": 1}, {"text": "Giãn mạch, sẩn mủ, không nhân mụn", "colspan": 1}, {"text": "Vảy nhờn vàng nhạt, ngứa nhẹ", "colspan": 1}, {"text": "Ban đỏ phẳng hoặc hơi phù, nhạy cảm nắng", "colspan": 1}]], "source": "Tổng hợp chẩn đoán da liễu theo vị trí"}]}, {"id": "3-3", "code": "3.3", "title": "Tam giác Nguy hiểm Vùng Mũi: Nhọt mũi và Ung thư Cánh mũi", "blocks": [{"type": "subheading", "text": "Cảnh giác biến chứng nhiễm trùng và bảo tồn thẩm mỹ vùng mũi"}, {"type": "paragraph", "text": "Nhiễm trùng cấp tính vùng tiền đình mũi và cánh mũi nằm trong tam giác nguy hiểm của khuôn mặt, nơi hệ tĩnh mạch góc nối thông không van về xoang hang. Đồng thời, nếp gấp cánh mũi là vị trí kinh điển của BCC xâm lấn dọc theo phôi thai học."}, {"type": "bullet", "level": 1, "text": "Nhọt tiền đình mũi (nasal furuncle) do tụ cầu vàng gây sưng đỏ đau dữ dội đầu mũi; tuyệt đối không nặn ép để phòng huyết khối xoang hang."}, {"type": "bullet", "level": 1, "text": "U sợi xơ sẩn mũi (fibrous papule of the nose) là sẩn chắc đơn độc màu da ở người trưởng thành, lành tính nhưng cần phân biệt với BCC giai đoạn sớm bằng soi da (dermoscopy) hoặc sinh thiết."}]}]}, {"id": "4", "order": 4, "label": "Chương 4", "shortLabel": "Ch.4 · Má & Cằm", "title": "Má, Cằm và Vùng Hàm dưới: Trứng cá, Sắc tố và Nang lông", "meta": "Chương 4 · Phân biệt trứng cá, nám má, ban mặt và bệnh lý vùng râu", "sections": [{"id": "4-1", "code": "4.1", "title": "Trứng cá Thông thường, Trứng cá Đỏ và Viêm da Quanh miệng", "blocks": [{"type": "subheading", "text": "Phân tầng điều trị trứng cá và nhận diện viêm da quanh miệng"}, {"type": "paragraph", "text": "Trứng cá thông thường (acne vulgaris) đặc trưng bởi sự hiện diện bắt buộc của nhân mụn đầu đóng và đầu mở cùng các tổn thương viêm như sẩn, mụn mủ hoặc nang cục. Ngược lại, phát ban dạng trứng cá do corticosteroid bôi kéo dài hoặc viêm da quanh miệng đòi hỏi phác đồ ngưng steroid và dùng kháng sinh hoặc thuốc bôi không steroid."}, {"type": "bullet", "level": 1, "text": "Điều trị trứng cá nhẹ đến trung bình phối hợp retinoid bôi buổi tối (adapalene, tretinoin) với benzoyl peroxide hoặc kháng sinh bôi để giảm đề kháng kháng sinh."}, {"type": "bullet", "level": 1, "text": "Trứng cá nang cục nặng có nguy cơ để lại sẹo lõm vĩnh viễn cần cân nhắc isotretinoin đường uống kèm kiểm soát tránh thai nghiêm ngặt ở nữ giới trong độ tuổi sinh đẻ."}, {"type": "bullet", "level": 1, "text": "Viêm da quanh miệng (perioral dermatitis) gặp chủ yếu ở phụ nữ 15–40 tuổi với các sẩn đỏ nhỏ quanh miệng nhưng chừa lại một viền da lành sát bờ môi."}, {"type": "callout", "style": "warning", "text": "Lưu ý thực hành: Lạm dụng kem trộn hoặc corticosteroid bôi mặt làm bùng phát nặng viêm da quanh miệng và trứng cá đỏ dạng steroid; cần ngưng dần và chuyển sang doxycycline uống hoặc metronidazole/ivermectin bôi."}]}, {"id": "4-2", "code": "4.2", "title": "Rối loạn Sắc tố Vùng Má: Nám má (Melasma) và Tăng sắc tố Sau viêm", "blocks": [{"type": "subheading", "text": "Phân biệt nám má, tàn nhang và dày sừng tiết bã phẳng"}, {"type": "paragraph", "text": "Dát tăng sắc tố vùng má thường khiến bệnh nhân lo lắng về thẩm mỹ và dễ tái phát nếu không chống nắng phổ rộng nghiêm ngặt. Phân biệt độ sâu sắc tố (thượng bì hay trung bì) giúp tiên lượng đáp ứng với các hoạt chất ức chế tyrosinase tại chỗ."}, {"type": "bullet", "level": 1, "text": "Nám má (melasma) là các mảng tăng sắc tố màu nâu xám đối xứng hai bên gò má, trán và môi trên, liên quan đến tia UV, thai kỳ và nội tiết tố estrogen/progesterone."}, {"type": "bullet", "level": 1, "text": "Đốm nâu ánh nắng (solar lentigines) có ranh giới rõ hơn nám má, xuất hiện trên nền da lão hóa ánh nắng ở gò má và mu bàn tay."}, {"type": "bullet", "level": 1, "text": "Điều trị nền tảng gồm kem chống nắng phổ rộng có sắt oxit chắn ánh sáng nhìn thấy kết hợp hydroquinone 4%, acid azelaic hoặc công thức phối hợp ba thành phần ngắn hạn."}]}, {"id": "4-3", "code": "4.3", "title": "Vùng Cằm và Hàm dưới: Viêm nang lông và Giả viêm nang lông Vùng râu", "blocks": [{"type": "subheading", "text": "Phân biệt nhiễm trùng nang lông với kích ứng cơ học do cạo râu"}, {"type": "paragraph", "text": "Vùng hàm dưới và cổ trước ở nam giới thường xuất hiện sẩn mủ quanh nang lông dễ bị nhầm lẫn giữa nhiễm trùng vi khuẩn, nấm vùng râu và hiện tượng lông mọc ngược. Cách xử trí hoàn toàn khác nhau giữa hai nhóm nguyên nhân này."}, {"type": "bullet", "level": 1, "text": "Giả viêm nang lông vùng râu (pseudofolliculitis barbae) xảy ra do sợi râu xoăn cạo sát đâm ngược vào lớp bì gây phản ứng viêm dị vật; cải thiện khi để râu dài nhẹ hoặc đổi kỹ thuật cạo không kéo căng da."}, {"type": "bullet", "level": 1, "text": "Viêm nang lông do tụ cầu (folliculitis) và nấm vùng râu (tinea barbae) cần cấy mủ hoặc soi tươi KOH để dùng kháng sinh hay kháng nấm đường uống đặc hiệu."}]}]}, {"id": "5", "order": 5, "label": "Chương 5", "shortLabel": "Ch.5 · Môi & Miệng", "title": "Môi, Khoang miệng và Lưỡi: Loét, Mảng trắng và Ung thư Niêm mạc", "meta": "Chương 5 · Viêm môi, Herpes, áp-tơ, lichen phẳng miệng và bạch sản", "sections": [{"id": "5-1", "code": "5.1", "title": "Viêm môi Ánh sáng, Ung thư Môi và Herpes Môi Tái phát", "blocks": [{"type": "subheading", "text": "Phân biệt tổn thương lành tính, nhiễm virus và ác tính ở môi"}, {"type": "paragraph", "text": "Môi dưới nhận lượng bức xạ cực tím trực tiếp nhiều hơn môi trên nên là vị trí phổ biến của viêm môi ánh sáng và ung thư biểu mô tế bào vảy ở người làm việc ngoài trời. Ngược lại, các chùm mụn nước vỡ tạo vết trợt đóng mài trên nền hồng ban ở viền môi là biểu hiện kinh điển của Herpes simplex tái phát."}, {"type": "bullet", "level": 1, "text": "Viêm môi ánh sáng (actinic cheilitis) làm xóa nhòa đường ranh giới môi–da (vermilion border), bề mặt khô nứt vảy dai dẳng ở môi dưới; cần sinh thiết vùng cứng loét để loại trừ SCC."}, {"type": "bullet", "level": 1, "text": "Herpes môi (herpes labialis) thường có tiền triệu ngứa rát châm chích trước khi nổi chùm mụn nước nhỏ; uống valacyclovir hoặc acyclovir trong 24 giờ đầu giúp rút ngắn thời gian bệnh."}, {"type": "bullet", "level": 1, "text": "Viêm khóe miệng (angular cheilitis / perleche) gây nứt đỏ đau hai bên khóe miệng do ứ đọng nước bọt, thường bội nhiễm Candida albicans hoặc tụ cầu vàng."}]}, {"id": "5-2", "code": "5.2", "title": "Loét Áp-tơ, Nấm Candida Miệng và Các Mảng trắng Niêm mạc", "blocks": [{"type": "subheading", "text": "Chẩn đoán phân biệt mảng trắng cạo được và không cạo được"}, {"type": "paragraph", "text": "Khám khoang miệng cần kiểm tra có hệ thống niêm mạc má, lưỡi, sàn miệng và khẩu cái dưới ánh sáng tốt. Thao tác dùng que đè lưỡi cạo nhẹ mảng trắng là nghiệm pháp lâm sàng đơn giản giúp phân biệt ngay tưa miệng với bạch sản hoặc lichen phẳng."}, {"type": "bullet", "level": 1, "text": "Nấm Candida miệng (oral candidiasis) tạo mảng trắng như váng sữa dễ cạo sạch để lộ nền niêm mạc đỏ dễ rớm máu; thường gặp ở người dùng steroid hít, kháng sinh kéo dài hoặc suy giảm miễn dịch."}, {"type": "bullet", "level": 1, "text": "Lichen phẳng miệng (oral lichen planus) dạng lưới đặc trưng bởi các vân trắng đan xen hình mạng nhện (Wickham striae) ở niêm mạc má hai bên và không cạo tróc được."}, {"type": "bullet", "level": 1, "text": "Bạch sản (leukoplakia) là mảng trắng không cạo được, liên quan chặt chẽ với hút thuốc lá và rượu; có tỷ lệ chuyển dạng ác tính nên cần sinh thiết loại trừ loạn sản hoặc SCC."}, {"type": "callout", "style": "warning", "text": "Cảnh báo ung thư miệng: Mọi vết loét đơn độc ở lưỡi, sàn miệng hoặc môi không lành sau 2–3 tuần, đặc biệt ở người hút thuốc uống rượu, phải được sinh thiết ngay lập tức."}]}, {"id": "5-3", "code": "5.3", "title": "Bệnh lý Lưỡi: Lưỡi Bản đồ, Lưỡi Lông đen và Viêm lưỡi", "blocks": [{"type": "subheading", "text": "Nhận diện các biến thể lành tính của niêm mạc lưỡi"}, {"type": "paragraph", "text": "Nhiều thay đổi hình thái trên bề mặt lưỡi hoàn toàn lành tính nhưng gây lo âu lớn cho bệnh nhân nếu không được giải thích thỏa đáng. Phân biệt các biến thể sinh lý với tình trạng thiếu hụt dinh dưỡng giúp tránh chỉ định xét nghiệm xâm lấn không cần thiết."}, {"type": "bullet", "level": 1, "text": "Lưỡi bản đồ (geographic tongue) biểu hiện các mảng mất nhú lưỡi màu đỏ mượt có viền trắng hơi gồ thay đổi vị trí theo thời gian, thường liên quan với vảy nến hoặc cơ địa dị ứng."}, {"type": "bullet", "level": 1, "text": "Lưỡi lông đen (black hairy tongue) do quá sản nhú dạng chỉ bắt màu vi khuẩn hoặc thuốc lá/cà phê; cải thiện bằng chải lưỡi nhẹ nhàng và vệ sinh răng miệng."}]}]}, {"id": "6", "order": 6, "label": "Chương 6", "shortLabel": "Ch.6 · Cổ, Nách & Vú", "title": "Cổ, Nách và Vùng Dưới vú: Nếp kẽ, Gai đen và Bệnh tuyến mồ hôi", "meta": "Chương 6 · Bệnh lý nếp gấp, hăm kẽ, viêm tuyến mồ hôi mủ và bệnh Paget", "sections": [{"id": "6-1", "code": "6-1", "title": "Vùng Cổ: Bệnh Gai đen (Acanthosis Nigricans) và U mềm treo", "blocks": [{"type": "subheading", "text": "Dấu hiệu da chỉ điểm đề kháng insulin và bệnh lý ác tính"}, {"type": "paragraph", "text": "Vùng cổ bên và gáy là nơi dễ quan sát nhất các thay đổi sắc tố và tăng sinh nhú biểu bì liên quan đến chuyển hóa. Bên cạnh nguyên nhân phổ biến là béo phì và đái tháo đường týp 2, sự xuất hiện đột ngột lan rộng ở người lớn tuổi gầy sút cân là dấu hiệu cận ung thư."}, {"type": "bullet", "level": 1, "text": "Gai đen (acanthosis nigricans) biểu hiện mảng tăng sắc tố nâu đen dày mịn như nhung ở gáy, nách và bẹn, thường phản ánh tình trạng đề kháng insulin."}, {"type": "bullet", "level": 1, "text": "U mềm treo (skin tags / acrochordons) là các nhú da nhỏ lành tính có cuống ở cổ và nách, hay gặp cùng béo phì và gai đen."}, {"type": "callout", "style": "warning", "text": "Cảnh báo cận ung thư: Gai đen khởi phát cấp tính, lan nhanh ra niêm mạc miệng hoặc kèm dày sừng lòng bàn tay (tripe palms) ở người trên 40 tuổi cần tầm soát ung thư biểu mô tuyến dạ dày."}]}, {"id": "6-2", "code": "6-2", "title": "Nách: Viêm tuyến mồ hôi mủ (HS) và Hăm kẽ Nấm – Vi khuẩn", "blocks": [{"type": "subheading", "text": "Chẩn đoán phân biệt nốt viêm tái phát và hồng ban vùng nách"}, {"type": "paragraph", "text": "Vùng nách có độ ẩm cao, ma sát liên tục và giàu tuyến apocrine nên dễ phát sinh cả nhiễm trùng kẽ lẫn bệnh viêm nang lông mạn tính gây sẹo co kéo. Nhận diện sớm viêm tuyến mồ hôi mủ giúp can thiệp trước khi hình thành các đường rò phức tạp."}, {"type": "bullet", "level": 1, "text": "Viêm tuyến mồ hôi mủ (hidradenitis suppurativa) biểu hiện các nốt viêm đau sâu, áp-xe tái phát, đầu mụn đôi (double-ended comedones), đường rò chảy mủ và sẹo xơ dạng cầu ở nách, bẹn."}, {"type": "bullet", "level": 1, "text": "Erythrasma do Corynebacterium minutissimum tạo mảng nâu đỏ mịn phát huỳnh quang đỏ san hô đặc trưng dưới đèn Wood; điều trị bằng erythromycin hoặc clindamycin bôi."}, {"type": "bullet", "level": 1, "text": "Viêm da tiếp xúc vùng nách do chất khử mùi thường khu trú tại vòm nách nhưng có thể chừa hoặc lan tùy loại sản phẩm lăn/xịt."}]}, {"id": "6-3", "code": "6-3", "title": "Vùng Vú và Nếp dưới vú: Hăm kẽ Candida và Bệnh Paget Vú", "blocks": [{"type": "subheading", "text": "Phân biệt chàm núm vú lành tính với ung thư biểu mô Paget"}, {"type": "paragraph", "text": "Nếp dưới vú là vị trí điển hình của hăm kẽ (intertrigo) và nhiễm nấm Candida với các sẩn mủ vệ tinh đặc trưng ngoài rìa mảng đỏ. Trong khi đó, mọi tổn thương dạng chàm khu trú một bên tại núm vú – quầng vú không đáp ứng điều trị bôi chuẩn đều phải nghi ngờ bệnh Paget vú."}, {"type": "bullet", "level": 1, "text": "Hăm kẽ Candida vùng dưới vú tạo mảng đỏ ẩm ướt nứt kẽ kèm các sẩn mủ vệ tinh (satellite pustules) nằm tách rời ngoài rìa tổn thương chính."}, {"type": "bullet", "level": 1, "text": "Bệnh Paget vú biểu hiện mảng đỏ đóng vảy, tiết dịch một bên núm vú tiến triển âm thầm, luôn liên quan đến ung thư biểu mô ống tuyến vú bên dưới và cần sinh thiết chẩn đoán xác định."}]}]}, {"id": "7", "order": 7, "label": "Chương 7", "shortLabel": "Ch.7 · Tay & Móng", "title": "Cánh tay, Bàn tay, Ngón tay và Móng tay", "meta": "Chương 7 · Chàm bàn tay, tổ đỉa, ghẻ, vảy nến và loạn dưỡng móng", "sections": [{"id": "7-1", "code": "7-1", "title": "Cánh tay và Khuỷu tay: Vảy nến, Viêm da Cơ địa và Dày sừng Nang lông", "blocks": [{"type": "subheading", "text": "Quy luật đối xứng mặt duỗi và mặt gấp trên chi trên"}, {"type": "paragraph", "text": "Sự phân bố tổn thương ở mặt duỗi hay mặt gấp của chi trên là manh mối chẩn đoán kinh điển trong da liễu lâm sàng. Nắm vững quy luật này giúp định hướng nhanh giữa vảy nến, viêm da cơ địa và các bệnh da bẩm sinh lành tính."}, {"type": "bullet", "level": 1, "text": "Vảy nến mảng (plaque psoriasis) ưa thích mặt duỗi khuỷu tay và đầu gối với mảng đỏ ranh giới rõ phủ vảy trắng bạc nhiều lớp, cạo vảy thấy dấu hiệu giọt sương máu Auspitz."}, {"type": "bullet", "level": 1, "text": "Viêm da cơ địa (atopic dermatitis) ở trẻ lớn và người lớn thường khu trú ở nếp gấp khuỷu tay và khoeo chân với mảng lichen hóa dày da ngứa dữ dội."}, {"type": "bullet", "level": 1, "text": "Dày sừng nang lông (keratosis pilaris) tạo các sẩn sừng nhỏ như da gà dọc mặt ngoài cánh tay và đùi, thường gặp ở người có cơ địa dị ứng và cải thiện khi dưỡng ẩm chứa acid lactic hoặc ure."}]}, {"id": "7-2", "code": "7-2", "title": "Bàn tay và Kẽ ngón: Chàm tiếp xúc, Tổ đỉa, Nấm tay và Bệnh Ghẻ", "blocks": [{"type": "subheading", "text": "Phân biệt 'một tay hai chân' và bệnh lý kẽ ngón ngứa về đêm"}, {"type": "paragraph", "text": "Bàn tay tiếp xúc thường xuyên với nước, xà phòng, hóa chất nghề nghiệp nên viêm da tiếp xúc kích ứng và dị ứng chiếm tỷ lệ rất cao. Tuy nhiên, nếu tổn thương chỉ ở một bàn tay kèm bong vảy lòng bàn chân hai bên, phải nghĩ ngay đến nhiễm nấm da."}, {"type": "bullet", "level": 1, "text": "Chàm tổ đỉa (dyshidrotic eczema) biểu hiện các mụn nước sâu căng bóng như hạt gạo dọc rìa ngón tay và lòng bàn tay, ngứa nhiều và tái phát theo đợt."}, {"type": "bullet", "level": 1, "text": "Nấm bàn tay (tinea manuum) thường biểu hiện kiểu 'hai chân một tay' (two feet–one hand syndrome) với bong vảy khô lan tỏa nếp chỉ tay; chẩn đoán xác định bằng soi tươi KOH."}, {"type": "bullet", "level": 1, "text": "Bệnh ghẻ (scabies) gây ngứa tăng dữ dội về đêm với các luống ghẻ nhỏ ở kẽ ngón tay, mặt trước cổ tay và vùng sinh dục; cần điều trị đồng thời cho bệnh nhân và người tiếp xúc gần bằng permethrin 5%."}]}, {"id": "7-3", "code": "7-3", "title": "Móng tay: Nấm móng, Vảy nến Móng, Hội chứng Móng xanh và U hắc tố Dưới móng", "blocks": [{"type": "subheading", "text": "Phân biệt loạn dưỡng móng lành tính và dấu hiệu Hutchinson"}, {"type": "paragraph", "text": "Không phải mọi trường hợp móng dày, đổi màu vàng hoặc tách bản móng đều là nấm móng. Điều trị kháng nấm đường uống kéo dài mà không làm xét nghiệm xác nhận (KOH, cấy nấm hoặc nhuộm PAS) thường thất bại khi nguyên nhân thực sự là vảy nến móng hoặc chấn thương lặp lại."}, {"type": "bullet", "level": 1, "text": "Vảy nến móng đặc trưng bởi các chấm rỗ nhỏ trên bản móng (nail pitting), mảng đổi màu vàng nâu dạng giọt dầu (oil-drop sign) và tách móng đầu xa."}, {"type": "bullet", "level": 1, "text": "Hội chứng móng xanh (green nail syndrome) do trực khuẩn mủ xanh Pseudomonas aeruginosa gây đổi màu xanh lục dưới móng tách; xử trí bằng giữ khô và ngâm dung dịch giấm pha loãng hoặc thuốc nhỏ ciprofloxacin."}, {"type": "callout", "style": "warning", "text": "Cảnh báo melanoma dưới móng: Dải sắc tố dọc bản móng đậm màu bất thường ở một ngón tay duy nhất lan sắc tố ra nếp móng gần (dấu hiệu Hutchinson) phải được sinh thiết loại trừ u hắc tố ác tính."}]}]}, {"id": "8", "order": 8, "label": "Chương 8", "shortLabel": "Ch.8 · Thân mình & Rốn", "title": "Thân mình và Vùng Rốn: Phát ban Giáp vảy, Sắc tố và Bệnh lý Rốn", "meta": "Chương 8 · Lang ben, vảy phấn hồng, vảy nến giọt, dày sừng tiết bã và vùng rốn", "sections": [{"id": "8-1", "code": "8-1", "title": "Lang ben, Vảy phấn hồng và Vảy nến Giọt trên Thân mình", "blocks": [{"type": "subheading", "text": "Phân biệt các phát ban bong vảy thường gặp ở người trẻ"}, {"type": "paragraph", "text": "Thân mình là vị trí xuất hiện kinh điển của nhiều phát ban đối xứng ở thanh thiếu niên và người trưởng thành trẻ tuổi. Quan sát hình thái mảng khởi đầu, hướng phân bố theo đường căng da và vảy viền cổ áo giúp phân biệt nhanh tại phòng khám."}, {"type": "bullet", "level": 1, "text": "Lang ben (tinea versicolor) do nấm Malassezia gây các dát giảm hoặc tăng sắc tố có vảy cám mịn ở ngực và lưng trên; soi KOH thấy hình ảnh sợi nấm ngắn và bào tử tròn (spaghetti and meatballs)."}, {"type": "bullet", "level": 1, "text": "Vảy phấn hồng (pityriasis rosea) khởi phát bằng một mảng mẹ hình bầu dục (herald patch) có vảy viền trong (collarette scale), sau đó mọc các mảng con dọc xương sườn theo hình cây thông Noel."}, {"type": "bullet", "level": 1, "text": "Vảy nến giọt (guttate psoriasis) thường bùng phát 1–2 tuần sau viêm họng liên cầu khuẩn với hàng loạt sẩn mảng đỏ nhỏ như giọt nước phủ vảy bạc toàn thân."}]}, {"id": "8-2", "code": "8-2", "title": "Dày sừng Tiết bã, Nốt ruồi Không điển hình và Quy tắc ABCDE Melanoma", "blocks": [{"type": "subheading", "text": "Sàng lọc khối u sắc tố ác tính trên vùng lưng – ngực"}, {"type": "paragraph", "text": "Lưng trên là vị trí hay gặp nhất của melanoma ở nam giới và cũng là nơi tập trung dày đặc dày sừng tiết bã lành tính ở người trung niên–cao tuổi. Áp dụng quy tắc ABCDE kết hợp dấu hiệu 'con vịt xấu xí' (ugly duckling sign) giúp phát hiện sớm tổn thương nghi ngờ."}, {"type": "bullet", "level": 1, "text": "Dày sừng tiết bã (seborrheic keratosis) có dạng mảng sáp như dán chặt lên bề mặt da (stuck-on appearance) kèm các nút sừng nhỏ (horn pseudocysts)."}, {"type": "bullet", "level": 1, "text": "Quy tắc ABCDE sàng lọc melanoma gồm: Bất đối xứng (Asymmetry), Bờ không đều (Border), Màu sắc đa dạng (Color), Đường kính > 6 mm (Diameter) và Tiến triển thay đổi (Evolving)."}, {"type": "callout", "style": "pearl", "text": "Kinh nghiệm lâm sàng: Bất kỳ nốt sắc tố nào trông khác biệt rõ rệt so với tất cả các nốt ruồi còn lại trên cơ thể bệnh nhân (dấu hiệu con vịt xấu xí) đều cần được kiểm tra kỹ và cân nhắc sinh thiết cắt trọn."}]}, {"id": "8-3", "code": "8-3", "title": "Bệnh lý Vùng Rốn: Viêm da Tiếp xúc Niken và Nốt Sister Mary Joseph", "blocks": [{"type": "subheading", "text": "Từ dị ứng cúc quần bò đến dấu hiệu di căn ác tính"}, {"type": "paragraph", "text": "Vùng rốn và quanh rốn có cấu trúc lõm sâu giữ ẩm và tiếp xúc thường xuyên với kim loại từ thắt lưng hoặc cúc quần. Khám vùng rốn còn giúp phát hiện các tổn thương hiếm gặp nhưng có giá trị tiên lượng sinh tồn cao."}, {"type": "bullet", "level": 1, "text": "Viêm da tiếp xúc dị ứng niken tạo mảng chàm đỏ ngứa ngay dưới rốn tương ứng vị trí tiếp xúc cúc quần kim loại hoặc khóa thắt lưng."}, {"type": "bullet", "level": 1, "text": "Nốt Sister Mary Joseph là khối nốt cứng không đau ở rốn do di căn từ ung thư biểu mô tuyến đường tiêu hóa hoặc buồng trứng, đòi hỏi chẩn đoán hình ảnh và sinh thiết khẩn."}]}]}, {"id": "9", "order": 9, "label": "Chương 9", "shortLabel": "Ch.9 · Sinh dục & Bẹn", "title": "Vùng Sinh dục, Bẹn, Mông và Quanh hậu môn", "meta": "Chương 9 · Nấm bẹn, bệnh lây truyền tình dục, lichen xơ hóa và ngứa hậu môn", "sections": [{"id": "9-1", "code": "9-1", "title": "Nấm bẹn (Tinea Cruris), Erythrasma và Vảy nến Đảo ngược", "blocks": [{"type": "subheading", "text": "Phân biệt ba nguyên nhân hồng ban nếp bẹn"}, {"type": "paragraph", "text": "Vùng bẹn là môi trường nóng ẩm tạo điều kiện thuận lợi cho nhiễm nấm sợi, nhiễm nấm men Candida và vi khuẩn ngoài da. Việc kê nhầm corticosteroid bôi cho nấm bẹn sẽ tạo ra hình ảnh nấm biến dạng (tinea incognito) làm che lấp bờ viền và khiến tổn thương lan rộng."}, {"type": "bullet", "level": 1, "text": "Nấm bẹn (tinea cruris) tạo mảng hồng ban bờ viền rõ có mụn nước nhỏ hoặc vảy tiến triển lan ra đùi trong, lành ở trung tâm và thường chừa bìu."}, {"type": "bullet", "level": 1, "text": "Nhiễm Candida vùng bẹn ảnh hưởng cả bìu và thường kèm các sẩn mủ vệ tinh rời rạc."}, {"type": "bullet", "level": 1, "text": "Vảy nến đảo ngược (inverse psoriasis) tại nếp bẹn và kẽ mông có màu đỏ bóng láng, ranh giới sắc nét nhưng ít hoặc không có vảy bạc do ẩm ướt."}]}, {"id": "9-2", "code": "9-2", "title": "Sùi mào gà, Herpes Sinh dục, Giang mai và Lichen Xơ hóa", "blocks": [{"type": "subheading", "text": "Nhận diện bệnh lây truyền qua đường tình dục và bệnh da sinh dục mạn tính"}, {"type": "paragraph", "text": "Đánh giá tổn thương vùng sinh dục đòi hỏi khai thác tế nhị tiền sử quan hệ tình dục, tầm soát đồng nhiễm các bệnh lây truyền khác và phân biệt rõ các sẩn lành tính như sẩn ngọc dương vật với sùi mào gà."}, {"type": "bullet", "level": 1, "text": "Sùi mào gà (condyloma acuminata) do HPV týp 6 và 11 gây sẩn sùi màu da hoặc hồng dạng mào gà; cần phân biệt với săng giang mai thứ phát (condyloma lata) có bề mặt phẳng ẩm và xét nghiệm RPR/VDRL dương tính."}, {"type": "bullet", "level": 1, "text": "Herpes sinh dục gây chùm mụn nước vỡ thành vết trợt nông đau rát nhiều kèm hạch bẹn sưng đau."}, {"type": "bullet", "level": 1, "text": "Lichen xơ hóa (lichen sclerosus) tạo mảng teo trắng mỏng như giấy thuốc lá hình số 8 quanh âm hộ và hậu môn, gây ngứa, đau khi giao hợp và tăng nhẹ nguy cơ SCC âm hộ nên cần theo dõi định kỳ."}]}, {"id": "9-3", "code": "9-3", "title": "Vùng Mông và Quanh hậu môn: Nhọt, Viêm nang lông và Ngứa hậu môn", "blocks": [{"type": "subheading", "text": "Xử trí ngứa hậu môn vô căn và nhiễm trùng mô mềm vùng mông"}, {"type": "paragraph", "text": "Ngứa hậu môn (pruritus ani) là triệu chứng phổ biến thường do kích ứng cơ học, vệ sinh quá mức bằng xà phòng kiềm, rò rỉ phân vi lượng hoặc bệnh trĩ, dẫn đến vòng xoắn ngứa–gãi gây lichen hóa dày da. Trước khi chẩn đoán vô căn, cần loại trừ nhiễm nấm, giun kim ở trẻ em và bệnh vảy nến."}, {"type": "bullet", "level": 1, "text": "Hướng dẫn vệ sinh nhẹ nhàng bằng nước ấm, thấm khô không chà xát, tránh khăn giấy ướt có hương liệu và dùng hydrocortisone 1% ngắn hạn để cắt cơn ngứa."}, {"type": "bullet", "level": 1, "text": "Nhọt và áp-xe vùng mông do tụ cầu vàng (bao gồm MRSA cộng đồng) cần chích rạch dẫn lưu sớm khi đã hóa mủ kèm kháng sinh phù hợp nếu có viêm mô bào lan rộng."}]}]}, {"id": "10", "order": 10, "label": "Chương 10", "shortLabel": "Ch.10 · Chân & Toàn thân", "title": "Cẳng chân, Bàn chân và Phát ban Toàn thân", "meta": "Chương 10 · Viêm da ứ trệ, viêm mô bào, nấm chân và phát ban thuốc", "sections": [{"id": "10-1", "code": "10-1", "title": "Cẳng chân: Viêm da Ứ trệ Tĩnh mạch vs Viêm mô bào Cấp tính", "blocks": [{"type": "subheading", "text": "Tránh chẩn đoán nhầm 'viêm mô bào hai bên' ở người suy tĩnh mạch"}, {"type": "paragraph", "text": "Một trong những sai lầm lâm sàng phổ biến nhất là chẩn đoán viêm mô bào hai chân ở bệnh nhân lớn tuổi có cẳng chân đỏ ấm mạn tính do suy van tĩnh mạch. Viêm mô bào thực sự hầu như luôn xuất hiện một bên, khởi phát cấp tính kèm sốt và đau tăng nhanh."}, {"type": "bullet", "level": 1, "text": "Viêm da ứ trệ (stasis dermatitis) biểu hiện đỏ da, phù nề, lắng đọng hemosiderin nâu sẫm và xơ mỡ bì (lipodermatosclerosis) tạo hình chai rượu sâm banh ngược ở 1/3 dưới cẳng chân hai bên."}, {"type": "bullet", "level": 1, "text": "Viêm mô bào (cellulitis) thường khởi phát từ vết nứt kẽ ngón chân do nấm bàn chân, gây mảng đỏ sưng nóng đau ranh giới mờ một bên chân; cần điều trị kháng sinh phủ liên cầu khuẩn và tụ cầu."}, {"type": "callout", "style": "pearl", "text": "Mẹo lâm sàng: Luôn khám kỹ các kẽ ngón chân ở mọi bệnh nhân viêm mô bào cẳng chân vì nấm kẽ chân (tinea pedis) là ngõ vào vi khuẩn phổ biến nhất."}]}, {"id": "10-2", "code": "10-2", "title": "Bàn chân: Nấm bàn chân, Mụn cóc Lòng bàn chân và Chàm bàn chân", "blocks": [{"type": "subheading", "text": "Phân biệt mụn cóc lòng bàn chân với mắt cá chai chân (corns)"}, {"type": "paragraph", "text": "Đau khi đi lại ở lòng bàn chân thường do mụn cóc virus hoặc chai sừng cơ học tại điểm tì đè xương. Thao tác cắt gọt nhẹ lớp sừng bề mặt và bóp ép hai bên giúp phân biệt hai tổn thương này chính xác ngay tại phòng khám."}, {"type": "bullet", "level": 1, "text": "Mụn cóc lòng bàn chân (plantar wart) do HPV gây mất vân da đi qua tổn thương, có các chấm đen nhỏ là mao mạch huyết khối và đau nhiều hơn khi bóp ép ngang hai bên."}, {"type": "bullet", "level": 1, "text": "Mắt cá chai chân (corn/clavus) giữ nguyên vân da liên tục xung quanh lõi sừng trung tâm trong mờ, không có chấm đen mao mạch và đau nhiều khi ấn thẳng vuông góc."}, {"type": "bullet", "level": 1, "text": "Nấm bàn chân thể moccasin gây dày sừng bong vảy mịn toàn bộ lòng bàn chân và rìa bàn chân, dễ nhầm với chàm khô hoặc vảy nến lòng bàn chân."}]}, {"id": "10-3", "code": "10-3", "title": "Phát ban Toàn thân: Phát ban Thuốc, Hồng ban Đa dạng và Cấp cứu Da liễu", "blocks": [{"type": "subheading", "text": "Nhận diện dấu hiệu cảnh báo đỏ trong phát ban toàn thân"}, {"type": "paragraph", "text": "Khi đối diện một bệnh nhân phát ban đỏ lan tỏa toàn thân, nhiệm vụ tối quan trọng của bác sĩ là phân biệt phát ban thuốc dạng dát sẩn thông thường hoặc phát ban virus với các hội chứng dị ứng thuốc nặng đe dọa tính mạng như SJS/TEN hay DRESS."}, {"type": "bullet", "level": 1, "text": "Phát ban thuốc dạng dát sẩn (morbilliform drug eruption) thường xuất hiện sau dùng thuốc 7–14 ngày với các dát sẩn đỏ đối xứng thân mình lan ra chi, không có tổn thương niêm mạc."}, {"type": "bullet", "level": 1, "text": "Hồng ban đa dạng (erythema multiforme) đặc trưng bởi tổn thương hình bia bắn (target lesions) ba vòng đồng tâm ở lòng bàn tay, bàn chân và chi, thường kích hoạt sau nhiễm Herpes simplex."}, {"type": "callout", "style": "warning", "text": "Dấu hiệu báo động SJS/TEN: Sốt cao, đau rát da dữ dội, trợt loét từ hai hốc niêm mạc trở lên (mắt, miệng, sinh dục), bọng nước và dấu hiệu Nikolsky dương tính đòi hỏi ngưng ngay thuốc nghi ngờ và nhập viện cấp cứu."}]}]}];
+window.BOOK_CHAPTERS = [
+  {
+    "id": "1",
+    "label": "Chương 1",
+    "title": "Da đầu và Tóc: Rụng tóc Không sẹo, Có sẹo và Bệnh lý Viêm",
+    "sections": [
+      {
+        "id": "u1_s1",
+        "code": "1.1",
+        "title": "Da đầu và Tóc: Rụng tóc Không sẹo, Có sẹo và Bệnh lý Viêm",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "A RAPID METHOD OF DIAGNOSING AND TREATING"
+          },
+          {
+            "type": "subheading",
+            "text": "COMMON SKIN DISORDERS"
+          },
+          {
+            "type": "subheading",
+            "text": "A RAPID METHOD OF DIAGNOSING AND TREATING"
+          },
+          {
+            "type": "subheading",
+            "text": "COMMON SKIN DISORDERS"
+          },
+          {
+            "type": "subheading",
+            "text": "CHAPTER"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Clinical presentation ¢ Comprehensive history"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Correction of underlying medical or nutritional problem(s)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 1-4 Alopecia areata."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 1-6 Tinea capitis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Characteristic border of residual hairs at the distal margin of alopecia"
+          },
+          {
+            "type": "bullet",
+            "text": "Can lead to permanent alopecia"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ History and physical examination."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Psychotherapy, behavior modification, hypnotherapy"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Clinical appearance and punch biopsy, if necessary (see Appendix B)"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "May be itchy or tender ; __ MANAGEMENT (see Appendix A)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Infantile Seborrheic Dermatitis (“Cradle Cap”)"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 1-18 Tinea amiantacea."
+          },
+          {
+            "type": "subheading",
+            "text": "=\" ALSO CONSIDER"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Tinea capitis e Pediculosis capitis ¢ Scabies"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Over-the-counter options include shampoos that con- “\" @) > ra ~"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Usually asymptomatic or may become slightly tender"
+          },
+          {
+            "type": "bullet",
+            "text": "Chronic inflammatory lesions (e.g., discoid lupus erythematosus)"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Electrocautery ¢ Antiretroviral therapy and/or trichloroacetic acid peels"
+          },
+          {
+            "type": "paragraph",
+            "text": "= 2) a m ab m > oO > FA o =| m = ma) cS m 7.)"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 2-6 Rosacea."
+          },
+          {
+            "type": "subheading",
+            "text": "==\" ALSO CONSIDER"
+          },
+          {
+            "type": "paragraph",
+            "text": "= fe) mS) m =a mi > 0 > Zz iS) — m = a] r= m 4)"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Clinical Rarely, a biopsy may be necessary in atypical cases"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "See Chapter 6, Cheeks, and Appendix C."
+          }
+        ]
+      },
+      {
+        "id": "u1_s2",
+        "code": "1.2",
+        "title": "Da đầu và Tóc: Rụng tóc Không sẹo, Có sẹo và Bệnh lý Viêm (Phần 2)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 2-7 Seborrheic dermatitis. 24 Chapter 2 ¢ Forehead and Temples"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "© Tan or brown, or dappled with pigmentation"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ With age they often become skin-colored."
+          },
+          {
+            "type": "bullet",
+            "text": "Vary from brown to dark brown to black palms, and soles"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Removal for cosmetic purposes or because of repeated"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 2-11 Solar lentigo."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "e Shave or excisional biopsy."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical ¢ A shave biopsy when diagnosis in doubt or to rule out an SCC"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 3-1 Atopic dermatitis: lichenification."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "label": "Chương 2",
+    "title": "Trán, Thái dương, Mí mắt và Vùng Quanh hốc mắt",
+    "sections": [
+      {
+        "id": "u2_s1",
+        "code": "2.1",
+        "title": "Trán, Thái dương, Mí mắt và Vùng Quanh hốc mắt",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 3-6 Cutaneous sarcoidosis. 38 Chapter 3 ¢ Eyelids and Periorbital Area"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 3-7 Xanthelasma."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "= ALSO CONSIDER"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical ¢ Shave biopsy if diagnosis is in doubt (see Appendix B)"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Cosmetic issue"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ 1.0 to 2.0 mm in diameter, white or yellow cysts (Fig. 3-10)"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 3-11 Skin tags."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Clinical + Easy to recognize; a skin biopsy is rarely necessary"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Mucocele ¢ Hydrocystoma (see following discussion)"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Topical antibiotics are not effective"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clear, translucent, shiny, jelly-like cyst (Fig. 3-17)"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Grow slowly and usually persist indefinitely"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical ¢ Biopsy, if diagnosis is in doubt"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 4-1 Chondrodermatitis nodularis helicis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 4-3 Solar keratosis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Shave biopsy when the diagnosis is in doubt or to rule out an SCC"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Liquid nitrogen (LN,) applied to individual lesions for 3 to 5 seconds"
+          },
+          {
+            "type": "bullet",
+            "text": "Biopsy, followed by electrocautery of individual"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 4-8 Seborrheic dermatitis (scalp, ears, and ear canals)."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Keratolytics: Salex cream or lotion, Keralyt gel 6%,"
+          },
+          {
+            "type": "paragraph",
+            "text": "f oe-——— (Fig 4-9)."
+          }
+        ]
+      },
+      {
+        "id": "u2_s2",
+        "code": "2.2",
+        "title": "Trán, Thái dương, Mí mắt và Vùng Quanh hốc mắt (Phần 2)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 5-1 Rosacea."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Men over 40"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 5-3 Melanocytic nevus.Figure 5-4 Melanocytic nevus."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Dome-shaped papule; sometimes with hairs (Fig. 5-3) * Clinical"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Clinical"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Shave biopsy if diagnosis is in doubt (see Appendix B)"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nodular BCC is the most common type."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Shave biopsy; excisional biopsy is rarely necessary MANAGEMENT (see Appendix B)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 5-8 Solar keratosis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Often indistinguishable from a precursor solar kerato-"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 5-11 Keratoacanthoma. 66 Chapter 5 ¢ Nose and Perinasal Area"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 5-12 Perioral (periorificial) dermatitis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Features that distinguish perioral dermatitis from rosacea:"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Gentle cleansing"
+          },
+          {
+            "type": "bullet",
+            "text": "Contact dermatitis to cosmetics or airborne allergens photosensitivity"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Chronic nasal carriers also can be treated with rifampin"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 6-3 Keratosis pilaris."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "“Goose flesh,” “sandpaperlike” appearance and texture 74 Chapter 6 © Cheeks"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 6-4 Acne vulgaris. ye ALSO CONSIDER RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Inflammatory lesions: papules, pustules, macules (Fig. 6-4)"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical MANAGEMENT (see Appendix C)."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Oral antibiotics (see Appendix A) ¢ Oral contraceptives ¢ Oral antiandrogens"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "furthermore, in many instances, rosacea can be difficult to"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 6-7 Seborrheic dermatitis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Affects males more than females."
+          },
+          {
+            "type": "bullet",
+            "text": "Begins in young adulthood after puberty"
+          },
+          {
+            "type": "bullet",
+            "text": "On the face, lesions are erythematous, (Fig. 6-7) with"
+          },
+          {
+            "type": "bullet",
+            "text": "Scaly, rather than papulopustular, as seen in rosacea 78 Chapter 6 © Cheeks"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "label": "Chương 3",
+    "title": "Tai, Mũi và Vùng Quanh mũi: Viêm, Nhiễm trùng và Ung thư",
+    "sections": [
+      {
+        "id": "u3_s1",
+        "code": "3.1",
+        "title": "Tai, Mũi và Vùng Quanh mũi: Viêm, Nhiễm trùng và Ung thư",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 6-9 Atopic dermatitis."
+          },
+          {
+            "type": "subheading",
+            "text": "INFANCY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "CHILDREN AND ADULTS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "INFANT/CHILD"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "ADULT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 6-12 A, Vitiligo."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Narrow-band ultraviolet B and excimer laser therapy"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 6-13 Pityriasis alba. Postinflammatory Hypopigmentation"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "MEX! S"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Areas often repigment after the passage of time"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 6-15 Melasma."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Inherited pigmentary disorders (e.g., nevoid hyperme-"
+          },
+          {
+            "type": "paragraph",
+            "text": "lanosis)* Solar lentigo e Drug-induced hyperpigmentation"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 6-18 Flat seborrheic keratosis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "VARIANT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical ¢ Biopsy, if diagnosis is in doubt"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "sis (larger lesion)."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 7-4 Perioral dermatitis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Appears in women between the ages of 15 and 40"
+          },
+          {
+            "type": "bullet",
+            "text": "Characteristically circles the mouth and spares the"
+          },
+          {
+            "type": "paragraph",
+            "text": "area beyond the vermilion border of the lips (Fig. 7-4)"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Usually this condition does not recur after successful treatment"
+          }
+        ]
+      },
+      {
+        "id": "u3_s2",
+        "code": "3.2",
+        "title": "Tai, Mũi và Vùng Quanh mũi: Viêm, Nhiễm trùng và Ung thư (Phần 2)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "; ' DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Relatively or totally comedo-free"
+          },
+          {
+            "type": "bullet",
+            "text": "Endocrinopathic acne ¢ Gram-negative folliculitis"
+          },
+          {
+            "type": "bullet",
+            "text": "Physically induced and occupational acne :e Vesicular dermatophytosis"
+          },
+          {
+            "type": "bullet",
+            "text": "Demadex folliculitis Bacterial folliculitis."
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 7-6 Angular cheilitis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Topical anticandidal (ketoconazole, clotrimazole, nys-"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 7-8 Primary herpes simplex virus."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "The Tzanck preparation (see Appendix B), if posi-"
+          },
+          {
+            "type": "bullet",
+            "text": "Culture from intact vesicles"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 7-9 Recurrent herpes simplex virus."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "=\" ALSO CONSIDER RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Dome-shaped papule or macule generally dark blue to purple (Fig. 7-11)"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Occasionally can be seen on the upper lip"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Hyperkeratotic papule(s) (Fig. 7-16) ¢ Flat or filiform ¢ Often flesh-colored"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 8-1 Oral mucous cyst."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 8-2 Oral fibroma. Verruca Vulgaris."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Shave biopsy."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Benign and malignant salivary gland tumors"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical ¢ A shave biopsy, if the diagnosis is in doubt"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 8-4 Aphthous ulceration."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical MANAGEMENT (see Appendix A)."
+          },
+          {
+            "type": "bullet",
+            "text": "Symptomatic therapy with topical anesthetic viscous lidocaine (Xylocaine)"
+          },
+          {
+            "type": "bullet",
+            "text": "Tetracycline suspension (250 mg/tsp)—“swish and swallow”"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Most occur in children between | and 5 years of age"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Clinical, usually based on clinical appearance and history"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Patients are generally well with, at most, mild systemic symptoms"
+          },
+          {
+            "type": "paragraph",
+            "text": ". Erythema Multiforme Major mouth, pharynx, eyes, and genitalia"
+          },
+          {
+            "type": "bullet",
+            "text": "Often accompanied by symptoms of fever, malaise, and myalgias"
+          },
+          {
+            "type": "bullet",
+            "text": "At least two mucosal surfaces are seen in EM major"
+          },
+          {
+            "type": "bullet",
+            "text": "Erosions of the oral mucosa may result in difficulty in eating and drinking"
+          },
+          {
+            "type": "bullet",
+            "text": "Conjunctival involvement may cause lacrimation and photophobia"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "label": "Chương 4",
+    "title": "Má, Cằm và Vùng Hàm dưới: Trứng cá, Sắc tố và Nang lông",
+    "sections": [
+      {
+        "id": "u4_s1",
+        "code": "4.1",
+        "title": "Má, Cằm và Vùng Hàm dưới: Trứng cá, Sắc tố và Nang lông",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Most commonly occurs in elderly men."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "==\" ALSO CONSIDER"
+          },
+          {
+            "type": "paragraph",
+            "text": "They are too numerous to list in this book."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES;"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT-"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 8-15 Secondary syphilis (mucous patches)."
+          },
+          {
+            "type": "subheading",
+            "text": ">\" ALSO CONSIDER"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Avitaminosis ¢ Median rhomboid glossitis _ @ Glossitis (other)/glossodynia"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 9-2 Folliculitis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Clinical"
+          },
+          {
+            "type": "bullet",
+            "text": "Bacterial culture and sensitivity MANAGEMENT Nonbacterial"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "= ALSO CONSIDER RARELY"
+          },
+          {
+            "type": "bullet",
+            "text": "Discontinuance of shaving; however, this is generally not a desired choice"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 10-1 Poikiloderma of Civatte. 130 Chapter 10 ¢ Neck"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 10-3 Polymorphous light eruption."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Skin biopsy; if necessary (see Appendix B)"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 10-5 Lichen simplex chronicus. 136 Chapter 10 ¢ Neck"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 10-8 Contact dermatitis from hair dye. 138 Chapter 10 ¢ Neck"
+          },
+          {
+            "type": "subheading",
+            "text": "_INFANT/CHILD"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "ADULT DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 10-14 Skin tags and seborrheic keratoses."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Small skin tags are easily removed by snipping them"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Affects males as much as females e Easily recognized"
+          },
+          {
+            "type": "bullet",
+            "text": "Color ranges from tan to dark brown to black"
+          },
+          {
+            "type": "bullet",
+            "text": "Axillae a"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 11-1 Irritant intertrigo."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Burow’s solution compresses to exudative, oozing areas"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 11-3 Atopic dermatitis (note lichenification)."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS/MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "“Beefy red” lesions"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Topical ketoconazole, clotrimazole, or miconazole twice daily ;"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 11-6 Hidradenitis suppurativa."
+          }
+        ]
+      },
+      {
+        "id": "u4_s2",
+        "code": "4.2",
+        "title": "Má, Cằm và Vùng Hàm dưới: Trứng cá, Sắc tố và Nang lông (Phần 2)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 11-8 Chronic folliculitis/furunculosis.Figure 11-9 Furunculosis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "A personal or family history of melanoma (first-degree relatives)"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "The lesion arises de novo as a nodule or plaque."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "BRESLOW’S MEASUREMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 12-10 Localized plaque psoriasis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Initial"
+          },
+          {
+            "type": "bullet",
+            "text": "The use of a potent (class 1) topical steroid for a lim-"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Provocative photo testing when indicated"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "label": "Chương 5",
+    "title": "Môi, Khoang miệng và Lưỡi: Loét, Mảng trắng và Ung thư Niêm mạc",
+    "sections": [
+      {
+        "id": "u5_s1",
+        "code": "5.1",
+        "title": "Môi, Khoang miệng và Lưỡi: Loét, Mảng trắng và Ung thư Niêm mạc",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Clinical ¢ A shave biopsy when diagnosis in doubt or to rule out an SCC"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "See Chapter 1, Hair and Scalp, and Appendix B Squamous Cell Carcinoma"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 12-17 Squamous cell carcinoma."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 12-19 Keratoacanthoma. 168 Chapter 12 * Arms"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 12-21 Contact dermatitis (poison ivy)."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 12-22 Scabies. Note whitish burows."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "May become widespread and chronic"
+          },
+          {
+            "type": "bullet",
+            "text": "The “Seven P’s” (Figs. 12-24 and 12-25)"
+          },
+          {
+            "type": "paragraph",
+            "text": "L. 2."
+          },
+          {
+            "type": "subheading",
+            "text": "IN THIS CHAPTER"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 13-1 Granuloma annulare."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical ¢ Biopsy, if diagnosis is in doubt"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 13-5 Solar keratoses."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical ¢ A shave biopsy when diagnosis in doubt or to rule out an SCC"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 13-6 Squamous cell carcinoma. ac > zZ 7] v7) > Zz —] an Zz (2) rm rs) 7.)"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "ALSO CONSIDER"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 13-7 Hand eczema: pompholyx (‘‘wet type’)."
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Hyperkeratotic, lichenified plaques may arise."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 13-9 Palmar psoriasis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "EF - ALSO. CONSIDER ‘ RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Crusted, pruritic, eczematous plaques"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Clinical findings plus:"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "May be present on the eyelids, lips, legs, and trunk ¢ Lesions generally itch"
+          },
+          {
+            "type": "bullet",
+            "text": "Finger may swell, and rings are difficult to remove"
+          },
+          {
+            "type": "paragraph",
+            "text": "occur."
+          }
+        ]
+      },
+      {
+        "id": "u5_s2",
+        "code": "5.2",
+        "title": "Môi, Khoang miệng và Lưỡi: Loét, Mảng trắng và Ung thư Niêm mạc (Phần 2)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "Erosio Interdigitalis Blastomycetica (Interdigital Candidosis)"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS/ MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 13-23 Verruca vulgaris."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Lesions solitary or multiple; may be in clusters (mosaic warts)"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Photodynamic therapy"
+          },
+          {
+            "type": "bullet",
+            "text": "CO, or pulse-dye laser ablation: expensive and requires local anesthesia"
+          },
+          {
+            "type": "bullet",
+            "text": "Intradermal injections of bleomycin, alpha-2 inter-"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Solar keratosis/squamous cell carcinoma in adults ¢ Glomus tumor"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 13-25 Herpetic whitlow. 200 ~=Chapter 13 * Hands and Fingers"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS/MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 13-26 Digital mucous cyst (note longitudinal groove in nail)."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Nailfold telangiectasias and edema of periungual skin may be evident"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS/MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 13-29 Dermatomyositis (Gottron’s papules)."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS/MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Sclerodactyly (“claw deformity”)"
+          },
+          {
+            "type": "subheading",
+            "text": "=\" ALSO CONSIDER RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Pain and typical clinical appearance."
+          },
+          {
+            "type": "bullet",
+            "text": "Bacterial/fungal cultures if the diagnosis is in doubt MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Occasionally, systemic therapy with antistaphylococ-"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Occasionally, more than one nail is involved fungal agents"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical MANAGEMENT ¢ The goal is to:"
+          },
+          {
+            "type": "bullet",
+            "text": "The avoidance of unnecessary manipulation of nails and nail polish"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Positive potassium hydroxide and/or growth of dermatophyte"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES 4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "label": "Chương 6",
+    "title": "Cổ, Nách và Vùng Dưới vú: Nếp kẽ, Gai đen và Bệnh tuyến mồ hôi",
+    "sections": [
+      {
+        "id": "u6_s1",
+        "code": "6.1",
+        "title": "Cổ, Nách và Vùng Dưới vú: Nếp kẽ, Gai đen và Bệnh tuyến mồ hôi",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Brown to black subungual pigmentation (Fig. 14-11) ¢ Painful if acute"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical ¢ Dermoscopy (see Appendix B)."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Clinical appearance."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical appearance."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 15-3 Chronic pruritus."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "The lesions may have a bizarre appearance with deep"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ For pruritus due to xerosis:"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Foreign body reaction: fiberglass :* Primary biliary cirrhosis"
+          },
+          {
+            "type": "bullet",
+            "text": "Psychogenic causes such as delusions of parasitosis —"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Contact dermatitis: neomycin, preservatives in topical medications"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS/MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 15-10 Urticaria, annular, gyrate erythema."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES |"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 15-14 Herpes zoster."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Pain is often the first symptom"
+          },
+          {
+            "type": "bullet",
+            "text": "Successive crops continue to appear for 6 to 8 days"
+          },
+          {
+            "type": "bullet",
+            "text": "The blisters sometimes umbilicate (sag in the mid-"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Lesions tend to vary more in size than do the lesions of HSV"
+          },
+          {
+            "type": "bullet",
+            "text": "Wet dressings with Burow solution are soothing and drying"
+          },
+          {
+            "type": "bullet",
+            "text": "Neurosurgical procedures include nerve blocks with local anesthetics"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS/MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ See Chapter 7, Lips and Perioral Area."
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 15-16 Pityriasis rosea. Note Christmas tree pattern."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Well-demarcated erythematous plaques with charac- * Clinical"
+          },
+          {
+            "type": "bullet",
+            "text": "Psoriatic papules and plaques are usually concen-"
+          },
+          {
+            "type": "bullet",
+            "text": "Topical therapy"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 15-20 Tinea versicolor."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Lesions are most often distributed on the trunk, upper arms, and neck"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 15-27 Multiple lipomas."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Lesions may be excised or removed using liposuction"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 15-28 Cherry angioma."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "e Easily diagnosed."
+          },
+          {
+            "type": "bullet",
+            "text": "Dermoscopy (see Appendix B) 244 = Chapter 15 e Trunk"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Based on clinical appearance or, if necessary, a histopathologic evaluation"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Stage 3: A circular area of depigmentation persists"
+          },
+          {
+            "type": "bullet",
+            "text": "Stage 4: The affected skin returns to its normal color"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical 246 = Chapter 15 ¢ Trunk."
+          }
+        ]
+      },
+      {
+        "id": "u6_s2",
+        "code": "6.2",
+        "title": "Cổ, Nách và Vùng Dưới vú: Nếp kẽ, Gai đen và Bệnh tuyến mồ hôi (Phần 2)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "The main risk factors for developing melanoma include:"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "New, changing (evolving), or unusual appearing nevi"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT/SURGICAL TREATMENT/PROGNOSIS/ WORKUP/LONG-TERM MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "See Chapter 12, Arms Seborrheic Keratosis =, iat tact\""
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "label": "Chương 7",
+    "title": "Cánh tay, Bàn tay, Ngón tay và Móng tay",
+    "sections": [
+      {
+        "id": "u7_s1",
+        "code": "7.1",
+        "title": "Cánh tay, Bàn tay, Ngón tay và Móng tay",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 15-34 Superficial basal cell carcinoma."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 16-1 Paget disease of the breast."
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 16-2 Atopic dermatitis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Usually bilateral pruritic eczematous eruption (Fig. 16-2)"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Nipple duct adenoma Erosive adenomatosis of the nipple"
+          },
+          {
+            "type": "paragraph",
+            "text": "e Atopic dermatitis should respond rapidly to topical corticosteroid therapy"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 16-3 Seborrheic keratoses."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 16-5 Intertrigo."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "“Beefy red” color to the lesions (Fig. 16-7)"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Well-demarcated erythematous plaque (Fig. 17-1A) ¢ With or without pruritus"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Low-potency, nonfluorinated topical steroids (class 6"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical ¢ Biopsy if no response to therapy or if the lesion is persistent"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 17-4 Umbilical hernia. Note that lesion is covered with skin."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES |"
+          },
+          {
+            "type": "bullet",
+            "text": "Dome-shaped waxy or pearly papules with a central white core (umbilication)"
+          },
+          {
+            "type": "bullet",
+            "text": "Generally asymptomatic; may itch and become inflamed (Fig. 18-1)"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Superficial, small red papules and/or pustules (Fig. 18-2)"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "bullet",
+            "text": "Bacterial culture, if necessary MANAGEMENT (see Appendix A) Nonbacterial"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "bullet",
+            "text": "Potassium hydroxide (KOH)/fungal culture if patient"
+          },
+          {
+            "type": "bullet",
+            "text": "Use of disposable or superabsorbent diapers"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ The diaper area should be gently dried and aired out after changing"
+          },
+          {
+            "type": "bullet",
+            "text": "Frequent diaper changes"
+          },
+          {
+            "type": "bullet",
+            "text": "Soap-free cleansers such as Cetaphil Lotion"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Often in patients with AD, the diaper area is remarkably spared (Fig. 18-7)"
+          }
+        ]
+      },
+      {
+        "id": "u7_s2",
+        "code": "7.2",
+        "title": "Cánh tay, Bàn tay, Ngón tay và Móng tay (Phần 2)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS :"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 18-9 Lichen simplex chronicus."
+          },
+          {
+            "type": "bullet",
+            "text": "Eliminate harsh soaps, scrubbing, irritants, and overwashing :"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES |"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 18-13 A: Candidal vulvovaginitis. B: Candidal balanitis."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "."
+          },
+          {
+            "type": "bullet",
+            "text": "Vulvar involvement can range from reticulate papules"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "ALSO CONSIDER RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Generally straightforward when the patient presents"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 18-25 Condyloma acuminata."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 18-28 Molluscum contagiosum."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Dome-shaped, waxy, or pearly papules with a central white core (Fig. 18-28)"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "e See Pubic Area and Appendices A and B."
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "bullet",
+            "text": "Vulvar and periurethral involvement may cause"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Acyclovir (200 mg 5 times per day daily or 400 mg 3 times daily for 10 days) or"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Doxycycline (100 mg orally twice daily for 2 weeks) or"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Borders are not indurated ¢ There may be satellite ulcers"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 19-1 Tinea corporis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "E DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 19-2 Psoriasis. Cutaneous T-cell Lymphoma"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Clinical"
+          },
+          {
+            "type": "bullet",
+            "text": "Biopsy if diagnosis is in doubt"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "WEAISOCONSIDERS"
+          },
+          {
+            "type": "bullet",
+            "text": "Atopic dermatitis/eczema a ete ae eects re Bee Nonspechic demnatiis"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "label": "Chương 8",
+    "title": "Thân mình và Vùng Rốn: Phát ban Giáp vảy, Sắc tố và Bệnh lý Rốn",
+    "sections": [
+      {
+        "id": "u8_s1",
+        "code": "8.1",
+        "title": "Thân mình và Vùng Rốn: Phát ban Giáp vảy, Sắc tố và Bệnh lý Rốn",
+        "blocks": [
+          {
+            "type": "bullet",
+            "text": "Clinical, and based on a history of exposure"
+          },
+          {
+            "type": "bullet",
+            "text": "Pseudomonas organisms can sometimes be isolated if intact pustules are present"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Depends on the cause:"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Tacrolimus (Protopic) ointment 0.1% once or twice daily"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Pimecrolimus (Elidel) cream 1% once or twice daily age Se Fsoriasis"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ May be pruritic e Fissures may occur."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 19-13 Condyloma lata. External Anal Hemorrhoids"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": ", anda frequent ¢ cause of pruritus."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "e Pruritus, often unremitting (Fig. 19-16) ¢ Lichenification and fissuring"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "CHAPTER 20 es ce"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 20-1 Tinea cruris."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Typically spares the scrotum and penis"
+          },
+          {
+            "type": "bullet",
+            "text": "Pruritic, irritating, or asymptomatic Inverse Psoriasis"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ May be pruritic ¢ Fissures may occur."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical ¢ Psoriasis may be present elsewhere on the body"
+          },
+          {
+            "type": "bullet",
+            "text": "Negative KOH and/or fungal culture MANAGEMENT (see Appendix A)"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 20-4 Intertrigo. 308 Chapter 20 e Inguinal Area"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ For longer-term use:"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Tacrolimus (Protopic) ointment 0.1% once or twice daily"
+          },
+          {
+            "type": "bullet",
+            "text": "Pimecrolimus (Elidel) cream 1% once or twice daily Lichen Simplex Chronicus"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 20-8 Condyloma acuminata."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "IN THIS CHAPTER"
+          },
+          {
+            "type": "bullet",
+            "text": "Localized plaque psoriasis vs lichen simplex chronicus Lower Legs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 21-1 Nummular eczema."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Based on clinical appearance ¢ Psoriasis elsewhere on the body"
+          },
+          {
+            "type": "bullet",
+            "text": "MANAGEMENT ¢ See Appendix A"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Melanocytic nevi* Café-au-lait spots y * Solar lentigo"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 21-8 Psoriasis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS ‘"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical ¢ Skin biopsy if the diagnosis is in doubt"
+          }
+        ]
+      },
+      {
+        "id": "u8_s2",
+        "code": "8.2",
+        "title": "Thân mình và Vùng Rốn: Phát ban Giáp vảy, Sắc tố và Bệnh lý Rốn (Phần 2)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Acquired and congenital hyperkeratosis"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Frictional lichenoid dermatitis in children"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Readily apparent and made on clinical grounds"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 21-11 Xerosis. 322 Chapter 21 © Legs."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Whitish scale (Fig. 21-11)."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 21-12 Asteatotic eczema."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 21-13 Ichthyosis vulgaris."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Topical antibiotics, such as clindamycin (Cleocin) 1%"
+          },
+          {
+            "type": "bullet",
+            "text": "Psoriasis"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES |"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Readily apparent and is made on clinical grounds"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "bullet",
+            "text": "Lesions are flat-topped violaceous flat-topped, polygonal, papules"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 21-22 Prurigo nodularis. 330 =Chapter 21 ¢ Legs"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Overlying hyperhidrosis or hypertrichosis may be present"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 21-25 Elephantiasis nostras."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Firm supportive bandages or stockings should be worn"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Aspirin or nonsteroidal anti-inflammatory drugs (NSAIDs)"
+          },
+          {
+            "type": "bullet",
+            "text": "A course of potassium iodide may be effective in clearing it"
+          },
+          {
+            "type": "subheading",
+            "text": "=” ALSO CONSIDER"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Lupus panniculitis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Palpation reveals a gritty rough-to-the-touch sandpaper-like texture"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ May evolve into hypertrophic solar keratosis (Fig."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Lesions may persist for months to years or indefinitely"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Variants include:"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Purpura annularis telangiectodes (Majocchi’s purpura)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "label": "Chương 9",
+    "title": "Vùng Sinh dục, Bẹn, Mông và Quanh hậu môn",
+    "sections": [
+      {
+        "id": "u9_s1",
+        "code": "9.1",
+        "title": "Vùng Sinh dục, Bẹn, Mông và Quanh hậu môn",
+        "blocks": [
+          {
+            "type": "bullet",
+            "text": "Occurs primarily in adults, especially in the elderly"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 21-37 Cayenne pepper purpura (Schamberg disease)."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ The diagnosis is made on clinical presentation."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Topical therapy includes:"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ The diagnosis is based on the clinical features"
+          },
+          {
+            "type": "bullet",
+            "text": "A complete blood count is likely to show leukocytosis"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "bullet",
+            "text": "Localized lesions in very young children are often best left untreated"
+          },
+          {
+            "type": "subheading",
+            "text": "EO AX:AS 3 ‘ WS"
+          },
+          {
+            "type": "bullet",
+            "text": "After identification, contact with the causative agent must be avoided"
+          },
+          {
+            "type": "bullet",
+            "text": "Crusted, pruritic, eczematous plaques (Fig. 22-6)"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 22-7 Acute tinea pedis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Atopic history often elicited ¢ A negative KOH examination or fungal culture"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT (SEE APPENDIX A)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 22-11 Plantar psoriasis. Note well-demarcated plaque."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "IAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical MANAGEMENT."
+          },
+          {
+            "type": "bullet",
+            "text": "Warm gloves, thick socks, and slippers ¢ Discontinue smoking"
+          },
+          {
+            "type": "paragraph",
+            "text": "Figure 22-18 Perniosis."
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "paragraph",
+            "text": "¢ Clinical."
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "bullet",
+            "text": "Clinical"
+          },
+          {
+            "type": "subheading",
+            "text": "~ MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "RARELY"
+          },
+          {
+            "type": "paragraph",
+            "text": "Exfoliative Dermatitis Toxic Epidermal Necr ‘"
+          },
+          {
+            "type": "bullet",
+            "text": "Staphylococcal Bealded Skin goa | Exfoliative Dermatitis"
+          },
+          {
+            "type": "paragraph",
+            "text": "Less commonly, ED has been noted as a finding in the following skin disorders:"
+          },
+          {
+            "type": "paragraph",
+            "text": "DISTINGUISHING FEATURES* Other findings may include:"
+          },
+          {
+            "type": "bullet",
+            "text": "Lymphadenopathy, usually a reactive type (dermatopathic lymphadenopathy)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Other possible findings include:"
+          },
+          {
+            "type": "bullet",
+            "text": "Alopecia"
+          },
+          {
+            "type": "bullet",
+            "text": "Nail dystrophy"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "MANAGEMENT"
+          },
+          {
+            "type": "subheading",
+            "text": "=\" ALSO CONSIDER RARELY"
+          },
+          {
+            "type": "subheading",
+            "text": "DISTINGUISHING FEATURES"
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSIS"
+          },
+          {
+            "type": "subheading",
+            "text": "APPENDIX A"
+          },
+          {
+            "type": "subheading",
+            "text": "TOPICAL STEROIDS"
+          },
+          {
+            "type": "bullet",
+            "text": "Topical steroids are ineffective unless they are absorbed into the skin"
+          },
+          {
+            "type": "subheading",
+            "text": "TOPICAL AGENTS OVER-THE-COUNTER"
+          },
+          {
+            "type": "subheading",
+            "text": "COMBINED H1 AND H2 RECEPTOR ANTAGONIST"
+          },
+          {
+            "type": "subheading",
+            "text": "TOPICAL AGENTS"
+          },
+          {
+            "type": "paragraph",
+            "text": "For 6-mg tablets the dose is given below:"
+          }
+        ]
+      },
+      {
+        "id": "u9_s2",
+        "code": "9.2",
+        "title": "Vùng Sinh dục, Bẹn, Mông và Quanh hậu môn (Phần 2)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "SELECTED DRUGS AND THEIR INDICATIONS"
+          },
+          {
+            "type": "subheading",
+            "text": "TREATMENTS FOR SELECTED SKIN DISORDERS"
+          },
+          {
+            "type": "bullet",
+            "text": "Behcet syndrome: systemic steroids, azathioprine, cyclosporine, colchicine"
+          },
+          {
+            "type": "bullet",
+            "text": "Bowenoid papulosis: local excision, electrodesicca-"
+          },
+          {
+            "type": "bullet",
+            "text": "Kawasaki syndrome: current recommended therapy"
+          },
+          {
+            "type": "subheading",
+            "text": "APPENDIX B"
+          },
+          {
+            "type": "paragraph",
+            "text": "Diagnostic and Therapeutic Techniques."
+          },
+          {
+            "type": "subheading",
+            "text": "DIAGNOSTIC TECHNIQUES"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "label": "Chương 10",
+    "title": "Cẳng chân, Bàn chân và Phát ban Toàn thân",
+    "sections": [
+      {
+        "id": "u10_s1",
+        "code": "10.1",
+        "title": "Cẳng chân, Bàn chân và Phát ban Toàn thân",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "THERAPEUTIC TECHNIQUES"
+          },
+          {
+            "type": "paragraph",
+            "text": "390 Appendix B * Diagnostic and Therapeutic Techniques result."
+          },
+          {
+            "type": "paragraph",
+            "text": "Appendix B * Diagnostic and Therapeutic Techniques 391"
+          },
+          {
+            "type": "subheading",
+            "text": "APPENDIX C"
+          },
+          {
+            "type": "paragraph",
+            "text": "Management of Acne and Rosacea."
+          },
+          {
+            "type": "subheading",
+            "text": "ACNE"
+          },
+          {
+            "type": "paragraph",
+            "text": "bid, twice daily; qd, every day."
+          },
+          {
+            "type": "subheading",
+            "text": "ROSACEA"
+          },
+          {
+            "type": "paragraph",
+            "text": "Topical Therapies."
+          },
+          {
+            "type": "bullet",
+            "text": "Some of the topical medications used to treat acne"
+          },
+          {
+            "type": "paragraph",
+            "text": "are also very effective for rosacea (Table C-7)."
+          },
+          {
+            "type": "subheading",
+            "text": "(CTCL)"
+          },
+          {
+            "type": "subheading",
+            "text": "ISBN-13: 978-1-60547-746-6 ISBN-10: 1-60547-746-X"
+          }
+        ]
+      }
+    ]
+  }
+];

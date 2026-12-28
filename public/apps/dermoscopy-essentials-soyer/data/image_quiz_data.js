@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 1.2",
     "pageRef": "tr.9",
     "clinicalStem": "Hình ảnh soi da một nốt sắc tố nhỏ màu nâu trên lưng của bệnh nhân trưởng thành.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "4",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_109.jpg",
     "originalFigureCode": "Hình 4.1",
     "pageRef": "tr.11",
     "clinicalStem": "Hình ảnh soi da một nốt sắc tố vùng vai có ổ sẫm màu nhỏ ở trung tâm (vòng tròn trắng).",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "2",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_034.jpg",
     "originalFigureCode": "Hình 2.1",
     "pageRef": "tr.15",
     "clinicalStem": "Hình ảnh soi da một dát sắc tố vùng thân mình có vùng màu đen lệch tâm (vòng tròn trắng).",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "4",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_110.jpg",
     "originalFigureCode": "Hình 4.2",
     "pageRef": "tr.18",
     "clinicalStem": "Hình ảnh soi da một sẩn sắc tố màu nâu đỏ kích thước nhỏ trên chi dưới.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "5",
-    "imageFile": "img_026.jpg",
+    "imageFile": "img_148.jpg",
     "originalFigureCode": "Hình 5.1",
     "pageRef": "tr.20",
     "clinicalStem": "Hình ảnh soi da một mảng sắc tố đa màu sắc gồ nhẹ vùng thân mình.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "3",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_071.jpg",
     "originalFigureCode": "Hình 3.1",
     "pageRef": "tr.24",
     "clinicalStem": "Hình ảnh soi da một tổn thương sắc tố hình cung bất đối xứng với vùng trung tâm nhạt màu xám trắng (*).",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "7",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_216.jpg",
     "originalFigureCode": "Hình 7.1",
     "pageRef": "tr.14",
     "clinicalStem": "Hình ảnh soi da một tổn thương sắc tố – mạch máu có cấu trúc bất đối xứng.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "1",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 1.3",
     "pageRef": "tr.10",
     "clinicalStem": "Hình ảnh soi da một mảng dày sừng màu nâu sẫm bất đối xứng ở bệnh nhân lớn tuổi.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "3",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_072.jpg",
     "originalFigureCode": "Hình 3.2",
     "pageRef": "tr.14",
     "clinicalStem": "Hình ảnh soi da một tổn thương sắc tố đậm có nhiều cấu trúc bất thường rõ rệt.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "5",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_149.jpg",
     "originalFigureCode": "Hình 5.2",
     "pageRef": "tr.17",
     "clinicalStem": "Hình ảnh soi da một mảng sắc tố lớn có màu sắc đa dạng và đường viền không đều.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "chapter": "4",
     "id": "spot_12",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_111.jpg",
     "originalFigureCode": "Hình 4.3",
     "pageRef": "tr.19",
     "clinicalStem": "Hình ảnh soi da một nốt ruồi có cấu trúc tương đối đồng nhất trên bệnh nhân trẻ.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "5",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_150.jpg",
     "originalFigureCode": "Hình 5.3",
     "pageRef": "tr.21",
     "clinicalStem": "Hình ảnh soi da một tổn thương sắc tố có cả 3 tiêu chí báo động rõ rệt.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "4",
-    "imageFile": "img_030.jpg",
+    "imageFile": "img_112.jpg",
     "originalFigureCode": "Hình 4.4",
     "pageRef": "tr.22",
     "clinicalStem": "Hình ảnh soi da một nốt ruồi vùng thân mình đạt 1 điểm trên bảng kiểm 3 điểm.",

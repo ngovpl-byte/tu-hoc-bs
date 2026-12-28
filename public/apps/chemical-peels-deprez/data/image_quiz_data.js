@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Ch.8/5",
     "clinicalStem": "Quan sát vùng quanh miệng và cằm mịn màng, giảm rõ nếp nhăn tĩnh sau lột da hóa chất sâu.",
     "question": "Mức độ tái tạo da sâu nhất trong phân loại peel hóa học đạt tới lớp mô nào?",
@@ -19,7 +19,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_029.jpg",
     "originalFigureCode": "Ch.3",
     "clinicalStem": "Bàn tay đeo găng đang nhúng 2 tăm bông vào chén đựng dung dịch peel.",
     "question": "Mục đích của thao tác vắt bớt dung dịch trên tăm bông trước khi thoa lên da bệnh nhân?",
@@ -36,7 +36,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "3",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_054.jpg",
     "originalFigureCode": "Ch.8",
     "clinicalStem": "Bệnh nhân lớn tuổi có nhiều nếp nhăn sâu và lão hóa ánh sáng nặng vùng quanh miệng.",
     "question": "Chỉ định peel hóa học nào thường mang lại hiệu quả cải thiện rõ rệt nhất cho nếp nhăn rãnh sâu kiểu này?",
@@ -53,7 +53,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "4",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_104.jpg",
     "originalFigureCode": "Ch.5",
     "clinicalStem": "Ảnh mu bàn tay có da lão hóa mỏng và nhiều đốm tăng sắc tố.",
     "question": "Vì sao phải thận trọng hơn khi lột da hóa chất ở vùng mu bàn tay so với da mặt?",
@@ -70,7 +70,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "5",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_188.jpg",
     "originalFigureCode": "Ch.5",
     "clinicalStem": "Ảnh mu bàn tay với nhiều dát dày sừng ánh sáng và đồi mồi phẳng.",
     "question": "Vai trò chính của peel TCA nồng độ trung bình hoặc phối hợp điều trị trên tổn thương dày sừng ánh sáng?",
@@ -87,7 +87,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "5",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_189.jpg",
     "originalFigureCode": "Ch.5",
     "clinicalStem": "Vùng da ngực trên (décolleté) xuất hiện hồng ban đều sau thủ thuật lột da.",
     "question": "Khuyến cáo nào giúp giảm nguy cơ rối loạn sắc tố và sẹo khi peel vùng ngực trên?",
@@ -104,7 +104,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "5",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_190.jpg",
     "originalFigureCode": "Ch.5",
     "clinicalStem": "Vùng bụng được băng kín màng nylon sau khi bôi dung dịch tái tạo điều trị rạn da.",
     "question": "Việc băng kín (occlusion) sau khi thoa dung dịch peel tạo ra thay đổi dược động học gì?",
@@ -121,7 +121,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "6",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_234.jpg",
     "originalFigureCode": "Ch.5/6",
     "clinicalStem": "Hình ảnh bong vảy và hồng ban vùng ngực trên trong giai đoạn hồi phục sau peel TCA.",
     "question": "Hướng dẫn chăm sóc quan trọng nhất khi bệnh nhân đang ở giai đoạn bong vảy này?",
@@ -138,7 +138,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "7",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_294.jpg",
     "originalFigureCode": "Ch.7/8",
     "clinicalStem": "Bệnh nhân cao tuổi lão hóa ánh sáng nặng toàn mặt trước khi lập kế hoạch peel sâu bằng phenol.",
     "question": "Cơ quan nào BẮT BUỘC phải được theo dõi điện tâm đồ (ECG) liên tục khi thực hiện peel phenol toàn mặt?",
@@ -155,7 +155,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "8",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_367.jpg",
     "originalFigureCode": "Ch.8",
     "clinicalStem": "Bệnh nhân được dán kín mặt bằng băng dính chống thấm sau peel sâu toàn mặt.",
     "question": "Mục đích của mặt nạ băng kín chống thấm 24 giờ sau peel phenol cổ điển?",
@@ -172,7 +172,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "8",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_368.jpg",
     "originalFigureCode": "Ch.8",
     "clinicalStem": "Mô phỏng tiêm phong bế thần kinh vùng mặt trước thủ thuật peel sâu.",
     "question": "Lợi ích chính của phong bế thần kinh vùng mặt (V1, V2, V3) trong peel phenol?",
@@ -189,7 +189,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "9",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_448.jpg",
     "originalFigureCode": "Ch.8/9",
     "clinicalStem": "Bệnh nhân sưng nề và phủ lớp bột màu vàng (bismuth subgallate — BSG) sau peel sâu bằng phenol.",
     "question": "Tác dụng lâm sàng của bột bismuth subgallate (BSG) phủ trên vùng da sau peel sâu?",

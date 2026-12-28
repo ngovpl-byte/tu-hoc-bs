@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Ch.1",
     "clinicalStem": "Quan sát sơ đồ đầu tay cầm laser chiếu qua biểu bì xuống mạch máu trung bì kèm tia phun xanh.",
     "question": "Tia phun màu xanh (DCD cryogen spray) có vai trò chính gì trong an toàn laser?",
@@ -19,7 +19,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_007.jpg",
     "originalFigureCode": "Ch.2",
     "clinicalStem": "Bệnh nhân có mảng đỏ tím bẩm sinh vùng trán trước và sau điều trị laser mạch máu.",
     "question": "Loại laser được xem là lựa chọn đầu tay (tiêu chuẩn vàng) cho tổn thương này là gì?",
@@ -36,7 +36,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_008.jpg",
     "originalFigureCode": "Ch.2",
     "clinicalStem": "Bệnh nhân có giãn mao mạch, teo da và rối loạn sắc tố dạng lưới đối xứng vùng cổ – ngực trên.",
     "question": "Tên gọi của tổn thương này là gì?",
@@ -53,7 +53,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "3",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_028.jpg",
     "originalFigureCode": "Ch.3",
     "clinicalStem": "Quan sát mu bàn tay có nhiều dát nâu giới hạn rõ trên vùng da phơi nắng.",
     "question": "Chẩn đoán phù hợp nhất và bước sóng laser thường dùng để xử lý?",
@@ -70,7 +70,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_029.jpg",
     "originalFigureCode": "Ch.3",
     "clinicalStem": "Bệnh nhân đang đeo kính bảo vệ mắt kim loại khi điều trị mảng sắc tố lan tỏa đối xứng vùng má.",
     "question": "Vì sao trong điều trị sắc tố gần hốc mắt phải dùng kính kim loại (metal eye shield)?",
@@ -87,7 +87,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_041.jpg",
     "originalFigureCode": "Ch.4",
     "clinicalStem": "Ảnh so sánh trước – sau triệt lông bằng laser vùng môi trên và nách.",
     "question": "Lông ở pha sinh trưởng nào đáp ứng hiệu quả nhất với laser triệt lông?",
@@ -104,7 +104,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_042.jpg",
     "originalFigureCode": "Ch.4",
     "clinicalStem": "Quan sát vùng da có một ô chữ nhật sạch lông rõ rệt trên nền da nhiều lông.",
     "question": "Mục đích của việc bắn thử test patch như hình này trước khi điều trị toàn vùng?",
@@ -121,7 +121,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "4",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_043.jpg",
     "originalFigureCode": "Ch.4",
     "clinicalStem": "Trên cẳng tay bệnh nhân xuất hiện các dải giảm sắc tố hình chữ nhật xếp hàng (footprinting).",
     "question": "Nguyên nhân kỹ thuật điển hình gây ra biến chứng này sau IPL/laser?",
@@ -138,7 +138,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "5",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_063.jpg",
     "originalFigureCode": "Ch.5",
     "clinicalStem": "Ảnh mô học nhuộm H&E minh họa lớp biểu bì dày lên và tăng mật độ chất nền trung bì sau laser.",
     "question": "Biến đổi mô học này đặc trưng cho cơ chế tác dụng của nhóm thiết bị nào?",
@@ -155,7 +155,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "5",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_064.jpg",
     "originalFigureCode": "Ch.5",
     "clinicalStem": "Ảnh cận cảnh vùng đuôi mắt cải thiện rõ rệt các nếp nhăn tĩnh sau liệu trình tái tạo bề mặt.",
     "question": "Biến chứng cần phòng ngừa hàng đầu khi tái tạo bề mặt vùng quanh mắt ở người có tiền sử herpes?",
@@ -172,7 +172,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "6",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_078.jpg",
     "originalFigureCode": "Ch.6",
     "clinicalStem": "Ảnh so sánh cải thiện độ săn chắc vùng hàm dưới và nọng cằm không phẫu thuật.",
     "question": "Thiết bị năng lượng nào nhắm tới lớp SMAS (~4,5 mm) để nâng cơ không xâm lấn?",
@@ -189,7 +189,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "6",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_079.jpg",
     "originalFigureCode": "Ch.6",
     "clinicalStem": "Ảnh vùng đùi bên trước – sau điều trị cải thiện sần vỏ cam (cellulite) và săn chắc mô.",
     "question": "Cơ chế phối hợp thường dùng trong các thiết bị tạo đường nét cơ thể/cellulite không xâm lấn?",
@@ -206,7 +206,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "7",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_106.jpg",
     "originalFigureCode": "Ch.7",
     "clinicalStem": "Sơ đồ so sánh kim RF vi điểm có bọc cách điện (insulated) và không bọc cách điện (non-insulated).",
     "question": "Ưu điểm chính của kim RF vi điểm có bọc cách điện trên da tối màu (Fitzpatrick IV–VI)?",
@@ -223,7 +223,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "7",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_107.jpg",
     "originalFigureCode": "Ch.7",
     "clinicalStem": "Ảnh vùng nách sau nghiệm pháp tinh bột – iod (Minor's test) trước khi điều trị tăng tiết mồ hôi bằng RF vi điểm.",
     "question": "Vùng chuyển màu xanh tím đậm trên hình biểu thị điều gì?",

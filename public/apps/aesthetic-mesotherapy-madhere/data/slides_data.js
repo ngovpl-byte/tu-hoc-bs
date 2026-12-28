@@ -81,7 +81,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Điều trị cellulite hiệu quả phải tác động cả ba khâu: giảm phì đại mỡ, dẫn lưu phù nề và làm mềm vách xơ.",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_011.jpg",
     "imageCaption": "Biểu hiện lâm sàng điển hình của cellulite vùng đùi – mông",
     "speakerNotes": "Minh họa giải phẫu vách sợi giải thích sự khác biệt giới tính của cellulite."
   },
@@ -178,7 +178,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thiết bị hỗ trợ điện tử đặc biệt hữu ích khi thực hiện kỹ thuật Nappage diện rộng vùng đùi mông hoặc da đầu.",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_077.jpg",
     "imageCaption": "Thiết bị tiêm mesotherapy hỗ trợ điện tử giúp kiểm soát độ sâu chính xác",
     "speakerNotes": "Giới thiệu dụng cụ tiêm thủ công và tự động."
   },
@@ -290,7 +290,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tiêm tan mỡ chỉ định cho túi mỡ khu trú ở người cân đối hoặc thừa cân nhẹ, không thay thế giảm cân toàn thân.",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_120.jpg",
     "imageCaption": "Kết quả tạo hình đường nét bụng, hông và đùi sau liệu trình tiêm tan mỡ",
     "speakerNotes": "Quy trình đánh dấu và chia lưới tiêm tan mỡ."
   },
@@ -426,7 +426,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cần tư vấn bệnh nhân kiên trì ít nhất 3–4 tháng để đánh giá rõ hiệu quả mọc tóc con mới.",
-    "imageFile": "img_041.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Cấu trúc vi thể sợi tóc và các lớp tế bào vỏ – tủy",
     "speakerNotes": "Ứng dụng mesotherapy trong điều trị rụng tóc."
   },

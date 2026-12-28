@@ -103,7 +103,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Các thủ thuật thẩm mỹ da hoạt động dựa trên nguyên lý tạo vi tổn thương có kiểm soát để kích hoạt chuỗi lành thương sinh lý.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hình 2.5: Mô học da lão hóa do ánh sáng (×20) cho thấy solar elastosis dày đặc ở lớp bì [tr.27]",
     "speakerNotes": "Liên hệ hình ảnh mô học solar elastosis với chiến lược phục hồi chất lượng da trước khi nâng cơ hoặc làm đầy."
   },
@@ -216,7 +216,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong Ca lâm sàng 3.1 (nam 32 tuổi), phối hợp 3 buổi (Botox → HA tuyến tính ngược → peel bề mặt) đưa điểm nếp nhăn từ độ 3 về độ 0.",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_007.jpg",
     "imageCaption": "Hình 3.6: Kỹ thuật tiêm tuyến tính ngược vùng trán bằng 1 ml HA độ nhớt thấp [tr.58]",
     "speakerNotes": "Nhấn mạnh trình tự xử lý: thư giãn cơ trước, làm đầy nếp tĩnh sau, rồi mới cải thiện bề mặt da."
   },
@@ -233,7 +233,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thang điểm đánh giá nếp nhăn khi nghỉ và khi cử động giúp lượng hóa tiến triển khách quan giữa các buổi.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_006.jpg",
     "imageCaption": "Hình 3.4: Kết quả Ca lâm sàng 3.1 trước (trên) và sau liệu trình 3 buổi (dưới) [tr.57]",
     "speakerNotes": "Lưu ý điều chỉnh liều botox vùng trán ở nam giới vừa đủ để không tạo cảm giác đơ cứng."
   },
@@ -250,7 +250,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi tiêm HA vùng hốc mắt, luôn cảnh giác biến chứng nặng nhất là tắc mạch ngược dòng gây hoại tử da và mù lòa.",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_008.jpg",
     "imageCaption": "Hình 4.3: Ranh giới bờ ổ mắt (Orbital rim) và điểm nối mi – má (Lid-cheek junction) [tr.64]",
     "speakerNotes": "Phân biệt tiêm sâu cho rãnh lệ thật sự và tiêm nông (cannula 28G) cho rãnh mi – má."
   },
@@ -284,7 +284,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thái dương có hệ mạch đa tầng phức tạp; thao tác chậm, đúng lớp giải phẫu giúp phòng ngừa mù lòa và liệt vận nhãn.",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_010.jpg",
     "imageCaption": "Hình 4.10: Ca 4.1 trước và sau tiêm 7,5 đơn vị botulinum mỗi bên vùng đuôi mắt [tr.73]",
     "speakerNotes": "Nhắc lại 4 mốc ranh giới giải phẫu của hố thái dương."
   },
@@ -301,7 +301,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong Ca 4.3 (nữ 40 tuổi), chỉ 1 buổi ion hóa plasma đã giúp săn chắc da mi trên – mi dưới và giảm nếp nhăn dưới mắt.",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_011.jpg",
     "imageCaption": "Hình 4.15: Ca 4.3 trước (trên) và sau 1 buổi ion hóa plasma vùng mi mắt (dưới) [tr.76]",
     "speakerNotes": "Nhấn mạnh bệnh nhân thoát vị mỡ mi trên nặng hoặc sụp mi thật sự vẫn cần phẫu thuật tạo hình mi."
   },
@@ -318,7 +318,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tay không thuận phải bóp nhẹ hai bên thành xương mũi khi tiêm sống mũi để ngăn HA lan vào rãnh lệ và mi dưới.",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_018.jpg",
     "imageCaption": "Hình 5.1: Giải phẫu cơ, hệ động tĩnh mạch và thần kinh vùng mũi [tr.81]",
     "speakerNotes": "Giải thích vì sao mọi mạch máu lớn của mũi tập trung hai bên, khiến đường giữa trên màng xương là mặt phẳng an toàn nhất."
   },
@@ -350,7 +350,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dấu hiệu cảnh báo đỏ: đầu mũi trắng nhợt ngay lúc tiêm là biểu hiện chèn ép hoặc tắc mạch cần dừng ngay và xử trí khẩn cấp.",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_019.jpg",
     "imageCaption": "Hình 5.8: Ca 5.1 tiêm tuyến tính ngược sống mũi và bolus đầu mũi – trụ mũi (1 ml HA) [tr.87]",
     "speakerNotes": "So sánh ca 5.1 (img_013) và ca 5.2 (img_014) về vị trí bolus trụ mũi."
   },
@@ -367,7 +367,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Làm đầy vùng má giúp nâng đỡ gián tiếp rãnh mũi má và đường viền hàm trước khi phải tiêm trực tiếp vào rãnh dưới.",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_032.jpg",
     "imageCaption": "Hình 6.2(c): Tương quan khoang mỡ má nông (vàng) và sâu (xanh) [tr.92]",
     "speakerNotes": "Nhấn mạnh yêu cầu bệnh nhân phải ngồi thẳng trong suốt quá trình đánh giá và tiêm má."
   },
@@ -384,7 +384,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phối hợp tiêm sâu trên màng xương tạo trụ nâng và tiêm nông đan chéo ở điểm gò má giúp tránh lồi lõm bề mặt.",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_033.jpg",
     "imageCaption": "Hình 6.7: Định vị 3 sợi chỉ gai hai chiều vùng má (IN 1–3, OUT 1–3) [tr.94]",
     "speakerNotes": "Giải thích sự khác biệt giữa tái định vị 3 chiều bằng chỉ hai chiều và kéo 2 chiều đơn thuần."
   },
@@ -401,7 +401,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong Ca 6.1, luôn phục hồi nền thể tích sâu bằng filler trước khi đặt chỉ và tái tạo bề mặt da.",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_034.jpg",
     "imageCaption": "Hình 6.10: Ca 6.1 tiêm 1,5 ml HA dưới mắt và 3 ml HA má theo tuyến tính ngược & bolus [tr.97]",
     "speakerNotes": "Phân tích sự kết hợp hai loại HA khác tính chất lưu biến trên cùng một bệnh nhân."
   },
@@ -418,7 +418,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Điểm Yonsei ức chế đồng thời 3 cơ nâng môi: levator labii superioris, LLSAN và zygomaticus minor.",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_053.jpg",
     "imageCaption": "Hình 7.1(a): Hệ cơ biểu cảm vùng quanh miệng [tr.103]",
     "speakerNotes": "Nhắc lại nguy cơ rối loạn phát âm nếu tiêm quá liều độc tố botulinum quanh miệng."
   },
@@ -450,7 +450,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở bệnh nhân lớn tuổi lão hóa độ 4, phải chia lộ trình thành nhiều buổi tuần tự thay vì cố nhồi quá nhiều filler trong 1 lần.",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_054.jpg",
     "imageCaption": "Hình 7.13: Ca 7.3 trước (trên) và sau liệu trình 4 buổi vùng quanh miệng (dưới) [tr.114]",
     "speakerNotes": "Minh họa tính thực tế của mục tiêu giảm từ độ 4 xuống độ 1–2 ở bệnh nhân 70 tuổi."
   },
@@ -482,7 +482,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Lựa chọn filler có G' cao giúp tạo độ nhô và chiều dài cằm tối ưu với lượng sản phẩm tiết kiệm.",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_067.jpg",
     "imageCaption": "Hình 8.6: Ca 8.1 trước (trên) và sau tạo hình môi (1 ml) + cằm nhọn (2 ml HA) [tr.123]",
     "speakerNotes": "So sánh kỹ thuật tạo cằm nhọn cho nữ (Ca 8.1) và tạo cằm vuông 2 củ bên cho nam chuyển giới (Ca 8.3)."
   },
@@ -499,7 +499,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nếu cằm vừa lúm đồng tiền vừa thiếu nhô, có thể phối hợp thư giãn cơ cằm bằng botulinum và tạo hình bằng HA.",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_068.jpg",
     "imageCaption": "Hình 8.9: Ca 8.2 điểm tiêm 4 đơn vị botulinum tại đường giữa cơ cằm [tr.125]",
     "speakerNotes": "Lưu ý biến chứng liệt cằm khi tiêm quá liều độc tố botulinum."
   },
@@ -516,7 +516,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bổ sung thể tích rãnh trước hàm và đường viền hàm giúp giữ mô mềm tốt hơn và làm mờ cảm giác chảy xệ.",
-    "imageFile": "img_030.jpg",
+    "imageFile": "img_079.jpg",
     "imageCaption": "Hình 9.1(c): Các khoang mỡ ảnh hưởng đến đường viền hàm và vùng cổ [tr.130]",
     "speakerNotes": "Giải thích quy luật tiêu xương bắt đầu từ tuổi 35 và cách giữ an toàn trước động mạch mặt."
   },
@@ -533,7 +533,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở vùng cổ, luôn tiêm botulinum làm giãn dải cơ platysma trước khi đặt chỉ nâng cơ để đạt độ bám và độ bền tốt hơn.",
-    "imageFile": "img_031.jpg",
+    "imageFile": "img_080.jpg",
     "imageCaption": "Hình 9.7: Ca 9.1 tiêm 25 đơn vị botulinum/bên (5 điểm × 5 U) điều trị phì đại cơ cắn [tr.135]",
     "speakerNotes": "Kết hợp minh họa Ca 9.1 (img_031) và Ca 9.2/9.4 (img_032, img_033, img_034)."
   },
@@ -550,7 +550,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Biến chứng đặc trưng cần lưu ý khi tiêm axit deoxycholic vùng dưới cằm gồm sưng nề mạnh, tổn thương thần kinh và rụng râu/tóc tại điểm tiêm.",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_081.jpg",
     "imageCaption": "Hình 9.13: Ca 9.4 cải thiện góc cổ – cằm sau tiêm botulinum cổ và chỉ chữ V [tr.139]",
     "speakerNotes": "Nhấn mạnh đánh giá xem cằm đôi là do mỡ thừa thật, da chùng hay thiếu khung xương cằm lùi."
   },
@@ -567,7 +567,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi nang tóc đã bị mô sẹo phá hủy hoàn toàn (rụng tóc gây sẹo), kích thích nội khoa hay PRP không còn tác dụng — cần cấy tóc hoặc SMP.",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_093.jpg",
     "imageCaption": "Hình 10.1: Chu kỳ phát triển nang tóc với nhú bì và chất nền tóc [tr.145]",
     "speakerNotes": "Nhấn mạnh quy tắc 5 ngày không gội đầu trước khi làm trichogram."
   },
@@ -584,7 +584,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong SMP, cấy mực quá sâu sẽ làm sắc tố di chuyển loang lổ, còn quá nông sẽ phai màu chỉ sau vài tuần.",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_094.jpg",
     "imageCaption": "Hình 10.7: Ca 10.4 cải thiện mật độ tóc sau 10 buổi GFIT (Norwood IV → III đỉnh) [tr.155]",
     "speakerNotes": "So sánh Ca 10.1 (SMP cho rụng tóc có sẹo, img_036) với Ca 10.4 (GFIT cho rụng tóc androgen còn nang tóc, img_037)."
   },
@@ -696,7 +696,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở vùng từng phẫu thuật/xạ trị có nguy cơ tổn thương thần kinh mặt cao (Ca 11.3), dịch chuyển khoang mỡ là giải pháp an toàn thay thế phẫu thuật bóc tách lớn.",
-    "imageFile": "img_039.jpg",
+    "imageFile": "img_099.jpg",
     "imageCaption": "Hình 11.4: Ca 11.1 nhìn nghiêng trước (trái) và sau dịch chuyển – tăng cường khoang mỡ + SVF (phải) [tr.163]",
     "speakerNotes": "Nhấn mạnh vai trò của tế bào gốc SVF và PRP trong cải thiện tỷ lệ sống của mảnh ghép mỡ."
   },
@@ -713,7 +713,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phẫu thuật tạo hình đặt lại nền móng cấu trúc, nhưng chăm sóc y học tái tạo và thủ thuật không xâm lấn mới giúp kết quả bền vững và tự nhiên theo thời gian.",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_100.jpg",
     "imageCaption": "Hình 11.8: Bệnh nhân 57 tuổi căng da SMAS mở rộng kết hợp duy trì không phẫu thuật: trước mổ (a), 2 năm (b), 4 năm sau (c) [tr.166]",
     "speakerNotes": "Tổng kết thông điệp xuyên suốt toàn sách: phối hợp đa mô thức phẫu thuật – nội khoa thẩm mỹ cá nhân hóa cho từng bệnh nhân."
   }

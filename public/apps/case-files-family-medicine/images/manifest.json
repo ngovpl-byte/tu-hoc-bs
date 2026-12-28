@@ -1,56 +1,92 @@
 [
   {
-    "file": "img_005.jpg",
-    "width": 704,
-    "height": 342,
-    "chapter": "2",
-    "figureCode": "Hình tr.170",
-    "caption": "Hình minh họa trang 170 — Tim mạch & Chuyển hóa Ngoại trú",
-    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Bal Reddy)."
+    "file": "fig_05_1a.jpg",
+    "width": 926,
+    "height": 666,
+    "chapter": "1",
+    "figureCode": "Hình 5–1 (Phần 1)",
+    "caption": "Lịch tiêm chủng khuyến nghị cho trẻ em và thanh thiếu niên từ 0 đến 18 tuổi — Hoa Kỳ, 2019 (Bảng 1).",
+    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Joel J. Heidelbaugh)."
   },
   {
-    "file": "img_006.jpg",
-    "width": 703,
-    "height": 277,
-    "chapter": "2",
-    "figureCode": "Hình tr.170",
-    "caption": "A | D | C",
-    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Bal Reddy)."
+    "file": "fig_05_1b.jpg",
+    "width": 926,
+    "height": 709,
+    "chapter": "1",
+    "figureCode": "Hình 5–1 (Phần 2)",
+    "caption": "Lịch tiêm chủng bổ sung (catch-up) cho trẻ em và thanh thiếu niên từ 4 tháng đến 18 tuổi tiêm muộn hoặc trễ lịch > 1 tháng (Bảng 2).",
+    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Joel J. Heidelbaugh)."
   },
   {
-    "file": "img_007.jpg",
-    "width": 604,
-    "height": 233,
+    "file": "fig_13_1.jpg",
+    "width": 761,
+    "height": 699,
     "chapter": "2",
-    "figureCode": "Hình tr.188",
-    "caption": "Hình minh họa trang 188 — Tim mạch & Chuyển hóa Ngoại trú",
-    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Bal Reddy)."
+    "figureCode": "Hình 13–1",
+    "caption": "Ví dụ lâm sàng về u hắc tố dạng nốt (nodular melanoma) với các biến đổi hình thái A, B, C, D.",
+    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Joel J. Heidelbaugh)."
   },
   {
-    "file": "img_008.jpg",
-    "width": 493,
-    "height": 340,
+    "file": "fig_15_1.jpg",
+    "width": 742,
+    "height": 249,
+    "chapter": "2",
+    "figureCode": "Hình 15–1",
+    "caption": "Bệnh lý mắt Graves, còn được gọi là dấu hiệu ánh nhìn tuyến giáp (thyroid stare) với co rút mi mắt trên.",
+    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Joel J. Heidelbaugh)."
+  },
+  {
+    "file": "fig_17_1.jpg",
+    "width": 742,
+    "height": 385,
+    "chapter": "2",
+    "figureCode": "Hình 17–1",
+    "caption": "Thuật toán tiếp cận và đánh giá chẩn đoán bệnh nhân tăng canxi máu.",
+    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Joel J. Heidelbaugh)."
+  },
+  {
+    "file": "fig_18_1.jpg",
+    "width": 756,
+    "height": 618,
+    "chapter": "2",
+    "figureCode": "Hình 18–1",
+    "caption": "Sơ đồ tiếp cận duy trì sức khỏe người cao tuổi (đánh giá ADL/IADL, phòng ngừa khiếm khuyết và lập kế hoạch chăm sóc cuối đời/DNAR).",
+    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Joel J. Heidelbaugh)."
+  },
+  {
+    "file": "fig_22_1.jpg",
+    "width": 499,
+    "height": 722,
     "chapter": "3",
-    "figureCode": "Hình tr.268",
-    "caption": "Hình minh họa trang 268 — Hô hấp & Tai Mũi Họng Thường gặp",
-    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Bal Reddy)."
+    "figureCode": "Hình 22–1",
+    "caption": "Viêm âm đạo do vi khuẩn: (A) Tế bào Clue (tế bào biểu mô phủ dày đặc vi khuẩn), (B) Tế bào biểu mô âm đạo bình thường.",
+    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Joel J. Heidelbaugh)."
   },
   {
-    "file": "img_009.jpg",
-    "width": 493,
-    "height": 302,
-    "chapter": "3",
-    "figureCode": "Hình tr.268",
-    "caption": "A | B",
-    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Bal Reddy)."
+    "file": "fig_46_1.jpg",
+    "width": 609,
+    "height": 448,
+    "chapter": "5",
+    "figureCode": "Hình 46–1",
+    "caption": "Diễn biến các dấu ấn huyết thanh học trong nhiễm virus viêm gan B (HBV) cấp tính.",
+    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Joel J. Heidelbaugh)."
   },
   {
-    "file": "img_010.jpg",
-    "width": 531,
-    "height": 253,
+    "file": "fig_46_2.jpg",
+    "width": 632,
+    "height": 352,
+    "chapter": "5",
+    "figureCode": "Hình 46–2",
+    "caption": "Diễn biến các dấu ấn huyết thanh học trong bệnh viêm gan B (HBV) mạn tính.",
+    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Joel J. Heidelbaugh)."
+  },
+  {
+    "file": "fig_57_1.jpg",
+    "width": 813,
+    "height": 471,
     "chapter": "6",
-    "figureCode": "Hình tr.672",
-    "caption": "LỚP 1 LỚP 2 LỚP 3 LỚP 4 | PHÂN LOẠI MALLAMPATI | LỚP 1: Vòm miệng mềm, họng, lưỡi gà, trụ mũi LỚP 2: Vòm miệng mềm, họng, một phần lưỡi gà L",
-    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Bal Reddy)."
+    "figureCode": "Hình 57–1",
+    "caption": "Phân loại Mallampati (Lớp 1 đến Lớp 4) đánh giá đường thở và nguy cơ ngưng thở khi ngủ do tắc nghẽn.",
+    "source": "Case Files: Family Medicine, 5th ed. (Eugene C. Toy, Donald Briscoe, Bruce Britton, Joel J. Heidelbaugh)."
   }
 ]

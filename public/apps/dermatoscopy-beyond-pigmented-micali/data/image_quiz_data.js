@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "2",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình 3.9c",
     "pageRef": "tr.13",
     "clinicalStem": "Bé trai 6 tuổi ngứa dữ dội về đêm, có các đường hầm nhỏ ở kẽ ngón tay. Hình ảnh videodermoscopy ở độ phóng đại X400 tại đầu một đường hang.",
@@ -26,7 +26,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "3",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_030.jpg",
     "originalFigureCode": "Hình 3.12–3.13",
     "pageRef": "tr.16",
     "clinicalStem": "Học sinh tiểu học ngứa da đầu vùng sau gáy. Hình ảnh videodermoscopy X80 khảo sát các cấu trúc màu trắng/nâu bám quanh thân tóc.",
@@ -50,7 +50,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "4",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_039.jpg",
     "originalFigureCode": "Hình 4.5",
     "pageRef": "tr.32",
     "clinicalStem": "Nam 32 tuổi thưa tóc dần vùng đỉnh đầu và hai bên trán thái dương. Hình ảnh trichoscopy vùng đỉnh ở độ phóng đại X20.",
@@ -74,7 +74,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "4",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_040.jpg",
     "originalFigureCode": "Hình 4.12–4.13",
     "pageRef": "tr.34",
     "clinicalStem": "Bệnh nhân nữ 24 tuổi xuất hiện đột ngột mảng rụng tóc tròn nhẵn không sẹo vùng chẩm. Hình ảnh trichoscopy X20–X70 tại rìa mảng rụng.",
@@ -98,7 +98,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "4",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_041.jpg",
     "originalFigureCode": "Hình 4.32–4.34",
     "pageRef": "tr.40",
     "clinicalStem": "Nam 40 tuổi có mảng sẹo rụng tóc cứng ở đỉnh đầu kèm nhiều mụn mủ tái phát và nhiều sợi tóc mọc chụm từ một lỗ nang. Trichoscopy X20–X40.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "5",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_075.jpg",
     "originalFigureCode": "Hình 5.3",
     "pageRef": "tr.47",
     "clinicalStem": "Bệnh nhân nữ 52 tuổi than phiền móng tay yếu, dễ tách lớp và sẫm màu ở đầu móng. Hình ảnh soi da bản móng độ phóng đại X20.",
@@ -146,7 +146,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "6",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_099.jpg",
     "originalFigureCode": "Hình 6.7–6.8",
     "pageRef": "tr.55",
     "clinicalStem": "Mảng hồng đỏ giới hạn rõ phủ vảy trắng bạc ở khuỷu tay. Sau khi bóc nhẹ vảy, hình ảnh soi mao mạch bằng video độ phóng đại X200 thu được như hình.",
@@ -170,7 +170,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "7",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_133.jpg",
     "originalFigureCode": "Hình 6.35",
     "pageRef": "tr.71",
     "clinicalStem": "Bệnh nhân 55 tuổi có một sẩn đỏ hình vòm 10 mm ở cẳng chân, tồn tại nhiều tháng. Hình ảnh videodermoscopy X30.",
@@ -194,7 +194,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "7",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_134.jpg",
     "originalFigureCode": "Hình 6.39–6.40",
     "pageRef": "tr.73",
     "clinicalStem": "Tổn thương sùi nhỏ vùng sinh dục hậu môn ở người trưởng thành. Hình ảnh soi dương vật–âm hộ bằng ánh sáng phân cực (X20–X40).",
@@ -218,7 +218,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "8",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_172.jpg",
     "originalFigureCode": "Hình 6.69",
     "pageRef": "tr.83",
     "clinicalStem": "Phụ nữ 70 tuổi có mảng ban đỏ bong vảy dai dẳng ở cẳng chân, không đáp ứng kem bôi chống nấm và steroid. Hình ảnh soi da X10 và phóng đại chi tiết.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "8",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_173.jpg",
     "originalFigureCode": "Hình 6.73",
     "pageRef": "tr.86",
     "clinicalStem": "Sẩn đỏ phát triển nhanh và dễ chảy máu sau chấn thương nhẹ ở ngón tay. Hình ảnh soi da X10.",
@@ -266,7 +266,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "9",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_210.jpg",
     "originalFigureCode": "Hình 7.3–7.4",
     "pageRef": "tr.91",
     "clinicalStem": "Bệnh nhân có các sẩn đa giác màu tím rất ngứa ở mặt gấp cổ tay. Hình ảnh soi da độ phóng đại kỹ thuật số.",
@@ -290,7 +290,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "9",
-    "imageFile": "img_042.jpg",
+    "imageFile": "img_211.jpg",
     "originalFigureCode": "Hình 7.34",
     "pageRef": "tr.100",
     "clinicalStem": "Phụ nữ 45 tuổi có hội chứng Raynaud nặng và dày cứng da ngón tay. Hình ảnh soi mao mạch nếp gấp móng (VCP) độ phóng đại X200.",
@@ -314,7 +314,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "10",
-    "imageFile": "img_046.jpg",
+    "imageFile": "img_245.jpg",
     "originalFigureCode": "Hình 7.58",
     "pageRef": "tr.110",
     "clinicalStem": "Nam giới 62 tuổi có nhiều sẩn nhỏ màu vàng nhạt bóng, hơi lõm giữa ở vùng trán và thái dương (ảnh lâm sàng góc trái dưới). Hình ảnh soi da X10.",

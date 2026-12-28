@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 1.11",
     "pageRef": "tr.17",
     "clinicalStem": "Bệnh nhân da đen có các tổn thương ngứa vùng cổ để lại xen kẽ các vùng sẫm màu và nhạt màu sau giai đoạn viêm.",
@@ -26,7 +26,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 1.26a–b",
     "pageRef": "tr.27",
     "clinicalStem": "Trẻ em có mảng rụng tóc đóng vảy trắng xám trên da đầu (a) và hình ảnh tương ứng khi chiếu đèn Wood trong phòng tối (b).",
@@ -50,7 +50,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_031.jpg",
     "originalFigureCode": "Hình 2.3–2.4",
     "pageRef": "tr.36–37",
     "clinicalStem": "Bệnh nhân có tổn thương vùng mặt quanh rãnh mũi má kèm biến đổi dày móng, dày sừng dưới móng và bong móng.",
@@ -74,7 +74,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "2",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_032.jpg",
     "originalFigureCode": "Hình 2.23",
     "pageRef": "tr.47",
     "clinicalStem": "Bệnh nhân da đen xuất hiện các dát nhạt màu quanh miệng và cằm, không ngứa, không bong vảy.",
@@ -98,7 +98,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_066.jpg",
     "originalFigureCode": "Hình 3.6–3.7",
     "pageRef": "tr.67",
     "clinicalStem": "Bệnh nhân có nhiều sẩn và mụn mủ nhỏ tập trung quanh miệng kèm vùng viền da sát môi được chừa lại, tiền sử bôi kem trị ngứa không rõ loại lên mặt.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "3",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_067.jpg",
     "originalFigureCode": "Hình 3.18",
     "pageRef": "tr.73",
     "clinicalStem": "Bệnh nhân xuất hiện đột ngột một mảng rụng tóc hình tròn nhẵn bóng, không có vảy, không sẹo, không ngứa đau.",
@@ -146,7 +146,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_127.jpg",
     "originalFigureCode": "Hình 4.4a",
     "pageRef": "tr.79",
     "clinicalStem": "Bệnh nhân có tổn thương sẩn tím ngứa ở cổ tay kèm biến đổi loạn dưỡng nặng ở các móng chân: bản móng mỏng, khía dọc sâu và tách nứt.",
@@ -170,7 +170,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "6",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_249.jpg",
     "originalFigureCode": "Hình 1.18a–b",
     "pageRef": "tr.20",
     "clinicalStem": "Bệnh nhân da sẫm màu có khối mô xơ cứng chắc gồ cao màu sẫm phát triển vượt ra ngoài đường mổ cũ hoặc tự phát kèm viền tăng sắc tố.",
@@ -194,7 +194,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "6",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_250.jpg",
     "originalFigureCode": "Hình 6.23",
     "pageRef": "tr.108",
     "clinicalStem": "Bệnh nhân lớn tuổi có tình trạng đỏ da toàn thân kéo dài, ngứa dữ dội, tăng sắc tố lan tỏa, hạch to và dày sừng lòng bàn tay.",
@@ -218,7 +218,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "8",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_340.jpg",
     "originalFigureCode": "Hình 8.3",
     "pageRef": "tr.126",
     "clinicalStem": "Bệnh nhân người châu Á có nhiều sẩn nhỏ dày sừng màu nâu sẫm xếp dày đặc, cực kỳ ngứa dọc mặt trước cẳng chân nhiều năm.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "8",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_341.jpg",
     "originalFigureCode": "Hình 8.15c",
     "pageRef": "tr.131",
     "clinicalStem": "Bệnh nhân da đen trẻ tuổi xuất hiện nhiều dát nhạt màu rải rác trên lưng, không vảy, sinh thiết cho thấy u hạt không bã đậu ở lớp hạ bì.",
@@ -266,7 +266,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "9",
-    "imageFile": "img_042.jpg",
+    "imageFile": "img_381.jpg",
     "originalFigureCode": "Hình 10.24",
     "pageRef": "tr.159",
     "clinicalStem": "Khối u sắc tố sẫm màu dạng nốt gồ cao phát triển nhanh trong vài tháng và dễ chảy máu tự phát.",
@@ -290,7 +290,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "10",
-    "imageFile": "img_047.jpg",
+    "imageFile": "img_454.jpg",
     "originalFigureCode": "Hình 12.18",
     "pageRef": "tr.184",
     "clinicalStem": "Bệnh nhân từng sống tại vùng nhiệt đới, xuất hiện nhiều nốt sần màu nâu nhạt–đỏ đồng bóng thâm nhiễm lan tỏa trên thân và mặt.",
@@ -314,7 +314,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "10",
-    "imageFile": "img_049.jpg",
+    "imageFile": "img_455.jpg",
     "originalFigureCode": "Hình 12.32",
     "pageRef": "tr.191",
     "clinicalStem": "Thanh niên có nhiều sẩn nhỏ màu hồng đỏ và mụn mủ ngứa tập trung quanh nang lông vùng ngực trước, không đáp ứng kháng sinh trị mụn thông thường.",

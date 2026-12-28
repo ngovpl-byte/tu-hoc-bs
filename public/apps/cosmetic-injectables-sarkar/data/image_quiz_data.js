@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 3 (Nhập môn)",
     "pageRef": "tr.xxii",
     "clinicalStem": "Sơ đồ cơ chế tác dụng ở mức độ phân tử tại khớp thần kinh cơ (neuromuscular junction) của một hoạt chất tiêm thẩm mỹ phổ biến.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 3 (Ch.2)",
     "pageRef": "tr.12",
     "clinicalStem": "Mô hình so sánh đáp ứng cơ học của hai loại gel chất làm đầy axit hyaluronic (HA) khi chịu tác động của lực nén và biến dạng trong mô.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "1",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 1 (Ch.3)",
     "pageRef": "tr.21",
     "clinicalStem": "Hình ảnh lâm sàng biến chứng thẩm mỹ ở vùng dưới mắt (rãnh lệ) sau khi tiêm chất làm đầy axit hyaluronic.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "2",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_010.jpg",
     "originalFigureCode": "Hình 13 (Ch.4)",
     "pageRef": "tr.36",
     "clinicalStem": "Sơ đồ giải phẫu hệ thống động mạch và tĩnh mạch vùng quanh hốc mắt trên mặt phẳng trước.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "2",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_011.jpg",
     "originalFigureCode": "Hình 18 (Ch.4)",
     "pageRef": "tr.40",
     "clinicalStem": "Sơ đồ giải phẫu chi phối vận động các cơ biểu cảm vùng mặt đi xuyên qua tuyến mang tai.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "3",
-    "imageFile": "img_075.jpg",
+    "imageFile": "img_027.jpg",
     "originalFigureCode": "Hình 1 (Ch.8)",
     "pageRef": "tr.73",
     "clinicalStem": "Sơ đồ minh họa vùng chi phối cảm giác da mặt và vị trí mốc giải phẫu để gây tê vùng.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "3",
-    "imageFile": "img_079.jpg",
+    "imageFile": "img_028.jpg",
     "originalFigureCode": "Hình 1A–F (Ch.9)",
     "pageRef": "tr.76",
     "clinicalStem": "Hình minh họa 6 kỹ thuật rải chất làm đầy cơ bản (A–F) bằng ống tiêm trong thực hành thẩm mỹ.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "4",
-    "imageFile": "img_087.jpg",
+    "imageFile": "img_062.jpg",
     "originalFigureCode": "Hình 1 (Ch.11)",
     "pageRef": "tr.86",
     "clinicalStem": "Sơ đồ mặt cắt đứng ngang (coronal) giải phẫu các lớp mô mềm và cấu trúc mạch – thần kinh vùng thái dương.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "5",
-    "imageFile": "img_118.jpg",
+    "imageFile": "img_084.jpg",
     "originalFigureCode": "Hình 2 (Ch.16)",
     "pageRef": "tr.114",
     "clinicalStem": "Hình ảnh lâm sàng vùng mũi và má trái của bệnh nhân xuất hiện biến chứng cấp tính sau tiêm chất làm đầy.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "6",
-    "imageFile": "img_128.jpg",
+    "imageFile": "img_110.jpg",
     "originalFigureCode": "Hình 2 (Ch.18)",
     "pageRef": "tr.124",
     "clinicalStem": "Hình ảnh lâm sàng đánh giá nếp nhăn vùng mặt dưới ở tư thế nghỉ của bệnh nhân trung niên.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "6",
-    "imageFile": "img_143.jpg",
+    "imageFile": "img_111.jpg",
     "originalFigureCode": "Hình 3 (Ch.20)",
     "pageRef": "tr.135",
     "clinicalStem": "Ảnh phẫu tích xác liên quan mạch máu và thần kinh quan trọng khi thực hiện tiêm tạo hình đường viền hàm dưới.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "7",
-    "imageFile": "img_170.jpg",
+    "imageFile": "img_138.jpg",
     "originalFigureCode": "Hình 5 (Ch.23)",
     "pageRef": "tr.156",
     "clinicalStem": "Hình ảnh lâm sàng vùng trán và gian mày ngay trong hoặc ngay sau thủ thuật tiêm chất làm đầy.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "7",
-    "imageFile": "img_181.jpg",
+    "imageFile": "img_139.jpg",
     "originalFigureCode": "Hình 3A–B (Ch.25)",
     "pageRef": "tr.174",
     "clinicalStem": "Ảnh chụp nghiệm pháp lâm sàng đánh giá hiệu quả trước và sau khi truyền độc tố botulinum hỗ trợ bằng laser phân đoạn ở lòng bàn tay.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "8",
-    "imageFile": "img_196.jpg",
+    "imageFile": "img_167.jpg",
     "originalFigureCode": "Hình 1A–D (Ch.29)",
     "pageRef": "tr.192",
     "clinicalStem": "Hệ thống phân loại 4 kiểu hình thái nếp nhăn khóe mắt (crow's feet lines - CFL) khi bệnh nhân cười tối đa.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "9",
-    "imageFile": "img_218.jpg",
+    "imageFile": "img_185.jpg",
     "originalFigureCode": "Hình 2 & Bảng 1 (Ch.32)",
     "pageRef": "tr.209",
     "clinicalStem": "Bảng và sơ đồ giải phẫu hệ thống các cơ vùng mũi liên quan đến chỉ định tiêm độc tố botulinum.",
@@ -302,7 +302,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_16",
     "chapter": "10",
-    "imageFile": "img_243.jpg",
+    "imageFile": "img_209.jpg",
     "originalFigureCode": "Hình 3A–C (Ch.36)",
     "pageRef": "tr.231",
     "clinicalStem": "Hình ảnh minh họa các phương án bố trí điểm tiêm độc tố botulinum vào vùng cằm (cơ mentalis).",
@@ -322,7 +322,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_17",
     "chapter": "11",
-    "imageFile": "img_258.jpg",
+    "imageFile": "img_237.jpg",
     "originalFigureCode": "Hình 3 (Ch.40)",
     "pageRef": "tr.249",
     "clinicalStem": "Hình ảnh biến chứng thẩm mỹ vùng trán – cung mày sau tiêm độc tố botulinum.",
@@ -342,7 +342,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_18",
     "chapter": "12",
-    "imageFile": "img_267.jpg",
+    "imageFile": "img_260.jpg",
     "originalFigureCode": "Hình 1A–B (Ch.42)",
     "pageRef": "tr.260",
     "clinicalStem": "Sơ đồ đối chiếu độ sâu đặt thuốc giữa hai kỹ thuật tiêm độc tố botulinum trên lát cắt mô học da – cơ.",

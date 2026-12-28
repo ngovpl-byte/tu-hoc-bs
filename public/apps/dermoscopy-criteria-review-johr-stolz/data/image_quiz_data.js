@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.9",
     "clinicalStem": "Hình ảnh soi da một mảng sắc tố nâu sẫm giới hạn rõ trên lưng bệnh nhân lớn tuổi.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "1",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.11",
     "clinicalStem": "Hình ảnh soi da một sẩn cứng màu nâu nhạt ở cẳng chân bệnh nhân nữ.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "1",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.15",
     "clinicalStem": "Hình ảnh soi da một nốt sắc tố nhỏ màu nâu cân đối trên thân mình.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "1",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.19",
     "clinicalStem": "Hình ảnh soi da một mảng hồng ban hơi đóng vảy trên cẳng chân người cao tuổi.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "1",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.21",
     "clinicalStem": "Hình ảnh bản móng có nhiều dải sắc tố dọc chạy từ gốc móng đến bờ tự do.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "1",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_007.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.22",
     "clinicalStem": "Hình ảnh bản móng có vùng biến màu vàng nâu sẫm kèm tổn thương bờ tự do.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "1",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_008.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.27",
     "clinicalStem": "Hình ảnh soi mao mạch vùng nếp móng ở một bệnh nhân có ban hồng vùng mặt nhạy cảm ánh sáng.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "2",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_089.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.38",
     "clinicalStem": "Hình ảnh soi da một mảng sắc tố nâu phẳng trên vùng gò má của bệnh nhân trung niên.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "2",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_090.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.48",
     "clinicalStem": "Hình ảnh soi da tổn thương sắc tố phẳng ở vùng da phơi nhiễm ánh nắng mặt.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "2",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_091.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.51",
     "clinicalStem": "Hình ảnh soi da một dát phẳng màu nâu sáng trên da tổn thương nắng.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "2",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_092.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.64",
     "clinicalStem": "Hình ảnh soi da một mảng dày sừng gồ cao màu nâu sẫm trên thân mình.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "2",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_093.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.70",
     "clinicalStem": "Hình ảnh soi da một nốt mềm nhô cao màu hồng nhạt ở vùng cổ.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "2",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_094.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.72",
     "clinicalStem": "Hình ảnh soi da một nốt hồng đỏ ít sắc tố phát triển nhanh trên chi.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "3",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_263.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.82",
     "clinicalStem": "Hình ảnh soi da một mảng sắc tố lớn không đều màu trên má bệnh nhân 88 tuổi.",
@@ -302,7 +302,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_16",
     "chapter": "3",
-    "imageFile": "img_023.jpg",
+    "imageFile": "img_264.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.94",
     "clinicalStem": "Hình ảnh soi da một mảng sắc tố bất đối xứng rõ trên thân mình người trưởng thành.",
@@ -322,7 +322,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_17",
     "chapter": "3",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_265.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.118",
     "clinicalStem": "Hình ảnh soi da một nốt màu hồng đỏ phát triển nhanh, gần như không thấy melanin đen.",
@@ -342,7 +342,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_18",
     "chapter": "3",
-    "imageFile": "img_030.jpg",
+    "imageFile": "img_266.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.140",
     "clinicalStem": "Hình ảnh soi da một mảng sắc tố có vùng trắng nhạt rộng và các chấm xám mịn rải rác.",
@@ -362,7 +362,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_19",
     "chapter": "3",
-    "imageFile": "img_033.jpg",
+    "imageFile": "img_267.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.180",
     "clinicalStem": "Hình ảnh soi da một mảng sắc tố lớn loang lổ trên lòng bàn chân người cao tuổi.",
@@ -382,7 +382,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_20",
     "chapter": "3",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_268.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.192",
     "clinicalStem": "Hình ảnh một nốt hồng đỏ bị loét gây phá hủy bản móng ở người lớn tuổi.",
@@ -402,7 +402,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_21",
     "chapter": "4",
-    "imageFile": "img_035.jpg",
+    "imageFile": "img_365.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.198",
     "clinicalStem": "Hình ảnh soi da một tổn thương sắc tố trên mặt có viền gồ nhẹ và mạch máu nổi rõ.",
@@ -422,7 +422,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_22",
     "chapter": "4",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_366.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.204",
     "clinicalStem": "Hình ảnh soi da một tổn thương sắc tố nhỏ vùng mặt có nhiều cụm tỏa tia ở rìa.",
@@ -442,7 +442,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_23",
     "chapter": "4",
-    "imageFile": "img_039.jpg",
+    "imageFile": "img_367.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.218",
     "clinicalStem": "Hình ảnh soi da một sẩn có vảy trên nền da mặt phơi nhiễm ánh nắng mạn tính.",
@@ -462,7 +462,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_24",
     "chapter": "4",
-    "imageFile": "img_041.jpg",
+    "imageFile": "img_368.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.224",
     "clinicalStem": "Hình ảnh soi da một mảng màu nâu xám có vảy nhẹ trên thân mình.",
@@ -482,7 +482,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_25",
     "chapter": "5",
-    "imageFile": "img_045.jpg",
+    "imageFile": "img_462.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.252",
     "clinicalStem": "Hình ảnh soi da các tổn thương hình tròn đối xứng trên cẳng chân phụ nữ 70 tuổi.",
@@ -502,7 +502,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_26",
     "chapter": "5",
-    "imageFile": "img_046.jpg",
+    "imageFile": "img_463.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.254",
     "clinicalStem": "Hình ảnh soi da vùng má đỏ mạn tính ở bệnh nhân lớn tuổi.",
@@ -522,7 +522,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_27",
     "chapter": "5",
-    "imageFile": "img_047.jpg",
+    "imageFile": "img_464.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.258",
     "clinicalStem": "Hình ảnh soi da một mảng đỏ vàng gồ nhẹ ở người phụ nữ 49 tuổi.",
@@ -542,7 +542,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_28",
     "chapter": "5",
-    "imageFile": "img_049.jpg",
+    "imageFile": "img_465.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.264",
     "clinicalStem": "Hình ảnh soi da một mảng hồng hình bầu dục trên thân mình bệnh nhân trẻ tuổi.",
@@ -562,7 +562,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_29",
     "chapter": "6",
-    "imageFile": "img_053.jpg",
+    "imageFile": "img_009.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.276",
     "clinicalStem": "Hình ảnh soi da đầu ở một bệnh nhân có mảng rụng tóc kèm vảy nhẹ.",
@@ -582,7 +582,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_30",
     "chapter": "6",
-    "imageFile": "img_056.jpg",
+    "imageFile": "img_010.jpg",
     "originalFigureCode": "",
     "pageRef": "tr.286",
     "clinicalStem": "Hình ảnh soi da đầu một bệnh nhân nam có vùng rụng tóc sẹo kèm vảy vàng và mụn mủ.",

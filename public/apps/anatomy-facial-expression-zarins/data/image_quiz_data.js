@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 1.2",
     "pageRef": "tr.12",
     "clinicalStem": "Hình minh họa địa hình học bề mặt xương sọ nhìn chính diện.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "1",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 1.3",
     "pageRef": "tr.20",
     "clinicalStem": "Minh họa giải phẫu khung xương xung quanh hốc mắt.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "1",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình 1.4",
     "pageRef": "tr.28",
     "clinicalStem": "So sánh trực diện và góc nghiêng giữa hai mẫu xương sọ trưởng thành khác giới.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "1",
-    "imageFile": "img_008.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình 1.5",
     "pageRef": "tr.30",
     "clinicalStem": "Chuỗi hình ảnh xương sọ ở các giai đoạn: sơ sinh, trẻ em, trưởng thành và cao tuổi.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "2",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_027.jpg",
     "originalFigureCode": "Hình 2.1",
     "pageRef": "tr.36",
     "clinicalStem": "Mô hình giải phẫu 3D hệ thống cơ vùng đầu nhìn thẳng.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "2",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_028.jpg",
     "originalFigureCode": "Hình 2.2",
     "pageRef": "tr.38",
     "clinicalStem": "Mô hình giải phẫu cơ vùng đầu quan sát từ góc nghiêng.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "2",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_029.jpg",
     "originalFigureCode": "Hình 2.3",
     "pageRef": "tr.51",
     "clinicalStem": "Sơ đồ phân chia các vùng giải phẫu bề mặt đầu và khuôn mặt có đánh số.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "2",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_030.jpg",
     "originalFigureCode": "Hình 2.4",
     "pageRef": "tr.54",
     "clinicalStem": "Hình minh họa co cơ vùng giữa hai cung mày tạo các nếp gấp dọc và ngang.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "3",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_053.jpg",
     "originalFigureCode": "Hình 3.1",
     "pageRef": "tr.56",
     "clinicalStem": "Mô hình mặt cắt vùng ổ mắt minh họa cơ kéo sụn mi trên.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "3",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_054.jpg",
     "originalFigureCode": "Hình 3.2",
     "pageRef": "tr.58",
     "clinicalStem": "Sơ đồ cơ vòng bao quanh khe mi và viền xương ổ mắt.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "3",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_055.jpg",
     "originalFigureCode": "Hình 3.3",
     "pageRef": "tr.60",
     "clinicalStem": "Minh họa trạng thái khe mi hơi thu hẹp và bờ mi dưới căng thẳng.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "3",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_056.jpg",
     "originalFigureCode": "Hình 3.4",
     "pageRef": "tr.62",
     "clinicalStem": "Hình giải phẫu nhãn cầu trong hốc mắt với các dải cơ gắn vào củng mạc.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "3",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_057.jpg",
     "originalFigureCode": "Hình 3.5",
     "pageRef": "tr.66",
     "clinicalStem": "Mô hình hai nhãn cầu quay đồng thời theo một hướng lên trên.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "3",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_058.jpg",
     "originalFigureCode": "Hình 3.6",
     "pageRef": "tr.71",
     "clinicalStem": "Minh họa trạng thái hai mi mắt khép kín nhẹ nhàng không nhăn mạnh quanh mắt.",
@@ -302,7 +302,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_16",
     "chapter": "4",
-    "imageFile": "img_022.jpg",
+    "imageFile": "img_079.jpg",
     "originalFigureCode": "Hình 4.1",
     "pageRef": "tr.74",
     "clinicalStem": "Mô hình giải phẫu các dải cơ mảnh phủ trên xương và sụn mũi.",
@@ -322,7 +322,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_17",
     "chapter": "4",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_080.jpg",
     "originalFigureCode": "Hình 4.2",
     "pageRef": "tr.76",
     "clinicalStem": "Hình cận cảnh cơ bám từ xương hàm trên tỏa xuống cánh mũi và môi trên.",
@@ -342,7 +342,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_18",
     "chapter": "4",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_081.jpg",
     "originalFigureCode": "Hình 4.3",
     "pageRef": "tr.78",
     "clinicalStem": "Minh họa hướng lực mở rộng hai cánh mũi sang bên.",
@@ -362,7 +362,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_19",
     "chapter": "4",
-    "imageFile": "img_026.jpg",
+    "imageFile": "img_082.jpg",
     "originalFigureCode": "Hình 4.4",
     "pageRef": "tr.80",
     "clinicalStem": "Sơ đồ hướng co thu hẹp vùng cánh mũi và ép nhẹ lỗ mũi.",
@@ -382,7 +382,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_20",
     "chapter": "5",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_106.jpg",
     "originalFigureCode": "Hình 5.1",
     "pageRef": "tr.86",
     "clinicalStem": "Hình giải phẫu dải cơ vòng bao quanh toàn bộ khe miệng.",
@@ -402,7 +402,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_21",
     "chapter": "5",
-    "imageFile": "img_029.jpg",
+    "imageFile": "img_107.jpg",
     "originalFigureCode": "Hình 5.2",
     "pageRef": "tr.88",
     "clinicalStem": "Minh họa bờ môi khép chặt, đường viền môi mỏng và căng lại.",
@@ -422,7 +422,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_22",
     "chapter": "5",
-    "imageFile": "img_031.jpg",
+    "imageFile": "img_108.jpg",
     "originalFigureCode": "Hình 5.3",
     "pageRef": "tr.94",
     "clinicalStem": "Minh họa dải cơ thành bên má kéo ngang khóe miệng tạo vết lõm nhẹ.",
@@ -442,7 +442,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_23",
     "chapter": "5",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_109.jpg",
     "originalFigureCode": "Hình 5.4",
     "pageRef": "tr.99",
     "clinicalStem": "Minh họa chuyển động đẩy nhô vùng da cằm và môi dưới lên trên.",
@@ -462,7 +462,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_24",
     "chapter": "5",
-    "imageFile": "img_034.jpg",
+    "imageFile": "img_110.jpg",
     "originalFigureCode": "Hình 5.5",
     "pageRef": "tr.103",
     "clinicalStem": "Hình giải phẫu dải cơ chéo đi từ xương gò má đến khóe miệng.",
@@ -482,7 +482,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_25",
     "chapter": "6",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_132.jpg",
     "originalFigureCode": "Hình 6.1",
     "pageRef": "tr.114",
     "clinicalStem": "Mô hình giải phẫu tấm cơ nông trải rộng phía trước và bên vùng cổ.",
@@ -502,7 +502,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_26",
     "chapter": "6",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_133.jpg",
     "originalFigureCode": "Hình 6.2",
     "pageRef": "tr.120",
     "clinicalStem": "Mô hình khối cơ dày, vuông chắc nằm ở mặt ngoài ngành lên xương hàm dưới.",
@@ -522,7 +522,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_27",
     "chapter": "7",
-    "imageFile": "img_042.jpg",
+    "imageFile": "img_158.jpg",
     "originalFigureCode": "Hình 7.1",
     "pageRef": "tr.128",
     "clinicalStem": "Hình cắt lớp giải phẫu các tầng mô mềm vùng mặt đánh số từ 1 đến 9.",
@@ -542,7 +542,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_28",
     "chapter": "7",
-    "imageFile": "img_043.jpg",
+    "imageFile": "img_159.jpg",
     "originalFigureCode": "Hình 7.2",
     "pageRef": "tr.129",
     "clinicalStem": "Bản đồ các khoang mỡ dưới da được tô màu phân biệt trên toàn khuôn mặt.",
@@ -562,7 +562,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_29",
     "chapter": "8",
-    "imageFile": "img_046.jpg",
+    "imageFile": "img_184.jpg",
     "originalFigureCode": "Hình 8.1",
     "pageRef": "tr.136",
     "clinicalStem": "Phân tích giải phẫu cơ và ảnh khuôn mặt của một biểu cảm tích cực.",
@@ -582,7 +582,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_30",
     "chapter": "8",
-    "imageFile": "img_050.jpg",
+    "imageFile": "img_185.jpg",
     "originalFigureCode": "Hình 8.2",
     "pageRef": "tr.170",
     "clinicalStem": "Phân tích giải phẫu một biểu cảm tiêu cực có nhăn sống mũi rõ rệt.",

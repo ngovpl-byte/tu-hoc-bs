@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "4",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_077.jpg",
     "originalFigureCode": "Hình 5.1",
     "pageRef": "tr.35",
     "clinicalStem": "Hình ảnh lâm sàng thiết bị hỗ trợ tiêm mesotherapy tự động đang được sử dụng trên vùng da điều trị.",
@@ -40,7 +40,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "4",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_078.jpg",
     "originalFigureCode": "Hình 5.2",
     "pageRef": "tr.36",
     "clinicalStem": "Hình ảnh cận cảnh loại kim tiêm đặc trưng trong thực hành mesotherapy cổ điển.",
@@ -58,7 +58,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "4",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_079.jpg",
     "originalFigureCode": "Hình 5.3",
     "pageRef": "tr.36",
     "clinicalStem": "Quan sát ảnh bác sĩ Michel Pistor thao tác với súng tiêm Pistormatic cầm tay.",
@@ -76,7 +76,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "4",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_080.jpg",
     "originalFigureCode": "Hình 5.7",
     "pageRef": "tr.38",
     "clinicalStem": "Quan sát bệnh nhân đứng được đánh dấu các đường đồng tâm trên vùng đùi trước thủ thuật.",
@@ -94,7 +94,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_081.jpg",
     "originalFigureCode": "Hình 5.8",
     "pageRef": "tr.39",
     "clinicalStem": "Quan sát ảnh nghiêng vùng bụng trước điều trị tiêm hủy mỡ/mesotherapy tạo đường nét.",
@@ -112,7 +112,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "6",
-    "imageFile": "img_016.jpg",
+    "imageFile": "img_120.jpg",
     "originalFigureCode": "Hình 7.6",
     "pageRef": "tr.55",
     "clinicalStem": "Ảnh đối chiếu trước và sau điều trị tạo hình cơ thể không phẫu thuật (NSBC) ở vùng mông – đùi và vùng bụng.",
@@ -130,7 +130,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "10",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_122.jpg",
     "originalFigureCode": "Hình 7.8",
     "pageRef": "tr.58",
     "clinicalStem": "Hình ảnh lâm sàng biến chứng da sau tiêm mesotherapy (A và B).",
@@ -148,7 +148,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "7",
-    "imageFile": "img_021.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 8.2",
     "pageRef": "tr.66",
     "clinicalStem": "Quan sát vùng mặt bệnh nhân lớn tuổi có rãnh mũi má sâu và bọng mắt dưới.",
@@ -166,7 +166,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "2",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_011.jpg",
     "originalFigureCode": "Hình 10.1",
     "pageRef": "tr.86",
     "clinicalStem": "Ảnh chụp lâm sàng mặt ngoài vùng đùi và mông của bệnh nhân nữ ở tư thế đứng.",
@@ -184,7 +184,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "9",
-    "imageFile": "img_041.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 12.2",
     "pageRef": "tr.114",
     "clinicalStem": "Sơ đồ cấu trúc giải phẫu vi thể của thân sợi tóc ở mức độ siêu cấu trúc.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "7",
-    "imageFile": "img_017.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình 8.5",
     "pageRef": "tr.72",
     "clinicalStem": "Ảnh trước và sau 3 tháng điều trị vùng nọng cằm và đường viền hàm dưới ở bệnh nhân có tích tụ mỡ dưới cằm.",
@@ -220,7 +220,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "8",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình 11.1",
     "pageRef": "tr.102",
     "clinicalStem": "Hình ảnh lâm sàng đánh giá vùng da mặt – cổ trước và sau liệu trình trẻ hóa da bề mặt bằng Mesolift.",

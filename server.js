@@ -99,6 +99,13 @@ async function createApp() {
       res.locals.maintenanceBanner = false;
       res.locals.isStatic = false;
       res.locals.staticPrefix = '/';
+      const reqHost = req.get('host');
+      if (reqHost && !/127\.0\.0\.1|localhost/i.test(reqHost)) {
+        const reqProto = String(req.headers['x-forwarded-proto'] || req.protocol || 'https').split(',')[0].trim();
+        res.locals.seoBaseUrl = `${reqProto}://${reqHost}`;
+      } else {
+        res.locals.seoBaseUrl = String(process.env.PUBLIC_BASE_URL || 'https://tu-hoc-bs.onrender.com').replace(/\/+$/, '');
+      }
 
       const settingsRows = await db.prepare('SELECT key, value FROM settings').all();
       const settings = {};

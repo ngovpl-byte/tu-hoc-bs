@@ -1,344 +1,5429 @@
 [
   {
-    "file": "img_002.jpg",
-    "width": 958,
-    "height": 1227,
+    "file": "img_001.jpg",
+    "width": 566,
+    "height": 205,
     "chapter": "1",
-    "figureCode": "Hình tr.24",
-    "caption": "Sources of arterial supply of face | Black: from internal carotid artery (via ophthalmic artery) | Red: from external carotid artery",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "figureCode": "Hình tr.3",
+    "caption": "Hình minh họa trang 3 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_002.jpg",
+    "width": 1200,
+    "height": 1124,
+    "chapter": "1",
+    "figureCode": "Hình tr.4",
+    "caption": "Hình minh họa trang 4 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_003.jpg",
-    "width": 908,
-    "height": 1221,
+    "width": 933,
+    "height": 1200,
     "chapter": "1",
-    "figureCode": "Hình tr.40",
-    "caption": "Axis (C2) | C3 | C4",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "figureCode": "Hình tr.7",
+    "caption": "Hình minh họa trang 7 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_004.jpg",
-    "width": 660,
-    "height": 1302,
-    "chapter": "2",
-    "figureCode": "Hình tr.56",
-    "caption": "1 Mũi | Hình chiếu trước bên Góc nhìn từ dưới lên",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 155,
+    "height": 155,
+    "chapter": "1",
+    "figureCode": "Hình tr.10",
+    "caption": "Hình minh họa trang 10 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_005.jpg",
-    "width": 842,
-    "height": 1219,
-    "chapter": "2",
-    "figureCode": "Hình tr.71",
-    "caption": "Xem thêm Hình 71, 123 | Phân khu trước | Hình chiếu cạnh",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 155,
+    "height": 155,
+    "chapter": "1",
+    "figureCode": "Hình tr.10",
+    "caption": "Hình minh họa trang 10 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_006.jpg",
-    "width": 934,
-    "height": 1275,
-    "chapter": "2",
-    "figureCode": "Hình tr.87",
-    "caption": "Prominence caused by superior horn of thyroid cartilage | Ary-epiglottic fold | Piriform fossa (recess) Cuneiform tubercle Fold over interna",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 155,
+    "height": 154,
+    "chapter": "1",
+    "figureCode": "Hình tr.10",
+    "caption": "Hình minh họa trang 10 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_007.jpg",
-    "width": 785,
-    "height": 1382,
-    "chapter": "2",
-    "figureCode": "Hình tr.103",
-    "caption": "Tĩnh mạch tuyến giáp trên | Conus elasticus | Vùng dưới thanh quản",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 155,
+    "height": 154,
+    "chapter": "1",
+    "figureCode": "Hình tr.10",
+    "caption": "Hình minh họa trang 10 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_008.jpg",
-    "width": 911,
-    "height": 1278,
-    "chapter": "3",
-    "figureCode": "Hình tr.117",
-    "caption": "Deep auricular artery | Stylomastoid artery Posterior tympanic branch of stylomastoid artery | Hình ảnh nhìn từ phía trong của thành bên",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 155,
+    "height": 155,
+    "chapter": "1",
+    "figureCode": "Hình tr.10",
+    "caption": "Hình minh họa trang 10 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_009.jpg",
-    "width": 905,
-    "height": 1033,
-    "chapter": "3",
-    "figureCode": "Hình tr.133",
-    "caption": "Reticular nucleus | CM | VPM",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 155,
+    "height": 155,
+    "chapter": "1",
+    "figureCode": "Hình tr.10",
+    "caption": "Hình minh họa trang 10 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_010.jpg",
-    "width": 825,
-    "height": 1217,
-    "chapter": "3",
-    "figureCode": "Hình tr.149",
-    "caption": "Dây thần kinh cột sống C4 | Cơ thang | Các sợi ly tâm",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 532,
+    "height": 606,
+    "chapter": "1",
+    "figureCode": "Hình tr.12",
+    "caption": "Hình minh họa trang 12 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_011.jpg",
-    "width": 812,
-    "height": 1211,
-    "chapter": "3",
-    "figureCode": "Hình tr.164",
-    "caption": "Động mạch trán- đáy giữa (trán- hốc mắt) | Động mạch thông trước (đã cắt) | Động mạch vân giữa xa (động mạch tái phát của Heubner)",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 532,
+    "height": 537,
+    "chapter": "1",
+    "figureCode": "Hình tr.12",
+    "caption": "Hình minh họa trang 12 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_012.jpg",
+    "width": 1070,
+    "height": 715,
+    "chapter": "1",
+    "figureCode": "Hình tr.13",
+    "caption": "Hình minh họa trang 13 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_013.jpg",
-    "width": 700,
-    "height": 1431,
-    "chapter": "4",
-    "figureCode": "Hình tr.197",
-    "caption": "Động mạch thắt lưng | Các động mạch xương cùng bên (hoặc giữa) Lưu ý: Tất cả các rễ thần kinh cột sống đều có các động mạch tủy sống hoặc độ",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 1200,
+    "height": 506,
+    "chapter": "1",
+    "figureCode": "Hình tr.18",
+    "caption": "Hình 2–3",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_014.jpg",
-    "width": 960,
-    "height": 1223,
-    "chapter": "5",
-    "figureCode": "Hình tr.215",
-    "caption": "Hạch nách sau (dưới xương bả vai) | Anterior axillary(pectoral) nodes | Pathway to anterior mediastinal nodes",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 1029,
+    "height": 1007,
+    "chapter": "1",
+    "figureCode": "Hình tr.22",
+    "caption": "Hình 1",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_015.jpg",
-    "width": 824,
-    "height": 981,
-    "chapter": "5",
-    "figureCode": "Hình tr.228",
-    "caption": "Spleen | 2 | Pleural reflection",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 992,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.23",
+    "caption": "Hình 2 Vùng đầu và cổ nông",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_016.jpg",
-    "width": 369,
-    "height": 464,
-    "chapter": "5",
-    "figureCode": "Hình tr.244",
-    "caption": "Tâm nhĩ phải | Cơ hoành | Gan",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 936,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.24",
+    "caption": "Hình minh họa trang 24 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_017.jpg",
-    "width": 700,
-    "height": 1282,
-    "chapter": "6",
-    "figureCode": "Hình tr.254",
-    "caption": "Van Đỉnh sau hai lá | Ủy ban đỉnh nhọn | Cơ nhú trước (đã cắt)",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 525,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.25",
+    "caption": "Hình minh họa trang 25 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_018.jpg",
-    "width": 926,
-    "height": 1301,
-    "chapter": "6",
-    "figureCode": "Hình tr.270",
-    "caption": "Lớn hơn nội tạng dây thần kinh | Các sợi thần kinh giao cảm dọc theo nhánh thực quản của động mạch vị trái | Đám rối thần kinh tạng và hạch ",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 835,
+    "height": 1158,
+    "chapter": "1",
+    "figureCode": "Hình tr.26",
+    "caption": "Hình minh họa trang 26 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_019.jpg",
-    "width": 960,
-    "height": 1215,
-    "chapter": "7",
-    "figureCode": "Hình tr.284",
-    "caption": "Interspinous plane | Right groin (inguinal region) | Pubis (hypogastric region)",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 670,
+    "height": 1139,
+    "chapter": "1",
+    "figureCode": "Hình tr.27",
+    "caption": "Hình minh họa trang 27 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_020.jpg",
-    "width": 776,
-    "height": 1187,
-    "chapter": "7",
-    "figureCode": "Hình tr.299",
-    "caption": "Transversalis fascia (cut) | Động mạch thượng vị nông (cắt) | Femoral artery",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 971,
+    "height": 904,
+    "chapter": "1",
+    "figureCode": "Hình tr.28",
+    "caption": "Hình minh họa trang 28 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_021.jpg",
-    "width": 960,
-    "height": 1133,
-    "chapter": "7",
-    "figureCode": "Hình tr.314",
-    "caption": "Longitudinal muscle of ileum | Fibers to papilla | Circular muscle of ileum",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 699,
+    "height": 1134,
+    "chapter": "1",
+    "figureCode": "Hình tr.29",
+    "caption": "Hình minh họa trang 29 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_022.jpg",
-    "width": 960,
-    "height": 836,
-    "chapter": "7",
-    "figureCode": "Hình tr.323",
-    "caption": "Hepatic portal vein | Right gastric artery | Supraduodenal artery",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 841,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.30",
+    "caption": "Hình minh họa trang 30 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_023.jpg",
-    "width": 960,
-    "height": 884,
-    "chapter": "8",
-    "figureCode": "Hình tr.338",
-    "caption": "Vagal branch from hepatic plexus to pyloric part of stomach | Hepatic plexus | Right gastric artery and plexus",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 439,
+    "height": 927,
+    "chapter": "1",
+    "figureCode": "Hình tr.31",
+    "caption": "Hình minh họa trang 31 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_024.jpg",
-    "width": 775,
-    "height": 1294,
-    "chapter": "8",
-    "figureCode": "Hình tr.354",
-    "caption": "Intersigmoid recess | Mạc treo đại tràng sigma | Ureters in female: superior view",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 862,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.32",
+    "caption": "Hình 11",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_025.jpg",
-    "width": 804,
-    "height": 696,
-    "chapter": "9",
-    "figureCode": "Hình tr.366",
-    "caption": "Bộ ba cổng | Tĩnh mạch cửa | Tĩnh mạch chủ dưới",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 467,
+    "height": 984,
+    "chapter": "1",
+    "figureCode": "Hình tr.33",
+    "caption": "Hình minh họa trang 33 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_026.jpg",
-    "width": 740,
-    "height": 499,
-    "chapter": "9",
-    "figureCode": "Hình tr.382",
-    "caption": "Puborectalis muscle (part of levator ani muscle) | Pubic bone (cut surface) Deep dorsal vein of clitoris Urethra | Vagina Rectum",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 433,
+    "height": 1035,
+    "chapter": "1",
+    "figureCode": "Hình tr.34",
+    "caption": "Hình minh họa trang 34 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_027.jpg",
-    "width": 697,
-    "height": 1102,
-    "chapter": "9",
-    "figureCode": "Hình tr.398",
-    "caption": "Phần nằm ngang của màng cân mu cổ tử cung nâng đỡ bàng quang và âm đạo. | Phần thẳng đứng của âm đạo | Urethra",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 545,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.35",
+    "caption": "Hình 14 Xương và dây chằng",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_028.jpg",
-    "width": 960,
-    "height": 1269,
-    "chapter": "9",
-    "figureCode": "Hình tr.413",
-    "caption": "Perineal raphe | Peri-anal tissues (including external anal sphincter muscle) | Đã phát triển hoàn chỉnh",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 666,
+    "height": 1036,
+    "chapter": "1",
+    "figureCode": "Hình tr.36",
+    "caption": "Hình minh họa trang 36 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_029.jpg",
-    "width": 937,
-    "height": 1309,
-    "chapter": "9",
-    "figureCode": "Hình tr.427",
-    "caption": "Internal iliac artery | Phân chia sau Phân khu trước | ống bịt cơ bịt trong cơ nâng hậu môn",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 731,
+    "height": 1170,
+    "chapter": "1",
+    "figureCode": "Hình tr.37",
+    "caption": "Hình minh họa trang 37 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_030.jpg",
-    "width": 928,
-    "height": 672,
-    "chapter": "9",
-    "figureCode": "Hình tr.443",
-    "caption": "Dây thần kinh tọa bên phải | Cơ mông lớn cơ bịt trong | Obturator internus muscle",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 934,
+    "height": 1125,
+    "chapter": "1",
+    "figureCode": "Hình tr.38",
+    "caption": "Hình 17",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_031.jpg",
-    "width": 702,
-    "height": 1289,
-    "chapter": "10",
-    "figureCode": "Hình tr.461",
-    "caption": "Cơ tam đầu cánh tay (đầu bên) | Cơ lưng rộng | Cơ răng cưa trước",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 981,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.39",
+    "caption": "Hình minh họa trang 39 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_032.jpg",
-    "width": 879,
-    "height": 1295,
-    "chapter": "10",
-    "figureCode": "Hình tr.469",
-    "caption": "Superficial layer | Lateral epicondyle of humerus | Lateral antebrachial cutaneous nerve",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 892,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.40",
+    "caption": "Hình 19",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_033.jpg",
-    "width": 484,
-    "height": 1246,
-    "chapter": "10",
-    "figureCode": "Hình tr.484",
-    "caption": "Dây chằng cổ tay lòng bàn tay (liền mạch với màng giữ gân duỗi) | (continuous with extensor retinaculum) | màng gân lòng bàn tay",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 768,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.41",
+    "caption": "Hình minh họa trang 41 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_034.jpg",
-    "width": 380,
-    "height": 694,
-    "chapter": "10",
-    "figureCode": "Hình tr.496",
-    "caption": "Mỏm trâm quay | Mặt trăng xương đốt bàn tay thứ nhất | Hình chiếu cạnh",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 1035,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.42",
+    "caption": "Hình 21",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_035.jpg",
-    "width": 787,
-    "height": 1257,
-    "chapter": "10",
-    "figureCode": "Hình tr.512",
-    "caption": "Nhánh vận động tái phát của dây thần kinh giữa đến các cơ vùng mô cái. | Các nhánh ngón tay chung của dây thần kinh giữa | Các nhánh ngón ta",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 867,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.43",
+    "caption": "Hình 22",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_036.jpg",
-    "width": 835,
-    "height": 1305,
-    "chapter": "11",
-    "figureCode": "Hình tr.531",
-    "caption": "Thân xương ngồi | Củ ngồi | Rễ xương ngồi",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 935,
+    "height": 1169,
+    "chapter": "1",
+    "figureCode": "Hình tr.44",
+    "caption": "Hình 23",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_037.jpg",
-    "width": 960,
-    "height": 1234,
-    "chapter": "11",
-    "figureCode": "Hình tr.545",
-    "caption": "Sartorius cơ bắp (cắt) | Động mạch gối trong trên (xuất phát từ động mạch khoeo) | Động mạch gối trong dưới (xuất phát từ động mạch khoeo)",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 650,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.45",
+    "caption": "Hình minh họa trang 45 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_038.jpg",
-    "width": 768,
-    "height": 1314,
-    "chapter": "11",
-    "figureCode": "Hình tr.560",
-    "caption": "Flexor hallucis longus muscle | Extensor hallucis longus muscle | Tấm 502",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 842,
+    "height": 1184,
+    "chapter": "1",
+    "figureCode": "Hình tr.46",
+    "caption": "Hình minh họa trang 46 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_039.jpg",
-    "width": 491,
-    "height": 1298,
-    "chapter": "11",
-    "figureCode": "Hình tr.575",
-    "caption": "Khai triển tensor | Các nhánh ngón tay lưng của dây thần kinh mác sâu (dây thần kinh mác) | Các nhánh ngón tay lưng của dây thần kinh mác nô",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "width": 659,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.47",
+    "caption": "Hình 26 Cổ",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   },
   {
     "file": "img_040.jpg",
+    "width": 881,
+    "height": 972,
+    "chapter": "1",
+    "figureCode": "Hình tr.48",
+    "caption": "Hình minh họa trang 48 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_041.jpg",
+    "width": 916,
+    "height": 791,
+    "chapter": "1",
+    "figureCode": "Hình tr.49",
+    "caption": "Hình minh họa trang 49 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_042.jpg",
+    "width": 885,
+    "height": 924,
+    "chapter": "1",
+    "figureCode": "Hình tr.50",
+    "caption": "Hình 29",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_043.jpg",
+    "width": 935,
+    "height": 1101,
+    "chapter": "1",
+    "figureCode": "Hình tr.51",
+    "caption": "Hình minh họa trang 51 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_044.jpg",
+    "width": 956,
+    "height": 931,
+    "chapter": "1",
+    "figureCode": "Hình tr.52",
+    "caption": "Hình minh họa trang 52 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_045.jpg",
+    "width": 680,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.53",
+    "caption": "Hình minh họa trang 53 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_046.jpg",
+    "width": 576,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.54",
+    "caption": "Hình minh họa trang 54 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_047.jpg",
+    "width": 642,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.55",
+    "caption": "Hình minh họa trang 55 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_048.jpg",
+    "width": 608,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.56",
+    "caption": "Hình minh họa trang 56 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_049.jpg",
+    "width": 787,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.57",
+    "caption": "Hình minh họa trang 57 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_050.jpg",
+    "width": 599,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.58",
+    "caption": "Hình 37",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_051.jpg",
+    "width": 669,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.59",
+    "caption": "Hình minh họa trang 59 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_052.jpg",
+    "width": 962,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.60",
+    "caption": "Hình minh họa trang 60 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_053.jpg",
+    "width": 836,
+    "height": 869,
+    "chapter": "1",
+    "figureCode": "Hình tr.61",
+    "caption": "Hình minh họa trang 61 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_054.jpg",
+    "width": 844,
+    "height": 858,
+    "chapter": "1",
+    "figureCode": "Hình tr.62",
+    "caption": "Hình minh họa trang 62 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_055.jpg",
+    "width": 871,
+    "height": 786,
+    "chapter": "1",
+    "figureCode": "Hình tr.63",
+    "caption": "Hình minh họa trang 63 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_056.jpg",
+    "width": 664,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.64",
+    "caption": "Hình minh họa trang 64 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_057.jpg",
+    "width": 721,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.65",
+    "caption": "Hình minh họa trang 65 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_058.jpg",
+    "width": 586,
+    "height": 1008,
+    "chapter": "1",
+    "figureCode": "Hình tr.66",
+    "caption": "Hình minh họa trang 66 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_059.jpg",
+    "width": 805,
+    "height": 759,
+    "chapter": "1",
+    "figureCode": "Hình tr.67",
+    "caption": "Hình minh họa trang 67 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_060.jpg",
+    "width": 1000,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.68",
+    "caption": "Hình minh họa trang 68 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_061.jpg",
+    "width": 884,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.69",
+    "caption": "Hình minh họa trang 69 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_062.jpg",
+    "width": 840,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.70",
+    "caption": "Hình minh họa trang 70 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_063.jpg",
+    "width": 828,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.71",
+    "caption": "Hình minh họa trang 71 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_064.jpg",
+    "width": 847,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.72",
+    "caption": "Hình minh họa trang 72 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_065.jpg",
+    "width": 1030,
+    "height": 845,
+    "chapter": "1",
+    "figureCode": "Hình tr.73",
+    "caption": "Hình minh họa trang 73 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_066.jpg",
+    "width": 1064,
+    "height": 1059,
+    "chapter": "1",
+    "figureCode": "Hình tr.74",
+    "caption": "Hình minh họa trang 74 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_067.jpg",
+    "width": 1066,
+    "height": 1159,
+    "chapter": "1",
+    "figureCode": "Hình tr.75",
+    "caption": "Hình minh họa trang 75 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_068.jpg",
+    "width": 1085,
+    "height": 772,
+    "chapter": "1",
+    "figureCode": "Hình tr.76",
+    "caption": "Hình minh họa trang 76 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_069.jpg",
+    "width": 988,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.77",
+    "caption": "Hình 56 Vùng miệng",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_070.jpg",
+    "width": 634,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.78",
+    "caption": "Hình minh họa trang 78 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_071.jpg",
+    "width": 993,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.79",
+    "caption": "Hình minh họa trang 79 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_072.jpg",
+    "width": 967,
+    "height": 1175,
+    "chapter": "1",
+    "figureCode": "Hình tr.80",
+    "caption": "Hình minh họa trang 80 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_073.jpg",
+    "width": 837,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.81",
+    "caption": "Hình minh họa trang 81 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_074.jpg",
+    "width": 988,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.82",
+    "caption": "Hình 61",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_075.jpg",
+    "width": 1012,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.83",
+    "caption": "Hình minh họa trang 83 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_076.jpg",
+    "width": 869,
+    "height": 1200,
+    "chapter": "1",
+    "figureCode": "Hình tr.84",
+    "caption": "Hình minh họa trang 84 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_077.jpg",
+    "width": 745,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.85",
+    "caption": "Hình minh họa trang 85 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_078.jpg",
+    "width": 657,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.86",
+    "caption": "Hình minh họa trang 86 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_079.jpg",
+    "width": 879,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.87",
+    "caption": "Hình minh họa trang 87 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_080.jpg",
+    "width": 753,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình minh họa trang 88 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_081.jpg",
+    "width": 947,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.89",
+    "caption": "Hình minh họa trang 89 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_082.jpg",
+    "width": 633,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.90",
+    "caption": "Hình minh họa trang 90 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_083.jpg",
+    "width": 802,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.91",
+    "caption": "Hình minh họa trang 91 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_084.jpg",
+    "width": 764,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.92",
+    "caption": "Hình minh họa trang 92 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_085.jpg",
+    "width": 763,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.93",
+    "caption": "Hình minh họa trang 93 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_086.jpg",
+    "width": 770,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.94",
+    "caption": "Hình minh họa trang 94 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_087.jpg",
+    "width": 815,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.95",
+    "caption": "Hình minh họa trang 95 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_088.jpg",
+    "width": 965,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.96",
+    "caption": "Hình minh họa trang 96 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_089.jpg",
+    "width": 812,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.97",
+    "caption": "Hình minh họa trang 97 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_090.jpg",
+    "width": 634,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.98",
+    "caption": "Hình minh họa trang 98 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_091.jpg",
+    "width": 563,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.99",
+    "caption": "Hình minh họa trang 99 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_092.jpg",
+    "width": 858,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.100",
+    "caption": "Hình minh họa trang 100 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_093.jpg",
+    "width": 971,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.101",
+    "caption": "Hình minh họa trang 101 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_094.jpg",
+    "width": 900,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.102",
+    "caption": "Hình minh họa trang 102 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_095.jpg",
+    "width": 681,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.103",
+    "caption": "Hình minh họa trang 103 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_096.jpg",
+    "width": 659,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.104",
+    "caption": "Hình minh họa trang 104 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_097.jpg",
+    "width": 560,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.105",
+    "caption": "Hình minh họa trang 105 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_098.jpg",
+    "width": 510,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.106",
+    "caption": "Hình minh họa trang 106 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_099.jpg",
+    "width": 458,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.107",
+    "caption": "Hình minh họa trang 107 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_100.jpg",
+    "width": 532,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình minh họa trang 108 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_101.jpg",
+    "width": 507,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.109",
+    "caption": "Hình minh họa trang 109 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_102.jpg",
+    "width": 922,
+    "height": 1119,
+    "chapter": "2",
+    "figureCode": "Hình tr.110",
+    "caption": "Hình minh họa trang 110 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_103.jpg",
+    "width": 1055,
+    "height": 740,
+    "chapter": "2",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình minh họa trang 111 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_104.jpg",
+    "width": 1024,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.112",
+    "caption": "Hình minh họa trang 112 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_105.jpg",
+    "width": 815,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.113",
+    "caption": "Hình minh họa trang 113 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_106.jpg",
+    "width": 868,
+    "height": 837,
+    "chapter": "2",
+    "figureCode": "Hình tr.114",
+    "caption": "Hình minh họa trang 114 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_107.jpg",
+    "width": 934,
+    "height": 802,
+    "chapter": "2",
+    "figureCode": "Hình tr.115",
+    "caption": "Hình minh họa trang 115 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_108.jpg",
+    "width": 846,
+    "height": 302,
+    "chapter": "2",
+    "figureCode": "Hình tr.115",
+    "caption": "Hình minh họa trang 115 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_109.jpg",
+    "width": 656,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.116",
+    "caption": "Hình minh họa trang 116 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_110.jpg",
+    "width": 855,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình minh họa trang 117 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_111.jpg",
+    "width": 982,
+    "height": 963,
+    "chapter": "2",
+    "figureCode": "Hình tr.118",
+    "caption": "Hình minh họa trang 118 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_112.jpg",
+    "width": 711,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.119",
+    "caption": "Hình minh họa trang 119 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_113.jpg",
+    "width": 706,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.120",
+    "caption": "Hình minh họa trang 120 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_114.jpg",
+    "width": 515,
+    "height": 777,
+    "chapter": "2",
+    "figureCode": "Hình tr.121",
+    "caption": "Hình minh họa trang 121 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_115.jpg",
+    "width": 898,
+    "height": 1119,
+    "chapter": "2",
+    "figureCode": "Hình tr.122",
+    "caption": "Hình minh họa trang 122 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_116.jpg",
+    "width": 774,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.123",
+    "caption": "Hình minh họa trang 123 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_117.jpg",
+    "width": 844,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.124",
+    "caption": "Hình minh họa trang 124 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_118.jpg",
+    "width": 806,
+    "height": 740,
+    "chapter": "2",
+    "figureCode": "Hình tr.125",
+    "caption": "Hình minh họa trang 125 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_119.jpg",
+    "width": 685,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.126",
+    "caption": "Hình minh họa trang 126 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_120.jpg",
+    "width": 968,
+    "height": 1122,
+    "chapter": "2",
+    "figureCode": "Hình tr.127",
+    "caption": "Hình minh họa trang 127 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_121.jpg",
+    "width": 858,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.128",
+    "caption": "Hình minh họa trang 128 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_122.jpg",
+    "width": 703,
+    "height": 836,
+    "chapter": "2",
+    "figureCode": "Hình tr.129",
+    "caption": "Hình minh họa trang 129 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_123.jpg",
+    "width": 720,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.130",
+    "caption": "Hình minh họa trang 130 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_124.jpg",
+    "width": 857,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.131",
+    "caption": "Hình minh họa trang 131 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_125.jpg",
+    "width": 685,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.132",
+    "caption": "Hình minh họa trang 132 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_126.jpg",
+    "width": 905,
+    "height": 1033,
+    "chapter": "2",
+    "figureCode": "Hình tr.133",
+    "caption": "Hình minh họa trang 133 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_127.jpg",
+    "width": 954,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.134",
+    "caption": "Hình minh họa trang 134 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_128.jpg",
+    "width": 560,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.135",
+    "caption": "Hình minh họa trang 135 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_129.jpg",
+    "width": 498,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.136",
+    "caption": "Hình minh họa trang 136 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_130.jpg",
+    "width": 588,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.137",
+    "caption": "Hình minh họa trang 137 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_131.jpg",
+    "width": 836,
+    "height": 907,
+    "chapter": "2",
+    "figureCode": "Hình tr.138",
+    "caption": "Hình minh họa trang 138 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_132.jpg",
+    "width": 724,
+    "height": 915,
+    "chapter": "2",
+    "figureCode": "Hình tr.139",
+    "caption": "Hình minh họa trang 139 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_133.jpg",
+    "width": 990,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.140",
+    "caption": "Hình minh họa trang 140 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_134.jpg",
+    "width": 1071,
+    "height": 894,
+    "chapter": "2",
+    "figureCode": "Hình tr.141",
+    "caption": "Hình minh họa trang 141 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_135.jpg",
+    "width": 955,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.142",
+    "caption": "Hình minh họa trang 142 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_136.jpg",
+    "width": 1187,
+    "height": 771,
+    "chapter": "2",
+    "figureCode": "Hình tr.143",
+    "caption": "Hình minh họa trang 143 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_137.jpg",
+    "width": 963,
+    "height": 1200,
+    "chapter": "2",
+    "figureCode": "Hình tr.144",
+    "caption": "Hình minh họa trang 144 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_138.jpg",
+    "width": 1174,
+    "height": 1149,
+    "chapter": "2",
+    "figureCode": "Hình tr.145",
+    "caption": "Hình minh họa trang 145 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_139.jpg",
+    "width": 1046,
+    "height": 647,
+    "chapter": "2",
+    "figureCode": "Hình tr.146",
+    "caption": "Hình minh họa trang 146 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_140.jpg",
+    "width": 825,
+    "height": 1068,
+    "chapter": "3",
+    "figureCode": "Hình tr.147",
+    "caption": "Hình minh họa trang 147 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_141.jpg",
+    "width": 587,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.148",
+    "caption": "Hình minh họa trang 148 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_142.jpg",
+    "width": 813,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.149",
+    "caption": "Hình minh họa trang 149 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_143.jpg",
+    "width": 1003,
+    "height": 913,
+    "chapter": "3",
+    "figureCode": "Hình tr.150",
+    "caption": "Hình minh họa trang 150 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_144.jpg",
+    "width": 1070,
+    "height": 908,
+    "chapter": "3",
+    "figureCode": "Hình tr.151",
+    "caption": "Hình minh họa trang 151 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_145.jpg",
+    "width": 887,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.152",
+    "caption": "Hình minh họa trang 152 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_146.jpg",
+    "width": 870,
+    "height": 1128,
+    "chapter": "3",
+    "figureCode": "Hình tr.153",
+    "caption": "Hình minh họa trang 153 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_147.jpg",
+    "width": 909,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.154",
+    "caption": "Hình minh họa trang 154 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_148.jpg",
+    "width": 910,
+    "height": 663,
+    "chapter": "3",
+    "figureCode": "Hình tr.155",
+    "caption": "Hình minh họa trang 155 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_149.jpg",
+    "width": 904,
+    "height": 715,
+    "chapter": "3",
+    "figureCode": "Hình tr.156",
+    "caption": "Hình minh họa trang 156 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_150.jpg",
+    "width": 776,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.157",
+    "caption": "Hình minh họa trang 157 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_151.jpg",
+    "width": 802,
+    "height": 1109,
+    "chapter": "3",
+    "figureCode": "Hình tr.158",
+    "caption": "Hình minh họa trang 158 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_152.jpg",
+    "width": 1037,
+    "height": 931,
+    "chapter": "3",
+    "figureCode": "Hình tr.159",
+    "caption": "Hình minh họa trang 159 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_153.jpg",
+    "width": 628,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.160",
+    "caption": "Hình minh họa trang 160 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_154.jpg",
+    "width": 979,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.161",
+    "caption": "Hình minh họa trang 161 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_155.jpg",
+    "width": 542,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.162",
+    "caption": "Hình minh họa trang 162 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_156.jpg",
+    "width": 627,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.163",
+    "caption": "Hình minh họa trang 163 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_157.jpg",
+    "width": 804,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.164",
+    "caption": "Hình minh họa trang 164 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_158.jpg",
+    "width": 933,
+    "height": 856,
+    "chapter": "3",
+    "figureCode": "Hình tr.165",
+    "caption": "Hình minh họa trang 165 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_159.jpg",
+    "width": 996,
+    "height": 821,
+    "chapter": "3",
+    "figureCode": "Hình tr.166",
+    "caption": "Hình minh họa trang 166 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_160.jpg",
+    "width": 859,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.167",
+    "caption": "Hình minh họa trang 167 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_161.jpg",
+    "width": 1146,
+    "height": 806,
+    "chapter": "3",
+    "figureCode": "Hình tr.168",
+    "caption": "Hình minh họa trang 168 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_162.jpg",
+    "width": 684,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.169",
+    "caption": "Hình minh họa trang 169 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_163.jpg",
+    "width": 899,
+    "height": 1163,
+    "chapter": "3",
+    "figureCode": "Hình tr.170",
+    "caption": "Hình minh họa trang 170 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_164.jpg",
+    "width": 531,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.171",
+    "caption": "Hình minh họa trang 171 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_165.jpg",
+    "width": 950,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.172",
+    "caption": "Hình minh họa trang 172 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_166.jpg",
+    "width": 283,
+    "height": 361,
+    "chapter": "3",
+    "figureCode": "Hình tr.180",
+    "caption": "Hình minh họa trang 180 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_167.jpg",
+    "width": 604,
+    "height": 595,
+    "chapter": "3",
+    "figureCode": "Hình tr.180",
+    "caption": "Hình minh họa trang 180 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_168.jpg",
+    "width": 258,
+    "height": 584,
+    "chapter": "3",
+    "figureCode": "Hình tr.180",
+    "caption": "Hình 153–159",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_169.jpg",
+    "width": 941,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.182",
+    "caption": "Hình minh họa trang 182 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_170.jpg",
+    "width": 777,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.183",
+    "caption": "Hình minh họa trang 183 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_171.jpg",
+    "width": 1031,
+    "height": 1156,
+    "chapter": "3",
+    "figureCode": "Hình tr.184",
+    "caption": "Hình minh họa trang 184 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_172.jpg",
+    "width": 935,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.185",
+    "caption": "Hình minh họa trang 185 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_173.jpg",
+    "width": 482,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.186",
+    "caption": "Hình minh họa trang 186 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_174.jpg",
+    "width": 1012,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.187",
+    "caption": "Hình minh họa trang 187 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_175.jpg",
+    "width": 904,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.188",
+    "caption": "Hình minh họa trang 188 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_176.jpg",
+    "width": 914,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.189",
+    "caption": "Hình minh họa trang 189 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_177.jpg",
+    "width": 758,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.190",
+    "caption": "Hình minh họa trang 190 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_178.jpg",
+    "width": 887,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.191",
+    "caption": "Hình minh họa trang 191 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_179.jpg",
+    "width": 1060,
+    "height": 1084,
+    "chapter": "3",
+    "figureCode": "Hình tr.192",
+    "caption": "Hình minh họa trang 192 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_180.jpg",
+    "width": 863,
+    "height": 1148,
+    "chapter": "3",
+    "figureCode": "Hình tr.193",
+    "caption": "Hình minh họa trang 193 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_181.jpg",
+    "width": 861,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.194",
+    "caption": "Hình minh họa trang 194 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_182.jpg",
+    "width": 931,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.195",
+    "caption": "Hình minh họa trang 195 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_183.jpg",
+    "width": 807,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.196",
+    "caption": "Hình minh họa trang 196 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_184.jpg",
+    "width": 587,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.197",
+    "caption": "Hình minh họa trang 197 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_185.jpg",
+    "width": 755,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.198",
+    "caption": "Hình minh họa trang 198 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_186.jpg",
+    "width": 952,
+    "height": 1200,
+    "chapter": "3",
+    "figureCode": "Hình tr.199",
+    "caption": "Hình minh họa trang 199 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_187.jpg",
+    "width": 739,
+    "height": 948,
+    "chapter": "3",
+    "figureCode": "Hình tr.200",
+    "caption": "Hình minh họa trang 200 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_188.jpg",
+    "width": 752,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.201",
+    "caption": "Hình 171 Cơ và dây thần kinh",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_189.jpg",
+    "width": 464,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.202",
+    "caption": "Hình minh họa trang 202 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_190.jpg",
+    "width": 454,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.203",
+    "caption": "Hình minh họa trang 203 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_191.jpg",
+    "width": 702,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.204",
+    "caption": "Hình minh họa trang 204 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_192.jpg",
+    "width": 821,
+    "height": 918,
+    "chapter": "4",
+    "figureCode": "Hình tr.205",
+    "caption": "Hình minh họa trang 205 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_193.jpg",
+    "width": 907,
+    "height": 601,
+    "chapter": "4",
+    "figureCode": "Hình tr.206",
+    "caption": "Hình minh họa trang 206 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_194.jpg",
+    "width": 738,
+    "height": 866,
+    "chapter": "4",
+    "figureCode": "Hình tr.207",
+    "caption": "Hình minh họa trang 207 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_195.jpg",
+    "width": 1200,
+    "height": 720,
+    "chapter": "4",
+    "figureCode": "Hình tr.210",
+    "caption": "Hình 179–182",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_196.jpg",
+    "width": 924,
+    "height": 807,
+    "chapter": "4",
+    "figureCode": "Hình tr.212",
+    "caption": "Hình minh họa trang 212 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_197.jpg",
+    "width": 888,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.213",
+    "caption": "Hình minh họa trang 213 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_198.jpg",
+    "width": 914,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.214",
+    "caption": "Hình minh họa trang 214 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_199.jpg",
+    "width": 941,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.215",
+    "caption": "Hình minh họa trang 215 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_200.jpg",
+    "width": 902,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.216",
+    "caption": "Hình minh họa trang 216 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_201.jpg",
+    "width": 599,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.217",
+    "caption": "Hình minh họa trang 217 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_202.jpg",
+    "width": 466,
+    "height": 353,
+    "chapter": "4",
+    "figureCode": "Hình tr.218",
+    "caption": "Hình minh họa trang 218 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_203.jpg",
+    "width": 440,
+    "height": 526,
+    "chapter": "4",
+    "figureCode": "Hình tr.218",
+    "caption": "Hình minh họa trang 218 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_204.jpg",
+    "width": 353,
+    "height": 531,
+    "chapter": "4",
+    "figureCode": "Hình tr.218",
+    "caption": "Hình minh họa trang 218 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_205.jpg",
+    "width": 389,
+    "height": 528,
+    "chapter": "4",
+    "figureCode": "Hình tr.218",
+    "caption": "Hình minh họa trang 218 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_206.jpg",
+    "width": 964,
+    "height": 861,
+    "chapter": "4",
+    "figureCode": "Hình tr.219",
+    "caption": "Hình minh họa trang 219 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_207.jpg",
+    "width": 964,
+    "height": 861,
+    "chapter": "4",
+    "figureCode": "Hình tr.220",
+    "caption": "Hình minh họa trang 220 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_208.jpg",
+    "width": 791,
+    "height": 1119,
+    "chapter": "4",
+    "figureCode": "Hình tr.221",
+    "caption": "Hình minh họa trang 221 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_209.jpg",
+    "width": 1048,
+    "height": 841,
+    "chapter": "4",
+    "figureCode": "Hình tr.222",
+    "caption": "Hình minh họa trang 222 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_210.jpg",
+    "width": 753,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.223",
+    "caption": "Hình minh họa trang 223 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_211.jpg",
+    "width": 673,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.224",
+    "caption": "Hình minh họa trang 224 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_212.jpg",
+    "width": 931,
+    "height": 773,
+    "chapter": "4",
+    "figureCode": "Hình tr.225",
+    "caption": "Hình minh họa trang 225 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_213.jpg",
+    "width": 1044,
+    "height": 946,
+    "chapter": "4",
+    "figureCode": "Hình tr.226",
+    "caption": "Hình minh họa trang 226 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_214.jpg",
+    "width": 834,
+    "height": 982,
+    "chapter": "4",
+    "figureCode": "Hình tr.227",
+    "caption": "Hình minh họa trang 227 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_215.jpg",
+    "width": 824,
+    "height": 981,
+    "chapter": "4",
+    "figureCode": "Hình tr.228",
+    "caption": "Hình minh họa trang 228 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_216.jpg",
+    "width": 907,
+    "height": 965,
+    "chapter": "4",
+    "figureCode": "Hình tr.229",
+    "caption": "Hình minh họa trang 229 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_217.jpg",
+    "width": 433,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.230",
+    "caption": "Hình minh họa trang 230 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_218.jpg",
+    "width": 664,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.231",
+    "caption": "Hình minh họa trang 231 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_219.jpg",
+    "width": 818,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.232",
+    "caption": "Hình minh họa trang 232 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_220.jpg",
+    "width": 930,
+    "height": 1190,
+    "chapter": "4",
+    "figureCode": "Hình tr.233",
+    "caption": "Hình minh họa trang 233 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_221.jpg",
+    "width": 997,
+    "height": 962,
+    "chapter": "4",
+    "figureCode": "Hình tr.234",
+    "caption": "Hình minh họa trang 234 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_222.jpg",
+    "width": 1071,
+    "height": 1196,
+    "chapter": "4",
+    "figureCode": "Hình tr.235",
+    "caption": "Hình minh họa trang 235 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_223.jpg",
+    "width": 1170,
+    "height": 1189,
+    "chapter": "4",
+    "figureCode": "Hình tr.236",
+    "caption": "Hình minh họa trang 236 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_224.jpg",
+    "width": 816,
+    "height": 965,
+    "chapter": "4",
+    "figureCode": "Hình tr.237",
+    "caption": "Hình minh họa trang 237 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_225.jpg",
+    "width": 582,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.238",
+    "caption": "Hình minh họa trang 238 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_226.jpg",
+    "width": 890,
+    "height": 862,
+    "chapter": "4",
+    "figureCode": "Hình tr.239",
+    "caption": "Hình minh họa trang 239 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_227.jpg",
+    "width": 688,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.240",
+    "caption": "Hình minh họa trang 240 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_228.jpg",
+    "width": 913,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.241",
+    "caption": "Hình minh họa trang 241 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_229.jpg",
+    "width": 918,
+    "height": 1061,
+    "chapter": "4",
+    "figureCode": "Hình tr.242",
+    "caption": "Hình minh họa trang 242 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_230.jpg",
+    "width": 904,
+    "height": 1020,
+    "chapter": "4",
+    "figureCode": "Hình tr.243",
+    "caption": "Hình minh họa trang 243 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_231.jpg",
+    "width": 369,
+    "height": 464,
+    "chapter": "4",
+    "figureCode": "Hình tr.244",
+    "caption": "Hình minh họa trang 244 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_232.jpg",
+    "width": 495,
+    "height": 493,
+    "chapter": "4",
+    "figureCode": "Hình tr.244",
+    "caption": "Hình minh họa trang 244 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_233.jpg",
+    "width": 367,
+    "height": 342,
+    "chapter": "4",
+    "figureCode": "Hình tr.244",
+    "caption": "Hình minh họa trang 244 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_234.jpg",
+    "width": 491,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.245",
+    "caption": "Hình 211 Trái tim",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_235.jpg",
+    "width": 546,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.246",
+    "caption": "Hình minh họa trang 246 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_236.jpg",
+    "width": 658,
+    "height": 901,
+    "chapter": "4",
+    "figureCode": "Hình tr.247",
+    "caption": "Hình minh họa trang 247 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_237.jpg",
+    "width": 828,
+    "height": 823,
+    "chapter": "4",
+    "figureCode": "Hình tr.248",
+    "caption": "Hình minh họa trang 248 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_238.jpg",
+    "width": 567,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.249",
+    "caption": "Hình minh họa trang 249 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_239.jpg",
+    "width": 480,
+    "height": 632,
+    "chapter": "4",
+    "figureCode": "Hình tr.250",
+    "caption": "Hình minh họa trang 250 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_240.jpg",
+    "width": 457,
+    "height": 459,
+    "chapter": "4",
+    "figureCode": "Hình tr.250",
+    "caption": "Hình minh họa trang 250 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_241.jpg",
+    "width": 520,
+    "height": 549,
+    "chapter": "4",
+    "figureCode": "Hình tr.250",
+    "caption": "Hình minh họa trang 250 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_242.jpg",
+    "width": 442,
+    "height": 624,
+    "chapter": "4",
+    "figureCode": "Hình tr.250",
+    "caption": "Hình minh họa trang 250 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_243.jpg",
+    "width": 612,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.251",
+    "caption": "Hình minh họa trang 251 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_244.jpg",
+    "width": 643,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.252",
+    "caption": "Hình minh họa trang 252 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_245.jpg",
+    "width": 623,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.253",
+    "caption": "Hình minh họa trang 253 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_246.jpg",
+    "width": 655,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.254",
+    "caption": "Hình minh họa trang 254 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_247.jpg",
+    "width": 1026,
+    "height": 1114,
+    "chapter": "4",
+    "figureCode": "Hình tr.255",
+    "caption": "Hình 221 Trái tim",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_248.jpg",
+    "width": 675,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.256",
+    "caption": "Hình minh họa trang 256 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_249.jpg",
+    "width": 891,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.257",
+    "caption": "Hình minh họa trang 257 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_250.jpg",
+    "width": 744,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.258",
+    "caption": "Hình minh họa trang 258 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_251.jpg",
+    "width": 879,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.259",
+    "caption": "Hình minh họa trang 259 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_252.jpg",
+    "width": 969,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.260",
+    "caption": "Hình minh họa trang 260 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_253.jpg",
+    "width": 659,
+    "height": 1126,
+    "chapter": "4",
+    "figureCode": "Hình tr.261",
+    "caption": "Hình minh họa trang 261 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_254.jpg",
+    "width": 665,
+    "height": 1145,
+    "chapter": "4",
+    "figureCode": "Hình tr.262",
+    "caption": "Hình minh họa trang 262 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_255.jpg",
+    "width": 864,
+    "height": 1200,
+    "chapter": "4",
+    "figureCode": "Hình tr.263",
+    "caption": "Hình minh họa trang 263 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_256.jpg",
+    "width": 838,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.264",
+    "caption": "Hình minh họa trang 264 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_257.jpg",
+    "width": 941,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.265",
+    "caption": "Hình 231 Trung thất",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_258.jpg",
+    "width": 952,
+    "height": 1195,
+    "chapter": "5",
+    "figureCode": "Hình tr.266",
+    "caption": "Hình minh họa trang 266 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_259.jpg",
+    "width": 624,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.267",
+    "caption": "Hình minh họa trang 267 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_260.jpg",
+    "width": 948,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.268",
+    "caption": "Hình minh họa trang 268 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_261.jpg",
+    "width": 717,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.269",
+    "caption": "Hình minh họa trang 269 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_262.jpg",
+    "width": 854,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.270",
+    "caption": "Hình minh họa trang 270 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_263.jpg",
+    "width": 534,
+    "height": 405,
+    "chapter": "5",
+    "figureCode": "Hình tr.271",
+    "caption": "Hình minh họa trang 271 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_264.jpg",
+    "width": 530,
+    "height": 401,
+    "chapter": "5",
+    "figureCode": "Hình tr.271",
+    "caption": "Hình minh họa trang 271 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_265.jpg",
+    "width": 530,
+    "height": 413,
+    "chapter": "5",
+    "figureCode": "Hình tr.271",
+    "caption": "Hình minh họa trang 271 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_266.jpg",
+    "width": 328,
+    "height": 231,
+    "chapter": "5",
+    "figureCode": "Hình tr.271",
+    "caption": "Hình minh họa trang 271 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_267.jpg",
+    "width": 452,
+    "height": 254,
+    "chapter": "5",
+    "figureCode": "Hình tr.272",
+    "caption": "Hình minh họa trang 272 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_268.jpg",
+    "width": 925,
+    "height": 408,
+    "chapter": "5",
+    "figureCode": "Hình tr.272",
+    "caption": "Hình minh họa trang 272 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_269.jpg",
+    "width": 452,
+    "height": 254,
+    "chapter": "5",
+    "figureCode": "Hình tr.273",
+    "caption": "Hình minh họa trang 273 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_270.jpg",
+    "width": 1082,
+    "height": 488,
+    "chapter": "5",
+    "figureCode": "Hình tr.273",
+    "caption": "Hình minh họa trang 273 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_271.jpg",
+    "width": 453,
+    "height": 254,
+    "chapter": "5",
+    "figureCode": "Hình tr.274",
+    "caption": "Hình minh họa trang 274 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_272.jpg",
+    "width": 931,
+    "height": 422,
+    "chapter": "5",
+    "figureCode": "Hình tr.274",
+    "caption": "Hình minh họa trang 274 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_273.jpg",
+    "width": 452,
+    "height": 254,
+    "chapter": "5",
+    "figureCode": "Hình tr.275",
+    "caption": "Hình minh họa trang 275 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_274.jpg",
+    "width": 821,
+    "height": 536,
+    "chapter": "5",
+    "figureCode": "Hình tr.275",
+    "caption": "Hình minh họa trang 275 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_275.jpg",
+    "width": 1200,
+    "height": 525,
+    "chapter": "5",
+    "figureCode": "Hình tr.278",
+    "caption": "Hình 243–262",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_276.jpg",
+    "width": 941,
+    "height": 1195,
+    "chapter": "5",
+    "figureCode": "Hình tr.282",
+    "caption": "Hình minh họa trang 282 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_277.jpg",
+    "width": 745,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.283",
+    "caption": "Hình minh họa trang 283 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_278.jpg",
+    "width": 947,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.284",
+    "caption": "Hình minh họa trang 284 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_279.jpg",
+    "width": 793,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.285",
+    "caption": "Hình minh họa trang 285 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_280.jpg",
+    "width": 818,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.286",
+    "caption": "Hình minh họa trang 286 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_281.jpg",
+    "width": 690,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.287",
+    "caption": "Hình minh họa trang 287 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_282.jpg",
+    "width": 1041,
+    "height": 978,
+    "chapter": "5",
+    "figureCode": "Hình tr.288",
+    "caption": "Hình minh họa trang 288 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_283.jpg",
+    "width": 824,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.289",
+    "caption": "Hình minh họa trang 289 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_284.jpg",
+    "width": 955,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.290",
+    "caption": "Hình minh họa trang 290 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_285.jpg",
+    "width": 827,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.291",
+    "caption": "Hình minh họa trang 291 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_286.jpg",
+    "width": 889,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.292",
+    "caption": "Hình minh họa trang 292 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_287.jpg",
+    "width": 831,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.293",
+    "caption": "Hình minh họa trang 293 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_288.jpg",
+    "width": 969,
+    "height": 1173,
+    "chapter": "5",
+    "figureCode": "Hình tr.294",
+    "caption": "Hình minh họa trang 294 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_289.jpg",
+    "width": 901,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.295",
+    "caption": "Hình minh họa trang 295 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_290.jpg",
+    "width": 1080,
+    "height": 959,
+    "chapter": "5",
+    "figureCode": "Hình tr.296",
+    "caption": "Hình minh họa trang 296 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_291.jpg",
+    "width": 967,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.297",
+    "caption": "Hình minh họa trang 297 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_292.jpg",
+    "width": 802,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.298",
+    "caption": "Hình minh họa trang 298 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_293.jpg",
+    "width": 776,
+    "height": 1187,
+    "chapter": "5",
+    "figureCode": "Hình tr.299",
+    "caption": "Hình minh họa trang 299 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_294.jpg",
+    "width": 811,
+    "height": 1194,
+    "chapter": "5",
+    "figureCode": "Hình tr.300",
+    "caption": "Hình minh họa trang 300 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_295.jpg",
+    "width": 706,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.301",
+    "caption": "Hình minh họa trang 301 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_296.jpg",
+    "width": 838,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.302",
+    "caption": "Hình minh họa trang 302 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_297.jpg",
+    "width": 973,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.303",
+    "caption": "Hình minh họa trang 303 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_298.jpg",
+    "width": 778,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.304",
+    "caption": "Hình minh họa trang 304 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_299.jpg",
+    "width": 898,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.305",
+    "caption": "Hình minh họa trang 305 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_300.jpg",
+    "width": 935,
+    "height": 914,
+    "chapter": "5",
+    "figureCode": "Hình tr.306",
+    "caption": "Hình minh họa trang 306 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_301.jpg",
+    "width": 994,
+    "height": 779,
+    "chapter": "5",
+    "figureCode": "Hình tr.307",
+    "caption": "Hình minh họa trang 307 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_302.jpg",
+    "width": 803,
+    "height": 1194,
+    "chapter": "5",
+    "figureCode": "Hình tr.308",
+    "caption": "Hình minh họa trang 308 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_303.jpg",
+    "width": 942,
+    "height": 856,
+    "chapter": "5",
+    "figureCode": "Hình tr.309",
+    "caption": "Hình minh họa trang 309 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_304.jpg",
+    "width": 965,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.310",
+    "caption": "Hình minh họa trang 310 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_305.jpg",
+    "width": 996,
+    "height": 869,
+    "chapter": "5",
+    "figureCode": "Hình tr.311",
+    "caption": "Hình minh họa trang 311 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_306.jpg",
+    "width": 665,
+    "height": 630,
+    "chapter": "5",
+    "figureCode": "Hình tr.312",
+    "caption": "Hình minh họa trang 312 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_307.jpg",
+    "width": 830,
+    "height": 722,
+    "chapter": "5",
+    "figureCode": "Hình tr.312",
+    "caption": "Hình minh họa trang 312 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_308.jpg",
+    "width": 917,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.313",
+    "caption": "Hình minh họa trang 313 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_309.jpg",
+    "width": 1016,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.314",
+    "caption": "Hình minh họa trang 314 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_310.jpg",
+    "width": 909,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.315",
+    "caption": "Hình minh họa trang 315 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_311.jpg",
+    "width": 926,
+    "height": 1155,
+    "chapter": "5",
+    "figureCode": "Hình tr.316",
+    "caption": "Hình minh họa trang 316 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_312.jpg",
+    "width": 877,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.317",
+    "caption": "Hình minh họa trang 317 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_313.jpg",
+    "width": 710,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.318",
+    "caption": "Hình minh họa trang 318 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_314.jpg",
+    "width": 843,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.319",
+    "caption": "Hình minh họa trang 319 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_315.jpg",
+    "width": 769,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.320",
+    "caption": "Hình minh họa trang 320 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_316.jpg",
+    "width": 988,
+    "height": 750,
+    "chapter": "5",
+    "figureCode": "Hình tr.321",
+    "caption": "Hình minh họa trang 321 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_317.jpg",
+    "width": 977,
+    "height": 376,
+    "chapter": "5",
+    "figureCode": "Hình tr.321",
+    "caption": "Hình minh họa trang 321 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_318.jpg",
+    "width": 991,
+    "height": 1194,
+    "chapter": "5",
+    "figureCode": "Hình tr.322",
+    "caption": "Hình minh họa trang 322 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_319.jpg",
+    "width": 1115,
+    "height": 971,
+    "chapter": "5",
+    "figureCode": "Hình tr.323",
+    "caption": "Hình minh họa trang 323 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_320.jpg",
+    "width": 1002,
+    "height": 986,
+    "chapter": "5",
+    "figureCode": "Hình tr.324",
+    "caption": "Hình minh họa trang 324 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_321.jpg",
+    "width": 737,
+    "height": 599,
+    "chapter": "5",
+    "figureCode": "Hình tr.325",
+    "caption": "Hình minh họa trang 325 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_322.jpg",
+    "width": 608,
+    "height": 680,
+    "chapter": "5",
+    "figureCode": "Hình tr.325",
+    "caption": "Hình minh họa trang 325 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_323.jpg",
+    "width": 923,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.326",
+    "caption": "Hình minh họa trang 326 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_324.jpg",
+    "width": 911,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.327",
+    "caption": "Hình minh họa trang 327 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_325.jpg",
+    "width": 894,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.328",
+    "caption": "Hình minh họa trang 328 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_326.jpg",
+    "width": 892,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.329",
+    "caption": "Hình minh họa trang 329 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_327.jpg",
+    "width": 910,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.330",
+    "caption": "Hình minh họa trang 330 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_328.jpg",
+    "width": 801,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.331",
+    "caption": "Hình minh họa trang 331 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_329.jpg",
+    "width": 859,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.332",
+    "caption": "Hình minh họa trang 332 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_330.jpg",
+    "width": 866,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.333",
+    "caption": "Hình minh họa trang 333 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_331.jpg",
+    "width": 879,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.334",
+    "caption": "Hình minh họa trang 334 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_332.jpg",
+    "width": 970,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.335",
+    "caption": "Hình minh họa trang 335 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_333.jpg",
+    "width": 810,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.336",
+    "caption": "Hình minh họa trang 336 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_334.jpg",
+    "width": 673,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.337",
+    "caption": "Hình minh họa trang 337 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_335.jpg",
+    "width": 1105,
+    "height": 1018,
+    "chapter": "5",
+    "figureCode": "Hình tr.338",
+    "caption": "Hình minh họa trang 338 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_336.jpg",
+    "width": 991,
+    "height": 1200,
+    "chapter": "5",
+    "figureCode": "Hình tr.339",
+    "caption": "Hình minh họa trang 339 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_337.jpg",
+    "width": 862,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.340",
+    "caption": "Hình minh họa trang 340 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_338.jpg",
+    "width": 767,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.341",
+    "caption": "Hình minh họa trang 341 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_339.jpg",
+    "width": 838,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.342",
+    "caption": "Hình minh họa trang 342 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_340.jpg",
+    "width": 847,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.343",
+    "caption": "Hình minh họa trang 343 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_341.jpg",
+    "width": 944,
+    "height": 948,
+    "chapter": "6",
+    "figureCode": "Hình tr.344",
+    "caption": "Hình minh họa trang 344 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_342.jpg",
+    "width": 913,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.345",
+    "caption": "Hình minh họa trang 345 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_343.jpg",
+    "width": 648,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.346",
+    "caption": "Hình minh họa trang 346 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_344.jpg",
+    "width": 902,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.347",
+    "caption": "Hình minh họa trang 347 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_345.jpg",
+    "width": 1086,
+    "height": 1007,
+    "chapter": "6",
+    "figureCode": "Hình tr.348",
+    "caption": "Hình minh họa trang 348 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_346.jpg",
+    "width": 621,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.349",
+    "caption": "Hình minh họa trang 349 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_347.jpg",
+    "width": 600,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.350",
+    "caption": "Hình minh họa trang 350 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_348.jpg",
+    "width": 907,
+    "height": 1001,
+    "chapter": "6",
+    "figureCode": "Hình tr.351",
+    "caption": "Hình minh họa trang 351 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_349.jpg",
+    "width": 757,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.352",
+    "caption": "Hình minh họa trang 352 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_350.jpg",
+    "width": 633,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.353",
+    "caption": "Hình minh họa trang 353 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_351.jpg",
+    "width": 718,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.354",
+    "caption": "Hình minh họa trang 354 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_352.jpg",
+    "width": 720,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.355",
+    "caption": "Hình minh họa trang 355 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_353.jpg",
+    "width": 910,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.356",
+    "caption": "Hình minh họa trang 356 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_354.jpg",
+    "width": 877,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.357",
+    "caption": "Hình minh họa trang 357 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_355.jpg",
+    "width": 692,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.358",
+    "caption": "Hình minh họa trang 358 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_356.jpg",
+    "width": 667,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.359",
+    "caption": "Hình minh họa trang 359 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_357.jpg",
+    "width": 894,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.360",
+    "caption": "Hình minh họa trang 360 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_358.jpg",
+    "width": 1046,
+    "height": 1196,
+    "chapter": "6",
+    "figureCode": "Hình tr.361",
+    "caption": "Hình minh họa trang 361 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_359.jpg",
+    "width": 629,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.362",
+    "caption": "Hình minh họa trang 362 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_360.jpg",
+    "width": 523,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.363",
+    "caption": "Hình minh họa trang 363 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_361.jpg",
+    "width": 578,
+    "height": 435,
+    "chapter": "6",
+    "figureCode": "Hình tr.364",
+    "caption": "Hình minh họa trang 364 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_362.jpg",
+    "width": 578,
+    "height": 435,
+    "chapter": "6",
+    "figureCode": "Hình tr.364",
+    "caption": "Hình minh họa trang 364 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_363.jpg",
+    "width": 453,
+    "height": 254,
+    "chapter": "6",
+    "figureCode": "Hình tr.365",
+    "caption": "Hình minh họa trang 365 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_364.jpg",
+    "width": 834,
+    "height": 625,
+    "chapter": "6",
+    "figureCode": "Hình tr.365",
+    "caption": "Hình minh họa trang 365 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_365.jpg",
+    "width": 452,
+    "height": 255,
+    "chapter": "6",
+    "figureCode": "Hình tr.366",
+    "caption": "Hình minh họa trang 366 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_366.jpg",
+    "width": 804,
+    "height": 696,
+    "chapter": "6",
+    "figureCode": "Hình tr.366",
+    "caption": "Hình minh họa trang 366 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_367.jpg",
+    "width": 957,
+    "height": 826,
+    "chapter": "6",
+    "figureCode": "Hình tr.367",
+    "caption": "Hình minh họa trang 367 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_368.jpg",
+    "width": 452,
+    "height": 254,
+    "chapter": "6",
+    "figureCode": "Hình tr.367",
+    "caption": "Hình minh họa trang 367 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_369.jpg",
+    "width": 452,
+    "height": 254,
+    "chapter": "6",
+    "figureCode": "Hình tr.368",
+    "caption": "Hình minh họa trang 368 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_370.jpg",
+    "width": 873,
+    "height": 804,
+    "chapter": "6",
+    "figureCode": "Hình tr.368",
+    "caption": "Hình minh họa trang 368 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_371.jpg",
+    "width": 1004,
+    "height": 824,
+    "chapter": "6",
+    "figureCode": "Hình tr.369",
+    "caption": "Hình minh họa trang 369 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_372.jpg",
+    "width": 452,
+    "height": 254,
+    "chapter": "6",
+    "figureCode": "Hình tr.369",
+    "caption": "Hình minh họa trang 369 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_373.jpg",
+    "width": 1200,
+    "height": 694,
+    "chapter": "6",
+    "figureCode": "Hình tr.372",
+    "caption": "Hình 330–334",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_374.jpg",
+    "width": 945,
+    "height": 841,
+    "chapter": "6",
+    "figureCode": "Hình tr.376",
+    "caption": "Hình minh họa trang 376 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_375.jpg",
+    "width": 775,
+    "height": 790,
+    "chapter": "6",
+    "figureCode": "Hình tr.377",
+    "caption": "Hình minh họa trang 377 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_376.jpg",
+    "width": 733,
+    "height": 607,
+    "chapter": "6",
+    "figureCode": "Hình tr.378",
+    "caption": "Hình minh họa trang 378 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_377.jpg",
+    "width": 779,
+    "height": 542,
+    "chapter": "6",
+    "figureCode": "Hình tr.378",
+    "caption": "Hình minh họa trang 378 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_378.jpg",
+    "width": 1045,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.379",
+    "caption": "Hình minh họa trang 379 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_379.jpg",
+    "width": 1009,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.380",
+    "caption": "Hình minh họa trang 380 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_380.jpg",
+    "width": 630,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.381",
+    "caption": "Hình minh họa trang 381 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_381.jpg",
+    "width": 576,
+    "height": 613,
+    "chapter": "6",
+    "figureCode": "Hình tr.382",
+    "caption": "Hình minh họa trang 382 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_382.jpg",
+    "width": 740,
+    "height": 499,
+    "chapter": "6",
+    "figureCode": "Hình tr.382",
+    "caption": "Hình minh họa trang 382 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_383.jpg",
+    "width": 702,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.383",
+    "caption": "Hình minh họa trang 383 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_384.jpg",
+    "width": 722,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.384",
+    "caption": "Hình minh họa trang 384 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_385.jpg",
+    "width": 1021,
+    "height": 1198,
+    "chapter": "6",
+    "figureCode": "Hình tr.385",
+    "caption": "Hình minh họa trang 385 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_386.jpg",
+    "width": 976,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.386",
+    "caption": "Hình minh họa trang 386 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_387.jpg",
+    "width": 668,
+    "height": 1181,
+    "chapter": "6",
+    "figureCode": "Hình tr.387",
+    "caption": "Hình minh họa trang 387 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_388.jpg",
+    "width": 1129,
+    "height": 855,
+    "chapter": "6",
+    "figureCode": "Hình tr.388",
+    "caption": "Hình minh họa trang 388 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_389.jpg",
+    "width": 930,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.389",
+    "caption": "Hình minh họa trang 389 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_390.jpg",
+    "width": 948,
+    "height": 913,
+    "chapter": "6",
+    "figureCode": "Hình tr.390",
+    "caption": "Hình minh họa trang 390 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_391.jpg",
+    "width": 722,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.391",
+    "caption": "Hình minh họa trang 391 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_392.jpg",
+    "width": 1126,
+    "height": 847,
+    "chapter": "6",
+    "figureCode": "Hình tr.392",
+    "caption": "Hình minh họa trang 392 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_393.jpg",
+    "width": 984,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.393",
+    "caption": "Hình minh họa trang 393 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_394.jpg",
+    "width": 725,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.394",
+    "caption": "Hình minh họa trang 394 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_395.jpg",
+    "width": 854,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.395",
+    "caption": "Hình minh họa trang 395 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_396.jpg",
+    "width": 955,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.396",
+    "caption": "Hình minh họa trang 396 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_397.jpg",
+    "width": 922,
+    "height": 990,
+    "chapter": "6",
+    "figureCode": "Hình tr.397",
+    "caption": "Hình minh họa trang 397 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_398.jpg",
+    "width": 697,
+    "height": 1102,
+    "chapter": "6",
+    "figureCode": "Hình tr.398",
+    "caption": "Hình minh họa trang 398 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_399.jpg",
+    "width": 947,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.399",
+    "caption": "Hình minh họa trang 399 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_400.jpg",
+    "width": 499,
+    "height": 758,
+    "chapter": "6",
+    "figureCode": "Hình tr.400",
+    "caption": "Hình minh họa trang 400 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_401.jpg",
+    "width": 519,
+    "height": 492,
+    "chapter": "6",
+    "figureCode": "Hình tr.400",
+    "caption": "Hình minh họa trang 400 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_402.jpg",
+    "width": 843,
+    "height": 892,
+    "chapter": "6",
+    "figureCode": "Hình tr.401",
+    "caption": "Hình minh họa trang 401 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_403.jpg",
+    "width": 915,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.402",
+    "caption": "Hình minh họa trang 402 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_404.jpg",
+    "width": 931,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.403",
+    "caption": "Hình minh họa trang 403 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_405.jpg",
+    "width": 863,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.404",
+    "caption": "Hình minh họa trang 404 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_406.jpg",
+    "width": 863,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.405",
+    "caption": "Hình minh họa trang 405 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_407.jpg",
+    "width": 876,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.406",
+    "caption": "Hình minh họa trang 406 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_408.jpg",
+    "width": 884,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.407",
+    "caption": "Hình minh họa trang 407 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_409.jpg",
+    "width": 925,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.408",
+    "caption": "Hình minh họa trang 408 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_410.jpg",
+    "width": 1037,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.409",
+    "caption": "Hình minh họa trang 409 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_411.jpg",
+    "width": 775,
+    "height": 1134,
+    "chapter": "6",
+    "figureCode": "Hình tr.410",
+    "caption": "Hình minh họa trang 410 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_412.jpg",
+    "width": 883,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.411",
+    "caption": "Hình minh họa trang 411 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_413.jpg",
+    "width": 766,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.412",
+    "caption": "Hình minh họa trang 412 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_414.jpg",
+    "width": 907,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.413",
+    "caption": "Hình minh họa trang 413 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_415.jpg",
+    "width": 905,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.414",
+    "caption": "Hình minh họa trang 414 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_416.jpg",
+    "width": 792,
+    "height": 1200,
+    "chapter": "6",
+    "figureCode": "Hình tr.415",
+    "caption": "Hình minh họa trang 415 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_417.jpg",
+    "width": 775,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.416",
+    "caption": "Hình minh họa trang 416 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_418.jpg",
+    "width": 1000,
+    "height": 915,
+    "chapter": "7",
+    "figureCode": "Hình tr.417",
+    "caption": "Hình minh họa trang 417 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_419.jpg",
+    "width": 820,
+    "height": 1164,
+    "chapter": "7",
+    "figureCode": "Hình tr.418",
+    "caption": "Hình minh họa trang 418 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_420.jpg",
+    "width": 1007,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.419",
+    "caption": "Hình minh họa trang 419 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_421.jpg",
+    "width": 943,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.420",
+    "caption": "Hình minh họa trang 420 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_422.jpg",
+    "width": 891,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.421",
+    "caption": "Hình minh họa trang 421 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_423.jpg",
+    "width": 415,
+    "height": 533,
+    "chapter": "7",
+    "figureCode": "Hình tr.422",
+    "caption": "Hình minh họa trang 422 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_424.jpg",
+    "width": 355,
+    "height": 548,
+    "chapter": "7",
+    "figureCode": "Hình tr.422",
+    "caption": "Hình minh họa trang 422 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_425.jpg",
+    "width": 956,
+    "height": 977,
+    "chapter": "7",
+    "figureCode": "Hình tr.423",
+    "caption": "Hình minh họa trang 423 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_426.jpg",
+    "width": 751,
+    "height": 1141,
+    "chapter": "7",
+    "figureCode": "Hình tr.424",
+    "caption": "Hình minh họa trang 424 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_427.jpg",
+    "width": 743,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.425",
+    "caption": "Hình minh họa trang 425 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_428.jpg",
+    "width": 880,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.426",
+    "caption": "Hình minh họa trang 426 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_429.jpg",
+    "width": 858,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.427",
+    "caption": "Hình minh họa trang 427 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_430.jpg",
+    "width": 906,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.428",
+    "caption": "Hình minh họa trang 428 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_431.jpg",
+    "width": 898,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.429",
+    "caption": "Hình minh họa trang 429 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_432.jpg",
+    "width": 857,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.430",
+    "caption": "Hình minh họa trang 430 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_433.jpg",
+    "width": 910,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.431",
+    "caption": "Hình minh họa trang 431 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_434.jpg",
+    "width": 1063,
+    "height": 858,
+    "chapter": "7",
+    "figureCode": "Hình tr.432",
+    "caption": "Hình minh họa trang 432 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_435.jpg",
+    "width": 884,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.433",
+    "caption": "Hình minh họa trang 433 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_436.jpg",
+    "width": 805,
+    "height": 1102,
+    "chapter": "7",
+    "figureCode": "Hình tr.434",
+    "caption": "Hình minh họa trang 434 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_437.jpg",
+    "width": 643,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.435",
+    "caption": "Hình minh họa trang 435 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_438.jpg",
+    "width": 1066,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.436",
+    "caption": "Hình minh họa trang 436 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_439.jpg",
+    "width": 893,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.437",
+    "caption": "Hình minh họa trang 437 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_440.jpg",
+    "width": 887,
+    "height": 789,
+    "chapter": "7",
+    "figureCode": "Hình tr.438",
+    "caption": "Hình minh họa trang 438 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_441.jpg",
+    "width": 768,
+    "height": 1178,
+    "chapter": "7",
+    "figureCode": "Hình tr.439",
+    "caption": "Hình minh họa trang 439 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_442.jpg",
+    "width": 665,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.440",
+    "caption": "Hình minh họa trang 440 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_443.jpg",
+    "width": 742,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.441",
+    "caption": "Hình minh họa trang 441 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_444.jpg",
+    "width": 1091,
+    "height": 922,
+    "chapter": "7",
+    "figureCode": "Hình tr.442",
+    "caption": "Hình minh họa trang 442 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_445.jpg",
+    "width": 928,
+    "height": 672,
+    "chapter": "7",
+    "figureCode": "Hình tr.443",
+    "caption": "Hình minh họa trang 443 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_446.jpg",
+    "width": 452,
+    "height": 254,
+    "chapter": "7",
+    "figureCode": "Hình tr.443",
+    "caption": "Hình minh họa trang 443 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_447.jpg",
+    "width": 442,
+    "height": 226,
+    "chapter": "7",
+    "figureCode": "Hình tr.444",
+    "caption": "Hình minh họa trang 444 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_448.jpg",
+    "width": 978,
+    "height": 569,
+    "chapter": "7",
+    "figureCode": "Hình tr.444",
+    "caption": "Hình minh họa trang 444 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_449.jpg",
+    "width": 1200,
+    "height": 975,
+    "chapter": "7",
+    "figureCode": "Hình tr.448",
+    "caption": "Hình 404–416",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_450.jpg",
+    "width": 881,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.450",
+    "caption": "Hình minh họa trang 450 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_451.jpg",
+    "width": 979,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.451",
+    "caption": "Hình minh họa trang 451 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_452.jpg",
+    "width": 785,
+    "height": 1185,
+    "chapter": "7",
+    "figureCode": "Hình tr.452",
+    "caption": "Hình minh họa trang 452 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_453.jpg",
+    "width": 1067,
+    "height": 1059,
+    "chapter": "7",
+    "figureCode": "Hình tr.453",
+    "caption": "Hình minh họa trang 453 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_454.jpg",
+    "width": 967,
+    "height": 1123,
+    "chapter": "7",
+    "figureCode": "Hình tr.454",
+    "caption": "Hình minh họa trang 454 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_455.jpg",
+    "width": 893,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.455",
+    "caption": "Hình minh họa trang 455 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_456.jpg",
+    "width": 557,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.456",
+    "caption": "Hình minh họa trang 456 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_457.jpg",
+    "width": 769,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.457",
+    "caption": "Hình minh họa trang 457 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_458.jpg",
+    "width": 738,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.458",
+    "caption": "Hình minh họa trang 458 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_459.jpg",
+    "width": 1061,
+    "height": 1092,
+    "chapter": "7",
+    "figureCode": "Hình tr.459",
+    "caption": "Hình minh họa trang 459 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_460.jpg",
+    "width": 909,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.460",
+    "caption": "Hình minh họa trang 460 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_461.jpg",
+    "width": 653,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.461",
+    "caption": "Hình minh họa trang 461 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_462.jpg",
+    "width": 1054,
+    "height": 774,
+    "chapter": "7",
+    "figureCode": "Hình tr.462",
+    "caption": "Hình minh họa trang 462 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_463.jpg",
+    "width": 981,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.463",
+    "caption": "Hình minh họa trang 463 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_464.jpg",
+    "width": 622,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.464",
+    "caption": "Hình minh họa trang 464 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_465.jpg",
+    "width": 390,
+    "height": 497,
+    "chapter": "7",
+    "figureCode": "Hình tr.465",
+    "caption": "Hình minh họa trang 465 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_466.jpg",
+    "width": 415,
+    "height": 400,
+    "chapter": "7",
+    "figureCode": "Hình tr.465",
+    "caption": "Hình minh họa trang 465 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_467.jpg",
+    "width": 394,
+    "height": 368,
+    "chapter": "7",
+    "figureCode": "Hình tr.465",
+    "caption": "Hình minh họa trang 465 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_468.jpg",
+    "width": 642,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.466",
+    "caption": "Hình minh họa trang 466 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_469.jpg",
+    "width": 928,
+    "height": 855,
+    "chapter": "7",
+    "figureCode": "Hình tr.467",
+    "caption": "Hình minh họa trang 467 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_470.jpg",
+    "width": 1002,
+    "height": 793,
+    "chapter": "7",
+    "figureCode": "Hình tr.468",
+    "caption": "Hình minh họa trang 468 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_471.jpg",
+    "width": 814,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.469",
+    "caption": "Hình minh họa trang 469 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_472.jpg",
+    "width": 754,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.470",
+    "caption": "Hình minh họa trang 470 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_473.jpg",
+    "width": 680,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.471",
+    "caption": "Hình minh họa trang 471 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_474.jpg",
+    "width": 655,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.472",
+    "caption": "Hình minh họa trang 472 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_475.jpg",
+    "width": 690,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.473",
+    "caption": "Hình minh họa trang 473 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_476.jpg",
+    "width": 1009,
+    "height": 1165,
+    "chapter": "7",
+    "figureCode": "Hình tr.474",
+    "caption": "Hình minh họa trang 474 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_477.jpg",
+    "width": 446,
+    "height": 620,
+    "chapter": "7",
+    "figureCode": "Hình tr.475",
+    "caption": "Hình minh họa trang 475 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_478.jpg",
+    "width": 521,
+    "height": 452,
+    "chapter": "7",
+    "figureCode": "Hình tr.475",
+    "caption": "Hình minh họa trang 475 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_479.jpg",
+    "width": 770,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.476",
+    "caption": "Hình minh họa trang 476 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_480.jpg",
+    "width": 671,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.477",
+    "caption": "Hình minh họa trang 477 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_481.jpg",
+    "width": 1024,
+    "height": 1177,
+    "chapter": "7",
+    "figureCode": "Hình tr.478",
+    "caption": "Hình minh họa trang 478 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_482.jpg",
+    "width": 896,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.479",
+    "caption": "Hình minh họa trang 479 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_483.jpg",
+    "width": 585,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.480",
+    "caption": "Hình minh họa trang 480 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_484.jpg",
+    "width": 955,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.481",
+    "caption": "Hình minh họa trang 481 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_485.jpg",
+    "width": 413,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.482",
+    "caption": "Hình minh họa trang 482 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_486.jpg",
+    "width": 435,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.483",
+    "caption": "Hình minh họa trang 483 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_487.jpg",
+    "width": 466,
+    "height": 1200,
+    "chapter": "7",
+    "figureCode": "Hình tr.484",
+    "caption": "Hình minh họa trang 484 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_488.jpg",
+    "width": 448,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.485",
+    "caption": "Hình minh họa trang 485 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_489.jpg",
+    "width": 419,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.486",
+    "caption": "Hình minh họa trang 486 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_490.jpg",
+    "width": 1071,
+    "height": 1189,
+    "chapter": "8",
+    "figureCode": "Hình tr.487",
+    "caption": "Hình minh họa trang 487 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_491.jpg",
+    "width": 529,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.488",
+    "caption": "Hình minh họa trang 488 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_492.jpg",
+    "width": 379,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.489",
+    "caption": "Hình minh họa trang 489 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_493.jpg",
+    "width": 325,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.490",
+    "caption": "Hình minh họa trang 490 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_494.jpg",
+    "width": 567,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.491",
+    "caption": "Hình minh họa trang 491 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_495.jpg",
+    "width": 813,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.492",
+    "caption": "Hình minh họa trang 492 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_496.jpg",
+    "width": 467,
+    "height": 517,
+    "chapter": "8",
+    "figureCode": "Hình tr.493",
+    "caption": "Hình minh họa trang 493 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_497.jpg",
+    "width": 458,
+    "height": 560,
+    "chapter": "8",
+    "figureCode": "Hình tr.493",
+    "caption": "Hình minh họa trang 493 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_498.jpg",
+    "width": 395,
+    "height": 576,
+    "chapter": "8",
+    "figureCode": "Hình tr.494",
+    "caption": "Hình minh họa trang 494 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_499.jpg",
+    "width": 428,
+    "height": 519,
+    "chapter": "8",
+    "figureCode": "Hình tr.494",
+    "caption": "Hình minh họa trang 494 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_500.jpg",
+    "width": 668,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.495",
+    "caption": "Hình minh họa trang 495 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_501.jpg",
+    "width": 394,
+    "height": 654,
+    "chapter": "8",
+    "figureCode": "Hình tr.496",
+    "caption": "Hình minh họa trang 496 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_502.jpg",
+    "width": 380,
+    "height": 694,
+    "chapter": "8",
+    "figureCode": "Hình tr.496",
+    "caption": "Hình minh họa trang 496 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_503.jpg",
+    "width": 683,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.497",
+    "caption": "Hình minh họa trang 497 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_504.jpg",
+    "width": 784,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.498",
+    "caption": "Hình minh họa trang 498 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_505.jpg",
+    "width": 786,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.499",
+    "caption": "Hình minh họa trang 499 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_506.jpg",
+    "width": 754,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.500",
+    "caption": "Hình minh họa trang 500 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_507.jpg",
+    "width": 952,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.501",
+    "caption": "Hình minh họa trang 501 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_508.jpg",
+    "width": 601,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.502",
+    "caption": "Hình minh họa trang 502 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_509.jpg",
+    "width": 793,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.503",
+    "caption": "Hình minh họa trang 503 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_510.jpg",
+    "width": 750,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.504",
+    "caption": "Hình minh họa trang 504 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_511.jpg",
+    "width": 524,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.505",
+    "caption": "Hình minh họa trang 505 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_512.jpg",
+    "width": 689,
+    "height": 1092,
+    "chapter": "8",
+    "figureCode": "Hình tr.506",
+    "caption": "Hình minh họa trang 506 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_513.jpg",
+    "width": 801,
+    "height": 1099,
+    "chapter": "8",
+    "figureCode": "Hình tr.507",
+    "caption": "Hình minh họa trang 507 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_514.jpg",
+    "width": 536,
+    "height": 938,
+    "chapter": "8",
+    "figureCode": "Hình tr.508",
+    "caption": "Hình minh họa trang 508 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_515.jpg",
+    "width": 629,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.509",
+    "caption": "Hình minh họa trang 509 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_516.jpg",
+    "width": 764,
+    "height": 1158,
+    "chapter": "8",
+    "figureCode": "Hình tr.510",
+    "caption": "Hình minh họa trang 510 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_517.jpg",
+    "width": 365,
+    "height": 729,
+    "chapter": "8",
+    "figureCode": "Hình tr.511",
+    "caption": "Hình minh họa trang 511 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_518.jpg",
+    "width": 751,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.512",
+    "caption": "Hình minh họa trang 512 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_519.jpg",
+    "width": 874,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.513",
+    "caption": "Hình minh họa trang 513 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_520.jpg",
+    "width": 913,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.514",
+    "caption": "Hình minh họa trang 514 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_521.jpg",
+    "width": 752,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.515",
+    "caption": "Hình minh họa trang 515 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_522.jpg",
+    "width": 776,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.516",
+    "caption": "Hình minh họa trang 516 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_523.jpg",
+    "width": 716,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.517",
+    "caption": "Hình minh họa trang 517 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_524.jpg",
+    "width": 905,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.518",
+    "caption": "Hình minh họa trang 518 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_525.jpg",
+    "width": 733,
+    "height": 750,
+    "chapter": "8",
+    "figureCode": "Hình tr.519",
+    "caption": "Hình minh họa trang 519 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_526.jpg",
+    "width": 524,
+    "height": 225,
+    "chapter": "8",
+    "figureCode": "Hình tr.519",
+    "caption": "Hình minh họa trang 519 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_527.jpg",
+    "width": 445,
+    "height": 366,
+    "chapter": "8",
+    "figureCode": "Hình tr.519",
+    "caption": "Hình minh họa trang 519 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_528.jpg",
+    "width": 1131,
+    "height": 940,
+    "chapter": "8",
+    "figureCode": "Hình tr.524",
+    "caption": "Hình 473–492",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_529.jpg",
+    "width": 661,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.526",
+    "caption": "Hình minh họa trang 526 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_530.jpg",
+    "width": 940,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.527",
+    "caption": "Hình minh họa trang 527 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_531.jpg",
+    "width": 301,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.528",
+    "caption": "Hình minh họa trang 528 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_532.jpg",
+    "width": 878,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.530",
+    "caption": "Hình minh họa trang 530 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_533.jpg",
+    "width": 767,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.531",
+    "caption": "Hình minh họa trang 531 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_534.jpg",
+    "width": 799,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.532",
+    "caption": "Hình minh họa trang 532 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_535.jpg",
+    "width": 767,
+    "height": 983,
+    "chapter": "8",
+    "figureCode": "Hình tr.533",
+    "caption": "Hình minh họa trang 533 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_536.jpg",
+    "width": 910,
+    "height": 1164,
+    "chapter": "8",
+    "figureCode": "Hình tr.534",
+    "caption": "Hình minh họa trang 534 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_537.jpg",
+    "width": 377,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.535",
+    "caption": "Hình minh họa trang 535 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_538.jpg",
+    "width": 381,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.536",
+    "caption": "Hình minh họa trang 536 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_539.jpg",
+    "width": 987,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.537",
+    "caption": "Hình minh họa trang 537 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_540.jpg",
+    "width": 390,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.538",
+    "caption": "Hình minh họa trang 538 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_541.jpg",
+    "width": 490,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.539",
+    "caption": "Hình minh họa trang 539 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_542.jpg",
+    "width": 998,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.540",
+    "caption": "Hình minh họa trang 540 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_543.jpg",
+    "width": 688,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.541",
+    "caption": "Hình minh họa trang 541 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_544.jpg",
+    "width": 614,
+    "height": 1200,
+    "chapter": "8",
+    "figureCode": "Hình tr.542",
+    "caption": "Hình minh họa trang 542 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_545.jpg",
+    "width": 355,
+    "height": 620,
+    "chapter": "8",
+    "figureCode": "Hình tr.543",
+    "caption": "Hình minh họa trang 543 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_546.jpg",
+    "width": 494,
+    "height": 644,
+    "chapter": "8",
+    "figureCode": "Hình tr.543",
+    "caption": "Hình minh họa trang 543 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_547.jpg",
+    "width": 634,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.544",
+    "caption": "Hình minh họa trang 544 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_548.jpg",
+    "width": 933,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.545",
+    "caption": "Hình minh họa trang 545 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_549.jpg",
+    "width": 483,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.546",
+    "caption": "Hình minh họa trang 546 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_550.jpg",
+    "width": 459,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.547",
+    "caption": "Hình minh họa trang 547 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_551.jpg",
+    "width": 812,
+    "height": 902,
+    "chapter": "9",
+    "figureCode": "Hình tr.548",
+    "caption": "Hình minh họa trang 548 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_552.jpg",
+    "width": 1058,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.549",
+    "caption": "Hình minh họa trang 549 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_553.jpg",
+    "width": 555,
+    "height": 1198,
+    "chapter": "9",
+    "figureCode": "Hình tr.550",
+    "caption": "Hình minh họa trang 550 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_554.jpg",
+    "width": 420,
+    "height": 621,
+    "chapter": "9",
+    "figureCode": "Hình tr.551",
+    "caption": "Hình minh họa trang 551 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_555.jpg",
+    "width": 441,
+    "height": 633,
+    "chapter": "9",
+    "figureCode": "Hình tr.551",
+    "caption": "Hình minh họa trang 551 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_556.jpg",
+    "width": 481,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.552",
+    "caption": "Hình minh họa trang 552 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_557.jpg",
+    "width": 506,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.553",
+    "caption": "Hình minh họa trang 553 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_558.jpg",
+    "width": 646,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.554",
+    "caption": "Hình minh họa trang 554 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_559.jpg",
+    "width": 450,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.555",
+    "caption": "Hình minh họa trang 555 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_560.jpg",
+    "width": 670,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.556",
+    "caption": "Hình minh họa trang 556 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_561.jpg",
+    "width": 368,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.557",
+    "caption": "Hình minh họa trang 557 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_562.jpg",
+    "width": 774,
+    "height": 1133,
+    "chapter": "9",
+    "figureCode": "Hình tr.558",
+    "caption": "Hình minh họa trang 558 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_563.jpg",
+    "width": 832,
+    "height": 1196,
+    "chapter": "9",
+    "figureCode": "Hình tr.559",
+    "caption": "Hình minh họa trang 559 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_564.jpg",
+    "width": 701,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.560",
+    "caption": "Hình minh họa trang 560 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_565.jpg",
+    "width": 528,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.564",
+    "caption": "Hình minh họa trang 564 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_566.jpg",
+    "width": 300,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.565",
+    "caption": "Hình minh họa trang 565 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_567.jpg",
+    "width": 332,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.566",
+    "caption": "Hình minh họa trang 566 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_568.jpg",
+    "width": 410,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.567",
+    "caption": "Hình minh họa trang 567 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_569.jpg",
+    "width": 506,
+    "height": 1185,
+    "chapter": "9",
+    "figureCode": "Hình tr.568",
+    "caption": "Hình minh họa trang 568 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_570.jpg",
+    "width": 288,
+    "height": 752,
+    "chapter": "9",
+    "figureCode": "Hình tr.569",
+    "caption": "Hình minh họa trang 569 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_571.jpg",
+    "width": 294,
+    "height": 739,
+    "chapter": "9",
+    "figureCode": "Hình tr.569",
+    "caption": "Hình minh họa trang 569 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_572.jpg",
+    "width": 984,
+    "height": 954,
+    "chapter": "9",
+    "figureCode": "Hình tr.570",
+    "caption": "Hình minh họa trang 570 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_573.jpg",
+    "width": 919,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.571",
+    "caption": "Hình minh họa trang 571 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_574.jpg",
+    "width": 800,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.572",
+    "caption": "Hình minh họa trang 572 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_575.jpg",
+    "width": 634,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.573",
+    "caption": "Hình minh họa trang 573 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_576.jpg",
+    "width": 840,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.574",
+    "caption": "Hình minh họa trang 574 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_577.jpg",
+    "width": 453,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.575",
+    "caption": "Hình minh họa trang 575 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_578.jpg",
+    "width": 458,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.576",
+    "caption": "Hình minh họa trang 576 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_579.jpg",
+    "width": 460,
+    "height": 1120,
+    "chapter": "9",
+    "figureCode": "Hình tr.577",
+    "caption": "Hình minh họa trang 577 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_580.jpg",
+    "width": 468,
+    "height": 1115,
+    "chapter": "9",
+    "figureCode": "Hình tr.578",
+    "caption": "Hình minh họa trang 578 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_581.jpg",
+    "width": 475,
+    "height": 1108,
+    "chapter": "9",
+    "figureCode": "Hình tr.579",
+    "caption": "Hình minh họa trang 579 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_582.jpg",
+    "width": 471,
+    "height": 1128,
+    "chapter": "9",
+    "figureCode": "Hình tr.580",
+    "caption": "Hình minh họa trang 580 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_583.jpg",
+    "width": 414,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.581",
+    "caption": "Hình minh họa trang 581 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_584.jpg",
+    "width": 369,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.582",
+    "caption": "Hình minh họa trang 582 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_585.jpg",
+    "width": 724,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.583",
+    "caption": "Hình minh họa trang 583 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_586.jpg",
+    "width": 771,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.584",
+    "caption": "Hình minh họa trang 584 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_587.jpg",
+    "width": 765,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.585",
+    "caption": "Hình minh họa trang 585 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_588.jpg",
+    "width": 659,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.586",
+    "caption": "Hình minh họa trang 586 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_589.jpg",
+    "width": 771,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.587",
+    "caption": "Hình minh họa trang 587 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_590.jpg",
+    "width": 408,
+    "height": 551,
+    "chapter": "9",
+    "figureCode": "Hình tr.588",
+    "caption": "Hình minh họa trang 588 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_591.jpg",
+    "width": 421,
+    "height": 281,
+    "chapter": "9",
+    "figureCode": "Hình tr.588",
+    "caption": "Hình minh họa trang 588 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_592.jpg",
     "width": 406,
     "height": 318,
-    "chapter": "11",
+    "chapter": "9",
     "figureCode": "Hình tr.588",
-    "caption": "Cơ mông giữa | Dây chằng tròn (dây chằng của đầu xương đùi) | Gân cơ trên và gân bịt trong",
-    "source": "Atlas Giải phẫu Người (Frank H. Netter)"
+    "caption": "Hình minh họa trang 588 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_593.jpg",
+    "width": 541,
+    "height": 1200,
+    "chapter": "9",
+    "figureCode": "Hình tr.589",
+    "caption": "Hình minh họa trang 589 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_594.jpg",
+    "width": 918,
+    "height": 1200,
+    "chapter": "11",
+    "figureCode": "Hình tr.777",
+    "caption": "Hình minh họa trang 777 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_595.jpg",
+    "width": 948,
+    "height": 1200,
+    "chapter": "11",
+    "figureCode": "Hình tr.778",
+    "caption": "Hình minh họa trang 778 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_596.jpg",
+    "width": 923,
+    "height": 1200,
+    "chapter": "11",
+    "figureCode": "Hình tr.779",
+    "caption": "Hình minh họa trang 779 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_597.jpg",
+    "width": 924,
+    "height": 1200,
+    "chapter": "11",
+    "figureCode": "Hình tr.780",
+    "caption": "Hình minh họa trang 780 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_598.jpg",
+    "width": 927,
+    "height": 1200,
+    "chapter": "11",
+    "figureCode": "Hình tr.781",
+    "caption": "Hình minh họa trang 781 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_599.jpg",
+    "width": 921,
+    "height": 1200,
+    "chapter": "11",
+    "figureCode": "Hình tr.782",
+    "caption": "Hình minh họa trang 782 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_600.jpg",
+    "width": 1191,
+    "height": 629,
+    "chapter": "11",
+    "figureCode": "Hình tr.786",
+    "caption": "Hình minh họa trang 786 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_601.jpg",
+    "width": 416,
+    "height": 273,
+    "chapter": "11",
+    "figureCode": "Hình tr.786",
+    "caption": "Hình minh họa trang 786 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_602.jpg",
+    "width": 205,
+    "height": 245,
+    "chapter": "11",
+    "figureCode": "Hình tr.786",
+    "caption": "Hình minh họa trang 786 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
+  },
+  {
+    "file": "img_603.jpg",
+    "width": 260,
+    "height": 208,
+    "chapter": "11",
+    "figureCode": "Hình tr.786",
+    "caption": "Hình minh họa trang 786 — Atlas Giải phẫu Người (Frank H. Netter)",
+    "source": "Tài liệu dịch tiếng Việt — Atlas Giải phẫu Người (Frank H. Netter)."
   }
 ]

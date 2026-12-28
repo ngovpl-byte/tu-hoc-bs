@@ -28,7 +28,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không còn quan niệm số lượng tế bào mỡ cố định vĩnh viễn sau tuổi thơ: tiền tế bào mỡ duy trì khả năng biệt hóa tạo tế bào mỡ mới suốt cuộc đời.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Mô học Mô mỡ & Mô mỡ Trắng vs Nâu",
     "speakerNotes": "Quan điểm hiện đại xem mô mỡ là cấu trúc năng động với khả năng phì đại và tăng sinh suốt đời khi dư thừa năng lượng."
   },
@@ -45,7 +45,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sự ngừng tăng trưởng ở pha G1/S khi tiền tế bào mỡ tạo lớp đơn tiếp xúc nhau là bước đệm thiết yếu trước khi hoạt hóa gen biệt hóa.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_002.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Cơ chế Phân tử của Biệt hóa Tế bào mỡ",
     "speakerNotes": "Chuyển đổi từ tiền tế bào mỡ dạng nguyên bào sợi sang tế bào mỡ trưởng thành được điều hòa chặt chẽ ở mức phiên mã."
   },
@@ -99,7 +99,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tái phân bố mỡ theo tuổi làm tăng nguy cơ rối loạn lipid máu, bệnh động mạch vành và kháng insulin, chứ không đơn thuần là thay đổi ngoại hình.",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_007.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Loạn dưỡng mỡ HAART & Tái phân bố Mô mỡ khi Lão hóa",
     "speakerNotes": "Rối loạn mô mỡ không chỉ là vấn đề thẩm mỹ mà còn gắn liền với chuyển hóa, tim mạch và kháng insulin."
   },
@@ -160,7 +160,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khối u mỡ sờ thấy ấm tại vùng lưng trên/ngực sâu ở người trẻ tuổi là gợi ý kinh điển cho hibernoma.",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_018.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Chẩn đoán Phân biệt & Thái độ Xử trí Phẫu thuật",
     "speakerNotes": "Đánh giá kỹ tổn thương mô mềm sâu và sinh thiết mô học giúp loại trừ liposarcoma dạng nhầy hoặc ác tính."
   },
@@ -177,7 +177,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nếu gặp nhịp tim nhanh nhẹ do epinephrine trong dung dịch tumescent ở bệnh nhân huyết áp bình thường, có thể kiểm soát bằng 0,1 mg clonidine.",
-    "imageFile": "img_014.jpg",
+    "imageFile": "img_031.jpg",
     "imageCaption": "(đường nét chứ không phải mỡ) | Khám sức khỏe | Khám thực thể nên tập trung vào các vùng mỡ có thể hút mỡ, chất lượng da",
     "speakerNotes": "Kỹ thuật gây tê phồng của Klein đã cách mạng hóa hút mỡ với tỷ lệ biến chứng toàn thân cực thấp (0,07% trong khảo sát 9.478 ca)."
   },
@@ -194,7 +194,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nam giới có tốc độ co rút da vùng cổ sau hút mỡ chậm hơn và ít hơn so với nữ giới — cần tư vấn rõ trước thủ thuật.",
-    "imageFile": "img_015.jpg",
+    "imageFile": "img_032.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Đánh giá Vùng Giải phẫu, Kỹ thuật & Theo dõi Chỉnh sửa",
     "speakerNotes": "Tư thế đặt bệnh nhân, bảo vệ dây chằng nâng đỡ và nguyên tắc chờ đủ 1 năm trước khi chỉnh sửa giúp tối ưu kết quả."
   },
@@ -211,7 +211,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tránh các thuốc ức chế CYP450 trước phẫu thuật vì làm giảm chuyển hóa lidocaine trong hút mỡ hỗ trợ laser.",
-    "imageFile": "img_022.jpg",
+    "imageFile": "img_035.jpg",
     "imageCaption": "Hình 5.1 Ảnh hiển vi sau khi điều trị tan mỡ bằng laser. Lưu ý các bó collagen",
     "speakerNotes": "Laser phân giải mỡ vừa phá hủy tế bào mỡ, làm đông các tiểu động mạch nhỏ dưới da vừa kích thích dày các bó collagen."
   },
@@ -228,7 +228,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thử nghiệm bật da chậm kết hợp cellulite nặng cảnh báo chất lượng đàn hồi da kém: laser hỗ trợ có thể cải thiện nhưng khó phẳng tuyệt đối.",
-    "imageFile": "img_023.jpg",
+    "imageFile": "img_036.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Hút mỡ bằng Tia nước (Body-Jet) & LLLT",
     "speakerNotes": "Các thiết bị hỗ trợ cơ học và năng lượng thấp nhằm giảm sang chấn mô, giảm đau và rút ngắn thời gian hồi phục."
   },
@@ -245,7 +245,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn véo nâng vùng mô mỡ cần tiêm trước khi đâm kim để đảm bảo thuốc chỉ đi vào lớp mỡ dưới da, tránh tiêm sâu vào cơ hoặc nông vào trung bì gây hoại tử.",
-    "imageFile": "img_026.jpg",
+    "imageFile": "img_037.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Cơ chế Tác dụng của Deoxycholate (DC) & Phosphatidylcholine (PC)",
     "speakerNotes": "Làm sáng tỏ vai trò hóa sinh thực sự của hai thành phần chính trong tiêm phân giải mỡ."
   },
@@ -262,7 +262,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chống chỉ định tiêm quá nông vào da hoặc tiêm vào tuyến nước bọt dưới hàm, dây thần kinh bờ hàm dưới khi xử lý mỡ nọng cằm.",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_038.jpg",
     "imageCaption": "",
     "speakerNotes": "Tiêm phân giải mỡ phù hợp cho các túi mỡ khu trú mức độ vừa ở bệnh nhân có thể trạng tốt và kỳ vọng thực tế."
   },
@@ -318,7 +318,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn sờ định vị lỗ dưới ổ mắt trước khi tiêm rãnh lệ để tránh tiêm nhầm sản phẩm vào lỗ thần kinh – mạch máu dưới ổ mắt.",
-    "imageFile": "img_032.jpg",
+    "imageFile": "img_066.jpg",
     "imageCaption": "Hình minh họa chuyên đề: Chiến lược Chất làm đầy Tổng hợp Vùng Trọng điểm & Rãnh lệ",
     "speakerNotes": "Khi dùng chất làm đầy tổng hợp thay thế hoặc bổ trợ AFT, cần tiêm chiến lược từ trên xuống dưới theo các vùng trọng điểm."
   },
@@ -350,7 +350,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tư vấn kỳ vọng thực tế cho bệnh nhân cellulite: mục tiêu là cải thiện độ mịn và săn chắc theo liệu trình nhiều buổi, không phải khỏi vĩnh viễn sau 1 lần.",
-    "imageFile": "img_038.jpg",
+    "imageFile": "img_085.jpg",
     "imageCaption": "",
     "speakerNotes": "Các thiết bị RF đơn cực, lưỡng cực và đa cực (TriPollar) tác động nhiệt sâu làm tái cấu trúc collagen và cải thiện độ nhẵn bề mặt."
   },

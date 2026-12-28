@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "4",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_074.jpg",
     "originalFigureCode": "Ch.4",
     "clinicalStem": "Quan sát thao tác thoa kem nền che khuyết điểm dạng thỏi (stick foundation) trực tiếp lên vùng má.",
     "question": "Ưu điểm lâm sàng chính của kem che khuyết điểm dạng thỏi giàu sắc tố trong da liễu thẩm mỹ?",
@@ -19,7 +19,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "5",
-    "imageFile": "img_018.jpg",
+    "imageFile": "img_096.jpg",
     "originalFigureCode": "Ch.5",
     "clinicalStem": "Quan sát sản phẩm chống nắng phổ rộng SPF 55 trên hình.",
     "question": "Chỉ số SPF 55 chủ yếu đo lường khả năng bảo vệ da khỏi loại tia nào?",
@@ -36,7 +36,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "6",
-    "imageFile": "img_009.jpg",
+    "imageFile": "img_107.jpg",
     "originalFigureCode": "Ch.6",
     "clinicalStem": "Quan sát sản phẩm son môi có sắc tố đỏ đậm.",
     "question": "Thành phần nào trong son môi màu đậm/lâu trôi là nguyên nhân thường gặp gây viêm môi tiếp xúc dị ứng?",
@@ -53,7 +53,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "6",
-    "imageFile": "img_010.jpg",
+    "imageFile": "img_108.jpg",
     "originalFigureCode": "Ch.6",
     "clinicalStem": "Ảnh minh họa thao tác thoa son môi trên vùng môi trên.",
     "question": "Lưu ý phòng ngừa khi bệnh nhân có tiền sử viêm môi cơ địa hoặc kích ứng mỹ phẩm?",
@@ -70,7 +70,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "6",
-    "imageFile": "img_011.jpg",
+    "imageFile": "img_109.jpg",
     "originalFigureCode": "Ch.6",
     "clinicalStem": "Quan sát hộp phấn mắt kèm cọ trang điểm.",
     "question": "Vì sao vùng mi mắt là vị trí nhạy cảm nhất với viêm da tiếp xúc dị ứng do mỹ phẩm?",
@@ -87,7 +87,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "6",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_110.jpg",
     "originalFigureCode": "Ch.6",
     "clinicalStem": "Quan sát đầu bút chì kẻ viền mắt (eyeliner pencil).",
     "question": "Nguy cơ vệ sinh chính khi dùng chung bút kẻ viền mắt sát bờ mi?",
@@ -104,7 +104,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "8",
-    "imageFile": "img_019.jpg",
+    "imageFile": "img_165.jpg",
     "originalFigureCode": "Ch.8",
     "clinicalStem": "Quan sát sơ đồ giải phẫu mô mỡ dưới da và các vách xơ liên kết (septae) gây hình ảnh lồi lõm cellulite.",
     "question": "Cấu trúc giải phẫu chính tạo nên các vết lõm sần vỏ cam đặc trưng của cellulite ở nữ giới?",
@@ -121,7 +121,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "9",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_192.jpg",
     "originalFigureCode": "Ch.9",
     "clinicalStem": "Quan sát ảnh kính hiển vi điện tử quét (SEM) thân tóc hư tổn với lớp biểu bì (cuticle) bong tróc.",
     "question": "Vai trò chính của dầu xả (conditioner) trên thân tóc có lớp cuticle hư tổn như hình?",
@@ -138,7 +138,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "9",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_193.jpg",
     "originalFigureCode": "Ch.9",
     "clinicalStem": "Quan sát dụng cụ lô uốn tóc dùng trong quy trình uốn xoăn hóa học (permanent waving).",
     "question": "Liên kết hóa học nào trong keratin sợi tóc bị bẻ gãy tạm thời rồi tái tạo khi uốn xoăn hóa học?",
@@ -155,7 +155,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "9",
-    "imageFile": "img_030.jpg",
+    "imageFile": "img_194.jpg",
     "originalFigureCode": "Ch.9",
     "clinicalStem": "Quan sát thao tác thoa thuốc nhuộm lên tóc bằng găng tay bảo vệ.",
     "question": "Dị nguyên kinh điển nhất trong thuốc nhuộm tóc vĩnh viễn gây viêm da tiếp xúc dị ứng nặng?",
