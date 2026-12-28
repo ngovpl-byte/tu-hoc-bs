@@ -160,7 +160,10 @@
         <tbody>
           <% orders.forEach(o => { %>
             <tr>
-              <td><code><%= o.order_code %></code></td>
+              <td>
+                <div>Đơn: <code><%= o.order_code %></code></div>
+                <div style="margin-top:2px;">Mã: <code><%= o.unlock_key || o.order_code %></code></div>
+              </td>
               <td><%= o.app_title %><br><small style="color:#64748b;">/<%= o.app_slug %></small></td>
               <td><strong><%= formatVnd(o.amount_vnd) %></strong></td>
               <td>

@@ -2,8 +2,8 @@
 <%
   const isEdit = Boolean(app && app.id);
   const formAction = isEdit
-    ? `/admin/apps/${app.id}/edit?_csrf=${csrfToken}`
-    : `/admin/apps/new?_csrf=${csrfToken}`;
+    ? `/admin/apps/${app.id}/edit`
+    : `/admin/apps/new`;
   const highlightsText = (app && app.highlights && Array.isArray(app.highlights))
     ? app.highlights.join('\n')
     : '';

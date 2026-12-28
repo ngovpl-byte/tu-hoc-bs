@@ -137,7 +137,7 @@ function createAdminRouter() {
     }
   });
 
-  router.post('/apps/new', verifyCsrf, upload.single('app_file'), async (req, res, next) => {
+  router.post('/apps/new', upload.single('app_file'), verifyCsrf, async (req, res, next) => {
     const tempFile = req.file ? req.file.path : null;
     try {
       const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
@@ -276,7 +276,7 @@ function createAdminRouter() {
     }
   });
 
-  router.post('/apps/:id/edit', verifyCsrf, upload.single('app_file'), async (req, res, next) => {
+  router.post('/apps/:id/edit', upload.single('app_file'), verifyCsrf, async (req, res, next) => {
     const tempFile = req.file ? req.file.path : null;
     try {
       const existing = await db.prepare('SELECT * FROM apps WHERE id = ?').get(req.params.id);
@@ -556,16 +556,16 @@ function createAdminRouter() {
     try {
       const cur = String(req.body.current_password || '');
       const nextPwd = String(req.body.new_password || '');
-      if (nextPwd.length < 6) {
-        setFlash(req, 'error', 'Mật khẩu mới phải có ít nhất 6 ký tự.');
+      if (nextPwd.length < 8) {
+        setFlash(req, 'error', 'Mật khẩu mới phải có ít nhất 8 ký tự.');
         return res.redirect('/admin/settings');
       }
       const user = await db.prepare('SELECT * FROM users WHERE id = ?').get(req.session.user.id);
-      if (!user || !bcrypt.compareSync(cur, user.password_hash)) {
+      if (!user || !(await bcrypt.compare(cur, user.password_hash))) {
         setFlash(req, 'error', 'Mật khẩu hiện tại không đúng.');
         return res.redirect('/admin/settings');
       }
-      const hash = bcrypt.hashSync(nextPwd, 10);
+      const hash = await bcrypt.hash(nextPwd, 10);
       await db.prepare('UPDATE users SET password_hash = ? WHERE id = ?').run(hash, user.id);
       await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run('password_changed', '1');
       await db.flush();
@@ -593,11 +593,25 @@ function createAdminRouter() {
   router.get('/backup/json', async (req, res, next) => {
     try {
       const settings = await db.prepare('SELECT * FROM settings').all();
+      const includeSecrets = req.query && req.query.include_secrets === '1';
+      const SECRET_KEYS = new Set([
+        'smtp_pass',
+        'telegram_bot_token',
+        'telegram_bot_secret',
+        'payment_webhook_token',
+        'tts_bridge_token'
+      ]);
+      const safeSettings = (settings || []).map((s) => {
+        if (!includeSecrets && SECRET_KEYS.has(s.key) && s.value) {
+          return { ...s, value: '***REDACTED***' };
+        }
+        return s;
+      });
       const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
       const apps = await db.prepare('SELECT * FROM apps ORDER BY sort_order ASC, id ASC').all();
       const payload = {
         exportedAt: new Date().toISOString(),
-        settings,
+        settings: safeSettings,
         categories,
         apps
       };

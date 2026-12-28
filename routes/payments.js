@@ -5,11 +5,14 @@ const fs = require('fs');
 const path = require('path');
 const { getDb } = require('../db/database');
 const { remoteTracks } = require('../services/assetProxy');
+const { createRateLimiter, getClientIp } = require('../middleware/security');
 const {
   safeEqual,
   getPaymentConfig,
   getUnlockedSlugsFromReq,
   appendUnlockCookie,
+  appendOrderWatchCookie,
+  hasOrderWatchCookie,
   processIncomingTransfer
 } = require('../services/paymentService');
 const {
@@ -28,6 +31,45 @@ function createPaymentsRouter() {
   const router = express.Router();
   const db = getDb();
 
+  const createOrderLimiter = createRateLimiter({
+    windowMs: 10 * 60 * 1000,
+    max: 25,
+    message: 'Bạn đã tạo quá nhiều đơn hàng. Vui lòng thử lại sau ít phút.'
+  });
+  const pollOrderLimiter = createRateLimiter({
+    windowMs: 60 * 1000,
+    max: 120,
+    message: 'Quá nhiều yêu cầu kiểm tra đơn hàng. Vui lòng thử lại sau.'
+  });
+  const redeemLimiter = createRateLimiter({
+    windowMs: 15 * 60 * 1000,
+    max: 20,
+    message: 'Bạn đã thử quá nhiều lần. Vui lòng thử lại sau 15 phút.'
+  });
+
+  const adminNotifyHits = new Map();
+  function canNotifyAdminPending(req) {
+    const ip = getClientIp(req);
+    const now = Date.now();
+    const windowMs = 10 * 60 * 1000;
+    let entry = adminNotifyHits.get(ip);
+    if (!entry || now > entry.resetAt) {
+      if (adminNotifyHits.size >= 5000) {
+        for (const [k, v] of adminNotifyHits.entries()) {
+          if (now > v.resetAt) adminNotifyHits.delete(k);
+        }
+        if (adminNotifyHits.size >= 5000) {
+          const oldest = adminNotifyHits.keys().next().value;
+          if (oldest !== undefined) adminNotifyHits.delete(oldest);
+        }
+      }
+      entry = { count: 0, resetAt: now + windowMs };
+      adminNotifyHits.set(ip, entry);
+    }
+    entry.count += 1;
+    return entry.count <= 3;
+  }
+
   router.get('/paywall/status', (req, res) => {
     const isAdmin = Boolean(req.session && req.session.user);
     const unlockedSlugs = [...getUnlockedSlugsFromReq(req)];
@@ -35,7 +77,7 @@ function createPaymentsRouter() {
     res.json({ isAdmin, unlockedSlugs });
   });
 
-  router.post('/paywall/orders', async (req, res, next) => {
+  router.post('/paywall/orders', createOrderLimiter, async (req, res, next) => {
     try {
       const rawSlug = String((req.body && req.body.app_slug) || '').trim();
       const customerContact = String((req.body && req.body.customer_contact) || '').trim().slice(0, 150);
@@ -43,11 +85,13 @@ function createPaymentsRouter() {
       if (created.error) {
         return res.status(created.status || 400).json({ error: created.error });
       }
-      const cfg = await getPaymentConfig(db);
-      notifyAdminPendingOrder(db, cfg, created, '', customerContact || 'Khách Web', 'Website').catch(() => {});
+      appendOrderWatchCookie(req, res, created.orderCode);
+      if (canNotifyAdminPending(req)) {
+        const cfg = await getPaymentConfig(db);
+        notifyAdminPendingOrder(db, cfg, created, '', customerContact || 'Khách Web', 'Website').catch(() => {});
+      }
       res.status(201).json({
         orderCode: created.orderCode,
-        unlockKey: created.unlockKey,
         appSlug: created.appSlug,
         appTitle: created.appTitle,
         amountVnd: created.amountVnd,
@@ -60,7 +104,7 @@ function createPaymentsRouter() {
     }
   });
 
-  router.get('/paywall/magic/:key', async (req, res, next) => {
+  router.get('/paywall/magic/:key', redeemLimiter, async (req, res, next) => {
     try {
       const key = String(req.params.key || '').trim().toUpperCase();
       if (!key) {
@@ -80,13 +124,14 @@ function createPaymentsRouter() {
     }
   });
 
-  router.get('/paywall/orders/:code', async (req, res, next) => {
+  router.get('/paywall/orders/:code', pollOrderLimiter, async (req, res, next) => {
     try {
       const code = String(req.params.code || '').trim().toUpperCase();
       const order = await db.prepare('SELECT * FROM app_orders WHERE order_code = ?').get(code);
       if (!order) return res.status(404).json({ error: 'Không tìm thấy đơn hàng.' });
       res.setHeader('Cache-Control', 'no-store');
-      if (order.status === 'paid') {
+      const canClaim = hasOrderWatchCookie(req, order.order_code) || Boolean(req.session && req.session.user);
+      if (order.status === 'paid' && canClaim) {
         appendUnlockCookie(req, res, order.app_slug);
         const cfg = await getPaymentConfig(db);
         const driveUrl = await resolveBonusDriveUrl(db, order.app_slug, cfg);
@@ -97,6 +142,15 @@ function createPaymentsRouter() {
           unlockKey: order.unlock_key,
           appSlug: order.app_slug,
           driveUrl
+        });
+      }
+      if (order.status === 'paid' && !canClaim) {
+        return res.json({
+          orderCode: order.order_code,
+          status: 'paid',
+          unlocked: false,
+          requiresKey: true,
+          appSlug: order.app_slug
         });
       }
       res.json({
@@ -110,7 +164,7 @@ function createPaymentsRouter() {
     }
   });
 
-  router.post('/paywall/redeem', async (req, res, next) => {
+  router.post('/paywall/redeem', redeemLimiter, async (req, res, next) => {
     try {
       const key = String((req.body && req.body.unlock_key) || '').trim().toUpperCase();
       if (!key) return res.status(400).json({ error: 'Vui lòng nhập mã mở khóa.' });

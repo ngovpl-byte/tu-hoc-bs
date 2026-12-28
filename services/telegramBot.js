@@ -1,8 +1,10 @@
 'use strict';
 
 const crypto = require('crypto');
+const { getSafeBaseUrl } = require('../middleware/security');
 const {
   generateOrderCode,
+  generateUnlockKey,
   formatVnd,
   getPaymentConfig,
   buildVietQrUrl,
@@ -14,12 +16,7 @@ const {
 } = require('./emailService');
 
 function getBaseUrl(req) {
-  if (req) {
-    const proto = String(req.headers['x-forwarded-proto'] || req.protocol || 'https').split(',')[0].trim();
-    const host = req.get('host');
-    if (host) return `${proto}://${host}`;
-  }
-  return String(process.env.PUBLIC_BASE_URL || 'https://tu-hoc-bs.onrender.com').replace(/\/+$/, '');
+  return getSafeBaseUrl(req);
 }
 
 function stripAccents(str) {
@@ -112,17 +109,24 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
     orderCode = generateOrderCode('TH');
   }
 
+  let unlockKey = generateUnlockKey();
+  for (let i = 0; i < 6; i++) {
+    const exists = await db.prepare('SELECT id FROM app_orders WHERE order_code = ? OR unlock_key = ?').get(unlockKey, unlockKey);
+    if (!exists) break;
+    unlockKey = generateUnlockKey();
+  }
+
   const status = paidImmediately ? 'paid' : 'pending_payment';
   if (paidImmediately) {
     await db.prepare(`
       INSERT INTO app_orders (order_code, unlock_key, app_slug, app_title, amount_vnd, customer_contact, telegram_chat_id, status, payment_ref, paid_at)
       VALUES (?, ?, ?, ?, ?, ?, ?, 'paid', ?, CURRENT_TIMESTAMP)
-    `).run(orderCode, orderCode, normalizedSlug, appTitle, amountVnd, String(customerContact || '').slice(0, 150), String(telegramChatId || ''), String(paymentRef || 'admin'));
+    `).run(orderCode, unlockKey, normalizedSlug, appTitle, amountVnd, String(customerContact || '').slice(0, 150), String(telegramChatId || ''), String(paymentRef || 'admin'));
   } else {
     await db.prepare(`
       INSERT INTO app_orders (order_code, unlock_key, app_slug, app_title, amount_vnd, customer_contact, telegram_chat_id, status)
       VALUES (?, ?, ?, ?, ?, ?, ?, 'pending_payment')
-    `).run(orderCode, orderCode, normalizedSlug, appTitle, amountVnd, String(customerContact || '').slice(0, 150), String(telegramChatId || ''));
+    `).run(orderCode, unlockKey, normalizedSlug, appTitle, amountVnd, String(customerContact || '').slice(0, 150), String(telegramChatId || ''));
   }
   await db.flush();
 
@@ -138,7 +142,7 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
     status: 201,
     order: {
       order_code: orderCode,
-      unlock_key: orderCode,
+      unlock_key: unlockKey,
       app_slug: normalizedSlug,
       app_title: appTitle,
       amount_vnd: amountVnd,
@@ -147,7 +151,7 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
       status
     },
     orderCode,
-    unlockKey: orderCode,
+    unlockKey,
     appSlug: normalizedSlug,
     appTitle,
     amountVnd,
