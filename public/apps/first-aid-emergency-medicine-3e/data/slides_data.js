@@ -76,7 +76,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chênhênh lệch huyết áp hai tay > 20 mmHg kèm đau ngực xé lan ra sau lưng và trung thất rộng trên X-quang là dấu hiệu kinh điển của bóc tách động mạch chủ cấp.",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_008.jpg",
     "imageCaption": "Sơ đồ chấn thương khung chậu kiểu ép ngang / giãn khớp mu.",
     "speakerNotes": "Làm ECG trong vòng 10 phút đầu với mọi bệnh nhân đau ngực; STEMI thành dưới (II, III, aVF) cần đo thêm V4R loại trừ nhồi máu thất phải (tránh nitroglycerin)."
   },
@@ -91,7 +91,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chênhênh lệch huyết áp hai tay > 20 mmHg kèm đau ngực xé lan ra sau lưng và trung thất rộng trên X-quang là dấu hiệu kinh điển của bóc tách động mạch chủ cấp.",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_009.jpg",
     "imageCaption": "Giải phẫu X-quang khớp vai thẳng bình thường (khớp cùng đòn, xương đòn, mỏm quạ, ổ chảo, chỏm xương cánh tay).",
     "speakerNotes": "Bệnh nhân rối loạn nhịp kèm huyết động không ổn định (tụt HA, đau ngực, phù phổi, rối loạn tri giác) cần sốc điện đồng bộ (nhịp nhanh) hoặc tạo nhịp qua da/atropine (nhịp chậm) ngay lập tức."
   },
@@ -107,7 +107,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tràn khí màng phổi áp lực là chẩn đoán lâm sàng (tụt HA, mất rì rào phế nang, tĩnh mạch cổ nổi, lệch khí quản) — phải giải áp kim/mở màng phổi ngay không chờ X-quang.",
-    "imageFile": "img_114.jpg",
+    "imageFile": "img_018.jpg",
     "imageCaption": "Đánh giá bệnh nhân chấn thương và nhiễm khuẩn thần kinh trung ương tại cấp cứu.",
     "speakerNotes": "Khảo sát sơ cấp ABCDE ưu tiên xử trí các tổn thương đe dọa tính mạng tức thì theo thứ tự: Đường thở (kèm cố định cột sống cổ), Hô hấp, Tuần hoàn, Thần kinh, Bộc lộ toàn thân."
   },
@@ -122,7 +122,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tràn khí màng phổi áp lực là chẩn đoán lâm sàng (tụt HA, mất rì rào phế nang, tĩnh mạch cổ nổi, lệch khí quản) — phải giải áp kim/mở màng phổi ngay không chờ X-quang.",
-    "imageFile": "img_115.jpg",
+    "imageFile": "img_019.jpg",
     "imageCaption": "Xử trí cấp cứu chấn thương chỉnh hình và các bệnh lý thần kinh – nhiễm khuẩn cơ hội.",
     "speakerNotes": "Hội chứng khoang cấp tính biểu hiện bằng đau dữ dội không đáp ứng giảm đau và đau tăng mạnh khi kéo căng thụ động nhóm cơ trong khoang."
   },
@@ -138,7 +138,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi phụ nữ trong độ tuổi sinh đẻ có đau bụng dưới, trễ kinh hoặc tụt huyết áp phải thử thai (hCG) ngay để loại trừ thai ngoài tử cung vỡ.",
-    "imageFile": "img_126.jpg",
+    "imageFile": "img_020.jpg",
     "imageCaption": "Tiêu chuẩn Light phân biệt tràn dịch màng phổi dịch thấm và dịch tiết.",
     "speakerNotes": "Trẻ em bù trừ huyết áp rất lâu trước khi tụt huyết áp đột ngột; nhịp tim nhanh, kéo dài thời gian đổ đầy mao mạch và lừ đừ là dấu hiệu sốc sớm."
   },
@@ -153,7 +153,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi phụ nữ trong độ tuổi sinh đẻ có đau bụng dưới, trễ kinh hoặc tụt huyết áp phải thử thai (hCG) ngay để loại trừ thai ngoài tử cung vỡ.",
-    "imageFile": "img_127.jpg",
+    "imageFile": "img_021.jpg",
     "imageCaption": "Chẩn đoán phân biệt khó nuốt/tắc nghẽn thực quản (hình ảnh mỏ chim trong co thắt tâm vị).",
     "speakerNotes": "'Time is Brain' — xác định chính xác mốc thời gian bình thường cuối cùng (last known well) và chụp CT sọ não không cản quang ngay để phân biệt nhồi máu với xuất huyết não."
   },
@@ -170,7 +170,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong nhiễm toan ceton đái tháo đường (DKA), luôn kiểm tra Kali máu trước khi truyền Insulin; nếu K+ < 3,3 mEq/L phải bù Kali trước để tránh ngừng tim.",
-    "imageFile": "img_161.jpg",
+    "imageFile": "img_025.jpg",
     "imageCaption": "Nguyên tắc tiếp cận và xử trí cấp cứu ngộ độc và rối loạn thân nhiệt.",
     "speakerNotes": "Nhận diện nhanh toxidrome (cholinergic, anticholinergic, sympathomimetic, opioid, serotonin) giúp chọn thuốc giải độc kịp thời."
   },
@@ -185,7 +185,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong nhiễm toan ceton đái tháo đường (DKA), luôn kiểm tra Kali máu trước khi truyền Insulin; nếu K+ < 3,3 mEq/L phải bù Kali trước để tránh ngừng tim.",
-    "imageFile": "img_162.jpg",
+    "imageFile": "img_026.jpg",
     "imageCaption": "Kỹ thuật gây tê và xử trí cấp cứu chấn thương tai – mũi – họng.",
     "speakerNotes": "Say nắng kinh điển/gắng sức khác kiệt sức do nóng ở điểm thân nhiệt > 40°C kèm rối loạn thần kinh trung ương (lú lẫn, co giật, hôn mê)."
   },
@@ -200,7 +200,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Xoắn tinh hoàn cấp tính ở nam thiếu niên/thanh niên có cửa sổ vàng phẫu thuật tháo xoắn trong 6 giờ đầu; phản xạ da bìu (cremasteric reflex) thường mất.",
-    "imageFile": "img_222.jpg",
+    "imageFile": "img_033.jpg",
     "imageCaption": "Thuyên tắc phổi (PE), xuất huyết tiêu hóa và cấp cứu tiết niệu.",
     "speakerNotes": "Phân tầng nguy cơ PE bằng thang điểm Wells/PERC; PE huyết động không ổn định cần tiêu sợi huyết hệ thống."
   },
@@ -215,7 +215,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Xoắn tinh hoàn cấp tính ở nam thiếu niên/thanh niên có cửa sổ vàng phẫu thuật tháo xoắn trong 6 giờ đầu; phản xạ da bìu (cremasteric reflex) thường mất.",
-    "imageFile": "img_223.jpg",
+    "imageFile": "img_034.jpg",
     "imageCaption": "Xét nghiệm tế bào học Tzanck trong chẩn đoán tổn thương da bóng nước do Herpes/Varicella.",
     "speakerNotes": "Siêu âm eFAST đánh giá nhanh dịch màng tim, dịch ổ bụng (khoang Morison, lách-thận, Douglas) và tràn khí/tràn máu màng phổi ngay tại giường trong 2–3 phút."
   }

@@ -27,7 +27,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ chấm điểm ABCD khi chưa loại trừ dày sừng tiết bã và ung thư tế bào đáy ở Bước 1.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_003.jpg",
     "imageCaption": "Dày sừng tiết bã điển hình với ranh giới rõ, nang giả milia và lỗ mở giống nhân mụn",
     "speakerNotes": "Nhấn mạnh vai trò lọc dày sừng tiết bã ở Bước 1."
   },
@@ -43,7 +43,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dấu hiệu nhăn lõm trung tâm (dimple sign) kết hợp mảng trắng trung tâm xác định chắc chắn u xơ da.",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_004.jpg",
     "imageCaption": "U xơ da điển hình: mảng trắng trung tâm và viền mạng lưới sắc tố ngoại vi mỏng",
     "speakerNotes": "So sánh u xơ da với nốt ruồi có mạng lưới ngoại vi."
   },
@@ -59,7 +59,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mẫu song song gờ có độ đặc hiệu cao gợi ý u hắc tố đầu chi tại chỗ.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_001.jpg",
     "imageCaption": "Nốt ruồi đầu chi lành tính với sắc tố nâu gọn trong các rãnh song song",
     "speakerNotes": "Giải thích giải phẫu vân da ở vùng acral."
   },
@@ -75,7 +75,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi sọc sắc tố móng đơn độc mới xuất hiện và mở rộng ở người lớn đều phải đánh giá loại trừ u hắc tố.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_007.jpg",
     "imageCaption": "U hắc tố đơn vị móng: các dải sắc tố không đồng nhất rõ rệt",
     "speakerNotes": "Phân biệt melanonychia ác tính với nấm móng và sắc tố lành tính."
   },
@@ -91,7 +91,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Càng nhiều màu sắc và càng nhiều mẫu cấu trúc chồng lấp trong một tổn thương, xác suất ác tính càng cao.",
-    "imageFile": "img_089.jpg",
+    "imageFile": "img_011.jpg",
     "imageCaption": "Mẫu toàn thể đồng nhất không kèm cấu trúc cục bộ bất thường",
     "speakerNotes": "Trình bày 5 mẫu toàn thể nền tảng."
   },
@@ -107,7 +107,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chú ý bất kỳ vùng nào có sắc tố bất đối xứng quanh lỗ nang lông hoặc vòng trong vòng trên da mặt.",
-    "imageFile": "img_090.jpg",
+    "imageFile": "img_012.jpg",
     "imageCaption": "Giả mạng lưới vùng mặt do các lỗ nang lông không sắc tố tạo nên",
     "speakerNotes": "Giải thích cơ chế mô học tạo giả mạng lưới ở mặt."
   },
@@ -123,7 +123,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Màu xanh xám nằm ở trung bì, màu nâu ở ranh giới bì-thượng bì và màu đen ở lớp sừng.",
-    "imageFile": "img_091.jpg",
+    "imageFile": "img_015.jpg",
     "imageCaption": "Cấu trúc hình thoi góc cạnh bao quanh các lỗ nang lông vùng mặt",
     "speakerNotes": "Nhấn mạnh ý nghĩa giải phẫu bệnh của màu sắc theo độ sâu."
   },
@@ -139,7 +139,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn dùng ánh sáng phân cực không tiếp xúc để tránh đè xẹp các mạch máu chẩn đoán.",
-    "imageFile": "img_092.jpg",
+    "imageFile": "img_020.jpg",
     "imageCaption": "Các cầu đỏ sữa (milky-red globules) và mạch máu đa hình thái trong u hắc tố xâm lấn",
     "speakerNotes": "So sánh mạch máu đơn hình thái vs đa hình thái."
   },
@@ -155,7 +155,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sinh thiết hoặc cắt bỏ trọn tổn thương khi phát hiện các dải xám xanh góc cạnh quanh nang lông.",
-    "imageFile": "img_263.jpg",
+    "imageFile": "img_021.jpg",
     "imageCaption": "Lentigo maligna melanoma điển hình với cấu trúc hình thoi và màng xanh xám",
     "speakerNotes": "Phân tích ca bệnh vùng mặt kinh điển."
   },
@@ -171,7 +171,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sự xuất hiện của bất kỳ vùng xanh trắng nào trong tổn thương đa thành phần đều cần loại trừ u hắc tố.",
-    "imageFile": "img_264.jpg",
+    "imageFile": "img_023.jpg",
     "imageCaption": "U hắc tố lan rộng bề mặt với kiến trúc đa thành phần và bất đối xứng rõ",
     "speakerNotes": "So sánh với nốt ruồi loạn sản ở ca img_026."
   },
@@ -187,7 +187,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi nốt hồng đỏ mới xuất hiện, phát triển nhanh hoặc loét chảy máu đều phải sinh thiết loại trừ u hắc tố.",
-    "imageFile": "img_265.jpg",
+    "imageFile": "img_025.jpg",
     "imageCaption": "U hắc tố không sắc tố dạng nốt với nền đỏ sữa và mạch máu dị dạng",
     "speakerNotes": "Cảnh báo bẫy ABCD ở u hắc tố dạng nốt và không sắc tố."
   },
@@ -203,7 +203,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ điều trị kháng nấm kéo dài cho một tổn thương phá hủy đơn độc một móng không đáp ứng.",
-    "imageFile": "img_266.jpg",
+    "imageFile": "img_034.jpg",
     "imageCaption": "U hắc tố không sắc tố vùng móng gây loét và phá hủy bản móng",
     "speakerNotes": "Nhấn mạnh thống kê ~50% u hắc tố móng không có sắc tố."
   },
@@ -219,7 +219,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cấu trúc bánh xe nan hoa (spoke-wheel) gần như đặc hiệu tuyệt đối cho ung thư tế bào đáy sắc tố.",
-    "imageFile": "img_365.jpg",
+    "imageFile": "img_035.jpg",
     "imageCaption": "BCC sắc tố với ổ xanh xám, vùng lá phong và mạch máu hình cây",
     "speakerNotes": "Đọc từng tiêu chí BCC điển hình trên ảnh."
   },
@@ -235,7 +235,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn soi kỹ cả 4 góc phần tư của tổn thương lớn hoặc có hình thái không đồng nhất.",
-    "imageFile": "img_366.jpg",
+    "imageFile": "img_037.jpg",
     "imageCaption": "Khối u va chạm: cần phân tích độc lập cấu trúc từng vùng tổn thương",
     "speakerNotes": "Cảnh báo bẫy nhận diện sớm (premature closure)."
   },
@@ -251,7 +251,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Vòng tròn trắng (white circles) quanh nang lông là dấu hiệu soi da dự báo cao SCC xâm lấn.",
-    "imageFile": "img_367.jpg",
+    "imageFile": "img_039.jpg",
     "imageCaption": "Ung thư biểu mô tế bào vảy với các vòng tròn trắng quanh nang lông",
     "speakerNotes": "Phân biệt Bowen tại chỗ và SCC xâm lấn."
   },
@@ -267,7 +267,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bệnh Paget sắc tố có thể giả cả u hắc tố lẫn BCC; bệnh sử tổn thương tiến triển ở quầng vú là gợi ý quan trọng.",
-    "imageFile": "img_368.jpg",
+    "imageFile": "img_043.jpg",
     "imageCaption": "Bệnh Paget sắc tố với mảng sắc tố không đều cần sinh thiết chẩn đoán",
     "speakerNotes": "Nhắc nhở vai trò của sinh thiết ở tổn thương vùng đặc biệt."
   },
@@ -283,7 +283,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Viền sừng trắng ngoại vi (coronoid lamella) là chữ ký soi da nhận diện tức thì Porokeratosis.",
-    "imageFile": "img_462.jpg",
+    "imageFile": "img_045.jpg",
     "imageCaption": "Porokeratosis dạng nông lan tỏa với viền sừng trắng kép đặc trưng",
     "speakerNotes": "Lưu ý sửa lỗi OCR phổ biến nhầm DSAP với dày sừng quang hóa."
   },
@@ -299,7 +299,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu đa giác (polygonal vessels) là dấu hiệu cốt lõi của trứng cá đỏ thể giãn mạch.",
-    "imageFile": "img_463.jpg",
+    "imageFile": "img_046.jpg",
     "imageCaption": "Bệnh trứng cá đỏ với mạng lưới mạch máu đa giác đặc trưng",
     "speakerNotes": "Nhấn mạnh dùng ánh sáng phân cực không tiếp xúc."
   },
@@ -315,7 +315,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Màu vàng cam kèm mạch máu phân nhánh ngắn luôn định hướng bác sĩ làm sinh thiết tầm soát u hạt.",
-    "imageFile": "img_464.jpg",
+    "imageFile": "img_047.jpg",
     "imageCaption": "Sarcoidosis da với vùng không cấu trúc vàng cam và mạch máu mảnh",
     "speakerNotes": "Liên hệ dấu hiệu thạch táo cổ điển khi đè kính."
   },
@@ -331,7 +331,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Định vị vảy (lan tỏa vs cổ áo ngoại vi vs nút sừng nang lông) giúp chốt chẩn đoán trong vài giây.",
-    "imageFile": "img_465.jpg",
+    "imageFile": "img_050.jpg",
     "imageCaption": "Bệnh vảy nến mảng với vảy trắng bạc và mạch máu chấm đều đặn",
     "speakerNotes": "So sánh trực quan 3 bệnh lý hồng ban có vảy."
   },
@@ -347,7 +347,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tóc mã Morse (xen kẽ vạch trắng ngang thân tóc) gợi ý rất cao nhiễm Microsporum.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_053.jpg",
     "imageCaption": "Nấm da đầu với hình ảnh tóc gãy gập và tóc mã Morse rõ nét",
     "speakerNotes": "Tránh nhầm với rụng tóc từng mảng hay nhổ tóc bệnh lý."
   },
@@ -363,7 +363,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "So sánh vùng trán đỉnh với vùng chẩm luôn là bước bắt buộc khi chẩn đoán rụng tóc nội tiết.",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_055.jpg",
     "imageCaption": "Rụng tóc nội tiết tố nam với biến thiên rõ về độ dày sợi tóc",
     "speakerNotes": "Phân biệt AGA sớm với rụng tóc telogen cấp."
   },
@@ -379,7 +379,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Điều trị tích cực sớm giúp chặn đứng tiến triển xơ hóa vĩnh viễn của nang tóc.",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_056.jpg",
     "imageCaption": "Viêm nang lông decalvans với búi tóc lớn và vảy vàng quanh nang",
     "speakerNotes": "So sánh Decalvans (bạch cầu đa nhân) với LPP (lympho bào)."
   },
@@ -395,7 +395,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kiểm tra thân tóc ở độ phóng đại cao giúp phát hiện sớm bệnh lý thân tóc di truyền mà không cần nhổ tóc.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_060.jpg",
     "imageCaption": "Monilethrix với các đoạn thắt eo và phình rộng đều đặn dọc thân tóc",
     "speakerNotes": "Tóm tắt quy trình soi da đầu nhanh."
   }

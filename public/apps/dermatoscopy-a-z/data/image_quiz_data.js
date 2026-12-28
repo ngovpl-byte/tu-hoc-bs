@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 1.18",
     "pageRef": "tr.5",
     "clinicalStem": "Ảnh soi da một dát màu đỏ đen xuất hiện đột ngột ở vùng da lòng bàn chân sau vận động mạnh.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_055.jpg",
+    "imageFile": "img_008.jpg",
     "originalFigureCode": "Hình 2.10",
     "pageRef": "tr.21",
     "clinicalStem": "Ảnh soi da một nốt sẩn mềm màu nâu nhạt tồn tại ổn định nhiều năm trên thân mình.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_056.jpg",
+    "imageFile": "img_012.jpg",
     "originalFigureCode": "Hình 2.50",
     "pageRef": "tr.31",
     "clinicalStem": "Ảnh soi da một tổn thương sắc tố màu nâu đen phát triển tương đối nhanh ở người trẻ.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "2",
-    "imageFile": "img_057.jpg",
+    "imageFile": "img_013.jpg",
     "originalFigureCode": "Hình 2.61",
     "pageRef": "tr.34",
     "clinicalStem": "Ảnh soi da một nốt ruồi vốn lành tính nhưng gần đây bệnh nhân thấy ngứa và bong vảy xung quanh.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_123.jpg",
+    "imageFile": "img_018.jpg",
     "originalFigureCode": "Hình 3.43",
     "pageRef": "tr.55",
     "clinicalStem": "Ảnh đối chiếu hai tổn thương sắc tố ở vùng lòng bàn chân: tổn thương (a) bên trái và tổn thương (b) bên phải.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "3",
-    "imageFile": "img_124.jpg",
+    "imageFile": "img_020.jpg",
     "originalFigureCode": "Hình 3.64",
     "pageRef": "tr.59",
     "clinicalStem": "Ảnh soi da một đốm sắc tố dưới bản móng ngón chân cái.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "3",
-    "imageFile": "img_125.jpg",
+    "imageFile": "img_024.jpg",
     "originalFigureCode": "Hình 3.103",
     "pageRef": "tr.69",
     "clinicalStem": "Ảnh soi da một nốt sần màu hồng đỏ phát triển nhanh, không có sắc tố nâu hay đen.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "4",
-    "imageFile": "img_165.jpg",
+    "imageFile": "img_027.jpg",
     "originalFigureCode": "Hình 4.31",
     "pageRef": "tr.83",
     "clinicalStem": "Ảnh soi da một nốt sẩn chắc màu nâu nhạt ở cẳng chân, khi bóp nhẹ hai bên có dấu hiệu lõm.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "5",
-    "imageFile": "img_242.jpg",
+    "imageFile": "img_029.jpg",
     "originalFigureCode": "Hình 5.10",
     "pageRef": "tr.91",
     "clinicalStem": "Ảnh soi da một nốt sẩn bóng như ngọc trai có vùng trung tâm hơi sẫm màu ở vùng mặt.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "5",
-    "imageFile": "img_243.jpg",
+    "imageFile": "img_033.jpg",
     "originalFigureCode": "Hình 5.52",
     "pageRef": "tr.102",
     "clinicalStem": "Ảnh soi da một khối u hình vòm phát triển nhanh trong vài tuần ở vùng da hở ánh nắng.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "6",
-    "imageFile": "img_304.jpg",
+    "imageFile": "img_035.jpg",
     "originalFigureCode": "Hình 6.5",
     "pageRef": "tr.112",
     "clinicalStem": "Ảnh soi da mảng hồng ban tróc vảy trên da đầu: trước (a) và sau khi loại bỏ lớp vảy bề mặt (b).",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "7",
-    "imageFile": "img_368.jpg",
+    "imageFile": "img_041.jpg",
     "originalFigureCode": "Hình 7.22",
     "pageRef": "tr.138",
     "clinicalStem": "Ảnh soi da một sẩn sùi thô ráp ở mu ngón tay.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "8",
-    "imageFile": "img_423.jpg",
+    "imageFile": "img_043.jpg",
     "originalFigureCode": "Hình 8.8",
     "pageRef": "tr.146",
     "clinicalStem": "Ảnh trichoscopy vùng đỉnh đầu của bệnh nhân nam có biểu hiện thưa tóc tiến triển.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "8",
-    "imageFile": "img_424.jpg",
+    "imageFile": "img_047.jpg",
     "originalFigureCode": "Hình 8.49",
     "pageRef": "tr.158",
     "clinicalStem": "Ảnh trichoscopy mảng rụng tóc có ban đỏ trên da đầu kèm teo da trung tâm.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "9",
-    "imageFile": "img_484.jpg",
+    "imageFile": "img_050.jpg",
     "originalFigureCode": "Hình 9.14",
     "pageRef": "tr.173",
     "clinicalStem": "Ảnh soi da phân cực một dát sắc tố nhẹ thô ráp trên vùng trán bệnh nhân lớn tuổi.",

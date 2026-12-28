@@ -1,273 +1,175 @@
 window.BOOK_CHAPTERS = [
   {
     "id": "1",
+    "order": 1,
     "label": "Chương 1",
+    "shortLabel": "Ch.1",
     "title": "Hệ Xương Sọ & Các Mốc Giải phẫu (Skeleton & Bony Landmarks)",
+    "meta": "Ch.1 · tr.6–33 · Cấu trúc nền xương sọ, mốc bề mặt, khác biệt giới tính và lão hóa xương",
     "sections": [
       {
-        "id": "u1_s1",
+        "id": "c1_s1",
         "code": "1.1",
-        "title": "Hệ Xương Sọ & Các Mốc Giải phẫu (Skeleton & Bony Landmarks)",
+        "title": "Các Xương Chính của Hộp sọ & Hình thái Bề mặt",
         "blocks": [
+          {
+            "type": "subheading",
+            "text": "Khung xương nền quy định toàn bộ hình khối khuôn mặt"
+          },
+          {
+            "type": "paragraph",
+            "text": "Hộp sọ người đóng vai trò giá đỡ cứng cho toàn bộ cơ bám da mặt, khoang mỡ và hệ thống da. Zarins nhấn mạnh rằng mọi biểu cảm và đặc điểm nhận diện khuôn mặt đều chịu chi phối trực tiếp từ tỷ lệ, độ nhô và góc cạnh của khối xương sọ bên dưới (phần sọ thần kinh và sọ mặt)."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Nhóm xương",
+              "Tên xương chính",
+              "Vai trò hình thái & thẩm mỹ"
+            ],
+            "rows": [
+              [
+                "Sọ thần kinh",
+                "Xương trán (Frontal), đỉnh (Parietal), thái dương (Temporal), chẩm (Occipital)",
+                "Tạo vòm sọ, độ rộng trán và diện bám cho cơ trán – thái dương"
+              ],
+              [
+                "Trung mặt",
+                "Xương gò má (Zygomatic), hàm trên (Maxilla), xương mũi (Nasal)",
+                "Quyết định độ nhô gò má, chiều rộng hốc mắt và nền sống mũi"
+              ],
+              [
+                "Hàm dưới",
+                "Xương hàm dưới (Mandible)",
+                "Tạo viền hàm, cằm (mentum) và góc hàm (gonial angle)"
+              ]
+            ]
+          },
           {
             "type": "image",
             "file": "img_001.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.5",
-            "caption": "Hình minh họa trang 5 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "caption": "Các xương chính của hộp sọ nhìn thẳng (tr.8)."
           },
           {
             "type": "image",
             "file": "img_002.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.6",
-            "caption": "Hình minh họa trang 6 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "caption": "Các xương chính của hộp sọ góc nghiêng và ba phần tư (tr.9)."
           },
           {
             "type": "image",
             "file": "img_003.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.7",
-            "caption": "Hình minh họa trang 7 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "caption": "Hình thái địa hình học bề mặt xương sọ với các mốc giải phẫu trọng điểm (tr.12)."
+          }
+        ]
+      },
+      {
+        "id": "c1_s2",
+        "code": "1.2",
+        "title": "Các Mốc Xương Trọng điểm: Cung mày, Ổ mắt, Mũi & Góc hàm",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Nhận diện mốc sờ thấy được trên lâm sàng thẩm mỹ"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Cung mày (Brow ridge / superciliary arch) và ụ trán (Frontal eminence): Cung mày là gờ xương nhô ngay trên bờ trên ổ mắt, phát triển mạnh hơn ở nam giới. Ụ trán nằm phía trên cung mày, quyết định độ tròn mượt của vùng trán."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Bờ ổ mắt (Orbital margins) và đường thái dương (Temporal line): Bờ ổ mắt do xương trán, gò má và hàm trên hợp thành. Đường thái dương là ranh giới phân tách mặt trước trán với hố thái dương ở hai bên."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Xương mũi, lỗ lê (Nasal aperture) và gai mũi trước (Anterior nasal spine): Quyết định góc mũi–môi (nasolabial angle) và độ cao sống mũi."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Góc hàm (Gonial angle): Điểm giao giữa thân xương hàm dưới và ngành lên. Ở nam giới thường vuông và gần 90°–110°, trong khi ở nữ giới tù và thon gọn hơn."
           },
           {
             "type": "image",
             "file": "img_004.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.8",
-            "caption": "Hình minh họa trang 8 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "caption": "Mốc cung mày (supraorbital ridge) và vùng ụ trán (tr.16)."
           },
           {
             "type": "image",
             "file": "img_005.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.9",
-            "caption": "Hình minh họa trang 9 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "caption": "Cấu tạo bờ xương ổ mắt từ nhiều xương sọ mặt hợp thành (tr.20)."
           },
           {
             "type": "image",
             "file": "img_006.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.10",
-            "caption": "Hình minh họa trang 10 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "caption": "Xương mũi, lỗ mũi xương (piriform aperture) và gai mũi trước (tr.24)."
+          }
+        ]
+      },
+      {
+        "id": "c1_s3",
+        "code": "1.3",
+        "title": "Khác biệt Nam – Nữ & Biến đổi Xương sọ Theo Tuổi",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Ứng dụng trong phẫu thuật tạo hình và tiêm chất làm đầy"
+          },
+          {
+            "type": "paragraph",
+            "text": "Hiểu rõ sự khác biệt hình thái giới tính và quá trình tiêu xương theo tuổi giúp bác sĩ thẩm mỹ tái tạo lại đúng tỷ lệ tự nhiên thay vì chỉ làm đầy bề mặt da một cách máy móc."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Đặc điểm",
+              "Sọ Nam giới",
+              "Sọ Nữ giới"
+            ],
+            "rows": [
+              [
+                "Cung mày & gian mày",
+                "Nhô rõ, gờ xương dày và dốc",
+                "Phẳng, mịn và cong nhẹ"
+              ],
+              [
+                "Bờ trên ổ mắt",
+                "Dày, tròn tù",
+                "Mỏng và sắc nét hơn"
+              ],
+              [
+                "Trán",
+                "Hơi nghiêng ra sau",
+                "Thẳng đứng và tròn hơn"
+              ],
+              [
+                "Xương hàm dưới & cằm",
+                "Vuông rộng, góc hàm sắc cạnh",
+                "Nhỏ gọn, cằm thon tròn"
+              ],
+              [
+                "Gò má",
+                "Góc cạnh, to hơn",
+                "Nhẹ nhàng, đường cong mềm mại"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "style": "info",
+            "text": "Lưu ý lão hóa xương: Theo tuổi, lỗ ổ mắt mở rộng (tiêu xương bờ trên–trong và dưới–ngoài), xương hàm trên lùi sau và góc hàm tù dần. Sự mất nâng đỡ nền xương này góp phần trực tiếp tạo rãnh lệ, xệ cung mày và rãnh mũi–má sâu."
           },
           {
             "type": "image",
             "file": "img_007.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.11",
-            "caption": "Hình minh họa trang 11 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "caption": "So sánh khác biệt hình thái chính giữa xương sọ nam và nữ (tr.28)."
           },
           {
             "type": "image",
             "file": "img_008.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.12",
-            "caption": "Hình minh họa trang 12 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_009.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.13",
-            "caption": "Hình minh họa trang 13 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_010.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.14",
-            "caption": "Hình minh họa trang 14 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_011.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.15",
-            "caption": "Hình minh họa trang 15 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_012.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.16",
-            "caption": "Hình minh họa trang 16 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_013.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.17",
-            "caption": "Hình minh họa trang 17 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_014.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.18",
-            "caption": "Hình minh họa trang 18 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_015.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.19",
-            "caption": "Hình minh họa trang 19 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_016.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.20",
-            "caption": "Hình minh họa trang 20 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_017.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.21",
-            "caption": "Hình minh họa trang 21 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_018.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.22",
-            "caption": "Hình minh họa trang 22 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_019.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.23",
-            "caption": "Hình minh họa trang 23 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_020.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.24",
-            "caption": "Hình minh họa trang 24 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_021.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.25",
-            "caption": "Hình minh họa trang 25 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_022.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.26",
-            "caption": "Hình minh họa trang 26 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_023.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.27",
-            "caption": "Hình minh họa trang 27 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_024.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.28",
-            "caption": "Hình minh họa trang 28 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_025.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.29",
-            "caption": "Hình minh họa trang 29 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_026.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.30",
-            "caption": "Hình minh họa trang 30 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "1",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "caption": "Biến đổi hình thái xương sọ từ sơ sinh, trẻ em, trưởng thành đến người cao tuổi (tr.30)."
           }
         ]
       }
@@ -275,273 +177,115 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "2",
+    "order": 2,
     "label": "Chương 2",
+    "shortLabel": "Ch.2",
     "title": "Tổng quan Cơ Mặt, Vùng Trán–Đỉnh & Vùng Gian Mày (Head, Frontal & Glabella)",
+    "meta": "Ch.2 · tr.34–55 · Phân nhóm cơ bám da mặt, cơ nhai, cơ chẩm–trán và phức hợp AU4",
     "sections": [
       {
-        "id": "u2_s1",
+        "id": "c2_s1",
         "code": "2.1",
-        "title": "Tổng quan Cơ Mặt, Vùng Trán–Đỉnh & Vùng Gian Mày (Head, Frontal & Glabella)",
+        "title": "Tổng quan Các Cơ Vùng Đầu qua Nhiều Góc nhìn",
         "blocks": [
           {
-            "type": "image",
-            "file": "img_027.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.31",
-            "caption": "Hình minh họa trang 31 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "type": "subheading",
+            "text": "Hai nhóm cơ chức năng riêng biệt: Cơ bám da mặt và cơ nhai"
+          },
+          {
+            "type": "paragraph",
+            "text": "Khối cơ vùng đầu chia thành hai nhóm lớn: nhóm cơ bám da mặt (facial mimetic muscles) chi phối bởi dây thần kinh mặt (CN VII), có ít nhất một đầu bám trực tiếp vào da để tạo nếp nhăn và biểu cảm; và nhóm cơ nhai (muscles of mastication) chi phối bởi dây thần kinh hàm dưới (CN V3), bám từ xương sọ xuống xương hàm dưới."
           },
           {
             "type": "image",
-            "file": "img_028.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.32",
-            "caption": "Hình minh họa trang 32 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_009.jpg",
+            "caption": "Hệ thống cơ vùng đầu nhìn thẳng (tr.36)."
           },
           {
             "type": "image",
-            "file": "img_029.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.33",
-            "caption": "Hình minh họa trang 33 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_010.jpg",
+            "caption": "Hệ thống cơ vùng đầu góc nghiêng (tr.38)."
           },
           {
             "type": "image",
-            "file": "img_030.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.34",
-            "caption": "Hình minh họa trang 34 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_011.jpg",
+            "caption": "Hệ thống cơ vùng đầu–cổ nhìn từ phía sau (tr.40)."
           },
           {
             "type": "image",
-            "file": "img_031.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.35",
-            "caption": "Hình minh họa trang 35 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_012.jpg",
+            "caption": "Sơ đồ cơ vùng đầu góc sau sâu hơn và mối liên kết cân mạc (tr.46)."
+          }
+        ]
+      },
+      {
+        "id": "c2_s2",
+        "code": "2.2",
+        "title": "Phân vùng Giải phẫu Đầu & Cơ Chẩm–Trán",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Mối tương tác giữa cơ nâng mày duy nhất và các vùng giải phẫu mặt"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cơ chẩm–trán (Occipitofrontalis) gồm hai bụng cơ trán và hai bụng cơ chẩm nối với nhau qua cân sọ (galea aponeurotica). Bụng trán là cơ duy nhất có chức năng nâng cung mày (AU1 nâng đầu trong mày, AU2 nâng đuôi mày), đồng thời tạo các nếp nhăn ngang trên trán khi co."
+          },
+          {
+            "type": "callout",
+            "style": "warning",
+            "text": "Ứng dụng tiêm Botulinum toxin: Vì cơ trán là cơ nâng mày duy nhất, tiêm quá thấp hoặc liều quá cao ở bụng trán có thể gây sụp cung mày (brow ptosis)."
           },
           {
             "type": "image",
-            "file": "img_032.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.36",
-            "caption": "Hình minh họa trang 36 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_013.jpg",
+            "caption": "Phân biệt nhóm cơ nhai và cơ bám da mặt trên hộp sọ (tr.48)."
           },
           {
             "type": "image",
-            "file": "img_033.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.37",
-            "caption": "Hình minh họa trang 37 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_014.jpg",
+            "caption": "Các vùng giải phẫu bề mặt của đầu và khuôn mặt đánh số (tr.51)."
+          }
+        ]
+      },
+      {
+        "id": "c2_s3",
+        "code": "2.3",
+        "title": "Cơ Vùng Gian Mày (Phức hợp AU4: Hạ mày & Cau mày)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Ba cơ chính tạo nên biểu cảm cau mày và nếp nhăn số 11"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Cơ vùng gian mày",
+              "Hướng sợi & nguyên ủy – bám tận",
+              "Tác động lên da (AU4)"
+            ],
+            "rows": [
+              [
+                "Cơ cau mày (Corrugator supercilii)",
+                "Chạy chéo lên trên và ra ngoài từ xương trán đến da giữa cung mày",
+                "Kéo hai đầu mày sát lại và hơi xuống, tạo nếp nhăn dọc gian mày (nếp 11)"
+              ],
+              [
+                "Cơ tháp mũi (Procerus)",
+                "Chạy dọc từ xương mũi lên da vùng gian mày",
+                "Kéo đầu trong mày xuống dưới, tạo nếp nhăn ngang ở gốc mũi"
+              ],
+              [
+                "Cơ hạ mày (Depressor supercilii)",
+                "Dải cơ nhỏ gần đầu trong cung mày",
+                "Phối hợp kéo đầu trong mày xuống dưới"
+              ]
+            ]
           },
           {
             "type": "image",
-            "file": "img_034.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.38",
-            "caption": "Hình minh họa trang 38 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_035.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.39",
-            "caption": "Hình minh họa trang 39 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_036.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.40",
-            "caption": "Hình minh họa trang 40 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_037.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.41",
-            "caption": "Hình minh họa trang 41 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_038.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.42",
-            "caption": "Hình minh họa trang 42 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_039.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.43",
-            "caption": "Hình minh họa trang 43 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_040.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.44",
-            "caption": "Hình minh họa trang 44 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_041.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.45",
-            "caption": "Hình minh họa trang 45 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_042.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.46",
-            "caption": "Hình minh họa trang 46 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_043.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.47",
-            "caption": "Hình minh họa trang 47 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_044.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.48",
-            "caption": "Hình minh họa trang 48 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_045.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.49",
-            "caption": "Hình minh họa trang 49 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_046.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.50",
-            "caption": "Hình minh họa trang 50 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_047.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.51",
-            "caption": "Hình minh họa trang 51 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_048.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.52",
-            "caption": "Hình minh họa trang 52 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_049.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.53",
-            "caption": "Hình minh họa trang 53 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_050.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.54",
-            "caption": "Hình minh họa trang 54 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_051.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.55",
-            "caption": "Hình minh họa trang 55 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_052.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.56",
-            "caption": "Hình minh họa trang 56 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "2",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_015.jpg",
+            "caption": "Phức hợp cơ vùng gian mày tạo Action Unit 4 (Brow Lowerer) (tr.54)."
           }
         ]
       }
@@ -549,273 +293,118 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "3",
+    "order": 3,
     "label": "Chương 3",
+    "shortLabel": "Ch.3",
     "title": "Cơ Vùng Ổ mắt & Cơ Vận nhãn (Orbital Region & Extraocular Muscles)",
+    "meta": "Ch.3 · tr.56–73 · Cơ vòng mắt (AU6, AU7, AU43), cơ nâng mi trên (AU5) và 6 cơ vận nhãn",
     "sections": [
       {
-        "id": "u3_s1",
+        "id": "c3_s1",
         "code": "3.1",
-        "title": "Cơ Vùng Ổ mắt & Cơ Vận nhãn (Orbital Region & Extraocular Muscles)",
+        "title": "Cơ Nâng Mi trên (AU5) & Cơ Vòng Mắt (Orbicularis Oculi)",
         "blocks": [
           {
-            "type": "image",
-            "file": "img_053.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.57",
-            "caption": "Hình minh họa trang 57 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "type": "subheading",
+            "text": "Cân bằng giữa mở mắt rộng và khép mắt bảo vệ nhãn cầu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cơ nâng mi trên (Levator palpebrae superioris) phối hợp với cơ sụn trên (Superior tarsal / cơ Müller) đảm nhiệm động tác mở mi trên (AU5 — Upper Lid Raiser), xuất hiện rõ trong biểu cảm ngạc nhiên và sợ hãi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ngược lại, cơ vòng mắt (Orbicularis oculi — O.O.) là cơ vòng khép mắt, chia làm 3 phần rõ rệt: phần ổ mắt (orbital part — tạo AU6 nâng má, nheo mắt cười Duchenne và vết chân chim), phần mi mắt (palpebral part — tạo AU7 siết mi và AU43 nhắm mắt nhẹ nhàng), và phần lệ (lacrimal part — hỗ trợ bơm nước mắt)."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Action Unit",
+              "Cơ chủ vận",
+              "Biểu hiện giải phẫu bề mặt"
+            ],
+            "rows": [
+              [
+                "AU5 (Upper Lid Raiser)",
+                "Cơ nâng mi trên & cơ sụn trên",
+                "Mở rộng khe mi trên, lộ củng mạc phía trên tròng đen"
+              ],
+              [
+                "AU6 (Cheek Raiser)",
+                "Cơ vòng mắt phần ổ mắt",
+                "Nâng gò má, tạo nếp nhăn đuôi mắt (vết chân chim)"
+              ],
+              [
+                "AU7 (Lid Tightener)",
+                "Cơ vòng mắt phần mi mắt",
+                "Thu hẹp khe mi, làm căng bờ mi dưới"
+              ],
+              [
+                "AU43 (Eyes Closed)",
+                "Thư giãn cơ nâng mi trên + co nhẹ phần mi",
+                "Hai mi khép kín tự nhiên"
+              ]
+            ]
           },
           {
             "type": "image",
-            "file": "img_054.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.58",
-            "caption": "Hình minh họa trang 58 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_016.jpg",
+            "caption": "Action Unit 5: Cơ nâng mi trên và cơ sụn trên (tr.56)."
           },
           {
             "type": "image",
-            "file": "img_055.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.59",
-            "caption": "Hình minh họa trang 59 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_017.jpg",
+            "caption": "Cấu trúc ba phần của cơ vòng mắt (Orbicularis oculi) (tr.58)."
           },
           {
             "type": "image",
-            "file": "img_056.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.60",
-            "caption": "Hình minh họa trang 60 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_018.jpg",
+            "caption": "Action Unit 7: Siết bờ mi do phần mi cơ vòng mắt (tr.60)."
+          }
+        ]
+      },
+      {
+        "id": "c3_s2",
+        "code": "3.2",
+        "title": "Các Cơ Vận nhãn Ngoài & Mã Chuyển động Ánh mắt (AU61–64)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Sáu cơ vận nhãn kiểm soát hướng nhìn phối hợp hai mắt"
+          },
+          {
+            "type": "paragraph",
+            "text": "Mỗi nhãn cầu có 6 cơ vận nhãn ngoài: 4 cơ thẳng (trên, dưới, trong, ngoài) và 2 cơ chéo (trên, dưới). Hướng nhìn không chỉ truyền tải thông tin thị giác mà còn góp phần quan trọng vào sắc thái biểu cảm không lời."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Nhìn lên (AU63): Cơ thẳng trên và cơ chéo dưới phối hợp kéo trục nhãn cầu hướng lên."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Nhìn xuống (AU64): Cơ thẳng dưới và cơ chéo trên kéo nhãn cầu xuống dưới, kèm hạ nhẹ mi trên."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Liếc ngang (AU61/62): Cơ thẳng ngoài một mắt phối hợp đồng vận với cơ thẳng trong mắt đối diện."
           },
           {
             "type": "image",
-            "file": "img_057.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.61",
-            "caption": "Hình minh họa trang 61 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_019.jpg",
+            "caption": "Tổng quan các cơ vận nhãn ngoài trong hốc mắt (tr.62)."
           },
           {
             "type": "image",
-            "file": "img_058.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.62",
-            "caption": "Hình minh họa trang 62 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_020.jpg",
+            "caption": "Action Unit 63 (Eyes Up): Cơ thẳng trên và cơ chéo dưới (tr.66)."
           },
           {
             "type": "image",
-            "file": "img_059.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.63",
-            "caption": "Hình minh họa trang 63 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_060.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.64",
-            "caption": "Hình minh họa trang 64 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_061.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.65",
-            "caption": "Hình minh họa trang 65 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_062.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.66",
-            "caption": "Hình minh họa trang 66 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_063.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.67",
-            "caption": "Hình minh họa trang 67 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_064.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.68",
-            "caption": "Hình minh họa trang 68 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_065.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.69",
-            "caption": "Hình minh họa trang 69 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_066.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.70",
-            "caption": "Hình minh họa trang 70 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_067.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.71",
-            "caption": "Hình minh họa trang 71 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_068.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.72",
-            "caption": "Hình minh họa trang 72 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_069.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.73",
-            "caption": "Hình minh họa trang 73 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_070.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.74",
-            "caption": "Hình minh họa trang 74 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_071.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.75",
-            "caption": "Hình minh họa trang 75 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_072.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.76",
-            "caption": "Hình minh họa trang 76 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_073.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.77",
-            "caption": "Hình minh họa trang 77 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_074.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.78",
-            "caption": "Hình minh họa trang 78 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_075.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.79",
-            "caption": "Hình minh họa trang 79 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_076.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.80",
-            "caption": "Hình minh họa trang 80 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_077.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.81",
-            "caption": "Hình minh họa trang 81 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_078.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.82",
-            "caption": "Hình minh họa trang 82 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "3",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_021.jpg",
+            "caption": "Action Unit 43 (Eyes Closed) và phối hợp cơ vùng ổ mắt (tr.71)."
           }
         ]
       }
@@ -823,283 +412,84 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "4",
+    "order": 4,
     "label": "Chương 4",
+    "shortLabel": "Ch.4",
     "title": "Cơ Vùng Mũi & Trung mặt (Nasal & Midfacial Region)",
+    "meta": "Ch.4 · tr.74–81 · Cơ nâng môi trên cánh mũi (LLSAN), cơ mũi, cơ giãn và cơ ép lỗ mũi",
     "sections": [
       {
-        "id": "u4_s1",
+        "id": "c4_s1",
         "code": "4.1",
-        "title": "Cơ Vùng Mũi & Trung mặt (Nasal & Midfacial Region)",
+        "title": "Nhóm Cơ Mũi & Cơ Nâng Môi Trên Cánh Mũi (LLSAN)",
         "blocks": [
           {
-            "type": "image",
-            "file": "img_079.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.83",
-            "caption": "Hình minh họa trang 83 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "type": "subheading",
+            "text": "Nhóm cơ tạo nếp nhăn sống mũi (bunny lines) và điều hòa cánh mũi"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vùng mũi và trung mặt quy tụ các cơ mỏng bám sát sụn mũi và da sống mũi. Cơ nâng môi trên cánh mũi (Levator labii superioris alaeque nasi — LLSAN) đóng vai trò cầu nối quan trọng: vừa kéo cánh mũi lên trên, vừa nâng phần trong môi trên tạo nếp nhăn mũi đặc trưng (AU9 — Nose Wrinkler) trong biểu cảm ghê tởm và giận dữ."
           },
           {
             "type": "image",
-            "file": "img_080.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.84",
-            "caption": "Hình minh họa trang 84 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_022.jpg",
+            "caption": "Tổng quan các cơ vùng mũi và trung mặt (tr.74)."
           },
           {
             "type": "image",
-            "file": "img_081.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.85",
-            "caption": "Hình minh họa trang 85 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_023.jpg",
+            "caption": "Vị trí nguyên ủy trên nền xương của các cơ vùng mũi (tr.75)."
           },
           {
             "type": "image",
-            "file": "img_082.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.86",
-            "caption": "Hình minh họa trang 86 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_024.jpg",
+            "caption": "Giải phẫu chi tiết cơ LLSAN (Levator labii superioris alaeque nasi) (tr.76)."
+          }
+        ]
+      },
+      {
+        "id": "c4_s2",
+        "code": "4.2",
+        "title": "Cơ Giãn Lỗ mũi (AU38) & Cơ Ép Lỗ mũi (AU39)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Cặp cơ đối kháng quyết định độ mở cánh mũi khi hít sâu hoặc xúc động mạnh"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nhóm cơ vùng trung mặt (gồm cơ gò má lớn, cơ gò má nhỏ và cơ nâng môi trên) tạo nên cầu nối động học giữa khối xương gò má–hàm trên với rãnh mũi–má (nasolabial fold). Khi các cơ này co, chúng kéo góc miệng và môi trên lên trên–ra ngoài, làm nổi rõ gò má đồng thời đào sâu rãnh mũi–má — cơ chế giải phẫu cốt lõi phân biệt nụ cười xã giao với nụ cười chân thật."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Nhóm chức năng",
+              "Các cơ cấu thành",
+              "Tác động biểu cảm"
+            ],
+            "rows": [
+              [
+                "Giãn lỗ mũi (AU38 — Nostril Dilator)",
+                "Cơ giãn lỗ mũi trước (Dilator naris anterior), cơ mũi phần cánh (Nasalis alar), cơ hạ vách mũi (Depressor septi nasi)",
+                "Phập phồng cánh mũi trong tức giận, căng thẳng hoặc gắng sức hô hấp"
+              ],
+              [
+                "Ép lỗ mũi (AU39 — Nostril Compressor)",
+                "Cơ mũi phần ngang (Nasalis transverse), cơ ép mũi nhỏ (Compressor narium minor)",
+                "Thu hẹp cửa mũi, tạo nếp chéo mảnh hai bên sống mũi"
+              ]
+            ]
           },
           {
             "type": "image",
-            "file": "img_083.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.87",
-            "caption": "Hình minh họa trang 87 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_025.jpg",
+            "caption": "Action Unit 38: Nhóm cơ giãn lỗ mũi (tr.78)."
           },
           {
             "type": "image",
-            "file": "img_084.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.88",
-            "caption": "Hình minh họa trang 88 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_085.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.89",
-            "caption": "Hình minh họa trang 89 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_086.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.90",
-            "caption": "Hình minh họa trang 90 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_087.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.91",
-            "caption": "Hình minh họa trang 91 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_088.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.92",
-            "caption": "Hình minh họa trang 92 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_089.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.93",
-            "caption": "Hình minh họa trang 93 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_090.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.94",
-            "caption": "Hình minh họa trang 94 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_091.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.95",
-            "caption": "Hình minh họa trang 95 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_092.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.96",
-            "caption": "Hình minh họa trang 96 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_093.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.97",
-            "caption": "Hình minh họa trang 97 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_094.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.98",
-            "caption": "Hình minh họa trang 98 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_095.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.99",
-            "caption": "Hình minh họa trang 99 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_096.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.100",
-            "caption": "Hình minh họa trang 100 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_097.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.101",
-            "caption": "Hình minh họa trang 101 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_098.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.102",
-            "caption": "Hình minh họa trang 102 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_099.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.103",
-            "caption": "Hình minh họa trang 103 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_100.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.104",
-            "caption": "Hình minh họa trang 104 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_101.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.105",
-            "caption": "Hình minh họa trang 105 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_102.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.106",
-            "caption": "Hình minh họa trang 106 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_103.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.107",
-            "caption": "Hình minh họa trang 107 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_104.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.108",
-            "caption": "Hình minh họa trang 108 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_105.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.109",
-            "caption": "Hình minh họa trang 109 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "4",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_026.jpg",
+            "caption": "Action Unit 39: Nhóm cơ ép lỗ mũi (tr.80)."
           }
         ]
       }
@@ -1107,273 +497,145 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "5",
+    "order": 5,
     "label": "Chương 5",
+    "shortLabel": "Ch.5",
     "title": "Cơ Vùng Miệng & Quanh miệng (Oral Region)",
+    "meta": "Ch.5 · tr.82–113 · Cơ vòng miệng, cơ mút, cơ cằm, cơ gò má, cơ nâng/hạ khóe miệng và môi",
     "sections": [
       {
-        "id": "u5_s1",
+        "id": "c5_s1",
         "code": "5.1",
-        "title": "Cơ Vùng Miệng & Quanh miệng (Oral Region)",
+        "title": "Cơ Vòng Miệng (Orbicularis Oris) & Cơ Mút (Buccinator)",
         "blocks": [
           {
-            "type": "image",
-            "file": "img_106.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.110",
-            "caption": "Hình minh họa trang 110 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "type": "subheading",
+            "text": "Trung tâm cơ học của biểu cảm nửa mặt dưới"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cơ vòng miệng (Orbicularis oris) bao quanh khe miệng như một dải cơ vòng đa tầng, tiếp nhận sợi đan xen từ hầu hết các cơ bám da quanh miệng tại nút cơ khóe miệng (modiolus). Tùy theo mức độ co bó sâu hay nông, nó tạo nên chu môi (AU18), bĩu môi hình phễu (AU22) hoặc mím chặt môi (AU23)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cơ mút (Buccinator) tạo thành thành bên khoang miệng, ép má sát vào răng khi nhai hoặc thổi hơi (AU33 — Cheek blow) và kéo góc miệng ra sau tạo má lúm đồng tiền (AU14 — Dimpler)."
           },
           {
             "type": "image",
-            "file": "img_107.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.111",
-            "caption": "Hình minh họa trang 111 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_027.jpg",
+            "caption": "Tổng quan nhóm cơ vùng miệng hội tụ quanh nút cơ modiolus (tr.82)."
           },
           {
             "type": "image",
-            "file": "img_108.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.112",
-            "caption": "Hình minh họa trang 112 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_028.jpg",
+            "caption": "Cấu trúc cơ vòng miệng (Orbicularis oris) và các vector lực (tr.86)."
           },
           {
             "type": "image",
-            "file": "img_109.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.113",
-            "caption": "Hình minh họa trang 113 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_029.jpg",
+            "caption": "Action Unit 23 (Lip Tightener): Mím chặt viền môi (tr.88)."
           },
           {
             "type": "image",
-            "file": "img_110.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.114",
-            "caption": "Hình minh họa trang 114 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_030.jpg",
+            "caption": "Phối hợp AU22 (Lip Funneler), AU25 (Lips Part) và AU9 (tr.90)."
           },
           {
             "type": "image",
-            "file": "img_111.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.115",
-            "caption": "Hình minh họa trang 115 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_031.jpg",
+            "caption": "Action Unit 14 (Dimpler): Cơ mút (Buccinator) kéo ngang khóe miệng (tr.94)."
+          }
+        ]
+      },
+      {
+        "id": "c5_s2",
+        "code": "5.2",
+        "title": "Cơ Cằm (Mentalis) & Cơ Hạ Góc Miệng (DAO)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Nhóm cơ tạo nét buồn bã, hờn dỗi và nếp sần vỏ cam vùng cằm"
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Cơ cằm (Mentalis — AU17): Bám từ xương hàm dưới tỏa lên da cằm. Khi co đẩy da cằm và môi dưới nhô lên trên, đồng thời tạo các vết lõm nhỏ giống vỏ cam trên mặt cằm."
+          },
+          {
+            "type": "bullet",
+            "level": 1,
+            "text": "Cơ hạ góc miệng (Depressor anguli oris — DAO, AU15): Kéo khóe miệng xuống dưới và hơi ra ngoài, tạo nét buồn bã và làm sâu đường khóe miệng–cằm (marionette line)."
           },
           {
             "type": "image",
-            "file": "img_112.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.116",
-            "caption": "Hình minh họa trang 116 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_032.jpg",
+            "caption": "Action Unit 17 (Chin Raiser): Cơ cằm (Mentalis) đẩy nhô da cằm (tr.99)."
           },
           {
             "type": "image",
-            "file": "img_113.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.117",
-            "caption": "Hình minh họa trang 117 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_033.jpg",
+            "caption": "Action Unit 15 (Lip Corner Depressor) phối hợp AU17 (tr.101)."
+          }
+        ]
+      },
+      {
+        "id": "c5_s3",
+        "code": "5.3",
+        "title": "Nhóm Cơ Nâng Khóe Miệng & Môi Trên (Zygomaticus, LAO, LLS, Risorius)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Phân biệt chính xác từng hướng kéo của nụ cười và sự căng thẳng"
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Cơ vùng miệng",
+              "Mã FACS",
+              "Hướng kéo chính"
+            ],
+            "rows": [
+              [
+                "Cơ gò má lớn (Zygomaticus major)",
+                "AU12",
+                "Kéo khóe miệng lên trên và ra ngoài (cơ cười chính)"
+              ],
+              [
+                "Cơ gò má bé (Zygomaticus minor)",
+                "AU11",
+                "Làm sâu rãnh mũi–má, nâng nhẹ phần giữa môi trên"
+              ],
+              [
+                "Cơ nâng góc miệng (Levator anguli oris)",
+                "AU13",
+                "Kéo góc miệng thẳng lên và hơi ra ngoài (nụ cười sắc nhọn)"
+              ],
+              [
+                "Cơ nâng môi trên (Levator labii superioris)",
+                "AU10",
+                "Nâng môi trên, lộ răng cửa trên trong biểu cảm ghê tởm"
+              ],
+              [
+                "Cơ cười ngang (Risorius)",
+                "AU20",
+                "Kéo ngang hai khóe miệng ra sau trong nỗi sợ hãi"
+              ]
+            ]
           },
           {
             "type": "image",
-            "file": "img_114.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.118",
-            "caption": "Hình minh họa trang 118 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_034.jpg",
+            "caption": "Action Unit 12: Cơ gò má lớn (Zygomaticus major) (tr.103)."
           },
           {
             "type": "image",
-            "file": "img_115.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.119",
-            "caption": "Hình minh họa trang 119 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_035.jpg",
+            "caption": "Action Unit 11: Cơ gò má bé (Zygomaticus minor) làm sâu rãnh mũi–má (tr.105)."
           },
           {
             "type": "image",
-            "file": "img_116.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.120",
-            "caption": "Hình minh họa trang 120 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_117.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.121",
-            "caption": "Hình minh họa trang 121 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_118.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.122",
-            "caption": "Hình minh họa trang 122 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_119.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.123",
-            "caption": "Hình minh họa trang 123 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_120.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.124",
-            "caption": "Hình minh họa trang 124 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_121.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.125",
-            "caption": "Hình minh họa trang 125 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_122.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.126",
-            "caption": "Hình minh họa trang 126 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_123.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.127",
-            "caption": "Hình minh họa trang 127 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_124.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.128",
-            "caption": "Hình minh họa trang 128 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_125.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.129",
-            "caption": "Hình minh họa trang 129 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_126.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.130",
-            "caption": "Hình minh họa trang 130 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_127.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.131",
-            "caption": "Hình minh họa trang 131 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_128.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.132",
-            "caption": "Hình minh họa trang 132 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_129.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.133",
-            "caption": "Hình minh họa trang 133 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_130.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.134",
-            "caption": "Hình minh họa trang 134 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_131.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.135",
-            "caption": "Hình minh họa trang 135 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "5",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_036.jpg",
+            "caption": "Action Unit 13: Cơ nâng góc miệng (Levator anguli oris) (tr.109)."
           }
         ]
       }
@@ -1381,273 +643,94 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "6",
+    "order": 6,
     "label": "Chương 6",
+    "shortLabel": "Ch.6",
     "title": "Cơ Cổ & Cơ Nhai Chính (Neck Muscles & Primary Muscles of Mastication)",
+    "meta": "Ch.6 · tr.114–125 · Cơ bám da cổ (Platysma) và bộ bốn cơ nhai sâu",
     "sections": [
       {
-        "id": "u6_s1",
+        "id": "c6_s1",
         "code": "6.1",
-        "title": "Cơ Cổ & Cơ Nhai Chính (Neck Muscles & Primary Muscles of Mastication)",
+        "title": "Cơ Bám Da Cổ (Platysma)",
         "blocks": [
           {
-            "type": "image",
-            "file": "img_132.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.136",
-            "caption": "Hình minh họa trang 136 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "type": "subheading",
+            "text": "Tấm cơ nông nối liền đường viền hàm dưới với vùng ngực trên"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cơ bám da cổ (Platysma) là dải cơ mỏng, rộng nằm ngay dưới da cổ. Khi co mạnh (phối hợp với cơ cười ngang trong AU20+25), cơ kéo căng da cổ nổi các dải dọc (platysmal bands) và kéo góc miệng xuống dưới. Trong lão hóa mặt, sự tăng trương lực của platysma góp phần làm mờ góc cổ–cằm và kéo xệ mô mềm vùng hàm dưới."
           },
           {
             "type": "image",
-            "file": "img_133.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.137",
-            "caption": "Hình minh họa trang 137 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_037.jpg",
+            "caption": "Giải phẫu cơ bám da cổ (Platysma) nhìn từ mặt trước–bên (tr.114)."
+          }
+        ]
+      },
+      {
+        "id": "c6_s2",
+        "code": "6.2",
+        "title": "Bốn Cơ Nhai Chính: Thái dương, Cắn, Chân bướm Trong & Ngoài",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Nhóm cơ sinh lực lớn định hình chiều rộng nửa mặt dưới"
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong giải phẫu tạo hình và lâm sàng thẩm mỹ, hai cơ nhai chính (cơ cắn – masseter và cơ thái dương – temporalis) quyết định đường viền góc hàm và độ đầy hố thái dương. Dù thuộc nhóm cơ nhai do dây thần kinh sinh ba (CN V3) chi phối chứ không phải cơ bám da mặt (CN VII), sự phì đại cơ cắn hoặc siết chặt hàm góp phần mạnh mẽ vào biểu cảm giận dữ, căng thẳng và hình thái tầng mặt dưới."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Cơ nhai",
+              "Chức năng vận động hàm dưới",
+              "Ý nghĩa hình thái & lâm sàng"
+            ],
+            "rows": [
+              [
+                "Cơ thái dương (Temporalis)",
+                "Nâng hàm và kéo hàm dưới ra sau",
+                "Lấp đầy hố thái dương; teo khi lão hóa gây lõm thái dương"
+              ],
+              [
+                "Cơ cắn (Masseter — AU31)",
+                "Nâng hàm cực mạnh khi nghiến răng",
+                "Phì đại tạo gương mặt vuông góc cạnh; đích tiêm Botox thon gọn hàm"
+              ],
+              [
+                "Cơ chân bướm trong (Medial pterygoid)",
+                "Phối hợp nâng hàm cùng cơ cắn",
+                "Tạo vòng treo cơ nâng góc hàm phía mặt trong"
+              ],
+              [
+                "Cơ chân bướm ngoài (Lateral pterygoid)",
+                "Hạ hàm (mở miệng — AU26) và đưa hàm ra trước",
+                "Tham gia mở rộng miệng trong biểu cảm ngạc nhiên, sợ hãi, giận dữ"
+              ]
+            ]
           },
           {
             "type": "image",
-            "file": "img_134.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.138",
-            "caption": "Hình minh họa trang 138 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_038.jpg",
+            "caption": "Tổng quan bốn cơ nhai chính (tr.116)."
           },
           {
             "type": "image",
-            "file": "img_135.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.139",
-            "caption": "Hình minh họa trang 139 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_039.jpg",
+            "caption": "Cơ thái dương (Temporalis) hình quạt lấp đầy hố thái dương (tr.118)."
           },
           {
             "type": "image",
-            "file": "img_136.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.140",
-            "caption": "Hình minh họa trang 140 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_040.jpg",
+            "caption": "Cơ cắn (Masseter) với bó nông và bó sâu tạo AU31 (tr.120)."
           },
           {
             "type": "image",
-            "file": "img_137.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.141",
-            "caption": "Hình minh họa trang 141 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_138.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.142",
-            "caption": "Hình minh họa trang 142 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_139.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.143",
-            "caption": "Hình minh họa trang 143 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_140.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.144",
-            "caption": "Hình minh họa trang 144 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_141.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.145",
-            "caption": "Hình minh họa trang 145 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_142.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.146",
-            "caption": "Hình minh họa trang 146 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_143.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.147",
-            "caption": "Hình minh họa trang 147 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_144.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.148",
-            "caption": "Hình minh họa trang 148 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_145.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.149",
-            "caption": "Hình minh họa trang 149 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_146.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.150",
-            "caption": "Hình minh họa trang 150 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_147.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.151",
-            "caption": "Hình minh họa trang 151 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_148.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.152",
-            "caption": "Hình minh họa trang 152 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_149.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.153",
-            "caption": "Hình minh họa trang 153 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_150.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.154",
-            "caption": "Hình minh họa trang 154 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_151.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.155",
-            "caption": "Hình minh họa trang 155 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_152.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.156",
-            "caption": "Hình minh họa trang 156 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_153.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.157",
-            "caption": "Hình minh họa trang 157 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_154.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.158",
-            "caption": "Hình minh họa trang 158 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_155.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.159",
-            "caption": "Hình minh họa trang 159 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_156.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.160",
-            "caption": "Hình minh họa trang 160 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_157.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.161",
-            "caption": "Hình minh họa trang 161 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "6",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_041.jpg",
+            "caption": "Cơ chân bướm trong (Medial pterygoid) mặt trong ngành lên hàm dưới (tr.122)."
           }
         ]
       }
@@ -1655,273 +738,64 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "7",
+    "order": 7,
     "label": "Chương 7",
+    "shortLabel": "Ch.7",
     "title": "Dây chằng & Các Khoang Mỡ Vùng Mặt (Ligaments and Fats)",
+    "meta": "Ch.7 · tr.126–133 · Kiến trúc nhiều tầng mô mềm, khoang mỡ nông–sâu và dây chằng giữ mặt",
     "sections": [
       {
-        "id": "u7_s1",
+        "id": "c7_s1",
         "code": "7.1",
-        "title": "Dây chằng & Các Khoang Mỡ Vùng Mặt (Ligaments and Fats)",
+        "title": "Cấu trúc Nhiều Tầng Mô mềm & Khoang Mỡ Nông",
         "blocks": [
           {
-            "type": "image",
-            "file": "img_158.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.162",
-            "caption": "Hình minh họa trang 162 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "type": "subheading",
+            "text": "Các lớp mô mềm từ bề mặt vào đến nền xương sọ"
+          },
+          {
+            "type": "paragraph",
+            "text": "Mô mềm vùng mặt được tổ chức thành các lớp đồng tâm rõ rệt: (1) Da, (2) Mỡ dưới da nông, (3) Cân nông / hệ thống cơ cân nông mặt (SMAS), (4) Cơ bám da mặt, (5) Cân sâu và khoang mỡ sâu, (6) Cơ nhai sâu và màng xương, (7) Xương nền. Sự phân chia các khoang mỡ bởi các vách xơ tạo nên đường nét trẻ trung và giải thích kiểu xệ mô theo từng ngăn khi có tuổi."
           },
           {
             "type": "image",
-            "file": "img_159.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.163",
-            "caption": "Hình minh họa trang 163 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_042.jpg",
+            "caption": "Các lớp mô mềm vùng mặt đánh số từ da đến xương (tr.128)."
           },
           {
             "type": "image",
-            "file": "img_160.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.164",
-            "caption": "Hình minh họa trang 164 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_043.jpg",
+            "caption": "Các khoang mỡ dưới da nông chính vùng mặt (tr.129)."
+          }
+        ]
+      },
+      {
+        "id": "c7_s2",
+        "code": "7.2",
+        "title": "Khoang Mỡ Sâu & Dây chằng Giữ Mặt (Retaining Ligaments)",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Trục neo giữ chống lại trọng lực và lão hóa chảy xệ"
+          },
+          {
+            "type": "paragraph",
+            "text": "Các khoang mỡ sâu (như khoang mỡ SOOF dưới cơ vòng mắt và khoang mỡ má sâu) nằm dưới cơ bám da mặt và đóng vai trò đệm nâng thể tích trung mặt. Trong khi đó, các dây chằng giữ mặt (dây chằng gò má, dây chằng hàm dưới, dây chằng ổ mắt) là các cấu trúc mô liên kết bám cố định từ xương xuyên qua SMAS lên da, phân tách các khoang trượt và hình thành rãnh nếp tự nhiên (rãnh lệ, rãnh mũi–má, rãnh khóe miệng) khi mô mỡ teo dần."
+          },
+          {
+            "type": "callout",
+            "style": "info",
+            "text": "Nguyên tắc thẩm mỹ hiện đại: Khôi phục thể tích ở các khoang mỡ sâu (trên màng xương) mang lại hiệu quả nâng đỡ tự nhiên và tránh vẻ nặng nề bề mặt so với chỉ tiêm nông dưới da."
           },
           {
             "type": "image",
-            "file": "img_161.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.165",
-            "caption": "Hình minh họa trang 165 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_044.jpg",
+            "caption": "Các khoang mỡ sâu nằm dưới cơ bám da mặt (tr.130)."
           },
           {
             "type": "image",
-            "file": "img_162.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.166",
-            "caption": "Hình minh họa trang 166 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_163.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.167",
-            "caption": "Hình minh họa trang 167 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_164.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.168",
-            "caption": "Hình minh họa trang 168 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_165.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.169",
-            "caption": "Hình minh họa trang 169 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_166.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.170",
-            "caption": "Hình minh họa trang 170 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_167.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.171",
-            "caption": "Hình minh họa trang 171 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_168.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.172",
-            "caption": "Hình minh họa trang 172 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_169.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.173",
-            "caption": "Hình minh họa trang 173 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_170.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.174",
-            "caption": "Hình minh họa trang 174 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_171.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.175",
-            "caption": "Hình minh họa trang 175 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_172.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.176",
-            "caption": "Hình minh họa trang 176 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_173.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.177",
-            "caption": "Hình minh họa trang 177 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_174.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.178",
-            "caption": "Hình minh họa trang 178 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_175.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.179",
-            "caption": "Hình minh họa trang 179 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_176.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.180",
-            "caption": "Hình minh họa trang 180 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_177.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.181",
-            "caption": "Hình minh họa trang 181 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_178.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.182",
-            "caption": "Hình minh họa trang 182 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_179.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.183",
-            "caption": "Hình minh họa trang 183 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_180.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.184",
-            "caption": "Hình minh họa trang 184 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_181.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.185",
-            "caption": "Hình minh họa trang 185 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_182.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.186",
-            "caption": "Hình minh họa trang 186 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_183.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.187",
-            "caption": "Hình minh họa trang 187 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "7",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_045.jpg",
+            "caption": "Hệ thống mô liên kết và dây chằng giữ mặt (tr.132)."
           }
         ]
       }
@@ -1929,283 +803,144 @@ window.BOOK_CHAPTERS = [
   },
   {
     "id": "8",
+    "order": 8,
     "label": "Chương 8",
+    "shortLabel": "Ch.8",
     "title": "Giải phẫu Biểu cảm Khuôn mặt & Hệ thống FACS",
+    "meta": "Ch.8 · tr.134–219 · Tám biểu cảm cốt lõi và mã hóa đơn vị vận động cơ mặt (Action Units)",
     "sections": [
       {
-        "id": "u8_s1",
+        "id": "c8_s1",
         "code": "8.1",
-        "title": "Giải phẫu Biểu cảm Khuôn mặt & Hệ thống FACS",
+        "title": "Các Biểu cảm Cốt lõi: Cười, Thịnh nộ, Ngạc nhiên & Sợ hãi",
         "blocks": [
           {
-            "type": "image",
-            "file": "img_184.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.188",
-            "caption": "Hình minh họa trang 188 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "type": "subheading",
+            "text": "Mỗi cảm xúc là một tổ hợp chính xác các đơn vị vận động (Action Units)"
+          },
+          {
+            "type": "paragraph",
+            "text": "Hệ thống mã hóa hành động khuôn mặt FACS (Facial Action Coding System) do Paul Ekman và Wallace Friesen phát triển phân rã mọi biểu cảm phức tạp thành các Đơn vị Hành động (Action Units – AU) độc lập dựa trên từng cơ bám da mặt cụ thể. Thay vì mô tả cảm xúc mơ hồ, FACS cho phép nhà giải phẫu, bác sĩ thẩm mỹ và họa sĩ xác định chính xác tổ hợp cơ nào đang co (ví dụ: AU6 + AU12 tạo nụ cười Duchenne chân thật; AU1 + AU4 + AU15 tạo biểu cảm buồn bã)."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Biểu cảm",
+              "Tổ hợp FACS chuẩn",
+              "Cơ chủ vận then chốt"
+            ],
+            "rows": [
+              [
+                "Cười chân thành (Smile / Duchenne)",
+                "AU6 + AU12 + AU25",
+                "Cơ gò má lớn, cơ vòng mắt (phần ổ mắt), hé môi"
+              ],
+              [
+                "Thịnh nộ (Rage)",
+                "AU9 + AU6 + AU4 + AU25 + AU26",
+                "LLSAN, cơ cau mày, cơ tháp, cơ vòng mắt, hạ hàm"
+              ],
+              [
+                "Ngạc nhiên (Surprise)",
+                "AU1 + AU2 + AU5 + AU25 + AU26",
+                "Cơ trán, cơ nâng mi trên, hạ hàm (giãn cơ cắn/thái dương)"
+              ],
+              [
+                "Sợ hãi (Fear)",
+                "AU1 + AU5 + AU11 + AU20 + AU25 + AU26",
+                "Cơ trán + cau mày, nâng mi, cơ cười ngang, cơ bám da cổ"
+              ]
+            ]
           },
           {
             "type": "image",
-            "file": "img_185.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.189",
-            "caption": "Hình minh họa trang 189 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_046.jpg",
+            "caption": "Biểu cảm Cười (Smile): tổ hợp AU6 + AU12 + AU25 (tr.136)."
           },
           {
             "type": "image",
-            "file": "img_186.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.190",
-            "caption": "Hình minh họa trang 190 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_047.jpg",
+            "caption": "Biểu cảm Thịnh nộ (Rage): tổ hợp AU9 + AU6 + AU4 + AU25 + AU26 (tr.146)."
           },
           {
             "type": "image",
-            "file": "img_187.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.191",
-            "caption": "Hình minh họa trang 191 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_048.jpg",
+            "caption": "Biểu cảm Ngạc nhiên (Surprise): tổ hợp AU1 + AU2 + AU5 + AU25 + AU26 (tr.154)."
           },
           {
             "type": "image",
-            "file": "img_188.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.192",
-            "caption": "Hình minh họa trang 192 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_049.jpg",
+            "caption": "Biểu cảm Sợ hãi (Fear): tổ hợp AU1 + AU5 + AU11 + AU20 + AU25 + AU26 (tr.162)."
+          }
+        ]
+      },
+      {
+        "id": "c8_s2",
+        "code": "8.2",
+        "title": "Ghê tởm, Buồn bã, Khinh bỉ, Tức giận & Bảng Mã FACS",
+        "blocks": [
+          {
+            "type": "subheading",
+            "text": "Nhận diện các biểu cảm tinh vi và ý nghĩa bất đối xứng"
+          },
+          {
+            "type": "paragraph",
+            "text": "Khi đọc biểu cảm tổng thể, cần đánh giá đồng thời ba tầng khuôn mặt: tầng trên (trán – cung mày – gian mày), tầng giữa (mắt – sống mũi – gò má) và tầng dưới (môi – cằm – đường hàm). Các vi biểu cảm (micro-expressions) và biểu cảm hỗn hợp xuất hiện khi hai nhóm cơ đối lập co cùng lúc (chẳng hạn AU4 cau mày kết hợp AU12 kéo khóe miệng), tạo ra các sắc thái tinh tế mà người học giải phẫu cần nắm vững."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Biểu cảm",
+              "Tổ hợp FACS chuẩn",
+              "Dấu hiệu nhận diện nhanh"
+            ],
+            "rows": [
+              [
+                "Ghê tởm (Disgust)",
+                "AU4 + AU6 + AU9 + AU11 + AU15 + AU17",
+                "Nhăn gốc mũi, nâng môi trên/sâu rãnh mũi–má, nhô cằm"
+              ],
+              [
+                "Buồn bã (Sadness)",
+                "AU1 + AU4 + AU15",
+                "Đầu trong mày nâng nghiêng, hai khóe miệng chúc xuống"
+              ],
+              [
+                "Khinh bỉ (Contempt)",
+                "AU6 + AU12 + AU14 (thường một bên)",
+                "Nhếch một khóe miệng nhẹ tạo má lúm lệch bên"
+              ],
+              [
+                "Tức giận (Anger)",
+                "AU4 + AU5 + AU23 + AU38",
+                "Cau mày gắt, mắt mở trừng, mím chặt môi, phập phồng mũi"
+              ]
+            ]
           },
           {
             "type": "image",
-            "file": "img_189.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.193",
-            "caption": "Hình minh họa trang 193 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_050.jpg",
+            "caption": "Biểu cảm Ghê tởm (Disgust): AU4 + AU6 + AU9 + AU11 + AU15 + AU17 (tr.170)."
           },
           {
             "type": "image",
-            "file": "img_190.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.194",
-            "caption": "Hình minh họa trang 194 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_051.jpg",
+            "caption": "Biểu cảm Buồn bã (Sadness): AU1 + AU4 + AU15 (tr.178)."
           },
           {
             "type": "image",
-            "file": "img_191.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.195",
-            "caption": "Hình minh họa trang 195 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_052.jpg",
+            "caption": "Biểu cảm Khinh bỉ (Contempt): AU6 + AU12 + AU14 (tr.186)."
           },
           {
             "type": "image",
-            "file": "img_192.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.196",
-            "caption": "Hình minh họa trang 196 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_053.jpg",
+            "caption": "Biểu cảm Tức giận (Anger): AU4 + AU5 + AU23 + AU38 (tr.194)."
           },
           {
             "type": "image",
-            "file": "img_193.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.197",
-            "caption": "Hình minh họa trang 197 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_194.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.198",
-            "caption": "Hình minh họa trang 198 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_195.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.199",
-            "caption": "Hình minh họa trang 199 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_196.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.200",
-            "caption": "Hình minh họa trang 200 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_197.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.201",
-            "caption": "Hình minh họa trang 201 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_198.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.202",
-            "caption": "Hình minh họa trang 202 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_199.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.203",
-            "caption": "Hình minh họa trang 203 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_200.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.205",
-            "caption": "Hình minh họa trang 205 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_201.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.206",
-            "caption": "Hình minh họa trang 206 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_202.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.207",
-            "caption": "Hình minh họa trang 207 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_203.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.208",
-            "caption": "Hình minh họa trang 208 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_204.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.209",
-            "caption": "Hình minh họa trang 209 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_205.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.210",
-            "caption": "Hình minh họa trang 210 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_206.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.211",
-            "caption": "Hình minh họa trang 211 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_207.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.212",
-            "caption": "Hình minh họa trang 212 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_208.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.213",
-            "caption": "Hình minh họa trang 213 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_209.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.214",
-            "caption": "Hình minh họa trang 214 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
-          },
-          {
-            "type": "image",
-            "file": "img_210.jpg",
-            "width": 930,
-            "height": 1200,
-            "figureCode": "Hình tr.222",
-            "caption": "Hình minh họa trang 222 — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)",
-            "chapter": "8",
-            "source": "Tài liệu dịch tiếng Việt — Giải phẫu Biểu cảm Khuôn mặt: Anatomy of Facial Expression (Uldis Zarins)."
+            "file": "img_054.jpg",
+            "caption": "Hệ thống mã hóa vận động khuôn mặt (FACS) tổng quan (tr.204)."
           }
         ]
       }

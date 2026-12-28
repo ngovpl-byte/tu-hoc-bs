@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình 1.1",
     "pageRef": "tr.5",
     "clinicalStem": "Hình ảnh soi da (×10) một đám sẩn nhỏ 1–2 mm không triệu chứng trên thân dương vật.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "1",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_009.jpg",
     "originalFigureCode": "Hình 1.2",
     "pageRef": "tr.9",
     "clinicalStem": "Hình ảnh lâm sàng vùng quy đầu của một thanh niên 22 tuổi lo lắng vì xuất hiện các nốt nhỏ quanh rãnh quy đầu.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "1",
-    "imageFile": "img_003.jpg",
+    "imageFile": "img_014.jpg",
     "originalFigureCode": "Hình 1.3",
     "pageRef": "tr.12",
     "clinicalStem": "Hình ảnh thăm khám vùng tiền đình âm hộ ở một bệnh nhân nữ 25 tuổi không có triệu chứng cơ năng.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "2",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_019.jpg",
     "originalFigureCode": "Hình 2.1",
     "pageRef": "tr.18",
     "clinicalStem": "Hình ảnh phóng đại các sẩn sùi màu hồng vùng mu ở bệnh nhân đến khám vì tổn thương lan rộng dần.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "2",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_030.jpg",
     "originalFigureCode": "Hình 2.2",
     "pageRef": "tr.26",
     "clinicalStem": "Hình ảnh soi da (×10) hai sẩn tròn bóng nhỏ ở vùng da mu.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "3",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_037.jpg",
     "originalFigureCode": "Hình 3.1",
     "pageRef": "tr.33",
     "clinicalStem": "Hình ảnh soi da vùng bìu ở một bệnh nhân nam ngứa dữ dội về đêm.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "3",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_044.jpg",
     "originalFigureCode": "Hình 3.2",
     "pageRef": "tr.39",
     "clinicalStem": "Hình ảnh soi da (×10) sợi lông vùng mu của bệnh nhân than phiền ngứa vùng lông mu kéo dài.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "4",
-    "imageFile": "img_043.jpg",
+    "imageFile": "img_054.jpg",
     "originalFigureCode": "Hình 4.1",
     "pageRef": "tr.49",
     "clinicalStem": "Hình ảnh soi da vùng niêm mạc sinh dục ở bệnh nhân có mảng đỏ tím hơi ngứa rát.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "1",
-    "imageFile": "img_006.jpg",
+    "imageFile": "img_001.jpg",
     "originalFigureCode": "Hình 1.4",
     "pageRef": "tr.3",
     "clinicalStem": "Hình ảnh lâm sàng mặt bên thân dương vật cho thấy vô số sẩn nhỏ màu vàng nhạt tụ thành đám.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "2",
-    "imageFile": "img_007.jpg",
+    "imageFile": "img_026.jpg",
     "originalFigureCode": "Hình 2.3",
     "pageRef": "tr.25",
     "clinicalStem": "Hình ảnh lâm sàng các sẩn tròn màu da, bề mặt trơn bóng ở vùng sinh dục.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "3",
-    "imageFile": "img_026.jpg",
+    "imageFile": "img_034.jpg",
     "originalFigureCode": "Hình 3.3",
     "pageRef": "tr.32",
     "clinicalStem": "Hình ảnh lâm sàng các sẩn đỏ ngứa rải rác vùng sinh dục nam giới.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "3",
-    "imageFile": "img_027.jpg",
+    "imageFile": "img_045.jpg",
     "originalFigureCode": "Hình 3.4",
     "pageRef": "tr.42",
     "clinicalStem": "Hình ảnh lâm sàng vùng quy đầu và rãnh quy đầu có ban đỏ ẩm ướt kèm mảng trắng bở.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "4",
-    "imageFile": "img_044.jpg",
+    "imageFile": "img_051.jpg",
     "originalFigureCode": "Hình 4.2",
     "pageRef": "tr.48",
     "clinicalStem": "Hình ảnh lâm sàng vùng quy đầu xuất hiện các sẩn mảng màu tím đỏ giới hạn rõ.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "3",
-    "imageFile": "img_028.jpg",
+    "imageFile": "img_039.jpg",
     "originalFigureCode": "Hình 3.5",
     "pageRef": "tr.37",
     "clinicalStem": "Hình ảnh lâm sàng vùng lông mu với các điểm nâu nhỏ bám sát gốc lông.",

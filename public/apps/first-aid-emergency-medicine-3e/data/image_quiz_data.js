@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 1.1",
     "pageRef": "tr.34",
     "clinicalStem": "Một bệnh nhân nhập khoa cấp cứu vì ngộ độc khí carbon monoxide (CO) sau hỏa hoạn. Bác sĩ đánh giá đường cong phân ly oxy–hemoglobin (O2–Hb) để nhận định khả năng nhả oxy cho mô.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 2.1",
     "pageRef": "tr.92",
     "clinicalStem": "Một bệnh nhân nam 62 tuổi tiền sử tăng huyết áp không kiểm soát đột ngột đau ngực dữ dội kiểu xé lan ra sau lưng, huyết áp hai tay chênh lệch > 20 mmHg.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_037.jpg",
+    "imageFile": "img_004.jpg",
     "originalFigureCode": "Hình 2.16",
     "pageRef": "tr.112",
     "clinicalStem": "Một người đàn ông vô gia cư được đưa vào cấp cứu trong mùa đông với tình trạng lơ mơ, nhiệt độ lõi 29°C và mạch chậm 42 lần/phút. Băng ghi điện tâm đồ được thực hiện ngay tại giường.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "2",
-    "imageFile": "img_038.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình 2.20",
     "pageRef": "tr.142",
     "clinicalStem": "Một thanh niên 24 tuổi khỏe mạnh đến khám sức khỏe định kỳ, hoàn toàn không đau ngực hay khó thở. Điện tâm đồ 12 chuyển đạo thường quy được ghi nhận như hình.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_114.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình 3.4",
     "pageRef": "tr.165",
     "clinicalStem": "Một bệnh nhân nam 35 tuổi nhập cấp cứu sau tai nạn giao thông va đập mạnh vùng đầu mặt, than đau nhiều vùng cổ sau.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "2",
-    "imageFile": "img_039.jpg",
+    "imageFile": "img_007.jpg",
     "originalFigureCode": "Hình 2.25",
     "pageRef": "tr.178",
     "clinicalStem": "Một bệnh nhân nam 48 tuổi nhập cấp cứu vì khó thở tăng dần, tụt huyết áp 82/54 mmHg, tĩnh mạch cổ nổi và tiếng tim mờ (tam chứng Beck). Bác sĩ thực hiện siêu âm tim tại giường (POCUS) mặt cắt dưới mũi ức.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "3",
-    "imageFile": "img_115.jpg",
+    "imageFile": "img_008.jpg",
     "originalFigureCode": "Hình 3.20",
     "pageRef": "tr.204",
     "clinicalStem": "Một bệnh nhân nam 28 tuổi bị tai nạn xe máy trực diện, nhập cấp cứu trong tình trạng sốc mất máu, đau dữ dội vùng hạ vị và mất vững khung chậu khi khám nhẹ.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "3",
-    "imageFile": "img_116.jpg",
+    "imageFile": "img_009.jpg",
     "originalFigureCode": "Hình 4.2",
     "pageRef": "tr.215",
     "clinicalStem": "Một bệnh nhân ngã chống tay khi chơi thể thao, đau vùng vai trái. Bác sĩ chỉ định chụp X-quang khớp vai thẳng để đối chiếu các mốc giải phẫu bình thường trước khi tìm đường gãy hoặc trật khớp.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "3",
-    "imageFile": "img_117.jpg",
+    "imageFile": "img_010.jpg",
     "originalFigureCode": "Hình 4.5",
     "pageRef": "tr.219",
     "clinicalStem": "Một bệnh nhân té ngã chống bàn tay duỗi (FOOSH), đau nhiều vùng hố lào giải phẫu (anatomical snuffbox). Phim X-quang cổ tay thẳng giúp nhận diện giải phẫu 8 xương cổ tay.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "3",
-    "imageFile": "img_118.jpg",
+    "imageFile": "img_011.jpg",
     "originalFigureCode": "Hình 4.8",
     "pageRef": "tr.224",
     "clinicalStem": "Một bệnh nhân bị đánh trực tiếp vào mặt sau cẳng tay khi giơ tay đỡ đòn, nhập viện vì đau và biến dạng vùng cẳng tay–khuỷu tay. Phim X-quang khuỷu–cẳng tay nghiêng như hình.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "3",
-    "imageFile": "img_119.jpg",
+    "imageFile": "img_012.jpg",
     "originalFigureCode": "Hình 4.12",
     "pageRef": "tr.230",
     "clinicalStem": "Một vận động viên bóng bầu dục (rugby) khi nắm áo đối thủ bị kéo giật mạnh làm ngón nhẫn (ngón IV) bị duỗi cưỡng bức. Khi khám, ngón nhẫn duỗi thẳng hơn các ngón còn lại ở tư thế nghỉ và bệnh nhân không thể tự gấp khớp liên đốt xa (DIP).",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "3",
-    "imageFile": "img_120.jpg",
+    "imageFile": "img_013.jpg",
     "originalFigureCode": "Hình 4.15",
     "pageRef": "tr.235",
     "clinicalStem": "Hai bệnh nhân đến cấp cứu sau chấn thương lật cổ chân (inversion injury) với điểm đau chói ở bờ ngoài bàn chân vùng nền xương bàn ngón V. Phim X-quang hai bàn chân được đặt cạnh nhau để so sánh.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "4",
-    "imageFile": "img_126.jpg",
+    "imageFile": "img_014.jpg",
     "originalFigureCode": "Hình 5.12",
     "pageRef": "tr.324",
     "clinicalStem": "Một bé trai 7 tuổi được mẹ đưa đi khám vì xuất hiện mảng rụng tóc khu trú hình tròn trên da đầu, bề mặt có nhiều vảy da trắng xám và các chấm đen của sợi tóc gãy sát chân tóc.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "4",
-    "imageFile": "img_127.jpg",
+    "imageFile": "img_015.jpg",
     "originalFigureCode": "Hình 5.15",
     "pageRef": "tr.332",
     "clinicalStem": "Một trẻ 14 tháng tuổi sốt cao liên tục 39,5°C trong 3–4 ngày dù tổng trạng trẻ vẫn khá tỉnh táo. Ngay khi trẻ hết sốt đột ngột, xuất hiện phát ban dát sẩn màu hồng nhạt lan tỏa ở vùng cổ và thân mình như hình.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "4",
-    "imageFile": "img_128.jpg",
+    "imageFile": "img_016.jpg",
     "originalFigureCode": "Hình 5.17",
     "pageRef": "tr.338",
     "clinicalStem": "Một trẻ 8 tuổi sốt cao, đau họng cấp, lưỡi đỏ sưng gai (\"lưỡi dâu tây\") kèm phát ban đỏ rực toàn thân vùng ngực và nách, sờ vào thấy sần sùi như giấy nhám.",
@@ -302,7 +302,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_16",
     "chapter": "4",
-    "imageFile": "img_129.jpg",
+    "imageFile": "img_017.jpg",
     "originalFigureCode": "Hình 5.21",
     "pageRef": "tr.346",
     "clinicalStem": "Một trẻ 6 tuổi ngã chống tay khi đang chạy chơi, than đau nhẹ vùng cổ tay nhưng không biến dạng rõ. Phim X-quang cẳng tay–cổ tay nghiêng được chụp tại cấp cứu.",

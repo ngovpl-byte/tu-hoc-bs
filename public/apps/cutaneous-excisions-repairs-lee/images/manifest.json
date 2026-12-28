@@ -1,1280 +1,344 @@
 [
   {
-    "file": "img_001.jpg",
-    "width": 514,
-    "height": 516,
-    "chapter": "1",
-    "figureCode": "Hình tr.17",
-    "caption": "Hình 1.2 Mũi khâu gián đoạn đơn giản. Mũi khâu gián đoạn đơn giản là mũi khâu cơ bản được sử dụng trong phẫu thuật da liễu.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
     "file": "img_002.jpg",
-    "width": 513,
-    "height": 505,
+    "width": 514,
+    "height": 407,
     "chapter": "1",
     "figureCode": "Hình tr.19",
-    "caption": "Hình minh họa trang 19 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "caption": "A | B | C D",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_003.jpg",
     "width": 514,
-    "height": 407,
+    "height": 345,
     "chapter": "1",
-    "figureCode": "Hình tr.19",
-    "caption": "Hình 1.4 Khâu đệm dọc. Khâu đệm dọc giúp đóng kín khoảng trống chết và giảm căng thẳng đồng thời kiểm soát được sự lật ngược vết thương.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "figureCode": "Hình tr.22",
+    "caption": "C D | E F | B",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_004.jpg",
     "width": 514,
-    "height": 345,
-    "chapter": "2",
-    "figureCode": "Hình tr.22",
-    "caption": "Hình minh họa trang 22 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "height": 387,
+    "chapter": "1",
+    "figureCode": "Hình tr.24",
+    "caption": "B MỘT | D C",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_005.jpg",
     "width": 514,
-    "height": 338,
-    "chapter": "2",
-    "figureCode": "Hình tr.22",
-    "caption": "Hình minh họa trang 22 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "height": 407,
+    "chapter": "1",
+    "figureCode": "Hình tr.26",
+    "caption": "B MỘT | C D | Hình 1.9 Các mũi khâu dưới da chạy liên tục.",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_006.jpg",
     "width": 514,
-    "height": 345,
-    "chapter": "2",
-    "figureCode": "Hình tr.22",
-    "caption": "Hình minh họa trang 22 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "height": 387,
+    "chapter": "1",
+    "figureCode": "Hình tr.27",
+    "caption": "E F | G H",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_007.jpg",
-    "width": 514,
-    "height": 345,
+    "width": 960,
+    "height": 351,
     "chapter": "2",
-    "figureCode": "Hình tr.22",
-    "caption": "Hình minh họa trang 22 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "figureCode": "Hình tr.34",
+    "caption": "Hình minh họa trang 34 — Cắt bỏ Hình thoi (Fusiform Ellipse) & Xử lý Tai chó",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_008.jpg",
-    "width": 514,
-    "height": 345,
+    "width": 960,
+    "height": 1199,
     "chapter": "2",
-    "figureCode": "Hình tr.22",
-    "caption": "Hình 1.7 Khâu gián đoạn dưới da. Việc đặt đúng vị trí mũi khâu dưới da hoặc dưới biểu bì giúp lật ngược vết thương tối đa và giảm căng thẳng trên vết thương.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "figureCode": "Hình tr.38",
+    "caption": "Figure 2.8 Curved Ellipse. A curved ellipse is created by closing wounds of unequal lengths. | A. The incision to create the inner aspect of",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_009.jpg",
-    "width": 514,
-    "height": 360,
+    "width": 960,
+    "height": 1108,
     "chapter": "2",
-    "figureCode": "Hình tr.23",
-    "caption": "Hình minh họa trang 23 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_010.jpg",
-    "width": 514,
-    "height": 387,
-    "chapter": "2",
-    "figureCode": "Hình tr.24",
-    "caption": "Hình minh họa trang 24 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "figureCode": "Hình tr.41",
+    "caption": "Figure 2.11 Cyst Excision. The goal of cyst surgery is to remove the cyst intact through an incision that is smaller than the cyst. | A. A n",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_011.jpg",
-    "width": 514,
-    "height": 387,
-    "chapter": "2",
-    "figureCode": "Hình tr.24",
-    "caption": "Hình 1.8 Khâu da liên tục. Khi vết thương chịu lực căng tối thiểu, việc khâu da liên tục có thể tiết kiệm thời gian.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1045,
+    "chapter": "3",
+    "figureCode": "Hình tr.56",
+    "caption": "Hình minh họa trang 56 — Tổng quan về Vạt da Tại chỗ (Local Flaps)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_012.jpg",
-    "width": 514,
-    "height": 462,
-    "chapter": "2",
-    "figureCode": "Hình tr.25",
-    "caption": "Hình minh họa trang 25 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1128,
+    "chapter": "4",
+    "figureCode": "Hình tr.66",
+    "caption": "Hình minh họa trang 66 — Tổng quan về Ghép mô (Skin & Composite Grafts)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_013.jpg",
-    "width": 514,
-    "height": 387,
-    "chapter": "2",
-    "figureCode": "Hình tr.26",
-    "caption": "Hình 1.9 Các mũi khâu dưới da chạy liên tục.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1199,
+    "chapter": "4",
+    "figureCode": "Hình tr.69",
+    "caption": "Hình minh họa trang 69 — Tổng quan về Ghép mô (Skin & Composite Grafts)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_014.jpg",
-    "width": 514,
-    "height": 407,
-    "chapter": "2",
-    "figureCode": "Hình tr.26",
-    "caption": "Hình minh họa trang 26 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 482,
+    "chapter": "4",
+    "figureCode": "Hình tr.75",
+    "caption": "Hình minh họa trang 75 — Tổng quan về Ghép mô (Skin & Composite Grafts)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_015.jpg",
-    "width": 514,
-    "height": 387,
-    "chapter": "2",
-    "figureCode": "Hình tr.26",
-    "caption": "Hình minh họa trang 26 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 351,
+    "chapter": "4",
+    "figureCode": "Hình tr.79",
+    "caption": "Hình minh họa trang 79 — Tổng quan về Ghép mô (Skin & Composite Grafts)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_016.jpg",
-    "width": 514,
-    "height": 387,
-    "chapter": "2",
-    "figureCode": "Hình tr.27",
-    "caption": "Hình minh họa trang 27 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 744,
+    "chapter": "5",
+    "figureCode": "Hình tr.82",
+    "caption": "Figure 5.7 O-to-Z Rotation Flap. Rotation flaps are a mainstay of scalp reconstruction. The incisions need to be made much longer and a seco",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_017.jpg",
-    "width": 514,
-    "height": 387,
-    "chapter": "2",
-    "figureCode": "Hình tr.27",
-    "caption": "Hình 1.9 Các mũi khâu da liên tục (tiếp theo).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 702,
+    "chapter": "5",
+    "figureCode": "Hình tr.88",
+    "caption": "Figure 6.2 Vertical Linear Closure. Medium- to largesize defects close more easily in the vertical direction. | A. Defect on the forehead. B",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_018.jpg",
-    "width": 514,
-    "height": 387,
-    "chapter": "2",
-    "figureCode": "Hình tr.27",
-    "caption": "Hình minh họa trang 27 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 735,
+    "chapter": "5",
+    "figureCode": "Hình tr.91",
+    "caption": "Hình minh họa trang 91 — Tái tạo Vùng Da đầu (Scalp Reconstruction)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_019.jpg",
-    "width": 514,
-    "height": 387,
-    "chapter": "2",
-    "figureCode": "Hình tr.27",
-    "caption": "Hình minh họa trang 27 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1108,
+    "chapter": "5",
+    "figureCode": "Hình tr.95",
+    "caption": "Hình minh họa trang 95 — Tái tạo Vùng Da đầu (Scalp Reconstruction)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_020.jpg",
-    "width": 1038,
-    "height": 1200,
-    "chapter": "2",
-    "figureCode": "Hình tr.30",
-    "caption": "Hình 2.2 Hình elip hình thoi.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1113,
+    "chapter": "6",
+    "figureCode": "Hình tr.100",
+    "caption": "Hình minh họa trang 100 — Tái tạo Vùng Trán và Thái dương",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_021.jpg",
-    "width": 1053,
-    "height": 386,
-    "chapter": "3",
-    "figureCode": "Hình tr.34",
-    "caption": "Hình 2.5. Bóc tách mô. Bóc tách mô có thể được thực hiện bằng cách cắt bỏ cùn hoặc cắt sắc.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 729,
+    "chapter": "6",
+    "figureCode": "Hình tr.104",
+    "caption": "Figure 7.4 Advancement Flap – Medial Cheek. | A. A defect on the medial cheek abutting the nasofacial sulcus and nasal alar crease is ideal ",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_022.jpg",
-    "width": 1054,
-    "height": 977,
-    "chapter": "3",
-    "figureCode": "Hình tr.35",
-    "caption": "Hình 2.6. Cắt bỏ hình elip.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 668,
+    "chapter": "6",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình minh họa trang 108 — Tái tạo Vùng Trán và Thái dương",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_023.jpg",
-    "width": 937,
-    "height": 1200,
-    "chapter": "3",
-    "figureCode": "Hình tr.36",
-    "caption": "Hình minh họa trang 36 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 643,
+    "chapter": "6",
+    "figureCode": "Hình tr.111",
+    "caption": "Hình minh họa trang 111 — Tái tạo Vùng Trán và Thái dương",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_024.jpg",
-    "width": 1054,
-    "height": 1137,
-    "chapter": "3",
-    "figureCode": "Hình tr.37",
-    "caption": "Hình 2.7 Loại bỏ phần da thừa hình tai chó. Việc xử lý các tam giác mô thừa, còn được gọi là hình nón đứng và hình tai chó, rất quan trọng vì hình elip hình thoi không phải lúc nào cũng khớp hoàn hảo như thiết kế và phần da thừa vẫn còn. Có hai phương pháp.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 687,
+    "chapter": "7",
+    "figureCode": "Hình tr.117",
+    "caption": "Hình minh họa trang 117 — Tái tạo Vùng Má",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_025.jpg",
     "width": 960,
-    "height": 1200,
-    "chapter": "3",
-    "figureCode": "Hình tr.38",
-    "caption": "Hình minh họa trang 38 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "height": 795,
+    "chapter": "7",
+    "figureCode": "Hình tr.120",
+    "caption": "Hình minh họa trang 120 — Tái tạo Vùng Má",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_026.jpg",
-    "width": 1054,
-    "height": 1096,
-    "chapter": "3",
-    "figureCode": "Hình tr.39",
-    "caption": "Hình 2.9 Hình elip \"chữ S lười biếng\". Hình elip \"chữ S lười biếng\" tạo ra hai đường cong theo hướng ngược nhau. Nó giúp làm giảm bớt hiện tượng nhăn nhúm quá mức có thể xảy ra trên các chỗ lồi như các đầu mút.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 838,
+    "chapter": "7",
+    "figureCode": "Hình tr.126",
+    "caption": "Hình minh họa trang 126 — Tái tạo Vùng Má",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_027.jpg",
-    "width": 1057,
-    "height": 710,
-    "chapter": "3",
-    "figureCode": "Hình tr.40",
-    "caption": "Hình minh họa trang 40 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1182,
+    "chapter": "7",
+    "figureCode": "Hình tr.129",
+    "caption": "Hình minh họa trang 129 — Tái tạo Vùng Má",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_028.jpg",
-    "width": 1039,
-    "height": 1200,
-    "chapter": "3",
-    "figureCode": "Hình tr.41",
-    "caption": "Hình minh họa trang 41 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1127,
+    "chapter": "7",
+    "figureCode": "Hình tr.133",
+    "caption": "Figure 9.5 Chrondrocutaneous Advancement Flap – Missing Cartilage. | A. Defect with helical cartilage involvement. The helical flap includes",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_029.jpg",
-    "width": 1054,
-    "height": 1180,
-    "chapter": "3",
-    "figureCode": "Hình tr.42",
-    "caption": "Hình 2.12 Phẫu thuật cắt bỏ u mỡ. Mục tiêu của việc loại bỏ u mỡ tương tự như phẫu thuật u nang nhưng thông qua một vết mổ nhỏ hơn.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1159,
+    "chapter": "8",
+    "figureCode": "Hình tr.137",
+    "caption": "Hình minh họa trang 137 — Tái tạo Vùng Mí mắt (Eyelid Reconstruction)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_030.jpg",
-    "width": 1054,
-    "height": 801,
-    "chapter": "3",
-    "figureCode": "Hình tr.43",
-    "caption": "Hình minh họa trang 43 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 721,
+    "chapter": "8",
+    "figureCode": "Hình tr.142",
+    "caption": "Hình minh họa trang 142 — Tái tạo Vùng Mí mắt (Eyelid Reconstruction)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_031.jpg",
-    "width": 1054,
-    "height": 801,
-    "chapter": "3",
-    "figureCode": "Hình tr.44",
-    "caption": "Hình minh họa trang 44 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 953,
+    "chapter": "8",
+    "figureCode": "Hình tr.146",
+    "caption": "Figure 10.3 Burows Graft. Medium-size nasal tip defects can be repaired with a Burows graft, which provides the best skin graft match. | A. ",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_032.jpg",
-    "width": 1054,
-    "height": 279,
-    "chapter": "3",
-    "figureCode": "Hình tr.49",
-    "caption": "Hình 3.2. Kỹ thuật vạt da chuyển vị.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1169,
+    "chapter": "8",
+    "figureCode": "Hình tr.149",
+    "caption": "Hình minh họa trang 149 — Tái tạo Vùng Mí mắt (Eyelid Reconstruction)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_033.jpg",
-    "width": 1053,
-    "height": 418,
-    "chapter": "3",
-    "figureCode": "Hình tr.51",
-    "caption": "Hình minh họa trang 51 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1205,
+    "chapter": "9",
+    "figureCode": "Hình tr.153",
+    "caption": "Hình minh họa trang 153 — Phẫu thuật Tái tạo Tai (Ear Reconstruction)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_034.jpg",
-    "width": 1054,
-    "height": 801,
-    "chapter": "4",
-    "figureCode": "Hình tr.53",
-    "caption": "Hình 3.6 Cánh xoay.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1019,
+    "chapter": "9",
+    "figureCode": "Hình tr.156",
+    "caption": "Figure 10.8 Crescentic Advancement Flap. | A. Defect on the nasal sidewall near the alar crease. B. Immediate post-op. Incision follows the ",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_035.jpg",
-    "width": 1054,
-    "height": 1148,
-    "chapter": "4",
-    "figureCode": "Hình tr.56",
-    "caption": "Hình 3.9. Mảnh ghép hình thoi.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 830,
+    "chapter": "9",
+    "figureCode": "Hình tr.160",
+    "caption": "Hình minh họa trang 160 — Phẫu thuật Tái tạo Tai (Ear Reconstruction)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_036.jpg",
-    "width": 1053,
-    "height": 1184,
-    "chapter": "4",
-    "figureCode": "Hình tr.58",
-    "caption": "Hình 3.12. Vạt da cuống đảo.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 431,
+    "chapter": "9",
+    "figureCode": "Hình tr.164",
+    "caption": "Hình minh họa trang 164 — Phẫu thuật Tái tạo Tai (Ear Reconstruction)",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_037.jpg",
-    "width": 1054,
-    "height": 801,
-    "chapter": "4",
-    "figureCode": "Hình tr.60",
-    "caption": "Hình 3.14. Đường viền nội suy.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1094,
+    "chapter": "9",
+    "figureCode": "Hình tr.167",
+    "caption": "Figure 10.14 Paramedian Forehead Flap (continued). | I–K. Two months post-op.",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_038.jpg",
-    "width": 1054,
-    "height": 903,
-    "chapter": "4",
-    "figureCode": "Hình tr.62",
-    "caption": "Hình 3.15. Đường viền nội suy.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 905,
+    "chapter": "10",
+    "figureCode": "Hình tr.173",
+    "caption": "Figure 11.2 Linear Closure. | A. Defect involving both the upper cutaneous and vermilion lip. Note the preoperative markings of the vermilio",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_039.jpg",
-    "width": 1020,
-    "height": 1200,
-    "chapter": "5",
-    "figureCode": "Hình tr.66",
-    "caption": "Hình 4.1 Ghép da toàn lớp (FTSG). A. Mẫu hình khuyết tật cánh mũi được tạo ra một cách chính xác. Mẫu hình nên có kích thước lớn hơn khuyết tật khoảng 10%. B. Mẫu hình được chuyển đến vị trí lấy da ghép. C. Toàn bộ độ dày của da được cắt bỏ theo hình dạng của ",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "width": 960,
+    "height": 1137,
+    "chapter": "10",
+    "figureCode": "Hình tr.176",
+    "caption": "Figure 11.5 Advancement Flap – O-to-T Type. | A. Defect on the upper cutaneous and vermilion lip with underlying muscle intact. An incision ",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   },
   {
     "file": "img_040.jpg",
-    "width": 1054,
-    "height": 1095,
-    "chapter": "5",
-    "figureCode": "Hình tr.67",
-    "caption": "Hình minh họa trang 67 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_041.jpg",
-    "width": 1054,
-    "height": 958,
-    "chapter": "5",
-    "figureCode": "Hình tr.68",
-    "caption": "Hình 4.2. Ghép da mỏng (Split-Thickness Skin Graft - STSG).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_042.jpg",
     "width": 960,
-    "height": 1200,
-    "chapter": "5",
-    "figureCode": "Hình tr.69",
-    "caption": "Hình minh họa trang 69 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_043.jpg",
-    "width": 1054,
-    "height": 689,
-    "chapter": "5",
-    "figureCode": "Hình tr.70",
-    "caption": "Hình 4.3 Ghép mô tổng hợp.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_044.jpg",
-    "width": 941,
-    "height": 1200,
-    "chapter": "5",
-    "figureCode": "Hình tr.71",
-    "caption": "Hình minh họa trang 71 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_045.jpg",
-    "width": 1054,
-    "height": 811,
-    "chapter": "5",
-    "figureCode": "Hình tr.74",
-    "caption": "Hình 5.1 Giải phẫu học.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_046.jpg",
-    "width": 1054,
-    "height": 530,
-    "chapter": "5",
-    "figureCode": "Hình tr.75",
-    "caption": "Hình 5.2 Sự phá hoại.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_047.jpg",
-    "width": 1054,
-    "height": 405,
-    "chapter": "5",
-    "figureCode": "Hình tr.76",
-    "caption": "Hình 5.3. Phẫu thuật mở dạ dày.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_048.jpg",
-    "width": 1054,
-    "height": 801,
-    "chapter": "5",
-    "figureCode": "Hình tr.77",
-    "caption": "Hình minh họa trang 77 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_049.jpg",
-    "width": 1054,
-    "height": 1095,
-    "chapter": "5",
-    "figureCode": "Hình tr.78",
-    "caption": "Hình 5.4 Khâu kín vùng đỉnh đầu. Nhiều khuyết tật nhỏ có thể được sửa chữa ngay từ đầu.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_050.jpg",
-    "width": 1054,
-    "height": 386,
-    "chapter": "5",
-    "figureCode": "Hình tr.79",
-    "caption": "Hình 5.4 Khâu kín tuyến tính – Vùng da đầu đỉnh (tiếp theo).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_051.jpg",
-    "width": 1054,
-    "height": 902,
-    "chapter": "5",
-    "figureCode": "Hình tr.80",
-    "caption": "Figure 5.6 O-to-T Advancement Flap.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_052.jpg",
-    "width": 1039,
-    "height": 1200,
-    "chapter": "5",
-    "figureCode": "Hình tr.81",
-    "caption": "Hình minh họa trang 81 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_053.jpg",
-    "width": 1054,
-    "height": 817,
-    "chapter": "5",
-    "figureCode": "Hình tr.82",
-    "caption": "Hình minh họa trang 82 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_054.jpg",
-    "width": 1052,
-    "height": 1200,
-    "chapter": "5",
-    "figureCode": "Hình tr.83",
-    "caption": "Hình 5.8. Nhiều vạt xoay. Đôi khi, một hoặc hai vạt xoay không đủ để che phủ một khuyết tật lớn hoặc hẹp. Cần thực hiện thêm các vết rạch để di động da đầu hơn nữa.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_055.jpg",
-    "width": 1020,
-    "height": 1200,
-    "chapter": "5",
-    "figureCode": "Hình tr.86",
-    "caption": "Figure 6.1 Horizontal Linear Closure (continued).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_056.jpg",
-    "width": 1054,
-    "height": 772,
-    "chapter": "5",
-    "figureCode": "Hình tr.87",
-    "caption": "Hình minh họa trang 87 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_057.jpg",
-    "width": 1054,
-    "height": 771,
-    "chapter": "5",
-    "figureCode": "Hình tr.88",
-    "caption": "Figure 6.3 Vertical Linear Closure.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_058.jpg",
-    "width": 1054,
-    "height": 667,
-    "chapter": "5",
-    "figureCode": "Hình tr.89",
-    "caption": "Figure 6.4 O-to-L Advancement Flap and Linear Closure.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_059.jpg",
-    "width": 1054,
-    "height": 714,
-    "chapter": "6",
-    "figureCode": "Hình tr.90",
-    "caption": "Hình minh họa trang 90 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_060.jpg",
-    "width": 1053,
-    "height": 807,
-    "chapter": "6",
-    "figureCode": "Hình tr.91",
-    "caption": "Hình 6.5. Kỹ thuật vạt nâng đỡ lông mày từ O sang T. Kỹ thuật O-to-L được chuyển đổi thành O-to-T khi cần thêm chuyển động.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_061.jpg",
-    "width": 1049,
-    "height": 1200,
-    "chapter": "6",
-    "figureCode": "Hình tr.92",
-    "caption": "Hình 6.6. Kỹ thuật vạt da chuyển tiếp O-to-T – Vùng trán dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_062.jpg",
-    "width": 1054,
-    "height": 1087,
-    "chapter": "6",
-    "figureCode": "Hình tr.93",
-    "caption": "Hình minh họa trang 93 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_063.jpg",
-    "width": 1036,
-    "height": 1200,
-    "chapter": "6",
-    "figureCode": "Hình tr.94",
-    "caption": "Hình 6.8. Kỹ thuật vạt da nâng đỡ hai bên, còn được gọi là tạo hình chữ H, lý tưởng cho các khuyết tật lớn bao trùm toàn bộ chiều cao thẳng đứng của trán.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_064.jpg",
-    "width": 1039,
-    "height": 1200,
-    "chapter": "6",
-    "figureCode": "Hình tr.95",
-    "caption": "Hình minh họa trang 95 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_065.jpg",
-    "width": 1054,
-    "height": 913,
-    "chapter": "6",
-    "figureCode": "Hình tr.96",
-    "caption": "Figure 6.10 Temple-Advancement Flap 2.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_066.jpg",
-    "width": 983,
-    "height": 1200,
-    "chapter": "6",
-    "figureCode": "Hình tr.97",
-    "caption": "Hình minh họa trang 97 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_067.jpg",
-    "width": 1035,
-    "height": 1200,
-    "chapter": "6",
-    "figureCode": "Hình tr.100",
-    "caption": "Hình 7.1 Hình elip thoi cơ bản.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_068.jpg",
-    "width": 1054,
-    "height": 887,
-    "chapter": "6",
-    "figureCode": "Hình tr.101",
-    "caption": "Figure 7.3 Linear Closure.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_069.jpg",
-    "width": 1054,
-    "height": 816,
-    "chapter": "6",
-    "figureCode": "Hình tr.102",
-    "caption": "Hình minh họa trang 102 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_070.jpg",
-    "width": 1054,
-    "height": 801,
-    "chapter": "6",
-    "figureCode": "Hình tr.103",
-    "caption": "Figure 7.4 Advancement Flap – Medial Cheek.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_071.jpg",
-    "width": 1054,
-    "height": 801,
-    "chapter": "6",
-    "figureCode": "Hình tr.104",
-    "caption": "Figure 7.5 Advancement Flap – Inferiorly Based.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_072.jpg",
-    "width": 1054,
-    "height": 884,
-    "chapter": "6",
-    "figureCode": "Hình tr.105",
-    "caption": "Figure 7.6 Rotation Flap.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_073.jpg",
-    "width": 959,
-    "height": 1200,
-    "chapter": "6",
-    "figureCode": "Hình tr.106",
-    "caption": "Figure 7.7 Island Pedicle Flap.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_074.jpg",
-    "width": 1023,
-    "height": 1200,
-    "chapter": "6",
-    "figureCode": "Hình tr.107",
-    "caption": "Hình minh họa trang 107 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_075.jpg",
-    "width": 1054,
-    "height": 734,
-    "chapter": "6",
-    "figureCode": "Hình tr.108",
-    "caption": "Figure 7.8 Rhombic Transposition Flap.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_076.jpg",
-    "width": 1054,
-    "height": 801,
-    "chapter": "6",
-    "figureCode": "Hình tr.109",
-    "caption": "Figure 7.9 Rhombic Transposition Flap.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_077.jpg",
-    "width": 1054,
-    "height": 841,
-    "chapter": "6",
-    "figureCode": "Hình tr.110",
-    "caption": "Hình minh họa trang 110 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_078.jpg",
-    "width": 1054,
-    "height": 707,
-    "chapter": "6",
-    "figureCode": "Hình tr.111",
-    "caption": "Hình 7.10 Vạt hai thùy.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_079.jpg",
-    "width": 1039,
-    "height": 1200,
-    "chapter": "7",
-    "figureCode": "Hình tr.114",
-    "caption": "Hình minh họa trang 114 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_080.jpg",
-    "width": 1054,
-    "height": 834,
-    "chapter": "7",
-    "figureCode": "Hình tr.115",
-    "caption": "Hình 8.2. Phẫu thuật sửa chữa mí mắt trên bằng phương pháp tạo hình nêm.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_081.jpg",
-    "width": 1054,
-    "height": 801,
-    "chapter": "7",
-    "figureCode": "Hình tr.116",
-    "caption": "Hình 8.3. Kỹ thuật khâu gấp gân góc mắt ngoài (Canthopexy). Kỹ thuật này hữu ích trong cả việc điều trị chứng lật mi nhẹ và làm săn chắc mi dưới bị chùng, kết hợp với các phẫu thuật sửa chữa khác.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_082.jpg",
-    "width": 1054,
-    "height": 755,
-    "chapter": "7",
-    "figureCode": "Hình tr.117",
-    "caption": "Hình 8.3. Kỹ thuật gấp nếp gân khóe mắt ngoài. (tiếp theo).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_083.jpg",
-    "width": 1039,
-    "height": 1200,
-    "chapter": "7",
-    "figureCode": "Hình tr.118",
-    "caption": "Hình minh họa trang 118 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_084.jpg",
-    "width": 1053,
-    "height": 1131,
-    "chapter": "7",
-    "figureCode": "Hình tr.119",
-    "caption": "Hình 8.5. Kỹ thuật nâng mí mắt dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_085.jpg",
-    "width": 1054,
-    "height": 873,
-    "chapter": "7",
-    "figureCode": "Hình tr.120",
-    "caption": "Hình 8.6 Phẫu thuật nâng mi dưới và phẫu thuật tạo hình mi trên.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_086.jpg",
-    "width": 1054,
-    "height": 762,
-    "chapter": "7",
-    "figureCode": "Hình tr.121",
-    "caption": "Hình minh họa trang 121 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_087.jpg",
-    "width": 1054,
-    "height": 1007,
-    "chapter": "7",
-    "figureCode": "Hình tr.122",
-    "caption": "Figure 8.9 Bilateral Rhombic Transposition Flaps of Medial Canthus.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_088.jpg",
-    "width": 932,
-    "height": 1200,
-    "chapter": "7",
-    "figureCode": "Hình tr.123",
-    "caption": "Hình minh họa trang 123 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_089.jpg",
-    "width": 1054,
-    "height": 921,
-    "chapter": "7",
-    "figureCode": "Hình tr.126",
-    "caption": "Hình 9.1 Sự đóng tuyến tính.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_090.jpg",
-    "width": 954,
-    "height": 1200,
-    "chapter": "7",
-    "figureCode": "Hình tr.127",
-    "caption": "Hình minh họa trang 127 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_091.jpg",
-    "width": 994,
-    "height": 1200,
-    "chapter": "7",
-    "figureCode": "Hình tr.128",
-    "caption": "Hình minh họa trang 128 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_092.jpg",
-    "width": 974,
-    "height": 1200,
-    "chapter": "7",
-    "figureCode": "Hình tr.129",
-    "caption": "Hình minh họa trang 129 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_093.jpg",
-    "width": 1054,
-    "height": 609,
-    "chapter": "7",
-    "figureCode": "Hình tr.130",
-    "caption": "Hình 9.3. Vạt sụn hai thùy. Các khuyết tật kích thước trung bình ở phần trên và giữa vành tai cũng có thể được sửa chữa bằng vạt sụn hai thùy. Lý tưởng nhất là sụn nên còn nguyên vẹn, nhưng vạt sụn có đủ độ dày để bù đắp cho một khuyết tật nhỏ ở sụn.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_094.jpg",
-    "width": 1014,
-    "height": 1200,
-    "chapter": "7",
-    "figureCode": "Hình tr.131",
-    "caption": "Hình minh họa trang 131 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_095.jpg",
-    "width": 1054,
-    "height": 1182,
-    "chapter": "7",
-    "figureCode": "Hình tr.132",
-    "caption": "Figure 9.5 Chrondrocutaneous Advancement Flap – Missing Cartilage.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_096.jpg",
-    "width": 1021,
-    "height": 1200,
-    "chapter": "7",
-    "figureCode": "Hình tr.133",
-    "caption": "Hình minh họa trang 133 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_097.jpg",
-    "width": 1054,
-    "height": 779,
-    "chapter": "7",
-    "figureCode": "Hình tr.134",
-    "caption": "Hình 9.6. Vạt da cuống đảo hai bên. Vạt da cuống đảo hai bên có thể được sử dụng cho các khuyết tật dài hơn ở rìa thay cho vạt da cuống hai giai đoạn.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_098.jpg",
-    "width": 905,
-    "height": 1200,
-    "chapter": "7",
-    "figureCode": "Hình tr.135",
-    "caption": "Hình minh họa trang 135 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_099.jpg",
-    "width": 1054,
-    "height": 567,
-    "chapter": "7",
-    "figureCode": "Hình tr.136",
-    "caption": "Hình 9.7 Sửa chữa vết thương hình nêm và ghép da toàn lớp. Các khuyết tật phức tạp có thể được sửa chữa bằng cách kết hợp các kỹ thuật tái tạo khác nhau.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_100.jpg",
-    "width": 993,
-    "height": 1200,
-    "chapter": "7",
-    "figureCode": "Hình tr.137",
-    "caption": "Hình 9.7 Sửa chữa vết thương hình nêm và ghép da toàn lớp (tiếp theo).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_101.jpg",
-    "width": 940,
-    "height": 1200,
-    "chapter": "8",
-    "figureCode": "Hình tr.138",
-    "caption": "Figure 9.8 Retroauricular Staged Pedicle Flap (continued).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_102.jpg",
-    "width": 936,
-    "height": 1200,
-    "chapter": "8",
-    "figureCode": "Hình tr.139",
-    "caption": "Hình minh họa trang 139 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_103.jpg",
-    "width": 1054,
-    "height": 792,
-    "chapter": "8",
-    "figureCode": "Hình tr.142",
-    "caption": "Hình 10.1 Giải phẫu học.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_104.jpg",
-    "width": 1054,
-    "height": 658,
-    "chapter": "8",
-    "figureCode": "Hình tr.143",
-    "caption": "Hình minh họa trang 143 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_105.jpg",
-    "width": 928,
-    "height": 1200,
-    "chapter": "8",
-    "figureCode": "Hình tr.144",
-    "caption": "Figure 10.2 Linear Closure (continued).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_106.jpg",
-    "width": 1020,
-    "height": 1200,
-    "chapter": "8",
-    "figureCode": "Hình tr.145",
-    "caption": "Hình minh họa trang 145 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_107.jpg",
-    "width": 1054,
-    "height": 1047,
-    "chapter": "8",
-    "figureCode": "Hình tr.146",
-    "caption": "Hình minh họa trang 146 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_108.jpg",
-    "width": 1054,
-    "height": 799,
-    "chapter": "8",
-    "figureCode": "Hình tr.147",
-    "caption": "Hình 10.3 Phương pháp ghép Burows (tiếp theo).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_109.jpg",
-    "width": 1047,
-    "height": 1200,
-    "chapter": "8",
-    "figureCode": "Hình tr.148",
-    "caption": "Hình 10.4. Ghép mô tổng hợp. Gồm sụn và da, được sử dụng khi có tổn thương ở viền cánh mũi.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_110.jpg",
-    "width": 985,
-    "height": 1200,
-    "chapter": "8",
-    "figureCode": "Hình tr.149",
-    "caption": "Figure 10.5 Island Pedicle Flap – Nasal Ala.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_111.jpg",
-    "width": 1054,
-    "height": 1047,
-    "chapter": "8",
-    "figureCode": "Hình tr.150",
-    "caption": "Hình minh họa trang 150 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_112.jpg",
-    "width": 1054,
-    "height": 1149,
-    "chapter": "8",
-    "figureCode": "Hình tr.151",
-    "caption": "Figure 10.6 Single Sling Island Pedicle Flap of Papadopolous.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_113.jpg",
-    "width": 992,
-    "height": 1200,
-    "chapter": "8",
-    "figureCode": "Hình tr.152",
-    "caption": "Hình minh họa trang 152 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_114.jpg",
-    "width": 955,
-    "height": 1200,
-    "chapter": "8",
-    "figureCode": "Hình tr.153",
-    "caption": "Figure 10.7 Single Sling Island Pedicle flap with Cartilage Graft.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_115.jpg",
-    "width": 940,
-    "height": 1200,
-    "chapter": "8",
-    "figureCode": "Hình tr.154",
-    "caption": "Hình minh họa trang 154 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_116.jpg",
-    "width": 1054,
-    "height": 1169,
-    "chapter": "8",
-    "figureCode": "Hình tr.155",
-    "caption": "Figure 10.8 Crescentic Advancement Flap.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_117.jpg",
-    "width": 1054,
-    "height": 1119,
-    "chapter": "8",
-    "figureCode": "Hình tr.156",
-    "caption": "Hình minh họa trang 156 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_118.jpg",
-    "width": 1054,
-    "height": 1179,
-    "chapter": "8",
-    "figureCode": "Hình tr.157",
-    "caption": "Hình minh họa trang 157 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_119.jpg",
-    "width": 1054,
-    "height": 1173,
-    "chapter": "8",
-    "figureCode": "Hình tr.158",
-    "caption": "Hình minh họa trang 158 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_120.jpg",
-    "width": 1028,
-    "height": 1200,
-    "chapter": "8",
-    "figureCode": "Hình tr.159",
-    "caption": "Hình 10.10. Phẫu thuật chuyển vị vạt hai thùy.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_121.jpg",
-    "width": 1053,
-    "height": 911,
-    "chapter": "8",
-    "figureCode": "Hình tr.160",
-    "caption": "Hình 10.11. Phẫu thuật chuyển vạt da vùng mũi má.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_122.jpg",
-    "width": 1053,
-    "height": 1030,
-    "chapter": "8",
-    "figureCode": "Hình tr.161",
-    "caption": "Figure 10.12 Nasolabial Transposition Flap Combined with Hinged Flap.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_123.jpg",
-    "width": 1054,
-    "height": 992,
-    "chapter": "8",
-    "figureCode": "Hình tr.162",
-    "caption": "Hình minh họa trang 162 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_124.jpg",
-    "width": 1054,
-    "height": 848,
-    "chapter": "8",
-    "figureCode": "Hình tr.163",
-    "caption": "Hình minh họa trang 163 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_125.jpg",
-    "width": 1053,
-    "height": 473,
-    "chapter": "8",
-    "figureCode": "Hình tr.164",
-    "caption": "Hình 10.13 Các vạt có bản lề và vạt nội suy.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_126.jpg",
-    "width": 947,
-    "height": 1200,
-    "chapter": "9",
-    "figureCode": "Hình tr.165",
-    "caption": "Figure 10.14 Paramedian Forehead Flap.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_127.jpg",
-    "width": 1054,
-    "height": 1025,
-    "chapter": "9",
-    "figureCode": "Hình tr.166",
-    "caption": "Figure 10.14 Paramedian Forehead Flap (continued).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_128.jpg",
-    "width": 1052,
-    "height": 1200,
-    "chapter": "9",
-    "figureCode": "Hình tr.167",
-    "caption": "Hình minh họa trang 167 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_129.jpg",
-    "width": 1053,
-    "height": 834,
-    "chapter": "9",
-    "figureCode": "Hình tr.168",
-    "caption": "Hình 10.15. Phẫu thuật gỡ vạt da trán vùng cận trung tâm.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_130.jpg",
-    "width": 1054,
-    "height": 481,
-    "chapter": "9",
-    "figureCode": "Hình tr.169",
-    "caption": "Hình 10.15. Phẫu thuật gỡ vạt da trán cận trung tâm (tiếp theo).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_131.jpg",
-    "width": 1054,
-    "height": 841,
-    "chapter": "9",
-    "figureCode": "Hình tr.172",
-    "caption": "Figure 11.2 Linear Closure.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_132.jpg",
-    "width": 1054,
-    "height": 994,
-    "chapter": "9",
-    "figureCode": "Hình tr.173",
-    "caption": "Figure 11.3 Lip Wedge Repair.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_133.jpg",
-    "width": 1041,
-    "height": 1200,
-    "chapter": "9",
-    "figureCode": "Hình tr.174",
-    "caption": "Figure 11.4 Advancement Flap – O-to-L Type.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_134.jpg",
-    "width": 1054,
-    "height": 969,
-    "chapter": "9",
-    "figureCode": "Hình tr.175",
-    "caption": "Figure 11.5 Advancement Flap – O-to-T Type.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_135.jpg",
-    "width": 1012,
-    "height": 1200,
-    "chapter": "9",
-    "figureCode": "Hình tr.176",
-    "caption": "Hình minh họa trang 176 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_136.jpg",
-    "width": 1054,
-    "height": 606,
-    "chapter": "9",
-    "figureCode": "Hình tr.177",
-    "caption": "Figure 11.6 Rotation Flap.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_137.jpg",
-    "width": 1054,
-    "height": 1086,
-    "chapter": "9",
-    "figureCode": "Hình tr.178",
-    "caption": "Figure 11.6 Rotation Flap (continued).",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_138.jpg",
-    "width": 1054,
-    "height": 879,
-    "chapter": "9",
-    "figureCode": "Hình tr.179",
-    "caption": "Hình minh họa trang 179 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_139.jpg",
-    "width": 1039,
-    "height": 1200,
-    "chapter": "9",
+    "height": 1108,
+    "chapter": "10",
     "figureCode": "Hình tr.180",
-    "caption": "Hình 11.7. Kỹ thuật vạt niêm mạc chuyển vị – Môi dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_140.jpg",
-    "width": 1054,
-    "height": 687,
-    "chapter": "9",
-    "figureCode": "Hình tr.181",
-    "caption": "Figure 11.9 Rotation Flap.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_141.jpg",
-    "width": 1054,
-    "height": 847,
-    "chapter": "9",
-    "figureCode": "Hình tr.182",
-    "caption": "Figure 11.10 Bilateral Rotation Flap.",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
-  },
-  {
-    "file": "img_142.jpg",
-    "width": 1054,
-    "height": 760,
-    "chapter": "9",
-    "figureCode": "Hình tr.183",
-    "caption": "Hình minh họa trang 183 — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)",
-    "source": "Tài liệu dịch tiếng Việt — Atlas Màu Phẫu thuật Cắt bỏ & Tạo hình Da (Ken K. Lee & Neil Swanson)."
+    "caption": "Hình minh họa trang 180 — Tái tạo Mũi, Môi và Cằm",
+    "source": "Color Atlas of Cutaneous Excisions and Repairs — Ken K. Lee, Neil A. Swanson, Han N. Lee (Cambridge University Press)"
   }
 ]

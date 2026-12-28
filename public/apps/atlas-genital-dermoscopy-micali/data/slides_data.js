@@ -27,7 +27,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Soi da giúp bệnh nhân yên tâm hoàn toàn khi thấy hình ảnh lành tính đồng nhất, tránh đốt laser quá mức.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_006.jpg",
     "imageCaption": "Soi da đốm Fordyce với các tiểu thùy trắng vàng trên nền niêm mạc hồng",
     "speakerNotes": "Hình ảnh soi da điển hình của đốm Fordyce."
   },
@@ -43,7 +43,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn kiểm tra phần đáy của từng nhú dưới kính soi da: tách rời là nhú tiền đình, chung gốc là condyloma.",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_014.jpg",
     "imageCaption": "Nhú tiền đình âm hộ xếp đối xứng với phần đáy tách rời",
     "speakerNotes": "Sai lầm phổ biến nhất là chẩn đoán nhầm nhú tiền đình thành sùi mào gà."
   },
@@ -59,7 +59,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn dùng nắp bảo vệ dùng một lần hoặc sát khuẩn đầu kính soi da ngay sau khi khám sùi mào gà.",
-    "imageFile": "img_004.jpg",
+    "imageFile": "img_019.jpg",
     "imageCaption": "Mụn cóc sinh dục vùng mu với bề mặt tăng sinh nhú thô ráp",
     "speakerNotes": "Đặc điểm mạch máu trung tâm nhú giúp chẩn đoán xác định HPV."
   },
@@ -75,7 +75,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bộ đôi 'đa thùy trắng vàng + mạch máu vành' có độ đặc hiệu gần như tuyệt đối cho u mềm lây.",
-    "imageFile": "img_005.jpg",
+    "imageFile": "img_030.jpg",
     "imageCaption": "Soi da u mềm lây với đám trắng vàng trung tâm và mạch máu vành ngoại vi",
     "speakerNotes": "Nhấn mạnh hình ảnh soi da đặc hiệu của u mềm lây."
   },
@@ -91,7 +91,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Soi da thay thế hiệu quả thủ thuật cạo da tìm cái ghẻ ở vùng niêm mạc nhạy cảm.",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_037.jpg",
     "imageCaption": "Soi da bệnh ghẻ với các đường hầm ngoằn ngoèo vùng bìu",
     "speakerNotes": "Entodermoscopy giúp xác định cái ghẻ sống ngay tại phòng khám."
   },
@@ -107,7 +107,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Soi da phân biệt dễ dàng trứng rận mu thật với các hạt giả trứng (pseudonits) do trụ lông.",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_044.jpg",
     "imageCaption": "Trứng rận mu bám chặt trên thân lông dưới kính soi da (×10)",
     "speakerNotes": "Hình ảnh trực quan giúp tư vấn bệnh nhân dễ dàng."
   },
@@ -123,7 +123,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Vân Wickham là dấu hiệu soi da chìa khóa giúp phân biệt lichen phẳng với vảy nến hoặc chàm.",
-    "imageFile": "img_043.jpg",
+    "imageFile": "img_054.jpg",
     "imageCaption": "Vân trắng Wickham dạng lưới trên nền ban đỏ ở bệnh nhân lichen phẳng sinh dục",
     "speakerNotes": "Quan sát vân Wickham bằng soi da phân cực không tiếp xúc."
   },

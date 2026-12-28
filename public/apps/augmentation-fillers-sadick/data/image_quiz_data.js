@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_005.jpg",
     "originalFigureCode": "Hình 2.3",
     "pageRef": "tr.8",
     "clinicalStem": "Hình ảnh lâm sàng đánh giá vùng môi và quanh miệng của bệnh nhân có làn da mỏng manh trước điều trị.",
@@ -20,7 +20,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "3",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_014.jpg",
     "originalFigureCode": "Hình 4.10",
     "pageRef": "tr.21",
     "clinicalStem": "Ảnh đối chiếu trước và sau khi tiêm 2 ống tiêm 1 mL chất làm đầy axit hyaluronic hạt lớn (Perlane) vào rãnh mũi má.",
@@ -38,7 +38,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "6",
-    "imageFile": "img_069.jpg",
+    "imageFile": "img_027.jpg",
     "originalFigureCode": "Hình 7.3",
     "pageRef": "tr.56",
     "clinicalStem": "Ảnh kính hiển vi điện tử quét (SEM) khảo sát hình thái các vi cầu polymethylmethacrylate (PMMA) trong chế phẩm ArteFill.",
@@ -56,7 +56,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "8",
-    "imageFile": "img_096.jpg",
+    "imageFile": "img_044.jpg",
     "originalFigureCode": "Hình 11.9",
     "pageRef": "tr.110",
     "clinicalStem": "Ảnh trước (A) và 20 tháng sau (B) thủ thuật phục hồi thể tích toàn mặt bằng cấy ghép mỡ tự thân.",
@@ -74,7 +74,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "1",
-    "imageFile": "img_002.jpg",
+    "imageFile": "img_003.jpg",
     "originalFigureCode": "Hình 2.1",
     "pageRef": "tr.6",
     "clinicalStem": "Hình ảnh lâm sàng bệnh nhân có làn da dày, nhiều bã nhờn và nếp gấp mũi má sâu trước điều trị.",
@@ -92,7 +92,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "3",
-    "imageFile": "img_025.jpg",
+    "imageFile": "img_010.jpg",
     "originalFigureCode": "Hình 4.1",
     "pageRef": "tr.19",
     "clinicalStem": "Ảnh đánh giá lâm sàng vùng rãnh mũi má và tầng giữa mặt trước khi tiêm 1 mL gel HA đồng nhất (Juvederm Ultra).",
@@ -110,7 +110,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_040.jpg",
+    "imageFile": "img_018.jpg",
     "originalFigureCode": "Hình 5.7",
     "pageRef": "tr.34",
     "clinicalStem": "Sơ đồ minh họa ba mục tiêu kỹ thuật khi tiêm tạo hình môi bằng chất làm đầy collagen (A, B, C).",
@@ -128,7 +128,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "5",
-    "imageFile": "img_053.jpg",
+    "imageFile": "img_021.jpg",
     "originalFigureCode": "Hình 6.3",
     "pageRef": "tr.45",
     "clinicalStem": "Sơ đồ tổng hợp các vùng giải phẫu trên khuôn mặt thường được chỉ định điều trị bằng Calcium Hydroxylapatite (Radiesse).",
@@ -146,7 +146,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "7",
-    "imageFile": "img_086.jpg",
+    "imageFile": "img_035.jpg",
     "originalFigureCode": "Hình 9.1",
     "pageRef": "tr.83",
     "clinicalStem": "Hình ảnh các dải vật liệu cấy ghép Advanta ePTFE dạng tròn và dạng bầu dục với nhiều đường kính khác nhau.",
@@ -164,7 +164,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "7",
-    "imageFile": "img_087.jpg",
+    "imageFile": "img_039.jpg",
     "originalFigureCode": "Hình 10.7",
     "pageRef": "tr.95",
     "clinicalStem": "Hình ảnh minh họa bước chăm sóc quan trọng ngay sau khi tiêm Poly-L-lactic acid (Sculptra).",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "8",
-    "imageFile": "img_097.jpg",
+    "imageFile": "img_048.jpg",
     "originalFigureCode": "Hình 12.2",
     "pageRef": "tr.115",
     "clinicalStem": "Ảnh lâm sàng biến chứng muộn nghiêm trọng ở vùng mặt sau khi tiêm hydrogel polyalkylimide (Bio-Alcamid).",
@@ -200,7 +200,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "10",
-    "imageFile": "img_111.jpg",
+    "imageFile": "img_054.jpg",
     "originalFigureCode": "Hình 15.2",
     "pageRef": "tr.139",
     "clinicalStem": "Hình ảnh lâm sàng vùng trán 14 giờ sau khi tiêm chất làm đầy axit hyaluronic.",
@@ -218,7 +218,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "10",
-    "imageFile": "img_112.jpg",
+    "imageFile": "img_055.jpg",
     "originalFigureCode": "Hình 15.3",
     "pageRef": "tr.140",
     "clinicalStem": "Hình ảnh tổn thương mụn nước đóng vảy quanh môi xuất hiện vài ngày sau thủ thuật thẩm mỹ vùng mặt.",
@@ -236,7 +236,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "9",
-    "imageFile": "img_109.jpg",
+    "imageFile": "img_051.jpg",
     "originalFigureCode": "Hình 13.6",
     "pageRef": "tr.125",
     "clinicalStem": "Hình ảnh minh họa kỹ thuật tiêm chất làm đầy sâu vào vùng rãnh lệ dưới mắt.",

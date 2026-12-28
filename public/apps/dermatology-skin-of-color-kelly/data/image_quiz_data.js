@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_002.jpg",
     "originalFigureCode": "Hình 7-4",
     "pageRef": "Ch.1",
     "clinicalStem": "Bệnh nhân nam người châu Á đến khám với các mảng xuất huyết hình tròn đều đặn, đối xứng hai bên vùng lưng trên.",
@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_012.jpg",
+    "imageFile": "img_006.jpg",
     "originalFigureCode": "Hình 24-1",
     "pageRef": "Ch.2",
     "clinicalStem": "Bệnh nhân da sắc tố than phiền ngứa nhiều, khám thấy các tổn thương sẩn và mảng tập trung ở cổ tay và thân mình.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_013.jpg",
+    "imageFile": "img_007.jpg",
     "originalFigureCode": "Hình 24-6",
     "pageRef": "Ch.2",
     "clinicalStem": "Khám khoang miệng một bệnh nhân có tổn thương da mạn tính phát hiện hình ảnh bất thường tại niêm mạc má.",
@@ -62,7 +62,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4",
     "chapter": "3",
-    "imageFile": "img_062.jpg",
+    "imageFile": "img_010.jpg",
     "originalFigureCode": "Hình 30-13",
     "pageRef": "Ch.3",
     "clinicalStem": "Bệnh nhân nữ gốc Phi đến khám vì khối sẹo phát triển ngày càng to, cứng và ngứa đau tại vùng ngực và sườn trái sau chấn thương cũ.",
@@ -82,7 +82,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_063.jpg",
+    "imageFile": "img_011.jpg",
     "originalFigureCode": "Hình 32-5",
     "pageRef": "Ch.3",
     "clinicalStem": "Bệnh nhân nam trẻ tuổi có tóc xoăn thô đến khám vì các khối nốt cứng mọc thành dải ở vùng sau gáy nhiều năm.",
@@ -102,7 +102,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_174.jpg",
+    "imageFile": "img_018.jpg",
     "originalFigureCode": "Hình 37-2",
     "pageRef": "Ch.4",
     "clinicalStem": "Bé gái người Mỹ gốc Phi 10 tuổi đến khám vì vùng da đầu có mảng rụng tóc kèm nhiều chấm đen nhỏ li ti trên bề mặt.",
@@ -122,7 +122,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_7",
     "chapter": "5",
-    "imageFile": "img_264.jpg",
+    "imageFile": "img_020.jpg",
     "originalFigureCode": "Hình 40-1",
     "pageRef": "Ch.5",
     "clinicalStem": "Bệnh nhân da sắc tố có tiền sử nhiều năm nổi nhọt tái phát ở vùng nách hai bên, để lại sẹo biến dạng và chảy dịch hôi.",
@@ -142,7 +142,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_8",
     "chapter": "6",
-    "imageFile": "img_349.jpg",
+    "imageFile": "img_024.jpg",
     "originalFigureCode": "Hình 41-3",
     "pageRef": "Ch.6",
     "clinicalStem": "Bệnh nhân lớn tuổi có làn da sắc tố đến khám vì tổn thương loét sẫm màu tiến triển chậm ở đầu ngón chân.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9",
     "chapter": "6",
-    "imageFile": "img_350.jpg",
+    "imageFile": "img_028.jpg",
     "originalFigureCode": "Hình 41-6",
     "pageRef": "Ch.6",
     "clinicalStem": "Bệnh nhân đến khám vì xuất hiện dải sắc tố nâu đen ở móng ngón chân cái ngày càng lan rộng ra vùng da quanh móng.",
@@ -182,7 +182,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10",
     "chapter": "7",
-    "imageFile": "img_432.jpg",
+    "imageFile": "img_031.jpg",
     "originalFigureCode": "Hình 46-1",
     "pageRef": "Ch.7",
     "clinicalStem": "Bệnh nhân nữ da sắc tố xuất hiện các mảng da mất sắc tố hoàn toàn tiến triển đối xứng hai bên trong nhiều năm.",
@@ -202,7 +202,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11",
     "chapter": "7",
-    "imageFile": "img_433.jpg",
+    "imageFile": "img_033.jpg",
     "originalFigureCode": "Hình 45-3",
     "pageRef": "Ch.7",
     "clinicalStem": "Bệnh nhân có các dát giảm sắc tố có vảy cám mịn vùng ngực lưng được chiếu đèn kiểm tra trong phòng tối.",
@@ -222,7 +222,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_12",
     "chapter": "8",
-    "imageFile": "img_462.jpg",
+    "imageFile": "img_035.jpg",
     "originalFigureCode": "Hình 53-1",
     "pageRef": "Ch.8",
     "clinicalStem": "Bệnh nhân nữ Fitzpatrick V có mảng sắc tố màu xanh xám một bên trán và vùng quanh mắt phải từ tuổi thiếu niên.",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13",
     "chapter": "9",
-    "imageFile": "img_539.jpg",
+    "imageFile": "img_040.jpg",
     "originalFigureCode": "Hình 55-3",
     "pageRef": "Ch.9",
     "clinicalStem": "Bệnh nhân nam trẻ tuổi đến khám vì xuất hiện nhiều vết loét sinh dục rất đau kèm sưng đau hạch bẹn một bên.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_14",
     "chapter": "10",
-    "imageFile": "img_593.jpg",
+    "imageFile": "img_045.jpg",
     "originalFigureCode": "Hình 66-2",
     "pageRef": "Ch.10",
     "clinicalStem": "Bệnh nhân nữ có tiền sử tự mua và thoa kem làm trắng da mặt không rõ nguồn gốc liên tục nhiều tháng.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15",
     "chapter": "11",
-    "imageFile": "img_625.jpg",
+    "imageFile": "img_050.jpg",
     "originalFigureCode": "Hình 68-32",
     "pageRef": "Ch.11",
     "clinicalStem": "Thiếu niên người Mỹ gốc Phi có tiền sử co giật từ nhỏ, khám da mặt thấy nhiều nốt sẩn màu nâu đỏ tập trung đối xứng vùng mũi – má.",

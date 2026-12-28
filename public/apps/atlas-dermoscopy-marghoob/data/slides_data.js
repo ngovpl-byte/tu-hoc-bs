@@ -27,7 +27,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dải trắng tinh thể (shiny white lines / chrysalis) chỉ quan sát được dưới ánh sáng phân cực.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_032.jpg",
     "imageCaption": "So sánh màng xanh trắng trên soi da không phân cực (B) và phân cực (C)",
     "speakerNotes": "Phân biệt vai trò bổ trợ của NPD và PD."
   },
@@ -82,7 +82,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bệnh Bowen sắc tố hoặc melanoma giả dày sừng tiết bã có thể bắt chước tổn thương lành tính; luôn tìm kỹ mạng lưới hoặc mạch máu bất thường.",
-    "imageFile": "img_061.jpg",
+    "imageFile": "img_005.jpg",
     "imageCaption": "Dày sừng tiết bã với mô hình dạng não bộ và cấu trúc ngón tay mỡ",
     "speakerNotes": "Thực hành Bước 1 trên dày sừng tiết bã."
   },
@@ -98,7 +98,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cấu trúc hốc đỏ rõ ranh giới của u mạch máu rất đặc hiệu, nhưng hốc đen huyết khối cần phân biệt cẩn thận với melanoma.",
-    "imageFile": "img_062.jpg",
+    "imageFile": "img_006.jpg",
     "imageCaption": "U mạch máu hình quả anh đào với các hốc đỏ tập trung dày đặc",
     "speakerNotes": "Nhận diện các tổn thương không phải tế bào hắc tố thường gặp."
   },
@@ -114,7 +114,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tính đối xứng cấu trúc quan trọng hơn sự đối xứng đơn thuần của đường viền hình học bên ngoài.",
-    "imageFile": "img_189.jpg",
+    "imageFile": "img_015.jpg",
     "imageCaption": "Tổn thương có mẫu sắc tố đối xứng lặp lại đồng nhất trên toàn bề mặt",
     "speakerNotes": "Hướng dẫn đánh giá đối xứng cấu trúc trong phân tích mô hình."
   },
@@ -169,7 +169,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Một nốt sẩn màu xanh mới xuất hiện ở người lớn tuổi không rõ tiền sử ổn định phải loại trừ melanoma dạng nốt hoặc di căn.",
-    "imageFile": "img_292.jpg",
+    "imageFile": "img_024.jpg",
     "imageCaption": "Nốt ruồi dạng cầu với các khối cầu nâu đồng đều tập trung dày đặc",
     "speakerNotes": "Phân loại các mẫu nốt ruồi lành tính theo lứa tuổi."
   },
@@ -185,7 +185,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Giả túc (pseudopods) phân bố bất đối xứng chỉ ở một phần chu vi là dấu hiệu đặc hiệu của u hắc tố.",
-    "imageFile": "img_293.jpg",
+    "imageFile": "img_028.jpg",
     "imageCaption": "Nốt ruồi Reed/Spitz với giả túc phân bố đối xứng dọc toàn bộ chu vi",
     "speakerNotes": "Tiêu chuẩn phân biệt nốt ruồi Reed/Spitz lành tính và melanoma spitzoid."
   },
@@ -201,7 +201,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ theo dõi một tổn thương dạng nốt nghi ngờ; quy tắc EFG (Elevated, Firm, Growing) đòi hỏi sinh thiết tức thì.",
-    "imageFile": "img_351.jpg",
+    "imageFile": "img_013.jpg",
     "imageCaption": "U hắc tố với mạng lưới khu trú, vùng không cấu trúc ngoại vi và mạch máu ngoằn ngoèo",
     "speakerNotes": "Nhận diện các đặc điểm soi da kinh điển của SSM và melanoma dạng nốt."
   },
@@ -217,7 +217,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chấm màu xám đá phiến (slate-gray dots) quanh lỗ nang lông là một trong những dấu hiệu sớm nhất của lentigo maligna.",
-    "imageFile": "img_352.jpg",
+    "imageFile": "img_016.jpg",
     "imageCaption": "Mạng lưới mở rộng trong lentigo maligna tương quan ổ tế bào hắc tố tại DEJ",
     "speakerNotes": "Đặc điểm soi da của lentigo maligna trên thân mình và vùng mặt."
   },
@@ -233,7 +233,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phân biệt chính xác sắc tố nằm trong rãnh (lành) hay trên mào (ác) giúp chẩn đoán sớm ALM với độ đặc hiệu > 95%.",
-    "imageFile": "img_414.jpg",
+    "imageFile": "img_039.jpg",
     "imageCaption": "U hắc tố đầu chi (ALM) ở mặt lòng ngón tay với mẫu hình dạng sợi không điển hình",
     "speakerNotes": "Nguyên tắc đọc soi da lòng bàn tay và bàn chân."
   },
@@ -249,7 +249,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dấu hiệu micro-Hutchinson (sắc tố lan vào nếp móng chỉ thấy được qua kính soi da) là gợi ý mạnh của melanoma đơn vị móng.",
-    "imageFile": "img_415.jpg",
+    "imageFile": "img_041.jpg",
     "imageCaption": "U hắc tố mầm móng với dải màu nâu không đều và sắc tố lan ra da quanh móng",
     "speakerNotes": "Tiếp cận sọc sắc tố dọc móng bằng onychoscopy."
   },
@@ -265,7 +265,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trên da mặt, sự hiện diện của màu xám quanh lỗ nang lông luôn là dấu hiệu cần sinh thiết loại trừ lentigo maligna.",
-    "imageFile": "img_537.jpg",
+    "imageFile": "img_043.jpg",
     "imageCaption": "Cấu trúc hình thoi trên da mặt gợi ý tổn thương lentigo maligna",
     "speakerNotes": "Phân biệt tổn thương sắc tố lành tính và ác tính vùng mặt."
   },
@@ -281,7 +281,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trichoscopy giúp chẩn đoán phân biệt nhanh các thể rụng tóc có sẹo và không sẹo ngay tại phòng khám.",
-    "imageFile": "img_538.jpg",
+    "imageFile": "img_045.jpg",
     "imageCaption": "Đường kính sợi tóc không đồng nhất điển hình cho teo nhỏ nang tóc trong rụng tóc di truyền",
     "speakerNotes": "Ứng dụng trichoscopy và kỹ thuật soi da niêm mạc."
   },
@@ -297,7 +297,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu đa hình (kết hợp chấm, thẳng không đều, kẹp tóc) trong một tổn thương ít sắc tố là báo động đỏ của melanoma.",
-    "imageFile": "img_665.jpg",
+    "imageFile": "img_050.jpg",
     "imageCaption": "Soi da phân biệt vảy nến (mạch máu chấm đều, A) và vảy phấn hồng (vòng vảy trắng, B)",
     "speakerNotes": "Ứng dụng soi da trong bệnh lý viêm da và u da không sắc tố."
   },
@@ -357,7 +357,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi thay đổi bất đối xứng về kích thước, cấu trúc hoặc màu sắc trên ảnh SDDI sau 3 tháng đều là chỉ định cắt bỏ.",
-    "imageFile": "img_773.jpg",
+    "imageFile": "img_053.jpg",
     "imageCaption": "Theo dõi đối chiếu tổn thương sắc tố nghi ngờ bằng soi da kỹ thuật số",
     "speakerNotes": "Vai trò của SDDI và teledermoscopy trong thực hành hiện đại."
   },
@@ -412,7 +412,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi đứng trước tổn thương có đặc điểm chồng lấn giữa lành và ác tính ở người trưởng thành, sinh thiết cắt bỏ trọn tổn thương luôn là lựa chọn an toàn nhất.",
-    "imageFile": "img_840.jpg",
+    "imageFile": "img_034.jpg",
     "imageCaption": "Chẩn đoán phân biệt giữa nốt ruồi Clark và u hắc tố bắt chước tổn thương khác",
     "speakerNotes": "Nhận diện các tình huống chồng lấn hình ảnh trong soi da."
   },

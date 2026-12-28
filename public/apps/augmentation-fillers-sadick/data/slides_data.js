@@ -27,7 +27,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Với bệnh nhân mới tiêm lần đầu còn do dự, HA luôn là lựa chọn an toàn nhất nhờ khả năng giải thể bằng hyaluronidase.",
-    "imageFile": "img_001.jpg",
+    "imageFile": "img_005.jpg",
     "imageCaption": "Đánh giá vùng môi và da mỏng quanh miệng trước khi chọn filler",
     "speakerNotes": "Nhấn mạnh sự tương thích giữa độ dày da và độ nhớt sản phẩm."
   },
@@ -124,7 +124,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đánh giá khả năng hút nước của từng loại gel HA giúp tránh tình trạng phù căng quá mức sau tiêm vài tuần.",
-    "imageFile": "img_024.jpg",
+    "imageFile": "img_014.jpg",
     "imageCaption": "Kết quả làm đầy rãnh mũi má hai bên bằng gel HA hạt lớn",
     "speakerNotes": "Giải thích cấu trúc và ứng dụng lâm sàng của HA."
   },
@@ -220,7 +220,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Với vật liệu vĩnh viễn như ArteFill, luôn tiêm vừa đủ hoặc hơi thiếu rồi bổ sung sau vài tháng thay vì chỉnh quá mức.",
-    "imageFile": "img_069.jpg",
+    "imageFile": "img_027.jpg",
     "imageCaption": "Ảnh SEM vi cầu PMMA thế hệ mới có bề mặt trơn láng và kích thước đồng đều",
     "speakerNotes": "Giải thích cơ sở khoa học giúp PMMA thế hệ mới giảm tỷ lệ u hạt."
   },
@@ -334,7 +334,7 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Rải dải mỡ cực nhỏ qua nhiều đường hầm giúp tăng tối đa diện tích tiếp xúc mạch máu nuôi sống mảnh ghép.",
-    "imageFile": "img_096.jpg",
+    "imageFile": "img_044.jpg",
     "imageCaption": "Kết quả 20 tháng sau cấy ghép mỡ tự thân tăng thể tích toàn mặt",
     "speakerNotes": "Nguyên lý cấy mỡ tự thân đa tầng."
   },
