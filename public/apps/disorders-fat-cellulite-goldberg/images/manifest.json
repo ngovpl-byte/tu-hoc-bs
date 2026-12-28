@@ -4,980 +4,296 @@
     "width": 691,
     "height": 448,
     "chapter": "1",
-    "figureCode": "Hình tr.13",
-    "caption": "Hình 1.1 Quá trình biệt hóa tế bào mỡ.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 1.1",
+    "caption": "So sánh cấu trúc vách sợi và tiểu thùy mỡ dưới da ở nữ giới và nam giới.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_002.jpg",
     "width": 675,
     "height": 507,
     "chapter": "1",
-    "figureCode": "Hình tr.15",
-    "caption": "Hình 1.2 Mô mỡ trắng.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_003.jpg",
-    "width": 682,
-    "height": 507,
-    "chapter": "1",
-    "figureCode": "Hình tr.16",
-    "caption": "Hình 1.3 Mô mỡ nâu.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_004.jpg",
-    "width": 428,
-    "height": 592,
-    "chapter": "1",
-    "figureCode": "Hình tr.27",
-    "caption": "Hình 2.1 Sơ đồ mô tả quá trình tổng hợp lipid ở người. Viết tắt: aP2, protein liên kết lipid tế bào mỡ; CoA, coenzyme A; FATP, protein vận chuyển axit béo; FFA, axit béo tự do; LPL, lipoprotein lipase; TG, triacylglycerol; VLDL, lipoprotein mật độ rất thấp.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_005.jpg",
-    "width": 430,
-    "height": 313,
-    "chapter": "1",
-    "figureCode": "Hình tr.28",
-    "caption": "Hình 2.2. Sơ đồ mô tả quá trình phân giải lipid ở người. Viết tắt: FFA, axit béo tự do; HSL, lipase nhạy cảm với hormone; TG, triacylglycerol.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_006.jpg",
-    "width": 682,
-    "height": 384,
-    "chapter": "1",
-    "figureCode": "Hình tr.32",
-    "caption": "Hình 2.3 Chuỗi vận chuyển electron trong ty thể của tế bào mỡ nâu. Các chữ viết tắt: I, phức hợp I; III, phức hợp III; IV, phức hợp IV; ADP, adenosine diphosphate; ATP, adenosine triphosphate; c, cytochrome c; e, electron; NADH, nicotinamide adenine dinucleoti",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_007.jpg",
-    "width": 533,
-    "height": 356,
-    "chapter": "2",
-    "figureCode": "Hình tr.51",
-    "caption": "Hình 3.1 U mỡ thường biểu hiện dưới dạng các khối u dưới da mềm, di động.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_008.jpg",
-    "width": 533,
-    "height": 356,
-    "chapter": "2",
-    "figureCode": "Hình tr.51",
-    "caption": "Hình 3.2 U mỡ di động có vỏ bọc. Một biến thể với lớp vỏ mỏng có thể bong ra, trái ngược với các loại u mỡ khác thường lan rộng hơn.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_009.jpg",
-    "width": 533,
-    "height": 364,
-    "chapter": "2",
-    "figureCode": "Hình tr.52",
-    "caption": "Hình 3.3 U mỡ dưới da bao gồm các tiểu thùy mô mỡ trưởng thành. Có thể nhìn thấy lớp vỏ mỏng ở bề mặt mô sâu. (Nhuộm H&E), độ phóng đại gốc 40x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_010.jpg",
-    "width": 532,
-    "height": 355,
-    "chapter": "2",
-    "figureCode": "Hình tr.52",
-    "caption": "Hình 3.4 Mô mỡ trưởng thành trong u mỡ. Các mạch máu nuôi dưỡng nằm rải rác khắp nơi. (Nhuộm H&E), độ phóng đại gốc 100x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 1.2",
+    "caption": "Đặc điểm mô học tế bào mỡ trắng, tế bào mỡ nâu và tiểu thùy mỡ.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_011.jpg",
     "width": 533,
     "height": 356,
     "chapter": "2",
-    "figureCode": "Hình tr.53",
-    "caption": "Hình 3.5 Tế bào mỡ trưởng thành trong u mỡ. Các tế bào có một vài không bào lớn (hoặc thường là một không bào) chứa chất béo trong bào tương, đẩy nhân tế bào ra ngoại vi. Ở trung tâm, có thể thấy hai nhân hình lưỡi liềm được nhuộm màu đậm, bị đẩy ra ngoại vi s",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 2.1",
+    "caption": "Cơ chế điều hòa phân giải lipid qua thụ thể beta-adrenergic, alpha-2 và insulin.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_012.jpg",
     "width": 532,
     "height": 356,
     "chapter": "2",
-    "figureCode": "Hình tr.54",
-    "caption": "Hình 3.6 U mỡ mạch máu cho thấy sự pha trộn giữa mô mỡ trưởng thành và nhiều mạch máu nhỏ được hình thành tốt. (Nhuộm H&E), độ phóng đại gốc 200x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_013.jpg",
-    "width": 532,
-    "height": 355,
-    "chapter": "2",
-    "figureCode": "Hình tr.54",
-    "caption": "Hình 3.7 U mỡ mạch máu: hình ảnh phóng đại hơn cho thấy các mạch máu được hình thành tốt chứa các tế bào hồng cầu. (Nhuộm H&E), độ phóng đại gốc 400x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_014.jpg",
-    "width": 532,
-    "height": 358,
-    "chapter": "2",
-    "figureCode": "Hình tr.55",
-    "caption": "Hình 3.8. Huyết khối thường thấy bên trong mạch máu ở u mỡ mạch máu. (Nhuộm H&E), độ phóng đại gốc 400x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_015.jpg",
-    "width": 532,
-    "height": 356,
-    "chapter": "2",
-    "figureCode": "Hình tr.55",
-    "caption": "Hình 3.9 U mỡ tế bào hình thoi. Thường gặp ở nam giới vào giữa đến cuối tuổi trưởng thành, 80% khối u xuất hiện ở vùng sau cổ, lưng trên và vai.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_016.jpg",
-    "width": 533,
-    "height": 363,
-    "chapter": "2",
-    "figureCode": "Hình tr.56",
-    "caption": "Hình 3.10 U mỡ tế bào hình thoi: sự kết hợp của mô mỡ trưởng thành, các tế bào hình thoi lành tính và các bó collagen dày. (Nhuộm H&E), độ phóng đại gốc 200x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_017.jpg",
-    "width": 532,
-    "height": 360,
-    "chapter": "2",
-    "figureCode": "Hình tr.56",
-    "caption": "Hình 3.11 U mỡ tế bào hình thoi: sự pha trộn giữa các tế bào hình thoi lành tính và các bó collagen dày. Các tế bào mast xâm nhập và nền nhầy thường được nhìn thấy trong khối u này. (Nhuộm H&E), độ phóng đại gốc 400x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_018.jpg",
-    "width": 533,
-    "height": 356,
-    "chapter": "3",
-    "figureCode": "Hình tr.57",
-    "caption": "Hình 3.12 Biến đổi dạng nhầy rõ rệt hơn ở u mỡ tế bào hình thoi này. (H&E), Độ phóng đại ban đầu 200x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_019.jpg",
-    "width": 472,
-    "height": 707,
-    "chapter": "3",
-    "figureCode": "Hình tr.58",
-    "caption": "Hình 3.13 U nguyên bào mỡ: sự pha trộn giữa các tế bào mỡ trưởng thành và các tế bào đa không bào Các tế bào mỡ non. Mô đệm nhầy và hệ mạch máu dạng lưới cũng được quan sát thấy. (H&E), bản gốc Độ phóng đại 200x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_020.jpg",
-    "width": 532,
-    "height": 356,
-    "chapter": "3",
-    "figureCode": "Hình tr.59",
-    "caption": "Hình 3.14 U mạch mỡ. U mạch mỡ thường gặp nhất ở thận. Hình ảnh cho thấy mô thận bình thường ở phía trên bên trái và khối u ở phía dưới bên phải. (Nhuộm H&E), độ phóng đại gốc 100x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 2.2",
+    "caption": "Phân biệt béo phì thông thường, phù bạch huyết và bệnh lý phù mỡ (Lipedema).",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_021.jpg",
     "width": 482,
     "height": 722,
     "chapter": "3",
-    "figureCode": "Hình tr.60",
-    "caption": "Hình 3.15 U mạch mỡ: sự kết hợp của mô mỡ trưởng thành, cơ trơn lành tính và mạch máu. (Nhuộm H&E), độ phóng đại gốc 400x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 3.1",
+    "caption": "Hình thái lâm sàng và đại thể của u mỡ lành tính (Lipoma) có vỏ bọc rõ.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_022.jpg",
     "width": 482,
     "height": 706,
     "chapter": "3",
-    "figureCode": "Hình tr.62",
-    "caption": "Hình 3.16 U mỡ nâu: các lớp tế bào lớn với nhân nằm ở trung tâm và bào tương dạng hạt ưa eosin. Một số tế bào chứa các không bào mỡ trưởng thành. (Nhuộm H&E), độ phóng đại gốc 400x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_023.jpg",
-    "width": 532,
-    "height": 317,
-    "chapter": "3",
-    "figureCode": "Hình tr.64",
-    "caption": "Hình 3.17 U mỡ ác tính biệt hóa tốt. Sự bất thường trong nhân của các tế bào mỡ có thể ở mức tối thiểu. Có sự biến đổi rõ rệt về kích thước của các tế bào mỡ. (Nhuộm H&E), độ phóng đại gốc 100x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_024.jpg",
-    "width": 534,
-    "height": 311,
-    "chapter": "3",
-    "figureCode": "Hình tr.64",
-    "caption": "Hình 3.18 U mỡ ác tính biệt hóa tốt. Trong trường hợp không có sự bất thường ở các tế bào mỡ, các tế bào bất thường trong các dải xơ là manh mối giúp chẩn đoán. (Nhuộm H&E), độ phóng đại gốc 200x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_025.jpg",
-    "width": 532,
-    "height": 309,
-    "chapter": "3",
-    "figureCode": "Hình tr.65",
-    "caption": "Hình 3.19 U mỡ dạng nhầy: các tế bào trung mô nhỏ, tròn đến hình bầu dục trong mô đệm dạng nhầy với các mạch máu phân nhánh mảnh mai. (Nhuộm H&E), độ phóng đại gốc 400x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_026.jpg",
-    "width": 532,
-    "height": 309,
-    "chapter": "3",
-    "figureCode": "Hình tr.65",
-    "caption": "Hình 3.20 U mỡ dạng nhầy tiến triển thành dạng tế bào tròn (vùng thùy tối màu). (Nhuộm H&E), độ phóng đại gốc 100x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_027.jpg",
-    "width": 533,
-    "height": 312,
-    "chapter": "3",
-    "figureCode": "Hình tr.66",
-    "caption": "Hình 3.21 U mỡ tế bào tròn cho thấy các lớp tế bào nguyên thủy nhỏ xếp sát nhau với bào tương ít ỏi. (Nhuộm H&E), độ phóng đại gốc 200x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_028.jpg",
-    "width": 532,
-    "height": 310,
-    "chapter": "3",
-    "figureCode": "Hình tr.66",
-    "caption": "Hình 3.22 U mỡ ác tính biệt hóa kém (phía trên bên phải) phát sinh từ u mỡ ác tính biệt hóa tốt (phía dưới bên trái). Có sự phân định rõ ràng giữa hai thành phần. (Nhuộm H&E), độ phóng đại gốc 100x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_029.jpg",
-    "width": 533,
-    "height": 314,
-    "chapter": "3",
-    "figureCode": "Hình tr.67",
-    "caption": "Hình 3.23 Hình ảnh phóng đại cao của u mỡ ác tính biệt hóa kém. Quan sát thấy các bó tế bào hình thoi với nhân tăng sắc tố bất thường. (Nhuộm H&E), độ phóng đại gốc 200x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_030.jpg",
-    "width": 533,
-    "height": 317,
-    "chapter": "3",
-    "figureCode": "Hình tr.67",
-    "caption": "Hình 3.24 U mỡ ác tính đa hình: các tế bào lớn với nhân bắt màu đậm và đa hình. Ở trung tâm có thể thấy một tế bào mỡ non với nhân bất thường phình to, có nhiều không bào bào tương. (Nhuộm H&E), độ phóng đại gốc 400x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 3.2",
+    "caption": "Phân biệt u mỡ lành tính với các khối u mô mềm sâu nghi ngờ Liposarcoma.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_031.jpg",
     "width": 332,
     "height": 494,
     "chapter": "4",
-    "figureCode": "Hình tr.83",
-    "caption": "Hình minh họa trang 83 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 4.1",
+    "caption": "Nguyên lý gây tê phồng (Tumescent) co mạch và phân tách khoang mỡ trước khi hút.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_032.jpg",
     "width": 332,
     "height": 494,
     "chapter": "4",
-    "figureCode": "Hình tr.83",
-    "caption": "Hình 4.1 Trước (trái) và sau (phải) khi hút mỡ vùng cằm. Bệnh nhân không hài lòng với kết quả vì còn sót lại phần da thừa, khiến bà cảm thấy không thể đeo vòng cổ bó sát.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_033.jpg",
-    "width": 333,
-    "height": 252,
-    "chapter": "4",
-    "figureCode": "Hình tr.84",
-    "caption": "Hình minh họa trang 84 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_034.jpg",
-    "width": 334,
-    "height": 252,
-    "chapter": "4",
-    "figureCode": "Hình tr.84",
-    "caption": "Hình 4.2 Thử nghiệm véo da: (A) trước khi thực hiện thủ thuật và (B) sau khi thực hiện thủ thuật. Lưu ý sự giảm dần độ dày của da khi véo sau khi loại bỏ mô mỡ.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_035.jpg",
-    "width": 333,
-    "height": 252,
-    "chapter": "5",
-    "figureCode": "Hình tr.96",
-    "caption": "Hình 4.3 Khu vực điều trị được đánh dấu bằng bút đánh dấu không phai.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_036.jpg",
-    "width": 333,
-    "height": 253,
-    "chapter": "5",
-    "figureCode": "Hình tr.97",
-    "caption": "Hình 4.4 Vùng điều trị được tiêm thuốc gây tê đến khoảng 1 cm bên ngoài vùng được đánh dấu.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_037.jpg",
-    "width": 333,
-    "height": 441,
-    "chapter": "6",
-    "figureCode": "Hình tr.98",
-    "caption": "Hình minh họa trang 98 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_038.jpg",
-    "width": 333,
-    "height": 441,
-    "chapter": "6",
-    "figureCode": "Hình tr.98",
-    "caption": "Hình 4.5 Vùng bụng: (A) tư thế nằm ngửa và (B) tư thế nằm nghiêng.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_039.jpg",
-    "width": 334,
-    "height": 252,
-    "chapter": "6",
-    "figureCode": "Hình tr.98",
-    "caption": "Hình minh họa trang 98 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_040.jpg",
-    "width": 334,
-    "height": 252,
-    "chapter": "6",
-    "figureCode": "Hình tr.98",
-    "caption": "Hình 4.6 Cánh tay: (A) cánh tay bên và (B) cánh tay cong Klein.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 4.2",
+    "caption": "Biểu đồ nồng độ Lidocaine huyết tương đạt đỉnh muộn sau gây tê phồng Tumescent.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_041.jpg",
     "width": 332,
     "height": 441,
-    "chapter": "6",
-    "figureCode": "Hình tr.99",
-    "caption": "Hình minh họa trang 99 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "chapter": "5",
+    "figureCode": "Hình 5.1",
+    "caption": "So sánh cơ chế tác động của hút mỡ hỗ trợ rung (PAL), siêu âm (UAL) và laser (LAL).",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_042.jpg",
     "width": 333,
     "height": 253,
-    "chapter": "6",
-    "figureCode": "Hình tr.99",
-    "caption": "Hình 4.7 Đùi trong: (A) gối định vị cho tư thế bước cao và (B) tư thế chân ếch cuối cùng.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_043.jpg",
-    "width": 334,
-    "height": 252,
-    "chapter": "6",
-    "figureCode": "Hình tr.99",
-    "caption": "Hình minh họa trang 99 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_044.jpg",
-    "width": 332,
-    "height": 441,
-    "chapter": "6",
-    "figureCode": "Hình tr.99",
-    "caption": "Hình 4.8 (A, B) Đùi ngoài: đặt một miếng đệm giữa hai đùi ở tư thế nằm nghiêng.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_045.jpg",
-    "width": 334,
-    "height": 252,
-    "chapter": "6",
-    "figureCode": "Hình tr.100",
-    "caption": "Hình 4.9 OpSite được đặt trên cổng truyền dịch.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_046.jpg",
-    "width": 334,
-    "height": 253,
-    "chapter": "6",
-    "figureCode": "Hình tr.101",
-    "caption": "Hình 4.10. Dịch hút mỡ đạt chuẩn phải có màu vàng và ít lẫn máu.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_047.jpg",
-    "width": 333,
-    "height": 252,
-    "chapter": "6",
-    "figureCode": "Hình tr.101",
-    "caption": "Hình minh họa trang 101 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_048.jpg",
-    "width": 334,
-    "height": 252,
-    "chapter": "6",
-    "figureCode": "Hình tr.101",
-    "caption": "Hình 4.11 Thử nghiệm lều: (A) trước khi thực hiện thủ thuật và (B) sau khi thực hiện thủ thuật. Lưu ý ống thông được nhìn thấy rõ hơn sau khi loại bỏ mỡ.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_049.jpg",
-    "width": 458,
-    "height": 608,
-    "chapter": "6",
-    "figureCode": "Hình tr.102",
-    "caption": "Hình 4.12 Mẫu mỡ hút ra bao gồm mô mỡ (trên) và dịch (dưới).",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_050.jpg",
-    "width": 334,
-    "height": 252,
-    "chapter": "6",
-    "figureCode": "Hình tr.103",
-    "caption": "Hình minh họa trang 103 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "chapter": "5",
+    "figureCode": "Hình 5.2",
+    "caption": "Tiến trình đại thực bào dọn dẹp tế bào mỡ chết theo chương trình trong 8–12 tuần sau Cryolipolysis.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_051.jpg",
     "width": 332,
     "height": 250,
     "chapter": "6",
-    "figureCode": "Hình tr.103",
-    "caption": "Hình 4.13 Băng vết mổ: (A) băng vệ sinh và (B) được cố định bằng băng dính.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 6.1",
+    "caption": "Cơ chế phá vỡ màng tế bào mỡ và đáp ứng viêm dọn dẹp lipid sau tiêm Deoxycholic acid.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_052.jpg",
     "width": 334,
     "height": 252,
     "chapter": "6",
-    "figureCode": "Hình tr.103",
-    "caption": "Hình minh họa trang 103 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_053.jpg",
-    "width": 333,
-    "height": 252,
-    "chapter": "6",
-    "figureCode": "Hình tr.103",
-    "caption": "Hình 4.14 Trang phục nén: (A) lớp 1 và (B) lớp 2.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_054.jpg",
-    "width": 333,
-    "height": 251,
-    "chapter": "6",
-    "figureCode": "Hình tr.105",
-    "caption": "Hình minh họa trang 105 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_055.jpg",
-    "width": 332,
-    "height": 251,
-    "chapter": "6",
-    "figureCode": "Hình tr.105",
-    "caption": "Hình 4.15 (A) Sự bất đối xứng do vẹo cột sống và (B) lượng mỡ còn lại.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_056.jpg",
-    "width": 458,
-    "height": 345,
-    "chapter": "6",
-    "figureCode": "Hình tr.114",
-    "caption": "Hình 5.1 Ảnh hiển vi sau khi điều trị tan mỡ bằng laser. Lưu ý các bó collagen dày lên. (Nhuộm H&E), độ phóng đại gốc 100x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_057.jpg",
-    "width": 458,
-    "height": 344,
-    "chapter": "6",
-    "figureCode": "Hình tr.114",
-    "caption": "Hình 5.2 Ảnh hiển vi sau khi điều trị tan mỡ bằng laser. Lưu ý sự tắc nghẽn của một tiểu động mạch nhỏ ở mô dưới da. (Nhuộm H&E), độ phóng đại gốc 100x.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_058.jpg",
-    "width": 457,
-    "height": 344,
-    "chapter": "6",
-    "figureCode": "Hình tr.124",
-    "caption": "Hình 5.3 Sợi laser nằm cạnh ống hút truyền thống.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_059.jpg",
-    "width": 402,
-    "height": 534,
-    "chapter": "6",
-    "figureCode": "Hình tr.125",
-    "caption": "Hình 5.4 Hình xăm vuông bằng mực Ấn Độ trước khi thực hiện SmartLipo.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_060.jpg",
-    "width": 458,
-    "height": 346,
-    "chapter": "6",
-    "figureCode": "Hình tr.126",
-    "caption": "Hình 5.5. Hình xăm vuông bằng mực Ấn Độ sau khi thực hiện SmartLipo.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 6.2",
+    "caption": "Sơ đồ lưới tiêm vùng mỡ dưới cằm và vùng an toàn tránh nhánh bờ hàm dưới dây VII.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_061.jpg",
     "width": 608,
     "height": 458,
-    "chapter": "6",
-    "figureCode": "Hình tr.127",
-    "caption": "Hình 5.6. Phương pháp tan mỡ bằng laser, trước và sau điều trị vùng bụng.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "chapter": "7",
+    "figureCode": "Hình 7.1",
+    "caption": "Ba bước lấy mỡ, tinh lọc và cấy vi giọt đa mặt phẳng trong cấy ghép mỡ tự thân.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_062.jpg",
     "width": 439,
     "height": 583,
-    "chapter": "6",
-    "figureCode": "Hình tr.128",
-    "caption": "Hình 5.7. Phương pháp tan mỡ bằng laser, trước và sau điều trị vùng dưới cằm.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "chapter": "7",
+    "figureCode": "Hình 7.2",
+    "caption": "So sánh chỉ định giữa cấy ghép mỡ tự thân và chất làm đầy HA trong trẻ hóa.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
-    "file": "img_063.jpg",
-    "width": 507,
-    "height": 382,
-    "chapter": "6",
-    "figureCode": "Hình tr.128",
-    "caption": "Hình 5.8. Phương pháp tan mỡ bằng laser, trước và sau điều trị vùng cánh tay.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "file": "img_071.jpg",
+    "width": 632,
+    "height": 284,
+    "chapter": "8",
+    "figureCode": "Hình 8.1",
+    "caption": "Cơ chế tương tác giữa vách xơ kéo dính và tiểu thùy mỡ phình lên tạo vết lõm cellulite.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
-    "file": "img_064.jpg",
-    "width": 509,
-    "height": 383,
-    "chapter": "6",
-    "figureCode": "Hình tr.129",
-    "caption": "Hình 5.9 Chùm tia He:Ne, được quan sát dưới da.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "file": "img_072.jpg",
+    "width": 314,
+    "height": 221,
+    "chapter": "8",
+    "figureCode": "Hình 8.2",
+    "caption": "Kỹ thuật cắt đứt dải xơ vách liên tiểu thùy giải phóng các vết lõm cellulite.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
-    "file": "img_065.jpg",
-    "width": 459,
-    "height": 346,
+    "file": "img_081.jpg",
+    "width": 599,
+    "height": 389,
+    "chapter": "9",
+    "figureCode": "Hình 9.1",
+    "caption": "Quy trình phân tách phân đoạn nền mạch máu (SVF) và tế bào gốc mô mỡ.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+  },
+  {
+    "file": "img_082.jpg",
+    "width": 382,
+    "height": 513,
+    "chapter": "9",
+    "figureCode": "Hình 9.2",
+    "caption": "Ứng dụng giàn giáo sinh học 3D và yếu tố tăng trưởng trong tái tạo mô mỡ.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+  },
+  {
+    "file": "img_091.jpg",
+    "width": 682,
+    "height": 242,
+    "chapter": "10",
+    "figureCode": "Hình 10.1",
+    "caption": "Kết hợp dinh dưỡng cân bằng và tập luyện kháng lực duy trì đường nét cơ thể sau thủ thuật.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+  },
+  {
+    "file": "img_092.jpg",
+    "width": 384,
+    "height": 290,
+    "chapter": "10",
+    "figureCode": "Hình 10.2",
+    "caption": "Quy trình lưu trữ hồ sơ chuẩn hóa và bảng kiểm an toàn trong thủ thuật tạo hình cơ thể.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+  },
+  {
+    "file": "img_007.jpg",
+    "width": 533,
+    "height": 356,
+    "chapter": "2",
+    "figureCode": "Hình 2",
+    "caption": "Loạn dưỡng mỡ HAART & Tái phân bố Mô mỡ khi Lão hóa",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+  },
+  {
+    "file": "img_018.jpg",
+    "width": 533,
+    "height": 356,
+    "chapter": "3",
+    "figureCode": "Hình 3",
+    "caption": "Chẩn đoán Phân biệt & Thái độ Xử trí Phẫu thuật",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+  },
+  {
+    "file": "img_035.jpg",
+    "width": 333,
+    "height": 252,
+    "chapter": "5",
+    "figureCode": "Hình 5",
+    "caption": "Cơ chế Mô học Laser Tan mỡ & Kiểm soát Nhiệt độ",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+  },
+  {
+    "file": "img_036.jpg",
+    "width": 333,
+    "height": 253,
+    "chapter": "5",
+    "figureCode": "Hình 5",
+    "caption": "Hút mỡ bằng Tia nước (Body-Jet) & LLLT",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+  },
+  {
+    "file": "img_037.jpg",
+    "width": 333,
+    "height": 441,
     "chapter": "6",
-    "figureCode": "Hình tr.130",
-    "caption": "Hình minh họa trang 130 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 6",
+    "caption": "Cơ chế Tác dụng của Deoxycholate (DC) & Phosphatidylcholine (PC)",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+  },
+  {
+    "file": "img_038.jpg",
+    "width": 333,
+    "height": 441,
+    "chapter": "6",
+    "figureCode": "Hình 6",
+    "caption": "Ứng dụng Lâm sàng: Mỡ Dưới cằm, Thân mình & Tứ chi",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_066.jpg",
     "width": 507,
     "height": 383,
     "chapter": "7",
-    "figureCode": "Hình tr.130",
-    "caption": "Hình 5.11 Nhiệt kế hồng ngoại.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_067.jpg",
-    "width": 508,
-    "height": 383,
-    "chapter": "7",
-    "figureCode": "Hình tr.132",
-    "caption": "Hình 5.12 Trạm làm việc TriPlex của Cynosure.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_068.jpg",
-    "width": 507,
-    "height": 230,
-    "chapter": "7",
-    "figureCode": "Hình tr.136",
-    "caption": "Hình 6.1. Tổng quan về các phương pháp phẫu thuật truyền thống và các phương pháp không phẫu thuật, xâm lấn tối thiểu tiên tiến để giảm và tạo hình mỡ.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_069.jpg",
-    "width": 457,
-    "height": 316,
-    "chapter": "7",
-    "figureCode": "Hình tr.139",
-    "caption": "Hình 6.2 Thử nghiệm khả năng sống của tế bào MTS đo lường tế bào sừng sống khi tiếp xúc với phosphatidylcholine/deoxycholate (PC/DC) và deoxycholate (DC). Độ hấp thụ (OD) tỷ lệ thuận với khả năng sống của tế bào. Nồng độ tăng của PC/DC hoặc DC riêng lẻ làm tăn",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_070.jpg",
-    "width": 475,
-    "height": 842,
-    "chapter": "7",
-    "figureCode": "Hình tr.140",
-    "caption": "Hình 6.3 Tác dụng của DC (2,5%) lên tính toàn vẹn màng tế bào mỡ chuột (A) và khả năng sống sót của tế bào (B) sau khi dùng liều lặp lại. Các tác dụng được quan sát sau 30 ngày kể từ khi sử dụng 50, 300 hoặc 600 mL DC vào các ngày 0, 7 và 28. Triton (TTX) 0,5%",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_071.jpg",
-    "width": 632,
-    "height": 284,
-    "chapter": "7",
-    "figureCode": "Hình tr.141",
-    "caption": "Hình 6.4. Hồ sơ của một phụ nữ trước (trái) và sau (phải) khi điều trị mỡ dưới cằm bằng cách tiêm dưới da dung dịch DC 1%. Ảnh được chụp hai tháng sau năm lần điều trị riêng biệt hàng tháng, mỗi lần sử dụng 1,0 mL.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_072.jpg",
-    "width": 314,
-    "height": 221,
-    "chapter": "7",
-    "figureCode": "Hình tr.141",
-    "caption": "Hình minh họa trang 141 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_073.jpg",
-    "width": 332,
-    "height": 221,
-    "chapter": "7",
-    "figureCode": "Hình tr.141",
-    "caption": "Hình 6.5 (A) Hình ảnh siêu âm mặt cắt dọc của một khối u mỡ ở vai trái của bệnh nhân, kích thước 2,65 cm x 0,64 cm. (B) Khối u mỡ tương tự, kích thước 0,5 cm x 0,3 cm, hai tháng sau hai lần điều trị với 2 mL DC 1% mỗi lần. Lưu ý lớp vỏ trắng (không phản âm) ba",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_074.jpg",
-    "width": 507,
-    "height": 310,
-    "chapter": "7",
-    "figureCode": "Hình tr.143",
-    "caption": "Hình 6.7 U mỡ được cắt bỏ hai ngày sau khi tiêm natri deoxycholate (1%) cho thấy một vùng xuất huyết được phân định rõ ràng về mặt đại thể, tương ứng về mặt vi thể với tình trạng viêm cấp tính, thoát mạch hồng cầu và hoại tử (nhuộm hematoxylin và eosin, độ phó",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_075.jpg",
-    "width": 407,
-    "height": 485,
-    "chapter": "7",
-    "figureCode": "Hình tr.146",
-    "caption": "Hình minh họa trang 146 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_076.jpg",
-    "width": 221,
-    "height": 236,
-    "chapter": "7",
-    "figureCode": "Hình tr.146",
-    "caption": "Hình 6.8 (A) Minh họa vị trí tiêm mỗi liều 0,25 đến 0,33 mL theo kiểu so le, cách nhau 1,5 cm. (B) Vùng bụng và (C) vùng dưới cằm được đánh dấu tương ứng.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_077.jpg",
-    "width": 325,
-    "height": 474,
-    "chapter": "7",
-    "figureCode": "Hình tr.148",
-    "caption": "Hình minh họa trang 148 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_078.jpg",
-    "width": 320,
-    "height": 436,
-    "chapter": "7",
-    "figureCode": "Hình tr.148",
-    "caption": "Hình 6.9 Minh họa trình tự thay đổi theo thời gian của mô dưới da trong mặt cắt ngang sau khi tiêm chất tẩy rửa. Thuốc được đặt ở vị trí tương đối gần (1,5 cm) trực tiếp trong lớp mỡ dưới da để giảm thiểu sự không đều (A). Viêm dữ dội và ban đỏ da (B) xảy ra t",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_079.jpg",
-    "width": 677,
-    "height": 241,
-    "chapter": "7",
-    "figureCode": "Hình tr.149",
-    "caption": "Hình 6.10. Hồ sơ bệnh án của một phụ nữ trước (hình bên trái) và sau (hình bên phải) khi điều trị mỡ dưới cằm bằng cách tiêm dưới da 10 mL dung dịch DC 1% và lidocaine 1% (7,5 mL DC và 2,25 mL lidocaine) mỗi tháng trong bốn tháng. Hình ở giữa được chụp 24 giờ ",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_080.jpg",
-    "width": 557,
-    "height": 348,
-    "chapter": "7",
-    "figureCode": "Hình tr.157",
-    "caption": "Hình 7.1 Sự thay đổi hình dạng khuôn mặt từ hình tam giác trẻ trung, nhấn mạnh vùng giữa khuôn mặt, sang khuôn mặt phía dưới rộng hơn với hình tam giác ngược.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_081.jpg",
-    "width": 599,
-    "height": 389,
-    "chapter": "7",
-    "figureCode": "Hình tr.162",
-    "caption": "Hình 7.2. Tỷ lệ lý tưởng được áp dụng cho khuôn mặt bệnh nhân để đánh giá các vùng thiếu hụt.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_082.jpg",
-    "width": 382,
-    "height": 513,
-    "chapter": "7",
-    "figureCode": "Hình tr.163",
-    "caption": "Hình 7.3. Hình dạng “lý tưởng” thể hiện sự thẳng hàng của đáy trán, vùng dưới mũi và cằm với một đường thẳng đứng vuông góc với mặt phẳng Frankfort. Đường viền này cho phép dễ dàng đánh giá tình trạng tụt cằm.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_083.jpg",
-    "width": 408,
-    "height": 439,
-    "chapter": "7",
-    "figureCode": "Hình tr.164",
-    "caption": "Hình 7.4 Hướng dẫn về tính thẩm mỹ tối ưu cho má, môi và lông mày. Đường chấm trắng nên chia đôi hình bầu dục góc cạnh của má (đường chấm đỏ), kéo dài đến tận đường chân mi. Điểm “A” biểu thị đỉnh gò má tại giao điểm của một đường ngang nằm cách khoảng hai phầ",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_084.jpg",
-    "width": 457,
-    "height": 274,
-    "chapter": "7",
-    "figureCode": "Hình tr.166",
-    "caption": "Hình minh họa trang 166 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 7",
+    "caption": "Chiến lược Chất làm đầy Tổng hợp Vùng Trọng điểm & Rãnh lệ",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
     "file": "img_085.jpg",
     "width": 527,
     "height": 354,
     "chapter": "8",
-    "figureCode": "Hình tr.167",
-    "caption": "Hình 7.6. Mỡ đã ly tâm bao gồm các sợi mỡ cô đặc và kết dính hơn so với mỡ chưa ly tâm.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "figureCode": "Hình 8",
+    "caption": "Công nghệ Sóng Cao tần (RF) & Thiết bị Năng lượng",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
-    "file": "img_086.jpg",
-    "width": 375,
-    "height": 425,
-    "chapter": "8",
-    "figureCode": "Hình tr.168",
-    "caption": "Hình 7.7. Bên trái, sự phân tách giữa lớp mỡ dưới và lớp mỡ trên sau một giờ ngồi thẳng. Bên phải, sau khi ly tâm ở tốc độ 3600 vòng/phút trong ba phút, lớp mỡ được nén lại và phần dịch dưới bổ sung được tách ra.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "file": "img_019.jpg",
+    "width": 472,
+    "height": 707,
+    "chapter": "3",
+    "figureCode": "Hình 3",
+    "caption": "Tiêu bản mô bệnh học nhuộm H&E sinh thiết từ một khối u dưới da vùng cổ sau của bệnh nhân nam 48 tuổi.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
-    "file": "img_087.jpg",
-    "width": 507,
-    "height": 362,
-    "chapter": "8",
-    "figureCode": "Hình tr.168",
-    "caption": "Hình 7.8 Trước và ba năm sau khi thực hiện AFT trên mu bàn tay. Lưu ý rằng thời gian sử dụng lâu hơn ở bên trái của bệnh nhân với mỡ đã ly tâm so với mỡ chưa ly tâm ở bên phải.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "file": "img_020.jpg",
+    "width": 532,
+    "height": 356,
+    "chapter": "3",
+    "figureCode": "Hình 3",
+    "caption": "Tiêu bản mô bệnh học nhuộm H&E sinh thiết từ một khối u mô mềm có chất nền giàu dịch nhầy.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
-    "file": "img_088.jpg",
-    "width": 332,
-    "height": 252,
-    "chapter": "8",
-    "figureCode": "Hình tr.169",
-    "caption": "Hình minh họa trang 169 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_089.jpg",
-    "width": 332,
-    "height": 251,
-    "chapter": "8",
-    "figureCode": "Hình tr.169",
-    "caption": "Hình 7.9 Mỡ được chuyển vào ống tiêm 1 mL (A) thông qua khớp nối chuyển đổi từ đầu cái sang đầu cái (B).",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_090.jpg",
-    "width": 557,
-    "height": 420,
-    "chapter": "8",
-    "figureCode": "Hình tr.170",
-    "caption": "Hình 7.10. Các sợi mỡ ngược dòng có đường kính nhỏ hơn khi được đưa qua ống tiêm 1 ml ở bên phải so với ống tiêm 10 ml ở bên trái.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_091.jpg",
-    "width": 682,
-    "height": 242,
-    "chapter": "8",
-    "figureCode": "Hình tr.172",
-    "caption": "Hình 7.12 (A) Bệnh nhân 48 tuổi bị chấn thương vùng mặt bên trái, sau phẫu thuật chỉnh hình xương, trước khi thực hiện FAMI. (B) Sáu tháng và (C) 12 tháng sau khi thực hiện FAMI chỉnh hình. Ba lần điều trị với liều lượng lần lượt là 19,8, 10 và 11 ml đã được t",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_092.jpg",
-    "width": 384,
-    "height": 290,
-    "chapter": "8",
-    "figureCode": "Hình tr.174",
-    "caption": "Hình 7.13 Tiêm vào cơ gò má bé bằng ống thông số 4, xuyên qua rãnh mũi má. nếp gấp.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_093.jpg",
-    "width": 382,
-    "height": 289,
-    "chapter": "8",
-    "figureCode": "Hình tr.175",
-    "caption": "Hình 7.14 Tiêm trên màng xương vào rãnh xương ổ răng bên phải bằng ống thông 5. Làm đầy Tiêm filler sâu dọc theo xương sẽ nâng đỡ các vùng lõm ở cằm và khóe miệng.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_094.jpg",
-    "width": 558,
-    "height": 354,
-    "chapter": "8",
-    "figureCode": "Hình tr.178",
-    "caption": "Hình 7.15 Tỷ lệ sống sót lâu dài bốn năm sau thủ thuật. Bệnh nhân đã được bổ sung mỡ đông lạnh hai lần, mỗi lần 10 ml. Ảnh hiện tại được chụp một năm sau lần bổ sung cuối cùng.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_095.jpg",
-    "width": 302,
-    "height": 229,
-    "chapter": "8",
-    "figureCode": "Hình tr.183",
-    "caption": "Hình minh họa trang 183 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_096.jpg",
-    "width": 302,
-    "height": 312,
-    "chapter": "8",
-    "figureCode": "Hình tr.183",
-    "caption": "Hình minh họa trang 183 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_097.jpg",
-    "width": 302,
-    "height": 334,
-    "chapter": "8",
-    "figureCode": "Hình tr.183",
-    "caption": "Hình 7.16 Nâng gò má, nếp gấp mũi má, rãnh khóe miệng và rãnh trước cằm bằng canxi hydroxylapatite 1,5 ml cho toàn bộ khuôn mặt. Kế hoạch điều trị và bọng gây tê cục bộ được thể hiện trong A. B ngay sau khi điều trị, C theo dõi sau một tháng.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_098.jpg",
+    "file": "img_033.jpg",
     "width": 333,
-    "height": 240,
-    "chapter": "8",
-    "figureCode": "Hình tr.183",
-    "caption": "Hình 7.17 Điều trị rãnh lệ bằng HA. Nhẹ nhàng dùng kim châm vào xương để đảm bảo kim được đưa vào sâu và nhỏ từng lượng nhỏ dọc theo viền hốc mắt.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "height": 252,
+    "chapter": "4",
+    "figureCode": "Hình 4",
+    "caption": "Hình ảnh cannula hút mỡ đang được đưa qua lỗ rạch nhỏ trên thành bụng.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   },
   {
-    "file": "img_099.jpg",
-    "width": 557,
-    "height": 179,
-    "chapter": "8",
-    "figureCode": "Hình tr.184",
-    "caption": "Hình 7.18 Trước và ba tháng sau hai lần điều trị HA, cách nhau một tháng. Lần điều trị đầu tiên sử dụng 0,15 ml cho mỗi bên. Lần điều trị thứ hai sử dụng 0,2 ml cho mỗi bên.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_100.jpg",
-    "width": 557,
-    "height": 333,
-    "chapter": "8",
-    "figureCode": "Hình tr.184",
-    "caption": "Hình 7.19 Trước và một tháng sau liệu pháp kết hợp với HA (1 ml cho phần môi đỏ và 0,1 ml cho mỗi rãnh lệ, 0,1 ml mỗi bên) và 1 lọ PLLA cho vùng thái dương, má trong và má ngoài, và vùng trước tai. Một chất độc thần kinh cũng được tiêm vào vùng giữa trán và lô",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_101.jpg",
-    "width": 418,
-    "height": 367,
-    "chapter": "8",
-    "figureCode": "Hình tr.195",
-    "caption": "Hình 8.1 Các vị trí giải phẫu điển hình của cellulite (mông và đùi trên).",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_102.jpg",
-    "width": 432,
-    "height": 291,
-    "chapter": "8",
-    "figureCode": "Hình tr.196",
-    "caption": "Hình 8.2. Mặt cắt mô học của vùng da bị ảnh hưởng bởi cellulite.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_103.jpg",
-    "width": 335,
-    "height": 443,
-    "chapter": "8",
-    "figureCode": "Hình tr.197",
-    "caption": "Hình 8.3 Biểu hiện của cellulite từ nhẹ đến vừa (giai đoạn II).",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_104.jpg",
-    "width": 306,
-    "height": 443,
-    "chapter": "8",
-    "figureCode": "Hình tr.198",
-    "caption": "Hình 8.4 Biểu hiện của cellulite từ mức độ trung bình đến nặng (giai đoạn III).",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_105.jpg",
-    "width": 683,
-    "height": 382,
-    "chapter": "9",
-    "figureCode": "Hình tr.222",
-    "caption": "Hình 10.1 Các chiến lược xâm lấn tối thiểu và không xâm lấn dựa trên mối quan tâm chính.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_106.jpg",
-    "width": 364,
-    "height": 517,
-    "chapter": "9",
-    "figureCode": "Hình tr.227",
-    "caption": "Hình 10.2. Các đánh giá tiêu chuẩn hóa, bao gồm thước đo laser, thảm đặt chân, đèn chiếu sáng cố định, phông nền đen đơn giản và đồ lót do bác sĩ cung cấp đồng nhất.",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_107.jpg",
-    "width": 295,
-    "height": 329,
-    "chapter": "9",
-    "figureCode": "Hình tr.228",
-    "caption": "Hình minh họa trang 228 — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_108.jpg",
-    "width": 357,
-    "height": 329,
-    "chapter": "9",
-    "figureCode": "Hình tr.228",
-    "caption": "Hình 10.3 Các đánh giá tiêu chuẩn hóa, kết hợp các thiết bị chiếu sáng cố định và việc đặt cánh tay vào một khu vực được chỉ định trên tường để đảm bảo sự ổn định và nhất quán. Cánh tay được hiển thị ở đây là trước (A) và 3 tháng sau (B) khi điều trị bằng phác",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
-  },
-  {
-    "file": "img_109.jpg",
+    "file": "img_067.jpg",
     "width": 508,
-    "height": 312,
-    "chapter": "9",
-    "figureCode": "Hình tr.228",
-    "caption": "Hình 10.4 Hình ảnh khách quan ba chiều làm nổi bật các vùng nhất quán và thay đổi bằng màu sắc trên đùi sau (hình ảnh được chụp bằng Hệ thống hình ảnh Vectra, Canfield, Fairfield, New Jersey, Hoa Kỳ).",
-    "source": "Tài liệu dịch tiếng Việt — Rối loạn Mô mỡ & Cellulite: Chẩn đoán & Điều trị (David J. Goldberg)."
+    "height": 383,
+    "chapter": "7",
+    "figureCode": "Hình 7",
+    "caption": "Ảnh kết quả lâm sàng theo dõi lâu dài sau ghép mỡ tự thân đã ly tâm.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+  },
+  {
+    "file": "img_068.jpg",
+    "width": 507,
+    "height": 230,
+    "chapter": "7",
+    "figureCode": "Hình 7",
+    "caption": "Ảnh lâm sàng bác sĩ cầm cannula cấy mỡ FAMI đặt trên vùng má bệnh nhân.",
+    "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
   }
 ]

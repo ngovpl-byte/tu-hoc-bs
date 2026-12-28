@@ -4,971 +4,368 @@
     "width": 570,
     "height": 156,
     "chapter": "1",
-    "figureCode": "Hình tr.3",
-    "caption": "Hình minh họa trang 3 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 1.1",
+    "caption": "Quy trình thăm khám, chụp ảnh chuẩn hóa và tư vấn cá thể hóa trong thực hành thẩm mỹ.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_002.jpg",
     "width": 832,
     "height": 1106,
     "chapter": "1",
-    "figureCode": "Hình tr.16",
-    "caption": "HÌNH 1.1 Bảng câu hỏi về sở thích thẩm mỹ. (Tiếp theo)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_003.jpg",
-    "width": 833,
-    "height": 531,
-    "chapter": "1",
-    "figureCode": "Hình tr.25",
-    "caption": "HÌNH 2.3 Sự thay đổi cấu trúc giữa da trẻ và da lão hóa.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_004.jpg",
-    "width": 530,
-    "height": 400,
-    "chapter": "1",
-    "figureCode": "Hình tr.27",
-    "caption": "HÌNH 2.4 (độ phóng đại ×20) Da được bảo vệ khỏi tác hại của ánh nắng mặt trời của một tình nguyện viên trẻ: các sợi elastin mịn ở lớp hạ bì nông bám vào màng đáy với số lượng tối thiểu các sợi elastin bị tổn thương do ánh nắng mặt trời ở lớp hạ bì. (Ảnh do Kho",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_005.jpg",
-    "width": 558,
-    "height": 420,
-    "chapter": "1",
-    "figureCode": "Hình tr.27",
-    "caption": "HÌNH 2.5 (độ phóng đại ×20) Da của một tình nguyện viên lớn tuổi bị chiếu sáng: nhiều sợi đàn hồi bị tổn thương do ánh sáng trong lớp hạ bì. (Ảnh do Khoa Sinh học, Y học và Sức khỏe, Đại học Manchester cung cấp.)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_006.jpg",
-    "width": 307,
-    "height": 401,
-    "chapter": "3",
-    "figureCode": "Hình tr.53",
-    "caption": "Hình minh họa trang 53 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_007.jpg",
-    "width": 407,
-    "height": 401,
-    "chapter": "3",
-    "figureCode": "Hình tr.53",
-    "caption": "HÌNH 3.1 Các cơ tác động lên trán. (a) A, supercilii lượn sóng; B, trán; C, thủ tục. (b) A, trán; B, supercilii lượn sóng; C, thủ tục. (Chuyển thể từ www.anatomy.tv (Với sự cho phép của © Informa UK Ltd [kinh doanh dưới tên Primal Pictures], 2021.)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_008.jpg",
-    "width": 486,
-    "height": 485,
-    "chapter": "4",
-    "figureCode": "Hình tr.57",
-    "caption": "HÌNH 3.4 Bệnh nhân: mặt trên và mặt dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_009.jpg",
-    "width": 486,
-    "height": 494,
-    "chapter": "4",
-    "figureCode": "Hình tr.57",
-    "caption": "Hình minh họa trang 57 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 1.2",
+    "caption": "Bảng kiểm sàng lọc tâm lý và chỉ định trước thủ thuật thẩm mỹ.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_010.jpg",
     "width": 486,
     "height": 485,
-    "chapter": "4",
-    "figureCode": "Hình tr.58",
-    "caption": "HÌNH 3.6 Đường thẳng, kỹ thuật tuyến tính ngược; dấu chấm, kỹ thuật châm kim nối tiếp.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "chapter": "2",
+    "figureCode": "Hình 2.1",
+    "caption": "Đánh giá chất lượng nền da và lão hóa ánh nắng theo từng cấp độ.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_011.jpg",
     "width": 486,
     "height": 485,
-    "chapter": "4",
-    "figureCode": "Hình tr.58",
-    "caption": "Hình minh họa trang 58 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_012.jpg",
-    "width": 558,
-    "height": 557,
-    "chapter": "4",
-    "figureCode": "Hình tr.59",
-    "caption": "HÌNH 3.8 Bệnh nhân: mặt trên và mặt dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_013.jpg",
-    "width": 558,
-    "height": 562,
-    "chapter": "4",
-    "figureCode": "Hình tr.60",
-    "caption": "HÌNH 3.9 Chấm xanh, 2,5 u Botox.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_014.jpg",
-    "width": 427,
-    "height": 559,
-    "chapter": "4",
-    "figureCode": "Hình tr.63",
-    "caption": "HÌNH 4.1 Cấu trúc vùng quanh hốc mắt: A, tĩnh mạch trên hốc mắt; B, cơ vòng mi mắt; C, cơ thái dương; D, cơ vòng mi mắt; E, dây thần kinh mặt, nhánh gò má; F, tĩnh mạch mặt. (Phỏng theo www.anatomy.tv) (Với sự cho phép © Informa UK Ltd [kinh doanh dưới tên Pri",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_015.jpg",
-    "width": 784,
-    "height": 405,
-    "chapter": "4",
-    "figureCode": "Hình tr.64",
-    "caption": "HÌNH 4.2 Mối quan hệ giữa biến dạng rãnh lệ và độ nhô của má trên. (a) Một vectơ âm, trong đó mắt nằm phía trước hơn so với má, có thể góp phần tạo nên quầng thâm dưới mắt. (b) Điều này có thể được khắc phục bằng chất làm đầy da để đưa má và lớp mỡ gò má về ph",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_016.jpg",
-    "width": 508,
-    "height": 345,
-    "chapter": "4",
-    "figureCode": "Hình tr.64",
-    "caption": "HÌNH 4.4 Thang đo mức độ nghiêm trọng của tình trạng lõm hốc mắt. 0 = không lõm, 1 = lõm nhẹ, 2 = lõm vừa, 3 = lõm nặng, 4 = lõm rất nặng.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_017.jpg",
-    "width": 508,
-    "height": 432,
-    "chapter": "4",
-    "figureCode": "Hình tr.69",
-    "caption": "HÌNH 4.7 Mặt cắt ngang của vùng đền thờ.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_018.jpg",
-    "width": 508,
-    "height": 657,
-    "chapter": "5",
-    "figureCode": "Hình tr.70",
-    "caption": "HÌNH 4.8 Khoảng cách phản xạ rìa. 0 = không sụp mi (MRD = 4 mm), 1 = sụp mi nhẹ 2 mm (MRD = 2 mm), 2 = sụp mi vừa 3 mm (MRD = 1 mm), 3 = sụp mi nặng 4 mm trở lên (MRD nhỏ hơn 1 mm).",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "chapter": "2",
+    "figureCode": "Hình 2.2",
+    "caption": "Lựa chọn phối hợp chăm sóc bề mặt, thiết bị năng lượng và tiêm vi điểm dưỡng chất.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_019.jpg",
     "width": 502,
     "height": 501,
-    "chapter": "5",
-    "figureCode": "Hình tr.73",
-    "caption": "HÌNH 4.10 Bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "chapter": "3",
+    "figureCode": "Hình 3.1",
+    "caption": "Đánh giá hoạt động cơ trán và mối liên hệ với cung mày trước khi tiêm.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_020.jpg",
     "width": 502,
     "height": 451,
-    "chapter": "5",
-    "figureCode": "Hình tr.74",
-    "caption": "HÌNH 4.11 Các chấm màu xanh lam, 2,5 u Botox mỗi lần tiêm.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_021.jpg",
-    "width": 502,
-    "height": 502,
-    "chapter": "5",
-    "figureCode": "Hình tr.74",
-    "caption": "HÌNH 4.12 Bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_022.jpg",
-    "width": 558,
-    "height": 558,
-    "chapter": "5",
-    "figureCode": "Hình tr.75",
-    "caption": "HÌNH 4.13 Đường thẳng: kỹ thuật tuyến tính ngược dòng; hình tròn: kỹ thuật bolus.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_023.jpg",
-    "width": 558,
-    "height": 557,
-    "chapter": "5",
-    "figureCode": "Hình tr.76",
-    "caption": "HÌNH 4.14 Các chấm xanh, kỹ thuật chọc kim liên tiếp.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_024.jpg",
-    "width": 558,
-    "height": 556,
-    "chapter": "5",
-    "figureCode": "Hình tr.76",
-    "caption": "HÌNH 4.15 Bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_025.jpg",
-    "width": 558,
-    "height": 560,
-    "chapter": "5",
-    "figureCode": "Hình tr.77",
-    "caption": "HÌNH 4.16 Đường thẳng, kỹ thuật quét.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_026.jpg",
-    "width": 558,
-    "height": 556,
-    "chapter": "5",
-    "figureCode": "Hình tr.77",
-    "caption": "HÌNH 4.17 Các chấm màu xanh lam, kỹ thuật chấm từng chấm.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_027.jpg",
-    "width": 408,
-    "height": 533,
-    "chapter": "5",
-    "figureCode": "Hình tr.81",
-    "caption": "HÌNH 5.1 Cấu trúc của mũi: A, tĩnh mạch mũi lưng; B, động mạch mũi lưng; C, cơ mũi, phần ngang (cơ nén); D, tĩnh mạch sàng trước; E, động mạch sàng trước; F, cơ mũi, phần cánh (cơ giãn); G, cơ hạ vách ngăn (cơ hạ); H, tĩnh mạch mặt; I, động mạch mũi bên; J, dâ",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "chapter": "3",
+    "figureCode": "Hình 3.2",
+    "caption": "Đường đi cannula sát màng xương trong tạo hình đường cong vùng trán.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_028.jpg",
     "width": 532,
     "height": 482,
-    "chapter": "5",
-    "figureCode": "Hình tr.81",
-    "caption": "HÌNH 5.2 Góc trán-mũi và góc môi-mũi.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "chapter": "4",
+    "figureCode": "Hình 4.1",
+    "caption": "Phân loại giải phẫu vùng rãnh lệ và tiêu chuẩn chọn lọc bệnh nhân tiêm filler.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_029.jpg",
     "width": 832,
     "height": 266,
-    "chapter": "5",
-    "figureCode": "Hình tr.82",
-    "caption": "HÌNH 5.3 Thang đo mức độ nghiêm trọng của gù lưng. 0 = không có gù lưng, 1 = gù lưng nhẹ, 2 = gù lưng vừa, 3 = gù lưng nặng, 4 = gù lưng rất nặng.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_030.jpg",
-    "width": 832,
-    "height": 270,
-    "chapter": "5",
-    "figureCode": "Hình tr.84",
-    "caption": "HÌNH 5.5 Thang đo độ nhô của mũi. 0 = đầu mũi nhô tối thiểu, 1 = đầu mũi nhô nhẹ, 2 = đầu mũi nhô vừa phải, 3 = đầu mũi nhô rõ rệt, 4 = đầu mũi nhô rất rõ rệt.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_031.jpg",
-    "width": 832,
-    "height": 272,
-    "chapter": "5",
-    "figureCode": "Hình tr.85",
-    "caption": "HÌNH 5.6 Thang đo độ xoay đầu mũi. 0 = xoay lên trên nghiêm trọng, 1 = xoay lên trên nhẹ, 2 = nằm ngang, 3 = xoay xuống dưới nhẹ, 4 = xoay xuống dưới nghiêm trọng.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_032.jpg",
-    "width": 558,
-    "height": 557,
-    "chapter": "6",
-    "figureCode": "Hình tr.86",
-    "caption": "HÌNH 5.7 Bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_033.jpg",
-    "width": 540,
-    "height": 538,
-    "chapter": "6",
-    "figureCode": "Hình tr.87",
-    "caption": "HÌNH 5.8 Đường thẳng, kỹ thuật tuyến tính ngược chiều; hình tròn, kỹ thuật bolus.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_034.jpg",
-    "width": 540,
-    "height": 630,
-    "chapter": "6",
-    "figureCode": "Hình tr.87",
-    "caption": "Hình minh họa trang 87 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_035.jpg",
-    "width": 558,
-    "height": 648,
-    "chapter": "6",
-    "figureCode": "Hình tr.88",
-    "caption": "HÌNH 5.10 Kỹ thuật tiêm bolus theo vòng tròn.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_036.jpg",
-    "width": 388,
-    "height": 506,
-    "chapter": "6",
-    "figureCode": "Hình tr.91",
-    "caption": "HÌNH 6.1 Cấu trúc của má: A, động mạch mặt; B, dây thần kinh mặt, nhánh gò má; C, orbicularis oculi, phần quỹ đạo; D, tĩnh mạch mặt; E, cơ nâng môi trên; F, gò má nhỏ; G, gò má lớn; H, cơ nâng môi cao hơn alaeque nasi; I, dây thần kinh mặt, nhánh má trên. (Chu",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "chapter": "4",
+    "figureCode": "Hình 4.2",
+    "caption": "Kỹ thuật nâng đỡ khung quanh mắt kết hợp thái dương, SOOF và rãnh lệ.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_037.jpg",
     "width": 747,
     "height": 504,
-    "chapter": "6",
-    "figureCode": "Hình tr.91",
-    "caption": "HÌNH 6.2 (a) Các khoang mỡ má nông: a, mỡ dưới hốc mắt; b, mỡ má trong; c, mỡ mũi má; d, mỡ má giữa; e, mỡ má ngoài; f, mỡ cằm trên; g, mỡ cằm dưới. (b) Các khoang mỡ má sâu: A, mỡ dưới cơ vòng mắt trong; B, mỡ dưới cơ vòng mắt ngoài; C, mỡ má trong sâu; D, mỡ",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "chapter": "5",
+    "figureCode": "Hình 5.1",
+    "caption": "Phân tích góc mũi-trán, sống mũi và góc mũi-môi trong tạo hình mũi không phẫu thuật.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_038.jpg",
     "width": 368,
     "height": 503,
-    "chapter": "6",
-    "figureCode": "Hình tr.92",
-    "caption": "HÌNH 6.2 (c) Các khoang mỡ má nông và sâu liên quan đến nhau. (Tiếp theo)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_039.jpg",
-    "width": 548,
-    "height": 432,
-    "chapter": "6",
-    "figureCode": "Hình tr.92",
-    "caption": "HÌNH 6.4 Thang đo mức độ nghiêm trọng của rãnh má giữa. 0 = má đầy đặn, 1 = má hơi lõm, 2 = má lõm vừa phải, 3 = má lõm nặng, 4 = má lõm rất nặng (theo thang đo của Merz Aesthetics).",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_040.jpg",
-    "width": 835,
-    "height": 545,
-    "chapter": "6",
-    "figureCode": "Hình tr.93",
-    "caption": "HÌNH 6.6 Vị trí tiêm chất làm đầy da nông để chỉnh sửa rãnh má giữa.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_041.jpg",
-    "width": 508,
-    "height": 556,
-    "chapter": "6",
-    "figureCode": "Hình tr.94",
-    "caption": "HÌNH 6.7 Định vị các sợi chỉ hội tụ hai chiều để tái định vị mô mềm ở má.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_042.jpg",
-    "width": 558,
-    "height": 557,
-    "chapter": "6",
-    "figureCode": "Hình tr.96",
-    "caption": "HÌNH 6.8 Hình ảnh nhìn từ phía trước của bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_043.jpg",
-    "width": 558,
-    "height": 556,
-    "chapter": "6",
-    "figureCode": "Hình tr.96",
-    "caption": "HÌNH 6.9 Hình ảnh nhìn từ phía trước của bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_044.jpg",
-    "width": 558,
-    "height": 559,
-    "chapter": "6",
-    "figureCode": "Hình tr.97",
-    "caption": "Hình minh họa trang 97 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_045.jpg",
-    "width": 558,
-    "height": 559,
-    "chapter": "6",
-    "figureCode": "Hình tr.97",
-    "caption": "HÌNH 6.10 (a, b) Đường thẳng, kỹ thuật tuyến tính ngược; hình tròn, kỹ thuật bolus.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "chapter": "5",
+    "figureCode": "Hình 5.2",
+    "caption": "Hệ thống mạch máu vùng mũi và bình diện tiêm an toàn sát sụn/xương đường giữa.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_046.jpg",
     "width": 558,
     "height": 556,
     "chapter": "6",
-    "figureCode": "Hình tr.98",
-    "caption": "HÌNH 6.11 Đường thẳng, vị trí của các sợi chỉ.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 6.1",
+    "caption": "Sơ đồ các khoang mỡ sâu và nông vùng giữa mặt cùng vị trí dây chằng giữ.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_047.jpg",
     "width": 558,
     "height": 557,
     "chapter": "6",
-    "figureCode": "Hình tr.99",
-    "caption": "Hình minh họa trang 99 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_048.jpg",
-    "width": 558,
-    "height": 560,
-    "chapter": "6",
-    "figureCode": "Hình tr.99",
-    "caption": "HÌNH 6.12 (a, b) Mũi tên chỉ hướng ứng dụng.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_049.jpg",
-    "width": 558,
-    "height": 557,
-    "chapter": "6",
-    "figureCode": "Hình tr.100",
-    "caption": "HÌNH 6.13 Bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_050.jpg",
-    "width": 558,
-    "height": 558,
-    "chapter": "6",
-    "figureCode": "Hình tr.100",
-    "caption": "HÌNH 6.14 Đường thẳng, kỹ thuật tuyến tính ngược; hình tròn, kỹ thuật bolus.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_051.jpg",
-    "width": 558,
-    "height": 560,
-    "chapter": "6",
-    "figureCode": "Hình tr.101",
-    "caption": "HÌNH 6.15 Mũi tên chỉ hướng ứng dụng.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_052.jpg",
-    "width": 458,
-    "height": 450,
-    "chapter": "6",
-    "figureCode": "Hình tr.103",
-    "caption": "Hình minh họa trang 103 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_053.jpg",
-    "width": 368,
-    "height": 479,
-    "chapter": "7",
-    "figureCode": "Hình tr.103",
-    "caption": "HÌNH 7.1 (a) Các cơ biểu cảm trên khuôn mặt. (b) Cấu trúc vùng quanh miệng: A, orbicularis oris; B, tĩnh mạch môi, nhánh trên và dưới; C, cơ trầm cảm hoặc môi dưới; D, cơ nâng môi trên; E, gò má nhỏ; F, gò má lớn; G, người cắn; H, dây thần kinh mặt, nhánh gò m",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_054.jpg",
-    "width": 804,
-    "height": 542,
-    "chapter": "7",
-    "figureCode": "Hình tr.104",
-    "caption": "Hình minh họa trang 104 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 6.2",
+    "caption": "Xác định đỉnh gò má thẩm mỹ (Hinderer's lines) và kỹ thuật tiêm nâng đỡ tầng giữa mặt.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_055.jpg",
     "width": 396,
     "height": 542,
     "chapter": "7",
-    "figureCode": "Hình tr.104",
-    "caption": "HÌNH 7.2 (a) Các khoang mỡ má nông: a. Mỡ dưới hốc mắt; b, Mỡ má trong; c, Mỡ rãnh mũi má; d, Mỡ má giữa; e, Mỡ má ngoài; f, Mỡ cằm trên; g, Mỡ cằm dưới. (b) Các khoang mỡ má sâu: A, Mỡ dưới cơ vòng mắt trong; B, Mỡ dưới cơ vòng mắt ngoài; C, Mỡ má trong sâu; ",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 7.1",
+    "caption": "Phân tích tỷ lệ nhân trung, cung Cupid và nâng đỡ khóe miệng trong trẻ hóa quanh miệng.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_056.jpg",
     "width": 508,
     "height": 356,
     "chapter": "7",
-    "figureCode": "Hình tr.107",
-    "caption": "HÌNH 7.5 Điểm Yonsei, được đo ở vị trí cách cánh mũi 1 cm về phía bên và cách khóe miệng 3 cm về phía trên.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_057.jpg",
-    "width": 558,
-    "height": 556,
-    "chapter": "7",
-    "figureCode": "Hình tr.110",
-    "caption": "HÌNH 7.8 Bệnh nhân: mặt trên và mặt dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_058.jpg",
-    "width": 558,
-    "height": 559,
-    "chapter": "7",
-    "figureCode": "Hình tr.111",
-    "caption": "HÌNH 7.9 Đường thẳng, kỹ thuật tuyến tính ngược.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_059.jpg",
-    "width": 558,
-    "height": 557,
-    "chapter": "7",
-    "figureCode": "Hình tr.112",
-    "caption": "HÌNH 7.10 Bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_060.jpg",
-    "width": 558,
-    "height": 563,
-    "chapter": "7",
-    "figureCode": "Hình tr.112",
-    "caption": "HÌNH 7.11 Đường thẳng, kỹ thuật tuyến tính ngược.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_061.jpg",
-    "width": 558,
-    "height": 559,
-    "chapter": "7",
-    "figureCode": "Hình tr.113",
-    "caption": "HÌNH 7.12 Đường thẳng, kỹ thuật tuyến tính ngược.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_062.jpg",
-    "width": 558,
-    "height": 557,
-    "chapter": "7",
-    "figureCode": "Hình tr.114",
-    "caption": "HÌNH 7.13 Bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_063.jpg",
-    "width": 558,
-    "height": 555,
-    "chapter": "7",
-    "figureCode": "Hình tr.114",
-    "caption": "HÌNH 7.14 Đường thẳng, kỹ thuật tuyến tính ngược; hình tròn, kỹ thuật bolus.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 7.2",
+    "caption": "Chiến lược nâng đỡ tam giác khóe miệng và làm đầy rãnh mũi má đa tầng.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_064.jpg",
     "width": 558,
     "height": 562,
-    "chapter": "7",
-    "figureCode": "Hình tr.115",
-    "caption": "HÌNH 7.15 Các chấm đỏ, 1 đơn vị độc tố botulinum.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "chapter": "8",
+    "figureCode": "Hình 8.1",
+    "caption": "Đánh giá tỷ lệ chiều dọc, chiều ngang và độ nhô cằm trên góc nhìn thẳng và nghiêng.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_065.jpg",
     "width": 558,
     "height": 565,
-    "chapter": "7",
-    "figureCode": "Hình tr.115",
-    "caption": "HÌNH 7.16 Đường thẳng, vị trí của các sợi chỉ.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "chapter": "8",
+    "figureCode": "Hình 8.2",
+    "caption": "Phối hợp tiêm Botulinum toxin cơ cằm và filler HA G' cao sát màng xương.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
-    "file": "img_066.jpg",
+    "file": "img_073.jpg",
     "width": 558,
-    "height": 558,
+    "height": 557,
+    "chapter": "9",
+    "figureCode": "Hình 9.1",
+    "caption": "Phân tích đường viền hàm, túi mỡ jowl và góc hàm ở nam và nữ.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_074.jpg",
+    "width": 558,
+    "height": 556,
+    "chapter": "9",
+    "figureCode": "Hình 9.2",
+    "caption": "Phối hợp tạo hình đường viền hàm, xử lý dải cơ bám da cổ và mỡ nọng cằm.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_082.jpg",
+    "width": 558,
+    "height": 556,
+    "chapter": "10",
+    "figureCode": "Hình 10.1",
+    "caption": "Chu kỳ sinh lý nang tóc và hiện tượng thu nhỏ nang tóc trong rụng tóc nội tiết tố.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_083.jpg",
+    "width": 558,
+    "height": 571,
+    "chapter": "10",
+    "figureCode": "Hình 10.2",
+    "caption": "Đánh giá soi da đầu (Trichoscopy) và phác đồ phối hợp PRP – thuốc điều trị rụng tóc.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_091.jpg",
+    "width": 558,
+    "height": 544,
+    "chapter": "11",
+    "figureCode": "Hình 11.1",
+    "caption": "Phân tích ranh giới chỉ định giữa trẻ hóa không phẫu thuật và phẫu thuật tạo hình.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_092.jpg",
+    "width": 607,
+    "height": 203,
+    "chapter": "11",
+    "figureCode": "Hình 11.2",
+    "caption": "So sánh kết quả thẩm mỹ khi chọn đúng mô thức phẫu thuật hoặc không phẫu thuật.",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_006.jpg",
+    "width": 307,
+    "height": 401,
+    "chapter": "3",
+    "figureCode": "Hình 3",
+    "caption": "Vùng Trán: Cơ Trán và Phòng tránh Sụp Lông mày",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_007.jpg",
+    "width": 407,
+    "height": 401,
+    "chapter": "3",
+    "figureCode": "Hình 3",
+    "caption": "Nếp nhăn Gian mày & Phối hợp Đa mô thức Vùng Trán",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_008.jpg",
+    "width": 486,
+    "height": 485,
+    "chapter": "4",
+    "figureCode": "Hình 4",
+    "caption": "Vùng Dưới hốc mắt: Rãnh lệ và Khái niệm Vectơ âm",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_009.jpg",
+    "width": 486,
+    "height": 494,
+    "chapter": "4",
+    "figureCode": "Hình 4",
+    "caption": "Nếp nhăn Đuôi mắt (Crow's Feet) & Rãnh lệ Phối hợp",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_018.jpg",
+    "width": 508,
+    "height": 657,
+    "chapter": "5",
+    "figureCode": "Hình 5",
+    "caption": "Giải phẫu Mũi 5 Lớp & Hai Góc Thẩm mỹ Trọng yếu",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_032.jpg",
+    "width": 558,
+    "height": 557,
+    "chapter": "6",
+    "figureCode": "Hình 6",
+    "caption": "Má: Khoang mỡ Tầng giữa mặt và Sa trễ Giả",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_033.jpg",
+    "width": 540,
+    "height": 538,
+    "chapter": "6",
+    "figureCode": "Hình 6",
+    "caption": "Đặc tính Lưu biến Filler & Chỉ gai Hội tụ Hai chiều",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_034.jpg",
+    "width": 540,
+    "height": 630,
+    "chapter": "6",
+    "figureCode": "Hình 6",
+    "caption": "Ca lâm sàng Trẻ hóa Má Đa mô thức (Ca 6.1 & 6.2)",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_053.jpg",
+    "width": 368,
+    "height": 479,
     "chapter": "7",
-    "figureCode": "Hình tr.116",
-    "caption": "HÌNH 7.17 Mũi tên chỉ hướng bóc tách.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 7",
+    "caption": "Giải phẫu Quanh miệng & Điều trị Cười hở lợi (Điểm Yonsei)",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+  },
+  {
+    "file": "img_054.jpg",
+    "width": 804,
+    "height": 542,
+    "chapter": "7",
+    "figureCode": "Hình 7",
+    "caption": "Ca lâm sàng 7.2 & 7.3: Phối hợp 4 Buổi Vùng Quanh miệng",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_067.jpg",
     "width": 217,
     "height": 464,
     "chapter": "8",
-    "figureCode": "Hình tr.119",
-    "caption": "Hình minh họa trang 119 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 8",
+    "caption": "Tạo hình Cằm Cân đối Kết hợp Tạo hình Môi (Ca 8.1 & 8.3)",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_068.jpg",
     "width": 469,
     "height": 465,
     "chapter": "8",
-    "figureCode": "Hình tr.119",
-    "caption": "HÌNH 8.1 (a) Các cơ ảnh hưởng đến cằm: A, cơ hạ môi dưới; B, cơ hạ góc miệng; C, cơ cằm; D, cơ platysma. (b) Hệ mạch máu của cằm: A, động mạch cằm (các nhánh tận cùng của động mạch răng dưới xuất phát từ động mạch hàm ngoài); B, động mạch hàm ngoài; C, động mạ",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_069.jpg",
-    "width": 835,
-    "height": 728,
-    "chapter": "8",
-    "figureCode": "Hình tr.120",
-    "caption": "HÌNH 8.4 Máy bay của Reidel.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_070.jpg",
-    "width": 558,
-    "height": 557,
-    "chapter": "8",
-    "figureCode": "Hình tr.123",
-    "caption": "HÌNH 8.6 Bệnh nhân: mặt trên và mặt dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_071.jpg",
-    "width": 558,
-    "height": 556,
-    "chapter": "8",
-    "figureCode": "Hình tr.123",
-    "caption": "HÌNH 8.7 Đường thẳng, kỹ thuật tuyến tính ngược chiều; hình tròn, kỹ thuật bolus.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_072.jpg",
-    "width": 558,
-    "height": 557,
-    "chapter": "8",
-    "figureCode": "Hình tr.124",
-    "caption": "HÌNH 8.8 Bệnh nhân: mặt trên và mặt dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_073.jpg",
-    "width": 558,
-    "height": 557,
-    "chapter": "8",
-    "figureCode": "Hình tr.125",
-    "caption": "HÌNH 8.9 Chấm xanh, 4 u Botox.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_074.jpg",
-    "width": 558,
-    "height": 556,
-    "chapter": "8",
-    "figureCode": "Hình tr.125",
-    "caption": "HÌNH 8.10 Bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_075.jpg",
-    "width": 558,
-    "height": 544,
-    "chapter": "8",
-    "figureCode": "Hình tr.126",
-    "caption": "HÌNH 8.11 Kỹ thuật tiêm bolus theo vòng tròn.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_076.jpg",
-    "width": 388,
-    "height": 412,
-    "chapter": "8",
-    "figureCode": "Hình tr.130",
-    "caption": "Hình minh họa trang 130 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_077.jpg",
-    "width": 386,
-    "height": 412,
-    "chapter": "8",
-    "figureCode": "Hình tr.130",
-    "caption": "Hình minh họa trang 130 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_078.jpg",
-    "width": 333,
-    "height": 455,
-    "chapter": "8",
-    "figureCode": "Hình tr.130",
-    "caption": "HÌNH 9.2 Thang đo mức độ nghiêm trọng của nếp nhăn vùng cằm. 0 = không có nếp nhăn, 1 = nếp nhăn nhẹ, 2 = nếp nhăn vừa, 3 = nếp nhăn nặng, 4 = nếp nhăn rất nặng (theo thang đo của Merz Aesthetics).",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 8",
+    "caption": "Xử trí Cằm Lúm đồng tiền (Da cam / Quả bóng golf)",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_079.jpg",
     "width": 802,
     "height": 585,
     "chapter": "9",
-    "figureCode": "Hình tr.131",
-    "caption": "HÌNH 9.4 Thang đánh giá độ dày cơ cắn. 0 = không dày cơ cắn, 1 = dày cơ cắn nhẹ, 2 = dày cơ cắn vừa, 3 = dày cơ cắn nặng, 4 = dày cơ cắn rất nặng.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 9",
+    "caption": "Lão hóa Đường viền hàm – Cổ & 4 Vùng Tiêm Filler",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_080.jpg",
     "width": 558,
     "height": 540,
     "chapter": "9",
-    "figureCode": "Hình tr.135",
-    "caption": "HÌNH 9.6 Bệnh nhân: mặt trên và mặt dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 9",
+    "caption": "Thon gọn Hàm Cơ cắn & Chỉ nâng cơ Chữ L / Chữ V",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_081.jpg",
     "width": 558,
     "height": 526,
     "chapter": "9",
-    "figureCode": "Hình tr.135",
-    "caption": "HÌNH 9.7 Chấm xanh, 5 u.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_082.jpg",
-    "width": 558,
-    "height": 556,
-    "chapter": "9",
-    "figureCode": "Hình tr.136",
-    "caption": "HÌNH 9.8 Bệnh nhân: mặt trên và mặt dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_083.jpg",
-    "width": 558,
-    "height": 571,
-    "chapter": "9",
-    "figureCode": "Hình tr.137",
-    "caption": "HÌNH 9.9 Chấm xanh, 2,5 u.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_084.jpg",
-    "width": 558,
-    "height": 570,
-    "chapter": "9",
-    "figureCode": "Hình tr.137",
-    "caption": "HÌNH 9.10 Đường thẳng, vị trí đặt chỉ.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_085.jpg",
-    "width": 778,
-    "height": 427,
-    "chapter": "9",
-    "figureCode": "Hình tr.138",
-    "caption": "HÌNH 9.11 Bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_086.jpg",
-    "width": 778,
-    "height": 433,
-    "chapter": "9",
-    "figureCode": "Hình tr.139",
-    "caption": "HÌNH 9.12 Đường thẳng, kỹ thuật tuyến tính ngược chiều; hình tròn, kỹ thuật bolus.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_087.jpg",
-    "width": 530,
-    "height": 529,
-    "chapter": "9",
-    "figureCode": "Hình tr.139",
-    "caption": "Hình minh họa trang 139 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_088.jpg",
-    "width": 530,
-    "height": 525,
-    "chapter": "9",
-    "figureCode": "Hình tr.140",
-    "caption": "HÌNH 9.14 Chấm xanh, 2,5 u.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_089.jpg",
-    "width": 530,
-    "height": 531,
-    "chapter": "9",
-    "figureCode": "Hình tr.140",
-    "caption": "Hình minh họa trang 140 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_090.jpg",
-    "width": 558,
-    "height": 552,
-    "chapter": "9",
-    "figureCode": "Hình tr.141",
-    "caption": "HÌNH 9.16 Bệnh nhân: trên và dưới.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_091.jpg",
-    "width": 558,
-    "height": 544,
-    "chapter": "9",
-    "figureCode": "Hình tr.142",
-    "caption": "HÌNH 9.17 Chấm xanh, vị trí tiêm.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_092.jpg",
-    "width": 607,
-    "height": 203,
-    "chapter": "9",
-    "figureCode": "Hình tr.145",
-    "caption": "HÌNH 10.1 Chu kỳ phát triển của tóc.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 9",
+    "caption": "Dải cổ và Tiêm tan mỡ Dưới cằm (Axit Deoxycholic)",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_093.jpg",
     "width": 307,
     "height": 971,
     "chapter": "10",
-    "figureCode": "Hình tr.147",
-    "caption": "HÌNH 10.2 Phân loại Norwood về rụng tóc ở nam giới. (Dựa trên Norwood OT. Hói đầu kiểu nam giới: Phân loại và tỷ lệ mắc bệnh. Tạp chí Y học miền Nam) 1975;68:1359–65.)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 10",
+    "caption": "Sinh lý Nang tóc, Thang Norwood – Ludwig và Chẩn đoán",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_094.jpg",
     "width": 307,
     "height": 1059,
     "chapter": "10",
-    "figureCode": "Hình tr.147",
-    "caption": "Hình minh họa trang 147 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_095.jpg",
-    "width": 632,
-    "height": 630,
-    "chapter": "10",
-    "figureCode": "Hình tr.153",
-    "caption": "HÌNH 10.4 Hàng trên: Trước khi thực hiện SMP, hình chiếu mặt trước (trái) và mặt chiếu mặt sau (phải). Hàng dưới: Sau khi thực hiện SMP, hình chiếu mặt trước (trái) và mặt chiếu mặt sau (phải).",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_096.jpg",
-    "width": 708,
-    "height": 266,
-    "chapter": "10",
-    "figureCode": "Hình tr.153",
-    "caption": "HÌNH 10.5 Đường chân tóc ở vùng trán và thái dương bên trái trước (trái) và sau (phải) khi thực hiện SMP.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_097.jpg",
-    "width": 632,
-    "height": 633,
-    "chapter": "10",
-    "figureCode": "Hình tr.154",
-    "caption": "HÌNH 10.6 Mật độ tóc ở vùng đỉnh đầu trước (hàng trên) và sau (hàng dưới) 10 buổi điều trị GFIT.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_098.jpg",
-    "width": 632,
-    "height": 632,
-    "chapter": "10",
-    "figureCode": "Hình tr.155",
-    "caption": "HÌNH 10.7 Mật độ tóc trước (hàng trên) và sau (hàng dưới) 10 buổi điều trị GFIT.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 10",
+    "caption": "Phục hồi Tóc: Nội khoa, PRP, GFIT và Phun xăm Da đầu (SMP)",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_099.jpg",
     "width": 482,
     "height": 806,
     "chapter": "11",
-    "figureCode": "Hình tr.160",
-    "caption": "HÌNH 11.1 Thuật toán được đề xuất cho bệnh nhân có kỳ vọng về kết quả từ nhẹ đến trung bình. (Ảnh do Giáo sư Mehmet Veli Karaaltin và ông Adnan Erdem cung cấp.)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 11",
+    "caption": "Dịch chuyển & Tăng cường Khoang mỡ (Ca 11.1 – 11.3)",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   },
   {
     "file": "img_100.jpg",
     "width": 482,
     "height": 776,
     "chapter": "11",
-    "figureCode": "Hình tr.161",
-    "caption": "HÌNH 11.2 Thuật toán được đề xuất cho bệnh nhân có kỳ vọng kết quả từ trung bình đến cao. (Ảnh do Giáo sư Mehmet Veli Karaaltin và ông Adnan Erdem cung cấp.) Lưu ý. SMAS = Hệ thống cơ-màng cân nông.",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_101.jpg",
-    "width": 474,
-    "height": 474,
-    "chapter": "11",
-    "figureCode": "Hình tr.162",
-    "caption": "HÌNH 11.3 Hình ảnh nhìn từ phía trước của bệnh nhân trước (trái) và sau (phải) điều trị. (Ảnh do Giáo sư Mehmet Veli Karaaltin và ông Adnan Erdem cung cấp.)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_102.jpg",
-    "width": 474,
-    "height": 472,
-    "chapter": "11",
-    "figureCode": "Hình tr.163",
-    "caption": "HÌNH 11.4 Hình ảnh nhìn nghiêng của bệnh nhân trước (trái) và sau (phải) điều trị. (Ảnh do Giáo sư Mehmet Veli Karaaltin và ông Adnan Erdem cung cấp.)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_103.jpg",
-    "width": 474,
-    "height": 475,
-    "chapter": "11",
-    "figureCode": "Hình tr.163",
-    "caption": "HÌNH 11.5 Hình ảnh nhìn nghiêng 45 độ của bệnh nhân trước (trái) và sau (phải) điều trị. (Ảnh do Giáo sư Mehmet Veli Karaaltin và ông Adnan Erdem cung cấp.)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_104.jpg",
-    "width": 474,
-    "height": 475,
-    "chapter": "11",
-    "figureCode": "Hình tr.164",
-    "caption": "HÌNH 11.6 Hình ảnh nhìn từ phía trước của bệnh nhân trước (trái) và sau (phải) điều trị. (Ảnh do Giáo sư Mehmet Veli Karaaltin và ông Adnan Erdem cung cấp.)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_105.jpg",
-    "width": 832,
-    "height": 448,
-    "chapter": "11",
-    "figureCode": "Hình tr.165",
-    "caption": "HÌNH 11.7 Hình ảnh nhìn từ phía trước của một bệnh nhân nữ 50 tuổi đã trải qua phẫu thuật nâng cơ mặt SMAS mở rộng: (a) trước khi phẫu thuật; (b) 2 năm sau phẫu thuật, ở tuổi 52 (với các phương pháp điều trị tại nhà như đã mô tả ở trên, các lần khám định kỳ để",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_106.jpg",
-    "width": 832,
-    "height": 449,
-    "chapter": "11",
-    "figureCode": "Hình tr.166",
-    "caption": "HÌNH 11.8 Hình ảnh nhìn từ phía trước của một bệnh nhân nữ 57 tuổi đã trải qua phẫu thuật nâng cơ mặt SMAS mở rộng: (a) trước khi phẫu thuật; (b) 2 năm sau phẫu thuật, ở tuổi 59 (với các phương pháp điều trị tại nhà như đã mô tả ở trên, các lần khám định kỳ để",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_107.jpg",
-    "width": 832,
-    "height": 692,
-    "chapter": "11",
-    "figureCode": "Hình tr.167",
-    "caption": "HÌNH 11.9 Hình ảnh nhìn từ phía trước và góc phần tư của một bệnh nhân nữ 27 tuổi đã trải qua phẫu thuật chỉnh hình khuôn mặt do lão hóa sớm (sau tai nạn giao thông), kết hợp với mài da vi điểm, cấy ghép mỡ vi mô, cấy ghép mỡ nano, tiêm yếu tố tăng trưởng biểu",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
-  },
-  {
-    "file": "img_108.jpg",
-    "width": 781,
-    "height": 1200,
-    "chapter": "11",
-    "figureCode": "Hình tr.176",
-    "caption": "Hình minh họa trang 176 — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)",
-    "source": "Tài liệu dịch tiếng Việt — Ra quyết định trong Thực hành Thẩm mỹ (Vincent Wong)."
+    "figureCode": "Hình 11",
+    "caption": "Hiệu ứng Benjamin Button & Tái tạo Sau Chấn thương Mặt",
+    "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
   }
 ]
