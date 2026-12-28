@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import collections
+import hmac
 import http.server
 import io
 import json
@@ -23,6 +24,7 @@ import numpy as np
 ROOT_DIR = Path(__file__).resolve().parent.parent
 MODEL_DIR = Path(os.environ.get("VIENEU_NANO_DIR") or (ROOT_DIR / "tools" / "vieneu-nano"))
 PORT = int(os.environ.get("TTS_DAEMON_PORT") or 47835)
+BRIDGE_TOKEN = os.environ.get("TTS_BRIDGE_TOKEN", "").strip()
 HF_BASE = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Nano/resolve/main/"
 
 REQUIRED_FILES = [
@@ -418,7 +420,27 @@ class DaemonHandler(http.server.BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
+    def _is_tunneled(self) -> bool:
+        return bool(
+            self.headers.get("Cf-Connecting-Ip")
+            or self.headers.get("Cf-Ray")
+            or self.headers.get("X-Forwarded-For")
+        )
+
+    def _check_bridge_auth(self, require_token: bool = False) -> bool:
+        if not BRIDGE_TOKEN:
+            return True
+        if not require_token and not self._is_tunneled():
+            return True
+        provided = (self.headers.get("X-TTS-Bridge-Token") or "").strip()
+        if not provided or not hmac.compare_digest(provided, BRIDGE_TOKEN):
+            self._send(401, {"error": "Unauthorized TTS bridge"})
+            return False
+        return True
+
     def do_GET(self):
+        if not self._check_bridge_auth(require_token=False):
+            return
         path = urllib.parse.urlparse(self.path).path
         if path in ("/health", "/status"):
             return self._send(200, STATE.status_dict())
@@ -426,6 +448,8 @@ class DaemonHandler(http.server.BaseHTTPRequestHandler):
 
     def do_POST(self):
         path = urllib.parse.urlparse(self.path).path
+        if not self._check_bridge_auth(require_token=(path in ("/synthesize", "/download"))):
+            return
         n = int(self.headers.get("Content-Length") or 0)
         if n > 1024 * 1024:
             return self._send(413, {"error": "Payload too large"})

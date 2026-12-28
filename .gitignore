@@ -2,6 +2,7 @@ node_modules/
 db/*.db
 db/*.db-shm
 db/*.db-wal
+db/.app_secret
 tools/
 .env
 dist-static/
@@ -9,3 +10,5 @@ tmp-uploads/
 backups/
 .DS_Store
 Thumbs.db
+__pycache__/
+*.pyc

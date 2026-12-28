@@ -442,6 +442,7 @@ async function run() {
     assert.strictEqual(orderRes.status, 201);
     const orderData = await orderRes.json();
     assert.ok(orderData.orderCode.startsWith('TH'));
+    assert.strictEqual(orderData.unlockKey, undefined, 'Không được lộ unlockKey trước khi thanh toán');
     assert.strictEqual(orderData.amountVnd, 15000);
     assert.ok(orderData.qrUrl.includes('img.vietqr.io'));
 
@@ -474,11 +475,20 @@ async function run() {
     const whJson = await goodWebhook.json();
     assert.strictEqual(whJson.matched, true);
 
-    // Khách polling kiểm tra đơn -> nhận cookie mở khóa + driveUrl -> truy cập app trả 200
+    // Người lạ không có cookie phiên đặt hàng gọi polling -> không được lộ unlockKey hay mở khóa
+    const strangerJar = new CookieJar();
+    const strangerPoll = await req(strangerJar, `/api/paywall/orders/${orderData.orderCode}`);
+    assert.strictEqual(strangerPoll.status, 200);
+    const strangerJson = await strangerPoll.json();
+    assert.strictEqual(strangerJson.unlocked, false);
+    assert.strictEqual(strangerJson.unlockKey, undefined);
+
+    // Khách polling kiểm tra đơn -> nhận cookie mở khóa + unlockKey + driveUrl -> truy cập app trả 200
     const pollRes = await req(guestJar, `/api/paywall/orders/${orderData.orderCode}`);
     assert.strictEqual(pollRes.status, 200);
     const pollJson = await pollRes.json();
     assert.strictEqual(pollJson.unlocked, true);
+    assert.ok(pollJson.unlockKey && pollJson.unlockKey.startsWith('UK') && pollJson.unlockKey !== orderData.orderCode);
     assert.strictEqual(pollJson.driveUrl, 'https://drive.google.com/drive/folders/test-sach-dich');
 
     const guestUnlocked = await req(guestJar, '/apps/goi-sach-zip/index.html');
@@ -486,7 +496,7 @@ async function run() {
 
     // Thiết bị khác dùng magic link -> mở khóa ngay
     const device2Jar = new CookieJar();
-    const magicRes = await req(device2Jar, `/api/paywall/magic/${orderData.unlockKey}`, { redirect: 'manual' });
+    const magicRes = await req(device2Jar, `/api/paywall/magic/${pollJson.unlockKey}`, { redirect: 'manual' });
     assert.strictEqual(magicRes.status, 302);
     const device2Access = await req(device2Jar, '/apps/goi-sach-zip/index.html');
     assert.strictEqual(device2Access.status, 200);
@@ -506,10 +516,13 @@ async function run() {
       headers: { 'content-type': 'application/json', authorization: 'Apikey secret-webhook-123' },
       body: JSON.stringify({ transferAmount: comboData.amountVnd, content: comboData.orderCode, referenceCode: 'FT1000' })
     });
+    const comboPollRes = await req(comboJar, `/api/paywall/orders/${comboData.orderCode}`);
+    const comboPollJson = await comboPollRes.json();
+    assert.ok(comboPollJson.unlockKey);
     await req(comboJar, '/api/paywall/redeem', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ unlock_key: comboData.unlockKey })
+      body: JSON.stringify({ unlock_key: comboPollJson.unlockKey })
     });
     const fullHtml = await (await req(comboJar, '/apps/filler-complications-van-loghem/index.html')).text();
     assert.strictEqual(fullHtml.includes('paywall-preview-gate.js'), false);
@@ -619,6 +632,47 @@ async function run() {
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'js', 'book-tts-reader.js')), 'dist-static phải có js/book-tts-reader.js');
     const staticViewerHtml = fs.readFileSync(path.join(TEST_STATIC, 'hoc', 'goi-sach-zip', 'index.html'), 'utf8');
     assert.ok(staticViewerHtml.includes('../../js/book-tts-reader.js?v=2'), 'dist-static viewer phải dùng đường dẫn tương đối cho book-tts-reader.js?v=2');
+
+    console.log('14. Kiểm tra các bản vá Hiệu năng & Bảo mật (Lazy Session, Host Header, TTS Download, Paywall Inline)...');
+    const anonHome = await req(null, '/');
+    assert.strictEqual(anonHome.status, 200);
+    const anonSetCookie = anonHome.headers.get('set-cookie') || '';
+    assert.strictEqual(anonSetCookie.includes('connect.sid'), false, 'Khách ẩn danh không được tạo session DB');
+
+    const anonImg = await req(null, '/images/emblem.svg');
+    assert.strictEqual(anonImg.status, 200);
+    assert.strictEqual((anonImg.headers.get('set-cookie') || '').includes('connect.sid'), false);
+
+    const evilRobots = await req(null, '/robots.txt', {
+      headers: { host: 'evil-attacker.example' }
+    });
+    assert.strictEqual(evilRobots.status, 200);
+    const evilRobotsTxt = await evilRobots.text();
+    assert.strictEqual(evilRobotsTxt.includes('evil-attacker.example'), false, 'Phải chặn Host Header Injection');
+
+    const unauthTtsDl = await req(null, '/api/tts/download', {
+      method: 'POST',
+      headers: { 'x-forwarded-for': '203.0.113.9' }
+    });
+    assert.strictEqual(unauthTtsDl.status, 403, 'Khách ngoài không được phép kích hoạt tải model TTS');
+
+    // Kiểm tra Server-side Paywall cho app inline (acls) ở chế độ preview 30%
+    const aclsPreviewHtml = await (await req(null, '/apps/acls/index.html')).text();
+    assert.ok(/["']?__locked["']?\s*:\s*true/.test(aclsPreviewHtml), 'acls preview phải khóa các ca sau 30% từ server');
+    const aclsFullHtml = await (await req(comboJar, '/apps/acls/index.html')).text();
+    assert.strictEqual(/["']?__locked["']?\s*:\s*true/.test(aclsFullHtml), false, 'acls đã mở khóa phải trả 100% ca');
+
+    const { gateInlineAppHtml } = require('../services/previewGate');
+    const capPath = path.join(__dirname, '..', 'public', 'apps', 'cap-cuu-115', 'index.html');
+    if (fs.existsSync(capPath)) {
+      const capOut = gateInlineAppHtml('cap-cuu-115', fs.readFileSync(capPath, 'utf8'), 0.3, 30);
+      assert.ok(capOut.includes('"__locked":true'), 'cap-cuu-115 phải khóa các ca sau 30%');
+    }
+    const stiPath = path.join(__dirname, '..', 'public', 'apps', 'sti-clinic-pro', 'index.html');
+    if (fs.existsSync(stiPath)) {
+      const stiOut = gateInlineAppHtml('sti-clinic-pro', fs.readFileSync(stiPath, 'utf8'), 0.3, 30);
+      assert.ok(stiOut.includes('__locked:!0') && stiOut.includes('offlineAnswers:'), 'sti-clinic-pro phải khóa các ca sau 30% với đủ trường an toàn');
+    }
 
     console.log('\n✅ TẤT CẢ KIỂM THỬ TỰ ĐỘNG ĐÃ ĐẠT 100%!');
   } finally {

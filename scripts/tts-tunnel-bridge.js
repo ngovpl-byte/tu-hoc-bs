@@ -1,6 +1,7 @@
 'use strict';
 
 require('../db/loadEnv');
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const { spawn } = require('child_process');
@@ -12,8 +13,28 @@ const CLOUDFLARED_EXE = path.join(TOOLS_DIR, 'cloudflared.exe');
 const DAEMON_SCRIPT = path.join(ROOT, 'scripts', 'vieneu_tts_daemon.py');
 const LOG_FILE = path.join(TOOLS_DIR, 'tts-bridge.log');
 const PID_FILE = path.join(TOOLS_DIR, 'tts-bridge.pid');
+const TOKEN_FILE = path.join(TOOLS_DIR, '.tts-bridge-token');
 const DAEMON_PORT = Number(process.env.TTS_DAEMON_PORT || 47835);
 const DAEMON_URL = `http://127.0.0.1:${DAEMON_PORT}`;
+
+function getOrCreateBridgeToken() {
+  const envToken = String(process.env.TTS_BRIDGE_TOKEN || '').trim();
+  if (envToken) return envToken;
+  try {
+    if (fs.existsSync(TOKEN_FILE)) {
+      const saved = fs.readFileSync(TOKEN_FILE, 'utf8').trim();
+      if (saved) return saved;
+    }
+  } catch (e) { /* ignore */ }
+  const generated = crypto.randomBytes(16).toString('hex');
+  try {
+    fs.mkdirSync(TOOLS_DIR, { recursive: true });
+    fs.writeFileSync(TOKEN_FILE, generated, { encoding: 'utf8', mode: 0o600 });
+  } catch (e) { /* ignore */ }
+  return generated;
+}
+
+const bridgeToken = getOrCreateBridgeToken();
 
 let daemonProc = null;
 let tunnelProc = null;
@@ -35,7 +56,11 @@ function log(msg) {
 
 async function ping(url, timeoutMs = 2500) {
   try {
-    const r = await fetch(`${url}/health`, { signal: AbortSignal.timeout(timeoutMs) });
+    const headers = bridgeToken ? { 'X-TTS-Bridge-Token': bridgeToken } : {};
+    const r = await fetch(`${url}/health`, {
+      headers,
+      signal: AbortSignal.timeout(timeoutMs),
+    });
     if (!r.ok) return null;
     return await r.json();
   } catch (e) {
@@ -72,7 +97,12 @@ async function ensurePythonDaemon() {
     log('Đang khởi động Python VieNeu Nano daemon...');
     daemonProc = spawn(getPythonBin(), [DAEMON_SCRIPT], {
       cwd: ROOT,
-      env: { ...process.env, TTS_DAEMON_PORT: String(DAEMON_PORT), PYTHONIOENCODING: 'utf-8' },
+      env: {
+        ...process.env,
+        TTS_DAEMON_PORT: String(DAEMON_PORT),
+        TTS_BRIDGE_TOKEN: bridgeToken,
+        PYTHONIOENCODING: 'utf-8',
+      },
       stdio: 'ignore',
       windowsHide: true,
     });
@@ -93,8 +123,9 @@ async function ensurePythonDaemon() {
 async function saveRemoteUrlToDb(tunnelUrl) {
   const db = await initDb();
   await db.prepare("INSERT OR REPLACE INTO settings (key, value) VALUES ('tts_remote_url', ?)").run(tunnelUrl);
+  await db.prepare("INSERT OR REPLACE INTO settings (key, value) VALUES ('tts_bridge_token', ?)").run(bridgeToken);
   if (typeof db.flush === 'function') await db.flush();
-  log(`Đã cập nhật tts_remote_url lên ${db.isCloud ? 'Turso Cloud' : 'Local SQLite'}: ${tunnelUrl}`);
+  log(`Đã cập nhật tts_remote_url và tts_bridge_token lên ${db.isCloud ? 'Turso Cloud' : 'Local SQLite'}: ${tunnelUrl}`);
 }
 
 function startTunnel() {

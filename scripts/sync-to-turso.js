@@ -87,21 +87,50 @@ async function main() {
   }
 
   try {
+    const remoteOrders = await cloudDb.prepare('SELECT order_code, status FROM app_orders').all();
+    const remoteOrderMap = new Map(remoteOrders.map((r) => [r.order_code, r.status]));
+
     for (const o of readAll('SELECT * FROM app_orders')) {
-      await cloudDb.prepare(`
-        INSERT OR REPLACE INTO app_orders (
-          id, order_code, unlock_key, app_slug, app_title, amount_vnd,
-          customer_contact, telegram_chat_id, status, payment_ref, email_sent_at, paid_at, created_at
-        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-      `).run(
-        o.id, o.order_code, o.unlock_key, o.app_slug, o.app_title, o.amount_vnd,
-        o.customer_contact || '', o.telegram_chat_id || '', o.status, o.payment_ref || '',
-        o.email_sent_at || null, o.paid_at, o.created_at
-      );
+      const remoteStatus = remoteOrderMap.get(o.order_code);
+      if (!remoteStatus) {
+        await cloudDb.prepare(`
+          INSERT OR IGNORE INTO app_orders (
+            id, order_code, unlock_key, app_slug, app_title, amount_vnd,
+            customer_contact, telegram_chat_id, status, payment_ref, email_sent_at, paid_at, created_at
+          ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        `).run(
+          o.id, o.order_code, o.unlock_key, o.app_slug, o.app_title, o.amount_vnd,
+          o.customer_contact || '', o.telegram_chat_id || '', o.status, o.payment_ref || '',
+          o.email_sent_at || null, o.paid_at, o.created_at
+        );
+      } else if (remoteStatus === 'pending_payment' && o.status === 'paid') {
+        await cloudDb.prepare(`
+          UPDATE app_orders
+          SET status = 'paid', payment_ref = ?, paid_at = COALESCE(?, paid_at),
+              email_sent_at = COALESCE(?, email_sent_at)
+          WHERE order_code = ? AND status = 'pending_payment'
+        `).run(o.payment_ref || '', o.paid_at || null, o.email_sent_at || null, o.order_code);
+      }
     }
   } catch (e) { /* bảng chưa có ở DB cũ */ }
 
+  const PROTECTED_SETTINGS_KEYS = new Set([
+    'tts_remote_url',
+    'tts_bridge_token',
+    'telegram_bot_secret',
+    'payment_webhook_token',
+    'smtp_pass',
+    'telegram_bot_token',
+  ]);
+  const remoteSettings = await cloudDb.prepare('SELECT key, value FROM settings').all();
+  const remoteSettingsMap = new Map(remoteSettings.map((r) => [r.key, String(r.value || '')]));
+
   for (const s of readAll('SELECT * FROM settings')) {
+    const localVal = s.value === null || s.value === undefined ? '' : String(s.value);
+    const remoteVal = remoteSettingsMap.get(s.key) || '';
+    if (PROTECTED_SETTINGS_KEYS.has(s.key) && localVal.trim() === '' && remoteVal.trim() !== '') {
+      continue;
+    }
     await cloudDb.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(s.key, s.value);
   }
 
