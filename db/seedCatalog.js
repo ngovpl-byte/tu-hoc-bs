@@ -2167,6 +2167,133 @@ const STUDY_APPS = [
     is_featured: true,
     price_vnd: 30000,
     sort_order: 97
+  },
+  {
+    slug: 'techniques-evaluation-hair-diseases',
+    category_slug: 'da-lieu',
+    title: 'Kỹ thuật Đánh giá và Xử trí Bệnh lý Tóc',
+    short_title: 'Kỹ thuật Đánh giá Bệnh Tóc',
+    subtitle: 'Techniques in the Evaluation and Management of Hair Diseases — 12 chương',
+    badge: 'Bệnh lý Tóc · Kỹ thuật & Điều trị',
+    accent: '#0d7377',
+    level: 'sau-dai-hoc',
+    stats: '12 chương · 49 slide · 72 MCQ · 36 Spot Test · 12 Tự luận · 70 Flashcards · 173 ảnh',
+    description: 'Ứng dụng tự học 100% nội dung và 173 hình ảnh về các kỹ thuật thăm khám, đánh giá và điều trị bệnh lý tóc: trichoscopy, trichogram, sinh thiết da đầu, laser, lăn kim, PRP, ức chế JAK và mỹ phẩm tóc.',
+    highlights: [
+      'Trọn bộ 12 chương 100% nội dung tiếng Việt kèm 173 ảnh lâm sàng & trichoscopy sắc nét',
+      '72 câu MCQ chuẩn sau đại học, 36 Spot Test hình ảnh & 12 Tự luận Rubric 10 điểm',
+      '49 Slide bài giảng & 70 Flashcards thuật ngữ Bệnh lý Tóc Anh–Việt'
+    ],
+    keywords: 'techniques evaluation management hair diseases trichoscopy trichogram prp jak microneedling rung toc',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 98
+  },
+  {
+    slug: 'minimally-invasive-aesthetic-da-costa',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Thủ thuật Thẩm mỹ Xâm lấn Tối thiểu (Adilson Da Costa)',
+    short_title: 'Thẩm mỹ Xâm lấn Tối thiểu (Da Costa)',
+    subtitle: 'Minimally Invasive Aesthetic Procedures: A Guide for Dermatologists and Plastic Surgeons — 18 chương',
+    badge: 'Adilson Da Costa · Thẩm mỹ',
+    accent: '#6d28d9',
+    level: 'sau-dai-hoc',
+    stats: '18 chương · 171 mục · 73 slide · 108 MCQ · 45 Spot Test · 18 Tự luận · 90 Flashcards · 1.154 ảnh',
+    description: 'Cẩm nang toàn diện 100% nội dung và 1.154 hình ảnh về các thủ thuật thẩm mỹ nội khoa xâm lấn tối thiểu cho bác sĩ Da liễu & Phẫu thuật Tạo hình: peel hóa học, botulinum toxin, chất làm đầy, căng chỉ, laser, PRP và mesotherapy.',
+    highlights: [
+      'Trọn bộ 18 chương (171 mục) 100% nội dung tiếng Việt kèm 1.154 hình ảnh lâm sàng & kỹ thuật tiêm',
+      '108 câu MCQ thực hành thẩm mỹ, 45 Spot Test nhận diện mốc giải phẫu/kỹ thuật & 18 Tự luận Rubric 10 điểm',
+      '73 Slide bài giảng & 90 Flashcards thuật ngữ Da liễu Thẩm mỹ Anh–Việt'
+    ],
+    keywords: 'minimally invasive aesthetic procedures adilson da costa filler botox peel cang chi laser mesotherapy tham my',
+    app_type: 'zip',
+    is_featured: true,
+    price_vnd: 25000,
+    sort_order: 99
+  },
+  {
+    slug: 'browns-skin-minor-surgery-5e',
+    category_slug: 'da-lieu',
+    title: "Phẫu thuật Da & Tiểu phẫu Ngoại Da liễu Brown (Ấn bản 5)",
+    short_title: "Brown's Tiểu phẫu Da 5e",
+    subtitle: "Brown's Skin & Minor Surgery: A Text and Colour Atlas, 5th Ed. — 14 chương",
+    badge: "Brown's 5e · Tiểu phẫu Da",
+    accent: '#0f766e',
+    level: 'sau-dai-hoc',
+    stats: '14 chương · 114 mục · 57 slide · 84 MCQ · 42 Spot Test · 14 Tự luận · 75 Flashcards · 693 ảnh',
+    description: 'Atlas thực hành tiểu phẫu da kinh điển Ấn bản 5 trích xuất 100% nội dung và 693 hình ảnh: gây tê tại chỗ, đường rạch theo nếp da, kỹ thuật khâu đóng, sinh thiết – cắt u da, phẫu thuật móng và xử trí biến chứng.',
+    highlights: [
+      'Trọn bộ 14 chương 100% nội dung tiếng Việt kèm 693 hình ảnh minh họa từng bước phẫu thuật',
+      '84 câu MCQ ngoại da liễu, 42 Spot Test nhận diện kỹ thuật/dụng cụ & 14 Tự luận Rubric 10 điểm',
+      '57 Slide bài giảng & 75 Flashcards thuật ngữ Phẫu thuật Da Anh–Việt'
+    ],
+    keywords: 'brown skin minor surgery 5e jonathan botting tieu phau da khau da gay te sinh thiet u da',
+    app_type: 'zip',
+    price_vnd: 20000,
+    sort_order: 100
+  },
+  {
+    slug: 'dermoscopy-hair-scalp-tosti-1e',
+    category_slug: 'da-lieu',
+    title: 'Soi da Bệnh lý Tóc & Da đầu: Đối chiếu Lâm sàng – GPB (Tosti 1e)',
+    short_title: 'Soi da Tóc & Da đầu (Tosti 1e)',
+    subtitle: 'Dermoscopy of Hair and Scalp Disorders with Clinical and Pathological Correlations — 17 chương',
+    badge: 'Antonella Tosti · Hair & Scalp',
+    accent: '#115e59',
+    level: 'sau-dai-hoc',
+    stats: '17 chương · 52 slide · 85 MCQ · 36 Spot Test · 17 Tự luận · 65 Flashcards · 231 ảnh',
+    description: 'Atlas kinh điển của Antonella Tosti đối chiếu soi da (trichoscopy), lâm sàng và giải phẫu bệnh các rối loạn tóc – da đầu: rụng tóc từng mảng, AGA, rụng tóc sẹo, nấm da đầu và bất thường thân tóc.',
+    highlights: [
+      'Trọn bộ 17 chương 100% nội dung tiếng Việt kèm 231 ảnh trichoscopy & mô bệnh học đối chiếu',
+      '85 câu MCQ chuyên khoa, 36 Spot Test soi da đầu & 17 Tự luận Rubric 10 điểm',
+      '52 Slide bài giảng & 65 Flashcards thuật ngữ Trichoscopy Anh–Việt'
+    ],
+    keywords: 'dermoscopy hair scalp disorders antonella tosti 1e trichoscopy mo benh hoc soi da dau toc',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 101
+  },
+  {
+    slug: 'hair-transplantation-avram-rogers',
+    category_slug: 'tham-my-noi-khoa',
+    title: 'Phẫu thuật Cấy tóc (Marc R. Avram & Nicole E. Rogers)',
+    short_title: 'Phẫu thuật Cấy tóc (Avram)',
+    subtitle: 'Hair Transplantation (Marc R. Avram, Nicole E. Rogers) — 10 chương',
+    badge: 'Avram & Rogers · Cấy tóc',
+    accent: '#7c3aed',
+    level: 'sau-dai-hoc',
+    stats: '10 chương · 41 slide · 60 MCQ · 30 Spot Test · 12 Tự luận · 60 Flashcards · 121 ảnh',
+    description: 'Sách chuyên khảo Phẫu thuật Cấy tóc của Marc R. Avram & Nicole E. Rogers trích xuất 100% nội dung và 121 hình ảnh: đánh giá vùng cho, thiết kế đường chân tóc, kỹ thuật FUT/FUE, cấy lông mày/mi và xử trí biến chứng.',
+    highlights: [
+      'Trọn bộ 10 chương 100% nội dung tiếng Việt kèm 121 ảnh phẫu thuật cấy tóc thực tế',
+      '60 câu MCQ phẫu thuật cấy tóc, 30 Spot Test hình ảnh & 12 Tự luận Rubric 10 điểm',
+      '41 Slide bài giảng & 60 Flashcards thuật ngữ Cấy tóc FUT/FUE Anh–Việt'
+    ],
+    keywords: 'hair transplantation marc avram nicole rogers cay toc fut fue duong chan toc vung cho',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 102
+  },
+  {
+    slug: 'systemic-drug-treatment-dermatology-2e',
+    category_slug: 'da-lieu',
+    title: 'Sổ tay Điều trị Thuốc Toàn thân trong Da liễu (Ấn bản 2)',
+    short_title: 'Thuốc Toàn thân Da liễu 2e (Wakelin)',
+    subtitle: 'Handbook of Systemic Drug Treatment in Dermatology, 2nd Ed. — 16 chương',
+    badge: 'Wakelin & Maibach · 2nd Ed.',
+    accent: '#0f766e',
+    level: 'sau-dai-hoc',
+    stats: '16 chương · 72 mục · 49 slide · 96 MCQ · 16 Tự luận · 80 Flashcards',
+    description: 'Cẩm nang kê đơn thuốc toàn thân trong da liễu Ấn bản 2 (Sarah H. Wakelin, Howard I. Maibach, Clive B. Archer) trích xuất 100% nội dung: chỉ định, liều dùng, chống chỉ định, tương tác thuốc và phác đồ theo dõi xét nghiệm.',
+    highlights: [
+      'Trọn bộ 16 chương (72 mục) 100% nội dung chi tiết từng nhóm thuốc toàn thân da liễu',
+      '96 câu MCQ thực hành kê đơn an toàn & 16 Case tự luận xử trí độc tính Rubric 10 điểm',
+      '49 Slide bảng tổng hợp liều/theo dõi & 80 Flashcards hoạt chất – cơ chế Anh–Việt'
+    ],
+    keywords: 'handbook systemic drug treatment dermatology 2e wakelin maibach methotrexate isotretinoin cyclosporin biologics',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 103
   }
 ];
 
