@@ -19,7 +19,9 @@
     const seoPath = (typeof canonicalPath !== 'undefined' && canonicalPath) ? canonicalPath : (curPath || '/');
     const canonicalUrl = `${seoBase}${seoPath.startsWith('/') ? seoPath : '/' + seoPath}`;
     const ogImageUrl = `${seoBase}/images/asps-hero-1.jpg`;
-    const gscCode = (typeof settings !== 'undefined' && settings.google_site_verification) ? String(settings.google_site_verification).trim() : '';
+    const rawGscCode = (typeof settings !== 'undefined' && settings.google_site_verification) ? String(settings.google_site_verification).trim() : '';
+    const gscMatch = rawGscCode.match(/content=["']([^"']+)["']/i);
+    const gscCode = gscMatch ? gscMatch[1].trim() : rawGscCode;
     const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
     const guideHref = isStaticMode ? `${assetBase}huong-dan/index.html` : '/huong-dan';
     const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';

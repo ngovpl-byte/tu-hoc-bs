@@ -85,7 +85,7 @@ function createPublicRouter() {
   router.get('/robots.txt', (req, res) => {
     const base = getSeoBaseUrl(req);
     res.type('text/plain; charset=utf-8');
-    res.send(`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\n\nSitemap: ${base}/sitemap.xml\n`);
+    res.send(`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /auth\nDisallow: /api/\n\nSitemap: ${base}/sitemap.xml\n`);
   });
 
   router.get('/sitemap.xml', async (req, res, next) => {
@@ -128,6 +128,7 @@ function createPublicRouter() {
       const { apps, payCfg } = await loadPublishedApps();
       const featuredApp = apps.find((a) => a.is_featured) || apps[0] || null;
       const base = getSeoBaseUrl(req);
+      const cats = Array.isArray(res.locals.categories) ? res.locals.categories : [];
       res.render('public/home', {
         title: res.locals.settings.site_name || 'Tự học BS',
         apps,
@@ -138,10 +139,31 @@ function createPublicRouter() {
         metaKeywords: 'tự học bs, tự học y khoa, ứng dụng học y khoa, trắc nghiệm mcq y khoa, spot test lâm sàng, sách dịch y khoa',
         jsonLd: {
           '@context': 'https://schema.org',
-          '@type': 'WebSite',
-          name: res.locals.settings.site_name || 'Tự học BS',
-          url: base,
-          description: res.locals.settings.hero_description || 'Cổng Tự học Y khoa Tương tác'
+          '@graph': [
+            {
+              '@type': 'WebSite',
+              '@id': `${base}/#website`,
+              name: res.locals.settings.site_name || 'Tự học BS',
+              url: base,
+              inLanguage: 'vi',
+              description: res.locals.settings.hero_description || 'Cổng Tự học Y khoa Tương tác',
+              potentialAction: {
+                '@type': 'SearchAction',
+                target: `${base}/?q={search_term_string}`,
+                'query-input': 'required name=search_term_string'
+              }
+            },
+            {
+              '@type': 'ItemList',
+              name: 'Chuyên khoa Y khoa tại Tự học BS',
+              itemListElement: cats.map((c, idx) => ({
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: c.name,
+                url: `${base}/chuyen-muc/${encodeURIComponent(c.slug)}`
+              }))
+            }
+          ]
         },
         isStatic: false,
         staticPrefix: '/'
@@ -178,6 +200,8 @@ function createPublicRouter() {
         });
       }
       const { apps, payCfg } = await loadPublishedApps(category.id);
+      const base = getSeoBaseUrl(req);
+      const catUrl = `${base}/chuyen-muc/${encodeURIComponent(category.slug)}`;
       res.render('public/category', {
         title: category.name,
         category,
@@ -186,6 +210,35 @@ function createPublicRouter() {
         canonicalPath: `/chuyen-muc/${category.slug}`,
         metaDescription: `${category.name}: ${apps.length} ứng dụng tự học sách chuyên ngành, MCQ, Spot Test và case lâm sàng tại Tự học BS.`,
         metaKeywords: `${category.name}, tự học ${category.name}, mcq ${category.name}, sách dịch y khoa`,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: `${base}/` },
+                { '@type': 'ListItem', position: 2, name: category.name, item: catUrl }
+              ]
+            },
+            {
+              '@type': 'CollectionPage',
+              name: category.name,
+              url: catUrl,
+              inLanguage: 'vi',
+              description: category.hero_subtitle || category.description || `${category.name} — Thư viện học liệu Tự học BS`,
+              mainEntity: {
+                '@type': 'ItemList',
+                numberOfItems: apps.length,
+                itemListElement: apps.slice(0, 30).map((a, idx) => ({
+                  '@type': 'ListItem',
+                  position: idx + 1,
+                  name: a.title,
+                  url: `${base}/hoc/${encodeURIComponent(a.slug)}`
+                }))
+              }
+            }
+          ]
+        },
         isStatic: false,
         staticPrefix: '/'
       });
@@ -267,6 +320,40 @@ function createPublicRouter() {
       };
 
       const base = getSeoBaseUrl(req);
+      const appUrl = `${base}/hoc/${encodeURIComponent(app.slug)}`;
+      const breadcrumbItems = [
+        { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: `${base}/` }
+      ];
+      if (app.category_name && app.category_slug) {
+        breadcrumbItems.push({
+          '@type': 'ListItem',
+          position: 2,
+          name: app.category_name,
+          item: `${base}/chuyen-muc/${encodeURIComponent(app.category_slug)}`
+        });
+      }
+      breadcrumbItems.push({
+        '@type': 'ListItem',
+        position: breadcrumbItems.length + 1,
+        name: app.title,
+        item: appUrl
+      });
+      const learningResource = {
+        '@type': 'LearningResource',
+        name: app.title,
+        description: app.description || app.subtitle || app.title,
+        url: appUrl,
+        inLanguage: 'vi',
+        provider: {
+          '@type': 'Organization',
+          name: 'Tự học BS',
+          url: base
+        }
+      };
+      if (app.keywords) {
+        learningResource.keywords = app.keywords;
+      }
+
       res.render('public/viewer', {
         title: app.title,
         app: enrichedApp,
@@ -283,16 +370,13 @@ function createPublicRouter() {
         metaKeywords: `${app.title}, ${app.category_name || ''}, ${app.keywords || ''}`.replace(/,\s*$/, ''),
         jsonLd: {
           '@context': 'https://schema.org',
-          '@type': 'LearningResource',
-          name: app.title,
-          description: app.description || app.subtitle || app.title,
-          url: `${base}/hoc/${app.slug}`,
-          inLanguage: 'vi',
-          provider: {
-            '@type': 'Organization',
-            name: 'Tự học BS',
-            url: base
-          }
+          '@graph': [
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: breadcrumbItems
+            },
+            learningResource
+          ]
         },
         isStatic: false,
         staticPrefix: '/'
@@ -305,6 +389,7 @@ function createPublicRouter() {
   router.get('/mua-sach-dich', async (req, res, next) => {
     try {
       const { apps, payCfg } = await loadPublishedApps();
+      const base = getSeoBaseUrl(req);
       res.render('public/buy-books', {
         title: 'Mua sách dịch tiếng Việt',
         apps,
@@ -313,6 +398,14 @@ function createPublicRouter() {
         comboPriceFormatted: formatVnd(payCfg.comboPriceVnd || 199000),
         canonicalPath: '/mua-sach-dich',
         metaDescription: `Danh mục ${apps.length} sách y khoa dịch tiếng Việt đầy đủ & bộ app tự học tương tác tại Tự học BS.`,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: `${base}/` },
+            { '@type': 'ListItem', position: 2, name: 'Mua sách dịch tiếng Việt', item: `${base}/mua-sach-dich` }
+          ]
+        },
         isStatic: false,
         staticPrefix: '/'
       });
@@ -322,10 +415,19 @@ function createPublicRouter() {
   });
 
   router.get('/huong-dan', (req, res) => {
+    const base = getSeoBaseUrl(req);
     res.render('public/guide', {
       title: 'Hướng dẫn sử dụng',
       canonicalPath: '/huong-dan',
       metaDescription: 'Hướng dẫn sử dụng cổng tự học y khoa Tự học BS: học thử 30%, thanh toán VietQR, mở khóa qua Bot Telegram và lưu tiến độ.',
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: `${base}/` },
+          { '@type': 'ListItem', position: 2, name: 'Hướng dẫn sử dụng', item: `${base}/huong-dan` }
+        ]
+      },
       isStatic: false,
       staticPrefix: '/'
     });

@@ -82,6 +82,12 @@ async function createApp() {
     next();
   });
 
+  // Chặn công cụ tìm kiếm index trực tiếp khung iframe /apps/ (ưu tiên index trang /hoc/<slug>)
+  app.use('/apps', (req, res, next) => {
+    res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+    next();
+  });
+
   // Bảo vệ & giới hạn 30% học thử cho app thu phí nếu paywall đang bật
   app.use('/apps/:slug', createPreviewGateMiddleware(db, appsRoot));
 

@@ -41,7 +41,7 @@
       <a href="<%= tgUrl || buyBooksHref %>" target="<%= tgUrl ? '_blank' : '_self' %>" rel="noopener" class="viewer-btn">Mua sách dịch</a>
       <% if (!locked) { %>
         <button type="button" id="btnFocusMode" class="viewer-btn">Chế độ tập trung</button>
-        <a href="<%= app.launchUrl %>" target="_blank" rel="noopener" class="viewer-btn viewer-btn-primary">Mở toàn màn hình ↗</a>
+        <a href="<%= app.launchUrl %>" target="_blank" rel="noopener nofollow" class="viewer-btn viewer-btn-primary">Mở toàn màn hình ↗</a>
       <% } %>
     </div>
   </div>
@@ -213,6 +213,22 @@
             <% app.highlights.forEach(h => { %><li><%= h %></li><% }) %>
           </ul>
         <% } %>
+      </section>
+    <% } %>
+
+    <%
+      const relatedApps = Array.isArray(siblingApps)
+        ? siblingApps.filter(b => b.slug !== app.slug).slice(0, 8)
+        : [];
+    %>
+    <% if (relatedApps.length) { %>
+      <section class="viewer-overview-card">
+        <h2>Học liệu cùng chuyên khoa<%= app.category_name ? ': ' + app.category_name : '' %></h2>
+        <ul style="padding-left:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:6px 20px;">
+          <% relatedApps.forEach(b => { %>
+            <li><a href="<%= viewerHref(b.slug) %>"><%= b.short_title || b.title %></a></li>
+          <% }) %>
+        </ul>
       </section>
     <% } %>
 
