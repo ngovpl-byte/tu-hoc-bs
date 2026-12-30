@@ -9,7 +9,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Các Bệnh của Hệ Tim mạch",
+        "title": "Cách tiếp cận điều trị bệnh nhân bị đau ngực 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -156,7 +156,7 @@ window.BOOK_CHAPTERS = [
             "width": 797,
             "height": 751,
             "figureCode": "Hình 1-1",
-            "caption": "HÌNH 1-1: bệnh nhân tiểu đường. c. Tăng lipid máu — giảm cholesterol huyết thanh bằng lối sống Việc điều chỉnh hormone và sử dụng thuốc ức chế HMG-CoA reductase (statin) giúp giảm nguy cơ mắc bệnh mạch vành. Một lần nữa, mục tiêu LDL là <70 mg/dL ở những bệnh",
+            "caption": "HÌNH 1-1: bệnh nhân tiểu đường.",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -293,7 +293,7 @@ window.BOOK_CHAPTERS = [
             "width": 793,
             "height": 354,
             "figureCode": "Hình 1-2",
-            "caption": "HÌNH 1-2: đến 6 giờ. b. Có thể lặp lại điện tâm đồ mỗi 15 đến 30 phút để đánh giá những thay đổi động.",
+            "caption": "HÌNH 1-2: đến 6 giờ.",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -463,7 +463,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s5",
         "code": "1.5",
-        "title": "Các Bệnh của Hệ Tim mạch — Phần 5",
+        "title": "Block độ hai (loại II) và độ ba",
         "blocks": [
           {
             "type": "paragraph",
@@ -474,8 +474,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_004.jpg",
             "width": 835,
             "height": 573,
-            "figureCode": "Hình tr.44",
-            "caption": "Hình minh họa trang 44 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 1-5",
+            "caption": "1-5 Biến chứng của nhồi máu cơ tim. Thông tin nhanh Bệnh nhân bị nhồi máu cơ tim cấp tính có nguy cơ đột quỵ cao trong vòng 5 năm tiếp theo. Chỉ số EF càng thấp và tuổi càng cao thì nguy cơ đột quỵ càng cao. Thông tin",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -567,8 +567,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_005.jpg",
             "width": 835,
             "height": 886,
-            "figureCode": "Hình tr.51",
-            "caption": "Hình minh họa trang 51 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 1-6",
+            "caption": "1-6 Sinh lý bệnh của suy tim sung huyết",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -581,8 +581,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_006.jpg",
             "width": 827,
             "height": 554,
-            "figureCode": "Hình tr.52",
-            "caption": "Hình minh họa trang 52 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 1-7",
+            "caption": "1-7 Mối quan hệ giữa Frank và Starling",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -705,7 +705,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s7",
         "code": "1.7",
-        "title": "Các Bệnh của Hệ Tim mạch — Mục 7",
+        "title": "Có thể sử dụng cho bệnh nhân không thể dùng thuốc ức chế men chuyển",
         "blocks": [
           {
             "type": "paragraph",
@@ -848,7 +848,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 1001,
             "figureCode": "Hình 1-9",
-            "caption": "HÌNH 1-9: Xử lý cấp tính rung nhĩ. D. Chẩn đoán 1. Kết quả điện tâm đồ: Nhịp tim không đều (khoảng RR không đều và một loạt các gai nhỏ, bất thường xuất hiện quá nhanh trên điện tâm đồ với đường nền lượn sóng và không có sóng P rõ ràng). Thông tin nhanh Phương",
+            "caption": "HÌNH 1-9: Xử lý cấp tính rung nhĩ.",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -1028,7 +1028,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s10",
         "code": "1.10",
-        "title": "Các Bệnh của Hệ Tim mạch — Mục 10",
+        "title": "Nó có liên quan đến nhiều yếu tố làm kéo dài khoảng QT",
         "blocks": [
           {
             "type": "paragraph",
@@ -1238,7 +1238,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s12",
         "code": "1.12",
-        "title": "Các Bệnh của Hệ Tim mạch — Mục 12",
+        "title": "Chẩn đoán 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -1357,7 +1357,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s13",
         "code": "1.13",
-        "title": "Các Bệnh của Hệ Tim mạch — Mục 13",
+        "title": "Chẩn đoán 1 (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -1389,7 +1389,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 519,
             "figureCode": "Hình tr.103",
-            "caption": "Hình minh họa trang 103 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Chẩn đoán 1 (tiếp 2) (tr. 103)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -1490,7 +1490,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s14",
         "code": "1.14",
-        "title": "Các Bệnh của Hệ Tim mạch — Mục 14",
+        "title": "Các triệu chứng suy tim, chẳng hạn như khó thở khi gắng sức, khó",
         "blocks": [
           {
             "type": "paragraph",
@@ -1609,7 +1609,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s15",
         "code": "1.15",
-        "title": "Các Bệnh của Hệ Tim mạch — Mục 15",
+        "title": "Chẩn đoán sốt thấp khớp cấp tính dựa trên tiêu chí Jones sửa đổi",
         "blocks": [
           {
             "type": "paragraph",
@@ -1728,7 +1728,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s16",
         "code": "1.16",
-        "title": "Các Bệnh của Hệ Tim mạch — Mục 16",
+        "title": "Diễn biến lâm sàng 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -1867,11 +1867,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các triệu chứng bao gồm đau đầu khởi phát âm thầm, thay đổi mức độ…"
-          },
-          {
-            "type": "paragraph",
-            "text": "ý thức, thay đổi thị giác và co giật. Dấu hiệu X-quang điển hình là phù nề chất trắng não sau. c. Hầu hết bệnh nhân đều bị tăng huyết áp, nhưng cũng có thể có huyết áp bình thường. Huyết áp cao làm quá tải các cơ chế tự điều chỉnh của mạch máu não, dẫn đến giãn tiểu động mạch và rò rỉ dịch vào não. d."
+            "text": "Các triệu chứng bao gồm đau đầu khởi phát âm thầm, thay đổi mức độ… ý thức, thay đổi thị giác và co giật. Dấu hiệu X-quang điển hình là phù nề chất trắng não sau. c. Hầu hết bệnh nhân đều bị tăng huyết áp, nhưng cũng có thể có huyết áp bình thường. Huyết áp cao làm quá tải các cơ chế tự điều chỉnh của mạch máu não, dẫn đến giãn tiểu động mạch và rò rỉ dịch vào não. d."
           },
           {
             "type": "paragraph",
@@ -1903,7 +1899,7 @@ window.BOOK_CHAPTERS = [
             "width": 790,
             "height": 809,
             "figureCode": "Hình tr.136",
-            "caption": "Hình minh họa trang 136 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Các Bệnh của Hệ Tim mạch: Bài Học Lâm Sàng 1-10 (tr. 136)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -1912,7 +1908,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s18",
         "code": "1.18",
-        "title": "Các Bệnh của Hệ Tim mạch — Mục 18",
+        "title": "1-15 Phình tách động mạch chủ",
         "blocks": [
           {
             "type": "paragraph",
@@ -2110,7 +2106,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s20",
         "code": "1.20",
-        "title": "Các Bệnh của Hệ Tim mạch — Mục 20",
+        "title": "Nhiều lựa chọn",
         "blocks": [
           {
             "type": "paragraph",
@@ -2426,7 +2422,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Các Bệnh của Hệ Hô hấp",
+        "title": "Chẩn đoán 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -2932,7 +2928,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s5",
         "code": "2.5",
-        "title": "Các Bệnh của Hệ Hô hấp — Mục 5",
+        "title": "Có nhiều chẩn đoán phân biệt khác nhau (ví dụ",
         "blocks": [
           {
             "type": "paragraph",
@@ -2974,7 +2970,7 @@ window.BOOK_CHAPTERS = [
             "width": 961,
             "height": 615,
             "figureCode": "Hình tr.202",
-            "caption": "Hình minh họa trang 202 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "HÌNH 2-6: Đánh giá một nốt phổi đơn độc. (Được điều chỉnh với sự cho phép từ Humes HD, DuPont HL, Gardner LB, et al (tiếp theo) (tr. 202)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -3151,7 +3147,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 878,
             "figureCode": "Hình tr.215",
-            "caption": "Hình minh họa trang 215 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Các Bệnh của Hệ Hô hấp: Bài Học Lâm Sàng 2-4 (tr. 215)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -3160,7 +3156,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s7",
         "code": "2.7",
-        "title": "Các Bệnh của Hệ Hô hấp — Phần 7",
+        "title": "2-9 A: Tràn khí màng phổi phải được thấy ở bệnh nhân đang thở máy",
         "blocks": [
           {
             "type": "paragraph",
@@ -3270,8 +3266,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_028.jpg",
             "width": 790,
             "height": 576,
-            "figureCode": "Hình tr.223",
-            "caption": "Hình minh họa trang 223 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 2-12",
+            "caption": "2-12 Ví dụ về bệnh phổi kẽ: Chụp CT ngực cho thấy Xơ phổi lan rộng. (Tái bản với sự cho phép của Elicker BM, Webb WR.) Những kiến thức cơ bản về chụp CT phổi độ phân giải cao: Các phát hiện thường gặp, các dạng tổn",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -3398,7 +3394,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s9",
         "code": "2.9",
-        "title": "Các Bệnh của Hệ Hô hấp — Mục 9",
+        "title": "Lưu ý rằng có sự chồng chéo đáng kể giữa loại bệnh này và bệnh",
         "blocks": [
           {
             "type": "paragraph",
@@ -3598,7 +3594,7 @@ window.BOOK_CHAPTERS = [
             "width": 961,
             "height": 515,
             "figureCode": "Hình tr.241",
-            "caption": "Hình minh họa trang 241 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Các Bệnh của Hệ Hô hấp: Bài Học Lâm Sàng 2-8 (tr. 241)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -4107,7 +4103,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s16",
         "code": "2.16",
-        "title": "Các Bệnh của Hệ Hô hấp — Mục 16",
+        "title": "Điều trị 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -4226,7 +4222,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s17",
         "code": "2.17",
-        "title": "Các Bệnh của Hệ Hô hấp — Mục 17",
+        "title": "Nội soi phế quản bằng sợi quang nên được thực hiện ngay cả khi chụp",
         "blocks": [
           {
             "type": "paragraph",
@@ -4250,7 +4246,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Các Bệnh của Hệ Tiêu hóa",
+        "title": "Polyp tuyến (Adenomatous Polyps) — tổn thương lành tính nhưng có",
         "blocks": [
           {
             "type": "paragraph",
@@ -4492,7 +4488,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s3",
         "code": "3.3",
-        "title": "Các Bệnh của Hệ Tiêu hóa — Mục 3",
+        "title": "Thông tin nhanh Bất cứ khi nào đại tràng bị giãn và đường kính đại",
         "blocks": [
           {
             "type": "paragraph",
@@ -4785,7 +4781,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s6",
         "code": "3.6",
-        "title": "Các Bệnh của Hệ Tiêu hóa — Mục 6",
+        "title": "Khả năng đủ điều kiện và quyết định tiến hành ghép gan phụ thuộc",
         "blocks": [
           {
             "type": "paragraph",
@@ -4914,7 +4910,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s7",
         "code": "3.7",
-        "title": "Các Bệnh của Hệ Tiêu hóa — Mục 7",
+        "title": "U nang gan do sán dây (Echinococcus granulosus hoặc Echinococcus",
         "blocks": [
           {
             "type": "paragraph",
@@ -5128,7 +5124,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s9",
         "code": "3.9",
-        "title": "Các Bệnh của Hệ Tiêu hóa — Mục 9",
+        "title": "Đặc điểm lâm sàng 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -5224,7 +5220,7 @@ window.BOOK_CHAPTERS = [
             "width": 790,
             "height": 636,
             "figureCode": "Hình 3-6",
-            "caption": "HÌNH 3-6: C. Chẩn đoán 1.",
+            "caption": "HÌNH 3-6:",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -5257,7 +5253,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s10",
         "code": "3.10",
-        "title": "Các Bệnh của Hệ Tiêu hóa — Mục 10",
+        "title": "Chẩn đoán 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -5376,7 +5372,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s11",
         "code": "3.11",
-        "title": "Các Bệnh của Hệ Tiêu hóa — Mục 11",
+        "title": "Điều trị 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -5495,7 +5491,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s12",
         "code": "3.12",
-        "title": "Các Bệnh của Hệ Tiêu hóa — Mục 12",
+        "title": "Nghỉ ngơi đường ruột (nhịn ăn) trong thời gian bùng phát bệnh",
         "blocks": [
           {
             "type": "paragraph",
@@ -5519,7 +5515,7 @@ window.BOOK_CHAPTERS = [
             "width": 775,
             "height": 1100,
             "figureCode": "Hình 3-7",
-            "caption": "HÌNH 3-7: Các yếu tố rủi ro a. Hút thuốc lá (nguy cơ được xác định rõ ràng nhất) b. Yếu tố di truyền c. Viêm tụy mãn tính d. Bệnh tiểu đường e. Lạm dụng rượu nặng (gây tranh cãi) f. Tiếp xúc với hóa chất—benzidine và β-naphthylamine g.",
+            "caption": "HÌNH 3-7: Các yếu tố rủi ro",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -5761,7 +5757,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s14",
         "code": "3.14",
-        "title": "Các Bệnh của Hệ Tiêu hóa — Mục 14",
+        "title": "Chẩn đoán — chụp thực quản cản quang và nội soi đường tiêu hóa",
         "blocks": [
           {
             "type": "paragraph",
@@ -5910,7 +5906,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s15",
         "code": "3.15",
-        "title": "Các Bệnh của Hệ Tiêu hóa — Mục 15",
+        "title": "Nó ghi nhận tình trạng nhiễm trùng đang hoạt động và giúp đánh giá",
         "blocks": [
           {
             "type": "paragraph",
@@ -5989,8 +5985,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_045.jpg",
             "width": 961,
             "height": 382,
-            "figureCode": "Hình tr.394",
-            "caption": "Hình minh họa trang 394 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 3-7",
+            "caption": "BẢNG 3-7 Biến chứng của bệnh loét dạ dày tá tràng",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -6049,7 +6045,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s16",
         "code": "3.16",
-        "title": "Các Bệnh của Hệ Tiêu hóa — Mục 16",
+        "title": "A: Phim chụp tư thế nằm ngửa (AP) cho thấy tắc ruột già",
         "blocks": [
           {
             "type": "paragraph",
@@ -6260,7 +6256,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 840,
             "figureCode": "Hình tr.412",
-            "caption": "Hình minh họa trang 412 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Các Bệnh của Hệ Tiêu hóa: Lời Khuyên Lâm Sàng 3-8 (tr. 412)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -6269,7 +6265,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s18",
         "code": "3.18",
-        "title": "Các Bệnh của Hệ Tiêu hóa — Phần 18",
+        "title": "3-15 Cách tiếp cận chẩn đoán các tổn thương không do chấn thương",
         "blocks": [
           {
             "type": "paragraph",
@@ -6289,7 +6285,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Bệnh Nội tiết và Chuyển hóa",
+        "title": "Bài Học Lâm Sàng 4-1",
         "blocks": [
           {
             "type": "paragraph",
@@ -6426,7 +6422,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s2",
         "code": "4.2",
-        "title": "Bệnh Nội tiết và Chuyển hóa — Mục 2",
+        "title": "Mỗi loại thuốc đều có ưu điểm và nhược điểm, vì vậy cần có sự đánh",
         "blocks": [
           {
             "type": "paragraph",
@@ -6457,8 +6453,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_051.jpg",
             "width": 886,
             "height": 1100,
-            "figureCode": "Hình tr.422",
-            "caption": "Hình minh họa trang 422 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 4-4",
+            "caption": "BẢNG 4-4 Thuốc điều trị tiểu đường không phải insulin",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -6721,7 +6717,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s5",
         "code": "4.5",
-        "title": "Bệnh Nội tiết và Chuyển hóa — Mục 5",
+        "title": "Hội chứng tăng đường huyết thẩm thấu cao (HHS) 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -6931,8 +6927,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_054.jpg",
             "width": 961,
             "height": 284,
-            "figureCode": "Hình tr.449",
-            "caption": "Hình minh họa trang 449 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 4-7",
+            "caption": "BẢNG 4-7 Các giá trị xét nghiệm trong bệnh tăng insulin máu Hạ đường huyết",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -6973,7 +6969,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s7",
         "code": "4.7",
-        "title": "Bệnh Nội tiết và Chuyển hóa — Mục 7",
+        "title": "Liều levothyroxine quá cao (ví dụ",
         "blocks": [
           {
             "type": "paragraph",
@@ -7298,7 +7294,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s10",
         "code": "4.10",
-        "title": "Bệnh Nội tiết và Chuyển hóa — Mục 10",
+        "title": "Đường nét khuôn mặt trở nên thô ráp d",
         "blocks": [
           {
             "type": "paragraph",
@@ -7417,7 +7413,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s11",
         "code": "4.11",
-        "title": "Bệnh Nội tiết và Chuyển hóa — Mục 11",
+        "title": "Thuốc (nhiều loại, bao gồm thuốc ức chế tái hấp thu serotonin chọn",
         "blocks": [
           {
             "type": "paragraph",
@@ -7820,7 +7816,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Bệnh lý Hệ Thần kinh Trung ương và Ngoại vi",
+        "title": "Bí Quyết Lâm Sàng 5-1",
         "blocks": [
           {
             "type": "paragraph",
@@ -7967,7 +7963,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s2",
         "code": "5.2",
-        "title": "Bệnh lý Hệ Thần kinh Trung ương và Ngoại vi — Mục 2",
+        "title": "Xuất huyết dưới màng não 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -8459,7 +8455,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 995,
             "figureCode": "Hình 5-5",
-            "caption": "HÌNH 5-5: E. Điều trị 1. Điều trị nguyên nhân gốc rễ.",
+            "caption": "HÌNH 5-5:",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -8746,7 +8742,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s9",
         "code": "5.9",
-        "title": "Bệnh lý Hệ Thần kinh Trung ương và Ngoại vi — Mục 9",
+        "title": "Các loại chóng mặt ngoại biên 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -8938,7 +8934,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s11",
         "code": "5.11",
-        "title": "Bệnh lý Hệ Thần kinh Trung ương và Ngoại vi — Phần 11",
+        "title": "Dây thần kinh ngoại biên (Bệnh thần kinh ngoại biên) 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -8977,8 +8973,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_066.jpg",
             "width": 610,
             "height": 1100,
-            "figureCode": "Hình tr.586",
-            "caption": "Hình minh họa trang 586 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 5-7",
+            "caption": "5-7 A: Đường dẫn cột sống lưng – bó sợi thần kinh giữa",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -8987,8 +8983,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_067.jpg",
             "width": 835,
             "height": 419,
-            "figureCode": "Hình tr.587",
-            "caption": "Hình minh họa trang 587 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 5-7",
+            "caption": "5-7 A: Đường dẫn cột sống lưng – bó sợi thần kinh giữa",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -8997,8 +8993,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_068.jpg",
             "width": 820,
             "height": 1100,
-            "figureCode": "Hình tr.588",
-            "caption": "Hình minh họa trang 588 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 5-7",
+            "caption": "5-7 A: Đường dẫn cột sống lưng – bó sợi thần kinh giữa",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -9007,8 +9003,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_069.jpg",
             "width": 712,
             "height": 1100,
-            "figureCode": "Hình tr.589",
-            "caption": "Hình minh họa trang 589 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 5-7",
+            "caption": "5-7 A: Đường dẫn cột sống lưng – bó sợi thần kinh giữa",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -9054,7 +9050,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Bệnh về Mô liên kết và Khớp",
+        "title": "Mô liên kết và khớp 6 Bệnh tật Mark Duncan Bệnh lý mô liên kết Bệnh",
         "blocks": [
           {
             "type": "paragraph",
@@ -9229,7 +9225,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 912,
             "figureCode": "Hình tr.605",
-            "caption": "Hình minh họa trang 605 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Bệnh về Mô liên kết và Khớp: Lời Khuyên Lâm Sàng 6-1 (tr. 605)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -9238,7 +9234,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s3",
         "code": "6.3",
-        "title": "Bệnh về Mô liên kết và Khớp — Phần 3",
+        "title": "6-3 Diễn biến lâm sàng của RA có thể được chia thành bốn nhóm",
         "blocks": [
           {
             "type": "paragraph",
@@ -9305,8 +9301,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_075.jpg",
             "width": 835,
             "height": 634,
-            "figureCode": "Hình tr.610",
-            "caption": "Hình minh họa trang 610 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 6-6",
+            "caption": "6-6 Hình ảnh chụp X-quang tư thế trước-sau của bàn tay cho thấy Mô hình tổn thương điển hình của (A) thoái hóa khớp (gai xương, xơ cứng dưới sụn, hẹp khe khớp) (mũi tên) và (B) viêm khớp dạng thấp (ăn mòn quanh khớp",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -9319,8 +9315,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_076.jpg",
             "width": 961,
             "height": 452,
-            "figureCode": "Hình tr.611",
-            "caption": "Hình minh họa trang 611 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 6-6",
+            "caption": "6-6 Hình ảnh chụp X-quang tư thế trước-sau của bàn tay cho thấy Mô hình tổn thương điển hình của (A) thoái hóa khớp (gai xương, xơ cứng dưới sụn, hẹp khe khớp) (mũi tên) và (B) viêm khớp dạng thấp (ăn mòn quanh khớp",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -9397,7 +9393,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s4",
         "code": "6.4",
-        "title": "Bệnh về Mô liên kết và Khớp — Mục 4",
+        "title": "Chẩn đoán 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -9516,7 +9512,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s5",
         "code": "6.5",
-        "title": "Bệnh về Mô liên kết và Khớp — Mục 5",
+        "title": "Liệu pháp đầu tay thường là allopurinol, mặc dù các nhóm có nguy cơ",
         "blocks": [
           {
             "type": "paragraph",
@@ -9798,7 +9794,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 623,
             "figureCode": "Hình tr.644",
-            "caption": "Hình minh họa trang 644 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Bệnh về Mô liên kết và Khớp: Lời Khuyên Lâm Sàng 6-5 (tr. 644)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -9807,7 +9803,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s8",
         "code": "6.8",
-        "title": "Bệnh về Mô liên kết và Khớp — Mục 8",
+        "title": "Chẩn đoán 1 (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -9907,7 +9903,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Bệnh lý Thận và Hệ Tiết niệu Sinh dục",
+        "title": "Các bệnh về thận và 7 Hệ tiết niệu sinh dục Mark D",
         "blocks": [
           {
             "type": "paragraph",
@@ -10188,7 +10184,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s4",
         "code": "7.4",
-        "title": "Bệnh lý Thận và Hệ Tiết niệu Sinh dục — Mục 4",
+        "title": "Đặc điểm lâm sàng — có thể xuất hiện bất kỳ đặc điểm nào sau đây",
         "blocks": [
           {
             "type": "paragraph",
@@ -10307,7 +10303,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s5",
         "code": "7.5",
-        "title": "Bệnh lý Thận và Hệ Tiết niệu Sinh dục — Mục 5",
+        "title": "Lọc máu 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -10559,7 +10555,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s7",
         "code": "7.7",
-        "title": "Bệnh lý Thận và Hệ Tiết niệu Sinh dục — Mục 7",
+        "title": "Viêm cầu thận màng 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -10751,7 +10747,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s9",
         "code": "7.9",
-        "title": "Bệnh lý Thận và Hệ Tiết niệu Sinh dục — Phần 9",
+        "title": "Đây là tên gọi của tình trạng nhiễm toan chuyển hóa có khoảng trống",
         "blocks": [
           {
             "type": "paragraph",
@@ -10782,8 +10778,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_084.jpg",
             "width": 835,
             "height": 715,
-            "figureCode": "Hình tr.701",
-            "caption": "Hình minh họa trang 701 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 7-5",
+            "caption": "7-5 Siêu âm thận cho thấy bệnh thận đa nang. (Bài viết được in lại với sự cho phép của Kawamura DM, Nolan TD.) Siêu âm chẩn đoán y khoa: Vùng bụng và các cấu trúc bề mặt. Ấn bản thứ 4. Wolters Kluwer; 2018. Hình 5-23F.)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -10849,7 +10845,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 1011,
             "figureCode": "Hình tr.706",
-            "caption": "Hình minh họa trang 706 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Đây là tên gọi của tình trạng nhiễm toan chuyển hóa có khoảng trống (tr. 706)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -10858,7 +10854,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s10",
         "code": "7.10",
-        "title": "Bệnh lý Thận và Hệ Tiết niệu Sinh dục — Mục 10",
+        "title": "7-6 Chụp niệu đồ bài tiết ở bệnh nhân có cấu trúc xốp tủy Hình ảnh",
         "blocks": [
           {
             "type": "paragraph",
@@ -10977,7 +10973,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s11",
         "code": "7.11",
-        "title": "Bệnh lý Thận và Hệ Tiết niệu Sinh dục — Mục 11",
+        "title": "trong vòng 10 năm kể từ khi có viên sỏi đầu tiên",
         "blocks": [
           {
             "type": "paragraph",
@@ -11229,7 +11225,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s13",
         "code": "7.13",
-        "title": "Bệnh lý Thận và Hệ Tiết niệu Sinh dục — Mục 13",
+        "title": "Điều trị (tùy thuộc vào giai đoạn của bệnh) 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -11313,7 +11309,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Rối loạn Dịch, Điện giải và Axit–Bazơ",
+        "title": "Đánh giá tình trạng thể tích dịch cơ thể 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -11575,7 +11571,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s3",
         "code": "8.3",
-        "title": "Rối loạn Dịch, Điện giải và Axit–Bazơ — Mục 3",
+        "title": "Không nên tăng nồng độ natri quá 8 mmol/L trong 24 giờ đầu",
         "blocks": [
           {
             "type": "paragraph",
@@ -11704,7 +11700,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s4",
         "code": "8.4",
-        "title": "Rối loạn Dịch, Điện giải và Axit–Bazơ — Mục 4",
+        "title": "Các khối u giải phóng hormone giống PTH (ví dụ",
         "blocks": [
           {
             "type": "paragraph",
@@ -11833,7 +11829,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s5",
         "code": "8.5",
-        "title": "Rối loạn Dịch, Điện giải và Axit–Bazơ — Mục 5",
+        "title": "Thiếu máu cục bộ ruột D",
         "blocks": [
           {
             "type": "paragraph",
@@ -11861,7 +11857,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 815,
             "figureCode": "Hình 8-5",
-            "caption": "HÌNH 8-5: a. Canxi ổn định điện thế màng nghỉ của màng cơ tim—nghĩa là, nó làm giảm tính kích thích của màng. b.",
+            "caption": "HÌNH 8-5:",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -12012,7 +12008,7 @@ window.BOOK_CHAPTERS = [
             "width": 610,
             "height": 1100,
             "figureCode": "Hình tr.782",
-            "caption": "Hình minh họa trang 782 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Rối loạn Dịch, Điện giải và Axit–Bazơ: Bí Quyết Lâm Sàng 8-2 (tr. 782)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -12166,7 +12162,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s8",
         "code": "8.8",
-        "title": "Rối loạn Dịch, Điện giải và Axit–Bazơ — Mục 8",
+        "title": "Nguyên nhân—tăng thông khí phế nang 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -12210,7 +12206,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Bệnh Huyết học và Ung thư",
+        "title": "Lời Khuyên Lâm Sàng 9-1",
         "blocks": [
           {
             "type": "paragraph",
@@ -12348,7 +12344,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 633,
             "figureCode": "Hình 9-2",
-            "caption": "HÌNH 9-2: Phết máu: thiếu máu do thiếu sắt. (Trích dẫn có sự cho phép từ Pereira I, George TI, Arber DA. Tập bản đồ máu ngoại vi: Công cụ chẩn đoán chính. Wolters Kluwer Health/ Lippincott Williams & Wilkins; 2011.) 2. Bệnh β-Thalassemia a. Quá trình sản xuất",
+            "caption": "HÌNH 9-2: Phết máu: thiếu máu do thiếu sắt. (Trích dẫn có sự cho phép từ Pereira I, George TI, Arber DA. Tập bản đồ máu ngoại vi: Công cụ chẩn đoán chính. Wolters Kluwer Health/ Lippincott Williams & Wilkins; 2011.) 2. Bệnh β-Thalassemia",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -12357,7 +12353,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s2",
         "code": "9.2",
-        "title": "Bệnh Huyết học và Ung thư — Mục 2",
+        "title": "Bệnh Thalassemia β 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -12455,7 +12451,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 769,
             "figureCode": "Hình 9-4",
-            "caption": "HÌNH 9-4: Thiếu máu ác tính - thiếu yếu tố nội tại do phá hủy tự miễn dịch; nguyên nhân phổ biến nhất ở Bắc Âu c. Cắt bỏ dạ dày - thiếu yếu tố nội tại do loại bỏ tế bào thành dạ dày d.",
+            "caption": "HÌNH 9-4: Thiếu máu ác tính - thiếu yếu tố nội tại do phá hủy tự miễn dịch; nguyên nhân phổ biến nhất ở Bắc Âu",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -12698,7 +12694,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 566,
             "figureCode": "Hình 9-8",
-            "caption": "HÌNH 9-8: D. Điều trị 1.",
+            "caption": "HÌNH 9-8:",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -12944,7 +12940,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s7",
         "code": "9.7",
-        "title": "Bệnh Huyết học và Ung thư — Mục 7",
+        "title": "BẢNG 9-3 vWF so với Protein đông máu yếu tố VIII vWF (còn được gọi",
         "blocks": [
           {
             "type": "subheading",
@@ -13007,8 +13003,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_103.jpg",
             "width": 961,
             "height": 477,
-            "figureCode": "Hình tr.853",
-            "caption": "Hình minh họa trang 853 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 9-5",
+            "caption": "BẢNG 9-5 Kết quả xét nghiệm trong phòng thí nghiệm đối với các rối loạn chảy máu",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -13200,7 +13196,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s9",
         "code": "9.9",
-        "title": "Bệnh Huyết học và Ung thư — Mục 9",
+        "title": "Các yếu tố nguy cơ bao gồm tiền sử ung thư vú, tuổi tác, tiền sử",
         "blocks": [
           {
             "type": "paragraph",
@@ -13432,7 +13428,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s11",
         "code": "9.11",
-        "title": "Bệnh Huyết học và Ung thư — Mục 11",
+        "title": "Chủ yếu có nguồn gốc từ tế bào B Bệnh nhân trung niên và cao tuổi",
         "blocks": [
           {
             "type": "paragraph",
@@ -13644,7 +13640,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s13",
         "code": "9.13",
-        "title": "Bệnh Huyết học và Ung thư — Mục 13",
+        "title": "Giảm bạch cầu trung tính — thường xuất hiện cùng với nhiễm trùng 5",
         "blocks": [
           {
             "type": "paragraph",
@@ -13684,7 +13680,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Bệnh Truyền nhiễm",
+        "title": "aureus (2% đến 10%) 2",
         "blocks": [
           {
             "type": "paragraph",
@@ -13764,7 +13760,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 520,
             "figureCode": "Hình tr.905",
-            "caption": "Hình minh họa trang 905 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: aureus (2% đến 10%) 2 (tr. 905)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -13900,7 +13896,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s3",
         "code": "10.3",
-        "title": "Bệnh Truyền nhiễm — Mục 3",
+        "title": "Tiêm trực tiếp gây lây lan tiếp xúc 4",
         "blocks": [
           {
             "type": "paragraph",
@@ -13968,7 +13964,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 610,
             "figureCode": "Hình 10-2",
-            "caption": "HÌNH 10-2: Kết quả xét nghiệm da PPD là âm tính. Bệnh nhân có kết quả chụp X-quang ngực \"không điển hình\". Xét nghiệm dịch đờm thường cho kết quả âm tính. Sự hình thành u hạt có thể không xuất hiện ở giai đoạn muộn. C. Chẩn đoán a. Phải có mức độ nghi ngờ cao,",
+            "caption": "HÌNH 10-2: Kết quả xét nghiệm da PPD là âm tính. Bệnh nhân có kết quả chụp X-quang ngực \"không điển hình\". Xét nghiệm dịch đờm thường cho kết quả âm tính. Sự hình thành u hạt có thể không xuất hiện ở giai đoạn muộn.",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -14029,7 +14025,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s4",
         "code": "10.4",
-        "title": "Bệnh Truyền nhiễm — Mục 4",
+        "title": "Phác đồ này còn được gọi là liệu pháp RIPE",
         "blocks": [
           {
             "type": "paragraph",
@@ -14121,7 +14117,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 579,
             "figureCode": "Hình tr.923",
-            "caption": "Hình minh họa trang 923 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Phác đồ này còn được gọi là liệu pháp RIPE (tr. 923)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -14130,7 +14126,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s5",
         "code": "10.5",
-        "title": "Bệnh Truyền nhiễm — Mục 5",
+        "title": "Biển hiệu 10-3 Brudzinski và biển hiệu Kernig",
         "blocks": [
           {
             "type": "paragraph",
@@ -14249,7 +14245,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s6",
         "code": "10.6",
-        "title": "Bệnh Truyền nhiễm — Mục 6",
+        "title": "Tỷ lệ mắc bệnh cao nhất ở châu Á, châu Phi và một số vùng của châu",
         "blocks": [
           {
             "type": "paragraph",
@@ -14288,8 +14284,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_109.jpg",
             "width": 835,
             "height": 442,
-            "figureCode": "Hình tr.934",
-            "caption": "Hình minh họa trang 934 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 10-4",
+            "caption": "10-4 A: Diễn biến của viêm gan B. B: Diễn biến của viêm gan C. Thông tin nhanh Nếu men gan tăng cao đáng kể (>500), hãy nghĩ đến viêm gan virus cấp tính, hội chứng gan nhiễm mỡ hoặc tổn thương gan do thuốc",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -14451,7 +14447,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s8",
         "code": "10.8",
-        "title": "Bệnh Truyền nhiễm — Mục 8",
+        "title": "nước tiểu bằng que thử a",
         "blocks": [
           {
             "type": "paragraph",
@@ -14570,7 +14566,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s9",
         "code": "10.9",
-        "title": "Bệnh Truyền nhiễm — Mục 9",
+        "title": "lên từ niệu đạo và trào ngược nước tiểu nhiễm khuẩn Có thể xảy ra",
         "blocks": [
           {
             "type": "paragraph",
@@ -14808,7 +14804,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s11",
         "code": "10.11",
-        "title": "Bệnh Truyền nhiễm — Mục 11",
+        "title": "Các nốt sẩn không đau, nổi lên, màu nâu đen hoặc tím (thường gặp ở",
         "blocks": [
           {
             "type": "paragraph",
@@ -14871,7 +14867,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s12",
         "code": "10.12",
-        "title": "Bệnh Truyền nhiễm — Mục 12",
+        "title": "Chẩn đoán 1",
         "blocks": [
           {
             "type": "subheading",
@@ -14905,7 +14901,7 @@ window.BOOK_CHAPTERS = [
             "width": 961,
             "height": 670,
             "figureCode": "Hình tr.974",
-            "caption": "Hình minh họa trang 974 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "HÌNH 10-6: Virus Herpes simplex. (Tái bản với sự cho phép của Goodheart HP. Sách ảnh hướng dẫn về các bệnh lý da thường (tiếp theo) (tr. 974)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -15085,8 +15081,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_115.jpg",
             "width": 835,
             "height": 629,
-            "figureCode": "Hình tr.985",
-            "caption": "Hình minh họa trang 985 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 10-9",
+            "caption": "10-9 Viêm quầng mặt với đặc điểm rõ ràng Phân định ranh giới giữa vùng da bị ảnh hưởng và vùng da không bị ảnh hưởng. (Trích dẫn có sự cho phép từ Werner R. A Massage Therapist's Guide to Pathology. Ấn bản thứ 5",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -15127,8 +15123,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_116.jpg",
             "width": 961,
             "height": 301,
-            "figureCode": "Hình tr.987",
-            "caption": "Hình minh họa trang 987 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 10-8",
+            "caption": "BẢNG 10-8 Hướng dẫn tiêm phòng uốn ván cho vết thương Sự quản lý",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -15301,7 +15297,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 623,
             "figureCode": "Hình tr.997",
-            "caption": "Hình minh họa trang 997 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Bệnh Truyền nhiễm: Lời Khuyên Lâm Sàng 10-6 (tr. 997)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -15310,7 +15306,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s15",
         "code": "10.15",
-        "title": "Bệnh Truyền nhiễm — Mục 15",
+        "title": "Bài Học Lâm Sàng 10-7",
         "blocks": [
           {
             "type": "paragraph",
@@ -15433,7 +15429,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s16",
         "code": "10.16",
-        "title": "Bệnh Truyền nhiễm — Mục 16",
+        "title": "Đối với vết cắn của động vật hoang dã (ví dụ",
         "blocks": [
           {
             "type": "paragraph",
@@ -15468,8 +15464,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_118.jpg",
             "width": 961,
             "height": 666,
-            "figureCode": "Hình tr.1006",
-            "caption": "Hình minh họa trang 1006 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 10-12",
+            "caption": "10-12 Bệnh nấm Candida da với các tổn thương vệ tinh đặc trưng các tổn thương nằm ngoài phạm vi mảng bám. (Tái bản với sự cho phép của Goodheart HP, Gonzalez ME.) Chẩn đoán phân biệt cùng vị trí của Goodheart. Ấn bản",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -15488,8 +15484,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_120.jpg",
             "width": 835,
             "height": 629,
-            "figureCode": "Hình tr.1008",
-            "caption": "Hình minh họa trang 1008 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 10-12",
+            "caption": "10-12 Bệnh nấm Candida da với các tổn thương vệ tinh đặc trưng các tổn thương nằm ngoài phạm vi mảng bám. (Tái bản với sự cho phép của Goodheart HP, Gonzalez ME.) Chẩn đoán phân biệt cùng vị trí của Goodheart. Ấn bản",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -15570,8 +15566,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_121.jpg",
             "width": 961,
             "height": 601,
-            "figureCode": "Hình tr.1014",
-            "caption": "Hình minh họa trang 1014 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 10-11",
+            "caption": "BẢNG 10-11 Các bệnh nhiễm trùng do nấm quan trọng khác",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -15592,7 +15588,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s17",
         "code": "10.17",
-        "title": "Bệnh Truyền nhiễm — Mục 17",
+        "title": "Đặc điểm lâm sàng 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -15608,7 +15604,7 @@ window.BOOK_CHAPTERS = [
             "width": 961,
             "height": 1079,
             "figureCode": "Hình tr.1017",
-            "caption": "Hình minh họa trang 1017 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Đặc điểm lâm sàng 1 (tr. 1017)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -15788,7 +15784,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s19",
         "code": "10.19",
-        "title": "Bệnh Truyền nhiễm — Mục 19",
+        "title": "Nghỉ ngơi, uống nhiều nước b",
         "blocks": [
           {
             "type": "paragraph",
@@ -15812,7 +15808,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "Bệnh về Da và Rối loạn Quá mẫn",
+        "title": "Các Định Nghĩa Chính",
         "blocks": [
           {
             "type": "paragraph",
@@ -15855,8 +15851,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_123.jpg",
             "width": 835,
             "height": 629,
-            "figureCode": "Hình tr.1032",
-            "caption": "Hình minh họa trang 1032 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 11-1",
+            "caption": "11-1 Mụn đầu đen. (Trích dẫn có sự cho phép của White AJ. Cẩm nang Nhi khoa Washington. Ấn bản thứ 2. Wolters Kluwer; 2016. Hình 15-13A.) Thông tin nhanh",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -15920,7 +15916,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 553,
             "figureCode": "Hình tr.1036",
-            "caption": "Hình minh họa trang 1036 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Các Định Nghĩa Chính (tr. 1036)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -15929,7 +15925,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s2",
         "code": "11.2",
-        "title": "Bệnh về Da và Rối loạn Quá mẫn — Phần 2",
+        "title": "11-3 Bệnh trứng cá đỏ",
         "blocks": [
           {
             "type": "paragraph",
@@ -15968,8 +15964,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_126.jpg",
             "width": 828,
             "height": 1100,
-            "figureCode": "Hình tr.1039",
-            "caption": "Hình minh họa trang 1039 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 11-4",
+            "caption": "11-4 Bệnh vảy nến. (Ảnh do David Sheinbein, MD cung cấp. Trích từ Council ML, Sheinbein DM, Cornelius LA. Cẩm nang chẩn đoán da liễu Washington.) Wolters Kluwer; 2016. Hình 3-8A.) Thông tin nhanh Hiện chưa có cách chữa",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -16035,7 +16031,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 557,
             "figureCode": "Hình tr.1044",
-            "caption": "Hình minh họa trang 1044 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: 11-3 Bệnh trứng cá đỏ (tr. 1044)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -16044,7 +16040,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s3",
         "code": "11.3",
-        "title": "Bệnh về Da và Rối loạn Quá mẫn — Mục 3",
+        "title": "Bài Học Lâm Sàng 11-1",
         "blocks": [
           {
             "type": "paragraph",
@@ -16069,8 +16065,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_129.jpg",
             "width": 835,
             "height": 629,
-            "figureCode": "Hình tr.1047",
-            "caption": "Hình minh họa trang 1047 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 11-7",
+            "caption": "11-7 Mề đay. Thông tin nhanh Khác với hồng ban đa dạng, mề đay có trung tâm trong suốt hoặc màu hồng và có thể biến mất khi ấn vào. Thông tin nhanh Phù mạch di truyền: bệnh di truyền trội trên nhiễm sắc thể thường do",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -16174,7 +16170,7 @@ window.BOOK_CHAPTERS = [
             "width": 772,
             "height": 1100,
             "figureCode": "Hình tr.1055",
-            "caption": "Hình minh họa trang 1055 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Bài Học Lâm Sàng 11-1 (tr. 1055)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -16214,8 +16210,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_132.jpg",
             "width": 835,
             "height": 631,
-            "figureCode": "Hình tr.1058",
-            "caption": "Hình minh họa trang 1058 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 11-10",
+            "caption": "11-10 Viêm da mủ hoại thư. (Tái bản với sự cho phép của Goodheart HP, Gonzalez ME.) Sách ảnh hướng dẫn về các bệnh lý da thường gặp ở trẻ em và người lớn của Goodheart. Ấn bản thứ 4. Nhà xuất bản Wolters Kluwer; 2015",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -16253,7 +16249,7 @@ window.BOOK_CHAPTERS = [
             "width": 751,
             "height": 1100,
             "figureCode": "Hình tr.1061",
-            "caption": "Hình minh họa trang 1061 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Bệnh về Da và Rối loạn Quá mẫn: Hình (tr. 1061)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -16262,7 +16258,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s5",
         "code": "11.5",
-        "title": "Bệnh về Da và Rối loạn Quá mẫn — Mục 5",
+        "title": "Các Tình Trạng Da Liên Quan Đến Nhiễm Trùng Và Ký Sinh Trùng",
         "blocks": [
           {
             "type": "paragraph",
@@ -16327,8 +16323,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_135.jpg",
             "width": 835,
             "height": 692,
-            "figureCode": "Hình tr.1067",
-            "caption": "Hình minh họa trang 1067 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 11-14",
+            "caption": "11-14 Bệnh zona.",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -16361,8 +16357,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_136.jpg",
             "width": 961,
             "height": 431,
-            "figureCode": "Hình tr.1069",
-            "caption": "Hình minh họa trang 1069 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 11-1",
+            "caption": "BẢNG 11-1 Các bệnh nhiễm trùng do nấm da quan trọng",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -16388,7 +16384,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 678,
             "figureCode": "Hình tr.1071",
-            "caption": "Hình minh họa trang 1071 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Các Tình Trạng Da Liên Quan Đến Nhiễm Trùng Và Ký Sinh Trùng (tr. 1071)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -16397,7 +16393,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s6",
         "code": "11.6",
-        "title": "Bệnh về Da và Rối loạn Quá mẫn — Mục 6",
+        "title": "Tổn Thương Da Lành Tính Và Ác Tính",
         "blocks": [
           {
             "type": "paragraph",
@@ -16458,8 +16454,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_139.jpg",
             "width": 835,
             "height": 630,
-            "figureCode": "Hình tr.1075",
-            "caption": "Hình minh họa trang 1075 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 11-17",
+            "caption": "11-17. Tổn thương tiền ung thư do ánh nắng mặt trời. (Wolters Kluwer Health/Lippincott Williams & Wilkins; 2007.)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -16472,8 +16468,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_140.jpg",
             "width": 835,
             "height": 739,
-            "figureCode": "Hình tr.1076",
-            "caption": "Hình minh họa trang 1076 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 11-18",
+            "caption": "11-18. Viêm mô dày sừng tiết bã. Keratoacanthoma U khối u biểu mô có biểu hiện lâm sàng giống ung thư biểu mô tế bào vảy (SCC). Cuộc tranh luận hiện nay tập trung vào việc liệu đây là một phân loại phụ của SCC hay một",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -16503,7 +16499,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 626,
             "figureCode": "Hình tr.1078",
-            "caption": "Hình minh họa trang 1078 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Tổn Thương Da Lành Tính Và Ác Tính (tr. 1078)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -16512,7 +16508,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s7",
         "code": "11.7",
-        "title": "Bệnh về Da và Rối loạn Quá mẫn — Mục 7",
+        "title": "11-19 Ung thư tế bào đáy",
         "blocks": [
           {
             "type": "paragraph",
@@ -16547,8 +16543,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_142.jpg",
             "width": 835,
             "height": 629,
-            "figureCode": "Hình tr.1081",
-            "caption": "Hình minh họa trang 1081 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 11-20",
+            "caption": "11-20 Ung thư biểu mô tế bào vảy. (Trích dẫn có sự cho phép của Hall JC, Hall BJ. Sổ tay bệnh da liễu của Sauer. Ấn bản thứ 11. Wolters Kluwer; 2017. Hình 31-18.) Thông tin nhanh Nốt ruồi Spitz: Tổn thương nổi rõ, có",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -16578,7 +16574,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 837,
             "figureCode": "Hình tr.1083",
-            "caption": "Hình minh họa trang 1083 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: 11-19 Ung thư tế bào đáy (tr. 1083)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -16587,7 +16583,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s8",
         "code": "11.8",
-        "title": "Bệnh về Da và Rối loạn Quá mẫn — Mục 8",
+        "title": "11-21 U hắc tố ác tính",
         "blocks": [
           {
             "type": "paragraph",
@@ -16611,7 +16607,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s1",
         "code": "12.1",
-        "title": "Y học Ngoại trú",
+        "title": "12 Y học ngoại trú Mark D",
         "blocks": [
           {
             "type": "paragraph",
@@ -16675,7 +16671,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 756,
             "figureCode": "Hình 12-1",
-            "caption": "HÌNH 12-1: F. Điều trị 1.",
+            "caption": "HÌNH 12-1:",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -16741,7 +16737,7 @@ window.BOOK_CHAPTERS = [
             "width": 610,
             "height": 1100,
             "figureCode": "Hình tr.1094",
-            "caption": "Hình minh họa trang 1094 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: 12 Y học ngoại trú Mark D (tr. 1094)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -16751,7 +16747,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 411,
             "figureCode": "Hình tr.1095",
-            "caption": "Hình minh họa trang 1095 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "HÌNH 12-1 (tiếp theo) (tr. 1095)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -16893,7 +16889,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s3",
         "code": "12.3",
-        "title": "Y học Ngoại trú — Mục 3",
+        "title": "Nếu LDL vẫn >100 mg/dL dù đã dùng statin + ezetimibe, hãy cân nhắc",
         "blocks": [
           {
             "type": "paragraph",
@@ -17087,7 +17083,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s5",
         "code": "12.5",
-        "title": "Y học Ngoại trú — Mục 5",
+        "title": "Điều trị 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -17309,7 +17305,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 836,
             "figureCode": "Hình tr.1133",
-            "caption": "Hình minh họa trang 1133 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Y học Ngoại trú: Lời Khuyên Lâm Sàng 12-5 (tr. 1133)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -17358,8 +17354,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_149.jpg",
             "width": 860,
             "height": 1100,
-            "figureCode": "Hình tr.1137",
-            "caption": "Hình minh họa trang 1137 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 12-4",
+            "caption": "BẢNG 12-4 Các tác nhân gây bệnh phổ biến gây ra bệnh cấp tính Tiêu chảy do nhiễm trùng",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -17788,7 +17784,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s12",
         "code": "12.12",
-        "title": "Y học Ngoại trú — Mục 12",
+        "title": "Điện cơ đồ (EMG) và nghiên cứu tốc độ dẫn truyền thần kinh (NCV) a",
         "blocks": [
           {
             "type": "paragraph",
@@ -17844,7 +17840,7 @@ window.BOOK_CHAPTERS = [
             "width": 645,
             "height": 1100,
             "figureCode": "Hình tr.1165",
-            "caption": "Hình minh họa trang 1165 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Điện cơ đồ (EMG) và nghiên cứu tốc độ dẫn truyền thần kinh (NCV) a (tr. 1165)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -17854,7 +17850,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 219,
             "figureCode": "Hình tr.1166",
-            "caption": "Hình minh họa trang 1166 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Điện cơ đồ (EMG) và nghiên cứu tốc độ dẫn truyền thần kinh (NCV) a (tr. 1166)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -17863,7 +17859,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s13",
         "code": "12.13",
-        "title": "Y học Ngoại trú — Mục 13",
+        "title": "Bài Học Lâm Sàng 12-9",
         "blocks": [
           {
             "type": "paragraph",
@@ -17986,7 +17982,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s14",
         "code": "12.14",
-        "title": "Y học Ngoại trú — Mục 14",
+        "title": "Các yếu tố rủi ro 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -18037,8 +18033,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_152.jpg",
             "width": 835,
             "height": 574,
-            "figureCode": "Hình tr.1177",
-            "caption": "Hình minh họa trang 1177 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 12-6",
+            "caption": "12-6 Đục thủy tinh thể. (Trích dẫn có sự cho phép từ Tasman W, Jaeger EA. Tập bản đồ nhãn khoa lâm sàng của Bệnh viện Wills Eye. Ấn bản thứ 2. Lippincott Williams & Wilkins; 2001. Hình 12-2.) Đục thủy tinh thể Đục thủy",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -18162,8 +18158,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_153.jpg",
             "width": 795,
             "height": 1100,
-            "figureCode": "Hình tr.1184",
-            "caption": "Hình minh họa trang 1184 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "figureCode": "Hình 12-7",
+            "caption": "12-7 Viêm kết mạc do vi khuẩn. Wolters Kluwer; 2018. Hình 1-3A.) Rối loạn giấc ngủ Ngưng thở khi ngủ do tắc nghẽn A. Đặc điểm chung 1. Sự tắc nghẽn đường thở không liên tục (thường ở vùng hầu họng) gây ra các giai đoạn",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -18244,7 +18240,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s16",
         "code": "12.16",
-        "title": "Y học Ngoại trú — Mục 16",
+        "title": "Các kỹ thuật hạn chế dễ thực hiện hơn về mặt kỹ thuật, có tỷ lệ",
         "blocks": [
           {
             "type": "paragraph",
@@ -18568,7 +18564,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 853,
             "figureCode": "Hình 12-9",
-            "caption": "HÌNH 12-9: Các chất chủ vận toàn phần và bán phần. (Trích dẫn có sự cho phép từ Golan DE, Armstrong EJ, Armstrong AW, et al. Nguyên tắc Dược lý: Cơ sở Sinh lý bệnh của Liệu pháp Thuốc. Ấn bản thứ 4. Wolters Kluwer; 2016. Hình 19-8.) 3. Bupropion a. Tỷ lệ bỏ th",
+            "caption": "HÌNH 12-9: Các chất chủ vận toàn phần và bán phần. (Trích dẫn có sự cho phép từ Golan DE, Armstrong EJ, Armstrong AW, et al. Nguyên tắc Dược lý: Cơ sở Sinh lý bệnh của Liệu pháp Thuốc. Ấn bản thứ 4. Wolters Kluwer; 2016. Hình 19-8.) 3. Bupropion",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -18581,7 +18577,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s19",
         "code": "12.19",
-        "title": "Y học Ngoại trú — Mục 19",
+        "title": "Sàng lọc tăng lipid máu 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -18669,7 +18665,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 619,
             "figureCode": "Hình 12-10",
-            "caption": "HÌNH 12-10: Từ https:// www.cdc.gov/vaccines/schedules/hcp/imz/adult.html.",
+            "caption": "Hình minh họa: Y học Ngoại trú",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -18701,7 +18697,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s1",
         "code": "13.1",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa",
+        "title": "Luôn cố gắng so sánh phim X-quang ngực của bệnh nhân với phim",
         "blocks": [
           {
             "type": "subheading",
@@ -18777,7 +18773,7 @@ window.BOOK_CHAPTERS = [
             "width": 610,
             "height": 1100,
             "figureCode": "Hình tr.1220",
-            "caption": "Hình minh họa trang 1220 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Luôn cố gắng so sánh phim X-quang ngực của bệnh nhân với phim (tr. 1220)",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -18787,7 +18783,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 319,
             "figureCode": "Hình tr.1221",
-            "caption": "Hình minh họa trang 1221 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Luôn cố gắng so sánh phim X-quang ngực của bệnh nhân với phim (tr. 1221)",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -18797,7 +18793,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 1059,
             "figureCode": "Hình tr.1222",
-            "caption": "Hình minh họa trang 1222 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Luôn cố gắng so sánh phim X-quang ngực của bệnh nhân với phim (tr. 1222)",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -18806,7 +18802,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s2",
         "code": "13.2",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Phần 2",
+        "title": "Kiểm tra phim chụp nghiêng (xem Hình A-1)",
         "blocks": [
           {
             "type": "paragraph",
@@ -18925,7 +18921,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s3",
         "code": "13.3",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 3",
+        "title": "Biến chứng của truyền dịch tĩnh mạch 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -19044,7 +19040,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s4",
         "code": "13.4",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 4",
+        "title": "Dinh dưỡng đường tĩnh mạch (truyền vào tĩnh mạch) 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -19163,7 +19159,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s5",
         "code": "13.5",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 5",
+        "title": "Cephalosporin có liên quan mật thiết đến nhiễm trùng Clostridium",
         "blocks": [
           {
             "type": "paragraph",
@@ -19282,7 +19278,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s6",
         "code": "13.6",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 6",
+        "title": "Để nghe tiếng cọ xát màng ngoài tim, tiếng thổi hở van động mạch",
         "blocks": [
           {
             "type": "paragraph",
@@ -19381,7 +19377,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s7",
         "code": "13.7",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Phần 7",
+        "title": "Sự phân tách S2 trong quá trình hít vào và sự phân tách nghịch",
         "blocks": [
           {
             "type": "subheading",
@@ -19457,7 +19453,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 804,
             "figureCode": "Hình tr.1260",
-            "caption": "Hình minh họa trang 1260 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Sự phân tách S2 trong quá trình hít vào và sự phân tách nghịch (tr. 1260)",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           }
@@ -19589,7 +19585,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s9",
         "code": "13.9",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 9",
+        "title": "Nếu bệnh nhân Tình trạng không ổn định, thực hiện sốc điện chuyển",
         "blocks": [
           {
             "type": "paragraph",
@@ -19950,7 +19946,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s12",
         "code": "13.12",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 12",
+        "title": "Kiểm tra nồng độ lactate trong huyết thanh B",
         "blocks": [
           {
             "type": "paragraph",
@@ -20069,7 +20065,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s13",
         "code": "13.13",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Phần 13",
+        "title": "SPEP B",
         "blocks": [
           {
             "type": "paragraph",
@@ -20109,7 +20105,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 260,
             "figureCode": "Hình tr.1296",
-            "caption": "Hình minh họa trang 1296 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: SPEP B (tr. 1296)",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -20206,7 +20202,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s14",
         "code": "13.14",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 14",
+        "title": "Nitroglycerin B",
         "blocks": [
           {
             "type": "paragraph",
@@ -20310,7 +20306,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 462,
             "figureCode": "Hình tr.1309",
-            "caption": "Hình minh họa trang 1309 — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)",
+            "caption": "Hình minh họa: Nitroglycerin B (tr. 1309)",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)."
           },
@@ -20335,7 +20331,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s15",
         "code": "13.15",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Phần 15",
+        "title": "Cắt bỏ túi mật B",
         "blocks": [
           {
             "type": "paragraph",
@@ -20458,7 +20454,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s16",
         "code": "13.16",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 16",
+        "title": "Chụp X-quang ngực; nếu bình thường, bắt đầu điều trị bằng",
         "blocks": [
           {
             "type": "paragraph",
@@ -20577,7 +20573,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s17",
         "code": "13.17",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 17",
+        "title": "Vi khuẩn Listeria Vi khuẩn Salmonella C",
         "blocks": [
           {
             "type": "paragraph",
@@ -20696,7 +20692,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s18",
         "code": "13.18",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 18",
+        "title": "Nồng độ T4 tự do B",
         "blocks": [
           {
             "type": "paragraph",
@@ -20815,7 +20811,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s19",
         "code": "13.19",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 19",
+        "title": "Điều này liên quan đến việc sử dụng công thức Winter và PCO2 dự",
         "blocks": [
           {
             "type": "paragraph",
@@ -20934,7 +20930,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s20",
         "code": "13.20",
-        "title": "Giải thích X-quang, Điện tâm đồ và Xử trí Cấp cứu Nội khoa — Mục 20",
+        "title": "Siêu âm tim sẽ không giúp điều trị bệnh nhân trong trường hợp cấp",
         "blocks": [
           {
             "type": "paragraph",

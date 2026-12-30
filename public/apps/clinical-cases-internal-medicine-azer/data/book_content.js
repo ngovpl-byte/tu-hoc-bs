@@ -7,31 +7,19 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật",
+        "title": "Ca 2: Nội Dung",
         "blocks": [
           {
             "type": "paragraph",
             "text": "C. trachomatis Chlamydia trachomatis C3, C4 Các mảnh bổ thể C3 và C4 C3NeF Yếu tố gây viêm thận C3 trại Cyclic 39,59-adenosine monophosphate CAP Viêm phổi mắc phải trong cộng đồng CD41 Một tế bào bạch cầu T-helper CD81 Đây là tế bào T gây độc; còn được gọi là tế bào T diệt khuẩn hoặc tế bào lympho T gây độc. CEA Kháng nguyên phôi ung thư CFU Đơn vị hình thành khuẩn lạc CK-MB Creatine kinase dải cơ tim CML Bệnh bạch cầu tủy mãn tính CMV Vi-rút cự bào Hệ thần kinh trung ương Hệ thần kinh trung ương COPD Bệnh phổi tắc nghẽn mãn tính COX Cyclooxygenase CRF-1 Yếu tố giải phóng corticotropin-1 CRP Protein phản ứng C Dịch não tủy Dịch não tủy Chụp CT Chụp cắt lớp vi tính cTn Troponin tim cTnI Troponin tim I cTnT Troponin T tim CTPA Chụp mạch phổi bằng chụp cắt lớp vi tính Điểm CURB-65 C, lú lẫn; U, urê; R, hô hấp; B, huyết áp; 65, tuổi. 65 CXCL Chemokine đóng vai trò thu hút nhiều tế bào miễn dịch, cũng như trong quá trình hình thành mạch máu/động mạch và sự tiến triển của ung thư. CYP2E1 Nó là một thành viên của cytochrome P450, tham gia vào quá trình chuyển hóa các chất ngoại lai. thụ thể D Thụ thể dopamine Sóng Delta Trong điện tâm đồ (ECG), sóng delta là một đường lên bị nhòe trong phức hợp QRS, thường liên quan đến hội chứng tiền kích thích như hội chứng WPW. DHEAS Dehydroepiandrosterone sulphate NHÚNG Khớp liên đốt ngón tay xa DKA Nhiễm toan ceton do tiểu đường DMARDs Thuốc điều trị thấp khớp làm thay đổi tiến trình bệnh DNA Axit deoxyribonucleic"
           },
           {
-            "type": "subheading",
-            "text": "AL GRAWANY"
-          },
-          {
             "type": "paragraph",
             "text": "DR4 Đây là một kiểu huyết thanh của HLA, có liên quan đến viêm khớp dạng thấp ngoài khớp, bệnh cơ tim phì đại tắc nghẽn, bệnh thận IgA, một số loại lupus ban đỏ hệ thống và viêm đa cơ dạng thấp. dsDNA DNA mạch đôi DVT Huyết khối tĩnh mạch sâu DXA (hoặc DEXA) Đo mật độ xương bằng tia X năng lượng kép Vi khuẩn E. coli Vi khuẩn Escherichia coli EBV Virus Epstein-Barr Điện tâm đồ Điện tâm đồ ECL Các tế bào giống enterochromaffin EHEC Escherichia coli gây xuất huyết đường ruột EIEC Vi khuẩn Escherichia coli xâm nhập đường ruột ELISA xét nghiệm miễn dịch liên kết enzyme ELISpot Xét nghiệm miễn dịch liên kết enzyme EMG Điện cơ đồ EML4-ALK EML4 là gen giống protein liên kết với vi ống ở động vật da gai 4, được hợp nhất với kinase u lympho không điển hình. Gen (ALK); sự kết hợp này dẫn đến việc sản xuất một loại protein, EML4-ALK; được phân lập lần đầu tiên từ ung thư phổi tế bào nhỏ. eNOS Enzyme nitric oxide synthase nội mô EPEC Vi khuẩn Escherichia coli gây bệnh đường ruột ERCP Nội soi mật tụy ngược dòng ESR Tốc độ lắng máu hồng cầu Bệnh thận giai đoạn cuối bệnh thận giai đoạn cuối ETEC Vi khuẩn Escherichia coli gây độc ruột FAP Bệnh đa polyp tuyến gia đình FEV1 Thể tích thở ra gắng sức trong 1 giây FGF23 Yếu tố tăng trưởng nguyên bào sợi 23 FRAX Công cụ đánh giá nguy cơ gãy xương FVC Dung tích sống bắt buộc thiếu hụt G6PD thiếu hụt glucose-6-phosphate dehydrogenase GABA axit gamma-aminobutyric GADA Glutamate decarboxylase alpha GDP Guanosine diphosphate hoặc guanosine 5'-diphosphate GGT Gamma-glutamyl transferase GH Hocmon tăng trưởng GINA Viện Hen suyễn Toàn cầu GN Viêm cầu thận GnRH Hormone giải phóng gonadotropin Globus pallidus Bác sĩ đa khoa GTP Guanosine-59-triphosphate H.enzae H.pylori Haemophilus influenzae H1-thụ thể Vi khuẩn Helicobacter pylori HAP Thụ thể đối kháng histamine-1 Viêm phổi mắc phải trong bệnh viện HAV Virus viêm gan A Hb Hemoglobin HbA1c Hemoglobin A1c HBsAg Kháng nguyên bề mặt viêm gan B HBV Virus viêm gan B Bicarbonat HCO3 2 HCV Virus viêm gan C HDL Lipoprotein mật độ cao HDV Virus viêm gan D HEV Virus viêm gan E HGPRT Hypoxanthine-guanine phosphoribosyltransferase Hib Haemophilus Influenzae type b HIV Virus gây suy giảm miễn dịch ở người HLA Kháng nguyên bạch cầu người hs-cTnT Troponin T tim mạch độ nhạy cao IA2A Kháng thể tự miễn dịch chống lại protein 2 liên quan đến u tuyến tụy IAA Kháng nguyên tự miễn của tế bào đảo tụy Bệnh viêm ruột bệnh viêm ruột IBS Hội chứng ruột kích thích IBS-C Hội chứng ruột kích thích thể táo bón chiếm ưu thế IBS-D Hội chứng ruột kích thích thể tiêu chảy chiếm ưu thế IBS-M Hội chứng ruột kích thích hỗn hợp (IBS) IBS-U Hội chứng ruột kích thích không được phân loại ICA Kháng thể tế bào đảo tụy Ig Globulin miễn dịch IGF-1 Yếu tố tăng trưởng giống insulin loại 1 IL Interleukin TÔI Tiêm bắp INR Tỷ lệ chuẩn hóa quốc tế ITP xuất huyết giảm tiểu cầu miễn dịch IU Đơn vị quốc tế IV Tiêm tĩnh mạch Kháng Áp lực tĩnh mạch cảnh Klebsiella pneumoniae thể JVP K. pneumoniae Kv124 Đây là các kháng thể hướng đến kênh kali phụ thuộc điện thế; các thành viên phân nhóm 1–4 Tâm nhĩ trái Los Angeles LDDST Xét nghiệm ức chế dexamethasone liều thấp"
           },
           {
-            "type": "subheading",
-            "text": "AL GRAWANY"
-          },
-          {
             "type": "paragraph",
             "text": "LDH Lactate dehydrogenase LDL Lipoprotein mật độ thấp LMWH Heparin trọng lượng phân tử thấp LRP4 Peptide liên quan đến thụ thể lipoprotein 4 LTB4 Leukotriene B4 LTD4 Leukotriene D4 LV Tâm thất trái M. catarrhalis Moraxella catarrhalis MALT Mô bạch huyết liên kết với niêm mạc MCHC nồng độ hemoglobin trung bình trong hồng cầu MCTD Bệnh mô liên kết hỗn hợp MCV Thể tích hồng cầu trung bình NAM loại 1 U tân sinh nội tiết đa dạng loại 1 Virus MERS hội chứng hô hấp Trung Đông do vi rút corona MGDF yếu tố tăng trưởng và phát triển của tế bào megakaryocyte MGUS Bệnh tăng gammaglobulin đơn dòng không rõ ý nghĩa MHC phức hợp tương thích mô chính Chụp cộng hưởng từ Chụp cộng hưởng từ (MRI) MuSK tyrosine kinase đặc hiệu cơ N. meningitides Vi khuẩn Neisseria meningitidis NADP1 Nicotinamide adenine dinucleotide phosphate NADPH Nicotinamide adenine dinucleotide phosphate dạng khử; chất này được sử dụng trong các phản ứng đồng hóa tế bào. N-acetyl-p-benzoquinone imine giấc ngủ ngắn ĐẸP Viện Quốc gia về Sức khỏe và Chăm sóc Xuất sắc NLRP3 Phức hợp viêm NLRP3 được cho là đóng vai trò điều hòa kiểu hình viêm bẩm sinh của một số bệnh, bao gồm bệnh gút và tiểu đường loại 2. NPA Aspart protamine trung tính NPH Protamine trung tính Hagedorn NPL Lispro protamine trung tính Thuốc chống viêm không steroid Thuốc chống viêm không steroid (NSAIDs) thụ thể OP Thụ thể opioid OPG Osteoprotegerin Mở khóa Hệ điều hành sóng P Trong điện tâm đồ (ECG), sóng P biểu thị sự khử cực tâm nhĩ, sự co bóp tâm nhĩ hoặc thì tâm thu tâm nhĩ. P. aeruginosa Pseudomonas aeruginosa Plasmodium falciparum P. falciparum P. Pneumocystis jirovecii jirovecii P. sốt rét Plasmodium malariae Proteus mirabilis P. mirabilis P. ovale Plasmodium ovale Plasmodium vivax P. vivax p53 Gen ức chế khối u p53 (một loại protein 53 kilodalton [kDa]) Nhuộm PAS Nhuộm Periodic acid–Schiff pCO2 Áp suất riêng phần của carbon dioxide PCR Phản ứng chuỗi polymerase PCV Thể tích tế bào đóng gói PDGFR Thụ thể yếu tố tăng trưởng có nguồn gốc từ tiểu cầu Thể dục Thuyên tắc phổi PEF Lưu lượng thở ra tối đa Chụp PET Chụp cắt lớp phát xạ positron PfEMP1 Protein màng hồng cầu 1 của Plasmodium falciparum PG Prostaglandin Prostaglandin E2 Độ pH của PGE2 Tiềm năng hydro hay công suất hydro; đây là thang đo dùng để xác định độ axit hoặc độ kiềm của dung dịch nước. Nhiễm sắc thể Ph Nhiễm sắc thể Philadelphia PIP Khớp liên đốt ngón tay gần Protein kinase Ciota PKCiota (PKCI) PLA2R Thụ thể Phospholipase A2 PO Dùng đường uống Hội chứng POEMS Đây là một hội chứng đặc trưng bởi bệnh lý thần kinh ngoại biên, phì đại nội tạng, rối loạn nội tiết, bệnh tăng gammaglobulin đơn dòng và thay đổi da. PTH hormone tuyến cận giáp Sóng Q Trong điện tâm đồ (ECG), sóng Q biểu thị sự khử cực từ trái sang phải của vách liên thất. sóng R Trong điện tâm đồ (ECG), sóng R là độ lệch hướng lên đầu tiên sau... Sóng P; nó biểu thị giai đoạn khử cực sớm của tâm thất. RA Tâm nhĩ phải RANKL Chất kích hoạt thụ thể của yếu tố hạt nhân kb ligand Hồng cầu Hồng cầu Yếu tố thấp khớp Tần số vô tuyến RNA Axit ribonucleic RV Tâm thất phải S. aureus Tụ cầu vàng S. flexneri Shigella flexneri S. pneumoniae Streptococcus pneumoniae S. saprophyticus Staphylococcus saprophyticus S. typhimurium Salmonella typhimurium S1 1 S2 Âm tim thứ nhất và thứ hai"
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "paragraph",
@@ -44,10 +32,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Cơn thiếu máu cục bộ thoáng qua Cảm ơn trước! TIBC Tổng khả năng liên kết sắt TNF-α Yếu tố hoại tử khối u alpha Phân loại TNM Phân loại giai đoạn ung thư: T, kích thước khối u; N, mức độ lan đến hạch bạch huyết; M, di căn. Gen TP53 Nó nằm trên nhánh ngắn của nhiễm sắc thể 17 (17p13.1) và đột biến của nó đóng vai trò trong sự phát triển ung thư. TPMT Thiopurine methyltransferase TRAb Kháng thể IgG thụ thể TSH, còn được gọi là kháng thể thụ thể thyrotropin. TRAs Chất chủ vận thụ thể thrombopoietin TSH Hormone kích thích tuyến giáp tTG Transglutaminase mô TTP xuất huyết giảm tiểu cầu do huyết khối UGI Đường tiêu hóa trên UPEP Điện di protein nước tiểu Nhiễm trùng đường tiết niệu Nhiễm trùng đường tiết niệu Quét V/Q Chụp xạ hình thông khí/tưới máu VAP Viêm phổi liên quan đến thở máy Bạch cầu Bạch cầu Hội chứng WPW Y. Hội chứng Wolff–Parkinson–White enterocolitica Yersinia enterocolitica Nhuộm Ziehl–Neelsen vết nhuộm ZN"
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "subheading",
@@ -72,10 +56,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "' 391 Sau cơn tiêu chảy nặng Trường hợp... ' 400 7.1 Trường... Tích tụ dịch trong cơ thể tôi ' 411 hợp 7.2 Trường hợp 7.3 'Tôi chỉ cảm thấy mệt mỏi...' ' 420 Trường hợp 7.4 'Đau rát khi đi tiểu..."
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "paragraph",
@@ -118,7 +98,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s2",
         "code": "1.2",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 2)",
+        "title": "Ca 2: Câu Trả Lời",
         "blocks": [
           {
             "type": "subheading",
@@ -207,10 +187,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Thuốc NSAID gây ức chế cyclooxygenase (COX) và ức chế prostaglandin cũng như các tác dụng bảo vệ trung gian COX-2 của chúng. Điều này dẫn đến giảm"
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "subheading",
@@ -395,7 +371,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s3",
         "code": "1.3",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 3)",
+        "title": "Ca 1: Câu Hỏi Ôn Tập",
         "blocks": [
           {
             "type": "subheading",
@@ -506,7 +482,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s4",
         "code": "1.4",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 4)",
+        "title": "Ca 1: Câu Trả Lời",
         "blocks": [
           {
             "type": "subheading",
@@ -595,14 +571,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Bệnh Celiac là một bệnh tự miễn dịch được kích hoạt bởi việc tiếp xúc với gluten trong chế độ ăn uống ở những cá nhân có khuynh hướng di truyền. Gliadin, một loại protein hòa tan trong rượu của gluten, không thể bị phân giải hoàn toàn trong ruột và nhìn chung protein này vẫn còn trong lòng ruột của tất cả mọi người. Ở những người có khuynh hướng di truyền..."
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
-          },
-          {
-            "type": "paragraph",
-            "text": "A B."
           },
           {
             "type": "image",
@@ -799,7 +767,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s5",
         "code": "1.5",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 5)",
+        "title": "Ca 1: Thông Điệp Quan Trọng",
         "blocks": [
           {
             "type": "subheading",
@@ -1254,7 +1222,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s6",
         "code": "1.6",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 6)",
+        "title": "Ca 1: Câu Hỏi Ôn Tập (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -1503,10 +1471,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Vùng gõ đục di chuyển và có dấu hiệu cổ trướng"
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "paragraph",
@@ -2093,7 +2057,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s7",
         "code": "1.7",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 7)",
+        "title": "Ca 1: Câu Hỏi Ôn Tập (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -2166,10 +2130,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Ôn tập."
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "subheading",
@@ -2398,7 +2358,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s8",
         "code": "1.8",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 8)",
+        "title": "Ca 1: Trở Lại Với Khoa Học Cơ Bản",
         "blocks": [
           {
             "type": "subheading",
@@ -2689,7 +2649,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s9",
         "code": "1.9",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 9)",
+        "title": "Ca 1: Câu Hỏi Ôn Tập (tiếp 4)",
         "blocks": [
           {
             "type": "subheading",
@@ -2738,10 +2698,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Bệnh viêm ruột bao gồm viêm loét đại tràng và bệnh Crohn. Tỷ lệ mắc và tỷ lệ hiện mắc viêm loét đại tràng cao hơn so với bệnh Crohn."
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "paragraph",
@@ -2976,7 +2932,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s10",
         "code": "1.10",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 10)",
+        "title": "Ca 1: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -3155,7 +3111,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s11",
         "code": "1.11",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 11)",
+        "title": "Ca 1: Thảo Luận Trường Hợp",
         "blocks": [
           {
             "type": "subheading",
@@ -3268,10 +3224,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Các yếu tố nguy cơ gây viêm tụy cấp có thể được xác định như sau: (i) lạm dụng rượu mãn tính (thường gặp hơn ở nam giới), (ii) sỏi mật và (iii) sử dụng thuốc (như azathioprine, thiazide và estrogen), rối loạn chuyển hóa (như tăng triglyceride máu >11-30 mmol/L) và tắc nghẽn ống dẫn mật (ví dụ: ung thư tụy, tụy chia đôi, chấn thương bụng ở trẻ em). Khoảng 20% bệnh nhân không có yếu tố nguy cơ nào được xác định rõ ràng."
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "paragraph",
@@ -3642,7 +3594,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s12",
         "code": "1.12",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 12)",
+        "title": "Ca 1: Câu Hỏi Ôn Tập (tiếp 5)",
         "blocks": [
           {
             "type": "subheading",
@@ -3781,7 +3733,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s13",
         "code": "1.13",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 13)",
+        "title": "Ca 1: Câu Trả Lời (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -3878,10 +3830,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Xét nghiệm phân dưới kính hiển vi để tìm trứng và ký sinh trùng được thực hiện."
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "paragraph",
@@ -4084,7 +4032,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s14",
         "code": "1.14",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 14)",
+        "title": "Ca 1: Câu Trả Lời (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -4319,12 +4267,8 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s15",
         "code": "1.15",
-        "title": "Phần 1: Hệ thống Tiêu hóa & Gan mật (Phần 15)",
+        "title": "Ca 1: Trở Lại Với Khoa Học Cơ Bản (tiếp 3)",
         "blocks": [
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
-          },
           {
             "type": "paragraph",
             "text": "Các lựa chọn điều trị bao gồm tập thể dục, thay đổi chế độ ăn uống, thuốc chống co thắt, tăng cường chất xơ trong chế độ ăn, thuốc nhuận tràng (IBS-C), thuốc chống tiêu chảy (IBS-D), thuốc chủ vận serotonin (5-HT4) và thuốc đối kháng serotonin (5-HT3), thuốc kháng sinh, men vi sinh và sử dụng thuốc chủ vận guanylate cyclase C."
@@ -4457,7 +4401,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp",
+        "title": "Ca 2: Trường Hợp 2.1",
         "blocks": [
           {
             "type": "paragraph",
@@ -4688,10 +4632,6 @@ window.BOOK_CHAPTERS = [
             "text": "Tăng sản tế bào hình chén"
           },
           {
-            "type": "subheading",
-            "text": "AL GRAWANY"
-          },
-          {
             "type": "paragraph",
             "text": "Bảng 2.1.1 Các xét nghiệm chẩn đoán hen suyễn Kiểm tra chức năng phổi định kỳ Xét nghiệm chức năng phổi đặc biệt Thử nghiệm methacholine hoặc không khí lạnh Thách thức với các tác nhân cụ thể: nghề nghiệp, ma túy."
           },
@@ -4804,7 +4744,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s2",
         "code": "2.2",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 2)",
+        "title": "Ca 2: Trở Lại Với Khoa Học Cơ Bản",
         "blocks": [
           {
             "type": "subheading",
@@ -4999,7 +4939,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s3",
         "code": "2.3",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 3)",
+        "title": "Ca 2: Câu Trả Lời",
         "blocks": [
           {
             "type": "subheading",
@@ -5272,7 +5212,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s4",
         "code": "2.4",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 4)",
+        "title": "Ca 2: Câu Hỏi Ôn Tập",
         "blocks": [
           {
             "type": "subheading",
@@ -5403,7 +5343,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s5",
         "code": "2.5",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 5)",
+        "title": "Ca 2: Câu Trả Lời (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -5746,7 +5686,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s6",
         "code": "2.6",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 6)",
+        "title": "Ca 2: Thông Điệp Quan Trọng",
         "blocks": [
           {
             "type": "subheading",
@@ -5993,7 +5933,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s7",
         "code": "2.7",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 7)",
+        "title": "Ca 2: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -6184,7 +6124,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s8",
         "code": "2.8",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 8)",
+        "title": "Ca 2: Thông Điệp Quan Trọng (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -6439,7 +6379,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s9",
         "code": "2.9",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 9)",
+        "title": "Ca 2: Trở Lại Với Khoa Học Cơ Bản (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -6610,7 +6550,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s10",
         "code": "2.10",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 10)",
+        "title": "Ca 2: Thông Điệp Quan Trọng (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -6885,7 +6825,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s11",
         "code": "2.11",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 11)",
+        "title": "Ca 2: Trở Lại Với Khoa Học Cơ Bản (tiếp 4)",
         "blocks": [
           {
             "type": "subheading",
@@ -7168,7 +7108,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s12",
         "code": "2.12",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 12)",
+        "title": "Ca 2: Câu Trả Lời (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -7419,7 +7359,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s13",
         "code": "2.13",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 13)",
+        "title": "Ca 2: Trở Lại Với Khoa Học Cơ Bản (tiếp 5)",
         "blocks": [
           {
             "type": "subheading",
@@ -7714,7 +7654,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s14",
         "code": "2.14",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 14)",
+        "title": "Ca 2: Câu Trả Lời (tiếp 4)",
         "blocks": [
           {
             "type": "subheading",
@@ -8017,7 +7957,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s15",
         "code": "2.15",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 15)",
+        "title": "Ca 2: Thảo Luận Trường Hợp",
         "blocks": [
           {
             "type": "subheading",
@@ -8440,7 +8380,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s16",
         "code": "2.16",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 16)",
+        "title": "Ca 2: Thông Điệp Quan Trọng (tiếp 4)",
         "blocks": [
           {
             "type": "subheading",
@@ -8655,7 +8595,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s17",
         "code": "2.17",
-        "title": "Phần 2: Hệ thống Tim mạch & Hô hấp (Phần 17)",
+        "title": "Ca 2: Trở Lại Với Khoa Học Cơ Bản (tiếp 6)",
         "blocks": [
           {
             "type": "subheading",
@@ -8813,7 +8753,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Phần 3: Hệ thống Thần kinh",
+        "title": "Ca 3: Trường Hợp 3.1",
         "blocks": [
           {
             "type": "paragraph",
@@ -8988,7 +8928,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s2",
         "code": "3.2",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 2)",
+        "title": "Ca 3: Câu Hỏi Ôn Tập",
         "blocks": [
           {
             "type": "subheading",
@@ -9171,7 +9111,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s3",
         "code": "3.3",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 3)",
+        "title": "Ca 3: Sca Aica Pica",
         "blocks": [
           {
             "type": "subheading",
@@ -9380,7 +9320,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s4",
         "code": "3.4",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 4)",
+        "title": "Ca 3: Câu Trả Lời",
         "blocks": [
           {
             "type": "subheading",
@@ -9635,7 +9575,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s5",
         "code": "3.5",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 5)",
+        "title": "Ca 3: Trở Lại Với Khoa Học Cơ Bản",
         "blocks": [
           {
             "type": "subheading",
@@ -9790,7 +9730,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s6",
         "code": "3.6",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 6)",
+        "title": "Ca 3: Câu Hỏi Ôn Tập (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -9921,7 +9861,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s7",
         "code": "3.7",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 7)",
+        "title": "Ca 3: Câu Trả Lời (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -10100,10 +10040,6 @@ window.BOOK_CHAPTERS = [
             "text": "Bảng 3.4.1 tóm tắt các tác nhân gây bệnh quan trọng của viêm màng não không do virus. điều trị và phòng ngừa chúng."
           },
           {
-            "type": "subheading",
-            "text": "AL GRAWANY"
-          },
-          {
             "type": "paragraph",
             "text": "Bảng 3.4.1 Tác nhân gây bệnh, điều trị và phòng ngừa viêm màng não không do virus Tác nhân gây Điều trị Phòng ngừa bệnh Penicillin (hoặc chloramphenicol) Phòng ngừa bằng rifampicin cho người Vi khuẩn Neisseria meningitidis tiếp xúc gần; vắc xin polysaccharid (khả năng bảo vệ kém đối với nhóm B) Ampicillin, ceftriaxone hoặc cefotaxime (hoặc chloramphenicol) Haemophilus influenzae Penicillin (hoặc ceftriaxone hoặc chloramphenicol) Streptococcus pneumoniae Escherichia coli (và các vi khuẩn coliform khác), liên cầu khuẩn nhóm B Gentamicin 1 cefotaxime hoặc ceftriaxone (hoặc chloramphenicol)b Listeria monocytogenes Penicillin hoặc ampicillin 1 gentamicin Vi khuẩn lao (Mycobacterium tuberculosis) Isoniazid, rifampin, pyrazinamide và streptomycin Vắc xin polysaccharid chống lại vi khuẩn Hib loại B. Điều trị kịp thời viêm tai giữa và nhiễm trùng đường hô hấp; vắc xin polysaccharid đa chủng (23 serotype) Hiện chưa có vắc-xin nào."
           },
@@ -10264,7 +10200,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s8",
         "code": "3.8",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 8)",
+        "title": "Ca 3: Thông Điệp Quan Trọng",
         "blocks": [
           {
             "type": "subheading",
@@ -10623,7 +10559,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s9",
         "code": "3.9",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 9)",
+        "title": "Ca 3: Câu Hỏi Ôn Tập (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -10898,7 +10834,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s10",
         "code": "3.10",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 10)",
+        "title": "Ca 3: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -10981,7 +10917,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s11",
         "code": "3.11",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 11)",
+        "title": "Ca 3: Thông Điệp Quan Trọng (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -11224,7 +11160,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s12",
         "code": "3.12",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 12)",
+        "title": "Ca 3: Trở Lại Với Khoa Học Cơ Bản (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -11451,7 +11387,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s13",
         "code": "3.13",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 13)",
+        "title": "Ca 3: Câu Trả Lời (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -11762,7 +11698,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s14",
         "code": "3.14",
-        "title": "Phần 3: Hệ thống Thần kinh (Phần 14)",
+        "title": "Ca 3: Câu Hỏi Ôn Tập (tiếp 4)",
         "blocks": [
           {
             "type": "subheading",
@@ -11852,7 +11788,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Phần 4: Hệ thống Nội tiết",
+        "title": "Ca 4: Trường Hợp 4.1",
         "blocks": [
           {
             "type": "paragraph",
@@ -12055,7 +11991,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s2",
         "code": "4.2",
-        "title": "Phần 4: Hệ thống Nội tiết (Phần 2)",
+        "title": "Ca 4: Trở Lại Với Khoa Học Cơ Bản",
         "blocks": [
           {
             "type": "subheading",
@@ -12522,7 +12458,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s3",
         "code": "4.3",
-        "title": "Phần 4: Hệ thống Nội tiết (Phần 3)",
+        "title": "Ca 4: Thông Điệp Quan Trọng",
         "blocks": [
           {
             "type": "subheading",
@@ -12823,7 +12759,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s4",
         "code": "4.4",
-        "title": "Phần 4: Hệ thống Nội tiết (Phần 4)",
+        "title": "Ca 4: Câu Hỏi Ôn Tập",
         "blocks": [
           {
             "type": "subheading",
@@ -13122,7 +13058,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s5",
         "code": "4.5",
-        "title": "Phần 4: Hệ thống Nội tiết (Phần 5)",
+        "title": "Ca 4: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -13441,7 +13377,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s6",
         "code": "4.6",
-        "title": "Phần 4: Hệ thống Nội tiết (Phần 6)",
+        "title": "Ca 4: Thông Điệp Quan Trọng (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -13788,7 +13724,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s7",
         "code": "4.7",
-        "title": "Phần 4: Hệ thống Nội tiết (Phần 7)",
+        "title": "Ca 4: Trở Lại Với Khoa Học Cơ Bản (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -13979,7 +13915,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s8",
         "code": "4.8",
-        "title": "Phần 4: Hệ thống Nội tiết (Phần 8)",
+        "title": "Ca 4: Câu Trả Lời",
         "blocks": [
           {
             "type": "subheading",
@@ -14174,7 +14110,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s9",
         "code": "4.9",
-        "title": "Phần 4: Hệ thống Nội tiết (Phần 9)",
+        "title": "Ca 4: Thông Điệp Quan Trọng (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -14507,7 +14443,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s10",
         "code": "4.10",
-        "title": "Phần 4: Hệ thống Nội tiết (Phần 10)",
+        "title": "Ca 4: Câu Hỏi Ôn Tập (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -14638,7 +14574,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s11",
         "code": "4.11",
-        "title": "Phần 4: Hệ thống Nội tiết (Phần 11)",
+        "title": "Ca 4: Câu Trả Lời (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -14917,7 +14853,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s12",
         "code": "4.12",
-        "title": "Phần 4: Hệ thống Nội tiết (Phần 12)",
+        "title": "Ca 4: Câu Trả Lời (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -14979,7 +14915,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Phần 5: Hệ thống Huyết học & Miễn dịch",
+        "title": "Ca 5: Trường Hợp 5.1",
         "blocks": [
           {
             "type": "paragraph",
@@ -15390,7 +15326,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s2",
         "code": "5.2",
-        "title": "Phần 5: Hệ thống Huyết học & Miễn dịch (Phần 2)",
+        "title": "Ca 5: Câu Trả Lời",
         "blocks": [
           {
             "type": "subheading",
@@ -15513,7 +15449,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s3",
         "code": "5.3",
-        "title": "Phần 5: Hệ thống Huyết học & Miễn dịch (Phần 3)",
+        "title": "Ca 5: Câu Trả Lời (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -15966,7 +15902,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s4",
         "code": "5.4",
-        "title": "Phần 5: Hệ thống Huyết học & Miễn dịch (Phần 4)",
+        "title": "Ca 5: Thảo Luận Trường Hợp",
         "blocks": [
           {
             "type": "subheading",
@@ -16047,10 +15983,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Loạn thần"
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "paragraph",
@@ -16182,7 +16114,7 @@ window.BOOK_CHAPTERS = [
             "width": 187,
             "height": 275,
             "figureCode": "Hình tr.332",
-            "caption": "Hình minh họa trang 332 — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)",
+            "caption": "Hình minh họa: Ca 5: Thảo Luận Trường Hợp (tr. 332)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -16191,16 +16123,12 @@ window.BOOK_CHAPTERS = [
             "text": "Đường vân Độ dày da giảm Teo cơ và yếu cơ vùng đùi gần Vết bầm tím"
           },
           {
-            "type": "subheading",
-            "text": "C MỘT"
-          },
-          {
             "type": "image",
             "file": "img_012.jpg",
             "width": 183,
             "height": 277,
             "figureCode": "Hình tr.332",
-            "caption": "Hình 5.3.1 (A và B) Các biểu hiện lâm sàng chính của hội chứng Cushing. (C) Cùng một bệnh nhân trước khi phát triển hội chứng Cushing. (Nguồn: Ralston S, Penman I, Strachan M, Hobson R. Nguyên tắc và thực hành y học của Davidson. Ấn bản thứ 23. Anh: Elsevier; ",
+            "caption": "Hình 5.3.1 (A và B) Các biểu hiện lâm sàng chính của hội chứng Cushing. (C) Cùng một bệnh nhân trước khi phát triển hội chứng Cushing. (Nguồn: Ralston S, Penman I, Strachan M, Hobson R. Nguyên tắc và thực hành y học của Davidson. Ấn bản thứ 23. Anh: Elsevier;",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -16261,7 +16189,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s5",
         "code": "5.5",
-        "title": "Phần 5: Hệ thống Huyết học & Miễn dịch (Phần 5)",
+        "title": "Ca 5: Acth",
         "blocks": [
           {
             "type": "subheading",
@@ -16456,7 +16384,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s6",
         "code": "5.6",
-        "title": "Phần 5: Hệ thống Huyết học & Miễn dịch (Phần 6)",
+        "title": "Ca 5: Thảo Luận Trường Hợp (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -16679,10 +16607,6 @@ window.BOOK_CHAPTERS = [
             "text": "dịch; vôi hóa tuyến thượng thận được ghi nhận trong bệnh lao, xuất huyết, nhiễm nấm và u tế bào ưa crom."
           },
           {
-            "type": "subheading",
-            "text": "AL GRAWANY"
-          },
-          {
             "type": "paragraph",
             "text": "Sinh lý bệnh: Cả mineralocorticoid và glucocorticoid đều bị thiếu hụt."
           },
@@ -16759,7 +16683,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s7",
         "code": "5.7",
-        "title": "Phần 5: Hệ thống Huyết học & Miễn dịch (Phần 7)",
+        "title": "Ca 5: Câu Hỏi Ôn Tập",
         "blocks": [
           {
             "type": "subheading",
@@ -17006,7 +16930,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s8",
         "code": "5.8",
-        "title": "Phần 5: Hệ thống Huyết học & Miễn dịch (Phần 8)",
+        "title": "Ca 5: Trở Lại Với Khoa Học Cơ Bản",
         "blocks": [
           {
             "type": "subheading",
@@ -17169,10 +17093,6 @@ window.BOOK_CHAPTERS = [
             "text": "A1. A. Chỉ số HbA1c ≥ 6,5% được coi là dấu hiệu chẩn đoán bệnh tiểu đường. Chỉ số HbA1c từ 5,7% đến 6,4% cho thấy nguy cơ mắc bệnh tiểu đường tăng cao."
           },
           {
-            "type": "subheading",
-            "text": "AL GRAWANY"
-          },
-          {
             "type": "paragraph",
             "text": "A2. D. Các yếu tố cản trở việc đạt được mục tiêu kiểm soát đường huyết ở thanh thiếu niên có thể bao gồm kháng insulin ở tuổi dậy thì, suy giáp/cường giáp, bệnh celiac hoặc kém hấp thu, nhiễm trùng mãn tính, kiến thức không đầy đủ về bệnh tiểu đường, thiếu sự giám sát thích hợp của cha mẹ, rối loạn chức năng gia đình, thanh thiếu niên không tuân thủ điều trị, rối loạn tâm thần, rối loạn ăn uống và trầm cảm."
           },
@@ -17261,7 +17181,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s9",
         "code": "5.9",
-        "title": "Phần 5: Hệ thống Huyết học & Miễn dịch (Phần 9)",
+        "title": "Ca 5: Câu Trả Lời (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -17524,12 +17444,8 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s10",
         "code": "5.10",
-        "title": "Phần 5: Hệ thống Huyết học & Miễn dịch (Phần 10)",
+        "title": "Ca 5: Câu Trả Lời (tiếp 4)",
         "blocks": [
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
-          },
           {
             "type": "paragraph",
             "text": "D. Gây ra tình trạng thiếu folate E. Có tác động vừa phải đến hồ sơ lipid."
@@ -17606,7 +17522,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Phần 6: Hệ thống Cơ xương khớp",
+        "title": "Ca 6: Trường Hợp 6.1",
         "blocks": [
           {
             "type": "paragraph",
@@ -17967,12 +17883,8 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s2",
         "code": "6.2",
-        "title": "Phần 6: Hệ thống Cơ xương khớp (Phần 2)",
+        "title": "Ca 6: Câu Hỏi Ôn Tập",
         "blocks": [
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
-          },
           {
             "type": "paragraph",
             "text": "Bảng 6.1.2 Sử dụng xét nghiệm máu để phân biệt thiếu máu do thiếu sắt với các nguyên nhân khác gây thiếu máu hồng cầu nhỏ, nhược sắc. Xét nghiệm máu thiếu máu do thiếu sắt Bệnh thiếu máu thể Thalassemia (mang gen bệnh thalassemia) và thiếu máu sideroblastic. MCV Thấp Thấp Thấp Sắt huyết thanh Giảm Bình thường Nâng lên TIBC huyết thanh Nâng lên Bình thường Bình thường Ferritin huyết thanh Giảm Bình thường Nâng lên Sắt trong tủy xương Vắng mặt Hiện tại Hiện tại Tăng thụ thể chuyển hóa hòa tan trong huyết thanh Bình thường hoặc tăng cao Bình thường hoặc tăng cao Vắng mặt Hiện tại Dạng vòng Sắt trong nguyên bào hồng cầu MCV, thể tích hồng cầu trung bình; TIBC, tổng khả năng gắn kết sắt."
@@ -18102,7 +18014,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s3",
         "code": "6.3",
-        "title": "Phần 6: Hệ thống Cơ xương khớp (Phần 3)",
+        "title": "Ca 6: Câu Trả Lời",
         "blocks": [
           {
             "type": "subheading",
@@ -18471,7 +18383,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s4",
         "code": "6.4",
-        "title": "Phần 6: Hệ thống Cơ xương khớp (Phần 4)",
+        "title": "Ca 6: Thông Điệp Quan Trọng",
         "blocks": [
           {
             "type": "subheading",
@@ -18766,7 +18678,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s5",
         "code": "6.5",
-        "title": "Phần 6: Hệ thống Cơ xương khớp (Phần 5)",
+        "title": "Ca 6: Câu Hỏi Ôn Tập (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -19047,7 +18959,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s6",
         "code": "6.6",
-        "title": "Phần 6: Hệ thống Cơ xương khớp (Phần 6)",
+        "title": "Ca 6: Trở Lại Với Khoa Học Cơ Bản",
         "blocks": [
           {
             "type": "subheading",
@@ -19214,7 +19126,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s7",
         "code": "6.7",
-        "title": "Phần 6: Hệ thống Cơ xương khớp (Phần 7)",
+        "title": "Ca 6: Câu Trả Lời (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -19437,7 +19349,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s8",
         "code": "6.8",
-        "title": "Phần 6: Hệ thống Cơ xương khớp (Phần 8)",
+        "title": "Ca 6: Câu Hỏi Ôn Tập (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -19518,10 +19430,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Ôn tập."
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "subheading",
@@ -19788,7 +19696,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s9",
         "code": "6.9",
-        "title": "Phần 6: Hệ thống Cơ xương khớp (Phần 9)",
+        "title": "Ca 6: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -19994,7 +19902,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Phần 7: Hệ thống Thận & Tiết niệu",
+        "title": "Ca 7: Trường Hợp 7.1",
         "blocks": [
           {
             "type": "paragraph",
@@ -20453,7 +20361,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s2",
         "code": "7.2",
-        "title": "Phần 7: Hệ thống Thận & Tiết niệu (Phần 2)",
+        "title": "Ca 7: Câu Hỏi Ôn Tập",
         "blocks": [
           {
             "type": "subheading",
@@ -20749,7 +20657,7 @@ window.BOOK_CHAPTERS = [
             "width": 438,
             "height": 890,
             "figureCode": "Hình tr.424",
-            "caption": "Hình minh họa trang 424 — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)",
+            "caption": "Hình 7.2.2 Xơ hóa cầu thận khu trú từng phần; hình ảnh hiển vi quang học. (Nguồn: Kumar V, Abbas AK, Fausto N, Mitchell (tiếp theo) (tr. 424)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Các Trường hợp Lâm sàng trong Nội khoa (Samy Azer)."
           },
@@ -20786,7 +20694,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s3",
         "code": "7.3",
-        "title": "Phần 7: Hệ thống Thận & Tiết niệu (Phần 3)",
+        "title": "Ca 7: Trở Lại Với Khoa Học Cơ Bản",
         "blocks": [
           {
             "type": "subheading",
@@ -21125,7 +21033,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s4",
         "code": "7.4",
-        "title": "Phần 7: Hệ thống Thận & Tiết niệu (Phần 4)",
+        "title": "Ca 7: Thông Điệp Quan Trọng",
         "blocks": [
           {
             "type": "subheading",
@@ -21776,7 +21684,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s5",
         "code": "7.5",
-        "title": "Phần 7: Hệ thống Thận & Tiết niệu (Phần 5)",
+        "title": "Ca 7: Câu Trả Lời",
         "blocks": [
           {
             "type": "subheading",
@@ -22007,7 +21915,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s6",
         "code": "7.6",
-        "title": "Phần 7: Hệ thống Thận & Tiết niệu (Phần 6)",
+        "title": "Ca 7: Trở Lại Với Khoa Học Cơ Bản (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -22270,16 +22178,8 @@ window.BOOK_CHAPTERS = [
             "text": "1. Loét dạ dày tá tràng xuất huyết cấp tính (Trường hợp 1.1) 2. Hội chứng kém hấp thu, bệnh celiac (Trường hợp 1.2) 3. Ung thư đại trực tràng (Trường hợp 1.3) 4. Giãn tĩnh mạch thực quản gây xuất huyết, xơ gan, tăng áp lực tĩnh mạch cửa (Trường hợp 1.4). 5. Bệnh viêm ruột, viêm loét đại tràng (Trường hợp 1.5) 6. Viêm gan A cấp tính (Trường hợp 1.6) 7. Viêm tụy cấp (Trường hợp 1.7) 8. Viêm đại tràng do vi khuẩn (Trường hợp 1.8) 9. Hội chứng ruột kích thích (Trường hợp 1.9) 10. Hen phế quản (Trường hợp 2.1) 11. Bệnh lao phổi (Trường hợp 2.2) 12. Viêm phổi do vi khuẩn mắc phải trong cộng đồng (Trường hợp 2.3) 13. Bệnh phổi tắc nghẽn mãn tính (Trường hợp 2.4) 14. Thuyên tắc phổi (Trường hợp 2.5) 15. Nhồi máu cơ tim cấp tính (Trường hợp 2.6) 16. Suy tim sung huyết, hẹp van hai lá (Trường hợp 2.7) 17. Hẹp van động mạch chủ (Trường hợp 2.8) 18. Hội chứng Wolf-Parkinson-White (Trường hợp 2.9) 19. Ung thư phổi (Trường hợp 2.10) 20. Bệnh Parkinson (Trường hợp 3.1) 21. Đột quỵ (Trường hợp 3.2) 22. Đau lưng, thoát vị đĩa đệm (Trường hợp 3.3) 23. Viêm màng não do vi khuẩn cấp tính (Trường hợp 3.4) 24. Bệnh nhược cơ (Trường hợp 3.5) 25. Say nắng (Trường hợp 3.6) 26. Chóng mặt tư thế kịch phát lành tính (Trường hợp 3.7) 27. Bệnh thần kinh do tiểu đường, tiểu đường loại 2 (Trường hợp 3.8) 28. Viêm khớp dạng thấp (Trường hợp 4.1) 29. Viêm khớp thoái hóa (Trường hợp 4.2) 30. Loãng xương (Trường hợp 4.3) 31. Bệnh lupus ban đỏ hệ thống (Trường hợp 4.4) 32. Viêm khớp phản ứng (Trường hợp 4.5) 33. Bệnh gút cấp tính (Trường hợp 4.6) 34. Sốc phản vệ (Trường hợp 4.7) 35. Bệnh to đầu chi (Trường hợp 5.1) 36. Bệnh Graves (Trường hợp 5.2) 37. Hội chứng Cushing, u tuyến thượng thận (Trường hợp 5.3) 38. Bệnh Addison (Trường hợp 5.4) 39. Đái tháo đường loại 1, Nhiễm toan ceton do đái tháo đường (Trường hợp 5.5) 40. Hội chứng chuyển hóa, đái tháo đường loại 2 (Trường hợp 5.6) 41. Thiếu máu do thiếu sắt (Trường hợp 6.1) 42. Đa u tủy (Trường hợp 6.2) 43. Ban xuất huyết giảm tiểu cầu miễn dịch (Trường hợp 6.3) 44. Bệnh bạch cầu tủy mãn tính (Trường hợp 6.4) 45. Thiếu máu do thiếu men glucose-6-phosphate dehydrogenase (Trường hợp 6.5) 46. Sốt rét, nhiễm ký sinh trùng Plasmodium falciparum (Trường hợp 6.6) 47. Suy thận cấp (Trường hợp 7.1) 48. Hội chứng thận hư (Trường hợp 7.2) 49. Suy thận mạn tính (Trường hợp 7.3) 50. Nhiễm trùng đường tiết niệu (Trường hợp 7.4)"
           },
           {
-            "type": "subheading",
-            "text": "AL GRAWANY"
-          },
-          {
             "type": "paragraph",
             "text": "Chụp CT bụng, bệnh Addison, 319 khám bụng, trong suy tim, 140 hình ảnh bụng, viêm tụy cấp, 60 đau bụng, 1–10 thảo luận ca bệnh, 3 trong nhiễm toan ceton do tiểu đường, 329 chẩn đoán, 4 chẩn đoán phân biệt, 3–4 hội chứng ruột kích thích và, 78, 81 đặc điểm xét nghiệm, 3, 4–5 mục tiêu quản lý, 3, 6 đặc điểm sinh lý bệnh, 3, 4–5 biểu hiện, 3 triệu chứng và dấu hiệu, 3, 4 đau bụng trên, nhẹ, 3 chụp X-quang bụng, đối với viêm loét đại tràng, 42, 50 methyl hóa DNA bất thường, trong ung thư đại trực tràng, 22 đường dẫn AV phụ, 155 rối loạn cân bằng acid-base, quản lý, 413 trực khuẩn kháng acid (AFB), đờm trong, 102, 103 bệnh to đầu chi kết quả xét nghiệm máu, 292 nguyên nhân của, 294 đặc điểm lâm sàng của, 291 bệnh đồng mắc của, 294–295 chẩn đoán của, 293, 294 chẩn đoán phân biệt của, 292 điều tra của, 294 xét nghiệm cận lâm sàng của, 293 mục tiêu quản lý của, 293 MRI của, 293 sinh lý bệnh của, 291 triệu chứng ban đầu của, 295, 296 tỷ lệ mắc của, 294 vai trò của phẫu thuật trong, 294 dấu hiệu của, 292–293 triệu chứng của, 292 tế bào T hoạt hóa, trong viêm khớp dạng thấp, 237 kháng thể hoạt hóa thụ thể thyrotropin, trong bệnh Graves, 302 suy tuyến thượng thận cấp tính, nguyên nhân của, 321 tiêu chảy ra máu cấp tính, 68–76 nguyên nhân của, 71–72 dấu hiệu lâm sàng của, 68, 69 Tiêu chảy ra máu cấp tính (Tiếp theo) chẩn đoán phân biệt của, 68, 75 tiền sử của, 69 xét nghiệm cho, 75 kết quả xét nghiệm của, 69 điều trị của, 68, 70–71, 75 không viêm và viêm, 71, 71t, 75 đặc điểm bệnh lý của, 68, 70 dấu hiệu thực thể của, 69, 75 biểu hiện của, 68 cấy phân trong, 70 xét nghiệm phân cho, 69 bạch cầu và lactoferrin trong phân trong, 69 triệu chứng của, 69, 75 bệnh gút cấp tính, 274 kết quả xét nghiệm máu cho, 275t triệu chứng chính của, 275 đặc điểm lâm sàng của, 274, 275–276 chẩn đoán của, 275 chẩn đoán phân biệt của, 274–275 mục tiêu điều trị của, 274, 276 trong cơn cấp tính, 276 sinh lý bệnh của, 274, 276, 277f dấu hiệu của, 276 Chụp X-quang cho, 278 tăng kali máu cấp tính, điều trị, 413 viêm thận kẽ cấp tính, thuốc gây ra, 396 đột quỵ thiếu máu cục bộ cấp tính, nguyên nhân của, 180 tổn thương thận cấp tính, 397, 398 suy thận mạn tính so với, 412 nhồi máu cơ tim cấp tính, 129–137 troponin tim trong, 130, 131f đặc điểm lâm sàng của, 129, 130–132 dấu hiệu lâm sàng của, 130, 137 creatine kinase dải cơ tim trong, 132 chẩn đoán phân biệt của, 129–130 thay đổi ECG trong, 130, 131f, 137 điều trị của, 129, 132, 137 đặc điểm bệnh lý của, 129, 132 biểu hiện của, 129 triệu chứng của, 130, 136 viêm tụy cấp tính, 58–67 hình ảnh bụng của, 60 nguyên nhân của, 60–61, 66 biến chứng của, 66 viêm tụy cấp (Tiếp theo) Bệnh Addison (Tiếp theo) dấu hiệu chẩn đoán phân biệt của, 58, 59 thuốc gây ra, 61–62 kết quả của, 58 xét nghiệm trong phòng thí nghiệm cho, 60 quản lý, 58, 60 cơn đau của, 58 cơ chế bệnh sinh của, 58, 60, 61f, 66 đặc điểm bệnh lý của, 58, 60 biểu hiện của, 63 hình ảnh X quang của, 64 yếu tố nguy cơ của, 59 amylase huyết thanh trong, 60, 62, 62t lipase huyết thanh trong, 62, 62t nặng, 63, 66 triệu chứng và dấu hiệu của, 58, 59–60 suy thận cấp tính, 16, 17, 391–392 nguyên nhân của, 393f chẩn đoán phân biệt của, 392 kết quả của, 391–392 thiếu máu cục bộ, cơ chế cơ bản, 396 đặc điểm lâm sàng chính của, 391, 392–394 đặc điểm chính của, 392 mục tiêu quản lý của, 391, 395–396 bệnh sinh của, 394– 395, 395f sinh lý bệnh của, 391 dấu hiệu của, 394 triệu chứng của, 392– 394 viêm gan virus cấp tính, 51–57 biến chứng của, 56 chẩn đoán phân biệt của, 51–52 tiến triển thành mạn tính, 52, 52t kết quả của, 51 mục tiêu điều trị của, 51, 53 đặc điểm bệnh lý của, 51, 53 xét nghiệm huyết thanh học cho, 54, 54t triệu chứng và dấu hiệu của, 51, 52–53, 56 bệnh Addison (suy vỏ thượng thận nguyên phát), 317 kết quả xét nghiệm máu của, 318t nguyên nhân của, 321 đặc điểm lâm sàng của, 317 chẩn đoán của, 318 chẩn đoán phân biệt của, 317–318 kết quả xét nghiệm của, 319 mục tiêu điều trị của, 320 sinh lý bệnh của, 317, 320 nguyên phát so với thứ phát, 320, 320–321t điều tra X quang của, 319 của, 319 triệu chứng của, 318–319 ung thư biểu mô tuyến chất nhầy sử dụng thuốc nhuộm mucicarmine hoặc PAS cho, 165, 166 sẹo còn lại từ bệnh lao cũ, 165 polyp tuyến, ung thư đại trực tràng và, 21 vỏ thượng thận, 313 các vùng khác nhau của, 313 cơn khủng hoảng thượng thận, 319 tủy thượng thận, 313 tuyến thượng thận (tuyến trên thận), giải phẫu và sinh lý của, 313 tác dụng của adrenaline trong bàng quang, 286, 287 đối với sốc phản vệ, 284 cơ chế của, 284 hormone adrenocorticotrophic (ACTH) tiết, 161 AFB. xem trực khuẩn kháng axit (A/F) thử nghiệm kích thích phản ứng quá mẫn đường thở (AHR), 94, 95 bệnh gan do rượu cơ chế bệnh sinh của, 33–34 yếu tố nguy cơ, 32–33 ngưỡng phát triển, 33 chất gây dị ứng, hen phế quản và, 88, 96 ghép tế bào gốc đồng loại, 371, 372 viêm đại tràng do amip, 45t axit 5-aminosalicylic, cho viêm loét đại tràng, 46–48t, 48, 49, 50 amitriptyline, bệnh đa dây thần kinh đối xứng xa và, 230, 231 ANA. xem thiếu máu kháng thể kháng nhân, ung thư manh tràng và, 25, 26 nguyên nhân của, 348 các rối loạn mãn tính, thiếu máu do thiếu sắt so với, 345, 349 phân loại của, 348 định nghĩa của, 348 thiếu máu do thiếu sắt của các bệnh mãn tính so với, 349 kết quả xét nghiệm máu của, 346 nguyên nhân của, 348–349 đặc điểm lâm sàng của, 345 chẩn đoán phân biệt của, 345–346 đánh giá nội soi cho, 347 xét nghiệm cận lâm sàng của, 346–347, 347f thiếu máu (Tiếp theo) có thể liên quan đến viêm dạ dày và xuất huyết dạ dày do ibuprofen gây ra, 345 mục tiêu quản lý của, 347–348 thuốc uống cho, 347–348 sinh lý bệnh của, 345 dấu hiệu của, 346 triệu chứng của, 346 đặc điểm thalassemia và thiếu máu sideroblastic so với, 346t, 349 hồng cầu to, 349 quản lý, 413 hồng cầu bình thường, 349 bệnh thận do thuốc giảm đau, suy thận mãn tính so với, 412 thuốc giảm đau, cho đau lưng, 192–194t sốc phản vệ, 282 đặc điểm lâm sàng của, 282 chẩn đoán của, 283 chẩn đoán phân biệt của, 282 thuốc liên quan đến, 285 xét nghiệm cận lâm sàng của, 283 quản lý của, 283–284 sinh lý bệnh của, 282 nguy cơ phản ứng hai pha trong, 285–286 đánh giá mức độ nghiêm trọng của, 284 dấu hiệu của, 283 triệu chứng của, 283 đau thắt ngực, 148 phù mạch, sốc phản vệ so với, 282 thuốc ức chế men chuyển angiotensin (ACE), cho hẹp van động mạch chủ, 151 động mạch não trước, 178 kháng thể chống tuyến thượng thận, trong bệnh Addison, 319 thuốc kháng sinh cho nhiễm trùng E. coli sản sinh độc tố Shiga, 73 cho nhiễm trùng đường tiết niệu, 423, 425, 426 thuốc kháng cholinergic cho hen phế quản, 91–92t cho bệnh Parkinson, 171–172t thuốc chống co giật, cho bệnh tiểu đường xa đối xứng bệnh đa dây thần kinh, 227 thuốc chống trầm cảm, cho đau thần kinh, 229t thuốc chống động kinh, cho đau thần kinh, 229t kháng thể anti-IgE, cho hen phế quản, 91–92t thuốc chống viêm, cho bệnh gút cấp tính, 275 anti-La (SS-B), cho SLE, 263t kháng thể kháng nhân (ANA), cho SLE, 263t, 265 kháng thể kháng phospholipid, cho SLE, 263t thuốc chống loạn thần, đái tháo đường loại 2 và, 338 anti- Ro (SS-A), cho SLE, 263t anti-Sm, cho SLE, 263t nồng độ a1-antitrypsin, đối với bệnh mãn tính bệnh phổi tắc nghẽn, 115, 118, 119 thiếu hụt a1- antitrypsin, 118, 119, 120 kháng thể anti-UI-RNP, cho SLE, 263t rối loạn lo âu, bệnh Graves so với, 299 hở van động mạch chủ, 147–148t van động mạch chủ, bình thường, 151 thay van động mạch chủ, 150, 152 hẹp van động mạch chủ, 146–152 nguyên nhân của, 150, 151 đặc điểm lâm sàng của, 146, 148–149 dấu hiệu lâm sàng của, 149, 152 chẩn đoán phân biệt của, 146–147, 147– 148t điều trị của, 146, 149–150 bệnh lý của, 146, 149 quá trình sinh lý bệnh của, 151 sinh lý bệnh của, 150 biểu hiện 146 triệu chứng của, 148, 151 phẫu thuật tạo hình van động mạch chủ, 150 hệ thống chấm điểm APACHE-II, cho viêm tụy cấp, 63 chứng mất ngôn ngữ khởi phát cấp tính, 177 các loại chính của, 178, 179 cắt ruột thừa, viêm loét đại tràng và, 48, 49, 50 cánh tay, mất khả năng vận động khởi phát cấp tính, 177 khí máu động mạch cho bệnh phổi tắc nghẽn mãn tính, 115 cho suy thận mãn tính, 413 say nắng, 213 viêm khớp phản ứng, 268, 269t dạng nặng mãn tính của, 271, 272 chẩn đoán phân biệt của, 268–269 thay đổi mắt ở bệnh nhân mắc, 271 yếu tố di truyền trong, 270 tác nhân gây nhiễm trùng kích hoạt, 270 đặc điểm lâm sàng chính của, 268, 269 xét nghiệm cận lâm sàng của, 269, 270t mục tiêu quản lý của, 268, 269–270 vi sinh vật liên quan đến, 271, 272 đặc điểm bệnh lý của, 268, 269 thay đổi da liên quan đến, 271 tổn thương da đặc trưng của, 271, 272 triệu chứng của, 269, 271–272 thấp khớp, 233–244 triệu chứng chính của, 236–237, 244 đặc điểm lâm sàng của, 238t khám lâm sàng của, 237 chẩn đoán phân biệt của, 235, 236, 243 viêm khớp (Tiếp theo) các đặc điểm ngoài khớp của, 242, 243, 244 quản lý của, 235, 238 các đặc điểm bệnh lý của, 235, 237–238 biểu hiện của, 235–236, 236t viêm cột sống dính khớp huyết thanh âm tính so với, 239, 239t huyết thanh dương tính, 242, 243 mức độ nghiêm trọng của, 237, 244 các triệu chứng và dấu hiệu của, 235, 236–237 ung thư đại tràng lên, 23 sự phát triển cổ trướng của, trong xơ gan, 35–36 cơ chế bệnh sinh của, trong xơ gan, 31– 32 u nấm Aspergillus, lao và, 102, 103 Aspergillus, 109, 111 viêm phổi hít, 108 hen phế quản, 85–96 các đặc điểm lâm sàng của, 87, 88–89 chẩn đoán phân biệt của, 87, 88, 95, 96 chỉ định cho, 94 kết quả xét nghiệm cho, 89, 90t quản lý của, 87, 90, 91–92t, 96 cơ chế bệnh sinh của, 94, 95, 96 những thay đổi sinh lý bệnh trong, 87, 89 biểu hiện của, 87–88, 96 triệu chứng của, 88, 96 bệnh phổi tắc nghẽn mãn tính và, 114, 120 xơ vữa động mạch, 137 định nghĩa của, 133, 137 cơ chế bệnh sinh của, 134 yếu tố nguy cơ của, 133 điều trị của, 136 trật khớp đội trục, 243 bệnh Parkinson không điển hình, run so với, 169 viêm phổi không điển hình, 108 phản ứng Th1 không điển hình, viêm loét đại tràng và, 48, 49 kháng thể tự miễn dịch cho suy thận mãn tính, 413 trong bệnh tiểu đường loại 1, 328 phá hủy tuyến thượng thận tự miễn, 321 bệnh tự miễn, 300 bệnh Graves và, 301 thiếu máu tán huyết tự miễn, thiếu máu do thiếu sắt so với, 346 rụng lông nách, suy vỏ thượng thận nguyên phát (bệnh Addison) và, 322 azathioprine cho viêm khớp dạng thấp, 241t cho viêm loét đại tràng, 46–48t azithromycin, cho tiêu chảy ra máu cấp tính, 74, 75 Đau lưng B, 186–196 loại, 190 nguyên nhân, 188, 189, 189–190t, 195 khám lâm sàng, 188, 188t hình ảnh lâm sàng, 186, 187, 194, 195 chẩn đoán phân biệt, 186, 187, 195 điều trị ban đầu, 191, 194, 195 xét nghiệm, 186, 188–189, 191 quản lý, 186, 189, 191 đặc điểm bệnh lý, 189 biểu hiện, 186 triệu chứng và dấu hiệu, 187– 188 viêm đại tràng do vi khuẩn, 45t tiêu chảy nhiễm trùng do vi khuẩn, đặc điểm lâm sàng, 69–70, 70t viêm màng não do vi khuẩn, 197 các yếu tố dự báo lâm sàng và xét nghiệm, 201 corticosteroid kết hợp với kháng sinh trong, 201 chẩn đoán phân biệt chẩn đoán, 197–198 Escherichia coli là nguyên nhân gây ra, 200 phát hiện của, 197 đặc điểm lâm sàng chính của, 197, 198 mục tiêu và lựa chọn quản lý, 197, 199 đặc điểm bệnh lý của, 197, 198–199 phẫu thuật giảm béo, ở bệnh tiểu đường loại 2, 338 cấu trúc giải phẫu hạch nền tạo thành, 173 mạch (đường dẫn), 174, 175 thành phần của, 174, 175 đường dẫn trực tiếp và gián tiếp trong, 174 điều hòa dopaminergic của đường dẫn trực tiếp và gián tiếp trong, 174 chức năng của, 173 139 chóng mặt tư thế kịch phát lành tính, 218–224 chẩn đoán phân biệt của, 218–219 xét nghiệm cận lâm sàng của, 219, 224 điều trị của, 218, 220, 224 cơ chế bệnh sinh của, 219, 222, 223 biểu hiện của, 218 dấu hiệu của, 218, 219 triệu chứng của, 218, 219 beta-2 microglobulin, dùng cho bệnh đa u tủy, 355 thuốc chẹn beta, biện pháp phòng ngừa/hành động của, đối với sốc phản vệ, 285 đồ uống, loại, trong bệnh gan do rượu, 33 xuất huyết tuyến thượng thận hai bên, 321 xét nghiệm lấy mẫu xoang tĩnh mạch đá dưới hai bên, nguyên tắc, 314 xét nghiệm sinh hóa, đối với bệnh đa u tủy, 354 Sinh thiết ung thư đại tràng, 24 cho xơ gan, 30–31 cho đa u tủy, 355 bisphosphonates, cho hội chứng Cushing, 313 sốt hạ huyết áp, 384 hàng rào máu não, 182 cung cấp máu cho não, 183, 184 cấy máu, cho Plasmodium falciparum, 382 phết máu cho bệnh bạch cầu tủy mãn tính, 369 cho suy thận mãn tính, 413 cho thiếu máu do thiếu sắt, 346–347, 347f cho Plasmodium falciparum, 382 cho SLE, 263t xét nghiệm máu, cho đa u tủy, 354 BNP. xem peptide lợi niệu não, sắt trong cơ thể, phần lớn, 350, 351 cân nặng, giảm, 11–18 xương, sinh học của, 254–255 chọc hút tủy xương cho bệnh bạch cầu tủy mãn tính, 369, 369f cho bệnh đa u tủy, 355 xét nghiệm tủy xương, cho bệnh thiếu máu do thiếu sắt, 347 đau xương, 160 tái tạo xương, trong bệnh loãng xương, 254 tiêu xương, trong bệnh loãng xương, 254 thói quen đi tiêu, thay đổi của, ung thư đại trực tràng và, 24 rối loạn nhịp tim chậm, ngất xỉu so với, 154 dấu hiệu sớm của nhồi máu não trên CT của, 180f cung cấp động mạch ngoài sọ và trong sọ của, 179f peptide natriuretic não (BNP), trong hẹp van động mạch chủ, 149 khó thở, 160 hen phế quản, 85–96 đặc điểm lâm sàng của, 87, 88–89 chẩn đoán phân biệt của, 87, 88, 95, 96 chỉ định cho, 94 kết quả xét nghiệm cho, 89, 90 quản lý của, 87, 90, 91–92, 96 cơ chế bệnh sinh của, 94, 95, 96 thay đổi sinh lý bệnh trong, 87, 89 biểu hiện của, 87–88, 96 triệu chứng của, 88, 96 giãn phế quản, bệnh phổi tắc nghẽn mãn tính bệnh và, 114 viêm tiểu phế quản tắc nghẽn, bệnh phổi tắc nghẽn mãn tính và, 114 ung thư biểu mô phế nang, 165, 166 Nội soi phế quản kèm rửa phế quản, điều trị lao, 102, 103 điều trị ung thư phổi tế bào vảy, 159 dấu hiệu Brudzinski, 197 viêm bao hoạt dịch (viêm u ngón chân cái), bệnh gút cấp tính, 275 Ung thư manh tràng C, 23 thuốc chẹn kênh canxi, điều trị tăng huyết áp kèm viêm khớp gút cấp tính, 279, 280 canxi niệu, tăng tần suất đi tiểu thứ phát do, 353 hạn chế calo, trong bệnh tiểu đường, 338 calprotectin, trong bệnh viêm ruột, 45 Thủ thuật tái định vị sỏi tai, điều trị chóng mặt tư thế kịch phát lành tính, 220 CAP. xem nhiễm khuẩn mắc phải trong cộng đồng Viêm phổi do carbidopa/levodopa, điều trị bệnh Parkinson, 171–172t thông tim để chẩn đoán hẹp van động mạch chủ, 149, 152 để chẩn đoán suy tim, 141 các bệnh lý tim mạch, hen phế quản và, 88 siêu âm tim (2D), để chẩn đoán suy tim, 141 khám tim, trong trường hợp suy tim, 140 troponin tim (cTn), trong trường hợp nhồi máu cơ tim cấp tính, 130, 131f các triệu chứng chính, run và, 170 đột quỵ do tắc mạch tim, 183, 184 hội chứng Carney, bệnh to đầu chi so với, 292 thuốc ức chế catechol-O-methyltransferase, để chẩn đoán bệnh Parkinson, 171–172t, 175 xâm lấn xoang hang, trong bệnh to đầu chi, 295, 296 tế bào lympho CD8+, trong đường thở sụn, 118, 119 xét nghiệm kháng thể celiac, để chẩn đoán hội chứng ruột kích thích, 81, 82 bệnh celiac, 12–13 Hình ảnh lâm sàng của, 15 biến chứng của, 15, 18 chẩn đoán của, 12, 16, 18 teo niêm mạc ruột tăng cao ở, 15 kháng thể celiac trong huyết thanh tăng cao ở, 15 dịch tễ học của, 14 sinh thiết ruột của, 13f thay đổi mô học ruột của, 16 cơ chế bệnh sinh của, 14–15 nguy cơ của, 13 xét nghiệm huyết thanh học cho, 13, 16, 18 dấu hiệu và triệu chứng của, 15 sinh thiết ruột non cho, 13, 16, 18 Tự miễn dịch tế bào, trong bệnh tiểu đường loại 1, 328 viêm mô tế bào, bệnh gút cấp tính so với, 274 hệ thần kinh trung ương, bệnh lao phổi và, 98 chóng mặt trung ương, chóng mặt ngoại biên so với, 220t, 221 tự điều hòa lưu lượng máu não, 182 yếu tố chuyển hóa của, 182 sốt rét não, 385 dịch não tủy, viêm màng não do vi khuẩn, virus, nấm và lao, 201, 202t Phân tích áp lực dịch não tủy, 197 hóa trị liệu, cho bệnh lao phổi, 100 đau ngực, 160 nhồi máu cơ tim cấp tính, 130 suy tim, 139 chụp X-quang ngực viêm tụy cấp tính, 64 bệnh Addison, 319 hen phế quản, 95, 96 bệnh phổi tắc nghẽn mãn tính, 114 hội chứng Cushing, 311 suy tim, 140 say nắng, 214 lao phổi, 99 ung thư biểu mô tế bào vảy phổi, 159 Chlamydophila psittaci, 109, 110 ứ mật, 28–29 statin hạ cholesterol, 135–136 mất ổn định nhiễm sắc thể, trong ung thư đại trực tràng, 22 nghiện rượu mãn tính, hội chứng Cushing so với, 309 sốt rét falciparum mãn tính, 384 viêm cầu thận mãn tính, suy thận mãn tính so với, 412 nhiễm độc chì mãn tính ngộ độc, bệnh gút cấp tính so với, 275 bệnh bạch cầu tủy mãn tính (CML) hình ảnh lâm sàng của, 367, 368 được định nghĩa, 370, 371 chẩn đoán phân biệt của, 367, 368 đột biến gen trong, 371 imatinib cho, 370, 371, 372 các xét nghiệm cho, 367, 369 quản lý của, 367, 369–370, 372 các giai đoạn của, 372 biểu hiện của, 367, 368 dấu hiệu của, 369, 372 triệu chứng của, 368–369, 372 bệnh phổi tắc nghẽn mãn tính (COPD), 113–120 nguyên nhân của, 119 bệnh phổi tắc nghẽn mãn tính (Tiếp theo) đặc điểm lâm sàng của, 113, 114–115 dấu hiệu lâm sàng của, 114, 120 định nghĩa của, 116 chẩn đoán phân biệt của, 113, 114 thành đường thở xa trong, 119 tăng thể tích phổi động trong, 117 trao đổi khí trong, 118 kết quả xét nghiệm của, 114–115 quản lý của, 113, 115–116, 120 đặc điểm bệnh lý của, 113, 115 thay đổi sinh lý bệnh trong, 117 sinh lý bệnh của, 116–117 biểu hiện của, 113–114 yếu tố nguy cơ của, 117 tăng thể tích phổi tĩnh trong, 117 triệu chứng của, 114 suy thận mãn tính, 411 thiếu máu trong, 416 bệnh xương trong, 416 nguyên nhân của, 414–415 đặc điểm lâm sàng của, 411 lọc máu cho, 416 chẩn đoán phân biệt của, 412 Các xét nghiệm trong phòng thí nghiệm về, 412– 413, 414f mục tiêu quản lý, 413–414 sinh lý bệnh của, 411, 413, 415f hình ảnh học của, 413 yếu tố nguy cơ của, 417 dấu hiệu của, 412 triệu chứng của, 412 ciprofloxacin, cho nhiễm trùng đường tiết niệu, 423, 423t mất nhịp sinh học, trong hội chứng Cushing, 310 suy tuần hoàn, trong sốc phản vệ, 285, 286, 287 xơ gan, 28–39 sinh thiết cho, 30–31 nguyên nhân của, 31, 34, 38, 39 đặc điểm lâm sàng của, 28, 29 định nghĩa của, 34 sự phát triển của cổ trướng trong, 35–36 chẩn đoán phân biệt của, 28, 29 thay đổi mô bệnh học trong, 34 các xét nghiệm trong phòng thí nghiệm cho, 28, 30 các biến chứng chính của, 31 quản lý, 28, 32, 33f, 39 cơ chế bệnh sinh của cổ trướng trong, 31–32 đặc điểm bệnh lý của, 31 thay đổi sinh lý bệnh trong, 32, 39 bệnh não do tăng áp lực tĩnh mạch cửa và, 36 các xét nghiệm chẩn đoán hình ảnh cho, 30 xơ gan (Tiếp theo) dấu hiệu của, 29–30, 38 triệu chứng của, 29, 38 hội chứng thận hư so với, 400 CK-MB. xem creatine kinase dải cơ tim Nhiễm trùng Clostridium difficile, 45t ngón tay dùi trống, 161 CML. xem bệnh bạch cầu tủy mãn tính coamoxiclav, cho nhiễm trùng đường tiết niệu, 423, 423t rối loạn chức năng nhận thức, trong suy tim, 139 sản xuất collagen, xơ gan và, 37–38 chuỗi u tuyến ruột kết – ung thư ruột kết, những thay đổi bệnh lý và phân tử ở, 21f Nội soi đại tràng, đối với ung thư đại trực tràng, 24, 25, 26 ung thư đại trực tràng, 19–27 biểu hiện lâm sàng của, 23, 26 vị trí di căn phổ biến nhất của, 25, 26 vị trí phổ biến nhất của, 25, 26 chẩn đoán của, 20, 24 chẩn đoán phân biệt của, 19–20, 24, 26 phân bố của, 23–24 đặc điểm xét nghiệm của, 19, 20–22 quản lý, 19, 22, 24–2526 trình tự bệnh lý và phân tử của u tuyến ruột kết – ung thư ruột kết, 21, 21f đặc điểm sinh lý bệnh của, 19, 20–22 sinh lý bệnh của, 20 bảo vệ chống lại, 22 nghiên cứu X quang của, 22 yếu tố nguy cơ của, 20, 22, 26 vai trò của di truyền học trong, 22, 26 sàng lọc để phát hiện sớm, 24 triệu chứng và dấu hiệu của, 19, 20 biểu hiện điển hình của, 20 viêm phổi do vi khuẩn mắc phải trong cộng đồng (CAP), 105, 108 sinh vật gây ra, 107t bổ thể C3a, trong bệnh lupus ban đỏ hệ thống, 265, 266 chụp cắt lớp vi tính (CT), của bệnh đa u tủy, 355 mất ý thức, chẩn đoán phân biệt của, 153–154 COPD. xem bệnh phổi tắc nghẽn mãn tính corticosteroid, 313 sốc phản vệ và, 285 với kháng sinh trong viêm màng não do vi khuẩn, 201 cho viêm màng não do vi khuẩn, 199 cho hội chứng thận hư, 404 cho thở rít, 286 bệnh tiểu đường loại 2 và, 338 co-trimoxazole, dùng cho nhiễm trùng đường tiết niệu, 423t ho, 159, 160 dai dẳng, 159 Nồng độ C-peptide, ở bệnh tiểu đường loại 1 so với loại 2, 339, 340 khám thần kinh sọ não, đối với chứng đau đầu, 197 protein phản ứng C (CRP) 278 trường hợp viêm khớp gút cấp tính, 190 trường hợp đau lưng, 355 trường hợp đa u tủy, 382 trường hợp nhiễm Plasmodium falciparum, 235 trường hợp viêm khớp dạng thấp. SLE và, 265, 266 creatine kinase dải cơ tim (CK-MB), trong nhồi máu cơ tim cấp tính, xét nghiệm creatinine 132, bệnh lupus ban đỏ hệ thống (SLE), bệnh Crohn 263t, viêm loét đại tràng 45t, 50, 43, 44t CRP. xem protein phản ứng C cryoglobulin, đối với suy thận mãn tính, 413 Cryptococcus neoformans, 200t Xét nghiệm dịch não tủy, đối với Plasmodium falciparum, 382 CT. xem chụp cắt lớp vi tính CT ngực, đối với bệnh phổi tắc nghẽn mãn tính, 115 Chụp CT đại tràng, đối với ung thư đại trực tràng, 24 Chụp mạch phổi bằng CT (CTPA), đối với tắc mạch phổi, 123, 126, 127 Chụp CT 64 trường hợp viêm tụy cấp, 24 trường hợp ung thư đại trực tràng, 24 trường hợp say nắng, 214 trường hợp viêm loét đại tràng, 42, 50 trường hợp chụp CTPA. xem chụp mạch phổi CT, dấu hiệu Cullen, 59, 66 điểm CURB-65, đối với viêm phổi, 106, 111 bệnh Cushing, hội chứng Cushing so với, 314 hội chứng Cushing, 308–309 kết quả xét nghiệm máu của, 309t đặc điểm lâm sàng của, 308, 311f bệnh Cushing so với, 314 các phương pháp chẩn đoán cho, 314 chẩn đoán phân biệt của, 309 các phát hiện của, 308–309 các xét nghiệm cận lâm sàng của, 310– 311 mục tiêu điều trị của, 311– 313 điều trị nội khoa của, 313 đặc điểm bệnh lý của, 311, 312f, 312t sinh lý bệnh của, 308 siêu âm vùng chậu của, 309 chẩn đoán sơ bộ của, 314 Hội chứng Cushing (Tiếp theo) dấu hiệu của, 310 điều trị phẫu thuật của, 313 triệu chứng của, 309–310 cyclooxygenase-1 (COX-1), 7, 9 cyclooxygenase-2 (COX-2), 7 cyclophosphamide, cho viêm khớp dạng thấp, 241t cyclosporine cho viêm khớp dạng thấp, 241t cho viêm loét đại tràng, 46–48t viêm bàng quang, nhiễm trùng đường tiết niệu và, 421, 425, 426 thuốc gây độc tế bào, cho hội chứng thận hư, 404 kháng nguyên liên quan đến tế bào lympho T gây độc tế bào 4, Bệnh Graves và, 301 D Tế bào D (tế bào nội tiết), 6 Xét nghiệm D-dimer, để chẩn đoán tắc mạch phổi, 123, 125–126 phản xạ gân sâu, 177 huyết khối tĩnh mạch sâu (DVT), yếu tố nguy cơ, 125 mất nước, say nắng và, 216 bệnh thần kinh mất myelin, cảm giác, 230 trầm cảm, hội chứng Cushing so với, 309 viêm da dạng herpes, bệnh celiac và, 17 đái tháo nhạt, hội chứng Cushing và, 315, 316 đái tháo đường, 177 hội chứng Cushing so với, 309 loại 1, 325 vai trò của kháng thể tự miễn trong, 328 biến chứng của, 328–329 đặc điểm thiết yếu của, 328 vai trò của hệ thống HLA trong, 328 bệnh lý tiềm ẩn, 328 vai trò của tự miễn dịch tế bào trong, 328 loại 2 so với, 333t loại 2, 331 vai trò của phẫu thuật bariatric trong, 338 đặc điểm lâm sàng của, 331 đái tháo đường và, 339, 340 chẩn đoán phân biệt của, 331 những thay đổi sớm trong cơ chế bệnh sinh của, 338 vai trò của incretin trong, 338 thuốc làm trầm trọng thêm, 338–339 thuốc hạ đường huyết đường uống được sử dụng trong điều trị, 334–336t sự thuyên giảm của, 338 loại 1 so với, 333, vai trò giảm cân của 333t trong, 338 Tiêu chí chẩn đoán của Tổ chức Y tế Thế giới, 326 Chương trình phòng ngừa bệnh tiểu đường (DPP), 338 nhiễm toan ceton do tiểu đường (DKA), 324 đau bụng ở, 329 kết quả xét nghiệm máu ở, 325 ở trẻ em, 329, 330 đặc điểm lâm sàng của, 324 chẩn đoán phân biệt của, 325 kết quả xét nghiệm của, 326 mục tiêu quản lý của, 326, 327 buồn nôn ở, 329 sinh lý bệnh của, 324, 326 triệu chứng và dấu hiệu của, 325–326 nôn ở, 329 bệnh thận do tiểu đường, suy thận mạn tính so với, 412 lọc máu, cho suy thận mạn tính, 414, 416 tác dụng tiêu chảy của pyridostigmine, 210 nặng, cơn, 389– 399 Số lượng bạch cầu khác biệt, đối với Plasmodium falciparum, 382 bướu giáp nhiễm độc lan tỏa, bệnh Graves so với, 299 đường dẫn trực tiếp, trong hạch nền, 174 thoát vị đĩa đệm, 186 thuốc chống thấp khớp điều chỉnh bệnh (DMARDs), 239, 244 chỉ định cho, 239 cho viêm khớp dạng thấp, 241 mất thăng bằng, 221 nghiệm pháp Dix-Hallpike, trong chóng mặt tư thế kịch phát lành tính, 219, 221, 223 chóng mặt, 220, 223 các loại, 220–221 DKA. xem nhiễm toan ceton do tiểu đường DMARDs. xem thuốc điều trị thấp khớp làm thay đổi bệnh khiếm khuyết sửa chữa DNA, trong ung thư đại trực tràng, 22 chất chủ vận dopamine, cho bệnh Parkinson, 171–172t thụ thể dopamine các chức năng sinh lý được điều hòa bởi, 173 phân nhóm của, 173 ADN mạch đôi (dsDNA), đối với SLE, 263t, 266 DPP. xem Chương trình Phòng ngừa Bệnh tiểu đường, giảm tiểu cầu do thuốc, 363 dsDNA. xem ADN mạch đôi, DVT. xem huyết khối tĩnh mạch sâu, điểm DXA, trong loãng xương, 258 bệnh xương động, 416 tăng thể tích phổi động, trong bệnh phổi tắc nghẽn mãn tính, 117 khó nuốt, 160 tổn thương loạn sản, ung thư đại trực tràng và, 21 khó thở, thuyên tắc phổi và, 125, 126 Nhiễm trùng E. coli, bệnh Addison và, 322, 323 nhược cơ khởi phát sớm, 208, 208t ECG. xem điện tâm đồ siêu âm tim, đối với hẹp van động mạch chủ, 149, 152 điện tâm đồ (ECG), 153 trong nhồi máu cơ tim cấp tính, 130, 131f, 137 đối với suy tim, 140–141 đối với say nắng, 214 điện cơ đồ (EMG), đối với nhìn đôi, 205 EMG. xem điện cơ đồ khí phế thũng, COPD và, 118, 119 enalapril (enzyme chuyển đổi angiotensin) chất ức chế), dùng cho huyết áp cao, 391 Tế bào nội tiết. Xem tế bào D. rối loạn nội tiết, loãng xương và dinh dưỡng đường ruột, 255 trong viêm tụy cấp, 65, 66 nhiễm trùng đường ruột, liên quan đến ngộ độc thực phẩm, 72, 72 tế bào enterochromaffin, 6 tế bào giống enterochromaffin (ECL), 6 đột biến thụ thể yếu tố tăng trưởng biểu bì (EGFR), ung thư phổi, 164 tiêm steroid ngoài màng cứng, đau lưng, 191, 196 epinephrine, xơ gan và, 36 lớp biểu mô, niêm mạc dạ dày, 7 u hạt biểu mô, viêm loét đại tràng và, 49 Virus Epstein–Barr, 52t xơ gan và, 37, 38 tốc độ lắng máu (ESR) đối với viêm khớp gút cấp tính, 278 trong đau lưng, 190 đối với suy thận mãn tính, 413 trong viêm khớp dạng thấp, 235 thiếu hụt erythropoietin, 416 Escherichia coli, 200 tấn nguyên nhân phổ biến gây viêm màng não do vi khuẩn ở trẻ sơ sinh, 200 tăng trưởng, cấy nước tiểu, 420 ESR. xem tốc độ lắng máu hồng cầu run vô căn, run so với, 169 hen phế quản do tập thể dục, phân biệt chẩn đoán, 88 co thắt phế quản do tập thể dục, 95, 96 cơ chế bệnh sinh của, 94 khả năng chịu đựng khi tập thể dục, thuyên tắc phổi và, 125, 126 rối loạn chức năng cơ ngoài nhãn cầu, gây song thị, 304, 305 các chi, khám nghiệm, trong suy tim, 140, 141f 140, 141f F cơ mặt, bất động, 170 cường giáp giả tạo, bệnh Graves so với, 299 mệt mỏi, trong suy tim, 139 gan nhiễm mỡ, bệnh gan do rượu và, 33 phụ nữ, đau lưng, 187 sulfat sắt, cho bệnh thiếu máu do thiếu sắt, 347–348 Sốt, tăng đột biến định kỳ, các biểu hiện lâm sàng của yếu tố tăng trưởng nguyên bào sợi 23 (FGF23) giảm. bệnh thận mãn tính và, 417, 418 giây đầu tiên (FEV1), trong COPD, 118, 119 nội soi phế quản mềm, đối với các khối u trung tâm, 161 xơ hóa cầu thận phân đoạn khu trú, 402, 403f, 408, 409 xét nghiệm công thức máu toàn phần 369 trường hợp mắc bệnh bạch cầu tủy mãn tính, 115 trường hợp mắc bệnh phổi tắc nghẽn mãn tính, 413 trường hợp mắc bệnh say nắng, 213 trường hợp mắc bệnh xuất huyết giảm tiểu cầu miễn dịch, 362 trường hợp mắc bệnh thiếu máu do thiếu sắt, 347 trường hợp mắc bệnh sốt rét do Plasmodium falciparum, 382 trường hợp mắc bệnh lupus ban đỏ hệ thống (SLE), 263t Furosemide (thuốc lợi tiểu quai), dùng cho huyết áp cao, 391 G dáng đi, 170 globulin gamma, loãng xương và, 257, 258 globulin g, viêm gan virus cấp tính và, 53 xuất huyết dạ dày, thiếu máu do thiếu sắt có thể liên quan đến, gây ra bởi ibuprofen, 345 tổn thương niêm mạc dạ dày, 7 hệ thống phòng vệ, 7 viêm dạ dày, thiếu máu do thiếu sắt có thể liên quan đến, gây ra bởi ibuprofen, 345 viêm dạ dày ruột, nhiễm trùng, 391–392 rối loạn tiêu hóa, loãng xương và, 255–256 hệ tiêu hóa, bệnh lao phổi và, 98–99 gatifloxacin, cho nhiễm trùng đường tiết niệu, 423t giới tính, bệnh gan do rượu và, 32 di truyền, bệnh gan do rượu và, 32 hệ tiết niệu sinh dục, bệnh lao phổi và, 98 gentamicin, kết quả xét nghiệm ức chế dexamethasone liều thấp và, 315 GH. xem hormone tăng trưởng 'Ghon focus', 103 Hệ thống điểm Glasgow, đối với viêm tụy cấp, 63, 63t, 64, 65 tốc độ lọc cầu thận, 391–392 giảm, suy thận cấp tính so với, 392 cầu thận, đa u tủy và, 358, 359 viêm cầu thận tăng sinh, 402 xơ cứng, 402 viêm cầu thận, 402 so sánh các phân nhóm của, 405, 405– 407t các yếu tố góp phần của, 404 các yếu tố môi trường của, 405 các yếu tố di truyền của, 404 cơ chế miễn dịch của, 405 mao mạch gian mạch, 402 cơ chế bệnh sinh của, 404–405 các bệnh hệ thống trong, 404 bệnh lý cầu thận, 402 màng, 402, 403f bệnh cầu thận, 402 xơ cầu thận, phân đoạn khu trú, 402, 403f, 408, 409 bệnh ống cầu thận, suy thận cấp tính so với, 392 thuốc đối kháng GLP-1, đái tháo đường loại 2 và, 339, 340 thiếu hụt glucocorticoid, 320 chuyển hóa glucose, thuốc làm trầm trọng thêm, 338– 339 xét nghiệm dung nạp glucose cho bệnh to đầu chi, 293 thất bại trong việc ức chế GH trong, 295, 296 thiếu hụt glucose-6-phosphate dehydrogenase (G6PD), 279, 373–379 kết quả xét nghiệm máu, 374t hình ảnh lâm sàng, 374 mức độ nghiêm trọng của tan máu, 377 chẩn đoán, 378 chẩn đoán phân biệt, 373–374 nữ giới, 376 gen của, 377, 378 điều tra của, 374–375 các đặc điểm lâm sàng chính của, 373, 374 mục tiêu quản lý của, 373, 375 sinh lý bệnh của, 373, 375 kết tủa tan máu trong, 377, 378 thiếu hụt pyruvate kinase và, 375, 375–376 mức độ nghiêm trọng của tan máu, 377 dấu hiệu của, 374 triệu chứng của, 374 chế độ ăn không chứa gluten, 18 đường niệu, đái tháo đường loại 2 so với, 331 vàng, dùng cho bệnh viêm khớp dạng thấp, 241t bệnh gút cấp tính, 274 kết quả xét nghiệm máu cho, 275t triệu chứng chính của, 275 đặc điểm lâm sàng của, 274, 275–276 chẩn đoán của, 275 chẩn đoán phân biệt của, 274–275 mục tiêu điều trị của, 274, 276 sinh lý bệnh của, 274, 276, 277f dấu hiệu của, 276 chụp X-quang cho, 278 tinh thể trong bạch cầu trung tính trong, 278 chẩn đoán của, 278 giả gút so với, 275t, 277 axit uric huyết thanh như xét nghiệm sàng lọc cho, 277 vi sinh vật Gram âm, 197 bệnh Graves, 298–299, 304, 305 kết quả xét nghiệm máu của, 299t đặc điểm lâm sàng của, 298 chẩn đoán của, 299– 300, 300f chẩn đoán phân biệt của, 299 các yếu tố quyết định di truyền và biểu sinh của, 301 miễn dịch cơ chế trong, 301, 302f kết quả xét nghiệm của, 299, 301 co rút mí mắt trong, 303 mục tiêu và lựa chọn quản lý của, 302 cơ chế bệnh sinh của, 302 đặc điểm bệnh lý của, 301 sinh lý bệnh của, 298 dấu hiệu của, 300–301 triệu chứng của, 300 quét tuyến giáp cho, 298 bệnh lý mắt Graves những thay đổi về mắt trong, 299, 300f cơ chế bệnh sinh của, 303 Dấu hiệu Grey Turner, 59, 66 hormone tăng trưởng (GH), bệnh to đầu chi và, 293 chất chủ vận guanylate cyclase C, trong hội chứng ruột kích thích, 80 rối loạn vận động ruột, trong hội chứng ruột kích thích, 79 Thụ thể H H3, trong tế bào CNS, 286, 287 viêm khớp xuất huyết, bệnh gút cấp tính so với, 275 rối loạn huyết học, loãng xương và, 255 globulin A1c (HbA1c), 329 tan máu, đa u tủy và, 358– 359 thiếu máu tán huyết, di truyền, 377, 378 thiếu hụt glucose-6-phosphate dehydrogenase (G6PD) so với, 373 deficiency vs., 373"
-          },
-          {
-            "type": "subheading",
-            "text": "AL GRAWANY"
           },
           {
             "type": "paragraph",

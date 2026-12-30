@@ -9,7 +9,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Dược lý học Đại cương",
+        "title": "Định Nghĩa",
         "blocks": [
           {
             "type": "image",
@@ -17,7 +17,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 441,
             "figureCode": "Hình tr.12",
-            "caption": "Hình minh họa trang 12 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Định Nghĩa (tr. 12)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -51,7 +51,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Giám sát an toàn truyền máu là việc theo dõi các phản ứng bất lợi liên quan đến truyền máu và các sản phẩm máu. Thông tin này được báo cáo thông qua phần mềm 'haemovigil'. 2 Phân loại thuốc trong dược lý học Tính gây quái thai là khả năng của một loại thuốc gây ra dị tật thai nhi khi được dùng cho phụ nữ mang thai. Hóa trị là việc sử dụng thuốc và hóa chất để điều trị nhiễm trùng. Nó cũng bao gồm việc sử dụng các hợp chất hóa học để điều trị các bệnh ác tính."
+            "text": "Giám sát an toàn truyền máu là việc theo dõi các phản ứng bất lợi liên quan đến truyền máu và các sản phẩm máu. Thông tin này được báo cáo thông qua phần mềm 'haemovigil'. Tính gây quái thai là khả năng của một loại thuốc gây ra dị tật thai nhi khi được dùng cho phụ nữ mang thai. Hóa trị là việc sử dụng thuốc và hóa chất để điều trị nhiễm trùng. Nó cũng bao gồm việc sử dụng các hợp chất hóa học để điều trị các bệnh ác tính."
           },
           {
             "type": "paragraph",
@@ -83,13 +83,25 @@ window.BOOK_CHAPTERS = [
             "width": 883,
             "height": 590,
             "figureCode": "Hình tr.13",
-            "caption": "Hình minh họa trang 13 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Định Nghĩa (tr. 13)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "Dược lý đại cương 3 Bảng 1.1: Đặc điểm nổi bật của các đường dùng thuốc quan trọng Đường dùng Ưu điểm Nhược điểm Đường tiêu hóa Đường an toàn nhất Các tính năng quan trọng khác Enteral route z Safest route – Thuận tiện nhất – Tiết kiệm nhất – Có thể tự sử dụng thuốc z Phương pháp không xâm lấn z Non-invasive route Viên nén bao tan trong ruột Tần suất sử dụng thuốc có thể được giảm bớt."
+            "text": "Dược lý đại cương 3 Bảng 1.1: Đặc điểm nổi bật của các đường dùng thuốc quan trọng Đường dùng Ưu điểm Nhược điểm Đường tiêu hóa Đường an toàn nhất Các tính năng quan trọng khác Enteral route"
+          },
+          {
+            "type": "bullet",
+            "text": "Safest route – Thuận tiện nhất – Tiết kiệm nhất – Có thể tự sử dụng thuốc"
+          },
+          {
+            "type": "bullet",
+            "text": "Phương pháp không xâm lấn"
+          },
+          {
+            "type": "bullet",
+            "text": "Non-invasive route Viên nén bao tan trong ruột Tần suất sử dụng thuốc có thể được giảm bớt."
           },
           {
             "type": "paragraph",
@@ -100,8 +112,8 @@ window.BOOK_CHAPTERS = [
             "text": "đắt hơn Dưới lưỡi Quá trình hấp thụ diễn ra nhanh chóng."
           },
           {
-            "type": "paragraph",
-            "text": "z Quá trình chuyển hóa lần đầu được tránh."
+            "type": "bullet",
+            "text": "Quá trình chuyển hóa lần đầu được tránh."
           },
           {
             "type": "paragraph",
@@ -109,7 +121,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trực tràng Tránh được tình trạng kích ứng dạ dày. z Có thể được thực hiện bởi người xảy ra."
+            "text": "Trực tràng Tránh được tình trạng kích ứng dạ dày."
+          },
+          {
+            "type": "bullet",
+            "text": "Có thể được thực hiện bởi người xảy ra."
           },
           {
             "type": "paragraph",
@@ -141,7 +157,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đôi khi thuốc được phủ một lớp các chất như nhựa tổng hợp, gôm, đường, chất tạo màu và chất tạo hương vị để dễ uống hơn. z Thời gian tác dụng chậm hơn Không được dùng các loại thuốc gây kích ứng và khó uống."
+            "text": "Đôi khi thuốc được phủ một lớp các chất như nhựa tổng hợp, gôm, đường, chất tạo màu và chất tạo hương vị để dễ uống hơn."
+          },
+          {
+            "type": "bullet",
+            "text": "Thời gian tác dụng chậm hơn Không được dùng các loại thuốc gây kích ứng và khó uống."
           },
           {
             "type": "paragraph",
@@ -168,11 +188,11 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s2",
         "code": "1.2",
-        "title": "Dược lý học Đại cương — Mục 2",
+        "title": "z Có thể trải qua quá trình chuyển hóa lần đầu mạnh mẽ",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "z Có thể trải qua quá trình chuyển hóa lần đầu mạnh mẽ."
+            "type": "bullet",
+            "text": "Có thể trải qua quá trình chuyển hóa lần đầu mạnh mẽ."
           },
           {
             "type": "paragraph",
@@ -180,7 +200,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Loét niêm mạc miệng có thể xảy ra. Các loại thuốc không thể dùng theo đường này là: Ví dụ: nitroglycerin – Thuốc không tan trong lipid – Thuốc có hàm lượng cao hơn trọng lượng phân tử – Chất gây kích ứng – Thuốc khó uống z Kích ứng trực tràng có thể z Irritation of the rectum can Thuốc được hấp thụ từ phần trên của ruột—được vận chuyển bởi tĩnh mạch trĩ trên đến hệ tuần hoàn cửa."
+            "text": "Loét niêm mạc miệng có thể xảy ra. Các loại thuốc không thể dùng theo đường này là: Ví dụ: nitroglycerin – Thuốc không tan trong lipid – Thuốc có hàm lượng cao hơn trọng lượng phân tử – Chất gây kích ứng – Thuốc khó uống"
+          },
+          {
+            "type": "bullet",
+            "text": "Kích ứng trực tràng có thể"
+          },
+          {
+            "type": "bullet",
+            "text": "Irritation of the rectum can Thuốc được hấp thụ từ phần trên của ruột—được vận chuyển bởi tĩnh mạch trĩ trên đến hệ tuần hoàn cửa."
           },
           {
             "type": "paragraph",
@@ -200,11 +228,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc tiêm có thể gây đau. đắt hơn kém an toàn và bất tiện z Less safe and inconvenient Có thể gây tổn thương dây thần kinh và các mô khác. 4 Phân loại thuốc trong dược lý học Bảng 1.1: Các đặc điểm nổi bật của các đường dùng thuốc quan trọng (Tiếp theo...) Đường dùng Ưu điểm: Hấp Nhược điểm: Thuốc Các tính năng quan trọng khác Dưới da đường dùng thụ chậm và đồng đều."
+            "text": "Việc tiêm có thể gây đau. đắt hơn kém an toàn và bất tiện"
+          },
+          {
+            "type": "bullet",
+            "text": "Less safe and inconvenient Có thể gây tổn thương dây thần kinh và các mô khác. Bảng 1.1: Các đặc điểm nổi bật của các đường dùng thuốc quan trọng (Tiếp theo...) Đường dùng Ưu điểm: Hấp Nhược điểm: Thuốc Các tính năng quan trọng khác Dưới da đường dùng thụ chậm và đồng đều."
           },
           {
             "type": "paragraph",
-            "text": "gây kích ứng không thể tiêm vì có thể gây đau dữ dội. Đáng tin cậy Thời gian tác dụng kéo dài Trong tình trạng sốc, khả năng hấp z Có thể được huấn luyện để tự học thụ không đáng tin cậy do hiện tượng co mạch. tiêm Việc tiêm lặp đi lặp lại tại cùng một vị trí có thể gây ra hiện tượng tích mỡ. Teo cơ dẫn đến sự hấp thụ không ổn định. Nội bộ- cơ bắp Đường dùng đáng tin cậy Tiêm bắp có thể gây đau hoặc dẫn đến áp xe."
+            "text": "gây kích ứng không thể tiêm vì có thể gây đau dữ dội. Đáng tin cậy Thời gian tác dụng kéo dài Trong tình trạng sốc, khả năng hấp"
+          },
+          {
+            "type": "bullet",
+            "text": "Có thể được huấn luyện để tự học thụ không đáng tin cậy do hiện tượng co mạch. tiêm Việc tiêm lặp đi lặp lại tại cùng một vị trí có thể gây ra hiện tượng tích mỡ. Teo cơ dẫn đến sự hấp thụ không ổn định. Nội bộcơ bắp Đường dùng đáng tin cậy Tiêm bắp có thể gây đau hoặc dẫn đến áp xe."
           },
           {
             "type": "paragraph",
@@ -220,7 +256,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tiêm tĩnh mạch Đường dùng hữu ích nhất trong trường hợp khẩn cấp - Sau khi tiêm, thuốc không thể rút các cơ quan ra được. z Cung cấp máu có thể dự đoán được z Viêm tĩnh mạch huyết khối có thể xảy ra nồng độ – Khả dụng sinh học 100% Hiện tượng thoát mạch có thể gây kích ứng và bong tróc. Có thể cung cấp một lượng lớn dung Chỉ có thể truyền tĩnh mạch các dung dịch."
+            "text": "Tiêm tĩnh mạch Đường dùng hữu ích nhất trong trường hợp khẩn cấp - Sau khi tiêm, thuốc không thể rút các cơ quan ra được."
+          },
+          {
+            "type": "bullet",
+            "text": "Cung cấp máu có thể dự đoán được"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm tĩnh mạch huyết khối có thể xảy ra nồng độ – Khả dụng sinh học 100% Hiện tượng thoát mạch có thể gây kích ứng và bong tróc. Có thể cung cấp một lượng lớn dung Chỉ có thể truyền tĩnh mạch các dung dịch."
           },
           {
             "type": "paragraph",
@@ -236,7 +280,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hít vào z Thuốc có tác dụng gần như tức thì z Khí gây kích ứng có thể làm tăng khả z Irritant gases may enhance năng hấp thụ Nên tránh các chất tiết từ phổi."
+            "text": "Hít vào:"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc có tác dụng gần như tức thì"
+          },
+          {
+            "type": "bullet",
+            "text": "Khí gây kích ứng có thể làm tăng khả"
+          },
+          {
+            "type": "bullet",
+            "text": "Irritant gases may enhance năng hấp thụ Nên tránh các chất tiết từ phổi."
           },
           {
             "type": "paragraph",
@@ -256,7 +312,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nồng độ thuốc gây mê dễ bay hơi trong máu - Các yếu tố thẩm mỹ có thể được kiểm soát một cách thuận tiện. Ví dụ: insulin, heparin z Dung dịch thuốc dạng nước được tiêm vào các cơ lớn, như cơ delta, cơ mông. z Hấp thụ bằng khuếch tán đơn giản Tối đa 10 ml Dung dịch dầu được hấp thụ chậm Trẻ sơ sinh sử dụng cơ thẳng đùi vì cơ mông chưa phát triển Có thể dùng thuốc dưới dạng tiêm nhanh, tiêm chậm hoặc truyền dịch."
+            "text": "Nồng độ thuốc gây mê dễ bay hơi trong máu - Các yếu tố thẩm mỹ có thể được kiểm soát một cách thuận tiện. Ví dụ: insulin, heparin"
+          },
+          {
+            "type": "bullet",
+            "text": "Dung dịch thuốc dạng nước được tiêm vào các cơ lớn, như cơ delta, cơ mông."
+          },
+          {
+            "type": "bullet",
+            "text": "Hấp thụ bằng khuếch tán đơn giản Tối đa 10 ml Dung dịch dầu được hấp thụ chậm Trẻ sơ sinh sử dụng cơ thẳng đùi vì cơ mông chưa phát triển Có thể dùng thuốc dưới dạng tiêm nhanh, tiêm chậm hoặc truyền dịch."
           },
           {
             "type": "paragraph",
@@ -287,7 +351,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s3",
         "code": "1.3",
-        "title": "Dược lý học Đại cương — Mục 3",
+        "title": "Phân bổ Sau khi thuốc đi vào hệ tuần hoàn, nó sẽ",
         "blocks": [
           {
             "type": "paragraph",
@@ -331,19 +395,55 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dược lý đại cương 5 Các yếu tố ảnh hưởng đến sự hấp thụ: z Thời gian phân rã và hòa tan Kích thước hạt z z Độ hòa tan trong lipid độ pH và sự ion hóa z Sự hiện diện của thức ăn z Diện tích và mức độ mạch máu của bề mặt hấp thụ Công thức z z Vận động đường tiêu hóa Bệnh z z Chuyển hóa Các yếu tố ảnh hưởng đến phân phối: z Độ hòa tan trong lipid, sự ion hóa z Lưu lượng máu z Liên kết với protein huyết tương và protein tế bào (Bảng 1.3, Hình 1.2) Một số loại thuốc liên kết với các mô cụ thể nhờ ái lực đặc biệt— đóng vai trò như kho chứa thuốc, làm chậm quá trình đào thải và kéo dài tác dụng."
+            "text": "Dược lý đại cương 5 Các yếu tố ảnh hưởng đến sự hấp thụ:"
+          },
+          {
+            "type": "bullet",
+            "text": "Thời gian phân rã và hòa tan Kích thước hạt z"
+          },
+          {
+            "type": "bullet",
+            "text": "Độ hòa tan trong lipid độ pH và sự ion hóa"
+          },
+          {
+            "type": "bullet",
+            "text": "Sự hiện diện của thức ăn"
+          },
+          {
+            "type": "bullet",
+            "text": "Diện tích và mức độ mạch máu của bề mặt hấp thụ Công thức z"
+          },
+          {
+            "type": "bullet",
+            "text": "Vận động đường tiêu hóa Bệnh z"
+          },
+          {
+            "type": "bullet",
+            "text": "Chuyển hóa Các yếu tố ảnh hưởng đến phân phối:"
+          },
+          {
+            "type": "bullet",
+            "text": "Độ hòa tan trong lipid, sự ion hóa"
+          },
+          {
+            "type": "bullet",
+            "text": "Lưu lượng máu"
+          },
+          {
+            "type": "bullet",
+            "text": "Liên kết với protein huyết tương và protein tế bào (Bảng 1.3, Hình 1.2) Một số loại thuốc liên kết với các mô cụ thể nhờ ái lực đặc biệt— đóng vai trò như kho chứa thuốc, làm chậm quá trình đào thải và kéo dài tác dụng."
           },
           {
             "type": "paragraph",
             "text": "Các yếu tố ảnh hưởng đến quá trình trao đổi chất: Biến dị di truyền, ví dụ như pseudocholinesterase không điển hình. Các chất gây ô nhiễm môi trường: Ví dụ như khói thuốc lá, gây ra hiện tượng cảm ứng enzyme."
           },
           {
-            "type": "paragraph",
-            "text": "z Tuổi tác: Hoạt động của enzyme thấp ở những người ở độ tuổi quá trẻ hoặc quá già. Bệnh lý về gan: Giảm chuyển hóa:"
+            "type": "bullet",
+            "text": "Tuổi tác: Hoạt động của enzyme thấp ở những người ở độ tuổi quá trẻ hoặc quá già. Bệnh lý về gan: Giảm chuyển hóa:"
           },
           {
             "type": "paragraph",
-            "text": "Các phản ứng hình thành Biotrans z bao gồm phản ứng pha I và phản ứng pha II (Bảng 1.4) Các tế bào của ống lượn gần chủ động tiết ra axit và bazơ. Axit—penicillin, axit salicylic, probenecid Chất nền—amphetamine Các loại thuốc có thể cạnh tranh nhau để sử dụng cùng một hệ thống vận chuyển. Một số loại thuốc được tái hấp thu từ ruột và vận chuyển trở lại gan, được gọi là 'chu trình gan ruột', ví dụ như Tetracycline. 6 Phân loại thuốc trong dược lý học Bảng 1.3: Một số khái niệm quan trọng trong dược động học Sự định nghĩa Đặc điểm nổi bật Ví dụ: Tiền chất thuốc: Dạng không hoạt động Levodopa, của thuốc, được chuyển hóa thành dẫn enalapril xuất hoạt động trong cơ thể. Levodopa, enalapril Chuyển hóa qua gan lần đầu: Sự chuyển hóa của thuốc trong quá trình thuốc đi từ nơi hấp thu đến hệ tuần hoàn."
+            "text": "Các phản ứng hình thành Biotrans z bao gồm phản ứng pha I và phản ứng pha II (Bảng 1.4) Các tế bào của ống lượn gần chủ động tiết ra axit và bazơ. Axit—penicillin, axit salicylic, probenecid Chất nền—amphetamine Các loại thuốc có thể cạnh tranh nhau để sử dụng cùng một hệ thống vận chuyển. Một số loại thuốc được tái hấp thu từ ruột và vận chuyển trở lại gan, được gọi là 'chu trình gan ruột', ví dụ như Tetracycline. Bảng 1.3: Một số khái niệm quan trọng trong dược động học Sự định nghĩa Đặc điểm nổi bật Ví dụ: Tiền chất thuốc: Dạng không hoạt động Levodopa, của thuốc, được chuyển hóa thành dẫn enalapril xuất hoạt động trong cơ thể. Levodopa, enalapril Chuyển hóa qua gan lần đầu: Sự chuyển hóa của thuốc trong quá trình thuốc đi từ nơi hấp thu đến hệ tuần hoàn."
           },
           {
             "type": "paragraph",
@@ -359,7 +459,35 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vd nhỏ— Aspirin, aminoglycoside; Vd lớn— pethidine, chloroquine z khả năng cung cấp thuốc tại vị trí đó, ví dụ như Levodopa Kéo dài thời gian tác dụng, ví dụ như bacampicillin z Cải thiện khả năng dung nạp thuốc, ví dụ như cyclophosphamide Điều trị nhắm mục tiêu, ví dụ như độc tính chọn lọc đối với các tế bào bị nhiễm bệnh, ví dụ như zidovudine. z Cải thiện độ ổn định, ví dụ như aspirin ổn định hơn ở độ pH dạ dày z Một phần cho liều cao hơn z Hoàn thành thay đổi đường dùng thuốc z Qua da sinh khả dụng 80–100% Tiêm IM/SC >75% Sự biến đổi lớn về sinh khả dụng độc tính hoặc thất bại điều trị, ví dụ như halofantrine Việc so sánh khả dụng sinh học của các dạng bào chế khác nhau của một loại thuốc là nghiên cứu về tương đương sinh học. z Chỉ có phân số tự do duy nhất có sẵn để hành động z Có tác dụng như một kho chứa và kéo dài tác dụng."
+            "text": "Vd nhỏ— Aspirin, aminoglycoside; Vd lớn— pethidine, chloroquine z khả năng cung cấp thuốc tại vị trí đó, ví dụ như Levodopa Kéo dài thời gian tác dụng, ví dụ như bacampicillin"
+          },
+          {
+            "type": "bullet",
+            "text": "Cải thiện khả năng dung nạp thuốc, ví dụ như cyclophosphamide Điều trị nhắm mục tiêu, ví dụ như độc tính chọn lọc đối với các tế bào bị nhiễm bệnh, ví dụ như zidovudine."
+          },
+          {
+            "type": "bullet",
+            "text": "Cải thiện độ ổn định, ví dụ như aspirin ổn định hơn ở độ pH dạ dày"
+          },
+          {
+            "type": "bullet",
+            "text": "Một phần cho liều cao hơn"
+          },
+          {
+            "type": "bullet",
+            "text": "Hoàn thành thay đổi đường dùng thuốc"
+          },
+          {
+            "type": "bullet",
+            "text": "Qua da sinh khả dụng 80–100% Tiêm IM/SC >75% Sự biến đổi lớn về sinh khả dụng độc tính hoặc thất bại điều trị, ví dụ như halofantrine Việc so sánh khả dụng sinh học của các dạng bào chế khác nhau của một loại thuốc là nghiên cứu về tương đương sinh học."
+          },
+          {
+            "type": "bullet",
+            "text": "Chỉ có phân số tự do duy nhất có sẵn để hành động"
+          },
+          {
+            "type": "bullet",
+            "text": "Có tác dụng như một kho chứa và kéo dài tác dụng."
           },
           {
             "type": "paragraph",
@@ -370,12 +498,32 @@ window.BOOK_CHAPTERS = [
             "text": "Thuốc được giữ lại chủ yếu trong huyết tương thể tích phân bố nhỏ Thuốc được phân phối rộng rãi thể tích phân bố lớn Kiến thức về Vd rất hữu ích trong điều trị ngộ độc; các loại thuốc có Vd nhỏ dễ dàng được loại bỏ bằng phương pháp lọc máu."
           },
           {
-            "type": "paragraph",
-            "text": "z Tính thấm của mô, ảnh hưởng của sự liên kết protein đến Vd Cảm ứng enzyme: Sự tổng hợp các enzyme Sự cảm ứng enzyme có thể dẫn đến: vi thể được tăng cường bởi thuốc—được gọi là chất cảm ứng enzyme; Các enzyme cytochrome P450 được kích hoạt Phenobarbitone, rifampicin, rượu, khói thuốc lá, DDT, griseofulvin Ức chế enzyme: Ức chế CYP 450 và các enzyme khác do thuốc gây ra Chloramphenicol, erythromycin, ciprofloxacin z Thất bại trong điều trị, ví dụ như thất bại của thuốc tránh thai đường uống ở bệnh nhân đang dùng rifampicin."
+            "type": "bullet",
+            "text": "Tính thấm của mô, ảnh hưởng của sự liên kết protein đến Vd Cảm ứng enzyme: Sự tổng hợp các enzyme Sự cảm ứng enzyme có thể dẫn đến: vi thể được tăng cường bởi thuốc—được gọi là chất cảm ứng enzyme; Các enzyme cytochrome P450 được kích hoạt Phenobarbitone, rifampicin, rượu, khói thuốc lá, DDT, griseofulvin Ức chế enzyme: Ức chế CYP 450 và các enzyme khác do thuốc gây ra Chloramphenicol, erythromycin, ciprofloxacin"
+          },
+          {
+            "type": "bullet",
+            "text": "Thất bại trong điều trị, ví dụ như thất bại của thuốc tránh thai đường uống ở bệnh nhân đang dùng rifampicin."
           },
           {
             "type": "paragraph",
-            "text": "Độc tính: Hàm lượng cao các chất chuyển hóa trung gian độc hại, ví dụ như paracetamol. z Khả năng dung nạp thuốc tự cảm ứng, ví dụ như carbamazepine z Gây ra bệnh thuốc chống động kinh vitamin D sự phân hủy bệnh nhuyễn xương Phản ứng thay đổi ở người hút thuốc mãn tính, người nghiện rượu Ứng dụng điều trị phenobarbitone trong bệnh vàng da sơ sinh z Sự gắn kết không thuận nghịch của enzyme chất ức chế tự hủy, ví dụ như selegiline, ticlopidine z Các chất ức chế enzyme không thuộc microsome ví dụ: allopurinol ức chế XO, NSAID ức chế COX, theophylline ức chế PDE (Tiếp theo…) Bảng 1.3: Một số khái niệm quan trọng trong dược động học (Tiếp theo...) Đặc điểm nổi bật Sự định nghĩa Ví dụ: Hầu Động học bậc nhất (Hình 1.2): Một phần hết các loại thuốc không đổi của thuốc được chuyển hóa/thải trừ trên mỗi đơn vị thời gian."
+            "text": "Độc tính: Hàm lượng cao các chất chuyển hóa trung gian độc hại, ví dụ như paracetamol."
+          },
+          {
+            "type": "bullet",
+            "text": "Khả năng dung nạp thuốc tự cảm ứng, ví dụ như carbamazepine"
+          },
+          {
+            "type": "bullet",
+            "text": "Gây ra bệnh thuốc chống động kinh vitamin D sự phân hủy bệnh nhuyễn xương Phản ứng thay đổi ở người hút thuốc mãn tính, người nghiện rượu Ứng dụng điều trị phenobarbitone trong bệnh vàng da sơ sinh"
+          },
+          {
+            "type": "bullet",
+            "text": "Sự gắn kết không thuận nghịch của enzyme chất ức chế tự hủy, ví dụ như selegiline, ticlopidine"
+          },
+          {
+            "type": "bullet",
+            "text": "Các chất ức chế enzyme không thuộc microsome ví dụ: allopurinol ức chế XO, NSAID ức chế COX, theophylline ức chế PDE (Tiếp theo…) Bảng 1.3: Một số khái niệm quan trọng trong dược động học (Tiếp theo...) Đặc điểm nổi bật Sự định nghĩa Ví dụ: Hầu Động học bậc nhất (Hình 1.2): Một phần hết các loại thuốc không đổi của thuốc được chuyển hóa/thải trừ trên mỗi đơn vị thời gian."
           },
           {
             "type": "paragraph",
@@ -383,11 +531,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Theophylline, lithium, digoxin, aminoglycoside Theo dõi nồng độ thuốc trong điều trị: Việc điều trị được theo dõi bằng cách đo nồng độ thuốc trong huyết tương. Nồng độ trạng thái ổn định (SSC) Dược lý đại cương 7 Động học bậc nhất cũng áp dụng cho quá trình hấp thụ. z Tương đối an toàn Enzyme bị bão hòa và có độc tính cao khi dùng quá liều."
+            "text": "Theophylline, lithium, digoxin, aminoglycoside Theo dõi nồng độ thuốc trong điều trị: Việc điều trị được theo dõi bằng cách đo nồng độ thuốc trong huyết tương. Nồng độ trạng thái ổn định (SSC) Dược lý đại cương 7 Động học bậc nhất cũng áp dụng cho quá trình hấp thụ."
+          },
+          {
+            "type": "bullet",
+            "text": "Tương đối an toàn Enzyme bị bão hòa và có độc tính cao khi dùng quá liều."
           },
           {
             "type": "paragraph",
-            "text": "Động học bậc hỗn hợp: Ban đầu là bậc nhất, liều cao hơn bậc không, ví dụ như phenytoin, warfarin z biểu thị thời gian tác dụng, tần suất sử dụng, thời gian cần thiết để đạt trạng thái ổn định và giúp tính toán liều khởi đầu và liều duy trì. z Sự gắn kết protein huyết tương, tuần hoàn gan ruột, quá trình trao đổi chất và sự tích trữ trong mô ảnh hưởng đến t½ Cần thiết cho: Các loại thuốc có biên độ an toàn thấp để tránh thất bại điều trị, ví dụ như digoxin, lithium. Để giảm nguy cơ nhiễm độc, ví dụ như sử dụng aminoglycoside."
+            "text": "Động học bậc hỗn hợp: Ban đầu là bậc nhất, liều cao hơn bậc không, ví dụ như phenytoin, warfarin z biểu thị thời gian tác dụng, tần suất sử dụng, thời gian cần thiết để đạt trạng thái ổn định và giúp tính toán liều khởi đầu và liều duy trì."
+          },
+          {
+            "type": "bullet",
+            "text": "Sự gắn kết protein huyết tương, tuần hoàn gan ruột, quá trình trao đổi chất và sự tích trữ trong mô ảnh hưởng đến t½ Cần thiết cho: Các loại thuốc có biên độ an toàn thấp để tránh thất bại điều trị, ví dụ như digoxin, lithium. Để giảm nguy cơ nhiễm độc, ví dụ như sử dụng aminoglycoside."
           },
           {
             "type": "paragraph",
@@ -398,23 +554,27 @@ window.BOOK_CHAPTERS = [
             "text": "Để điều trị ngộ độc."
           },
           {
-            "type": "paragraph",
-            "text": "z Thất bại điều trị không thể giải thích được do không kiểm tra sự tuân thủ của bệnh nhân."
+            "type": "bullet",
+            "text": "Thất bại điều trị không thể giải thích được do không kiểm tra sự tuân thủ của bệnh nhân."
           }
         ]
       },
       {
         "id": "u1_s4",
         "code": "1.4",
-        "title": "Dược lý học Đại cương — Mục 4",
+        "title": "Không bắt buộc đối với",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Không bắt buộc đối với: z. Các loại thuốc mà phản ứng của chúng có thể dễ dàng đo lường bằng phương pháp hóa học, ví dụ như huyết áp đối với thuốc hạ huyết áp. Các loại thuốc \"tác dụng nhanh\" (hit and run), có hiệu quả kéo dài ngay cả sau khi thuốc đã được đào thải khỏi cơ thể, ví dụ như thuốc ức chế bơm proton như pantoprazole. Các loại thuốc mà cơ thể phát triển khả năng dung nạp đáng kể. Khi việc ước tính nồng độ trong huyết tương quá tốn kém, cần hạn chế sử dụng TDM."
+            "text": "Không bắt buộc đối với:"
+          },
+          {
+            "type": "bullet",
+            "text": "Các loại thuốc mà phản ứng của chúng có thể dễ dàng đo lường bằng phương pháp hóa học, ví dụ như huyết áp đối với thuốc hạ huyết áp. Các loại thuốc \"tác dụng nhanh\" (hit and run), có hiệu quả kéo dài ngay cả sau khi thuốc đã được đào thải khỏi cơ thể, ví dụ như thuốc ức chế bơm proton như pantoprazole. Các loại thuốc mà cơ thể phát triển khả năng dung nạp đáng kể. Khi việc ước tính nồng độ trong huyết tương quá tốn kém, cần hạn chế sử dụng TDM."
           },
           {
             "type": "paragraph",
-            "text": "Nếu một loại thuốc được dùng lặp đi lặp lại trong khoảng thời gian ngắn trước khi được đào thải hoàn toàn, thuốc sẽ tích tụ trong cơ thể và đạt đến \"trạng thái\" mà tốc độ đào thải bằng tốc độ dùng thuốc, được gọi là \"trạng thái ổn định\" hoặc mức bình ổn (Hình 1.4). Công thức nồng độ huyết tương ở trạng thái ổn định (Cpss): Tốc độ liều C = Giải phóng mặt bằng pss pss Sau khi đạt được nồng độ này, nồng độ thuốc trong huyết tương sẽ dao động quanh mức trung bình ổn định. Phải mất 4-5 chu kỳ bán thải để nồng độ thuốc trong huyết tương đạt đến mức ổn định. Thuốc có thời gian bán thải (t½) > 24 giờ, nếu dùng hàng ngày, sẽ tích lũy trong cơ thể khi sử dụng kéo dài và có thể dẫn đến độc tính. Do đó, đối với những thuốc như vậy, một khi đạt được nồng độ ổn định trong huyết tương (SSC), liều dùng phải bằng liều được thải trừ mỗi ngày. 8 Phân loại thuốc trong dược lý học"
+            "text": "Nếu một loại thuốc được dùng lặp đi lặp lại trong khoảng thời gian ngắn trước khi được đào thải hoàn toàn, thuốc sẽ tích tụ trong cơ thể và đạt đến \"trạng thái\" mà tốc độ đào thải bằng tốc độ dùng thuốc, được gọi là \"trạng thái ổn định\" hoặc mức bình ổn (Hình 1.4). Công thức nồng độ huyết tương ở trạng thái ổn định (Cpss): Tốc độ liều C = Giải phóng mặt bằng pss pss Sau khi đạt được nồng độ này, nồng độ thuốc trong huyết tương sẽ dao động quanh mức trung bình ổn định. Phải mất 4-5 chu kỳ bán thải để nồng độ thuốc trong huyết tương đạt đến mức ổn định. Thuốc có thời gian bán thải (t½) > 24 giờ, nếu dùng hàng ngày, sẽ tích lũy trong cơ thể khi sử dụng kéo dài và có thể dẫn đến độc tính. Do đó, đối với những thuốc như vậy, một khi đạt được nồng độ ổn định trong huyết tương (SSC), liều dùng phải bằng liều được thải trừ mỗi ngày."
           },
           {
             "type": "image",
@@ -468,15 +628,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 1.4: Các phản ứng chuyển hóa sinh học quan trọng của thuốc Phản ứng Ví dụ về thuốc Phản ứng giai đoạn I Quá trình oxy hóa Phenytoin, diazepam, ibuprofen, amphetamine, chlorpromazine, dapsone Sự giảm bớt Chloramphenicol, halothane Thủy phân Pethidine, procaine, enalapril Phản ứng giai đoạn II Phản ứng liên hợp Liên hợp glucuronide Chloramphenicol, morphin, diazepam, aspirin Acetyl hóa Sulfonamid, isoniazid Sự metyl hóa Adrenaline, noradrenaline, dopamine, histamine Paracetamol Liên hợp glutathione Liên hợp sulfat Paracetamol, steroid Sự liên hợp axit amin Axit salicylic, axit benzoic 10 Phân loại thuốc trong dược lý học"
+            "text": "Bảng 1.4: Các phản ứng chuyển hóa sinh học quan trọng của thuốc Phản ứng Ví dụ về thuốc Phản ứng giai đoạn I Quá trình oxy hóa Phenytoin, diazepam, ibuprofen, amphetamine, chlorpromazine, dapsone Sự giảm bớt Chloramphenicol, halothane Thủy phân Pethidine, procaine, enalapril Phản ứng giai đoạn II Phản ứng liên hợp Liên hợp glucuronide Chloramphenicol, morphin, diazepam, aspirin Acetyl hóa Sulfonamid, isoniazid Sự metyl hóa Adrenaline, noradrenaline, dopamine, histamine Paracetamol Liên hợp glutathione Liên hợp sulfat Paracetamol, steroid Sự liên hợp axit amin Axit salicylic, axit benzoic"
           },
           {
             "type": "image",
             "file": "img_008.jpg",
             "width": 853,
             "height": 223,
-            "figureCode": "Hình tr.21",
-            "caption": "Hình minh họa trang 21 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 1.5",
+            "caption": "Bảng 1.5: Các phương pháp kéo dài thời gian tác dụng của thuốc Quy trình Ví dụ về phương pháp Điều chỉnh dược phẩm 1. Đường uống Các chế phẩm giải phóng kéo dài, chế phẩm giải phóng có kiểm soát, phủ bằng nhựa, v.v",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -490,7 +650,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2. Phân bố: Lựa chọn các thành viên có khả năng liên kết protein cao hơn trong nhóm Sulfonamid, ví dụ như sulfamethoxypyridazine. 3. Chuyển hóa z Ức chế enzyme chuyển hóa cholinesterase sterase Ức chế enzyme peptidase trong tế bào ống thận 4. Bài tiết Cạnh tranh để sử dụng cùng một hệ thống vận chuyển—đối với sự bài tiết qua ống thận Sắt, deriphylline, diclofenac Physostigmine—kéo dài tác dụng của acetylcholine Cilastatin—kéo dài tác dụng của imipenem Probenecid—kéo dài tác dụng của penicillin và ampicillin."
+            "text": "2. Phân bố: Lựa chọn các thành viên có khả năng liên kết protein cao hơn trong nhóm Sulfonamid, ví dụ như sulfamethoxypyridazine. 3. Chuyển hóa"
+          },
+          {
+            "type": "bullet",
+            "text": "Ức chế enzyme chuyển hóa cholinesterase sterase Ức chế enzyme peptidase trong tế bào ống thận 4. Bài tiết Cạnh tranh để sử dụng cùng một hệ thống vận chuyển—đối với sự bài tiết qua ống thận Sắt, deriphylline, diclofenac Physostigmine—kéo dài tác dụng của acetylcholine Cilastatin—kéo dài tác dụng của imipenem Probenecid—kéo dài tác dụng của penicillin và ampicillin."
           },
           {
             "type": "image",
@@ -498,7 +662,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 295,
             "figureCode": "Hình tr.21",
-            "caption": "Hình minh họa trang 21 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Không bắt buộc đối với (tr. 21)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -508,7 +672,7 @@ window.BOOK_CHAPTERS = [
             "width": 737,
             "height": 361,
             "figureCode": "Hình tr.22",
-            "caption": "Hình minh họa trang 22 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Bảng 1.5: Các phương pháp kéo dài thời gian tác dụng của thuốc Quy trình Ví dụ về phương pháp Điều chỉnh dược phẩm 1 (tiếp theo) (tr. 22)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -518,7 +682,7 @@ window.BOOK_CHAPTERS = [
             "width": 685,
             "height": 323,
             "figureCode": "Hình tr.22",
-            "caption": "Hình minh họa trang 22 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Bảng 1.5: Các phương pháp kéo dài thời gian tác dụng của thuốc Quy trình Ví dụ về phương pháp Điều chỉnh dược phẩm 1 (tiếp theo) (tr. 22)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -580,7 +744,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh hiếm gặp là những bệnh chỉ ảnh hưởng đến một số lượng nhỏ bệnh nhân (theo WHO <6,5–10 trên 10.000 người). Ví dụ: bệnh Gaucher, bệnh rừng Kyasanur, bệnh to đầu chi. 12 Phân loại thuốc trong dược lý học Vị trí trên tế bào mà chất chủ Thụ thể vận liên kết để tạo ra sự thay đổi."
+            "text": "Bệnh hiếm gặp là những bệnh chỉ ảnh hưởng đến một số lượng nhỏ bệnh nhân (theo WHO <6,5–10 trên 10.000 người). Ví dụ: bệnh Gaucher, bệnh rừng Kyasanur, bệnh to đầu chi. Vị trí trên tế bào mà chất chủ Thụ thể vận liên kết để tạo ra sự thay đổi."
           },
           {
             "type": "paragraph",
@@ -603,12 +767,24 @@ window.BOOK_CHAPTERS = [
             "text": "Một số loại thuốc được dùng lặp đi lặp lại trong thời gian ngắn sẽ dẫn đến hiện tượng nhờn thuốc nhanh chóng. Hiện tượng nhờn thuốc (dung nạp cấp tính) Dạng bào chế trơ, không có hoạt tính sinh học cụ thể, nhưng có hình thức bên ngoài giống với chế phẩm thực tế. Nước cất, vitamin, khoáng chất, lactose Thuốc giả dược (thuốc không có tác dụng) Bảng 1.6: Một số khái niệm quan trọng trong dược động học Sự định nghĩa Các đặc điểm nổi bật khác Ví dụ Thụ thể muscarinic, thụ thể opioid, thụ thể adrenergic Chức năng:"
           },
           {
-            "type": "paragraph",
-            "text": "z Nhận biết phối tử z Truyền tải thông điệp."
+            "type": "bullet",
+            "text": "Nhận biết phối tử"
+          },
+          {
+            "type": "bullet",
+            "text": "Truyền tải thông điệp."
           },
           {
             "type": "paragraph",
-            "text": "Các họ thụ thể: GPCR, kênh ion, thụ thể enzyme, thụ thể hạt nhân. z TI thay đổi tùy theo từng loài z Có thể khác nhau đối với mỗi hành động Chỉ số TI càng cao thì thuốc càng an toàn. Ephedrine + theophylline, Nitơ oxit + ete Các sự kết hợp mang tính hiệp đồng thường được ưu tiên hơn."
+            "text": "Các họ thụ thể: GPCR, kênh ion, thụ thể enzyme, thụ thể hạt nhân."
+          },
+          {
+            "type": "bullet",
+            "text": "TI thay đổi tùy theo từng loài"
+          },
+          {
+            "type": "bullet",
+            "text": "Có thể khác nhau đối với mỗi hành động Chỉ số TI càng cao thì thuốc càng an toàn. Ephedrine + theophylline, Nitơ oxit + ete Các sự kết hợp mang tính hiệp đồng thường được ưu tiên hơn."
           },
           {
             "type": "paragraph",
@@ -644,44 +820,544 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 486,
             "figureCode": "Hình tr.24",
-            "caption": "Hình minh họa trang 24 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Không bắt buộc đối với (tr. 24)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "14 Phân loại thuốc trong dược lý học Tổng hợp một số ví dụ hữu ích."
+            "text": "Tổng hợp một số ví dụ hữu ích."
           },
           {
             "type": "paragraph",
             "text": "Các loại thuốc được hấp thu gần như hoàn toàn khi uống (sinh khả dụng 100%)."
           },
           {
-            "type": "paragraph",
-            "text": "z Diazepam z Digitoxin z Phenylbutazone z Minocycline Doxycycline Axit valproic z Chlordiazepoxide z Indomethacin Lithi z Phenobarbitone z Linezolid Axit salicylic Các loại thuốc trải qua quá trình chuyển hóa qua gan lần đầu mạnh mẽ Propranolol z Metoprolol Lidocaine z Chlorpromazine Verapamil Morphine Pentazocine z Pethidine Insulin Nitroglycerin Testosterone z Isoprenaline Hydrocortisone z Levodopa Các loại thuốc liên kết mạnh với protein huyết tương Warfarin Phenytoin z Sulfonamide z Diazepam z Phenylbutazone z Salicylat z Indomethacin z Tolbutamide Clofibrate z Frusemide Khả năng hấp thụ tăng lên nhờ thức ăn giàu chất béo z Halofantrine z Griseofulvin z Albendazole z Efavirenz z Posaconazole z Atovaquone Thể tích phân bố biểu kiến (Vd) Thuốc có Vd cao Thuốc có Vd thấp Heparin z Pethidine Warfarin Digoxin z Aminoglycosides z Chloroquine Aspirin z Nortriptyline z Furosemide z Fluoxetine Ampicillin Haloperidol Amoxicillin Amiodarone Một số chất cảm ứng enzyme vi thể z Phenobarbitone Phenytoin z Griseofulvin z Rifampicin z Tolbutamide Metronidazole z Phenylbutazone Khói thuốc lá z DDT Rượu z Carbamazepine Một số chất ức chế enzyme vi thể Cimetidine Fluoxetine z Quinidine z Erythromycin z Ketoconazole z Omeprazole z Nước ép bưởi z Chloramphenicol Allopurinol Một số chất đối kháng folate z Sulfonamide z Pyrimethamine z Trimethoprim z Proguanil z Methotrexate z Dapsone z Pemetrexed Tiền chất thuốc Levodopa Dopamine Prednisone Prednisolone Enalaprilat z Enalapril z Bacampicillin Ampicillin z Cortisone Hydrocortisone z Azathioprine Mercaptopurine z Cyclophosphamide Aldophosphamide Zidovudine z Zidovudine triphosphate Tai nạn gây tai nạn rồi bỏ chạy do sử dụng ma túy."
+            "type": "bullet",
+            "text": "Diazepam"
+          },
+          {
+            "type": "bullet",
+            "text": "Digitoxin"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenylbutazone"
+          },
+          {
+            "type": "bullet",
+            "text": "Minocycline Doxycycline Axit valproic"
+          },
+          {
+            "type": "bullet",
+            "text": "Chlordiazepoxide"
+          },
+          {
+            "type": "bullet",
+            "text": "Indomethacin Lithi"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenobarbitone"
+          },
+          {
+            "type": "bullet",
+            "text": "Linezolid Axit salicylic Các loại thuốc trải qua quá trình chuyển hóa qua gan lần đầu mạnh mẽ Propranolol"
+          },
+          {
+            "type": "bullet",
+            "text": "Metoprolol Lidocaine"
+          },
+          {
+            "type": "bullet",
+            "text": "Chlorpromazine Verapamil Morphine Pentazocine"
+          },
+          {
+            "type": "bullet",
+            "text": "Pethidine Insulin Nitroglycerin Testosterone"
+          },
+          {
+            "type": "bullet",
+            "text": "Isoprenaline Hydrocortisone"
+          },
+          {
+            "type": "bullet",
+            "text": "Levodopa Các loại thuốc liên kết mạnh với protein huyết tương Warfarin Phenytoin"
+          },
+          {
+            "type": "bullet",
+            "text": "Sulfonamide"
+          },
+          {
+            "type": "bullet",
+            "text": "Diazepam"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenylbutazone"
+          },
+          {
+            "type": "bullet",
+            "text": "Salicylat"
+          },
+          {
+            "type": "bullet",
+            "text": "Indomethacin"
+          },
+          {
+            "type": "bullet",
+            "text": "Tolbutamide Clofibrate"
+          },
+          {
+            "type": "bullet",
+            "text": "Frusemide Khả năng hấp thụ tăng lên nhờ thức ăn giàu chất béo"
+          },
+          {
+            "type": "bullet",
+            "text": "Halofantrine"
+          },
+          {
+            "type": "bullet",
+            "text": "Griseofulvin"
+          },
+          {
+            "type": "bullet",
+            "text": "Albendazole"
+          },
+          {
+            "type": "bullet",
+            "text": "Efavirenz"
+          },
+          {
+            "type": "bullet",
+            "text": "Posaconazole"
+          },
+          {
+            "type": "bullet",
+            "text": "Atovaquone Thể tích phân bố biểu kiến (Vd) Thuốc có Vd cao Thuốc có Vd thấp Heparin"
+          },
+          {
+            "type": "bullet",
+            "text": "Pethidine Warfarin Digoxin"
+          },
+          {
+            "type": "bullet",
+            "text": "Aminoglycosides"
+          },
+          {
+            "type": "bullet",
+            "text": "Chloroquine Aspirin"
+          },
+          {
+            "type": "bullet",
+            "text": "Nortriptyline"
+          },
+          {
+            "type": "bullet",
+            "text": "Furosemide"
+          },
+          {
+            "type": "bullet",
+            "text": "Fluoxetine Ampicillin Haloperidol Amoxicillin Amiodarone Một số chất cảm ứng enzyme vi thể"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenobarbitone Phenytoin"
+          },
+          {
+            "type": "bullet",
+            "text": "Griseofulvin"
+          },
+          {
+            "type": "bullet",
+            "text": "Rifampicin"
+          },
+          {
+            "type": "bullet",
+            "text": "Tolbutamide Metronidazole"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenylbutazone Khói thuốc lá"
+          },
+          {
+            "type": "bullet",
+            "text": "DDT Rượu"
+          },
+          {
+            "type": "bullet",
+            "text": "Carbamazepine Một số chất ức chế enzyme vi thể Cimetidine Fluoxetine"
+          },
+          {
+            "type": "bullet",
+            "text": "Quinidine"
+          },
+          {
+            "type": "bullet",
+            "text": "Erythromycin"
+          },
+          {
+            "type": "bullet",
+            "text": "Ketoconazole"
+          },
+          {
+            "type": "bullet",
+            "text": "Omeprazole"
+          },
+          {
+            "type": "bullet",
+            "text": "Nước ép bưởi"
+          },
+          {
+            "type": "bullet",
+            "text": "Chloramphenicol Allopurinol Một số chất đối kháng folate"
+          },
+          {
+            "type": "bullet",
+            "text": "Sulfonamide"
+          },
+          {
+            "type": "bullet",
+            "text": "Pyrimethamine"
+          },
+          {
+            "type": "bullet",
+            "text": "Trimethoprim"
+          },
+          {
+            "type": "bullet",
+            "text": "Proguanil"
+          },
+          {
+            "type": "bullet",
+            "text": "Methotrexate"
+          },
+          {
+            "type": "bullet",
+            "text": "Dapsone"
+          },
+          {
+            "type": "bullet",
+            "text": "Enalapril"
+          },
+          {
+            "type": "bullet",
+            "text": "Bacampicillin Ampicillin"
+          },
+          {
+            "type": "bullet",
+            "text": "Cortisone Hydrocortisone"
+          },
+          {
+            "type": "bullet",
+            "text": "Azathioprine Mercaptopurine"
+          },
+          {
+            "type": "bullet",
+            "text": "Cyclophosphamide Aldophosphamide Zidovudine"
+          },
+          {
+            "type": "bullet",
+            "text": "Zidovudine triphosphate Tai nạn gây tai nạn rồi bỏ chạy do sử dụng ma túy."
           }
         ]
       },
       {
         "id": "u1_s5",
         "code": "1.5",
-        "title": "Dược lý học Đại cương — Mục 5",
+        "title": "z Reserpine z Omeprazole Các loại thuốc được chuyển hóa theo động",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "z Reserpine z Omeprazole Các loại thuốc được chuyển hóa theo động học bậc không Rượu Phenytoin z Salicylat Heparin z Phenylbutazone Các loại thuốc trải qua quá trình tái hấp thu gan ruột z Tetracycline Amphetamine z Doxorubicin Metronidazole z Mefloquine Morphine z Indomethacin Phenytoin z Estradiol Thuốc có dạng miếng dán qua da."
+            "type": "bullet",
+            "text": "Reserpine"
+          },
+          {
+            "type": "bullet",
+            "text": "Omeprazole Các loại thuốc được chuyển hóa theo động học bậc không Rượu Phenytoin"
+          },
+          {
+            "type": "bullet",
+            "text": "Salicylat Heparin"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenylbutazone Các loại thuốc trải qua quá trình tái hấp thu gan ruột"
+          },
+          {
+            "type": "bullet",
+            "text": "Tetracycline Amphetamine"
+          },
+          {
+            "type": "bullet",
+            "text": "Doxorubicin Metronidazole"
+          },
+          {
+            "type": "bullet",
+            "text": "Mefloquine Morphine"
+          },
+          {
+            "type": "bullet",
+            "text": "Indomethacin Phenytoin"
+          },
+          {
+            "type": "bullet",
+            "text": "Estradiol Thuốc có dạng miếng dán qua da."
           },
           {
             "type": "paragraph",
-            "text": "Nitroglycerin Hyoscine Fentanyl Estrogen Testosterone Các loại thuốc dễ gây nhờn thuốc Nitrat z Hydralazine z z Barbiturat Thuốc phiện Các tác nhân thể hiện hiện tượng nhờn thuốc Ephedrine Amphetamine z 5-HT Tyramine Các loại thuốc cần giảm liều dần (sau khi sử dụng lâu dài) Glucocorticoid thuốc chẹn beta z Clonidine z Thuốc chống động kinh Thuốc an thần Thuốc chống trầm cảm Thuốc chống loạn thần Thuốc có thời gian bán thải rất ngắn (2–10 phút) z Dobutamine z Natri nitroprusside Dopamine z Alteplase z Esmolol z 5-Fluorouracil z Adenosine Các loại thuốc có thời gian bán thải dài Thuốc t½ tính bằng ngày 10–24 z Chloroquine 3–4 z Etanercept 3–4 z Phenylbutazone z 16–24 Mefloquine 7 muối vàng z 90 z Suramin Một số loại thuốc có thể lọc máu Isoniazid Ethanol và methanol z Barbiturat z Amphetamines z Barbiturates z Amphetamines Lithi z Methaqualone z Phenytoin z z Salicylat Theophylline Chất giải phóng histamine z Tubocurarine Morphine z Morphine z Tubocurarine z Pentamidine Vancomycin Hydralazine z Amphetamine Thuốc làm đổi màu nước tiểu z Rifampicin (màu đỏ z Rifampicin (orange phức hợp vitamin B cam) (màu vàng) z Phenazopyridine z Nitazoxanide (màu xanh lá cây) (đỏ cam) z Daunorubicin (màu đỏ) z Daunorubicin (red) 15 Dược lý đại cương chất cho oxit nitric Nitrit z Natri nitroprusside Nitrat z Thuốc có chỉ số điều trị thấp Lithi z Digoxin z Theophylline z Quinidine Các loại thuốc cần theo dõi nồng độ trong huyết tương hoặc theo dõi nồng độ thuốc trong điều trị."
+            "text": "Nitroglycerin Hyoscine Fentanyl Estrogen Testosterone Các loại thuốc dễ gây nhờn thuốc Nitrat"
+          },
+          {
+            "type": "bullet",
+            "text": "Hydralazine z"
+          },
+          {
+            "type": "bullet",
+            "text": "Barbiturat Thuốc phiện Các tác nhân thể hiện hiện tượng nhờn thuốc Ephedrine Amphetamine z 5-HT Tyramine Các loại thuốc cần giảm liều dần (sau khi sử dụng lâu dài) Glucocorticoid thuốc chẹn beta"
+          },
+          {
+            "type": "bullet",
+            "text": "Clonidine"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc chống động kinh Thuốc an thần Thuốc chống trầm cảm Thuốc chống loạn thần Thuốc có thời gian bán thải rất ngắn (2–10 phút)"
+          },
+          {
+            "type": "bullet",
+            "text": "Dobutamine"
+          },
+          {
+            "type": "bullet",
+            "text": "Natri nitroprusside Dopamine"
+          },
+          {
+            "type": "bullet",
+            "text": "Alteplase"
+          },
+          {
+            "type": "bullet",
+            "text": "Esmolol z 5-Fluorouracil"
+          },
+          {
+            "type": "bullet",
+            "text": "Adenosine Các loại thuốc có thời gian bán thải dài Thuốc t½ tính bằng ngày 10–24"
+          },
+          {
+            "type": "bullet",
+            "text": "Chloroquine 3–4"
+          },
+          {
+            "type": "bullet",
+            "text": "Etanercept 3–4"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenylbutazone z 16–24 Mefloquine 7 muối vàng z 90"
+          },
+          {
+            "type": "bullet",
+            "text": "Suramin Một số loại thuốc có thể lọc máu Isoniazid Ethanol và methanol"
+          },
+          {
+            "type": "bullet",
+            "text": "Barbiturat"
+          },
+          {
+            "type": "bullet",
+            "text": "Amphetamines"
+          },
+          {
+            "type": "bullet",
+            "text": "Barbiturates"
+          },
+          {
+            "type": "bullet",
+            "text": "Amphetamines Lithi"
+          },
+          {
+            "type": "bullet",
+            "text": "Methaqualone"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenytoin z"
+          },
+          {
+            "type": "bullet",
+            "text": "Salicylat Theophylline Chất giải phóng histamine"
+          },
+          {
+            "type": "bullet",
+            "text": "Tubocurarine Morphine"
+          },
+          {
+            "type": "bullet",
+            "text": "Morphine"
+          },
+          {
+            "type": "bullet",
+            "text": "Tubocurarine"
+          },
+          {
+            "type": "bullet",
+            "text": "Pentamidine Vancomycin Hydralazine"
+          },
+          {
+            "type": "bullet",
+            "text": "Amphetamine Thuốc làm đổi màu nước tiểu"
+          },
+          {
+            "type": "bullet",
+            "text": "Rifampicin (màu đỏ"
+          },
+          {
+            "type": "bullet",
+            "text": "Rifampicin (orange phức hợp vitamin B cam) (màu vàng)"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenazopyridine"
+          },
+          {
+            "type": "bullet",
+            "text": "Nitazoxanide (màu xanh lá cây) (đỏ cam)"
+          },
+          {
+            "type": "bullet",
+            "text": "Daunorubicin (màu đỏ)"
+          },
+          {
+            "type": "bullet",
+            "text": "Daunorubicin (red) 15 Dược lý đại cương chất cho oxit nitric Nitrit"
+          },
+          {
+            "type": "bullet",
+            "text": "Natri nitroprusside Nitrat"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc có chỉ số điều trị thấp Lithi"
+          },
+          {
+            "type": "bullet",
+            "text": "Digoxin"
+          },
+          {
+            "type": "bullet",
+            "text": "Theophylline"
+          },
+          {
+            "type": "bullet",
+            "text": "Quinidine Các loại thuốc cần theo dõi nồng độ trong huyết tương hoặc theo dõi nồng độ thuốc trong điều trị."
           },
           {
             "type": "paragraph",
-            "text": "Lithi z Carbamazepine Digoxin z Theophylline Aminoglycosides Một số loại thuốc gây quái thai z Thalidomide z Tetracycline z Natri valproat z Phenytoin z Phenobarbitone Carbamazepine Lithi Glucocorticoid z Androgen z Estrogen Progestin z Thuốc kháng tuyến giáp Thuốc chống ung thư Cần thận trọng khi sử dụng thuốc ở bệnh nhân suy thận."
+            "text": "Lithi:"
           },
           {
-            "type": "paragraph",
-            "text": "z Aminoglycosides z Amphotericin z Cyclosporine z Acyclovir z Foscarnet z Pentamidine thuốc NSAID z Ifosphamide thuốc ức chế ACE z z Sulfonamid Thuốc chống ung thư như Penicillamine Cisplatin, Methotrexate Các loại thuốc có thể gây tăng sản nướu Phenytoin Cyclosporine thuốc chẹn kênh canxi Các loại thuốc có thể gây tan máu ở bệnh nhân thiếu men G6PD z Sulfonamide z Primaquine z Nitrofurans thuốc NSAID z Dapsone Các chất tương tự vitamin K Một số loại rau Thuốc được bài tiết qua nước bọt Metronidazole z Clarithromycin z Disulfiram z Phenytoin z Metoclopramide"
+            "type": "bullet",
+            "text": "Carbamazepine Digoxin"
+          },
+          {
+            "type": "bullet",
+            "text": "Theophylline Aminoglycosides Một số loại thuốc gây quái thai"
+          },
+          {
+            "type": "bullet",
+            "text": "Thalidomide"
+          },
+          {
+            "type": "bullet",
+            "text": "Tetracycline"
+          },
+          {
+            "type": "bullet",
+            "text": "Natri valproat"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenytoin"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenobarbitone Carbamazepine Lithi Glucocorticoid"
+          },
+          {
+            "type": "bullet",
+            "text": "Androgen"
+          },
+          {
+            "type": "bullet",
+            "text": "Estrogen Progestin"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc kháng tuyến giáp Thuốc chống ung thư Cần thận trọng khi sử dụng thuốc ở bệnh nhân suy thận."
+          },
+          {
+            "type": "bullet",
+            "text": "Aminoglycosides"
+          },
+          {
+            "type": "bullet",
+            "text": "Amphotericin"
+          },
+          {
+            "type": "bullet",
+            "text": "Cyclosporine"
+          },
+          {
+            "type": "bullet",
+            "text": "Acyclovir"
+          },
+          {
+            "type": "bullet",
+            "text": "Foscarnet"
+          },
+          {
+            "type": "bullet",
+            "text": "Pentamidine thuốc NSAID"
+          },
+          {
+            "type": "bullet",
+            "text": "Ifosphamide thuốc ức chế ACE z"
+          },
+          {
+            "type": "bullet",
+            "text": "Sulfonamid Thuốc chống ung thư như Penicillamine Cisplatin, Methotrexate Các loại thuốc có thể gây tăng sản nướu Phenytoin Cyclosporine thuốc chẹn kênh canxi Các loại thuốc có thể gây tan máu ở bệnh nhân thiếu men G6PD"
+          },
+          {
+            "type": "bullet",
+            "text": "Sulfonamide"
+          },
+          {
+            "type": "bullet",
+            "text": "Primaquine"
+          },
+          {
+            "type": "bullet",
+            "text": "Nitrofurans thuốc NSAID"
+          },
+          {
+            "type": "bullet",
+            "text": "Dapsone Các chất tương tự vitamin K Một số loại rau Thuốc được bài tiết qua nước bọt Metronidazole"
+          },
+          {
+            "type": "bullet",
+            "text": "Clarithromycin"
+          },
+          {
+            "type": "bullet",
+            "text": "Disulfiram"
+          },
+          {
+            "type": "bullet",
+            "text": "Phenytoin"
+          },
+          {
+            "type": "bullet",
+            "text": "Metoclopramide"
           }
         ]
       }
@@ -697,7 +1373,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Thuốc Tác động Hệ Thần kinh Tự chủ",
+        "title": "Thuốc Cholinergic",
         "blocks": [
           {
             "type": "paragraph",
@@ -709,7 +1385,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 441,
             "figureCode": "Hình tr.27",
-            "caption": "Hình minh họa trang 27 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Cholinergic (tr. 27)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -734,8 +1410,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_014.jpg",
             "width": 903,
             "height": 455,
-            "figureCode": "Hình tr.27",
-            "caption": "Hình minh họa trang 27 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 2.1",
+            "caption": "Bảng 2.1: Dược lý học của thuốc cholinergic MOA và các hành động Tác dụng phụ Thuốc Công dụng Chất chủ vận cholinergic Tác dụng lên thụ thể muscarinic: Giảm nhịp tim và tần số co bóp cơ tim, giãn mạch máu (mạch vành",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -748,8 +1424,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_015.jpg",
             "width": 803,
             "height": 300,
-            "figureCode": "Hình tr.28",
-            "caption": "Hình minh họa trang 28 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 2.1",
+            "caption": "Bảng 2.1: Dược lý học của thuốc cholinergic MOA và các hành động Tác dụng phụ Thuốc Công dụng Chất chủ vận cholinergic Tác dụng lên thụ thể muscarinic: Giảm nhịp tim và tần số co bóp cơ tim, giãn mạch máu (mạch vành",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -774,16 +1450,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
-            "type": "paragraph",
-            "text": "18 Phân loại thuốc trong dược lý học Fig. 2.3: A few examples of drugs acting on sympathetic and parasympathetic nervous systems"
-          },
-          {
             "type": "image",
             "file": "img_018.jpg",
             "width": 762,
             "height": 1100,
-            "figureCode": "Hình tr.29",
-            "caption": "Hình minh họa trang 29 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 2.1",
+            "caption": "Bảng 2.1: Dược lý học của thuốc cholinergic MOA và các hành động Tác dụng phụ Thuốc Công dụng Chất chủ vận cholinergic Tác dụng lên thụ thể muscarinic: Giảm nhịp tim và tần số co bóp cơ tim, giãn mạch máu (mạch vành",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -813,7 +1485,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thuốc nhỏ mắt: Cảm giác nóng rát, co thắt đau khi điều tiết thị lực, đau lông mày, phù giác mạc Bệnh tăng nhãn áp, ngộ độc belladonna Tiêu chảy, tiết nước bọt, đổ mồ hôi, nhịp tim chậm, hạ huyết áp, co giật cơ, co thắt phế quản Thuốc nhỏ mắt: Chăm sóc lông mày MG, tắc ruột sau phẫu thuật, liệt bàng quang, ngộ độc curare Bệnh nhược cơ Chẩn đoán bệnh nhược cơ, vết cắn rắn hổ mang, ngộ độc curare Bệnh Alzheimer Tacrine: Độc tính đối với gan Không sử dụng 20 Phân loại thuốc trong dược lý học So sánh và đối chiếu Đặc trưng Physostigmine Neostigmine Nguồn Tự nhiên (Physostigma venenosum) Tổng hợp Hấp thu qua đường ruột Hoàn thành Chưa hoàn chỉnh Physostigmine và Neostigmine Hoá học Hợp chất amoni bậc ba Hợp chất amoni bậc bốn Hấp thụ Không được hấp thụ Hấp thụ qua đường miệng Tốt Nghèo Sự thâm nhập mô BBB Vượt qua hàng rào máu não — có cả tác dụng lên hệ thần kinh trung ương và hệ thần kinh ngoại biên."
+            "text": "Thuốc nhỏ mắt: Cảm giác nóng rát, co thắt đau khi điều tiết thị lực, đau lông mày, phù giác mạc Bệnh tăng nhãn áp, ngộ độc belladonna Tiêu chảy, tiết nước bọt, đổ mồ hôi, nhịp tim chậm, hạ huyết áp, co giật cơ, co thắt phế quản Thuốc nhỏ mắt: Chăm sóc lông mày MG, tắc ruột sau phẫu thuật, liệt bàng quang, ngộ độc curare Bệnh nhược cơ Chẩn đoán bệnh nhược cơ, vết cắn rắn hổ mang, ngộ độc curare Bệnh Alzheimer Tacrine: Độc tính đối với gan Không sử dụng So sánh và đối chiếu Đặc trưng Physostigmine Neostigmine Nguồn Tự nhiên (Physostigma venenosum) Tổng hợp Hấp thu qua đường ruột Hoàn thành Chưa hoàn chỉnh Physostigmine và Neostigmine Hoá học Hợp chất amoni bậc ba Hợp chất amoni bậc bốn Hấp thụ Không được hấp thụ Hấp thụ qua đường miệng Tốt Nghèo Sự thâm nhập mô BBB Vượt qua hàng rào máu não — có cả tác dụng lên hệ thần kinh trung ương và hệ thần kinh ngoại biên."
           },
           {
             "type": "paragraph",
@@ -841,7 +1513,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 270,
             "figureCode": "Hình tr.31",
-            "caption": "Hình minh họa trang 31 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Cholinergic (tr. 31)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -863,7 +1535,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Acetazolamide (dạng carbonic anhydrase uống) Chất chế 5. ức Mannitol (20% tiêm tĩnh mạch) Các chất thẩm 6. thấu Methazolamide Dorzolamide 22 Phân loại thuốc trong dược lý học"
+            "text": "Acetazolamide (dạng carbonic anhydrase uống) Chất chế 5. ức Mannitol (20% tiêm tĩnh mạch) Các chất thẩm 6. thấu Methazolamide Dorzolamide"
           }
         ]
       },
@@ -894,7 +1566,7 @@ window.BOOK_CHAPTERS = [
             "width": 877,
             "height": 311,
             "figureCode": "Hình tr.33",
-            "caption": "Hình minh họa trang 33 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Tác động Hệ Thần kinh Tự chủ: Thuốc Kháng Cholinergic (tr. 33)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -980,7 +1652,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ngoài ra còn có đặc tính gây tê cục bộ và giảm đau. 24 Phân loại thuốc trong dược lý học"
+            "text": "Ngoài ra còn có đặc tính gây tê cục bộ và giảm đau."
           }
         ]
       },
@@ -1010,8 +1682,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_021.jpg",
             "width": 847,
             "height": 414,
-            "figureCode": "Hình tr.35",
-            "caption": "Hình minh họa trang 35 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 2.5",
+            "caption": "Bảng 2.5: Các đặc điểm nổi bật của thuốc giãn cơ xương Chỉ định Ghi chú Thuốc Cơ chế hoạt động SMR tác động ngoại vi Chặn các thụ thể Nm— chất đối kháng cạnh tranh của acetylcholine thuốc chẹn không khử cực Pancuronium",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1041,7 +1713,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nhiều loại trong số đó có thể được dùng kết hợp với thuốc chống viêm không steroid (NSAID). 26 Phân loại thuốc trong dược lý học"
+            "text": "Nhiều loại trong số đó có thể được dùng kết hợp với thuốc chống viêm không steroid (NSAID)."
           },
           {
             "type": "subheading",
@@ -1069,7 +1741,7 @@ window.BOOK_CHAPTERS = [
             "width": 893,
             "height": 357,
             "figureCode": "Hình tr.37",
-            "caption": "Hình minh họa trang 37 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Tác động Hệ Thần kinh Tự chủ: Tổng Quan (tr. 37)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1083,7 +1755,7 @@ window.BOOK_CHAPTERS = [
             "width": 906,
             "height": 287,
             "figureCode": "Hình tr.37",
-            "caption": "Hình minh họa trang 37 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Tác động Hệ Thần kinh Tự chủ: Tổng Quan (tr. 37)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1119,7 +1791,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "28 Phân loại thuốc trong dược lý học Hành động Hệ thống 1. CVS"
+            "text": "Hành động Hệ thống 1. CVS:"
           },
           {
             "type": "bullet",
@@ -1166,18 +1838,70 @@ window.BOOK_CHAPTERS = [
             "file": "img_027.jpg",
             "width": 601,
             "height": 249,
-            "figureCode": "Hình tr.39",
-            "caption": "Hình minh họa trang 39 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 2.7",
+            "caption": "Bảng 2.7: Các đặc điểm nổi bật của chất chủ vận adrenergic Thuốc và thụ thể 1. Noradrenaline a1 Công dụng Tác dụng phụ Bảng 2.6: Tác dụng của adrenaline Nhịp tim, FOC, CO, tốc độ dẫn truyền ed ed Phản ứng hai pha ( )",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "Bảng 2.7: Các đặc điểm nổi bật của chất chủ vận adrenergic Thuốc và thụ thể 1. Noradrenaline a1 Công dụng Tác dụng phụ Bảng 2.6: Tác dụng của adrenaline Nhịp tim, FOC, CO, tốc độ dẫn truyền ed ed Phản ứng hai pha ( ) Giãn phế quản Sự co thắt Thư giãn Sự co thắt Sự co thắt Cơ bàng quang giãn, tam giác bàng quang co lại (tăng khả năng chứa nước tiểu) + a2 + b1 + b3 Sốc (hạ huyết áp) run rẩy, lo lắng và đau đầu 2. Adrenaline a1 + a2 + b1 + b2 chất chủ vận b3 Sốc phản vệ Sốc tim do tim cầm máu tại chỗ z Local haemostatic z Gây ra cơn đau thắt ngực z Tim đập nhanh, rối loạn nhịp tim z Palpitations, arrhythmias z BP xuất huyết não z Hoại tử mô tại vị trí truyền dịch Tương tự như trên z Để kéo dài thời gian tác dụng của LA Tiếp theo..."
+            "text": "Bảng 2.7: Các đặc điểm nổi bật của chất chủ vận adrenergic Thuốc và thụ thể 1. Noradrenaline a1 Công dụng Tác dụng phụ Bảng 2.6: Tác dụng của adrenaline Nhịp tim, FOC, CO, tốc độ dẫn truyền ed ed Phản ứng hai pha ( ) Giãn phế quản Sự co thắt Thư giãn Sự co thắt Sự co thắt Cơ bàng quang giãn, tam giác bàng quang co lại (tăng khả năng chứa nước tiểu) + a2 + b1 + b3 Sốc (hạ huyết áp) run rẩy, lo lắng và đau đầu 2. Adrenaline a1 + a2 + b1 + b2 chất chủ vận b3 Sốc phản vệ Sốc tim do tim cầm máu tại chỗ"
+          },
+          {
+            "type": "bullet",
+            "text": "Local haemostatic"
+          },
+          {
+            "type": "bullet",
+            "text": "Gây ra cơn đau thắt ngực"
+          },
+          {
+            "type": "bullet",
+            "text": "Tim đập nhanh, rối loạn nhịp tim"
+          },
+          {
+            "type": "bullet",
+            "text": "Palpitations, arrhythmias"
+          },
+          {
+            "type": "bullet",
+            "text": "BP xuất huyết não"
+          },
+          {
+            "type": "bullet",
+            "text": "Hoại tử mô tại vị trí truyền dịch Tương tự như trên"
+          },
+          {
+            "type": "bullet",
+            "text": "Để kéo dài thời gian tác dụng của LA Tiếp theo..."
           },
           {
             "type": "paragraph",
-            "text": "Bảng 2.7: Các đặc điểm nổi bật của chất chủ vận adrenergic (Tiếp theo...) Thuốc Hành động Công dụng Tác dụng phụ 3. Dopamine D1 + D2 + b1 + a1 (ở liều cao) Sốc nhiễm trùng Sốc giảm thể tích máu 4. Isoprenaline b block tim, sốc, tim mạch bắt giữ arrest 5. Dobutamine a + b1 suy tim 6. Dopexamine D1 + D2 + b3 Sốc z Suy tim 7. Fenoldopam D1 (Không có tác động a/b) 8. Phenylephrine a1 z Thuốc co mạch Thuốc thông mũi z z Giãn đồng tử z Mydriatic 9. Methoxamine Mephentermine 10. Oxymetazoline, xylometazoline, naphazoline 11. Clonidine a2 Tăng huyết áp, bệnh thần kinh do tiểu đường, hội chứng cai thuốc phiện 12. Apraclonidine, brimonidine 13. Salbutamol b2 Bệnh hen phế quản z Thuốc giãn tử cung z Uterine relaxant 14. Ephedrine a và b Hạ huyết áp trong quá trình gây tê tủy sống anaesthesia 15. Pseudoephedrine a Thuốc thông mũi Sau khi bị nghẹt mũi, huyết áp tăng cao (khi sử dụng kéo dài)."
+            "text": "Bảng 2.7: Các đặc điểm nổi bật của chất chủ vận adrenergic (Tiếp theo...) Thuốc Hành động Công dụng Tác dụng phụ 3. Dopamine D1 + D2 + b1 + a1 (ở liều cao) Sốc nhiễm trùng Sốc giảm thể tích máu 4. Isoprenaline b block tim, sốc, tim mạch bắt giữ arrest 5. Dobutamine a + b1 suy tim 6. Dopexamine D1 + D2 + b3 Sốc"
+          },
+          {
+            "type": "bullet",
+            "text": "Suy tim 7. Fenoldopam D1 (Không có tác động a/b) 8. Phenylephrine a1"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc co mạch Thuốc thông mũi z"
+          },
+          {
+            "type": "bullet",
+            "text": "Giãn đồng tử"
+          },
+          {
+            "type": "bullet",
+            "text": "Mydriatic 9. Methoxamine Mephentermine 10. Oxymetazoline, xylometazoline, naphazoline 11. Clonidine a2 Tăng huyết áp, bệnh thần kinh do tiểu đường, hội chứng cai thuốc phiện 12. Apraclonidine, brimonidine 13. Salbutamol b2 Bệnh hen phế quản"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc giãn tử cung"
+          },
+          {
+            "type": "bullet",
+            "text": "Uterine relaxant 14. Ephedrine a và b Hạ huyết áp trong quá trình gây tê tủy sống anaesthesia 15. Pseudoephedrine a Thuốc thông mũi Sau khi bị nghẹt mũi, huyết áp tăng cao (khi sử dụng kéo dài)."
           },
           {
             "type": "paragraph",
@@ -1185,26 +1909,62 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Atomoxetine Tái hấp thu NA, tăng cường dẫn truyền noradrenergic 29 Hệ thần kinh tự chủ Sốc tim do nhồi máu cơ tim Buồn nôn, nôn mửa Tăng nhịp tim, nhịp ngoại tâm thu, rối loạn nhịp tim, tăng huyết áp (ở liều cao) Đánh trống ngực, nhịp tim nhanh xoang, rối loạn nhịp tim Tăng huyết áp đột ngột, tăng nhịp tim z Sau phẫu thuật tim trong trường hợp z Gây ra cơn đau thắt ngực Nhịp tim nhanh, huyết áp giảm thoáng qua, khó thở Tăng huyết áp nặng ở bệnh nhân suy thận Nhịp tim nhanh phản xạ z, z trong IOP, đau đầu z ↑ in IOP, headache hạ kali máu Nhịp tim chậm phản xạ z z Tưới máu cơ quan z ↓ Organ perfusion a1 Thuốc co mạch (dùng trong trường hợp hạ huyết áp) Tim đập nhanh Kích ứng tại chỗ a1 Thuốc thông mũi Hiện tượng tắc nghẽn - phản hồi Buồn ngủ, khô miệng, mũi và mắt, sưng tuyến mang tai, táo bón a2 Bệnh tăng nhãn áp Viêm kết mạc, khô miệng Run cơ, tim đập nhanh Mất ngủ, huyết áp cao, nhịp tim cao z Thuốc co mạch trong thai kỳ Mất ngủ, bồn chồn, run rẩy, tim đập nhanh, lo lắng, ảo giác. z Chứng ngủ rũ (đã sử dụng modafinil) ADHD Khó tiêu, chán ăn, rối loạn giấc ngủ. Chống chỉ định ở bệnh nhân tăng nhãn áp."
+            "text": "Atomoxetine Tái hấp thu NA, tăng cường dẫn truyền noradrenergic 29 Hệ thần kinh tự chủ Sốc tim do nhồi máu cơ tim Buồn nôn, nôn mửa Tăng nhịp tim, nhịp ngoại tâm thu, rối loạn nhịp tim, tăng huyết áp (ở liều cao) Đánh trống ngực, nhịp tim nhanh xoang, rối loạn nhịp tim Tăng huyết áp đột ngột, tăng nhịp tim"
+          },
+          {
+            "type": "bullet",
+            "text": "Sau phẫu thuật tim trong trường hợp"
+          },
+          {
+            "type": "bullet",
+            "text": "Gây ra cơn đau thắt ngực Nhịp tim nhanh, huyết áp giảm thoáng qua, khó thở Tăng huyết áp nặng ở bệnh nhân suy thận Nhịp tim nhanh phản xạ z, z trong IOP, đau đầu z ↑ in IOP, headache hạ kali máu Nhịp tim chậm phản xạ z"
+          },
+          {
+            "type": "bullet",
+            "text": "Tưới máu cơ quan z ↓ Organ perfusion a1 Thuốc co mạch (dùng trong trường hợp hạ huyết áp) Tim đập nhanh Kích ứng tại chỗ a1 Thuốc thông mũi Hiện tượng tắc nghẽn - phản hồi Buồn ngủ, khô miệng, mũi và mắt, sưng tuyến mang tai, táo bón a2 Bệnh tăng nhãn áp Viêm kết mạc, khô miệng Run cơ, tim đập nhanh Mất ngủ, huyết áp cao, nhịp tim cao"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc co mạch trong thai kỳ Mất ngủ, bồn chồn, run rẩy, tim đập nhanh, lo lắng, ảo giác."
+          },
+          {
+            "type": "bullet",
+            "text": "Chứng ngủ rũ (đã sử dụng modafinil) ADHD Khó tiêu, chán ăn, rối loạn giấc ngủ. Chống chỉ định ở bệnh nhân tăng nhãn áp."
           },
           {
             "type": "paragraph",
-            "text": "HR – Nhịp tim; CCF – Suy tim sung huyết; LA – Thuốc gây tê tại chỗ; ADHD – Rối loạn tăng động giảm chú ý 30 Phân loại thuốc trong dược lý học So sánh và đối chiếu Đặc trưng Giãn đồng tử chủ động Giãn đồng tử thụ động Được sản xuất bởi Các chất kích thích hệ thần kinh giao cảm—như adrenaline, ephedrine, phenylephrine Giãn đồng tử chủ động và giãn đồng tử thụ động Thuốc kháng cholinergic—như homatropin eucatropine, tropicamide Kích thích giãn đồng tử—hoạt động Thư giãn cơ vòng đồng tử co lại của Không được hấp thụ Cơ chế tác dụng máy giãn nở Thụ thể liên quan a1 (kích thích) M3 (phong tỏa) Giữ nguyên (vì cơ thắt không bị ảnh hưởng) Phản xạ ánh sáng Mất (vì cơ thắt đang ở trạng thái giãn và không thể co lại để phản ứng với ánh sáng) Vắng mặt Hiện tại Liệt điều tiết So sánh và đối chiếu Đặc trưng Adrenaline Noradrenaline Hoá học Catecholamine Catecholamine Trên các thụ thể adrenergic Chất chủ vận Chất chủ vận Tính chọn lọc của thụ thể Cả a và b z Hai Chủ yếu là chất chủ vận Ảnh hưởng đến huyết áp pha z trong thì tâm thu, z ↑ in systolic, z trong thì tâm trương Hiện tượng vận mạch của Dale."
+            "text": "HR – Nhịp tim; CCF – Suy tim sung huyết; LA – Thuốc gây tê tại chỗ; ADHD – Rối loạn tăng động giảm chú ý So sánh và đối chiếu Đặc trưng Giãn đồng tử chủ động Giãn đồng tử thụ động Được sản xuất bởi Các chất kích thích hệ thần kinh giao cảm—như adrenaline, ephedrine, phenylephrine Giãn đồng tử chủ động và giãn đồng tử thụ động Thuốc kháng cholinergic—như homatropin eucatropine, tropicamide Kích thích giãn đồng tử—hoạt động Thư giãn cơ vòng đồng tử co lại của Không được hấp thụ Cơ chế tác dụng máy giãn nở Thụ thể liên quan a1 (kích thích) M3 (phong tỏa) Giữ nguyên (vì cơ thắt không bị ảnh hưởng) Phản xạ ánh sáng Mất (vì cơ thắt đang ở trạng thái giãn và không thể co lại để phản ứng với ánh sáng) Vắng mặt Hiện tại Liệt điều tiết So sánh và đối chiếu Đặc trưng Adrenaline Noradrenaline Hoá học Catecholamine Catecholamine Trên các thụ thể adrenergic Chất chủ vận Chất chủ vận Tính chọn lọc của thụ thể Cả a và b"
+          },
+          {
+            "type": "bullet",
+            "text": "Hai Chủ yếu là chất chủ vận Ảnh hưởng đến huyết áp pha z trong thì tâm thu, z ↑ in systolic, z trong thì tâm trương Hiện tượng vận mạch của Dale."
           },
           {
             "type": "paragraph",
-            "text": "Đúng vậy. KHÔNG Ứng dụng lâm sàng Nhiều Ít khi sử dụng Chỉ định chính: Sốc phản vệ Ngừng tim cầm máu tại chỗ z Local haemostatic So sánh và đối chiếu Adrenaline và Noradrenaline z Đơn pha z trong huyết áp tâm thu, tâm trương và huyết áp trung bình Ít khi được sử dụng trong trường hợp hạ huyết áp. Noradrenaline và Ephedrine Đặc trưng Noradrenaline Ephedrine Nguồn Nội sinh Nguồn gốc ngoại sinh (từ thực vật thuộc chi Ephedra) Catecholamine Không phải catecholamine Hoá học Cơ chế hoạt động Hành động cả Kích thích trực tiếp thụ thể adrenergic i. Tác động trực tiếp lên thụ thể adrenergic ii."
+            "text": "Đúng vậy. KHÔNG Ứng dụng lâm sàng Nhiều Ít khi sử dụng Chỉ định chính: Sốc phản vệ Ngừng tim cầm máu tại chỗ"
+          },
+          {
+            "type": "bullet",
+            "text": "Local haemostatic So sánh và đối chiếu Adrenaline và Noradrenaline"
+          },
+          {
+            "type": "bullet",
+            "text": "Đơn pha z trong huyết áp tâm thu, tâm trương và huyết áp trung bình Ít khi được sử dụng trong trường hợp hạ huyết áp. Noradrenaline và Ephedrine Đặc trưng Noradrenaline Ephedrine Nguồn Nội sinh Nguồn gốc ngoại sinh (từ thực vật thuộc chi Ephedra) Catecholamine Không phải catecholamine Hoá học Cơ chế hoạt động Hành động cả Kích thích trực tiếp thụ thể adrenergic i. Tác động trực tiếp lên thụ thể adrenergic ii."
           },
           {
             "type": "paragraph",
-            "text": "Gián tiếp—thông qua việc giải phóng NA. BBB Không dễ dàng vượt qua Dễ dàng băng qua Chỉ ở liều rất cao. Tác động lên hệ thần kinh trung ương Kích thích hệ thần kinh trung ương ở liều điều trị Chất dẫn truyền thần kinh trung ương Vai trò trong hệ thần kinh trung ương Không được hình thành trong cơ thể Dùng đường uống Không hiệu quả khi dùng đường uống Có hiệu quả khi dùng đường uống, đường tiêm và đường bôi ngoài da. Tác động lên thụ thể adrenergic Chủ yếu là chất chủ vận Kích thích cả thụ thể α và β. t½ Ngắn (phút) Dài (giờ) Không sử dụng Sử dụng tại chỗ z Được dùng làm thuốc nhỏ mắt—giãn đồng tử Thuốc nhỏ mũi - thông mũi"
+            "text": "Gián tiếp—thông qua việc giải phóng NA. BBB Không dễ dàng vượt qua Dễ dàng băng qua Chỉ ở liều rất cao. Tác động lên hệ thần kinh trung ương Kích thích hệ thần kinh trung ương ở liều điều trị Chất dẫn truyền thần kinh trung ương Vai trò trong hệ thần kinh trung ương Không được hình thành trong cơ thể Dùng đường uống Không hiệu quả khi dùng đường uống Có hiệu quả khi dùng đường uống, đường tiêm và đường bôi ngoài da. Tác động lên thụ thể adrenergic Chủ yếu là chất chủ vận Kích thích cả thụ thể α và β. t½ Ngắn (phút) Dài (giờ) Không sử dụng Sử dụng tại chỗ"
+          },
+          {
+            "type": "bullet",
+            "text": "Được dùng làm thuốc nhỏ mắt—giãn đồng tử Thuốc nhỏ mũi - thông mũi"
           }
         ]
       },
       {
         "id": "u2_s4",
         "code": "2.4",
-        "title": "Thuốc Tác động Hệ Thần kinh Tự chủ — Mục 4",
+        "title": "Thuốc Chặn Adrenergic",
         "blocks": [
           {
             "type": "subheading",
@@ -1228,7 +1988,7 @@ window.BOOK_CHAPTERS = [
             "width": 739,
             "height": 614,
             "figureCode": "Hình tr.42",
-            "caption": "Hình minh họa trang 42 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chặn Adrenergic (tr. 42)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1245,18 +2005,34 @@ window.BOOK_CHAPTERS = [
             "file": "img_029.jpg",
             "width": 723,
             "height": 355,
-            "figureCode": "Hình tr.42",
-            "caption": "Hình minh họa trang 42 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 2.8",
+            "caption": "Bảng 2.8: Các đặc điểm nổi bật của thuốc chẹn adrenergic Chỉ định ADR Chống chỉ định/ Thuốc và liều lượng các biện pháp phòng ngừa và tính năng đặc biệt thuốc chẹn beta Propranolol, 40–240 mg BD–QID uống Esmolol IV 0,1",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "32 Phân loại thuốc trong dược lý học Bảng 2.8: Các đặc điểm nổi bật của thuốc chẹn adrenergic Chỉ định ADR Chống chỉ định/ Thuốc và liều lượng các biện pháp phòng ngừa và tính năng đặc biệt thuốc chẹn beta Propranolol, 40–240 mg BD–QID uống Esmolol IV 0,1 đến 0,2 mg/kg mỗi phút Atenolol 25–100 mg mỗi ngày Metoprolol 50–200 mg mỗi ngày thuốc chẹn alpha Prazosin 1–4 mg BD-TDS Terazosin 2–10 mg mỗi ngày. Tamsulosin 0,4 mg mỗi ngày 1. Tăng huyết áp 2. Phòng ngừa đau thắt ngực 3. Rối loạn nhịp tim 4. Nhồi máu cơ tim 5. CCF (sử dụng thận trọng) 6. Bệnh cơ tim tắc nghẽn 7. U tuyến thượng thận 8."
+            "text": "Bảng 2.8: Các đặc điểm nổi bật của thuốc chẹn adrenergic Chỉ định ADR Chống chỉ định/ Thuốc và liều lượng các biện pháp phòng ngừa và tính năng đặc biệt thuốc chẹn beta Propranolol, 40–240 mg BD–QID uống Esmolol IV 0,1 đến 0,2 mg/kg mỗi phút Atenolol 25–100 mg mỗi ngày Metoprolol 50–200 mg mỗi ngày thuốc chẹn alpha Prazosin 1–4 mg BD-TDS Terazosin 2–10 mg mỗi ngày. Tamsulosin 0,4 mg mỗi ngày 1. Tăng huyết áp 2. Phòng ngừa đau thắt ngực 3. Rối loạn nhịp tim 4. Nhồi máu cơ tim 5. CCF (sử dụng thận trọng) 6. Bệnh cơ tim tắc nghẽn 7. U tuyến thượng thận 8."
           },
           {
             "type": "paragraph",
-            "text": "Phình động mạch bóc tách của động mạch chủ Nhịp tim chậm, tay chân lạnh, mệt mỏi, chóng mặt, giảm khả năng vận động, suy giảm khả năng dung nạp carbohydrate, mất ngủ, trầm cảm, ảo giác (hiếm gặp) Có thể gây ra bệnh hen phế quản z Chống chỉ định nhịp tim chậm z z Bradycardia Tắc nghẽn tim z Bệnh hen phế quản, bệnh phổi tắc nghẽn mãn tính (COPD) bệnh tiểu đường z Diabetes mellitus Không nên ngừng sử dụng thuốc chẹn beta đột ngột."
+            "text": "Phình động mạch bóc tách của động mạch chủ Nhịp tim chậm, tay chân lạnh, mệt mỏi, chóng mặt, giảm khả năng vận động, suy giảm khả năng dung nạp carbohydrate, mất ngủ, trầm cảm, ảo giác (hiếm gặp) Có thể gây ra bệnh hen phế quản"
+          },
+          {
+            "type": "bullet",
+            "text": "Chống chỉ định nhịp tim chậm z"
+          },
+          {
+            "type": "bullet",
+            "text": "Bradycardia Tắc nghẽn tim"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh hen phế quản, bệnh phổi tắc nghẽn mãn tính (COPD) bệnh tiểu đường"
+          },
+          {
+            "type": "bullet",
+            "text": "Diabetes mellitus Không nên ngừng sử dụng thuốc chẹn beta đột ngột."
           },
           {
             "type": "paragraph",
@@ -1268,7 +2044,7 @@ window.BOOK_CHAPTERS = [
             "width": 427,
             "height": 265,
             "figureCode": "Hình tr.43",
-            "caption": "Hình minh họa trang 43 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chặn Adrenergic (tr. 43)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1312,13 +2088,13 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 455,
             "figureCode": "Hình tr.44",
-            "caption": "Hình minh họa trang 44 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình 2.7: Kích thích thụ thể a1 và a2 : NA liên kết với thụ thể a1 và kích thích nó tạo ra phản ứng như co mạch. Kích (tiếp theo) (tr. 44)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "34 Phân loại thuốc trong dược lý học Thuốc cholinergic Ngộ độc hợp chất organophosphorus khá phổ biến do hợp chất này dễ dàng tìm thấy dưới dạng thuốc trừ sâu."
+            "text": "Thuốc cholinergic Ngộ độc hợp chất organophosphorus khá phổ biến do hợp chất này dễ dàng tìm thấy dưới dạng thuốc trừ sâu."
           },
           {
             "type": "paragraph",
@@ -1386,7 +2162,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 294,
             "figureCode": "Hình tr.45",
-            "caption": "Hình minh họa trang 45 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chặn Adrenergic (tr. 45)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           }
@@ -1404,7 +2180,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Thuốc Lợi tiểu và Chống Lợi tiểu",
+        "title": "Phân Loại",
         "blocks": [
           {
             "type": "paragraph",
@@ -1416,7 +2192,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 441,
             "figureCode": "Hình tr.46",
-            "caption": "Hình minh họa trang 46 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Phân Loại (tr. 46)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1437,18 +2213,54 @@ window.BOOK_CHAPTERS = [
             "file": "img_035.jpg",
             "width": 907,
             "height": 352,
-            "figureCode": "Hình tr.46",
-            "caption": "Hình minh họa trang 46 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 3.1",
+            "caption": "Bảng 3.1: Các đặc điểm nổi bật của thuốc lợi tiểu và thuốc chống lợi tiểu Thuốc lợi tiểu: Cơ chế tác dụng và hiệu quả Tác dụng phụ Công dụng 1. Chất ức chế carbonic anhydrase Cơ chế hoạt động bệnh tăng nhãn áp",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "36 Phân loại thuốc trong dược lý học Bảng 3.1: Các đặc điểm nổi bật của thuốc lợi tiểu và thuốc chống lợi tiểu Thuốc lợi tiểu: Cơ chế tác dụng và hiệu quả Tác dụng phụ Công dụng 1. Chất ức chế carbonic anhydrase Cơ chế hoạt động bệnh tăng nhãn áp z Kiềm hóa nước tiểu z Alkalinization of urine z Ức chế enzyme carbonic z Nhiễm kiềm chuyển hóa anhydrase trong ống lượn gần bệnh say độ cao z bài tiết Na+, K+, HCO3 – và Nước z Bệnh động kinh Tăng phosphat máu 2."
+            "text": "Bảng 3.1: Các đặc điểm nổi bật của thuốc lợi tiểu và thuốc chống lợi tiểu Thuốc lợi tiểu: Cơ chế tác dụng và hiệu quả Tác dụng phụ Công dụng 1. Chất ức chế carbonic anhydrase Cơ chế hoạt động bệnh tăng nhãn áp"
+          },
+          {
+            "type": "bullet",
+            "text": "Kiềm hóa nước tiểu"
+          },
+          {
+            "type": "bullet",
+            "text": "Alkalinization of urine"
+          },
+          {
+            "type": "bullet",
+            "text": "Ức chế enzyme carbonic"
+          },
+          {
+            "type": "bullet",
+            "text": "Nhiễm kiềm chuyển hóa anhydrase trong ống lượn gần bệnh say độ cao z bài tiết Na+, K+, HCO3 – và Nước"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh động kinh Tăng phosphat máu 2."
           },
           {
             "type": "paragraph",
-            "text": "Thuốc lợi tiểu quai Cơ chế tác dụng: Ngăn chặn Na+, K+, 2Cl– vận chuyển đồng thời trong nhánh lên dày của quai Henle phù nề, suy thận cấp tính Hành động: phù não z bài tiết Na+, Cl–, K+, Ca++ z Lợi tiểu cưỡng bức trong trường hợp ngộ độc và Mg+ (nhưng Ca++ được tái hấp thu trở lại trong DCT) Tăng huyết áp Tăng canxi máu cấp tính z tái hấp thu axit uric ở ống lượn gần Tăng kali máu z Chất ức chế cacbonic anhydrase yếu 3. Thuốc lợi tiểu thẩm thấu z Để điều trị chứng thiểu niệu trong sốc z Ngăn ngừa sự tái hấp thu nước thụ động ở ống lượn gần, nhánh lên dày của quai Henle và CT đầu."
+            "text": "Thuốc lợi tiểu quai Cơ chế tác dụng: Ngăn chặn Na+, K+, 2Cl– vận chuyển đồng thời trong nhánh lên dày của quai Henle phù nề, suy thận cấp tính Hành động: phù não z bài tiết Na+, Cl–, K+, Ca++"
+          },
+          {
+            "type": "bullet",
+            "text": "Lợi tiểu cưỡng bức trong trường hợp ngộ độc và Mg+ (nhưng Ca++ được tái hấp thu trở lại trong DCT) Tăng huyết áp Tăng canxi máu cấp tính z tái hấp thu axit uric ở ống lượn gần Tăng kali máu"
+          },
+          {
+            "type": "bullet",
+            "text": "Chất ức chế cacbonic anhydrase yếu 3. Thuốc lợi tiểu thẩm thấu"
+          },
+          {
+            "type": "bullet",
+            "text": "Để điều trị chứng thiểu niệu trong sốc"
+          },
+          {
+            "type": "bullet",
+            "text": "Ngăn ngừa sự tái hấp thu nước thụ động ở ống lượn gần, nhánh lên dày của quai Henle và CT đầu."
           },
           {
             "type": "paragraph",
@@ -1456,7 +2268,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "4. Thuốc lợi tiểu nhóm thiazide và nhóm tương tự thiazide Cơ chế tác dụng: Ức chế hệ thống vận chuyển đồng thời Na+Cl– trong DCT giai đoạn đầu. Tăng huyết áp Suy tim mãn tính phù nề z z Oedema Sỏi thận và tăng canxi niệu Hành động: • Tăng cường bài tiết Na+ và Cl– bệnh đái tháo nhạt"
+            "text": "4. Thuốc lợi tiểu nhóm thiazide và nhóm tương tự thiazide Cơ chế tác dụng: Ức chế hệ thống vận chuyển đồng thời Na+Cl– trong DCT giai đoạn đầu. Tăng huyết áp Suy tim mãn tính phù nề z"
+          },
+          {
+            "type": "bullet",
+            "text": "Oedema Sỏi thận và tăng canxi niệu Hành động: • Tăng cường bài tiết Na+ và Cl– bệnh đái tháo nhạt"
           },
           {
             "type": "bullet",
@@ -1468,7 +2284,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "5. Thuốc lợi tiểu giữ kali Cơ chế tác dụng: Ức chế thụ thể aldosterone tại z. Tăng huyết áp cùng với các vấn đề khác ở phần sau của ống lượn xa và ống góp. chủ nghĩa steroid thuốc lợi tiểu diuretics Suy tim Hành động:"
+            "text": "5. Thuốc lợi tiểu giữ kali Cơ chế tác dụng: Ức chế thụ thể aldosterone tại"
+          },
+          {
+            "type": "bullet",
+            "text": "Tăng huyết áp cùng với các vấn đề khác ở phần sau của ống lượn xa và ống góp. chủ nghĩa steroid thuốc lợi tiểu diuretics Suy tim Hành động:"
           },
           {
             "type": "bullet",
@@ -1491,20 +2311,128 @@ window.BOOK_CHAPTERS = [
             "text": "Tăng cường bài tiết Na+"
           },
           {
+            "type": "paragraph",
+            "text": "Giảm mất K+ bệnh xơ nang Nhiễm toan chuyển hóa Sỏi thận hạ kali máu"
+          },
+          {
             "type": "bullet",
-            "text": "Giảm mất K+ bệnh xơ nang Nhiễm toan chuyển hóa Sỏi thận hạ kali máu z Hypokalaemia z Buồn ngủ Phản ứng dị ứng hạ kali máu, nhiễm kiềm chuyển hóa z Hypokalaemia, metabolic alkalosis z Phù phổi cấp tính (giãn mạch chuyển máu từ tuần hoàn phổi sang tuần hoàn hệ thống giảm triệu chứng đáng kể) hạ natri máu, mất nước z Giảm thể tích máu, hạ huyết áp z Hypovolaemia, hypotension Tăng đường huyết, tăng lipid máu rối loạn tiêu hóa, phản ứng dị ứng z Tăng acid uric máu z Hyperuricaemia hạ canxi máu z Tăng magiê máu z Hypermagnesaemia độc tính đối với tai hạ kali máu z Hypokalaemia Để giảm áp lực nội sọ sau chấn thương Nhiễm toan chuyển hóa rối loạn tiêu hóa z GI disturbances Để giảm áp lực nội nhãn trong bệnh tăng Tương tự như trên + z Hạ clo huyết z Hypochloraemia Tăng canxi huyết z Bất lực z Impotence Phù nề do tăng aldo- A."
+            "text": "Hypokalaemia"
+          },
+          {
+            "type": "bullet",
+            "text": "Buồn ngủ Phản ứng dị ứng hạ kali máu, nhiễm kiềm chuyển hóa"
+          },
+          {
+            "type": "bullet",
+            "text": "Hypokalaemia, metabolic alkalosis"
+          },
+          {
+            "type": "bullet",
+            "text": "Phù phổi cấp tính (giãn mạch chuyển máu từ tuần hoàn phổi sang tuần hoàn hệ thống giảm triệu chứng đáng kể) hạ natri máu, mất nước"
+          },
+          {
+            "type": "bullet",
+            "text": "Giảm thể tích máu, hạ huyết áp"
+          },
+          {
+            "type": "bullet",
+            "text": "Hypovolaemia, hypotension Tăng đường huyết, tăng lipid máu rối loạn tiêu hóa, phản ứng dị ứng"
+          },
+          {
+            "type": "bullet",
+            "text": "Tăng acid uric máu"
+          },
+          {
+            "type": "bullet",
+            "text": "Hyperuricaemia hạ canxi máu"
+          },
+          {
+            "type": "bullet",
+            "text": "Tăng magiê máu"
+          },
+          {
+            "type": "bullet",
+            "text": "Hypermagnesaemia độc tính đối với tai hạ kali máu"
+          },
+          {
+            "type": "bullet",
+            "text": "Hypokalaemia Để giảm áp lực nội sọ sau chấn thương Nhiễm toan chuyển hóa rối loạn tiêu hóa"
+          },
+          {
+            "type": "bullet",
+            "text": "GI disturbances Để giảm áp lực nội nhãn trong bệnh tăng Tương tự như trên +"
+          },
+          {
+            "type": "bullet",
+            "text": "Hạ clo huyết"
+          },
+          {
+            "type": "bullet",
+            "text": "Hypochloraemia Tăng canxi huyết"
+          },
+          {
+            "type": "bullet",
+            "text": "Bất lực"
+          },
+          {
+            "type": "bullet",
+            "text": "Impotence Phù nề do tăng aldo- A."
           },
           {
             "type": "paragraph",
-            "text": "Spironolactone z Chứng vú to ở nam giới, liệt dương, rậm lông, rối loạn kinh nguyệt, buồn ngủ, tăng kali máu, nhiễm toan chuyển hóa, phát ban da z Hypertension along with other z Các điều kiện gây hạ kali máu Tăng kali máu Nhiễm toan chuyển hóa Tăng huyết áp cùng với các thuốc lợi tiểu rối loạn tiêu hóa z Các điều kiện gây hạ kali máu (Tiếp theo...) Bảng 3.1: Các đặc điểm nổi bật của thuốc lợi tiểu và thuốc chống lợi tiểu (Tiếp theo...) Thuốc lợi tiểu: Cơ chế tác dụng và hiệu quả Tác dụng phụ Công dụng Hormone chống lợi tiểu (ADH, bệnh đái tháo nhạt vasopressin) z Tè dầm ở trẻ em z Diabetes insipidus z Bed wetting in children z sự tái hấp thu nước thông qua tác z Xét nghiệm khả năng cô đặc thận động lên ống góp ( thụ thể V2) bệnh máu khó đông bệnh von Willebrand Desmopressin — chất thay thế cho ADH — dùng qua đường mũi hoặc miệng Desmopressin, terlipressin z Các chất chủ vận V2 chọn lọc, có tác dụng khi dùng đường uống. z Terlipressin — tiền chất của vaso- nhấn Các chất đối kháng vasopressin—conivaptan, lixivaptan, tolvaptan SIADH—bài tiết ADH không phù hợp z Chặn thụ thể vasopressin"
+            "text": "Spironolactone:"
+          },
+          {
+            "type": "bullet",
+            "text": "Chứng vú to ở nam giới, liệt dương, rậm lông, rối loạn kinh nguyệt, buồn ngủ, tăng kali máu, nhiễm toan chuyển hóa, phát ban da"
+          },
+          {
+            "type": "bullet",
+            "text": "Hypertension along with other"
+          },
+          {
+            "type": "bullet",
+            "text": "Các điều kiện gây hạ kali máu Tăng kali máu Nhiễm toan chuyển hóa Tăng huyết áp cùng với các thuốc lợi tiểu rối loạn tiêu hóa"
+          },
+          {
+            "type": "bullet",
+            "text": "Các điều kiện gây hạ kali máu (Tiếp theo...) Bảng 3.1: Các đặc điểm nổi bật của thuốc lợi tiểu và thuốc chống lợi tiểu (Tiếp theo...) Thuốc lợi tiểu: Cơ chế tác dụng và hiệu quả Tác dụng phụ Công dụng Hormone chống lợi tiểu (ADH, bệnh đái tháo nhạt vasopressin)"
+          },
+          {
+            "type": "bullet",
+            "text": "Tè dầm ở trẻ em"
+          },
+          {
+            "type": "bullet",
+            "text": "Diabetes insipidus"
+          },
+          {
+            "type": "bullet",
+            "text": "Bed wetting in children z sự tái hấp thu nước thông qua tác"
+          },
+          {
+            "type": "bullet",
+            "text": "Xét nghiệm khả năng cô đặc thận động lên ống góp ( thụ thể V2) bệnh máu khó đông bệnh von Willebrand Desmopressin — chất thay thế cho ADH — dùng qua đường mũi hoặc miệng Desmopressin, terlipressin"
+          },
+          {
+            "type": "bullet",
+            "text": "Các chất chủ vận V2 chọn lọc, có tác dụng khi dùng đường uống."
+          },
+          {
+            "type": "bullet",
+            "text": "Terlipressin — tiền chất của vasonhấn Các chất đối kháng vasopressin—conivaptan, lixivaptan, tolvaptan SIADH—bài tiết ADH không phù hợp"
+          },
+          {
+            "type": "bullet",
+            "text": "Chặn thụ thể vasopressin"
           },
           {
             "type": "image",
             "file": "img_036.jpg",
             "width": 422,
             "height": 385,
-            "figureCode": "Hình tr.48",
-            "caption": "Hình minh họa trang 48 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 3.1",
+            "caption": "Sơ đồ 3.1: Tác dụng của frusemide (thuốc lợi tiểu quai) Thuốc lợi tiểu và thuốc chống lợi tiểu 37",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1523,14 +2451,22 @@ window.BOOK_CHAPTERS = [
             "file": "img_038.jpg",
             "width": 851,
             "height": 332,
-            "figureCode": "Hình tr.48",
-            "caption": "Hình minh họa trang 48 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 3.1",
+            "caption": "Sơ đồ 3.1: Tác dụng của frusemide (thuốc lợi tiểu quai) Thuốc lợi tiểu và thuốc chống lợi tiểu 37",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
-            "type": "paragraph",
-            "text": "Sơ đồ 3.1: Tác dụng của frusemide (thuốc lợi tiểu quai) Thuốc lợi tiểu và thuốc chống lợi tiểu 37 z ADH dùng đường mũi — kích ứng mũi, dị ứng, viêm mũi và teo niêm mạc mũi, buồn nôn z Đau bụng co thắt z Abdominal cramps Đau lưng Buồn nôn, đau bụng co thắt Terlipressin—chảy máu do giãn tĩnh mạch thực quản Felypressin—có chứa thuốc gây tê cục bộ để kéo dài tác dụng; Tăng natri máu — theo dõi nồng độ natri mức độ 38 Phân loại thuốc trong dược lý học"
+            "type": "bullet",
+            "text": "ADH dùng đường mũi — kích ứng mũi, dị ứng, viêm mũi và teo niêm mạc mũi, buồn nôn"
+          },
+          {
+            "type": "bullet",
+            "text": "Đau bụng co thắt"
+          },
+          {
+            "type": "bullet",
+            "text": "Abdominal cramps Đau lưng Buồn nôn, đau bụng co thắt Terlipressin—chảy máu do giãn tĩnh mạch thực quản Felypressin—có chứa thuốc gây tê cục bộ để kéo dài tác dụng; Tăng natri máu — theo dõi nồng độ natri mức độ"
           },
           {
             "type": "image",
@@ -1557,8 +2493,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_041.jpg",
             "width": 430,
             "height": 314,
-            "figureCode": "Hình tr.49",
-            "caption": "Hình minh họa trang 49 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 3.2",
+            "caption": "Bảng 3.2: Liều lượng và thời gian tác dụng của các thuốc lợi tiểu thường dùng Thuốc lợi tiểu Liều dùng hàng Thời lượng ngày (mg) (giờ) Furosemide 20–80 3–6 Bumetanide 0,5–2 3–6 25–100 8–12 Hydrochlorothiazide 1–3 24–48",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1567,8 +2503,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_042.jpg",
             "width": 371,
             "height": 255,
-            "figureCode": "Hình tr.49",
-            "caption": "Hình minh họa trang 49 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 3.2",
+            "caption": "Bảng 3.2: Liều lượng và thời gian tác dụng của các thuốc lợi tiểu thường dùng Thuốc lợi tiểu Liều dùng hàng Thời lượng ngày (mg) (giờ) Furosemide 20–80 3–6 Bumetanide 0,5–2 3–6 25–100 8–12 Hydrochlorothiazide 1–3 24–48",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1634,7 +2570,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Thuốc Hệ Tim mạch",
+        "title": "Thuốc Chặn Kênh Canxi",
         "blocks": [
           {
             "type": "image",
@@ -1642,7 +2578,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 441,
             "figureCode": "Hình tr.51",
-            "caption": "Hình minh họa trang 51 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chặn Kênh Canxi (tr. 51)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1652,7 +2588,7 @@ window.BOOK_CHAPTERS = [
             "width": 489,
             "height": 158,
             "figureCode": "Hình tr.51",
-            "caption": "Hình minh họa trang 51 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chặn Kênh Canxi (tr. 51)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1680,7 +2616,51 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tăng huyết áp ho khan dai dẳng z CHF Hạ huyết áp z MI Tăng kali máu Phòng ngừa bệnh mạch vành (CAD) z Rối loạn vị giác Bệnh thận do tiểu đường phù mạch thần kinh Suy thận mạn tính phát ban da z Khủng hoảng thận do xơ cứng bì z Gây quái thai Đau bụng Hiếm khi bị giảm bạch cầu trung tính Thuốc chẹn thụ thể angiotensin, ví dụ như Losartan Tăng huyết áp Hạ huyết áp Suy tim Tăng kali máu bệnh tiểu đường Điểm yếu z Phòng ngừa đột quỵ Đau đầu rung nhĩ chóng mặt Tăng áp lực tĩnh mạch cửa z Đau vùng thượng vị z Gây quái thai z Teratogenic Thuốc ức chế renin trực tiếp, ví dụ Aliskiren Hệ tim mạch 41 Bảng 4.1: Đặc điểm dược động học của một số thuốc ức chế ACE Bảng 4.2: Các đặc điểm nổi bật của thuốc ảnh hưởng đến hệ renin-angiotensin z Dùng trước bữa ăn 1 giờ z Given 1 hr before food Tất cả đều là tiền chất của thuốc, ngoại trừ captopril và lisinopril."
+            "text": "Tăng huyết áp ho khan dai dẳng:"
+          },
+          {
+            "type": "bullet",
+            "text": "CHF Hạ huyết áp"
+          },
+          {
+            "type": "bullet",
+            "text": "MI Tăng kali máu Phòng ngừa bệnh mạch vành (CAD)"
+          },
+          {
+            "type": "bullet",
+            "text": "Rối loạn vị giác Bệnh thận do tiểu đường phù mạch thần kinh Suy thận mạn tính phát ban da"
+          },
+          {
+            "type": "bullet",
+            "text": "Khủng hoảng thận do xơ cứng bì"
+          },
+          {
+            "type": "bullet",
+            "text": "Gây quái thai Đau bụng Hiếm khi bị giảm bạch cầu trung tính Thuốc chẹn thụ thể angiotensin, ví dụ như Losartan Tăng huyết áp Hạ huyết áp Suy tim Tăng kali máu bệnh tiểu đường Điểm yếu"
+          },
+          {
+            "type": "bullet",
+            "text": "Phòng ngừa đột quỵ Đau đầu rung nhĩ chóng mặt Tăng áp lực tĩnh mạch cửa"
+          },
+          {
+            "type": "bullet",
+            "text": "Đau vùng thượng vị"
+          },
+          {
+            "type": "bullet",
+            "text": "Gây quái thai"
+          },
+          {
+            "type": "bullet",
+            "text": "Teratogenic Thuốc ức chế renin trực tiếp, ví dụ Aliskiren Hệ tim mạch 41 Bảng 4.1: Đặc điểm dược động học của một số thuốc ức chế ACE Bảng 4.2: Các đặc điểm nổi bật của thuốc ảnh hưởng đến hệ renin-angiotensin"
+          },
+          {
+            "type": "bullet",
+            "text": "Dùng trước bữa ăn 1 giờ"
+          },
+          {
+            "type": "bullet",
+            "text": "Given 1 hr before food Tất cả đều là tiền chất của thuốc, ngoại trừ captopril và lisinopril."
           },
           {
             "type": "paragraph",
@@ -1692,7 +2672,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thời gian tác dụng >24 giờ; phân bố rộng rãi trong các mô (tính ưa mỡ cao) z Giảm sự tăng sinh của lớp nội mạc động mạch nhỏ Tăng huyết áp Tác dụng hiệp đồng với thuốc ức chế ACE, thuốc Prophyl – Phòng ngừa CAD – Bệnh động mạch vành chẹn thụ thể angiotensin II và thuốc lợi tiểu."
+            "text": "Thời gian tác dụng >24 giờ; phân bố rộng rãi trong các mô (tính ưa mỡ cao)"
+          },
+          {
+            "type": "bullet",
+            "text": "Giảm sự tăng sinh của lớp nội mạc động mạch nhỏ Tăng huyết áp Tác dụng hiệp đồng với thuốc ức chế ACE, thuốc Prophyl – Phòng ngừa CAD – Bệnh động mạch vành chẹn thụ thể angiotensin II và thuốc lợi tiểu."
           },
           {
             "type": "paragraph",
@@ -1712,7 +2696,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc ức chế ACE có thể kích thích sự hình thành angiotensin-II thông qua các con đường khác (ví dụ: qua chymase), dẫn đến làm giảm hiệu quả của chúng. Thuốc chẹn thụ thể angiotensin (ARB) không có nhược điểm này vì chúng chặn các thụ thể. 42 Phân loại thuốc trong dược lý học"
+            "text": "Thuốc ức chế ACE có thể kích thích sự hình thành angiotensin-II thông qua các con đường khác (ví dụ: qua chymase), dẫn đến làm giảm hiệu quả của chúng. Thuốc chẹn thụ thể angiotensin (ARB) không có nhược điểm này vì chúng chặn các thụ thể."
           },
           {
             "type": "subheading",
@@ -1732,7 +2716,7 @@ window.BOOK_CHAPTERS = [
             "width": 695,
             "height": 252,
             "figureCode": "Hình tr.53",
-            "caption": "Hình minh họa trang 53 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chặn Kênh Canxi (tr. 53)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1746,7 +2730,7 @@ window.BOOK_CHAPTERS = [
             "width": 523,
             "height": 208,
             "figureCode": "Hình tr.53",
-            "caption": "Hình minh họa trang 53 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chặn Kênh Canxi (tr. 53)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1756,7 +2740,7 @@ window.BOOK_CHAPTERS = [
             "width": 367,
             "height": 340,
             "figureCode": "Hình tr.53",
-            "caption": "Hình minh họa trang 53 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình 4.1: Cơ chế tác dụng của các thuốc tác động lên hệ renin-angiotensin (tiếp theo) (tr. 53)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1766,7 +2750,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đau thắt ngực, tăng huyết áp, hội chứng Raynaud Tính chất lợi tiểu natri 5–10 mg TDS 20 mg SL Tăng huyết áp, đau thắt ngực, bệnh mạch vành- co giật Ít tác dụng phụ hơn, thời gian bán thải dài, liều dùng 5–10 mg mỗi ngày."
+            "text": "Đau thắt ngực, tăng huyết áp, hội chứng Raynaud Tính chất lợi tiểu natri 5–10 mg TDS 20 mg SL Tăng huyết áp, đau thắt ngực, bệnh mạch vànhco giật Ít tác dụng phụ hơn, thời gian bán thải dài, liều dùng 5–10 mg mỗi ngày."
           },
           {
             "type": "paragraph",
@@ -1794,7 +2778,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 355,
             "figureCode": "Hình tr.54",
-            "caption": "Hình minh họa trang 54 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chặn Kênh Canxi (tr. 54)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           }
@@ -1834,8 +2818,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_050.jpg",
             "width": 871,
             "height": 546,
-            "figureCode": "Hình tr.55",
-            "caption": "Hình minh họa trang 55 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 4.4",
+            "caption": "Bảng 4.4: Các đặc điểm nổi bật của thuốc hạ huyết áp Tác dụng phụ Sử dụng trong HT Thuốc Cơ chế tác dụng trong HT Lợi tiểu nồng độ Na+ nội bào trong tế bào cơ trơn mạch máu 1. Thuốc lợi tiểu Thiazide thuốc lợi tiểu quai",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1909,7 +2893,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hạ huyết áp, nhịp tim chậm co thắt phế quản trong bệnh hen suyễn, hạ đường huyết, liệt dương Thuốc dung nạp tốt, đặc biệt có giá trị trong điều trị rối loạn nhịp tim và đau thắt ngực. Là thuốc điều trị đầu tay trong tăng huyết áp nhẹ đến trung bình. (Tiếp theo....) Bảng 4.4: Các đặc điểm nổi bật của thuốc hạ huyết áp (Tiếp theo...) Thuốc Cơ chế tác dụng trong HT Tác dụng phụ Sử dụng trong HT (ii) thuốc chẹn alpha z Chặn các thụ thể a z Giãn mạch z Vasodilation z BP (iii) Thuốc tác động trung ương a."
+            "text": "Hạ huyết áp, nhịp tim chậm co thắt phế quản trong bệnh hen suyễn, hạ đường huyết, liệt dương Thuốc dung nạp tốt, đặc biệt có giá trị trong điều trị rối loạn nhịp tim và đau thắt ngực. Là thuốc điều trị đầu tay trong tăng huyết áp nhẹ đến trung bình. (Tiếp theo....) Bảng 4.4: Các đặc điểm nổi bật của thuốc hạ huyết áp (Tiếp theo...) Thuốc Cơ chế tác dụng trong HT Tác dụng phụ Sử dụng trong HT (ii) thuốc chẹn alpha"
+          },
+          {
+            "type": "bullet",
+            "text": "Chặn các thụ thể a"
+          },
+          {
+            "type": "bullet",
+            "text": "Giãn mạch"
+          },
+          {
+            "type": "bullet",
+            "text": "Vasodilation"
+          },
+          {
+            "type": "bullet",
+            "text": "BP (iii) Thuốc tác động trung ương a."
           },
           {
             "type": "paragraph",
@@ -1925,7 +2925,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tăng huyết áp nhẹ đến trung bình Các công dụng khác Hội chứng cai thuốc phiện z Bệnh thần kinh do tiểu đường z Diabetic neuropathy z Có thuốc gây mê Tăng huyết áp nhẹ đến trung bình kèm theo thuốc lợi tiểu z HT trong thai kỳ z HT in pregnancy Tác dụng phụ của thuốc chẹn hệ thần kinh giao cảm và phó giao cảm Kiểm soát hạ huyết áp trong quá trình phẫu thuật."
+            "text": "Tăng huyết áp nhẹ đến trung bình Các công dụng khác Hội chứng cai thuốc phiện"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh thần kinh do tiểu đường"
+          },
+          {
+            "type": "bullet",
+            "text": "Diabetic neuropathy"
+          },
+          {
+            "type": "bullet",
+            "text": "Có thuốc gây mê Tăng huyết áp nhẹ đến trung bình kèm theo thuốc lợi tiểu"
+          },
+          {
+            "type": "bullet",
+            "text": "HT trong thai kỳ"
+          },
+          {
+            "type": "bullet",
+            "text": "HT in pregnancy Tác dụng phụ của thuốc chẹn hệ thần kinh giao cảm và phó giao cảm Kiểm soát hạ huyết áp trong quá trình phẫu thuật."
           },
           {
             "type": "paragraph",
@@ -1937,7 +2957,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "48 Phân loại thuốc trong dược lý học Bảng 4.5: Liều lượng và đường dùng của một số thuốc hạ huyết áp thường dùng Đường dùng Thuốc hạ huyết áp Liều hàng Hydrochlorothiazide + ngày 12,5–25 mg Miệng Amiloride + 1,25–2,5 mg OD Losartan Miệng 50 mg mỗi ngày Clonidine Miệng 100–300 µg mỗi ngày Miệng Methyldopa 250–500 mg mỗi ngày-3 lần Atenolol Miệng mỗi ngày 25–100 mg Prazosin Miệng mỗi ngày 2–20 mg Hydralazine Miệng mỗi ngày 25–50 mg mỗi Diazoxide IV ngày-3 lần mỗi ngày 50–100 mg mỗi 5– IV Natri nitroprusside 10 phút 0,2–0,3 mg/ Miệng Nifedipine phút 5–20 mg mỗi ngày-3 lần mỗi ngày Thuốc Liều lượng Thời gian tác dụng 3–4 giờ Nicardipine Truyền tĩnh mạch 5 mg/ 1–2 phút Natri nitroprusside giờ; Truyền tĩnh mạch 0,5 đến 10 mg/kg/ 3–5 phút Nitroglycerin phút; Truyền tĩnh mạch 5 đến 100 mg/ 15–30 phút Fenoldopam phút; Truyền tĩnh mạch 0,1 đến 1,6 mg/kg/ Hydralazine 4–8 giờ phút; Tiêm tĩnh mạch liều bolus 10 đến 20 mg hoặc Esmolol 10–15 phút tiêm bắp 10–50 mg; Truyền tĩnh mạch 50 đến Labetalol 3–6 giờ 300 mg/kg/phút; Truyền tĩnh mạch 20 đến 40 mg mỗi 10 phút (Tối đa 300 mg)."
+            "text": "Bảng 4.5: Liều lượng và đường dùng của một số thuốc hạ huyết áp thường dùng Đường dùng Thuốc hạ huyết áp Liều hàng Hydrochlorothiazide + ngày 12,5–25 mg Miệng Amiloride + 1,25–2,5 mg OD Losartan Miệng 50 mg mỗi ngày Clonidine Miệng 100–300 µg mỗi ngày Miệng Methyldopa 250–500 mg mỗi ngày-3 lần Atenolol Miệng mỗi ngày 25–100 mg Prazosin Miệng mỗi ngày 2–20 mg Hydralazine Miệng mỗi ngày 25–50 mg mỗi Diazoxide IV ngày-3 lần mỗi ngày 50–100 mg mỗi 5– IV Natri nitroprusside 10 phút 0,2–0,3 mg/ Miệng Nifedipine phút 5–20 mg mỗi ngày-3 lần mỗi ngày Thuốc Liều lượng Thời gian tác dụng 3–4 giờ Nicardipine Truyền tĩnh mạch 5 mg/ 1–2 phút Natri nitroprusside giờ; Truyền tĩnh mạch 0,5 đến 10 mg/kg/ 3–5 phút Nitroglycerin phút; Truyền tĩnh mạch 5 đến 100 mg/ 15–30 phút Fenoldopam phút; Truyền tĩnh mạch 0,1 đến 1,6 mg/kg/ Hydralazine 4–8 giờ phút; Tiêm tĩnh mạch liều bolus 10 đến 20 mg hoặc Esmolol 10–15 phút tiêm bắp 10–50 mg; Truyền tĩnh mạch 50 đến Labetalol 3–6 giờ 300 mg/kg/phút; Truyền tĩnh mạch 20 đến 40 mg mỗi 10 phút (Tối đa 300 mg)."
           }
         ]
       },
@@ -1967,8 +2987,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_055.jpg",
             "width": 839,
             "height": 279,
-            "figureCode": "Hình tr.59",
-            "caption": "Hình minh họa trang 59 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 4.6",
+            "caption": "Bảng 4.6: Thuốc trong trường hợp cấp cứu tăng huyết áp Trong suy tim, tim không thể cung cấp đủ máu để đáp ứng nhu cầu oxy của cơ thể. Khả năng bơm máu của tim bị giảm và lượng máu bơm ra từ tim giảm. Thuốc được sử dụng",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -1992,7 +3012,7 @@ window.BOOK_CHAPTERS = [
             "width": 341,
             "height": 480,
             "figureCode": "Hình tr.60",
-            "caption": "Hình minh họa trang 60 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình 4.6: Cơ chế tác dụng của glycoside tim. Glycoside tim ức chế bơm Na+/K+-ATPase và Na+ nội bào, từ đó ngăn chặn sự (tiếp theo) (tr. 60)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -2001,24 +3021,40 @@ window.BOOK_CHAPTERS = [
             "text": "ARNI"
           },
           {
+            "type": "paragraph",
+            "text": "Isosorbide dinitrate:"
+          },
+          {
             "type": "bullet",
-            "text": "Isosorbide dinitrate z Cardiac glycosides z Arteriolar dilator"
+            "text": "Cardiac glycosides"
+          },
+          {
+            "type": "bullet",
+            "text": "Arteriolar dilator"
           },
           {
             "type": "bullet",
             "text": "Nitroprusside"
           },
           {
+            "type": "paragraph",
+            "text": "Hydralazine:"
+          },
+          {
             "type": "bullet",
-            "text": "Hydralazine z Venodilators venodilator Vasodilators"
+            "text": "Venodilators venodilator Vasodilators"
           },
           {
             "type": "bullet",
             "text": "Inotropes Inotropes Hệ tim mạch 51"
           },
           {
+            "type": "paragraph",
+            "text": "Levosimendan:"
+          },
+          {
             "type": "bullet",
-            "text": "Levosimendan z PDE inhibitors"
+            "text": "PDE inhibitors"
           },
           {
             "type": "bullet",
@@ -2034,7 +3070,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Sildenafil z b-agonists 52 Phân loại thuốc trong dược lý học"
+            "text": "Sildenafil z b-agonists"
           },
           {
             "type": "subheading",
@@ -2053,14 +3089,22 @@ window.BOOK_CHAPTERS = [
             "file": "img_058.jpg",
             "width": 873,
             "height": 346,
-            "figureCode": "Hình tr.63",
-            "caption": "Hình minh họa trang 63 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 4.8",
+            "caption": "Bảng 4.8: Các đặc điểm nổi bật của thuốc chống loạn nhịp tim Tác dụng phụ Thuốc Cơ chế hoạt động Công dụng Thuốc chẹn kênh natri Chặn các kênh Na+ ở trạng thái mở và bất hoạt, ngăn cản sự di chuyển của natri vào bên",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "Bảng 4.8: Các đặc điểm nổi bật của thuốc chống loạn nhịp tim Tác dụng phụ Thuốc Cơ chế hoạt động Công dụng Thuốc chẹn kênh natri Chặn các kênh Na+ ở trạng thái mở và bất hoạt, ngăn cản sự di chuyển của natri vào bên trong tế bào. Thuốc loại IA ví dụ: Quinidine, disopyramide Khử cực pha không Kéo dài ERP, dẫn truyền chậm- tốc độ chuyển động, ngăn chặn tính tự động bất thường Thuốc nhóm IB ví dụ như Lignocaine z Chặn các kênh Na+ ở trạng thái mở và bất hoạt tình trạng z ngưỡng cho AP z ↑ threshold for AP z Giảm tính tự động ở các ổ ngoại tâm thu Tim mạch: Block tim, rối loạn nhịp tim, hạ huyết áp."
+            "text": "Bảng 4.8: Các đặc điểm nổi bật của thuốc chống loạn nhịp tim Tác dụng phụ Thuốc Cơ chế hoạt động Công dụng Thuốc chẹn kênh natri Chặn các kênh Na+ ở trạng thái mở và bất hoạt, ngăn cản sự di chuyển của natri vào bên trong tế bào. Thuốc loại IA ví dụ: Quinidine, disopyramide Khử cực pha không Kéo dài ERP, dẫn truyền chậmtốc độ chuyển động, ngăn chặn tính tự động bất thường Thuốc nhóm IB ví dụ như Lignocaine"
+          },
+          {
+            "type": "bullet",
+            "text": "Chặn các kênh Na+ ở trạng thái mở và bất hoạt tình trạng z ngưỡng cho AP z ↑ threshold for AP"
+          },
+          {
+            "type": "bullet",
+            "text": "Giảm tính tự động ở các ổ ngoại tâm thu Tim mạch: Block tim, rối loạn nhịp tim, hạ huyết áp."
           },
           {
             "type": "paragraph",
@@ -2076,7 +3120,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "MI và trong PSVT Thuốc loại III thuốc chẹn kênh kali Amiodarone Chặn thụ thể beta tim Trầm cảm— z Khả năng co bóp cơ tim z Myocardial contractility z Tự động hóa Tốc độ dẫn truyền z Chặn kênh K+, kéo dài APD Ngăn chặn Na+ và Ca++ kênh Chặn các thụ thể beta, Kéo dài ERP Chặn K+, Na+, Ca++ kênh, thụ thể b Chặn các kênh canxi tim giảm khả năng co bóp, tính tự động và dẫn truyền nhịp nhĩ thất. Dronedarone Thuốc loại IV thuốc chẹn kênh canxi Verapamil Các loại thuốc khác Adenosine Mở các kênh K+ siêu phân cực Ức chế tính tự động."
+            "text": "MI và trong PSVT Thuốc loại III thuốc chẹn kênh kali Amiodarone Chặn thụ thể beta tim Trầm cảm—"
+          },
+          {
+            "type": "bullet",
+            "text": "Khả năng co bóp cơ tim"
+          },
+          {
+            "type": "bullet",
+            "text": "Myocardial contractility"
+          },
+          {
+            "type": "bullet",
+            "text": "Tự động hóa Tốc độ dẫn truyền"
+          },
+          {
+            "type": "bullet",
+            "text": "Chặn kênh K+, kéo dài APD Ngăn chặn Na+ và Ca++ kênh Chặn các thụ thể beta, Kéo dài ERP Chặn K+, Na+, Ca++ kênh, thụ thể b Chặn các kênh canxi tim giảm khả năng co bóp, tính tự động và dẫn truyền nhịp nhĩ thất. Dronedarone Thuốc loại IV thuốc chẹn kênh canxi Verapamil Các loại thuốc khác Adenosine Mở các kênh K+ siêu phân cực Ức chế tính tự động."
           },
           {
             "type": "paragraph",
@@ -2096,7 +3156,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong chế độ AF để kiểm soát tốc độ thông khí. AF, AFl và PSVT Huyết áp, ho, dị cảm Rung nhĩ — Truyền tĩnh mạch để chuyển về nhịp xoang 54 Phân loại thuốc trong dược lý học"
+            "text": "Trong chế độ AF để kiểm soát tốc độ thông khí. AF, AFl và PSVT Huyết áp, ho, dị cảm Rung nhĩ — Truyền tĩnh mạch để chuyển về nhịp xoang"
           }
         ]
       },
@@ -2126,8 +3186,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_059.jpg",
             "width": 799,
             "height": 311,
-            "figureCode": "Hình tr.65",
-            "caption": "Hình minh họa trang 65 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 4.9",
+            "caption": "Bảng 4.9: Đặc điểm nổi bật của các loại thuốc dùng trong điều trị đau thắt ngực Thuốc và tác dụng chính Nitrat Thuốc giãn tĩnh mạch và động mạch - làm giảm tiền tải, hậu tải và gánh nặng cho động mạch vành",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -2137,11 +3197,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nitrat hữu cơ bị khử nitrat thành KHÔNG cGMP ↑ cGMP thư giãn cơ trơn Giãn mạch Liên kết với kênh canxi loại L thuốc chẹn kênh canxi Các chất làm giãn động mạch nhỏ Làm giãn các tiểu động mạch hậu tải và PVR thuốc chẹn beta Chặn thụ thể b1 tim Beta-blockers Block cardiac b1 receptors Nhịp tim chậm Nhu cầu oxy cơ tim Kênh kali người mở đầu Thuốc giãn động mạch và tĩnh mạch Mở các kênh K+ nhạy cảm với ATP sự thoát K+ Siêu phân cực Giãn cơ trơn mạch máu Người khác Dipyridamole Thuốc giãn mạch vành, sự kết tập tiểu cầu Aspirin chất ức chế COX Tổng hợp PG Kết tập tiểu cầu Trimetazidine Chất ức chế pFOX z Ức chế độc tính gây ra bởi superoxide đối với tế bào cơ tim Ranolazine Ức chế dòng natri muộn (iNa) trong cơ tim. in the myocardium Tạo điều kiện cho sự xâm nhập của Ca++ Nhu cầu oxy cơ tim 55 Hệ tim mạch Cơ chế tác dụng ADR Tình trạng hiện tại của bệnh đau thắt ngực Đau đầu, đỏ mặt, đổ mồ hôi, tim đập nhanh, yếu mệt, hạ huyết áp tư thế và phát ban."
+            "text": "Nitrat hữu cơ bị khử nitrat thành KHÔNG cGMP ↑ cGMP thư giãn cơ trơn Giãn mạch Liên kết với kênh canxi loại L thuốc chẹn kênh canxi Các chất làm giãn động mạch nhỏ Làm giãn các tiểu động mạch hậu tải và PVR thuốc chẹn beta Chặn thụ thể b1 tim Beta-blockers Block cardiac b1 receptors Nhịp tim chậm Nhu cầu oxy cơ tim Kênh kali người mở đầu Thuốc giãn động mạch và tĩnh mạch Mở các kênh K+ nhạy cảm với ATP sự thoát K+ Siêu phân cực Giãn cơ trơn mạch máu Người khác Dipyridamole Thuốc giãn mạch vành, sự kết tập tiểu cầu Aspirin chất ức chế COX Tổng hợp PG Kết tập tiểu cầu Trimetazidine Chất ức chế pFOX"
+          },
+          {
+            "type": "bullet",
+            "text": "Ức chế độc tính gây ra bởi superoxide đối với tế bào cơ tim Ranolazine Ức chế dòng natri muộn (iNa) trong cơ tim. in the myocardium Tạo điều kiện cho sự xâm nhập của Ca++ Nhu cầu oxy cơ tim 55 Hệ tim mạch Cơ chế tác dụng ADR Tình trạng hiện tại của bệnh đau thắt ngực Đau đầu, đỏ mặt, đổ mồ hôi, tim đập nhanh, yếu mệt, hạ huyết áp tư thế và phát ban."
           },
           {
             "type": "paragraph",
-            "text": "Khả năng dung nạp thuốc phát triển khi sử dụng lâu dài. Nitroglycerin ngậm dưới lưỡi Giảm đau trong cơn đau thắt ngực do gắng sức cấp tính và đau thắt ngực do co thắt mạch máu. z Phòng ngừa cấp tính ISMN—để phòng ngừa Nhịp tim chậm, đỏ mặt, đau đầu, chóng mặt, tim đập nhanh. Phòng ngừa đau thắt ngực khi gắng sức Được ưu tiên sử dụng hơn nitrat trong điều trị đau thắt ngực do co thắt mạch."
+            "text": "Khả năng dung nạp thuốc phát triển khi sử dụng lâu dài. Nitroglycerin ngậm dưới lưỡi Giảm đau trong cơn đau thắt ngực do gắng sức cấp tính và đau thắt ngực do co thắt mạch máu."
+          },
+          {
+            "type": "bullet",
+            "text": "Phòng ngừa cấp tính ISMN—để phòng ngừa Nhịp tim chậm, đỏ mặt, đau đầu, chóng mặt, tim đập nhanh. Phòng ngừa đau thắt ngực khi gắng sức Được ưu tiên sử dụng hơn nitrat trong điều trị đau thắt ngực do co thắt mạch."
           },
           {
             "type": "paragraph",
@@ -2165,7 +3233,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chảy máu, buồn nôn, khó chịu vùng thượng vị, nôn mửa, viêm loét dạ dày Ngăn ngừa nhồi máu cơ tim - bằng tác dụng chống kết tập tiểu cầu Thỉnh thoảng bị kích ứng dạ dày, mệt mỏi và chuột rút cơ bắp. Thuốc bổ sung có tác dụng bảo vệ tim mạch Yếu cơ, hạ huyết áp tư thế, chóng mặt, đau đầu, táo bón, khoảng QT kéo dài Thuốc bổ sung như bảo vệ tim mạch pFOX – oxidase axit béo một phần; FOC – lực co cơ; HR – nhịp tim; BP – huyết áp; PVR – sức cản mạch ngoại biên 56 Phân loại thuốc trong dược lý học Điều trị ngộ độc xyanua Cyanide nhanh chóng liên kết với cytochrome oxidase và các enzyme quan trọng khác, dẫn đến ức chế hô hấp tế bào và ngăn chặn việc sử dụng oxy. Cần điều trị ngay lập tức. Nitrit chuyển hóa hemoglobin thành methemoglobin, chất này có ái lực cao với xyanua. Natri thiosunfat phản ứng với cyanmethaemoglobin tạo thành thiocyanat, chất này được bài tiết qua thận. Amylnitrit—Hít phải"
+            "text": "Chảy máu, buồn nôn, khó chịu vùng thượng vị, nôn mửa, viêm loét dạ dày Ngăn ngừa nhồi máu cơ tim - bằng tác dụng chống kết tập tiểu cầu Thỉnh thoảng bị kích ứng dạ dày, mệt mỏi và chuột rút cơ bắp. Thuốc bổ sung có tác dụng bảo vệ tim mạch Yếu cơ, hạ huyết áp tư thế, chóng mặt, đau đầu, táo bón, khoảng QT kéo dài Thuốc bổ sung như bảo vệ tim mạch pFOX – oxidase axit béo một phần; FOC – lực co cơ; HR – nhịp tim; BP – huyết áp; PVR – sức cản mạch ngoại biên Điều trị ngộ độc xyanua Cyanide nhanh chóng liên kết với cytochrome oxidase và các enzyme quan trọng khác, dẫn đến ức chế hô hấp tế bào và ngăn chặn việc sử dụng oxy. Cần điều trị ngay lập tức. Nitrit chuyển hóa hemoglobin thành methemoglobin, chất này có ái lực cao với xyanua. Natri thiosunfat phản ứng với cyanmethaemoglobin tạo thành thiocyanat, chất này được bài tiết qua thận. Amylnitrit—Hít phải"
           },
           {
             "type": "image",
@@ -2173,7 +3241,7 @@ window.BOOK_CHAPTERS = [
             "width": 307,
             "height": 308,
             "figureCode": "Hình tr.67",
-            "caption": "Hình minh họa trang 67 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Tim mạch: Thuốc Được Sử Dụng Trong Điều Trị Bệnh Tim Thiếu Máu Cục Bộ (tr. 67)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -2215,7 +3283,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ho khan kéo dài, hạ huyết áp, tăng kali máu, rối loạn vị giác, phù mạch thần kinh Bắt đầu điều trị trong vòng 24 giờ giúp ngăn ngừa tái cấu trúc tâm thất và làm chậm quá trình tiến triển của suy tim. 58 Phân loại thuốc trong dược lý học Thuốc ức chế ACE Thuốc ức chế men chuyển angiotensin (ACEI) là loại thuốc được ưu tiên sử dụng trong điều trị đái tháo đường kèm tăng huyết áp. Chúng giúp trì hoãn sự khởi phát của bệnh thận do đái tháo đường."
+            "text": "Ho khan kéo dài, hạ huyết áp, tăng kali máu, rối loạn vị giác, phù mạch thần kinh Bắt đầu điều trị trong vòng 24 giờ giúp ngăn ngừa tái cấu trúc tâm thất và làm chậm quá trình tiến triển của suy tim. Thuốc ức chế ACE Thuốc ức chế men chuyển angiotensin (ACEI) là loại thuốc được ưu tiên sử dụng trong điều trị đái tháo đường kèm tăng huyết áp. Chúng giúp trì hoãn sự khởi phát của bệnh thận do đái tháo đường."
           },
           {
             "type": "paragraph",
@@ -2254,7 +3322,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s5",
         "code": "4.5",
-        "title": "Thuốc Hệ Tim mạch — Mục 5",
+        "title": "Diltiazem và verapamil là những thuốc chẹn kênh canxi (CCB) thường",
         "blocks": [
           {
             "type": "paragraph",
@@ -2374,7 +3442,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Thuốc Hệ Thần kinh Trung ương",
+        "title": "Chất Dẫn Truyền Thần Kinh Trung Ương",
         "blocks": [
           {
             "type": "paragraph",
@@ -2386,7 +3454,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 441,
             "figureCode": "Hình tr.71",
-            "caption": "Hình minh họa trang 71 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Chất Dẫn Truyền Thần Kinh Trung Ương (tr. 71)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -2459,10 +3527,6 @@ window.BOOK_CHAPTERS = [
             "text": "5-HT1A, 2A, 3, 4 H1-4 NK1,2, 3 K"
           },
           {
-            "type": "paragraph",
-            "text": "Chuyển hóa 5-Hydroxytryptamine Histamine Tachykinin Peptide opioid CB1 GABAA GABAB Glycine Endocannabinoids 62 Phân loại thuốc trong dược lý học"
-          },
-          {
             "type": "subheading",
             "text": "GÂY MÊ TOÀN THÂN"
           },
@@ -2499,8 +3563,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_064.jpg",
             "width": 769,
             "height": 316,
-            "figureCode": "Hình tr.73",
-            "caption": "Hình minh họa trang 73 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 5.2",
+            "caption": "Bảng 5.2: Các đặc điểm nổi bật của thuốc gây mê dạng hít Thuận lợi Nhược điểm 1. Khả Các thuốc gây mê hữu cơ khác năng giảm đau kém 2",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -2518,7 +3582,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Desflurane Ưu điểm của isoflurane z Quá trình khởi phát và phục hồi rất nhanh chóng và trơn tru Vị cay nồng có thể gây ho, viêm thanh quản- co giật Độ bay hơi thấp — cần thiết bị hóa hơi chuyên dụng. z Kích thích giao cảm thoáng qua Sevoflurane Ưu điểm của isoflurane z Khởi động và phục hồi nhanh chóng, suôn sẻ Thuốc giãn phế quản tốt Không ổn định về mặt hóa học chất chuyển hóa giải phóng ion florua trong gan Gây độc cho thận 63 Hệ thần kinh trung ương Thuốc gây mê thế hệ mới Xenon Xenon là một khí trơ quý hiếm với các đặc tính rất gần với thuốc gây mê lý tưởng. Nó là một chất khí không màu, không mùi."
+            "text": "Desflurane Ưu điểm của isoflurane:"
+          },
+          {
+            "type": "bullet",
+            "text": "Quá trình khởi phát và phục hồi rất nhanh chóng và trơn tru Vị cay nồng có thể gây ho, viêm thanh quảnco giật Độ bay hơi thấp — cần thiết bị hóa hơi chuyên dụng."
+          },
+          {
+            "type": "bullet",
+            "text": "Kích thích giao cảm thoáng qua Sevoflurane Ưu điểm của isoflurane"
+          },
+          {
+            "type": "bullet",
+            "text": "Khởi động và phục hồi nhanh chóng, suôn sẻ Thuốc giãn phế quản tốt Không ổn định về mặt hóa học chất chuyển hóa giải phóng ion florua trong gan Gây độc cho thận 63 Hệ thần kinh trung ương Thuốc gây mê thế hệ mới Xenon Xenon là một khí trơ quý hiếm với các đặc tính rất gần với thuốc gây mê lý tưởng. Nó là một chất khí không màu, không mùi."
           },
           {
             "type": "paragraph",
@@ -2554,15 +3630,67 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 5.3: Các đặc điểm nổi bật của thuốc gây mê đường tĩnh mạch Thuốc Đặc điểm nổi bật Công dụng Thiopental z Tác dụng nhanh Đối với quá trình cảm ứng Sử dụng trong pháp y - thuốc gây nói thật Propofol Khởi phát và phục hồi nhanh chóng z CV và suy hô hấp z CV and respiratory depression z Đau tại vị trí tiêm z CV và suy hô hấp z CV and respiratory depression Etomidate Khởi phát và phục hồi nhanh chóng Giảm suy tim mạch và suy hô hấp."
+            "text": "Bảng 5.3: Các đặc điểm nổi bật của thuốc gây mê đường tĩnh mạch Thuốc Đặc điểm nổi bật Công dụng Thiopental"
+          },
+          {
+            "type": "bullet",
+            "text": "Tác dụng nhanh Đối với quá trình cảm ứng Sử dụng trong pháp y - thuốc gây nói thật Propofol Khởi phát và phục hồi nhanh chóng"
+          },
+          {
+            "type": "bullet",
+            "text": "CV và suy hô hấp"
+          },
+          {
+            "type": "bullet",
+            "text": "CV and respiratory depression"
+          },
+          {
+            "type": "bullet",
+            "text": "Đau tại vị trí tiêm"
+          },
+          {
+            "type": "bullet",
+            "text": "CV và suy hô hấp"
+          },
+          {
+            "type": "bullet",
+            "text": "CV and respiratory depression Etomidate Khởi phát và phục hồi nhanh chóng Giảm suy tim mạch và suy hô hấp."
+          },
+          {
+            "type": "bullet",
+            "text": "Các cử động không tự chủ trong quá trình gây mê Ức chế quá trình tổng hợp steroid ở tuyến thượng thận."
+          },
+          {
+            "type": "bullet",
+            "text": "Đau tại vị trí tiêm Ketamine"
+          },
+          {
+            "type": "bullet",
+            "text": "Khởi phát chậm"
+          },
+          {
+            "type": "bullet",
+            "text": "Giảm đau và gây mất trí nhớ tốt Không có suy hô hấp, không có hạ huyết áp."
+          },
+          {
+            "type": "bullet",
+            "text": "BP ảo giác và cử động không tự chủ trong quá trình hồi phục Midazolam"
+          },
+          {
+            "type": "bullet",
+            "text": "Khởi phát và phục hồi chậm Giảm suy tim mạch và suy hô hấp."
           },
           {
             "type": "paragraph",
-            "text": "z Các cử động không tự chủ trong quá trình gây mê Ức chế quá trình tổng hợp steroid ở tuyến thượng thận. z Đau tại vị trí tiêm Ketamine z Khởi phát chậm z Giảm đau và gây mất trí nhớ tốt Không có suy hô hấp, không có hạ huyết áp. z BP ảo giác và cử động không tự chủ trong quá trình hồi phục Midazolam z Khởi phát và phục hồi chậm Giảm suy tim mạch và suy hô hấp."
+            "text": "Fentanyl + Droperidol: Tác dụng chậm và hồi phục chậm."
           },
           {
-            "type": "paragraph",
-            "text": "Fentanyl + Droperidol: Tác dụng chậm và hồi phục chậm. z Giảm đau sâu Midazolam + fentanyl z Gây mê an thần có kiểm soát kèm giảm đau. Bệnh nhân đáp ứng các chỉ dẫn nhưng vẫn còn buồn ngủ. *CV = Tim mạch Thuốc tiền gây mê (PAM) Điều bất lợi Hiện tại, xenon không thể được sản xuất mà chỉ có thể được chiết xuất từ không khí. Điều này khiến nó rất đắt tiền và hầu hết bệnh nhân không đủ khả năng chi trả. Nếu vấn đề này được giải quyết, xenon có thể đứng đầu danh sách các chất dẫn điện tiên tiến. Thủ tục ngắn gọn, Phẫu thuật \"trong ngày\" Đặc biệt hữu ích trong việc gây mê ở những bệnh nhân có dự trữ tim mạch thấp."
+            "type": "bullet",
+            "text": "Giảm đau sâu Midazolam + fentanyl"
+          },
+          {
+            "type": "bullet",
+            "text": "Gây mê an thần có kiểm soát kèm giảm đau. Bệnh nhân đáp ứng các chỉ dẫn nhưng vẫn còn buồn ngủ. *CV = Tim mạch Thuốc tiền gây mê (PAM) Điều bất lợi Hiện tại, xenon không thể được sản xuất mà chỉ có thể được chiết xuất từ không khí. Điều này khiến nó rất đắt tiền và hầu hết bệnh nhân không đủ khả năng chi trả. Nếu vấn đề này được giải quyết, xenon có thể đứng đầu danh sách các chất dẫn điện tiên tiến. Thủ tục ngắn gọn, Phẫu thuật \"trong ngày\" Đặc biệt hữu ích trong việc gây mê ở những bệnh nhân có dự trữ tim mạch thấp."
           },
           {
             "type": "paragraph",
@@ -2582,7 +3710,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc kháng cholinergic – Giảm tiết dịch – Tác dụng kéo dài hơn – Ngăn ngừa nhịp tim chậm do kích thích thần kinh phế vị – – Thuốc chống tiết nước bọt tốt hơn Ngăn ngừa co thắt thanh quản do tiết dịch quá mức – Ít có khả năng gây nhịp tim nhanh – Ít gây buồn ngủ hơn so với scopolamine 64 Phân loại thuốc trong dược lý học 4. Để giảm độ axit dạ dày: Sử dụng các thuốc ức chế bơm proton (PPI) như pantoprazole hoặc thuốc chẹn H2 như ranitidine. 5. Thúc đẩy quá trình làm rỗng dạ dày: Thuốc tăng cường nhu động ruột."
+            "text": "Thuốc kháng cholinergic – Giảm tiết dịch – Tác dụng kéo dài hơn – Ngăn ngừa nhịp tim chậm do kích thích thần kinh phế vị – – Thuốc chống tiết nước bọt tốt hơn Ngăn ngừa co thắt thanh quản do tiết dịch quá mức – Ít có khả năng gây nhịp tim nhanh – Ít gây buồn ngủ hơn so với scopolamine 4. Để giảm độ axit dạ dày: Sử dụng các thuốc ức chế bơm proton (PPI) như pantoprazole hoặc thuốc chẹn H2 như ranitidine. 5. Thúc đẩy quá trình làm rỗng dạ dày: Thuốc tăng cường nhu động ruột."
           },
           {
             "type": "paragraph",
@@ -2621,7 +3749,7 @@ window.BOOK_CHAPTERS = [
             "width": 380,
             "height": 346,
             "figureCode": "Hình tr.75",
-            "caption": "Hình minh họa trang 75 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Thần kinh Trung ương: Thuốc Gây Tê Tại Chỗ (tr. 75)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -2631,7 +3759,7 @@ window.BOOK_CHAPTERS = [
             "width": 490,
             "height": 296,
             "figureCode": "Hình tr.75",
-            "caption": "Hình minh họa trang 75 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Thần kinh Trung ương: Thuốc Gây Tê Tại Chỗ (tr. 75)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -2655,7 +3783,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "So sánh và đối chiếu Lidocaine và Cocaine Đặc trưng Cocaine Lidocaine Nguồn Tổng hợp Thành phần tự nhiên: Erythroxylum coca Amit Este Hoá học Sản xuất Không Cảm giác hưng phấn Khả năng lạm dụng Bị lạm dụng từ nhiều thế kỷ trước Tác động của CV Không có co bóp tim huyết áp Loạn nhịp tim, co mạch tăng huyết áp Gây tê bề mặt Đúng Có (nhưng không được sử dụng) Sử dụng IV Tiêm tĩnh mạch Chất độc nguyên sinh chất — không thể tiêm tĩnh mạch. 66 Phân loại thuốc trong dược lý học Hỗn hợp eutectic Lidocaine và các thuốc gây tê tại chỗ khác không gây tê vùng da lành."
+            "text": "So sánh và đối chiếu Lidocaine và Cocaine Đặc trưng Cocaine Lidocaine Nguồn Tổng hợp Thành phần tự nhiên: Erythroxylum coca Amit Este Hoá học Sản xuất Không Cảm giác hưng phấn Khả năng lạm dụng Bị lạm dụng từ nhiều thế kỷ trước Tác động của CV Không có co bóp tim huyết áp Loạn nhịp tim, co mạch tăng huyết áp Gây tê bề mặt Đúng Có (nhưng không được sử dụng) Sử dụng IV Tiêm tĩnh mạch Chất độc nguyên sinh chất — không thể tiêm tĩnh mạch. Hỗn hợp eutectic Lidocaine và các thuốc gây tê tại chỗ khác không gây tê vùng da lành."
           },
           {
             "type": "paragraph",
@@ -2663,7 +3791,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chỉ định ADR Các tính năng khác Thuốc Lidocaine Tất cả các loại gây tê vùng — gây tê tại chỗ, gây tê tủy sống, gây tê ngoài màng cứng, gây tê vùng tĩnh mạch và gây tê tại chỗ rối loạn nhịp tim z Arrhythmias Bupivacaine Tiêm thấm, phong bế thần kinh, tủy sống, ngoài màng cứng Ropivacaine Tiêm thấm, phong bế thần kinh, tủy sống, ngoài màng cứng Mepivacaine Phong bế thần kinh, gây tê ngoài màng cứng Tương tự như lignocaine nhưng ít gây buồn ngủ hơn. Prilocaine Gây tê thần kinh, tiêm thấm."
+            "text": "Chỉ định ADR Các tính năng khác Thuốc Lidocaine Tất cả các loại gây tê vùng — gây tê tại chỗ, gây tê tủy sống, gây tê ngoài màng cứng, gây tê vùng tĩnh mạch và gây tê tại chỗ rối loạn nhịp tim"
+          },
+          {
+            "type": "bullet",
+            "text": "Arrhythmias Bupivacaine Tiêm thấm, phong bế thần kinh, tủy sống, ngoài màng cứng Ropivacaine Tiêm thấm, phong bế thần kinh, tủy sống, ngoài màng cứng Mepivacaine Phong bế thần kinh, gây tê ngoài màng cứng Tương tự như lignocaine nhưng ít gây buồn ngủ hơn. Prilocaine Gây tê thần kinh, tiêm thấm."
           },
           {
             "type": "paragraph",
@@ -2730,7 +3862,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "68 Phân loại thuốc trong dược lý học Các loại thuốc được sử dụng trong điều trị nghiện rượu Các loại thuốc được thử nghiệm trong điều trị nghiện rượu mãn tính: 1. Disulfiram làm cho việc uống rượu trở thành một trải nghiệm khó chịu - người bệnh sẽ bỏ rượu."
+            "text": "Các loại thuốc được sử dụng trong điều trị nghiện rượu Các loại thuốc được thử nghiệm trong điều trị nghiện rượu mãn tính: 1. Disulfiram làm cho việc uống rượu trở thành một trải nghiệm khó chịu - người bệnh sẽ bỏ rượu."
           },
           {
             "type": "paragraph",
@@ -2818,7 +3950,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Disulfiram và naltrexone có thể giúp khắc phục chứng nghiện rượu mãn tính; metronidazole, sulfonylureas, griseofulvin, một số cephalosporin, phenylbutazone và nitrofurantoin cũng có tác dụng tương tự như disulfiram. 70 Phân loại thuốc trong dược lý học"
+            "text": "Disulfiram và naltrexone có thể giúp khắc phục chứng nghiện rượu mãn tính; metronidazole, sulfonylureas, griseofulvin, một số cephalosporin, phenylbutazone và nitrofurantoin cũng có tác dụng tương tự như disulfiram."
           }
         ]
       },
@@ -2849,7 +3981,7 @@ window.BOOK_CHAPTERS = [
             "width": 803,
             "height": 324,
             "figureCode": "Hình tr.81",
-            "caption": "Hình minh họa trang 81 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Thần kinh Trung ương: Tổng Quan (tr. 81)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -2871,11 +4003,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Suy hô hấp nghiêm trọng, lạm dụng thuốc Không có thuốc giải độc Do đó, nó không được sử dụng như một chất gây ngủ. Phương pháp tự nhiên chữa mất ngủ Giúp cai thuốc an thần ở người già phụ thuộc. Thời gian tác dụng: 4–6 giờ Để khắc phục tình trạng lệch múi Mệt mỏi giờ và trong các trường hợp rối loạn nhịp sinh học khác. z Đã thử phương pháp làm chậm quá trình lão hóa Không làm thay đổi cấu trúc giấc ngủ, không gây mất ngủ tái phát. Chóng mặt, mệt mỏi, tăng nồng độ prolactin, Mất ngủ Mất ngủ mãn tính giảm sự tỉnh táo và khả năng phối hợp."
+            "text": "Suy hô hấp nghiêm trọng, lạm dụng thuốc Không có thuốc giải độc Do đó, nó không được sử dụng như một chất gây ngủ. Phương pháp tự nhiên chữa mất ngủ Giúp cai thuốc an thần ở người già phụ thuộc. Thời gian tác dụng: 4–6 giờ Để khắc phục tình trạng lệch múi Mệt mỏi giờ và trong các trường hợp rối loạn nhịp sinh học khác."
+          },
+          {
+            "type": "bullet",
+            "text": "Đã thử phương pháp làm chậm quá trình lão hóa Không làm thay đổi cấu trúc giấc ngủ, không gây mất ngủ tái phát. Chóng mặt, mệt mỏi, tăng nồng độ prolactin, Mất ngủ Mất ngủ mãn tính giảm sự tỉnh táo và khả năng phối hợp."
           },
           {
             "type": "paragraph",
-            "text": "Orexin là các neuropeptide giúp tỉnh táo. Các chất đối kháng Orexin thúc đẩy giấc ngủ 72 Phân loại thuốc trong dược lý học Bảng 5.6: Liều dùng của một số thuốc an thần thường dùng Thôi miên Liều gây ngủ (mg) Tác dụng kéo dài (24–48 giờ) 5–10 Diazepam 10–20 Chlordiazepoxide 5–10 Nitrazepam 0,25–0,5 Alprazolam Tác dụng ngắn (6–18 giờ) Triazolam 0,125–0,25 Midazolam 7,5–10 1–2 Lorazepam 10–20 Temazepam Các đại lý mới hơn 5–10 Zolpidem Zaleplon 5–20 7,5–10 Zopiclone Melatonin 2–10 Ramelteon 4–16 So sánh và đối chiếu Benzodiazepine và Barbiturat Đặc trưng Benzodiazepine Barbiturat Phenobarbitone Ví dụ Diazepam, ibuprofen Cơ chế hoạt động Gắn kết với thụ thể GABAA và làm tăng tần suất mở kênh Cl– Gắn kết với thụ thể GABAA, làm tăng thời gian mở kênh Cl– Ngủ Rất giống với giấc ngủ tự nhiên Chu kỳ giấc ngủ REM và NREM bị thay đổi REM hồi phục Nhẹ Có ý nghĩa Nhẹ Nôn nao Có ý nghĩa Đúng Tăng cảm giác đau KHÔNG Nhẹ Sâu Suy hô hấp Flumazenil Thuốc giải độc KHÔNG Biên độ an toàn Cao Thấp Sự thư giãn cơ xương Thuốc giãn cơ tốt Chỉ ở liều cao hơn Không chống chỉ định Chống chỉ định Trong bệnh rối loạn chuyển hóa porphyrin Cảm ứng enzyme vi thể Không do đó không có tương tác thuốc Tương tác thuốc sâu sắc tương tác thuốc Hệ thần kinh trung ương 73 thuốc chống động kinh"
+            "text": "Orexin là các neuropeptide giúp tỉnh táo. Các chất đối kháng Orexin thúc đẩy giấc ngủ Bảng 5.6: Liều dùng của một số thuốc an thần thường dùng Thôi miên Liều gây ngủ (mg) Tác dụng kéo dài (24–48 giờ) 5–10 Diazepam 10–20 Chlordiazepoxide 5–10 Nitrazepam 0,25–0,5 Alprazolam Tác dụng ngắn (6–18 giờ) Triazolam 0,125–0,25 Midazolam 7,5–10 1–2 Lorazepam 10–20 Temazepam Các đại lý mới hơn 5–10 Zolpidem Zaleplon 5–20 7,5–10 Zopiclone Melatonin 2–10 Ramelteon 4–16 So sánh và đối chiếu Benzodiazepine và Barbiturat Đặc trưng Benzodiazepine Barbiturat Phenobarbitone Ví dụ Diazepam, ibuprofen Cơ chế hoạt động Gắn kết với thụ thể GABAA và làm tăng tần suất mở kênh Cl– Gắn kết với thụ thể GABAA, làm tăng thời gian mở kênh Cl– Ngủ Rất giống với giấc ngủ tự nhiên Chu kỳ giấc ngủ REM và NREM bị thay đổi REM hồi phục Nhẹ Có ý nghĩa Nhẹ Nôn nao Có ý nghĩa Đúng Tăng cảm giác đau KHÔNG Nhẹ Sâu Suy hô hấp Flumazenil Thuốc giải độc KHÔNG Biên độ an toàn Cao Thấp Sự thư giãn cơ xương Thuốc giãn cơ tốt Chỉ ở liều cao hơn Không chống chỉ định Chống chỉ định Trong bệnh rối loạn chuyển hóa porphyrin Cảm ứng enzyme vi thể Không do đó không có tương tác thuốc Tương tác thuốc sâu sắc tương tác thuốc Hệ thần kinh trung ương 73 thuốc chống động kinh"
           },
           {
             "type": "subheading",
@@ -2895,7 +4031,7 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 309,
             "figureCode": "Hình tr.84",
-            "caption": "Hình minh họa trang 84 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Thần kinh Trung ương: Tổng Quan (tr. 84)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -2945,7 +4081,7 @@ window.BOOK_CHAPTERS = [
             "width": 407,
             "height": 403,
             "figureCode": "Hình tr.84",
-            "caption": "Hình minh họa trang 84 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Thần kinh Trung ương: Tổng Quan (tr. 84)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -2965,7 +4101,7 @@ window.BOOK_CHAPTERS = [
             "width": 621,
             "height": 419,
             "figureCode": "Hình tr.85",
-            "caption": "Hình minh họa trang 85 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình 5.4: Cơ chế tác dụng của thuốc chống động kinh: (i) Bằng cách phong tỏa kênh Na+ , (ii) bằng cách phong tỏa T–Ca++ (tiếp theo) (tr. 85)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -2991,11 +4127,31 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Liên kết với protein để điều chỉnh sự giải phóng glutamate và GABA Các loại thuốc mới hơn Levetiracetam Lamotrigine Thuốc chống động kinh phổ rộng, kéo dài thời gian bất hoạt của Các kênh Na+, giải phóng các axit amin kích thích, như glutamate Gabapentin và pregabalin Các chất tương tự GABA tăng cường giải phóng GABA Topiramate z Chặn các kênh Na+ z Tăng cường hoạt động của thụ thể GABAA z ngăn chặn thụ thể AMPA z Blocks AMPA receptors Zonisamide z Ức chế canxi loại T dòng điện currents z Chặn các kênh Na+ GTCS – Cơn động kinh toàn thân co cứng, lan tỏa."
+            "text": "Liên kết với protein để điều chỉnh sự giải phóng glutamate và GABA Các loại thuốc mới hơn Levetiracetam Lamotrigine Thuốc chống động kinh phổ rộng, kéo dài thời gian bất hoạt của Các kênh Na+, giải phóng các axit amin kích thích, như glutamate Gabapentin và pregabalin Các chất tương tự GABA tăng cường giải phóng GABA Topiramate"
+          },
+          {
+            "type": "bullet",
+            "text": "Chặn các kênh Na+"
+          },
+          {
+            "type": "bullet",
+            "text": "Tăng cường hoạt động của thụ thể GABAA z ngăn chặn thụ thể AMPA"
+          },
+          {
+            "type": "bullet",
+            "text": "Blocks AMPA receptors Zonisamide"
+          },
+          {
+            "type": "bullet",
+            "text": "Ức chế canxi loại T dòng điện currents"
+          },
+          {
+            "type": "bullet",
+            "text": "Chặn các kênh Na+ GTCS – Cơn động kinh toàn thân co cứng, lan tỏa."
           },
           {
             "type": "paragraph",
-            "text": "Hệ thần kinh trung ương 75 Bảng 5.7: Các đặc điểm nổi bật của các thuốc chống động kinh thường dùng Mất điều hòa vận động, tăng sản lợi, nhìn đôi, rậm lông. bệnh thần kinh, bệnh lý thần kinh nguyên bào khổng lồ Cơn động kinh toàn thân và cơn động kinh cục bộ Fosphenytoin—trạng thái động kinh Mất điều hòa vận động, nhìn đôi, chóng mặt, buồn ngủ, tác dụng chống lợi tiểu Cơn động kinh toàn thân và cơn động kinh cục bộ Buồn ngủ, mất điều hòa vận động, rung giật nhãn cầu, thiếu máu hồng cầu khổng lồ, nhuyễn xương Cơn động kinh toàn thân và khởi phát khu trú co giật Viêm dạ dày, buồn ngủ, chóng mặt, đau đầu cơn động kinh vắng ý thức Viêm dạ dày, nhiễm độc gan, an thần, rụng tóc Cơn động kinh cục bộ, cơn động kinh toàn thân, cơn động kinh vắng ý thức toàn thân Gây mê Động kinh vắng ý thức, chung. co giật rung giật cơ, co giật ở trẻ sơ sinh (Clonazepam) Buồn ngủ, chóng mặt, yếu sức, mất thăng bằng Khởi phát khu trú, co giật toàn thân và giật cơ. cơn động kinh Song thị, buồn ngủ, mất thăng bằng, chóng mặt Cơn động kinh toàn thân (GTCS), cơn động kinh cục bộ và cơn động kinh vắng ý thức Buồn ngủ, chóng mặt, mất điều hòa vận động, co giật toàn thân, động kinh cục bộ Buồn ngủ, lú lẫn, dị cảm, sỏi thận Cơn động kinh toàn thân (GTCS), động kinh cục bộ, động kinh vắng ý thức, chứng đau nửa đầu Buồn ngủ, lú lẫn, suy giảm nhận thức Cơn động kinh toàn thân (GTCS), cơn động kinh cục bộ và giật cơ 76 Phân loại thuốc trong dược lý học Bảng 5.8: Lựa chọn thuốc chống co giật Các loại cơn động kinh Thuốc ưu tiên Thuốc thay thế 1."
+            "text": "Hệ thần kinh trung ương 75 Bảng 5.7: Các đặc điểm nổi bật của các thuốc chống động kinh thường dùng Mất điều hòa vận động, tăng sản lợi, nhìn đôi, rậm lông. bệnh thần kinh, bệnh lý thần kinh nguyên bào khổng lồ Cơn động kinh toàn thân và cơn động kinh cục bộ Fosphenytoin—trạng thái động kinh Mất điều hòa vận động, nhìn đôi, chóng mặt, buồn ngủ, tác dụng chống lợi tiểu Cơn động kinh toàn thân và cơn động kinh cục bộ Buồn ngủ, mất điều hòa vận động, rung giật nhãn cầu, thiếu máu hồng cầu khổng lồ, nhuyễn xương Cơn động kinh toàn thân và khởi phát khu trú co giật Viêm dạ dày, buồn ngủ, chóng mặt, đau đầu cơn động kinh vắng ý thức Viêm dạ dày, nhiễm độc gan, an thần, rụng tóc Cơn động kinh cục bộ, cơn động kinh toàn thân, cơn động kinh vắng ý thức toàn thân Gây mê Động kinh vắng ý thức, chung. co giật rung giật cơ, co giật ở trẻ sơ sinh (Clonazepam) Buồn ngủ, chóng mặt, yếu sức, mất thăng bằng Khởi phát khu trú, co giật toàn thân và giật cơ. cơn động kinh Song thị, buồn ngủ, mất thăng bằng, chóng mặt Cơn động kinh toàn thân (GTCS), cơn động kinh cục bộ và cơn động kinh vắng ý thức Buồn ngủ, chóng mặt, mất điều hòa vận động, co giật toàn thân, động kinh cục bộ Buồn ngủ, lú lẫn, dị cảm, sỏi thận Cơn động kinh toàn thân (GTCS), động kinh cục bộ, động kinh vắng ý thức, chứng đau nửa đầu Buồn ngủ, lú lẫn, suy giảm nhận thức Cơn động kinh toàn thân (GTCS), cơn động kinh cục bộ và giật cơ Bảng 5.8: Lựa chọn thuốc chống co giật Các loại cơn động kinh Thuốc ưu tiên Thuốc thay thế 1."
           },
           {
             "type": "paragraph",
@@ -3038,7 +4194,7 @@ window.BOOK_CHAPTERS = [
             "width": 893,
             "height": 350,
             "figureCode": "Hình tr.87",
-            "caption": "Hình minh họa trang 87 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Thần kinh Trung ương: Thuốc Được Sử Dụng Trong Điều Trị Bệnh Parkinson (tr. 87)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3056,7 +4212,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bắt đầu điều trị (thuốc điều trị đầu tay) Điều trị hiện tượng “bật- tắt” Các loại thuốc mới hơn như ropinirole và pramipexole là thuốc chọn lọc D2 và D3. chất chủ vận Trường hợp nhẹ — bắt đầu điều trị: Dùng kết hợp với levodopa Selegiline có thể làm chậm quá trình tiến triển của bệnh. bệnh Parkinson Thuốc bổ sung trong điều trị bệnh Parkinson Kéo dài thời gian tác dụng của levodopa, đáp ứng mượt mà hơn với thời gian \"bật-tắt\" ngắn hơn. Dùng kèm với levodopa Phản ứng khởi phát sớm Bệnh Parkinson do thuốc gây ra, Dùng kèm với levodopa Khắc phục tình trạng hoạt động quá mức của hệ cholinergic 78 Phân loại thuốc trong dược lý học"
+            "text": "Bắt đầu điều trị (thuốc điều trị đầu tay) Điều trị hiện tượng “bậttắt” Các loại thuốc mới hơn như ropinirole và pramipexole là thuốc chọn lọc D2 và D3. chất chủ vận Trường hợp nhẹ — bắt đầu điều trị: Dùng kết hợp với levodopa Selegiline có thể làm chậm quá trình tiến triển của bệnh. bệnh Parkinson Thuốc bổ sung trong điều trị bệnh Parkinson Kéo dài thời gian tác dụng của levodopa, đáp ứng mượt mà hơn với thời gian \"bật-tắt\" ngắn hơn. Dùng kèm với levodopa Phản ứng khởi phát sớm Bệnh Parkinson do thuốc gây ra, Dùng kèm với levodopa Khắc phục tình trạng hoạt động quá mức của hệ cholinergic"
           },
           {
             "type": "subheading",
@@ -3072,7 +4228,7 @@ window.BOOK_CHAPTERS = [
             "width": 557,
             "height": 227,
             "figureCode": "Hình tr.89",
-            "caption": "Hình minh họa trang 89 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Thần kinh Trung ương: Thuốc Được Sử Dụng Trong Điều Trị Bệnh Parkinson (tr. 89)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3085,8 +4241,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_075.jpg",
             "width": 871,
             "height": 303,
-            "figureCode": "Hình tr.89",
-            "caption": "Hình minh họa trang 89 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 5.10",
+            "caption": "Bảng 5.10: Các đặc điểm nổi bật của morphin Cơ chế tác dụng Hành động Hệ thần kinh trung ương 79",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3099,14 +4255,62 @@ window.BOOK_CHAPTERS = [
             "file": "img_076.jpg",
             "width": 229,
             "height": 293,
-            "figureCode": "Hình tr.89",
-            "caption": "Hình minh họa trang 89 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 5.10",
+            "caption": "Bảng 5.10: Các đặc điểm nổi bật của morphin Cơ chế tác dụng Hành động Hệ thần kinh trung ương 79",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "Bảng 5.10: Các đặc điểm nổi bật của morphin Cơ chế tác dụng Hành động Hệ thần kinh trung ương 79 z Chất chủ vận tại các thụ thể mu, kappa, Giảm đau, gây hưng phấn, an thần, thôi miên, ức chế hô delta z Thụ thể opioid—GPCRs z Kích thích thụ thể giảm sự hình thành cAMP z Sự thoát K+ z Ức chế sự mở của các kênh Ca++ Công dụng Tác dụng phụ z Thuốc giảm đau—Nhồi máu cơ tim, gãy xương, bỏng, thuyên tắc phổi, gây tê ngoài màng cứng, đau do ung thư giai đoạn cuối Suy tim trái cấp tính z Tiêu chảy (loperamide) Thuốc giảm ho (codein) Thuốc tiền gây mê z Run rẩy sau gây mê (pethidine) Bảng 5.11: Các đặc điểm nổi bật của thuốc giảm đau opioid Tên Thời lượng của các đặc điểm nổi bật Liều lượng (mg) Tác dụng (giờ) 20–40 4–5 Morphine Nguyên mẫu; BAB kém 16–32 6–8 Ethylmorphin BAB tốt hơn, dùng đường hấp, ức chế trung tâm ho. z Kích thích CTZ buồn nôn, nôn mửa Kích thích nhân thần kinh số ba co đồng tử Các hành động khác z Nhu động ruột, tiết dịch táo bón Hạ huyết áp z Sự giải phóng histamine z Histamine release co thắt phế quản Buồn nôn, nôn mửa, chóng mặt, an thần Suy giảm nhận thức, suy hô hấp, táo bón, khó chịu, bí tiểu, hạ huyết áp."
+            "text": "Bảng 5.10: Các đặc điểm nổi bật của morphin Cơ chế tác dụng Hành động Hệ thần kinh trung ương 79"
+          },
+          {
+            "type": "bullet",
+            "text": "Chất chủ vận tại các thụ thể mu, kappa, Giảm đau, gây hưng phấn, an thần, thôi miên, ức chế hô delta"
+          },
+          {
+            "type": "bullet",
+            "text": "Thụ thể opioid—GPCRs"
+          },
+          {
+            "type": "bullet",
+            "text": "Kích thích thụ thể giảm sự hình thành cAMP"
+          },
+          {
+            "type": "bullet",
+            "text": "Sự thoát K+"
+          },
+          {
+            "type": "bullet",
+            "text": "Ức chế sự mở của các kênh Ca++ Công dụng Tác dụng phụ"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc giảm đau—Nhồi máu cơ tim, gãy xương, bỏng, thuyên tắc phổi, gây tê ngoài màng cứng, đau do ung thư giai đoạn cuối Suy tim trái cấp tính"
+          },
+          {
+            "type": "bullet",
+            "text": "Tiêu chảy (loperamide) Thuốc giảm ho (codein) Thuốc tiền gây mê"
+          },
+          {
+            "type": "bullet",
+            "text": "Run rẩy sau gây mê (pethidine) Bảng 5.11: Các đặc điểm nổi bật của thuốc giảm đau opioid Tên Thời lượng của các đặc điểm nổi bật Liều lượng (mg) Tác dụng (giờ) 20–40 4–5 Morphine Nguyên mẫu; BAB kém 16–32 6–8 Ethylmorphin BAB tốt hơn, dùng đường hấp, ức chế trung tâm ho."
+          },
+          {
+            "type": "bullet",
+            "text": "Kích thích CTZ buồn nôn, nôn mửa Kích thích nhân thần kinh số ba co đồng tử Các hành động khác"
+          },
+          {
+            "type": "bullet",
+            "text": "Nhu động ruột, tiết dịch táo bón Hạ huyết áp"
+          },
+          {
+            "type": "bullet",
+            "text": "Sự giải phóng histamine"
+          },
+          {
+            "type": "bullet",
+            "text": "Histamine release co thắt phế quản Buồn nôn, nôn mửa, chóng mặt, an thần Suy giảm nhận thức, suy hô hấp, táo bón, khó chịu, bí tiểu, hạ huyết áp."
           },
           {
             "type": "paragraph",
@@ -3142,7 +4346,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "80 Phân loại thuốc trong dược lý học So sánh và đối chiếu Morphine và Pethidine Pethidine Morphine Nguồn Tổng hợp Ancaloit thuốc phiện tự nhiên Hiệu lực Mạnh hơn Ít mạnh hơn (1/10 so với morphine) Gây tê giác mạc Thuốc gây tê giác mạc Không có tác dụng Liều cao hơn Kích thích hệ thần kinh trung ương (do norpethidine) Suy giảm chức năng hệ thần kinh trung ương nghiêm trọng Tốt Đặc tính chống ho Nghèo hoặc không có gì Đã đánh dấu Ít hơn Tác dụng gây táo bón Liều giảm đau 10 mg 100 mg Vắng mặt tác dụng kháng cholinergic Hiện tại Suy hô hấp nghiêm trọng ở trẻ sơ sinh Sử dụng trong quá trình chuyển dạ Ít gây suy hô hấp ở trẻ sơ sinh hơn, do đó được ưa chuộng hơn morphine."
+            "text": "So sánh và đối chiếu Morphine và Pethidine Pethidine Morphine Nguồn Tổng hợp Ancaloit thuốc phiện tự nhiên Hiệu lực Mạnh hơn Ít mạnh hơn (1/10 so với morphine) Gây tê giác mạc Thuốc gây tê giác mạc Không có tác dụng Liều cao hơn Kích thích hệ thần kinh trung ương (do norpethidine) Suy giảm chức năng hệ thần kinh trung ương nghiêm trọng Tốt Đặc tính chống ho Nghèo hoặc không có gì Đã đánh dấu Ít hơn Tác dụng gây táo bón Liều giảm đau 10 mg 100 mg Vắng mặt tác dụng kháng cholinergic Hiện tại Suy hô hấp nghiêm trọng ở trẻ sơ sinh Sử dụng trong quá trình chuyển dạ Ít gây suy hô hấp ở trẻ sơ sinh hơn, do đó được ưa chuộng hơn morphine."
           },
           {
             "type": "paragraph",
@@ -3177,7 +4381,7 @@ window.BOOK_CHAPTERS = [
             "width": 898,
             "height": 600,
             "figureCode": "Hình tr.91",
-            "caption": "Hình minh họa trang 91 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Thần kinh Trung ương: Thuốc Chống Viêm Không Steroid (Nsaid) (tr. 91)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3223,7 +4427,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thuốc ức chế COX-2 82 Phân loại thuốc trong dược lý học So sánh và đối chiếu Đặc trưng Celecoxib Aspirin Hoá học dẫn xuất axit salicylic dẫn xuất sulfonamide ức chế COX Không chọn lọc (COX-1, COX-2) Chất ức chế COX-2 chọn lọc Tác động gây loét trên niêm mạc dạ dày +++ (Đáng kể) t½ 2–3 giờ (ngắn) + (Nhẹ) 6–12 giờ (dài) Không Ảnh hưởng đến chức năng tiểu cầu Ức chế sự kết tập tiểu cầu Nguy cơ mắc hội chứng Reye ở trẻ em Hiện diện Không Hiện tại Nguy cơ huyết khối, xơ vữa động mạch Không Độc tính tim mạch Không có tác động đáng kể Nguy cơ nhồi máu cơ tim Nguy cơ đột quỵ Độc tính mạch máu não Không có tác động đáng kể Khuyến khích Chống chỉ định Sử dụng cho bệnh nhân sau nhồi máu cơ tim Hành động nổi bật Giảm đau, hạ sốt, chống viêm Giảm đau, hạ sốt, chống viêm Tổng hợp PG Ức chế Ức chế NSAID Sự chuẩn bị 6% w/w điểm Axit salicylic 3% điểm thuốc nhỏ tai 2,2% Diclofenac Thuốc nhỏ mắt dạng gel 1,16% Piroxicam Gel 0,5% Ibuprofen Gel 50 mg Flurbiprofen Thuốc nhỏ mắt 0,03% w/v Indomethacin Thuốc nhỏ mắt 1% w/v Naproxen Gel 10% Ketorolac Thuốc nhỏ mắt 0,5% w/v Nimesulide Gel 10 mg Rofecoxib gel 1% Aspirin và Celecoxib (thuốc ức chế COX-2 không chọn lọc và chọn lọc)"
+            "text": "Thuốc ức chế COX-2 So sánh và đối chiếu Đặc trưng Celecoxib Aspirin Hoá học dẫn xuất axit salicylic dẫn xuất sulfonamide ức chế COX Không chọn lọc (COX-1, COX-2) Chất ức chế COX-2 chọn lọc Tác động gây loét trên niêm mạc dạ dày +++ (Đáng kể) t½ 2–3 giờ (ngắn) + (Nhẹ) 6–12 giờ (dài) Không Ảnh hưởng đến chức năng tiểu cầu Ức chế sự kết tập tiểu cầu Nguy cơ mắc hội chứng Reye ở trẻ em Hiện diện Không Hiện tại Nguy cơ huyết khối, xơ vữa động mạch Không Độc tính tim mạch Không có tác động đáng kể Nguy cơ nhồi máu cơ tim Nguy cơ đột quỵ Độc tính mạch máu não Không có tác động đáng kể Khuyến khích Chống chỉ định Sử dụng cho bệnh nhân sau nhồi máu cơ tim Hành động nổi bật Giảm đau, hạ sốt, chống viêm Giảm đau, hạ sốt, chống viêm Tổng hợp PG Ức chế Ức chế NSAID Sự chuẩn bị 6% w/w điểm Axit salicylic 3% điểm thuốc nhỏ tai 2,2% Diclofenac Thuốc nhỏ mắt dạng gel 1,16% Piroxicam Gel 0,5% Ibuprofen Gel 50 mg Flurbiprofen Thuốc nhỏ mắt 0,03% w/v Indomethacin Thuốc nhỏ mắt 1% w/v Naproxen Gel 10% Ketorolac Thuốc nhỏ mắt 0,5% w/v Nimesulide Gel 10 mg Rofecoxib gel 1% Aspirin và Celecoxib (thuốc ức chế COX-2 không chọn lọc và chọn lọc)"
           },
           {
             "type": "image",
@@ -3241,7 +4445,7 @@ window.BOOK_CHAPTERS = [
             "width": 1065,
             "height": 1100,
             "figureCode": "Hình tr.94",
-            "caption": "Hình minh họa trang 94 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình 5.5: Vai trò của COX-1 và COX-2 (tiếp theo) (tr. 94)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           }
@@ -3273,8 +4477,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_080.jpg",
             "width": 803,
             "height": 384,
-            "figureCode": "Hình tr.95",
-            "caption": "Hình minh họa trang 95 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 5.15",
+            "caption": "Bảng 5.15: Đặc điểm nổi bật của các loại thuốc được sử dụng trong điều trị viêm khớp dạng thấp Cơ chế hoạt động Ghi chú ADR Thuốc 1. Thuốc chống viêm không steroid (NSAIDs) Aspirin, ibuprofen diclofenac, naproxicam",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3304,7 +4508,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đau, ngứa tại vị trí tiêm 40 mg/tuần tiêm dưới da ở bệnh nhân viêm khớp dạng thấp RA không đáp ứng với DMARDs Quá mẫn, nhiễm trùng đường hô hấp trên RA không đáp ứng với DMARDs nguy cơ nhiễm trùng Viêm khớp dạng thấp từ mức độ trung bình đến nặng Bệnh gút là một rối loạn chuyển hóa di truyền đặc trưng bởi các đợt viêm khớp cấp tính tái phát do sự lắng đọng monosodium urate trong khớp và sụn. Có một bất thường bẩm sinh trong quá trình chuyển hóa purine dẫn đến sự sản sinh quá mức axit uric, một sản phẩm cuối cùng chính của quá trình chuyển hóa purine. 86 Phân loại thuốc trong dược lý học"
+            "text": "Đau, ngứa tại vị trí tiêm 40 mg/tuần tiêm dưới da ở bệnh nhân viêm khớp dạng thấp RA không đáp ứng với DMARDs Quá mẫn, nhiễm trùng đường hô hấp trên RA không đáp ứng với DMARDs nguy cơ nhiễm trùng Viêm khớp dạng thấp từ mức độ trung bình đến nặng Bệnh gút là một rối loạn chuyển hóa di truyền đặc trưng bởi các đợt viêm khớp cấp tính tái phát do sự lắng đọng monosodium urate trong khớp và sụn. Có một bất thường bẩm sinh trong quá trình chuyển hóa purine dẫn đến sự sản sinh quá mức axit uric, một sản phẩm cuối cùng chính của quá trình chuyển hóa purine."
           },
           {
             "type": "image",
@@ -3318,7 +4522,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 5.16: Đặc điểm nổi bật của các loại thuốc dùng trong điều trị bệnh gút Cơ chế tác dụng Tác dụng phụ Thuốc Sử dụng 1. Colchicine Ức chế sự di chuyển của bạch cầu hạt đến vùng viêm và sự giải phóng glycoprotein của chúng. z Liên kết với protein tubulin, ngăn cản quá trình trùng hợp của nó thành các vi ống. Ức chế sự di chuyển của bạch cầu và của chúng thực bào Allopurinol và chất chuyển hóa của nó alloxanthine—ức chế XO 2. Chất ức chế tổng hợp axit uric a."
+            "text": "Bảng 5.16: Đặc điểm nổi bật của các loại thuốc dùng trong điều trị bệnh gút Cơ chế tác dụng Tác dụng phụ Thuốc Sử dụng 1. Colchicine Ức chế sự di chuyển của bạch cầu hạt đến vùng viêm và sự giải phóng glycoprotein của chúng."
+          },
+          {
+            "type": "bullet",
+            "text": "Liên kết với protein tubulin, ngăn cản quá trình trùng hợp của nó thành các vi ống. Ức chế sự di chuyển của bạch cầu và của chúng thực bào Allopurinol và chất chuyển hóa của nó alloxanthine—ức chế XO 2. Chất ức chế tổng hợp axit uric a."
           },
           {
             "type": "paragraph",
@@ -3405,11 +4613,11 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s8",
         "code": "5.8",
-        "title": "Thuốc Hệ Thần kinh Trung ương — Mục 8",
+        "title": "Thuốc Chống Loạn Thần",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Vật lý trị liệu được thực hiện để ngăn ngừa cứng khớp và cải thiện khả năng vận động. 88 Phân loại thuốc trong dược lý học"
+            "text": "Vật lý trị liệu được thực hiện để ngăn ngừa cứng khớp và cải thiện khả năng vận động."
           },
           {
             "type": "subheading",
@@ -3433,7 +4641,7 @@ window.BOOK_CHAPTERS = [
             "width": 579,
             "height": 194,
             "figureCode": "Hình tr.99",
-            "caption": "Hình minh họa trang 99 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chống Loạn Thần (tr. 99)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3443,7 +4651,7 @@ window.BOOK_CHAPTERS = [
             "width": 757,
             "height": 390,
             "figureCode": "Hình tr.99",
-            "caption": "Hình minh họa trang 99 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chống Loạn Thần (tr. 99)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3481,7 +4689,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Pimozide Thuốc chẹn alpha yếu, M1 ít tác dụng phụ lên hệ thần kinh tự chủ; tác dụng kéo dài Công dụng: Điều trị hội chứng Tourette, rối loạn tâm thần MOA – cơ chế tác dụng, DOC – thuốc được lựa chọn, EPS – triệu chứng ngoại tháp 90 Phân loại thuốc trong dược lý học So sánh và đối chiếu Thuốc chống loạn thần điển hình và không điển hình Đặc trưng Chlorpromazine Clozapine Nhóm Thuốc chống loạn thần điển hình Thuốc chống loạn thần không điển hình Cơ chế tác dụng thuốc chẹn thụ thể D2 Chất ức chế D4, chất ức chế D2 yếu. thuốc chẹn 5-HT2A Tốt: 45–65% Hấp thụ Kém: Khả dụng sinh học ~30% Hiệu lực Cao Thấp Tác dụng phụ ngoại tháp Cao Rất thấp Gây mê Thấp Cao +++ + Hạ huyết áp Đúng KHÔNG Tăng tiết sữa, chứng vú to ở nam giới Đúng Nguy cơ mất bạch cầu hạt KHÔNG Thuốc chống loạn thần Các thuốc chống loạn thần thông thường gây ra các tác dụng phụ khó chịu, như hội chứng ngoại tháp (EPS)."
+            "text": "Pimozide Thuốc chẹn alpha yếu, M1 ít tác dụng phụ lên hệ thần kinh tự chủ; tác dụng kéo dài Công dụng: Điều trị hội chứng Tourette, rối loạn tâm thần MOA – cơ chế tác dụng, DOC – thuốc được lựa chọn, EPS – triệu chứng ngoại tháp So sánh và đối chiếu Thuốc chống loạn thần điển hình và không điển hình Đặc trưng Chlorpromazine Clozapine Nhóm Thuốc chống loạn thần điển hình Thuốc chống loạn thần không điển hình Cơ chế tác dụng thuốc chẹn thụ thể D2 Chất ức chế D4, chất ức chế D2 yếu. thuốc chẹn 5-HT2A Tốt: 45–65% Hấp thụ Kém: Khả dụng sinh học ~30% Hiệu lực Cao Thấp Tác dụng phụ ngoại tháp Cao Rất thấp Gây mê Thấp Cao +++ + Hạ huyết áp Đúng KHÔNG Tăng tiết sữa, chứng vú to ở nam giới Đúng Nguy cơ mất bạch cầu hạt KHÔNG Thuốc chống loạn thần Các thuốc chống loạn thần thông thường gây ra các tác dụng phụ khó chịu, như hội chứng ngoại tháp (EPS)."
           },
           {
             "type": "paragraph",
@@ -3524,7 +4732,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s9",
         "code": "5.9",
-        "title": "Thuốc Hệ Thần kinh Trung ương — Mục 9",
+        "title": "Thuốc Chống Trầm Cảm",
         "blocks": [
           {
             "type": "subheading",
@@ -3548,7 +4756,7 @@ window.BOOK_CHAPTERS = [
             "width": 611,
             "height": 244,
             "figureCode": "Hình tr.102",
-            "caption": "Hình minh họa trang 102 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chống Trầm Cảm (tr. 102)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3562,7 +4770,7 @@ window.BOOK_CHAPTERS = [
             "width": 895,
             "height": 340,
             "figureCode": "Hình tr.102",
-            "caption": "Hình minh họa trang 102 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chống Trầm Cảm (tr. 102)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3619,14 +4827,14 @@ window.BOOK_CHAPTERS = [
             "file": "img_090.jpg",
             "width": 907,
             "height": 294,
-            "figureCode": "Hình tr.104",
-            "caption": "Hình minh họa trang 104 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 5.19",
+            "caption": "Bảng 5.19: Liều điều trị, chế phẩm và đặc điểm riêng của thuốc SSRI Thuốc Liều dùng (mg/ngày) Đặc điểm riêng biệt Fluoxe tine 20–50 Tác dụng kéo dài nhất do các chất chuyển hóa hoạt tính; thời gian tác dụng 7–10 ngày",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "94 Phân loại thuốc trong dược lý học Bảng 5.19: Liều điều trị, chế phẩm và đặc điểm riêng của thuốc SSRI Thuốc Liều dùng (mg/ngày) Đặc điểm riêng biệt Fluoxe tine 20–50 Tác dụng kéo dài nhất do các chất chuyển hóa hoạt tính; thời gian tác dụng 7–10 ngày; cần 4 tuần ngừng thuốc để thải trừ hoàn toàn; gây kích động nhiều hơn."
+            "text": "Bảng 5.19: Liều điều trị, chế phẩm và đặc điểm riêng của thuốc SSRI Thuốc Liều dùng (mg/ngày) Đặc điểm riêng biệt Fluoxe tine 20–50 Tác dụng kéo dài nhất do các chất chuyển hóa hoạt tính; thời gian tác dụng 7–10 ngày; cần 4 tuần ngừng thuốc để thải trừ hoàn toàn; gây kích động nhiều hơn."
           },
           {
             "type": "paragraph",
@@ -3685,7 +4893,7 @@ window.BOOK_CHAPTERS = [
             "width": 769,
             "height": 321,
             "figureCode": "Hình tr.106",
-            "caption": "Hình minh họa trang 106 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Thần kinh Trung ương: Thuốc Ổn Định Tâm Trạng (tr. 106)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3695,7 +4903,7 @@ window.BOOK_CHAPTERS = [
             "width": 695,
             "height": 216,
             "figureCode": "Hình tr.106",
-            "caption": "Hình minh họa trang 106 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Thần kinh Trung ương: Thuốc Ổn Định Tâm Trạng (tr. 106)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3705,7 +4913,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 486,
             "figureCode": "Hình tr.106",
-            "caption": "Hình minh họa trang 106 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Hệ Thần kinh Trung ương: Thuốc Ổn Định Tâm Trạng (tr. 106)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           }
@@ -3723,7 +4931,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Chất Tự sinh (Autacoids) và Kháng Histamin",
+        "title": "Phân Loại",
         "blocks": [
           {
             "type": "image",
@@ -3731,7 +4939,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 441,
             "figureCode": "Hình tr.107",
-            "caption": "Hình minh họa trang 107 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Phân Loại (tr. 107)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3749,7 +4957,7 @@ window.BOOK_CHAPTERS = [
             "width": 815,
             "height": 471,
             "figureCode": "Hình tr.107",
-            "caption": "Hình minh họa trang 107 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Phân Loại (tr. 107)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3767,7 +4975,7 @@ window.BOOK_CHAPTERS = [
             "width": 391,
             "height": 422,
             "figureCode": "Hình tr.108",
-            "caption": "Hình minh họa trang 108 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Phân Loại (tr. 108)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3813,7 +5021,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Thuốc cản quang 98 Phân loại thuốc trong dược lý học Bảng 6.1: Liều dùng và đặc điểm riêng của một số thuốc kháng histamine Thuốc kháng histamine Liều lượng và đường dùng Đặc điểm đặc biệt Thuốc kháng histamine thế hệ đầu tiên Có tác dụng an thần mạnh Diphenhydramine Gây mê+++, kháng cholinergic 25–50 mg đường uống, tiêm Dimenhydrinate Gây mê sâu, hiệu quả trong điều trị say tàu xe. bắp 25–50 mg đường uống, tiêm Promethazine An thần+++, chống nôn, hoạt tính chẹn alpha bắp 25–50 mg đường uống, tiêm Promethazine chlortheophyllinate Gây mê +++ Hydroxyzin 25–50 mg đường uống, tiêm bắp Ít gây buồn ngủ hơn Pheniramine maleate Gây an thần vừa phải, tác dụng kháng cholinergic 25–50 mg uống, tiêm bắp Gây buồn ngủ nhẹ, tác dụng kháng cholinergic Chlorpheniramine 4–20 mg uống, tiêm bắp Cyclizin Thuốc an thần nhẹ, hiệu quả trong điều trị say tàu xe."
+            "text": "Thuốc cản quang Bảng 6.1: Liều dùng và đặc điểm riêng của một số thuốc kháng histamine Thuốc kháng histamine Liều lượng và đường dùng Đặc điểm đặc biệt Thuốc kháng histamine thế hệ đầu tiên Có tác dụng an thần mạnh Diphenhydramine Gây mê+++, kháng cholinergic 25–50 mg đường uống, tiêm Dimenhydrinate Gây mê sâu, hiệu quả trong điều trị say tàu xe. bắp 25–50 mg đường uống, tiêm Promethazine An thần+++, chống nôn, hoạt tính chẹn alpha bắp 25–50 mg đường uống, tiêm Promethazine chlortheophyllinate Gây mê +++ Hydroxyzin 25–50 mg đường uống, tiêm bắp Ít gây buồn ngủ hơn Pheniramine maleate Gây an thần vừa phải, tác dụng kháng cholinergic 25–50 mg uống, tiêm bắp Gây buồn ngủ nhẹ, tác dụng kháng cholinergic Chlorpheniramine 4–20 mg uống, tiêm bắp Cyclizin Thuốc an thần nhẹ, hiệu quả trong điều trị say tàu xe."
           },
           {
             "type": "paragraph",
@@ -3837,7 +5045,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tác dụng kháng cholinergic. 10. Ho: Ho do chảy dịch mũi sau—có thể dùng diphenhydramine, ho do dị ứng có thể đáp ứng. 11. Loạn trương lực cơ: Promethazine làm giảm chứng loạn trương lực cơ cấp tính nhờ tác dụng kháng cholinergic. Chất chủ vận Sumatriptan 5-HT1D Đau nửa đầu cấp tính — Buspirone 5-HT1A (chất chủ vận-chất đối kháng) Thuốc giải lo âu Autacoids 99 Bảng 6.2: Các chất chủ vận, chất đối kháng serotonin và công dụng điều trị của chúng Bình luận Thụ thể Công dụng Tác dụng ngắn; có thể cần lặp lại liều. Đau đầu chùm Dexfenfluramine 5-HT Thuốc ức chế sự thèm ăn Bệnh nhân cần được theo dõi cẩn thận để phát hiện nguy cơ tăng huyết áp phổi. Kẻ thù Cyproheptadine 5-HT2; thụ thể histamin H1 và thụ thể muscarinic — z Chất kích thích ăn ngon U bướu carcinoid Ketanserin Tăng huyết áp do 5-HT 5-HT1, 5-HT2, α-adrenergic Ngoài ra, nó còn ức chế sự kết tập tiểu cầu được thúc đẩy."
+            "text": "Tác dụng kháng cholinergic. 10. Ho: Ho do chảy dịch mũi sau—có thể dùng diphenhydramine, ho do dị ứng có thể đáp ứng. 11. Loạn trương lực cơ: Promethazine làm giảm chứng loạn trương lực cơ cấp tính nhờ tác dụng kháng cholinergic. Chất chủ vận Sumatriptan 5-HT1D Đau nửa đầu cấp tính — Buspirone 5-HT1A (chất chủ vận-chất đối kháng) Thuốc giải lo âu Autacoids 99 Bảng 6.2: Các chất chủ vận, chất đối kháng serotonin và công dụng điều trị của chúng Bình luận Thụ thể Công dụng Tác dụng ngắn; có thể cần lặp lại liều. Đau đầu chùm Dexfenfluramine 5-HT Thuốc ức chế sự thèm ăn Bệnh nhân cần được theo dõi cẩn thận để phát hiện nguy cơ tăng huyết áp phổi. Kẻ thù Cyproheptadine 5-HT2; thụ thể histamin H1 và thụ thể muscarinic —"
+          },
+          {
+            "type": "bullet",
+            "text": "Chất kích thích ăn ngon U bướu carcinoid Ketanserin Tăng huyết áp do 5-HT 5-HT1, 5-HT2, α-adrenergic Ngoài ra, nó còn ức chế sự kết tập tiểu cầu được thúc đẩy."
           },
           {
             "type": "paragraph",
@@ -3857,7 +5069,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Công dụng: Phá thai, hỗ trợ chuyển dạ, làm mềm cổ tử cung, điều trị xuất huyết sau sinh, duy trì sự thông suốt của ống động mạch, ngăn ngừa kết tập tiểu cầu, tăng huyết áp phổi, bệnh tăng nhãn áp góc mở và loét dạ dày tá tràng. 100 Phân loại thuốc trong dược lý học Cơn đau nửa đầu cấp tính"
+            "text": "Công dụng: Phá thai, hỗ trợ chuyển dạ, làm mềm cổ tử cung, điều trị xuất huyết sau sinh, duy trì sự thông suốt của ống động mạch, ngăn ngừa kết tập tiểu cầu, tăng huyết áp phổi, bệnh tăng nhãn áp góc mở và loét dạ dày tá tràng. Cơn đau nửa đầu cấp tính"
           },
           {
             "type": "paragraph",
@@ -3898,8 +5110,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_098.jpg",
             "width": 857,
             "height": 231,
-            "figureCode": "Hình tr.112",
-            "caption": "Hình minh họa trang 112 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 6.4",
+            "caption": "Bảng 6.4: Prostaglandin Hành động Chỉ định PG tương tự Chuẩn bị Làm co tử cung, làm mềm cổ Misoprostol PGE1 tử cung - độ nhạy cảm cao hơn trong thai kỳ Gemeprost PGE1 — Chuẩn bị cổ tử cung, Phá thai giữa thai kỳ",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3945,7 +5157,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Thuốc Điều trị Hen Phế quản và Ho",
+        "title": "Các Loại Thuốc Được Sử Dụng Trong Điều Trị Hen Phế Quản",
         "blocks": [
           {
             "type": "paragraph",
@@ -3957,7 +5169,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 441,
             "figureCode": "Hình tr.113",
-            "caption": "Hình minh họa trang 113 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Các Loại Thuốc Được Sử Dụng Trong Điều Trị Hen Phế Quản (tr. 113)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3983,7 +5195,7 @@ window.BOOK_CHAPTERS = [
             "width": 893,
             "height": 538,
             "figureCode": "Hình tr.113",
-            "caption": "Hình minh họa trang 113 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Các Loại Thuốc Được Sử Dụng Trong Điều Trị Hen Phế Quản (tr. 113)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -3996,8 +5208,16 @@ window.BOOK_CHAPTERS = [
             "text": "Thuốc giãn phế quản hàng đầu Nguy cơ nhờn thuốc khi sử dụng lâu dài. Tác dụng kéo dài hơn, được sử dụng để kiểm soát các cơn co giật về đêm. Run cơ, Tim đập nhanh Nhịp tim nhanh — Salbutamol, dạng viên nén tiêm dưới da và tiêm bắp; bình xịt định liều – 100 µg/ngày, 1-2 nhát xịt, 3-4 lần/ngày Dung dịch khí dung 2,5 mg, 3-4 lần/ ngày. RC – 200 µg 3-4 lần một ngày Hỗ trợ điều trị cho chất chủ vận b2; hiệu quả hơn trong bệnh phổi tắc nghẽn mãn tính (COPD) và viêm phế quản mãn tính; Hợp chất amoni bậc bốn, Hấp thu kém — tác dụng phụ toàn thân không đáng kể Tiotropium —Tác dụng kéo dài hơn; cần theo dõi nhịp tim nhanh."
           },
           {
-            "type": "paragraph",
-            "text": "z Hen suyễn cấp tính nặng— hít vào z Chất bổ trợ cho salbutamol z Adjuvant to salbutamol Thuốc điều trị bậc hai cho chứng giãn phế quản Viêm dạ dày, mất ngủ, run rẩy, đánh trống ngực, co giật ở liều cao hơn, rối loạn nhịp tim. Chấn thương nhanh - ngừng tim, co giật 200–400 mg TDS, tiêm deriphylline Etophylline 84 mg + Theo 26 mg, 250 mg truyền tĩnh mạch chậm trong 20 phút."
+            "type": "bullet",
+            "text": "Hen suyễn cấp tính nặng— hít vào"
+          },
+          {
+            "type": "bullet",
+            "text": "Chất bổ trợ cho salbutamol"
+          },
+          {
+            "type": "bullet",
+            "text": "Adjuvant to salbutamol Thuốc điều trị bậc hai cho chứng giãn phế quản Viêm dạ dày, mất ngủ, run rẩy, đánh trống ngực, co giật ở liều cao hơn, rối loạn nhịp tim. Chấn thương nhanh - ngừng tim, co giật 200–400 mg TDS, tiêm deriphylline Etophylline 84 mg + Theo 26 mg, 250 mg truyền tĩnh mạch chậm trong 20 phút."
           },
           {
             "type": "paragraph",
@@ -4016,8 +5236,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_101.jpg",
             "width": 907,
             "height": 260,
-            "figureCode": "Hình tr.114",
-            "caption": "Hình minh họa trang 114 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 7.2",
+            "caption": "Bảng 7.2: Khí dung trong bệnh hen phế quản Thuốc Sự chuẩn bị Liều lượng 1. Salbutamol Liều dùng hàng ngày (MDI) – 100 µg/liều dùng hàng ngày DPI – 200 µg Dung dịch khí dung – 5 mg/ml 2. Salmeterol MDI – 25 µg/md DPI",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -4046,8 +5266,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_104.jpg",
             "width": 907,
             "height": 263,
-            "figureCode": "Hình tr.115",
-            "caption": "Hình minh họa trang 115 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 7.2",
+            "caption": "Bảng 7.2: Khí dung trong bệnh hen phế quản Thuốc Sự chuẩn bị Liều lượng 1. Salbutamol Liều dùng hàng ngày (MDI) – 100 µg/liều dùng hàng ngày DPI – 200 µg Dung dịch khí dung – 5 mg/ml 2. Salmeterol MDI – 25 µg/md DPI",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -4113,7 +5333,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nếu cần hít thêm lần thứ hai, hãy đợi 1 phút. 106 Phân loại thuốc trong dược lý học"
+            "text": "Nếu cần hít thêm lần thứ hai, hãy đợi 1 phút."
           },
           {
             "type": "subheading",
@@ -4153,7 +5373,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 263,
             "figureCode": "Hình tr.117",
-            "caption": "Hình minh họa trang 117 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Các Loại Thuốc Được Sử Dụng Trong Điều Trị Hen Phế Quản (tr. 117)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -4211,7 +5431,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Thuốc Tác động trên Máu và Đông máu",
+        "title": "Thuốc Dùng Trong Điều Trị Rối Loạn Đông Máu",
         "blocks": [
           {
             "type": "subheading",
@@ -4234,8 +5454,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_106.jpg",
             "width": 1100,
             "height": 441,
-            "figureCode": "Hình tr.119",
-            "caption": "Hình minh họa trang 119 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 8.1",
+            "caption": "Bảng 8.1: Nhu cầu hàng ngày về sắt, vitamin B12 và axit folic Sắt 0,5–1 mg (nữ 1–2 mg) 3–5 mg Vitamin B12 1–3 µg 3–5 µg Axit folic 50–100 µg 200–400 µg Người lớn Mang thai và cho con bú Các yếu tố/thuốc ảnh hưởng đến sự",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -4248,14 +5468,14 @@ window.BOOK_CHAPTERS = [
             "file": "img_107.jpg",
             "width": 443,
             "height": 168,
-            "figureCode": "Hình tr.119",
-            "caption": "Hình minh họa trang 119 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 8.1",
+            "caption": "Bảng 8.1: Nhu cầu hàng ngày về sắt, vitamin B12 và axit folic Sắt 0,5–1 mg (nữ 1–2 mg) 3–5 mg Vitamin B12 1–3 µg 3–5 µg Axit folic 50–100 µg 200–400 µg Người lớn Mang thai và cho con bú Các yếu tố/thuốc ảnh hưởng đến sự",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "Máu 109 Bảng 8.2: Các đặc điểm nổi bật của nhóm máu Chỉ định ADRs Chuẩn bị Các tính năng khác Nguồn và nhu cầu hàng ngày IM–Oral Phòng ngừa và điều trị thiếu sắt Sắt sunfat sắt gluconat Sắt succinat sắt(III) amoni citrat Phức hợp sắt- canxi 1. Khi không dung nạp được sắt đường uống Sắt tiêm tĩnh mạch Sắt dextran—IV, IM 2. Hấp thu kém - như trong hội chứng kém hấp thu, bệnh đường ruột mãn tính Sắt sorbitol—chỉ TÔI Sắt sucrose—chỉ IV Natri sắt(III) 3. Không tuân thủ điều gluconat trị 4. Thiếu hụt nghiêm trọng kèm chảy máu 5. Sau phẫu thuật cắt bỏ dạ dày Vitamin B12 Cyanocobalamin 100 Điều trị vitamin B12 thiếu hụt (3–10 mg/ngày) Các bệnh lý thần kinh, như bệnh lý thần kinh nhiệt đới, đau dây thần kinh tam thoa, bệnh đa xơ cứng."
+            "text": "Máu 109 Bảng 8.2: Các đặc điểm nổi bật của nhóm máu Chỉ định ADRs Chuẩn bị Các tính năng khác Nguồn và nhu cầu hàng ngày IM–Oral Phòng ngừa và điều trị thiếu sắt Sắt sunfat sắt gluconat Sắt succinat sắt(III) amoni citrat Phức hợp sắtcanxi 1. Khi không dung nạp được sắt đường uống Sắt tiêm tĩnh mạch Sắt dextran—IV, IM 2. Hấp thu kém - như trong hội chứng kém hấp thu, bệnh đường ruột mãn tính Sắt sorbitol—chỉ TÔI Sắt sucrose—chỉ IV Natri sắt(III) 3. Không tuân thủ điều gluconat trị 4. Thiếu hụt nghiêm trọng kèm chảy máu 5. Sau phẫu thuật cắt bỏ dạ dày Vitamin B12 Cyanocobalamin 100 Điều trị vitamin B12 thiếu hụt (3–10 mg/ngày) Các bệnh lý thần kinh, như bệnh lý thần kinh nhiệt đới, đau dây thần kinh tam thoa, bệnh đa xơ cứng."
           },
           {
             "type": "paragraph",
@@ -4279,7 +5499,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "↓ THFA (coenzyme cho các phản ứng trao đổi chất) 110 Phân loại thuốc trong dược lý học"
+            "text": "↓ THFA (coenzyme cho các phản ứng trao đổi chất)"
           },
           {
             "type": "subheading",
@@ -4319,7 +5539,7 @@ window.BOOK_CHAPTERS = [
             "width": 833,
             "height": 226,
             "figureCode": "Hình tr.121",
-            "caption": "Hình minh họa trang 121 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Dùng Trong Điều Trị Rối Loạn Đông Máu (tr. 121)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           }
@@ -4340,7 +5560,7 @@ window.BOOK_CHAPTERS = [
             "width": 875,
             "height": 434,
             "figureCode": "Hình tr.121",
-            "caption": "Hình minh họa trang 121 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Tác động trên Máu và Đông máu: Phân Loại (tr. 121)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -4380,11 +5600,31 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hence, fresh frozen plasma in emergencies z Fast action z Apixaban long acting (Tiếp theo...) Máu 113 Bảng 8.3: Các đặc điểm nổi bật của thuốc chống đông máu (Tiếp theo...) ADRs Thuốc Cơ chế hoạt động Các tính năng quan trọng khác DTIs Liên kết không thể đảo ngược với thrombin và ức chế hoạt động của nó; đồng thời làm bất hoạt thrombin liên kết với fibrin trong cục máu đông. Đường tiêm—hirudin, lepirudin, bivalirudin Thuốc ức chế thrombin đường uống (DTI) - Dabigatran liên kết không hồi phục với thrombin và ức chế hoạt động của nó; đồng thời làm bất hoạt thrombin gắn với fibrin trong cục máu đông."
+            "text": "Hence, fresh frozen plasma in emergencies:"
+          },
+          {
+            "type": "bullet",
+            "text": "Fast action"
+          },
+          {
+            "type": "bullet",
+            "text": "Apixaban long acting (Tiếp theo...) Máu 113 Bảng 8.3: Các đặc điểm nổi bật của thuốc chống đông máu (Tiếp theo...) ADRs Thuốc Cơ chế hoạt động Các tính năng quan trọng khác DTIs Liên kết không thể đảo ngược với thrombin và ức chế hoạt động của nó; đồng thời làm bất hoạt thrombin liên kết với fibrin trong cục máu đông. Đường tiêm—hirudin, lepirudin, bivalirudin Thuốc ức chế thrombin đường uống (DTI) - Dabigatran liên kết không hồi phục với thrombin và ức chế hoạt động của nó; đồng thời làm bất hoạt thrombin gắn với fibrin trong cục máu đông."
           },
           {
             "type": "paragraph",
-            "text": "Tránh sử dụng lepirudin ở bệnh nhân suy thận. Kháng thể chống lepirudin Lần tiếp xúc thứ hai có thể gây sốc phản vệ. Không có thuốc giải độc đặc hiệu Chảy máu, rối loạn tiêu hóa Thuận lợi z Tác dụng kéo dài z Long acting z Liều dùng một lần mỗi ngày Không cần theo dõi thường xuyên. Không có nguy cơ mắc bệnh tiểu đường nghiêm trọng."
+            "text": "Tránh sử dụng lepirudin ở bệnh nhân suy thận. Kháng thể chống lepirudin Lần tiếp xúc thứ hai có thể gây sốc phản vệ. Không có thuốc giải độc đặc hiệu Chảy máu, rối loạn tiêu hóa Thuận lợi"
+          },
+          {
+            "type": "bullet",
+            "text": "Tác dụng kéo dài"
+          },
+          {
+            "type": "bullet",
+            "text": "Long acting"
+          },
+          {
+            "type": "bullet",
+            "text": "Liều dùng một lần mỗi ngày Không cần theo dõi thường xuyên. Không có nguy cơ mắc bệnh tiểu đường nghiêm trọng."
           },
           {
             "type": "paragraph",
@@ -4420,7 +5660,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Suy giáp - giảm quá trình phân hủy các yếu tố đông máu. 114 Phân loại thuốc trong dược lý học Bảng 8.5: Dược động học và chế phẩm thuốc chống đông máu đường uống được sử dụng trong lâm sàng Thời gian tác dụng Thuốc t½ (giờ) Liều lượng (mg) Warfarin natri 36–48 10–15 2–10 4–7 ngày 4– Dicoumarol 24–100 50–100 7 ngày 2–3 200 × 2 ngày Nicoumolone 18–24 8–12 2–8 ngày LD—Liều khởi đầu; MD—Liều duy trì So sánh và đối chiếu Heparin và Dicoumarol/Warfarin Đặc trưng Dicoumarol/warfarin Heparin Nguồn Tự nhiên Tổng hợp Hoá học Mucopolysaccharide Dẫn xuất Coumarin Đường dùng thuốc Đường tiêm Miệng Địa điểm hành động Trong cơ thể sống và trong ống nghiệm Chỉ trong cơ thể sống Ngay lập tức Thời gian bắt đầu tác dụng Chậm (1–3 ngày) Thời gian tác dụng Ngắn (2–4 giờ) Dài (4–7 ngày) Cơ chế tác dụng LD Bác sĩ đa khoa Kích hoạt antithrombin III, chất này Ức chế quá trình tổng hợp các yếu tố đông máu ức chế thrombin, các yếu tố Xa và IXa. (II, VII, IX, X) Kẻ phản diện Thời gian đông máu/aPTT Vitamin K1 oxit Thời gian prothrombin/INR Giám sát bằng protamine sulphate Đúng An toàn khi mang thai KHÔNG Được sử dụng cho Bắt đầu điều trị Liệu pháp duy trì INR—Tỷ lệ chuẩn hóa quốc tế So sánh và đối chiếu Heparin tiêu chuẩn (Heparin không phân đoạn) và Heparin trọng lượng phân tử thấp Đặc trưng Heparin tiêu chuẩn Heparin trọng lượng phân tử thấp 10.000–20.000 4.000–7.000 Khối lượng phân tử Nguồn Tự nhiên Bán tổng hợp Ức chế Hoạt tính của thrombin ở liều điều trị Ảnh hưởng đến xét nghiệm đông Có ý nghĩa Không đáng kể máu."
+            "text": "Suy giáp - giảm quá trình phân hủy các yếu tố đông máu. Bảng 8.5: Dược động học và chế phẩm thuốc chống đông máu đường uống được sử dụng trong lâm sàng Thời gian tác dụng Thuốc t½ (giờ) Liều lượng (mg) Warfarin natri 36–48 10–15 2–10 4–7 ngày 4– Dicoumarol 24–100 50–100 7 ngày 2–3 200 × 2 ngày Nicoumolone 18–24 8–12 2–8 ngày LD—Liều khởi đầu; MD—Liều duy trì So sánh và đối chiếu Heparin và Dicoumarol/Warfarin Đặc trưng Dicoumarol/warfarin Heparin Nguồn Tự nhiên Tổng hợp Hoá học Mucopolysaccharide Dẫn xuất Coumarin Đường dùng thuốc Đường tiêm Miệng Địa điểm hành động Trong cơ thể sống và trong ống nghiệm Chỉ trong cơ thể sống Ngay lập tức Thời gian bắt đầu tác dụng Chậm (1–3 ngày) Thời gian tác dụng Ngắn (2–4 giờ) Dài (4–7 ngày) Cơ chế tác dụng LD Bác sĩ đa khoa Kích hoạt antithrombin III, chất này Ức chế quá trình tổng hợp các yếu tố đông máu ức chế thrombin, các yếu tố Xa và IXa. (II, VII, IX, X) Kẻ phản diện Thời gian đông máu/aPTT Vitamin K1 oxit Thời gian prothrombin/INR Giám sát bằng protamine sulphate Đúng An toàn khi mang thai KHÔNG Được sử dụng cho Bắt đầu điều trị Liệu pháp duy trì INR—Tỷ lệ chuẩn hóa quốc tế So sánh và đối chiếu Heparin tiêu chuẩn (Heparin không phân đoạn) và Heparin trọng lượng phân tử thấp Đặc trưng Heparin tiêu chuẩn Heparin trọng lượng phân tử thấp 10.000–20.000 4.000–7.000 Khối lượng phân tử Nguồn Tự nhiên Bán tổng hợp Ức chế Hoạt tính của thrombin ở liều điều trị Ảnh hưởng đến xét nghiệm đông Có ý nghĩa Không đáng kể máu."
           },
           {
             "type": "paragraph",
@@ -4428,7 +5668,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Rất có thể (++++) Ít có khả năng (++) HIT—Bệnh giảm tiểu cầu do heparin gây ra Không bị ức chế Máu 115 Bảng 8.6: Các đặc điểm nổi bật của thuốc chống kết tập tiểu cầu ADR và các tính năng khác Thuốc Cơ chế hoạt động Công dụng Aspirin (75–300 mg/ngày) Ức chế COX Ức chế quá trình tổng hợp TXA2 (ngay cả ở liều thấp) chất đối kháng ADP Clopidogrel, (75 mg mỗi ngày) Ticlopidine (Không được ưa chuộng) Prasugrel (Liều dùng hàng ngày 75 mg, liều khởi đầu 300 mg) Tiền chất thuốc—chất chuyển hóa hoạt tính ngăn chặn Thụ thể ADP (P2Y12) ngăn chặn sự hoạt hóa tiểu cầu Chặn glycoprotein Thụ thể IIB/IIIa ức chế sự kết tập tiểu cầu Glycoprotein chất đối kháng thụ thể IIB/IIIa Abciximab, eptifibatide tirofiban Người khác Epoprostenol (PGI2) Prostacyclin – ức chế sự kết tập tiểu cầu Cilostazol Chất ức chế PDEIII; Khối Ridogrel Các thụ thể TXA2; Cũng như Tổng hợp TXA2 PDE Dipyridamol (25–100 mg/ TDS) tiểu cầu cAMP TIA – Cơn thiếu máu cục bộ thoáng qua TXA2 – Thromboxane A2 PDE–Phosphodiesterase Kích ứng dạ dày z IHD—MI, đau thắt ngực không ổn định, đau thắt ngực ổn định Phẫu thuật nong mạch vành và phẫu thuật bắc cầu mạch vành rung nhĩ van tim nhân tạo Bệnh lý mạch máu não Ghép mạch máu Bệnh mạch máu ngoại biên Lọc máu Tăng huyết áp phổi — đắt tiền Để ngăn ngừa các biến cố mạch máu ở bệnh nhân bị đau Tác dụng tiếp tục kéo dài 7-10 thắt ngực và cơn thiếu máu não thoáng qua (TIA)."
+            "text": "Rất có thể (++++) Ít có khả năng (++) HIT—Bệnh giảm tiểu cầu do heparin gây ra Không bị ức chế Máu 115 Bảng 8.6: Các đặc điểm nổi bật của thuốc chống kết tập tiểu cầu ADR và các tính năng khác Thuốc Cơ chế hoạt động Công dụng Aspirin (75–300 mg/ngày) Ức chế COX Ức chế quá trình tổng hợp TXA2 (ngay cả ở liều thấp) chất đối kháng ADP Clopidogrel, (75 mg mỗi ngày) Ticlopidine (Không được ưa chuộng) Prasugrel (Liều dùng hàng ngày 75 mg, liều khởi đầu 300 mg) Tiền chất thuốc—chất chuyển hóa hoạt tính ngăn chặn Thụ thể ADP (P2Y12) ngăn chặn sự hoạt hóa tiểu cầu Chặn glycoprotein Thụ thể IIB/IIIa ức chế sự kết tập tiểu cầu Glycoprotein chất đối kháng thụ thể IIB/IIIa Abciximab, eptifibatide tirofiban Người khác Epoprostenol (PGI2) Prostacyclin – ức chế sự kết tập tiểu cầu Cilostazol Chất ức chế PDEIII; Khối Ridogrel Các thụ thể TXA2; Cũng như Tổng hợp TXA2 PDE Dipyridamol (25–100 mg/ TDS) tiểu cầu cAMP TIA – Cơn thiếu máu cục bộ thoáng qua TXA2 – Thromboxane A2 PDE–Phosphodiesterase Kích ứng dạ dày"
+          },
+          {
+            "type": "bullet",
+            "text": "IHD—MI, đau thắt ngực không ổn định, đau thắt ngực ổn định Phẫu thuật nong mạch vành và phẫu thuật bắc cầu mạch vành rung nhĩ van tim nhân tạo Bệnh lý mạch máu não Ghép mạch máu Bệnh mạch máu ngoại biên Lọc máu Tăng huyết áp phổi — đắt tiền Để ngăn ngừa các biến cố mạch máu ở bệnh nhân bị đau Tác dụng tiếp tục kéo dài 7-10 thắt ngực và cơn thiếu máu não thoáng qua (TIA)."
           },
           {
             "type": "paragraph",
@@ -4436,15 +5680,47 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Prasugrel —tác dụng nhanh và khả năng ức chế tiểu cầu tốt hơn Nong mạch vành, các can thiệp mạch vành khác, hội chứng mạch vành cấp tính z Abciximab-đơn dòng kháng thể Tất cả đều được dùng qua đường tiêm. Tác dụng ngắn, đắt tiền z Trong quá trình chạy thận nhân tạo, z t½ 2–3 phút dùng thay thế cho heparin z Cũng là thuốc giãn mạch Tăng huyết áp phổi nặng z Đau cách hồi Sử dụng aspirin để phòng ngừa huyết khối tắc mạch ở bệnh nhân có van tim nhân tạo."
+            "text": "Prasugrel —tác dụng nhanh và khả năng ức chế tiểu cầu tốt hơn Nong mạch vành, các can thiệp mạch vành khác, hội chứng mạch vành cấp tính"
+          },
+          {
+            "type": "bullet",
+            "text": "Abciximab-đơn dòng kháng thể Tất cả đều được dùng qua đường tiêm. Tác dụng ngắn, đắt tiền"
+          },
+          {
+            "type": "bullet",
+            "text": "Trong quá trình chạy thận nhân tạo, z t½ 2–3 phút dùng thay thế cho heparin"
+          },
+          {
+            "type": "bullet",
+            "text": "Cũng là thuốc giãn mạch Tăng huyết áp phổi nặng"
+          },
+          {
+            "type": "bullet",
+            "text": "Đau cách hồi Sử dụng aspirin để phòng ngừa huyết khối tắc mạch ở bệnh nhân có van tim nhân tạo."
           },
           {
             "type": "paragraph",
-            "text": "Đau đầu 116 Phân loại thuốc trong dược lý học Bảng 8.7: Các đặc điểm nổi bật của thuốc tiêu huyết khối (thuốc tiêu sợi huyết) ADRs Thuốc Cơ chế hoạt động Công dụng Tính năng đặc biệt Kích hoạt Streptokinase Plasminogen – hệ thống tiêu sợi huyết tự nhiên và làm tan cục máu đông/huyết khối. z MI Huyết khối tĩnh mạch sâu nghiêm trọng z PVD z PVD Anistreplase Urokinase \" \" Phản ứng dị ứng, phân giải fibrinogen tPA, Alteplase Duteplase Reteplase Ưu tiên kích hoạt plasminogen liên kết với fibrin."
+            "text": "Đau đầu Bảng 8.7: Các đặc điểm nổi bật của thuốc tiêu huyết khối (thuốc tiêu sợi huyết) ADRs Thuốc Cơ chế hoạt động Công dụng Tính năng đặc biệt Kích hoạt Streptokinase Plasminogen – hệ thống tiêu sợi huyết tự nhiên và làm tan cục máu đông/huyết khối."
+          },
+          {
+            "type": "bullet",
+            "text": "MI Huyết khối tĩnh mạch sâu nghiêm trọng"
+          },
+          {
+            "type": "bullet",
+            "text": "PVD"
+          },
+          {
+            "type": "bullet",
+            "text": "PVD Anistreplase Urokinase \" \" Phản ứng dị ứng, phân giải fibrinogen tPA, Alteplase Duteplase Reteplase Ưu tiên kích hoạt plasminogen liên kết với fibrin."
           },
           {
             "type": "paragraph",
-            "text": "Kháng nguyên Hạ huyết áp, xuất huyết, sốt. Kháng thể chống liên cầu khuẩn trung hòa streptokinase Từ bệnh tan máu beta liên cầu khuẩn Tác dụng kéo dài; được chiết xuất từ nuôi cấy tế bào thận người. \" Ít có xu hướng chảy máu \" Tenecteplase Chảy máu z Tác dụng lâu hơn tPA—chất hoạt hóa plasminogen mô."
+            "text": "Kháng nguyên Hạ huyết áp, xuất huyết, sốt. Kháng thể chống liên cầu khuẩn trung hòa streptokinase Từ bệnh tan máu beta liên cầu khuẩn Tác dụng kéo dài; được chiết xuất từ nuôi cấy tế bào thận người. \" Ít có xu hướng chảy máu \" Tenecteplase Chảy máu"
+          },
+          {
+            "type": "bullet",
+            "text": "Tác dụng lâu hơn tPA—chất hoạt hóa plasminogen mô."
           },
           {
             "type": "paragraph",
@@ -4452,7 +5728,55 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 8.8: Các đặc điểm nổi bật của thuốc chống tiêu sợi huyết ADR Thuốc Cơ chế hoạt động Công dụng axit epsilon aminocaproic (EACA) Epsilon amino caproic acid (EACA) Liên kết với plasminogen và plasmin ngăn chặn sự hoạt hóa plasminogen cục máu đông ổn định Axit tranexamic Giống như EACA Buồn nôn z Tiêu chảy z Diarrhoea Đau đầu chóng mặt z Giddiness Aprotinin Ức chế plasmin; bảo vệ tiểu cầu khỏi tổn thương cơ học — ức chế sự khởi đầu hình thành cục máu đông và tiêu sợi huyết. tiêm tĩnh mạch liều z Buồn nôn, khó tiêu, đỏ kết mạc, phát ban da, hiếm khi gây huyết khối nội mạch. z Quá liều thuốc tiêu huyết khối z Giảm chảy máu trong chấn thương, các thủ thuật phẫu thuật z Ngăn ngừa tái phát các bệnh lý đường tiêu hóa trên chảy máu z PPH, rong kinh nguyên phát z PPH, primary menorrhagia z Chảy máu trong bệnh giảm tiểu cầu z Các thủ thuật nha khoa ở bệnh nhân mắc bệnh máu khó đông Chảy máu cam, chảy máu do chấn thương mắt Tương tự như EACA phù mạch di truyền z Hereditary angioedema Tăng huyết áp Phản ứng dị ứng, huyết khối, độc tính thận quá liều thuốc tiêu sợi huyết Phẫu thuật tim mạch Thuốc Liều khởi đầu Liều duy trì Streptokinase 2,5 lakh đơn vị 100.000 đơn vị/giờ trong khoảng thời gian 24-72 giờ."
+            "text": "Bảng 8.8: Các đặc điểm nổi bật của thuốc chống tiêu sợi huyết ADR Thuốc Cơ chế hoạt động Công dụng axit epsilon aminocaproic (EACA) Epsilon amino caproic acid (EACA) Liên kết với plasminogen và plasmin ngăn chặn sự hoạt hóa plasminogen cục máu đông ổn định Axit tranexamic Giống như EACA Buồn nôn"
+          },
+          {
+            "type": "bullet",
+            "text": "Tiêu chảy"
+          },
+          {
+            "type": "bullet",
+            "text": "Diarrhoea Đau đầu chóng mặt"
+          },
+          {
+            "type": "bullet",
+            "text": "Giddiness Aprotinin Ức chế plasmin; bảo vệ tiểu cầu khỏi tổn thương cơ học — ức chế sự khởi đầu hình thành cục máu đông và tiêu sợi huyết. tiêm tĩnh mạch liều"
+          },
+          {
+            "type": "bullet",
+            "text": "Buồn nôn, khó tiêu, đỏ kết mạc, phát ban da, hiếm khi gây huyết khối nội mạch."
+          },
+          {
+            "type": "bullet",
+            "text": "Quá liều thuốc tiêu huyết khối"
+          },
+          {
+            "type": "bullet",
+            "text": "Giảm chảy máu trong chấn thương, các thủ thuật phẫu thuật"
+          },
+          {
+            "type": "bullet",
+            "text": "Ngăn ngừa tái phát các bệnh lý đường tiêu hóa trên chảy máu"
+          },
+          {
+            "type": "bullet",
+            "text": "PPH, rong kinh nguyên phát"
+          },
+          {
+            "type": "bullet",
+            "text": "PPH, primary menorrhagia"
+          },
+          {
+            "type": "bullet",
+            "text": "Chảy máu trong bệnh giảm tiểu cầu"
+          },
+          {
+            "type": "bullet",
+            "text": "Các thủ thuật nha khoa ở bệnh nhân mắc bệnh máu khó đông Chảy máu cam, chảy máu do chấn thương mắt Tương tự như EACA phù mạch di truyền"
+          },
+          {
+            "type": "bullet",
+            "text": "Hereditary angioedema Tăng huyết áp Phản ứng dị ứng, huyết khối, độc tính thận quá liều thuốc tiêu sợi huyết Phẫu thuật tim mạch Thuốc Liều khởi đầu Liều duy trì Streptokinase 2,5 lakh đơn vị 100.000 đơn vị/giờ trong khoảng thời gian 24-72 giờ."
           },
           {
             "type": "paragraph",
@@ -4523,7 +5847,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tenecteplase có hiệu quả tốt trong số các thuốc làm tan huyết khối nhưng lại đắt hơn. Nên bắt đầu điều trị làm tan huyết khối càng sớm càng tốt để đạt được hiệu quả tái thông mạch thành công. 118 Phân loại thuốc trong dược lý học"
+            "text": "Tenecteplase có hiệu quả tốt trong số các thuốc làm tan huyết khối nhưng lại đắt hơn. Nên bắt đầu điều trị làm tan huyết khối càng sớm càng tốt để đạt được hiệu quả tái thông mạch thành công."
           },
           {
             "type": "subheading",
@@ -4546,8 +5870,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_113.jpg",
             "width": 889,
             "height": 254,
-            "figureCode": "Hình tr.129",
-            "caption": "Hình minh họa trang 129 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 8.10",
+            "caption": "Bảng 8.10: Nồng độ lipid trong huyết tương (mg/dl) <200 <100 Đáng mong muốn >40 (nam), >50 (nữ) <150 Ranh giới 200–239 130–159 – 150–199 >240 >160 >60 >200 Cao Các yếu tố nguy cơ gây bệnh tim mạch vành Liều dùng statin",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -4580,8 +5904,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_116.jpg",
             "width": 907,
             "height": 262,
-            "figureCode": "Hình tr.130",
-            "caption": "Hình minh họa trang 130 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 8.10",
+            "caption": "Bảng 8.10: Nồng độ lipid trong huyết tương (mg/dl) <200 <100 Đáng mong muốn >40 (nam), >50 (nữ) <150 Ranh giới 200–239 130–159 – 150–199 >240 >160 >60 >200 Cao Các yếu tố nguy cơ gây bệnh tim mạch vành Liều dùng statin",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -4605,7 +5929,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "CI trong thai kỳ z Thuốc điều trị đầu tay Ngoài ra, nó còn ức chế sự tăng sinh của cơ trơn động mạch. z Giảm viêm z Được chuyển hóa bởi z Metabolized by CYP 450 — nguy cơ tương tác thuốc liên quan với các chất cảm ứng enzyme Tăng mức HDL, Mà còn Tăng lipid máu 600 mg mỗi ngày Ức chế đông máu và thúc đẩy tiêu huyết khối — hữu ích trong bệnh tim mạch vành, tránh sử dụng ở bệnh nhân suy thận và suy gan."
+            "text": "CI trong thai kỳ:"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc điều trị đầu tay Ngoài ra, nó còn ức chế sự tăng sinh của cơ trơn động mạch."
+          },
+          {
+            "type": "bullet",
+            "text": "Giảm viêm"
+          },
+          {
+            "type": "bullet",
+            "text": "Được chuyển hóa bởi"
+          },
+          {
+            "type": "bullet",
+            "text": "Metabolized by CYP 450 — nguy cơ tương tác thuốc liên quan với các chất cảm ứng enzyme Tăng mức HDL, Mà còn Tăng lipid máu 600 mg mỗi ngày Ức chế đông máu và thúc đẩy tiêu huyết khối — hữu ích trong bệnh tim mạch vành, tránh sử dụng ở bệnh nhân suy thận và suy gan."
           },
           {
             "type": "paragraph",
@@ -4613,7 +5953,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tác dụng kéo dài Rối loạn chức năng gan, viêm cơ HDL, LDL Đỏ mặt, khó tiêu, khô da 122 Phân loại thuốc trong dược lý học Điều kiện Ghi chú Bệnh hạ lipid máu, tăng Bảng 8.12: Điều trị chứng tăng lipid máu Thực hiện cách nhau 4 giờ. cholesterol máu gia đình, statin + nhựa BAB, tăng cholesterol máu gia Nguy cơ mắc bệnh cơ cao hơn đình, statin + fenofibrate, bệnh bạch cầu tế bào lông nguyên phát, bệnh Statin + ezetimibe Sự phối hợp tốt bạch cầu tế bào lông gia đình, bệnh Statin + Niacin Hiệu quả bạch cầu tế bào lông kết hợp gia đình. Bệnh HCL kết hợp gia đình Fibrate + nhựa BAB nguy cơ mắc sỏi mật Bệnh HCL kết hợp gia đình BAB + niacin Dòng thứ hai HCL nặng Statin + nhựa + niacin và ezetimibe. Cần giảm liều mỗi loại thuốc."
+            "text": "Tác dụng kéo dài Rối loạn chức năng gan, viêm cơ HDL, LDL Đỏ mặt, khó tiêu, khô da Điều kiện Ghi chú Bệnh hạ lipid máu, tăng Bảng 8.12: Điều trị chứng tăng lipid máu Thực hiện cách nhau 4 giờ. cholesterol máu gia đình, statin + nhựa BAB, tăng cholesterol máu gia Nguy cơ mắc bệnh cơ cao hơn đình, statin + fenofibrate, bệnh bạch cầu tế bào lông nguyên phát, bệnh Statin + ezetimibe Sự phối hợp tốt bạch cầu tế bào lông gia đình, bệnh Statin + Niacin Hiệu quả bạch cầu tế bào lông kết hợp gia đình. Bệnh HCL kết hợp gia đình Fibrate + nhựa BAB nguy cơ mắc sỏi mật Bệnh HCL kết hợp gia đình BAB + niacin Dòng thứ hai HCL nặng Statin + nhựa + niacin và ezetimibe. Cần giảm liều mỗi loại thuốc."
           },
           {
             "type": "paragraph",
@@ -4645,7 +5985,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Thuốc Điều trị Rối loạn Tiêu hóa",
+        "title": "Thuốc Dùng Trong Điều Trị Loét Dạ Dày",
         "blocks": [
           {
             "type": "paragraph",
@@ -4657,7 +5997,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 441,
             "figureCode": "Hình tr.134",
-            "caption": "Hình minh họa trang 134 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Dùng Trong Điều Trị Loét Dạ Dày (tr. 134)",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -4682,8 +6022,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_119.jpg",
             "width": 798,
             "height": 369,
-            "figureCode": "Hình tr.134",
-            "caption": "Hình minh họa trang 134 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 9.1",
+            "caption": "Bảng 9.1: Đặc điểm nổi bật của các loại thuốc dùng trong điều trị loét dạ dày tá tràng Cơ chế tác dụng và liều Nhóm dùng Các chất cơ bản Trung hòa axit dạ dày Độ pH của dịch vị Thuốc kháng axit Hệ thống Natri bicarbonat",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -4755,7 +6095,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Alendronate 126 Phân loại thuốc trong dược lý học So sánh và đối chiếu Promethazine và Ranitidine"
+            "text": "Alendronate So sánh và đối chiếu Promethazine và Ranitidine"
           },
           {
             "type": "paragraph",
@@ -4861,7 +6201,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong trường hợp buồn nôn và nôn do hóa trị liệu kết hợp với các loại thuốc khác. Chất kích thích sự thèm ăn Cảm giác hưng phấn, ảo giác, khó chịu, tăng cảm giác thèm ăn. 128 Phân loại thuốc trong dược lý học"
+            "text": "Trong trường hợp buồn nôn và nôn do hóa trị liệu kết hợp với các loại thuốc khác. Chất kích thích sự thèm ăn Cảm giác hưng phấn, ảo giác, khó chịu, tăng cảm giác thèm ăn."
           },
           {
             "type": "image",
@@ -4905,8 +6245,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_123.jpg",
             "width": 899,
             "height": 285,
-            "figureCode": "Hình tr.139",
-            "caption": "Hình minh họa trang 139 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 9.4",
+            "caption": "Bảng 9.4: Lựa chọn thuốc nhuận tràng 129 Các loại thuốc dùng trong điều trị rối loạn tiêu hóa Điều kiện Thuốc nhuận tràng được ưa chuộng 1. Táo bón chức năng 2. Bệnh Tăng cường chất xơ trong chế độ ăn và uống đủ nước",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -4928,7 +6268,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chất chủ vận 5-HT4 — Thuốc tăng cường nhu động ruột Sự hoạt hóa kênh clorua trong ruột non Sự tiết ra dịch giàu clorua Kích thích nhu động ruột 6. Thuốc đối kháng opioid Methylnaltrexone Alvimopan Thuốc nhuận tràng dạng khối hoặc thuốc làm mềm phân Đầy hơi, chuột rút Chống chỉ định trong thai kỳ Buồn nôn, đau đầu Chặn các thụ thể opioid trong ruột Alvimopan—gây độc cho tim 130 Phân loại thuốc trong dược lý học thuốc chống tiêu chảy"
+            "text": "Chất chủ vận 5-HT4 — Thuốc tăng cường nhu động ruột Sự hoạt hóa kênh clorua trong ruột non Sự tiết ra dịch giàu clorua Kích thích nhu động ruột 6. Thuốc đối kháng opioid Methylnaltrexone Alvimopan Thuốc nhuận tràng dạng khối hoặc thuốc làm mềm phân Đầy hơi, chuột rút Chống chỉ định trong thai kỳ Buồn nôn, đau đầu Chặn các thụ thể opioid trong ruột Alvimopan—gây độc cho tim thuốc chống tiêu chảy"
           },
           {
             "type": "subheading",
@@ -4943,8 +6283,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_124.jpg",
             "width": 619,
             "height": 182,
-            "figureCode": "Hình tr.141",
-            "caption": "Hình minh họa trang 141 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 9.6",
+            "caption": "Bảng 9.6: Thành phần của dung dịch/muối bù nước đường uống (ORS) Natri clorua 2,6 g Kali clorua 1,5 g Natri citrat 2,9 g Glucose 13,5 g Hòa tan trong 1 lít nước đun sôi để nguội. Tổng độ thẩm thấu: 245 mOsm/L Hộp 9.5",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -4998,7 +6338,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2. Thuốc chống co thắt ruột Chất chủ vận opioid Làm chậm quá trình di chuyển của chất chứa trong ruột và tạo điều kiện thuận lợi cho sự hấp thu thức ăn. Codeine z Diphenoxylate z chất chủ vận thụ thể m z Loperamide z Hoạt động chống tiết dịch bổ sung Racecadotril (tiền chất) 3. Các loại thuốc khác Racecadotril Thiorphan (chất ức chế enkephalinase) Enkephalin trong ruột (hoạt tính chống tiết dịch) Điều hòa bài tiết nước và chất điện giải trong trường hợp tiêu chảy mà không làm giảm nhu động ruột. Sinh sôi trong ruột Chế phẩm Lactobacillus Vi khuẩn Lactobacillus acidophilus Vi khuẩn Lactobacillus bào tử sinh bào tử (men vi sinh) Thúc đẩy sự phát triển của hệ vi khuẩn đường ruột và điều chỉnh độ pH trong ruột."
+            "text": "2. Thuốc chống co thắt ruột Chất chủ vận opioid Làm chậm quá trình di chuyển của chất chứa trong ruột và tạo điều kiện thuận lợi cho sự hấp thu thức ăn. Codeine"
+          },
+          {
+            "type": "bullet",
+            "text": "Diphenoxylate z chất chủ vận thụ thể m"
+          },
+          {
+            "type": "bullet",
+            "text": "Loperamide"
+          },
+          {
+            "type": "bullet",
+            "text": "Hoạt động chống tiết dịch bổ sung Racecadotril (tiền chất) 3. Các loại thuốc khác Racecadotril Thiorphan (chất ức chế enkephalinase) Enkephalin trong ruột (hoạt tính chống tiết dịch) Điều hòa bài tiết nước và chất điện giải trong trường hợp tiêu chảy mà không làm giảm nhu động ruột. Sinh sôi trong ruột Chế phẩm Lactobacillus Vi khuẩn Lactobacillus acidophilus Vi khuẩn Lactobacillus bào tử sinh bào tử (men vi sinh) Thúc đẩy sự phát triển của hệ vi khuẩn đường ruột và điều chỉnh độ pH trong ruột."
           },
           {
             "type": "paragraph",
@@ -5006,7 +6358,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thư giãn cơ trơn đường tiêu hóa và giảm đau bụng co thắt Thuốc chống co thắt Các dẫn xuất của atropine Propantheline z z Dicyclomine Drotaverine Ức chế PDE cAMP hoặc cGMP thư giãn cơ trơn Octreotide Chất tương tự tổng hợp của somatostatin Giảm nhu động ruột và tiết dịch Ức chế sự tiết ra của nhiều loại hormone khác nhau, như gastrin, secretin, CCK, GH, insulin, glucagon, 5-HT, polypeptide tuyến tụy và VIP CCK – Cholecystokinin, GH – Hormone tăng trưởng, 5-HT – 5-hydroxytryptamine, VIP – Polypeptide hoạt mạch ruột 131 Các loại thuốc dùng trong điều trị rối loạn tiêu hóa Cơ chế tác dụng Tình trạng hiện tại Điều trị triệu chứng tiêu chảy nhẹ z Là chất bổ trợ z As adjuvant Nên tránh sử dụng trong trường hợp tiêu chảy do nhiễm trùng."
+            "text": "Thư giãn cơ trơn đường tiêu hóa và giảm đau bụng co thắt Thuốc chống co thắt Các dẫn xuất của atropine Propantheline z"
+          },
+          {
+            "type": "bullet",
+            "text": "Dicyclomine Drotaverine Ức chế PDE cAMP hoặc cGMP thư giãn cơ trơn Octreotide Chất tương tự tổng hợp của somatostatin Giảm nhu động ruột và tiết dịch Ức chế sự tiết ra của nhiều loại hormone khác nhau, như gastrin, secretin, CCK, GH, insulin, glucagon, 5-HT, polypeptide tuyến tụy và VIP CCK – Cholecystokinin, GH – Hormone tăng trưởng, 5-HT – 5-hydroxytryptamine, VIP – Polypeptide hoạt mạch ruột 131 Các loại thuốc dùng trong điều trị rối loạn tiêu hóa Cơ chế tác dụng Tình trạng hiện tại Điều trị triệu chứng tiêu chảy nhẹ"
+          },
+          {
+            "type": "bullet",
+            "text": "Là chất bổ trợ"
+          },
+          {
+            "type": "bullet",
+            "text": "As adjuvant Nên tránh sử dụng trong trường hợp tiêu chảy do nhiễm trùng."
           },
           {
             "type": "paragraph",
@@ -5065,7 +6429,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s3",
         "code": "9.3",
-        "title": "Thuốc Điều trị Rối loạn Tiêu hóa — Mục 3",
+        "title": "Patient should be educated regarding proper bowel habits",
         "blocks": [
           {
             "type": "paragraph",
@@ -5077,7 +6441,7 @@ window.BOOK_CHAPTERS = [
             "width": 1065,
             "height": 1100,
             "figureCode": "Hình tr.143",
-            "caption": "Hình minh họa trang 143 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Điều trị Rối loạn Tiêu hóa",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           }
@@ -5095,7 +6459,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư",
+        "title": "Những Điểm Cần Lưu Ý Chung",
         "blocks": [
           {
             "type": "image",
@@ -5103,7 +6467,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 441,
             "figureCode": "Hình tr.144",
-            "caption": "Hình minh họa trang 144 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Những Điểm Cần Lưu Ý Chung (tr. 144)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5137,7 +6501,7 @@ window.BOOK_CHAPTERS = [
             "width": 906,
             "height": 300,
             "figureCode": "Hình tr.144",
-            "caption": "Hình minh họa trang 144 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Những Điểm Cần Lưu Ý Chung (tr. 144)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5157,7 +6521,7 @@ window.BOOK_CHAPTERS = [
             "width": 355,
             "height": 133,
             "figureCode": "Hình tr.145",
-            "caption": "Hình minh họa trang 145 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình 10.1: Phân loại thuốc kháng khuẩn dựa trên cơ chế tác dụng của chúng (tiếp theo) (tr. 145)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5167,7 +6531,7 @@ window.BOOK_CHAPTERS = [
             "width": 322,
             "height": 212,
             "figureCode": "Hình tr.145",
-            "caption": "Hình minh họa trang 145 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình 10.1: Phân loại thuốc kháng khuẩn dựa trên cơ chế tác dụng của chúng (tiếp theo) (tr. 145)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5224,8 +6588,16 @@ window.BOOK_CHAPTERS = [
             "text": "Điều trị ban đầu các trường hợp nhiễm trùng nặng Penicillin + aminoglycoside Cephalosporin + aminoglycoside Penicillin + metronidazole INH + rifampicin + pyrazinamide Ngăn chặn sự xuất hiện của sức chống cự Dapsone + rifampicin bệnh phong Để giảm thiểu tác dụng phụ Amphotericin B + Flucytosine Nhược điểm của phương pháp kết hợp:"
           },
           {
-            "type": "paragraph",
-            "text": "z Nguy cơ độc tính từ mỗi tác nhân z Lựa chọn các chủng kháng thuốc z Selection of resistant strains Sự xuất hiện của các sinh vật kháng nhiều loại thuốc. z chi phí Hóa trị 135 Bảng 10.1: Sự kết hợp của các loại kháng sinh Viêm nội tâm mạc do vi khuẩn Nhiễm trùng Pseudomonas Viêm phổi do Pneumocystis jiroveci Các vi sinh vật sản sinh beta-lactamase, như H. influenzae Bệnh lao Nhiễm trùng ổ bụng, áp xe não, nhiễm trùng đường tiết niệu sinh dục, nhiễm trùng hiếu khí + kỵ khí Nhiễm trùng huyết nặng bệnh lao TB Viêm màng não do nấm Cryptococcus 136 Phân loại thuốc trong dược lý học Bảng 10.2: Các chất kháng khuẩn:"
+            "type": "bullet",
+            "text": "Nguy cơ độc tính từ mỗi tác nhân"
+          },
+          {
+            "type": "bullet",
+            "text": "Lựa chọn các chủng kháng thuốc"
+          },
+          {
+            "type": "bullet",
+            "text": "Selection of resistant strains Sự xuất hiện của các sinh vật kháng nhiều loại thuốc. z chi phí Hóa trị 135 Bảng 10.1: Sự kết hợp của các loại kháng sinh Viêm nội tâm mạc do vi khuẩn Nhiễm trùng Pseudomonas Viêm phổi do Pneumocystis jiroveci Các vi sinh vật sản sinh beta-lactamase, như H. influenzae Bệnh lao Nhiễm trùng ổ bụng, áp xe não, nhiễm trùng đường tiết niệu sinh dục, nhiễm trùng hiếu khí + kỵ khí Nhiễm trùng huyết nặng bệnh lao TB Viêm màng não do nấm Cryptococcus Bảng 10.2: Các chất kháng khuẩn:"
           },
           {
             "type": "image",
@@ -5247,7 +6619,7 @@ window.BOOK_CHAPTERS = [
             "width": 786,
             "height": 264,
             "figureCode": "Hình tr.148",
-            "caption": "Hình minh họa trang 148 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Những Điểm Cần Lưu Ý Chung (tr. 148)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5298,7 +6670,19 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Kết tủa bệnh hồng cầu khổng lồ bệnh thiếu máu ở bệnh nhân thiếu folate Hiếm gặp: Thiếu máu, giảm bạch cầu hạt z Các bước tuần tự của quá trình tổng hợp axit folic Sự kết hợp hiệp đồng z Diệt khuẩn (Hình 10.3) z Sulfonamid ức chế quá trình chuyển hóa PABA thành axit dihydrofolic Trimethoprim ức chế DHFR và ngăn chặn quá trình tổng hợp THF."
+            "text": "Kết tủa bệnh hồng cầu khổng lồ bệnh thiếu máu ở bệnh nhân thiếu folate Hiếm gặp: Thiếu máu, giảm bạch cầu hạt"
+          },
+          {
+            "type": "bullet",
+            "text": "Các bước tuần tự của quá trình tổng hợp axit folic Sự kết hợp hiệp đồng"
+          },
+          {
+            "type": "bullet",
+            "text": "Diệt khuẩn (Hình 10.3)"
+          },
+          {
+            "type": "bullet",
+            "text": "Sulfonamid ức chế quá trình chuyển hóa PABA thành axit dihydrofolic Trimethoprim ức chế DHFR và ngăn chặn quá trình tổng hợp THF."
           },
           {
             "type": "paragraph",
@@ -5349,8 +6733,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_134.jpg",
             "width": 431,
             "height": 231,
-            "figureCode": "Hình tr.150",
-            "caption": "Hình minh họa trang 150 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.5",
+            "caption": "Bảng 10.5: Các đặc điểm nổi bật của một số FQ Thuốc Khả dụng sinh học và các đặc điểm nổi bật khác",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5455,7 +6839,7 @@ window.BOOK_CHAPTERS = [
             "width": 835,
             "height": 319,
             "figureCode": "Hình tr.152",
-            "caption": "Hình minh họa trang 152 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư: Tổng Quan (tr. 152)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5481,7 +6865,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "142 Phân loại thuốc trong dược lý học So sánh và đối chiếu Penicillin G và Amoxicillin Đặc trưng Penicillin G Amoxicillin Tự nhiên Nguồn Bán tổng hợp (Penicillium chrysogenum) Phân bố rộng rãi Bền vững với axit Tính ổn định axit Dễ bị phân hủy bởi axit Phổ kháng khuẩn Hẹp (chủ yếu là Gm +ve) Rộng (Gm +ve và Gm –ve) Đường dùng thuốc Chỉ dùng đường tiêm Đường uống và đường tiêm Thời gian tác dụng Ngắn Dài hơn Plasma t½ 30 phút 2 giờ TID Tần suất sử dụng QID Tiêu chảy Tác dụng phụ nổi bật Dị ứng Kết cấu Có vòng b-lactam Có vòng b-lactam Đúng Đúng Khả năng nhạy cảm với penicillinase Gram dương — Gram dương Gram âm — Gram âm Penicillin hiện vẫn là thuốc điều trị đầu tay cho nhiều loại nhiễm trùng."
+            "text": "So sánh và đối chiếu Penicillin G và Amoxicillin Đặc trưng Penicillin G Amoxicillin Tự nhiên Nguồn Bán tổng hợp (Penicillium chrysogenum) Phân bố rộng rãi Bền vững với axit Tính ổn định axit Dễ bị phân hủy bởi axit Phổ kháng khuẩn Hẹp (chủ yếu là Gm +ve) Rộng (Gm +ve và Gm –ve) Đường dùng thuốc Chỉ dùng đường tiêm Đường uống và đường tiêm Thời gian tác dụng Ngắn Dài hơn Plasma t½ 30 phút 2 giờ TID Tần suất sử dụng QID Tiêu chảy Tác dụng phụ nổi bật Dị ứng Kết cấu Có vòng b-lactam Có vòng b-lactam Đúng Đúng Khả năng nhạy cảm với penicillinase Gram dương — Gram dương Gram âm — Gram âm Penicillin hiện vẫn là thuốc điều trị đầu tay cho nhiều loại nhiễm trùng."
           },
           {
             "type": "paragraph",
@@ -5513,7 +6897,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 391,
             "figureCode": "Hình tr.153",
-            "caption": "Hình minh họa trang 153 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư: Tổng Quan (tr. 153)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5539,7 +6923,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "CA + amox—Dạng uống, tiêm tĩnh mạch CA + ticar—IV Sulb + ampi—IV Tazo + pipera—IV Gm +ve—Gram dương; Gm –ve—Gram âm; CA—axit clavulanic; Sulb—sulbactam; Tazo—Tazobactam 144 Phân loại thuốc trong dược lý học"
+            "text": "CA + amox—Dạng uống, tiêm tĩnh mạch CA + ticar—IV Sulb + ampi—IV Tazo + pipera—IV Gm +ve—Gram dương; Gm –ve—Gram âm; CA—axit clavulanic; Sulb—sulbactam; Tazo—Tazobactam"
           }
         ]
       },
@@ -5570,7 +6954,7 @@ window.BOOK_CHAPTERS = [
             "width": 461,
             "height": 663,
             "figureCode": "Hình tr.155",
-            "caption": "Hình minh họa trang 155 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư: Cephalosporin (tr. 155)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5656,7 +7040,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Được sử dụng trong các bệnh nhiễm trùng da và mô mềm, cũng như viêm phổi mắc phải trong cộng đồng Hóa trị 145 146 Phân loại thuốc trong dược lý học Cephalosporin - Đặc điểm nổi bật Thế hệ Cách chuẩn bị và liều dùng đầu tiên dụng đối với Enterobacter, Klebsiella, E. coli Bảng 10.7: Các đặc điểm nổi bật của các loại cephalosporin quan trọng Khả năng thẩm thấu mô tốt — dự phòng phẫu thuật 0,5 –1 g, mỗi 6–8 giờ."
+            "text": "Được sử dụng trong các bệnh nhiễm trùng da và mô mềm, cũng như viêm phổi mắc phải trong cộng đồng Hóa trị 145 Cephalosporin - Đặc điểm nổi bật Thế hệ Cách chuẩn bị và liều dùng đầu tiên dụng đối với Enterobacter, Klebsiella, E. coli Bảng 10.7: Các đặc điểm nổi bật của các loại cephalosporin quan trọng Khả năng thẩm thấu mô tốt — dự phòng phẫu thuật 0,5 –1 g, mỗi 6–8 giờ."
           },
           {
             "type": "paragraph",
@@ -5707,12 +7091,12 @@ window.BOOK_CHAPTERS = [
             "text": "Đối với nhiễm trùng do vi khuẩn Pseudomonas, hãy thêm thuốc kháng sinh nhóm aminoglycoside. Giống như thế hệ thứ hai cephalosporin Carbacephems Loracarbef Monobactam Aztreonam Pseudomonas và các vi khuẩn Gram âm khác – âm tính, đặc biệt là nhiễm trùng bệnh viện 147 Hóa trị Bảng 10.8: Các đặc điểm nổi bật của kháng sinh beta-lactam không phải penicillin và cephalosporin Buồn nôn, nôn mửa tiêu chảy, phản ứng dị ứng, hiếm khi co giật Imipenem bị bất hoạt bởi dehydropeptidase trong ống thận. Do đó, khi kết hợp với cilastatin - chất ức chế dehydropeptidase kéo dài thời gian bán hủy (t½)."
           },
           {
-            "type": "paragraph",
-            "text": "z Meropenem không bị phân hủy bởi peptidase thận —cilastatin không cần thiết. – Giảm nguy cơ co giật Ertapenem tác dụng kéo dài—tiêm một lần mỗi ngày: gây kích ứng, do đó tiêm bắp với lignocaine 1%."
+            "type": "bullet",
+            "text": "Meropenem không bị phân hủy bởi peptidase thận —cilastatin không cần thiết. – Giảm nguy cơ co giật Ertapenem tác dụng kéo dài—tiêm một lần mỗi ngày: gây kích ứng, do đó tiêm bắp với lignocaine 1%."
           },
           {
-            "type": "paragraph",
-            "text": "z Faropenem—dạng uống."
+            "type": "bullet",
+            "text": "Faropenem—dạng uống."
           },
           {
             "type": "paragraph",
@@ -5735,7 +7119,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s5",
         "code": "10.5",
-        "title": "Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư — Mục 5",
+        "title": "Kháng Sinh Phổ Rộng",
         "blocks": [
           {
             "type": "subheading",
@@ -5755,7 +7139,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phổ kháng khuẩn—phổ rộng Vi khuẩn Gram dương Vi khuẩn Gram âm Vi khuẩn Rickettsia Chlamydia Mycoplasma Một số động vật nguyên sinh 148 Phân loại thuốc trong dược lý học"
+            "text": "Phổ kháng khuẩn—phổ rộng Vi khuẩn Gram dương Vi khuẩn Gram âm Vi khuẩn Rickettsia Chlamydia Mycoplasma Một số động vật nguyên sinh"
           },
           {
             "type": "subheading",
@@ -5766,8 +7150,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_142.jpg",
             "width": 591,
             "height": 201,
-            "figureCode": "Hình tr.159",
-            "caption": "Hình minh họa trang 159 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.9",
+            "caption": "Bảng 10.9: Tóm tắt các loại kháng sinh phổ rộng và aminoglycoside Thuốc và cơ chế tác dụng Tác dụng phụ Tetracycline Công dụng Tính năng đặc biệt Gắn vào vị trí A của tiểu đơn vị ribosome 30S. Ngăn chặn sự gắn kết của",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5786,8 +7170,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_144.jpg",
             "width": 381,
             "height": 308,
-            "figureCode": "Hình tr.159",
-            "caption": "Hình minh họa trang 159 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.9",
+            "caption": "Bảng 10.9: Tóm tắt các loại kháng sinh phổ rộng và aminoglycoside Thuốc và cơ chế tác dụng Tác dụng phụ Tetracycline Công dụng Tính năng đặc biệt Gắn vào vị trí A của tiểu đơn vị ribosome 30S. Ngăn chặn sự gắn kết của",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5819,7 +7203,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "150 Phân loại thuốc trong dược lý học So sánh và đối chiếu Tetracycline và Doxycycline Đặc trưng Tetracycline Doxycycline Nguồn Bán tổng hợp Bán tổng hợp Hấp thu qua đường ruột Chưa hoàn Hoàn thành thành 75% 95% Khả dụng sinh học Độ hòa tan lipid Thấp Cao Plasma t½ Liều ngắn (8–10 giờ) Dài (18–24 giờ) Liều lượng và tần suất sử 500 mg mỗi 6 giờ dụng 200 mg (liều duy nhất, 100 mg mỗi ngày từ ngày thứ 2) Đường bài tiết Ruột Quả thận Không an toàn An toàn An toàn khi sử dụng thuốc cho bệnh nhân suy thận Ức chế hệ vi khuẩn đường ruột Có ý nghĩa Thấp Thấp Độc tính quang học Cao"
+            "text": "So sánh và đối chiếu Tetracycline và Doxycycline Đặc trưng Tetracycline Doxycycline Nguồn Bán tổng hợp Bán tổng hợp Hấp thu qua đường ruột Chưa hoàn Hoàn thành thành 75% 95% Khả dụng sinh học Độ hòa tan lipid Thấp Cao Plasma t½ Liều ngắn (8–10 giờ) Dài (18–24 giờ) Liều lượng và tần suất sử 500 mg mỗi 6 giờ dụng 200 mg (liều duy nhất, 100 mg mỗi ngày từ ngày thứ 2) Đường bài tiết Ruột Quả thận Không an toàn An toàn An toàn khi sử dụng thuốc cho bệnh nhân suy thận Ức chế hệ vi khuẩn đường ruột Có ý nghĩa Thấp Thấp Độc tính quang học Cao"
           },
           {
             "type": "subheading",
@@ -5843,7 +7227,7 @@ window.BOOK_CHAPTERS = [
             "width": 523,
             "height": 226,
             "figureCode": "Hình tr.161",
-            "caption": "Hình minh họa trang 161 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Kháng Sinh Phổ Rộng (tr. 161)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -5875,14 +7259,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "152 Phân loại thuốc trong dược lý học So sánh và đối chiếu Amoxicillin và Gentamicin Đặc trưng Gentamicin Amoxicillin, một Hoá học Aminoglycoside loại kháng sinh beta-lactam, Nguồn Bán tổng hợp Thành phần tự nhiên — từ Micromonospora purpurea Rộng—Gm +ve và Phổ kháng khuẩn Vi sinh vật Gram âm Cơ chế tác dụng Ức chế quá trình tổng hợp thành tế bào Ức chế quá trình tổng hợp protein Hấp thu qua đường ruột Hấp thụ tốt Không được hấp thụ Đường dùng thuốc Miệng Đường tiêm Khối lượng phân phối Bé nhỏ Lớn Tác dụng phụ nổi bật Tiêu chảy, phản ứng dị ứng Độc tính đối với tai, độc tính đối với thận Diệt khuẩn Diệt khuẩn Hành động chính Gm +ve—Gram dương, Gm –ve—Gram âm."
+            "text": "So sánh và đối chiếu Amoxicillin và Gentamicin Đặc trưng Gentamicin Amoxicillin, một Hoá học Aminoglycoside loại kháng sinh beta-lactam, Nguồn Bán tổng hợp Thành phần tự nhiên — từ Micromonospora purpurea Rộng—Gm +ve và Phổ kháng khuẩn Vi sinh vật Gram âm Cơ chế tác dụng Ức chế quá trình tổng hợp thành tế bào Ức chế quá trình tổng hợp protein Hấp thu qua đường ruột Hấp thụ tốt Không được hấp thụ Đường dùng thuốc Miệng Đường tiêm Khối lượng phân phối Bé nhỏ Lớn Tác dụng phụ nổi bật Tiêu chảy, phản ứng dị ứng Độc tính đối với tai, độc tính đối với thận Diệt khuẩn Diệt khuẩn Hành động chính Gm +ve—Gram dương, Gm –ve—Gram âm."
           }
         ]
       },
       {
         "id": "u10_s6",
         "code": "10.6",
-        "title": "Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư — Mục 6",
+        "title": "Macrolide Và Các Chất Kháng Khuẩn Khác",
         "blocks": [
           {
             "type": "subheading",
@@ -5928,7 +7312,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhiễm trùng MRSA, viêm nội tâm mạc do Enterococcus, nhiễm trùng phế cầu khuẩn kháng penicillin, viêm đại tràng giả màng do C. difficile Vanco— dùng đường tĩnh mạch (không hấp thu qua đường uống), Telavancin— Liều dùng một lần Teicoplanin—được dùng Tiêm bắp/tiêm tĩnh mạch; ít độc hơn, thời gian bán thải - 70 giờ Dalbavancin— thời gian bán thải dài—6–11 ngày Ramoplanin - hữu ích cho vi khuẩn Enterococcus và Clostridium difficile. (Tiếp theo...) 154 Phân loại thuốc trong dược lý học Bảng 10.11: Các đặc điểm nổi bật của macrolide và các loại kháng sinh khác (Tiếp theo...) Tên Cơ chế tác dụng Tác dụng phụ Công dụng Tính năng đặc biệt thuốc kháng sinh polypeptide ví dụ như polymyxin colistin Có tác dụng diệt khuẩn; làm thay đổi tính thấm của màng tế bào gây rò rỉ chất bên trong tế bào."
+            "text": "Nhiễm trùng MRSA, viêm nội tâm mạc do Enterococcus, nhiễm trùng phế cầu khuẩn kháng penicillin, viêm đại tràng giả màng do C. difficile Vanco— dùng đường tĩnh mạch (không hấp thu qua đường uống), Telavancin— Liều dùng một lần Teicoplanin—được dùng Tiêm bắp/tiêm tĩnh mạch; ít độc hơn, thời gian bán thải - 70 giờ Dalbavancin— thời gian bán thải dài—6–11 ngày Ramoplanin - hữu ích cho vi khuẩn Enterococcus và Clostridium difficile. (Tiếp theo...) Bảng 10.11: Các đặc điểm nổi bật của macrolide và các loại kháng sinh khác (Tiếp theo...) Tên Cơ chế tác dụng Tác dụng phụ Công dụng Tính năng đặc biệt thuốc kháng sinh polypeptide ví dụ như polymyxin colistin Có tác dụng diệt khuẩn; làm thay đổi tính thấm của màng tế bào gây rò rỉ chất bên trong tế bào."
           },
           {
             "type": "paragraph",
@@ -6004,7 +7388,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khả dụng sinh học 100% — do đó liều dùng đường uống và đường tĩnh mạch là như nhau. Vancomycin Vancomycin—liều lượng nên được giảm ở bệnh nhân suy thận. 156 Phân loại thuốc trong dược lý học Bảng 10.13: Thuốc được sử dụng trong một số bệnh lây truyền qua đường tình dục phổ biến Sự đối đãi Thay thế bệnh lây truyền qua đường tình dục PP 6L tiêm bắp, mỗi ngày × 10 ngày 1. Bệnh giang mai Ben. Penicillin 2,4 MU, tiêm bắp liều duy nhất 2. Bệnh lậu a. Đơn giản Ciprofloxacin 500 mg, dùng đường uống; liều duy nhất Ceftriaxone 250 mg, tiêm bắp liều duy nhất Cefixime 400 mg, liều uống duy nhất b."
+            "text": "Khả dụng sinh học 100% — do đó liều dùng đường uống và đường tĩnh mạch là như nhau. Vancomycin Vancomycin—liều lượng nên được giảm ở bệnh nhân suy thận. Bảng 10.13: Thuốc được sử dụng trong một số bệnh lây truyền qua đường tình dục phổ biến Sự đối đãi Thay thế bệnh lây truyền qua đường tình dục PP 6L tiêm bắp, mỗi ngày × 10 ngày 1. Bệnh giang mai Ben. Penicillin 2,4 MU, tiêm bắp liều duy nhất 2. Bệnh lậu a. Đơn giản Ciprofloxacin 500 mg, dùng đường uống; liều duy nhất Ceftriaxone 250 mg, tiêm bắp liều duy nhất Cefixime 400 mg, liều uống duy nhất b."
           },
           {
             "type": "paragraph",
@@ -6019,7 +7403,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s7",
         "code": "10.7",
-        "title": "Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư — Mục 7",
+        "title": "Hóa Trị Liệu Bệnh Lao",
         "blocks": [
           {
             "type": "paragraph",
@@ -6027,7 +7411,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cotrimoxazole 2 viên/ngày, 3-4 tuần. Nhiễm trùng kỵ khí Metronidazole Clindamycin Chloramphenicol z Cefotaxime, ceftizoxime z Cefotaxime, ceftizoxime z Carbapenems Ampicillin + Sulbactam z Piperacillin + Tazobactam z Piperacillin + Tazobactam z Pyrimethamine + clindamycin + axit folinic Các loại thuốc được sử dụng trong điều trị bệnh thương hàn Hóa trị 157 Tỷ lệ mắc bệnh thương hàn hoặc sốt ruột do vi khuẩn Salmonella typhimurium gây ra đang gia tăng và cần được điều trị kịp thời để tránh các biến chứng. Việc lựa chọn kháng sinh phụ thuộc vào độ nhạy cảm của vi sinh vật. Thuốc dùng trong điều trị theo kinh nghiệm"
+            "text": "Cotrimoxazole 2 viên/ngày, 3-4 tuần. Nhiễm trùng kỵ khí Metronidazole Clindamycin Chloramphenicol"
+          },
+          {
+            "type": "bullet",
+            "text": "Cefotaxime, ceftizoxime"
+          },
+          {
+            "type": "bullet",
+            "text": "Carbapenems Ampicillin + Sulbactam"
+          },
+          {
+            "type": "bullet",
+            "text": "Piperacillin + Tazobactam"
+          },
+          {
+            "type": "bullet",
+            "text": "Pyrimethamine + clindamycin + axit folinic Các loại thuốc được sử dụng trong điều trị bệnh thương hàn Hóa trị 157 Tỷ lệ mắc bệnh thương hàn hoặc sốt ruột do vi khuẩn Salmonella typhimurium gây ra đang gia tăng và cần được điều trị kịp thời để tránh các biến chứng. Việc lựa chọn kháng sinh phụ thuộc vào độ nhạy cảm của vi sinh vật. Thuốc dùng trong điều trị theo kinh nghiệm"
           },
           {
             "type": "bullet",
@@ -6070,12 +7470,16 @@ window.BOOK_CHAPTERS = [
             "text": "Ceftriaxone 2–3 g/ngày tiêm tĩnh mạch"
           },
           {
+            "type": "paragraph",
+            "text": "Azithromycin 1g/ngày đường uống Bảng 10.15: Lựa chọn kháng sinh được khuyến nghị trong điều trị một số bệnh nhiễm trùng thông thường Vi sinh vật Chẩn đoán lâm sàng Thuốc thay thế Thuốc được ưu tiên lựa chọn Vi sinh vật Gram dương Nhóm A Liên cầu khuẩn Viêm họng, Viêm tai giữa, viêm xoang, viêm mô tế bào, viêm quầng da, chốc lở, nhiễm trùng huyết Nhóm B Liên cầu khuẩn Tụ cầu vàng Nhiễm trùng huyết, viêm nội tâm mạc, viêm màng não Nhọt, viêm mô tế bào, nhiễm khuẩn huyết, viêm tủy xương, viêm phổi nhạy cảm với Methicillin Cloxacillin hoặc dicloxacillin"
+          },
+          {
             "type": "bullet",
-            "text": "Azithromycin 1g/ngày đường uống Bảng 10.15: Lựa chọn kháng sinh được khuyến nghị trong điều trị một số bệnh nhiễm trùng thông thường Vi sinh vật Chẩn đoán lâm sàng Thuốc thay thế Thuốc được ưu tiên lựa chọn Vi sinh vật Gram dương Nhóm A Liên cầu khuẩn Viêm họng, Viêm tai giữa, viêm xoang, viêm mô tế bào, viêm quầng da, chốc lở, nhiễm trùng huyết Nhóm B Liên cầu khuẩn Tụ cầu vàng Nhiễm trùng huyết, viêm nội tâm mạc, viêm màng não Nhọt, viêm mô tế bào, nhiễm khuẩn huyết, viêm tủy xương, viêm phổi nhạy cảm với Methicillin Cloxacillin hoặc dicloxacillin z Methicillin sensitive Cloxacillin or dicloxacillin Kháng Methicillin Phế cầu khuẩn Viêm phổi, viêm xoang, viêm tai giữa, viêm nội tâm mạc, viêm màng não Kháng penicillin Ceftriaxone cefotaxime vancomycin Penicillin hoặc amoxicillin Erythromycin, một loại kháng sinh cephalosporin thế hệ đầu tiên Ampicillin hoặc penicillin + một aminoglycoside Một loại kháng sinh cephalosporin thế hệ đầu tiên Một thế hệ đầu tiên cephalosporin hoặc vancomycin Linezolid Vancomycin Quinupristine dalfopristine, minocycline, daptomycin, tigecycline Penicillin G Amoxicillin Một loại kháng sinh cephalosporin thế hệ đầu tiên Clindamycin Vi khuẩn đường ruột Viêm nội tâm mạc Penicillin G + gentamicin Vancomycin + gentamicin Vi khuẩn Corynebacterium bệnh bạch hầu Bệnh bạch hầu Erythromycin Một loại kháng sinh cephalosporin thế hệ đầu tiên Clindamycin (Tiếp theo...) 158 Phân loại thuốc trong dược lý học Bảng 10.15: Lựa chọn kháng sinh được khuyến nghị trong điều trị một số bệnh nhiễm trùng thông thường (Tiếp theo...) Vi sinh vật Chẩn đoán lâm sàng Thuốc được ưu tiên lựa chọn Thuốc thay thế Clostridium tetani Uốn ván Penicillin G Clindamycin Doxycycline Viêm đại tràng giả Metronidazole Vi khuẩn Clostridium difficile màng Penicillin G Hoại tử khí do Clostridium perfringens Ceftizoxime, Cefoxitine Chloramphenicol Doxycycline B Ho gà Ho gà Azithromycin clarithromycin Vi khuẩn than Penicillin G Mụn mủ ác tính, viêm phổi Vi khuẩn Gram âm Bệnh lậu Bệnh lậu, viêm vùng chậu Vi khuẩn gây viêm màng não Viêm màng não Trạng thái nhà mạng Vi khuẩn Escherichia coli Norfloxacin Nhiễm trùng đường tiết niệu Ciprofloxacin Cotrimoxazole Proteus mirabilis Nhiễm trùng đường tiết niệu Nhiễm trùng huyết và các bệnh nhiễm trùng khác Nhiễm trùng đường tiết niệu do Pseudomonas aeruginosa Piperacillin/carbenicillin aminoglycoside Ciprofloxacin/imipenem Klebsiella pneumoniae Nhiễm trùng đường tiết niệu Viêm phổi Vi khuẩn Salmonella Sốt thương hàn, nhiễm trùng huyết Vancomycin Bacitracin Cotrimoxazole Erythromycin Doxycycline Một loại kháng sinh cephalosporin thế hệ đầu tiên Ceftriaxone Doxycycline Gentamicin Azithromycin Ceftriaxone Cefotaxime Rifampicin Penicillin G Chloramphenicol Minocycline Ampicillin + gentamicin; Amoxicillin + axit clavulinic; aztreonam Ampicillin Cephalosporin thế hệ I hoặc II Một loại cephalosporin Gentamicin/ cotrimoxazole Ciprofloxacin Amoxicillin Aztreonam, Cefepine Ceftazidime Một loại cephalosporin + gentamicin Mezlochillin/piperacillin Imipenem, một loại kháng sinh aminoglycoside."
+            "text": "Methicillin sensitive Cloxacillin or dicloxacillin Kháng Methicillin Phế cầu khuẩn Viêm phổi, viêm xoang, viêm tai giữa, viêm nội tâm mạc, viêm màng não Kháng penicillin Ceftriaxone cefotaxime vancomycin Penicillin hoặc amoxicillin Erythromycin, một loại kháng sinh cephalosporin thế hệ đầu tiên Ampicillin hoặc penicillin + một aminoglycoside Một loại kháng sinh cephalosporin thế hệ đầu tiên Một thế hệ đầu tiên cephalosporin hoặc vancomycin Linezolid Vancomycin Quinupristine dalfopristine, minocycline, daptomycin, tigecycline Penicillin G Amoxicillin Một loại kháng sinh cephalosporin thế hệ đầu tiên Clindamycin Vi khuẩn đường ruột Viêm nội tâm mạc Penicillin G + gentamicin Vancomycin + gentamicin Vi khuẩn Corynebacterium bệnh bạch hầu Bệnh bạch hầu Erythromycin Một loại kháng sinh cephalosporin thế hệ đầu tiên Clindamycin (Tiếp theo...) Bảng 10.15: Lựa chọn kháng sinh được khuyến nghị trong điều trị một số bệnh nhiễm trùng thông thường (Tiếp theo...) Vi sinh vật Chẩn đoán lâm sàng Thuốc được ưu tiên lựa chọn Thuốc thay thế Clostridium tetani Uốn ván Penicillin G Clindamycin Doxycycline Viêm đại tràng giả Metronidazole Vi khuẩn Clostridium difficile màng Penicillin G Hoại tử khí do Clostridium perfringens Ceftizoxime, Cefoxitine Chloramphenicol Doxycycline B Ho gà Ho gà Azithromycin clarithromycin Vi khuẩn than Penicillin G Mụn mủ ác tính, viêm phổi Vi khuẩn Gram âm Bệnh lậu Bệnh lậu, viêm vùng chậu Vi khuẩn gây viêm màng não Viêm màng não Trạng thái nhà mạng Vi khuẩn Escherichia coli Norfloxacin Nhiễm trùng đường tiết niệu Ciprofloxacin Cotrimoxazole Proteus mirabilis Nhiễm trùng đường tiết niệu Nhiễm trùng huyết và các bệnh nhiễm trùng khác Nhiễm trùng đường tiết niệu do Pseudomonas aeruginosa Piperacillin/carbenicillin aminoglycoside Ciprofloxacin/imipenem Klebsiella pneumoniae Nhiễm trùng đường tiết niệu Viêm phổi Vi khuẩn Salmonella Sốt thương hàn, nhiễm trùng huyết Vancomycin Bacitracin Cotrimoxazole Erythromycin Doxycycline Một loại kháng sinh cephalosporin thế hệ đầu tiên Ceftriaxone Doxycycline Gentamicin Azithromycin Ceftriaxone Cefotaxime Rifampicin Penicillin G Chloramphenicol Minocycline Ampicillin + gentamicin; Amoxicillin + axit clavulinic; aztreonam Ampicillin Cephalosporin thế hệ I hoặc II Một loại cephalosporin Gentamicin/ cotrimoxazole Ciprofloxacin Amoxicillin Aztreonam, Cefepine Ceftazidime Một loại cephalosporin + gentamicin Mezlochillin/piperacillin Imipenem, một loại kháng sinh aminoglycoside."
           },
           {
             "type": "paragraph",
-            "text": "Một loại fluoroquinolone Piperacillin Aztreonam Amoxicillin + axit clavulinic Ceftriaxone Azithromycin Chloramphenicol Ampicillin Cotrimoxazole (Tiếp theo...) 159 Hóa trị Bảng 10.15: Lựa chọn kháng sinh được khuyến nghị trong điều trị một số bệnh nhiễm trùng thông thường (Tiếp theo...) Vi sinh vật Chẩn đoán lâm sàng Thuốc thay thế Thuốc được ưu tiên lựa chọn Viêm dạ dày ruột Shigella Ciprofloxacin/norfloxacin Ceftrioxone Viêm xoang Haemophilusenzae, viêm phổi, viêm tai giữa Viêm màng não Viêm nắp thanh quản Bệnh hạ cam Ceftriaxone Haemophilus ducreyi Azithromycin Brucella Bệnh Brucellosis Doxycycline + rifampicin Cotrimoxazole Gentamicin Chloramphenicol Yersenia pestis Doxycycline + Bệnh dịch hạch streptomycin Ciprofloxacin Vi khuẩn Vibrio cholerae Bệnh tả Cotrimoxazole Doxycycline Campylobacter jejuni Viêm ruột Azithromycin Doxycycline Treponema pallidum Penicillin G Ceftriaxone bệnh giang mai Doxycycline Bệnh Weil Vi khuẩn Leptospira Viêm màng não Viêm phổi Azithromycin + rifampicin Vi khuẩn Legionella Ciprofloxacin Người khác Viêm phổi không điển hình Erythromycin Doxycycline Mycoplasma pneumoniae Vi khuẩn Rickettsia Sốt thương hàn, sốt Q sốt phát ban Rocky Mountain, sốt phát ban do ve rận Chlamydia trachomatis Bệnh u hạt bạch huyết sinh dục, bệnh đau mắt hột, Viêm kết mạc thể vùi, Viêm niệu đạo Chlamydia psittaci Bệnh Psittacosis Doxycycline Chloramphenicol Viêm phổi do Chlamydia pneumoniae Doxycycline Erythromycin Cotrimoxazole Ampicillin Azithromycin Amoxicillin + axit clavulinic Cotrimoxazole Levofloxacin Azithromycin Ceftrioxone Ceftriaxone Chloramphenicol Ampicillin + sulbactam Ciprofloxacin Erythromycin Doxycycline Chloramphenicol Penicillin G Doxycycline Erythromycin Clarithromycin Doxycycline Azithromycin Clarithromycin, quinolone Doxycycline Azithromycin Chloramphenicol Doxycycline Azithromycin Erythromycin Clindamycin Clarithromycin Azithromycin Pneumocystis jiroveci Viêm phổi Cotrimoxazole Atovaquone Trimethoprim + dapsone 160 Phân loại thuốc trong dược lý học"
+            "text": "Một loại fluoroquinolone Piperacillin Aztreonam Amoxicillin + axit clavulinic Ceftriaxone Azithromycin Chloramphenicol Ampicillin Cotrimoxazole (Tiếp theo...) 159 Hóa trị Bảng 10.15: Lựa chọn kháng sinh được khuyến nghị trong điều trị một số bệnh nhiễm trùng thông thường (Tiếp theo...) Vi sinh vật Chẩn đoán lâm sàng Thuốc thay thế Thuốc được ưu tiên lựa chọn Viêm dạ dày ruột Shigella Ciprofloxacin/norfloxacin Ceftrioxone Viêm xoang Haemophilusenzae, viêm phổi, viêm tai giữa Viêm màng não Viêm nắp thanh quản Bệnh hạ cam Ceftriaxone Haemophilus ducreyi Azithromycin Brucella Bệnh Brucellosis Doxycycline + rifampicin Cotrimoxazole Gentamicin Chloramphenicol Yersenia pestis Doxycycline + Bệnh dịch hạch streptomycin Ciprofloxacin Vi khuẩn Vibrio cholerae Bệnh tả Cotrimoxazole Doxycycline Campylobacter jejuni Viêm ruột Azithromycin Doxycycline Treponema pallidum Penicillin G Ceftriaxone bệnh giang mai Doxycycline Bệnh Weil Vi khuẩn Leptospira Viêm màng não Viêm phổi Azithromycin + rifampicin Vi khuẩn Legionella Ciprofloxacin Người khác Viêm phổi không điển hình Erythromycin Doxycycline Mycoplasma pneumoniae Vi khuẩn Rickettsia Sốt thương hàn, sốt Q sốt phát ban Rocky Mountain, sốt phát ban do ve rận Chlamydia trachomatis Bệnh u hạt bạch huyết sinh dục, bệnh đau mắt hột, Viêm kết mạc thể vùi, Viêm niệu đạo Chlamydia psittaci Bệnh Psittacosis Doxycycline Chloramphenicol Viêm phổi do Chlamydia pneumoniae Doxycycline Erythromycin Cotrimoxazole Ampicillin Azithromycin Amoxicillin + axit clavulinic Cotrimoxazole Levofloxacin Azithromycin Ceftrioxone Ceftriaxone Chloramphenicol Ampicillin + sulbactam Ciprofloxacin Erythromycin Doxycycline Chloramphenicol Penicillin G Doxycycline Erythromycin Clarithromycin Doxycycline Azithromycin Clarithromycin, quinolone Doxycycline Azithromycin Chloramphenicol Doxycycline Azithromycin Erythromycin Clindamycin Clarithromycin Azithromycin Pneumocystis jiroveci Viêm phổi Cotrimoxazole Atovaquone Trimethoprim + dapsone"
           },
           {
             "type": "subheading",
@@ -6099,7 +7503,7 @@ window.BOOK_CHAPTERS = [
             "width": 687,
             "height": 391,
             "figureCode": "Hình tr.171",
-            "caption": "Hình minh họa trang 171 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Hóa Trị Liệu Bệnh Lao (tr. 171)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6139,7 +7543,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cần thực hiện các xét nghiệm chức năng gan trước khi điều trị. Nồng độ dịch não tủy tốt Viêm dây thần kinh thị giác Giảm thị lực Chứng mù đỏ-xanh; Buồn nôn, chán ăn, đau đầu, sốt, phản ứng dị ứng Giảm liều ở bệnh nhân suy thận; cần theo dõi khả năng nhận biết màu sắc. – Tránh dùng cho trẻ em – bài tiết qua thận của axit uric; Vượt qua BBB 162 Phân loại thuốc trong dược lý học Bảng 10.17: Thuốc chống lao thế hệ hai và liều lượng theo từng nhóm cân nặng STT Thuốc 16–29 kg 30–45 kg 46–70 kg >70 kg 1. Levofloxacin (Lfx) 250 mg 750 mg 1000 mg 1000 mg 2. Moxifloxacin (Mfx) 200 mg 400 mg 400 mg 400 mg 3."
+            "text": "Cần thực hiện các xét nghiệm chức năng gan trước khi điều trị. Nồng độ dịch não tủy tốt Viêm dây thần kinh thị giác Giảm thị lực Chứng mù đỏ-xanh; Buồn nôn, chán ăn, đau đầu, sốt, phản ứng dị ứng Giảm liều ở bệnh nhân suy thận; cần theo dõi khả năng nhận biết màu sắc. – Tránh dùng cho trẻ em – bài tiết qua thận của axit uric; Vượt qua BBB Bảng 10.17: Thuốc chống lao thế hệ hai và liều lượng theo từng nhóm cân nặng STT Thuốc 16–29 kg 30–45 kg 46–70 kg >70 kg 1. Levofloxacin (Lfx) 250 mg 750 mg 1000 mg 1000 mg 2. Moxifloxacin (Mfx) 200 mg 400 mg 400 mg 400 mg 3."
           },
           {
             "type": "paragraph",
@@ -6224,7 +7628,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các loại thuốc khác: Ofloxacin, minocycline, clarithromycin có tác dụng diệt khuẩn đối với M. leprae và được thử nghiệm trong các phác đồ phối hợp. 164 Phân loại thuốc trong dược lý học Phản ứng trong bệnh phong Phản ứng viêm cấp tính do cơ chế miễn dịch gây ra bởi các bệnh nhiễm trùng cấp tính, căng thẳng, lo âu và điều trị bằng dapsone. • Các phản ứng đảo ngược được thấy trong bệnh phong thể củ là các phản ứng quá mẫn chậm, qua trung gian tế bào đối với... kháng nguyên của M. leprae, – Điều trị bằng glucocorticoid hoặc clofazimine—prednisolone 40–60 mg mỗi ngày trong 2 tuần và giảm dần."
+            "text": "Các loại thuốc khác: Ofloxacin, minocycline, clarithromycin có tác dụng diệt khuẩn đối với M. leprae và được thử nghiệm trong các phác đồ phối hợp. Phản ứng trong bệnh phong Phản ứng viêm cấp tính do cơ chế miễn dịch gây ra bởi các bệnh nhiễm trùng cấp tính, căng thẳng, lo âu và điều trị bằng dapsone. • Các phản ứng đảo ngược được thấy trong bệnh phong thể củ là các phản ứng quá mẫn chậm, qua trung gian tế bào đối với... kháng nguyên của M. leprae, – Điều trị bằng glucocorticoid hoặc clofazimine—prednisolone 40–60 mg mỗi ngày trong 2 tuần và giảm dần."
           },
           {
             "type": "paragraph",
@@ -6243,7 +7647,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s9",
         "code": "10.9",
-        "title": "Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư — Mục 9",
+        "title": "Thuốc Chống Nấm",
         "blocks": [
           {
             "type": "subheading",
@@ -6270,8 +7674,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_152.jpg",
             "width": 902,
             "height": 402,
-            "figureCode": "Hình tr.176",
-            "caption": "Hình minh họa trang 176 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.23",
+            "caption": "Bảng 10.23: Các đặc điểm nổi bật của thuốc kháng nấm Cơ chế tác dụng Dược động học Tác dụng phụ Thuốc Công dụng Amphotericin Truyền tĩnh mạch; B chế phẩm lipid Amphotericin Ít có khả năng liên kết với màng tế bào người",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6287,7 +7691,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "166 Phân loại thuốc trong dược lý học Bảng 10.23: Các đặc điểm nổi bật của thuốc kháng nấm Cơ chế tác dụng Dược động học Tác dụng phụ Thuốc Công dụng Amphotericin Truyền tĩnh mạch; B chế phẩm lipid Amphotericin Ít có khả năng liên kết với màng tế bào người và do đó ít độc hại hơn nhưng lại đắt hơn. Liên kết Ergosterol trong nấm Màng tế bào Tạo ra các lỗ nhỏ trên màng tế bào Các chất bên trong tế bào bị rò rỉ ra ngoài."
+            "text": "Bảng 10.23: Các đặc điểm nổi bật của thuốc kháng nấm Cơ chế tác dụng Dược động học Tác dụng phụ Thuốc Công dụng Amphotericin Truyền tĩnh mạch; B chế phẩm lipid Amphotericin Ít có khả năng liên kết với màng tế bào người và do đó ít độc hại hơn nhưng lại đắt hơn. Liên kết Ergosterol trong nấm Màng tế bào Tạo ra các lỗ nhỏ trên màng tế bào Các chất bên trong tế bào bị rò rỉ ra ngoài."
           },
           {
             "type": "paragraph",
@@ -6307,7 +7711,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Với itraconazole trong bệnh chromoblasto- bệnh nấm Rối loạn tiêu hóa, đau đầu, phản ứng dị ứng, độc tính gan. tổng hợp steroid chứng vú to ở nam giới, vô sinh, rối loạn kinh nguyệt Niêm mạc da bệnh nấm Candida, bệnh nấm da, Hội chứng Cushing (Tiếp theo...) Bảng 10.23: Các đặc điểm nổi bật của thuốc kháng nấm (Tiếp theo...) Thuốc Cơ chế tác dụng Dược động học Tác dụng phụ Công dụng Fluconazole Tương tự như trên Hấp thu tốt, đi vào tất cả các dịch cơ thể và dịch não tủy."
+            "text": "Với itraconazole trong bệnh chromoblastobệnh nấm Rối loạn tiêu hóa, đau đầu, phản ứng dị ứng, độc tính gan. tổng hợp steroid chứng vú to ở nam giới, vô sinh, rối loạn kinh nguyệt Niêm mạc da bệnh nấm Candida, bệnh nấm da, Hội chứng Cushing (Tiếp theo...) Bảng 10.23: Các đặc điểm nổi bật của thuốc kháng nấm (Tiếp theo...) Thuốc Cơ chế tác dụng Dược động học Tác dụng phụ Công dụng Fluconazole Tương tự như trên Hấp thu tốt, đi vào tất cả các dịch cơ thể và dịch não tủy."
           },
           {
             "type": "paragraph",
@@ -6319,7 +7723,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 10.24: Thuốc dùng trong điều trị nấm da bề mặt Miệng tại chỗ Nấm ngoài da Một loại azole Terbinafine (250 mg OD—3 tháng) Bệnh nấm Candida z Da liễu Amphotericin Một loại azole Ciclopirox Nystatin Một loại azole z Họng miệng Nystatin Amphotericin Fluconazole z Âm đạo Một loại azole Nystatin z Vaginal An azole Nystatin Hóa trị 167 rối loạn tiêu hóa, đau đầu và phát ban Viêm màng não do nấm Cryptococcus, viêm màng não do cầu trùng, nhiễm nấm Candida. nhiễm trùng tinia Đau đầu, chóng mặt, rối loạn tiêu hóa, phản ứng dị ứng; tránh sử dụng trong thời kỳ mang thai."
+            "text": "Bảng 10.24: Thuốc dùng trong điều trị nấm da bề mặt Miệng tại chỗ Nấm ngoài da Một loại azole Terbinafine (250 mg OD—3 tháng) Bệnh nấm Candida"
+          },
+          {
+            "type": "bullet",
+            "text": "Da liễu Amphotericin Một loại azole Ciclopirox Nystatin Một loại azole"
+          },
+          {
+            "type": "bullet",
+            "text": "Họng miệng Nystatin Amphotericin Fluconazole"
+          },
+          {
+            "type": "bullet",
+            "text": "Âm đạo Một loại azole Nystatin"
+          },
+          {
+            "type": "bullet",
+            "text": "Vaginal An azole Nystatin Hóa trị 167 rối loạn tiêu hóa, đau đầu và phát ban Viêm màng não do nấm Cryptococcus, viêm màng não do cầu trùng, nhiễm nấm Candida. nhiễm trùng tinia Đau đầu, chóng mặt, rối loạn tiêu hóa, phản ứng dị ứng; tránh sử dụng trong thời kỳ mang thai."
           },
           {
             "type": "paragraph",
@@ -6327,7 +7747,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Terbinafine Itraconazole (200 mg mỗi ngày — 2–4 tuần) Griseofulvin (125–250 mg mỗi ngày 4 lần, 2–8 tuần) Fluconazole (150 mg mỗi tuần một lần, trong 4–8 tuần) Itraconazole (200 mg mỗi ngày — 2 tuần) Fluconazole (Liều đơn 150 mg) 168 Phân loại thuốc trong dược lý học Bảng 10.25: Thuốc được sử dụng trong điều trị nhiễm trùng nấm toàn thân Nhiễm trùng nấm Thuốc được lựa chọn Thuốc thay thế Voriconazole Amphotericin Bệnh nấm Aspergillus xâm lấn Itraconazole Amphotericin Bệnh nấm Blastomyces Itraconazole Fluconazole Bệnh nấm Candida Voriconazole Caspofungin Bệnh nấm Coccidioidomycosis Amphotericin Itraconazole Fluconazole Bệnh nấm Cryptococcus Amphotericin + Flucytosine Fluconazole Itraconazole Bệnh nấm Histoplasmosis Amphotericin Bệnh nấm Mucormycosis Amphotericin Flucytosine Itraconazole Bệnh Paracoccidioidomycosis Amphotericin Itraconazole Bệnh sporotrichosis Amphotericin So sánh và đối chiếu Ketoconazole (Imidazole) và Fluconazole (Triazole) Ketoconazole/fluconazole Amphotericin Flucytosine/itraconazole Ketoconazole Itraconazole Fluconazole Itraconazole Đặc trưng Ketoconazole Fluconazole Imidazole Triazole Hoá học Độ hòa tan trong nước Thấp Cao Thấp Cao Khả dụng sinh học nồng độ CSF Thấp Cao t½ Ngắn (~7 giờ) Dài (~25 giờ) Chật hẹp Rộng Phổ kháng nấm Loại bỏ Gan Thận Đường dùng thuốc Đường uống và đường tiêm (IV) Chỉ bằng đường miệng Không hiệu quả Hiệu quả Trong bệnh viêm màng não do nấm Ức chế corticosteroid Có KHÔNG Công dụng Chỉ giới hạn ở các bệnh nhiễm trùng da do nấm."
+            "text": "Terbinafine Itraconazole (200 mg mỗi ngày — 2–4 tuần) Griseofulvin (125–250 mg mỗi ngày 4 lần, 2–8 tuần) Fluconazole (150 mg mỗi tuần một lần, trong 4–8 tuần) Itraconazole (200 mg mỗi ngày — 2 tuần) Fluconazole (Liều đơn 150 mg) Bảng 10.25: Thuốc được sử dụng trong điều trị nhiễm trùng nấm toàn thân Nhiễm trùng nấm Thuốc được lựa chọn Thuốc thay thế Voriconazole Amphotericin Bệnh nấm Aspergillus xâm lấn Itraconazole Amphotericin Bệnh nấm Blastomyces Itraconazole Fluconazole Bệnh nấm Candida Voriconazole Caspofungin Bệnh nấm Coccidioidomycosis Amphotericin Itraconazole Fluconazole Bệnh nấm Cryptococcus Amphotericin + Flucytosine Fluconazole Itraconazole Bệnh nấm Histoplasmosis Amphotericin Bệnh nấm Mucormycosis Amphotericin Flucytosine Itraconazole Bệnh Paracoccidioidomycosis Amphotericin Itraconazole Bệnh sporotrichosis Amphotericin So sánh và đối chiếu Ketoconazole (Imidazole) và Fluconazole (Triazole) Ketoconazole/fluconazole Amphotericin Flucytosine/itraconazole Ketoconazole Itraconazole Fluconazole Itraconazole Đặc trưng Ketoconazole Fluconazole Imidazole Triazole Hoá học Độ hòa tan trong nước Thấp Cao Thấp Cao Khả dụng sinh học nồng độ CSF Thấp Cao t½ Ngắn (~7 giờ) Dài (~25 giờ) Chật hẹp Rộng Phổ kháng nấm Loại bỏ Gan Thận Đường dùng thuốc Đường uống và đường tiêm (IV) Chỉ bằng đường miệng Không hiệu quả Hiệu quả Trong bệnh viêm màng não do nấm Ức chế corticosteroid Có KHÔNG Công dụng Chỉ giới hạn ở các bệnh nhiễm trùng da do nấm."
           },
           {
             "type": "paragraph",
@@ -6346,7 +7766,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s10",
         "code": "10.10",
-        "title": "Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư — Mục 10",
+        "title": "Thuốc Kháng Virus",
         "blocks": [
           {
             "type": "subheading",
@@ -6374,7 +7794,7 @@ window.BOOK_CHAPTERS = [
             "width": 873,
             "height": 323,
             "figureCode": "Hình tr.180",
-            "caption": "Hình minh họa trang 180 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Kháng Virus (tr. 180)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6384,7 +7804,7 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 342,
             "figureCode": "Hình tr.180",
-            "caption": "Hình minh họa trang 180 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Kháng Virus (tr. 180)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6434,7 +7854,7 @@ window.BOOK_CHAPTERS = [
             "width": 260,
             "height": 348,
             "figureCode": "Hình tr.182",
-            "caption": "Hình minh họa trang 182 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Kháng Virus (tr. 182)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6464,7 +7884,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Được sử dụng trong điều trị nhiễm HIV-1 kết hợp với các thuốc kháng virus khác. 172 Phân loại thuốc trong dược lý học"
+            "text": "Được sử dụng trong điều trị nhiễm HIV-1 kết hợp với các thuốc kháng virus khác."
           },
           {
             "type": "paragraph",
@@ -6532,7 +7952,7 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 359,
             "figureCode": "Hình tr.184",
-            "caption": "Hình minh họa trang 184 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Kháng Virus (tr. 184)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6542,7 +7962,7 @@ window.BOOK_CHAPTERS = [
             "width": 693,
             "height": 247,
             "figureCode": "Hình tr.185",
-            "caption": "Hình minh họa trang 185 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình 10.16: Cơ chế tác dụng của acyclovir (tiếp theo) (tr. 185)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6559,7 +7979,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s11",
         "code": "10.11",
-        "title": "Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư — Mục 11",
+        "title": "Hóa Trị Liệu Sốt Rét",
         "blocks": [
           {
             "type": "subheading",
@@ -6593,7 +8013,7 @@ window.BOOK_CHAPTERS = [
             "width": 895,
             "height": 308,
             "figureCode": "Hình tr.186",
-            "caption": "Hình minh họa trang 186 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình 10.17: Các giai đoạn trong vòng đời của ký sinh trùng sốt rét và các loại thuốc tác động lên các giai đoạn này (tiếp theo) (tr. 186)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6617,7 +8037,7 @@ window.BOOK_CHAPTERS = [
             "width": 809,
             "height": 264,
             "figureCode": "Hình tr.187",
-            "caption": "Hình minh họa trang 187 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình 10.18: Cơ chế tác dụng của chloroquine (tiếp theo) (tr. 187)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6675,7 +8095,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "5. Nhiễm trùng hỗn hợp (P. vivax + P. falciparum) Liệu trình điều trị đầy đủ bằng ACT và Primaquine 15 mg/ngày trong 14 ngày. Phòng ngừa z Khu vực có chủng nhạy cảm với chloroquine Chloroquine: 2 viên/tuần; bắt đầu 1 tuần trước và tiếp tục trong 4 tuần sau khi rời khỏi khu vực dịch bệnh. Các khu vực có Plasmodium falciparum kháng chloroquine như Ấn Độ Các lựa chọn là:"
+            "text": "5. Nhiễm trùng hỗn hợp (P. vivax + P. falciparum) Liệu trình điều trị đầy đủ bằng ACT và Primaquine 15 mg/ngày trong 14 ngày. Phòng ngừa"
+          },
+          {
+            "type": "bullet",
+            "text": "Khu vực có chủng nhạy cảm với chloroquine Chloroquine: 2 viên/tuần; bắt đầu 1 tuần trước và tiếp tục trong 4 tuần sau khi rời khỏi khu vực dịch bệnh. Các khu vực có Plasmodium falciparum kháng chloroquine như Ấn Độ Các lựa chọn là:"
           },
           {
             "type": "paragraph",
@@ -6687,14 +8111,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dựa trên khuyến nghị của WHO và NVBDCP. 180 Phân loại thuốc trong dược lý học"
+            "text": "Dựa trên khuyến nghị của WHO và NVBDCP."
           }
         ]
       },
       {
         "id": "u10_s12",
         "code": "10.12",
-        "title": "Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư — Mục 12",
+        "title": "Thuốc Chống Amie",
         "blocks": [
           {
             "type": "subheading",
@@ -6718,7 +8142,7 @@ window.BOOK_CHAPTERS = [
             "width": 859,
             "height": 327,
             "figureCode": "Hình tr.191",
-            "caption": "Hình minh họa trang 191 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chống Amie (tr. 191)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6750,7 +8174,7 @@ window.BOOK_CHAPTERS = [
             "width": 383,
             "height": 276,
             "figureCode": "Hình tr.193",
-            "caption": "Hình minh họa trang 193 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chống Amie (tr. 193)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6764,7 +8188,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 359,
             "figureCode": "Hình tr.193",
-            "caption": "Hình minh họa trang 193 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Thuốc Chống Amie (tr. 193)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6809,50 +8233,42 @@ window.BOOK_CHAPTERS = [
             "file": "img_169.jpg",
             "width": 907,
             "height": 486,
-            "figureCode": "Hình tr.196",
-            "caption": "Hình minh họa trang 196 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.37",
+            "caption": "Bảng 10.37: Một số kháng thể đơn dòng, kháng nguyên và chỉ định của chúng trong điều trị ung thư thuốc đặc hiệu theo chu kỳ tế bào Thuốc không đặc hiệu cho chu kỳ tế bào Pha S: Thuốc kháng chuyển hóa, doxorubicin",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "186 Phân loại thuốc trong dược lý học Bảng 10.37: Một số kháng thể đơn dòng, kháng nguyên và chỉ định của chúng trong điều trị ung thư thuốc đặc hiệu theo chu kỳ tế bào Thuốc không đặc hiệu cho chu kỳ tế bào Pha S: Thuốc kháng chuyển hóa, doxorubicin, epipodophyllotoxin, chất alkyl hóa thuốc kháng sinh chống ung thư Cisplatin Pha G2 và M: Bleomycin Pha M: Taxan, ancaloit vinca Procarbazine, Camptothecins Chỉ định Kháng thể đơn dòng Kháng nguyên Rituximab CD20 U lympho, CLL Alemtuzumab CD52 U lympho, CLL Trastuzumab HER-2 Ung thư vú Cetuximab EGFR Ung thư đại tràng, ung thư tuyến tụy, ung thư vú Bevacizumab VEGF Ung thư đại tràng Gemtuzumab CD33 AML Bảng 10.38: Thuốc đặc hiệu và không đặc hiệu cho chu kỳ tế bào Sơ đồ 10.1: Cơ chế tác dụng của các chất alkyl hóa. Sơ đồ 10.2: Cơ chế tác dụng của methotrexate."
+            "text": "Bảng 10.37: Một số kháng thể đơn dòng, kháng nguyên và chỉ định của chúng trong điều trị ung thư thuốc đặc hiệu theo chu kỳ tế bào Thuốc không đặc hiệu cho chu kỳ tế bào Pha S: Thuốc kháng chuyển hóa, doxorubicin, epipodophyllotoxin, chất alkyl hóa thuốc kháng sinh chống ung thư Cisplatin Pha G2 và M: Bleomycin Pha M: Taxan, ancaloit vinca Procarbazine, Camptothecins Chỉ định Kháng thể đơn dòng Kháng nguyên Rituximab CD20 U lympho, CLL Alemtuzumab CD52 U lympho, CLL Trastuzumab HER-2 Ung thư vú Cetuximab EGFR Ung thư đại tràng, ung thư tuyến tụy, ung thư vú Bevacizumab VEGF Ung thư đại tràng Gemtuzumab CD33 AML Bảng 10.38: Thuốc đặc hiệu và không đặc hiệu cho chu kỳ tế bào Sơ đồ 10.1: Cơ chế tác dụng của các chất alkyl hóa. Sơ đồ 10.2: Cơ chế tác dụng của methotrexate."
           },
           {
             "type": "image",
             "file": "img_170.jpg",
             "width": 421,
             "height": 467,
-            "figureCode": "Hình tr.197",
-            "caption": "Hình minh họa trang 197 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.3",
+            "caption": "Sơ đồ 10.3: Cơ chế tác dụng của cyclophosphamide",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sơ đồ 10.3: Cơ chế tác dụng của cyclophosphamide"
           },
           {
             "type": "image",
             "file": "img_171.jpg",
             "width": 364,
             "height": 315,
-            "figureCode": "Hình tr.197",
-            "caption": "Hình minh họa trang 197 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.4",
+            "caption": "Sơ đồ 10.4: Cơ chế hoạt động của các chất tương tự purin",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sơ đồ 10.4: Cơ chế hoạt động của các chất tương tự purin"
           },
           {
             "type": "image",
             "file": "img_172.jpg",
             "width": 290,
             "height": 284,
-            "figureCode": "Hình tr.197",
-            "caption": "Hình minh họa trang 197 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.5",
+            "caption": "Sơ đồ 10.5: Cơ chế tác dụng của fluorouracil Sơ đồ 10.6: Cơ chế tác dụng của các ancaloit vinca",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6861,22 +8277,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_173.jpg",
             "width": 422,
             "height": 231,
-            "figureCode": "Hình tr.197",
-            "caption": "Hình minh họa trang 197 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.5",
+            "caption": "Sơ đồ 10.5: Cơ chế tác dụng của fluorouracil Sơ đồ 10.6: Cơ chế tác dụng của các ancaloit vinca",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sơ đồ 10.5: Cơ chế tác dụng của fluorouracil Sơ đồ 10.6: Cơ chế tác dụng của các ancaloit vinca"
           },
           {
             "type": "image",
             "file": "img_174.jpg",
             "width": 343,
             "height": 257,
-            "figureCode": "Hình tr.198",
-            "caption": "Hình minh họa trang 198 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.39",
+            "caption": "Bảng 10.39: Đặc điểm nổi bật của một số loại thuốc chống ung thư thường dùng Thuốc Công dụng Ghi chú Cơ chế hoạt động Cyclophosphamide tạo ra các dẫn xuất có hoạt tính cao, alkyl hóa DNA và các nhóm quan trọng gây độc",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6885,8 +8297,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_175.jpg",
             "width": 283,
             "height": 267,
-            "figureCode": "Hình tr.198",
-            "caption": "Hình minh họa trang 198 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.39",
+            "caption": "Bảng 10.39: Đặc điểm nổi bật của một số loại thuốc chống ung thư thường dùng Thuốc Công dụng Ghi chú Cơ chế hoạt động Cyclophosphamide tạo ra các dẫn xuất có hoạt tính cao, alkyl hóa DNA và các nhóm quan trọng gây độc",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -6912,7 +8324,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ung thư phổi và ung thư buồng trứng Ung thư phổi và ung thư đại tràng Irinotecan ức chế acetylcholinesterase; Tiêu chảy gây khó chịu (Tiếp theo) 188 Phân loại thuốc trong dược lý học Bảng 10.39: Những đặc điểm nổi bật của một số loại thuốc chống ung thư thường dùng (Tiếp theo) Ghi chú Thuốc Cơ chế hoạt động Công dụng Paclitaxel Ức chế nguyên phân - chất độc đối với thoi phân bào Vinblastine Ức chế quá trình phân bào HL, NHL, ung thư tế bào mầm và ung thư vú, sarcoma Kaposi Vincristine Tương tự như trên ALL, HL, NHL, u Wilms, u cơ vân, u nguyên bào thần kinh Cisplatin Dạng hoạt động ức chế quá trình tổng hợp DNA Asparaginase Chuyển đổi asparagine thành axit aspartic và làm mất đi cung cấp asparagine Các khối u rắn - ung thư vú, phổi, buồng trứng, đầu cổ, thực quản và tuyến tiền liệt Ức chế tủy xương và độc tính thần kinh; được sử dụng trong stent giải phóng thuốc dùng cho nong mạch vành."
+            "text": "Ung thư phổi và ung thư buồng trứng Ung thư phổi và ung thư đại tràng Irinotecan ức chế acetylcholinesterase; Tiêu chảy gây khó chịu (Tiếp theo) Bảng 10.39: Những đặc điểm nổi bật của một số loại thuốc chống ung thư thường dùng (Tiếp theo) Ghi chú Thuốc Cơ chế hoạt động Công dụng Paclitaxel Ức chế nguyên phân - chất độc đối với thoi phân bào Vinblastine Ức chế quá trình phân bào HL, NHL, ung thư tế bào mầm và ung thư vú, sarcoma Kaposi Vincristine Tương tự như trên ALL, HL, NHL, u Wilms, u cơ vân, u nguyên bào thần kinh Cisplatin Dạng hoạt động ức chế quá trình tổng hợp DNA Asparaginase Chuyển đổi asparagine thành axit aspartic và làm mất đi cung cấp asparagine Các khối u rắn - ung thư vú, phổi, buồng trứng, đầu cổ, thực quản và tuyến tiền liệt Ức chế tủy xương và độc tính thần kinh; được sử dụng trong stent giải phóng thuốc dùng cho nong mạch vành."
           },
           {
             "type": "paragraph",
@@ -6954,30 +8366,58 @@ window.BOOK_CHAPTERS = [
             "file": "img_176.jpg",
             "width": 889,
             "height": 363,
-            "figureCode": "Hình tr.200",
-            "caption": "Hình minh họa trang 200 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 10.42",
+            "caption": "Bảng 10.42: Các đặc điểm nổi bật của chất sát trùng và chất khử trùng Thuốc Tác dụng và chế phẩm: Kháng Công dụng 1. Axit khuẩn, kháng nấm. Thuốc nhỏ mắt 0,19% Kháng khuẩn, kháng nấm Kháng khuẩn, kháng nấm, làm mềm lớp",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "Bảng 10.42: Các đặc điểm nổi bật của chất sát trùng và chất khử trùng Thuốc Tác dụng và chế phẩm: Kháng Công dụng 1. Axit khuẩn, kháng nấm. Thuốc nhỏ mắt 0,19% Kháng khuẩn, kháng nấm Kháng khuẩn, kháng nấm, làm mềm lớp sừng Bột rắc, thuốc mỡ 2% 2. Rượu Cồn etyl Cồn isopropyl Chất sát trùng Làm biến tính nhanh chóng các protein của vi khuẩn cồn phẫu thuật 3. Anđehit Formaldehyde Glutaraldehyde Chất sát trùng Ankyl hóa các nhóm hóa học trong protein và axit nucleic. Diệt khuẩn, diệt bào tử, diệt nấm và diệt virus 4. Chất hoạt động bề mặt Ví dụ, chất hoạt động bề mặt anion Rửa mắt, bàng quang, âm đạo và các vết thương lớn. Chất bảo quản trong phòng thí nghiệm Viêm da tiết bã, mụn cóc và chai chân Để làm sạch da trước khi phẫu thuật. Khử trùng z Dùng để khử trùng dụng cụ z For sterilizing instruments z Ướp xác và bảo quản mô Dùng để khử trùng các thiết bị bằng cao su, nhựa và kim loại."
+            "text": "Bảng 10.42: Các đặc điểm nổi bật của chất sát trùng và chất khử trùng Thuốc Tác dụng và chế phẩm: Kháng Công dụng 1. Axit khuẩn, kháng nấm. Thuốc nhỏ mắt 0,19% Kháng khuẩn, kháng nấm Kháng khuẩn, kháng nấm, làm mềm lớp sừng Bột rắc, thuốc mỡ 2% 2. Rượu Cồn etyl Cồn isopropyl Chất sát trùng Làm biến tính nhanh chóng các protein của vi khuẩn cồn phẫu thuật 3. Anđehit Formaldehyde Glutaraldehyde Chất sát trùng Ankyl hóa các nhóm hóa học trong protein và axit nucleic. Diệt khuẩn, diệt bào tử, diệt nấm và diệt virus 4. Chất hoạt động bề mặt Ví dụ, chất hoạt động bề mặt anion Rửa mắt, bàng quang, âm đạo và các vết thương lớn. Chất bảo quản trong phòng thí nghiệm Viêm da tiết bã, mụn cóc và chai chân Để làm sạch da trước khi phẫu thuật. Khử trùng"
+          },
+          {
+            "type": "bullet",
+            "text": "Dùng để khử trùng dụng cụ"
+          },
+          {
+            "type": "bullet",
+            "text": "For sterilizing instruments"
+          },
+          {
+            "type": "bullet",
+            "text": "Ướp xác và bảo quản mô Dùng để khử trùng các thiết bị bằng cao su, nhựa và kim loại."
+          },
+          {
+            "type": "bullet",
+            "text": "Ứng dụng tại chỗ trong điều trị tăng huyết áp vô căn - Chứng phù nề lòng bàn tay và lòng bàn chân."
           },
           {
             "type": "paragraph",
-            "text": "z Ứng dụng tại chỗ trong điều trị tăng huyết áp vô căn - Chứng phù nề lòng bàn tay và lòng bàn chân."
+            "text": "Giảm sức căng bề mặt của dung dịch Xà phòng: Hiệu quả đối với vi khuẩn Gram dương và vi khuẩn kháng axit. (Tiếp theo...) Thuốc Hành động và sự chuẩn bị Công dụng Có hiệu quả chống lại vi khuẩn Gram dương và Gram âm. HIBITANE, SAVLON - cetrimide 3% + chlorhexidine chất hoạt động bề mặt cation Benzalkonium clorua 5. Các dẫn xuất phenol Phenol Chlorhexidine Diệt khuẩn, diệt nấm Chất độc nguyên sinh Diệt khuẩn, diệt nấm, diệt bào tử Các phức chất hòa tan của iốt với chất hoạt động bề mặt, như chất tẩy rửa. Dung dịch povidine iốt 5%; Dung dịch Piodine 10%, Dung dịch sát trùng Betadine 10% dạng sơn, 5% dạng thuốc mỡ, kem. 6. Halogen Iốt Iodophor Clo"
+          },
+          {
+            "type": "bullet",
+            "text": "Diệt khuẩn Tiêu diệt động vật nguyên sinh và virus. Vôi Eusol clo hóa với axit boric."
           },
           {
             "type": "paragraph",
-            "text": "Giảm sức căng bề mặt của dung dịch Xà phòng: Hiệu quả đối với vi khuẩn Gram dương và vi khuẩn kháng axit. (Tiếp theo...) 190 Phân loại thuốc trong dược lý học Thuốc Hành động và sự chuẩn bị Công dụng Có hiệu quả chống lại vi khuẩn Gram dương và Gram âm. HIBITANE, SAVLON - cetrimide 3% + chlorhexidine chất hoạt động bề mặt cation Benzalkonium clorua 5. Các dẫn xuất phenol Phenol Chlorhexidine Diệt khuẩn, diệt nấm Chất độc nguyên sinh Diệt khuẩn, diệt nấm, diệt bào tử Các phức chất hòa tan của iốt với chất hoạt động bề mặt, như chất tẩy rửa. Dung dịch povidine iốt 5%; Dung dịch Piodine 10%, Dung dịch sát trùng Betadine 10% dạng sơn, 5% dạng thuốc mỡ, kem. 6. Halogen Iốt Iodophor Clo z Diệt khuẩn Tiêu diệt động vật nguyên sinh và virus. Vôi Eusol clo hóa với axit boric."
+            "text": "7. Chất oxy hóa Hydrogen peroxide:"
+          },
+          {
+            "type": "bullet",
+            "text": "Giải phóng oxy nguyên tử"
+          },
+          {
+            "type": "bullet",
+            "text": "Oxy hóa vi khuẩn và các mô hoại tử. Kali permanganat Chất oxy hóa Chất làm se 8. Thuốc nhuộm Có hiệu quả chống lại vi khuẩn và nấm Gram dương và vi sinh vật gây bệnh. Hoa diên vĩ tím Xanh lá cây rực rỡ Acriflavine proflavine Có tác dụng chống lại vi khuẩn Gram dương và vi khuẩn lậu (proflavine) Dung dịch nhuộm ba màu: tím gentian 0,25% + xanh brilliant 0,25% + acriflavine hoặc proflavine 0,1% 9. Kim loại Các hợp chất bạc Có tác dụng sát trùng, làm se da. Tính chất ăn mòn Muối kẽm (ZnO) Thuốc mỡ, kem dưỡng da trị chàm, Chất làm se và chất sát trùng nhẹ chốc lở, vảy nến. Các hợp chất thủy ngân Ức chế các enzyme sulfhydryl của vi khuẩn Không thường được sử dụng."
           },
           {
             "type": "paragraph",
-            "text": "7. Chất oxy hóa Hydrogen peroxide z Giải phóng oxy nguyên tử z Oxy hóa vi khuẩn và các mô hoại tử. Kali permanganat Chất oxy hóa Chất làm se 8. Thuốc nhuộm Có hiệu quả chống lại vi khuẩn và nấm Gram dương và vi sinh vật gây bệnh. Hoa diên vĩ tím Xanh lá cây rực rỡ Acriflavine proflavine Có tác dụng chống lại vi khuẩn Gram dương và vi khuẩn lậu (proflavine) Dung dịch nhuộm ba màu: tím gentian 0,25% + xanh brilliant 0,25% + acriflavine hoặc proflavine 0,1% 9. Kim loại Các hợp chất bạc Có tác dụng sát trùng, làm se da. Tính chất ăn mòn Muối kẽm (ZnO) Thuốc mỡ, kem dưỡng da trị chàm, Chất làm se và chất sát trùng nhẹ chốc lở, vảy nến. Các hợp chất thủy ngân Ức chế các enzyme sulfhydryl của vi khuẩn Không thường được sử dụng."
+            "text": "Bảng 10.42: Các đặc điểm nổi bật của chất sát trùng và chất khử trùng (Tiếp theo...)"
           },
           {
-            "type": "paragraph",
-            "text": "Bảng 10.42: Các đặc điểm nổi bật của chất sát trùng và chất khử trùng (Tiếp theo...) z Làm sạch da, niêm mạc, rửa bàng quang và niệu đạo."
+            "type": "bullet",
+            "text": "Làm sạch da, niêm mạc, rửa bàng quang và niệu đạo."
           },
           {
             "type": "paragraph",
@@ -6985,7 +8425,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dùng để khử trùng nước tiểu, phân, đờm của bệnh nhân. z Chống ngứa (tác dụng gây tê tại chỗ) Dung dịch cồn iốt (I2 trong KI + cồn) — làm sạch da trước khi phẫu thuật."
+            "text": "Dùng để khử trùng nước tiểu, phân, đờm của bệnh nhân."
+          },
+          {
+            "type": "bullet",
+            "text": "Chống ngứa (tác dụng gây tê tại chỗ) Dung dịch cồn iốt (I2 trong KI + cồn) — làm sạch da trước khi phẫu thuật."
           },
           {
             "type": "paragraph",
@@ -6993,7 +8437,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thuốc mỡ iốt - diệt nấm trong vòng đeo tay. sâu. z Rửa tay trước phẫu thuật, chuẩn bị da z Khử trùng dụng cụ, dùng làm chất sát trùng tại chỗ trong điều trị nhọt, viêm nang lông, bỏng, loét, nấm da và nhiễm nấm miệng/âm đạo."
+            "text": "Thuốc mỡ iốt - diệt nấm trong vòng đeo tay. sâu."
+          },
+          {
+            "type": "bullet",
+            "text": "Rửa tay trước phẫu thuật, chuẩn bị da"
+          },
+          {
+            "type": "bullet",
+            "text": "Khử trùng dụng cụ, dùng làm chất sát trùng tại chỗ trong điều trị nhọt, viêm nang lông, bỏng, loét, nấm da và nhiễm nấm miệng/âm đạo."
           },
           {
             "type": "paragraph",
@@ -7040,7 +8492,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s14",
         "code": "10.14",
-        "title": "Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư — Mục 14",
+        "title": "Hóa trị 191 Dược lý miễn dịch Các loại thuốc tác động đến hệ miễn",
         "blocks": [
           {
             "type": "subheading",
@@ -7056,7 +8508,7 @@ window.BOOK_CHAPTERS = [
             "width": 899,
             "height": 295,
             "figureCode": "Hình tr.202",
-            "caption": "Hình minh họa trang 202 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Hóa trị 191 Dược lý miễn dịch Các loại thuốc tác động đến hệ miễn (tr. 202)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -7086,7 +8538,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Levamisole Tiêm chủng 192 Phân loại thuốc trong dược lý học Bảng 10.43: Thuốc ức chế miễn dịch và thuốc kích thích miễn dịch Tác dụng phụ Cơ chế tác dụng của thuốc ức chế miễn dịch Công dụng Thuốc ức chế calcineurin Cyclosporine (thuốc kháng sinh dùng trong chu kỳ điều trị loét dạ dày) Nguồn: Beauveria nivea (nấm) Liên kết với cyclophilin Phức hợp này ức chế calcineurin. Kích hoạt tế bào T và Sản xuất IL2 Miễn dịch qua trung gian tế bào Tương tự như cyclosporine nhưng liên kết với các protein khác."
+            "text": "Levamisole Tiêm chủng Bảng 10.43: Thuốc ức chế miễn dịch và thuốc kích thích miễn dịch Tác dụng phụ Cơ chế tác dụng của thuốc ức chế miễn dịch Công dụng Thuốc ức chế calcineurin Cyclosporine (thuốc kháng sinh dùng trong chu kỳ điều trị loét dạ dày) Nguồn: Beauveria nivea (nấm) Liên kết với cyclophilin Phức hợp này ức chế calcineurin. Kích hoạt tế bào T và Sản xuất IL2 Miễn dịch qua trung gian tế bào Tương tự như cyclosporine nhưng liên kết với các protein khác."
           },
           {
             "type": "paragraph",
@@ -7098,11 +8550,79 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ức chế DHFR (ái lực cao) THF không được hình thành Tổng hợp protein Ghép tạng để phòng ngừa thải ghép; Rối loạn tự miễn dịch Độc tính thận chứng chán ăn Tăng sinh nướu răng Tăng huyết áp Viêm khớp dạng thấp Tăng lipid máu Bệnh vảy nến, viêm niệu đạo, bệnh viêm ruột mãn tính chứng rậm lông z Khả năng dễ bị Hội chứng thận hư nhiễm trùng Ngăn ngừa thải ghép trong cấy ghép nội tạng Độc tính thận Tăng huyết áp Tăng đường huyết rung chấn z z Cơn co giật Suy tủy xương Chán ăn, vàng da, viêm da Tăng acid uric máu nguy cơ ung thư biểu mô tế bào vảy ung thư da và AML z AML z Choriocarcinoma z Choriocarcinoma z Khối u rắn z Duy trì ghép thận z Maintaining renal transplantation z Rối loạn tự miễn dịch— SLE, RA, bệnh Crohn, bệnh đa xơ cứng, ITP, thiếu máu tán huyết tự miễn Viêm bàng quang - có thể phòng ngừa bằng cách: thuốc ức chế miễn dịch z z Mesna, rửa bàng quang U lympho Hodgkin bằng acetylcysteine."
+            "text": "Ức chế DHFR (ái lực cao) THF không được hình thành Tổng hợp protein Ghép tạng để phòng ngừa thải ghép; Rối loạn tự miễn dịch Độc tính thận chứng chán ăn Tăng sinh nướu răng Tăng huyết áp Viêm khớp dạng thấp Tăng lipid máu Bệnh vảy nến, viêm niệu đạo, bệnh viêm ruột mãn tính chứng rậm lông"
+          },
+          {
+            "type": "bullet",
+            "text": "Khả năng dễ bị Hội chứng thận hư nhiễm trùng Ngăn ngừa thải ghép trong cấy ghép nội tạng Độc tính thận Tăng huyết áp Tăng đường huyết rung chấn z"
+          },
+          {
+            "type": "bullet",
+            "text": "Cơn co giật Suy tủy xương Chán ăn, vàng da, viêm da Tăng acid uric máu nguy cơ ung thư biểu mô tế bào vảy ung thư da và AML"
+          },
+          {
+            "type": "bullet",
+            "text": "AML"
+          },
+          {
+            "type": "bullet",
+            "text": "Choriocarcinoma"
+          },
+          {
+            "type": "bullet",
+            "text": "Khối u rắn"
+          },
+          {
+            "type": "bullet",
+            "text": "Duy trì ghép thận"
+          },
+          {
+            "type": "bullet",
+            "text": "Maintaining renal transplantation"
+          },
+          {
+            "type": "bullet",
+            "text": "Rối loạn tự miễn dịch— SLE, RA, bệnh Crohn, bệnh đa xơ cứng, ITP, thiếu máu tán huyết tự miễn Viêm bàng quang - có thể phòng ngừa bằng cách: thuốc ức chế miễn dịch z"
+          },
+          {
+            "type": "bullet",
+            "text": "Mesna, rửa bàng quang U lympho Hodgkin bằng acetylcysteine."
           },
           {
             "type": "paragraph",
-            "text": "phác đồ điều trị u lympho không Hodgkin (CHOP) z Lượng chất lỏng lớn Tác dụng phụ khác: Viêm miệng Suy tủy xương Rụng tóc, nôn mửa, vô kinh, gây quái thai U lympho Burkitt Độc tính thận bệnh vảy nến Viêm khớp dạng thấp ức chế tủy xương Ung thư z Buồn nôn nôn mửa z Tiêu chảy chứng rụng tóc z Viêm da z Viêm phổi dị ứng (Tiếp theo...) Bảng 10.43: Thuốc ức chế miễn dịch và thuốc kích thích miễn dịch (Tiếp theo...) Tác dụng phụ Cơ chế tác dụng của thuốc ức chế miễn dịch Công dụng Được chuyển hóa thành axit phenolic Mycophenolate mycomofetil (MMF) (Tiền chất) tổng hợp nucleotide guanine sự tăng sinh và chức năng của tế bào lympho chất ức chế mTOR Sirolimus (Lacton vòng lớn) Nguồn: Streptomyces hút ẩm Tạo phức hợp với immunophilin Phức hợp này ức chế một loại protein kinase (mTOR) Giảm sự phát triển và tăng sinh tế bào Hóa trị 193 Đau đầu Rối loạn tiêu hóa Tăng huyết áp Ức chế tủy xương Bệnh tự miễn dịch Viêm khớp dạng thấp, bệnh viêm ruột mãn tính Bệnh vảy nến, lupus thận Ghép tạng để phòng ngừa thải ghép Tăng lipid máu rối loạn tiêu hóa Tăng nguy cơ mắc bệnh u lympho và nhiễm trùng. bệnh vảy nến Viêm màng não z Trong quá trình giải phóng thuốc mạch vành stent z Để ngăn ngừa sự đào thải mảnh ghép Sốt z Thuốc sinh học Muromonab Ớn lạnh CD3 phù phổi Gây ức chế miễn dịch trong ghép tạng đặc và ghép tủy xương. globulin kháng tế bào tuyến ức Liên kết với cả TNF-α và Etanercept (protein) TNF-b Kháng thể chống lại kháng nguyên CD3 trên tế bào lympho T Tế bào T biến mất khỏi tuần hoàn Thuốc ức chế miễn dịch kháng thể Globulin kháng tế bào lympho và Ngăn chặn các phản ứng miễn dịch do TNF-α gây ra."
+            "text": "phác đồ điều trị u lympho không Hodgkin (CHOP)"
+          },
+          {
+            "type": "bullet",
+            "text": "Lượng chất lỏng lớn Tác dụng phụ khác: Viêm miệng Suy tủy xương Rụng tóc, nôn mửa, vô kinh, gây quái thai U lympho Burkitt Độc tính thận bệnh vảy nến Viêm khớp dạng thấp ức chế tủy xương Ung thư"
+          },
+          {
+            "type": "bullet",
+            "text": "Buồn nôn nôn mửa"
+          },
+          {
+            "type": "bullet",
+            "text": "Tiêu chảy chứng rụng tóc"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm da"
+          },
+          {
+            "type": "bullet",
+            "text": "Viêm phổi dị ứng (Tiếp theo...) Bảng 10.43: Thuốc ức chế miễn dịch và thuốc kích thích miễn dịch (Tiếp theo...) Tác dụng phụ Cơ chế tác dụng của thuốc ức chế miễn dịch Công dụng Được chuyển hóa thành axit phenolic Mycophenolate mycomofetil (MMF) (Tiền chất) tổng hợp nucleotide guanine sự tăng sinh và chức năng của tế bào lympho chất ức chế mTOR Sirolimus (Lacton vòng lớn) Nguồn: Streptomyces hút ẩm Tạo phức hợp với immunophilin Phức hợp này ức chế một loại protein kinase (mTOR) Giảm sự phát triển và tăng sinh tế bào Hóa trị 193 Đau đầu Rối loạn tiêu hóa Tăng huyết áp Ức chế tủy xương Bệnh tự miễn dịch Viêm khớp dạng thấp, bệnh viêm ruột mãn tính Bệnh vảy nến, lupus thận Ghép tạng để phòng ngừa thải ghép Tăng lipid máu rối loạn tiêu hóa Tăng nguy cơ mắc bệnh u lympho và nhiễm trùng. bệnh vảy nến Viêm màng não"
+          },
+          {
+            "type": "bullet",
+            "text": "Trong quá trình giải phóng thuốc mạch vành stent"
+          },
+          {
+            "type": "bullet",
+            "text": "Để ngăn ngừa sự đào thải mảnh ghép Sốt"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc sinh học Muromonab Ớn lạnh CD3 phù phổi Gây ức chế miễn dịch trong ghép tạng đặc và ghép tủy xương. globulin kháng tế bào tuyến ức Liên kết với cả TNF-α và Etanercept (protein) TNF-b Kháng thể chống lại kháng nguyên CD3 trên tế bào lympho T Tế bào T biến mất khỏi tuần hoàn Thuốc ức chế miễn dịch kháng thể Globulin kháng tế bào lympho và Ngăn chặn các phản ứng miễn dịch do TNF-α gây ra."
           },
           {
             "type": "paragraph",
@@ -7110,15 +8630,55 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thúc đẩy quá trình trưởng thành của tế bào T tiền thân. THUỐC KÍCH THÍCH MIỄN DỊCH Thymosin Interferon Interferon (Các cytokine có tác dụng kháng virus và đặc tính điều hòa miễn dịch— tái tổ hợp a, b, g có sẵn) Liên kết với các thụ thể cụ thể Kích hoạt hệ miễn dịch Phòng thủ chủ nhà Tế bào T và tế bào tiêu diệt Thalidomide Chất kích thích miễn dịch Tăng sinh mạch máu Miễn dịch tế bào qua tác động lên tế bào T Chất điều hòa miễn dịch Cùng với những người khác thuốc ức chế miễn dịch trong ghép tạng z Fever z Chills z Pulmonary oedema Phản ứng dị ứng z Đau tại vị trí tiêm Tăng nguy cơ mắc các bệnh nhiễm trùng nghiêm trọng, u lympho và các bệnh ung thư khác."
+            "text": "Thúc đẩy quá trình trưởng thành của tế bào T tiền thân. THUỐC KÍCH THÍCH MIỄN DỊCH Thymosin Interferon Interferon (Các cytokine có tác dụng kháng virus và đặc tính điều hòa miễn dịch— tái tổ hợp a, b, g có sẵn) Liên kết với các thụ thể cụ thể Kích hoạt hệ miễn dịch Phòng thủ chủ nhà Tế bào T và tế bào tiêu diệt Thalidomide Chất kích thích miễn dịch Tăng sinh mạch máu Miễn dịch tế bào qua tác động lên tế bào T Chất điều hòa miễn dịch Cùng với những người khác thuốc ức chế miễn dịch trong ghép tạng"
+          },
+          {
+            "type": "bullet",
+            "text": "Fever"
+          },
+          {
+            "type": "bullet",
+            "text": "Chills"
+          },
+          {
+            "type": "bullet",
+            "text": "Pulmonary oedema Phản ứng dị ứng"
+          },
+          {
+            "type": "bullet",
+            "text": "Đau tại vị trí tiêm Tăng nguy cơ mắc các bệnh nhiễm trùng nghiêm trọng, u lympho và các bệnh ung thư khác."
           },
           {
             "type": "paragraph",
-            "text": "Viêm khớp dạng thấp bệnh Crohn z Crohn’s disease Viêm loét đại tràng Viêm khớp vảy nến Tăng nguy cơ mắc các bệnh nhiễm trùng nghiêm trọng, u lympho và các bệnh ung thư khác. Viêm khớp dạng thấp (gây thuyên giảm) Viêm khớp dạng thấp Đã được thử nghiệm trong điều trị viêm gan B và C."
+            "text": "Viêm khớp dạng thấp bệnh Crohn:"
+          },
+          {
+            "type": "bullet",
+            "text": "Crohn’s disease Viêm loét đại tràng Viêm khớp vảy nến Tăng nguy cơ mắc các bệnh nhiễm trùng nghiêm trọng, u lympho và các bệnh ung thư khác. Viêm khớp dạng thấp (gây thuyên giảm) Viêm khớp dạng thấp Đã được thử nghiệm trong điều trị viêm gan B và C."
           },
           {
             "type": "paragraph",
-            "text": "Hội chứng giải phóng cytokine, đau đầu, đau cơ, rối loạn tiêu hóa. U hắc tố ác tính bệnh bạch cầu tế bào lông z Hairy cell leukaemia Bệnh sarcoma Kaposi z Condylomata acuminata z Condylomata acuminata U lympho z Tính gây quái thai Đa u tủy xương Phản ứng bệnh phong z bệnh lupus ban đỏ z Lupus erythematosus 194 Phân loại thuốc trong dược lý học Vắc-xin Loại đại lý ROA Tiêm chủng cơ bản Vắc xin vi khuẩn Bảng 10.44: Các loại vắc-xin thường dùng và lịch tiêm chủng được khuyến nghị. Tăng cường Chỉ định BCG ID/SC giảm âm trực tiếp Khi sinh ra Từ 7 đến 14 tuổi. Ở tất cả trẻ em."
+            "text": "Hội chứng giải phóng cytokine, đau đầu, đau cơ, rối loạn tiêu hóa. U hắc tố ác tính bệnh bạch cầu tế bào lông"
+          },
+          {
+            "type": "bullet",
+            "text": "Hairy cell leukaemia Bệnh sarcoma Kaposi"
+          },
+          {
+            "type": "bullet",
+            "text": "Condylomata acuminata"
+          },
+          {
+            "type": "bullet",
+            "text": "Condylomata acuminata U lympho"
+          },
+          {
+            "type": "bullet",
+            "text": "Tính gây quái thai Đa u tủy xương Phản ứng bệnh phong z bệnh lupus ban đỏ"
+          },
+          {
+            "type": "bullet",
+            "text": "Lupus erythematosus Vắc-xin Loại đại lý ROA Tiêm chủng cơ bản Vắc xin vi khuẩn Bảng 10.44: Các loại vắc-xin thường dùng và lịch tiêm chủng được khuyến nghị. Tăng cường Chỉ định BCG ID/SC giảm âm trực tiếp Khi sinh ra Từ 7 đến 14 tuổi. Ở tất cả trẻ em."
           },
           {
             "type": "paragraph",
@@ -7166,7 +8726,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "16–24 tháng Chỉ có ở vùng dịch tễ khu vực >1 tuổi và người lớn Sau 1-2 năm Không có Nữ giới trong độ tuổi từ 9 và 26 tuổi (Tiếp theo...) 196 Phân loại thuốc trong dược lý học Vắc-xin Loại tác nhân ROA Tiêm chủng chính Bảng 10.44: Các loại vắc-xin thường dùng và lịch tiêm chủng được khuyến nghị (Tiếp theo…) Tăng cường Chỉ định Rotavirus Virus sống Miệng 1 liều Không có Trẻ sơ sinh 12–32 tuần tuổi Virus sống SC Bệnh zona Không có Người lớn trên 60 tuổi Chương trình tiêm chủng toàn dân Bị giết Tuần thứ 6 và 14 Tất cả trẻ em Bệnh bại liệt (IPV) NHẬN DẠNG — TÔI Vắc xin ngũ giá dạng lỏng (DPT) Viêm gan B (HiB) Vắc xin liên hợp TÔI Liên hợp phế cầu khuẩn Tất cả trẻ em Tuần thứ 6, 10, 14 Tuần thứ 6 và 14 9 tháng Tất cả trẻ em UIP*: Chương trình Tiêm chủng Toàn dân, ID – tiêm trong da, SC – tiêm dưới da, IM – tiêm bắp, ROA – đường dùng thuốc Chỉ định Chuẩn bị với nguồn Liều lượng và đường dùng Bảng 10.45: Miễn dịch thụ động IV hoặc IM Kháng độc tố bạch hầu Bệnh bạch hầu 20.000–120.000 IU Bệnh bạch hầu lâm sàng – cần được điều trị ngay lập tức."
+            "text": "16–24 tháng Chỉ có ở vùng dịch tễ khu vực >1 tuổi và người lớn Sau 1-2 năm Không có Nữ giới trong độ tuổi từ 9 và 26 tuổi (Tiếp theo...) Vắc-xin Loại tác nhân ROA Tiêm chủng chính Bảng 10.44: Các loại vắc-xin thường dùng và lịch tiêm chủng được khuyến nghị (Tiếp theo…) Tăng cường Chỉ định Rotavirus Virus sống Miệng 1 liều Không có Trẻ sơ sinh 12–32 tuần tuổi Virus sống SC Bệnh zona Không có Người lớn trên 60 tuổi Chương trình tiêm chủng toàn dân Bị giết Tuần thứ 6 và 14 Tất cả trẻ em Bệnh bại liệt (IPV) NHẬN DẠNG — TÔI Vắc xin ngũ giá dạng lỏng (DPT) Viêm gan B (HiB) Vắc xin liên hợp TÔI Liên hợp phế cầu khuẩn Tất cả trẻ em Tuần thứ 6, 10, 14 Tuần thứ 6 và 14 9 tháng Tất cả trẻ em UIP*: Chương trình Tiêm chủng Toàn dân, ID – tiêm trong da, SC – tiêm dưới da, IM – tiêm bắp, ROA – đường dùng thuốc Chỉ định Chuẩn bị với nguồn Liều lượng và đường dùng Bảng 10.45: Miễn dịch thụ động IV hoặc IM Kháng độc tố bạch hầu Bệnh bạch hầu 20.000–120.000 IU Bệnh bạch hầu lâm sàng – cần được điều trị ngay lập tức."
           },
           {
             "type": "paragraph",
@@ -7197,7 +8757,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s15",
         "code": "10.15",
-        "title": "Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư — Mục 15",
+        "title": "Hóa trị liệu Kháng khuẩn, Kháng nấm, Kháng virus và Ung thư",
         "blocks": [
           {
             "type": "paragraph",
@@ -7217,7 +8777,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "Hormone và Các Chủ đề Dược lý Khác",
+        "title": "Hormone Vùng Dưới Đồi Và Tuyến Yên Trước",
         "blocks": [
           {
             "type": "paragraph",
@@ -7229,7 +8789,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 441,
             "figureCode": "Hình tr.209",
-            "caption": "Hình minh họa trang 209 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Hormone Vùng Dưới Đồi Và Tuyến Yên Trước (tr. 209)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -7286,8 +8846,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_179.jpg",
             "width": 907,
             "height": 327,
-            "figureCode": "Hình tr.210",
-            "caption": "Hình minh họa trang 210 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 11.3",
+            "caption": "Bảng 11.3: Các chất tương tự hormone vùng dưới đồi và tuyến yên Hormones Tương tự Hocmon tăng trưởng Sermorelin Somatostatin Octreotide Protirelin Hormone kích thích tuyến giáp (TSH) GnRH Gonadorelin Buserelin",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -7333,7 +8893,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tác dụng tạm thời (thoát khỏi tuyến giáp trong 15 ngày) Sốt z Iốt phóng xạ phát ra tia beta và tia gamma."
+            "text": "Tác dụng tạm thời (thoát khỏi tuyến giáp trong 15 ngày) Sốt"
+          },
+          {
+            "type": "bullet",
+            "text": "Iốt phóng xạ phát ra tia beta và tia gamma."
           },
           {
             "type": "paragraph",
@@ -7341,15 +8905,55 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dễ dàng băng qua Sự tiết ra trong sữa Không đáng kể Có ý nghĩa Mang thai Ưu tiên Không được ưa chuộng Không sử dụng Các bà mẹ đang cho con bú Thuốc được lựa chọn dùng ba- OD–BD Tần suất liều bốn lần một ngày Hiệu lực Mạnh hơn gấp 10 lần Ít hiệu lực hơn (Carbimazole là một tiền chất, được chuyển hóa thành methimazole trong cơ thể) Hormone và các chủ đề khác 201 phát ban da z Skin rashes Bệnh Graves nổi mề đay bướu giáp độc dạng nốt Viêm da z z Trước phẫu thuật ở bệnh cường giáp Đau khớp z Với iốt phóng xạ Viêm gan z Cơn bão tuyến giáp vàng da ứ mật Bệnh cường giáp trong Đau đầu thai kỳ Propylthiouracil—không đi z Mất bạch cầu hạt (0,1%) Bệnh hạch bạch huyết qua nhau thai Bệnh loạn thần hiếm khi xảy ra Chuẩn bị trước phẫu thuật cho phẫu thuật cắt bỏ tuyến giáp phát ban da Viêm kết mạc Viêm mũi dị ứng Cơn bão tuyến giáp Viêm mạch máu z z Biện pháp dự phòng - thêm iốt vào muối ăn để ngăn ngừa bướu cổ Sưng môi và tuyến nước bọt z Bảo vệ chống lại phóng xạ Bệnh hạch bạch huyết Thuốc sát trùng z Thuốc long đờm z Expectorant Nhược điểm:"
+            "text": "Dễ dàng băng qua Sự tiết ra trong sữa Không đáng kể Có ý nghĩa Mang thai Ưu tiên Không được ưa chuộng Không sử dụng Các bà mẹ đang cho con bú Thuốc được lựa chọn dùng ba- OD–BD Tần suất liều bốn lần một ngày Hiệu lực Mạnh hơn gấp 10 lần Ít hiệu lực hơn (Carbimazole là một tiền chất, được chuyển hóa thành methimazole trong cơ thể) Hormone và các chủ đề khác 201 phát ban da"
+          },
+          {
+            "type": "bullet",
+            "text": "Skin rashes Bệnh Graves nổi mề đay bướu giáp độc dạng nốt Viêm da z"
+          },
+          {
+            "type": "bullet",
+            "text": "Trước phẫu thuật ở bệnh cường giáp Đau khớp"
+          },
+          {
+            "type": "bullet",
+            "text": "Với iốt phóng xạ Viêm gan"
+          },
+          {
+            "type": "bullet",
+            "text": "Cơn bão tuyến giáp vàng da ứ mật Bệnh cường giáp trong Đau đầu thai kỳ Propylthiouracil—không đi"
+          },
+          {
+            "type": "bullet",
+            "text": "Mất bạch cầu hạt (0,1%) Bệnh hạch bạch huyết qua nhau thai Bệnh loạn thần hiếm khi xảy ra Chuẩn bị trước phẫu thuật cho phẫu thuật cắt bỏ tuyến giáp phát ban da Viêm kết mạc Viêm mũi dị ứng Cơn bão tuyến giáp Viêm mạch máu z"
+          },
+          {
+            "type": "bullet",
+            "text": "Biện pháp dự phòng - thêm iốt vào muối ăn để ngăn ngừa bướu cổ Sưng môi và tuyến nước bọt"
+          },
+          {
+            "type": "bullet",
+            "text": "Bảo vệ chống lại phóng xạ Bệnh hạch bạch huyết Thuốc sát trùng"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc long đờm"
+          },
+          {
+            "type": "bullet",
+            "text": "Expectorant Nhược điểm:"
           },
           {
             "type": "paragraph",
             "text": "Bệnh cường giáp — do bệnh Graves, bướu giáp nhân nhiễm độc, ung thư tuyến giáp, xét nghiệm chức năng tuyến giáp."
           },
           {
-            "type": "paragraph",
-            "text": "z Mất nhiều thời gian để đạt mức tối đa phản ứng z Nguy cơ suy giáp Nguy cơ mắc ung thư tuyến giáp 202 Phân loại thuốc trong dược lý học Thuốc Thyroxine cần được uống khi bụng đói vào buổi sáng."
+            "type": "bullet",
+            "text": "Mất nhiều thời gian để đạt mức tối đa phản ứng"
+          },
+          {
+            "type": "bullet",
+            "text": "Nguy cơ suy giáp Nguy cơ mắc ung thư tuyến giáp Thuốc Thyroxine cần được uống khi bụng đói vào buổi sáng."
           },
           {
             "type": "paragraph",
@@ -7420,11 +9024,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "z ed khả năng mắc bệnh loét dạ dày tá tràng và nhiễm trùng z Sự tiêu xương z Bone resorption 3. Điều trị bằng thuốc: mụn trứng cá do steroid gây ra"
+            "text": "z ed khả năng mắc bệnh loét dạ dày tá tràng và nhiễm trùng"
           },
           {
             "type": "bullet",
-            "text": "Viêm khớp dạng thấp z Chậm lành vết thương"
+            "text": "Sự tiêu xương"
+          },
+          {
+            "type": "bullet",
+            "text": "Bone resorption 3. Điều trị bằng thuốc: mụn trứng cá do steroid gây ra"
+          },
+          {
+            "type": "paragraph",
+            "text": "Viêm khớp dạng thấp:"
+          },
+          {
+            "type": "bullet",
+            "text": "Chậm lành vết thương"
           },
           {
             "type": "bullet",
@@ -7443,16 +9059,28 @@ window.BOOK_CHAPTERS = [
             "text": "Bệnh dị ứng z ed áp lực nội sọ"
           },
           {
-            "type": "bullet",
-            "text": "Sốc z Tình trạng tăng đông máu"
+            "type": "paragraph",
+            "text": "Sốc:"
           },
           {
             "type": "bullet",
-            "text": "Hen phế quản ức chế trục z HPA"
+            "text": "Tình trạng tăng đông máu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Hen phế quản ức chế trục:"
           },
           {
             "type": "bullet",
-            "text": "Các bệnh về collagen, như bệnh lupus ban đỏ hệ thống (SLE). z Khả năng giữ muối và nước"
+            "text": "HPA"
+          },
+          {
+            "type": "paragraph",
+            "text": "Các bệnh về collagen, như bệnh lupus ban đỏ hệ thống (SLE)."
+          },
+          {
+            "type": "bullet",
+            "text": "Khả năng giữ muối và nước"
           },
           {
             "type": "bullet",
@@ -7500,7 +9128,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bệnh sarcoidosis 204 Phân loại thuốc trong dược lý học"
+            "text": "Bệnh sarcoidosis"
           },
           {
             "type": "paragraph",
@@ -7538,14 +9166,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nên tránh sử dụng các loại thuốc gây kích ứng dạ dày khác, như thuốc chống viêm không steroid (NSAID), cùng với glucocorticoid. 206 Phân loại thuốc trong dược lý học Estrogen và Progestin"
+            "text": "Nên tránh sử dụng các loại thuốc gây kích ứng dạ dày khác, như thuốc chống viêm không steroid (NSAID), cùng với glucocorticoid. Estrogen và Progestin"
           }
         ]
       },
       {
         "id": "u11_s3",
         "code": "11.3",
-        "title": "Hormone và Các Chủ đề Dược lý Khác — Mục 3",
+        "title": "Estrogen được sản sinh bởi buồng trứng, nhau thai và một lượng nhỏ",
         "blocks": [
           {
             "type": "subheading",
@@ -7595,7 +9223,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đau đầu, buồn nôn, tăng cân, huyết áp cao, chu kỳ kinh nguyệt kéo dài z DUB Thuốc tránh thai Hội chứng buồng trứng quá kích thích dẫn đến đa thai; u nang buồng trứng, bốc hỏa, đau đầu và phát ban da."
+            "text": "Đau đầu, buồn nôn, tăng cân, huyết áp cao, chu kỳ kinh nguyệt kéo dài"
+          },
+          {
+            "type": "bullet",
+            "text": "DUB Thuốc tránh thai Hội chứng buồng trứng quá kích thích dẫn đến đa thai; u nang buồng trứng, bốc hỏa, đau đầu và phát ban da."
           },
           {
             "type": "paragraph",
@@ -7603,19 +9235,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cơn bốc hỏa, buồn nôn, khó tiêu, loãng xương tăng nhanh, khô âm đạo, đau khớp 208 Phân loại thuốc trong dược lý học Bảng 11.9: Progestin và các chất đối kháng của chúng Tử cung:"
+            "text": "Cơn bốc hỏa, buồn nôn, khó tiêu, loãng xương tăng nhanh, khô âm đạo, đau khớp Bảng 11.9: Progestin và các chất đối kháng của chúng Tử cung:"
           },
           {
             "type": "paragraph",
-            "text": "Progestin: Progesterone, Medroxyprogesterone acetate, Norgestimate z Thay đổi về dịch tiết trong nội mạc tử cung."
+            "text": "Progestin: Progesterone, Medroxyprogesterone acetate, Norgestimate"
+          },
+          {
+            "type": "bullet",
+            "text": "Thay đổi về dịch tiết trong nội mạc tử cung."
+          },
+          {
+            "type": "bullet",
+            "text": "Thay đổi quyết định trong mang thai."
           },
           {
             "type": "paragraph",
-            "text": "z Thay đổi quyết định trong mang thai."
+            "text": "Cổ tử cung: Làm đặc dịch tiết Tuyến vú: Chuẩn bị tuyến vú cho quá trình tiết sữa. Nhiệt độ cơ thể: Tăng thêm 1° trong giai đoạn hoàng thể Thuốc đối kháng progesterone Mifepristone"
           },
           {
-            "type": "paragraph",
-            "text": "Cổ tử cung: Làm đặc dịch tiết Tuyến vú: Chuẩn bị tuyến vú cho quá trình tiết sữa. Nhiệt độ cơ thể: Tăng thêm 1° trong giai đoạn hoàng thể Thuốc đối kháng progesterone Mifepristone z Ngăn chặn các thụ thể progesterone trong tử cung."
+            "type": "bullet",
+            "text": "Ngăn chặn các thụ thể progesterone trong tử cung."
           },
           {
             "type": "paragraph",
@@ -7639,7 +9279,7 @@ window.BOOK_CHAPTERS = [
             "width": 861,
             "height": 298,
             "figureCode": "Hình tr.219",
-            "caption": "Hình minh họa trang 219 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Estrogen được sản sinh bởi buồng trứng, nhau thai và một lượng nhỏ (tr. 219)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -7667,7 +9307,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phù nề, đau vú Vô kinh, chu kỳ kinh nguyệt không đều Rối loạn dung nạp glucose, thay đổi tâm trạng và trầm cảm là những triệu chứng có thể xảy ra, mặc dù không phổ biến. 210 Phân loại thuốc trong dược lý học Bảng 11.10: Chế phẩm tránh thai nội tiết tố - dạng uống Phác đồ Liều lượng Estrogen + Progestin, thời gian sử dụng (ngày) và tên thương mại. 1. EE 50 µg + Norgestrel 500 mg 1. Thuốc kết hợp a. Đơn pha 2. EE 30 µg + Levonorgestrel 150 mg 3. EE 30 µg + Levonorgestrel 300 mg 4. EE 20 µg + Desogestrel 150 mg b. Hai pha EE 35 µg + Norethindrone 500 mg EE 20 µg + Desogestrel 150 mg c. Ba pha 1."
+            "text": "Phù nề, đau vú Vô kinh, chu kỳ kinh nguyệt không đều Rối loạn dung nạp glucose, thay đổi tâm trạng và trầm cảm là những triệu chứng có thể xảy ra, mặc dù không phổ biến. Bảng 11.10: Chế phẩm tránh thai nội tiết tố - dạng uống Phác đồ Liều lượng Estrogen + Progestin, thời gian sử dụng (ngày) và tên thương mại. 1. EE 50 µg + Norgestrel 500 mg 1. Thuốc kết hợp a. Đơn pha 2. EE 30 µg + Levonorgestrel 150 mg 3. EE 30 µg + Levonorgestrel 300 mg 4. EE 20 µg + Desogestrel 150 mg b. Hai pha EE 35 µg + Norethindrone 500 mg EE 20 µg + Desogestrel 150 mg c. Ba pha 1."
           },
           {
             "type": "paragraph",
@@ -7679,7 +9319,7 @@ window.BOOK_CHAPTERS = [
             "width": 885,
             "height": 442,
             "figureCode": "Hình tr.221",
-            "caption": "Hình minh họa trang 221 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Estrogen được sản sinh bởi buồng trứng, nhau thai và một lượng nhỏ (tr. 221)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -7708,7 +9348,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s4",
         "code": "11.4",
-        "title": "Hormone và Các Chủ đề Dược lý Khác — Mục 4",
+        "title": "Androgen Và Steroid Đồng Hóa",
         "blocks": [
           {
             "type": "paragraph",
@@ -7746,11 +9386,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "212 Phân loại thuốc trong dược lý học Thuốc steroid đồng hóa Liều lượng và đường dùng Tên thương mại Bảng 11.11: Chế phẩm steroid đồng hóa Methandienone 2–5 mg/ngày đường uống, Viên nén PRONABOL, ANOBOLEX 2,5 mg Nandrolone phenylpropionate tiêm bắp 10–50 mg/tuần, Thuốc tiêm DURABOLIN 10,25 mg/ml Nandrolone decanoate tiêm bắp 25–100 mg/3 tuần, tiêm DECADURABOLIN 25, 100 mg/ml thuốc tiêm Ethylestrenon ORABOLIN bắp 2–4 mg/ngày, đường Oxandrolone ANAVAR uống 5–10 mg/ngày, đường Stanozolol STROMBA, NEURABOL uống 2–10 mg/ngày, đường uống Bảng 11.12: Androgen, steroid đồng hóa và chất kháng androgen Androgen Testosterone (25 mg/ml tiêm bắp) Testosterone propionate (25–50 mg tiêm bắp, ba lần một tuần) Testosterone enanthate (250 mg mỗi 2-3 tuần) Testosterone undecanoate (40– 120 mg/ngày) Mesterolone (25–75 mg/ngày) z Sự phát triển của các đặc điểm giới tính thứ cấp và tình dục cơ quan Cần thiết cho quá trình sinh tinh bình thường và duy trì chức năng sinh dục ở nam giới."
+            "text": "Thuốc steroid đồng hóa Liều lượng và đường dùng Tên thương mại Bảng 11.11: Chế phẩm steroid đồng hóa Methandienone 2–5 mg/ngày đường uống, Viên nén PRONABOL, ANOBOLEX 2,5 mg Nandrolone phenylpropionate tiêm bắp 10–50 mg/tuần, Thuốc tiêm DURABOLIN 10,25 mg/ml Nandrolone decanoate tiêm bắp 25–100 mg/3 tuần, tiêm DECADURABOLIN 25, 100 mg/ml thuốc tiêm Ethylestrenon ORABOLIN bắp 2–4 mg/ngày, đường Oxandrolone ANAVAR uống 5–10 mg/ngày, đường Stanozolol STROMBA, NEURABOL uống 2–10 mg/ngày, đường uống Bảng 11.12: Androgen, steroid đồng hóa và chất kháng androgen Androgen Testosterone (25 mg/ml tiêm bắp) Testosterone propionate (25–50 mg tiêm bắp, ba lần một tuần) Testosterone enanthate (250 mg mỗi 2-3 tuần) Testosterone undecanoate (40– 120 mg/ngày) Mesterolone (25–75 mg/ngày)"
+          },
+          {
+            "type": "bullet",
+            "text": "Sự phát triển của các đặc điểm giới tính thứ cấp và tình dục cơ quan Cần thiết cho quá trình sinh tinh bình thường và duy trì chức năng sinh dục ở nam giới."
           },
           {
             "type": "paragraph",
-            "text": "Thúc đẩy sự phát triển xương, tổng hợp protein và cân bằng nitơ dương. z Có tác dụng đồng hóa Tăng cường tổng hợp protein và tăng khối lượng cơ bắp Thuốc steroid đồng hóa Methandienone Nandrolone phenylpropionat Nandrolone decanoate Ethylestrenol Oxandrolone Stanozolol Thuốc kháng androgen Cyproterone axetat z Liên kết cạnh tranh với thụ thể androgen Ngăn chặn tác dụng của androgen. Ngoài ra còn có hoạt tính progestin."
+            "text": "Thúc đẩy sự phát triển xương, tổng hợp protein và cân bằng nitơ dương."
+          },
+          {
+            "type": "bullet",
+            "text": "Có tác dụng đồng hóa Tăng cường tổng hợp protein và tăng khối lượng cơ bắp Thuốc steroid đồng hóa Methandienone Nandrolone phenylpropionat Nandrolone decanoate Ethylestrenol Oxandrolone Stanozolol Thuốc kháng androgen Cyproterone axetat"
+          },
+          {
+            "type": "bullet",
+            "text": "Liên kết cạnh tranh với thụ thể androgen Ngăn chặn tác dụng của androgen. Ngoài ra còn có hoạt tính progestin."
           },
           {
             "type": "paragraph",
@@ -7762,7 +9414,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tăng tính hung hăng, triệu chứng loạn thần - các loại thuốc làm tăng nguy cơ mắc bệnh tim mạch vành. Độc tính gan z Tăng ham muốn tình dục nghiêm trọng ở nam giới Ung thư tuyến tiền liệt Chứng rậm lông ở nữ giới — được sử dụng cùng với estrogen z Chứng vú to ở phụ Trong trường hợp ung thư tuyến nữ, đau ngực, nhiễm độc gan tiền liệt kết hợp với thuốc tương tự GnRH/leuprolide, Giảm ham muốn tình dục và phì đại tuyến tiền liệt lành tính bất lực (BPH), hói đầu kiểu nam giới, rậm lông BPH, chứng hói đầu ở nam giới, phòng ngừa ung thư tuyến tiền liệt"
+            "text": "Tăng tính hung hăng, triệu chứng loạn thần - các loại thuốc làm tăng nguy cơ mắc bệnh tim mạch vành. Độc tính gan"
+          },
+          {
+            "type": "bullet",
+            "text": "Tăng ham muốn tình dục nghiêm trọng ở nam giới Ung thư tuyến tiền liệt Chứng rậm lông ở nữ giới — được sử dụng cùng với estrogen"
+          },
+          {
+            "type": "bullet",
+            "text": "Chứng vú to ở phụ Trong trường hợp ung thư tuyến nữ, đau ngực, nhiễm độc gan tiền liệt kết hợp với thuốc tương tự GnRH/leuprolide, Giảm ham muốn tình dục và phì đại tuyến tiền liệt lành tính bất lực (BPH), hói đầu kiểu nam giới, rậm lông BPH, chứng hói đầu ở nam giới, phòng ngừa ung thư tuyến tiền liệt"
           },
           {
             "type": "subheading",
@@ -7795,8 +9455,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_191.jpg",
             "width": 709,
             "height": 214,
-            "figureCode": "Hình tr.224",
-            "caption": "Hình minh họa trang 224 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 11.13",
+            "caption": "Bảng 11.13: Thời gian bắt đầu và thời gian tác dụng của các chế phẩm insulin Insulin Khởi phát Thời lượng (giờ) Tác dụng nhanh và ngắn hạn 10–15 phút 2–5 Lispro 10–15 phút 3–5 Aspart Glulisine 10–15 phút 1–2 Tác dụng",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -7806,7 +9466,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "214 Phân loại thuốc trong dược lý học Bảng 11.13: Thời gian bắt đầu và thời gian tác dụng của các chế phẩm insulin Insulin Khởi phát Thời lượng (giờ) Tác dụng nhanh và ngắn hạn 10–15 phút 2–5 Lispro 10–15 phút 3–5 Aspart Glulisine 10–15 phút 1–2 Tác dụng ngắn 30–60 phút 5–8 Thông thường (Loại thường, dễ hòa tan) Tác dụng trung gian 16–24 Insulin dạng huyền phù kẽm (Lente) 3–4 giờ 18–24 NPH (insulin isophane) 2 giờ Tác dụng kéo dài 2–5 giờ 18–24 Glargine Detemir 1–2 giờ 6–24 1–2 giờ >40 Degludec NPH – protamine trung tính hagedorn Các chất tương tự insulin Được tạo ra bằng cách điều chỉnh nhỏ vị trí của các axit amin trong insulin."
+            "text": "Bảng 11.13: Thời gian bắt đầu và thời gian tác dụng của các chế phẩm insulin Insulin Khởi phát Thời lượng (giờ) Tác dụng nhanh và ngắn hạn 10–15 phút 2–5 Lispro 10–15 phút 3–5 Aspart Glulisine 10–15 phút 1–2 Tác dụng ngắn 30–60 phút 5–8 Thông thường (Loại thường, dễ hòa tan) Tác dụng trung gian 16–24 Insulin dạng huyền phù kẽm (Lente) 3–4 giờ 18–24 NPH (insulin isophane) 2 giờ Tác dụng kéo dài 2–5 giờ 18–24 Glargine Detemir 1–2 giờ 6–24 1–2 giờ >40 Degludec NPH – protamine trung tính hagedorn Các chất tương tự insulin Được tạo ra bằng cách điều chỉnh nhỏ vị trí của các axit amin trong insulin."
           },
           {
             "type": "paragraph",
@@ -7860,7 +9520,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 388,
             "figureCode": "Hình tr.226",
-            "caption": "Hình minh họa trang 226 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Androgen Và Steroid Đồng Hóa (tr. 226)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -7941,13 +9601,13 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 390,
             "figureCode": "Hình tr.226",
-            "caption": "Hình minh họa trang 226 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Hormone và Các Chủ đề Dược lý Khác: Mục 11.4: Thuốc có thể gây tăng đường huyết (tr. 226)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "216 Phân loại thuốc trong dược lý học Metformin là loại thuốc được sử dụng phổ biến nhất, đặc biệt là ở những bệnh nhân tiểu đường béo phì, ngoại trừ những người có chỉ số BMI thấp."
+            "text": "Metformin là loại thuốc được sử dụng phổ biến nhất, đặc biệt là ở những bệnh nhân tiểu đường béo phì, ngoại trừ những người có chỉ số BMI thấp."
           },
           {
             "type": "paragraph",
@@ -8017,14 +9677,70 @@ window.BOOK_CHAPTERS = [
             "file": "img_195.jpg",
             "width": 907,
             "height": 245,
-            "figureCode": "Hình tr.228",
-            "caption": "Hình minh họa trang 228 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "figureCode": "Hình 11.15",
+            "caption": "Bảng 11.15: So sánh giữa oxytocin và ergometrine Nguồn Tổng hợp (dùng cho mục đích thương mại) Tự nhiên (Claviceps purpurea) Hoá học Ancaloit peptit Hành động trên Thụ thể oxytocin được thụ thể 5HT Sự xảy ra sản sinh",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "Bảng 11.15: So sánh giữa oxytocin và ergometrine Nguồn Tổng hợp (dùng cho mục đích thương mại) Tự nhiên (Claviceps purpurea) Hoá học Ancaloit peptit Hành động trên Thụ thể oxytocin được thụ thể 5HT Sự xảy ra sản sinh trong cơ thể (nội sinh) Không Ngoại sinh Sự quản lý hiệu quả khi dùng đường uống z Cả tiêm bắp và tiêm tĩnh mạch Thời gian tác dụng Ngắn Dài hơn z Được truyền qua đường tĩnh mạch z Given as IV drip t½ 15 phút 1–2 giờ Tác động lên tử cung z Hợp đồng giữa thân và đáy z Thư giãn đoạn dưới z Relaxes lower segment Âm thanh tăng lên. z Gây chuyển dạ Công dụng z Sự tiết sữa sau khi sinh z Milk ejection after delivery Oxytocin Ergometrine z Có hiệu quả khi dùng đường uống z Effective orally z Co thắt toàn bộ tử cung Không thư giãn. z PPH z Để đảm bảo sự co hồi tử cung"
+            "text": "Bảng 11.15: So sánh giữa oxytocin và ergometrine Nguồn Tổng hợp (dùng cho mục đích thương mại) Tự nhiên (Claviceps purpurea) Hoá học Ancaloit peptit Hành động trên Thụ thể oxytocin được thụ thể 5HT Sự xảy ra sản sinh trong cơ thể (nội sinh) Không Ngoại sinh Sự quản lý hiệu quả khi dùng đường uống"
+          },
+          {
+            "type": "bullet",
+            "text": "Cả tiêm bắp và tiêm tĩnh mạch Thời gian tác dụng Ngắn Dài hơn"
+          },
+          {
+            "type": "bullet",
+            "text": "Được truyền qua đường tĩnh mạch"
+          },
+          {
+            "type": "bullet",
+            "text": "Given as IV drip t½ 15 phút 1–2 giờ Tác động lên tử cung"
+          },
+          {
+            "type": "bullet",
+            "text": "Hợp đồng giữa thân và đáy"
+          },
+          {
+            "type": "bullet",
+            "text": "Thư giãn đoạn dưới"
+          },
+          {
+            "type": "bullet",
+            "text": "Relaxes lower segment Âm thanh tăng lên."
+          },
+          {
+            "type": "bullet",
+            "text": "Gây chuyển dạ Công dụng"
+          },
+          {
+            "type": "bullet",
+            "text": "Sự tiết sữa sau khi sinh"
+          },
+          {
+            "type": "bullet",
+            "text": "Milk ejection after delivery Oxytocin Ergometrine"
+          },
+          {
+            "type": "bullet",
+            "text": "Có hiệu quả khi dùng đường uống"
+          },
+          {
+            "type": "bullet",
+            "text": "Effective orally"
+          },
+          {
+            "type": "bullet",
+            "text": "Co thắt toàn bộ tử cung Không thư giãn."
+          },
+          {
+            "type": "bullet",
+            "text": "PPH"
+          },
+          {
+            "type": "bullet",
+            "text": "Để đảm bảo sự co hồi tử cung"
           },
           {
             "type": "image",
@@ -8032,21 +9748,109 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 326,
             "figureCode": "Hình tr.228",
-            "caption": "Hình minh họa trang 228 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Hormone và Các Chủ đề Dược lý Khác: Oxytocin Và Các Thuốc Tác Động Lên Tử Cung (tr. 228)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
           {
             "type": "paragraph",
-            "text": "218 Phân loại thuốc trong dược lý học Cơ chế tác dụng và các Thuốc tác dụng Thuốc kích thích tử cung (thuốc co tử cung hoặc thuốc oxytocin) Oxytocin Kích hoạt các thụ thể oxytocin, làm co thắt đáy vị và thân tử cung, đoạn dưới tử cung được thư giãn."
+            "text": "Cơ chế tác dụng và các Thuốc tác dụng Thuốc kích thích tử cung (thuốc co tử cung hoặc thuốc oxytocin) Oxytocin Kích hoạt các thụ thể oxytocin, làm co thắt đáy vị và thân tử cung, đoạn dưới tử cung được thư giãn."
           },
           {
             "type": "paragraph",
-            "text": "z lực và tần số co bóp, hoàn toàn thư giãn giữa các lần co bóp Tử cung đủ tháng rất nhạy cảm Ergometrine z Kích hoạt các thụ thể serotonin z lực, tần số tử cung sự co thắt z Co thắt toàn bộ tử cung z Contracts whole uterus Không có khoảng nghỉ giữa các âm z z tone ↑ Prostaglandin (PGE2, PGF2a) z Tác động lên thụ thể prostanoid z Gây ra sự chín muồi của cổ tử cung z Co thắt cả tử cung đang mang thai và không mang thai z Kích thích thụ thể b2 và làm giãn Thuốc giảm co tử cung Salbutamol, Ritodrine, Isoxsuprine tử cung — Atosiban z Thuốc đối kháng thụ thể oxytocin Không được ưa Magiê sulfat (IV) chuộng z Giảm nhu động tử cung và z Ức chế co giật làm giãn tử cung Các thuốc giảm co tử cung khác CCBs, nifedipine (SL) ethanol (IV); Aspirin, indomethacin (Ức chế PG) Bảng 11.16: Thuốc kích thích co tử cung và thuốc giảm co tử cung Công dụng ADR Liều lượng lớn gây ra ngộ độc nước z Gây chuyển dạ và tăng cường chuyển dạ; Xuất huyết sau sinh; z Để gây chuyển dạ giữa thai kỳ phá thai PPH Buồn nôn, nôn mửa, Tăng huyết áp z Để đảm bảo tử cung Sự thoái hóa sau khi sinh."
+            "text": "z lực và tần số co bóp, hoàn toàn thư giãn giữa các lần co bóp Tử cung đủ tháng rất nhạy cảm Ergometrine"
+          },
+          {
+            "type": "bullet",
+            "text": "Kích hoạt các thụ thể serotonin z lực, tần số tử cung sự co thắt"
+          },
+          {
+            "type": "bullet",
+            "text": "Co thắt toàn bộ tử cung"
+          },
+          {
+            "type": "bullet",
+            "text": "Contracts whole uterus Không có khoảng nghỉ giữa các âm z z tone ↑ Prostaglandin (PGE2, PGF2a)"
+          },
+          {
+            "type": "bullet",
+            "text": "Tác động lên thụ thể prostanoid"
+          },
+          {
+            "type": "bullet",
+            "text": "Gây ra sự chín muồi của cổ tử cung"
+          },
+          {
+            "type": "bullet",
+            "text": "Co thắt cả tử cung đang mang thai và không mang thai"
+          },
+          {
+            "type": "bullet",
+            "text": "Kích thích thụ thể b2 và làm giãn Thuốc giảm co tử cung Salbutamol, Ritodrine, Isoxsuprine tử cung — Atosiban"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc đối kháng thụ thể oxytocin Không được ưa Magiê sulfat (IV) chuộng"
+          },
+          {
+            "type": "bullet",
+            "text": "Giảm nhu động tử cung và"
+          },
+          {
+            "type": "bullet",
+            "text": "Ức chế co giật làm giãn tử cung Các thuốc giảm co tử cung khác CCBs, nifedipine (SL) ethanol (IV); Aspirin, indomethacin (Ức chế PG) Bảng 11.16: Thuốc kích thích co tử cung và thuốc giảm co tử cung Công dụng ADR Liều lượng lớn gây ra ngộ độc nước"
+          },
+          {
+            "type": "bullet",
+            "text": "Gây chuyển dạ và tăng cường chuyển dạ; Xuất huyết sau sinh;"
+          },
+          {
+            "type": "bullet",
+            "text": "Để gây chuyển dạ giữa thai kỳ phá thai PPH Buồn nôn, nôn mửa, Tăng huyết áp"
+          },
+          {
+            "type": "bullet",
+            "text": "Để đảm bảo tử cung Sự thoái hóa sau khi sinh."
           },
           {
             "type": "paragraph",
-            "text": "Để ngăn ngừa tình trạng tử cung nhão sau khi sinh mổ. Buồn nôn, nôn mửa, đau đầu, tiêu chảy, sốt z Gây chuyển dạ giữa thai kỳ phá thai z PPH z PPH z Chuẩn bị cổ tử cung z Gây chuyển dạ z Induction of labour Lo lắng, tim đập nhanh, bồn chồn, hạ huyết áp, đau đầu, rối loạn nhịp tim. Để trì hoãn sinh non Đe dọa phá thai z Đau bụng kinh z Dysmenorrhoea z Suppresses convulsions z Thuốc giảm co tử cung Kiểm soát huyết áp trong tiền sản giật và sản giật Làm giãn tử cung Được sử dụng như các phương án thay thế"
+            "text": "Để ngăn ngừa tình trạng tử cung nhão sau khi sinh mổ. Buồn nôn, nôn mửa, đau đầu, tiêu chảy, sốt"
+          },
+          {
+            "type": "bullet",
+            "text": "Gây chuyển dạ giữa thai kỳ phá thai"
+          },
+          {
+            "type": "bullet",
+            "text": "PPH"
+          },
+          {
+            "type": "bullet",
+            "text": "Chuẩn bị cổ tử cung"
+          },
+          {
+            "type": "bullet",
+            "text": "Gây chuyển dạ"
+          },
+          {
+            "type": "bullet",
+            "text": "Induction of labour Lo lắng, tim đập nhanh, bồn chồn, hạ huyết áp, đau đầu, rối loạn nhịp tim. Để trì hoãn sinh non Đe dọa phá thai"
+          },
+          {
+            "type": "bullet",
+            "text": "Đau bụng kinh"
+          },
+          {
+            "type": "bullet",
+            "text": "Dysmenorrhoea"
+          },
+          {
+            "type": "bullet",
+            "text": "Suppresses convulsions"
+          },
+          {
+            "type": "bullet",
+            "text": "Thuốc giảm co tử cung Kiểm soát huyết áp trong tiền sản giật và sản giật Làm giãn tử cung Được sử dụng như các phương án thay thế"
           },
           {
             "type": "image",
@@ -8054,7 +9858,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 326,
             "figureCode": "Hình tr.229",
-            "caption": "Hình minh họa trang 229 — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)",
+            "caption": "Hình minh họa: Hormone và Các Chủ đề Dược lý Khác: Oxytocin Và Các Thuốc Tác Động Lên Tử Cung (tr. 229)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)."
           },
@@ -8106,7 +9910,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "220 Phân loại thuốc trong dược lý học Hộp thông tin chính 11.5: Các hormone ảnh hưởng đến quá trình chuyển hóa xương"
+            "text": "Hộp thông tin chính 11.5: Các hormone ảnh hưởng đến quá trình chuyển hóa xương"
           },
           {
             "type": "paragraph",
@@ -8130,15 +9934,79 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 11.17: Các đặc điểm nổi bật của thuốc ảnh hưởng đến chuyển hóa canxi Tác dụng sinh lý Tác dụng phụ Công dụng 1. Canxi Phòng ngừa và điều trị chứng tăng canxi huyết ( Ca++) thiếu hụt z Khả năng kích thích của mô chứng co cứng do hạ canxi máu z Sự khớp nối kích thích-co cơ Loãng xương Bệnh z Sự tiết ra từ các tuyến còi xương do thiếu vitamin D (có bổ sung vitamin D) (with vit D) z Khả năng co bóp cơ tim z Là thuốc kháng axit (CaCO3) z Sự hình thành xương và răng z Tính toàn vẹn của màng tế bào và da (hiệu ứng giả dược) màng nhầy z Cần thiết cho máu bình thường đông máu 2."
+            "text": "Bảng 11.17: Các đặc điểm nổi bật của thuốc ảnh hưởng đến chuyển hóa canxi Tác dụng sinh lý Tác dụng phụ Công dụng 1. Canxi Phòng ngừa và điều trị chứng tăng canxi huyết ( Ca++) thiếu hụt"
+          },
+          {
+            "type": "bullet",
+            "text": "Khả năng kích thích của mô chứng co cứng do hạ canxi máu"
+          },
+          {
+            "type": "bullet",
+            "text": "Sự khớp nối kích thích-co cơ Loãng xương Bệnh"
+          },
+          {
+            "type": "bullet",
+            "text": "Sự tiết ra từ các tuyến còi xương do thiếu vitamin D (có bổ sung vitamin D) (with vit D)"
+          },
+          {
+            "type": "bullet",
+            "text": "Khả năng co bóp cơ tim"
+          },
+          {
+            "type": "bullet",
+            "text": "Là thuốc kháng axit (CaCO3)"
+          },
+          {
+            "type": "bullet",
+            "text": "Sự hình thành xương và răng"
+          },
+          {
+            "type": "bullet",
+            "text": "Tính toàn vẹn của màng tế bào và da (hiệu ứng giả dược) màng nhầy"
+          },
+          {
+            "type": "bullet",
+            "text": "Cần thiết cho máu bình thường đông máu 2."
           },
           {
             "type": "paragraph",
-            "text": "Phốt pho Thiếu hụt phốt pho z Sự hình thành răng và xương z tăng phosphat huyết) Trong các phản ứng phosphoryl hóa z Duy trì cân bằng axit-bazơ trong huyết tương và tế bào (chất đệm) z Đóng vai trò thiết yếu trong các phản ứng enzym, tính toàn vẹn về cấu trúc và chức năng của tế bào 3. Hormone tuyến cận giáp z Duy trì nồng độ Ca2+ trong huyết tương thyroidism bằng cách huy động Ca++ từ xương và thúc đẩy quá trình tái hấp thu Ca++."
+            "text": "Phốt pho Thiếu hụt phốt pho:"
+          },
+          {
+            "type": "bullet",
+            "text": "Sự hình thành răng và xương z tăng phosphat huyết) Trong các phản ứng phosphoryl hóa"
+          },
+          {
+            "type": "bullet",
+            "text": "Duy trì cân bằng axit-bazơ trong huyết tương và tế bào (chất đệm)"
+          },
+          {
+            "type": "bullet",
+            "text": "Đóng vai trò thiết yếu trong các phản ứng enzym, tính toàn vẹn về cấu trúc và chức năng của tế bào 3. Hormone tuyến cận giáp"
+          },
+          {
+            "type": "bullet",
+            "text": "Duy trì nồng độ Ca2+ trong huyết tương thyroidism bằng cách huy động Ca++ từ xương và thúc đẩy quá trình tái hấp thu Ca++."
           },
           {
             "type": "paragraph",
-            "text": "Từ thận; z Kích z Teriparatide (rPTH) hữu ích trong điều trị loãng xương thích tổng hợp vitamin D3; z Kích thích nguyên bào xương tạo ra phối tử RANK quá trình tạo hình xương z Thúc đẩy quá trình bài tiết phốt phát 1. Phòng ngừa thiếu hụt vitamin D 2. Còi xương và nhuyễn xương do thiếu dinh dưỡng 3. Bệnh còi xương phụ thuộc vitamin D và kháng vitamin D 4. Loãng xương do tuổi già 5. Suy tuyến cận giáp 4."
+            "text": "Từ thận;:"
+          },
+          {
+            "type": "bullet",
+            "text": "Kích"
+          },
+          {
+            "type": "bullet",
+            "text": "Teriparatide (rPTH) hữu ích trong điều trị loãng xương thích tổng hợp vitamin D3;"
+          },
+          {
+            "type": "bullet",
+            "text": "Kích thích nguyên bào xương tạo ra phối tử RANK quá trình tạo hình xương"
+          },
+          {
+            "type": "bullet",
+            "text": "Thúc đẩy quá trình bài tiết phốt phát 1. Phòng ngừa thiếu hụt vitamin D 2. Còi xương và nhuyễn xương do thiếu dinh dưỡng 3. Bệnh còi xương phụ thuộc vitamin D và kháng vitamin D 4. Loãng xương do tuổi già 5. Suy tuyến cận giáp 4."
           },
           {
             "type": "paragraph",
@@ -8146,11 +10014,27 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Uống canxi có thể gây táo bón. Liều dùng: 0,5–1 g z. Suy nhược, ngứa và một số bệnh ngoài Tăng phosphat máu – tiêu xương, vôi hóa mô mềm z Tăng canxi huyết mạn tính (không kèm — Chẩn đoán giả suy tuyến cận giáp Ngộ độc vitamin D, loãng xương, tăng canxi huyết, buồn nôn, đau bụng, sỏi thận, tăng huyết áp. (Tiếp theo...) Bảng 11.17: Các đặc điểm nổi bật của thuốc ảnh hưởng đến chuyển hóa canxi (Tiếp theo...) Tác dụng sinh lý Tác dụng phụ Công dụng 5."
+            "text": "Uống canxi có thể gây táo bón. Liều dùng: 0,5–1 g"
+          },
+          {
+            "type": "bullet",
+            "text": "Suy nhược, ngứa và một số bệnh ngoài Tăng phosphat máu – tiêu xương, vôi hóa mô mềm"
+          },
+          {
+            "type": "bullet",
+            "text": "Tăng canxi huyết mạn tính (không kèm — Chẩn đoán giả suy tuyến cận giáp Ngộ độc vitamin D, loãng xương, tăng canxi huyết, buồn nôn, đau bụng, sỏi thận, tăng huyết áp. (Tiếp theo...) Bảng 11.17: Các đặc điểm nổi bật của thuốc ảnh hưởng đến chuyển hóa canxi (Tiếp theo...) Tác dụng sinh lý Tác dụng phụ Công dụng 5."
           },
           {
             "type": "paragraph",
-            "text": "Calcitonin Tăng canxi huyết z Ca++ và phosphat Loãng xương Ức chế quá trình tiêu xương do tế bào hủy xương gây ra; Sự tái hấp thu Ca++ và phosphat từ thận bệnh Paget Ung thư xương di căn 6. Bisphosphonates Thế hệ I Etidronate, Tiludronate Thế hệ thứ II Alendronate, Pamidronate, Ibandronate Thế hệ III Residronate, Zolendronate Bisphosphonates Tập trung điều trị tại các vị trí đang diễn ra quá trình tái tạo xương cấp tính. Loãng xương bệnh Paget z Paget’s disease Tăng canxi huyết do ung thư Hướng dẫn viên thuốc tablet Tránh ăn trong vòng 1 giờ tiếp theo."
+            "text": "Calcitonin Tăng canxi huyết:"
+          },
+          {
+            "type": "bullet",
+            "text": "Ca++ và phosphat Loãng xương Ức chế quá trình tiêu xương do tế bào hủy xương gây ra; Sự tái hấp thu Ca++ và phosphat từ thận bệnh Paget Ung thư xương di căn 6. Bisphosphonates Thế hệ I Etidronate, Tiludronate Thế hệ thứ II Alendronate, Pamidronate, Ibandronate Thế hệ III Residronate, Zolendronate Bisphosphonates Tập trung điều trị tại các vị trí đang diễn ra quá trình tái tạo xương cấp tính. Loãng xương bệnh Paget"
+          },
+          {
+            "type": "bullet",
+            "text": "Paget’s disease Tăng canxi huyết do ung thư Hướng dẫn viên thuốc tablet Tránh ăn trong vòng 1 giờ tiếp theo."
           },
           {
             "type": "paragraph",
@@ -8162,19 +10046,47 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bảng 11.18: Nguyên nhân, đặc điểm lâm sàng và điều trị hạ kali máu và tăng kali máu Đặc điểm lâm sàng Sự đối đãi Nguyên nhân Hạ kali máu Mệt mỏi, yếu cơ, lú lẫn tâm thần, khát nước, hạ huyết áp, nhịp tim chậm, rối loạn nhịp tim, suy thận, liệt cơ thần kinh Thiếu hụt dinh dưỡng Mất nước quá nhiều qua mồ hôi, nôn mửa, tiêu chảy z Nhiễm toan ceton do tiểu đường z Quá liều thuốc lợi tiểu z Hội chứng Fanconi z Hội chứng thận hư Tăng kali máu Rối loạn nhịp tim, liệt cơ xương và hô hấp, ngừng tim."
+            "text": "Bảng 11.18: Nguyên nhân, đặc điểm lâm sàng và điều trị hạ kali máu và tăng kali máu Đặc điểm lâm sàng Sự đối đãi Nguyên nhân Hạ kali máu Mệt mỏi, yếu cơ, lú lẫn tâm thần, khát nước, hạ huyết áp, nhịp tim chậm, rối loạn nhịp tim, suy thận, liệt cơ thần kinh Thiếu hụt dinh dưỡng Mất nước quá nhiều qua mồ hôi, nôn mửa, tiêu chảy"
+          },
+          {
+            "type": "bullet",
+            "text": "Nhiễm toan ceton do tiểu đường"
+          },
+          {
+            "type": "bullet",
+            "text": "Quá liều thuốc lợi tiểu"
+          },
+          {
+            "type": "bullet",
+            "text": "Hội chứng Fanconi"
+          },
+          {
+            "type": "bullet",
+            "text": "Hội chứng thận hư Tăng kali máu Rối loạn nhịp tim, liệt cơ xương và hô hấp, ngừng tim."
+          },
+          {
+            "type": "bullet",
+            "text": "Do thuốc gây ra (thuốc ức chế ACE, spironolactone)"
+          },
+          {
+            "type": "bullet",
+            "text": "Bệnh Addison 221 Hormone và các chủ đề khác Viêm dạ dày thực quản các triệu chứng giống cúm"
+          },
+          {
+            "type": "bullet",
+            "text": "Flu-like symptoms Tăng canxi huyết Đau đầu, đau nhức cơ thể, viêm tĩnh mạch huyết khối khi truyền dịch tĩnh mạch."
           },
           {
             "type": "paragraph",
-            "text": "z Do thuốc gây ra (thuốc ức chế ACE, spironolactone) z Bệnh Addison 221 Hormone và các chủ đề khác Viêm dạ dày thực quản các triệu chứng giống cúm z Flu-like symptoms Tăng canxi huyết Đau đầu, đau nhức cơ thể, viêm tĩnh mạch huyết khối khi truyền dịch tĩnh mạch."
+            "text": "Nên uống thuốc:"
+          },
+          {
+            "type": "bullet",
+            "text": "Tablet khi bụng đói vào buổi sáng trước bữa ăn sáng. Sử dụng lâu dài—bệnh nhuyễn xương Liều cao hơn —hoại tử xương hàm Uống một cốc nước đầy cùng với the jaw Bệnh nhân nên ngồi thẳng và không nằm xuống trong vòng 1 giờ sau khi uống thuốc."
           },
           {
             "type": "paragraph",
-            "text": "Nên uống thuốc z Tablet khi bụng đói vào buổi sáng trước bữa ăn sáng. Sử dụng lâu dài—bệnh nhuyễn xương Liều cao hơn —hoại tử xương hàm Uống một cốc nước đầy cùng với the jaw Bệnh nhân nên ngồi thẳng và không nằm xuống trong vòng 1 giờ sau khi uống thuốc."
-          },
-          {
-            "type": "paragraph",
-            "text": "Nhẹ—kali clorua đường uống Trường hợp nặng — Truyền KCl chậm qua đường tĩnh mạch (truyền kali nhanh có thể gây tử vong đột ngột do ngừng tim) Bài tiết K+ qua nước tiểu nhờ lọc máu và thuốc lợi tiểu (Frusemide + một loại thiazide) Nhựa trao đổi cation, thúc đẩy K+ Truyền insulin vào tế bào bằng cách sử dụng 5-10 đơn vị insulin thông thường cùng với 50 ml dung dịch glucose 50% truyền tĩnh mạch trong 5 phút. 222 Phân loại thuốc trong dược lý học"
+            "text": "Nhẹ—kali clorua đường uống Trường hợp nặng — Truyền KCl chậm qua đường tĩnh mạch (truyền kali nhanh có thể gây tử vong đột ngột do ngừng tim) Bài tiết K+ qua nước tiểu nhờ lọc máu và thuốc lợi tiểu (Frusemide + một loại thiazide) Nhựa trao đổi cation, thúc đẩy K+ Truyền insulin vào tế bào bằng cách sử dụng 5-10 đơn vị insulin thông thường cùng với 50 ml dung dịch glucose 50% truyền tĩnh mạch trong 5 phút."
           }
         ]
       },
@@ -8225,7 +10137,23 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nguồn: Streptomyces pilosus Dùng đường tiêm Ái lực cao với sắt Loại bỏ sắt khỏi hemosiderin, ferritin Phát ban, các triệu chứng tiêu hóa nhẹ sự xáo trộn Có tác dụng khi dùng đường uống Bảng 11.19: Các enzyme được sử dụng trong điều trị và chất chống oxy hóa Tác dụng phụ Đặc điểm nổi bật Enzyme Công dụng Các enzyme ở động vật có vú z Tiêm dưới da z Để đẩy nhanh quá trình hấp thụ chất lỏng Hyaluronidase và máu trong khối tụ máu z Để tăng hiệu quả của LA z To ↑ effectiveness of LA Trong chụp X-quang, chất này được dùng làm chất cản quang."
+            "text": "Nguồn: Streptomyces pilosus Dùng đường tiêm Ái lực cao với sắt Loại bỏ sắt khỏi hemosiderin, ferritin Phát ban, các triệu chứng tiêu hóa nhẹ sự xáo trộn Có tác dụng khi dùng đường uống Bảng 11.19: Các enzyme được sử dụng trong điều trị và chất chống oxy hóa Tác dụng phụ Đặc điểm nổi bật Enzyme Công dụng Các enzyme ở động vật có vú"
+          },
+          {
+            "type": "bullet",
+            "text": "Tiêm dưới da"
+          },
+          {
+            "type": "bullet",
+            "text": "Để đẩy nhanh quá trình hấp thụ chất lỏng Hyaluronidase và máu trong khối tụ máu"
+          },
+          {
+            "type": "bullet",
+            "text": "Để tăng hiệu quả của LA"
+          },
+          {
+            "type": "bullet",
+            "text": "To ↑ effectiveness of LA Trong chụp X-quang, chất này được dùng làm chất cản quang."
           },
           {
             "type": "paragraph",
@@ -8245,7 +10173,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dornase tuyến tụy Dịch tiết loãng Được sử dụng dưới dạng khí dung Phản ứng dị ứng Enzyme vi khuẩn Gây tiêu sợi huyết, được sử dụng tại chỗ để làm tan máu đông, mủ và làm sạch các chất cặn bã trong các vết loét mãn tính. z Streptokinase Streptodornase z Collagenase Loại bỏ mô hoại tử tại chỗ đối với các vết loét và vết bỏng trên da, nhằm thúc đẩy sự phát triển của mô hạt."
+            "text": "Dornase tuyến tụy Dịch tiết loãng Được sử dụng dưới dạng khí dung Phản ứng dị ứng Enzyme vi khuẩn Gây tiêu sợi huyết, được sử dụng tại chỗ để làm tan máu đông, mủ và làm sạch các chất cặn bã trong các vết loét mãn tính."
+          },
+          {
+            "type": "bullet",
+            "text": "Streptokinase Streptodornase"
+          },
+          {
+            "type": "bullet",
+            "text": "Collagenase Loại bỏ mô hoại tử tại chỗ đối với các vết loét và vết bỏng trên da, nhằm thúc đẩy sự phát triển của mô hạt."
           },
           {
             "type": "paragraph",
@@ -8288,15 +10224,43 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chống chỉ định trong trường hợp đang chảy máu Không nên sử dụng xung quanh khu vực bị nhiễm trùng. Lấy từ Clostridium histolyticum Enzyme phân giải protein thu được từ loài Serratia. (Tiếp theo...) 224 Phân loại thuốc trong dược lý học Bảng 11.19: Các enzyme được sử dụng trong điều trị và chất chống oxy hóa (Tiếp theo...) Enzyme Tác dụng phụ Đặc điểm nổi bật Công dụng Enzyme thực vật Papain Dùng bôi ngoài da để làm sạch bề mặt vết thương."
+            "text": "Chống chỉ định trong trường hợp đang chảy máu Không nên sử dụng xung quanh khu vực bị nhiễm trùng. Lấy từ Clostridium histolyticum Enzyme phân giải protein thu được từ loài Serratia. (Tiếp theo...) Bảng 11.19: Các enzyme được sử dụng trong điều trị và chất chống oxy hóa (Tiếp theo...) Enzyme Tác dụng phụ Đặc điểm nổi bật Công dụng Enzyme thực vật Papain Dùng bôi ngoài da để làm sạch bề mặt vết thương."
           },
           {
             "type": "paragraph",
-            "text": "Chất chống oxy hóa (AO) AO nội sinh AO ngăn ngừa tổn thương mô bằng cách can thiệp vào hoạt động của các gốc tự do ở các cấp độ khác nhau, chẳng hạn như ngăn chặn sự hình thành, loại bỏ chúng, v.v. Ngăn ngừa nhiều loại bệnh khác nhau, chẳng hạn như... Bệnh Alzheimer, xơ vữa động mạch, đái tháo đường, xơ gan z Superoxide dismutase Dạng khử của Glutathione Vitamin C, E Melatonin z Adenosine Beta -carotene z Nicotinamide Cũng có thể làm chậm quá trình lão hóa AO ngoại sinh Allopurinol, ACEI, CCBs, NSAIDs, selegiline, selen, kẽm, đồng, mangan Nghệ, cà chua, tỏi, đậu nành, nước ép bưởi, tảo xoắn."
+            "text": "Chất chống oxy hóa (AO) AO nội sinh AO ngăn ngừa tổn thương mô bằng cách can thiệp vào hoạt động của các gốc tự do ở các cấp độ khác nhau, chẳng hạn như ngăn chặn sự hình thành, loại bỏ chúng, v.v. Ngăn ngừa nhiều loại bệnh khác nhau, chẳng hạn như... Bệnh Alzheimer, xơ vữa động mạch, đái tháo đường, xơ gan"
+          },
+          {
+            "type": "bullet",
+            "text": "Superoxide dismutase Dạng khử của Glutathione Vitamin C, E Melatonin"
+          },
+          {
+            "type": "bullet",
+            "text": "Adenosine Beta -carotene"
+          },
+          {
+            "type": "bullet",
+            "text": "Nicotinamide Cũng có thể làm chậm quá trình lão hóa AO ngoại sinh Allopurinol, ACEI, CCBs, NSAIDs, selegiline, selen, kẽm, đồng, mangan Nghệ, cà chua, tỏi, đậu nành, nước ép bưởi, tảo xoắn."
           },
           {
             "type": "paragraph",
-            "text": "Thu được từ quả của Carica papaya — Thuốc nội sinh AO z N-acetylcysteine z N-acetylcysteine z Desferrioxamine z Ceruloplasmin z Ceruloplasmin Vitamin 225 Hormone và các chủ đề khác Bảng 11.20: Nguồn, liều lượng khuyến nghị hàng ngày và triệu chứng thiếu hụt của các loại vitamin khác nhau trong chế độ ăn (dành cho người lớn) Vitamin Nguồn dinh dưỡng quan trọng Lượng dùng hàng ngày Triệu chứng thiếu hụt Vitamin tan trong chất béo Vitamin A Các loại rau lá xanh như cà rốt, xoài, đu đủ, trứng, sữa, bơ, phô mai, gan và dầu gan cá."
+            "text": "Thu được từ quả của Carica papaya — Thuốc nội sinh AO"
+          },
+          {
+            "type": "bullet",
+            "text": "N-acetylcysteine"
+          },
+          {
+            "type": "bullet",
+            "text": "Desferrioxamine"
+          },
+          {
+            "type": "bullet",
+            "text": "Ceruloplasmin"
+          },
+          {
+            "type": "bullet",
+            "text": "Ceruloplasmin Vitamin 225 Hormone và các chủ đề khác Bảng 11.20: Nguồn, liều lượng khuyến nghị hàng ngày và triệu chứng thiếu hụt của các loại vitamin khác nhau trong chế độ ăn (dành cho người lớn) Vitamin Nguồn dinh dưỡng quan trọng Lượng dùng hàng ngày Triệu chứng thiếu hụt Vitamin tan trong chất béo Vitamin A Các loại rau lá xanh như cà rốt, xoài, đu đủ, trứng, sữa, bơ, phô mai, gan và dầu gan cá."
           },
           {
             "type": "paragraph",

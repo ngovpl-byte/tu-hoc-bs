@@ -9,7 +9,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Tổng quan về Hệ thống Miễn dịch",
+        "title": "Tóm Tắt, 12",
         "blocks": [
           {
             "type": "paragraph",
@@ -21,13 +21,9 @@ window.BOOK_CHAPTERS = [
             "width": 351,
             "height": 276,
             "figureCode": "Hình tr.15",
-            "caption": "Hình minh họa trang 15 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tóm Tắt, 12 (tr. 15)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "TỔNG QUAN VỀ HỆ MIỄN DỊCH BẨM SINH VÀ THÍCH NGHI, 3 GIỚI THIỆU VỀ HỆ MIỄN DỊCH BẨM SINH, 4 GIỚI THIỆU VỀ MIỄN DỊCH THÍCH NGHI, 4 Các đặc tính cơ bản của phản ứng miễn dịch thích ứng, 4 Tổng quan về miễn dịch dịch thể và miễn dịch tế bào, 6 Khởi đầu và phát triển các phản ứng miễn dịch thích ứng, 9 Các đặc điểm chính của miễn dịch dịch thể, 11 Các đặc điểm chính của miễn dịch qua trung gian tế bào, 11"
           },
           {
             "type": "subheading",
@@ -332,7 +328,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s4",
         "code": "1.4",
-        "title": "Tổng quan về Hệ thống Miễn dịch — Mục 4",
+        "title": "Lần đầu tiên chứng minh được khả năng miễn dịch dịch thể là do Emil",
         "blocks": [
           {
             "type": "paragraph",
@@ -557,7 +553,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Tế bào và Mô của Hệ Miễn dịch",
+        "title": "Tế Bào Của Hệ Miễn Dịch, 13",
         "blocks": [
           {
             "type": "paragraph",
@@ -569,7 +565,7 @@ window.BOOK_CHAPTERS = [
             "width": 353,
             "height": 277,
             "figureCode": "Hình tr.27",
-            "caption": "Hình minh họa trang 27 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tế Bào Của Hệ Miễn Dịch, 13 (tr. 27)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -584,10 +580,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "subheading",
             "text": "GIẢI PHẪU VÀ CHỨC NĂNG CỦA CÁC MÔ BẠCH HUYẾT, 30"
-          },
-          {
-            "type": "paragraph",
-            "text": "Tủy xương, 30 Tuyến ức, 32 Hệ bạch huyết, 34 Hạch bạch huyết, 35 Tổ chức giải phẫu của tế bào lympho B và T trong hạch bạch huyết, 35 Vận chuyển kháng nguyên qua các hạch bạch huyết, 38 Lá lách, 39 Hệ thống miễn dịch da và niêm mạc, 40"
           },
           {
             "type": "subheading",
@@ -694,7 +686,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s2",
         "code": "2.2",
-        "title": "Tế bào và Mô của Hệ Miễn dịch — Phần 2",
+        "title": "KHÔNG Nổi bật",
         "blocks": [
           {
             "type": "paragraph",
@@ -730,7 +722,7 @@ window.BOOK_CHAPTERS = [
             "width": 253,
             "height": 250,
             "figureCode": "Hình tr.30",
-            "caption": "Hình minh họa trang 30 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: KHÔNG Nổi bật (tr. 30)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -740,7 +732,7 @@ window.BOOK_CHAPTERS = [
             "width": 250,
             "height": 250,
             "figureCode": "Hình tr.30",
-            "caption": "Hình minh họa trang 30 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: KHÔNG Nổi bật (tr. 30)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -754,7 +746,7 @@ window.BOOK_CHAPTERS = [
             "width": 252,
             "height": 252,
             "figureCode": "Hình tr.30",
-            "caption": "Hình minh họa trang 30 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: KHÔNG Nổi bật (tr. 30)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -897,7 +889,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s3",
         "code": "2.3",
-        "title": "Tế bào và Mô của Hệ Miễn dịch — Mục 3",
+        "title": "Sự hoạt hóa của đại thực bào được thực hiện bởi các cytokine khác",
         "blocks": [
           {
             "type": "paragraph",
@@ -1036,7 +1028,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s4",
         "code": "2.4",
-        "title": "Tế bào và Mô của Hệ Miễn dịch — Phần 4",
+        "title": "phiên mã Dấu hiệu bề mặt CD11c BDCA-1 (CD1c) CD11c BDCA-3 (CD141)",
         "blocks": [
           {
             "type": "subheading",
@@ -1096,10 +1088,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tổng số tế bào lympho ở người trưởng thành khỏe mạnh xấp xỉ 5 × 10¹¹. Trong số đó, khoảng 2% nằm trong máu, 4% ở da, 10% ở tủy xương, 15% ở các mô bạch huyết niêm mạc của đường tiêu hóa và đường hô hấp, và 65% ở các cơ quan bạch huyết (chủ yếu là lá lách và hạch bạch huyết). Trước tiên, chúng tôi sẽ mô tả các đặc tính của các tế bào này và sau đó là sự phân bố của chúng trong các mô bạch huyết khác nhau."
-          },
-          {
-            "type": "paragraph",
             "text": "Các loại tế bào lympho Các tế bào lympho bao gồm các lớp riêng biệt với các chức năng và sản phẩm protein khác nhau (Bảng 2.4). Các lớp tế bào lympho chính đã được giới thiệu trong Chương 1 (xem Hình 1.5). Về mặt hình thái, tất cả các tế bào lympho đều tương tự nhau, và hình dạng của chúng không phản ánh tính không đồng nhất hoặc các chức năng đa dạng của chúng. Tế bào lympho B, các tế bào sản sinh kháng thể (globulin miễn dịch, Ig), được gọi như vậy vì ở chim, chúng được tìm thấy trưởng thành trong một cơ quan gọi là túi Fabricius."
           },
           {
@@ -1119,7 +1107,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s5",
         "code": "2.5",
-        "title": "Tế bào và Mô của Hệ Miễn dịch — Phần 5",
+        "title": "1–2 10 10 FOXP3+ (phổ biến nhất, nhưng cũng có các kiểu hình khác)",
         "blocks": [
           {
             "type": "paragraph",
@@ -1261,7 +1249,7 @@ window.BOOK_CHAPTERS = [
             "width": 520,
             "height": 254,
             "figureCode": "Hình tr.42",
-            "caption": "Hình minh họa trang 42 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: 1–2 10 10 FOXP3+ (phổ biến nhất, nhưng cũng có các kiểu hình khác) (tr. 42)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -1275,7 +1263,7 @@ window.BOOK_CHAPTERS = [
             "width": 276,
             "height": 274,
             "figureCode": "Hình tr.42",
-            "caption": "Hình minh họa trang 42 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: 1–2 10 10 FOXP3+ (phổ biến nhất, nhưng cũng có các kiểu hình khác) (tr. 42)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -1298,7 +1286,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s6",
         "code": "2.6",
-        "title": "Tế bào và Mô của Hệ Miễn dịch — Mục 6",
+        "title": "Ở trạng thái cân bằng ổn định, hay còn gọi là cân bằng nội môi, số",
         "blocks": [
           {
             "type": "paragraph",
@@ -1524,7 +1512,7 @@ window.BOOK_CHAPTERS = [
             "width": 365,
             "height": 487,
             "figureCode": "Hình tr.47",
-            "caption": "Hình minh họa trang 47 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tế bào và Mô của Hệ Miễn dịch: B Một (tr. 47)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -1564,7 +1552,7 @@ window.BOOK_CHAPTERS = [
             "width": 329,
             "height": 872,
             "figureCode": "Hình tr.48",
-            "caption": "Hình minh họa trang 48 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tế bào và Mô của Hệ Miễn dịch: B Một (tr. 48)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -1681,7 +1669,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s9",
         "code": "2.9",
-        "title": "Tế bào và Mô của Hệ Miễn dịch — Mục 9",
+        "title": "Đặc hiệu tế bào B chemokine Nội mô cao tĩnh mạch nhỏ Naive T cell",
         "blocks": [
           {
             "type": "paragraph",
@@ -1785,7 +1773,7 @@ window.BOOK_CHAPTERS = [
             "width": 282,
             "height": 282,
             "figureCode": "Hình tr.53",
-            "caption": "Hình minh họa trang 53 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Đặc hiệu tế bào B chemokine Nội mô cao tĩnh mạch nhỏ Naive T cell (tr. 53)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -1896,7 +1884,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Sự Lưu thông và Di chuyển Bạch cầu vào Mô",
+        "title": "Chemokine Và Thụ Thể Chemokine, 46",
         "blocks": [
           {
             "type": "paragraph",
@@ -1908,13 +1896,9 @@ window.BOOK_CHAPTERS = [
             "width": 814,
             "height": 367,
             "figureCode": "Hình tr.56",
-            "caption": "Hình minh họa trang 56 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Chemokine Và Thụ Thể Chemokine, 46 (tr. 56)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "TỔNG QUAN VỀ SỰ DI CHUYỂN CỦA BẠCH CẦU, 42 CÁC PHÂN TỬ KẾT DÍNH TRÊN BẠCH CẦU VÀ TẾ BÀO NỘI MÔ THAM GIA VÀO VIỆC TUYỂN DỤNG BẠCH CẦU, 44 Selectin và các phối tử Selectin, 44 Integrin và các phối tử của integrin, 45"
           },
           {
             "type": "subheading",
@@ -2019,7 +2003,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s2",
         "code": "3.2",
-        "title": "Sự Lưu thông và Di chuyển Bạch cầu vào Mô — Mục 2",
+        "title": "Các Phân Tử Kết Dính Trên Bạch Cầu Và Tế Bào Nội Mô Tham Gia Vào",
         "blocks": [
           {
             "type": "subheading",
@@ -2107,7 +2091,7 @@ window.BOOK_CHAPTERS = [
             "width": 354,
             "height": 253,
             "figureCode": "Hình tr.60",
-            "caption": "Hình minh họa trang 60 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Các Phân Tử Kết Dính Trên Bạch Cầu Và Tế Bào Nội Mô Tham Gia Vào (tr. 60)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -2233,7 +2217,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s4",
         "code": "3.4",
-        "title": "Sự Lưu thông và Di chuyển Bạch cầu vào Mô — Mục 4",
+        "title": "Tương Tác Giữa Bạch Cầu Và Tế Bào Nội Mô Và Sự Tuyển Dụng Bạch Cầu",
         "blocks": [
           {
             "type": "subheading",
@@ -2306,7 +2290,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s5",
         "code": "3.5",
-        "title": "Sự Lưu thông và Di chuyển Bạch cầu vào Mô — Mục 5",
+        "title": "Di Chuyển Của Bạch Cầu Trung Tính Và Tế Bào Đơn Nhân Đến Vị Trí",
         "blocks": [
           {
             "type": "subheading",
@@ -2471,7 +2455,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s6",
         "code": "3.6",
-        "title": "Sự Lưu thông và Di chuyển Bạch cầu vào Mô — Mục 6",
+        "title": "Các con đường tái nhập của bạch huyết vào máu là thông qua hệ bạch",
         "blocks": [
           {
             "type": "paragraph",
@@ -2757,7 +2741,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Miễn dịch Bẩm sinh",
+        "title": "Tổng Quan Về Hệ Miễn Dịch Bẩm Sinh, 61",
         "blocks": [
           {
             "type": "image",
@@ -2765,7 +2749,7 @@ window.BOOK_CHAPTERS = [
             "width": 1012,
             "height": 367,
             "figureCode": "Hình tr.75",
-            "caption": "Hình minh họa trang 75 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tổng Quan Về Hệ Miễn Dịch Bẩm Sinh, 61 (tr. 75)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -2782,16 +2766,8 @@ window.BOOK_CHAPTERS = [
             "text": "CÁC THÀNH PHẦN TẾ BÀO CỦA HỆ MIỄN DỊCH BẨM SINH, 79"
           },
           {
-            "type": "paragraph",
-            "text": "Hàng rào biểu mô, 79 Thực bào, 80 Tế bào hình nhánh, 81 Tế bào lympho bẩm sinh sản xuất cytokine, 81 Tế bào tiêu diệt tự nhiên (NK), 82 Chức năng của tế bào sát thủ tự nhiên, 82 Các thụ thể kích hoạt và ức chế của tế bào sát thủ tự nhiên, 83 Tế bào lympho T và B với sự đa dạng thụ thể kháng nguyên hạn chế, 85 Tế bào mast, 86"
-          },
-          {
             "type": "subheading",
             "text": "CÁC PHÂN TỬ TÁC ĐỘNG HÒA TAN CỦA HỆ MIỄN DỊCH BẨM SINH, 86"
-          },
-          {
-            "type": "paragraph",
-            "text": "Hệ thống bổ sung, 86 Pentraxin, 87 Collectins và Ficolins, 88"
           },
           {
             "type": "subheading",
@@ -2949,22 +2925,22 @@ window.BOOK_CHAPTERS = [
             "file": "img_048.jpg",
             "width": 260,
             "height": 188,
-            "figureCode": "Hình tr.78",
-            "caption": "Hình minh họa trang 78 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "figureCode": "Hình 4.1",
+            "caption": "BẢNG 4.1 Tính đặc hiệu của miễn dịch bẩm sinh và miễn dịch thích ứng",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
           {
             "type": "paragraph",
-            "text": "Tính đặc hiệu Đối với các cấu trúc được chia sẻ bởi các lớp vi sinh vật (mầm bệnh- các mẫu phân tử liên quan) associated molecular patterns) Khác biệt vi sinh vật Giống hệt nhau Thu phí tương tự thụ thể Khoảng 1000 kiểu mẫu phân tử (ước tính) >107 kháng nguyên Số lượng vi sinh vật các phân tử được nhận biết Thụ thể Được mã hóa trong tế bào mầm; tính đa dạng hạn chế (thụ thể nhận dạng mẫu) receptors) N-Formyl methionyl receptor Thu phí tương tự thụ thể"
+            "text": "Tính đặc hiệu Đối với các cấu trúc được chia sẻ bởi các lớp vi sinh vật (mầm bệnh-các mẫu phân tử liên quan) associated molecular patterns) Khác biệt vi sinh vật Giống hệt nhau Thu phí tương tự thụ thể Khoảng 1000 kiểu mẫu phân tử (ước tính) >107 kháng nguyên Số lượng vi sinh vật các phân tử được nhận biết Thụ thể Được mã hóa trong tế bào mầm; tính đa dạng hạn chế (thụ thể nhận dạng mẫu) receptors) N-Formyl methionyl receptor Thu phí tương tự thụ thể"
           },
           {
             "type": "image",
             "file": "img_049.jpg",
             "width": 297,
             "height": 273,
-            "figureCode": "Hình tr.78",
-            "caption": "Hình minh họa trang 78 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "figureCode": "Hình 4.1",
+            "caption": "BẢNG 4.1 Tính đặc hiệu của miễn dịch bẩm sinh và miễn dịch thích ứng",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -3037,7 +3013,7 @@ window.BOOK_CHAPTERS = [
             "width": 214,
             "height": 122,
             "figureCode": "Hình tr.80",
-            "caption": "Hình minh họa trang 80 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Miễn dịch Bẩm sinh: Nhận Dạng Mẫu Tế Bào Thụ Thể (tr. 80)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -3101,7 +3077,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cơ sở cấu trúc của tính đặc hiệu TLR nằm ở các mô-đun giàu leucine đa dạng của các thụ thể này, nằm bên ngoài màng tế bào hoặc bên trong lòng các thể nội bào và liên kết trực tiếp với PAMP hoặc với các phân tử thích ứng liên kết với PAMP. Có từ 16 đến 28 đoạn lặp giàu leucine trong TLR. Mỗi mô- đun này bao gồm từ 20 đến 30 axit amin, trong đó có các motif LxxLxLxxN được bảo tồn (trong đó L là leucine, x là bất kỳ axit amin nào và N là asparagine) và các axit amin khác. A"
+            "text": "Cơ sở cấu trúc của tính đặc hiệu TLR nằm ở các mô-đun giàu leucine đa dạng của các thụ thể này, nằm bên ngoài màng tế bào hoặc bên trong lòng các thể nội bào và liên kết trực tiếp với PAMP hoặc với các phân tử thích ứng liên kết với PAMP. Có từ 16 đến 28 đoạn lặp giàu leucine trong TLR. Mỗi mô-đun này bao gồm từ 20 đến 30 axit amin, trong đó có các motif LxxLxLxxN được bảo tồn (trong đó L là leucine, x là bất kỳ axit amin nào và N là asparagine) và các axit amin khác. A"
           },
           {
             "type": "image",
@@ -3109,7 +3085,7 @@ window.BOOK_CHAPTERS = [
             "width": 538,
             "height": 565,
             "figureCode": "Hình tr.82",
-            "caption": "Hình minh họa trang 82 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Miễn dịch Bẩm sinh: Nhận Dạng Mẫu Tế Bào Thụ Thể (tr. 82)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -3122,7 +3098,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s4",
         "code": "4.4",
-        "title": "Miễn dịch Bẩm sinh — Phần 4",
+        "title": "Viruses CpG dsRNA ssRNA ssRNA DNA",
         "blocks": [
           {
             "type": "subheading",
@@ -3154,7 +3130,7 @@ window.BOOK_CHAPTERS = [
             "width": 812,
             "height": 723,
             "figureCode": "Hình tr.82",
-            "caption": "Hình minh họa trang 82 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Viruses CpG dsRNA ssRNA ssRNA DNA (tr. 82)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -3169,10 +3145,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Một protein ngoại bào gọi là MD2 (protein biệt hóa tủy 2) liên kết với thành phần lipid A của LPS, tạo thành một phức hợp sau đó tương tác với TLR4 và khởi phát quá trình truyền tín hiệu. Một protein khác, được gọi là CD14, cũng cần thiết cho quá trình truyền tín hiệu do LPS gây ra một cách hiệu quả. CD14 được biểu hiện bởi hầu hết các tế bào (ngo trừ tế bào nội mô) dưới dạng protein hòa tan hoặc protein màng liên kết glycophosphatidylinositol. Các TLR được tìm thấy trên bề mặt tế bào và trên màng nội bào, do đó chúng có khả năng nhận biết vi sinh vật ở các vị trí khác nhau trong tế bào (xem Hình 4.2)."
-          },
-          {
-            "type": "paragraph",
-            "text": "TLR 1, 2, 4, 5 và 6 được biểu hiện trên màng sinh chất, nơi chúng nhận biết các PAMP khác nhau của vi khuẩn và nấm trong môi trường ngoại bào. Một số tác nhân kích thích vi sinh vật mạnh nhất đối với phản ứng miễn dịch bẩm sinh liên kết với các TLR trên màng sinh chất này, chẳng hạn như LPS của vi khuẩn và axit lipoteichoic, được nhận biết bởi TLR4 và TLR2 tương ứng."
           },
           {
             "type": "paragraph",
@@ -3219,7 +3191,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s5",
         "code": "4.5",
-        "title": "Miễn dịch Bẩm sinh — Phần 5",
+        "title": "Endosome NF-ñB Biểu hiện của các gen gây viêm",
         "blocks": [
           {
             "type": "subheading",
@@ -3360,7 +3332,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s6",
         "code": "4.6",
-        "title": "Miễn dịch Bẩm sinh — Phần 6",
+        "title": "Procaspase-4/5/11",
         "blocks": [
           {
             "type": "subheading",
@@ -3430,7 +3402,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Gần đây, người ta rất quan tâm đến inflammasome nhờ những phát hiện cho thấy chúng có thể được kích hoạt bởi lượng lớn các chất nội sinh tích tụ trong mô trong bối cảnh của nhiều bệnh khác nhau. Các chất này bao gồm tinh thể cholesterol trong đại thực bào ở bệnh xơ vữa động mạch, axit béo tự do và lipid trong mô mỡ ở hội chứng chuyển hóa liên quan đến béo phì và bệnh tiểu đường loại 2, và β- amyloid trong bệnh Alzheimer. Trong tất cả các trường hợp này, sự hoạt hóa của inflammasome dẫn đến sản sinh IL-1 và gây viêm, có thể góp phần vào cơ chế bệnh sinh của các bệnh."
+            "text": "Gần đây, người ta rất quan tâm đến inflammasome nhờ những phát hiện cho thấy chúng có thể được kích hoạt bởi lượng lớn các chất nội sinh tích tụ trong mô trong bối cảnh của nhiều bệnh khác nhau. Các chất này bao gồm tinh thể cholesterol trong đại thực bào ở bệnh xơ vữa động mạch, axit béo tự do và lipid trong mô mỡ ở hội chứng chuyển hóa liên quan đến béo phì và bệnh tiểu đường loại 2, và β-amyloid trong bệnh Alzheimer. Trong tất cả các trường hợp này, sự hoạt hóa của inflammasome dẫn đến sản sinh IL-1 và gây viêm, có thể góp phần vào cơ chế bệnh sinh của các bệnh."
           },
           {
             "type": "paragraph",
@@ -3445,7 +3417,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s7",
         "code": "4.7",
-        "title": "Miễn dịch Bẩm sinh — Phần 7",
+        "title": "không kiểm soát Tăng cường chức năng, lắp ráp phức hợp",
         "blocks": [
           {
             "type": "subheading",
@@ -3524,7 +3496,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s8",
         "code": "4.8",
-        "title": "Miễn dịch Bẩm sinh — Phần 8",
+        "title": "P IñB P NF-ñB",
         "blocks": [
           {
             "type": "subheading",
@@ -3601,7 +3573,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s9",
         "code": "4.9",
-        "title": "Miễn dịch Bẩm sinh — Phần 9",
+        "title": "IRF3/7 IRF3/7 IRF3/7",
         "blocks": [
           {
             "type": "paragraph",
@@ -3736,7 +3708,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Defensin được sản xuất bởi các tế bào biểu mô của bề mặt niêm mạc và bởi các tế bào bạch cầu chứa hạt, bao gồm bạch cầu trung tính, tế bào NK và tế bào lympho T gây độc (CTL). Thành phần phân tử defensin được sản xuất khác nhau giữa các loại tế bào. Tế bào Paneth trong các hốc của ruột non là nơi sản xuất chính α- defensin. Defensin của tế bào Paneth đôi khi được gọi là crypticidin; chức năng của chúng là hạn chế số lượng vi sinh vật trong lòng ruột gần hàng rào biểu mô. Defensin cũng được sản xuất ở đại tràng, trong các tế bào niêm mạc đường hô hấp và ở da."
+            "text": "Defensin được sản xuất bởi các tế bào biểu mô của bề mặt niêm mạc và bởi các tế bào bạch cầu chứa hạt, bao gồm bạch cầu trung tính, tế bào NK và tế bào lympho T gây độc (CTL). Thành phần phân tử defensin được sản xuất khác nhau giữa các loại tế bào. Tế bào Paneth trong các hốc của ruột non là nơi sản xuất chính α-defensin. Defensin của tế bào Paneth đôi khi được gọi là crypticidin; chức năng của chúng là hạn chế số lượng vi sinh vật trong lòng ruột gần hàng rào biểu mô. Defensin cũng được sản xuất ở đại tràng, trong các tế bào niêm mạc đường hô hấp và ở da."
           },
           {
             "type": "paragraph",
@@ -3811,7 +3783,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s11",
         "code": "4.11",
-        "title": "Miễn dịch Bẩm sinh — Phần 11",
+        "title": "Activation IL-1á IL-23 of ILCs",
         "blocks": [
           {
             "type": "paragraph",
@@ -3968,7 +3940,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s12",
         "code": "4.12",
-        "title": "Miễn dịch Bẩm sinh — Phần 12",
+        "title": "ITAM YxxM ITIM IgG coated cell CD16 B7-H6; viral or tumor ligands",
         "blocks": [
           {
             "type": "subheading",
@@ -4358,7 +4330,7 @@ window.BOOK_CHAPTERS = [
             "width": 741,
             "height": 552,
             "figureCode": "Hình tr.105",
-            "caption": "Hình minh họa trang 105 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Miễn dịch Bẩm sinh: Phản Ứng Viêm (tr. 105)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -4371,7 +4343,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s15",
         "code": "4.15",
-        "title": "Miễn dịch Bẩm sinh — Phần 15",
+        "title": "Yếu tố hoại tử khối u Yếu tố hoại tử khối u (TNF) là chất trung",
         "blocks": [
           {
             "type": "subheading",
@@ -4516,7 +4488,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s16",
         "code": "4.16",
-        "title": "Miễn dịch Bẩm sinh — Mục 16",
+        "title": "Đây là một cách quan trọng mà hệ miễn dịch bẩm sinh định hình các",
         "blocks": [
           {
             "type": "paragraph",
@@ -4591,7 +4563,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s17",
         "code": "4.17",
-        "title": "Miễn dịch Bẩm sinh — Phần 17",
+        "title": "enzyme lysosome trong thực bào lysosome Phagocyte oxidase",
         "blocks": [
           {
             "type": "subheading",
@@ -4784,7 +4756,7 @@ window.BOOK_CHAPTERS = [
             "width": 891,
             "height": 869,
             "figureCode": "Hình tr.112",
-            "caption": "Hình minh họa trang 112 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Miễn dịch Bẩm sinh: Phản Ứng Chống Virus (tr. 112)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -4834,7 +4806,7 @@ window.BOOK_CHAPTERS = [
             "width": 826,
             "height": 849,
             "figureCode": "Hình tr.113",
-            "caption": "Hình minh họa trang 113 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Miễn dịch Bẩm sinh: Phản Ứng Chống Virus (tr. 113)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -5056,7 +5028,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Kháng thể và Kháng nguyên",
+        "title": "Cấu Trúc Kháng Thể, 106",
         "blocks": [
           {
             "type": "image",
@@ -5064,17 +5036,13 @@ window.BOOK_CHAPTERS = [
             "width": 1025,
             "height": 366,
             "figureCode": "Hình tr.119",
-            "caption": "Hình minh họa trang 119 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Cấu Trúc Kháng Thể, 106 (tr. 119)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
           {
             "type": "subheading",
             "text": "CẤU TRÚC KHÁNG THỂ, 106"
-          },
-          {
-            "type": "paragraph",
-            "text": "Đặc điểm chung của cấu trúc kháng thể, 106 Đặc điểm cấu trúc của vùng biến đổi kháng thể, 109 Đặc điểm cấu trúc của vùng hằng định kháng thể, 111 Kháng thể đơn dòng, 114"
           },
           {
             "type": "subheading",
@@ -5095,10 +5063,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "subheading",
             "text": "MỐI QUAN HỆ CẤU TRÚC-CHỨC NĂNG TRONG CÁC PHÂN TỬ KHÁNG THỂ, 122"
-          },
-          {
-            "type": "paragraph",
-            "text": "Các tính năng liên quan đến nhận diện kháng nguyên, 122 Độ đặc hiệu, 122 Đa dạng, 122 Sự trưởng thành ái lực, 122 Các tính năng liên quan đến chức năng của bộ phận tác động, 122"
           },
           {
             "type": "subheading",
@@ -5298,7 +5262,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s3",
         "code": "5.3",
-        "title": "Kháng thể và Kháng nguyên — Phần 3",
+        "title": "N CD4 CD28 NN C CC C",
         "blocks": [
           {
             "type": "subheading",
@@ -5487,7 +5451,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s4",
         "code": "5.4",
-        "title": "Kháng thể và Kháng nguyên — Mục 4",
+        "title": "Một số ứng dụng phổ biến của chúng bao gồm",
         "blocks": [
           {
             "type": "paragraph",
@@ -5660,7 +5624,7 @@ window.BOOK_CHAPTERS = [
             "width": 430,
             "height": 226,
             "figureCode": "Hình tr.132",
-            "caption": "Hình minh họa trang 132 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình 5.11 FcRn (thụ thể Fc ở trẻ sơ sinh) góp phần kéo dài thời gian bán hủy của phân tử immunoglobulin G (IgG). FcRn (tiếp theo) (tr. 132)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -5983,12 +5947,8 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Trình diện Kháng nguyên cho Tế bào T và Phân tử MHC",
+        "title": "Phức Hợp Tương Thích Mô Chính, 132",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Trình diện kháng nguyên cho tế bào lympho T và vai trò của phức hợp tương thích mô chính Phân tử phức tạp ĐẶC TÍNH CỦA KHÁNG NGUYÊN ĐƯỢC NHẬN DIỆT BỞI TẾ BÀO LYMPHO T, 127 BẮT GIỮ KHÁNG NGUYÊN VÀ CHỨC NĂNG CỦA VIỆC TRÌNH BÀY KHÁNG NGUYÊN TẾ BÀO, 128 Các đặc tính chung của tế bào trình diện kháng nguyên, 128 Vai trò của tế bào dendritic trong việc bắt giữ và hiển thị kháng nguyên, 130 Chức năng của các tế bào trình diện kháng nguyên khác, 132"
-          },
           {
             "type": "subheading",
             "text": "PHỨC HỢP TƯƠNG THÍCH MÔ CHÍNH, 132"
@@ -6002,16 +5962,12 @@ window.BOOK_CHAPTERS = [
             "text": "XỬ LÝ KHÁNG NGUYÊN PROTEIN, 142"
           },
           {
-            "type": "paragraph",
-            "text": "Con đường MHC lớp I để xử lý và trình bày Protein tế bào chất, 143 Nguồn gốc của các kháng nguyên protein bị phân hủy trong proteasome, 143 Tiêu hóa protein trong proteasome, 145 Vận chuyển peptit từ bào tương đến nội chất Lưới nội tạng, 145 Sự lắp ráp các phức hợp peptide–MHC lớp I trong nội bào chất Lưới nội tạng, 145 Biểu hiện bề mặt của phức hợp peptide–MHC lớp I, 146 Trình bày chéo các kháng nguyên nội hóa cho tế bào T CD8+, 146"
-          },
-          {
             "type": "image",
             "file": "img_087.jpg",
             "width": 742,
             "height": 331,
             "figureCode": "Hình tr.140",
-            "caption": "Hình minh họa trang 140 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Phức Hợp Tương Thích Mô Chính, 132 (tr. 140)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -6228,7 +6184,7 @@ window.BOOK_CHAPTERS = [
             "width": 157,
             "height": 165,
             "figureCode": "Hình tr.144",
-            "caption": "Hình minh họa trang 144 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Trình diện Kháng nguyên cho Tế bào T và Phân tử MHC: Đặc Tính Của Kháng Nguyên (tr. 144)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -6250,7 +6206,7 @@ window.BOOK_CHAPTERS = [
             "width": 171,
             "height": 171,
             "figureCode": "Hình tr.144",
-            "caption": "Hình minh họa trang 144 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Trình diện Kháng nguyên cho Tế bào T và Phân tử MHC: Đặc Tính Của Kháng Nguyên (tr. 144)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -6273,7 +6229,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s3",
         "code": "6.3",
-        "title": "Trình diện Kháng nguyên cho Tế bào T và Phân tử MHC — Mục 3",
+        "title": "Các tế bào dendritic ( DC) cư trú trong biểu mô và mô bắt giữ các",
         "blocks": [
           {
             "type": "paragraph",
@@ -6477,7 +6433,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s5",
         "code": "6.5",
-        "title": "Trình diện Kháng nguyên cho Tế bào T và Phân tử MHC — Phần 5",
+        "title": "Các phân tử MHC mà tế bào T nhận biết",
         "blocks": [
           {
             "type": "subheading",
@@ -6562,7 +6518,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s6",
         "code": "6.6",
-        "title": "Trình diện Kháng nguyên cho Tế bào T và Phân tử MHC — Phần 6",
+        "title": "Lớp I Vùng đất Hình 6",
         "blocks": [
           {
             "type": "subheading",
@@ -6723,7 +6679,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s7",
         "code": "6.7",
-        "title": "Trình diện Kháng nguyên cho Tế bào T và Phân tử MHC — Phần 7",
+        "title": "Điều này tạo thành khe liên kết peptide của các phân tử MHC-I",
         "blocks": [
           {
             "type": "paragraph",
@@ -6820,7 +6776,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s8",
         "code": "6.8",
-        "title": "Trình diện Kháng nguyên cho Tế bào T và Phân tử MHC — Phần 8",
+        "title": "Ü á á các phân tử",
         "blocks": [
           {
             "type": "subheading",
@@ -6912,7 +6868,7 @@ window.BOOK_CHAPTERS = [
             "width": 298,
             "height": 473,
             "figureCode": "Hình tr.156",
-            "caption": "Hình minh họa trang 156 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Ü á á các phân tử (tr. 156)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -7260,7 +7216,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s12",
         "code": "6.12",
-        "title": "Trình diện Kháng nguyên cho Tế bào T và Phân tử MHC — Phần 12",
+        "title": "Peptide antigens Phân giải protein sự suy thoái của II Túi nội bào/",
         "blocks": [
           {
             "type": "subheading",
@@ -7467,7 +7423,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Thụ thể Miễn dịch và Truyền Tín hiệu",
+        "title": "Tổng Quan Về Truyền Tín Hiệu, 155",
         "blocks": [
           {
             "type": "paragraph",
@@ -7502,10 +7458,6 @@ window.BOOK_CHAPTERS = [
             "text": "PHỨC HỢP THỤ THỂ KHÁNG NGUYÊN TẾ BÀO B, 174"
           },
           {
-            "type": "paragraph",
-            "text": "Cấu trúc của thụ thể tế bào B đối với kháng nguyên, 174 Khởi phát tín hiệu bởi thụ thể tế bào B, 175 Vai trò của thụ thể bổ thể CR2/CD21 như một đồng thụ thể cho Tế bào B, 175 Các con đường truyền tín hiệu phía hạ lưu của thụ thể tế bào B, 177"
-          },
-          {
             "type": "subheading",
             "text": "SỰ SUY GIẢM TÍN HIỆU THỤ THỂ MIỄN DỊCH, 178"
           },
@@ -7527,13 +7479,9 @@ window.BOOK_CHAPTERS = [
             "width": 405,
             "height": 266,
             "figureCode": "Hình tr.168",
-            "caption": "Hình minh họa trang 168 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tổng Quan Về Truyền Tín Hiệu, 155 (tr. 168)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Cytokine và thụ thể loại I (Thụ thể Hematopoietin) Gia đình), 179 Thụ thể Cytokine Loại II (Họ thụ thể Interferon), 180 Các họ TNF và thụ thể TNF, 180 Họ Interleukin-1, 182 Họ Interleukin-17, 182 Truyền tín hiệu bởi Janus Kinase, chất truyền tín hiệu và chất hoạt hóa của Phiên âm, 183 Các con đường kích hoạt NF-κB, 184 Tín hiệu yếu tố tăng trưởng chuyển đổi–β, 186"
           },
           {
             "type": "subheading",
@@ -7684,7 +7632,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Một nhóm các phối tử được gọi là protein WNT có thể ảnh hưởng đến quá trình tạo tế bào lympho. (Tên của nhiều protein tham gia vào quá trình truyền tín hiệu thường dựa trên cách chúng được phát hiện và không phản ánh chức năng của chúng, vì vậy chúng ta sẽ sử dụng các từ viết tắt được chấp nhận rộng rãi và không liệt kê đầy đủ tên.) Việc truyền tín hiệu thông qua các thụ thể xuyên màng đối với các protein này có thể làm tăng mức độ β- catenin, chất này có thể đi vào nhân tế bào và kích hoạt các yếu tố phiên mã góp phần vào sự phát triển của tế bào B và T, như đã thảo luận trong Chương 8."
+            "text": "Một nhóm các phối tử được gọi là protein WNT có thể ảnh hưởng đến quá trình tạo tế bào lympho. (Tên của nhiều protein tham gia vào quá trình truyền tín hiệu thường dựa trên cách chúng được phát hiện và không phản ánh chức năng của chúng, vì vậy chúng ta sẽ sử dụng các từ viết tắt được chấp nhận rộng rãi và không liệt kê đầy đủ tên.) Việc truyền tín hiệu thông qua các thụ thể xuyên màng đối với các protein này có thể làm tăng mức độ β-catenin, chất này có thể đi vào nhân tế bào và kích hoạt các yếu tố phiên mã góp phần vào sự phát triển của tế bào B và T, như đã thảo luận trong Chương 8."
           },
           {
             "type": "paragraph",
@@ -7723,7 +7671,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s3",
         "code": "7.3",
-        "title": "Thụ thể Miễn dịch và Truyền Tín hiệu — Phần 3",
+        "title": "P P P PH",
         "blocks": [
           {
             "type": "subheading",
@@ -7994,7 +7942,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s6",
         "code": "7.6",
-        "title": "Thụ thể Miễn dịch và Truyền Tín hiệu — Phần 6",
+        "title": "CÜ Cá Transmembrane region Disulfide bond Ig domain TCR VÜ Vá",
         "blocks": [
           {
             "type": "subheading",
@@ -8073,7 +8021,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s7",
         "code": "7.7",
-        "title": "Thụ thể Miễn dịch và Truyền Tín hiệu — Phần 7",
+        "title": "Adhesion LFA-1",
         "blocks": [
           {
             "type": "subheading",
@@ -8156,7 +8104,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s8",
         "code": "7.8",
-        "title": "Thụ thể Miễn dịch và Truyền Tín hiệu — Phần 8",
+        "title": "GRB2 P SOS",
         "blocks": [
           {
             "type": "subheading",
@@ -8315,7 +8263,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s9",
         "code": "7.9",
-        "title": "Thụ thể Miễn dịch và Truyền Tín hiệu — Phần 9",
+        "title": "Nội bào Ca ion 2+ kho chứa Ca2+",
         "blocks": [
           {
             "type": "subheading",
@@ -8331,7 +8279,7 @@ window.BOOK_CHAPTERS = [
             "width": 810,
             "height": 461,
             "figureCode": "Hình tr.185",
-            "caption": "Hình minh họa trang 185 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Nội bào Ca ion 2+ kho chứa Ca2+ (tr. 185)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -8345,7 +8293,7 @@ window.BOOK_CHAPTERS = [
             "width": 608,
             "height": 409,
             "figureCode": "Hình tr.185",
-            "caption": "Hình minh họa trang 185 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Nội bào Ca ion 2+ kho chứa Ca2+ (tr. 185)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -8536,7 +8484,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Protein và các kháng nguyên khác không hoạt hóa bổ thể trực tiếp có thể được liên kết bởi các kháng thể có sẵn hoặc bởi các kháng thể được sản sinh sớm trong đáp ứng, và các phức hợp kháng nguyên- kháng thể này có thể hoạt hóa bổ thể bằng con đường cổ điển. Cần nhớ rằng sự hoạt hóa bổ thể dẫn đến sự phân giải protein bổ thể. Thành phần chính của hệ thống là một protein gọi là C3, và sự phân giải của nó dẫn đến sự sản sinh ra một phân tử gọi là C3b liên kết cộng hóa trị với vi khuẩn hoặc phức hợp kháng nguyên-kháng thể."
+            "text": "Protein và các kháng nguyên khác không hoạt hóa bổ thể trực tiếp có thể được liên kết bởi các kháng thể có sẵn hoặc bởi các kháng thể được sản sinh sớm trong đáp ứng, và các phức hợp kháng nguyên-kháng thể này có thể hoạt hóa bổ thể bằng con đường cổ điển. Cần nhớ rằng sự hoạt hóa bổ thể dẫn đến sự phân giải protein bổ thể. Thành phần chính của hệ thống là một protein gọi là C3, và sự phân giải của nó dẫn đến sự sản sinh ra một phân tử gọi là C3b liên kết cộng hóa trị với vi khuẩn hoặc phức hợp kháng nguyên-kháng thể."
           },
           {
             "type": "paragraph",
@@ -8658,7 +8606,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s12",
         "code": "7.12",
-        "title": "Thụ thể Miễn dịch và Truyền Tín hiệu — Mục 12",
+        "title": "Thụ Thể Cytokine Và Tín Hiệu",
         "blocks": [
           {
             "type": "subheading",
@@ -8765,7 +8713,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s13",
         "code": "7.13",
-        "title": "Thụ thể Miễn dịch và Truyền Tín hiệu — Phần 13",
+        "title": "Ligands",
         "blocks": [
           {
             "type": "subheading",
@@ -8801,7 +8749,7 @@ window.BOOK_CHAPTERS = [
             "width": 994,
             "height": 476,
             "figureCode": "Hình tr.195",
-            "caption": "Hình minh họa trang 195 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Ligands (tr. 195)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -8910,7 +8858,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s14",
         "code": "7.14",
-        "title": "Thụ thể Miễn dịch và Truyền Tín hiệu — Phần 14",
+        "title": "P P P Y Trung gian JAK quá trình phosphoryl hóa và sự nhị hợp của",
         "blocks": [
           {
             "type": "subheading",
@@ -8926,7 +8874,7 @@ window.BOOK_CHAPTERS = [
             "width": 725,
             "height": 727,
             "figureCode": "Hình tr.197",
-            "caption": "Hình minh họa trang 197 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: P P P Y Trung gian JAK quá trình phosphoryl hóa và sự nhị hợp của (tr. 197)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -9006,7 +8954,7 @@ window.BOOK_CHAPTERS = [
             "width": 863,
             "height": 588,
             "figureCode": "Hình tr.200",
-            "caption": "Hình minh họa trang 200 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: P P P Y Trung gian JAK quá trình phosphoryl hóa và sự nhị hợp của (tr. 200)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -9200,7 +9148,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Phát triển Tế bào Lympho và Tái sắp xếp Gen Thụ thể",
+        "title": "Tổng Quan Về Sự Phát Triển Của Tế Bào Lymphocyte, 191",
         "blocks": [
           {
             "type": "image",
@@ -9208,7 +9156,7 @@ window.BOOK_CHAPTERS = [
             "width": 1025,
             "height": 367,
             "figureCode": "Hình tr.205",
-            "caption": "Hình minh họa trang 205 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tổng Quan Về Sự Phát Triển Của Tế Bào Lymphocyte, 191 (tr. 205)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -9217,24 +9165,12 @@ window.BOOK_CHAPTERS = [
             "text": "TỔNG QUAN VỀ SỰ PHÁT TRIỂN CỦA TẾ BÀO LYMPHOCYTE, 191"
           },
           {
-            "type": "paragraph",
-            "text": "Sự cam kết đối với các dòng tế bào B và T và sự tăng sinh của Tổ tiên, 192 Vai trò của những thay đổi biểu sinh và microRNA trong tế bào lympho Phát triển, 193 Sự sắp xếp lại gen thụ thể kháng nguyên và Biểu hiện, 194 Các quá trình chọn lọc định hình nên kho tế bào lympho B và T, 194"
-          },
-          {
             "type": "subheading",
             "text": "SỰ SẮP XẾP LẠI CÁC GEN THỤ THỂ KHÁNG NGUYÊN TRONG B VÀ TẾ BÀO LYMPHO T, 195"
           },
           {
-            "type": "paragraph",
-            "text": "Tổ chức dòng mầm của immunoglobulin và thụ thể tế bào T Gen, 196 Tổ chức các vị trí gen immunoglobulin, 196 Tổ chức các vị trí gen thụ thể tế bào T, 198 Sự tái hợp V(D)J, 199 Các tín hiệu nhận dạng thúc đẩy sự tái tổ hợp V(D)J, 199 Cơ chế tái hợp V(D)J, 201 Sự hình thành tính đa dạng trong tế bào B và T, 202"
-          },
-          {
             "type": "subheading",
             "text": "PHÁT TRIỂN TẾ BÀO BLYMPHOCYTE, 204"
-          },
-          {
-            "type": "paragraph",
-            "text": "Các giai đoạn phát triển của tế bào lympho B, 204 Các giai đoạn tiền B và tiền B trong quá trình phát triển tế bào B, 204 Thụ thể tiền tế bào B, 206 Tế bào B chưa trưởng thành, 209 Các phân nhóm tế bào B trưởng thành, 209 Tuyển chọn kho tế bào B trưởng thành, 211"
           },
           {
             "type": "subheading",
@@ -9323,7 +9259,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s2",
         "code": "8.2",
-        "title": "Phát triển Tế bào Lympho và Tái sắp xếp Gen Thụ thể — Phần 2",
+        "title": "ILCs, NK cells Pro-T",
         "blocks": [
           {
             "type": "subheading",
@@ -9559,7 +9495,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s4",
         "code": "8.4",
-        "title": "Phát triển Tế bào Lympho và Tái sắp xếp Gen Thụ thể — Phần 4",
+        "title": "Chuỗi đèn Ig N",
         "blocks": [
           {
             "type": "subheading",
@@ -9678,7 +9614,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s5",
         "code": "8.5",
-        "title": "Phát triển Tế bào Lympho và Tái sắp xếp Gen Thụ thể — Phần 5",
+        "title": "Germline",
         "blocks": [
           {
             "type": "subheading",
@@ -9759,7 +9695,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s6",
         "code": "8.6",
-        "title": "Phát triển Tế bào Lympho và Tái sắp xếp Gen Thụ thể — Phần 6",
+        "title": "Vó 9 7 23 12 Jó ó 7 9 5´",
         "blocks": [
           {
             "type": "subheading",
@@ -10088,7 +10024,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s9",
         "code": "8.9",
-        "title": "Phát triển Tế bào Lympho và Tái sắp xếp Gen Thụ thể — Phần 9",
+        "title": "A A A A G C",
         "blocks": [
           {
             "type": "subheading",
@@ -10178,11 +10114,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "sự thiếu hụt của các thụ thể này. Ví dụ, ở chuột, việc xóa bỏ gen mã hóa chuỗi µ hoặc một trong các chuỗi nhẹ thay thế dẫn đến số lượng tế bào B trưởng thành giảm đáng kể vì quá trình phát triển bị chặn ở giai đoạn tiền tế bào B. A B Thụ thể tiền tế bào B Thụ thể tiền tế bào T û V pre- ó5 IgÜ Igá"
+            "text": "sự thiếu hụt của các thụ thể này. Ví dụ, ở chuột, việc xóa bỏ gen mã hóa chuỗi µ hoặc một trong các chuỗi nhẹ thay thế dẫn đến số lượng tế bào B trưởng thành giảm đáng kể vì quá trình phát triển bị chặn ở giai đoạn tiền tế bào B. A B Thụ thể tiền tế bào B Thụ thể tiền tế bào T û V pre-ó5 IgÜ Igá"
           },
           {
             "type": "bullet",
-            "text": "Ức chế sự tái tổ hợp chuỗi H (loại trừ alen) •Sự tăng sinh của tế bào tiền B •Kích thích chuỗi nhẹ tái tổ hợp •Tắt đèn chiếu sáng thay thế- phiên mã chuỗi TCR á CD3 V pTÜ ê í ê è ±"
+            "text": "Ức chế sự tái tổ hợp chuỗi H (loại trừ alen) •Sự tăng sinh của tế bào tiền B •Kích thích chuỗi nhẹ tái tổ hợp •Tắt đèn chiếu sáng thay thế-phiên mã chuỗi TCR á CD3 V pTÜ ê í ê è ±"
           },
           {
             "type": "bullet",
@@ -10263,7 +10199,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s10",
         "code": "8.10",
-        "title": "Phát triển Tế bào Lympho và Tái sắp xếp Gen Thụ thể — Phần 10",
+        "title": "Trên thực tế, nếu các tế bào B nhận diện kháng nguyên trong tủy",
         "blocks": [
           {
             "type": "paragraph",
@@ -10511,7 +10447,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s12",
         "code": "8.12",
-        "title": "Phát triển Tế bào Lympho và Tái sắp xếp Gen Thụ thể — Phần 12",
+        "title": "CD4+ T lymphocyte CD4+ Treg CD4+ Treg",
         "blocks": [
           {
             "type": "paragraph",
@@ -10588,7 +10524,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s13",
         "code": "8.13",
-        "title": "Phát triển Tế bào Lympho và Tái sắp xếp Gen Thụ thể — Phần 13",
+        "title": "Processing",
         "blocks": [
           {
             "type": "subheading",
@@ -10747,7 +10683,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s14",
         "code": "8.14",
-        "title": "Phát triển Tế bào Lympho và Tái sắp xếp Gen Thụ thể — Mục 14",
+        "title": "Chọn lọc âm tính tế bào tuyến ức",
         "blocks": [
           {
             "type": "paragraph",
@@ -10886,7 +10822,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Hoạt hóa và Điều hòa Tế bào Lympho T",
+        "title": "Phản Ứng Chức Năng Của Tế Bào Lymphocyte T, 230",
         "blocks": [
           {
             "type": "image",
@@ -10894,21 +10830,13 @@ window.BOOK_CHAPTERS = [
             "width": 1025,
             "height": 366,
             "figureCode": "Hình tr.235",
-            "caption": "Hình minh họa trang 235 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Phản Ứng Chức Năng Của Tế Bào Lymphocyte T, 230 (tr. 235)",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
           {
-            "type": "paragraph",
-            "text": "Nhận diện kháng nguyên, 223 Vai trò của kích thích đồng thời trong hoạt hóa tế bào T, 224 Họ chất kích thích đồng thời B7:CD28, 224 Các con đường kích thích đồng thời khác, 227 Mục tiêu điều trị nhắm vào các chất kích thích đồng thời, 227 Điều hòa phản ứng của tế bào T bởi các thụ thể ức chế, 227"
-          },
-          {
             "type": "subheading",
             "text": "PHẢN ỨNG CHỨC NĂNG CỦA TẾ BÀO LYMPHOCYTE T, 230"
-          },
-          {
-            "type": "paragraph",
-            "text": "Những thay đổi trong các phân tử bề mặt trong quá trình hoạt hóa tế bào T, 230 Những thay đổi về chuyển hóa trong quá trình hoạt hóa tế bào T, 231 Cytokine trong quá trình hoạt hóa tế bào T, 232 Sự tiết Interleukin-2 và biểu hiện thụ thể Interleukin-2, 232 Chức năng của Interleukin-2, 233 Sự nhân bản vô tính của tế bào T, 234 Sự biệt hóa của tế bào T hoạt hóa thành tế bào hiệu quả, 234 Sự phát triển và đặc tính của tế bào T nhớ, 234 Đặc tính của tế bào T nhớ, 235"
           },
           {
             "type": "subheading",
@@ -11051,7 +10979,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s2",
         "code": "9.2",
-        "title": "Hoạt hóa và Điều hòa Tế bào Lympho T — Mục 2",
+        "title": "Yêu cầu về tín hiệu kích thích đồng thời lần đầu tiên được đề xuất",
         "blocks": [
           {
             "type": "paragraph",
@@ -11156,7 +11084,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s3",
         "code": "9.3",
-        "title": "Hoạt hóa và Điều hòa Tế bào Lympho T — Phần 3",
+        "title": "Activated T cells; Tfh cells Activated T cells of Tfh cells",
         "blocks": [
           {
             "type": "paragraph",
@@ -11235,7 +11163,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s4",
         "code": "9.4",
-        "title": "Hoạt hóa và Điều hòa Tế bào Lympho T — Phần 4",
+        "title": "Các thành viên của họ CD28, được gọi là CTLA-4 và PD-1",
         "blocks": [
           {
             "type": "image",
@@ -11403,7 +11331,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s6",
         "code": "9.6",
-        "title": "Hoạt hóa và Điều hòa Tế bào Lympho T — Phần 6",
+        "title": "Aerobic glycolysis",
         "blocks": [
           {
             "type": "subheading",
@@ -11564,7 +11492,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s7",
         "code": "9.7",
-        "title": "Hoạt hóa và Điều hòa Tế bào Lympho T — Phần 7",
+        "title": "Người ta đã đề xuất rằng quần thể tế bào hiệu ứng và tế bào nhớ",
         "blocks": [
           {
             "type": "subheading",
@@ -11701,7 +11629,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phản ứng tế bào T được khởi phát bởi các tín hiệu được tạo ra từ sự nhận diện của thụ thể tế bào T (TCR) đối với các phức hợp peptide- phức hợp tương thích mô chính (MCH) trên bề mặt các tế bào trình diện kháng nguyên (APC) và đồng thời thông qua các tín hiệu được cung cấp bởi các chất kích thích đồng thời được biểu hiện trên APC. Các chất kích thích đồng thời được xác định rõ nhất là các thành viên của họ B7, được nhận biết bởi các thụ thể thuộc họ CD28 biểu hiện trên tế bào T. Sự biểu hiện của các chất kích thích đồng thời B7 trên tế bào trình diện kháng nguyên (APC) tăng lên khi tiếp xúc với vi sinh vật, cung cấp một cơ chế để tạo ra các phản ứng tối ưu chống lại các tác nhân gây bệnh truyền nhiễm. Một số thành viên của họ CD28, đặc biệt là CTLA-4 và PD-1, đôi khi được gọi là chất ức chế đồng thời, ức chế phản ứng của tế bào T và kết quả nhận diện kháng nguyên của tế bào T."
+            "text": "Phản ứng tế bào T được khởi phát bởi các tín hiệu được tạo ra từ sự nhận diện của thụ thể tế bào T (TCR) đối với các phức hợp peptide-phức hợp tương thích mô chính (MCH) trên bề mặt các tế bào trình diện kháng nguyên (APC) và đồng thời thông qua các tín hiệu được cung cấp bởi các chất kích thích đồng thời được biểu hiện trên APC. Các chất kích thích đồng thời được xác định rõ nhất là các thành viên của họ B7, được nhận biết bởi các thụ thể thuộc họ CD28 biểu hiện trên tế bào T. Sự biểu hiện của các chất kích thích đồng thời B7 trên tế bào trình diện kháng nguyên (APC) tăng lên khi tiếp xúc với vi sinh vật, cung cấp một cơ chế để tạo ra các phản ứng tối ưu chống lại các tác nhân gây bệnh truyền nhiễm. Một số thành viên của họ CD28, đặc biệt là CTLA-4 và PD-1, đôi khi được gọi là chất ức chế đồng thời, ức chế phản ứng của tế bào T và kết quả nhận diện kháng nguyên của tế bào T."
           },
           {
             "type": "paragraph",
@@ -11733,7 +11661,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Phân hóa và Chức năng Tế bào T Hiệu quả CD4+",
+        "title": "Tập Con Th17, 250",
         "blocks": [
           {
             "type": "paragraph",
@@ -11745,7 +11673,7 @@ window.BOOK_CHAPTERS = [
             "width": 1025,
             "height": 366,
             "figureCode": "Hình tr.253",
-            "caption": "Hình minh họa trang 253 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tập Con Th17, 250 (tr. 253)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -11758,16 +11686,8 @@ window.BOOK_CHAPTERS = [
             "text": "TẬP CON TH17, 250"
           },
           {
-            "type": "paragraph",
-            "text": "Sự phát triển của tế bào Th17, 250 Chức năng của tế bào Th17, 251 Interleukin-17, 251 Các cytokine Th17 khác, 252 Vai trò của tế bào Th17 trong phòng vệ của vật chủ, 253"
-          },
-          {
             "type": "subheading",
             "text": "CHỨC NĂNG CỦA CÁC PHÂN NHÓM TẾ BÀO T HỖ TRỢ KHÁC, 253"
-          },
-          {
-            "type": "paragraph",
-            "text": "Các phân nhóm khác của tế bào T hiệu quả CD4+, 253 Các tế bào T sản sinh cytokine khác, 253 Tế bào T γδ, 254 Tế bào T sát thủ tự nhiên, 254 Tế bào T bất biến liên kết với niêm mạc, 254"
           },
           {
             "type": "subheading",
@@ -12031,7 +11951,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s3",
         "code": "10.3",
-        "title": "Phân hóa và Chức năng Tế bào T Hiệu quả CD4+ — Mục 3",
+        "title": "Các yếu tố phiên mã được kích hoạt hoặc cảm ứng bởi các tín hiệu từ",
         "blocks": [
           {
             "type": "paragraph",
@@ -12090,7 +12010,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s4",
         "code": "10.4",
-        "title": "Phân hóa và Chức năng Tế bào T Hiệu quả CD4+ — Phần 4",
+        "title": "TCR Khuếch đại IFN- Tế bào Th1 IFN-í",
         "blocks": [
           {
             "type": "subheading",
@@ -12197,7 +12117,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s5",
         "code": "10.5",
-        "title": "Phân hóa và Chức năng Tế bào T Hiệu quả CD4+ — Phần 5",
+        "title": "IFN- IFN- thụ thể thụ thể receptor",
         "blocks": [
           {
             "type": "subheading",
@@ -12213,7 +12133,7 @@ window.BOOK_CHAPTERS = [
             "width": 288,
             "height": 197,
             "figureCode": "Hình tr.261",
-            "caption": "Hình minh họa trang 261 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: IFN- IFN- thụ thể thụ thể receptor (tr. 261)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -12227,7 +12147,7 @@ window.BOOK_CHAPTERS = [
             "width": 236,
             "height": 219,
             "figureCode": "Hình tr.261",
-            "caption": "Hình minh họa trang 261 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: IFN- IFN- thụ thể thụ thể receptor (tr. 261)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -12280,7 +12200,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s6",
         "code": "10.6",
-        "title": "Phân hóa và Chức năng Tế bào T Hiệu quả CD4+ — Phần 6",
+        "title": "Amplification IL-4 IL-4 Tế bào Th2 IL-5 IL-13",
         "blocks": [
           {
             "type": "subheading",
@@ -12419,7 +12339,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s7",
         "code": "10.7",
-        "title": "Phân hóa và Chức năng Tế bào T Hiệu quả CD4+ — Phần 7",
+        "title": "Viêm Tác dụng chống viêm; phục hồi vết thương, xơ hóa",
         "blocks": [
           {
             "type": "paragraph",
@@ -12691,7 +12611,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "Phân hóa và Chức năng Tế bào T Hiệu quả CD8+",
+        "title": "Phân Hóa Tế Bào T Cd8+ Thành Tế Bào T Gây Độc Tế Bào Tế Bào Lympho",
         "blocks": [
           {
             "type": "paragraph",
@@ -12703,7 +12623,7 @@ window.BOOK_CHAPTERS = [
             "width": 1012,
             "height": 365,
             "figureCode": "Hình tr.271",
-            "caption": "Hình minh họa trang 271 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Phân Hóa Tế Bào T Cd8+ Thành Tế Bào T Gây Độc Tế Bào Tế Bào Lympho (tr. 271)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -12712,16 +12632,8 @@ window.BOOK_CHAPTERS = [
             "text": "PHÂN HÓA TẾ BÀO T CD8+ THÀNH TẾ BÀO T GÂY ĐỘC TẾ BÀO TẾ BÀO LYMPHO T, 257"
           },
           {
-            "type": "paragraph",
-            "text": "Bản chất của kháng nguyên và tế bào trình diện kháng nguyên trong việc hoạt hóa CD8+ Tế bào lympho T, 258 Vai trò của kích thích đồng thời và tế bào T hỗ trợ, 258 Vai trò của Cytokine và các yếu tố phiên mã, 259 Ức chế phản ứng tế bào T CD8+: Suy kiệt tế bào T, 259"
-          },
-          {
             "type": "subheading",
             "text": "CHỨC NĂNG GÂY TÁC ĐỘNG CỦA TẾ BÀO ĐỘC CD8+ TẾ BÀO LYMPHO T, 261"
-          },
-          {
-            "type": "paragraph",
-            "text": "Cơ chế gây độc tế bào qua trung gian tế bào lympho T gây độc, 261 Nhận diện kháng nguyên và kích hoạt tế bào gây độc Tế bào lympho T, 262 Tiêu diệt tế bào đích bởi tế bào lympho T gây độc, 263 Sản xuất cytokine bởi tế bào T hiệu quả CD8+, 264 Tế bào T nhớ CD8+, 264"
           },
           {
             "type": "subheading",
@@ -12818,7 +12730,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s2",
         "code": "11.2",
-        "title": "Phân hóa và Chức năng Tế bào T Hiệu quả CD8+ — Phần 2",
+        "title": "Tế bào T hỗ trợ CD4+ tăng cường biểu hiện của chất kích thích đồng",
         "blocks": [
           {
             "type": "paragraph",
@@ -12967,7 +12879,7 @@ window.BOOK_CHAPTERS = [
             "width": 503,
             "height": 367,
             "figureCode": "Hình tr.276",
-            "caption": "Hình minh họa trang 276 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Phân hóa và Chức năng Tế bào T Hiệu quả CD8+: Chức Năng Gây Tác Động Của Tế Bào (tr. 276)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -12981,7 +12893,7 @@ window.BOOK_CHAPTERS = [
             "width": 323,
             "height": 366,
             "figureCode": "Hình tr.276",
-            "caption": "Hình minh họa trang 276 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Phân hóa và Chức năng Tế bào T Hiệu quả CD8+: Chức Năng Gây Tác Động Của Tế Bào (tr. 276)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -13032,7 +12944,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s4",
         "code": "11.4",
-        "title": "Phân hóa và Chức năng Tế bào T Hiệu quả CD8+ — Phần 4",
+        "title": "Khi tế bào đích tiếp cận, các protein hạt CTL xâm nhập vào tế bào",
         "blocks": [
           {
             "type": "subheading",
@@ -13177,7 +13089,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s1",
         "code": "12.1",
-        "title": "Hoạt hóa Tế bào B và Sản xuất Kháng thể",
+        "title": "Phản Ứng Kháng Thể Phụ Thuộc Vào Tế Bào T Hỗ Trợ Đối Với Protein",
         "blocks": [
           {
             "type": "paragraph",
@@ -13189,29 +13101,17 @@ window.BOOK_CHAPTERS = [
             "width": 1012,
             "height": 367,
             "figureCode": "Hình tr.281",
-            "caption": "Hình minh họa trang 281 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Phản Ứng Kháng Thể Phụ Thuộc Vào Tế Bào T Hỗ Trợ Đối Với Protein (tr. 281)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "TỔNG QUAN VỀ CÁC PHẢN ỨNG MIỄN DỊCH DỊCH THỂ, 267 NHẬN DIỆT KHÁNG NGUYÊN BỞI TẾ BÀO B VÀ TẾ BÀO B ĐƯỢC KÍCH THÍCH BỞI KHÁNG NGUYÊN KÍCH HOẠT, 269 Thu giữ và vận chuyển kháng nguyên đến tế bào B, 270 Sự hoạt hóa tế bào B bởi kháng nguyên, 271 Vai trò của các tín hiệu miễn dịch bẩm sinh trong việc kích hoạt tế bào B, 271"
           },
           {
             "type": "subheading",
             "text": "PHẢN ỨNG KHÁNG THỂ PHỤ THUỘC VÀO TẾ BÀO T HỖ TRỢ ĐỐI VỚI PROTEIN KHÁNG NGUYÊN, 271"
           },
           {
-            "type": "paragraph",
-            "text": "Sự di cư của tế bào B và tế bào T hỗ trợ, 272 Trình diện kháng nguyên bởi tế bào B, 272 Vai trò của tương tác CD40L:CD40 trong hoạt hóa tế bào B, 274 Phản ứng tế bào B ngoài nang, 275 Sự cảm ứng của tế bào T hỗ trợ nang, 276 Phản ứng trung tâm mầm, 277 Chuyển đổi lớp chuỗi nặng (đồng loại), 280 Sự trưởng thành ái lực: Đột biến soma của gen Ig và sự chọn lọc Tế bào B có ái lực cao, 282 Sự biệt hóa tế bào B thành tế bào plasma tiết kháng thể, 286 Sự hình thành tế bào B nhớ, 287"
-          },
-          {
             "type": "subheading",
             "text": "PHẢN ỨNG KHÁNG THỂ ĐỐI VỚI KHÁNG NGUYÊN ĐỘC LẬP T, 287"
-          },
-          {
-            "type": "paragraph",
-            "text": "Các phân nhóm tế bào B phản ứng với kháng nguyên không phụ thuộc tế bào T, 288 Cơ chế đáp ứng kháng thể độc lập với tế bào T, 288 Sự bảo vệ được trung gian bởi các kháng thể độc lập với tế bào T, 289 PHẢN HỒI KHÁNG THỂ: ĐIỀU CHỈNH HỆ MIỄN DỊCH DỊCH THỂ PHẢN ỨNG CỦA THỤ THỂ Fc, 289"
           },
           {
             "type": "subheading",
@@ -13223,7 +13123,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "TỔNG QUAN VỀ HỆ MIỄN DỊCH ... THỂ PHẢN HỒI"
+            "text": "TỔNG QUAN VỀ HỆ MIỄN DỊCH... THỂ PHẢN HỒI"
           },
           {
             "type": "paragraph",
@@ -13283,7 +13183,7 @@ window.BOOK_CHAPTERS = [
             "width": 739,
             "height": 596,
             "figureCode": "Hình tr.283",
-            "caption": "Hình minh họa trang 283 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Phản Ứng Kháng Thể Phụ Thuộc Vào Tế Bào T Hỗ Trợ Đối Với Protein (tr. 283)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -13320,7 +13220,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s2",
         "code": "12.2",
-        "title": "Hoạt hóa Tế bào B và Sản xuất Kháng thể — Mục 2",
+        "title": "Nhận Diện Kháng Nguyên Bởi Tế Bào B Và Kích Hoạt Tế Bào B Do Kháng",
         "blocks": [
           {
             "type": "subheading",
@@ -13348,7 +13248,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Đại thực bào ở xoang dưới bao và đại thực bào ở xoang rìa của lá lách bắt giữ các vi sinh vật được bao phủ bởi bổ thể và các phức hợp kháng nguyên- kháng thể, rồi vận chuyển chúng đến các nang."
+            "text": "Đại thực bào ở xoang dưới bao và đại thực bào ở xoang rìa của lá lách bắt giữ các vi sinh vật được bao phủ bởi bổ thể và các phức hợp kháng nguyên-kháng thể, rồi vận chuyển chúng đến các nang."
           },
           {
             "type": "paragraph",
@@ -13522,7 +13422,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s4",
         "code": "12.4",
-        "title": "Hoạt hóa Tế bào B và Sản xuất Kháng thể — Phần 4",
+        "title": "Helper T cell B cell CCR7 B-cell zone (primary follicle)",
         "blocks": [
           {
             "type": "paragraph",
@@ -13574,7 +13474,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phân tích phản ứng kháng thể đối với các phức hợp hapten- chất mang là một trong những minh chứng sớm nhất về cách tế bào lympho B và T hợp tác để tạo ra phản ứng miễn dịch dịch thể. Có ba đặc điểm quan trọng của phản ứng kháng thể chống hapten đối với các phức hợp haptenprotein. Thứ nhất, các phản ứng như vậy đòi hỏi cả tế bào B đặc hiệu với hapten và tế bào T hỗ trợ đặc hiệu với protein (chất mang). Thứ hai, để kích thích phản ứng, phần hapten và phần chất mang phải được liên kết vật lý với nhau và không thể được sử dụng riêng lẻ."
+            "text": "Phân tích phản ứng kháng thể đối với các phức hợp hapten-chất mang là một trong những minh chứng sớm nhất về cách tế bào lympho B và T hợp tác để tạo ra phản ứng miễn dịch dịch thể. Có ba đặc điểm quan trọng của phản ứng kháng thể chống hapten đối với các phức hợp haptenprotein. Thứ nhất, các phản ứng như vậy đòi hỏi cả tế bào B đặc hiệu với hapten và tế bào T hỗ trợ đặc hiệu với protein (chất mang). Thứ hai, để kích thích phản ứng, phần hapten và phần chất mang phải được liên kết vật lý với nhau và không thể được sử dụng riêng lẻ."
           },
           {
             "type": "paragraph",
@@ -13685,7 +13585,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s5",
         "code": "12.5",
-        "title": "Hoạt hóa Tế bào B và Sản xuất Kháng thể — Mục 5",
+        "title": "Sự biệt hóa tế bào Tfh từ tế bào T CD4+ chưa trưởng thành đòi hỏi",
         "blocks": [
           {
             "type": "paragraph",
@@ -13770,7 +13670,7 @@ window.BOOK_CHAPTERS = [
             "width": 484,
             "height": 354,
             "figureCode": "Hình tr.292",
-            "caption": "Hình minh họa trang 292 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Hoạt hóa Tế bào B và Sản xuất Kháng thể: Sự Giúp Đỡ (tr. 292)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -13790,7 +13690,7 @@ window.BOOK_CHAPTERS = [
             "width": 741,
             "height": 587,
             "figureCode": "Hình tr.292",
-            "caption": "Hình minh họa trang 292 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình 12.11 Trung tâm mầm trong các cơ quan bạch huyết thứ cấp. (A) Trung tâm mầm nằm trong nang và bao gồm vùng tối (tiếp theo) (tr. 292)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -14085,15 +13985,11 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s9",
         "code": "12.9",
-        "title": "Hoạt hóa Tế bào B và Sản xuất Kháng thể — Phần 9",
+        "title": "Các tế bào B liên kết với kháng nguyên trong trung tâm mầm với ái",
         "blocks": [
           {
             "type": "subheading",
             "text": "CDR1 CDR2 CDR3 CDR1 CDR2 CDR3"
-          },
-          {
-            "type": "paragraph",
-            "text": "3.6 4.0 6.0 0.4 0.1 0.2 0.9 0.02 1.1 0,03 0,03 0,03 (D) J (liên kết kháng nguyên), và điều này xảy ra ở vùng sáng. Ở vùng tối, một số tế bào B trải qua quá trình tổn thương DNA nghiêm trọng và chết theo chương trình (apoptosis)."
           },
           {
             "type": "paragraph",
@@ -14232,7 +14128,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "IgM được tiết ra Sự hình thành này, và những sự kiện này sẽ chỉ xảy ra nếu vắc- xin có khả năng kích hoạt tế bào T hỗ trợ. Khái niệm này đã được áp dụng vào thiết kế vắc-xin cho một số bệnh nhiễm trùng do vi khuẩn mà kháng nguyên mục tiêu là polysaccharid vỏ, không có khả năng kích thích tế bào T. Trong những trường hợp này, polysaccharid được liên kết cộng hóa trị với một protein ngoại lai để tạo thành chất liên hợp hapten-chất mang tương đương, có khả năng kích hoạt tế bào T hỗ trợ (Hình 12.20). Những vắc-xin như vậy, được gọi là vắc-xin liên hợp, dễ dàng tạo ra kháng thể ái lực cao và tế bào nhớ hơn so với vắc-xin polysaccharid không có protein l Vắc xin liên hợp đã chứng tỏ đặc biệt hiệu quả trong việc tạo ra miễn dịch bảo vệ ở trẻ sơ sinh và trẻ nhỏ, những đối tượng có khả năng tạo ra phản ứng miễn dịch độc lập với tế bào T đối với polysaccharide kém hơn so với người lớn."
+            "text": "IgM được tiết ra Sự hình thành này, và những sự kiện này sẽ chỉ xảy ra nếu vắc-xin có khả năng kích hoạt tế bào T hỗ trợ. Khái niệm này đã được áp dụng vào thiết kế vắc-xin cho một số bệnh nhiễm trùng do vi khuẩn mà kháng nguyên mục tiêu là polysaccharid vỏ, không có khả năng kích thích tế bào T. Trong những trường hợp này, polysaccharid được liên kết cộng hóa trị với một protein ngoại lai để tạo thành chất liên hợp hapten-chất mang tương đương, có khả năng kích hoạt tế bào T hỗ trợ (Hình 12.20). Những vắc-xin như vậy, được gọi là vắc-xin liên hợp, dễ dàng tạo ra kháng thể ái lực cao và tế bào nhớ hơn so với vắc-xin polysaccharid không có protein l Vắc xin liên hợp đã chứng tỏ đặc biệt hiệu quả trong việc tạo ra miễn dịch bảo vệ ở trẻ sơ sinh và trẻ nhỏ, những đối tượng có khả năng tạo ra phản ứng miễn dịch độc lập với tế bào T đối với polysaccharide kém hơn so với người lớn."
           },
           {
             "type": "subheading",
@@ -14353,7 +14249,7 @@ window.BOOK_CHAPTERS = [
             "width": 253,
             "height": 151,
             "figureCode": "Hình tr.304",
-            "caption": "Hình minh họa trang 304 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Hoạt hóa Tế bào B và Sản xuất Kháng thể: Bản Tóm Tắt (tr. 304)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -14367,7 +14263,7 @@ window.BOOK_CHAPTERS = [
             "width": 330,
             "height": 151,
             "figureCode": "Hình tr.304",
-            "caption": "Hình minh họa trang 304 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Hoạt hóa Tế bào B và Sản xuất Kháng thể: Bản Tóm Tắt (tr. 304)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -14455,7 +14351,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phản hồi kháng thể là một cơ chế mà theo đó các phản ứng miễn dịch dịch thể được điều chỉnh giảm khi đã sản sinh đủ kháng thể và có mặt các phức hợp kháng thể-kháng nguyên hòa tan. Ig màng tế bào B và các thụ thể trên tế bào B đối với phần Fc của IgG, được gọi là FcγRIIB, được tập hợp lại với nhau bởi các phức hợp kháng thể- kháng nguyên. Điều này kích hoạt một chuỗi tín hiệu ức chế thông qua đuôi tế bào chất của FcγRIIB, chấm dứt sự hoạt hóa của tế bào B."
+            "text": "Phản hồi kháng thể là một cơ chế mà theo đó các phản ứng miễn dịch dịch thể được điều chỉnh giảm khi đã sản sinh đủ kháng thể và có mặt các phức hợp kháng thể-kháng nguyên hòa tan. Ig màng tế bào B và các thụ thể trên tế bào B đối với phần Fc của IgG, được gọi là FcγRIIB, được tập hợp lại với nhau bởi các phức hợp kháng thể-kháng nguyên. Điều này kích hoạt một chuỗi tín hiệu ức chế thông qua đuôi tế bào chất của FcγRIIB, chấm dứt sự hoạt hóa của tế bào B."
           }
         ]
       }
@@ -14471,7 +14367,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s1",
         "code": "13.1",
-        "title": "Cơ chế Tác động của Miễn dịch Dịch thể",
+        "title": "Hệ Thống Bổ Sung, 300",
         "blocks": [
           {
             "type": "paragraph",
@@ -14483,13 +14379,9 @@ window.BOOK_CHAPTERS = [
             "width": 1015,
             "height": 367,
             "figureCode": "Hình tr.307",
-            "caption": "Hình minh họa trang 307 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Hệ Thống Bổ Sung, 300 (tr. 307)",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "TỔNG QUAN VỀ MIỄN DỊCH DỊCH THỂ, 293 TRUNG HÒA VI SINH VẬT VÀ ĐỘC TỐ VI SINH VẬT, 295 CHỨC NĂNG HIỆU QUẢ KHÁNG THỂ TRUNG GIAN THỤ THỂ Fc, 296 Thụ thể Fc của bạch cầu, 296 Vai trò của thụ thể Fcγ trong quá trình thực bào và hoạt hóa Thực bào, 299 Tín hiệu ức chế bởi thụ thể FcγRIIB, 300 Độc tính tế bào phụ thuộc kháng thể, 300 Loại bỏ giun sán nhờ kháng thể, 300"
           },
           {
             "type": "subheading",
@@ -14517,7 +14409,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "TỔNG QUAN VỀ MIỄN DỊCH ... THỂ"
+            "text": "TỔNG QUAN VỀ MIỄN DỊCH... THỂ"
           },
           {
             "type": "paragraph",
@@ -14695,7 +14587,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s3",
         "code": "13.3",
-        "title": "Cơ chế Tác động của Miễn dịch Dịch thể — Phần 3",
+        "title": "(CD16) íí íí2 ±± 2 or í±",
         "blocks": [
           {
             "type": "paragraph",
@@ -14949,7 +14841,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s5",
         "code": "13.5",
-        "title": "Cơ chế Tác động của Miễn dịch Dịch thể — Phần 5",
+        "title": "Lectin Mannose liên kết mannose C3 convertase 2a C4b C3a C3 C3b C3",
         "blocks": [
           {
             "type": "subheading",
@@ -15104,7 +14996,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s6",
         "code": "13.6",
-        "title": "Cơ chế Tác động của Miễn dịch Dịch thể — Phần 6",
+        "title": "B Antigen-bound IgG Đúng C Soluble IgM (planar form) C1 D",
         "blocks": [
           {
             "type": "paragraph",
@@ -15243,7 +15135,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s7",
         "code": "13.7",
-        "title": "Cơ chế Tác động của Miễn dịch Dịch thể — Phần 7",
+        "title": "145 kD; nhiều CCPR C3d, C3dg > iC3b Tế bào lympho B, tế bào Thụ thể",
         "blocks": [
           {
             "type": "paragraph",
@@ -15302,7 +15194,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s8",
         "code": "13.8",
-        "title": "Cơ chế Tác động của Miễn dịch Dịch thể — Phần 8",
+        "title": "C1q C1r2s2 Antibody C1r2s2",
         "blocks": [
           {
             "type": "subheading",
@@ -15421,7 +15313,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s9",
         "code": "13.9",
-        "title": "Cơ chế Tác động của Miễn dịch Dịch thể — Phần 9",
+        "title": "Sự gắn kết của C3b với vi khuẩn",
         "blocks": [
           {
             "type": "subheading",
@@ -15646,7 +15538,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s1",
         "code": "14.1",
-        "title": "Miễn dịch tại Hàng rào Biểu mô và Mô Đặc quyền Miễn dịch",
+        "title": "Đặc Điểm Chung Của Hệ Miễn Dịch Tại Các Hàng Rào Biểu Mô, 318 Hệ",
         "blocks": [
           {
             "type": "paragraph",
@@ -15658,7 +15550,7 @@ window.BOOK_CHAPTERS = [
             "width": 821,
             "height": 366,
             "figureCode": "Hình tr.332",
-            "caption": "Hình minh họa trang 332 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Đặc Điểm Chung Của Hệ Miễn Dịch Tại Các Hàng Rào Biểu Mô, 318 Hệ (tr. 332)",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -15667,16 +15559,8 @@ window.BOOK_CHAPTERS = [
             "text": "ĐẶC ĐIỂM CHUNG CỦA HỆ MIỄN DỊCH TẠI CÁC HÀNG RÀO BIỂU MÔ, 318 HỆ MIỄN DỊCH TRONG HỆ TIÊU HÓA, 320"
           },
           {
-            "type": "paragraph",
-            "text": "Miễn dịch bẩm sinh trong đường tiêu hóa, 321 Miễn dịch thích ứng trong đường tiêu hóa, 323 Giải phẫu chức năng của hệ miễn dịch thích ứng trong Đường tiêu hóa, 324 Miễn dịch dịch thể trong đường tiêu hóa, 325 Miễn dịch qua trung gian tế bào T trong đường tiêu hóa, 329 Điều hòa miễn dịch trong đường tiêu hóa bởi tế bào T điều hòa và cytokine, 331 Dung nạp niêm mạc và vắc xin đường uống, 332 Vai trò của hệ vi sinh vật cộng sinh trong điều hòa miễn dịch, 332"
-          },
-          {
             "type": "subheading",
             "text": "MIỄN DỊCH Ở CÁC MÔ NIÊM MÀNG KHÁC, 333"
-          },
-          {
-            "type": "paragraph",
-            "text": "Miễn dịch trong hệ hô hấp, 333 Miễn dịch bẩm sinh trong hệ hô hấp, 333 Miễn dịch thích ứng trong hệ hô hấp, 333 Miễn dịch trong hệ tiết niệu sinh dục, 334"
           },
           {
             "type": "subheading",
@@ -15697,10 +15581,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "subheading",
             "text": "MÔ MIỄN DỊCH ĐẶC QUYỀN, 338"
-          },
-          {
-            "type": "paragraph",
-            "text": "Đặc quyền miễn dịch ở mắt và tinh hoàn, 338 Con mắt, 338 Tinh hoàn, 339"
           },
           {
             "type": "subheading",
@@ -15897,7 +15777,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trypsin, cũng được sản sinh bởi các tế bào Paneth, phân giải protein các tiền chất defensin để tạo ra các peptide HD5 và HD6 hoạt động. Ở đại tràng, β-defensin được sản sinh bởi các tế bào biểu mô hấp thụ trong các hốc ruột, một số được sản sinh liên tục và một số khác được sản sinh để đáp ứng với IL-1 hoặc vi khuẩn xâm nhập. Ngoài ra, các hạt trong bạch cầu trung tính rất giàu α- defensin, chất này có khả năng góp phần vào chức năng kháng khuẩn của chúng trong trường hợp nhiễm trùng hoặc tổn thương thiếu máu cục bộ thành ruột."
+            "text": "Trypsin, cũng được sản sinh bởi các tế bào Paneth, phân giải protein các tiền chất defensin để tạo ra các peptide HD5 và HD6 hoạt động. Ở đại tràng, β-defensin được sản sinh bởi các tế bào biểu mô hấp thụ trong các hốc ruột, một số được sản sinh liên tục và một số khác được sản sinh để đáp ứng với IL-1 hoặc vi khuẩn xâm nhập. Ngoài ra, các hạt trong bạch cầu trung tính rất giàu α-defensin, chất này có khả năng góp phần vào chức năng kháng khuẩn của chúng trong trường hợp nhiễm trùng hoặc tổn thương thiếu máu cục bộ thành ruột."
           },
           {
             "type": "paragraph",
@@ -15940,7 +15820,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s3",
         "code": "14.3",
-        "title": "Miễn dịch tại Hàng rào Biểu mô và Mô Đặc quyền Miễn dịch — Mục 3",
+        "title": "Các nghiên cứu trên chuột cho thấy ILC2 đóng vai trò quan trọng",
         "blocks": [
           {
             "type": "paragraph",
@@ -16077,7 +15957,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s4",
         "code": "14.4",
-        "title": "Miễn dịch tại Hàng rào Biểu mô và Mô Đặc quyền Miễn dịch — Phần 4",
+        "title": "Kiểu hình hướng về ruột của tế bào B sản xuất IgA và tế bào T hiệu",
         "blocks": [
           {
             "type": "paragraph",
@@ -16359,7 +16239,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s6",
         "code": "14.6",
-        "title": "Miễn dịch tại Hàng rào Biểu mô và Mô Đặc quyền Miễn dịch — Mục 6",
+        "title": "Sự thiếu hụt TGF-β, IL-10, thụ thể IL-10, IL-2 và thụ thể IL-2 dẫn",
         "blocks": [
           {
             "type": "paragraph",
@@ -16964,7 +16844,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s1",
         "code": "15.1",
-        "title": "Dung nạp Miễn dịch và Bệnh Tự miễn",
+        "title": "Tổng Quan Về Dung Nạp Miễn Dịch, 344 Dung Nạp Tế Bào T, 346",
         "blocks": [
           {
             "type": "paragraph",
@@ -16976,17 +16856,13 @@ window.BOOK_CHAPTERS = [
             "width": 813,
             "height": 367,
             "figureCode": "Hình tr.358",
-            "caption": "Hình minh họa trang 358 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tổng Quan Về Dung Nạp Miễn Dịch, 344 Dung Nạp Tế Bào T, 346 (tr. 358)",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
           {
             "type": "subheading",
             "text": "TỔNG QUAN VỀ DUNG NẠP MIỄN DỊCH, 344 DUNG NẠP TẾ BÀO T, 346"
-          },
-          {
-            "type": "paragraph",
-            "text": "Dung nạp tế bào T trung ương, 346 Dung nạp tế bào T ngoại vi, 348 Sự ức chế bởi tế bào T điều hòa, 348 Suy nhược và kiệt sức, 353 Loại bỏ tế bào T bằng cách chết tế bào theo cơ chế apoptosis, 354 Dung nạp tế bào B trung ương, 354 Dung nạp tế bào B ngoại vi, 355"
           },
           {
             "type": "subheading",
@@ -16999,10 +16875,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "subheading",
             "text": "CƠ CHẾ TỰ MIỄN DỊCH, 357"
-          },
-          {
-            "type": "paragraph",
-            "text": "Đặc điểm chung của các rối loạn tự miễn dịch, 357 Các bất thường miễn dịch dẫn đến bệnh tự miễn dịch, 358 Cơ sở di truyền của bệnh tự miễn dịch, 358 Sự liên kết giữa các alen MHC với bệnh tự miễn dịch, 359 Các biến thể di truyền trong các gen không thuộc HLA có liên quan đến Tự miễn dịch, 360 Các bất thường di truyền đơn gen (Mendel) gây ra Tự miễn dịch, 362 Vai trò của nhiễm trùng trong bệnh tự miễn dịch, 362 Các yếu tố khác trong bệnh tự miễn dịch, 364"
           },
           {
             "type": "subheading",
@@ -17123,7 +16995,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s2",
         "code": "15.2",
-        "title": "Dung nạp Miễn dịch và Bệnh Tự miễn — Mục 2",
+        "title": "Quá trình này ảnh hưởng đến các tế bào T bị hạn chế bởi phức hợp",
         "blocks": [
           {
             "type": "paragraph",
@@ -17188,7 +17060,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s3",
         "code": "15.3",
-        "title": "Dung nạp Miễn dịch và Bệnh Tự miễn — Phần 3",
+        "title": "Medullary thymic epithelial cell Immature self-reactive T cell TRAs",
         "blocks": [
           {
             "type": "subheading",
@@ -17307,7 +17179,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s4",
         "code": "15.4",
-        "title": "Dung nạp Miễn dịch và Bệnh Tự miễn — Phần 4",
+        "title": "Sự công nhận kháng nguyên ở ngoại vi of antigen in peripheral Quy",
         "blocks": [
           {
             "type": "subheading",
@@ -17468,7 +17340,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s5",
         "code": "15.5",
-        "title": "Dung nạp Miễn dịch và Bệnh Tự miễn — Mục 5",
+        "title": "Tế bào Treg mà Tế bào T điều hòa (Tregs) cư trú trong da, cơ và các",
         "blocks": [
           {
             "type": "paragraph",
@@ -17621,7 +17493,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s6",
         "code": "15.6",
-        "title": "Dung nạp Miễn dịch và Bệnh Tự miễn — Mục 6",
+        "title": "Khoan Dung Với Thai Nhi, Cộng Sinh Vi Sinh Vật Và Các Kháng Nguyên",
         "blocks": [
           {
             "type": "paragraph",
@@ -17794,7 +17666,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s7",
         "code": "15.7",
-        "title": "Dung nạp Miễn dịch và Bệnh Tự miễn — Phần 7",
+        "title": "Hầu hết các bệnh tự miễn dịch phổ biến là những rối loạn đa gen",
         "blocks": [
           {
             "type": "paragraph",
@@ -17969,7 +17841,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s8",
         "code": "15.8",
-        "title": "Dung nạp Miễn dịch và Bệnh Tự miễn — Mục 8",
+        "title": "Các protein được mã hóa bởi các gen này SLE Viêm đại tràng (đột",
         "blocks": [
           {
             "type": "paragraph",
@@ -18114,7 +17986,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s1",
         "code": "16.1",
-        "title": "Miễn dịch Chống Vi sinh vật",
+        "title": "Tổng Quan Về Phản Ứng Miễn Dịch Đối Với Vi Sinh Vật, 367 Miễn Dịch",
         "blocks": [
           {
             "type": "image",
@@ -18122,7 +17994,7 @@ window.BOOK_CHAPTERS = [
             "width": 1022,
             "height": 367,
             "figureCode": "Hình tr.381",
-            "caption": "Hình minh họa trang 381 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tổng Quan Về Phản Ứng Miễn Dịch Đối Với Vi Sinh Vật, 367 Miễn Dịch (tr. 381)",
             "chapter": "16",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -18131,16 +18003,8 @@ window.BOOK_CHAPTERS = [
             "text": "TỔNG QUAN VỀ PHẢN ỨNG MIỄN DỊCH ĐỐI VỚI VI SINH VẬT, 367 MIỄN DỊCH ĐỐI VỚI VI KHUẨN NGOẠI BÀO, 371"
           },
           {
-            "type": "paragraph",
-            "text": "Miễn dịch bẩm sinh đối với vi khuẩn ngoại bào, 371 Miễn dịch thích ứng với vi khuẩn ngoại bào, 371 Tác hại của phản ứng miễn dịch đối với vi khuẩn ngoại bào, 372 Sự né tránh miễn dịch của vi khuẩn ngoại bào, 373"
-          },
-          {
             "type": "subheading",
             "text": "MIỄN DỊCH ĐỐI VỚI VI KHUẨN NỘI BÀO, 374"
-          },
-          {
-            "type": "paragraph",
-            "text": "Miễn dịch bẩm sinh đối với vi khuẩn nội bào, 374 Miễn dịch thích ứng với vi khuẩn nội bào, 375 Sự né tránh miễn dịch của vi khuẩn nội bào, 377"
           },
           {
             "type": "subheading",
@@ -18155,24 +18019,12 @@ window.BOOK_CHAPTERS = [
             "text": "MIỄN DỊCH VỚI VIRUS, 378"
           },
           {
-            "type": "paragraph",
-            "text": "Miễn dịch bẩm sinh đối với vi rút, 378 Miễn dịch thích ứng với vi rút, 378 Sự né tránh miễn dịch của virus, 380 SARS-CoV-2 và COVID-19, 382"
-          },
-          {
             "type": "subheading",
             "text": "MIỄN DỊCH ĐỐI VỚI KÝ SINH TRÙNG, 384"
           },
           {
-            "type": "paragraph",
-            "text": "Miễn dịch bẩm sinh đối với ký sinh trùng, 384 Miễn dịch thích ứng với ký sinh trùng, 384 Sự né tránh miễn dịch của ký sinh trùng, 386"
-          },
-          {
             "type": "subheading",
             "text": "CHIẾN LƯỢC PHÁT TRIỂN VACCINE, 386"
-          },
-          {
-            "type": "paragraph",
-            "text": "Vắc-xin sống giảm độc lực, 387 Vắc-xin bất hoạt, 387 Vắc-xin tiểu đơn vị (kháng nguyên), 387 Vắc-xin vectơ virus, 388 Vắc-xin RNA thông tin, 388 Chất bổ trợ và chất điều hòa miễn dịch, 388 Miễn dịch thụ động, 389"
           },
           {
             "type": "subheading",
@@ -18505,7 +18357,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s4",
         "code": "16.4",
-        "title": "Miễn dịch Chống Vi sinh vật — Phần 4",
+        "title": "Eradication of infection Macrophages Innate immunity Adaptive",
         "blocks": [
           {
             "type": "subheading",
@@ -18763,7 +18615,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s6",
         "code": "16.6",
-        "title": "Miễn dịch Chống Vi sinh vật — Phần 6",
+        "title": "HIV, một loại retrovirus, có thể trở nên tiềm ẩn dưới dạng provirus",
         "blocks": [
           {
             "type": "paragraph",
@@ -18878,7 +18730,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s7",
         "code": "16.7",
-        "title": "Miễn dịch Chống Vi sinh vật — Phần 7",
+        "title": "NK cell Removal of class I from ER",
         "blocks": [
           {
             "type": "paragraph",
@@ -19018,7 +18870,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s9",
         "code": "16.9",
-        "title": "Miễn dịch Chống Vi sinh vật — Phần 9",
+        "title": "Phản ứng tế bào T CD8+ chống lại ký sinh trùng cư trú trong tế bào",
         "blocks": [
           {
             "type": "image",
@@ -19286,7 +19138,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u17_s1",
         "code": "17.1",
-        "title": "Miễn dịch học Ghép tạng",
+        "title": "Phản Ứng Miễn Dịch Đối Với Cấy Ghép Từ Người Khác, 392",
         "blocks": [
           {
             "type": "image",
@@ -19294,7 +19146,7 @@ window.BOOK_CHAPTERS = [
             "width": 1022,
             "height": 366,
             "figureCode": "Hình tr.405",
-            "caption": "Hình minh họa trang 405 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Phản Ứng Miễn Dịch Đối Với Cấy Ghép Từ Người Khác, 392 (tr. 405)",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -19311,10 +19163,6 @@ window.BOOK_CHAPTERS = [
             "text": "CÁC MÔ HÌNH VÀ CƠ CHẾ CỦA SỰ THẢI BỎ MẢNH GHÉP, 400"
           },
           {
-            "type": "paragraph",
-            "text": "Phản ứng đào thải siêu cấp, 400 Phản ứng đào thải cấp tính, 401 Phản ứng đào thải tế bào cấp tính, 401 Sự đào thải cấp tính qua trung gian kháng thể (miễn dịch dịch thể), 402 Phản ứng đào thải mãn tính, 402"
-          },
-          {
             "type": "subheading",
             "text": "PHÒNG NGỪA VÀ ĐIỀU TRỊ SỰ THẢI BỎ MẢNH GHÉP, 403"
           },
@@ -19327,10 +19175,6 @@ window.BOOK_CHAPTERS = [
             "text": "CẤY GHÉP TẾ BÀO GỐC TẠO MÁU, 412"
           },
           {
-            "type": "paragraph",
-            "text": "Chỉ định, phương pháp và rào cản miễn dịch trong tế bào gốc tạo máu Cấy ghép, 412 Biến chứng miễn dịch của tế bào gốc tạo máu Cấy ghép, 413 Bệnh ghép chống chủ, 413 Suy giảm miễn dịch sau ghép tế bào gốc tạo máu Cấy ghép, 414"
-          },
-          {
             "type": "subheading",
             "text": "TÓM TẮT, 414"
           },
@@ -19341,10 +19185,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Truyền máu đề cập đến việc chuyển các tế bào máu, tiểu cầu hoặc huyết tương từ cá thể này sang cá thể khác. Cấy ghép lâm sàng để điều trị các bệnh ở người đã tăng đều đặn trong 60 năm qua. Cấy ghép tế bào gốc tạo máu (HSC), thận, gan và tim hiện nay là phương pháp phổ biến trong y học lâm sàng (Hình 17.1). Khoảng 46.600 ca cấy ghép thận, tim, phổi, gan, tuyến tụy và ruột đã được thực hiện tại Hoa Kỳ vào năm 2023. Cấy ghép tay và mặt cũng hiện đang được thực hiện tại một vài trung tâm y tế, và việc cấy ghép nhiều cơ quan hoặc tế bào khác, bao gồm cả tế bào gốc mô, đang được thử nghiệm."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sau khi vượt qua được thách thức kỹ thuật trong việc phẫu thuật cấy ghép nội tạng, người ta nhanh chóng nhận ra rằng phản ứng miễn dịch chống lại các mô được cấy ghép là rào cản chính đối với sự sống còn. 25,000 20,000 Quả thận Phổi 15,000 Gan Tuyến tụy Trái tim Ruột Number of transplants 10,000 Hình 17.1 Số ca ghép tạng rắn ở Hoa Kỳ năm 2022 theo loại tạng. Dữ liệu từ Mạng lưới Chia sẻ Tạng Quốc gia (United Network for Organ Sharing). Có thể xem tại https://unos.org/data/transplant/."
           },
           {
             "type": "paragraph",
@@ -19536,7 +19376,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u17_s3",
         "code": "17.3",
-        "title": "Miễn dịch học Ghép tạng — Mục 3",
+        "title": "Các peptide từ vi sinh vật đó chỉ được phát ra tại một thời điểm",
         "blocks": [
           {
             "type": "paragraph",
@@ -19747,7 +19587,7 @@ window.BOOK_CHAPTERS = [
             "width": 399,
             "height": 267,
             "figureCode": "Hình tr.414",
-            "caption": "Hình minh họa trang 414 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình 17.7 Thải ghép siêu cấp. (A) Trong thải ghép siêu cấp, các kháng thể có sẵn phản ứng với nội mô mạch máu kích hoạt (tiếp theo) (tr. 414)",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -19785,7 +19625,7 @@ window.BOOK_CHAPTERS = [
             "width": 643,
             "height": 428,
             "figureCode": "Hình tr.415",
-            "caption": "Hình minh họa trang 415 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Miễn dịch học Ghép tạng: Các Mô Hình Và Cơ Chế Của Ghép Tạng Từ Chối (tr. 415)",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -19825,7 +19665,7 @@ window.BOOK_CHAPTERS = [
             "width": 580,
             "height": 251,
             "figureCode": "Hình tr.416",
-            "caption": "Hình minh họa trang 416 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Miễn dịch học Ghép tạng: Các Mô Hình Và Cơ Chế Của Ghép Tạng Từ Chối (tr. 416)",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -19864,7 +19704,7 @@ window.BOOK_CHAPTERS = [
             "width": 930,
             "height": 402,
             "figureCode": "Hình tr.417",
-            "caption": "Hình minh họa trang 417 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình 17.9 . Thải ghép cấp tính qua trung gian kháng thể. (A) Các kháng thể phản ứng với mô ghép được hình thành sau khi (tiếp theo) (tr. 417)",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -19995,7 +19835,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u17_s6",
         "code": "17.6",
-        "title": "Miễn dịch học Ghép tạng — Phần 6",
+        "title": "Có hai loại xét nghiệm được thực hiện để phát hiện các kháng thể này",
         "blocks": [
           {
             "type": "paragraph",
@@ -20130,7 +19970,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u17_s7",
         "code": "17.7",
-        "title": "Miễn dịch học Ghép tạng — Mục 7",
+        "title": "IVIG cũng tăng cường sự phân hủy kháng thể của bệnh nhân bằng cách",
         "blocks": [
           {
             "type": "paragraph",
@@ -20245,11 +20085,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hơn 95% loài linh trưởng có kháng thể IgM tự nhiên phản ứng với các yếu tố quyết định carbohydrate được biểu hiện bởi các tế bào của các loài có quan hệ tiến hóa xa, chẳng hạn như lợn, loài có các cơ quan tương thích về mặt giải phẫu với con người. Phần lớn kháng thể tự nhiên chống lại lợn ở người nhắm vào một yếu tố quyết định carbohydrate được hình thành do hoạt động của enzyme α- galactosyltransferase ở lợn. Enzyme này gắn một nhóm galactose liên kết α vào cùng một chất nền mà trong tế bào người và các loài linh trưởng khác được fucosyl hóa để tạo thành kháng nguyên nhóm máu H."
+            "text": "Hơn 95% loài linh trưởng có kháng thể IgM tự nhiên phản ứng với các yếu tố quyết định carbohydrate được biểu hiện bởi các tế bào của các loài có quan hệ tiến hóa xa, chẳng hạn như lợn, loài có các cơ quan tương thích về mặt giải phẫu với con người. Phần lớn kháng thể tự nhiên chống lại lợn ở người nhắm vào một yếu tố quyết định carbohydrate được hình thành do hoạt động của enzyme α-galactosyltransferase ở lợn. Enzyme này gắn một nhóm galactose liên kết α vào cùng một chất nền mà trong tế bào người và các loài linh trưởng khác được fucosyl hóa để tạo thành kháng nguyên nhóm máu H."
           },
           {
             "type": "paragraph",
-            "text": "Các nhà nghiên cứu đã tạo ra lợn bị loại bỏ gen α- galactosyltransferase để cố gắng khắc phục vấn đề này, nhưng chiến lược này một mình vẫn chưa thành công. Con người hiếm khi sản sinh ra kháng thể tự nhiên chống lại các yếu tố quyết định carbohydrate của các loài có quan hệ gần gũi, chẳng hạn như tinh tinh. Do đó, về mặt lý thuyết, các cơ quan từ tinh tinh hoặc các loài linh trưởng bậc cao khác có thể được chấp nhận ở người. Tuy nhiên, những lo ngại về mặt đạo đức và hậu cần đã hạn chế các thủ tục như vậy."
+            "text": "Các nhà nghiên cứu đã tạo ra lợn bị loại bỏ gen α-galactosyltransferase để cố gắng khắc phục vấn đề này, nhưng chiến lược này một mình vẫn chưa thành công. Con người hiếm khi sản sinh ra kháng thể tự nhiên chống lại các yếu tố quyết định carbohydrate của các loài có quan hệ gần gũi, chẳng hạn như tinh tinh. Do đó, về mặt lý thuyết, các cơ quan từ tinh tinh hoặc các loài linh trưởng bậc cao khác có thể được chấp nhận ở người. Tuy nhiên, những lo ngại về mặt đạo đức và hậu cần đã hạn chế các thủ tục như vậy."
           },
           {
             "type": "paragraph",
@@ -20531,7 +20371,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u18_s1",
         "code": "18.1",
-        "title": "Miễn dịch học Khối u",
+        "title": "Tổng Quan Về Miễn Dịch Khối U, 417 Kháng Nguyên Khối U, 419",
         "blocks": [
           {
             "type": "image",
@@ -20539,7 +20379,7 @@ window.BOOK_CHAPTERS = [
             "width": 1022,
             "height": 366,
             "figureCode": "Hình tr.431",
-            "caption": "Hình minh họa trang 431 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tổng Quan Về Miễn Dịch Khối U, 417 Kháng Nguyên Khối U, 419 (tr. 431)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -20548,16 +20388,8 @@ window.BOOK_CHAPTERS = [
             "text": "TỔNG QUAN VỀ MIỄN DỊCH KHỐI U, 417 KHÁNG NGUYÊN KHỐI U, 419"
           },
           {
-            "type": "paragraph",
-            "text": "Kháng nguyên mới được mã hóa bởi các gen đột biến, 419 Các protein tế bào không đột biến được biểu hiện bất thường, 419 Kháng nguyên của virus gây ung thư, 421 Các kháng nguyên khác của khối u, 421 Kháng nguyên bào thai ung thư, 421 Các kháng nguyên glycolipid và glycoprotein bị biến đổi, 422"
-          },
-          {
             "type": "subheading",
             "text": "PHẢN ỨNG MIỄN DỊCH ĐỐI VỚI KHỐI U, 422"
-          },
-          {
-            "type": "paragraph",
-            "text": "Tế bào lympho T, 422 Kháng thể, 424 Tế bào sát thủ tự nhiên, 424 Đại thực bào, 424 Vai trò của miễn dịch bẩm sinh và miễn dịch thích ứng trong việc thúc đẩy sự phát triển của các khối u, 424 Né tránh phản ứng miễn dịch của khối u, 425 Mất biểu hiện kháng nguyên khối u, 425 Các phân tử và tế bào ức chế phản ứng miễn dịch đối với khối u, 426 Đặc điểm ức chế miễn dịch của môi trường vi mô khối u, 426"
           },
           {
             "type": "subheading",
@@ -20617,7 +20449,7 @@ window.BOOK_CHAPTERS = [
             "width": 296,
             "height": 282,
             "figureCode": "Hình tr.432",
-            "caption": "Hình minh họa trang 432 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tổng Quan Về Miễn Dịch Khối U, 417 Kháng Nguyên Khối U, 419 (tr. 432)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -20627,7 +20459,7 @@ window.BOOK_CHAPTERS = [
             "width": 299,
             "height": 283,
             "figureCode": "Hình tr.432",
-            "caption": "Hình minh họa trang 432 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tổng Quan Về Miễn Dịch Khối U, 417 Kháng Nguyên Khối U, 419 (tr. 432)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -20784,7 +20616,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Do đó, tính hữu ích của chúng như là các dấu ấn khối u, mục tiêu của kháng thể hoặc ứng viên vắc-xin bị hạn chế. Hai kháng nguyên ung thư bào thai được nghiên cứu nhiều nhất là kháng nguyên carcinoembryonic (CEA) và α- fetoprotein (AFP). CEA (CD66) là một protein màng được glycosyl hóa cao, hoạt động như một phân tử kết dính giữa các tế bào. Sự biểu hiện CEA cao thường chỉ giới hạn ở các tế bào trong ruột."
+            "text": "Do đó, tính hữu ích của chúng như là các dấu ấn khối u, mục tiêu của kháng thể hoặc ứng viên vắc-xin bị hạn chế. Hai kháng nguyên ung thư bào thai được nghiên cứu nhiều nhất là kháng nguyên carcinoembryonic (CEA) và α-fetoprotein (AFP). CEA (CD66) là một protein màng được glycosyl hóa cao, hoạt động như một phân tử kết dính giữa các tế bào. Sự biểu hiện CEA cao thường chỉ giới hạn ở các tế bào trong ruột."
           },
           {
             "type": "paragraph",
@@ -20950,7 +20782,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u18_s4",
         "code": "18.4",
-        "title": "Miễn dịch học Khối u — Phần 4",
+        "title": "Thách thức đối với các bác sĩ ung thư là đạt được sự cân bằng có",
         "blocks": [
           {
             "type": "paragraph",
@@ -21377,7 +21209,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u18_s7",
         "code": "18.7",
-        "title": "Miễn dịch học Khối u — Phần 7",
+        "title": "PD-1 TCF1",
         "blocks": [
           {
             "type": "paragraph",
@@ -21463,7 +21295,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các chất bổ trợ này bao gồm các phối tử thụ thể giống Toll, chẳng hạn như DNA CpG và các chất bắt chước RNA sợi đôi (dsRNA), và các cytokine như yếu tố kích thích tạo cụm tế bào bạch cầu hạt- đại thực bào (GM-CSF) và IL-12. • Kháng nguyên khối u được cung cấp dưới dạng vắc xin tế bào dendritic (DC). Trong phương pháp này, tế bào dendritic (DC) được tinh chế từ bệnh nhân, ủ với kháng nguyên khối u, sau đó tiêm trở lại vào bệnh nhân. Vắc xin dựa trên DC hiện đã được phê duyệt để điều trị ung thư tuyến tiền liệt giai đoạn cuối, nhưng hiệu quả của nó chưa được chứng minh ở hầu hết bệnh nhân."
+            "text": "Các chất bổ trợ này bao gồm các phối tử thụ thể giống Toll, chẳng hạn như DNA CpG và các chất bắt chước RNA sợi đôi (dsRNA), và các cytokine như yếu tố kích thích tạo cụm tế bào bạch cầu hạt-đại thực bào (GM-CSF) và IL-12. • Kháng nguyên khối u được cung cấp dưới dạng vắc xin tế bào dendritic (DC). Trong phương pháp này, tế bào dendritic (DC) được tinh chế từ bệnh nhân, ủ với kháng nguyên khối u, sau đó tiêm trở lại vào bệnh nhân. Vắc xin dựa trên DC hiện đã được phê duyệt để điều trị ung thư tuyến tiền liệt giai đoạn cuối, nhưng hiệu quả của nó chưa được chứng minh ở hầu hết bệnh nhân."
           },
           {
             "type": "paragraph",
@@ -21632,7 +21464,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u19_s1",
         "code": "19.1",
-        "title": "Rối loạn Quá mẫn",
+        "title": "Các Bệnh Do Tế Bào Lymphocyte T Gây Ra, 447",
         "blocks": [
           {
             "type": "paragraph",
@@ -21644,29 +21476,17 @@ window.BOOK_CHAPTERS = [
             "width": 814,
             "height": 367,
             "figureCode": "Hình tr.454",
-            "caption": "Hình minh họa trang 454 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Các Bệnh Do Tế Bào Lymphocyte T Gây Ra, 447 (tr. 454)",
             "chapter": "19",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "NGUYÊN NHÂN GÂY RA CÁC BỆNH QUÁ MẪN, 440 CƠ CHẾ VÀ PHÂN LOẠI QUÁ MẪN PHẢN ỨNG, 441 CÁC BỆNH DO KHÁNG THỂ VÀ KHÁNG NGUYÊN-KHÁNG THỂ GÂY RA TỔ HỢP, 442 Các bệnh do kháng thể chống lại kháng nguyên tế bào và mô cố định gây ra, 442 Bệnh lý do phức hợp miễn dịch gây ra, 444 Mô hình thực nghiệm về các bệnh do phức hợp miễn dịch gây ra, 446 Cơ chế bệnh sinh của các bệnh do phức hợp miễn dịch gây ra, 447"
           },
           {
             "type": "subheading",
             "text": "CÁC BỆNH DO TẾ BÀO LYMPHOCYTE T GÂY RA, 447"
           },
           {
-            "type": "paragraph",
-            "text": "Các bệnh do viêm nhiễm qua trung gian cytokine gây ra, 448 Phản ứng quá mẫn chậm (DTH), 449 Các bệnh do tế bào lympho T gây độc tế bào, 451"
-          },
-          {
             "type": "subheading",
             "text": "CÁC PHƯƠNG PHÁP ĐIỀU TRỊ BỆNH MIỄN DỊCH, 451"
-          },
-          {
-            "type": "paragraph",
-            "text": "Các chất chống viêm tác dụng rộng, 451 Chất đối kháng cytokine, 451 Sự suy giảm tế bào và kháng thể, 453 Các tác nhân sinh học khác, 453 IgG tiêm tĩnh mạch, 453 Liệu pháp gây dung nạp, 453"
           },
           {
             "type": "subheading",
@@ -21817,7 +21637,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 193,
             "figureCode": "Hình tr.457",
-            "caption": "Hình minh họa trang 457 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Rối loạn Quá mẫn: Cơ Chế Và Phân Loại Của Phản Ứng Quá Mẫn (tr. 457)",
             "chapter": "19",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -21898,7 +21718,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u19_s3",
         "code": "19.3",
-        "title": "Rối loạn Quá mẫn — Mục 3",
+        "title": "Các triệu chứng xuất hiện ít nhất 1 tuần sau lần tiêm huyết thanh",
         "blocks": [
           {
             "type": "paragraph",
@@ -22140,7 +21960,7 @@ window.BOOK_CHAPTERS = [
             "width": 597,
             "height": 439,
             "figureCode": "Hình tr.465",
-            "caption": "Hình minh họa trang 465 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Rối loạn Quá mẫn: Các Phương Pháp Trị Liệu Cho Bệnh Miễn Dịch (tr. 465)",
             "chapter": "19",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -22211,7 +22031,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u19_s6",
         "code": "19.6",
-        "title": "Rối loạn Quá mẫn — Phần 6",
+        "title": "(p40) Anti–IL-1, Anti–IL-6R",
         "blocks": [
           {
             "type": "paragraph",
@@ -22276,7 +22096,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u19_s7",
         "code": "19.7",
-        "title": "Rối loạn Quá mẫn — Mục 7",
+        "title": "Các Bệnh Miễn Dịch Được Chọn Lọc: Cơ Chế Bệnh Sinh Và Phương Pháp",
         "blocks": [
           {
             "type": "subheading",
@@ -22411,7 +22231,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u19_s8",
         "code": "19.8",
-        "title": "Rối loạn Quá mẫn — Mục 8",
+        "title": "Việc phong tỏa các cytokine khác ngoài TNF đã có hiệu quả, bao gồm",
         "blocks": [
           {
             "type": "paragraph",
@@ -22514,7 +22334,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u19_s9",
         "code": "19.9",
-        "title": "Rối loạn Quá mẫn — Phần 9",
+        "title": "Các cảm biến miễn dịch bẩm sinh trong tế bào chất có liên quan đến",
         "blocks": [
           {
             "type": "image",
@@ -22633,7 +22453,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u20_s1",
         "code": "20.1",
-        "title": "Bệnh Dị ứng và Đáp ứng qua trung gian IgE",
+        "title": "Tế Bào Tham Gia Phản Ứng Dị Ứng, 465",
         "blocks": [
           {
             "type": "paragraph",
@@ -22645,21 +22465,13 @@ window.BOOK_CHAPTERS = [
             "width": 813,
             "height": 366,
             "figureCode": "Hình tr.476",
-            "caption": "Hình minh họa trang 476 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Tế Bào Tham Gia Phản Ứng Dị Ứng, 465 (tr. 476)",
             "chapter": "20",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
           {
-            "type": "paragraph",
-            "text": "TỔNG QUAN VỀ PHẢN ỨNG DỊ ỨNG PHỤ THUỘC IgE, 462 SẢN XUẤT IgE, 464 Bản chất của chất gây dị ứng, 464 Kích hoạt tế bào T hỗ trợ sản sinh cytokine loại 2, 464 Kích hoạt tế bào B và chuyển sang IgE, 465"
-          },
-          {
             "type": "subheading",
             "text": "TẾ BÀO THAM GIA PHẢN ỨNG DỊ ỨNG, 465"
-          },
-          {
-            "type": "paragraph",
-            "text": "Vai trò của tế bào Th2 và tế bào lympho bẩm sinh trong bệnh dị ứng, 465 Tế bào mast và tế bào ưa bazơ, 465 Sự gắn kết của IgE với tế bào mast và tế bào ưa bazơ: thụ thể Fcε, 466 Sự hoạt hóa của tế bào mast, 468 Các chất trung gian có nguồn gốc từ tế bào mast, 471 Bạch cầu ái toan, 473 PHẢN ỨNG PHỤ THUỘC VÀO IgE VÀ TẾ BÀO MAST, 473 Phản ứng tức thì, 474 Phản ứng giai đoạn cuối, 474"
           },
           {
             "type": "subheading",
@@ -22672,10 +22484,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "subheading",
             "text": "BỆNH DỊ ỨNG Ở NGƯỜI: CƠ CHẾ SINH BỆNH VÀ LIỆU PHÁP, 478"
-          },
-          {
-            "type": "paragraph",
-            "text": "Phản ứng phản vệ toàn thân, 478 Hen suyễn, 478 Phản ứng quá mẫn tức thì ở đường hô hấp trên. Hệ tiêu hóa và da, 480 Liệu pháp miễn dịch đặc hiệu (Giải mẫn cảm) cho các bệnh dị ứng, 481 VAI TRÒ BẢO VỆ CỦA CÁC PHẢN ỨNG MIỄN DỊCH DO IgE TRUNG GIAN VÀ TẾ BÀO MAST, 481"
           },
           {
             "type": "subheading",
@@ -22917,7 +22725,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u20_s3",
         "code": "20.3",
-        "title": "Bệnh Dị ứng và Đáp ứng qua trung gian IgE — Phần 3",
+        "title": "Galectin-10 Được hình thành sẵn trong bào tương Sự hình thành tinh",
         "blocks": [
           {
             "type": "paragraph",
@@ -22975,7 +22783,7 @@ window.BOOK_CHAPTERS = [
             "width": 485,
             "height": 720,
             "figureCode": "Hình tr.482",
-            "caption": "Hình minh họa trang 482 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Galectin-10 Được hình thành sẵn trong bào tương Sự hình thành tinh (tr. 482)",
             "chapter": "20",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -23006,7 +22814,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u20_s4",
         "code": "20.4",
-        "title": "Bệnh Dị ứng và Đáp ứng qua trung gian IgE — Phần 4",
+        "title": "LTE4 Cytokines Lipid mediators Granule contents Ngoài ra, nó còn",
         "blocks": [
           {
             "type": "subheading",
@@ -23151,7 +22959,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u20_s5",
         "code": "20.5",
-        "title": "Bệnh Dị ứng và Đáp ứng qua trung gian IgE — Mục 5",
+        "title": "Bên trong các hạt, proteoglycan đóng vai trò là chất nền lưu trữ",
         "blocks": [
           {
             "type": "paragraph",
@@ -23249,7 +23057,7 @@ window.BOOK_CHAPTERS = [
             "width": 627,
             "height": 277,
             "figureCode": "Hình tr.488",
-            "caption": "Hình minh họa trang 488 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Bên trong các hạt, proteoglycan đóng vai trò là chất nền lưu trữ (tr. 488)",
             "chapter": "20",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
           },
@@ -23576,7 +23384,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u20_s8",
         "code": "20.8",
-        "title": "Bệnh Dị ứng và Đáp ứng qua trung gian IgE — Mục 8",
+        "title": "Các tế bào cơ trơn đường thở có hiệu quả trong việc ngăn ngừa các",
         "blocks": [
           {
             "type": "paragraph",
@@ -23743,7 +23551,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s1",
         "code": "21.1",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải",
+        "title": "Khuyết Tật Trong Hệ Miễn Dịch Thích Nghi, 489",
         "blocks": [
           {
             "type": "paragraph",
@@ -23755,13 +23563,9 @@ window.BOOK_CHAPTERS = [
             "width": 815,
             "height": 366,
             "figureCode": "Hình tr.498",
-            "caption": "Hình minh họa trang 498 — Miễn dịch học Tế bào và Phân tử (Abbas 11e)",
+            "caption": "Hình minh họa: Khuyết Tật Trong Hệ Miễn Dịch Thích Nghi, 489 (tr. 498)",
             "chapter": "21",
             "source": "Tài liệu dịch tiếng Việt — Miễn dịch học Tế bào và Phân tử (Abbas 11e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "TỔNG QUAN VỀ CÁC BỆNH SUY GIẢM MIỄN DỊCH, 485 SAI LẦM BẨM SINH VỀ HỆ MIỄN DỊCH, 485 KHUYẾT TẬT TRONG HỆ MIỄN DỊCH BẨM SINH, 486 Khiếm khuyết ở tế bào thực bào, 486 Suy giảm hoạt tính diệt khuẩn của thực bào: Mạn tính Bệnh u hạt, 486 Các khiếm khuyết trong quá trình di chuyển của bạch cầu: Sự bám dính của bạch cầu Thiếu sót, 488 Khiếm khuyết ở tế bào NK, 488 Khiếm khuyết trong các con đường TLR, 489 Các khiếm khuyết trong quá trình phát triển lá lách, 489"
           },
           {
             "type": "subheading",
@@ -24026,7 +23830,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s4",
         "code": "21.4",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 4",
+        "title": "Một ví dụ về sự thiếu hụt chức năng tế bào NK là các đột biến lặn",
         "blocks": [
           {
             "type": "paragraph",
@@ -24206,7 +24010,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s6",
         "code": "21.6",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Phần 6",
+        "title": "Giảm số lượng tế bào T CD4+ Đột biến ở LCK và UNC119 Đột biến lặn",
         "blocks": [
           {
             "type": "subheading",
@@ -24329,7 +24133,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s7",
         "code": "21.7",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 7",
+        "title": "Các đột biến gen FOXN1 lặn trên nhiễm sắc thể thường đã được mô tả",
         "blocks": [
           {
             "type": "paragraph",
@@ -24420,7 +24224,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s8",
         "code": "21.8",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Phần 8",
+        "title": "CD3±, CD3ê",
         "blocks": [
           {
             "type": "subheading",
@@ -24557,7 +24361,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s9",
         "code": "21.9",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 9",
+        "title": "và tân sinh)",
         "blocks": [
           {
             "type": "paragraph",
@@ -24671,7 +24475,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s11",
         "code": "21.11",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 11",
+        "title": "Virus Gây Suy Giảm Miễn Dịch Ở Người Và Hội Chứng Suy Giảm Miễn",
         "blocks": [
           {
             "type": "subheading",
@@ -24822,7 +24626,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s12",
         "code": "21.12",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Phần 12",
+        "title": "Infection of mucosal tissues Tế bào T CD4+ Tế bào hình nhánh Sự",
         "blocks": [
           {
             "type": "paragraph",
@@ -24979,7 +24783,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s13",
         "code": "21.13",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 13",
+        "title": "các bệnh nhiễm trùng cơ hội (như viêm phổi do Pneumocystis) và các",
         "blocks": [
           {
             "type": "paragraph",
@@ -25142,7 +24946,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ngoài ra, bệnh nhân nhiễm HIV có tỷ lệ mắc bệnh não cao hơn. Tỷ lệ mắc các biến chứng này đã giảm đáng kể nhờ liệu pháp kháng retrovirus (ART). HIV có tỷ lệ đột biến cao, cho phép virus này né tránh phản ứng miễn dịch của vật chủ và trở nên kháng thuốc. Khi được sử dụng thường xuyên, PrEP dạng uống hoặc tiêm là một chiến lược phòng ngừa hiệu quả đối với nhiễm HIV, nhưng việc tiếp cận rộng rãi vẫn còn nhiều thách thức. Hiện tại chưa có vắc- xin phòng ngừa hoặc điều trị HIV nào hiệu quả."
+            "text": "Ngoài ra, bệnh nhân nhiễm HIV có tỷ lệ mắc bệnh não cao hơn. Tỷ lệ mắc các biến chứng này đã giảm đáng kể nhờ liệu pháp kháng retrovirus (ART). HIV có tỷ lệ đột biến cao, cho phép virus này né tránh phản ứng miễn dịch của vật chủ và trở nên kháng thuốc. Khi được sử dụng thường xuyên, PrEP dạng uống hoặc tiêm là một chiến lược phòng ngừa hiệu quả đối với nhiễm HIV, nhưng việc tiếp cận rộng rãi vẫn còn nhiều thách thức. Hiện tại chưa có vắc-xin phòng ngừa hoặc điều trị HIV nào hiệu quả."
           }
         ]
       },
@@ -25272,7 +25076,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s16",
         "code": "21.16",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 16",
+        "title": "Những người bị dị ứng với các tác nhân gây bệnh trong môi trường",
         "blocks": [
           {
             "type": "paragraph",
@@ -25391,7 +25195,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s17",
         "code": "21.17",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 17",
+        "title": "Thụ thể kháng nguyên lai (CAR) là các thụ thể được thiết kế hòa bởi",
         "blocks": [
           {
             "type": "paragraph",
@@ -25467,7 +25271,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các con đường cổ điển, thay thế và lectin của hệ thống bổ thể được kích hoạt lần lượt bởi các phức hợp kháng nguyên- kháng thể, bề mặt vi khuẩn và lectin huyết tương liên kết với vi khuẩn, và bao gồm một chuỗi các enzyme phân giải protein tạo ra các chất trung gian gây viêm và opsonin. Cả ba con đường đều dẫn đến sự hình thành một phức hợp ly giải tế bào cuối cùng chung được chèn vào màng tế bào. Thụ thể bổ thể loại 1 (CR1 hoặc CD35) là thụ thể dành cho trình diện kháng nguyên (APC) liên kết với các thụ thể trên tế bào T, dẫn đến ức chế hoạt hóa tế bào T. Xem thêm Đường dẫn ức chế đồng thời."
+            "text": "Các con đường cổ điển, thay thế và lectin của hệ thống bổ thể được kích hoạt lần lượt bởi các phức hợp kháng nguyên-kháng thể, bề mặt vi khuẩn và lectin huyết tương liên kết với vi khuẩn, và bao gồm một chuỗi các enzyme phân giải protein tạo ra các chất trung gian gây viêm và opsonin. Cả ba con đường đều dẫn đến sự hình thành một phức hợp ly giải tế bào cuối cùng chung được chèn vào màng tế bào. Thụ thể bổ thể loại 1 (CR1 hoặc CD35) là thụ thể dành cho trình diện kháng nguyên (APC) liên kết với các thụ thể trên tế bào T, dẫn đến ức chế hoạt hóa tế bào T. Xem thêm Đường dẫn ức chế đồng thời."
           },
           {
             "type": "paragraph",
@@ -25510,7 +25314,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s18",
         "code": "21.18",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 18",
+        "title": "Vùng hằng định (C)",
         "blocks": [
           {
             "type": "paragraph",
@@ -25629,7 +25433,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s19",
         "code": "21.19",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 19",
+        "title": "Cả hệ miễn dịch bẩm sinh và hệ miễn dịch thích ứng đều có thể đóng",
         "blocks": [
           {
             "type": "paragraph",
@@ -25748,7 +25552,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s20",
         "code": "21.20",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 20",
+        "title": "GATA3 là một yếu tố phiên mã đóng vai trò thiết yếu trong quá trình",
         "blocks": [
           {
             "type": "paragraph",
@@ -25867,7 +25671,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s21",
         "code": "21.21",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 21",
+        "title": "Các protein Igα và Igβ cần thiết cho sự biểu hiện trên bề mặt và",
         "blocks": [
           {
             "type": "paragraph",
@@ -25971,7 +25775,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Motif chuyển mạch dựa trên tyrosine của thụ thể miễn dịch (ITSM) là một motif gồm sáu axit amin (tyrosine-x-tyrosine- xx-valine/isoleucine) được tìm thấy trong đuôi tế bào chất của một số thụ thể, đôi khi có thể hoạt động theo cách ức chế bằng cách liên kết với tyrosine phosphatase, như trường hợp ITSM trong đuôi tế bào chất của PD-1 và trong các thụ thể khác (ví dụ, trong họ SLAM), và có thể chuyển đổi từ liên kết với tyrosine phosphatase sang liên kết với tyrosine kinase, do đó làm trung gian cho sự thay đổi từ chức năng ức chế sang chức năng kích hoạt."
+            "text": "Motif chuyển mạch dựa trên tyrosine của thụ thể miễn dịch (ITSM) là một motif gồm sáu axit amin (tyrosine-x-tyrosine-xx-valine/isoleucine) được tìm thấy trong đuôi tế bào chất của một số thụ thể, đôi khi có thể hoạt động theo cách ức chế bằng cách liên kết với tyrosine phosphatase, như trường hợp ITSM trong đuôi tế bào chất của PD-1 và trong các thụ thể khác (ví dụ, trong họ SLAM), và có thể chuyển đổi từ liên kết với tyrosine phosphatase sang liên kết với tyrosine kinase, do đó làm trung gian cho sự thay đổi từ chức năng ức chế sang chức năng kích hoạt."
           },
           {
             "type": "paragraph",
@@ -25986,7 +25790,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s22",
         "code": "21.22",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 22",
+        "title": "Bệnh viêm ruột (IBD) là một nhóm các rối loạn, bao gồm viêm hệ miễn",
         "blocks": [
           {
             "type": "paragraph",
@@ -26105,7 +25909,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s23",
         "code": "21.23",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 23",
+        "title": "Hạch bạch huyết, là các cơ quan bạch huyết thứ cấp (hoặc ngoại vi)",
         "blocks": [
           {
             "type": "paragraph",
@@ -26224,7 +26028,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s24",
         "code": "21.24",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 24",
+        "title": "Tế bào thực bào đơn nhân là những tế bào có nguồn gốc chung từ tủy",
         "blocks": [
           {
             "type": "paragraph",
@@ -26343,7 +26147,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s25",
         "code": "21.25",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 25",
+        "title": "Người nhận truyền kháng thể có thể trở nên miễn dịch với kháng",
         "blocks": [
           {
             "type": "paragraph",
@@ -26462,7 +26266,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s26",
         "code": "21.26",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 26",
+        "title": "Prostaglandin do tế bào mast sản sinh là chất trung gian quan trọng",
         "blocks": [
           {
             "type": "paragraph",
@@ -26581,7 +26385,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s27",
         "code": "21.27",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 27",
+        "title": "Các selectin bao gồm L-selectin (CD62L), được biểu hiện trên bạch",
         "blocks": [
           {
             "type": "paragraph",
@@ -26700,7 +26504,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s28",
         "code": "21.28",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 28",
+        "title": "Cơ chế cơ bản dẫn đến sự phá vỡ khả năng dung nạp tự thân trong SLE",
         "blocks": [
           {
             "type": "paragraph",
@@ -26819,7 +26623,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s29",
         "code": "21.29",
-        "title": "Bệnh Suy giảm Miễn dịch Bẩm sinh và Mắc phải — Mục 29",
+        "title": "Yêu cầu về kháng nguyên (gọi là tín hiệu 1) đảm bảo phản ứng miễn",
         "blocks": [
           {
             "type": "paragraph",
@@ -26847,7 +26651,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vắc-xin được tiêm cho cá nhân để tạo ra miễn dịch bảo vệ chống lại các bệnh nhiễm trùng do vi khuẩn. Vắc- xin có thể ở dạng vi sinh vật sống nhưng không gây bệnh, vi sinh vật đã bị tiêu diệt, các thành phần đại phân tử tinh khiết của vi sinh vật, virus không gây bệnh mang gen mã hóa kháng nguyên của mầm bệnh vi khuẩn, hoặc hạt nano lipid mang RNA mã hóa kháng nguyên virus. Vắc-xin chứa kháng nguyên khối u (vắc- xin ung thư) đang được phát triển để điều trị ung thư. Vùng biến đổi: Vùng ngoại bào, đầu N của chuỗi nặng hoặc Một loạt các bệnh khác nhau. Phản ứng miễn dịch dịch thể đối với virus có thể hiệu quả trong việc ngăn chặn sự lây nhiễm của tế bào, và tế bào NK và CTL tiêu diệt các tế bào đã bị nhiễm bệnh. W Phương pháp Western blot là một kỹ thuật miễn dịch dùng để xác định sự hiện diện của một loại protein trong mẫu sinh học."
+            "text": "Vắc-xin được tiêm cho cá nhân để tạo ra miễn dịch bảo vệ chống lại các bệnh nhiễm trùng do vi khuẩn. Vắc-xin có thể ở dạng vi sinh vật sống nhưng không gây bệnh, vi sinh vật đã bị tiêu diệt, các thành phần đại phân tử tinh khiết của vi sinh vật, virus không gây bệnh mang gen mã hóa kháng nguyên của mầm bệnh vi khuẩn, hoặc hạt nano lipid mang RNA mã hóa kháng nguyên virus. Vắc-xin chứa kháng nguyên khối u (vắc-xin ung thư) đang được phát triển để điều trị ung thư. Vùng biến đổi: Vùng ngoại bào, đầu N của chuỗi nặng hoặc Một loạt các bệnh khác nhau. Phản ứng miễn dịch dịch thể đối với virus có thể hiệu quả trong việc ngăn chặn sự lây nhiễm của tế bào, và tế bào NK và CTL tiêu diệt các tế bào đã bị nhiễm bệnh. W Phương pháp Western blot là một kỹ thuật miễn dịch dùng để xác định sự hiện diện của một loại protein trong mẫu sinh học."
           },
           {
             "type": "paragraph",
@@ -26907,7 +26711,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u22_s1",
         "code": "22.1",
-        "title": "Phụ lục Phân tử CD, Cytokine và Kỹ thuật Xét nghiệm Miễn dịch",
+        "title": "Phụ Lục",
         "blocks": [
           {
             "type": "paragraph",
@@ -27026,7 +26830,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u22_s2",
         "code": "22.2",
-        "title": "Phụ lục Phân tử CD, Cytokine và Kỹ thuật Xét nghiệm Miễn dịch — Phần 2",
+        "title": "60 kD; Các miền giống EGF Các tế bào DC trình diện thrombomodulin)",
         "blocks": [
           {
             "type": "paragraph",
@@ -27280,7 +27084,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "11. Chất trung gian quan trọng của thành phần viêm trong hệ miễn dịch- phản ứng quá mẫn diate Đáp án: D. Eotaxin (CCL11) được sản sinh tại các vị trí viêm dị ứng và liên kết với CCR3 trên bạch cầu ái toan, từ đó kích thích sự di chuyển của bạch cầu ái toan đến các vị trí này."
+            "text": "11. Chất trung gian quan trọng của thành phần viêm trong hệ miễn dịch-phản ứng quá mẫn diate Đáp án: D. Eotaxin (CCL11) được sản sinh tại các vị trí viêm dị ứng và liên kết với CCR3 trên bạch cầu ái toan, từ đó kích thích sự di chuyển của bạch cầu ái toan đến các vị trí này."
           },
           {
             "type": "paragraph",

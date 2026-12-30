@@ -7,7 +7,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Các kiểu mẫu soi tóc (Mô hình nang, giữa nang & thân tóc)",
+        "title": "Mô Hình Nang Lông",
         "blocks": [
           {
             "type": "paragraph",
@@ -125,7 +125,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 690,
             "figureCode": "Hình tr.18",
-            "caption": "Hình minh họa trang 18 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Mô Hình Nang Lông (tr. 18)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -148,10 +148,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 1.4 Chứng nhổ tóc (Trichotillomania): các chấm vàng thường chứa những sợi tóc bị gãy.",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -207,7 +203,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 591,
             "figureCode": "Hình tr.20",
-            "caption": "Hình minh họa trang 20 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Mô Hình Nang Lông (tr. 20)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -247,7 +243,7 @@ window.BOOK_CHAPTERS = [
             "width": 446,
             "height": 542,
             "figureCode": "Hình tr.20",
-            "caption": "Hình minh họa trang 20 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Mô Hình Nang Lông (tr. 20)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -286,8 +282,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_011.jpg",
             "width": 445,
             "height": 1173,
-            "figureCode": "Hình tr.21",
-            "caption": "Hình minh họa trang 21 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 1.11",
+            "caption": "Figure 1.11 Blue–gray dots arranged in a target pattern. Hộp 1.7 Các nút sừng (Hình 1.12 và 1.13) Figure 1.12 Keratotic plugs in discoid lupus erythematosus. 5 4 3 2 1 0 mm Hình 1.13. Nút sừng lớn trong viêm mô tế bào",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -296,8 +292,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_012.jpg",
             "width": 445,
             "height": 593,
-            "figureCode": "Hình tr.21",
-            "caption": "Hình minh họa trang 21 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 1.11",
+            "caption": "Figure 1.11 Blue–gray dots arranged in a target pattern. Hộp 1.7 Các nút sừng (Hình 1.12 và 1.13) Figure 1.12 Keratotic plugs in discoid lupus erythematosus. 5 4 3 2 1 0 mm Hình 1.13. Nút sừng lớn trong viêm mô tế bào",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -370,7 +366,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s2",
         "code": "1.2",
-        "title": "Các kiểu mẫu soi tóc (Mô hình nang, giữa nang & thân tóc) (Phần 2)",
+        "title": "Mô Hình Giữa Các Nang",
         "blocks": [
           {
             "type": "subheading",
@@ -406,7 +402,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 442,
             "figureCode": "Hình tr.23",
-            "caption": "Hình minh họa trang 23 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Mô Hình Giữa Các Nang (tr. 23)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -461,10 +457,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_019.jpg",
             "width": 908,
@@ -509,22 +501,14 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_021.jpg",
             "width": 445,
             "height": 338,
             "figureCode": "Hình tr.25",
-            "caption": "Hình minh họa trang 25 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 1.20 Vảy lan tỏa và quanh nang lông cùng các mảng bám trên tóc trong bệnh viêm nang lông rụng lông (tiếp theo) (tr. 25)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(c) (d)."
           },
           {
             "type": "image",
@@ -532,7 +516,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 333,
             "figureCode": "Hình tr.25",
-            "caption": "Hình minh họa trang 25 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 1.20 Vảy lan tỏa và quanh nang lông cùng các mảng bám trên tóc trong bệnh viêm nang lông rụng lông (tiếp theo) (tr. 25)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -546,7 +530,7 @@ window.BOOK_CHAPTERS = [
             "width": 446,
             "height": 854,
             "figureCode": "Hình tr.25",
-            "caption": "Hình minh họa trang 25 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Mô Hình Giữa Các Nang (tr. 25)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -560,7 +544,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 484,
             "figureCode": "Hình tr.25",
-            "caption": "Hình minh họa trang 25 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Mô Hình Giữa Các Nang (tr. 25)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -603,10 +587,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 1.22 Các mạch máu phân nhánh nổi bật trong viêm da tiết bã (a) và viêm da tiếp xúc (b).",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -684,7 +664,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 592,
             "figureCode": "Hình tr.28",
-            "caption": "Hình minh họa trang 28 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 1.27 Mẫu hình tổ ong trên da đầu tiếp xúc với ánh nắng mặt trời của một bệnh nhân bị rụng tóc do di truyền (tiếp theo) (tr. 28)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -872,7 +852,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 312,
             "figureCode": "Hình tr.30",
-            "caption": "Hình minh họa trang 30 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 1.34. Những sợi tóc mỏng mọc lại trong bệnh rụng tóc từng mảng (tiếp theo) (tr. 30)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -887,10 +867,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(c)."
-          },
-          {
             "type": "image",
             "file": "img_040.jpg",
             "width": 445,
@@ -899,10 +875,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 1.35 (Tiếp theo) Các sợi tóc hình tròn trong bệnh rụng tóc từng mảng. Chúng có thể là đặc điểm duy nhất (a), kiểu soi da phổ biến (b) hoặc đi kèm với các dấu hiệu điển hình khác (c).",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -949,10 +921,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 1.38 Các búi tóc trong bệnh viêm nang lông rụng tóc. Có nhiều búi tóc. Mỗi búi tóc chứa hơn sáu sợi tóc và được bao quanh bởi một vòng vảy xếp đồng tâm.",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -1032,7 +1000,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Da đầu bình thường",
+        "title": "Từ Chân Tóc Đến Da Đầu",
         "blocks": [
           {
             "type": "image",
@@ -1167,10 +1135,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(c)(d)."
-          },
-          {
             "type": "image",
             "file": "img_055.jpg",
             "width": 908,
@@ -1272,7 +1236,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Dụng cụ soi da đầu & Cách khám",
+        "title": "Da Đầu Đen Bình Thường",
         "blocks": [
           {
             "type": "paragraph",
@@ -1304,7 +1268,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 690,
             "figureCode": "Hình tr.37",
-            "caption": "Hình minh họa trang 37 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Da Đầu Đen Bình Thường (tr. 37)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -1324,7 +1288,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 512,
             "figureCode": "Hình tr.38",
-            "caption": "Hình minh họa trang 38 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Figure 2.4 Dirty dots on the scalp of a child (tiếp theo) (tr. 38)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -1456,7 +1420,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Chứng rụng tóc không để lại sẹo",
+        "title": "Cách Khám Da Đầu",
         "blocks": [
           {
             "type": "paragraph",
@@ -1492,7 +1456,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 592,
             "figureCode": "Hình tr.41",
-            "caption": "Hình minh họa trang 41 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Cách Khám Da Đầu (tr. 41)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -1548,7 +1512,7 @@ window.BOOK_CHAPTERS = [
             "width": 895,
             "height": 552,
             "figureCode": "Hình tr.43",
-            "caption": "Hình minh họa trang 43 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Cách Khám Da Đầu (tr. 43)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -1589,10 +1553,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 3.6. Kiểm tra thân tóc ở bệnh nhân bị hư tổn do tác động của mỹ phẩm.",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a) (b)."
           },
           {
             "type": "image",
@@ -1650,13 +1610,9 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 595,
             "figureCode": "Hình tr.45",
-            "caption": "Hình minh họa trang 45 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Cách Khám Da Đầu (tr. 45)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -1669,10 +1625,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a) (c)(d) (b)."
-          },
-          {
             "type": "image",
             "file": "img_078.jpg",
             "width": 908,
@@ -1681,10 +1633,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 4.3 MPHL: sự đa dạng về đường kính tóc, các chấm vàng và tóc ngắn mọc lại (a); soi da đầu \"hói\" cho thấy các chấm vàng và tóc ngắn mọc lại nhưng có sự biến đổi tối thiểu, vì hầu hết các sợi tóc đã bị thu nhỏ (b); và các chấm vàng ở độ phóng đại cao, trong",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -1707,10 +1655,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_081.jpg",
             "width": 908,
@@ -1729,17 +1673,13 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 4.7 MPHL sau khi cấy tóc. Soi da cho thấy tóc mọc lại.",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b) (c)(d)."
           }
         ]
       },
       {
         "id": "u4_s2",
         "code": "4.2",
-        "title": "Chứng rụng tóc không để lại sẹo (Phần 2)",
+        "title": "Rụng Tóc Theo Kiểu Nữ",
         "blocks": [
           {
             "type": "subheading",
@@ -1798,10 +1738,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a) (b)."
-          },
-          {
             "type": "image",
             "file": "img_085.jpg",
             "width": 908,
@@ -1810,10 +1746,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 4.10 FPHL: chứng rụng tóc khu trú: bệnh nhân có các mảng rụng tóc nhỏ (a) cho thấy các sợi lông tơ ngắn khi soi da (b).",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -1876,16 +1808,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_088.jpg",
             "width": 446,
             "height": 336,
             "figureCode": "Hình tr.51",
-            "caption": "Hình minh họa trang 51 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 4.12 Bệnh rụng tóc từng mảng. Các chấm vàng: các chấm vàng có thể trống (a) hoặc chứa các sợi tóc bị gãy (b), các (tiếp theo) (tr. 51)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -1900,16 +1828,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(c)."
-          },
-          {
             "type": "image",
             "file": "img_090.jpg",
             "width": 446,
             "height": 337,
             "figureCode": "Hình tr.52",
-            "caption": "Hình minh họa trang 52 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 4.13 (Tiếp theo) Rụng tóc từng mảng ở trẻ em. Lỗ chân lông có cùng màu với da đầu và chứa các sợi tóc bị gãy, tóc (tiếp theo) (tr. 52)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -1919,7 +1843,7 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 946,
             "figureCode": "Hình tr.52",
-            "caption": "Hình minh họa trang 52 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 4.13 (Tiếp theo) Rụng tóc từng mảng ở trẻ em. Lỗ chân lông có cùng màu với da đầu và chứa các sợi tóc bị gãy, tóc (tiếp theo) (tr. 52)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -1954,10 +1878,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_095.jpg",
             "width": 908,
@@ -1978,16 +1898,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_097.jpg",
             "width": 446,
             "height": 336,
             "figureCode": "Hình tr.54",
-            "caption": "Hình minh họa trang 54 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 4.19 Rụng tóc từng vùng. Giả-monilethrix (tiếp theo) (tr. 54)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2002,10 +1918,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(c)."
-          },
-          {
             "type": "image",
             "file": "img_099.jpg",
             "width": 446,
@@ -2014,10 +1926,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 4.20 (Tiếp theo) Rụng tóc từng mảng. Tóc hình tròn: sự hiện diện của nhiều sợi tóc hình tròn rất gợi ý chẩn đoán rụng tóc từng mảng. Tóc hình tròn có thể là đặc điểm duy nhất (a) hoặc có thể đi kèm với tóc gãy (b) hoặc với các chấm đen và tóc hình ngọn lử",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -2035,7 +1943,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 593,
             "figureCode": "Hình tr.55",
-            "caption": "Hình minh họa trang 55 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 4.21 Soi da trong quá trình theo dõi bệnh rụng tóc từng mảng. Tái phát cấp tính với các sợi tóc hình dấu chấm than (tiếp theo) (tr. 55)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2054,7 +1962,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s3",
         "code": "4.3",
-        "title": "Chứng rụng tóc không để lại sẹo (Phần 3)",
+        "title": "Tóc thưa lan tỏa mà không có các mảng rụng tóc điển hình",
         "blocks": [
           {
             "type": "subheading",
@@ -2090,13 +1998,9 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 690,
             "figureCode": "Hình tr.56",
-            "caption": "Hình minh họa trang 56 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Tóc thưa lan tỏa mà không có các mảng rụng tóc điển hình (tr. 56)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a) (c)."
           },
           {
             "type": "subheading",
@@ -2108,7 +2012,7 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 942,
             "figureCode": "Hình tr.57",
-            "caption": "Hình minh họa trang 57 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Tóc thưa lan tỏa mà không có các mảng rụng tóc điển hình (tr. 57)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2228,7 +2132,7 @@ window.BOOK_CHAPTERS = [
             "width": 373,
             "height": 534,
             "figureCode": "Hình tr.59",
-            "caption": "Hình minh họa trang 59 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Tóc thưa lan tỏa mà không có các mảng rụng tóc điển hình (tr. 59)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2238,13 +2142,9 @@ window.BOOK_CHAPTERS = [
             "width": 446,
             "height": 519,
             "figureCode": "Hình tr.59",
-            "caption": "Hình minh họa trang 59 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 4.28 Mật độ tóc bình thường với hiện tượng rụng tóc hai bên thái dương (a). Tóc mọc lại ngắn, có độ dày bình (tiếp theo) (tr. 59)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(c)."
           },
           {
             "type": "image",
@@ -2252,7 +2152,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 336,
             "figureCode": "Hình tr.60",
-            "caption": "Hình minh họa trang 60 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 4.28 Mật độ tóc bình thường với hiện tượng rụng tóc hai bên thái dương (a). Tóc mọc lại ngắn, có độ dày bình (tiếp theo) (tr. 60)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2282,7 +2182,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 590,
             "figureCode": "Hình tr.60",
-            "caption": "Hình minh họa trang 60 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 4.32 Chứng nhổ lông mày thể hiện qua các sợi lông bị gãy và các sợi lông hình dấu hỏi (tiếp theo) (tr. 60)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2320,7 +2220,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 881,
             "figureCode": "Hình tr.61",
-            "caption": "Hình minh họa trang 61 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Tóc thưa lan tỏa mà không có các mảng rụng tóc điển hình (tr. 61)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           }
@@ -2336,12 +2236,8 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Chứng rụng tóc gây sẹo nguyên phát",
+        "title": "5 4 3 2 1 0 mm 5 4 3 2 1 0 mm",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
           {
             "type": "image",
             "file": "img_115.jpg",
@@ -2375,10 +2271,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 4.35 Phân tích viêm mô tế bào, giai đoạn viêm: da đầu đỏ, chấm đen, tóc mọc lại ngắn và tắc nghẽn nang lông.",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -2449,16 +2341,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a) (c)."
-          },
-          {
             "type": "image",
             "file": "img_120.jpg",
             "width": 908,
             "height": 667,
             "figureCode": "Hình tr.64",
-            "caption": "Hình minh họa trang 64 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 4.38 Rụng tóc giai đoạn tăng trưởng sau khi tiếp xúc với bức xạ trong quá trình thuyên tắc mạch máu: các chấm (tiếp theo) (tr. 64)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2516,7 +2404,7 @@ window.BOOK_CHAPTERS = [
             "width": 446,
             "height": 337,
             "figureCode": "Hình tr.67",
-            "caption": "Hình minh họa trang 67 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: 5 4 3 2 1 0 mm 5 4 3 2 1 0 mm (tr. 67)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2531,10 +2419,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(c)."
-          },
-          {
             "type": "image",
             "file": "img_123.jpg",
             "width": 446,
@@ -2543,10 +2427,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 5.1 (Tiếp theo) LPP: soi da cho thấy không có lỗ nang lông và cặn quanh nang lông (a, b). Trong giai đoạn bệnh hoạt động, các mảng bám dày và bao quanh hầu hết các ống ngà đang nhô ra (c).",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -2559,10 +2439,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_125.jpg",
             "width": 908,
@@ -2573,10 +2449,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_126.jpg",
             "width": 908,
@@ -2585,10 +2457,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 5.4 (a, b) LPP: bệnh hoạt động rất mạnh với các sợi tóc bị gãy, vảy quanh nang lông và ban đỏ rõ rệt.",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -2616,13 +2484,9 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 476,
             "figureCode": "Hình tr.70",
-            "caption": "Hình minh họa trang 70 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 5.6 LPP: chùm bốn sợi tóc được bao quanh bởi lớp màng bao quanh lông (tiếp theo) (tr. 70)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -2681,8 +2545,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_132.jpg",
             "width": 909,
             "height": 595,
-            "figureCode": "Hình tr.71",
-            "caption": "Hình minh họa trang 71 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 5.16",
+            "caption": "Hình 5.16 Tình trạng rụng tóc xơ hóa vùng trán trước (a) và sau khi điều trị bằng laser excimer (b). Lưu ý sự giảm bớt các mảng bám quanh nang tóc sau khi điều trị (b)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2711,8 +2575,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_135.jpg",
             "width": 908,
             "height": 477,
-            "figureCode": "Hình tr.72",
-            "caption": "Hình minh họa trang 72 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 5.16",
+            "caption": "Hình 5.16 Tình trạng rụng tóc xơ hóa vùng trán trước (a) và sau khi điều trị bằng laser excimer (b). Lưu ý sự giảm bớt các mảng bám quanh nang tóc sau khi điều trị (b)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2721,20 +2585,12 @@ window.BOOK_CHAPTERS = [
             "text": "(a) (b) Figure 5.14 (a, b) Frontal fibrosing alopecia: the peripilar casts are usually thin, but in some cases can be more prominent. (a)(b) Hình 5.15 Rụng tóc xơ hóa vùng trán: vùng bị rụng tóc có những mảng sẹo trắng không đều."
           },
           {
-            "type": "paragraph",
-            "text": "Hình 5.16 Tình trạng rụng tóc xơ hóa vùng trán trước (a) và sau khi điều trị bằng laser excimer (b). Lưu ý sự giảm bớt các mảng bám quanh nang tóc sau khi điều trị (b)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Hình 5.18 Rụng tóc xơ hóa vùng trán: các chấm đỏ nang tóc ở vùng trán."
-          },
-          {
             "type": "image",
             "file": "img_136.jpg",
             "width": 804,
             "height": 1200,
-            "figureCode": "Hình tr.73",
-            "caption": "Hình minh họa trang 73 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 5.18",
+            "caption": "Hình 5.18 Rụng tóc xơ hóa vùng trán: các chấm đỏ nang tóc ở vùng trán",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           }
@@ -2743,7 +2599,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s2",
         "code": "5.2",
-        "title": "Chứng rụng tóc gây sẹo nguyên phát (Phần 2)",
+        "title": "Lupus Ban Đỏ Dạng Đĩa",
         "blocks": [
           {
             "type": "subheading",
@@ -2817,13 +2673,9 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 948,
             "figureCode": "Hình tr.76",
-            "caption": "Hình minh họa trang 76 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 5.21 Mất sắc tố là đặc điểm điển hình ở bệnh nhân da màu (a). Soi da vùng tổn thương cho thấy mất lỗ chân lông (tiếp theo) (tr. 76)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -2831,7 +2683,7 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 501,
             "figureCode": "Hình tr.77",
-            "caption": "Hình minh họa trang 77 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 5.21 Mất sắc tố là đặc điểm điển hình ở bệnh nhân da màu (a). Soi da vùng tổn thương cho thấy mất lỗ chân lông (tiếp theo) (tr. 77)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2851,7 +2703,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 331,
             "figureCode": "Hình tr.78",
-            "caption": "Hình minh họa trang 78 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 5.25 Các chấm màu xanh xám theo kiểu lốm đốm (tiếp theo) (tr. 78)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2899,7 +2751,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 336,
             "figureCode": "Hình tr.79",
-            "caption": "Hình minh họa trang 79 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Lupus Ban Đỏ Dạng Đĩa (tr. 79)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2909,7 +2761,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 690,
             "figureCode": "Hình tr.79",
-            "caption": "Hình minh họa trang 79 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 5.26 (a, b) FD: soi da cho thấy các mụn mủ cũng như các lớp vảy màu vàng và xuất huyết (tiếp theo) (tr. 79)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -2939,7 +2791,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 336,
             "figureCode": "Hình tr.81",
-            "caption": "Hình minh họa trang 81 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 5.31 FD: Các vết bám trên tóc cũng có thể được phát hiện dọc theo chiều dài của sợi tóc (tiếp theo) (tr. 81)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3013,12 +2865,8 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Các rối loạn ở thân tóc",
+        "title": "RỤNG TÓC DO KÉO GIÃN Rụng tóc do kéo căng ở rìa tóc rất phổ biến ở",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
           {
             "type": "image",
             "file": "img_151.jpg",
@@ -3068,10 +2916,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_153.jpg",
             "width": 908,
@@ -3082,16 +2926,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_154.jpg",
             "width": 446,
             "height": 300,
             "figureCode": "Hình tr.84",
-            "caption": "Hình minh họa trang 84 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 5.35 Rụng tóc do kéo căng: mảng rụng tóc dạng đường thẳng do kiểu tóc (a). Soi da cho thấy sự mất các lỗ chân (tiếp theo) (tr. 84)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3106,16 +2946,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(c)."
-          },
-          {
             "type": "image",
             "file": "img_156.jpg",
             "width": 446,
             "height": 337,
             "figureCode": "Hình tr.85",
-            "caption": "Hình minh họa trang 85 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 5.36 (Tiếp theo) Rụng tóc do kéo căng: bệnh nhân vẫn đang để kiểu tóc kéo căng (a). Soi da cho thấy sự mất đi các (tiếp theo) (tr. 85)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3150,16 +2986,12 @@ window.BOOK_CHAPTERS = [
             "text": "Trong bệnh viêm da mụn mủ ăn mòn ở da đầu, chân tóc có thể nhìn thấy qua lớp da bị teo."
           },
           {
-            "type": "paragraph",
-            "text": "Hình 5.38 Soi da vùng rụng tóc do sẹo bỏng. Lưu ý sự vắng mặt hoàn toàn của các lỗ chân lông."
-          },
-          {
             "type": "image",
             "file": "img_158.jpg",
             "width": 445,
             "height": 328,
-            "figureCode": "Hình tr.86",
-            "caption": "Hình minh họa trang 86 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 5.38",
+            "caption": "Hình 5.38 Soi da vùng rụng tóc do sẹo bỏng. Lưu ý sự vắng mặt hoàn toàn của các lỗ chân lông",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3168,8 +3000,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_159.jpg",
             "width": 909,
             "height": 898,
-            "figureCode": "Hình tr.86",
-            "caption": "Hình minh họa trang 86 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 5.38",
+            "caption": "Hình 5.38 Soi da vùng rụng tóc do sẹo bỏng. Lưu ý sự vắng mặt hoàn toàn của các lỗ chân lông",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3178,8 +3010,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_160.jpg",
             "width": 908,
             "height": 652,
-            "figureCode": "Hình tr.87",
-            "caption": "Hình minh họa trang 87 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 5.38",
+            "caption": "Hình 5.38 Soi da vùng rụng tóc do sẹo bỏng. Lưu ý sự vắng mặt hoàn toàn của các lỗ chân lông",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           }
@@ -3195,7 +3027,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Bệnh lý về tóc ở trẻ em",
+        "title": "Pili Trianguli Và Canaliculi (Tóc Không Chải Được)",
         "blocks": [
           {
             "type": "paragraph",
@@ -3276,16 +3108,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(b)(c)."
-          },
-          {
             "type": "image",
             "file": "img_162.jpg",
             "width": 446,
             "height": 337,
             "figureCode": "Hình tr.90",
-            "caption": "Hình minh họa trang 90 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 6.1. Monilethrix. Hiện tượng tóc vón cục và gãy rụng ở các mức độ khác nhau so với phần tóc mọc ra từ da đầu (a) (tiếp theo) (tr. 90)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3310,10 +3138,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_165.jpg",
             "width": 908,
@@ -3324,10 +3148,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(c)."
-          },
-          {
             "type": "image",
             "file": "img_166.jpg",
             "width": 446,
@@ -3336,10 +3156,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 6.3 (Tiếp theo) Bệnh Monilethrix. Mức độ nghiêm trọng khác nhau, từ chỉ một vài sợi tóc bị ảnh hưởng (a), đến hầu hết các sợi tóc bị ảnh hưởng với tình trạng gãy rụng vừa phải (b), đến toàn bộ tóc trên da đầu bị ảnh hưởng và xuất hiện các mảnh nhỏ, gãy, d",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -3388,10 +3204,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 6.5 Pili torti: thân tóc bị dẹt và xoắn không đều.",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a) (b)."
           },
           {
             "type": "image",
@@ -3447,13 +3259,9 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 532,
             "figureCode": "Hình tr.93",
-            "caption": "Hình minh họa trang 93 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Pili Trianguli Và Canaliculi (Tóc Không Chải Được) (tr. 93)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(c)(d)."
           },
           {
             "type": "image",
@@ -3461,7 +3269,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 336,
             "figureCode": "Hình tr.93",
-            "caption": "Hình 6.8 Pili annulati: các dải trắng tương ứng với các khoang chứa không khí bên trong vỏ tóc (a, b). Không nên nhầm lẫn các dải trắng với tủy tóc (mũi tên), tủy tóc cũng có thể nhìn thấy dưới dạng các dải nhỏ không liên tục trong thân tóc (c). Trichorrhexis ",
+            "caption": "Hình 6.8 Pili annulati: các dải trắng tương ứng với các khoang chứa không khí bên trong vỏ tóc (a, b). Không nên nhầm lẫn các dải trắng với tủy tóc (mũi tên), tủy tóc cũng có thể nhìn thấy dưới dạng các dải nhỏ không liên tục trong thân tóc (c). Trichorrhexis",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3524,7 +3332,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s2",
         "code": "7.2",
-        "title": "Bệnh lý về tóc ở trẻ em (Phần 2)",
+        "title": "Rối loạn nang tóc mắc phải",
         "blocks": [
           {
             "type": "subheading",
@@ -3604,7 +3412,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 481,
             "figureCode": "Hình tr.95",
-            "caption": "Hình minh họa trang 95 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Rối loạn nang tóc mắc phải (tr. 95)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           }
@@ -3620,19 +3428,15 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Soi da đầu ở người da màu",
+        "title": "Rụng Tóc Do Chấn Thương",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Hình 7.2. Nốt ruồi tuyến bã ở trẻ sơ sinh. Soi da cho thấy các đốm vàng sáng không liên quan đến cấu trúc nang lông. (Ảnh do Tiến sĩ Iria Neri, Bologna, Ý cung cấp.)"
-          },
           {
             "type": "image",
             "file": "img_175.jpg",
             "width": 445,
             "height": 430,
-            "figureCode": "Hình tr.96",
-            "caption": "Hình minh họa trang 96 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 7.2",
+            "caption": "Hình 7.2. Nốt ruồi tuyến bã ở trẻ sơ sinh. Soi da cho thấy các đốm vàng sáng không liên quan đến cấu trúc nang lông. (Ảnh do Tiến sĩ Iria Neri, Bologna, Ý cung cấp.)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3641,8 +3445,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_176.jpg",
             "width": 908,
             "height": 669,
-            "figureCode": "Hình tr.96",
-            "caption": "Hình minh họa trang 96 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 7.2",
+            "caption": "Hình 7.2. Nốt ruồi tuyến bã ở trẻ sơ sinh. Soi da cho thấy các đốm vàng sáng không liên quan đến cấu trúc nang lông. (Ảnh do Tiến sĩ Iria Neri, Bologna, Ý cung cấp.)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3652,7 +3456,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 467,
             "figureCode": "Hình tr.97",
-            "caption": "Hình 7.4 Ung thư biểu mô tế bào đáy trên nốt ruồi tuyến bã. Soi da cho thấy các cấu trúc dạng thùy màu vàng và sự hiện diện của các ổ hình bầu dục màu xanh xám ở ngoại vi tổn thương, gợi ý chẩn đoán ung thư biểu mô tế bào đáy (a, b), điều này đã được xác nhận ",
+            "caption": "Hình 7.4 Ung thư biểu mô tế bào đáy trên nốt ruồi tuyến bã. Soi da cho thấy các cấu trúc dạng thùy màu vàng và sự hiện diện của các ổ hình bầu dục màu xanh xám ở ngoại vi tổn thương, gợi ý chẩn đoán ung thư biểu mô tế bào đáy (a, b), điều này đã được xác nhận",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3690,7 +3494,7 @@ window.BOOK_CHAPTERS = [
             "width": 900,
             "height": 395,
             "figureCode": "Hình tr.97",
-            "caption": "Hình minh họa trang 97 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Rụng Tóc Do Chấn Thương (tr. 97)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3700,7 +3504,7 @@ window.BOOK_CHAPTERS = [
             "width": 857,
             "height": 861,
             "figureCode": "Hình tr.98",
-            "caption": "Hình minh họa trang 98 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 7.4 Ung thư biểu mô tế bào đáy trên nốt ruồi tuyến bã. Soi da cho thấy các cấu trúc dạng thùy màu vàng và sự hiện (tiếp theo) (tr. 98)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3764,7 +3568,7 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 786,
             "figureCode": "Hình tr.100",
-            "caption": "Hình minh họa trang 100 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Rụng Tóc Do Chấn Thương (tr. 100)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3809,10 +3613,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a) (b)."
-          },
-          {
             "type": "image",
             "file": "img_184.jpg",
             "width": 909,
@@ -3850,7 +3650,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 591,
             "figureCode": "Hình tr.104",
-            "caption": "Hình minh họa trang 104 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 8.3 Rụng tóc do di truyền. Đường kính sợi tóc có sự biến đổi hơn 20% (a). Tóc mọc lại ngắn, mỏng ở vùng da đầu (tiếp theo) (tr. 104)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -3889,7 +3689,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s2",
         "code": "8.2",
-        "title": "Soi da đầu ở người da màu (Phần 2)",
+        "title": "Rụng Tóc Do Tóc Bị Gãy Rụng",
         "blocks": [
           {
             "type": "subheading",
@@ -3993,7 +3793,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 712,
             "figureCode": "Hình tr.108",
-            "caption": "Hình minh họa trang 108 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Rụng Tóc Do Tóc Bị Gãy Rụng (tr. 108)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -4073,7 +3873,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Sự phong hóa của tóc",
+        "title": "Rụng Tóc Xơ Hóa Vùng Trán",
         "blocks": [
           {
             "type": "paragraph",
@@ -4188,10 +3988,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a) (b)."
-          },
-          {
             "type": "image",
             "file": "img_201.jpg",
             "width": 909,
@@ -4260,10 +4056,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_205.jpg",
             "width": 908,
@@ -4305,7 +4097,7 @@ window.BOOK_CHAPTERS = [
             "width": 446,
             "height": 593,
             "figureCode": "Hình tr.115",
-            "caption": "Hình minh họa trang 115 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Rụng Tóc Xơ Hóa Vùng Trán (tr. 115)",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -4318,10 +4110,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 8.24 (Tiếp theo) Bệnh nhân này bị rụng tóc vùng đỉnh đầu nhiều năm (a) và gần đây xuất hiện các mảng rụng tóc ở vùng da đầu đỉnh đầu và vùng chẩm (b). Soi da vùng đỉnh đầu cho thấy các chấm trắng li ti không đều, các mảng trắng không đều và các sợi tóc cu",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -4343,7 +4131,7 @@ window.BOOK_CHAPTERS = [
             "width": 447,
             "height": 593,
             "figureCode": "Hình tr.116",
-            "caption": "Hình minh họa trang 116 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Rụng Tóc Xơ Hóa Vùng Trán (tr. 116)",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -4369,7 +4157,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Bệnh hệ thống biểu hiện ở tóc",
+        "title": "9 Tóc phong hóa Antonella Tosti Môi trường gây ra những tổn thương",
         "blocks": [
           {
             "type": "paragraph",
@@ -4428,14 +4216,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_214.jpg",
             "width": 445,
             "height": 335,
-            "figureCode": "Hình tr.118",
-            "caption": "Hình minh họa trang 118 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 9.8",
+            "caption": "Hình 9.8 (a, b) Bệnh chẻ ngọn tóc: sự phân tách dọc theo chiều dài của thân tóc. Lưu ý hình dạng giống như cọ vẽ của đầu sợi tóc",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -4468,10 +4252,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_218.jpg",
             "width": 908,
@@ -4486,14 +4266,6 @@ window.BOOK_CHAPTERS = [
             "text": "TRICHOPTILOSIS (HÌNH 9.8 VÀ 9.9) Bệnh rụng tóc từng mảng (trichoptilosis) thường ảnh hưởng đến phần ngọn của những sợi tóc dài, bị chẻ dọc thành hai hoặc nhiều nhánh. Phần thân tóc bị chẻ đôi thường không được bao phủ bởi lớp biểu bì. Rụng tóc từng mảng ở trung tâm rất hiếm gặp và hầu như chỉ thấy ở tóc của người châu Phi. (a)(b) Bệnh rụng tóc từng mảng thường đi kèm với các dấu hiệu tổn thương tóc khác, đặc biệt là bệnh rụng tóc từng mảng dạng nốt sần và bệnh rụng tóc từng mảng dạng nang."
           },
           {
-            "type": "paragraph",
-            "text": "Hình 9.8 (a, b) Bệnh chẻ ngọn tóc: sự phân tách dọc theo chiều dài của thân tóc. Lưu ý hình dạng giống như cọ vẽ của đầu sợi tóc."
-          },
-          {
-            "type": "paragraph",
-            "text": "Hình 9.9 Bệnh chẻ ngọn trung tâm ở tóc người châu Phi. Phần trung tâm của thân tóc có một vết nứt nhưng không lan đến ngọn tóc."
-          },
-          {
             "type": "image",
             "file": "img_219.jpg",
             "width": 908,
@@ -4504,16 +4276,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_220.jpg",
             "width": 908,
             "height": 333,
-            "figureCode": "Hình tr.120",
-            "caption": "Hình minh họa trang 120 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 9.9",
+            "caption": "Hình 9.9 Bệnh chẻ ngọn trung tâm ở tóc người châu Phi. Phần trung tâm của thân tóc có một vết nứt nhưng không lan đến ngọn tóc",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -4535,13 +4303,9 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 291,
             "figureCode": "Hình tr.120",
-            "caption": "Hình minh họa trang 120 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: 9 Tóc phong hóa Antonella Tosti Môi trường gây ra những tổn thương (tr. 120)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(b)."
           },
           {
             "type": "image",
@@ -4559,7 +4323,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 591,
             "figureCode": "Hình tr.120",
-            "caption": "Hình minh họa trang 120 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 9.12 Bệnh trichorrhexis nodosa nặng (a) ở bệnh nhân bị rối tóc cấp tính, không thể hồi phục (b) (tiếp theo) (tr. 120)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -4587,7 +4351,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 686,
             "figureCode": "Hình tr.121",
-            "caption": "Hình minh họa trang 121 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 9.13. Nhiều rễ telogen hiện rõ tại vị trí gắn kết của phần mở rộng (tiếp theo) (tr. 121)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -4606,10 +4370,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_227.jpg",
             "width": 908,
@@ -4618,10 +4378,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 9.16. Hiện tượng nhiễm sắc tố do thuốc nhuộm tóc xuất hiện trên bề mặt da đầu và bên trong các lỗ chân lông (a). Sự thâm nhập của thuốc nhuộm tóc vào nang tóc rất rõ ràng ở độ phóng đại cao (b).",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a) (b)."
           },
           {
             "type": "image",
@@ -4645,7 +4401,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "Các bệnh viêm da đầu",
+        "title": "10 Bệnh hệ thống Antonella Tosti LUPUS BAN ĐỎ TOÀN THÂN Rụng tóc là",
         "blocks": [
           {
             "type": "paragraph",
@@ -4657,7 +4413,7 @@ window.BOOK_CHAPTERS = [
             "width": 446,
             "height": 356,
             "figureCode": "Hình tr.125",
-            "caption": "Hình minh họa trang 125 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: 10 Bệnh hệ thống Antonella Tosti LUPUS BAN ĐỎ TOÀN THÂN Rụng tóc là (tr. 125)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -4670,10 +4426,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 10.1 Bệnh lupus ban đỏ hệ thống gây rụng tóc từng mảng không để lại sẹo (a). Soi da cho thấy các chấm đỏ và chấm vàng (b).",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -4711,13 +4463,9 @@ window.BOOK_CHAPTERS = [
             "width": 910,
             "height": 1173,
             "figureCode": "Hình tr.126",
-            "caption": "Hình minh họa trang 126 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: 10 Bệnh hệ thống Antonella Tosti LUPUS BAN ĐỎ TOÀN THÂN Rụng tóc là (tr. 126)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -4755,7 +4503,7 @@ window.BOOK_CHAPTERS = [
             "width": 886,
             "height": 595,
             "figureCode": "Hình tr.127",
-            "caption": "Hình minh họa trang 127 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: 10 Bệnh hệ thống Antonella Tosti LUPUS BAN ĐỎ TOÀN THÂN Rụng tóc là (tr. 127)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -4769,7 +4517,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 534,
             "figureCode": "Hình tr.128",
-            "caption": "Hình minh họa trang 128 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: 10 Bệnh hệ thống Antonella Tosti LUPUS BAN ĐỎ TOÀN THÂN Rụng tóc là (tr. 128)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -4815,7 +4563,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s1",
         "code": "12.1",
-        "title": "Bệnh nhiễm trùng da đầu & tóc",
+        "title": "Bệnh Vẩy Nến Da Đầu",
         "blocks": [
           {
             "type": "paragraph",
@@ -4827,7 +4575,7 @@ window.BOOK_CHAPTERS = [
             "width": 446,
             "height": 268,
             "figureCode": "Hình tr.129",
-            "caption": "Hình minh họa trang 129 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Bệnh Vẩy Nến Da Đầu (tr. 129)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -4963,12 +4711,8 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s1",
         "code": "13.1",
-        "title": "Bệnh ký sinh trùng ở da đầu",
+        "title": "Viêm Da Bã Nhờn",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
           {
             "type": "image",
             "file": "img_242.jpg",
@@ -4985,7 +4729,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 689,
             "figureCode": "Hình tr.134",
-            "caption": "Hình minh họa trang 134 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 11.2 (a, b) Bệnh vảy nến da đầu: các vòng mao mạch bị xoắn (tiếp theo) (tr. 134)",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -5008,10 +4752,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 11.5 Bệnh vảy nến tiết bã: vảy vàng nhờn và các chấm đỏ.",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -5131,7 +4871,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s1",
         "code": "14.1",
-        "title": "Rối loạn lông trên cơ thể",
+        "title": "12 Nhiễm trùng Antonella Tosti",
         "blocks": [
           {
             "type": "paragraph",
@@ -5179,13 +4919,9 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 689,
             "figureCode": "Hình tr.139",
-            "caption": "Hình minh họa trang 139 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: 12 Nhiễm trùng Antonella Tosti (tr. 139)",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -5242,10 +4978,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_255.jpg",
             "width": 909,
@@ -5261,7 +4993,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 562,
             "figureCode": "Hình tr.142",
-            "caption": "Hình minh họa trang 142 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 12.5 (a, b) Bệnh nấm tóc trắng: các nốt sần hình thoi màu trắng, phân bố không đều bao quanh thân tóc. (Ảnh do (tiếp theo) (tr. 142)",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -5281,7 +5013,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s1",
         "code": "15.1",
-        "title": "Đánh giá chân tóc & Trichogram",
+        "title": "Bệnh Ghẻ",
         "blocks": [
           {
             "type": "paragraph",
@@ -5307,7 +5039,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Soi da bằng video có thể được sử dụng như một công cụ chẩn đoán trong trường hợp nhiễm chấy trên đầu, nhanh chóng xác nhận chẩn đoán trong một số trường hợp khó xác định, trong đó ký sinh trùng và trứng chấy có thể không dễ dàng được nhận dạng. Nó cho thấy rõ ràng sự hiện diện của chấy (Hình 13.1) và trứng chấy đầy đủ, còn sống (Hình 13.2), cho phép phân biệt nhanh chóng với trứng chấy rỗng (Hình 13.3) và trứng chấy giả (Hình 13.4), do đó cung cấp thông tin hữu ích liên quan đến phản ứng điều trị [1,2]. Hơn nữa, soi da bằng video không yêu cầu nhổ tóc, vì vậy có thể kiểm tra một vùng da đầu rộng mà không gây khó chịu cho bệnh nhân. Ngoài ra, soi da bằng video cho phép đánh giá trực tiếp các chuyển động và sinh lý của chấy, và có thể hữu ích để đánh giá hoạt động diệt chấy của các sản phẩm bôi ngoài da khác nhau [3]. Kỹ thuật tương tự có thể được mở rộng cho bệnh rận mu (rận cua), do Phthirus pubis gây ra (Hình 13.5) và đôi khi có thể ảnh hưởng đến rìa da đầu, đặc biệt là ở trẻ em, do chúng thiếu lông cứng ở các vùng cơ thể khác. Hơn nữa, soi da bằng video có thể hữu ích trong chẩn đoán bệnh rận mi mắt [4], trong đó rận cua thường khó xác định do tính bán trong suốt và khả năng đào sâu vào rìa mí mắt. Trong những trường hợp này, soi da bằng video có thể nhanh chóng phát hiện sự hiện diện của rận và/hoặc trứng rận (Hình 13.6a) và cho phép phân biệt rõ ràng với trứng rận giả (ví dụ như vảy da của bệnh viêm da cơ địa) (Hình 13.6b)."
+            "text": "Soi da bằng video có thể được sử dụng như một công cụ chẩn đoán trong trường hợp nhiễm chấy trên đầu, nhanh chóng xác nhận chẩn đoán trong một số trường hợp khó xác định, trong đó ký sinh trùng và trứng chấy có thể không dễ dàng được nhận dạng. Nó cho thấy rõ ràng sự hiện diện của chấy (Hình 13.1) và trứng chấy đầy đủ, còn sống (Hình 13.2), cho phép phân biệt nhanh chóng với trứng chấy rỗng (Hình 13.3) và trứng chấy giả (Hình 13.4), do đó cung cấp thông tin hữu ích liên quan đến phản ứng điều trị. Hơn nữa, soi da bằng video không yêu cầu nhổ tóc, vì vậy có thể kiểm tra một vùng da đầu rộng mà không gây khó chịu cho bệnh nhân. Ngoài ra, soi da bằng video cho phép đánh giá trực tiếp các chuyển động và sinh lý của chấy, và có thể hữu ích để đánh giá hoạt động diệt chấy của các sản phẩm bôi ngoài da khác nhau. Kỹ thuật tương tự có thể được mở rộng cho bệnh rận mu (rận cua), do Phthirus pubis gây ra (Hình 13.5) và đôi khi có thể ảnh hưởng đến rìa da đầu, đặc biệt là ở trẻ em, do chúng thiếu lông cứng ở các vùng cơ thể khác. Hơn nữa, soi da bằng video có thể hữu ích trong chẩn đoán bệnh rận mi mắt, trong đó rận cua thường khó xác định do tính bán trong suốt và khả năng đào sâu vào rìa mí mắt. Trong những trường hợp này, soi da bằng video có thể nhanh chóng phát hiện sự hiện diện của rận và/hoặc trứng rận (Hình 13.6a) và cho phép phân biệt rõ ràng với trứng rận giả (ví dụ như vảy da của bệnh viêm da cơ địa) (Hình 13.6b)."
           },
           {
             "type": "image",
@@ -5335,13 +5067,9 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 336,
             "figureCode": "Hình tr.146",
-            "caption": "Hình minh họa trang 146 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 13.3 Quan sát bằng kính hiển vi soi da (100×) của một trứng chấy rỗng (tiếp theo) (tr. 146)",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -5373,19 +5101,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh ghẻ là một bệnh nhiễm ký sinh trùng do Sarcoptes scabiei var. hominis gây ra. Tình trạng da đầu thường chỉ giới hạn ở trẻ sơ sinh và bệnh nhân suy giảm miễn dịch biểu hiện dạng “Na Uy” hoặc dạng đóng vảy của bệnh [5]. Vị trí khu trú ở da đầu hiếm gặp ở bệnh nhân trưởng thành có hệ miễn dịch bình thường (Hình 13.7a–c), nhưng có thể là nguyên nhân gây ra một số trường hợp nhiễm trùng dai dẳng do ổ chứa mầm bệnh. (a)(b) (c) của ve, vì vị trí này thường không bị ảnh hưởng bởi các liệu pháp tiêu chuẩn [6,7]. Soi da bằng video cho phép kiểm tra chi tiết da, phát hiện nhanh chóng và rõ ràng các đặc điểm chẩn đoán của bệnh ghẻ, chẳng hạn như đường hầm, ở độ phóng đại từ 40× đến 200× (Hình 13.8 và 13.9), và ve (Hình 13.10), trứng hoặc phân ở độ phóng đại cao hơn (lên đến 600×). Trong hầu hết các trường hợp, người quan sát có kinh nghiệm có thể phát hiện ve di chuyển bên trong đường hầm. Kết quả âm tính giả rất hiếm và không có khả năng kết quả dương tính giả, vì hình ảnh thu được là rõ ràng. Soi da bằng video dễ thực hiện, nhanh chóng và được bệnh nhân chấp nhận tốt, vì nó không gây khó chịu về thể chất hoặc tâm lý. Hơn nữa, nó có thể hữu ích cho việc sàng lọc không xâm lấn các thành viên trong gia đình và theo dõi sau điều trị [8–11]. Tóm lại, soi da bằng video là một kỹ thuật không xâm lấn hữu ích để chẩn đoán ghẻ. Nó có thể dễ dàng được sử dụng để quan sát da đầu thường quy, đặc biệt là trong những trường hợp dai dẳng hoặc kháng điều trị."
-          },
-          {
-            "type": "paragraph",
-            "text": "Figure 13.7 ​(a–c) Clinical images of a case of scabies of the scalp."
+            "text": "Bệnh ghẻ là một bệnh nhiễm ký sinh trùng do Sarcoptes scabiei var. hominis gây ra. Tình trạng da đầu thường chỉ giới hạn ở trẻ sơ sinh và bệnh nhân suy giảm miễn dịch biểu hiện dạng “Na Uy” hoặc dạng đóng vảy của bệnh. Vị trí khu trú ở da đầu hiếm gặp ở bệnh nhân trưởng thành có hệ miễn dịch bình thường (Hình 13.7a–c), nhưng có thể là nguyên nhân gây ra một số trường hợp nhiễm trùng dai dẳng do ổ chứa mầm bệnh. (a)(b) (c) của ve, vì vị trí này thường không bị ảnh hưởng bởi các liệu pháp tiêu chuẩn. Soi da bằng video cho phép kiểm tra chi tiết da, phát hiện nhanh chóng và rõ ràng các đặc điểm chẩn đoán của bệnh ghẻ, chẳng hạn như đường hầm, ở độ phóng đại từ 40× đến 200× (Hình 13.8 và 13.9), và ve (Hình 13.10), trứng hoặc phân ở độ phóng đại cao hơn (lên đến 600×). Trong hầu hết các trường hợp, người quan sát có kinh nghiệm có thể phát hiện ve di chuyển bên trong đường hầm. Kết quả âm tính giả rất hiếm và không có khả năng kết quả dương tính giả, vì hình ảnh thu được là rõ ràng. Soi da bằng video dễ thực hiện, nhanh chóng và được bệnh nhân chấp nhận tốt, vì nó không gây khó chịu về thể chất hoặc tâm lý. Hơn nữa, nó có thể hữu ích cho việc sàng lọc không xâm lấn các thành viên trong gia đình và theo dõi sau điều trị. Tóm lại, soi da bằng video là một kỹ thuật không xâm lấn hữu ích để chẩn đoán ghẻ. Nó có thể dễ dàng được sử dụng để quan sát da đầu thường quy, đặc biệt là trong những trường hợp dai dẳng hoặc kháng điều trị."
           },
           {
             "type": "image",
             "file": "img_263.jpg",
             "width": 908,
             "height": 667,
-            "figureCode": "Hình tr.147",
-            "caption": "Hình minh họa trang 147 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 13.7",
+            "caption": "Figure 13.7 ​(a–c) Clinical images of a case of scabies of the scalp",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           }
@@ -5401,7 +5125,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s1",
         "code": "16.1",
-        "title": "Sinh thiết có hướng dẫn bằng soi da",
+        "title": "Viêm Nang Giả",
         "blocks": [
           {
             "type": "image",
@@ -5419,7 +5143,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 337,
             "figureCode": "Hình tr.148",
-            "caption": "Hình minh họa trang 148 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 13.8 Quan sát bằng kính hiển vi soi da (100×) một đường hầm nằm trên da đầu (tiếp theo) (tr. 148)",
             "chapter": "16",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -5505,7 +5229,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 897,
             "figureCode": "Hình tr.150",
-            "caption": "Hình minh họa trang 150 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Viêm Nang Giả (tr. 150)",
             "chapter": "16",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -5519,7 +5243,7 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 1200,
             "figureCode": "Hình tr.151",
-            "caption": "Hình minh họa trang 151 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Viêm Nang Giả (tr. 151)",
             "chapter": "16",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -5533,13 +5257,9 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 520,
             "figureCode": "Hình tr.152",
-            "caption": "Hình minh họa trang 152 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Viêm Nang Giả (tr. 152)",
             "chapter": "16",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -5663,29 +5383,21 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u17_s1",
         "code": "17.1",
-        "title": "Soi da ngoài cơ thể (Ex vivo dermoscopy)",
+        "title": "(a)(b) Hình 14",
         "blocks": [
           {
             "type": "paragraph",
             "text": "(a)(b) Hình 14.8 Viêm nang lông giả ở gáy (a). Soi da cho thấy sự xâm nhập ngoài nang lông. Lông tái xâm nhập vào biểu bì cách vị trí mọc ra 1–2 mm (b)."
           },
           {
-            "type": "paragraph",
-            "text": "Hình 14.9 Viêm nang lông giả ở râu: soi da cho thấy sự xâm nhập ngoài nang lông với các mụn mủ."
-          },
-          {
             "type": "image",
             "file": "img_274.jpg",
             "width": 908,
             "height": 942,
-            "figureCode": "Hình tr.154",
-            "caption": "Hình minh họa trang 154 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 14.9",
+            "caption": "Hình 14.9 Viêm nang lông giả ở râu: soi da cho thấy sự xâm nhập ngoài nang lông với các mụn mủ",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a) (b)."
           },
           {
             "type": "image",
@@ -5709,7 +5421,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u18_s1",
         "code": "18.1",
-        "title": "Soi da trong bệnh rụng lông ở thú y",
+        "title": "Kiểm Tra Kéo",
         "blocks": [
           {
             "type": "paragraph",
@@ -5753,7 +5465,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 667,
             "figureCode": "Hình tr.157",
-            "caption": "Hình minh họa trang 157 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Kiểm Tra Kéo (tr. 157)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -5763,7 +5475,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 884,
             "figureCode": "Hình tr.158",
-            "caption": "Hình minh họa trang 158 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Kiểm Tra Kéo (tr. 158)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -5853,7 +5565,7 @@ window.BOOK_CHAPTERS = [
             "width": 907,
             "height": 592,
             "figureCode": "Hình tr.161",
-            "caption": "Hình minh họa trang 161 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Kiểm Tra Kéo (tr. 161)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -5863,7 +5575,7 @@ window.BOOK_CHAPTERS = [
             "width": 906,
             "height": 528,
             "figureCode": "Hình tr.162",
-            "caption": "Hình minh họa trang 162 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Figure 15.5 (a, b) Envelope trichogram (tiếp theo) (tr. 162)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -5894,10 +5606,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 16.3 Lupus ban đỏ dạng đĩa: vị trí sinh thiết được chọn ở vùng có các nút sừng rõ rệt (a–c) hoặc các chấm đỏ (d).",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "0 1 2 3 4 5 mm."
           },
           {
             "type": "image",
@@ -6042,16 +5750,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a) (b) (c)."
-          },
-          {
             "type": "image",
             "file": "img_293.jpg",
             "width": 446,
             "height": 332,
             "figureCode": "Hình tr.168",
-            "caption": "Hình minh họa trang 168 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 17.2 Soi da ngoại bào của mẫu sinh thiết bấm lỗ của bệnh lichen planopilaris (a), lupus ban đỏ dạng đĩa (b) và (tiếp theo) (tr. 168)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6094,10 +5798,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(c)."
-          },
-          {
             "type": "image",
             "file": "img_295.jpg",
             "width": 422,
@@ -6119,7 +5819,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u19_s1",
         "code": "19.1",
-        "title": "Soi da bản móng tay",
+        "title": "Đặc Điểm Sửa Da Ở Chó Bình Thường Và Mèo",
         "blocks": [
           {
             "type": "paragraph",
@@ -6182,10 +5882,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b) (c)(d)."
-          },
-          {
             "type": "image",
             "file": "img_298.jpg",
             "width": 908,
@@ -6205,7 +5901,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 655,
             "figureCode": "Hình tr.173",
-            "caption": "Hình minh họa trang 173 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Đặc Điểm Sửa Da Ở Chó Bình Thường Và Mèo (tr. 173)",
             "chapter": "19",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6277,7 +5973,7 @@ window.BOOK_CHAPTERS = [
             "width": 447,
             "height": 326,
             "figureCode": "Hình tr.174",
-            "caption": "Hình minh họa trang 174 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Đặc Điểm Sửa Da Ở Chó Bình Thường Và Mèo (tr. 174)",
             "chapter": "19",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6303,19 +5999,15 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u20_s1",
         "code": "20.1",
-        "title": "Soi da vùng nếp gấp móng gần",
+        "title": "(a)(b) (c)(d)",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "(c)(d)."
-          },
           {
             "type": "image",
             "file": "img_303.jpg",
             "width": 446,
             "height": 324,
             "figureCode": "Hình tr.175",
-            "caption": "Hình minh họa trang 175 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: (a)(b) (c)(d) (tr. 175)",
             "chapter": "20",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6330,22 +6022,14 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b) (c)(d)."
-          },
-          {
             "type": "image",
             "file": "img_305.jpg",
             "width": 908,
             "height": 688,
             "figureCode": "Hình tr.175",
-            "caption": "Hình 18.7 Bệnh ghẻ Demodex khởi phát ở chó con: các đặc điểm soi da khác nhau ở các giống chó khác nhau. Các chấm nâu và vảy quanh nang lông ở chó Pitbull (a); vảy quanh nang lông, mảng bám quanh lông và mụn mủ nhỏ quanh nang lông (mũi tên) ở chó Bulldog Pháp ",
+            "caption": "Hình 18.7 Bệnh ghẻ Demodex khởi phát ở chó con: các đặc điểm soi da khác nhau ở các giống chó khác nhau. Các chấm nâu và vảy quanh nang lông ở chó Pitbull (a); vảy quanh nang lông, mảng bám quanh lông và mụn mủ nhỏ quanh nang lông (mũi tên) ở chó Bulldog Pháp",
             "chapter": "20",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a) (c)(d) (b)."
           },
           {
             "type": "image",
@@ -6358,16 +6042,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_307.jpg",
             "width": 908,
             "height": 337,
             "figureCode": "Hình tr.176",
-            "caption": "Hình 18.9 (a, b) Bệnh ghẻ Demodex khởi phát ở chó con: tương quan giữa soi da và bệnh lý. Các chấm nâu vàng tương ứng với các nang lông không có lông và bị tắc nghẽn bởi chất sừng màu nâu/vàng nhạt. Bệnh lý da liễu cho thấy các chấm nâu vàng tương ứng với các ",
+            "caption": "Hình 18.9 (a, b) Bệnh ghẻ Demodex khởi phát ở chó con: tương quan giữa soi da và bệnh lý. Các chấm nâu vàng tương ứng với các nang lông không có lông và bị tắc nghẽn bởi chất sừng màu nâu/vàng nhạt. Bệnh lý da liễu cho thấy các chấm nâu vàng tương ứng với các",
             "chapter": "20",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           }
@@ -6383,7 +6063,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s1",
         "code": "21.1",
-        "title": "Soi da vùng dưới móng",
+        "title": "Bệnh Nấm Da Ở Chó Và Mèo",
         "blocks": [
           {
             "type": "subheading",
@@ -6415,7 +6095,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 337,
             "figureCode": "Hình tr.177",
-            "caption": "Hình minh họa trang 177 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Bệnh Nấm Da Ở Chó Và Mèo (tr. 177)",
             "chapter": "21",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6425,13 +6105,9 @@ window.BOOK_CHAPTERS = [
             "width": 447,
             "height": 337,
             "figureCode": "Hình tr.177",
-            "caption": "Hình 18.10 Bệnh nấm da ở chó: biểu hiện lâm sàng của bệnh nấm da ở chó Jack Russell terrier bị nhiễm nấm Microsporum canis (a). Soi da cho thấy nhiều sợi lông bị gãy, dày lên, đặc trưng bởi đầu lông nhọn (cấu trúc hình dấu phẩy) (mũi tên) và các vảy lớn, khô, ",
+            "caption": "Hình 18.10 Bệnh nấm da ở chó: biểu hiện lâm sàng của bệnh nấm da ở chó Jack Russell terrier bị nhiễm nấm Microsporum canis (a). Soi da cho thấy nhiều sợi lông bị gãy, dày lên, đặc trưng bởi đầu lông nhọn (cấu trúc hình dấu phẩy) (mũi tên) và các vảy lớn, khô,",
             "chapter": "21",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(c)(d)."
           },
           {
             "type": "image",
@@ -6439,7 +6115,7 @@ window.BOOK_CHAPTERS = [
             "width": 445,
             "height": 335,
             "figureCode": "Hình tr.178",
-            "caption": "Hình minh họa trang 178 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 18.10 Bệnh nấm da ở chó: biểu hiện lâm sàng của bệnh nấm da ở chó Jack Russell terrier bị nhiễm nấm Microsporum (tiếp theo) (tr. 178)",
             "chapter": "21",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6449,13 +6125,9 @@ window.BOOK_CHAPTERS = [
             "width": 447,
             "height": 335,
             "figureCode": "Hình tr.178",
-            "caption": "Hình 18.10 (Tiếp theo) Bệnh nấm da ở chó: biểu hiện lâm sàng của bệnh nấm da ở một con chó Jack Russell terrier bị nhiễm nấm Microsporum canis (a). Soi da cho thấy nhiều sợi lông bị gãy, dày lên, đặc trưng bởi đầu lông nhọn (cấu trúc giống dấu phẩy) (mũi tên) ",
+            "caption": "Hình 18.10 (Tiếp theo) Bệnh nấm da ở chó: biểu hiện lâm sàng của bệnh nấm da ở một con chó Jack Russell terrier bị nhiễm nấm Microsporum canis (a). Soi da cho thấy nhiều sợi lông bị gãy, dày lên, đặc trưng bởi đầu lông nhọn (cấu trúc giống dấu phẩy) (mũi tên)",
             "chapter": "21",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -6495,7 +6167,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u22_s1",
         "code": "22.1",
-        "title": "Soi da vùng rìa xa của móng tay",
+        "title": "Viêm nang lông do vi khuẩn bề mặt ở chó là nguyên nhân phổ biến",
         "blocks": [
           {
             "type": "paragraph",
@@ -6507,7 +6179,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 652,
             "figureCode": "Hình tr.179",
-            "caption": "Hình 18.12 Viêm nang lông do vi khuẩn bề mặt ở chó lông ngắn. Biểu hiện lâm sàng ban đầu: các mảng rụng lông đa ổ trên thân của một con chó pitbull (a). Soi da cho thấy ban đỏ, vảy và số lượng lông trên mỗi đơn vị nang lông giảm (b). Bệnh đang hoạt động ở một ",
+            "caption": "Hình 18.12 Viêm nang lông do vi khuẩn bề mặt ở chó lông ngắn. Biểu hiện lâm sàng ban đầu: các mảng rụng lông đa ổ trên thân của một con chó pitbull (a). Soi da cho thấy ban đỏ, vảy và số lượng lông trên mỗi đơn vị nang lông giảm (b). Bệnh đang hoạt động ở một",
             "chapter": "22",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6526,16 +6198,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_315.jpg",
             "width": 444,
             "height": 325,
             "figureCode": "Hình tr.180",
-            "caption": "Hình minh họa trang 180 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 18.13 Viêm nang lông do vi khuẩn bề mặt ở chó lông ngắn: nhiều mảng rụng lông, tăng sắc tố và vòng cổ ở chó Pug (tiếp theo) (tr. 180)",
             "chapter": "22",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6545,7 +6213,7 @@ window.BOOK_CHAPTERS = [
             "width": 448,
             "height": 325,
             "figureCode": "Hình tr.180",
-            "caption": "Hình 18.14 Viêm nang lông do vi khuẩn bề mặt ở chó lông dài: vảy nhỏ ở chó Maltese (a); vảy quanh nang lông và búi lông được bao quanh bởi lớp cặn màu vàng quanh nang lông có thể nhìn thấy ở độ phóng đại 10× trong trường hợp này (b). Rụng lông một phần và vảy ",
+            "caption": "Hình 18.14 Viêm nang lông do vi khuẩn bề mặt ở chó lông dài: vảy nhỏ ở chó Maltese (a); vảy quanh nang lông và búi lông được bao quanh bởi lớp cặn màu vàng quanh nang lông có thể nhìn thấy ở độ phóng đại 10× trong trường hợp này (b). Rụng lông một phần và vảy",
             "chapter": "22",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           }
@@ -6561,19 +6229,15 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u23_s1",
         "code": "23.1",
-        "title": "Các bệnh viêm móng",
+        "title": "Rụng Lông Theo Kiểu Chó",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "(c)(d)."
-          },
           {
             "type": "image",
             "file": "img_317.jpg",
             "width": 445,
             "height": 320,
             "figureCode": "Hình tr.181",
-            "caption": "Hình minh họa trang 181 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: Rụng Lông Theo Kiểu Chó (tr. 181)",
             "chapter": "23",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6675,13 +6339,9 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 689,
             "figureCode": "Hình tr.183",
-            "caption": "Hình 18.16 Rụng lông tự gây ra ở mèo: rụng lông lan tỏa ở sườn phải của một con mèo nhà lông ngắn (a); soi da cho thấy các sợi lông bình thường bị gãy đột ngột và gọn gàng ở các độ dài khác nhau (mũi tên), (b). Rụng lông tự gây ra ở một con mèo Ba Tư (c); cho ",
+            "caption": "Hình 18.16 Rụng lông tự gây ra ở mèo: rụng lông lan tỏa ở sườn phải của một con mèo nhà lông ngắn (a); soi da cho thấy các sợi lông bình thường bị gãy đột ngột và gọn gàng ở các độ dài khác nhau (mũi tên), (b). Rụng lông tự gây ra ở một con mèo Ba Tư (c); cho",
             "chapter": "23",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -6708,16 +6368,12 @@ window.BOOK_CHAPTERS = [
         "title": "Bệnh lý về móng do chấn thương",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "(c)(d)."
-          },
-          {
             "type": "image",
             "file": "img_322.jpg",
             "width": 447,
             "height": 335,
             "figureCode": "Hình tr.184",
-            "caption": "Hình minh họa trang 184 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: TÀI LIỆU THAM KHẢO ĐỀ XUẤT Mecklenburg L, Linek M, Tobin DJ, biên (tr. 184)",
             "chapter": "24",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6785,7 +6441,7 @@ window.BOOK_CHAPTERS = [
             "width": 908,
             "height": 594,
             "figureCode": "Hình tr.185",
-            "caption": "Hình minh họa trang 185 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: TÀI LIỆU THAM KHẢO ĐỀ XUẤT Mecklenburg L, Linek M, Tobin DJ, biên (tr. 185)",
             "chapter": "24",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6795,7 +6451,7 @@ window.BOOK_CHAPTERS = [
             "width": 910,
             "height": 1200,
             "figureCode": "Hình tr.186",
-            "caption": "Hình minh họa trang 186 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 18.17 (Tiếp theo) Rụng lông tự gây ra ở mèo: rụng lông khu trú trên cẳng tay của một con mèo bị dị ứng (a); ở độ (tiếp theo) (tr. 186)",
             "chapter": "24",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -6819,13 +6475,9 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 540,
             "figureCode": "Hình tr.188",
-            "caption": "Hình minh họa trang 188 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình minh họa: TÀI LIỆU THAM KHẢO ĐỀ XUẤT Mecklenburg L, Linek M, Tobin DJ, biên (tr. 188)",
             "chapter": "24",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(b) (a)."
           },
           {
             "type": "image",
@@ -6853,7 +6505,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u25_s1",
         "code": "25.1",
-        "title": "Hội chứng móng dễ gãy",
+        "title": "20 Soi da vùng nếp gấp móng gần Antonella Tosti Việc kiểm tra nếp",
         "blocks": [
           {
             "type": "paragraph",
@@ -6907,7 +6559,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u26_s1",
         "code": "26.1",
-        "title": "Bệnh nấm móng",
+        "title": "21 Soi da vùng dưới móng Antonella Tosti Việc kiểm tra vùng dưới",
         "blocks": [
           {
             "type": "paragraph",
@@ -6938,10 +6590,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 21.1 Dấu hiệu Hutchinson lành tính với sắc tố dạng đường kẻ (a) so với dấu hiệu Hutchinson ác tính (b) với dạng đường vân song song. (Ảnh do Elaine Siegfried, Đại học Saint Louis, Hoa Kỳ cung cấp.)",
             "chapter": "26",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -6999,7 +6647,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u27_s1",
         "code": "27.1",
-        "title": "Khối u vùng móng tay",
+        "title": "Địa Y Móng",
         "blocks": [
           {
             "type": "image",
@@ -7052,10 +6700,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_337.jpg",
             "width": 723,
@@ -7066,22 +6710,14 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_338.jpg",
             "width": 908,
             "height": 299,
             "figureCode": "Hình tr.196",
-            "caption": "Hình minh họa trang 196 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 23.2 Bệnh vảy nến móng: soi da cho phép quan sát rõ viền đỏ ở bệnh nhân bị bong móng (a). Có thể thấy các vết xuất (tiếp theo) (tr. 196)",
             "chapter": "27",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(c)(d)."
           },
           {
             "type": "image",
@@ -7089,7 +6725,7 @@ window.BOOK_CHAPTERS = [
             "width": 446,
             "height": 306,
             "figureCode": "Hình tr.196",
-            "caption": "Hình minh họa trang 196 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 23.2 Bệnh vảy nến móng: soi da cho phép quan sát rõ viền đỏ ở bệnh nhân bị bong móng (a). Có thể thấy các vết xuất (tiếp theo) (tr. 196)",
             "chapter": "27",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -7102,10 +6738,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 23.3 Bệnh vảy nến móng: ở bệnh nhân bị bong móng đơn giản do vảy nến móng (a), soi da giúp chẩn đoán (b). Ở bệnh nhân bị bong móng có viền đỏ do vảy nến móng (c), soi da giúp chẩn đoán (d).",
             "chapter": "27",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -7201,7 +6833,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u28_s1",
         "code": "28.1",
-        "title": "Bệnh hắc tố móng (Melanonychia)",
+        "title": "Tụ Máu",
         "blocks": [
           {
             "type": "paragraph",
@@ -7308,10 +6940,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "0 1 2 3 4 5 mm."
-          },
-          {
             "type": "image",
             "file": "img_348.jpg",
             "width": 445,
@@ -7391,7 +7019,7 @@ window.BOOK_CHAPTERS = [
             "width": 909,
             "height": 549,
             "figureCode": "Hình tr.202",
-            "caption": "Hình 24.8 Bệnh Onychotillomania: móng bị tăng sắc tố, mất lớp biểu bì, móng mỏng và nứt nẻ kèm theo chứng móng sần sùi (a). Soi da cho thấy bề mặt móng bị bong tróc và có các đường sắc tố màu nâu xám dọc theo chiều dài móng. Lưu ý rằng các đường này dường như ",
+            "caption": "Hình 24.8 Bệnh Onychotillomania: móng bị tăng sắc tố, mất lớp biểu bì, móng mỏng và nứt nẻ kèm theo chứng móng sần sùi (a). Soi da cho thấy bề mặt móng bị bong tróc và có các đường sắc tố màu nâu xám dọc theo chiều dài móng. Lưu ý rằng các đường này dường như",
             "chapter": "28",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -7467,7 +7095,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u29_s1",
         "code": "29.1",
-        "title": "Rối loạn mô liên kết ở móng",
+        "title": "26 Bệnh nấm móng Antonella Tosti Các biểu hiện lâm sàng khác nhau",
         "blocks": [
           {
             "type": "paragraph",
@@ -7524,10 +7152,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_357.jpg",
             "width": 908,
@@ -7538,10 +7162,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "0 1 2 3 4 5 mm."
-          },
-          {
             "type": "image",
             "file": "img_358.jpg",
             "width": 445,
@@ -7550,10 +7170,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 26.3 Bệnh nấm móng dưới móng xa có sắc tố: soi da cho thấy các vệt vàng gợi ý chẩn đoán.",
             "chapter": "29",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "0 1 2 3 4 5 mm."
           },
           {
             "type": "image",
@@ -7650,16 +7266,12 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_362.jpg",
             "width": 907,
             "height": 511,
             "figureCode": "Hình tr.212",
-            "caption": "Hình minh họa trang 212 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 27.1 (a, b) U nang móng: soi da cho thấy các đường trắng dọc theo móng. Cũng lưu ý màu vàng của móng và các vết (tiếp theo) (tr. 212)",
             "chapter": "29",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -7700,8 +7312,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_363.jpg",
             "width": 909,
             "height": 592,
-            "figureCode": "Hình tr.213",
-            "caption": "Hình minh họa trang 213 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 27.4",
+            "caption": "Figure 27.4 Glomus tumor visible as a small red patch",
             "chapter": "29",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -7710,16 +7322,12 @@ window.BOOK_CHAPTERS = [
             "text": "U BƯỚM TUYẾN THẬN (HÌNH 27.4) Soi da có thể giúp phát hiện các tổn thương tiềm ẩn dưới dạng các đốm đỏ tím không đều hoặc cấu trúc mạch máu dạng đường thẳng."
           },
           {
-            "type": "paragraph",
-            "text": "Figure 27.4 Glomus tumor visible as a small red patch."
-          },
-          {
             "type": "image",
             "file": "img_364.jpg",
             "width": 445,
             "height": 591,
-            "figureCode": "Hình tr.213",
-            "caption": "Hình minh họa trang 213 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 27.5",
+            "caption": "Hình 27.5 U nang nhầy: các rãnh không đều và các nút sừng trên nếp gấp móng gần khớp với miệng u nang",
             "chapter": "29",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -7728,22 +7336,14 @@ window.BOOK_CHAPTERS = [
             "text": "U NANG NHẦY (HÌNH 27.5) Soi da có thể giúp quan sát rõ rãnh móng và sự kết nối với nếp gấp móng gần gốc."
           },
           {
-            "type": "paragraph",
-            "text": "Hình 27.5 U nang nhầy: các rãnh không đều và các nút sừng trên nếp gấp móng gần khớp với miệng u nang."
-          },
-          {
             "type": "image",
             "file": "img_365.jpg",
             "width": 445,
             "height": 590,
-            "figureCode": "Hình tr.213",
-            "caption": "Hình minh họa trang 213 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "figureCode": "Hình 27.5",
+            "caption": "Hình 27.5 U nang nhầy: các rãnh không đều và các nút sừng trên nếp gấp móng gần khớp với miệng u nang",
             "chapter": "29",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -7834,7 +7434,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u29_s2",
         "code": "29.2",
-        "title": "Rối loạn mô liên kết ở móng (Phần 2)",
+        "title": "Kích Hoạt Tế Bào Sắc Tố",
         "blocks": [
           {
             "type": "subheading",
@@ -7925,10 +7525,6 @@ window.BOOK_CHAPTERS = [
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
           {
-            "type": "paragraph",
-            "text": "(a)(b)."
-          },
-          {
             "type": "image",
             "file": "img_372.jpg",
             "width": 914,
@@ -7937,10 +7533,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 28.4 Nốt ruồi ở trẻ em (a). Dải màu nâu với các đường đều đặn (b).",
             "chapter": "29",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",
@@ -8044,7 +7636,7 @@ window.BOOK_CHAPTERS = [
             "width": 910,
             "height": 809,
             "figureCode": "Hình tr.221",
-            "caption": "Hình minh họa trang 221 — Soi da của Tóc và Móng tay (Tosti 2e)",
+            "caption": "Hình 28.10 U hắc tố móng: dải có hình tam giác và các đường không đều với màu sắc và độ dày khác nhau. Cũng lưu ý các (tiếp theo) (tr. 221)",
             "chapter": "29",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
           },
@@ -8165,7 +7757,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u29_s3",
         "code": "29.3",
-        "title": "Rối loạn mô liên kết ở móng (Phần 3)",
+        "title": "Xơ Da",
         "blocks": [
           {
             "type": "subheading",
@@ -8236,10 +7828,6 @@ window.BOOK_CHAPTERS = [
             "caption": "Hình 29.4 (a, b) Viêm da cơ: giãn mao mạch và mao mạch dạng bụi.",
             "chapter": "29",
             "source": "Tài liệu dịch tiếng Việt — Soi da của Tóc và Móng tay (Tosti 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "(a)(b)."
           },
           {
             "type": "image",

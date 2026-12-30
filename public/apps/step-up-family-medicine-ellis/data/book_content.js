@@ -9,7 +9,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Y học Gia đình trong Bối cảnh Thực hành",
+        "title": "Định nghĩa và nguyên tắc của y học gia đình A",
         "blocks": [
           {
             "type": "image",
@@ -17,7 +17,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 306,
             "figureCode": "Hình tr.18",
-            "caption": "Hình minh họa trang 18 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Định nghĩa và nguyên tắc của y học gia đình A (tr. 18)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -132,7 +132,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s2",
         "code": "1.2",
-        "title": "Y học Gia đình trong Bối cảnh Thực hành — Phần 2",
+        "title": "Bằng chứng cho thấy chăm sóc sức khỏe ban đầu dẫn đến kết quả",
         "blocks": [
           {
             "type": "paragraph",
@@ -247,7 +247,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s3",
         "code": "1.3",
-        "title": "Y học Gia đình trong Bối cảnh Thực hành — Phần 3",
+        "title": "50% bệnh nhân tìm kiếm sự chăm sóc tại trung tâm y tế học thuật",
         "blocks": [
           {
             "type": "paragraph",
@@ -358,7 +358,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s4",
         "code": "1.4",
-        "title": "Y học Gia đình trong Bối cảnh Thực hành — Phần 4",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -398,7 +398,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Chăm sóc Phòng ngừa và Sàng lọc",
+        "title": "Hướng dẫn chăm sóc dự phòng cho trẻ em",
         "blocks": [
           {
             "type": "image",
@@ -406,7 +406,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 307,
             "figureCode": "Hình tr.36",
-            "caption": "Hình minh họa trang 36 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Hướng dẫn chăm sóc dự phòng cho trẻ em (tr. 36)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -757,7 +757,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s4",
         "code": "2.4",
-        "title": "Chăm sóc Phòng ngừa và Sàng lọc — Mục 4",
+        "title": "Hệ hô hấp",
         "blocks": [
           {
             "type": "paragraph",
@@ -983,7 +983,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s6",
         "code": "2.6",
-        "title": "Chăm sóc Phòng ngừa và Sàng lọc — Mục 6",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -1031,7 +1031,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Tiếp cận Các Triệu chứng Thường gặp",
+        "title": "Cách tiếp cận đối với đau bụng",
         "blocks": [
           {
             "type": "image",
@@ -1039,7 +1039,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 303,
             "figureCode": "Hình tr.61",
-            "caption": "Hình minh họa trang 61 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Cách tiếp cận đối với đau bụng (tr. 61)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -1469,7 +1469,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s5",
         "code": "3.5",
-        "title": "Tiếp cận Các Triệu chứng Thường gặp — Mục 5",
+        "title": "Sự đối đãi 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -1841,7 +1841,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s9",
         "code": "3.9",
-        "title": "Tiếp cận Các Triệu chứng Thường gặp — Mục 9",
+        "title": "Đặc điểm chung A",
         "blocks": [
           {
             "type": "paragraph",
@@ -2489,7 +2489,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s15",
         "code": "3.15",
-        "title": "Tiếp cận Các Triệu chứng Thường gặp — Mục 15",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -2533,7 +2533,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Rối loạn Miễn dịch và Dị ứng",
+        "title": "Dị ứng thực phẩm A",
         "blocks": [
           {
             "type": "image",
@@ -2541,7 +2541,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 304,
             "figureCode": "Hình tr.108",
-            "caption": "Hình minh họa trang 108 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Dị ứng thực phẩm A (tr. 108)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -2662,7 +2662,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s2",
         "code": "4.2",
-        "title": "Rối loạn Miễn dịch và Dị ứng — Mục 2",
+        "title": "Chẩn đoán C",
         "blocks": [
           {
             "type": "paragraph",
@@ -2781,7 +2781,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s3",
         "code": "4.3",
-        "title": "Rối loạn Miễn dịch và Dị ứng — Mục 3",
+        "title": "Chẩn đoán phân biệt D",
         "blocks": [
           {
             "type": "paragraph",
@@ -2900,7 +2900,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s4",
         "code": "4.4",
-        "title": "Rối loạn Miễn dịch và Dị ứng — Mục 4",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -3012,7 +3012,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Rối loạn Máu và Điện giải",
+        "title": "Thiếu máu A",
         "blocks": [
           {
             "type": "image",
@@ -3020,7 +3020,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 307,
             "figureCode": "Hình tr.123",
-            "caption": "Hình minh họa trang 123 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Thiếu máu A (tr. 123)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -3216,7 +3216,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s3",
         "code": "5.3",
-        "title": "Rối loạn Máu và Điện giải — Mục 3",
+        "title": "Rối loạn tiểu cầu A",
         "blocks": [
           {
             "type": "paragraph",
@@ -3335,7 +3335,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s4",
         "code": "5.4",
-        "title": "Rối loạn Máu và Điện giải — Mục 4",
+        "title": "Bệnh tăng tiểu cầu B",
         "blocks": [
           {
             "type": "paragraph",
@@ -3454,7 +3454,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s5",
         "code": "5.5",
-        "title": "Rối loạn Máu và Điện giải — Mục 5",
+        "title": "Rối loạn kali Hạ kali máu A",
         "blocks": [
           {
             "type": "paragraph",
@@ -3569,7 +3569,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s6",
         "code": "5.6",
-        "title": "Rối loạn Máu và Điện giải — Mục 6",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -3677,7 +3677,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Rối loạn Tâm thần và Hành vi",
+        "title": "Các rối loạn tâm lý ở người lớn",
         "blocks": [
           {
             "type": "image",
@@ -3685,7 +3685,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 307,
             "figureCode": "Hình tr.142",
-            "caption": "Hình minh họa trang 142 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Các rối loạn tâm lý ở người lớn (tr. 142)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -3909,7 +3909,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s3",
         "code": "6.3",
-        "title": "Rối loạn Tâm thần và Hành vi — Mục 3",
+        "title": "Dược lý tâm thần của một số chất được chọn lọc D",
         "blocks": [
           {
             "type": "paragraph",
@@ -4310,7 +4310,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Các Bệnh của Hệ Thần kinh",
+        "title": "Chấn động não A",
         "blocks": [
           {
             "type": "image",
@@ -4318,7 +4318,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 310,
             "figureCode": "Hình tr.160",
-            "caption": "Hình minh họa trang 160 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Chấn động não A (tr. 160)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -4657,7 +4657,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s4",
         "code": "7.4",
-        "title": "Các Bệnh của Hệ Thần kinh — Mục 4",
+        "title": "Chẩn đoán Thông tin nhanh Rối loạn phát âm là tình trạng khó",
         "blocks": [
           {
             "type": "paragraph",
@@ -4772,7 +4772,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s5",
         "code": "7.5",
-        "title": "Các Bệnh của Hệ Thần kinh — Mục 5",
+        "title": "Các dấu hiệu khác bao gồm chậm vận động, khuôn mặt giống như đeo",
         "blocks": [
           {
             "type": "paragraph",
@@ -4879,7 +4879,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s6",
         "code": "7.6",
-        "title": "Các Bệnh của Hệ Thần kinh — Mục 6",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -4915,7 +4915,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Rối loạn Tim mạch",
+        "title": "Bệnh động mạch vành A",
         "blocks": [
           {
             "type": "image",
@@ -4923,7 +4923,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 303,
             "figureCode": "Hình tr.182",
-            "caption": "Hình minh họa trang 182 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Bệnh động mạch vành A (tr. 182)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -5754,7 +5754,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 278,
             "figureCode": "Hình tr.211",
-            "caption": "Hình minh họa trang 211 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Rối loạn Tim mạch: Bảng 8-10 (tr. 211)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -6027,7 +6027,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s11",
         "code": "8.11",
-        "title": "Rối loạn Tim mạch — Mục 11",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -6079,7 +6079,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Các Bệnh của Hệ Hô hấp",
+        "title": "Viêm phế quản/Nhiễm trùng đường hô hấp trên A",
         "blocks": [
           {
             "type": "image",
@@ -6087,7 +6087,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 304,
             "figureCode": "Hình tr.223",
-            "caption": "Hình minh họa trang 223 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Viêm phế quản/Nhiễm trùng đường hô hấp trên A (tr. 223)",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -6341,7 +6341,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s3",
         "code": "9.3",
-        "title": "Các Bệnh của Hệ Hô hấp — Mục 3",
+        "title": "Đặc điểm lâm sàng 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -6480,7 +6480,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s4",
         "code": "9.4",
-        "title": "Các Bệnh của Hệ Hô hấp — Mục 4",
+        "title": "Đặc điểm lâm sàng 1 (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -6599,7 +6599,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s5",
         "code": "9.5",
-        "title": "Các Bệnh của Hệ Hô hấp — Mục 5",
+        "title": "bạch cầu trong xét nghiệm công thức máu toàn phần với ưu thế bạch",
         "blocks": [
           {
             "type": "paragraph",
@@ -6647,7 +6647,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 479,
             "figureCode": "Hình tr.241",
-            "caption": "Hình minh họa trang 241 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: bạch cầu trong xét nghiệm công thức máu toàn phần với ưu thế bạch (tr. 241)",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -6799,7 +6799,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s7",
         "code": "9.7",
-        "title": "Các Bệnh của Hệ Hô hấp — Mục 7",
+        "title": "Bệnh phổi tắc nghẽn mãn tính A",
         "blocks": [
           {
             "type": "paragraph",
@@ -6839,7 +6839,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 571,
             "figureCode": "Hình tr.246",
-            "caption": "Hình minh họa trang 246 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Bệnh phổi tắc nghẽn mãn tính A (tr. 246)",
             "chapter": "9",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -6962,7 +6962,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "FEV1: ≥80% VÀNG 1"
+            "text": "FEV1: ≥80% GOLD 1"
           },
           {
             "type": "subheading",
@@ -6974,15 +6974,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "FEV1: 50%– 79% VÀNG 2"
+            "text": "FEV1: 50%– 79% GOLD 2"
           },
           {
             "type": "subheading",
-            "text": "FEV1: 30%– 49% VÀNG 3"
+            "text": "FEV1: 30%– 49% GOLD 3"
           },
           {
             "type": "subheading",
-            "text": "FEV1: <30% VÀNG 4"
+            "text": "FEV1: <30% GOLD 4"
           },
           {
             "type": "paragraph",
@@ -7073,7 +7073,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s9",
         "code": "9.9",
-        "title": "Các Bệnh của Hệ Hô hấp — Mục 9",
+        "title": "Liệu pháp điều 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -7235,7 +7235,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s11",
         "code": "9.11",
-        "title": "Các Bệnh của Hệ Hô hấp — Mục 11",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -7303,7 +7303,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Rối loạn Dinh dưỡng và Tiêu hóa",
+        "title": "Buồn nôn và nôn mửa A",
         "blocks": [
           {
             "type": "image",
@@ -7311,7 +7311,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 306,
             "figureCode": "Hình tr.262",
-            "caption": "Hình minh họa trang 262 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Buồn nôn và nôn mửa A (tr. 262)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -7428,7 +7428,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s2",
         "code": "10.2",
-        "title": "Rối loạn Dinh dưỡng và Tiêu hóa — Mục 2",
+        "title": "Đặc điểm của A",
         "blocks": [
           {
             "type": "paragraph",
@@ -7547,7 +7547,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s3",
         "code": "10.3",
-        "title": "Rối loạn Dinh dưỡng và Tiêu hóa — Mục 3",
+        "title": "Táo bón A",
         "blocks": [
           {
             "type": "paragraph",
@@ -7666,7 +7666,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s4",
         "code": "10.4",
-        "title": "Rối loạn Dinh dưỡng và Tiêu hóa — Mục 4",
+        "title": "Đặc trưng 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -7785,7 +7785,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s5",
         "code": "10.5",
-        "title": "Rối loạn Dinh dưỡng và Tiêu hóa — Mục 5",
+        "title": "Định nghĩa",
         "blocks": [
           {
             "type": "paragraph",
@@ -7900,7 +7900,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s6",
         "code": "10.6",
-        "title": "Rối loạn Dinh dưỡng và Tiêu hóa — Mục 6",
+        "title": "đá Chậm phát triển do suy dinh dưỡng mãn tính ở trẻ nhỏ",
         "blocks": [
           {
             "type": "paragraph",
@@ -8019,7 +8019,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s7",
         "code": "10.7",
-        "title": "Rối loạn Dinh dưỡng và Tiêu hóa — Mục 7",
+        "title": "Giải quyết các tác dụng phụ của thuốc kê đơn",
         "blocks": [
           {
             "type": "paragraph",
@@ -8134,7 +8134,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s8",
         "code": "10.8",
-        "title": "Rối loạn Dinh dưỡng và Tiêu hóa — Mục 8",
+        "title": "Bệnh gan, túi mật, tuyến tụy A",
         "blocks": [
           {
             "type": "paragraph",
@@ -8249,7 +8249,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s9",
         "code": "10.9",
-        "title": "Rối loạn Dinh dưỡng và Tiêu hóa — Mục 9",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -8361,7 +8361,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "Rối loạn Phụ khoa và STI",
+        "title": "Các bệnh lây truyền qua đường tình dục (STIs) và viêm âm đạo I",
         "blocks": [
           {
             "type": "image",
@@ -8369,7 +8369,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 306,
             "figureCode": "Hình tr.290",
-            "caption": "Hình minh họa trang 290 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Các bệnh lây truyền qua đường tình dục (STIs) và viêm âm đạo I (tr. 290)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -8490,7 +8490,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s2",
         "code": "11.2",
-        "title": "Rối loạn Phụ khoa và STI — Mục 2",
+        "title": "của Herpes simplex",
         "blocks": [
           {
             "type": "paragraph",
@@ -8825,7 +8825,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s5",
         "code": "11.5",
-        "title": "Rối loạn Phụ khoa và STI — Mục 5",
+        "title": "Thông thường là do bất thường nhiễm sắc thể (hội chứng Turner) hoặc",
         "blocks": [
           {
             "type": "paragraph",
@@ -9293,7 +9293,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s1",
         "code": "12.1",
-        "title": "Hệ Thận, Tiết niệu và Sinh sản Nam",
+        "title": "Suy thận/Suy chức năng thận cấp tính - Tổn A",
         "blocks": [
           {
             "type": "image",
@@ -9301,7 +9301,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 306,
             "figureCode": "Hình tr.320",
-            "caption": "Hình minh họa trang 320 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Suy thận/Suy chức năng thận cấp tính - Tổn A (tr. 320)",
             "chapter": "12",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -9537,7 +9537,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s3",
         "code": "12.3",
-        "title": "Hệ Thận, Tiết niệu và Sinh sản Nam — Mục 3",
+        "title": "mg/24 giờ d",
         "blocks": [
           {
             "type": "paragraph",
@@ -9644,7 +9644,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s4",
         "code": "12.4",
-        "title": "Hệ Thận, Tiết niệu và Sinh sản Nam — Mục 4",
+        "title": "Ung thư tuyến tiền liệt 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -9759,7 +9759,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s5",
         "code": "12.5",
-        "title": "Hệ Thận, Tiết niệu và Sinh sản Nam — Mục 5",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -9862,7 +9862,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s6",
         "code": "12.6",
-        "title": "Hệ Thận, Tiết niệu và Sinh sản Nam — Mục 6",
+        "title": "Câu hỏi ôn tập & Đáp án (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -9902,7 +9902,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s1",
         "code": "13.1",
-        "title": "Thai kỳ, Sinh nở và Hậu sản",
+        "title": "Mang thai",
         "blocks": [
           {
             "type": "image",
@@ -9910,7 +9910,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 306,
             "figureCode": "Hình tr.343",
-            "caption": "Hình minh họa trang 343 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Mang thai (tr. 343)",
             "chapter": "13",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -10221,7 +10221,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s4",
         "code": "13.4",
-        "title": "Thai kỳ, Sinh nở và Hậu sản — Mục 4",
+        "title": "Sinh con A",
         "blocks": [
           {
             "type": "paragraph",
@@ -10405,7 +10405,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s6",
         "code": "13.6",
-        "title": "Thai kỳ, Sinh nở và Hậu sản — Mục 6",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -10512,7 +10512,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s7",
         "code": "13.7",
-        "title": "Thai kỳ, Sinh nở và Hậu sản — Mục 7",
+        "title": "Câu hỏi ôn tập & Đáp án (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -10540,7 +10540,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s1",
         "code": "14.1",
-        "title": "Bệnh lý Da và Mô dưới da",
+        "title": "Thuật ngữ Xem",
         "blocks": [
           {
             "type": "paragraph",
@@ -10551,8 +10551,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_044.jpg",
             "width": 978,
             "height": 304,
-            "figureCode": "Hình tr.364",
-            "caption": "Hình minh họa trang 364 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "figureCode": "Hình 14.1",
+            "caption": "Bảng 14.1",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -10703,7 +10703,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s2",
         "code": "14.2",
-        "title": "Bệnh lý Da và Mô dưới da — Mục 2",
+        "title": "Tắm nước mát thay vì nước nóng",
         "blocks": [
           {
             "type": "paragraph",
@@ -10872,7 +10872,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s3",
         "code": "14.3",
-        "title": "Bệnh lý Da và Mô dưới da — Mục 3",
+        "title": "Sự tăng sinh quá mức phức tạp do miễn dịch và sự biệt hóa bất",
         "blocks": [
           {
             "type": "paragraph",
@@ -11210,7 +11210,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s5",
         "code": "14.5",
-        "title": "Bệnh lý Da và Mô dưới da — Mục 5",
+        "title": "Ban đỏ (mề đay) A",
         "blocks": [
           {
             "type": "paragraph",
@@ -11353,7 +11353,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s6",
         "code": "14.6",
-        "title": "Bệnh lý Da và Mô dưới da — Mục 6",
+        "title": "Các nốt sẩn đỏ, mềm, cứng và trở nên xốp sau vài tuần",
         "blocks": [
           {
             "type": "paragraph",
@@ -11509,8 +11509,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_068.jpg",
             "width": 742,
             "height": 1100,
-            "figureCode": "Hình tr.400",
-            "caption": "Hình minh họa trang 400 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "figureCode": "Hình 14-25",
+            "caption": "14-25 Ban đỏ mãn tính di chuyển",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -11812,7 +11812,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s9",
         "code": "14.9",
-        "title": "Bệnh lý Da và Mô dưới da — Mục 9",
+        "title": "Đặc điểm chung",
         "blocks": [
           {
             "type": "paragraph",
@@ -11836,7 +11836,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 623,
             "figureCode": "Hình tr.412",
-            "caption": "Hình minh họa trang 412 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Đặc điểm chung (tr. 412)",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -11886,7 +11886,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 615,
             "figureCode": "Hình tr.413",
-            "caption": "Hình minh họa trang 413 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Đặc điểm chung (tr. 413)",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           }
@@ -11895,7 +11895,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s10",
         "code": "14.10",
-        "title": "Bệnh lý Da và Mô dưới da — Mục 10",
+        "title": "Đặc điểm lâm sàng",
         "blocks": [
           {
             "type": "paragraph",
@@ -12068,7 +12068,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 732,
             "figureCode": "Hình tr.421",
-            "caption": "Hình minh họa trang 421 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Bệnh lý Da và Mô dưới da: b. 3. C. BẢNG 14-5 (tr. 421)",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -12319,7 +12319,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s1",
         "code": "15.1",
-        "title": "Bệnh lý Hệ Cơ xương và Mô liên kết",
+        "title": "Các bệnh lý cơ xương khớp nói chung Xem Bảng 15-1",
         "blocks": [
           {
             "type": "image",
@@ -12327,7 +12327,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 365,
             "figureCode": "Hình tr.435",
-            "caption": "Hình minh họa trang 435 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Các bệnh lý cơ xương khớp nói chung Xem Bảng 15-1 (tr. 435)",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -12551,7 +12551,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 307,
             "figureCode": "Hình tr.440",
-            "caption": "Hình minh họa trang 440 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Bệnh lý Hệ Cơ xương và Mô liên kết: b. NHÂN VÂT (tr. 440)",
             "chapter": "15",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -12870,7 +12870,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s6",
         "code": "15.6",
-        "title": "Bệnh lý Hệ Cơ xương và Mô liên kết — Mục 6",
+        "title": "Chẩn đoán xác định được thực hiện bằng phương pháp soi kính hiển vi",
         "blocks": [
           {
             "type": "paragraph",
@@ -13127,7 +13127,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s9",
         "code": "15.9",
-        "title": "Bệnh lý Hệ Cơ xương và Mô liên kết — Mục 9",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -13242,7 +13242,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s10",
         "code": "15.10",
-        "title": "Bệnh lý Hệ Cơ xương và Mô liên kết — Mục 10",
+        "title": "Câu hỏi ôn tập & Đáp án (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -13274,7 +13274,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s1",
         "code": "16.1",
-        "title": "Rối loạn Nội tiết và Chuyển hóa",
+        "title": "Bệnh đái tháo đường A",
         "blocks": [
           {
             "type": "image",
@@ -13282,7 +13282,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 306,
             "figureCode": "Hình tr.460",
-            "caption": "Hình minh họa trang 460 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Bệnh đái tháo đường A (tr. 460)",
             "chapter": "16",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -13403,7 +13403,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s2",
         "code": "16.2",
-        "title": "Rối loạn Nội tiết và Chuyển hóa — Mục 2",
+        "title": "theo tiêu chí của Hiệp hội Đái tháo đường Hoa Kỳ",
         "blocks": [
           {
             "type": "paragraph",
@@ -13609,7 +13609,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s4",
         "code": "16.4",
-        "title": "Rối loạn Nội tiết và Chuyển hóa — Mục 4",
+        "title": "Loãng xương A",
         "blocks": [
           {
             "type": "paragraph",
@@ -13991,7 +13991,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s8",
         "code": "16.8",
-        "title": "Rối loạn Nội tiết và Chuyển hóa — Mục 8",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -14086,7 +14086,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s9",
         "code": "16.9",
-        "title": "Rối loạn Nội tiết và Chuyển hóa — Mục 9",
+        "title": "Câu hỏi ôn tập & Đáp án (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -14118,7 +14118,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u17_s1",
         "code": "17.1",
-        "title": "Chăm sóc Người Cao tuổi",
+        "title": "Medicare và Medicaid MỘT",
         "blocks": [
           {
             "type": "image",
@@ -14126,7 +14126,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 304,
             "figureCode": "Hình tr.486",
-            "caption": "Hình minh họa trang 486 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Medicare và Medicaid MỘT (tr. 486)",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -14236,7 +14236,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 724,
             "figureCode": "Hình tr.491",
-            "caption": "Hình minh họa trang 491 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Medicare và Medicaid MỘT (tr. 491)",
             "chapter": "17",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           }
@@ -14479,7 +14479,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u17_s4",
         "code": "17.4",
-        "title": "Chăm sóc Người Cao tuổi — Mục 4",
+        "title": "Buồn nôn, nôn mửa",
         "blocks": [
           {
             "type": "paragraph",
@@ -14598,7 +14598,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u17_s5",
         "code": "17.5",
-        "title": "Chăm sóc Người Cao tuổi — Mục 5",
+        "title": "Câu hỏi ôn tập & Đáp án",
         "blocks": [
           {
             "type": "paragraph",
@@ -14694,7 +14694,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u18_s1",
         "code": "18.1",
-        "title": "Thuốc Thảo dược, Thuốc Không kê đơn và Hướng dẫn Dự phòng",
+        "title": "Đạo luật Sức khỏe và Giáo dục về Thực phẩm bổ sung năm 1994 định",
         "blocks": [
           {
             "type": "image",
@@ -14702,7 +14702,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 301,
             "figureCode": "Hình tr.507",
-            "caption": "Hình minh họa trang 507 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Đạo luật Sức khỏe và Giáo dục về Thực phẩm bổ sung năm 1994 định (tr. 507)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -14816,7 +14816,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 299,
             "figureCode": "Hình tr.513",
-            "caption": "Hình minh họa trang 513 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: Đạo luật Sức khỏe và Giáo dục về Thực phẩm bổ sung năm 1994 định (tr. 513)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },
@@ -14837,7 +14837,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u18_s2",
         "code": "18.2",
-        "title": "Thuốc Thảo dược, Thuốc Không kê đơn và Hướng dẫn Dự phòng — Mục 2",
+        "title": "Dễ dàng ghi nhận hiệu quả bằng máy đo lưu lượng; có nhiều dữ liệu",
         "blocks": [
           {
             "type": "paragraph",
@@ -14956,7 +14956,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u18_s3",
         "code": "18.3",
-        "title": "Thuốc Thảo dược, Thuốc Không kê đơn và Hướng dẫn Dự phòng — Mục 3",
+        "title": "90% số thuốc vẫn giữ được ít nhất 90% hiệu lực sau 5 năm kể từ ngày",
         "blocks": [
           {
             "type": "paragraph",
@@ -14972,7 +14972,7 @@ window.BOOK_CHAPTERS = [
             "width": 978,
             "height": 303,
             "figureCode": "Hình tr.523",
-            "caption": "Hình minh họa trang 523 — Step-Up to Family Medicine (Robert V. Ellis)",
+            "caption": "Hình minh họa: 90% số thuốc vẫn giữ được ít nhất 90% hiệu lực sau 5 năm kể từ ngày (tr. 523)",
             "chapter": "18",
             "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
           },

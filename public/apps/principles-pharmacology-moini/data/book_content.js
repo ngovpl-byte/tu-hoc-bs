@@ -9,7 +9,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Phân loại Thuốc, Tên thuốc và Nguồn gốc Thuốc",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -77,7 +77,7 @@ window.BOOK_CHAPTERS = [
             "width": 402,
             "height": 534,
             "figureCode": "Hình 1.1",
-            "caption": "HÌNH 1.1 Paracelsus. (Nguồn: Wikimedia Commons (pub‑ (Bản quyền thuộc phạm vi công cộng) https://upload.wikimedia.org/wikipedia/commons/ thumb/4/4a/Paracelsus.jpg/640px‑Paracelsus.jpg.) các bệnh riêng lẻ (xem Hình 1.1).",
+            "caption": "HÌNH 1.1 Paracelsus. (Nguồn: Wikimedia Commons (pub-(Bản quyền thuộc phạm vi công cộng) https://upload.wikimedia.org/wikipedia/commons/ thumb/4/4a/Paracelsus.jpg/640px‑Paracelsus.jpg.) các bệnh riêng lẻ (xem Hình 1.1).",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
           },
@@ -404,7 +404,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Phát triển Thuốc, Phê duyệt và Quy định Quản lý",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -660,7 +660,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Dược động học: Hấp thu, Phân bố, Chuyển hóa, Thải trừ",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "subheading",
@@ -981,7 +981,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s4",
         "code": "3.4",
-        "title": "Dược động học: Hấp thu, Phân bố, Chuyển hóa, Thải trừ — Mục 4",
+        "title": "Mối Quan Hệ Giữa Thời Gian Và Phản Hồi",
         "blocks": [
           {
             "type": "subheading",
@@ -1058,7 +1058,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s5",
         "code": "3.5",
-        "title": "Dược động học: Hấp thu, Phân bố, Chuyển hóa, Thải trừ — Mục 5",
+        "title": "Thời Gian Bán Hủy Của Thuốc",
         "blocks": [
           {
             "type": "subheading",
@@ -1213,7 +1213,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Dược lực học: Thụ thể, Chất chủ vận và Đối kháng",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -1564,7 +1564,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s4",
         "code": "4.4",
-        "title": "Dược lực học: Thụ thể, Chất chủ vận và Đối kháng — Mục 4",
+        "title": "Phản Ứng Thuốc Bất Lợi Và Tác Dụng Phụ",
         "blocks": [
           {
             "type": "subheading",
@@ -1767,7 +1767,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Dược học Di truyền và Độc tính của Thuốc",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -2001,7 +2001,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Tương tác Thuốc và Tác dụng Phụ",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -2277,7 +2277,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Thực phẩm Chức năng và Dược liệu Thảo dược",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -2591,7 +2591,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s3",
         "code": "7.3",
-        "title": "Thực phẩm Chức năng và Dược liệu Thảo dược — Mục 3",
+        "title": "Cây kế sữa là Có sẵn dưới dạng viên nang uống, viên nén và chiết",
         "blocks": [
           {
             "type": "paragraph",
@@ -2734,7 +2734,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Sai sót trong Sử dụng Thuốc và An toàn Người bệnh",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -2997,7 +2997,7 @@ window.BOOK_CHAPTERS = [
             "width": 721,
             "height": 214,
             "figureCode": "Hình tr.88",
-            "caption": "Hình minh họa trang 88 — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)",
+            "caption": "Hình minh họa: Sai sót trong Sử dụng Thuốc và An toàn Người bệnh: Sự Kiện Bất Ngờ (tr. 88)",
             "chapter": "8",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
           }
@@ -3015,7 +3015,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Thuốc Ảnh hưởng Hệ Thần kinh Trung ương",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -3114,7 +3114,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tác dụng phụ Các tác dụng phụ của thuốc chống co giật bao gồm buồn nôn, nôn mửa, tiêu chảy, chán ăn, sụt cân, viêm lưỡi, tăng sản nướu, phát ban da, đau đầu, chóng mặt, đau thần kinh- buồn ngủ, mất ngủ, run rẩy, nhìn đôi hoặc nhìn mờ, rung giật cơ - tagmus, suy giảm nhận thức và khó nói. chống chỉ định Các chống chỉ định của thuốc chống co giật bao gồm loãng xương- bệnh nhuyễn xương, đái tháo đường, hạ albumin máu, bệnh pancy‑ giảm tiểu cầu, nghiện rượu, nhược cơ bệnh gravis, bệnh tăng nhãn áp, tăng cholesterol máu, bệnh porphyria, nhồi máu cơ tim, rối loạn nhịp tim, bệnh động mạch vành dễ chịu, suy tim, tổn thương gan, suy thận, toàn thân bệnh lupus ban đỏ, thay đổi tâm trạng, ý nghĩ tự tử, và trầm cảm."
+            "text": "Tác dụng phụ Các tác dụng phụ của thuốc chống co giật bao gồm buồn nôn, nôn mửa, tiêu chảy, chán ăn, sụt cân, viêm lưỡi, tăng sản nướu, phát ban da, đau đầu, chóng mặt, đau thần kinh- buồn ngủ, mất ngủ, run rẩy, nhìn đôi hoặc nhìn mờ, rung giật cơ - tagmus, suy giảm nhận thức và khó nói. chống chỉ định Các chống chỉ định của thuốc chống co giật bao gồm loãng xương- bệnh nhuyễn xương, đái tháo đường, hạ albumin máu, bệnh pancy-giảm tiểu cầu, nghiện rượu, nhược cơ bệnh gravis, bệnh tăng nhãn áp, tăng cholesterol máu, bệnh porphyria, nhồi máu cơ tim, rối loạn nhịp tim, bệnh động mạch vành dễ chịu, suy tim, tổn thương gan, suy thận, toàn thân bệnh lupus ban đỏ, thay đổi tâm trạng, ý nghĩ tự tử, và trầm cảm."
           },
           {
             "type": "paragraph",
@@ -3460,7 +3460,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Thuốc Ảnh hưởng Hệ Thần kinh Tự chủ",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -3599,7 +3599,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s2",
         "code": "10.2",
-        "title": "Thuốc Ảnh hưởng Hệ Thần kinh Tự chủ — Mục 2",
+        "title": "Thụ thể beta-3 adrenergic nằm ở tim, tử cung, bàng quang và tế bào",
         "blocks": [
           {
             "type": "paragraph",
@@ -3607,7 +3607,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chỉ định lâm sàng Thuốc chủ vận thụ thể beta-1 adrenergic được sử dụng để điều trị các bệnh về tuần hoàn. Sốc, hạ huyết áp và ngừng tim. Dobutamine Chỉ định này được đưa ra khi cần điều trị bằng đường tiêm cho Hỗ trợ tăng co bóp cơ tim trong điều trị ngắn hạn Suy tim mất bù do giảm khả năng co bóp của tim. có thể bắt nguồn từ bệnh tim thực thể hoặc bệnh tim mạch phẫu thuật. Isoproterenol được sử dụng để điều trị chứng tắc nghẽn tim. và các đợt của hội chứng Adams-Stokes không liên quan‑ liên quan đến nhịp nhanh thất hoặc rung thất. Nó cũng được sử dụng trong trường hợp khẩn cấp khi ngừng tim cho đến khi có điện."
+            "text": "Chỉ định lâm sàng Thuốc chủ vận thụ thể beta-1 adrenergic được sử dụng để điều trị các bệnh về tuần hoàn. Sốc, hạ huyết áp và ngừng tim. Dobutamine Chỉ định này được đưa ra khi cần điều trị bằng đường tiêm cho Hỗ trợ tăng co bóp cơ tim trong điều trị ngắn hạn Suy tim mất bù do giảm khả năng co bóp của tim. có thể bắt nguồn từ bệnh tim thực thể hoặc bệnh tim mạch phẫu thuật. Isoproterenol được sử dụng để điều trị chứng tắc nghẽn tim. và các đợt của hội chứng Adams-Stokes không liên quan-liên quan đến nhịp nhanh thất hoặc rung thất. Nó cũng được sử dụng trong trường hợp khẩn cấp khi ngừng tim cho đến khi có điện."
           },
           {
             "type": "paragraph",
@@ -3966,7 +3966,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "Các Tác nhân Trị liệu Tâm thần",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -4253,7 +4253,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s4",
         "code": "11.4",
-        "title": "Các Tác nhân Trị liệu Tâm thần — Mục 4",
+        "title": "Rối Loạn Lưỡng Cực",
         "blocks": [
           {
             "type": "subheading",
@@ -4344,7 +4344,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s5",
         "code": "11.5",
-        "title": "Các Tác nhân Trị liệu Tâm thần — Mục 5",
+        "title": "Nghiên Cứu Ca Lâm Sàng",
         "blocks": [
           {
             "type": "subheading",
@@ -4412,7 +4412,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s1",
         "code": "12.1",
-        "title": "Thuốc Gây tê Tại chỗ và Gây mê Toàn thân",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -4666,7 +4666,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s1",
         "code": "13.1",
-        "title": "Lạm dụng Chất Gây nghiện",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -5040,7 +5040,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s1",
         "code": "14.1",
-        "title": "Thuốc Điều trị Bệnh Tim mạch",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -5114,7 +5114,7 @@ window.BOOK_CHAPTERS = [
             "width": 545,
             "height": 542,
             "figureCode": "Hình tr.132",
-            "caption": "Hình minh họa trang 132 — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)",
+            "caption": "HÌNH 14.1 Cấu trúc của tim (tiếp theo) (tr. 132)",
             "chapter": "14",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
           },
@@ -5361,7 +5361,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s1",
         "code": "15.1",
-        "title": "Thuốc Điều trị Rối loạn Lipid máu",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -5553,7 +5553,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s3",
         "code": "15.3",
-        "title": "Thuốc Điều trị Rối loạn Lipid máu — Mục 3",
+        "title": "Nước ép bưởi có thể tương tác tiêu cực với một số loại thuốc",
         "blocks": [
           {
             "type": "subheading",
@@ -5712,7 +5712,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u16_s1",
         "code": "16.1",
-        "title": "Thuốc Điều trị Tăng Huyết áp",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -5920,7 +5920,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "BẢNG 16.3 Thuốc giãn mạch trực tiếp, kết hợp Thuốc chẹn Alpha-Beta, Alpha-2 Các chất chủ vận và chất đối kháng Alpha-1 Tên chung Tên thương mại Thuốc giãn mạch trực tiếp Hydralazine Chỉ áp dụng cho mục đích chung Thuốc chẹn alpha-beta kết hợp Carvedilol Labetalol Coreg Normodyne Các chất chủ vận Alpha.2 và chất đối kháng Alpha.1 Clonidine Doxazosin Prazosin Terazosin Catapres Cardura Minipres Hytrin Ngăn chặn sự kích thích của chúng và cho phép các mạch máu giãn ra. Carvedilol và labetalol là thuốc chẹn alpha và beta không chọn lọc, ức chế các thụ thể alpha-1, beta-1 và beta-2. Kết hợp lại, những tác dụng này làm giảm cung lượng tim và huyết áp toàn thân thông qua giãn mạch. Chúng thường được sử dụng để điều trị tăng huyết áp và suy tim, và chúng cũng có thể giúp chống lại các tác động tim mạch của việc sử dụng cocaine."
+            "text": "BẢNG 16.3 Thuốc giãn mạch trực tiếp, kết hợp Thuốc chẹn Alpha-Beta, Alpha-2 Các chất chủ vận và chất đối kháng Alpha-1 Tên chung Tên thương mại Thuốc giãn mạch trực tiếp Hydralazine Chỉ áp dụng cho mục đích chung Thuốc chẹn alpha-beta kết hợp Carvedilol Labetalol Coreg Normodyne Các chất chủ vận Alpha-2 và chất đối kháng Alpha-1 Clonidine Doxazosin Prazosin Terazosin Catapres Cardura Minipres Hytrin Ngăn chặn sự kích thích của chúng và cho phép các mạch máu giãn ra. Carvedilol và labetalol là thuốc chẹn alpha và beta không chọn lọc, ức chế các thụ thể alpha-1, beta-1 và beta-2. Kết hợp lại, những tác dụng này làm giảm cung lượng tim và huyết áp toàn thân thông qua giãn mạch. Chúng thường được sử dụng để điều trị tăng huyết áp và suy tim, và chúng cũng có thể giúp chống lại các tác động tim mạch của việc sử dụng cocaine."
           },
           {
             "type": "paragraph",
@@ -5995,7 +5995,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u17_s1",
         "code": "17.1",
-        "title": "Thuốc Chống Loạn nhịp Tim",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -6356,7 +6356,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u18_s1",
         "code": "18.1",
-        "title": "Thuốc Ảnh hưởng Rối loạn Đông máu",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -6693,7 +6693,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u19_s1",
         "code": "19.1",
-        "title": "Thuốc Chống Thiếu máu",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -6861,7 +6861,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u19_s3",
         "code": "19.3",
-        "title": "Thuốc Chống Thiếu máu — Mục 3",
+        "title": "Nghiên Cứu Ca Lâm Sàng",
         "blocks": [
           {
             "type": "subheading",
@@ -6921,7 +6921,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u20_s1",
         "code": "20.1",
-        "title": "Thuốc Ảnh hưởng Hệ Nội tiết",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -7470,7 +7470,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s1",
         "code": "21.1",
-        "title": "Thuốc Điều trị Đái tháo đường",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -7603,7 +7603,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "BẢNG 21.2 Các loại Insulin Tác dụng ngắn và Tác dụng kéo dài Tác dụng trung bình Siêu nhanh Insulin degludec Insulin NPH của người Insulin Aspart U.100 U.100 (Tresiba) hoặc U.200 (Tresiba) (Humulin N, Novolin N) (Novolog, Fiasp) Insulin detemir Insulin người Insulin glulisine U.100 (Apidra) Insulin Glargine R U.500) (Levemir) thường xuyên (Humulin Insulin thường của người U.100 (Lantus, Basaglar) hoặc U.300 (Toujeo) (Humulin R U.100, Novolin R U.100) Insulin dạng hít (Afrezza) Insulin Lispro U.100 (Humalog, Admelog) hoặc U.200 (Humalog) Insulin tác dụng ngắn và tác dụng cực nhanh Insulin tác dụng ngắn giúp nhanh chóng hạ đường huyết."
+            "text": "BẢNG 21.2 Các loại Insulin Tác dụng ngắn và Tác dụng kéo dài Tác dụng trung bình Siêu nhanh Insulin degludec Insulin NPH của người Insulin Aspart U-100 U-100 (Tresiba) hoặc U-200 (Tresiba) (Humulin N, Novolin N) (Novolog, Fiasp) Insulin detemir Insulin người Insulin glulisine U-100 (Apidra) Insulin Glargine R U-500) (Levemir) thường xuyên (Humulin Insulin thường của người U-100 (Lantus, Basaglar) hoặc U.300 (Toujeo) (Humulin R U-100, Novolin R U-100) Insulin dạng hít (Afrezza) Insulin Lispro U-100 (Humalog, Admelog) hoặc U-200 (Humalog) Insulin tác dụng ngắn và tác dụng cực nhanh Insulin tác dụng ngắn giúp nhanh chóng hạ đường huyết."
           },
           {
             "type": "paragraph",
@@ -7658,7 +7658,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u21_s3",
         "code": "21.3",
-        "title": "Thuốc Điều trị Đái tháo đường — Mục 3",
+        "title": "Điều Trị Bằng Thuốc Cho Bệnh Tiểu Đường 12",
         "blocks": [
           {
             "type": "subheading",
@@ -7829,7 +7829,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u22_s1",
         "code": "22.1",
-        "title": "Thuốc Ảnh hưởng Hệ Hô hấp",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -8037,7 +8037,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tác dụng phụ Các tác dụng phụ của montelukast bao gồm đau đầu, rhi- chảy nước mũi, đau họng, viêm tai giữa, viêm xoang, sốt, mệt mỏi, chảy máu cam, viêm kết mạc, đau cơ, đau khớp và gan‑ Độc tính. Các tác dụng phụ khác của montelukast bao gồm kích động, lo lắng, hung hăng, mất ngủ, trầm cảm, mất trí nhớ, co giật và ý nghĩ tự tử."
+            "text": "Tác dụng phụ Các tác dụng phụ của montelukast bao gồm đau đầu, rhi- chảy nước mũi, đau họng, viêm tai giữa, viêm xoang, sốt, mệt mỏi, chảy máu cam, viêm kết mạc, đau cơ, đau khớp và gan-Độc tính. Các tác dụng phụ khác của montelukast bao gồm kích động, lo lắng, hung hăng, mất ngủ, trầm cảm, mất trí nhớ, co giật và ý nghĩ tự tử."
           },
           {
             "type": "paragraph",
@@ -8178,7 +8178,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u22_s4",
         "code": "22.4",
-        "title": "Thuốc Ảnh hưởng Hệ Hô hấp — Mục 4",
+        "title": "Chỉ định lâm sàng Pseudoephedrine làm giảm nghẹt mũi hoặc xoang do",
         "blocks": [
           {
             "type": "paragraph",
@@ -8305,7 +8305,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u23_s1",
         "code": "23.1",
-        "title": "Thuốc Ảnh hưởng Hệ Tiết niệu",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -8604,7 +8604,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u24_s1",
         "code": "24.1",
-        "title": "Thuốc Ảnh hưởng Hệ Tiêu hóa",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -8779,7 +8779,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "viêm hồi tràng và viêm ruột khu vực. Đó là một bệnh viêm vô căn‑ Rối loạn viêm ruột có thể ảnh hưởng đến bất kỳ phần nào của đường tiêu hóa, từ miệng đến hậu môn. Thông thường, phần cuối ruột non và phần đầu đại tràng bị ảnh hưởng. Các yếu tố nguy cơ bao gồm tiền sử gia đình, hút thuốc, dân tộc Do Thái, sống ở thành thị... Các yếu tố nguy cơ bao gồm: tuổi dưới 40 và, ở mức độ thấp hơn, giới tính nữ. Cơ chế bệnh sinh có thể liên quan đến phản ứng quá mức đối với vi khuẩn hệ vi sinh bình thường ở những cá nhân có khuynh hướng di truyền. Viêm loét đại tràng có thể gây loét niêm mạc đại tràng."
+            "text": "viêm hồi tràng và viêm ruột khu vực. Đó là một bệnh viêm vô căn-Rối loạn viêm ruột có thể ảnh hưởng đến bất kỳ phần nào của đường tiêu hóa, từ miệng đến hậu môn. Thông thường, phần cuối ruột non và phần đầu đại tràng bị ảnh hưởng. Các yếu tố nguy cơ bao gồm tiền sử gia đình, hút thuốc, dân tộc Do Thái, sống ở thành thị... Các yếu tố nguy cơ bao gồm: tuổi dưới 40 và, ở mức độ thấp hơn, giới tính nữ. Cơ chế bệnh sinh có thể liên quan đến phản ứng quá mức đối với vi khuẩn hệ vi sinh bình thường ở những cá nhân có khuynh hướng di truyền. Viêm loét đại tràng có thể gây loét niêm mạc đại tràng."
           },
           {
             "type": "paragraph",
@@ -8969,7 +8969,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u24_s4",
         "code": "24.4",
-        "title": "Thuốc Ảnh hưởng Hệ Tiêu hóa — Mục 4",
+        "title": "Nghiên Cứu Ca Lâm Sàng",
         "blocks": [
           {
             "type": "paragraph",
@@ -9029,7 +9029,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u25_s1",
         "code": "25.1",
-        "title": "Thuốc Ảnh hưởng Hệ Xương",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -9219,7 +9219,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u25_s3",
         "code": "25.3",
-        "title": "Thuốc Ảnh hưởng Hệ Xương — Mục 3",
+        "title": "Bệnh Gout",
         "blocks": [
           {
             "type": "subheading",
@@ -9304,7 +9304,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u25_s4",
         "code": "25.4",
-        "title": "Thuốc Ảnh hưởng Hệ Xương — Mục 4",
+        "title": "Nghiên Cứu Ca Lâm Sàng",
         "blocks": [
           {
             "type": "subheading",
@@ -9356,7 +9356,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u26_s1",
         "code": "26.1",
-        "title": "Thuốc Giãn cơ",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -9430,7 +9430,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thuốc hạ lipid máu: statin, chẳng hạn như rosuvastatin (Crestor), atorvastatin (Lipitor), và simvas‑ Tatin (Zocor); niacin dư thừa (Vitamin B3) Thuốc chống ung thư: cisplatin (Platinol), imatinib (Gleevec), vincristine (Oncovin)"
+            "text": "Thuốc hạ lipid máu: statin, chẳng hạn như rosuvastatin (Crestor), atorvastatin (Lipitor), và simvas-Tatin (Zocor); niacin dư thừa (Vitamin B3) Thuốc chống ung thư: cisplatin (Platinol), imatinib (Gleevec), vincristine (Oncovin)"
           },
           {
             "type": "bullet",
@@ -9552,7 +9552,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u26_s3",
         "code": "26.3",
-        "title": "Thuốc Giãn cơ — Mục 3",
+        "title": "Nghiên Cứu Ca Lâm Sàng",
         "blocks": [
           {
             "type": "subheading",
@@ -9612,7 +9612,7 @@ window.BOOK_CHAPTERS = [
             "width": 721,
             "height": 215,
             "figureCode": "Hình tr.226",
-            "caption": "Hình minh họa trang 226 — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)",
+            "caption": "Hình minh họa: Nghiên Cứu Ca Lâm Sàng (tr. 226)",
             "chapter": "26",
             "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
           }
@@ -9630,7 +9630,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u27_s1",
         "code": "27.1",
-        "title": "Acetaminophen và Thuốc Kháng viêm NSAID",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -9824,7 +9824,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u28_s1",
         "code": "28.1",
-        "title": "Thuốc Giảm đau Opioid",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -10018,7 +10018,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u28_s3",
         "code": "28.3",
-        "title": "Thuốc Giảm đau Opioid — Mục 3",
+        "title": "Chất Đối Kháng Opioid",
         "blocks": [
           {
             "type": "subheading",
@@ -10085,7 +10085,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u28_s4",
         "code": "28.4",
-        "title": "Thuốc Giảm đau Opioid — Mục 4",
+        "title": "Nghiên Cứu Ca Lâm Sàng",
         "blocks": [
           {
             "type": "subheading",
@@ -10137,7 +10137,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u29_s1",
         "code": "29.1",
-        "title": "Thuốc Chống Ung thư",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -10301,7 +10301,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u29_s3",
         "code": "29.3",
-        "title": "Thuốc Chống Ung thư — Mục 3",
+        "title": "Tất cả các tác nhân alkyl hóa đều có độc tính đáng kể, với tác động",
         "blocks": [
           {
             "type": "subheading",
@@ -10376,7 +10376,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u29_s4",
         "code": "29.4",
-        "title": "Thuốc Chống Ung thư — Mục 4",
+        "title": "Các Tác Dụng Phụ Cụ Thể Của Hóa Trị Liệu",
         "blocks": [
           {
             "type": "subheading",
@@ -10460,7 +10460,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u30_s1",
         "code": "30.1",
-        "title": "Vitamin và Khoáng chất",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -10662,7 +10662,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u30_s3",
         "code": "30.3",
-        "title": "Vitamin và Khoáng chất — Mục 3",
+        "title": "Vitamin Tan Trong Nước",
         "blocks": [
           {
             "type": "subheading",
@@ -10809,7 +10809,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u31_s1",
         "code": "31.1",
-        "title": "Các Chất Kháng khuẩn",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -10917,7 +10917,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chống chỉ định Chống chỉ định dùng penicillin bao gồm tiền sử bệnh. có thể gây ra các phản ứng dị ứng nghiêm trọng. Nên tránh sử dụng trong trường hợp này. bệnh nhân mắc hội chứng Stevens–Johnson. Penicillin được coi là an toàn để sử dụng trong thời kỳ mang thai và lac‑ Penicillin có tác dụng đối kháng với tetracycline. racycline, và có nguy cơ tử vong cao hơn khi điều trị viêm màng não do phế cầu khuẩn hiệu quả hơn khi sử dụng peni- chỉ có cillin."
+            "text": "Chống chỉ định Chống chỉ định dùng penicillin bao gồm tiền sử bệnh. có thể gây ra các phản ứng dị ứng nghiêm trọng. Nên tránh sử dụng trong trường hợp này. bệnh nhân mắc hội chứng Stevens–Johnson. Penicillin được coi là an toàn để sử dụng trong thời kỳ mang thai và lac-Penicillin có tác dụng đối kháng với tetracycline. racycline, và có nguy cơ tử vong cao hơn khi điều trị viêm màng não do phế cầu khuẩn hiệu quả hơn khi sử dụng peni- chỉ có cillin."
           }
         ]
       },
@@ -11039,7 +11039,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u31_s3",
         "code": "31.3",
-        "title": "Các Chất Kháng khuẩn: Bạn Nên Nhớ",
+        "title": "Các Chất Kháng khuẩn: Bạn Nên Nhớ (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -11114,7 +11114,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u31_s4",
         "code": "31.4",
-        "title": "Các Chất Kháng khuẩn — Phần 4",
+        "title": "Fluoroquinolone là một nhóm thuốc kháng khuẩn toàn thân phổ rộng",
         "blocks": [
           {
             "type": "subheading",
@@ -11181,7 +11181,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u31_s5",
         "code": "31.5",
-        "title": "Các Chất Kháng khuẩn — Mục 5",
+        "title": "Nghiên Cứu Ca Lâm Sàng",
         "blocks": [
           {
             "type": "subheading",
@@ -11197,7 +11197,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vancomycin (Vancocin®) là một loại kháng sinh glycopeptide ba vòng. Thuốc này nhắm vào vi khuẩn trong ruột. Đây là phương pháp điều trị được ưu tiên cho các nhiễm trùng MRSA và thường được dùng... được sử dụng như liệu pháp thực nghiệm cho bệnh nhân nhập viện nghi ngờ nghi ngờ mắc các bệnh nhiễm trùng này. Chỉ định lâm sàng Vancomycin điều trị và ngăn ngừa nhiều loại nhiễm trùng do vi khuẩn. Gây ra bởi vi khuẩn gram dương, bao gồm cả MRSA. Cũng có hiệu quả chống lại các bệnh nhiễm trùng do liên cầu khuẩn, tụ cầu khuẩn... vi khuẩn Clostridium và Enterococcus. Ngoài ra, thuốc này còn được sử dụng cho bệnh nhân. những người bị sốt thấp khớp hoặc bệnh van tim và bị dị ứng đến penicillin. Hơn nữa, vancomycin được kê đơn cho Tiêu chảy do Clostridioides difficile gây ra, pseudomem- viêm đại tràng cám, viêm ruột do tụ cầu, tủy xương‑ tis, nhiễm khuẩn huyết và viêm nội tâm mạc."
+            "text": "Vancomycin (Vancocin®) là một loại kháng sinh glycopeptide ba vòng. Thuốc này nhắm vào vi khuẩn trong ruột. Đây là phương pháp điều trị được ưu tiên cho các nhiễm trùng MRSA và thường được dùng... được sử dụng như liệu pháp thực nghiệm cho bệnh nhân nhập viện nghi ngờ nghi ngờ mắc các bệnh nhiễm trùng này. Chỉ định lâm sàng Vancomycin điều trị và ngăn ngừa nhiều loại nhiễm trùng do vi khuẩn. Gây ra bởi vi khuẩn gram dương, bao gồm cả MRSA. Cũng có hiệu quả chống lại các bệnh nhiễm trùng do liên cầu khuẩn, tụ cầu khuẩn... vi khuẩn Clostridium và Enterococcus. Ngoài ra, thuốc này còn được sử dụng cho bệnh nhân. những người bị sốt thấp khớp hoặc bệnh van tim và bị dị ứng đến penicillin. Hơn nữa, vancomycin được kê đơn cho Tiêu chảy do Clostridioides difficile gây ra, pseudomem- viêm đại tràng cám, viêm ruột do tụ cầu, tủy xương-tis, nhiễm khuẩn huyết và viêm nội tâm mạc."
           },
           {
             "type": "paragraph",
@@ -11261,7 +11261,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u32_s1",
         "code": "32.1",
-        "title": "Thuốc Kháng Virus",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -11711,7 +11711,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u32_s5",
         "code": "32.5",
-        "title": "Thuốc Kháng Virus — Mục 5",
+        "title": "Chỉ định lâm sàng Tipranavir được chỉ định cho điều trị phối hợp",
         "blocks": [
           {
             "type": "paragraph",
@@ -11727,7 +11727,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chống chỉ định Tipranavir chống chỉ định ở bệnh nhân suy gan mức độ trung bình hoặc nặng. Cần hết sức thận trọng ở bệnh nhân viêm gan B mạn tính hoặc viêm gan C đồng nhiễm HIV. Thuốc này cũng chống chỉ định sử dụng cùng với các thuốc phụ thuộc nhiều vào CYP3A để thải trừ hoặc là các chất cảm ứng CYP3A mạnh. enFuvirtiDe Enfuvirtide là một loại thuốc được dùng bằng đường tiêm dưới da. Dùng để điều trị nhiễm HIV ở người lớn và trẻ em. Từ 6 tuổi trở lên, cân nặng ít nhất 24 lb, bị nhiễm trùng‑ Tình trạng này không được kiểm soát tốt bằng cách điều trị liên tục với các loại thuốc khác. Thuốc điều trị HIV."
+            "text": "Chống chỉ định Tipranavir chống chỉ định ở bệnh nhân suy gan mức độ trung bình hoặc nặng. Cần hết sức thận trọng ở bệnh nhân viêm gan B mạn tính hoặc viêm gan C đồng nhiễm HIV. Thuốc này cũng chống chỉ định sử dụng cùng với các thuốc phụ thuộc nhiều vào CYP3A để thải trừ hoặc là các chất cảm ứng CYP3A mạnh. enFuvirtiDe Enfuvirtide là một loại thuốc được dùng bằng đường tiêm dưới da. Dùng để điều trị nhiễm HIV ở người lớn và trẻ em. Từ 6 tuổi trở lên, cân nặng ít nhất 24 lb, bị nhiễm trùng-Tình trạng này không được kiểm soát tốt bằng cách điều trị liên tục với các loại thuốc khác. Thuốc điều trị HIV."
           },
           {
             "type": "paragraph",
@@ -11751,7 +11751,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cơ chế nhân lên của retrovirus. Nó truyền virus. mã hóa DNA vào nhiễm sắc thể của vật chủ, một sự kiện cần thiết. trong quá trình nhân lên của retrovirus. Những loại thuốc này tiêu diệt virus trong thời gian dài. thời gian, đặc biệt là các chất ức chế integrase mới hơn như dolutegravir, bictegraver và cabotegraverir. Chất ức chế tích phân cũ hơn‑ Các loại thuốc, bao gồm raltegravir và elvitegravir, đã cho thấy Một số khả năng kháng HIV. Tác dụng phụ của integrase Các triệu chứng ức chế bao gồm tổn thương miệng, mệt mỏi, sốt, buồn nôn, mất ngủ. chán ăn và tiểu ra máu. Kiểm tra kiến thức của bạn 1."
+            "text": "Cơ chế nhân lên của retrovirus. Nó truyền virus. mã hóa DNA vào nhiễm sắc thể của vật chủ, một sự kiện cần thiết. trong quá trình nhân lên của retrovirus. Những loại thuốc này tiêu diệt virus trong thời gian dài. thời gian, đặc biệt là các chất ức chế integrase mới hơn như dolutegravir, bictegraver và cabotegraverir. Chất ức chế tích phân cũ hơn-Các loại thuốc, bao gồm raltegravir và elvitegravir, đã cho thấy Một số khả năng kháng HIV. Tác dụng phụ của integrase Các triệu chứng ức chế bao gồm tổn thương miệng, mệt mỏi, sốt, buồn nôn, mất ngủ. chán ăn và tiểu ra máu. Kiểm tra kiến thức của bạn 1."
           },
           {
             "type": "paragraph",
@@ -11822,7 +11822,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u33_s1",
         "code": "33.1",
-        "title": "Thuốc Chống Nấm",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -11989,7 +11989,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chống chỉ định Chống chỉ định sử dụng Fluconazole ở bệnh nhân quá mẫn. mẫn cảm với thuốc. Cũng nên tránh sử dụng ở những người... Chống chỉ định với bệnh nhân mắc bệnh gan và thận, hạ kali máu và phụ nữ đang cho con bú. Phân loại thai kỳ là C đối với liều thấp và D đối với liều cao. itrAconAzole Itraconazole là một loại thuốc kháng nấm phổ rộng có hiệu quả. Chống lại nhiều loại nhiễm trùng do nấm. Nó thuộc về một nhóm thuốc kháng nấm được gọi là triazole—itraconazole func‑ ngăn ngừa bằng cách làm chậm sự phát triển của nấm gây ra bệnh. sự nhiễm trùng."
+            "text": "Chống chỉ định Chống chỉ định sử dụng Fluconazole ở bệnh nhân quá mẫn. mẫn cảm với thuốc. Cũng nên tránh sử dụng ở những người... Chống chỉ định với bệnh nhân mắc bệnh gan và thận, hạ kali máu và phụ nữ đang cho con bú. Phân loại thai kỳ là C đối với liều thấp và D đối với liều cao. itrAconAzole Itraconazole là một loại thuốc kháng nấm phổ rộng có hiệu quả. Chống lại nhiều loại nhiễm trùng do nấm. Nó thuộc về một nhóm thuốc kháng nấm được gọi là triazole—itraconazole func-ngăn ngừa bằng cách làm chậm sự phát triển của nấm gây ra bệnh. sự nhiễm trùng."
           },
           {
             "type": "paragraph",
@@ -12076,7 +12076,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u34_s1",
         "code": "34.1",
-        "title": "Thuốc Chống Ký sinh trùng",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -12230,7 +12230,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u34_s3",
         "code": "34.3",
-        "title": "Thuốc Chống Ký sinh trùng — Phần 3",
+        "title": "Bệnh amebiasis là một bệnh nhiễm trùng do Entamoeba histolyt gây ra",
         "blocks": [
           {
             "type": "subheading",
@@ -12293,7 +12293,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u34_s4",
         "code": "34.4",
-        "title": "Thuốc Chống Ký sinh trùng — Mục 4",
+        "title": "Nên tránh uống rượu trong suốt quá trình điều trị và từ 48 giờ đến",
         "blocks": [
           {
             "type": "subheading",
@@ -12400,7 +12400,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u35_s1",
         "code": "35.1",
-        "title": "Thuốc Chống Lao",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -12662,7 +12662,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u36_s1",
         "code": "36.1",
-        "title": "Vắc xin và Tiêm chủng",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",
@@ -12931,7 +12931,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u36_s4",
         "code": "36.4",
-        "title": "Vắc xin và Tiêm chủng — Mục 4",
+        "title": "7 8 9 10 11 12 13 14 15 Khuyến Khích Vắc-Xin Năm Năm Năm Năm Năm",
         "blocks": [
           {
             "type": "subheading",
@@ -13204,7 +13204,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u36_s7",
         "code": "36.7",
-        "title": "Vắc xin và Tiêm chủng — Mục 7",
+        "title": "Tỷ lệ mắc viêm gan B thấp hơn ở Hoa Kỳ so với châu Á và châu Phi là",
         "blocks": [
           {
             "type": "subheading",
@@ -13279,7 +13279,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u36_s8",
         "code": "36.8",
-        "title": "Vắc xin và Tiêm chủng — Mục 8",
+        "title": "Các Bệnh Liên Quan Đến Du Lịch",
         "blocks": [
           {
             "type": "subheading",
@@ -13406,7 +13406,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u36_s9",
         "code": "36.9",
-        "title": "Vắc xin và Tiêm chủng — Mục 9",
+        "title": "Bảo Quản Vaccine",
         "blocks": [
           {
             "type": "paragraph",
@@ -13466,7 +13466,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u37_s1",
         "code": "37.1",
-        "title": "Chất độc và Thuốc Giải độc",
+        "title": "Mục Tiêu Học Tập",
         "blocks": [
           {
             "type": "paragraph",

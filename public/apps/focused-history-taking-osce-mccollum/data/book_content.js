@@ -9,7 +9,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Nội khoa Tổng quát và Lão khoa (Mệt mỏi, Té ngã, Sốt, Phát ban, Bầm tím)",
+        "title": "Luôn Luôn Mệt Mỏi",
         "blocks": [
           {
             "type": "subheading",
@@ -1559,7 +1559,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s2_p2",
         "code": "1.3",
-        "title": "Nội khoa Tổng quát và Lão khoa (Mệt mỏi, Té ngã, Sốt, Phát ban, Bầm tím) — Phần 3",
+        "title": "Quan Điểm Của Bệnh Nhân",
         "blocks": [
           {
             "type": "paragraph",
@@ -1807,7 +1807,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Tim mạch và Hô hấp (Đau ngực, Khó thở, Hồi hộp, Ho, Ho ra máu)",
+        "title": "Đau Ngực",
         "blocks": [
           {
             "type": "paragraph",
@@ -3161,7 +3161,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s3",
         "code": "2.3",
-        "title": "Tim mạch và Hô hấp (Đau ngực, Khó thở, Hồi hộp, Ho, Ho ra máu) — Mục 3",
+        "title": "Ho Ra Máu",
         "blocks": [
           {
             "type": "subheading",
@@ -3605,7 +3605,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Tiêu hóa (Khó nuốt, Nôn ra máu, Thay đổi Thói quen Đi tiêu, Vàng da)",
+        "title": "Khó Nuốt",
         "blocks": [
           {
             "type": "paragraph",
@@ -5007,7 +5007,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Thần kinh học (Ngất/Co giật, Đau đầu, Yếu cơ/Liệt, Rối loạn Cảm giác)",
+        "title": "Sụp Đổ Và Co Giật",
         "blocks": [
           {
             "type": "paragraph",
@@ -5582,7 +5582,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "CƠN ĐAU ĐẦU ... TIÊN"
+            "text": "CƠN ĐAU ĐẦU... TIÊN"
           },
           {
             "type": "subheading",
@@ -6125,7 +6125,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s2_p2",
         "code": "4.3",
-        "title": "Thần kinh học (Ngất/Co giật, Đau đầu, Yếu cơ/Liệt, Rối loạn Cảm giác) — Phần 3",
+        "title": "Bệnh Thần Kinh Vận Động",
         "blocks": [
           {
             "type": "paragraph",
@@ -6416,7 +6416,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s3",
         "code": "4.4",
-        "title": "Thần kinh học (Ngất/Co giật, Đau đầu, Yếu cơ/Liệt, Rối loạn Cảm giác) — Mục 3",
+        "title": "Chẩn Đoán Phân Biệt",
         "blocks": [
           {
             "type": "subheading",
@@ -6604,7 +6604,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Y học Cơ xương khớp (Đau lưng, Đau khớp)",
+        "title": "Đau Lưng",
         "blocks": [
           {
             "type": "paragraph",
@@ -7299,7 +7299,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Ngoại khoa (Đau bụng, Chảy máu Trực tràng, Khối u, Sụt cân, Đau cách hồi)",
+        "title": "Đau Bụng",
         "blocks": [
           {
             "type": "paragraph",
@@ -7575,13 +7575,9 @@ window.BOOK_CHAPTERS = [
             "width": 767,
             "height": 767,
             "figureCode": "Hình tr.135",
-            "caption": "Hình minh họa trang 135 — Hướng dẫn Khai thác Bệnh sử Tập trung cho Kỳ thi OSCE (McCollum 2e)",
+            "caption": "Sơ đồ minh họa các nguyên nhân gây đau bụng cấp tính và mãn tính theo vị trí",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Hướng dẫn Khai thác Bệnh sử Tập trung cho Kỳ thi OSCE (McCollum 2e)."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sơ đồ minh họa các nguyên nhân gây đau bụng cấp tính và mãn tính theo vị trí."
           },
           {
             "type": "paragraph",
@@ -8831,7 +8827,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Tiết niệu và Thận học (Tiểu máu, Tiểu khó, Đa niệu)",
+        "title": "Tiểu Ra Máu",
         "blocks": [
           {
             "type": "paragraph",
@@ -9506,7 +9502,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1_p2",
         "code": "7.2",
-        "title": "Tiết niệu và Thận học (Tiểu máu, Tiểu khó, Đa niệu) — Phần 2",
+        "title": "Bắt Đầu Phiên Họp",
         "blocks": [
           {
             "type": "paragraph",
@@ -9938,7 +9934,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Tai, Mũi và Họng (Chóng mặt, Khối u Cổ, Đau tai, Giảm thính lực, Đau họng)",
+        "title": "Chóng Mặt Và Chóng Mặt",
         "blocks": [
           {
             "type": "subheading",
@@ -11220,7 +11216,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s2_p2",
         "code": "8.3",
-        "title": "Tai, Mũi và Họng (Chóng mặt, Khối u Cổ, Đau tai, Giảm thính lực, Đau họng) — Phần 3",
+        "title": "Mất Thính Lực Thần Kinh Cảm Giác",
         "blocks": [
           {
             "type": "paragraph",
@@ -11732,7 +11728,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Nhãn khoa (Mắt đỏ Đau, Giảm/Mất Thị lực)",
+        "title": "Mắt Đỏ Đau Nhức",
         "blocks": [
           {
             "type": "paragraph",
@@ -12339,7 +12335,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1_p2",
         "code": "9.2",
-        "title": "Nhãn khoa (Mắt đỏ Đau, Giảm/Mất Thị lực) — Phần 2",
+        "title": "Tắc Nghẽn Tĩnh Mạch Võng Mạc",
         "blocks": [
           {
             "type": "paragraph",
@@ -12615,7 +12611,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Sản Phụ khoa (Bệnh sử Phụ khoa, Chảy máu Âm đạo, Vô sinh, Tiểu không tự chủ)",
+        "title": "Mẫu Biên Bản Bệnh Án Phụ Khoa",
         "blocks": [
           {
             "type": "paragraph",
@@ -14133,7 +14129,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s3",
         "code": "10.3",
-        "title": "Sản Phụ khoa (Bệnh sử Phụ khoa, Chảy máu Âm đạo, Vô sinh, Tiểu không tự chủ) — Mục 3",
+        "title": "Kết Thúc Phiên Họp",
         "blocks": [
           {
             "type": "subheading",
@@ -14577,7 +14573,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "Nhi khoa (Nôn ói, Chậm phát triển, Co giật, Sốt trẻ em, Rối loạn Hành vi)",
+        "title": "Mẫu Biên Bản Bệnh Án Nhi Khoa",
         "blocks": [
           {
             "type": "paragraph",
@@ -16582,7 +16578,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s4",
         "code": "11.4",
-        "title": "Nhi khoa (Nôn ói, Chậm phát triển, Co giật, Sốt trẻ em, Rối loạn Hành vi) — Mục 4",
+        "title": "Chẩn Đoán Phân Biệt",
         "blocks": [
           {
             "type": "subheading",
@@ -16730,7 +16726,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s1",
         "code": "12.1",
-        "title": "Tâm thần học (Trầm cảm, Lo âu, Ảo giác/Hoang tưởng, Quên, Hưng cảm, Nghiện rượu)",
+        "title": "Tâm Trạng Buồn Bã/Trầm Cảm",
         "blocks": [
           {
             "type": "paragraph",
@@ -17944,7 +17940,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s2_p2",
         "code": "12.3",
-        "title": "Tâm thần học (Trầm cảm, Lo âu, Ảo giác/Hoang tưởng, Quên, Hưng cảm, Nghiện rượu) — Phần 3",
+        "title": "Sa Sút Thái Dương Trán",
         "blocks": [
           {
             "type": "paragraph",

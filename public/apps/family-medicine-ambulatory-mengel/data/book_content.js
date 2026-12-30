@@ -9,7 +9,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Triệu chứng Tiêu hóa & Bụng (Đau bụng, Tiêu chảy, Táo bón, XHTH, Vàng da)",
+        "title": "PHẦN I. Các khiếu nại thường gặp",
         "blocks": [
           {
             "type": "subheading",
@@ -405,11 +405,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bôi axit axetic (xem Phần IV.B.1) có thể giúp xác định các tổn thương không nhìn thấy rõ bằng mắt thường. C. HSIL thường không có triệu chứng nhưng có thể kèm theo chảy máu; các tổn thương lớn có thể gây ra dịch tiết âm đạo."
+            "text": "Bôi axit axetic (xem Phần IV.B.) có thể giúp xác định các tổn thương không nhìn thấy rõ bằng mắt thường. C. HSIL thường không có triệu chứng nhưng có thể kèm theo chảy máu; các tổn thương lớn có thể gây ra dịch tiết âm đạo."
           },
           {
             "type": "paragraph",
-            "text": "Cổ tử cung có thể trông bình thường hoặc có thể bị đỏ, loét, dễ vỡ hoặc có các tổn thương rõ rệt. Bôi axit axetic (xem Phần IV.B.1) có thể giúp phát hiện các tổn thương không nhìn thấy rõ bằng mắt thường. D. AGC có thể không có triệu chứng hoặc có các triệu chứng liên quan đến bệnh lý tiềm ẩn."
+            "text": "Cổ tử cung có thể trông bình thường hoặc có thể bị đỏ, loét, dễ vỡ hoặc có các tổn thương rõ rệt. Bôi axit axetic (xem Phần IV.B.) có thể giúp phát hiện các tổn thương không nhìn thấy rõ bằng mắt thường. D. AGC có thể không có triệu chứng hoặc có các triệu chứng liên quan đến bệnh lý tiềm ẩn."
           },
           {
             "type": "paragraph",
@@ -440,7 +440,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các tổn thương này cần được đánh giá bằng soi cổ tử cung và sinh thiết (xem Mục IV.B.3). 2. Sinh thiết. Trước khi soi cổ tử cung được sử dụng rộng rãi, sinh thiết cổ tử cung ở những vùng nghi ngờ hoặc sinh thiết ngẫu nhiên ở những vùng nhìn thấy bình thường được dùng để đánh giá các tế bào bất thường. Với sự ra đời của soi cổ tử cung, sinh thiết chỉ nên được thực hiện kết hợp với soi cổ tử cung."
+            "text": "Các tổn thương này cần được đánh giá bằng soi cổ tử cung và sinh thiết (xem Mục IV.B.). 2. Sinh thiết. Trước khi soi cổ tử cung được sử dụng rộng rãi, sinh thiết cổ tử cung ở những vùng nghi ngờ hoặc sinh thiết ngẫu nhiên ở những vùng nhìn thấy bình thường được dùng để đánh giá các tế bào bất thường. Với sự ra đời của soi cổ tử cung, sinh thiết chỉ nên được thực hiện kết hợp với soi cổ tử cung."
           },
           {
             "type": "paragraph",
@@ -842,7 +842,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s12",
         "code": "1.12",
-        "title": "Triệu chứng Tiêu hóa & Bụng (Đau bụng, Tiêu chảy, Táo bón, XHTH, Vàng da) — Phần 12",
+        "title": "Hb/Hct thấp Đánh giá nhu cầu về",
         "blocks": [
           {
             "type": "paragraph",
@@ -1217,7 +1217,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s17",
         "code": "1.17",
-        "title": "Triệu chứng Tiêu hóa & Bụng (Đau bụng, Tiêu chảy, Táo bón, XHTH, Vàng da) — Phần 17",
+        "title": "Bảng 6–2. Các Thao Tác Được Sử Dụng Trong Việc Đánh Giá Các Khuyến",
         "blocks": [
           {
             "type": "paragraph",
@@ -1383,7 +1383,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s19",
         "code": "1.19",
-        "title": "Triệu chứng Tiêu hóa & Bụng (Đau bụng, Tiêu chảy, Táo bón, XHTH, Vàng da) — Phần 19",
+        "title": "Vết cắn của ve",
         "blocks": [
           {
             "type": "paragraph",
@@ -1601,7 +1601,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s21",
         "code": "1.21",
-        "title": "Triệu chứng Tiêu hóa & Bụng (Đau bụng, Tiêu chảy, Táo bón, XHTH, Vàng da) — Mục 21",
+        "title": "(SOR A ) b",
         "blocks": [
           {
             "type": "paragraph",
@@ -2012,7 +2012,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s26",
         "code": "1.26",
-        "title": "Triệu chứng Tiêu hóa & Bụng (Đau bụng, Tiêu chảy, Táo bón, XHTH, Vàng da) — Phần 26",
+        "title": "Viêm mô tế bào thường gây đau cấp tính, đỏ và nóng",
         "blocks": [
           {
             "type": "subheading",
@@ -2095,7 +2095,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s27",
         "code": "1.27",
-        "title": "Triệu chứng Tiêu hóa & Bụng (Đau bụng, Tiêu chảy, Táo bón, XHTH, Vàng da) — Phần 27",
+        "title": "Bảng 9–3. Thuốc Kháng Sinh Điều Trị Nhiễm Trùng Da (Liệu Trình",
         "blocks": [
           {
             "type": "subheading",
@@ -2304,7 +2304,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s30",
         "code": "1.30",
-        "title": "Triệu chứng Tiêu hóa & Bụng (Đau bụng, Tiêu chảy, Táo bón, XHTH, Vàng da) — Phần 30",
+        "title": "Tuổi tác, giới tính, dân tộc, văn hóa và các bệnh lý đi kèm đều có",
         "blocks": [
           {
             "type": "paragraph",
@@ -2404,7 +2404,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Triệu chứng Tim mạch & Hô hấp (Đau ngực, Ho, Khó thở, Hồi hộp, Ngất, Khò khè)",
+        "title": "Chương 89, 92 và 94). E. Phổi 1. Viêm phổi (xem Chương 13). 2",
         "blocks": [
           {
             "type": "paragraph",
@@ -2432,7 +2432,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Viêm màng phổi có thể được cải thiện nhờ thuốc NSAID (xem Mục VI.A.2). Hít thở sâu hoặc tập thở sâu 10 đến 20 lần mỗi vài giờ giúp ngăn ngừa xẹp phổi hoặc viêm phổi thứ phát do co cứng phổi gây đau màng phổi. 3. Viêm phổi a. Với kết quả xét nghiệm chức năng phổi bình thường, viêm phổi cần tránh các tác nhân gây bệnh và theo dõi định kỳ. Theo dõi triệu chứng/kết quả xét nghiệm chức năng phổi. b. Viêm phổi có triệu chứng kèm theo kết quả xét nghiệm chức năng phổi bất thường thường cần được bác sĩ chuyên khoa phổi đánh giá và điều trị ban đầu, bác sĩ này có thể chỉ định dùng steroid đường uống (ví dụ: prednisone, 40–100 mg mỗi ngày)."
+            "text": "Viêm màng phổi có thể được cải thiện nhờ thuốc NSAID (xem Mục VI.A.). Hít thở sâu hoặc tập thở sâu 10 đến 20 lần mỗi vài giờ giúp ngăn ngừa xẹp phổi hoặc viêm phổi thứ phát do co cứng phổi gây đau màng phổi. 3. Viêm phổi a. Với kết quả xét nghiệm chức năng phổi bình thường, viêm phổi cần tránh các tác nhân gây bệnh và theo dõi định kỳ. Theo dõi triệu chứng/kết quả xét nghiệm chức năng phổi. b. Viêm phổi có triệu chứng kèm theo kết quả xét nghiệm chức năng phổi bất thường thường cần được bác sĩ chuyên khoa phổi đánh giá và điều trị ban đầu, bác sĩ này có thể chỉ định dùng steroid đường uống (ví dụ: prednisone, 40–100 mg mỗi ngày)."
           },
           {
             "type": "paragraph",
@@ -2637,7 +2637,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s4",
         "code": "2.4",
-        "title": "Triệu chứng Tim mạch & Hô hấp (Đau ngực, Ho, Khó thở, Hồi hộp, Ngất, Khò khè) — Phần 4",
+        "title": "Bảng 11–7. Các Mẫu Câu Hỏi Trong Bài Kiểm Tra Trạng Thái Tâm Thần",
         "blocks": [
           {
             "type": "subheading",
@@ -2704,7 +2704,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s5",
         "code": "2.5",
-        "title": "Triệu chứng Tim mạch & Hô hấp (Đau ngực, Ho, Khó thở, Hồi hộp, Ngất, Khò khè) — Phần 5",
+        "title": "Tình trạng táo bón không đáp ứng với điều trị và táo bón mới xuất",
         "blocks": [
           {
             "type": "paragraph",
@@ -2933,7 +2933,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s8",
         "code": "2.8",
-        "title": "Triệu chứng Tim mạch & Hô hấp (Đau ngực, Ho, Khó thở, Hồi hộp, Ngất, Khò khè) — Phần 8",
+        "title": "Khoảng 10 triệu người ở Hoa Kỳ bị nhiễm bệnh lao (TB)",
         "blocks": [
           {
             "type": "paragraph",
@@ -3048,7 +3048,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s9",
         "code": "2.9",
-        "title": "Triệu chứng Tim mạch & Hô hấp (Đau ngực, Ho, Khó thở, Hồi hộp, Ngất, Khò khè) — Phần 9",
+        "title": "[SOR C ] Nếu chẩn đoán ban đầu không rõ ràng, điều trị theo kinh",
         "blocks": [
           {
             "type": "paragraph",
@@ -3111,7 +3111,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s10",
         "code": "2.10",
-        "title": "Triệu chứng Tim mạch & Hô hấp (Đau ngực, Ho, Khó thở, Hồi hộp, Ngất, Khò khè) — Phần 10",
+        "title": "(pH động mạch <7,35), hạ huyết áp, nhiễm trùng huyết, rối loạn chức",
         "blocks": [
           {
             "type": "paragraph",
@@ -3119,7 +3119,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "3. Hút thuốc và các chất gây kích ứng môi trường khác (xem Mục VI.A.5). 4. Chảy dịch mũi sau (PND) (xem Chương 55). Điều trị bằng sự kết hợp thuốc kháng histamine và thuốc thông mũi có hiệu quả ở hơn 50% người không hút thuốc mắc PND và ho mãn tính. [SOR B ] 5. Trẻ em: Bệnh lý tiềm ẩn cần được điều trị. Nếu nghi ngờ ho có nguyên nhân tâm lý, nên xem xét việc giới thiệu trẻ và gia đình đến tư vấn tâm lý. Trẻ em có dị tật mạch máu nên được giới thiệu đến bác sĩ phẫu thuật mạch máu."
+            "text": "3. Hút thuốc và các chất gây kích ứng môi trường khác (xem Mục VI.A.). 4. Chảy dịch mũi sau (PND) (xem Chương 55). Điều trị bằng sự kết hợp thuốc kháng histamine và thuốc thông mũi có hiệu quả ở hơn 50% người không hút thuốc mắc PND và ho mãn tính. [SOR B ] 5. Trẻ em: Bệnh lý tiềm ẩn cần được điều trị. Nếu nghi ngờ ho có nguyên nhân tâm lý, nên xem xét việc giới thiệu trẻ và gia đình đến tư vấn tâm lý. Trẻ em có dị tật mạch máu nên được giới thiệu đến bác sĩ phẫu thuật mạch máu."
           },
           {
             "type": "paragraph",
@@ -3485,7 +3485,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "2. Thuốc. Ở những người có triệu chứng nặng hơn hoặc tổn thương không đáp ứng với các biện pháp không dùng thuốc (Mục VI.A.1), một hoặc kết hợp các loại thuốc sau đây có thể có lợi. a. Thuốc bôi ngoài da (1) Corticosteroid (SOR C ) (Bảng 14–2) (a) Hiệu quả và tác dụng phụ của corticosteroid bôi ngoài da phụ thuộc vào một số yếu tố, bao gồm độ mạnh của steroid (từ nhóm 1 đến 7, trong đó 1 biểu thị mạnh nhất), độ mạnh của tá dược (thuốc mỡ > kem > dung dịch), vùng giải phẫu (đối với một loại thuốc nhất định, khả năng thẩm thấu cao nhất xảy ra ở mặt và háng, thấp nhất ở lòng bàn tay và lòng bàn chân), và độ dày của tổn thương (các mảng dày hơn khó điều trị hơn các tổn thương mỏng hơn)."
+            "text": "2. Thuốc. Ở những người có triệu chứng nặng hơn hoặc tổn thương không đáp ứng với các biện pháp không dùng thuốc (Mục VI.A.), một hoặc kết hợp các loại thuốc sau đây có thể có lợi. a. Thuốc bôi ngoài da (1) Corticosteroid (SOR C ) (Bảng 14–2) (a) Hiệu quả và tác dụng phụ của corticosteroid bôi ngoài da phụ thuộc vào một số yếu tố, bao gồm độ mạnh của steroid (từ nhóm 1 đến 7, trong đó 1 biểu thị mạnh nhất), độ mạnh của tá dược (thuốc mỡ > kem > dung dịch), vùng giải phẫu (đối với một loại thuốc nhất định, khả năng thẩm thấu cao nhất xảy ra ở mặt và háng, thấp nhất ở lòng bàn tay và lòng bàn chân), và độ dày của tổn thương (các mảng dày hơn khó điều trị hơn các tổn thương mỏng hơn)."
           }
         ]
       },
@@ -3551,11 +3551,11 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s14",
         "code": "2.14",
-        "title": "Triệu chứng Tim mạch & Hô hấp (Đau ngực, Ho, Khó thở, Hồi hộp, Ngất, Khò khè) — Mục 14",
+        "title": "Phần VI.A.1), cũng như tránh các chất gây kích ứng và các tác nhân",
         "blocks": [
           {
             "type": "subheading",
-            "text": "Phần VI.A.1), cũng như tránh các chất gây kích ứng và các tác nhân gây bệnh cụ thể. (SOR C ) b."
+            "text": "Phần VI.A.), cũng như tránh các chất gây kích ứng và các tác nhân gây bệnh cụ thể. (SOR C ) b."
           },
           {
             "type": "paragraph",
@@ -3583,15 +3583,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Viêm da tiếp xúc mãn tính (tổn thương khô, đóng vảy, dày) có thể được điều trị bằng chất làm mềm da (Mục VI.A.1) và corticosteroid bôi tại chỗ (Mục VI.A.2.a.(1) và Bảng 14–2). 3. Ghẻ và chấy rận — để biết chi tiết về cách điều trị, xem Chương 7. 4. Viêm da mạn tính đơn giản. Điều trị bao gồm quản lý các rối loạn tâm trạng tiềm ẩn (Chương 89, 92 và 94), và giáo dục bệnh nhân về chu kỳ ngứa-gãi và 14: VIÊM DA VÀ CÁC BỆNH DA NGỨA KHÁC 101 các cách để kiểm soát nó (xem Phần VI.A)."
+            "text": "Viêm da tiếp xúc mãn tính (tổn thương khô, đóng vảy, dày) có thể được điều trị bằng chất làm mềm da (Mục VI.A.) và corticosteroid bôi tại chỗ (Mục VI.A.2.a.(1) và Bảng 14–2). 3. Ghẻ và chấy rận — để biết chi tiết về cách điều trị, xem Chương 7. 4. Viêm da mạn tính đơn giản. Điều trị bao gồm quản lý các rối loạn tâm trạng tiềm ẩn (Chương 89, 92 và 94), và giáo dục bệnh nhân về chu kỳ ngứa-gãi và 14: VIÊM DA VÀ CÁC BỆNH DA NGỨA KHÁC 101 các cách để kiểm soát nó (xem Phần VI.A)."
           },
           {
             "type": "paragraph",
-            "text": "Ngoài ra, có thể sử dụng thuốc chống ngứa bôi ngoài da và toàn thân cùng các biện pháp chung để làm giảm các triệu chứng. 5. Bệnh lichen phẳng nên được điều trị bằng các biện pháp chung (Mục VI.A) và corticosteroid tại chỗ (Mục VI.A.2.a. (1) và Bảng 14–2). Gel steroid (ví dụ: fluocinonide 0,05% bôi 2 lần mỗi ngày) có thể hiệu quả đối với các tổn thương trong miệng. 6. Da khô (xerosis). Loại bỏ các yếu tố làm trầm trọng thêm (ví dụ: một số loại thuốc) là một khía cạnh thiết yếu của điều trị. Dưỡng ẩm và làm mềm da tốt (như đã nêu trong Phần VI.A.1) giúp giảm các triệu chứng. 7. Bệnh chàm tổ ong."
+            "text": "Ngoài ra, có thể sử dụng thuốc chống ngứa bôi ngoài da và toàn thân cùng các biện pháp chung để làm giảm các triệu chứng. 5. Bệnh lichen phẳng nên được điều trị bằng các biện pháp chung (Mục VI.A) và corticosteroid tại chỗ (Mục VI.A.2.a. (1) và Bảng 14–2). Gel steroid (ví dụ: fluocinonide 0,05% bôi 2 lần mỗi ngày) có thể hiệu quả đối với các tổn thương trong miệng. 6. Da khô (xerosis). Loại bỏ các yếu tố làm trầm trọng thêm (ví dụ: một số loại thuốc) là một khía cạnh thiết yếu của điều trị. Dưỡng ẩm và làm mềm da tốt (như đã nêu trong Phần VI.A.) giúp giảm các triệu chứng. 7. Bệnh chàm tổ ong."
           },
           {
             "type": "paragraph",
-            "text": "Điều trị không dùng thuốc bao gồm sử dụng chất tẩy rửa nhẹ và chất thay thế xà phòng, đeo găng tay bảo hộ và tránh các chất gây kích ứng da tay đã biết. Dung dịch Burrow (Mục VI.B.2) có thể giúp cải thiện các tổn thương bọng nước. Corticosteroid bôi tại chỗ có hiệu lực trung bình và cao có thể được sử dụng cho các đợt bùng phát (Mục VI.A.2.a.(1) và Bảng 14–2). Steroid đường uống (Mục VI.A.2.b.(2)) có thể có lợi cho các triệu chứng nặng hơn hoặc cấp tính."
+            "text": "Điều trị không dùng thuốc bao gồm sử dụng chất tẩy rửa nhẹ và chất thay thế xà phòng, đeo găng tay bảo hộ và tránh các chất gây kích ứng da tay đã biết. Dung dịch Burrow (Mục VI.B.) có thể giúp cải thiện các tổn thương bọng nước. Corticosteroid bôi tại chỗ có hiệu lực trung bình và cao có thể được sử dụng cho các đợt bùng phát (Mục VI.A.2.a.(1) và Bảng 14–2). Steroid đường uống (Mục VI.A.2.b.(2)) có thể có lợi cho các triệu chứng nặng hơn hoặc cấp tính."
           },
           {
             "type": "paragraph",
@@ -3622,7 +3622,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s15",
         "code": "2.15",
-        "title": "Triệu chứng Tim mạch & Hô hấp (Đau ngực, Ho, Khó thở, Hồi hộp, Ngất, Khò khè) — Phần 15",
+        "title": "Trong trường hợp nặng hơn, người lớn có thể xoa bóp các loại kem",
         "blocks": [
           {
             "type": "paragraph",
@@ -4964,7 +4964,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s29",
         "code": "2.29",
-        "title": "Triệu chứng Tim mạch & Hô hấp (Đau ngực, Ho, Khó thở, Hồi hộp, Ngất, Khò khè) — Phần 29",
+        "title": "Bắp chân đau, phù nề, dấu hiệu Homan dương tính (THỂ DỤC) –“Thở hổn",
         "blocks": [
           {
             "type": "subheading",
@@ -5095,7 +5095,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Triệu chứng Thần kinh, Tâm thần & Ngũ quan (Đau đầu, Chóng mặt, Mất ngủ, Mắt đỏ, Tai Mũi Họng)",
+        "title": "141 21: Chứng Khó Tiểu Ở Phụ Nữ",
         "blocks": [
           {
             "type": "paragraph",
@@ -5154,7 +5154,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s2",
         "code": "3.2",
-        "title": "Triệu chứng Thần kinh, Tâm thần & Ngũ quan (Đau đầu, Chóng mặt, Mất ngủ, Mắt đỏ, Tai Mũi Họng) — Phần 2",
+        "title": "Sử dụng định nghĩa nhiễm khuẩn niệu đáng kể là ≥102 vi khuẩn thuộc",
         "blocks": [
           {
             "type": "paragraph",
@@ -5170,7 +5170,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Cấy nước tiểu được chỉ định trong các trường hợp sau: a. Nếu nghi ngờ viêm bàng quang do vi khuẩn cấp tính, nhưng các triệu chứng lâm sàng và xét nghiệm nước tiểu không cho thấy dấu hiệu bất thường nào khác. Chẩn đoán đang được đề cập. b. Nếu bệnh nhân có các triệu chứng và dấu hiệu của nhiễm trùng đường tiết niệu trên hoặc nhiễm trùng đường tiết niệu phức tạp (xem Mục II.C). c. Hai đến bốn ngày sau khi bệnh nhân hoàn thành điều trị nhiễm trùng đường tiết niệu phức tạp. d. Sau khi bệnh nhân tự dùng kháng sinh (xem Mục VI.A.2)."
+            "text": "1. Cấy nước tiểu được chỉ định trong các trường hợp sau: a. Nếu nghi ngờ viêm bàng quang do vi khuẩn cấp tính, nhưng các triệu chứng lâm sàng và xét nghiệm nước tiểu không cho thấy dấu hiệu bất thường nào khác. Chẩn đoán đang được đề cập. b. Nếu bệnh nhân có các triệu chứng và dấu hiệu của nhiễm trùng đường tiết niệu trên hoặc nhiễm trùng đường tiết niệu phức tạp (xem Mục II.C). c. Hai đến bốn ngày sau khi bệnh nhân hoàn thành điều trị nhiễm trùng đường tiết niệu phức tạp. d. Sau khi bệnh nhân tự dùng kháng sinh (xem Mục VI.A.)."
           },
           {
             "type": "paragraph",
@@ -5296,7 +5296,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s4",
         "code": "3.4",
-        "title": "Triệu chứng Thần kinh, Tâm thần & Ngũ quan (Đau đầu, Chóng mặt, Mất ngủ, Mắt đỏ, Tai Mũi Họng) — Phần 4",
+        "title": "Sốt, chóng mặt, buồn nôn và nôn có thể xảy ra với viêm tai giữa cấp",
         "blocks": [
           {
             "type": "paragraph",
@@ -5687,7 +5687,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s9",
         "code": "3.9",
-        "title": "Triệu chứng Thần kinh, Tâm thần & Ngũ quan (Đau đầu, Chóng mặt, Mất ngủ, Mắt đỏ, Tai Mũi Họng) — Phần 9",
+        "title": "Việc điều trị không nên bắt đầu cho đến khi trẻ khoảng 7 tuổi, trừ",
         "blocks": [
           {
             "type": "paragraph",
@@ -5750,7 +5750,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "Mục IV.B.1), núm vú bị nứt FTT bất đối xứng Không có"
+            "text": "Mục IV.B.), núm vú bị nứt FTT bất đối xứng Không có"
           },
           {
             "type": "paragraph",
@@ -5802,7 +5802,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "X-quang xác định tuổi xương xứng (xem Mục IV.B.2), khám bình thường Suy dinh dưỡng thể Symmetric FTT, normal X-quang xác định tuổi xương đối xứng, khám bình thường, dậy thì muộn Gan lách Hepatosplenomegaly, Nồng độ kháng thể virus, xét nghiệm nước to, viêm màng mạch võng mạc tiểu tìm CMV ACTH, hormone adrenocorticotropic; ANA, kháng thể kháng nhân; BUN, nitơ urê máu; CBC, xét nghiệm công thức máu toàn phần; CMV, cytomegalovirus; CT, chụp cắt lớp vi tính; CXR, chụp X-quang ngực; ECG, điện tâm đồ; ESR, tốc độ lắng máu; FTT, suy dinh dưỡng; HIV, virus gây suy giảm miễn dịch ở người; KUB, chụp X-quang bụng thường quy thận/niệu quản/bàng quang; LFTs, xét nghiệm chức năng gan; MRI, chụp cộng hưởng từ; PTH, hormone tuyến cận giáp; PPD, dẫn xuất protein tinh khiết (xét nghiệm lao); TSH, hormone kích thích tuyến giáp; UA, xét nghiệm nước tiểu; US, siêu âm; UTI, nhiễm trùng đường tiết niệu."
+            "text": "X-quang xác định tuổi xương xứng (xem Mục IV.B.), khám bình thường Suy dinh dưỡng thể Symmetric FTT, normal X-quang xác định tuổi xương đối xứng, khám bình thường, dậy thì muộn Gan lách Hepatosplenomegaly, Nồng độ kháng thể virus, xét nghiệm nước to, viêm màng mạch võng mạc tiểu tìm CMV ACTH, hormone adrenocorticotropic; ANA, kháng thể kháng nhân; BUN, nitơ urê máu; CBC, xét nghiệm công thức máu toàn phần; CMV, cytomegalovirus; CT, chụp cắt lớp vi tính; CXR, chụp X-quang ngực; ECG, điện tâm đồ; ESR, tốc độ lắng máu; FTT, suy dinh dưỡng; HIV, virus gây suy giảm miễn dịch ở người; KUB, chụp X-quang bụng thường quy thận/niệu quản/bàng quang; LFTs, xét nghiệm chức năng gan; MRI, chụp cộng hưởng từ; PTH, hormone tuyến cận giáp; PPD, dẫn xuất protein tinh khiết (xét nghiệm lao); TSH, hormone kích thích tuyến giáp; UA, xét nghiệm nước tiểu; US, siêu âm; UTI, nhiễm trùng đường tiết niệu."
           },
           {
             "type": "paragraph",
@@ -6300,7 +6300,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s16",
         "code": "3.16",
-        "title": "Triệu chứng Thần kinh, Tâm thần & Ngũ quan (Đau đầu, Chóng mặt, Mất ngủ, Mắt đỏ, Tai Mũi Họng) — Phần 16",
+        "title": "Có thể thấy hiện tượng vôi hóa mô mềm lạc chỗ trong trường hợp tăng",
         "blocks": [
           {
             "type": "subheading",
@@ -6545,7 +6545,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s19",
         "code": "3.19",
-        "title": "Triệu chứng Thần kinh, Tâm thần & Ngũ quan (Đau đầu, Chóng mặt, Mất ngủ, Mắt đỏ, Tai Mũi Họng) — Phần 19",
+        "title": "BẢNG 28–1",
         "blocks": [
           {
             "type": "paragraph",
@@ -7103,7 +7103,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mụn cóc sinh dục do virus papilloma ở người (HPV), thường gặp nhất là các serotype 6 và 11, là bệnh lây truyền qua đường tình dục phổ biến nhất, mặc dù bệnh này cũng có thể lây truyền không qua đường tình dục. Mụn cóc sinh dục thường gặp nhất trong độ tuổi sinh sản, thường liên quan đến các bệnh lây truyền qua đường tình dục (STD) khác, và có thể phát triển nhanh chóng khi mang thai, nhiễm HIV hoặc sử dụng corticosteroid. 2. Giang mai thứ phát kèm u nhú sinh dục (xem Mục II.A.2)."
+            "text": "Mụn cóc sinh dục do virus papilloma ở người (HPV), thường gặp nhất là các serotype 6 và 11, là bệnh lây truyền qua đường tình dục phổ biến nhất, mặc dù bệnh này cũng có thể lây truyền không qua đường tình dục. Mụn cóc sinh dục thường gặp nhất trong độ tuổi sinh sản, thường liên quan đến các bệnh lây truyền qua đường tình dục (STD) khác, và có thể phát triển nhanh chóng khi mang thai, nhiễm HIV hoặc sử dụng corticosteroid. 2. Giang mai thứ phát kèm u nhú sinh dục (xem Mục II.A.)."
           },
           {
             "type": "paragraph",
@@ -7293,7 +7293,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s27",
         "code": "3.27",
-        "title": "Triệu chứng Thần kinh, Tâm thần & Ngũ quan (Đau đầu, Chóng mặt, Mất ngủ, Mắt đỏ, Tai Mũi Họng) — Phần 27",
+        "title": "Sự phát tán virus tối đa ở HSV-1 hoặc -2 xảy ra trong vòng 24 giờ",
         "blocks": [
           {
             "type": "paragraph",
@@ -7794,7 +7794,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s34",
         "code": "3.34",
-        "title": "Triệu chứng Thần kinh, Tâm thần & Ngũ quan (Đau đầu, Chóng mặt, Mất ngủ, Mắt đỏ, Tai Mũi Họng): Những Điểm Chính",
+        "title": "Triệu chứng Thần kinh, Tâm thần & Ngũ quan (Đau đầu, Chóng mặt, Mất ngủ, Mắt đỏ, Tai Mũi Họng): Những Điểm Chính (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -7876,7 +7876,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay)",
+        "title": "HÌNH 33–2",
         "blocks": [
           {
             "type": "paragraph",
@@ -8006,7 +8006,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s3",
         "code": "4.3",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay) — Phần 3",
+        "title": "Điều trị bảo tồn không hiệu quả",
         "blocks": [
           {
             "type": "paragraph",
@@ -8705,7 +8705,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s12",
         "code": "4.12",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay) — Phần 12",
+        "title": "Tiền sử tiểu ra máu Khám lâm sàng và xét nghiệm nước tiểu cho kết",
         "blocks": [
           {
             "type": "paragraph",
@@ -9168,7 +9168,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s17",
         "code": "4.17",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay) — Phần 17",
+        "title": "Trẻ sơ sinh bị vàng da Trẻ sơ sinh dưới 24 giờ tuổi Trẻ sơ sinh",
         "blocks": [
           {
             "type": "paragraph",
@@ -9227,7 +9227,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s18",
         "code": "4.18",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay) — Phần 18",
+        "title": "Vàng da kéo dài hơn một tuần có độ nhạy gần 90% trong việc phát",
         "blocks": [
           {
             "type": "paragraph",
@@ -9322,7 +9322,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s19",
         "code": "4.19",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay): Những Điểm Chính",
+        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay): Những Điểm Chính (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -9729,7 +9729,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s24",
         "code": "4.24",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay) — Phần 24",
+        "title": "A B Dây chằng bên (không dính vào bao khớp) ligament (not attached",
         "blocks": [
           {
             "type": "paragraph",
@@ -9919,7 +9919,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các bài tập tăng cường cơ tứ đầu (xem Phần VI.A.1.b) cũng rất có lợi. 3. Đứt gân bánh chè hoặc gân cơ tứ đầu. Đứt hoàn toàn cần phẫu thuật sửa chữa; rách một phần được điều trị như tổn thương dây chằng (xem Phần VI.A.1). C. Viêm bao hoạt dịch 1."
+            "text": "Các bài tập tăng cường cơ tứ đầu (xem Phần VI.A.1.b) cũng rất có lợi. 3. Đứt gân bánh chè hoặc gân cơ tứ đầu. Đứt hoàn toàn cần phẫu thuật sửa chữa; rách một phần được điều trị như tổn thương dây chằng (xem Phần VI.A.). C. Viêm bao hoạt dịch 1."
           },
           {
             "type": "paragraph",
@@ -10368,7 +10368,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s33",
         "code": "4.33",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay) — Phần 33",
+        "title": "Đặc biệt ở những bệnh nhân nghi ngờ mắc bệnh mạch máu hoặc thần",
         "blocks": [
           {
             "type": "paragraph",
@@ -10447,7 +10447,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s34",
         "code": "4.34",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay): Những Điểm Chính",
+        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay): Những Điểm Chính (tiếp 3)",
         "blocks": [
           {
             "type": "paragraph",
@@ -10526,7 +10526,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s35",
         "code": "4.35",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay) — Phần 35",
+        "title": "Bảng 43–2. Các Loại Thuốc Có Thể Ảnh Hưởng Xấu Đến Các Xét Nghiệm",
         "blocks": [
           {
             "type": "paragraph",
@@ -10593,7 +10593,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s36",
         "code": "4.36",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay) — Phần 36",
+        "title": "Hầu hết các bệnh nhân được khám tại các cơ sở chăm sóc sức khỏe ban",
         "blocks": [
           {
             "type": "paragraph",
@@ -10660,7 +10660,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s37",
         "code": "4.37",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay) — Phần 37",
+        "title": "Chứng vẹo cột sống, thường hiếm gặp ở nữ giới trẻ tuổi, gây đau",
         "blocks": [
           {
             "type": "paragraph",
@@ -11059,7 +11059,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s42",
         "code": "4.42",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay): Những Điểm Chính",
+        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay): Những Điểm Chính (tiếp 4)",
         "blocks": [
           {
             "type": "paragraph",
@@ -11130,7 +11130,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s43",
         "code": "4.43",
-        "title": "Triệu chứng Cơ xương khớp, Da liễu & Chấn thương (Đau lưng, Khớp, Gãy xương, Viêm da, Mề đay) — Phần 43",
+        "title": "Bệnh này thường xảy ra ở nam giới trên 40 tuổi, có liên quan đến",
         "blocks": [
           {
             "type": "paragraph",
@@ -11375,7 +11375,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em)",
+        "title": "Bảng 47–2. Các Thuốc Gây Buồn Nôn Và Nôn Mửa",
         "blocks": [
           {
             "type": "paragraph",
@@ -12015,7 +12015,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s9",
         "code": "5.9",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Mục 9",
+        "title": "Bảng 49–4. Phương Pháp Tiếp Cận Dựa Trên Rủi Ro Trong Điều Trị",
         "blocks": [
           {
             "type": "subheading",
@@ -12241,7 +12241,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nên xem xét chọc dò tủy sống trước khi điều trị kháng sinh theo kinh nghiệm (xem Phần VI.B.4). Nhiễm virus đã được xác định làm giảm khả năng nhiễm trùng do vi khuẩn nghiêm trọng (thường là nhiễm trùng đường tiết niệu) ở nhóm tuổi này từ một nửa đến một phần ba nhưng không loại trừ hoàn toàn. 3. Trẻ em bị sốt không có dấu hiệu khu trú, từ 3 tháng tuổi trở lên, có thể được theo dõi ngoại trú nếu người chăm sóc đáng tin cậy và trẻ có thể được tái khám trong vòng 24 đến 48 giờ. 4. Nếu trẻ được điều trị theo kinh nghiệm, nên dùng ceftriaxone (Rocephin) tiêm bắp với liều 50 mg/kg mỗi ngày một lần, tối đa 1 g."
+            "text": "Nên xem xét chọc dò tủy sống trước khi điều trị kháng sinh theo kinh nghiệm (xem Phần VI.B.). Nhiễm virus đã được xác định làm giảm khả năng nhiễm trùng do vi khuẩn nghiêm trọng (thường là nhiễm trùng đường tiết niệu) ở nhóm tuổi này từ một nửa đến một phần ba nhưng không loại trừ hoàn toàn. 3. Trẻ em bị sốt không có dấu hiệu khu trú, từ 3 tháng tuổi trở lên, có thể được theo dõi ngoại trú nếu người chăm sóc đáng tin cậy và trẻ có thể được tái khám trong vòng 24 đến 48 giờ. 4. Nếu trẻ được điều trị theo kinh nghiệm, nên dùng ceftriaxone (Rocephin) tiêm bắp với liều 50 mg/kg mỗi ngày một lần, tối đa 1 g."
           },
           {
             "type": "paragraph",
@@ -12387,7 +12387,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "5. Dính ruột được chẩn đoán ở 25% phụ nữ mắc CPP, nhưng vai trò gây bệnh của chúng vẫn còn gây tranh cãi. Đau do dính ruột xảy ra ở 2,9 phụ nữ trên 100 ca phẫu thuật, với nguy cơ bị ảnh hưởng bởi vị trí phẫu thuật - đại tràng và trực tràng có tỷ lệ mắc cao nhất, tiếp theo là buồng trứng. Tỷ lệ dính ruột sau phẫu thuật dường như không khác biệt giữa phẫu thuật mở bụng và phẫu thuật nội soi. 6. Uterine leiomyomas thường không có triệu chứng, nhưng có thể là nguyên nhân gây CPP (xem Mục II.A.4). 7. Đau do tâm lý."
+            "text": "5. Dính ruột được chẩn đoán ở 25% phụ nữ mắc CPP, nhưng vai trò gây bệnh của chúng vẫn còn gây tranh cãi. Đau do dính ruột xảy ra ở 2,9 phụ nữ trên 100 ca phẫu thuật, với nguy cơ bị ảnh hưởng bởi vị trí phẫu thuật - đại tràng và trực tràng có tỷ lệ mắc cao nhất, tiếp theo là buồng trứng. Tỷ lệ dính ruột sau phẫu thuật dường như không khác biệt giữa phẫu thuật mở bụng và phẫu thuật nội soi. 6. Uterine leiomyomas thường không có triệu chứng, nhưng có thể là nguyên nhân gây CPP (xem Mục II.A.). 7. Đau do tâm lý."
           },
           {
             "type": "paragraph",
@@ -12410,7 +12410,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s14",
         "code": "5.14",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Mục 14",
+        "title": "Bảng 51–1. Kết Quả Nghiên Cứu Về Các Nguyên Nhân Thường Gặp Gây Đau",
         "blocks": [
           {
             "type": "subheading",
@@ -13259,7 +13259,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s25",
         "code": "5.25",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Phần 25",
+        "title": "Một dấu hiệu quan trọng có thể giúp phân biệt viêm kết mạc do virus",
         "blocks": [
           {
             "type": "subheading",
@@ -13354,7 +13354,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s26",
         "code": "5.26",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Phần 26",
+        "title": "Thuốc gây tê tại chỗ tác dụng ngắn (ví dụ",
         "blocks": [
           {
             "type": "paragraph",
@@ -13528,7 +13528,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s28",
         "code": "5.28",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Phần 28",
+        "title": "Viêm mũi vận mạch trong thai kỳ thường xảy ra nhất từ tam cá nguyệt",
         "blocks": [
           {
             "type": "paragraph",
@@ -13801,7 +13801,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "1. Làm ẩm không khí bằng hơi nước mát và tăng lượng nước uống giúp làm loãng dịch mũi. chất tiết. 2. Thuốc thông mũi dạng uống hoặc sử dụng ngắn hạn (3-5 ngày) thuốc thông mũi tại chỗ (xem Mục VI.A.2) giúp giảm nghẹt mũi và phù niêm mạc có thể làm tắc nghẽn lỗ thông xoang. 3. Sự kết hợp giữa thuốc thông mũi và thuốc kháng histamine đường uống (Mục VI.B.2.c) có thể hữu ích cho bệnh nhân mắc viêm mũi dị ứng. 4. Guaifenesin ở liều cao (1200 mg hai lần mỗi ngày) có thể làm loãng dịch tiết đặc và Do đó, thúc đẩy quá trình dẫn lưu xoang. 5. Nên rửa mũi bằng dung dịch nước muối sinh lý để làm loãng dịch tiết."
+            "text": "1. Làm ẩm không khí bằng hơi nước mát và tăng lượng nước uống giúp làm loãng dịch mũi. chất tiết. 2. Thuốc thông mũi dạng uống hoặc sử dụng ngắn hạn (3-5 ngày) thuốc thông mũi tại chỗ (xem Mục VI.A.) giúp giảm nghẹt mũi và phù niêm mạc có thể làm tắc nghẽn lỗ thông xoang. 3. Sự kết hợp giữa thuốc thông mũi và thuốc kháng histamine đường uống (Mục VI.B.2.c) có thể hữu ích cho bệnh nhân mắc viêm mũi dị ứng. 4. Guaifenesin ở liều cao (1200 mg hai lần mỗi ngày) có thể làm loãng dịch tiết đặc và Do đó, thúc đẩy quá trình dẫn lưu xoang. 5. Nên rửa mũi bằng dung dịch nước muối sinh lý để làm loãng dịch tiết."
           },
           {
             "type": "paragraph",
@@ -14018,7 +14018,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phẫu thuật dẫn lưu, cắt bỏ tinh hoàn, hoặc cả hai được chỉ định khi viêm mào tinh hoàn nặng dẫn đến hình thành áp xe. e. Tham khảo ý kiến bác sĩ tiết niệu và thăm dò phẫu thuật được chỉ định khi chẩn đoán không rõ ràng hoặc nếu nghi ngờ xoắn tinh hoàn (xem Phần VI.A.3). 2. Cơn đau do viêm tinh hoàn có thể được điều trị tương tự như viêm mào tinh hoàn (xem Mục 2). VI.A.1.a). 3. Xoắn tinh hoàn a. Nếu xác nhận xoắn tinh hoàn hoặc có nghi ngờ lâm sàng cao, cần chuyển bệnh nhân đến phẫu thuật ngay lập tức."
+            "text": "Phẫu thuật dẫn lưu, cắt bỏ tinh hoàn, hoặc cả hai được chỉ định khi viêm mào tinh hoàn nặng dẫn đến hình thành áp xe. e. Tham khảo ý kiến bác sĩ tiết niệu và thăm dò phẫu thuật được chỉ định khi chẩn đoán không rõ ràng hoặc nếu nghi ngờ xoắn tinh hoàn (xem Phần VI.A.). 2. Cơn đau do viêm tinh hoàn có thể được điều trị tương tự như viêm mào tinh hoàn (xem Mục 2). VI.A.1.a). 3. Xoắn tinh hoàn a. Nếu xác nhận xoắn tinh hoàn hoặc có nghi ngờ lâm sàng cao, cần chuyển bệnh nhân đến phẫu thuật ngay lập tức."
           },
           {
             "type": "paragraph",
@@ -14259,7 +14259,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "4. IM a. Chín mươi lăm phần trăm bệnh nhân mắc IM hồi phục mà không gặp biến chứng, và điều trị hỗ trợ là đủ. Liệu pháp này bao gồm tránh các môn thể thao tiếp xúc hoặc nâng vật nặng trong 2 đến 3 tuần đầu tiên của bệnh (đặc biệt nếu bệnh nhân bị lách to), nghỉ ngơi đầy đủ và thuốc giảm đau (xem Phần VI.B.3). Những người được đánh giá một tháng sau khi chẩn đoán cần phải hết sốt, đủ nước và không có triệu chứng, không bị gan to hoặc lách to trước khi được phép dần dần trở lại thi đấu (SOR C ). b. Có thể cần dùng corticosteroid trong các trường hợp sau: tắc nghẽn đường thở sắp xảy ra, viêm gan nặng, giảm tiểu cầu, thiếu máu tán huyết hoặc giảm bạch cầu hạt."
+            "text": "4. IM a. Chín mươi lăm phần trăm bệnh nhân mắc IM hồi phục mà không gặp biến chứng, và điều trị hỗ trợ là đủ. Liệu pháp này bao gồm tránh các môn thể thao tiếp xúc hoặc nâng vật nặng trong 2 đến 3 tuần đầu tiên của bệnh (đặc biệt nếu bệnh nhân bị lách to), nghỉ ngơi đầy đủ và thuốc giảm đau (xem Phần VI.B.). Những người được đánh giá một tháng sau khi chẩn đoán cần phải hết sốt, đủ nước và không có triệu chứng, không bị gan to hoặc lách to trước khi được phép dần dần trở lại thi đấu (SOR C ). b. Có thể cần dùng corticosteroid trong các trường hợp sau: tắc nghẽn đường thở sắp xảy ra, viêm gan nặng, giảm tiểu cầu, thiếu máu tán huyết hoặc giảm bạch cầu hạt."
           },
           {
             "type": "paragraph",
@@ -14270,7 +14270,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s38",
         "code": "5.38",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em): Những Điểm Chính",
+        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em): Những Điểm Chính (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -14357,7 +14357,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s39",
         "code": "5.39",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Phần 39",
+        "title": "Tình trạng suy giảm chức năng thần kinh xảy ra, hệ thần kinh tự chủ",
         "blocks": [
           {
             "type": "paragraph",
@@ -14448,7 +14448,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s40",
         "code": "5.40",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Phần 40",
+        "title": "Cần tiến hành đánh giá ngất do tim ở những bệnh nhân có hoạt động",
         "blocks": [
           {
             "type": "paragraph",
@@ -14997,7 +14997,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s47",
         "code": "5.47",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Mục 47",
+        "title": "Estrogen, dùng đường uống, đặt âm đạo hoặc bôi ngoài da, có thể",
         "blocks": [
           {
             "type": "paragraph",
@@ -15064,7 +15064,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s48",
         "code": "5.48",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Phần 48",
+        "title": "Viêm niệu đạo rất phổ biến, ảnh hưởng đến hơn bốn triệu nam giới",
         "blocks": [
           {
             "type": "paragraph",
@@ -15186,7 +15186,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s50",
         "code": "5.50",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Phần 50",
+        "title": "Ít nhất 5 bạch cầu trên mỗi trường nhìn phóng đại cao cho thấy sự",
         "blocks": [
           {
             "type": "paragraph",
@@ -15269,7 +15269,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s51",
         "code": "5.51",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Phần 51",
+        "title": "Ung thư tuyến tiền liệt giai đoạn tiến triển",
         "blocks": [
           {
             "type": "paragraph",
@@ -15439,7 +15439,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s53",
         "code": "5.53",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Phần 53",
+        "title": "Các loại hạt, hải sản, trứng, đậu nành và lúa mì nằm trong số những",
         "blocks": [
           {
             "type": "paragraph",
@@ -15644,7 +15644,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s56",
         "code": "5.56",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Phần 56",
+        "title": "Chảy máu âm đạo Chu kỳ kinh nguyệt (xem phần văn bản) (see text)",
         "blocks": [
           {
             "type": "paragraph",
@@ -15707,7 +15707,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s57",
         "code": "5.57",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em): Những Điểm Chính",
+        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em): Những Điểm Chính (tiếp 3)",
         "blocks": [
           {
             "type": "paragraph",
@@ -15833,7 +15833,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s59",
         "code": "5.59",
-        "title": "Triệu chứng Tiết niệu, Sinh dục & Huyết học (Thiếu máu, Khó tiểu, Tiểu máu, Phụ khoa, Sốt trẻ em) — Phần 59",
+        "title": "Giá trị dự đoán dương tính (PPV) phụ thuộc vào tỷ lệ mắc C",
         "blocks": [
           {
             "type": "paragraph",
@@ -16138,7 +16138,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim)",
+        "title": "PHẦN II. Các bệnh mãn tính",
         "blocks": [
           {
             "type": "subheading",
@@ -16391,7 +16391,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s4",
         "code": "6.4",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim) — Mục 4",
+        "title": "Trong kỷ nguyên HAART, các bệnh nhiễm trùng cơ hội và các biến",
         "blocks": [
           {
             "type": "paragraph",
@@ -16608,7 +16608,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s7",
         "code": "6.7",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim) — Mục 7",
+        "title": "Chia thành 4 liều bằng nhau hoặc 2 viên TMP-SMZ liều gấp đôi, uống",
         "blocks": [
           {
             "type": "paragraph",
@@ -16972,7 +16972,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s11",
         "code": "6.11",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim) — Phần 11",
+        "title": "Nó chưa được chứng minh là hiệu quả như liệu pháp thông thường",
         "blocks": [
           {
             "type": "paragraph",
@@ -17059,7 +17059,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s12",
         "code": "6.12",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim): Những Điểm Chính",
+        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim): Những Điểm Chính (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -17664,7 +17664,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s15",
         "code": "6.15",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim) — Mục 15",
+        "title": "Bệnh phổi tắc nghẽn mãn tính (COPD) là nguyên nhân gây tử vong đứng",
         "blocks": [
           {
             "type": "subheading",
@@ -17735,7 +17735,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s16",
         "code": "6.16",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim) — Phần 16",
+        "title": "Bảng 70–1. Phân Loại Mức Độ Nặng Của Copd Dựa Trên Fev1 Sau Khi",
         "blocks": [
           {
             "type": "subheading",
@@ -18177,7 +18177,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s22",
         "code": "6.22",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim) — Phần 22",
+        "title": "Nồng độ bilirubin liên hợp sẽ không tăng cao cho đến khi gan mất",
         "blocks": [
           {
             "type": "paragraph",
@@ -18256,7 +18256,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s23",
         "code": "6.23",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim) — Phần 23",
+        "title": "Phát hiện virus trong máu sau 24 tuần dự báo sự tồn tại dai dẳng",
         "blocks": [
           {
             "type": "paragraph",
@@ -18264,11 +18264,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phát hiện virus trong máu sau 24 tuần dự báo sự tồn tại dai dẳng của virus, và cần ngừng điều trị. 3. Điều trị xơ gan mật nguyên phát là axit ursodeoxycholic (UDCA), 13 đến 15 mg/kg/ngày.3 Tình trạng ngứa do xơ gan mật nguyên phát có thể được cải thiện bằng cholestyramine, 4 đến 16 g/ngày, chia liều và trộn với thức ăn hoặc nước trái cây trong mỗi bữa ăn.3 4. Bệnh nhiễm sắc tố sắt được điều trị khi có bằng chứng về tình trạng thừa sắt bằng một loại thuốc. Nồng độ ferritin huyết thanh được xác định."
+            "text": "Phát hiện virus trong máu sau 24 tuần dự báo sự tồn tại dai dẳng của virus, và cần ngừng điều trị. 3. Điều trị xơ gan mật nguyên phát là axit ursodeoxycholic (UDCA), 13 đến 15 mg/kg/ngày. Tình trạng ngứa do xơ gan mật nguyên phát có thể được cải thiện bằng cholestyramine, 4 đến 16 g/ngày, chia liều và trộn với thức ăn hoặc nước trái cây trong mỗi bữa ăn. 4. Bệnh nhiễm sắc tố sắt được điều trị khi có bằng chứng về tình trạng thừa sắt bằng một loại thuốc. Nồng độ ferritin huyết thanh được xác định."
           },
           {
             "type": "paragraph",
-            "text": "Việc lấy 500 mL máu mỗi tuần bằng phương pháp chích máu cho đến khi nồng độ hemoglobin thấp hơn 12 g/dL và nồng độ ferritin không cao hơn 50 ng/mL là có hiệu quả.3 5. Điều trị bệnh Wilson bằng D-penicillamine, 250 đến 500 mg uống 2 đến 4 lần mỗi ngày, bắt đầu với liều 250 mg mỗi ngày và tăng thêm 250 đến 500 mg mỗi ngày sau mỗi 4 đến 7 ngày, đến liều tối đa 1000 đến 1500 mg mỗi ngày chia làm 2 đến 4 lần uống. Sau 4 đến 6 tháng điều trị ban đầu, liều có thể giảm xuống 750 đến 1000 mg mỗi ngày chia làm 2 lần uống để duy trì suốt đời. (SOR B ) Trẻ em nên được dùng liều 20 mg/kg/ ngày chia làm 2 lần mỗi ngày."
+            "text": "Việc lấy 500 mL máu mỗi tuần bằng phương pháp chích máu cho đến khi nồng độ hemoglobin thấp hơn 12 g/dL và nồng độ ferritin không cao hơn 50 ng/mL là có hiệu quả. 5. Điều trị bệnh Wilson bằng D-penicillamine, 250 đến 500 mg uống 2 đến 4 lần mỗi ngày, bắt đầu với liều 250 mg mỗi ngày và tăng thêm 250 đến 500 mg mỗi ngày sau mỗi 4 đến 7 ngày, đến liều tối đa 1000 đến 1500 mg mỗi ngày chia làm 2 đến 4 lần uống. Sau 4 đến 6 tháng điều trị ban đầu, liều có thể giảm xuống 750 đến 1000 mg mỗi ngày chia làm 2 lần uống để duy trì suốt đời. (SOR B ) Trẻ em nên được dùng liều 20 mg/kg/ ngày chia làm 2 lần mỗi ngày."
           },
           {
             "type": "paragraph",
@@ -18319,7 +18319,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s24",
         "code": "6.24",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim) — Phần 24",
+        "title": "Bảng 72–1. Các Nguyên Nhân Thường Gặp Gây Suy Tim Với Chức Năng",
         "blocks": [
           {
             "type": "paragraph",
@@ -18398,11 +18398,11 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s25",
         "code": "6.25",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim) — Phần 25",
+        "title": "Bảng 72–2. Tiêu Chí Được Sử Dụng Để Chẩn Đoán Suy Tim Trong Các",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Các hoạt động này được tìm thấy ở mức độ cao ở bệnh nhân suy tim. Nồng độ cao của các peptide natritriuretic và endothelin tương quan với tình trạng suy tim nặng hơn và tỷ lệ tử vong cao hơn ở bệnh nhân suy tim. N-terminal-proBNP cũng có thể được đo và việc đo nồng độ này hoặc BNP rất hữu ích trong chẩn đoán suy tim (xem Phần II.C.1). II. Chẩn đoán. Chẩn đoán suy tim đòi hỏi trước tiên là nhận biết hội chứng lâm sàng dựa trên tập hợp các dấu hiệu và triệu chứng lâm sàng đặc trưng, và thứ hai là xác định bất thường cấu trúc tiềm ẩn của tim gây ra các triệu chứng đó."
+            "text": "Các hoạt động này được tìm thấy ở mức độ cao ở bệnh nhân suy tim. Nồng độ cao của các peptide natritriuretic và endothelin tương quan với tình trạng suy tim nặng hơn và tỷ lệ tử vong cao hơn ở bệnh nhân suy tim. N-terminal-proBNP cũng có thể được đo và việc đo nồng độ này hoặc BNP rất hữu ích trong chẩn đoán suy tim (xem Phần II.C.). II. Chẩn đoán. Chẩn đoán suy tim đòi hỏi trước tiên là nhận biết hội chứng lâm sàng dựa trên tập hợp các dấu hiệu và triệu chứng lâm sàng đặc trưng, và thứ hai là xác định bất thường cấu trúc tiềm ẩn của tim gây ra các triệu chứng đó."
           },
           {
             "type": "paragraph",
@@ -19086,7 +19086,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s33",
         "code": "6.33",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim) — Phần 33",
+        "title": "Bảng 73–12. Sa Sút Trí Nhớ Nhẹ, Vừa Và Nặng: Các Đặc Điểm Lâm Sàng",
         "blocks": [
           {
             "type": "paragraph",
@@ -19268,7 +19268,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s35",
         "code": "6.35",
-        "title": "Bệnh Mạn tính Chuyển hóa & Tim mạch (Mụn trứng cá, Hen, Tăng huyết áp, Đái tháo đường, Suy tim) — Mục 35",
+        "title": "Bảng 73–16. Nguyên Nhân Và Yếu Tố Làm Trầm Trọng Thêm Của Chứng Mất",
         "blocks": [
           {
             "type": "subheading",
@@ -19336,7 +19336,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp)",
+        "title": "Và chỉ một tỷ lệ rất nhỏ bệnh nhân thực sự sẽ cải thiện (rất hiếm",
         "blocks": [
           {
             "type": "paragraph",
@@ -19419,7 +19419,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s2",
         "code": "7.2",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Mục 2",
+        "title": "Bảng 73–19. Các Phương Pháp Tiếp Cận Hành Vi Hiệu Quả Trong Điều",
         "blocks": [
           {
             "type": "subheading",
@@ -19779,7 +19779,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s6",
         "code": "7.6",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Mục 6",
+        "title": "Bảng 74–4. Điều Chỉnh Liều Lượng Insulin Bằng Cách Tự Theo Dõi Với",
         "blocks": [
           {
             "type": "subheading",
@@ -19886,7 +19886,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s7",
         "code": "7.7",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 7",
+        "title": "Tăng lipid máu hỗn hợp (gia đình) là tình trạng cholesterol LDL và",
         "blocks": [
           {
             "type": "paragraph",
@@ -19977,7 +19977,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s8",
         "code": "7.8",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 8",
+        "title": "Tỷ lệ lipid tóm tắt hai hoặc nhiều giá trị lipid thành một con số",
         "blocks": [
           {
             "type": "subheading",
@@ -20297,7 +20297,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s12",
         "code": "7.12",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 12",
+        "title": "Bảng 75–7. Các Phác Đồ Điều Trị Thuốc Hiệu Quả Về Chi Phí Cho Tình",
         "blocks": [
           {
             "type": "subheading",
@@ -20360,7 +20360,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s13",
         "code": "7.13",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 13",
+        "title": "(iii) Pravastatin là loại statin duy nhất có sự bài tiết qua thận",
         "blocks": [
           {
             "type": "paragraph",
@@ -20467,7 +20467,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s14",
         "code": "7.14",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 14",
+        "title": "Ở tuổi trưởng thành, sự tích tụ cholesterol và mô xơ khiến mảng xơ",
         "blocks": [
           {
             "type": "paragraph",
@@ -20814,7 +20814,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s19",
         "code": "7.19",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 19",
+        "title": "Bảng 77–1. Xác Suất Trước Khi Kiểm Tra Bệnh Động Mạch Vành Theo",
         "blocks": [
           {
             "type": "subheading",
@@ -20976,7 +20976,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s21",
         "code": "7.21",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 21",
+        "title": "or fluid retention",
         "blocks": [
           {
             "type": "paragraph",
@@ -21075,7 +21075,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s22",
         "code": "7.22",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp): Những Điểm Chính",
+        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp): Những Điểm Chính (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -21834,7 +21834,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s31",
         "code": "7.31",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 31",
+        "title": "Nẹp gối bằng neoprene có phần khoét dành cho xương bánh chè có thể",
         "blocks": [
           {
             "type": "paragraph",
@@ -22636,7 +22636,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s41",
         "code": "7.41",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Mục 41",
+        "title": "Bảng 82–5. Thuốc Điều Trị Hoặc Phòng Ngừa Bệnh Loét Dạ Dày Tây",
         "blocks": [
           {
             "type": "subheading",
@@ -22707,7 +22707,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s42",
         "code": "7.42",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp): Những Điểm Chính",
+        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp): Những Điểm Chính (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -23130,7 +23130,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s47",
         "code": "7.47",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 47",
+        "title": "Theo định nghĩa, hội chứng thận hư cần có sự hiện diện của protein",
         "blocks": [
           {
             "type": "paragraph",
@@ -23221,7 +23221,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s48",
         "code": "7.48",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 48",
+        "title": "Tình trạng dinh dưỡng tối ưu",
         "blocks": [
           {
             "type": "paragraph",
@@ -23296,7 +23296,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s49",
         "code": "7.49",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 49",
+        "title": "BẢNG 84–2",
         "blocks": [
           {
             "type": "paragraph",
@@ -23355,7 +23355,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s50",
         "code": "7.50",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 50",
+        "title": "Hạ canxi máu",
         "blocks": [
           {
             "type": "paragraph",
@@ -23489,7 +23489,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s52",
         "code": "7.52",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Mục 52",
+        "title": "Bảng 85–3. Các Nguyên Nhân Có Thể Gây Ra Cơn Co Giật Tái Phát Dựa",
         "blocks": [
           {
             "type": "subheading",
@@ -23765,7 +23765,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s56",
         "code": "7.56",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 56",
+        "title": "Cho dù huyết áp trước biến cố được biết là bình thường hay không",
         "blocks": [
           {
             "type": "paragraph",
@@ -23844,7 +23844,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s57",
         "code": "7.57",
-        "title": "Bệnh Mạn tính Thần kinh, Cơ xương khớp & Thận (Sa sút trí tuệ, Rối loạn lipid, Loãng xương, Viêm khớp) — Phần 57",
+        "title": "Nghiên cứu về tăng huyết áp (LIFE) cho thấy giảm nguy cơ tương đối",
         "blocks": [
           {
             "type": "paragraph",
@@ -24266,7 +24266,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện)",
+        "title": "PHẦN III. Rối loạn tâm thần Lạm dụng rượu",
         "blocks": [
           {
             "type": "subheading",
@@ -25001,7 +25001,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s10",
         "code": "8.10",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện) — Phần 10",
+        "title": "(SOR A ) Chúng có hiệu quả tương đương với benzodiazepine trong",
         "blocks": [
           {
             "type": "paragraph",
@@ -25439,7 +25439,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s16",
         "code": "8.16",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện) — Phần 16",
+        "title": "Bảng 90–5. Chuyển Đổi Chế Phẩm Giải Phóng Tức Thì Thành Chế Phẩm",
         "blocks": [
           {
             "type": "paragraph",
@@ -25814,7 +25814,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s21",
         "code": "8.21",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện) — Mục 21",
+        "title": "91: Bạo Lực Gia Đình: Lạm Dụng Trẻ Em, Bạo Lực Trong Gia Đình Và",
         "blocks": [
           {
             "type": "subheading",
@@ -25901,7 +25901,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s22",
         "code": "8.22",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện) — Mục 22",
+        "title": "685 91: Bạo Lực Gia Đình: Lạm Dụng Trẻ Em, Bạo Lực Trong Gia Đình",
         "blocks": [
           {
             "type": "subheading",
@@ -25976,7 +25976,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s23",
         "code": "8.23",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện) — Mục 23",
+        "title": "687 91: Bạo Lực Gia Đình: Lạm Dụng Trẻ Em, Bạo Lực Trong Gia Đình",
         "blocks": [
           {
             "type": "subheading",
@@ -26099,7 +26099,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s24",
         "code": "8.24",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện): Những Điểm Chính",
+        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện): Những Điểm Chính (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -26237,7 +26237,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s26",
         "code": "8.26",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện) — Phần 26",
+        "title": "Rối loạn trầm cảm nặng (MDD) có thể được kích hoạt hoặc gây ra bởi",
         "blocks": [
           {
             "type": "paragraph",
@@ -26328,7 +26328,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s27",
         "code": "8.27",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện) — Phần 27",
+        "title": "(3) Nếu lo lắng là một thành phần chính của phức hợp triệu chứng",
         "blocks": [
           {
             "type": "paragraph",
@@ -26620,7 +26620,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s31",
         "code": "8.31",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện) — Phần 31",
+        "title": "Các yếu tố gây căng thẳng về thể chất như các bệnh do virus đồng",
         "blocks": [
           {
             "type": "paragraph",
@@ -26699,7 +26699,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s32",
         "code": "8.32",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện): Những Điểm Chính",
+        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện): Những Điểm Chính (tiếp 3)",
         "blocks": [
           {
             "type": "paragraph",
@@ -26972,7 +26972,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s35",
         "code": "8.35",
-        "title": "Rối loạn Tâm thần Ngoại trú (Trầm cảm, Lo âu, Lạm dụng rượu và Chất gây nghiện) — Phần 35",
+        "title": "Nếu chứng thể chất hóa là vỏ bọc của một rối loạn tâm thần khác",
         "blocks": [
           {
             "type": "paragraph",
@@ -27012,7 +27012,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai",
+        "title": "PHẦN IV. Sức khỏe sinh sản và biện pháp",
         "blocks": [
           {
             "type": "subheading",
@@ -27154,7 +27154,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s3",
         "code": "9.3",
-        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai — Phần 3",
+        "title": "Miếng dán giải phóng 150 g norelgestromin và 20 g ethinyl estradiol",
         "blocks": [
           {
             "type": "paragraph",
@@ -27233,7 +27233,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s4",
         "code": "9.4",
-        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai — Phần 4",
+        "title": "Mang thai là một chống chỉ định",
         "blocks": [
           {
             "type": "paragraph",
@@ -27367,7 +27367,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s6",
         "code": "9.6",
-        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai — Phần 6",
+        "title": "Bảng 96–3. Quy Trình Chẩn Đoán Vô Sinh Tóm Tắt: Các Xét Nghiệm Chẩn",
         "blocks": [
           {
             "type": "paragraph",
@@ -27517,7 +27517,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s8",
         "code": "9.8",
-        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai — Phần 8",
+        "title": "Bạo lực gia đình có thể bắt đầu hoặc leo thang trong thời kỳ mang",
         "blocks": [
           {
             "type": "paragraph",
@@ -27671,7 +27671,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Những người có nguy cơ cao dựa trên sàng lọc nên được đề nghị xét nghiệm chẩn đoán trong ba tháng đầu thai kỳ. d. Cung cấp các nghiên cứu chẩn đoán trước sinh sớm cho tất cả bệnh nhân có yếu tố nguy cơ di truyền (xem Phần II.A.6). Sinh thiết gai nhau (CVS) được thực hiện từ tuần thứ 9 đến tuần thứ 12 của thai kỳ, cho phép chấm dứt thai kỳ sớm hơn với ít biến chứng cho mẹ hơn."
+            "text": "Những người có nguy cơ cao dựa trên sàng lọc nên được đề nghị xét nghiệm chẩn đoán trong ba tháng đầu thai kỳ. d. Cung cấp các nghiên cứu chẩn đoán trước sinh sớm cho tất cả bệnh nhân có yếu tố nguy cơ di truyền (xem Phần II.A.). Sinh thiết gai nhau (CVS) được thực hiện từ tuần thứ 9 đến tuần thứ 12 của thai kỳ, cho phép chấm dứt thai kỳ sớm hơn với ít biến chứng cho mẹ hơn."
           },
           {
             "type": "paragraph",
@@ -27888,7 +27888,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s13",
         "code": "9.13",
-        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai: Những Điểm Chính",
+        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai: Những Điểm Chính (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -27959,7 +27959,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s14",
         "code": "9.14",
-        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai — Phần 14",
+        "title": "Chẩn đoán bao gồm nhiễm trùng đường tiết niệu (UTI), viêm vú và",
         "blocks": [
           {
             "type": "subheading",
@@ -28082,7 +28082,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s15",
         "code": "9.15",
-        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai — Mục 15",
+        "title": "Các chất tương tự prostaglandin cũng có thể được sử dụng riêng lẻ",
         "blocks": [
           {
             "type": "paragraph",
@@ -28378,7 +28378,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s19",
         "code": "9.19",
-        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai — Phần 19",
+        "title": "Những áp lực và căng thẳng thường xảy ra khi cá nhân và gia đình",
         "blocks": [
           {
             "type": "paragraph",
@@ -28469,7 +28469,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s20",
         "code": "9.20",
-        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai — Phần 20",
+        "title": "(3) Siêu âm Doppler mạch máu dương vật cung cấp hình ảnh siêu âm",
         "blocks": [
           {
             "type": "paragraph",
@@ -28651,7 +28651,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s22",
         "code": "9.22",
-        "title": "Sức khỏe Sinh sản, Thai kỳ, Chăm sóc Tiền sản và Biện pháp Tránh thai — Phần 22",
+        "title": "Điều này có thể làm tăng nguy cơ ung thư tuyến tiền liệt, và nam",
         "blocks": [
           {
             "type": "paragraph",
@@ -28782,7 +28782,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "(SOR B ) 2. Thuốc tác động toàn thân Bupropion với liều lượng từ 150 đến 300 mg/ngày đã cho thấy sự cải thiện đáng kể về khả năng đạt cực khoái ở một nhóm phụ nữ không bị trầm cảm. (SOR B ) 3. Các tác nhân cơ học Liệu pháp Eros (được thảo luận trong Phần III.G.3, điều trị FSAD) được cho là làm tăng khả năng đạt cực khoái của phụ nữ khi sử dụng thường xuyên (ba hoặc bốn lần mỗi tuần). (SOR B ) I. Rối loạn cực khoái ở nam giới Nguyên nhân phổ biến nhất gây chứng không đạt cực khoái ở nam giới là do sử dụng thuốc gây cản trở quá trình đạt cực khoái, đặc biệt là thuốc chống trầm cảm. Các chiến lược quản lý rối loạn tình dục liên quan đến thuốc chống trầm cảm được thảo luận bên dưới trong Phần III.L, Rối loạn tình dục liên quan đến thuốc chống trầm cảm. Các liệu pháp tâm lý tình dục, bao gồm các bài tập tự kích thích, có thể mang lại lợi ích cho một số nam giới. (SOR C )"
+            "text": "(SOR B ) 2. Thuốc tác động toàn thân Bupropion với liều lượng từ 150 đến 300 mg/ngày đã cho thấy sự cải thiện đáng kể về khả năng đạt cực khoái ở một nhóm phụ nữ không bị trầm cảm. (SOR B ) 3. Các tác nhân cơ học Liệu pháp Eros (được thảo luận trong Phần III.G., điều trị FSAD) được cho là làm tăng khả năng đạt cực khoái của phụ nữ khi sử dụng thường xuyên (ba hoặc bốn lần mỗi tuần). (SOR B ) I. Rối loạn cực khoái ở nam giới Nguyên nhân phổ biến nhất gây chứng không đạt cực khoái ở nam giới là do sử dụng thuốc gây cản trở quá trình đạt cực khoái, đặc biệt là thuốc chống trầm cảm. Các chiến lược quản lý rối loạn tình dục liên quan đến thuốc chống trầm cảm được thảo luận bên dưới trong Phần III.L, Rối loạn tình dục liên quan đến thuốc chống trầm cảm. Các liệu pháp tâm lý tình dục, bao gồm các bài tập tự kích thích, có thể mang lại lợi ích cho một số nam giới. (SOR C )"
           }
         ]
       },
@@ -28940,7 +28940,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú",
+        "title": "PHẦN V. Y học dự phòng và nâng cao sức khỏe",
         "blocks": [
           {
             "type": "subheading",
@@ -29379,7 +29379,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s6",
         "code": "10.6",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Phần 6",
+        "title": "Tỷ lệ mắc bệnh cao nhất ở trẻ 5 tuổi và cao nhất ở trẻ sơ sinh",
         "blocks": [
           {
             "type": "paragraph",
@@ -29446,7 +29446,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s7",
         "code": "10.7",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Phần 7",
+        "title": "Hoặc cần phải sàng lọc vì vắc-xin không bao gồm tất cả các loại HPV",
         "blocks": [
           {
             "type": "paragraph",
@@ -29525,7 +29525,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s8",
         "code": "10.8",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Phần 8",
+        "title": "Những người dị tính có nhiều bạn tình hoặc mắc bất kỳ bệnh lây",
         "blocks": [
           {
             "type": "paragraph",
@@ -29738,7 +29738,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s11",
         "code": "10.11",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Mục 11",
+        "title": "Bảng 102–5. Lịch Trình Kiểm Tra Chẩn Đoán Cho Trẻ Em Có Mức Chì",
         "blocks": [
           {
             "type": "subheading",
@@ -30208,7 +30208,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s17",
         "code": "10.17",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Phần 17",
+        "title": "Bảng 103–3. Các Phác Đồ Dự Phòng Cho Các Thủ Thuật Nha Khoa, Miệng",
         "blocks": [
           {
             "type": "paragraph",
@@ -30295,7 +30295,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s18",
         "code": "10.18",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Phần 18",
+        "title": "Penicillin G (liều ban đầu 5 triệu đơn vị tiêm tĩnh mạch, sau đó",
         "blocks": [
           {
             "type": "paragraph",
@@ -30401,7 +30401,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s20",
         "code": "10.20",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Phần 20",
+        "title": "11–20 kg: 1 pediatric tablet (62",
         "blocks": [
           {
             "type": "paragraph",
@@ -30551,7 +30551,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s22",
         "code": "10.22",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Phần 22",
+        "title": "Cefixime, furazolidone và TMP-SMX cũng có thể được sử dụng, nhưng",
         "blocks": [
           {
             "type": "paragraph",
@@ -30697,7 +30697,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s24",
         "code": "10.24",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Phần 24",
+        "title": "Leo dốc từ từ (<300 m/ngày) ở độ cao >3000 m, có ngày nghỉ Độ cao",
         "blocks": [
           {
             "type": "subheading",
@@ -30827,7 +30827,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s26",
         "code": "10.26",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú: Những Điểm Chính",
+        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú: Những Điểm Chính (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -31037,7 +31037,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Rối loạn nhịp tim thường cho thấy một mức độ tổn thương tim tiềm ẩn nào đó. Việc xử lý rối loạn nhịp tim trong giai đoạn phẫu thuật bao gồm giải quyết bất kỳ sự bất ổn huyết động nào do rối loạn nhịp tim gây ra, và kiểm soát bất kỳ nguy cơ hình thành huyết khối nào do rối loạn nhịp tim tạo ra. Đối với các rối loạn nhịp tim làm tăng nguy cơ huyết khối (như rung nhĩ), có thể sử dụng biện pháp dự phòng sau phẫu thuật chống lại thuyên tắc phổi hoặc huyết khối tĩnh mạch sâu. Xem Mục IV.F.5 để biết thêm chi tiết."
+            "text": "Rối loạn nhịp tim thường cho thấy một mức độ tổn thương tim tiềm ẩn nào đó. Việc xử lý rối loạn nhịp tim trong giai đoạn phẫu thuật bao gồm giải quyết bất kỳ sự bất ổn huyết động nào do rối loạn nhịp tim gây ra, và kiểm soát bất kỳ nguy cơ hình thành huyết khối nào do rối loạn nhịp tim tạo ra. Đối với các rối loạn nhịp tim làm tăng nguy cơ huyết khối (như rung nhĩ), có thể sử dụng biện pháp dự phòng sau phẫu thuật chống lại thuyên tắc phổi hoặc huyết khối tĩnh mạch sâu. Xem Mục IV.F. để biết thêm chi tiết."
           },
           {
             "type": "paragraph",
@@ -31155,7 +31155,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s30",
         "code": "10.30",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Phần 30",
+        "title": "A CHEST BIZ, 81 đau bụng, đau thành bụng, 4-5 và tương quan bệnh",
         "blocks": [
           {
             "type": "paragraph",
@@ -31274,7 +31274,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s31",
         "code": "10.31",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Mục 31",
+        "title": "Xem thêm đột quỵ ngất do mạch máu não, 396-398 ung thư cổ tử cung",
         "blocks": [
           {
             "type": "paragraph",
@@ -31393,7 +31393,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s32",
         "code": "10.32",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Mục 32",
+        "title": "Xem thêm y học du lịch, 810-811 lặn biển, 812 ngộ độc fugu, 805",
         "blocks": [
           {
             "type": "paragraph",
@@ -31512,7 +31512,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s33",
         "code": "10.33",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Mục 33",
+        "title": "Xem chứng mất trí nhớ, bệnh Meniere, chóng mặt và, 124 mất thính",
         "blocks": [
           {
             "type": "paragraph",
@@ -31631,7 +31631,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s34",
         "code": "10.34",
-        "title": "Y học Dự phòng, Sàng lọc Sức khỏe và Nâng cao Sức khỏe Ngoại trú — Mục 34",
+        "title": "Xem thêm vô kinh viêm đa cơ, 312, 314 bệnh đa dây thần kinh, 292",
         "blocks": [
           {
             "type": "paragraph",

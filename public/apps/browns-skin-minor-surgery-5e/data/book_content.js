@@ -3946,7 +3946,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "BS đa khoa thực tập có thể nhận tới 2.5 tấn [?] Người đến sau giờ hẹn"
+            "text": "BS đa khoa thực tập có thể nhận tới 2.5 tấn Người đến sau giờ hẹn"
           },
           {
             "type": "subheading",
@@ -5153,7 +5153,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đánh giá sau phơi nhiễm và điều trị dự phòng sau phơi nhiễm Sau bất kỳ phơi nhiễm nào, phẫu thuật viên cần đánh giá nguy cơ lây truyền nhiễm trùng có thể xảy ra, vì điều này sẽ quyết định hướng xử trí. Lưu đồ trong Hình 3.10 phản ánh hướng dẫn từ Tổ chức Tiêu hóa Thế giới (http:// www.omge.org/)."
+            "text": "Đánh giá sau phơi nhiễm và điều trị dự phòng sau phơi nhiễm Sau bất kỳ phơi nhiễm nào, phẫu thuật viên cần đánh giá nguy cơ lây truyền nhiễm trùng có thể xảy ra, vì điều này sẽ quyết định hướng xử trí. Lưu đồ trong Hình 3.10 phản ánh hướng dẫn từ Tổ chức Tiêu hóa Thế giới (http://www.omge.org/)."
           },
           {
             "type": "paragraph",
@@ -6986,7 +6986,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các đường căng da nghỉ (RSTL) tỏa tròn dưới mắt rồi cong xuống quanh má. Người ta dễ có xu hướng đi theo các đường căng da nghỉ cong này khi cắt bỏ dưới mắt (Hình 16.18a[1] [?]), nhưng sự thiếu hụt da khi đóng vết mổ có thể gây lực kéo quá mức lên mi dưới. Hậu quả có thể là sự phát triển của tình trạng lộn mi (ectropion) cùng mắt bị chảy nước và kích ứng vĩnh viễn."
+            "text": "Các đường căng da nghỉ (RSTL) tỏa tròn dưới mắt rồi cong xuống quanh má. Người ta dễ có xu hướng đi theo các đường căng da nghỉ cong này khi cắt bỏ dưới mắt (Hình 16.18a[1]), nhưng sự thiếu hụt da khi đóng vết mổ có thể gây lực kéo quá mức lên mi dưới. Hậu quả có thể là sự phát triển của tình trạng lộn mi (ectropion) cùng mắt bị chảy nước và kích ứng vĩnh viễn."
           },
           {
             "type": "paragraph",
@@ -8299,7 +8299,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Gel silicon bôi Tạo hình Z / W (dự phòng[?] đặt sẹo nằm gọn người dễ sẹo phì căng da thư giãn đại đã biết) sống mũi"
+            "text": "Gel silicon bôi Tạo hình Z / W (dự phòng đặt sẹo nằm gọn người dễ sẹo phì căng da thư giãn đại đã biết) sống mũi"
           },
           {
             "type": "paragraph",
@@ -15862,7 +15862,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Khi cắt bỏ tai chó, cần thận trọng tránh cắt ra ngoài vượt quá đỉnh mới (tạo sẹo ‘đuôi cá’ (fishtail scar)) hoặc cắt vào trong làm đứt mũi chỉ khâu (xem Video Clip 17.10—http:// goo.gl/HYYsC)."
+            "text": "Khi cắt bỏ tai chó, cần thận trọng tránh cắt ra ngoài vượt quá đỉnh mới (tạo sẹo ‘đuôi cá’ (fishtail scar)) hoặc cắt vào trong làm đứt mũi chỉ khâu (xem Video Clip 17.10—http://goo.gl/HYYsC)."
           }
         ]
       },
@@ -18208,7 +18208,7 @@ window.BOOK_CHAPTERS = [
             "page": 252,
             "chapter": "20",
             "figureCode": "Hình 20.13b",
-            "caption": "Hình 20.13 (b): Nang nhầy ngón:  — [Nang nhầy ngón (a) trước và (b) sau khi rạch bằng kim với dịch trong được nặn ra thấy rõ ở hình (b).]",
+            "caption": "Hình 20.13 (b): Nang nhầy ngón: — [Nang nhầy ngón (a) trước và (b) sau khi rạch bằng kim với dịch trong được nặn ra thấy rõ ở hình (b).]",
             "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
           },
           {

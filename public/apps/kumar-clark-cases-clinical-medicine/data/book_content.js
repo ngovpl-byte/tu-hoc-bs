@@ -9,7 +9,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Y học Cấp cứu và Độc chất học",
+        "title": "Sinh Lý Học Của Sốc (Hình 1.1)",
         "blocks": [
           {
             "type": "paragraph",
@@ -868,7 +868,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s6",
         "code": "1.6",
-        "title": "Y học Cấp cứu và Độc chất học — Mục 6",
+        "title": "Những Nguyên Nhân Có Thể Gây Ra Trạng Thái Ý Thức Trầm Cảm Là Gì",
         "blocks": [
           {
             "type": "subheading",
@@ -1857,7 +1857,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s13",
         "code": "1.13",
-        "title": "Y học Cấp cứu và Độc chất học — Mục 13",
+        "title": "Những Đặc Điểm Lâm Sàng Tiềm Ẩn Của Cocaine Là Gì? Độc Tính?",
         "blocks": [
           {
             "type": "subheading",
@@ -2210,7 +2210,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Bệnh lý Tim mạch",
+        "title": "Những Câu Hỏi Quan Trọng Cần Giải Quyết Là Gì? Chẩn Đoán?",
         "blocks": [
           {
             "type": "subheading",
@@ -2581,7 +2581,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s4",
         "code": "2.4",
-        "title": "Bệnh lý Tim mạch — Mục 4",
+        "title": "Những Đặc Điểm Nào Trên Điện Tâm Đồ Cho Thấy Nhịp Tim Nhanh Là Nhịp",
         "blocks": [
           {
             "type": "subheading",
@@ -2920,7 +2920,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s7",
         "code": "2.7",
-        "title": "Bệnh lý Tim mạch — Mục 7",
+        "title": "Cần Làm Gì Để Kiểm Soát Nhịp Tim Tốt Trong Thời Gian Dài Nếu Phương",
         "blocks": [
           {
             "type": "subheading",
@@ -3231,7 +3231,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s10",
         "code": "2.10",
-        "title": "Bệnh lý Tim mạch — Mục 10",
+        "title": "Sau Khi Ổn Định Tình Trạng Bệnh Nhân, Cần Thực Hiện Thêm Những Can",
         "blocks": [
           {
             "type": "subheading",
@@ -3700,7 +3700,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s13",
         "code": "2.13",
-        "title": "Bệnh lý Tim mạch — Mục 13",
+        "title": "Bạn Sẽ Làm Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -4083,7 +4083,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s16",
         "code": "2.16",
-        "title": "Bệnh lý Tim mạch — Mục 16",
+        "title": "Một bệnh nhân nam 63 tuổi đã nằm điều trị tại khoa Hồi sức tích cực",
         "blocks": [
           {
             "type": "subheading",
@@ -4158,7 +4158,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s17",
         "code": "2.17",
-        "title": "Bệnh lý Tim mạch — Mục 17",
+        "title": "Bạn Làm Nghề Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -4233,7 +4233,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s18",
         "code": "2.18",
-        "title": "Bệnh lý Tim mạch — Mục 18",
+        "title": "Quản Lý Rối Loạn Nhịp Tim Muộn",
         "blocks": [
           {
             "type": "subheading",
@@ -4925,7 +4925,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s22",
         "code": "2.22",
-        "title": "Bệnh lý Tim mạch — Mục 22",
+        "title": "Viêm Màng Ngoài Tim Có Thể Gây Ra Những Biến Chứng Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -5068,7 +5068,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s23",
         "code": "2.23",
-        "title": "Bệnh lý Tim mạch — Mục 23",
+        "title": "Bằng",
         "blocks": [
           {
             "type": "subheading",
@@ -5241,7 +5241,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s24",
         "code": "2.24",
-        "title": "Bệnh lý Tim mạch — Mục 24",
+        "title": "Một đồng nghiệp của bạn bàn giao một bệnh nhân vừa mới nhập viện",
         "blocks": [
           {
             "type": "subheading",
@@ -6158,7 +6158,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s31",
         "code": "2.31",
-        "title": "Bệnh lý Tim mạch — Mục 31",
+        "title": "Bạn Sẽ Xử Lý Bệnh Nhân Này Như Thế Nào Nếu Được Xác Nhận Mắc Huyết",
         "blocks": [
           {
             "type": "subheading",
@@ -6242,7 +6242,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Rối loạn Hô hấp",
+        "title": "Ban Đầu Bạn Sẽ Đánh Giá Bệnh Nhân Này Như Thế Nào?",
         "blocks": [
           {
             "type": "subheading",
@@ -7539,7 +7539,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s8",
         "code": "3.8",
-        "title": "Rối loạn Hô hấp — Mục 8",
+        "title": "Chẩn Đoán Có Khả Năng Cao Nhất Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -7742,7 +7742,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s9",
         "code": "3.9",
-        "title": "Rối loạn Hô hấp — Mục 9",
+        "title": "Trong Bệnh Phổi Nội Tại, Tình Trạng Thiếu Oxy Máu Có Thể Kết Hợp",
         "blocks": [
           {
             "type": "subheading",
@@ -7822,7 +7822,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "VÍ DỤ VỀ CÁC BẤT THƯỜNG ... GẶP TRONG X"
+            "text": "VÍ DỤ VỀ CÁC BẤT THƯỜNG... GẶP TRONG X"
           },
           {
             "type": "paragraph",
@@ -7966,10 +7966,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Cần truyền dịch nếu thu được phản ứng dương tính, vì thuốc giải độc có thời gian bán thải ngắn."
-          },
-          {
-            "type": "bullet",
-            "text": "Việc bổ sung oxy nên hướng đến mục tiêu nâng PaO2 lên trên phần dốc của đường cong phân ly oxy (Hình 3.4). Giá trị PaO2 quá cao là không cần thiết, nhưng liệu pháp oxy được kiểm soát cẩn thận thông qua mặt nạ có hiệu suất cố định là cần thiết trong trường hợp suy hô hấp mãn tính do COPD gây ra. [ Y /()76+,)7 5,*+76+,)7 S+ %3* +E2 S+ S S D %3*"
           },
           {
             "type": "subheading",
@@ -8731,7 +8727,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s16",
         "code": "3.16",
-        "title": "Rối loạn Hô hấp — Mục 16",
+        "title": "Bạn Sẽ Xử Lý Bệnh Nhân Này Như Thế",
         "blocks": [
           {
             "type": "subheading",
@@ -9395,7 +9391,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s18",
         "code": "3.18",
-        "title": "Rối loạn Hô hấp — Mục 18",
+        "title": "Các Chẩn Đoán Phân Biệt Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -9496,7 +9492,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s19",
         "code": "3.19",
-        "title": "Rối loạn Hô hấp — Mục 19",
+        "title": "Những Yếu Tố Nguy Cơ Nào Dẫn Đến Tái Phát Bệnh Lao?",
         "blocks": [
           {
             "type": "subheading",
@@ -10101,7 +10097,7 @@ window.BOOK_CHAPTERS = [
             "width": 483,
             "height": 255,
             "figureCode": "Hình tr.124",
-            "caption": "Hình minh họa trang 124 — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)",
+            "caption": "Hình minh họa: Rối loạn Hô hấp: Những Nguyên Nhân Có Thể Gây Ra Tràn Dịch Màng Phổi Là Gì? (tr. 124)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
           },
@@ -10631,7 +10627,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s26",
         "code": "3.26",
-        "title": "Rối loạn Hô hấp — Mục 26",
+        "title": "Chẩn Đoán Có Khả Năng Cao Nhất Là Gì Và Tại Sao?",
         "blocks": [
           {
             "type": "subheading",
@@ -10870,7 +10866,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s27",
         "code": "3.27",
-        "title": "Rối loạn Hô hấp — Mục 27",
+        "title": "Những Biến Chứng Chính Của Ung Thư Phế Quản Là Gì Và Cách Xử Lý",
         "blocks": [
           {
             "type": "subheading",
@@ -11108,7 +11104,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s29",
         "code": "3.29",
-        "title": "Rối loạn Hô hấp — Mục 29",
+        "title": "Bệnh Sarcoidosis Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -11183,7 +11179,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s30",
         "code": "3.30",
-        "title": "Rối loạn Hô hấp — Mục 30",
+        "title": "Bạn được bác sĩ nội trú chuyên khoa Tai Mũi Họng liên lạc vì ông ấy",
         "blocks": [
           {
             "type": "subheading",
@@ -11345,7 +11341,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Khoa Tiêu hóa",
+        "title": "Khoa tiêu hóa Nôn mửa",
         "blocks": [
           {
             "type": "paragraph",
@@ -12170,8 +12166,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_036.jpg",
             "width": 447,
             "height": 251,
-            "figureCode": "Hình tr.147",
-            "caption": "Hình minh họa trang 147 — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)",
+            "figureCode": "Hình 4.1",
+            "caption": "BẢNG 4.1 ■ Các phát hiện trong một đợt cấp nặng của viêm loét đại tràng / Kết quả Kết quả Hb <100 g/L Albumin <30 g/L Sốt >37,5°C Tần suất đi ngoài >6/ngày ESR >30 mm/h Nhịp tim >90 nhịp/phút Tiểu cầu – – WCC Hb",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
           },
@@ -12779,7 +12775,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s9",
         "code": "4.9",
-        "title": "Khoa Tiêu hóa — Mục 9",
+        "title": "Làm Thế Nào Để Khám Xét Một Bệnh Nhân Nghi Ngờ Bị Loét Dạ Dày Trong",
         "blocks": [
           {
             "type": "subheading",
@@ -12946,7 +12942,7 @@ window.BOOK_CHAPTERS = [
             "width": 233,
             "height": 401,
             "figureCode": "Hình tr.156",
-            "caption": "Hình minh họa trang 156 — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)",
+            "caption": "Hình minh họa: Khoa Tiêu hóa: Bạn Làm Nghề Gì? (tr. 156)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
           },
@@ -13049,7 +13045,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s11",
         "code": "4.11",
-        "title": "Khoa Tiêu hóa — Mục 11",
+        "title": "Ban Đầu Bạn Sẽ Xử Lý Bệnh Nhân Như Thế Nào?",
         "blocks": [
           {
             "type": "subheading",
@@ -13244,7 +13240,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s12",
         "code": "4.12",
-        "title": "Khoa Tiêu hóa — Mục 12",
+        "title": "Bạn Làm Nghề Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -13598,7 +13594,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Rối loạn Gan và Đường mật",
+        "title": "Bạn Có Lời Khuyên Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -14011,7 +14007,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s4",
         "code": "5.4",
-        "title": "Rối loạn Gan và Đường mật — Mục 4",
+        "title": "Chẩn Đoán",
         "blocks": [
           {
             "type": "subheading",
@@ -14307,7 +14303,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s6",
         "code": "5.6",
-        "title": "Rối loạn Gan và Đường mật — Mục 6",
+        "title": "Tại Sao Đánh Giá Rủi Ro Tim Mạch Lại Quan Trọng Ở Bệnh Nhân Nafld?",
         "blocks": [
           {
             "type": "subheading",
@@ -14542,7 +14538,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s7",
         "code": "5.7",
-        "title": "Rối loạn Gan và Đường mật — Mục 7",
+        "title": "Bây Giờ Bạn Nên Làm Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -14835,7 +14831,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Bệnh Thận và Đường Tiết niệu",
+        "title": "Bệnh Nhân Thường Có Biểu Hiện Như Thế Nào Khi Mắc Bệnh Thận Và",
         "blocks": [
           {
             "type": "subheading",
@@ -15667,14 +15663,6 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "5HGXFHGUHQDOSHUIXVLRQ UHGXFHGWUDQVJORPHUXODU SUHVVXUH UHGXFHG*)5"
-          },
-          {
-            "type": "subheading",
-            "text": "UHVWRUHV WUDQVJORPHUXODU SUHVVXUH UHVWRUHV*)5"
-          },
-          {
-            "type": "subheading",
             "text": "5HQLQ $,, $,7LVVXH$&("
           },
           {
@@ -15762,7 +15750,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s8",
         "code": "6.8",
-        "title": "Bệnh Thận và Đường Tiết niệu — Mục 8",
+        "title": "Bạn Sẽ Làm Gì Tiếp Theo?",
         "blocks": [
           {
             "type": "subheading",
@@ -15963,7 +15951,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s9",
         "code": "6.9",
-        "title": "Bệnh Thận và Đường Tiết niệu — Mục 9",
+        "title": "Bạn Sẽ Xử Lý Như Thế Nào Một Bệnh Nhân Bị Nhiễm Axit Nặng?",
         "blocks": [
           {
             "type": "subheading",
@@ -16230,7 +16218,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s10",
         "code": "6.10",
-        "title": "Bệnh Thận và Đường Tiết niệu — Mục 10",
+        "title": "Tiêu Chí Chẩn Đoán Suy Thoái Cấp Tính Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -16650,7 +16638,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s12",
         "code": "6.12",
-        "title": "Bệnh Thận và Đường Tiết niệu: Bệnh Sử Ca Lâm Sàng",
+        "title": "Bệnh Thận và Đường Tiết niệu: Bệnh Sử Ca Lâm Sàng (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -16972,7 +16960,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s14",
         "code": "6.14",
-        "title": "Bệnh Thận và Đường Tiết niệu: Bệnh Sử Ca Lâm Sàng (2)",
+        "title": "Bệnh Thận và Đường Tiết niệu: Bệnh Sử Ca Lâm Sàng (2) (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -17177,7 +17165,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s15",
         "code": "6.15",
-        "title": "Bệnh Thận và Đường Tiết niệu — Mục 15",
+        "title": "Những Tình Trạng Nào Có Thể Gây Ra Tiểu Ra Máu?",
         "blocks": [
           {
             "type": "subheading",
@@ -17582,7 +17570,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s18",
         "code": "6.18",
-        "title": "Bệnh Thận và Đường Tiết niệu — Mục 18",
+        "title": "Bạn Sẽ Xử Lý Bệnh Nhân Này Như Thế",
         "blocks": [
           {
             "type": "subheading",
@@ -17652,7 +17640,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Thần kinh học",
+        "title": "Bạn Sẽ Thực Hiện Hành Động Gì Ngay Lập Tức?",
         "blocks": [
           {
             "type": "paragraph",
@@ -18808,7 +18796,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s9",
         "code": "7.9",
-        "title": "Thần kinh học — Mục 9",
+        "title": "Chẩn Đoán Có Khả Năng Nhất Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -19188,7 +19176,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s11",
         "code": "7.11",
-        "title": "Thần kinh học — Mục 11",
+        "title": "Chẩn Đoán Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -19677,7 +19665,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s14",
         "code": "7.14",
-        "title": "Thần kinh học — Mục 14",
+        "title": "Bạn Sẽ Thực Hiện Hành Động Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -20329,7 +20317,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s18",
         "code": "7.18",
-        "title": "Thần kinh học — Mục 18",
+        "title": "Chẩn Đoán Là Gì? (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -20424,7 +20412,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s19",
         "code": "7.19",
-        "title": "Thần kinh học — Mục 19",
+        "title": "Bạn Sẽ Xử Lý Tình Trạng Cấp Cứu Của Bệnh Nhân Này Như Thế Nào?",
         "blocks": [
           {
             "type": "subheading",
@@ -20503,7 +20491,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s20",
         "code": "7.20",
-        "title": "Thần kinh học — Mục 20",
+        "title": "Những Tình Trạng Nào Khác Có Thể Gây Ra Tình Trạng Cấp Tính Nghiêm",
         "blocks": [
           {
             "type": "subheading",
@@ -21014,7 +21002,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s23",
         "code": "7.23",
-        "title": "Thần kinh học — Mục 23",
+        "title": "Chẩn Đoán Có Khả Năng Nhất Là Gì? (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -21262,7 +21250,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s25",
         "code": "7.25",
-        "title": "Thần kinh học — Mục 25",
+        "title": "Bạn Có Đề Xuất Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -21341,7 +21329,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s26",
         "code": "7.26",
-        "title": "Thần kinh học — Mục 26",
+        "title": "Chẩn Đoán Là Gì? (tiếp 3)",
         "blocks": [
           {
             "type": "subheading",
@@ -21452,7 +21440,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s27",
         "code": "7.27",
-        "title": "Thần kinh học — Mục 27",
+        "title": "Chẩn Đoán Là Gì? (tiếp 4)",
         "blocks": [
           {
             "type": "subheading",
@@ -21540,7 +21528,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Tâm thần học Lâm sàng",
+        "title": "Nguyên Nhân Là Gì?",
         "blocks": [
           {
             "type": "paragraph",
@@ -22083,7 +22071,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "BẠN SẼ ĐIỀU TRỊ CHỨNG NGỪA ... (DT) NHƯ THẾ NÀO?"
+            "text": "BẠN SẼ ĐIỀU TRỊ CHỨNG NGỪA... (DT) NHƯ THẾ NÀO?"
           },
           {
             "type": "bullet",
@@ -22747,7 +22735,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s6",
         "code": "8.6",
-        "title": "Tâm thần học Lâm sàng — Mục 6",
+        "title": "Bạn Sẽ Xử Lý Trường Hợp Tự Hành Hạ Này Như Thế Nào?",
         "blocks": [
           {
             "type": "subheading",
@@ -23800,7 +23788,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s13",
         "code": "8.13",
-        "title": "Tâm thần học Lâm sàng — Mục 13",
+        "title": "nhất là dùng đường uống và ở dạng lỏng trong giai đoạn đầu",
         "blocks": [
           {
             "type": "bullet",
@@ -23840,7 +23828,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Bệnh Thấp khớp và Cơ xương khớp",
+        "title": "Bạn Sẽ Đánh Giá Bệnh Nhân Này Như Thế Nào?",
         "blocks": [
           {
             "type": "subheading",
@@ -24216,7 +24204,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s3",
         "code": "9.3",
-        "title": "Bệnh Thấp khớp và Cơ xương khớp: Điều Tra",
+        "title": "Bệnh Thấp khớp và Cơ xương khớp: Điều Tra (tiếp 2)",
         "blocks": [
           {
             "type": "subheading",
@@ -24402,7 +24390,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s5",
         "code": "9.5",
-        "title": "Bệnh Thấp khớp và Cơ xương khớp — Mục 5",
+        "title": "Chẩn Đoán Có Khả Năng Nhất Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -24458,7 +24446,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": ")HYHU 'HSUHVVLRQ )DWLJXH :HLJKWORVV"
+            "text": ")HYHU 'HSUHVVLRQ )DWLJXH:HLJKWORVV"
           },
           {
             "type": "paragraph",
@@ -24535,7 +24523,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s6",
         "code": "9.6",
-        "title": "Bệnh Thấp khớp và Cơ xương khớp — Mục 6",
+        "title": "Cần Phải Xem Xét Thêm Những Yếu Tố Nào Khi Điều Trị Bệnh Nhân Này?",
         "blocks": [
           {
             "type": "subheading",
@@ -24976,7 +24964,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s9",
         "code": "9.9",
-        "title": "Bệnh Thấp khớp và Cơ xương khớp — Mục 9",
+        "title": "Bạn Sẽ Xử Lý Bệnh Nhân Này Như Thế",
         "blocks": [
           {
             "type": "subheading",
@@ -25260,7 +25248,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s11",
         "code": "9.11",
-        "title": "Bệnh Thấp khớp và Cơ xương khớp — Mục 11",
+        "title": "Chẩn Đoán Có Khả Năng Nhất Là Gì? Bạn Sẽ Yêu Cầu Xét Nghiệm Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -25454,7 +25442,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s13",
         "code": "9.13",
-        "title": "Bệnh Thấp khớp và Cơ xương khớp — Mục 13",
+        "title": "Các Chẩn Đoán Tiềm Năng Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -25872,7 +25860,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Nội tiết học và Đái tháo đường",
+        "title": "Những Quyết Định Lâm Sàng Quan Trọng Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -27204,7 +27192,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s9",
         "code": "10.9",
-        "title": "Nội tiết học và Đái tháo đường — Mục 9",
+        "title": "Theo Nhóm Công tác Quốc tế về Bệnh lý Bàn chân Tiểu đường, nhiễm",
         "blocks": [
           {
             "type": "subheading",
@@ -27327,7 +27315,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s10",
         "code": "10.10",
-        "title": "Nội tiết học và Đái tháo đường — Mục 10",
+        "title": "Chẩn Đoán Có Khả Năng Nhất Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -27955,7 +27943,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s14",
         "code": "10.14",
-        "title": "Nội tiết học và Đái tháo đường — Mục 14",
+        "title": "Bạn Sẽ Điều Trị Bệnh Nhân Này Như Thế Nào?",
         "blocks": [
           {
             "type": "subheading",
@@ -28504,7 +28492,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s17",
         "code": "10.17",
-        "title": "Nội tiết học và Đái tháo đường — Mục 17",
+        "title": "Cách Xử Lý Phù Hợp Cho Trường Hợp Tăng Canxi Máu Nhẹ Này Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -28735,7 +28723,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s18",
         "code": "10.18",
-        "title": "Nội tiết học và Đái tháo đường — Mục 18",
+        "title": "Các Đặc Điểm Lâm Sàng Của Hạ Canxi Huyết Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -28850,7 +28838,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s19",
         "code": "10.19",
-        "title": "Nội tiết học và Đái tháo đường — Mục 19",
+        "title": "Làm Sao Để Đánh Giá Mức Độ Nghiêm Trọng?",
         "blocks": [
           {
             "type": "subheading",
@@ -29089,7 +29077,7 @@ window.BOOK_CHAPTERS = [
             "width": 166,
             "height": 136,
             "figureCode": "Hình tr.355",
-            "caption": "Hình minh họa trang 355 — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)",
+            "caption": "Hình minh họa: Nội tiết học và Đái tháo đường: Những Nguyên Nhân Có Thể Gây Ra Hạ Canxi Máu Là (tr. 355)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)."
           },
@@ -29362,7 +29350,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s23",
         "code": "10.23",
-        "title": "Nội tiết học và Đái tháo đường — Mục 23",
+        "title": "Bạn Sẽ Xử Lý Tình Trạng Suy Tuyến Yên Cấp Tính Của Bệnh Nhân Này",
         "blocks": [
           {
             "type": "subheading",
@@ -29847,7 +29835,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "Huyết học và Ung bướu",
+        "title": "Định Nghĩa Về Thiếu Máu",
         "blocks": [
           {
             "type": "paragraph",
@@ -31884,7 +31872,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s14",
         "code": "11.14",
-        "title": "Huyết học và Ung bướu — Mục 14",
+        "title": "Bạn Nên Thực Hiện Hành Động Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -32110,7 +32098,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s16",
         "code": "11.16",
-        "title": "Huyết học và Ung bướu — Mục 16",
+        "title": "Có Cần Tiến Hành Điều Tra Không?",
         "blocks": [
           {
             "type": "subheading",
@@ -32559,7 +32547,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s19",
         "code": "11.19",
-        "title": "Huyết học và Ung bướu — Mục 19",
+        "title": "Nồng độ oxy bão hòa thấp có thể phản ánh các bệnh lý phổi cấp tính",
         "blocks": [
           {
             "type": "subheading",
@@ -33444,7 +33432,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s24",
         "code": "11.24",
-        "title": "Huyết học và Ung bướu — Mục 24",
+        "title": "Sinh Lý Bệnh Của Bệnh Cường Lách",
         "blocks": [
           {
             "type": "subheading",
@@ -33599,7 +33587,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s25",
         "code": "11.25",
-        "title": "Huyết học và Ung bướu — Mục 25",
+        "title": "Chẩn Đoán",
         "blocks": [
           {
             "type": "subheading",
@@ -35282,7 +35270,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s1",
         "code": "12.1",
-        "title": "Da liễu Lâm sàng",
+        "title": "Bạn Nên Làm Gì Tiếp Theo?",
         "blocks": [
           {
             "type": "paragraph",
@@ -36030,7 +36018,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s5",
         "code": "12.5",
-        "title": "Da liễu Lâm sàng — Mục 5",
+        "title": "Phân Loại",
         "blocks": [
           {
             "type": "subheading",
@@ -36547,7 +36535,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s8",
         "code": "12.8",
-        "title": "Da liễu Lâm sàng — Mục 8",
+        "title": "Chẩn Đoán Là Gì?",
         "blocks": [
           {
             "type": "subheading",
@@ -36907,7 +36895,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u12_s10",
         "code": "12.10",
-        "title": "Da liễu Lâm sàng — Mục 10",
+        "title": "Trường Hợp Nghiên Cứu 1",
         "blocks": [
           {
             "type": "subheading",
@@ -37288,7 +37276,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s1",
         "code": "13.1",
-        "title": "Bệnh Truyền nhiễm",
+        "title": "Những Nguyên Nhân Thường Gặp Nhất Gây Nhiễm Trùng Huyết Ở Bệnh Nhân",
         "blocks": [
           {
             "type": "subheading",
@@ -37973,7 +37961,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s4",
         "code": "13.4",
-        "title": "Bệnh Truyền nhiễm — Mục 4",
+        "title": "Bạn Sẽ Xử Lý Bệnh Nhân Này Ở Đâu?",
         "blocks": [
           {
             "type": "subheading",
@@ -38300,7 +38288,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u13_s5",
         "code": "13.5",
-        "title": "Bệnh Truyền nhiễm — Mục 5",
+        "title": "Làm Thế Nào Để Xác Nhận Chẩn Đoán?",
         "blocks": [
           {
             "type": "subheading",
@@ -38423,7 +38411,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s1",
         "code": "14.1",
-        "title": "Các Bệnh Lây truyền qua Đường Tình dục (STI) và HIV/AIDS",
+        "title": "Những Chẩn Đoán Có Khả Năng Cao Nhất Là Gì Và Các Biện Pháp Điều",
         "blocks": [
           {
             "type": "paragraph",
@@ -39032,7 +39020,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s6",
         "code": "14.6",
-        "title": "Các Bệnh Lây truyền qua Đường Tình dục (STI) và HIV/AIDS — Mục 6",
+        "title": "Mức Độ Ph Giúp Chẩn Đoán Nguyên Nhân Như Thế Nào? Về Dịch Âm Đạo",
         "blocks": [
           {
             "type": "subheading",
@@ -39115,7 +39103,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u14_s7",
         "code": "14.7",
-        "title": "Các Bệnh Lây truyền qua Đường Tình dục (STI) và HIV/AIDS — Mục 7",
+        "title": "Cuộc Điều Tra",
         "blocks": [
           {
             "type": "subheading",
@@ -39195,7 +39183,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s1",
         "code": "15.1",
-        "title": "Lão khoa và Chăm sóc Giảm nhẹ",
+        "title": "Bệnh Động Kinh Ở Người Cao Tuổi",
         "blocks": [
           {
             "type": "subheading",
@@ -41168,7 +41156,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s16",
         "code": "15.16",
-        "title": "Lão khoa và Chăm sóc Giảm nhẹ — Mục 16",
+        "title": "Bạn Sẽ Tiến Hành Những Cuộc Điều Tra Nào?",
         "blocks": [
           {
             "type": "subheading",
@@ -41289,7 +41277,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s17",
         "code": "15.17",
-        "title": "Lão khoa và Chăm sóc Giảm nhẹ — Mục 17",
+        "title": "Bạn Cần Xác Định Những Điểm Nào Trong Lịch Sử?",
         "blocks": [
           {
             "type": "subheading",
@@ -41902,7 +41890,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s20",
         "code": "15.20",
-        "title": "Lão khoa và Chăm sóc Giảm nhẹ — Mục 20",
+        "title": "Những Điểm Đặc Biệt Cần Lưu Ý Trong Lịch Sử",
         "blocks": [
           {
             "type": "subheading",
@@ -42029,7 +42017,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s21",
         "code": "15.21",
-        "title": "Lão khoa và Chăm sóc Giảm nhẹ — Mục 21",
+        "title": "Đánh Giá Y Tế",
         "blocks": [
           {
             "type": "subheading",
@@ -42124,7 +42112,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u15_s22",
         "code": "15.22",
-        "title": "Lão khoa và Chăm sóc Giảm nhẹ — Mục 22",
+        "title": "Đặc Điểm Của Pd",
         "blocks": [
           {
             "type": "subheading",

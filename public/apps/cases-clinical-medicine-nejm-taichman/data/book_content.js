@@ -9,7 +9,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Hội chứng Tiết ADH Không thích hợp (SIAD) & Hạ natri máu",
+        "title": "Bài báo kết thúc bằng các khuyến nghị lâm sàng của các tác giả",
         "blocks": [
           {
             "type": "paragraph",
@@ -29,31 +29,31 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vấn đề lâm sàng Hạ natri máu Hạ natri máu (nồng độ natri huyết thanh <135 mmol/lít) là bất thường điện giải phổ biến nhất, ảnh hưởng đến khoảng 5% người lớn nói chung và 35% bệnh nhân nhập viện.<sup> 1,2</sup> Nó được phân loại là nhẹ (130 đến 134 mmol/lít), trung bình (125 đến 129 mmol/lít) hoặc nặng (<125 mmol/lít); khoảng 70% trường hợp hạ natri máu là nhẹ, bất kể là bệnh nhân ngoại trú hay nội trú."
+            "text": "Vấn đề lâm sàng Hạ natri máu Hạ natri máu (nồng độ natri huyết thanh <135 mmol/lít) là bất thường điện giải phổ biến nhất, ảnh hưởng đến khoảng 5% người lớn nói chung và 35% bệnh nhân nhập viện. Nó được phân loại là nhẹ (130 đến 134 mmol/lít), trung bình (125 đến 129 mmol/lít) hoặc nặng (<125 mmol/lít); khoảng 70% trường hợp hạ natri máu là nhẹ, bất kể là bệnh nhân ngoại trú hay nội trú."
           },
           {
             "type": "paragraph",
-            "text": "Ngay cả hạ natri máu nhẹ cũng liên quan đến các kết quả bất lợi, bao gồm kéo dài thời gian nằm viện, tái nhập viện, sử dụng nhiều nguồn lực và tử vong.<sup>2-4</sup> Nồng độ natri huyết thanh xấp xỉ tỷ lệ giữa hàm lượng natri và kali hoạt động thẩm thấu với tổng lượng nước trong cơ thể."
+            "text": "Ngay cả hạ natri máu nhẹ cũng liên quan đến các kết quả bất lợi, bao gồm kéo dài thời gian nằm viện, tái nhập viện, sử dụng nhiều nguồn lực và tử vong. Nồng độ natri huyết thanh xấp xỉ tỷ lệ giữa hàm lượng natri và kali hoạt động thẩm thấu với tổng lượng nước trong cơ thể."
           },
           {
             "type": "paragraph",
-            "text": "Hạ natri máu thường phản ánh sự dư thừa nước so với các cation này trong cơ thể, thường gặp nhất là do các rối loạn làm suy giảm khả năng bài tiết nước không chứa chất điện giải của thận (tăng bài tiết nước).5 Sự suy giảm tăng bài tiết nước phần lớn phụ thuộc vào sự tăng tiết arginine vasopressin (AVP), hormone chống lợi tiểu, kích hoạt thụ thể vasopressin 2 trong ống góp của nephron, do đó thúc đẩy sự giữ nước."
+            "text": "Hạ natri máu thường phản ánh sự dư thừa nước so với các cation này trong cơ thể, thường gặp nhất là do các rối loạn làm suy giảm khả năng bài tiết nước không chứa chất điện giải của thận (tăng bài tiết nước). Sự suy giảm tăng bài tiết nước phần lớn phụ thuộc vào sự tăng tiết arginine vasopressin (AVP), hormone chống lợi tiểu, kích hoạt thụ thể vasopressin 2 trong ống góp của nephron, do đó thúc đẩy sự giữ nước."
           },
           {
             "type": "paragraph",
-            "text": "AVP được kích hoạt bởi các kích thích thẩm thấu và huyết động (tăng áp suất thẩm thấu và giảm thể tích máu động mạch hiệu quả, tương ứng).5,6 Trong trường hợp hạ natri máu liên quan đến giảm thể tích máu và một số rối loạn tăng thể tích máu (ví dụ: suy tim), sự giữ nước được thúc đẩy bởi sự giải phóng AVP do giảm thể tích máu động mạch hiệu quả."
+            "text": "AVP được kích hoạt bởi các kích thích thẩm thấu và huyết động (tăng áp suất thẩm thấu và giảm thể tích máu động mạch hiệu quả, tương ứng). Trong trường hợp hạ natri máu liên quan đến giảm thể tích máu và một số rối loạn tăng thể tích máu (ví dụ: suy tim), sự giữ nước được thúc đẩy bởi sự giải phóng AVP do giảm thể tích máu động mạch hiệu quả."
           },
           {
             "type": "paragraph",
-            "text": "Ngược lại, trong hội chứng tiết hormone chống bài niệu không phù hợp (SIAD), một rối loạn thể tích tuần hoàn bình thường, sự tiết AVP xảy ra khi không có các kích thích thẩm thấu và huyết động (và do đó tình trạng tiết hormone chống bài niệu được coi là “không phù hợp”).5-7 Hạ natri máu cũng có thể phản ánh sự suy giảm bài tiết nước độc lập với sự giải phóng AVP, bao gồm lượng chất hòa tan hấp thụ thấp, tổn thương thận cấp tính và bệnh thận mãn tính."
+            "text": "Ngược lại, trong hội chứng tiết hormone chống bài niệu không phù hợp (SIAD), một rối loạn thể tích tuần hoàn bình thường, sự tiết AVP xảy ra khi không có các kích thích thẩm thấu và huyết động (và do đó tình trạng tiết hormone chống bài niệu được coi là “không phù hợp”). Hạ natri máu cũng có thể phản ánh sự suy giảm bài tiết nước độc lập với sự giải phóng AVP, bao gồm lượng chất hòa tan hấp thụ thấp, tổn thương thận cấp tính và bệnh thận mãn tính."
           },
           {
             "type": "paragraph",
-            "text": "(giai đoạn G3 đến G5).2 Hiếm khi, hạ natri máu là kết quả của việc uống quá nhiều nước vượt quá khả năng bài tiết nước. Bất kể nguyên nhân gây bệnh, hạ natri máu sẽ không xảy ra trừ khi lượng nước uống vào vượt quá lượng nước mất đi từ thận và qua các con đường khác.5,6 Bài viết này tập trung vào hạ natri máu do SIAD gây ra."
+            "text": "(giai đoạn G3 đến G5). Hiếm khi, hạ natri máu là kết quả của việc uống quá nhiều nước vượt quá khả năng bài tiết nước. Bất kể nguyên nhân gây bệnh, hạ natri máu sẽ không xảy ra trừ khi lượng nước uống vào vượt quá lượng nước mất đi từ thận và qua các con đường khác. Bài viết này tập trung vào hạ natri máu do SIAD gây ra."
           },
           {
             "type": "paragraph",
-            "text": "Tỷ lệ mắc chứng hạ natri máu nói chung và hội chứng tiết hormone chống bài niệu không phù hợp (SIAD) nói riêng tăng theo tuổi; 40% bệnh nhân nội trú lớn tuổi (>65 tuổi) bị hạ natri máu, trong đó 25 đến 40% trường hợp là do SIAD.2,4,8 Tỷ lệ mắc bệnh tăng cao này là do người lớn tuổi thường mắc các bệnh đồng thời (ví dụ: ung thư, bệnh phổi và rối loạn hệ thần kinh trung ương [CNS]) và sử dụng thuốc làm tăng nguy cơ mắc SIAD.2-4,9 Ngoài ra, quá trình lão hóa làm suy giảm khả năng bài tiết nước qua đường lọc cầu thận giảm, prostaglandin thận giảm và phản ứng AVP tăng đối với các kích thích thẩm thấu và không thẩm thấu10; lượng muối và protein ăn vào thấp, thường gặp ở người lớn tuổi, cũng góp phần làm suy giảm khả năng bài tiết nước.11 Ngay cả việc tăng lượng nước uống một cách khiêm tốn cũng làm tăng nguy cơ hạ natri máu.5,12 Các biểu hiện của SIAD phụ thuộc vào tốc độ phát triển, mức độ nghiêm trọng và thời gian kéo dài của hạ natri máu.2 Các triệu chứng của SIAD cấp tính (<48 giờ kể từ khi bắt đầu hạ natri máu) là do phù não và có thể từ nhẹ và không đặc hiệu (ví dụ: yếu cơ và đau đầu) đến nặng và đe dọa tính mạng (ví dụ: co giật và hôn mê)."
+            "text": "Tỷ lệ mắc chứng hạ natri máu nói chung và hội chứng tiết hormone chống bài niệu không phù hợp (SIAD) nói riêng tăng theo tuổi; 40% bệnh nhân nội trú lớn tuổi (>65 tuổi) bị hạ natri máu, trong đó 25 đến 40% trường hợp là do SIAD. Tỷ lệ mắc bệnh tăng cao này là do người lớn tuổi thường mắc các bệnh đồng thời (ví dụ: ung thư, bệnh phổi và rối loạn hệ thần kinh trung ương [CNS]) và sử dụng thuốc làm tăng nguy cơ mắc SIAD. Ngoài ra, quá trình lão hóa làm suy giảm khả năng bài tiết nước qua đường lọc cầu thận giảm, prostaglandin thận giảm và phản ứng AVP tăng đối với các kích thích thẩm thấu và không thẩm thấu10; lượng muối và protein ăn vào thấp, thường gặp ở người lớn tuổi, cũng góp phần làm suy giảm khả năng bài tiết nước. Ngay cả việc tăng lượng nước uống một cách khiêm tốn cũng làm tăng nguy cơ hạ natri máu. Các biểu hiện của SIAD phụ thuộc vào tốc độ phát triển, mức độ nghiêm trọng và thời gian kéo dài của hạ natri máu. Các triệu chứng của SIAD cấp tính (<48 giờ kể từ khi bắt đầu hạ natri máu) là do phù não và có thể từ nhẹ và không đặc hiệu (ví dụ: yếu cơ và đau đầu) đến nặng và đe dọa tính mạng (ví dụ: co giật và hôn mê)."
           },
           {
             "type": "paragraph",
@@ -85,11 +85,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mặc dù hội chứng SIAD mạn tính nghiêm trọng có thể liên quan đến buồn nôn, nôn mửa, đau đầu, lú lẫn, mê sảng và hiếm khi co giật.2,12 Các biểu hiện khác liên quan đến hội chứng SIAD mạn tính, chẳng hạn như suy giảm nhận thức, bất thường về dáng đi, té ngã, loãng xương và gãy xương do giòn, có thể bị nhầm lẫn với quá trình lão hóa bình thường.13-15 Chiến lược và bằng chứng Chẩn đoán Chẩn đoán SIAD đòi hỏi phải xác nhận lâm sàng tình trạng hạ natri máu giảm trương lực nhưng thể tích tuần hoàn bình thường (Hình 1).16 Do độ nhạy và độ đặc hiệu thấp của khám lâm sàng trong việc đánh giá tình trạng thể tích, các hướng dẫn của châu Âu ưu tiên đo độ thẩm thấu và natri trong nước tiểu.17 Các xét nghiệm nước tiểu cho thấy bài tiết natri (natri, >30 mmol/lít) và nồng độ không phù hợp (độ thẩm thấu, >100 mOsm/kg nước) phù hợp với SIAD."
+            "text": "Mặc dù hội chứng SIAD mạn tính nghiêm trọng có thể liên quan đến buồn nôn, nôn mửa, đau đầu, lú lẫn, mê sảng và hiếm khi co giật. Các biểu hiện khác liên quan đến hội chứng SIAD mạn tính, chẳng hạn như suy giảm nhận thức, bất thường về dáng đi, té ngã, loãng xương và gãy xương do giòn, có thể bị nhầm lẫn với quá trình lão hóa bình thường. Chiến lược và bằng chứng Chẩn đoán Chẩn đoán SIAD đòi hỏi phải xác nhận lâm sàng tình trạng hạ natri máu giảm trương lực nhưng thể tích tuần hoàn bình thường (Hình 1). Do độ nhạy và độ đặc hiệu thấp của khám lâm sàng trong việc đánh giá tình trạng thể tích, các hướng dẫn của châu Âu ưu tiên đo độ thẩm thấu và natri trong nước tiểu. Các xét nghiệm nước tiểu cho thấy bài tiết natri (natri, >30 mmol/lít) và nồng độ không phù hợp (độ thẩm thấu, >100 mOsm/kg nước) phù hợp với SIAD."
           },
           {
             "type": "paragraph",
-            "text": "Tuy nhiên, chẩn đoán SIAD đòi hỏi phải loại trừ suy tuyến thượng thận thứ phát và suy giáp nặng.3,7,16-18 Trên thực tế, các xét nghiệm huyết thanh và nước tiểu cần thiết để chẩn đoán thường bị bỏ qua; Sổ đăng ký Hạ natri máu cho thấy các xét nghiệm đó chỉ được hoàn thành ở 21% bệnh nhân được chẩn đoán mắc SIAD.19 Nguyên nhân gây ra SIAD rất nhiều (Bảng 1).2-4,7 Các nhóm nguyên nhân chính (và tần suất tương đối) của SIAD được ghi nhận trong Sổ đăng ký Hạ natri máu bao gồm ung thư (24%), một số loại thuốc (18%), các bệnh lý về phổi (11%) và rối loạn hệ thần kinh trung ương (9%).20 Các nguyên nhân khác bao gồm tập thể dục, đau đớn, căng thẳng, buồn nôn nghiêm trọng, tình trạng hậu phẫu và, hiếm khi, Hạ natri máu Thu thập bệnh sử và tiến hành khám sức khỏe."
+            "text": "Tuy nhiên, chẩn đoán SIAD đòi hỏi phải loại trừ suy tuyến thượng thận thứ phát và suy giáp nặng. Trên thực tế, các xét nghiệm huyết thanh và nước tiểu cần thiết để chẩn đoán thường bị bỏ qua; Sổ đăng ký Hạ natri máu cho thấy các xét nghiệm đó chỉ được hoàn thành ở 21% bệnh nhân được chẩn đoán mắc SIAD. Nguyên nhân gây ra SIAD rất nhiều (Bảng 1). Các nhóm nguyên nhân chính (và tần suất tương đối) của SIAD được ghi nhận trong Sổ đăng ký Hạ natri máu bao gồm ung thư (24%), một số loại thuốc (18%), các bệnh lý về phổi (11%) và rối loạn hệ thần kinh trung ương (9%). Các nguyên nhân khác bao gồm tập thể dục, đau đớn, căng thẳng, buồn nôn nghiêm trọng, tình trạng hậu phẫu và, hiếm khi, Hạ natri máu Thu thập bệnh sử và tiến hành khám sức khỏe."
           },
           {
             "type": "paragraph",
@@ -105,7 +105,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "các biến thể tăng chức năng của gen mã hóa thụ thể vasopressin 2 (trong SIAD do thận).2-4 Thường có nhiều hơn một nguyên nhân cùng xuất hiện.12,21 Thuốc chống trầm cảm là loại thuốc thường gây ra hội chứng này nhất, đặc biệt là ở phụ nữ lớn tuổi thiếu cân22; nguy cơ liên quan đến việc sử dụng thuốc chống trầm cảm được báo cáo là cao nhất khi sử dụng thuốc ức chế tái hấp thu serotonin có chọn lọc và thấp nhất khi sử dụng mirtazapine. Không xác định được nguyên nhân ở 17 đến 60% bệnh nhân mắc SIAD, tùy thuộc vào mức độ đánh giá và tuổi của bệnh nhân (tỷ lệ mắc cao nhất ở người lớn tuổi).21,23 Khắc phục tình trạng hạ natri máu khi ngừng sử dụng thuốc."
+            "text": "các biến thể tăng chức năng của gen mã hóa thụ thể vasopressin 2 (trong SIAD do thận). Thường có nhiều hơn một nguyên nhân cùng xuất hiện. Thuốc chống trầm cảm là loại thuốc thường gây ra hội chứng này nhất, đặc biệt là ở phụ nữ lớn tuổi thiếu cân22; nguy cơ liên quan đến việc sử dụng thuốc chống trầm cảm được báo cáo là cao nhất khi sử dụng thuốc ức chế tái hấp thu serotonin có chọn lọc và thấp nhất khi sử dụng mirtazapine. Không xác định được nguyên nhân ở 17 đến 60% bệnh nhân mắc SIAD, tùy thuộc vào mức độ đánh giá và tuổi của bệnh nhân (tỷ lệ mắc cao nhất ở người lớn tuổi). Khắc phục tình trạng hạ natri máu khi ngừng sử dụng thuốc."
           },
           {
             "type": "paragraph",
@@ -141,14 +141,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc xác định tác dụng của thuốc giúp thiết lập mối quan hệ nhân quả. Trong trường hợp không có dấu hiệu chẩn đoán lâm sàng, các chuyên gia thường khuyến nghị chụp cắt lớp vi tính (CT) vùng đầu và ngực; nếu kết quả chụp ảnh âm tính, có thể xem xét chụp CT vùng bụng và khung chậu.4 Sự quản lý Điều trị khẩn cấp Cần điều trị khẩn cấp cho bệnh nhân mắc SIAD có các triệu chứng hạ natri máu nghiêm trọng (ví dụ: buồn ngủ, co giật, suy hô hấp tim mạch hoặc hôn mê); các triệu chứng từ trung bình đến nặng..."
+            "text": "Việc xác định tác dụng của thuốc giúp thiết lập mối quan hệ nhân quả. Trong trường hợp không có dấu hiệu chẩn đoán lâm sàng, các chuyên gia thường khuyến nghị chụp cắt lớp vi tính (CT) vùng đầu và ngực; nếu kết quả chụp ảnh âm tính, có thể xem xét chụp CT vùng bụng và khung chậu. Sự quản lý Điều trị khẩn cấp Cần điều trị khẩn cấp cho bệnh nhân mắc SIAD có các triệu chứng hạ natri máu nghiêm trọng (ví dụ: buồn ngủ, co giật, suy hô hấp tim mạch hoặc hôn mê); các triệu chứng từ trung bình đến nặng..."
           }
         ]
       },
       {
         "id": "u1_s2",
         "code": "1.2",
-        "title": "Hội chứng Tiết ADH Không thích hợp (SIAD) & Hạ natri máu — Mục 2",
+        "title": "Causes of the Syndrome of Inappropriate Antidiuresis (SIAD)",
         "blocks": [
           {
             "type": "paragraph",
@@ -156,15 +156,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thông thường, những bệnh nhân này bị hạ natri máu cấp tính, nhưng một số người bị hạ natri máu cấp tính trên nền mạn tính hoặc hạ natri máu mạn tính nghiêm trọng.2,12,16,17,24-26 high-dose intravenous cyclophosphamide can result in severe hyponatremia if large amounts of fluid Prevention of exercise-associated hyponatremia requires that athletes drink only in response to thirst and pain, stress, nausea, anesthesia, opiates, and hypotonic fluids; most cases of hereditary SIAD feature Idiopathic Widely variable prevalence (17 to 60% of cases), most commonly reported in older patients; occasionavoid weight gain during exercise; in postoperative state, hyponatremia reflects combined effects of especially in underweight older women (risk is highest with SSRIs and lowest with mirtazapine); persistent activation of V2R (gene located on the X chromosome) that is unresponsive to vaptans ally, an apparent idiopathic case has later been found to have been caused by occult tumor Phương pháp điều trị truyền thống là truyền chậm dung dịch natri clorua 3% để tăng nồng độ natri huyết thanh lên 1 đến 2 mmol/lít/giờ trong vài giờ, với giới hạn điều chỉnh là 8 đến 10 mmol/lít trong 24 giờ và 18 đến 25 mmol/lít trong 48 giờ.7 Phương pháp nhanh hiện nay, được hỗ trợ bởi hướng dẫn từ hội đồng chuyên gia Mỹ-Ireland và hướng dẫn của châu Âu, là truyền tĩnh mạch 100 ml và 150 ml dung dịch natri clorua 3%, tương ứng, và lặp lại hai hoặc ba lần nếu cần.16,17 Mục tiêu của phương pháp điều trị này là tăng nồng độ natri huyết thanh lên 4 đến 6 mmol/lít trong vòng 1 đến 2 giờ, mức tăng đủ để đảo ngược các biểu hiện lâm sàng của phù não.16,17 Các hướng dẫn đặt ra giới hạn điều chỉnh là 10 mmol/lít trong vòng 24 giờ đầu và 18 mmol/lít trong vòng 48 giờ đầu."
+            "text": "Thông thường, những bệnh nhân này bị hạ natri máu cấp tính, nhưng một số người bị hạ natri máu cấp tính trên nền mạn tính hoặc hạ natri máu mạn tính nghiêm trọng. high-dose intravenous cyclophosphamide can result in severe hyponatremia if large amounts of fluid Prevention of exercise-associated hyponatremia requires that athletes drink only in response to thirst and pain, stress, nausea, anesthesia, opiates, and hypotonic fluids; most cases of hereditary SIAD feature Idiopathic Widely variable prevalence (17 to 60% of cases), most commonly reported in older patients; occasionavoid weight gain during exercise; in postoperative state, hyponatremia reflects combined effects of especially in underweight older women (risk is highest with SSRIs and lowest with mirtazapine); persistent activation of V2R (gene located on the X chromosome) that is unresponsive to vaptans ally, an apparent idiopathic case has later been found to have been caused by occult tumor Phương pháp điều trị truyền thống là truyền chậm dung dịch natri clorua 3% để tăng nồng độ natri huyết thanh lên 1 đến 2 mmol/lít/giờ trong vài giờ, với giới hạn điều chỉnh là 8 đến 10 mmol/lít trong 24 giờ và 18 đến 25 mmol/lít trong 48 giờ. Phương pháp nhanh hiện nay, được hỗ trợ bởi hướng dẫn từ hội đồng chuyên gia Mỹ-Ireland và hướng dẫn của châu Âu, là truyền tĩnh mạch 100 ml và 150 ml dung dịch natri clorua 3%, tương ứng, và lặp lại hai hoặc ba lần nếu cần. Mục tiêu của phương pháp điều trị này là tăng nồng độ natri huyết thanh lên 4 đến 6 mmol/lít trong vòng 1 đến 2 giờ, mức tăng đủ để đảo ngược các biểu hiện lâm sàng của phù não. Các hướng dẫn đặt ra giới hạn điều chỉnh là 10 mmol/lít trong vòng 24 giờ đầu và 18 mmol/lít trong vòng 48 giờ đầu."
           },
           {
             "type": "paragraph",
-            "text": "Giới hạn điều chỉnh được áp đặt vì việc điều chỉnh quá nhanh tình trạng hạ natri máu mãn tính làm tăng nguy cơ mất myelin do thẩm thấu, một biến chứng hiếm gặp nhưng có khả năng gây hậu quả nghiêm trọng, liên quan đến cầu não trung tâm hoặc các cấu trúc ngoài cầu não và có thể gây tăng phản xạ, liệt giả hành tủy, hội chứng Parkinson, hội chứng khóa trong và tử vong.16,17,25 are prescribed for prevention of hemorrhagic cystitis of V2R (e.g., SSRIs, haloperidol, carbamazepine, of-function variants in V2R gene (nephrogenic general anesthesia, postoperative state, gaindesmopressin and oxytocin), and stimulants Other Exercise-associated, pain, stress, severe nausea, cyclophosphamide, and chlorpropamide) Đối với những bệnh nhân có nguy cơ cao bị mất myelin do thẩm thấu (ví dụ: hạ natri máu mãn tính <110 mmol/lít, rối loạn sử dụng rượu, bệnh gan hoặc ghép gan, thiếu kali hoặc suy dinh dưỡng), giới hạn điều chỉnh là 8 mmol/lít trong bất kỳ khoảng thời gian 24 giờ nào.12,16,17 Các chuyên gia khác khuyến nghị giới hạn điều chỉnh nghiêm ngặt hơn: trong bất kỳ khoảng thời gian 24 giờ nào- Trong khoảng thời gian một giờ, giới hạn điều chỉnh là 8 mmol/lít đối với bệnh nhân có nguy cơ thấp bị mất myelin do thẩm thấu và 6 mmol/lít đối với bệnh nhân có nguy cơ cao.2,12,25 Nếu biết tình trạng hạ natri máu là cấp tính (ví dụ, xảy ra trong giai đoạn hậu phẫu), việc tuân thủ giới hạn điều chỉnh là không cần thiết."
+            "text": "Giới hạn điều chỉnh được áp đặt vì việc điều chỉnh quá nhanh tình trạng hạ natri máu mãn tính làm tăng nguy cơ mất myelin do thẩm thấu, một biến chứng hiếm gặp nhưng có khả năng gây hậu quả nghiêm trọng, liên quan đến cầu não trung tâm hoặc các cấu trúc ngoài cầu não và có thể gây tăng phản xạ, liệt giả hành tủy, hội chứng Parkinson, hội chứng khóa trong và tử vong. are prescribed for prevention of hemorrhagic cystitis of V2R (e.g., SSRIs, haloperidol, carbamazepine, of-function variants in V2R gene (nephrogenic general anesthesia, postoperative state, gaindesmopressin and oxytocin), and stimulants Other Exercise-associated, pain, stress, severe nausea, cyclophosphamide, and chlorpropamide) Đối với những bệnh nhân có nguy cơ cao bị mất myelin do thẩm thấu (ví dụ: hạ natri máu mãn tính <110 mmol/lít, rối loạn sử dụng rượu, bệnh gan hoặc ghép gan, thiếu kali hoặc suy dinh dưỡng), giới hạn điều chỉnh là 8 mmol/lít trong bất kỳ khoảng thời gian 24 giờ nào. Các chuyên gia khác khuyến nghị giới hạn điều chỉnh nghiêm ngặt hơn: trong bất kỳ khoảng thời gian 24 giờ nào- Trong khoảng thời gian một giờ, giới hạn điều chỉnh là 8 mmol/lít đối với bệnh nhân có nguy cơ thấp bị mất myelin do thẩm thấu và 6 mmol/lít đối với bệnh nhân có nguy cơ cao. Nếu biết tình trạng hạ natri máu là cấp tính (ví dụ, xảy ra trong giai đoạn hậu phẫu), việc tuân thủ giới hạn điều chỉnh là không cần thiết."
           },
           {
             "type": "paragraph",
-            "text": "Tuy nhiên, thời gian kéo dài của tình trạng hạ natri máu thường không thể xác định được<sup>12</sup>; ngay cả trong trường hợp hạ natri máu liên quan đến tập thể dục, tình trạng hạ natri máu mãn tính từ trước vẫn có thể xảy ra."
+            "text": "Tuy nhiên, thời gian kéo dài của tình trạng hạ natri máu thường không thể xác định được; ngay cả trong trường hợp hạ natri máu liên quan đến tập thể dục, tình trạng hạ natri máu mãn tính từ trước vẫn có thể xảy ra."
           },
           {
             "type": "subheading",
@@ -172,11 +172,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Không thể loại trừ khả năng bị run tay chân. Điều trị khẩn cấp đòi hỏi phải theo dõi chặt chẽ, tốt nhất là tại đơn vị chăm sóc tích cực, và tham khảo ý kiến của chuyên gia (ví dụ: bác sĩ hồi sức tích cực, bác sĩ thận học hoặc bác sĩ nội tiết).2 Một nghiên cứu không ngẫu nhiên liên quan đến các bệnh nhân mắc hội chứng SIAD nặng có triệu chứng được điều trị bằng 100 ml dung dịch natri clorua 3% tiêm tĩnh mạch nhanh cho thấy sự gia tăng nồng độ natri huyết thanh lớn hơn so với nhóm đối chứng lịch sử, trong đó bệnh nhân được truyền liên tục dung dịch natri clorua 3% (6 mmol/lít so với 3 mmol/lít sau 6 giờ) và báo cáo sự cải thiện thần kinh tốt hơn trong khoảng thời gian đó27; tình trạng điều chỉnh quá mức xảy ra ở 4,5% bệnh nhân được truyền natri clorua tĩnh mạch nhanh so với không có bệnh nhân nào được truyền liên tục, và liệu pháp hạ natri trở lại được sử dụng lần lượt ở 23% và 0%."
+            "text": "Không thể loại trừ khả năng bị run tay chân. Điều trị khẩn cấp đòi hỏi phải theo dõi chặt chẽ, tốt nhất là tại đơn vị chăm sóc tích cực, và tham khảo ý kiến của chuyên gia (ví dụ: bác sĩ hồi sức tích cực, bác sĩ thận học hoặc bác sĩ nội tiết). Một nghiên cứu không ngẫu nhiên liên quan đến các bệnh nhân mắc hội chứng SIAD nặng có triệu chứng được điều trị bằng 100 ml dung dịch natri clorua 3% tiêm tĩnh mạch nhanh cho thấy sự gia tăng nồng độ natri huyết thanh lớn hơn so với nhóm đối chứng lịch sử, trong đó bệnh nhân được truyền liên tục dung dịch natri clorua 3% (6 mmol/lít so với 3 mmol/lít sau 6 giờ) và báo cáo sự cải thiện thần kinh tốt hơn trong khoảng thời gian đó27; tình trạng điều chỉnh quá mức xảy ra ở 4,5% bệnh nhân được truyền natri clorua tĩnh mạch nhanh so với không có bệnh nhân nào được truyền liên tục, và liệu pháp hạ natri trở lại được sử dụng lần lượt ở 23% và 0%."
           },
           {
             "type": "paragraph",
-            "text": "Hai nghiên cứu nhỏ khác cũng cho thấy tỷ lệ điều chỉnh quá mức cao (17% và 28%) và liệu pháp hạ natri trở lại (41% và 28%) với phương pháp tiêm nhanh (150 ml mỗi liều); Tuy nhiên, các nghiên cứu này bao gồm nhiều người tham gia bị giảm thể tích máu, trong đó tình trạng tăng tiết nước có thể đã phát triển sau khi bù đủ thể tích máu.28,29 Tình trạng điều chỉnh quá mức có thể xảy ra do sử dụng quá liều dung dịch natri clorua 3% do tiêm lặp lại liều cố định.2,12,30 Tác dụng của một liều nhất định lên nồng độ natri huyết thanh phụ thuộc vào nồng độ natri ban đầu và tổng lượng nước trong cơ thể (yếu tố sau bị ảnh hưởng bởi giới tính, cân nặng và lượng mỡ cơ thể)."
+            "text": "Hai nghiên cứu nhỏ khác cũng cho thấy tỷ lệ điều chỉnh quá mức cao (17% và 28%) và liệu pháp hạ natri trở lại (41% và 28%) với phương pháp tiêm nhanh (150 ml mỗi liều); Tuy nhiên, các nghiên cứu này bao gồm nhiều người tham gia bị giảm thể tích máu, trong đó tình trạng tăng tiết nước có thể đã phát triển sau khi bù đủ thể tích máu. Tình trạng điều chỉnh quá mức có thể xảy ra do sử dụng quá liều dung dịch natri clorua 3% do tiêm lặp lại liều cố định. Tác dụng của một liều nhất định lên nồng độ natri huyết thanh phụ thuộc vào nồng độ natri ban đầu và tổng lượng nước trong cơ thể (yếu tố sau bị ảnh hưởng bởi giới tính, cân nặng và lượng mỡ cơ thể)."
           },
           {
             "type": "paragraph",
@@ -184,11 +184,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự thay đổi nồng độ natri so với mức ban đầu được tính theo công thức sau: (natri + kali) dung dịch truyền – nồng độ natri ban đầu ÷ tổng lượng nước trong cơ thể + 1.2,5,12 Công thức này đã được kiểm chứng đối với bệnh nhân mắc hội chứng tiết hormone chống bài niệu không phù hợp (SIAD) vẫn còn dùng thuốc chống bài niệu, với nồng độ natri huyết thanh thực tế sau 24 giờ rất giống với mức dự đoán.31,32 Tình trạng điều chỉnh quá mức cũng có thể xảy ra do chuyển sang giai đoạn bài tiết nước tiểu (lượng nước tiểu >100 ml/giờ) sau khi ngừng sử dụng thuốc gây bệnh hoặc đảo ngược tình trạng SIAD tạm thời (ví dụ: trạng thái sau phẫu thuật)."
+            "text": "Sự thay đổi nồng độ natri so với mức ban đầu được tính theo công thức sau: (natri + kali) dung dịch truyền – nồng độ natri ban đầu ÷ tổng lượng nước trong cơ thể + 1.2,5,12 Công thức này đã được kiểm chứng đối với bệnh nhân mắc hội chứng tiết hormone chống bài niệu không phù hợp (SIAD) vẫn còn dùng thuốc chống bài niệu, với nồng độ natri huyết thanh thực tế sau 24 giờ rất giống với mức dự đoán. Tình trạng điều chỉnh quá mức cũng có thể xảy ra do chuyển sang giai đoạn bài tiết nước tiểu (lượng nước tiểu >100 ml/giờ) sau khi ngừng sử dụng thuốc gây bệnh hoặc đảo ngược tình trạng SIAD tạm thời (ví dụ: trạng thái sau phẫu thuật)."
           },
           {
             "type": "paragraph",
-            "text": "Tác động của bài tiết nước tiểu lên huyết thanh Có thể định lượng natri bằng công thức tính lượng dịch mất đơn giản. <sup>12</sup> Để đối phó với nguy cơ này, desmopressin có thể được sử dụng chủ động (dự đoán tình trạng mất nước) hoặc phản ứng (đáp ứng với tình trạng mất nước ).<sup>25,32,33</sup> Tuy nhiên, các thử nghiệm ngẫu nhiên về desmopressin trong những bối cảnh này còn thiếu; các nghiên cứu hồi cứu đã cho thấy không có lợi ích nhất quán nào liên quan đến việc sử dụng thuốc này và các biến chứng tiềm ẩn, bao gồm quá tải thể tích, thời gian nằm viện kéo dài hơn, nhiều xét nghiệm hơn và tình trạng hạ natri máu trầm trọng hơn.<sup>34-36</sup> Nếu xảy ra tình trạng điều chỉnh quá mức, cần điều trị khẩn cấp, bao gồm ngừng sử dụng dung dịch natri clorua 3%, truyền dung dịch dextrose 5% trong nước và sử dụng desmopressin như liệu pháp cứu nguy.<sup>2,25</sup> Vì sự giữ lại kali làm tăng natri huyết thanh, cần hết sức thận trọng khi bổ sung kali trong điều trị hạ natri máu để tránh điều chỉnh quá mức.<sup>2,12</sup> Điều trị không khẩn cấp Chỉ có dưới 5% bệnh nhân bị hạ natri máu có các triệu chứng đủ nghiêm trọng để cần điều trị cấp cứu.2,19 Đối với phần lớn bệnh nhân, việc điều trị tập trung vào giải quyết nguyên nhân (hoặc các nguyên nhân) cơ bản và thường được thực hiện ngoại trú; ngoại lệ bao gồm điều trị cho những bệnh nhân nhập viện để quản lý nguyên nhân cơ bản gây hạ natri máu hoặc có nồng độ natri huyết thanh dưới 120 mmol/lít."
+            "text": "Tác động của bài tiết nước tiểu lên huyết thanh Có thể định lượng natri bằng công thức tính lượng dịch mất đơn giản. Để đối phó với nguy cơ này, desmopressin có thể được sử dụng chủ động (dự đoán tình trạng mất nước) hoặc phản ứng (đáp ứng với tình trạng mất nước ). Tuy nhiên, các thử nghiệm ngẫu nhiên về desmopressin trong những bối cảnh này còn thiếu; các nghiên cứu hồi cứu đã cho thấy không có lợi ích nhất quán nào liên quan đến việc sử dụng thuốc này và các biến chứng tiềm ẩn, bao gồm quá tải thể tích, thời gian nằm viện kéo dài hơn, nhiều xét nghiệm hơn và tình trạng hạ natri máu trầm trọng hơn. Nếu xảy ra tình trạng điều chỉnh quá mức, cần điều trị khẩn cấp, bao gồm ngừng sử dụng dung dịch natri clorua 3%, truyền dung dịch dextrose 5% trong nước và sử dụng desmopressin như liệu pháp cứu nguy. Vì sự giữ lại kali làm tăng natri huyết thanh, cần hết sức thận trọng khi bổ sung kali trong điều trị hạ natri máu để tránh điều chỉnh quá mức. Điều trị không khẩn cấp Chỉ có dưới 5% bệnh nhân bị hạ natri máu có các triệu chứng đủ nghiêm trọng để cần điều trị cấp cứu. Đối với phần lớn bệnh nhân, việc điều trị tập trung vào giải quyết nguyên nhân (hoặc các nguyên nhân) cơ bản và thường được thực hiện ngoại trú; ngoại lệ bao gồm điều trị cho những bệnh nhân nhập viện để quản lý nguyên nhân cơ bản gây hạ natri máu hoặc có nồng độ natri huyết thanh dưới 120 mmol/lít."
           },
           {
             "type": "paragraph",
@@ -196,31 +196,31 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các nghiên cứu quan sát ở bệnh nhân mắc SIAD mạn tính mức độ vừa hoặc nặng đã cho thấy mối liên hệ giữa việc điều chỉnh nồng độ natri và sự cải thiện về khả năng nhận thức thần kinh, chức năng vận động và tâm trạng13,37,38; tuy nhiên, các khía cạnh khác của việc chăm sóc bệnh nhân, bao gồm điều trị các bệnh đồng mắc liên quan, có thể làm sai lệch những phát hiện này."
+            "text": "Các nghiên cứu quan sát ở bệnh nhân mắc SIAD mạn tính mức độ vừa hoặc nặng đã cho thấy mối liên hệ giữa việc điều chỉnh nồng độ natri và sự cải thiện về khả năng nhận thức thần kinh, chức năng vận động và tâm trạng; tuy nhiên, các khía cạnh khác của việc chăm sóc bệnh nhân, bao gồm điều trị các bệnh đồng mắc liên quan, có thể làm sai lệch những phát hiện này."
           },
           {
             "type": "paragraph",
-            "text": "Dữ liệu hạn chế từ các thử nghiệm ngẫu nhiên có đối chứng cho thấy sự cải thiện điểm số thành phần thể chất của Bảng câu hỏi Khảo sát Sức khỏe Ngắn gọn 12 mục (một công cụ để đánh giá chất lượng cuộc sống) khi nồng độ natri tăng lên.39 Ngoài ra, sự gia tăng nồng độ natri huyết thanh ở bệnh nhân mắc SIAD mạn tính Hội chứng tiết hormone chống bài niệu không phù hợp (SIAD) và hạ natri máu nhẹ hoặc vừa phải có liên quan đến sự gia tăng các dấu hiệu của việc điều chỉnh quá mức hoặc các tác dụng phụ nghiêm trọng khác.46 Urê đã được sử dụng hiệu quả trong điều trị SIAD do thận.45 Bệnh nhân mắc SIAD thường có lượng protein thấp11; tăng mức hạ natri máu ở bất kỳ mức độ nào ở bệnh nhân mắc SIAD. một số liệu pháp dành cho bệnh nhân mắc SIAD (Bảng 2)."
+            "text": "Dữ liệu hạn chế từ các thử nghiệm ngẫu nhiên có đối chứng cho thấy sự cải thiện điểm số thành phần thể chất của Bảng câu hỏi Khảo sát Sức khỏe Ngắn gọn 12 mục (một công cụ để đánh giá chất lượng cuộc sống) khi nồng độ natri tăng lên. Ngoài ra, sự gia tăng nồng độ natri huyết thanh ở bệnh nhân mắc SIAD mạn tính Hội chứng tiết hormone chống bài niệu không phù hợp (SIAD) và hạ natri máu nhẹ hoặc vừa phải có liên quan đến sự gia tăng các dấu hiệu của việc điều chỉnh quá mức hoặc các tác dụng phụ nghiêm trọng khác. Urê đã được sử dụng hiệu quả trong điều trị SIAD do thận. Bệnh nhân mắc SIAD thường có lượng protein thấp11; tăng mức hạ natri máu ở bất kỳ mức độ nào ở bệnh nhân mắc SIAD. một số liệu pháp dành cho bệnh nhân mắc SIAD (Bảng 2)."
           },
           {
             "type": "paragraph",
-            "text": "Hạn chế dịch, phương pháp điều trị đầu tiên, tuy rẻ và an toàn nhưng lại không hiệu quả. đoán SIAD là một tác nhân điều trị rất hiệu quả.47 Trong một nhóm nhỏ không đáp ứng với phương pháp này.2,16 Một phân tolvaptan để điều trị hạ natri máu, những bệnh nhân được điều trị bằng tolvaptan có mức natri huyết thanh tăng cao hơn so với những bệnh nhân được điều trị bằng giả dược."
+            "text": "Hạn chế dịch, phương pháp điều trị đầu tiên, tuy rẻ và an toàn nhưng lại không hiệu quả. đoán SIAD là một tác nhân điều trị rất hiệu quả. Trong một nhóm nhỏ không đáp ứng với phương pháp này. Một phân tolvaptan để điều trị hạ natri máu, những bệnh nhân được điều trị bằng tolvaptan có mức natri huyết thanh tăng cao hơn so với những bệnh nhân được điều trị bằng giả dược."
           },
           {
             "type": "paragraph",
-            "text": "Tolvaptan, chất ức chế cạnh tranh thụ thể vasopressin 2 trong ống góp, là một tác nhân điều trị rất hiệu quả.47 Trong một nhóm nhỏ không đáp ứng với phương pháp này.2,16 Một thử nghiệm ngẫu nhiên, có đối chứng giả dược đánh giá việc hạn chế dịch (lượng dịch đưa vào hạn chế ở mức 1 lít mỗi ngày) so với không điều trị hạ natri máu ở 46 bệnh nhân mắc SIAD mãn tính (trong đó các nguyên nhân cấp tính và có thể đảo ngược đã được loại trừ) Mức trung bình cho thấy sự gia tăng nhẹ nồng độ natri huyết thanh hàng ngày, diện tích dưới đường cong ngày thứ 4.42 mặc dù dữ liệu còn thiếu."
+            "text": "Tolvaptan, chất ức chế cạnh tranh thụ thể vasopressin 2 trong ống góp, là một tác nhân điều trị rất hiệu quả. Trong một nhóm nhỏ không đáp ứng với phương pháp này. Một thử nghiệm ngẫu nhiên, có đối chứng giả dược đánh giá việc hạn chế dịch (lượng dịch đưa vào hạn chế ở mức 1 lít mỗi ngày) so với không điều trị hạ natri máu ở 46 bệnh nhân mắc SIAD mãn tính (trong đó các nguyên nhân cấp tính và có thể đảo ngược đã được loại trừ) Mức trung bình cho thấy sự gia tăng nhẹ nồng độ natri huyết thanh hàng ngày, diện tích dưới đường cong ngày thứ 4.42 mặc dù dữ liệu còn thiếu."
           },
           {
             "type": "paragraph",
-            "text": "Trong một nghiên cứu hồi cứu kéo dài đến ngày thứ 30, những bệnh nhân được điều trị bằng nước và khô miệng là phổ biến, và tình trạng điều chỉnh quá mức hạ natri máu xảy ra ở 5,9% bệnh nhân được điều trị bằng tolvaptan.39 Trong một nghiên cứu mở rộng nhãn mở của các thử nghiệm này, liệu pháp thay thế hàng ngày bằng tolvaptan tiếp tục có hiệu quả trong hơn 4 năm.48 Tolvaptan chống chỉ định với các thuốc này."
+            "text": "Trong một nghiên cứu hồi cứu kéo dài đến ngày thứ 30, những bệnh nhân được điều trị bằng nước và khô miệng là phổ biến, và tình trạng điều chỉnh quá mức hạ natri máu xảy ra ở 5,9% bệnh nhân được điều trị bằng tolvaptan. Trong một nghiên cứu mở rộng nhãn mở của các thử nghiệm này, liệu pháp thay thế hàng ngày bằng tolvaptan tiếp tục có hiệu quả trong hơn 4 năm. Tolvaptan chống chỉ định với các thuốc này."
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân dùng viên muối (liều trung bình 5 g mỗi ngày) có mức tăng trung bình nồng độ natri huyết thanh là 5,2 mmol/lít, so với 3,1 mmol/lít ở những nhiên, có đối chứng, nhãn mở liên quan đến 92 bệnh nhân mắc SIAD, cần thận trọng khi điều trị bằng muối với nồng độ không hiệu quả trong việc điều trị SIAD do thận.4 Một thuật toán điều trị cho SIAD được thể hiện trong Hình 2. Ngoài ra, furosemide cũng làm tăng nguy cơ tổn thương thận cấp tính và hạ kali máu."
+            "text": "Bệnh nhân dùng viên muối (liều trung bình 5 g mỗi ngày) có mức tăng trung bình nồng độ natri huyết thanh là 5,2 mmol/lít, so với 3,1 mmol/lít ở những nhiên, có đối chứng, nhãn mở liên quan đến 92 bệnh nhân mắc SIAD, cần thận trọng khi điều trị bằng muối với nồng độ không hiệu quả trong việc điều trị SIAD do thận. Một thuật toán điều trị cho SIAD được thể hiện trong Hình 2. Ngoài ra, furosemide cũng làm tăng nguy cơ tổn thương thận cấp tính và hạ kali máu."
           },
           {
             "type": "paragraph",
-            "text": "Dữ liệu gần đây hơn ủng hộ vai trò tiềm tàng của nó đối với tổn thương thận và hạ kali máu.44 nhân mắc hội chứng tiết hormone chống bài niệu không phù hợp (SIAD). Trong một thử nghiệm ngẫu nhiên có đối chứng bao gồm 87 bệnh nhân, việc hạn chế dịch uống xuống 1 lít mỗi ngày cộng với điều trị bằng empagliflozin có liên quan đến sự gia tăng nồng độ natri huyết thanh vào ngày thứ 5 nhiều hơn so với chỉ hạn chế dịch uống đơn thuần (10 mmol/lít so với 7 mmol/lít). Một nghiên cứu hồi cứu cho thấy trong số 12 bệnh nhân được điều trị chỉ bằng urê, nồng độ natri huyết thanh tăng lên (10 mmol/lít so với 7 mmol/lít)."
+            "text": "Dữ liệu gần đây hơn ủng hộ vai trò tiềm tàng của nó đối với tổn thương thận và hạ kali máu. nhân mắc hội chứng tiết hormone chống bài niệu không phù hợp (SIAD). Trong một thử nghiệm ngẫu nhiên có đối chứng bao gồm 87 bệnh nhân, việc hạn chế dịch uống xuống 1 lít mỗi ngày cộng với điều trị bằng empagliflozin có liên quan đến sự gia tăng nồng độ natri huyết thanh vào ngày thứ 5 nhiều hơn so với chỉ hạn chế dịch uống đơn thuần (10 mmol/lít so với 7 mmol/lít). Một nghiên cứu hồi cứu cho thấy trong số 12 bệnh nhân được điều trị chỉ bằng urê, nồng độ natri huyết thanh tăng lên (10 mmol/lít so với 7 mmol/lít)."
           },
           {
             "type": "paragraph",
@@ -232,14 +232,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các liệu pháp khác bao gồm tăng lượng muối, urê, natri hoặc protein hấp thụ,16,17,24,26 tolvaptan ít cần hạn chế dịch hơn và thời gian nằm viện ngắn hơn so với những bệnh nhân dùng giả dược.39 Tuy nhiên, khát bệnh nhân không dùng viên muối.43 Viên muối cộng với furosemide được sử dụng rộng rãi dựa trên giả thuyết rằng lượng muối mất đi trong nước tiểu thúc đẩy lợi tiểu, do đó làm tăng nồng độ natri huyết thanh."
+            "text": "Các liệu pháp khác bao gồm tăng lượng muối, urê, natri hoặc protein hấp thụ,16,17,24,26 tolvaptan ít cần hạn chế dịch hơn và thời gian nằm viện ngắn hơn so với những bệnh nhân dùng giả dược. Tuy nhiên, khát bệnh nhân không dùng viên muối. Viên muối cộng với furosemide được sử dụng rộng rãi dựa trên giả thuyết rằng lượng muối mất đi trong nước tiểu thúc đẩy lợi tiểu, do đó làm tăng nồng độ natri huyết thanh."
           }
         ]
       },
       {
         "id": "u1_s3",
         "code": "1.3",
-        "title": "Hội chứng Tiết ADH Không thích hợp (SIAD) & Hạ natri máu — Phần 3",
+        "title": "Transient SIAD",
         "blocks": [
           {
             "type": "subheading",
@@ -255,11 +255,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tuy nhiên, mặc dù tần suất các biến cố bất lợi nghiêm trọng không khác biệt đáng kể giữa nhóm dùng empagliflozin và nhóm dùng giả dược trong thử nghiệm đó, empagliflozin có liên quan đến rối loạn chức năng thận thoáng qua ở 4 bệnh nhân và điều chỉnh quá mức tình trạng hạ natri máu ở 2 bệnh nhân (so với không có bệnh nhân nào và 1 bệnh nhân, tương ứng, trong nhóm dùng giả dược).49 Trong một thử nghiệm chéo ngẫu nhiên kéo dài 4 tuần tiếp theo liên quan đến 14 bệnh nhân, điều trị bằng empagliflozin đã dẫn đến sự tăng 4,1 mmol/lít nồng độ natri huyết thanh, so với không có sự tăng nào ở nhóm dùng giả dược.50 Các lĩnh vực chưa chắc chắn Liệu mối liên hệ quan sát được giữa bệnh nhân được mô tả trong trường hợp này mắc chứng hạ natri máu mãn tính và các số bằng chứng ủng hộ mối quan hệ nhân quả."
+            "text": "Tuy nhiên, mặc dù tần suất các biến cố bất lợi nghiêm trọng không khác biệt đáng kể giữa nhóm dùng empagliflozin và nhóm dùng giả dược trong thử nghiệm đó, empagliflozin có liên quan đến rối loạn chức năng thận thoáng qua ở 4 bệnh nhân và điều chỉnh quá mức tình trạng hạ natri máu ở 2 bệnh nhân (so với không có bệnh nhân nào và 1 bệnh nhân, tương ứng, trong nhóm dùng giả dược). Trong một thử nghiệm chéo ngẫu nhiên kéo dài 4 tuần tiếp theo liên quan đến 14 bệnh nhân, điều trị bằng empagliflozin đã dẫn đến sự tăng 4,1 mmol/lít nồng độ natri huyết thanh, so với không có sự tăng nào ở nhóm dùng giả dược. Các lĩnh vực chưa chắc chắn Liệu mối liên hệ quan sát được giữa bệnh nhân được mô tả trong trường hợp này mắc chứng hạ natri máu mãn tính và các số bằng chứng ủng hộ mối quan hệ nhân quả."
           },
           {
             "type": "paragraph",
-            "text": "Ví dụ, việc gây ra chứng hạ natri máu mãn tính ở chuột già dẫn đến mất mật độ xương, teo cơ, bệnh cơ tim và hạ natri máu.14,51 hợp các nghiên cứu quan sát cho thấy tỷ lệ mắc bệnh thấp hơn đáng kể trong bệnh viện và tử vong sau khi xuất viện ở những bệnh nhân có hạ natri máu được cải thiện trong thời gian nằm viện (dưới dạng công thức urê uống) cùng với việc hạn chế dịch truyền xuống 1500 ml mỗi ngày, mặc dù không có dữ liệu từ các thử nghiệm ngẫu nhiên để hỗ trợ phương pháp này. Các phương án thay thế khác cũng không chắc chắn."
+            "text": "Ví dụ, việc gây ra chứng hạ natri máu mãn tính ở chuột già dẫn đến mất mật độ xương, teo cơ, bệnh cơ tim và hạ natri máu. hợp các nghiên cứu quan sát cho thấy tỷ lệ mắc bệnh thấp hơn đáng kể trong bệnh viện và tử vong sau khi xuất viện ở những bệnh nhân có hạ natri máu được cải thiện trong thời gian nằm viện (dưới dạng công thức urê uống) cùng với việc hạn chế dịch truyền xuống 1500 ml mỗi ngày, mặc dù không có dữ liệu từ các thử nghiệm ngẫu nhiên để hỗ trợ phương pháp này. Các phương án thay thế khác cũng không chắc chắn."
           },
           {
             "type": "paragraph",
@@ -295,7 +295,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Bệnh Hen phế quản ở Người lớn",
+        "title": "Patrick G",
         "blocks": [
           {
             "type": "paragraph",
@@ -311,11 +311,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vấn đề lâm sàng Tỷ lệ mắc bệnh hen suyễn ở người lớn tại Hoa Kỳ là khoảng 7,7%.<sup>1</sup> Đây là một trong những bệnh mãn tính không lây nhiễm phổ biến nhất trong nước và trên toàn thế giới.<sup>1,2</sup> Trong số người lớn ở Hoa Kỳ, bệnh hen suyễn ảnh hưởng không cân xứng đến phụ nữ, người da đen hoặc người Puerto Rico, và những người có thu nhập hộ gia đình thấp.<sup>1</sup> Mặc dù tỷ lệ tử vong liên quan đến hen suyễn ở Hoa Kỳ đã giảm từ 15,1 trên một triệu người vào năm 2001 xuống còn 9,9 trên một triệu người vào năm 2017,3 nhưng tỷ lệ tử vong do hen suyễn ở Hoa Kỳ vẫn luôn cao hơn ở người da đen và người Puerto Rico so với người da trắng.4 Ngoài ra, mặc dù hen suyễn nặng chỉ ảnh hưởng đến 5 đến 10% tổng số bệnh nhân mắc hen suyễn, nhưng nó lại chiếm hơn 50% chi phí liên quan đến hen suyễn.5,6 Báo cáo của Nhóm chuyên gia số 3 thuộc Chương trình Giáo dục và Phòng ngừa Hen suyễn Quốc gia định nghĩa hen suyễn là “một rối loạn phức tạp đặc trưng bởi các triệu chứng thay đổi và tái phát, tắc nghẽn đường thở, tăng phản ứng phế quản và viêm nhiễm tiềm ẩn” và lưu ý rằng “[sự tương tác của các đặc điểm này của hen suyễn quyết định các biểu hiện lâm sàng và mức độ nghiêm trọng của hen suyễn cũng như phản ứng với điều trị].”7 Bài viết này tập trung vào những tiến bộ trong điều trị hen suyễn từ nhẹ đến trung bình.7-10 Phương pháp điều trị nên được quyết định dựa trên chẩn đoán hen suyễn đã được xác nhận, bao gồm các phát hiện về tắc nghẽn đường thở thay đổi trên phép đo chức năng hô hấp."
+            "text": "Vấn đề lâm sàng Tỷ lệ mắc bệnh hen suyễn ở người lớn tại Hoa Kỳ là khoảng 7,7%. Đây là một trong những bệnh mãn tính không lây nhiễm phổ biến nhất trong nước và trên toàn thế giới. Trong số người lớn ở Hoa Kỳ, bệnh hen suyễn ảnh hưởng không cân xứng đến phụ nữ, người da đen hoặc người Puerto Rico, và những người có thu nhập hộ gia đình thấp. Mặc dù tỷ lệ tử vong liên quan đến hen suyễn ở Hoa Kỳ đã giảm từ 15,1 trên một triệu người vào năm 2001 xuống còn 9,9 trên một triệu người vào năm 2017,3 nhưng tỷ lệ tử vong do hen suyễn ở Hoa Kỳ vẫn luôn cao hơn ở người da đen và người Puerto Rico so với người da trắng. Ngoài ra, mặc dù hen suyễn nặng chỉ ảnh hưởng đến 5 đến 10% tổng số bệnh nhân mắc hen suyễn, nhưng nó lại chiếm hơn 50% chi phí liên quan đến hen suyễn. Báo cáo của Nhóm chuyên gia số 3 thuộc Chương trình Giáo dục và Phòng ngừa Hen suyễn Quốc gia định nghĩa hen suyễn là “một rối loạn phức tạp đặc trưng bởi các triệu chứng thay đổi và tái phát, tắc nghẽn đường thở, tăng phản ứng phế quản và viêm nhiễm tiềm ẩn” và lưu ý rằng “[sự tương tác của các đặc điểm này của hen suyễn quyết định các biểu hiện lâm sàng và mức độ nghiêm trọng của hen suyễn cũng như phản ứng với điều trị].” Bài viết này tập trung vào những tiến bộ trong điều trị hen suyễn từ nhẹ đến trung bình. Phương pháp điều trị nên được quyết định dựa trên chẩn đoán hen suyễn đã được xác nhận, bao gồm các phát hiện về tắc nghẽn đường thở thay đổi trên phép đo chức năng hô hấp."
           },
           {
             "type": "paragraph",
-            "text": "Các triệu chứng điển hình của hen suyễn cũng là triệu chứng của các bệnh lý hô hấp và không hô hấp khác.7,8 Ho mãn tính, trong trường hợp chức năng phổi bình thường và chụp X- quang ngực bình thường, cần xem xét đến viêm mũi dị ứng và không dị ứng, viêm xoang mũi, polyp mũi, bệnh trào ngược dạ dày thực quản, hội chứng ho sau virus, viêm phế quản mãn tính, viêm phế quản tăng bạch cầu ái toan và ho do thuốc ức chế men chuyển angiotensin."
+            "text": "Các triệu chứng điển hình của hen suyễn cũng là triệu chứng của các bệnh lý hô hấp và không hô hấp khác. Ho mãn tính, trong trường hợp chức năng phổi bình thường và chụp X- quang ngực bình thường, cần xem xét đến viêm mũi dị ứng và không dị ứng, viêm xoang mũi, polyp mũi, bệnh trào ngược dạ dày thực quản, hội chứng ho sau virus, viêm phế quản mãn tính, viêm phế quản tăng bạch cầu ái toan và ho do thuốc ức chế men chuyển angiotensin."
           },
           {
             "type": "paragraph",
@@ -323,15 +323,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các bệnh lý đi kèm với hen suyễn bao gồm bệnh phổi tắc nghẽn mãn tính, suy tim, thuyên tắc phổi và bệnh sarcoidosis.7,8 Tiền sử cá nhân về cơ địa dị ứng (ví dụ: viêm da cơ địa hoặc viêm mũi dị ứng) hoặc tiền sử gia đình mắc bệnh hen suyễn là dấu hiệu gợi ý bệnh hen suyễn."
+            "text": "Các bệnh lý đi kèm với hen suyễn bao gồm bệnh phổi tắc nghẽn mãn tính, suy tim, thuyên tắc phổi và bệnh sarcoidosis. Tiền sử cá nhân về cơ địa dị ứng (ví dụ: viêm da cơ địa hoặc viêm mũi dị ứng) hoặc tiền sử gia đình mắc bệnh hen suyễn là dấu hiệu gợi ý bệnh hen suyễn."
           },
           {
             "type": "paragraph",
-            "text": "Mặc dù hen suyễn thường xuất hiện ở thời thơ ấu, nhiều trẻ em có triệu chứng thuyên giảm ở tuổi dậy thì và tái phát ở tuổi trưởng thành. <sup>11</sup> Khoảng một nửa số người lớn được chẩn đoán mắc bệnh hen suyễn mới đây thực chất lại là người bị tái phát hen suyễn thời thơ ấu.<sup>12,13</sup> Các tác nhân gây hen suyễn điển hình bao gồm tập thể dục, không khí lạnh và các chất gây dị ứng trong nhà và ngoài trời khi hít phải.7 Những người mắc bệnh hen suyễn thường có các triệu chứng khác nhau, có thể kéo dài từ vài giờ đến vài ngày và tự khỏi mà không cần can thiệp nếu tránh được tác nhân gây bệnh."
+            "text": "Mặc dù hen suyễn thường xuất hiện ở thời thơ ấu, nhiều trẻ em có triệu chứng thuyên giảm ở tuổi dậy thì và tái phát ở tuổi trưởng thành. Khoảng một nửa số người lớn được chẩn đoán mắc bệnh hen suyễn mới đây thực chất lại là người bị tái phát hen suyễn thời thơ ấu. Các tác nhân gây hen suyễn điển hình bao gồm tập thể dục, không khí lạnh và các chất gây dị ứng trong nhà và ngoài trời khi hít phải. Những người mắc bệnh hen suyễn thường có các triệu chứng khác nhau, có thể kéo dài từ vài giờ đến vài ngày và tự khỏi mà không cần can thiệp nếu tránh được tác nhân gây bệnh."
           },
           {
             "type": "paragraph",
-            "text": "Có tới 10 đến 25% trường hợp hen suyễn khởi phát mới ở người lớn là do tiếp xúc với các tác nhân liên quan đến công việc (ví dụ: bụi gỗ, bụi ngũ cốc và lông động vật),<sup>14,15</sup> mối tương quan này nhấn mạnh tầm quan trọng của việc đánh giá tiền sử nghề nghiệp và xác định sự tiếp xúc với các tác nhân gây mẫn cảm đã biết để xác định xem có mối quan hệ về mặt thời gian giữa việc tiếp xúc với các tác nhân gây bệnh trong công việc và các triệu chứng hay không.<sup>16</sup> Khoảng 7% người lớn mắc bệnh hen suyễn cũng bị bệnh đường hô hấp trầm trọng hơn do aspirin, đặc trưng bởi ho, tức ngực hoặc thở khò khè trong vòng 30 đến 120 phút sau khi uống aspirin hoặc bất kỳ chất ức chế cyclooxygenase-1 nào.<sup>17</sup> Béo phì, lo âu, trầm cảm và ngưng thở khi ngủ do tắc nghẽn cũng có thể góp phần làm trầm trọng thêm bệnh hen suyễn. Các điểm lâm sàng chính"
+            "text": "Có tới 10 đến 25% trường hợp hen suyễn khởi phát mới ở người lớn là do tiếp xúc với các tác nhân liên quan đến công việc (ví dụ: bụi gỗ, bụi ngũ cốc và lông động vật), mối tương quan này nhấn mạnh tầm quan trọng của việc đánh giá tiền sử nghề nghiệp và xác định sự tiếp xúc với các tác nhân gây mẫn cảm đã biết để xác định xem có mối quan hệ về mặt thời gian giữa việc tiếp xúc với các tác nhân gây bệnh trong công việc và các triệu chứng hay không. Khoảng 7% người lớn mắc bệnh hen suyễn cũng bị bệnh đường hô hấp trầm trọng hơn do aspirin, đặc trưng bởi ho, tức ngực hoặc thở khò khè trong vòng 30 đến 120 phút sau khi uống aspirin hoặc bất kỳ chất ức chế cyclooxygenase-1 nào. Béo phì, lo âu, trầm cảm và ngưng thở khi ngủ do tắc nghẽn cũng có thể góp phần làm trầm trọng thêm bệnh hen suyễn. Các điểm lâm sàng chính"
           },
           {
             "type": "paragraph",
@@ -355,15 +355,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Ba mục tiêu chính trong quản lý hen suyễn là kiểm soát các triệu chứng hen suyễn, giảm nguy cơ bùng phát hen suyễn và giảm thiểu các tác dụng phụ của thuốc (ví dụ: tác dụng phụ của liệu pháp glucocorticoid đường uống).7-10 Mục tiêu kiểm soát hen suyễn là giảm cường độ và tần suất ho ban ngày và ban đêm, tức ngực, thở khò khè và khó thở; duy trì các hoạt động hàng ngày bình thường mà không bị hạn chế bởi các triệu chứng hen suyễn, bao gồm các triệu chứng liên quan đến trường học, công việc và tập thể dục; và chức năng phổi bình thường hoặc gần như bình thường."
+            "text": "Ba mục tiêu chính trong quản lý hen suyễn là kiểm soát các triệu chứng hen suyễn, giảm nguy cơ bùng phát hen suyễn và giảm thiểu các tác dụng phụ của thuốc (ví dụ: tác dụng phụ của liệu pháp glucocorticoid đường uống). Mục tiêu kiểm soát hen suyễn là giảm cường độ và tần suất ho ban ngày và ban đêm, tức ngực, thở khò khè và khó thở; duy trì các hoạt động hàng ngày bình thường mà không bị hạn chế bởi các triệu chứng hen suyễn, bao gồm các triệu chứng liên quan đến trường học, công việc và tập thể dục; và chức năng phổi bình thường hoặc gần như bình thường."
           },
           {
             "type": "paragraph",
-            "text": "Giảm nguy cơ hen suyễn tập trung vào việc ngăn ngừa các đợt bùng phát nghiêm trọng, có thể được định nghĩa là tình trạng xấu đi dẫn đến điều trị bằng glucocorticoid đường uống trong 3 ngày trở lên, phải đến phòng cấp cứu hoặc nhập viện.7,8 Việc điều trị tập trung vào giáo dục bệnh nhân, kiểm soát các tác nhân gây hen suyễn, theo dõi các triệu chứng và chức năng phổi, và liệu pháp dược lý.7-10 Việc trao quyền cho bệnh nhân tham gia tích cực vào quá trình chăm sóc bệnh hen suyễn của họ là rất quan trọng."
+            "text": "Giảm nguy cơ hen suyễn tập trung vào việc ngăn ngừa các đợt bùng phát nghiêm trọng, có thể được định nghĩa là tình trạng xấu đi dẫn đến điều trị bằng glucocorticoid đường uống trong 3 ngày trở lên, phải đến phòng cấp cứu hoặc nhập viện. Việc điều trị tập trung vào giáo dục bệnh nhân, kiểm soát các tác nhân gây hen suyễn, theo dõi các triệu chứng và chức năng phổi, và liệu pháp dược lý. Việc trao quyền cho bệnh nhân tham gia tích cực vào quá trình chăm sóc bệnh hen suyễn của họ là rất quan trọng."
           },
           {
             "type": "paragraph",
-            "text": "Những nỗ lực này bao gồm giáo dục bệnh nhân về các chiến lược để xác định và giảm thiểu các tác nhân gây bệnh, cung cấp thuốc để giảm triệu chứng nhanh chóng và thuốc để duy trì kiểm soát bệnh, khuyến khích tuân thủ liệu pháp kiểm soát hàng ngày để giảm triệu chứng và giảm thiểu rủi ro, và hướng dẫn kỹ thuật sử dụng ống hít đúng cách cho từng loại ống hít được kê đơn.<sup>18</sup> Một số nghiên cứu cho thấy việc giáo dục bệnh nhân như vậy giúp giảm tần suất các đợt bùng phát hen suyễn.19-22 lý các triệu chứng hen suyễn từ trung bình đến nặng tại nhà."
+            "text": "Những nỗ lực này bao gồm giáo dục bệnh nhân về các chiến lược để xác định và giảm thiểu các tác nhân gây bệnh, cung cấp thuốc để giảm triệu chứng nhanh chóng và thuốc để duy trì kiểm soát bệnh, khuyến khích tuân thủ liệu pháp kiểm soát hàng ngày để giảm triệu chứng và giảm thiểu rủi ro, và hướng dẫn kỹ thuật sử dụng ống hít đúng cách cho từng loại ống hít được kê đơn. Một số nghiên cứu cho thấy việc giáo dục bệnh nhân như vậy giúp giảm tần suất các đợt bùng phát hen suyễn. lý các triệu chứng hen suyễn từ trung bình đến nặng tại nhà."
           },
           {
             "type": "paragraph",
@@ -371,7 +371,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong một thử nghiệm ngẫu nhiên, nhãn mở, thực tế liên quan đến người lớn da đen và gốc Latinh mắc bệnh hen suyễn từ trung bình đến nặng, những người tham gia được chỉ định dùng một liều glucocorticoid dạng hít khi nào họ sử dụng ống hít SABA có số lần bùng phát nặng ít hơn 15% so với những người tham gia chỉ sử dụng ống hít SABA.27 đã được sửa chữa.9 Việc theo dõi triệu chứng có thể được hỗ trợ bằng cách sử dụng các công cụ ngắn gọn, do bệnh nhân tự quản lý và được xác nhận để đánh giá kiểm soát hen suyễn, chẳng hạn như Bài kiểm tra Kiểm soát Hen suyễn gồm năm mục (Hình S1 trong Phụ lục bổ sung, có sẵn trong bài viết đầy đủ này tại ).23-25 Dữ liệu so sánh sự kết hợp của glucocorticoid dạng hít và chất chủ vận β2 tác dụng kéo dài (LABA) hoặc SABA như liệu pháp giảm triệu chứng còn hạn chế."
+            "text": "Trong một thử nghiệm ngẫu nhiên, nhãn mở, thực tế liên quan đến người lớn da đen và gốc Latinh mắc bệnh hen suyễn từ trung bình đến nặng, những người tham gia được chỉ định dùng một liều glucocorticoid dạng hít khi nào họ sử dụng ống hít SABA có số lần bùng phát nặng ít hơn 15% so với những người tham gia chỉ sử dụng ống hít SABA. đã được sửa chữa. Việc theo dõi triệu chứng có thể được hỗ trợ bằng cách sử dụng các công cụ ngắn gọn, do bệnh nhân tự quản lý và được xác nhận để đánh giá kiểm soát hen suyễn, chẳng hạn như Bài kiểm tra Kiểm soát Hen suyễn gồm năm mục (Hình S1 trong Phụ lục bổ sung, có sẵn trong bài viết đầy đủ này tại ). Dữ liệu so sánh sự kết hợp của glucocorticoid dạng hít và chất chủ vận β2 tác dụng kéo dài (LABA) hoặc SABA như liệu pháp giảm triệu chứng còn hạn chế."
           },
           {
             "type": "paragraph",
@@ -379,7 +379,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mức độ nghiêm trọng và khả năng kiểm soát hen suyễn Mức độ nghiêm trọng và khả năng kiểm soát hen suyễn được phân loại dựa trên việc xem xét các triệu chứng ban ngày và ban đêm đã xảy ra trong 4 tuần trước khi đến khám, số lần bùng phát dẫn đến việc sử dụng corticosteroid đường uống trong năm qua và chức năng phổi.7,8 Các hướng dẫn khuyến nghị tăng cường điều trị cho bệnh nhân hen suyễn không được kiểm soát và giảm cường độ điều trị sau khi bệnh hen suyễn của bệnh nhân đã được kiểm soát trong 3 tháng với phác đồ điều trị ổn định.7,8 Hướng dẫn điều trị hen suyễn suyễn ở những người từ 12 tuổi trở lên, theo Ủy ban Khoa học Sáng kiến Toàn cầu về Hen suyễn (GINA), trên các loại thuốc hít khác nhau như liệu pháp duy trì và giảm triệu chứng hen suyễn nhẹ, vừa và nặng.8 Liệu pháp giảm đau như liệu pháp điều trị được lựa chọn hiện nay; sự kết hợp chính xác giữa glucocorticoid dạng hít và chất chủ vận β2 là hai loại LABA khác nhau, việc sử dụng liệu pháp giảm triệu chứng không phù hợp không được khuyến cáo sử dụng đồng thời với liệu nhân có triệu chứng hen suyễn không thường xuyên, điều trị khi cần thiết bằng sự kết hợp giữa glucocorticoid dạng hít và chất chủ vận β2 là phương pháp điều trị được lựa chọn hiện nay; sự kết hợp chính xác giữa hai loại LABA khác nhau này phụ thuộc vào tính sẵn có và khả năng chi trả."
+            "text": "Mức độ nghiêm trọng và khả năng kiểm soát hen suyễn Mức độ nghiêm trọng và khả năng kiểm soát hen suyễn được phân loại dựa trên việc xem xét các triệu chứng ban ngày và ban đêm đã xảy ra trong 4 tuần trước khi đến khám, số lần bùng phát dẫn đến việc sử dụng corticosteroid đường uống trong năm qua và chức năng phổi. Các hướng dẫn khuyến nghị tăng cường điều trị cho bệnh nhân hen suyễn không được kiểm soát và giảm cường độ điều trị sau khi bệnh hen suyễn của bệnh nhân đã được kiểm soát trong 3 tháng với phác đồ điều trị ổn định. Hướng dẫn điều trị hen suyễn suyễn ở những người từ 12 tuổi trở lên, theo Ủy ban Khoa học Sáng kiến Toàn cầu về Hen suyễn (GINA), trên các loại thuốc hít khác nhau như liệu pháp duy trì và giảm triệu chứng hen suyễn nhẹ, vừa và nặng. Liệu pháp giảm đau như liệu pháp điều trị được lựa chọn hiện nay; sự kết hợp chính xác giữa glucocorticoid dạng hít và chất chủ vận β2 là hai loại LABA khác nhau, việc sử dụng liệu pháp giảm triệu chứng không phù hợp không được khuyến cáo sử dụng đồng thời với liệu nhân có triệu chứng hen suyễn không thường xuyên, điều trị khi cần thiết bằng sự kết hợp giữa glucocorticoid dạng hít và chất chủ vận β2 là phương pháp điều trị được lựa chọn hiện nay; sự kết hợp chính xác giữa hai loại LABA khác nhau này phụ thuộc vào tính sẵn có và khả năng chi trả."
           },
           {
             "type": "paragraph",
@@ -387,11 +387,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Việc sử dụng formoterol như một biện pháp dự phòng trước khi tập thể dục đã làm giảm tỷ lệ xuất hiện các đợt bùng phát nghiêm trọng xuống 27% so với chỉ sử dụng albuterol khi cần thiết.26 Quản lý hen suyễn cá nhân hóa Đánh giá, điều chỉnh, xem xét lại cho từng cá nhân. nhu cầu của bệnh nhân Triệu chứng Sự trầm trọng thêm Tác dụng phụ Chức năng phổi Các tình trạng cùng tồn tại Sự hài lòng của bệnh nhân w e i v e R Bài hát 1: Bộ điều khiển ưa thích và Người cứu trợ Sử dụng ICS-formoterol làm thuốc giảm đau."
+            "text": "Việc sử dụng formoterol như một biện pháp dự phòng trước khi tập thể dục đã làm giảm tỷ lệ xuất hiện các đợt bùng phát nghiêm trọng xuống 27% so với chỉ sử dụng albuterol khi cần thiết. Quản lý hen suyễn cá nhân hóa Đánh giá, điều chỉnh, xem xét lại cho từng cá nhân. nhu cầu của bệnh nhân Triệu chứng Sự trầm trọng thêm Tác dụng phụ Chức năng phổi Các tình trạng cùng tồn tại Sự hài lòng của bệnh nhân w e i v e R Bài hát 1: Bộ điều khiển ưa thích và Người cứu trợ Sử dụng ICS-formoterol làm thuốc giảm đau."
           },
           {
             "type": "paragraph",
-            "text": "Bước 1–2 ICS liều thấp – formoterol giảm nguy cơ tái phát bệnh so với việc sử dụng một Thuốc giảm triệu chứng SABA và đơn giản hơn. chế độ (Chỉ khi cần thiết) Bước 2 ICS duy trì liều thấp Bước 1 Uống ICS bất cứ khi nào Bài hát số 2: Bộ điều khiển thay thế và Người cứu trợ Trước khi xem xét một phác đồ điều trị với SABA đã được lấy (AIR) thuốc giãn phế quản SABA, kiểm tra xem bệnh nhân có bị bệnh không. có khả năng sẽ tuân thủ bộ điều khiển hàng ngày. sự đối đãi Sử dụng ICS liều thấp Các tùy chọn điều khiển khác (có giới hạn) bất cứ khi nào dùng SABA. (AIR), hoặc hàng ngày LTRA, hoặc thêm Khe HDM dấu hiệu, hoặc ít bằng chứng hơn cho hiệu quả hoặc an toàn) có tác dụng bảo vệ tốt hơn SABA chống lại bệnh hen suyễn do vận động.8,32 Bước một và bước hai: Điều trị hen suyễn nhẹ Ở bước đầu tiên, phương pháp điều trị ưu tiên (GINA track 1) cho bệnh hen suyễn nhẹ là phối hợp liều thấp."
+            "text": "Bước 1–2 ICS liều thấp – formoterol giảm nguy cơ tái phát bệnh so với việc sử dụng một Thuốc giảm triệu chứng SABA và đơn giản hơn. chế độ (Chỉ khi cần thiết) Bước 2 ICS duy trì liều thấp Bước 1 Uống ICS bất cứ khi nào Bài hát số 2: Bộ điều khiển thay thế và Người cứu trợ Trước khi xem xét một phác đồ điều trị với SABA đã được lấy (AIR) thuốc giãn phế quản SABA, kiểm tra xem bệnh nhân có bị bệnh không. có khả năng sẽ tuân thủ bộ điều khiển hàng ngày. sự đối đãi Sử dụng ICS liều thấp Các tùy chọn điều khiển khác (có giới hạn) bất cứ khi nào dùng SABA. (AIR), hoặc hàng ngày LTRA, hoặc thêm Khe HDM dấu hiệu, hoặc ít bằng chứng hơn cho hiệu quả hoặc an toàn) có tác dụng bảo vệ tốt hơn SABA chống lại bệnh hen suyễn do vận động. Bước một và bước hai: Điều trị hen suyễn nhẹ Ở bước đầu tiên, phương pháp điều trị ưu tiên (GINA track 1) cho bệnh hen suyễn nhẹ là phối hợp liều thấp."
           },
           {
             "type": "paragraph",
@@ -411,26 +411,26 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hỗ trợ cho chiến lược này là hai phân tích tổng hợp Cochrane về sự kết hợp giữa glucocorticoid-formoterol dạng hít dùng khi cần thiết so với SABA dùng khi cần thiết, cùng với sự kết hợp giữa glucocorticoid-formoterol dạng hít dùng khi cần thiết so với glucocorticoid dạng hít cộng với SABA dùng hàng ngày.33,34 Hai thử nghiệm ngẫu nhiên có đối chứng với 2997 người tham gia đã chỉ ra bằng chứng có độ tin cậy thấp rằng, so với SABA dùng khi cần thiết, glucocorticoidformoterol dạng hít dùng khi cần thiết làm giảm đáng kể tỷ lệ mắc các đợt hen suyễn cấp tính dẫn đến việc sử dụng glucocorticoid toàn thân (tỷ lệ chênh lệch, 0,45; khoảng tin cậy 95%, 0,34 đến 0,60) và tỷ lệ nhập viện liên quan đến hen suyễn."
+            "text": "Hỗ trợ cho chiến lược này là hai phân tích tổng hợp Cochrane về sự kết hợp giữa glucocorticoid-formoterol dạng hít dùng khi cần thiết so với SABA dùng khi cần thiết, cùng với sự kết hợp giữa glucocorticoid-formoterol dạng hít dùng khi cần thiết so với glucocorticoid dạng hít cộng với SABA dùng hàng ngày. Hai thử nghiệm ngẫu nhiên có đối chứng với 2997 người tham gia đã chỉ ra bằng chứng có độ tin cậy thấp rằng, so với SABA dùng khi cần thiết, glucocorticoidformoterol dạng hít dùng khi cần thiết làm giảm đáng kể tỷ lệ mắc các đợt hen suyễn cấp tính dẫn đến việc sử dụng glucocorticoid toàn thân (tỷ lệ chênh lệch, 0,45; khoảng tin cậy 95%, 0,34 đến 0,60) và tỷ lệ nhập viện liên quan đến hen suyễn."
           },
           {
             "type": "paragraph",
-            "text": "nhập viện hoặc đến phòng cấp cứu hoặc trung tâm chăm sóc khẩn cấp (tỷ lệ chênh lệch, 0,35; khoảng tin cậy 95%, 0,20 đến 0,60).33 Bốn thử nghiệm ngẫu nhiên có đối chứng với 8065 người tham gia đã chỉ ra bằng chứng có độ tin cậy thấp rằng, so với glucocorticoid dạng hít để duy trì thường xuyên cộng với SABA khi cần, glucocorticoid dạng hít khi cần – Formoterol không liên quan đến tỷ lệ mắc các đợt hen suyễn cấp tính thấp hơn dẫn đến phải điều trị bằng corticosteroid toàn thân (tỷ lệ chênh lệch, 0,79; khoảng tin cậy 95%, 0,59 đến 1,07) nhưng lại làm giảm tỷ lệ nhập viện hoặc đến phòng cấp cứu hoặc trung tâm chăm sóc khẩn cấp do hen suyễn (tỷ lệ chênh lệch, 0,63; khoảng tin cậy 95%, 0,44 đến 0,91).34 Một phân tích tổng hợp mạng lưới riêng biệt bao gồm các bệnh nhân người lớn mắc hen suyễn nhẹ cho thấy việc sử dụng corticosteroid dạng hít khi cần thiết… Chỉ dùng formoterol đơn độc có liên quan đến nguy cơ bùng phát hen suyễn nặng thấp hơn so với việc sử dụng glucocorticoid dạng hít duy trì kết hợp với SABA khi cần hoặc chỉ sử dụng SABA khi cần.35 Một phân tích tổng hợp, hậu kiểm của các thử nghiệm Symbicort Given as Needed in Mild Asthma (SYGMA) 1 và 2 cho thấy bệnh nhân được dùng budesonide-formoterol khi cần có ít hơn 26% các đợt bùng phát nặng so với bệnh nhân được dùng budesonide hàng ngày."
+            "text": "nhập viện hoặc đến phòng cấp cứu hoặc trung tâm chăm sóc khẩn cấp (tỷ lệ chênh lệch, 0,35; khoảng tin cậy 95%, 0,20 đến 0,60). Bốn thử nghiệm ngẫu nhiên có đối chứng với 8065 người tham gia đã chỉ ra bằng chứng có độ tin cậy thấp rằng, so với glucocorticoid dạng hít để duy trì thường xuyên cộng với SABA khi cần, glucocorticoid dạng hít khi cần – Formoterol không liên quan đến tỷ lệ mắc các đợt hen suyễn cấp tính thấp hơn dẫn đến phải điều trị bằng corticosteroid toàn thân (tỷ lệ chênh lệch, 0,79; khoảng tin cậy 95%, 0,59 đến 1,07) nhưng lại làm giảm tỷ lệ nhập viện hoặc đến phòng cấp cứu hoặc trung tâm chăm sóc khẩn cấp do hen suyễn (tỷ lệ chênh lệch, 0,63; khoảng tin cậy 95%, 0,44 đến 0,91). Một phân tích tổng hợp mạng lưới riêng biệt bao gồm các bệnh nhân người lớn mắc hen suyễn nhẹ cho thấy việc sử dụng corticosteroid dạng hít khi cần thiết… Chỉ dùng formoterol đơn độc có liên quan đến nguy cơ bùng phát hen suyễn nặng thấp hơn so với việc sử dụng glucocorticoid dạng hít duy trì kết hợp với SABA khi cần hoặc chỉ sử dụng SABA khi cần. Một phân tích tổng hợp, hậu kiểm của các thử nghiệm Symbicort Given as Needed in Mild Asthma (SYGMA) 1 và 2 cho thấy bệnh nhân được dùng budesonide-formoterol khi cần có ít hơn 26% các đợt bùng phát nặng so với bệnh nhân được dùng budesonide hàng ngày."
           },
           {
             "type": "paragraph",
-            "text": "Ngược lại, không có sự khác biệt về tỷ lệ bùng phát hen suyễn nặng khi sử dụng glucocorticoid-formoterol dạng hít khi cần so với glucocorticoid dạng hít hàng ngày ở những bệnh nhân bị hen suyễn được kiểm soát tốt bằng cách sử dụng glucocorticoid dạng hít liều thấp hàng ngày hoặc thuốc đối kháng thụ thể leukotriene kết hợp với SABA khi cần.36 Hành vi và sở thích của bệnh nhân, cũng như khả năng tiếp cận điều trị và chi phí, cũng cần được xem xét trong quá trình ra quyết định chung về lựa chọn điều trị."
+            "text": "Ngược lại, không có sự khác biệt về tỷ lệ bùng phát hen suyễn nặng khi sử dụng glucocorticoid-formoterol dạng hít khi cần so với glucocorticoid dạng hít hàng ngày ở những bệnh nhân bị hen suyễn được kiểm soát tốt bằng cách sử dụng glucocorticoid dạng hít liều thấp hàng ngày hoặc thuốc đối kháng thụ thể leukotriene kết hợp với SABA khi cần. Hành vi và sở thích của bệnh nhân, cũng như khả năng tiếp cận điều trị và chi phí, cũng cần được xem xét trong quá trình ra quyết định chung về lựa chọn điều trị."
           },
           {
             "type": "paragraph",
-            "text": "Các thử nghiệm lâm sàng liên quan đến việc sử dụng máy theo dõi thuốc điện tử để theo dõi việc sử dụng thuốc hít theo thời gian thực đã cho thấy rằng việc sử dụng glucocorticoid dạng hít do bệnh nhân báo cáo cao hơn so với mức sử dụng được đo lường một cách khách quan và việc sử dụng glucocorticoid dạng hít của bệnh nhân giảm dần theo thời gian.36,37 Trong một cuộc khảo sát trên một nhóm nhỏ người tham gia trong một thử nghiệm ngẫu nhiên có đối chứng đánh giá việc bổ sung budesonide dùng khi cần thiết – Trong các phác đồ điều trị kết hợp formoterol với budesonide dùng hàng ngày và SABA dùng khi cần thiết, 90% người tham gia thích phác đồ budesonide-formoterol dùng khi cần thiết hơn, và 40% người tham gia thích phác đồ budesonide dùng hàng ngày và SABA dùng khi cần thiết hơn.38 Một số bệnh hen suyễn Bảng 1."
+            "text": "Các thử nghiệm lâm sàng liên quan đến việc sử dụng máy theo dõi thuốc điện tử để theo dõi việc sử dụng thuốc hít theo thời gian thực đã cho thấy rằng việc sử dụng glucocorticoid dạng hít do bệnh nhân báo cáo cao hơn so với mức sử dụng được đo lường một cách khách quan và việc sử dụng glucocorticoid dạng hít của bệnh nhân giảm dần theo thời gian. Trong một cuộc khảo sát trên một nhóm nhỏ người tham gia trong một thử nghiệm ngẫu nhiên có đối chứng đánh giá việc bổ sung budesonide dùng khi cần thiết – Trong các phác đồ điều trị kết hợp formoterol với budesonide dùng hàng ngày và SABA dùng khi cần thiết, 90% người tham gia thích phác đồ budesonide-formoterol dùng khi cần thiết hơn, và 40% người tham gia thích phác đồ budesonide dùng hàng ngày và SABA dùng khi cần thiết hơn. Một số bệnh hen suyễn Bảng 1."
           }
         ]
       },
       {
         "id": "u2_s2",
         "code": "2.2",
-        "title": "Bệnh Hen phế quản ở Người lớn — Mục 2",
+        "title": "Thuốc và liều lượng cho phác đồ GINA Track 1",
         "blocks": [
           {
             "type": "paragraph",
@@ -462,15 +462,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các chuyên gia đã ủng hộ việc thay đổi hình thức bán thuốc glucocorticoid-formoterol dạng hít từ cần kê đơn sang không cần kê đơn để tăng khả năng tiếp cận cho bệnh nhân.39 Bước ba và bốn: Liệu pháp cho mức độ trung bình Bệnh hen suyễn Phương pháp điều trị bước ba và bốn được ưu tiên là liệu pháp duy trì và giảm triệu chứng đơn lẻ (SMART) với một loại glucocorticoid dạng hít liều thấp hoặc trung bình– Sự kết hợp formoterol (hoặc budesonide–formoterol hoặc beclomethasone–formoterol).7,8 Phương pháp SMART có thể giảm chi phí và đơn giản hóa việc điều trị cho bệnh nhân, vì chỉ cần một ống hít cho cả điều trị giảm triệu chứng nhanh và điều trị duy trì."
+            "text": "Các chuyên gia đã ủng hộ việc thay đổi hình thức bán thuốc glucocorticoid-formoterol dạng hít từ cần kê đơn sang không cần kê đơn để tăng khả năng tiếp cận cho bệnh nhân. Bước ba và bốn: Liệu pháp cho mức độ trung bình Bệnh hen suyễn Phương pháp điều trị bước ba và bốn được ưu tiên là liệu pháp duy trì và giảm triệu chứng đơn lẻ (SMART) với một loại glucocorticoid dạng hít liều thấp hoặc trung bình– Sự kết hợp formoterol (hoặc budesonide–formoterol hoặc beclomethasone–formoterol). Phương pháp SMART có thể giảm chi phí và đơn giản hóa việc điều trị cho bệnh nhân, vì chỉ cần một ống hít cho cả điều trị giảm triệu chứng nhanh và điều trị duy trì."
           },
           {
             "type": "paragraph",
-            "text": "Điều trị bước ba và bốn thay thế bao gồm điều trị duy trì bằng glucocorticoid dạng hít liều thấp hoặc trung bình–LABA cộng với SABA khi cần thiết hoặc kết hợp glucocorticoid dạng hít khi cần thiết– SABA.7,8 Trong một phân tích tổng hợp các thử nghiệm ngẫu nhiên, việc chuyển bệnh nhân hen suyễn không được kiểm soát ở bước ba của GINA sang SMART ở bước ba hoặc bước bốn có liên quan đến việc tăng thời gian đến đợt hen suyễn nặng đầu tiên, với mức giảm nguy cơ 29% so với việc chuyển lên phác đồ bước bốn bao gồm điều trị duy trì bằng glucocorticoid dạng hít – LABA cộng với thuốc giảm triệu chứng SABA (tỷ lệ nguy cơ, 0,71; khoảng tin cậy 95%, 0,52 đến 0,97)."
+            "text": "Điều trị bước ba và bốn thay thế bao gồm điều trị duy trì bằng glucocorticoid dạng hít liều thấp hoặc trung bình–LABA cộng với SABA khi cần thiết hoặc kết hợp glucocorticoid dạng hít khi cần thiết– SABA. Trong một phân tích tổng hợp các thử nghiệm ngẫu nhiên, việc chuyển bệnh nhân hen suyễn không được kiểm soát ở bước ba của GINA sang SMART ở bước ba hoặc bước bốn có liên quan đến việc tăng thời gian đến đợt hen suyễn nặng đầu tiên, với mức giảm nguy cơ 29% so với việc chuyển lên phác đồ bước bốn bao gồm điều trị duy trì bằng glucocorticoid dạng hít – LABA cộng với thuốc giảm triệu chứng SABA (tỷ lệ nguy cơ, 0,71; khoảng tin cậy 95%, 0,52 đến 0,97)."
           },
           {
             "type": "paragraph",
-            "text": "Ngoài ra, ở những bệnh nhân đang ở giai đoạn ba hoặc giai đoạn bốn mắc hen suyễn không được kiểm soát, việc chuyển sang SMART có liên quan đến việc rút ngắn thời gian đến đợt hen suyễn nặng đầu tiên và giảm 30% nguy cơ so với việc tiếp tục điều trị ở cùng giai đoạn điều trị (tỷ lệ nguy cơ, 0,70; khoảng tin cậy 95%, 0,58 đến 0,85).40 Bước năm: Điều trị hen suyễn nặng Hen suyễn nặng được định nghĩa là sự kết hợp giữa các triệu chứng và suy giảm chức năng phổi dẫn đến việc điều trị bằng corticosteroid dạng hít liều cao kết hợp với thuốc kiểm soát thứ hai (ví dụ: LABA) hoặc điều trị corticosteroid đường uống gần như liên tục.41,42 Bệnh nhân ở giai đoạn năm (hen suyễn nặng) nên được chuyển đến chuyên gia để đánh giá (ví dụ: bác sĩ chuyên khoa dị ứng-miễn dịch học hoặc bác sĩ chuyên khoa phổi), xác định kiểu hình và điều trị bổ sung."
+            "text": "Ngoài ra, ở những bệnh nhân đang ở giai đoạn ba hoặc giai đoạn bốn mắc hen suyễn không được kiểm soát, việc chuyển sang SMART có liên quan đến việc rút ngắn thời gian đến đợt hen suyễn nặng đầu tiên và giảm 30% nguy cơ so với việc tiếp tục điều trị ở cùng giai đoạn điều trị (tỷ lệ nguy cơ, 0,70; khoảng tin cậy 95%, 0,58 đến 0,85). Bước năm: Điều trị hen suyễn nặng Hen suyễn nặng được định nghĩa là sự kết hợp giữa các triệu chứng và suy giảm chức năng phổi dẫn đến việc điều trị bằng corticosteroid dạng hít liều cao kết hợp với thuốc kiểm soát thứ hai (ví dụ: LABA) hoặc điều trị corticosteroid đường uống gần như liên tục. Bệnh nhân ở giai đoạn năm (hen suyễn nặng) nên được chuyển đến chuyên gia để đánh giá (ví dụ: bác sĩ chuyên khoa dị ứng-miễn dịch học hoặc bác sĩ chuyên khoa phổi), xác định kiểu hình và điều trị bổ sung."
           },
           {
             "type": "paragraph",
@@ -486,7 +486,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Cần thêm các nghiên cứu để đánh giá vai trò của các dấu ấn sinh học, chẳng hạn như số lượng bạch cầu ái toan trong máu và đờm, nồng độ FeNO và nồng độ IgE toàn phần và IgE đặc hiệu với chất gây dị ứng trong huyết thanh, nhằm hướng dẫn tốt hơn việc lựa chọn thuốc.48,49 Hướng dẫn Các khuyến nghị trong bài viết này phù hợp với hướng dẫn của Báo cáo Nhóm Chuyên gia số 3 của Chương trình Giáo dục và Phòng ngừa Hen suyễn Quốc gia (và bản cập nhật tập trung năm 2020) cũng như GINA (và bản cập nhật năm 2023).7-9 GINA công bố bản cập nhật hàng năm cho các hướng dẫn của mình, và các khuyến nghị được trình bày ở đây phù hợp với..."
+            "text": "Cần thêm các nghiên cứu để đánh giá vai trò của các dấu ấn sinh học, chẳng hạn như số lượng bạch cầu ái toan trong máu và đờm, nồng độ FeNO và nồng độ IgE toàn phần và IgE đặc hiệu với chất gây dị ứng trong huyết thanh, nhằm hướng dẫn tốt hơn việc lựa chọn thuốc. Hướng dẫn Các khuyến nghị trong bài viết này phù hợp với hướng dẫn của Báo cáo Nhóm Chuyên gia số 3 của Chương trình Giáo dục và Phòng ngừa Hen suyễn Quốc gia (và bản cập nhật tập trung năm 2020) cũng như GINA (và bản cập nhật năm 2023). GINA công bố bản cập nhật hàng năm cho các hướng dẫn của mình, và các khuyến nghị được trình bày ở đây phù hợp với..."
           },
           {
             "type": "paragraph",
@@ -506,7 +506,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Lột vỏ và Ngã quỵ: Lập luận Chẩn đoán Lâm sàng",
+        "title": "Giải quyết vấn đề lâm sàng Caren G",
         "blocks": [
           {
             "type": "paragraph",
@@ -641,7 +641,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s2",
         "code": "3.2",
-        "title": "Lột vỏ và Ngã quỵ: Lập luận Chẩn đoán Lâm sàng — Mục 2",
+        "title": "Nồng độ aldolase là 16,4 U/lít (giá trị bình thường, <8,1)",
         "blocks": [
           {
             "type": "paragraph",
@@ -723,11 +723,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Điều này cho thấy bệnh SLE1,2; tuy nhiên, chẩn đoán này không giải thích được hết tất cả các đặc điểm kiểu hình của bệnh nhân. Sau một thời gian gián đoạn điều trị do đại dịch Covid-19, bà trở lại khoa cấp cứu trong tình trạng không thể đi lại hay nuốt thức ăn, sụt cân nghiêm trọng và suy dinh dưỡng. Cuối cùng, tình trạng giảm albumin máu nghiêm trọng, gan to, viêm da bong tróc và các phát hiện mô bệnh học về gan đã dẫn đến chẩn đoán bệnh kwashiorkor."
+            "text": "Điều này cho thấy bệnh SLE; tuy nhiên, chẩn đoán này không giải thích được hết tất cả các đặc điểm kiểu hình của bệnh nhân. Sau một thời gian gián đoạn điều trị do đại dịch Covid-19, bà trở lại khoa cấp cứu trong tình trạng không thể đi lại hay nuốt thức ăn, sụt cân nghiêm trọng và suy dinh dưỡng. Cuối cùng, tình trạng giảm albumin máu nghiêm trọng, gan to, viêm da bong tróc và các phát hiện mô bệnh học về gan đã dẫn đến chẩn đoán bệnh kwashiorkor."
           },
           {
             "type": "paragraph",
-            "text": "Bệnh Kwashiorkor là hậu quả của tình trạng suy dinh dưỡng protein nghiêm trọng, dẫn đến teo cơ rõ rệt, gan to và giảm albumin máu.3 Một phát ban tăng sắc tố, dạng vảy cá và bong tróc, như đã ảnh hưởng đến mặt, thân và tứ chi của bệnh nhân này, là một dấu hiệu đặc trưng.4,5 Tình trạng thiếu protein dẫn đến giảm nồng độ triglyceride và phospholipid trong huyết tương, tăng nồng độ axit béo tự do và sau đó là gan to do tích tụ triglyceride.6,7 Sinh thiết gan của bệnh nhân cho thấy tình trạng nhiễm mỡ đại thể dạng giọt lớn nghiêm trọng, phù hợp với bệnh Kwashiorkor."
+            "text": "Bệnh Kwashiorkor là hậu quả của tình trạng suy dinh dưỡng protein nghiêm trọng, dẫn đến teo cơ rõ rệt, gan to và giảm albumin máu. Một phát ban tăng sắc tố, dạng vảy cá và bong tróc, như đã ảnh hưởng đến mặt, thân và tứ chi của bệnh nhân này, là một dấu hiệu đặc trưng. Tình trạng thiếu protein dẫn đến giảm nồng độ triglyceride và phospholipid trong huyết tương, tăng nồng độ axit béo tự do và sau đó là gan to do tích tụ triglyceride. Sinh thiết gan của bệnh nhân cho thấy tình trạng nhiễm mỡ đại thể dạng giọt lớn nghiêm trọng, phù hợp với bệnh Kwashiorkor."
           },
           {
             "type": "paragraph",
@@ -735,11 +735,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Viêm cơ trong SLE có thể dẫn đến khó nuốt, yếu tay chân và (ít phổ biến hơn) viêm cơ tim.8-10 Cơ chế nuốt vùng hầu họng và thực quản bị suy giảm của bệnh nhân được xác định ngay tại giường bệnh bằng đánh giá ngôn ngữ và lời nói và được xác nhận bằng nghiên cứu nuốt bằng video huỳnh quang.8-10 Các biến chứng dinh dưỡng của các bệnh hệ thống thường không được nhận biết đầy đủ và có thể làm trầm trọng thêm diễn biến lâm sàng và tiên lượng của bệnh nhân. Thiếu hụt dinh dưỡng làm suy giảm chức năng cơ và thần kinh và có thể làm trầm trọng thêm bệnh viêm cơ và suy nhược nghiêm trọng của bệnh nhân."
+            "text": "Viêm cơ trong SLE có thể dẫn đến khó nuốt, yếu tay chân và (ít phổ biến hơn) viêm cơ tim. Cơ chế nuốt vùng hầu họng và thực quản bị suy giảm của bệnh nhân được xác định ngay tại giường bệnh bằng đánh giá ngôn ngữ và lời nói và được xác nhận bằng nghiên cứu nuốt bằng video huỳnh quang. Các biến chứng dinh dưỡng của các bệnh hệ thống thường không được nhận biết đầy đủ và có thể làm trầm trọng thêm diễn biến lâm sàng và tiên lượng của bệnh nhân. Thiếu hụt dinh dưỡng làm suy giảm chức năng cơ và thần kinh và có thể làm trầm trọng thêm bệnh viêm cơ và suy nhược nghiêm trọng của bệnh nhân."
           },
           {
             "type": "paragraph",
-            "text": "Suy dinh dưỡng làm giảm tính tự chủ và chất lượng cuộc sống và có thể gây ra những rủi ro đe dọa tính mạng do các biến chứng nhiễm trùng và nội tạng.3 Việc sàng lọc suy dinh dưỡng kịp thời và thường xuyên đã được khuyến nghị ở tất cả các bệnh nhân nhập viện như đã nêu trong Sáng kiến Lãnh đạo Toàn cầu về Suy dinh dưỡng (bao gồm các biến số về giảm cân, chỉ số BMI thấp, khối lượng cơ xương thấp, lượng thức ăn nạp vào thấp và gánh nặng bệnh tật hoặc viêm nhiễm).11 Trong trường hợp này, các biến chứng do suy dinh dưỡng có thể đã được tránh nếu được can thiệp sớm hơn."
+            "text": "Suy dinh dưỡng làm giảm tính tự chủ và chất lượng cuộc sống và có thể gây ra những rủi ro đe dọa tính mạng do các biến chứng nhiễm trùng và nội tạng. Việc sàng lọc suy dinh dưỡng kịp thời và thường xuyên đã được khuyến nghị ở tất cả các bệnh nhân nhập viện như đã nêu trong Sáng kiến Lãnh đạo Toàn cầu về Suy dinh dưỡng (bao gồm các biến số về giảm cân, chỉ số BMI thấp, khối lượng cơ xương thấp, lượng thức ăn nạp vào thấp và gánh nặng bệnh tật hoặc viêm nhiễm). Trong trường hợp này, các biến chứng do suy dinh dưỡng có thể đã được tránh nếu được can thiệp sớm hơn."
           },
           {
             "type": "paragraph",
@@ -777,7 +777,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Tất cả Phụ thuộc vào Thời điểm",
+        "title": "Alexander J",
         "blocks": [
           {
             "type": "paragraph",
@@ -888,7 +888,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s2",
         "code": "4.2",
-        "title": "Tất cả Phụ thuộc vào Thời điểm — Mục 2",
+        "title": "Những câu hỏi về độ an toàn của nội soi phế quản là hoàn toàn hợp",
         "blocks": [
           {
             "type": "paragraph",
@@ -900,7 +900,7 @@ window.BOOK_CHAPTERS = [
             "width": 379,
             "height": 829,
             "figureCode": "Hình tr.35",
-            "caption": "Hình minh họa trang 35 — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)",
+            "caption": "Hình minh họa: Những câu hỏi về độ an toàn của nội soi phế quản là hoàn toàn hợp (tr. 35)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
@@ -966,7 +966,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các tổn thương thâm nhiễm xuất hiện 2,5 tuần sau khi trải qua HSCT, vào thời điểm số lượng bạch cầu trung tính ngoại vi của bệnh nhân bắt đầu hồi phục. Cần xem xét thời điểm xảy ra biến chứng so với thời điểm cấy ghép để giúp thu hẹp sự khác biệt trong chẩn đoán.7 Các biến chứng phổi sớm nhất (những biến chứng xảy ra trước khi tế bào bạch cầu trung tính được cấy ghép) thường là nhiễm trùng, nhưng tình trạng của ông bắt đầu cải thiện - và cải thiện nhanh chóng - chỉ sau khi bắt đầu điều trị bằng glucocorticoid liều cao."
+            "text": "Các tổn thương thâm nhiễm xuất hiện 2,5 tuần sau khi trải qua HSCT, vào thời điểm số lượng bạch cầu trung tính ngoại vi của bệnh nhân bắt đầu hồi phục. Cần xem xét thời điểm xảy ra biến chứng so với thời điểm cấy ghép để giúp thu hẹp sự khác biệt trong chẩn đoán. Các biến chứng phổi sớm nhất (những biến chứng xảy ra trước khi tế bào bạch cầu trung tính được cấy ghép) thường là nhiễm trùng, nhưng tình trạng của ông bắt đầu cải thiện - và cải thiện nhanh chóng - chỉ sau khi bắt đầu điều trị bằng glucocorticoid liều cao."
           },
           {
             "type": "paragraph",
@@ -982,11 +982,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân được mô tả ở đây có tổn thương phế nang lan rộng mà không xác định được nhiễm trùng, bệnh tim hoặc bệnh thận, sau khi dùng thuốc lợi tiểu. Do đó, ông thuộc nhóm nguy cơ cao nhất.5,6 1), chẩn đoán loại trừ bao gồm một số phân loại phụ được phân biệt dựa trên các phát hiện lâm sàng.8 Tuy nhiên, vì các biến chứng phổi của suy hô hấp trùng khớp với sự tăng sinh bạch cầu trung tính hỗ trợ chẩn đoán hội chứng suy hô hấp quanh thời điểm ghép. Ngược lại với các tiêu chí cũ hơn, yêu cầu sự hiện diện của Bảng 1."
+            "text": "Bệnh nhân được mô tả ở đây có tổn thương phế nang lan rộng mà không xác định được nhiễm trùng, bệnh tim hoặc bệnh thận, sau khi dùng thuốc lợi tiểu. Do đó, ông thuộc nhóm nguy cơ cao nhất. 1), chẩn đoán loại trừ bao gồm một số phân loại phụ được phân biệt dựa trên các phát hiện lâm sàng. Tuy nhiên, vì các biến chứng phổi của suy hô hấp trùng khớp với sự tăng sinh bạch cầu trung tính hỗ trợ chẩn đoán hội chứng suy hô hấp quanh thời điểm ghép. Ngược lại với các tiêu chí cũ hơn, yêu cầu sự hiện diện của Bảng 1."
           },
           {
             "type": "paragraph",
-            "text": "Các tiêu chí chính của hội chứng viêm phổi vô căn.* to consider the timing of the complication relative to the transplantation to help narrow the differential diagnosis.7 sau khi ghép tạng), số lượng tế bào bạch cầu trung tính và lympho phục hồi, cung cấp một số khả năng bảo vệ chống lại nhiễm trùng."
+            "text": "Các tiêu chí chính của hội chứng viêm phổi vô căn.* to consider the timing of the complication relative to the transplantation to help narrow the differential diagnosis. sau khi ghép tạng), số lượng tế bào bạch cầu trung tính và lympho phục hồi, cung cấp một số khả năng bảo vệ chống lại nhiễm trùng."
           },
           {
             "type": "paragraph",
@@ -1002,7 +1002,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đối với chẩn đoán này, các tiêu chí mới hơn cũng xem xét khả năng sốt cục bộ, 10 trong số 11 bệnh nhân đã có phản ứng trong vòng 24 giờ sau khi bắt đầu điều trị bằng glucocorticoid.<sup>10</sup> và tình trạng thiếu oxy máu.12 Xuất huyết phế nang, được xác định trên dịch rửa phế quản của bệnh nhân này, thường liên quan đến hội chứng này.3,4 Trong các phân nhóm khác của viêm phổi vô căn, các mô hình động vật cho thấy vai trò gây bệnh của hội chứng này.3,4 gian gây viêm, đặc biệt là yếu tố hoại tử khối u α.8 Mặc dù hội chứng viêm phổi vô căn ban đầu được cho là có thể xảy ra ở tới 15% người nhận HSCT, nhưng các ước tính gần đây hơn trong kỷ nguyên điều trị hóa trị liệu cường độ triệu chứng viêm phổi vô căn thay đổi.8 hội chứng suy hô hấp cấp do ghép tủy.8 Các chất ức chế yếu tố hoại tử khối u α đã được nghiên cứu như liệu pháp bổ sung cho glucocorticoid ở bệnh nhân mắc hội chứng viêm phổi vô căn, bao gồm cả việc sử dụng phương pháp điều trị hủy trị hủy tủy với chiếu xạ toàn thân, một phương pháp điều trị khác.8 sau ghép tế bào gốc tạo máu thường gặp, có thể tiến triển nhanh chóng và liên quan đến bệnh bạch cầu cấp tính hoặc máu tự thân, những người nhận ghép tiểu cầu và những người có ghép bạch cầu trung tính sớm hơn.6,9 bệnh lý thường được cho là nguyên nhân gây suy hô hấp."
+            "text": "Đối với chẩn đoán này, các tiêu chí mới hơn cũng xem xét khả năng sốt cục bộ, 10 trong số 11 bệnh nhân đã có phản ứng trong vòng 24 giờ sau khi bắt đầu điều trị bằng glucocorticoid. và tình trạng thiếu oxy máu. Xuất huyết phế nang, được xác định trên dịch rửa phế quản của bệnh nhân này, thường liên quan đến hội chứng này. Trong các phân nhóm khác của viêm phổi vô căn, các mô hình động vật cho thấy vai trò gây bệnh của hội chứng này. gian gây viêm, đặc biệt là yếu tố hoại tử khối u α. Mặc dù hội chứng viêm phổi vô căn ban đầu được cho là có thể xảy ra ở tới 15% người nhận HSCT, nhưng các ước tính gần đây hơn trong kỷ nguyên điều trị hóa trị liệu cường độ triệu chứng viêm phổi vô căn thay đổi. hội chứng suy hô hấp cấp do ghép tủy. Các chất ức chế yếu tố hoại tử khối u α đã được nghiên cứu như liệu pháp bổ sung cho glucocorticoid ở bệnh nhân mắc hội chứng viêm phổi vô căn, bao gồm cả việc sử dụng phương pháp điều trị hủy trị hủy tủy với chiếu xạ toàn thân, một phương pháp điều trị khác. sau ghép tế bào gốc tạo máu thường gặp, có thể tiến triển nhanh chóng và liên quan đến bệnh bạch cầu cấp tính hoặc máu tự thân, những người nhận ghép tiểu cầu và những người có ghép bạch cầu trung tính sớm hơn. bệnh lý thường được cho là nguyên nhân gây suy hô hấp."
           },
           {
             "type": "paragraph",
@@ -1010,7 +1010,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hội chứng suy hô hấp cấp được điều trị bằng glucocorticoid dựa trên giả thuyết về quá trình sinh lý bệnh của sự tăng sinh và giải phóng hạt của bạch cầu trung tính dẫn đến rò rỉ mao mạch và phù phổi không do áp lực thủy tĩnh.6 Các nghiên cứu trường hợp cho thấy phản ứng nhanh chóng với liệu pháp này; trong một trường hợp..."
+            "text": "Hội chứng suy hô hấp cấp được điều trị bằng glucocorticoid dựa trên giả thuyết về quá trình sinh lý bệnh của sự tăng sinh và giải phóng hạt của bạch cầu trung tính dẫn đến rò rỉ mao mạch và phù phổi không do áp lực thủy tĩnh. Các nghiên cứu trường hợp cho thấy phản ứng nhanh chóng với liệu pháp này; trong một trường hợp..."
           },
           {
             "type": "paragraph",
@@ -1030,7 +1030,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Ca 10-2024: Nữ 46 tuổi Tăng đường huyết Kháng trị Insulin",
+        "title": "Hồ sơ bệnh án của Bệnh viện Đa khoa Massachusetts Được thành lập",
         "blocks": [
           {
             "type": "paragraph",
@@ -1112,11 +1112,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tsai: Chụp CT vùng bụng và khung chậu, được thực hiện mà không tiêm thuốc cản quang tĩnh mạch, cho thấy gần như không có mỡ nội tạng và mỡ dưới da, với nhiều nếp gấp da phản ánh sự thiếu hụt mỡ đáng kể về mặt lâm sàng (Hình 2). Không có hiện tượng giãn ruột. Tuyến tụy bị teo, một phát hiện thường thấy ở bệnh nhân mắc bệnh tiểu đường phụ thuộc insulin mạn tính.<sup>1</sup> Có sỏi thận hai bên, không gây tắc nghẽn, đường kính lên đến 3 mm."
+            "text": "Tsai: Chụp CT vùng bụng và khung chậu, được thực hiện mà không tiêm thuốc cản quang tĩnh mạch, cho thấy gần như không có mỡ nội tạng và mỡ dưới da, với nhiều nếp gấp da phản ánh sự thiếu hụt mỡ đáng kể về mặt lâm sàng (Hình 2). Không có hiện tượng giãn ruột. Tuyến tụy bị teo, một phát hiện thường thấy ở bệnh nhân mắc bệnh tiểu đường phụ thuộc insulin mạn tính. Có sỏi thận hai bên, không gây tắc nghẽn, đường kính lên đến 3 mm."
           },
           {
             "type": "paragraph",
-            "text": "Mức độ suy giảm của gan là 58 đơn vị Hounsfield (HU), không phù hợp với gan nhiễm mỡ (thường được định nghĩa bởi mức độ suy giảm <40 HU).<sup>2</ sup> Một tổn thương giảm đậm độ tròn, không đặc hiệu, đường kính 3,3 cm ở phần trên của lá lách đã được ghi nhận."
+            "text": "Mức độ suy giảm của gan là 58 đơn vị Hounsfield (HU), không phù hợp với gan nhiễm mỡ (thường được định nghĩa bởi mức độ suy giảm <40 HU). Một tổn thương giảm đậm độ tròn, không đặc hiệu, đường kính 3,3 cm ở phần trên của lá lách đã được ghi nhận."
           },
           {
             "type": "paragraph",
@@ -1132,7 +1132,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chẩn đoán phân biệt triệu chứng điển hình của kháng insulin xảy ra do phản ứng chéo của nồng độ insulin lưu hành cao với thụ thể yếu tố tăng trưởng giống insulin 1 (IGF-1), bao gồm chứng gai đen, các nốt sần trên da và các đặc điểm giống bệnh to đầu chi (Hình ứng chéo của insulin với thụ thể yếu tố tăng trưởng giống insulin 1 (IGF-1), bao gồm chứng gai đen, các nốt sần trên da và các đặc điểm giống bệnh to đầu chi (Hình 1).4 Một phụ nữ 46 tuổi đã được chẩn đoán mắc bệnh tiểu đường loại 2 5 năm trước khi đến khám lần này."
+            "text": "Chẩn đoán phân biệt triệu chứng điển hình của kháng insulin xảy ra do phản ứng chéo của nồng độ insulin lưu hành cao với thụ thể yếu tố tăng trưởng giống insulin 1 (IGF-1), bao gồm chứng gai đen, các nốt sần trên da và các đặc điểm giống bệnh to đầu chi (Hình ứng chéo của insulin với thụ thể yếu tố tăng trưởng giống insulin 1 (IGF-1), bao gồm chứng gai đen, các nốt sần trên da và các đặc điểm giống bệnh to đầu chi (Hình 1). Một phụ nữ 46 tuổi đã được chẩn đoán mắc bệnh tiểu đường loại 2 5 năm trước khi đến khám lần này."
           },
           {
             "type": "paragraph",
@@ -1140,34 +1140,34 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Sự tiết insulin sinh lý xấp xỉ 0,4 đến 1 đơn vị trên mỗi kilogram trọng lượng cơ thể mỗi ngày.3 Nhu cầu insulin ngoại sinh lớn hơn 2 hoặc 3 đơn vị insulin trên mỗi kilogram mỗi ngày được phân loại là kháng insulin nghiêm trọng.4 Khi được chuyển đến bệnh viện này, bệnh nhân có nhu cầu insulin cao bất thường, vượt quá 50 đơn vị trên mỗi kilogram mỗi ngày."
+            "text": "Sự tiết insulin sinh lý xấp xỉ 0,4 đến 1 đơn vị trên mỗi kilogram trọng lượng cơ thể mỗi ngày. Nhu cầu insulin ngoại sinh lớn hơn 2 hoặc 3 đơn vị insulin trên mỗi kilogram mỗi ngày được phân loại là kháng insulin nghiêm trọng. Khi được chuyển đến bệnh viện này, bệnh nhân có nhu cầu insulin cao bất thường, vượt quá 50 đơn vị trên mỗi kilogram mỗi ngày."
           },
           {
             "type": "paragraph",
-            "text": "Kháng insulin giả Ở những bệnh nhân nghi ngờ kháng insulin, tôi trước tiên xem xét các nguyên nhân có thể gây nhầm lẫn. Việc không tuân thủ điều trị insulin hoặc tiêu thụ quá nhiều carbohydrate có thể che giấu tình trạng giảm nhạy cảm với insulin. Ngoài ra, khi insulin được tiêm dưới da, mô sẹo hoặc phù nề mô mềm tại vị trí tiêm có thể dẫn đến giảm lượng insulin được cung cấp đến các mô ngoại vi.5 Hơn nữa, việc sử dụng insulin ngoại sinh đã hết hạn hoặc không được bảo quản đúng cách (ví dụ: tiếp xúc với ánh nắng mặt trời hoặc không được làm lạnh) có thể làm giảm hiệu quả. Bệnh nhân này đã được truyền liều insulin cao cả qua đường tĩnh mạch và dưới da trong thời gian nằm viện được theo dõi chặt chẽ."
+            "text": "Kháng insulin giả Ở những bệnh nhân nghi ngờ kháng insulin, tôi trước tiên xem xét các nguyên nhân có thể gây nhầm lẫn. Việc không tuân thủ điều trị insulin hoặc tiêu thụ quá nhiều carbohydrate có thể che giấu tình trạng giảm nhạy cảm với insulin. Ngoài ra, khi insulin được tiêm dưới da, mô sẹo hoặc phù nề mô mềm tại vị trí tiêm có thể dẫn đến giảm lượng insulin được cung cấp đến các mô ngoại vi. Hơn nữa, việc sử dụng insulin ngoại sinh đã hết hạn hoặc không được bảo quản đúng cách (ví dụ: tiếp xúc với ánh nắng mặt trời hoặc không được làm lạnh) có thể làm giảm hiệu quả. Bệnh nhân này đã được truyền liều insulin cao cả qua đường tĩnh mạch và dưới da trong thời gian nằm viện được theo dõi chặt chẽ."
           },
           {
             "type": "paragraph",
-            "text": "trong bối cảnh đó, chẩn đoán giả kháng insulin trở nên không chắc chắn. Ngoài ra, bệnh nhân còn có các dấu hiệu và 1).4 Bác sĩ Lindsay T. Fourman: Tôi đã tham gia vào việc chăm sóc bệnh nhân này và tôi biết chẩn đoán cuối cùng là do phản Sinh lý và bệnh lý Điều kiện Tuổi dậy thì, mang thai và tuổi già là những yếu tố nguy cơ liên quan đến kháng insulin, nhưng không yếu tố nào trong số này áp dụng cho bệnh nhân này."
+            "text": "trong bối cảnh đó, chẩn đoán giả kháng insulin trở nên không chắc chắn. Ngoài ra, bệnh nhân còn có các dấu hiệu và 1). Bác sĩ Lindsay T. Fourman: Tôi đã tham gia vào việc chăm sóc bệnh nhân này và tôi biết chẩn đoán cuối cùng là do phản Sinh lý và bệnh lý Điều kiện Tuổi dậy thì, mang thai và tuổi già là những yếu tố nguy cơ liên quan đến kháng insulin, nhưng không yếu tố nào trong số này áp dụng cho bệnh nhân này."
           },
           {
             "type": "paragraph",
-            "text": "Kháng insulin cũng có thể xảy ra liên quan đến các tình trạng bệnh lý, chẳng hạn như căng thẳng cấp tính (ví dụ: chấn thương hoặc nhiễm trùng huyết), tổn thương cơ quan đích (ví dụ: xơ gan hoặc tăng urê huyết), tăng cân, béo phì hoặc suy dinh dưỡng.6 Bệnh nhân này bị béo phì khi được chẩn đoán mắc bệnh tiểu đường lần đầu. Tuy nhiên, béo phì khó có thể giải thích tình trạng của bệnh nhân này vì nhu cầu insulin của bà tiếp tục tăng cao mặc dù đã giảm cân đáng kể và cao nhất khi chỉ số BMI của bà ở mức thiếu cân."
+            "text": "Kháng insulin cũng có thể xảy ra liên quan đến các tình trạng bệnh lý, chẳng hạn như căng thẳng cấp tính (ví dụ: chấn thương hoặc nhiễm trùng huyết), tổn thương cơ quan đích (ví dụ: xơ gan hoặc tăng urê huyết), tăng cân, béo phì hoặc suy dinh dưỡng. Bệnh nhân này bị béo phì khi được chẩn đoán mắc bệnh tiểu đường lần đầu. Tuy nhiên, béo phì khó có thể giải thích tình trạng của bệnh nhân này vì nhu cầu insulin của bà tiếp tục tăng cao mặc dù đã giảm cân đáng kể và cao nhất khi chỉ số BMI của bà ở mức thiếu cân."
           }
         ]
       },
       {
         "id": "u5_s2",
         "code": "5.2",
-        "title": "Ca 10-2024: Nữ 46 tuổi Tăng đường huyết Kháng trị Insulin — Mục 2",
+        "title": "Thuốc Một số loại thuốc cụ thể có thể góp phần làm giảm khả năng",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Thuốc Một số loại thuốc cụ thể có thể góp phần làm giảm khả năng đáp ứng với tác dụng hạ đường huyết của insulin, bao gồm glucocorticoid, thuốc chống loạn thần không điển hình và liệu pháp kháng retrovirus cho nhiễm virus gây suy giảm miễn dịch ở người.7 Tuy nhiên, bệnh nhân này không sử dụng bất kỳ loại thuốc nào trong số này."
+            "text": "Thuốc Một số loại thuốc cụ thể có thể góp phần làm giảm khả năng đáp ứng với tác dụng hạ đường huyết của insulin, bao gồm glucocorticoid, thuốc chống loạn thần không điển hình và liệu pháp kháng retrovirus cho nhiễm virus gây suy giảm miễn dịch ở người. Tuy nhiên, bệnh nhân này không sử dụng bất kỳ loại thuốc nào trong số này."
           },
           {
             "type": "paragraph",
-            "text": "Rối loạn nội tiết U tiết glucagon, hội chứng Cushing và bệnh to đầu chi là những rối loạn nội tiết liên quan đến sự tăng tiết hormone quá mức, có thể dẫn đến kháng insulin.6 A B C 58 HU"
+            "text": "Rối loạn nội tiết U tiết glucagon, hội chứng Cushing và bệnh to đầu chi là những rối loạn nội tiết liên quan đến sự tăng tiết hormone quá mức, có thể dẫn đến kháng insulin. A B C 58 HU"
           },
           {
             "type": "image",
@@ -1185,7 +1185,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "U tiết glucagon là một khối u nội tiết thần kinh của các tiểu đảo tụy, tiết ra glucagon. Tăng đường huyết và sụt cân là những triệu chứng thường gặp ở bệnh nhân mắc u tiết glucagon. Tuy nhiên, ban đỏ di chuyển hoại tử, một loại phát ban đặc trưng xuất hiện ở hơn một nửa số bệnh nhân mắc u tiết glucagon, lại không được thấy trong trường hợp này.8 Ngoài ra, nồng độ glucagon trong huyết tương ở mức bình thường."
+            "text": "U tiết glucagon là một khối u nội tiết thần kinh của các tiểu đảo tụy, tiết ra glucagon. Tăng đường huyết và sụt cân là những triệu chứng thường gặp ở bệnh nhân mắc u tiết glucagon. Tuy nhiên, ban đỏ di chuyển hoại tử, một loại phát ban đặc trưng xuất hiện ở hơn một nửa số bệnh nhân mắc u tiết glucagon, lại không được thấy trong trường hợp này. Ngoài ra, nồng độ glucagon trong huyết tương ở mức bình thường."
           },
           {
             "type": "paragraph",
@@ -1201,11 +1201,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hội chứng loạn dưỡng mỡ Loạn dưỡng mỡ đề cập đến một nhóm các rối loạn hiếm gặp, đặc trưng bởi sự thiếu hụt chọn lọc mô mỡ dưới da kèm theo kháng insulin.9,10 Hội chứng loạn dưỡng mỡ có thể được phân loại theo mức độ thiếu hụt mỡ (toàn thân so với cục bộ) và nguyên nhân (di truyền so với mắc phải). Trong trường hợp loạn dưỡng mỡ cục bộ, các vùng tăng sinh mỡ cũng có thể xuất hiện, bao gồm các vị trí như bụng, cổ và cằm. Kháng insulin phát triển ở bệnh nhân loạn dưỡng mỡ do nồng độ insulin trong máu tăng cao."
+            "text": "Hội chứng loạn dưỡng mỡ Loạn dưỡng mỡ đề cập đến một nhóm các rối loạn hiếm gặp, đặc trưng bởi sự thiếu hụt chọn lọc mô mỡ dưới da kèm theo kháng insulin. Hội chứng loạn dưỡng mỡ có thể được phân loại theo mức độ thiếu hụt mỡ (toàn thân so với cục bộ) và nguyên nhân (di truyền so với mắc phải). Trong trường hợp loạn dưỡng mỡ cục bộ, các vùng tăng sinh mỡ cũng có thể xuất hiện, bao gồm các vị trí như bụng, cổ và cằm. Kháng insulin phát triển ở bệnh nhân loạn dưỡng mỡ do nồng độ insulin trong máu tăng cao."
           },
           {
             "type": "paragraph",
-            "text": "Hồ sơ bệnh án của Bệnh viện Đa khoa Massachusetts axit béo tự do và sự tích tụ mỡ lạc chỗ. Lượng mỡ dự trữ thấp cũng có thể dẫn đến nồng độ leptin trong máu thấp, điều này càng góp phần làm tăng tình trạng kháng insulin.9 Khi đánh giá một bệnh nhân bị kháng insulin nặng, điều quan trọng là phải phân biệt chứng loạn dưỡng mỡ với chứng suy mòn do đái tháo đường không được kiểm soát tốt.9 Insulin là một hormone đồng hóa, do đó, sự suy giảm tín hiệu insulin ở những bệnh nhân kháng insulin có thể dẫn đến dị hóa cả cơ và mỡ."
+            "text": "Hồ sơ bệnh án của Bệnh viện Đa khoa Massachusetts axit béo tự do và sự tích tụ mỡ lạc chỗ. Lượng mỡ dự trữ thấp cũng có thể dẫn đến nồng độ leptin trong máu thấp, điều này càng góp phần làm tăng tình trạng kháng insulin. Khi đánh giá một bệnh nhân bị kháng insulin nặng, điều quan trọng là phải phân biệt chứng loạn dưỡng mỡ với chứng suy mòn do đái tháo đường không được kiểm soát tốt. Insulin là một hormone đồng hóa, do đó, sự suy giảm tín hiệu insulin ở những bệnh nhân kháng insulin có thể dẫn đến dị hóa cả cơ và mỡ."
           },
           {
             "type": "paragraph",
@@ -1213,7 +1213,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các khiếm khuyết chính trong tín hiệu insulin Các khiếm khuyết tín hiệu insulin nguyên phát là những rối loạn di truyền hoặc mắc phải hiếm gặp, trong đó tín hiệu insulin bị suy giảm trực tiếp ở phía thượng nguồn, tại mức độ hoặc hạ nguồn của thụ thể insulin (Hình 3). Các khiếm khuyết tín hiệu insulin nguyên phát xảy ra ở phía trước thụ thể insulin (khiếm khuyết tín hiệu insulin trước thụ thể) là do kháng thể insulin liên kết với insulin lưu thông trong máu gây ra.<sup>11</sup> Kháng thể insulin làm suy giảm khả năng tương tác của insulin với thụ thể của nó, dẫn đến tăng đường huyết sau bữa ăn."
+            "text": "Các khiếm khuyết chính trong tín hiệu insulin Các khiếm khuyết tín hiệu insulin nguyên phát là những rối loạn di truyền hoặc mắc phải hiếm gặp, trong đó tín hiệu insulin bị suy giảm trực tiếp ở phía thượng nguồn, tại mức độ hoặc hạ nguồn của thụ thể insulin (Hình 3). Các khiếm khuyết tín hiệu insulin nguyên phát xảy ra ở phía trước thụ thể insulin (khiếm khuyết tín hiệu insulin trước thụ thể) là do kháng thể insulin liên kết với insulin lưu thông trong máu gây ra. Kháng thể insulin làm suy giảm khả năng tương tác của insulin với thụ thể của nó, dẫn đến tăng đường huyết sau bữa ăn."
           },
           {
             "type": "paragraph",
@@ -1221,7 +1221,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Các khiếm khuyết tín hiệu insulin nguyên phát xảy ra ở cấp độ thụ thể insulin (khiếm khuyết tín hiệu insulin ở cấp độ thụ thể) là do đột biến trong thụ thể hoặc do kháng thể nhắm vào thụ thể gây ra.4,10 Các tình trạng ảnh hưởng đến thụ thể insulin có thể biểu hiện ngay từ khi sinh ra dưới dạng hội chứng di truyền lặn trên nhiễm sắc thể thường liên quan đến rối loạn tăng trưởng và phát triển. Ngoài ra, các đột biến dị hợp tử hoặc đồng hợp tử trong gen insulin cũng có thể gây ra các khiếm khuyết này."
+            "text": "Các khiếm khuyết tín hiệu insulin nguyên phát xảy ra ở cấp độ thụ thể insulin (khiếm khuyết tín hiệu insulin ở cấp độ thụ thể) là do đột biến trong thụ thể hoặc do kháng thể nhắm vào thụ thể gây ra. Các tình trạng ảnh hưởng đến thụ thể insulin có thể biểu hiện ngay từ khi sinh ra dưới dạng hội chứng di truyền lặn trên nhiễm sắc thể thường liên quan đến rối loạn tăng trưởng và phát triển. Ngoài ra, các đột biến dị hợp tử hoặc đồng hợp tử trong gen insulin cũng có thể gây ra các khiếm khuyết này."
           },
           {
             "type": "paragraph",
@@ -1229,7 +1229,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Rối loạn này thường gặp nhất ở phụ nữ da đen trung niên có các đặc điểm tự miễn dịch khác hoặc rối loạn tăng sinh lympho.<sup>12</ sup> Các khiếm khuyết tín hiệu insulin nguyên phát xảy ra sau thụ thể insulin (khiếm khuyết tín hiệu insulin sau thụ thể) hiếm khi xuất phát từ các đột biến liên quan đến chuỗi tín hiệu insulin.<sup>4</sup> Phổ biến hơn, tình trạng kháng insulin sau thụ thể là do sự ức chế chức năng của các chất trung gian trong con đường tín hiệu insulin (chẳng hạn như do biến đổi sau dịch mã), đây là nguyên nhân gây ra dạng kháng insulin kinh điển được quan sát thấy ở bệnh nhân mắc các bệnh như béo phì và loạn dưỡng mỡ.<sup>13,14</ sup> Đặc điểm nhân khẩu học và hồ sơ tự miễn dịch của bệnh nhân này gợi ý chẩn đoán hội chứng kháng insulin loại B do kháng thể thụ thể insulin."
+            "text": "Rối loạn này thường gặp nhất ở phụ nữ da đen trung niên có các đặc điểm tự miễn dịch khác hoặc rối loạn tăng sinh lympho. Các khiếm khuyết tín hiệu insulin nguyên phát xảy ra sau thụ thể insulin (khiếm khuyết tín hiệu insulin sau thụ thể) hiếm khi xuất phát từ các đột biến liên quan đến chuỗi tín hiệu insulin. Phổ biến hơn, tình trạng kháng insulin sau thụ thể là do sự ức chế chức năng của các chất trung gian trong con đường tín hiệu insulin (chẳng hạn như do biến đổi sau dịch mã), đây là nguyên nhân gây ra dạng kháng insulin kinh điển được quan sát thấy ở bệnh nhân mắc các bệnh như béo phì và loạn dưỡng mỡ. Đặc điểm nhân khẩu học và hồ sơ tự miễn dịch của bệnh nhân này gợi ý chẩn đoán hội chứng kháng insulin loại B do kháng thể thụ thể insulin."
           },
           {
             "type": "paragraph",
@@ -1237,15 +1237,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Phân biệt tình trạng kháng insulin loại B Hội chứng do loạn dưỡng mỡ Trong gan, chuỗi tín hiệu insulin phân nhánh xuống phía dưới thụ thể của nó để tạo thành một con đường ức chế quá trình tân tạo glucose và một con đường khác kích hoạt quá trình tổng hợp lipid mới (Hình 3). Khi tình trạng kháng insulin do khiếm khuyết tín hiệu insulin sau thụ thể gây ra, như trong trường hợp loạn dưỡng mỡ, sự ức chế tân tạo glucose bị suy giảm có chọn lọc, trong khi sự kích hoạt tổng hợp lipid mới vẫn còn nguyên vẹn.<sup>13</sup> Việc insulin không thể ức chế tân tạo glucose dẫn đến tăng đường huyết."
+            "text": "Phân biệt tình trạng kháng insulin loại B Hội chứng do loạn dưỡng mỡ Trong gan, chuỗi tín hiệu insulin phân nhánh xuống phía dưới thụ thể của nó để tạo thành một con đường ức chế quá trình tân tạo glucose và một con đường khác kích hoạt quá trình tổng hợp lipid mới (Hình 3). Khi tình trạng kháng insulin do khiếm khuyết tín hiệu insulin sau thụ thể gây ra, như trong trường hợp loạn dưỡng mỡ, sự ức chế tân tạo glucose bị suy giảm có chọn lọc, trong khi sự kích hoạt tổng hợp lipid mới vẫn còn nguyên vẹn. Việc insulin không thể ức chế tân tạo glucose dẫn đến tăng đường huyết."
           },
           {
             "type": "paragraph",
-            "text": "Trong khi đó, sự tăng cường tổng hợp lipid mới do nồng độ insulin trong máu cao dẫn đến gan nhiễm mỡ. Theo đó, gan nhiễm mỡ và tăng triglyceride máu là những đặc điểm phổ biến của tình trạng kháng insulin sau thụ thể ở bệnh nhân loạn dưỡng mỡ.<sup>9,15 </sup> Ngược lại, tình trạng kháng insulin ở cấp độ thụ thể, như trong trường hợp kháng insulin loại B, dẫn đến suy giảm toàn bộ tín hiệu insulin sau thụ thể."
+            "text": "Trong khi đó, sự tăng cường tổng hợp lipid mới do nồng độ insulin trong máu cao dẫn đến gan nhiễm mỡ. Theo đó, gan nhiễm mỡ và tăng triglyceride máu là những đặc điểm phổ biến của tình trạng kháng insulin sau thụ thể ở bệnh nhân loạn dưỡng mỡ. Ngược lại, tình trạng kháng insulin ở cấp độ thụ thể, như trong trường hợp kháng insulin loại B, dẫn đến suy giảm toàn bộ tín hiệu insulin sau thụ thể."
           },
           {
             "type": "paragraph",
-            "text": "Cả sự ức chế tân tạo glucose và sự kích hoạt tổng hợp lipid mới đều không xảy ra khi đáp ứng với insulin, dẫn đến Sự kết hợp hiếm gặp giữa bệnh tiểu đường kháng insulin, hàm lượng mỡ gan bình thường và nồng độ triglyceride huyết tương bình thường.13,15 Kháng insulin ở mức thụ thể cũng dẫn đến mức cao hoặc cao-bình thường Insulin-Signaling Defect Location A Prereceptor insulin-signaling defect Insulin Insulin receptor Insulin antibodies"
+            "text": "Cả sự ức chế tân tạo glucose và sự kích hoạt tổng hợp lipid mới đều không xảy ra khi đáp ứng với insulin, dẫn đến Sự kết hợp hiếm gặp giữa bệnh tiểu đường kháng insulin, hàm lượng mỡ gan bình thường và nồng độ triglyceride huyết tương bình thường. Kháng insulin ở mức thụ thể cũng dẫn đến mức cao hoặc cao-bình thường Insulin-Signaling Defect Location A Prereceptor insulin-signaling defect Insulin Insulin receptor Insulin antibodies"
           }
         ]
       },
@@ -1288,7 +1288,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nồng độ adiponectin và hormone sinh dục trong máu – globulin liên kết, thường bị ức chế bởi tín hiệu insulin còn nguyên vẹn một phần trong tình trạng kháng insulin sau thụ thể.16,17 Glucose Clinical Presentation"
+            "text": "nồng độ adiponectin và hormone sinh dục trong máu – globulin liên kết, thường bị ức chế bởi tín hiệu insulin còn nguyên vẹn một phần trong tình trạng kháng insulin sau thụ thể. Glucose Clinical Presentation"
           },
           {
             "type": "subheading",
@@ -1354,11 +1354,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Xét nghiệm chẩn đoán Tiến sĩ Stephen O'Rahilly: Xét nghiệm chẩn đoán kháng thể thụ thể insulin có thể được thực hiện bằng phương pháp kết tủa miễn dịch tiếp theo là phân tích Western blot. Trong trường hợp này, ở độ pha loãng huyết thanh 1:5, đã có tín hiệu dương tính mạnh cho thấy sự hiện diện của kháng thể thụ thể insulin (Hình 4). Phát hiện này, kết hợp với biểu hiện lâm sàng của bệnh nhân, phù hợp với chẩn đoán hội chứng kháng insulin loại B, một tình trạng được báo cáo lần đầu tiên vào năm 1976.<sup>18</ sup> Cho đến gần đây, chưa có xét nghiệm nào được bán trên thị trường để đo kháng thể thụ thể insulin."
+            "text": "Xét nghiệm chẩn đoán Tiến sĩ Stephen O'Rahilly: Xét nghiệm chẩn đoán kháng thể thụ thể insulin có thể được thực hiện bằng phương pháp kết tủa miễn dịch tiếp theo là phân tích Western blot. Trong trường hợp này, ở độ pha loãng huyết thanh 1:5, đã có tín hiệu dương tính mạnh cho thấy sự hiện diện của kháng thể thụ thể insulin (Hình 4). Phát hiện này, kết hợp với biểu hiện lâm sàng của bệnh nhân, phù hợp với chẩn đoán hội chứng kháng insulin loại B, một tình trạng được báo cáo lần đầu tiên vào năm 1976. Cho đến gần đây, chưa có xét nghiệm nào được bán trên thị trường để đo kháng thể thụ thể insulin."
           },
           {
             "type": "paragraph",
-            "text": "Tuy nhiên, vào năm 2023, một xét nghiệm mới đã được phát triển dựa trên định dạng phát hiện xét nghiệm cầu nối, giúp bắt giữ kháng thể thụ thể insulin giữa thụ thể insulin chứa thẻ peptide đầu C được gắn trong pha rắn và thụ thể insulin hòa tan có mã hóa luciferase ở đầu C của nó.<sup>19</sup> Sự hiếm gặp của hội chứng kháng insulin loại B có thể gây khó khăn cho việc phổ biến rộng rãi các xét nghiệm này. Lysate only 1:5 +ve ctrl 1:50 +ve ctrl 1:5 –ve ctrl 1:5 Patient 1:5 Standard Standard Trống Trống Trống 100 kDa 75 kDa Hình 4. Phân tích Western Blot."
+            "text": "Tuy nhiên, vào năm 2023, một xét nghiệm mới đã được phát triển dựa trên định dạng phát hiện xét nghiệm cầu nối, giúp bắt giữ kháng thể thụ thể insulin giữa thụ thể insulin chứa thẻ peptide đầu C được gắn trong pha rắn và thụ thể insulin hòa tan có mã hóa luciferase ở đầu C của nó. Sự hiếm gặp của hội chứng kháng insulin loại B có thể gây khó khăn cho việc phổ biến rộng rãi các xét nghiệm này. Lysate only 1:5 +ve ctrl 1:50 +ve ctrl 1:5 –ve ctrl 1:5 Patient 1:5 Standard Standard Trống Trống Trống 100 kDa 75 kDa Hình 4. Phân tích Western Blot."
           },
           {
             "type": "paragraph",
@@ -1378,15 +1378,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nếu không được điều trị, hội chứng kháng insulin loại B có tỷ lệ tử vong gần 50%.<sup>12</sup> Do tình trạng này hiếm gặp, dữ liệu từ các thử nghiệm ngẫu nhiên có đối chứng về liệu pháp ức chế miễn dịch hoặc loại bỏ kháng thể để điều trị hội chứng kháng insulin loại B còn thiếu."
+            "text": "Nếu không được điều trị, hội chứng kháng insulin loại B có tỷ lệ tử vong gần 50%. Do tình trạng này hiếm gặp, dữ liệu từ các thử nghiệm ngẫu nhiên có đối chứng về liệu pháp ức chế miễn dịch hoặc loại bỏ kháng thể để điều trị hội chứng kháng insulin loại B còn thiếu."
           },
           {
             "type": "paragraph",
-            "text": "Nhiều phương pháp điều trị đã được thử nghiệm trên một số ít bệnh nhân, bao gồm lọc huyết tương và trao đổi huyết tương,<sup>20 </ sup> globulin miễn dịch tiêm tĩnh mạch,<sup>21</sup> và các thuốc ức chế miễn dịch (ví dụ: rituximab, glucocorticoid, azathioprine, cyclophosphamide và mycophenolate mofetil).<sup>12,22-25</sup> Năm 2010, Malek và các đồng nghiệp đã báo cáo về việc điều trị thành công hội chứng kháng insulin loại B ở bảy bệnh nhân được điều trị kết hợp các thuốc ức chế miễn dịch sau: rituximab (một kháng thể đơn dòng chống CD20 được sử dụng để nhắm mục tiêu vào các tế bào lympho B sản sinh kháng thể), liệu pháp xung glucocorticoid liều cao (được sử dụng để giảm hoạt động của các tế bào plasma chứa kháng thể), và cyclophosphamide hoặc cyclosporine (ức chế không đặc hiệu tế bào B và tế bào T). (thuốc ức chế)."
+            "text": "Nhiều phương pháp điều trị đã được thử nghiệm trên một số ít bệnh nhân, bao gồm lọc huyết tương và trao đổi huyết tương, globulin miễn dịch tiêm tĩnh mạch, và các thuốc ức chế miễn dịch (ví dụ: rituximab, glucocorticoid, azathioprine, cyclophosphamide và mycophenolate mofetil). Năm 2010, Malek và các đồng nghiệp đã báo cáo về việc điều trị thành công hội chứng kháng insulin loại B ở bảy bệnh nhân được điều trị kết hợp các thuốc ức chế miễn dịch sau: rituximab (một kháng thể đơn dòng chống CD20 được sử dụng để nhắm mục tiêu vào các tế bào lympho B sản sinh kháng thể), liệu pháp xung glucocorticoid liều cao (được sử dụng để giảm hoạt động của các tế bào plasma chứa kháng thể), và cyclophosphamide hoặc cyclosporine (ức chế không đặc hiệu tế bào B và tế bào T). (thuốc ức chế)."
           },
           {
             "type": "paragraph",
-            "text": "Bệnh nhân được chuyển sang điều trị duy trì bằng azathioprine sau khi đạt được sự thuyên giảm.26 Trong một báo cáo theo dõi liên quan đến 22 bệnh nhân, phác đồ kết hợp này đã dẫn đến sự thuyên giảm (được định nghĩa là cải thiện tình trạng tăng đường huyết khi ngừng điều trị insulin hoặc bình thường hóa tình trạng tăng androgen máu [hoặc cả hai]) ở 19 bệnh nhân sau thời gian trung bình 5 tháng.27 Các tác dụng phụ liên quan đến việc sử dụng phác đồ kết hợp các thuốc ức chế miễn dịch này khác nhau tùy thuộc vào từng loại thuốc được sử dụng và bao gồm giảm bạch cầu, Tăng nguy cơ nhiễm trùng, rối loạn chức năng sinh dục và tình trạng kháng insulin tạm thời trầm trọng hơn do glucocorticoid."
+            "text": "Bệnh nhân được chuyển sang điều trị duy trì bằng azathioprine sau khi đạt được sự thuyên giảm. Trong một báo cáo theo dõi liên quan đến 22 bệnh nhân, phác đồ kết hợp này đã dẫn đến sự thuyên giảm (được định nghĩa là cải thiện tình trạng tăng đường huyết khi ngừng điều trị insulin hoặc bình thường hóa tình trạng tăng androgen máu [hoặc cả hai]) ở 19 bệnh nhân sau thời gian trung bình 5 tháng. Các tác dụng phụ liên quan đến việc sử dụng phác đồ kết hợp các thuốc ức chế miễn dịch này khác nhau tùy thuộc vào từng loại thuốc được sử dụng và bao gồm giảm bạch cầu, Tăng nguy cơ nhiễm trùng, rối loạn chức năng sinh dục và tình trạng kháng insulin tạm thời trầm trọng hơn do glucocorticoid."
           },
           {
             "type": "paragraph",
@@ -1394,15 +1394,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thay vào đó, mục tiêu của việc quản lý bệnh tiểu đường là đảo ngược tình trạng dị hóa được quan sát thấy ở hầu hết bệnh nhân và cho phép bệnh nhân được điều trị an toàn bằng liệu pháp ức chế miễn dịch, đồng thời giảm nguy cơ nhiễm toan ceton do tiểu đường và hạ đường huyết. Liều insulin trung bình được sử dụng trong loạt ca bệnh liên quan đến 22 bệnh nhân mắc hội chứng kháng insulin loại B là 1775 đơn vị mỗi ngày; liều cao tới 18.000 đơn vị mỗi ngày đã được báo cáo.27 Trong những trường hợp như vậy, các sản phẩm insulin đậm đặc, bao gồm insulin thường U-500 của người, có thể được sử dụng để giảm gánh nặng tiêm."
+            "text": "Thay vào đó, mục tiêu của việc quản lý bệnh tiểu đường là đảo ngược tình trạng dị hóa được quan sát thấy ở hầu hết bệnh nhân và cho phép bệnh nhân được điều trị an toàn bằng liệu pháp ức chế miễn dịch, đồng thời giảm nguy cơ nhiễm toan ceton do tiểu đường và hạ đường huyết. Liều insulin trung bình được sử dụng trong loạt ca bệnh liên quan đến 22 bệnh nhân mắc hội chứng kháng insulin loại B là 1775 đơn vị mỗi ngày; liều cao tới 18.000 đơn vị mỗi ngày đã được báo cáo. Trong những trường hợp như vậy, các sản phẩm insulin đậm đặc, bao gồm insulin thường U-500 của người, có thể được sử dụng để giảm gánh nặng tiêm."
           },
           {
             "type": "paragraph",
-            "text": "Kháng thể ngăn chặn thụ thể insulin ở bệnh nhân mắc hội chứng kháng insulin loại B, do đó insulin không được đào thải bình thường thông qua quá trình phân hủy qua trung gian thụ thể.27 Kết quả là, cả insulin nội sinh và ngoại sinh đều có thời gian bán thải trong tuần hoàn kéo dài, và không thể tái tạo sinh lý insulin bình thường bằng cách sử dụng phác đồ insulin nền-bolus. Để giảm nguy cơ hạ đường huyết về đêm và hạ đường huyết lúc đói do thời gian bán thải của insulin kéo dài, hầu hết bệnh nhân nên nhận liều insulin cao nhất vào buổi sáng, sau đó giảm dần liều trong suốt cả ngày."
+            "text": "Kháng thể ngăn chặn thụ thể insulin ở bệnh nhân mắc hội chứng kháng insulin loại B, do đó insulin không được đào thải bình thường thông qua quá trình phân hủy qua trung gian thụ thể. Kết quả là, cả insulin nội sinh và ngoại sinh đều có thời gian bán thải trong tuần hoàn kéo dài, và không thể tái tạo sinh lý insulin bình thường bằng cách sử dụng phác đồ insulin nền-bolus. Để giảm nguy cơ hạ đường huyết về đêm và hạ đường huyết lúc đói do thời gian bán thải của insulin kéo dài, hầu hết bệnh nhân nên nhận liều insulin cao nhất vào buổi sáng, sau đó giảm dần liều trong suốt cả ngày."
           },
           {
             "type": "paragraph",
-            "text": "Tình trạng hạ đường huyết xảy ra ở một số bệnh nhân ngay cả khi không có insulin ngoại sinh do tác dụng kích thích của kháng thể nồng độ thấp tại thụ thể insulin. Trong những trường hợp này, việc điều trị hạ đường huyết thường bao gồm sử dụng glucocorticoid hoặc các phương pháp điều trị khác để ức chế miễn dịch liên tục,28 và đôi khi việc điều trị được bổ sung bằng carbohydrate giải phóng chậm (ví dụ: tinh bột ngô chưa nấu chín).29 Bác sĩ Shank: Các xét nghiệm bổ sung đã được thực hiện trên bệnh nhân này dựa trên việc xác định kháng thể thụ thể insulin và nghi ngờ mắc một bệnh tự miễn tiềm ẩn."
+            "text": "Tình trạng hạ đường huyết xảy ra ở một số bệnh nhân ngay cả khi không có insulin ngoại sinh do tác dụng kích thích của kháng thể nồng độ thấp tại thụ thể insulin. Trong những trường hợp này, việc điều trị hạ đường huyết thường bao gồm sử dụng glucocorticoid hoặc các phương pháp điều trị khác để ức chế miễn dịch liên tục,28 và đôi khi việc điều trị được bổ sung bằng carbohydrate giải phóng chậm (ví dụ: tinh bột ngô chưa nấu chín). Bác sĩ Shank: Các xét nghiệm bổ sung đã được thực hiện trên bệnh nhân này dựa trên việc xác định kháng thể thụ thể insulin và nghi ngờ mắc một bệnh tự miễn tiềm ẩn."
           },
           {
             "type": "paragraph",
@@ -1426,7 +1426,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Ca 8-2024: Nam 55 tuổi Ngừng tim, Sốc tim và Thiếu oxy máu",
+        "title": "Từ Northwell và các Khoa Tim mạch và Giáo dục Khoa học, Trường Y",
         "blocks": [
           {
             "type": "paragraph",
@@ -1520,7 +1520,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Suy hô hấp cấp tính Các bác sĩ tim mạch làm việc trong đơn vị chăm sóc tích cực hiện đại phải am hiểu về việc quản lý suy hô hấp và xem xét ảnh hưởng của nó đến tim cũng như chẩn đoán phân biệt.<sup>1,2</sup> Các bác sĩ lâm sàng phải lưu ý rằng suy hô hấp giảm oxy máu cấp tính có thể có nhiều hơn một nguyên nhân, rằng các nguyên nhân mới có thể phát sinh trong quá trình bệnh cấp tính và mỗi nguyên nhân có thể cần được quan tâm, bao gồm các phương pháp điều trị và cách tiếp cận hỗ trợ thông khí thích hợp."
+            "text": "Suy hô hấp cấp tính Các bác sĩ tim mạch làm việc trong đơn vị chăm sóc tích cực hiện đại phải am hiểu về việc quản lý suy hô hấp và xem xét ảnh hưởng của nó đến tim cũng như chẩn đoán phân biệt. Các bác sĩ lâm sàng phải lưu ý rằng suy hô hấp giảm oxy máu cấp tính có thể có nhiều hơn một nguyên nhân, rằng các nguyên nhân mới có thể phát sinh trong quá trình bệnh cấp tính và mỗi nguyên nhân có thể cần được quan tâm, bao gồm các phương pháp điều trị và cách tiếp cận hỗ trợ thông khí thích hợp."
           },
           {
             "type": "paragraph",
@@ -1528,7 +1528,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "PEEP khi không có thông khí xâm lấn Tạp chí y học New England Điều quan trọng cần lưu ý là chẩn đoán chỉ số ARDS đo bằng phương pháp pha loãng nhiệt đòi hỏi phù phổi không được vượt quá 1,7 lít/phút/mét vuông. Trong trường hợp như vậy, phù phổi do nguyên nhân nhân chính gây ra.3 PaO2:FiO2 cực thấp (tỷ lệ ban đầu là 74, sau đó xấu đi đến 63 mặc dù PEEP là 14 cm/phút/m², không phù hợp với hình ảnh cực thấp (tỷ lệ ban đầu là 74, sau đó xấu đi đến 63 mặc dù PEEP là 4,9 lít/phút/m²). Ông cũng có bằng chứng rõ ràng về phù phổi do tim, bao gồm cả các triệu chứng khác."
+            "text": "PEEP khi không có thông khí xâm lấn Tạp chí y học New England Điều quan trọng cần lưu ý là chẩn đoán chỉ số ARDS đo bằng phương pháp pha loãng nhiệt đòi hỏi phù phổi không được vượt quá 1,7 lít/phút/mét vuông. Trong trường hợp như vậy, phù phổi do nguyên nhân nhân chính gây ra. PaO2:FiO2 cực thấp (tỷ lệ ban đầu là 74, sau đó xấu đi đến 63 mặc dù PEEP là 14 cm/phút/m², không phù hợp với hình ảnh cực thấp (tỷ lệ ban đầu là 74, sau đó xấu đi đến 63 mặc dù PEEP là 4,9 lít/phút/m²). Ông cũng có bằng chứng rõ ràng về phù phổi do tim, bao gồm cả các triệu chứng khác."
           },
           {
             "type": "paragraph",
@@ -1539,11 +1539,11 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s2",
         "code": "6.2",
-        "title": "Ca 8-2024: Nam 55 tuổi Ngừng tim, Sốc tim và Thiếu oxy máu — Mục 2",
+        "title": "Sốc tim thường gặp nhất của hội chứng mạch vành cấp tính",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Sốc tim thường gặp nhất của hội chứng mạch vành cấp tính.4 Tiền sử bệnh nhân từ trước khi ngừng tim không thể thu được để đánh giá cơn đau ngực trước đó. Tuy nhiên, sự hiện diện của sóng Q tĩnh mạch hỗn hợp cao hơn dự kiến trên điện tâm đồ ban đầu cho thấy tình trạng nhồi máu cơ tim cấp tính biến chứng bởi huyết khối tim trong động mạch vành phải củng cố giả thuyết rằng bệnh nhân có thể đã bị sốc tim phân bố đồng thời, hở van hai lá nặng do nhồi máu cơ tim kèm sốc tim."
+            "text": "Sốc tim thường gặp nhất của hội chứng mạch vành cấp tính. Tiền sử bệnh nhân từ trước khi ngừng tim không thể thu được để đánh giá cơn đau ngực trước đó. Tuy nhiên, sự hiện diện của sóng Q tĩnh mạch hỗn hợp cao hơn dự kiến trên điện tâm đồ ban đầu cho thấy tình trạng nhồi máu cơ tim cấp tính biến chứng bởi huyết khối tim trong động mạch vành phải củng cố giả thuyết rằng bệnh nhân có thể đã bị sốc tim phân bố đồng thời, hở van hai lá nặng do nhồi máu cơ tim kèm sốc tim."
           },
           {
             "type": "paragraph",
@@ -1551,15 +1551,15 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Lỗ rò động tĩnh mạch có thể dẫn đến độ bão hòa oxy trong máu tĩnh mạch hỗn hợp cao nhưng cũng có thể gây suy tim cung lượng cao.5,6 có thể làm tăng độ bão hòa oxy trong máu tĩnh mạch hỗn hợp do rối loạn chức năng hấp thụ oxy.<sup>10</sup> Tử vong do sốc tim, với các giai đoạn từ A (ít nghiêm trọng nhất) đến E (nghiêm trọng nhất). Bệnh nhân có thể đã có các triệu chứng xuất hiện muộn từ A (ít nghiêm trọng nhất) đến E (nghiêm trọng nhất).7 đập tim nội tại tối thiểu và hạ huyết áp mặc dù đã can thiệp bằng liệu pháp cơ học và dược lý, nhiễm toan lactic nặng và suy chức năng gan và thận đang tiến triển."
+            "text": "Lỗ rò động tĩnh mạch có thể dẫn đến độ bão hòa oxy trong máu tĩnh mạch hỗn hợp cao nhưng cũng có thể gây suy tim cung lượng cao. có thể làm tăng độ bão hòa oxy trong máu tĩnh mạch hỗn hợp do rối loạn chức năng hấp thụ oxy. Tử vong do sốc tim, với các giai đoạn từ A (ít nghiêm trọng nhất) đến E (nghiêm trọng nhất). Bệnh nhân có thể đã có các triệu chứng xuất hiện muộn từ A (ít nghiêm trọng nhất) đến E (nghiêm trọng nhất). đập tim nội tại tối thiểu và hạ huyết áp mặc dù đã can thiệp bằng liệu pháp cơ học và dược lý, nhiễm toan lactic nặng và suy chức năng gan và thận đang tiến triển."
           },
           {
             "type": "paragraph",
-            "text": "Sốc giai đoạn E liên quan đến tỷ lệ tử vong trong bệnh viện ít nhất 60% và tỷ lệ tử vong trong 30 ngày ít nhất 77%.7,8 nhú là dấu hiệu thường thấy trên siêu âm tim qua thực quản (TEE). Sự giảm chỉ số xung động động mạch phổi từ 2,2 xuống 0,9% là dấu hiệu rõ ràng trên TEE."
+            "text": "Sốc giai đoạn E liên quan đến tỷ lệ tử vong trong bệnh viện ít nhất 60% và tỷ lệ tử vong trong 30 ngày ít nhất 77%. nhú là dấu hiệu thường thấy trên siêu âm tim qua thực quản (TEE). Sự giảm chỉ số xung động động mạch phổi từ 2,2 xuống 0,9% là dấu hiệu rõ ràng trên TEE."
           },
           {
             "type": "paragraph",
-            "text": "tim mạch hỗn hợp hoặc hoàn toàn do nguyên nhân tim mạch, độ bão hòa oxy tĩnh mạch hỗn hợp là nguyên Thông thường, nồng độ oxy bão hòa sẽ thấp, có lẽ khoảng 40%. Tuy nhiên, bệnh nhân này có kết quả xét nghiệm dương tính với nhiễm SARS-CoV-2, thâm nhiễm hai bên phổi và tỷ lệ lâm sàng). Bệnh nhân này có kết quả xét nghiệm dương tính với nhiễm SARS-CoV-2, thâm nhiễm hai bên phổi và tỷ lệ PaO2:FiO2 bệnh nhân.9 Tuy nhiên, cần phải điều tra tình trạng bão hòa oxy tĩnh mạch hỗn hợp cao hơn dự kiến. Đau ngực là triệu chứng máu cơ tim phân bố muộn kèm sốc tim."
+            "text": "tim mạch hỗn hợp hoặc hoàn toàn do nguyên nhân tim mạch, độ bão hòa oxy tĩnh mạch hỗn hợp là nguyên Thông thường, nồng độ oxy bão hòa sẽ thấp, có lẽ khoảng 40%. Tuy nhiên, bệnh nhân này có kết quả xét nghiệm dương tính với nhiễm SARS-CoV-2, thâm nhiễm hai bên phổi và tỷ lệ lâm sàng). Bệnh nhân này có kết quả xét nghiệm dương tính với nhiễm SARS-CoV-2, thâm nhiễm hai bên phổi và tỷ lệ PaO2:FiO2 bệnh nhân. Tuy nhiên, cần phải điều tra tình trạng bão hòa oxy tĩnh mạch hỗn hợp cao hơn dự kiến. Đau ngực là triệu chứng máu cơ tim phân bố muộn kèm sốc tim."
           },
           {
             "type": "paragraph",
@@ -1611,7 +1611,7 @@ window.BOOK_CHAPTERS = [
             "width": 971,
             "height": 1100,
             "figureCode": "Hình tr.59",
-            "caption": "Hình minh họa trang 59 — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)",
+            "caption": "Hình minh họa: Sốc tim thường gặp nhất của hội chứng mạch vành cấp tính (tr. 59)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
@@ -1637,11 +1637,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "nên việc hỗ trợ tuần hoàn cơ học tạm thời thường được xem xét. Các báo cáo ca bệnh và loạt ca bệnh nhỏ về hỗ trợ tuần hoàn cơ học đã được thực hiện. Các biện pháp hỗ trợ11 bao gồm sử dụng bơm bóng nội động mạch chủ,12,13 thiết bị hỗ trợ tĩnh mạch xuyên động mạch chủ qua da,14 hệ thống bắc cầu xuyên vách ngăn từ tâm nhĩ trái đến động mạch đùi (ví dụ: TandemHeart),15 hoặc ECMO.11 Do thiếu dữ liệu, không có phương pháp thống nhất nào để điều trị vỡ vách ngăn thất như một biến chứng nhồi máu cơ tim. Do đó, lựa chọn phần lớn phụ thuộc vào khả năng, chuyên môn địa phương và mức độ nghiêm trọng của xuất huyết."
+            "text": "nên việc hỗ trợ tuần hoàn cơ học tạm thời thường được xem xét. Các báo cáo ca bệnh và loạt ca bệnh nhỏ về hỗ trợ tuần hoàn cơ học đã được thực hiện. Các biện pháp hỗ trợ11 bao gồm sử dụng bơm bóng nội động mạch chủ,12,13 thiết bị hỗ trợ tĩnh mạch xuyên động mạch chủ qua da,14 hệ thống bắc cầu xuyên vách ngăn từ tâm nhĩ trái đến động mạch đùi (ví dụ: TandemHeart),15 hoặc ECMO. Do thiếu dữ liệu, không có phương pháp thống nhất nào để điều trị vỡ vách ngăn thất như một biến chứng nhồi máu cơ tim. Do đó, lựa chọn phần lớn phụ thuộc vào khả năng, chuyên môn địa phương và mức độ nghiêm trọng của xuất huyết."
           },
           {
             "type": "paragraph",
-            "text": "Bác sĩ Wong: Ống nội khí quản đã được rút ra và thông khí cơ học đã được ngừng vào ngày thứ nhất sau phẫu thuật. Việc điều trị bằng thuốc tăng co bóp tim và thuốc co mạch đã được ngừng vào ngày thứ 2 sau phẫu thuật (ví dụ: TandemHeart),15 hoặc ECMO.11 Do thiếu dữ liệu, không có phương pháp thống nhất nào để điều trị vỡ vách ngăn thất như một biến chứng nhồi máu cơ tim. Do đó, lựa chọn phần lớn phụ thuộc vào thiết bị có sẵn. Sau khi sửa chữa, bệnh nhân được dùng aspirin, clopidogrel, statin và metoprolol."
+            "text": "Bác sĩ Wong: Ống nội khí quản đã được rút ra và thông khí cơ học đã được ngừng vào ngày thứ nhất sau phẫu thuật. Việc điều trị bằng thuốc tăng co bóp tim và thuốc co mạch đã được ngừng vào ngày thứ 2 sau phẫu thuật (ví dụ: TandemHeart),15 hoặc ECMO. Do thiếu dữ liệu, không có phương pháp thống nhất nào để điều trị vỡ vách ngăn thất như một biến chứng nhồi máu cơ tim. Do đó, lựa chọn phần lớn phụ thuộc vào thiết bị có sẵn. Sau khi sửa chữa, bệnh nhân được dùng aspirin, clopidogrel, statin và metoprolol."
           },
           {
             "type": "paragraph",
@@ -1657,7 +1657,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Tiến sĩ Thoralf M. Sundt: Việc sửa chữa vết rách vách liên thất dưới sau (Hình 2C) được thực hiện bằng kỹ thuật vá với loại trừ vùng nhồi máu.<sup>16</sup> Một miếng vá màng ngoài tim bò lớn được khâu vào bên trong tâm thất trái, loại bỏ nhu cầu cắt bỏ mô cơ tim. Miếng vá linh hoạt chỉ đơn giản là bắc cầu qua chỗ khuyết, giữ nguyên bất kỳ phần cơ tim nào còn khả năng co bóp và duy trì hình dạng tâm thất. Miếng vá cũng giúp đưa vết rách vách liên thất ra bên ngoài, sao cho với một đường khâu đơn giản trên cơ tim, có thể thiết lập cầm máu chỉ với áp lực tâm thất phải lên đường khâu."
+            "text": "Tiến sĩ Thoralf M. Sundt: Việc sửa chữa vết rách vách liên thất dưới sau (Hình 2C) được thực hiện bằng kỹ thuật vá với loại trừ vùng nhồi máu. Một miếng vá màng ngoài tim bò lớn được khâu vào bên trong tâm thất trái, loại bỏ nhu cầu cắt bỏ mô cơ tim. Miếng vá linh hoạt chỉ đơn giản là bắc cầu qua chỗ khuyết, giữ nguyên bất kỳ phần cơ tim nào còn khả năng co bóp và duy trì hình dạng tâm thất. Miếng vá cũng giúp đưa vết rách vách liên thất ra bên ngoài, sao cho với một đường khâu đơn giản trên cơ tim, có thể thiết lập cầm máu chỉ với áp lực tâm thất phải lên đường khâu."
           },
           {
             "type": "paragraph",
@@ -1668,7 +1668,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s3",
         "code": "6.3",
-        "title": "Ca 8-2024: Nam 55 tuổi Ngừng tim, Sốc tim và Thiếu oxy máu — Mục 3",
+        "title": "Nhịp tim sau đó phù hợp với nhịp nhanh thất, và bệnh nhân được sốc",
         "blocks": [
           {
             "type": "paragraph",
@@ -1702,7 +1702,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Hồ sơ bệnh án của Bệnh viện Đa khoa Massachusetts và đạt đỉnh điểm từ 2 đến 5 ngày sau cơn nhồi máu cơ tim.17,18 Sự thâm nhiễm bạch cầu trung tính bắt đầu 1 ngày sau khi nhồi máu. Từ ngày thứ 3 đến ngày thứ 7, các sợi cơ bắt đầu bị phân hủy, bạch cầu trung tính bị phân giải, và đại thực bào xâm nhập vào mô để thực bào các tế bào chết. Những thay đổi mô học hiện diện trong cơ nhú ở bệnh nhân này cho thấy rằng nhồi máu đã xảy ra từ 1 đến 3 ngày trước đó. Chẩn đoán bệnh lý Cơ nhú và dây chằng gân với nhồi máu cấp tính, viêm do bạch cầu trung tính và fibrin trên bề mặt."
+            "text": "Hồ sơ bệnh án của Bệnh viện Đa khoa Massachusetts và đạt đỉnh điểm từ 2 đến 5 ngày sau cơn nhồi máu cơ tim. Sự thâm nhiễm bạch cầu trung tính bắt đầu 1 ngày sau khi nhồi máu. Từ ngày thứ 3 đến ngày thứ 7, các sợi cơ bắt đầu bị phân hủy, bạch cầu trung tính bị phân giải, và đại thực bào xâm nhập vào mô để thực bào các tế bào chết. Những thay đổi mô học hiện diện trong cơ nhú ở bệnh nhân này cho thấy rằng nhồi máu đã xảy ra từ 1 đến 3 ngày trước đó. Chẩn đoán bệnh lý Cơ nhú và dây chằng gân với nhồi máu cấp tính, viêm do bạch cầu trung tính và fibrin trên bề mặt."
           },
           {
             "type": "paragraph",
@@ -1710,7 +1710,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vỡ cơ nhú sau giữa phổ biến hơn ở bệnh nhân này. máu cơ tim.22 Các yếu tố nguy cơ cho các loại vỡ cơ tim khác nhau bao gồm tuổi cao, giới tính nữ, tăng huyết áp, nhồi máu cơ tim lần đầu, không có nguồn cung cấp máu chung và việc sử dụng các loại thuốc có thể cản trở quá trình lành vết thương, chẳng hạn như glucocorticoid hoặc thuốc chống viêm không steroid. siêu âm tim và thông tim, hỗ trợ tuần hoàn cơ học đã được bắt đầu sau khi cơ nhú bị vỡ và thay van hai lá sinh học có thể làm phức tạp diễn tiến của cả nhồi máu cơ tim trước và sau."
+            "text": "Vỡ cơ nhú sau giữa phổ biến hơn ở bệnh nhân này. máu cơ tim. Các yếu tố nguy cơ cho các loại vỡ cơ tim khác nhau bao gồm tuổi cao, giới tính nữ, tăng huyết áp, nhồi máu cơ tim lần đầu, không có nguồn cung cấp máu chung và việc sử dụng các loại thuốc có thể cản trở quá trình lành vết thương, chẳng hạn như glucocorticoid hoặc thuốc chống viêm không steroid. siêu âm tim và thông tim, hỗ trợ tuần hoàn cơ học đã được bắt đầu sau khi cơ nhú bị vỡ và thay van hai lá sinh học có thể làm phức tạp diễn tiến của cả nhồi máu cơ tim trước và sau."
           },
           {
             "type": "paragraph",
@@ -1726,7 +1726,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "O'Gara: Suy tim do sửa chữa nghiêm trọng.) Rối loạn chức năng tâm thu thất trái là nguyên nhân hàng đầu gây nhồi máu cơ tim cấp tính kèm theo sốc tim, chiếm khoảng phổ biến hơn.20,21 Mười ba ngày sau khi bệnh nhân này trải qua phẫu thuật sửa chữa vách liên thất kèm theo sốc tim, chiếm Diễn biến thời gian của vỡ cơ tim là vỡ cơ nhú trước bên; cơ sau giữa có một đỉnh đơn độc, với một đỉnh xảy ra trong 24 giờ đầu và đỉnh còn lại xảy ra từ 3 đến 5 ngày sau nhồi Áp lực mao mạch phổi. Chẩn đoán có thể được thiết lập bằng siêu âm tim hoặc chụp buồng thất có thuốc cản quang."
+            "text": "O'Gara: Suy tim do sửa chữa nghiêm trọng.) Rối loạn chức năng tâm thu thất trái là nguyên nhân hàng đầu gây nhồi máu cơ tim cấp tính kèm theo sốc tim, chiếm khoảng phổ biến hơn. Mười ba ngày sau khi bệnh nhân này trải qua phẫu thuật sửa chữa vách liên thất kèm theo sốc tim, chiếm Diễn biến thời gian của vỡ cơ tim là vỡ cơ nhú trước bên; cơ sau giữa có một đỉnh đơn độc, với một đỉnh xảy ra trong 24 giờ đầu và đỉnh còn lại xảy ra từ 3 đến 5 ngày sau nhồi Áp lực mao mạch phổi. Chẩn đoán có thể được thiết lập bằng siêu âm tim hoặc chụp buồng thất có thuốc cản quang."
           },
           {
             "type": "paragraph",
@@ -1754,7 +1754,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Khám phá Mối đe dọa Tiềm ẩn & Từ Trái tim",
+        "title": "Khám Phá Một Mối Đe Dọa Ẩn Giấu",
         "blocks": [
           {
             "type": "paragraph",
@@ -1770,7 +1770,7 @@ window.BOOK_CHAPTERS = [
             "width": 1016,
             "height": 627,
             "figureCode": "Hình tr.65",
-            "caption": "Hình minh họa trang 65 — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)",
+            "caption": "Hình minh họa: Khám Phá Một Mối Đe Dọa Ẩn Giấu (tr. 65)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
@@ -1804,7 +1804,7 @@ window.BOOK_CHAPTERS = [
             "width": 1010,
             "height": 626,
             "figureCode": "Hình tr.66",
-            "caption": "Hình minh họa trang 66 — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)",
+            "caption": "Hình minh họa: Khám Phá Một Mối Đe Dọa Ẩn Giấu (tr. 66)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
@@ -1834,12 +1834,8 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u8_s1",
         "code": "8.1",
-        "title": "Chống đông máu cho Rung nhĩ Thứ phát",
+        "title": "Quyết định lâm sàng Tương tác tại nejm",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Quyết định lâm sàng Tương tác tại nejm.org Điều trị chống đông máu cho rung nhĩ thứ phát Tính năng tương tác này đề cập đến cách tiếp cận một vấn đề lâm sàng. Một tình huống giả định được đưa ra cùng với các lựa chọn cụ thể, trong đó không lựa Tóm tắt trường hợp Một người phụ nữ bị rung nhĩ Gây ra bởi nhiễm trùng huyết Suellen Li, MD Một phụ nữ 68 tuổi, có tiền sử tăng huyết áp và tiểu đường, đến phòng cấp cứu với các triệu chứng khó thở, ho và sốt ngày càng nặng kéo dài 3 ngày. Bà không có tiền sử đột quỵ thiếu máu cục bộ, rối loạn nhịp tim, suy tim sung huyết, bệnh động mạch vành hoặc xuất huyết tiêu hóa."
-          },
           {
             "type": "paragraph",
             "text": "Thuốc bà đang dùng là lisinopril và metformin. Khi khám ban đầu, nhiệt độ của bệnh nhân là 38,5°C, huyết áp 105/53 mmHg, nhịp tim 105 nhịp/phút và đều, nhịp thở 24 nhịp/phút, và độ bão hòa oxy 86% khi thở không khí xung quanh. Bệnh nhân có tiếng ran ở đáy phổi trái và có vẻ lú lẫn. Không có dấu hiệu thiếu hụt thần kinh khu trú. Các xét nghiệm cho thấy nồng độ creatinine tăng cao ở mức 1,8 mg/dL (159 μmol/L), khoảng trống anion là 16 mmol/L, số lượng bạch cầu tăng cao ở mức 18.500/mm³ với phần lớn là bạch cầu trung tính, và nồng độ lactate tăng cao ở mức 2,8 mmol/L. Điện tâm đồ cho thấy nhịp tim nhanh xoang."
@@ -1882,7 +1878,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Chiến lược quản lý cho bệnh nhân này - tương tự như đối với bệnh nhân mắc rung nhĩ nguyên phát - cần được phát hiện và áp dụng phương pháp quản lý toàn diện và tuân thủ hướng dẫn Chăm sóc Tốt hơn (ABC) được khuyến nghị: điệu (kiểm soát nhịp tim sớm có thể có lợi ở những bệnh nhân được chọn); và việc quản lý các yếu tố nguy cơ tim mạch và các bệnh đồng mắc, bao gồm cả việc chú ý đến lối sống và các yếu tố tâm lý.4,5 Tuân thủ phác đồ ABC đã được chứng minh là có liên quan đến việc giảm tỷ lệ tử vong do mọi nguyên nhân, tử vong do tim mạch, đột quỵ và chảy máu,5 bất kể các cơn rung nhĩ là nguyên phát hay thứ phát và bệnh nhân này không có triệu chứng trong suốt cơn rung nhĩ."
+            "text": "Chiến lược quản lý cho bệnh nhân này - tương tự như đối với bệnh nhân mắc rung nhĩ nguyên phát - cần được phát hiện và áp dụng phương pháp quản lý toàn diện và tuân thủ hướng dẫn Chăm sóc Tốt hơn (ABC) được khuyến nghị: điệu (kiểm soát nhịp tim sớm có thể có lợi ở những bệnh nhân được chọn); và việc quản lý các yếu tố nguy cơ tim mạch và các bệnh đồng mắc, bao gồm cả việc chú ý đến lối sống và các yếu tố tâm lý. Tuân thủ phác đồ ABC đã được chứng minh là có liên quan đến việc giảm tỷ lệ tử vong do mọi nguyên nhân, tử vong do tim mạch, đột quỵ và chảy máu,5 bất kể các cơn rung nhĩ là nguyên phát hay thứ phát và bệnh nhân này không có triệu chứng trong suốt cơn rung nhĩ."
           },
           {
             "type": "paragraph",
@@ -1898,7 +1894,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Vì gánh nặng rối loạn nhịp tim có thể thay đổi theo thời gian, nguy cơ đột quỵ của cô ấy không cố định và có thể tăng lên nếu rung nhĩ của cô ấy tiến triển từ dạng kịch phát sang dạng kéo dài. bao gồm cả đột quỵ, nếu không được điều trị bằng thuốc chống đông máu.<sup>1,2</sup> Nguy cơ mắc các biến cố tim mạch bất đường uống để phòng ngừa đột quỵ ở bệnh nhân này, nhưng những bệnh nhân vẫn còn nguy cơ mắc các biến cố tim mạch bất lợi Mặc dù bệnh nhân không có dấu hiệu tái phát rõ ràng của rung nhĩ trong 3 ngày kể từ khi được chẩn đoán, nhưng bệnh nhân có nguy cơ thấp (điểm CHA2DS2 - VASc là 0 ở nam giới hoặc 1 ở nữ giới); việc quản lý tốt hơn tập trung vào bệnh nhân, dựa trên các quyết định về kiểm soát nhịp tim hoặc nhịp nhân bị rung nhĩ, việc tìm kiếm rối loạn nhịp tim đòi hỏi chúng ta phải tìm kiếm kỹ hơn, lâu hơn và theo những cách tinh nguyên nhân."
+            "text": "Vì gánh nặng rối loạn nhịp tim có thể thay đổi theo thời gian, nguy cơ đột quỵ của cô ấy không cố định và có thể tăng lên nếu rung nhĩ của cô ấy tiến triển từ dạng kịch phát sang dạng kéo dài. bao gồm cả đột quỵ, nếu không được điều trị bằng thuốc chống đông máu. Nguy cơ mắc các biến cố tim mạch bất đường uống để phòng ngừa đột quỵ ở bệnh nhân này, nhưng những bệnh nhân vẫn còn nguy cơ mắc các biến cố tim mạch bất lợi Mặc dù bệnh nhân không có dấu hiệu tái phát rõ ràng của rung nhĩ trong 3 ngày kể từ khi được chẩn đoán, nhưng bệnh nhân có nguy cơ thấp (điểm CHA2DS2 - VASc là 0 ở nam giới hoặc 1 ở nữ giới); việc quản lý tốt hơn tập trung vào bệnh nhân, dựa trên các quyết định về kiểm soát nhịp tim hoặc nhịp nhân bị rung nhĩ, việc tìm kiếm rối loạn nhịp tim đòi hỏi chúng ta phải tìm kiếm kỹ hơn, lâu hơn và theo những cách tinh nguyên nhân."
           },
           {
             "type": "paragraph",
@@ -1918,7 +1914,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Rung nhĩ khởi phát mới xuất hiện ở 8 đến 10% bệnh nhân nhập viện vì nhiễm trùng huyết và lên đến 44% bệnh nhân bị sốc nhiễm trùng.6 Theo Tuyên bố Khoa học của Hiệp hội Tim mạch Hoa Kỳ về Rung nhĩ xảy ra trong thời gian nhập viện cấp tính,6 trong trường hợp không có chống chỉ định với thuốc chống đông máu đường uống, việc sử dụng thuốc chống đông máu đường uống dài hạn theo nguy cơ đột quỵ “có thể là hợp lý” dựa trên nguy cơ tái phát cao ở những bệnh nhân mới được chẩn đoán rung nhĩ trong bối cảnh các yếu tố kích hoạt cấp tính."
+            "text": "Rung nhĩ khởi phát mới xuất hiện ở 8 đến 10% bệnh nhân nhập viện vì nhiễm trùng huyết và lên đến 44% bệnh nhân bị sốc nhiễm trùng. Theo Tuyên bố Khoa học của Hiệp hội Tim mạch Hoa Kỳ về Rung nhĩ xảy ra trong thời gian nhập viện cấp tính,6 trong trường hợp không có chống chỉ định với thuốc chống đông máu đường uống, việc sử dụng thuốc chống đông máu đường uống dài hạn theo nguy cơ đột quỵ “có thể là hợp lý” dựa trên nguy cơ tái phát cao ở những bệnh nhân mới được chẩn đoán rung nhĩ trong bối cảnh các yếu tố kích hoạt cấp tính."
           },
           {
             "type": "paragraph",
@@ -1934,7 +1930,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Mặc dù tỷ lệ tái phát sau khi rung nhĩ khởi phát mới ở bệnh nhân nhiễm trùng huyết cao (khoảng 40% sau 1 năm), nhưng thấp hơn so với bệnh nhân sống tại cộng đồng bị rung nhĩ mới được chẩn đoán.3,6 Ngoài nguy cơ tái phát rung nhĩ thấp hơn, nguy cơ đột quỵ sau khi khởi phát rung nhĩ mới trong quá trình nhiễm trùng huyết cũng thấp hơn so với nguy cơ đột quỵ dự đoán ở những bệnh nhân rung nhĩ sống tại cộng đồng có điểm CHA2DS2-VASc tương tự.3,6 Hơn nữa, một nghiên cứu quan sát cho thấy việc bắt đầu điều trị chống đông máu đường uống trong vòng 30 ngày sau khi xuất viện ở một bệnh nhân nhập viện với rung nhĩ khởi phát mới trong quá trình nhiễm trùng huyết không liên quan đến việc giảm nguy cơ đột quỵ thiếu máu cục bộ.9 Mặc dù có khả năng tồn tại các yếu tố gây nhiễu còn lại như một hạn chế trong nghiên cứu không ngẫu nhiên này, nhưng sự kết hợp giữa nguy cơ tái phát rung nhĩ thấp hơn và việc thiếu tính hiệu quả dự đoán của điểm CHA2DS2 - VASc sau khi khởi phát rung nhĩ mới trong quá trình nhiễm trùng huyết khiến cho việc điều trị chống đông máu đường uống trong trường hợp này khó có thể mang lại lợi ích tương tự như ở những bệnh nhân rung nhĩ sống tại cộng đồng."
+            "text": "Mặc dù tỷ lệ tái phát sau khi rung nhĩ khởi phát mới ở bệnh nhân nhiễm trùng huyết cao (khoảng 40% sau 1 năm), nhưng thấp hơn so với bệnh nhân sống tại cộng đồng bị rung nhĩ mới được chẩn đoán. Ngoài nguy cơ tái phát rung nhĩ thấp hơn, nguy cơ đột quỵ sau khi khởi phát rung nhĩ mới trong quá trình nhiễm trùng huyết cũng thấp hơn so với nguy cơ đột quỵ dự đoán ở những bệnh nhân rung nhĩ sống tại cộng đồng có điểm CHA2DS2-VASc tương tự. Hơn nữa, một nghiên cứu quan sát cho thấy việc bắt đầu điều trị chống đông máu đường uống trong vòng 30 ngày sau khi xuất viện ở một bệnh nhân nhập viện với rung nhĩ khởi phát mới trong quá trình nhiễm trùng huyết không liên quan đến việc giảm nguy cơ đột quỵ thiếu máu cục bộ. Mặc dù có khả năng tồn tại các yếu tố gây nhiễu còn lại như một hạn chế trong nghiên cứu không ngẫu nhiên này, nhưng sự kết hợp giữa nguy cơ tái phát rung nhĩ thấp hơn và việc thiếu tính hiệu quả dự đoán của điểm CHA2DS2 - VASc sau khi khởi phát rung nhĩ mới trong quá trình nhiễm trùng huyết khiến cho việc điều trị chống đông máu đường uống trong trường hợp này khó có thể mang lại lợi ích tương tự như ở những bệnh nhân rung nhĩ sống tại cộng đồng."
           },
           {
             "type": "paragraph",
@@ -1954,12 +1950,8 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u9_s1",
         "code": "9.1",
-        "title": "Hạn chế Protein Chế độ ăn ở Bệnh nhân Bệnh thận Mạn",
+        "title": "Quyết định lâm sàng Tương tác tại nejm",
         "blocks": [
-          {
-            "type": "paragraph",
-            "text": "Quyết định lâm sàng Tương tác tại nejm.org Hạn chế lượng protein trong chế độ ăn ở bệnh nhân mắc bệnh thận mãn tính Tính năng tương tác này đề cập đến cách tiếp cận một vấn đề lâm sàng. Một tình huống giả định được đưa ra cùng với các lựa chọn cụ thể, trong đó không lựa Tóm tắt trường hợp Một người đàn ông mắc bệnh thận mãn tính Bác sĩ Leslie L. Chang Một người đàn ông da đen 63 tuổi, mắc bệnh cao huyết áp được kiểm soát tốt, bệnh động mạch vành và bệnh thận mãn tính giai đoạn 3B (CKD), đến khám định kỳ với bạn, bác sĩ chăm sóc sức khỏe ban đầu của ông ấy."
-          },
           {
             "type": "paragraph",
             "text": "Tốc độ lọc cầu thận ước tính (eGFR) của ông là 35 ml/phút/ Chỉ số eGFR được 1,73 m2., tính toán bằng một phương trình kết hợp cả phép đo creatinin và cystatin C, đồng thời bỏ qua yếu tố chủng tộc. Bệnh nhân có tiền sử bệnh thận mạn tính (CKD) với protein niệu không ở mức hội chứng thận hư, được cho là do tăng huyết áp lâu năm, mặc dù chưa được đánh giá toàn diện. Theo hiểu biết của bệnh nhân, không có thành viên nào trong gia đình mắc bệnh thận. Bệnh nhân đã được bác sĩ chuyên khoa thận khám tư vấn vài năm trước."
@@ -2002,11 +1994,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Đọc bài viết tại Quyết định lâm sàng Trong một thử nghiệm hiện đại hơn về bệnh thận mạn tính (CKD) không phụ thuộc vào lọc máu, trong đó bệnh nhân được chọn ngẫu nhiên để đáp ứng nhu cầu protein trong chế độ ăn và được chỉ định chế độ ăn chay bổ sung rất ít protein hoặc chế độ ăn ít protein, những người trong nhóm ăn kiêng rất ít protein ít có khả năng đạt đến điểm cuối chính là bắt đầu liệu pháp thay thế thận hoặc giảm hơn 50% tốc độ lọc cầu thận (GFR); và ngày càng có nhiều lợi ích hơn đối với kết quả CKD.<sup>2</sup> phẩm ngày càng thấp hơn."
+            "text": "Đọc bài viết tại Quyết định lâm sàng Trong một thử nghiệm hiện đại hơn về bệnh thận mạn tính (CKD) không phụ thuộc vào lọc máu, trong đó bệnh nhân được chọn ngẫu nhiên để đáp ứng nhu cầu protein trong chế độ ăn và được chỉ định chế độ ăn chay bổ sung rất ít protein hoặc chế độ ăn ít protein, những người trong nhóm ăn kiêng rất ít protein ít có khả năng đạt đến điểm cuối chính là bắt đầu liệu pháp thay thế thận hoặc giảm hơn 50% tốc độ lọc cầu thận (GFR); và ngày càng có nhiều lợi ích hơn đối với kết quả CKD. phẩm ngày càng thấp hơn."
           },
           {
             "type": "paragraph",
-            "text": "Cả mô hình động vật và các nghiên cứu lâm sàng đều đã chỉ ra điều này. Mặc dù có những lo ngại về hậu quả của việc thiếu hụt protein trong chế độ ăn và tình trạng suy dinh dưỡng, chúng tôi lưu ý rằng chế độ ăn giàu protein gây giãn nở các tiểu động mạch hướng tâm, dẫn đến tăng lọc cầu thận và tiến triển bệnh thận mãn tính (CKD).2 ngày là nhu cầu trung bình cho những người mắc bệnh thận mạn tính không phụ thuộc vào lọc máu, chẳng hạn như thuốc ức chế hệ renin-angiotensin-aldosterone và thuốc ức chế chất vận chuyển đồng thời natri-glucose 2 (SGLT2)."
+            "text": "Cả mô hình động vật và các nghiên cứu lâm sàng đều đã chỉ ra điều này. Mặc dù có những lo ngại về hậu quả của việc thiếu hụt protein trong chế độ ăn và tình trạng suy dinh dưỡng, chúng tôi lưu ý rằng chế độ ăn giàu protein gây giãn nở các tiểu động mạch hướng tâm, dẫn đến tăng lọc cầu thận và tiến triển bệnh thận mãn tính (CKD). ngày là nhu cầu trung bình cho những người mắc bệnh thận mạn tính không phụ thuộc vào lọc máu, chẳng hạn như thuốc ức chế hệ renin-angiotensin-aldosterone và thuốc ức chế chất vận chuyển đồng thời natri-glucose 2 (SGLT2)."
           },
           {
             "type": "paragraph",
@@ -2014,7 +2006,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Những quan sát sinh lý như vậy ở người lớn tuổi mắc bệnh thận nhiên vào nhóm ăn chay ít protein bổ sung hoặc nhóm can thiệp chế độ ăn uống, giúp giảm nguy cơ biến chứng chuyển hóa, tiến triển suy thận và tử vong.3 hoãn thời gian bắt đầu lọc máu (khoảng 1 năm) và có số lần nhập viện ít hơn so với nhóm lọc máu; tỷ lệ tử vong tương tự ở cả hai nhóm.6 Dữ liệu tổng hợp từ các thử nghiệm cũng cho thấy không có sự khác biệt về tình trạng suy dinh Ăn uống trong Bệnh Thận, nghiên cứu này đã xem xét tác động của chế độ ăn ít protein lên sự tiến triển của bệnh thận mạn tính (CKD), những người tham gia có tỷ lệ tử vong tương tự ở cả hai nhóm.6 Dữ liệu tổng hợp từ các thử nghiệm cũng cho thấy không có sự khác biệt về tình trạng suy dinh dưỡng giữa nhóm ăn kiêng ít protein và nhóm ăn kiêng với lượng protein thông thường. hoặc nghiên cứu 2 (so sánh chế độ ăn bổ sung protein với chế độ ăn ít protein."
+            "text": "Những quan sát sinh lý như vậy ở người lớn tuổi mắc bệnh thận nhiên vào nhóm ăn chay ít protein bổ sung hoặc nhóm can thiệp chế độ ăn uống, giúp giảm nguy cơ biến chứng chuyển hóa, tiến triển suy thận và tử vong. hoãn thời gian bắt đầu lọc máu (khoảng 1 năm) và có số lần nhập viện ít hơn so với nhóm lọc máu; tỷ lệ tử vong tương tự ở cả hai nhóm. Dữ liệu tổng hợp từ các thử nghiệm cũng cho thấy không có sự khác biệt về tình trạng suy dinh Ăn uống trong Bệnh Thận, nghiên cứu này đã xem xét tác động của chế độ ăn ít protein lên sự tiến triển của bệnh thận mạn tính (CKD), những người tham gia có tỷ lệ tử vong tương tự ở cả hai nhóm. Dữ liệu tổng hợp từ các thử nghiệm cũng cho thấy không có sự khác biệt về tình trạng suy dinh dưỡng giữa nhóm ăn kiêng ít protein và nhóm ăn kiêng với lượng protein thông thường. hoặc nghiên cứu 2 (so sánh chế độ ăn bổ sung protein với chế độ ăn ít protein."
           },
           {
             "type": "paragraph",
@@ -2026,7 +2018,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "mỗi kg mỗi ngày hoặc chế độ ăn rất ít protein có thể dẫn đến bệnh thận giai đoạn cuối, tử vong hoặc cả hai. <sup>1</sup> Hiện tượng này được quan sát thấy ở mức độ tiêu thụ protein từ thực Nhu cầu protein hàng ngày là 0,8 g/kg/ngày, và 0,66 g/kg/ mạn tính (CKD) giai đoạn rất nặng không cần lọc máu (GFR từ 5 đến 7 ml/phút trên diện tích 1,73 m2 ) được phân ngẫu Những người trong nhóm ăn kiêng ít protein đã có thể trì dưỡng giữa nhóm ăn kiêng ít protein và nhóm ăn kiêng với lượng protein thông thường. Trong thử nghiệm Điều chỉnh Chế độ nhóm tiêu thụ.3 Hợp tác với các chuyên gia dinh dưỡng thận Mặc dù thử nghiệm kết luận rằng chế độ ăn ít protein không Các biểu mẫu công bố thông tin do các tác giả cung cấp có sẵn cùng với toàn văn bài báo này tại."
+            "text": "mỗi kg mỗi ngày hoặc chế độ ăn rất ít protein có thể dẫn đến bệnh thận giai đoạn cuối, tử vong hoặc cả hai. Hiện tượng này được quan sát thấy ở mức độ tiêu thụ protein từ thực Nhu cầu protein hàng ngày là 0,8 g/kg/ngày, và 0,66 g/kg/ mạn tính (CKD) giai đoạn rất nặng không cần lọc máu (GFR từ 5 đến 7 ml/phút trên diện tích 1,73 m2 ) được phân ngẫu Những người trong nhóm ăn kiêng ít protein đã có thể trì dưỡng giữa nhóm ăn kiêng ít protein và nhóm ăn kiêng với lượng protein thông thường. Trong thử nghiệm Điều chỉnh Chế độ nhóm tiêu thụ. Hợp tác với các chuyên gia dinh dưỡng thận Mặc dù thử nghiệm kết luận rằng chế độ ăn ít protein không Các biểu mẫu công bố thông tin do các tác giả cung cấp có sẵn cùng với toàn văn bài báo này tại."
           },
           {
             "type": "paragraph",
@@ -2034,11 +2026,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Graham Woodrow, MB, Ch.B., MD, FRCP thận mãn tính và có thể tiến triển đến giai đoạn cần chế độ ăn như vậy.8 Điều quan trọng cần lưu ý là các nghiên cứu gợi ý về lợi ích của việc hạn chế protein thường được thực hiện trong bối cảnh kiểm soát huyết áp ít nghiêm ngặt hơn và sử dụng ít thuốc ức chế hệ renin-angiotensin và trước khi giới thiệu thuốc ức chế SGLT2 cho bệnh thận mạn tính."
+            "text": "Graham Woodrow, MB, Ch.B., MD, FRCP thận mãn tính và có thể tiến triển đến giai đoạn cần chế độ ăn như vậy. Điều quan trọng cần lưu ý là các nghiên cứu gợi ý về lợi ích của việc hạn chế protein thường được thực hiện trong bối cảnh kiểm soát huyết áp ít nghiêm ngặt hơn và sử dụng ít thuốc ức chế hệ renin-angiotensin và trước khi giới thiệu thuốc ức chế SGLT2 cho bệnh thận mạn tính."
           },
           {
             "type": "paragraph",
-            "text": "Ví dụ, trong thử nghiệm Thay đổi Chế độ Ăn uống trong Bệnh Thận, việc hạn chế protein thường không mang lại hiệu quả trong hơn 20 năm với tốc độ suy giảm hiện tại. Các chiến lược làm chậm sự suy giảm có cơ sở bằng chứng vững chắc bao gồm kiểm soát huyết áp chặt chẽ và sử dụng thuốc ức chế hệ renin-angiotensin thấp, phong tỏa hệ renin-angiotensin bằng thuốc ức chế men chuyển angiotensin (ACE) hoặc thuốc chẹn thụ thể angiotensin, và sử dụng thuốc ức chế SGLT2. thể không chính xác nếu việc hạn chế protein được thêm vào các phác đồ điều trị hiện tại.4 Do đó, lọc máu và ghép thận, đồ điều trị hiện tại."
+            "text": "Ví dụ, trong thử nghiệm Thay đổi Chế độ Ăn uống trong Bệnh Thận, việc hạn chế protein thường không mang lại hiệu quả trong hơn 20 năm với tốc độ suy giảm hiện tại. Các chiến lược làm chậm sự suy giảm có cơ sở bằng chứng vững chắc bao gồm kiểm soát huyết áp chặt chẽ và sử dụng thuốc ức chế hệ renin-angiotensin thấp, phong tỏa hệ renin-angiotensin bằng thuốc ức chế men chuyển angiotensin (ACE) hoặc thuốc chẹn thụ thể angiotensin, và sử dụng thuốc ức chế SGLT2. thể không chính xác nếu việc hạn chế protein được thêm vào các phác đồ điều trị hiện tại. Do đó, lọc máu và ghép thận, đồ điều trị hiện tại."
           },
           {
             "type": "paragraph",
@@ -2054,7 +2046,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Thử nghiệm ngẫu nhiên là thử nghiệm Thay đổi Chế độ Ăn uống trong Bệnh Thận, trong đó phân tích kết quả chính theo nguyên tắc điều trị ban đầu cho thấy không có lợi ích nào từ việc hạn chế protein trong chế độ ăn.4 Một đánh giá của Cochrane do Hahn và cộng sự thực hiện, tập trung vào bệnh nhân mắc bệnh thận mạn giai đoạn cuối và không bị tiểu đường, cho thấy rằng chế độ ăn ít protein, so với chế độ ăn bình thường, có rất ít hoặc không có tác dụng đối với số lượng bệnh nhân bị suy thận giai đoạn cuối. Phần thảo luận gợi ý..."
+            "text": "Thử nghiệm ngẫu nhiên là thử nghiệm Thay đổi Chế độ Ăn uống trong Bệnh Thận, trong đó phân tích kết quả chính theo nguyên tắc điều trị ban đầu cho thấy không có lợi ích nào từ việc hạn chế protein trong chế độ ăn. Một đánh giá của Cochrane do Hahn và cộng sự thực hiện, tập trung vào bệnh nhân mắc bệnh thận mạn giai đoạn cuối và không bị tiểu đường, cho thấy rằng chế độ ăn ít protein, so với chế độ ăn bình thường, có rất ít hoặc không có tác dụng đối với số lượng bệnh nhân bị suy thận giai đoạn cuối. Phần thảo luận gợi ý..."
           },
           {
             "type": "paragraph",
@@ -2062,18 +2054,18 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Trong quá khứ, trước khi thuốc ức chế ACE được sử dụng rộng rãi, kết quả dương tính của các nghiên cứu cũ hơn có các phát hiện dương tính của các nghiên cứu cũ hơn có thể không chính xác nếu việc hạn chế protein được thêm vào các phác Các nghiên cứu đã chỉ ra những khó khăn liên quan đến việc tuân thủ chế độ ăn hạn chế protein và yêu cầu sự tư vấn chuyên sâu từ các chuyên gia dinh dưỡng.7 Một tác giả ước tính rằng chỉ khoảng 15% bệnh nhân trong môi trường lâm sàng tiêu chuẩn (tức là không phải người tham gia thử nghiệm) có thể thoải mái tuân theo chế độ ăn hạn chế protein.9 Mối quan ngại về an toàn rất quan trọng, với việc Tổ chức Y tế Thế giới khuyến nghị lượng protein trung bình hàng ngày cần thiết cho người lớn khỏe mạnh là 0,66 g protein trên mỗi kg, trong đó 0,83 g trên mỗi kg mỗi ngày được coi là mức protein “an toàn”.10 Bệnh thận mạn tính (CKD), nhưng không thu được thêm lợi ích hóa của chức năng thận và quyết định bắt đầu chạy thận nhân tạo là tùy thuộc vào bác sĩ lâm sàng; và sự thiên lệch trong việc công bố kết quả."
+            "text": "Trong quá khứ, trước khi thuốc ức chế ACE được sử dụng rộng rãi, kết quả dương tính của các nghiên cứu cũ hơn có các phát hiện dương tính của các nghiên cứu cũ hơn có thể không chính xác nếu việc hạn chế protein được thêm vào các phác Các nghiên cứu đã chỉ ra những khó khăn liên quan đến việc tuân thủ chế độ ăn hạn chế protein và yêu cầu sự tư vấn chuyên sâu từ các chuyên gia dinh dưỡng. Một tác giả ước tính rằng chỉ khoảng 15% bệnh nhân trong môi trường lâm sàng tiêu chuẩn (tức là không phải người tham gia thử nghiệm) có thể thoải mái tuân theo chế độ ăn hạn chế protein. Mối quan ngại về an toàn rất quan trọng, với việc Tổ chức Y tế Thế giới khuyến nghị lượng protein trung bình hàng ngày cần thiết cho người lớn khỏe mạnh là 0,66 g protein trên mỗi kg, trong đó 0,83 g trên mỗi kg mỗi ngày được coi là mức protein “an toàn”. Bệnh thận mạn tính (CKD), nhưng không thu được thêm lợi ích hóa của chức năng thận và quyết định bắt đầu chạy thận nhân tạo là tùy thuộc vào bác sĩ lâm sàng; và sự thiên lệch trong việc công bố kết quả."
           }
         ]
       },
       {
         "id": "u9_s2",
         "code": "9.2",
-        "title": "Hạn chế Protein Chế độ ăn ở Bệnh nhân Bệnh thận Mạn — Mục 2",
+        "title": "Thật vậy, sự không chắc chắn về lợi ích và mối lo ngại về tác dụng",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Thật vậy, sự không chắc chắn về lợi ích và mối lo ngại về tác dụng phụ của chế độ ăn rất ít protein các nghiên cứu tích cực.7 Các mẫu Tuyên bố công khai lớn nhất và đầy đủ nhất do tác giả cung cấp có sẵn cùng với toàn văn bài báo này tại."
+            "text": "Thật vậy, sự không chắc chắn về lợi ích và mối lo ngại về tác dụng phụ của chế độ ăn rất ít protein các nghiên cứu tích cực. Các mẫu Tuyên bố công khai lớn nhất và đầy đủ nhất do tác giả cung cấp có sẵn cùng với toàn văn bài báo này tại."
           },
           {
             "type": "paragraph",
@@ -2093,7 +2085,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u10_s1",
         "code": "10.1",
-        "title": "Bệnh Bạch cầu Tiền tủy Cấp tính (APL)",
+        "title": "Hình ảnh trong y học lâm sàng Stephanie V",
         "blocks": [
           {
             "type": "paragraph",
@@ -2105,7 +2097,7 @@ window.BOOK_CHAPTERS = [
             "width": 708,
             "height": 379,
             "figureCode": "Hình tr.75",
-            "caption": "Hình minh họa trang 75 — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)",
+            "caption": "Hình minh họa: Hình ảnh trong y học lâm sàng Stephanie V (tr. 75)",
             "chapter": "10",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
@@ -2139,7 +2131,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u11_s1",
         "code": "11.1",
-        "title": "Viêm da Hoại tử & Tổn thương Lưỡi do Mpox",
+        "title": "B C Một",
         "blocks": [
           {
             "type": "paragraph",
@@ -2171,7 +2163,7 @@ window.BOOK_CHAPTERS = [
             "width": 565,
             "height": 721,
             "figureCode": "Hình tr.76",
-            "caption": "Hình minh họa trang 76 — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)",
+            "caption": "Hình minh họa: B C Một (tr. 76)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },
@@ -2181,7 +2173,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "Bài viết này được đăng tải vào ngày 24 tháng 2 năm 2024 trên ."
+            "text": "Bài viết này được đăng tải vào ngày 24 tháng 2 năm 2024 trên."
           },
           {
             "type": "paragraph",
@@ -2193,7 +2185,7 @@ window.BOOK_CHAPTERS = [
             "width": 709,
             "height": 638,
             "figureCode": "Hình tr.77",
-            "caption": "Hình minh họa trang 77 — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)",
+            "caption": "Hình minh họa: B C Một (tr. 77)",
             "chapter": "11",
             "source": "Tài liệu dịch tiếng Việt — Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)."
           },

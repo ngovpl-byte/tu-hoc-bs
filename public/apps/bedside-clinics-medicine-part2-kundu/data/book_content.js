@@ -9,7 +9,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s1",
         "code": "1.1",
-        "title": "Dụng cụ Y khoa và Thủ thuật Tại giường",
+        "title": "Mô tả (Hình 1.1)",
         "blocks": [
           {
             "type": "image",
@@ -17,7 +17,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 396,
             "figureCode": "Hình tr.22",
-            "caption": "Hình minh họa trang 22 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Mô tả (Hình 1.1) (tr. 22)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -77,7 +77,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 182,
             "figureCode": "Hình tr.23",
-            "caption": "Hình minh họa trang 23 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Mô tả (Hình 1.1) (tr. 23)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -131,7 +131,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 183,
             "figureCode": "Hình tr.23",
-            "caption": "Hình minh họa trang 23 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Mô tả (Hình 1.1) (tr. 23)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -145,7 +145,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 234,
             "figureCode": "Hình tr.24",
-            "caption": "Hình minh họa trang 24 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Mô tả (Hình 1.1) (tr. 24)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -202,7 +202,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s2",
         "code": "1.2",
-        "title": "Dụng cụ Y khoa và Thủ thuật Tại giường — Mục 2",
+        "title": "Các loại ống mở khí quản",
         "blocks": [
           {
             "type": "paragraph",
@@ -226,7 +226,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 139,
             "figureCode": "Hình tr.25",
-            "caption": "Hình minh họa trang 25 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Các loại ống mở khí quản (tr. 25)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -288,7 +288,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 234,
             "figureCode": "Hình tr.26",
-            "caption": "Hình minh họa trang 26 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Các loại ống mở khí quản (tr. 26)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -355,7 +355,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 139,
             "figureCode": "Hình tr.26",
-            "caption": "Hình minh họa trang 26 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Ống Thông Cao Su Đơn Giản (tr. 26)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -419,7 +419,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 186,
             "figureCode": "Hình tr.27",
-            "caption": "Hình minh họa trang 27 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Ống Thông Cao Su Đơn Giản (tr. 27)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -449,7 +449,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 257,
             "figureCode": "Hình tr.28",
-            "caption": "Hình minh họa trang 28 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Ống Thông Cao Su Đơn Giản (tr. 28)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -483,7 +483,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 209,
             "figureCode": "Hình tr.28",
-            "caption": "Hình minh họa trang 28 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Ống Thông Cao Su Đơn Giản (tr. 28)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -526,7 +526,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 232,
             "figureCode": "Hình tr.29",
-            "caption": "Hình minh họa trang 29 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Kim Hút Tủy Xương (tr. 29)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -683,7 +683,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 183,
             "figureCode": "Hình tr.32",
-            "caption": "Hình minh họa trang 32 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Kim Sinh Thiết Gan (tr. 32)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -818,7 +818,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 489,
             "figureCode": "Hình tr.34",
-            "caption": "Hình minh họa trang 34 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Kim Chọc Thắt Lưng (tr. 34)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -949,7 +949,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s7",
         "code": "1.7",
-        "title": "Dụng cụ Y khoa và Thủ thuật Tại giường — Mục 7",
+        "title": "Các biến chứng của chọc dò tủy sống",
         "blocks": [
           {
             "type": "paragraph",
@@ -1004,8 +1004,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_024.jpg",
             "width": 532,
             "height": 184,
-            "figureCode": "Hình tr.37",
-            "caption": "Hình minh họa trang 37 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "figureCode": "Hình 1.1",
+            "caption": "Bảng 1.1: Phân biệt giữa xuất huyết do chấn thương và xuất huyết không do chấn thương Tủy xương—Lỗ Magendie và Luschka— Cisterna magna và cisterna pontis—Khoang dưới màng nhện não và tủy sống—Lưu thông dịch não tủy",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -1322,7 +1322,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 162,
             "figureCode": "Hình tr.39",
-            "caption": "Hình minh họa trang 39 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Bình Dịch Truyền Tĩnh Mạch Và Bộ D (tr. 39)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -1378,7 +1378,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 206,
             "figureCode": "Hình tr.39",
-            "caption": "Hình minh họa trang 39 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Bình Dịch Truyền Tĩnh Mạch Và Bộ D (tr. 39)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -1416,7 +1416,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 136,
             "figureCode": "Hình tr.40",
-            "caption": "Hình minh họa trang 40 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Bình Dịch Truyền Tĩnh Mạch Và Bộ D (tr. 40)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -1445,7 +1445,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s9",
         "code": "1.9",
-        "title": "Dụng cụ Y khoa và Thủ thuật Tại giường — Mục 9",
+        "title": "Các chất điện giải khác nhau có sẵn để điều trị",
         "blocks": [
           {
             "type": "paragraph",
@@ -1537,7 +1537,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 307,
             "figureCode": "Hình tr.42",
-            "caption": "Hình minh họa trang 42 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Các chất điện giải khác nhau có sẵn để điều trị (tr. 42)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -1574,7 +1574,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s10",
         "code": "1.10",
-        "title": "Dụng cụ Y khoa và Thủ thuật Tại giường — Mục 10",
+        "title": "Làm thế nào để phân tích kết quả xét nghiệm khí máu động mạch",
         "blocks": [
           {
             "type": "paragraph",
@@ -1850,7 +1850,7 @@ window.BOOK_CHAPTERS = [
             "width": 435,
             "height": 284,
             "figureCode": "Hình tr.47",
-            "caption": "Hình minh họa trang 47 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Ống Tiêm Insulin (tr. 47)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -1860,7 +1860,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 595,
             "figureCode": "Hình tr.47",
-            "caption": "Hình minh họa trang 47 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Ống Tiêm Insulin (tr. 47)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -1905,8 +1905,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_037.jpg",
             "width": 533,
             "height": 347,
-            "figureCode": "Hình tr.48",
-            "caption": "Hình minh họa trang 48 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "figureCode": "Hình 1.4",
+            "caption": "Bảng 1.4: Các chế phẩm insulin hiện có Thời điểm hành động Chuẩn bị Khởi phát Đỉnh cao Khoảng thời gian Tác dụng ngắn Lispro <15 phút 0,5–1,5 giờ 3–4 giờ <15 phút 0,5–1,5 giờ 3–4 giờ Aspart Glulisine <15 phút 0,5–1,5",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -1960,7 +1960,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 159,
             "figureCode": "Hình tr.49",
-            "caption": "Hình minh họa trang 49 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Ống Tiêm Insulin (tr. 49)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -2002,7 +2002,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 138,
             "figureCode": "Hình tr.49",
-            "caption": "Hình minh họa trang 49 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Ống Tiêm Insulin (tr. 49)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -2094,8 +2094,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_042.jpg",
             "width": 532,
             "height": 137,
-            "figureCode": "Hình tr.51",
-            "caption": "Hình minh họa trang 51 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "figureCode": "Hình 1.5",
+            "caption": "Bảng 1.5: Phân biệt giữa tiêu chảy ruột non và tiêu chảy ruột già Đặc trưng tiêu chảy ruột non tiêu chảy ruột già 1. Tập Bé nhỏ Lớn Hơn 2. Tần số Ít hơn 3. Tính cách Giống như súp, nhiều dầu mỡ Nhầy, dạng thạch 4. Màu",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -2280,7 +2280,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 187,
             "figureCode": "Hình tr.54",
-            "caption": "Hình minh họa trang 54 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Ống Nghe (tr. 54)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -2327,7 +2327,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s15",
         "code": "1.15",
-        "title": "Dụng cụ Y khoa và Thủ thuật Tại giường — Mục 15",
+        "title": "SP, DP, PP và MAP là gì",
         "blocks": [
           {
             "type": "paragraph",
@@ -2342,8 +2342,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_047.jpg",
             "width": 533,
             "height": 303,
-            "figureCode": "Hình tr.55",
-            "caption": "Hình minh họa trang 55 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "figureCode": "Hình 1.6",
+            "caption": "Bảng 1.6: Phân loại huyết áp cập nhật năm 2017 loại huyết áp Huyết áp tâm thu Huyết áp tâm trương Phân (mmHg)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -2360,8 +2360,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_048.jpg",
             "width": 532,
             "height": 136,
-            "figureCode": "Hình tr.55",
-            "caption": "Hình minh họa trang 55 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "figureCode": "Hình 1.6",
+            "caption": "Bảng 1.6: Phân loại huyết áp cập nhật năm 2017 loại huyết áp Huyết áp tâm thu Huyết áp tâm trương Phân (mmHg)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -2411,7 +2411,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 209,
             "figureCode": "Hình tr.56",
-            "caption": "Hình minh họa trang 56 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: SP, DP, PP và MAP là gì (tr. 56)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -2476,7 +2476,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s16",
         "code": "1.16",
-        "title": "Dụng cụ Y khoa và Thủ thuật Tại giường — Mục 16",
+        "title": "\"Tăng huyết áp áo trắng\" là gì",
         "blocks": [
           {
             "type": "paragraph",
@@ -2564,7 +2564,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 232,
             "figureCode": "Hình tr.58",
-            "caption": "Hình minh họa trang 58 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: \"Tăng huyết áp áo trắng\" là gì (tr. 58)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -2611,7 +2611,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 231,
             "figureCode": "Hình tr.58",
-            "caption": "Hình minh họa trang 58 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Nhiệt Kế Lâm Sàng (tr. 58)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -2661,7 +2661,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 139,
             "figureCode": "Hình tr.59",
-            "caption": "Hình minh họa trang 59 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Nhiệt Kế Lâm Sàng (tr. 59)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -2984,7 +2984,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 184,
             "figureCode": "Hình tr.64",
-            "caption": "Hình minh họa trang 64 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Ngọn Đuốc (tr. 64)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -3103,7 +3103,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 137,
             "figureCode": "Hình tr.65",
-            "caption": "Hình minh họa trang 65 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Ống Đường Thở (tr. 65)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -3184,7 +3184,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 137,
             "figureCode": "Hình tr.66",
-            "caption": "Hình minh họa trang 66 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: B Một (tr. 66)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -3268,7 +3268,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 137,
             "figureCode": "Hình tr.67",
-            "caption": "Hình minh họa trang 67 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: B Một (tr. 67)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -3357,7 +3357,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 138,
             "figureCode": "Hình tr.69",
-            "caption": "Hình minh họa trang 69 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Máy Đo Oxy Trong Máu (tr. 69)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -3429,7 +3429,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 138,
             "figureCode": "Hình tr.70",
-            "caption": "Hình minh họa trang 70 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Dụng cụ Y khoa và Thủ thuật Tại giường: Máy Đo Oxy Trong Máu (tr. 70)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -3474,7 +3474,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s24",
         "code": "1.24",
-        "title": "Dụng cụ Y khoa và Thủ thuật Tại giường — Mục 24",
+        "title": "Nguyên nhân gây ra hiện tượng vòi nước không chảy",
         "blocks": [
           {
             "type": "paragraph",
@@ -3486,7 +3486,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 186,
             "figureCode": "Hình tr.70",
-            "caption": "Hình minh họa trang 70 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Nguyên nhân gây ra hiện tượng vòi nước không chảy (tr. 70)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -3574,7 +3574,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 162,
             "figureCode": "Hình tr.71",
-            "caption": "Hình minh họa trang 71 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Nguyên nhân gây ra hiện tượng vòi nước không chảy (tr. 71)",
             "chapter": "1",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -3663,7 +3663,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u1_s25",
         "code": "1.25",
-        "title": "Dụng cụ Y khoa và Thủ thuật Tại giường — Mục 25",
+        "title": "Quy trình chọc hút dịch màng ngoài tim",
         "blocks": [
           {
             "type": "paragraph",
@@ -3757,7 +3757,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u2_s1",
         "code": "2.1",
-        "title": "Mẫu Bệnh phẩm Bệnh lý",
+        "title": "I. Phổi",
         "blocks": [
           {
             "type": "image",
@@ -3765,7 +3765,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 395,
             "figureCode": "Hình tr.75",
-            "caption": "Hình minh họa trang 75 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: I. Phổi (tr. 75)",
             "chapter": "2",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -4370,7 +4370,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s1",
         "code": "3.1",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ",
+        "title": "A. Chụp X Quang Ngực",
         "blocks": [
           {
             "type": "subheading",
@@ -4503,7 +4503,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s2",
         "code": "3.2",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 2",
+        "title": "CTR là một phương pháp đơn giản để ước tính sự giãn nở của tim",
         "blocks": [
           {
             "type": "paragraph",
@@ -4529,7 +4529,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 455,
             "figureCode": "Hình tr.87",
-            "caption": "Hình minh họa trang 87 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình 3.1B: Biểu diễn sơ đồ đường kính ngang tối đa của tim (tiếp theo) (tr. 87)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -4629,7 +4629,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 549,
             "figureCode": "Hình tr.89",
-            "caption": "Hình minh họa trang 89 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình 3.1C: Hình ảnh chụp X-quang ngực tư thế trước sau (PA) ở người lớn bình thường. A: Tĩnh mạch chủ trên; B: Vạch (tiếp theo) (tr. 89)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -4647,7 +4647,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 141,
             "figureCode": "Hình tr.89",
-            "caption": "Hình minh họa trang 89 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: CTR là một phương pháp đơn giản để ước tính sự giãn nở của tim (tr. 89)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -4672,7 +4672,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s3",
         "code": "3.3",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 3",
+        "title": "Thùy phổi nào của phổi phải bị ảnh hưởng",
         "blocks": [
           {
             "type": "paragraph",
@@ -4688,7 +4688,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 324,
             "figureCode": "Hình tr.89",
-            "caption": "Hình minh họa trang 89 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Thùy phổi nào của phổi phải bị ảnh hưởng (tr. 89)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -4862,7 +4862,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 139,
             "figureCode": "Hình tr.91",
-            "caption": "Hình minh họa trang 91 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Thùy phổi nào của phổi phải bị ảnh hưởng (tr. 91)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -4899,7 +4899,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s4",
         "code": "3.4",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 4",
+        "title": "Hình ảnh X-quang giống như tràn dịch màng phổi nhưng sau khi",
         "blocks": [
           {
             "type": "paragraph",
@@ -4997,7 +4997,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 141,
             "figureCode": "Hình tr.93",
-            "caption": "Hình minh họa trang 93 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Hình ảnh X-quang giống như tràn dịch màng phổi nhưng sau khi (tr. 93)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -5048,7 +5048,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s5",
         "code": "3.5",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 5",
+        "title": "Hình ảnh tăng độ mờ hai bên trên phim X-quang ngực (Chẩn đoán",
         "blocks": [
           {
             "type": "paragraph",
@@ -5068,7 +5068,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 138,
             "figureCode": "Hình tr.94",
-            "caption": "Hình minh họa trang 94 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Hình ảnh tăng độ mờ hai bên trên phim X-quang ngực (Chẩn đoán (tr. 94)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -5096,7 +5096,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 253,
             "figureCode": "Hình tr.94",
-            "caption": "Hình minh họa trang 94 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Hình ảnh tăng độ mờ hai bên trên phim X-quang ngực (Chẩn đoán (tr. 94)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -5128,7 +5128,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 162,
             "figureCode": "Hình tr.95",
-            "caption": "Hình minh họa trang 95 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Hình ảnh tăng độ mờ hai bên trên phim X-quang ngực (Chẩn đoán (tr. 95)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -5239,7 +5239,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s6",
         "code": "3.6",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 6",
+        "title": "Chẩn đoán phân biệt",
         "blocks": [
           {
             "type": "paragraph",
@@ -5283,7 +5283,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 140,
             "figureCode": "Hình tr.97",
-            "caption": "Hình minh họa trang 97 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Chẩn đoán phân biệt (tr. 97)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -5388,7 +5388,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s7",
         "code": "3.7",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 7",
+        "title": "Chẩn đoán phân biệt (tiếp 2)",
         "blocks": [
           {
             "type": "paragraph",
@@ -5527,7 +5527,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s8",
         "code": "3.8",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 8",
+        "title": "Biến chứng của bệnh lao phổi",
         "blocks": [
           {
             "type": "paragraph",
@@ -5605,7 +5605,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 136,
             "figureCode": "Hình tr.102",
-            "caption": "Hình minh họa trang 102 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Biến chứng của bệnh lao phổi (tr. 102)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -5657,7 +5657,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 139,
             "figureCode": "Hình tr.103",
-            "caption": "Hình minh họa trang 103 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Biến chứng của bệnh lao phổi (tr. 103)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -5683,7 +5683,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 149,
             "figureCode": "Hình tr.103",
-            "caption": "Hình minh họa trang 103 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Biến chứng của bệnh lao phổi (tr. 103)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -5696,7 +5696,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s9",
         "code": "3.9",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 9",
+        "title": "Nguyên nhân gây sưng hạch rốn phổi (hay hạch to)",
         "blocks": [
           {
             "type": "paragraph",
@@ -5732,7 +5732,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 209,
             "figureCode": "Hình tr.104",
-            "caption": "Hình minh họa trang 104 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Nguyên nhân gây sưng hạch rốn phổi (hay hạch to) (tr. 104)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -5776,7 +5776,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 138,
             "figureCode": "Hình tr.104",
-            "caption": "Hình minh họa trang 104 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Nguyên nhân gây sưng hạch rốn phổi (hay hạch to) (tr. 104)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -5855,7 +5855,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s10",
         "code": "3.10",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 10",
+        "title": "Hãy nêu những đặc điểm đặc biệt của khối u Pancoast (hay hội",
         "blocks": [
           {
             "type": "paragraph",
@@ -5929,7 +5929,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 163,
             "figureCode": "Hình tr.107",
-            "caption": "Hình minh họa trang 107 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Hãy nêu những đặc điểm đặc biệt của khối u Pancoast (hay hội (tr. 107)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -5994,7 +5994,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s11",
         "code": "3.11",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 11",
+        "title": "Phim X-quang cho thấy \"hiện tượng van hai lá hóa\", nhưng đỉnh",
         "blocks": [
           {
             "type": "paragraph",
@@ -6018,7 +6018,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 161,
             "figureCode": "Hình tr.108",
-            "caption": "Hình minh họa trang 108 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phim X-quang cho thấy \"hiện tượng van hai lá hóa\", nhưng đỉnh (tr. 108)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -6143,7 +6143,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s12",
         "code": "3.12",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 12",
+        "title": "Phân loại lâm sàng bệnh cơ tim",
         "blocks": [
           {
             "type": "paragraph",
@@ -6159,7 +6159,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 210,
             "figureCode": "Hình tr.110",
-            "caption": "Hình minh họa trang 110 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân loại lâm sàng bệnh cơ tim (tr. 110)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -6424,7 +6424,7 @@ window.BOOK_CHAPTERS = [
             "width": 188,
             "height": 577,
             "figureCode": "Hình tr.114",
-            "caption": "Hình minh họa trang 114 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình 3.23A: Ung thư thực quản Hình 3.23B: Thực quản (tiếp theo) (tr. 114)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -6459,7 +6459,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s14",
         "code": "3.14",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 14",
+        "title": "Chẩn đoán phân biệt với ung thư thực quản",
         "blocks": [
           {
             "type": "paragraph",
@@ -6598,7 +6598,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s15",
         "code": "3.15",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 15",
+        "title": "Nguyên nhân gây đau xương lan rộng và dữ dội",
         "blocks": [
           {
             "type": "paragraph",
@@ -6700,7 +6700,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 162,
             "figureCode": "Hình tr.119",
-            "caption": "Hình minh họa trang 119 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Nguyên nhân gây đau xương lan rộng và dữ dội (tr. 119)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -6737,7 +6737,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s16",
         "code": "3.16",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 16",
+        "title": "Tại sao lại có vạch trắng và vạch đen",
         "blocks": [
           {
             "type": "paragraph",
@@ -6829,7 +6829,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 185,
             "figureCode": "Hình tr.120",
-            "caption": "Hình minh họa trang 120 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình 3.29: Bệnh còi xương (tiếp theo) (tr. 120)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -6990,7 +6990,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 251,
             "figureCode": "Hình tr.123",
-            "caption": "Hình minh họa trang 123 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ: G. Tóm Tắt Về Chụp Cắt (tr. 123)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -7158,7 +7158,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 220,
             "figureCode": "Hình tr.126",
-            "caption": "Hình minh họa trang 126 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ: G. Tóm Tắt Về Chụp Cắt (tr. 126)",
             "chapter": "3",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -7199,7 +7199,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u3_s18",
         "code": "3.18",
-        "title": "Chẩn đoán Hình ảnh: X-quang Ngực, Bụng, Barium và Sọ — Mục 18",
+        "title": "Cần nhớ rằng các phương pháp chẩn đoán hình ảnh được lựa chọn trong",
         "blocks": [
           {
             "type": "paragraph",
@@ -7219,7 +7219,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s1",
         "code": "4.1",
-        "title": "Điện tâm đồ Lâm sàng (ECG)",
+        "title": "Electrocardiography “Những thăng trầm trong cuộc sống rất quan",
         "blocks": [
           {
             "type": "paragraph",
@@ -7388,16 +7388,12 @@ window.BOOK_CHAPTERS = [
             "text": "Trung gian (+30°): Cả aVL và aVF đều cho thấy sự lệch hướng lên trên đáng kể (đây là vị trí bình thường của tim). d. Bán thẳng đứng (+60°), và e. Theo phương thẳng đứng (+90°): aVF cho thấy độ lệch hướng lên trên đáng kể và aVL cho thấy độ lệch hướng xuống dưới đáng kể. Sự quay (điện) trên trục xiên được chẩn đoán qua các điện cực trước tim: a. Xoay theo chiều kim đồng hồ: Sóng S tồn tại dai dẳng ở V5 và V6 (tức là các phức hợp rS trong V5 và V6)."
           },
           {
-            "type": "paragraph",
-            "text": "Hình 4.4A: Điện tâm đồ bình thường với chuyển đạo II dài (dải điện tâm đồ dưới cùng) b."
-          },
-          {
             "type": "image",
             "file": "img_189.jpg",
             "width": 532,
             "height": 230,
-            "figureCode": "Hình tr.131",
-            "caption": "Hình minh họa trang 131 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "figureCode": "Hình 4.4",
+            "caption": "Hình 4.4A: Điện tâm đồ bình thường với chuyển đạo II dài (dải điện tâm đồ dưới cùng) b",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -7544,7 +7540,7 @@ window.BOOK_CHAPTERS = [
             "width": 534,
             "height": 255,
             "figureCode": "Hình tr.133",
-            "caption": "Hình minh họa trang 133 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Điện tâm đồ Lâm sàng (ECG): Các Loại Sóng, Tổ Hợp Và Khoảng Khác Nhau (tr. 133)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -7682,7 +7678,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 159,
             "figureCode": "Hình tr.135",
-            "caption": "Hình minh họa trang 135 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Điện tâm đồ Lâm sàng (ECG): Các Loại Sóng, Tổ Hợp Và Khoảng Khác Nhau (tr. 135)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -7705,7 +7701,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s3",
         "code": "4.3",
-        "title": "Điện tâm đồ Lâm sàng (ECG) — Mục 3",
+        "title": "Nhịp điệu Thông thường chỉ cần nhìn vào bản ghi điện tâm đồ là đủ",
         "blocks": [
           {
             "type": "paragraph",
@@ -7763,7 +7759,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 187,
             "figureCode": "Hình tr.136",
-            "caption": "Hình minh họa trang 136 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Nhịp điệu Thông thường chỉ cần nhìn vào bản ghi điện tâm đồ là đủ (tr. 136)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -7867,8 +7863,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_210.jpg",
             "width": 533,
             "height": 208,
-            "figureCode": "Hình tr.140",
-            "caption": "Hình minh họa trang 140 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "figureCode": "Hình 4.2",
+            "caption": "Bảng 4.2: Các chỉ số dẫn đầu và chỉ số dẫn đầu tương hỗ trong AMI Các chỉ số dẫn đầu của AMI Dẫn đầu tương hỗ II, III, aVF Phía trước: I, aVL, V1–6 Dưới: II, III, aVF Tôi, aVL và một số chuyển đạo trước tim V1, V3R Bên",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -8047,7 +8043,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 139,
             "figureCode": "Hình tr.144",
-            "caption": "Hình minh họa trang 144 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Điện tâm đồ Lâm sàng (ECG): C. Rối Loạn Nhịp Điệu (tr. 144)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -8114,7 +8110,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 229,
             "figureCode": "Hình tr.145",
-            "caption": "Hình minh họa trang 145 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Điện tâm đồ Lâm sàng (ECG): Rối Loạn Nhịp Tâm Thất (tr. 145)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -8175,8 +8171,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_221.jpg",
             "width": 534,
             "height": 447,
-            "figureCode": "Hình tr.146",
-            "caption": "Hình minh họa trang 146 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "figureCode": "Hình 4.4",
+            "caption": "Bảng 4.4: Phân biệt giữa SVT và VT Đặc trưng Nhịp nhanh trên thất với dẫn truyền bất thường VT 1. Sóng P Sóng P' xuất hiện sớm có thể xuất hiện trước phức hợp QRS mà không có sóng P' đi trước",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -8348,7 +8344,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u4_s8",
         "code": "4.8",
-        "title": "Điện tâm đồ Lâm sàng (ECG) — Mục 8",
+        "title": "Trong block 3",
         "blocks": [
           {
             "type": "paragraph",
@@ -8376,7 +8372,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 136,
             "figureCode": "Hình tr.150",
-            "caption": "Hình minh họa trang 150 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Trong block 3 (tr. 150)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -8416,7 +8412,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 183,
             "figureCode": "Hình tr.151",
-            "caption": "Hình minh họa trang 151 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình 4.49: Block tim hoàn toàn với nhịp thất 43/phút. Nhịp nhĩ là 115/phút (tiếp theo) (tr. 151)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -8446,7 +8442,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 138,
             "figureCode": "Hình tr.151",
-            "caption": "Hình minh họa trang 151 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Trong block 3 (tr. 151)",
             "chapter": "4",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -8760,7 +8756,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s1",
         "code": "5.1",
-        "title": "Y học Cấp cứu Tại giường",
+        "title": "Đánh Giá Và Xử Lý Tình Trạng Hôn Mê",
         "blocks": [
           {
             "type": "image",
@@ -8768,7 +8764,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 395,
             "figureCode": "Hình tr.157",
-            "caption": "Hình minh họa trang 157 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Đánh Giá Và Xử Lý Tình Trạng Hôn Mê (tr. 157)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -8810,7 +8806,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 139,
             "figureCode": "Hình tr.157",
-            "caption": "Hình minh họa trang 157 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Đánh Giá Và Xử Lý Tình Trạng Hôn Mê (tr. 157)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -8824,7 +8820,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 324,
             "figureCode": "Hình tr.157",
-            "caption": "Hình minh họa trang 157 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Đánh Giá Và Xử Lý Tình Trạng Hôn Mê (tr. 157)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -8842,7 +8838,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 376,
             "figureCode": "Hình tr.158",
-            "caption": "Hình minh họa trang 158 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Đánh Giá Và Xử Lý Tình Trạng Hôn Mê (tr. 158)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9043,7 +9039,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 191,
             "figureCode": "Hình tr.160",
-            "caption": "Hình minh họa trang 160 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Xử Lý Tình Trạng Tiền Hôn Mê/Hôn Mê Gan (tr. 160)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -9120,7 +9116,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 279,
             "figureCode": "Hình tr.162",
-            "caption": "Hình minh họa trang 162 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Hôn Mê Ở Người Bệnh Tiểu Đường (tr. 162)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9142,7 +9138,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 251,
             "figureCode": "Hình tr.162",
-            "caption": "Hình minh họa trang 162 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Hôn Mê Ở Người Bệnh Tiểu Đường (tr. 162)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9156,7 +9152,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 416,
             "figureCode": "Hình tr.162",
-            "caption": "Hình minh họa trang 162 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Hôn Mê Ở Người Bệnh Tiểu Đường (tr. 162)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9311,7 +9307,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 230,
             "figureCode": "Hình tr.164",
-            "caption": "Hình minh họa trang 164 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Suy Hô Hấp Đột Ngột (tr. 164)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9360,7 +9356,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s5",
         "code": "5.5",
-        "title": "Y học Cấp cứu Tại giường — Mục 5",
+        "title": "Nếu không thấy cải thiện, có thể bắt đầu một trong các liệu pháp",
         "blocks": [
           {
             "type": "paragraph",
@@ -9468,7 +9464,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 597,
             "figureCode": "Hình tr.166",
-            "caption": "Hình minh họa trang 166 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Nếu không thấy cải thiện, có thể bắt đầu một trong các liệu pháp (tr. 166)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9581,7 +9577,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 518,
             "figureCode": "Hình tr.167",
-            "caption": "Hình minh họa trang 167 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Suy Tim Ức Nạp (Ccf) (tr. 167)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -9638,7 +9634,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 172,
             "figureCode": "Hình tr.168",
-            "caption": "Hình minh họa trang 168 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Suy Tim Kháng Trị (tr. 168)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9672,7 +9668,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 183,
             "figureCode": "Hình tr.168",
-            "caption": "Hình minh họa trang 168 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Suy Tim Kháng Trị (tr. 168)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9686,7 +9682,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 137,
             "figureCode": "Hình tr.169",
-            "caption": "Hình minh họa trang 169 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Suy Tim Kháng Trị (tr. 169)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9724,7 +9720,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 210,
             "figureCode": "Hình tr.169",
-            "caption": "Hình minh họa trang 169 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Suy Tim Kháng Trị (tr. 169)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9757,7 +9753,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u5_s8",
         "code": "5.8",
-        "title": "Y học Cấp cứu Tại giường — Mục 8",
+        "title": "Anistreplase (30 đơn vị, tiêm tĩnh mạch một lần trong 5 phút)",
         "blocks": [
           {
             "type": "paragraph",
@@ -9777,7 +9773,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 487,
             "figureCode": "Hình tr.170",
-            "caption": "Hình minh họa trang 170 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Anistreplase (30 đơn vị, tiêm tĩnh mạch một lần trong 5 phút) (tr. 170)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9815,7 +9811,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 206,
             "figureCode": "Hình tr.170",
-            "caption": "Hình minh họa trang 170 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Anistreplase (30 đơn vị, tiêm tĩnh mạch một lần trong 5 phút) (tr. 170)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9849,7 +9845,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 840,
             "figureCode": "Hình tr.171",
-            "caption": "Hình minh họa trang 171 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Anistreplase (30 đơn vị, tiêm tĩnh mạch một lần trong 5 phút) (tr. 171)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -9926,7 +9922,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 136,
             "figureCode": "Hình tr.172",
-            "caption": "Hình minh họa trang 172 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Điều Trị Bằng Thuốc Trong Các Trường Hợp Cấp Cứu Tăng (tr. 172)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10071,7 +10067,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 420,
             "figureCode": "Hình tr.174",
-            "caption": "Hình minh họa trang 174 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Quản Lý Bệnh Nhân Bất Tỉnh Với Nhịp Tim Chậm (tr. 174)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10113,7 +10109,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 165,
             "figureCode": "Hình tr.175",
-            "caption": "Hình minh họa trang 175 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Quản Lý Bệnh Nhân Bất Tỉnh Với Nhịp Tim Chậm (tr. 175)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10135,7 +10131,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 291,
             "figureCode": "Hình tr.175",
-            "caption": "Hình minh họa trang 175 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Quản Lý Bệnh Nhân Bất Tỉnh Với Nhịp Tim Chậm (tr. 175)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10204,7 +10200,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 137,
             "figureCode": "Hình tr.176",
-            "caption": "Hình minh họa trang 176 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Xử Lý Bệnh Nhân Sốt Cao (>106,7°F) (tr. 176)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10230,7 +10226,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 445,
             "figureCode": "Hình tr.176",
-            "caption": "Hình minh họa trang 176 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Xử Lý Bệnh Nhân Sốt Cao (>106,7°F) (tr. 176)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10327,7 +10323,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 660,
             "figureCode": "Hình tr.177",
-            "caption": "Hình minh họa trang 177 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Sốt, Bất Tỉnh Và Cứng Cổ (tr. 177)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10421,7 +10417,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 372,
             "figureCode": "Hình tr.179",
-            "caption": "Hình minh họa trang 179 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Sốt, Bất Tỉnh Và Cứng Cổ (tr. 179)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10534,7 +10530,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 334,
             "figureCode": "Hình tr.180",
-            "caption": "Hình minh họa trang 180 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Tăng Áp Lực Nội Sọ (tr. 180)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -10575,7 +10571,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 376,
             "figureCode": "Hình tr.181",
-            "caption": "Hình minh họa trang 181 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Tai Nạn Mạch Máu Não (Cva) (tr. 181)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10597,7 +10593,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 349,
             "figureCode": "Hình tr.181",
-            "caption": "Hình minh họa trang 181 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Tai Nạn Mạch Máu Não (Cva) (tr. 181)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10627,7 +10623,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 162,
             "figureCode": "Hình tr.181",
-            "caption": "Hình minh họa trang 181 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Tai Nạn Mạch Máu Não (Cva) (tr. 181)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10664,7 +10660,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 136,
             "figureCode": "Hình tr.182",
-            "caption": "Hình minh họa trang 182 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Co Giật Và Các Bệnh Khác (tr. 182)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10722,7 +10718,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 164,
             "figureCode": "Hình tr.183",
-            "caption": "Hình minh họa trang 183 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Co Giật Và Các Bệnh Khác (tr. 183)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10779,7 +10775,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 417,
             "figureCode": "Hình tr.183",
-            "caption": "Hình minh họa trang 183 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Cơn Đau Nửa Đầu Cấp Tính (tr. 183)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10864,7 +10860,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 139,
             "figureCode": "Hình tr.184",
-            "caption": "Hình minh họa trang 184 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Xử Lý Viêm Thận Cấp Tính (Uti) (tr. 184)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -10898,7 +10894,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 191,
             "figureCode": "Hình tr.185",
-            "caption": "Hình minh họa trang 185 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Xử Lý Viêm Thận Cấp Tính (Uti) (tr. 185)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -11007,7 +11003,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 186,
             "figureCode": "Hình tr.186",
-            "caption": "Hình minh họa trang 186 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Xử Lý Tình Trạng Nôn Ra Máu Và/Hoặc Phân Đen (tr. 186)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -11096,7 +11092,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 136,
             "figureCode": "Hình tr.187",
-            "caption": "Hình minh họa trang 187 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Bệnh Kiết Và Các Bệnh Khác (tr. 187)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -11157,7 +11153,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 189,
             "figureCode": "Hình tr.188",
-            "caption": "Hình minh họa trang 188 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Viêm Gan Virus Cấp Tính (tr. 188)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -11219,7 +11215,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 391,
             "figureCode": "Hình tr.188",
-            "caption": "Hình minh họa trang 188 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Viêm Gan Virus Cấp Tính (tr. 188)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -11308,7 +11304,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 349,
             "figureCode": "Hình tr.189",
-            "caption": "Hình minh họa trang 189 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Viêm Tụy Cấp Tính (tr. 189)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -11389,7 +11385,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 280,
             "figureCode": "Hình tr.190",
-            "caption": "Hình minh họa trang 190 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Bệnh Tả Kèm Theo Tình Trạng Mất Nước Nghiêm Trọng (tr. 190)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -11518,7 +11514,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 161,
             "figureCode": "Hình tr.192",
-            "caption": "Hình minh họa trang 192 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Ho Ra Máu (tr. 192)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -11683,7 +11679,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 145,
             "figureCode": "Hình tr.195",
-            "caption": "Hình minh họa trang 195 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Xử Lý Tình Trạng Ngừng Tim (Hồi Sinh Tim Phổi) (tr. 195)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -11772,7 +11768,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 144,
             "figureCode": "Hình tr.196",
-            "caption": "Hình minh họa trang 196 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Nhịp Tâm Nhĩ Kịch (Pat) (tr. 196)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -11889,7 +11885,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 206,
             "figureCode": "Hình tr.197",
-            "caption": "Hình minh họa trang 197 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Sốt Thấp Khớp Cấp Tính (tr. 197)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -11978,7 +11974,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 532,
             "figureCode": "Hình tr.198",
-            "caption": "Hình minh họa trang 198 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Uốn Ván (tr. 198)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -12081,7 +12077,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 210,
             "figureCode": "Hình tr.200",
-            "caption": "Hình minh họa trang 200 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Cắn Rắn (tr. 200)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -12139,7 +12135,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 347,
             "figureCode": "Hình tr.200",
-            "caption": "Hình minh họa trang 200 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Cắn Rắn (tr. 200)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -12153,7 +12149,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 332,
             "figureCode": "Hình tr.201",
-            "caption": "Hình minh họa trang 201 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Cắn Rắn (tr. 201)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -12202,7 +12198,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 209,
             "figureCode": "Hình tr.201",
-            "caption": "Hình minh họa trang 201 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Y học Cấp cứu Tại giường: Chó Cắn (tr. 201)",
             "chapter": "5",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -12248,7 +12244,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u6_s1",
         "code": "6.1",
-        "title": "Thuốc Thiết yếu trong Thực hành Nội khoa",
+        "title": "Thuốc Tác Động Lên Hệ Thần Kinh Tự Chủ",
         "blocks": [
           {
             "type": "paragraph",
@@ -12260,7 +12256,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 395,
             "figureCode": "Hình tr.203",
-            "caption": "Hình minh họa trang 203 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Thuốc Tác Động Lên Hệ Thần Kinh Tự Chủ (tr. 203)",
             "chapter": "6",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -12859,7 +12855,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s1",
         "code": "7.1",
-        "title": "Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT)",
+        "title": "Biểu Đồ Về Huyết Học",
         "blocks": [
           {
             "type": "image",
@@ -12867,7 +12863,7 @@ window.BOOK_CHAPTERS = [
             "width": 1100,
             "height": 395,
             "figureCode": "Hình tr.221",
-            "caption": "Hình minh họa trang 221 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Biểu Đồ Về Huyết Học (tr. 221)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -12913,7 +12909,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 189,
             "figureCode": "Hình tr.221",
-            "caption": "Hình minh họa trang 221 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Biểu Đồ Về Huyết Học (tr. 221)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -12943,7 +12939,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 232,
             "figureCode": "Hình tr.222",
-            "caption": "Hình minh họa trang 222 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Biểu Đồ Về Huyết Học (tr. 222)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -12957,7 +12953,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 322,
             "figureCode": "Hình tr.222",
-            "caption": "Hình minh họa trang 222 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Biểu Đồ Về Huyết Học (tr. 222)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -12998,7 +12994,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 138,
             "figureCode": "Hình tr.222",
-            "caption": "Hình minh họa trang 222 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Thiếu Máu (tr. 222)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -13036,7 +13032,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 185,
             "figureCode": "Hình tr.223",
-            "caption": "Hình minh họa trang 223 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Thiếu Máu (tr. 223)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -13184,7 +13180,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 186,
             "figureCode": "Hình tr.225",
-            "caption": "Hình minh họa trang 225 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Bệnh Bạch (tr. 225)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -13563,7 +13559,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 208,
             "figureCode": "Hình tr.231",
-            "caption": "Hình minh họa trang 231 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Bệnh Nhân (tr. 231)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -13699,7 +13695,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 149,
             "figureCode": "Hình tr.232",
-            "caption": "Hình minh họa trang 232 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 232)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -13725,7 +13721,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 162,
             "figureCode": "Hình tr.233",
-            "caption": "Hình minh họa trang 233 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 233)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -13787,7 +13783,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 326,
             "figureCode": "Hình tr.233",
-            "caption": "Hình minh họa trang 233 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 233)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -13819,7 +13815,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 136,
             "figureCode": "Hình tr.233",
-            "caption": "Hình minh họa trang 233 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 233)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -13833,7 +13829,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 162,
             "figureCode": "Hình tr.233",
-            "caption": "Hình minh họa trang 233 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 233)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -13913,7 +13909,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 251,
             "figureCode": "Hình tr.235",
-            "caption": "Hình minh họa trang 235 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 235)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -13950,7 +13946,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s10",
         "code": "7.10",
-        "title": "Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT) — Mục 10",
+        "title": "Các chất khử trong nước tiểu (thử nghiệm Benedict dương tính)",
         "blocks": [
           {
             "type": "paragraph",
@@ -14048,7 +14044,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 212,
             "figureCode": "Hình tr.236",
-            "caption": "Hình minh họa trang 236 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Các chất khử trong nước tiểu (thử nghiệm Benedict dương tính) (tr. 236)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -14097,7 +14093,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 420,
             "figureCode": "Hình tr.237",
-            "caption": "Hình minh họa trang 237 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 237)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -14147,7 +14143,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 184,
             "figureCode": "Hình tr.238",
-            "caption": "Hình minh họa trang 238 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 238)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -14280,7 +14276,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 137,
             "figureCode": "Hình tr.241",
-            "caption": "Hình minh họa trang 241 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Máu Ẩn (tr. 241)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -14555,7 +14551,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 161,
             "figureCode": "Hình tr.245",
-            "caption": "Hình minh họa trang 245 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Hội Chứng (tr. 245)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -15244,7 +15240,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 139,
             "figureCode": "Hình tr.258",
-            "caption": "Hình minh họa trang 258 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Xuất (tr. 258)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -15253,7 +15249,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s23",
         "code": "7.23",
-        "title": "Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT) — Phần 23",
+        "title": "Nguyên nhân gây tắc nghẽn khoang dưới màng cứng tủy sống",
         "blocks": [
           {
             "type": "subheading",
@@ -15332,7 +15328,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 278,
             "figureCode": "Hình tr.259",
-            "caption": "Hình minh họa trang 259 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 259)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -15378,7 +15374,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 138,
             "figureCode": "Hình tr.260",
-            "caption": "Hình minh họa trang 260 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 260)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -15476,7 +15472,7 @@ window.BOOK_CHAPTERS = [
             "width": 532,
             "height": 139,
             "figureCode": "Hình tr.261",
-            "caption": "Hình minh họa trang 261 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 261)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -15485,7 +15481,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s25",
         "code": "7.25",
-        "title": "Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT) — Mục 25",
+        "title": "Liệt kê các nguyên nhân gây hạ thân nhiệt",
         "blocks": [
           {
             "type": "paragraph",
@@ -15614,7 +15610,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s26",
         "code": "7.26",
-        "title": "Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT) — Mục 26",
+        "title": "Tiêm phòng sốt thương hàn",
         "blocks": [
           {
             "type": "paragraph",
@@ -15680,7 +15676,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 137,
             "figureCode": "Hình tr.265",
-            "caption": "Hình minh họa trang 265 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Tiêm phòng sốt thương hàn (tr. 265)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -15773,7 +15769,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s27",
         "code": "7.27",
-        "title": "Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT) — Mục 27",
+        "title": "Các giai đoạn của bệnh sởi",
         "blocks": [
           {
             "type": "paragraph",
@@ -15867,7 +15863,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 234,
             "figureCode": "Hình tr.268",
-            "caption": "Hình minh họa trang 268 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Các giai đoạn của bệnh sởi (tr. 268)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -15899,7 +15895,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 322,
             "figureCode": "Hình tr.269",
-            "caption": "Hình minh họa trang 269 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Các giai đoạn của bệnh sởi (tr. 269)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -15938,7 +15934,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "u7_s28",
         "code": "7.28",
-        "title": "Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT) — Mục 28",
+        "title": "Loại sốt trong bệnh sốt xuất huyết là gì",
         "blocks": [
           {
             "type": "paragraph",
@@ -16024,7 +16020,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 160,
             "figureCode": "Hình tr.271",
-            "caption": "Hình minh họa trang 271 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Loại sốt trong bệnh sốt xuất huyết là gì (tr. 271)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -16133,7 +16129,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 417,
             "figureCode": "Hình tr.272",
-            "caption": "Hình minh họa trang 272 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Biểu Đồ (tr. 272)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           }
@@ -16677,7 +16673,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 224,
             "figureCode": "Hình tr.282",
-            "caption": "Hình minh họa trang 282 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Phân Bố (tr. 282)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
@@ -16711,7 +16707,7 @@ window.BOOK_CHAPTERS = [
             "width": 533,
             "height": 305,
             "figureCode": "Hình tr.283",
-            "caption": "Hình minh họa trang 283 — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)",
+            "caption": "Hình minh họa: Phân tích Biểu đồ & Xét nghiệm (Huyết học, GTT, Nước tiểu, DNT, LFT): Phân Bố (tr. 283)",
             "chapter": "7",
             "source": "Tài liệu dịch tiếng Việt — Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)."
           },
