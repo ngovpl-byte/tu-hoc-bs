@@ -1,0 +1,911 @@
+[
+  {
+    "file": "img_001.jpg",
+    "width": 978,
+    "height": 306,
+    "chapter": "1",
+    "figureCode": "Hình tr.18",
+    "caption": "Hình minh họa trang 18 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_002.jpg",
+    "width": 978,
+    "height": 1026,
+    "chapter": "1",
+    "figureCode": "Hình 1-1",
+    "caption": "Hình 1-1 Sinh thái học của chăm sóc y tế. (Green, et al. Sinh thái học của chăm sóc y tế được xem xét lại. N EngI J Med. 2001;344[26]).",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_003.jpg",
+    "width": 978,
+    "height": 307,
+    "chapter": "2",
+    "figureCode": "Hình tr.36",
+    "caption": "Hình minh họa trang 36 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_004.jpg",
+    "width": 807,
+    "height": 1100,
+    "chapter": "2",
+    "figureCode": "Hình 2-1",
+    "caption": "Hình 2-1 Phương pháp tiếp cận từng bước của ACC/AHA đối với đánh giá tim mạch trong giai đoạn phẫu thuật.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_005.jpg",
+    "width": 978,
+    "height": 980,
+    "chapter": "2",
+    "figureCode": "Hình 2-2",
+    "caption": "Hình 2-2 Thuật toán ACC/AHA về quản lý chống kết tập tiểu cầu ở bệnh nhân can thiệp mạch vành qua da (PCI).",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_006.jpg",
+    "width": 978,
+    "height": 303,
+    "chapter": "3",
+    "figureCode": "Hình tr.61",
+    "caption": "Hình minh họa trang 61 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_007.jpg",
+    "width": 978,
+    "height": 346,
+    "chapter": "3",
+    "figureCode": "Hình 3-1",
+    "caption": "Hình 3-1 A: Mụn lẹo (mụn lẹo cấp tính). B: U nang tuyến bã nhờn.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_008.jpg",
+    "width": 978,
+    "height": 665,
+    "chapter": "3",
+    "figureCode": "Hình 3-2",
+    "caption": "Hình 3-2 Viêm mô tế bào hốc mắt trái kèm theo phù nề quanh hốc mắt rõ rệt, đỏ và lồi mắt.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_009.jpg",
+    "width": 978,
+    "height": 673,
+    "chapter": "3",
+    "figureCode": "Hình 3-3",
+    "caption": "Hình 3-3 Viêm bờ mi thường đi kèm với hiện tượng đóng vảy ở lông mi, dày mí mắt, giãn mao mạch dọc theo mép mí mắt và tắc nghẽn tuyến Meibomian.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_010.jpg",
+    "width": 978,
+    "height": 737,
+    "chapter": "3",
+    "figureCode": "Hình 3-4",
+    "caption": "Hình 3-4 Xuất huyết dưới kết mạc.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_011.jpg",
+    "width": 978,
+    "height": 638,
+    "chapter": "3",
+    "figureCode": "Hình 3-5",
+    "caption": "Hình 3-5 Viêm kết mạc do vi khuẩn cấp tính với triệu chứng sưng nhẹ mi mắt, sung huyết kết mạc và tiết dịch dọc theo bờ mi.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_012.jpg",
+    "width": 978,
+    "height": 521,
+    "chapter": "3",
+    "figureCode": "Hình 3-6",
+    "caption": "Hình 3-6 Tổn thương giác mạc. Lưu ý vùng hấp thụ fluorescein.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_013.jpg",
+    "width": 978,
+    "height": 657,
+    "chapter": "3",
+    "figureCode": "Hình 3-7",
+    "caption": "Hình 3-7 Tổn thương dạng nhánh cây do virus Herpes.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_014.jpg",
+    "width": 978,
+    "height": 641,
+    "chapter": "3",
+    "figureCode": "Hình 3-8",
+    "caption": "Hình 3-8 Viêm màng bồ đào cấp tính.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_015.jpg",
+    "width": 978,
+    "height": 672,
+    "chapter": "3",
+    "figureCode": "Hình 3-9",
+    "caption": "Hình 3-9 Bệnh tăng nhãn áp góc mở cấp tính.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_016.jpg",
+    "width": 978,
+    "height": 304,
+    "chapter": "4",
+    "figureCode": "Hình tr.108",
+    "caption": "Hình minh họa trang 108 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_017.jpg",
+    "width": 978,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình tr.123",
+    "caption": "Hình minh họa trang 123 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_018.jpg",
+    "width": 978,
+    "height": 307,
+    "chapter": "6",
+    "figureCode": "Hình tr.142",
+    "caption": "Hình minh họa trang 142 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_019.jpg",
+    "width": 978,
+    "height": 310,
+    "chapter": "7",
+    "figureCode": "Hình tr.160",
+    "caption": "Hình minh họa trang 160 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_020.jpg",
+    "width": 978,
+    "height": 303,
+    "chapter": "8",
+    "figureCode": "Hình tr.182",
+    "caption": "Hình minh họa trang 182 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_021.jpg",
+    "width": 978,
+    "height": 668,
+    "chapter": "8",
+    "figureCode": "Hình 8-1",
+    "caption": "Hình 8-1 Bệnh động mạch vành. Tổn thương nội mô, tiếp theo là sự tích tụ mảng xơ vữa, sau đó là xuất huyết cấp tính trong mảng xơ vữa. (Theo trang web www.cdc.gov.) 2. Một. b. Kết quả khám lâm sàng (dấu hiệu): Có C.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_022.jpg",
+    "width": 978,
+    "height": 885,
+    "chapter": "8",
+    "figureCode": "Hình 8-2",
+    "caption": "Hình 8-2 Nhồi máu cơ tim có đoạn ST chênh lên. A: Đoạn ST chênh lên ở vùng trước vách (các chuyển đạo V1–V3). B: Đoạn ST chênh lên ở vùng dưới (các chuyển đạo II, III và aVF).",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_023.jpg",
+    "width": 866,
+    "height": 866,
+    "chapter": "8",
+    "figureCode": "Hình 8-3",
+    "caption": "Hình 8-3 U vàng mí mắt.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_024.jpg",
+    "width": 853,
+    "height": 1100,
+    "chapter": "8",
+    "figureCode": "Hình 8-4",
+    "caption": "Hình 8-4 Các khuyến nghị chính về liệu pháp statin (tuổi >21 và không có chống chỉ định với liệu pháp statin).",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_025.jpg",
+    "width": 978,
+    "height": 278,
+    "chapter": "8",
+    "figureCode": "Hình tr.211",
+    "caption": "Hình minh họa trang 211 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_026.jpg",
+    "width": 978,
+    "height": 773,
+    "chapter": "8",
+    "figureCode": "Hình 8-6",
+    "caption": "Hình 8-6 Nhịp nhanh thất (A) và rung thất (B).",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_027.jpg",
+    "width": 978,
+    "height": 277,
+    "chapter": "8",
+    "figureCode": "Hình 8-7",
+    "caption": "Hình 8-7 Torsades de pointes.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_028.jpg",
+    "width": 978,
+    "height": 274,
+    "chapter": "8",
+    "figureCode": "Hình 8-8",
+    "caption": "Hình 8-8 Nhịp tim nhanh trên thất.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_029.jpg",
+    "width": 978,
+    "height": 304,
+    "chapter": "9",
+    "figureCode": "Hình tr.223",
+    "caption": "Hình minh họa trang 223 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_030.jpg",
+    "width": 978,
+    "height": 974,
+    "chapter": "9",
+    "figureCode": "Hình 9-1",
+    "caption": "Hình 9-1 Viêm họng do liên cầu khuẩn.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_031.jpg",
+    "width": 978,
+    "height": 884,
+    "chapter": "9",
+    "figureCode": "Hình 9-2",
+    "caption": "Hình 9-2 Viêm tai giữa cấp tính do nhiễm trùng.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_032.jpg",
+    "width": 978,
+    "height": 971,
+    "chapter": "9",
+    "figureCode": "Hình 9-3",
+    "caption": "Hình 9-3 Viêm tai giữa tiết dịch.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_033.jpg",
+    "width": 978,
+    "height": 479,
+    "chapter": "9",
+    "figureCode": "Hình tr.241",
+    "caption": "Hình minh họa trang 241 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_034.jpg",
+    "width": 978,
+    "height": 571,
+    "chapter": "9",
+    "figureCode": "Hình tr.246",
+    "caption": "Hình minh họa trang 246 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_035.jpg",
+    "width": 978,
+    "height": 804,
+    "chapter": "9",
+    "figureCode": "Hình 9-5",
+    "caption": "Hình 9-5 Đánh giá mức độ nghiêm trọng của bệnh hen suyễn và điều chỉnh phương pháp điều trị.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_036.jpg",
+    "width": 978,
+    "height": 306,
+    "chapter": "10",
+    "figureCode": "Hình tr.262",
+    "caption": "Hình minh họa trang 262 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_037.jpg",
+    "width": 978,
+    "height": 306,
+    "chapter": "11",
+    "figureCode": "Hình tr.290",
+    "caption": "Hình minh họa trang 290 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_038.jpg",
+    "width": 978,
+    "height": 475,
+    "chapter": "11",
+    "figureCode": "Hình 11-2",
+    "caption": "Hình 11-2 A: Dịch tiết âm đạo của bệnh nấm Candida cho thấy các sợi giả nấm phân nhánh và các tế bào nấm men nhỏ, nảy chồi khi soi dưới kính hiển vi. B: Viêm âm đạo do vi khuẩn.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_039.jpg",
+    "width": 978,
+    "height": 785,
+    "chapter": "11",
+    "figureCode": "Hình 11-3",
+    "caption": "Hình 11-3 Phương pháp tiếp cận chẩn đoán và quản lý vô kinh nguyên phát.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_040.jpg",
+    "width": 978,
+    "height": 993,
+    "chapter": "11",
+    "figureCode": "Hình 11-4",
+    "caption": "Hình 11-4 Phương pháp chẩn đoán và điều trị vô kinh thứ phát. DHEA-S, dehydroepiandrosterone sulfate; FSH, hormone kích thích nang trứng; LH, hormone tạo hoàng thể; TSH, hormone kích thích tuyến giáp; 17-hop, 17-hydroxyprogesterone.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_041.jpg",
+    "width": 978,
+    "height": 306,
+    "chapter": "12",
+    "figureCode": "Hình tr.320",
+    "caption": "Hình minh họa trang 320 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_042.jpg",
+    "width": 978,
+    "height": 306,
+    "chapter": "13",
+    "figureCode": "Hình tr.343",
+    "caption": "Hình minh họa trang 343 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_043.jpg",
+    "width": 978,
+    "height": 974,
+    "chapter": "13",
+    "figureCode": "Hình 13-1",
+    "caption": "Hình 13-1 Kết quả xét nghiệm dương xỉ dương tính.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_044.jpg",
+    "width": 978,
+    "height": 304,
+    "chapter": "14",
+    "figureCode": "Hình tr.364",
+    "caption": "Hình minh họa trang 364 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_045.jpg",
+    "width": 978,
+    "height": 640,
+    "chapter": "14",
+    "figureCode": "Hình 14-1",
+    "caption": "Hình 14-1 Hăm tã.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_046.jpg",
+    "width": 978,
+    "height": 651,
+    "chapter": "14",
+    "figureCode": "Hình 14-2",
+    "caption": "Hình 14-2 Viêm da tiếp xúc dị ứng do cây thường xuân độc.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_047.jpg",
+    "width": 978,
+    "height": 765,
+    "chapter": "14",
+    "figureCode": "Hình 14-3",
+    "caption": "Hình 14-3 Viêm da tiếp xúc dị ứng do dị ứng niken.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_048.jpg",
+    "width": 978,
+    "height": 734,
+    "chapter": "14",
+    "figureCode": "Hình 14-4",
+    "caption": "Hình 14-4 Viêm da cơ địa.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_049.jpg",
+    "width": 978,
+    "height": 735,
+    "chapter": "14",
+    "figureCode": "Hình 14-5",
+    "caption": "Hình 14-5 Viêm da thần kinh.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_050.jpg",
+    "width": 594,
+    "height": 1100,
+    "chapter": "14",
+    "figureCode": "Hình 14-6",
+    "caption": "Hình 14-6 Viêm da ứ huyết.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_051.jpg",
+    "width": 978,
+    "height": 734,
+    "chapter": "14",
+    "figureCode": "Hình 14-7",
+    "caption": "Hình 14-7 Khô da.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_052.jpg",
+    "width": 978,
+    "height": 734,
+    "chapter": "14",
+    "figureCode": "Hình 14-8",
+    "caption": "Hình 14-8 Bệnh chàm tổ ong.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_053.jpg",
+    "width": 978,
+    "height": 730,
+    "chapter": "14",
+    "figureCode": "Hình 14-10",
+    "caption": "Hình 14-10 Bệnh vảy nến.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_054.jpg",
+    "width": 978,
+    "height": 985,
+    "chapter": "14",
+    "figureCode": "Hình 14-11",
+    "caption": "Hình 14-11 Lichen planus.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_055.jpg",
+    "width": 832,
+    "height": 1100,
+    "chapter": "14",
+    "figureCode": "Hình 14-12",
+    "caption": "Hình 14-12 Bệnh vảy phấn hồng.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_056.jpg",
+    "width": 978,
+    "height": 735,
+    "chapter": "14",
+    "figureCode": "Hình 14-13",
+    "caption": "Hình 14-13 Viêm da tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_057.jpg",
+    "width": 978,
+    "height": 787,
+    "chapter": "14",
+    "figureCode": "Hình 14-14",
+    "caption": "Hình 14-14 Giang mai giai đoạn hai.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_058.jpg",
+    "width": 978,
+    "height": 652,
+    "chapter": "14",
+    "figureCode": "Hình 14-15",
+    "caption": "Hình 14-15 Viêm da dạng herpes.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_059.jpg",
+    "width": 978,
+    "height": 649,
+    "chapter": "14",
+    "figureCode": "Hình 14-16",
+    "caption": "Hình 14-16 Herpes môi.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_060.jpg",
+    "width": 978,
+    "height": 735,
+    "chapter": "14",
+    "figureCode": "Hình 14-17",
+    "caption": "Hình 14-17 Herpes gladitorium.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_061.jpg",
+    "width": 823,
+    "height": 1100,
+    "chapter": "14",
+    "figureCode": "Hình 14-18",
+    "caption": "Hình 14-18 Bệnh thủy đậu.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_062.jpg",
+    "width": 978,
+    "height": 880,
+    "chapter": "14",
+    "figureCode": "Hình 14-19",
+    "caption": "Hình 14-19 Bệnh zona.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_063.jpg",
+    "width": 978,
+    "height": 893,
+    "chapter": "14",
+    "figureCode": "Hình 14-20",
+    "caption": "Hình 14-20 Mề đay.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_064.jpg",
+    "width": 978,
+    "height": 732,
+    "chapter": "14",
+    "figureCode": "Hình 14-21",
+    "caption": "Hình 14-21 Hồng ban đa dạng.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_065.jpg",
+    "width": 636,
+    "height": 1100,
+    "chapter": "14",
+    "figureCode": "Hình 14-22",
+    "caption": "Hình 14-22 Hồng ban nốt.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_066.jpg",
+    "width": 890,
+    "height": 1100,
+    "chapter": "14",
+    "figureCode": "Hình 14-23",
+    "caption": "Hình 14-23 Bệnh Erythrasma.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_067.jpg",
+    "width": 978,
+    "height": 734,
+    "chapter": "14",
+    "figureCode": "Hình 14-24",
+    "caption": "Hình 14-24 Viêm quầng da.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_068.jpg",
+    "width": 742,
+    "height": 1100,
+    "chapter": "14",
+    "figureCode": "Hình tr.400",
+    "caption": "Hình minh họa trang 400 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_069.jpg",
+    "width": 978,
+    "height": 624,
+    "chapter": "14",
+    "figureCode": "Hình 14-26",
+    "caption": "Hình 14-26 Sốt phát ban Rocky Mountain.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_070.jpg",
+    "width": 978,
+    "height": 655,
+    "chapter": "14",
+    "figureCode": "Hình 14-27",
+    "caption": "Hình 14-27 Bệnh nấm da.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_071.jpg",
+    "width": 978,
+    "height": 777,
+    "chapter": "14",
+    "figureCode": "Hình 14-28",
+    "caption": "Hình 14-28 Bệnh lang ben.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_072.jpg",
+    "width": 978,
+    "height": 735,
+    "chapter": "14",
+    "figureCode": "Hình 14-29",
+    "caption": "Hình 14-29 Candida.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_073.jpg",
+    "width": 978,
+    "height": 885,
+    "chapter": "14",
+    "figureCode": "Hình 14-30",
+    "caption": "Hình 14-30 Chốc lở.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_074.jpg",
+    "width": 978,
+    "height": 830,
+    "chapter": "14",
+    "figureCode": "Hình 14-31",
+    "caption": "Hình 14-31 Viêm nang lông.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_075.jpg",
+    "width": 755,
+    "height": 1100,
+    "chapter": "14",
+    "figureCode": "Hình 14-32",
+    "caption": "Hình 14-32 Bệnh u nhú lây nhiễm.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_076.jpg",
+    "width": 978,
+    "height": 623,
+    "chapter": "14",
+    "figureCode": "Hình tr.412",
+    "caption": "Hình minh họa trang 412 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_077.jpg",
+    "width": 978,
+    "height": 615,
+    "chapter": "14",
+    "figureCode": "Hình tr.413",
+    "caption": "Hình minh họa trang 413 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_078.jpg",
+    "width": 978,
+    "height": 734,
+    "chapter": "14",
+    "figureCode": "Hình 14-35",
+    "caption": "Hình 14-35 Bệnh ghẻ.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_079.jpg",
+    "width": 978,
+    "height": 807,
+    "chapter": "14",
+    "figureCode": "Hình 14-36",
+    "caption": "Hình 14-36 con rệp giường.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_080.jpg",
+    "width": 978,
+    "height": 400,
+    "chapter": "14",
+    "figureCode": "Hình 14-37",
+    "caption": "Hình 14-37 Bệnh bạch biến. Cạo râu, đấm bốc, Cắt bỏ Xâm lấn hoặc sinh thiết cắt bỏ cục bộ Hiếm khi di căn Cạo râu, đấm bốc, Cắt bỏ Xâm lấn hoặc sinh thiết cắt bỏ tại chỗ, 5%–10% di căn. Sinh thiết Cắt bỏ với đường bấm lỗ hoặc sinh thiết cắt bỏ viền rộng (Hình",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_081.jpg",
+    "width": 829,
+    "height": 1100,
+    "chapter": "14",
+    "figureCode": "Hình 14-38",
+    "caption": "Hình 14-38 Nám da.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_082.jpg",
+    "width": 978,
+    "height": 732,
+    "chapter": "14",
+    "figureCode": "Hình 14-39",
+    "caption": "Hình 14-39 Lentigo.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_083.jpg",
+    "width": 978,
+    "height": 732,
+    "chapter": "14",
+    "figureCode": "Hình tr.421",
+    "caption": "Hình minh họa trang 421 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_084.jpg",
+    "width": 978,
+    "height": 638,
+    "chapter": "14",
+    "figureCode": "Hình 14-41",
+    "caption": "Hình 14-41 Bệnh hồng ban.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_085.jpg",
+    "width": 978,
+    "height": 874,
+    "chapter": "14",
+    "figureCode": "Hình 14-42",
+    "caption": "Hình 14-42 U sừng tiết bã.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_086.jpg",
+    "width": 978,
+    "height": 735,
+    "chapter": "14",
+    "figureCode": "Hình 14-43",
+    "caption": "Hình 14-43 Mụn thịt.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_087.jpg",
+    "width": 978,
+    "height": 735,
+    "chapter": "14",
+    "figureCode": "Hình 14-44",
+    "caption": "Hình 14-44 U mạch máu hình quả anh đào.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_088.jpg",
+    "width": 978,
+    "height": 734,
+    "chapter": "14",
+    "figureCode": "Hình 14-46",
+    "caption": "Hình 14-46 Ung thư tế bào đáy.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_089.jpg",
+    "width": 978,
+    "height": 734,
+    "chapter": "14",
+    "figureCode": "Hình 14-47",
+    "caption": "Hình 14-47 Ung thư biểu mô tế bào vảy.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_090.jpg",
+    "width": 978,
+    "height": 634,
+    "chapter": "14",
+    "figureCode": "Hình 14-48",
+    "caption": "Hình 14-48 U ác tính da.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_091.jpg",
+    "width": 978,
+    "height": 365,
+    "chapter": "15",
+    "figureCode": "Hình tr.435",
+    "caption": "Hình minh họa trang 435 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_092.jpg",
+    "width": 978,
+    "height": 307,
+    "chapter": "15",
+    "figureCode": "Hình tr.440",
+    "caption": "Hình minh họa trang 440 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_093.jpg",
+    "width": 978,
+    "height": 677,
+    "chapter": "15",
+    "figureCode": "Hình 15-2",
+    "caption": "Hình 15-2 Luật về mắt cá chân ở Ottawa.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_094.jpg",
+    "width": 978,
+    "height": 1019,
+    "chapter": "15",
+    "figureCode": "Hình 15-3",
+    "caption": "Hình 15-3 Bệnh gout.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_095.jpg",
+    "width": 978,
+    "height": 306,
+    "chapter": "16",
+    "figureCode": "Hình tr.460",
+    "caption": "Hình minh họa trang 460 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_096.jpg",
+    "width": 978,
+    "height": 709,
+    "chapter": "16",
+    "figureCode": "Hình 16-1",
+    "caption": "Hình 16-1 Trục tuyến giáp.",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_097.jpg",
+    "width": 978,
+    "height": 304,
+    "chapter": "17",
+    "figureCode": "Hình tr.486",
+    "caption": "Hình minh họa trang 486 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_098.jpg",
+    "width": 978,
+    "height": 724,
+    "chapter": "17",
+    "figureCode": "Hình tr.491",
+    "caption": "Hình minh họa trang 491 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_099.jpg",
+    "width": 978,
+    "height": 301,
+    "chapter": "18",
+    "figureCode": "Hình tr.507",
+    "caption": "Hình minh họa trang 507 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_100.jpg",
+    "width": 978,
+    "height": 299,
+    "chapter": "18",
+    "figureCode": "Hình tr.513",
+    "caption": "Hình minh họa trang 513 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  },
+  {
+    "file": "img_101.jpg",
+    "width": 978,
+    "height": 303,
+    "chapter": "18",
+    "figureCode": "Hình tr.523",
+    "caption": "Hình minh họa trang 523 — Step-Up to Family Medicine (Robert V. Ellis)",
+    "source": "Tài liệu dịch tiếng Việt — Step-Up to Family Medicine (Robert V. Ellis)."
+  }
+]

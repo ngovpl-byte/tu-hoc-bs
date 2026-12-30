@@ -2337,6 +2337,240 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 10000,
     sort_order: 105
+  },
+  {
+    slug: 'bates-physical-examination-14e',
+    category_slug: 'noi-khoa',
+    title: 'Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)',
+    short_title: 'Bates Khám Lâm sàng 14e',
+    subtitle: "Bates' Guide to Physical Examination and History Taking, 14th Ed. (2026) — 30 chương",
+    badge: 'Bates 14e · Rainier P. Soriano',
+    accent: '#0f4c81',
+    level: 'sau-dai-hoc',
+    stats: '30 chương · 361 mục · 76 slide · 120 MCQ · 45 Spot Test · 15 Tự luận · 105 Flashcards · 1.309 ảnh',
+    description: 'Giáo trình kinh điển hàng đầu về kỹ năng hỏi bệnh sử, khám thực thể theo vùng và khám các nhóm dân số đặc biệt (Ấn bản 14 năm 2026, bổ sung Siêu âm tại chỗ POCUS) với 100% nội dung tiếng Việt và 1.309 hình ảnh sắc nét.',
+    highlights: [
+      'Đọc trọn bộ 30 chương (361 mục) 100% nội dung tiếng Việt kèm 1.309 hình ảnh hướng dẫn khám thực thể',
+      '120 câu MCQ lâm sàng, 45 ca Spot Test OSCE & 15 câu Tự luận Rubric 10 điểm',
+      '76 Slide bài giảng trọng tâm & 105 Flashcards thuật ngữ Khám Lâm sàng Anh–Việt'
+    ],
+    keywords: 'bates guide physical examination history taking 14e soriano kham lam sang hoi benh su pocus osce',
+    app_type: 'zip',
+    is_featured: true,
+    price_vnd: 30000,
+    sort_order: 106
+  },
+  {
+    slug: 'bedside-clinics-medicine-part2-kundu',
+    category_slug: 'noi-khoa',
+    title: 'Thực hành Lâm sàng Tại giường trong Nội khoa — Phần II (Kundu 9e)',
+    short_title: 'Bedside Clinics Part II (Kundu)',
+    subtitle: 'Bedside Clinics in Medicine Part II, 9th Ed. (2024) — 7 chương · 345 ảnh',
+    badge: 'Arup Kumar Kundu · 9e Part II',
+    accent: '#0e7490',
+    level: 'sau-dai-hoc',
+    stats: '7 chương · 129 mục · 41 slide · 70 MCQ · 35 Spot Test · 10 Tự luận · 70 Flashcards · 345 ảnh',
+    description: 'Cẩm nang tích hợp lâm sàng – cận lâm sàng tại giường nổi tiếng của Arup Kumar Kundu (Ấn bản 9): dụng cụ thủ thuật, mẫu bệnh phẩm, X-quang ngực – bụng – sọ, ECG, cấp cứu nội khoa, thuốc thiết yếu và phân tích biểu đồ xét nghiệm.',
+    highlights: [
+      'Trọn bộ 7 chương (129 mục) 100% nội dung tiếng Việt kèm 345 hình ảnh X-quang, ECG, dụng cụ và bệnh phẩm',
+      '70 câu MCQ thực hành tại giường, 35 ca Spot Test hình ảnh & 10 Tự luận Rubric 10 điểm',
+      '41 Slide bài giảng & 70 Flashcards thuật ngữ Lâm sàng – Cận lâm sàng Anh–Việt'
+    ],
+    keywords: 'bedside clinics medicine kundu 9e part 2 x-quang ecg dung cu thu thuat cap cuu noi khoa',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 107
+  },
+  {
+    slug: 'cases-clinical-medicine-nejm-taichman',
+    category_slug: 'noi-khoa',
+    title: 'Ca Lâm sàng Y học Nội khoa NEJM (Darren Taichman)',
+    short_title: 'NEJM Cases (Taichman 2024)',
+    subtitle: 'Cases in Clinical Medicine (NEJM Group, 2024) — 11 chuyên đề & ca bệnh',
+    badge: 'NEJM · Darren Taichman (2024)',
+    accent: '#1d4ed8',
+    level: 'sau-dai-hoc',
+    stats: '11 ca/chuyên đề · 21 mục · 31 slide · 55 MCQ · 16 Spot Test · 10 Tự luận · 55 Flashcards · 18 ảnh',
+    description: 'Tuyển tập các ca lâm sàng kinh điển và hồ sơ bệnh án Bệnh viện Đa khoa Massachusetts (MGH) trên Tạp chí Y học New England (NEJM): SIAD, hen phế quản, ngừng tim – sốc tim, kháng insulin, rung nhĩ, bệnh thận mạn và hình ảnh lâm sàng.',
+    highlights: [
+      'Đọc trọn bộ 11 chuyên đề & ca bệnh NEJM 2024 bằng tiếng Việt kèm 18 hình ảnh lâm sàng – giải phẫu bệnh',
+      '55 câu MCQ lập luận chẩn đoán, 16 ca Spot Test hình ảnh & 10 Tự luận Rubric 10 điểm',
+      '31 Slide phân tích ca bệnh & 55 Flashcards thuật ngữ Nội khoa NEJM Anh–Việt'
+    ],
+    keywords: 'cases clinical medicine nejm darren taichman mgh ca lam sang noi khoa siad',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 108
+  },
+  {
+    slug: 'cellular-molecular-immunology-abbas',
+    category_slug: 'noi-khoa',
+    title: 'Miễn dịch học Tế bào và Phân tử (Abbas 11e)',
+    short_title: 'Miễn dịch học Abbas 11e',
+    subtitle: 'Cellular and Molecular Immunology, 11th Ed. (2026) — 22 chương · 342 ảnh',
+    badge: 'Abbas · Lichtman · Pillai (11e)',
+    accent: '#0369a1',
+    level: 'sau-dai-hoc',
+    stats: '22 chương · 253 mục · 67 slide · 110 MCQ · 40 Spot Test · 14 Tự luận · 86 Flashcards · 342 ảnh',
+    description: 'Đại giáo trình Miễn dịch học kinh điển của Abul K. Abbas (Ấn bản 11 năm 2026): miễn dịch bẩm sinh, MHC, thụ thể tế bào T/B, miễn dịch dịch thể – tế bào, dung nạp miễn dịch, tự miễn, ghép tạng, miễn dịch khối u, dị ứng và suy giảm miễn dịch.',
+    highlights: [
+      'Đọc trọn bộ 22 chương (253 mục) 100% nội dung tiếng Việt kèm 342 sơ đồ cơ chế miễn dịch sắc nét',
+      '110 câu MCQ chuẩn Sau đại học, 40 Spot Test sơ đồ cơ chế & 14 Tự luận Rubric 10 điểm',
+      '67 Slide bài giảng chuyên sâu & 86 Flashcards thuật ngữ Miễn dịch học Anh–Việt'
+    ],
+    keywords: 'cellular molecular immunology abbas 11e mien dich hoc te bao phan tu mhc khang the',
+    app_type: 'zip',
+    is_featured: true,
+    price_vnd: 30000,
+    sort_order: 109
+  },
+  {
+    slug: 'classification-drugs-pharmacology-udaykumar',
+    category_slug: 'noi-khoa',
+    title: 'Phân loại Thuốc trong Dược lý học (Padmaja Udaykumar)',
+    short_title: 'Phân loại Thuốc (Udaykumar)',
+    subtitle: 'Classification of Drugs in Pharmacology (2026) — 11 chương · 200 ảnh',
+    badge: 'Padmaja Udaykumar · 2026',
+    accent: '#0d7377',
+    level: 'co-ban',
+    stats: '11 chương · 56 mục · 39 slide · 75 MCQ · 30 Spot Test · 11 Tự luận · 75 Flashcards · 200 ảnh',
+    description: 'Sổ tay hệ thống hóa phân loại thuốc theo cơ chế tác dụng và hệ cơ quan (Padmaja Udaykumar 2026): thần kinh tự chủ, tim mạch, thần kinh trung ương, hô hấp, tiêu hóa, huyết học, hóa trị kháng khuẩn – ung thư và nội tiết.',
+    highlights: [
+      'Trọn bộ 11 chương (56 mục) 100% nội dung tiếng Việt kèm 200 sơ đồ phân loại & cơ chế thuốc',
+      '75 câu MCQ phân loại – chỉ định thuốc, 30 Spot Test sơ đồ & 11 Tự luận Rubric 10 điểm',
+      '39 Slide tổng hợp & 75 Flashcards thuật ngữ Dược lý học Anh–Việt'
+    ],
+    keywords: 'classification drugs pharmacology padmaja udaykumar phan loai thuoc duoc ly hoc',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 110
+  },
+  {
+    slug: 'family-medicine-ambulatory-mengel',
+    category_slug: 'noi-khoa',
+    title: 'Y học Gia đình: Chăm sóc Ngoại trú & Dự phòng (LANGE 5e)',
+    short_title: 'Y học Gia đình (Mengel LANGE)',
+    subtitle: 'Family Medicine: Ambulatory Care and Prevention, 5th Ed. — 10 phần · 394 mục',
+    badge: 'LANGE 5e · Mengel & Schwiebert',
+    accent: '#1e40af',
+    level: 'sau-dai-hoc',
+    stats: '10 phần · 394 mục · 61 slide · 100 MCQ · 16 Spot Test · 12 Tự luận · 89 Flashcards · 69 ảnh',
+    description: 'Cẩm nang Y học Gia đình LANGE Ấn bản 5 bao phủ toàn diện tiếp cận triệu chứng ngoại trú thường gặp, quản lý bệnh mạn tính, rối loạn tâm thần, sức khỏe sinh sản và y học dự phòng.',
+    highlights: [
+      'Đọc trọn bộ 10 phần (394 mục) 100% nội dung tiếng Việt kèm 69 hình ảnh – bảng biểu lâm sàng',
+      '100 câu MCQ ngoại trú, 16 ca Spot Test & 12 câu Tự luận/Case lâm sàng Rubric 10 điểm',
+      '61 Slide trọng tâm & 89 Flashcards thuật ngữ Y học Gia đình Anh–Việt'
+    ],
+    keywords: 'family medicine ambulatory care prevention lange 5e mengel y hoc gia dinh ngoai tru du phong',
+    app_type: 'zip',
+    price_vnd: 30000,
+    sort_order: 111
+  },
+  {
+    slug: 'kumar-clark-cases-clinical-medicine',
+    category_slug: 'noi-khoa',
+    title: 'Ca Lâm sàng Nội khoa Kumar & Clark (Ấn bản 5)',
+    short_title: 'Kumar & Clark Cases 5e',
+    subtitle: "Kumar & Clark's Cases in Clinical Medicine, 5th Ed. (2026) — 15 chương · 120 ảnh",
+    badge: 'Kumar & Clark · 5th Ed. (2026)',
+    accent: '#0f4c81',
+    level: 'sau-dai-hoc',
+    stats: '15 chương · 276 mục · 46 slide · 80 MCQ · 30 Spot Test · 12 Tự luận · 70 Flashcards · 120 ảnh',
+    description: 'Bộ ca lâm sàng Nội khoa kinh điển Kumar & Clark Ấn bản 5 (2026): cấp cứu – độc chất, tim mạch, hô hấp, tiêu hóa – gan mật, thận – tiết niệu, thần kinh, nội tiết, huyết học, nhiễm khuẩn, da liễu và lão khoa.',
+    highlights: [
+      'Trọn bộ 15 chương (276 mục) 100% nội dung tiếng Việt kèm 120 hình ảnh X-quang, ECG và lâm sàng',
+      '80 câu MCQ tình huống lâm sàng, 30 Spot Test hình ảnh & 12 Tự luận Rubric 10 điểm',
+      '46 Slide tổng kết ca bệnh & 70 Flashcards thuật ngữ Nội khoa Anh–Việt'
+    ],
+    keywords: 'kumar clark cases clinical medicine 5e 2026 ca lam sang noi khoa',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 112
+  },
+  {
+    slug: 'principles-pharmacology-moini',
+    category_slug: 'noi-khoa',
+    title: 'Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)',
+    short_title: 'Nguyên lý Dược lý (Moini 2026)',
+    subtitle: 'Principles of Pharmacology (Jahangir Moini, 2026) — 37 chương · 73 ảnh',
+    badge: 'Jahangir Moini · Dược lý (2026)',
+    accent: '#0f766e',
+    level: 'co-ban',
+    stats: '37 chương · 156 mục · 49 slide · 90 MCQ · 28 Spot Test · 10 Tự luận · 79 Flashcards · 73 ảnh',
+    description: 'Giáo trình Nguyên lý Dược lý học hiện đại (2026) gồm 37 chương: dược động học, dược lực học, tương tác thuốc, an toàn dùng thuốc và dược lý lâm sàng đầy đủ các hệ cơ quan.',
+    highlights: [
+      'Đọc trọn bộ 37 chương (156 mục) 100% nội dung tiếng Việt kèm 73 sơ đồ cơ chế dược lý',
+      '90 câu MCQ cơ chế & chỉ định thuốc, 28 Spot Test hình ảnh & 10 Tự luận Rubric 10 điểm',
+      '49 Slide hệ thống hóa & 79 Flashcards thuật ngữ Dược lý Anh–Việt'
+    ],
+    keywords: 'principles pharmacology jahangir moini 2026 nguyen ly duoc ly hoc lam sang',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 113
+  },
+  {
+    slug: 'step-up-family-medicine-ellis',
+    category_slug: 'noi-khoa',
+    title: 'Step-Up to Family Medicine (Robert V. Ellis)',
+    short_title: 'Step-Up Family Medicine',
+    subtitle: 'Step-Up to Family Medicine (Wolters Kluwer) — 18 chương · 101 ảnh',
+    badge: 'Step-Up Series · Robert V. Ellis',
+    accent: '#2563eb',
+    level: 'sau-dai-hoc',
+    stats: '18 chương · 140 mục · 55 slide · 90 MCQ · 30 Spot Test · 12 Tự luận · 80 Flashcards · 101 ảnh',
+    description: 'Giáo trình ôn thi Y học Gia đình súc tích theo hệ thống Step-Up: chăm sóc dự phòng, tiếp cận triệu chứng thường gặp, bệnh lý các hệ cơ quan, sản phụ khoa, nhi khoa, da liễu và lão khoa.',
+    highlights: [
+      'Trọn bộ 18 chương (140 mục) 100% nội dung tiếng Việt kèm 101 hình ảnh – lưu đồ lâm sàng',
+      '90 câu MCQ ôn thi Y học Gia đình, 30 Spot Test hình ảnh & 12 Tự luận Rubric 10 điểm',
+      '55 Slide tóm tắt nhanh & 80 Flashcards thuật ngữ Y học Gia đình Anh–Việt'
+    ],
+    keywords: 'step up family medicine robert ellis y hoc gia dinh on thi noi tru',
+    app_type: 'zip',
+    price_vnd: 15000,
+    sort_order: 114
+  },
+  {
+    slug: 'step-up-medicine-6e-agabegi',
+    category_slug: 'noi-khoa',
+    title: 'Step-Up to Medicine — Nội khoa Tổng hợp (Ấn bản 6)',
+    short_title: 'Step-Up to Medicine 6e',
+    subtitle: 'Step-Up to Medicine, 6th Ed. (Agabegi, 2024) — 13 chương · 163 ảnh',
+    badge: 'Step-Up 6e · Agabegi (2024)',
+    accent: '#1e3a8a',
+    level: 'sau-dai-hoc',
+    stats: '13 chương · 190 mục · 66 slide · 110 MCQ · 36 Spot Test · 13 Tự luận · 100 Flashcards · 163 ảnh',
+    description: 'Cẩm nang ôn thi Nội khoa nổi tiếng Step-Up to Medicine Ấn bản 6 (2024): tim mạch, hô hấp, tiêu hóa, nội tiết, thần kinh, cơ xương khớp, thận – điện giải, huyết học, nhiễm khuẩn, ngoại trú và phụ lục X-quang/ECG.',
+    highlights: [
+      'Đọc trọn bộ 13 chương (190 mục) 100% nội dung tiếng Việt kèm 163 sơ đồ & hình ảnh X-quang/ECG',
+      '110 câu MCQ chuẩn Nội khoa, 36 Spot Test hình ảnh & 13 Tự luận Rubric 10 điểm',
+      '66 Slide bài giảng trọng tâm & 100 Flashcards thuật ngữ Nội khoa Anh–Việt'
+    ],
+    keywords: 'step up to medicine 6e agabegi 2024 noi khoa tong hop on thi',
+    app_type: 'zip',
+    is_featured: true,
+    price_vnd: 30000,
+    sort_order: 115
+  },
+  {
+    slug: 'focused-history-taking-osce-mccollum',
+    category_slug: 'noi-khoa',
+    title: 'Hướng dẫn Khai thác Bệnh sử Tập trung cho Kỳ thi OSCE (McCollum 2e)',
+    short_title: 'Bệnh sử Tập trung OSCE (McCollum)',
+    subtitle: 'The Easy Guide to Focused History Taking for OSCEs, 2nd Ed. — 12 chương',
+    badge: 'David McCollum · OSCE 2e',
+    accent: '#0369a1',
+    level: 'co-ban',
+    stats: '12 chương · 31 mục · 37 slide · 60 MCQ · 1 Spot Test · 12 Tự luận · 60 Flashcards',
+    description: 'Cẩm nang thực chiến khai thác bệnh sử có trọng tâm và nhận diện dấu hiệu cờ đỏ cho các trạm thi OSCE thuộc 12 chuyên khoa: nội khoa, tim mạch, hô hấp, tiêu hóa, thần kinh, ngoại khoa, sản phụ khoa, nhi và tâm thần.',
+    highlights: [
+      'Trọn bộ 12 chương (31 mục) 100% nội dung tiếng Việt hệ thống hóa câu hỏi khai thác bệnh sử theo triệu chứng',
+      '60 câu MCQ nhận diện cờ đỏ & lập luận bệnh sử, 12 tình huống Tự luận đóng vai OSCE Rubric 10 điểm',
+      '37 Slide tóm tắt trạm thi OSCE & 60 Flashcards thuật ngữ Khai thác Bệnh sử Anh–Việt'
+    ],
+    keywords: 'easy guide focused history taking osce david mccollum 2e hoi benh su co do',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 116
   }
 ];
 

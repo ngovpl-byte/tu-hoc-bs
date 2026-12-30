@@ -1,0 +1,659 @@
+[
+  {
+    "file": "img_001.jpg",
+    "width": 402,
+    "height": 534,
+    "chapter": "1",
+    "figureCode": "Hình 1.1",
+    "caption": "HÌNH 1.1 Paracelsus. (Nguồn: Wikimedia Commons (pub‑ (Bản quyền thuộc phạm vi công cộng) https://upload.wikimedia.org/wikipedia/commons/ thumb/4/4a/Paracelsus.jpg/640px‑Paracelsus.jpg.) các bệnh riêng lẻ (xem Hình 1.1).",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_002.jpg",
+    "width": 895,
+    "height": 926,
+    "chapter": "2",
+    "figureCode": "Hình 2.1",
+    "caption": "HÌNH 2.1. Tiến trình phát triển thuốc với bốn giai đoạn phê duyệt thuốc.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_003.jpg",
+    "width": 402,
+    "height": 335,
+    "chapter": "3",
+    "figureCode": "Hình 3.1",
+    "caption": "HÌNH 3.1 Màng sinh chất (màng tế bào).",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_004.jpg",
+    "width": 402,
+    "height": 655,
+    "chapter": "3",
+    "figureCode": "Hình 3.2",
+    "caption": "HÌNH 3.2 Bốn bước của dược động học.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_005.jpg",
+    "width": 732,
+    "height": 515,
+    "chapter": "3",
+    "figureCode": "Hình 3.3",
+    "caption": "HÌNH 3.3 Vận chuyển thụ động (khuếch tán).",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_006.jpg",
+    "width": 345,
+    "height": 368,
+    "chapter": "3",
+    "figureCode": "Hình 3.5",
+    "caption": "HÌNH 3.5 Hiệu ứng lượt đầu tiên.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_007.jpg",
+    "width": 832,
+    "height": 658,
+    "chapter": "3",
+    "figureCode": "Hình 3.6",
+    "caption": "HÌNH 3.6 Hàng rào máu não.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_008.jpg",
+    "width": 595,
+    "height": 620,
+    "chapter": "3",
+    "figureCode": "Hình 3.7",
+    "caption": "HÌNH 3.7 Cấu trúc của nephron.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_009.jpg",
+    "width": 482,
+    "height": 338,
+    "chapter": "3",
+    "figureCode": "Hình 3.8",
+    "caption": "HÌNH 3.8 Mối quan hệ liều lượng - đáp ứng của thuốc.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_010.jpg",
+    "width": 480,
+    "height": 341,
+    "chapter": "4",
+    "figureCode": "Hình 4.1",
+    "caption": "HÌNH 4.1 Tác dụng đối kháng, chủ vận và chủ vận một phần.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_011.jpg",
+    "width": 1002,
+    "height": 396,
+    "chapter": "6",
+    "figureCode": "Hình 6.1",
+    "caption": "HÌNH 6.1 Tác dụng gây quái thai.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_012.jpg",
+    "width": 1002,
+    "height": 447,
+    "chapter": "7",
+    "figureCode": "Hình 7.1",
+    "caption": "HÌNH 7.1 Cây hoa cúc La Mã.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_013.jpg",
+    "width": 807,
+    "height": 618,
+    "chapter": "7",
+    "figureCode": "Hình 7.2",
+    "caption": "HÌNH 7.2 Quế.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_014.jpg",
+    "width": 482,
+    "height": 438,
+    "chapter": "7",
+    "figureCode": "Hình 7.3",
+    "caption": "HÌNH 7.3 Rễ cây Dong Quai.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_015.jpg",
+    "width": 483,
+    "height": 484,
+    "chapter": "7",
+    "figureCode": "Hình 7.4",
+    "caption": "HÌNH 7.4 Cây cúc tím.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_016.jpg",
+    "width": 402,
+    "height": 459,
+    "chapter": "7",
+    "figureCode": "Hình 7.5",
+    "caption": "HÌNH 7.5 Củ tỏi.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_017.jpg",
+    "width": 1002,
+    "height": 458,
+    "chapter": "7",
+    "figureCode": "Hình 7.6",
+    "caption": "HÌNH 7.6 Củ gừng.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_018.jpg",
+    "width": 1002,
+    "height": 670,
+    "chapter": "7",
+    "figureCode": "Hình 7.7",
+    "caption": "HÌNH 7.7 Cây bạch quả.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_019.jpg",
+    "width": 483,
+    "height": 432,
+    "chapter": "7",
+    "figureCode": "Hình 7.8",
+    "caption": "HÌNH 7.8 Rễ nhân sâm.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_020.jpg",
+    "width": 402,
+    "height": 602,
+    "chapter": "7",
+    "figureCode": "Hình 7.9",
+    "caption": "HÌNH 7.9 Rễ cây hoàng liên.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_021.jpg",
+    "width": 1002,
+    "height": 669,
+    "chapter": "7",
+    "figureCode": "Hình 7.10",
+    "caption": "HÌNH 7.10 Cây Ma Hoàng.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_022.jpg",
+    "width": 1002,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình 7.11",
+    "caption": "HÌNH 7.11 Hạt cây kế sữa.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_023.jpg",
+    "width": 903,
+    "height": 605,
+    "chapter": "7",
+    "figureCode": "Hình 7.12",
+    "caption": "HÌNH 7.12 Quả cọ lùn.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_024.jpg",
+    "width": 1002,
+    "height": 671,
+    "chapter": "7",
+    "figureCode": "Hình 7.13",
+    "caption": "HÌNH 7.13 Cây Hypericum perforatum (cây St. John's wort).",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_025.jpg",
+    "width": 483,
+    "height": 471,
+    "chapter": "7",
+    "figureCode": "Hình 7.14",
+    "caption": "HÌNH 7.14 Rễ cây nữ lang.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_026.jpg",
+    "width": 721,
+    "height": 214,
+    "chapter": "8",
+    "figureCode": "Hình tr.88",
+    "caption": "Hình minh họa trang 88 — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_027.jpg",
+    "width": 857,
+    "height": 567,
+    "chapter": "9",
+    "figureCode": "Hình 9.2",
+    "caption": "HÌNH 9.2 Các đặc điểm quan trọng của bệnh Parkinson.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_028.jpg",
+    "width": 1002,
+    "height": 670,
+    "chapter": "10",
+    "figureCode": "Hình 10.1",
+    "caption": "HÌNH 10.1 Cây Atropa belladonna.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_029.jpg",
+    "width": 482,
+    "height": 362,
+    "chapter": "11",
+    "figureCode": "Hình 11.1",
+    "caption": "HÌNH 11.1 Cấu trúc của đồi thị, vùng dưới đồi và hệ thống limbic.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_030.jpg",
+    "width": 507,
+    "height": 294,
+    "chapter": "12",
+    "figureCode": "Hình 12.1",
+    "caption": "HÌNH 12.1 Tiêm thuốc gây tê thần kinh.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_031.jpg",
+    "width": 770,
+    "height": 432,
+    "chapter": "12",
+    "figureCode": "Hình 12.2",
+    "caption": "HÌNH 12.2 Gây tê ngoài màng cứng.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_032.jpg",
+    "width": 657,
+    "height": 245,
+    "chapter": "13",
+    "figureCode": "Hình 13.1",
+    "caption": "HÌNH 13.1 Xơ gan.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_033.jpg",
+    "width": 770,
+    "height": 769,
+    "chapter": "14",
+    "figureCode": "Hình 14.1",
+    "caption": "HÌNH 14.1 Cấu trúc của tim.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_034.jpg",
+    "width": 545,
+    "height": 542,
+    "chapter": "14",
+    "figureCode": "Hình tr.132",
+    "caption": "Hình minh họa trang 132 — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_035.jpg",
+    "width": 491,
+    "height": 454,
+    "chapter": "14",
+    "figureCode": "Hình 14.3",
+    "caption": "HÌNH 14.3 Hệ thống dẫn truyền tim.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_036.jpg",
+    "width": 808,
+    "height": 602,
+    "chapter": "14",
+    "figureCode": "Hình 14.4",
+    "caption": "HÌNH 14.4 Nhồi máu cơ tim.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_037.jpg",
+    "width": 1002,
+    "height": 664,
+    "chapter": "15",
+    "figureCode": "Hình 15.1",
+    "caption": "HÌNH 15.1 Xơ vữa động mạch.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_038.jpg",
+    "width": 720,
+    "height": 548,
+    "chapter": "16",
+    "figureCode": "Hình 16.1",
+    "caption": "HÌNH 16.1 Các cơ quan thường bị ảnh hưởng bởi tăng huyết áp.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_039.jpg",
+    "width": 732,
+    "height": 538,
+    "chapter": "17",
+    "figureCode": "Hình 17.1",
+    "caption": "HÌNH 17.1 Điện tâm đồ bình thường.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_040.jpg",
+    "width": 829,
+    "height": 1100,
+    "chapter": "17",
+    "figureCode": "Hình 17.2",
+    "caption": "HÌNH 17.2 Các loại rối loạn nhịp nhanh thất khác nhau.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_041.jpg",
+    "width": 1002,
+    "height": 523,
+    "chapter": "18",
+    "figureCode": "Hình 18.1",
+    "caption": "HÌNH 18.1 Sự hình thành huyết khối.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_042.jpg",
+    "width": 1002,
+    "height": 694,
+    "chapter": "18",
+    "figureCode": "Hình 18.2",
+    "caption": "HÌNH 18.2 Cơ chế hoạt động của heparin.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_043.jpg",
+    "width": 1002,
+    "height": 685,
+    "chapter": "19",
+    "figureCode": "Hình 19.1",
+    "caption": "HÌNH 19.1 Quá trình tạo máu.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_044.jpg",
+    "width": 670,
+    "height": 623,
+    "chapter": "20",
+    "figureCode": "Hình 20.1",
+    "caption": "HÌNH 20.1 Tác dụng của hormone tuyến yên.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_045.jpg",
+    "width": 958,
+    "height": 332,
+    "chapter": "20",
+    "figureCode": "Hình 20.2",
+    "caption": "HÌNH 20.2 Các cấu trúc liên quan đến sự giải phóng hormone tuyến giáp.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_046.jpg",
+    "width": 482,
+    "height": 332,
+    "chapter": "20",
+    "figureCode": "Hình 20.3",
+    "caption": "HÌNH 20.3 Vỏ và tủy thượng thận.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_047.jpg",
+    "width": 1002,
+    "height": 375,
+    "chapter": "20",
+    "figureCode": "Hình 20.4",
+    "caption": "HÌNH 20.4 Sự thay đổi nội tiết tố và các sự kiện của chu kỳ kinh nguyệt.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_048.jpg",
+    "width": 482,
+    "height": 631,
+    "chapter": "20",
+    "figureCode": "Hình 20.5",
+    "caption": "HÌNH 20.5 Trục hạ đồi-tuyến yên-tuyến sinh dục ở nam giới.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_049.jpg",
+    "width": 1002,
+    "height": 494,
+    "chapter": "21",
+    "figureCode": "Hình 21.1",
+    "caption": "HÌNH 21.1 Tế bào tuyến tụy.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_050.jpg",
+    "width": 494,
+    "height": 233,
+    "chapter": "22",
+    "figureCode": "Hình 22.1",
+    "caption": "HÌNH 22.1 Sinh lý đường hô hấp dưới.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_051.jpg",
+    "width": 483,
+    "height": 483,
+    "chapter": "22",
+    "figureCode": "Hình 22.2",
+    "caption": "HÌNH 22.2 Ống tiêm tự động EpiPen.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_052.jpg",
+    "width": 482,
+    "height": 327,
+    "chapter": "22",
+    "figureCode": "Hình 22.3",
+    "caption": "HÌNH 22.3 Bình xịt định liều (MDI).",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_053.jpg",
+    "width": 402,
+    "height": 531,
+    "chapter": "22",
+    "figureCode": "Hình 22.4",
+    "caption": "HÌNH 22.4 Một máy phun sương.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_054.jpg",
+    "width": 620,
+    "height": 646,
+    "chapter": "23",
+    "figureCode": "Hình 23.1",
+    "caption": "HÌNH 23.1 Cấu trúc của nephron.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_055.jpg",
+    "width": 607,
+    "height": 468,
+    "chapter": "23",
+    "figureCode": "Hình 23.2",
+    "caption": "HÌNH 23.2 Ống lượn xa, điểm đặc và các cấu trúc xung quanh.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_056.jpg",
+    "width": 1002,
+    "height": 670,
+    "chapter": "23",
+    "figureCode": "Hình 23.3",
+    "caption": "HÌNH 23.3 Bệnh thận đa nang.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_057.jpg",
+    "width": 500,
+    "height": 730,
+    "chapter": "24",
+    "figureCode": "Hình 24.1",
+    "caption": "HÌNH 24.1 Hệ tiêu hóa.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_058.jpg",
+    "width": 503,
+    "height": 453,
+    "chapter": "24",
+    "figureCode": "Hình 24.2",
+    "caption": "HÌNH 24.2 Các lớp cơ trơn trong dạ dày.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_059.jpg",
+    "width": 496,
+    "height": 532,
+    "chapter": "24",
+    "figureCode": "Hình 24.3",
+    "caption": "HÌNH 24.3 Ruột già.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_060.jpg",
+    "width": 1002,
+    "height": 474,
+    "chapter": "24",
+    "figureCode": "Hình 24.4",
+    "caption": "HÌNH 24.4 Cấu trúc giải phẫu bên trong của gan, bao gồm cả hệ thống tĩnh mạch cửa gan.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_061.jpg",
+    "width": 907,
+    "height": 1026,
+    "chapter": "25",
+    "figureCode": "Hình 25.1",
+    "caption": "HÌNH 25.1 Cấu trúc xương.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_062.jpg",
+    "width": 657,
+    "height": 741,
+    "chapter": "25",
+    "figureCode": "Hình 25.2",
+    "caption": "HÌNH 25.2 Bàn tay bị ảnh hưởng bởi viêm khớp dạng thấp.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_063.jpg",
+    "width": 402,
+    "height": 510,
+    "chapter": "25",
+    "figureCode": "Hình 25.3",
+    "caption": "HÌNH 25.3 Một khối u tophus cho thấy bệnh gút tiến triển.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_064.jpg",
+    "width": 945,
+    "height": 829,
+    "chapter": "26",
+    "figureCode": "Hình 26.1",
+    "caption": "HÌNH 26.1 Các khớp thần kinh cơ.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_065.jpg",
+    "width": 721,
+    "height": 215,
+    "chapter": "26",
+    "figureCode": "Hình tr.226",
+    "caption": "Hình minh họa trang 226 — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_066.jpg",
+    "width": 952,
+    "height": 610,
+    "chapter": "28",
+    "figureCode": "Hình 28.1",
+    "caption": "HÌNH 28.1 Cây thuốc phiện.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_067.jpg",
+    "width": 502,
+    "height": 423,
+    "chapter": "28",
+    "figureCode": "Hình 28.2",
+    "caption": "HÌNH 28.2 Phân loại opioid theo cơ chế tác dụng.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_068.jpg",
+    "width": 1002,
+    "height": 1011,
+    "chapter": "29",
+    "figureCode": "Hình 29.1",
+    "caption": "HÌNH 29.1 Chu kỳ tế bào.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_069.jpg",
+    "width": 482,
+    "height": 322,
+    "chapter": "30",
+    "figureCode": "Hình 30.1",
+    "caption": "HÌNH 30.1 Bệnh nhuyễn sừng.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_070.jpg",
+    "width": 395,
+    "height": 364,
+    "chapter": "30",
+    "figureCode": "Hình 30.2",
+    "caption": "HÌNH 30.2 Bệnh còi xương ở trẻ em.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_071.jpg",
+    "width": 482,
+    "height": 323,
+    "chapter": "32",
+    "figureCode": "Hình 32.1",
+    "caption": "HÌNH 32.1 Virus HIV.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_072.jpg",
+    "width": 1002,
+    "height": 671,
+    "chapter": "32",
+    "figureCode": "Hình 32.2",
+    "caption": "HÌNH 32.2 Các tổn thương do bệnh thủy đậu.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  },
+  {
+    "file": "img_073.jpg",
+    "width": 483,
+    "height": 313,
+    "chapter": "32",
+    "figureCode": "Hình 32.3",
+    "caption": "HÌNH 32.3 Virus gây u nhú ở người.",
+    "source": "Tài liệu dịch tiếng Việt — Nguyên lý Dược lý học Lâm sàng (Jahangir Moini 2026)."
+  }
+]
