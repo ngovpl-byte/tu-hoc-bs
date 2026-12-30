@@ -13,8 +13,9 @@ import io
 import json
 import re
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageStat
 import pdfplumber
+import pypdfium2 as pdfium
 from pypdf import PdfReader
 
 VI_PDF = Path(
@@ -368,16 +369,9 @@ def extract_captions_and_body(lines: list[dict]) -> tuple[list[dict], list[dict]
 
 
 def match_manifest_images_to_bboxes(mf_imgs: list[dict], vpg, ppg) -> list[dict]:
-    """Match manifest images (extracted via pypdf) to pdfplumber bounding boxes."""
+    """Match manifest images to pdfplumber bounding boxes."""
     if not mf_imgs:
         return []
-    pypdf_sizes = []
-    for im in vpg.images:
-        try:
-            with Image.open(io.BytesIO(im.data)) as pim:
-                pypdf_sizes.append(pim.size)
-        except Exception:
-            pypdf_sizes.append((0, 0))
 
     pl_boxes = []
     for im in ppg.images:
@@ -448,53 +442,62 @@ def parse_panel_texts(full_cap: str) -> dict[str, str]:
     return panels
 
 
-def assign_spatial_captions(imgs_with_boxes: list[dict], captions: list[dict], pno: int, ch_id: str, fallback_heading: str) -> list[dict]:
-    """Spatially match every image on a page to its exact Hình X.Y caption and build rich panel captions."""
+def assign_spatial_captions(imgs_with_boxes: list[dict], captions: list[dict], pno: int, ch_id: str, fallback_heading: str) -> tuple[list[dict], set[str]]:
+    """Spatially match every raster image (with vertical-stack clustering) to its exact Hình X.Y caption."""
     if not imgs_with_boxes:
-        return []
+        return [], set()
 
     if pno in EXPLICIT_PAGE_CAPTIONS and not captions:
         fc, txt = EXPLICIT_PAGE_CAPTIONS[pno]
         captions = [{"figureCode": fc, "text": txt, "x_pl": 80.0, "top_pl": 400.0, "col": 0}]
 
-    # Match each image to best caption
+    # Cluster vertically adjacent same-column raster images into stacks before matching
+    sorted_by_pos = sorted(imgs_with_boxes, key=lambda im: (im["x0"], im["top"]))
+    clusters: list[list[dict]] = []
+    for im in sorted_by_pos:
+        placed = False
+        for cl in clusters:
+            last = cl[-1]
+            if abs(im["x0"] - last["x0"]) <= 35.0 and -15.0 <= (im["top"] - last["bottom"]) <= 24.0:
+                cl.append(im)
+                placed = True
+                break
+        if not placed:
+            clusters.append([im])
+
     assigned = []
-    for im in imgs_with_boxes:
-        ix0, itop, ix1, ibot = im["x0"], im["top"], im["x1"], im["bottom"]
-        icx = (ix0 + ix1) / 2.0
-        icy = (itop + ibot) / 2.0
+    matched_fcs = set()
+    for cl in clusters:
+        cx0 = min(im["x0"] for im in cl)
+        cx1 = max(im["x1"] for im in cl)
+        ctop_box = min(im["top"] for im in cl)
+        cbot = max(im["bottom"] for im in cl)
+        cicy = (ctop_box + cbot) / 2.0
 
         best_cap = None
         best_score = 1e9
         for cap in captions:
             cx, ctop = cap["x_pl"], cap["top_pl"]
-            # Horizontal alignment: caption x near image x0 or within image span
-            if ix0 - 35 <= cx <= ix1 + 35:
-                dx = 0.0
-            else:
-                dx = min(abs(cx - ix0), abs(cx - ix1))
-
-            # Vertical relation:
-            # Case 1: caption below image (most common)
-            if ibot - 18 <= ctop <= ibot + 320:
-                dy = max(0.0, ctop - ibot)
+            dx = 0.0 if (cx0 - 35 <= cx <= cx1 + 35) else min(abs(cx - cx0), abs(cx - cx1))
+            if cbot - 18 <= ctop <= cbot + 320:
+                dy = max(0.0, ctop - cbot)
                 score = dy + dx * 1.4
-            # Case 2: caption directly beside image (top within image vertical band)
-            elif itop - 25 <= ctop <= ibot + 25 and dx <= 220:
-                score = 35.0 + dx * 0.9 + abs(ctop - icy) * 0.25
-            # Case 3: caption slightly above image
-            elif itop - 90 <= ctop < itop:
-                score = (itop - ctop) * 1.5 + dx * 1.5 + 80.0
+            elif ctop_box - 25 <= ctop <= cbot + 25 and dx <= 220:
+                score = 35.0 + dx * 0.9 + abs(ctop - cicy) * 0.25
+            elif ctop < ctop_box:
+                score = (ctop_box - ctop) + dx * 1.5 + 900.0
             else:
-                score = abs(ctop - icy) + dx * 2.0 + 400.0
+                score = abs(ctop - cicy) + dx * 2.0 + 950.0
 
             if score < best_score:
                 best_score = score
                 best_cap = cap
 
-        assigned.append((im, best_cap))
+        for im in cl:
+            assigned.append((im, best_cap))
+            if best_cap:
+                matched_fcs.add(best_cap["figureCode"])
 
-    # Group by caption figureCode to assign (a), (b), (c)... in visual reading order
     groups: dict[str, list[dict]] = {}
     for im, cap in assigned:
         key = cap["figureCode"] if cap else f"__NONE_{pno}"
@@ -506,11 +509,10 @@ def assign_spatial_captions(imgs_with_boxes: list[dict], captions: list[dict], p
         k = len(pair_list)
         cap_obj = pair_list[0][1]
         if cap_obj is None:
-            for idx_p, (im, _) in enumerate(pair_list):
-                fc = f"Hình tr.{pno}"
+            for im, _ in pair_list:
                 final_imgs.append({
                     **im,
-                    "figureCode": fc,
+                    "figureCode": f"Hình tr.{pno}",
                     "caption": f"Minh họa {fallback_heading.lower()} (tr.{pno}).",
                 })
             continue
@@ -543,10 +545,131 @@ def assign_spatial_captions(imgs_with_boxes: list[dict], captions: list[dict], p
                     "caption": rich_cap,
                 })
 
-    # Sort all images on page in visual reading order (col, top, x0)
     gutter = 310.0
     final_imgs.sort(key=lambda im: (0 if ((im["x0"] + im["x1"]) / 2.0) < gutter else 1, im["top"], im["x0"]))
-    return final_imgs
+    return final_imgs, matched_fcs
+
+
+def render_missing_vector_figures(
+    pno: int,
+    ch_id: str,
+    ppg,
+    pdfium_doc,
+    unmatched_caps: list[dict],
+    kept_rasters: list[dict],
+) -> list[dict]:
+    """Detect outer figure border rects for unmatched Hình X.Y captions and crop via pypdfium2."""
+    if not unmatched_caps:
+        return []
+    cx0, cy0, cx1, cy1 = [float(v) for v in ppg.cropbox]
+    mb_y1 = float(ppg.mediabox[3])
+    top_crop_offset = mb_y1 - float(ppg.cropbox[3])
+
+    raw_rects = []
+    for r in ppg.rects:
+        w = float(r["x1"] - r["x0"])
+        h = float(r["bottom"] - r["top"])
+        if w >= 90 and h >= 70 and r["x0"] >= cx0 + 8 and r["x1"] <= cx1 - 8 and w < 560:
+            raw_rects.append({
+                "x0": float(r["x0"]),
+                "top": float(r["top"]),
+                "x1": float(r["x1"]),
+                "bottom": float(r["bottom"]),
+                "area": w * h,
+            })
+
+    # Keep only outer rects (not nested inside a larger candidate rect) and not overlapping kept rasters >45%
+    outer_rects = []
+    for i, r in enumerate(raw_rects):
+        nested = False
+        for j, o in enumerate(raw_rects):
+            if i != j and o["area"] > r["area"] * 1.05:
+                if o["x0"] - 3 <= r["x0"] and r["x1"] <= o["x1"] + 3 and o["top"] - 3 <= r["top"] and r["bottom"] <= o["bottom"] + 3:
+                    nested = True
+                    break
+        if nested:
+            continue
+        overlaps_raster = False
+        for kr in kept_rasters:
+            ix0 = max(r["x0"], kr["x0"])
+            iy0 = max(r["top"], kr["top"])
+            ix1 = min(r["x1"], kr["x1"])
+            iy1 = min(r["bottom"], kr["bottom"])
+            if ix1 > ix0 and iy1 > iy0:
+                inter = (ix1 - ix0) * (iy1 - iy0)
+                if inter / max(r["area"], 1.0) > 0.45 or inter / max((kr["x1"] - kr["x0"]) * (kr["bottom"] - kr["top"]), 1.0) > 0.45:
+                    overlaps_raster = True
+                    break
+        if not overlaps_raster:
+            outer_rects.append({**r, "used": False})
+
+    if not outer_rects:
+        return []
+
+    matches = []
+    for cap in unmatched_caps:
+        cx, ctop = cap["x_pl"], cap["top_pl"]
+        best_r = None
+        best_sc = 1e9
+        for r in outer_rects:
+            if r["used"]:
+                continue
+            dx = 0.0 if (r["x0"] - 35 <= cx <= r["x1"] + 35) else min(abs(cx - r["x0"]), abs(cx - r["x1"]))
+            if r["bottom"] - 28 <= ctop <= r["bottom"] + 160:
+                sc = max(0.0, ctop - r["bottom"]) + dx * 1.4
+            elif r["top"] - 25 <= ctop <= r["bottom"] + 25 and dx <= 180:
+                sc = 40.0 + dx * 0.9 + abs(ctop - (r["top"] + r["bottom"]) / 2.0) * 0.25
+            else:
+                continue
+            if sc < best_sc:
+                best_sc = sc
+                best_r = r
+        if best_r is not None:
+            best_r["used"] = True
+            matches.append((cap, best_r))
+
+    if not matches:
+        return []
+
+    scale = 2.0
+    bm = pdfium_doc[pno - 1].render(scale=scale)
+    page_img = bm.to_pil().convert("RGB")
+    W, H = page_img.size
+
+    rendered = []
+    for idx_m, (cap, r) in enumerate(matches, 1):
+        px0 = max(0, int((r["x0"] - cx0) * scale) - 4)
+        py0 = max(0, int((r["top"] - top_crop_offset) * scale) - 4)
+        px1 = min(W, int((r["x1"] - cx0) * scale) + 4)
+        py1 = min(H, int((r["bottom"] - top_crop_offset) * scale) + 4)
+        if px1 - px0 < 160 or py1 - py0 < 120:
+            continue
+        crop = page_img.crop((px0, py0, px1, py1))
+        st = ImageStat.Stat(crop.resize((80, 80)))
+        if sum(st.stddev) / 3.0 < 14.0:
+            continue
+        cw, ch_px = crop.size
+        if max(cw, ch_px) > 1200:
+            s_ratio = 1200.0 / max(cw, ch_px)
+            crop = crop.resize((int(cw * s_ratio), int(ch_px * s_ratio)), Image.Resampling.LANCZOS)
+            cw, ch_px = crop.size
+        fig_slug = re.sub(r"[^0-9]+", "_", cap["figureCode"]).strip("_")
+        fname = f"vec_{fig_slug}.jpg"
+        if (IMG_DIR / fname).exists():
+            fname = f"vec_{fig_slug}_p{pno}_{idx_m}.jpg"
+        crop.save(IMG_DIR / fname, "JPEG", quality=86, optimize=True)
+        rendered.append({
+            "file": fname,
+            "width": cw,
+            "height": ch_px,
+            "x0": r["x0"],
+            "top": r["top"],
+            "x1": r["x1"],
+            "bottom": r["bottom"],
+            "figureCode": cap["figureCode"],
+            "caption": cap["text"],
+        })
+    return rendered
 
 
 def deduplicate_chapter_sections(cid: str, sections: list[dict]) -> list[dict]:
@@ -637,7 +760,7 @@ def deduplicate_chapter_sections(cid: str, sections: list[dict]) -> list[dict]:
     return sections
 
 
-def process_chapter(spec, reader: PdfReader, pl_pdf, page_images: dict[int, list[dict]]):
+def process_chapter(spec, reader: PdfReader, pl_pdf, pdfium_doc, page_images: dict[int, list[dict]]):
     cid, part_name, ch_title, en_title, p1, p2 = spec
     events = []
     total_dropped_vn = 0
@@ -768,10 +891,13 @@ def process_chapter(spec, reader: PdfReader, pl_pdf, page_images: dict[int, list
                 break
         raw_imgs = page_images.get(pno, [])
         imgs_boxed = match_manifest_images_to_bboxes(raw_imgs, vpg, ppg)
-        matched_imgs = assign_spatial_captions(imgs_boxed, captions, pno, cid, active_heading)
+        matched_imgs, matched_fcs = assign_spatial_captions(imgs_boxed, captions, pno, cid, active_heading)
+        unmatched_caps = [c for c in captions if c["figureCode"] not in matched_fcs]
+        vec_imgs = render_missing_vector_figures(pno, cid, ppg, pdfium_doc, unmatched_caps, imgs_boxed)
+        all_page_imgs = matched_imgs + vec_imgs
 
         gutter_pl = 310.0
-        for im in matched_imgs:
+        for im in all_page_imgs:
             im_col = 0 if ((im["x0"] + im["x1"]) / 2.0) < gutter_pl else 1
             im_obj = {
                 "type": "image",
@@ -876,40 +1002,72 @@ def process_chapter(spec, reader: PdfReader, pl_pdf, page_images: dict[int, list
     }, total_dropped_vn
 
 
+def is_blank_grey_box(img_path: Path) -> bool:
+    if not img_path.exists():
+        return True
+    try:
+        with Image.open(img_path) as im:
+            rgb = im.convert("RGB")
+            w, h = rgb.size
+            crop = rgb.crop((int(w * 0.2), int(h * 0.2), int(w * 0.8), int(h * 0.8)))
+            inner_std = sum(ImageStat.Stat(crop).stddev) / 3.0
+            sm = rgb.resize((64, 64))
+            px = list(sm.get_flattened_data()) if hasattr(sm, "get_flattened_data") else list(sm.getdata())
+            sat = sum(1 for r, g, b in px if max(r, g, b) - min(r, g, b) > 18) / len(px)
+            return inner_std < 8.0 or (sat < 0.02 and inner_std < 18.0)
+    except Exception:
+        return True
+
+
 def main():
     assert VI_PDF.exists(), f"Missing PDF: {VI_PDF}"
+    # Clean any previously rendered vec_*.jpg before regenerating
+    for old_vec in IMG_DIR.glob("vec_*.jpg"):
+        old_vec.unlink()
+
     old_manifest = json.loads((IMG_DIR / "manifest.json").read_text(encoding="utf-8"))
     page_images: dict[int, list[dict]] = {}
     removed_qr = 0
+    removed_blank = []
     for item in old_manifest:
+        if item["file"].startswith("vec_"):
+            continue
         m = re.search(r"tr\.(\d+)", item.get("figureCode", "")) or re.search(r"tr\.(\d+)", item.get("caption", ""))
         pno = int(item.get("page") or (m.group(1) if m else 0))
+        fp = IMG_DIR / item["file"]
         if pno >= 331 or (1 <= pno < 10):
-            fp = IMG_DIR / item["file"]
             if fp.exists():
                 fp.unlink()
             continue
-        # Remove QR-code images on video-clip pages (200x200 B&W squares)
         w, h = item.get("width", 0), item.get("height", 0)
         if pno in QR_VIDEO_PAGES and abs(w - h) <= 6 and 170 <= w <= 240:
-            fp = IMG_DIR / item["file"]
             if fp.exists():
                 fp.unlink()
                 removed_qr += 1
             continue
+        if is_blank_grey_box(fp):
+            if fp.exists():
+                fp.unlink()
+            removed_blank.append((item["file"], pno))
+            continue
         if pno > 0:
             page_images.setdefault(pno, []).append(item)
 
-    print(f"Loaded {len(old_manifest)} manifest entries; removed {removed_qr} QR-code images.", flush=True)
+    print(
+        f"Loaded {len(old_manifest)} manifest entries; removed {removed_qr} QR-code images and "
+        f"{len(removed_blank)} blank grey boxes: {removed_blank}",
+        flush=True,
+    )
 
     reader = PdfReader(str(VI_PDF))
+    pdfium_doc = pdfium.PdfDocument(str(VI_PDF))
     chapters = []
     new_manifest = []
     ctx_chapters = []
 
     with pdfplumber.open(str(VI_PDF)) as pl_pdf:
         for spec in CHAPTER_SPECS:
-            ch_obj, dropped_vn = process_chapter(spec, reader, pl_pdf, page_images)
+            ch_obj, dropped_vn = process_chapter(spec, reader, pl_pdf, pdfium_doc, page_images)
             chapters.append(ch_obj)
             ch_chars = 0
             ch_imgs = []
@@ -949,6 +1107,7 @@ def main():
                 "excerpts": excerpts[:18],
             })
 
+    pdfium_doc.close()
     quick_topics = [
         {"label": "Ch.1 Cơ sở vật chất", "ch": "1"},
         {"label": "Ch.3 Kiểm soát nhiễm trùng", "ch": "3"},

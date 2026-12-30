@@ -2,7 +2,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1_1",
     "chapter": "1",
-    "imageFile": "img_012.jpg",
+    "imageFile": "vec_1_14.jpg",
     "originalFigureCode": "Hình 1.14",
     "pageRef": "tr.14",
     "clinicalStem": "Trong phòng tiểu phẫu, bác sĩ chuẩn bị bộ phụ kiện đầu dây bạch kim gắn vào thiết bị cầm máu hoạt động hoàn toàn bằng nhiệt để xử trí chảy máu sau nạo tổn thương và đốt các mạch máu nhỏ.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1_3",
     "chapter": "1",
-    "imageFile": "img_038.jpg",
+    "imageFile": "img_041.jpg",
     "originalFigureCode": "Hình 1.34",
     "pageRef": "tr.21",
     "clinicalStem": "Trước khi rạch da tạo hình vùng mặt đòi hỏi các đường cong tinh xảo, phẫu thuật viên so sánh ba loại tay cầm dụng cụ rạch trên bàn mổ.",
@@ -382,7 +382,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9_4",
     "chapter": "9",
-    "imageFile": "img_163.jpg",
+    "imageFile": "vec_9_57.jpg",
     "originalFigureCode": "Hình 9.57",
     "pageRef": "tr.137",
     "clinicalStem": "Một bệnh nhân cao tuổi có mảng da dày lên, hơi nhợt nhạt, ranh giới rất mờ ở vùng mặt tồn tại kéo dài, không có hình thái cục bóng ngọc hay giãn mao mạch rõ.",
@@ -402,7 +402,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9_5",
     "chapter": "9",
-    "imageFile": "img_170.jpg",
+    "imageFile": "vec_9_65.jpg",
     "originalFigureCode": "Hình 9.65",
     "pageRef": "tr.140",
     "clinicalStem": "Sơ đồ mô học minh họa cách bác sĩ giải phẫu bệnh đánh giá mức độ xâm lấn theo chiều sâu của một khối u ác tính tế bào hắc tố trên tiêu bản cắt trọn.",
@@ -442,7 +442,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10_1",
     "chapter": "10",
-    "imageFile": "img_182.jpg",
+    "imageFile": "img_181.jpg",
     "originalFigureCode": "Hình 10.6",
     "pageRef": "tr.153",
     "clinicalStem": "Bệnh nhân nữ có một sẩn trung bì chắc ở cẳng chân được bác sĩ thăm khám bằng mắt thường (a) và dụng cụ phóng đại ánh sáng phân cực tiếp xúc da (b).",
@@ -462,7 +462,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10_2",
     "chapter": "10",
-    "imageFile": "img_183.jpg",
+    "imageFile": "vec_10_12.jpg",
     "originalFigureCode": "Hình 10.12",
     "pageRef": "tr.155",
     "clinicalStem": "Bệnh nhân đến khám vì một dát-sẩn sắc tố không đều mới thay đổi màu sắc, được chụp ảnh lâm sàng (a) và ảnh phóng đại soi da (b).",
@@ -482,7 +482,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_11_1",
     "chapter": "11",
-    "imageFile": "img_190.jpg",
+    "imageFile": "vec_11_4.jpg",
     "originalFigureCode": "Hình 11.4",
     "pageRef": "tr.159",
     "clinicalStem": "Hình vẽ giải phẫu minh họa đường đi (a) và thiết diện cắt ngang (b) tại vùng cổ tay của cấu trúc dây thần kinh liên quan đến triệu chứng tê bì bàn tay về đêm.",
@@ -942,7 +942,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_26_1",
     "chapter": "26",
-    "imageFile": "img_661.jpg",
+    "imageFile": "vec_26_3.jpg",
     "originalFigureCode": "Hình 26.3",
     "pageRef": "tr.320",
     "clinicalStem": "Ảnh chụp một thiết bị năng lượng thường dùng trong phòng tiểu phẫu da liễu, gồm thân máy chính có núm chọn chế độ, tay cầm điện cực màu đen và một tấm phẳng màu trắng nối dây dẫn.",

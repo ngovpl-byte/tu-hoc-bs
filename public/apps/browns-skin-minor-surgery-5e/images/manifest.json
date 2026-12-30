@@ -10,6 +10,16 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_1_2.jpg",
+    "width": 697,
+    "height": 597,
+    "page": 11,
+    "chapter": "1",
+    "figureCode": "Hình 1.2",
+    "caption": "Hình 1.2 Sơ đồ mặt bằng gợi ý. 1. Vị trí cửa sổ khả dụng 2. Khu kỹ thuật",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_002.jpg",
     "width": 223,
     "height": 189,
@@ -130,6 +140,16 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_1_14.jpg",
+    "width": 458,
+    "height": 258,
+    "page": 15,
+    "chapter": "1",
+    "figureCode": "Hình 1.14",
+    "caption": "Hình 1.14 Ví dụ các đầu đốt.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_014.jpg",
     "width": 307,
     "height": 264,
@@ -205,8 +225,8 @@
     "height": 214,
     "page": 18,
     "chapter": "1",
-    "figureCode": "Hình 1.20a",
-    "caption": "Hình 1.20 (Ảnh 1/2): Chi tiết ngàm kìm kẹp kim/chỉ Kilner.",
+    "figureCode": "Hình 1.20",
+    "caption": "Hình 1.20 Chi tiết ngàm kìm kẹp kim/chỉ Kilner.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -215,8 +235,8 @@
     "height": 264,
     "page": 18,
     "chapter": "1",
-    "figureCode": "Hình 1.20b",
-    "caption": "Hình 1.20 (Ảnh 2/2): Chi tiết ngàm kìm kẹp kim/chỉ Kilner.",
+    "figureCode": "Hình 1.21a",
+    "caption": "Hình 1.21 (a): Kìm kẹp kim Crile–Wood — [(a) Kìm kẹp kim Crile–Wood. (b) Cận cảnh ngàm phủ tungsten carbide.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -225,8 +245,8 @@
     "height": 240,
     "page": 18,
     "chapter": "1",
-    "figureCode": "Hình 1.21",
-    "caption": "Hình 1.21 (a) Kìm kẹp kim Crile–Wood. (b) Cận cảnh ngàm phủ tungsten carbide.",
+    "figureCode": "Hình 1.21b",
+    "caption": "Hình 1.21 (b): Cận cảnh ngàm phủ tungsten carbide — [(a) Kìm kẹp kim Crile–Wood. (b) Cận cảnh ngàm phủ tungsten carbide.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -247,6 +267,16 @@
     "chapter": "1",
     "figureCode": "Hình 1.23",
     "caption": "Hình 1.23 Kìm kẹp kim và kéo Gillies.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_1_24.jpg",
+    "width": 298,
+    "height": 305,
+    "page": 19,
+    "chapter": "1",
+    "figureCode": "Hình 1.24",
+    "caption": "Hình 1.24 Sự khác biệt giữa kẹp phẫu tích (a) có mấu và (b) không mấu.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -365,8 +395,8 @@
     "height": 262,
     "page": 22,
     "chapter": "1",
-    "figureCode": "Hình 1.33",
-    "caption": "Hình 1.33 Cách tự làm móc da.",
+    "figureCode": "Hình 1.35a",
+    "caption": "Hình 1.35 (Ảnh 1/4): Dao mổ dùng một lần có lưỡi liền cán. Trên: số 22; dưới: số 15.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -375,8 +405,8 @@
     "height": 262,
     "page": 22,
     "chapter": "1",
-    "figureCode": "Hình 1.34b",
-    "caption": "Hình 1.34 (Ảnh 2/2): Cán dao mổ. Trên: cán Beaver tròn cỡ 3; giữa: cán Bard–Parker cỡ 3 (dùng cho lưỡi số 15 và 11); dưới: cán Bard–Parker cỡ 4 (dùng cho lưỡi số 20 và 22).",
+    "figureCode": "Hình 1.35b",
+    "caption": "Hình 1.35 (Ảnh 2/4): Dao mổ dùng một lần có lưỡi liền cán. Trên: số 22; dưới: số 15.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -385,8 +415,8 @@
     "height": 237,
     "page": 22,
     "chapter": "1",
-    "figureCode": "Hình 1.35a",
-    "caption": "Hình 1.35 (Ảnh 1/2): Dao mổ dùng một lần có lưỡi liền cán. Trên: số 22; dưới: số 15.",
+    "figureCode": "Hình 1.35c",
+    "caption": "Hình 1.35 (Ảnh 3/4): Dao mổ dùng một lần có lưỡi liền cán. Trên: số 22; dưới: số 15.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -395,8 +425,8 @@
     "height": 314,
     "page": 22,
     "chapter": "1",
-    "figureCode": "Hình 1.34a",
-    "caption": "Hình 1.34 (Ảnh 1/2): Cán dao mổ. Trên: cán Beaver tròn cỡ 3; giữa: cán Bard–Parker cỡ 3 (dùng cho lưỡi số 15 và 11); dưới: cán Bard–Parker cỡ 4 (dùng cho lưỡi số 20 và 22).",
+    "figureCode": "Hình 1.34",
+    "caption": "Hình 1.34 Cán dao mổ. Trên: cán Beaver tròn cỡ 3; giữa: cán Bard–Parker cỡ 3 (dùng cho lưỡi số 15 và 11); dưới: cán Bard–Parker cỡ 4 (dùng cho lưỡi số 20 và 22).",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -405,8 +435,8 @@
     "height": 167,
     "page": 22,
     "chapter": "1",
-    "figureCode": "Hình 1.35b",
-    "caption": "Hình 1.35 (Ảnh 2/2): Dao mổ dùng một lần có lưỡi liền cán. Trên: số 22; dưới: số 15.",
+    "figureCode": "Hình 1.35d",
+    "caption": "Hình 1.35 (Ảnh 4/4): Dao mổ dùng một lần có lưỡi liền cán. Trên: số 22; dưới: số 15.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -460,9 +490,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_048.jpg",
-    "width": 216,
-    "height": 153,
+    "file": "img_051.jpg",
+    "width": 471,
+    "height": 337,
     "page": 24,
     "chapter": "1",
     "figureCode": "Hình 1.39b",
@@ -470,9 +500,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_047.jpg",
-    "width": 471,
-    "height": 337,
+    "file": "img_048.jpg",
+    "width": 216,
+    "height": 153,
     "page": 24,
     "chapter": "1",
     "figureCode": "Hình 1.39a",
@@ -486,7 +516,7 @@
     "page": 24,
     "chapter": "1",
     "figureCode": "Hình 1.39c",
-    "caption": "Hình 1.39 (Ảnh 3/4): (a) Thìa nạo dùng một lần; (b) chi tiết lưỡi.",
+    "caption": "Hình 1.39 (Ảnh 3/3): (a) Thìa nạo dùng một lần; (b) chi tiết lưỡi.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -495,18 +525,18 @@
     "height": 337,
     "page": 24,
     "chapter": "1",
-    "figureCode": "Hình 1.39d",
-    "caption": "Hình 1.39 (Ảnh 4/4): (a) Thìa nạo dùng một lần; (b) chi tiết lưỡi.",
+    "figureCode": "Hình 1.40a",
+    "caption": "Hình 1.40 (a): Một số dụng cụ sinh thiết bấm — [(a,b) Một số dụng cụ sinh thiết bấm. (c) VisiPunch™.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_051.jpg",
+    "file": "img_047.jpg",
     "width": 471,
     "height": 337,
     "page": 24,
     "chapter": "1",
-    "figureCode": "Hình 1.40a",
-    "caption": "Hình 1.40 (a): Một số dụng cụ sinh thiết bấm — [(a,b) Một số dụng cụ sinh thiết bấm. (c) VisiPunch™.]",
+    "figureCode": "Hình 1.40b",
+    "caption": "Hình 1.40 (b): Một số dụng cụ sinh thiết bấm — [(a,b) Một số dụng cụ sinh thiết bấm. (c) VisiPunch™.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -515,8 +545,18 @@
     "height": 289,
     "page": 24,
     "chapter": "1",
-    "figureCode": "Hình 1.40b",
-    "caption": "Hình 1.40 (b): Một số dụng cụ sinh thiết bấm — [(a,b) Một số dụng cụ sinh thiết bấm. (c) VisiPunch™.]",
+    "figureCode": "Hình 1.40c",
+    "caption": "Hình 1.40 (c): VisiPunch™ — [(a,b) Một số dụng cụ sinh thiết bấm. (c) VisiPunch™.]",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_1_42.jpg",
+    "width": 458,
+    "height": 234,
+    "page": 25,
+    "chapter": "1",
+    "figureCode": "Hình 1.42",
+    "caption": "Hình 1.42 Cây bóc tách.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -525,8 +565,8 @@
     "height": 464,
     "page": 26,
     "chapter": "1",
-    "figureCode": "Hình 1.43",
-    "caption": "Hình 1.43 (a) Bộ dụng cụ phẫu thuật thiết yếu gợi ý (tái sử dụng). (b) Bộ phẫu thuật dùng một lần.",
+    "figureCode": "Hình 1.43a",
+    "caption": "Hình 1.43 (a): Bộ dụng cụ phẫu thuật thiết yếu gợi ý (tái sử dụng) — [(a) Bộ dụng cụ phẫu thuật thiết yếu gợi ý (tái sử dụng). (b) Bộ phẫu thuật dùng một lần.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -535,8 +575,8 @@
     "height": 464,
     "page": 26,
     "chapter": "1",
-    "figureCode": "Hình 1.44a",
-    "caption": "Hình 1.44 (Ảnh 1/2): Găng tay vô khuẩn.",
+    "figureCode": "Hình 1.43b",
+    "caption": "Hình 1.43 (b): Bộ phẫu thuật dùng một lần — [(a) Bộ dụng cụ phẫu thuật thiết yếu gợi ý (tái sử dụng). (b) Bộ phẫu thuật dùng một lần.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -545,8 +585,8 @@
     "height": 337,
     "page": 26,
     "chapter": "1",
-    "figureCode": "Hình 1.44b",
-    "caption": "Hình 1.44 (Ảnh 2/2): Găng tay vô khuẩn.",
+    "figureCode": "Hình 1.44",
+    "caption": "Hình 1.44 Găng tay vô khuẩn.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -555,8 +595,8 @@
     "height": 187,
     "page": 27,
     "chapter": "1",
-    "figureCode": "Hình 1.45",
-    "caption": "Hình 1.45 (a) Săng phẫu thuật dùng một lần. (b) Săng có lỗ dùng một lần.",
+    "figureCode": "Hình 1.46a",
+    "caption": "Hình 1.46 (Ảnh 1/3): Gói nhỏ của chlorhexidine.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -565,8 +605,8 @@
     "height": 414,
     "page": 27,
     "chapter": "1",
-    "figureCode": "Hình 1.46a",
-    "caption": "Hình 1.46 (Ảnh 1/2): Gói nhỏ của chlorhexidine.",
+    "figureCode": "Hình 1.46b",
+    "caption": "Hình 1.46 (Ảnh 2/3): Gói nhỏ của chlorhexidine.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -575,8 +615,8 @@
     "height": 189,
     "page": 27,
     "chapter": "1",
-    "figureCode": "Hình 1.46b",
-    "caption": "Hình 1.46 (Ảnh 2/2): Gói nhỏ của chlorhexidine.",
+    "figureCode": "Hình 1.46c",
+    "caption": "Hình 1.46 (Ảnh 3/3): Gói nhỏ của chlorhexidine.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -630,6 +670,36 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_1_50.jpg",
+    "width": 298,
+    "height": 281,
+    "page": 30,
+    "chapter": "1",
+    "figureCode": "Hình 1.50",
+    "caption": "Hình 1.50 Chỉ được ép liền vào đuôi kim.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_1_51.jpg",
+    "width": 298,
+    "height": 401,
+    "page": 31,
+    "chapter": "1",
+    "figureCode": "Hình 1.51",
+    "caption": "Hình 1.51 kim khâu thông dụng.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_1_52.jpg",
+    "width": 458,
+    "height": 353,
+    "page": 31,
+    "chapter": "1",
+    "figureCode": "Hình 1.52",
+    "caption": "Hình 1.52 Thiết diện kim: (1) Kim cắt thông thường. (2) Kim cắt ngược.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_064.jpg",
     "width": 638,
     "height": 339,
@@ -680,6 +750,46 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_2_1.jpg",
+    "width": 698,
+    "height": 1038,
+    "page": 41,
+    "chapter": "2",
+    "figureCode": "Hình 2.1",
+    "caption": "Hình 2.1 Mẫu đơn đồng thuận của Bộ Y tế Vương quốc Anh.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_2_2.jpg",
+    "width": 950,
+    "height": 607,
+    "page": 44,
+    "chapter": "2",
+    "figureCode": "Hình 2.2",
+    "caption": "Hình 2.2 Bảng kiểm chung của Tổ chức Y tế Thế giới.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_2_3.jpg",
+    "width": 815,
+    "height": 1200,
+    "page": 45,
+    "chapter": "2",
+    "figureCode": "Hình 2.3",
+    "caption": "Hình 2.3 Bảng kiểm Tổ chức Y tế Thế giới điều chỉnh cho phẫu thuật da liễu.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_2_3_p46_1.jpg",
+    "width": 816,
+    "height": 1200,
+    "page": 46,
+    "chapter": "2",
+    "figureCode": "Hình 2.3",
+    "caption": "Hình 2.3 (Tiếp theo) Bảng kiểm phẫu thuật da liễu cải biên của Tổ chức Y tế Thế giới, mặt sau.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_069.jpg",
     "width": 642,
     "height": 409,
@@ -687,6 +797,36 @@
     "chapter": "2",
     "figureCode": "Hình 2.4",
     "caption": "Hình 2.4: Mẫu phiếu yêu cầu xét nghiệm mô bệnh học và sơ đồ đánh số định vị các mẫu bệnh phẩm gửi giải phẫu bệnh.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_2_5.jpg",
+    "width": 458,
+    "height": 593,
+    "page": 49,
+    "chapter": "2",
+    "figureCode": "Hình 2.5",
+    "caption": "Hình 2.5 Chu trình kiểm định.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_2_7.jpg",
+    "width": 458,
+    "height": 452,
+    "page": 52,
+    "chapter": "2",
+    "figureCode": "Hình 2.7",
+    "caption": "Hình 2.7 Kiểm định: Thông điệp chính.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_2_7_p52_2.jpg",
+    "width": 458,
+    "height": 452,
+    "page": 52,
+    "chapter": "2",
+    "figureCode": "Hình 2.7",
+    "caption": "Hình 2.7 phản ánh các thông điệp quan trọng chủ",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -740,9 +880,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_075.jpg",
-    "width": 179,
-    "height": 419,
+    "file": "vec_3_6.jpg",
+    "width": 826,
+    "height": 1200,
     "page": 62,
     "chapter": "3",
     "figureCode": "Hình 3.6",
@@ -750,113 +890,33 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_076.jpg",
-    "width": 176,
-    "height": 143,
+    "file": "vec_3_7.jpg",
+    "width": 888,
+    "height": 1200,
     "page": 64,
     "chapter": "3",
-    "figureCode": "Hình 3.7a",
-    "caption": "Hình 3.7 (Ảnh 1/11): Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
+    "figureCode": "Hình 3.7",
+    "caption": "Hình 3.7 Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_083.jpg",
-    "width": 171,
-    "height": 139,
-    "page": 64,
+    "file": "vec_3_9.jpg",
+    "width": 888,
+    "height": 1200,
+    "page": 66,
     "chapter": "3",
-    "figureCode": "Hình 3.7b",
-    "caption": "Hình 3.7 (Ảnh 2/11): Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
+    "figureCode": "Hình 3.9",
+    "caption": "Hình 3.9 Cách rửa tay (áp phích của Tổ chức Y tế Thế giới).",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_077.jpg",
-    "width": 171,
-    "height": 139,
-    "page": 64,
+    "file": "vec_3_10.jpg",
+    "width": 937,
+    "height": 1027,
+    "page": 69,
     "chapter": "3",
-    "figureCode": "Hình 3.7e",
-    "caption": "Hình 3.7 (Ảnh 5/11): Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_079.jpg",
-    "width": 174,
-    "height": 139,
-    "page": 64,
-    "chapter": "3",
-    "figureCode": "Hình 3.7g",
-    "caption": "Hình 3.7 (Ảnh 7/11): Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_086.jpg",
-    "width": 174,
-    "height": 141,
-    "page": 64,
-    "chapter": "3",
-    "figureCode": "Hình 3.7j",
-    "caption": "Hình 3.7 (Ảnh 10/11): Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_085.jpg",
-    "width": 171,
-    "height": 139,
-    "page": 64,
-    "chapter": "3",
-    "figureCode": "Hình 3.7d",
-    "caption": "Hình 3.7 (Ảnh 4/11): Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_084.jpg",
-    "width": 171,
-    "height": 139,
-    "page": 64,
-    "chapter": "3",
-    "figureCode": "Hình 3.7c",
-    "caption": "Hình 3.7 (Ảnh 3/11): Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_078.jpg",
-    "width": 171,
-    "height": 139,
-    "page": 64,
-    "chapter": "3",
-    "figureCode": "Hình 3.7f",
-    "caption": "Hình 3.7 (Ảnh 6/11): Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_080.jpg",
-    "width": 175,
-    "height": 139,
-    "page": 64,
-    "chapter": "3",
-    "figureCode": "Hình 3.7h",
-    "caption": "Hình 3.7 (Ảnh 8/11): Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_082.jpg",
-    "width": 174,
-    "height": 139,
-    "page": 64,
-    "chapter": "3",
-    "figureCode": "Hình 3.7i",
-    "caption": "Hình 3.7 (Ảnh 9/11): Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_081.jpg",
-    "width": 176,
-    "height": 141,
-    "page": 64,
-    "chapter": "3",
-    "figureCode": "Hình 3.7k",
-    "caption": "Hình 3.7 (Ảnh 11/11): Sát khuẩn tay và rửa tay (áp phích của Tổ chức Y tế Thế giới).",
+    "figureCode": "Hình 3.10",
+    "caption": "Hình 3.10 Đánh giá sau phơi nhiễm và điều trị dự phòng sau phơi nhiễm, theo hướng dẫn của Tổ chức Tiêu hóa Thế giới (www.omge.org). HBIG: globulin miễn dịch viêm gan B; HBV: virus viêm gan B; HCV: virus viêm gan C; HIV: virus suy giảm miễn dịch ở người; PEP: điều trị dự phòng sau phơi nhiễm.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -880,8 +940,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_090.jpg",
-    "width": 322,
+    "file": "img_089.jpg",
+    "width": 321,
     "height": 414,
     "page": 80,
     "chapter": "4",
@@ -890,13 +950,143 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_089.jpg",
-    "width": 321,
+    "file": "img_090.jpg",
+    "width": 322,
     "height": 414,
     "page": 80,
     "chapter": "4",
     "figureCode": "Hình 4.3b",
     "caption": "Hình 4.3 (Ảnh 2/3): Ví dụ về găng tay không chứa latex.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_1.jpg",
+    "width": 458,
+    "height": 449,
+    "page": 86,
+    "chapter": "6",
+    "figureCode": "Hình 6.1",
+    "caption": "Hình 6.1 Các nhánh của dây thần kinh mặt.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_2.jpg",
+    "width": 458,
+    "height": 449,
+    "page": 87,
+    "chapter": "6",
+    "figureCode": "Hình 6.2",
+    "caption": "Hình 6.2 Động mạch thái dương.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_4.jpg",
+    "width": 458,
+    "height": 401,
+    "page": 87,
+    "chapter": "6",
+    "figureCode": "Hình 6.4",
+    "caption": "Hình 6.4 Bộ máy lệ.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_3.jpg",
+    "width": 457,
+    "height": 448,
+    "page": 87,
+    "chapter": "6",
+    "figureCode": "Hình 6.3",
+    "caption": "Hình 6.3 Ống tuyến mang tai.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_5.jpg",
+    "width": 458,
+    "height": 452,
+    "page": 88,
+    "chapter": "6",
+    "figureCode": "Hình 6.5",
+    "caption": "Hình 6.5 Dây thần kinh phụ gai sống.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_6.jpg",
+    "width": 458,
+    "height": 449,
+    "page": 88,
+    "chapter": "6",
+    "figureCode": "Hình 6.6",
+    "caption": "Hình 6.6 Tĩnh mạch cảnh ngoài.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_7.jpg",
+    "width": 458,
+    "height": 471,
+    "page": 89,
+    "chapter": "6",
+    "figureCode": "Hình 6.7",
+    "caption": "Hình 6.7 Thần kinh ngực dài.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_8.jpg",
+    "width": 458,
+    "height": 377,
+    "page": 89,
+    "chapter": "6",
+    "figureCode": "Hình 6.8",
+    "caption": "Hình 6.8 Thần kinh trụ ở khuỷu tay.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_9.jpg",
+    "width": 458,
+    "height": 426,
+    "page": 89,
+    "chapter": "6",
+    "figureCode": "Hình 6.9",
+    "caption": "Hình 6.9 (Trái) Thần kinh trụ ở cổ tay.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_10.jpg",
+    "width": 298,
+    "height": 426,
+    "page": 89,
+    "chapter": "6",
+    "figureCode": "Hình 6.10",
+    "caption": "Hình 6.10 (Phải) Gân duỗi của bàn tay.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_11.jpg",
+    "width": 458,
+    "height": 424,
+    "page": 90,
+    "chapter": "6",
+    "figureCode": "Hình 6.11",
+    "caption": "Hình 6.11 Thần kinh mác chung.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_12.jpg",
+    "width": 458,
+    "height": 594,
+    "page": 90,
+    "chapter": "6",
+    "figureCode": "Hình 6.12",
+    "caption": "Hình 6.12 Thần kinh bắp chân.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_6_13.jpg",
+    "width": 318,
+    "height": 546,
+    "page": 91,
+    "chapter": "6",
+    "figureCode": "Hình 6.13",
+    "caption": "Hình 6.13 Các đường căng da khi nghỉ: (a) mặt trước; (b) mặt sau; (c) đầu và cổ.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -950,8 +1140,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_099.jpg",
-    "width": 488,
+    "file": "img_095.jpg",
+    "width": 486,
     "height": 339,
     "page": 94,
     "chapter": "6",
@@ -960,8 +1150,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_095.jpg",
-    "width": 486,
+    "file": "img_098.jpg",
+    "width": 488,
     "height": 339,
     "page": 94,
     "chapter": "6",
@@ -980,7 +1170,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_098.jpg",
+    "file": "img_099.jpg",
     "width": 488,
     "height": 339,
     "page": 94,
@@ -1010,8 +1200,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_101.jpg",
-    "width": 485,
+    "file": "img_103.jpg",
+    "width": 487,
     "height": 339,
     "page": 95,
     "chapter": "6",
@@ -1020,8 +1210,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_103.jpg",
-    "width": 487,
+    "file": "img_101.jpg",
+    "width": 485,
     "height": 339,
     "page": 95,
     "chapter": "6",
@@ -1100,9 +1290,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_110.jpg",
+    "file": "img_112.jpg",
     "width": 486,
-    "height": 312,
+    "height": 314,
     "page": 98,
     "chapter": "6",
     "figureCode": "Hình 6.22b",
@@ -1110,9 +1300,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_112.jpg",
+    "file": "img_110.jpg",
     "width": 486,
-    "height": 314,
+    "height": 312,
     "page": 98,
     "chapter": "6",
     "figureCode": "Hình 6.23b",
@@ -1125,8 +1315,8 @@
     "height": 314,
     "page": 99,
     "chapter": "6",
-    "figureCode": "Hình 6.24",
-    "caption": "Hình 6.24 (a, b) Đánh dấu và cắt bỏ ngang qua bờ quầng vú. (c) Vú, phần dưới: các đường rạch hình liềm.",
+    "figureCode": "Hình 6.24a",
+    "caption": "Hình 6.24 (a): Đánh dấu và cắt bỏ ngang qua bờ quầng vú — [(a, b) Đánh dấu và cắt bỏ ngang qua bờ quầng vú. (c) Vú, phần dưới: các đường rạch hình liềm.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1135,12 +1325,22 @@
     "height": 337,
     "page": 99,
     "chapter": "6",
+    "figureCode": "Hình 6.24b",
+    "caption": "Hình 6.24 (b): Đánh dấu và cắt bỏ ngang qua bờ quầng vú — [(a, b) Đánh dấu và cắt bỏ ngang qua bờ quầng vú. (c) Vú, phần dưới: các đường rạch hình liềm.]",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_115.jpg",
+    "width": 471,
+    "height": 312,
+    "page": 99,
+    "chapter": "6",
     "figureCode": "Hình 6.25a",
     "caption": "Hình 6.25 (a): Đường rạch vùng lưng trên và — [(a) Đường rạch vùng lưng trên và (b) đóng vết mổ dọc theo đường vai.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_115.jpg",
+    "file": "img_116.jpg",
     "width": 471,
     "height": 312,
     "page": 99,
@@ -1150,13 +1350,63 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_116.jpg",
-    "width": 471,
-    "height": 312,
-    "page": 99,
+    "file": "vec_6_26.jpg",
+    "width": 298,
+    "height": 353,
+    "page": 100,
     "chapter": "6",
-    "figureCode": "Hình 6.25c",
-    "caption": "Hình 6.25 (Ảnh 3/3): (a) Đường rạch vùng lưng trên và (b) đóng vết mổ dọc theo đường vai.",
+    "figureCode": "Hình 6.26",
+    "caption": "Hình 6.26 Đường rạch trên ngón tay.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_7_1.jpg",
+    "width": 458,
+    "height": 281,
+    "page": 104,
+    "chapter": "7",
+    "figureCode": "Hình 7.1",
+    "caption": "Hình 7.1 (a) Vị trí các động mạch tận (vùng tô hồng). (b) Các động mạch tận của bàn tay.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_8_1.jpg",
+    "width": 458,
+    "height": 330,
+    "page": 108,
+    "chapter": "8",
+    "figureCode": "Hình 8.1",
+    "caption": "Hình 8.1 Tốc độ lành mô.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_8_2.jpg",
+    "width": 458,
+    "height": 331,
+    "page": 108,
+    "chapter": "8",
+    "figureCode": "Hình 8.2",
+    "caption": "Hình 8.2 Độ bền vết thương theo thời gian.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_8_3.jpg",
+    "width": 458,
+    "height": 572,
+    "page": 108,
+    "chapter": "8",
+    "figureCode": "Hình 8.3",
+    "caption": "Hình 8.3 Tỷ lệ giữa độ rộng mũi khâu và khoảng cách.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_8_4.jpg",
+    "width": 458,
+    "height": 330,
+    "page": 108,
+    "chapter": "8",
+    "figureCode": "Hình 8.4",
+    "caption": "Hình 8.4 Sự duy trì độ bền chỉ khâu theo thời gian.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1220,6 +1470,66 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_8_11.jpg",
+    "width": 459,
+    "height": 491,
+    "page": 112,
+    "chapter": "8",
+    "figureCode": "Hình 8.11",
+    "caption": "Hình 8.11, phỏng theo Wolfram et al . (2009), tóm tắt",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_1.jpg",
+    "width": 458,
+    "height": 473,
+    "page": 117,
+    "chapter": "9",
+    "figureCode": "Hình 9.1",
+    "caption": "Hình 9.1 Các thành phần của da: 1. Thượng bì 2. Lớp đáy 3. Bì 4. Mỡ 5. Mạch máu 6. 9. Tuyến mồ hôi 10.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_2.jpg",
+    "width": 937,
+    "height": 353,
+    "page": 117,
+    "chapter": "9",
+    "figureCode": "Hình 9.2",
+    "caption": "Hình 9.2 Các loại tổn thương tế bào hắc tố.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_3.jpg",
+    "width": 936,
+    "height": 377,
+    "page": 118,
+    "chapter": "9",
+    "figureCode": "Hình 9.3",
+    "caption": "Hình 9.3 Các loại tổn thương thượng bì.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_4.jpg",
+    "width": 299,
+    "height": 281,
+    "page": 118,
+    "chapter": "9",
+    "figureCode": "Hình 9.4",
+    "caption": "Hình 9.4 Tổn thương xuất phát từ tuyến Lỗ mở bã: nang thượng bì/ nang lông.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_5.jpg",
+    "width": 298,
+    "height": 256,
+    "page": 118,
+    "chapter": "9",
+    "figureCode": "Hình 9.5",
+    "caption": "Hình 9.5 Tổn thương xuất phát từ nguyên bào sợi, ví dụ u xơ da.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_124.jpg",
     "width": 484,
     "height": 330,
@@ -1230,7 +1540,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_123.jpg",
+    "file": "img_125.jpg",
     "width": 474,
     "height": 314,
     "page": 119,
@@ -1240,13 +1550,43 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_125.jpg",
+    "file": "vec_9_7.jpg",
+    "width": 458,
+    "height": 281,
+    "page": 119,
+    "chapter": "9",
+    "figureCode": "Hình 9.7",
+    "caption": "Hình 9.7 Dát lentigo: sơ đồ minh họa.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_8.jpg",
+    "width": 458,
+    "height": 305,
+    "page": 119,
+    "chapter": "9",
+    "figureCode": "Hình 9.8",
+    "caption": "Hình 9.8 Dát lentigo.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_123.jpg",
     "width": 474,
     "height": 314,
     "page": 119,
     "chapter": "9",
     "figureCode": "Hình 9.10",
     "caption": "Hình 9.10 Dát lentigo do ánh nắng.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_12.jpg",
+    "width": 298,
+    "height": 329,
+    "page": 120,
+    "chapter": "9",
+    "figureCode": "Hình 9.12",
+    "caption": "Hình 9.12 Bớt hắc tố tiếp giáp: sơ đồ minh họa.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1257,6 +1597,16 @@
     "chapter": "9",
     "figureCode": "Hình 9.11",
     "caption": "Hình 9.11 Lentigo ác tính.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_13.jpg",
+    "width": 458,
+    "height": 329,
+    "page": 120,
+    "chapter": "9",
+    "figureCode": "Hình 9.13",
+    "caption": "Hình 9.13 Bớt hắc tố tiếp giáp.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1277,6 +1627,16 @@
     "chapter": "9",
     "figureCode": "Hình 9.15",
     "caption": "Hình 9.15 Bớt hắc tố hỗn hợp.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_16.jpg",
+    "width": 298,
+    "height": 307,
+    "page": 122,
+    "chapter": "9",
+    "figureCode": "Hình 9.16",
+    "caption": "Hình 9.16 Bớt hắc tố trong trung bì: sơ đồ minh họa",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1360,6 +1720,16 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_9_25.jpg",
+    "width": 458,
+    "height": 328,
+    "page": 124,
+    "chapter": "9",
+    "figureCode": "Hình 9.25",
+    "caption": "Hình 9.25 Dày sừng tiết bã: sơ đồ minh họa.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_138.jpg",
     "width": 473,
     "height": 339,
@@ -1390,6 +1760,26 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_9_29.jpg",
+    "width": 298,
+    "height": 281,
+    "page": 126,
+    "chapter": "9",
+    "figureCode": "Hình 9.29",
+    "caption": "Hình 9.29 Nang thượng bì, có lỗ mở.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_30.jpg",
+    "width": 318,
+    "height": 281,
+    "page": 126,
+    "chapter": "9",
+    "figureCode": "Hình 9.30",
+    "caption": "Hình 9.30 (a) Nang đẩy lồi vùng da phủ bên trên ở lưng (nang thượng bì)",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_140.jpg",
     "width": 473,
     "height": 389,
@@ -1407,6 +1797,16 @@
     "chapter": "9",
     "figureCode": "Hình 9.32",
     "caption": "Hình 9.32 U mầm lông vôi hóa.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_33.jpg",
+    "width": 300,
+    "height": 281,
+    "page": 127,
+    "chapter": "9",
+    "figureCode": "Hình 9.33",
+    "caption": "Hình 9.33 U xơ da: sơ đồ minh họa.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1457,6 +1857,16 @@
     "chapter": "9",
     "figureCode": "Hình 9.37",
     "caption": "Hình 9.37 Đốm Campbell de Morgan.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_38.jpg",
+    "width": 298,
+    "height": 329,
+    "page": 129,
+    "chapter": "9",
+    "figureCode": "Hình 9.38",
+    "caption": "Hình 9.38 Máu U hạt sinh mủ: sơ đồ",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1550,6 +1960,16 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_9_47.jpg",
+    "width": 458,
+    "height": 305,
+    "page": 133,
+    "chapter": "9",
+    "figureCode": "Hình 9.47",
+    "caption": "Hình 9.47 Nhiều tổn thương dày sừng quang hóa.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_156.jpg",
     "width": 474,
     "height": 314,
@@ -1560,13 +1980,23 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_9_49.jpg",
+    "width": 298,
+    "height": 329,
+    "page": 134,
+    "chapter": "9",
+    "figureCode": "Hình 9.49",
+    "caption": "Hình 9.49 U gai sừng; hình Nút minh họa sơ đồ. nút",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_157.jpg",
     "width": 303,
     "height": 437,
     "page": 135,
     "chapter": "9",
-    "figureCode": "Hình 9.51a",
-    "caption": "Hình 9.51 (Ảnh 1/2): U gai sừng.",
+    "figureCode": "Hình 9.51",
+    "caption": "Hình 9.51 U gai sừng.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1575,8 +2005,8 @@
     "height": 314,
     "page": 135,
     "chapter": "9",
-    "figureCode": "Hình 9.51b",
-    "caption": "Hình 9.51 (Ảnh 2/2): U gai sừng.",
+    "figureCode": "Hình 9.52a",
+    "caption": "Hình 9.52 (Ảnh 1/2): Lentigo ác tính.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1585,8 +2015,8 @@
     "height": 313,
     "page": 135,
     "chapter": "9",
-    "figureCode": "Hình 9.52",
-    "caption": "Hình 9.52 Lentigo ác tính.",
+    "figureCode": "Hình 9.52b",
+    "caption": "Hình 9.52 (Ảnh 2/2): Lentigo ác tính.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1600,7 +2030,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_162.jpg",
+    "file": "img_161.jpg",
     "width": 474,
     "height": 314,
     "page": 137,
@@ -1610,7 +2040,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_161.jpg",
+    "file": "img_162.jpg",
     "width": 474,
     "height": 314,
     "page": 137,
@@ -1637,6 +2067,16 @@
     "chapter": "9",
     "figureCode": "Hình 9.58",
     "caption": "Hình 9.58 Quá sản tuyến bã.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_9_57.jpg",
+    "width": 458,
+    "height": 305,
+    "page": 138,
+    "chapter": "9",
+    "figureCode": "Hình 9.57",
+    "caption": "Hình 9.57 Ung thư biểu mô tế bào đáy thể xơ cứng.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1700,6 +2140,16 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_9_65.jpg",
+    "width": 458,
+    "height": 401,
+    "page": 141,
+    "chapter": "9",
+    "figureCode": "Hình 9.65",
+    "caption": "Hình 9.65 Độ dày Breslow.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_171.jpg",
     "width": 307,
     "height": 339,
@@ -1710,8 +2160,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_173.jpg",
-    "width": 323,
+    "file": "img_172.jpg",
+    "width": 328,
     "height": 339,
     "page": 144,
     "chapter": "9",
@@ -1720,8 +2170,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_172.jpg",
-    "width": 328,
+    "file": "img_173.jpg",
+    "width": 323,
     "height": 339,
     "page": 144,
     "chapter": "9",
@@ -1780,6 +2230,16 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_10_1.jpg",
+    "width": 937,
+    "height": 209,
+    "page": 153,
+    "chapter": "10",
+    "figureCode": "Hình 10.1",
+    "caption": "Hình 10.1 Sơ đồ minh họa các đặc điểm soi da của dày sừng tiết bã.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_179.jpg",
     "width": 488,
     "height": 364,
@@ -1800,7 +2260,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_182.jpg",
+    "file": "img_181.jpg",
     "width": 488,
     "height": 364,
     "page": 154,
@@ -1810,13 +2270,33 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_181.jpg",
+    "file": "vec_10_3.jpg",
+    "width": 946,
+    "height": 211,
+    "page": 154,
+    "chapter": "10",
+    "figureCode": "Hình 10.3",
+    "caption": "Hình 10.3 Sơ đồ minh họa các đặc điểm soi da của u máu và u sừng mạch.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_182.jpg",
     "width": 488,
     "height": 364,
     "page": 154,
     "chapter": "10",
     "figureCode": "Hình 10.4b",
     "caption": "Hình 10.4 (b): Đặc điểm lâm sàng: của u sừng mạch — [Đặc điểm lâm sàng (a) và soi da (b) của u sừng mạch.]",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_10_5.jpg",
+    "width": 937,
+    "height": 209,
+    "page": 154,
+    "chapter": "10",
+    "figureCode": "Hình 10.5",
+    "caption": "Hình 10.5 Sơ đồ minh họa các đặc điểm soi da của u xơ da.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1827,6 +2307,16 @@
     "chapter": "10",
     "figureCode": "Hình 10.8",
     "caption": "Hình 10.8 Đặc điểm lâm sàng (a) và soi da (b) của bớt hắc tố lành tính.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_10_7.jpg",
+    "width": 937,
+    "height": 209,
+    "page": 155,
+    "chapter": "10",
+    "figureCode": "Hình 10.7",
+    "caption": "Hình 10.7 Sơ đồ minh họa các đặc điểm soi da gặp trong tổn thương hắc tố lành tính.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1850,6 +2340,16 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_10_12.jpg",
+    "width": 487,
+    "height": 353,
+    "page": 156,
+    "chapter": "10",
+    "figureCode": "Hình 10.12",
+    "caption": "Hình 10.12 Đặc điểm (a) lâm sàng và (b) soi da của u hắc tố ác tính.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_186.jpg",
     "width": 488,
     "height": 364,
@@ -1857,6 +2357,16 @@
     "chapter": "10",
     "figureCode": "Hình 10.10b",
     "caption": "Hình 10.10 (b): Đặc điểm: soi da của ung thư biểu mô tế bào đáy — [Đặc điểm (a) lâm sàng và (b) soi da của ung thư biểu mô tế bào đáy.]",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_10_11.jpg",
+    "width": 946,
+    "height": 209,
+    "page": 156,
+    "chapter": "10",
+    "figureCode": "Hình 10.11",
+    "caption": "Hình 10.11 Sơ đồ minh họa các đặc điểm soi da của u hắc tố ác tính.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1880,6 +2390,16 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_11_1.jpg",
+    "width": 458,
+    "height": 377,
+    "page": 158,
+    "chapter": "11",
+    "figureCode": "Hình 11.1",
+    "caption": "Hình 11.1 Phân bố đau/tê bì trong hội chứng ống cổ tay.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_189.jpg",
     "width": 473,
     "height": 439,
@@ -1897,6 +2417,16 @@
     "chapter": "11",
     "figureCode": "Hình 11.3",
     "caption": "Hình 11.3 Nghiệm pháp Tinel.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_11_4.jpg",
+    "width": 486,
+    "height": 459,
+    "page": 160,
+    "chapter": "11",
+    "figureCode": "Hình 11.4",
+    "caption": "Hình 11.4 Giải phẫu ống cổ tay: (a) mặt gan tay; (b) thiết diện ngang tại cổ tay.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -1920,6 +2450,26 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_11_7.jpg",
+    "width": 458,
+    "height": 346,
+    "page": 161,
+    "chapter": "11",
+    "figureCode": "Hình 11.7",
+    "caption": "Hình 11.7 Hình ảnh lâm sàng co rút Dupuytren.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_11_8.jpg",
+    "width": 458,
+    "height": 497,
+    "page": 161,
+    "chapter": "11",
+    "figureCode": "Hình 11.8",
+    "caption": "Hình 11.8 Sơ đồ cân ngón tay và cân gan tay.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_193.jpg",
     "width": 700,
     "height": 448,
@@ -1940,9 +2490,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_194.jpg",
-    "width": 486,
-    "height": 312,
+    "file": "img_196.jpg",
+    "width": 698,
+    "height": 448,
     "page": 162,
     "chapter": "11",
     "figureCode": "Hình 11.9b",
@@ -1950,9 +2500,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_196.jpg",
-    "width": 698,
-    "height": 448,
+    "file": "img_194.jpg",
+    "width": 486,
+    "height": 312,
     "page": 162,
     "chapter": "11",
     "figureCode": "Hình 11.9d",
@@ -2020,13 +2570,33 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_11_11.jpg",
+    "width": 298,
+    "height": 511,
+    "page": 164,
+    "chapter": "11",
+    "figureCode": "Hình 11.11",
+    "caption": "Hình 11.11 Các ròng rọc gân gấp ngón tay; ròng rọc vòng (A1– A5) và ròng rọc chéo (C1– C3).",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_11_12.jpg",
+    "width": 298,
+    "height": 473,
+    "page": 164,
+    "chapter": "11",
+    "figureCode": "Hình 11.12",
+    "caption": "Hình 11.12 Nốt gân trong ngón tay lò xo.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_203.jpg",
     "width": 472,
     "height": 302,
     "page": 165,
     "chapter": "11",
-    "figureCode": "Hình 11.13a",
-    "caption": "Hình 11.13 (Ảnh 1/2): Nang hoạt dịch điển hình ở mặt mu cổ tay.",
+    "figureCode": "Hình 11.13",
+    "caption": "Hình 11.13 Nang hoạt dịch điển hình ở mặt mu cổ tay.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -2035,8 +2605,8 @@
     "height": 314,
     "page": 165,
     "chapter": "11",
-    "figureCode": "Hình 11.13b",
-    "caption": "Hình 11.13 (Ảnh 2/2): Nang hoạt dịch điển hình ở mặt mu cổ tay.",
+    "figureCode": "Hình 11.14a",
+    "caption": "Hình 11.14 (Ảnh 1/2): a) Nang hoạt dịch mu cổ tay. (b) Cùng nang hoạt dịch đó với kim 19 G bên trong, và ở phía xa là bơm tiêm hút chứa dịch gel trong suốt.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -2045,8 +2615,28 @@
     "height": 312,
     "page": 165,
     "chapter": "11",
-    "figureCode": "Hình 11.14",
-    "caption": "Hình 11.14 a) Nang hoạt dịch mu cổ tay. (b) Cùng nang hoạt dịch đó với kim 19 G bên trong, và ở phía xa là bơm tiêm hút chứa dịch gel trong suốt.",
+    "figureCode": "Hình 11.14b",
+    "caption": "Hình 11.14 (b): a) Nang hoạt dịch mu cổ tay: Cùng nang hoạt dịch đó với kim 19 G bên trong, và ở phía xa là bơm tiêm hút chứa dịch gel trong suốt",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_12_1.jpg",
+    "width": 456,
+    "height": 665,
+    "page": 168,
+    "chapter": "12",
+    "figureCode": "Hình 12.1",
+    "caption": "Hình 12.1 Giải phẫu (a) trước và (b) sau khi thắt ống dẫn tinh.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_12_2.jpg",
+    "width": 458,
+    "height": 737,
+    "page": 169,
+    "chapter": "12",
+    "figureCode": "Hình 12.2",
+    "caption": "Hình 12.2 Thiết đồ cắt ngang bìu, dương vật và tinh hoàn.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -2067,6 +2657,26 @@
     "chapter": "12",
     "figureCode": "Hình 12.4b",
     "caption": "Hình 12.4 (Ảnh 2/2): Bầm tím rõ rệt sau thắt ống dẫn tinh.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_13_1.jpg",
+    "width": 458,
+    "height": 272,
+    "page": 176,
+    "chapter": "13",
+    "figureCode": "Hình 13.1",
+    "caption": "Hình 13.1 minh họa giải phẫu của móng người. Bản móng (nail plate) cứng tạo thành nền tảng cho phần lớn bộ máy móng (nail apparatus). Bản móng kéo dài từ mầm móng (nail matrix, còn gọi là gốc móng), nhô ra tại nếp gấp móng gần (proximal nail fold) và vươn tới bờ tự do đầu xa hay lớp dưới móng (hyponychium).",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_13_1_p176_2.jpg",
+    "width": 458,
+    "height": 353,
+    "page": 176,
+    "chapter": "13",
+    "figureCode": "Hình 13.1",
+    "caption": "Hình 13.1 Giải phẫu của móng.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -2290,7 +2900,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_229.jpg",
+    "file": "img_231.jpg",
     "width": 486,
     "height": 314,
     "page": 192,
@@ -2300,13 +2910,23 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_231.jpg",
+    "file": "img_229.jpg",
     "width": 486,
     "height": 314,
     "page": 192,
     "chapter": "15",
     "figureCode": "Hình 15.3d",
     "caption": "Hình 15.3 (Ảnh 4/4): Gây tê thấm tại chỗ bằng kỹ thuật rẽ quạt/bao vây kết hợp tiêm thấm trong da và dưới trung bì.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_15_4.jpg",
+    "width": 458,
+    "height": 497,
+    "page": 193,
+    "chapter": "15",
+    "figureCode": "Hình 15.4",
+    "caption": "Hình 15.4 (a) Thần kinh ngón tay và (b) thần kinh ngón chân gan chân. Các thần kinh ngón đi dọc hai bên đốt ngón.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -2410,9 +3030,49 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_242.jpg",
-    "width": 778,
-    "height": 212,
+    "file": "vec_16_1.jpg",
+    "width": 471,
+    "height": 712,
+    "page": 199,
+    "chapter": "16",
+    "figureCode": "Hình 16.1",
+    "caption": "Hình 16.1 Hướng dẫn hồi sức cơ bản ở người lớn năm 2010 của Hội đồng Hồi sức (UK). (Sử dụng với sự cho phép của Hội đồng Hồi sức, Vương quốc Anh.)",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_16_2.jpg",
+    "width": 471,
+    "height": 712,
+    "page": 199,
+    "chapter": "16",
+    "figureCode": "Hình 16.2",
+    "caption": "Hình 16.2 Hướng dẫn hồi sức nội viện năm 2010 của Hội đồng Hồi sức (Vương quốc Anh). (Sử dụng với sự cho phép của Hội đồng Hồi sức, Vương quốc Anh.)",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_16_3.jpg",
+    "width": 781,
+    "height": 1182,
+    "page": 201,
+    "chapter": "16",
+    "figureCode": "Hình 16.3",
+    "caption": "Hình 16.3 Phác đồ xử trí phản vệ của Hội đồng Hồi sức (Vương quốc Anh). (Điều chỉnh với sự cho phép của Hội đồng Hồi sức, Vương quốc Anh.)",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_16_4.jpg",
+    "width": 781,
+    "height": 1137,
+    "page": 202,
+    "chapter": "16",
+    "figureCode": "Hình 16.4",
+    "caption": "Hình 16.4 Xử trí ngộ độc thuốc tê tại chỗ: Hướng dẫn năm 2010 của Hiệp hội Bác sĩ Gây mê Vương quốc Anh & Ireland (tiếp theo ở trang sau).",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_16_4_p203_1.jpg",
+    "width": 781,
+    "height": 968,
     "page": 203,
     "chapter": "16",
     "figureCode": "Hình 16.4",
@@ -2445,8 +3105,8 @@
     "height": 339,
     "page": 205,
     "chapter": "17",
-    "figureCode": "Hình 17.2a",
-    "caption": "Hình 17.2 (a): Kiểu cầm thông thường của phẫu thuật viên và — [(a) Kiểu cầm thông thường của phẫu thuật viên và (b) kiểu cầm lòng bàn tay khi giữ kìm kẹp kim.]",
+    "figureCode": "Hình 17.2",
+    "caption": "Hình 17.2 (a) Kiểu cầm thông thường của phẫu thuật viên và (b) kiểu cầm lòng bàn tay khi giữ kìm kẹp kim.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -2465,8 +3125,8 @@
     "height": 291,
     "page": 205,
     "chapter": "17",
-    "figureCode": "Hình 17.2b",
-    "caption": "Hình 17.2 (b): kiểu cầm lòng bàn tay khi giữ kìm kẹp kim — [(a) Kiểu cầm thông thường của phẫu thuật viên và (b) kiểu cầm lòng bàn tay khi giữ kìm kẹp kim.]",
+    "figureCode": "Hình 17.3d",
+    "caption": "Hình 17.3 (d): Vị trí của kim trong kìm kẹp: sai —kim bị lệch góc",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -2495,8 +3155,8 @@
     "height": 291,
     "page": 205,
     "chapter": "17",
-    "figureCode": "Hình 17.3d",
-    "caption": "Hình 17.3 (d): Vị trí của kim trong kìm kẹp: sai —kim bị lệch góc",
+    "figureCode": "Hình 17.3e",
+    "caption": "Hình 17.3 (Ảnh 5/5): Vị trí của kim trong kìm kẹp: (a) đúng; (b) sai—kìm kẹp kim dễ làm dẹt kim; (c) sai—kẹp vào phần rỗng dễ cong của kim; (d) sai —kim bị lệch góc.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -2540,6 +3200,16 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_17_6.jpg",
+    "width": 486,
+    "height": 232,
+    "page": 207,
+    "chapter": "17",
+    "figureCode": "Hình 17.6",
+    "caption": "Hình 17.6 (a) Tỷ lệ đúng—tỷ lệ 3:1, và (b) tỷ lệ sai cho một hình elip.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_255.jpg",
     "width": 328,
     "height": 304,
@@ -2557,6 +3227,16 @@
     "chapter": "17",
     "figureCode": "Hình 17.8",
     "caption": "Hình 17.8 Kỹ thuật rạch da sai: giữ dao mổ nghiêng so với phương vuông góc.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_17_9.jpg",
+    "width": 486,
+    "height": 233,
+    "page": 208,
+    "chapter": "17",
+    "figureCode": "Hình 17.9",
+    "caption": "Hình 17.9 Đi theo đường đánh dấu da (a) đúng và (b) sai.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -2590,9 +3270,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_258.jpg",
+    "file": "img_262.jpg",
     "width": 487,
-    "height": 339,
+    "height": 337,
     "page": 209,
     "chapter": "17",
     "figureCode": "Hình 17.10b",
@@ -2610,9 +3290,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_262.jpg",
+    "file": "img_258.jpg",
     "width": 487,
-    "height": 337,
+    "height": 339,
     "page": 209,
     "chapter": "17",
     "figureCode": "Hình 17.10f",
@@ -2670,6 +3350,76 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_17_15.jpg",
+    "width": 245,
+    "height": 394,
+    "page": 212,
+    "chapter": "17",
+    "figureCode": "Hình 17.15",
+    "caption": "Hình 17.15 Vòng thắt đầu tiên.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_17_17.jpg",
+    "width": 298,
+    "height": 353,
+    "page": 213,
+    "chapter": "17",
+    "figureCode": "Hình 17.17",
+    "caption": "Hình 17.17 Vòng thắt thứ hai.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_17_16.jpg",
+    "width": 937,
+    "height": 377,
+    "page": 213,
+    "chapter": "17",
+    "figureCode": "Hình 17.16",
+    "caption": "Hình 17.16 Khóa vòng thắt.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_17_18.jpg",
+    "width": 618,
+    "height": 353,
+    "page": 213,
+    "chapter": "17",
+    "figureCode": "Hình 17.18",
+    "caption": "Hình 17.18 Vòng thắt quấn đôi.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_17_19.jpg",
+    "width": 646,
+    "height": 377,
+    "page": 214,
+    "chapter": "17",
+    "figureCode": "Hình 17.19",
+    "caption": "Hình 17.19 (a) Thắt nút dẹt. (b) Nút dẹt.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_17_20.jpg",
+    "width": 646,
+    "height": 377,
+    "page": 214,
+    "chapter": "17",
+    "figureCode": "Hình 17.20",
+    "caption": "Hình 17.20 (a) Thắt nút bà già. (b) Nút bà già.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_17_21.jpg",
+    "width": 318,
+    "height": 303,
+    "page": 215,
+    "chapter": "17",
+    "figureCode": "Hình 17.21",
+    "caption": "Hình 17.21 (a) Đưa kim qua mép da thứ nhất. (b,c) Đưa kim qua bờ bên kia của vết thương. (d) Cho thấy",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_268.jpg",
     "width": 338,
     "height": 400,
@@ -2677,6 +3427,36 @@
     "chapter": "17",
     "figureCode": "Hình 17.22",
     "caption": "Hình 17.22 Đặt mũi khâu đúng.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_17_23.jpg",
+    "width": 458,
+    "height": 957,
+    "page": 216,
+    "chapter": "17",
+    "figureCode": "Hình 17.23",
+    "caption": "Hình 17.23 Đặt mũi khâu sai.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_17_24.jpg",
+    "width": 458,
+    "height": 526,
+    "page": 216,
+    "chapter": "17",
+    "figureCode": "Hình 17.24",
+    "caption": "Hình 17.24 Chia đôi liên tiếp. Xem Video Clip 17.9—http:// goo.gl/ZDzp5.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_17_25.jpg",
+    "width": 458,
+    "height": 906,
+    "page": 217,
+    "chapter": "17",
+    "figureCode": "Hình 17.25",
+    "caption": "Hình 17.25 Sơ đồ minh họa xử trí tai chó.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -2747,6 +3527,16 @@
     "chapter": "17",
     "figureCode": "Hình 17.26f",
     "caption": "Hình 17.26 (f): Mũi khâu vùi: mũi khâu thứ hai trước khi buộc nút",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_17_27.jpg",
+    "width": 318,
+    "height": 353,
+    "page": 219,
+    "chapter": "17",
+    "figureCode": "Hình 17.27",
+    "caption": "Hình 17.27 Sơ đồ minh họa các mũi khâu đệm: (a) mũi đệm ngang; (b) mũi đệm dọc; (c) mặt cắt ngang của mũi đệm dọc.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -2910,9 +3700,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_294.jpg",
-    "width": 327,
-    "height": 329,
+    "file": "img_293.jpg",
+    "width": 326,
+    "height": 364,
     "page": 222,
     "chapter": "17",
     "figureCode": "Hình 17.31c",
@@ -2920,9 +3710,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_292.jpg",
+    "file": "img_294.jpg",
     "width": 327,
-    "height": 339,
+    "height": 329,
     "page": 222,
     "chapter": "17",
     "figureCode": "Hình 17.31b",
@@ -2930,9 +3720,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_293.jpg",
-    "width": 326,
-    "height": 364,
+    "file": "img_292.jpg",
+    "width": 327,
+    "height": 339,
     "page": 222,
     "chapter": "17",
     "figureCode": "Hình 17.31e",
@@ -3010,6 +3800,16 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_18_4.jpg",
+    "width": 457,
+    "height": 282,
+    "page": 228,
+    "chapter": "18",
+    "figureCode": "Hình 18.4",
+    "caption": "Hình 18.4 Các đầu đốt nhiệt điện.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_316.jpg",
     "width": 484,
     "height": 337,
@@ -3060,6 +3860,26 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_19_1.jpg",
+    "width": 458,
+    "height": 278,
+    "page": 230,
+    "chapter": "19",
+    "figureCode": "Hình 19.1",
+    "caption": "Hình 19.1 Nạo: kỹ thuật cạo.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_19_2.jpg",
+    "width": 458,
+    "height": 257,
+    "page": 230,
+    "chapter": "19",
+    "figureCode": "Hình 19.2",
+    "caption": "Hình 19.2 Nạo: kỹ thuật khoét.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_325.jpg",
     "width": 334,
     "height": 340,
@@ -3080,13 +3900,23 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "img_330.jpg",
+    "width": 307,
+    "height": 317,
+    "page": 231,
+    "chapter": "19",
+    "figureCode": "Hình 19.3c",
+    "caption": "Hình 19.3 (Ảnh 3/6): (a–d) Dùng thìa nạo cạo bỏ dày sừng tiết bã. (e,f) Dùng dao điện đơn cực để cầm máu.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_329.jpg",
     "width": 308,
     "height": 307,
     "page": 231,
     "chapter": "19",
-    "figureCode": "Hình 19.3c",
-    "caption": "Hình 19.3 (Ảnh 3/6): (a–d) Dùng thìa nạo cạo bỏ dày sừng tiết bã. (e,f) Dùng dao điện đơn cực để cầm máu.",
+    "figureCode": "Hình 19.3b",
+    "caption": "Hình 19.3 (Ảnh 2/6): (a–d) Dùng thìa nạo cạo bỏ dày sừng tiết bã. (e,f) Dùng dao điện đơn cực để cầm máu.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3095,8 +3925,8 @@
     "height": 318,
     "page": 231,
     "chapter": "19",
-    "figureCode": "Hình 19.3b",
-    "caption": "Hình 19.3 (Ảnh 2/6): (a–d) Dùng thìa nạo cạo bỏ dày sừng tiết bã. (e,f) Dùng dao điện đơn cực để cầm máu.",
+    "figureCode": "Hình 19.3e",
+    "caption": "Hình 19.3 (e): Dùng dao điện đơn cực để cầm máu — [(a–d) Dùng thìa nạo cạo bỏ dày sừng tiết bã. (e,f) Dùng dao điện đơn cực để cầm máu.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3105,18 +3935,18 @@
     "height": 284,
     "page": 231,
     "chapter": "19",
-    "figureCode": "Hình 19.3e",
-    "caption": "Hình 19.3 (e): Dùng dao điện đơn cực để cầm máu — [(a–d) Dùng thìa nạo cạo bỏ dày sừng tiết bã. (e,f) Dùng dao điện đơn cực để cầm máu.]",
+    "figureCode": "Hình 19.3f",
+    "caption": "Hình 19.3 (f): Dùng dao điện đơn cực để cầm máu — [(a–d) Dùng thìa nạo cạo bỏ dày sừng tiết bã. (e,f) Dùng dao điện đơn cực để cầm máu.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_330.jpg",
-    "width": 307,
-    "height": 317,
-    "page": 231,
+    "file": "vec_19_5.jpg",
+    "width": 458,
+    "height": 569,
+    "page": 232,
     "chapter": "19",
-    "figureCode": "Hình 19.3f",
-    "caption": "Hình 19.3 (f): Dùng dao điện đơn cực để cầm máu — [(a–d) Dùng thìa nạo cạo bỏ dày sừng tiết bã. (e,f) Dùng dao điện đơn cực để cầm máu.]",
+    "figureCode": "Hình 19.5",
+    "caption": "Hình 19.5 (a) Cắt vát qua đáy tổn thương bằng lưỡi dao số 15. (b) Vết thương sau cắt vát và đốt điện. (c) Loại bỏ tổn thương bằng Dermablade. Xem Video Clip",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3126,7 +3956,7 @@
     "page": 232,
     "chapter": "19",
     "figureCode": "Hình 19.4a",
-    "caption": "Hình 19.4 (Ảnh 1/2): Sơ đồ minh họa kỹ thuật cắt vát.",
+    "caption": "Hình 19.4 (Ảnh 1/3): Sơ đồ minh họa kỹ thuật cắt vát.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3136,7 +3966,7 @@
     "page": 232,
     "chapter": "19",
     "figureCode": "Hình 19.4b",
-    "caption": "Hình 19.4 (Ảnh 2/2): Sơ đồ minh họa kỹ thuật cắt vát.",
+    "caption": "Hình 19.4 (Ảnh 2/3): Sơ đồ minh họa kỹ thuật cắt vát.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3145,8 +3975,18 @@
     "height": 340,
     "page": 232,
     "chapter": "19",
-    "figureCode": "Hình 19.5",
-    "caption": "Hình 19.5 (a) Cắt vát qua đáy tổn thương bằng lưỡi dao số 15. (b) Vết thương sau cắt vát và đốt điện. (c) Loại bỏ tổn thương bằng Dermablade. Xem Video Clip",
+    "figureCode": "Hình 19.4c",
+    "caption": "Hình 19.4 (Ảnh 3/3): Sơ đồ minh họa kỹ thuật cắt vát.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_19_6.jpg",
+    "width": 458,
+    "height": 185,
+    "page": 233,
+    "chapter": "19",
+    "figureCode": "Hình 19.6",
+    "caption": "Hình 19.6 Kỹ thuật cắt vát: (a) đúng và",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3325,8 +4165,8 @@
     "height": 349,
     "page": 239,
     "chapter": "19",
-    "figureCode": "Hình 19.16a",
-    "caption": "Hình 19.16 (a): Viêm sụn da nốt ở vành tai trên gờ luân tai: trước, — [Viêm sụn da nốt ở vành tai trên gờ luân tai, (a) trước, (b) trong và (c) sau phẫu thuật cắt bỏ.]",
+    "figureCode": "Hình 19.18a",
+    "caption": "Hình 19.18 (a): Sừng da trên gờ luân tai: trước và",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3335,28 +4175,8 @@
     "height": 364,
     "page": 239,
     "chapter": "19",
-    "figureCode": "Hình 19.18a",
-    "caption": "Hình 19.18 (a): Sừng da trên gờ luân tai: trước và",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_353.jpg",
-    "width": 188,
-    "height": 210,
-    "page": 239,
-    "chapter": "19",
-    "figureCode": "Hình 19.16c",
-    "caption": "Hình 19.16 (c): Viêm sụn da nốt ở vành tai trên gờ luân tai: sau phẫu thuật cắt bỏ — [Viêm sụn da nốt ở vành tai trên gờ luân tai, (a) trước, (b) trong và (c) sau phẫu thuật cắt bỏ.]",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_352.jpg",
-    "width": 321,
-    "height": 358,
-    "page": 239,
-    "chapter": "19",
-    "figureCode": "Hình 19.16b",
-    "caption": "Hình 19.16 (b): Viêm sụn da nốt ở vành tai trên gờ luân tai: trong và — [Viêm sụn da nốt ở vành tai trên gờ luân tai, (a) trước, (b) trong và (c) sau phẫu thuật cắt bỏ.]",
+    "figureCode": "Hình 19.18b",
+    "caption": "Hình 19.18 (b): Sừng da trên gờ luân tai: sau phẫu thuật cắt hình chêm. Lưu ý dấu hiệu tổn thương do nắng (dày sừng quang hóa trên đối luân tai)",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3365,8 +4185,28 @@
     "height": 364,
     "page": 239,
     "chapter": "19",
-    "figureCode": "Hình 19.18b",
-    "caption": "Hình 19.18 (b): Sừng da trên gờ luân tai: sau phẫu thuật cắt hình chêm. Lưu ý dấu hiệu tổn thương do nắng (dày sừng quang hóa trên đối luân tai)",
+    "figureCode": "Hình 19.16b",
+    "caption": "Hình 19.16 (b): Viêm sụn da nốt ở vành tai trên gờ luân tai: trong và — [Viêm sụn da nốt ở vành tai trên gờ luân tai, (a) trước, (b) trong và (c) sau phẫu thuật cắt bỏ.]",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_352.jpg",
+    "width": 321,
+    "height": 358,
+    "page": 239,
+    "chapter": "19",
+    "figureCode": "Hình 19.16a",
+    "caption": "Hình 19.16 (a): Viêm sụn da nốt ở vành tai trên gờ luân tai: trước, — [Viêm sụn da nốt ở vành tai trên gờ luân tai, (a) trước, (b) trong và (c) sau phẫu thuật cắt bỏ.]",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_353.jpg",
+    "width": 188,
+    "height": 210,
+    "page": 239,
+    "chapter": "19",
+    "figureCode": "Hình 19.18c",
+    "caption": "Hình 19.18 (Ảnh 3/4): Sừng da trên gờ luân tai (a) trước và (b) sau phẫu thuật cắt hình chêm. Lưu ý dấu hiệu tổn thương do nắng (dày sừng quang hóa trên đối luân tai).",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3375,8 +4215,8 @@
     "height": 314,
     "page": 239,
     "chapter": "19",
-    "figureCode": "Hình 19.18c",
-    "caption": "Hình 19.18 (Ảnh 3/3): Sừng da trên gờ luân tai (a) trước và (b) sau phẫu thuật cắt hình chêm. Lưu ý dấu hiệu tổn thương do nắng (dày sừng quang hóa trên đối luân tai).",
+    "figureCode": "Hình 19.18d",
+    "caption": "Hình 19.18 (Ảnh 4/4): Sừng da trên gờ luân tai (a) trước và (b) sau phẫu thuật cắt hình chêm. Lưu ý dấu hiệu tổn thương do nắng (dày sừng quang hóa trên đối luân tai).",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3407,6 +4247,16 @@
     "chapter": "20",
     "figureCode": "Hình 20.1",
     "caption": "Hình 20.1 Nang được đánh dấu quanh chu vi và dọc theo đường rạch trước phẫu thuật. Xem Video Clip 20.1: http://goo. gl/ iRBGb.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_20_2.jpg",
+    "width": 937,
+    "height": 641,
+    "page": 245,
+    "chapter": "20",
+    "figureCode": "Hình 20.2",
+    "caption": "Hình 20.2 Sơ đồ cắt bỏ nang thượng bì. Xem Video Clip 20.2: http://goo.gl/qn8OM.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3450,8 +4300,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_375.jpg",
-    "width": 323,
+    "file": "img_374.jpg",
+    "width": 328,
     "height": 339,
     "page": 246,
     "chapter": "20",
@@ -3460,8 +4310,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_374.jpg",
-    "width": 328,
+    "file": "img_375.jpg",
+    "width": 323,
     "height": 339,
     "page": 246,
     "chapter": "20",
@@ -3510,9 +4360,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_380.jpg",
-    "width": 486,
-    "height": 337,
+    "file": "img_382.jpg",
+    "width": 488,
+    "height": 339,
     "page": 247,
     "chapter": "20",
     "figureCode": "Hình 20.6b",
@@ -3520,9 +4370,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_382.jpg",
-    "width": 488,
-    "height": 339,
+    "file": "img_380.jpg",
+    "width": 486,
+    "height": 337,
     "page": 247,
     "chapter": "20",
     "figureCode": "Hình 20.6d",
@@ -3536,7 +4386,7 @@
     "page": 248,
     "chapter": "20",
     "figureCode": "Hình 20.7a",
-    "caption": "Hình 20.7 (Ảnh 1/6): Bóc tách cẩn thận bằng kéo mổ lác.",
+    "caption": "Hình 20.7 (Ảnh 1/4): Bóc tách cẩn thận bằng kéo mổ lác.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3546,37 +4396,7 @@
     "page": 248,
     "chapter": "20",
     "figureCode": "Hình 20.7c",
-    "caption": "Hình 20.7 (Ảnh 3/6): Bóc tách cẩn thận bằng kéo mổ lác.",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_387.jpg",
-    "width": 486,
-    "height": 339,
-    "page": 248,
-    "chapter": "20",
-    "figureCode": "Hình 20.7e",
-    "caption": "Hình 20.7 (Ảnh 5/6): Bóc tách cẩn thận bằng kéo mổ lác.",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_389.jpg",
-    "width": 338,
-    "height": 489,
-    "page": 248,
-    "chapter": "20",
-    "figureCode": "Hình 20.8a",
-    "caption": "Hình 20.8 (a): Đánh dấu: và cắt bỏ — [Đánh dấu (a) và cắt bỏ (b, c) nang lông. (d) Đôi khi cần khâu mũi đệm để đóng vết mổ.]",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_384.jpg",
-    "width": 483,
-    "height": 337,
-    "page": 248,
-    "chapter": "20",
-    "figureCode": "Hình 20.7b",
-    "caption": "Hình 20.7 (Ảnh 2/6): Bóc tách cẩn thận bằng kéo mổ lác.",
+    "caption": "Hình 20.7 (Ảnh 3/4): Bóc tách cẩn thận bằng kéo mổ lác.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3585,18 +4405,18 @@
     "height": 339,
     "page": 248,
     "chapter": "20",
-    "figureCode": "Hình 20.7d",
-    "caption": "Hình 20.7 (Ảnh 4/6): Bóc tách cẩn thận bằng kéo mổ lác.",
+    "figureCode": "Hình 20.8a",
+    "caption": "Hình 20.8 (a): Đánh dấu: và cắt bỏ — [Đánh dấu (a) và cắt bỏ (b, c) nang lông. (d) Đôi khi cần khâu mũi đệm để đóng vết mổ.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_388.jpg",
+    "file": "img_389.jpg",
     "width": 338,
-    "height": 484,
+    "height": 489,
     "page": 248,
     "chapter": "20",
-    "figureCode": "Hình 20.7f",
-    "caption": "Hình 20.7 (Ảnh 6/6): Bóc tách cẩn thận bằng kéo mổ lác.",
+    "figureCode": "Hình 20.8c",
+    "caption": "Hình 20.8 (c): Đánh dấu: nang lông — [Đánh dấu (a) và cắt bỏ (b, c) nang lông. (d) Đôi khi cần khâu mũi đệm để đóng vết mổ.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3605,8 +4425,38 @@
     "height": 339,
     "page": 248,
     "chapter": "20",
+    "figureCode": "Hình 20.7b",
+    "caption": "Hình 20.7 (Ảnh 2/4): Bóc tách cẩn thận bằng kéo mổ lác.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_387.jpg",
+    "width": 486,
+    "height": 339,
+    "page": 248,
+    "chapter": "20",
+    "figureCode": "Hình 20.7d",
+    "caption": "Hình 20.7 (Ảnh 4/4): Bóc tách cẩn thận bằng kéo mổ lác.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_388.jpg",
+    "width": 338,
+    "height": 484,
+    "page": 248,
+    "chapter": "20",
     "figureCode": "Hình 20.8b",
     "caption": "Hình 20.8 (b): Đánh dấu: nang lông — [Đánh dấu (a) và cắt bỏ (b, c) nang lông. (d) Đôi khi cần khâu mũi đệm để đóng vết mổ.]",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_384.jpg",
+    "width": 483,
+    "height": 337,
+    "page": 248,
+    "chapter": "20",
+    "figureCode": "Hình 20.8d",
+    "caption": "Hình 20.8 (d): Đánh dấu: Đôi khi cần khâu mũi đệm để đóng vết mổ — [Đánh dấu (a) và cắt bỏ (b, c) nang lông. (d) Đôi khi cần khâu mũi đệm để đóng vết mổ.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3710,7 +4560,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_400.jpg",
+    "file": "img_402.jpg",
     "width": 486,
     "height": 314,
     "page": 251,
@@ -3720,7 +4570,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_402.jpg",
+    "file": "img_400.jpg",
     "width": 486,
     "height": 314,
     "page": 251,
@@ -3785,8 +4635,8 @@
     "height": 310,
     "page": 254,
     "chapter": "20",
-    "figureCode": "Hình 20.15c",
-    "caption": "Hình 20.15 (Ảnh 3/4): Cắt bỏ nang sụn mi: (a) gây tê bề mặt và (b) gây tê thấm.",
+    "figureCode": "Hình 20.16a",
+    "caption": "Hình 20.16 (a): Kẹp chắp hoặc kẹp sụn mi và thìa nạo",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3795,8 +4645,8 @@
     "height": 339,
     "page": 254,
     "chapter": "20",
-    "figureCode": "Hình 20.16a",
-    "caption": "Hình 20.16 (a): Kẹp chắp hoặc kẹp sụn mi và thìa nạo",
+    "figureCode": "Hình 20.16c",
+    "caption": "Hình 20.16 (c): Nang được rạch bằng lưỡi dao số 11",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3815,8 +4665,8 @@
     "height": 314,
     "page": 254,
     "chapter": "20",
-    "figureCode": "Hình 20.15d",
-    "caption": "Hình 20.15 (Ảnh 4/4): Cắt bỏ nang sụn mi: (a) gây tê bề mặt và (b) gây tê thấm.",
+    "figureCode": "Hình 20.16b",
+    "caption": "Hình 20.16 (b): Kẹp sụn mi đặt đúng vị trí với nang ở trung tâm",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3825,8 +4675,8 @@
     "height": 339,
     "page": 254,
     "chapter": "20",
-    "figureCode": "Hình 20.16b",
-    "caption": "Hình 20.16 (b): Kẹp sụn mi đặt đúng vị trí với nang ở trung tâm",
+    "figureCode": "Hình 20.16d",
+    "caption": "Hình 20.16 (d): Dùng thìa nạo chắp lấy bỏ chất chứa bên trong và nạo thành nang",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3970,23 +4820,13 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_424.jpg",
-    "width": 486,
-    "height": 339,
-    "page": 257,
-    "chapter": "20",
-    "figureCode": "Hình 20.21b",
-    "caption": "Hình 20.21 (Ảnh 2/8): Lấy bỏ u mỡ lớn ở cổ (tiếp theo). c) Bóc tách tù da bằng kéo cắt lác cong. (d) Ngón tay mang găng vô khuẩn bóc tách mặt sâu. (e) Kẹp cầm máu giữ u mỡ để tiếp tục bóc tách tù. (f) U mỡ gần như được lấy bỏ hoàn toàn, lộ các chỗ bám sâu. (g) Đã lấy bỏ u mỡ. (h) Kéo mép da qua để đánh giá phần da thừa. (i) Đóng bằng mũi khâu sâu để xóa khoang trống, và (j) khâu da.",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
     "file": "img_426.jpg",
     "width": 486,
     "height": 338,
     "page": 257,
     "chapter": "20",
-    "figureCode": "Hình 20.21d",
-    "caption": "Hình 20.21 (d): Ngón tay mang găng vô khuẩn bóc tách mặt sâu",
+    "figureCode": "Hình 20.21b",
+    "caption": "Hình 20.21 (Ảnh 2/8): Lấy bỏ u mỡ lớn ở cổ (tiếp theo). c) Bóc tách tù da bằng kéo cắt lác cong. (d) Ngón tay mang găng vô khuẩn bóc tách mặt sâu. (e) Kẹp cầm máu giữ u mỡ để tiếp tục bóc tách tù. (f) U mỡ gần như được lấy bỏ hoàn toàn, lộ các chỗ bám sâu. (g) Đã lấy bỏ u mỡ. (h) Kéo mép da qua để đánh giá phần da thừa. (i) Đóng bằng mũi khâu sâu để xóa khoang trống, và (j) khâu da.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -3995,12 +4835,22 @@
     "height": 337,
     "page": 257,
     "chapter": "20",
+    "figureCode": "Hình 20.21d",
+    "caption": "Hình 20.21 (d): Ngón tay mang găng vô khuẩn bóc tách mặt sâu",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_430.jpg",
+    "width": 486,
+    "height": 339,
+    "page": 257,
+    "chapter": "20",
     "figureCode": "Hình 20.21f",
     "caption": "Hình 20.21 (f): U mỡ gần như được lấy bỏ hoàn toàn, lộ các chỗ bám sâu",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_430.jpg",
+    "file": "img_424.jpg",
     "width": 486,
     "height": 339,
     "page": 257,
@@ -4105,8 +4955,8 @@
     "height": 364,
     "page": 264,
     "chapter": "21",
-    "figureCode": "Hình 21.4a",
-    "caption": "Hình 21.4 (a): Các khối tụ máu lớn ở: đùi và — [Các khối tụ máu lớn ở (a) đùi và (b) da đầu.]",
+    "figureCode": "Hình 21.6a",
+    "caption": "Hình 21.6 (Ảnh 1/5): Khối tụ dịch lớn ở đùi.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4115,8 +4965,8 @@
     "height": 337,
     "page": 264,
     "chapter": "21",
-    "figureCode": "Hình 21.6a",
-    "caption": "Hình 21.6 (Ảnh 1/4): Khối tụ dịch lớn ở đùi.",
+    "figureCode": "Hình 21.6b",
+    "caption": "Hình 21.6 (Ảnh 2/5): Khối tụ dịch lớn ở đùi.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4125,8 +4975,8 @@
     "height": 339,
     "page": 264,
     "chapter": "21",
-    "figureCode": "Hình 21.6b",
-    "caption": "Hình 21.6 (Ảnh 2/4): Khối tụ dịch lớn ở đùi.",
+    "figureCode": "Hình 21.6c",
+    "caption": "Hình 21.6 (Ảnh 3/5): Khối tụ dịch lớn ở đùi.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4135,8 +4985,8 @@
     "height": 337,
     "page": 264,
     "chapter": "21",
-    "figureCode": "Hình 21.6c",
-    "caption": "Hình 21.6 (Ảnh 3/4): Khối tụ dịch lớn ở đùi.",
+    "figureCode": "Hình 21.6d",
+    "caption": "Hình 21.6 (Ảnh 4/5): Khối tụ dịch lớn ở đùi.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4145,8 +4995,8 @@
     "height": 364,
     "page": 264,
     "chapter": "21",
-    "figureCode": "Hình 21.4b",
-    "caption": "Hình 21.4 (b): Các khối tụ máu lớn ở: da đầu — [Các khối tụ máu lớn ở (a) đùi và (b) da đầu.]",
+    "figureCode": "Hình 21.4",
+    "caption": "Hình 21.4 Các khối tụ máu lớn ở (a) đùi và (b) da đầu.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4155,8 +5005,8 @@
     "height": 339,
     "page": 264,
     "chapter": "21",
-    "figureCode": "Hình 21.6d",
-    "caption": "Hình 21.6 (Ảnh 4/4): Khối tụ dịch lớn ở đùi.",
+    "figureCode": "Hình 21.6e",
+    "caption": "Hình 21.6 (Ảnh 5/5): Khối tụ dịch lớn ở đùi.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4250,9 +5100,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_472.jpg",
-    "width": 361,
-    "height": 290,
+    "file": "img_473.jpg",
+    "width": 363,
+    "height": 291,
     "page": 267,
     "chapter": "21",
     "figureCode": "Hình 21.11c",
@@ -4260,8 +5110,18 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_471.jpg",
-    "width": 363,
+    "file": "vec_21_10.jpg",
+    "width": 458,
+    "height": 319,
+    "page": 267,
+    "chapter": "21",
+    "figureCode": "Hình 21.10",
+    "caption": "Hình 21.10 Phục hồi rách dái tai.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_472.jpg",
+    "width": 361,
     "height": 290,
     "page": 267,
     "chapter": "21",
@@ -4270,9 +5130,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_473.jpg",
+    "file": "img_471.jpg",
     "width": 363,
-    "height": 291,
+    "height": 290,
     "page": 267,
     "chapter": "21",
     "figureCode": "Hình 21.11d",
@@ -4290,8 +5150,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_476.jpg",
-    "width": 326,
+    "file": "img_475.jpg",
+    "width": 328,
     "height": 339,
     "page": 268,
     "chapter": "21",
@@ -4300,8 +5160,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_475.jpg",
-    "width": 328,
+    "file": "img_476.jpg",
+    "width": 326,
     "height": 339,
     "page": 268,
     "chapter": "21",
@@ -4317,6 +5177,26 @@
     "chapter": "21",
     "figureCode": "Hình 21.13",
     "caption": "Hình 21.13 (a) Lưỡi câu găm sâu trong cung mày, sau đó được lấy ra bằng phương pháp che ngạnh.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_21_14.jpg",
+    "width": 458,
+    "height": 425,
+    "page": 269,
+    "chapter": "21",
+    "figureCode": "Hình 21.14",
+    "caption": "Hình 21.14 Phương pháp che ngạnh.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_21_15.jpg",
+    "width": 458,
+    "height": 689,
+    "page": 269,
+    "chapter": "21",
+    "figureCode": "Hình 21.15",
+    "caption": "Hình 21.15 Phương pháp giật dây.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4340,7 +5220,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_481.jpg",
+    "file": "img_480.jpg",
     "width": 471,
     "height": 337,
     "page": 274,
@@ -4350,7 +5230,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_480.jpg",
+    "file": "img_481.jpg",
     "width": 471,
     "height": 337,
     "page": 274,
@@ -4380,7 +5260,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_485.jpg",
+    "file": "img_488.jpg",
     "width": 472,
     "height": 314,
     "page": 275,
@@ -4390,7 +5270,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_488.jpg",
+    "file": "img_487.jpg",
     "width": 472,
     "height": 314,
     "page": 275,
@@ -4400,8 +5280,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_484.jpg",
-    "width": 473,
+    "file": "img_485.jpg",
+    "width": 472,
     "height": 314,
     "page": 275,
     "chapter": "22",
@@ -4410,7 +5290,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_486.jpg",
+    "file": "img_484.jpg",
     "width": 473,
     "height": 314,
     "page": 275,
@@ -4420,8 +5300,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_487.jpg",
-    "width": 472,
+    "file": "img_486.jpg",
+    "width": 473,
     "height": 314,
     "page": 275,
     "chapter": "22",
@@ -4490,8 +5370,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_494.jpg",
-    "width": 471,
+    "file": "img_496.jpg",
+    "width": 473,
     "height": 337,
     "page": 278,
     "chapter": "22",
@@ -4500,8 +5380,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_496.jpg",
-    "width": 473,
+    "file": "img_494.jpg",
+    "width": 471,
     "height": 337,
     "page": 278,
     "chapter": "22",
@@ -4570,9 +5450,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_502.jpg",
-    "width": 483,
-    "height": 337,
+    "file": "img_504.jpg",
+    "width": 487,
+    "height": 338,
     "page": 281,
     "chapter": "22",
     "figureCode": "Hình 11.14a",
@@ -4580,9 +5460,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_504.jpg",
-    "width": 487,
-    "height": 338,
+    "file": "img_502.jpg",
+    "width": 483,
+    "height": 337,
     "page": 281,
     "chapter": "22",
     "figureCode": "Hình 11.14b",
@@ -4676,7 +5556,7 @@
     "page": 285,
     "chapter": "23",
     "figureCode": "Hình 23.3a",
-    "caption": "Hình 23.3 (Ảnh 1/4): Máy đốt điện đơn cực, với bộ hút khói ở bên dưới.",
+    "caption": "Hình 23.3 (Ảnh 1/5): Máy đốt điện đơn cực, với bộ hút khói ở bên dưới.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4685,8 +5565,8 @@
     "height": 262,
     "page": 285,
     "chapter": "23",
-    "figureCode": "Hình 23.3b",
-    "caption": "Hình 23.3 (Ảnh 2/4): Máy đốt điện đơn cực, với bộ hút khói ở bên dưới.",
+    "figureCode": "Hình 23.3c",
+    "caption": "Hình 23.3 (Ảnh 3/5): Máy đốt điện đơn cực, với bộ hút khói ở bên dưới.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4695,8 +5575,8 @@
     "height": 262,
     "page": 285,
     "chapter": "23",
-    "figureCode": "Hình 23.2",
-    "caption": "Hình 23.2 Kẹp vòng ngoài da (kẹp vòng): đầu vòng (b) ôm trọn và giữ ống dẫn tinh.",
+    "figureCode": "Hình 23.3b",
+    "caption": "Hình 23.3 (Ảnh 2/5): Máy đốt điện đơn cực, với bộ hút khói ở bên dưới.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4705,8 +5585,8 @@
     "height": 263,
     "page": 285,
     "chapter": "23",
-    "figureCode": "Hình 23.3c",
-    "caption": "Hình 23.3 (Ảnh 3/4): Máy đốt điện đơn cực, với bộ hút khói ở bên dưới.",
+    "figureCode": "Hình 23.3d",
+    "caption": "Hình 23.3 (Ảnh 4/5): Máy đốt điện đơn cực, với bộ hút khói ở bên dưới.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4715,8 +5595,8 @@
     "height": 461,
     "page": 285,
     "chapter": "23",
-    "figureCode": "Hình 23.3d",
-    "caption": "Hình 23.3 (Ảnh 4/4): Máy đốt điện đơn cực, với bộ hút khói ở bên dưới.",
+    "figureCode": "Hình 23.3e",
+    "caption": "Hình 23.3 (Ảnh 5/5): Máy đốt điện đơn cực, với bộ hút khói ở bên dưới.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4770,8 +5650,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_524.jpg",
-    "width": 326,
+    "file": "img_523.jpg",
+    "width": 328,
     "height": 339,
     "page": 287,
     "chapter": "23",
@@ -4780,8 +5660,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_523.jpg",
-    "width": 328,
+    "file": "img_524.jpg",
+    "width": 326,
     "height": 339,
     "page": 287,
     "chapter": "23",
@@ -4796,7 +5676,7 @@
     "page": 288,
     "chapter": "23",
     "figureCode": "Hình 23.7a",
-    "caption": "Hình 23.7 (Ảnh 1/3): Đường rạch bằng phẫu thuật sóng cao tần qua các lớp bìu tới ống dẫn tinh, bộc lộ trong phẫu trường không chảy máu.",
+    "caption": "Hình 23.7 (Ảnh 1/2): Đường rạch bằng phẫu thuật sóng cao tần qua các lớp bìu tới ống dẫn tinh, bộc lộ trong phẫu trường không chảy máu.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4805,8 +5685,8 @@
     "height": 337,
     "page": 288,
     "chapter": "23",
-    "figureCode": "Hình 23.7c",
-    "caption": "Hình 23.7 (Ảnh 3/3): Đường rạch bằng phẫu thuật sóng cao tần qua các lớp bìu tới ống dẫn tinh, bộc lộ trong phẫu trường không chảy máu.",
+    "figureCode": "Hình 23.8a",
+    "caption": "Hình 23.8 (a): Ống dẫn tinh ban đầu: được ‘xuyên’ bằng kẹp phẫu tích mảnh, sau đó",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4815,8 +5695,8 @@
     "height": 339,
     "page": 288,
     "chapter": "23",
-    "figureCode": "Hình 23.8a",
-    "caption": "Hình 23.8 (a): Ống dẫn tinh ban đầu: được ‘xuyên’ bằng kẹp phẫu tích mảnh, sau đó",
+    "figureCode": "Hình 23.8b",
+    "caption": "Hình 23.8 (b): Ống dẫn tinh ban đầu: nâng lên, và cuối cùng",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4825,8 +5705,8 @@
     "height": 336,
     "page": 288,
     "chapter": "23",
-    "figureCode": "Hình 23.8b",
-    "caption": "Hình 23.8 (b): Ống dẫn tinh ban đầu: nâng lên, và cuối cùng",
+    "figureCode": "Hình 23.8c",
+    "caption": "Hình 23.8 (c): Ống dẫn tinh ban đầu: nâng lên hoàn toàn và bộc lộ",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4836,7 +5716,7 @@
     "page": 288,
     "chapter": "23",
     "figureCode": "Hình 23.7b",
-    "caption": "Hình 23.7 (Ảnh 2/3): Đường rạch bằng phẫu thuật sóng cao tần qua các lớp bìu tới ống dẫn tinh, bộc lộ trong phẫu trường không chảy máu.",
+    "caption": "Hình 23.7 (Ảnh 2/2): Đường rạch bằng phẫu thuật sóng cao tần qua các lớp bìu tới ống dẫn tinh, bộc lộ trong phẫu trường không chảy máu.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4880,7 +5760,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_535.jpg",
+    "file": "img_534.jpg",
     "width": 471,
     "height": 336,
     "page": 290,
@@ -4900,7 +5780,7 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_534.jpg",
+    "file": "img_535.jpg",
     "width": 471,
     "height": 336,
     "page": 290,
@@ -4945,8 +5825,8 @@
     "height": 462,
     "page": 298,
     "chapter": "24",
-    "figureCode": "Hình 24.3b",
-    "caption": "Hình 24.3 (Ảnh 2/2): Đặt garô ngón chân. Xem Video Clip 24.2— http://goo.gl/8a7br.",
+    "figureCode": "Hình 24.3",
+    "caption": "Hình 24.3 Đặt garô ngón chân. Xem Video Clip 24.2— http://goo.gl/8a7br.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4955,8 +5835,8 @@
     "height": 464,
     "page": 298,
     "chapter": "24",
-    "figureCode": "Hình 24.4b",
-    "caption": "Hình 24.4 (Ảnh 2/3): Giải phóng bờ móng. Xem Video Clip 24.3—http:// goo.gl/d6JAX.",
+    "figureCode": "Hình 24.4c",
+    "caption": "Hình 24.4 (Ảnh 3/4): Giải phóng bờ móng. Xem Video Clip 24.3—http:// goo.gl/d6JAX.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4965,8 +5845,8 @@
     "height": 400,
     "page": 298,
     "chapter": "24",
-    "figureCode": "Hình 24.3a",
-    "caption": "Hình 24.3 (Ảnh 1/2): Đặt garô ngón chân. Xem Video Clip 24.2— http://goo.gl/8a7br.",
+    "figureCode": "Hình 24.4a",
+    "caption": "Hình 24.4 (Ảnh 1/4): Giải phóng bờ móng. Xem Video Clip 24.3—http:// goo.gl/d6JAX.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4975,8 +5855,8 @@
     "height": 462,
     "page": 298,
     "chapter": "24",
-    "figureCode": "Hình 24.4a",
-    "caption": "Hình 24.4 (Ảnh 1/3): Giải phóng bờ móng. Xem Video Clip 24.3—http:// goo.gl/d6JAX.",
+    "figureCode": "Hình 24.4b",
+    "caption": "Hình 24.4 (Ảnh 2/4): Giải phóng bờ móng. Xem Video Clip 24.3—http:// goo.gl/d6JAX.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -4985,8 +5865,8 @@
     "height": 461,
     "page": 298,
     "chapter": "24",
-    "figureCode": "Hình 24.4c",
-    "caption": "Hình 24.4 (Ảnh 3/3): Giải phóng bờ móng. Xem Video Clip 24.3—http:// goo.gl/d6JAX.",
+    "figureCode": "Hình 24.4d",
+    "caption": "Hình 24.4 (Ảnh 4/4): Giải phóng bờ móng. Xem Video Clip 24.3—http:// goo.gl/d6JAX.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5010,13 +5890,13 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_550.jpg",
-    "width": 307,
-    "height": 337,
+    "file": "img_549.jpg",
+    "width": 322,
+    "height": 362,
     "page": 299,
     "chapter": "24",
-    "figureCode": "Hình 24.5",
-    "caption": "Hình 24.5 Cắt dọc bản móng.",
+    "figureCode": "Hình 24.7a",
+    "caption": "Hình 24.7 (Ảnh 1/3): Chiều dài mảnh móng hình chêm.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5025,8 +5905,8 @@
     "height": 364,
     "page": 299,
     "chapter": "24",
-    "figureCode": "Hình 24.7b",
-    "caption": "Hình 24.7 (Ảnh 2/2): Chiều dài mảnh móng hình chêm.",
+    "figureCode": "Hình 24.7c",
+    "caption": "Hình 24.7 (Ảnh 3/3): Chiều dài mảnh móng hình chêm.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5035,8 +5915,8 @@
     "height": 363,
     "page": 299,
     "chapter": "24",
-    "figureCode": "Hình 24.7a",
-    "caption": "Hình 24.7 (Ảnh 1/2): Chiều dài mảnh móng hình chêm.",
+    "figureCode": "Hình 24.7b",
+    "caption": "Hình 24.7 (Ảnh 2/3): Chiều dài mảnh móng hình chêm.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5050,9 +5930,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_549.jpg",
-    "width": 322,
-    "height": 362,
+    "file": "img_550.jpg",
+    "width": 307,
+    "height": 337,
     "page": 299,
     "chapter": "24",
     "figureCode": "Hình 24.9a",
@@ -5140,9 +6020,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_571.jpg",
+    "file": "img_576.jpg",
     "width": 244,
-    "height": 351,
+    "height": 358,
     "page": 305,
     "chapter": "25",
     "figureCode": "Hình 25.1a",
@@ -5150,33 +6030,13 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_573.jpg",
+    "file": "img_571.jpg",
     "width": 244,
     "height": 351,
     "page": 305,
     "chapter": "25",
     "figureCode": "Hình 25.1b",
     "caption": "Hình 25.1 (Ảnh 2/6): Cắt bỏ hình lưỡi liềm ở vùng trán bên.",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_572.jpg",
-    "width": 244,
-    "height": 358,
-    "page": 305,
-    "chapter": "25",
-    "figureCode": "Hình 25.1d",
-    "caption": "Hình 25.1 (Ảnh 4/6): Cắt bỏ hình lưỡi liềm ở vùng trán bên.",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_574.jpg",
-    "width": 244,
-    "height": 358,
-    "page": 305,
-    "chapter": "25",
-    "figureCode": "Hình 25.1e",
-    "caption": "Hình 25.1 (Ảnh 5/6): Cắt bỏ hình lưỡi liềm ở vùng trán bên.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5190,7 +6050,27 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_576.jpg",
+    "file": "img_573.jpg",
+    "width": 244,
+    "height": 351,
+    "page": 305,
+    "chapter": "25",
+    "figureCode": "Hình 25.1d",
+    "caption": "Hình 25.1 (Ảnh 4/6): Cắt bỏ hình lưỡi liềm ở vùng trán bên.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_572.jpg",
+    "width": 244,
+    "height": 358,
+    "page": 305,
+    "chapter": "25",
+    "figureCode": "Hình 25.1e",
+    "caption": "Hình 25.1 (Ảnh 5/6): Cắt bỏ hình lưỡi liềm ở vùng trán bên.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_574.jpg",
     "width": 244,
     "height": 358,
     "page": 305,
@@ -5205,8 +6085,8 @@
     "height": 335,
     "page": 306,
     "chapter": "25",
-    "figureCode": "Hình 25.2a",
-    "caption": "Hình 25.2 (Ảnh 1/3): Cắt bỏ hình lưỡi liềm trên má, đóng bằng chỉ MonocrylTM khâu sâu.",
+    "figureCode": "Hình 25.2b",
+    "caption": "Hình 25.2 (Ảnh 2/4): Cắt bỏ hình lưỡi liềm trên má, đóng bằng chỉ MonocrylTM khâu sâu.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5215,8 +6095,8 @@
     "height": 335,
     "page": 306,
     "chapter": "25",
-    "figureCode": "Hình 25.2b",
-    "caption": "Hình 25.2 (Ảnh 2/3): Cắt bỏ hình lưỡi liềm trên má, đóng bằng chỉ MonocrylTM khâu sâu.",
+    "figureCode": "Hình 25.2c",
+    "caption": "Hình 25.2 (Ảnh 3/4): Cắt bỏ hình lưỡi liềm trên má, đóng bằng chỉ MonocrylTM khâu sâu.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5230,13 +6110,23 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "img_581.jpg",
+    "width": 245,
+    "height": 351,
+    "page": 306,
+    "chapter": "25",
+    "figureCode": "Hình 25.3b",
+    "caption": "Hình 25.3 (Ảnh 2/7): (a–d) Cắt bỏ tạo hình chữ M phía trên môi. (e) Vị trí đường rạch 1 tuần sau đó. (f,g) Tạo hình chữ M ở rãnh mũi má. (h) Rãnh mũi má 1 tháng sau thủ thuật.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_579.jpg",
     "width": 247,
     "height": 351,
     "page": 306,
     "chapter": "25",
-    "figureCode": "Hình 25.3b",
-    "caption": "Hình 25.3 (Ảnh 2/8): (a–d) Cắt bỏ tạo hình chữ M phía trên môi. (e) Vị trí đường rạch 1 tuần sau đó. (f,g) Tạo hình chữ M ở rãnh mũi má. (h) Rãnh mũi má 1 tháng sau thủ thuật.",
+    "figureCode": "Hình 25.3d",
+    "caption": "Hình 25.3 (d): Cắt bỏ tạo hình chữ M phía trên môi",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5250,6 +6140,36 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "img_584.jpg",
+    "width": 244,
+    "height": 358,
+    "page": 306,
+    "chapter": "25",
+    "figureCode": "Hình 25.2a",
+    "caption": "Hình 25.2 (Ảnh 1/4): Cắt bỏ hình lưỡi liềm trên má, đóng bằng chỉ MonocrylTM khâu sâu.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_587.jpg",
+    "width": 246,
+    "height": 335,
+    "page": 306,
+    "chapter": "25",
+    "figureCode": "Hình 25.2d",
+    "caption": "Hình 25.2 (Ảnh 4/4): Cắt bỏ hình lưỡi liềm trên má, đóng bằng chỉ MonocrylTM khâu sâu.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_583.jpg",
+    "width": 246,
+    "height": 351,
+    "page": 306,
+    "chapter": "25",
+    "figureCode": "Hình 25.3c",
+    "caption": "Hình 25.3 (Ảnh 3/7): (a–d) Cắt bỏ tạo hình chữ M phía trên môi. (e) Vị trí đường rạch 1 tuần sau đó. (f,g) Tạo hình chữ M ở rãnh mũi má. (h) Rãnh mũi má 1 tháng sau thủ thuật.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_580.jpg",
     "width": 245,
     "height": 358,
@@ -5260,36 +6180,6 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_587.jpg",
-    "width": 246,
-    "height": 335,
-    "page": 306,
-    "chapter": "25",
-    "figureCode": "Hình 25.2c",
-    "caption": "Hình 25.2 (Ảnh 3/3): Cắt bỏ hình lưỡi liềm trên má, đóng bằng chỉ MonocrylTM khâu sâu.",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_581.jpg",
-    "width": 245,
-    "height": 351,
-    "page": 306,
-    "chapter": "25",
-    "figureCode": "Hình 25.3c",
-    "caption": "Hình 25.3 (Ảnh 3/8): (a–d) Cắt bỏ tạo hình chữ M phía trên môi. (e) Vị trí đường rạch 1 tuần sau đó. (f,g) Tạo hình chữ M ở rãnh mũi má. (h) Rãnh mũi má 1 tháng sau thủ thuật.",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_583.jpg",
-    "width": 246,
-    "height": 351,
-    "page": 306,
-    "chapter": "25",
-    "figureCode": "Hình 25.3d",
-    "caption": "Hình 25.3 (d): Cắt bỏ tạo hình chữ M phía trên môi",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
     "file": "img_582.jpg",
     "width": 245,
     "height": 358,
@@ -5297,16 +6187,6 @@
     "chapter": "25",
     "figureCode": "Hình 25.3g",
     "caption": "Hình 25.3 (g): Tạo hình chữ M ở rãnh mũi má",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_584.jpg",
-    "width": 244,
-    "height": 358,
-    "page": 306,
-    "chapter": "25",
-    "figureCode": "Hình 25.3h",
-    "caption": "Hình 25.3 (h): Rãnh mũi má 1 tháng sau thủ thuật",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5385,14 +6265,24 @@
     "height": 339,
     "page": 308,
     "chapter": "25",
-    "figureCode": "Hình 25.7b",
-    "caption": "Hình 25.7 (Ảnh 2/3): (a–c) Vạt ngón tay. (d) Vị trí vạt ngón tay 1 tháng sau đó.",
+    "figureCode": "Hình 25.7c",
+    "caption": "Hình 25.7 (c): Vạt ngón tay — [(a–c) Vạt ngón tay. (d) Vị trí vạt ngón tay 1 tháng sau đó.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_595.jpg",
-    "width": 487,
-    "height": 339,
+    "file": "vec_25_5.jpg",
+    "width": 458,
+    "height": 257,
+    "page": 308,
+    "chapter": "25",
+    "figureCode": "Hình 25.5",
+    "caption": "Hình 25.5 Mũi khâu đánh dấu.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_25_6.jpg",
+    "width": 458,
+    "height": 258,
     "page": 308,
     "chapter": "25",
     "figureCode": "Hình 25.6",
@@ -5405,8 +6295,18 @@
     "height": 339,
     "page": 308,
     "chapter": "25",
-    "figureCode": "Hình 25.7c",
-    "caption": "Hình 25.7 (c): Vạt ngón tay — [(a–c) Vạt ngón tay. (d) Vị trí vạt ngón tay 1 tháng sau đó.]",
+    "figureCode": "Hình 25.7b",
+    "caption": "Hình 25.7 (Ảnh 2/4): (a–c) Vạt ngón tay. (d) Vị trí vạt ngón tay 1 tháng sau đó.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_595.jpg",
+    "width": 487,
+    "height": 339,
+    "page": 308,
+    "chapter": "25",
+    "figureCode": "Hình 25.7d",
+    "caption": "Hình 25.7 (d): Vị trí vạt ngón tay 1 tháng sau đó — [(a–c) Vạt ngón tay. (d) Vị trí vạt ngón tay 1 tháng sau đó.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5420,9 +6320,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_600.jpg",
+    "file": "img_599.jpg",
     "width": 488,
-    "height": 289,
+    "height": 288,
     "page": 309,
     "chapter": "25",
     "figureCode": "Hình 25.9c",
@@ -5430,9 +6330,19 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_599.jpg",
+    "file": "vec_25_8.jpg",
+    "width": 458,
+    "height": 353,
+    "page": 309,
+    "chapter": "25",
+    "figureCode": "Hình 25.8",
+    "caption": "Hình 25.8 Vạt hình thoi kinh điển.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_600.jpg",
     "width": 488,
-    "height": 288,
+    "height": 289,
     "page": 309,
     "chapter": "25",
     "figureCode": "Hình 25.9b",
@@ -5455,13 +6365,43 @@
     "height": 337,
     "page": 310,
     "chapter": "25",
-    "figureCode": "Hình 25.10a",
-    "caption": "Hình 25.10 (a): Vạt hình thoi cải tiến ở đùi: Đánh dấu quanh chu vi tổn thương và vẽ đường cắt cách một khoảng phù hợp xung quanh",
+    "figureCode": "Hình 25.10b",
+    "caption": "Hình 25.10 (b): Vạt hình thoi cải tiến ở đùi: Các đường rạch ban đầu",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
     "file": "img_604.jpg",
     "width": 488,
+    "height": 339,
+    "page": 310,
+    "chapter": "25",
+    "figureCode": "Hình 25.10d",
+    "caption": "Hình 25.10 (d): Vạt hình thoi cải tiến ở đùi: Đóng vết mổ bằng các mũi khâu da rời. Vùng đường rạch tại thời điểm",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_608.jpg",
+    "width": 489,
+    "height": 339,
+    "page": 310,
+    "chapter": "25",
+    "figureCode": "Hình 25.10g",
+    "caption": "Hình 25.10 (g): Vạt hình thoi cải tiến ở đùi: 4 tháng sau",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_605.jpg",
+    "width": 488,
+    "height": 339,
+    "page": 310,
+    "chapter": "25",
+    "figureCode": "Hình 25.10a",
+    "caption": "Hình 25.10 (a): Vạt hình thoi cải tiến ở đùi: Đánh dấu quanh chu vi tổn thương và vẽ đường cắt cách một khoảng phù hợp xung quanh",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_603.jpg",
+    "width": 487,
     "height": 339,
     "page": 310,
     "chapter": "25",
@@ -5477,36 +6417,6 @@
     "chapter": "25",
     "figureCode": "Hình 25.10e",
     "caption": "Hình 25.10 (e): Vạt hình thoi cải tiến ở đùi: 2 tuần,",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_608.jpg",
-    "width": 489,
-    "height": 339,
-    "page": 310,
-    "chapter": "25",
-    "figureCode": "Hình 25.10g",
-    "caption": "Hình 25.10 (g): Vạt hình thoi cải tiến ở đùi: 4 tháng sau",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_603.jpg",
-    "width": 487,
-    "height": 339,
-    "page": 310,
-    "chapter": "25",
-    "figureCode": "Hình 25.10b",
-    "caption": "Hình 25.10 (b): Vạt hình thoi cải tiến ở đùi: Các đường rạch ban đầu",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_605.jpg",
-    "width": 488,
-    "height": 339,
-    "page": 310,
-    "chapter": "25",
-    "figureCode": "Hình 25.10d",
-    "caption": "Hình 25.10 (d): Vạt hình thoi cải tiến ở đùi: Đóng vết mổ bằng các mũi khâu da rời. Vùng đường rạch tại thời điểm",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5535,8 +6445,8 @@
     "height": 338,
     "page": 311,
     "chapter": "25",
-    "figureCode": "Hình 25.12b",
-    "caption": "Hình 25.12 (b): Sau khi đóng khuyết, không cần tạo tam giác Burow",
+    "figureCode": "Hình 25.11b",
+    "caption": "Hình 25.11 (b): Hình ảnh 1 tuần sau thủ thuật, sau khi đã cắt chỉ — [(a) Cắt bỏ hình thoi ở cổ. (b) Hình ảnh 1 tuần sau thủ thuật, sau khi đã cắt chỉ.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5545,8 +6455,8 @@
     "height": 336,
     "page": 311,
     "chapter": "25",
-    "figureCode": "Hình 25.12c",
-    "caption": "Hình 25.12 (c): Vết thương sau 1 tháng, có một đoạn lành chậm",
+    "figureCode": "Hình 25.12b",
+    "caption": "Hình 25.12 (b): Sau khi đóng khuyết, không cần tạo tam giác Burow",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5555,8 +6465,8 @@
     "height": 271,
     "page": 311,
     "chapter": "25",
-    "figureCode": "Hình 25.12e",
-    "caption": "Hình 25.12 (Ảnh 5/7): (a–c) Vạt đôi hay tạo hình chữ H trên trán. (a) Đánh dấu phác thảo. (b) Sau khi đóng khuyết, không cần tạo tam giác Burow. (c) Vết thương sau 1 tháng, có một đoạn lành chậm. (d–g) Cùng quy trình đó nhưng có tạo tam giác Burow. (f) Tại thời điểm 1 tuần sau khi cắt chỉ da, và (g) tại thời điểm 10 tuần.",
+    "figureCode": "Hình 25.12d",
+    "caption": "Hình 25.12 (d): Cùng quy trình đó nhưng có tạo tam giác Burow",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5565,8 +6475,8 @@
     "height": 270,
     "page": 311,
     "chapter": "25",
-    "figureCode": "Hình 25.11b",
-    "caption": "Hình 25.11 (b): Hình ảnh 1 tuần sau thủ thuật, sau khi đã cắt chỉ — [(a) Cắt bỏ hình thoi ở cổ. (b) Hình ảnh 1 tuần sau thủ thuật, sau khi đã cắt chỉ.]",
+    "figureCode": "Hình 25.11c",
+    "caption": "Hình 25.11 (Ảnh 3/3): (a) Cắt bỏ hình thoi ở cổ. (b) Hình ảnh 1 tuần sau thủ thuật, sau khi đã cắt chỉ.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5585,8 +6495,8 @@
     "height": 336,
     "page": 311,
     "chapter": "25",
-    "figureCode": "Hình 25.12d",
-    "caption": "Hình 25.12 (d): Cùng quy trình đó nhưng có tạo tam giác Burow",
+    "figureCode": "Hình 25.12c",
+    "caption": "Hình 25.12 (c): Vết thương sau 1 tháng, có một đoạn lành chậm",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5595,8 +6505,8 @@
     "height": 311,
     "page": 311,
     "chapter": "25",
-    "figureCode": "Hình 25.12f",
-    "caption": "Hình 25.12 (f): Tại thời điểm 1 tuần sau khi cắt chỉ da, và",
+    "figureCode": "Hình 25.12e",
+    "caption": "Hình 25.12 (Ảnh 5/6): (a–c) Vạt đôi hay tạo hình chữ H trên trán. (a) Đánh dấu phác thảo. (b) Sau khi đóng khuyết, không cần tạo tam giác Burow. (c) Vết thương sau 1 tháng, có một đoạn lành chậm. (d–g) Cùng quy trình đó nhưng có tạo tam giác Burow. (f) Tại thời điểm 1 tuần sau khi cắt chỉ da, và (g) tại thời điểm 10 tuần.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5605,8 +6515,8 @@
     "height": 314,
     "page": 311,
     "chapter": "25",
-    "figureCode": "Hình 25.12g",
-    "caption": "Hình 25.12 (g): tại thời điểm 10 tuần",
+    "figureCode": "Hình 25.12f",
+    "caption": "Hình 25.12 (f): Tại thời điểm 1 tuần sau khi cắt chỉ da, và",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5635,24 +6545,24 @@
     "height": 339,
     "page": 312,
     "chapter": "25",
-    "figureCode": "Hình 25.13f",
-    "caption": "Hình 25.13 (Ảnh 6/8): Cắt bỏ sử dụng tạo hình chữ H trên má. (a) Đánh dấu phác thảo. (b) Đóng khuyết ban đầu bằng các mũi khâu giữ và mũi khâu bốn điểm đầu tiên. (c) Hai mũi khâu bốn điểm đã cố định, để lại bốn vết đóng ‘hình liềm’. (d–g) Mỗi vết hình liềm này sau đó được khâu lại. (h) Vết thương sau 1 tháng, không có biến dạng các cấu trúc xung quanh.",
+    "figureCode": "Hình 25.13e",
+    "caption": "Hình 25.13 (Ảnh 5/7): Cắt bỏ sử dụng tạo hình chữ H trên má. (a) Đánh dấu phác thảo. (b) Đóng khuyết ban đầu bằng các mũi khâu giữ và mũi khâu bốn điểm đầu tiên. (c) Hai mũi khâu bốn điểm đã cố định, để lại bốn vết đóng ‘hình liềm’. (d–g) Mỗi vết hình liềm này sau đó được khâu lại. (h) Vết thương sau 1 tháng, không có biến dạng các cấu trúc xung quanh.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_622.jpg",
-    "width": 247,
-    "height": 337,
+    "file": "img_625.jpg",
+    "width": 244,
+    "height": 339,
     "page": 312,
     "chapter": "25",
-    "figureCode": "Hình 25.13e",
-    "caption": "Hình 25.13 (Ảnh 5/8): Cắt bỏ sử dụng tạo hình chữ H trên má. (a) Đánh dấu phác thảo. (b) Đóng khuyết ban đầu bằng các mũi khâu giữ và mũi khâu bốn điểm đầu tiên. (c) Hai mũi khâu bốn điểm đã cố định, để lại bốn vết đóng ‘hình liềm’. (d–g) Mỗi vết hình liềm này sau đó được khâu lại. (h) Vết thương sau 1 tháng, không có biến dạng các cấu trúc xung quanh.",
+    "figureCode": "Hình 25.14",
+    "caption": "Hình 25.14 Áp dụng vạt A thành T kèm tam giác Burow.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_621.jpg",
-    "width": 242,
-    "height": 334,
+    "file": "img_624.jpg",
+    "width": 245,
+    "height": 339,
     "page": 312,
     "chapter": "25",
     "figureCode": "Hình 25.13d",
@@ -5670,23 +6580,33 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_625.jpg",
-    "width": 244,
-    "height": 339,
-    "page": 312,
-    "chapter": "25",
-    "figureCode": "Hình 25.13h",
-    "caption": "Hình 25.13 (h): Cắt bỏ sử dụng tạo hình chữ H trên má: Vết thương sau 1 tháng, không có biến dạng các cấu trúc xung quanh",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_624.jpg",
-    "width": 245,
-    "height": 339,
+    "file": "img_621.jpg",
+    "width": 242,
+    "height": 334,
     "page": 312,
     "chapter": "25",
     "figureCode": "Hình 25.13g",
     "caption": "Hình 25.13 (g): Cắt bỏ sử dụng tạo hình chữ H trên má: Mỗi vết hình liềm này sau đó được khâu lại",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_622.jpg",
+    "width": 247,
+    "height": 337,
+    "page": 312,
+    "chapter": "25",
+    "figureCode": "Hình 25.13f",
+    "caption": "Hình 25.13 (Ảnh 6/7): Cắt bỏ sử dụng tạo hình chữ H trên má. (a) Đánh dấu phác thảo. (b) Đóng khuyết ban đầu bằng các mũi khâu giữ và mũi khâu bốn điểm đầu tiên. (c) Hai mũi khâu bốn điểm đã cố định, để lại bốn vết đóng ‘hình liềm’. (d–g) Mỗi vết hình liềm này sau đó được khâu lại. (h) Vết thương sau 1 tháng, không có biến dạng các cấu trúc xung quanh.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_628.jpg",
+    "width": 327,
+    "height": 329,
+    "page": 313,
+    "chapter": "25",
+    "figureCode": "Hình 25.15a",
+    "caption": "Hình 25.15 (a): Cắt bỏ tạo hình A thành T dọc theo đường viền hàm, cho thấy mũi khâu ba điểm đã được đặt",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5700,56 +6620,6 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_630.jpg",
-    "width": 325,
-    "height": 339,
-    "page": 313,
-    "chapter": "25",
-    "figureCode": "Hình 25.15f",
-    "caption": "Hình 25.15 (f): Sử dụng vạt A thành T qua cung mày; các nếp nhăn da đã được vẽ để căn chỉnh",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_627.jpg",
-    "width": 328,
-    "height": 328,
-    "page": 313,
-    "chapter": "25",
-    "figureCode": "Hình 25.15a",
-    "caption": "Hình 25.15 (a): Cắt bỏ tạo hình A thành T dọc theo đường viền hàm, cho thấy mũi khâu ba điểm đã được đặt",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_628.jpg",
-    "width": 327,
-    "height": 329,
-    "page": 313,
-    "chapter": "25",
-    "figureCode": "Hình 25.15b",
-    "caption": "Hình 25.15 (Ảnh 2/7): (a–e) Cắt bỏ tạo hình A thành T dọc theo đường viền hàm, cho thấy mũi khâu ba điểm đã được đặt (c). (f,g) Sử dụng vạt A thành T qua cung mày; các nếp nhăn da đã được vẽ để căn chỉnh. (h) Vạt A thành T phía trên cung mày ở thời điểm 1 tuần sau mổ. (i) Vạt A thành T hoàn chỉnh ở vùng thái dương.",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_629.jpg",
-    "width": 325,
-    "height": 339,
-    "page": 313,
-    "chapter": "25",
-    "figureCode": "Hình 25.15d",
-    "caption": "Hình 25.15 (Ảnh 4/7): (a–e) Cắt bỏ tạo hình A thành T dọc theo đường viền hàm, cho thấy mũi khâu ba điểm đã được đặt (c). (f,g) Sử dụng vạt A thành T qua cung mày; các nếp nhăn da đã được vẽ để căn chỉnh. (h) Vạt A thành T phía trên cung mày ở thời điểm 1 tuần sau mổ. (i) Vạt A thành T hoàn chỉnh ở vùng thái dương.",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
-    "file": "img_632.jpg",
-    "width": 324,
-    "height": 493,
-    "page": 313,
-    "chapter": "25",
-    "figureCode": "Hình 25.15e",
-    "caption": "Hình 25.15 (e): Cắt bỏ tạo hình A thành T dọc theo đường viền hàm, cho thấy mũi khâu ba điểm đã được đặt",
-    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
-  },
-  {
     "file": "img_631.jpg",
     "width": 324,
     "height": 339,
@@ -5760,13 +6630,53 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "img_627.jpg",
+    "width": 328,
+    "height": 328,
+    "page": 313,
+    "chapter": "25",
+    "figureCode": "Hình 25.15b",
+    "caption": "Hình 25.15 (Ảnh 2/7): (a–e) Cắt bỏ tạo hình A thành T dọc theo đường viền hàm, cho thấy mũi khâu ba điểm đã được đặt (c). (f,g) Sử dụng vạt A thành T qua cung mày; các nếp nhăn da đã được vẽ để căn chỉnh. (h) Vạt A thành T phía trên cung mày ở thời điểm 1 tuần sau mổ. (i) Vạt A thành T hoàn chỉnh ở vùng thái dương.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_630.jpg",
+    "width": 325,
+    "height": 339,
+    "page": 313,
+    "chapter": "25",
+    "figureCode": "Hình 25.15d",
+    "caption": "Hình 25.15 (Ảnh 4/7): (a–e) Cắt bỏ tạo hình A thành T dọc theo đường viền hàm, cho thấy mũi khâu ba điểm đã được đặt (c). (f,g) Sử dụng vạt A thành T qua cung mày; các nếp nhăn da đã được vẽ để căn chỉnh. (h) Vạt A thành T phía trên cung mày ở thời điểm 1 tuần sau mổ. (i) Vạt A thành T hoàn chỉnh ở vùng thái dương.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_629.jpg",
+    "width": 325,
+    "height": 339,
+    "page": 313,
+    "chapter": "25",
+    "figureCode": "Hình 25.15e",
+    "caption": "Hình 25.15 (e): Cắt bỏ tạo hình A thành T dọc theo đường viền hàm, cho thấy mũi khâu ba điểm đã được đặt",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_632.jpg",
+    "width": 324,
+    "height": 493,
+    "page": 313,
+    "chapter": "25",
+    "figureCode": "Hình 25.15f",
+    "caption": "Hình 25.15 (f): Sử dụng vạt A thành T qua cung mày; các nếp nhăn da đã được vẽ để căn chỉnh",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_633.jpg",
     "width": 327,
     "height": 389,
     "page": 314,
     "chapter": "25",
-    "figureCode": "Hình 25.16a",
-    "caption": "Hình 25.16 (a): Đóng bằng vạt đẩy đơn ở trước tai, cho thấy một tam giác Burow đơn — [(a–d) Đóng bằng vạt đẩy đơn ở trước tai, cho thấy một tam giác Burow đơn. (e) Vùng phẫu thuật sau 4 tuần.]",
+    "figureCode": "Hình 25.16b",
+    "caption": "Hình 25.16 (Ảnh 2/5): (a–d) Đóng bằng vạt đẩy đơn ở trước tai, cho thấy một tam giác Burow đơn. (e) Vùng phẫu thuật sau 4 tuần.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5780,18 +6690,18 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_635.jpg",
-    "width": 326,
-    "height": 377,
+    "file": "img_636.jpg",
+    "width": 324,
+    "height": 387,
     "page": 314,
     "chapter": "25",
-    "figureCode": "Hình 25.16b",
-    "caption": "Hình 25.16 (Ảnh 2/5): (a–d) Đóng bằng vạt đẩy đơn ở trước tai, cho thấy một tam giác Burow đơn. (e) Vùng phẫu thuật sau 4 tuần.",
+    "figureCode": "Hình 25.16a",
+    "caption": "Hình 25.16 (a): Đóng bằng vạt đẩy đơn ở trước tai, cho thấy một tam giác Burow đơn — [(a–d) Đóng bằng vạt đẩy đơn ở trước tai, cho thấy một tam giác Burow đơn. (e) Vùng phẫu thuật sau 4 tuần.]",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_637.jpg",
-    "width": 323,
+    "file": "img_635.jpg",
+    "width": 326,
     "height": 377,
     "page": 314,
     "chapter": "25",
@@ -5800,9 +6710,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_636.jpg",
-    "width": 324,
-    "height": 387,
+    "file": "img_637.jpg",
+    "width": 323,
+    "height": 377,
     "page": 314,
     "chapter": "25",
     "figureCode": "Hình 25.16e",
@@ -5840,8 +6750,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_643.jpg",
-    "width": 326,
+    "file": "img_641.jpg",
+    "width": 328,
     "height": 364,
     "page": 315,
     "chapter": "25",
@@ -5880,8 +6790,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_641.jpg",
-    "width": 328,
+    "file": "img_643.jpg",
+    "width": 326,
     "height": 364,
     "page": 315,
     "chapter": "25",
@@ -5930,13 +6840,33 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
+    "file": "vec_25_19.jpg",
+    "width": 937,
+    "height": 354,
+    "page": 316,
+    "chapter": "25",
+    "figureCode": "Hình 25.19",
+    "caption": "Hình 25.19 Sơ đồ minh họa (a) đóng khuyết bằng vạt cuống đảo đôi và (b) đóng khuyết bằng vạt cuống đảo đơn.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "img_656.jpg",
+    "width": 327,
+    "height": 337,
+    "page": 317,
+    "chapter": "25",
+    "figureCode": "Hình 25.21a",
+    "caption": "Hình 25.21 (a): Loét tĩnh mạch sạch, nông phù hợp để ghép da mảnh nhỏ",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
     "file": "img_651.jpg",
     "width": 328,
     "height": 339,
     "page": 317,
     "chapter": "25",
-    "figureCode": "Hình 25.21a",
-    "caption": "Hình 25.21 (a): Loét tĩnh mạch sạch, nông phù hợp để ghép da mảnh nhỏ",
+    "figureCode": "Hình 25.21b",
+    "caption": "Hình 25.21 (b): Đặt các mảnh da ghép lên vết loét",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5965,8 +6895,8 @@
     "height": 328,
     "page": 317,
     "chapter": "25",
-    "figureCode": "Hình 25.21b",
-    "caption": "Hình 25.21 (b): Đặt các mảnh da ghép lên vết loét",
+    "figureCode": "Hình 25.21c",
+    "caption": "Hình 25.21 (c): Đặt các mảnh da ghép lên vết loét",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5975,8 +6905,8 @@
     "height": 328,
     "page": 317,
     "chapter": "25",
-    "figureCode": "Hình 25.21c",
-    "caption": "Hình 25.21 (c): Đặt các mảnh da ghép lên vết loét",
+    "figureCode": "Hình 25.21e",
+    "caption": "Hình 25.21 (e): Vết thương vùng cho da",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -5985,18 +6915,18 @@
     "height": 337,
     "page": 317,
     "chapter": "25",
-    "figureCode": "Hình 25.21e",
-    "caption": "Hình 25.21 (e): Vết thương vùng cho da",
+    "figureCode": "Hình 25.21f",
+    "caption": "Hình 25.21 (f): Vết loét lành sau 6 tuần ghép da mảnh nhỏ",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_656.jpg",
-    "width": 327,
-    "height": 337,
-    "page": 317,
+    "file": "vec_25_23.jpg",
+    "width": 458,
+    "height": 425,
+    "page": 318,
     "chapter": "25",
-    "figureCode": "Hình 25.21f",
-    "caption": "Hình 25.21 (f): Vết loét lành sau 6 tuần ghép da mảnh nhỏ",
+    "figureCode": "Hình 25.23",
+    "caption": "Hình 25.23 Sơ đồ minh họa sinh thiết động mạch thái dương.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -6037,6 +6967,16 @@
     "chapter": "26",
     "figureCode": "Hình 26.2",
     "caption": "Hình 26.2 Đốt nhiệt đầu nguội điều trị bớt hình sao.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_26_3.jpg",
+    "width": 617,
+    "height": 329,
+    "page": 322,
+    "chapter": "26",
+    "figureCode": "Hình 26.3",
+    "caption": "Hình 26.3 Biểu đồ các thiết bị tần số vô tuyến.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -6150,9 +7090,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_671.jpg",
-    "width": 485,
-    "height": 312,
+    "file": "img_673.jpg",
+    "width": 488,
+    "height": 314,
     "page": 325,
     "chapter": "26",
     "figureCode": "Hình 26.10b",
@@ -6160,9 +7100,9 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_673.jpg",
-    "width": 488,
-    "height": 314,
+    "file": "img_671.jpg",
+    "width": 485,
+    "height": 312,
     "page": 325,
     "chapter": "26",
     "figureCode": "Hình 26.10d",
@@ -6240,8 +7180,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_682.jpg",
-    "width": 325,
+    "file": "img_681.jpg",
+    "width": 328,
     "height": 339,
     "page": 328,
     "chapter": "26",
@@ -6250,8 +7190,8 @@
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
-    "file": "img_681.jpg",
-    "width": 328,
+    "file": "img_682.jpg",
+    "width": 325,
     "height": 339,
     "page": 328,
     "chapter": "26",
@@ -6265,8 +7205,18 @@
     "height": 339,
     "page": 329,
     "chapter": "26",
-    "figureCode": "Hình 26.16",
-    "caption": "Hình 26.16 Dày sừng tiết bã bị kích ứng ở da đầu được loại bỏ bằng vòng dây, sau đó đốt cao tần vùng đáy.",
+    "figureCode": "Hình 26.16a",
+    "caption": "Hình 26.16 (Ảnh 1/2): Dày sừng tiết bã bị kích ứng ở da đầu được loại bỏ bằng vòng dây, sau đó đốt cao tần vùng đáy.",
+    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
+  },
+  {
+    "file": "vec_26_14.jpg",
+    "width": 458,
+    "height": 425,
+    "page": 329,
+    "chapter": "26",
+    "figureCode": "Hình 26.14",
+    "caption": "Hình 26.14 Sơ đồ minh họa dùng điện cực triệt lông.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -6275,8 +7225,8 @@
     "height": 314,
     "page": 329,
     "chapter": "26",
-    "figureCode": "Hình 26.15a",
-    "caption": "Hình 26.15 (Ảnh 1/2): Hình ảnh điển hình của chứng mũi sư tử.",
+    "figureCode": "Hình 26.15",
+    "caption": "Hình 26.15 Hình ảnh điển hình của chứng mũi sư tử.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   },
   {
@@ -6285,8 +7235,8 @@
     "height": 339,
     "page": 329,
     "chapter": "26",
-    "figureCode": "Hình 26.15b",
-    "caption": "Hình 26.15 (Ảnh 2/2): Hình ảnh điển hình của chứng mũi sư tử.",
+    "figureCode": "Hình 26.16b",
+    "caption": "Hình 26.16 (Ảnh 2/2): Dày sừng tiết bã bị kích ứng ở da đầu được loại bỏ bằng vòng dây, sau đó đốt cao tần vùng đáy.",
     "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt)."
   }
 ]

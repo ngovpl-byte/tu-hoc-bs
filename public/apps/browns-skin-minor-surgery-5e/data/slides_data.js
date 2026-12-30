@@ -6,7 +6,7 @@ window.SLIDES_DATA = [
     "subtitle": "Ấn bản 5 — Bộ Học liệu Chuyên sâu & Thực hành Lâm sàng",
     "bullets": [
       "Hệ thống hóa trọn bộ 26 chương thuộc 4 phần trọng tâm: từ thiết kế phòng tiểu phẫu, kiểm soát nhiễm trùng, gây tê tại chỗ đến kỹ thuật khâu, phẫu thuật móng và tạo hình vạt da.",
-      "Tích hợp 685 hình ảnh minh họa lâm sàng – dụng cụ phẫu thuật với chú thích đối chiếu chuẩn xác từ ấn bản 5.",
+      "Tích hợp 724 hình ảnh minh họa lâm sàng – dụng cụ phẫu thuật với chú thích đối chiếu chuẩn xác từ ấn bản 5.",
       "Đồng bộ bộ câu hỏi trắc nghiệm MCQ, Spot Test hình ảnh OSCE ẩn chú thích, Tự luận Rubric 10 điểm và Flashcards thuật ngữ Anh–Việt."
     ],
     "table": null,
