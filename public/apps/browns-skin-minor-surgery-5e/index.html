@@ -591,13 +591,13 @@
   <div style="color:#94a3b8; font-size:12px; margin-top:8px;">Nhấn bất kỳ đâu để đóng</div>
 </div>
 
-<script src="./data/book_meta.js?v=2"></script>
-<script src="./data/book_content.js?v=2"></script>
-<script src="./data/slides_data.js?v=2"></script>
-<script src="./data/mcq_data.js?v=2"></script>
-<script src="./data/image_quiz_data.js?v=2"></script>
-<script src="./data/essay_data.js?v=2"></script>
-<script src="./data/glossary_data.js?v=2"></script>
+<script src="./data/book_meta.js?v=3"></script>
+<script src="./data/book_content.js?v=3"></script>
+<script src="./data/slides_data.js?v=3"></script>
+<script src="./data/mcq_data.js?v=3"></script>
+<script src="./data/image_quiz_data.js?v=3"></script>
+<script src="./data/essay_data.js?v=3"></script>
+<script src="./data/glossary_data.js?v=3"></script>
 
 <script>
 (function() {
@@ -841,7 +841,7 @@
       return `
         <div class="card" style="padding:14px;">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
-            <span class="chip">${esc(c.label)}</span>
+            <span class="chip">${esc(c.label || c.shortLabel || ("Chương " + c.id))}</span>
             <span style="font-size:12px; color:${isRead ? "var(--success-text)" : "var(--text-muted)"}; font-weight:600;">
               ${isRead ? "✅ Đã đọc" : "Chưa xong"}
             </span>
@@ -903,6 +903,7 @@
 
     const chapIdx = CHAPTERS.findIndex(c => String(c.id) === cid);
     const chap = CHAPTERS[chapIdx >= 0 ? chapIdx : 0];
+    const chapLbl = chap.label || chap.shortLabel || ("Chương " + chap.id);
     const isRead = !!state.readChapters[String(chap.id)];
     const chMcqCount = MCQS.filter(q => String(q.chapter) === String(chap.id)).length;
     const prevChap = chapIdx > 0 ? CHAPTERS[chapIdx - 1] : null;
@@ -910,7 +911,7 @@
 
     let html = `
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
-        <span class="chip">${esc(chap.label.toUpperCase())} (${chapIdx + 1} / ${CHAPTERS.length})</span>
+        <span class="chip">${esc(chapLbl.toUpperCase())} (${chapIdx + 1} / ${CHAPTERS.length})</span>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
           <button class="btn btn-sm ${isRead ? "btn-primary" : ""}" onclick="window._toggleRead('${esc(String(chap.id))}')">
             ${isRead ? "✅ Đã hoàn thành bài" : "☐ Đánh dấu đã đọc xong"}
@@ -918,7 +919,7 @@
           ${chMcqCount ? `<button class="btn btn-sm" onclick="jumpToMcq('${esc(String(chap.id))}')">📝 Luyện ${chMcqCount} câu MCQ bài này</button>` : ""}
         </div>
       </div>
-      <h2>${esc(chap.label.toUpperCase())}. ${esc(chap.title)}</h2>
+      <h2>${esc(chapLbl.toUpperCase())}. ${esc(chap.title)}</h2>
       ${chap.meta ? `<p style="color:var(--text-muted); font-style:italic;">${esc(chap.meta)}</p>` : ""}
     `;
 
@@ -978,8 +979,8 @@
 
     html += `
       <div style="display:flex; justify-content:space-between; margin-top:28px; padding-top:16px; border-top:1px solid var(--border);">
-        ${prevChap ? `<button class="btn" onclick="window._openChap('${esc(String(prevChap.id))}')">← ${esc(prevChap.label)}</button>` : `<span></span>`}
-        ${nextChap ? `<button class="btn btn-primary" onclick="window._openChap('${esc(String(nextChap.id))}')">${esc(nextChap.label)} →</button>` : `<span></span>`}
+        ${prevChap ? `<button class="btn" onclick="window._openChap('${esc(String(prevChap.id))}')">← ${esc(prevChap.label || prevChap.shortLabel || ("Chương " + prevChap.id))}</button>` : `<span></span>`}
+        ${nextChap ? `<button class="btn btn-primary" onclick="window._openChap('${esc(String(nextChap.id))}')">${esc(nextChap.label || nextChap.shortLabel || ("Chương " + nextChap.id))} →</button>` : `<span></span>`}
       </div>
     `;
     document.getElementById("bookMain").innerHTML = html;

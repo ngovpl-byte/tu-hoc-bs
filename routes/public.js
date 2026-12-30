@@ -248,6 +248,12 @@ function createPublicRouter() {
         : { apps: [] };
 
       let launchUrl = buildAppUrl(app, '/');
+      if (launchUrl && launchUrl.startsWith('/apps/')) {
+        const ver = app.updated_at ? String(app.updated_at).replace(/\D+/g, '').slice(0, 14) : '';
+        if (ver && !/[?&]v=/.test(launchUrl)) {
+          launchUrl += (launchUrl.includes('?') ? '&' : '?') + 'v=' + ver;
+        }
+      }
       if (forcePreview && launchUrl && !/[?&]preview=1(?:&|$)/.test(launchUrl)) {
         launchUrl += (launchUrl.includes('?') ? '&' : '?') + 'preview=1';
       }

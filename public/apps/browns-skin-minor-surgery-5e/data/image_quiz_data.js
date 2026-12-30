@@ -22,7 +22,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1_2",
     "chapter": "1",
-    "imageFile": "img_020.jpg",
+    "imageFile": "img_025.jpg",
     "originalFigureCode": "Hình 1.21",
     "pageRef": "tr.17",
     "clinicalStem": "Phẫu thuật viên kiểm tra dụng cụ khâu vết thương da mặt bằng chỉ đơn sợi mảnh 5-0 và quan sát cận cảnh bề mặt tiếp xúc ở phần ngàm.",
@@ -42,7 +42,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1_3",
     "chapter": "1",
-    "imageFile": "img_036.jpg",
+    "imageFile": "img_038.jpg",
     "originalFigureCode": "Hình 1.34",
     "pageRef": "tr.21",
     "clinicalStem": "Trước khi rạch da tạo hình vùng mặt đòi hỏi các đường cong tinh xảo, phẫu thuật viên so sánh ba loại tay cầm dụng cụ rạch trên bàn mổ.",
@@ -162,7 +162,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_3_3",
     "chapter": "3",
-    "imageFile": "img_073.jpg",
+    "imageFile": "img_074.jpg",
     "originalFigureCode": "Hình 3.5",
     "pageRef": "tr.60",
     "clinicalStem": "Trong khu vực xử lý dụng cụ bẩn, các dụng cụ tái sử dụng được ngâm ngập hoàn toàn trong bể kim loại chứa dung dịch enzyme trước khi chuyển sang phòng sạch.",
@@ -182,8 +182,8 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4_1",
     "chapter": "4",
-    "imageFile": "img_087.jpg",
-    "originalFigureCode": "Hình 4.3",
+    "imageFile": "img_088.jpg",
+    "originalFigureCode": "Hình 4.3a",
     "pageRef": "tr.79",
     "clinicalStem": "Để phục vụ một bệnh nhân có tiền sử dị ứng cao su nặng cần thực hiện tiểu phẫu cắt u da, phụ mổ chuẩn bị phương tiện bảo hộ thay thế trên khay dụng cụ.",
     "question": "Ưu điểm và đặc tính sử dụng nào sau đây đúng với loại phương tiện bảo hộ trong hình?",
@@ -202,8 +202,8 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_4_2",
     "chapter": "4",
-    "imageFile": "img_088.jpg",
-    "originalFigureCode": "Hình tr.80",
+    "imageFile": "img_090.jpg",
+    "originalFigureCode": "Hình 4.3c",
     "pageRef": "tr.80",
     "clinicalStem": "Phẫu thuật viên hoàn tất khâu rửa tay ngoại khoa, lau khô và mang găng tay vô khuẩn chuẩn bị bước vào ca tiểu phẫu.",
     "question": "Theo khuyến cáo kiểm soát nhiễm trùng, quy tắc nào sau đây bắt buộc áp dụng với phương tiện bảo hộ đang mang trên tay?",
@@ -223,7 +223,7 @@ window.IMAGE_QUIZ_DATA = [
     "id": "spot_4_3",
     "chapter": "4",
     "imageFile": "img_089.jpg",
-    "originalFigureCode": "Hình tr.80",
+    "originalFigureCode": "Hình 4.3b",
     "pageRef": "tr.80",
     "clinicalStem": "Trên bao bì một đôi găng tay phẫu thuật dùng trong phòng tiểu phẫu có in rõ dòng chữ 'Non-Latex', 'Powder-free', 'Sterile R' và biểu tượng đạt chuẩn châu Âu.",
     "question": "Việc dự trữ sẵn sản phẩm có bao bì như trong hình nhằm đáp ứng yêu cầu an toàn lao động nào?",
@@ -242,7 +242,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6_1",
     "chapter": "6",
-    "imageFile": "img_092.jpg",
+    "imageFile": "img_093.jpg",
     "originalFigureCode": "Hình 6.15",
     "pageRef": "tr.92",
     "clinicalStem": "Phẫu thuật viên chuẩn bị cắt bỏ một tổn thương nằm theo chiều dọc ở vùng trán giữa cho bệnh nhân và thực hiện bước đánh dấu trước khi tiêm thuốc tê.",
@@ -262,7 +262,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6_2",
     "chapter": "6",
-    "imageFile": "img_103.jpg",
+    "imageFile": "img_106.jpg",
     "originalFigureCode": "Hình 6.20",
     "pageRef": "tr.95",
     "clinicalStem": "Một bệnh nhân có tổn thương da nằm gần bờ dưới cánh mũi cần được phẫu thuật cắt bỏ hình elip.",
@@ -282,7 +282,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_6_3",
     "chapter": "6",
-    "imageFile": "img_108.jpg",
+    "imageFile": "img_109.jpg",
     "originalFigureCode": "Hình 6.22",
     "pageRef": "tr.97",
     "clinicalStem": "Trước khi cắt bỏ một tổn thương ở vùng lưng trên, bác sĩ vẽ dấu định hướng trên da và yêu cầu bệnh nhân thay đổi tư thế cánh tay.",
@@ -362,7 +362,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9_3",
     "chapter": "9",
-    "imageFile": "img_140.jpg",
+    "imageFile": "img_141.jpg",
     "originalFigureCode": "Hình 9.32",
     "pageRef": "tr.126",
     "clinicalStem": "Một bệnh nhi đến khám vì có một khối nốt dưới da vùng cổ/đầu phát triển chậm, sờ thấy mật độ cứng như đá và chia thùy rõ.",
@@ -422,7 +422,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_9_6",
     "chapter": "9",
-    "imageFile": "img_173.jpg",
+    "imageFile": "img_174.jpg",
     "originalFigureCode": "Hình 9.68",
     "pageRef": "tr.144",
     "clinicalStem": "Hai bệnh nhân đến khám vì có biến đổi màu sắc sẫm dưới bản móng ngón chân cái. Bệnh nhân (a) có tiền sử va đập trước đó; bệnh nhân (b) tiến triển âm thầm không rõ chấn thương.",
@@ -442,7 +442,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_10_1",
     "chapter": "10",
-    "imageFile": "img_179.jpg",
+    "imageFile": "img_182.jpg",
     "originalFigureCode": "Hình 10.6",
     "pageRef": "tr.153",
     "clinicalStem": "Bệnh nhân nữ có một sẩn trung bì chắc ở cẳng chân được bác sĩ thăm khám bằng mắt thường (a) và dụng cụ phóng đại ánh sáng phân cực tiếp xúc da (b).",
@@ -522,7 +522,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_13_1",
     "chapter": "13",
-    "imageFile": "img_215.jpg",
+    "imageFile": "img_216.jpg",
     "originalFigureCode": "Hình 13.8",
     "pageRef": "tr.180",
     "clinicalStem": "Một bệnh nhân đến khám vì có một nốt nhỏ mọc nhô ra từ vùng nếp gấp móng, phát triển tự phát, đầu tổn thương có sừng cứng.",
@@ -542,7 +542,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15_1",
     "chapter": "15",
-    "imageFile": "img_227.jpg",
+    "imageFile": "img_228.jpg",
     "originalFigureCode": "Hình 15.3",
     "pageRef": "tr.191",
     "clinicalStem": "Bác sĩ chuẩn bị cắt bỏ một tổn thương da lành tính và thực hiện kỹ thuật tiêm thuốc tê tại chỗ theo sơ đồ minh họa.",
@@ -562,7 +562,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_15_2",
     "chapter": "15",
-    "imageFile": "img_235.jpg",
+    "imageFile": "img_236.jpg",
     "originalFigureCode": "Hình 15.7",
     "pageRef": "tr.195",
     "clinicalStem": "Để khâu vết rách sâu ở ngón út bàn tay phải, phẫu thuật viên thực hiện kỹ thuật phong bế dây thần kinh tại vùng cổ tay theo hai hướng tiếp cận (a) và (b).",
@@ -582,7 +582,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_17_1",
     "chapter": "17",
-    "imageFile": "img_244.jpg",
+    "imageFile": "img_245.jpg",
     "originalFigureCode": "Hình 17.2",
     "pageRef": "tr.204",
     "clinicalStem": "Trong buổi thực hành kỹ năng khâu da, phẫu thuật viên so sánh hai cách cầm kìm kẹp kim (a) và (b) khi khâu vết thương trên bề mặt da.",
@@ -602,7 +602,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_17_2",
     "chapter": "17",
-    "imageFile": "img_250.jpg",
+    "imageFile": "img_253.jpg",
     "originalFigureCode": "Hình 17.5",
     "pageRef": "tr.205",
     "clinicalStem": "Hình ảnh minh họa hai tư thế bàn tay (a) và (b) khi thao tác cắt mô và bóc tách bằng kéo phẫu thuật.",
@@ -622,7 +622,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_17_3",
     "chapter": "17",
-    "imageFile": "img_284.jpg",
+    "imageFile": "img_286.jpg",
     "originalFigureCode": "Hình 17.30",
     "pageRef": "tr.220",
     "clinicalStem": "Phẫu thuật viên thực hiện đóng một vết thương thẳng, ít căng da bằng kỹ thuật luồn chỉ liên tục trong lớp da như minh họa.",
@@ -642,7 +642,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_18_1",
     "chapter": "18",
-    "imageFile": "img_318.jpg",
+    "imageFile": "img_323.jpg",
     "originalFigureCode": "Hình 18.7",
     "pageRef": "tr.228",
     "clinicalStem": "Sau khi thực hiện thủ thuật cắt vát một tổn thương lành tính ở vùng mặt, nền vết thương còn rỉ máu mao mạch nhẹ.",
@@ -662,7 +662,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_19_1",
     "chapter": "19",
-    "imageFile": "img_335.jpg",
+    "imageFile": "img_336.jpg",
     "originalFigureCode": "Hình 19.8",
     "pageRef": "tr.233",
     "clinicalStem": "Bác sĩ thực hiện thủ thuật lấy mẫu mô toàn bề dày da để chẩn đoán một tổn thương da không phải hắc tố theo ba bước (a, b, c).",
@@ -682,7 +682,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_19_2",
     "chapter": "19",
-    "imageFile": "img_346.jpg",
+    "imageFile": "img_347.jpg",
     "originalFigureCode": "Hình 19.14",
     "pageRef": "tr.237",
     "clinicalStem": "Một bệnh nhân có tổn thương mạch máu nhỏ màu đỏ nổi trên vùng trán (a) và được điều trị triệt tiêu tại phòng tiểu phẫu (b).",
@@ -742,7 +742,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_21_2",
     "chapter": "21",
-    "imageFile": "img_461.jpg",
+    "imageFile": "img_462.jpg",
     "originalFigureCode": "Hình 21.7",
     "pageRef": "tr.264",
     "clinicalStem": "Bệnh nhân nam đến khám cấp cứu vài giờ sau khi bị vật nặng đập trúng ngón tay, đau nhói tăng dần theo nhịp mạch.",
@@ -762,7 +762,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_22_1",
     "chapter": "22",
-    "imageFile": "img_505.jpg",
+    "imageFile": "img_508.jpg",
     "originalFigureCode": "Hình 22.26",
     "pageRef": "tr.282",
     "clinicalStem": "Trong ca phẫu thuật cắt bỏ một khối u nang lành tính vùng cổ tay dưới garô hơi (300 mmHg), bao nang được mở nhẹ trong lúc bóc tách sâu sát bao khớp.",
@@ -782,7 +782,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_23_1",
     "chapter": "23",
-    "imageFile": "img_524.jpg",
+    "imageFile": "img_528.jpg",
     "originalFigureCode": "Hình 23.8",
     "pageRef": "tr.287",
     "clinicalStem": "Trong thủ thuật triệt sản nam giới không dùng dao mổ tại đường đan giữa bìu, phẫu thuật viên thực hiện chuỗi ba bước (a, b, c) bằng một dụng cụ nhọn chuyên dụng.",
@@ -822,7 +822,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_24_1",
     "chapter": "24",
-    "imageFile": "img_541.jpg",
+    "imageFile": "img_543.jpg",
     "originalFigureCode": "Hình 24.4",
     "pageRef": "tr.298",
     "clinicalStem": "Bệnh nhân chuẩn bị được thực hiện thủ thuật xử trí móng chọc thịt bờ ngoài ngón chân cái sau khi đã sát khuẩn và gây tê phong bế ngón.",
@@ -842,7 +842,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_24_2",
     "chapter": "24",
-    "imageFile": "img_548.jpg",
+    "imageFile": "img_551.jpg",
     "originalFigureCode": "Hình 24.7",
     "pageRef": "tr.298",
     "clinicalStem": "Trong bước tiếp theo sau khi đã cắt dọc và lấy bỏ mảnh móng chọc thịt hình chêm ở bờ ngoài ngón chân cái, phẫu thuật viên đưa một que tăm bông sâu vào rãnh móng bên.",
@@ -862,7 +862,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_24_3",
     "chapter": "24",
-    "imageFile": "img_545.jpg",
+    "imageFile": "img_546.jpg",
     "originalFigureCode": "Hình 24.6",
     "pageRef": "tr.298",
     "clinicalStem": "Hình ảnh tái khám của một bệnh nhân từng bị viêm mô hạt tái phát ở bờ ngoài ngón chân cái sau khi được can thiệp ngoại khoa bảo tồn phần bản móng trung tâm.",
@@ -882,7 +882,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_25_1",
     "chapter": "25",
-    "imageFile": "img_601.jpg",
+    "imageFile": "img_602.jpg",
     "originalFigureCode": "Hình 25.10",
     "pageRef": "tr.309",
     "clinicalStem": "Bác sĩ lập kế hoạch đóng một khuyết hổng hình tròn sau cắt bỏ tổn thương da ở vùng đùi bằng kỹ thuật tạo hình vạt tại chỗ (a–g).",
@@ -902,7 +902,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_25_2",
     "chapter": "25",
-    "imageFile": "img_617.jpg",
+    "imageFile": "img_618.jpg",
     "originalFigureCode": "Hình 25.13",
     "pageRef": "tr.311",
     "clinicalStem": "Một tổn thương lớn vùng má được cắt bỏ và phục hồi bằng kỹ thuật kéo trượt hai vạt da từ hai phía đối diện vào giữa khuyết hổng (a–h).",
@@ -922,7 +922,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_25_3",
     "chapter": "25",
-    "imageFile": "img_639.jpg",
+    "imageFile": "img_640.jpg",
     "originalFigureCode": "Hình 25.18",
     "pageRef": "tr.314",
     "clinicalStem": "Các ca lâm sàng minh họa việc đóng khuyết hổng tròn ở vùng bên mũi (a–c), cằm (d–f) và thái dương (g–j) bằng một vạt da cong đơn độc.",
@@ -962,7 +962,7 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_26_2",
     "chapter": "26",
-    "imageFile": "img_663.jpg",
+    "imageFile": "img_662.jpg",
     "originalFigureCode": "Hình 26.7",
     "pageRef": "tr.321",
     "clinicalStem": "Trong quá trình phẫu thuật cắt bỏ một tổn thương da theo đường rạch hình elip vùng mặt, phẫu thuật viên sử dụng một dụng cụ hai nhánh bọc cách điện màu xanh để xử lý điểm chảy máu nhỏ trong đáy vết mổ.",

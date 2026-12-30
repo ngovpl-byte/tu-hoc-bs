@@ -2220,10 +2220,10 @@ const STUDY_APPS = [
     badge: "Brown's 5e · Tiểu phẫu Da",
     accent: '#0f766e',
     level: 'sau-dai-hoc',
-    stats: '26 chương · 389 mục · 74 slide · 112 MCQ · 50 Spot Test · 28 Tự luận · 93 Flashcards · 685 ảnh',
-    description: 'Atlas thực hành tiểu phẫu da kinh điển Ấn bản 5 trích xuất 100% nội dung 4 phần (26 chương) và 685 hình ảnh: cơ sở vật chất, kiểm soát nhiễm trùng, gây tê tại chỗ, đường rạch – khâu da, sinh thiết – cắt u da, phẫu thuật bàn tay, thắt ống dẫn tinh, phẫu thuật móng và phẫu thuật điện.',
+    stats: '26 chương · 389 mục · 74 slide · 112 MCQ · 50 Spot Test · 28 Tự luận · 93 Flashcards · 629 ảnh',
+    description: 'Atlas thực hành tiểu phẫu da kinh điển Ấn bản 5 trích xuất 100% nội dung 4 phần (26 chương) và 629 hình ảnh: cơ sở vật chất, kiểm soát nhiễm trùng, gây tê tại chỗ, đường rạch – khâu da, sinh thiết – cắt u da, phẫu thuật bàn tay, thắt ống dẫn tinh, phẫu thuật móng và phẫu thuật điện.',
     highlights: [
-      'Trọn bộ 4 phần – 26 chương (389 mục) 100% nội dung tiếng Việt kèm 685 hình ảnh minh họa từng bước phẫu thuật',
+      'Trọn bộ 4 phần – 26 chương (389 mục) 100% nội dung tiếng Việt kèm 629 hình ảnh minh họa từng bước phẫu thuật',
       '112 câu MCQ ngoại da liễu, 50 Spot Test nhận diện kỹ thuật/dụng cụ & 28 Tự luận Rubric 10 điểm',
       '74 Slide bài giảng & 93 Flashcards thuật ngữ Phẫu thuật Da Anh–Việt'
     ],

@@ -16,7 +16,7 @@ const MAX_CACHE_BYTES = 45 * 1024 * 1024;
 const gatedCache = new Map();
 let gatedCacheBytes = 0;
 const STATIC_EXT_RE = /\.(?:jpe?g|png|webp|gif|svg|ico|css|woff2?|ttf|otf|eot|mp3|m4a|wav|ogg|mp4|webm|map)$/i;
-const SAFE_CHAPTER_FIELDS = ['id', 'number', 'num', 'order', 'code', 'part', 'unit', 'category', 'icon', 'color'];
+const SAFE_CHAPTER_FIELDS = ['id', 'label', 'number', 'num', 'order', 'code', 'part', 'unit', 'category', 'icon', 'color'];
 
 const CHAPTER_GATE_CONFIG = {
   bolognia: { total: 160, zeroIndexed: true },
@@ -149,6 +149,7 @@ function gateDataArray(key, arr, ratio, percent, counts) {
       return {
         ...safeCh,
         __locked: true,
+        label: String((ch && ch.label) || `Chương ${idx + 1}`),
         title: titleStr.startsWith('🔒') ? titleStr : `🔒 ${titleStr}`,
         shortLabel: shortStr.startsWith('🔒') ? shortStr : `🔒 ${shortStr}`,
         summary: '',

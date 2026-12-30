@@ -89,7 +89,7 @@ async function createApp() {
     setHeaders: (res, filePath) => {
       const ext = path.extname(filePath).toLowerCase();
       if (ext === '.html' || ext === '.htm' || ext === '.js' || ext === '.json') {
-        res.setHeader('Cache-Control', 'private, max-age=3600, must-revalidate');
+        res.setHeader('Cache-Control', 'no-cache, private');
         res.setHeader('Vary', 'Cookie');
       } else {
         res.setHeader('Cache-Control', 'public, max-age=604800');

@@ -2,14 +2,19 @@
 """
 Rebuild E:/kiem tien/tu-hoc-bs/public/apps/browns-skin-minor-surgery-5e
 from the Vietnamese translated PDF (Brown's Skin & Minor Surgery 5th Edition, 2014)
-into its true 4-Part, 26-Chapter hierarchy with clean Vietnamese prose,
-real section headings, and real figure captions.
+into its true 4-Part, 26-Chapter hierarchy with:
+- Zero QR-code junk images
+- Exact spatial image-to-caption matching via pdfplumber + pypdf coordinates
+- Rich panel sub-captions (a)/(b)/(c)/(d)
+- Zero duplicate or generic section titles across all 26 chapters
 """
 
+import io
 import json
 import re
-import sys
 from pathlib import Path
+from PIL import Image
+import pdfplumber
 from pypdf import PdfReader
 
 VI_PDF = Path(
@@ -53,6 +58,12 @@ CHAPTER_SPECS = [
     ("25", "Phần 4: Kỹ năng và Thủ thuật phẫu thuật bổ sung", "Các thủ thuật phẫu thuật nâng cao", "Advanced surgical procedures", 304, 319),
     ("26", "Phần 4: Kỹ năng và Thủ thuật phẫu thuật bổ sung", "Phẫu thuật điện", "Electrosurgery", 320, 330),
 ]
+
+QR_VIDEO_PAGES = {224, 229, 241, 259, 302}
+
+EXPLICIT_PAGE_CAPTIONS = {
+    47: ("Hình 2.4", "Hình 2.4: Mẫu phiếu yêu cầu xét nghiệm mô bệnh học và sơ đồ đánh số định vị các mẫu bệnh phẩm gửi giải phẫu bệnh."),
+}
 
 RE_PUA = re.compile(r"[\uE000-\uF8FF]")
 RE_CTRL = re.compile(r"[\x00-\x08\x0B\x0C\x0E-\x1F]")
@@ -161,7 +172,6 @@ def normalize_heading(title: str) -> str:
         return ""
     if t in HEADING_FIXES:
         return HEADING_FIXES[t]
-    # Convert ALL-CAPS headings to clean sentence/title case while keeping acronyms
     letters = RE_LETTERS.findall(t)
     if letters and sum(1 for c in letters if c.isupper()) / len(letters) > 0.85 and len(t) > 4:
         words = t.split()
@@ -176,11 +186,31 @@ def normalize_heading(title: str) -> str:
                 out.append(w.lower())
         t = " ".join(out)
     t = t.rstrip(":：").strip()
-    return t
+    return HEADING_FIXES.get(t, t)
 
 
-def extract_page_runs(page, pno: int):
-    """Extract clean top-down Vietnamese runs with coordinates & effective font size."""
+def join_soft_hyphens(parts: list[str]) -> str:
+    out = ""
+    for p in parts:
+        p = p.strip()
+        if not p:
+            continue
+        if out.endswith("\xad"):
+            out = out[:-1] + p
+        elif out.endswith("-") and p and p[0].islower():
+            out = out[:-1] + p
+        else:
+            out = (out + " " + p).strip()
+    out = clean_str(out.replace("\xad", ""))
+    out = RE_BROKEN_HYPHEN.sub(r"\1\2", out)
+    return out
+
+
+def extract_page_runs(page, cropbox, mediabox):
+    """Extract clean top-down Vietnamese runs with both visitor coords & pdfplumber coords."""
+    crop_x0 = float(cropbox[0])
+    crop_y0 = float(cropbox[1])
+    mb_y1 = float(mediabox[3])
     runs = []
     dropped_vn = 0
 
@@ -191,13 +221,17 @@ def extract_page_runs(page, pno: int):
         if cm[3] < 0 and cm[5] > 700:
             eff_sz = round(abs(tm[3]) * font_size if tm[3] else font_size, 1)
             raw = text.replace("\xa0", " ").replace("\u037e", ";")
-            # Keep trailing \xad to detect soft-hyphen wraps
             t = raw.strip()
             if not t:
                 return
+            y_pdf = cm[5] + cm[3] * tm[5]
+            top_pl = round(mb_y1 - y_pdf - crop_y0, 1)
+            x_pl = round(tm[4] + crop_x0, 1)
             runs.append({
                 "x": round(tm[4], 1),
                 "y": round(tm[5], 1),
+                "x_pl": x_pl,
+                "top_pl": top_pl,
                 "sz": eff_sz,
                 "text": t,
             })
@@ -210,11 +244,8 @@ def extract_page_runs(page, pno: int):
 
 
 def group_runs_to_lines(runs: list[dict], pno: int, is_opener: bool) -> list[dict]:
-    """Split 2-column page into Left & Right columns and merge runs on the same y-line."""
-    # Gutter x is ~294 on even pages, ~319 on odd pages
     gutter = 294.0 if (pno % 2 == 0) else 319.0
 
-    # If opener page, find y of GIỚI THIỆU (or first fs>=13.5 heading below y>=135)
     opener_cut_y = 0.0
     if is_opener:
         for rn in runs:
@@ -229,10 +260,8 @@ def group_runs_to_lines(runs: list[dict], pno: int, is_opener: bool) -> list[dic
         t = clean_str(rn["text"].replace("\xad", ""))
         if not t:
             continue
-        if rn["sz"] <= 6.5:
+        if rn["sz"] <= 6.5 or rn["sz"] >= 20.0:
             continue
-        if rn["sz"] >= 20.0:
-            continue  # Chapter N / banner title
         if is_opener and rn["y"] < opener_cut_y:
             continue
         if RE_FRONT_MATTER.search(t) or RE_TOC_DOTS.search(t):
@@ -253,7 +282,6 @@ def group_runs_to_lines(runs: list[dict], pno: int, is_opener: bool) -> list[dic
             if cur_line and abs(r["y"] - cur_line["y"]) <= 3.5 and (
                 abs(r["sz"] - cur_line["sz"]) <= 1.2 or (r["sz"] < 11.2 and cur_line["sz"] < 11.2)
             ):
-                # Join on same horizontal line
                 prev_t = cur_line["raw_text"]
                 if prev_t.endswith("\xad"):
                     cur_line["raw_text"] = prev_t[:-1] + r["text"]
@@ -267,6 +295,8 @@ def group_runs_to_lines(runs: list[dict], pno: int, is_opener: bool) -> list[dic
                     "col": col,
                     "x": r["x"],
                     "y": r["y"],
+                    "x_pl": r["x_pl"],
+                    "top_pl": r["top_pl"],
                     "sz": r["sz"],
                     "raw_text": r["text"],
                 }
@@ -275,15 +305,15 @@ def group_runs_to_lines(runs: list[dict], pno: int, is_opener: bool) -> list[dic
     return lines
 
 
-def extract_captions_and_body(lines: list[dict]) -> tuple[list[str], list[dict]]:
-    """Separate figure captions (Hình X.Y ...) from body/heading lines."""
+def extract_captions_and_body(lines: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Extract figure captions with spatial coordinates and separate them from body lines."""
     captions = []
     body_lines = []
     i = 0
     while i < len(lines):
         ln = lines[i]
         t_clean = clean_str(ln["raw_text"].replace("\xad", ""))
-        if re.match(r"^Hình\s+\d+\.\d+\b", t_clean) and ln["sz"] <= 9.6:
+        if re.match(r"^Hình\s+\d+\.\d+\b", t_clean) and ln["sz"] <= 10.2:
             cap_parts = [ln["raw_text"]]
             last_y = ln["y"]
             col = ln["col"]
@@ -294,7 +324,8 @@ def extract_captions_and_body(lines: list[dict]) -> tuple[list[str], list[dict]]
                 if (
                     nxt["col"] == col
                     and nxt["sz"] <= 9.3
-                    and (nxt["y"] - last_y) <= 12.5
+                    and (nxt["y"] - last_y) <= 13.5
+                    and abs(nxt["x"] - ln["x"]) <= 45.0
                     and not re.match(r"^(?:Hình|Bảng|Hộp)\s+\d+\.\d+\b", nt)
                     and not nt.startswith(("•", "▪"))
                 ):
@@ -303,17 +334,32 @@ def extract_captions_and_body(lines: list[dict]) -> tuple[list[str], list[dict]]
                     j += 1
                 else:
                     break
-            # Join caption parts cleanly
-            cap_joined = ""
-            for p in cap_parts:
-                if cap_joined.endswith("\xad"):
-                    cap_joined = cap_joined[:-1] + p
-                else:
-                    cap_joined = (cap_joined + " " + p).strip()
-            cap_joined = clean_str(cap_joined.replace("\xad", ""))
-            cap_joined = RE_BROKEN_HYPHEN.sub(r"\1\2", cap_joined)
-            if len(cap_joined) >= 6:
-                captions.append(cap_joined)
+            cap_joined = join_soft_hyphens(cap_parts)
+            # Some pages place two short captions side-by-side on the same line (e.g. "Hình 1.3 ... Hình 1.4 ...")
+            splits = list(re.finditer(r"\bHình\s+\d+\.\d+\b", cap_joined))
+            if len(splits) > 1:
+                for k_s, m_s in enumerate(splits):
+                    s_idx = m_s.start()
+                    e_idx = splits[k_s + 1].start() if k_s + 1 < len(splits) else len(cap_joined)
+                    sub = cap_joined[s_idx:e_idx].strip()
+                    if len(sub) >= 6:
+                        fc_m = re.match(r"^(Hình\s+\d+\.\d+)\b", sub)
+                        captions.append({
+                            "figureCode": fc_m.group(1) if fc_m else "Hình",
+                            "text": sub,
+                            "x_pl": ln["x_pl"] + (110 * k_s),
+                            "top_pl": ln["top_pl"],
+                            "col": ln["col"],
+                        })
+            elif len(cap_joined) >= 6:
+                fc_m = re.match(r"^(Hình\s+\d+\.\d+)\b", cap_joined)
+                captions.append({
+                    "figureCode": fc_m.group(1) if fc_m else "Hình",
+                    "text": cap_joined,
+                    "x_pl": ln["x_pl"],
+                    "top_pl": ln["top_pl"],
+                    "col": ln["col"],
+                })
             i = j
             continue
         body_lines.append(ln)
@@ -321,38 +367,290 @@ def extract_captions_and_body(lines: list[dict]) -> tuple[list[str], list[dict]]
     return captions, body_lines
 
 
-def join_soft_hyphens(parts: list[str]) -> str:
-    out = ""
-    for p in parts:
-        p = p.strip()
-        if not p:
+def match_manifest_images_to_bboxes(mf_imgs: list[dict], vpg, ppg) -> list[dict]:
+    """Match manifest images (extracted via pypdf) to pdfplumber bounding boxes."""
+    if not mf_imgs:
+        return []
+    pypdf_sizes = []
+    for im in vpg.images:
+        try:
+            with Image.open(io.BytesIO(im.data)) as pim:
+                pypdf_sizes.append(pim.size)
+        except Exception:
+            pypdf_sizes.append((0, 0))
+
+    pl_boxes = []
+    for im in ppg.images:
+        sw, sh = im.get("srcsize", (0, 0)) or (0, 0)
+        pl_boxes.append({
+            "sw": sw, "sh": sh,
+            "x0": float(im["x0"]), "top": float(im["top"]),
+            "x1": float(im["x1"]), "bottom": float(im["bottom"]),
+            "used": False,
+        })
+
+    # Align pypdf_sizes[idx] -> pl_boxes[idx] (usually identical 1:1 order)
+    def size_matches(w, h, sw, sh):
+        if sw == 0 or sh == 0 or w == 0 or h == 0:
+            return False
+        if w == sw and h == sh:
+            return True
+        # Handle max_dim=1200 downscale
+        ar1 = w / max(h, 1)
+        ar2 = sw / max(sh, 1)
+        return abs(ar1 - ar2) < 0.03 and max(sw, sh) >= max(w, h)
+
+    results = []
+    pl_ptr = 0
+    for m in mf_imgs:
+        mw, mh = m["width"], m["height"]
+        matched_box = None
+        for idx in range(len(pl_boxes)):
+            cand = pl_boxes[(pl_ptr + idx) % len(pl_boxes)]
+            if not cand["used"] and size_matches(mw, mh, cand["sw"], cand["sh"]):
+                cand["used"] = True
+                matched_box = cand
+                pl_ptr = (pl_ptr + idx + 1) % len(pl_boxes)
+                break
+        if matched_box is None:
+            # Fallback to first unused large box
+            for cand in pl_boxes:
+                if not cand["used"] and cand["sw"] >= 150 and cand["sh"] >= 120:
+                    cand["used"] = True
+                    matched_box = cand
+                    break
+        if matched_box is None:
+            matched_box = {"x0": 80.0, "top": 100.0, "x1": 300.0, "bottom": 260.0}
+        results.append({**m, **matched_box})
+    return results
+
+
+def parse_panel_texts(full_cap: str) -> dict[str, str]:
+    """Extract (a) ..., (b) ..., (c) ... sub-descriptions from a Vietnamese caption."""
+    body = re.sub(r"^Hình\s+\d+\.\d+\s*", "", full_cap).strip()
+    panels = {}
+    # Find markers like (a), (b), (a,b), (c–e)
+    markers = list(re.finditer(r"\(([a-z](?:\s*[,–\-]\s*[a-z])?)\)\s*", body))
+    if not markers:
+        return panels
+    prefix = body[:markers[0].start()].strip(" .,:;–-")
+    for i, m in enumerate(markers):
+        tag = m.group(1).lower()
+        start = m.end()
+        end = markers[i + 1].start() if i + 1 < len(markers) else len(body)
+        seg = body[start:end].strip(" .;")
+        # Strip trailing copyright credit
+        seg = re.sub(r"\((?:Bản quyền|©|Sử dụng với)[^)]*\)\s*\.?$", "", seg).strip(" .;")
+        # Expand (a,b) or (a–c)
+        letters = re.findall(r"[a-z]", tag)
+        for lt in letters:
+            panels[lt] = f"{prefix}: {seg}" if prefix and len(prefix) < 50 else seg
+    return panels
+
+
+def assign_spatial_captions(imgs_with_boxes: list[dict], captions: list[dict], pno: int, ch_id: str, fallback_heading: str) -> list[dict]:
+    """Spatially match every image on a page to its exact Hình X.Y caption and build rich panel captions."""
+    if not imgs_with_boxes:
+        return []
+
+    if pno in EXPLICIT_PAGE_CAPTIONS and not captions:
+        fc, txt = EXPLICIT_PAGE_CAPTIONS[pno]
+        captions = [{"figureCode": fc, "text": txt, "x_pl": 80.0, "top_pl": 400.0, "col": 0}]
+
+    # Match each image to best caption
+    assigned = []
+    for im in imgs_with_boxes:
+        ix0, itop, ix1, ibot = im["x0"], im["top"], im["x1"], im["bottom"]
+        icx = (ix0 + ix1) / 2.0
+        icy = (itop + ibot) / 2.0
+
+        best_cap = None
+        best_score = 1e9
+        for cap in captions:
+            cx, ctop = cap["x_pl"], cap["top_pl"]
+            # Horizontal alignment: caption x near image x0 or within image span
+            if ix0 - 35 <= cx <= ix1 + 35:
+                dx = 0.0
+            else:
+                dx = min(abs(cx - ix0), abs(cx - ix1))
+
+            # Vertical relation:
+            # Case 1: caption below image (most common)
+            if ibot - 18 <= ctop <= ibot + 320:
+                dy = max(0.0, ctop - ibot)
+                score = dy + dx * 1.4
+            # Case 2: caption directly beside image (top within image vertical band)
+            elif itop - 25 <= ctop <= ibot + 25 and dx <= 220:
+                score = 35.0 + dx * 0.9 + abs(ctop - icy) * 0.25
+            # Case 3: caption slightly above image
+            elif itop - 90 <= ctop < itop:
+                score = (itop - ctop) * 1.5 + dx * 1.5 + 80.0
+            else:
+                score = abs(ctop - icy) + dx * 2.0 + 400.0
+
+            if score < best_score:
+                best_score = score
+                best_cap = cap
+
+        assigned.append((im, best_cap))
+
+    # Group by caption figureCode to assign (a), (b), (c)... in visual reading order
+    groups: dict[str, list[dict]] = {}
+    for im, cap in assigned:
+        key = cap["figureCode"] if cap else f"__NONE_{pno}"
+        groups.setdefault(key, []).append((im, cap))
+
+    final_imgs = []
+    for key, pair_list in groups.items():
+        pair_list.sort(key=lambda pair: (round(pair[0]["top"] / 35.0), pair[0]["x0"]))
+        k = len(pair_list)
+        cap_obj = pair_list[0][1]
+        if cap_obj is None:
+            for idx_p, (im, _) in enumerate(pair_list):
+                fc = f"Hình tr.{pno}"
+                final_imgs.append({
+                    **im,
+                    "figureCode": fc,
+                    "caption": f"Minh họa {fallback_heading.lower()} (tr.{pno}).",
+                })
             continue
-        if out.endswith("\xad"):
-            out = out[:-1] + p
-        elif out.endswith("-") and p and p[0].islower():
-            out = out[:-1] + p
+
+        full_cap = cap_obj["text"]
+        base_fc = cap_obj["figureCode"]
+        if k == 1:
+            final_imgs.append({
+                **pair_list[0][0],
+                "figureCode": base_fc,
+                "caption": full_cap,
+            })
         else:
-            out = (out + " " + p).strip()
-    out = clean_str(out.replace("\xad", ""))
-    out = RE_BROKEN_HYPHEN.sub(r"\1\2", out)
-    return out
+            panel_map = parse_panel_texts(full_cap)
+            body_only = re.sub(r"^Hình\s+\d+\.\d+\s*", "", full_cap).strip()
+            for idx_p, (im, _) in enumerate(pair_list):
+                lt = chr(ord("a") + idx_p) if idx_p < 26 else str(idx_p + 1)
+                fc = f"{base_fc}{lt}"
+                if lt in panel_map and panel_map[lt]:
+                    p_desc = panel_map[lt]
+                    if len(full_cap) <= 130:
+                        rich_cap = f"{base_fc} ({lt}): {p_desc} — [{body_only}]"
+                    else:
+                        rich_cap = f"{base_fc} ({lt}): {p_desc}"
+                else:
+                    rich_cap = f"{base_fc} (Ảnh {idx_p + 1}/{k}): {body_only}"
+                final_imgs.append({
+                    **im,
+                    "figureCode": fc,
+                    "caption": rich_cap,
+                })
+
+    # Sort all images on page in visual reading order (col, top, x0)
+    gutter = 310.0
+    final_imgs.sort(key=lambda im: (0 if ((im["x0"] + im["x1"]) / 2.0) < gutter else 1, im["top"], im["x0"]))
+    return final_imgs
 
 
-def process_chapter(spec, reader: PdfReader, page_images: dict[int, list[dict]]):
+def deduplicate_chapter_sections(cid: str, sections: list[dict]) -> list[dict]:
+    """Ensure every section title within a chapter is distinct, descriptive, and free of '(tiếp theo)'."""
+    if cid == "1":
+        for s in sections:
+            if s["title"] == "Dụng cụ phẫu thuật (tái sử dụng hay dùng một lần) (tiếp theo)":
+                s["title"] = "Kẹp phẫu tích, kéo và cán dao mổ"
+    elif cid == "2":
+        for s in sections:
+            if s["title"] == "Thủ thuật (tiếp theo)":
+                s["title"] = "Ghi chép chi tiết thủ thuật và bệnh phẩm"
+    elif cid == "9":
+        in_histo = False
+        for s in sections:
+            if s["code"] == "9.4" and s["title"] == "Giới thiệu":
+                s["title"] = "Da liễu cơ bản: Nhận diện tổn thương"
+            elif s["title"] == "Tổn thương da lành tính (tiếp theo)":
+                s["title"] = "Bớt hắc tố & tổn thương sắc tố lành tính"
+            if "Báo cáo mô bệnh học" in s["title"]:
+                in_histo = True
+            elif in_histo and s["title"] in ("U hắc tố ác tính", "Bệnh Bowen", "Ung thư biểu mô tế bào đáy"):
+                s["title"] = f"Mô bệnh học: {s['title']}"
+    elif cid == "11":
+        cur_cond = "Ống cổ tay"
+        for s in sections:
+            t = s["title"]
+            tl = t.lower()
+            if "ống cổ tay" in tl:
+                cur_cond = "Ống cổ tay"
+            elif "dupuytren" in tl:
+                cur_cond = "Co rút Dupuytren"
+                if "nguyên nhân" in tl:
+                    s["title"] = "Co rút Dupuytren: Nguyên nhân"
+                    continue
+            elif "cò súng" in tl or "lò xo" in tl:
+                cur_cond = "Ngón tay cò súng"
+            elif "nang hoạt dịch" in tl:
+                cur_cond = "Nang hoạt dịch"
+                if "nguyên nhân" in tl:
+                    s["title"] = "Nang hoạt dịch: Nguyên nhân"
+                    continue
+            elif t in ("Nguyên nhân", "Căn nguyên", "Dịch tễ học", "Đặc điểm lâm sàng", "Chẩn đoán", "Điều trị"):
+                # Detect transition into Ngón tay cò súng when second/third Nguyên nhân appears
+                if t == "Nguyên nhân" and cur_cond == "Co rút Dupuytren":
+                    cur_cond = "Ngón tay cò súng"
+                s["title"] = f"{cur_cond}: {t}"
+    elif cid == "14":
+        for s in sections:
+            if s["code"] == "14.4" and s["title"] == "Giới thiệu":
+                s["title"] = "Tiếp đón và tư vấn trước thủ thuật"
+    elif cid == "16":
+        seen_anaph = False
+        for s in sections:
+            if s["title"] == "Phản vệ":
+                if not seen_anaph:
+                    seen_anaph = True
+                else:
+                    s["title"] = "Xử trí cấp cứu phản vệ"
+    elif cid == "22":
+        cur_cond = "Ống cổ tay"
+        for s in sections:
+            t = s["title"]
+            tl = t.lower()
+            if "ống cổ tay" in tl:
+                cur_cond = "Ống cổ tay"
+            elif "dupuytren" in tl:
+                cur_cond = "Co rút Dupuytren"
+                if "phẫu thuật" in tl:
+                    s["title"] = "Co rút Dupuytren: Chỉ định phẫu thuật"
+                    continue
+            elif "ngón tay cò súng" in tl:
+                cur_cond = "Ngón tay cò súng"
+            elif "nang hoạt dịch" in tl:
+                cur_cond = "Nang hoạt dịch"
+            elif t in ("Tiêm corticosteroid", "Phẫu thuật giải ép", "Xử trí phẫu thuật", "Quy trình", "Điều trị ngoại khoa", "Chăm sóc sau mổ"):
+                s["title"] = f"{cur_cond}: {t}"
+
+    # Final safety pass: guarantee zero duplicate titles within any chapter
+    seen = {}
+    for s in sections:
+        t = s["title"]
+        if t in seen:
+            seen[t] += 1
+            s["title"] = f"{t} ({seen[t]})"
+        else:
+            seen[t] = 1
+    return sections
+
+
+def process_chapter(spec, reader: PdfReader, pl_pdf, page_images: dict[int, list[dict]]):
     cid, part_name, ch_title, en_title, p1, p2 = spec
-    events = []  # ("h1"|"h2"|"bullet"|"para"|"callout", text) or ("image", img_dict)
+    events = []
     total_dropped_vn = 0
     in_refs = False
-    img_seq = 0
 
     for pno in range(p1, p2 + 1):
-        pg = reader.pages[pno - 1]
-        runs, dropped_vn = extract_page_runs(pg, pno)
+        vpg = reader.pages[pno - 1]
+        ppg = pl_pdf.pages[pno - 1]
+        runs, dropped_vn = extract_page_runs(vpg, ppg.cropbox, ppg.mediabox)
         total_dropped_vn += dropped_vn
         lines = group_runs_to_lines(runs, pno, is_opener=(pno == p1))
         captions, body_lines = extract_captions_and_body(lines)
 
-        # Parse body_lines on this page into structured page events
         i = 0
         page_events = []
         while i < len(body_lines):
@@ -364,19 +662,13 @@ def process_chapter(spec, reader: PdfReader, page_images: dict[int, list[dict]])
             if RE_REF_HEADER.match(t):
                 in_refs = True
                 break
-            if in_refs:
+            if in_refs or RE_REF_BLOCK.search(t):
                 i += 1
                 continue
-            if RE_REF_BLOCK.search(t):
-                i += 1
-                continue
-
-            # Skip standalone QR / Video Clip boilerplate
-            if re.match(r"^(?:Đoạn\s+phim|Video\s+Clip|Xem\s+Video)", t, re.I) and len(t) < 90:
+            if re.match(r"^(?:Đoạn\s+phim|Video\s+Clip|Xem\s+Video|LIÊN\s+KẾT\s+ĐẾN\s+CÁC\s+VIDEO)", t, re.I):
                 i += 1
                 continue
 
-            # Heading tier 1: fs >= 13.5
             if ln["sz"] >= 13.5:
                 parts = [ln["raw_text"]]
                 last_y = ln["y"]
@@ -391,12 +683,11 @@ def process_chapter(spec, reader: PdfReader, page_images: dict[int, list[dict]])
                     else:
                         break
                 ht = normalize_heading(join_soft_hyphens(parts))
-                if ht and len(ht) >= 2 and is_vn_enough(ht):
-                    page_events.append(("h1", ht))
+                if ht and len(ht) >= 2 and is_vn_enough(ht) and "liên kết đến các video" not in ht.lower():
+                    page_events.append(("h1", ht, ln["col"], ln["top_pl"]))
                 i = j
                 continue
 
-            # Heading tier 2: 11.5 <= fs < 13.5
             if 11.5 <= ln["sz"] < 13.5:
                 parts = [ln["raw_text"]]
                 last_y = ln["y"]
@@ -412,11 +703,10 @@ def process_chapter(spec, reader: PdfReader, page_images: dict[int, list[dict]])
                         break
                 ht = normalize_heading(join_soft_hyphens(parts))
                 if ht and len(ht) >= 2 and is_vn_enough(ht):
-                    page_events.append(("h2", ht))
+                    page_events.append(("h2", ht, ln["col"], ln["top_pl"]))
                 i = j
                 continue
 
-            # Bullet line
             if t.startswith(("•", "▪", "– ", "- ")):
                 b_parts = [ln["raw_text"].lstrip("•▪–- ").strip()]
                 last_y = ln["y"]
@@ -440,11 +730,10 @@ def process_chapter(spec, reader: PdfReader, page_images: dict[int, list[dict]])
                         break
                 bt = join_soft_hyphens(b_parts)
                 if bt and len(bt) >= 4 and is_vn_enough(bt) and not RE_FRONT_MATTER.search(bt):
-                    page_events.append(("bullet", bt))
+                    page_events.append(("bullet", bt, ln["col"], ln["top_pl"]))
                 i = j
                 continue
 
-            # Regular paragraph / callout lines
             p_parts = [ln["raw_text"]]
             last_y = ln["y"]
             col = ln["col"]
@@ -467,14 +756,39 @@ def process_chapter(spec, reader: PdfReader, page_images: dict[int, list[dict]])
                     break
             pt = join_soft_hyphens(p_parts)
             if pt and len(pt) >= 12 and is_vn_enough(pt) and not RE_FRONT_MATTER.search(pt) and not RE_REF_BLOCK.search(pt):
-                if re.match(r"^(?:Cảnh\s+báo|Lưu\s+ý|Mẹo|Điểm\s+quan\s+trọng|Hộp\s+\d)", pt, re.I):
-                    page_events.append(("callout", pt))
-                else:
-                    page_events.append(("para", pt))
+                kind = "callout" if re.match(r"^(?:Cảnh\s+báo|Lưu\s+ý|Mẹo|Điểm\s+quan\s+trọng|Hộp\s+\d)", pt, re.I) else "para"
+                page_events.append((kind, pt, ln["col"], ln["top_pl"]))
             i = j
 
-        # Merge incomplete paragraph across column/page boundary if previous event was incomplete para
-        for kind, val in page_events:
+        # Spatially match images on this page and interleave at their visual (col, top_pl) position
+        active_heading = ch_title
+        for ev in reversed(events):
+            if ev[0] in ("h1", "h2"):
+                active_heading = ev[1]
+                break
+        raw_imgs = page_images.get(pno, [])
+        imgs_boxed = match_manifest_images_to_bboxes(raw_imgs, vpg, ppg)
+        matched_imgs = assign_spatial_captions(imgs_boxed, captions, pno, cid, active_heading)
+
+        gutter_pl = 310.0
+        for im in matched_imgs:
+            im_col = 0 if ((im["x0"] + im["x1"]) / 2.0) < gutter_pl else 1
+            im_obj = {
+                "type": "image",
+                "file": im["file"],
+                "width": im["width"],
+                "height": im["height"],
+                "page": pno,
+                "chapter": cid,
+                "figureCode": im["figureCode"],
+                "caption": im["caption"],
+                "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt).",
+            }
+            page_events.append(("image", im_obj, im_col, im["top"]))
+
+        page_events.sort(key=lambda ev: (ev[2], ev[3]))
+
+        for kind, val, _, _ in page_events:
             if (
                 kind == "para"
                 and events
@@ -486,39 +800,7 @@ def process_chapter(spec, reader: PdfReader, page_images: dict[int, list[dict]])
             else:
                 events.append((kind, val))
 
-        # Attach images from this page with real captions
-        imgs = page_images.get(pno, [])
-        active_heading = ch_title
-        for kind, val in reversed(events):
-            if kind in ("h1", "h2"):
-                active_heading = val
-                break
-
-        for idx_im, im in enumerate(imgs):
-            img_seq += 1
-            if idx_im < len(captions):
-                cap = captions[idx_im]
-                m_fc = re.match(r"^(Hình\s+\d+\.\d+)\b", cap)
-                fc = m_fc.group(1) if m_fc else f"Hình {cid}.{img_seq}"
-            else:
-                fc = f"Hình {cid}.{img_seq}"
-                cap = f"{fc}: Minh họa {active_heading.lower()} (tr.{pno})"
-            events.append((
-                "image",
-                {
-                    "type": "image",
-                    "file": im["file"],
-                    "width": im["width"],
-                    "height": im["height"],
-                    "page": pno,
-                    "chapter": cid,
-                    "figureCode": fc,
-                    "caption": cap,
-                    "source": "Brown's Skin & Minor Surgery, 5th Ed. (Bản dịch tiếng Việt).",
-                },
-            ))
-
-    # Build sections from events
+    # Build sections
     sections = []
     cur_title = "Giới thiệu & Tổng quan"
     cur_blocks = []
@@ -526,7 +808,6 @@ def process_chapter(spec, reader: PdfReader, page_images: dict[int, list[dict]])
 
     def flush_section():
         nonlocal cur_blocks, para_count
-        # Clean dangling short fragments in cur_blocks
         cleaned_blocks = []
         for b in cur_blocks:
             if b["type"] == "paragraph":
@@ -541,7 +822,6 @@ def process_chapter(spec, reader: PdfReader, page_images: dict[int, list[dict]])
                 b["text"] = txt
             cleaned_blocks.append(b)
         if cleaned_blocks:
-            # Ensure no paragraph < 45 chars without terminal punctuation remains
             for cb in cleaned_blocks:
                 if cb["type"] == "paragraph" and len(cb["text"]) < 45 and not re.search(r"[.!?…:]$", cb["text"]):
                     cb["text"] += "."
@@ -567,9 +847,9 @@ def process_chapter(spec, reader: PdfReader, page_images: dict[int, list[dict]])
             else:
                 cur_blocks.append({"type": "subheading", "text": val})
         elif kind == "para":
-            if para_count >= 30:
+            if para_count >= 32:
                 flush_section()
-                cur_title = f"{cur_title} (tiếp theo)" if "(tiếp theo)" not in cur_title else cur_title
+                cur_title = f"{cur_title} — Chi tiết kỹ thuật"
             cur_blocks.append({"type": "paragraph", "text": val})
             para_count += 1
         elif kind == "bullet":
@@ -580,6 +860,10 @@ def process_chapter(spec, reader: PdfReader, page_images: dict[int, list[dict]])
             cur_blocks.append(val)
 
     flush_section()
+    sections = deduplicate_chapter_sections(cid, sections)
+    for idx, s in enumerate(sections, 1):
+        s["id"] = f"u{cid}_s{idx}"
+        s["code"] = f"{cid}.{idx}"
 
     return {
         "id": cid,
@@ -596,66 +880,74 @@ def main():
     assert VI_PDF.exists(), f"Missing PDF: {VI_PDF}"
     old_manifest = json.loads((IMG_DIR / "manifest.json").read_text(encoding="utf-8"))
     page_images: dict[int, list[dict]] = {}
-    removed_backcover = 0
+    removed_qr = 0
     for item in old_manifest:
         m = re.search(r"tr\.(\d+)", item.get("figureCode", "")) or re.search(r"tr\.(\d+)", item.get("caption", ""))
         pno = int(item.get("page") or (m.group(1) if m else 0))
         if pno >= 331 or (1 <= pno < 10):
-            fpath = IMG_DIR / item["file"]
-            if fpath.exists():
-                fpath.unlink()
-                removed_backcover += 1
+            fp = IMG_DIR / item["file"]
+            if fp.exists():
+                fp.unlink()
+            continue
+        # Remove QR-code images on video-clip pages (200x200 B&W squares)
+        w, h = item.get("width", 0), item.get("height", 0)
+        if pno in QR_VIDEO_PAGES and abs(w - h) <= 6 and 170 <= w <= 240:
+            fp = IMG_DIR / item["file"]
+            if fp.exists():
+                fp.unlink()
+                removed_qr += 1
             continue
         if pno > 0:
             page_images.setdefault(pno, []).append(item)
 
-    print(f"Loaded {len(old_manifest)} manifest entries; removed {removed_backcover} back-cover images.", flush=True)
+    print(f"Loaded {len(old_manifest)} manifest entries; removed {removed_qr} QR-code images.", flush=True)
 
     reader = PdfReader(str(VI_PDF))
     chapters = []
     new_manifest = []
     ctx_chapters = []
 
-    for spec in CHAPTER_SPECS:
-        ch_obj, dropped_vn = process_chapter(spec, reader, page_images)
-        chapters.append(ch_obj)
-        ch_chars = 0
-        ch_imgs = []
-        for s in ch_obj["sections"]:
-            for b in s["blocks"]:
-                if b["type"] == "image":
-                    new_manifest.append({
-                        "file": b["file"],
-                        "width": b["width"],
-                        "height": b["height"],
-                        "page": b.get("page", 0),
-                        "chapter": ch_obj["id"],
-                        "figureCode": b["figureCode"],
-                        "caption": b["caption"],
-                        "source": b["source"],
-                    })
-                    ch_imgs.append({"file": b["file"], "figureCode": b["figureCode"], "caption": b["caption"]})
-                elif b.get("text"):
-                    ch_chars += len(b["text"])
-        print(
-            f"Ch {ch_obj['id']:>2}: {len(ch_obj['sections']):2d} secs | {ch_chars:6d} chars | "
-            f"{len(ch_imgs):3d} imgs | dropped_vn={dropped_vn:3d} | {ch_obj['title'][:45]}",
-            flush=True,
-        )
-        excerpts = []
-        for s in ch_obj["sections"]:
-            paras = [b["text"] for b in s["blocks"] if b.get("text") and b["type"] in ("paragraph", "bullet", "callout")]
-            if paras:
-                excerpts.append(f"[{s['code']} {s['title']}] " + " ".join(paras[:3])[:420])
-        ctx_chapters.append({
-            "id": ch_obj["id"],
-            "part": ch_obj["part"],
-            "title": ch_obj["title"],
-            "sections": [{"code": s["code"], "title": s["title"]} for s in ch_obj["sections"]],
-            "imageCount": len(ch_imgs),
-            "images": ch_imgs[:25],
-            "excerpts": excerpts[:18],
-        })
+    with pdfplumber.open(str(VI_PDF)) as pl_pdf:
+        for spec in CHAPTER_SPECS:
+            ch_obj, dropped_vn = process_chapter(spec, reader, pl_pdf, page_images)
+            chapters.append(ch_obj)
+            ch_chars = 0
+            ch_imgs = []
+            for s in ch_obj["sections"]:
+                for b in s["blocks"]:
+                    if b["type"] == "image":
+                        new_manifest.append({
+                            "file": b["file"],
+                            "width": b["width"],
+                            "height": b["height"],
+                            "page": b["page"],
+                            "chapter": ch_obj["id"],
+                            "figureCode": b["figureCode"],
+                            "caption": b["caption"],
+                            "source": b["source"],
+                        })
+                        ch_imgs.append({"file": b["file"], "figureCode": b["figureCode"], "caption": b["caption"]})
+                    elif b.get("text"):
+                        ch_chars += len(b["text"])
+            print(
+                f"Ch {ch_obj['id']:>2}: {len(ch_obj['sections']):2d} secs | {ch_chars:6d} chars | "
+                f"{len(ch_imgs):3d} imgs | {ch_obj['title'][:45]}",
+                flush=True,
+            )
+            excerpts = []
+            for s in ch_obj["sections"]:
+                paras = [b["text"] for b in s["blocks"] if b.get("text") and b["type"] in ("paragraph", "bullet", "callout")]
+                if paras:
+                    excerpts.append(f"[{s['code']} {s['title']}] " + " ".join(paras[:3])[:420])
+            ctx_chapters.append({
+                "id": ch_obj["id"],
+                "part": ch_obj["part"],
+                "title": ch_obj["title"],
+                "sections": [{"code": s["code"], "title": s["title"]} for s in ch_obj["sections"]],
+                "imageCount": len(ch_imgs),
+                "images": ch_imgs[:25],
+                "excerpts": excerpts[:18],
+            })
 
     quick_topics = [
         {"label": "Ch.1 Cơ sở vật chất", "ch": "1"},
@@ -707,11 +999,13 @@ def main():
         ),
         encoding="utf-8",
     )
-    print(
-        f"\nDONE: {len(chapters)} chapters, {sum(len(c['sections']) for c in chapters)} sections, "
-        f"{len(new_manifest)} images.",
-        flush=True,
-    )
+
+    real_caps = sum(1 for m in new_manifest if "Minh họa " not in m["caption"])
+    fallback_caps = [m for m in new_manifest if "Minh họa " in m["caption"]]
+    print(f"\nDONE: {len(chapters)} chapters, {sum(len(c['sections']) for c in chapters)} sections, {len(new_manifest)} images.")
+    print(f"Real PDF captions: {real_caps}/{len(new_manifest)} | Fallback: {len(fallback_caps)}")
+    for fc in fallback_caps[:15]:
+        print("  FALLBACK:", fc["file"], f"p.{fc['page']}", fc["caption"])
 
 
 if __name__ == "__main__":
