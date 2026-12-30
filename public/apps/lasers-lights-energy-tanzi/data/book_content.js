@@ -24,11 +24,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_001.jpg",
+            "file": "img_007.jpg",
             "width": 695,
             "height": 406,
             "figureCode": "Hình 1.1",
-            "caption": "Phổ hấp thu của 3 chất màu đích chính tại da: Melanin, Hemoglobin và Nước.",
+            "caption": "Sơ đồ làm mát phun xịt cryogen động (DCD) bảo vệ biểu bì khi tia laser tác động đích mạch máu trung bì.",
             "chapter": "1",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -87,7 +87,7 @@ window.BOOK_CHAPTERS = [
             "width": 901,
             "height": 406,
             "figureCode": "Hình 1.2",
-            "caption": "Ảnh hưởng của kích thước điểm bắn (Spot size) đến độ xuyên sâu của chùm tia laser.",
+            "caption": "Phổ bức xạ điện từ và các bước sóng ứng dụng trong da liễu thẩm mỹ.",
             "chapter": "1",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -140,11 +140,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_018.jpg",
+            "file": "img_008.jpg",
             "width": 922,
             "height": 309,
             "figureCode": "Hình 2.1",
-            "caption": "Độ xuyên sâu và chọn lọc mạch máu của laser KTP 532 nm, PDL 595 nm và Nd:YAG 1064 nm.",
+            "caption": "Bớt rượu vang (Port-Wine Stain) vùng mặt đáp ứng tốt với laser xung nhuộm PDL 595 nm.",
             "chapter": "2",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -194,11 +194,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_019.jpg",
+            "file": "img_036.jpg",
             "width": 757,
             "height": 518,
             "figureCode": "Hình 2.2",
-            "caption": "So sánh điểm cuối xuất huyết (purpura) và không xuất huyết khi điều chỉnh độ rộng xung PDL.",
+            "caption": "Poikiloderma of Civatte vùng cổ – ngực cải thiện đỏ da và sắc tố sau điều trị PDL/IPL.",
             "chapter": "2",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -251,11 +251,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_035.jpg",
+            "file": "img_019.jpg",
             "width": 922,
             "height": 503,
             "figureCode": "Hình 3.1",
-            "caption": "Cơ chế sóng quang cơ của laser xung cực ngắn làm vỡ vụn hạt sắc tố và mực xăm.",
+            "caption": "Điều trị rối loạn sắc tố vùng mặt với kính bảo vệ mắt bằng kim loại an toàn.",
             "chapter": "3",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -310,11 +310,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_036.jpg",
+            "file": "img_043.jpg",
             "width": 757,
             "height": 504,
             "figureCode": "Hình 3.2",
-            "caption": "Bảng đối chiếu lựa chọn bước sóng laser xóa xăm theo màu sắc mực xăm.",
+            "caption": "Đồi mồi vùng mu bàn tay đáp ứng rõ rệt sau điều trị laser sắc tố/IPL.",
             "chapter": "3",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -367,11 +367,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_052.jpg",
+            "file": "img_028.jpg",
             "width": 948,
             "height": 437,
             "figureCode": "Hình 4.1",
-            "caption": "Truyền nhiệt chọn lọc từ melanin thân lông sang tế bào gốc vùng phình và nhú bì.",
+            "caption": "Triệt lông vùng cằm trước và sau liệu trình laser bước sóng phù hợp.",
             "chapter": "4",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -421,11 +421,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_053.jpg",
+            "file": "img_029.jpg",
             "width": 942,
             "height": 410,
             "figureCode": "Hình 4.2",
-            "caption": "Điểm cuối lâm sàng chuẩn khi triệt lông: đỏ và phù nhẹ quanh lỗ chân lông (perifollicular edema).",
+            "caption": "Điểm cuối lâm sàng chuẩn khi triệt lông: đỏ và phù nhẹ quanh nang lông.",
             "chapter": "4",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -478,11 +478,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_069.jpg",
+            "file": "img_052.jpg",
             "width": 968,
             "height": 342,
             "figureCode": "Hình 5.1",
-            "caption": "So sánh mô học cột vi nhiệt của laser phân đoạn không bóc tách (NAFR) và bóc tách (AFR).",
+            "caption": "Cải thiện nếp nhăn vùng quanh mắt sau tái tạo bề mặt bằng laser.",
             "chapter": "5",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -537,11 +537,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_070.jpg",
+            "file": "img_064.jpg",
             "width": 468,
             "height": 707,
             "figureCode": "Hình 5.2",
-            "caption": "Điều chỉnh thông số năng lượng (độ sâu) và mật độ phủ theo từng loại sẹo và typ da.",
+            "caption": "Cải thiện sẹo mụn và kết cấu da vùng má sau điều trị laser vi điểm.",
             "chapter": "5",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -598,7 +598,7 @@ window.BOOK_CHAPTERS = [
             "width": 695,
             "height": 400,
             "figureCode": "Hình 6.1",
-            "caption": "Độ sâu điểm hội tụ nhiệt của MFU-V tại trung bì sâu (3,0 mm) và lớp cân SMAS (4,5 mm).",
+            "caption": "Sơ đồ mạch sóng cao tần đơn cực (Monopolar RF) dẫn nhiệt xuống trung bì và mô dưới da.",
             "chapter": "6",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -657,7 +657,7 @@ window.BOOK_CHAPTERS = [
             "width": 881,
             "height": 476,
             "figureCode": "Hình 6.2",
-            "caption": "Cơ chế liệu pháp quang động (PDT) và điểm hội tụ nhiệt làm săn chắc da.",
+            "caption": "So sánh cấu hình điện cực RF đơn cực, lưỡng cực, kim không cách điện và kim bọc cách điện.",
             "chapter": "6",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -710,11 +710,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_103.jpg",
+            "file": "img_104.jpg",
             "width": 963,
             "height": 385,
             "figureCode": "Hình 7.1",
-            "caption": "Cơ chế đầu kim cách điện và không cách điện trong công nghệ RF vi điểm.",
+            "caption": "Theo dõi cải thiện sắc tố và phòng ngừa biến chứng qua nhiều buổi trên làn da châu Á.",
             "chapter": "7",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }
@@ -769,11 +769,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_104.jpg",
+            "file": "img_106.jpg",
             "width": 508,
             "height": 500,
             "figureCode": "Hình 7.2",
-            "caption": "Nhận diện và xử trí các biến chứng thường gặp của thiết bị năng lượng.",
+            "caption": "Theo dõi phản ứng đỏ phù sau thủ thuật và phòng ngừa tăng sắc tố sau viêm (PIH).",
             "chapter": "7",
             "source": "Laser, Ánh sáng & Thiết bị Năng lượng — Elizabeth L. Tanzi"
           }

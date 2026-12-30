@@ -24,7 +24,7 @@ window.MCQ_DATA = [
     "question": "Dấu hiệu thực thể đặc trưng ở lòng bàn tay – bàn chân thường gặp trên bệnh nhân NBCCS là gì?",
     "options": [
       "Bóng nước căng xuất huyết",
-      "Rỗ lòng bàn tay – bàn chân (palmar/plantar pits)",
+      "Rỗ lòng bàn tay – bàn chân",
       "Vảy nến hình mảng dày",
       "Mụn mủ vô khuẩn"
     ],
@@ -41,7 +41,7 @@ window.MCQ_DATA = [
     "options": [
       "Mô hình gờ song song màu đen",
       "Mẫu cầu vồng phân cực",
-      "Nền hồng nhạt với các đường trắng giao nhau và mạch máu phân nhánh ngắn",
+      "Nền hồng với đường trắng giao nhau",
       "Cụm hình cầu màu vàng ngà"
     ],
     "correctIndex": 2,
@@ -58,7 +58,7 @@ window.MCQ_DATA = [
       "Sarcoma cơ trơn",
       "U mạch máu lành tính",
       "U hắc tố ác tính",
-      "Ung thư biểu mô tế bào đáy (BCC)"
+      "Ung thư biểu mô tế bào đáy"
     ],
     "correctIndex": 3,
     "explanation": "FeP là biến thể hiếm gặp, độ ác tính thấp của BCC, thường giống u xơ mềm trên lâm sàng."
@@ -71,7 +71,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.12",
     "question": "Đặc điểm soi da gợi ý ung thư biểu mô tế bào đáy – vảy (basosquamous carcinoma) là gì?",
     "options": [
-      "Sự cùng tồn tại tiêu chí của cả BCC (mạch phân nhánh, ổ xanh xám) và SCC (keratin, vòng tròn trắng)",
+      "Tiêu chí lai giữa BCC và SCC",
       "Chỉ có mạng lưới sắc tố đều",
       "Quầng mất sắc tố đối xứng hoàn toàn",
       "Chỉ có hốc máu màu đỏ tươi"
@@ -88,7 +88,7 @@ window.MCQ_DATA = [
     "question": "Ung thư dạng sùi (verrucous carcinoma) là biến thể biệt hóa cao, xâm lấn tại chỗ của loại ung thư nào?",
     "options": [
       "U lympho tế bào T",
-      "Ung thư biểu mô tế bào vảy (SCC)",
+      "Ung thư biểu mô tế bào vảy",
       "U hắc tố đầu chi",
       "U xơ thần kinh"
     ],
@@ -135,7 +135,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.25",
     "question": "Đối với u nốt ruồi Spitz không điển hình (AST) hoặc tổn thương kiểu Spitz xuất hiện ở người trưởng thành, khuyến cáo xử trí an toàn nhất là gì?",
     "options": [
-      "Sinh thiết cắt bỏ trọn vẹn tổn thương để đánh giá mô bệnh học",
+      "Sinh thiết cắt bỏ trọn vẹn tổn thương",
       "Đốt điện phá hủy ngay không cần giải phẫu bệnh",
       "Bôi corticoid mạnh 3 tháng",
       "Không cần theo dõi"
@@ -152,7 +152,7 @@ window.MCQ_DATA = [
     "question": "Quầng giảm/mất sắc tố xung quanh nốt ruồi Halo Spitz hình thành do cơ chế nào?",
     "options": [
       "Tắc nghẽn tuyến bã nhờn",
-      "Phản ứng miễn dịch trung gian tế bào lympho T phá hủy tế bào hắc tố",
+      "Phản ứng lympho T hủy hắc tố",
       "Nhiễm nấm sợi nông",
       "Tụ máu vi mạch"
     ],
@@ -169,7 +169,7 @@ window.MCQ_DATA = [
     "options": [
       "Mụn cóc thông thường",
       "Dày sừng tiết bã",
-      "U hắc tố dạng xơ hóa (desmoplastic melanoma)",
+      "U hắc tố dạng xơ hóa",
       "U mềm lây"
     ],
     "correctIndex": 2,
@@ -186,7 +186,7 @@ window.MCQ_DATA = [
       "Cụm cầu vàng đều",
       "Vết lõm lòng bàn tay",
       "Sợi nấm phân nhánh",
-      "Mô hình đa thành phần không đối xứng, mạch đa hình và đường trắng sáng"
+      "Đa thành phần, mạch đa hình"
     ],
     "correctIndex": 3,
     "explanation": "Tính không đối xứng, mạch đa hình và đường trắng sáng dưới phân cực là dấu hiệu cần sinh thiết."
@@ -199,7 +199,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.35",
     "question": "Đặc điểm sinh học đáng lưu ý của u tế bào hắc tố dạng biểu mô có sắc tố (PEM) là gì?",
     "options": [
-      "Có thể di căn hạch bạch huyết gác cổng nhưng tiên lượng lâu dài thường thuận lợi hơn u hắc tố thường",
+      "Hay di căn hạch nhưng tiên lượng khá tốt",
       "Luôn lành tính 100% không bao giờ di căn hạch",
       "Chỉ gặp ở lòng bàn chân",
       "Không bao giờ có sắc tố xanh đen"
@@ -216,7 +216,7 @@ window.MCQ_DATA = [
     "question": "Trên soi da, tổn thương PEM dễ bị nhầm lẫn nhất với khối u lành tính nào?",
     "options": [
       "Dày sừng ánh sáng",
-      "Nốt ruồi xanh lành tính (blue nevus)",
+      "Nốt ruồi xanh lành tính",
       "U hạt sinh mủ",
       "U nhú mềm"
     ],
@@ -250,7 +250,7 @@ window.MCQ_DATA = [
       "Đường kính giảm dần",
       "Lông mọc dày",
       "Bề mặt tróc vảy mịn",
-      "Các đường trắng sáng (crystalline structures) hoặc vùng sắc tố nâu đen không đều"
+      "Đường trắng sáng không đều"
     ],
     "correctIndex": 3,
     "explanation": "Đường trắng sáng và cấu trúc sắc tố đa dạng là gợi ý cần cắt bỏ mô bệnh học."
@@ -263,7 +263,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.43",
     "question": "Vì sao u hắc tố dạng nốt ruồi (nevoid melanoma) thường bị bỏ sót nếu chỉ khám mắt thường?",
     "options": [
-      "Có hình thái đại thể và mô học độ phóng đại thấp rất giống nốt ruồi bì/nhú lành tính",
+      "Rất giống nốt ruồi bì lành tính",
       "Luôn nằm sâu trong nội tạng",
       "Không bao giờ gồ lên mặt da",
       "Chỉ gặp ở trẻ sơ sinh"
@@ -280,7 +280,7 @@ window.MCQ_DATA = [
     "question": "Đặc điểm soi da đặc trưng ở trung tâm của u hắc tố tế bào hình bóng (balloon cell melanoma) là gì?",
     "options": [
       "Đám xuất huyết đỏ tươi",
-      "Vùng trung tâm trắng hoặc vàng trắng không cấu trúc kèm mạch máu đa hình",
+      "Trung tâm trắng vàng",
       "Mạng lưới sắc tố đều hình tổ ong",
       "Lỗ nang lông giãn rộng"
     ],
@@ -297,7 +297,7 @@ window.MCQ_DATA = [
     "options": [
       "Mụn trứng cá bọc",
       "Chàm đồng tiền",
-      "Vết sẹo trắng hoặc nốt xơ lành tính ở vùng da tổn thương ánh nắng",
+      "Vết sẹo trắng lành tính",
       "U mạch anh đào"
     ],
     "correctIndex": 2,
@@ -314,7 +314,7 @@ window.MCQ_DATA = [
       "Tạo nang sừng",
       "Canxi hóa lan tỏa",
       "Đóng vỏ xơ hoàn toàn",
-      "Xâm lấn quanh dây thần kinh (neurotropism)"
+      "Xâm lấn quanh dây thần kinh"
     ],
     "correctIndex": 3,
     "explanation": "DM có khuynh hướng neurotropism cao nên đòi hỏi phẫu thuật cắt rộng đủ rìa."
@@ -327,7 +327,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.55",
     "question": "Mô hình soi da nào có độ đặc hiệu rất cao cho u hắc tố ác tính vùng đầu chi (lòng bàn tay, bàn chân)?",
     "options": [
-      "Mô hình gờ song song (parallel ridge pattern)",
+      "Mô hình gờ song song",
       "Mô hình rãnh song song đều",
       "Mô hình mắt lưới mảnh",
       "Mô hình dạng vảy cá"
@@ -344,7 +344,7 @@ window.MCQ_DATA = [
     "question": "Yếu tố nào giải thích vì sao u hắc tố niêm mạc thường có tiên lượng xấu hơn u hắc tố da thông thường?",
     "options": [
       "Luôn đáp ứng kém với phẫu thuật dù nhỏ",
-      "Vị trí kín đáo dẫn đến phát hiện muộn ở giai đoạn tiến xa",
+      "Vị trí kín đáo dễ phát hiện muộn",
       "Chỉ xảy ra ở người dưới 10 tuổi",
       "Luôn do nhiễm vi khuẩn tụ cầu"
     ],
@@ -355,13 +355,13 @@ window.MCQ_DATA = [
     "id": "mcq_23",
     "chapter": "6",
     "difficulty": "Vận dụng",
-    "sectionRef": "6.3",
+    "sectionRef": "6.2",
     "pageRef": "tr.56",
     "question": "Khi nghi ngờ một dát nâu đỏ ở lòng bàn chân là tụ máu dưới sừng (subcorneal hemorrhage) thay vì u hắc tố đầu chi, cách kiểm chứng đơn giản là gì?",
     "options": [
       "Bôi thuốc kháng nấm",
       "Chiếu đèn UV cường độ cao",
-      "Theo dõi/tái khám sau 4–6 tuần (tụ máu sẽ nhạt dần và di chuyển ra ngoài theo tốc độ thay sừng)",
+      "Theo dõi sau 4–6 tuần",
       "Không bao giờ theo dõi"
     ],
     "correctIndex": 2,
@@ -378,7 +378,7 @@ window.MCQ_DATA = [
       "Bong móng do chấn thương",
       "Nấm trắng bề mặt móng",
       "Rãnh ngang Beau trên móng",
-      "Sắc tố đen nâu lan ra vùng da quanh móng (nếp móng gần/bên)"
+      "Sắc tố lan ra nếp móng"
     ],
     "correctIndex": 3,
     "explanation": "Sự lan rộng sắc tố ra nếp móng là dấu hiệu cảnh báo mạnh u hắc tố dưới móng."
@@ -391,7 +391,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.77",
     "question": "Sự xuất hiện nhiều u nang lông lành tính (trichilemmoma) quanh mặt và miệng gợi ý tầm soát hội chứng di truyền nào?",
     "options": [
-      "Hội chứng Cowden (đột biến gen PTEN)",
+      "Hội chứng Cowden",
       "Hội chứng Marfan",
       "Hội chứng Turner",
       "Hội chứng Down"
@@ -408,7 +408,7 @@ window.MCQ_DATA = [
     "question": "Hội chứng Birt–Hogg–Dubé (đột biến gen FLCN) đặc trưng bởi tam chứng da – phổi – thận nào?",
     "options": [
       "Ban cánh bướm – hen – sỏi mật",
-      "Đa u xơ nang lông (fibrofolliculoma) – nang khí/tràn khí màng phổi – u thận",
+      "U xơ nang lông, tràn khí màng phổi, u thận",
       "Vảy nến – viêm khớp – loét dạ dày",
       "Mề đay – phù phổi – suy thận cấp"
     ],
@@ -425,7 +425,7 @@ window.MCQ_DATA = [
     "options": [
       "Sarcoma Kaposi",
       "Bệnh Paget vú",
-      "Ung thư biểu mô tế bào đáy (BCC) dạng xơ hóa/nốt",
+      "Ung thư biểu mô tế bào đáy",
       "U hắc tố đầu chi"
     ],
     "correctIndex": 2,
@@ -442,7 +442,7 @@ window.MCQ_DATA = [
       "Bớt Ota",
       "Vết bớt rượu vang",
       "U xơ thần kinh",
-      "Nốt ruồi bã nhờn (nevus sebaceus)"
+      "Nốt ruồi bã nhờn"
     ],
     "correctIndex": 3,
     "explanation": "Trichoblastoma là khối u lành tính hay gặp nhất phát sinh thứ phát trên nền nevus sebaceus."
@@ -455,7 +455,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.89",
     "question": "U tuyến bã (sebaceous adenoma) xuất hiện ở vị trí ngoài đầu – cổ luôn gợi ý sàng lọc hội chứng ung thư nội tạng nào?",
     "options": [
-      "Hội chứng Muir–Torre (liên quan ung thư đại trực tràng)",
+      "Hội chứng Muir–Torre",
       "Hội chứng Cushing",
       "Hội chứng Gilbert",
       "Bệnh gout nguyên phát"
@@ -472,7 +472,7 @@ window.MCQ_DATA = [
     "question": "Màu sắc và cấu trúc soi da điển hình nhất để nhận diện các khối u biệt hóa tuyến bã là gì?",
     "options": [
       "Xanh thép đồng nhất",
-      "Cấu trúc hình cầu/đa giác màu vàng ngà kèm mạch máu vòng hoa ở ngoại vi",
+      "Đa giác vàng, mạch vòng hoa",
       "Mẫu cầu vồng phân cực",
       "Mạng lưới sắc tố nâu đậm"
     ],
@@ -489,7 +489,7 @@ window.MCQ_DATA = [
     "options": [
       "Lác trong",
       "Đục thủy tinh thể",
-      "Chắp (chalazion) hoặc viêm bờ mi mạn tính tái phát",
+      "Chắp tái phát",
       "Tắc tuyến lệ bẩm sinh"
     ],
     "correctIndex": 2,
@@ -519,7 +519,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.101",
     "question": "Nhiều u hình trụ (cylindroma) trên da đầu kết hợp u xoắn tuyến mồ hôi và u biểu bì nang lông gặp trong hội chứng nào?",
     "options": [
-      "Hội chứng Brooke–Spiegler (đột biến gen CYLD)",
+      "Hội chứng Brooke–Spiegler",
       "Hội chứng Birt–Hogg–Dubé",
       "Hội chứng Gorlin–Goltz",
       "Hội chứng Cowden"
@@ -536,7 +536,7 @@ window.MCQ_DATA = [
     "question": "Một phụ nữ 50 tuổi có mảng đỏ tróc vảy một bên tại núm vú và quầng vú không đáp ứng corticoid bôi 4 tuần. Bước xử trí ưu tiên là gì?",
     "options": [
       "Đổi sang corticoid mạnh hơn trong 6 tháng",
-      "Sinh thiết da xác định bệnh Paget vú và tầm soát ung thư ống dẫn sữa bên dưới",
+      "Sinh thiết da chẩn đoán bệnh Paget vú",
       "Chấm nitơ lỏng ngay",
       "Bôi thuốc kháng nấm không cần sinh thiết"
     ],
@@ -547,13 +547,13 @@ window.MCQ_DATA = [
     "id": "mcq_35",
     "chapter": "9",
     "difficulty": "Vận dụng",
-    "sectionRef": "9.3",
+    "sectionRef": "9.2",
     "pageRef": "tr.115",
     "question": "Đặc điểm soi da gợi ý u lỗ tuyến mồ hôi ngoại tiết (eccrine poroma) chuyển dạng ác tính (porocarcinoma) là gì?",
     "options": [
       "Màu da đồng nhất không mạch",
       "Chỉ có hạt kê lành tính",
-      "Vùng loét trung tâm kèm mạch máu đa hình dày đặc và cấu trúc trắng ngoại vi",
+      "Loét trung tâm, mạch đa hình",
       "Quầng mất sắc tố đối xứng"
     ],
     "correctIndex": 2,
@@ -563,14 +563,14 @@ window.MCQ_DATA = [
     "id": "mcq_36",
     "chapter": "9",
     "difficulty": "Cơ bản",
-    "sectionRef": "9.2",
+    "sectionRef": "9.3",
     "pageRef": "tr.108",
     "question": "Vị trí thường gặp nhất của bệnh Paget ngoài vú (extramammary Paget disease) là ở đâu?",
     "options": [
       "Mu bàn tay",
       "Vùng thái dương",
       "Lòng bàn chân",
-      "Vùng sinh dục, bẹn và quanh hậu môn"
+      "Vùng sinh dục và quanh hậu môn"
     ],
     "correctIndex": 3,
     "explanation": "EMPD chủ yếu phân bố ở vùng giàu tuyến apocrine như sinh dục và quanh hậu môn."
@@ -583,7 +583,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.123",
     "question": "Đặc điểm hành vi sinh học nổi bật nhất của u xơ bì lồi (DFSP) là gì?",
     "options": [
-      "Xâm lấn rộng dưới da theo nhánh chân giả gây tỷ lệ tái phát tại chỗ cao nếu cắt hẹp",
+      "Lan rộng dưới da, dễ tái phát",
       "Di căn não sớm trong 1 tuần",
       "Tự khỏi hoàn toàn không cần điều trị",
       "Chỉ xuất hiện ở niêm mạc miệng"
@@ -600,7 +600,7 @@ window.MCQ_DATA = [
     "question": "U xơ vàng không điển hình (AFX) điển hình gặp trên nhóm bệnh nhân và vị trí nào?",
     "options": [
       "Trẻ em vùng thân mình",
-      "Người cao tuổi trên vùng da đầu, tai, mũi, má bị tổn thương nặng do ánh nắng",
+      "Người cao tuổi vùng đầu cổ",
       "Phụ nữ mang thai vùng bụng",
       "Người trẻ vùng lòng bàn chân"
     ],
@@ -617,7 +617,7 @@ window.MCQ_DATA = [
     "options": [
       "Màu sắc tóc bệnh nhân",
       "Số lượng tế bào mast",
-      "Độ sâu xâm lấn (AFX giới hạn ở trung bì, UPS xâm lấn sâu hạ bì/cân/cơ)",
+      "Độ sâu xâm lấn xuống mô dưới da/cân",
       "Sự hiện diện của rỗ lòng bàn tay"
     ],
     "correctIndex": 2,
@@ -634,7 +634,7 @@ window.MCQ_DATA = [
       "U mềm lây",
       "Mụn cóc phẳng",
       "Dày sừng tiết bã",
-      "BCC dạng nốt (mạch máu phân nhánh rõ nét trên nền hồng nhạt)"
+      "BCC thể nốt"
     ],
     "correctIndex": 3,
     "explanation": "DFSP thường có mạch máu phân nhánh rõ nét kèm vùng giảm sắc tố không cấu trúc."
@@ -647,10 +647,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.135",
     "question": "Trong quy tắc AEIOU để nhớ ung thư biểu mô tế bào Merkel (MCC), chữ 'E' đại diện cho đặc điểm nào?",
     "options": [
-      "Expanding rapidly (lớn nhanh rõ rệt trong thời gian ngắn)",
-      "Erythema annulare",
-      "Eczema kéo dài 20 năm",
-      "Eosinophil tăng"
+      "Lớn nhanh rõ rệt trong thời gian ngắn",
+      "Hồng ban hình vòng mạn tính",
+      "Chàm mạn tính kéo dài nhiều năm",
+      "Tăng bạch cầu ái toan máu"
     ],
     "correctIndex": 0,
     "explanation": "Quy tắc AEIOU gồm: không đau (Asymptomatic), lớn nhanh (Expanding rapidly), suy giảm miễn dịch (Immune suppression), trên 50 tuổi (Older >50) và vùng da phơi nắng (UV-exposed)."
@@ -664,7 +664,7 @@ window.MCQ_DATA = [
     "question": "Dấu hiệu soi da điển hình thường gặp nhất trong ung thư tế bào Merkel (MCC) là gì?",
     "options": [
       "Mẫu cầu vồng phân cực",
-      "Vùng nền đỏ sữa không cấu trúc kèm mạch máu đa hình không tập trung và tinh thể trắng",
+      "Nền đỏ sữa và mạch đa hình",
       "Cụm cầu vàng ngà",
       "Mô hình gờ song song"
     ],
@@ -675,13 +675,13 @@ window.MCQ_DATA = [
     "id": "mcq_43",
     "chapter": "11",
     "difficulty": "Vận dụng",
-    "sectionRef": "11.3",
+    "sectionRef": "11.2",
     "pageRef": "tr.136",
     "question": "Dấu ấn hóa mô miễn dịch đặc trưng kinh điển nhất để khẳng định chẩn đoán MCC là gì?",
     "options": [
       "CD34",
       "S100 âm tính hoàn toàn là đủ",
-      "CK20 dương tính dạng chấm quanh nhân (perinuclear dot-like)",
+      "CK20 dạng chấm quanh nhân",
       "Desmin"
     ],
     "correctIndex": 2,
@@ -698,7 +698,7 @@ window.MCQ_DATA = [
       "HPV-6",
       "HSV-1",
       "EBV",
-      "Virus polyoma tế bào Merkel (MCPyV)"
+      "MCPyV"
     ],
     "correctIndex": 3,
     "explanation": "MCPyV tích hợp vào DNA tế bào góp phần khởi phát phần lớn ca MCC."
@@ -711,7 +711,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.139",
     "question": "Sarcoma Kaposi liên quan chặt chẽ đến tình trạng nhiễm virus nào?",
     "options": [
-      "HHV-8 (Human Herpesvirus-8)",
+      "HHV-8",
       "HPV-16",
       "VZV",
       "CMV"
@@ -728,7 +728,7 @@ window.MCQ_DATA = [
     "question": "Dấu hiệu quang học kinh điển nhất quan sát dưới kính soi da phân cực ở bệnh nhân Sarcoma Kaposi là gì?",
     "options": [
       "Mạng lưới đảo ngược",
-      "Mẫu cầu vồng (rainbow pattern)",
+      "Mẫu cầu vồng",
       "Cầu vàng ngà",
       "Nút keratin trung tâm"
     ],
@@ -739,13 +739,13 @@ window.MCQ_DATA = [
     "id": "mcq_47",
     "chapter": "12",
     "difficulty": "Lâm sàng",
-    "sectionRef": "12.3",
+    "sectionRef": "12.2",
     "pageRef": "tr.143",
     "question": "Giai đoạn sớm của u mạch máu ác tính da đầu (angiosarcoma) ở người cao tuổi rất dễ bị chẩn đoán nhầm với tổn thương nào?",
     "options": [
       "Mụn đầu đen",
       "Bớt sắc tố bẩm sinh",
-      "Vết bầm tím kéo dài không rõ nguyên nhân",
+      "Vết bầm tím kéo dài",
       "Rám nắng nhẹ"
     ],
     "correctIndex": 2,
@@ -755,14 +755,14 @@ window.MCQ_DATA = [
     "id": "mcq_48",
     "chapter": "12",
     "difficulty": "Cơ bản",
-    "sectionRef": "12.3",
+    "sectionRef": "12.2",
     "pageRef": "tr.144",
     "question": "Thể u mạch máu ác tính thứ phát (RIA) thường xuất hiện trên vùng da nào?",
     "options": [
       "Vùng da lòng bàn tay",
       "Vùng da chưa từng phơi nắng",
       "Vùng da có hình xăm mới",
-      "Vùng da từng chiếu xạ trị trước đó (ví dụ thành ngực sau xạ trị vú)"
+      "Vùng da từng xạ trị"
     ],
     "correctIndex": 3,
     "explanation": "Radiation-induced angiosarcoma phát sinh nhiều năm sau xạ trị."

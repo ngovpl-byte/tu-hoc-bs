@@ -68,8 +68,8 @@ window.BOOK_CHAPTERS = [
             "width": 960,
             "height": 744,
             "chapter": "1",
-            "figureCode": "Hình 1.1",
-            "caption": "Đường cong phân ly oxyhemoglobin (% bão hòa O2Hb theo PaO2): toan máu, tăng thân nhiệt, tăng PaCO2 và tăng 2,3-DPG làm đường cong lệch phải giúp tăng nhả oxy tại mô.",
+            "figureCode": "Hình tr.34",
+            "caption": "Đường cong phân ly oxyhemoglobin (% bão hòa O2Hb theo PO2): toan máu, tăng thân nhiệt làm đường cong lệch phải tăng nhả oxy tại mô.",
             "source": "First Aid for the Emergency Medicine Boards, 3rd ed."
           }
         ]
@@ -230,7 +230,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.1"
   },
   {
     "id": "2",
@@ -404,7 +405,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.2"
   },
   {
     "id": "3",
@@ -491,11 +493,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_008.jpg",
-            "width": 800,
-            "height": 480,
+            "width": 818,
+            "height": 490,
             "chapter": "3",
-            "figureCode": "Hình 3.1",
-            "caption": "Minh họa gãy khung chậu kiểu mở sách (toác khớp mu) gây mất vững vòng chậu và nguy cơ xuất huyết sau phúc mạc đe dọa tính mạng.",
+            "figureCode": "Hình tr.203",
+            "caption": "Sơ đồ gãy khung chậu mất vững với toác khớp mu (mũi tên) gây nguy cơ xuất huyết sau phúc mạc nặng.",
             "source": "First Aid for the Emergency Medicine Boards, 3rd ed."
           }
         ]
@@ -583,7 +585,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.3"
   },
   {
     "id": "4",
@@ -696,6 +699,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "CT sọ não không cản quang có độ nhạy > 98% nếu chụp trong 6 giờ đầu; nếu CT âm tính nhưng lâm sàng vẫn nghi ngờ cao, bắt buộc chọc dò dịch não tủy tìm hồng cầu không giảm qua các ống và sắc tố vàng (xanthochromia)."
+          },
+          {
+            "type": "image",
+            "file": "img_031.jpg",
+            "width": 960,
+            "height": 653,
+            "chapter": "4",
+            "figureCode": "Hình tr.849",
+            "caption": "Phim CT sọ não không tiêm thuốc cho thấy vùng giảm tỷ trọng lan rộng bán cầu phải (A) và dấu hiệu tăng tỷ trọng động mạch não giữa (B) trong nhồi máu não cấp.",
+            "source": "First Aid for the Emergency Medicine Boards, 3rd ed."
           }
         ]
       },
@@ -735,20 +748,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Kháng sinh kinh nghiệm tĩnh mạch ngay (Ceftriaxone 2 g mỗi 12 giờ + Vancomycin; thêm Ampicillin ở trẻ < 1 tháng, người > 50 tuổi hoặc suy giảm miễn dịch để phủ Listeria) phối hợp Dexamethasone trước hoặc cùng liều kháng sinh đầu tiên."
-          },
-          {
-            "type": "image",
-            "file": "img_020.jpg",
-            "width": 800,
-            "height": 460,
-            "chapter": "4",
-            "figureCode": "Hình 4.1",
-            "caption": "X-quang ngực thẳng và nghiêng cho thấy tràn dịch màng phổi trái xóa mờ góc sườn hoành — một tình huống cần phân biệt dịch thấm và dịch tiết theo tiêu chuẩn Light trong thực hành cấp cứu.",
-            "source": "First Aid for the Emergency Medicine Boards, 3rd ed."
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.4"
   },
   {
     "id": "5",
@@ -870,11 +874,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_025.jpg",
-            "width": 800,
-            "height": 380,
+            "width": 960,
+            "height": 441,
             "chapter": "5",
-            "figureCode": "Hình 5.1",
-            "caption": "Điện tâm đồ ở bệnh nhân hạ thân nhiệt cho thấy sóng J (sóng Osborn) dương rõ tại điểm nối QRS–ST (mũi tên), dấu hiệu kinh điển tỷ lệ thuận với mức độ hạ thân nhiệt.",
+            "figureCode": "Hình tr.756",
+            "caption": "Băng điện tâm đồ minh họa sóng J (sóng Osborn) đặc trưng tỷ lệ thuận với mức độ hạ thân nhiệt nặng.",
             "source": "First Aid for the Emergency Medicine Boards, 3rd ed."
           }
         ]
@@ -914,7 +918,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.5"
   },
   {
     "id": "6",
@@ -1049,16 +1054,17 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_033.jpg",
-            "width": 800,
-            "height": 500,
+            "file": "img_038.jpg",
+            "width": 960,
+            "height": 722,
             "chapter": "6",
-            "figureCode": "Hình 6.1",
-            "caption": "Xác định mốc giải phẫu và hướng dẫn siêu âm tại giường trong các thủ thuật cấp cứu giúp giảm thiểu biến chứng tràn khí màng phổi và tổn thương mạch máu lớn.",
+            "figureCode": "Hình tr.1009",
+            "caption": "Kỹ thuật đặt catheter tĩnh mạch cảnh trong dưới hướng dẫn trực tiếp của đầu dò siêu âm tại giường.",
             "source": "First Aid for the Emergency Medicine Boards, 3rd ed."
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.6"
   }
 ];

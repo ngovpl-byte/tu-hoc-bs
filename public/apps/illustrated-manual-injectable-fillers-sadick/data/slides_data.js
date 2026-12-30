@@ -241,7 +241,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Restylane Lyft với lidocaine là chất làm đầy HA đầu tiên được FDA chấp thuận cho tăng thể tích mu bàn tay (năm 2018).",
     "imageFile": "img_021.jpg",
-    "imageCaption": "Hệ thống mạch máu nuôi dưỡng mu bàn tay",
+    "imageCaption": "Hình 6.1: Giải phẫu hệ thống động mạch nuôi dưỡng mu bàn tay (động mạch quay, cung gan – mu tay và động mạch ngón).",
     "speakerNotes": "Khác với lòng bàn tay da dày nhiều tuyến mồ hôi, da mu bàn tay rất mỏng, ít mô mỡ đệm và dễ lộ tĩnh mạch – gân duỗi."
   },
   {
@@ -367,7 +367,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Không bao giờ tiêm chất làm đầy vĩnh viễn ở lần đầu tiên nếu bệnh nhân chưa từng trải nghiệm chất làm đầy tạm thời.",
     "imageFile": "img_002.jpg",
-    "imageCaption": "Bản đồ lập kế hoạch điều trị khuôn mặt theo ba tầng (Trên – Giữa – Dưới)",
+    "imageCaption": "Hình 10.1: Phân chia khuôn mặt thành ba tầng (trên, giữa, dưới) phục vụ lập bản đồ điều trị cá thể hóa.",
     "speakerNotes": "Chuẩn hóa quy trình tiền thủ thuật giúp phòng ngừa sai sót chuyên môn và nâng cao sự hài lòng của người bệnh."
   },
   {

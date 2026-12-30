@@ -9,27 +9,19 @@ window.BOOK_META = {
   "disclaimerBanner": "",
   "quickTopics": [
     {
-      "label": "🔬 U biểu bì & Pinkus",
+      "label": "🔍 NBCCS & Pinkus",
       "ch": "1"
     },
     {
-      "label": "🧬 Nốt ruồi Spitz & PEM",
+      "label": "🧬 Nốt ruồi Spitz",
       "ch": "3"
     },
     {
-      "label": "⚫ U hắc tố vị trí đặc biệt",
-      "ch": "6"
-    },
-    {
-      "label": "🧴 U nang lông & Di truyền",
-      "ch": "7"
-    },
-    {
-      "label": "🩺 Tuyến bã & Paget",
+      "label": "🩺 Tuyến bã & SCAP",
       "ch": "8"
     },
     {
-      "label": "⚠️ Merkel & Kaposi",
+      "label": "⚠️ Ung thư Tế bào Merkel",
       "ch": "11"
     }
   ]

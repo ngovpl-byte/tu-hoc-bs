@@ -3,7 +3,7 @@ window.SLIDES_DATA = [
     "chapter": "0",
     "layout": "title",
     "title": "Da liễu Theo Chủng tộc: Vấn đề Lâm sàng & Sắc tố Da",
-    "subtitle": "Tổng hợp 10 chuyên đề trọng tâm · 21 Slide · 44 MCQ · 14 Spot Test · 10 Case Rubric 10đ",
+    "subtitle": "Tổng hợp 10 chuyên đề trọng tâm · 21 Slide · 44 MCQ · 16 Spot Test · 10 Case Rubric 10đ",
     "bullets": [
       "Chương 1–2: Sinh học melanosome, biến thể bình thường da đen, vảy nến tím xám & chàm kiểu ngược",
       "Chương 3–5: Mụn sẹo lồi gáy, giả viêm nang lông râu, lichen phẳng sắc tố & bệnh bọng nước",

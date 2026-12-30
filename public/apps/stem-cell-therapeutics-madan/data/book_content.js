@@ -69,7 +69,7 @@ window.BOOK_CHAPTERS = [
             "height": 459,
             "chapter": "1",
             "figureCode": "Hình tr.37",
-            "caption": "Hình 1.1: Đa tiềm năng biệt hóa của tế bào gốc thành tế bào thần kinh, tế bào mỡ, tế bào sụn và tế bào nội mô dưới điều khiển của vi môi trường niche.",
+            "caption": "Tự tái tạo và biệt hóa đa dòng của tế bào gốc trung mô (MSC)",
             "source": "Giáo trình Liệu pháp Tế bào gốc"
           }
         ]
@@ -206,7 +206,7 @@ window.BOOK_CHAPTERS = [
             "height": 390,
             "chapter": "2",
             "figureCode": "Hình tr.94",
-            "caption": "Hình 2.1: Quy trình ứng dụng chỉnh sửa gen CRISPR trên tế bào gốc đa năng cảm ứng (iPSC) phục vụ mô hình hóa bệnh tật, sàng lọc thuốc và cấy ghép điều trị.",
+            "caption": "Quy trình tái lập trình iPSC, chỉnh sửa gen, mô hình hóa bệnh và liệu pháp gen ngoại cơ thể",
             "source": "Giáo trình Liệu pháp Tế bào gốc"
           }
         ]
@@ -421,7 +421,7 @@ window.BOOK_CHAPTERS = [
             "height": 457,
             "chapter": "4",
             "figureCode": "Hình tr.233",
-            "caption": "Hình 4.1: Các cơ chế tác động đa hướng của vật liệu sinh học nano và exosome tế bào gốc trong vận chuyển cytokine, điều hòa miễn dịch và phục hồi mô.",
+            "caption": "Tích hợp vật liệu sinh học nano với tế bào gốc và tế bào CAR-T trong điều trị",
             "source": "Giáo trình Liệu pháp Tế bào gốc"
           }
         ]
@@ -526,7 +526,7 @@ window.BOOK_CHAPTERS = [
             "height": 519,
             "chapter": "5",
             "figureCode": "Hình tr.348",
-            "caption": "Hình 5.1: So sánh cơ tim bình thường và cơ tim tổn thương (chết tế bào theo chương trình, phì đại) cùng cơ chế sửa chữa tái tạo qua exosome tế bào gốc.",
+            "caption": "Tế bào gốc ức chế apoptosis/phì đại và kích hoạt sửa chữa mô tim bệnh lý",
             "source": "Giáo trình Liệu pháp Tế bào gốc"
           }
         ]
@@ -658,7 +658,7 @@ window.BOOK_CHAPTERS = [
             "height": 425,
             "chapter": "6",
             "figureCode": "Hình tr.383",
-            "caption": "Hình 6.1: Biệt hóa tế bào gốc phôi (ESC) và iPSC thành các dòng tế bào thần kinh chức năng gồm nơron, tế bào ít nhánh (oligodendrocyte) và tế bào sao (astrocyte).",
+            "caption": "Định hướng biệt hóa của ESC, NSC và MSC thành các dòng tế bào chuyên biệt",
             "source": "Giáo trình Liệu pháp Tế bào gốc"
           }
         ]
@@ -763,7 +763,7 @@ window.BOOK_CHAPTERS = [
             "height": 507,
             "chapter": "7",
             "figureCode": "Hình tr.442",
-            "caption": "Hình 7.1: Phân tầng tiềm năng biệt hóa của tế bào gốc toàn năng và đa năng trong ứng dụng điều hòa miễn dịch và bệnh lý chuyển hóa.",
+            "caption": "Phân loại các nguồn tế bào gốc: phôi, trưởng thành, ung thư và iPSC",
             "source": "Giáo trình Liệu pháp Tế bào gốc"
           }
         ]
@@ -878,7 +878,7 @@ window.BOOK_CHAPTERS = [
             "height": 493,
             "chapter": "8",
             "figureCode": "Hình tr.536",
-            "caption": "Hình 8.1: Mô hình tương tác hai chiều giữa hệ vi sinh vật (microbiome) và tế bào gốc biểu mô/trung mô từ mẫu sinh thiết mô trong điều hòa miễn dịch niêm mạc.",
+            "caption": "Chu trình kỹ thuật mô: sinh thiết, phân lập, nuôi cấy, biệt hóa và tạo mảnh ghép 3D",
             "source": "Giáo trình Liệu pháp Tế bào gốc"
           }
         ]
@@ -993,7 +993,7 @@ window.BOOK_CHAPTERS = [
             "height": 441,
             "chapter": "9",
             "figureCode": "Hình tr.604",
-            "caption": "Hình 9.1: Cơ chế đồng bộ hóa tế bào, tín hiệu REX1 và tái tạo mô 3D hướng tới xây dựng cơ quan nhân tạo chức năng.",
+            "caption": "Điều hòa tế bào gốc bởi ECM, yếu tố hòa tan, tiếp xúc tế bào và lực cơ sinh học",
             "source": "Giáo trình Liệu pháp Tế bào gốc"
           }
         ]
@@ -1108,7 +1108,7 @@ window.BOOK_CHAPTERS = [
             "height": 578,
             "chapter": "10",
             "figureCode": "Hình tr.665",
-            "caption": "Hình 10.1: Vai trò của tế bào gốc ung thư (CSCs) trong tân tạo mạch máu khối u và chiến lược nhắm trúng đích cá nhân hóa.",
+            "caption": "Các vai trò đa dạng của tế bào gốc trong y học tái tạo, tạo mạch và điều trị ung thư",
             "source": "Giáo trình Liệu pháp Tế bào gốc"
           }
         ]
@@ -1218,7 +1218,7 @@ window.BOOK_CHAPTERS = [
             "height": 410,
             "chapter": "11",
             "figureCode": "Hình tr.736",
-            "caption": "Hình 11.1: Tái lập trình tế bào da thành tế bào gốc đa năng phục vụ nghiên cứu tiền lâm sàng, thử nghiệm lâm sàng bệnh thoái hóa thần kinh và quản lý ELSI.",
+            "caption": "Dòng thời gian các cột mốc đột phá và thử nghiệm lâm sàng tế bào gốc (1981–2021)",
             "source": "Giáo trình Liệu pháp Tế bào gốc"
           }
         ]

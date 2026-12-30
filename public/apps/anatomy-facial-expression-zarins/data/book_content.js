@@ -48,17 +48,23 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_001.jpg",
-            "caption": "Các xương chính của hộp sọ nhìn thẳng (tr.8)."
+            "caption": "Các xương chính của hộp sọ nhìn thẳng (tr.8).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_002.jpg",
-            "caption": "Các xương chính của hộp sọ góc nghiêng và ba phần tư (tr.9)."
+            "caption": "Các xương chính của hộp sọ góc nghiêng và ba phần tư (tr.9).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_003.jpg",
-            "caption": "Hình thái địa hình học bề mặt xương sọ với các mốc giải phẫu trọng điểm (tr.12)."
+            "caption": "Hình thái địa hình học bề mặt xương sọ với các mốc giải phẫu trọng điểm (tr.12).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       },
@@ -94,17 +100,23 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_004.jpg",
-            "caption": "Mốc cung mày (supraorbital ridge) và vùng ụ trán (tr.16)."
+            "caption": "Mốc cung mày (supraorbital ridge) và vùng ụ trán (tr.16).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_005.jpg",
-            "caption": "Cấu tạo bờ xương ổ mắt từ nhiều xương sọ mặt hợp thành (tr.20)."
+            "caption": "Cấu tạo bờ xương ổ mắt từ nhiều xương sọ mặt hợp thành (tr.20).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_006.jpg",
-            "caption": "Xương mũi, lỗ mũi xương (piriform aperture) và gai mũi trước (tr.24)."
+            "caption": "Xương mũi, lỗ mũi xương (piriform aperture) và gai mũi trước (tr.24).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       },
@@ -164,12 +176,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_007.jpg",
-            "caption": "So sánh khác biệt hình thái chính giữa xương sọ nam và nữ (tr.28)."
+            "caption": "So sánh khác biệt hình thái chính giữa xương sọ nam và nữ (tr.28).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_008.jpg",
-            "caption": "Biến đổi hình thái xương sọ từ sơ sinh, trẻ em, trưởng thành đến người cao tuổi (tr.30)."
+            "caption": "Biến đổi hình thái xương sọ từ sơ sinh, trẻ em, trưởng thành đến người cao tuổi (tr.30).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       }
@@ -199,22 +215,30 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_009.jpg",
-            "caption": "Hệ thống cơ vùng đầu nhìn thẳng (tr.36)."
+            "caption": "Hệ thống cơ vùng đầu nhìn thẳng (tr.36).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_010.jpg",
-            "caption": "Hệ thống cơ vùng đầu góc nghiêng (tr.38)."
+            "caption": "Hệ thống cơ vùng đầu góc nghiêng (tr.38).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_011.jpg",
-            "caption": "Hệ thống cơ vùng đầu–cổ nhìn từ phía sau (tr.40)."
+            "caption": "Hệ thống cơ vùng đầu–cổ nhìn từ phía sau (tr.40).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_012.jpg",
-            "caption": "Sơ đồ cơ vùng đầu góc sau sâu hơn và mối liên kết cân mạc (tr.46)."
+            "caption": "Sơ đồ cơ vùng đầu góc sau sâu hơn và mối liên kết cân mạc (tr.46).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       },
@@ -239,12 +263,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_013.jpg",
-            "caption": "Phân biệt nhóm cơ nhai và cơ bám da mặt trên hộp sọ (tr.48)."
+            "caption": "Phân biệt nhóm cơ nhai và cơ bám da mặt trên hộp sọ (tr.48).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_014.jpg",
-            "caption": "Các vùng giải phẫu bề mặt của đầu và khuôn mặt đánh số (tr.51)."
+            "caption": "Các vùng giải phẫu bề mặt của đầu và khuôn mặt đánh số (tr.51).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       },
@@ -285,7 +313,9 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_015.jpg",
-            "caption": "Phức hợp cơ vùng gian mày tạo Action Unit 4 (Brow Lowerer) (tr.54)."
+            "caption": "Phức hợp cơ vùng gian mày tạo Action Unit 4 (Brow Lowerer) (tr.54).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       }
@@ -349,17 +379,23 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_016.jpg",
-            "caption": "Action Unit 5: Cơ nâng mi trên và cơ sụn trên (tr.56)."
+            "caption": "Action Unit 5: Cơ nâng mi trên và cơ sụn trên (tr.56).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_017.jpg",
-            "caption": "Cấu trúc ba phần của cơ vòng mắt (Orbicularis oculi) (tr.58)."
+            "caption": "Cấu trúc ba phần của cơ vòng mắt (Orbicularis oculi) (tr.58).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_018.jpg",
-            "caption": "Action Unit 7: Siết bờ mi do phần mi cơ vòng mắt (tr.60)."
+            "caption": "Action Unit 7: Siết bờ mi do phần mi cơ vòng mắt (tr.60).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       },
@@ -394,17 +430,23 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_019.jpg",
-            "caption": "Tổng quan các cơ vận nhãn ngoài trong hốc mắt (tr.62)."
+            "caption": "Tổng quan các cơ vận nhãn ngoài trong hốc mắt (tr.62).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_020.jpg",
-            "caption": "Action Unit 63 (Eyes Up): Cơ thẳng trên và cơ chéo dưới (tr.66)."
+            "caption": "Action Unit 63 (Eyes Up): Cơ thẳng trên và cơ chéo dưới (tr.66).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_021.jpg",
-            "caption": "Action Unit 43 (Eyes Closed) và phối hợp cơ vùng ổ mắt (tr.71)."
+            "caption": "Action Unit 43 (Eyes Closed) và phối hợp cơ vùng ổ mắt (tr.71).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       }
@@ -434,17 +476,23 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_022.jpg",
-            "caption": "Tổng quan các cơ vùng mũi và trung mặt (tr.74)."
+            "caption": "Tổng quan các cơ vùng mũi và trung mặt (tr.74).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_023.jpg",
-            "caption": "Vị trí nguyên ủy trên nền xương của các cơ vùng mũi (tr.75)."
+            "caption": "Vị trí nguyên ủy trên nền xương của các cơ vùng mũi (tr.75).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_024.jpg",
-            "caption": "Giải phẫu chi tiết cơ LLSAN (Levator labii superioris alaeque nasi) (tr.76)."
+            "caption": "Giải phẫu chi tiết cơ LLSAN (Levator labii superioris alaeque nasi) (tr.76).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       },
@@ -459,7 +507,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Nhóm cơ vùng trung mặt (gồm cơ gò má lớn, cơ gò má nhỏ và cơ nâng môi trên) tạo nên cầu nối động học giữa khối xương gò má–hàm trên với rãnh mũi–má (nasolabial fold). Khi các cơ này co, chúng kéo góc miệng và môi trên lên trên–ra ngoài, làm nổi rõ gò má đồng thời đào sâu rãnh mũi–má — cơ chế giải phẫu cốt lõi phân biệt nụ cười xã giao với nụ cười chân thật."
+            "text": "Cặp nhóm cơ vùng cánh mũi gồm nhóm giãn lỗ mũi (AU38: cơ giãn lỗ mũi trước, cơ mũi phần cánh, cơ hạ vách mũi) và nhóm ép lỗ mũi (AU39: cơ mũi phần ngang, cơ ép mũi nhỏ). Sự phối hợp đối kháng giữa hai nhóm cơ này quyết định độ mở cửa mũi khi hít thở sâu, tức giận hoặc tập trung căng thẳng."
           },
           {
             "type": "table",
@@ -484,12 +532,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_025.jpg",
-            "caption": "Action Unit 38: Nhóm cơ giãn lỗ mũi (tr.78)."
+            "caption": "Action Unit 38: Nhóm cơ giãn lỗ mũi (tr.78).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_026.jpg",
-            "caption": "Action Unit 39: Nhóm cơ ép lỗ mũi (tr.80)."
+            "caption": "Action Unit 39: Nhóm cơ ép lỗ mũi (tr.80).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       }
@@ -523,27 +575,37 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_027.jpg",
-            "caption": "Tổng quan nhóm cơ vùng miệng hội tụ quanh nút cơ modiolus (tr.82)."
+            "caption": "Tổng quan nhóm cơ vùng miệng hội tụ quanh nút cơ modiolus (tr.82).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_028.jpg",
-            "caption": "Cấu trúc cơ vòng miệng (Orbicularis oris) và các vector lực (tr.86)."
+            "caption": "Cấu trúc cơ vòng miệng (Orbicularis oris) và các vector lực (tr.86).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_029.jpg",
-            "caption": "Action Unit 23 (Lip Tightener): Mím chặt viền môi (tr.88)."
+            "caption": "Action Unit 23 (Lip Tightener): Mím chặt viền môi (tr.88).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_030.jpg",
-            "caption": "Phối hợp AU22 (Lip Funneler), AU25 (Lips Part) và AU9 (tr.90)."
+            "caption": "Phối hợp AU22 (Lip Funneler), AU25 (Lips Part) và AU9 (tr.90).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_031.jpg",
-            "caption": "Action Unit 14 (Dimpler): Cơ mút (Buccinator) kéo ngang khóe miệng (tr.94)."
+            "caption": "Action Unit 14 (Dimpler): Cơ mút (Buccinator) kéo ngang khóe miệng (tr.94).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       },
@@ -569,12 +631,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_032.jpg",
-            "caption": "Action Unit 17 (Chin Raiser): Cơ cằm (Mentalis) đẩy nhô da cằm (tr.99)."
+            "caption": "Action Unit 17 (Chin Raiser): Cơ cằm (Mentalis) đẩy nhô da cằm (tr.99).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_033.jpg",
-            "caption": "Action Unit 15 (Lip Corner Depressor) phối hợp AU17 (tr.101)."
+            "caption": "Action Unit 15 (Lip Corner Depressor) phối hợp AU17 (tr.101).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       },
@@ -625,17 +691,23 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_034.jpg",
-            "caption": "Action Unit 12: Cơ gò má lớn (Zygomaticus major) (tr.103)."
+            "caption": "Action Unit 12: Cơ gò má lớn (Zygomaticus major) (tr.103).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_035.jpg",
-            "caption": "Action Unit 11: Cơ gò má bé (Zygomaticus minor) làm sâu rãnh mũi–má (tr.105)."
+            "caption": "Action Unit 11: Cơ gò má bé (Zygomaticus minor) làm sâu rãnh mũi–má (tr.105).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_036.jpg",
-            "caption": "Action Unit 13: Cơ nâng góc miệng (Levator anguli oris) (tr.109)."
+            "caption": "Action Unit 13: Cơ nâng góc miệng (Levator anguli oris) (tr.109).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       }
@@ -665,7 +737,9 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_037.jpg",
-            "caption": "Giải phẫu cơ bám da cổ (Platysma) nhìn từ mặt trước–bên (tr.114)."
+            "caption": "Giải phẫu cơ bám da cổ (Platysma) nhìn từ mặt trước–bên (tr.114).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       },
@@ -715,22 +789,30 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_038.jpg",
-            "caption": "Tổng quan bốn cơ nhai chính (tr.116)."
+            "caption": "Tổng quan bốn cơ nhai chính (tr.116).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_039.jpg",
-            "caption": "Cơ thái dương (Temporalis) hình quạt lấp đầy hố thái dương (tr.118)."
+            "caption": "Cơ thái dương (Temporalis) hình quạt lấp đầy hố thái dương (tr.118).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_040.jpg",
-            "caption": "Cơ cắn (Masseter) với bó nông và bó sâu tạo AU31 (tr.120)."
+            "caption": "Cơ cắn (Masseter) với bó nông và bó sâu tạo AU31 (tr.120).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_041.jpg",
-            "caption": "Cơ chân bướm trong (Medial pterygoid) mặt trong ngành lên hàm dưới (tr.122)."
+            "caption": "Cơ chân bướm trong (Medial pterygoid) mặt trong ngành lên hàm dưới (tr.122).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       }
@@ -760,12 +842,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_042.jpg",
-            "caption": "Các lớp mô mềm vùng mặt đánh số từ da đến xương (tr.128)."
+            "caption": "Các lớp mô mềm vùng mặt đánh số từ da đến xương (tr.128).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_043.jpg",
-            "caption": "Các khoang mỡ dưới da nông chính vùng mặt (tr.129)."
+            "caption": "Các khoang mỡ dưới da nông chính vùng mặt (tr.129).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       },
@@ -790,12 +876,16 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_044.jpg",
-            "caption": "Các khoang mỡ sâu nằm dưới cơ bám da mặt (tr.130)."
+            "caption": "Các khoang mỡ sâu nằm dưới cơ bám da mặt (tr.130).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_045.jpg",
-            "caption": "Hệ thống mô liên kết và dây chằng giữ mặt (tr.132)."
+            "caption": "Hệ thống mô liên kết và dây chằng giữ mặt (tr.132).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       }
@@ -847,7 +937,7 @@ window.BOOK_CHAPTERS = [
               ],
               [
                 "Sợ hãi (Fear)",
-                "AU1 + AU5 + AU11 + AU20 + AU25 + AU26",
+                "AU1 + AU4 + AU5 + AU11 + AU20 + AU25 + AU26",
                 "Cơ trán + cau mày, nâng mi, cơ cười ngang, cơ bám da cổ"
               ]
             ]
@@ -855,22 +945,30 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_046.jpg",
-            "caption": "Biểu cảm Cười (Smile): tổ hợp AU6 + AU12 + AU25 (tr.136)."
+            "caption": "Biểu cảm Cười (Smile): tổ hợp AU6 + AU12 + AU25 (tr.136).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_047.jpg",
-            "caption": "Biểu cảm Thịnh nộ (Rage): tổ hợp AU9 + AU6 + AU4 + AU25 + AU26 (tr.146)."
+            "caption": "Biểu cảm Thịnh nộ (Rage): tổ hợp AU9 + AU6 + AU4 + AU25 + AU26 (tr.146).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_048.jpg",
-            "caption": "Biểu cảm Ngạc nhiên (Surprise): tổ hợp AU1 + AU2 + AU5 + AU25 + AU26 (tr.154)."
+            "caption": "Biểu cảm Ngạc nhiên (Surprise): tổ hợp AU1 + AU2 + AU5 + AU25 + AU26 (tr.154).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_049.jpg",
-            "caption": "Biểu cảm Sợ hãi (Fear): tổ hợp AU1 + AU5 + AU11 + AU20 + AU25 + AU26 (tr.162)."
+            "caption": "Biểu cảm Sợ hãi (Fear): tổ hợp AU1 + AU4 + AU5 + AU11 + AU20 + AU25 + AU26 (tr.162).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       },
@@ -920,27 +1018,37 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_050.jpg",
-            "caption": "Biểu cảm Ghê tởm (Disgust): AU4 + AU6 + AU9 + AU11 + AU15 + AU17 (tr.170)."
+            "caption": "Biểu cảm Ghê tởm (Disgust): AU4 + AU6 + AU9 + AU11 + AU15 + AU17 (tr.170).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_051.jpg",
-            "caption": "Biểu cảm Buồn bã (Sadness): AU1 + AU4 + AU15 (tr.178)."
+            "caption": "Biểu cảm Buồn bã (Sadness): AU1 + AU4 + AU15 (tr.178).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_052.jpg",
-            "caption": "Biểu cảm Khinh bỉ (Contempt): AU6 + AU12 + AU14 (tr.186)."
+            "caption": "Biểu cảm Khinh bỉ (Contempt): AU6 + AU12 + AU14 (tr.186).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_053.jpg",
-            "caption": "Biểu cảm Tức giận (Anger): AU4 + AU5 + AU23 + AU38 (tr.194)."
+            "caption": "Biểu cảm Tức giận (Anger): AU4 + AU5 + AU23 + AU38 (tr.194).",
+            "width": 1200,
+            "height": 1547
           },
           {
             "type": "image",
             "file": "img_054.jpg",
-            "caption": "Hệ thống mã hóa vận động khuôn mặt (FACS) tổng quan (tr.204)."
+            "caption": "Hệ thống mã hóa vận động khuôn mặt (FACS) tổng quan (tr.204).",
+            "width": 1200,
+            "height": 1547
           }
         ]
       }

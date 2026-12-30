@@ -5,7 +5,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 1",
     "shortLabel": "Ch.1",
     "title": "Sẩn nhân mụn & sẩn viêm vùng mặt — Mụn trứng cá thông thường (Acne Vulgaris)",
-    "meta": "Ca lâm sàng 1 [tr.1–9] · Sang thương đa hình ở đơn vị nang lông – tuyến bã",
+    "meta": "Ca lâm sàng 1 · Sang thương đa hình ở đơn vị nang lông – tuyến bã",
     "sections": [
       {
         "id": "u1_s1",
@@ -27,7 +27,7 @@ window.BOOK_CHAPTERS = [
             "height": 391,
             "chapter": "1",
             "figureCode": "Hình 1.1",
-            "caption": "Hình 1.1: Biểu hiện sang thương đa hình vùng mặt với nhân mụn đóng/mở, sẩn đỏ và mụn mủ viêm [tr.1].",
+            "caption": "Biểu hiện sang thương đa hình vùng mặt với nhân mụn đóng/mở, sẩn đỏ và mụn mủ viêm",
             "source": ""
           },
           {
@@ -165,7 +165,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Xét nghiệm nội tiết: Chỉ chỉ định khi có dấu hiệu cường androgen (dậy thì sớm, rậm lông...): testosterone tự do và toàn phần, androstenedione, DHEA-S, FSH và LH."
+            "text": "Xét nghiệm nội tiết: Chỉ định khi có dấu hiệu cường androgen (dậy thì sớm, rậm lông...): testosterone tự do và toàn phần, androstenedione, DHEA-S, FSH và LH."
           },
           {
             "type": "bullet",
@@ -291,7 +291,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 2",
     "shortLabel": "Ch.2",
     "title": "Đốm đỏ, thô ráp vùng phơi nắng — Dày sừng ánh sáng (Actinic Keratosis)",
-    "meta": "Ca lâm sàng 2 [tr.10–17] · Sang thương tiền ung thư tế bào sừng do tia UV",
+    "meta": "Ca lâm sàng 2 · Sang thương tiền ung thư tế bào sừng do tia UV",
     "sections": [
       {
         "id": "u2_s1",
@@ -313,7 +313,7 @@ window.BOOK_CHAPTERS = [
             "height": 674,
             "chapter": "2",
             "figureCode": "Hình 2.1",
-            "caption": "Hình 2.1: Các dát và sẩn mỏng hồng ban 4–8 mm bề mặt thô ráp, có vảy bám dính trên vùng trán phơi nắng [tr.10].",
+            "caption": "Các dát và sẩn mỏng hồng ban 4–8 mm bề mặt thô ráp, có vảy bám dính trên vùng trán phơi nắng",
             "source": ""
           },
           {
@@ -632,7 +632,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 3",
     "shortLabel": "Ch.3",
     "title": "Phát ban đỏ, ngứa vùng nếp gấp — Viêm da cơ địa (Atopic Dermatitis)",
-    "meta": "Ca lâm sàng 3 [tr.18–27] · Rối loạn hàng rào biểu bì và miễn dịch Th2",
+    "meta": "Ca lâm sàng 3 · Rối loạn hàng rào biểu bì và miễn dịch Th2",
     "sections": [
       {
         "id": "u3_s1",
@@ -654,7 +654,7 @@ window.BOOK_CHAPTERS = [
             "height": 480,
             "chapter": "3",
             "figureCode": "Hình 3.1",
-            "caption": "Hình 3.1: Các sẩn và mảng hồng ban ranh giới không rõ kèm lichen hóa điển hình tại vùng nếp gấp ở trẻ lớn [tr.18].",
+            "caption": "Các sẩn và mảng hồng ban ranh giới không rõ kèm lichen hóa điển hình tại vùng nếp gấp ở trẻ lớn",
             "source": ""
           },
           {
@@ -882,7 +882,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 4",
     "shortLabel": "Ch.4",
     "title": "Nốt mềm dưới da có chấm đen trung tâm — U nang biểu bì (Epidermal Inclusion Cyst)",
-    "meta": "Ca lâm sàng 4 [tr.28–33] · Nang sừng nguồn gốc phễu nang lông lành tính",
+    "meta": "Ca lâm sàng 4 · Nang sừng nguồn gốc phễu nang lông lành tính",
     "sections": [
       {
         "id": "u4_s1",
@@ -904,7 +904,7 @@ window.BOOK_CHAPTERS = [
             "height": 440,
             "chapter": "4",
             "figureCode": "Hình 4.1",
-            "caption": "Hình 4.1: Nốt mềm dưới da màu da kích thước 1,0 cm ở vùng cổ kèm chấm đen lỗ nang lông ở trung tâm [tr.28].",
+            "caption": "Nốt mềm dưới da màu da kích thước 1,0 cm ở vùng cổ kèm chấm đen lỗ nang lông ở trung tâm",
             "source": ""
           },
           {
@@ -1072,7 +1072,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 5",
     "shortLabel": "Ch.5",
     "title": "Dát nâu–đen không đối xứng, bờ không đều — U hắc tố ác tính (Melanoma)",
-    "meta": "Ca lâm sàng 5 [tr.34–42] · Tiêu chuẩn ABCDE, soi da, độ sâu Breslow và điều trị theo giai đoạn",
+    "meta": "Ca lâm sàng 5 · Tiêu chuẩn ABCDE, soi da, độ sâu Breslow và điều trị theo giai đoạn",
     "sections": [
       {
         "id": "u5_s1",
@@ -1094,7 +1094,7 @@ window.BOOK_CHAPTERS = [
             "height": 412,
             "chapter": "5",
             "figureCode": "Hình 5.1",
-            "caption": "Hình 5.1: Dát sắc tố kích thước 8 mm ở má trái, mất đối xứng, đa sắc thái nâu–đen và đường viền không đều [tr.34].",
+            "caption": "Dát sắc tố kích thước 8 mm ở má trái, mất đối xứng, đa sắc thái nâu–đen và đường viền không đều",
             "source": ""
           },
           {
@@ -1312,7 +1312,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 6",
     "shortLabel": "Ch.6",
     "title": "Sẩn đỏ, trầy xước, ngứa hai cẳng chân — Phản ứng do muỗi đốt (Mosquito Bites)",
-    "meta": "Ca lâm sàng 6 [tr.43–49] · Phản ứng quá mẫn với nước bọt động vật chân đốt và dự phòng",
+    "meta": "Ca lâm sàng 6 · Phản ứng quá mẫn với nước bọt động vật chân đốt và dự phòng",
     "sections": [
       {
         "id": "u6_s1",
@@ -1334,7 +1334,7 @@ window.BOOK_CHAPTERS = [
             "height": 530,
             "chapter": "6",
             "figureCode": "Hình 6.1",
-            "caption": "Hình 6.1: Các sẩn phù hồng ban 5–8 mm có chấm trung tâm và vết trầy xước phân bố đối xứng vùng da hở ở hai cẳng chân [tr.43].",
+            "caption": "Các sẩn phù hồng ban 5–8 mm có chấm trung tâm và vết trầy xước phân bố đối xứng vùng da hở ở hai cẳng chân",
             "source": ""
           },
           {
@@ -1548,7 +1548,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 7",
     "shortLabel": "Ch.7",
     "title": "Dát giảm sắc tố hình bầu dục, hợp lưu có vảy mịn — Lang ben (Tinea Versicolor)",
-    "meta": "Ca lâm sàng 7 [tr.50–55] · Nhiễm nấm men lưỡng hình Malassezia và axit azelaic",
+    "meta": "Ca lâm sàng 7 · Nhiễm nấm men lưỡng hình Malassezia và axit azelaic",
     "sections": [
       {
         "id": "u7_s1",
@@ -1570,7 +1570,7 @@ window.BOOK_CHAPTERS = [
             "height": 458,
             "chapter": "7",
             "figureCode": "Hình 7.1",
-            "caption": "Hình 7.1: Nhiều dát giảm sắc tố 3–5 mm hình tròn/bầu dục có vảy mịn, hợp lưu thành mảng trên thân mình [tr.50].",
+            "caption": "Nhiều dát giảm sắc tố 3–5 mm hình tròn/bầu dục có vảy mịn, hợp lưu thành mảng trên thân mình",
             "source": ""
           },
           {
@@ -1794,7 +1794,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 8",
     "shortLabel": "Ch.8",
     "title": "Tổn thương hình vòng có vảy ở bờ — Nấm da thân (Tinea Corporis)",
-    "meta": "Ca lâm sàng 8 [tr.56–62] · Nhiễm nấm da (Dermatophyte), xét nghiệm KOH và kháng nấm",
+    "meta": "Ca lâm sàng 8 · Nhiễm nấm da (Dermatophyte), xét nghiệm KOH và kháng nấm",
     "sections": [
       {
         "id": "u8_s1",
@@ -1816,7 +1816,7 @@ window.BOOK_CHAPTERS = [
             "height": 599,
             "chapter": "8",
             "figureCode": "Hình 8.1",
-            "caption": "Hình 8.1: Các mảng hình vòng 6 × 12 cm trên cánh tay với bờ đỏ nhô cao có vảy ngoại vi và vùng trung tâm lành [tr.56].",
+            "caption": "Các mảng hình vòng 6 × 12 cm trên cánh tay với bờ đỏ nhô cao có vảy ngoại vi và vùng trung tâm lành",
             "source": ""
           },
           {
@@ -2059,7 +2059,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 9",
     "shortLabel": "Ch.9",
     "title": "Dát và mảng đỏ–nâu sau kích thích da — Tăng sắc tố sau viêm (PIH)",
-    "meta": "Ca lâm sàng 9 [tr.63–69] · Lắng đọng melanin biểu bì/trung bì trên da màu Fitzpatrick III–VI",
+    "meta": "Ca lâm sàng 9 · Lắng đọng melanin biểu bì/trung bì trên da màu Fitzpatrick III–VI",
     "sections": [
       {
         "id": "u9_s1",
@@ -2081,7 +2081,7 @@ window.BOOK_CHAPTERS = [
             "height": 626,
             "chapter": "9",
             "figureCode": "Hình 9.1",
-            "caption": "Hình 9.1: Các dát tăng sắc tố đỏ–nâu 2–5 mm phân bố tương ứng vùng da sau thủ thuật laser [tr.63].",
+            "caption": "Các dát tăng sắc tố đỏ–nâu 2–5 mm phân bố tương ứng vùng da sau thủ thuật laser",
             "source": ""
           },
           {
@@ -2367,7 +2367,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 10",
     "shortLabel": "Ch.10",
     "title": "Rụng tóc thành từng mảng nhẵn — Rụng tóc từng mảng (Alopecia Areata)",
-    "meta": "Ca lâm sàng 10 [tr.70–77] · Phá vỡ đặc quyền miễn dịch nang tóc, soi tóc & thuốc ức chế JAK",
+    "meta": "Ca lâm sàng 10 · Phá vỡ đặc quyền miễn dịch nang tóc, soi tóc & thuốc ức chế JAK",
     "sections": [
       {
         "id": "u10_s1",
@@ -2389,7 +2389,7 @@ window.BOOK_CHAPTERS = [
             "height": 435,
             "chapter": "10",
             "figureCode": "Hình 10.1",
-            "caption": "Hình 10.1: Mảng rụng tóc tròn nhẵn, không sẹo, ranh giới rõ ở vùng da đầu sau kèm tóc dấu chấm than ở ngoại vi [tr.70].",
+            "caption": "Mảng rụng tóc tròn nhẵn, không sẹo, ranh giới rõ ở vùng da đầu sau kèm tóc dấu chấm than ở ngoại vi",
             "source": ""
           },
           {
@@ -2685,7 +2685,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 11",
     "shortLabel": "Ch.11",
     "title": "Mảng đỏ lan tỏa có lichen hóa nhẹ lòng bàn tay — Viêm da tiếp xúc kích ứng mạn (ICD)",
-    "meta": "Ca lâm sàng 11 [tr.78–85] · Bệnh da nghề nghiệp, xét nghiệm áp da loại trừ ACD và phục hồi hàng rào da",
+    "meta": "Ca lâm sàng 11 · Bệnh da nghề nghiệp, xét nghiệm áp da loại trừ ACD và phục hồi hàng rào da",
     "sections": [
       {
         "id": "u11_s1",
@@ -2707,7 +2707,7 @@ window.BOOK_CHAPTERS = [
             "height": 432,
             "chapter": "11",
             "figureCode": "Hình 11.1",
-            "caption": "Hình 11.1: Mảng hồng ban lan tỏa ranh giới không rõ kèm dày sừng, nứt nẻ và lichen hóa nhẹ lòng bàn tay ở bệnh nhân làm nghề tiếp xúc nước [tr.78].",
+            "caption": "Mảng hồng ban lan tỏa ranh giới không rõ kèm dày sừng, nứt nẻ và lichen hóa nhẹ lòng bàn tay ở bệnh nhân làm nghề tiếp xúc nước",
             "source": ""
           },
           {
@@ -2858,7 +2858,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 12",
     "shortLabel": "Ch.12",
     "title": "Các đốm đỏ ngứa trên thân và cánh tay — Phát ban do thuốc (Drug Exanthem)",
-    "meta": "Ca lâm sàng 12 [tr.86–91] · Quá mẫn muộn type IV qua tế bào T CD4+ và phân biệt phát ban nặng",
+    "meta": "Ca lâm sàng 12 · Quá mẫn muộn type IV qua tế bào T CD4+ và phân biệt phát ban nặng",
     "sections": [
       {
         "id": "u12_s1",
@@ -2880,7 +2880,7 @@ window.BOOK_CHAPTERS = [
             "height": 458,
             "chapter": "12",
             "figureCode": "Hình 12.1",
-            "caption": "Hình 12.1: Các dát và sẩn hồng ban 1–5 mm phân bố đối xứng trên thân mình và cánh tay sau dùng kháng sinh beta-lactam [tr.86].",
+            "caption": "Các dát và sẩn hồng ban 1–5 mm phân bố đối xứng trên thân mình và cánh tay sau dùng kháng sinh beta-lactam",
             "source": ""
           },
           {
@@ -3012,7 +3012,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 13",
     "shortLabel": "Ch.13",
     "title": "Dát và mảng trắng phấn ranh giới rõ — Bệnh bạch biến (Vitiligo)",
-    "meta": "Ca lâm sàng 13 [tr.92–97] · Mất tế bào hắc tố tự miễn, đèn Wood, hiện tượng Koebner & ruxolitinib bôi",
+    "meta": "Ca lâm sàng 13 · Mất tế bào hắc tố tự miễn, đèn Wood, hiện tượng Koebner & ruxolitinib bôi",
     "sections": [
       {
         "id": "u13_s1",
@@ -3034,7 +3034,7 @@ window.BOOK_CHAPTERS = [
             "height": 649,
             "chapter": "13",
             "figureCode": "Hình 13.1",
-            "caption": "Hình 13.1: Các dát và mảng mất sắc tố màu trắng phấn ranh giới rất rõ, không vảy trên nền da bệnh nhân bạch biến [tr.92].",
+            "caption": "Các dát và mảng mất sắc tố màu trắng phấn ranh giới rất rõ, không vảy trên nền da bệnh nhân bạch biến",
             "source": ""
           },
           {
@@ -3223,7 +3223,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 14",
     "shortLabel": "Ch.14",
     "title": "Mảng đỏ ranh giới rõ phủ vảy bạc — Bệnh vảy nến (Psoriasis)",
-    "meta": "Ca lâm sàng 14 [tr.98–105] · Trục miễn dịch IL-23/TYK2, vi áp xe Munro và liệu pháp sinh học",
+    "meta": "Ca lâm sàng 14 · Trục miễn dịch IL-23/TYK2, vi áp xe Munro và liệu pháp sinh học",
     "sections": [
       {
         "id": "u14_s1",
@@ -3245,7 +3245,7 @@ window.BOOK_CHAPTERS = [
             "height": 607,
             "chapter": "14",
             "figureCode": "Hình 14.1",
-            "caption": "Hình 14.1: Các mảng hồng ban dày, ranh giới rõ, phủ vảy trắng bạc ở mặt duỗi khuỷu tay [tr.98].",
+            "caption": "Các mảng hồng ban dày, ranh giới rõ, phủ vảy trắng bạc ở mặt duỗi khuỷu tay",
             "source": ""
           },
           {
@@ -3512,7 +3512,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 15",
     "shortLabel": "Ch.15",
     "title": "Các nốt đỏ, đau vùng nách kèm sẹo & đường rò — Viêm tuyến mồ hôi mủ (HS)",
-    "meta": "Ca lâm sàng 15 [tr.106–112] · Phân độ Hurley, màng sinh học, biến chứng SCC và thuốc sinh học",
+    "meta": "Ca lâm sàng 15 · Phân độ Hurley, màng sinh học, biến chứng SCC và thuốc sinh học",
     "sections": [
       {
         "id": "u15_s1",
@@ -3534,7 +3534,7 @@ window.BOOK_CHAPTERS = [
             "height": 341,
             "chapter": "15",
             "figureCode": "Hình 15.1",
-            "caption": "Hình 15.1: Nhiều nốt hồng ban đau, chảy mủ kèm đường rò và dải sẹo xơ dày điển hình ở vùng nách (Hurley III) [tr.106].",
+            "caption": "Nhiều nốt hồng ban đau, chảy mủ kèm đường rò và dải sẹo xơ dày điển hình ở vùng nách (Hurley III)",
             "source": ""
           },
           {

@@ -81,8 +81,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Điều trị cellulite hiệu quả phải tác động cả ba khâu: giảm phì đại mỡ, dẫn lưu phù nề và làm mềm vách xơ.",
-    "imageFile": "img_011.jpg",
-    "imageCaption": "Biểu hiện lâm sàng điển hình của cellulite vùng đùi – mông",
+    "imageFile": "img_006.jpg",
+    "imageCaption": "Hình ảnh lâm sàng cellulite vùng đùi – mông với bề mặt da lồi lõm dạng vỏ cam đặc trưng.",
     "speakerNotes": "Minh họa giải phẫu vách sợi giải thích sự khác biệt giới tính của cellulite."
   },
   {
@@ -178,8 +178,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thiết bị hỗ trợ điện tử đặc biệt hữu ích khi thực hiện kỹ thuật Nappage diện rộng vùng đùi mông hoặc da đầu.",
-    "imageFile": "img_077.jpg",
-    "imageCaption": "Thiết bị tiêm mesotherapy hỗ trợ điện tử giúp kiểm soát độ sâu chính xác",
+    "imageFile": "img_011.jpg",
+    "imageCaption": "Thực hành tiêm mesotherapy với sự hỗ trợ của súng tiêm điện tử (mesogun) giúp kiểm soát đều độ sâu và liều thuốc.",
     "speakerNotes": "Giới thiệu dụng cụ tiêm thủ công và tự động."
   },
   {
@@ -290,8 +290,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tiêm tan mỡ chỉ định cho túi mỡ khu trú ở người cân đối hoặc thừa cân nhẹ, không thay thế giảm cân toàn thân.",
-    "imageFile": "img_120.jpg",
-    "imageCaption": "Kết quả tạo hình đường nét bụng, hông và đùi sau liệu trình tiêm tan mỡ",
+    "imageFile": "img_026.jpg",
+    "imageCaption": "Hình ảnh vùng thân mình – bụng nhìn nghiêng sau liệu trình tạo hình cơ thể không phẫu thuật.",
     "speakerNotes": "Quy trình đánh dấu và chia lưới tiêm tan mỡ."
   },
   {
@@ -426,8 +426,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cần tư vấn bệnh nhân kiên trì ít nhất 3–4 tháng để đánh giá rõ hiệu quả mọc tóc con mới.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Cấu trúc vi thể sợi tóc và các lớp tế bào vỏ – tủy",
+    "imageFile": "img_087.jpg",
+    "imageCaption": "Sơ đồ cắt ngang giải phẫu da và nang lông với các lớp biểu bì, trung bì và cấu trúc sợi tóc.",
     "speakerNotes": "Ứng dụng mesotherapy trong điều trị rụng tóc."
   },
   {

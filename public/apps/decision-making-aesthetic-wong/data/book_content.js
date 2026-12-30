@@ -24,13 +24,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_001.jpg",
-            "width": 570,
-            "height": 156,
+            "file": "img_002.jpg",
+            "width": 832,
+            "height": 1106,
             "figureCode": "Hình 1.1",
-            "caption": "Quy trình thăm khám, chụp ảnh chuẩn hóa và tư vấn cá thể hóa trong thực hành thẩm mỹ.",
-            "chapter": "1",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Phiếu khảo sát nhu cầu thẩm mỹ giúp sàng lọc mục tiêu và kỳ vọng thực tế của bệnh nhân trong buổi tư vấn."
           }
         ]
       },
@@ -75,16 +73,6 @@ window.BOOK_CHAPTERS = [
                 "Trì hoãn đến khi an toàn hoàn toàn"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_002.jpg",
-            "width": 832,
-            "height": 1106,
-            "figureCode": "Hình 1.2",
-            "caption": "Bảng kiểm sàng lọc tâm lý và chỉ định trước thủ thuật thẩm mỹ.",
-            "chapter": "1",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
           }
         ]
       },
@@ -132,16 +120,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Phác đồ nền tối thiểu tại nhà luôn gồm sữa rửa mặt dịu nhẹ, kem chống nắng phổ rộng, vitamin C buổi sáng và retinoid buổi tối."
-          },
-          {
-            "type": "image",
-            "file": "img_010.jpg",
-            "width": 486,
-            "height": 485,
-            "figureCode": "Hình 2.1",
-            "caption": "Đánh giá chất lượng nền da và lão hóa ánh nắng theo từng cấp độ.",
-            "chapter": "2",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
           }
         ]
       },
@@ -186,16 +164,6 @@ window.BOOK_CHAPTERS = [
                 "1–2 buổi/năm tùy mức độ chùng"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_011.jpg",
-            "width": 486,
-            "height": 485,
-            "figureCode": "Hình 2.2",
-            "caption": "Lựa chọn phối hợp chăm sóc bề mặt, thiết bị năng lượng và tiêm vi điểm dưỡng chất.",
-            "chapter": "2",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
           }
         ]
       },
@@ -246,13 +214,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_019.jpg",
-            "width": 502,
-            "height": 501,
+            "file": "img_007.jpg",
+            "width": 407,
+            "height": 401,
             "figureCode": "Hình 3.1",
-            "caption": "Đánh giá hoạt động cơ trán và mối liên hệ với cung mày trước khi tiêm.",
-            "chapter": "3",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Giải phẫu 3D nhóm cơ biểu cảm vùng mặt trên gồm cơ trán (A), cơ cau mày (B) và cơ mảnh khảnh (C)."
           }
         ]
       },
@@ -300,13 +266,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_020.jpg",
-            "width": 502,
-            "height": 451,
+            "file": "img_008.jpg",
+            "width": 486,
+            "height": 485,
             "figureCode": "Hình 3.2",
-            "caption": "Đường đi cannula sát màng xương trong tạo hình đường cong vùng trán.",
-            "chapter": "3",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Cải thiện nếp nhăn động vùng trán và gian mày trước (trên) và sau điều trị đa mô thức (dưới)."
           }
         ]
       },
@@ -327,6 +291,30 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Vùng gian mày (glabella) có tỷ lệ biến chứng mù mắt và hoại tử da cao nhất khi tiêm filler; tránh tiêm bolus sâu tại đây."
+          },
+          {
+            "type": "image",
+            "file": "img_009.jpg",
+            "width": 486,
+            "height": 494,
+            "figureCode": "Hình 3.3",
+            "caption": "Sơ đồ điểm tiêm độc tố botulinum vùng trán (chấm đỏ) và vùng gian mày (chấm xanh) giúp giảm nhăn mà vẫn giữ cử động tự nhiên."
+          },
+          {
+            "type": "image",
+            "file": "img_010.jpg",
+            "width": 486,
+            "height": 485,
+            "figureCode": "Hình 3.4",
+            "caption": "Đánh dấu điểm tiêm vi giọt và đường tiêm vùng trán – gian mày trước (trên) và kết quả sau điều trị (dưới)."
+          },
+          {
+            "type": "image",
+            "file": "img_011.jpg",
+            "width": 486,
+            "height": 485,
+            "figureCode": "Hình 3.5",
+            "caption": "Minh họa hướng nâng đỡ của cơ trán (mũi tên xanh) cần bảo tồn để tránh sụp cung mày khi tiêm vùng trán."
           }
         ]
       }
@@ -357,13 +345,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_028.jpg",
-            "width": 532,
-            "height": 482,
+            "file": "img_018.jpg",
+            "width": 508,
+            "height": 657,
             "figureCode": "Hình 4.1",
-            "caption": "Phân loại giải phẫu vùng rãnh lệ và tiêu chuẩn chọn lọc bệnh nhân tiêm filler.",
-            "chapter": "4",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Thang phân độ sụp mi dựa trên khoảng cách phản xạ bờ mi (MRD): độ 0 bình thường đến độ 3 sụp mi nặng (≥ 4 mm)."
           }
         ]
       },
@@ -411,13 +397,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_029.jpg",
-            "width": 832,
-            "height": 266,
+            "file": "img_019.jpg",
+            "width": 502,
+            "height": 501,
             "figureCode": "Hình 4.2",
-            "caption": "Kỹ thuật nâng đỡ khung quanh mắt kết hợp thái dương, SOOF và rãnh lệ.",
-            "chapter": "4",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Cải thiện nếp nhăn đuôi mắt (vết chân chim) trước (trên) và sau tiêm độc tố botulinum vùng cơ vòng mắt (dưới)."
           }
         ]
       },
@@ -468,13 +452,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_037.jpg",
-            "width": 747,
-            "height": 504,
+            "file": "img_028.jpg",
+            "width": 532,
+            "height": 482,
             "figureCode": "Hình 5.1",
-            "caption": "Phân tích góc mũi-trán, sống mũi và góc mũi-môi trong tạo hình mũi không phẫu thuật.",
-            "chapter": "5",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Phân tích góc mũi – trán (115–135°) và góc mũi – môi (90–100°) trên góc nhìn nghiêng trong tạo hình mũi không phẫu thuật."
           }
         ]
       },
@@ -522,13 +504,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_038.jpg",
-            "width": 368,
-            "height": 503,
+            "file": "img_032.jpg",
+            "width": 558,
+            "height": 557,
             "figureCode": "Hình 5.2",
-            "caption": "Hệ thống mạch máu vùng mũi và bình diện tiêm an toàn sát sụn/xương đường giữa.",
-            "chapter": "5",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Cải thiện đường nét sống mũi và đầu mũi trước (trên) và sau nâng mũi không phẫu thuật bằng chất làm đầy (dưới)."
           }
         ]
       },
@@ -549,6 +529,22 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "CHỐNG CHỈ ĐỊNH tương đối/tuyệt đối tiêm filler mũi ở bệnh nhân đã từng phẫu thuật nâng mũi (đặt sụn nhân tạo hoặc sụn sườn) do sẹo xơ làm tăng vọt nguy cơ tắc mạch hoại tử da đầu mũi và mù mắt."
+          },
+          {
+            "type": "image",
+            "file": "img_033.jpg",
+            "width": 540,
+            "height": 538,
+            "figureCode": "Hình 5.3",
+            "caption": "Kỹ thuật tiêm tuyến tính dọc sống mũi và điểm bolus tại đầu mũi – trụ mũi (chấm xanh) trong tạo hình mũi không phẫu thuật."
+          },
+          {
+            "type": "image",
+            "file": "img_034.jpg",
+            "width": 540,
+            "height": 630,
+            "figureCode": "Hình 5.4",
+            "caption": "Nâng đỡ đầu mũi và làm thẳng gù sống mũi nhẹ trên góc nhìn nghiêng trước (trên) và sau điều trị (dưới)."
           }
         ]
       }
@@ -579,13 +575,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_046.jpg",
-            "width": 558,
-            "height": 556,
+            "file": "img_037.jpg",
+            "width": 747,
+            "height": 504,
             "figureCode": "Hình 6.1",
-            "caption": "Sơ đồ các khoang mỡ sâu và nông vùng giữa mặt cùng vị trí dây chằng giữ.",
-            "chapter": "6",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Phân bố các khoang mỡ nông (a–g, màu vàng) và khoang mỡ sâu (A–D, màu xanh) ở tầng giữa mặt."
           }
         ]
       },
@@ -633,13 +627,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_047.jpg",
+            "file": "img_046.jpg",
             "width": 558,
-            "height": 557,
+            "height": 556,
             "figureCode": "Hình 6.2",
-            "caption": "Xác định đỉnh gò má thẩm mỹ (Hinderer's lines) và kỹ thuật tiêm nâng đỡ tầng giữa mặt.",
-            "chapter": "6",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Định vị 3 đường vectơ chỉ gai hai chiều vùng má trước (trên) và kết quả nâng đỡ mô mềm sau điều trị (dưới)."
           }
         ]
       },
@@ -660,6 +652,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Khi tiêm hõm má dưới bằng cannula ở lớp nông, chọn filler HA có độ đàn hồi mềm vừa phải để không tạo cục cứng khi bệnh nhân cười."
+          },
+          {
+            "type": "image",
+            "file": "img_055.jpg",
+            "width": 396,
+            "height": 542,
+            "figureCode": "Hình 6.3",
+            "caption": "Sơ đồ chồng lớp khoang mỡ nông (vàng) và khoang mỡ sâu (xanh) minh họa cơ chế trượt sa trễ giả vùng má."
           }
         ]
       }
@@ -690,13 +690,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_055.jpg",
-            "width": 396,
-            "height": 542,
+            "file": "img_064.jpg",
+            "width": 558,
+            "height": 562,
             "figureCode": "Hình 7.1",
-            "caption": "Phân tích tỷ lệ nhân trung, cung Cupid và nâng đỡ khóe miệng trong trẻ hóa quanh miệng.",
-            "chapter": "7",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Đánh dấu các điểm tiêm độc tố botulinum quanh miệng (chấm đỏ) trước (trên) và kết quả làm mịn nếp nhăn quanh môi (dưới)."
           }
         ]
       },
@@ -741,16 +739,6 @@ window.BOOK_CHAPTERS = [
                 "Bơm filler trực tiếp vào vùng cơ dưới môi làm phồng nặng cằm"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_056.jpg",
-            "width": 508,
-            "height": 356,
-            "figureCode": "Hình 7.2",
-            "caption": "Chiến lược nâng đỡ tam giác khóe miệng và làm đầy rãnh mũi má đa tầng.",
-            "chapter": "7",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
           }
         ]
       },
@@ -801,13 +789,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_064.jpg",
+            "file": "img_073.jpg",
             "width": 558,
-            "height": 562,
+            "height": 557,
             "figureCode": "Hình 8.1",
-            "caption": "Đánh giá tỷ lệ chiều dọc, chiều ngang và độ nhô cằm trên góc nhìn thẳng và nghiêng.",
-            "chapter": "8",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Điểm tiêm độc tố botulinum tại đường giữa cơ cằm (chấm xanh) giúp làm phẳng bề mặt 'cằm quả bóng golf' trước (trên) và sau (dưới)."
           }
         ]
       },
@@ -852,16 +838,6 @@ window.BOOK_CHAPTERS = [
                 "Filler không thể thay thế phẫu thuật khi thiếu hụt xương quá lớn (> 5–6 mm)"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_065.jpg",
-            "width": 558,
-            "height": 565,
-            "figureCode": "Hình 8.2",
-            "caption": "Phối hợp tiêm Botulinum toxin cơ cằm và filler HA G' cao sát màng xương.",
-            "chapter": "8",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
           }
         ]
       },
@@ -912,13 +888,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_073.jpg",
-            "width": 558,
-            "height": 557,
+            "file": "img_079.jpg",
+            "width": 802,
+            "height": 585,
             "figureCode": "Hình 9.1",
-            "caption": "Phân tích đường viền hàm, túi mỡ jowl và góc hàm ở nam và nữ.",
-            "chapter": "9",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Vectơ nâng chỉ đường viền hàm (IN → OUT 1, OUT 2) ở bệnh nhân nam và nữ giúp định hình góc hàm."
           }
         ]
       },
@@ -971,13 +945,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_074.jpg",
+            "file": "img_080.jpg",
             "width": 558,
-            "height": 556,
+            "height": 540,
             "figureCode": "Hình 9.2",
-            "caption": "Phối hợp tạo hình đường viền hàm, xử lý dải cơ bám da cổ và mỡ nọng cằm.",
-            "chapter": "9",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Thu gọn góc hàm do phì đại cơ cắn ở bệnh nhân nam trước (trên) và sau tiêm độc tố botulinum (dưới)."
           }
         ]
       },
@@ -998,6 +970,22 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Động mạch mặt bắt chéo bờ xương hàm dưới ngay tại bờ trước cơ cắn (antegonial notch); luôn sờ bắt mạch và dùng cannula đầu tù khi đi qua vùng chuyển tiếp này."
+          },
+          {
+            "type": "image",
+            "file": "img_081.jpg",
+            "width": 558,
+            "height": 526,
+            "figureCode": "Hình 9.3",
+            "caption": "Sơ đồ 5 điểm tiêm mỗi bên vào cơ cắn (chấm xanh) giúp thu gọn tầng mặt dưới hài hòa."
+          },
+          {
+            "type": "image",
+            "file": "img_082.jpg",
+            "width": 558,
+            "height": 556,
+            "figureCode": "Hình 9.4",
+            "caption": "Cải thiện các dải cơ bám da cổ (platysma bands) và đường nét cổ trước (trên) và sau điều trị (dưới)."
           }
         ]
       }
@@ -1028,13 +1016,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_082.jpg",
-            "width": 558,
-            "height": 556,
+            "file": "img_093.jpg",
+            "width": 307,
+            "height": 971,
             "figureCode": "Hình 10.1",
-            "caption": "Chu kỳ sinh lý nang tóc và hiện tượng thu nhỏ nang tóc trong rụng tóc nội tiết tố.",
-            "chapter": "10",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Thang phân loại rụng tóc kiểu nam Hamilton–Norwood từ giai đoạn 1 đến giai đoạn 7."
           }
         ]
       },
@@ -1087,13 +1073,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_083.jpg",
-            "width": 558,
-            "height": 571,
+            "file": "img_094.jpg",
+            "width": 307,
+            "height": 1059,
             "figureCode": "Hình 10.2",
-            "caption": "Đánh giá soi da đầu (Trichoscopy) và phác đồ phối hợp PRP – thuốc điều trị rụng tóc.",
-            "chapter": "10",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Thang phân loại rụng tóc kiểu nữ Ludwig từ độ 1 đến độ 3."
           }
         ]
       },
@@ -1144,13 +1128,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_091.jpg",
-            "width": 558,
-            "height": 544,
+            "file": "img_099.jpg",
+            "width": 482,
+            "height": 806,
             "figureCode": "Hình 11.1",
-            "caption": "Phân tích ranh giới chỉ định giữa trẻ hóa không phẫu thuật và phẫu thuật tạo hình.",
-            "chapter": "11",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Lưu đồ ra quyết định điều trị cho bệnh nhân có kỳ vọng nhẹ đến trung bình (không phẫu thuật vs phẫu thuật ít xâm lấn)."
           }
         ]
       },
@@ -1199,13 +1181,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_092.jpg",
-            "width": 607,
-            "height": 203,
+            "file": "img_100.jpg",
+            "width": 482,
+            "height": 776,
             "figureCode": "Hình 11.2",
-            "caption": "So sánh kết quả thẩm mỹ khi chọn đúng mô thức phẫu thuật hoặc không phẫu thuật.",
-            "chapter": "11",
-            "source": "Ra quyết định trong Thực hành Thẩm mỹ — Vincent Wong"
+            "caption": "Lưu đồ ra quyết định điều trị cho bệnh nhân có kỳ vọng trung bình đến cao (phối hợp phẫu thuật căng da SMAS và đa mô thức)."
           }
         ]
       },

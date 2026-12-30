@@ -27,8 +27,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phân biệt chính xác 3 nhóm sẹo teo quyết định lựa chọn đúng phương pháp (CROSS cho ice pick, laser/punch cho boxcar, subcision cho rolling).",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Sơ đồ phân loại hình thái sẹo mụn và rối loạn sắc tố sau viêm",
+    "imageFile": "img_002.jpg",
+    "imageCaption": "Ảnh lâm sàng sẹo lõm vùng má và siêu âm da tần số cao đo độ sâu sẹo (516 µm) so với độ dày da (1816 µm).",
     "speakerNotes": "Sơ đồ trực quan phân biệt 5 nhóm sẹo và tăng sắc tố."
   },
   {
@@ -43,8 +43,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn chụp ảnh dưới ánh sáng nghiêng (tangential lighting) để thấy rõ bóng đổ của sẹo rolling.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Phân tích địa hình bề mặt da 3D định lượng thể tích sẹo mụn",
+    "imageFile": "img_004.jpg",
+    "imageCaption": "Ảnh lâm sàng sẹo lõm vùng thái dương – má ở bệnh nhân nam và siêu âm da đo độ sâu sẹo (289 µm).",
     "speakerNotes": "Ứng dụng công nghệ đo lường khách quan trong nghiên cứu và lâm sàng."
   },
   {
@@ -143,7 +143,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Ở bệnh nhân vừa có mụn viêm nhẹ vừa có sẹo nông, lột axit salicylic giúp xử lý đồng thời cả hai vấn đề.",
     "imageFile": "img_013.jpg",
-    "imageCaption": "Cải thiện mụn trứng cá và sẹo lõm nông sau lột hóa chất phối hợp",
+    "imageCaption": "Cải thiện mụn trứng cá và sẹo lõm nông vùng má sau liệu trình lột da hóa học phối hợp.",
     "speakerNotes": "Lột da bề mặt và trung bình an toàn khi chọn đúng nồng độ và chuẩn bị da kỹ."
   },
   {
@@ -159,7 +159,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Trong TCA CROSS, tránh để axit tràn ra vùng da lành xung quanh để không làm rộng miệng sẹo.",
     "imageFile": "img_014.jpg",
-    "imageCaption": "Hiệu quả tái tạo sẹo mụn lan tỏa sau lột da sâu",
+    "imageCaption": "Hình ảnh vùng má trước (a) và sau (b) điều trị tái tạo bề mặt bằng lột da hóa học.",
     "speakerNotes": "Nhấn mạnh an toàn tim mạch khi sử dụng phenol."
   },
   {
@@ -174,8 +174,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi mài da cơ học, luôn làm mờ ranh giới (feathering) ở viền hàm để tránh tạo đường ranh sắc tố rõ.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Cải thiện bề mặt da sau mài da vi điểm kết hợp truyền dưỡng chất",
+    "imageFile": "img_025.jpg",
+    "imageCaption": "Thiết bị mài da cơ học (dermabrasion) sử dụng đầu bàn chải thép quay tốc độ cao.",
     "speakerNotes": "Phân biệt rõ mài da vi điểm (nông) và mài da cơ học (trung bì)."
   },
   {
@@ -191,7 +191,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Luôn có sẵn hyaluronidase khi tiêm chất làm đầy HA để xử lý kịp thời nếu tiêm quá nông hoặc tắc mạch.",
     "imageFile": "img_030.jpg",
-    "imageCaption": "Cải thiện vùng má lõm do sẹo mụn sau điều trị bằng chất làm đầy",
+    "imageCaption": "Cải thiện vùng má lõm do sẹo mụn trước và sau điều trị bằng chất làm đầy axit hyaluronic (HA).",
     "speakerNotes": "Lựa chọn filler theo độ sâu và mức độ xơ dính của đáy sẹo."
   },
   {
@@ -207,7 +207,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Không tiêm PLLA vào vùng quanh mắt hoặc quá nông trong trung bì.",
     "imageFile": "img_031.jpg",
-    "imageCaption": "Cải thiện sẹo mụn teo vùng má trước và sau tiêm PLLA",
+    "imageCaption": "Cải thiện sẹo mụn teo vùng má – quanh miệng trước (a) và sau (b) tiêm chất kích thích sinh học PLLA.",
     "speakerNotes": "Vai trò hiệp đồng của chất kích thích sinh học và PRP."
   },
   {
@@ -222,8 +222,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chỉ dùng dung dịch vô khuẩn chuyên dụng khi thực hiện lăn kim; tránh mỹ phẩm thông thường gây u hạt dị vật.",
-    "imageFile": "img_039.jpg",
-    "imageCaption": "Diễn tiến trước (T0), ngay sau lăn kim (T1) và sau phục hồi (T3)",
+    "imageFile": "img_041.jpg",
+    "imageCaption": "Hình ảnh lâm sàng vùng má trước và sau liệu trình lăn kim y khoa điều trị sẹo mụn.",
     "speakerNotes": "Điểm dừng lâm sàng của lăn kim là ban đỏ đều và rỉ máu chấm li ti."
   },
   {
@@ -277,8 +277,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Giảm mật độ tia (coverage) ở bệnh nhân da sẫm màu để tránh tích nhiệt khối gây tăng sắc tố sau viêm.",
-    "imageFile": "img_046.jpg",
-    "imageCaption": "Cải thiện sẹo mụn teo vùng má sau liệu trình laser phân đoạn",
+    "imageFile": "img_047.jpg",
+    "imageCaption": "Hình ảnh lâm sàng vùng má trước (a, c) và sau (b, d) liệu trình laser phân đoạn điều trị sẹo teo.",
     "speakerNotes": "So sánh ưu nhược điểm giữa AFL và NAFL."
   },
   {
@@ -293,8 +293,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đầu kim RF cách điện giúp bảo vệ thượng bì khỏi bỏng nhiệt và giảm thiểu nguy cơ PIH.",
-    "imageFile": "img_047.jpg",
-    "imageCaption": "Liệu pháp quang khí nén (photopneumatic) cải thiện mụn trứng cá viêm hoạt động và hồng ban sau mụn.",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "RF vi kim là cầu nối an toàn giữa hiệu quả nhiệt sâu và bảo vệ sắc tố."
   },
   {
@@ -309,8 +309,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đánh dấu sẹo dưới ánh sáng nghiêng ở tư thế ngồi thẳng trước khi bệnh nhân nằm lên giường thủ thuật.",
-    "imageFile": "img_052.jpg",
-    "imageCaption": "Đánh dấu bản đồ các điểm sẹo lõm trước khi tiến hành thủ thuật phẫu thuật",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Tư thế nằm làm căng da tự nhiên khiến sẹo rolling khó quan sát hơn."
   },
   {
@@ -364,8 +364,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chỉ bắt đầu sử dụng mỹ phẩm che phủ sau khi bề mặt da đã tái biểu mô hóa hoàn toàn.",
-    "imageFile": "img_067.jpg",
-    "imageCaption": "Cải thiện thẩm mỹ trên nền ban đỏ sau viêm và sẹo mụn nhờ ngụy trang y khoa",
+    "imageFile": "img_057.jpg",
+    "imageCaption": "Hiệu quả mỹ phẩm ngụy trang y khoa trên nền sẹo mụn và tăng sắc tố trước (a) và sau (b).",
     "speakerNotes": "Hỗ trợ tâm lý là một phần không thể thiếu trong quản lý sẹo mụn."
   },
   {

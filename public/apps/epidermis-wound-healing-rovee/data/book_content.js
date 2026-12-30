@@ -36,7 +36,7 @@ window.BOOK_CHAPTERS = [
             "width": 607,
             "height": 408,
             "figureCode": "Hình 1.2",
-            "caption": "Mô hình tương đương da người (SE) bị thương nuôi cấy tại giao diện không khí – chất lỏng và chuyển lên gel collagen thứ hai, quan sát ở ngày thứ 6 sau tổn thương."
+            "caption": "HÌNH 1.2 Mô da nuôi cấy tại giao diện không khí–chất lỏng trên gel collagen thứ hai, quan sát 6 ngày sau tạo vết thương rạch."
           },
           {
             "type": "callout",
@@ -68,7 +68,7 @@ window.BOOK_CHAPTERS = [
             "width": 299,
             "height": 754,
             "figureCode": "Hình 1.3",
-            "caption": "Hình thái mô học nhuộm H&E của mô da nhân tạo bị thương tại các mốc 12, 18, 24, 30, 48 và 72 giờ, cho thấy sự hình thành và khép kín của hai lưỡi biểu mô."
+            "caption": "HÌNH 1.3 Diễn tiến mô học (H&E) mô da nhân tạo sau tạo vết thương tại (A) 12 giờ, (B) 18 giờ, (C) 24 giờ, (D) 30 giờ, (E) 48 giờ và (F) 72 giờ."
           },
           {
             "type": "subheading",
@@ -84,7 +84,7 @@ window.BOOK_CHAPTERS = [
             "width": 297,
             "height": 768,
             "figureCode": "Hình 1.4",
-            "caption": "Hoạt động tăng sinh tế bào sừng đánh dấu xung BrdU (nhuộm kháng thể đơn dòng chống BrdU) tại các thời điểm 8 giờ đến nhiều ngày sau tổn thương trên mô hình SE."
+            "caption": "HÌNH 1.4 Hoạt động tăng sinh tái tạo biểu mô đánh dấu bằng BrdU và nhuộm hematoxylin tại (A) 8 giờ, (B) 24 giờ và các mốc tiếp theo."
           }
         ]
       },
@@ -115,7 +115,7 @@ window.BOOK_CHAPTERS = [
             "width": 607,
             "height": 408,
             "figureCode": "Hình 1.5",
-            "caption": "Lai tại chỗ (in situ hybridization) ngày thứ 4 sau tổn thương: biểu hiện mRNA MMP-1 khu trú đặc hiệu tại các tế bào sừng đáy ở rìa dẫn đầu lưỡi biểu mô di chuyển."
+            "caption": "HÌNH 1.5 Biểu hiện RNA MMP-1 khu trú ở các tế bào sừng đáy tại rìa phía trước của lưỡi biểu mô di chuyển 4 ngày sau tổn thương (lai tại chỗ)."
           },
           {
             "type": "callout",
@@ -310,6 +310,10 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Nghiên cứu lành thương thai nhi cho thấy vết thương sớm ở thai nhi giàu acid hyaluronic và fibronectin nhưng ít phản ứng viêm, giúp tái tạo hoàn toàn không để lại sẹo."
+          },
+          {
+            "type": "bullet",
+            "text": "Tế bào sừng phối hợp di chuyển đơn lẻ kiểu nhảy cóc (leap-frogging) và trượt tập thể theo dải (sheet migration) để phủ kín nền vết thương."
           }
         ]
       }
@@ -566,7 +570,7 @@ window.BOOK_CHAPTERS = [
             "width": 483,
             "height": 405,
             "figureCode": "Hình 6.1",
-            "caption": "Đối chiếu mô học nhuộm H&E giữa da lưng người và da lưng lợn: cấu trúc biểu bì phân tầng, đường nối bì – biểu bì gợn sóng và mật độ nang lông tương đồng cao."
+            "caption": "HÌNH 6.1 Da lưng người và lợn được nhuộm bằng hematoxylin và eosin. (Xem các hình màu sau trang 110.)"
           },
           {
             "type": "bullet",
@@ -597,7 +601,7 @@ window.BOOK_CHAPTERS = [
             "width": 634,
             "height": 433,
             "figureCode": "Hình 6.2",
-            "caption": "Mẫu vật lành vết thương sau xử lý tách muối Eaglstein – Mertz: lớp biểu bì tách nguyên vẹn cho phép quan sát trực diện vùng khuyết biểu mô chưa lành dưới kính lúp."
+            "caption": "HÌNH 6.2 Mẫu vật lành vết thương từ kỹ thuật tách muối của Eaglstein và Mertz. (Xem các hình minh họa màu sau trang 110.)"
           },
           {
             "type": "callout",
@@ -625,7 +629,7 @@ window.BOOK_CHAPTERS = [
             "width": 507,
             "height": 357,
             "figureCode": "Hình 6.3",
-            "caption": "Nhuộm Congo Red cải tiến phát hiện vi khuẩn sống nằm trong ma trận màng sinh học giàu polysaccharide ngoại bào (EPS) lấy từ vết thương mạn tính."
+            "caption": "HÌNH 6.3 Nhuộm Congo Red cải tiến của vi khuẩn sống trong ma trận màng sinh học được tạo thành từ EPS lấy từ vết thương mãn tính. (Xem hình màu sau trang 110.)"
           },
           {
             "type": "paragraph",
@@ -637,7 +641,7 @@ window.BOOK_CHAPTERS = [
             "width": 507,
             "height": 404,
             "figureCode": "Hình 6.4",
-            "caption": "Nhuộm huỳnh quang Calcofluor White làm nổi bật mạng lưới EPS của màng sinh học vi khuẩn trên mô hình vết thương da lợn."
+            "caption": "HÌNH 6.4 Nhuộm huỳnh quang Calcofluor White phát hiện chất nền EPS từ màng sinh học vi khuẩn trên da lợn."
           }
         ]
       }
@@ -668,7 +672,7 @@ window.BOOK_CHAPTERS = [
             "width": 507,
             "height": 328,
             "figureCode": "Hình 7.1",
-            "caption": "Thiết bị siêu âm tần số cao 20 MHz cầm tay dùng trong đánh giá không xâm lấn độ dày da, phù nề trung bì và cấu trúc sẹo."
+            "caption": "HÌNH 7.1 Một thiết bị siêu âm cầm tay 20 MHz."
           },
           {
             "type": "image",
@@ -676,7 +680,7 @@ window.BOOK_CHAPTERS = [
             "width": 432,
             "height": 335,
             "figureCode": "Hình 7.2",
-            "caption": "Hình ảnh siêu âm 20 MHz của da bình thường: dải tăng âm rõ nét ở bề mặt biểu bì, trung bì đồng nhất và ranh giới rõ với mô mỡ giảm âm bên dưới."
+            "caption": "HÌNH 7.2. Hình ảnh siêu âm 20 MHz của da bình thường. (Xem hình màu sau trang 110.)"
           },
           {
             "type": "image",
@@ -684,7 +688,7 @@ window.BOOK_CHAPTERS = [
             "width": 432,
             "height": 336,
             "figureCode": "Hình 7.3",
-            "caption": "Hình ảnh siêu âm 20 MHz của vết sẹo phì đại: vùng trung bì dày lên rõ rệt với cấu trúc giảm âm lan tỏa do tích tụ collagen dày đặc và tăng giữ nước."
+            "caption": "HÌNH 7.3 Hình ảnh siêu âm 20 MHz của một vết sẹo phì đại. (Xem hình màu sau trang 110.)"
           }
         ]
       },
@@ -707,7 +711,7 @@ window.BOOK_CHAPTERS = [
             "width": 257,
             "height": 379,
             "figureCode": "Hình 7.4",
-            "caption": "Bản đồ nhiệt ảnh hồng ngoại đo nhiệt độ da quanh vết loét nhiễm trùng, cho thấy vùng tăng nhiệt khu trú tương ứng với đáp ứng viêm hoạt động."
+            "caption": "HÌNH 7.4 Đo nhiệt độ bề mặt da trên vùng da xung quanh vết loét nhiễm trùng bằng nhiệt ảnh hồng ngoại độ phân giải cao."
           },
           {
             "type": "bullet",
@@ -878,7 +882,7 @@ window.BOOK_CHAPTERS = [
             "width": 552,
             "height": 313,
             "figureCode": "Hình 10.1",
-            "caption": "Sơ đồ tương quan oxy – tế bào tại vết thương: đại thực bào cảm biến thiếu oxy dẫn đầu, theo sau là nguyên bào sợi tăng sinh tổng hợp collagen và mạng lưới tân tạo mạch máu."
+            "caption": "HÌNH 10.1 Sơ đồ tác động của gradient oxy và nồng độ lactate (~10 mM) kích thích đại thực bào, nguyên bào sợi và tân tạo mạch máu."
           }
         ]
       },
@@ -930,6 +934,10 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Đo áp suất oxy qua da (TcPO₂) giúp sàng lọc bệnh nhân thiếu máu chi và dự đoán đối tượng đáp ứng với liệu pháp oxy cao áp (HBOT) trong vết thương mạn tính."
+          },
+          {
+            "type": "bullet",
+            "text": "Trước khi băng ép điều trị loét cẳng chân, bắt buộc đánh giá chỉ số tưới máu động mạch ngoại biên (như chỉ số cổ chân – cánh tay ABI) để loại trừ suy động mạch nặng."
           }
         ]
       }
@@ -960,7 +968,7 @@ window.BOOK_CHAPTERS = [
             "width": 557,
             "height": 365,
             "figureCode": "Hình 11.1",
-            "caption": "Biểu đồ phân bổ dinh dưỡng: vết thương được ưu tiên nhận dưỡng chất khi mất LBM < 10%; khi mất LBM > 10%, cơ thể dồn nguồn lực phục hồi khối cơ khiến tốc độ lành thương sụt giảm."
+            "caption": "HÌNH 11.1 Biểu đồ ưu tiên dinh dưỡng: vết thương được ưu tiên dưỡng chất khi mất khối lượng cơ nạc (LBM) dưới 10%; trên 10% tốc độ lành giảm rõ."
           },
           {
             "type": "callout",
@@ -1097,7 +1105,7 @@ window.BOOK_CHAPTERS = [
             "width": 482,
             "height": 794,
             "figureCode": "Hình 14.2",
-            "caption": "Cơ chế cắt lọc enzyme của collagenase: (A) tác động lên nút hoại tử, (B) cắt các bó collagen neo giữ tại ranh giới mô sống – mô chết, (C) bộc lộ nền mô hạt sạch hỗ trợ di chuyển biểu mô."
+            "caption": "HÌNH 14.2 Cơ chế cắt lọc enzyme collagenase: (A) loại bỏ nút hoại tử và (B) cắt các bó collagen biến tính tại ranh giới mô chết – mô sống."
           }
         ]
       },
@@ -1220,7 +1228,7 @@ window.BOOK_CHAPTERS = [
             "width": 682,
             "height": 434,
             "figureCode": "Hình 16.1",
-            "caption": "Sơ đồ giải phẫu mặt cắt các lớp da (biểu bì, trung bì nhú, trung bì lưới, mô dưới da) minh họa độ sâu lấy mảnh ghép da mỏng, trung bình, dày và toàn lớp."
+            "caption": "HÌNH 16.1 Sơ đồ độ dày mảnh ghép da tự thân: ghép da mỏng (STSG: mỏng 0,005–0,012, trung bình 0,012–0,018, dày 0,018–0,030 inch) so với ghép da dày (FTSG)."
           },
           {
             "type": "image",
@@ -1228,7 +1236,7 @@ window.BOOK_CHAPTERS = [
             "width": 682,
             "height": 475,
             "figureCode": "Hình 16.2",
-            "caption": "Minh họa kỹ thuật kinh điển lấy mảnh ghép da bằng dao bào (theo Davis, 1930) với mặt phẳng cắt qua lớp trung bì, giữ lại phần phụ da ở nơi cho để tự tái biểu bì."
+            "caption": "HÌNH 16.2 Bản vẽ minh họa phương pháp phổ biến để lấy mảnh ghép da. Được sao chép từ Davis, JS, Ann. Surg., 91, 633–635, 1930."
           }
         ]
       },
@@ -1292,7 +1300,7 @@ window.BOOK_CHAPTERS = [
             "width": 307,
             "height": 307,
             "figureCode": "Hình 16.3A",
-            "caption": "Nguyên bào sợi nuôi cấy chuyển gen đánh dấu β-galactosidase (nhuộm xanh lam) trước khi cấy ghép vào vết thương da toàn lớp trên mô hình lợn."
+            "caption": "HÌNH 16.3A Nguyên bào sợi nuôi cấy chuyển gen đánh dấu β-galactosidase trước khi cấy ghép vào vết thương toàn lớp ở lợn."
           },
           {
             "type": "image",
@@ -1300,7 +1308,7 @@ window.BOOK_CHAPTERS = [
             "width": 308,
             "height": 308,
             "figureCode": "Hình 16.3B",
-            "caption": "Mô học ngày thứ 4 sau ghép: các nguyên bào sợi chuyển gen màu xanh lam tích hợp sống sót vào trong lớp mô hạt (tân bì) của vết thương."
+            "caption": "HÌNH 16.3B Lát cắt mô học 4 ngày sau ghép cho thấy các nguyên bào sợi chuyển gen tích hợp vào lớp tân bì (mô hạt)."
           },
           {
             "type": "image",
@@ -1308,7 +1316,7 @@ window.BOOK_CHAPTERS = [
             "width": 308,
             "height": 308,
             "figureCode": "Hình 16.3C",
-            "caption": "Mặt cắt mô học ngày thứ 8 của vết thương chỉ ghép tế bào sừng nuôi cấy: hình thành các cụm tế bào sừng trong mô hạt nhưng lớp tân biểu bì còn mỏng."
+            "caption": "HÌNH 16.3C Lát cắt mô học 8 ngày sau ghép đơn độc tế bào sừng nuôi cấy cho thấy các cụm tế bào sừng trong mô hạt."
           },
           {
             "type": "image",
@@ -1316,7 +1324,7 @@ window.BOOK_CHAPTERS = [
             "width": 308,
             "height": 308,
             "figureCode": "Hình 16.3D",
-            "caption": "Vết thương được ghép kết hợp cả tế bào sừng và nguyên bào sợi: số lượng cụm tế bào sừng tăng rõ rệt, tái biểu bì diễn ra mạnh mẽ và lớp biểu bì mới dày hơn hẳn."
+            "caption": "HÌNH 16.3D Lát cắt mô học sau ghép kết hợp cả tế bào sừng và nguyên bào sợi: tăng số cụm tế bào sừng và lớp tân biểu bì dày hơn rõ rệt."
           }
         ]
       }
@@ -1375,7 +1383,7 @@ window.BOOK_CHAPTERS = [
             "width": 683,
             "height": 488,
             "figureCode": "Hình 18.1",
-            "caption": "Đo nhiệt độ bề mặt da bằng bức xạ hồng ngoại trước và sau mài da vi điểm, phản ánh mức độ đáp ứng sinh lý và tăng tưới máu bề mặt."
+            "caption": "HÌNH 18.1 Nhiệt ảnh hồng ngoại đo nhiệt độ bề mặt da trước và sau mài da vi điểm đánh giá đáp ứng sinh lý da."
           },
           {
             "type": "image",
@@ -1383,7 +1391,7 @@ window.BOOK_CHAPTERS = [
             "width": 457,
             "height": 367,
             "figureCode": "Hình 18.3",
-            "caption": "Đáp ứng lâm sàng ngay sau điều trị bằng laser Nd:YAG xung ngắn 1064 nm: đạt điểm cuối ban đỏ đồng đều mà không gây phồng rộp hay bóc tách biểu bì."
+            "caption": "HÌNH 18.3 Lâm sàng ngay sau điều trị laser Nd:YAG xung ngắn 1064 nm đạt điểm cuối ban đỏ nhẹ không phồng rộp."
           },
           {
             "type": "image",
@@ -1391,7 +1399,7 @@ window.BOOK_CHAPTERS = [
             "width": 457,
             "height": 464,
             "figureCode": "Hình 18.4",
-            "caption": "Ảnh tái tạo cấu hình bề mặt da 3D vùng quanh mắt trước điều trị thu được bằng hệ thống quang học PRIMOS (32 × 32 mm)."
+            "caption": "HÌNH 18.4 Đánh giá bề mặt vùng quanh mắt trước điều trị bằng hệ thống hình ảnh 3D PRIMOS (32 × 32 mm)."
           },
           {
             "type": "image",
@@ -1399,7 +1407,7 @@ window.BOOK_CHAPTERS = [
             "width": 433,
             "height": 416,
             "figureCode": "Hình 18.5",
-            "caption": "Phân tích 3D PRIMOS đánh giá sự thay đổi độ sâu nếp nhăn vùng quanh mắt sau 5 lần điều trị bằng laser Nd:YAG 1064 nm."
+            "caption": "HÌNH 18.5 Hình ảnh 3D PRIMOS đánh giá cải thiện cấu hình bề mặt và độ sâu nếp nhăn sau 5 lần điều trị laser Nd:YAG 1064 nm."
           }
         ]
       },
@@ -1422,7 +1430,7 @@ window.BOOK_CHAPTERS = [
             "width": 680,
             "height": 303,
             "figureCode": "Hình 18.9",
-            "caption": "Diễn tiến lâm sàng tái tạo biểu bì da mặt sau 3 lần chiếu laser CO₂ UltraPulse: từ nền da bóc tách ban đầu đến khi khép kín hoàn toàn bề mặt."
+            "caption": "HÌNH 18.9 Tái tạo biểu mô da mặt sau điều trị bằng ba lượt laser CO2 UltraPulse (trước, ngay sau và giai đoạn hồi phục)."
           },
           {
             "type": "image",
@@ -1430,7 +1438,7 @@ window.BOOK_CHAPTERS = [
             "width": 307,
             "height": 567,
             "figureCode": "Hình 18.10",
-            "caption": "Mô học da sau laser CO₂ UltraPulse (3 lần chiếu, 300 mJ): (a) ngay sau thủ thuật mất toàn bộ biểu bì, (b–c) các giai đoạn tái phân tầng biểu bì mới từ ngày 3 đến ngày 5."
+            "caption": "HÌNH 18.10 Mô học da sau thủ thuật laser CO2 UltraPulse (a–c) cho thấy quá trình tái biểu mô hóa hoàn tất quanh ngày thứ 5."
           }
         ]
       },

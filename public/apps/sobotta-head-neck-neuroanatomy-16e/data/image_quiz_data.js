@@ -1,1 +1,291 @@
-window.IMAGE_QUIZ_DATA = [{"id": "spot_1", "chapter": "1", "imageFile": "img_004.jpg", "originalFigureCode": "Hình tr.16", "pageRef": "tr.16", "clinicalStem": "Sinh viên y khoa thực hành định khu các vùng bề mặt đầu – mặt – cổ nhìn thẳng trước khi khám thần kinh sọ và hạch cổ.", "question": "Các ranh giới bề mặt trong hình phân chia trực tiếp nhóm vùng giải phẫu nào sau đây?", "morphologicalClues": "Minh họa mặt trước vùng đầu – cổ với các vùng trán, ổ mắt, gò má, mũi, miệng, cằm cùng tam giác dưới hàm và tam giác cảnh.", "options": ["Các bó chất trắng liên hợp bán cầu đại não", "Hệ thống xoang tĩnh mạch màng cứng nhìn từ trên xuống", "Chuỗi xương con trong hòm nhĩ tai giữa", "Các vùng định khu bề mặt mặt trước đầu và tam giác cổ (Regio facialis & Trigonum colli)"], "correctIndex": 3, "explanation": "Hình tr.16 trình bày bản đồ phân vùng bề mặt đầu – mặt – cổ phía trước (Regio frontalis, orbitalis, buccalis, mentalis, Trigonum submandibulare, Trigonum caroticum).", "followUpQuestion": "Ba mốc giải phẫu nào đánh dấu ranh giới giữa vùng đầu và vùng cổ từ sau ra trước?", "followUpAnswer": "Protuberantia occipitalis externa → nền tai → Mandibula."}, {"id": "spot_2", "chapter": "1", "imageFile": "img_007.jpg", "originalFigureCode": "Hình tr.20", "pageRef": "tr.20", "clinicalStem": "Bác sĩ thẩm mỹ và phẫu thuật tạo hình đánh giá các nếp nhăn động học và túi mỡ vùng mặt trước khi lập kế hoạch trẻ hóa mô mềm.", "question": "Cặp cấu trúc nào được nhận diện rõ trên bản đồ nếp nhăn và túi mỡ vùng mặt giữa – dưới trong hình?", "morphologicalClues": "Đánh dấu vùng rãnh lệ (tear trough), vết chân chim, rãnh mũi – má (nasolabial fold) và nếp cằm – môi (labiomental fold).", "options": ["Các sụn thanh quản và vòng sụn khí quản", "Hệ thống mạch máu đáy mắt qua soi đèn khe", "Các đường khớp vòm sọ và thóp trước ở trẻ sơ sinh", "Túi mỡ mí dưới, rãnh lệ, rãnh mũi – má và nếp gấp marionette/cằm – môi"], "correctIndex": 3, "explanation": "Hình tr.20 mô tả các khoang mỡ sa (brow/lower eyelid fat prolapse) và các nếp nhăn vùng mặt như crow's feet, tear trough, nasolabial fold, marionette fold và labiomental fold.", "followUpQuestion": "Đặc điểm bám tận của các cơ bám da mặt giải thích vì sao chúng tạo nên các nếp nhăn động này?", "followUpAnswer": "Cơ bám da mặt không có mạc riêng mà bám trực tiếp vào da vùng đầu mặt."}, {"id": "spot_3", "chapter": "2", "imageFile": "img_008.jpg", "originalFigureCode": "Hình tr.34", "pageRef": "tr.34", "clinicalStem": "Bác sĩ nhi khoa khám hộp sọ một trẻ sơ sinh đủ tháng để đánh giá đường khớp sọ và độ căng của thóp.", "question": "Cấu trúc màng hình thoi nằm tại giao điểm Sutura coronalis và Sutura frontalis trên đỉnh sọ trong hình là gì?", "morphologicalClues": "Hộp sọ sơ sinh chưa cốt hóa hoàn toàn các đường khớp, thấy rõ khoảng màng lớn phía trước đỉnh đầu và mầm răng sữa trong xương hàm.", "options": ["Khe ổ mắt trên (Fissura orbitalis superior)", "Thóp trước (Fonticulus anterior)", "Lỗ tĩnh mạch cảnh (Foramen jugulare)", "Mảnh sàng xương sàng (Lamina cribrosa)"], "correctIndex": 1, "explanation": "Hình tr.34 minh họa hộp sọ trẻ sơ sinh với Fonticulus anterior nằm tại nơi gặp nhau của Sutura coronalis và đường khớp trán.", "followUpQuestion": "Ý nghĩa lâm sàng của việc khám thóp trước ở trẻ nhỏ là gì?", "followUpAnswer": "Đánh giá tình trạng mất nước (thóp lõm), tăng áp lực nội sọ (thóp phồng) và tiến trình đóng thóp."}, {"id": "spot_4", "chapter": "2", "imageFile": "img_009.jpg", "originalFigureCode": "Hình tr.51", "pageRef": "tr.51", "clinicalStem": "Bác sĩ răng hàm mặt cần xác định mốc xương ở mặt trong ngành hàm dưới để thực hiện gây tê vùng trước khi nhổ răng hàm lớn.", "question": "Mảnh xương nhỏ che phủ lỗ hàm dưới và rãnh chạy chéo xuống dưới ra trước ngay bên dưới nó tương ứng với cấu trúc nào?", "morphologicalClues": "Mặt trong xương hàm dưới cho thấy Lingula mandibulae, Sulcus mylohyoideus, Linea mylohyoidea, Fovea sublingualis và Fossa digastrica.", "options": ["Crista galli và Lamina cribrosa", "Lingula mandibulae và Sulcus mylohyoideus", "Processus styloideus và Canalis caroticus", "Tuberculum articulare và Fossa mandibularis"], "correctIndex": 1, "explanation": "Hình tr.51 thể hiện mặt trong xương hàm dưới với Lingula mandibulae (mốc gây tê N. alveolaris inferior) và rãnh hàm – móng (Sulcus mylohyoideus).", "followUpQuestion": "Tuyến nước bọt nào nằm áp sát hố dưới lưỡi (Fovea sublingualis) phía trên đường hàm – móng?", "followUpAnswer": "Tuyến nước bọt dưới lưỡi (Glandula sublingualis)."}, {"id": "spot_5", "chapter": "3", "imageFile": "img_011.jpg", "originalFigureCode": "Hình tr.78", "pageRef": "tr.78", "clinicalStem": "Phẫu thuật viên đầu cổ đánh giá bản đồ hạch bạch huyết vùng cổ bên trước khi phẫu tích khối u vùng hầu – thanh quản.", "question": "Dây thần kinh sọ nào chạy chéo qua vùng cổ bên giữa cơ ức đòn chũm và cơ thang trong mối liên hệ mật thiết với chuỗi hạch trên hình?", "morphologicalClues": "Cho thấy nhóm hạch cổ bên sâu trên/dưới, M. sternocleidomastoideus, M. trapezius, M. levator scapulae, M. scalenus và Plexus brachialis.", "options": ["N. trochlearis [IV]", "N. accessorius [XI]", "N. abducens [VI]", "N. olfactorius [I]"], "correctIndex": 1, "explanation": "Hình tr.78 minh họa hệ bạch huyết vùng cổ bên cùng đường đi nông của N. accessorius [XI] hướng về cơ thang.", "followUpQuestion": "Tổn thương dây thần kinh này khi sinh thiết hạch cổ bên sẽ gây yếu động tác nào?", "followUpAnswer": "Yếu động tác nhún vai và dạng tay quá 90 độ do liệt cơ thang (M. trapezius)."}, {"id": "spot_6", "chapter": "4", "imageFile": "img_012.jpg", "originalFigureCode": "Hình tr.87", "pageRef": "tr.87", "clinicalStem": "Bác sĩ tai mũi họng đối chiếu phim cắt lớp vùng mặt với sơ đồ giải phẫu các khoang chứa khí quanh hốc mũi.", "question": "Các khoang khí đôi nằm trong xương trán và xương hàm trên ở phía ngoài hốc mũi trong hình là cấu trúc nào?", "morphologicalClues": "Hình đứng ngang vùng mũi – hàm cho thấy hốc mũi ở giữa, hai ổ mắt hai bên, các xoang trán phía trên và xoang hàm phía dưới ổ mắt.", "options": ["Ventriculi laterales và Ventriculus tertius", "Sinus frontales và Sinus maxillares", "Spatium retropharyngeum và Spatium oesophagotracheale", "Cavitas tympani và Cellulae mastoideae"], "correctIndex": 1, "explanation": "Hình tr.87 thể hiện vị trí tương quan của Sinus frontales (trên) và Sinus maxillares (dưới ổ mắt) so với vách mũi và ổ mắt.", "followUpQuestion": "Vì sao viêm xoang hàm trên dễ ứ dịch ở tư thế đứng?", "followUpAnswer": "Vì lỗ đổ Hiatus maxillaris nằm ở vị trí cao trên thành trong của xoang."}, {"id": "spot_7", "chapter": "5", "imageFile": "img_015.jpg", "originalFigureCode": "Hình tr.117", "pageRef": "tr.117", "clinicalStem": "Sinh viên phẫu tích vùng cổ trên – sàn miệng từ dưới nhìn lên để xác định các cơ nâng đỡ xương móng.", "question": "Cặp cơ nào tạo nên tầng nâng đỡ chính của sàn miệng (hoành miệng) và cơ có gân trung gian xuyên qua dây chằng giữ vào xương móng?", "morphologicalClues": "Thấy rõ đường đan giữa (raphe mylohyoidea), M. mylohyoideus, hai bụng M. digastricus với gân trung gian bám xương móng và M. stylohyoideus.", "options": ["M. sternocleidomastoideus và M. trapezius", "M. tensor tympani và M. stapedius", "M. rectus superior và M. obliquus inferior", "M. mylohyoideus và M. digastricus (với Ansa tendinis bám Os hyoideum)"], "correctIndex": 3, "explanation": "Hình tr.117 minh họa sàn miệng nhìn từ dưới với M. mylohyoideus, M. digastricus (Venter anterior/posterior) và M. stylohyoideus bám vào Os hyoideum.", "followUpQuestion": "Bụng trước và bụng sau cơ nhị thân được chi phối bởi hai dây thần kinh sọ nào?", "followUpAnswer": "Bụng trước do nhánh V3 (N. mylohyoideus), bụng sau do N. facialis [VII]."}, {"id": "spot_8", "chapter": "5", "imageFile": "img_016.jpg", "originalFigureCode": "Hình tr.128", "pageRef": "tr.128", "clinicalStem": "Một sơ đồ thần kinh tự chủ vùng đầu mặt mô tả đường đi các sợi phó giao cảm đến các tuyến ngoại tiết.", "question": "Ba hạch phó giao cảm trung gian chi phối tuyến lệ, đồng tử và tuyến dưới hàm/dưới lưỡi được thể hiện trong sơ đồ gồm những hạch nào?", "morphologicalClues": "Thấy rõ Glandula lacrimalis, Ganglion ciliare (nhận nhánh từ N. III), Ganglion pterygopalatinum và Ganglion submandibulare/sublinguale.", "options": ["Hạch cổ trên, hạch sao và hạch tạng", "Hạch xoắn ốc tai và hạch tiền đình", "Ganglion ciliare, Ganglion pterygopalatinum và Ganglion submandibulare", "Nhân đỏ, nhân đuôi và bèo sẫm"], "correctIndex": 2, "explanation": "Hình tr.128 hệ thống hóa các đường phó giao cảm vùng đầu: N. III → Ganglion ciliare; N. VII (petrosus major) → Ganglion pterygopalatinum (tuyến lệ/khẩu cái); N. VII (chorda tympani) → Ganglion submandibulare (tuyến nước bọt).", "followUpQuestion": "Tổn thương N. petrosus major gây biểu hiện lâm sàng gì ở mắt?", "followUpAnswer": "Giảm hoặc mất tiết nước mắt (khô mắt) cùng bên."}, {"id": "spot_9", "chapter": "6", "imageFile": "img_018.jpg", "originalFigureCode": "Hình tr.153", "pageRef": "tr.153", "clinicalStem": "Bác sĩ nhãn khoa xem thiết đồ đứng ngang qua ổ mắt để đánh giá chấn thương vỡ sàn ổ mắt và kẹt cơ vận nhãn.", "question": "Cơ vận nhãn nào nằm sát ngay phía trên thành dưới ổ mắt (trần xoang hàm trên), dễ bị kẹt nhất trong vỡ sàn ổ mắt kiểu blow-out?", "morphologicalClues": "Thiết đồ đứng ngang ổ mắt thấy Periorbita, M. levator palpebrae superioris, các cơ thẳng quanh nhãn cầu, Fissura orbitalis inferior và Sinus maxillaris ngay bên dưới.", "options": ["M. rectus inferior", "M. obliquus superior", "M. levator palpebrae superioris", "M. rectus lateralis"], "correctIndex": 0, "explanation": "Hình tr.153 cho thấy M. rectus inferior nằm ngay trên sàn ổ mắt, ngăn cách với Sinus maxillaris chỉ bởi tấm xương mỏng.", "followUpQuestion": "Khe xương nào nằm ở góc ngoài – dưới ổ mắt nối ổ mắt với hố dưới thái dương trên thiết đồ này?", "followUpAnswer": "Fissura orbitalis inferior."}, {"id": "spot_10", "chapter": "7", "imageFile": "img_021.jpg", "originalFigureCode": "Hình tr.188", "pageRef": "tr.188", "clinicalStem": "Bác sĩ tai mũi họng giải thích cơ chế dẫn truyền rung động âm thanh từ màng nhĩ vào cửa sổ bầu dục trên thiết đồ hòm nhĩ.", "question": "Chuỗi ba xương con và dây thần kinh đi ngang qua phần trên hòm nhĩ trong hình gồm những thành phần nào?", "morphologicalClues": "Thấy Membrana tympanica với Umbo, Caput mallei, Corpus incudis, Stapes, các dây chằng búa trên/ngoài và Chorda tympani.", "options": ["N. opticus, N. oculomotorius và N. trochlearis", "Cartilago thyroidea, cricoidea và arytenoidea", "Cochlea, Canales semicirculares và Utriculus", "Malleus, Incus, Stapes và Chorda tympani"], "correctIndex": 3, "explanation": "Hình tr.188 minh họa đầy đủ hòm nhĩ với chuỗi xương con (Malleus, Incus, Stapes) và dây thừng nhĩ (Chorda tympani).", "followUpQuestion": "Tổn thương Chorda tympani khi phẫu thuật tai giữa gây rối loạn gì?", "followUpAnswer": "Mất hoặc giảm vị giác 2/3 trước lưỡi cùng bên và giảm tiết nước bọt tuyến dưới hàm/lưỡi."}, {"id": "spot_11", "chapter": "8", "imageFile": "img_024.jpg", "originalFigureCode": "Hình tr.225", "pageRef": "tr.225", "clinicalStem": "Bác sĩ cấp cứu đối chiếu thiết đồ đứng dọc giữa vùng cổ để xác định các khoang mạc cổ và mốc mở đường thở khẩn cấp.", "question": "Khoang liên kết nằm giữa thành sau hầu/thực quản và lá trước cột sống mạc cổ, thông trực tiếp xuống trung thất trên hình là gì?", "morphologicalClues": "Thiết đồ đứng dọc giữa vùng hầu – thanh quản – khí quản cho thấy Cartilago thyroidea, Cartilago cricoidea, Lig. cricothyroideum medianum, tuyến giáp và Spatium retropharyngeum.", "options": ["Ventriculus quartus", "Cavitas tympani", "Fossa infratemporalis", "Spatium retropharyngeum"], "correctIndex": 3, "explanation": "Hình tr.225 thể hiện rõ Spatium retropharyngeum nằm giữa hầu và Lamina prevertebralis mạc cổ, cùng các mốc thanh quản như Lig. cricothyroideum medianum.", "followUpQuestion": "Vì sao nhiễm trùng khoang sau hầu là cấp cứu ngoại khoa nguy hiểm?", "followUpAnswer": "Vì mủ có thể trượt dọc theo khoang này xuống trung thất gây viêm trung thất tử vong cao."}, {"id": "spot_12", "chapter": "8", "imageFile": "img_026.jpg", "originalFigureCode": "Hình tr.256", "pageRef": "tr.256", "clinicalStem": "Phẫu thuật viên mạch máu bộc lộ bó mạch – thần kinh cổ bên trong tam giác cảnh để thực hiện phẫu thuật bóc tách nội mạc động mạch cảnh.", "question": "Ba cấu trúc chính hợp thành bao cảnh (Vagina carotica) cùng dây thần kinh đi bắt chéo phía trên chỗ chia đôi cảnh trong hình là gì?", "morphologicalClues": "Nhìn thấy A. carotis communis chia đôi thành A. carotis interna và externa, V. jugularis interna, N. vagus [X] và N. hypoglossus [XII] vắt ngang phía trên.", "options": ["Động mạch cảnh chung/trong (A. carotis communis/interna), tĩnh mạch cảnh trong (V. jugularis interna), dây X (N. vagus) và dây XII (N. hypoglossus) phía trên", "A. meningea media, Sinus cavernosus và N. opticus", "A. vertebralis, V. azygos và N. phrenicus đơn độc", "A. spinalis anterior và N. accessorius"], "correctIndex": 0, "explanation": "Hình tr.256 minh họa vùng cổ bên với trục mạch cảnh (A. carotis communis/interna/externa, V. jugularis interna), N. vagus [X] và N. hypoglossus [XII] đi ngang phía trên.", "followUpQuestion": "Cơ quan thụ thể hóa học nằm ngay tại chạc chia đôi động mạch cảnh tên là gì?", "followUpAnswer": "Tiểu thể cảnh (Glomus caroticum)."}, {"id": "spot_13", "chapter": "9", "imageFile": "img_028.jpg", "originalFigureCode": "Hình tr.285", "pageRef": "tr.285", "clinicalStem": "Bác sĩ thần kinh định vị tổn thương vỏ não trên bề mặt lồi ngoài bán cầu đại não ở bệnh nhân liệt nửa người đối bên.", "question": "Hồi não nằm ngay phía trước rãnh trung tâm (Sulcus centralis) phụ trách vận động tự ý sơ cấp trong hình là hồi nào?", "morphologicalClues": "Mặt ngoài bán cầu đại não với Sulcus precentralis, Gyrus precentralis, Sulcus centralis, Gyrus postcentralis và Sulcus lateralis.", "options": ["Gyrus precentralis (vùng Brodmann 4)", "Gyrus postcentralis", "Gyrus temporalis inferior", "Gyrus dentatus"], "correctIndex": 0, "explanation": "Hình tr.285 thể hiện rõ Gyrus precentralis nằm ngay trước Sulcus centralis, là vỏ não vận động sơ cấp (MI).", "followUpQuestion": "Tổn thương Gyrus precentralis bên trái sẽ gây liệt vận động ở nửa người bên nào?", "followUpAnswer": "Nửa người bên phải (đối bên) do bó vỏ – tủy bắt chéo tháp ở hành não."}, {"id": "spot_14", "chapter": "9", "imageFile": "img_029.jpg", "originalFigureCode": "Hình tr.298", "pageRef": "tr.298", "clinicalStem": "Bác sĩ chẩn đoán hình ảnh đối chiếu sơ đồ không gian 3D của hệ thống chứa dịch não tủy bên trong não bộ.", "question": "Lỗ thông dẫn dịch não tủy trực tiếp từ mỗi não thất bên vào não thất ba trên sơ đồ là cấu trúc nào?", "morphologicalClues": "Mô hình 3D hệ thống não thất gồm Cornu frontale/temporale não thất bên, Foramen interventriculare, Ventriculus tertius và Ventriculus quartus.", "options": ["Foramen magnum", "Foramen interventriculare (lỗ Monro)", "Porus acusticus internus", "Foramen jugulare"], "correctIndex": 1, "explanation": "Hình tr.298 minh họa cấu trúc 3D hệ thống não thất với Foramen interventriculare nối não thất bên và não thất III.", "followUpQuestion": "Tắc nghẽn lỗ gian não thất một bên sẽ gây giãn não thất nào?", "followUpAnswer": "Giãn não thất bên cùng bên (não úng thủy khu trú)."}, {"id": "spot_15", "chapter": "12", "imageFile": "img_039.jpg", "originalFigureCode": "Hình tr.422", "pageRef": "tr.422", "clinicalStem": "Sinh viên thần kinh học phân tích vị trí các bó dẫn truyền vận động xuống trên thiết đồ cắt ngang tủy sống.", "question": "Bó vận động tháp chính và các bó ngoại tháp đi xuống ở thừng bên – thừng trước tủy sống trên hình gồm những bó nào?", "morphologicalClues": "Thiết đồ tủy sống đánh dấu Tractus corticospinalis lateralis/anterior, Tractus rubrospinalis, Tractus vestibulospinalis lateralis, Tractus reticulospinalis và Tractus tectospinalis.", "options": ["Bó vỏ – tủy bên/trước (Tractus corticospinalis lateralis/anterior) cùng bó đỏ – tủy, tiền đình – tủy, lưới – tủy và mái – tủy", "Tractus perforans, Alveus và Fimbria hippocampi", "N. petrosus major và Chorda tympani", "Fila olfactoria và Tractus retinohypothalamicus"], "correctIndex": 0, "explanation": "Hình tr.422 định vị các bó vận động tháp (corticospinalis lateralis/anterior) và ngoại tháp (rubrospinalis, vestibulospinalis lateralis, reticulospinalis, tectospinalis) trên cắt ngang tủy sống.", "followUpQuestion": "Trong hội chứng động mạch tủy sống trước, bó nào ở thừng sau vẫn được bảo tồn?", "followUpAnswer": "Cột sau (bó thon và bó chêm) dẫn truyền cảm giác xúc giác tinh tế và vị thế khớp."}];
+window.IMAGE_QUIZ_DATA = [
+  {
+    "id": "spot_1",
+    "chapter": 1,
+    "imageFile": "img_004.jpg",
+    "question": "Khi tiêm chất làm đầy (filler) hoặc gây tê vùng giữa mặt tại khu vực rãnh mũi – má trên hình, bác sĩ cần đặc biệt tránh chọc vào nhánh động mạch nông nào đi dọc rãnh này để ngăn biến chứng tắc mạch võng mạc?",
+    "options": [
+      "Động mạch thái dương nông",
+      "Động mạch chẩm",
+      "Động mạch mặt và nhánh tận động mạch góc (A. angularis)",
+      "Động mạch màng não giữa"
+    ],
+    "correctIndex": 2,
+    "explanation": "Động mạch mặt đi chéo lên từ bờ dưới xương hàm dưới qua rãnh mũi – má để trở thành động mạch góc ở góc trong mắt, nối thông với động mạch mắt (nhánh động mạch cảnh trong). Tiêm nhầm vào lòng mạch vùng này có thể gây thuyên tắc ngược dòng dẫn đến mù lòa.",
+    "morphologicalClues": "Hình minh họa định khu bề mặt mặt trước vùng đầu – cổ, nhấn mạnh ranh giới giữa vùng mũi, má, ổ mắt và miệng.",
+    "clinicalStem": "Khi tiêm chất làm đầy (filler) hoặc gây tê vùng giữa mặt tại khu vực rãnh mũi – má trên hình, bác sĩ cần đặc biệt tránh chọc vào nhánh động mạch nông nào đi dọc rãnh này để ngăn biến chứng tắc mạch võng mạc?",
+    "correctAnswer": "Động mạch mặt và nhánh tận động mạch góc (A. angularis)"
+  },
+  {
+    "id": "spot_2",
+    "chapter": 1,
+    "imageFile": "img_007.jpg",
+    "question": "Sự xuất hiện của các nếp nhăn chân chim quanh đuôi mắt và sa túi mỡ mi dưới trên bản đồ lão hóa vùng mặt liên quan trực tiếp đến hoạt động co kéo lặp đi lặp lại của cơ bám da nào?",
+    "options": [
+      "Cơ vòng mắt (M. orbicularis oculi)",
+      "Cơ cắn (M. masseter)",
+      "Cơ thái dương (M. temporalis)",
+      "Cơ chân bướm ngoài"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phần ổ mắt của cơ vòng mắt co kéo liên tục khi nheo mắt hoặc cười tạo nên các nếp chân chim lan tỏa ở góc ngoài mắt; đồng thời sự suy yếu vách ổ mắt làm túi mỡ mi dưới thoát vị gây bọng mắt và làm sâu rãnh lệ.",
+    "morphologicalClues": "Bản đồ nếp nhăn và khoang mỡ nông vùng mặt giữa – trên cho thấy các đường nếp động quanh ổ mắt và rãnh dưới mi.",
+    "clinicalStem": "Sự xuất hiện của các nếp nhăn chân chim quanh đuôi mắt và sa túi mỡ mi dưới trên bản đồ lão hóa vùng mặt liên quan trực tiếp đến hoạt động co kéo lặp đi lặp lại của cơ bám da nào?",
+    "correctAnswer": "Cơ vòng mắt (M. orbicularis oculi)"
+  },
+  {
+    "id": "spot_3",
+    "chapter": 2,
+    "imageFile": "img_008.jpg",
+    "question": "Ở trẻ sơ sinh, khoảng màng hình thoi tại đỉnh vòm sọ trên hình thường cốt hóa khép kín hoàn toàn vào độ tuổi nào, và dấu hiệu phồng căng bất thường của nó gợi ý tình trạng gì?",
+    "options": [
+      "Khép kín lúc 2 tháng tuổi; gợi ý mất nước nặng",
+      "Khép kín khoảng 12–18 tháng tuổi; gợi ý tăng áp lực nội sọ",
+      "Khép kín lúc 6 tuổi; gợi ý gãy nền sọ trước",
+      "Không bao giờ cốt hóa; gợi ý thoát vị màng não tủy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thóp trước thường đóng muộn nhất vào khoảng 12–18 tháng tuổi. Thóp phồng căng kèm thóp đập mạnh là dấu hiệu kinh điển của tăng áp lực nội sọ (viêm màng não, não úng thủy), trái ngược với thóp lõm trong mất nước.",
+    "morphologicalClues": "Hộp sọ trẻ sơ sinh chưa cốt hóa hoàn toàn các đường khớp vòm sọ, lộ rõ khoảng màng rộng ở vùng trán – đỉnh.",
+    "clinicalStem": "Ở trẻ sơ sinh, khoảng màng hình thoi tại đỉnh vòm sọ trên hình thường cốt hóa khép kín hoàn toàn vào độ tuổi nào, và dấu hiệu phồng căng bất thường của nó gợi ý tình trạng gì?",
+    "correctAnswer": "Khép kín khoảng 12–18 tháng tuổi; gợi ý tăng áp lực nội sọ"
+  },
+  {
+    "id": "spot_4",
+    "chapter": 2,
+    "imageFile": "img_009.jpg",
+    "question": "Khi thực hiện thủ thuật gây tê gai Spix (gây tê thần kinh huyệt răng dưới) tại mặt trong ngành lên xương hàm dưới như trong hình, đầu kim cần hướng vào ngay phía trên cấu trúc xương nhô lên ở bờ trước lỗ hàm dưới để phong bế dây thần kinh nào?",
+    "options": [
+      "Dây thần kinh thiệt hầu (IX)",
+      "Dây thần kinh mặt (VII) đoạn ngoài sọ",
+      "Dây thần kinh hạ thiệt (XII)",
+      "Nhánh hàm dưới dây thần kinh sinh ba (V3) trước khi chui vào ống hàm dưới"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gai Spix (lưỡi hàm dưới) là mốc giải phẫu che chở phía trước lỗ hàm dưới — nơi thần kinh và mạch máu huyệt răng dưới (nhánh của V3) đi vào ống hàm dưới để chi phối cảm giác toàn bộ cung răng hàm dưới cùng bên.",
+    "morphologicalClues": "Mặt trong thân và ngành xương hàm dưới với lỗ hàm dưới, rãnh chạy chéo xuống dưới ra trước và các hố tuyến nước bọt.",
+    "clinicalStem": "Khi thực hiện thủ thuật gây tê gai Spix (gây tê thần kinh huyệt răng dưới) tại mặt trong ngành lên xương hàm dưới như trong hình, đầu kim cần hướng vào ngay phía trên cấu trúc xương nhô lên ở bờ trước lỗ hàm dưới để phong bế dây thần kinh nào?",
+    "correctAnswer": "Nhánh hàm dưới dây thần kinh sinh ba (V3) trước khi chui vào ống hàm dưới"
+  },
+  {
+    "id": "spot_5",
+    "chapter": 3,
+    "imageFile": "img_011.jpg",
+    "question": "Trong phẫu thuật nạo vét hạch cổ bên dọc chuỗi hạch trong hình, tổn thương dây thần kinh đi chéo nông qua tam giác cổ sau sẽ gây hội chứng lâm sàng đặc trưng nào?",
+    "options": [
+      "Mất cảm giác nửa mặt cùng bên",
+      "Sụp mi và co đồng tử",
+      "Yếu xoay đầu sang bên đối diện, xệ vai và hạn chế dạng cánh tay quá 90°",
+      "Khàn tiếng và mất phản xạ nôn"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dây thần kinh phụ (XI) chạy nông qua tam giác cổ sau rất dễ bị tổn thương khi sinh thiết hoặc nạo vét hạch cổ nhóm V, gây liệt cơ ức đòn chũm (yếu xoay cằm sang bên đối diện) và cơ thang (xệ vai, không nâng vai hoặc dạng tay quá ngang vai được).",
+    "morphologicalClues": "Vùng cổ bên cho thấy chuỗi hạch cổ sâu nằm dọc giữa hai cơ lớn của cổ và vùng vai.",
+    "clinicalStem": "Trong phẫu thuật nạo vét hạch cổ bên dọc chuỗi hạch trong hình, tổn thương dây thần kinh đi chéo nông qua tam giác cổ sau sẽ gây hội chứng lâm sàng đặc trưng nào?",
+    "correctAnswer": "Yếu xoay đầu sang bên đối diện, xệ vai và hạn chế dạng cánh tay quá 90°"
+  },
+  {
+    "id": "spot_6",
+    "chapter": 4,
+    "imageFile": "img_012.jpg",
+    "question": "Trên lát cắt đứng ngang vùng hàm mặt trong hình, lỗ thông tự nhiên của xoang hàm trên đổ vào ngách mũi giữa nằm ở vị trí cao gần trần xoang; đặc điểm giải phẫu này gây ra hệ quả lâm sàng gì khi viêm xoang?",
+    "options": [
+      "Dịch mủ dễ dàng thoát lưu theo trọng lực khi đứng thẳng",
+      "Dịch tiết dễ ứ đọng trong lòng xoang vì lỗ thông nằm cao hơn đáy xoang",
+      "Viêm xoang hàm luôn lan trực tiếp vào não thất bên",
+      "Xoang hàm chỉ thông với ngách mũi dưới qua ống lệ mũi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Khác với xoang trán có ống dẫn lưu đi xuống, lỗ thông xoang hàm nằm ở phần cao thành trong (đổ vào khe bán nguyệt ở ngách mũi giữa), cao hơn hẳn đáy xoang. Vì vậy dịch viêm phải nhờ hoạt động lông chuyển đẩy ngược lên và rất dễ ứ đọng gây viêm xoang mạn.",
+    "morphologicalClues": "Thiết đồ đứng ngang qua hốc mũi, hai ổ mắt và các xoang cạnh mũi hai bên.",
+    "clinicalStem": "Trên lát cắt đứng ngang vùng hàm mặt trong hình, lỗ thông tự nhiên của xoang hàm trên đổ vào ngách mũi giữa nằm ở vị trí cao gần trần xoang; đặc điểm giải phẫu này gây ra hệ quả lâm sàng gì khi viêm xoang?",
+    "correctAnswer": "Dịch tiết dễ ứ đọng trong lòng xoang vì lỗ thông nằm cao hơn đáy xoang"
+  },
+  {
+    "id": "spot_7",
+    "chapter": 5,
+    "imageFile": "img_015.jpg",
+    "question": "Hoành cơ sàn miệng trong hình đóng vai trò ranh giới giải phẫu quan trọng trong nhiễm trùng răng hàm dưới (như áp xe Ludwig): khi ổ nhiễm trùng từ chân răng hàm lớn dưới xuyên qua vỏ xương trên đường bám của cơ này, mủ sẽ lan vào khoang nào?",
+    "options": [
+      "Khoang dưới lưỡi — đẩy lưỡi lên cao ra sau gây tắc nghẽn đường thở",
+      "Khoang ngoài màng cứng sọ",
+      "Khoang màng phổi bên phải",
+      "Hòm nhĩ tai giữa"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cơ hàm – móng (M. mylohyoideus) ngăn cách khoang dưới lưỡi (phía trên) và khoang dưới hàm (phía dưới). Chân các răng hàm trước nằm trên đường hàm – móng nên nhiễm trùng đổ vào khoang dưới lưỡi; viêm tấy lan tỏa sàn miệng (Ludwig's angina) đẩy lưỡi lên trên và ra sau gây ngạt thở cấp.",
+    "morphologicalClues": "Hình nhìn từ dưới lên cho thấy tầng cơ dẹt tạo nên sàn miệng cùng cặp cơ hai bụng bám vào xương móng.",
+    "clinicalStem": "Hoành cơ sàn miệng trong hình đóng vai trò ranh giới giải phẫu quan trọng trong nhiễm trùng răng hàm dưới (như áp xe Ludwig): khi ổ nhiễm trùng từ chân răng hàm lớn dưới xuyên qua vỏ xương trên đường bám của cơ này, mủ sẽ lan vào khoang nào?",
+    "correctAnswer": "Khoang dưới lưỡi — đẩy lưỡi lên cao ra sau gây tắc nghẽn đường thở"
+  },
+  {
+    "id": "spot_8",
+    "chapter": 5,
+    "imageFile": "img_016.jpg",
+    "question": "Trong sơ đồ dẫn truyền phó giao cảm vùng đầu mặt, nếu bệnh nhân bị tổn thương dây thần kinh mặt (VII) đoạn gần ngay trước hạch gối (ảnh hưởng nhánh đá lớn đi tới hạch chân bướm – khẩu cái), triệu chứng đặc trưng nào sẽ xuất hiện cùng bên?",
+    "options": [
+      "Mất hoàn toàn vị giác 1/3 sau lưỡi",
+      "Sụp mi nặng và giãn đồng tử tối đa",
+      "Khô mắt (giảm hoặc mất tiết nước mắt phản xạ) cùng bên",
+      "Liệt cơ nhai và lệch hàm khi há miệng"
+    ],
+    "correctIndex": 2,
+    "explanation": "Các sợi phó giao cảm trước hạch chi phối tuyến lệ tách khỏi dây VII tại hạch gối để đi theo dây thần kinh đá lớn tới hạch chân bướm – khẩu cái. Do đó tổn thương dây VII đoạn gần trước hạch gối gây khô mắt cùng bên, trong khi tổn thương xa hơn lỗ trâm – chũm vẫn còn bảo tồn tiết nước mắt.",
+    "morphologicalClues": "Sơ đồ đường đi của các hạch tự chủ ngoại biên liên kết với tuyến lệ, đồng tử và các tuyến nước bọt.",
+    "clinicalStem": "Trong sơ đồ dẫn truyền phó giao cảm vùng đầu mặt, nếu bệnh nhân bị tổn thương dây thần kinh mặt (VII) đoạn gần ngay trước hạch gối (ảnh hưởng nhánh đá lớn đi tới hạch chân bướm – khẩu cái), triệu chứng đặc trưng nào sẽ xuất hiện cùng bên?",
+    "correctAnswer": "Khô mắt (giảm hoặc mất tiết nước mắt phản xạ) cùng bên"
+  },
+  {
+    "id": "spot_9",
+    "chapter": 6,
+    "imageFile": "img_018.jpg",
+    "question": "Trong chấn thương đụng dập trực tiếp vào nhãn cầu gây gãy vỡ sàn ổ mắt kiểu blow-out trên thiết đồ đứng dọc nhìn từ bên này, bộ triệu chứng lâm sàng điển hình nhất do kẹt mô mềm xuống xoang hàm là gì?",
+    "options": [
+      "Song thị khi nhìn lên trên kèm tê bì vùng má – môi trên cùng bên",
+      "Mất khứu giác hoàn toàn và chảy dịch não tủy qua ống tai ngoài",
+      "Liệt toàn bộ các cơ biểu cảm nửa mặt cùng bên",
+      "Co đồng tử, sụp mi nhẹ và mất tiết mồ hôi nửa mặt"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sàn ổ mắt mỏng nằm ngay trên trần xoang hàm trên; khi vỡ blow-out sẽ kẹt cơ thẳng dưới và mô mỡ khiến bệnh nhân hạn chế liếc lên (song thị đứng), đồng thời làm tổn thương thần kinh dưới ổ mắt đi sát sàn ổ mắt gây tê bì má và môi trên cùng bên.",
+    "morphologicalClues": "Thiết đồ đứng dọc nhìn từ bên qua ổ mắt cho thấy nhãn cầu, các cơ vận nhãn xung quanh và khoang khí lớn nằm ngay bên dưới sàn ổ mắt.",
+    "clinicalStem": "Trong chấn thương đụng dập trực tiếp vào nhãn cầu gây gãy vỡ sàn ổ mắt kiểu blow-out trên thiết đồ đứng dọc nhìn từ bên này, bộ triệu chứng lâm sàng điển hình nhất do kẹt mô mềm xuống xoang hàm là gì?",
+    "correctAnswer": "Song thị khi nhìn lên trên kèm tê bì vùng má – môi trên cùng bên"
+  },
+  {
+    "id": "spot_10",
+    "chapter": 7,
+    "imageFile": "img_021.jpg",
+    "question": "Khi phẫu thuật vùng tai giữa làm đụng chạm hoặc đứt nhánh thần kinh nhỏ đi vắt ngang giữa cán búa và trụ dài xương đe ở phần trên hòm nhĩ trong hình, bệnh nhân sẽ có triệu chứng gì?",
+    "options": [
+      "Mất hoàn toàn thính lực tai cùng bên",
+      "Mất vị giác 2/3 trước lưỡi và giảm tiết nước bọt dưới hàm cùng bên",
+      "Liệt toàn bộ cơ mặt nửa mặt bên đối diện",
+      "Mất phản xạ giác mạc"
+    ],
+    "correctIndex": 1,
+    "explanation": "Thừng nhĩ (Chorda tympani, nhánh của dây VII) đi xuyên qua hòm nhĩ ngay giữa xương búa và xương đe. Tổn thương thừng nhĩ làm mất cảm giác vị giác 2/3 trước lưỡi và giảm tiết nước bọt tuyến dưới hàm – dưới lưỡi cùng bên.",
+    "morphologicalClues": "Thiết đồ mở hòm nhĩ nhìn từ phía trong cho thấy màng nhĩ, chuỗi ba xương con nối tiếp và dây thần kinh bắt chéo qua cổ xương búa.",
+    "clinicalStem": "Khi phẫu thuật vùng tai giữa làm đụng chạm hoặc đứt nhánh thần kinh nhỏ đi vắt ngang giữa cán búa và trụ dài xương đe ở phần trên hòm nhĩ trong hình, bệnh nhân sẽ có triệu chứng gì?",
+    "correctAnswer": "Mất vị giác 2/3 trước lưỡi và giảm tiết nước bọt dưới hàm cùng bên"
+  },
+  {
+    "id": "spot_11",
+    "chapter": 8,
+    "imageFile": "img_024.jpg",
+    "question": "Áp xe nằm ở khoang mô liên kết lỏng lẻo phía sau thành sau hầu trên thiết đồ đứng dọc giữa này đặc biệt nguy hiểm vì nó tạo đường lan nhiễm trùng trực tiếp xuống khoang giải phẫu nào gây viêm trung thất hoại tử?",
+    "options": [
+      "Khoang dưới nhện của tủy cổ",
+      "Hòm nhĩ qua vòi nhĩ",
+      "Khoang ngoài màng cứng hố sọ sau",
+      "Trung thất sau (qua khoang nguy hiểm phía trước cột sống)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Khoang sau hầu (nằm giữa mạc tạng hầu và lá trước cột sống mạc cổ) thông liên tục xuống dưới với trung thất trên và trung thất sau. Do đó áp xe sau hầu không được dẫn lưu kịp thời có thể lan nhanh xuống trung thất gây tử vong cao.",
+    "morphologicalClues": "Thiết đồ đứng dọc giữa vùng cổ – hầu – thanh quản cho thấy đường thở, đường ăn phía trước cột sống cổ và các khoang mạc cổ.",
+    "clinicalStem": "Áp xe nằm ở khoang mô liên kết lỏng lẻo phía sau thành sau hầu trên thiết đồ đứng dọc giữa này đặc biệt nguy hiểm vì nó tạo đường lan nhiễm trùng trực tiếp xuống khoang giải phẫu nào gây viêm trung thất hoại tử?",
+    "correctAnswer": "Trung thất sau (qua khoang nguy hiểm phía trước cột sống)"
+  },
+  {
+    "id": "spot_12",
+    "chapter": 8,
+    "imageFile": "img_026.jpg",
+    "question": "Khi phẫu thuật bóc tách nội mạc động mạch cảnh tại chỗ chia đôi trong tam giác cảnh trên hình, thao tác kích thích cơ học vào thể cảnh và xoang cảnh dễ gây đáp ứng phản xạ nào sau đây?",
+    "options": [
+      "Co thắt phế quản và giãn đồng tử hai bên",
+      "Tăng huyết áp kịch phát và nhịp tim nhanh",
+      "Nhịp tim chậm, tụt huyết áp qua cung phản xạ dây IX và X",
+      "Liệt cơ ức đòn chũm tức thì"
+    ],
+    "correctIndex": 2,
+    "explanation": "Xoang cảnh chứa thụ thể áp lực do nhánh xoang cảnh của dây thiệt hầu (IX) chi phối; kích thích vùng này truyền xung động về hành não làm tăng trương lực phó giao cảm qua dây lang thang (X), gây chậm nhịp tim và tụt huyết áp phản xạ.",
+    "morphologicalClues": "Phẫu tích vùng tam giác cảnh cho thấy chỗ phình chia đôi của động mạch lớn vùng cổ cùng tĩnh mạch và các dây thần kinh sọ đi kèm.",
+    "clinicalStem": "Khi phẫu thuật bóc tách nội mạc động mạch cảnh tại chỗ chia đôi trong tam giác cảnh trên hình, thao tác kích thích cơ học vào thể cảnh và xoang cảnh dễ gây đáp ứng phản xạ nào sau đây?",
+    "correctAnswer": "Nhịp tim chậm, tụt huyết áp qua cung phản xạ dây IX và X"
+  },
+  {
+    "id": "spot_13",
+    "chapter": 9,
+    "imageFile": "img_028.jpg",
+    "question": "Tổn thương nhồi máu vỏ não tại phần nắp (Pars opercularis) và phần tam giác của hồi trán dưới ở bán cầu ưu thế (thường bên trái) trên mặt ngoài đại não trong hình sẽ gây hội chứng rối loạn ngôn ngữ nào?",
+    "options": [
+      "Mất khứu giác hoàn toàn hai bên",
+      "Thất ngôn Wernicke (nói lưu loát vô nghĩa, không hiểu lời nói)",
+      "Mất thị giác nửa trường nhìn đối bên",
+      "Thất ngôn Broca (khó phát âm, câu ngắn ngắt quãng nhưng còn hiểu lời nói)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vùng Broca (Brodmann 44, 45) nằm ở phần nắp và phần tam giác hồi trán dưới bán cầu ưu thế. Tổn thương vùng này gây thất ngôn vận động (Broca): bệnh nhân hiểu được câu hỏi nhưng rất khó khăn khi tạo lời nói trôi chảy.",
+    "morphologicalClues": "Mặt ngoài bán cầu đại não tập trung quanh rãnh bên (Sylvius) với các vùng nắp trán, nắp đỉnh và cực thái dương.",
+    "clinicalStem": "Tổn thương nhồi máu vỏ não tại phần nắp (Pars opercularis) và phần tam giác của hồi trán dưới ở bán cầu ưu thế (thường bên trái) trên mặt ngoài đại não trong hình sẽ gây hội chứng rối loạn ngôn ngữ nào?",
+    "correctAnswer": "Thất ngôn Broca (khó phát âm, câu ngắn ngắt quãng nhưng còn hiểu lời nói)"
+  },
+  {
+    "id": "spot_14",
+    "chapter": 9,
+    "imageFile": "img_029.jpg",
+    "question": "Một khối u nang keo (colloid cyst) nằm tại trần não thất ba gây bít tắc lỗ thông nối hai bên giữa não thất bên và não thất ba trên mô hình 3D này sẽ dẫn đến hình thái não úng thủy nào?",
+    "options": [
+      "Giãn toàn bộ 4 não thất và khoang dưới nhện",
+      "Giãn chọn lọc hai não thất bên (não úng thủy không thông), não thất ba và tư bình thường",
+      "Giãn đơn độc não thất tư và ống trung tâm tủy sống",
+      "Xẹp hoàn toàn các sừng trán não thất bên"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lỗ gian não thất (Monro) dẫn dịch não tủy từ mỗi não thất bên vào não thất ba. Nang keo ở vùng này bít tắc cả hai lỗ Monro gây giãn cấp tính hai não thất bên đối xứng trong khi não thất ba và tư vẫn xẹp hoặc bình thường.",
+    "morphologicalClues": "Mô hình 3D toàn bộ hệ thống các khoang chứa dịch não tủy bên trong não bộ từ sừng trán đến não thất tư.",
+    "clinicalStem": "Một khối u nang keo (colloid cyst) nằm tại trần não thất ba gây bít tắc lỗ thông nối hai bên giữa não thất bên và não thất ba trên mô hình 3D này sẽ dẫn đến hình thái não úng thủy nào?",
+    "correctAnswer": "Giãn chọn lọc hai não thất bên (não úng thủy không thông), não thất ba và tư bình thường"
+  },
+  {
+    "id": "spot_15",
+    "chapter": 12,
+    "imageFile": "img_039.jpg",
+    "question": "Trên thiết đồ cắt ngang tủy sống trong hình, nếu bệnh nhân bị cắt đứt hoàn toàn nửa tủy phải ở đoạn ngực (hội chứng Brown-Séquard), biểu hiện liệt vận động kiểu nơron vận động trên sẽ xuất hiện ở bên nào?",
+    "options": [
+      "Chỉ mất cảm giác đau nhiệt cùng bên mà không liệt vận động",
+      "Đối bên (chân trái), do bó vỏ – tủy bên bắt chéo tại tủy ngực",
+      "Liệt hai tay nhưng giữ nguyên hai chân",
+      "Cùng bên (chân phải), do bó vỏ – tủy bên đã bắt chéo tại hành não"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bó vỏ – tủy bên (bó tháp bắt chéo) đã bắt chéo sang bên đối diện ở phần dưới hành não trước khi đi xuống tủy sống. Do đó tổn thương nửa tủy cùng một bên sẽ gây liệt vận động cùng bên dưới mức tổn thương.",
+    "morphologicalClues": "Thiết đồ cắt ngang tủy sống phân bố các bó dẫn truyền đi xuống ở thừng bên và thừng trước chất trắng.",
+    "clinicalStem": "Trên thiết đồ cắt ngang tủy sống trong hình, nếu bệnh nhân bị cắt đứt hoàn toàn nửa tủy phải ở đoạn ngực (hội chứng Brown-Séquard), biểu hiện liệt vận động kiểu nơron vận động trên sẽ xuất hiện ở bên nào?",
+    "correctAnswer": "Cùng bên (chân phải), do bó vỏ – tủy bên đã bắt chéo tại hành não"
+  },
+  {
+    "id": "spot_16",
+    "chapter": 10,
+    "imageFile": "img_031.jpg",
+    "question": "Khi tắc đoạn gần động mạch não giữa (M1) làm thiếu máu các nhánh xuyên nhỏ đi thẳng lên vào hạch nền và bao trong trong hình, bệnh nhân sẽ có biểu hiện lâm sàng điển hình nào?",
+    "options": [
+      "Ù tai và chóng mặt tư thế kịch phát",
+      "Chỉ mất khứu giác một bên",
+      "Liệt nửa người đối bên đồng đều (tay, chân, mặt) do tổn thương bao trong",
+      "Liệt dây thần kinh vận nhãn ngoài đơn độc"
+    ],
+    "correctIndex": 2,
+    "explanation": "Các động mạch đậu – vân (nhánh xuyên trung tâm trước bên của đoạn M1 động mạch não giữa) cấp máu trực tiếp cho nhân bèo và chi sau bao trong — nơi tập trung dày đặc các sợi vận động, nên tắc nghẽn gây liệt nửa người đối bên nặng nề.",
+    "morphologicalClues": "Lát cắt đứng ngang bán cầu đại não minh họa động mạch lớn đi ngang qua rãnh bên và tách các nhánh xuyên thẳng đứng vào nhân xám sâu.",
+    "clinicalStem": "Khi tắc đoạn gần động mạch não giữa (M1) làm thiếu máu các nhánh xuyên nhỏ đi thẳng lên vào hạch nền và bao trong trong hình, bệnh nhân sẽ có biểu hiện lâm sàng điển hình nào?",
+    "correctAnswer": "Liệt nửa người đối bên đồng đều (tay, chân, mặt) do tổn thương bao trong"
+  },
+  {
+    "id": "spot_17",
+    "chapter": 11,
+    "imageFile": "img_035.jpg",
+    "question": "Tổn thương chọn lọc vùng nhộng và thùy nhung – cục (phần cổ tiểu não màu xanh đậm ở phía dưới sơ đồ) thường do u nguyên tủy bào ở trẻ em sẽ gây triệu chứng nổi bật nhất là gì?",
+    "options": [
+      "Thất điều thân mình (loạng choạng khi đứng, đi bộ chân đế rộng) và rung giật nhãn cầu",
+      "Run khi nghỉ ngơi ở đầu ngón tay kiểu đếm tiền",
+      "Mất cảm giác sâu nửa mặt cùng bên",
+      "Tăng phản xạ gân xương tứ chi và Babinski dương tính"
+    ],
+    "correctIndex": 0,
+    "explanation": "Thùy nhung – cục (tiểu não tiền đình) và vùng nhộng điều phối thăng bằng trục thân mình và vận nhãn. Tổn thương vùng này gây thất điều dáng đi, mất thăng bằng khi ngồi/đứng nhưng nghiệm pháp ngón tay – mũi có thể ít bị ảnh hưởng hơn.",
+    "morphologicalClues": "Sơ đồ trải phẳng vỏ tiểu não phân chia thành ba vùng chức năng theo màu sắc từ trục giữa ra hai bán cầu.",
+    "clinicalStem": "Tổn thương chọn lọc vùng nhộng và thùy nhung – cục (phần cổ tiểu não màu xanh đậm ở phía dưới sơ đồ) thường do u nguyên tủy bào ở trẻ em sẽ gây triệu chứng nổi bật nhất là gì?",
+    "correctAnswer": "Thất điều thân mình (loạng choạng khi đứng, đi bộ chân đế rộng) và rung giật nhãn cầu"
+  }
+];

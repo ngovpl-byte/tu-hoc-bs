@@ -62,8 +62,8 @@ window.BOOK_CHAPTERS = [
             "file": "img_001.jpg",
             "width": 495,
             "height": 374,
-            "figureCode": "Hình 1.1",
-            "caption": "Phân tầng độ sâu tác động của các mức độ peel da hóa học từ thượng bì đến trung bì lưới.",
+            "figureCode": "Hình 2.1",
+            "caption": "Hiện tượng mất sắc tố dạng mảnh vụn và hồng ban sau peel sâu.",
             "chapter": "1",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -88,11 +88,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_002.jpg",
+            "file": "img_087.jpg",
             "width": 495,
             "height": 279,
-            "figureCode": "Hình 1.2",
-            "caption": "Đánh giá mức độ phủ sương (frosting) lâm sàng tương ứng với độ sâu peel.",
+            "figureCode": "Hình 14.9",
+            "caption": "Lớp sương trắng tinh khiết (frosting) đồng đều vùng trán khi peel chạm tới trung bì lưới.",
             "chapter": "1",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -149,11 +149,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_054.jpg",
+            "file": "img_029.jpg",
             "width": 495,
             "height": 745,
-            "figureCode": "Hình 2.1",
-            "caption": "Quy trình chuẩn bị da trước peel và làm sạch dầu bề mặt đồng đều.",
+            "figureCode": "Hình 2.2",
+            "caption": "Đánh giá nám da và tăng sắc tố vùng mặt trước khi lập phác đồ chuẩn bị da ức chế tyrosinase.",
             "chapter": "2",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -203,11 +203,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_055.jpg",
+            "file": "img_033.jpg",
             "width": 495,
             "height": 333,
-            "figureCode": "Hình 2.2",
-            "caption": "Bảo vệ vùng nhạy cảm (khóe mắt, cánh mũi, khóe môi) trước khi thoa dung dịch peel.",
+            "figureCode": "Hình 9.1",
+            "caption": "Dung dịch bão hòa natri bicacbonat và đầu đo pH dùng để trung hòa axit trên bề mặt da.",
             "chapter": "2",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -264,11 +264,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_107.jpg",
+            "file": "img_035.jpg",
             "width": 495,
             "height": 311,
-            "figureCode": "Hình 3.1",
-            "caption": "Ứng dụng peel axit glycolic cải thiện bề mặt da xỉn màu và mụn trứng cá nhẹ.",
+            "figureCode": "Hình 9.2",
+            "caption": "Ứng dụng các dải gạc thấm dung dịch natri bicacbonat bão hòa để trung hòa peel AHA.",
             "chapter": "3",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -318,11 +318,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_108.jpg",
+            "file": "img_448.jpg",
             "width": 495,
             "height": 282,
             "figureCode": "Hình 3.2",
-            "caption": "So sánh đáp ứng lâm sàng giữa axit glycolic và axit mandelic trên da nhạy cảm.",
+            "caption": "Ban đỏ và bong vảy rải rác trên mặt trong giai đoạn hồi phục sau liệu trình peel.",
             "chapter": "3",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -379,11 +379,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_160.jpg",
+            "file": "img_081.jpg",
             "width": 495,
             "height": 349,
-            "figureCode": "Hình 4.1",
-            "caption": "Biến đổi mô học và mức độ phủ sương tương ứng với các nồng độ TCA.",
+            "figureCode": "Hình 14.3",
+            "caption": "Lớp sương trắng đục (cloudy white frosting) vùng quanh miệng sau thoa TCA.",
             "chapter": "4",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -441,11 +441,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_161.jpg",
+            "file": "img_083.jpg",
             "width": 495,
             "height": 370,
-            "figureCode": "Hình 4.2",
-            "caption": "Phân biệt mức độ phủ sương mức 1, mức 2 và mức 3 trên bề mặt da.",
+            "figureCode": "Hình 14.5",
+            "caption": "Lớp sương hồng trắng đồng đều trên nền nám da vùng má sau thoa dung dịch TCA.",
             "chapter": "4",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -502,11 +502,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_213.jpg",
+            "file": "img_058.jpg",
             "width": 495,
             "height": 372,
-            "figureCode": "Hình 5.1",
-            "caption": "Điều trị đồi mồi và lão hóa da vùng mu bàn tay bằng dung dịch TCA kiểm soát độ sâu.",
+            "figureCode": "Hình 12.14",
+            "caption": "Mặt nạ đất sét xanh TCArcil® phủ trên cẳng tay và mu bàn tay điều trị lão hóa nắng.",
             "chapter": "5",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -556,11 +556,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_214.jpg",
+            "file": "img_054.jpg",
             "width": 495,
             "height": 372,
-            "figureCode": "Hình 5.2",
-            "caption": "Ứng dụng peel TCA nhẹ vùng cổ ngực và theo dõi tiến trình bong da.",
+            "figureCode": "Hình 12.7",
+            "caption": "Lỗi kỹ thuật trong quá trình mài mòn cơ học kết hợp TCA điều trị rạn da vùng bụng.",
             "chapter": "5",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -617,11 +617,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_266.jpg",
+            "file": "img_222.jpg",
             "width": 495,
             "height": 247,
-            "figureCode": "Hình 6.1",
-            "caption": "Phối hợp dung dịch Jessner làm lớp lót trước TCA trung bình để đạt độ sâu đồng đều.",
+            "figureCode": "Hình 23.1",
+            "caption": "Bộ sản phẩm Unideep® gồm dung dịch nền TCA trung bình và hai tuýp mặt nạ chăm sóc sau peel.",
             "chapter": "6",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -671,11 +671,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_267.jpg",
+            "file": "img_189.jpg",
             "width": 706,
             "height": 489,
-            "figureCode": "Hình 6.2",
-            "caption": "Kết quả peel trung bình bằng hệ thống TCA kiểm soát độ sâu trên da lão hóa nắng.",
+            "figureCode": "Hình 21.30",
+            "caption": "Tăng sắc tố sau viêm (PIH) vùng đùi–hông do không sử dụng kem ức chế tyrosinase bảo vệ.",
             "chapter": "6",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -728,11 +728,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_319.jpg",
+            "file": "img_234.jpg",
             "width": 495,
             "height": 583,
-            "figureCode": "Hình 7.1",
-            "caption": "Sự khác biệt độ sâu và bảo tồn sắc tố khi điều chỉnh nồng độ dầu croton trong công thức Hetter.",
+            "figureCode": "Hình 26.1",
+            "caption": "Tác dụng gây tê tại chỗ và lớp sương trắng tức thì ngay sau khi thoa phenol lên môi trên.",
             "chapter": "7",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -782,11 +782,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_320.jpg",
+            "file": "img_454.jpg",
             "width": 495,
             "height": 515,
-            "figureCode": "Hình 7.2",
-            "caption": "Quy trình chia đơn vị thẩm mỹ và theo dõi monitor liên tục khi peel phenol.",
+            "figureCode": "Hình 37.46",
+            "caption": "Mặt nạ bột vàng bismuth subgallate (BSG) bảo vệ vùng quanh miệng sau peel sâu bằng phenol.",
             "chapter": "7",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -839,11 +839,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_372.jpg",
+            "file": "img_463.jpg",
             "width": 495,
             "height": 405,
-            "figureCode": "Hình 8.1",
-            "caption": "Cải thiện ngoạn mục nếp nhăn sâu quanh miệng và mí dưới sau peel phenol.",
+            "figureCode": "Hình 37.51",
+            "caption": "Mặt nạ băng dính chống thấm băng kín toàn mặt 24 giờ sau peel sâu bằng phenol.",
             "chapter": "8",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -893,11 +893,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_373.jpg",
+            "file": "img_367.jpg",
             "width": 495,
             "height": 405,
-            "figureCode": "Hình 8.2",
-            "caption": "Kỹ thuật thoa phenol bằng tăm bông vắt khô vùng mí dưới và quanh miệng.",
+            "figureCode": "Hình 36.3",
+            "caption": "Lớp sương trắng đồng đều vùng mí mắt dưới sau khi thoa công thức Lip & Eyelid®.",
             "chapter": "8",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -980,11 +980,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_425.jpg",
+            "file": "img_458.jpg",
             "width": 495,
             "height": 554,
-            "figureCode": "Hình 9.1",
-            "caption": "Nhận diện và xử trí sớm biến chứng tăng sắc tố, nhiễm trùng và sẹo sau peel da.",
+            "figureCode": "Hình 37.48",
+            "caption": "Bội nhiễm Herpes simplex thứ phát vùng môi trên ngày thứ 5 sau peel TCA không dự phòng.",
             "chapter": "9",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }
@@ -1009,11 +1009,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_426.jpg",
+            "file": "img_451.jpg",
             "width": 495,
             "height": 366,
-            "figureCode": "Hình 9.2",
-            "caption": "Lộ trình phối hợp đa mô thức giữa peel da hóa học, botulinum toxin và filler.",
+            "figureCode": "Hình 37.44",
+            "caption": "Tấm silicon tự dính Mepiform® dùng trong phòng ngừa và điều trị sẹo phì đại sau peel.",
             "chapter": "9",
             "source": "Peel Da Hóa học Chuyên sâu — Philippe Deprez"
           }

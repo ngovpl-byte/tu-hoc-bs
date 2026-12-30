@@ -52,7 +52,7 @@ window.SLIDES_DATA = [
     "pearl": "Lưu ý: Kích thước điểm lớn làm tăng độ sâu tác động nhưng đòi hỏi giảm nhẹ mức năng lượng (fluence) ở vùng da sẫm màu để tránh bỏng biểu bì.",
     "imageFile": "",
     "imageCaption": "",
-    "speakerNotes": "Thuyết quang nhiệt chọn lọc của Anderson và Parrish là nền tảng của mọi công nghệ laser thẩm mỹ: lựa chọn bước sóng hấp thụ ưu thế bởi sắc thể đích (melanin, oxyhemoglobin, nước), mật độ năng lượng đủ ngưỡng và thời gian"
+    "speakerNotes": "Thuyết quang nhiệt chọn lọc của Anderson và Parrish là nền tảng của mọi công nghệ laser thẩm mỹ: lựa chọn bước sóng hấp thụ ưu thế bởi sắc thể đích (melanin, oxyhemoglobin, nước), mật độ năng lượng đủ ngưỡng và thời gian phát xung ngắn hơn hoặc bằng thời gian thư giãn nhiệt (TRT) của đích."
   },
   {
     "chapter": "1",
@@ -66,8 +66,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Muốn phá hủy đích chọn lọc mà không làm tổn thương mô xung quanh, thời gian phát xung phải nhỏ hơn hoặc bằng TRT của đích.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Epidermis | Dermis | Mạch máu",
+    "imageFile": "img_007.jpg",
+    "imageCaption": "Làm mát phun xịt cryogen động (DCD) bảo vệ biểu bì khi tia laser đi tới mạch máu trung bì",
     "speakerNotes": "Bảo vệ biểu bì khỏi tổn thương nhiệt không đặc hiệu là yếu tố quyết định độ an toàn, đặc biệt ở người có làn da sẫm màu (Fitzpatrick IV–VI)."
   },
   {
@@ -82,8 +82,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím.",
-    "imageFile": "img_007.jpg",
-    "imageCaption": "Bớt rượu vang (Port-Wine Stain) vùng trán trước và sau điều trị bằng PDL",
+    "imageFile": "img_008.jpg",
+    "imageCaption": "Bớt rượu vang (Port-Wine Stain) phì đại vùng mặt ở góc thẳng (A) và góc nghiêng trái (B)",
     "speakerNotes": "Laser xung nhuộm (PDL 585–595 nm) nhắm vào đỉnh hấp thụ oxyhemoglobin, cho phép điều trị sớm ở trẻ nhũ nhi để ngăn dày sừng và phì đại mô về sau."
   },
   {
@@ -97,8 +97,8 @@ window.SLIDES_DATA = [
       "Luôn loại trừ suy tĩnh mạch sâu trước khi điều trị thẩm mỹ tĩnh mạch nông chi dưới."
     ],
     "table": null,
-    "pearl": "PDL 595 nm là tiêu chuẩn vàng cho bớt rượu vang và giãn mao mạch nông, trong khi Nd:YAG 1064 nm ưu thế cho tĩnh mạch chân sâu và mạch máu xanh tím.",
-    "imageFile": "img_008.jpg",
+    "pearl": "Khi điều trị Poikiloderma vùng cổ – ngực, luôn chọn năng lượng thấp hơn vùng mặt vì da cổ mỏng và ít tuyến bã.",
+    "imageFile": "img_036.jpg",
     "imageCaption": "Poikiloderma of Civatte (giãn mao mạch & rối loạn sắc tố vùng cổ – ngực)",
     "speakerNotes": "Lựa chọn bước sóng và độ rộng xung phụ thuộc đường kính, độ sâu và màu sắc mạch máu."
   },
@@ -114,8 +114,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt.",
-    "imageFile": "img_028.jpg",
-    "imageCaption": "Đốm nâu / dày sừng ánh sáng mu bàn tay đáp ứng laser sắc tố",
+    "imageFile": "img_043.jpg",
+    "imageCaption": "Đồi mồi (solar lentigines) vùng mu bàn tay đáp ứng laser sắc tố / IPL",
     "speakerNotes": "Các tổn thương sắc tố biểu bì (lentigo, tàn nhang) đáp ứng nhanh với Q-switched 532 nm hoặc 755 nm; tổn thương sắc tố bì sâu (bớt Ota, Hori) cần 1064 nm hoặc 755 nm."
   },
   {
@@ -129,8 +129,8 @@ window.SLIDES_DATA = [
       "Mực xanh lá/xanh dương: 755 nm hoặc Ruby 694 nm."
     ],
     "table": null,
-    "pearl": "Mực xăm đáp ứng theo nguyên tắc quang cơ (photoacoustic) với xung cực ngắn nano/pico-giây; xóa xăm màu sáng dễ bị sẫm màu nghịch lý do khử oxit titan/sắt.",
-    "imageFile": "img_029.jpg",
+    "pearl": "Nám má dễ dội ngược (rebound) với năng lượng cao; ưu tiên chống nắng phổ rộng, thuốc bôi và thông số nhẹ.",
+    "imageFile": "img_019.jpg",
     "imageCaption": "Tăng sắc tố / nám má với kính bảo vệ mắt bằng kim loại",
     "speakerNotes": "Xung pico-giây tạo sóng xung kích quang cơ mạnh hơn, phá vỡ hạt mực thành mảnh siêu nhỏ dễ được đại thực bào dọn sạch."
   },
@@ -146,8 +146,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cảnh báo: Triệt lông vùng mặt trên nền da châu Á hoặc rậm lông ẩn có thể gặp hiện tượng mọc lông nghịch lý (paradoxical hypertrichosis) nếu dùng năng lượng dưới ngưỡng.",
-    "imageFile": "img_041.jpg",
-    "imageCaption": "Triệt lông bằng laser vùng môi trên và nách",
+    "imageFile": "img_028.jpg",
+    "imageCaption": "Triệt lông bằng laser vùng cằm trước và sau liệu trình",
     "speakerNotes": "Hiệu quả triệt lông vĩnh viễn phụ thuộc chu kỳ anagen và sự tương phản giữa melanin nang lông với melanin biểu bì."
   },
   {
@@ -162,8 +162,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tế bào gốc nang lông ở vùng phình (bulge) không chứa melanin; nhiệt phải khuếch tán từ thân tóc giàu melanin ra vùng phình nhờ độ rộng xung dài (10–40 ms).",
-    "imageFile": "img_042.jpg",
-    "imageCaption": "Vùng thử năng lượng (test patch) khi triệt lông bằng laser",
+    "imageFile": "img_029.jpg",
+    "imageCaption": "Điểm cuối lâm sàng chuẩn khi triệt lông: đỏ và phù nhẹ quanh nang lông",
     "speakerNotes": "IPL phát ra chùm sáng đa sắc không kết hợp (500–1.200 nm), sử dụng các kính lọc cắt bước sóng để xử lý đồng thời đỏ da, giãn mạch và đốm sắc tố."
   },
   {
@@ -178,8 +178,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Laser vi điểm tạo các cột tổn thương nhiệt vi thể (MTZ) xen kẽ cầu da lành xung quanh, giúp rút ngắn thời gian hồi phục và giảm nguy cơ sẹo so với xâm lấn toàn bề mặt.",
-    "imageFile": "img_063.jpg",
-    "imageCaption": "Mô học H&E tăng độ dày biểu bì và mật độ collagen trung bì sau NAFR",
+    "imageFile": "img_069.jpg",
+    "imageCaption": "Cải thiện nếp nhăn vùng mặt dưới sau tái tạo bề mặt bằng laser vi điểm",
     "speakerNotes": "Bước sóng 1550 nm xuyên sâu trung bì cải thiện sẹo mụn và nếp nhăn; 1927 nm tác động nông vùng nối bì–thượng bì hiệu quả cho sắc tố và trẻ hóa."
   },
   {
@@ -193,8 +193,8 @@ window.SLIDES_DATA = [
       "Chống chỉ định tương đối nếu mới dùng isotretinoin toàn thân hoặc có tiền sử sẹo lồi nặng vùng điều trị."
     ],
     "table": null,
-    "pearl": "Laser vi điểm tạo các cột tổn thương nhiệt vi thể (MTZ) xen kẽ cầu da lành xung quanh, giúp rút ngắn thời gian hồi phục và giảm nguy cơ sẹo so với xâm lấn toàn bề mặt.",
-    "imageFile": "img_064.jpg",
+    "pearl": "Phải nhỏ tê bề mặt và đặt kính bảo vệ giác mạc nội nhãn bằng kim loại khi bắn laser vùng quanh mí mắt.",
+    "imageFile": "img_052.jpg",
     "imageCaption": "Cải thiện nếp nhăn vùng quanh mắt sau tái tạo bề mặt bằng laser",
     "speakerNotes": "CO2 (10.600 nm) bốc bay mô kèm vùng đông vón nhiệt giúp co rút collagen mạnh; Er:YAG (2.940 nm) hấp thụ nước mạnh gấp ~10 lần cho cắt gọt tinh tế, ít tổn thương nhiệt lan tỏa."
   },
@@ -210,8 +210,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sóng RF và siêu âm hội tụ không phụ thuộc melanin nên an toàn cho mọi loại da từ Fitzpatrick I đến VI.",
-    "imageFile": "img_078.jpg",
-    "imageCaption": "Nâng cơ và làm săn chắc vùng hàm dưới bằng RF/MFU",
+    "imageFile": "img_053.jpg",
+    "imageCaption": "Nâng cơ và làm săn chắc vùng hàm dưới bằng thiết bị năng lượng",
     "speakerNotes": "Gia nhiệt có kiểm soát ở lớp bì sâu và hệ cân cơ nông (SMAS) kích thích co rút sợi collagen tức thì và tân tạo collagen (neocollagenesis) kéo dài 3–6 tháng."
   },
   {
@@ -225,9 +225,9 @@ window.SLIDES_DATA = [
       "Hiếm gặp nhưng cần tư vấn trước nguy cơ tăng sản mỡ nghịch lý (PAH) sau ly giải mỡ lạnh."
     ],
     "table": null,
-    "pearl": "Sóng RF và siêu âm hội tụ không phụ thuộc melanin nên an toàn cho mọi loại da từ Fitzpatrick I đến VI.",
+    "pearl": "Hiệu quả tăng sinh collagen của MFU-V và RF cần 3–6 tháng mới đạt đỉnh; tránh hứa hẹn kết quả tức thì.",
     "imageFile": "img_079.jpg",
-    "imageCaption": "Tạo đường nét cơ thể vùng bụng – hông bằng thiết bị năng lượng",
+    "imageCaption": "Tạo đường nét và làm săn chắc vùng bụng – hông bằng thiết bị năng lượng",
     "speakerNotes": "PDT dùng chất nhạy quang (ALA/MAL) tích tụ chọn lọc ở tế bào tăng sinh kết hợp ánh sáng xanh/đỏ hoặc IPL điều trị dày sừng ánh sáng và mụn trứng cá."
   },
   {
@@ -242,8 +242,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi xảy ra phỏng nhiệt hoặc tăng sắc tố sau viêm (PIH), việc làm mát kịp thời, phục hồi hàng rào da và ức chế tổng hợp melanin sớm giúp hạn chế tối đa di chứng.",
-    "imageFile": "img_106.jpg",
-    "imageCaption": "Sơ đồ kim RF vi điểm không bọc cách điện và có bọc cách điện",
+    "imageFile": "img_104.jpg",
+    "imageCaption": "Theo dõi đáp ứng và kiểm soát sắc tố qua nhiều buổi trên làn da châu Á",
     "speakerNotes": "Kim cách điện giải phóng năng lượng RF trực tiếp tại đầu kim ở trung bì giúp bỏ qua biểu bì, giảm tối đa nguy cơ PIH trên da châu Á (Fitzpatrick III–V)."
   },
   {
@@ -257,9 +257,9 @@ window.SLIDES_DATA = [
       "Chụp ảnh chuẩn hóa trước mỗi buổi, ký cam kết đồng thuận rõ ràng và kiểm tra test spot khi nghi ngờ đáp ứng da."
     ],
     "table": null,
-    "pearl": "Khi xảy ra phỏng nhiệt hoặc tăng sắc tố sau viêm (PIH), việc làm mát kịp thời, phục hồi hàng rào da và ức chế tổng hợp melanin sớm giúp hạn chế tối đa di chứng.",
-    "imageFile": "img_107.jpg",
-    "imageCaption": "Biến chứng sẹo và rối loạn sắc tố sau điều trị IPL/laser sai thông số",
+    "pearl": "Kiểm soát phản ứng viêm sớm và tránh nắng nghiêm ngặt giúp giảm rõ rệt nguy cơ PIH trên da châu Á.",
+    "imageFile": "img_106.jpg",
+    "imageCaption": "Theo dõi đỏ da – phù nề sau thủ thuật ở da châu Á để phòng ngừa PIH",
     "speakerNotes": "Nhận diện sớm dấu hiệu cảnh báo trên da (trắng bệch biểu bì không mong muốn, phồng rộp, đau rát dữ dội) giúp can thiệp kịp thời trước khi hình thành sẹo."
   }
 ];

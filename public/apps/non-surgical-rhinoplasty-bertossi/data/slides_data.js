@@ -21,7 +21,7 @@ window.SLIDES_DATA = [
     "title": "Thông số Lưu biến học HA & Vai trò Độc tố Botulinum Vùng Mũi",
     "subtitle": "Chương 1 · Khoa học Vật liệu & Điều biến Cơ",
     "bullets": [
-      "Gel HA đặt trên khung xương sụn mũi chịu lực nén mô cao nên cần G' cao–rất cao (20–25 mg/mL) và độ kết dính tốt.",
+      "Gel HA đặt trên khung xương sụn mũi chịu lực nén mô cao nên cần G' cao (> 300–500 Pa; 20–25 mg/mL) và độ kết dính tốt.",
       "Tan delta thấp giúp gel giữ hình khối sắc nét trên sống mũi, không tràn bè sang hai bên.",
       "BoNT thư giãn cơ hạ vách ngăn mũi (nâng đầu mũi khi cười) và cơ ngang mũi (xóa bunny lines)."
     ],
@@ -60,6 +60,22 @@ window.SLIDES_DATA = [
     "speakerNotes": "Liên hệ trực tiếp đặc tính cơ học của gel HA với áp lực vỏ mô mềm mũi."
   },
   {
+    "chapter": "1",
+    "layout": "two_col_image",
+    "title": "Ứng dụng Độc tố Botulinum Tối ưu Đầu mũi & Sống mũi",
+    "subtitle": "Chương 1 · Phối hợp BoNT",
+    "bullets": [
+      "Tiêm 2–4 U BoNT vào cơ hạ vách ngăn mũi giúp giải phóng lực kéo cụp đầu mũi khi cười.",
+      "Tiêm nông cơ ngang mũi hai bên làm mờ nếp nhăn thỏ (bunny lines) và giữ sống mũi mượt mà.",
+      "Tránh tiêm quá sâu hoặc lan xuống cơ nâng môi trên gây sụp môi trên khi cười."
+    ],
+    "table": null,
+    "pearl": "Phối hợp BoNT trước hoặc cùng lúc với filler giúp giảm lực co cơ đẩy xê dịch khối gel ở đầu mũi và trụ mũi.",
+    "imageFile": "",
+    "imageCaption": "",
+    "speakerNotes": "BoNT là trợ thủ đắc lực cho kết quả nâng mũi động học tự nhiên."
+  },
+  {
     "chapter": "2",
     "layout": "two_col_image",
     "title": "Giải phẫu Bề mặt & Hệ thống Lưới Tọa độ Định vị Mũi",
@@ -90,6 +106,22 @@ window.SLIDES_DATA = [
     "imageFile": "img_003.jpg",
     "imageCaption": "Mạng lưới động mạch mũi lưng, động mạch góc và động mạch mũi bên",
     "speakerNotes": "Nhấn mạnh mặt phẳng tiêm sâu sát xương ở đường giữa để tránh lớp mạch nông."
+  },
+  {
+    "chapter": "2",
+    "layout": "two_col_image",
+    "title": "Liên quan Giải phẫu Thần kinh Cảm giác & Phong bế Vô cảm",
+    "subtitle": "Chương 2 · Chi phối Thần kinh Mũi",
+    "bullets": [
+      "Cảm giác mũi do các nhánh thần kinh trên ổ mắt, trên ròng rọc (V1) và dưới ổ mắt (V2) chi phối.",
+      "Vận động các cơ mũi do nhánh má của dây thần kinh mặt (CN VII) đảm nhận.",
+      "Gây tê bôi bề mặt hoặc phong bế nhẹ giúp giảm đau mà không làm phù biến dạng đường nét mũi."
+    ],
+    "table": null,
+    "pearl": "Hạn chế tiêm thuốc tê thấm có adrenaline trực tiếp vào đầu mũi vì làm co mạch gây trắng da, dễ che lấp dấu hiệu tắc mạch sớm.",
+    "imageFile": "img_006.jpg",
+    "imageCaption": "Đường đi của dây thần kinh trên ròng rọc và trên ổ mắt tại vùng gốc mũi – trán",
+    "speakerNotes": "Nhắc lại quy tắc không dùng thuốc tê co mạch che lấp dấu hiệu thiếu máu."
   },
   {
     "chapter": "3",
@@ -175,7 +207,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Mọi tổn thương da vùng mũi nghi ngờ ác tính hoặc loét kéo dài phải được sinh thiết loại trừ trước khi cân nhắc can thiệp thẩm mỹ.",
     "imageFile": "img_020.jpg",
-    "imageCaption": "Nhiễm Herpes simplex hoạt động vùng mũi – cần hoãn tiêm và điều trị kháng virus",
+    "imageCaption": "Hình ảnh 3D minh họa vùng đầu mũi đỏ bóng xung huyết khu trú cần loại trừ viêm hoặc tái hoạt HSV",
     "speakerNotes": "Đảm bảo nền da khỏe mạnh trước tiêm giúp tránh nhiễm trùng và bỏ sót ung thư da."
   },
   {
@@ -262,8 +294,24 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Luôn cố định trụ mũi giữa hai ngón tay khi tiêm để cảm nhận chính xác độ sâu và tránh lệch sang mạch máu cánh mũi.",
     "imageFile": "img_038.jpg",
-    "imageCaption": "Kỹ thuật tiêm gai mũi trước và vùng đáy cánh mũi",
+    "imageCaption": "Kỹ thuật tiêm sâu sát màng xương vùng đáy cánh mũi – lỗ hình quả lê",
     "speakerNotes": "Gia cố nền móng (Sn và hố lê) giúp nâng đầu mũi bền vững hơn."
+  },
+  {
+    "chapter": "6",
+    "layout": "two_col_image",
+    "title": "Nâng mũi Không phẫu thuật ở Bệnh nhân Châu Á & Nam giới",
+    "subtitle": "Chương 6 & 10 · Cá thể hóa Giới tính & Chủng tộc",
+    "bullets": [
+      "Bệnh nhân nam giới cần giữ sống mũi thẳng mạnh mẽ, góc mũi–môi khoảng 90–95° tránh hếch nữ tính.",
+      "Bệnh nhân châu Á thường cần gia cố trụ mũi và gai mũi trước đồng thời với nâng gốc mũi.",
+      "Luôn kiểm soát độ rộng sống mũi để không tạo hiệu ứng 'sống mũi to bè' trên góc nhìn thẳng."
+    ],
+    "table": null,
+    "pearl": "Giữ góc mũi–môi vuông vức (90–95°) ở nam giới và mềm mại hơn (95–105°) ở nữ giới.",
+    "imageFile": "img_028.jpg",
+    "imageCaption": "Kỹ thuật tiêm sâu sát màng xương vùng nền trụ mũi – gai mũi trước (Sn)",
+    "speakerNotes": "Tôn trọng chuẩn thẩm mỹ giới tính và nhân trắc học từng bệnh nhân."
   },
   {
     "chapter": "7",
@@ -349,7 +397,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Hyaluronidase khuếch tán qua thành mạch nên tiêm xung quanh vùng thiếu máu vẫn giải thể hiệu quả cục tắc HA nội mạch.",
     "imageFile": "img_044.jpg",
-    "imageCaption": "Biến chứng nốt viêm liên quan màng sinh học (biofilm) cần điều trị phối hợp kháng sinh và giải thể gel",
+    "imageCaption": "Hình ảnh 3D minh họa biến chứng hoại tử da tím sẫm vùng cánh mũi – rãnh mũi má do tắc mạch",
     "speakerNotes": "Tốc độ xử trí trong những giờ đầu quyết định khả năng phục hồi hoàn toàn không để lại sẹo."
   },
   {
@@ -383,54 +431,6 @@ window.SLIDES_DATA = [
     "imageFile": "img_051.jpg",
     "imageCaption": "Sơ đồ kỹ thuật 4 điểm vùng mũi phối hợp hai loại chất làm đầy HA khác mật độ",
     "speakerNotes": "Tổng kết kỹ thuật thực hành tinh gọn từ các ca lâm sàng chuyên gia."
-  },
-  {
-    "chapter": "1",
-    "layout": "two_col_image",
-    "title": "Ứng dụng Độc tố Botulinum Tối ưu Đầu mũi & Sống mũi",
-    "subtitle": "Chương 1 · Phối hợp BoNT",
-    "bullets": [
-      "Tiêm 2–4 U BoNT vào cơ hạ vách ngăn mũi giúp giải phóng lực kéo cụp đầu mũi khi cười.",
-      "Tiêm nông cơ ngang mũi hai bên làm mờ nếp nhăn thỏ (bunny lines) và giữ sống mũi mượt mà.",
-      "Tránh tiêm quá sâu hoặc lan xuống cơ nâng môi trên gây sụp môi trên khi cười."
-    ],
-    "table": null,
-    "pearl": "Phối hợp BoNT trước hoặc cùng lúc với filler giúp giảm lực co cơ đẩy xê dịch khối gel ở đầu mũi và trụ mũi.",
-    "imageFile": "img_002.jpg",
-    "imageCaption": "Các mốc vùng đầu mũi, cánh mũi và trụ mũi trong phối hợp tiêm BoNT – HA",
-    "speakerNotes": "BoNT là trợ thủ đắc lực cho kết quả nâng mũi động học tự nhiên."
-  },
-  {
-    "chapter": "2",
-    "layout": "two_col_image",
-    "title": "Liên quan Giải phẫu Thần kinh Cảm giác & Phong bế Vô cảm",
-    "subtitle": "Chương 2 · Chi phối Thần kinh Mũi",
-    "bullets": [
-      "Cảm giác mũi do các nhánh thần kinh trên ổ mắt, trên ròng rọc (V1) và dưới ổ mắt (V2) chi phối.",
-      "Vận động các cơ mũi do nhánh má của dây thần kinh mặt (CN VII) đảm nhận.",
-      "Gây tê bôi bề mặt hoặc phong bế nhẹ giúp giảm đau mà không làm phù biến dạng đường nét mũi."
-    ],
-    "table": null,
-    "pearl": "Hạn chế tiêm thuốc tê thấm có adrenaline trực tiếp vào đầu mũi vì làm co mạch gây trắng da, dễ che lấp dấu hiệu tắc mạch sớm.",
-    "imageFile": "img_006.jpg",
-    "imageCaption": "Đường đi của dây thần kinh trên ròng rọc và trên ổ mắt tại vùng gốc mũi – trán",
-    "speakerNotes": "Nhắc lại quy tắc không dùng thuốc tê co mạch che lấp dấu hiệu thiếu máu."
-  },
-  {
-    "chapter": "6",
-    "layout": "two_col_image",
-    "title": "Nâng mũi Không phẫu thuật ở Bệnh nhân Châu Á & Nam giới",
-    "subtitle": "Chương 6 & 10 · Cá thể hóa Giới tính & Chủng tộc",
-    "bullets": [
-      "Bệnh nhân nam giới cần giữ sống mũi thẳng mạnh mẽ, góc mũi–môi khoảng 90–95° tránh hếch nữ tính.",
-      "Bệnh nhân châu Á thường cần gia cố trụ mũi và gai mũi trước đồng thời với nâng gốc mũi.",
-      "Luôn kiểm soát độ rộng sống mũi để không tạo hiệu ứng 'sống mũi to bè' trên góc nhìn thẳng."
-    ],
-    "table": null,
-    "pearl": "Giữ góc mũi–môi vuông vức (90–95°) ở nam giới và mềm mại hơn (95–105°) ở nữ giới.",
-    "imageFile": "img_048.jpg",
-    "imageCaption": "Ca lâm sàng nam giới nâng mũi không phẫu thuật với 1,5 mL HA giữ nét thẳng nam tính",
-    "speakerNotes": "Tôn trọng chuẩn thẩm mỹ giới tính và nhân trắc học từng bệnh nhân."
   },
   {
     "chapter": "10",

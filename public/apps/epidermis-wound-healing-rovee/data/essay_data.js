@@ -132,7 +132,7 @@ window.ESSAY_DATA = [
         "criteria": "Nêu ưu điểm chung: khách quan, không xâm lấn, theo dõi dọc được nhiều lần."
       }
     ],
-    "modelAnswer": "Siêu âm 20 MHz đánh giá hình thái sẹo, nhiệt ảnh hồng ngoại phát hiện sớm nhiễm trùng và TEWL định lượng sự hồi phục hàng rào lớp sừng không xâm lấn."
+    "modelAnswer": "Siêu âm 20 MHz đánh giá hình thái sẹo, nhiệt ảnh hồng ngoại phát hiện sớm nhiễm trùng và TEWL định lượng sự hồi phục hàng rào lớp sừng không xâm lấn. Ưu điểm chung của các phương pháp này là khách quan, lặp lại được nhiều lần và giúp theo dõi diễn tiến lành thương theo thời gian."
   },
   {
     "id": "essay_6",
@@ -268,5 +268,59 @@ window.ESSAY_DATA = [
       }
     ],
     "modelAnswer": "Tiền xử lý retinoid giúp đẩy nhanh tốc độ lành. Khác với Nd:YAG không bóc tách, laser CO2 cần chăm sóc ẩm liên tục trong tuần đầu; nhờ nhiều nang lông ở mặt, biểu bì mới thường phủ kín quanh ngày thứ 5."
+  },
+  {
+    "id": "essay_11",
+    "chapter": "4",
+    "type": "So sánh lâm sàng",
+    "title": "Băng Kín (Occlusive) vs Màng Bán thấm & Kiểm soát TEWL",
+    "pageRef": "tr.78–102",
+    "prompt": "Phân biệt đặc tính trao đổi khí/hơi ẩm của băng kín hoàn toàn và màng bán thấm (semipermeable film). Giải thích cơ chế giảm mất nước qua biểu bì (TEWL), nêu bằng chứng về tỷ lệ nhiễm trùng và các chống chỉ định dùng băng kín.",
+    "rubricItems": [
+      {
+        "point": 2.5,
+        "criteria": "Phân biệt đúng: màng bán thấm cho trao đổi hơi nước/oxy/CO2 nhưng ngăn vi khuẩn và nước lỏng."
+      },
+      {
+        "point": 2.5,
+        "criteria": "Giải thích đúng tác dụng giảm TEWL về gần 0 ngay khi che phủ, duy trì môi trường ẩm lành thương."
+      },
+      {
+        "point": 2.5,
+        "criteria": "Nêu bằng chứng lâm sàng: băng kín chuẩn không làm tăng nhiễm trùng trên vết thương sạch nhờ rào cản ngoại lai."
+      },
+      {
+        "point": 2.5,
+        "criteria": "Nêu đúng chống chỉ định: vết thương đang nhiễm trùng tiến triển, nhiều mủ hoặc nghi vi khuẩn kỵ khí."
+      }
+    ],
+    "modelAnswer": "Màng bán thấm cho phép trao đổi hơi nước và khí nhưng ngăn vi khuẩn và nước lỏng, giảm nguy cơ úng da so với băng kín hoàn toàn. Khi che phủ bằng băng kín, TEWL giảm về gần 0 giúp giữ ẩm tối ưu. Trên vết thương sạch, băng kín không làm tăng nhiễm trùng; tuy nhiên cần tránh khi vết thương nhiễm trùng tiến triển hoặc nghi kỵ khí."
+  },
+  {
+    "id": "essay_12",
+    "chapter": "11",
+    "type": "Hệ thống hóa",
+    "title": "Ghép da Tự thân (STSG vs FTSG) & Đồng cấy ghép Tế bào Sừng – Nguyên bào sợi",
+    "pageRef": "tr.311–325",
+    "prompt": "So sánh ghép da mỏng (STSG, kèm 3 phân độ dày theo inch) và ghép da dày (FTSG) về cấu trúc, co rút và thẩm mỹ. Giải thích vì sao đồng cấy ghép tế bào sừng và nguyên bào sợi tạo lớp tân biểu bì vượt trội hơn ghép đơn độc tế bào sừng.",
+    "rubricItems": [
+      {
+        "point": 2.5,
+        "criteria": "Nêu đúng cấu trúc: STSG lấy biểu bì + một phần trung bì; FTSG lấy toàn bộ biểu bì + toàn bộ trung bì."
+      },
+      {
+        "point": 2.5,
+        "criteria": "Nêu đúng 3 mức STSG: mỏng 0,005–0,012; trung bình 0,012–0,018; dày 0,018–0,030 inch."
+      },
+      {
+        "point": 2.5,
+        "criteria": "So sánh ưu nhược điểm: FTSG ít co rút và thẩm mỹ cao hơn nhưng đòi hỏi nền nhận giàu mạch hơn STSG."
+      },
+      {
+        "point": 2.5,
+        "criteria": "Giải thích cơ chế đồng cấy ghép: nguyên bào sợi tạo khung tân bì và yếu tố cận tiết tăng cụm tế bào sừng và độ dày tân biểu bì."
+      }
+    ],
+    "modelAnswer": "STSG gồm biểu bì và một phần trung bì (mỏng 0,005–0,012; trung bình 0,012–0,018; dày 0,018–0,030 inch), dễ sống nhưng co rút nhiều hơn FTSG (lấy toàn bộ trung bì, ít co rút và thẩm mỹ cao). Khi đồng cấy ghép tế bào sừng và nguyên bào sợi, nguyên bào sợi cung cấp khung nền và tín hiệu cận tiết giúp tăng số cụm tế bào sừng và tạo lớp tân biểu bì dày, vững chắc hơn."
   }
 ];

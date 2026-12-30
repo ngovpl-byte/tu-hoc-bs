@@ -37,7 +37,8 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 1.1",
             "caption": "Sơ đồ cấu trúc ba phần của phân tử thuốc gây tê tại chỗ: vòng thơm ưa lipid, chuỗi nối ester hoặc amide và nhóm amin bậc ba ưa nước."
           }
-        ]
+        ],
+        "code": "1.1"
       },
       {
         "id": "sec-1-2",
@@ -60,7 +61,8 @@ window.BOOK_CHAPTERS = [
             "style": "warning",
             "text": "Trong mô viêm hoặc ổ áp-xe có pH toan (thấp hơn 7,4), phần lớn thuốc tê bị ion hóa ngay bên ngoài tế bào nên không thấm qua được màng sợi trục, dẫn đến giảm hiệu quả vô cảm rõ rệt."
           }
-        ]
+        ],
+        "code": "1.2"
       },
       {
         "id": "sec-1-3",
@@ -131,8 +133,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Ngộ độc thuốc gây tê toàn thân (LAST) khởi phát bằng tê quanh miệng, vị kim loại, ù tai, nói lắp trước khi tiến triển đến co giật và tụt huyết áp. Luôn hút ngược pít-tông trước khi bơm để tránh tiêm vào lòng mạch."
+          },
+          {
+            "type": "callout",
+            "style": "warning",
+            "text": "Xử trí cấp cứu LAST bằng nhũ dịch Intralipid 20% theo phác đồ ASRA: tiêm bolus tĩnh mạch 1,5 mL/kg trong 1 phút, sau đó truyền duy trì liên tục 0,25 mL/kg/phút (có thể lặp lại bolus nếu tuần hoàn chưa ổn định; tổng liều tối đa khoảng 10–12 mL/kg trong 30 phút đầu)."
           }
-        ]
+        ],
+        "code": "1.3"
       }
     ]
   },
@@ -171,7 +179,8 @@ window.BOOK_CHAPTERS = [
             "style": "info",
             "text": "Hiệu ứng co mạch tối đa thường đạt được sau khi tiêm từ 7 đến 15 phút; phẫu thuật viên nên chờ đủ thời gian này trước khi rạch da để giảm thiểu chảy máu."
           }
-        ]
+        ],
+        "code": "2.1"
       },
       {
         "id": "sec-2-2",
@@ -215,7 +224,8 @@ window.BOOK_CHAPTERS = [
             "style": "warning",
             "text": "Nếu xảy ra thiếu máu đầu ngón hoặc hoại tử đe dọa sau tiêm nhầm epinephrine liều cao, thuốc giải cứu đặc hiệu là phentolamine (chẹn alpha) tiêm thấm tại chỗ vào vùng thiếu máu."
           }
-        ]
+        ],
+        "code": "2.2"
       },
       {
         "id": "sec-2-3",
@@ -237,7 +247,8 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "text": "Ở phụ nữ mang thai, lidocaine được xếp nhóm B (an toàn), nhưng nên hạn chế epinephrine nếu thủ thuật nhỏ vì nguy cơ co mạch tử cung – nhau thai nếu tiêm nhầm mạch máu."
           }
-        ]
+        ],
+        "code": "2.3"
       }
     ]
   },
@@ -299,7 +310,8 @@ window.BOOK_CHAPTERS = [
               ]
             ]
           }
-        ]
+        ],
+        "code": "3.1"
       },
       {
         "id": "sec-3-2",
@@ -324,9 +336,10 @@ window.BOOK_CHAPTERS = [
           {
             "type": "callout",
             "style": "warning",
-            "text": "Thuốc giải độc đặc hiệu cho methemoglobin máu nặng (> 20–30% hoặc có triệu chứng thiếu oxy mô) là xanh methylen (methylene blue) truyền tĩnh mạch liều 1–2 mg/kg trong 5 phút."
+            "text": "Thuốc giải độc đặc hiệu cho methemoglobin máu nặng (> 20–30% hoặc có triệu chứng thiếu oxy mô) là xanh methylen (methylene blue) truyền tĩnh mạch liều 1–2 mg/kg trong 5 phút. Chống chỉ định dùng xanh methylen ở bệnh nhân thiếu men G6PD vì nguy cơ gây tan máu cấp và làm nặng thêm methemoglobin máu (khi đó ưu tiên vitamin C liều cao hoặc truyền thay máu)."
           }
-        ]
+        ],
+        "code": "3.2"
       },
       {
         "id": "sec-3-3",
@@ -348,7 +361,8 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "text": "Lau sạch hoàn toàn phần kem thừa trước khi chiếu laser để tránh nguy cơ bắt lửa hoặc bỏng nhiệt bề mặt."
           }
-        ]
+        ],
+        "code": "3.3"
       }
     ]
   },
@@ -390,7 +404,8 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 4.1",
             "caption": "Tạo nốt sẩn căng tại trung bì nông trên tổn thương u xơ da chi dưới (A) trước và (B) sau khi tiêm dung dịch tạo vô cảm tại chỗ."
           }
-        ]
+        ],
+        "code": "4.1"
       },
       {
         "id": "sec-4-2",
@@ -425,7 +440,8 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 4.3",
             "caption": "Ung thư biểu mô tế bào đáy xâm nhiễm (A) trước tiêm và (B) sau tiêm lidocaine 1% có epinephrine 1:200.000 làm nhợt trắng da che mờ ranh giới u."
           }
-        ]
+        ],
+        "code": "4.2"
       },
       {
         "id": "sec-4-3",
@@ -465,9 +481,10 @@ window.BOOK_CHAPTERS = [
             "width": 682,
             "height": 501,
             "figureCode": "Hình 4.5",
-            "caption": "Gây tê vùng mũi chuẩn bị tạo hình vạt hai thùy: (A) thiết kế vạt và (B) các điểm tiêm phong bế bao quanh vùng mũi."
+            "caption": "Gây tê vùng mũi chuẩn bị tạo hình vạt hai thùy: (A) thiết kế vạt kèm các điểm tiêm phong bế đánh dấu X và (B) hình ảnh thiết kế vạt trước tiêm."
           }
-        ]
+        ],
+        "code": "4.3"
       }
     ]
   },
@@ -522,7 +539,8 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 5.2",
             "caption": "Kỹ thuật phong bế phối hợp các nhánh cảm giác vùng mũi (nhánh sàng trước, dưới ròng rọc và dưới ổ mắt)."
           }
-        ]
+        ],
+        "code": "5.1"
       },
       {
         "id": "sec-5-2",
@@ -552,7 +570,8 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 5.4",
             "caption": "Kỹ thuật phong bế vòng da đầu theo từng vùng (trước, đỉnh, sau hoặc toàn bộ da đầu) phục vụ phẫu thuật cắt u lớn hoặc cấy tóc."
           }
-        ]
+        ],
+        "code": "5.2"
       },
       {
         "id": "sec-5-3",
@@ -607,7 +626,8 @@ window.BOOK_CHAPTERS = [
             "style": "pearl",
             "text": "Nếu bệnh nhân đột ngột kêu tê giật như điện lan xuống đầu ngón khi đang đẩy kim, phải dừng bơm ngay và rút lui kim 1–2 mm để tránh tiêm nội mô thần kinh gây tổn thương vĩnh viễn."
           }
-        ]
+        ],
+        "code": "5.3"
       }
     ]
   },
@@ -639,13 +659,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Nồng độ đỉnh lidocaine trong huyết tương xuất hiện muộn (sau 8–14 giờ) và thấp hơn nhiều so với ngưỡng gây độc thần kinh – tim mạch."
+            "text": "Nồng độ đỉnh lidocaine trong huyết tương xuất hiện muộn (sau 8–12 giờ, có thể kéo dài đến 14 giờ) và thấp hơn nhiều so với ngưỡng gây độc thần kinh – tim mạch."
           },
           {
             "type": "bullet",
             "text": "Có thể sử dụng an toàn tổng liều lidocaine lên đến 35–55 mg/kg trong hút mỡ thẩm mỹ nếu tuân thủ đúng kỹ thuật pha loãng và tốc độ bơm."
           }
-        ]
+        ],
+        "code": "6.1"
       },
       {
         "id": "sec-6-2",
@@ -680,7 +701,8 @@ window.BOOK_CHAPTERS = [
             "style": "info",
             "text": "Làm ấm dung dịch gây tê căng phồng lên 37–40°C và điều chỉnh tốc độ bơm chậm vừa phải giúp giảm đáng kể cảm giác lạnh run và đau căng tức mô."
           }
-        ]
+        ],
+        "code": "6.2"
       },
       {
         "id": "sec-6-3",
@@ -715,7 +737,8 @@ window.BOOK_CHAPTERS = [
             "style": "warning",
             "text": "Để phòng ngừa phù phổi cấp do quá tải dịch trong các ca hút mỡ thể tích lớn, hạn chế tối đa truyền dịch tĩnh mạch bổ sung vì phần lớn dịch tumescent đã được hấp thu vào tuần hoàn."
           }
-        ]
+        ],
+        "code": "6.3"
       }
     ]
   },
@@ -747,13 +770,14 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Bắt buộc cân trẻ trước thủ thuật và tính liều tối đa chính xác theo mg/kg (ví dụ lidocaine không epinephrine tối đa 4,5 mg/kg)."
+            "text": "Bắt buộc cân trẻ trước thủ thuật và tính liều tối đa chính xác theo mg/kg: lidocaine không epinephrine thường giới hạn 3–4 mg/kg (tối đa 4,5 mg/kg chỉ áp dụng ở trẻ lớn khỏe mạnh và phải giảm liều ở trẻ dưới 6 tháng tuổi); khi phối hợp epinephrine có thể dùng 5–7 mg/kg."
           },
           {
             "type": "bullet",
             "text": "Ở trẻ nhỏ, triệu chứng ngộ độc thần kinh sớm thường khó nhận biết; co giật hoặc ngưng thở có thể là biểu hiện đầu tiên."
           }
-        ]
+        ],
+        "code": "7.1"
       },
       {
         "id": "sec-7-2",
@@ -779,7 +803,8 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "text": "Ở trẻ lớn, sử dụng kỹ thuật đánh lạc hướng (xem hoạt hình, thổi bong bóng, trò chuyện) và giải thích trung thực phù hợp lứa tuổi."
           }
-        ]
+        ],
+        "code": "7.2"
       },
       {
         "id": "sec-7-3",
@@ -798,7 +823,8 @@ window.BOOK_CHAPTERS = [
             "style": "pearl",
             "text": "Sau thủ thuật vùng môi hoặc khoang miệng ở trẻ nhỏ, dặn phụ huynh theo dõi sát để trẻ không vô tình cắn vào môi hay lưỡi khi thuốc tê chưa hết tác dụng."
           }
-        ]
+        ],
+        "code": "7.3"
       }
     ]
   },
@@ -836,7 +862,8 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "text": "Dòng điện đi từ cực dương qua da xuống mô dưới da rồi trở về điện cực âm (cathode) đặt cách đó vài centimet."
           }
-        ]
+        ],
+        "code": "8.1"
       },
       {
         "id": "sec-8-2",
@@ -858,7 +885,8 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 8.2",
             "caption": "Hệ thống điện di ion LidoSite tích hợp bộ điều khiển vi xử lý và miếng dán chứa lidocaine – epinephrine giúp vô cảm nhanh trong 10 phút."
           }
-        ]
+        ],
+        "code": "8.2"
       },
       {
         "id": "sec-8-3",
@@ -881,7 +909,8 @@ window.BOOK_CHAPTERS = [
             "style": "warning",
             "text": "Nếu bệnh nhân báo cảm giác nóng rát khu trú tăng dần trong khi chạy máy, phải tắt thiết bị và tháo miếng dán ngay lập tức để kiểm tra vùng da tiếp xúc, phòng ngừa bỏng điện."
           }
-        ]
+        ],
+        "code": "8.3"
       }
     ]
   },
@@ -919,7 +948,8 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 9.2",
             "caption": "Hệ thống bình chứa nitơ oxit và oxy riêng biệt kết nối qua lưu lượng kế có khóa an toàn luôn đảm bảo nồng độ oxy tối thiểu 30%."
           }
-        ]
+        ],
+        "code": "9.1"
       },
       {
         "id": "sec-9-2",
@@ -938,7 +968,8 @@ window.BOOK_CHAPTERS = [
             "style": "warning",
             "text": "Nhân viên y tế tiếp xúc lâu dài với khí N2O rò rỉ trong phòng mổ không có hệ thống hút xả khí dư (scavenging system) có nguy cơ bị bất hoạt vitamin B12, dẫn đến thiếu máu hồng cầu to và bệnh lý thần kinh ngoại biên."
           }
-        ]
+        ],
+        "code": "9.2"
       },
       {
         "id": "sec-9-3",
@@ -960,7 +991,8 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "text": "Phối hợp tốt với gây tê tại chỗ nhằm giảm đau khi tiêm tê vùng da đầu trong phẫu thuật cấy tóc."
           }
-        ]
+        ],
+        "code": "9.3"
       }
     ]
   },
@@ -998,7 +1030,8 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "text": "Chuẩn bị sẵn sàng đường truyền tĩnh mạch, nguồn oxy, bóng Ambu, máy hút đờm, máy theo dõi SpO2/ECG/huyết áp và bộ thuốc cấp cứu."
           }
-        ]
+        ],
+        "code": "10.1"
       },
       {
         "id": "sec-10-2",
@@ -1040,7 +1073,8 @@ window.BOOK_CHAPTERS = [
             "style": "warning",
             "text": "Khi bệnh nhân tụt SpO2 dưới 92%, bước xử trí đầu tiên ngay lập tức là gọi/kích thích bệnh nhân hít thở sâu, mở đường thở (ngửa đầu nâng cằm/ấn hàm) và tăng cung cấp oxy 100% trước khi cân nhắc dùng thuốc đối kháng."
           }
-        ]
+        ],
+        "code": "10.2"
       },
       {
         "id": "sec-10-3",
@@ -1078,7 +1112,8 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "text": "Không lái xe, vận hành máy móc hoặc ký kết văn bản pháp lý trong tối thiểu 24 giờ sau an thần."
           }
-        ]
+        ],
+        "code": "10.3"
       }
     ]
   }

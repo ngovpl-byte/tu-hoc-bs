@@ -51,7 +51,7 @@ window.ESSAY_DATA = [
         "criteria": "Nhấn mạnh việc rà soát kỹ vùng rìa tổn thương để phát hiện các nhánh mạch nuôi."
       }
     ],
-    "modelAnswer": "Áp lực nhẹ như 'cánh bướm' hoặc soi phân cực không tiếp xúc là quy tắc vàng giúp bảo toàn vi tuần hoàn nông trong các khối u không sắc tố."
+    "modelAnswer": "Áp lực tấm kính tiếp xúc mạnh sẽ đè xẹp các mao mạch nông và làm mất dấu hiệu mạch máu quan trọng trên tổn thương hồng. Quy tắc vàng là đặt kính nhẹ như 'cánh bướm', dùng gel siêu âm đệm dày hoặc ưu tiên soi da phân cực không tiếp xúc để bảo toàn trọn vẹn vi tuần hoàn nông."
   },
   {
     "id": "essay_3",
@@ -78,7 +78,7 @@ window.ESSAY_DATA = [
         "criteria": "Nêu ý nghĩa cảnh báo của mạch máu đa hình (≥ 2 hình thái trong cùng tổn thương)."
       }
     ],
-    "modelAnswer": "Nắm vững bảng chữ cái 6 hình thái mạch máu giúp giải mã >90% các u da không sắc tố; sự xuất hiện mạch máu đa hình luôn đòi hỏi loại trừ ác tính."
+    "modelAnswer": "Sáu hình thái mạch máu cơ bản gồm: dạng chấm (dotted), dấu phẩy (comma), cuộn/cầu thận (coiled), kẹp tóc (hairpin), phân nhánh hình cây (arborizing) và tuyến tính bất thường (serpentine/corkscrew). Nắm vững bảng chữ cái này giúp giải mã đa số u da không sắc tố; khi thấy mạch máu đa hình luôn phải loại trừ ác tính."
   },
   {
     "id": "essay_4",
@@ -105,7 +105,7 @@ window.ESSAY_DATA = [
         "criteria": "U gai tế bào sáng (CCA): xếp nối tiếp thành chuỗi hạt ngọc (string of pearls)."
       }
     ],
-    "modelAnswer": "Cùng một hình thái mạch chấm/cuộn nhưng kiểu phân bố đều/lốm đốm/cụm/chuỗi ngọc giúp phân biệt chính xác ngay tại phòng khám."
+    "modelAnswer": "Cùng là mạch máu dạng chấm hoặc cuộn nhưng cách sắp xếp không gian quyết định chẩn đoán: phân bố đều đặn khắp nền hồng kèm vảy trắng gợi ý vảy nến; phân bố lốm đốm từng đám kèm vảy vàng gợi ý chàm; xếp cụm khu trú gợi ý bệnh Bowen; và xếp nối tiếp thành chuỗi hạt ngọc đặc trưng cho u gai tế bào sáng."
   },
   {
     "id": "essay_5",
@@ -132,7 +132,7 @@ window.ESSAY_DATA = [
         "criteria": "Tích hợp hai nhóm manh mối để đưa ra quyết định cắt bỏ hay theo dõi."
       }
     ],
-    "modelAnswer": "Kết hợp manh mối không phải mạch máu (loét, vòng trắng, đường trắng) với phân tích mạch máu đa hình tối ưu hóa độ nhạy và độ đặc hiệu."
+    "modelAnswer": "Khi tiếp cận tổn thương không sắc tố, cần phân biệt tổn thương phẳng (mảng/dát) với tổn thương nổi (sẩn/nốt) và kết hợp các manh mối không phải mạch máu như vết loét, vòng tròn trắng quanh nang lông hay đường trắng bóng. Sự xuất hiện đồng thời mạch máu đa hình và vết loét đòi hỏi sinh thiết loại trừ ác tính."
   },
   {
     "id": "essay_6",
@@ -159,7 +159,7 @@ window.ESSAY_DATA = [
         "criteria": "Ý nghĩa cảnh báo: không chủ quan với tổn thương phẳng chỉ có mạch máu chấm tinh tế."
       }
     ],
-    "modelAnswer": "Hình thái mạch máu phản ánh trực tiếp kiến trúc 3D và độ sâu xâm lấn Breslow của khối u."
+    "modelAnswer": "Khi khối u còn phẳng hoặc xâm lấn nông (Breslow mỏng), các vòng mao mạch nhú bì chạy thẳng đứng lên bề mặt nên trên soi da chỉ thấy dạng chấm. Khi khối u dày lên và xâm sâu xuống trung bì, hệ mạch nuôi phát triển ngang và xoắn vặn hơn, chuyển sang dạng kẹp tóc, tuyến tính bất thường và vùng hồng sữa."
   },
   {
     "id": "essay_7",
@@ -186,7 +186,7 @@ window.ESSAY_DATA = [
         "criteria": "So sánh với quy tắc theo dõi cẩn trọng hơn ở trẻ em dưới 12 tuổi điển hình."
       }
     ],
-    "modelAnswer": "Ở người lớn, mọi tổn thương kiểu Spitz đều bắt buộc cắt bỏ trọn gửi mô bệnh học để loại trừ melanoma."
+    "modelAnswer": "Dù sẩn hồng 6 mm có mạch máu dạng chấm phân bố đều và mạng lưới trắng đối xứng gợi ý nốt ruồi Spitz không sắc tố, ở người trưởng thành (28 tuổi) không thể phân biệt chắc chắn Spitz với u hắc tố không sắc tố chỉ bằng soi da. Quy tắc an toàn bắt buộc là cắt bỏ trọn vẹn gửi giải phẫu bệnh."
   },
   {
     "id": "essay_8",
@@ -213,7 +213,7 @@ window.ESSAY_DATA = [
         "criteria": "Xử trí chuẩn: cắt trọn gửi mô bệnh học khẩn trương."
       }
     ],
-    "modelAnswer": "Quy tắc bất di bất dịch: không bao giờ hủy mô một 'u hạt mủ' nghi ngờ mà không có kết quả giải phẫu bệnh."
+    "modelAnswer": "Một nốt đỏ hồng phát triển nhanh, dễ chảy máu ở người lớn tuổi có thể là u hạt mủ nhưng cũng là biểu hiện kinh điển của u hắc tố dạng nốt không sắc tố hoặc SCC kém biệt hóa. Quy tắc bất di bất dịch là tuyệt đối không đốt điện hay áp lạnh hủy mô khi chưa có kết quả mô bệnh học; phải cắt trọn gửi giải phẫu bệnh."
   },
   {
     "id": "essay_9",
@@ -240,7 +240,7 @@ window.ESSAY_DATA = [
         "criteria": "Xử trí: sinh thiết nếu có bất kỳ nghi ngờ nào (nhất là có loét)."
       }
     ],
-    "modelAnswer": "Quy tắc 'mạch máu không băng qua trung tâm' là chìa khóa nhanh nhất phân biệt tăng sản tuyến bã với nBCC."
+    "modelAnswer": "Tăng sản tuyến bã nhờn biểu hiện các tiểu thùy vàng trắng giống bắp rang ở trung tâm, bao quanh bởi mạch máu vương miện (crown vessels) dừng lại ở chu vi và KHÔNG băng qua tâm. Ngược lại, ung thư tế bào đáy dạng nốt (nBCC) có mạch máu phân nhánh sắc nét hình cây chạy băng qua trung tâm, kèm bề mặt trong mờ hoặc loét."
   },
   {
     "id": "essay_10",
@@ -267,7 +267,7 @@ window.ESSAY_DATA = [
         "criteria": "Định hướng điều trị: tại chỗ cho AK/Bowen vs phẫu thuật bắt buộc cho SCC xâm lấn."
       }
     ],
-    "modelAnswer": "Soi da không chỉ chẩn đoán mà còn giúp ước lượng mức độ xâm nhập để chọn đúng phương pháp điều trị."
+    "modelAnswer": "Trên vùng mặt phơi nắng mạn tính, dày sừng quang hóa (AK) biểu hiện mẫu 'quả dâu tây' với nền hồng quanh lỗ nang lông chứa nút sừng; tiến triển sang bệnh Bowen (SCC tại chỗ) xuất hiện mạch máu cầu thận xếp cụm và vảy vàng trắng; đến SCC xâm lấn xuất hiện khối sừng trung tâm, vòng tròn trắng quanh nang lông và mạch máu kẹp tóc/tuyến tính."
   },
   {
     "id": "essay_11",
@@ -294,7 +294,7 @@ window.ESSAY_DATA = [
         "criteria": "Nhấn mạnh việc chụp ảnh baseline để đối chiếu theo thời gian."
       }
     ],
-    "modelAnswer": "Soi da đồng hành trọn vẹn từ lúc lập kế hoạch điều trị đến khi xác nhận khỏi bệnh lâu dài."
+    "modelAnswer": "Soi da đồng hành trọn vẹn trong quản lý BCC: (1) chọn phác đồ dựa trên phân loại sBCC nông (có thể điều trị tại chỗ như imiquimod/PDT) vs nBCC/xâm nhiễm (cần phẫu thuật); (2) vạch ranh giới phẫu thuật chính xác hơn giúp giảm cắt sót rìa; (3) theo dõi sau điều trị để xác nhận sạch mạch máu nhánh/ăn mòn hoặc phát hiện tái phát sớm."
   },
   {
     "id": "essay_12",
@@ -321,6 +321,6 @@ window.ESSAY_DATA = [
         "criteria": "Không bao giờ điều trị hủy mô tại chỗ khi chưa loại trừ chắc chắn melanoma và SCC xâm lấn."
       }
     ],
-    "modelAnswer": "Pink – Think – Blink là sự kết hợp giữa kiến thức hình thái mạch máu sắc bén và tư duy an toàn lâm sàng tuyệt đối."
+    "modelAnswer": "Quy tắc Pink – Think – Blink gồm: luôn đánh giá bối cảnh lâm sàng trước; nhận diện dấu hiệu mạch máu đa hình và manh mối ác tính; cảnh giác bẫy u hạt mủ hoặc sBCC giả viêm ở người lớn; và không bao giờ hủy mô hay điều trị tại chỗ một tổn thương hồng nghi ngờ mà chưa sinh thiết loại trừ u hắc tố không sắc tố."
   }
 ];

@@ -5,7 +5,7 @@
     "height": 459,
     "chapter": "1",
     "figureCode": "Hình tr.37",
-    "caption": "Nơron | Adipocyte | Chondrocyte Endothelial cell",
+    "caption": "Tự tái tạo và biệt hóa đa dòng của tế bào gốc trung mô (MSC)",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -14,16 +14,16 @@
     "height": 426,
     "chapter": "1",
     "figureCode": "Hình tr.38",
-    "caption": "MY | K | Mel",
+    "caption": "Vi môi trường (niche) của tế bào gốc tạo máu, tim, cơ, thần kinh và biểu bì",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
     "file": "img_004.jpg",
     "width": 681,
     "height": 327,
-    "chapter": "1",
+    "chapter": "2",
     "figureCode": "Hình tr.73",
-    "caption": "Cas 9 | NEC | Phức hợp Cas 9:gRNA",
+    "caption": "Phức hợp CRISPR-Cas9:gRNA cắt DNA và các cơ chế sửa chữa HDR/NHEJ/MMEJ",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -32,7 +32,7 @@
     "height": 390,
     "chapter": "2",
     "figureCode": "Hình tr.94",
-    "caption": "cells | Transplantation | Disease modeling Screening",
+    "caption": "Quy trình tái lập trình iPSC, chỉnh sửa gen, mô hình hóa bệnh và liệu pháp gen ngoại cơ thể",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -41,25 +41,25 @@
     "height": 360,
     "chapter": "2",
     "figureCode": "Hình tr.142",
-    "caption": "Multipotent Stem Cell | Oligopotent Stem Cell | Tế bào gốc đơn năng",
+    "caption": "Phân tầng tiềm năng biệt hóa của tế bào gốc từ toàn năng đến đơn năng",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
     "file": "img_007.jpg",
     "width": 514,
     "height": 345,
-    "chapter": "2",
+    "chapter": "3",
     "figureCode": "Hình tr.147",
-    "caption": "Tế bào gốc, hay MSCs, có khả năng biệt hóa thành nhiều dòng tế bào khác nhau đồng thời tự tái tạo. MSCs được tách biệt từ nhiều loại mô khác",
+    "caption": "Các nguồn phân lập tế bào gốc trung mô từ dây rốn, dây chằng, vòi trứng và nội mạc tử cung",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
     "file": "img_008.jpg",
     "width": 520,
     "height": 364,
-    "chapter": "2",
+    "chapter": "6",
     "figureCode": "Hình tr.148",
-    "caption": "Bên trong da có các lớp tế bào da được gọi là tế bào sừng (keratinocytes). Các tế bào tách rời chỉ có thể được tìm thấy ở lớp đáy, nằm sát l",
+    "caption": "Tế bào gốc thần kinh tự tái tạo và biệt hóa thành nơron, tế bào hình sao và tế bào ít nhánh",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -68,7 +68,7 @@
     "height": 457,
     "chapter": "4",
     "figureCode": "Hình tr.233",
-    "caption": "Cytokine Delivery Metabolic Support | Homing Signals Immune Modulation | Microenvironment Modulation Restoration and Repair",
+    "caption": "Tích hợp vật liệu sinh học nano với tế bào gốc và tế bào CAR-T trong điều trị",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -77,7 +77,7 @@
     "height": 611,
     "chapter": "4",
     "figureCode": "Hình tr.273",
-    "caption": "Early endosomes | Ceramide, ALIX, Rab 7, Rab 35, Tetraspanin, ESCRT | Nucleus",
+    "caption": "Sinh tổng hợp và giải phóng Exosome (40–160 nm), vi túi và thể apoptotic",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -86,7 +86,7 @@
     "height": 395,
     "chapter": "4",
     "figureCode": "Hình tr.280",
-    "caption": "Fibrosis and inflammation | Fibrosis | Inflammation",
+    "caption": "Cơ chế tác động của exosome tế bào gốc: tân tạo mạch, chống apoptosis và giảm xơ hóa – viêm",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -95,7 +95,7 @@
     "height": 519,
     "chapter": "5",
     "figureCode": "Hình tr.348",
-    "caption": "Healthy heart Diseased/injured | Apoptosis Hypertrophy | repair",
+    "caption": "Tế bào gốc ức chế apoptosis/phì đại và kích hoạt sửa chữa mô tim bệnh lý",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -104,7 +104,7 @@
     "height": 466,
     "chapter": "5",
     "figureCode": "Hình tr.358",
-    "caption": "proliferation, and | Enhanced injury response Improve heart disease recovery Improvement in cardiac function Regeneration of infarcted myoca",
+    "caption": "So sánh tế bào gốc tự nhiên và tế bào gốc biến đổi gen trong tái tạo mô tim",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -113,7 +113,7 @@
     "height": 425,
     "chapter": "6",
     "figureCode": "Hình tr.383",
-    "caption": "ESCs differentiate into all cell types | 5 | Neuron Oligodendrocyte Astrocyte",
+    "caption": "Định hướng biệt hóa của ESC, NSC và MSC thành các dòng tế bào chuyên biệt",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -122,16 +122,7 @@
     "height": 425,
     "chapter": "6",
     "figureCode": "Hình tr.384",
-    "caption": "Mesenchymal stem cell | (MSC) | Immune cells",
-    "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
-  },
-  {
-    "file": "img_016.jpg",
-    "width": 575,
-    "height": 318,
-    "chapter": "6",
-    "figureCode": "Hình tr.415",
-    "caption": "8 9 | 97 126 155 184 212 241 268 297 | Nồng độ glucose (mg/dL)",
+    "caption": "Cơ chế điều hòa miễn dịch, bảo vệ thần kinh và tác dụng cận tiết của MSC tủy xương",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -140,7 +131,7 @@
     "height": 519,
     "chapter": "6",
     "figureCode": "Hình tr.417",
-    "caption": "Khả năng tự tái tạo của tế bào gốc | Sự biệt hóa của tế bào gốc | Ectoderm Mesoderm Endoderm Germ cells",
+    "caption": "Tự tái tạo và biệt hóa tế bào gốc thành 3 lá phôi (ngoại, trung, nội bì) và tế bào mầm",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -149,7 +140,7 @@
     "height": 507,
     "chapter": "7",
     "figureCode": "Hình tr.442",
-    "caption": "SCs | Totipotent | SCs",
+    "caption": "Phân loại các nguồn tế bào gốc: phôi, trưởng thành, ung thư và iPSC",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -158,7 +149,7 @@
     "height": 346,
     "chapter": "7",
     "figureCode": "Hình tr.497",
-    "caption": "Ảnh hưởng của hệ vi sinh vật đường ruột Ghép tạng ở bệnh nhân mắc hội chứng ruột kích thích | Tế bào gốc ruột | Đặc điểm",
+    "caption": "Tương tác giữa tế bào gốc ruột và hệ vi sinh vật đường ruột trong điều trị",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -167,7 +158,7 @@
     "height": 493,
     "chapter": "8",
     "figureCode": "Hình tr.536",
-    "caption": "508 Liệu pháp tế bào gốc | Biopsy",
+    "caption": "Chu trình kỹ thuật mô: sinh thiết, phân lập, nuôi cấy, biệt hóa và tạo mảnh ghép 3D",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -176,7 +167,7 @@
     "height": 441,
     "chapter": "9",
     "figureCode": "Hình tr.604",
-    "caption": "REX1 | Apoptotic body | formation",
+    "caption": "Điều hòa tế bào gốc bởi ECM, yếu tố hòa tan, tiếp xúc tế bào và lực cơ sinh học",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -185,7 +176,7 @@
     "height": 408,
     "chapter": "9",
     "figureCode": "Hình tr.606",
-    "caption": "Pathogenesis research | Hepatocytes | Diseases modelling",
+    "caption": "Quy trình iPSC đặc hiệu bệnh nhân trong mô hình hóa bệnh gan và sàng lọc thuốc",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -194,7 +185,7 @@
     "height": 419,
     "chapter": "9",
     "figureCode": "Hình tr.610",
-    "caption": "Modification of cell behaviour | actin | Liên kết thụ thể Cơ sinh học lực lượng",
+    "caption": "Tương tác tế bào – ma trận ngoại bào (ECM) và cơ chế truyền tín hiệu cơ sinh học",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -203,7 +194,7 @@
     "height": 328,
     "chapter": "9",
     "figureCode": "Hình tr.632",
-    "caption": "Mesenchymal stem cell (MSC) Self renewal | Differentiation | Tế bào tạo xương Tế bào sụn Nơron",
+    "caption": "Tự tái tạo và biệt hóa của MSC thành tạo cốt bào, tế bào sụn, tế bào mỡ và tế bào cơ",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -212,7 +203,7 @@
     "height": 578,
     "chapter": "10",
     "figureCode": "Hình tr.665",
-    "caption": "Angiogenesis | in organ and | tissue",
+    "caption": "Các vai trò đa dạng của tế bào gốc trong y học tái tạo, tạo mạch và điều trị ung thư",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -221,7 +212,7 @@
     "height": 509,
     "chapter": "10",
     "figureCode": "Hình tr.678",
-    "caption": "Viral infection | Increase immune | response and autoimmunity",
+    "caption": "Các yếu tố ảnh hưởng đến tế bào gốc và tác dụng phụ tiềm ẩn (tạo u, độc tính, miễn dịch)",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -230,7 +221,7 @@
     "height": 507,
     "chapter": "10",
     "figureCode": "Hình tr.701",
-    "caption": "Cell survival | Dose 1 Dose 2 | Primary endpoint: Safety at 12 months",
+    "caption": "Quy trình sản xuất đạt chuẩn GMP, thử nghiệm tiền lâm sàng và cấp phép ATMP (STEM-PD)",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -239,7 +230,7 @@
     "height": 410,
     "chapter": "11",
     "figureCode": "Hình tr.736",
-    "caption": "Reprogramming | Skin Cells for Neurodegenerative | Diseases",
+    "caption": "Dòng thời gian các cột mốc đột phá và thử nghiệm lâm sàng tế bào gốc (1981–2021)",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -248,7 +239,7 @@
     "height": 425,
     "chapter": "11",
     "figureCode": "Hình tr.736",
-    "caption": "Initial Derivation of Human iPSCs lines in Europe | First AESC Therapy Trail | for AMD",
+    "caption": "Tiến trình phát triển tế bào gốc phôi, iPSC và y học tái tạo tại châu Âu (1999–2016)",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -257,7 +248,7 @@
     "height": 466,
     "chapter": "11",
     "figureCode": "Hình tr.738",
-    "caption": "Stem Cell Research | Asia Regenerative | Medicine Consortium For India & Japan",
+    "caption": "Hợp tác nghiên cứu tế bào gốc và y học tái tạo tại khu vực châu Á – Thái Bình Dương",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -266,7 +257,7 @@
     "height": 430,
     "chapter": "11",
     "figureCode": "Hình tr.739",
-    "caption": "Stem Cell Bank | Establishment | Mesenchymal Stem Cells for Neurological Diseases",
+    "caption": "Ngân hàng tế bào gốc và nghiên cứu MSC cho bệnh lý thần kinh tại Mỹ Latinh",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -275,7 +266,7 @@
     "height": 305,
     "chapter": "11",
     "figureCode": "Hình tr.753",
-    "caption": "tissue Vascularized heart | tissue Biomaterials and | cells",
+    "caption": "Các công nghệ mới nổi trong nghiên cứu tế bào gốc: chỉnh sửa gen, organoid và in sinh học 3D",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -284,7 +275,7 @@
     "height": 648,
     "chapter": "11",
     "figureCode": "Hình tr.754",
-    "caption": "Enhance efficiency of stem cell genome targeting with new tools | Edit pathogenic mutations in iPSCs for non-malignant self-transplantation ",
+    "caption": "Ứng dụng chỉnh sửa bộ gen tế bào gốc trong chuyển dịch lâm sàng và mô hình hóa bệnh",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -293,7 +284,7 @@
     "height": 361,
     "chapter": "11",
     "figureCode": "Hình tr.755",
-    "caption": "Spinal cord injuries | Economic impact | Scalable manufacturing",
+    "caption": "Tác động toàn cầu và tiềm năng phát triển quy mô sản xuất liệu pháp tế bào gốc",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -302,7 +293,7 @@
     "height": 364,
     "chapter": "11",
     "figureCode": "Hình tr.765",
-    "caption": "These cells have the ability to divide and differentiate infinitely, and they generate the embryo, non-embryonic membranes, and all bodily t",
+    "caption": "So sánh đặc tính tế bào gốc toàn năng, tế bào gốc phôi vạn năng và tế bào gốc trưởng thành",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   },
   {
@@ -311,7 +302,7 @@
     "height": 1057,
     "chapter": "11",
     "figureCode": "Hình tr.766",
-    "caption": "Hình minh họa trang 766 — Thử nghiệm Lâm sàng, Khung Pháp lý Toàn cầu & Đạo đức (ELSI)",
+    "caption": "Phân loại 5 nguồn tế bào gốc: phôi, chuyển nhân tế bào soma, biến đổi chuyển nhân, thai nhi và trưởng thành",
     "source": "Liệu pháp Tế bào gốc (Scrivener Publishing / John Wiley & Sons, 2025)"
   }
 ]

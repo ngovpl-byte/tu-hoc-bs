@@ -24,13 +24,17 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_001.jpg",
+            "file": "img_015.jpg",
             "width": 570,
             "height": 156,
             "figureCode": "Hình 1.1",
-            "caption": "Ba trụ cột của y học tái tạo mô trong trẻ hóa thẩm mỹ.",
+            "caption": "Sơ đồ giải phẫu 5 lớp khuôn mặt và hệ thống dây chằng giữ – nền tảng đánh giá lão hóa đa tầng.",
             "chapter": "1",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+          },
+          {
+            "type": "pearl",
+            "text": "Sự suy giảm giao tiếp tế bào từ khoảng 35 tuổi gắn liền với rút ngắn telomere đầu nhiễm sắc thể và tích tụ các 'tế bào zombie' (tế bào lão hóa không chết theo chương trình nhưng tiết yếu tố gây viêm vô trùng). Bên cạnh bảo tồn ty thể (mitochondria) và điều chỉnh biểu sinh (epigenetics), bác sĩ cần sàng lọc kỹ bệnh nhân rối loạn hình thể (BDD) để tránh can thiệp không mang lại lợi ích tâm lý."
           }
         ]
       },
@@ -78,9 +82,13 @@ window.BOOK_CHAPTERS = [
             "width": 382,
             "height": 568,
             "figureCode": "Hình 1.2",
-            "caption": "Cơ chế truyền tín hiệu cận tiết kích thích nguyên bào sợi và tân sinh mạch máu.",
+            "caption": "Hệ thống chụp ảnh vi tính Canfield VISIA đánh giá sắc tố, lỗ chân lông, giãn mạch và tổn thương UV.",
             "chapter": "1",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+          },
+          {
+            "type": "pearl",
+            "text": "Hệ thống chụp ảnh vi tính Canfield VISIA cho phép lượng hóa khách quan tải lượng vi khuẩn, viêm, kích thước lỗ chân lông, giãn mạch, sắc tố, tổn thương UV và tuổi sinh học của da trước – sau điều trị."
           }
         ]
       },
@@ -131,11 +139,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_020.jpg",
+            "file": "img_152.jpg",
             "width": 382,
             "height": 463,
             "figureCode": "Hình 2.1",
-            "caption": "So sánh cấu trúc ranh giới bì – thượng bì và mật độ collagen giữa da trẻ và da lão hóa.",
+            "caption": "Hình ảnh VISIA trước điều trị cho thấy lão hóa vùng quanh ổ mắt và rãnh lệ ở người trưởng thành.",
             "chapter": "2",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -185,11 +193,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_021.jpg",
+            "file": "img_153.jpg",
             "width": 382,
             "height": 463,
             "figureCode": "Hình 2.2",
-            "caption": "Sự biến đổi của nguyên bào sợi và hệ mao mạch nhú bì trong quá trình lão hóa.",
+            "caption": "Hình ảnh VISIA theo dõi cải thiện chất lượng da và độ mịn bề mặt sau liệu trình tái tạo.",
             "chapter": "2",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -212,6 +220,10 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Tuyệt đối không sử dụng các sản phẩm dán nhãn 'tế bào gốc' không rõ nguồn gốc xuất xứ để tiêm trực tiếp vào trung bì hoặc tĩnh mạch."
+          },
+          {
+            "type": "pearl",
+            "text": "Tại Vương quốc Anh, Cơ quan Mô người (Human Tissue Authority – HTA) chịu trách nhiệm cấp phép và giám sát quy trình xử lý, lưu trữ, phân phối các dòng tế bào gốc và mô đồng loại nhằm bảo đảm an toàn sinh học."
           }
         ]
       }
@@ -242,13 +254,17 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_039.jpg",
+            "file": "img_020.jpg",
             "width": 382,
             "height": 289,
             "figureCode": "Hình 3.1",
-            "caption": "Minh họa tiến trình cải thiện sẹo mụn và chất lượng da qua phác đồ tái tạo đa tầng.",
+            "caption": "Ca lâm sàng mụn trứng cá viêm – mủ nặng vùng má ở phụ nữ trưởng thành trên ảnh VISIA trước điều trị.",
             "chapter": "3",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+          },
+          {
+            "type": "pearl",
+            "text": "Ở phụ nữ trưởng thành bị mụn trứng cá kéo dài sau dậy thì, cần phân biệt hai cơ chế nội tiết chính: tăng nhạy cảm di truyền của tuyến bã với androgen bình thường hoặc tăng androgen thực sự (như hội chứng buồng trứng đa nang – PCOS)."
           }
         ]
       },
@@ -292,11 +308,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_040.jpg",
+            "file": "img_021.jpg",
             "width": 382,
             "height": 288,
             "figureCode": "Hình 3.2",
-            "caption": "Đối chiếu hình ảnh trước và sau điều trị tái tạo đa tầng sẹo mụn và lão hóa.",
+            "caption": "Đáp ứng giảm rõ rệt tổn thương viêm và ban đỏ vùng má sau phác đồ tái tạo phối hợp.",
             "chapter": "3",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -349,11 +365,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_058.jpg",
+            "file": "img_039.jpg",
             "width": 508,
             "height": 338,
             "figureCode": "Hình 4.1",
-            "caption": "Quy trình thu hoạch mô mỡ tự thân nhẹ nhàng và phân tách quần thể tế bào tái tạo.",
+            "caption": "Đánh giá thiếu hụt thể tích mô mềm vùng mặt trước khi thu hoạch mỡ và ghép tế bào gốc mô mỡ (ADSC).",
             "chapter": "4",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -403,11 +419,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_059.jpg",
+            "file": "img_040.jpg",
             "width": 758,
             "height": 320,
             "figureCode": "Hình 4.2",
-            "caption": "So sánh ứng dụng của Microfat bù thể tích và Nanofat tiêm nông trẻ hóa chất lượng da.",
+            "caption": "Phục hồi thể tích tự nhiên và cải thiện chất lượng da sau ghép mỡ tăng cường tế bào.",
             "chapter": "4",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -464,7 +480,7 @@ window.BOOK_CHAPTERS = [
             "width": 372,
             "height": 296,
             "figureCode": "Hình 5.1",
-            "caption": "Thành phần tế bào đa dạng bên trong phân đoạn mạch máu mô đệm (SVF).",
+            "caption": "Tổn thương tăng sắc tố sau viêm (PIH) trên làn da sẫm màu Fitzpatrick V–VI trước điều trị.",
             "chapter": "5",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -518,9 +534,13 @@ window.BOOK_CHAPTERS = [
             "width": 394,
             "height": 296,
             "figureCode": "Hình 5.2",
-            "caption": "Ứng dụng SVF kích thích tân sinh mạch máu và làm mềm mô sẹo xơ.",
+            "caption": "Cải thiện sắc tố đồng đều và giảm thâm sau viêm trên nền da Fitzpatrick V–VI sau liệu trình tái tạo.",
             "chapter": "5",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+          },
+          {
+            "type": "pearl",
+            "text": "Ngoài trẻ hóa da và liền sẹo, SVF tách từ mô mỡ còn được ứng dụng trong các ca viêm nang lông mạn tính (như ca lâm sàng Bệnh nhân L) và cải thiện sắc tố sau viêm (PIH) trên làn da Fitzpatrick V–VI khi kết hợp kiểm soát viêm."
           }
         ]
       },
@@ -575,7 +595,7 @@ window.BOOK_CHAPTERS = [
             "width": 366,
             "height": 458,
             "figureCode": "Hình 6.1",
-            "caption": "Cơ chế tín hiệu nội bào khi các yếu tố tăng trưởng gắn vào thụ thể màng tế bào.",
+            "caption": "Đánh giá da lão hóa với nếp nhăn tĩnh và giảm đàn hồi trước liệu pháp yếu tố tăng trưởng.",
             "chapter": "6",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -629,7 +649,7 @@ window.BOOK_CHAPTERS = [
             "width": 348,
             "height": 458,
             "figureCode": "Hình 6.2",
-            "caption": "Sơ đồ tác động của EGF, bFGF và VEGF lên quá trình tái tạo thượng bì – trung bì.",
+            "caption": "Cải thiện độ săn chắc và bề mặt da sau liệu trình kích thích sinh học và yếu tố tăng trưởng.",
             "chapter": "6",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -678,13 +698,17 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_115.jpg",
+            "file": "img_043.jpg",
             "width": 308,
             "height": 564,
             "figureCode": "Hình 7.1",
-            "caption": "Phân tích vùng chảy xệ tầng mặt dưới và kế hoạch phối hợp nâng cơ tái tạo đa mô thức.",
+            "caption": "Ca lâm sàng lão hóa trung–nặng vùng mặt dưới và đường viền hàm trước điều trị đa mô thức.",
             "chapter": "7",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+          },
+          {
+            "type": "pearl",
+            "text": "Trong tạo hình sống mũi và cằm bằng chất làm đầy sinh học CMC + PCL (polycaprolactone), CMC tạo hiệu quả làm đầy thể tích vật lý trong 2–3 tháng đầu, sau đó cơ chế kích thích tăng sinh collagen của PCL tiếp quản tác dụng bền vững. Trước thủ thuật đặt chỉ nâng cơ đa răng PDO, bệnh nhân bắt buộc phải ở tư thế đứng thẳng, nhìn thẳng để đánh dấu ở cả trạng thái thư giãn và biểu cảm."
           }
         ]
       },
@@ -736,7 +760,7 @@ window.BOOK_CHAPTERS = [
             "width": 330,
             "height": 493,
             "figureCode": "Hình 7.2",
-            "caption": "Kết quả nâng cơ viền hàm và cải thiện chất lượng da sau 3–6 tháng điều trị đa mô thức.",
+            "caption": "Cải thiện độ gọn đường viền hàm và chất lượng mô mềm vùng mặt dưới sau phác đồ kết hợp.",
             "chapter": "7",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -793,7 +817,7 @@ window.BOOK_CHAPTERS = [
             "width": 308,
             "height": 401,
             "figureCode": "Hình 8.1",
-            "caption": "So sánh quy trình ly tâm và cấu trúc mạng lưới fibrin giữa PRP và PRF.",
+            "caption": "Đánh giá góc nghiêng cấu trúc da và mô mềm vùng hàm – cổ trước khi thực hiện PRP/PRF.",
             "chapter": "8",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -852,9 +876,13 @@ window.BOOK_CHAPTERS = [
             "width": 382,
             "height": 288,
             "figureCode": "Hình 8.2",
-            "caption": "Ứng dụng tiêm vi điểm PRP vùng da đầu và PRF trong trẻ hóa vùng quanh mắt.",
+            "caption": "Vùng mặt giữa – dưới với rãnh mũi má và nếp nhăn tĩnh thường chỉ định phối hợp PRF/PRP.",
             "chapter": "8",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+          },
+          {
+            "type": "pearl",
+            "text": "Bên cạnh da liễu thẩm mỹ, Fibrin giàu tiểu cầu (PRF) còn được ứng dụng rộng rãi trong cấy ghép nha khoa (dental implants) để lấp đầy ổ nhổ răng, tăng tưới máu và đẩy nhanh quá trình lành xương."
           }
         ]
       },
@@ -905,13 +933,17 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_153.jpg",
+            "file": "img_150.jpg",
             "width": 358,
             "height": 426,
             "figureCode": "Hình 9.1",
-            "caption": "Cơ chế đưa PRP và dưỡng chất tái tạo qua vi kênh laser phân đoạn / lăn kim.",
+            "caption": "Tình trạng ban đỏ và sẹo lõm sau mụn vùng má trước khi phối hợp laser/peel và tái tạo tế bào.",
             "chapter": "9",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+          },
+          {
+            "type": "pearl",
+            "text": "Trên bệnh nhân da sẫm màu (Fitzpatrick V–VI), mặt nạ/lột da hóa học đa lớp (multi-layer peel) phối hợp nồng độ thấp giúp giảm thiểu nguy cơ bỏng và tăng sắc tố sau viêm (PIH) so với dùng đơn chất nồng độ cao."
           }
         ]
       },
@@ -959,11 +991,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_154.jpg",
+            "file": "img_058.jpg",
             "width": 364,
             "height": 494,
             "figureCode": "Hình 9.2",
-            "caption": "Phối hợp căng chỉ sinh học với liệu pháp tái tạo mô cải thiện cấu trúc da.",
+            "caption": "Kỹ thuật luồn chỉ nâng cơ PDO kết hợp kích thích sinh học tại vùng má.",
             "chapter": "9",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -1020,7 +1052,7 @@ window.BOOK_CHAPTERS = [
             "width": 356,
             "height": 322,
             "figureCode": "Hình 10.1",
-            "caption": "Tổng hợp kết quả lâm sàng trước – sau của các phác đồ y học tái tạo thẩm mỹ.",
+            "caption": "Đánh giá khách quan cấu trúc khuôn mặt góc thẳng trong tổng kết ca bệnh trước – sau.",
             "chapter": "10",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }
@@ -1074,7 +1106,7 @@ window.BOOK_CHAPTERS = [
             "width": 310,
             "height": 385,
             "figureCode": "Hình 10.2",
-            "caption": "Hướng phát triển tương lai của exosome vô bào và kỹ thuật mô trong da liễu thẩm mỹ.",
+            "caption": "Đánh giá góc nghiêng phải đối chiếu sự hài hòa đường nét sau điều trị tái tạo.",
             "chapter": "10",
             "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
           }

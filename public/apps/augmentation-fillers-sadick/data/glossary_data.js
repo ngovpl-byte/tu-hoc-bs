@@ -56,7 +56,7 @@ window.GLOSSARY_DATA = [
   },
   {
     "en": "Hyaluronidase",
-    "vi": "Enzyme thủy phân đặc hiệu axit hyaluronic, dùng chỉnh sửa quá liều hoặc cấp cứu tắc mạch",
+    "vi": "Enzyme thủy phân axit hyaluronic; cấp cứu tắc mạch dùng phác đồ xung liều cao ≥ 500 IU (500–1.500 IU/vùng) lặp lại mỗi 1 giờ",
     "category": "Cấp cứu"
   },
   {

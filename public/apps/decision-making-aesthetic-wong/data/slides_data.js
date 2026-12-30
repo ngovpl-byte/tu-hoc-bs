@@ -12,14 +12,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kết quả thẩm mỹ tự nhiên bắt nguồn từ việc hiểu nguyên nhân gốc rễ, tôn trọng tỷ lệ giải phẫu và cá nhân hóa kế hoạch điều trị.",
-    "imageCaption": "Ra quyết định trong Thực hành Thẩm mỹ (2022)",
+    "imageCaption": "",
     "speakerNotes": "Slide mở đầu tổng quan cấu trúc 11 chương của sách từ tư vấn tâm lý, sinh học da, giải phẫu từng vùng mặt đến da đầu và phối hợp phẫu thuật."
   },
   {
     "chapter": "1",
     "layout": "bullets",
     "title": "Mô hình Tư vấn Thẩm mỹ Lấy Bệnh nhân làm Trung tâm",
-    "subtitle": "Chương 1 · Chuyển dịch từ Tư vấn Giao dịch sang Giá trị Gia tăng [tr.14–18]",
+    "subtitle": "Chương 1 · Chuyển dịch từ Tư vấn Giao dịch sang Giá trị Gia tăng",
     "bullets": [
       "Tư vấn giao dịch: 20–30 phút, bệnh nhân tự chọn thủ thuật và ngân sách trước, hạn chế giáo dục nguyên nhân.",
       "Tư vấn lấy bệnh nhân làm trung tâm: tới 60 phút, bác sĩ dẫn dắt quy trình 4 bước và hẹn tái khám điều trị.",
@@ -28,13 +28,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sử dụng câu hỏi 'Có/Không' trong lúc giải thích giúp tạo chuỗi đồng thuận ngầm trước khi trình bày kế hoạch điều trị.",
-    "speakerNotes": "Nhấn mạnh vai trò của bảng câu hỏi tiền tư vấn cả trong thấu hiểu nhu cầu lẫn tính KPI phòng khám."
+    "speakerNotes": "Nhấn mạnh vai trò của bảng câu hỏi tiền tư vấn cả trong thấu hiểu nhu cầu lẫn tính KPI phòng khám.",
+    "imageCaption": ""
   },
   {
     "chapter": "1",
     "layout": "table",
     "title": "Chiến lược Giải quyết Lo ngại của Bệnh nhân",
-    "subtitle": "Chương 1 · Bảng 1.1: Xử lý rào cản tâm lý trong buổi tư vấn [tr.19]",
+    "subtitle": "Chương 1 · Bảng 1.1: Xử lý rào cản tâm lý trong buổi tư vấn",
     "bullets": [],
     "table": {
       "headers": [
@@ -77,7 +78,7 @@ window.SLIDES_DATA = [
     "chapter": "1",
     "layout": "bullets",
     "title": "Sàng lọc Tâm lý và Rối loạn Biến dạng Cơ thể (BDD)",
-    "subtitle": "Chương 1 · Công cụ COPS, Kiểm tra Lo âu Ngoại hình và Mô hình STEP [tr.20–21]",
+    "subtitle": "Chương 1 · Công cụ COPS, Kiểm tra Lo âu Ngoại hình và Mô hình STEP",
     "bullets": [
       "Tỷ lệ mắc BDD ở bệnh nhân tìm đến thẩm mỹ có thể lên tới 53% — nhận diện sót dễ dẫn đến thất bại dù thủ thuật chuẩn.",
       "Bảng câu hỏi COPS (9 mục, thang 0–72): điểm < 30 gợi ý ít khả năng mắc BDD.",
@@ -94,7 +95,7 @@ window.SLIDES_DATA = [
     "chapter": "2",
     "layout": "two_col_image",
     "title": "Sinh học Lão hóa Da và Quá trình Lành thương 3 Pha",
-    "subtitle": "Chương 2 · Collagen, Elastin, HA và Cơ chế Tái tạo Có kiểm soát [tr.24–28]",
+    "subtitle": "Chương 2 · Collagen, Elastin, HA và Cơ chế Tái tạo Có kiểm soát",
     "bullets": [
       "Lớp bì chủ yếu chứa collagen type I và III; tia UV hoạt hóa AP-1, NF-κB và MMPs làm thoái hóa chất nền ngoại bào.",
       "Người trưởng thành mất trung bình 1% lượng collagen da mỗi năm; tiếp xúc UV gây tích tụ sợi đàn hồi biến tính (solar elastosis).",
@@ -103,15 +104,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Các thủ thuật thẩm mỹ da hoạt động dựa trên nguyên lý tạo vi tổn thương có kiểm soát để kích hoạt chuỗi lành thương sinh lý.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Hình 2.5: Mô học da lão hóa do ánh sáng (×20) cho thấy solar elastosis dày đặc ở lớp bì [tr.27]",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Liên hệ hình ảnh mô học solar elastosis với chiến lược phục hồi chất lượng da trước khi nâng cơ hoặc làm đầy."
   },
   {
     "chapter": "2",
     "layout": "bullets",
     "title": "Điều trị Tại chỗ và Tái tạo Bề mặt Da",
-    "subtitle": "Chương 2 · Vitamin C, Retinol, Lột da Hóa học và Tẩy da Cơ học [tr.28–33]",
+    "subtitle": "Chương 2 · Vitamin C, Retinol, Lột da Hóa học và Tẩy da Cơ học",
     "bullets": [
       "Vitamin C (L-ascorbic acid): ức chế melanin, tăng tổng hợp collagen; phối hợp vitamin E tăng gấp đôi bảo vệ UV.",
       "Retinol: chuyển hóa thành acid retinoic chuẩn vàng chống lão hóa; tránh dùng trong thai kỳ và cho con bú.",
@@ -128,7 +129,7 @@ window.SLIDES_DATA = [
     "chapter": "2",
     "layout": "table",
     "title": "So sánh Các Công nghệ Dựa trên Năng lượng (EBD)",
-    "subtitle": "Chương 2 · Plasma lạnh, Laser/IPL, LED, HIFU và Tần số Vô tuyến [tr.34–42]",
+    "subtitle": "Chương 2 · Plasma lạnh, Laser/IPL, LED, HIFU và Tần số Vô tuyến",
     "bullets": [],
     "table": {
       "headers": [
@@ -173,7 +174,7 @@ window.SLIDES_DATA = [
     "chapter": "2",
     "layout": "bullets",
     "title": "Mesotherapy: Kỹ thuật Đưa hoạt chất & 4 Nhóm Sản phẩm",
-    "subtitle": "Chương 2 · Skin Boosters, Biostimulators, Growth Factors và PRP [tr.42–48]",
+    "subtitle": "Chương 2 · Skin Boosters, Biostimulators, Growth Factors và PRP",
     "bullets": [
       "Kỹ thuật: tiêm nappage (1–2 mm), bút lăn kim (0,25–2,5 mm), súng tiêm tự động, đầu dập 0,6 mm hoặc tắm plasma.",
       "Skin boosters (HA không/ít liên kết chéo): giữ nước gấp 1.000 lần trọng lượng, tồn tại < 24 giờ, hiệu quả ~6 tháng.",
@@ -190,7 +191,7 @@ window.SLIDES_DATA = [
     "chapter": "3",
     "layout": "two_col_image",
     "title": "Vùng Trán: Cơ Trán và Phòng tránh Sụp Lông mày",
-    "subtitle": "Chương 3 · Cơ chế SNAP-25 và Quy tắc Tiêm Độc tố Botulinum [tr.52–60]",
+    "subtitle": "Chương 3 · Cơ chế SNAP-25 và Quy tắc Tiêm Độc tố Botulinum",
     "bullets": [
       "Cơ trán (frontalis) là cơ duy nhất nâng lông mày; bệnh nhân sụp mi thường co bù trừ cơ trán.",
       "Độc tố botulinum type A cắt protein SNAP-25 trong phức hợp SNARE, ức chế xuất bào acetylcholine.",
@@ -199,15 +200,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn đánh giá tình trạng sụp mi tiềm ẩn trước khi tiêm cơ trán; xóa hoàn toàn trương lực cơ trán ở người sụp mi bù trừ sẽ làm nặng thêm che khuất tầm nhìn.",
-    "imageFile": "img_006.jpg",
-    "imageCaption": "Hình 3.9: Ca 3.2 (nữ, 49 tuổi) tiêm 4 điểm × 2,5 đơn vị = 10 đơn vị Botox giữ cử động tự nhiên [tr.60]",
+    "imageFile": "img_007.jpg",
+    "imageCaption": "Hình 3.1: Giải phẫu 3D nhóm cơ biểu cảm vùng mặt trên gồm cơ trán (A), cơ cau mày (B) và cơ mảnh khảnh (C).",
     "speakerNotes": "Minh họa vị trí các chấm xanh cao trên trán giúp xóa nếp nhăn mà không hạ cung mày."
   },
   {
     "chapter": "3",
     "layout": "two_col_image",
     "title": "Nếp nhăn Gian mày & Phối hợp Đa mô thức Vùng Trán",
-    "subtitle": "Chương 3 · Cơ Procerus, Cơ Cau mày và Tiêm HA Nếp nhăn Tĩnh [tr.54–58]",
+    "subtitle": "Chương 3 · Cơ Procerus, Cơ Cau mày và Tiêm HA Nếp nhăn Tĩnh",
     "bullets": [
       "Nếp nhăn dọc gian mày do cơ procerus (nếp ngang sống mũi) và cơ corrugator supercilii (kéo sát đầu mày).",
       "Liều botulinum gian mày trung bình 15–25 đơn vị: tiêm sâu ở procerus/đầu trong cau mày, nông ở đầu ngoài cau mày; cách bờ ổ mắt ≥ 1 cm.",
@@ -217,14 +218,14 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Trong Ca lâm sàng 3.1 (nam 32 tuổi), phối hợp 3 buổi (Botox → HA tuyến tính ngược → peel bề mặt) đưa điểm nếp nhăn từ độ 3 về độ 0.",
     "imageFile": "img_007.jpg",
-    "imageCaption": "Hình 3.6: Kỹ thuật tiêm tuyến tính ngược vùng trán bằng 1 ml HA độ nhớt thấp [tr.58]",
+    "imageCaption": "Hình 3.1: Giải phẫu 3D nhóm cơ biểu cảm vùng mặt trên gồm cơ trán (A), cơ cau mày (B) và cơ mảnh khảnh (C).",
     "speakerNotes": "Nhấn mạnh trình tự xử lý: thư giãn cơ trước, làm đầy nếp tĩnh sau, rồi mới cải thiện bề mặt da."
   },
   {
     "chapter": "3",
     "layout": "two_col_image",
     "title": "Case Study Vùng Trán: Đánh giá Thang điểm trước & sau",
-    "subtitle": "Chương 3 · Kiểm soát Kỳ vọng Giữ Biểu cảm Tự nhiên ở Nam giới [tr.56–57]",
+    "subtitle": "Chương 3 · Kiểm soát Kỳ vọng Giữ Biểu cảm Tự nhiên ở Nam giới",
     "bullets": [
       "Ca 3.1: Nam 32 tuổi có nếp nhăn tĩnh gian mày độ 3 (nặng) và trán độ 2 (nhẹ) nhưng vẫn muốn giữ biểu cảm.",
       "Buổi 1: 25 đơn vị Botox gian mày + 10 đơn vị Botox trán.",
@@ -233,15 +234,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thang điểm đánh giá nếp nhăn khi nghỉ và khi cử động giúp lượng hóa tiến triển khách quan giữa các buổi.",
-    "imageFile": "img_006.jpg",
-    "imageCaption": "Hình 3.4: Kết quả Ca lâm sàng 3.1 trước (trên) và sau liệu trình 3 buổi (dưới) [tr.57]",
+    "imageFile": "img_007.jpg",
+    "imageCaption": "Hình 3.1: Giải phẫu 3D nhóm cơ biểu cảm vùng mặt trên gồm cơ trán (A), cơ cau mày (B) và cơ mảnh khảnh (C).",
     "speakerNotes": "Lưu ý điều chỉnh liều botox vùng trán ở nam giới vừa đủ để không tạo cảm giác đơ cứng."
   },
   {
     "chapter": "4",
     "layout": "two_col_image",
     "title": "Vùng Dưới hốc mắt: Rãnh lệ và Khái niệm Vectơ âm",
-    "subtitle": "Chương 4 · Ranh giới Mi – Má và Lựa chọn HA Ưa nước Thấp [tr.63–66]",
+    "subtitle": "Chương 4 · Ranh giới Mi – Má và Lựa chọn HA Ưa nước Thấp",
     "bullets": [
       "Rãnh lệ đi từ khóe mắt trong đến đường giữa đồng tử, nổi rõ hơn khi có vectơ âm (nhãn cầu nhô trước xương gò má).",
       "Teo mỡ lan rộng làm lộ bờ ổ mắt và hạ thấp điểm nối mi – má, tạo cảm giác mi dưới dài.",
@@ -250,15 +251,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi tiêm HA vùng hốc mắt, luôn cảnh giác biến chứng nặng nhất là tắc mạch ngược dòng gây hoại tử da và mù lòa.",
-    "imageFile": "img_008.jpg",
-    "imageCaption": "Hình 4.3: Ranh giới bờ ổ mắt (Orbital rim) và điểm nối mi – má (Lid-cheek junction) [tr.64]",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Phân biệt tiêm sâu cho rãnh lệ thật sự và tiêm nông (cannula 28G) cho rãnh mi – má."
   },
   {
     "chapter": "4",
     "layout": "two_col_image",
     "title": "Nếp nhăn Đuôi mắt (Crow's Feet) & Rãnh lệ Phối hợp",
-    "subtitle": "Chương 4 · Tiêm Chữ C Quanh mắt và Ca Rãnh lệ Đa mô thức [tr.66–75]",
+    "subtitle": "Chương 4 · Tiêm Chữ C Quanh mắt và Ca Rãnh lệ Đa mô thức",
     "bullets": [
       "Nếp nhăn đuôi mắt vuông góc sợi cơ vòng mắt; tiêm 3 điểm × 2,5 đơn vị (7,5 đơn vị/bên) hình chữ C quanh khóe mắt ngoài.",
       "Có thể đặt 15–30 sợi chỉ PDO đơn sợi trong bì mỗi bên (châu Á ≥ 50 sợi/bên) để tăng sinh collagen.",
@@ -267,15 +268,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mục tiêu tiêm botulinum vùng đuôi mắt là làm suy yếu vừa phải để giữ nụ cười tự nhiên, tránh làm nặng bọng mi dưới.",
-    "imageFile": "img_009.jpg",
-    "imageCaption": "Hình 4.13: Phối hợp tuyến tính ngược (đường thẳng) và bolus (điểm tròn) vùng dưới hốc mắt [tr.75]",
-    "speakerNotes": "Liên hệ Ca 4.1 (hình img_008) và Ca 4.2 (hình img_009) để học viên nhớ phối hợp HA + mesotherapy."
+    "imageFile": "img_019.jpg",
+    "imageCaption": "Hình 4.2: Cải thiện nếp nhăn đuôi mắt (vết chân chim) trước (trên) và sau tiêm độc tố botulinum vùng cơ vòng mắt (dưới).",
+    "speakerNotes": "Liên hệ Ca 4.1 và Ca 4.2 để học viên nhớ phối hợp HA + mesotherapy."
   },
   {
     "chapter": "4",
     "layout": "two_col_image",
     "title": "Hõm Thái dương và Nếp nhăn Đuôi mắt Lâm sàng",
-    "subtitle": "Chương 4 · Tiêm Sâu Màng xương vs Tiêm Nông và An toàn Mạch máu [tr.67–73]",
+    "subtitle": "Chương 4 · Tiêm Sâu Màng xương vs Tiêm Nông và An toàn Mạch máu",
     "bullets": [
       "Hõm thái dương là dấu hiệu lão hóa sớm làm lộ gò má và sa đuôi mày.",
       "Tiêm sâu (kim 27G vuông góc chạm màng xương): điểm an toàn cách bờ ổ mắt 1 cm và dưới mào thái dương 1 cm (2–3 ml/bên).",
@@ -284,15 +285,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thái dương có hệ mạch đa tầng phức tạp; thao tác chậm, đúng lớp giải phẫu giúp phòng ngừa mù lòa và liệt vận nhãn.",
-    "imageFile": "img_010.jpg",
-    "imageCaption": "Hình 4.10: Ca 4.1 trước và sau tiêm 7,5 đơn vị botulinum mỗi bên vùng đuôi mắt [tr.73]",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Nhắc lại 4 mốc ranh giới giải phẫu của hố thái dương."
   },
   {
     "chapter": "4",
     "layout": "two_col_image",
     "title": "Đánh giá Sụp mi (MRD), Ion hóa Plasma và Nâng Cung mày",
-    "subtitle": "Chương 4 · Thang MRD và Kỹ thuật Chấm điểm Plasma Mi mắt [tr.69–76]",
+    "subtitle": "Chương 4 · Thang MRD và Kỹ thuật Chấm điểm Plasma Mi mắt",
     "bullets": [
       "MRD bình thường đạt 4–4,5 mm (MRD = 2 mm: nhẹ; 1 mm: vừa; < 1 mm: nặng).",
       "Ion hóa plasma (PI): chấm từng điểm cách nhau 2 mm (~15 phút/bên) tạo vảy nâu thăng hoa cho da thừa mi nhẹ–trung bình.",
@@ -301,15 +302,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong Ca 4.3 (nữ 40 tuổi), chỉ 1 buổi ion hóa plasma đã giúp săn chắc da mi trên – mi dưới và giảm nếp nhăn dưới mắt.",
-    "imageFile": "img_011.jpg",
-    "imageCaption": "Hình 4.15: Ca 4.3 trước (trên) và sau 1 buổi ion hóa plasma vùng mi mắt (dưới) [tr.76]",
+    "imageFile": "img_018.jpg",
+    "imageCaption": "Hình 4.1: Thang phân độ sụp mi dựa trên khoảng cách phản xạ bờ mi (MRD): độ 0 bình thường đến độ 3 sụp mi nặng (≥ 4 mm).",
     "speakerNotes": "Nhấn mạnh bệnh nhân thoát vị mỡ mi trên nặng hoặc sụp mi thật sự vẫn cần phẫu thuật tạo hình mi."
   },
   {
     "chapter": "5",
     "layout": "two_col_image",
     "title": "Giải phẫu Mũi 5 Lớp & Hai Góc Thẩm mỹ Trọng yếu",
-    "subtitle": "Chương 5 · Góc Mũi trán, Góc Mũi môi và Quy tắc Đường giữa [tr.80–83]",
+    "subtitle": "Chương 5 · Góc Mũi trán, Góc Mũi môi và Quy tắc Đường giữa",
     "bullets": [
       "Góc mũi trán (nhìn nghiêng): 115–135° (nam ~130°, nữ ~135°). Góc mũi môi: nam 90–95°, nữ 95–100°.",
       "5 lớp mũi: da, mô dưới da nghèo mỡ, lớp cơ, màng sụn–màng xương và mạch máu–thần kinh chạy hai bên.",
@@ -318,15 +319,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tay không thuận phải bóp nhẹ hai bên thành xương mũi khi tiêm sống mũi để ngăn HA lan vào rãnh lệ và mi dưới.",
-    "imageFile": "img_018.jpg",
-    "imageCaption": "Hình 5.1: Giải phẫu cơ, hệ động tĩnh mạch và thần kinh vùng mũi [tr.81]",
+    "imageFile": "img_028.jpg",
+    "imageCaption": "Hình 5.1: Phân tích góc mũi – trán (115–135°) và góc mũi – môi (90–100°) trên góc nhìn nghiêng trong tạo hình mũi không phẫu thuật.",
     "speakerNotes": "Giải thích vì sao mọi mạch máu lớn của mũi tập trung hai bên, khiến đường giữa trên màng xương là mặt phẳng an toàn nhất."
   },
   {
     "chapter": "5",
     "layout": "bullets",
     "title": "Đánh giá Đầu mũi & Nếp nhăn Thỏ (Bunny Lines)",
-    "subtitle": "Chương 5 · Tiêm Botulinum Cơ Mũi và Cơ Hạ Vách ngăn [tr.83–85]",
+    "subtitle": "Chương 5 · Tiêm Botulinum Cơ Mũi và Cơ Hạ Vách ngăn",
     "bullets": [
       "Nếp nhăn thỏ xuất hiện dọc sống và cánh mũi, dễ rõ hơn sau botox trán/gian mày do co bù trừ.",
       "Điều trị nếp nhăn sống mũi (bunny lines): 4–5 đơn vị botulinum tại điểm co tối đa thành bên mũi, tránh xa rãnh mũi má để không làm sa môi trên.",
@@ -335,13 +336,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thẩm mỹ mũi nội khoa giúp cải thiện đường nét và che khuyết điểm tinh tế nhưng không thể thu nhỏ kích thước xương sụn thực sự như phẫu thuật.",
-    "speakerNotes": "Nhấn mạnh vai trò quản lý kỳ vọng bệnh nhân trước khi nâng mũi bằng filler."
+    "speakerNotes": "Nhấn mạnh vai trò quản lý kỳ vọng bệnh nhân trước khi nâng mũi bằng filler.",
+    "imageCaption": ""
   },
   {
     "chapter": "5",
     "layout": "two_col_image",
     "title": "Kỹ thuật Tiêm Đầu mũi An toàn & Theo dõi Thiếu máu",
-    "subtitle": "Chương 5 · Ca 5.1 & Ca 5.2: Tiêm Bolus Chậm và Giới hạn Điểm vào [tr.84–88]",
+    "subtitle": "Chương 5 · Ca 5.1 & Ca 5.2: Tiêm Bolus Chậm và Giới hạn Điểm vào",
     "bullets": [
       "Da đầu mũi dày và bám chắc vào sụn tạo sức căng lớn; quá nhiều mũi chọc kim khiến gel bị đẩy ngược ra ngoài.",
       "Khuyến cáo tối đa 1–2 điểm tiêm kim 27G, tiêm cực chậm trung bình 0,23 ml ở đầu mũi; có thể thêm 0,2–0,3 ml vào gai mũi để mở góc mũi môi.",
@@ -350,15 +352,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dấu hiệu cảnh báo đỏ: đầu mũi trắng nhợt ngay lúc tiêm là biểu hiện chèn ép hoặc tắc mạch cần dừng ngay và xử trí khẩn cấp.",
-    "imageFile": "img_019.jpg",
-    "imageCaption": "Hình 5.8: Ca 5.1 tiêm tuyến tính ngược sống mũi và bolus đầu mũi – trụ mũi (1 ml HA) [tr.87]",
-    "speakerNotes": "So sánh ca 5.1 (img_013) và ca 5.2 (img_014) về vị trí bolus trụ mũi."
+    "imageFile": "img_033.jpg",
+    "imageCaption": "Hình 5.3: Kỹ thuật tiêm tuyến tính dọc sống mũi và điểm bolus tại đầu mũi – trụ mũi (chấm xanh) trong tạo hình mũi không phẫu thuật.",
+    "speakerNotes": "So sánh ca 5.1 và ca 5.2 về vị trí bolus trụ mũi."
   },
   {
     "chapter": "6",
     "layout": "two_col_image",
     "title": "Má: Khoang mỡ Tầng giữa mặt và Sa trễ Giả",
-    "subtitle": "Chương 6 · Giải phẫu Rãnh giữa má và Dị hình Giới tính [tr.90–95]",
+    "subtitle": "Chương 6 · Giải phẫu Rãnh giữa má và Dị hình Giới tính",
     "bullets": [
       "Mỡ má nông bám chặt da nhưng lỏng lẻo với SMAS: khi teo mỡ sâu và tiêu xương sẽ gây sa trễ giả (pseudoptosis).",
       "Rãnh giữa má ngăn cách khoang mỡ mũi môi (phía trong) và khoang mỡ má trong nông (phía ngoài).",
@@ -367,15 +369,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Làm đầy vùng má giúp nâng đỡ gián tiếp rãnh mũi má và đường viền hàm trước khi phải tiêm trực tiếp vào rãnh dưới.",
-    "imageFile": "img_032.jpg",
-    "imageCaption": "Hình 6.2(c): Tương quan khoang mỡ má nông (vàng) và sâu (xanh) [tr.92]",
+    "imageFile": "img_037.jpg",
+    "imageCaption": "Hình 6.1: Phân bố các khoang mỡ nông (a–g, màu vàng) và khoang mỡ sâu (A–D, màu xanh) ở tầng giữa mặt.",
     "speakerNotes": "Nhấn mạnh yêu cầu bệnh nhân phải ngồi thẳng trong suốt quá trình đánh giá và tiêm má."
   },
   {
     "chapter": "6",
     "layout": "two_col_image",
     "title": "Đặc tính Lưu biến Filler & Chỉ gai Hội tụ Hai chiều",
-    "subtitle": "Chương 6 · Lựa chọn G', G'' và Cơ chế Kéo – Neo 3 Chiều [tr.93–94]",
+    "subtitle": "Chương 6 · Lựa chọn G', G'' và Cơ chế Kéo – Neo 3 Chiều",
     "bullets": [
       "Filler má lý tưởng: liên kết chéo bền vững, G' cao (lực nâng mạnh), kết dính trung bình và G'' cao (ít dịch chuyển).",
       "Kỹ thuật tam giác má: cannula 25G rải hình quạt trên màng xương từ rãnh giữa má ra cung gò má; vùng má ngoài tiêm lớp dưới da.",
@@ -384,15 +386,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phối hợp tiêm sâu trên màng xương tạo trụ nâng và tiêm nông đan chéo ở điểm gò má giúp tránh lồi lõm bề mặt.",
-    "imageFile": "img_033.jpg",
-    "imageCaption": "Hình 6.7: Định vị 3 sợi chỉ gai hai chiều vùng má (IN 1–3, OUT 1–3) [tr.94]",
+    "imageFile": "img_046.jpg",
+    "imageCaption": "Hình 6.2: Định vị 3 đường vectơ chỉ gai hai chiều vùng má trước (trên) và kết quả nâng đỡ mô mềm sau điều trị (dưới).",
     "speakerNotes": "Giải thích sự khác biệt giữa tái định vị 3 chiều bằng chỉ hai chiều và kéo 2 chiều đơn thuần."
   },
   {
     "chapter": "6",
     "layout": "two_col_image",
     "title": "Ca lâm sàng Trẻ hóa Má Đa mô thức (Ca 6.1 & 6.2)",
-    "subtitle": "Chương 6 · Phối hợp Filler Độ cứng Khác nhau, Chỉ và Peel Da [tr.95–100]",
+    "subtitle": "Chương 6 · Phối hợp Filler Độ cứng Khác nhau, Chỉ và Peel Da",
     "bullets": [
       "Ca 6.1 (nữ 70 tuổi, rãnh má độ 4, hõm dưới ổ mắt độ 4): Buổi 1 tiêm 1,5 ml HA mềm dưới mắt + 3 ml HA G' cao cho má.",
       "Buổi 2 đặt 3 sợi chỉ hai chiều mỗi bên (tổng 6 sợi) tái định vị mô mềm.",
@@ -401,15 +403,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong Ca 6.1, luôn phục hồi nền thể tích sâu bằng filler trước khi đặt chỉ và tái tạo bề mặt da.",
-    "imageFile": "img_034.jpg",
-    "imageCaption": "Hình 6.10: Ca 6.1 tiêm 1,5 ml HA dưới mắt và 3 ml HA má theo tuyến tính ngược & bolus [tr.97]",
+    "imageFile": "img_055.jpg",
+    "imageCaption": "Hình 6.3: Sơ đồ chồng lớp khoang mỡ nông (vàng) và khoang mỡ sâu (xanh) minh họa cơ chế trượt sa trễ giả vùng má.",
     "speakerNotes": "Phân tích sự kết hợp hai loại HA khác tính chất lưu biến trên cùng một bệnh nhân."
   },
   {
     "chapter": "7",
     "layout": "two_col_image",
     "title": "Giải phẫu Quanh miệng & Điều trị Cười hở lợi (Điểm Yonsei)",
-    "subtitle": "Chương 7 · Cơ Biểu cảm Miệng và Liều Thấp Botulinum [tr.102–107]",
+    "subtitle": "Chương 7 · Cơ Biểu cảm Miệng và Liều Thấp Botulinum",
     "bullets": [
       "Vùng quanh miệng giàu mạch máu (ĐM môi trên/dưới) và vận động liên tục; môi nam mỏng hơn và miệng rộng hơn nữ.",
       "Tiêm HA môi (bền 6–12 tháng): dùng tuyến tính ngược/bolus chậm vào viền môi, thân môi và nhân trung.",
@@ -418,15 +420,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Điểm Yonsei ức chế đồng thời 3 cơ nâng môi: levator labii superioris, LLSAN và zygomaticus minor.",
-    "imageFile": "img_053.jpg",
-    "imageCaption": "Hình 7.1(a): Hệ cơ biểu cảm vùng quanh miệng [tr.103]",
+    "imageFile": "img_064.jpg",
+    "imageCaption": "Hình 7.1: Đánh dấu các điểm tiêm độc tố botulinum quanh miệng (chấm đỏ) trước (trên) và kết quả làm mịn nếp nhăn quanh môi (dưới).",
     "speakerNotes": "Nhắc lại nguy cơ rối loạn phát âm nếu tiêm quá liều độc tố botulinum quanh miệng."
   },
   {
     "chapter": "7",
     "layout": "bullets",
     "title": "Nếp nhăn vs Nếp gấp Mũi má & Nếp nhăn Khóe miệng (DAO)",
-    "subtitle": "Chương 7 · Chiến lược Chọn Lớp Tiêm và Điểm Tiêm Cơ DAO [tr.107–110]",
+    "subtitle": "Chương 7 · Chiến lược Chọn Lớp Tiêm và Điểm Tiêm Cơ DAO",
     "bullets": [
       "Nếp nhăn mũi má (trên da): tiêm HA nhẹ–trung bình ở lớp biểu bì/bì; Nếp gấp mũi má thật (mất đỡ xương/mỡ): tiêm HA đặc ở bì sâu/dưới da hoặc nâng má.",
       "Nếp nhăn khóe miệng (marionette lines) kèm hõm tam giác do mất thể tích và co cơ hạ góc miệng (DAO).",
@@ -435,13 +437,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ bỏ qua nếp gấp mũi má khi trẻ hóa quanh miệng vì đây là vùng chuyển tiếp quyết định sự cân đối tầng mặt giữa – dưới.",
-    "speakerNotes": "Phân biệt kỹ vị trí tiêm DAO nằm ngoài đường marionette để bảo vệ cơ depressor labii inferioris."
+    "speakerNotes": "Phân biệt kỹ vị trí tiêm DAO nằm ngoài đường marionette để bảo vệ cơ depressor labii inferioris.",
+    "imageCaption": ""
   },
   {
     "chapter": "7",
     "layout": "two_col_image",
     "title": "Ca lâm sàng 7.2 & 7.3: Phối hợp 4 Buổi Vùng Quanh miệng",
-    "subtitle": "Chương 7 · Lộ trình Filler – Botulinum – Chỉ nâng cơ – Peel Hóa học [tr.111–116]",
+    "subtitle": "Chương 7 · Lộ trình Filler – Botulinum – Chỉ nâng cơ – Peel Hóa học",
     "bullets": [
       "Ca 7.2 (nữ 56 tuổi): 1 ml HA mềm môi + 1 ml HA đặc nếp nhăn khóe miệng đưa môi từ độ 0 lên độ 2.",
       "Ca 7.3 (nữ 70 tuổi, mọi chỉ số độ 4): Buổi 1 dùng 1 ml HA môi/nhân trung + 6 ml HA má/mũi má/khóe miệng.",
@@ -450,15 +453,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở bệnh nhân lớn tuổi lão hóa độ 4, phải chia lộ trình thành nhiều buổi tuần tự thay vì cố nhồi quá nhiều filler trong 1 lần.",
-    "imageFile": "img_054.jpg",
-    "imageCaption": "Hình 7.13: Ca 7.3 trước (trên) và sau liệu trình 4 buổi vùng quanh miệng (dưới) [tr.114]",
+    "imageFile": "img_064.jpg",
+    "imageCaption": "Hình 7.1: Đánh dấu các điểm tiêm độc tố botulinum quanh miệng (chấm đỏ) trước (trên) và kết quả làm mịn nếp nhăn quanh môi (dưới).",
     "speakerNotes": "Minh họa tính thực tế của mục tiêu giảm từ độ 4 xuống độ 1–2 ở bệnh nhân 70 tuổi."
   },
   {
     "chapter": "8",
     "layout": "bullets",
     "title": "Cằm: Đánh giá Tỷ lệ Dọc – Ngang và An toàn Mạch máu",
-    "subtitle": "Chương 8 · Mặt phẳng Frankfort, Mặt phẳng Riedel và Động mạch Cằm [tr.118–121]",
+    "subtitle": "Chương 8 · Mặt phẳng Frankfort, Mặt phẳng Riedel và Động mạch Cằm",
     "bullets": [
       "Tỷ lệ dọc 1/3 dưới: khoảng cách stomion – menton phải gấp đôi khoảng cách subnasale – stomion.",
       "Đánh giá ngang: trên mặt phẳng ngang Frankfort, đường thẳng đứng từ nasion vuông góc phải chạm pogonion; trên mặt phẳng Riedel, môi trên – môi dưới – pogonion thẳng hàng.",
@@ -467,13 +470,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tạo hình cằm lùi thường làm mũi trông nhỏ gọn và hài hòa hơn mà không cần can thiệp quá mức vào mũi.",
-    "speakerNotes": "Nhấn mạnh hai đường chuẩn thẩm mỹ nhìn nghiêng (Frankfort và Riedel) và vị trí giải phẫu ĐM cằm."
+    "speakerNotes": "Nhấn mạnh hai đường chuẩn thẩm mỹ nhìn nghiêng (Frankfort và Riedel) và vị trí giải phẫu ĐM cằm.",
+    "imageCaption": ""
   },
   {
     "chapter": "8",
     "layout": "two_col_image",
     "title": "Tạo hình Cằm Cân đối Kết hợp Tạo hình Môi (Ca 8.1 & 8.3)",
-    "subtitle": "Chương 8 · Phối hợp Filler Môi – Cằm và Tạo hình Cằm Nam tính [tr.122–126]",
+    "subtitle": "Chương 8 · Phối hợp Filler Môi – Cằm và Tạo hình Cằm Nam tính",
     "bullets": [
       "Ca 8.1 (nữ 40 tuổi): môi bất đối xứng (độ 2) và cằm ngắn (chiều cao độ 1); tiêm 1 ml HA môi + 2 ml HA G' cao tạo cằm nhọn.",
       "Kết quả Ca 8.1: chiều cao cằm đạt độ 2 lý tưởng và độ đầy môi đạt độ 4 cân đối.",
@@ -482,15 +486,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Lựa chọn filler có G' cao giúp tạo độ nhô và chiều dài cằm tối ưu với lượng sản phẩm tiết kiệm.",
-    "imageFile": "img_067.jpg",
-    "imageCaption": "Hình 8.6: Ca 8.1 trước (trên) và sau tạo hình môi (1 ml) + cằm nhọn (2 ml HA) [tr.123]",
+    "imageFile": "img_073.jpg",
+    "imageCaption": "Hình 8.1: Điểm tiêm độc tố botulinum tại đường giữa cơ cằm (chấm xanh) giúp làm phẳng bề mặt 'cằm quả bóng golf' trước (trên) và sau (dưới).",
     "speakerNotes": "So sánh kỹ thuật tạo cằm nhọn cho nữ (Ca 8.1) và tạo cằm vuông 2 củ bên cho nam chuyển giới (Ca 8.3)."
   },
   {
     "chapter": "8",
     "layout": "two_col_image",
     "title": "Xử trí Cằm Lúm đồng tiền (Da cam / Quả bóng golf)",
-    "subtitle": "Chương 8 · Tiêm Độc tố Botulinum Đường giữa vào Cơ Cằm [tr.121–125]",
+    "subtitle": "Chương 8 · Tiêm Độc tố Botulinum Đường giữa vào Cơ Cằm",
     "bullets": [
       "Cằm lúm đồng tiền do tăng hoạt động cơ cằm (mentalis), chủ yếu mang tính di truyền hoặc do mất thể tích.",
       "Tiêm 2–5 đơn vị tiêu chuẩn độc tố botulinum tại ĐƯỜNG GIỮA vào cơ cằm.",
@@ -499,15 +503,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nếu cằm vừa lúm đồng tiền vừa thiếu nhô, có thể phối hợp thư giãn cơ cằm bằng botulinum và tạo hình bằng HA.",
-    "imageFile": "img_068.jpg",
-    "imageCaption": "Hình 8.9: Ca 8.2 điểm tiêm 4 đơn vị botulinum tại đường giữa cơ cằm [tr.125]",
+    "imageFile": "img_073.jpg",
+    "imageCaption": "Hình 8.1: Điểm tiêm độc tố botulinum tại đường giữa cơ cằm (chấm xanh) giúp làm phẳng bề mặt 'cằm quả bóng golf' trước (trên) và sau (dưới).",
     "speakerNotes": "Lưu ý biến chứng liệt cằm khi tiêm quá liều độc tố botulinum."
   },
   {
     "chapter": "9",
     "layout": "two_col_image",
     "title": "Lão hóa Đường viền hàm – Cổ & 4 Vùng Tiêm Filler",
-    "subtitle": "Chương 9 · Tiêu xương hàm từ tuổi 35 và Phân tầng theo Giới tính [tr.129–131]",
+    "subtitle": "Chương 9 · Tiêu xương hàm từ tuổi 35 và Phân tầng theo Giới tính",
     "bullets": [
       "Từ tuổi 35: tiêu xương hàm dưới, lỏng dây chằng giữ, sa khoang mỡ và tăng trương lực platysma tạo má chảy xệ (jowls).",
       "Tiêm 3–4 ml filler (HA G' cao, CaHA hoặc PCL) tại 4 vùng: trước tai (dưới da), góc hàm, thân xương hàm và rãnh trước hàm (trên màng xương).",
@@ -517,14 +521,14 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Bổ sung thể tích rãnh trước hàm và đường viền hàm giúp giữ mô mềm tốt hơn và làm mờ cảm giác chảy xệ.",
     "imageFile": "img_079.jpg",
-    "imageCaption": "Hình 9.1(c): Các khoang mỡ ảnh hưởng đến đường viền hàm và vùng cổ [tr.130]",
+    "imageCaption": "Hình 9.1: Vectơ nâng chỉ đường viền hàm (IN → OUT 1, OUT 2) ở bệnh nhân nam và nữ giúp định hình góc hàm.",
     "speakerNotes": "Giải thích quy luật tiêu xương bắt đầu từ tuổi 35 và cách giữ an toàn trước động mạch mặt."
   },
   {
     "chapter": "9",
     "layout": "two_col_image",
     "title": "Thon gọn Hàm Cơ cắn & Chỉ nâng cơ Chữ L / Chữ V",
-    "subtitle": "Chương 9 · Botulinum Cơ cắn (Ca 9.1) và Kỹ thuật Chỉ Hai kim (Ca 9.2) [tr.131–137]",
+    "subtitle": "Chương 9 · Botulinum Cơ cắn (Ca 9.1) và Kỹ thuật Chỉ Hai kim (Ca 9.2)",
     "bullets": [
       "Phì đại cơ cắn / nghiến răng: tiêm tối thiểu 10–25 đơn vị botulinum mỗi bên; Ca 9.1 tiêm 5 điểm × 5 đơn vị = 25 đơn vị/bên.",
       "Quá liều botulinum cơ cắn gây yếu lực nhai; vùng giải phẫu hàm cần tránh tiêm quá nông hoặc ra trước vào cơ cười.",
@@ -534,14 +538,14 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Ở vùng cổ, luôn tiêm botulinum làm giãn dải cơ platysma trước khi đặt chỉ nâng cơ để đạt độ bám và độ bền tốt hơn.",
     "imageFile": "img_080.jpg",
-    "imageCaption": "Hình 9.7: Ca 9.1 tiêm 25 đơn vị botulinum/bên (5 điểm × 5 U) điều trị phì đại cơ cắn [tr.135]",
-    "speakerNotes": "Kết hợp minh họa Ca 9.1 (img_031) và Ca 9.2/9.4 (img_032, img_033, img_034)."
+    "imageCaption": "Hình 9.2: Thu gọn góc hàm do phì đại cơ cắn ở bệnh nhân nam trước (trên) và sau tiêm độc tố botulinum (dưới).",
+    "speakerNotes": "Kết hợp minh họa Ca 9.1 và Ca 9.2/9.4."
   },
   {
     "chapter": "9",
     "layout": "two_col_image",
     "title": "Dải cổ và Tiêm tan mỡ Dưới cằm (Axit Deoxycholic)",
-    "subtitle": "Chương 9 · Xử trí Dải cổ Ngang – Dọc và Ly giải Mỡ Cằm đôi [tr.132–141]",
+    "subtitle": "Chương 9 · Xử trí Dải cổ Ngang – Dọc và Ly giải Mỡ Cằm đôi",
     "bullets": [
       "Dải cổ dọc (platysma): tiêm 2 đơn vị botulinum/điểm dọc dải cơ cách nhau 1–1,5 cm (quá liều gây khó nuốt, yếu cổ).",
       "Nếp nhăn ngang cổ: tiêm nông trong bì bằng HA không/ít liên kết chéo để cấp ẩm và làm mịn.",
@@ -550,15 +554,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Biến chứng đặc trưng cần lưu ý khi tiêm axit deoxycholic vùng dưới cằm gồm sưng nề mạnh, tổn thương thần kinh và rụng râu/tóc tại điểm tiêm.",
-    "imageFile": "img_081.jpg",
-    "imageCaption": "Hình 9.13: Ca 9.4 cải thiện góc cổ – cằm sau tiêm botulinum cổ và chỉ chữ V [tr.139]",
+    "imageFile": "img_082.jpg",
+    "imageCaption": "Hình 9.4: Cải thiện các dải cơ bám da cổ (platysma bands) và đường nét cổ trước (trên) và sau điều trị (dưới).",
     "speakerNotes": "Nhấn mạnh đánh giá xem cằm đôi là do mỡ thừa thật, da chùng hay thiếu khung xương cằm lùi."
   },
   {
     "chapter": "10",
     "layout": "two_col_image",
     "title": "Sinh lý Nang tóc, Thang Norwood – Ludwig và Chẩn đoán",
-    "subtitle": "Chương 10 · Chu kỳ 3 Pha và Phân biệt Rụng tóc Không sẹo vs Có sẹo [tr.145–147]",
+    "subtitle": "Chương 10 · Chu kỳ 3 Pha và Phân biệt Rụng tóc Không sẹo vs Có sẹo",
     "bullets": [
       "Da đầu có 100.000–150.000 sợi tóc, rụng sinh lý ~100 sợi/ngày; 90% đang ở pha Anagen (2–6 năm), Catagen (2–3 tuần), Telogen (2–3 tháng).",
       "5 nhóm rụng tóc: lão hóa, androgen (DHT thu nhỏ nang), từng mảng (tự miễn), telogen effluvium và rụng tóc có sẹo.",
@@ -568,14 +572,14 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Khi nang tóc đã bị mô sẹo phá hủy hoàn toàn (rụng tóc gây sẹo), kích thích nội khoa hay PRP không còn tác dụng — cần cấy tóc hoặc SMP.",
     "imageFile": "img_093.jpg",
-    "imageCaption": "Hình 10.1: Chu kỳ phát triển nang tóc với nhú bì và chất nền tóc [tr.145]",
+    "imageCaption": "Hình 10.1: Thang phân loại rụng tóc kiểu nam Hamilton–Norwood từ giai đoạn 1 đến giai đoạn 7.",
     "speakerNotes": "Nhấn mạnh quy tắc 5 ngày không gội đầu trước khi làm trichogram."
   },
   {
     "chapter": "10",
     "layout": "two_col_image",
     "title": "Phục hồi Tóc: Nội khoa, PRP, GFIT và Phun xăm Da đầu (SMP)",
-    "subtitle": "Chương 10 · Lựa chọn Phương pháp theo Tình trạng Nang tóc [tr.148–155]",
+    "subtitle": "Chương 10 · Lựa chọn Phương pháp theo Tình trạng Nang tóc",
     "bullets": [
       "Minoxidil 2%/5% và Finasteride (ức chế 5α-reductase, giảm rụng ~30% sau 6 tháng): hiệu quả chỉ duy trì khi còn dùng thuốc.",
       "PRP (10–30 ml máu, tiêm sâu 4 mm): giải phóng VEGF, PDGF kích hoạt tế bào gốc nang tóc.",
@@ -585,14 +589,14 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Trong SMP, cấy mực quá sâu sẽ làm sắc tố di chuyển loang lổ, còn quá nông sẽ phai màu chỉ sau vài tuần.",
     "imageFile": "img_094.jpg",
-    "imageCaption": "Hình 10.7: Ca 10.4 cải thiện mật độ tóc sau 10 buổi GFIT (Norwood IV → III đỉnh) [tr.155]",
-    "speakerNotes": "So sánh Ca 10.1 (SMP cho rụng tóc có sẹo, img_036) với Ca 10.4 (GFIT cho rụng tóc androgen còn nang tóc, img_037)."
+    "imageCaption": "Hình 10.2: Thang phân loại rụng tóc kiểu nữ Ludwig từ độ 1 đến độ 3.",
+    "speakerNotes": "So sánh Ca 10.1 (SMP cho rụng tóc có sẹo) với Ca 10.4 (GFIT cho rụng tóc androgen còn nang tóc)."
   },
   {
     "chapter": "10",
     "layout": "table",
     "title": "Cấy ghép Nang tóc: So sánh Kỹ thuật FUT và FUE",
-    "subtitle": "Chương 10 · Ưu nhược điểm Thu hoạch Nang tóc Vùng cho [tr.151–152]",
+    "subtitle": "Chương 10 · Ưu nhược điểm Thu hoạch Nang tóc Vùng cho",
     "bullets": [],
     "table": {
       "headers": [
@@ -632,7 +636,7 @@ window.SLIDES_DATA = [
     "chapter": "11",
     "layout": "bullets",
     "title": "Lão hóa Đa tầng & Thuật toán Ra quyết định Phẫu thuật",
-    "subtitle": "Chương 11 · Tích hợp Yếu tố Kỳ vọng, Khám Lâm sàng và Thời gian Nghỉ dưỡng [tr.158–161]",
+    "subtitle": "Chương 11 · Tích hợp Yếu tố Kỳ vọng, Khám Lâm sàng và Thời gian Nghỉ dưỡng",
     "bullets": [
       "Lão hóa diễn ra đồng thời trên 5 tầng: da, 10 khoang mỡ mặt – cổ, cơ, SMAS/dây chằng giữ và khung xương.",
       "Khung xương lão hóa: hốc mắt rộng ra trên-trong và dưới-ngoài; xương hàm trên và góc lê lùi sau; xương hàm dưới ngắn và thấp hơn.",
@@ -641,13 +645,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hiểu giới hạn của phương pháp không phẫu thuật giúp bác sĩ không lạm dụng filler dẫn tới khuôn mặt sưng phồng giả tạo.",
-    "speakerNotes": "Phân tích hai nhánh trong thuật toán 11.2: da mỏng mất thể tích nhẹ-vừa vs mô mềm nặng phì đại sa trễ nặng."
+    "speakerNotes": "Phân tích hai nhánh trong thuật toán 11.2: da mỏng mất thể tích nhẹ-vừa vs mô mềm nặng phì đại sa trễ nặng.",
+    "imageCaption": ""
   },
   {
     "chapter": "11",
     "layout": "table",
     "title": "Cân nhắc Lâm sàng: Chất làm đầy HA vs Cấy ghép Mỡ tự thân",
-    "subtitle": "Chương 11 · Tìm 'Điểm cân bằng' về Thể tích, Chi phí và Hồi phục [tr.160–161]",
+    "subtitle": "Chương 11 · Tìm 'Điểm cân bằng' về Thể tích, Chi phí và Hồi phục",
     "bullets": [],
     "table": {
       "headers": [
@@ -687,7 +692,7 @@ window.SLIDES_DATA = [
     "chapter": "11",
     "layout": "two_col_image",
     "title": "Dịch chuyển & Tăng cường Khoang mỡ (Ca 11.1 – 11.3)",
-    "subtitle": "Chương 11 · Tái phân bố Mỡ Cấu trúc Kết hợp Phân đoạn Mạch máu Mô đệm (SVF) [tr.162–164]",
+    "subtitle": "Chương 11 · Tái phân bố Mỡ Cấu trúc Kết hợp Phân đoạn Mạch máu Mô đệm (SVF)",
     "bullets": [
       "Lão hóa làm một số khoang mỡ teo đi trong khi khoang khác phì đại, gây hiệu ứng sa trễ đứt đoạn.",
       "Ca 11.1 (nữ 41 tuổi sau phẫu thuật giảm béo 2 năm): ghép mỡ cấu trúc + SVF tách enzyme vào giữa mặt, ROOF, SOOF, trán, viền hàm; hút giảm mỡ dưới cằm, dưới cổ, má dưới.",
@@ -697,14 +702,14 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Ở vùng từng phẫu thuật/xạ trị có nguy cơ tổn thương thần kinh mặt cao (Ca 11.3), dịch chuyển khoang mỡ là giải pháp an toàn thay thế phẫu thuật bóc tách lớn.",
     "imageFile": "img_099.jpg",
-    "imageCaption": "Hình 11.4: Ca 11.1 nhìn nghiêng trước (trái) và sau dịch chuyển – tăng cường khoang mỡ + SVF (phải) [tr.163]",
+    "imageCaption": "Hình 11.1: Lưu đồ ra quyết định điều trị cho bệnh nhân có kỳ vọng nhẹ đến trung bình (không phẫu thuật vs phẫu thuật ít xâm lấn).",
     "speakerNotes": "Nhấn mạnh vai trò của tế bào gốc SVF và PRP trong cải thiện tỷ lệ sống của mảnh ghép mỡ."
   },
   {
     "chapter": "11",
     "layout": "two_col_image",
     "title": "Hiệu ứng Benjamin Button & Tái tạo Sau Chấn thương Mặt",
-    "subtitle": "Chương 11 · Duy trì Kết quả Phẫu thuật SMAS bằng Liệu pháp Tái tạo [tr.165–167]",
+    "subtitle": "Chương 11 · Duy trì Kết quả Phẫu thuật SMAS bằng Liệu pháp Tái tạo",
     "bullets": [
       "Hiệu ứng Benjamin Button: kết hợp phẫu thuật căng da mặt SMAS mở rộng với liệu pháp không phẫu thuật duy trì nét trẻ trung tự nhiên nhiều năm.",
       "Phác đồ duy trì tại nhà hàng năm: thoa EGF dạng liposome kết hợp lăn kim 1 mm trong 10 phút kéo dài 1 tháng.",
@@ -714,7 +719,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Phẫu thuật tạo hình đặt lại nền móng cấu trúc, nhưng chăm sóc y học tái tạo và thủ thuật không xâm lấn mới giúp kết quả bền vững và tự nhiên theo thời gian.",
     "imageFile": "img_100.jpg",
-    "imageCaption": "Hình 11.8: Bệnh nhân 57 tuổi căng da SMAS mở rộng kết hợp duy trì không phẫu thuật: trước mổ (a), 2 năm (b), 4 năm sau (c) [tr.166]",
+    "imageCaption": "Hình 11.2: Lưu đồ ra quyết định điều trị cho bệnh nhân có kỳ vọng trung bình đến cao (phối hợp phẫu thuật căng da SMAS và đa mô thức).",
     "speakerNotes": "Tổng kết thông điệp xuyên suốt toàn sách: phối hợp đa mô thức phẫu thuật – nội khoa thẩm mỹ cá nhân hóa cho từng bệnh nhân."
   }
 ];

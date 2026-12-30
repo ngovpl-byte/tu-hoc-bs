@@ -1,119 +1,67 @@
 [
   {
-    "file": "img_003.jpg",
-    "width": 564,
-    "height": 450,
-    "chapter": "1",
-    "figureCode": "Hình tr.20",
-    "caption": "Time (hours) | Drugs: An A-Z Guide 7",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
-  },
-  {
     "file": "img_007.jpg",
-    "width": 597,
-    "height": 841,
-    "chapter": "6",
-    "figureCode": "Hình tr.352",
-    "caption": "Short Notes 339",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_008.jpg",
-    "width": 597,
-    "height": 820,
-    "chapter": "6",
-    "figureCode": "Hình tr.354",
-    "caption": "Short Notes | 341",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_009.jpg",
-    "width": 593,
-    "height": 760,
-    "chapter": "6",
-    "figureCode": "Hình tr.355",
-    "caption": "Q Resuscitation | , Council UK | GUIDELINES ----------72021",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_010.jpg",
-    "width": 593,
-    "height": 760,
-    "chapter": "6",
-    "figureCode": "Hình tr.361",
-    "caption": "Q Resuscitation | , Council UK | GUIDELINES ----------72021",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_011.jpg",
-    "width": 835,
-    "height": 590,
-    "chapter": "6",
-    "figureCode": "Hình tr.362",
-    "caption": "Hình minh họa trang 362 — Hiệu chỉnh Liều Thuốc Suy thận & Lọc máu Liên tục (CVVH)",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
-  },
-  {
-    "file": "img_012.jpg",
-    "width": 582,
-    "height": 595,
-    "chapter": "6",
-    "figureCode": "Hình tr.373",
-    "caption": "360 Handbook of Drugs in Intensive Care",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
+    "caption": "Phác đồ xử trí nhịp nhanh người lớn (Resuscitation Council UK 2021)",
+    "chapter": "2"
   },
   {
     "file": "img_013.jpg",
-    "width": 510,
-    "height": 359,
-    "chapter": "6",
-    "figureCode": "Hình tr.381",
-    "caption": "When the Pabrinex course is finished give oral thiamine 200-300 mg daily in divided doses. If insufficient dietry intake give multivitamins ",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
+    "caption": "Sơ đồ vị trí tác động của các thuốc chống loạn nhịp trên hệ dẫn truyền tim",
+    "chapter": "2"
+  },
+  {
+    "file": "img_008.jpg",
+    "caption": "Phác đồ xử trí nhịp chậm người lớn (Resuscitation Council UK 2021)",
+    "chapter": "3"
+  },
+  {
+    "file": "img_009.jpg",
+    "caption": "Phác đồ hồi sức tim phổi nâng cao người lớn (ALS — Nhịp sốc điện và không sốc điện)",
+    "chapter": "3"
+  },
+  {
+    "file": "img_010.jpg",
+    "caption": "Phác đồ cấp cứu phản vệ nặng (Adrenaline tiêm bắp và đánh giá ABCDE)",
+    "chapter": "3"
+  },
+  {
+    "file": "img_011.jpg",
+    "caption": "Phác đồ xử trí phản vệ kháng trị (Truyền tĩnh mạch Adrenaline và xét nghiệm Tryptase)",
+    "chapter": "3"
+  },
+  {
+    "file": "img_012.jpg",
+    "caption": "Lưu đồ giảm liều cai Fentanyl truyền tĩnh mạch tại ICU theo thời gian dùng và chức năng thận",
+    "chapter": "4"
   },
   {
     "file": "img_014.jpg",
-    "width": 523,
-    "height": 768,
-    "chapter": "6",
-    "figureCode": "Hình tr.399",
-    "caption": "Vancomycin | IZZI Usually sensitive | □□ Many strains resistant □ Resistant or not recommended",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
+    "caption": "Bảng phổ nhạy cảm kháng sinh theo nhóm vi khuẩn thường gặp trong ICU",
+    "chapter": "5"
+  },
+  {
+    "file": "img_003.jpg",
+    "caption": "Biểu đồ nồng độ Paracetamol huyết tương theo thời gian để chỉ định Acetylcysteine",
+    "chapter": "7"
   },
   {
     "file": "img_015.jpg",
-    "width": 594,
-    "height": 711,
-    "chapter": "7",
-    "figureCode": "Hình tr.432",
-    "caption": "I. First - Make a diagnosis",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
+    "caption": "Lưu đồ 3 bước chẩn đoán nguyên nhân hạ natri máu và SIADH tại ICU",
+    "chapter": "8"
   },
   {
     "file": "img_016.jpg",
-    "width": 579,
-    "height": 538,
-    "chapter": "7",
-    "figureCode": "Hình tr.433",
-    "caption": "Additional risk factors for Speed of onset < 12 hours = very low danger from rapid correction.Very low risk of osmotic demyelination (ODS) |",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
+    "caption": "Phác đồ xử trí hạ natri máu có triệu chứng phù não bằng NaCl ưu trương 2,7%",
+    "chapter": "8"
   },
   {
     "file": "img_017.jpg",
-    "width": 593,
-    "height": 715,
-    "chapter": "7",
-    "figureCode": "Hình tr.434",
-    "caption": "Short Notes 421",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
+    "caption": "Quy trình điều trị từng bước hội chứng tiết ADH không thích hợp (SIADH)",
+    "chapter": "8"
   },
   {
     "file": "img_018.jpg",
-    "width": 787,
-    "height": 569,
-    "chapter": "7",
-    "figureCode": "Hình tr.437",
-    "caption": "ED",
-    "source": "Paw H.G.W., Shulman R., Handbook of Drugs in Intensive Care: An A–Z Guide, 7th ed., Cambridge University Press (2025) — Bản dịch tiếng Việt"
+    "caption": "Lưu đồ xử trí huyết động và thuốc vận mạch khi nghi ngờ nhiễm khuẩn huyết (Suspected Sepsis)",
+    "chapter": "8"
   }
 ]

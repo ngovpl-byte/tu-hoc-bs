@@ -24,13 +24,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_001.jpg",
-            "width": 177,
-            "height": 260,
+            "file": "img_002.jpg",
+            "width": 218,
+            "height": 206,
             "figureCode": "Hình 1.1",
-            "caption": "Cơ chế gắn kết và cắt protein SNAP-25 tại synap thần kinh – cơ của độc tố Botulinum.",
-            "chapter": "1",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Bơm tiêm pha loãng độc tố botulinum loại 100 U/ống với nồng độ chuẩn 10 U/0,1 mL."
           }
         ]
       },
@@ -83,13 +81,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_002.jpg",
-            "width": 218,
-            "height": 206,
+            "file": "img_003.jpg",
+            "width": 285,
+            "height": 215,
             "figureCode": "Hình 1.2",
-            "caption": "Bảng đối chiếu chế phẩm và kỹ thuật pha loãng bảo quản độc tố Botulinum.",
-            "chapter": "1",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Cặp bơm tiêm pha loãng chia liều 50 U/ống với nồng độ 5 U/0,1 mL giúp giảm nguy cơ khuếch tán."
           }
         ]
       },
@@ -144,13 +140,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_012.jpg",
-            "width": 507,
-            "height": 755,
+            "file": "img_010.jpg",
+            "width": 157,
+            "height": 183,
             "figureCode": "Hình 2.1",
-            "caption": "Sơ đồ 31 điểm tiêm chuẩn theo phác đồ PREEMPT trong điều trị đau nửa đầu mạn tính.",
-            "chapter": "2",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Động tác ấn nhẹ hai bên thái dương (sensory trick) giúp giảm tạm thời cơn co thắt mí mắt hoặc đau đầu."
           }
         ]
       },
@@ -198,13 +192,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_013.jpg",
-            "width": 294,
-            "height": 357,
+            "file": "img_012.jpg",
+            "width": 507,
+            "height": 755,
             "figureCode": "Hình 2.2",
-            "caption": "Vị trí các điểm tiêm an toàn quanh ổ mắt tránh sụp mi trên bệnh nhân co thắt mí mắt.",
-            "chapter": "2",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Sơ đồ điểm tiêm vùng chẩm – cổ sau – cơ thang (trên) và giải phẫu các cơ lớp sâu vùng gáy (dưới) trong đau nửa đầu mạn."
           }
         ]
       },
@@ -229,6 +221,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Luôn hướng dẫn mũi kim chếch ra ngoài, tránh bờ trên hốc mắt giữa mi trên khi tiêm cơ vòng mắt để phòng thuốc khuếch tán vào cơ nâng mi trên gây sụp mi."
+          },
+          {
+            "type": "image",
+            "file": "img_013.jpg",
+            "width": 294,
+            "height": 357,
+            "figureCode": "Hình 2.3",
+            "caption": "Giải phẫu hệ thống cơ biểu cảm khuôn mặt từ cơ trán, cơ vòng mắt đến nhóm cơ quanh miệng."
           }
         ]
       }
@@ -263,9 +263,7 @@ window.BOOK_CHAPTERS = [
             "width": 181,
             "height": 155,
             "figureCode": "Hình 3.1",
-            "caption": "Định vị tuyến nước bọt mang tai và tuyến dưới hàm dưới hướng dẫn siêu âm.",
-            "chapter": "3",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Bệnh nhân loạn trương lực cổ (torticollis) có tư thế xoay đầu kèm động tác tự chạm cằm/hàm (geste antagoniste)."
           }
         ]
       },
@@ -322,9 +320,7 @@ window.BOOK_CHAPTERS = [
             "width": 516,
             "height": 476,
             "figureCode": "Hình 3.2",
-            "caption": "Sơ đồ phân tích các nhóm cơ vùng cổ trong loạn trương lực cổ (Cervical Dystonia).",
-            "chapter": "3",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Giải phẫu các cơ vùng cổ gáy gồm cơ gối đầu (splenius capitis), cơ bán gai đầu và cơ nâng vai."
           }
         ]
       },
@@ -349,6 +345,22 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Nếu bệnh nhân xuất hiện khô miệng quá mức sau tiêm tuyến nước bọt hoặc khó nuốt nhẹ sau tiêm vùng cổ, khuyến khích ăn thức ăn mềm, uống từng ngụm nhỏ và triệu chứng sẽ tự hồi phục khi thuốc hết tác dụng."
+          },
+          {
+            "type": "image",
+            "file": "img_030.jpg",
+            "width": 518,
+            "height": 797,
+            "figureCode": "Hình 3.3",
+            "caption": "Sơ đồ đối chiếu lớp cơ cổ sau – lưng trên gồm cơ bán gai đầu (semispinalis capitis) và cơ dài đầu – cổ (longissimus)."
+          },
+          {
+            "type": "image",
+            "file": "img_031.jpg",
+            "width": 476,
+            "height": 862,
+            "figureCode": "Hình 3.4",
+            "caption": "Giải phẫu cơ nâng vai (levator scapuli) và nhóm cơ bậc thang trước – giữa – sau trong điều trị vẹo cổ co thắt."
           }
         ]
       }
@@ -383,9 +395,7 @@ window.BOOK_CHAPTERS = [
             "width": 567,
             "height": 512,
             "figureCode": "Hình 4.1",
-            "caption": "Các mẫu co cứng chi trên điển hình sau đột quỵ và nhóm cơ mục tiêu.",
-            "chapter": "4",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Giải phẫu cơ ngực lớn (pectoralis major) ở thành trước ngực trong điều trị co cứng khép và xoay trong khớp vai."
           }
         ]
       },
@@ -437,9 +447,7 @@ window.BOOK_CHAPTERS = [
             "width": 592,
             "height": 576,
             "figureCode": "Hình 4.2",
-            "caption": "Mốc giải phẫu tiêm độc tố Botulinum vào cơ ngực lớn, cơ cánh tay và cơ sấp tròn.",
-            "chapter": "4",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Các cơ mục tiêu vùng vai sau – nách gồm cơ thang, cơ tròn lớn, cơ lưng rộng và cơ dưới vai."
           }
         ]
       },
@@ -498,9 +506,7 @@ window.BOOK_CHAPTERS = [
             "width": 213,
             "height": 194,
             "figureCode": "Hình 5.1",
-            "caption": "Định vị giải phẫu các cơ gập cổ tay và cơ gập ngón tay vùng cẳng tay trước.",
-            "chapter": "5",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Thiết đồ cắt ngang cẳng tay minh họa tương quan thần kinh trụ, các cơ gấp và cơ duỗi cổ tay – ngón tay."
           }
         ]
       },
@@ -552,9 +558,7 @@ window.BOOK_CHAPTERS = [
             "width": 220,
             "height": 167,
             "figureCode": "Hình 5.2",
-            "caption": "Kỹ thuật tiếp cận cơ gập ngón cái dài và cơ khép ngón cái.",
-            "chapter": "5",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Biến dạng ngón cái quặp vào lòng bàn tay (thumb-in-palm) điển hình trong co cứng chi trên."
           }
         ]
       },
@@ -579,6 +583,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Khi tiêm nhóm cơ gập cẳng tay, luôn chia tổng liều trên nhiều vị trí dọc bụng cơ và tránh tiêm vào vùng cổ tay xa nơi chỉ có gân và dây thần kinh nông."
+          },
+          {
+            "type": "image",
+            "file": "img_047.jpg",
+            "width": 508,
+            "height": 835,
+            "figureCode": "Hình 5.3",
+            "caption": "Giải phẫu các cơ vận động ngón cái và mô cái gồm cơ gấp ngón cái dài/ngắn, cơ khép ngón cái và cơ đối chiếu."
           }
         ]
       }
@@ -613,9 +625,7 @@ window.BOOK_CHAPTERS = [
             "width": 253,
             "height": 129,
             "figureCode": "Hình 6.1",
-            "caption": "Vị trí tiêm nhóm cơ khép đùi và cơ vùng đùi trước trong co cứng chi dưới.",
-            "chapter": "6",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Tư thế co cứng gập khớp gối do tăng trương lực nhóm cơ gân kheo (hamstrings) vùng đùi sau."
           }
         ]
       },
@@ -667,9 +677,7 @@ window.BOOK_CHAPTERS = [
             "width": 208,
             "height": 396,
             "figureCode": "Hình 6.2",
-            "caption": "Giải phẫu các nhóm cơ vùng cẳng chân sau trong điều trị bàn chân thuổng vẹo trong.",
-            "chapter": "6",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Giải phẫu cơ thắt lưng – chậu (iliopsoas) trong điều trị co cứng gập khớp háng."
           }
         ]
       },
@@ -694,6 +702,30 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Khi tiêm cơ chày sau từ đường sau hoặc đường bên, bắt buộc dùng siêu âm hoặc EMG dẫn đường vì cơ nằm rất sâu kế cận bó mạch thần kinh chày sau."
+          },
+          {
+            "type": "image",
+            "file": "img_065.jpg",
+            "width": 341,
+            "height": 405,
+            "figureCode": "Hình 6.3",
+            "caption": "Giải phẫu cơ mác dài và cơ mác ngắn (peroneus longus & brevis) dọc mặt ngoài cẳng chân."
+          },
+          {
+            "type": "image",
+            "file": "img_066.jpg",
+            "width": 298,
+            "height": 321,
+            "figureCode": "Hình 6.4",
+            "caption": "Thiết đồ cắt ngang cẳng chân minh họa khoang trước – ngoài – sau với cơ duỗi các ngón và bó mạch thần kinh."
+          },
+          {
+            "type": "image",
+            "file": "img_068.jpg",
+            "width": 174,
+            "height": 140,
+            "figureCode": "Hình 6.5",
+            "caption": "Dấu hiệu ngón chân cái vểnh lên liên tục (striatal toe) do tăng hoạt động cơ duỗi ngón cái dài (EHL)."
           }
         ]
       }
@@ -724,13 +756,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_067.jpg",
-            "width": 297,
-            "height": 321,
+            "file": "img_078.jpg",
+            "width": 510,
+            "height": 568,
             "figureCode": "Hình 7.1",
-            "caption": "Cơ chế ức chế chất trung gian gây đau ngoại biên của độc tố Botulinum.",
-            "chapter": "7",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Giải phẫu cơ thang (trapezius) vùng cổ – vai – lưng trên trong hội chứng đau cơ màng (myofascial pain)."
           }
         ]
       },
@@ -778,13 +808,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_068.jpg",
-            "width": 174,
-            "height": 140,
+            "file": "img_079.jpg",
+            "width": 157,
+            "height": 173,
             "figureCode": "Hình 7.2",
-            "caption": "Định vị cơ hình lê và mối liên hệ giải phẫu với dây thần kinh tọa.",
-            "chapter": "7",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Giải phẫu cơ hình lê (piriformis) vùng mông sâu và mối liên quan chặt chẽ với dây thần kinh tọa."
           }
         ]
       },
@@ -809,6 +837,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Tiêm BoNT chỉ là 'cửa sổ cơ hội' làm giảm đau và giảm co thắt trong 3 tháng; thành công lâu dài phụ thuộc vào việc bệnh nhân tận dụng khoảng thời gian này để tập kéo giãn và chỉnh tư thế."
+          },
+          {
+            "type": "image",
+            "file": "img_083.jpg",
+            "width": 389,
+            "height": 325,
+            "figureCode": "Hình 7.3",
+            "caption": "Giải phẫu vùng khuỷu ngoài và mỏm khuỷu (olecranon) cùng nhóm cơ duỗi cổ tay trong viêm mỏm lồi cầu ngoài."
           }
         ]
       }
@@ -839,13 +875,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_078.jpg",
-            "width": 510,
-            "height": 568,
+            "file": "img_084.jpg",
+            "width": 158,
+            "height": 157,
             "figureCode": "Hình 8.1",
-            "caption": "Nghiệm pháp Minor Iodine–Tinh bột xác định vùng tăng tiết mồ hôi nách trước khi tiêm.",
-            "chapter": "8",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Sơ đồ vùng trán và gian mày phục vụ đánh dấu điểm tiêm trong bì điều trị tăng tiết mồ hôi trán."
           }
         ]
       },
@@ -893,13 +927,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_079.jpg",
-            "width": 157,
-            "height": 173,
+            "file": "img_089.jpg",
+            "width": 503,
+            "height": 455,
             "figureCode": "Hình 8.2",
-            "caption": "Phân bố lưới điểm tiêm trong bì cho tăng tiết mồ hôi vùng nách và lòng bàn tay.",
-            "chapter": "8",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
+            "caption": "Lưới phân bố các điểm tiêm trong bì trên lòng bàn tay và các ngón tay trong điều trị tăng tiết mồ hôi."
           }
         ]
       },
@@ -920,6 +952,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Nghiệm pháp Minor: bôi dung dịch Povidone-Iodine để khô rồi rắc bột bắp mỏng; vùng tăng tiết mồ hôi sẽ chuyển sang màu xanh tím đậm chỉ sau 2–3 phút."
+          },
+          {
+            "type": "image",
+            "file": "img_090.jpg",
+            "width": 304,
+            "height": 140,
+            "figureCode": "Hình 8.3",
+            "caption": "Kỹ thuật đặt kim vát nông trong lớp bì (intradermal) ngay phía trên lớp mỡ dưới da để tránh khuếch tán vào cơ."
           }
         ]
       }
@@ -947,16 +987,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Thang điểm Tardieu khắc phục bằng cách đo ở cả tốc độ chậm (V1) và tốc độ nhanh (V3), còn loạn trương lực cổ dùng thang TWSTRS (đánh giá mức độ nặng, tàn tật và đau)."
-          },
-          {
-            "type": "image",
-            "file": "img_089.jpg",
-            "width": 503,
-            "height": 455,
-            "figureCode": "Hình 9.1",
-            "caption": "Minh họa đánh giá co cứng cơ bằng thang điểm Modified Ashworth và Tardieu.",
-            "chapter": "9",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
           }
         ]
       },
@@ -1006,16 +1036,6 @@ window.BOOK_CHAPTERS = [
                 "Trước & sau tiêm điều trị mồ hôi"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_090.jpg",
-            "width": 304,
-            "height": 140,
-            "figureCode": "Hình 9.2",
-            "caption": "Cấu trúc hồ sơ theo dõi liều tiêm theo từng cơ và đánh giá kết quả sau 4 tuần.",
-            "chapter": "9",
-            "source": "Hướng dẫn Tiêm Độc tố Botulinum — Odderson"
           }
         ]
       },

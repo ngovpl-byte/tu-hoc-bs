@@ -3,7 +3,7 @@ window.MCQ_DATA = [
     "id": "mcq_1",
     "chapter": "1",
     "difficulty": "Cơ bản",
-    "sectionRef": "1.1",
+    "sectionRef": "sec-1-1",
     "pageRef": "tr.12",
     "question": "Chất làm đầy da mặt đầu tiên được FDA Hoa Kỳ phê duyệt vào năm 1981 và bắt buộc phải thử nghiệm da (skin test) trước tiêm do nguy cơ phản ứng miễn dịch là loại nào?",
     "options": [
@@ -19,14 +19,14 @@ window.MCQ_DATA = [
     "id": "mcq_2",
     "chapter": "1",
     "difficulty": "Vận dụng",
-    "sectionRef": "1.1",
+    "sectionRef": "sec-1-1",
     "pageRef": "tr.14",
     "question": "Khái niệm 'nâng cơ mặt bằng chất lỏng' (liquid facelift) trong y học thẩm mỹ hiện đại đề cập đến sự phối hợp nào?",
     "options": [
-      "Bơm silicone lỏng vào toàn bộ lớp trung bì nông",
-      "Kết hợp độc tố thần kinh (botulinum toxin) và đặt chất làm đầy được điều chỉnh theo giải phẫu đa tầng",
-      "Chỉ truyền dịch tĩnh mạch làm căng da toàn thân",
-      "Phẫu thuật cắt da thừa kết hợp hút mỡ cổ"
+      "Bơm silicone lỏng vào toàn bộ lớp trung bì nông ở vùng trán và rãnh mũi má",
+      "Kết hợp độc tố thần kinh và chất làm đầy theo giải phẫu đa tầng",
+      "Chỉ truyền dịch tĩnh mạch làm căng da toàn thân mà không tác động mô mềm",
+      "Phẫu thuật cắt da thừa kết hợp hút mỡ cổ cho mọi mức độ lão hóa nhẹ"
     ],
     "correctIndex": 1,
     "explanation": "Liquid facelift là đỉnh cao của trẻ hóa không phẫu thuật, kết hợp điều biến cơ bằng độc tố thần kinh và phục hồi thể tích bằng chất làm đầy theo giải phẫu."
@@ -35,14 +35,14 @@ window.MCQ_DATA = [
     "id": "mcq_3",
     "chapter": "1",
     "difficulty": "Cơ bản",
-    "sectionRef": "1.1",
+    "sectionRef": "sec-2-1",
     "pageRef": "tr.14",
     "question": "Theo Bảng 1.1 của sách, chất làm đầy vĩnh viễn Bellafill (PMMA) được chỉ định đặt ở lớp giải phẫu nào?",
     "options": [
-      "Ngay trong lớp thượng bì nông",
-      "Bên dưới màng xương vùng thái dương",
-      "Trong khoang mỡ sau vách ngăn hốc mắt",
-      "Lớp hạ bì sâu đến giữa (deep to mid-dermis)"
+      "Ngay trong lớp thượng bì nông sát bề mặt da",
+      "Bên dưới màng xương vùng thái dương và cung gò má",
+      "Trong khoang mỡ sau vách ngăn hốc mắt quanh nhãn cầu",
+      "Lớp hạ bì sâu đến giữa trên nền mô nâng đỡ"
     ],
     "correctIndex": 3,
     "explanation": "Bellafill là chất làm đầy vĩnh viễn tiêm vào lớp hạ bì sâu đến giữa bằng kim 26G."
@@ -51,14 +51,14 @@ window.MCQ_DATA = [
     "id": "mcq_4",
     "chapter": "1",
     "difficulty": "Vận dụng",
-    "sectionRef": "1.1",
+    "sectionRef": "sec-1-1",
     "pageRef": "tr.10–11",
     "question": "Sự chuyển dịch quan niệm cốt lõi về 'vẻ ngoài trẻ trung' trong cuốn sách của Sadick là gì?",
     "options": [
-      "Loại bỏ hoàn toàn vai trò của mỡ tự thân trong tạo hình",
-      "Từ dùng filler tạm thời sang chỉ dùng silicone lỏng vĩnh viễn",
-      "Từ chỉ kéo căng/làm phẳng nếp nhăn đơn thuần sang phương pháp bảo tồn phục hồi thể tích mô mềm tự nhiên và có chiều sâu",
-      "Từ điều trị toàn khuôn mặt sang chỉ tiêm duy nhất vùng trán"
+      "Loại bỏ hoàn toàn vai trò của mỡ tự thân trong tạo hình khuôn mặt hiện đại",
+      "Từ dùng filler tạm thời sang chỉ dùng silicone lỏng vĩnh viễn cho mọi vùng",
+      "Từ kéo căng bề mặt sang bảo tồn phục hồi thể tích mô mềm tự nhiên",
+      "Từ điều trị toàn khuôn mặt sang chỉ tiêm duy nhất vùng trán và rãnh mũi má"
     ],
     "correctIndex": 2,
     "explanation": "Trẻ hóa thể tích cấu trúc tập trung xử lý mất mô mềm để tạo vẻ ngoài đầy đặn, ít nếp nhăn tự nhiên và có chiều sâu."
@@ -67,7 +67,7 @@ window.MCQ_DATA = [
     "id": "mcq_5",
     "chapter": "2",
     "difficulty": "Cơ bản",
-    "sectionRef": "2.1",
+    "sectionRef": "sec-2-1",
     "pageRef": "tr.18",
     "question": "Theo Bảng 2.2 về các chất làm đầy không chứa HA, sản phẩm nào có kích thước vi cầu 40–63 μm, không trộn sẵn lidocaine và dùng kim 26G?",
     "options": [
@@ -83,14 +83,14 @@ window.MCQ_DATA = [
     "id": "mcq_6",
     "chapter": "2",
     "difficulty": "Vận dụng",
-    "sectionRef": "2.2",
+    "sectionRef": "sec-2-2",
     "pageRef": "tr.19–21",
     "question": "Vì sao khi sử dụng Sculptra (PLLA) và Bellafill (PMMA), bác sĩ phải áp dụng chiến lược 'chỉnh sửa thiếu' (undercorrection) trong buổi tiêm đầu tiên?",
     "options": [
-      "Vì FDA cấm tiêm quá 0,1 mL mỗi bên mặt",
-      "Vì cả hai đều kích thích tăng sinh collagen mới dần dần trong vài tuần đến 3 tháng sau tiêm; tiêm đủ ngay dễ gây quá liều muộn",
-      "Vì PLLA và PMMA tan hoàn toàn sau 48 giờ nếu tiêm nhiều",
-      "Vì hyaluronidase sẽ làm phồng gấp đôi các chất này"
+      "Vì FDA cấm tiêm quá 0,1 mL mỗi bên mặt trong mọi chỉ định thẩm mỹ",
+      "Vì cả hai kích thích tăng sinh collagen dần trong vài tuần đến 3 tháng",
+      "Vì PLLA và PMMA tan hoàn toàn sau 48 giờ nếu tiêm lượng lớn cùng lúc",
+      "Vì hyaluronidase sẽ làm phồng gấp đôi các chất này khi tiêm quá liều"
     ],
     "correctIndex": 1,
     "explanation": "Các chất kích thích sinh học gây phản ứng viêm dưới lâm sàng và tăng sinh collagen dần (sau 3 tháng vi cầu PMMA được collagen mới bao quanh), nên cần chỉnh sửa thiếu và hẹn dặm sau 1–3 tháng."
@@ -99,14 +99,14 @@ window.MCQ_DATA = [
     "id": "mcq_7",
     "chapter": "2",
     "difficulty": "Cơ bản",
-    "sectionRef": "2.2",
+    "sectionRef": "sec-2-2",
     "pageRef": "tr.19–21",
     "question": "Sự khác biệt giữa kỹ thuật luồn chỉ thẳng (linear threading) và kỹ thuật đan chéo (cross-hatching) là gì?",
     "options": [
-      "Đan chéo là tiêm một điểm duy nhất chạm xương",
-      "Luồn chỉ thẳng rải một đường theo trục nếp nhăn (góc ~30°); đan chéo rải các đường song song cách 5–10 mm rồi lặp lại theo hướng vuông góc",
-      "Luồn chỉ thẳng đâm kim vuông góc 90° vào thượng bì",
-      "Luồn chỉ thẳng chỉ dùng cho mu bàn tay; đan chéo chỉ dùng cho môi"
+      "Đan chéo là tiêm một điểm duy nhất chạm xương để tạo khối nâng đỡ tại chỗ",
+      "Luồn chỉ thẳng rải một đường; đan chéo rải các đường vuông góc nhau",
+      "Luồn chỉ thẳng đâm kim vuông góc 90° vào thượng bì để làm đầy nông bề mặt",
+      "Luồn chỉ thẳng chỉ dùng cho mu bàn tay; đan chéo chỉ dùng cho viền môi"
     ],
     "correctIndex": 1,
     "explanation": "Đan chéo (cross-hatching) lặp lại các đường luồn chỉ thẳng cách nhau 5–10 mm theo hai hướng vuông góc để phủ đều một vùng lõm rộng."
@@ -115,14 +115,14 @@ window.MCQ_DATA = [
     "id": "mcq_8",
     "chapter": "2",
     "difficulty": "Vận dụng",
-    "sectionRef": "2.2",
+    "sectionRef": "sec-1-2",
     "pageRef": "tr.20",
     "question": "Trong đánh giá phân vùng khuôn mặt thành ba phần (trên, giữa, dưới), phần nào là vùng được điều trị mất thể tích phổ biến nhất trên lâm sàng?",
     "options": [
-      "Phần giữa khuôn mặt (từ dưới khóe mắt đến môi trên), tiếp theo là phần dưới khuôn mặt",
-      "Phần trên khuôn mặt từ chân tóc đến lông mày",
-      "Vùng cổ dưới",
-      "Vùng dái tai và sau gáy"
+      "Phần giữa khuôn mặt, tiếp theo là phần dưới khuôn mặt",
+      "Phần trên khuôn mặt từ chân tóc đến cung lông mày ở mọi bệnh nhân",
+      "Vùng cổ dưới và rãnh ngang vùng cơ bám da cổ trước khi chỉnh vùng mặt",
+      "Vùng dái tai, sau gáy và đường viền chân tóc phía sau xương chũm"
     ],
     "correctIndex": 0,
     "explanation": "Sách nêu rõ vùng được điều trị mất thể tích phổ biến nhất là vùng giữa khuôn mặt, tiếp theo là vùng dưới khuôn mặt."
@@ -131,14 +131,14 @@ window.MCQ_DATA = [
     "id": "mcq_9",
     "chapter": "3",
     "difficulty": "Lâm sàng",
-    "sectionRef": "4.1",
+    "sectionRef": "sec-3-1",
     "pageRef": "tr.35",
     "question": "Để tránh làm tổn thương nhánh trán (thái dương) của dây thần kinh mặt khi tiêm vùng thái dương – cung mày, bác sĩ cần nhớ đường Pitanguy chạy dọc theo mốc nào?",
     "options": [
-      "Từ lỗ cằm đến góc hàm dưới",
-      "Từ khóe mắt trong đến nền cánh mũi",
-      "Từ điểm cách dái tai/dưới bình tai ~5 mm đến điểm cách mép ngoài lông mày 1,5 cm phía trên",
-      "Từ gốc mũi thẳng lên đỉnh đầu"
+      "Từ lỗ cằm chạy dọc lên đến góc hàm dưới và bờ trước cơ cắn",
+      "Từ khóe mắt trong vòng xuống nền cánh mũi và rãnh mũi má trên",
+      "Từ điểm dưới bình tai ~5 mm đến trên mép ngoài lông mày 1,5 cm",
+      "Từ gốc mũi chạy thẳng lên đường giữa trán đến vùng chân tóc đỉnh đầu"
     ],
     "correctIndex": 2,
     "explanation": "Đường Pitanguy chạy từ ~5 mm dưới bình tai đến 1,5 cm phía trên mặt bên lông mày cùng bên, định vị đường đi nông của nhánh trán dây VII."
@@ -147,14 +147,14 @@ window.MCQ_DATA = [
     "id": "mcq_10",
     "chapter": "3",
     "difficulty": "Cơ bản",
-    "sectionRef": "4.1",
+    "sectionRef": "sec-3-2",
     "pageRef": "tr.36",
     "question": "Mỗi hốc mắt có tổng cộng bao nhiêu túi mỡ sau vách ngăn (postseptal fat pads) và phân bố như thế nào?",
     "options": [
-      "5 túi: mi trên có 2 túi (trung tâm và trong) và mi dưới có 3 túi (trong, trung tâm, ngoài)",
-      "2 túi: 1 ở mi trên và 1 ở mi dưới",
-      "8 túi chia đều cho 4 góc mắt",
-      "Chỉ có 1 túi mỡ duy nhất ở mi dưới"
+      "5 túi: mi trên có 2 túi (trung tâm, trong) và mi dưới có 3 túi",
+      "2 túi lớn đối xứng: 1 túi trải rộng ở mi trên và 1 túi trải rộng ở mi dưới",
+      "8 túi mỡ nhỏ chia đều thành 2 tầng ở mỗi góc mắt trong và ngoài",
+      "Chỉ có 1 túi mỡ duy nhất nằm ở khoang dưới cơ vòng mi của mi dưới"
     ],
     "correctIndex": 0,
     "explanation": "Mỗi hốc mắt có 5 túi mỡ sau vách ngăn: 2 túi ở mi trên (tuyến lệ nằm ở ngoài) và 3 túi ở mi dưới (ngăn bởi cơ chéo dưới và phần mở rộng hình vòng cung)."
@@ -163,14 +163,14 @@ window.MCQ_DATA = [
     "id": "mcq_11",
     "chapter": "3",
     "difficulty": "Vận dụng",
-    "sectionRef": "5.1",
+    "sectionRef": "sec-3-1",
     "pageRef": "tr.38, 40",
     "question": "Khi đánh giá lão hóa vùng mặt trên, dấu hiệu nào phản ánh mối tương quan giữa cung mày và vành trên hốc mắt (SOR)?",
     "options": [
-      "Vành trên hốc mắt mọc dài thêm đẩy lông mày lên đỉnh trán",
-      "Cơ cau mày liệt hoàn toàn theo tuổi",
-      "Túi mỡ mi trên tăng sinh tỷ lệ thuận với cân nặng bệnh nhân",
-      "Mất thể tích mô mềm và tiêu xương làm lông mày sụp xuống dưới vành trên hốc mắt (SOR), tạo cảm giác da mi trên dư thừa"
+      "Vành trên hốc mắt mọc dài thêm theo tuổi đẩy cung lông mày lên cao hơn",
+      "Cơ cau mày và cơ vòng mi bị liệt hoàn toàn theo quá trình lão hóa tự nhiên",
+      "Túi mỡ mi trên tăng sinh phì đại tỷ lệ thuận với cân nặng của bệnh nhân",
+      "Mất thể tích mô mềm và tiêu xương làm mày sụp dưới vành hốc mắt"
     ],
     "correctIndex": 3,
     "explanation": "Lão hóa vùng mặt trên gây mất mỡ, teo cơ và tiêu xương quanh SOR khiến cung mày mất điểm tựa và sụp xuống."
@@ -179,14 +179,14 @@ window.MCQ_DATA = [
     "id": "mcq_12",
     "chapter": "3",
     "difficulty": "Cơ bản",
-    "sectionRef": "4.1",
+    "sectionRef": "sec-3-1",
     "pageRef": "tr.35",
     "question": "Hai nhánh tận cùng của nhánh mắt dây thần kinh tam thoa (V1) chi phối cảm giác cho phần ba trên khuôn mặt là gì?",
     "options": [
-      "Thần kinh dưới ổ mắt và thần kinh gò má mặt",
-      "Thần kinh lưỡi và thần kinh má",
-      "Thần kinh cằm và thần kinh tai thái dương",
-      "Thần kinh trên ổ mắt (supraorbital) và thần kinh trên ròng rọc (supratrochlear)"
+      "Thần kinh dưới ổ mắt và thần kinh gò má mặt nằm ở vùng má giữa",
+      "Thần kinh lưỡi và thần kinh má chi phối cảm giác vùng khoang miệng",
+      "Thần kinh cằm và thần kinh tai thái dương đi qua vùng hàm dưới",
+      "Thần kinh trên ổ mắt và thần kinh trên ròng rọc thuộc nhánh mắt"
     ],
     "correctIndex": 3,
     "explanation": "Nhánh V1 cho hai nhánh tận là thần kinh trên ổ mắt (chi phối phần bên-trên trán và da đầu) và thần kinh trên ròng rọc (chi phối phần dưới-trung tâm trán)."
@@ -195,13 +195,13 @@ window.MCQ_DATA = [
     "id": "mcq_13",
     "chapter": "4",
     "difficulty": "Lâm sàng",
-    "sectionRef": "7.2",
+    "sectionRef": "sec-3-2",
     "pageRef": "tr.58",
     "question": "Một bệnh nhân quay lại sau 2 tháng tiêm HA ưa nước dọc rìa hốc mắt dưới với biểu hiện phù nề dạng mềm dai dẳng kèm ánh màu xanh tím ở rãnh lệ. Nguyên nhân và cơ chế là gì?",
     "options": [
       "Phản ứng thải ghép cấp tính với xương hốc mắt",
       "Nhiễm trùng kỵ khí hoại tử cơ vòng mi",
-      "Tiêm HA ưa nước quá nông hoặc quá nhiều tại vùng da mỏng rãnh lệ gây giữ nước, ứ trệ bạch huyết và tán xạ ánh sáng (hiệu ứng Tyndall)",
+      "Tiêm HA ưa nước quá nông gây giữ nước và hiệu ứng Tyndall",
       "Tác dụng phụ bình thường sẽ tự biến mất hoàn toàn sau 24 giờ"
     ],
     "correctIndex": 2,
@@ -211,14 +211,14 @@ window.MCQ_DATA = [
     "id": "mcq_14",
     "chapter": "4",
     "difficulty": "Vận dụng",
-    "sectionRef": "7.2",
+    "sectionRef": "sec-3-2",
     "pageRef": "tr.58",
     "question": "Theo khuyến nghị kỹ thuật cannula cho viền hốc mắt dưới của nhóm Glasgold, trình tự và điểm tiếp cận tối ưu là gì?",
     "options": [
-      "Chỉ tiêm bằng kim 22G dọc theo bờ sụn mi trên",
-      "Tiêm đầy rãnh lệ trước qua điểm tiếp cận quanh vùng giữa má (hướng lên trên, từ trong ra ngoài), sau đó mới tiêm chéo từ điểm tiếp cận bên ngoài nếu cần",
-      "Tiêm bolus 3 mL CaHA ngay dưới da mi dưới",
-      "Tiêm từ khóe mắt trong đâm thẳng vào hốc mắt"
+      "Chỉ tiêm bằng kim sắc 22G đi sát dọc theo bờ sụn mi trên và mi dưới",
+      "Tiêm đầy rãnh lệ trước qua điểm tiếp cận quanh vùng giữa má",
+      "Tiêm bolus 3 mL CaHA không pha loãng ngay dưới da mỏng của mi dưới",
+      "Tiêm từ khóe mắt trong đâm kim thẳng vào trong khoang hốc mắt sâu"
     ],
     "correctIndex": 1,
     "explanation": "Điểm tiếp cận từ vùng giữa má hướng lên trên giúp đi dọc theo rãnh lệ an toàn từ trong ra ngoài trước, sau đó bổ sung chéo từ ngoài nếu còn khuyết."
@@ -227,14 +227,14 @@ window.MCQ_DATA = [
     "id": "mcq_15",
     "chapter": "4",
     "difficulty": "Vận dụng",
-    "sectionRef": "7.3",
+    "sectionRef": "sec-4-1",
     "pageRef": "tr.63",
     "question": "Lượng chất làm đầy HA có độ liên kết chéo cao cần thiết để làm đầy vùng má thường nằm trong khoảng nào và thời gian duy trì trung bình là bao lâu?",
     "options": [
       "1–3 mL mỗi bên; hiệu quả kéo dài khoảng 10–18 tháng",
-      "5–8 mL mỗi bên; kéo dài 3 tuần",
-      "10–15 mL mỗi bên; kéo dài 1 tháng",
-      "0,1 mL mỗi bên; kéo dài vĩnh viễn"
+      "5–8 mL mỗi bên cho mỗi buổi tiêm; hiệu quả chỉ kéo dài khoảng 3 tuần",
+      "10–15 mL mỗi bên trong một lần tiêm; hiệu quả duy trì tối đa 1 tháng",
+      "0,1 mL mỗi bên tại một điểm duy nhất; hiệu quả tồn tại vĩnh viễn"
     ],
     "correctIndex": 0,
     "explanation": "Vùng má thường cần 1–3 mL/bên tùy mức độ mất thể tích, với thời gian duy trì 10–18 tháng (ngắn hơn quanh mắt nhưng dài hơn rãnh mũi má)."
@@ -243,7 +243,7 @@ window.MCQ_DATA = [
     "id": "mcq_16",
     "chapter": "4",
     "difficulty": "Cơ bản",
-    "sectionRef": "6.1",
+    "sectionRef": "sec-3-2",
     "pageRef": "tr.46",
     "question": "Trong giải phẫu cơ vòng mi (orbicularis oculi), phần nào chịu trách nhiệm cho động tác nhắm chặt mắt bảo vệ và là mục tiêu tiêm độc tố thần kinh để xóa vết chân chim?",
     "options": [
@@ -259,14 +259,14 @@ window.MCQ_DATA = [
     "id": "mcq_17",
     "chapter": "5",
     "difficulty": "Vận dụng",
-    "sectionRef": "9.1",
+    "sectionRef": "sec-5-2",
     "pageRef": "tr.67–72",
     "question": "Khi đánh giá lão hóa vùng mặt dưới, sự gián đoạn đường viền xương hàm dưới từ cằm đến góc hàm chủ yếu do hai yếu tố nào gây ra?",
     "options": [
-      "Sự hình thành khuyết/rãnh trước hàm (prejowl sulcus) và sự chảy xệ của khối mô mềm má (jowl)",
-      "Sự thiếu hụt tuyến mồ hôi ở lòng bàn tay",
-      "Sự co rút của cơ trán và vách ngăn thái dương trên",
-      "Sự phì đại của tuyến lệ và túi mỡ mi trên"
+      "Hình thành khuyết trước hàm và chảy xệ khối mô mềm vùng má dưới",
+      "Sự thiếu hụt chức năng tuyến mồ hôi ở vùng cằm và lòng bàn tay",
+      "Sự co rút của cơ trán và vách ngăn thái dương trên gây sụp cung mày",
+      "Sự phì đại quá mức của tuyến lệ và các túi mỡ khoang mi mắt trên"
     ],
     "correctIndex": 0,
     "explanation": "Đường viền hàm mất nét do khuyết trước hàm lõm xuống kết hợp với khối mỡ má chảy xệ đè lên bờ hàm."
@@ -275,14 +275,14 @@ window.MCQ_DATA = [
     "id": "mcq_18",
     "chapter": "5",
     "difficulty": "Cơ bản",
-    "sectionRef": "10.1",
+    "sectionRef": "sec-5-1",
     "pageRef": "tr.79",
     "question": "Khi trẻ hóa môi bằng chất làm đầy axit hyaluronic, tiêu chí lựa chọn gel và kỹ thuật nào giúp đảm bảo môi mềm mại tự nhiên khi biểu cảm?",
     "options": [
       "Dùng CaHA không pha loãng bơm 4 mL vào viền môi trên",
       "Bơm silicone lỏng vào toàn bộ môi dưới",
       "Tiêm PLLA trực tiếp vào cơ vòng môi trong một buổi duy nhất",
-      "Chọn gel HA mềm mại có độ đàn hồi vừa phải, tiêm tiết chế tránh động mạch môi chạy sát mặt trong niêm mạc"
+      "Chọn gel HA mềm đàn hồi vừa phải, tránh động mạch môi trong niêm mạc"
     ],
     "correctIndex": 3,
     "explanation": "Môi là vùng vận động liên tục và giàu mạch máu; cần HA mềm mại và kiểm soát độ sâu tránh động mạch môi."
@@ -291,14 +291,14 @@ window.MCQ_DATA = [
     "id": "mcq_19",
     "chapter": "5",
     "difficulty": "Vận dụng",
-    "sectionRef": "9.2",
+    "sectionRef": "sec-5-2",
     "pageRef": "tr.77",
     "question": "Vì sao khi trẻ hóa vùng mặt dưới (rãnh mũi má, đường viền hàm) thường cần đánh giá và điều trị phối hợp vùng giữa mặt trước?",
     "options": [
-      "Để làm giảm hoàn toàn nhu cầu gây tê",
-      "Vì filler tiêm ở má sẽ chảy trực tiếp xuống cằm sau 2 ngày",
-      "Phục hồi thể tích vùng gò má – giữa mặt giúp nâng đỡ mô mềm phía dưới, giảm mức độ đổ sệ lên rãnh mũi má và đường viền hàm",
-      "Vì vùng mặt dưới không thể tiêm được bất kỳ loại filler nào"
+      "Vì giúp loại bỏ hoàn toàn nhu cầu gây tê tại chỗ trước thủ thuật",
+      "Vì filler tiêm ở vùng gò má sẽ chảy trực tiếp xuống cằm sau 2 ngày",
+      "Vì phục hồi gò má – giữa mặt giúp nâng đỡ mô mềm phía dưới, giảm đổ sệ",
+      "Vì vùng mặt dưới có cấu trúc xương mỏng nên không thể tiêm filler trực tiếp"
     ],
     "correctIndex": 2,
     "explanation": "Tiếp cận từ trên xuống dưới (nâng giữa mặt trước) giúp giảm lượng filler cần thiết ở mặt dưới và cho kết quả tự nhiên hơn."
@@ -307,7 +307,7 @@ window.MCQ_DATA = [
     "id": "mcq_20",
     "chapter": "6",
     "difficulty": "Cơ bản",
-    "sectionRef": "11.1",
+    "sectionRef": "sec-2-1",
     "pageRef": "tr.108, 116",
     "question": "Chất làm đầy axit hyaluronic đầu tiên được FDA Hoa Kỳ chấp thuận chính thức (năm 2018) cho chỉ định tăng thể tích mu bàn tay là sản phẩm nào?",
     "options": [
@@ -323,14 +323,14 @@ window.MCQ_DATA = [
     "id": "mcq_21",
     "chapter": "6",
     "difficulty": "Lâm sàng",
-    "sectionRef": "11.2",
+    "sectionRef": "sec-6-1",
     "pageRef": "tr.112",
     "question": "Trước khi thực hiện tiêm filler trẻ hóa mu bàn tay, bệnh nhân cần được hướng dẫn ngưng các thuốc chống đông/ảnh hưởng đông máu trong bao lâu (khi được bác sĩ kê đơn cho phép) và tháo trang sức trong bao lâu sau tiêm?",
     "options": [
-      "Ngưng thuốc 1 giờ trước tiêm; đeo nhẫn chặt ngay để ép filler",
-      "Ngưng thuốc 30 ngày; chườm nóng 50°C liên tục",
-      "Ngưng thuốc ảnh hưởng đông máu 5–7 ngày trước thủ thuật; tránh đeo nhẫn/trang sức gây chật trong 48 giờ sau tiêm",
-      "Không cần hỏi tiền sử thuốc chống đông; tháo nhẫn 6 tháng"
+      "Ngưng thuốc 1 giờ trước tiêm và đeo nhẫn chặt ngay để ép cố định filler",
+      "Ngưng thuốc 30 ngày trước tiêm và chườm nóng 50°C liên tục sau thủ thuật",
+      "Ngưng thuốc chống đông 5–7 ngày trước tiêm; tránh đeo nhẫn chật 48 giờ",
+      "Không cần hỏi tiền sử thuốc chống đông và yêu cầu tháo nhẫn suốt 6 tháng"
     ],
     "correctIndex": 2,
     "explanation": "Sách khuyến nghị tránh thuốc ảnh hưởng đông máu 5–7 ngày trước thủ thuật (sau khi hỏi ý kiến người kê đơn) và tránh đeo nhẫn/trang sức chật 48 giờ sau tiêm."
@@ -339,14 +339,14 @@ window.MCQ_DATA = [
     "id": "mcq_22",
     "chapter": "6",
     "difficulty": "Vận dụng",
-    "sectionRef": "11.2",
+    "sectionRef": "sec-6-2",
     "pageRef": "tr.116",
     "question": "Trong kỹ thuật đặt cổng cannula tại khớp bàn-ngón (MCPJ) để trẻ hóa mu bàn tay (Hình 11.10), hai vị trí cổng chuẩn nằm ở đâu?",
     "options": [
-      "Tại cổ tay mặt lòng",
-      "Tại đầu mút ngón cái và ngón út",
-      "Ngay giữa lòng bàn tay xuyên qua cung động mạch gan tay",
-      "Tại khớp bàn-ngón (MCPJ) của ngón V (rải quạt từ phía trụ sang quay) và ngón II (rải quạt từ phía quay sang trụ)"
+      "Tại vùng cổ tay mặt lòng ngay phía trên ống cổ tay và động mạch quay",
+      "Tại đầu mút ngón cái và ngón út để đẩy chất làm đầy ngược về mu tay",
+      "Ngay giữa lòng bàn tay xuyên thẳng qua cung động mạch gan tay nông",
+      "Tại khớp bàn-ngón ngón V (sang quay) và ngón II (sang trụ)"
     ],
     "correctIndex": 3,
     "explanation": "Cổng A tại MCPJ ngón V (quạt từ trụ sang quay) và cổng B tại MCPJ ngón II (quạt từ quay sang trụ) giúp phủ đều mu bàn tay an toàn."
@@ -355,12 +355,12 @@ window.MCQ_DATA = [
     "id": "mcq_23",
     "chapter": "6",
     "difficulty": "Cơ bản",
-    "sectionRef": "11.1",
+    "sectionRef": "sec-6-1",
     "pageRef": "tr.108, 113",
     "question": "Khác biệt giải phẫu chính giữa da lòng bàn tay và da mu bàn tay ảnh hưởng đến tiêm filler là gì?",
     "options": [
       "Da mu bàn tay dày gấp 5 lần da lòng bàn tay và không có tĩnh mạch",
-      "Da mu bàn tay mỏng hơn, thiếu tuyến mồ hôi và dễ lộ gân/tĩnh mạch khi mất mỡ dưới da; tiêm quá nông dễ gây hiệu ứng Tyndall",
+      "Da mu bàn tay mỏng, thiếu tuyến mồ hôi và dễ lộ gân/tĩnh mạch",
       "Lòng bàn tay mỏng hơn mu bàn tay và là vị trí tiêm chính của filler",
       "Mu bàn tay có lớp cơ dày che phủ hoàn toàn gân duỗi"
     ],
@@ -371,11 +371,11 @@ window.MCQ_DATA = [
     "id": "mcq_24",
     "chapter": "7",
     "difficulty": "Lâm sàng",
-    "sectionRef": "12.1",
+    "sectionRef": "sec-7-1",
     "pageRef": "tr.121",
     "question": "Bệnh nhân nào là ứng viên lý tưởng nhất cho phương pháp tiêm axit poly-L-lactic (PLLA) ở vùng cánh tay?",
     "options": [
-      "Bệnh nhân chảy xệ da cánh tay mức độ nhẹ đến vừa, trương lực cơ tốt và tích tụ mỡ vùng cánh tay thấp",
+      "Da cánh tay chảy xệ nhẹ đến vừa, trương lực cơ tốt và ít mỡ thừa",
       "Bệnh nhân cần hút bỏ 2 lít mỡ cánh tay",
       "Bệnh nhân dị ứng nặng với nước cất pha tiêm",
       "Bệnh nhân béo phì nặng có khối mỡ thừa lớn và da chùng độ IV"
@@ -387,14 +387,14 @@ window.MCQ_DATA = [
     "id": "mcq_25",
     "chapter": "7",
     "difficulty": "Vận dụng",
-    "sectionRef": "14.1",
+    "sectionRef": "sec-7-2",
     "pageRef": "tr.144",
     "question": "Theo phác đồ của tác giả cho các chỉ định cơ thể (cánh tay, bụng, đùi, mông), tổng thể tích pha loãng cuối cùng cho 1 lọ PLLA là bao nhiêu?",
     "options": [
-      "12 mL (gồm 10 mL dung dịch pha trước + 2 mL lidocaine 2%)",
-      "5 mL dầu silicon",
-      "2 mL đậm đặc không pha lidocaine",
-      "50 mL nước muối sinh lý"
+      "12 mL (10 mL dung dịch pha trước + 2 mL lidocaine 2%)",
+      "5 mL dầu silicone lỏng không pha thêm thuốc tê tại chỗ",
+      "2 mL dung dịch đậm đặc nguyên chất không pha lidocaine hay nước muối",
+      "50 mL nước muối sinh lý pha loãng gấp 5 lần thể tích khuyến cáo"
     ],
     "correctIndex": 0,
     "explanation": "Các tác giả ưu tiên pha loãng cuối cùng ở mức 12 mL cho mọi chỉ định cơ thể (10 mL pha trước + 2 mL lidocaine 2%)."
@@ -403,12 +403,12 @@ window.MCQ_DATA = [
     "id": "mcq_26",
     "chapter": "7",
     "difficulty": "Vận dụng",
-    "sectionRef": "14.1",
+    "sectionRef": "sec-7-2",
     "pageRef": "tr.144",
     "question": "Công thức pha loãng CaHA ưa thích (tỷ lệ 1:3) để kích thích sinh học làm săn chắc da và cải thiện cellulite ở vùng ngoài mặt là gì?",
     "options": [
       "1,5 mL CaHA + 10 mL hyaluronidase",
-      "1,5 mL CaHA + 1,5 mL lidocaine 2% + 3 mL nước muối sinh lý (tổng thể tích 6 mL trong ống tiêm 10 mL)",
+      "1,5 mL CaHA + 1,5 mL lidocaine 2% + 3 mL nước muối sinh lý",
       "1,5 mL CaHA + 0,5 mL cồn 70%",
       "1,5 mL CaHA nguyên chất không pha thêm dung môi"
     ],
@@ -419,14 +419,14 @@ window.MCQ_DATA = [
     "id": "mcq_27",
     "chapter": "7",
     "difficulty": "Cơ bản",
-    "sectionRef": "14.1",
+    "sectionRef": "sec-7-2",
     "pageRef": "tr.144",
     "question": "Khi đánh giá và đánh dấu vùng điều trị cho PLLA/CaHA pha loãng cao ở cơ thể (cánh tay, đùi, mông), tư thế chuẩn của bệnh nhân là gì?",
     "options": [
-      "Tư thế đứng thẳng, chụp ảnh và đánh dấu cả khi cơ thả lỏng và khi cơ co lại, sau đó mới cho nằm xuống sát khuẩn và tiêm",
-      "Không cần đánh dấu vùng tiêm",
-      "Tư thế nằm sấp hoàn toàn ngay từ lúc đánh dấu",
-      "Chỉ đánh dấu khi bệnh nhân đang gập gối tối đa"
+      "Đứng thẳng đánh dấu cả lúc thả lỏng và co cơ trước khi nằm tiêm",
+      "Không cần đánh dấu vùng tiêm trước thủ thuật để tránh mực lem lên da",
+      "Đặt bệnh nhân ở tư thế nằm sấp hoàn toàn ngay từ lúc bắt đầu đánh dấu",
+      "Chỉ đánh dấu vùng cổ và cằm khi bệnh nhân đang gập gối tối đa trên giường"
     ],
     "correctIndex": 0,
     "explanation": "Đứng thẳng giúp bộc lộ đúng tác động của trọng lực lên da chùng và cellulite; sau đó bệnh nhân nằm xuống để sát khuẩn chlorhexidine/cồn 70% và tiêm."
@@ -435,11 +435,11 @@ window.MCQ_DATA = [
     "id": "mcq_28",
     "chapter": "8",
     "difficulty": "Vận dụng",
-    "sectionRef": "15.1",
+    "sectionRef": "sec-8-1",
     "pageRef": "tr.143–154",
     "question": "Trong phân loại biến cố bất lợi của chất làm đầy (Bảng phân loại Chương 15), màng sinh học (biofilm) thường biểu hiện ở giai đoạn nào và có đặc điểm gì?",
     "options": [
-      "Biến chứng muộn: vi khuẩn tạo lớp màng bảo vệ bám quanh ổ filler, gây sưng viêm tái diễn và kháng kháng sinh thông thường",
+      "Biến chứng muộn: vi khuẩn tạo màng bám quanh filler gây viêm tái diễn",
       "Chỉ xảy ra khi dùng botulinum toxin",
       "Hiện tượng tan filler tự nhiên do uống vitamin C",
       "Biến chứng tức thì xảy ra trong 5 giây đầu do dị ứng lidocaine"
@@ -451,14 +451,14 @@ window.MCQ_DATA = [
     "id": "mcq_29",
     "chapter": "8",
     "difficulty": "Lâm sàng",
-    "sectionRef": "15.2",
+    "sectionRef": "sec-8-2",
     "pageRef": "tr.155–169",
     "question": "Vì sao khi tiêm tạo hình vùng mũi, người tiêm ít kinh nghiệm được khuyên ưu tiên chất làm đầy axit hyaluronic thay vì chất kích thích sinh học (CaHA/PLLA)?",
     "options": [
-      "Vì mũi không có động mạch nuôi dưỡng",
-      "Vì CaHA chỉ tiêm được vào bàn tay",
-      "Vì HA tồn tại vĩnh viễn không bao giờ tan",
-      "Vì mũi có giải phẫu mạch máu nhạy cảm dễ trào ngược động mạch mắt; HA có thể đảo ngược khẩn cấp bằng hyaluronidase còn CaHA/PLLA thì không"
+      "Vì vùng sống mũi và đầu mũi không có nhánh động mạch nuôi dưỡng trực tiếp",
+      "Vì chất làm đầy CaHA chỉ được phép tiêm vào vùng mu bàn tay và cánh tay",
+      "Vì gel HA tồn tại vĩnh viễn trong mô mũi và không bao giờ tự thoái giáng",
+      "Vì mũi dễ trào ngược mạch mắt và HA có thể giải bằng hyaluronidase"
     ],
     "correctIndex": 3,
     "explanation": "Áp lực tiêm cao ở mũi có thể đẩy filler trào ngược vào động mạch mắt; dùng filler có thể đảo ngược (HA) giúp tăng cơ hội cứu vãn bằng hyaluronidase."
@@ -467,14 +467,14 @@ window.MCQ_DATA = [
     "id": "mcq_30",
     "chapter": "8",
     "difficulty": "Cơ bản",
-    "sectionRef": "15.1",
+    "sectionRef": "sec-8-2",
     "pageRef": "tr.143–154",
     "question": "Đặc điểm giải phẫu của da vùng mũi cần lưu ý khi chọn độ sâu và thể tích tiêm filler là gì?",
     "options": [
-      "Toàn bộ mũi có độ dày da đồng nhất 10 mm",
-      "Không có lớp dưới da ở bất kỳ phần nào của mũi",
-      "Da đầu mũi mỏng như giấy và lỏng lẻo nhất",
-      "Da thường mỏng hơn và linh hoạt hơn ở phần gần mũi (gốc/sống mũi trên), trong khi dày và chặt hơn về phía đầu mũi"
+      "Toàn bộ chiều dài sống mũi có độ dày da và mô dưới da đồng nhất 10 mm",
+      "Hoàn toàn không có lớp mô dưới da ở bất kỳ phần nào của sống và đầu mũi",
+      "Da vùng đầu mũi mỏng như giấy và lỏng lẻo nhất so với vùng gốc mũi trên",
+      "Da mỏng linh hoạt ở gốc mũi trên, dày và chặt hơn về phía đầu mũi"
     ],
     "correctIndex": 3,
     "explanation": "Da phần gần mũi mỏng và di động hơn, còn da đầu mũi dày và bám chặt khung sụn hơn."
@@ -483,13 +483,13 @@ window.MCQ_DATA = [
     "id": "mcq_31",
     "chapter": "9",
     "difficulty": "Lâm sàng",
-    "sectionRef": "16.1",
+    "sectionRef": "sec-9-2",
     "pageRef": "tr.171",
     "question": "Khi phối hợp siêu âm hội tụ vi điểm có hình ảnh (MFU-V) và tiêm chất làm đầy (filler) trong cùng kế hoạch trẻ hóa mặt, trình tự thời gian khuyến nghị là gì?",
     "options": [
       "Tiêm filler nông trước rồi bắn MFU-V ngay sau đó 5 phút",
       "Tiêm filler và bắn laser CO2 bóc tách trước rồi mới làm MFU-V cùng ngày",
-      "Thực hiện MFU-V trước, sau đó đợi 1–2 tuần cho tình trạng sưng nhẹ giảm bớt rồi mới tiêm chất làm đầy",
+      "Thực hiện MFU-V trước, đợi 1–2 tuần giảm sưng rồi mới tiêm filler",
       "Không bao giờ được phối hợp MFU-V và filler cho cùng một bệnh nhân"
     ],
     "correctIndex": 2,
@@ -499,7 +499,7 @@ window.MCQ_DATA = [
     "id": "mcq_32",
     "chapter": "9",
     "difficulty": "Vận dụng",
-    "sectionRef": "16.1",
+    "sectionRef": "sec-9-2",
     "pageRef": "tr.171",
     "question": "Nếu phối hợp độc tố botulinum (BoNT) và MFU-V trong cùng một ngày (không kèm laser ngay sau MFU-V), thứ tự thực hiện nào là đúng?",
     "options": [
@@ -515,14 +515,14 @@ window.MCQ_DATA = [
     "id": "mcq_33",
     "chapter": "9",
     "difficulty": "Vận dụng",
-    "sectionRef": "16.2",
+    "sectionRef": "sec-9-1",
     "pageRef": "tr.172",
     "question": "Trong phác đồ trẻ hóa đa mô thức kết hợp (Hình 16.4), ngoài filler HA cho giữa mặt/cằm/rãnh lệ và BoNT-A định kỳ 6 tháng, công nghệ ánh sáng/laser nào được phối hợp sau 1 tháng để xử lý tổn thương ánh nắng và bề mặt da?",
     "options": [
-      "Lột da bằng axit sunfuric đậm đặc",
-      "Xạ trị tia X liều cao",
-      "Chỉ dùng kem dưỡng ẩm thông thường",
-      "Ánh sáng xung cường độ cao (IPL) toàn mặt và laser CO2 quanh mắt"
+      "Lột da hóa học sâu bằng axit sunfuric đậm đặc toàn bộ vùng mặt",
+      "Xạ trị tia X liều cao nhiều đợt liên tiếp để tái tạo bề mặt da",
+      "Chỉ bôi kem dưỡng ẩm thông thường hàng ngày mà không dùng thiết bị năng lượng",
+      "Ánh sáng xung cường độ cao toàn mặt và laser CO2 vùng quanh mắt"
     ],
     "correctIndex": 3,
     "explanation": "Hình 16.4 minh họa phác đồ kết hợp HA + BoNT-A + IPL toàn mặt và laser CO2 quanh mắt để tối ưu cả thể tích, cơ động và bề mặt da."
@@ -531,13 +531,13 @@ window.MCQ_DATA = [
     "id": "mcq_34",
     "chapter": "10",
     "difficulty": "Vận dụng",
-    "sectionRef": "1.1, 7.3",
+    "sectionRef": "sec-10-1",
     "pageRef": "tr.63",
     "question": "So sánh thời gian duy trì của chất làm đầy HA có độ liên kết chéo cao giữa các vùng giải phẫu trên khuôn mặt, thứ tự nào phù hợp với kinh nghiệm lâm sàng của sách?",
     "options": [
       "Rãnh mũi má luôn giữ được trên 10 năm chỉ sau 1 lần tiêm",
       "Vùng môi (5 năm) > vùng má (2 tháng)",
-      "Vùng quanh mắt (>18 tháng) > vùng má (10–18 tháng) > rãnh mũi má và môi (ngắn hơn do vận động nhiều)",
+      "Quanh mắt (>18 tháng) > má (10–18 tháng) > rãnh mũi má và môi",
       "Mọi vùng trên mặt đều tan hết sau đúng 3 tháng"
     ],
     "correctIndex": 2,
@@ -547,14 +547,14 @@ window.MCQ_DATA = [
     "id": "mcq_35",
     "chapter": "10",
     "difficulty": "Lâm sàng",
-    "sectionRef": "2.2, 11.2",
+    "sectionRef": "sec-3-3",
     "pageRef": "tr.112–113",
     "question": "Khi nào việc xoa bóp (massage) sau tiêm chất làm đầy được khuyến khích chủ động thay vì kiêng tuyệt đối?",
     "options": [
       "Xoa bóp mạnh liên tục vùng vừa tiêm BoNT để thuốc lan vào cơ nâng mi",
       "Khi bệnh nhân đang có dấu hiệu tắc động mạch mắt cấp tính mà chưa tiêm hyaluronidase",
       "Không bao giờ được chạm tay vào vùng tiêm ở bất kỳ sản phẩm nào",
-      "Ngay sau tiêm chọc liên tiếp/luồn chỉ hoặc tiêm HA ở mu bàn tay (massage nhẹ đến mạnh để làm phẳng chỗ gồ ghề) và sau tiêm PLLA để phân tán đều"
+      "Sau tiêm chọc liên tiếp/mu bàn tay và sau tiêm PLLA để phân tán đều"
     ],
     "correctIndex": 3,
     "explanation": "Sách hướng dẫn massage nhẹ nhàng bằng ngón tay/tăm bông sau chọc kim liên tiếp, luồn chỉ thẳng và massage mu bàn tay sau tiêm HA để làm phẳng bề mặt."
@@ -563,14 +563,14 @@ window.MCQ_DATA = [
     "id": "mcq_36",
     "chapter": "10",
     "difficulty": "Cơ bản",
-    "sectionRef": "1.1",
+    "sectionRef": "sec-10-1",
     "pageRef": "tr.14",
     "question": "Trong trường hợp bệnh nhân cần bù đắp thể tích khuôn mặt rất lớn trên nhiều tầng mặt mà chi phí ống tiêm HA trở nên quá cao, giải pháp thay thế được sách đề xuất là gì?",
     "options": [
-      "Bỏ qua việc điều trị và chỉ dùng kem chống nắng",
-      "Pha loãng HA với nước lọc để tăng gấp 10 lần thể tích",
-      "Chuyển mỡ tự thân (AFT - Autologous Fat Transfer)",
-      "Tiêm silicone lỏng công nghiệp"
+      "Bỏ qua hoàn toàn việc điều trị mô mềm và chỉ bôi kem chống nắng hàng ngày",
+      "Pha loãng gel HA với nước cất vô khuẩn để tăng gấp 10 lần thể tích tiêm",
+      "Chuyển mỡ tự thân để bù thể tích lâu dài",
+      "Tiêm silicone lỏng công nghiệp số lượng lớn vào lớp hạ bì sâu vùng má"
     ],
     "correctIndex": 2,
     "explanation": "Với các trường hợp cần chỉnh sửa thể tích lớn, chuyển mỡ tự thân (AFT) là lựa chọn hiệu quả và tiết kiệm chi phí hơn so với dùng quá nhiều ống HA."
@@ -579,7 +579,7 @@ window.MCQ_DATA = [
     "id": "mcq_37",
     "chapter": "1",
     "difficulty": "Cơ bản",
-    "sectionRef": "1.2",
+    "sectionRef": "sec-2-1",
     "pageRef": "tr.12",
     "question": "Các nhóm chức nào thường được sử dụng để tạo liên kết chéo cho chất làm đầy collagen nhằm làm chậm quá trình hấp thụ sinh học?",
     "options": [
@@ -595,7 +595,7 @@ window.MCQ_DATA = [
     "id": "mcq_38",
     "chapter": "2",
     "difficulty": "Vận dụng",
-    "sectionRef": "2.2",
+    "sectionRef": "sec-2-2",
     "pageRef": "tr.19",
     "question": "Khi kết hợp kỹ thuật chọc kim liên tiếp và kỹ thuật luồn chỉ thẳng để xử lý một nếp gấp dài, kỹ thuật tổng hợp này được gọi là gì?",
     "options": [
@@ -611,14 +611,14 @@ window.MCQ_DATA = [
     "id": "mcq_39",
     "chapter": "3",
     "difficulty": "Vận dụng",
-    "sectionRef": "4.1",
+    "sectionRef": "sec-3-2",
     "pageRef": "tr.36",
     "question": "Tại vùng mí mắt dưới, cấu trúc giải phẫu nào ngăn cách túi mỡ sau vách ngăn phía trong và túi mỡ trung tâm?",
     "options": [
-      "Tuyến lệ",
-      "Cơ thái dương",
-      "Cơ chéo dưới (inferior oblique muscle)",
-      "Cơ cắn"
+      "Tuyến lệ chính nằm ở góc trên ngoài của trần hốc mắt",
+      "Cơ thái dương bám rộng ở vùng hố thái dương bên sọ",
+      "Cơ chéo dưới nằm ở sàn hốc mắt",
+      "Cơ cắn bám từ cung gò má đến mặt ngoài góc hàm dưới"
     ],
     "correctIndex": 2,
     "explanation": "Cơ chéo dưới ngăn cách túi mỡ trong và túi mỡ trung tâm, còn phần mở rộng hình vòng cung chia túi trung tâm và túi ngoài."
@@ -627,12 +627,12 @@ window.MCQ_DATA = [
     "id": "mcq_40",
     "chapter": "4",
     "difficulty": "Lâm sàng",
-    "sectionRef": "7.3",
+    "sectionRef": "sec-4-1",
     "pageRef": "tr.63",
     "question": "Nhược điểm chính về mặt thể tích khi tiêm filler ở mặt phẳng sâu trên màng xương vùng má so với tiêm nông hơn là gì?",
     "options": [
       "Không thể dùng cho bất kỳ loại HA nào",
-      "Giảm hiệu quả độ nhô thể tích trên mỗi mL sản phẩm nên tốn nhiều filler và chi phí hơn, dù giảm nguy cơ bất thường bề mặt",
+      "Giảm độ nhô trên mỗi mL nên tốn nhiều filler hơn dù ít lộ bề mặt",
       "Làm filler tan hết trong 24 giờ",
       "Gây hiệu ứng Tyndall ánh xanh mạnh hơn tiêm nông"
     ],
@@ -643,14 +643,14 @@ window.MCQ_DATA = [
     "id": "mcq_41",
     "chapter": "5",
     "difficulty": "Cơ bản",
-    "sectionRef": "8.1",
+    "sectionRef": "sec-5-2",
     "pageRef": "tr.66–67",
     "question": "Các ranh giới giải phẫu của phần ba dưới khuôn mặt (lower third) theo bản đồ khuôn mặt được xác định từ đâu đến đâu?",
     "options": [
-      "Từ bình tai đến đỉnh đầu",
+      "Từ bình tai vòng lên đến đường chân tóc vùng đỉnh đầu",
       "Từ môi trên đến phần trên cổ (cằm/menton)",
-      "Từ đường chân tóc đến cung lông mày",
-      "Từ khóe mắt trong đến cánh mũi"
+      "Từ đường chân tóc vùng trán xuống đến hết cung lông mày",
+      "Từ khóe mắt trong chạy chéo xuống nền cánh mũi hai bên"
     ],
     "correctIndex": 1,
     "explanation": "Phần ba dưới khuôn mặt bắt đầu từ môi trên và kết thúc ở phần trên cổ/cằm (Menton)."
@@ -659,14 +659,14 @@ window.MCQ_DATA = [
     "id": "mcq_42",
     "chapter": "6",
     "difficulty": "Vận dụng",
-    "sectionRef": "11.2",
+    "sectionRef": "sec-6-1",
     "pageRef": "tr.113",
     "question": "Vị trí đặt chất làm đầy HA ở mu bàn tay nhằm mang lại kết quả tự nhiên nhất là ở đâu?",
     "options": [
-      "Tiêm sâu vào giữa các xương bàn tay ở mặt lòng",
-      "Tiêm trực tiếp vào trong lòng tĩnh mạch mu tay",
-      "Tiêm vào trong bao gân duỗi các ngón tay",
-      "Dọc theo giữa các tĩnh mạch và gân duỗi nổi bật trong mặt phẳng mô lỏng lẻo dưới da"
+      "Tiêm sâu vào giữa các xương bàn tay ở phía mặt lòng bàn tay",
+      "Tiêm trực tiếp vào trong lòng các tĩnh mạch nông vùng mu bàn tay",
+      "Tiêm trực tiếp vào trong bao gân duỗi các ngón tay để cố định chất làm đầy",
+      "Dọc giữa các tĩnh mạch và gân duỗi trong khoang mô lỏng lẻo dưới da"
     ],
     "correctIndex": 3,
     "explanation": "Đặt chất làm đầy dọc theo khoảng giữa các tĩnh mạch và gân nổi bật giúp che phủ tự nhiên các cấu trúc xương – gân – mạch máu bị lộ."
@@ -675,13 +675,13 @@ window.MCQ_DATA = [
     "id": "mcq_43",
     "chapter": "7",
     "difficulty": "Vận dụng",
-    "sectionRef": "14.1",
+    "sectionRef": "sec-7-2",
     "pageRef": "tr.144",
     "question": "Trong quy trình tiêm PLLA/CaHA pha loãng cao ở cơ thể bằng kim 26G1/2, thể tích mỗi điểm tiêm nhỏ thường là bao nhiêu và sát khuẩn bằng dung dịch nào?",
     "options": [
-      "5 mL mỗi điểm; chỉ lau bằng nước muối",
-      "0,01 mL vào lớp thượng bì",
-      "2 mL mỗi điểm; không cần sát khuẩn",
+      "5 mL cho mỗi điểm tiêm và chỉ lau sạch bề mặt da bằng nước muối sinh lý",
+      "0,01 mL tiêm nông vào lớp thượng bì sau khi gây tê lạnh bằng đá",
+      "2 mL cho mỗi điểm tiêm và không cần sát khuẩn da để tránh kích ứng cồn",
       "0,1–0,2 mL mỗi điểm; sát khuẩn bằng chlorhexidine hoặc cồn 70%"
     ],
     "correctIndex": 3,
@@ -691,14 +691,14 @@ window.MCQ_DATA = [
     "id": "mcq_44",
     "chapter": "8",
     "difficulty": "Lâm sàng",
-    "sectionRef": "15.1",
+    "sectionRef": "sec-8-2",
     "pageRef": "tr.143–154",
     "question": "Trong nhóm biến chứng muộn của chất làm đầy vĩnh viễn và bán vĩnh viễn, hiện tượng nào đòi hỏi phân biệt giữa phản ứng dị vật vô khuẩn và nhiễm trùng tiềm ẩn?",
     "options": [
-      "Nốt sần (nodules) và u hạt (granulomas) xuất hiện muộn sau tiêm",
-      "Đỏ da thoáng qua 15 phút sau sát khuẩn",
-      "Cảm giác tê nhẹ do lidocaine hết sau 2 giờ",
-      "Vết bầm tím nhẹ tại điểm đâm kim ngày thứ nhất"
+      "Nốt sần và u hạt xuất hiện muộn sau tiêm nhiều tuần đến nhiều tháng",
+      "Đỏ da thoáng qua kéo dài khoảng 15 phút ngay sau khi sát khuẩn vùng mặt",
+      "Cảm giác tê nhẹ vùng môi do thuốc tê lidocaine và tự hết sau 2 giờ",
+      "Vết bầm tím nhẹ khu trú tại điểm đâm kim xuất hiện ngay ngày thứ nhất"
     ],
     "correctIndex": 0,
     "explanation": "Nốt sần và u hạt muộn cần phân biệt giữa đặt sai lớp/vón cục cơ học, phản ứng quá mẫn muộn và màng sinh học nhiễm trùng."
@@ -707,13 +707,13 @@ window.MCQ_DATA = [
     "id": "mcq_45",
     "chapter": "9",
     "difficulty": "Cơ bản",
-    "sectionRef": "16.1",
+    "sectionRef": "sec-9-1",
     "pageRef": "tr.171",
     "question": "Trong trẻ hóa vùng mặt kết hợp đa mô thức (Hình 16.3), hai dòng công nghệ HA nào được tác giả phối hợp giữa vùng giữa mặt/hàm và vùng môi?",
     "options": [
       "PLLA đậm đặc cho môi và collagen bò cho trán",
       "Silicone lỏng cho má và PMMA cho môi",
-      "Gel HA Vycross (20 mg/mL) cho giữa mặt/viền hàm và gel HA Hylacross cho môi",
+      "Gel HA Vycross (20 mg/mL) cho má/hàm và gel HA Hylacross cho môi",
       "Nước muối sinh lý cho toàn mặt"
     ],
     "correctIndex": 2,
@@ -723,13 +723,13 @@ window.MCQ_DATA = [
     "id": "mcq_46",
     "chapter": "10",
     "difficulty": "Lâm sàng",
-    "sectionRef": "1.1, 16.2",
+    "sectionRef": "sec-10-1",
     "pageRef": "tr.172",
     "question": "Khi tư vấn bệnh nhân trẻ hóa toàn diện, vì sao cần lưu ý đến tình trạng tổn thương do ánh nắng (photoaging) và kết cấu bề mặt da bên cạnh việc tiêm filler?",
     "options": [
-      "Vì filler chỉ phục hồi thể tích sâu chứ không xóa được sắc tố, giãn mao mạch hay nếp nhăn bề mặt do ánh nắng; cần phối hợp IPL/laser",
-      "Vì filler làm da đen sạm vĩnh viễn",
-      "Vì tia UV làm tăng hiệu quả của filler HA",
+      "Vì filler chỉ bù thể tích sâu chứ không xóa được sắc tố hay giãn mạch",
+      "Vì chất làm đầy HA làm da bị sạm đen vĩnh viễn",
+      "Vì tia UV giúp kích thích chất làm đầy HA bền hơn",
       "Vì laser có thể thay thế hoàn toàn nhu cầu bù thể tích xương"
     ],
     "correctIndex": 0,
@@ -739,7 +739,7 @@ window.MCQ_DATA = [
     "id": "mcq_47",
     "chapter": "2",
     "difficulty": "Cơ bản",
-    "sectionRef": "2.2",
+    "sectionRef": "sec-2-1",
     "pageRef": "tr.18",
     "question": "Kích thước hạt vi cầu của chất làm đầy CaHA (Radiesse) và PMMA (Bellafill) lần lượt nằm trong khoảng nào?",
     "options": [
@@ -755,14 +755,14 @@ window.MCQ_DATA = [
     "id": "mcq_48",
     "chapter": "4",
     "difficulty": "Vận dụng",
-    "sectionRef": "7.2",
+    "sectionRef": "sec-4-1",
     "pageRef": "tr.62",
     "question": "Theo Hình 7.11, vùng gò má (malar mound) được giới hạn giải phẫu bởi hai cấu trúc dây chằng – vách ngăn nào?",
     "options": [
-      "Phía trên bởi cơ trán và phía dưới bởi dây chằng hàm dưới",
-      "Phía trên bởi xương mũi và phía dưới bởi cơ cằm",
-      "Phía trên bởi dây chằng giữ cơ vòng mi (ORL) và phía dưới-trong bởi vách ngăn gò má (malar septum)",
-      "Không có giới hạn giải phẫu nào"
+      "Phía trên bởi cơ trán và phía dưới bởi dây chằng giữ vùng hàm dưới",
+      "Phía trên bởi xương mũi và phía dưới bởi vùng bám của cơ cằm",
+      "Phía trên bởi dây chằng giữ cơ vòng mi và dưới-trong bởi vách gò má",
+      "Không có cấu trúc dây chằng hay vách xơ giải phẫu nào giới hạn vùng này"
     ],
     "correctIndex": 2,
     "explanation": "Vùng gò má được giới hạn bởi ORL ở phía trên và vách ngăn gò má ở phía dưới-trong, giải thích cơ chế ứ dịch và phù gò má."

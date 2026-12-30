@@ -32,13 +32,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_001.jpg",
-            "width": 716,
-            "height": 196,
-            "figureCode": "Hình 1.1",
-            "caption": "Đặc điểm lâm sàng và soi da tổn thương BCC sớm trong hội chứng Gorlin-Goltz.",
+            "file": "img_002.jpg",
+            "width": 890,
+            "height": 334,
             "chapter": "1",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 1.1",
+            "caption": "Tổn thương ung thư biểu mô tế bào đáy (BCC) sớm vùng má ở bệnh nhân hội chứng Gorlin–Goltz kèm ổ sắc tố nâu xám trên soi da.",
+            "source": ""
           }
         ]
       },
@@ -86,13 +86,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_002.jpg",
+            "file": "img_003.jpg",
             "width": 890,
-            "height": 334,
-            "figureCode": "Hình 1.2",
-            "caption": "Hình ảnh soi da của u xơ biểu mô Pinkus với mạch máu phân nhánh mảnh trên nền hồng trắng.",
+            "height": 333,
             "chapter": "1",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 1.2",
+            "caption": "U xơ biểu mô Pinkus (FeP) dạng sẩn hồng nhạt vùng lưng với cấu trúc nền hồng trắng qua soi da.",
+            "source": ""
           }
         ]
       },
@@ -150,10 +150,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_009.jpg",
             "width": 890,
             "height": 334,
-            "figureCode": "Hình 2.1",
-            "caption": "Đặc điểm soi da chồng lấp giữa BCC và SCC trong ung thư biểu mô đáy – vảy.",
             "chapter": "2",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 2.1",
+            "caption": "Đặc điểm soi da chồng lấp giữa BCC (mạch phân nhánh, ổ xanh xám) và SCC (vảy sừng, vòng tròn trắng) trong ung thư biểu mô đáy – vảy.",
+            "source": ""
           }
         ]
       },
@@ -204,10 +204,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_010.jpg",
             "width": 442,
             "height": 334,
-            "figureCode": "Hình 2.2",
-            "caption": "Hình ảnh lâm sàng và soi da của khối ung thư dạng sùi tiến triển tại chỗ.",
             "chapter": "2",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 2.2",
+            "caption": "Hình ảnh lâm sàng khối ung thư dạng sùi (verrucous carcinoma) tiến triển tại chỗ vùng sinh dục.",
+            "source": ""
           }
         ]
       },
@@ -265,10 +265,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_017.jpg",
             "width": 846,
             "height": 318,
-            "figureCode": "Hình 3.1",
-            "caption": "Mẫu sao nổ (starburst) và mạch máu chấm đều trong biến thể nốt ruồi Spitz.",
             "chapter": "3",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 3.1",
+            "caption": "Tổn thương nốt đỏ vùng chi trên và hình ảnh soi da với chấm sắc tố ngoại vi kèm mạch máu đa hình.",
+            "source": ""
           }
         ]
       },
@@ -316,13 +316,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_018.jpg",
-            "width": 242,
-            "height": 258,
-            "figureCode": "Hình 3.2",
-            "caption": "Soi da tổn thương Spitz không sắc tố với mạng lưới trắng âm bản và mạch chấm.",
+            "file": "img_033.jpg",
+            "width": 906,
+            "height": 341,
             "chapter": "3",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 3.3",
+            "caption": "Nốt ruồi Halo Spitz với quầng giảm sắc tố trắng tròn đối xứng bao quanh tổn thương trung tâm.",
+            "source": ""
           }
         ]
       },
@@ -380,10 +380,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_025.jpg",
             "width": 704,
             "height": 581,
-            "figureCode": "Hình 4.1",
-            "caption": "Cục sắc tố xanh đen sẫm đặc trưng của u tế bào hắc tố dạng biểu mô có sắc tố.",
             "chapter": "4",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 4.1",
+            "caption": "Cục sắc tố xanh đen sẫm, soi da xanh đồng nhất và mô bệnh học u tế bào hắc tố dạng biểu mô có sắc tố (PEM).",
+            "source": ""
           }
         ]
       },
@@ -434,10 +434,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_026.jpg",
             "width": 335,
             "height": 611,
-            "figureCode": "Hình 4.2",
-            "caption": "Soi da phân cực vùng xanh đen đồng nhất kèm dải trắng sáng trong PEM.",
             "chapter": "4",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 4.2",
+            "caption": "Soi da vùng xanh đen đồng nhất kèm mô bệnh học tế bào biểu mô giàu sắc tố melanin trong PEM.",
+            "source": ""
           }
         ]
       },
@@ -500,13 +500,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_033.jpg",
+            "file": "img_032.jpg",
             "width": 906,
-            "height": 341,
-            "figureCode": "Hình 5.1",
-            "caption": "Hình ảnh soi da và vi thể phân biệt melanoma dạng nốt ruồi với nốt ruồi lành tính.",
+            "height": 340,
             "chapter": "5",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 5.2",
+            "caption": "Sẩn nâu nhạt gọn trên da và hình ảnh soi da của u hắc tố dạng nốt ruồi (nevoid melanoma).",
+            "source": ""
           }
         ]
       },
@@ -557,10 +557,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_034.jpg",
             "width": 908,
             "height": 341,
-            "figureCode": "Hình 5.2",
-            "caption": "Các cấu trúc vàng trắng và mạch máu không điển hình trong melanoma tế bào hình bóng.",
             "chapter": "5",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 5.1",
+            "caption": "Tổn thương sắc tố nâu đen đậm không đối xứng và mô hình đa thành phần trên soi da.",
+            "source": ""
           }
         ]
       },
@@ -612,16 +612,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Trên soi da niêm mạc (mucoscopy), dấu hiệu báo động mạnh nhất là sự kết hợp nhiều màu sắc (xanh, xám, trắng, đỏ) trên nền cấu trúc không đồng nhất và màn trùm xanh-trắng."
-          },
-          {
-            "type": "image",
-            "file": "img_041.jpg",
-            "width": 820,
-            "height": 307,
-            "figureCode": "Hình 6.1",
-            "caption": "Hình ảnh soi da niêm mạc cho thấy mảng sắc tố đa màu sắc kèm màn trùm xanh-trắng.",
-            "chapter": "6",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
           }
         ]
       },
@@ -669,13 +659,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_042.jpg",
-            "width": 906,
-            "height": 872,
-            "figureCode": "Hình 6.2",
-            "caption": "Mẫu sắc tố song song trên gờ da (Parallel Ridge Pattern) đặc trưng của melanoma đầu chi.",
+            "file": "img_041.jpg",
+            "width": 820,
+            "height": 307,
             "chapter": "6",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 6.1",
+            "caption": "Tổn thương sắc tố không đều ở vùng bờ trong bàn chân (u hắc tố đầu chi) kèm hình ảnh soi da.",
+            "source": ""
           }
         ]
       },
@@ -700,6 +690,16 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Ở trẻ em, dải sắc tố móng đen thường là nốt ruồi chất nền lành tính và có thể biểu hiện dấu hiệu giả Hutchinson do bản móng mỏng trong suốt."
+          },
+          {
+            "type": "image",
+            "file": "img_012.jpg",
+            "width": 890,
+            "height": 334,
+            "chapter": "6",
+            "figureCode": "Hình 6.2",
+            "caption": "Tổn thương sắc tố không đều vùng nếp móng bên ngón tay cần sinh thiết loại trừ u hắc tố đơn vị móng.",
+            "source": ""
           }
         ]
       }
@@ -733,10 +733,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_049.jpg",
             "width": 866,
             "height": 324,
-            "figureCode": "Hình 7.1",
-            "caption": "Cấu trúc trắng-vàng dạng vôi hóa và mạch máu trên soi da Pilomatricoma.",
             "chapter": "7",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 7.1",
+            "caption": "Tổn thương dạng sẹo trắng chắc ở thành bên mũi (u biểu bì nang lông dạng xơ hóa) với mạch máu phân nhánh mảnh.",
+            "source": ""
           }
         ]
       },
@@ -788,13 +788,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_050.jpg",
-            "width": 770,
-            "height": 583,
-            "figureCode": "Hình 7.2",
-            "caption": "Sẩn nang lông đa ổ vùng mặt gợi ý hội chứng di truyền liên quan u phần phụ.",
+            "file": "img_056.jpg",
+            "width": 229,
+            "height": 456,
             "chapter": "7",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 7.7",
+            "caption": "Đa sẩn nhỏ màu da/trắng ngà phân bố dày đặc vùng mặt trong hội chứng di truyền nang lông (Birt–Hogg–Dubé / Cowden).",
+            "source": ""
           }
         ]
       },
@@ -846,16 +846,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "U tuyến bã (Sebaceous adenoma) và u biểu mô bã (sebaceoma) hiếm gặp hơn, có thể là dấu hiệu da đầu tiên của hội chứng Muir–Torre (biến thể của hội chứng Lynch)."
-          },
-          {
-            "type": "image",
-            "file": "img_057.jpg",
-            "width": 301,
-            "height": 295,
-            "figureCode": "Hình 8.1",
-            "caption": "Soi da khối u tuyến bã với cụm tiểu thùy vàng-trắng và mạch máu vòng hoa ngoại vi.",
-            "chapter": "8",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
           }
         ]
       },
@@ -900,16 +890,6 @@ window.BOOK_CHAPTERS = [
                 "Cắt bỏ và làm hóa mô miễn dịch MMR tầm soát Muir-Torre"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_058.jpg",
-            "width": 387,
-            "height": 693,
-            "figureCode": "Hình 8.2",
-            "caption": "Khối u tuyến bã vùng đầu cổ và dấu hiệu mạch máu đa hình trên soi da.",
-            "chapter": "8",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
           }
         ]
       },
@@ -934,6 +914,16 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Mọi 'chắp mắt' tái phát tại cùng một vị trí ở bệnh nhân trên 50 tuổi cần được sinh thiết bờ mi để loại trừ ung thư biểu mô tuyến bã."
+          },
+          {
+            "type": "image",
+            "file": "img_066.jpg",
+            "width": 427,
+            "height": 322,
+            "chapter": "8",
+            "figureCode": "Hình 8.1",
+            "caption": "Hình ảnh soi da Syringocystadenoma papilliferum (SCAP) với cấu trúc nhú hồng vàng.",
+            "source": ""
           }
         ]
       }
@@ -961,16 +951,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Cylindroma tập trung thành mảng lớn trên da đầu gọi là 'khối u khăn xếp' (turban tumor); Spiradenoma lại là cục đơn độc màu xanh-tím rất đau khi ấn."
-          },
-          {
-            "type": "image",
-            "file": "img_065.jpg",
-            "width": 445,
-            "height": 336,
-            "figureCode": "Hình 9.1",
-            "caption": "Cục u tuyến mồ hôi trên da đầu và đặc điểm mạch máu phân nhánh trên soi da.",
-            "chapter": "9",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
           }
         ]
       },
@@ -1015,16 +995,6 @@ window.BOOK_CHAPTERS = [
                 "Nền hồng dâu (strawberry) kèm điểm trắng và chấm mạch"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_066.jpg",
-            "width": 427,
-            "height": 322,
-            "figureCode": "Hình 9.2",
-            "caption": "Soi da Eccrine poroma với các mạch máu phân nhánh dạng hoa anh đào và vùng trắng hồng.",
-            "chapter": "9",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
           }
         ]
       },
@@ -1049,6 +1019,26 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Bất kỳ mảng đỏ giống chàm ở vùng quầng vú một bên hoặc vùng sinh dục kéo dài > 4 tuần không khỏi với thuốc bôi đều phải được sinh thiết loại trừ bệnh Paget."
+          },
+          {
+            "type": "image",
+            "file": "img_073.jpg",
+            "width": 808,
+            "height": 1067,
+            "chapter": "9",
+            "figureCode": "Hình 9.2",
+            "caption": "Mảng hồng ban tróc vảy một bên tại quầng vú – núm vú phải trong bệnh Paget vú.",
+            "source": ""
+          },
+          {
+            "type": "image",
+            "file": "img_074.jpg",
+            "width": 630,
+            "height": 805,
+            "chapter": "9",
+            "figureCode": "Hình 9.3",
+            "caption": "Mảng hồng ban ranh giới rõ vùng quanh hậu môn trong bệnh Paget ngoài vú (EMPD).",
+            "source": ""
           }
         ]
       }
@@ -1079,13 +1069,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_073.jpg",
-            "width": 808,
-            "height": 1067,
-            "figureCode": "Hình 10.1",
-            "caption": "Lâm sàng và soi da của DFSP với mạng lưới mảnh và mạch máu không tập trung.",
+            "file": "img_081.jpg",
+            "width": 848,
+            "height": 317,
             "chapter": "10",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 10.1",
+            "caption": "Mảng chắc màu hồng thịt vùng thân mình với mạch máu phân nhánh không tập trung trên soi da trong DFSP.",
+            "source": ""
           }
         ]
       },
@@ -1133,13 +1123,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_074.jpg",
-            "width": 630,
-            "height": 805,
-            "figureCode": "Hình 10.2",
-            "caption": "Nốt đỏ phát triển nhanh trên da đầu hói đặc trưng cho u xơ vàng không điển hình.",
+            "file": "img_089.jpg",
+            "width": 441,
+            "height": 671,
             "chapter": "10",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 10.2",
+            "caption": "Khối u lớn sùi loét đỏ tím phát triển nhanh trên da đầu hói trong u xơ vàng không điển hình / sarcoma đa hình (AFX/UPS).",
+            "source": ""
           }
         ]
       },
@@ -1202,13 +1192,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_081.jpg",
+            "file": "img_082.jpg",
             "width": 848,
             "height": 317,
-            "figureCode": "Hình 11.1",
-            "caption": "Cục căng bóng màu đỏ tím phát triển nhanh trên vùng da phơi nắng của bệnh nhân MCC.",
             "chapter": "11",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 11.1",
+            "caption": "Cục đỏ hồng căng bóng kèm nền đỏ sữa và mạch máu tuyến tính không đều trên soi da trong MCC.",
+            "source": ""
           }
         ]
       },
@@ -1253,16 +1243,6 @@ window.BOOK_CHAPTERS = [
                 "S100+/SOX10+ (Melanoma), BerEP4+ (BCC)"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_082.jpg",
-            "width": 848,
-            "height": 317,
-            "figureCode": "Hình 11.2",
-            "caption": "Soi da MCC với nền hồng sữa không cấu trúc và mạch máu tuyến tính không đều.",
-            "chapter": "11",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
           }
         ]
       },
@@ -1321,13 +1301,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_089.jpg",
-            "width": 441,
-            "height": 671,
-            "figureCode": "Hình 12.1",
-            "caption": "Dát mảng tím và dấu hiệu cầu vồng trên soi da phân cực của Sarcoma Kaposi.",
+            "file": "img_096.jpg",
+            "width": 893,
+            "height": 334,
             "chapter": "12",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+            "figureCode": "Hình 12.2",
+            "caption": "Nốt tím đỏ vùng cẳng tay của Sarcoma Kaposi và hình ảnh soi da phân cực nền trắng đỏ – tím xanh.",
+            "source": ""
           }
         ]
       },
@@ -1372,16 +1352,6 @@ window.BOOK_CHAPTERS = [
                 "Rất xấu, tái phát tại chỗ cao và dễ di căn phổi"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_090.jpg",
-            "width": 443,
-            "height": 891,
-            "figureCode": "Hình 12.2",
-            "caption": "Mảng tím đỏ lan tỏa vùng đầu cổ trong Angiosarcoma da.",
-            "chapter": "12",
-            "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
           }
         ]
       },

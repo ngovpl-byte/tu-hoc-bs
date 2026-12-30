@@ -21,16 +21,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Phục hồi thể tích tại các trụ nâng đỡ (gò má, thái dương, cằm, góc hàm) giúp nâng mô mềm tự nhiên và hài hòa."
-          },
-          {
-            "type": "image",
-            "file": "img_001.jpg",
-            "width": 716,
-            "height": 196,
-            "figureCode": "Hình 1.1",
-            "caption": "Mô hình lão hóa cấu trúc 3 chiều từ xương, khoang mỡ sâu đến lớp da bề mặt.",
-            "chapter": "1",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
           }
         ]
       },
@@ -75,16 +65,6 @@ window.BOOK_CHAPTERS = [
                 "Tạo hình cằm – viền hàm sắc nét và nâng đỡ quanh miệng"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_002.jpg",
-            "width": 348,
-            "height": 394,
-            "figureCode": "Hình 1.2",
-            "caption": "Sự đảo ngược tam giác tuổi trẻ theo thời gian và nguyên tắc phục hồi thể tích.",
-            "chapter": "1",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
           }
         ]
       },
@@ -135,13 +115,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_004.jpg",
+            "file": "img_003.jpg",
             "width": 832,
-            "height": 315,
+            "height": 326,
             "figureCode": "Hình 2.1",
-            "caption": "Đối chiếu đặc tính vật lý và thời gian duy trì của các nhóm chất làm đầy.",
-            "chapter": "2",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Kỹ thuật chọc kim nối tiếp (serial puncture) đặt các vi giọt chất làm đầy dọc theo đường nếp nhăn."
           }
         ]
       },
@@ -194,13 +172,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_005.jpg",
+            "file": "img_004.jpg",
             "width": 832,
-            "height": 410,
+            "height": 315,
             "figureCode": "Hình 2.2",
-            "caption": "Minh họa các kỹ thuật tiêm cơ bản: Bolus, Linear threading, Fanning và Cross-hatching.",
-            "chapter": "2",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Kỹ thuật luồn chỉ thẳng (linear threading) rải đều chất làm đầy khi rút kim ở góc ~30°."
           }
         ]
       },
@@ -221,6 +197,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Khi dùng kim nhọn chạm màng xương, luôn tựa nhẹ gót bàn tay lên mặt bệnh nhân để cố định độ sâu đầu kim suốt quá trình bơm."
+          },
+          {
+            "type": "image",
+            "file": "img_005.jpg",
+            "width": 832,
+            "height": 410,
+            "figureCode": "Hình 2.3",
+            "caption": "Kỹ thuật rải quạt (fanning) rải nhiều đường tia từ một điểm đâm kim duy nhất để giảm chấn thương."
           }
         ]
       }
@@ -255,9 +239,7 @@ window.BOOK_CHAPTERS = [
             "width": 458,
             "height": 416,
             "figureCode": "Hình 3.1",
-            "caption": "Giải phẫu vùng thái dương – cung mày và các mặt phẳng tiêm an toàn.",
-            "chapter": "3",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Giải phẫu cơ vòng mi (phần sụn mi, trước vách, phần ổ mắt) và nhánh gò má dây thần kinh mặt."
           }
         ]
       },
@@ -309,9 +291,7 @@ window.BOOK_CHAPTERS = [
             "width": 708,
             "height": 504,
             "figureCode": "Hình 3.2",
-            "caption": "Đường đi cannula từ má giữa tiếp cận rãnh lệ sát màng xương bờ dưới ổ mắt.",
-            "chapter": "3",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Phân bố các nhánh cảm giác thần kinh tam thoa (V1, V2, V3) vùng mặt phục vụ gây tê vùng."
           }
         ]
       },
@@ -332,6 +312,22 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Luôn sờ xác định bờ xương hốc mắt bằng ngón tay không thuận trong suốt quá trình tiêm quanh mắt để bảo vệ nhãn cầu."
+          },
+          {
+            "type": "image",
+            "file": "img_010.jpg",
+            "width": 832,
+            "height": 401,
+            "figureCode": "Hình 3.3",
+            "caption": "Đánh dấu đường thái dương (TL) và cung gò má (ZA) đánh giá hõm thái dương ở người trẻ (a) và lớn tuổi (b)."
+          },
+          {
+            "type": "image",
+            "file": "img_011.jpg",
+            "width": 832,
+            "height": 469,
+            "figureCode": "Hình 3.4",
+            "caption": "Đánh dấu điểm tiêm dọc vành trên hốc mắt (SOR) giúp nâng đỡ cung mày bị sa trễ theo tuổi (a, b)."
           }
         ]
       }
@@ -362,13 +358,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_010.jpg",
-            "width": 832,
-            "height": 401,
+            "file": "img_014.jpg",
+            "width": 758,
+            "height": 413,
             "figureCode": "Hình 4.1",
-            "caption": "Các điểm tiêm chiến lược trên cung gò má và khoang mỡ sâu tầng giữa mặt.",
-            "chapter": "4",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Ảnh tái tạo 3D Vectra đánh giá độ lồi/hõm vùng giữa mặt trước (a) và sau bù thể tích (b)."
           }
         ]
       },
@@ -416,13 +410,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_011.jpg",
-            "width": 832,
-            "height": 469,
+            "file": "img_016.jpg",
+            "width": 758,
+            "height": 883,
             "figureCode": "Hình 4.2",
-            "caption": "Vị trí lỗ dưới ổ mắt và đường đi động mạch mặt cần tránh khi tiêm vùng má.",
-            "chapter": "4",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Chuỗi ảnh 3D Vectra (a, b, c) ghi nhận sự phục hồi độ đầy đặn vùng gò má và rãnh lệ sau điều trị."
           }
         ]
       },
@@ -443,6 +435,30 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Ở bệnh nhân có hõm má dưới (submalar hollow) gầy sâu, kỹ thuật rải quạt bằng cannula với HA mềm hoặc PLLA/CaHA pha loãng giúp làm đầy tự nhiên mà không làm phồng to xương gò má."
+          },
+          {
+            "type": "image",
+            "file": "img_017.jpg",
+            "width": 758,
+            "height": 473,
+            "figureCode": "Hình 4.3",
+            "caption": "Ảnh góc nghiêng trước (a) và sau (b) phục hồi thể tích vùng giữa mặt, rãnh mũi má và đường viền hàm."
+          },
+          {
+            "type": "image",
+            "file": "img_018.jpg",
+            "width": 758,
+            "height": 413,
+            "figureCode": "Hình 4.4",
+            "caption": "Ảnh chếch 3/4 trước (a) và sau (b) làm đầy vùng má giữa giúp nâng đỡ tự nhiên rãnh mũi má."
+          },
+          {
+            "type": "image",
+            "file": "img_019.jpg",
+            "width": 758,
+            "height": 494,
+            "figureCode": "Hình 4.5",
+            "caption": "Đánh giá đối chiếu trên mô hình 3D trước (a) và sau (b) trẻ hóa cấu trúc tầng giữa mặt."
           }
         ]
       }
@@ -473,13 +489,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_013.jpg",
+            "file": "img_020.jpg",
             "width": 758,
-            "height": 662,
+            "height": 487,
             "figureCode": "Hình 5.1",
-            "caption": "Các đơn vị giải phẫu thẩm mỹ của môi và kỹ thuật tiêm tôn trọng cung Cupid.",
-            "chapter": "5",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Cải thiện hài hòa tỷ lệ mũi – cằm trên góc nhìn nghiêng trước (a) và sau tạo hình không phẫu thuật (b)."
           }
         ]
       },
@@ -524,16 +538,6 @@ window.BOOK_CHAPTERS = [
                 "1,5 – 3,0 mL tổng cộng"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_014.jpg",
-            "width": 758,
-            "height": 413,
-            "figureCode": "Hình 5.2",
-            "caption": "Phối hợp tạo hình cằm, đường viền hàm và nâng đỡ khóe miệng.",
-            "chapter": "5",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
           }
         ]
       },
@@ -584,13 +588,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_016.jpg",
-            "width": 758,
-            "height": 883,
+            "file": "img_021.jpg",
+            "width": 508,
+            "height": 495,
             "figureCode": "Hình 6.1",
-            "caption": "Phân tầng giải phẫu mu bàn tay và khoang lá nông an toàn cho tiêm chất làm đầy.",
-            "chapter": "6",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Giải phẫu hệ thống động mạch nuôi dưỡng mu bàn tay (động mạch quay, cung gan – mu tay và động mạch ngón)."
           }
         ]
       },
@@ -638,13 +640,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_017.jpg",
-            "width": 758,
-            "height": 473,
+            "file": "img_023.jpg",
+            "width": 658,
+            "height": 1029,
             "figureCode": "Hình 6.2",
-            "caption": "Kỹ thuật rải quạt bằng cannula và xoa nắn trải đều chất làm đầy ở mu bàn tay.",
-            "chapter": "6",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Trẻ hóa mu bàn tay bằng chất làm đầy: trước (a, b) lộ rõ gân và tĩnh mạch, sau (c, d) bề mặt đầy đặn mịn màng."
           }
         ]
       },
@@ -695,13 +695,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_019.jpg",
-            "width": 758,
-            "height": 494,
+            "file": "img_025.jpg",
+            "width": 632,
+            "height": 341,
             "figureCode": "Hình 7.1",
-            "caption": "Ứng dụng chất kích thích sinh học pha loãng cao làm săn chắc da vùng cổ, cánh tay và bụng.",
-            "chapter": "7",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Sơ đồ quy trình hoàn nguyên PLLA pha loãng cao (8 mL PLLA + 10 mL nước cất + 2 mL lidocaine = 20 mL)."
           }
         ]
       },
@@ -749,13 +747,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_020.jpg",
-            "width": 758,
-            "height": 487,
+            "file": "img_027.jpg",
+            "width": 508,
+            "height": 444,
             "figureCode": "Hình 7.2",
-            "caption": "Đan lưới rải đều chất kích thích sinh học dưới da vùng cánh tay và đầu gối.",
-            "chapter": "7",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Đánh giá tình trạng da chùng nhão và bề mặt sần lõm vùng đùi trước khi tiêm chất kích thích sinh học pha loãng cao."
           }
         ]
       },
@@ -776,6 +772,22 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Hiệu quả săn chắc da từ CaHA/PLLA pha loãng không thấy ngay tức thì như HA mà tăng dần rõ rệt từ tuần thứ 6 đến tuần thứ 12 sau buổi tiêm."
+          },
+          {
+            "type": "image",
+            "file": "img_028.jpg",
+            "width": 832,
+            "height": 774,
+            "figureCode": "Hình 7.3",
+            "caption": "Cải thiện độ săn chắc và bề mặt da vùng mông – đùi sau trước (a, c) và sau (b, d) điều trị PLLA/CaHA pha loãng cao."
+          },
+          {
+            "type": "image",
+            "file": "img_029.jpg",
+            "width": 508,
+            "height": 624,
+            "figureCode": "Hình 7.4",
+            "caption": "Đánh dấu lưới các đường rải quạt/đan chéo màu đỏ vùng mông và đùi sau khi tiêm chất kích thích sinh học pha loãng cao."
           }
         ]
       }
@@ -803,16 +815,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Mọi phòng khám tiêm filler phải có quy trình chuẩn hóa xử trí từng tình huống."
-          },
-          {
-            "type": "image",
-            "file": "img_022.jpg",
-            "width": 508,
-            "height": 460,
-            "figureCode": "Hình 8.1",
-            "caption": "Lưu đồ phân loại và xử trí các biến cố bất lợi sau tiêm chất làm đầy.",
-            "chapter": "8",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
           }
         ]
       },
@@ -862,16 +864,6 @@ window.BOOK_CHAPTERS = [
                 "5-FU + TAC nội tổn thương ± Allopurinol / Phẫu thuật lấy bỏ"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_023.jpg",
-            "width": 658,
-            "height": 1029,
-            "figureCode": "Hình 8.2",
-            "caption": "Nhận diện sớm các dấu hiệu cảnh báo tắc mạch và nhiễm trùng sau tiêm filler.",
-            "chapter": "8",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
           }
         ]
       },
@@ -922,13 +914,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_025.jpg",
-            "width": 632,
-            "height": 341,
+            "file": "img_031.jpg",
+            "width": 758,
+            "height": 507,
             "figureCode": "Hình 9.1",
-            "caption": "Mô hình phối hợp 4 tầng tác động: Bề mặt (Laser) – Cơ (BoNT) – SMAS (MFU-V) – Thể tích (Filler).",
-            "chapter": "9",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Bệnh nhân nữ 36 tuổi trước (trái) và sau 2 năm (phải) điều trị phối hợp đa mô thức: filler, botulinum toxin và laser."
           }
         ]
       },
@@ -976,13 +966,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_026.jpg",
-            "width": 508,
-            "height": 384,
+            "file": "img_032.jpg",
+            "width": 758,
+            "height": 512,
             "figureCode": "Hình 9.2",
-            "caption": "Sơ đồ sắp xếp trình tự an toàn giữa thiết bị năng lượng, Botulinum toxin và Filler.",
-            "chapter": "9",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Bệnh nhân nữ 63 tuổi trước (trái) và sau 5 năm (phải) phối hợp siêu âm hội tụ MFU-V và chất làm đầy cấu trúc."
           }
         ]
       },
@@ -1033,13 +1021,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_028.jpg",
-            "width": 832,
-            "height": 774,
+            "file": "img_002.jpg",
+            "width": 348,
+            "height": 394,
             "figureCode": "Hình 10.1",
-            "caption": "Lộ trình điều trị cá thể hóa từ phục hồi cấu trúc ban đầu đến duy trì dài hạn.",
-            "chapter": "10",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
+            "caption": "Phân chia khuôn mặt thành ba tầng (trên, giữa, dưới) phục vụ lập bản đồ điều trị cá thể hóa."
           }
         ]
       },
@@ -1084,16 +1070,6 @@ window.BOOK_CHAPTERS = [
                 "Đánh giá tốc độ tiêu sản phẩm, kết hợp chăm sóc da và thiết bị năng lượng"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_029.jpg",
-            "width": 508,
-            "height": 624,
-            "figureCode": "Hình 10.2",
-            "caption": "Mẫu bản đồ ghi chép vị trí tiêm, loại chất làm đầy và thể tích theo dõi dài hạn.",
-            "chapter": "10",
-            "source": "Cẩm nang Minh họa Tiêm Chất làm đầy — Neil S. Sadick"
           }
         ]
       },

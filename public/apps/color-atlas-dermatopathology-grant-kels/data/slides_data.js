@@ -57,7 +57,7 @@ window.SLIDES_DATA = [
   {
     "chapter": "1",
     "layout": "two_col_image",
-    "title": "Viêm quanh mạch máu nông và sâu (Perniosis)",
+    "title": "Viêm quanh mạch máu nông & sâu: Minh họa lâm sàng & Vi thể",
     "subtitle": "Chương 1 · Mô hình viêm quanh mạch",
     "bullets": [
       "Tế bào lympho vây quanh cả đám rối mạch nông lẫn đám rối mạch sâu.",
@@ -67,13 +67,13 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Thâm nhiễm sâu giàu tương bào luôn gợi ý kiểm tra giang mai thứ phát.",
     "imageFile": "img_001.jpg",
-    "imageCaption": "Cước lạnh: sẩn tím tái ngón chân và viêm quanh mạch nông – sâu",
+    "imageCaption": "Phát ban dạng sởi (morbilliform) trên thân mình (A) kèm thâm nhiễm tế bào lympho quanh mạch máu nông (B–D).",
     "speakerNotes": "Đặc trưng mô học của viêm quanh mạch cả hai tầng."
   },
   {
     "chapter": "2",
     "layout": "two_col_image",
-    "title": "Viêm da vùng tiếp giáp & Mô hình dạng vảy nến",
+    "title": "Viêm da vùng tiếp giáp (Interface Dermatitis)",
     "subtitle": "Chương 2 · Interface & Psoriasiform",
     "bullets": [
       "Interface dermatitis: tổn thương lớp đáy (thoái hóa hốc hoặc dải đặc lichenoid).",
@@ -83,13 +83,13 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Nhuộm PAS thường quy cho tiêu bản dạng vảy nến/dạng xốp để loại trừ nấm da.",
     "imageFile": "img_011.jpg",
-    "imageCaption": "Giang mai giai đoạn hai với thâm nhiễm giàu tương bào",
+    "imageCaption": "Viêm da vùng tiếp giáp (interface dermatitis) với thoái hóa không bào lớp đáy, tế bào sừng thoái hóa apoptosis và đại thực bào chứa sắc tố (A–D).",
     "speakerNotes": "Cảnh giác kẻ giả dạng vĩ đại trong da liễu."
   },
   {
     "chapter": "2",
     "layout": "two_col_image",
-    "title": "Viêm da dạng xốp (Spongiotic Dermatitis)",
+    "title": "Viêm da dạng vảy nến (Psoriasiform Dermatitis)",
     "subtitle": "Chương 2 · Nhóm bệnh chàm",
     "bullets": [
       "Cấp tính: phù gian bào mạnh tạo mụn nước trong thượng bì.",
@@ -98,14 +98,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Xốp bào là hình ảnh mô học nền tảng của viêm da tiếp xúc dị ứng và viêm da cơ địa.",
-    "imageFile": "img_012.jpg",
-    "imageCaption": "Biến đổi mô bệnh học đặc trưng của viêm da dạng xốp",
+    "imageFile": "img_028.jpg",
+    "imageCaption": "Viêm da dạng vảy nến (psoriasis): tăng sản thượng bì đều kèm vi áp-xe Munro trong lớp á sừng (A) và mụn mủ xốp Kogoj (B).",
     "speakerNotes": "Liên hệ trực tiếp với hình ảnh lâm sàng rỉ dịch hay lichen hóa."
   },
   {
     "chapter": "3",
     "layout": "two_col_image",
-    "title": "Bệnh da bóng nước trong biểu bì (Pemphigus)",
+    "title": "Bệnh da bóng nước trong biểu bì (Pemphigus foliaceus)",
     "subtitle": "Chương 3 · Hiện tượng tiêu gai",
     "bullets": [
       "Pemphigus foliaceus: tách rời nông ngay dưới lớp sừng (anti-DSG1).",
@@ -114,8 +114,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hội chứng SSSS cũng tách rời dưới lớp sừng nhưng ít viêm và DIF âm tính.",
-    "imageFile": "img_039.jpg",
-    "imageCaption": "Pemphigus foliaceus: lâm sàng trợt đóng vảy và tách rời dưới lớp sừng",
+    "imageFile": "img_040.jpg",
+    "imageCaption": "Pemphigus foliaceus: tổn thương trợt đóng vảy tiết vùng ngực bụng (A) và tách lớp ly gai nông ngay dưới lớp sừng trên H&E.",
     "speakerNotes": "Xác định chính xác mặt phẳng tách rời quyết định chẩn đoán."
   },
   {
@@ -158,14 +158,14 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Porphyria cutanea tarda (PCT) biểu hiện bóng nước dưới biểu bì nghèo tế bào viêm với nhú trung bì nhô hình chổi.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_060.jpg",
+    "imageCaption": "Bọng nước dưới thượng bì (A–D) kèm kết quả miễn dịch huỳnh quang trực tiếp (DIF) dải sáng liên tục dọc màng đáy (E, F).",
     "speakerNotes": "Bảng so sánh cốt lõi cho mọi kỳ thi giải phẫu bệnh da."
   },
   {
     "chapter": "4",
     "layout": "two_col_image",
-    "title": "Viêm mạch hủy bạch cầu (LCV) & DIF",
+    "title": "Viêm da dạng nốt & Giả u lympho da",
     "subtitle": "Chương 4 · Viêm mạch máu da",
     "bullets": [
       "Tiêu chuẩn vàng: hoại tử fibrinoid thành mạch kèm xâm nhập bạch cầu và mảnh vỡ nhân.",
@@ -175,13 +175,13 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Phân biệt viêm mạch thật sự với bệnh mạch máu không viêm do huyết khối (hội chứng kháng phospholipid).",
     "imageFile": "img_091.jpg",
-    "imageCaption": "Sinh lý bệnh và mẫu hình DIF trong viêm mạch mạch nhỏ",
+    "imageCaption": "Giả u lympho da (pseudolymphoma) vùng vành tai (A) với các nang lympho dạng nốt dày đặc trong trung bì (B, C).",
     "speakerNotes": "Tập trung vào thay đổi thành mạch chứ không chỉ tế bào quanh mạch."
   },
   {
     "chapter": "4",
     "layout": "two_col_image",
-    "title": "Viêm u hạt dị vật (Chỉ khâu & Mực xăm)",
+    "title": "U hạt vùng mặt (Granuloma faciale)",
     "subtitle": "Chương 4 · Bệnh lý u hạt",
     "bullets": [
       "Đại thực bào dạng biểu mô và tế bào khổng lồ đa nhân bao quanh vật liệu ngoại lai.",
@@ -191,13 +191,13 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Kính hiển vi phân cực là công cụ nhanh và rẻ tiền nhất để phát hiện dị vật chỉ khâu/tinh bột.",
     "imageFile": "img_092.jpg",
-    "imageCaption": "Phản ứng u hạt dị vật do chỉ khâu dưới H&E và kính phân cực (D)",
+    "imageCaption": "U hạt vùng mặt (granuloma faciale): nốt hồng ban vùng mũi (A), vùng sáng Grenz zone dưới thượng bì và thâm nhiễm hỗn hợp nhiều bạch cầu ái toan (B, C).",
     "speakerNotes": "Ghi nhớ hình ảnh lưỡng chiết sáng trắng của panel D."
   },
   {
     "chapter": "5",
     "layout": "two_col_image",
-    "title": "Rụng tóc không sẹo vs Rụng tóc có sẹo",
+    "title": "Rụng tóc từng mảng (Alopecia Areata) trên lát cắt ngang",
     "subtitle": "Chương 5 · Bệnh lý nang lông",
     "bullets": [
       "Cắt ngang mẫu punch 4 mm giúp đếm chính xác tỷ lệ terminal:vellus.",
@@ -207,13 +207,13 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Luôn sinh thiết ở rìa vùng rụng tóc còn đang hoạt động đỏ/bong vảy.",
     "imageFile": "img_123.jpg",
-    "imageCaption": "Lichen planopilaris: viêm lympho dạng dải quanh nang lông",
+    "imageCaption": "Rụng tóc từng mảng (alopecia areata) trên lát cắt ngang da đầu: nang lông thu nhỏ kèm thâm nhiễm lympho quanh hành tóc kiểu 'bầy ong'.",
     "speakerNotes": "Chiến lược chọn vị trí sinh thiết quyết định độ nhạy chẩn đoán."
   },
   {
     "chapter": "5",
     "layout": "two_col_image",
-    "title": "Viêm mô mỡ dưới da (Panniculitis)",
+    "title": "Viêm mô mỡ vách ngăn (Erythema Nodosum)",
     "subtitle": "Chương 5 · Hạ bì sâu",
     "bullets": [
       "Vách ngăn (septal): kinh điển là hồng ban nút với u hạt hình tia Miescher.",
@@ -222,14 +222,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sinh thiết cạo hoặc punch nông thường bỏ sót hoàn toàn bệnh lý viêm mô mỡ.",
-    "imageFile": "img_124.jpg",
-    "imageCaption": "Viêm mô mỡ do lupus kèm hoại tử mỡ hyalin ưa eosin",
+    "imageFile": "img_145.jpg",
+    "imageCaption": "Hồng ban nút (erythema nodosum): các nốt hồng ban đau vùng cẳng chân (A) và viêm mô mỡ vách liên tiểu thùy dày đặc kèm tế bào khổng lồ (B–E).",
     "speakerNotes": "Đối chiếu vị trí vách ngăn hay tiểu thùy."
   },
   {
     "chapter": "6",
     "layout": "two_col_image",
-    "title": "Bệnh xơ hóa & U biểu mô lành tính",
+    "title": "Dày sừng tiết bã (Seborrheic Keratosis)",
     "subtitle": "Chương 6 · Sẹo & Dày sừng tiết bã",
     "bullets": [
       "Sẹo phì đại: bó collagen xếp nốt gọn trong vết thương; sẹo lồi: collagen dày bản hồng sáng.",
@@ -238,14 +238,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cảnh giác dày sừng tiết bã tăng sắc tố bị kích thích dễ nhầm melanoma.",
-    "imageFile": "img_156.jpg",
-    "imageCaption": "Dày sừng tiết bã với hình ảnh 'dán dính' kinh điển",
+    "imageFile": "img_170.jpg",
+    "imageCaption": "Dày sừng tiết bã (seborrheic keratosis): sẩn/mảng tăng sắc tố ranh giới rõ (A, C) và tăng sản tế bào dạng đáy với nang giả sừng, đáy phẳng ngang (B, D).",
     "speakerNotes": "Phân biệt rõ đặc trưng kiến trúc phẳng đáy."
   },
   {
     "chapter": "7",
     "layout": "two_col_image",
-    "title": "Ung thư biểu mô tế bào vảy tại chỗ & xâm nhập",
+    "title": "Ung thư biểu mô tế bào vảy (SCC) & U sừng gai",
     "subtitle": "Chương 7 · U biểu mô ác tính",
     "bullets": [
       "Dày sừng quang hóa: loạn sản từng phần đáy; Bệnh Bowen: loạn sản toàn bộ bề dày.",
@@ -254,8 +254,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bệnh Bowen có thể lan xuống phễu nang lông gây tái phát nếu điều trị bề mặt quá nông.",
-    "imageFile": "img_214.jpg",
-    "imageCaption": "Bệnh Bowen (SCC in situ): dị sản tế bào sừng toàn bộ thượng bì",
+    "imageFile": "img_203.jpg",
+    "imageCaption": "Ung thư biểu mô tế bào vảy biệt hóa tốt / u sừng gai (keratoacanthoma) và thể sùi: nút sừng trung tâm (A), mảng sùi (B) và khối tế bào vảy tạo miệng núi lửa chứa sừng (C).",
     "speakerNotes": "Hệ thống hóa từ tiền ác tính đến xâm nhập."
   },
   {
@@ -270,14 +270,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khe co rút tách rời cụm tế bào u với mô đệm là chìa khóa nhận diện BCC.",
-    "imageFile": "img_215.jpg",
-    "imageCaption": "BCC thể xâm nhập với các dải tế bào đáy kéo sâu trong mô đệm",
+    "imageFile": "img_208.jpg",
+    "imageCaption": "Ung thư biểu mô tế bào đáy (BCC): các ổ tế bào đáy xếp hàng rào ngoại vi, khe co rút quanh khối u (A–D) và xâm nhập quanh thần kinh (E).",
     "speakerNotes": "Nhận biết thể nguy cơ cao dễ tái phát."
   },
   {
     "chapter": "8",
     "layout": "two_col_image",
-    "title": "U tân sinh nang lông & tuyến bã",
+    "title": "Tăng sản tuyến bã & U phần phụ da",
     "subtitle": "Chương 8 · Phần phụ da",
     "bullets": [
       "Trichoepithelioma: thể nhú trung mô, mô đệm xơ không co rút khỏi u.",
@@ -286,14 +286,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "U tuyến bã phối hợp ung thư đại tràng gợi ý đột biến gen sửa chữa bắt cặp sai.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "U tuyến bã giới hạn rõ chứa nhiều tiểu thùy bã nhờn",
+    "imageFile": "img_240.jpg",
+    "imageCaption": "Tăng sản tuyến bã (sebaceous hyperplasia): các sẩn nhỏ màu vàng lõm trung tâm (A) và các tiểu thùy tuyến bã phì đại với tế bào bọt sáng, nhân lõm (B–D).",
     "speakerNotes": "Nhấn mạnh giá trị sàng lọc nội tạng khi phát hiện u tuyến bã."
   },
   {
     "chapter": "9",
     "layout": "two_col_image",
-    "title": "Nốt ruồi lành tính (Hỗn hợp & Trung bì)",
+    "title": "Nốt ruồi lành tính & Nốt ruồi Spitz",
     "subtitle": "Chương 9 · U hắc tố lành tính",
     "bullets": [
       "Tổn thương nhỏ, đối xứng hai bên, giới hạn rõ.",
@@ -302,14 +302,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mất trưởng thành ở đáy hoặc phân bào sâu là dấu hiệu cảnh báo ác tính.",
-    "imageFile": "img_265.jpg",
-    "imageCaption": "Nốt ruồi hỗn hợp (A) và nốt ruồi trung bì (B) kèm mô học trưởng thành",
+    "imageFile": "img_272.jpg",
+    "imageCaption": "Nốt ruồi Spitz: sẩn hồng hình vòm đối xứng (A, B) với các ổ tế bào hình thoi/biểu mô xếp đứng kèm khe co rút quanh ổ tế bào tại ranh giới nối (C, D).",
     "speakerNotes": "Hình ảnh kinh điển để đối chiếu với melanoma."
   },
   {
     "chapter": "10",
     "layout": "two_col_image",
-    "title": "U hắc tố ác tính (Melanoma) & Thoái triển",
+    "title": "U hắc tố ác tính (Melanoma) & Lan tỏa dạng Paget",
     "subtitle": "Chương 10 · Melanoma",
     "bullets": [
       "Bất đối xứng, tổ nối hợp lưu hỗn loạn và lan tỏa dạng Paget lên thượng bì.",
@@ -318,8 +318,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Độ dày Breslow (mm) là yếu tố tiên lượng quan trọng nhất quyết định biên cắt rộng.",
-    "imageFile": "img_318.jpg",
-    "imageCaption": "Melanoma lan rộng bề mặt kèm vùng thoái triển rộng ở trung tâm",
+    "imageFile": "img_296.jpg",
+    "imageCaption": "Melanoma đầu chi (acral lentiginous melanoma): dày sừng đặc vùng lòng bàn chân/tay, tăng sinh liên tục tế bào hắc tố dị dạng dọc lớp đáy và lan tỏa lên trên kiểu Paget (A–C).",
     "speakerNotes": "Phát hiện sớm cải thiện ngoạn mục tiên lượng sống còn."
   },
   {
@@ -364,7 +364,7 @@ window.SLIDES_DATA = [
   {
     "chapter": "11",
     "layout": "two_col_image",
-    "title": "Tăng sinh Mạch máu & U Thần kinh Da",
+    "title": "U máu trẻ em & Tổn thương thần kinh da",
     "subtitle": "Chương 11 · Mô trung mô",
     "bullets": [
       "Angiosarcoma vùng da đầu mặt người lớn tuổi có mạng mạch thông nối dị dạng.",
@@ -373,14 +373,14 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phân biệt dermatofibroma (CD34-) với DFSP (CD34+ lan tỏa).",
-    "imageFile": "img_362.jpg",
-    "imageCaption": "Angiosarcoma vùng da đầu mặt với bờ mờ và mạng mạch xâm nhập",
+    "imageFile": "img_318.jpg",
+    "imageCaption": "U máu trẻ em (infantile hemangioma) vùng bàn tay (A) với tăng sinh mạch máu tiểu thùy dày đặc và nhuộm hóa mô miễn dịch xác nhận (B–D).",
     "speakerNotes": "Cảnh giác vết bầm tím không tan ở người lớn tuổi."
   },
   {
     "chapter": "12",
     "layout": "two_col_image",
-    "title": "Bệnh Lắng đọng & Nốt Tophi do Gút",
+    "title": "Ung thư biểu mô tuyến di căn da",
     "subtitle": "Chương 12 · Lắng đọng chuyển hóa",
     "bullets": [
       "Gút: đám tinh thể mononatri urat hồng nhạt bao quanh bởi đại thực bào dị vật.",
@@ -390,13 +390,13 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Quan sát tinh thể urat lưỡng chiết âm tính dưới kính phân cực.",
     "imageFile": "img_387.jpg",
-    "imageCaption": "Bệnh gút: nốt tophi trắng vàng và tinh thể urat trong trung bì",
+    "imageCaption": "Ung thư biểu mô tuyến di căn da: các cấu trúc ống tuyến ác tính kèm hoại tử trung tâm kiểu trứng cá (comedo necrosis) trong trung bì (A–D).",
     "speakerNotes": "Ví dụ kinh điển của bệnh lắng đọng."
   },
   {
     "chapter": "12",
     "layout": "two_col_image",
-    "title": "U Lympho da (Mycosis Fungoides) & Di căn",
+    "title": "Di căn da & Hóa mô miễn dịch xác nhận nguồn gốc",
     "subtitle": "Chương 12 · Huyết học & Di căn",
     "bullets": [
       "Mycosis fungoides: lympho T dị dạng hướng thượng bì (epidermotropism) và vi áp-xe Pautrier.",
@@ -406,7 +406,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Nghi ngờ di căn tuyến giáp/vú khi thấy cấu trúc tuyến nằm sâu trong trung bì tách rời thượng bì.",
     "imageFile": "img_388.jpg",
-    "imageCaption": "Mycosis fungoides giai đoạn u với thâm nhiễm dày đặc dạng khối",
+    "imageCaption": "Ung thư biểu mô tuyến vú di căn da xâm nhập mô đệm trung bì (A–C) và nhuộm hóa mô miễn dịch xác nhận nguồn gốc biểu mô tuyến (D).",
     "speakerNotes": "Ghi nhớ các dấu hiệu hướng thượng bì của u lympho T."
   },
   {

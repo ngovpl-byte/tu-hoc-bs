@@ -5,8 +5,7 @@
     "height": 383,
     "chapter": "1",
     "figureCode": "Hình 1.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Vật lý soi da phân cực, không phân cực và nhiếp ảnh kỹ thuật số.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "caption": "Quang học nhìn bằng mắt thường: phần lớn ánh sáng bị phản xạ trực tiếp tại bề mặt lớp sừng."
   },
   {
     "file": "img_002.jpg",
@@ -14,422 +13,151 @@
     "height": 383,
     "chapter": "1",
     "figureCode": "Hình 1.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "caption": "Soi da tiếp xúc không phân cực (NPD): tấm kính và dung dịch tiếp xúc giúp cân bằng chiết suất giảm phản xạ bề mặt."
+  },
+  {
+    "file": "img_003.jpg",
+    "width": 408,
+    "height": 403,
+    "chapter": "1",
+    "figureCode": "Hình 1.3",
+    "caption": "Soi da phân cực chéo (PD): ánh sáng phản xạ bề mặt bị lọc chặn, cho phép quan sát sâu cấu trúc trung bì."
+  },
+  {
+    "file": "img_004.jpg",
+    "width": 832,
+    "height": 837,
+    "chapter": "2",
+    "figureCode": "Hình 2.1",
+    "caption": "So sánh chế độ không phân cực (a, c) và phân cực (b, d): cấu trúc trắng bóng và mạch máu rõ nét hơn dưới ánh sáng phân cực."
   },
   {
     "file": "img_005.jpg",
     "width": 832,
     "height": 833,
     "chapter": "2",
-    "figureCode": "Hình 2.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Các tiêu chí soi da phụ thuộc vào thiết bị.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "figureCode": "Hình 2.2",
+    "caption": "So sánh giữa chế độ phân cực (a, d) và không phân cực (b, c): đường trắng bóng (a) và mạch máu phân nhánh (d) hiện rõ hơn dưới ánh sáng phân cực."
   },
   {
     "file": "img_006.jpg",
     "width": 832,
     "height": 826,
     "chapter": "2",
-    "figureCode": "Hình 2.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "figureCode": "Hình 2.3",
+    "caption": "So sánh hai tổn thương hồng dưới hai chế độ soi da: mạch máu dạng chấm và vảy bề mặt hiện rõ dưới ánh sáng phân cực (b, d)."
+  },
+  {
+    "file": "img_008.jpg",
+    "width": 157,
+    "height": 374,
+    "chapter": "3",
+    "figureCode": "Hình 3.1",
+    "caption": "Hình ảnh minh họa ngôn ngữ ẩn dụ trong soi da: mạch máu phân nhánh hình cây, mẫu quả dâu tây và cụm hoa hồng."
   },
   {
     "file": "img_009.jpg",
     "width": 407,
     "height": 307,
-    "chapter": "3",
-    "figureCode": "Hình 3.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Ngôn ngữ ẩn dụ và miêu tả trong soi da: Bài học từ khoa học nhận thức.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "chapter": "4",
+    "figureCode": "Hình 4.1",
+    "caption": "Ảnh hưởng của áp lực đè tấm kính tiếp xúc trên tổn thương vùng da đầu có tóc che phủ, dễ làm xẹp mạch máu nông."
   },
   {
-    "file": "img_010.jpg",
-    "width": 407,
-    "height": 306,
-    "chapter": "3",
-    "figureCode": "Hình 3.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "file": "img_012.jpg",
+    "width": 832,
+    "height": 557,
+    "chapter": "6",
+    "figureCode": "Hình 6.1",
+    "caption": "Đối chiếu lâm sàng hai mảng hồng có vảy tương đồng (vảy nến vs ung thư da nông) nhấn mạnh vai trò bối cảnh lâm sàng."
   },
   {
     "file": "img_013.jpg",
     "width": 832,
     "height": 543,
-    "chapter": "4",
-    "figureCode": "Hình 4.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Cách thực hiện soi da đối với các tổn thương da không sắc tố.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "chapter": "7",
+    "figureCode": "Hình 7.1",
+    "caption": "Sơ đồ sáu hình thái mạch máu cơ bản: dạng chấm, dấu phẩy, tuyến tính bất thường/xoắn, cầu thận, kẹp tóc và phân nhánh."
   },
   {
-    "file": "img_014.jpg",
+    "file": "img_015.jpg",
     "width": 832,
-    "height": 545,
-    "chapter": "4",
-    "figureCode": "Hình 4.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "height": 544,
+    "chapter": "8",
+    "figureCode": "Hình 8.1",
+    "caption": "Sơ đồ sáu kiểu sắp xếp mạch máu: đều đặn, chuỗi hạt ngọc, xếp cụm, tỏa tia, phân nhánh và đa hình."
   },
   {
     "file": "img_017.jpg",
     "width": 790,
     "height": 517,
-    "chapter": "5",
-    "figureCode": "Hình 5.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Cách đánh giá một tổn thương không sắc tố cụ thể.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_018.jpg",
-    "width": 782,
-    "height": 512,
-    "chapter": "5",
-    "figureCode": "Hình 5.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_021.jpg",
-    "width": 832,
-    "height": 358,
-    "chapter": "6",
-    "figureCode": "Hình 6.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Đánh giá lâm sàng.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_022.jpg",
-    "width": 832,
-    "height": 682,
-    "chapter": "6",
-    "figureCode": "Hình 6.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_025.jpg",
-    "width": 830,
-    "height": 318,
-    "chapter": "7",
-    "figureCode": "Hình 7.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Hình thái mạch máu.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_026.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "7",
-    "figureCode": "Hình 7.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_029.jpg",
-    "width": 407,
-    "height": 306,
-    "chapter": "8",
-    "figureCode": "Hình 8.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Sự sắp xếp mạch máu.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_030.jpg",
-    "width": 407,
-    "height": 225,
-    "chapter": "8",
-    "figureCode": "Hình 8.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_033.jpg",
-    "width": 407,
-    "height": 227,
     "chapter": "9",
     "figureCode": "Hình 9.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Các mẫu soi da đặc thù.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "caption": "Sơ đồ sáu mẫu soi da đặc thù: hồ máu đỏ, vùng hồng sữa, mạch máu vương miện, mẫu quả dâu tây và vùng trắng trung tâm."
+  },
+  {
+    "file": "img_051.jpg",
+    "width": 407,
+    "height": 274,
+    "chapter": "12",
+    "figureCode": "Hình 12.1",
+    "caption": "Nốt ruồi trong bì dạng nhú (Unna) với các nhú hồng mềm và mạch máu dạng dấu phẩy điển hình."
   },
   {
     "file": "img_034.jpg",
     "width": 832,
     "height": 374,
-    "chapter": "9",
-    "figureCode": "Hình 9.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_037.jpg",
-    "width": 832,
-    "height": 641,
-    "chapter": "10",
-    "figureCode": "Hình 10.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Dấu hiệu soi da trong các tổn thương không sắc tố.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_038.jpg",
-    "width": 832,
-    "height": 630,
-    "chapter": "10",
-    "figureCode": "Hình 10.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_041.jpg",
-    "width": 832,
-    "height": 626,
-    "chapter": "11",
-    "figureCode": "Hình 11.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Ảnh hưởng của độ dày khối u đến hình thái mạch máu.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_042.jpg",
-    "width": 832,
-    "height": 626,
-    "chapter": "11",
-    "figureCode": "Hình 11.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_045.jpg",
-    "width": 832,
-    "height": 556,
-    "chapter": "12",
-    "figureCode": "Hình 12.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Nốt ruồi trong bì (bao gồm loại Unna và Miescher).",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_046.jpg",
-    "width": 618,
-    "height": 238,
-    "chapter": "12",
-    "figureCode": "Hình 12.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_049.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "13",
-    "figureCode": "Hình 13.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Nốt ruồi Clark trên da sáng màu.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_050.jpg",
-    "width": 407,
-    "height": 273,
-    "chapter": "13",
-    "figureCode": "Hình 13.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_053.jpg",
-    "width": 407,
-    "height": 274,
     "chapter": "14",
     "figureCode": "Hình 14.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Nốt ruồi Spitz.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "caption": "Nốt ruồi Spitz không sắc tố: sẩn hồng đơn độc (a) với mạch máu dạng chấm phân bố đều đặn trên nền hồng (b)."
   },
   {
-    "file": "img_054.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "14",
-    "figureCode": "Hình 14.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_057.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "15",
-    "figureCode": "Hình 15.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của U tân sinh dạng Spitz không điển hình: Cập nhật lâm sàng và bệnh học.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_058.jpg",
-    "width": 407,
-    "height": 273,
-    "chapter": "15",
-    "figureCode": "Hình 15.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_061.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "16",
-    "figureCode": "Hình 16.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Nốt ruồi ở bệnh nhân đột biến BAP1, đa hình tóc đỏ và bạch tạng.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "file": "img_044.jpg",
+    "width": 832,
+    "height": 556,
+    "chapter": "17",
+    "figureCode": "Hình 17.1",
+    "caption": "Các hình thái lâm sàng đa dạng của u hắc tố không sắc tố/giảm sắc tố từ dát hồng, sẩn bóng đến mảng loét."
   },
   {
     "file": "img_062.jpg",
     "width": 407,
     "height": 273,
-    "chapter": "16",
-    "figureCode": "Hình 16.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_065.jpg",
-    "width": 407,
-    "height": 381,
-    "chapter": "17",
-    "figureCode": "Hình 17.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của U hắc tố không sắc tố (Amelanotic melanoma).",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_066.jpg",
-    "width": 407,
-    "height": 356,
-    "chapter": "17",
-    "figureCode": "Hình 17.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "chapter": "18",
+    "figureCode": "Hình 18.1",
+    "caption": "U hắc tố giảm sắc tố dạng nốt (a) biểu hiện mạch máu đa hình và vùng hồng sữa vô cấu trúc trên soi da (b)."
   },
   {
     "file": "img_069.jpg",
     "width": 407,
     "height": 424,
-    "chapter": "18",
-    "figureCode": "Hình 18.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của U hắc tố giảm sắc tố (Hypomelanotic melanoma).",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_070.jpg",
-    "width": 407,
-    "height": 254,
-    "chapter": "18",
-    "figureCode": "Hình 18.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_073.jpg",
-    "width": 832,
-    "height": 257,
     "chapter": "19",
     "figureCode": "Hình 19.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Di căn u hắc tố da.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "caption": "Tổn thương ác tính vùng da đầu có mạch máu ngoằn ngoèo/phân nhánh bất thường trên nền hồng sữa."
   },
   {
-    "file": "img_074.jpg",
-    "width": 832,
-    "height": 435,
-    "chapter": "19",
-    "figureCode": "Hình 19.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_077.jpg",
+    "file": "img_080.jpg",
     "width": 407,
-    "height": 335,
-    "chapter": "20",
-    "figureCode": "Hình 20.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Tăng sản tuyến bã nhờn.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_078.jpg",
-    "width": 407,
-    "height": 499,
-    "chapter": "20",
-    "figureCode": "Hình 20.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_081.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "21",
-    "figureCode": "Hình 21.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Dày sừng tiết bã, u gai tế bào sáng và u gai tế bào lớn.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_082.jpg",
-    "width": 832,
-    "height": 533,
-    "chapter": "21",
-    "figureCode": "Hình 21.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_085.jpg",
-    "width": 832,
-    "height": 305,
+    "height": 308,
     "chapter": "22",
     "figureCode": "Hình 22.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của U xơ da (Dermatofibroma).",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "caption": "U xơ da (dermatofibroma) vùng chi dưới với vùng trung tâm trắng nhạt dạng sẹo và viền sắc tố mảnh ngoại vi."
   },
   {
-    "file": "img_086.jpg",
-    "width": 832,
-    "height": 343,
-    "chapter": "22",
-    "figureCode": "Hình 22.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_089.jpg",
-    "width": 407,
-    "height": 307,
+    "file": "img_118.jpg",
+    "width": 748,
+    "height": 563,
     "chapter": "23",
     "figureCode": "Hình 23.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của U mạch máu, u hạt mủ và u mạch sừng.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "caption": "Bốn trường hợp u hạt mủ (pyogenic granuloma) với vùng đỏ hồng đồng nhất và viền cổ vảy trắng đặc trưng."
   },
   {
-    "file": "img_090.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "23",
-    "figureCode": "Hình 23.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_093.jpg",
+    "file": "img_087.jpg",
     "width": 407,
     "height": 307,
     "chapter": "24",
     "figureCode": "Hình 24.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Tổn thương phần phụ lành tính.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_094.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "24",
-    "figureCode": "Hình 24.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "caption": "Nốt ruồi bã nhờn (nevus sebaceus) vùng thái dương với các tiểu thùy màu vàng nâu xếp thành đám."
   },
   {
     "file": "img_097.jpg",
@@ -437,475 +165,46 @@
     "height": 434,
     "chapter": "25",
     "figureCode": "Hình 25.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Ung thư tế bào đáy (BCC).",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_098.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "25",
-    "figureCode": "Hình 25.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_101.jpg",
-    "width": 407,
-    "height": 342,
-    "chapter": "26",
-    "figureCode": "Hình 26.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Ung thư da tế bào sừng (Dày sừng quang hóa, Bowen, SCC).",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_102.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "26",
-    "figureCode": "Hình 26.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_105.jpg",
-    "width": 407,
-    "height": 273,
-    "chapter": "27",
-    "figureCode": "Hình 27.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Soi da ung thư thần kinh nội tiết da (tế bào Merkel).",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_106.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "27",
-    "figureCode": "Hình 27.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_109.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "28",
-    "figureCode": "Hình 28.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Khối u ác tính mạch máu, phần phụ và mô xơ.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_110.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "28",
-    "figureCode": "Hình 28.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_113.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "29",
-    "figureCode": "Hình 29.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Các dấu hiệu giúp phân biệt tổn thương viêm với tổn thương u.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_114.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "29",
-    "figureCode": "Hình 29.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_117.jpg",
-    "width": 347,
-    "height": 507,
-    "chapter": "30",
-    "figureCode": "Hình 30.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Soi da để đánh giá ranh giới phẫu thuật.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_118.jpg",
-    "width": 748,
-    "height": 563,
-    "chapter": "30",
-    "figureCode": "Hình 30.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_121.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "31",
-    "figureCode": "Hình 31.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Soi da trong quyết định điều trị (phẫu thuật vs tại chỗ).",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_122.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "31",
-    "figureCode": "Hình 31.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_125.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "32",
-    "figureCode": "Hình 32.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Soi da để theo dõi điều trị (tái phát vs khỏi bệnh).",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_126.jpg",
-    "width": 407,
-    "height": 402,
-    "chapter": "32",
-    "figureCode": "Hình 32.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_129.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "33",
-    "figureCode": "Hình 33.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Các dấu hiệu chẩn đoán và quy tắc quản lý.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_130.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "33",
-    "figureCode": "Hình 33.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_133.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "34",
-    "figureCode": "Hình 34.1",
-    "caption": "Hình ảnh soi da minh họa đặc điểm nhận diện của Kính hiển vi confocal trong chẩn đoán và quản lý u da không sắc tố.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_134.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "34",
-    "figureCode": "Hình 34.2",
-    "caption": "Hình ảnh đối chiếu thực hành — Ứng dụng lâm sàng & Bẫy chẩn đoán.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_004.jpg",
-    "width": 832,
-    "height": 837,
-    "chapter": "6",
-    "figureCode": "Hình 6",
-    "caption": "Tầm quan trọng của Đánh giá Lâm sàng",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_008.jpg",
-    "width": 157,
-    "height": 374,
-    "chapter": "7",
-    "figureCode": "Hình 7",
-    "caption": "Sáu Hình thái Mạch máu Cơ bản (Sơ đồ)",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_012.jpg",
-    "width": 832,
-    "height": 557,
-    "chapter": "10",
-    "figureCode": "Hình 10",
-    "caption": "Manh mối Không phải Mạch máu: Dấu hiệu Trắng & Loét",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_015.jpg",
-    "width": 832,
-    "height": 544,
-    "chapter": "11",
-    "figureCode": "Hình 11",
-    "caption": "Ảnh hưởng của Độ dày Khối u đến Mạch máu",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_016.jpg",
-    "width": 832,
-    "height": 545,
-    "chapter": "11",
-    "figureCode": "Hình 11",
-    "caption": "U hắc tố Không sắc tố theo Độ dày",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_019.jpg",
-    "width": 832,
-    "height": 860,
-    "chapter": "13",
-    "figureCode": "Hình 13",
-    "caption": "Nốt ruồi Clark trên Da sáng màu",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_020.jpg",
-    "width": 830,
-    "height": 605,
-    "chapter": "14",
-    "figureCode": "Hình 14",
-    "caption": "Nốt ruồi Spitz Không sắc tố",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_023.jpg",
-    "width": 832,
-    "height": 654,
-    "chapter": "15",
-    "figureCode": "Hình 15",
-    "caption": "U tân sinh Dạng Spitz Không điển hình",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_024.jpg",
-    "width": 407,
-    "height": 178,
-    "chapter": "15",
-    "figureCode": "Hình 15",
-    "caption": "Thách thức Chẩn đoán Mô bệnh học",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_027.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "16",
-    "figureCode": "Hình 16",
-    "caption": "Nốt ruồi Đột biến BAP1, Tóc đỏ & Bạch tạng",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_035.jpg",
-    "width": 832,
-    "height": 364,
-    "chapter": "17",
-    "figureCode": "Hình 17",
-    "caption": "Nhận diện Theo Độ dày Khối u",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_039.jpg",
-    "width": 832,
-    "height": 629,
-    "chapter": "18",
-    "figureCode": "Hình 18",
-    "caption": "U hắc tố Giảm sắc tố (Hypomelanotic)",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_040.jpg",
-    "width": 832,
-    "height": 629,
-    "chapter": "18",
-    "figureCode": "Hình 18",
-    "caption": "Tránh Nhầm lẫn với BCC & Bowen",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_044.jpg",
-    "width": 832,
-    "height": 556,
-    "chapter": "19",
-    "figureCode": "Hình 19",
-    "caption": "Di căn U hắc tố Da (CMMM)",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_051.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "20",
-    "figureCode": "Hình 20",
-    "caption": "Tăng sản Tuyến bã nhờn",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_052.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "20",
-    "figureCode": "Hình 20",
-    "caption": "Hình ảnh Kính hiển vi Confocal",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_063.jpg",
-    "width": 407,
-    "height": 322,
-    "chapter": "21",
-    "figureCode": "Hình 21",
-    "caption": "Nhận diện Chuỗi Hạt ngọc (CCA)",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "caption": "Ung thư tế bào đáy dạng nốt (nBCC) với mạch máu phân nhánh sắc nét hình cây (arborizing) trên nền hồng bóng."
   },
   {
     "file": "img_075.jpg",
     "width": 407,
     "height": 299,
-    "chapter": "23",
-    "figureCode": "Hình 23",
-    "caption": "U mạch máu, U hạt mủ & U mạch sừng",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_076.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "23",
-    "figureCode": "Hình 23",
-    "caption": "U hạt mủ & Cạm bẫy Lâm sàng",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_080.jpg",
-    "width": 407,
-    "height": 308,
-    "chapter": "24",
-    "figureCode": "Hình 24",
-    "caption": "Tổn thương Phần phụ Lành tính",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_087.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "25",
-    "figureCode": "Hình 25",
-    "caption": "Ung thư Tế bào đáy (BCC) Dạng nốt & Nông",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_088.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "25",
-    "figureCode": "Hình 25",
-    "caption": "BCC Nông & BCC Xâm nhiễm",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_103.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "27",
-    "figureCode": "Hình 27",
-    "caption": "Ung thư Tế bào Merkel (MCC)",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_119.jpg",
-    "width": 407,
-    "height": 307,
-    "chapter": "29",
-    "figureCode": "Hình 29",
-    "caption": "So sánh Viêm da vs Bowen vs sBCC",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_123.jpg",
-    "width": 666,
-    "height": 619,
-    "chapter": "30",
-    "figureCode": "Hình 30",
-    "caption": "Soi da Đánh giá Ranh giới Phẫu thuật",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_124.jpg",
-    "width": 407,
-    "height": 274,
-    "chapter": "30",
-    "figureCode": "Hình 30",
-    "caption": "Ứng dụng trên SCC Vùng Da đầu",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "chapter": "26",
+    "figureCode": "Hình 26.1",
+    "caption": "Ung thư biểu mô tế bào vảy (SCC) / u gai sừng với nút sừng trung tâm màu vàng nâu và vảy trắng."
   },
   {
     "file": "img_136.jpg",
     "width": 407,
     "height": 308,
-    "chapter": "32",
-    "figureCode": "Hình 32",
-    "caption": "Soi da Theo dõi Điều trị (Tái phát vs Khỏi)",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "chapter": "26",
+    "figureCode": "Hình 26.2",
+    "caption": "Dày sừng quang hóa / SCC giai đoạn sớm vùng mặt với mẫu quả dâu tây và nút sừng nang lông trung tâm."
   },
   {
-    "file": "img_137.jpg",
-    "width": 832,
-    "height": 254,
+    "file": "img_123.jpg",
+    "width": 666,
+    "height": 619,
     "chapter": "32",
-    "figureCode": "Hình 32",
-    "caption": "Phát hiện Tái phát Sớm BCC",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "figureCode": "Hình 32.1",
+    "caption": "Theo dõi nhiều tổn thương hồng trên lưng (a) với hình thái soi da đa dạng và đóng vảy tiết sau can thiệp (b, c)."
   },
   {
     "file": "img_142.jpg",
     "width": 614,
     "height": 297,
     "chapter": "33",
-    "figureCode": "Hình 33",
-    "caption": "Dấu hiệu Chẩn đoán & Quy tắc Quản lý",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_143.jpg",
-    "width": 408,
-    "height": 274,
-    "chapter": "33",
-    "figureCode": "Hình 33",
-    "caption": "So sánh Melanoma Giả dạng sBCC",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "figureCode": "Hình 33.1",
+    "caption": "So sánh ba kiểu sắp xếp mạch máu dạng chấm/cuộn: phân bố đều (vảy nến), chuỗi hạt ngọc (u gai tế bào sáng) và xếp cụm (Bowen)."
   },
   {
     "file": "img_148.jpg",
     "width": 832,
     "height": 318,
     "chapter": "34",
-    "figureCode": "Hình 34",
-    "caption": "Kính hiển vi Confocal (RCM) trong U Hồng",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_149.jpg",
-    "width": 832,
-    "height": 339,
-    "chapter": "34",
-    "figureCode": "Hình 34",
-    "caption": "Phối hợp Soi da – Confocal trên sBCC & Bowen",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
-  },
-  {
-    "file": "img_003.jpg",
-    "width": 408,
-    "height": 403,
-    "chapter": "2",
-    "figureCode": "Hình 2",
-    "caption": "Hình ảnh soi da của một sẩn biểu bì lành tính dưới chế độ không phân cực tiếp xúc.",
-    "source": "Soi da U bướu Da Không sắc tố: Pink - Think - Blink"
+    "figureCode": "Hình 34.1",
+    "caption": "Đối chiếu soi da (a) và kính hiển vi đồng tiêu phản xạ RCM (b) cho thấy các tế bào sáng dạng nhánh (mũi tên đỏ) trong melanoma phẳng."
   }
 ]

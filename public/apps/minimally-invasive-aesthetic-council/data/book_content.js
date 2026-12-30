@@ -353,6 +353,11 @@ window.BOOK_CHAPTERS = [
             "figureCode": "Hình 5.1",
             "caption": "Kết quả sau 1 tháng thực hiện lột da độ sâu trung bình bằng CO2 rắn kết hợp TCA 35%.",
             "source": ""
+          },
+          {
+            "type": "callout",
+            "style": "pearl",
+            "text": "Dung dịch Jessner cổ điển gồm Resorcinol, Axit salicylic và Axit lactic pha trong ethanol, thường dùng làm bước đệm trước khi quét TCA 35% (lột da Monheit)."
           }
         ]
       },
@@ -661,6 +666,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Khi có suy van tĩnh mạch hiển lớn gây ứ huyết mạn tính hoặc loét tĩnh mạch trên mắt cá trong, triệt mạch nhiệt nội tĩnh mạch bằng laser/RF dưới hướng dẫn siêu âm là phương pháp ít xâm lấn thay thế phẫu thuật rút tĩnh mạch cổ điển."
+          },
+          {
+            "type": "callout",
+            "style": "pearl",
+            "text": "Khi đặt đầu phát nhiệt nội tĩnh mạch (EVLT/RF) điều trị suy tĩnh mạch hiển lớn, phải giữ khoảng cách an toàn phía xa tĩnh mạch thượng vị nông tại chỗ nối hiển–đùi để tránh huyết khối lan vào tĩnh mạch đùi sâu."
           }
         ]
       }

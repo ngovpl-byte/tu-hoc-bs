@@ -272,12 +272,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_002.jpg",
-            "width": 473,
-            "height": 324,
+            "file": "img_036.jpg",
+            "width": 509,
+            "height": 348,
             "chapter": "1",
-            "figureCode": "Hình 1.1",
-            "caption": "Viêm da vùng nếp kẽ và tã lót do nấm Candida ở trẻ sơ sinh: mảng hồng ban đỏ tươi ranh giới rõ kèm các sẩn mụn mủ vệ tinh đặc trưng do suy yếu hàng rào da tại vùng ẩm ướt.",
+            "figureCode": "Hình tr.394",
+            "caption": "Tiêu bản mô bệnh học bọng nước tách dưới biểu bì tại vùng nối biểu bì – trung bì (BMZ) kèm thâm nhiễm tế bào viêm.",
             "source": ""
           }
         ]
@@ -500,8 +500,8 @@ window.BOOK_CHAPTERS = [
             "width": 327,
             "height": 340,
             "chapter": "2",
-            "figureCode": "Hình 2.1",
-            "caption": "Hồng ban giãn mạch phân bố hình cánh bướm trên hai má ở trẻ em: biểu hiện lâm sàng gợi ý nhóm bệnh nhạy cảm ánh sáng di truyền như hội chứng Bloom hoặc lupus ban đỏ ở trẻ em.",
+            "figureCode": "Hình tr.79",
+            "caption": "Hồng ban giãn mạch phân bố hình cánh bướm trên hai má ở trẻ mắc hội chứng nhạy cảm ánh sáng di truyền (hội chứng Bloom).",
             "source": ""
           }
         ]
@@ -693,12 +693,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_014.jpg",
-            "width": 334,
-            "height": 342,
+            "file": "img_021.jpg",
+            "width": 508,
+            "height": 359,
             "chapter": "3",
-            "figureCode": "Hình 3.1",
-            "caption": "Tổn thương bọng nước và vết trợt rỉ dịch trên nền da: trong thực hành da liễu tổng quát cần phân biệt chàm bọng nước cấp tính, viêm da tiếp xúc dị ứng nặng với nhóm bệnh bọng nước tự miễn như pemphigus.",
+            "figureCode": "Hình tr.200",
+            "caption": "Dấu hiệu rỗ móng (nail pitting) đối xứng ở hai ngón tay cái, thường gặp trong vảy nến móng và rụng tóc từng mảng.",
             "source": ""
           }
         ]
@@ -862,12 +862,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_023.jpg",
-            "width": 312,
-            "height": 367,
+            "file": "img_014.jpg",
+            "width": 334,
+            "height": 342,
             "chapter": "4",
-            "figureCode": "Hình 4.1",
-            "caption": "Mảng tổn thương da lan tỏa có bờ ranh giới rõ vùng mặt, tai và cổ: trong thực hành lâm sàng cần sinh thiết và xét nghiệm phù hợp để phân biệt lupus ban đỏ dạng đĩa, nhiễm nấm da mặt và viêm da tiếp xúc.",
+            "figureCode": "Hình tr.146",
+            "caption": "Bọng nước mềm dễ vỡ và vết trợt rỉ dịch trên da trong bệnh Pemphigus vulgaris.",
             "source": ""
           }
         ]
@@ -1091,8 +1091,8 @@ window.BOOK_CHAPTERS = [
             "width": 503,
             "height": 317,
             "chapter": "5",
-            "figureCode": "Hình 5.1",
-            "caption": "Hình ảnh rệp giường (Cimex lectularius) trưởng thành trên bề mặt da người: tác nhân ký sinh hút máu ban đêm gây các sẩn ngứa xếp thành chuỗi đặc trưng.",
+            "figureCode": "Hình tr.274",
+            "caption": "Hình ảnh rệp giường (Cimex lectularius) trưởng thành ký sinh hút máu gây các sẩn ngứa xếp thành hàng.",
             "source": ""
           }
         ]
@@ -1188,12 +1188,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_036.jpg",
+            "file": "img_040.jpg",
             "width": 509,
-            "height": 348,
+            "height": 418,
             "chapter": "6",
-            "figureCode": "Hình 6.1",
-            "caption": "Tiêu bản mô bệnh học bọng nước tách rời tại vùng nối biểu bì - trung bì (mũi tên đen) với thâm nhiễm tế bào viêm lớp bì và đường viền mực xanh đánh dấu rìa cắt phẫu thuật ở mặt đáy.",
+            "figureCode": "Hình tr.418",
+            "caption": "Hình ảnh soi da (dermoscopy) ung thư biểu mô tế bào đáy (BCC) với ổ sắc tố xanh–xám và mạch máu phân nhánh cây.",
             "source": ""
           }
         ]
@@ -1451,16 +1451,6 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "Mạch máu hình vương miện (crown vessels): bao quanh khối u vàng trắng ở trung tâm, đặc trưng cho tăng sản tuyến bã (sebaceous hyperplasia)."
-          },
-          {
-            "type": "image",
-            "file": "img_039.jpg",
-            "width": 915,
-            "height": 1306,
-            "chapter": "7",
-            "figureCode": "Hình 7.1",
-            "caption": "Bảng tổng hợp hình thái mạch máu trên soi da (dermoscopy): phân biệt mạch dấu phẩy, mạch chấm, mạch kẹp tóc, mạch phân nhánh cây (BCC), mạch cầu thận (bệnh Bowen), mạch vương miện (tăng sản tuyến bã) và mạng lưới mạch máu.",
-            "source": ""
           },
           {
             "type": "subheading",

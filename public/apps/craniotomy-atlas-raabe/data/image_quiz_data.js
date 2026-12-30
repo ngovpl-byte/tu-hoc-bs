@@ -1,1 +1,240 @@
-window.IMAGE_QUIZ_DATA = [{"id": "spot_1", "chapter": "1", "imageFile": "img_002.jpg", "originalFigureCode": "Hình tr.27", "pageRef": "tr.27", "clinicalStem": "Một bệnh nhân chuẩn bị phẫu thuật mở sọ vùng trán–thái dương ở tư thế nằm ngửa. Phẫu thuật viên đặt một miếng đệm hình nêm dưới vai cùng bên như minh họa.", "question": "Mục đích chính của việc kê miếng đệm hình nêm dưới vai trong tư thế này là gì?", "morphologicalClues": "Hình ảnh minh họa bệnh nhân nằm ngửa trên bàn mổ với đệm kê nâng một bên vai kết hợp xoay nhẹ đầu.", "options": ["Giảm xoay vặn cột sống cổ và tránh chèn ép các cấu trúc mạch máu cổ", "Tạo tư thế ngồi bán phần để dẫn lưu dịch não tủy tự nhiên", "Kéo giãn tối đa đám rối thần kinh cánh tay về phía chân", "Ngăn ngừa thuyên tắc khí tĩnh mạch khi mở xoang sigma"], "correctIndex": 0, "explanation": "Nâng vai bằng đệm hình nêm giúp xoay thân mình đồng bộ với đầu, giảm xoay vặn cột sống cổ và mạch máu cổ (đặc biệt bắt buộc ở người cao tuổi).", "followUpQuestion": "Vì sao tư thế này đặc biệt quan trọng ở bệnh nhân lớn tuổi?", "followUpAnswer": "Do khả năng cử động cột sống cổ ở người lớn tuổi bị hạn chế, dễ tổn thương mạch máu hoặc tủy cổ nếu xoay đầu đơn độc."}, {"id": "spot_2", "chapter": "1", "imageFile": "img_005.jpg", "originalFigureCode": "Hình tr.41", "pageRef": "tr.41", "clinicalStem": "Quan sát sơ đồ minh họa hai cách đặt đầu nhọn của đinh cố định đầu trên bản xương sọ trong giai đoạn chuẩn bị trước rạch da.", "question": "Sai sót kỹ thuật nào được minh họa khiến đầu bệnh nhân có nguy cơ trượt khỏi khung cố định trong lúc khoan sọ?", "morphologicalClues": "Hình (a, b) đối chiếu độ sâu xuyên của đầu đinh vào lớp xương vỏ bản ngoài so với xương xốp.", "options": ["Sử dụng khung 3 điểm thay vì gối đỡ móng ngựa", "Đinh chỉ chạm ở mức xương vỏ mà không xuyên bám chắc qua lớp xương vỏ", "Đinh được đặt vuông góc với bề mặt xương đỉnh", "Đinh được đặt quá xa đường giữa vùng chẩm"], "correctIndex": 1, "explanation": "Nếu các đinh cố định đầu chỉ chạm mức xương vỏ mà không xuyên vào xương, đầu có thể di chuyển/trật khi có lực ép lớn lúc khoan sọ hoặc mở sọ.", "followUpQuestion": "Cần tránh đặt đinh cố định đầu vào những vùng giải phẫu nào trên hộp sọ?", "followUpAnswer": "Tránh xoang trán, vùng vảy xương thái dương mỏng, các đường khớp sọ và vùng da có mạch máu/thần kinh lớn."}, {"id": "spot_3", "chapter": "2", "imageFile": "img_006.jpg", "originalFigureCode": "Hình tr.50", "pageRef": "tr.50", "clinicalStem": "Sau khi hoàn thành các lỗ khoan sọ, phẫu thuật viên đưa một dụng cụ kim loại đầu cong qua lỗ khoan trước khi sử dụng máy cắt xương.", "question": "Thao tác này nhằm mục đích gì và cần lưu ý độ uốn cong dụng cụ như thế nào?", "morphologicalClues": "Dụng cụ bóc tách cong luồn qua lỗ khoan nằm giữa bản trong xương sọ và lớp màng cứng.", "options": ["Hút dịch não tủy trực tiếp từ não thất bên", "Rạch mở màng cứng hình chữ thập ngay dưới lỗ khoan", "Tách rời màng cứng khỏi mặt trong xương; độ uốn cong phải phù hợp để không gây bầm dập vỏ não", "Đo chiều dày lớp cơ thái dương trước khi khâu đóng"], "correctIndex": 2, "explanation": "Tách rời màng cứng qua lỗ khoan giúp craniotome đi qua an toàn; độ cong vừa phải tránh đè ép gây bầm tím vỏ não bên dưới.", "followUpQuestion": "Khi nào cần khoan thêm lỗ khoan phụ trước khi nối đường cắt?", "followUpAnswer": "Khi màng cứng dính chặt vào xương (nhất là người cao tuổi) hoặc đường cắt đi gần xoang tĩnh mạch."}, {"id": "spot_4", "chapter": "3", "imageFile": "img_008.jpg", "originalFigureCode": "Hình tr.68", "pageRef": "tr.68", "clinicalStem": "Hình ảnh giải phẫu mặt sau hộp sọ chỉ điểm mốc xương nhô cao nhất tại đường giữa vùng chẩm.", "question": "Mốc giải phẫu này được gọi là gì và có ý nghĩa định hướng gì trong phẫu thuật hố sau?", "morphologicalClues": "Điểm giao nhau ở đường giữa của các đường gáy trên hai bên, cách gốc khớp chẩm khoảng 7 cm về phía dưới.", "options": ["Điểm nasion; định hướng sàn sọ trước và xoang trán", "Mỏm yên trước; định hướng dây thần kinh thị giác", "Điểm pterion; định hướng nhánh trước động mạch màng não giữa", "Mấu lồi chẩm ngoài (inion); định hướng vị trí hội lưu các xoang và giới hạn trên đường mổ hố sau"], "correctIndex": 3, "explanation": "Mấu lồi chẩm ngoài (inion) là mốc đường giữa quan trọng nhất vùng chẩm, tương ứng vùng hội lưu các xoang tĩnh mạch (torcular Herophili).", "followUpQuestion": "Đường rạch da dưới chẩm giữa thường bắt đầu cách mốc này bao nhiêu cm lên phía trên?", "followUpAnswer": "Thường bắt đầu khoảng 1–3 cm phía trên mấu lồi chẩm ngoài (inion)."}, {"id": "spot_5", "chapter": "3", "imageFile": "img_009.jpg", "originalFigureCode": "Hình tr.78", "pageRef": "tr.78", "clinicalStem": "Sơ đồ đối chiếu các đường đo sọ bên ngoài với hệ thống rãnh vỏ não bán cầu đại não.", "question": "Giao điểm thực hoặc ảo giữa rãnh trung tâm và rãnh Sylvian được đánh dấu trên sơ đồ có vai trò định vị những vùng chức năng nào?", "morphologicalClues": "Điểm nằm phía trên đường nối mốc vảy thái dương, ngay giao điểm hai rãnh lớn của bán cầu.", "options": ["Vỏ não vận động ở phía trên và vùng ngôn ngữ Wernicke ở phía sau", "Hành khứu ở phía trên và thân não ở phía trước", "Vỏ não thị giác sơ cấp ở phía trước và tiểu não ở phía dưới", "Vùng xoang trán ở phía trước và hố yên ở phía dưới"], "correctIndex": 0, "explanation": "Điểm Rolandic dưới (iRo) là giao điểm rãnh trung tâm và rãnh Sylvian, chỉ điểm vỏ não vận động ở phía trên và vùng Wernicke ở phía sau.", "followUpQuestion": "Hồi trán dưới (vùng Broca bên bán cầu ưu thế) được chia làm ba phần nào?", "followUpAnswer": "Phần ổ mắt (pars orbitalis), phần tam giác (pars triangularis) và phần nắp (pars opercularis)."}, {"id": "spot_6", "chapter": "4", "imageFile": "img_011.jpg", "originalFigureCode": "Hình tr.92", "pageRef": "tr.92", "clinicalStem": "Trong tình huống không có hệ thống định vị thần kinh (neuronavigation), phẫu thuật viên sử dụng phim cắt lớp vi tính sọ não để lập kế hoạch mở sọ vùng lồi.", "question": "Nguyên tắc xác định tâm tổn thương từ lát cắt CT minh họa trong hình là gì?", "morphologicalClues": "Đánh dấu lát cắt có đường kính tổn thương lớn nhất và kẻ đường thẳng qua tâm tổn thương vuông góc với đường giữa.", "options": ["Khoan một lỗ thăm dò ngẫu nhiên ở vùng đỉnh rồi mở rộng dần", "Chọn lát cắt có đường kính tổn thương tối đa, đo khoảng cách theo đường vuông góc với đường giữa để chiếu lên da đầu", "Chọn lát cắt thấp nhất qua nền sọ để đo khoảng cách từ cung gò má", "Chỉ đo chiều cao khối u trên lát cắt đứng dọc (sagittal)"], "correctIndex": 1, "explanation": "Đo trên lát cắt có đường kính tổn thương lớn nhất và kẻ đường vuông góc đường giữa giúp xác định chính xác tọa độ mở sọ vùng lồi.", "followUpQuestion": "Nắp xương vùng lồi cần mở rộng hơn bờ tổn thương khoảng bao nhiêu?", "followUpAnswer": "Thường mở rộng hơn bờ tổn thương khoảng 1–2 cm."}, {"id": "spot_7", "chapter": "4", "imageFile": "img_012.jpg", "originalFigureCode": "Hình tr.98", "pageRef": "tr.98", "clinicalStem": "Quan sát bước chuẩn bị ngay trước khi rạch mở màng cứng trong phẫu thuật mở sọ vùng lồi.", "question": "Các mũi khâu được đặt dọc theo chu vi mép xương trong hình có tác dụng chính là gì?", "morphologicalClues": "Nhiều mũi khâu căng màng cứng gắn vào các lỗ khoan nhỏ dọc rìa nắp xương.", "options": ["Cố định nắp xương titan trước khi cắt bỏ khối u", "Kéo vén thùy trán ra khỏi nền sọ trước", "Giảm chảy máu rỉ ngoài màng cứng trong mổ và phòng tụ máu ngoài màng cứng sau mổ", "Đóng kín xoang trán bị thông thương"], "correctIndex": 2, "explanation": "Đặt mũi khâu treo/căng màng cứng trước khi mở màng cứng giúp ép màng cứng sát bản xương, ngăn chảy máu rỉ và tụ máu ngoài màng cứng.", "followUpQuestion": "Có nên đặt các mũi khâu này trước hay sau khi mở màng cứng?", "followUpAnswer": "Đặt trước khi mở màng cứng để khoang ngoài màng cứng được ép kín ngay từ đầu."}, {"id": "spot_8", "chapter": "5", "imageFile": "img_013.jpg", "originalFigureCode": "Hình tr.116", "pageRef": "tr.116", "clinicalStem": "Bệnh nhân được đặt ở tư thế nằm ngửa chuẩn bị cho phẫu thuật mở sọ đường giữa hai bên lớn. Đường vẽ dự kiến rạch da chạy vắt qua đỉnh đầu.", "question": "Khi bắt đầu đường rạch liên bình tai này, cần xác định và bảo tồn cấu trúc nào ngay trước bình tai?", "morphologicalClues": "Đường rạch chạy từ bình tai bên này sang bình tai bên kia, lùi ra trước khoảng 1 cm.", "options": ["Động mạch đốt sống đoạn V3", "Xoang tĩnh mạch sigma nằm sau xương chũm", "Dây thần kinh thị giác tại lỗ thị giác", "Nhánh chính động mạch thái dương nông (bằng cách sờ nắn mạch trước khi rạch)"], "correctIndex": 3, "explanation": "Sờ nắn xác định động mạch thái dương nông và rạch cách bình tai ~1 cm về phía trước giúp tránh cắt phạm thân chính động mạch nuôi vạt da.", "followUpQuestion": "Nếu đường rạch đi quá thấp xuống trước bình tai có nguy cơ gì?", "followUpAnswer": "Nguy cơ tổn thương thân chính động mạch thái dương nông và các nhánh dây thần kinh mặt."}, {"id": "spot_9", "chapter": "5", "imageFile": "img_014.jpg", "originalFigureCode": "Hình tr.120", "pageRef": "tr.120", "clinicalStem": "Trong phẫu thuật mở sọ đường giữa trên lều, sau khi đặt bông phẫu thuật bảo vệ mô não xung quanh, phẫu thuật viên tiến hành mở màng cứng.", "question": "Hướng mở màng cứng và nguyên tắc bảo vệ mạch máu được thể hiện trong thao tác này là gì?", "morphologicalClues": "Màng cứng được rạch từ phía ngoài vào trong, tạo vạt có bản lề quay về phía đường giữa.", "options": ["Mở từ ngoài vào trong với đáy ở xoang tĩnh mạch dọc; bảo tồn tối đa các tĩnh mạch nối", "Mở từ đường giữa ra ngoài và cắt bỏ toàn bộ tĩnh mạch vỏ não", "Mở hình tròn rời hoàn toàn không giữ cuống màng cứng", "Mở cắt ngang trực tiếp qua xoang tĩnh mạch dọc trên"], "correctIndex": 0, "explanation": "Mở màng cứng có đáy tại xoang dọc giúp lật vạt che chở xoang và tránh làm tổn thương các tĩnh mạch nối đã xác định trên hình ảnh tiền phẫu.", "followUpQuestion": "Hậu quả nếu cắt đứt tĩnh mạch nối lớn vùng đỉnh–trung tâm là gì?", "followUpAnswer": "Gây ứ trệ dẫn lưu tĩnh mạch, phù não và nhồi máu tĩnh mạch nặng nề sau mổ."}, {"id": "spot_10", "chapter": "5", "imageFile": "img_016.jpg", "originalFigureCode": "Hình tr.130", "pageRef": "tr.130", "clinicalStem": "Phẫu thuật viên đang khoan lỗ đặt trực tiếp phía trên xoang tĩnh mạch dọc trên trong phẫu thuật mở sọ đường giữa.", "question": "Lựa chọn mũi khoan và hướng khoan chuẩn trong tình huống này là gì?", "morphologicalClues": "Lỗ khoan kích thước lớn nằm ngay trên đường giữa xoang tĩnh mạch.", "options": ["Dùng khoan cắt xương tốc độ cao không có đầu tự dừng", "Mũi khoan lớn (18 mm), đặt hoàn toàn vuông góc với hộp sọ và lấy xương vụn bằng dụng cụ bóc tách cùn", "Dùng đục xương búa gõ dọc theo đường khớp dọc", "Mũi khoan nhỏ 3 mm khoan xiên góc 30 độ vào lòng xoang"], "correctIndex": 1, "explanation": "Mũi khoan lớn (18 mm) đặt vuông góc giúp kiểm soát độ sâu đồng đều và quan sát rõ thành xoang khi lấy bỏ mảnh xương vụn bằng dụng cụ cùn.", "followUpQuestion": "Trong mở sọ qua xoang, đường cắt nối các lỗ khoan trên xoang nên thực hiện vào lúc nào?", "followUpAnswer": "Thực hiện ở bước cuối cùng của quá trình cắt xương, từ phía trước đi về phía sau."}, {"id": "spot_11", "chapter": "6", "imageFile": "img_017.jpg", "originalFigureCode": "Hình tr.134", "pageRef": "tr.134", "clinicalStem": "Bệnh nhân được đặt tư thế chuẩn bị cho đường tiếp cận đường giữa dưới lều (trên tiểu não dưới lều).", "question": "Giới hạn trên và giới hạn dưới của đường rạch da đường giữa được minh họa là gì?", "morphologicalClues": "Đường vẽ rạch da thẳng đứng ở đường giữa vùng chẩm–cổ sau.", "options": ["Đường rạch hình vòng cung chạy quanh vành tai", "Kéo dài từ bờ dưới xương chũm đến đốt sống ngực T1", "Kéo dài từ 2–3 cm phía trên mỏm chẩm ngoài (inion) đến ngang đốt sống C2", "Kéo dài từ khớp vành đỉnh đầu đến ngang inion"], "correctIndex": 2, "explanation": "Đường rạch từ 2–3 cm trên mỏm chẩm đến C2 cho phép bộc lộ đủ xoang ngang ở trên và bản chẩm ở dưới (có thể kéo dài thêm nếu cơ gáy dày).", "followUpQuestion": "Nếu cần tiếp cận xuống tận lỗ chẩm lớn, đường rạch da cần kéo dài đến mức nào?", "followUpAnswer": "Kéo dài xuống đến mức đốt sống C3–C5 và phối hợp gập đầu hợp lý."}, {"id": "spot_12", "chapter": "7", "imageFile": "img_019.jpg", "originalFigureCode": "Hình tr.144", "pageRef": "tr.144", "clinicalStem": "Hình ảnh tổng quan giải phẫu bề mặt vùng trán–ổ mắt–thái dương trước khi tiến hành mở sọ nền sọ trước–bên.", "question": "Nhóm các mốc giải phẫu nào sau đây cần được đánh dấu để tránh thủng xoang và bảo tồn mạch máu–thần kinh?", "morphologicalClues": "Đánh số 1–7 từ vùng gốc mũi, cung mày, xoang trán ra đến bình tai và động mạch thái dương.", "options": ["Inion, asterion, cung sau C1 và động mạch đốt sống", "Tĩnh mạch Labbé, rãnh trung tâm và điểm Rolandic dưới", "Lỗ bầu dục, lỗ tròn, hõm thị giác–cảnh và vách xoang bướm", "Xoang trán, nasion, glabella, tragus, xoang dọc trên, bó mạch–thần kinh trên ổ mắt và ĐM thái dương nông"], "correctIndex": 3, "explanation": "Các mốc này giúp lập kế hoạch đường rạch da thẩm mỹ, tránh đi vào xoang trán và bảo tồn nhánh trán dây VII, bó mạch trên ổ mắt, ĐM thái dương nông.", "followUpQuestion": "Đường rạch da trong vùng lông mày (trên hốc mắt) cần chú ý bảo tồn dây thần kinh nào ở phía trong?", "followUpAnswer": "Dây thần kinh trên ổ mắt (supraorbital nerve)."}, {"id": "spot_13", "chapter": "8", "imageFile": "img_033.jpg", "originalFigureCode": "Hình tr.216", "pageRef": "tr.216", "clinicalStem": "Trong bước mở rộng nền sọ, sau khi khoan mài làm mỏng cấu trúc xương cạnh dây thần kinh thị giác và động mạch cảnh trong, phẫu thuật viên dùng dụng cụ mổ xẻ để sờ nắn.", "question": "Cấu trúc xương đang được sờ nắn xác định ranh giới trước khi lấy bỏ mảnh cuối cùng trong hình là gì?", "morphologicalClues": "Khối xương nhọn nằm giữa động mạch cảnh trong và dây thần kinh thị giác, đang được tách khỏi dây chằng xung quanh.", "options": ["Mỏm yên trước (anterior clinoid process — ACP)", "Cung gò má tại khớp thái dương–gò má", "Lồi cầu xương chẩm tại lỗ chẩm lớn", "Mỏm chũm phía sau xoang sigma"], "correctIndex": 0, "explanation": "Sờ nắn mỏm yên trước (ACP) trong khi cắt bỏ mỏm yên trước trong màng cứng giúp xác định ranh giới, độ di động và giải phóng hoàn toàn đỉnh ACP.", "followUpQuestion": "Tại sao phải tưới rửa liên tục bằng nước muối mát khi khoan mỏm yên trước?", "followUpAnswer": "Để tránh truyền nhiệt gây tổn thương dây thần kinh thị giác (II) và động mạch cảnh trong nằm sát bên."}, {"id": "spot_14", "chapter": "9", "imageFile": "img_039.jpg", "originalFigureCode": "Hình tr.245", "pageRef": "tr.245", "clinicalStem": "Quan sát giải phẫu qua nội soi khi đã mở vào khoang xương bướm, thấy các vách xương chia khoang không đối xứng.", "question": "Nguy cơ lớn nhất nếu phẫu thuật viên bẻ mạnh các vách xương này mà không đối chiếu CT tiền phẫu là gì?", "morphologicalClues": "Các vách xương trong xoang bướm chạy hướng về hai thành bên nơi có lồi mạch máu lớn.", "options": ["Gây rách xoang tĩnh mạch dọc trên", "Vỡ thành xương che phủ động mạch cảnh trong gây chảy máu ồ ạt đe dọa tính mạng", "Làm đứt nhánh trán dây thần kinh mặt", "Gây trật khớp chẩm–đội"], "correctIndex": 1, "explanation": "Các vách xương bên trong xoang bướm thường bám trực tiếp lên thành xương động mạch cảnh trong; phải mài phẳng cẩn thận thay vì bẻ xoắn.", "followUpQuestion": "Ngoài động mạch cảnh trong, mốc giải phẫu nào hai bên sàn yên cần nhận diện rõ?", "followUpAnswer": "Lồi dây thần kinh thị giác và hõm thị giác–cảnh (opticocarotid recess)."}];
+window.IMAGE_QUIZ_DATA = [
+  {
+    "id": "spot_1",
+    "chapter": 1,
+    "imageFile": "img_002.jpg",
+    "question": "Khi kê đệm tì ngực – hông cố định thân mình trong tư thế nằm nghiêng như hình, cần lưu ý đặt đệm ở vị trí nào để tránh chèn ép mạch máu – thần kinh?",
+    "options": [
+      "Tránh tì đè hố nách gây liệt đám rối cánh tay",
+      "Đặt đệm ép chặt vào vùng cổ bên để giữ thẳng cột sống",
+      "Kê trực tiếp lên động mạch đùi nông ở vùng bẹn",
+      "Ép sát vào mỏm khuỷu để cố định khớp khuỷu tay"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trong tư thế nằm nghiêng, đệm tì ngực (axillary roll) phải đặt dưới thành ngực ngang mức dưới hố nách vài khoát ngón tay nhằm giải phóng áp lực khỏi bó mạch – thần kinh nách.",
+    "morphologicalClues": "Ảnh chụp tư thế bệnh nhân nằm nghiêng với thanh đỡ đệm tì áp sát thành ngực bên trên bàn mổ.",
+    "clinicalStem": "Khi kê đệm tì ngực – hông cố định thân mình trong tư thế nằm nghiêng như hình, cần lưu ý đặt đệm ở vị trí nào để tránh chèn ép mạch máu – thần kinh?",
+    "correctAnswer": "Tránh tì đè hố nách gây liệt đám rối cánh tay"
+  },
+  {
+    "id": "spot_2",
+    "chapter": 1,
+    "imageFile": "img_005.jpg",
+    "question": "Sai sót kỹ thuật nào được minh họa khiến đầu bệnh nhân có nguy cơ trượt khỏi khung cố định Mayfield trong khi mổ?",
+    "options": [
+      "Đặt đinh ngay vùng đỉnh sọ",
+      "Đầu đinh chưa xuyên vào bản ngoài xương sọ",
+      "Sử dụng khung cố định bằng hợp kim titan",
+      "Lắp ba đinh cùng mặt phẳng ngang qua nền sọ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đầu đinh Mayfield phải xuyên qua lớp màng xương vào bản ngoài xương sọ ở vùng xương dày an toàn (không đặt lên xoang trán, vảy thái dương mỏng hay đường khớp).",
+    "morphologicalClues": "Hình đối chiếu hai mức độ tiếp xúc của đầu mũi nhọn với bề mặt xương sọ.",
+    "clinicalStem": "Sai sót kỹ thuật nào được minh họa khiến đầu bệnh nhân có nguy cơ trượt khỏi khung cố định Mayfield trong khi mổ?",
+    "correctAnswer": "Đầu đinh chưa xuyên vào bản ngoài xương sọ"
+  },
+  {
+    "id": "spot_3",
+    "chapter": 2,
+    "imageFile": "img_006.jpg",
+    "question": "Thao tác luồn dụng cụ qua lỗ khoan trong hình nhằm mục đích chính gì trước khi chạy khoan cắt sọ?",
+    "options": [
+      "Hút dẫn lưu dịch não tủy từ não thất bên",
+      "Đo áp lực nội sọ trực tiếp trước khi rạch da",
+      "Tách dính màng cứng khỏi bản trong xương sọ",
+      "Cầm máu động mạch màng não giữa bằng đốt điện"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dụng cụ tách màng cứng cong được luồn qua lỗ khoan theo chu vi vòng tròn để tách rời màng cứng dính vào bản trong xương sọ, tránh lưỡi khoan cắt sọ làm rách màng cứng.",
+    "morphologicalClues": "Ba khung hình minh họa đầu dụng cụ kim loại cong luồn sát mặt dưới nắp sọ qua lỗ tròn.",
+    "clinicalStem": "Thao tác luồn dụng cụ qua lỗ khoan trong hình nhằm mục đích chính gì trước khi chạy khoan cắt sọ?",
+    "correctAnswer": "Tách dính màng cứng khỏi bản trong xương sọ"
+  },
+  {
+    "id": "spot_4",
+    "chapter": 3,
+    "imageFile": "img_008.jpg",
+    "question": "Trên lát cắt MRI đứng dọc đánh giá hố sau trong hình, việc xác định vị trí hội lưu xoang (torcular Herophili) so với mốc xương ngoài nhằm phòng ngừa biến chứng nào?",
+    "options": [
+      "Tổn thương dây thần kinh khứu giác ở nền sọ trước",
+      "Thủng xoang hàm trên khi mở nắp xương",
+      "Gãy mỏm răng đốt sống trục C2 khi đặt tư thế",
+      "Khoan cắt nhầm vào xoang tĩnh mạch gây chảy máu ồ ạt"
+    ],
+    "correctIndex": 3,
+    "explanation": "Đối chiếu vị trí hội lưu xoang và xoang ngang trên MRI đứng dọc giúp phẫu thuật viên đặt lỗ khoan dưới mức xoang an toàn, tránh rách xoang tĩnh mạch lớn.",
+    "morphologicalClues": "Hai ảnh MRI đứng dọc T1 và T2 với hai đường kẻ ngang màu đỏ và vàng vùng hố sau.",
+    "clinicalStem": "Trên lát cắt MRI đứng dọc đánh giá hố sau trong hình, việc xác định vị trí hội lưu xoang (torcular Herophili) so với mốc xương ngoài nhằm phòng ngừa biến chứng nào?",
+    "correctAnswer": "Khoan cắt nhầm vào xoang tĩnh mạch gây chảy máu ồ ạt"
+  },
+  {
+    "id": "spot_5",
+    "chapter": 3,
+    "imageFile": "img_009.jpg",
+    "question": "Giao điểm giữa rãnh trung tâm và rãnh bên (điểm Rolandic dưới) trên hình giúp định hướng vùng vỏ não chức năng nào nằm ngay phía trước?",
+    "options": [
+      "Vỏ não vận động sơ cấp",
+      "Vỏ não thị giác sơ cấp quanh rãnh cựa",
+      "Thùy tiểu não trước và nhộng tiểu não",
+      "Vỏ não khứu giác tại hồi cạnh hải mã"
+    ],
+    "correctIndex": 0,
+    "explanation": "Điểm Rolandic dưới (iRo) đánh dấu cực dưới của rãnh trung tâm, giúp xác định hồi trước trung tâm (vận động sơ cấp) nằm ngay phía trước để tránh làm tổn thương khi mở sọ.",
+    "morphologicalClues": "Mặt ngoài sọ kèm vùng vỏ não đánh dấu giao điểm giữa rãnh đi chéo lên trên và rãnh bên nằm ngang.",
+    "clinicalStem": "Giao điểm giữa rãnh trung tâm và rãnh bên (điểm Rolandic dưới) trên hình giúp định hướng vùng vỏ não chức năng nào nằm ngay phía trước?",
+    "correctAnswer": "Vỏ não vận động sơ cấp"
+  },
+  {
+    "id": "spot_6",
+    "chapter": 4,
+    "imageFile": "img_011.jpg",
+    "question": "Nguyên tắc xác định tâm khối u trên phim CT định vị nghiêng (topogram) như minh họa trong hình nhằm mục đích gì?",
+    "options": [
+      "Giảm thiểu nhu cầu gây mê toàn thân cho bệnh nhân",
+      "Đặt tâm nắp sọ ngay phía trên tổn thương",
+      "Tránh hoàn toàn việc sử dụng kẹp cầm máu da đầu",
+      "Tạo lỗ mở sọ ở bán cầu đối bên tổn thương"
+    ],
+    "correctIndex": 1,
+    "explanation": "Xác định lát cắt có đường kính tổn thương lớn nhất và chiếu vuông góc ra bề mặt da đầu giúp đặt tâm nắp sọ chính xác ngay trên khối u, tránh mở lệch phải mở rộng xương bổ sung.",
+    "morphologicalClues": "Phim CT định vị nghiêng có các đường gióng hình học chiếu ra chu vi hộp sọ.",
+    "clinicalStem": "Nguyên tắc xác định tâm khối u trên phim CT định vị nghiêng (topogram) như minh họa trong hình nhằm mục đích gì?",
+    "correctAnswer": "Đặt tâm nắp sọ ngay phía trên tổn thương"
+  },
+  {
+    "id": "spot_7",
+    "chapter": 4,
+    "imageFile": "img_012.jpg",
+    "question": "Lợi ích lớn nhất của phương tiện chẩn đoán hình ảnh đang sử dụng trực tiếp trong mổ ở hình bên là gì?",
+    "options": [
+      "Thay thế hoàn toàn máy gây mê hồi sức trong phòng mổ",
+      "Hàn kín các vết rách xoang tĩnh mạch màng cứng bằng sóng âm",
+      "Định vị u theo thời gian thực khi não dịch chuyển",
+      "Đo nồng độ oxy máu động mạch não không xâm lấn"
+    ],
+    "correctIndex": 2,
+    "explanation": "Siêu âm trong mổ (IOUS) giúp định vị khối u và kiểm tra mức độ lấy u theo thời gian thực ngay cả khi não bị dịch chuyển (brain shift) sau mở màng cứng và hút dịch não tủy.",
+    "morphologicalClues": "Ảnh chụp phẫu thuật viên cầm đầu dò bọc vô khuẩn đặt lên cửa sổ mổ cùng màn hình đen trắng bên cạnh.",
+    "clinicalStem": "Lợi ích lớn nhất của phương tiện chẩn đoán hình ảnh đang sử dụng trực tiếp trong mổ ở hình bên là gì?",
+    "correctAnswer": "Định vị u theo thời gian thực khi não dịch chuyển"
+  },
+  {
+    "id": "spot_8",
+    "chapter": 5,
+    "imageFile": "img_013.jpg",
+    "question": "Khi lật vạt da đầu qua đường rạch liên bình tai như hình, hàng kẹp màu hồng/xanh dọc mép da có vai trò chính gì?",
+    "options": [
+      "Cố định xương sọ vào khung bàn mổ",
+      "Dẫn lưu dịch não tủy ra ngoài trong suốt ca mổ",
+      "Đánh dấu ranh giới xoang tĩnh mạch dọc trên",
+      "Cầm máu hiệu quả mép da đầu giàu mạch máu"
+    ],
+    "correctIndex": 3,
+    "explanation": "Da đầu rất giàu mạch máu nuôi; kẹp Raney được kẹp liên tiếp dọc mép đường rạch giúp ép cầm máu tức thì mà không cần đốt điện quá mức gây hoại tử nang tóc.",
+    "morphologicalClues": "Vạt da đầu rộng được lật về phía trước, dọc rìa da gắn dày đặc các kẹp nhựa xếp thành hàng.",
+    "clinicalStem": "Khi lật vạt da đầu qua đường rạch liên bình tai như hình, hàng kẹp màu hồng/xanh dọc mép da có vai trò chính gì?",
+    "correctAnswer": "Cầm máu hiệu quả mép da đầu giàu mạch máu"
+  },
+  {
+    "id": "spot_9",
+    "chapter": 5,
+    "imageFile": "img_014.jpg",
+    "question": "Khi đặt lại nắp xương bằng các nẹp vít titan ở vùng trán như hình, mục tiêu thẩm mỹ quan trọng nhất là gì?",
+    "options": [
+      "Tránh khuyết lõm hoặc gồ vít dưới da trán mỏng",
+      "Giúp nắp xương di động tự do theo nhịp đập của não",
+      "Tăng kích thước hộp sọ để giải áp lâu dài",
+      "Thay thế hoàn toàn quá trình liền xương tự nhiên"
+    ],
+    "correctIndex": 0,
+    "explanation": "Da vùng trán mỏng và dễ nhìn thấy khuyết tật thẩm mỹ; dùng nẹp titan siêu mỏng đặt kín đáo giúp bề mặt sọ phẳng mịn, không lộ gồ dưới da.",
+    "morphologicalClues": "Nắp xương sọ được đặt khít trở lại vị trí cũ với các thanh nẹp kim loại nhỏ bắt vít.",
+    "clinicalStem": "Khi đặt lại nắp xương bằng các nẹp vít titan ở vùng trán như hình, mục tiêu thẩm mỹ quan trọng nhất là gì?",
+    "correctAnswer": "Tránh khuyết lõm hoặc gồ vít dưới da trán mỏng"
+  },
+  {
+    "id": "spot_10",
+    "chapter": 5,
+    "imageFile": "img_016.jpg",
+    "question": "Khi chạy mũi cắt sọ gần đường giữa cạnh xoang tĩnh mạch dọc trên như hình, nguyên tắc an toàn bắt buộc trước khi kéo lưỡi cắt qua xoang là gì?",
+    "options": [
+      "Bơm nước lạnh liên tục để làm đông máu trong xoang",
+      "Tách rời thành xoang khỏi xương từ hai phía",
+      "Cắt đứt xoang tĩnh mạch dọc trên trước rồi mới mở xương",
+      "Dùng kìm gặm xương bẻ gãy nhanh nắp xương ở đường giữa"
+    ],
+    "correctIndex": 1,
+    "explanation": "Xoang tĩnh mạch dọc trên thường bám dính vào bản trong xương sọ; phải khoan lỗ an toàn và tách kỹ màng cứng hai bên xoang trước khi cắt nối qua đường giữa để tránh rách xoang ồ ạt.",
+    "morphologicalClues": "Đầu khoan cắt xương đang di chuyển nối các lỗ khoan cạnh đường giữa hộp sọ.",
+    "clinicalStem": "Khi chạy mũi cắt sọ gần đường giữa cạnh xoang tĩnh mạch dọc trên như hình, nguyên tắc an toàn bắt buộc trước khi kéo lưỡi cắt qua xoang là gì?",
+    "correctAnswer": "Tách rời thành xoang khỏi xương từ hai phía"
+  },
+  {
+    "id": "spot_11",
+    "chapter": 6,
+    "imageFile": "img_017.jpg",
+    "question": "Khi phẫu tích các lớp cơ vùng gáy theo đường giữa như trong hình, vì sao phẫu thuật viên cần đi đúng theo đường trắng giữa (vách gáy)?",
+    "options": [
+      "Để bộc lộ trực tiếp động mạch cảnh chung hai bên",
+      "Để cắt ngang toàn bộ các cơ cổ giúp trường mổ rộng hơn",
+      "Mặt phẳng vô mạch, ít chảy máu và hạn chế đau cơ sau mổ",
+      "Để mở thông trực tiếp vào xoang bướm từ phía sau"
+    ],
+    "correctIndex": 2,
+    "explanation": "Đi dọc đường trắng giữa (vách gáy / nuchal ligament) là mặt phẳng giải phẫu ít mạch máu, tránh cắt ngang sợi cơ nên giảm chảy máu trong mổ và giảm đau cứng gáy sau mổ.",
+    "morphologicalClues": "Banh tự giữ tách hai khối cơ đối xứng hai bên đường giữa vùng chẩm – cổ sau.",
+    "clinicalStem": "Khi phẫu tích các lớp cơ vùng gáy theo đường giữa như trong hình, vì sao phẫu thuật viên cần đi đúng theo đường trắng giữa (vách gáy)?",
+    "correctAnswer": "Mặt phẳng vô mạch, ít chảy máu và hạn chế đau cơ sau mổ"
+  },
+  {
+    "id": "spot_12",
+    "chapter": 7,
+    "imageFile": "img_019.jpg",
+    "question": "Trong tiếp cận nền sọ trước qua đường rạch liên bình tai như hình, vì sao cần bảo tồn lớp màng xương sọ (pericranium) còn nguyên vẹn khi lật vạt?",
+    "options": [
+      "Để bảo tồn dây thần kinh chẩm lớn ở vùng gáy",
+      "Để tăng độ dày cho lớp mỡ dưới da vùng má",
+      "Để thay thế nắp xương sọ nếu bị vỡ vụn",
+      "Để làm vạt có cuống mạch vá kín nền sọ phòng rò dịch não tủy"
+    ],
+    "correctIndex": 3,
+    "explanation": "Vạt màng xương trán (pericranial flap) có cuống mạch nuôi từ bó mạch trên ổ mắt là vật liệu tự thân lý tưởng để lót vá sàn sọ trước, bịt kín xoang trán và ngăn ngừa rò dịch não tủy.",
+    "morphologicalClues": "Đường rạch da vòng qua đỉnh đầu từ tai này sang tai kia được kẹp cầm máu dọc mép.",
+    "clinicalStem": "Trong tiếp cận nền sọ trước qua đường rạch liên bình tai như hình, vì sao cần bảo tồn lớp màng xương sọ (pericranium) còn nguyên vẹn khi lật vạt?",
+    "correctAnswer": "Để làm vạt có cuống mạch vá kín nền sọ phòng rò dịch não tủy"
+  },
+  {
+    "id": "spot_13",
+    "chapter": 8,
+    "imageFile": "img_033.jpg",
+    "question": "Việc mài bỏ khối xương nhọn nằm sát động mạch cảnh trong và dây thần kinh thị giác trong hình giúp đạt mục tiêu phẫu thuật nào?",
+    "options": [
+      "Mở rộng hành lang tiếp cận gốc ĐM cảnh trong",
+      "Bộc lộ trực tiếp cầu não từ phía sau xoang sigma",
+      "Giải áp ống sống cổ đoạn C1–C2",
+      "Cắt bỏ hoàn toàn tuyến yên qua đường mũi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mài bỏ mỏm yên trước (anterior clinoidectomy) giải phóng dây thần kinh thị giác và động mạch cảnh trong đoạn gần, tạo không gian thao tác an toàn cho phình mạch cạnh giường và u vùng yên.",
+    "morphologicalClues": "Dụng cụ phẫu thuật nhỏ đang thăm dò mấu xương nhọn nằm giữa thân động mạch lớn và dây thần kinh vùng nền sọ.",
+    "clinicalStem": "Việc mài bỏ khối xương nhọn nằm sát động mạch cảnh trong và dây thần kinh thị giác trong hình giúp đạt mục tiêu phẫu thuật nào?",
+    "correctAnswer": "Mở rộng hành lang tiếp cận gốc ĐM cảnh trong"
+  },
+  {
+    "id": "spot_14",
+    "chapter": 9,
+    "imageFile": "img_039.jpg",
+    "question": "Khi nội soi trong lòng xoang bướm như hình, biến chứng tối khẩn cấp nào có thể xảy ra nếu phẫu thuật viên bẻ mạnh các vách xương bằng kìm?",
+    "options": [
+      "Liệt dây thần kinh hạ thiệt (XII) hai bên",
+      "Vỡ thành bên làm rách động mạch lớn",
+      "Trật khớp thái dương – hàm cấp tính",
+      "Rách xoang tĩnh mạch dọc trên ở vòm sọ"
+    ],
+    "correctIndex": 1,
+    "explanation": "Các vách xương trong xoang bướm thường bám trực tiếp vào thành xương mỏng phủ lồi động mạch cảnh trong; bẻ xoắn mạnh có thể làm vỡ xương gây chảy máu ồ ạt đe dọa tính mạng.",
+    "morphologicalClues": "Ảnh nội soi và sơ đồ minh họa khoang rỗng chia ngăn bởi các vách ngăn mỏng hướng ra hai bên.",
+    "clinicalStem": "Khi nội soi trong lòng xoang bướm như hình, biến chứng tối khẩn cấp nào có thể xảy ra nếu phẫu thuật viên bẻ mạnh các vách xương bằng kìm?",
+    "correctAnswer": "Vỡ thành bên làm rách động mạch lớn"
+  }
+];

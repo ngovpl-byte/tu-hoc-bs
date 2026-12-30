@@ -3,7 +3,7 @@ window.SLIDES_DATA = [
     "chapter": "0",
     "layout": "title",
     "title": "Soi da Lâm sàng: Ngoài Tổn thương Sắc tố",
-    "subtitle": "Tổng hợp 10 chuyên đề trọng tâm · 21 Slide · 44 MCQ · 14 Spot Test · 10 Case Rubric 10đ",
+    "subtitle": "Tổng hợp 10 chuyên đề trọng tâm · 21 Slide · 44 MCQ · 15 Spot Test · 10 Case Rubric 10đ",
     "bullets": [
       "Chương 1–3: Quang học soi da phân cực/VD, chẩn đoán & theo dõi ghẻ, chấy đầu, rận mu",
       "Chương 4–5: Trichoscopy (AGA, AA, LPP, DLE, FD) & Onychoscopy (vảy nến, nấm, melanonychia)",
@@ -57,7 +57,7 @@ window.SLIDES_DATA = [
     },
     "pearl": "Tránh đè ép đầu kính khi khảo sát bệnh lý mạch máu để không làm biến mất các vòng mao mạch.",
     "imageFile": "img_002.jpg",
-    "imageCaption": "So sánh độ phân giải số và phần mềm lưu trữ",
+    "imageCaption": "So sánh độ phân giải ảnh soi da kỹ thuật số (512 × 384 pixel so với 1.024 × 768 pixel) và giao diện phần mềm lưu trữ hồ sơ da liễu.",
     "speakerNotes": "Nhấn mạnh vai trò của ánh sáng phân cực chéo và VD độ phóng đại cao trong bệnh lý không sắc tố."
   },
   {
@@ -74,7 +74,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Ngứa sau ghẻ kéo dài 2–4 tuần do phản ứng typ IV với xác ve; chỉ tái điều trị nếu VD thấy ve sống.",
     "imageFile": "img_004.jpg",
-    "imageCaption": "Hang ghẻ X400: ve cái (trái) và trứng (phải)",
+    "imageCaption": "Quan sát hang ghẻ bằng VD ở độ phóng đại X400: thấy rõ cả con ve cái ở đầu hang và trứng hình bầu dục nằm phía sau.",
     "speakerNotes": "Hình ảnh VD X400 loại bỏ hoàn toàn dương tính giả do vết cào gãi."
   },
   {
@@ -116,7 +116,7 @@ window.SLIDES_DATA = [
     },
     "pearl": "Dimethicone và cồn benzyl 5% làm ngạt lỗ thở chấy không gây độc thần kinh, ít kháng thuốc.",
     "imageFile": "img_005.jpg",
-    "imageCaption": "Trứng chấy gắn thân tóc vs vảy gàu (X80)",
+    "imageCaption": "Trứng chấy thật bám chặt vào thân tóc (X80) so sánh với vảy viêm da tiết bã (trứng giả) dạng cấu trúc vô định hình màu trắng.",
     "speakerNotes": "Phân biệt trứng sống và trứng rỗng là chìa khóa đánh giá đáp ứng điều trị."
   },
   {
@@ -133,7 +133,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Kiểm tra đồng thời các bệnh lây truyền qua đường tình dục ở mọi ca rận mu người lớn.",
     "imageFile": "img_006.jpg",
-    "imageCaption": "Phthirus pubis bám chặt lông mu (X80)",
+    "imageCaption": "Phthirus pubis bám chắc vào thân lông mu dưới quan sát videodermoscopy (X80).",
     "speakerNotes": "VD đặc biệt hữu ích khi số lượng rận ít hoặc khu trú ở lông mi."
   },
   {
@@ -150,7 +150,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Soi da đầu trẻ 1–12 tuổi có thể thấy 'chấm bẩn' (dirty dots) từ bụi vải, lau sạch được bằng cồn.",
     "imageFile": "img_010.jpg",
-    "imageCaption": "Đa dạng đường kính sợi tóc >20% trong AGA",
+    "imageCaption": "Biến đổi đường kính sợi tóc >20% và nhiều đơn vị nang tóc đơn lẻ — dấu hiệu chẩn đoán rụng tóc nội tiết tố nam (X20).",
     "speakerNotes": "Đa dạng đường kính >20% phản ánh trực tiếp sự thu nhỏ nang tóc."
   },
   {
@@ -167,7 +167,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Ở thể rụng tóc từng mảng lan tỏa không thành mảng (incognita), chấm vàng là chìa khóa chẩn đoán.",
     "imageFile": "img_011.jpg",
-    "imageCaption": "Chấm đen trong chấm vàng & lông dấu chấm than",
+    "imageCaption": "Chấm đen nằm trong chấm vàng và lông hình dấu chấm than đặc trưng cho rụng tóc từng mảng đang hoạt động (X20–X70).",
     "speakerNotes": "Chấm đen và lông dấu chấm than phản ánh bệnh đang hoạt động mạnh."
   },
   {
@@ -209,7 +209,7 @@ window.SLIDES_DATA = [
     },
     "pearl": "Điều trị sớm DLE da đầu có thể giúp mọc lại tóc nếu chưa xơ hóa hoàn toàn.",
     "imageFile": "img_015.jpg",
-    "imageCaption": "Viêm nang lông decalvans: ban đỏ, mụn mủ, mất nang",
+    "imageCaption": "Viêm nang lông decalvans (FD): ban đỏ lan tỏa, mất đơn vị nang tóc, vòng mao mạch xoắn và mụn mủ quanh nang (X20–X40).",
     "speakerNotes": "Nhấn mạnh phân biệt LPP và DLE dựa trên kiểu phân bố chấm xanh xám và nút sừng."
   },
   {
@@ -226,7 +226,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Móng giòn biểu hiện rãnh nứt dọc không đều sẫm màu do lắng đọng hạt ngoại sinh và tách lớp đầu xa.",
     "imageFile": "img_018.jpg",
-    "imageCaption": "Móng giòn: vết nứt và rãnh dọc không đều (X20)",
+    "imageCaption": "Soi da bản móng độ phóng đại X20 cho thấy hình ảnh móng giòn với các vết nứt dọc không đều, bong tróc mép xa và lắng đọng sắc tố ngoại sinh.",
     "speakerNotes": "Khám vùng dưới móng ở X40 cực kỳ giá trị khi bệnh nhân chỉ có bong móng đơn độc."
   },
   {
@@ -267,7 +267,7 @@ window.SLIDES_DATA = [
     },
     "pearl": "Micro-Hutchinson là sắc tố lan thực sự ra da quanh móng; giả Hutchinson chỉ là ánh xuyên qua nếp gấp trong suốt.",
     "imageFile": "img_020.jpg",
-    "imageCaption": "Khám vùng dưới móng & nếp gấp gần đánh giá sắc tố",
+    "imageCaption": "Soi da melanonychia và vùng nếp gấp móng: đánh giá tính song song, độ đồng đều của các đường sắc tố và dấu hiệu Micro-Hutchinson (X20).",
     "speakerNotes": "Luôn kiểm tra dấu hiệu Micro-Hutchinson bằng kính soi da trong mọi ca melanonychia dọc."
   },
   {
@@ -284,7 +284,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Ở vảy nến quy đầu và lòng bàn tay, mô hình chấm đỏ đều giúp chẩn đoán nhanh mà không cần sinh thiết.",
     "imageFile": "img_021.jpg",
-    "imageCaption": "Vòng mao mạch bụi rậm X200 trong mảng vảy nến",
+    "imageCaption": "Hình ảnh soi mao mạch độ phóng đại X200 trong bệnh vảy nến: các vòng mao mạch giãn xoắn dạng bụi rậm phân bố đều trên mảng tổn thương.",
     "speakerNotes": "Phân bố đều khắp mảng là điểm khác biệt cốt lõi giữa vảy nến và bệnh Bowen."
   },
   {
@@ -301,7 +301,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Soi da vùng sinh dục nên dùng ánh sáng phân cực không tiếp xúc để tránh lây nhiễm và ám đỏ.",
     "imageFile": "img_024.jpg",
-    "imageCaption": "Phân biệt vảy nến vùng quy đầu qua soi da",
+    "imageCaption": "Soi da phân biệt tổn thương quy đầu: mô hình mạch máu bụi rậm đồng đều đặc trưng cho viêm quy đầu vảy nến.",
     "speakerNotes": "Giúp hạn chế sinh thiết xâm lấn ở vùng quy đầu và lòng bàn tay."
   },
   {
@@ -318,13 +318,13 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Nhận diện chuỗi ngọc trai giúp phân biệt CCA với vảy nến, Bowen và ung thư tế bào đáy.",
     "imageFile": "img_027.jpg",
-    "imageCaption": "CCA: các chấm mạch máu xếp dạng lưới/chuỗi ngọc trai",
+    "imageCaption": "Videodermoscopy tổn thương CCA: các chấm mạch máu đối xứng, đồng nhất xếp thành hàng như chuỗi ngọc trai và mạng lưới (X30).",
     "speakerNotes": "So sánh trực tiếp sắp xếp mạch máu: đều khắp (vảy nến), thành hàng (CCA), thành cụm (Bowen)."
   },
   {
     "chapter": "7",
     "layout": "two_col_image",
-    "title": "Dị dạng Tĩnh mạch (Bớt Rượu vang) & Tiên lượng Laser PDL",
+    "title": "Dị dạng Mao mạch (CM / Bớt Rượu vang) & Tiên lượng Laser PDL",
     "subtitle": "Phân tầng độ sâu mạch máu không xâm lấn",
     "bullets": [
       "Loại 1 (nông): mạch tròn/cầu/đầm phá đỏ sắc nét (nhú bì) — đáp ứng tốt với laser xung nhuộm.",
@@ -335,7 +335,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Vùng V3, cổ, thân mình thường ưu thế loại 1; vùng V2 và tứ chi thường gặp loại 2 hoặc hỗn hợp.",
     "imageFile": "img_030.jpg",
-    "imageCaption": "Dị dạng tĩnh mạch loại 2: mạch thẳng ngoằn ngoèo tạo mạng",
+    "imageCaption": "Mô hình mạch máu loại 2 (các mạch thẳng ngoằn ngoèo tạo mạng lưới) tại ranh giới dị dạng mao mạch vùng đùi.",
     "speakerNotes": "VD giúp bác sĩ giải thích tiên lượng và quyết định thời điểm dừng điều trị laser."
   },
   {
@@ -344,7 +344,7 @@ window.SLIDES_DATA = [
     "title": "Bệnh Bowen: Mạch Cầu thận Cụm & Bề mặt Vảy dày",
     "subtitle": "Chẩn đoán sớm ung thư tế bào vảy tại chỗ",
     "bullets": [
-      "Tam chứng soi da: cấu trúc đa thành phần (90–100%), mạch bất thường (87–100%), vảy (64–90%).",
+      "Tam chứng soi da: cấu trúc đa thành phần (90–100%), mạch bất thường (86,6–100%), vảy (64–90%).",
       "Mạch cầu thận (glomerular): mao mạch cuộn xoắn lớn xếp thành từng cụm khu trú.",
       "Thể Bowen sắc tố: mạng lưới giả, sắc tố không cấu trúc và hạt nâu xếp hàng đều.",
       "Nguy cơ tiến triển ung thư xâm lấn 3–5%; loét là dấu hiệu cảnh báo xâm lấn."
@@ -352,7 +352,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Sự biến mất các mạch cầu thận trên soi da là chỉ dấu đáp ứng tốt sau điều trị không phẫu thuật.",
     "imageFile": "img_034.jpg",
-    "imageCaption": "Bệnh Bowen: mạch cầu thận cụm và giảm sắc tố đa ổ",
+    "imageCaption": "Soi da bệnh Bowen: mạch máu dạng cầu thận cuộn xoắn, hình kẹp tóc và vùng giảm sắc tố đa ổ (X10 và phóng đại chi tiết).",
     "speakerNotes": "Không được bỏ sót Bowen trên mảng ban đỏ đóng vảy mạn tính ở cẳng chân người cao tuổi."
   },
   {
@@ -369,7 +369,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "38% u hạt sinh mủ bị chẩn đoán lâm sàng sai; viền cổ áo trắng là dấu hiệu gợi ý mạnh nhưng không loại trừ hoàn toàn ác tính nếu có mạch bất thường.",
     "imageFile": "img_035.jpg",
-    "imageCaption": "U hạt sinh mủ: vùng đỏ đồng nhất, viền trắng và đường ray trắng",
+    "imageCaption": "U hạt sinh mủ trên soi da: vùng đồng nhất màu đỏ, viền cổ áo trắng ngoại vi và các dải đường ray trắng cắt ngang (X10).",
     "speakerNotes": "An toàn bệnh nhân là trên hết: luôn sinh thiết/cắt bỏ nếu có mạch đa hình."
   },
   {
@@ -386,7 +386,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Lichen phẳng phì đại có thể thấy cấu trúc nút sừng màu vàng giống 'hạt bắp' (corn pearls).",
     "imageFile": "img_037.jpg",
-    "imageCaption": "Vạch Wickham mạng lưới & mao mạch xuyên tâm trong LP",
+    "imageCaption": "Sẩn lichen phẳng đang hoạt động: mạng lưới vạch Wickham trắng ngọc trai phân nhánh bao quanh bởi các mao mạch đỏ xuyên tâm.",
     "speakerNotes": "WS tương ứng mô học với tăng hạt hình nêm và dày sừng quanh ống mồ hôi/nang lông."
   },
   {
@@ -403,7 +403,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Phân biệt mạch tròn sắc nét nằm dọc đường mạch trong CU với hạt xuất huyết mờ nằm rời rạc trong UV.",
     "imageFile": "img_041.jpg",
-    "imageCaption": "Viêm mạch mề đay: hạt xuất huyết mờ màu tím–nâu cam",
+    "imageCaption": "Viêm mạch mề đay (UV): các hạt xuất huyết mờ màu tím–nâu cam xen kẽ mạng lưới mạch thẳng, không trắng bệch khi ấn.",
     "speakerNotes": "Tránh đè mạnh khi soi CU vì sẽ làm xẹp mạng lưới mạch thẳng."
   },
   {
@@ -446,7 +446,7 @@ window.SLIDES_DATA = [
     },
     "pearl": "Trứng cá đỏ không gây biến đổi mao mạch ở nếp gấp móng, chỉ khu trú hệ vi mạch vùng mặt.",
     "imageFile": "img_042.jpg",
-    "imageCaption": "Vòng mao mạch khổng lồ X200 trong xơ cứng bì",
+    "imageCaption": "Soi mao mạch nếp gấp móng độ phóng đại X200 cho thấy vòng mao mạch khổng lồ đặc trưng trong bệnh xơ cứng bì toàn thân.",
     "speakerNotes": "VCP định kỳ 6 tháng/lần ở bệnh nhân Raynaud giúp phát hiện sớm chuyển dạng thứ phát."
   },
   {
@@ -463,7 +463,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Cả u mềm lây và tăng sản bã nhờn đều có mạch vương miện nhưng phân biệt bằng lõm rốn sáp vs cầu cumulus.",
     "imageFile": "img_046.jpg",
-    "imageCaption": "Tăng sản bã nhờn: dấu hiệu Bonbon Toffee & mạch vương miện",
+    "imageCaption": "Tăng sản tuyến bã nhờn với 'dấu hiệu kẹo Bonbon Toffee' (lõm trung tâm bao quanh bởi khối cầu cumulus trắng vàng) và vòng mạch vương miện (X10).",
     "speakerNotes": "Giúp giảm đáng kể các ca sinh thiết/cắt bỏ không cần thiết trên mặt người lớn tuổi."
   },
   {
@@ -480,7 +480,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Vệt trắng ngoại vi giúp phân biệt tức thì DSAP với 'mô hình dâu tây' của dày sừng quang hóa.",
     "imageFile": "img_049.jpg",
-    "imageCaption": "Porokeratosis: vệt trắng ngoại vi và trung tâm dày sừng",
+    "imageCaption": "Porokeratosis: vệt trắng ngoại vi đặc trưng bao quanh vùng trung tâm tăng sừng/teo (X10).",
     "speakerNotes": "Tổng kết 10 chương ứng dụng soi da lâm sàng ngoài tổn thương sắc tố."
   }
 ];

@@ -43,7 +43,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_002.jpg",
             "figureCode": "Hình 1.1",
             "caption": "Mảng xuất huyết tròn đối xứng trên lưng do thủ thuật giác hơi truyền thống ở bệnh nhân châu Á.",
-            "source": ""
+            "source": "",
+            "width": 694,
+            "height": 564
           },
           {
             "type": "callout",
@@ -100,14 +102,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_003.jpg",
             "figureCode": "Hình 1.2",
             "caption": "Cấu trúc giải phẫu bình thường của da gồm ba lớp: biểu bì, trung bì và mô dưới da.",
-            "source": ""
+            "source": "",
+            "width": 694,
+            "height": 557
           },
           {
             "type": "image",
             "file": "img_001.jpg",
             "figureCode": "Hình 1.3",
             "caption": "Hình ảnh mô học tuyến mồ hôi ngoại tiết bình thường trong trung bì sâu.",
-            "source": ""
+            "source": "",
+            "width": 694,
+            "height": 694
           }
         ]
       },
@@ -144,7 +150,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_004.jpg",
             "figureCode": "Hình 1.4",
             "caption": "Đường giảm sắc tố sinh lý dọc theo đường giữa trước thân mình ở người da sắc tố.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 527
           },
           {
             "type": "callout",
@@ -191,14 +199,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_009.jpg",
             "figureCode": "Hình 2.1",
             "caption": "Các sẩn và mảng màu hồng tím có ranh giới rõ, phủ vảy trắng đặc trưng của bệnh vảy nến trên da sắc tố.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 462
           },
           {
             "type": "image",
             "file": "img_005.jpg",
             "figureCode": "Hình 2.2",
             "caption": "Các sẩn đỏ tím hơi nổi gờ trên vùng trán trong nhóm bệnh lý viêm sẩn vảy.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 557
           }
         ]
       },
@@ -230,14 +242,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_006.jpg",
             "figureCode": "Hình 2.3",
             "caption": "Các sẩn và mảng đỉnh phẳng, màu tím sẫm, bờ đa giác điển hình của bệnh lichen phẳng.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 525
           },
           {
             "type": "image",
             "file": "img_007.jpg",
             "figureCode": "Hình 2.4",
             "caption": "Tổn thương lichen phẳng niêm mạc miệng thể lưới màu trắng ngà đặc trưng ở niêm mạc má.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 525
           }
         ]
       },
@@ -269,7 +285,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_008.jpg",
             "figureCode": "Hình 2.5",
             "caption": "Viêm da tiếp xúc dị ứng trên mu bàn chân với mảng dày sừng, lichen hóa và tăng sắc tố sẫm.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 466
           },
           {
             "type": "callout",
@@ -336,14 +354,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_010.jpg",
             "figureCode": "Hình 3.1",
             "caption": "Khối sẹo lồi kích thước lớn lan rộng vùng ngực và sườn trái ở bệnh nhân nữ gốc Phi.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 600
           },
           {
             "type": "image",
             "file": "img_012.jpg",
             "figureCode": "Hình 3.2",
             "caption": "Sẹo phì đại co kéo sau bỏng tại vùng cổ sau và lưng trên.",
-            "source": ""
+            "source": "",
+            "width": 695,
+            "height": 522
           }
         ]
       },
@@ -375,7 +397,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_014.jpg",
             "figureCode": "Hình 3.3",
             "caption": "Sẹo lồi nhiều múi vùng ngực và thành bụng trên bệnh nhân nam da sắc tố.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 563
           },
           {
             "type": "callout",
@@ -412,14 +436,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_011.jpg",
             "figureCode": "Hình 3.4",
             "caption": "Các khối nốt xơ cứng dạng sẹo lồi vùng gáy điển hình của bệnh trứng cá sẹo lồi vùng gáy (AKN).",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 547
           },
           {
             "type": "image",
             "file": "img_013.jpg",
             "figureCode": "Hình 3.5",
             "caption": "Sẩn viêm và tăng sắc tố quanh nang lông vùng cổ trước ở bệnh nhân có râu xoăn.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 468
           }
         ]
       }
@@ -461,7 +489,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_015.jpg",
             "figureCode": "Hình 4.1",
             "caption": "Sơ đồ chu kỳ phát triển của nang tóc và cấu trúc giải phẫu các lớp bao quanh sợi tóc.",
-            "source": ""
+            "source": "",
+            "width": 1028,
+            "height": 794
           }
         ]
       },
@@ -493,7 +523,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_019.jpg",
             "figureCode": "Hình 4.2",
             "caption": "Tình trạng tăng mọc lông tóc do thuốc toàn thân ở bệnh nhân sử dụng thuốc chống động kinh.",
-            "source": ""
+            "source": "",
+            "width": 694,
+            "height": 525
           },
           {
             "type": "callout",
@@ -530,21 +562,27 @@ window.BOOK_CHAPTERS = [
             "file": "img_018.jpg",
             "figureCode": "Hình 4.3",
             "caption": "Nấm da đầu thể chấm đen (black dot) trên da đầu trẻ em do Trichophyton tonsurans.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 525
           },
           {
             "type": "image",
             "file": "img_017.jpg",
             "figureCode": "Hình 4.4",
             "caption": "Mảng viêm sưng phù nề, rụng tóc lan tỏa dạng kerion trong nấm da đầu phản ứng viêm mạnh.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 617
           },
           {
             "type": "image",
             "file": "img_016.jpg",
             "figureCode": "Hình 4.5",
             "caption": "Biến dạng bản móng, khía dọc và dày sừng dưới móng trong bệnh lý lichen phẳng móng.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 631
           }
         ]
       }
@@ -586,14 +624,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_021.jpg",
             "figureCode": "Hình 5.1",
             "caption": "Trứng cá vùng mặt với sẩn viêm, mụn mủ, mụn đầu đen, sẹo lõm và nhiều dát tăng sắc tố sau viêm.",
-            "source": ""
+            "source": "",
+            "width": 694,
+            "height": 478
           },
           {
             "type": "image",
             "file": "img_023.jpg",
             "figureCode": "Hình 5.2",
             "caption": "Trứng cá mức độ nặng vùng lưng trên với nốt nang viêm sâu và tăng sắc tố lan rộng.",
-            "source": ""
+            "source": "",
+            "width": 695,
+            "height": 456
           }
         ]
       },
@@ -640,14 +682,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_020.jpg",
             "figureCode": "Hình 5.3",
             "caption": "Viêm tuyến mồ hôi mủ vùng nách với các nốt viêm, dải sẹo xơ cầu nối và đường rò chảy dịch.",
-            "source": ""
+            "source": "",
+            "width": 694,
+            "height": 611
           },
           {
             "type": "image",
             "file": "img_022.jpg",
             "figureCode": "Hình 5.4",
             "caption": "Tổn thương HS tiến triển vùng đáy chậu với mảng xơ cứng tăng sắc tố và nhiều lỗ rò.",
-            "source": ""
+            "source": "",
+            "width": 694,
+            "height": 557
           }
         ]
       },
@@ -719,14 +765,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_024.jpg",
             "figureCode": "Hình 6.1",
             "caption": "U hắc tố ác tính vùng đầu chi (ALM) giai đoạn tiến triển tại ngón chân với mảng loét và sắc tố không đồng nhất.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 571
           },
           {
             "type": "image",
             "file": "img_028.jpg",
             "figureCode": "Hình 6.2",
             "caption": "U hắc tố dưới móng ngón chân cái với dấu hiệu Hutchinson điển hình lan sắc tố ra nếp móng.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 508
           }
         ]
       },
@@ -758,14 +808,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_025.jpg",
             "figureCode": "Hình 6.3",
             "caption": "Ung thư biểu mô tế bào đáy (BCC) thể sắc tố ở vùng má bệnh nhân da sẫm màu với bờ cuộn bóng.",
-            "source": ""
+            "source": "",
+            "width": 695,
+            "height": 557
           },
           {
             "type": "image",
             "file": "img_027.jpg",
             "figureCode": "Hình 6.4",
             "caption": "Ung thư biểu mô tế bào đáy thể xơ cứng trên má trái.",
-            "source": ""
+            "source": "",
+            "width": 332,
+            "height": 506
           }
         ]
       },
@@ -797,7 +851,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_026.jpg",
             "figureCode": "Hình 6.5",
             "caption": "Khối u loét giai đoạn tiến triển kèm tổn thương hạch ở bệnh nhân u lympho tế bào T ở da (CTCL).",
-            "source": ""
+            "source": "",
+            "width": 694,
+            "height": 469
           },
           {
             "type": "callout",
@@ -844,7 +900,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_031.jpg",
             "figureCode": "Hình 7.1",
             "caption": "Các mảng da mất sắc tố hoàn toàn, ranh giới sắc nét lan rộng ở bệnh nhân bạch biến da sắc tố.",
-            "source": ""
+            "source": "",
+            "width": 332,
+            "height": 436
           }
         ]
       },
@@ -876,7 +934,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_030.jpg",
             "figureCode": "Hình 7.2",
             "caption": "Tổn thương dày sừng quang hóa tiền ung thư trên cẳng chân bệnh nhân bạch tạng da màu.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 470
           }
         ]
       },
@@ -898,21 +958,27 @@ window.BOOK_CHAPTERS = [
             "file": "img_029.jpg",
             "figureCode": "Hình 7.3",
             "caption": "Giảm sắc tố sau viêm vùng bẹn – mông thứ phát sau viêm da tã lót ở trẻ da sắc tố.",
-            "source": ""
+            "source": "",
+            "width": 694,
+            "height": 604
           },
           {
             "type": "image",
             "file": "img_032.jpg",
             "figureCode": "Hình 7.4",
             "caption": "Lichen striatus thể giảm sắc tố phân bố thành dải dọc theo đường Blaschko.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 571
           },
           {
             "type": "image",
             "file": "img_033.jpg",
             "figureCode": "Hình 7.5",
-            "caption": "Phát quang xanh vàng đặc trưng dưới đèn Wood trong bệnh lang ben do Malassezia.",
-            "source": ""
+            "caption": "Vảy phấn trắng (pityriasis alba): các dát giảm sắc tố ranh giới không sắc nét có vảy mịn vùng má – cổ ở trẻ em da sắc tố.",
+            "source": "",
+            "width": 696,
+            "height": 536
           },
           {
             "type": "callout",
@@ -979,21 +1045,27 @@ window.BOOK_CHAPTERS = [
             "file": "img_038.jpg",
             "figureCode": "Hình 8.1",
             "caption": "Tăng sắc tố sau viêm (PIH) vùng mặt do mụn trứng cá trên bệnh nhân nữ da sắc tố.",
-            "source": ""
+            "source": "",
+            "width": 333,
+            "height": 222
           },
           {
             "type": "image",
             "file": "img_034.jpg",
             "figureCode": "Hình 8.2",
             "caption": "Tăng sắc tố quanh ổ mắt (periorbital hypermelanosis) đa yếu tố ở phụ nữ da sẫm màu.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 411
           },
           {
             "type": "image",
             "file": "img_036.jpg",
             "figureCode": "Hình 8.3",
             "caption": "Bệnh thoái hóa tinh bột dạng đốm (macular amyloidosis) vùng lưng tạo mảng nâu gợn sóng.",
-            "source": ""
+            "source": "",
+            "width": 333,
+            "height": 315
           }
         ]
       },
@@ -1025,14 +1097,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_035.jpg",
             "figureCode": "Hình 8.4",
             "caption": "Bớt Ota dạng dát xanh xám vùng trán và quanh mắt phải ở bệnh nhân nữ Fitzpatrick V.",
-            "source": ""
+            "source": "",
+            "width": 332,
+            "height": 494
           },
           {
             "type": "image",
             "file": "img_037.jpg",
             "figureCode": "Hình 8.5",
             "caption": "Bớt Ota kèm tăng sắc tố lan tỏa vùng dưới hốc mắt và má cùng bên.",
-            "source": ""
+            "source": "",
+            "width": 329,
+            "height": 303
           }
         ]
       }
@@ -1064,21 +1140,27 @@ window.BOOK_CHAPTERS = [
             "file": "img_042.jpg",
             "figureCode": "Hình 9.1",
             "caption": "Tổn thương sẩn tăng sinh niêm mạc má trái (tăng sản thượng bì khu trú - bệnh Heck).",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 588
           },
           {
             "type": "image",
             "file": "img_040.jpg",
             "figureCode": "Hình 9.2",
             "caption": "Nhiều ổ loét đáy bẩn, bờ nham nhở rất đau điển hình của bệnh hạ cam (chancroid) do Haemophilus ducreyi.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 615
           },
           {
             "type": "image",
             "file": "img_041.jpg",
             "figureCode": "Hình 9.3",
             "caption": "Các khối sẩn sùi dạng súp lơ vùng hậu môn – sinh dục đặc trưng của sùi mào gà (HPV).",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 594
           }
         ]
       },
@@ -1110,7 +1192,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_039.jpg",
             "figureCode": "Hình 9.4",
             "caption": "Mảng thâm nhiễm và loét lớn vùng má do bệnh Leishmaniasis da ở trẻ em.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 632
           }
         ]
       },
@@ -1132,7 +1216,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_043.jpg",
             "figureCode": "Hình 9.5",
             "caption": "Nhiễm nấm lang ben lan tỏa với các dát giảm sắc tố có vảy mịn trên nền da sẫm ở bệnh nhân HIV.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 514
           },
           {
             "type": "callout",
@@ -1174,7 +1260,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_044.jpg",
             "figureCode": "Hình 10.1",
             "caption": "Bệnh Bowen (ung thư biểu mô tế bào vảy tại chỗ) và dày sừng quang hóa trên vùng da phơi nắng.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 587
           }
         ]
       },
@@ -1196,7 +1284,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_045.jpg",
             "figureCode": "Hình 10.2",
             "caption": "Hiện tượng tẩy trắng da không đều và teo da vùng mặt do lạm dụng corticosteroid bôi kéo dài.",
-            "source": ""
+            "source": "",
+            "width": 332,
+            "height": 510
           },
           {
             "type": "callout",
@@ -1248,7 +1338,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_046.jpg",
             "figureCode": "Hình 10.3",
             "caption": "Các tổn thương dạng sẩn nốt tăng sắc tố sẫm vùng mặt và cổ nơi thoa kem làm trắng kéo dài.",
-            "source": ""
+            "source": "",
+            "width": 330,
+            "height": 495
           }
         ]
       }
@@ -1290,7 +1382,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_047.jpg",
             "figureCode": "Hình 11.1",
             "caption": "Ổ loét bàn chân mạn tính trên nền bệnh lý thần kinh – mạch máu do đái tháo đường.",
-            "source": ""
+            "source": "",
+            "width": 693,
+            "height": 692
           }
         ]
       },
@@ -1312,14 +1406,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_049.jpg",
             "figureCode": "Hình 11.2",
             "caption": "Các nốt u xơ mạch máu vùng mặt ở bệnh nhân nam lớn tuổi mắc bệnh xơ cứng củ.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 557
           },
           {
             "type": "image",
             "file": "img_050.jpg",
             "figureCode": "Hình 11.3",
             "caption": "U xơ mạch vùng mũi – má điển hình ở thiếu niên mắc bệnh xơ cứng củ.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 524
           }
         ]
       },
@@ -1341,7 +1439,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_048.jpg",
             "figureCode": "Hình 11.4",
             "caption": "Viêm da tiết bã kèm giảm sắc tố vùng trán – lông mày ở trẻ em có làn da sắc tố.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 547
           },
           {
             "type": "callout",
@@ -1383,7 +1483,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_052.jpg",
             "figureCode": "Hình 12.1",
             "caption": "Hình ảnh đặc trưng của nang tóc cong xoăn khi khai thác đơn vị nang tóc ở bệnh nhân gốc Phi.",
-            "source": ""
+            "source": "",
+            "width": 697,
+            "height": 616
           }
         ]
       },
@@ -1435,7 +1537,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_054.jpg",
             "figureCode": "Hình 12.2",
             "caption": "Cải thiện sắc tố nám má trước (A) và sau (B) bốn lần điều trị bằng laser phân đoạn không xâm lấn.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 440
           }
         ]
       },
@@ -1457,14 +1561,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_053.jpg",
             "figureCode": "Hình 12.3",
             "caption": "Hình thành sẹo lồi dọc theo đường rạch phẫu thuật vùng cổ trước sau cắt tuyến giáp.",
-            "source": ""
+            "source": "",
+            "width": 696,
+            "height": 522
           },
           {
             "type": "image",
             "file": "img_051.jpg",
             "figureCode": "Hình 12.4",
             "caption": "Biểu đồ so sánh các thông số độ sáng và sắc độ giữa viền môi và vùng da quanh miệng.",
-            "source": ""
+            "source": "",
+            "width": 528,
+            "height": 1200
           },
           {
             "type": "callout",

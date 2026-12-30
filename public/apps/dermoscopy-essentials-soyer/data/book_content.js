@@ -34,6 +34,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Kinh nghiệm thực hành: Kết hợp linh hoạt cả hai chế độ phân cực và tiếp xúc giúp không bỏ sót mạch máu của BCC/melanoma không sắc tố lẫn nang giả milia của dày sừng tiết bã."
+          },
+          {
+            "type": "image",
+            "file": "img_001.jpg",
+            "width": 665,
+            "height": 500,
+            "figureCode": "Hình 1.1",
+            "caption": "U hắc tố đạt 3/3 điểm trên Danh sách kiểm tra 3 điểm: bất đối xứng rõ, mạng lưới không điển hình (vòng tròn) và cấu trúc xanh trắng (*)."
           }
         ]
       },
@@ -76,16 +84,17 @@ window.BOOK_CHAPTERS = [
             ]
           },
           {
-            "type": "image",
-            "file": "img_001.jpg",
-            "figureCode": "Hình 1.1",
-            "caption": "Tổn thương đạt 3/3 điểm trên bảng kiểm: bất đối xứng rõ, mạng lưới không điển hình (vòng tròn) và cấu trúc xanh trắng (*).",
-            "source": ""
-          },
-          {
             "type": "callout",
             "style": "pearl",
             "text": "Ngọc lâm sàng: Bảng kiểm 3 điểm là công cụ sàng lọc ưu tiên độ nhạy; tổn thương đạt 0 hoặc 1 điểm thường lành tính, đạt 2–3 điểm cần cắt bỏ sinh thiết."
+          },
+          {
+            "type": "image",
+            "file": "img_003.jpg",
+            "width": 667,
+            "height": 503,
+            "figureCode": "Hình 1.2",
+            "caption": "Nốt ruồi lành tính (0–1 điểm): mạng lưới sắc tố nâu đều đặn, nhạt dần ra ngoại vi, không có cấu trúc xanh trắng."
           }
         ]
       },
@@ -101,13 +110,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Cách tiếp cận đèn giao thông giúp chuẩn hóa hành động sau khi chấm điểm: Đèn xanh (0–1 điểm, cấu trúc đều đặn) cho phép trấn an bệnh nhân; Đèn vàng (nghi ngờ vừa hoặc 1 tiêu chí nhưng lâm sàng bất thường) cần theo dõi soi da kỹ thuật số ngắn hạn; Đèn đỏ (2–3 điểm) bắt buộc cắt bỏ trọn tổn thương gửi giải phẫu bệnh."
-          },
-          {
-            "type": "image",
-            "file": "img_003.jpg",
-            "figureCode": "Hình 1.2",
-            "caption": "Nốt ruồi lành tính đối xứng với mạng lưới sắc tố điển hình mờ dần ra ngoại vi (0–1 điểm).",
-            "source": ""
           }
         ]
       }
@@ -153,6 +155,14 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "Sắc tố xanh đồng nhất (Homogeneous blue pigmentation) hoặc kiểu song song vùng lòng bàn tay – chân."
+          },
+          {
+            "type": "image",
+            "file": "img_016.jpg",
+            "width": 666,
+            "height": 501,
+            "figureCode": "Hình 2.1",
+            "caption": "Tổn thương sắc tố nghi ngờ (≥ 2 điểm) với vùng tăng sắc tố đen xanh lệch tâm (vòng tròn trắng) và bất đối xứng cấu trúc."
           }
         ]
       },
@@ -170,16 +180,17 @@ window.BOOK_CHAPTERS = [
             "text": "Khi đã xác định tổn thương thuộc dòng tế bào hắc tố ở Bước 1, Bước 2 sử dụng Phân tích mẫu (đánh giá mẫu tổng thể và từng cấu trúc cục bộ) hoặc các thuật toán tính điểm (Quy tắc ABCD soi da, Danh sách 7 điểm, Phương pháp Menzies) để phân biệt nốt ruồi lành tính với u hắc tố."
           },
           {
-            "type": "image",
-            "file": "img_016.jpg",
-            "figureCode": "Hình 2.1",
-            "caption": "Tổn thương có vùng tăng sắc tố lệch tâm và mạng lưới không điển hình (2 điểm) cần cắt bỏ chẩn đoán.",
-            "source": ""
-          },
-          {
             "type": "callout",
             "style": "warning",
             "text": "Cạm bẫy quan trọng: Luôn nhớ kiểm tra tiêu chuẩn của dày sừng tiết bã, BCC sắc tố và u mạch máu ở Bước 1 trước khi áp dụng quy tắc ABCD soi da, vì quy tắc ABCD chỉ chính xác cho tổn thương tế bào hắc tố."
+          },
+          {
+            "type": "image",
+            "file": "img_262.jpg",
+            "width": 591,
+            "height": 445,
+            "figureCode": "Hình 2.2",
+            "caption": "Nốt ruồi Reed / Spitz sắc tố với mẫu sao băng (starburst) đối xứng 360° gồm các vệt tua rua tỏa đều ra ngoại vi."
           }
         ]
       },
@@ -220,6 +231,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Mạng lưới sắc tố tương ứng với sự phân bố melanin dọc theo các mào thượng bì (rete ridges), tạo nên các đường nâu đan xen quanh những lỗ sáng hơn (tương ứng đỉnh nhú trung bì). Mạng lưới điển hình có độ dày đường kẻ và kích thước lỗ lưới đồng đều, nhạt dần ra rìa. Ngược lại, mạng lưới không điển hình có đường dày tối không đều, lỗ lưới đa kích thước và kết thúc đột ngột ở ngoại vi."
+          },
+          {
+            "type": "image",
+            "file": "img_033.jpg",
+            "width": 665,
+            "height": 500,
+            "figureCode": "Hình 3.1",
+            "caption": "U hắc tố thoái triển với vùng trung tâm trắng xám kèm chấm hạt tiêu (*) và vệt rìa bất đối xứng (mũi tên)."
           }
         ]
       },
@@ -265,13 +284,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Màn che xanh trắng (Blue-white veil) là vùng sắc tố xanh xám không cấu trúc phủ lên bởi lớp trắng đục như sương mù, tương ứng với ổ tế bào hắc tố ác tính ở trung bì kèm tăng lớp hạt/dày sừng phía trên. Vùng thoái triển biểu hiện bằng các mảng trắng như sẹo (scar-like depigmentation) và các chấm xám xanh li ti giống hạt tiêu (peppering)."
-          },
-          {
-            "type": "image",
-            "file": "img_033.jpg",
-            "figureCode": "Hình 3.1",
-            "caption": "Vùng thoái triển trung tâm dạng sẹo trắng kèm chấm hạt tiêu xanh xám (*) và rìa bất đối xứng ở bệnh nhân u hắc tố.",
-            "source": ""
           }
         ]
       }
@@ -301,9 +313,10 @@ window.BOOK_CHAPTERS = [
           {
             "type": "image",
             "file": "img_008.jpg",
+            "width": 665,
+            "height": 501,
             "figureCode": "Hình 4.1",
-            "caption": "Nốt ruồi Clark với vùng tăng sắc tố trung tâm nhỏ (vòng tròn) nhưng vẫn giữ cấu trúc tương đối hài hòa.",
-            "source": ""
+            "caption": "Nốt ruồi Clark lành tính vùng vai với ổ tăng sắc tố nhỏ ở trung tâm (vòng tròn), không có mạng lưới không điển hình lan rộng."
           }
         ]
       },
@@ -319,6 +332,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Nốt ruồi trong bì (Unna ở thân mình, Miescher ở mặt) là các sẩn vòm màu da hoặc nâu nhạt, soi da thấy các mạch máu hình dấu phẩy (comma vessels) cong nhẹ đều đặn và các khe rãnh nhẹ. Nốt ruồi xanh lành tính biểu hiện vùng không cấu trúc màu xanh thép đồng nhất toàn bộ tổn thương do tế bào hắc tố nằm sâu trong trung bì."
+          },
+          {
+            "type": "image",
+            "file": "img_011.jpg",
+            "width": 665,
+            "height": 446,
+            "figureCode": "Hình 4.2",
+            "caption": "Nốt ruồi mạng lưới điển hình lành tính với đường lưới nâu đều đặn và đỉnh nhú sáng."
           }
         ]
       },
@@ -336,16 +357,17 @@ window.BOOK_CHAPTERS = [
             "text": "Nốt ruồi Reed/Spitz sắc tố kinh điển có mẫu sao băng đối xứng hoàn hảo với trung tâm đen nâu và các vệt tua rua tỏa đều 360° ra ngoại vi. Tuy nhiên, nốt ruồi Spitz không sắc tố có mạch máu chấm trên nền hồng rất dễ nhầm với melanoma không sắc tố."
           },
           {
-            "type": "image",
-            "file": "img_021.jpg",
-            "figureCode": "Hình 4.2",
-            "caption": "Tổn thương dạng Spitz với phân bố sắc tố và mạch máu cần thận trọng phân biệt với u hắc tố.",
-            "source": ""
-          },
-          {
             "type": "callout",
             "style": "warning",
             "text": "Quy tắc an toàn: Mọi tổn thương có hình thái giống nốt ruồi Spitz mới xuất hiện hoặc tiến triển ở người trưởng thành (> 12–15 tuổi) đều nên được cắt bỏ trọn vẹn gửi giải phẫu bệnh để loại trừ melanoma dạng Spitz."
+          },
+          {
+            "type": "image",
+            "file": "img_284.jpg",
+            "width": 676,
+            "height": 484,
+            "figureCode": "Hình 4.3",
+            "caption": "Nốt ruồi xanh lành tính (Blue nevus) với vùng sắc tố màu xanh thép đồng nhất lan tỏa toàn bộ tổn thương."
           }
         ]
       }
@@ -374,10 +396,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_026.jpg",
+            "file": "img_005.jpg",
+            "width": 665,
+            "height": 501,
             "figureCode": "Hình 5.1",
-            "caption": "U hắc tố ác tính điển hình (3/3 điểm): bất đối xứng mạnh, màn che xanh trắng rộng (*) và nhiều chấm/vệt ngoại vi không đều.",
-            "source": ""
+            "caption": "U hắc tố lan nông bất đối xứng với vùng trắng sẹo thoái triển (mũi tên), mạng lưới không điển hình và chấm sắc tố (vòng tròn)."
           }
         ]
       },
@@ -453,6 +476,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Ngọc lâm sàng: Luôn cảnh giác 'melanoma giả dạng dày sừng tiết bã' — nếu một tổn thương giống dày sừng tiết bã có thêm vùng xanh trắng hoặc mạch máu đa hình thái bất thường, vẫn phải sinh thiết."
+          },
+          {
+            "type": "image",
+            "file": "img_221.jpg",
+            "width": 667,
+            "height": 450,
+            "figureCode": "Hình 6.1",
+            "caption": "Dày sừng tiết bã lành tính với nhiều nang giả milia sáng (mũi tên đen) và lỗ mở giống nhân mụn (mũi tên trắng)."
           }
         ]
       },
@@ -468,6 +499,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "U xơ da là nốt lành tính chắc ở chi dưới (dấu hiệu lõm Fitzpatrick dương tính khi bóp nhẹ hai bên). Hình ảnh soi da kinh điển gồm vùng trung tâm màu trắng không cấu trúc giống sẹo (central white scar-like patch) bao quanh bởi vòng mạng lưới sắc tố nâu nhạt mảnh đều ở ngoại vi."
+          },
+          {
+            "type": "image",
+            "file": "img_255.jpg",
+            "width": 667,
+            "height": 450,
+            "figureCode": "Hình 6.2",
+            "caption": "U xơ da (Dermatofibroma) kinh điển với mảng trắng sẹo ở trung tâm (*) bao quanh bởi vòng mạng lưới sắc tố nâu mảnh (mũi tên)."
           }
         ]
       },
@@ -526,10 +565,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_011.jpg",
+            "file": "img_015.jpg",
+            "width": 665,
+            "height": 500,
             "figureCode": "Hình 7.1",
-            "caption": "Hình ảnh mạch máu phân nhánh sắc nét và cấu trúc điển hình giúp nhận diện tổn thương nghi ngờ BCC.",
-            "source": ""
+            "caption": "Ung thư biểu mô tế bào đáy (BCC) dạng nốt với mạch máu phân nhánh sắc nét hình cây và ổ sắc tố xanh xám (mũi tên)."
           }
         ]
       },
@@ -545,6 +585,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "BCC nông trên thân mình thường ít có mạch máu phân nhánh lớn mà biểu hiện các mạch máu ngắn mảnh (short fine telangiectasias), vùng trắng đỏ bóng (shiny white-red structureless areas) và nhiều vết trợt nhỏ màu vàng nâu. Điều này giúp phân biệt BCC nông với bệnh Bowen (mạch máu cầu thận xếp cụm) và vảy nến (chấm đỏ đều)."
+          },
+          {
+            "type": "image",
+            "file": "img_026.jpg",
+            "width": 665,
+            "height": 477,
+            "figureCode": "Hình 7.2",
+            "caption": "BCC sắc tố với các ổ hình trứng xanh xám lớn (*) và cấu trúc sắc tố ngoại vi."
           }
         ]
       },
@@ -591,6 +639,14 @@ window.BOOK_CHAPTERS = [
                 "U hắc tố không sắc tố (Amelanotic melanoma)"
               ]
             ]
+          },
+          {
+            "type": "image",
+            "file": "img_357.jpg",
+            "width": 658,
+            "height": 495,
+            "figureCode": "Hình 7.3",
+            "caption": "Bệnh Bowen (SCC tại chỗ): mảng hồng đóng vảy không đều kèm các cụm mạch máu cuộn cầu thận."
           }
         ]
       }
@@ -616,6 +672,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Da mặt có nhiều lỗ nang lông tuyến bã và mào thượng bì phẳng nên tạo hình ảnh giả mạng lưới (pseudonetwork). Để phát hiện sớm Lentigo maligna (u hắc tố tại chỗ vùng mặt phơi nắng), bác sĩ tìm kiếm 4 dấu hiệu kinh điển quanh lỗ nang lông: chấm xám quanh nang lông (annular-granular pattern), cấu trúc thoi bất đối xứng quanh lỗ lông (asymmetric pigmented follicular openings), hình thoi (rhomboidal structures) và xóa mờ lỗ nang lông."
+          },
+          {
+            "type": "image",
+            "file": "img_340.jpg",
+            "width": 605,
+            "height": 456,
+            "figureCode": "Hình 8.1",
+            "caption": "U hắc tố giường móng (melanonychia dọc) với các đường sắc tố không đều về độ dày/màu sắc và dấu hiệu Hutchinson."
           }
         ]
       },
@@ -681,6 +745,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "U máu anh đào biểu hiện trên soi da bằng các hồ mạch máu màu đỏ tươi hoặc tím (red lacunae) ngăn cách bởi vách sợi trắng. Khi một u máu bị chấn thương và hình thành huyết khối bên trong, một phần hoặc toàn bộ hồ máu chuyển màu đen tuyền; tuy nhiên việc quan sát thấy các hồ đỏ kế cận ở rìa giúp loại trừ ngay u hắc tố."
+          },
+          {
+            "type": "image",
+            "file": "img_246.jpg",
+            "width": 658,
+            "height": 495,
+            "figureCode": "Hình 9.1",
+            "caption": "U máu anh đào (Cherry angioma) với các hồ mạch máu đỏ–tím giới hạn sắc nét ngăn cách bởi vách sợi trắng."
           }
         ]
       },
@@ -741,6 +813,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Tuyệt đối không đốt laser CO2 hoặc áp lạnh phá hủy các tổn thương sắc tố chưa có chẩn đoán lành tính chắc chắn vì sẽ làm mất mô bệnh học và che lấp u hắc tố tái phát."
+          },
+          {
+            "type": "image",
+            "file": "img_335.jpg",
+            "width": 600,
+            "height": 452,
+            "figureCode": "Hình 10.1",
+            "caption": "Xuất huyết dưới móng lành tính với đám màu đỏ thẫm–đen đồng nhất cần phân biệt với u hắc tố để tránh cắt bỏ nhầm."
           }
         ]
       },

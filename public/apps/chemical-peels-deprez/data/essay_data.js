@@ -89,11 +89,11 @@ window.ESSAY_DATA = [
     "prompt": "Giải thích vì sao thuật ngữ 'TCA 50%' có thể gây nhầm lẫn nguy hiểm trong thực hành quốc tế giữa các cách pha m/m, m/v và m+100ml. Trình bày các cấp độ sương trắng (frosting) giúp bác sĩ kiểm soát độ sâu peel TCA.",
     "rubricItems": [
       {
-        "point": 3.0,
+        "point": 3,
         "criteria": "Nêu chính xác số gam TCA/100 ml ở mức '50%': m/m = 63,3 g; m/v = 50 g; m+100ml = 38,75 g (và hệ quả pha loãng bằng cách thêm 100 ml nước)."
       },
       {
-        "point": 2.0,
+        "point": 2,
         "criteria": "Giải thích rủi ro lâm sàng khi bác sĩ và dược sĩ dùng khác hệ quy chiếu (quá liều gây bỏng sâu hoặc dưới liều mất hiệu quả)."
       },
       {
@@ -268,5 +268,32 @@ window.ESSAY_DATA = [
       }
     ],
     "modelAnswer": "Mỗi phương pháp chỉ giải quyết một tầng cấu trúc: căng da mặt kéo mô chảy xệ cổ/má nhưng không cải thiện chất lượng bề mặt hay nếp nhăn môi; botulinum toxin thư giãn cơ gây nếp nhăn động nhưng tác dụng hạn chế nếu dùng đơn độc; filler bù thể tích ở vùng teo mô nặng (như má lõm) mà peel không làm đầy được; ngược lại chỉ peel hóa học mới tái tạo chất lượng bề mặt da và xóa nếp nhăn tĩnh mịn/sâu. Phối hợp botulinum trước peel giúp bề mặt da tĩnh phẳng để collagen tái tạo đẹp hơn, và phối hợp phenol + mài mòn kim cương tối ưu hóa điều trị sẹo mụn sâu."
+  },
+  {
+    "id": "essay_11",
+    "chapter": 6,
+    "type": "Thực hành Lâm sàng",
+    "title": "So sánh Peel Trung bình Chuẩn hóa (Unideep®) với Phối hợp Dung dịch Jessner + TCA và Thuốc mỡ Unna",
+    "pageRef": "Chương 23–25 (tr.177–206)",
+    "prompt": "Phân tích ưu điểm về kiểm soát độ sâu của công thức Unideep® so với phối hợp cổ điển Jessner + TCA 25%, đồng thời nêu nguyên tắc bào chế và sử dụng an toàn thuốc mỡ Unna chứa resorcinol.",
+    "rubricItems": [
+      {
+        "criteria": "Nêu đúng độ sâu mục tiêu của Unideep® (trung bì nhú) và vai trò công thức chuẩn hóa kèm mặt nạ sau peel.",
+        "point": 2.5
+      },
+      {
+        "criteria": "Giải thích vì sao phối hợp Jessner 4–8 lớp + TCA 25% khó kiểm soát độ sâu đồng đều cho người mới thực hành.",
+        "point": 2.5
+      },
+      {
+        "criteria": "Trình bày lưu ý bào chế thuốc mỡ Unna chứa resorcinol 30–40%: dễ oxy hóa nên phải pha mới và nghiền mịn tinh thể.",
+        "point": 2.5
+      },
+      {
+        "criteria": "Nêu khoảng cách lặp lại Unideep® (4 tuần trên ngực) và theo dõi dự phòng PIH bằng chống nắng + ức chế tyrosinase.",
+        "point": 2.5
+      }
+    ],
+    "modelAnswer": "1. Unideep® là hệ thống peel TCA trung bình chuẩn hóa tác động đến trung bì nhú, đi kèm mặt nạ sau peel giúp kiểm soát phản ứng viêm đồng đều.\n2. Phối hợp Jessner + TCA 25% làm phá vỡ hàng rào lớp sừng không đồng nhất trước đó, khiến TCA dễ thấm sâu khó lường.\n3. Thuốc mỡ Unna (resorcinol 30–40%) oxy hóa rất nhanh nên phải dùng hỗn hợp mới pha và nghiền mịn tinh thể trước khi trộn.\n4. Cần chuẩn bị da ức chế tyrosinase 3–4 tuần trước peel và chống nắng SPF 50+ sau peel; trên vùng ngực lặp lại mỗi 4 tuần."
   }
 ];

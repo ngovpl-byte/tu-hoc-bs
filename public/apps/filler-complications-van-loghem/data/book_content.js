@@ -21,16 +21,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Phòng ngừa biến chứng luôn hiệu quả và ít tốn kém hơn xử trí biến chứng."
-          },
-          {
-            "type": "image",
-            "file": "img_001.jpg",
-            "width": 927,
-            "height": 1200,
-            "figureCode": "Hình 1.1",
-            "caption": "Phân tầng biến chứng chất làm đầy theo thời gian khởi phát sau thủ thuật.",
-            "chapter": "1",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
           }
         ]
       },
@@ -79,16 +69,6 @@ window.BOOK_CHAPTERS = [
                 "Giảm tắc mạch và nhiễm trùng bề mặt da"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_002.jpg",
-            "width": 830,
-            "height": 470,
-            "figureCode": "Hình 1.2",
-            "caption": "Mô hình bộ ba phòng ngừa biến chứng: Bệnh nhân – Sản phẩm – Kỹ thuật thủ thuật.",
-            "chapter": "1",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
           }
         ]
       },
@@ -139,13 +119,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_004.jpg",
-            "width": 927,
-            "height": 1200,
+            "file": "img_002.jpg",
+            "width": 830,
+            "height": 470,
             "figureCode": "Hình 2.1",
-            "caption": "Mạng lưới thông nối giữa động mạch mặt (cảnh ngoài) và động mạch mắt (cảnh trong).",
-            "chapter": "2",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Sơ đồ giải phẫu hệ thống động mạch vùng mặt và hướng dòng chảy máu trên mặt phẳng chính diện và nghiêng."
           }
         ]
       },
@@ -198,13 +176,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_005.jpg",
-            "width": 589,
-            "height": 893,
+            "file": "img_003.jpg",
+            "width": 831,
+            "height": 471,
             "figureCode": "Hình 2.2",
-            "caption": "Bản đồ các vùng nguy cơ mạch máu cao và mặt phẳng tiêm an toàn trên khuôn mặt.",
-            "chapter": "2",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Kỹ thuật dùng hai ngón tay ép chặn tạm thời nhánh động mạch góc mũi khi tiêm cannula sống mũi."
           }
         ]
       },
@@ -255,13 +231,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_007.jpg",
-            "width": 648,
-            "height": 315,
+            "file": "img_005.jpg",
+            "width": 589,
+            "height": 893,
             "figureCode": "Hình 3.1",
-            "caption": "Phân biệt bầm tím thông thường sau tiêm với ban tím dạng lưới do thiếu máu tắc mạch.",
-            "chapter": "3",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Cặn CaHA đặt quá nông vùng rãnh lệ (1, 2) và cải thiện sau xử trí bằng laser phân đoạn (3)."
           }
         ]
       },
@@ -306,16 +280,6 @@ window.BOOK_CHAPTERS = [
                 "Chống nắng phổ rộng + kem ức chế tyrosinase / laser 1064 nm nhẹ"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_008.jpg",
-            "width": 636,
-            "height": 431,
-            "figureCode": "Hình 3.2",
-            "caption": "Hiệu ứng ánh xanh Tyndall tại vùng rãnh lệ do đặt chất làm đầy quá nông.",
-            "chapter": "3",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
           }
         ]
       },
@@ -366,13 +330,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_010.jpg",
-            "width": 395,
-            "height": 227,
+            "file": "img_006.jpg",
+            "width": 956,
+            "height": 434,
             "figureCode": "Hình 4.1",
-            "caption": "Phân biệt phù sinh lý thoáng qua, phù mạch dị ứng và phù bạch huyết gò má.",
-            "chapter": "4",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Diễn biến phù nề vùng gò má (malar edema) sau tiêm rãnh lệ và quá trình hồi phục sau xử trí."
           }
         ]
       },
@@ -417,16 +379,6 @@ window.BOOK_CHAPTERS = [
                 "Hòa tan hoàn toàn khối HA chèn ép bằng Hyaluronidase; tránh tiêm dặm thêm"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_011.jpg",
-            "width": 395,
-            "height": 226,
-            "figureCode": "Hình 4.2",
-            "caption": "Vị trí dây chằng giữ ổ mắt – gò má liên quan đến biến chứng phù bạch huyết gò má.",
-            "chapter": "4",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
           }
         ]
       },
@@ -474,16 +426,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Màng sinh học (Biofilm) là quần thể vi khuẩn bám chặt trên bề mặt khối filler, tự bọc trong lớp chất nền polysaccharide kháng lại cả kháng sinh lẫn hệ miễn dịch, gây ra các đợt sưng đỏ tái đi tái lại hàng tháng đến hàng năm sau tiêm."
-          },
-          {
-            "type": "image",
-            "file": "img_013.jpg",
-            "width": 677,
-            "height": 331,
-            "figureCode": "Hình 5.1",
-            "caption": "Cơ chế hình thành màng sinh học (Biofilm) trên bề mặt chất làm đầy và phản ứng viêm tái diễn.",
-            "chapter": "5",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
           }
         ]
       },
@@ -528,16 +470,6 @@ window.BOOK_CHAPTERS = [
                 "Valacyclovir 500 mg x 2 lần/ngày hoặc 2 g x 2 lần trong 1 ngày"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_014.jpg",
-            "width": 676,
-            "height": 331,
-            "figureCode": "Hình 5.2",
-            "caption": "Phân biệt bùng phát Herpes môi, áp-xe cấp tính và nốt viêm do màng sinh học.",
-            "chapter": "5",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
           }
         ]
       },
@@ -588,13 +520,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_016.jpg",
-            "width": 701,
-            "height": 398,
+            "file": "img_007.jpg",
+            "width": 648,
+            "height": 315,
             "figureCode": "Hình 6.1",
-            "caption": "Sơ đồ phân biệt và tiếp cận xử trí nốt không viêm và nốt viêm muộn.",
-            "chapter": "6",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Biểu hiện lâm sàng sưng nề và nốt viêm muộn vùng mặt đáp ứng viêm muộn (LIRS) qua các giai đoạn."
           }
         ]
       },
@@ -639,16 +569,6 @@ window.BOOK_CHAPTERS = [
                 "Kháng sinh kép + Hyaluronidase (nếu HA) ± tiêm TAC/5-FU nội tổn thương khi đã loại trừ nhiễm trùng"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_017.jpg",
-            "width": 703,
-            "height": 436,
-            "figureCode": "Hình 6.2",
-            "caption": "Biểu hiện lâm sàng hội chứng đáp ứng viêm muộn (LIRS) bùng phát sau nhiễm virus.",
-            "chapter": "6",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
           }
         ]
       },
@@ -699,13 +619,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_019.jpg",
-            "width": 443,
-            "height": 252,
+            "file": "img_008.jpg",
+            "width": 636,
+            "height": 431,
             "figureCode": "Hình 7.1",
-            "caption": "Diễn biến lâm sàng từng giai đoạn của tắc mạch da từ thiếu máu đến mụn mủ vô khuẩn và hoại tử.",
-            "chapter": "7",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Dấu hiệu thiếu máu cục bộ môi trên (mảng tím tái ranh giới rõ) dễ nhầm với bầm tím thông thường."
           }
         ]
       },
@@ -758,13 +676,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_020.jpg",
-            "width": 831,
-            "height": 450,
+            "file": "img_009.jpg",
+            "width": 727,
+            "height": 961,
             "figureCode": "Hình 7.2",
-            "caption": "Phác đồ cấp cứu tiêm ngập Hyaluronidase liều cao theo chu kỳ mỗi giờ khi tắc mạch.",
-            "chapter": "7",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Diễn tiến 4 giai đoạn tắc động mạch mặt từ mảng tái nhợt/mạng tím (1) đến mụn mủ, đóng vảy và hoại tử da (2–4)."
           }
         ]
       },
@@ -785,6 +701,46 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Mụn mủ vô khuẩn xuất hiện sau tiêm filler 48–72 giờ tại vùng cánh mũi, rãnh mũi má hoặc trán là dấu hiệu kinh điển của TẮC MẠCH chứ KHÔNG phải Herpes hay nhiễm trùng thông thường."
+          },
+          {
+            "type": "image",
+            "file": "img_010.jpg",
+            "width": 395,
+            "height": 227,
+            "figureCode": "Hình 7.3",
+            "caption": "Thiếu máu cục bộ cấp tính vùng rãnh mũi má và môi trên ngay sau tiêm chất làm đầy (1)."
+          },
+          {
+            "type": "image",
+            "file": "img_011.jpg",
+            "width": 395,
+            "height": 226,
+            "figureCode": "Hình 7.4",
+            "caption": "Mảng tím tái hình lưới (livedo reticularis) lan rộng vùng môi trên và cánh mũi trong tắc mạch ngoại biên (2)."
+          },
+          {
+            "type": "image",
+            "file": "img_013.jpg",
+            "width": 677,
+            "height": 331,
+            "figureCode": "Hình 7.5",
+            "caption": "So sánh giai đoạn thiếu máu sớm (1) và mảng tím tái tiến triển vùng nhân trung – môi trên (2)."
+          },
+          {
+            "type": "image",
+            "file": "img_014.jpg",
+            "width": 676,
+            "height": 331,
+            "figureCode": "Hình 7.6",
+            "caption": "Tổn thương trợt loét đóng vảy tại viền môi trên (3) hồi phục hoàn toàn không để lại sẹo sau xử trí (4)."
+          },
+          {
+            "type": "image",
+            "file": "img_017.jpg",
+            "width": 703,
+            "height": 436,
+            "figureCode": "Hình 7.7",
+            "caption": "Tắc mạch vùng rãnh mũi má và cánh mũi (trái) hồi phục hoàn toàn nhờ phác đồ xử trí tích cực (phải)."
           }
         ]
       }
@@ -815,13 +771,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_022.jpg",
-            "width": 458,
-            "height": 884,
+            "file": "img_016.jpg",
+            "width": 701,
+            "height": 398,
             "figureCode": "Hình 8.1",
-            "caption": "Cơ chế tắc động mạch trung tâm võng mạc ngược dòng từ các nhánh động mạch vùng mặt.",
-            "chapter": "8",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Mô phỏng kỹ thuật kiểm tra và xử trí tối khẩn cấp khi bệnh nhân có dấu hiệu mất thị lực cấp tính."
           }
         ]
       },
@@ -874,13 +828,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_023.jpg",
-            "width": 741,
-            "height": 549,
+            "file": "img_018.jpg",
+            "width": 442,
+            "height": 252,
             "figureCode": "Hình 8.2",
-            "caption": "Quy trình phối hợp xử trí tối khẩn tại phòng khám khi bệnh nhân mất thị lực sau tiêm filler.",
-            "chapter": "8",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Mô phỏng tư thế tiêm vùng gian mày nguy cơ cao đòi hỏi kiểm soát áp lực bơm và thể tích siêu nhỏ."
           }
         ]
       },
@@ -901,6 +853,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Mỗi phòng khám tiêm filler phải dán sẵn số điện thoại đường dây nóng của bác sĩ Nhãn khoa/Khoa Cấp cứu gần nhất và có sẵn thuốc hạ nhãn áp (Acetazolamide, Timolol) trong hộp cấp cứu."
+          },
+          {
+            "type": "image",
+            "file": "img_019.jpg",
+            "width": 443,
+            "height": 252,
+            "figureCode": "Hình 8.3",
+            "caption": "Kỹ thuật xoa bóp nhãn cầu cấp cứu ấn nhẹ qua mi mắt nhắm để hạ nhãn áp và đẩy cục tắc xuống hạ lưu."
           }
         ]
       }
@@ -931,13 +891,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_025.jpg",
-            "width": 738,
-            "height": 478,
+            "file": "img_020.jpg",
+            "width": 831,
+            "height": 450,
             "figureCode": "Hình 9.1",
-            "caption": "Cơ chế kích thích tăng sinh collagen quanh vi hạt PLLA theo thời gian.",
-            "chapter": "9",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Các nốt sần PLLA vùng má nổi rõ hơn khi quan sát dưới nguồn ánh sáng chiếu xiên (oblique lighting)."
           }
         ]
       },
@@ -977,16 +935,6 @@ window.BOOK_CHAPTERS = [
                 "Tiêm nội tổn thương hỗn hợp 5-FU + Triamcinolone (TAC) + Lidocaine; cân nhắc phẫu thuật nếu cứng kháng trị"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_026.jpg",
-            "width": 952,
-            "height": 758,
-            "figureCode": "Hình 9.2",
-            "caption": "Kỹ thuật pha loãng đủ thể tích và tiêm rải quạt đều PLLA tránh vón cục.",
-            "chapter": "9",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
           }
         ]
       },
@@ -1037,13 +985,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_028.jpg",
-            "width": 808,
-            "height": 398,
+            "file": "img_022.jpg",
+            "width": 458,
+            "height": 884,
             "figureCode": "Hình 10.1",
-            "caption": "Biến chứng u hạt dị vật và di chuyển khối chất làm đầy không tiêu nhiều năm sau tiêm.",
-            "chapter": "10",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Ảnh ghép 4 lát cắt mô bệnh học nhuộm H&E minh họa phản ứng u hạt dị vật (GFBR) từ Độ I đến Độ IV."
           }
         ]
       },
@@ -1088,16 +1034,6 @@ window.BOOK_CHAPTERS = [
                 "Tránh cắt mù vùng dây thần kinh mặt"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_029.jpg",
-            "width": 808,
-            "height": 398,
-            "figureCode": "Hình 10.2",
-            "caption": "Tiếp cận đa mô thức xử trí u hạt dị vật do chất làm đầy không tiêu.",
-            "chapter": "10",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
           }
         ]
       },
@@ -1148,13 +1084,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_031.jpg",
-            "width": 297,
-            "height": 442,
+            "file": "img_023.jpg",
+            "width": 741,
+            "height": 549,
             "figureCode": "Hình 11.1",
-            "caption": "Hình ảnh siêu âm phân biệt Axit Hyaluronic (trống âm) với Silicone (hiệu ứng bão tuyết).",
-            "chapter": "11",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Hình ảnh siêu âm B-mode tần số cao cho thấy các ổ filler HA giảm/không phản âm nằm phía trên nền xương."
           }
         ]
       },
@@ -1202,13 +1136,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_032.jpg",
-            "width": 295,
-            "height": 385,
+            "file": "img_024.jpg",
+            "width": 741,
+            "height": 637,
             "figureCode": "Hình 11.2",
-            "caption": "Kỹ thuật tiêm Hyaluronidase dưới hướng dẫn siêu âm trực tiếp vào ổ filler biến chứng.",
-            "chapter": "11",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Hình ảnh siêu âm cho thấy dải tăng âm kèm bóng cản âm phía sau đặc trưng của chất làm đầy CaHA."
           }
         ]
       },
@@ -1229,6 +1161,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Siêu âm Doppler màu là công cụ tốt nhất để xác nhận lại dòng chảy động mạch đã tái thông hay chưa sau khi tiêm cấp cứu Hyaluronidase."
+          },
+          {
+            "type": "image",
+            "file": "img_025.jpg",
+            "width": 738,
+            "height": 478,
+            "figureCode": "Hình 11.3",
+            "caption": "Siêu âm Doppler màu xác định động mạch mặt (tín hiệu đỏ-xanh) chạy sát bên cạnh khối filler giảm âm."
           }
         ]
       }
@@ -1255,13 +1195,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_034.jpg",
-            "width": 195,
-            "height": 195,
+            "file": "img_026.jpg",
+            "width": 952,
+            "height": 758,
             "figureCode": "Hình 12.1",
-            "caption": "Danh mục trang bị hộp cấp cứu biến chứng chất làm đầy tiêu chuẩn tại phòng khám.",
-            "chapter": "12",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Đường cong phổ hấp thụ ánh sáng của các chromophore chính (nước, melanin, hemoglobin, collagen) theo bước sóng."
           }
         ]
       },
@@ -1309,13 +1247,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_035.jpg",
-            "width": 194,
-            "height": 194,
+            "file": "img_027.jpg",
+            "width": 955,
+            "height": 436,
             "figureCode": "Hình 12.2",
-            "caption": "Quy trình pha loãng và định liều Hyaluronidase theo từng tình huống lâm sàng.",
-            "chapter": "12",
-            "source": "Biến chứng Chất làm đầy Mô mềm — Jani van Loghem"
+            "caption": "Phổ bước sóng các loại laser y tế từ tia cực tím (Excimer) đến ánh sáng nhìn thấy (KTP) và hồng ngoại (Nd:YAG, CO2)."
           }
         ]
       },
@@ -1336,6 +1272,22 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Kiểm tra hạn sử dụng của các lọ Hyaluronidase và Epinephrine trong hộp cấp cứu mỗi 3 tháng một lần để đảm bảo thuốc luôn còn hiệu lực tối đa."
+          },
+          {
+            "type": "image",
+            "file": "img_028.jpg",
+            "width": 808,
+            "height": 398,
+            "figureCode": "Hình 12.3",
+            "caption": "Quy trình chụp cộng hưởng từ mạch máu không cản quang (MRA 3D) lập bản đồ động mạch vùng mặt (1, 2)."
+          },
+          {
+            "type": "image",
+            "file": "img_029.jpg",
+            "width": 808,
+            "height": 398,
+            "figureCode": "Hình 12.4",
+            "caption": "Hiển thị lưới 3D mạch máu mặt bằng công nghệ thực tế tăng cường (Augmented Anatomy) hỗ trợ tiêm an toàn (3, 4)."
           }
         ]
       }

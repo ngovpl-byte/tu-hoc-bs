@@ -1,0 +1,138 @@
+[
+  {
+    "file": "img_001.jpg",
+    "chapter": "1",
+    "figureCode": "Hình 1.1",
+    "width": 665,
+    "height": 500,
+    "caption": "U hắc tố đạt 3/3 điểm trên Danh sách kiểm tra 3 điểm: bất đối xứng rõ, mạng lưới không điển hình (vòng tròn) và cấu trúc xanh trắng (*)."
+  },
+  {
+    "file": "img_003.jpg",
+    "chapter": "1",
+    "figureCode": "Hình 1.2",
+    "width": 667,
+    "height": 503,
+    "caption": "Nốt ruồi lành tính (0–1 điểm): mạng lưới sắc tố nâu đều đặn, nhạt dần ra ngoại vi, không có cấu trúc xanh trắng."
+  },
+  {
+    "file": "img_016.jpg",
+    "chapter": "2",
+    "figureCode": "Hình 2.1",
+    "width": 666,
+    "height": 501,
+    "caption": "Tổn thương sắc tố nghi ngờ (≥ 2 điểm) với vùng tăng sắc tố đen xanh lệch tâm (vòng tròn trắng) và bất đối xứng cấu trúc."
+  },
+  {
+    "file": "img_262.jpg",
+    "chapter": "2",
+    "figureCode": "Hình 2.2",
+    "width": 591,
+    "height": 445,
+    "caption": "Nốt ruồi Reed / Spitz sắc tố với mẫu sao băng (starburst) đối xứng 360° gồm các vệt tua rua tỏa đều ra ngoại vi."
+  },
+  {
+    "file": "img_033.jpg",
+    "chapter": "3",
+    "figureCode": "Hình 3.1",
+    "width": 665,
+    "height": 500,
+    "caption": "U hắc tố thoái triển với vùng trung tâm trắng xám kèm chấm hạt tiêu (*) và vệt rìa bất đối xứng (mũi tên)."
+  },
+  {
+    "file": "img_008.jpg",
+    "chapter": "4",
+    "figureCode": "Hình 4.1",
+    "width": 665,
+    "height": 501,
+    "caption": "Nốt ruồi Clark lành tính vùng vai với ổ tăng sắc tố nhỏ ở trung tâm (vòng tròn), không có mạng lưới không điển hình lan rộng."
+  },
+  {
+    "file": "img_011.jpg",
+    "chapter": "4",
+    "figureCode": "Hình 4.2",
+    "width": 665,
+    "height": 446,
+    "caption": "Nốt ruồi mạng lưới điển hình lành tính với đường lưới nâu đều đặn và đỉnh nhú sáng."
+  },
+  {
+    "file": "img_284.jpg",
+    "chapter": "4",
+    "figureCode": "Hình 4.3",
+    "width": 676,
+    "height": 484,
+    "caption": "Nốt ruồi xanh lành tính (Blue nevus) với vùng sắc tố màu xanh thép đồng nhất lan tỏa toàn bộ tổn thương."
+  },
+  {
+    "file": "img_005.jpg",
+    "chapter": "5",
+    "figureCode": "Hình 5.1",
+    "width": 665,
+    "height": 501,
+    "caption": "U hắc tố lan nông bất đối xứng với vùng trắng sẹo thoái triển (mũi tên), mạng lưới không điển hình và chấm sắc tố (vòng tròn)."
+  },
+  {
+    "file": "img_221.jpg",
+    "chapter": "6",
+    "figureCode": "Hình 6.1",
+    "width": 667,
+    "height": 450,
+    "caption": "Dày sừng tiết bã lành tính với nhiều nang giả milia sáng (mũi tên đen) và lỗ mở giống nhân mụn (mũi tên trắng)."
+  },
+  {
+    "file": "img_255.jpg",
+    "chapter": "6",
+    "figureCode": "Hình 6.2",
+    "width": 667,
+    "height": 450,
+    "caption": "U xơ da (Dermatofibroma) kinh điển với mảng trắng sẹo ở trung tâm (*) bao quanh bởi vòng mạng lưới sắc tố nâu mảnh (mũi tên)."
+  },
+  {
+    "file": "img_015.jpg",
+    "chapter": "7",
+    "figureCode": "Hình 7.1",
+    "width": 665,
+    "height": 500,
+    "caption": "Ung thư biểu mô tế bào đáy (BCC) dạng nốt với mạch máu phân nhánh sắc nét hình cây và ổ sắc tố xanh xám (mũi tên)."
+  },
+  {
+    "file": "img_026.jpg",
+    "chapter": "7",
+    "figureCode": "Hình 7.2",
+    "width": 665,
+    "height": 477,
+    "caption": "BCC sắc tố với các ổ hình trứng xanh xám lớn (*) và cấu trúc sắc tố ngoại vi."
+  },
+  {
+    "file": "img_357.jpg",
+    "chapter": "7",
+    "figureCode": "Hình 7.3",
+    "width": 658,
+    "height": 495,
+    "caption": "Bệnh Bowen (SCC tại chỗ): mảng hồng đóng vảy không đều kèm các cụm mạch máu cuộn cầu thận."
+  },
+  {
+    "file": "img_340.jpg",
+    "chapter": "8",
+    "figureCode": "Hình 8.1",
+    "width": 605,
+    "height": 456,
+    "caption": "U hắc tố giường móng (melanonychia dọc) với các đường sắc tố không đều về độ dày/màu sắc và dấu hiệu Hutchinson."
+  },
+  {
+    "file": "img_246.jpg",
+    "chapter": "9",
+    "figureCode": "Hình 9.1",
+    "width": 658,
+    "height": 495,
+    "caption": "U máu anh đào (Cherry angioma) với các hồ mạch máu đỏ–tím giới hạn sắc nét ngăn cách bởi vách sợi trắng."
+  },
+  {
+    "file": "img_335.jpg",
+    "chapter": "10",
+    "figureCode": "Hình 10.1",
+    "width": 600,
+    "height": 452,
+    "caption": "Xuất huyết dưới móng lành tính với đám màu đỏ thẫm–đen đồng nhất cần phân biệt với u hắc tố để tránh cắt bỏ nhầm."
+  }
+]

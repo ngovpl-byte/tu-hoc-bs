@@ -1,353 +1,146 @@
 [
   {
-    "file": "img_001.jpg",
-    "width": 1025,
-    "height": 636,
+    "file": "img_003.jpg",
     "chapter": "1",
     "figureCode": "Hình 1.1",
-    "caption": "Cấu trúc mạng lưới liên kết chéo của chất làm đầy Axit Hyaluronic.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "caption": "Cơ chế tác dụng của độc tố botulinum cắt phức hợp SNARE tại khớp thần kinh cơ."
   },
   {
-    "file": "img_002.jpg",
-    "width": 1025,
-    "height": 639,
+    "file": "img_013.jpg",
     "chapter": "1",
     "figureCode": "Hình 1.2",
-    "caption": "Đối chiếu đặc tính lưu biến học của các dòng filler cho từng tầng giải phẫu khuôn mặt.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "caption": "Ảnh hưởng của mô-đun đàn hồi G' thấp và cao đến biến dạng và phục hồi hình dạng gel HA."
   },
   {
-    "file": "img_023.jpg",
-    "width": 1025,
-    "height": 483,
+    "file": "img_029.jpg",
     "chapter": "2",
     "figureCode": "Hình 2.1",
-    "caption": "Sơ đồ 5 tầng giải phẫu khuôn mặt và đường đi của các động mạch chính.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_024.jpg",
-    "width": 829,
-    "height": 395,
-    "chapter": "2",
-    "figureCode": "Hình 2.2",
-    "caption": "Thay đổi tiêu xương và teo khoang mỡ theo tuổi tác trên khuôn mặt.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_045.jpg",
-    "width": 334,
-    "height": 301,
-    "chapter": "3",
-    "figureCode": "Hình 3.1",
-    "caption": "Quy trình sát khuẩn chuẩn bị vùng tiêm và đánh dấu mốc giải phẫu.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_046.jpg",
-    "width": 406,
-    "height": 301,
-    "chapter": "3",
-    "figureCode": "Hình 3.2",
-    "caption": "Minh họa kỹ thuật tiêm bolus sát màng xương bằng kim nhọn và rải quạt bằng cannula.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_067.jpg",
-    "width": 408,
-    "height": 375,
-    "chapter": "4",
-    "figureCode": "Hình 4.1",
-    "caption": "Xác định điểm tiêm an toàn sát xương vùng thái dương theo nguyên tắc One-up, One-over.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_068.jpg",
-    "width": 1025,
-    "height": 555,
-    "chapter": "4",
-    "figureCode": "Hình 4.2",
-    "caption": "Mối liên hệ giải phẫu giữa động mạch vùng trán – gian mày với hệ động mạch mắt.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_089.jpg",
-    "width": 398,
-    "height": 352,
-    "chapter": "5",
-    "figureCode": "Hình 5.1",
-    "caption": "Trình tự nâng đỡ vùng gò má ngoài – giữa trước khi điều chỉnh tinh rãnh lệ.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_090.jpg",
-    "width": 1025,
-    "height": 534,
-    "chapter": "5",
-    "figureCode": "Hình 5.2",
-    "caption": "Định vị giải phẫu động mạch góc – động mạch mặt tại hố lê và sống mũi.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_111.jpg",
-    "width": 209,
-    "height": 157,
-    "chapter": "6",
-    "figureCode": "Hình 6.1",
-    "caption": "Đánh giá tỷ lệ môi, độ nhô cằm và đường đi của động mạch môi trên – dưới.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_112.jpg",
-    "width": 324,
-    "height": 382,
-    "chapter": "6",
-    "figureCode": "Hình 6.2",
-    "caption": "Kỹ thuật dùng cannula rải filler trẻ hóa vùng đường viền hàm và mu bàn tay.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_133.jpg",
-    "width": 1025,
-    "height": 551,
-    "chapter": "7",
-    "figureCode": "Hình 7.1",
-    "caption": "Hình ảnh mạng lưới tím tái (livedo) và các bước xử trí cấp cứu tắc mạch bằng Hyaluronidase.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_134.jpg",
-    "width": 380,
-    "height": 294,
-    "chapter": "7",
-    "figureCode": "Hình 7.2",
-    "caption": "Phân biệt hiệu ứng Tyndall nông và nốt phản ứng viêm muộn sau tiêm chất làm đầy.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_155.jpg",
-    "width": 1025,
-    "height": 639,
-    "chapter": "8",
-    "figureCode": "Hình 8.1",
-    "caption": "Phân bố các cơ nâng và cơ hạ cung mày vùng mặt trên trong điều trị Botulinum toxin.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_156.jpg",
-    "width": 408,
-    "height": 273,
-    "chapter": "8",
-    "figureCode": "Hình 8.2",
-    "caption": "Sơ đồ điểm tiêm an toàn và vùng cấm vùng cau mày, trán và vết chân chim.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_177.jpg",
-    "width": 1025,
-    "height": 432,
-    "chapter": "9",
-    "figureCode": "Hình 9.1",
-    "caption": "Điểm tiêm nếp nhăn thỏ mũi và cơ hạ vách mũi nâng đầu mũi.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_178.jpg",
-    "width": 209,
-    "height": 157,
-    "chapter": "9",
-    "figureCode": "Hình 9.2",
-    "caption": "Xác định điểm Yonsei điều trị cười hở lợi và điểm tiêm vi lượng quanh môi.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_199.jpg",
-    "width": 1025,
-    "height": 497,
-    "chapter": "10",
-    "figureCode": "Hình 10.1",
-    "caption": "Vùng tam giác an toàn tiêm thon gọn cơ cắn tránh ảnh hưởng cơ cười.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_200.jpg",
-    "width": 831,
-    "height": 336,
-    "chapter": "10",
-    "figureCode": "Hình 10.2",
-    "caption": "Điểm tiêm cơ hạ góc miệng, cơ cằm và các dải cơ bám da cổ trong Nefertiti Lift.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_221.jpg",
-    "width": 1025,
-    "height": 490,
-    "chapter": "11",
-    "figureCode": "Hình 11.1",
-    "caption": "Phân biệt sụp cung mày và sụp mi thật sự kèm cơ chế tác động của thuốc nhỏ mắt kích thích cơ Müller.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_222.jpg",
-    "width": 209,
-    "height": 157,
-    "chapter": "11",
-    "figureCode": "Hình 11.2",
-    "caption": "So sánh vị trí điểm tiêm trán giữ dáng cung mày ngang ở nam giới.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_243.jpg",
-    "width": 1025,
-    "height": 657,
-    "chapter": "12",
-    "figureCode": "Hình 12.1",
-    "caption": "Kỹ thuật tiêm vi điểm trong bì Microbotox vùng chữ T và đường viền hàm.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_244.jpg",
-    "width": 645,
-    "height": 475,
-    "chapter": "12",
-    "figureCode": "Hình 12.2",
-    "caption": "Hiệu quả giảm đỏ bừng mặt và se khít lỗ chân lông sau liệu trình Microbotox.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_010.jpg",
-    "width": 892,
-    "height": 400,
-    "chapter": "2",
-    "figureCode": "Hình 2",
-    "caption": "Mạng lưới Mạch máu Quanh hốc mắt & Vùng Nguy hiểm Thần kinh VII",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_027.jpg",
-    "width": 757,
-    "height": 325,
-    "chapter": "3",
-    "figureCode": "Hình 3",
-    "caption": "Các Kỹ thuật Tiêm Filler Cơ bản & Phong bế Thần kinh Cảm giác",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "caption": "Phân bố các khoang mỡ vùng mặt và hệ thống dây chằng – vách ngăn phân định."
   },
   {
     "file": "img_062.jpg",
-    "width": 1025,
-    "height": 609,
-    "chapter": "4",
-    "figureCode": "Hình 4",
-    "caption": "Giải phẫu Lớp Vùng Thái dương & Chiến lược Tiêm Mặt trên",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "chapter": "2",
+    "figureCode": "Hình 2.2",
+    "caption": "Các góc thẩm mỹ khuôn mặt của Powell và Humphreys trên bình diện nghiêng."
   },
   {
-    "file": "img_084.jpg",
-    "width": 1025,
-    "height": 701,
+    "file": "img_010.jpg",
+    "chapter": "3",
+    "figureCode": "Hình 3.1",
+    "caption": "Bảng phân loại chất làm đầy da theo thời gian tác dụng (tạm thời, bán vĩnh viễn, vĩnh viễn)."
+  },
+  {
+    "file": "img_087.jpg",
+    "chapter": "3",
+    "figureCode": "Hình 3.2",
+    "caption": "Mặt cắt đứng ngang các lớp cân, khoang mỡ và mạch máu – thần kinh vùng thái dương."
+  },
+  {
+    "file": "img_027.jpg",
+    "chapter": "4",
+    "figureCode": "Hình 4.1",
+    "caption": "Giải phẫu cơ vòng mi mắt (phần trước sụn mi, trước vách ngăn, trước hốc mắt) và các cơ lân cận."
+  },
+  {
+    "file": "img_085.jpg",
+    "chapter": "4",
+    "figureCode": "Hình 4.2",
+    "caption": "Vùng da trán tái trắng nghi ngờ biến chứng tiêm nhầm vào động mạch trên ròng rọc."
+  },
+  {
+    "file": "img_113.jpg",
     "chapter": "5",
-    "figureCode": "Hình 5",
-    "caption": "Rãnh lệ, Nâng Má, Tạo hình Mũi & Rãnh Mũi Má",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "figureCode": "Hình 5.1",
+    "caption": "Đường kẻ Hinderer xác định điểm nhô tối ưu khi nâng gò má và vùng giữa mặt."
   },
   {
     "file": "img_110.jpg",
-    "width": 1025,
-    "height": 1014,
-    "chapter": "6",
-    "figureCode": "Hình 6",
-    "caption": "Tạo hình Môi, Cằm, Đường viền Hàm & Trẻ hóa Bàn tay",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "chapter": "5",
+    "figureCode": "Hình 5.2",
+    "caption": "Vết bầm tím vùng quanh mắt dưới sau khi tiêm chất làm đầy bằng kim sắc nhọn 27G."
   },
   {
     "file": "img_138.jpg",
-    "width": 859,
-    "height": 793,
+    "chapter": "6",
+    "figureCode": "Hình 6.1",
+    "caption": "Mốc giải phẫu tiêm tạo hình cằm nam – nữ và hình ảnh lâm sàng trước – sau điều trị."
+  },
+  {
+    "file": "img_142.jpg",
+    "chapter": "6",
+    "figureCode": "Hình 6.2",
+    "caption": "Phân vùng giải phẫu vùng hàm dưới gồm vùng cằm, vùng má và vùng cơ cắn."
+  },
+  {
+    "file": "img_168.jpg",
     "chapter": "7",
-    "figureCode": "Hình 7",
-    "caption": "Xử trí Biến chứng Filler, Tắc mạch & Liệu pháp Kết hợp",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "figureCode": "Hình 7.1",
+    "caption": "U hạt viêm hai bên vùng rãnh mũi má xuất hiện muộn sau tiêm chất làm đầy."
   },
   {
-    "file": "img_167.jpg",
-    "width": 1025,
-    "height": 483,
+    "file": "img_170.jpg",
+    "chapter": "7",
+    "figureCode": "Hình 7.2",
+    "caption": "Vùng da gian mày – trán tái trắng khu trú do nghi ngờ tắc nghẽn mạch máu."
+  },
+  {
+    "file": "img_188.jpg",
     "chapter": "8",
-    "figureCode": "Hình 8",
-    "caption": "Phân loại Hình thái Vết chân chim (CFL) & Lập bản đồ Điểm tiêm",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "figureCode": "Hình 8.1",
+    "caption": "Các điểm tiêm khuyến cáo điều trị nếp nhăn cau mày bảo vệ bờ trên hốc mắt."
   },
   {
-    "file": "img_185.jpg",
-    "width": 1025,
-    "height": 716,
+    "file": "img_192.jpg",
+    "chapter": "8",
+    "figureCode": "Hình 8.2",
+    "caption": "Phân bố điểm tiêm trán hình chữ V và hai điểm bên giúp hạn chế sụp hoặc nhếch đuôi mày."
+  },
+  {
+    "file": "img_212.jpg",
     "chapter": "9",
-    "figureCode": "Hình 9",
-    "caption": "Botulinum Vùng Giữa Mặt: Cơ Mũi, Bunny Lines & Cười hở lợi",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "figureCode": "Hình 9.1",
+    "caption": "Nếp nhăn ngang vùng gốc mũi và nếp nhăn thỏ do co thắt cơ mảnh khảnh và cơ mũi."
   },
   {
-    "file": "img_209.jpg",
-    "width": 1025,
-    "height": 288,
-    "chapter": "10",
-    "figureCode": "Hình 10",
-    "caption": "Cằm lúm, Dải cơ cổ Platysma, Nefertiti Lift & Phì đại Cơ cắn",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "file": "img_214.jpg",
+    "chapter": "9",
+    "figureCode": "Hình 9.2",
+    "caption": "Kỹ thuật tiêm độc tố botulinum (3–5 U) vào sống mũi điều trị nếp nhăn thỏ."
   },
   {
     "file": "img_237.jpg",
-    "width": 338,
-    "height": 308,
+    "chapter": "10",
+    "figureCode": "Hình 10.1",
+    "caption": "Các điểm tham chiếu góc 45°/30° từ modiolus khi tiêm độc tố botulinum vào cơ hạ góc miệng."
+  },
+  {
+    "file": "img_241.jpg",
+    "chapter": "10",
+    "figureCode": "Hình 10.2",
+    "caption": "Sơ đồ điểm tiêm 4 điểm và 3 điểm vào cơ cằm cải thiện tình trạng da cằm sần vỏ cam."
+  },
+  {
+    "file": "img_261.jpg",
     "chapter": "11",
-    "figureCode": "Hình 11",
-    "caption": "Xử trí Biến chứng Botulinum & Đặc thù Thẩm mỹ Nam giới",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "figureCode": "Hình 11.1",
+    "caption": "So sánh giải phẫu hộp sọ nam giới và nữ giới (gờ trên hốc mắt, hố mắt và xương hàm)."
   },
   {
-    "file": "img_260.jpg",
-    "width": 209,
-    "height": 157,
+    "file": "img_262.jpg",
+    "chapter": "11",
+    "figureCode": "Hình 11.2",
+    "caption": "Chiến lược tiêm 7 điểm vùng cau mày ở bệnh nhân nam có khối cơ cau mày khỏe."
+  },
+  {
+    "file": "img_001.jpg",
     "chapter": "12",
-    "figureCode": "Hình 12",
-    "caption": "Kỹ thuật Microbotox (Vi botox) & Kháng Độc tố Thần kinh",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "figureCode": "Hình 12.1",
+    "caption": "So sánh cấu trúc mô học da trẻ và da lão hóa (teo biểu bì, mất tổ chức sợi collagen)."
   },
   {
-    "file": "img_003.jpg",
-    "width": 1025,
-    "height": 909,
-    "chapter": "1",
-    "figureCode": "Hình 1",
-    "caption": "Hình ảnh lâm sàng biến chứng thẩm mỹ ở vùng dưới mắt (rãnh lệ) sau khi tiêm chất làm đầy axit hyaluronic.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_011.jpg",
-    "width": 191,
-    "height": 157,
-    "chapter": "2",
-    "figureCode": "Hình 2",
-    "caption": "Sơ đồ giải phẫu chi phối vận động các cơ biểu cảm vùng mặt đi xuyên qua tuyến mang tai.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_028.jpg",
-    "width": 1025,
-    "height": 638,
-    "chapter": "3",
-    "figureCode": "Hình 3",
-    "caption": "Hình minh họa 6 kỹ thuật rải chất làm đầy cơ bản (A–F) bằng ống tiêm trong thực hành thẩm mỹ.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
-  },
-  {
-    "file": "img_139.jpg",
-    "width": 1025,
-    "height": 458,
-    "chapter": "7",
-    "figureCode": "Hình 7",
-    "caption": "Ảnh chụp nghiệm pháp lâm sàng đánh giá hiệu quả trước và sau khi truyền độc tố botulinum hỗ trợ bằng laser phân đoạn ở lòng bàn tay.",
-    "source": "Thực hành Tiêm Thẩm mỹ — Rashmi Sarkar"
+    "file": "img_264.jpg",
+    "chapter": "12",
+    "figureCode": "Hình 12.2",
+    "caption": "Kết quả điều trị nếp nhăn ngang vùng trán bằng độc tố thần kinh ở bệnh nhân nam giới."
   }
 ]

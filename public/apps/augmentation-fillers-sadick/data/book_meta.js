@@ -6,7 +6,7 @@ window.BOOK_META = {
   "storageKey": "thbs_augmentation_fillers_sadick_v1",
   "exportFilename": "tien_do_augmentation_fillers_sadick.json",
   "unitLabelPlural": "10 Chương",
-  "disclaimerBanner": "",
+  "disclaimerBanner": "Tài liệu phục vụ học tập y khoa chuyên ngành Da liễu Thẩm mỹ; không thay thế đào tạo thực hành trực tiếp hoặc phác đồ cấp cứu tắc mạch tại cơ sở y tế.",
   "quickTopics": [
     {
       "label": "🧬 Lựa chọn Filler Lý tưởng",

@@ -31,7 +31,7 @@ window.ESSAY_DATA = [
     "chapter": "2",
     "type": "Ca lâm sàng",
     "title": "Chẩn đoán & Theo dõi Bệnh Ghẻ bằng Videodermoscopy ở Trẻ em",
-    "pageRef": "tr.11–14",
+    "pageRef": "tr.7–14",
     "prompt": "Một bé trai 5 tuổi có sẩn ngứa nhiều về đêm ở kẽ ngón tay và cổ tay, gia đình từ chối cạo da vì sợ đau. Trình bày dấu hiệu soi da ở độ phóng đại X10 và X400, ưu thế của VD và cách xử trí nếu trẻ vẫn ngứa sau điều trị 10 ngày.",
     "rubricItems": [
       {
@@ -167,7 +167,7 @@ window.ESSAY_DATA = [
     "type": "So sánh Chẩn đoán",
     "title": "Phân biệt Mô hình Mạch máu: Vảy nến, CCA, HPV & Dị dạng Tĩnh mạch",
     "pageRef": "tr.70–80",
-    "prompt": "So sánh mô hình mạch máu soi da của 4 nhóm tổn thương: vảy nến, u gai tế bào sáng (CCA), sùi mào gà HPV và dị dạng tĩnh mạch (loại 1 vs loại 2). Giải thích ý nghĩa tiên lượng laser xung nhuộm trong dị dạng tĩnh mạch.",
+    "prompt": "So sánh mô hình mạch máu soi da của 4 nhóm tổn thương: vảy nến, u gai tế bào sáng (CCA), sùi mào gà HPV và dị dạng mao mạch (loại 1 vs loại 2). Giải thích ý nghĩa tiên lượng laser xung nhuộm trong dị dạng mao mạch.",
     "rubricItems": [
       {
         "point": 2.5,
@@ -186,7 +186,7 @@ window.ESSAY_DATA = [
         "criteria": "Tiên lượng laser PDL: Loại 1 (V3, cổ, thân) đáp ứng tốt; Loại 2 (V2, tứ chi) kháng trị hơn và giúp xác định điểm dừng laser."
       }
     ],
-    "modelAnswer": "Dù cùng có thành phần mạch chấm, vảy nến phân bố đều khắp mảng, CCA xếp thành chuỗi ngọc trai, còn HPV xếp kiểu khảm. Trong dị dạng tĩnh mạch, soi da phân tầng mạch nông Loại 1 (đáp ứng tốt laser PDL) với mạch sâu Loại 2 (đáp ứng kém hơn), giúp tiên lượng và tối ưu hóa liệu trình laser."
+    "modelAnswer": "Dù cùng có thành phần mạch chấm, vảy nến phân bố đều khắp mảng, CCA xếp thành chuỗi ngọc trai, còn HPV xếp kiểu khảm. Trong dị dạng mao mạch, soi da phân tầng mạch nông Loại 1 (đáp ứng tốt laser PDL) với mạch sâu Loại 2 (đáp ứng kém hơn), giúp tiên lượng và tối ưu hóa liệu trình laser."
   },
   {
     "id": "essay_8",

@@ -17,7 +17,7 @@ window.GLOSSARY_DATA = [
   {
     "en": "Plantar Fat Pad Atrophy",
     "vi": "Teo đệm mỡ gan chân — làm giảm hấp thu lực và tăng đau gót/mũi chân",
-    "category": "Lão hóa"
+    "category": "Đánh giá & Bệnh lý Lâm sàng"
   },
   {
     "en": "Ankle-Brachial Index (ABI)",
@@ -32,7 +32,7 @@ window.GLOSSARY_DATA = [
   {
     "en": "Monofilament 10 g",
     "vi": "Sợi đơn 10 g chuẩn sàng lọc mất cảm giác bảo vệ ở bàn chân",
-    "category": "Thần kinh"
+    "category": "Đánh giá & Bệnh lý Lâm sàng"
   },
   {
     "en": "Paper Grip Test",
@@ -107,7 +107,7 @@ window.GLOSSARY_DATA = [
   {
     "en": "Bowen's Disease",
     "vi": "Bệnh Bowen — ung thư biểu mô tế bào vảy tại chỗ",
-    "category": "Ác tính"
+    "category": "Đánh giá & Bệnh lý Lâm sàng"
   },
   {
     "en": "Onychomycosis",
@@ -172,7 +172,7 @@ window.GLOSSARY_DATA = [
   {
     "en": "Offloading",
     "vi": "Giải áp lực cơ học — nguyên tắc sống còn giúp liền loét bàn chân",
-    "category": "Loét"
+    "category": "Loét, Chỉnh hình & Giày dép"
   },
   {
     "en": "Hallux Valgus",
@@ -232,11 +232,11 @@ window.GLOSSARY_DATA = [
   {
     "en": "Ankle-Foot Orthosis (AFO)",
     "vi": "Nẹp cổ chân – bàn chân hỗ trợ ổn định và cải thiện dáng đi",
-    "category": "Chỉnh hình"
+    "category": "Loét, Chỉnh hình & Giày dép"
   },
   {
     "en": "Heel Counter",
     "vi": "Phần gót giày — nên vững chắc để ổn định xương gót, phòng lật cổ chân",
-    "category": "Giày dép"
+    "category": "Loét, Chỉnh hình & Giày dép"
   }
 ];

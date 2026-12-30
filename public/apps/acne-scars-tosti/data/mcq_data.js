@@ -24,7 +24,7 @@ window.MCQ_DATA = [
     "question": "Đặc điểm lâm sàng nổi bật giúp nhận diện sẹo lượn sóng (rolling scar) khi thăm khám là gì?",
     "options": [
       "Miệng sẹo nhỏ dưới 1 mm như đầu kim",
-      "Rộng > 4–5 mm, bề mặt gợn sóng do dải xơ neo kéo lớp bì xuống và mờ đi khi kéo căng da",
+      "Rộng > 4–5 mm, gợn sóng và mờ khi kéo căng da",
       "Tổn thương gồ cao cứng màu đỏ tím lan vượt ranh giới",
       "Chỉ là dát thâm phẳng không có thay đổi bề mặt"
     ],
@@ -58,7 +58,7 @@ window.MCQ_DATA = [
       "Tăng sinh quá mức sợi elastin ở lớp sừng",
       "Tắc nghẽn tuyến mồ hôi đầu tiết",
       "Lắng đọng canxi trong biểu bì",
-      "Mất cân bằng giữa tăng hoạt động enzyme tiêu hủy chất nền (MMPs) và khả năng tổng hợp collagen bù trừ"
+      "Mất cân bằng giữa MMPs và tổng hợp collagen"
     ],
     "correctIndex": 3,
     "explanation": "Phản ứng viêm kéo dài kích hoạt mạnh các metalloproteinase (MMPs) phá hủy collagen trung bì vượt quá khả năng tái tạo của nguyên bào sợi."
@@ -88,7 +88,7 @@ window.MCQ_DATA = [
     "question": "Cơ chế tác dụng chính của gel hoặc miếng dán silicone y tế trong điều trị sớm sẹo phì đại sau mụn là gì?",
     "options": [
       "Bào mòn hóa học toàn bộ lớp trung bì",
-      "Khóa ẩm lớp sừng, điều hòa tín hiệu nguyên bào sợi và giảm tổng hợp collagen quá mức",
+      "Khóa ẩm lớp sừng, giảm tổng hợp collagen quá mức",
       "Làm đông tụ mạch máu sâu bằng nhiệt",
       "Kích thích tế bào hắc tố sản xuất melanin"
     ],
@@ -105,7 +105,7 @@ window.MCQ_DATA = [
     "options": [
       "Vì tretinoin làm tăng độ dày lớp sừng lên gấp đôi",
       "Vì tretinoin gây kháng thuốc gây tê lidocaine",
-      "Để tránh sự thấm thuốc quá sâu không đồng đều và giảm kích ứng quá mức trong thủ thuật",
+      "Vì cần tránh thuốc thấm quá sâu và giảm kích ứng",
       "Vì tretinoin làm tắc đầu phát tia laser"
     ],
     "correctIndex": 2,
@@ -135,7 +135,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.20",
     "question": "Đặc tính nào giúp axit salicylic (20%–30%) đặc biệt phù hợp để lột da bề mặt trên nền da dầu và mụn trứng cá đang hoạt động?",
     "options": [
-      "Tính tan trong lipid giúp thấm sâu vào đơn vị nang lông tuyến bã và có tính tự trung hòa",
+      "Tan trong lipid và có tính tự trung hòa",
       "Phải trung hòa gấp bằng NaOH 10%",
       "Chỉ tác động khi có chiếu đèn hồng ngoại",
       "Không thể thấm qua lớp dầu trên da"
@@ -169,7 +169,7 @@ window.MCQ_DATA = [
     "options": [
       "Chiếu thêm laser CO2 ngay lập tức",
       "Băng kín bằng màng bọc thực phẩm qua đêm",
-      "Trung hòa bằng nước sạch hoặc dung dịch kiềm (natri bicarbonat) khi đạt thời gian/điểm dừng",
+      "Trung hòa bằng nước hoặc dung dịch kiềm",
       "Thoa thêm TCA 100% chồng lên"
     ],
     "correctIndex": 2,
@@ -186,7 +186,7 @@ window.MCQ_DATA = [
       "Chụp X-quang khớp gối",
       "Siêu âm tuyến giáp",
       "Đo thính lực đồ",
-      "Điện tâm đồ (ECG), công thức máu và theo dõi tim mạch liên tục"
+      "ECG, công thức máu và theo dõi tim mạch"
     ],
     "correctIndex": 3,
     "explanation": "Phenol hấp thu qua da có thể gây độc cơ tim và loạn nhịp tim nghiêm trọng; cần đo ECG trước và theo dõi sát trong suốt thủ thuật."
@@ -216,7 +216,7 @@ window.MCQ_DATA = [
     "question": "Trong thủ thuật mài da cơ học (Dermabrasion), dấu hiệu lâm sàng nào báo hiệu đầu mài đã chạm đến lớp nhú trung bì để dừng lại?",
     "options": [
       "Da chuyển màu đen than",
-      "Xuất hiện các chấm xuất huyết li ti đều đặn (pinpoint bleeding)",
+      "Xuất hiện chấm xuất huyết li ti đều đặn",
       "Bong toàn bộ lớp mỡ dưới da",
       "Không có bất kỳ thay đổi màu sắc nào"
     ],
@@ -250,7 +250,7 @@ window.MCQ_DATA = [
       "Tạo đường sẹo lồi sắc nét",
       "Tiết kiệm thời gian gây tê",
       "Làm sâu thêm sẹo boxcar",
-      "Tạo sự chuyển tiếp mượt mà về màu sắc và kết cấu giữa vùng da điều trị và vùng da cổ không điều trị"
+      "Tạo chuyển tiếp mượt mà giữa mặt và cổ"
     ],
     "correctIndex": 3,
     "explanation": "Feathering giúp tránh tạo đường ranh giới tương phản rõ rệt (demarcation line) giữa vùng má được mài da và vùng cổ."
@@ -263,7 +263,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.55",
     "question": "Loại sẹo mụn nào đáp ứng tốt nhất với kỹ thuật tiêm chất làm đầy axit hyaluronic (HA)?",
     "options": [
-      "Sẹo lượn sóng (Rolling) rộng, bờ mềm và phẳng ra khi kéo căng da",
+      "Sẹo lượn sóng (Rolling) bờ mềm",
       "Sẹo lồi vùng trước xương ức",
       "Sẹo ice pick hẹp xơ cứng chưa được xử lý đáy",
       "Mụn đầu đen đang viêm"
@@ -280,7 +280,7 @@ window.MCQ_DATA = [
     "question": "Cơ chế chính giúp Axit Poly-L-Lactic (PLLA) cải thiện sẹo mụn teo theo thời gian là gì?",
     "options": [
       "Làm tê liệt cơ bám da mặt",
-      "Kích thích phản ứng sinh học tăng sinh collagen nội sinh của nguyên bào sợi",
+      "Kích thích nguyên bào sợi tăng sinh collagen",
       "Hòa tan hoàn toàn lớp thượng bì",
       "Tăng sắc tố melanin tại đáy sẹo"
     ],
@@ -297,7 +297,7 @@ window.MCQ_DATA = [
     "options": [
       "Gây đông tụ mạch máu sâu",
       "Tẩy trắng da bằng thủy ngân",
-      "Giải phóng các yếu tố tăng trưởng (PDGF, TGF-β, VEGF) đẩy nhanh lành thương và tăng tổng hợp collagen",
+      "Giải phóng yếu tố tăng trưởng đẩy nhanh lành thương",
       "Thay thế hoàn toàn thuốc gây tê"
     ],
     "correctIndex": 2,
@@ -314,7 +314,7 @@ window.MCQ_DATA = [
       "Chườm đá đông cứng liên tục 48 giờ",
       "Không được chạm vào mặt trong 3 tháng",
       "Uống kháng sinh liều cao 30 ngày",
-      "Xoa bóp nhẹ vùng tiêm theo quy tắc 5-5-5 (5 phút, 5 lần/ngày, trong 5 ngày)"
+      "Xoa bóp nhẹ theo quy tắc 5-5-5"
     ],
     "correctIndex": 3,
     "explanation": "Xoa bóp đều sau tiêm PLLA giúp phân tán đồng đều các vi hạt thuốc, ngăn ngừa vón cục tạo nốt sần muộn."
@@ -327,7 +327,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.68",
     "question": "Ưu điểm lớn nhất của liệu pháp lăn kim y khoa (Microneedling) so với laser CO2 bóc tách khi điều trị cho bệnh nhân da sẫm màu là gì?",
     "options": [
-      "Bảo toàn lớp thượng bì và không sinh nhiệt nên nguy cơ tăng sắc tố sau viêm (PIH) rất thấp",
+      "Bảo toàn thượng bì, nguy cơ PIH rất thấp",
       "Chỉ cần thực hiện 1 lần duy nhất cho mọi sẹo sâu",
       "Không cần sát khuẩn da trước thủ thuật",
       "Làm mất hoàn toàn sắc tố da vĩnh viễn"
@@ -361,7 +361,7 @@ window.MCQ_DATA = [
     "options": [
       "Mọc lông rậm tức thì",
       "Vỡ xương gò má",
-      "Phản ứng dị ứng toàn thân hoặc hình thành u hạt dị vật (foreign body granuloma) trong trung bì",
+      "Phản ứng dị ứng hoặc u hạt dị vật",
       "Giảm thị lực vĩnh viễn"
     ],
     "correctIndex": 2,
@@ -391,7 +391,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.89",
     "question": "Nguyên lý cốt lõi giúp laser phân đoạn (Fractional laser) lành thương nhanh hơn nhiều so với laser bóc tách toàn bề mặt là gì?",
     "options": [
-      "Chỉ tác động lên các cột vi nhiệt (MTZ) và chừa lại các cầu mô lành xung quanh làm nguồn tái biểu mô hóa",
+      "Chừa lại cầu mô lành để tái biểu mô hóa",
       "Không phát ra bất kỳ năng lượng nào lên da",
       "Làm đóng băng bề mặt da bằng nitơ lỏng",
       "Chỉ chiếu vào vùng da cổ"
@@ -408,7 +408,7 @@ window.MCQ_DATA = [
     "question": "So với laser phân đoạn không bóc tách (1550 nm), laser CO2 phân đoạn (10.600 nm) có đặc điểm nào nổi bật?",
     "options": [
       "Hoàn toàn không gây đỏ da hay đóng vảy",
-      "Hiệu quả tái tạo trên sẹo boxcar/rolling sâu mạnh hơn nhưng thời gian nghỉ dưỡng và nguy cơ PIH cao hơn",
+      "Hiệu quả mạnh hơn nhưng nguy cơ PIH cao hơn",
       "Chỉ dùng được cho da típ VI",
       "Không cần bảo vệ mắt khi chiếu"
     ],
@@ -425,7 +425,7 @@ window.MCQ_DATA = [
     "options": [
       "Vì sóng RF làm trắng tế bào hắc tố vĩnh viễn",
       "Vì đầu kim chỉ nằm trên bề mặt lớp sừng",
-      "Vì năng lượng nhiệt phát ra trực tiếp tại đầu kim ở trung bì, không bị hấp thu bởi melanin ở thượng bì",
+      "Vì nhiệt phát tại đầu kim ở trung bì, tránh melanin",
       "Vì không cần dùng điện năng"
     ],
     "correctIndex": 2,
@@ -442,7 +442,7 @@ window.MCQ_DATA = [
       "Laser CO2 bóc tách toàn phần",
       "Đèn Wood chẩn đoán nấm",
       "Siêu âm hội tụ HIFU",
-      "Laser xung nhuộm màu (PDL 595 nm) hoặc IPL / Nd:YAG 1064 nm xung dài"
+      "Laser xung nhuộm màu (PDL) hoặc IPL"
     ],
     "correctIndex": 3,
     "explanation": "PDL 595 nm nhắm đích chọn lọc vào oxyhemoglobin trong các vi mạch giãn ở trung bì nông, làm nhạt ban đỏ sau mụn hiệu quả."
@@ -455,7 +455,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.100",
     "question": "Mục đích giải phẫu chính của thủ thuật cắt đáy sẹo (Subcision) bằng kim Nokor hoặc cannula là gì?",
     "options": [
-      "Cắt đứt các dải xơ neo kéo tụt lớp bì xuống mô dưới da và tạo khoang kích thích mô liên kết mới",
+      "Cắt đứt dải xơ neo kéo tụt lớp bì",
       "Lấy bỏ toàn bộ tuyến bã vùng má",
       "Bơm silicon vĩnh viễn vào hạ bì",
       "Khâu kéo căng cơ thái dương"
@@ -506,7 +506,7 @@ window.MCQ_DATA = [
       "Tuyến lệ",
       "Dây thần kinh thị giác",
       "Sụn vách mũi",
-      "Các nhánh vận động của dây thần kinh mặt (CN VII) và động mạch mặt"
+      "Nhánh vận động dây thần kinh mặt (CN VII)"
     ],
     "correctIndex": 3,
     "explanation": "Thao tác cắt đáy quá sâu ở vùng nguy hiểm có thể làm tổn thương nhánh bờ hàm dưới hoặc nhánh thái dương dây VII gây yếu cơ mặt."
@@ -536,7 +536,7 @@ window.MCQ_DATA = [
     "question": "Khi điều trị sẹo mụn cho bệnh nhân châu Á (Fitzpatrick III–V), chiến lược nào giúp giảm thiểu tối đa nguy cơ tăng sắc tố sau viêm (PIH)?",
     "options": [
       "Luôn dùng thông số laser CO2 năng lượng và mật độ tối đa ngay buổi đầu",
-      "Chuẩn bị da trước bằng chất ức chế sắc tố, giảm mật độ tia/chọn RF vi kim và chống nắng nghiêm ngặt",
+      "Ức chế sắc tố, chọn RF vi kim và chống nắng",
       "Không bao giờ cho bệnh nhân dùng kem chống nắng",
       "Lột da sâu bằng phenol toàn mặt"
     ],
@@ -553,7 +553,7 @@ window.MCQ_DATA = [
     "options": [
       "Lột da sâu công thức Baker-Gordon (phenol)",
       "Laser bóc tách toàn bề mặt cường độ cao",
-      "Lăn kim y khoa, RF vi kim đầu kim cách điện, cắt đáy sẹo và lột bề mặt nhẹ (salicylic/mandelic)",
+      "Lăn kim, RF vi kim cách điện và cắt đáy sẹo",
       "Áp lạnh nitơ lỏng toàn mặt"
     ],
     "correctIndex": 2,
@@ -570,7 +570,7 @@ window.MCQ_DATA = [
       "Chứa nhiều dầu khoáng đặc dễ bít tắc lỗ chân lông",
       "Chứa corticoid trộn để làm trắng nhanh",
       "Có hạt tẩy tế bào chết thô ráp",
-      "Không gây nhân mụn (non-comedogenic), không hương liệu gây kích ứng và có khả năng chống nắng"
+      "Không gây nhân mụn, không hương liệu, chống nắng"
     ],
     "correctIndex": 3,
     "explanation": "Sản phẩm ngụy trang phải không gây bít tắc nang lông để tránh kích phát đợt mụn mới chồng lên sẹo cũ."
@@ -600,7 +600,7 @@ window.MCQ_DATA = [
     "question": "Khi lập kế hoạch phối hợp laser phân đoạn/RF và tiêm chất làm đầy (HA/PLLA) cho bệnh nhân sẹo mụn, trình tự hợp lý nhất là gì?",
     "options": [
       "Tiêm filler HA nông trước rồi chiếu laser nhiệt sâu ngay lên trên",
-      "Thực hiện thiết bị năng lượng (laser/RF) trước, sau đó mới tiêm chất làm đầy",
+      "Thực hiện laser/RF trước, tiêm filler sau",
       "Trộn filler trực tiếp vào đầu phát sóng RF",
       "Chỉ tiêm filler mà không cần đánh giá sẹo"
     ],
@@ -617,7 +617,7 @@ window.MCQ_DATA = [
     "options": [
       "Chỉ thoa kem dưỡng ẩm trong 2 năm",
       "Tiêm corticoid liều cao vào toàn bộ sẹo rolling",
-      "Chấm TCA CROSS (hoặc punch excision) cho sẹo ice pick kết hợp cắt đáy sẹo (subcision) + RF vi kim/laser cho sẹo rolling",
+      "TCA CROSS cho ice pick, cắt đáy cho rolling",
       "Chỉ dùng mài da vi điểm 1 lần"
     ],
     "correctIndex": 2,
@@ -634,7 +634,7 @@ window.MCQ_DATA = [
       "Xóa sạch sẹo trở về làn da nguyên thủy 100% sau 1 tuần",
       "Không có bất kỳ sự thay đổi nào",
       "Làm sẹo lõm sâu gấp đôi",
-      "Cải thiện rõ rệt khoảng 50%–80% qua nhiều buổi và tiếp tục tiến triển trong 3–6 tháng tái cấu trúc collagen"
+      "Cải thiện 50–80% và tiếp tục trong 3–6 tháng"
     ],
     "correctIndex": 3,
     "explanation": "Sẹo mụn là tổn thương cấu trúc trung bì vĩnh viễn; mục tiêu thực tế là làm phẳng, thu nhỏ và hòa nhập thẩm mỹ 50%–80%."

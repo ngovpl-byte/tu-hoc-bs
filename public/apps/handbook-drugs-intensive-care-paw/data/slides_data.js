@@ -39,7 +39,7 @@ window.SLIDES_DATA = [
         ],
         [
           "CrCl (Nam / Nữ)",
-          "[(140 - tuổi) × kg × (1,23 nam / 1,03 nữ)] / Creatinine (µmol/l)",
+          "[(140 - tuổi) × kg × (1,23 nam / 1,04 nữ)] / Creatinine (µmol/l)",
           "Hiệu chỉnh liều thuốc thải trừ qua thận"
         ],
         [
@@ -71,8 +71,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phân biệt chính xác 'made up to 50 ml' (tổng thể tích cuối đúng 50 ml) với 'dilute with 50 ml' (tổng thể tích có thể > 50 ml); không lưu thuốc đã pha quá 24 giờ.",
-    "imageFile": "img_003.jpg",
-    "imageCaption": "Time (hours) | Drugs: An A-Z Guide 7",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Suy đa tạng, tăng thể tích phân bố do phù/truyền dịch và thay đổi gắn kết protein huyết tương làm biến thiên mạnh nồng độ thuốc và chất chuyển hóa có hoạt tính."
   },
   {
@@ -103,8 +103,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Adrenaline và noradrenaline được gọi theo British Approved Names (thay cho epinephrine và norepinephrine); tránh tiêm truyền qua đường ngoại biên kéo dài gây hoại tử mô.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_007.jpg",
+    "imageCaption": "Phác đồ xử trí nhịp nhanh người lớn (Resuscitation Council UK 2021)",
     "speakerNotes": "Phân loại Vaughan Williams truyền thống không bao gồm một số thuốc thiết yếu trên lâm sàng như adenosine hay digoxin; việc chọn thuốc phải cân nhắc chức năng thất trái và tương tác thuốc."
   },
   {
@@ -147,8 +147,8 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Đấm ngực trước tim (precordial thump) có tỷ lệ chuyển nhịp rất thấp nên không được khuyến cáo sử dụng thường quy.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_009.jpg",
+    "imageCaption": "Phác đồ hồi sức tim phổi nâng cao người lớn (ALS)",
     "speakerNotes": "Nhịp ngừng tim chia 2 nhóm: nhịp sốc điện (VF/pVT) và nhịp không sốc điện (vô tâm thu/PEA); phản vệ kháng trị đòi hỏi adrenaline truyền tĩnh mạch và lấy mẫu tryptase đúng thời điểm."
   },
   {
@@ -163,8 +163,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong phản vệ nặng theo hướng dẫn Resuscitation Council UK 2021, lấy mẫu tryptase huyết tương tại 3 mốc: sớm nhất có thể (< 1 giờ), tại 3 giờ và tại 24 giờ (mẫu chứng).",
-    "imageFile": "img_012.jpg",
-    "imageCaption": "Định lượng nồng độ thuốc trong máu sau liều đầu tiên để xác định khoảng cách liều tiếp theo | Các biểu đồ liều lượng thay thế khác cũng được sử dụng.",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Tăng kali máu nặng đe dọa ngừng tim do rung thất đòi hỏi bảo vệ màng tế bào cơ tim tức thì bằng canxi IV trước khi chuyển kali vào nội bào và thải trừ kali."
   },
   {
@@ -179,8 +179,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ dùng thuốc giãn cơ đơn độc mà thiếu thuốc an thần/giảm đau đầy đủ.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_012.jpg",
+    "imageCaption": "Lưu đồ giảm liều cai Fentanyl truyền tĩnh mạch tại ICU",
     "speakerNotes": "Xu hướng hiện đại ưu tiên giảm đau bằng opioid (giảm phản xạ ho giúp dung nạp ống nội khí quản) kết hợp an thần tối thiểu có mục tiêu rõ ràng hàng ngày."
   },
   {
@@ -189,7 +189,7 @@ window.SLIDES_DATA = [
     "title": "Dự phòng sảng run (Delirium Tremens) & Bệnh não Wernicke",
     "subtitle": "Chương 4 · An thần & Cai rượu",
     "bullets": [
-      "Chlordiazepoxide đường uống chuẩn độ hàng ngày theo mức độ nặng (ví dụ 20–50 mg mỗi 6 giờ, giảm dần trong 5 ngày, liều tối cao hơn giúp ngủ yên).",
+      "Chlordiazepoxide đường uống chuẩn độ hàng ngày theo mức độ nặng (ví dụ 20–50 mg mỗi 6 giờ, giảm dần trong 5 ngày, liều buổi tối cao hơn giúp ngủ yên).",
       "Pabrinex IVHP: pha chung ống 1 và ống 2 vào 50–100 ml NaCl 0,9% truyền trong 30 phút.",
       "Phòng ngừa Wernicke: 1 cặp ống IVHP/ngày trong 3–5 ngày; điều trị bệnh não Wernicke cần liều cao hơn (2 cặp mỗi 8 giờ); sau đó chuyển thiamine uống 200–300 mg/ngày."
     ],
@@ -234,8 +234,8 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Với Clindamycin (dị ứng penicillin, viêm phổi hít, nhiễm khuẩn ổ bụng/mô mềm), thuốc tập trung tốt vào xương và thải qua mật–nước tiểu.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_014.jpg",
+    "imageCaption": "Bảng phổ nhạy cảm kháng sinh theo nhóm vi khuẩn thường gặp trong ICU",
     "speakerNotes": "Tối ưu hóa dược động học/dược lực học (PK/PD) kháng sinh ở bệnh nhân nặng giúp tăng tỷ lệ diệt khuẩn và giảm độc tính trên thận và thính giác."
   },
   {
@@ -249,9 +249,9 @@ window.SLIDES_DATA = [
       "Độ nhạy cảm kháng sinh in vitro có thể khác đáp ứng in vivo và thay đổi mạnh theo vùng địa lý/bệnh viện."
     ],
     "table": null,
-    "pearl": "Hiệu quả của vancomycin phụ thuộc thời gian nồng độ vượt trên MIC (T > MIC) chứ không phải đỉnh cao; truyền liên tục giúp đạt mục tiêu ổn định và dễ theo dõi hơn.",
-    "imageFile": "img_013.jpg",
-    "imageCaption": "Amphotericin B Liposome (AmBisome) & Cảnh báo Fluoroquinolone",
+    "pearl": "Beta-lactam tối ưu hóa theo fT > MIC bằng truyền kéo dài; riêng Vancomycin phụ thuộc AUC24/MIC (mục tiêu 400–600) và truyền liên tục giúp ổn định nồng độ.",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Dạng bào chế liposome giúp giảm độc tính thận của amphotericin; nhóm fluoroquinolone có các hạn chế mới về an toàn cần cân nhắc kỹ."
   },
   {
@@ -260,14 +260,14 @@ window.SLIDES_DATA = [
     "title": "Nguyên tắc hiệu chỉnh liều theo GFR và tốc độ lọc CVVH",
     "subtitle": "Chương 6 · Suy thận & CVVH",
     "bullets": [
-      "Ước tính CC bằng công thức Cockcroft-Gault (hệ số 1,23 cho nam và 1,03 cho nữ khi creatinine tính bằng µmol/l).",
+      "Ước tính CC bằng công thức Cockcroft-Gault (hệ số 1,23 cho nam và 1,04 cho nữ khi creatinine tính bằng µmol/l).",
       "Thuốc thải qua thận cần giảm liều hoặc giãn khoảng cách liều theo phân tầng GFR (20–50, 10–20, < 10 ml/phút).",
-      "Ví dụ Tranexamic acid: từ liều chuẩn 0,5–1 g IV mỗi 8 giờ, giảm xuống 10 mg/kg mỗi 12 giờ (GFR 20–50), 10 mg/kg mỗi 24 giờ (GFR 10–20) và 5 mg/kg mỗi 24 giờ (GFR < 10)."
+      "Ví dụ Tranexamic acid: từ liều chuẩn 0,5–1 g IV mỗi 8 giờ, giảm xuống 10 mg/kg mỗi 12 giờ (GFR 20–50), 10 mg/kg mỗi 24 giờ (GFR 10–20) và 5 mg/kg mỗi 24 giờ (hoặc 10 mg/kg mỗi 48 giờ) khi GFR < 10."
     ],
     "table": null,
-    "pearl": "Ở bệnh nhân suy thận, tránh dùng Acetazolamide nếu có thể vì nguy cơ toan chuyển hóa nặng (nếu bắt buộc, giảm liều 250 mg mỗi 6–24 giờ tùy CC).",
-    "imageFile": "img_007.jpg",
-    "imageCaption": "Short Notes 339",
+    "pearl": "Ở bệnh nhân suy thận, tránh dùng Acetazolamide nếu có thể vì nguy cơ toan chuyển hóa nặng (nếu bắt buộc, giảm liều CrCl 10–50: 250 mg mỗi 12 giờ; CrCl < 10: tránh dùng hoặc tối đa 250 mg mỗi 24 giờ).",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Mức độ suy thận được đánh giá qua độ thanh thải creatinine (CC/GFR); khi bệnh nhân chạy CVVH, tốc độ siêu lọc quyết định mức độ đào thải thuốc."
   },
   {
@@ -282,8 +282,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chống đông vùng bằng Citrate trong lọc máu liên tục (CVVH) hoạt động nhờ chelat hóa canxi ở vòng tuần hoàn ngoài cơ thể và hoàn trả canxi clorua/gluconat trước khi máu về bệnh nhân.",
-    "imageFile": "img_008.jpg",
-    "imageCaption": "Short Notes | 341",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Citrate thay thế dần heparin trong CVVH vì chỉ chống đông tại màng lọc ngoài cơ thể mà không làm tăng nguy cơ chảy máu toàn thân."
   },
   {
@@ -298,7 +298,7 @@ window.SLIDES_DATA = [
     ],
     "table": {
       "headers": [
-        "Cân nặng",
+        "Cân nặng (Parvolex 200 mg/mL)",
         "Pha 1 (60 phút — 150 mg/kg)",
         "Pha 2 (4 giờ — 50 mg/kg)",
         "Pha 3 (16 giờ — 100 mg/kg)"
@@ -325,8 +325,8 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Sau 21 giờ, cần đánh giá lại lâm sàng và xét nghiệm gan–đông máu để quyết định có tiếp tục truyền acetylcysteine hay không.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_003.jpg",
+    "imageCaption": "Biểu đồ nồng độ Paracetamol huyết tương theo thời gian để chỉ định Acetylcysteine",
     "speakerNotes": "Acetylcysteine cung cấp nhóm sulphydryl (-SH) giúp phục hồi glutathione khử tại gan để trung hòa chất chuyển hóa độc của paracetamol."
   },
   {
@@ -341,8 +341,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong ngộ độc paracetamol, phác đồ Acetylcysteine 21 giờ gồm 3 pha liên tiếp: 150 mg/kg (60 phút) → 50 mg/kg (4 giờ) → 100 mg/kg (16 giờ) pha trong Glucose 5%.",
-    "imageFile": "img_016.jpg",
-    "imageCaption": "Các yếu tố nguy cơ bổ sung: Thời gian khởi phát < 12 giờ có nguy cơ rất thấp khi điều chỉnh nhanh, ít nguy cơ hội chứng hủy myelin thẩm thấu (ODS).",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Tranexamic acid cầm máu hiệu quả nhưng phải truyền chậm; Acetazolamide giúp điều chỉnh kiềm chuyển hóa do lợi tiểu quai hoặc hỗ trợ giảm sung huyết suy tim."
   },
   {
@@ -369,12 +369,12 @@ window.SLIDES_DATA = [
     "bullets": [
       "Nguyên nhân thường gặp từ thuốc: thuốc ức chế bơm proton (omeprazole, pantoprazole), đồng vận ADH (DDAVP), dịch truyền nhược trương (dextrose 5%, NaCl 0,18%), MDMA.",
       "Đánh giá tốc độ khởi phát: < 12 giờ (nguy cơ ODS rất thấp), 24–48 giờ (nguy cơ ODS thấp), > 48 giờ hoặc không rõ (nguy cơ ODS cao).",
-      "Nếu có triệu chứng phù não nặng (co giật, hôn mê), ưu tiên xử trí cấp cứu bằng NaCl ưu trương 3% có kiểm soát chặt chẽ."
+      "Nếu có triệu chứng phù não nặng (co giật, hôn mê), ưu tiên xử trí cấp cứu bằng NaCl ưu trương 2,7% (150 mL trong 20 phút; tương đương NaCl 3%) có kiểm soát chặt chẽ."
     ],
     "table": null,
     "pearl": "Trong hạ natri máu (< 135 mmol/l), tốc độ khởi phát < 12 giờ có nguy cơ hủy myelin thẩm thấu (ODS) rất thấp khi bù nhanh, ngược lại hạ natri mạn (> 48 giờ) rất dễ bị ODS nếu tăng Na+ quá nhanh.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_015.jpg",
+    "imageCaption": "Lưu đồ 3 bước chẩn đoán nguyên nhân hạ natri máu và SIADH tại ICU",
     "speakerNotes": "Hạ natri máu phân độ nhẹ (130–135), vừa (125–129) và nặng (< 125 mmol/l); tiếp cận gồm 3 bước: chẩn đoán nguyên nhân, đánh giá tốc độ khởi phát và kiểm tra triệu chứng phù não."
   },
   {

@@ -24,8 +24,10 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_006.jpg",
             "figureCode": "Hình 1.1",
-            "caption": "Hình ảnh soi da đốm Fordyce: các cấu trúc tròn màu trắng vàng tụ thành đám xen kẽ mạch máu dạng lưới mảnh.",
-            "source": ""
+            "caption": "Soi da đốm Fordyce: đám tiểu thùy tuyến bã màu trắng vàng tách biệt đều đặn.",
+            "source": "",
+            "width": 768,
+            "height": 551
           },
           {
             "type": "callout",
@@ -51,8 +53,10 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_009.jpg",
             "figureCode": "Hình 1.2",
-            "caption": "Sẩn ngọc trai dương vật xếp hàng đều đặn quanh rãnh quy đầu.",
-            "source": ""
+            "caption": "Sẩn ngọc trai dương vật: các sẩn nhỏ xếp hàng đều quanh vành quy đầu (mũi tên vàng).",
+            "source": "",
+            "width": 768,
+            "height": 553
           },
           {
             "type": "callout",
@@ -78,8 +82,10 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_014.jpg",
             "figureCode": "Hình 1.3",
-            "caption": "Nhú tiền đình âm hộ: các nhú mảnh đều đặn, mềm mại và tách rời ở phần đáy.",
-            "source": ""
+            "caption": "Nhú tiền đình âm hộ: các nhú mềm đối xứng ở mặt trong môi bé, tách rời ở đáy.",
+            "source": "",
+            "width": 768,
+            "height": 552
           },
           {
             "type": "table",
@@ -135,8 +141,10 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_019.jpg",
             "figureCode": "Hình 2.1",
-            "caption": "Mụn cóc sinh dục vùng mu: các sẩn nhú màu hồng bề mặt sần sùi không đều.",
-            "source": ""
+            "caption": "Mụn cóc sinh dục vùng mu (a) với các nhú sùi và mạch máu trung tâm dạng kẹp tóc.",
+            "source": "",
+            "width": 768,
+            "height": 534
           },
           {
             "type": "bullet",
@@ -170,10 +178,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_030.jpg",
+            "file": "img_032.jpg",
             "figureCode": "Hình 2.2",
-            "caption": "Soi da u mềm lây: cấu trúc nhiều thùy màu trắng vàng ở trung tâm kết hợp mạch máu vành (crown vessels) ở ngoại vi.",
-            "source": ""
+            "caption": "U mềm lây vùng sinh dục: sẩn tròn lõm rốn (a) và soi da (b, c) thấy đám đa thùy trắng vàng trung tâm kèm mạch máu vành ngoại vi.",
+            "source": "",
+            "width": 768,
+            "height": 535
           },
           {
             "type": "callout",
@@ -224,8 +234,10 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_037.jpg",
             "figureCode": "Hình 3.1",
-            "caption": "Soi da bệnh ghẻ vùng bìu: các đường hầm ngoằn ngoèo chứa vảy và hình ảnh tam giác nâu ở đầu đường hầm.",
-            "source": ""
+            "caption": "Soi da bệnh ghẻ vùng bìu: đường hầm ngoằn ngoèo và dấu hiệu cánh diều màu nâu sẫm (mũi tên vàng).",
+            "source": "",
+            "width": 768,
+            "height": 547
           },
           {
             "type": "callout",
@@ -251,8 +263,10 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_044.jpg",
             "figureCode": "Hình 3.2",
-            "caption": "Soi da rận mu (×10): trứng rận bám dính chắc vào thân lông mu.",
-            "source": ""
+            "caption": "Soi da bệnh rận mu: trứng rận bám chắc vào thân lông mu (×10).",
+            "source": "",
+            "width": 767,
+            "height": 534
           }
         ]
       },
@@ -298,8 +312,10 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_054.jpg",
             "figureCode": "Hình 4.1",
-            "caption": "Soi da lichen phẳng sinh dục: vân trắng Wickham dạng lưới/dải trên nền ban đỏ với mạch máu mảnh.",
-            "source": ""
+            "caption": "Soi da Lichen phẳng: các vân trắng Wickham dạng lưới trên nền ban đỏ tím (mũi tên vàng).",
+            "source": "",
+            "width": 768,
+            "height": 551
           },
           {
             "type": "callout",
@@ -400,6 +416,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Dù soi da gợi ý viêm Zoon, mọi mảng đỏ đơn độc dai dẳng ở quy đầu không đáp ứng điều trị bảo tồn vẫn cần sinh thiết mô bệnh học để loại trừ chắc chắn ung thư tại chỗ."
+          },
+          {
+            "type": "image",
+            "file": "img_079.jpg",
+            "width": 768,
+            "height": 550,
+            "figureCode": "Hình 5.1",
+            "caption": "Soi da viêm quy đầu tương bào Zoon: nền đỏ cam đồng nhất kèm mạch máu cong ngoằn ngoèo (serpentine)."
           }
         ]
       },
@@ -425,6 +449,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Ngọc lâm sàng: Sự phân bố đồng đều (regular/uniform distribution) của các chấm đỏ trên toàn bề mặt tổn thương là chìa khóa phân biệt vảy nến sinh dục với chàm (phân bố cụm) hoặc ung thư tại chỗ."
+          },
+          {
+            "type": "image",
+            "file": "img_086.jpg",
+            "width": 767,
+            "height": 548,
+            "figureCode": "Hình 5.2",
+            "caption": "Soi da vảy nến sinh dục: các chấm mạch máu đỏ kích thước đều phân bố đồng nhất trên nền hồng."
           }
         ]
       },
@@ -470,6 +502,14 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "Soi da bạch biến: Mất hoàn toàn mạng lưới sắc tố, nền trắng đồng nhất, lông mu vùng tổn thương có thể bạc trắng (leukotrichia) và thấy dấu hiệu sắc tố quanh nang lông (perifollicular pigmentation) khi đang hồi phục."
+          },
+          {
+            "type": "image",
+            "file": "img_093.jpg",
+            "width": 768,
+            "height": 545,
+            "figureCode": "Hình 6.1",
+            "caption": "Soi da bệnh bạch biến đang hồi phục: các đốm sắc tố nâu tái tạo quanh nang lông (×10)."
           }
         ]
       },
@@ -500,6 +540,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Phát hiện nhân mụn giả hai đầu và đường rò sớm bằng soi da kết hợp siêu âm phần mềm giúp chẩn đoán HS sớm trước khi hình thành sẹo biến dạng."
+          },
+          {
+            "type": "image",
+            "file": "img_097.jpg",
+            "width": 528,
+            "height": 1137,
+            "figureCode": "Hình 6.2",
+            "caption": "Viêm tuyến mồ hôi nung mủ (HS) vùng mu – bẹn (a) và soi da (b, c) thấy lỗ nang lông giãn rộng kèm nhân mụn giả hai đầu."
           }
         ]
       },
@@ -550,6 +598,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Ngọc lâm sàng: Kiểu hình dạng vòng (ring-like) với các vòng tròn tăng sắc tố nâu đều đặn và kiểu song song đồng nhất là đặc trưng rất gợi ý melanosis lành tính."
+          },
+          {
+            "type": "image",
+            "file": "img_106.jpg",
+            "width": 768,
+            "height": 1096,
+            "figureCode": "Hình 7.1",
+            "caption": "Nhiễm sắc tố đen sinh dục trên quy đầu (a) và soi da (b) kiểu hình dạng vòng đều và song song lành tính."
           }
         ]
       },
@@ -565,6 +621,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Bệnh Dowling-Degos biểu hiện các dát tăng sắc tố hình lưới đối xứng ở nách, bẹn và vùng sinh dục kèm sẩn giống nhân mụn nhỏ. Soi da cho thấy các cấu trúc tăng sắc tố hình sao hoặc hình nhánh cây nâu sẫm bao quanh các nút sừng nang lông giống nhân mụn."
+          },
+          {
+            "type": "image",
+            "file": "img_112.jpg",
+            "width": 768,
+            "height": 549,
+            "figureCode": "Hình 7.2",
+            "caption": "Soi da bệnh Dowling-Degos: cấu trúc tăng sắc tố nâu sẫm hình sao/nhánh cây quanh nút sừng nang lông."
           }
         ]
       },
@@ -615,6 +679,14 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "U mạch bạch huyết khu trú (Lymphangioma circumscriptum): Các hồ chứa dịch vàng nhạt hoặc hồng xen lẫn lắng đọng máu ở đáy tạo hình ảnh hai tầng màu (hypopyon-like)."
+          },
+          {
+            "type": "image",
+            "file": "img_119.jpg",
+            "width": 768,
+            "height": 542,
+            "figureCode": "Hình 8.1",
+            "caption": "Soi da u mạch sừng Fordyce: các hồ mạch máu giới hạn rõ màu đỏ thẫm – tím đen."
           }
         ]
       },
@@ -630,6 +702,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Nốt ruồi sắc tố vùng sinh dục (đặc biệt ở người trẻ) có thể biểu hiện mạng lưới sắc tố hoặc chấm cầu đều đặn; lưu ý phân biệt nốt ruồi không điển hình vùng sinh dục với melanoma. Dày sừng tiết bã vùng mu/bẹn thường ít sừng hóa hơn vùng thân mình nhưng vẫn giữ các nang giả dạng milia (milia-like cysts) và khe rãnh não (fissures and ridges)."
+          },
+          {
+            "type": "image",
+            "file": "img_129.jpg",
+            "width": 768,
+            "height": 526,
+            "figureCode": "Hình 8.2",
+            "caption": "Soi da u mạch bạch huyết khu trú: các hốc màu vàng nhạt và đỏ thẫm phân tách bởi vách trắng (dấu hiệu hai tầng màu)."
           }
         ]
       },
@@ -680,6 +760,14 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "Sẩn dạng Bowen (Bowenoid papulosis): Liên quan HPV nguy cơ cao (HPV 16), đa sẩn nâu đỏ; soi da thấy nền nâu và chấm mạch máu sắp xếp thành hàng thẳng."
+          },
+          {
+            "type": "image",
+            "file": "img_165.jpg",
+            "width": 768,
+            "height": 538,
+            "figureCode": "Hình 9.1",
+            "caption": "Soi da bệnh Bowen thể sắc tố: chấm sắc tố nâu xếp hàng và mạch máu cuộn cầu thận trên nền hồng."
           }
         ]
       },
@@ -695,6 +783,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Khi tổn thương tiến triển xâm lấn sâu xuống trung bì, lâm sàng xuất hiện mảng cứng thâm nhiễm, sùi loét hoặc chảy máu. Soi da cho thấy khối keratin vô định hình màu trắng vàng ở trung tâm, các vòng tròn trắng (white circles) quanh nang lông và mạch máu đa hình thái (kẹp tóc, thẳng không đều, uốn lượn)."
+          },
+          {
+            "type": "image",
+            "file": "img_170.jpg",
+            "width": 768,
+            "height": 551,
+            "figureCode": "Hình 9.2",
+            "caption": "Soi da ung thư biểu mô tế bào vảy xâm lấn: khối sừng trắng vàng trung tâm kèm mạch máu đa hình thái."
           }
         ]
       },
@@ -745,6 +841,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Bất kỳ mảng đỏ ranh giới rõ, ngứa rát vùng sinh dục – quanh hậu môn nào không đáp ứng sau 4 tuần điều trị thuốc bôi chàm/nấm chuẩn đều phải sinh thiết loại trừ bệnh Paget ngoài vú."
+          },
+          {
+            "type": "image",
+            "file": "img_177.jpg",
+            "width": 768,
+            "height": 545,
+            "figureCode": "Hình 10.1",
+            "caption": "Soi da bệnh Paget ngoài vú (EMPD): vùng đỏ sữa xen kẽ đám trắng không cấu trúc và mạch máu cầu thận/xoắn."
           }
         ]
       },
@@ -785,6 +889,14 @@ window.BOOK_CHAPTERS = [
                 "Mạch máu đa hình thái, chấm đỏ trên nền hồng sữa"
               ]
             ]
+          },
+          {
+            "type": "image",
+            "file": "img_188.jpg",
+            "width": 768,
+            "height": 537,
+            "figureCode": "Hình 10.2",
+            "caption": "Soi da u hắc tố ác tính vùng sinh dục: tổn thương đa sắc bất đối xứng màu nâu, đen và xanh xám."
           }
         ]
       },

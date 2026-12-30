@@ -6,7 +6,7 @@ window.BOOK_META = {
   "storageKey": "thbs_dermatology_skin_of_color_kelly_v1",
   "exportFilename": "tien_do_dermatology_skin_of_color_kelly.json",
   "unitLabelPlural": "12 Chương",
-  "disclaimerBanner": "",
+  "disclaimerBanner": "Tài liệu tổng hợp phục vụ học tập y khoa chuyên ngành Da liễu trên làn da sắc tố; các phác đồ thuốc sinh học, laser thế hệ mới và thuốc bôi cần đối chiếu hướng dẫn lâm sàng hiện hành.",
   "quickTopics": [
     {
       "label": "🧬 Sinh học Melanosome & Biến thể",

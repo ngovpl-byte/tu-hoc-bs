@@ -229,7 +229,7 @@ window.ESSAY_DATA = [
       },
       {
         "point": 2.5,
-        "criteria": "Sợ hãi: AU1 + AU5 + AU11 + AU20 + AU25 + AU26."
+        "criteria": "Sợ hãi: AU1 + AU4 + AU5 + AU11 + AU20 + AU25 + AU26."
       },
       {
         "point": 2.5,

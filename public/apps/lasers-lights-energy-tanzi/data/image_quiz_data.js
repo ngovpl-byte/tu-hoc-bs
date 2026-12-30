@@ -1,240 +1,194 @@
 window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
-    "chapter": "1",
-    "imageFile": "img_001.jpg",
-    "originalFigureCode": "Ch.1",
-    "clinicalStem": "Quan sát sơ đồ đầu tay cầm laser chiếu qua biểu bì xuống mạch máu trung bì kèm tia phun xanh.",
-    "question": "Tia phun màu xanh (DCD cryogen spray) có vai trò chính gì trong an toàn laser?",
-    "morphologicalClues": "Đầu xịt làm lạnh tác động ngay bề mặt biểu bì trước/trong khi phát xung.",
+    "chapter": "2",
+    "imageFile": "img_008.jpg",
+    "clinicalStem": "Bệnh nhân nữ có tổn thương mạch máu đỏ sẫm bẩm sinh lan rộng một bên mặt (ảnh A: góc thẳng, ảnh B: góc nghiêng trái). Thiết bị laser lựa chọn đầu tay để điều trị sớm và hạn chế tiến triển phì đại là:",
+    "morphologicalClues": "Dát mạch máu bẩm sinh phân bố theo vùng mặt, đáp ứng mờ dần sau các buổi quang đông chọn lọc.",
     "options": [
-      "Làm lạnh bảo vệ biểu bì khỏi bỏng nhiệt trong khi vẫn cho năng lượng tác động mạch máu đích ở trung bì",
-      "Khử khuẩn hoàn toàn vết thương hở",
-      "Làm giãn mạch máu da tối đa",
-      "Tăng hấp thụ tia UV của da"
+      "Laser xung nhuộm (PDL) bước sóng 585–595 nm kèm làm mát biểu bì",
+      "Laser CO2 10.600 nm bốc bay toàn bộ lớp trung bì sâu vùng mặt",
+      "Laser Q-switched Ruby 694 nm chuyên đích melanin biểu bì",
+      "Thiết bị điện từ trường hội tụ cường độ cao (HIFEM)"
     ],
     "correctIndex": 0,
-    "explanation": "Làm lạnh động (DCD) bảo vệ lớp biểu bì giàu melanin khỏi tổn thương nhiệt, cho phép dùng fluence cao hơn an toàn để xử lý mạch máu đích."
+    "correctAnswer": "Laser xung nhuộm (PDL) bước sóng 585–595 nm kèm làm mát biểu bì",
+    "explanation": "Bớt rượu vang (Port-Wine Stain) có sắc thể đích là oxyhemoglobin; PDL 585–595 nm kèm làm mát DCD là lựa chọn đầu tay giúp quang đông chọn lọc vi mạch dị dạng."
   },
   {
     "id": "spot_2",
     "chapter": "2",
-    "imageFile": "img_007.jpg",
-    "originalFigureCode": "Ch.2",
-    "clinicalStem": "Bệnh nhân có mảng đỏ tím bẩm sinh vùng trán trước và sau điều trị laser mạch máu.",
-    "question": "Loại laser được xem là lựa chọn đầu tay (tiêu chuẩn vàng) cho tổn thương này là gì?",
-    "morphologicalClues": "Bớt rượu vang (Port-Wine Stain) màu đỏ tím phẳng ở vùng trán.",
+    "imageFile": "img_036.jpg",
+    "clinicalStem": "Bệnh nhân nữ trung niên có mảng đỏ nâu kèm giãn mao mạch và teo da nhẹ vùng cổ – ngực do nắng (ảnh A) cải thiện rõ (ảnh B). Chẩn đoán phù hợp nhất là:",
+    "morphologicalClues": "Tổn thương phối hợp tăng sắc tố lốm đốm, giãn mao mạch và ban đỏ đối xứng vùng cổ bên chừa vùng bóng râm dưới cằm.",
     "options": [
-      "Laser Er:YAG 2940 nm",
-      "Laser CO2 bóc tách 10.600 nm",
-      "Laser nhuộm xung (PDL) bước sóng 585–595 nm",
-      "Ánh sáng LED xanh 415 nm"
+      "Bệnh bạch biến thể phân đoạn tiến triển nhanh",
+      "Poikiloderma of Civatte vùng cổ – ngực",
+      "Nấm thân (Tinea corporis) lan tỏa vùng ngực",
+      "U máu thể hang bẩm sinh vùng trung thất"
     ],
-    "correctIndex": 2,
-    "explanation": "PDL 585–595 nm nhắm chọn lọc oxyhemoglobin trong mạch máu giãn của bớt rượu vang."
+    "correctIndex": 1,
+    "correctAnswer": "Poikiloderma of Civatte vùng cổ – ngực",
+    "explanation": "Poikiloderma of Civatte là biểu hiện lão hóa ánh sáng mạn tính vùng cổ – ngực với 3 thành phần (giãn mạch, rối loạn sắc tố, teo da), đáp ứng tốt với PDL hoặc IPL thông số dịu."
   },
   {
     "id": "spot_3",
     "chapter": "2",
-    "imageFile": "img_008.jpg",
-    "originalFigureCode": "Ch.2",
-    "clinicalStem": "Bệnh nhân có giãn mao mạch, teo da và rối loạn sắc tố dạng lưới đối xứng vùng cổ – ngực trên.",
-    "question": "Tên gọi của tổn thương này là gì?",
-    "morphologicalClues": "Phối hợp hồng ban, giãn mạch, tăng/giảm sắc tố ở vùng phơi nắng cổ – ngực, thường chừa vùng dưới cằm.",
+    "imageFile": "img_018.jpg",
+    "clinicalStem": "Bệnh nhân có nhiều dát sắc tố/mạch máu sẫm màu rải rác vùng môi dưới (ảnh A) mờ nhạt rõ rệt sau điều trị laser (ảnh B). Tổn thương mạch máu lành tính điển hình ở vùng môi và bước sóng phù hợp nhất là:",
+    "morphologicalClues": "Nhiều dát sẫm màu xanh tím rải rác trên viền môi dưới, nhạt màu khi đè ép.",
     "options": [
-      "Poikiloderma of Civatte",
-      "Mụn trứng cá đỏ thể mụn mủ",
-      "Viêm da cơ địa cấp",
-      "Bớt sắc tố Ota"
+      "U hạt sinh mủ; điều trị bằng chấm nitơ lỏng sâu",
+      "Ung thư tế bào đáy; điều trị bằng laser Er:YAG 2940 nm",
+      "Hồ tĩnh mạch môi (venous lake); điều trị bằng Nd:YAG 1064 nm xung dài",
+      "Mụn rộp herpes môi cấp; điều trị bằng IPL không lọc"
     ],
-    "correctIndex": 0,
-    "explanation": "Poikiloderma of Civatte liên quan phơi nắng mạn tính, thường đáp ứng tốt với PDL hoặc IPL."
+    "correctIndex": 2,
+    "correctAnswer": "Hồ tĩnh mạch môi (venous lake); điều trị bằng Nd:YAG 1064 nm xung dài",
+    "explanation": "Hồ tĩnh mạch môi là giãn tĩnh mạch khu trú lành tính; Nd:YAG 1064 nm xung dài xuyên sâu đông mạch hiệu quả với điểm cuối xẹp tổn thương mà không vỡ niêm mạc."
   },
   {
     "id": "spot_4",
     "chapter": "3",
-    "imageFile": "img_028.jpg",
-    "originalFigureCode": "Ch.3",
-    "clinicalStem": "Quan sát mu bàn tay có nhiều dát nâu giới hạn rõ trên vùng da phơi nắng.",
-    "question": "Chẩn đoán phù hợp nhất và bước sóng laser thường dùng để xử lý?",
-    "morphologicalClues": "Các dát nâu phẳng đồng nhất trên mu bàn tay (đồi mồi / solar lentigines).",
+    "imageFile": "img_019.jpg",
+    "clinicalStem": "Quan sát hình ảnh bệnh nhân đang được chuẩn bị điều trị laser vùng mặt (ảnh A) và kết quả cải thiện sắc tố (ảnh B). Biện pháp an toàn bắt buộc đang được áp dụng trong ảnh A là:",
+    "morphologicalClues": "Dụng cụ che chắn hoàn toàn nhãn cầu đặt áp sát bên ngoài mí mắt bằng vật liệu cản quang hoàn toàn.",
     "options": [
-      "Đồi mồi (solar lentigines) — thường đáp ứng laser sắc tố Q-switched/picosecond hoặc IPL",
-      "Viêm mô tế bào — dùng PDL 595 nm",
-      "Bệnh vảy nến thể mảng — dùng UVB băng hẹp",
-      "Nấm da thân — dùng laser CO2 bóc tách"
+      "Dán băng keo giấy thông thường thay cho dụng cụ bảo hộ",
+      "Chỉ yêu cầu bệnh nhân nhắm mắt và nhìn lên trần nhà",
+      "Dùng bông gòn ẩm đắp lên vùng cung mày",
+      "Đặt kính bảo vệ mắt bằng kim loại cản tia laser chuyên dụng"
     ],
-    "correctIndex": 0,
-    "explanation": "Solar lentigines do tích lũy melanin nông đáp ứng rất nhanh với laser Q-switched/picosecond (532/755 nm) hoặc IPL."
+    "correctIndex": 3,
+    "correctAnswer": "Đặt kính bảo vệ mắt bằng kim loại cản tia laser chuyên dụng",
+    "explanation": "Khi điều trị gần vùng quanh mắt hoặc toàn mặt, kính bảo vệ mắt bằng kim loại (hoặc kính nội nhãn corneal shield khi bắn sát mi) ngăn tia laser xuyên qua gây tổn thương võng mạc."
   },
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_029.jpg",
-    "originalFigureCode": "Ch.3",
-    "clinicalStem": "Bệnh nhân đang đeo kính bảo vệ mắt kim loại khi điều trị mảng sắc tố lan tỏa đối xứng vùng má.",
-    "question": "Vì sao trong điều trị sắc tố gần hốc mắt phải dùng kính kim loại (metal eye shield)?",
-    "morphologicalClues": "Tổn thương nám má (melasma) nằm sát mi dưới và sống mũi.",
+    "imageFile": "img_043.jpg",
+    "clinicalStem": "Bệnh nhân lớn tuổi có nhiều dát tăng sắc tố nâu rải rác vùng mu bàn tay (ảnh A) sạch rõ sau 1–2 buổi điều trị (ảnh B). Chẩn đoán và thiết bị phù hợp nhất là:",
+    "morphologicalClues": "Các dát nâu giới hạn rõ, phẳng, phân bố ở vùng da phơi nhiễm ánh nắng mạn tính trên mu bàn tay.",
     "options": [
-      "Chặn tuyệt đối tia laser xuyên qua gây tổn thương giác mạc và võng mạc",
-      "Tăng phản xạ laser vào lớp biểu bì",
-      "Giúp làm mát da vùng má nhanh hơn",
-      "Chỉ để che mặt bệnh nhân khỏi ánh sáng phòng mổ"
+      "Đồi mồi (solar lentigines); đáp ứng tốt với Q-switched 532 nm hoặc IPL",
+      "U hắc tố ác tính lan tỏa; điều trị bằng laser CO2 bốc bay",
+      "Bệnh vảy nến thể giọt; điều trị bằng sóng siêu âm MFU-V",
+      "Sẹo phì đại sau bỏng; điều trị bằng triệt lông Nd:YAG"
     ],
     "correctIndex": 0,
-    "explanation": "Melanin ở mống mắt và võng mạc hấp thụ mạnh bước sóng laser; kính kim loại bảo vệ toàn diện khi bắn gần vùng mắt."
+    "correctAnswer": "Đồi mồi (solar lentigines); đáp ứng tốt với Q-switched 532 nm hoặc IPL",
+    "explanation": "Đồi mồi vùng mu bàn tay là tăng sắc tố giới hạn ở biểu bì do nắng, hấp thụ rất tốt bước sóng 532 nm hoặc ánh sáng xung cường độ cao (IPL) với tỷ lệ sạch tổn thương cao."
   },
   {
     "id": "spot_6",
     "chapter": "4",
-    "imageFile": "img_041.jpg",
-    "originalFigureCode": "Ch.4",
-    "clinicalStem": "Ảnh so sánh trước – sau triệt lông bằng laser vùng môi trên và nách.",
-    "question": "Lông ở pha sinh trưởng nào đáp ứng hiệu quả nhất với laser triệt lông?",
-    "morphologicalClues": "Mật độ lông dày và sẫm màu giảm rõ sau liệu trình nhiều buổi.",
+    "imageFile": "img_028.jpg",
+    "clinicalStem": "Bệnh nhân nữ có tình trạng mọc lông rậm vùng cằm (ảnh A) giảm rõ mật độ và độ thô sau liệu trình laser (ảnh B). Nếu bệnh nhân kèm mụn trứng cá nặng và rối loạn kinh nguyệt, bác sĩ cần:",
+    "morphologicalClues": "Lông đầu cuối (terminal hair) mọc nhiều ở vùng nhạy cảm androgen như cằm và quai hàm ở nữ giới.",
     "options": [
-      "Pha catagen muộn",
-      "Pha telogen (pha nghỉ)",
-      "Lông bạc không có melanin",
-      "Pha anagen (pha tăng trưởng)"
+      "Tăng mức năng lượng gấp đôi ngay buổi đầu tiên",
+      "Tầm soát nguyên nhân cường androgen để phối hợp điều trị nội khoa",
+      "Chuyển sang laser CO2 bốc bay toàn bộ vùng cằm",
+      "Chỉ định bôi corticoid mạnh kéo dài sau mỗi buổi triệt lông"
     ],
-    "correctIndex": 3,
-    "explanation": "Ở pha anagen, nang lông giàu melanin và gắn sát nhú bì nên truyền nhiệt phá hủy tế bào mầm tốt nhất."
+    "correctIndex": 1,
+    "correctAnswer": "Tầm soát nguyên nhân cường androgen để phối hợp điều trị nội khoa",
+    "explanation": "Rậm lông vùng cằm kèm rối loạn kinh nguyệt/mụn nặng gợi ý cường androgen (như PCOS); cần phối hợp điều trị nội khoa vì nang lông mới sẽ tiếp tục bị kích thích."
   },
   {
     "id": "spot_7",
     "chapter": "4",
-    "imageFile": "img_042.jpg",
-    "originalFigureCode": "Ch.4",
-    "clinicalStem": "Quan sát vùng da có một ô chữ nhật sạch lông rõ rệt trên nền da nhiều lông.",
-    "question": "Mục đích của việc bắn thử test patch như hình này trước khi điều trị toàn vùng?",
-    "morphologicalClues": "Ranh giới test patch vuông vức cho thấy hiệu quả rụng lông và phản ứng da tại chỗ.",
+    "imageFile": "img_103.jpg",
+    "clinicalStem": "Bệnh nhân có làn da sẫm màu (Fitzpatrick V) triệt lông vùng môi trên – cằm (ảnh A) đạt kết quả tốt và không bị bỏng hay mất sắc tố (ảnh B). Bước sóng an toàn nhất được sử dụng là:",
+    "morphologicalClues": "Vùng da nền giàu melanin ở môi trên và cằm đòi hỏi bước sóng ít bị melanin biểu bì hấp thụ cạnh tranh.",
     "options": [
-      "Chẩn đoán nấm sợi ở nang lông",
-      "Tăng tốc độ mọc lại của lông xung quanh",
-      "Xác định fluence tối ưu đạt hiệu quả mà không gây bỏng hay rối loạn sắc tố trên tuýp da bệnh nhân",
-      "Đánh giá độ dày xương nền"
+      "Laser Ruby 694 nm có hệ số hấp thụ melanin rất cao",
+      "IPL dải phổ rộng không dùng bộ lọc bước sóng dài",
+      "Laser Nd:YAG 1064 nm xung dài kèm làm mát biểu bì tốt",
+      "Laser KTP 532 nm xung ngắn dùng cho mạch máu nông"
     ],
     "correctIndex": 2,
-    "explanation": "Test patch giúp cá thể hóa thông số năng lượng và độ dài xung an toàn, đặc biệt trên da Fitzpatrick IV–VI."
+    "correctAnswer": "Laser Nd:YAG 1064 nm xung dài kèm làm mát biểu bì tốt",
+    "explanation": "Ở bước sóng 1064 nm, hệ số hấp thụ melanin biểu bì giảm mạnh giúp tia laser xuyên sâu xuống nang lông an toàn hơn trên da Fitzpatrick IV–VI."
   },
   {
     "id": "spot_8",
-    "chapter": "4",
-    "imageFile": "img_043.jpg",
-    "originalFigureCode": "Ch.4",
-    "clinicalStem": "Trên cẳng tay bệnh nhân xuất hiện các dải giảm sắc tố hình chữ nhật xếp hàng (footprinting).",
-    "question": "Nguyên nhân kỹ thuật điển hình gây ra biến chứng này sau IPL/laser?",
-    "morphologicalClues": "Các vết nhạt màu hình chữ nhật trùng khớp kích thước đầu tinh thể IPL.",
+    "chapter": "5",
+    "imageFile": "img_052.jpg",
+    "clinicalStem": "Bệnh nhân có nhiều nếp nhăn tĩnh sâu vùng đuôi mắt và mi dưới (ảnh A) cải thiện đáng kể độ mịn và săn chắc da (ảnh B). Nhóm thiết bị mang lại hiệu quả tái cấu trúc collagen mạnh nhất cho vùng này là:",
+    "morphologicalClues": "Nếp nhăn chân chim và da nhăn nheo quanh ổ mắt do mất collagen trung bì và lão hóa ánh sáng.",
     "options": [
-      "Dùng kem dưỡng ẩm không mùi",
-      "Dùng năng lượng quá cao hoặc chồng lấp xung trên da rám nắng/tối màu",
-      "Bắn laser quá xa mặt da 10 cm",
-      "Bệnh nhân rửa tay bằng nước lạnh sau điều trị"
+      "Đèn LED ánh sáng xanh 415 nm dùng điều trị mụn trứng cá",
+      "Thiết bị ly giải mỡ lạnh (cryolipolysis) đầu nhỏ",
+      "Laser Q-switched 1064 nm năng lượng thấp không sinh nhiệt",
+      "Laser tái tạo bề mặt (CO2/Er:YAG hoặc laser vi điểm 1550 nm)"
     ],
-    "correctIndex": 1,
-    "explanation": "Footprinting xảy ra do năng lượng quá cao so với nền sắc tố biểu bì, thường kèm bỏng nông và giảm sắc tố sau viêm."
+    "correctIndex": 3,
+    "correctAnswer": "Laser tái tạo bề mặt (CO2/Er:YAG hoặc laser vi điểm 1550 nm)",
+    "explanation": "Nếp nhăn tĩnh quanh mắt đáp ứng tốt nhất với laser tái tạo bề mặt bóc bay hoặc vi điểm nhờ kích thích mạnh mẽ tân tạo và co rút collagen trung bì (bắt buộc đeo corneal shield bảo vệ mắt)."
   },
   {
     "id": "spot_9",
     "chapter": "5",
-    "imageFile": "img_063.jpg",
-    "originalFigureCode": "Ch.5",
-    "clinicalStem": "Ảnh mô học nhuộm H&E minh họa lớp biểu bì dày lên và tăng mật độ chất nền trung bì sau laser.",
-    "question": "Biến đổi mô học này đặc trưng cho cơ chế tác dụng của nhóm thiết bị nào?",
-    "morphologicalClues": "Nhãn mô học ghi nhận tăng độ dày biểu bì và tăng mật độ collagen trung bì.",
+    "imageFile": "img_064.jpg",
+    "clinicalStem": "Bệnh nhân có tình trạng sẹo lõm và thâm đỏ sau mụn vùng má (ảnh A) cải thiện rõ bề mặt da (ảnh B). Với sẹo lõm đáy nhọn (ice-pick) xen kẽ sẹo đáy vuông, phác đồ tối ưu thường kết hợp:",
+    "morphologicalClues": "Sẹo lõm hỗn hợp vùng má kèm rối loạn sắc tố và ban đỏ sau mụn.",
     "options": [
-      "Laser triệt lông bước sóng ngắn",
-      "Tiêm dung dịch nước muối đẳng trương",
-      "Lột da siêu nông bằng nước hoa hồng",
-      "Laser tái tạo bề mặt vi điểm không bóc tách (NAFR)"
+      "Chấm TCA nồng độ cao (CROSS) hoặc cắt đáy sẹo phối hợp laser vi điểm",
+      "Chỉ bôi kem dưỡng ẩm thông thường trong 6 tháng không can thiệp",
+      "Đông lạnh toàn bộ vùng má bằng nitơ lỏng",
+      "Tiêm trực tiếp botulinum toxin vào từng đáy sẹo lõm"
     ],
-    "correctIndex": 3,
-    "explanation": "NAFR tạo các vùng vi nhiệt (MTZ) kích thích tái cấu trúc collagen và dày lớp trung bì trong khi giữ nguyên lớp sừng."
+    "correctIndex": 0,
+    "correctAnswer": "Chấm TCA nồng độ cao (CROSS) hoặc cắt đáy sẹo phối hợp laser vi điểm",
+    "explanation": "Sẹo đáy nhọn sâu hẹp đáp ứng kém với laser vi điểm đơn thuần; phối hợp TCA CROSS hoặc cắt đáy sẹo cùng laser vi điểm cho hiệu quả phục hồi bề mặt vượt trội."
   },
   {
     "id": "spot_10",
-    "chapter": "5",
-    "imageFile": "img_064.jpg",
-    "originalFigureCode": "Ch.5",
-    "clinicalStem": "Ảnh cận cảnh vùng đuôi mắt cải thiện rõ rệt các nếp nhăn tĩnh sau liệu trình tái tạo bề mặt.",
-    "question": "Biến chứng cần phòng ngừa hàng đầu khi tái tạo bề mặt vùng quanh mắt ở người có tiền sử herpes?",
-    "morphologicalClues": "Nếp nhăn chân chim (crow's feet) giảm sâu sau laser tái tạo bề mặt.",
+    "chapter": "6",
+    "imageFile": "img_053.jpg",
+    "clinicalStem": "Bệnh nhân có tình trạng chùng nhão nhẹ – vừa vùng dưới cằm và đường viền hàm (ảnh A) săn chắc hơn rõ rệt không cần phẫu thuật (ảnh B). Điểm hội tụ nhiệt độ sâu 4,5 mm của MFU-V tác động vào lớp nào?",
+    "morphologicalClues": "Độ nét đường viền hàm và vùng dưới cằm được cải thiện nhờ co rút mô nâng đỡ sâu không làm tổn thương bề mặt da.",
     "options": [
-      "Viêm khớp dạng thấp cấp",
-      "Tái hoạt virus Herpes simplex (HSV) lan tỏa — cần dự phòng kháng virus trước thủ thuật",
-      "Loét dạ dày tá tràng",
-      "Tắc tĩnh mạch sâu chi dưới"
+      "Lớp sừng trên cùng của biểu bì",
+      "Hệ thống cân cơ nông (SMAS)",
+      "Màng xương của xương hàm dưới",
+      "Khoang mỡ quanh nhãn cầu"
     ],
     "correctIndex": 1,
-    "explanation": "Tái tạo bề mặt (đặc biệt laser bóc tách) có nguy cơ kích hoạt HSV gây sẹo lan rộng nếu không dự phòng acyclovir/valacyclovir."
+    "correctAnswer": "Hệ thống cân cơ nông (SMAS)",
+    "explanation": "Đầu dò 4,5 mm của siêu âm hội tụ vi điểm (MFU-V) tạo các điểm đông nhiệt ở lớp cân cơ nông (SMAS), kích thích co rút và tân tạo collagen nâng đỡ đường viền hàm."
   },
   {
     "id": "spot_11",
     "chapter": "6",
     "imageFile": "img_078.jpg",
-    "originalFigureCode": "Ch.6",
-    "clinicalStem": "Ảnh so sánh cải thiện độ săn chắc vùng hàm dưới và nọng cằm không phẫu thuật.",
-    "question": "Thiết bị năng lượng nào nhắm tới lớp SMAS (~4,5 mm) để nâng cơ không xâm lấn?",
-    "morphologicalClues": "Đường viền hàm dưới gọn hơn mà không có vết rạch hay tổn thương bề mặt da.",
+    "clinicalStem": "Bệnh nhân nữ có tình trạng da sần vỏ cam (cellulite) vùng đùi sau – mông (ảnh A) cải thiện độ phẳng mịn bề mặt (ảnh B). Cơ chế bệnh sinh chính của tình trạng này liên quan đến:",
+    "morphologicalClues": "Các vết lõm bề mặt da vùng đùi – mông tạo hình ảnh sần vỏ cam do lực kéo từ các vách xơ dưới da.",
     "options": [
-      "Siêu âm hội tụ vi điểm (MFU/HIFU)",
-      "Laser Q-switched 532 nm",
-      "Ánh sáng LED xanh 415 nm",
-      "Lột hóa chất glycolic 20%"
+      "Thiếu hụt hoàn toàn mô mỡ dưới da vùng đùi",
+      "Nhiễm khuẩn mô mềm mạn tính vùng mông",
+      "Các vách xơ sợi kéo tụt da xuống xen kẽ các tiểu thùy mỡ phì đại",
+      "Giãn tĩnh mạch nông đơn thuần không liên quan mô liên kết"
     ],
-    "correctIndex": 0,
-    "explanation": "MFU/HIFU tập trung nhiệt tại độ sâu 1,5–4,5 mm (đến lớp SMAS) tạo co rút collagen và nâng cơ."
+    "correctIndex": 2,
+    "correctAnswer": "Các vách xơ sợi kéo tụt da xuống xen kẽ các tiểu thùy mỡ phì đại",
+    "explanation": "Cellulite hình thành do các vách xơ vuông góc kéo da lõm xuống trong khi các tiểu thùy mỡ dưới da lồi lên, đòi hỏi điều trị bằng cắt vách xơ (subcision) hoặc thiết bị năng lượng làm săn chắc vách xơ."
   },
   {
     "id": "spot_12",
-    "chapter": "6",
-    "imageFile": "img_079.jpg",
-    "originalFigureCode": "Ch.6",
-    "clinicalStem": "Ảnh vùng đùi bên trước – sau điều trị cải thiện sần vỏ cam (cellulite) và săn chắc mô.",
-    "question": "Cơ chế phối hợp thường dùng trong các thiết bị tạo đường nét cơ thể/cellulite không xâm lấn?",
-    "morphologicalClues": "Bề mặt da sần lõm vùng đùi trở nên phẳng và mịn hơn sau liệu trình.",
-    "options": [
-      "Phối hợp sóng vô tuyến (RF), hồng ngoại và massage hút chân không cơ học",
-      "Tiêm corticoid nồng độ cao diện rộng",
-      "Chiếu tia X liều cao tại chỗ",
-      "Áp lạnh gây bỏng sâu độ 3"
-    ],
-    "correctIndex": 0,
-    "explanation": "Các hệ thống như VelaShape phối hợp RF + hồng ngoại + hút chân không giúp tăng lưu thông, làm nóng mô mỡ nông và cải thiện cellulite."
-  },
-  {
-    "id": "spot_13",
     "chapter": "7",
     "imageFile": "img_106.jpg",
-    "originalFigureCode": "Ch.7",
-    "clinicalStem": "Sơ đồ so sánh kim RF vi điểm có bọc cách điện (insulated) và không bọc cách điện (non-insulated).",
-    "question": "Ưu điểm chính của kim RF vi điểm có bọc cách điện trên da tối màu (Fitzpatrick IV–VI)?",
-    "morphologicalClues": "Phần thân kim gần biểu bì được bọc cách điện, chỉ phát nhiệt tại đầu kim trong trung bì.",
+    "clinicalStem": "Bệnh nhân châu Á trước điều trị (ảnh A) xuất hiện phản ứng đỏ da và phù nhẹ dạng lưới sau thủ thuật tái tạo bề mặt (ảnh B). Để phòng ngừa tăng sắc tố sau viêm (PIH) ở giai đoạn hồi phục, yếu tố quan trọng nhất là:",
+    "morphologicalClues": "Nền da châu Á có hoạt động tế bào hắc tố mạnh, dễ tăng sắc tố phản ứng khi có viêm kéo dài hoặc tiếp xúc tia UV.",
     "options": [
-      "Không cần gây tê tại chỗ trong mọi trường hợp",
-      "Chỉ dùng được để xóa hình xăm màu xanh",
-      "Bảo vệ lớp biểu bì khỏi tổn thương nhiệt, giảm nguy cơ tăng sắc tố sau viêm (PIH)",
-      "Phát nhiệt mạnh nhất ngay tại lớp sừng"
-    ],
-    "correctIndex": 2,
-    "explanation": "Kim bọc cách điện tập trung năng lượng RF ở trung bì sâu, tránh làm nóng quá mức biểu bì giàu melanin."
-  },
-  {
-    "id": "spot_14",
-    "chapter": "7",
-    "imageFile": "img_107.jpg",
-    "originalFigureCode": "Ch.7",
-    "clinicalStem": "Ảnh vùng nách sau nghiệm pháp tinh bột – iod (Minor's test) trước khi điều trị tăng tiết mồ hôi bằng RF vi điểm.",
-    "question": "Vùng chuyển màu xanh tím đậm trên hình biểu thị điều gì?",
-    "morphologicalClues": "Khu vực da đổi sang màu tím đen khi tinh bột phản ứng với iod trong môi trường ẩm.",
-    "options": [
-      "Biểu hiện nhiễm nấm kẽ nách",
-      "Vùng thiếu máu cục bộ cần cấp cứu",
-      "Vùng da đã bị hoại tử do bỏng laser",
-      "Khu vực tuyến mồ hôi hoạt động mạnh nhất cần tập trung điều trị"
+      "Ngưng hoàn toàn dưỡng ẩm để da tự khô bong mạnh",
+      "Tẩy tế bào chết cơ học hàng ngày ngay từ ngày thứ 2",
+      "Tiếp xúc nắng nhẹ buổi trưa để kích thích tổng hợp vitamin D",
+      "Chống nắng phổ rộng nghiêm ngặt, phục hồi hàng rào da và kiểm soát viêm"
     ],
     "correctIndex": 3,
-    "explanation": "Nghiệm pháp Minor's starch–iodine giúp định vị chính xác vùng tăng tiết mồ hôi nách trước khi điều trị bằng RF vi điểm hoặc Botulinum toxin."
+    "correctAnswer": "Chống nắng phổ rộng nghiêm ngặt, phục hồi hàng rào da và kiểm soát viêm",
+    "explanation": "Trên làn da châu Á, bảo vệ da khỏi tia UV và ánh sáng nhìn thấy, dưỡng ẩm phục hồi hàng rào bảo vệ và kiểm soát viêm sớm là chìa khóa ngăn ngừa PIH."
   }
 ];

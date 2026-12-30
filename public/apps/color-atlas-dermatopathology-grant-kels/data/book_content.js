@@ -40,7 +40,7 @@ window.BOOK_CHAPTERS = [
             "width": 732,
             "height": 635,
             "figureCode": "Hình 1.1",
-            "caption": "Tiêu bản mô bệnh học minh họa thâm nhiễm viêm quanh mạch máu nông và đánh giá cấu trúc lớp bì.",
+            "caption": "Phát ban dạng sởi (morbilliform) trên thân mình (A) kèm thâm nhiễm tế bào lympho quanh mạch máu nông (B–D).",
             "chapter": "1",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -94,7 +94,7 @@ window.BOOK_CHAPTERS = [
             "width": 733,
             "height": 537,
             "figureCode": "Hình 1.2",
-            "caption": "Hình ảnh vi thể phân biệt thành phần tế bào thâm nhiễm quanh mạch máu trung bì.",
+            "caption": "Mảng hồng ban hình vòng ở cẳng chân (A) và tiêu bản mô bệnh học thâm nhiễm viêm quanh mạch máu nông và sâu (B, C).",
             "chapter": "1",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -159,11 +159,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_037.jpg",
-            "width": 355,
-            "height": 275,
+            "file": "img_011.jpg",
+            "width": 732,
+            "height": 575,
             "figureCode": "Hình 2.1",
-            "caption": "Mô bệnh học viêm da vùng tiếp giáp với thoái hóa không bào lớp đáy và thâm nhiễm dạng dải băng.",
+            "caption": "Viêm da vùng tiếp giáp (interface dermatitis) với thoái hóa không bào lớp đáy, tế bào sừng thoái hóa apoptosis và đại thực bào chứa sắc tố (A–D).",
             "chapter": "2",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -217,11 +217,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_038.jpg",
+            "file": "img_028.jpg",
             "width": 732,
-            "height": 293,
+            "height": 325,
             "figureCode": "Hình 2.2",
-            "caption": "Hình ảnh vi thể tăng sản thượng bì dạng vảy nến và giãn mao mạch nhú bì.",
+            "caption": "Viêm da dạng vảy nến (psoriasis): tăng sản thượng bì đều kèm vi áp-xe Munro trong lớp á sừng (A) và mụn mủ xốp Kogoj (B).",
             "chapter": "2",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -286,11 +286,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_073.jpg",
+            "file": "img_040.jpg",
             "width": 732,
-            "height": 650,
+            "height": 822,
             "figureCode": "Hình 3.1",
-            "caption": "Hình thái ly gai và tách lớp bọng nước trong thượng bì trên tiêu bản nhuộm H&E.",
+            "caption": "Pemphigus foliaceus: tổn thương trợt đóng vảy tiết vùng ngực bụng (A) và tách lớp ly gai nông ngay dưới lớp sừng trên H&E.",
             "chapter": "3",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -344,11 +344,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_074.jpg",
+            "file": "img_060.jpg",
             "width": 1107,
-            "height": 405,
+            "height": 575,
             "figureCode": "Hình 3.2",
-            "caption": "Bọng nước dưới thượng bì kèm thâm nhiễm bạch cầu ái toan và trung tính tại nhú bì.",
+            "caption": "Bọng nước dưới thượng bì (A–D) kèm kết quả miễn dịch huỳnh quang trực tiếp (DIF) dải sáng liên tục dọc màng đáy (E, F).",
             "chapter": "3",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -413,11 +413,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_109.jpg",
-            "width": 358,
-            "height": 452,
+            "file": "img_091.jpg",
+            "width": 1108,
+            "height": 536,
             "figureCode": "Hình 4.1",
-            "caption": "Hoại tử dạng fibrin thành mạch, thoát hồng cầu và mảnh vỡ nhân trong viêm mạch hủy bạch cầu.",
+            "caption": "Giả u lympho da (pseudolymphoma) vùng vành tai (A) với các nang lympho dạng nốt dày đặc trong trung bì (B, C).",
             "chapter": "4",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -467,11 +467,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_110.jpg",
-            "width": 357,
-            "height": 520,
+            "file": "img_092.jpg",
+            "width": 1108,
+            "height": 471,
             "figureCode": "Hình 4.2",
-            "caption": "U hạt tế bào dạng biểu mô và tế bào khổng lồ đa nhân trong trung bì.",
+            "caption": "U hạt vùng mặt (granuloma faciale): nốt hồng ban vùng mũi (A), vùng sáng Grenz zone dưới thượng bì và thâm nhiễm hỗn hợp nhiều bạch cầu ái toan (B, C).",
             "chapter": "4",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -536,11 +536,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_145.jpg",
-            "width": 1108,
-            "height": 622,
+            "file": "img_123.jpg",
+            "width": 732,
+            "height": 597,
             "figureCode": "Hình 5.1",
-            "caption": "Tiêu bản cắt ngang da đầu đánh giá mật độ nang lông và thâm nhiễm quanh nang.",
+            "caption": "Rụng tóc từng mảng (alopecia areata) trên lát cắt ngang da đầu: nang lông thu nhỏ kèm thâm nhiễm lympho quanh hành tóc kiểu 'bầy ong'.",
             "chapter": "5",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -595,11 +595,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_146.jpg",
-            "width": 732,
-            "height": 306,
+            "file": "img_145.jpg",
+            "width": 1108,
+            "height": 622,
             "figureCode": "Hình 5.2",
-            "caption": "Viêm mô mỡ vách liên tiểu thùy trong hồng ban nút với dày vách và thâm nhiễm viêm.",
+            "caption": "Hồng ban nút (erythema nodosum): các nốt hồng ban đau vùng cẳng chân (A) và viêm mô mỡ vách liên tiểu thùy dày đặc kèm tế bào khổng lồ (B–E).",
             "chapter": "5",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -664,11 +664,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_181.jpg",
+            "file": "img_170.jpg",
             "width": 732,
-            "height": 561,
+            "height": 576,
             "figureCode": "Hình 6.1",
-            "caption": "Biến đổi bó sợi collagen và đồng nhất hóa trung bì trong bệnh da xơ hóa.",
+            "caption": "Dày sừng tiết bã (seborrheic keratosis): sẩn/mảng tăng sắc tố ranh giới rõ (A, C) và tăng sản tế bào dạng đáy với nang giả sừng, đáy phẳng ngang (B, D).",
             "chapter": "6",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -718,11 +718,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_182.jpg",
-            "width": 732,
-            "height": 672,
+            "file": "img_362.jpg",
+            "width": 1107,
+            "height": 739,
             "figureCode": "Hình 6.2",
-            "caption": "Dày sừng tiết bã với tăng sản thượng bì dạng nhú và các nang sừng giả.",
+            "caption": "Xơ cứng bì khu trú (morphea): mảng da xơ cứng vùng thân mình (A, B) và sinh thiết hình vuông với bó collagen trung bì dày đặc, đồng nhất (C–E).",
             "chapter": "6",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -779,11 +779,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_217.jpg",
-            "width": 358,
-            "height": 237,
+            "file": "img_203.jpg",
+            "width": 507,
+            "height": 651,
             "figureCode": "Hình 7.1",
-            "caption": "Dày sừng quang hóa và bệnh Bowen với loạn sản tế bào sừng và á sừng.",
+            "caption": "Ung thư biểu mô tế bào vảy biệt hóa tốt / u sừng gai (keratoacanthoma) và thể sùi: nút sừng trung tâm (A), mảng sùi (B) và khối tế bào vảy tạo miệng núi lửa chứa sừng (C).",
             "chapter": "7",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -833,11 +833,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_218.jpg",
-            "width": 707,
-            "height": 533,
+            "file": "img_208.jpg",
+            "width": 527,
+            "height": 675,
             "figureCode": "Hình 7.2",
-            "caption": "Ung thư biểu mô tế bào đáy với các ổ tế bào xếp hàng rào ngoại vi và khe co rút.",
+            "caption": "Ung thư biểu mô tế bào đáy (BCC): các ổ tế bào đáy xếp hàng rào ngoại vi, khe co rút quanh khối u (A–D) và xâm nhập quanh thần kinh (E).",
             "chapter": "7",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -894,11 +894,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_253.jpg",
-            "width": 357,
-            "height": 271,
+            "file": "img_215.jpg",
+            "width": 358,
+            "height": 234,
             "figureCode": "Hình 8.1",
-            "caption": "U phần phụ biệt hóa nang lông và đặc điểm tế bào bóng ma trong Pilomatricoma.",
+            "caption": "Bớt nang lông nhân mụn (nevus comedonicus): cụm lỗ nang lông giãn rộng chứa nhiều nút sừng đen tập trung trên da.",
             "chapter": "8",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -948,11 +948,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_254.jpg",
-            "width": 357,
-            "height": 258,
+            "file": "img_240.jpg",
+            "width": 732,
+            "height": 595,
             "figureCode": "Hình 8.2",
-            "caption": "Tiểu thùy tuyến bã chứa tế bào không bào mỡ và phân biệt u tuyến bã lành – ác.",
+            "caption": "Tăng sản tuyến bã (sebaceous hyperplasia): các sẩn nhỏ màu vàng lõm trung tâm (A) và các tiểu thùy tuyến bã phì đại với tế bào bọt sáng, nhân lõm (B–D).",
             "chapter": "8",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -1017,11 +1017,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_289.jpg",
-            "width": 1108,
-            "height": 295,
+            "file": "img_265.jpg",
+            "width": 732,
+            "height": 339,
             "figureCode": "Hình 9.1",
-            "caption": "Nốt ruồi hắc tố lành tính với sự trưởng thành tế bào từ trung bì nông xuống sâu.",
+            "caption": "Đồi mồi đơn thuần / dát sắc tố lành tính (A) với tăng sắc tố lớp đáy thượng bì đồng đều, không có dị dạng tế bào hắc tố (B).",
             "chapter": "9",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -1071,11 +1071,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_290.jpg",
-            "width": 1108,
-            "height": 660,
+            "file": "img_272.jpg",
+            "width": 732,
+            "height": 619,
             "figureCode": "Hình 9.2",
-            "caption": "Nốt ruồi Spitz với các ổ tế bào hình thoi xếp đứng và khe co rút quanh ổ.",
+            "caption": "Nốt ruồi Spitz: sẩn hồng hình vòm đối xứng (A, B) với các ổ tế bào hình thoi/biểu mô xếp đứng kèm khe co rút quanh ổ tế bào tại ranh giới nối (C, D).",
             "chapter": "9",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -1140,11 +1140,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_325.jpg",
-            "width": 733,
-            "height": 596,
+            "file": "img_296.jpg",
+            "width": 1108,
+            "height": 292,
             "figureCode": "Hình 10.1",
-            "caption": "Melanoma với sự lan tỏa pagetoid của tế bào hắc tố không điển hình trong thượng bì.",
+            "caption": "Melanoma đầu chi (acral lentiginous melanoma): dày sừng đặc vùng lòng bàn chân/tay, tăng sinh liên tục tế bào hắc tố dị dạng dọc lớp đáy và lan tỏa lên trên kiểu Paget (A–C).",
             "chapter": "10",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -1199,11 +1199,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_326.jpg",
-            "width": 1108,
-            "height": 584,
+            "file": "img_300.jpg",
+            "width": 357,
+            "height": 261,
             "figureCode": "Hình 10.2",
-            "caption": "Đo độ sâu xâm lấn Breslow và đánh giá hoạt động phân bào trong melanoma xâm nhập.",
+            "caption": "Melanoma giai đoạn sớm trên lâm sàng: tổn thương sắc tố nâu đen–xanh đen (~4–5 mm) bất đối xứng, bờ không đều đặt cạnh thước đo milimet.",
             "chapter": "10",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -1285,11 +1285,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_361.jpg",
-            "width": 732,
-            "height": 609,
+            "file": "img_318.jpg",
+            "width": 717,
+            "height": 1200,
             "figureCode": "Hình 11.1",
-            "caption": "Hình ảnh xếp xoáy nan hoa và xâm lấn mô mỡ dạng tổ ong đặc trưng của DFSP.",
+            "caption": "U máu trẻ em (infantile hemangioma) vùng bàn tay (A) với tăng sinh mạch máu tiểu thùy dày đặc và nhuộm hóa mô miễn dịch xác nhận (B–D).",
             "chapter": "11",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -1314,11 +1314,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_362.jpg",
-            "width": 1107,
-            "height": 739,
+            "file": "img_340.jpg",
+            "width": 732,
+            "height": 284,
             "figureCode": "Hình 11.2",
-            "caption": "Tăng sinh mạch máu tiểu thùy và khe mạch máu chứa hồng cầu trong u mạch.",
+            "caption": "U thần kinh niêm mạc (mucosal neuroma): cụm sẩn màu hồng nhạt vùng đầu lưỡi (A) và các bó sợi thần kinh phì đại ngoằn ngoèo có bao ngoại thần kinh dày dưới niêm mạc (B).",
             "chapter": "11",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -1375,11 +1375,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_397.jpg",
+            "file": "img_387.jpg",
             "width": 732,
-            "height": 575,
+            "height": 591,
             "figureCode": "Hình 12.1",
-            "caption": "Lắng đọng chất vô định hình tại trung bì nông và minh họa nhuộm đặc biệt.",
+            "caption": "Ung thư biểu mô tuyến di căn da: các cấu trúc ống tuyến ác tính kèm hoại tử trung tâm kiểu trứng cá (comedo necrosis) trong trung bì (A–D).",
             "chapter": "12",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }
@@ -1429,11 +1429,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_398.jpg",
-            "width": 716,
-            "height": 738,
+            "file": "img_388.jpg",
+            "width": 732,
+            "height": 537,
             "figureCode": "Hình 12.2",
-            "caption": "Hiện tượng hướng thượng bì của tế bào lympho không điển hình trong Mycosis fungoides.",
+            "caption": "Ung thư biểu mô tuyến vú di căn da xâm nhập mô đệm trung bì (A–C) và nhuộm hóa mô miễn dịch xác nhận nguồn gốc biểu mô tuyến (D).",
             "chapter": "12",
             "source": "Atlas Màu Giải phẫu bệnh Da liễu — Grant-Kels"
           }

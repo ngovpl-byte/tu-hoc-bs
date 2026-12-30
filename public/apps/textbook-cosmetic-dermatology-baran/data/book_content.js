@@ -48,8 +48,8 @@ window.BOOK_CHAPTERS = [
             "width": 490,
             "height": 354,
             "chapter": "1",
-            "figureCode": "Hình tr.31",
-            "caption": "Biến thiên chỉ số độ ẩm lớp sừng (Δ Corneometer %) theo 12 tháng trong năm đối với công thức chuẩn L, phản ánh ảnh hưởng của khí hậu và độ ẩm môi trường lên hiệu quả giữ ẩm của mỹ phẩm.",
+            "figureCode": "Hình 1.1",
+            "caption": "Biểu đồ biến thiên độ ẩm lớp sừng (% Corneometer) qua 12 tháng trong năm dưới tác động khí hậu.",
             "source": ""
           },
           {
@@ -458,8 +458,8 @@ window.BOOK_CHAPTERS = [
             "width": 882,
             "height": 510,
             "chapter": "3",
-            "figureCode": "Hình tr.175",
-            "caption": "Sơ đồ quản lý nguy cơ từ tia cực tím (UV) và kem chống nắng, phân chia thành hoạt động khoa học (xác định và ước lượng nguy cơ) và hoạt động xã hội (chấp nhận có bảo vệ bằng kem chống nắng hoặc phòng tránh phơi nắng).",
+            "figureCode": "Hình 3.1",
+            "caption": "Sơ đồ quản lý nguy cơ bức xạ tia cực tím (UV) và chiến lược bảo vệ bằng kem chống nắng.",
             "source": ""
           },
           {
@@ -527,12 +527,12 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "level": 1,
-            "text": "Vitamin C kết hợp Vitamin E và Axit Ferulic: bảo vệ màng lipid và giảm hình thành tế bào cháy nắng sau chiếu UV."
+            "text": "Vitamin C kết hợp Vitamin E và Acid Ferulic: bảo vệ màng lipid và giảm hình thành tế bào cháy nắng sau chiếu UV."
           },
           {
             "type": "bullet",
             "level": 1,
-            "text": "Vitamin C kết hợp Phloretin và Axit Ferulic: mở rộng phổ bảo vệ cho làn da dầu và da dễ tăng sắc tố."
+            "text": "Vitamin C kết hợp Phloretin và Acid Ferulic: mở rộng phổ bảo vệ cho làn da dầu và da dễ tăng sắc tố."
           },
           {
             "type": "bullet",
@@ -756,8 +756,8 @@ window.BOOK_CHAPTERS = [
             "width": 497,
             "height": 827,
             "chapter": "4",
-            "figureCode": "Hình tr.277",
-            "caption": "Hình ảnh lâm sàng giãn tĩnh mạch mạng nhện (telangiectasia) vùng chi dưới trước (a) và sau (b) điều trị tiêm xơ bằng dung dịch muối ưu trương (hypertonic saline).",
+            "figureCode": "Hình 4.5",
+            "caption": "Hình ảnh lâm sàng giãn tĩnh mạch mạng nhện chi dưới trước (a) và sau (b) điều trị.",
             "source": ""
           },
           {
@@ -834,7 +834,7 @@ window.BOOK_CHAPTERS = [
                 "Vị trí chỉ định ưu tiên"
               ],
               [
-                "Axit Hyaluronic (HA)",
+                "Acid Hyaluronic (HA)",
                 "Ngậm nước, có thể giải bằng hyaluronidase",
                 "Rãnh mũi má, môi, hõm lệ, gò má, thái dương"
               ],
@@ -933,8 +933,8 @@ window.BOOK_CHAPTERS = [
             "width": 898,
             "height": 1041,
             "chapter": "5",
-            "figureCode": "Hình tr.357",
-            "caption": "Mặt cắt ngang sợi tóc (a) và biểu đồ phân bố đường kính sợi tóc theo micromet (b), phân biệt nhóm tóc tơ mảnh (8–32 µm) với nhóm tóc trưởng thành (48–120 µm) trong đánh giá mật độ và nang tóc.",
+            "figureCode": "Hình 5.1",
+            "caption": "Mặt cắt ngang sợi tóc và biểu đồ phân bố đường kính sợi tóc (micromet) từ tóc tơ đến tóc trưởng thành.",
             "source": ""
           }
         ]
@@ -983,8 +983,8 @@ window.BOOK_CHAPTERS = [
             "width": 382,
             "height": 451,
             "chapter": "6",
-            "figureCode": "Hình tr.415",
-            "caption": "Dấu hiệu lâm sàng trong thủ thuật lột da hóa chất (chemical peel): ghi nhận ban đỏ rõ vùng má và quanh miệng nhưng chưa xuất hiện hiện tượng phủ sương trắng (frosting).",
+            "figureCode": "Hình 6.1",
+            "caption": "Phản ứng hồng ban đồng đều vùng quanh miệng sau peel da hóa chất nông–trung bình.",
             "source": ""
           },
           {

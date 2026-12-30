@@ -24,13 +24,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_001.jpg",
-            "width": 695,
-            "height": 406,
+            "file": "img_002.jpg",
+            "width": 392,
+            "height": 533,
             "figureCode": "Hình 1.1",
-            "caption": "So sánh cấu trúc và phân bố melanosome giữa làn da sáng màu và làn da sẫm màu.",
-            "chapter": "1",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Ảnh ghép nhiều dải tông màu da minh họa sự đa dạng quang týp da ở bệnh nhân da màu."
           }
         ]
       },
@@ -78,13 +76,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_002.jpg",
-            "width": 392,
-            "height": 533,
+            "file": "img_004.jpg",
+            "width": 523,
+            "height": 217,
             "figureCode": "Hình 1.2",
-            "caption": "Biểu hiện lão hóa đặc trưng trên da sẫm màu với rối loạn sắc tố và sa trễ tầng giữa mặt.",
-            "chapter": "1",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "So sánh mô học H&E cấu trúc biểu bì, lớp sừng và hàng rào bảo vệ da."
           }
         ]
       },
@@ -105,6 +101,30 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Nguyên tắc cốt lõi trên da sẫm màu: Bảo vệ lớp thượng bì khỏi tổn thương nhiệt quá mức và luôn chuẩn bị nền da bằng thuốc ức chế tyrosinase trước thủ thuật."
+          },
+          {
+            "type": "image",
+            "file": "img_005.jpg",
+            "width": 466,
+            "height": 1002,
+            "figureCode": "Hình 1.3",
+            "caption": "Minh họa đặc điểm lão hóa khuôn mặt ở ba nhóm chủng tộc: người gốc Phi (A), người Latinh (B) và người Đông Á (C)."
+          },
+          {
+            "type": "image",
+            "file": "img_007.jpg",
+            "width": 459,
+            "height": 644,
+            "figureCode": "Hình 1.4",
+            "caption": "Cơ chế độ lồi kép vùng giữa mặt và hình thành rãnh lệ ở người gốc Phi."
+          },
+          {
+            "type": "image",
+            "file": "img_009.jpg",
+            "width": 532,
+            "height": 450,
+            "figureCode": "Hình 1.5",
+            "caption": "So sánh giải phẫu nền mũi và cánh mũi giữa hai nhóm chủng tộc."
           }
         ]
       }
@@ -139,9 +159,7 @@ window.BOOK_CHAPTERS = [
             "width": 443,
             "height": 658,
             "figureCode": "Hình 2.1",
-            "caption": "So sánh đặc điểm tỷ lệ khuôn mặt và ưu tiên thẩm mỹ giữa các nhóm chủng tộc.",
-            "chapter": "2",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "So sánh đặc điểm tỷ lệ khuôn mặt và ưu tiên thẩm mỹ giữa các nhóm dân cư."
           }
         ]
       },
@@ -189,13 +207,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_007.jpg",
-            "width": 459,
-            "height": 644,
+            "file": "img_012.jpg",
+            "width": 775,
+            "height": 1016,
             "figureCode": "Hình 2.2",
-            "caption": "Tiếp cận tư vấn thẩm mỹ tôn trọng bản sắc nhân trắc học từng nhóm bệnh nhân.",
-            "chapter": "2",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Công cụ đánh giá trực quan hình thái khuôn mặt theo từng vùng giải phẫu."
           }
         ]
       },
@@ -246,13 +262,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_011.jpg",
-            "width": 656,
-            "height": 254,
+            "file": "img_014.jpg",
+            "width": 472,
+            "height": 550,
             "figureCode": "Hình 3.1",
-            "caption": "Điều trị bảo tồn các sẩn sắc tố DPN và rối loạn sắc tố trên làn da gốc Phi.",
-            "chapter": "3",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Tăng sắc tố sau viêm (PIH) và sẩn thâm vùng má – hàm ở bệnh nhân quang týp da Fitzpatrick VI."
           }
         ]
       },
@@ -300,13 +314,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_012.jpg",
-            "width": 775,
-            "height": 1034,
+            "file": "img_015.jpg",
+            "width": 398,
+            "height": 847,
             "figureCode": "Hình 3.2",
-            "caption": "Ứng dụng laser Nd:YAG 1064 nm an toàn trên làn da Fitzpatrick V–VI.",
-            "chapter": "3",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Hiệu quả điều trị bệnh sẩn đen da (DPN) vùng má – cổ trước (A) và sau (B) can thiệp."
           }
         ]
       },
@@ -327,6 +339,30 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Khi loại bỏ sẩn DPN trên da sẫm màu, KHÔNG gây tê tiêm quá phồng hoặc đốt sâu xuống trung bì vì sẽ để lại đốm trắng giảm sắc tố rất khó phục hồi."
+          },
+          {
+            "type": "image",
+            "file": "img_016.jpg",
+            "width": 427,
+            "height": 648,
+            "figureCode": "Hình 3.3",
+            "caption": "Triệt lông bằng laser cải thiện hiệu quả lông mọc ngược và viêm nang lông giả râu (PFB) trước (A) và sau (B)."
+          },
+          {
+            "type": "image",
+            "file": "img_018.jpg",
+            "width": 469,
+            "height": 360,
+            "figureCode": "Hình 3.4",
+            "caption": "Mụn trứng cá viêm kèm tăng sắc tố sau viêm trên vùng má – hàm ở bệnh nhân gốc Phi."
+          },
+          {
+            "type": "image",
+            "file": "img_020.jpg",
+            "width": 662,
+            "height": 491,
+            "figureCode": "Hình 3.5",
+            "caption": "Cải thiện mụn trứng cá kèm tăng sắc tố sau viêm trên vùng má – trán trước (A) và sau (B) điều trị."
           }
         ]
       }
@@ -357,13 +393,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_016.jpg",
-            "width": 427,
-            "height": 648,
+            "file": "img_021.jpg",
+            "width": 533,
+            "height": 636,
             "figureCode": "Hình 4.1",
-            "caption": "Chiến lược thon gọn góc hàm và tăng độ nhô trục giữa khuôn mặt ở người Đông Á.",
-            "chapter": "4",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Tắc động mạch vùng gian mày sau tiêm filler (A-trái), đóng vảy trung tâm (A-phải) và lành thương sau xử trí hyaluronidase (B)."
           }
         ]
       },
@@ -411,13 +445,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_017.jpg",
-            "width": 471,
-            "height": 629,
+            "file": "img_023.jpg",
+            "width": 468,
+            "height": 317,
             "figureCode": "Hình 4.2",
-            "caption": "Phân biệt lâm sàng giữa Nám má và Bớt Hori ở phụ nữ Đông Á.",
-            "chapter": "4",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Cải thiện nếp nhăn mảnh vùng quanh mắt dưới trước (A) và sau (B) trẻ hóa không bóc tách."
           }
         ]
       },
@@ -468,13 +500,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_021.jpg",
-            "width": 533,
-            "height": 636,
+            "file": "img_010.jpg",
+            "width": 870,
+            "height": 334,
             "figureCode": "Hình 5.1",
-            "caption": "Đánh giá phổ typ da Fitzpatrick và rối loạn sắc tố thường gặp ở nhóm Latinh.",
-            "chapter": "5",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Đánh giá lão hóa khuôn mặt ở phụ nữ gốc Latinh qua góc chụp chính diện (A), nghiêng (B) và chếch 3/4 (C)."
           }
         ]
       },
@@ -522,13 +552,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_022.jpg",
-            "width": 470,
-            "height": 337,
+            "file": "img_025.jpg",
+            "width": 532,
+            "height": 532,
             "figureCode": "Hình 5.2",
-            "caption": "Phối hợp làm đầy tầng giữa mặt và điều trị rối loạn sắc tố ở bệnh nhân Latinh.",
-            "chapter": "5",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Cải thiện tình trạng tăng sắc tố sau viêm (PIH) vùng trán trước và sau điều trị."
           }
         ]
       },
@@ -549,6 +577,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Không bao giờ dựa vào màu mắt hay ngoại hình chung để đoán đáp ứng laser; luôn hỏi phản ứng da khi ra nắng (dễ bỏng nắng hay dễ sạm đen) để xếp loại Fitzpatrick chính xác."
+          },
+          {
+            "type": "image",
+            "file": "img_027.jpg",
+            "width": 549,
+            "height": 550,
+            "figureCode": "Hình 5.3",
+            "caption": "Cải thiện mảng tăng sắc tố nám má ở bệnh nhân quang týp da Fitzpatrick IV trước và sau điều trị."
           }
         ]
       }
@@ -583,9 +619,7 @@ window.BOOK_CHAPTERS = [
             "width": 596,
             "height": 595,
             "figureCode": "Hình 6.1",
-            "caption": "Đánh giá đa yếu tố quầng thâm quanh mắt ở bệnh nhân Trung Đông và Nam Á.",
-            "chapter": "6",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Cải thiện nám má vùng gò má ở bệnh nhân trung niên trước và sau điều trị."
           }
         ]
       },
@@ -633,13 +667,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_027.jpg",
-            "width": 549,
-            "height": 550,
+            "file": "img_033.jpg",
+            "width": 735,
+            "height": 735,
             "figureCode": "Hình 6.2",
-            "caption": "Chiến lược triệt lông an toàn tránh hiện tượng kích thích mọc lông nghịch thường trên typ da IV–V.",
-            "chapter": "6",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Tạo hình góc hàm, đường viền hàm và cằm ở bệnh nhân nữ trước và sau tiêm chất làm đầy."
           }
         ]
       },
@@ -660,6 +692,30 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Khi triệt lông vùng ria mép và cằm cho phụ nữ Nam Á – Trung Đông, luôn sàng lọc hội chứng buồng trứng đa nang (PCOS) nếu có dấu hiệu cường androgen đi kèm."
+          },
+          {
+            "type": "image",
+            "file": "img_037.jpg",
+            "width": 445,
+            "height": 508,
+            "figureCode": "Hình 6.3",
+            "caption": "Cải thiện đường nét vùng giữa mặt và rãnh mũi má ở phụ nữ Trung Đông trước và sau tiêm filler."
+          },
+          {
+            "type": "image",
+            "file": "img_039.jpg",
+            "width": 520,
+            "height": 785,
+            "figureCode": "Hình 6.4",
+            "caption": "Cải thiện mật độ tóc vùng đỉnh đầu ở hai bệnh nhân Nam Á (A, B) sau điều trị rụng tóc nội tiết."
+          },
+          {
+            "type": "image",
+            "file": "img_040.jpg",
+            "width": 530,
+            "height": 802,
+            "figureCode": "Hình 6.5",
+            "caption": "Cải thiện mật độ tóc vùng đỉnh đầu ở hai bệnh nhân (C nữ, D nam) sau điều trị rụng tóc nội tiết."
           }
         ]
       }
@@ -694,9 +750,7 @@ window.BOOK_CHAPTERS = [
             "width": 904,
             "height": 563,
             "figureCode": "Hình 7.1",
-            "caption": "Phân biệt nám thượng bì, nám trung bì và nám hỗn hợp dưới ánh sáng đèn Wood.",
-            "chapter": "7",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Biểu đồ độ tuổi khởi phát các dấu hiệu lão hóa khuôn mặt theo bốn nhóm chủng tộc (Alexis và cs.)."
           }
         ]
       },
@@ -748,9 +802,7 @@ window.BOOK_CHAPTERS = [
             "width": 577,
             "height": 577,
             "figureCode": "Hình 7.2",
-            "caption": "Lộ trình xoay vòng thuốc bôi tấn công và duy trì trong điều trị nám da sẫm màu.",
-            "chapter": "7",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Cải thiện tổn thương sắc tố vùng má – trước tai ở bệnh nhân nam da sẫm màu trước và sau điều trị."
           }
         ]
       },
@@ -805,9 +857,7 @@ window.BOOK_CHAPTERS = [
             "width": 638,
             "height": 554,
             "figureCode": "Hình 8.1",
-            "caption": "Phối hợp peel da nông dịu nhẹ và axit tranexamic trong quản lý nám kháng trị.",
-            "chapter": "8",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Cải thiện trẻ hóa khuôn mặt toàn diện ở bệnh nhân nam trước và sau điều trị."
           }
         ]
       },
@@ -855,13 +905,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_037.jpg",
-            "width": 445,
-            "height": 508,
+            "file": "img_041.jpg",
+            "width": 532,
+            "height": 353,
             "figureCode": "Hình 8.2",
-            "caption": "Biến chứng đốm trắng giảm sắc tố hình hoa giấy khi lạm dụng laser toning quá nhiều buổi.",
-            "chapter": "8",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Biến chứng giảm sắc tố dạng giọt (confetti-like) trên vùng má sau lạm dụng laser toning QS Nd:YAG."
           }
         ]
       },
@@ -882,6 +930,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Không bao giờ dùng IPL hoặc laser bóc tách mạnh làm lựa chọn đầu tay điều trị nám ở người da màu; chỉ can thiệp thủ thuật khi bệnh nhân đã ổn định nền thuốc bôi và chống nắng tối thiểu 4 tuần."
+          },
+          {
+            "type": "image",
+            "file": "img_043.jpg",
+            "width": 470,
+            "height": 712,
+            "figureCode": "Hình 8.3",
+            "caption": "Cải thiện mảng nám vùng gò má trước và sau điều trị bằng laser sắc tố xung picosecond."
           }
         ]
       }
@@ -912,13 +968,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_041.jpg",
-            "width": 532,
-            "height": 353,
+            "file": "img_042.jpg",
+            "width": 291,
+            "height": 533,
             "figureCode": "Hình 9.1",
-            "caption": "So sánh phân bố sắc tố thượng bì và đại thực bào chứa melanin ở trung bì trong PIH.",
-            "chapter": "9",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Tổn thương giảm sắc tố dạng hoa giấy (confetti-like) rải rác trên vùng má sau lạm dụng laser."
           }
         ]
       },
@@ -961,13 +1015,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_042.jpg",
-            "width": 291,
-            "height": 533,
+            "file": "img_046.jpg",
+            "width": 471,
+            "height": 565,
             "figureCode": "Hình 9.2",
-            "caption": "Tiến trình mờ dần vết tăng sắc tố sau viêm khi kiểm soát tốt phản ứng viêm và chống nắng.",
-            "chapter": "9",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Bỏng hóa chất và tăng sắc tố sau peel axit salicylic 20% thực hiện quá dày (cách lần trước 10 ngày)."
           }
         ]
       },
@@ -988,6 +1040,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Trong điều trị mụn ở người da màu, kiểm soát viêm sớm bằng adapalene + benzoyl peroxide hoặc axit azelaic giúp trị đồng thời cả nhân mụn lẫn vết thâm PIH."
+          },
+          {
+            "type": "image",
+            "file": "img_047.jpg",
+            "width": 932,
+            "height": 313,
+            "figureCode": "Hình 9.3",
+            "caption": "Tăng sắc tố sau viêm dạng hình chữ nhật vùng bụng do bỏng laser/IPL trước (A) và mờ dần sau điều trị (B)."
           }
         ]
       }
@@ -1018,13 +1078,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_046.jpg",
+            "file": "img_017.jpg",
             "width": 471,
-            "height": 565,
+            "height": 629,
             "figureCode": "Hình 10.1",
-            "caption": "Phân biệt hình thái sẹo phì đại khu trú và sẹo lồi phát triển vượt ranh giới vết thương.",
-            "chapter": "10",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Biểu hiện lâm sàng sẹo lồi vùng dái tai (A) và nhiều khối sẹo lồi vùng trước xương ức (B)."
           }
         ]
       },
@@ -1069,16 +1127,6 @@ window.BOOK_CHAPTERS = [
                 "Áp lạnh (Cryotherapy) có nguy cơ mất sắc tố vĩnh viễn cao ở typ da V–VI"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_047.jpg",
-            "width": 932,
-            "height": 313,
-            "figureCode": "Hình 10.2",
-            "caption": "Kỹ thuật tiêm nội tổn thương phối hợp Triamcinolone và 5-FU vào lõi sẹo lồi.",
-            "chapter": "10",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
           }
         ]
       },
@@ -1129,13 +1177,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_051.jpg",
-            "width": 706,
-            "height": 425,
+            "file": "img_022.jpg",
+            "width": 470,
+            "height": 337,
             "figureCode": "Hình 11.1",
-            "caption": "Độ xuyên sâu của các bước sóng laser sắc tố 532 nm, 755 nm và 1064 nm.",
-            "chapter": "11",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Cải thiện đốm sắc tố vùng má sau (A) so với trước (B) điều trị bằng laser sắc tố."
           }
         ]
       },
@@ -1183,13 +1229,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_052.jpg",
-            "width": 773,
-            "height": 383,
+            "file": "img_048.jpg",
+            "width": 807,
+            "height": 361,
             "figureCode": "Hình 11.2",
-            "caption": "Cơ chế kéo dài độ rộng xung bảo vệ thượng bì giàu melanin khi triệt lông trên da màu.",
-            "chapter": "11",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Cải thiện mảng tăng sắc tố màu nâu đồng nhất vùng má (CALM) trước và sau điều trị laser."
           }
         ]
       },
@@ -1210,6 +1254,30 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Ở người châu Á điều trị tàn nhang bằng laser 532 nm hoặc 755 nm, tỷ lệ PIH thoáng qua có thể lên đến 10–25%; cần bôi kem chống nắng + ức chế sắc tố ngay sau khi bong vảy."
+          },
+          {
+            "type": "image",
+            "file": "img_050.jpg",
+            "width": 715,
+            "height": 382,
+            "figureCode": "Hình 11.3",
+            "caption": "Cải thiện bớt sắc tố bẩm sinh đậm màu vùng quanh mắt – thái dương ở trẻ em trước và sau điều trị laser."
+          },
+          {
+            "type": "image",
+            "file": "img_051.jpg",
+            "width": 706,
+            "height": 425,
+            "figureCode": "Hình 11.4",
+            "caption": "Cải thiện bớt Ota (tăng sắc tố xanh xám một bên vùng sau tai) trước và sau điều trị laser."
+          },
+          {
+            "type": "image",
+            "file": "img_052.jpg",
+            "width": 773,
+            "height": 383,
+            "figureCode": "Hình 11.5",
+            "caption": "Cải thiện đốm sắc tố mắc phải hai bên giống bớt Ota (ABNOM / bớt Hori) vùng trán trước và sau laser."
           }
         ]
       }
@@ -1240,13 +1308,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_056.jpg",
-            "width": 388,
-            "height": 324,
+            "file": "img_055.jpg",
+            "width": 765,
+            "height": 533,
             "figureCode": "Hình 12.1",
-            "caption": "So sánh đáp ứng mô da sau RF vi kim và laser phân đoạn trên làn da sẫm màu.",
-            "chapter": "12",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Cải thiện sẹo lõm sau mụn vùng má ở bệnh nhân châu Á trước (A) và sau (B) tái tạo bề mặt."
           }
         ]
       },
@@ -1298,9 +1364,7 @@ window.BOOK_CHAPTERS = [
             "width": 657,
             "height": 932,
             "figureCode": "Hình 12.2",
-            "caption": "Ứng dụng peel axit salicylic tạo lớp sương trắng giả an toàn trên bệnh nhân da sẫm màu.",
-            "chapter": "12",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Cải thiện tình trạng tăng sắc tố và kết cấu da mặt ở bệnh nhân quang týp da sẫm trước (A) và sau (B) lột da hóa học."
           }
         ]
       },
@@ -1351,13 +1415,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_061.jpg",
-            "width": 470,
-            "height": 566,
+            "file": "img_011.jpg",
+            "width": 656,
+            "height": 254,
             "figureCode": "Hình 13.1",
-            "caption": "Nguyên lý hủy mỡ bằng nhiệt lạnh (Cryolipolysis) và sóng cao tần an toàn cho da sẫm màu.",
-            "chapter": "13",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "So sánh tình trạng chùng da vùng cổ – hàm (A: Skin laxity) và tích tụ mỡ dưới cằm (B: Submental fat accumulation)."
           }
         ]
       },
@@ -1405,13 +1467,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_062.jpg",
+            "file": "img_061.jpg",
             "width": 470,
-            "height": 333,
+            "height": 566,
             "figureCode": "Hình 13.2",
-            "caption": "Ứng dụng Botulinum toxin và thiết bị tạo hình không xâm lấn an toàn cho mọi typ da.",
-            "chapter": "13",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Hình thái co cơ động vùng gian mày và sống mũi ở phụ nữ gốc Phi khi nhăn mày tối đa."
           }
         ]
       },
@@ -1432,6 +1492,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Botulinum toxin và Filler là hai thủ thuật trẻ hóa an toàn bậc nhất cho bệnh nhân da màu vì bỏ qua hoàn toàn nguy cơ tăng sắc tố sau viêm của các thiết bị nhiệt."
+          },
+          {
+            "type": "image",
+            "file": "img_062.jpg",
+            "width": 470,
+            "height": 333,
+            "figureCode": "Hình 13.3",
+            "caption": "Định vị vùng an toàn cơ cắn (Safety zone) giới hạn bởi bốn đường mốc A, B, C, D khi tiêm độc tố botulinum."
           }
         ]
       }
@@ -1462,13 +1530,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_066.jpg",
-            "width": 470,
-            "height": 470,
+            "file": "img_065.jpg",
+            "width": 405,
+            "height": 472,
             "figureCode": "Hình 14.1",
-            "caption": "Kỹ thuật dùng cannula qua một điểm vào duy nhất giúp giảm thiểu vết thâm điểm tiêm trên da màu.",
-            "chapter": "14",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Cải thiện nếp nhăn quanh miệng và rãnh mũi má ở bệnh nhân nữ lớn tuổi trước (trên) và sau (dưới) tiêm chất làm đầy."
           }
         ]
       },
@@ -1516,13 +1582,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_067.jpg",
-            "width": 634,
-            "height": 640,
+            "file": "img_066.jpg",
+            "width": 470,
+            "height": 470,
             "figureCode": "Hình 14.2",
-            "caption": "Nhận diện rụng tóc do lực kéo (Traction Alopecia) và rụng tóc sẹo ly tâm trung tâm.",
-            "chapter": "14",
-            "source": "Thủ thuật Thẩm mỹ trên Da sẫm màu — Andrew F. Alexis"
+            "caption": "Cải thiện rãnh mũi má trước và sau tiêm chất làm đầy axit hyaluronic."
           }
         ]
       },
@@ -1543,6 +1607,30 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Luôn hướng dẫn bệnh nhân dùng gel hoặc kem chống nắng che phủ các vết bầm nhỏ sau tiêm filler vì máu bầm dưới da kết hợp tia UV dễ gây lắng đọng hemosiderin và sạm da kéo dài."
+          },
+          {
+            "type": "image",
+            "file": "img_067.jpg",
+            "width": 634,
+            "height": 640,
+            "figureCode": "Hình 14.3",
+            "caption": "Cải thiện đường nét khuôn mặt và góc hàm ở bệnh nhân nam châu Á trước và sau tiêm chất làm đầy."
+          },
+          {
+            "type": "image",
+            "file": "img_070.jpg",
+            "width": 470,
+            "height": 927,
+            "figureCode": "Hình 14.4",
+            "caption": "Phục hồi mật độ tóc vùng thái dương ở bệnh nhân rụng tóc do lực kéo (Traction Alopecia) trước (A) và sau (B)."
+          },
+          {
+            "type": "image",
+            "file": "img_071.jpg",
+            "width": 956,
+            "height": 925,
+            "figureCode": "Hình 14.5",
+            "caption": "Quy trình ghép thử nghiệm (test grafting) đánh giá tỷ lệ sống nang tóc ở bệnh nhân nữ gốc Phi bị rụng tóc sẹo."
           }
         ]
       }

@@ -3,7 +3,7 @@ window.SLIDES_DATA = [
     "chapter": "0",
     "layout": "title",
     "title": "Soi da Căn bản: Dermoscopy The Essentials",
-    "subtitle": "10 Chuyên đề Lâm sàng · 40 MCQ · 14 Spot Test · 10 Case Rubric 10đ",
+    "subtitle": "10 Chuyên đề Lâm sàng · 40 MCQ · 15 Spot Test · 10 Case Rubric 10đ",
     "bullets": [
       "Làm chủ Danh sách kiểm tra 3 điểm (3-Point Checklist) và Hệ thống đèn giao thông",
       "Thực hành Thuật toán 2 bước và Phân tích mẫu phân biệt tổn thương hắc tố vs không hắc tố",
@@ -28,7 +28,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Tổng điểm ≥ 2/3 trên bảng kiểm 3 điểm là chỉ định cắt bỏ hoặc chuyển khám chuyên khoa sâu.",
     "imageFile": "img_001.jpg",
-    "imageCaption": "U hắc tố đạt 3/3 điểm: bất đối xứng, mạng lưới dày không đều (vòng tròn) và cấu trúc xanh trắng (*)",
+    "imageCaption": "U hắc tố đạt 3/3 điểm trên Danh sách kiểm tra 3 điểm: bất đối xứng rõ, mạng lưới không điển hình (vòng tròn) và cấu trúc xanh trắng (*).",
     "speakerNotes": "Bảng kiểm 3 điểm ưu tiên độ nhạy cao cho người mới thực hành."
   },
   {
@@ -44,7 +44,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Không bao giờ đè mạnh kính tiếp xúc khi tìm mạch máu của u hắc tố không sắc tố hoặc BCC.",
     "imageFile": "img_003.jpg",
-    "imageCaption": "Nốt ruồi lành tính đối xứng với mạng lưới đều mờ dần ra ngoại vi (0–1 điểm)",
+    "imageCaption": "Nốt ruồi lành tính (0–1 điểm): mạng lưới sắc tố nâu đều đặn, nhạt dần ra ngoại vi, không có cấu trúc xanh trắng.",
     "speakerNotes": "Minh họa hình ảnh lành tính đạt 0–1 điểm."
   },
   {
@@ -59,13 +59,13 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn hoàn thành Bước 1 trước khi áp dụng quy tắc ABCD để tránh chẩn đoán nhầm dày sừng tiết bã thành melanoma.",
-    "imageFile": "img_016.jpg",
-    "imageCaption": "Tổn thương tế bào hắc tố có vùng sắc tố đen lệch tâm cần cắt bỏ",
+    "imageFile": "img_262.jpg",
+    "imageCaption": "Nốt ruồi Reed / Spitz sắc tố với mẫu sao băng (starburst) đối xứng 360° gồm các vệt tua rua tỏa đều ra ngoại vi.",
     "speakerNotes": "Thuật toán 2 bước là nền tảng tư duy của mọi bác sĩ soi da."
   },
   {
     "chapter": "2",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Các Mẫu Tổng thể (Global Patterns) Trong Soi da",
     "subtitle": "Chương 2 · Phân loại Kiến trúc",
     "bullets": [
@@ -103,8 +103,8 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Đừng chỉ nhìn một góc tổn thương; luôn đánh giá kiến trúc tổng thể trước rồi mới soi chi tiết cục bộ.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_016.jpg",
+    "imageCaption": "Tổn thương sắc tố nghi ngờ (≥ 2 điểm) với vùng tăng sắc tố đen xanh lệch tâm (vòng tròn trắng) và bất đối xứng cấu trúc.",
     "speakerNotes": "Bảng đối chiếu nhanh các mẫu tổng thể."
   },
   {
@@ -120,7 +120,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Sự xuất hiện vùng thoái triển rộng (>10% diện tích) hoặc hạt tiêu trên nốt sắc tố là dấu hiệu cảnh báo mạnh của melanoma.",
     "imageFile": "img_033.jpg",
-    "imageCaption": "Vùng thoái triển trắng xám hạt tiêu (*) ở trung tâm khối u hắc tố",
+    "imageCaption": "U hắc tố thoái triển với vùng trung tâm trắng xám kèm chấm hạt tiêu (*) và vệt rìa bất đối xứng (mũi tên).",
     "speakerNotes": "Tương quan độ sâu mô học theo màu sắc."
   },
   {
@@ -142,7 +142,7 @@ window.SLIDES_DATA = [
   },
   {
     "chapter": "4",
-    "layout": "bullets",
+    "layout": "two_col_image",
     "title": "Phân biệt Nốt ruồi Bẩm sinh, Da & Nốt ruồi Xanh",
     "subtitle": "Chương 4 · Thực hành Phân biệt",
     "bullets": [
@@ -152,8 +152,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nốt ruồi xanh mới xuất hiện gần đây hoặc có đa màu sắc cần cắt bỏ để loại trừ di căn melanoma hoặc u hắc tố xanh.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_011.jpg",
+    "imageCaption": "Nốt ruồi mạng lưới điển hình lành tính với đường lưới nâu đều đặn và đỉnh nhú sáng.",
     "speakerNotes": "Phân biệt các nốt ruồi lành tính thường gặp."
   },
   {
@@ -168,8 +168,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi tổn thương dạng Spitz mới xuất hiện ở người lớn (>12–15 tuổi) đều nên được cắt bỏ để loại trừ melanoma.",
-    "imageFile": "img_021.jpg",
-    "imageCaption": "Tổn thương dạng Spitz cần đánh giá kỹ theo tuổi bệnh nhân",
+    "imageFile": "img_284.jpg",
+    "imageCaption": "Nốt ruồi xanh lành tính (Blue nevus) với vùng sắc tố màu xanh thép đồng nhất lan tỏa toàn bộ tổn thương.",
     "speakerNotes": "Quản lý an toàn các tổn thương spitzoid."
   },
   {
@@ -184,13 +184,29 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở nốt hồng phát triển nhanh không rõ sắc tố, luôn dùng soi da phân cực không tiếp xúc để tìm mạch máu đa hình thái.",
-    "imageFile": "img_026.jpg",
-    "imageCaption": "U hắc tố lan nông điển hình với màn che xanh trắng (*) và rìa bất đối xứng",
+    "imageFile": "img_005.jpg",
+    "imageCaption": "U hắc tố lan nông bất đối xứng với vùng trắng sẹo thoái triển (mũi tên), mạng lưới không điển hình và chấm sắc tố (vòng tròn).",
     "speakerNotes": "Nhận diện cả thể có sắc tố và không sắc tố."
   },
   {
-    "chapter": "6",
+    "chapter": "5",
     "layout": "bullets",
+    "title": "Cảnh giác U Hắc tố Dạng nốt & Không Sắc tố",
+    "subtitle": "Chương 5 · Thể Lâm sàng Nguy hiểm",
+    "bullets": [
+      "U hắc tố dạng nốt thường thiếu mạng lưới sắc tố và phát triển chiều sâu rất nhanh (quy tắc EFG).",
+      "U hắc tố không sắc tố thiếu melanin nên không áp dụng được tiêu chuẩn mạng lưới hay chấm nâu.",
+      "Chìa khóa nhận diện: nền hồng sữa kết hợp mạch máu chấm và mạch máu thẳng không đều."
+    ],
+    "table": null,
+    "pearl": "Bất kỳ nốt hồng đỏ nào lớn nhanh quá 1 tháng chưa rõ nguyên nhân đều phải soi da tìm mạch máu và sinh thiết.",
+    "imageFile": "",
+    "imageCaption": "",
+    "speakerNotes": "Nhấn mạnh quy tắc EFG cho nốt nghi ngờ."
+  },
+  {
+    "chapter": "6",
+    "layout": "two_col_image",
     "title": "Dày sừng Tiết bã & U xơ Da (Dermatofibroma)",
     "subtitle": "Chương 6 · Tổn thương Lành tính Không phải Hắc tố",
     "bullets": [
@@ -201,9 +217,25 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nang giả milia quan sát rõ nhất bằng chế độ soi da không phân cực (hoặc tiếp xúc) hơn là phân cực.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_221.jpg",
+    "imageCaption": "Dày sừng tiết bã lành tính với nhiều nang giả milia sáng (mũi tên đen) và lỗ mở giống nhân mụn (mũi tên trắng).",
     "speakerNotes": "Tránh cắt bỏ nhầm dày sừng tiết bã sẫm màu."
+  },
+  {
+    "chapter": "6",
+    "layout": "two_col_image",
+    "title": "Nhận diện Dày sừng Ánh sáng (Actinic Keratosis)",
+    "subtitle": "Chương 6 · Tổn thương Tiền Ung thư Vùng Mặt",
+    "bullets": [
+      "Xuất hiện trên vùng da phơi nắng mạn tính (trán, má, da đầu hói) với bề mặt nhám như giấy nhám.",
+      "Soi da không sắc tố thấy 'mẫu dâu tây': nền ban đỏ giả mạng lưới quanh lỗ nang lông rộng chứa nút sừng.",
+      "Tiến triển thành bệnh Bowen khi xuất hiện thêm mạch máu cuộn cầu thận xếp cụm."
+    ],
+    "table": null,
+    "pearl": "Sờ cảm giác nhám bề mặt kết hợp mẫu dâu tây trên soi da giúp chẩn đoán nhanh dày sừng ánh sáng.",
+    "imageFile": "img_255.jpg",
+    "imageCaption": "U xơ da (Dermatofibroma) kinh điển với mảng trắng sẹo ở trung tâm (*) bao quanh bởi vòng mạng lưới sắc tố nâu mảnh (mũi tên).",
+    "speakerNotes": "Phân biệt dày sừng ánh sáng với dày sừng tiết bã."
   },
   {
     "chapter": "7",
@@ -217,13 +249,13 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mạch máu hình cây sắc nét như cành cây trên nền trắng hồng là dấu hiệu đặc trưng nhất của BCC dạng nốt.",
-    "imageFile": "img_011.jpg",
-    "imageCaption": "Mạch máu phân nhánh và cấu trúc đặc trưng của tổn thương nghi ngờ BCC",
+    "imageFile": "img_015.jpg",
+    "imageCaption": "Ung thư biểu mô tế bào đáy (BCC) dạng nốt với mạch máu phân nhánh sắc nét hình cây và ổ sắc tố xanh xám (mũi tên).",
     "speakerNotes": "Phân biệt BCC với melanoma và dày sừng tiết bã."
   },
   {
     "chapter": "7",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Bản đồ Hình thái Mạch máu Trong Soi da",
     "subtitle": "Chương 7 · Chẩn đoán Không Sắc tố",
     "bullets": [
@@ -261,13 +293,13 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Mạch máu đa hình thái (kết hợp nhiều kiểu mạch trên cùng tổn thương) là dấu hiệu báo động ác tính cao.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_357.jpg",
+    "imageCaption": "Bệnh Bowen (SCC tại chỗ): mảng hồng đóng vảy không đều kèm các cụm mạch máu cuộn cầu thận.",
     "speakerNotes": "Tổng hợp các kiểu mạch máu cốt lõi."
   },
   {
     "chapter": "8",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Soi da Vùng Đặc biệt: Mặt, Lòng bàn tay – Chân & Móng",
     "subtitle": "Chương 8 · Giải phẫu Đặc thù",
     "bullets": [
@@ -300,75 +332,9 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Quy tắc vàng vùng lòng bàn tay – chân: Rãnh (Furrow) = Lành tính; Gờ (Ridge) = Ác tính.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_340.jpg",
+    "imageCaption": "U hắc tố giường móng (melanonychia dọc) với các đường sắc tố không đều về độ dày/màu sắc và dấu hiệu Hutchinson.",
     "speakerNotes": "Soi da vùng đặc biệt có thuật toán riêng khác với da thân mình."
-  },
-  {
-    "chapter": "9",
-    "layout": "bullets",
-    "title": "U máu Anh đào, Xuất huyết Dưới sừng & U hạt Sinh mủ",
-    "subtitle": "Chương 9 · Tổn thương Mạch máu & Giả Sắc tố",
-    "bullets": [
-      "U máu anh đào (Cherry angioma): các hồ mạch máu đỏ tím ngăn cách bởi vách sợi trắng.",
-      "U máu bị huyết khối có thể chuyển đen sẫm, nhưng tìm thấy hồ đỏ ở rìa giúp loại trừ melanoma.",
-      "Xuất huyết dưới sừng ở gót chân (Black heel): các đốm đỏ nâu/đen dạng sỏi trên gờ da, gọt nhẹ lớp sừng sẽ hết.",
-      "U hạt sinh mủ: nền đỏ chia thùy bởi vách trắng kèm vòng vảy cổ; vẫn phải gửi mô bệnh học sau cắt."
-    ],
-    "table": null,
-    "pearl": "Gọt nhẹ lớp sừng (paring) giúp phân biệt nhanh xuất huyết dưới sừng lành tính với u hắc tố đầu chi.",
-    "imageFile": "",
-    "imageCaption": "",
-    "speakerNotes": "Tránh nhầm lẫn máu tụ dưới sừng với sắc tố melanin."
-  },
-  {
-    "chapter": "10",
-    "layout": "bullets",
-    "title": "Quy tắc Vàng 'If in Doubt, Cut It Out!' & Theo dõi Số hóa",
-    "subtitle": "Chương 10 · An toàn Lâm sàng",
-    "bullets": [
-      "Không bao giờ dùng soi da để trì hoãn cắt bỏ một tổn thương lâm sàng phát triển nhanh hoặc còn nghi ngờ.",
-      "Tuyệt đối không đốt laser hoặc áp lạnh phá hủy tổn thương sắc tố chưa loại trừ chắc chắn melanoma.",
-      "Theo dõi soi da kỹ thuật số tuần tự (3 tháng hoặc 6–12 tháng) cho bệnh nhân nhiều nốt ruồi loạn sản.",
-      "Luôn tìm dấu hiệu 'con vịt xấu xí' (Ugly duckling sign) khi khám toàn thân."
-    ],
-    "table": null,
-    "pearl": "Bác sĩ giỏi không phải người không bao giờ cắt nhầm nốt ruồi lành, mà là người không bao giờ bỏ sót u hắc tố ác tính.",
-    "imageFile": "",
-    "imageCaption": "",
-    "speakerNotes": "Thông điệp an toàn tối thượng kết thúc khóa học."
-  },
-  {
-    "chapter": "5",
-    "layout": "bullets",
-    "title": "Cảnh giác U Hắc tố Dạng nốt & Không Sắc tố",
-    "subtitle": "Chương 5 · Thể Lâm sàng Nguy hiểm",
-    "bullets": [
-      "U hắc tố dạng nốt thường thiếu mạng lưới sắc tố và phát triển chiều sâu rất nhanh (quy tắc EFG).",
-      "U hắc tố không sắc tố thiếu melanin nên không áp dụng được tiêu chuẩn mạng lưới hay chấm nâu.",
-      "Chìa khóa nhận diện: nền hồng sữa kết hợp mạch máu chấm và mạch máu thẳng không đều."
-    ],
-    "table": null,
-    "pearl": "Bất kỳ nốt hồng đỏ nào lớn nhanh quá 1 tháng chưa rõ nguyên nhân đều phải soi da tìm mạch máu và sinh thiết.",
-    "imageFile": "",
-    "imageCaption": "",
-    "speakerNotes": "Nhấn mạnh quy tắc EFG cho nốt nghi ngờ."
-  },
-  {
-    "chapter": "6",
-    "layout": "bullets",
-    "title": "Nhận diện Dày sừng Ánh sáng (Actinic Keratosis)",
-    "subtitle": "Chương 6 · Tổn thương Tiền Ung thư Vùng Mặt",
-    "bullets": [
-      "Xuất hiện trên vùng da phơi nắng mạn tính (trán, má, da đầu hói) với bề mặt nhám như giấy nhám.",
-      "Soi da không sắc tố thấy 'mẫu dâu tây': nền ban đỏ giả mạng lưới quanh lỗ nang lông rộng chứa nút sừng.",
-      "Tiến triển thành bệnh Bowen khi xuất hiện thêm mạch máu cuộn cầu thận xếp cụm."
-    ],
-    "table": null,
-    "pearl": "Sờ cảm giác nhám bề mặt kết hợp mẫu dâu tây trên soi da giúp chẩn đoán nhanh dày sừng ánh sáng.",
-    "imageFile": "",
-    "imageCaption": "",
-    "speakerNotes": "Phân biệt dày sừng ánh sáng với dày sừng tiết bã."
   },
   {
     "chapter": "8",
@@ -385,6 +351,40 @@ window.SLIDES_DATA = [
     "imageFile": "",
     "imageCaption": "",
     "speakerNotes": "Tiếp cận sọc đen móng an toàn."
+  },
+  {
+    "chapter": "9",
+    "layout": "two_col_image",
+    "title": "U máu Anh đào, Xuất huyết Dưới sừng & U hạt Sinh mủ",
+    "subtitle": "Chương 9 · Tổn thương Mạch máu & Giả Sắc tố",
+    "bullets": [
+      "U máu anh đào (Cherry angioma): các hồ mạch máu đỏ tím ngăn cách bởi vách sợi trắng.",
+      "U máu bị huyết khối có thể chuyển đen sẫm, nhưng tìm thấy hồ đỏ ở rìa giúp loại trừ melanoma.",
+      "Xuất huyết dưới sừng ở gót chân (Black heel): các đốm đỏ nâu/đen dạng sỏi trên gờ da, gọt nhẹ lớp sừng sẽ hết.",
+      "U hạt sinh mủ: nền đỏ chia thùy bởi vách trắng kèm vòng vảy cổ; vẫn phải gửi mô bệnh học sau cắt."
+    ],
+    "table": null,
+    "pearl": "Gọt nhẹ lớp sừng (paring) giúp phân biệt nhanh xuất huyết dưới sừng lành tính với u hắc tố đầu chi.",
+    "imageFile": "img_246.jpg",
+    "imageCaption": "U máu anh đào (Cherry angioma) với các hồ mạch máu đỏ–tím giới hạn sắc nét ngăn cách bởi vách sợi trắng.",
+    "speakerNotes": "Tránh nhầm lẫn máu tụ dưới sừng với sắc tố melanin."
+  },
+  {
+    "chapter": "10",
+    "layout": "two_col_image",
+    "title": "Quy tắc Vàng 'If in Doubt, Cut It Out!' & Theo dõi Số hóa",
+    "subtitle": "Chương 10 · An toàn Lâm sàng",
+    "bullets": [
+      "Không bao giờ dùng soi da để trì hoãn cắt bỏ một tổn thương lâm sàng phát triển nhanh hoặc còn nghi ngờ.",
+      "Tuyệt đối không đốt laser hoặc áp lạnh phá hủy tổn thương sắc tố chưa loại trừ chắc chắn melanoma.",
+      "Theo dõi soi da kỹ thuật số tuần tự (3 tháng hoặc 6–12 tháng) cho bệnh nhân nhiều nốt ruồi loạn sản.",
+      "Luôn tìm dấu hiệu 'con vịt xấu xí' (Ugly duckling sign) khi khám toàn thân."
+    ],
+    "table": null,
+    "pearl": "Bác sĩ giỏi không phải người không bao giờ cắt nhầm nốt ruồi lành, mà là người không bao giờ bỏ sót u hắc tố ác tính.",
+    "imageFile": "img_335.jpg",
+    "imageCaption": "Xuất huyết dưới móng lành tính với đám màu đỏ thẫm–đen đồng nhất cần phân biệt với u hắc tố để tránh cắt bỏ nhầm.",
+    "speakerNotes": "Thông điệp an toàn tối thượng kết thúc khóa học."
   },
   {
     "chapter": "10",

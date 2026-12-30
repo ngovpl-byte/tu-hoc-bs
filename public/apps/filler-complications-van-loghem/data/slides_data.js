@@ -12,15 +12,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phòng ngừa là chìa khóa số một, nhưng nhận diện sớm và hành động đúng trong 'cửa sổ vàng' quyết định bảo tồn mô và thị lực.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Giải phẫu động mạch vùng mặt – nền tảng phòng ngừa tắc mạch",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Slide mở đầu tổng hợp cấu trúc 12 chương từ cuốn sách Soft Tissue Filler Complications (Jani van Loghem & Philippe Snozzi)."
   },
   {
     "chapter": "1",
     "layout": "bullets",
     "title": "Bộ ba Yếu tố Nguy cơ & Khai thác Tiền sử Bệnh án",
-    "subtitle": "Chương 1 · Phòng ngừa Biến chứng Toàn diện [tr.13–15]",
+    "subtitle": "Chương 1 · Phòng ngừa Biến chứng Toàn diện",
     "bullets": [
       "Bệnh nhân: bất đối xứng giải phẫu, tiền sử nâng mũi/sẹo xơ, cơ địa phù mặt buổi sáng, dị ứng lidocaine.",
       "Thuốc men: rà soát thuốc chống đông/kháng tiểu cầu (aspirin, clopidogrel, warfarin) và thuốc ức chế miễn dịch.",
@@ -37,7 +37,7 @@ window.SLIDES_DATA = [
     "chapter": "1",
     "layout": "table",
     "title": "Bảng Phòng ngừa Các Biến chứng Thường gặp",
-    "subtitle": "Chương 1 · Chiến lược Giảm thiểu Rủi ro Trước và Trong tiêm [tr.16]",
+    "subtitle": "Chương 1 · Chiến lược Giảm thiểu Rủi ro Trước và Trong tiêm",
     "bullets": [],
     "table": {
       "headers": [
@@ -76,7 +76,7 @@ window.SLIDES_DATA = [
     "chapter": "1",
     "layout": "bullets",
     "title": "Đặc tính Sản phẩm: Lưu biến, Hút ẩm & Liên kết chéo",
-    "subtitle": "Chương 1 · Lựa chọn Chất làm đầy Theo Vùng Giải phẫu [tr.17]",
+    "subtitle": "Chương 1 · Lựa chọn Chất làm đầy Theo Vùng Giải phẫu",
     "bullets": [
       "Độ đàn hồi G' và độ kết dính cao dễ vón cục tạo nốt sần ở vùng cơ động mạnh như quanh miệng, môi.",
       "HA trong suốt đặt nông gây hiệu ứng Tyndall xanh; CaHA đục đặt nông gây mảng vàng lộ dưới da.",
@@ -94,7 +94,7 @@ window.SLIDES_DATA = [
     "chapter": "2",
     "layout": "two_col_image",
     "title": "Giải phẫu Động mạch Mặt & Hướng tiếp cận An toàn",
-    "subtitle": "Chương 2 · Độ sâu & Hướng đi Động mạch [tr.18–20]",
+    "subtitle": "Chương 2 · Độ sâu & Hướng đi Động mạch",
     "bullets": [
       "Trước khi tiêm phải xác định: (1) độ sâu & hướng động mạch liên quan, (2) mức nguy cơ mù lòa của vùng.",
       "Cannula vẫn có thể xuyên vào động mạch nếu mạch cố định trong mô xơ/ống thần kinh và đi song song trục mạch.",
@@ -103,15 +103,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đừng bao giờ mặc định giải phẫu mạch máu đối xứng hai bên hoặc giống hệt sách giáo khoa.",
-    "imageFile": "img_003.jpg",
-    "imageCaption": "Hình 1: Hướng dòng chảy các động mạch vùng mặt [tr.18]",
+    "imageFile": "img_002.jpg",
+    "imageCaption": "Hình 2.1: Sơ đồ giải phẫu hệ thống động mạch vùng mặt và hướng dòng chảy máu trên mặt phẳng chính diện và nghiêng.",
     "speakerNotes": "Phân tích hai điều kiện khiến cannula đi vào lòng động mạch trong nghiên cứu trên xác."
   },
   {
     "chapter": "2",
     "layout": "bullets",
     "title": "Angiosome, Mạch nối (Choke Vessels) & Sự khác biệt HA vs CaHA",
-    "subtitle": "Chương 2 · Cơ chế Thiếu máu Nội mạch [tr.19]",
+    "subtitle": "Chương 2 · Cơ chế Thiếu máu Nội mạch",
     "bullets": [
       "Angiosome là đơn vị mô giải phẫu được nuôi bởi một động mạch nguồn và liên kết với vùng kế cận qua choke vessels.",
       "HA khi vào lòng động mạch gây viêm nội mạch mạnh làm co thắt choke vessels, khu trú vùng tắc nhưng tăng nguy cơ hoại tử ngay ở liều thấp.",
@@ -128,7 +128,7 @@ window.SLIDES_DATA = [
     "chapter": "2",
     "layout": "two_col_image",
     "title": "Liều JVL (≤ 0,025 mL), Đè ép Mũi & Test Hút dịch",
-    "subtitle": "Chương 2 · 10 Nguyên tắc Kỹ thuật Tiêm An toàn [tr.21–25]",
+    "subtitle": "Chương 2 · 10 Nguyên tắc Kỹ thuật Tiêm An toàn",
     "bullets": [
       "Tại vùng nguy cơ cao quanh mắt/mũi: tiêm chậm và giữ thể tích mỗi dải ≤ 0,025 mL (liều JVL).",
       "Dùng tay không thuận ép điểm giữa hai xương mũi khi tiêm vùng mũi để chặn tạm thời dòng thông nối lên động mạch mắt.",
@@ -138,14 +138,14 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Thể tích cần để cục tắc đi ngược dòng tới nhánh động mạch võng mạc trung tâm chỉ 0,04–0,12 mL; giữ bolus ≤ 0,025 mL giúp giảm nguy cơ mù xuống gần như bằng không.",
     "imageFile": "img_003.jpg",
-    "imageCaption": "Hình 2: Ép chặn tạm thời động mạch gốc mũi khi tiêm cannula [tr.22]",
+    "imageCaption": "Hình 2.2: Kỹ thuật dùng hai ngón tay ép chặn tạm thời nhánh động mạch góc mũi khi tiêm cannula sống mũi.",
     "speakerNotes": "Nhấn mạnh không bao giờ dựa hoàn toàn vào kết quả hút ngược âm tính."
   },
   {
     "chapter": "3",
     "layout": "table",
     "title": "Chẩn đoán Phân biệt Biến chứng Đổi màu Da",
-    "subtitle": "Chương 3 · Tiếp cận theo Thời điểm & Màu sắc [tr.31, 34]",
+    "subtitle": "Chương 3 · Tiếp cận theo Thời điểm & Màu sắc",
     "bullets": [],
     "table": {
       "headers": [
@@ -190,7 +190,7 @@ window.SLIDES_DATA = [
     "chapter": "3",
     "layout": "bullets",
     "title": "Xử trí Bầm tím, Hemosiderin & Tăng sắc tố Sau viêm (PIH)",
-    "subtitle": "Chương 3 · Tối ưu Hồi phục Thẩm mỹ [tr.32–33]",
+    "subtitle": "Chương 3 · Tối ưu Hồi phục Thẩm mỹ",
     "bullets": [
       "Không ngừng thuốc chống đông/kháng tiểu cầu nếu bệnh nhân có nguy cơ tim mạch cao.",
       "Chườm lạnh giảm phù và co mạch, nhưng hạ nhiệt quá sâu có thể làm chậm hoạt động protein đông máu.",
@@ -207,7 +207,7 @@ window.SLIDES_DATA = [
     "chapter": "3",
     "layout": "two_col_image",
     "title": "Hiệu ứng Tyndall (HA) vs Lắng đọng Nông (CaHA)",
-    "subtitle": "Chương 3 · Vai trò Hyaluronidase & Laser Phân đoạn [tr.34–35]",
+    "subtitle": "Chương 3 · Vai trò Hyaluronidase & Laser Phân đoạn",
     "bullets": [
       "Hiệu ứng Tyndall xảy ra khi gel HA đặt quá nông ở vùng da mỏng (rãnh lệ) gây tán xạ ánh sáng xanh.",
       "Xử trí Tyndall rất đơn giản và hiệu quả bằng tiêm hyaluronidase liều phù hợp.",
@@ -216,15 +216,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Laser phân đoạn (CO2 / Er:YAG) là giải pháp hiệu quả thay thế cắt bỏ phẫu thuật cho lắng đọng CaHA nông vùng rãnh lệ.",
-    "imageFile": "img_004.jpg",
-    "imageCaption": "Hình 5: Cặn CaHA nông vùng rãnh lệ trước và sau xử trí bằng laser phân đoạn [tr.35]",
+    "imageFile": "img_005.jpg",
+    "imageCaption": "Hình 3.1: Cặn CaHA đặt quá nông vùng rãnh lệ (1, 2) và cải thiện sau xử trí bằng laser phân đoạn (3).",
     "speakerNotes": "Trình bày ca lâm sàng minh họa hiệu quả của laser phân đoạn trên lắng đọng CaHA."
   },
   {
     "chapter": "4",
     "layout": "bullets",
     "title": "Phân loại Phù nề & Phân biệt Dị ứng Type I vs Type IV",
-    "subtitle": "Chương 4 · Tiếp cận Theo Mốc Thời gian Khởi phát [tr.36–38]",
+    "subtitle": "Chương 4 · Tiếp cận Theo Mốc Thời gian Khởi phát",
     "bullets": [
       "Khởi phát phút–giờ không ngứa: phù sau can thiệp sinh lý (chườm mát, bromelain TID, tự hết sau ~1 tuần).",
       "Khởi phát phút–giờ kèm ngứa/mề đay/phù mạch: nổi mề đay vật lý hoặc dị ứng tức thì type I qua IgE.",
@@ -241,7 +241,7 @@ window.SLIDES_DATA = [
     "chapter": "4",
     "layout": "bullets",
     "title": "Phác đồ Cấp cứu Sốc Phản vệ Độ II–IV Tại Phòng khám",
-    "subtitle": "Chương 4 · Xử trí Khẩn cấp Phù nề Kèm Triệu chứng Toàn thân [tr.36]",
+    "subtitle": "Chương 4 · Xử trí Khẩn cấp Phù nề Kèm Triệu chứng Toàn thân",
     "bullets": [
       "Dấu hiệu báo động: phù mạch/mề đay kèm khó thở, khò khè, đau bụng hoặc tụt huyết áp.",
       "Hành động tức thì: gọi xe cấp cứu, đặt bệnh nhân nằm ngửa kê cao hai chân, giữ thông thoáng đường thở.",
@@ -258,7 +258,7 @@ window.SLIDES_DATA = [
     "chapter": "4",
     "layout": "two_col_image",
     "title": "Phù Gò má (Malar Edema): Cơ chế & Điều trị",
-    "subtitle": "Chương 4 · Chèn ép Hệ Bạch huyết Vùng Dưới mắt [tr.38]",
+    "subtitle": "Chương 4 · Chèn ép Hệ Bạch huyết Vùng Dưới mắt",
     "bullets": [
       "Xảy ra khi filler chèn ép dòng dẫn lưu bạch huyết giữa dây chằng giữ cơ vòng mắt (ORL) và dây chằng gò má – da (ZCL).",
       "Nguy cơ cao hơn khi dùng sản phẩm có độ đàn hồi/độ nhớt cao hoặc đặt không đúng lớp sâu.",
@@ -268,14 +268,14 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Phù gò má dễ gặp hơn ở bệnh nhân có tiền sử phù dưới mắt buổi sáng hoặc đặt filler hút ẩm quá nhiều vùng rãnh lệ.",
     "imageFile": "img_006.jpg",
-    "imageCaption": "Hình 8: Phù nề vùng gò má 1 tuần sau tiêm CaHA vùng rãnh lệ và diễn biến hồi phục [tr.38]",
+    "imageCaption": "Hình 4.1: Diễn biến phù nề vùng gò má (malar edema) sau tiêm rãnh lệ và quá trình hồi phục sau xử trí.",
     "speakerNotes": "Giải thích giải phẫu dây chằng ORL và ZCL trong cơ chế ứ trệ bạch huyết."
   },
   {
     "chapter": "5",
     "layout": "bullets",
     "title": "Nhiễm trùng Da – Mô mềm (SSTI) & Nguyên tắc Vô trùng",
-    "subtitle": "Chương 5 · Phòng ngừa Xâm nhập Vi khuẩn [tr.39–40]",
+    "subtitle": "Chương 5 · Phòng ngừa Xâm nhập Vi khuẩn",
     "bullets": [
       "Tác nhân cấp tính thường gặp: Staphylococcus aureus (áp xe) và Streptococci (viêm quầng, viêm mô tế bào).",
       "Nhiễm trùng muộn (> 2 tuần) gợi ý vi khuẩn ít độc lực tạo màng sinh học (S. epidermidis, P. acnes, Pseudomonas).",
@@ -292,7 +292,7 @@ window.SLIDES_DATA = [
     "chapter": "5",
     "layout": "table",
     "title": "Thuật toán Xử trí Nhiễm trùng Cấp & Áp xe",
-    "subtitle": "Chương 5 · Phân tầng Nguy cơ & Kháng sinh [tr.40]",
+    "subtitle": "Chương 5 · Phân tầng Nguy cơ & Kháng sinh",
     "bullets": [],
     "table": {
       "headers": [
@@ -332,7 +332,7 @@ window.SLIDES_DATA = [
     "chapter": "5",
     "layout": "bullets",
     "title": "Tái hoạt Virus Herpes Simplex & Cạm bẫy Lâm sàng",
-    "subtitle": "Chương 5 · Dự phòng, Điều trị & Chẩn đoán Phân biệt [tr.41]",
+    "subtitle": "Chương 5 · Dự phòng, Điều trị & Chẩn đoán Phân biệt",
     "bullets": [
       "Thường gặp sau tiêm vùng da môi, viền môi, niêm mạc mũi hoặc khẩu cái cứng.",
       "Dự phòng ở bệnh nhân tiền sử herpes tái phát: Valaciclovir 500 mg uống 2 lần/ngày trong 3 ngày.",
@@ -349,7 +349,7 @@ window.SLIDES_DATA = [
     "chapter": "6",
     "layout": "bullets",
     "title": "Phân loại Nốt sần & Xử trí Nốt Không viêm",
-    "subtitle": "Chương 6 · Phân biệt Lâm sàng (Nốt) vs Mô học (U hạt) [tr.42–44]",
+    "subtitle": "Chương 6 · Phân biệt Lâm sàng (Nốt) vs Mô học (U hạt)",
     "bullets": [
       "Nốt sần (nodule) là mô tả lâm sàng; u hạt (granuloma) là chẩn đoán mô bệnh học.",
       "Nốt không viêm sớm do tiêm quá mức, quá nông hoặc di chuyển gel vùng cơ động.",
@@ -366,7 +366,7 @@ window.SLIDES_DATA = [
     "chapter": "6",
     "layout": "two_col_image",
     "title": "Hội chứng Đáp ứng Viêm Muộn (LIRS): Chẩn đoán & Cơ chế",
-    "subtitle": "Chương 6 · Tiêu chuẩn ≥ 2/4 Dấu hiệu & Vai trò Biofilm [tr.44–45]",
+    "subtitle": "Chương 6 · Tiêu chuẩn ≥ 2/4 Dấu hiệu & Vai trò Biofilm",
     "bullets": [
       "Chẩn đoán LIRS khi có ≥ 2/4 dấu hiệu: ban đỏ, phù nề, ấn đau, nốt sần sờ thấy, khởi phát ≥ 3 tuần sau tiêm.",
       "Cơ chế đa yếu tố: hệ miễn dịch vật chủ + kích thước/liên kết chéo hạt filler + màng sinh học (S. epidermidis, P. acnes).",
@@ -375,15 +375,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bắt buộc phải có nốt sần rõ mới chẩn đoán LIRS; các vùng tiêm filler trước đó có thể đồng loạt sưng đỏ khi hệ miễn dịch bị kích hoạt.",
-    "imageFile": "img_018.jpg",
-    "imageCaption": "Hình 11: Diễn tiến lâm sàng hội chứng LIRS sau tiêm HA [tr.41]",
+    "imageFile": "img_007.jpg",
+    "imageCaption": "Hình 6.1: Biểu hiện lâm sàng sưng nề và nốt viêm muộn vùng mặt đáp ứng viêm muộn (LIRS) qua các giai đoạn.",
     "speakerNotes": "Trình bày tiêu chuẩn 2/4 dấu hiệu và mốc thời gian ≥ 3 tuần."
   },
   {
     "chapter": "6",
     "layout": "bullets",
     "title": "Điều trị LIRS Kháng trị & LIRS Liên quan Vaccine COVID-19",
-    "subtitle": "Chương 6 · Corticoid, 5-FU, Methotrexate & Trục ACE2 [tr.46]",
+    "subtitle": "Chương 6 · Corticoid, 5-FU, Methotrexate & Trục ACE2",
     "bullets": [
       "Hạn chế lạm dụng kháng sinh nếu không có bằng chứng nhiễm khuẩn chủ động (tránh rối loạn hệ vi sinh).",
       "Bước hai: prednisolone 30 mg/ngày (≤ 7 ngày) hoặc tiêm nội tổn thương triamcinolone + 5-FU (tỷ lệ 3:5:2 với lidocaine).",
@@ -400,7 +400,7 @@ window.SLIDES_DATA = [
     "chapter": "7",
     "layout": "two_col_image",
     "title": "Nhận diện Sớm Thiếu máu Cục bộ Ngoại biên",
-    "subtitle": "Chương 7 · Vùng Nguy cơ & Diễn tiến 4 Giai đoạn [tr.47–50]",
+    "subtitle": "Chương 7 · Vùng Nguy cơ & Diễn tiến 4 Giai đoạn",
     "bullets": [
       "Chuỗi dấu hiệu kinh điển: tái nhợt đột ngột → vân tím mạng lưới (livedo reticularis) → đổi màu xanh xám → mụn mủ/loét/hoại tử.",
       "Tắc mạch môi trên rất dễ bị chẩn đoán nhầm là vết bầm tím hoặc tụ máu thông thường.",
@@ -409,15 +409,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kiểm tra thời gian hồi phục mao mạch (capillary refill) và phân biệt livedo reticularis với bầm tím ngay tại ghế thủ thuật.",
-    "imageFile": "img_023.jpg",
-    "imageCaption": "Hình 14: Thiếu máu cục bộ môi trên – dễ nhầm với khối tụ máu [tr.47]",
+    "imageFile": "img_008.jpg",
+    "imageCaption": "Hình 7.1: Dấu hiệu thiếu máu cục bộ môi trên (mảng tím tái ranh giới rõ) dễ nhầm với bầm tím thông thường.",
     "speakerNotes": "So sánh trực quan hình ảnh thiếu máu môi với bầm tím để học viên không bỏ sót."
   },
   {
     "chapter": "7",
     "layout": "two_col_image",
     "title": "Phác đồ Cấp cứu Thiếu máu Ngoại biên do HA",
-    "subtitle": "Chương 7 · Hyaluronidase Liều cao Mỗi giờ & Aspirin [tr.51–54]",
+    "subtitle": "Chương 7 · Hyaluronidase Liều cao Mỗi giờ & Aspirin",
     "bullets": [
       "Tiêm ngay 1.500 U hyaluronidase pha 3 mL lidocaine 2% (không adrenaline) tại vị trí tiêm và toàn vùng thiếu máu.",
       "Lặp lại mỗi giờ (vd 500 U/mL cho vùng 5×5 cm) đến khi mao mạch hồi phục bình thường và xuất hiện sung huyết hồng.",
@@ -426,15 +426,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không tiêm hyaluronidase chỉ một lần rồi cho bệnh nhân về; phải lặp lại MỖI GIỜ tới khi thời gian hồi phục mao mạch bình thường.",
-    "imageFile": "img_024.jpg",
-    "imageCaption": "Hình 18: Tắc mạch vùng gian mày hồi phục hoàn toàn nhờ phác đồ hyaluronidase tích cực [tr.53]",
+    "imageFile": "img_009.jpg",
+    "imageCaption": "Hình 7.2: Diễn tiến 4 giai đoạn tắc động mạch mặt từ mảng tái nhợt/mạng tím (1) đến mụn mủ, đóng vảy và hoại tử da (2–4).",
     "speakerNotes": "Nhấn mạnh vai trò pha hyaluronidase bằng lidocaine 2% không adrenaline để vừa giảm đau vừa giãn mạch."
   },
   {
     "chapter": "7",
     "layout": "two_col_image",
     "title": "Xử trí Tắc mạch Ngoại biên do CaHA",
-    "subtitle": "Chương 7 · Giãn mạch, Chống đông & Giảm phù nề [tr.54, 57–58]",
+    "subtitle": "Chương 7 · Giãn mạch, Chống đông & Giảm phù nề",
     "bullets": [
       "CaHA không có enzyme đối kháng trực tiếp, nhưng vẫn tiêm 600 U hyaluronidase (trong lidocaine 2%) cho mỗi 0,1 mL CaHA nghi vào mạch mỗi 2 giờ để giảm phù và kháng viêm.",
       "Chườm ấm + xoa bóp 5 phút mỗi 1–2 giờ; theo dõi thời gian hồi phục mao mạch.",
@@ -443,15 +443,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hyaluronidase vẫn có ích trong tắc mạch do CaHA nhờ giảm áp lực phù nề mô kẽ và kháng viêm.",
-    "imageFile": "img_025.jpg",
-    "imageCaption": "Hình 20: Tắc mạch mặt do CaHA hồi phục hoàn toàn không sẹo vĩnh viễn [tr.57]",
+    "imageFile": "img_010.jpg",
+    "imageCaption": "Hình 7.3: Thiếu máu cục bộ cấp tính vùng rãnh mũi má và môi trên ngay sau tiêm chất làm đầy (1).",
     "speakerNotes": "Làm rõ lý do vẫn dùng hyaluronidase dù CaHA không bị phân hủy bởi enzyme này."
   },
   {
     "chapter": "8",
     "layout": "bullets",
     "title": "Mù Lòa Cấp tính: Cửa sổ Vàng 15 Phút & Triệu chứng Báo động",
-    "subtitle": "Chương 8 · Thiếu máu Võng mạc & Đột quỵ Liên quan Filler [tr.54–56]",
+    "subtitle": "Chương 8 · Thiếu máu Võng mạc & Đột quỵ Liên quan Filler",
     "bullets": [
       "Cơ chế: thuyên tắc ngược dòng vào động mạch mắt và xuôi dòng gây tắc động mạch võng mạc trung tâm (CRAO) hoặc động mạch mi sau.",
       "Thời gian nhồi máu võng mạc không hồi phục ngắn tới 12–15 phút (nhanh hơn nhiều mức 90–240 phút trước đây).",
@@ -468,7 +468,7 @@ window.SLIDES_DATA = [
     "chapter": "8",
     "layout": "two_col_image",
     "title": "Cấp cứu Tại chỗ: Xoa bóp Nhãn cầu & Hạ Nhãn áp",
-    "subtitle": "Chương 8 · Thao tác Kỹ thuật Ngay tại Phòng khám [tr.55, 58]",
+    "subtitle": "Chương 8 · Thao tác Kỹ thuật Ngay tại Phòng khám",
     "bullets": [
       "Xoa bóp nhãn cầu: bệnh nhân nằm ngửa, nhắm mắt nhìn xuống; ấn lõm nhẹ 1–3 mm tần số 2–3 lần/giây liên tục tới khi bác sĩ mắt tiếp quản.",
       "Mục tiêu: hạ nhanh áp lực nội nhãn và đẩy cục tắc qua mạng lưới mao mạch võng mạc vào hệ tĩnh mạch.",
@@ -477,15 +477,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phác đồ hạ nhãn áp + xoa bóp nhãn cầu + tăng CO2 áp dụng thống nhất cho CẢ tắc mạch võng mạc do HA lẫn CaHA.",
-    "imageFile": "img_026.jpg",
-    "imageCaption": "Hình 21b: Kỹ thuật xoa bóp nhãn cầu ấn nhẹ 1–3 mm, tần số 2–3 lần/giây [tr.58]",
+    "imageFile": "img_019.jpg",
+    "imageCaption": "Hình 8.3: Kỹ thuật xoa bóp nhãn cầu cấp cứu ấn nhẹ qua mi mắt nhắm để hạ nhãn áp và đẩy cục tắc xuống hạ lưu.",
     "speakerNotes": "Hướng dẫn chi tiết tần số, độ sâu ấn và tư thế mắt khi xoa bóp nhãn cầu."
   },
   {
     "chapter": "8",
     "layout": "two_col_image",
     "title": "Tranh luận Tiêm Hyaluronidase Khoang Sau Nhãn cầu",
-    "subtitle": "Chương 8 · So sánh Xử trí Mù Cấp tính HA vs CaHA [tr.55–58]",
+    "subtitle": "Chương 8 · So sánh Xử trí Mù Cấp tính HA vs CaHA",
     "bullets": [
       "Với HA: cân nhắc tiêm sau nhãn cầu 3.000 U hyaluronidase trong 3 mL lidocaine 2% nếu người thực hiện thành thạo kỹ thuật.",
       "Điểm vào: chỗ nối 1/3 ngoài – 1/3 giữa bờ dưới ổ mắt, đi sâu ~15 mm song song sàn ổ mắt rồi hướng lên trên – vào trong.",
@@ -494,15 +494,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn chuẩn bị sẵn ít nhất 2 lọ hyaluronidase 1.500 U (tổng 3.000 U) và liên hệ sẵn bác sĩ nhãn khoa hỗ trợ khẩn cấp.",
-    "imageFile": "img_027.jpg",
-    "imageCaption": "Hình 19: Mô phỏng cấp cứu mất thị lực cấp tính sau tiêm HA [tr.55]",
+    "imageFile": "img_018.jpg",
+    "imageCaption": "Hình 8.2: Mô phỏng tư thế tiêm vùng gian mày nguy cơ cao đòi hỏi kiểm soát áp lực bơm và thể tích siêu nhỏ.",
     "speakerNotes": "Trình bày cân bằng giữa lợi ích tiềm năng và rủi ro của tiêm sau nhãn cầu."
   },
   {
     "chapter": "9",
     "layout": "bullets",
     "title": "PLLA (Sculptra®): Cơ chế, Vùng cấm & Chống chỉ định",
-    "subtitle": "Chương 9 · Chất Kích thích Sinh học Poly-L-Lactic Acid [tr.59]",
+    "subtitle": "Chương 9 · Chất Kích thích Sinh học Poly-L-Lactic Acid",
     "bullets": [
       "Hạt PLLA (~50 µm, bề mặt không đều) kích thích tế bào khổng lồ và nguyên bào sợi tăng sinh collagen từ tuần 3, hiệu quả tới 25 tháng.",
       "Vì là huyền dịch dạng nước, test hút dịch trước tiêm PLLA đáng tin cậy hơn hẳn gel HA/CaHA nhớt đặc.",
@@ -519,7 +519,7 @@ window.SLIDES_DATA = [
     "chapter": "9",
     "layout": "table",
     "title": "Quy trình Hoàn nguyên Chuẩn Sculptra® (9 mL)",
-    "subtitle": "Chương 9 · Phòng ngừa Nốt sần Ngay từ Khâu Pha chế [tr.60]",
+    "subtitle": "Chương 9 · Phòng ngừa Nốt sần Ngay từ Khâu Pha chế",
     "bullets": [],
     "table": {
       "headers": [
@@ -559,7 +559,7 @@ window.SLIDES_DATA = [
     "chapter": "9",
     "layout": "two_col_image",
     "title": "Nốt PLLA Không viêm Sớm vs U hạt Muộn (6–24 tháng)",
-    "subtitle": "Chương 9 · Chẩn đoán Bằng Ánh sáng Xiên & Phác đồ Lemperle [tr.61–63]",
+    "subtitle": "Chương 9 · Chẩn đoán Bằng Ánh sáng Xiên & Phác đồ Lemperle",
     "bullets": [
       "Nốt không viêm (1–2 tháng): thường đơn độc cỡ hạt đậu; điều trị bằng tiêm nước cất/lidocaine + xoa bóp chắc và chọc tách kim.",
       "U hạt muộn (6–24 tháng): nhiều nốt viêm sưng đỏ kéo dài 1–5 năm nếu không điều trị; dễ gặp nếu vùng da từng tiêm filler vĩnh viễn.",
@@ -568,15 +568,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn dùng nguồn sáng chiếu xiên khi đánh giá các nốt sần nông vùng mi dưới và gò má sau tiêm PLLA.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Hình 22: Nốt sần/u hạt PLLA nổi rõ khi chụp dưới ánh sáng chiếu xiên [tr.63]",
+    "imageFile": "img_020.jpg",
+    "imageCaption": "Hình 9.1: Các nốt sần PLLA vùng má nổi rõ hơn khi quan sát dưới nguồn ánh sáng chiếu xiên (oblique lighting).",
     "speakerNotes": "Đối chiếu hình chụp ánh sáng xiên và ánh sáng thường trong bài đọc."
   },
   {
     "chapter": "10",
     "layout": "two_col_image",
     "title": "U hạt Dị vật (GFBR) & Phân độ Mô học Duranti",
-    "subtitle": "Chương 10 · Cơ chế Thực bào Thất bại & 4 Cấp độ Mô học [tr.69–71]",
+    "subtitle": "Chương 10 · Cơ chế Thực bào Thất bại & 4 Cấp độ Mô học",
     "bullets": [
       "Hạt > 15–20 µm không thể bị đại thực bào nuốt trọn, dẫn đến hợp nhất thành tế bào khổng lồ đa nhân bao bọc dị vật.",
       "Phân độ Duranti: Độ I (viêm nhẹ), Độ II (1–2 tế bào khổng lồ), Độ III (nhiều tế bào khổng lồ & lympho), Độ IV (u hạt bao bọc rõ dạng sarcoid).",
@@ -585,15 +585,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khai thác kỹ tiền sử tiêm thẩm mỹ nhiều năm trước giúp tránh thảm họa bùng phát GFBR do tiêm chồng lên filler vĩnh viễn.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Hình 24: Phân độ mô bệnh học GFBR theo F. Duranti từ Độ I đến Độ IV [tr.71]",
+    "imageFile": "img_022.jpg",
+    "imageCaption": "Hình 10.1: Ảnh ghép 4 lát cắt mô bệnh học nhuộm H&E minh họa phản ứng u hạt dị vật (GFBR) từ Độ I đến Độ IV.",
     "speakerNotes": "Giải thích ngưỡng kích thước hạt 15–20 µm và ý nghĩa 4 cấp độ mô học."
   },
   {
     "chapter": "10",
     "layout": "table",
     "title": "Chất làm đầy Không Tiêu & 3 Thể U hạt Lâm sàng",
-    "subtitle": "Chương 10 · Silicone, Aquamid, Bio-alcamid, PMMA & HEMA [tr.70, 74–75]",
+    "subtitle": "Chương 10 · Silicone, Aquamid, Bio-alcamid, PMMA & HEMA",
     "bullets": [],
     "table": {
       "headers": [
@@ -633,7 +633,7 @@ window.SLIDES_DATA = [
     "chapter": "10",
     "layout": "bullets",
     "title": "Xử trí Biến chứng Chất làm đầy Không Tiêu & Laser Nội tổn thương",
-    "subtitle": "Chương 10 · Từ Kháng sinh Đến Can thiệp Xâm lấn Tối thiểu [tr.76–77]",
+    "subtitle": "Chương 10 · Từ Kháng sinh Đến Can thiệp Xâm lấn Tối thiểu",
     "bullets": [
       "Ổ sưng dao động/áp xe: rạch dẫn lưu, lấy dịch soi nhuộm và nuôi cấy làm kháng sinh đồ.",
       "Sưng không dao động/GFBR: kháng sinh minocycline 100 mg BID hoặc macrolide + quinolone; tiêm nội tổn thương triamcinolone 20–40 mg/mL vào mô xung quanh.",
@@ -650,7 +650,7 @@ window.SLIDES_DATA = [
     "chapter": "11",
     "layout": "bullets",
     "title": "5 Vai trò Thiết yếu của Siêu âm Cầm tay (10–12 MHz)",
-    "subtitle": "Chương 11 · Công cụ Chẩn đoán Động tại Phòng khám [tr.83, 86–87]",
+    "subtitle": "Chương 11 · Công cụ Chẩn đoán Động tại Phòng khám",
     "bullets": [
       "1. Tầm soát trước tiêm phát hiện biến thể bất thường của giải phẫu mạch máu mặt.",
       "2. Phát hiện filler cũ tồn lưu khi bệnh nhân quên hoặc phủ nhận tiền sử tiêm trước đó.",
@@ -668,7 +668,7 @@ window.SLIDES_DATA = [
     "chapter": "11",
     "layout": "two_col_image",
     "title": "Nhận diện Hình thái Filler Trên Siêu âm",
-    "subtitle": "Chương 11 · Ưa nước (HA) vs Kỵ nước (Silicone, CaHA) [tr.84–85]",
+    "subtitle": "Chương 11 · Ưa nước (HA) vs Kỵ nước (Silicone, CaHA)",
     "bullets": [
       "Nhóm ưa nước (HA, Aquamid, Bio-alcamid): ổ túi bầu dục KHÔNG phản âm (anechoic, màu đen) hoặc giảm phản âm.",
       "Silicone lỏng: hình ảnh tăng âm đồng nhất dạng hạt mịn 'bão tuyết' (snowstorm) kèm bóng cản âm phía sau.",
@@ -677,15 +677,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Thấy hình ảnh bóng cản âm phía sau hay dạng 'bão tuyết' giúp cảnh báo ngay filler không phải HA (không thể tan bằng hyaluronidase).",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Hình 26: Dải tăng âm không đồng nhất kèm bóng cản âm phía sau đặc trưng của CaHA [tr.85]",
+    "imageFile": "img_023.jpg",
+    "imageCaption": "Hình 11.1: Hình ảnh siêu âm B-mode tần số cao cho thấy các ổ filler HA giảm/không phản âm nằm phía trên nền xương.",
     "speakerNotes": "So sánh Hình 25 (HA anechoic) và Hình 26 (CaHA hyperechoic + shadowing)."
   },
   {
     "chapter": "11",
     "layout": "two_col_image",
     "title": "Tiêm Hyaluronidase Dưới Hướng dẫn Siêu âm",
-    "subtitle": "Chương 11 · Tối ưu Độ chính xác & Giảm Liều Enzyme [tr.86–87]",
+    "subtitle": "Chương 11 · Tối ưu Độ chính xác & Giảm Liều Enzyme",
     "bullets": [
       "Siêu âm Doppler màu trong tắc mạch cho thấy động mạch bàng hệ giãn rộng (tín hiệu xanh-đỏ) nằm sát khối filler giảm âm.",
       "Dùng kim ≤ 25G để quan sát rõ đầu kim trên màn hình, đặt đầu dò theo trục thẳng tầm mắt tới màn hình.",
@@ -694,15 +694,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tiêm dưới hướng dẫn siêu âm biến phác đồ liều cao mù thành can thiệp trúng đích chỉ 15–75 U hyaluronidase.",
-    "imageFile": "img_002.jpg",
-    "imageCaption": "Hình 27: Siêu âm Doppler màu cho thấy động mạch giãn bên cạnh khối filler giảm âm [tr.86]",
+    "imageFile": "img_025.jpg",
+    "imageCaption": "Hình 11.3: Siêu âm Doppler màu xác định động mạch mặt (tín hiệu đỏ-xanh) chạy sát bên cạnh khối filler giảm âm.",
     "speakerNotes": "Trình bày nguyên tắc bố trí kim, đầu dò và màn hình trên một đường thẳng."
   },
   {
     "chapter": "12",
     "layout": "bullets",
     "title": "Bộ Sơ cứu Filler & Dược lý Lâm sàng Hyaluronidase",
-    "subtitle": "Chương 12 · Trang bị Cấp cứu Bắt buộc & Quy tắc Dùng Enzyme [tr.93–94]",
+    "subtitle": "Chương 12 · Trang bị Cấp cứu Bắt buộc & Quy tắc Dùng Enzyme",
     "bullets": [
       "Bộ sơ cứu bắt buộc: 4 lọ hyaluronidase 1.500 U, NaCl 0,9%, lidocaine 2%, EpiPen/adrenaline 1 mL, dexamethasone, prednisolone, clemastine, aspirin 500 mg, timolol 0,5%, brinzolamide 1%, túi giấy.",
       "Hyaluronidase thủy phân liên kết β-1,4 của HA; T1/2 huyết tương ~2 phút nhưng tác dụng mô kéo dài 24–48 giờ.",
@@ -719,7 +719,7 @@ window.SLIDES_DATA = [
     "chapter": "12",
     "layout": "bullets",
     "title": "Quản lý Sẹo Sau Điều trị & Nguyên lý Laser Y tế",
-    "subtitle": "Chương 12 · 6 Loại Sẹo, Chromophore & Thời gian Thư giãn Nhiệt [tr.95–100]",
+    "subtitle": "Chương 12 · 6 Loại Sẹo, Chromophore & Thời gian Thư giãn Nhiệt",
     "bullets": [
       "Nên chờ sẹo trưởng thành ít nhất 1 năm trước phẫu thuật chỉnh sửa (trừ sẹo co rút gây rối loạn chức năng).",
       "Phân biệt sẹo phì đại (gồ trong ranh giới vết thương) với sẹo lồi (lan ra ngoài ranh giới, cắt đơn thuần tái phát 50–80%, cần phối hợp corticoid/5-FU/xạ trị).",
@@ -728,13 +728,15 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bước sóng laser càng dài thì độ xuyên thấu mô càng sâu và độ tán xạ càng giảm.",
-    "speakerNotes": "Liên hệ khái niệm TRT và bước sóng với việc chọn laser xử trí biến chứng da liễu."
+    "speakerNotes": "Liên hệ khái niệm TRT và bước sóng với việc chọn laser xử trí biến chứng da liễu.",
+    "imageFile": "",
+    "imageCaption": ""
   },
   {
     "chapter": "12",
     "layout": "two_col_image",
     "title": "Công nghệ Tương lai: ARtery3D & Xét nghiệm Gen Biến chứng",
-    "subtitle": "Chương 12 · Thực tế Tăng cường Mạch máu & HLA-B*08 / DRB1*03 [tr.101–102]",
+    "subtitle": "Chương 12 · Thực tế Tăng cường Mạch máu & HLA-B*08 / DRB1*03",
     "bullets": [
       "ARtery3D kết hợp làm nóng mặt bằng tia hồng ngoại nhẹ và chụp MRA time-of-flight 3 Tesla không dùng thuốc cản quang hay tia X.",
       "Hệ thống dựng lưới 3D động mạch dưới da đường kính < 1 mm (quan sát động mạch mặt ở 89% ca) và chiếu phủ AR trực tiếp lên smartphone.",
@@ -743,8 +745,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tương lai an toàn tiêm filler kết hợp bản đồ mạch máu cá thể hóa (ARtery3D) và sàng lọc nguy cơ miễn dịch di truyền.",
-    "imageFile": "img_030.jpg",
-    "imageCaption": "Hình 30b: Lưới 3D mạch máu mặt hiển thị Thực tế tăng cường theo thời gian thực [tr.102]",
+    "imageFile": "img_029.jpg",
+    "imageCaption": "Hình 12.4: Hiển thị lưới 3D mạch máu mặt bằng công nghệ thực tế tăng cường (Augmented Anatomy) hỗ trợ tiêm an toàn (3, 4).",
     "speakerNotes": "Giới thiệu hai hướng công nghệ đột phá được trình bày ở chương cuối sách."
   }
 ];

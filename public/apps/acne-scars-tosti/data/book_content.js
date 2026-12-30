@@ -24,13 +24,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_001.jpg",
-            "width": 176,
-            "height": 179,
-            "figureCode": "Hình 1.1",
-            "caption": "Các hình thái sẹo mụn lõm và sẹo phì đại thường gặp trên lâm sàng.",
+            "file": "img_046.jpg",
+            "width": 504,
+            "height": 339,
             "chapter": "1",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 1.2",
+            "caption": "Sơ đồ cắt ngang minh họa 6 hình thái tổn thương: da bình thường, Ice pick, Rolling, Boxcar, sẹo phì đại và đốm tăng sắc tố.",
+            "source": ""
           }
         ]
       },
@@ -78,13 +78,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_002.jpg",
-            "width": 608,
-            "height": 442,
-            "figureCode": "Hình 1.2",
-            "caption": "Sơ đồ phân biệt ba loại sẹo lõm: Icepick, Boxcar và Rolling.",
+            "file": "img_005.jpg",
+            "width": 708,
+            "height": 308,
             "chapter": "1",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 1.5",
+            "caption": "Tổn thương sẹo phì đại/sẹo lồi gồ cao vùng vai – lưng trên (a) và hình ảnh siêu âm khối sẹo dày nhô lên (b).",
+            "source": ""
           }
         ]
       },
@@ -142,10 +142,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_009.jpg",
             "width": 658,
             "height": 275,
-            "figureCode": "Hình 2.1",
-            "caption": "Cải thiện bề mặt da và giảm hồng ban sau mụn nhờ phác đồ bôi duy trì retinoid.",
             "chapter": "2",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 2.1",
+            "caption": "Cải thiện bề mặt da và giảm hồng ban sau mụn vùng má nhờ phác đồ bôi duy trì retinoid.",
+            "source": ""
           }
         ]
       },
@@ -193,13 +193,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_010.jpg",
-            "width": 830,
-            "height": 232,
-            "figureCode": "Hình 2.2",
-            "caption": "Ứng dụng thuốc bôi đặc hiệu kiểm soát tăng sắc tố và sẹo phì đại sau mụn.",
+            "file": "img_058.jpg",
+            "width": 508,
+            "height": 512,
             "chapter": "2",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 2.2",
+            "caption": "Tổn thương mụn viêm sẩn mủ – cục nặng vùng má cần kiểm soát nội khoa ổn định trước khi can thiệp sẹo.",
+            "source": ""
           }
         ]
       },
@@ -254,13 +254,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_017.jpg",
-            "width": 708,
-            "height": 260,
-            "figureCode": "Hình 3.1",
-            "caption": "Kết quả cải thiện sẹo nông và bề mặt da sau liệu trình lột da hóa học.",
+            "file": "img_010.jpg",
+            "width": 830,
+            "height": 232,
             "chapter": "3",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 3.1",
+            "caption": "Hiện tượng kết tủa trắng giả phủ sương (pseudofrosting) lan tỏa vùng má – cằm sau lột da bằng axit salicylic.",
+            "source": ""
           }
         ]
       },
@@ -308,13 +308,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_018.jpg",
-            "width": 408,
-            "height": 310,
-            "figureCode": "Hình 3.2",
-            "caption": "Kỹ thuật chấm TCA CROSS nồng độ cao vào đáy sẹo Icepick gây hiện tượng phủ sương khu trú.",
+            "file": "img_013.jpg",
+            "width": 612,
+            "height": 249,
             "chapter": "3",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 3.3",
+            "caption": "Cải thiện mụn trứng cá và sẹo lõm nông vùng má sau liệu trình lột da hóa học phối hợp.",
+            "source": ""
           }
         ]
       },
@@ -369,13 +369,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_025.jpg",
-            "width": 632,
-            "height": 476,
-            "figureCode": "Hình 4.1",
-            "caption": "Thiết bị mài da vi điểm đầu kim cương tác động nông trên lớp thượng bì.",
+            "file": "img_017.jpg",
+            "width": 708,
+            "height": 260,
             "chapter": "4",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 4.1",
+            "caption": "Kỹ thuật mài da thủ công (manual dermasanding) bằng ống tiêm quấn giấy nhám vô khuẩn.",
+            "source": ""
           }
         ]
       },
@@ -423,13 +423,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_026.jpg",
-            "width": 558,
-            "height": 874,
-            "figureCode": "Hình 4.2",
-            "caption": "Độ sâu mài da lâm sàng với dấu hiệu rỉ máu mao mạch nhú bì đồng đều.",
+            "file": "img_025.jpg",
+            "width": 632,
+            "height": 476,
             "chapter": "4",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 4.2",
+            "caption": "Thiết bị mài da cơ học (dermabrasion) sử dụng đầu bàn chải thép quay tốc độ cao.",
+            "source": ""
           }
         ]
       },
@@ -484,13 +484,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_033.jpg",
-            "width": 608,
-            "height": 246,
-            "figureCode": "Hình 5.1",
-            "caption": "Tiêm chất làm đầy HA nâng đỡ vùng sẹo lõm mất thể tích sau mụn.",
+            "file": "img_030.jpg",
+            "width": 640,
+            "height": 492,
             "chapter": "5",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 5.3",
+            "caption": "Cải thiện vùng má lõm do sẹo mụn trước và sau điều trị bằng chất làm đầy axit hyaluronic (HA).",
+            "source": ""
           }
         ]
       },
@@ -538,13 +538,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_034.jpg",
+            "file": "img_039.jpg",
             "width": 820,
-            "height": 362,
-            "figureCode": "Hình 5.2",
-            "caption": "Phối hợp huyết tương giàu tiểu cầu (PRP) và chất kích thích sinh học trong điều trị sẹo.",
+            "height": 358,
             "chapter": "5",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 5.5",
+            "caption": "Kỹ thuật tiêm chất làm đầy / kích thích sinh học (a, b) vào vùng má điều trị sẹo teo.",
+            "source": ""
           }
         ]
       },
@@ -602,10 +602,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_041.jpg",
             "width": 643,
             "height": 483,
-            "figureCode": "Hình 6.1",
-            "caption": "Cơ chế tạo vi kênh trung bì kích thích tăng sinh collagen trong liệu pháp lăn kim.",
             "chapter": "6",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 6.1",
+            "caption": "Hình ảnh lâm sàng vùng má trước và sau liệu trình lăn kim y khoa điều trị sẹo mụn.",
+            "source": ""
           }
         ]
       },
@@ -656,10 +656,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_042.jpg",
             "width": 650,
             "height": 400,
-            "figureCode": "Hình 6.2",
-            "caption": "Điều chỉnh độ sâu kim theo vùng giải phẫu khuôn mặt trong điều trị sẹo mụn.",
             "chapter": "6",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 6.2",
+            "caption": "Cải thiện sẹo teo vùng má trước và sau nhiều buổi lăn kim y khoa.",
+            "source": ""
           }
         ]
       },
@@ -714,13 +714,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_049.jpg",
-            "width": 612,
-            "height": 239,
-            "figureCode": "Hình 7.1",
-            "caption": "So sánh độ sâu cột vi nhiệt của laser phân đoạn bóc tách và không bóc tách.",
+            "file": "img_047.jpg",
+            "width": 632,
+            "height": 622,
             "chapter": "7",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 7.3",
+            "caption": "Hình ảnh lâm sàng vùng má trước (a, c) và sau (b, d) liệu trình laser phân đoạn điều trị sẹo teo.",
+            "source": ""
           }
         ]
       },
@@ -776,10 +776,10 @@ window.BOOK_CHAPTERS = [
             "file": "img_050.jpg",
             "width": 618,
             "height": 210,
-            "figureCode": "Hình 7.2",
-            "caption": "Cơ chế phát nhiệt khu trú tại đầu kim của thiết bị RF vi kim bảo vệ thượng bì.",
             "chapter": "7",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 7.2",
+            "caption": "Hình ảnh vùng má bệnh nhân nam trước và sau điều trị sẹo mụn bằng thiết bị năng lượng.",
+            "source": ""
           }
         ]
       },
@@ -839,16 +839,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "bullet",
             "text": "Nên giữ tay giữ căng da liên tục và di chuyển kim theo hình quạt song song bề mặt da."
-          },
-          {
-            "type": "image",
-            "file": "img_057.jpg",
-            "width": 614,
-            "height": 204,
-            "figureCode": "Hình 8.1",
-            "caption": "Kỹ thuật cắt đáy giải phóng dải xơ dính dưới đáy sẹo lõm dạng lượn sóng.",
-            "chapter": "8",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
           }
         ]
       },
@@ -893,16 +883,6 @@ window.BOOK_CHAPTERS = [
                 "Lấy mảnh da lành sau tai cùng cỡ (lớn hơn 0,25–0,5 mm) ghép vào hốc sẹo"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_058.jpg",
-            "width": 508,
-            "height": 512,
-            "figureCode": "Hình 8.2",
-            "caption": "Minh họa kỹ thuật cắt bỏ, nâng đáy và ghép da bằng dụng cụ Punch.",
-            "chapter": "8",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
           }
         ]
       },
@@ -957,13 +937,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_065.jpg",
-            "width": 374,
-            "height": 497,
-            "figureCode": "Hình 9.1",
-            "caption": "Lựa chọn mô thức ít tổn thương nhiệt thượng bì cho sẹo mụn trên da sẫm màu.",
+            "file": "img_073.jpg",
+            "width": 382,
+            "height": 570,
             "chapter": "9",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 9.4",
+            "caption": "Tăng sắc tố sau viêm (PIH) kèm sẹo teo vùng má ở bệnh nhân da sẫm màu (Fitzpatrick V–VI).",
+            "source": ""
           }
         ]
       },
@@ -1011,13 +991,13 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_066.jpg",
-            "width": 482,
-            "height": 640,
-            "figureCode": "Hình 9.2",
-            "caption": "Nguyên tắc hiệu chỉnh màu sắc trong ngụy trang y khoa cho hồng ban và tăng sắc tố.",
+            "file": "img_057.jpg",
+            "width": 614,
+            "height": 204,
             "chapter": "9",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
+            "figureCode": "Hình 9.1",
+            "caption": "Hiệu quả mỹ phẩm ngụy trang y khoa trên nền sẹo mụn và tăng sắc tố trước (a) và sau (b).",
+            "source": ""
           }
         ]
       },
@@ -1065,16 +1045,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Trước khi bắt đầu điều trị sẹo, mụn trứng cá hoạt động phải được kiểm soát ổn định tối thiểu 1–2 tháng."
-          },
-          {
-            "type": "image",
-            "file": "img_073.jpg",
-            "width": 382,
-            "height": 570,
-            "figureCode": "Hình 10.1",
-            "caption": "Phác đồ phối hợp đa mô thức xử lý đồng thời nhiều hình thái sẹo trên khuôn mặt.",
-            "chapter": "10",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
           }
         ]
       },
@@ -1128,16 +1098,6 @@ window.BOOK_CHAPTERS = [
                 "Mỗi 3–4 tuần đến khi phẳng"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_074.jpg",
-            "width": 508,
-            "height": 340,
-            "figureCode": "Hình 10.2",
-            "caption": "Minh họa trình tự phối hợp cắt đáy, chấm TCA CROSS và tái tạo bề mặt.",
-            "chapter": "10",
-            "source": "Sẹo Mụn: Phân loại & Điều trị — Tosti & De Padova"
           }
         ]
       },

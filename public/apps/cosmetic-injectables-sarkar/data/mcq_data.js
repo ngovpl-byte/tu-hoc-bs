@@ -7,12 +7,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.22",
     "question": "Tại khớp thần kinh cơ, độc tố botulinum ức chế giải phóng chất dẫn truyền thần kinh nào bằng cách cắt protein phức hợp SNARE?",
     "options": [
-      "Acetylcholine",
       "Dopamine",
+      "Acetylcholine",
       "Serotonin",
       "Noradrenaline"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Chuỗi nhẹ của độc tố botulinum cắt các protein SNARE (SNAP-25, synaptobrevin, syntaxin) tại đầu tận thần kinh tiền synap, ngăn túi synap hòa màng giải phóng acetylcholine."
   },
   {
@@ -23,12 +23,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.28",
     "question": "Nhóm chất làm đầy da nào sau đây có thể được hòa tan cấp cứu tức thì bằng enzyme hyaluronidase?",
     "options": [
-      "Calcium hydroxylapatite (CaHA)",
-      "Axit hyaluronic (HA)",
-      "Polymethylmethacrylate (PMMA)",
-      "Polycaprolactone (PCL)"
+      "Calcium hydroxylapatite",
+      "Polycaprolactone",
+      "Polymethylmethacrylate",
+      "Axit hyaluronic"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Chỉ chất làm đầy gốc axit hyaluronic (HA) mới có thể giải thể nhanh chóng bằng hyaluronidase trong tình huống quá liều hoặc tắc mạch."
   },
   {
@@ -39,28 +39,28 @@ window.MCQ_DATA = [
     "pageRef": "tr.36",
     "question": "Về mặt lưu biến học của gel HA, thông số mô-đun đàn hồi G' phản ánh đặc tính nào quan trọng nhất trên lâm sàng?",
     "options": [
-      "Tốc độ hấp thụ nước muối sinh lý trong 1 giờ",
+      "Độ cứng và chống biến dạng khi nén",
       "Nồng độ lidocaine pha sẵn trong ống tiêm",
-      "Độ cứng và khả năng chống biến dạng, phục hồi hình dạng dưới lực nén mô",
-      "Màu sắc trong suốt của gel dưới ánh sáng UV"
+      "Tốc độ hấp thụ nước muối sinh lý trong 1 giờ",
+      "Độ trong suốt của gel dưới ánh sáng phòng khám"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Gel có G' cao có độ cứng và khả năng nâng đỡ cấu trúc tốt hơn, ít bị biến dạng dưới áp lực co cơ hoặc mô dày."
   },
   {
     "id": "mcq_4",
     "chapter": "1",
     "difficulty": "Lâm sàng",
-    "sectionRef": "1.4",
+    "sectionRef": "1.3",
     "pageRef": "tr.44",
     "question": "Mục đích chính của quy trình lọc thẩm tách (dialysis) sau khi liên kết chéo HA bằng BDDE là gì?",
     "options": [
       "Tăng thêm nồng độ BDDE tự do để gel cứng hơn",
-      "Giảm độ pH xuống dưới 4,0",
-      "Chuyển HA thành vi cầu vĩnh viễn",
-      "Loại bỏ dư lượng BDDE chưa phản ứng, NaOH và nội độc tố để giảm nguy cơ viêm muộn"
+      "Giảm độ pH dung dịch đệm xuống dưới mức 4,0",
+      "Loại bỏ dư lượng BDDE, NaOH và nội độc tố",
+      "Chuyển chuỗi HA thành vi cầu bán vĩnh viễn"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Dư lượng BDDE tự do và nội độc tố là nguyên nhân hàng đầu gây phản ứng viêm muộn và u hạt sau tiêm HA."
   },
   {
@@ -71,12 +71,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.52",
     "question": "Tại vùng thái dương, 'điểm Swift' được xác định nhằm mục tiêu gì khi tiêm filler sâu sát màng xương?",
     "options": [
-      "Tránh các mạch máu thái dương sâu phía trước (cách bờ ổ mắt bên và mào thái dương trên)",
-      "Tiêm trực tiếp vào động mạch thái dương nông",
-      "Phong bế nhánh hàm dưới dây thần kinh V",
-      "Tiêm nông ngay dưới biểu bì vùng đuôi mắt"
+      "Đặt filler nông ngay dưới biểu bì đuôi mắt",
+      "Tiếp cận sát thân động mạch thái dương nông",
+      "Phong bế nhánh hàm dưới dây thần kinh V3",
+      "Tránh mạch thái dương sâu phía trước"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Điểm Swift nằm cách 1 cm phía trên và bên chỗ nối bờ ổ mắt ngoài và mào thái dương trên, giúp tránh các mạch máu thái dương sâu phía trước."
   },
   {
@@ -87,12 +87,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.56",
     "question": "Hệ thống nối thông mạch máu quanh hốc mắt có nguy cơ gây trào ngược mù lòa kết nối giữa hai hệ động mạch nào?",
     "options": [
+      "Động mạch cảnh trong và cảnh ngoài",
       "Động mạch dưới đòn và động mạch đốt sống",
-      "Động mạch cảnh trong (ICA) và động mạch cảnh ngoài (ECA)",
-      "Động mạch vành và động mạch phổi",
+      "Động mạch thái dương và động mạch giáp trên",
       "Tĩnh mạch cảnh trong và tĩnh mạch cảnh ngoài"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Các nhánh ECA (động mạch mặt/góc, thái dương nông, dưới ổ mắt) nối thông trực tiếp với nhánh ICA (trên ổ mắt, trên ròng rọc, mũi lưng)."
   },
   {
@@ -104,11 +104,11 @@ window.MCQ_DATA = [
     "question": "Đường thẩm mỹ Ricketts (E-line) trên mặt phẳng nghiêng được vẽ nối giữa hai mốc giải phẫu nào?",
     "options": [
       "Gốc mũi và góc hàm",
-      "Bình tai và khóe miệng",
       "Đỉnh mũi và đỉnh cằm",
+      "Bình tai và khóe miệng",
       "Bờ trên hốc mắt và chân tóc"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Đường Ricketts nối đỉnh mũi và đỉnh cằm giúp đánh giá độ nhô môi trên (~4 mm sau đường) và môi dưới (~2 mm sau đường)."
   },
   {
@@ -121,10 +121,10 @@ window.MCQ_DATA = [
     "options": [
       "Nhánh cổ",
       "Nhánh má",
-      "Nhánh bờ hàm dưới",
-      "Nhánh thái dương (trán)"
+      "Nhánh thái dương",
+      "Nhánh bờ hàm dưới"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Nhánh thái dương (nhánh trán) của dây VII bắt chéo cung gò má ở điểm giữa và nằm trong lớp cân thái dương đỉnh."
   },
   {
@@ -135,28 +135,28 @@ window.MCQ_DATA = [
     "pageRef": "tr.88",
     "question": "Để phong bế dây thần kinh dưới ổ mắt (V2) qua đường ngoài da, điểm mốc chuẩn nằm ở đâu?",
     "options": [
-      "Dưới bờ dưới hốc mắt khoảng 1 cm dọc đường giữa đồng tử",
-      "Ngay tại đầu mũi",
-      "Cách bình tai 2 cm về phía sau",
-      "Ngay trên góc hàm dưới"
+      "Cách bình tai 2 cm về phía sau vùng chũm",
+      "Ngay tại vị trí đầu sụn cánh mũi cùng bên",
+      "Dưới bờ dưới hốc mắt 1 cm dọc đường đồng tử",
+      "Ngay trên góc xương hàm dưới bờ trước cắn"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Lỗ dưới ổ mắt nằm cách bờ dưới hốc mắt khoảng 1 cm về phía dưới trên đường giữa đồng tử."
   },
   {
     "id": "mcq_10",
     "chapter": "3",
     "difficulty": "Vận dụng",
-    "sectionRef": "3.4",
+    "sectionRef": "3.3",
     "pageRef": "tr.96",
     "question": "Trong 6 kỹ thuật tiêm filler cơ bản, kỹ thuật nào đưa kim vuông góc từ sâu lên nông, bơm các cột gel nhỏ để tạo trụ nâng đỡ?",
     "options": [
-      "Đâm thủng liên tiếp (Serial puncture)",
-      "Kỹ thuật tháp (Tower technique)",
-      "Luồn chỉ thẳng ngang (Horizontal linear threading)",
-      "Đan chéo bề mặt (Cross-hatching)"
+      "Kỹ thuật tháp dựng trụ đứng",
+      "Đâm thủng liên tiếp nhiều điểm",
+      "Luồn chỉ thẳng ngang dưới da",
+      "Đan chéo bề mặt theo hình lưới"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Kỹ thuật tháp (tower) đâm vuông góc xuống lớp sâu và bơm liên tục hoặc phân đoạn nhỏ khi rút kim lên để dựng cột nâng đỡ."
   },
   {
@@ -167,28 +167,28 @@ window.MCQ_DATA = [
     "pageRef": "tr.84",
     "question": "Trước khi tiêm filler vùng môi cho bệnh nhân có tiền sử mụn rộp môi tái phát (Herpes simplex), biện pháp dự phòng cần thiết là gì?",
     "options": [
-      "Không cần làm gì vì filler HA tự tiêu diệt virus",
-      "Chườm nóng 50 độ C trước tiêm",
-      "Dự phòng thuốc kháng virus (như acyclovir hoặc valacyclovir) trước và sau thủ thuật",
-      "Tiêm corticosteroid liều cao vào môi trước 1 giờ"
+      "Không cần dự phòng vì filler HA ít gây kích ứng",
+      "Chườm ấm vùng môi trước thủ thuật khoảng 30 phút",
+      "Tiêm corticosteroid tại chỗ vào môi trước 1 giờ",
+      "Dự phòng thuốc kháng virus trước tiêm"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Chấn thương kim vùng môi có thể kích hoạt bùng phát Herpes simplex; cần dự phòng kháng virus ở người có tiền sử."
   },
   {
     "id": "mcq_12",
     "chapter": "3",
     "difficulty": "Lâm sàng",
-    "sectionRef": "3.4",
+    "sectionRef": "3.3",
     "pageRef": "tr.98",
     "question": "Nhược điểm hoặc bẫy nguy hiểm cần cảnh giác khi sử dụng cannula đầu tù cỡ quá nhỏ (27G–30G) là gì?",
     "options": [
-      "Không thể bơm được nước muối sinh lý",
-      "Luôn gây đau hơn kim nhọn 18G",
-      "Không bao giờ đi qua được lớp mỡ dưới da",
-      "Vẫn có thể xuyên thành động mạch nhỏ nếu đẩy mạnh tay, tạo ảo giác an toàn giả tạo"
+      "Khó bơm đều các dòng gel có độ nhớt trung bình",
+      "Vẫn xuyên mạch nếu đẩy lực mạnh tay",
+      "Khó đi qua được lớp mô liên kết dưới da dày",
+      "Thường gây đau buốt hơn nhiều so với kim nhọn"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Cannula càng mảnh càng hoạt động gần giống kim nhọn về lực xuyên mạch; cần thao tác nhẹ nhàng và dùng cỡ 23G–25G cho vùng sâu."
   },
   {
@@ -199,10 +199,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.102",
     "question": "Khi tiêm filler vùng trán, vì sao bác sĩ thường dùng tay không thuận ấn chặn dọc bờ trên hốc mắt?",
     "options": [
-      "Để ngăn cột filler trào ngược vào động mạch trên ổ mắt và trên ròng rọc hướng về động mạch mắt",
-      "Để làm dãn rộng tĩnh mạch trán",
-      "Để đẩy cơ trán trượt xuống mí mắt",
-      "Để làm tăng áp lực bơm qua kim 30G"
+      "Ngăn filler trào ngược vào mạch mắt",
+      "Làm giãn rộng các nhánh tĩnh mạch nông trán",
+      "Giảm tình trạng bầm tím nhẹ sau tiêm",
+      "Làm tăng áp lực bơm qua ống thông cỡ nhỏ"
     ],
     "correctIndex": 0,
     "explanation": "Ấn chặn bờ trên hốc mắt giúp ép xẹp tạm thời nhánh nối mạch máu, giảm nguy cơ thuyên tắc ngược dòng lên động mạch mắt."
@@ -215,12 +215,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.107",
     "question": "Trong giải phẫu vùng thái dương, tĩnh mạch thái dương giữa (middle temporal vein) nằm ở mặt phẳng nào?",
     "options": [
-      "Ngay trong lớp thượng bì",
-      "Giữa hai lá (nông và sâu) của cân thái dương sâu (DTF)",
-      "Bên dưới màng xương sọ",
-      "Trong tuyến mang tai"
+      "Ngay trong lớp thượng bì nông",
+      "Bên dưới lớp màng xương sọ",
+      "Giữa hai lá cân thái dương sâu",
+      "Bên trong mô tuyến mang tai"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Tĩnh mạch thái dương giữa chạy trong lớp mỡ thái dương nông nằm giữa lá nông và lá sâu của cân thái dương sâu."
   },
   {
@@ -231,26 +231,26 @@ window.MCQ_DATA = [
     "pageRef": "tr.112",
     "question": "Lớp mỡ mục tiêu để tiêm filler nâng đỡ phần ngoài cung mày bị sụp theo tuổi là gì?",
     "options": [
-      "Túi mỡ Bichat",
+      "Túi mỡ Bichat vùng má",
+      "Lớp mỡ sau cơ vòng mi",
       "Khoang trước tuyến mang tai",
-      "Lớp mỡ sau cơ vòng mi (ROOF)",
-      "Khoang mỡ cằm"
+      "Khoang mỡ vùng cằm dưới"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Tiêm bù thể tích vào lớp mỡ sau cơ vòng mi (ROOF) phía ngoài giúp nâng đỡ đuôi lông mày tự nhiên."
   },
   {
     "id": "mcq_16",
     "chapter": "4",
     "difficulty": "Lâm sàng",
-    "sectionRef": "4.4",
+    "sectionRef": "4.3",
     "pageRef": "tr.116",
     "question": "Khi làm đầy vùng hõm mí mắt trên (hollow upper eyelid), nguyên tắc lựa chọn filler và độ sâu an toàn là gì?",
     "options": [
-      "Dùng filler G' cực cao tiêm bolus 2 mL mỗi bên",
-      "Tiêm thẳng vào trong cơ nâng mi trên",
-      "Dùng CaHA không tan tiêm sát da mi",
-      "Dùng HA mềm độ nhớt thấp, tiêm lượng nhỏ bằng cannula vào lớp sâu dưới cơ vòng mi / trước vách ngăn"
+      "Dùng filler G' cao tiêm bolus 2 mL mỗi bên",
+      "Tiêm thẳng vào trong bụng cơ nâng mi trên",
+      "Dùng CaHA độ nhớt cao tiêm sát dưới da mi",
+      "HA mềm lượng nhỏ bằng cannula lớp sâu"
     ],
     "correctIndex": 3,
     "explanation": "Da mí trên cực mỏng; chỉ dùng HA mềm, lượng tiết chế và đi bằng cannula đầu tù sát mặt phẳng giải phẫu an toàn."
@@ -263,12 +263,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.120",
     "question": "Biến chứng thẩm mỹ thường gặp nhất khi tiêm filler HA có độ liên kết chéo quá cao hoặc tiêm quá nông ở vùng rãnh lệ là gì?",
     "options": [
-      "Lộ gồ, vón cục và ánh xanh (hiệu ứng Tyndall)",
-      "Phì đại cơ cắn",
-      "Cười hở lợi",
-      "Sụp cung mày hai bên"
+      "Cười hở lợi mức độ nặng hơn",
+      "Phì đại bù trừ khối cơ cắn",
+      "Lộ gồ, vón cục và hiệu ứng Tyndall",
+      "Sụp cung mày hai bên đồng thời"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Da vùng rãnh lệ rất mỏng; đặt filler quá nông hoặc quá cứng dễ gây nổi gồ và tán xạ ánh sáng xanh (Tyndall)."
   },
   {
@@ -279,12 +279,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.128",
     "question": "Đường kẻ Hinderer trong đánh giá nâng gò má được xác định bằng giao điểm của hai đường nào?",
     "options": [
-      "Đường giữa trán và đường chân tóc",
-      "Đường từ khóe mắt ngoài đến khóe miệng và đường từ cánh mũi đến bình tai",
-      "Đường bờ hàm và đường cổ",
-      "Đường nối hai lỗ cằm"
+      "Đường giữa trán và đường chân tóc thái dương",
+      "Đường nối hai lỗ cằm và đường dọc nhân trung",
+      "Đường bờ xương hàm dưới và nếp gấp cổ trên",
+      "Khóe mắt ngoài–miệng và cánh mũi–tai"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Giao điểm của đường nối khóe mắt ngoài–khóe miệng và đường nối cánh mũi–bình tai xác định vùng nhô tối ưu của gò má."
   },
   {
@@ -295,44 +295,44 @@ window.MCQ_DATA = [
     "pageRef": "tr.134",
     "question": "Trong lúc tiêm filler vùng sống mũi hoặc rãnh mũi má, dấu hiệu sớm tại chỗ cảnh báo tắc động mạch cấp tính cần ngừng tiêm ngay là gì?",
     "options": [
-      "Ngứa nhẹ thoáng qua sau 2 tuần",
-      "Da hồng ấm nhẹ trong 5 phút",
-      "Da chuyển màu trắng bệch (blanching) kèm đau nhói, sau đó nổi vân tím lưới (livedo reticularis)",
-      "Khô môi nhẹ"
+      "Da trắng bệch, đau nhói và vân tím",
+      "Da hồng ấm nhẹ trong năm phút đầu sau tiêm",
+      "Ngứa nhẹ thoáng qua vùng tiêm sau hai tuần",
+      "Khô căng nhẹ bề mặt vùng môi trong ngày đầu"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Tái trắng da tức thì kèm đau chói là dấu hiệu kinh điển của thiếu máu động mạch cấp do tắc nội mạch hoặc chèn ép."
   },
   {
     "id": "mcq_20",
     "chapter": "5",
     "difficulty": "Vận dụng",
-    "sectionRef": "5.4",
+    "sectionRef": "5.3",
     "pageRef": "tr.138",
     "question": "Khoang giải phẫu sâu nằm ngay sát nền cánh mũi (hố lê) thường được tiêm bolus nâng đỡ để làm đầy gốc rãnh mũi má là gì?",
     "options": [
-      "Khoang thái dương trên",
-      "Khoang trước tuyến mang tai",
-      "Khoang dưới cằm",
-      "Khoang Ristow (khoang tam giác cạnh mũi)"
+      "Khoang thái dương trên vùng trán",
+      "Khoang cạnh mũi Ristow",
+      "Khoang dưới cằm vùng sàn miệng",
+      "Khoang trước tuyến mang tai má"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Khoang Ristow nằm sâu trên màng xương cạnh nền cánh mũi, là điểm neo an toàn giúp nâng đỡ phần trên rãnh mũi má."
   },
   {
     "id": "mcq_21",
     "chapter": "6",
     "difficulty": "Cơ bản",
-    "sectionRef": "6.4",
+    "sectionRef": "6.3",
     "pageRef": "tr.156",
     "question": "Động mạch môi trên và môi dưới thường nằm ở vị trí giải phẫu nào để bác sĩ tránh khi tiêm tạo hình môi?",
     "options": [
-      "Ở lớp dưới niêm mạc phía mặt trong môi, gần bờ tự do môi",
-      "Ngay trên bề mặt lớp sừng viền môi",
-      "Trong khoang tủy xương hàm dưới",
-      "Bên ngoài da cách viền môi 3 cm"
+      "Bên ngoài da cách viền môi khoảng 3 cm",
+      "Ngay trên lớp sừng dọc theo viền môi đỏ",
+      "Trong khoang mô mềm dưới cằm sát xương",
+      "Lớp dưới niêm mạc mặt trong môi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Động mạch môi chạy chủ yếu ở mặt phẳng dưới niêm mạc (giữa cơ vòng môi và niêm mạc), nên tiêm nông dưới da/niêm mạc nông an toàn hơn."
   },
   {
@@ -343,10 +343,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.148",
     "question": "Khi nâng cằm ở bệnh nhân có cơ cằm (mentalis) tăng động tạo bề mặt da sần sùi như đá cuội, phối hợp nào cho kết quả tối ưu?",
     "options": [
-      "Chỉ tiêm filler lớp thượng bì",
-      "Phối hợp tiêm độc tố botulinum thư giãn cơ cằm trước hoặc cùng lúc với đặt filler sâu trên màng xương",
-      "Rạch bỏ toàn bộ cơ cằm",
-      "Tiêm silicon lỏng vào cằm"
+      "Chỉ tiêm filler HA vào lớp thượng bì nông",
+      "BoNT thư giãn cơ cằm và filler sâu",
+      "Tiêm filler HA trước rồi lăn kim bề mặt",
+      "Dùng filler cứng đặt nông ngay dưới lớp sừng"
     ],
     "correctIndex": 1,
     "explanation": "Thư giãn cơ cằm bằng BoNT giúp giảm lực ép làm xê dịch filler và làm phẳng bề mặt da sần đá cuội."
@@ -359,10 +359,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.152",
     "question": "Khi dùng cannula rải filler tạo đường viền hàm, động mạch mặt (facial artery) cần được tránh tại vị trí giải phẫu nào?",
     "options": [
-      "Tại vùng chẩm sau tai",
-      "Bên trong ống tai ngoài",
-      "Ngay phía trước cơ cắn khi động mạch vắt qua bờ dưới xương hàm dưới",
-      "Tại vùng giữa trán"
+      "Tại vùng chẩm sau tai gần xương chũm",
+      "Ngay bên trong ống tai ngoài sát sụn",
+      "Bờ trước cơ cắn qua xương hàm dưới",
+      "Tại vùng giữa trán dọc theo đường chân tóc"
     ],
     "correctIndex": 2,
     "explanation": "Động mạch mặt bắt chéo bờ dưới xương hàm dưới ngay tại bờ trước cơ cắn, nằm nông hơn ở vùng này."
@@ -371,16 +371,16 @@ window.MCQ_DATA = [
     "id": "mcq_24",
     "chapter": "6",
     "difficulty": "Cơ bản",
-    "sectionRef": "6.5",
+    "sectionRef": "6.3",
     "pageRef": "tr.166",
     "question": "Trong trẻ hóa mu bàn tay bằng chất làm đầy, mặt phẳng tiêm an toàn nhất để tránh tổn thương gân duỗi và tĩnh mạch lớn là gì?",
     "options": [
-      "Bên trong bao gân duỗi ngón tay",
-      "Sâu sát xương bàn tay giữa các cơ gian cốt",
-      "Tiêm trực tiếp vào lòng tĩnh mạch mu tay",
-      "Lớp nông ngay dưới da (subdermal plane) phía trên cân mu tay nông, thường dùng cannula"
+      "Lớp dưới da trên cân mu tay nông",
+      "Sâu sát xương giữa các cơ gian cốt",
+      "Ngay sát thành các tĩnh mạch lớn mu tay",
+      "Bên trong bao gân duỗi các ngón tay"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": "Tiêm lớp dưới da nông trên cân mu tay nông bằng kỹ thuật cannula/bolus kết hợp xoa bóp nhẹ giúp che phủ gân mạch mà không làm tổn thương chúng."
   },
   {
@@ -391,12 +391,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.172",
     "question": "Theo phác đồ xung liều cao (DeLorenzi) xử trí tắc mạch da do filler HA, hyaluronidase được tiêm như thế nào?",
     "options": [
-      "Tiêm liều cao phủ toàn bộ vùng da thiếu máu và lặp lại hàng giờ cho đến khi tưới máu hồi phục",
-      "Chỉ tiêm 1 mũi duy nhất 10 đơn vị vào cánh tay",
-      "Đợi 1 tuần sau khi có loét hoại tử mới tiêm",
-      "Chỉ bôi ngoài da dạng gel"
+      "Tiêm một liều thấp 15 đơn vị tại điểm đầu vào",
+      "Tiêm xung liều cao lặp lại hàng giờ",
+      "Chờ sau một tuần khi có ranh giới rõ mới tiêm",
+      "Dùng gạc ấm kết hợp thuốc bôi giãn mạch nhẹ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Hyaluronidase khuếch tán qua thành mạch nên tiêm xung liều cao lặp lại mỗi giờ tại vùng thiếu máu giúp giải thể khối HA gây tắc."
   },
   {
@@ -407,12 +407,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.174",
     "question": "Khác với nhiễm trùng cấp (2–3 ngày đầu), nốt sần viêm xuất hiện muộn (vài tuần đến nhiều tháng sau tiêm filler) thường liên quan đến cơ chế nào?",
     "options": [
-      "Tác dụng tức thì của lidocaine",
-      "Màng sinh học (biofilm) vi khuẩn hoặc phản ứng quá mẫn muộn/u hạt dị vật",
-      "Chườm lạnh quá 5 phút ngay sau tiêm",
-      "Ánh sáng đèn LED phòng khám"
+      "Màng sinh học vi khuẩn hoặc u hạt dị vật",
+      "Tác dụng giãn mạch tức thì của lidocaine",
+      "Chườm lạnh quá 5 phút ngay sau thủ thuật",
+      "Phản ứng tăng sắc tố do ánh sáng đèn khám"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Các nốt muộn thường do biofilm vi khuẩn bám bề mặt khối filler hoặc phản ứng miễn dịch dị vật."
   },
   {
@@ -423,12 +423,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.180",
     "question": "Khi kết hợp thiết bị năng lượng (laser/RF/HIFU) và tiêm filler trong cùng kế hoạch trẻ hóa, trình tự nào được khuyến cáo để tránh làm biến tính filler?",
     "options": [
-      "Tiêm filler HA nông rồi chiếu HIFU sâu trực tiếp lên khối filler ngay lập tức",
-      "Trộn filler trực tiếp vào đầu phát laser",
-      "Thực hiện laser/RF/HIFU trước, sau đó mới tiêm filler (hoặc giãn cách thời gian phù hợp)",
-      "Không bao giờ được dùng laser cho người từng tiêm BoNT"
+      "Tiêm filler HA nông rồi chiếu HIFU trực tiếp ngay",
+      "Trộn filler trực tiếp vào đầu phát sóng RF",
+      "Tránh hoàn toàn mọi thiết bị năng lượng sau BoNT",
+      "Làm laser/RF/HIFU trước rồi tiêm filler"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Nhiệt từ thiết bị năng lượng có thể làm thoái giáng nhanh hơn hoặc biến đổi tính chất filler vừa tiêm; nên làm năng lượng trước."
   },
   {
@@ -439,12 +439,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.188",
     "question": "Kỹ thuật truyền độc tố botulinum hỗ trợ bằng laser phân đoạn (ví dụ laser CO2/Er:YAG) chủ yếu ứng dụng hiệu quả trong điều trị tình trạng nào?",
     "options": [
-      "Nâng sống mũi cấu trúc thay phẫu thuật",
-      "Hòa tan sụn mũi bị lệch",
-      "Làm đầy hõm thái dương sâu 2 cm",
-      "Tăng tiết mồ hôi (hyperhidrosis) lòng bàn tay, nách và sẹo tăng sinh không cần nhiều mũi kim đau"
+      "Nâng sống mũi cấu trúc thay thế phẫu thuật",
+      "Hòa tan phần sụn mũi bị lệch bẩm sinh",
+      "Trị tăng tiết mồ hôi và sẹo ít đau hơn",
+      "Làm đầy hõm thái dương sâu trên 2 cm"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Các kênh vi bào mòn (microchannels) từ laser phân đoạn giúp BoNT thấm qua hàng rào sừng để ức chế tuyến mồ hôi mà giảm đau do kim."
   },
   {
@@ -455,12 +455,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.196",
     "question": "Khi pha loãng lọ bột đông khô độc tố botulinum với nước muối sinh lý 0,9%, thao tác nào cần tuyệt đối tuân thủ để giữ hoạt lực thuốc?",
     "options": [
-      "Bơm dung môi nhẹ nhàng theo thành lọ tránh sủi bọt và lắc xoay nhẹ, không xóc mạnh",
-      "Xóc lắc mạnh lọ thuốc trong 2 phút để tạo bọt",
-      "Dùng nước cất đun sôi ở 80 độ C",
-      "Phơi lọ thuốc đã pha dưới ánh nắng 1 giờ"
+      "Dùng nước cất ấm khoảng 50 độ C để pha loãng",
+      "Lắc mạnh lọ thuốc trong hai phút để tan nhanh",
+      "Bơm nhẹ theo thành lọ, không xóc mạnh",
+      "Để lọ thuốc đã pha ở nhiệt độ phòng nhiều tuần"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Độc tố botulinum là protein nhạy cảm với lực cắt cơ học và bọt khí; xóc mạnh làm biến tính và giảm hoạt lực thuốc."
   },
   {
@@ -471,12 +471,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.202",
     "question": "Để phòng ngừa biến chứng sụp cung mày khi tiêm điều trị nếp nhăn ngang vùng trán (cơ trán - frontalis), nguyên tắc khoảng cách nào cần nhớ?",
     "options": [
-      "Tiêm sát ngay sát hàng lông mày 2 mm",
-      "Tiêm giữ khoảng cách tối thiểu 1,5–2 cm phía trên cung mày và thường kết hợp xử lý vùng gian mày",
-      "Tiêm toàn bộ liều 50 U vào một điểm giữa trán",
-      "Chỉ tiêm vào mí mắt trên"
+      "Tiêm sát ngay phía trên hàng lông mày 2 mm",
+      "Chỉ tiêm tập trung vào vùng mí mắt trên",
+      "Tiêm toàn bộ liều vào một điểm giữa trán",
+      "Giữ cách tối thiểu 1,5–2 cm trên mày"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Cơ trán là cơ nâng duy nhất của cung mày; tiêm quá thấp làm mất trương lực nâng mày gây sụp mày nặng."
   },
   {
@@ -487,28 +487,28 @@ window.MCQ_DATA = [
     "pageRef": "tr.208",
     "question": "Khi tiêm điều trị vết chân chim (CFL) bằng BoNT, vì sao cần tiêm nông trong bì tạo sẩn nhỏ và hướng đầu kim ra phía ngoài (xa ổ mắt)?",
     "options": [
-      "Để làm đầy hõm thái dương",
-      "Để tiêm vào động mạch thái dương nông",
-      "Để tránh độc tố khuếch tán vào cơ thẳng ngoài gây nhìn đôi hoặc cơ gò má lớn gây xệ góc miệng",
-      "Để tăng tốc độ mọc lông mi"
+      "Để làm đầy đồng thời vùng hõm thái dương",
+      "Tránh ngấm cơ thẳng ngoài và gò má",
+      "Để tránh đâm vào thân động mạch thái dương",
+      "Để kích thích mọc dày hàng lông mi ngoài"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Cơ vòng mi nằm rất nông ngay dưới da; tiêm nông hướng ra ngoài cách rìa hốc mắt ≥ 1 cm giúp tránh khuếch tán vào cơ vận nhãn và cơ gò má."
   },
   {
     "id": "mcq_32",
     "chapter": "8",
     "difficulty": "Lâm sàng",
-    "sectionRef": "8.4",
+    "sectionRef": "8.3",
     "pageRef": "tr.214",
     "question": "Cơ chế của kỹ thuật nâng cung mày bằng độc tố botulinum (chemical brow lift) là gì?",
     "options": [
-      "Làm co cứng cơ vòng mi để kéo mày lên",
-      "Bơm trực tiếp HA vào xương trán",
-      "Làm liệt hoàn toàn cơ trán",
-      "Làm giãn các cơ kéo mày xuống (cơ vòng mi phần bên, cơ cau mày, procerus) để cơ trán kéo nâng cung mày tự do hơn"
+      "Thư giãn cơ hạ mày giúp cơ trán nâng",
+      "Bơm trực tiếp chất làm đầy HA vào xương trán",
+      "Làm giãn hoàn toàn toàn bộ bụng cơ trán",
+      "Làm tăng trương lực cơ vòng mi kéo mày lên"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": "Ức chế các cơ kéo xuống (depressors) tạo ưu thế tương đối cho cơ nâng duy nhất là cơ trán (elevator)."
   },
   {
@@ -519,28 +519,28 @@ window.MCQ_DATA = [
     "pageRef": "tr.218",
     "question": "Nếp nhăn 'bunny lines' xuất hiện ở hai bên sống mũi khi nhăn mũi chủ yếu do sự co thắt của cơ nào?",
     "options": [
-      "Cơ mũi (nasalis - phần ngang)",
-      "Cơ cắn (masseter)",
-      "Cơ cằm (mentalis)",
-      "Cơ bám da cổ (platysma)"
+      "Cơ bám da cổ platysma",
+      "Cơ cắn vùng góc hàm",
+      "Cơ cằm vùng ụ cằm",
+      "Cơ mũi phần ngang"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Phần ngang của cơ mũi (transverse nasalis) tạo các nếp nhăn chéo hai bên sống mũi gọi là bunny lines."
   },
   {
     "id": "mcq_34",
     "chapter": "9",
     "difficulty": "Lâm sàng",
-    "sectionRef": "9.4",
+    "sectionRef": "9.3",
     "pageRef": "tr.234",
     "question": "Trong điều trị cười hở lợi (gummy smile) bằng BoNT, 'điểm Yonsei' nhắm vào nhóm cơ nâng môi trên nào?",
     "options": [
-      "Cơ hạ góc miệng (DAO)",
-      "Cơ nâng môi trên cánh mũi (LLSAN) và các cơ nâng môi trên lân cận",
-      "Cơ vòng mắt",
-      "Cơ thái dương"
+      "Cơ hạ góc miệng vùng cằm",
+      "Cơ vòng mắt phần hốc mắt",
+      "Cơ nâng môi trên cánh mũi",
+      "Cơ thái dương vùng hố thái dương"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Tiêm 2–3 U mỗi bên tại điểm Yonsei (cạnh cánh mũi) làm giảm biên độ nâng môi trên quá mức khi cười."
   },
   {
@@ -551,28 +551,28 @@ window.MCQ_DATA = [
     "pageRef": "tr.228",
     "question": "Khi tiêm BoNT điều trị nếp nhăn dọc quanh môi (smoker's lines), nếu dùng liều quá cao hoặc tiêm quá sâu vào cơ vòng môi, biến chứng nào dễ xảy ra?",
     "options": [
-      "Sụp mi mắt trên",
-      "Mù lòa tức thì",
-      "Khó phát âm âm môi (p, b), khó hút ống hút hoặc chảy nước bọt khi uống nước",
-      "Phì đại tuyến mang tai"
+      "Khó phát âm âm môi và khó hút ống hút",
+      "Giảm thị lực thoáng qua hai bên mắt",
+      "Sụp mi mắt trên kéo dài nhiều tuần",
+      "Phì đại bù trừ tuyến nước bọt mang tai"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Cơ vòng môi đảm nhiệm chức năng khép kín miệng; tiêm quá liều gây yếu cơ chức năng quanh miệng."
   },
   {
     "id": "mcq_36",
     "chapter": "9",
     "difficulty": "Lâm sàng",
-    "sectionRef": "9.5",
+    "sectionRef": "9.3",
     "pageRef": "tr.240",
     "question": "Để nâng nhẹ khóe miệng bị trễ xuống do tăng trương lực cơ kéo xuống, BoNT được tiêm vào cơ nào?",
     "options": [
-      "Cơ gò má lớn",
-      "Cơ nâng mi trên",
-      "Cơ trán",
-      "Cơ hạ góc miệng (Depressor Anguli Oris - DAO)"
+      "Cơ gò má lớn vùng má",
+      "Cơ hạ góc miệng",
+      "Cơ trán phần bên ngoài",
+      "Cơ nâng mi trên vùng mắt"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Cơ DAO kéo khóe miệng xuống dưới và ra ngoài; thư giãn DAO giúp cơ nâng góc miệng kéo khóe miệng lên nhẹ."
   },
   {
@@ -583,7 +583,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.244",
     "question": "Tình trạng da cằm sần sùi như vỏ cam hay đá cuội (dimpled chin) được điều trị bằng BoNT vào cơ nào?",
     "options": [
-      "Cơ cằm (Mentalis)",
+      "Cơ cằm",
       "Cơ mũi",
       "Cơ cau mày",
       "Cơ thái dương"
@@ -599,10 +599,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.250",
     "question": "Mục tiêu giải phẫu của kỹ thuật 'Nefertiti Lift' bằng BoNT là gì?",
     "options": [
-      "Tiêm vào cơ trán để nâng mí mắt",
-      "Tiêm dọc bờ dưới xương hàm và các dải cơ bám da cổ (platysma) trên để giải phóng lực kéo xuống, sắc nét đường viền hàm",
-      "Tiêm vào tuyến lệ để giảm chảy nước mắt",
-      "Tiêm vào cơ vòng môi trên để làm dày môi"
+      "Tiêm vào cơ trán giúp kéo nâng mí mắt",
+      "Tiêm dọc bờ hàm và dải cơ cổ",
+      "Tiêm vào vùng gò má giúp làm đầy má hóp",
+      "Tiêm vào cơ vòng môi giúp tăng độ dày môi"
     ],
     "correctIndex": 1,
     "explanation": "Platysma kéo mô mềm vùng hàm dưới xuống cổ; ức chế dải cơ này giúp các cơ nâng vùng mặt kéo gọn viền hàm."
@@ -611,14 +611,14 @@ window.MCQ_DATA = [
     "id": "mcq_39",
     "chapter": "10",
     "difficulty": "Lâm sàng",
-    "sectionRef": "10.4",
+    "sectionRef": "10.3",
     "pageRef": "tr.256",
     "question": "Khi tiêm BoNT điều trị phì đại cơ cắn (masseter), vì sao phải giới hạn điểm tiêm ở phía sau đường nối khóe miệng – dái tai và trong ranh giới an toàn?",
     "options": [
-      "Để tiêm vào khớp thái dương hàm",
-      "Để làm liệt dây thần kinh thị giác",
-      "Để tránh độc tố khuếch tán ra phía trước vào cơ cười (risorius) gây lệch nụ cười",
-      "Để làm phì đại tuyến nước bọt mang tai"
+      "Để tránh đâm vào khớp thái dương hàm",
+      "Để tránh làm yếu cơ nâng mí mắt trên",
+      "Tránh khuếch tán vào cơ cười gây lệch miệng",
+      "Để tránh làm phì đại tuyến nước bọt mang tai"
     ],
     "correctIndex": 2,
     "explanation": "Cơ cười (risorius) nằm nông ở phía trước – trên vùng cơ cắn; tiêm quá ra trước hoặc quá nông dễ gây bất đối xứng khi cười."
@@ -631,10 +631,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.248",
     "question": "Biến chứng nguy hiểm nhất cần phòng tránh khi tiêm BoNT liều quá cao hoặc quá sâu vào các dải cơ cổ (platysma)?",
     "options": [
-      "Tăng tiết mồ hôi trán",
-      "Vỡ sống mũi",
-      "Hiệu ứng Tyndall",
-      "Khó nuốt (dysphagia) và yếu cơ gập cổ do khuếch tán vào cơ sâu vùng hầu họng"
+      "Tăng tiết mồ hôi vùng trán bù trừ",
+      "Sụp cung mày hai bên không đối xứng",
+      "Hiệu ứng ánh xanh Tyndall bề mặt da",
+      "Khó nuốt và yếu cơ gập cổ"
     ],
     "correctIndex": 3,
     "explanation": "Tiêm sâu quá lớp platysma hoặc dùng tổng liều quá lớn ở vùng cổ có thể gây khó nuốt và khàn tiếng."
@@ -647,12 +647,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.260",
     "question": "Thuốc nhỏ mắt nào được sử dụng để cải thiện tạm thời tình trạng sụp mi trên (ptosis) do độc tố botulinum khuếch tán vào cơ nâng mi trên?",
     "options": [
-      "Apraclonidine 0,5% (hoặc oxymetazoline) kích thích thụ thể alpha-adrenergic trên cơ Müller",
-      "Atropine 1% nhỏ liên tục mỗi giờ",
-      "Thuốc nhỏ mắt kháng nấm",
-      "Nước mắt nhân tạo đơn thuần giúp co cơ nâng mi"
+      "Thuốc nhỏ mắt kháng sinh phổ rộng",
+      "Atropine 1% nhỏ mắt mỗi giờ một lần",
+      "Apraclonidine 0,5% kích thích cơ Müller",
+      "Nước mắt nhân tạo giúp co cơ nâng mi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Apraclonidine kích thích cơ Müller (cơ trơn nâng mi phụ) giúp nâng bờ mi trên thêm khoảng 1–2 mm trong thời gian chờ hồi phục."
   },
   {
@@ -663,12 +663,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.262",
     "question": "Khi bệnh nhân xuất hiện 'dấu hiệu Spock / Mephisto' (đuôi lông mày nhếch cao bất thường) sau tiêm trán, cách xử trí chỉnh sửa nhanh là gì?",
     "options": [
-      "Tiêm hyaluronidase vào trán",
-      "Tiêm bổ sung 1–2 đơn vị BoNT vào phần sợi cơ trán phía trên đuôi mày đang bị kéo cao",
-      "Tiêm thêm 20 U vào cơ cau mày",
-      "Phẫu thuật cắt cơ trán"
+      "Tiêm 1–2 U BoNT vào sợi bên cơ trán",
+      "Tiêm hyaluronidase vào vùng trán",
+      "Tiêm thêm 20 U vào cơ cau mày giữa",
+      "Chờ tác dụng tự hết sau hai năm"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Phần bên của cơ trán không bị ức chế kéo bù trừ khiến đuôi mày nhếch lên; chỉ cần 1–2 U vào vùng cơ trán bên để hạ cân bằng."
   },
   {
@@ -679,12 +679,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.268",
     "question": "So với bệnh nhân nữ, tiêm độc tố botulinum ở nam giới có đặc điểm nào cần lưu ý?",
     "options": [
-      "Luôn chỉ dùng 1/4 liều so với nữ giới",
-      "Nam giới không bao giờ có nếp nhăn gian mày",
-      "Khối lượng cơ lớn hơn nên thường cần liều cao hơn và giữ dáng cung mày ngang thấp, tránh nâng đuôi mày quá cao",
-      "Phải nâng đuôi mày thật cong và cao như nữ giới"
+      "Luôn chỉ dùng 1/4 liều chuẩn của nữ giới",
+      "Liều cao hơn và giữ dáng mày ngang",
+      "Nam giới ít cần điều trị vùng gian mày",
+      "Cần nâng đuôi mày cong cao giống nữ giới"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Cơ mặt nam giới dày và khỏe hơn nên cần liều cao hơn; đồng thời giữ dáng mày ngang để bảo toàn nét nam tính."
   },
   {
@@ -695,10 +695,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.264",
     "question": "Nhìn đôi (song thị - diplopia) sau tiêm BoNT vùng đuôi mắt hoặc gốc mũi xảy ra do độc tố khuếch tán vào nhóm cơ nào?",
     "options": [
-      "Cơ cắn",
-      "Cơ vòng môi",
-      "Cơ bám da cổ",
-      "Các cơ vận nhãn (cơ thẳng ngoài hoặc cơ thẳng trong)"
+      "Cơ cắn vùng hàm",
+      "Cơ vòng môi quanh miệng",
+      "Cơ bám da cổ vùng cổ",
+      "Các cơ vận nhãn nhãn cầu"
     ],
     "correctIndex": 3,
     "explanation": "Khuếch tán sâu qua vách hốc mắt vào cơ thẳng ngoài (khi tiêm đuôi mắt) hoặc cơ thẳng trong (khi tiêm gốc mũi) gây lác và song thị."
@@ -711,12 +711,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.259–272",
     "question": "Bản chất của kỹ thuật Microbotox (vi botox / mesobotox) khác với tiêm BoNT truyền thống ở điểm nào?",
     "options": [
-      "Dùng dung dịch pha loãng nồng độ thấp, tiêm hàng loạt vi giọt rất nông vào lớp trung bì hoặc ranh giới nông để tác động tuyến mồ hôi, bã nhờn và sợi cơ bám da nông",
-      "Tiêm một liều duy nhất 100 U vào sâu sát màng xương",
-      "Thay thế độc tố botulinum bằng axit hyaluronic",
-      "Chỉ tiêm vào tĩnh mạch"
+      "Pha với chất làm đầy CaHA để tiêm nâng đỡ vùng gò má",
+      "Tiêm một liều duy nhất nồng độ cao vào sâu sát màng xương",
+      "Thay thế hoàn toàn độc tố botulinum bằng axit hyaluronic",
+      "Pha loãng tiêm vi giọt nông trong bì"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Microbotox tác động chọn lọc lên tuyến mồ hôi, tuyến bã và các sợi cơ bám da nông bám vào hạ bì mà vẫn giữ nguyên vận động tự nhiên của cơ sâu."
   },
   {
@@ -727,12 +727,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.259–272",
     "question": "Nguyên nhân chính gây mất đáp ứng thứ phát (secondary non-response) sau nhiều lần tiêm độc tố botulinum là gì?",
     "options": [
-      "Da mặt dày lên gấp 5 lần",
-      "Cơ thể hình thành kháng thể trung hòa (NAb) chống lại thành phần lõi độc tố thần kinh",
-      "Nước muối sinh lý làm tắc mạch máu",
-      "Bệnh nhân uống nhiều cà phê"
+      "Lớp da mặt dày lên làm thuốc khó ngấm",
+      "Tốc độ chuyển hóa thuốc ở gan tăng nhanh",
+      "Sinh kháng thể trung hòa kháng độc tố",
+      "Cơ mặt tăng sinh quá mức không hồi phục"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Kháng thể trung hòa (NAb) gắn vào độc tố botulinum làm mất khả năng gắn thụ thể tại khớp thần kinh cơ."
   },
   {
@@ -743,12 +743,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.259–272",
     "question": "Biện pháp thực hành tốt nhất giúp giảm nguy cơ sinh kháng thể trung hòa (NAb) khi điều trị BoNT dài hạn là gì?",
     "options": [
-      "Tiêm nhắc lại mỗi 2 tuần một lần",
-      "Luôn dùng liều tối đa 200 U cho vùng trán",
-      "Dùng liều hiệu quả thấp nhất, giãn khoảng cách giữa các lần tiêm ≥ 3 tháng, tránh tiêm dặm lắt nhắt và ưu tiên chế phẩm tinh khiết không protein phức hợp",
-      "Thay đổi hãng thuốc mỗi tuần liên tục"
+      "Dùng liều thấp hiệu quả, giãn ≥ 3 tháng",
+      "Luôn dùng liều cao ngay từ lần điều trị đầu",
+      "Tiêm nhắc lại định kỳ mỗi 2 tuần một lần",
+      "Thay đổi hãng sản xuất thuốc mỗi hai tuần"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Tải lượng kháng nguyên cao và khoảng cách tiêm quá ngắn (< 3 tháng) là yếu tố nguy cơ mạnh nhất kích thích sinh NAb."
   },
   {
@@ -759,12 +759,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.259–272",
     "question": "Khi thực hiện Microbotox vùng cổ và viền hàm dưới, ranh giới dưới của vùng tiêm thường được giới hạn như thế nào?",
     "options": [
-      "Tiêm sâu vào giữa khí quản",
-      "Tiêm xuống tận vùng thượng vị",
-      "Chỉ tiêm vào dái tai",
-      "Cách đường viền hàm dưới khoảng 2–3 cm trở lên (hoặc ngang đường nối trên sụn giáp), tiêm nông tạo sẩn nhỏ"
+      "Tiêm sâu vào sát sụn khí quản vùng cổ",
+      "Cách viền hàm 2–3 cm, tiêm nông",
+      "Chỉ tiêm dọc theo đường rãnh mũi má",
+      "Tiêm sâu qua lớp cơ bám da cổ đến cân cổ"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Giới hạn vùng tiêm nông vùng cổ trên và dọc viền hàm giúp siết gọn da cổ – hàm mà tránh ảnh hưởng cơ sâu vùng cổ."
   }
 ];

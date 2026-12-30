@@ -25,7 +25,7 @@ window.MCQ_DATA = [
     "options": [
       "Tiêm vào tĩnh mạch giúp thuốc lưu giữ tại thượng bì 30 ngày",
       "Độ sâu tiêm không ảnh hưởng đến tốc độ khuếch tán thuốc",
-      "Tiêm càng nông vào thượng bì hoặc trung bì nông thì thuốc hấp thu vào tuần hoàn càng chậm và lưu tại chỗ càng lâu",
+      "Tiêm càng nông vào thượng bì–trung bì thì thuốc hấp thu càng chậm",
       "Tiêm càng sâu vào cơ thì thuốc lưu lại trên da càng lâu"
     ],
     "correctIndex": 2,
@@ -39,7 +39,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.2",
     "question": "Điểm khác biệt nổi bật giữa thực hành mesotherapy trường phái Pháp và thực hành tiêm tạo hình tại Mỹ là gì?",
     "options": [
-      "Trường phái Pháp ưu tiên liều vi lượng nông và công thức tối giản, còn tại Mỹ phát triển mạnh tiêm tan mỡ sâu (NSBC)",
+      "Pháp ưu tiên vi lượng nông; Mỹ mạnh về tan mỡ sâu",
       "Thực hành tại Mỹ cấm hoàn toàn việc tiêm dưới da",
       "Cả hai trường phái đều chỉ dùng nước cất vô khuẩn đơn thuần",
       "Trường phái Pháp luôn dùng phẫu thuật hút mỡ thay kim tiêm"
@@ -88,7 +88,7 @@ window.MCQ_DATA = [
     "question": "Yếu tố giải phẫu nào lý giải vì sao nữ giới dễ xuất hiện bề mặt da lồi lõm kiểu 'vỏ cam' (cellulite) hơn nam giới?",
     "options": [
       "Ở nam giới không có tế bào mỡ dưới da vùng đùi",
-      "Ở nữ giới, các vách sợi mô dưới da xếp thẳng đứng vuông góc với bề mặt da nên tiểu thùy mỡ phì đại dễ lồi lên giữa các vách xơ",
+      "Vách sợi xếp vuông góc nên tiểu thùy mỡ dễ lồi lên",
       "Lớp sừng của nữ giới dày gấp 10 lần nam giới",
       "Nữ giới không có lớp trung bì"
     ],
@@ -153,7 +153,7 @@ window.MCQ_DATA = [
     "options": [
       "Vì vùng này không có mạch máu nuôi",
       "Vì thụ thể alpha-2 kích thích tiêu mỡ quá nhanh",
-      "Vì màng tế bào mỡ ở các vùng này có mật độ thụ thể ức chế alpha-2 adrenergic rất cao so với thụ thể beta",
+      "Vì mật độ thụ thể ức chế alpha-2 adrenergic rất cao",
       "Vì các vùng này không chứa triglyceride"
     ],
     "correctIndex": 2,
@@ -167,7 +167,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.27",
     "question": "Nhóm hoạt chất methylxanthine (như aminophylline, caffeine) thúc đẩy quá trình tiêu mỡ theo cơ chế nào?",
     "options": [
-      "Ức chế enzyme phosphodiesterase (PDE), ngăn phân hủy cAMP nội bào",
+      "Ức chế PDE, ngăn phân hủy cAMP nội bào",
       "Kích thích trực tiếp thụ thể alpha-2",
       "Tăng tổng hợp triglyceride từ glucose",
       "Làm đông vón protein trung bì"
@@ -183,7 +183,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.32",
     "question": "Nguyên tắc an toàn nào cần tuân thủ khi phối hợp các hoạt chất trong cùng một bơm tiêm mesotherapy?",
     "options": [
-      "Kiểm tra tương thích pH, độ trong suốt, tránh kết tủa và dùng ít thành phần thiết yếu",
+      "Kiểm tra pH, độ trong suốt và dùng ít hoạt chất",
       "Luôn đun nóng hỗn hợp lên 60°C trước khi tiêm",
       "Trộn càng nhiều loại thuốc càng tốt (trên 10 loại)",
       "Pha thêm cồn 70 độ vào dung dịch tiêm"
@@ -234,7 +234,7 @@ window.MCQ_DATA = [
       "Chỉ bôi thuốc ngoài da không dùng kim",
       "Đặt ống dẫn lưu cố định trong 7 ngày",
       "Tiêm một mũi duy nhất 10 mL vào sâu trong cơ",
-      "Chấm kim nhanh liên tiếp ở độ sâu 2–4 mm, góc 30–60 độ tạo lưới điểm đều trên diện rộng"
+      "Chấm kim nhanh 2–4 mm, góc 30–60° tạo lưới đều"
     ],
     "correctIndex": 3,
     "explanation": "Nappage là kỹ thuật chấm kim nhanh nhịp nhàng tạo mạng lưới vi điểm đều ở độ sâu trung bì nông–sâu."
@@ -247,7 +247,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.36",
     "question": "Thao tác đơn giản nào giúp giảm đau cơ học đáng kể cho bệnh nhân khi thực hiện hàng chục mũi tiêm trên diện rộng?",
     "options": [
-      "Thay kim mới định kỳ sau mỗi 15–20 mũi đâm và sử dụng súng mesogun kiểm soát tốc độ",
+      "Thay kim sau mỗi 15–20 mũi và dùng súng mesogun",
       "Dùng duy nhất 1 kim cho cả 200 mũi tiêm",
       "Không sát khuẩn trước khi tiêm",
       "Tiêm thật chậm trong 30 giây mỗi điểm"
@@ -295,7 +295,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.42",
     "question": "Vì sao nên tránh thực hiện tiêm tan mỡ hoặc điều trị cellulite cho bệnh nhân nữ ngay trong hoặc sát ngày hành kinh?",
     "options": [
-      "Vì sự thay đổi nội tiết gây giữ nước phù nề và tăng nhạy cảm đau, dễ bầm tím hơn",
+      "Nội tiết gây giữ nước, tăng nhạy cảm đau và bầm tím",
       "Vì làm mất kinh nguyệt vĩnh viễn",
       "Vì kim tiêm không xuyên qua được lớp sừng",
       "Vì thuốc không tan trong nước vào ngày này"
@@ -314,7 +314,7 @@ window.MCQ_DATA = [
       "Người có cellulite giai đoạn 1",
       "Người bị gồ ghề nhẹ sau hút mỡ 6 tháng",
       "Người có BMI bình thường nhưng tích mỡ nhỏ vùng bụng dưới",
-      "Phụ nữ đang mang thai, cho con bú hoặc bệnh nhân nhiễm trùng tại chỗ / rối loạn đông máu nặng"
+      "Phụ nữ mang thai, cho con bú hoặc nhiễm trùng tại chỗ"
     ],
     "correctIndex": 3,
     "explanation": "Thai kỳ, cho con bú, nhiễm trùng vùng tiêm và rối loạn đông máu nặng là các chống chỉ định chuẩn."
@@ -345,7 +345,7 @@ window.MCQ_DATA = [
     "options": [
       "Tiêm một điểm duy nhất 50 mL",
       "Cách nhau 0,1 cm, tiêm vào thượng bì",
-      "Cách nhau 1–2 cm, đâm vuông góc 90 độ vào giữa lớp mỡ dưới da",
+      "Cách 1–2 cm, đâm vuông góc 90° giữa lớp mỡ",
       "Cách nhau 10 cm, góc 5 độ"
     ],
     "correctIndex": 2,
@@ -361,7 +361,7 @@ window.MCQ_DATA = [
     "options": [
       "Luôn là dấu hiệu sốc phản vệ",
       "Chứng tỏ thuốc hoàn toàn không có tác dụng",
-      "Là phản ứng viêm sinh lý bình thường giúp đại thực bào dọn dẹp tế bào mỡ bị ly giải",
+      "Viêm sinh lý giúp đại thực bào dọn tế bào mỡ",
       "Chắc chắn do tiêm nhầm vào động mạch chủ"
     ],
     "correctIndex": 2,
@@ -378,7 +378,7 @@ window.MCQ_DATA = [
       "Dây thần kinh trụ",
       "Dây thần kinh tọa",
       "Dây thần kinh thị giác",
-      "Nhánh bờ hàm dưới của dây thần kinh mặt (CN VII)"
+      "Nhánh bờ hàm dưới dây thần kinh mặt"
     ],
     "correctIndex": 3,
     "explanation": "Tổn thương hoặc viêm lan đến nhánh bờ hàm dưới dây VII có thể gây yếu cơ hạ môi dưới làm méo miệng tạm thời."
@@ -407,10 +407,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.65",
     "question": "Biến chứng tại chỗ nào dễ xảy ra nhất nếu bác sĩ tiêm dung dịch PPC/DC quá nông vào lớp trung bì thay vì lớp mỡ dưới da?",
     "options": [
-      "Đau rát dữ dội, phồng rộp, loét và hoại tử da khu trú",
-      "Tăng thị lực",
-      "Làm trắng răng",
-      "Mọc lông rậm hơn"
+      "Đau rát dữ dội, phồng rộp và hoại tử da",
+      "Tăng sắc tố thoáng qua vùng tiêm nông",
+      "Co mạch nhẹ kèm cảm giác tê bì ngắn",
+      "Đỏ bừng mặt thoáng qua sau thủ thuật"
     ],
     "correctIndex": 0,
     "explanation": "Tác dụng ly giải màng của DC không chọn lọc trên tế bào mỡ; nếu đặt quá nông sẽ phá hủy trung bì – thượng bì gây hoại tử da."
@@ -424,7 +424,7 @@ window.MCQ_DATA = [
     "question": "Thời điểm thích hợp để ứng dụng tiêm PPC/DC chỉnh sửa các ổ mỡ sót lồi lõm sau phẫu thuật hút mỡ là khi nào?",
     "options": [
       "Ngay trên bàn mổ trước khi khâu da",
-      "Khi mô đã hết phù nề và ổn định hoàn toàn (thường sau ít nhất 3–6 tháng)",
+      "Khi mô hết phù nề ổn định sau 3–6 tháng",
       "Sau 10 năm",
       "Sau mổ đúng 24 giờ"
     ],
@@ -442,7 +442,7 @@ window.MCQ_DATA = [
       "Mỗi 6 tháng",
       "Mỗi ngày một lần",
       "Mỗi 3 ngày",
-      "Khoảng 4–6 tuần (tối thiểu 2–4 tuần tùy phác đồ)"
+      "Khoảng 4–6 tuần"
     ],
     "correctIndex": 3,
     "explanation": "Khoảng nghỉ 4–6 tuần cho phép phản ứng viêm lắng xuống và đánh giá đúng mức độ thu gọn thể tích mỡ."
@@ -455,7 +455,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.101",
     "question": "Loại axit hyaluronic (HA) nào được sử dụng trong kỹ thuật trẻ hóa bề mặt da Mesoglow / Mesolift?",
     "options": [
-      "HA không liên kết chéo (non-crosslinked) để cấp ẩm tỏa đều",
+      "HA không liên kết chéo để cấp ẩm tỏa đều",
       "HA liên kết chéo cực đặc dùng nâng xương cằm",
       "Xi măng sinh học",
       "Silicon lỏng vĩnh viễn"
@@ -473,7 +473,7 @@ window.MCQ_DATA = [
     "options": [
       "Mặc quần áo chật bó cắt tuần hoàn",
       "Ăn nhiều muối mặn giữ nước",
-      "Dẫn lưu bạch huyết, tăng vận động thể lực và uống đủ nước",
+      "Dẫn lưu bạch huyết, vận động và uống đủ nước",
       "Nằm bất động hoàn toàn 1 tháng"
     ],
     "correctIndex": 2,
@@ -487,7 +487,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.104",
     "question": "Ngoài vùng mặt, những vùng da mỏng nào đáp ứng rất tốt với liệu pháp Mesolift cải thiện độ ẩm và nếp nhăn mảnh?",
     "options": [
-      "Vùng cổ, vùng ngực trên (décolletage) và mu bàn tay",
+      "Cổ, ngực trên và mu bàn tay",
       "Sụn vành tai",
       "Lòng bàn chân dày sừng",
       "Móng tay và móng chân"
@@ -503,7 +503,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.106",
     "question": "Khi phối hợp Mesolift với thủ thuật lột da hóa chất hoặc laser bề mặt, khoảng cách an toàn khuyến cáo giữa hai thủ thuật là gì?",
     "options": [
-      "Giãn cách khoảng 1–2 tuần để hàng rào biểu bì phục hồi ổn định",
+      "Giãn cách 1–2 tuần để hàng rào biểu bì phục hồi",
       "Không bao giờ được làm cả hai trong đời",
       "Tiêm ngay lên vùng da vừa lột axit còn đang rỉ dịch",
       "Chỉ làm cách nhau 2 năm"
@@ -519,10 +519,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.110",
     "question": "Mục tiêu chính của liệu pháp mesotherapy da đầu trong điều trị rụng tóc androgen là gì?",
     "options": [
-      "Làm chết toàn bộ nang tóc vĩnh viễn",
-      "Đưa dưỡng chất và chất giãn mạch quanh nhú bì để kéo dài pha anagen và giảm thu nhỏ nang tóc",
-      "Tiêm tan mỡ lớp cân sọ",
-      "Thay đổi màu mắt"
+      "Làm mỏng lớp sừng bề mặt da đầu bằng axit mạnh",
+      "Đưa dưỡng chất quanh nhú bì kéo dài pha anagen",
+      "Gây co thắt mạch máu nuôi nang lông vùng đỉnh",
+      "Phá hủy chọn lọc tuyến mồ hôi đầu tiết"
     ],
     "correctIndex": 1,
     "explanation": "Mesotherapy da đầu cải thiện vi tuần hoàn quanh nang tóc và cung cấp vi chất giúp giữ sợi tóc ở pha tăng trưởng lâu hơn."
@@ -535,10 +535,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.112",
     "question": "Trước khi bắt đầu liệu trình mesotherapy cho bệnh nhân nữ rụng tóc lan tỏa, xét nghiệm nào cần ưu tiên kiểm tra?",
     "options": [
-      "Đo điện tâm đồ gắng sức",
-      "Xét nghiệm ferritin (dự trữ sắt), chức năng tuyến giáp và đánh giá nội tiết",
-      "Nội soi dạ dày",
-      "Chụp X-quang khớp gối"
+      "Soi tươi tìm nấm sợi tơ vùng móng tay",
+      "Ferritin, chức năng tuyến giáp và nội tiết",
+      "Sinh thiết cơ vùng cẳng chân hai bên",
+      "Đo mật độ khoáng xương vùng cột sống"
     ],
     "correctIndex": 1,
     "explanation": "Thiếu sắt (ferritin thấp) và suy/cường giáp là nguyên nhân nội khoa rất hay gặp gây rụng tóc lan tỏa ở nữ giới."
@@ -554,7 +554,7 @@ window.MCQ_DATA = [
       "Sau 3 ngày",
       "Sau 24 giờ",
       "Sau 5 năm",
-      "Khoảng 3–4 tháng (giảm rụng sau 4–6 tuần)"
+      "Khoảng 3–4 tháng"
     ],
     "correctIndex": 3,
     "explanation": "Chu kỳ sinh học của nang tóc cần vài tháng để chuyển pha và mọc dài ra khỏi bề mặt da đầu."
@@ -583,7 +583,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.177",
     "question": "Biến chứng nhiễm trùng nặng đặc trưng nhất từng được báo cáo trong y văn sau tiêm mesotherapy không đảm bảo vô khuẩn là do tác nhân nào?",
     "options": [
-      "Vi khuẩn Mycobacterium không điển hình (như M. chelonae, M. abscessus)",
+      "Vi khuẩn Mycobacterium không điển hình",
       "Virus cúm mùa",
       "Ký sinh trùng sốt rét",
       "Nấm da đầu thông thường"
@@ -601,7 +601,7 @@ window.MCQ_DATA = [
     "options": [
       "Chỉ định chiếu tia UV liều cao",
       "Tiêm thêm filler lên trên ổ áp-xe",
-      "Nghi ngờ nhiễm Mycobacterium không điển hình, gửi mẫu nuôi cấy/PCR và điều trị kháng sinh phối hợp kéo dài theo kháng sinh đồ",
+      "Nghi nhiễm Mycobacterium, nuôi cấy/PCR và kháng sinh đồ",
       "Chườm đá và không cần dùng thuốc"
     ],
     "correctIndex": 2,
@@ -615,7 +615,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.178",
     "question": "Biện pháp quan trọng nhất để phòng ngừa biến chứng nhiễm trùng cụm trong thực hành mesotherapy là gì?",
     "options": [
-      "Tuân thủ vô khuẩn tuyệt đối, dùng dược phẩm đơn liều vô trùng, sát khuẩn da kỹ và ghi chép số lô thuốc",
+      "Vô khuẩn tuyệt đối, thuốc đơn liều và ghi số lô",
       "Tiêm không cần đeo găng tay",
       "Pha thuốc bằng nước máy đun sôi để nguội",
       "Dùng lại kim tiêm cho nhiều bệnh nhân để tiết kiệm"
@@ -632,7 +632,7 @@ window.MCQ_DATA = [
     "question": "Ngoài các chỉ định thẩm mỹ, mesotherapy còn được ứng dụng hiệu quả trong lĩnh vực phi thẩm mỹ nào sau đây?",
     "options": [
       "Phẫu thuật thay van tim",
-      "Giảm đau cơ xương khớp khu trú, viêm gân và đau thần kinh sau zona",
+      "Giảm đau cơ xương khớp, viêm gân và đau sau zona",
       "Chạy thận nhân tạo",
       "Điều trị gãy xương đùi hở"
     ],
@@ -649,7 +649,7 @@ window.MCQ_DATA = [
     "options": [
       "Tiêm chất làm đầy nâng sống mũi",
       "Phong bế dây thần kinh tọa",
-      "Trẻ hóa bề mặt da mặt nhạy cảm mà không muốn gây chảy máu hoặc bầm tím",
+      "Trẻ hóa da mặt nhạy cảm không gây chảy máu",
       "Tiêm tan mỡ vùng bụng dày 5 cm"
     ],
     "correctIndex": 2,
@@ -663,10 +663,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.55",
     "question": "Vì sao không nên lạm dụng thuốc kháng viêm NSAIDs liều cao ngay sau buổi tiêm tan mỡ PPC/DC nếu bệnh nhân chỉ căng tức nhẹ?",
     "options": [
-      "Vì phản ứng viêm tại chỗ là một phần cơ chế giúp đại thực bào dọn dẹp tế bào mỡ bị ly giải",
-      "Vì NSAIDs làm da chuyển sang màu xanh",
-      "Vì NSAIDs kích thích mọc tóc quá mức",
-      "Vì NSAIDs làm tăng nguy cơ sụp mí mắt"
+      "Vì viêm tại chỗ giúp đại thực bào dọn tế bào mỡ",
+      "Vì NSAIDs gây tăng đông máu mạch lớn hệ thống",
+      "Vì NSAIDs kích thích tăng sinh mỡ thừa nhanh hơn",
+      "Vì NSAIDs gây dị ứng chéo toàn thân bắt buộc"
     ],
     "correctIndex": 0,
     "explanation": "Ức chế hoàn toàn phản ứng viêm có thể làm giảm nhẹ hiệu quả tái cấu trúc mô sau ly giải mỡ."
@@ -682,7 +682,7 @@ window.MCQ_DATA = [
       "Vùng mặt dày 10 mm, vùng lưng 0,5 mm",
       "Không có lớp trung bì ở vùng đùi",
       "Bằng nhau ở mọi vị trí là 5 mm",
-      "Khoảng 1 mm ở vùng mặt và dày tới khoảng 4 mm ở vùng lưng và đùi"
+      "Khoảng 1 mm ở mặt và 4 mm ở lưng/đùi"
     ],
     "correctIndex": 3,
     "explanation": "Hiểu rõ sự khác biệt độ dày trung bì (1 mm ở mặt so với 4 mm ở lưng/đùi) giúp điều chỉnh độ sâu kim chính xác."

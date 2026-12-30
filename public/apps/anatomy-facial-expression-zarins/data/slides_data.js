@@ -198,8 +198,8 @@ window.SLIDES_DATA = [
     "subtitle": "Chương 3 · AU61 – AU64",
     "bullets": [
       "Sáu cơ vận nhãn: 4 cơ thẳng (trên, dưới, trong, ngoài) và 2 cơ chéo.",
-      "Nhìn lên (AU63): cơ thẳng trên + cơ chéo dưới.",
-      "Nhìn xuống (AU64): cơ thẳng dưới + cơ chéo trên."
+      "Nhìn ngang (AU61/AU62): phối hợp cơ thẳng trong và cơ thẳng ngoài hai mắt.",
+      "Nhìn lên (AU63): cơ thẳng trên + cơ chéo dưới; nhìn xuống (AU64): cơ thẳng dưới + cơ chéo trên."
     ],
     "table": null,
     "pearl": "Chuyển động ánh mắt phối hợp hai bên luôn đồng vận qua nhân thần kinh vận nhãn.",
@@ -405,7 +405,7 @@ window.SLIDES_DATA = [
     "title": "Các Lớp Mô mềm Vùng Mặt",
     "subtitle": "Chương 7 · Cấu trúc giải phẫu tầng",
     "bullets": [
-      "Từ nông vào sâu: Da → Mỡ nông → SMAS → Cơ bám da → Mỡ sâu → Cơ nhai → Xương.",
+      "Từ nông vào sâu gồm 7 tầng chính (chia thành 9 mốc đánh số 1–9 kèm dây chằng giữ và màng xương): Da → Mỡ nông → SMAS → Cơ bám da → Mỡ sâu → Cơ nhai → Xương.",
       "Dây chằng giữ mặt xuyên qua các lớp như cột neo chống xệ.",
       "Các vách xơ ngăn cách khoang mỡ nông thành từng ngăn độc lập."
     ],
@@ -469,7 +469,7 @@ window.SLIDES_DATA = [
     "title": "Biểu cảm Cười (AU6 + AU12 + AU25)",
     "subtitle": "Chương 8 · Nụ cười Duchenne",
     "bullets": [
-      "Cơ gò má lớn (AU12) kéo khóe miệng lên trên và ra ngoài.",
+      "Cơ gò má lớn (AU12) tạo vector kéo chéo khóe miệng làm khung nụ cười nền.",
       "Cơ vòng mắt phần ổ mắt (AU6) nâng gò má và tạo vết chân chim.",
       "Hé môi nhẹ (AU25) làm nụ cười tự nhiên và rạng rỡ hơn."
     ],
@@ -486,13 +486,13 @@ window.SLIDES_DATA = [
     "subtitle": "Chương 8 · Mở rộng mắt và hàm",
     "bullets": [
       "Ngạc nhiên: AU1+2+5+25+26 (mày vồng cao, mắt mở to, hàm thả lỏng).",
-      "Sợ hãi: AU1+5+11+20+25+26 (mày nhíu trong, cơ cười ngang và platysma căng).",
+      "Sợ hãi: AU1+4+5+11+20+25+26 (mày nhíu trong, cơ cười ngang và platysma căng).",
       "Sợ hãi mang sắc thái phòng vệ căng thẳng hơn hẳn ngạc nhiên."
     ],
     "table": null,
     "pearl": "Sự xuất hiện của cơ cau mày (AU4) và cơ cười ngang (AU20) phân biệt sợ hãi với ngạc nhiên.",
     "imageFile": "img_049.jpg",
-    "imageCaption": "Biểu cảm Sợ hãi: AU1 + AU5 + AU11 + AU20 + AU25 + AU26 (tr.162)",
+    "imageCaption": "Biểu cảm Sợ hãi: AU1 + AU4 + AU5 + AU11 + AU20 + AU25 + AU26 (tr.162)",
     "speakerNotes": "So sánh trực tiếp miệng trong Surprise và Fear."
   },
   {

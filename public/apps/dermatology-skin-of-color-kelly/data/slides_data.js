@@ -3,7 +3,7 @@ window.SLIDES_DATA = [
     "chapter": "0",
     "layout": "title",
     "title": "Da liễu học cho Làn da Sắc tố (Kelly & Taylor)",
-    "subtitle": "Tổng hợp 12 chuyên đề · 24 Slide · 48 MCQ · 15 Spot Test · 10 Case Rubric 10đ · 36 Thuật ngữ",
+    "subtitle": "Tổng hợp 12 chuyên đề · 24 Slide · 48 MCQ · 15 Spot Test · 12 Case Rubric 10đ · 36 Thuật ngữ",
     "bullets": [
       "Phần I (Chương 1–6): Sinh học melanosome, bệnh da viêm, sẹo lồi, bệnh lý tóc – móng, trứng cá – HS và ung thư da",
       "Phần II (Chương 7–12): Rối loạn giảm/tăng sắc tố, nhiễm trùng đặc thù, thuốc bôi, bệnh hệ thống và laser thẩm mỹ",
@@ -67,7 +67,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Dải sắc tố móng dọc đa ngón, đồng màu và ổn định nhiều năm là bình thường ở người da màu; chỉ sinh thiết khi có dấu hiệu Hutchinson hoặc thay đổi nhanh một ngón.",
     "imageFile": "img_002.jpg",
-    "imageCaption": "Vết bầm tròn đối xứng trên lưng do thủ thuật giác hơi truyền thống",
+    "imageCaption": "Mảng xuất huyết tròn đối xứng trên lưng do thủ thuật giác hơi truyền thống ở bệnh nhân châu Á.",
     "speakerNotes": "Phân biệt biến thể sinh lý và dấu vết văn hóa với tổn thương bệnh lý."
   },
   {
@@ -83,7 +83,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Sử dụng kính soi da (dermoscopy) giúp phát hiện vân Wickham màu trắng ánh xanh trên các sẩn lichen phẳng sẫm màu.",
     "imageFile": "img_006.jpg",
-    "imageCaption": "Sẩn và mảng phẳng đa giác màu tím sẫm điển hình của bệnh lichen phẳng",
+    "imageCaption": "Các sẩn và mảng đỉnh phẳng, màu tím sẫm, bờ đa giác điển hình của bệnh lichen phẳng.",
     "speakerNotes": "Nhận diện hình thái đặc thù của vảy nến và lichen phẳng."
   },
   {
@@ -99,7 +99,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Kiểm soát ngứa và viêm sớm trong chàm giúp hạn chế chu kỳ gãi – lichen hóa – tăng sắc tố sau viêm dai dẳng.",
     "imageFile": "img_008.jpg",
-    "imageCaption": "Mảng lichen hóa dày sừng tăng sắc tố do viêm da tiếp xúc dị ứng",
+    "imageCaption": "Viêm da tiếp xúc dị ứng trên mu bàn chân với mảng dày sừng, lichen hóa và tăng sắc tố sẫm.",
     "speakerNotes": "Đặc điểm viêm da cơ địa và tiếp xúc ở bệnh nhân da màu."
   },
   {
@@ -115,7 +115,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Không bao giờ phẫu thuật cắt bỏ sẹo lồi đơn thuần vì tỷ lệ tái phát lên tới 45–100% và khối sẹo mới thường lớn hơn trước.",
     "imageFile": "img_010.jpg",
-    "imageCaption": "Khối sẹo lồi kích thước lớn lan rộng vùng ngực và sườn trái",
+    "imageCaption": "Khối sẹo lồi kích thước lớn lan rộng vùng ngực và sườn trái ở bệnh nhân nữ gốc Phi.",
     "speakerNotes": "Phân biệt sẹo lồi với sẹo phì đại và nguyên tắc phối hợp điều trị."
   },
   {
@@ -131,7 +131,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Triệt lông bằng laser Nd:YAG 1064 nm là biện pháp điều trị triệt để lâu dài cho cả AKN giai đoạn sớm và PFB kháng trị.",
     "imageFile": "img_011.jpg",
-    "imageCaption": "Các khối nốt xơ cứng dạng sẹo lồi vùng gáy trong bệnh AKN",
+    "imageCaption": "Các khối nốt xơ cứng dạng sẹo lồi vùng gáy điển hình của bệnh trứng cá sẹo lồi vùng gáy (AKN).",
     "speakerNotes": "Cơ chế sợi tóc xoăn và cách xử trí AKN/PFB."
   },
   {
@@ -147,7 +147,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Phát hiện và thay đổi kiểu tóc sớm ở giai đoạn rụng tóc lực kéo chưa sẹo giúp phục hồi hoàn toàn mật độ tóc.",
     "imageFile": "img_015.jpg",
-    "imageCaption": "Chu kỳ nang tóc và cấu trúc giải phẫu nang tóc",
+    "imageCaption": "Sơ đồ chu kỳ phát triển của nang tóc và cấu trúc giải phẫu các lớp bao quanh sợi tóc.",
     "speakerNotes": "Phân biệt rụng tóc có sẹo và không sẹo ở phụ nữ da sắc tố."
   },
   {
@@ -163,7 +163,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Không bao giờ chỉ kê thuốc bôi đơn thuần cho nấm da đầu; luôn phối hợp dầu gội selenium sulfide/ketoconazole cho cả người thân cùng nhà.",
     "imageFile": "img_018.jpg",
-    "imageCaption": "Nấm da đầu thể chấm đen ở trẻ em do Trichophyton tonsurans",
+    "imageCaption": "Nấm da đầu thể chấm đen (black dot) trên da đầu trẻ em do Trichophyton tonsurans.",
     "speakerNotes": "Chẩn đoán và điều trị chuẩn nấm da đầu thể chấm đen và kerion."
   },
   {
@@ -179,7 +179,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Axit azelaic 15–20% vừa giảm nhân mụn – kháng viêm vừa ức chế tyrosinase làm mờ PIH hiệu quả và an toàn trong thai kỳ.",
     "imageFile": "img_021.jpg",
-    "imageCaption": "Trứng cá vùng mặt kèm sẩn viêm, sẹo lõm và nhiều dát tăng sắc tố sau viêm",
+    "imageCaption": "Trứng cá vùng mặt với sẩn viêm, mụn mủ, mụn đầu đen, sẹo lõm và nhiều dát tăng sắc tố sau viêm.",
     "speakerNotes": "Chiến lược kiểm soát song song nhân mụn và PIH."
   },
   {
@@ -234,7 +234,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Mọi vết loét hoặc mảng sắc tố mới xuất hiện, lớn dần ở lòng bàn chân hoặc dải sắc tố móng đơn độc thay đổi nhanh đều phải sinh thiết loại trừ ALM.",
     "imageFile": "img_028.jpg",
-    "imageCaption": "U hắc tố dưới móng ngón chân cái với dấu hiệu Hutchinson điển hình",
+    "imageCaption": "U hắc tố dưới móng ngón chân cái với dấu hiệu Hutchinson điển hình lan sắc tố ra nếp móng.",
     "speakerNotes": "Nhận diện sớm ALM và dấu hiệu Hutchinson."
   },
   {
@@ -250,7 +250,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Vết loét mạn tính trên nền sẹo bỏng hoặc lupus dạng đĩa không lành sau điều trị chuẩn phải sinh thiết đa điểm loại trừ loét Marjolin.",
     "imageFile": "img_025.jpg",
-    "imageCaption": "Ung thư biểu mô tế bào đáy (BCC) thể sắc tố vùng má ở người da màu",
+    "imageCaption": "Ung thư biểu mô tế bào đáy (BCC) thể sắc tố ở vùng má bệnh nhân da sẫm màu với bờ cuộn bóng.",
     "speakerNotes": "Đặc điểm SCC, BCC sắc tố và CTCL thể giảm sắc tố."
   },
   {
@@ -266,7 +266,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Ở vùng mặt và nếp gấp, ưu tiên tacrolimus/pimecrolimus bôi thay cho steroid mạnh kéo dài để tránh teo da.",
     "imageFile": "img_031.jpg",
-    "imageCaption": "Các mảng da mất sắc tố hoàn toàn, ranh giới sắc nét trong bệnh bạch biến",
+    "imageCaption": "Các mảng da mất sắc tố hoàn toàn, ranh giới sắc nét lan rộng ở bệnh nhân bạch biến da sắc tố.",
     "speakerNotes": "Quản lý bạch biến và bảo vệ quang học ở bệnh nhân bạch tạng."
   },
   {
@@ -282,7 +282,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Cạo vảy làm xét nghiệm KOH 10% giúp khẳng định nhanh lang ben với hình ảnh sợi tơ nấm ngắn và bào tử chùm nho.",
     "imageFile": "img_033.jpg",
-    "imageCaption": "Phát quang xanh vàng dưới đèn Wood trong bệnh lang ben",
+    "imageCaption": "Vảy phấn trắng (pityriasis alba): các dát giảm sắc tố ranh giới không sắc nét có vảy mịn vùng má – cổ ở trẻ em da sắc tố.",
     "speakerNotes": "Phân biệt các nguyên nhân giảm sắc tố thường gặp."
   },
   {
@@ -337,7 +337,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Cần phân biệt bớt Ota (có từ nhỏ hoặc tuổi dậy thì, một bên mặt theo dây V) với nám má hoặc ochronosis ngoại sinh (mắc phải hai bên gò má).",
     "imageFile": "img_035.jpg",
-    "imageCaption": "Bớt Ota dạng dát xanh xám vùng trán và quanh mắt phải",
+    "imageCaption": "Bớt Ota dạng dát xanh xám vùng trán và quanh mắt phải ở bệnh nhân nữ Fitzpatrick V.",
     "speakerNotes": "Đặc điểm nhận diện và điều trị laser cho bớt Ota/Ito."
   },
   {
@@ -353,7 +353,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Luôn thử cảm giác nông (kim châm, nóng lạnh) trên các mảng giảm sắc tố nghi ngờ bệnh phong để không bỏ sót chẩn đoán.",
     "imageFile": "img_040.jpg",
-    "imageCaption": "Nhiều ổ loét sinh dục đáy bẩn rất đau điển hình của bệnh hạ cam",
+    "imageCaption": "Nhiều ổ loét đáy bẩn, bờ nham nhở rất đau điển hình của bệnh hạ cam (chancroid) do Haemophilus ducreyi.",
     "speakerNotes": "Nhận diện các nhiễm trùng vùng nhiệt đới và bệnh lây truyền qua đường tình dục."
   },
   {
@@ -369,7 +369,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Viêm da tiết bã bùng phát lan rộng hoặc sẩn ngứa dai dẳng ở người trẻ là chỉ định quan trọng để tư vấn xét nghiệm HIV.",
     "imageFile": "img_043.jpg",
-    "imageCaption": "Nhiễm nấm lang ben lan tỏa trên nền da sẫm màu ở bệnh nhân suy giảm miễn dịch",
+    "imageCaption": "Nhiễm nấm lang ben lan tỏa với các dát giảm sắc tố có vảy mịn trên nền da sẫm ở bệnh nhân HIV.",
     "speakerNotes": "Dấu hiệu da liễu cảnh báo nhiễm HIV."
   },
   {
@@ -385,7 +385,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Khi thấy bệnh nhân dùng kem làm trắng lâu năm xuất hiện mảng sạm xanh đen sần sùi vùng gò má, cần ngừng hydroquinone ngay lập tức vì nghi ngờ ochronosis ngoại sinh.",
     "imageFile": "img_045.jpg",
-    "imageCaption": "Tẩy trắng da không đều và teo da vùng mặt do lạm dụng corticosteroid bôi",
+    "imageCaption": "Hiện tượng tẩy trắng da không đều và teo da vùng mặt do lạm dụng corticosteroid bôi kéo dài.",
     "speakerNotes": "Phòng ngừa và nhận diện biến chứng thuốc bôi làm sáng da."
   },
   {
@@ -401,7 +401,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Lupus ban đỏ dạng đĩa (DLE) trên da đầu để lại mảng teo mất sắc tố trung tâm, viền tăng sắc tố và rụng tóc sẹo vĩnh viễn nếu chậm điều trị.",
     "imageFile": "img_050.jpg",
-    "imageCaption": "U xơ mạch máu vùng mũi – má điển hình ở thiếu niên mắc bệnh xơ cứng củ",
+    "imageCaption": "U xơ mạch vùng mũi – má điển hình ở thiếu niên mắc bệnh xơ cứng củ.",
     "speakerNotes": "Biểu hiện da của bệnh hệ thống và các lưu ý nhi khoa."
   },
   {
@@ -456,7 +456,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Khi đốt DPN, chỉ dùng mức năng lượng tối thiểu vừa đủ làm bốc bay nhẹ thượng bì để tránh để lại sẹo trắng mất sắc tố.",
     "imageFile": "img_054.jpg",
-    "imageCaption": "Cải thiện nám má trước (A) và sau (B) bốn lần điều trị laser phân đoạn không xâm lấn",
+    "imageCaption": "Cải thiện sắc tố nám má trước (A) và sau (B) bốn lần điều trị bằng laser phân đoạn không xâm lấn.",
     "speakerNotes": "Thực hành thủ thuật thẩm mỹ và phòng ngừa biến chứng sẹo lồi."
   },
   {

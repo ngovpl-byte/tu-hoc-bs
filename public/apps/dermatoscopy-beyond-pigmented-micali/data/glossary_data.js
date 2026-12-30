@@ -127,7 +127,7 @@ window.GLOSSARY_DATA = [
   {
     "en": "Glomerular Vessels",
     "vi": "Mạch máu cầu thận cuộn xoắn xếp cụm đặc trưng trong bệnh Bowen",
-    "category": "U biểu bì"
+    "category": "Tổn thương lành tính"
   },
   {
     "en": "White Collarette",
@@ -152,7 +152,7 @@ window.GLOSSARY_DATA = [
   {
     "en": "Scleroderma Pattern (VCP)",
     "vi": "Mẫu xơ cứng bì trên soi mao mạch nếp gấp móng (mao mạch khổng lồ, vùng vô mạch)",
-    "category": "Mô liên kết"
+    "category": "Viêm da"
   },
   {
     "en": "Cumulus / Bonbon Toffee Sign",
@@ -167,6 +167,16 @@ window.GLOSSARY_DATA = [
   {
     "en": "White Track",
     "vi": "Vệt trắng đơn hoặc kép ở ngoại vi tương ứng phiến sừng hình nón trong Porokeratosis",
-    "category": "Rối loạn sừng hóa"
+    "category": "Viêm da"
+  },
+  {
+    "category": "Tổn thương lành tính",
+    "en": "Molluscum contagiosum",
+    "vi": "U mềm lây — tổn thương virus pox với khối đa cầu trắng vàng trung tâm và vòng mạch máu ngoại vi không cắt tâm"
+  },
+  {
+    "category": "Viêm da",
+    "en": "Porokeratosis",
+    "vi": "Bệnh dày sừng hình lỗ — đặc trưng soi da bởi cấu trúc vệt trắng (white track) đơn hoặc kép ở ngoại vi"
   }
 ];

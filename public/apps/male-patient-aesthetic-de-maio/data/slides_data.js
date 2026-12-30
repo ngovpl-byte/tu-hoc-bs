@@ -190,6 +190,38 @@ window.SLIDES_DATA = [
     "speakerNotes": "Lựa chọn đúng bước sóng theo chromophore và typ da."
   },
   {
+    "chapter": "7",
+    "layout": "two_col_image",
+    "title": "Xóa hình xăm & Mực xăm Đa sắc ở Bệnh nhân Nam",
+    "subtitle": "Chương 7 · Laser Xóa xăm",
+    "bullets": [
+      "Mực đen và xanh đen hấp thụ tốt bước sóng 1064 nm (Q-switched hoặc picosecond Nd:YAG).",
+      "Mực đỏ, cam cần bước sóng 532 nm; mực xanh lá cây thường khó xóa và cần bước sóng chuyên biệt.",
+      "Cảnh báo bệnh nhân về số buổi điều trị nhiều lần và nguy cơ thay đổi sắc tố tạm thời."
+    ],
+    "table": null,
+    "pearl": "Phản ứng trắng mờ tức thì (frosting) ngay khi bắn laser là do tạo bọt khí trong bì và tự tan sau vài chục phút.",
+    "imageFile": "img_022.jpg",
+    "imageCaption": "Đáp ứng tức thì sau chiếu laser Nd:YAG 1064 nm (mực xanh) và 532 nm (mực đỏ)",
+    "speakerNotes": "Ứng dụng nguyên lý quang nhiệt chọn lọc trong xóa xăm."
+  },
+  {
+    "chapter": "7",
+    "layout": "two_col_image",
+    "title": "Triệt lông Vùng Cổ & Phòng ngừa Viêm nang lông Giả",
+    "subtitle": "Chương 7 · Triệt lông Nam giới",
+    "bullets": [
+      "Cạo râu hàng ngày ở nam giới có sợi lông xoăn cứng dễ gây viêm nang lông giả vùng cổ.",
+      "Triệt lông laser giúp giảm mật độ và làm mảnh sợi lông, giải quyết tận gốc tình trạng viêm mạn tính.",
+      "Phù quanh nang lông và đỏ da nhẹ là đáp ứng mong đợi trong 24–48 giờ đầu."
+    ],
+    "table": null,
+    "pearl": "Bôi kem làm dịu và chống nắng kỹ vùng cổ sau triệt lông giúp tránh tăng sắc tố sau viêm.",
+    "imageFile": "img_023.jpg",
+    "imageCaption": "Da vùng cổ ngày thứ hai sau triệt lông laser điều trị viêm nang lông giả",
+    "speakerNotes": "Chỉ định phổ biến và hiệu quả cao ở bệnh nhân nam."
+  },
+  {
     "chapter": "8",
     "layout": "table",
     "title": "Chiến lược Tiêm BoNT-A Chuẩn cho Bệnh nhân Nam",
@@ -245,6 +277,22 @@ window.SLIDES_DATA = [
     "speakerNotes": "Phân tích nguyên nhân sụp mày do đánh giá thiếu da thừa mí trên."
   },
   {
+    "chapter": "8",
+    "layout": "two_col_image",
+    "title": "Đánh giá Kết quả BoNT-A Vùng Đuôi mắt & Giữa mặt Nam",
+    "subtitle": "Chương 8 · Cá thể hóa Liều",
+    "bullets": [
+      "Nếp nhăn đuôi mắt ở nam giới thường sâu và lan xuống má trên do cười mạnh.",
+      "Tiêm 3 điểm nông mỗi bên giúp làm mềm nếp nhăn mà không làm cứng đơ ánh nhìn.",
+      "Thận trọng không tiêm quá thấp xuống cung gò má để tránh ảnh hưởng cơ gò má lớn."
+    ],
+    "table": null,
+    "pearl": "Nam giới thường đánh giá cao kết quả tự nhiên 'trông khỏe khoắn hơn' hơn là xóa sạch 100% nếp nhăn khi cười.",
+    "imageFile": "img_028.jpg",
+    "imageCaption": "Bệnh nhân nam trước và sau tiêm 3 điểm BoNT-A vùng đuôi mắt",
+    "speakerNotes": "Minh họa sự cân bằng giữa hiệu quả xóa nhăn và tính tự nhiên."
+  },
+  {
     "chapter": "9",
     "layout": "two_col_image",
     "title": "Chất làm đầy Cấu trúc: Gò má, Viền hàm & Cằm Nam giới",
@@ -272,8 +320,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khi tiêm môi cho nam giới, chỉ tập trung bù ẩm và nâng đỡ nhẹ viền trong, không tạo môi trái tim dày mọng.",
-    "imageFile": "img_035.jpg",
-    "imageCaption": "Minh họa nguy cơ tiêm quá mức 1 mL HA vào môi ở bệnh nhân nam",
+    "imageFile": "img_032.jpg",
+    "imageCaption": "Cân đối tương quan môi – cằm trên góc nhìn nghiêng ở nam giới",
     "speakerNotes": "Cảnh báo lỗi lạm dụng filler môi ở nam giới."
   },
   {
@@ -291,6 +339,22 @@ window.SLIDES_DATA = [
     "imageFile": "img_039.jpg",
     "imageCaption": "Kết quả trẻ hóa toàn mặt nam giới bằng phối hợp BoNT-A và chất làm đầy",
     "speakerNotes": "Minh họa sức mạnh hiệp đồng của liệu pháp phối hợp."
+  },
+  {
+    "chapter": "10",
+    "layout": "two_col_image",
+    "title": "Phối hợp BoNT-A sau Laser CO2 Tái tạo Bề mặt",
+    "subtitle": "Chương 10 · Tối ưu Lành thương",
+    "bullets": [
+      "Sau tái tạo bề mặt bằng laser CO2, sự co thắt cơ trán vẫn có thể tái tạo nếp nhăn trên nền da mới.",
+      "Tiêm BoNT-A giúp bất động nhẹ vùng cơ dưới nền da đang tái tạo collagen.",
+      "Kết hợp giúp bề mặt da trán phẳng mịn và kéo dài tuổi thọ kết quả laser."
+    ],
+    "table": null,
+    "pearl": "Kết hợp kiểm soát cơ động học và tái tạo bề mặt giải quyết đồng thời cả hai nguyên nhân gây nếp nhăn.",
+    "imageFile": "img_043.jpg",
+    "imageCaption": "Bệnh nhân sau laser CO2 được phối hợp BoNT-A vùng trán để ngăn tái lập nếp nhăn động",
+    "speakerNotes": "Chiến lược phối hợp hai phương pháp kinh điển."
   },
   {
     "chapter": "11",
@@ -323,6 +387,22 @@ window.SLIDES_DATA = [
     "imageFile": "img_054.jpg",
     "imageCaption": "Biến chứng hở vết mổ trước tai ở bệnh nhân nam hút thuốc lá nặng",
     "speakerNotes": "Hình ảnh cảnh báo trực quan tác hại của hút thuốc đối với lành thương."
+  },
+  {
+    "chapter": "11",
+    "layout": "two_col_image",
+    "title": "Phẫu thuật Tạo hình Mí dưới Nam giới (Blepharoplasty)",
+    "subtitle": "Chương 11 · Trẻ hóa Vùng mắt",
+    "bullets": [
+      "Bọng mỡ mí dưới tạo vẻ mệt mỏi, thiếu ngủ rất hay gặp ở nam giới trung niên.",
+      "Loại bỏ hoặc tái phân bố túi mỡ mí dưới giúp vùng mắt phẳng mượt tự nhiên.",
+      "Tránh lấy quá nhiều da mi dưới để không gây biến chứng lật mi (ectropion)."
+    ],
+    "table": null,
+    "pearl": "Kiểm tra độ đàn hồi sụn mi dưới (snap-back test) trước mọi can thiệp vùng mi dưới nam giới.",
+    "imageFile": "img_051.jpg",
+    "imageCaption": "Cải thiện bọng mỡ mí mắt dưới sau phẫu thuật tạo hình mí mắt ở nam giới",
+    "speakerNotes": "Tổng kết chuyên đề trẻ hóa vùng quanh mắt nam giới."
   },
   {
     "chapter": "12",
@@ -362,85 +442,5 @@ window.SLIDES_DATA = [
     "imageFile": "",
     "imageCaption": "",
     "speakerNotes": "Tổng kết nguyên tắc quản trị rủi ro và giao tiếp xử lý sự cố."
-  },
-  {
-    "chapter": "7",
-    "layout": "two_col_image",
-    "title": "Xóa hình xăm & Mực xăm Đa sắc ở Bệnh nhân Nam",
-    "subtitle": "Chương 7 · Laser Xóa xăm",
-    "bullets": [
-      "Mực đen và xanh đen hấp thụ tốt bước sóng 1064 nm (Q-switched hoặc picosecond Nd:YAG).",
-      "Mực đỏ, cam cần bước sóng 532 nm; mực xanh lá cây thường khó xóa và cần bước sóng chuyên biệt.",
-      "Cảnh báo bệnh nhân về số buổi điều trị nhiều lần và nguy cơ thay đổi sắc tố tạm thời."
-    ],
-    "table": null,
-    "pearl": "Phản ứng trắng mờ tức thì (frosting) ngay khi bắn laser là do tạo bọt khí trong bì và tự tan sau vài chục phút.",
-    "imageFile": "img_022.jpg",
-    "imageCaption": "Đáp ứng tức thì sau chiếu laser Nd:YAG 1064 nm (mực xanh) và 532 nm (mực đỏ)",
-    "speakerNotes": "Ứng dụng nguyên lý quang nhiệt chọn lọc trong xóa xăm."
-  },
-  {
-    "chapter": "7",
-    "layout": "two_col_image",
-    "title": "Triệt lông Vùng Cổ & Phòng ngừa Viêm nang lông Giả",
-    "subtitle": "Chương 7 · Triệt lông Nam giới",
-    "bullets": [
-      "Cạo râu hàng ngày ở nam giới có sợi lông xoăn cứng dễ gây viêm nang lông giả vùng cổ.",
-      "Triệt lông laser giúp giảm mật độ và làm mảnh sợi lông, giải quyết tận gốc tình trạng viêm mạn tính.",
-      "Phù quanh nang lông và đỏ da nhẹ là đáp ứng mong đợi trong 24–48 giờ đầu."
-    ],
-    "table": null,
-    "pearl": "Bôi kem làm dịu và chống nắng kỹ vùng cổ sau triệt lông giúp tránh tăng sắc tố sau viêm.",
-    "imageFile": "img_023.jpg",
-    "imageCaption": "Da vùng cổ ngày thứ hai sau triệt lông laser điều trị viêm nang lông giả",
-    "speakerNotes": "Chỉ định phổ biến và hiệu quả cao ở bệnh nhân nam."
-  },
-  {
-    "chapter": "8",
-    "layout": "two_col_image",
-    "title": "Đánh giá Kết quả BoNT-A Vùng Đuôi mắt & Giữa mặt Nam",
-    "subtitle": "Chương 8 · Cá thể hóa Liều",
-    "bullets": [
-      "Nếp nhăn đuôi mắt ở nam giới thường sâu và lan xuống má trên do cười mạnh.",
-      "Tiêm 3 điểm nông mỗi bên giúp làm mềm nếp nhăn mà không làm cứng đơ ánh nhìn.",
-      "Thận trọng không tiêm quá thấp xuống cung gò má để tránh ảnh hưởng cơ gò má lớn."
-    ],
-    "table": null,
-    "pearl": "Nam giới thường đánh giá cao kết quả tự nhiên 'trông khỏe khoắn hơn' hơn là xóa sạch 100% nếp nhăn khi cười.",
-    "imageFile": "img_028.jpg",
-    "imageCaption": "Bệnh nhân nam trước và sau tiêm 3 điểm BoNT-A vùng đuôi mắt",
-    "speakerNotes": "Minh họa sự cân bằng giữa hiệu quả xóa nhăn và tính tự nhiên."
-  },
-  {
-    "chapter": "10",
-    "layout": "two_col_image",
-    "title": "Phối hợp BoNT-A sau Laser CO2 Tái tạo Bề mặt",
-    "subtitle": "Chương 10 · Tối ưu Lành thương",
-    "bullets": [
-      "Sau tái tạo bề mặt bằng laser CO2, sự co thắt cơ trán vẫn có thể tái tạo nếp nhăn trên nền da mới.",
-      "Tiêm BoNT-A giúp bất động nhẹ vùng cơ dưới nền da đang tái tạo collagen.",
-      "Kết hợp giúp bề mặt da trán phẳng mịn và kéo dài tuổi thọ kết quả laser."
-    ],
-    "table": null,
-    "pearl": "Kết hợp kiểm soát cơ động học và tái tạo bề mặt giải quyết đồng thời cả hai nguyên nhân gây nếp nhăn.",
-    "imageFile": "img_043.jpg",
-    "imageCaption": "Bệnh nhân sau laser CO2 được phối hợp BoNT-A vùng trán để ngăn tái lập nếp nhăn động",
-    "speakerNotes": "Chiến lược phối hợp hai phương pháp kinh điển."
-  },
-  {
-    "chapter": "11",
-    "layout": "two_col_image",
-    "title": "Phẫu thuật Tạo hình Mí dưới Nam giới (Blepharoplasty)",
-    "subtitle": "Chương 11 · Trẻ hóa Vùng mắt",
-    "bullets": [
-      "Bọng mỡ mí dưới tạo vẻ mệt mỏi, thiếu ngủ rất hay gặp ở nam giới trung niên.",
-      "Loại bỏ hoặc tái phân bố túi mỡ mí dưới giúp vùng mắt phẳng mượt tự nhiên.",
-      "Tránh lấy quá nhiều da mi dưới để không gây biến chứng lật mi (ectropion)."
-    ],
-    "table": null,
-    "pearl": "Kiểm tra độ đàn hồi sụn mi dưới (snap-back test) trước mọi can thiệp vùng mi dưới nam giới.",
-    "imageFile": "img_051.jpg",
-    "imageCaption": "Cải thiện bọng mỡ mí mắt dưới sau phẫu thuật tạo hình mí mắt ở nam giới",
-    "speakerNotes": "Tổng kết chuyên đề trẻ hóa vùng quanh mắt nam giới."
   }
 ];

@@ -60,7 +60,7 @@ window.BOOK_CHAPTERS = [
             "height": 407,
             "chapter": "1",
             "figureCode": "Hình tr.19",
-            "caption": "Hình 1.1: Kỹ thuật thắt nút vuông và đường đi hình chiếc bình của mũi khâu gián đoạn đơn giản giúp lật mép vết thương ra ngoài.",
+            "caption": "Khâu mũi gián đoạn đơn giản trên cẳng tay giúp lật nhẹ và áp khít mép vết thương.",
             "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
           }
         ]
@@ -242,7 +242,7 @@ window.BOOK_CHAPTERS = [
             "height": 351,
             "chapter": "2",
             "figureCode": "Hình tr.34",
-            "caption": "Hình 2.1: Thiết kế cắt bỏ hình thoi tỷ lệ 3:1 theo RSTL, góc đỉnh 30° và kỹ thuật xử lý tai chó.",
+            "caption": "Bóc tách rộng mép vết thương dưới lớp bì bằng kéo phẫu tích và dao mổ để giảm căng khi khép da.",
             "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
           }
         ]
@@ -572,7 +572,7 @@ window.BOOK_CHAPTERS = [
             "height": 1128,
             "chapter": "4",
             "figureCode": "Hình tr.66",
-            "caption": "Hình 4.1: Minh họa kỹ thuật lấy và cố định mảnh ghép da dày toàn phần (FTSG) cùng băng ép cố định (bolster dressing).",
+            "caption": "Ghép da dày toàn phần (FTSG) lấy từ vùng trước tai đặt vào khuyết tật cánh mũi.",
             "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
           }
         ]
@@ -759,7 +759,7 @@ window.BOOK_CHAPTERS = [
             "height": 744,
             "chapter": "5",
             "figureCode": "Hình tr.82",
-            "caption": "Hình 5.1: Thiết kế vạt xoay chữ O thành Z (O-to-Z Rotation Flap) trong tái tạo khuyết tật vùng đỉnh da đầu.",
+            "caption": "Thiết kế vạt xoay kép chữ O thành Z (O-to-Z rotation flap) tái tạo khuyết tật vùng đỉnh da đầu.",
             "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
           }
         ]
@@ -847,12 +847,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_020.jpg",
+            "file": "img_018.jpg",
             "width": 960,
-            "height": 1113,
+            "height": 735,
             "chapter": "6",
-            "figureCode": "Hình tr.100",
-            "caption": "Hình 6.1: Tái tạo khuyết tật vùng trán và thái dương với định hướng đường khâu giấu theo nếp nhăn ngang và chân tóc.",
+            "figureCode": "Hình tr.91",
+            "caption": "Vạt đẩy chữ A thành T (A-to-T advancement flap) tái tạo khuyết tật vùng trán trên cung mày.",
             "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
           }
         ]
@@ -986,12 +986,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_024.jpg",
+            "file": "img_021.jpg",
             "width": 960,
-            "height": 687,
+            "height": 729,
             "chapter": "7",
-            "figureCode": "Hình tr.117",
-            "caption": "Hình 7.1: Thiết kế vạt xoay vùng má (Cheek Rotation Flap) với đường rạch giấu dọc rãnh trước tai và khâu neo chống lật mi dưới.",
+            "figureCode": "Hình tr.104",
+            "caption": "Vạt đẩy vùng má trong (medial cheek advancement flap) tái tạo khuyết tật sát rãnh mũi – má và cánh mũi.",
             "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
           }
         ]
@@ -1135,12 +1135,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_029.jpg",
+            "file": "img_024.jpg",
             "width": 960,
-            "height": 1159,
+            "height": 687,
             "chapter": "8",
-            "figureCode": "Hình tr.137",
-            "caption": "Hình 8.1: Tái tạo khuyết tật mí mắt dưới bằng kỹ thuật căn chỉnh chính xác đường xám (gray line) và sụn mi.",
+            "figureCode": "Hình tr.117",
+            "caption": "Khâu phục hồi khuyết tật vùng góc mắt ngoài và bờ mi dưới bảo tồn chức năng mi.",
             "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
           }
         ]
@@ -1284,12 +1284,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_033.jpg",
+            "file": "img_028.jpg",
             "width": 960,
-            "height": 1205,
+            "height": 1127,
             "chapter": "9",
-            "figureCode": "Hình tr.153",
-            "caption": "Hình 9.1: Kỹ thuật tái tạo khuyết tật vành tai bằng vạt đẩy sụn–da dọc bờ gờ luân và khâu chỉnh khung sụn.",
+            "figureCode": "Hình tr.133",
+            "caption": "Vạt đẩy sụn – da gờ luân (chondrocutaneous advancement flap) tái tạo khuyết tật có mất sụn vành tai.",
             "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
           }
         ]
@@ -1476,7 +1476,7 @@ window.BOOK_CHAPTERS = [
             "height": 905,
             "chapter": "10",
             "figureCode": "Hình tr.173",
-            "caption": "Hình 10.1: Đóng kín đường thẳng khuyết tật môi trên liên quan viền môi đỏ; cần đánh dấu chính xác ranh giới viền môi đỏ trước khi gây tê.",
+            "caption": "Đóng kín đường thẳng khuyết tật môi trên liên quan viền môi đỏ với đánh dấu ranh giới trước mổ.",
             "source": "Atlas Phẫu thuật Cắt bỏ & Tạo hình Da"
           }
         ]

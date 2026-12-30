@@ -2,281 +2,193 @@ window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
     "chapter": "1",
-    "imageFile": "img_001.jpg",
-    "originalFigureCode": "Hình tr.14",
-    "pageRef": "tr.14",
-    "clinicalStem": "Hình ảnh sơ đồ mô học – di truyền minh họa cấu trúc nhiễm sắc thể trong nhân tế bào (phía trên) và sự biến đổi ở đầu mút nhiễm sắc thể qua các chu kỳ phân chia tế bào theo thời gian (phía dưới).",
-    "question": "Hiện tượng sinh học nào được minh họa trực tiếp trong sơ đồ này để giải thích sự hình thành 'tế bào zombie'?",
-    "morphologicalClues": "Nhiễm sắc thể có các đoạn đầu mút bảo vệ thu ngắn dần sau mỗi lần nhân đôi cho đến khi tế bào ngừng phân chia.",
+    "imageFile": "img_002.jpg",
+    "clinicalStem": "Hình ảnh chụp phân tích đa phổ VISIA góc thẳng cho thấy các mảng tăng sắc tố và nám da vùng gò má. Vai trò chính của hệ thống chụp ảnh vi tính này trong thực hành y học tái tạo là:",
+    "morphologicalClues": "Dát tăng sắc tố nâu phân bố đối xứng hai gò má được ghi nhận dưới ánh sáng chuẩn hóa VISIA.",
     "options": [
-      "Sự rút ngắn telomere dẫn đến trạng thái lão hóa tế bào (cellular senescence)",
-      "Sự hình thành mạng lưới fibrin 3D trong ống nghiệm PRF",
-      "Cơ chế cắt nối DNA ngoại lai bằng phức hợp CRISPR-Cas9",
-      "Quá trình biệt hóa tế bào gốc phôi thành tế bào sụn khớp"
+      "Định lượng khách quan sắc tố, lỗ chân lông, giãn mạch, viêm và tuổi sinh học da",
+      "Đo trực tiếp chiều dài telomere trên từng tế bào gốc nằm sâu trong lớp hạ bì và mô mỡ",
+      "Thay thế hoàn toàn sinh thiết mô học trong chẩn đoán xác định ung thư hắc tố ác tính",
+      "Đo áp lực tĩnh mạch cửa và tốc độ lưu lượng dòng chảy qua động mạch cảnh hai bên"
     ],
     "correctIndex": 0,
-    "explanation": "Sơ đồ mô tả quá trình lão hóa qua sự rút ngắn telomere ở đầu mút nhiễm sắc thể, làm tế bào ngừng phân chia và trở thành tế bào lão hóa ('tế bào zombie').",
-    "followUpQuestion": "Vì sao sự tích tụ các tế bào lão hóa này lại gây hại cho mô xung quanh?",
-    "followUpAnswer": "Chúng vẫn hoạt động chuyển hóa và tiết các chất gây viêm vô trùng, làm rối loạn chức năng của tế bào gốc lân cận."
+    "correctAnswer": "Định lượng khách quan sắc tố, lỗ chân lông, giãn mạch, viêm và tuổi sinh học da",
+    "explanation": "Hệ thống Canfield VISIA chuẩn hóa ánh sáng và phân tích đa phổ giúp theo dõi khách quan sắc tố, tổn thương UV, vi khuẩn/viêm và tuổi sinh học của da qua các mốc thời gian."
   },
   {
     "id": "spot_2",
-    "chapter": "3",
-    "imageFile": "img_022.jpg",
-    "originalFigureCode": "Hình tr.33",
-    "pageRef": "tr.33",
-    "clinicalStem": "Bệnh nhân nữ 28 tuổi, loại da Fitzpatrick II, đến khám vì tình trạng tổn thương viêm da mặt kéo dài sau tuổi dậy thì.",
-    "question": "Khi tiếp cận ca lâm sàng này, hai nhóm nguyên nhân nội tiết – di truyền chính nào cần được tầm soát trước khi lập phác đồ?",
-    "morphologicalClues": "Các sẩn, mụn viêm tập trung vùng mặt ở phụ nữ trưởng thành, gợi ý vai trò của androgen.",
+    "chapter": "2",
+    "imageFile": "img_152.jpg",
+    "clinicalStem": "Bệnh nhân nữ trung niên có biểu hiện rãnh lệ sâu, bọng mỡ mi dưới nhẹ và giảm độ đàn hồi da vùng giữa mặt. Theo mô hình giải phẫu 5 lớp khuôn mặt, trình tự từ nông vào sâu đúng là:",
+    "morphologicalClues": "Lõm rãnh lệ kèm sa trễ mô mềm tầng giữa mặt phản ánh sự thay đổi đồng thời ở nhiều lớp giải phẫu.",
     "options": [
-      "Thoái hóa khớp thái dương hàm hoặc rối loạn đông máu",
-      "Tăng nhạy cảm di truyền của da với androgen bình thường hoặc cường androgen (như PCOS)",
-      "Nhiễm nấm sợi tơ sâu toàn thân hoặc vảy nến thể mủ",
-      "Suy tuyến thượng thận cấp tính hoặc thiếu hụt vitamin C nặng"
+      "Da bề mặt → Cơ bám da → Mô mỡ dưới da → Dây chằng giữ → Màng xương và xương nền",
+      "Da → Mô mỡ dưới da → Cơ/SMAS → Dây chằng & khoang sâu → Màng xương & Xương",
+      "Mô mỡ dưới da → Lớp da bề mặt → Màng xương nâng đỡ → Cơ/SMAS → Hệ thống dây chằng",
+      "Thượng bì → Màng xương nâng đỡ → Mô mỡ dưới da → Cơ bám da vùng mặt → Lớp trung bì"
     ],
     "correctIndex": 1,
-    "explanation": "Mụn trứng cá kéo dài sau tuổi dậy thì ở nữ thường do da nhạy cảm hơn với androgen bình thường hoặc nồng độ androgen cao (như hội chứng buồng trứng đa nang PCOS).",
-    "followUpQuestion": "Cần lưu ý điều gì về yếu tố tâm lý ở bệnh nhân nữ trưởng thành bị mụn kéo dài?",
-    "followUpAnswer": "Đánh giá tác động đến lòng tự trọng, chất lượng sống và sàng lọc kỳ vọng điều trị thực tế."
+    "correctAnswer": "Da → Mô mỡ dưới da → Cơ/SMAS → Dây chằng & khoang sâu → Màng xương & Xương",
+    "explanation": "Hiểu rõ 5 lớp giải phẫu khuôn mặt từ nông vào sâu giúp lập kế hoạch tái tạo đa tầng chính xác từ bề mặt da đến nền xương nâng đỡ."
   },
   {
     "id": "spot_3",
-    "chapter": "7",
-    "imageFile": "img_083.jpg",
-    "originalFigureCode": "Hình tr.61",
-    "pageRef": "tr.61",
-    "clinicalStem": "Quan sát bệnh nhân ở ngày thứ nhất sau laser tái tạo bề mặt da (mặt đỏ, tiết dịch và phủ thuốc mỡ bảo vệ).",
-    "question": "Nguyên tắc chăm sóc da quan trọng nhất trong 24–72 giờ đầu sau tái tạo bề mặt bóc tách?",
-    "morphologicalClues": "Quan sát bệnh nhân ở ngày thứ nhất sau laser tái tạo bề mặt da (mặt đỏ, tiết dịch và phủ thuốc mỡ bảo vệ).",
+    "chapter": "3",
+    "imageFile": "img_020.jpg",
+    "clinicalStem": "Bệnh nhân nữ trẻ tuổi xuất hiện nhiều sẩn đỏ, mụn mủ viêm vùng má trên ảnh VISIA trước điều trị. Khi mụn trứng cá kéo dài ở phụ nữ trưởng thành, hai cơ chế nội tiết cần tầm soát là:",
+    "morphologicalClues": "Nhiều tổn thương viêm đỏ và mụn mủ tập trung vùng má dưới – quai hàm ở nữ giới trưởng thành.",
     "options": [
-      "Giữ ẩm bảo vệ liên tục bằng thuốc mỡ vô khuẩn, tránh nắng và theo dõi dấu hiệu nhiễm trùng/HSV",
-      "Rửa mạnh bằng cồn 90° để khô vảy nhanh",
-      "Bôi retinoid nồng độ cao ngay lập tức",
-      "Tẩy tế bào chết cơ học hàng ngày"
+      "Suy giáp bẩm sinh kéo dài hoặc tình trạng thiếu hụt hoàn toàn vitamin D huyết thanh",
+      "Tăng tiết prolactin đơn thuần hoàn toàn không liên quan đến hoạt động tuyến bã nhờn",
+      "Tăng nhạy cảm di truyền với androgen bình thường hoặc tăng androgen như PCOS",
+      "Thiếu hụt hoàn toàn hormone estrogen do tình trạng suy buồng trứng nguyên phát sớm"
     ],
-    "correctIndex": 0,
-    "explanation": "Giữ môi trường ẩm kín giúp tăng tốc tái biểu bì và giảm nguy cơ đóng vảy dày gây sẹo.",
-    "followUpQuestion": "Vai trò của việc phối hợp PRP sau laser CO2 phân đoạn là gì?",
-    "followUpAnswer": "Thúc đẩy tái biểu mô hóa nhanh, giảm đỏ da kéo dài và hạn chế nguy cơ tăng sắc tố sau viêm."
+    "correctIndex": 2,
+    "correctAnswer": "Tăng nhạy cảm di truyền với androgen bình thường hoặc tăng androgen như PCOS",
+    "explanation": "Mụn trứng cá ở phụ nữ trưởng thành thường liên quan đến nhạy cảm quá mức của thụ thể tuyến bã với androgen hoặc cường androgen thực sự (như PCOS)."
   },
   {
     "id": "spot_4",
-    "chapter": "7",
-    "imageFile": "img_084.jpg",
-    "originalFigureCode": "Hình tr.85",
-    "pageRef": "tr.85",
-    "clinicalStem": "Quan sát bác sĩ đang đánh dấu các điểm và hình tam giác hướng dẫn trên vùng má bệnh nhân.",
-    "question": "Mục đích của bước đánh dấu giải phẫu da ở tư thế ngồi/đứng trước khi tiêm chất kích thích sinh học/filler?",
-    "morphologicalClues": "Quan sát bác sĩ đang đánh dấu các điểm và hình tam giác hướng dẫn trên vùng má bệnh nhân.",
+    "chapter": "3",
+    "imageFile": "img_029.jpg",
+    "clinicalStem": "Bệnh nhân nam có sẹo chấn thương vùng mặt dưới được đánh giá bằng hệ thống VISIA trước điều trị tái tạo. Nguyên tắc cốt lõi khi tiếp cận các ca sẹo chấn thương phức tạp trong sách là:",
+    "morphologicalClues": "Sẹo biến dạng bề mặt và rối loạn sắc tố vùng cằm – môi dưới trên nền mô mềm chấn thương.",
     "options": [
-      "Xác định chính xác ranh giới mô thiếu hụt, điểm vào cannula và tránh mạch máu nguy hiểm",
-      "Chỉ để chụp ảnh lưu hồ sơ",
-      "Làm tê hoàn toàn bề mặt da",
-      "Thay thế sát khuẩn da"
+      "Chỉ điều trị sẹo khi bệnh nhân có nhu cầu thi đấu thể thao chuyên nghiệp",
+      "Bắt buộc cắt bỏ toàn bộ vùng sẹo rộng trước khi cân nhắc tế bào học",
+      "Không thể áp dụng bất kỳ liệu pháp tái tạo nào trên mô sẹo chấn thương",
+      "Không chỉ sửa ngoại hình mà còn phục hồi chức năng, tâm lý và chất lượng sống"
     ],
-    "correctIndex": 0,
-    "explanation": "Đánh dấu vector và điểm vào trước thủ thuật giúp bảo đảm đối xứng và an toàn mạch máu.",
-    "followUpQuestion": "Nếu cần kết hợp đặt chỉ nâng cơ sau giai đoạn này, bác sĩ cần kiểm tra gì?",
-    "followUpAnswer": "Kiểm tra lại khuôn mặt, nâng thử cấu trúc bằng tay để xác định chính xác các đường treo."
+    "correctIndex": 3,
+    "correctAnswer": "Không chỉ sửa ngoại hình mà còn phục hồi chức năng, tâm lý và chất lượng sống",
+    "explanation": "Tác giả nhấn mạnh thẩm mỹ tái tạo hướng đến phục hồi toàn diện cả cấu trúc mô, chức năng và sự tự tin của người bệnh."
   },
   {
     "id": "spot_5",
-    "chapter": "10",
-    "imageFile": "img_183.jpg",
-    "originalFigureCode": "Hình tr.91",
-    "pageRef": "tr.91",
-    "clinicalStem": "Quan sát bàn tay đeo găng đang cầm ống tiêm kép tách chiết huyết tương giàu tiểu cầu (PRP).",
-    "question": "Vai trò chính của hệ thống ống tiêm kép kín trong quy trình tách chiết PRP/PRF?",
-    "morphologicalClues": "Quan sát bàn tay đeo găng đang cầm ống tiêm kép tách chiết huyết tương giàu tiểu cầu (PRP).",
+    "chapter": "4",
+    "imageFile": "img_039.jpg",
+    "clinicalStem": "Bệnh nhân nữ lớn tuổi có biểu hiện giảm thể tích mô mềm vùng má – mặt dưới và chùng nhão da trước điều trị ghép mỡ tăng cường tế bào (CAL). Để bảo toàn tối đa tỷ lệ sống của tế bào gốc mô mỡ (ADSC) khi thu hoạch mỡ, kỹ thuật đúng là:",
+    "morphologicalClues": "Hóp vùng má giữa và mất độ căng đầy mô mỡ dưới da toàn khuôn mặt.",
     "options": [
-      "Đảm bảo vô khuẩn khép kín, tách lớp hồng cầu và thu giữ lớp PRP giàu tiểu cầu chính xác",
-      "Pha loãng PRP bằng nước máy",
-      "Làm đông đá tiểu cầu ngay lập tức",
-      "Phá hủy toàn bộ yếu tố tăng trưởng"
+      "Hút nhẹ nhàng áp lực thấp bằng cannula phù hợp, tránh sang chấn cơ học và nhiệt",
+      "Dùng áp lực hút chân không cực đại kết hợp đốt nhiệt cầm máu trực tiếp lên mô mỡ",
+      "Đông lạnh nhanh toàn bộ khối mô mỡ ở -20°C ngay sau khi hút trước khi đưa đi ly tâm",
+      "Trộn trực tiếp mô mỡ vừa thu hoạch với nước cất vô trùng ngay bên trong ống hút"
     ],
     "correctIndex": 0,
-    "explanation": "Hệ thống khép kín giảm thiểu nguy cơ tạp nhiễm vi khuẩn và giữ nồng độ tiểu cầu tối ưu.",
-    "followUpQuestion": "Mục đích của mạng lưới chỉ đơn kết hợp với chỉ răng cưa là gì?",
-    "followUpAnswer": "Chỉ răng cưa tạo lực nâng cơ học theo vector, còn lưới chỉ đơn kích thích tăng sinh collagen và gia cố ma trận da."
+    "correctAnswer": "Hút nhẹ nhàng áp lực thấp bằng cannula phù hợp, tránh sang chấn cơ học và nhiệt",
+    "explanation": "Hút áp lực thấp ít sang chấn giúp bảo toàn tính toàn vẹn của tế bào mỡ và quần thể tế bào gốc mô đệm (ADSC/SVF)."
   },
   {
     "id": "spot_6",
     "chapter": "5",
-    "imageFile": "img_043.jpg",
-    "originalFigureCode": "Hình tr.95",
-    "pageRef": "tr.95",
-    "clinicalStem": "Quan sát vùng má nam giới sau 6 tháng điều trị — bề mặt da sạch, không còn sẩn viêm hoạt động.",
-    "question": "Cơ chế hỗ trợ của PRP/SVF trong cải thiện nền da và sẹo sau mụn ở giai đoạn hồi phục?",
-    "morphologicalClues": "Quan sát vùng má nam giới sau 6 tháng điều trị — bề mặt da sạch, không còn sẩn viêm hoạt động.",
+    "imageFile": "img_077.jpg",
+    "clinicalStem": "Bệnh nhân nữ có làn da Fitzpatrick V–VI xuất hiện nhiều dát tăng sắc tố sau viêm (PIH) vùng má trước điều trị. Khi lập phác đồ tái tạo bề mặt cho làn da sẫm màu này, lựa chọn an toàn nhất là:",
+    "morphologicalClues": "Các dát tăng sắc tố nâu sẫm tập trung vùng má trên nền da sẫm màu dễ phản ứng PIH.",
     "options": [
-      "Giải phóng yếu tố tăng trưởng thúc đẩy tân tạo collagen, mạch máu nhỏ và điều hòa viêm",
-      "Gây hoại tử toàn bộ lớp trung bì",
-      "Làm tăng tiết bã nhờn cấp tính",
-      "Thay thế hoàn toàn kháng sinh trong áp xe cấp"
+      "Lột da bằng phenol nồng độ cao ngay buổi đầu không cần chuẩn bị da",
+      "Mặt nạ đa lớp nồng độ thấp kết hợp lộ trình tái tạo kiểm soát sắc tố",
+      "Laser CO2 bốc bay toàn bề mặt ở mức năng lượng tối đa ngay từ đầu",
+      "Tiêm corticoid liều cao toàn bộ vùng má để ức chế hoàn toàn hắc tố bào"
     ],
-    "correctIndex": 0,
-    "explanation": "PRP và SVF cung cấp các tín hiệu sinh học tái tạo chất nền ngoại bào và cải thiện kết cấu da lâu dài.",
-    "followUpQuestion": "Vì sao SVF có hiệu quả trong bệnh lý viêm da mạn tính?",
-    "followUpAnswer": "SVF chứa ADSC và các tế bào điều hòa miễn dịch tiết cytokine chống viêm và thúc đẩy sửa chữa hàng rào mô."
+    "correctIndex": 1,
+    "correctAnswer": "Mặt nạ đa lớp nồng độ thấp kết hợp lộ trình tái tạo kiểm soát sắc tố",
+    "explanation": "Lột da đa lớp nồng độ thấp kết hợp ức chế sắc tố và chống nắng nghiêm ngặt giúp cải thiện PIH mà không kích hoạt tăng sắc tố dội ngược trên da Fitzpatrick V–VI."
   },
   {
     "id": "spot_7",
-    "chapter": "9",
-    "imageFile": "img_150.jpg",
-    "originalFigureCode": "Hình tr.98",
-    "pageRef": "tr.98",
-    "clinicalStem": "Bệnh nhân nữ khoảng 50 tuổi, làn da sẫm màu (Fitzpatrick tuýp V–VI), đến khám vì tình trạng sạm da không đều màu và dấu hiệu lão hóa mặt.",
-    "question": "Phương pháp tái tạo bề mặt nào được lựa chọn để vừa cải thiện sắc tố vừa đảm bảo an toàn trên tuýp da V–VI?",
-    "morphologicalClues": "Tăng sắc tố lan tỏa trên nền da tuýp sẫm màu có nguy cơ cao tăng sắc tố sau viêm (PIH) nếu dùng năng lượng nhiệt quá mạnh.",
+    "chapter": "6",
+    "imageFile": "img_096.jpg",
+    "clinicalStem": "Bệnh nhân nữ lớn tuổi có nhiều nếp nhăn tĩnh sâu và da mỏng giảm đàn hồi trước khi thực hiện liệu pháp yếu tố tăng trưởng tái tổ hợp. Yếu tố chống chỉ định tương đối cần tầm soát kỹ tại vùng điều trị trước khi dùng yếu tố tăng trưởng là:",
+    "morphologicalClues": "Da lão hóa ánh sáng nặng kèm nhiều nếp nhăn tĩnh ở bệnh nhân lớn tuổi.",
     "options": [
-      "Lột da phenol nồng độ cao không chuẩn bị da",
-      "Áp nitơ lỏng toàn bộ vùng má",
-      "Mặt nạ/lột da hóa học đa lớp (multi-layer peel) kết hợp lộ trình chăm sóc kiểm soát sắc tố",
-      "Laser CO2 bào mòn toàn phần năng lượng tối đa một lần duy nhất"
+      "Tình trạng da khô nhẹ theo mùa ở vùng hai bên gò má và quanh miệng",
+      "Các nếp nhăn động mức độ nhẹ xuất hiện vùng trán khi bệnh nhân nhướng mày",
+      "Tổn thương nghi ngờ ác tính hoặc tiền ung thư tại vùng điều trị",
+      "Nhu cầu cải thiện độ bóng mượt và tăng độ dày sợi tóc ở người trưởng thành"
     ],
     "correctIndex": 2,
-    "explanation": "Với bệnh nhân da loại 5–6 bị tăng sắc tố và lão hóa, phương pháp tái tạo bao gồm mặt nạ đa lớp nồng độ kiểm soát kết hợp lộ trình duy trì.",
-    "followUpQuestion": "Lợi thế của mặt nạ/peel đa lớp nồng độ thấp là gì?",
-    "followUpAnswer": "Giảm thiểu tác dụng phụ kích ứng/PIH trong khi vẫn đạt hiệu quả hiệp đồng giữa các hoạt chất."
+    "correctAnswer": "Tổn thương nghi ngờ ác tính hoặc tiền ung thư tại vùng điều trị",
+    "explanation": "Vì yếu tố tăng trưởng kích thích phân chia và tăng sinh tế bào, tuyệt đối tránh áp dụng trên vùng da có tổn thương nghi ngờ ác tính hoặc tiền ung thư."
   },
   {
     "id": "spot_8",
-    "chapter": "9",
-    "imageFile": "img_151.jpg",
-    "originalFigureCode": "Hình tr.100",
-    "pageRef": "tr.100",
-    "clinicalStem": "Bệnh nhân nữ khoảng 50 tuổi, da loại II, có tình trạng bọng mắt và nếp nhăn vùng má, đã quyết định phẫu thuật căng da mặt nhưng lo ngại sẹo dưới mi mắt.",
-    "question": "Phương pháp hỗ trợ nào được phối hợp cùng phẫu thuật căng da mặt để xử lý vùng dưới mắt mà hạn chế sẹo?",
-    "morphologicalClues": "Vùng da mi dưới mỏng, dễ lộ sẹo nếu rạch cắt trực tiếp, có thể đáp ứng tốt với năng lượng làm săn chắc.",
+    "chapter": "7",
+    "imageFile": "img_043.jpg",
+    "clinicalStem": "Bệnh nhân nữ lớn tuổi có tình trạng sa trễ mô mềm tầng giữa – dưới mặt và mất nét đường viền hàm trước điều trị đa mô thức. Nếu chỉ định đặt chỉ nâng cơ đa răng PDO trong phác đồ này, bệnh nhân phải được đánh dấu da ở tư thế nào?",
+    "morphologicalClues": "Chảy xệ vùng má dưới (jowl) và mất độ sắc nét đường viền xương hàm dưới tác dụng trọng lực.",
     "options": [
-      "Đặt chỉ thép xuyên qua sụn mi dưới",
-      "Tiêm SVF liều cao vào tĩnh mạch mắt",
-      "Cắt bỏ toàn bộ cơ vòng mi dưới",
-      "Điều trị bằng sóng cao tần (RF) hoặc tia laser vùng dưới mắt kết hợp phẫu thuật căng da mặt"
+      "Nằm ngửa thẳng lưng hoàn toàn trên bàn thủ thuật và nhắm chặt hai mắt thư giãn",
+      "Nằm nghiêng hoàn toàn 90 độ sang bên đối diện để bộc lộ rõ đường viền xương hàm",
+      "Ngồi cúi gập đầu về phía trước một góc 45 độ so với mặt phẳng nằm ngang",
+      "Đứng thẳng, nhìn thẳng, đánh giá cả khi nghỉ và khi biểu cảm"
     ],
     "correctIndex": 3,
-    "explanation": "Phối hợp sóng cao tần (RF)/tia laser cho vùng bọng mắt – má giúp săn chắc mô và tránh nguy cơ để lại sẹo dưới mắt khi thực hiện căng da mặt.",
-    "followUpQuestion": "Cần lưu ý gì về thời gian hồi phục khi phối hợp năng lượng RF/laser quanh mắt?",
-    "followUpAnswer": "Chăm sóc dưỡng ẩm, chống nắng kỹ và theo dõi phản ứng sưng đỏ nhẹ trong tuần đầu."
+    "correctAnswer": "Đứng thẳng, nhìn thẳng, đánh giá cả khi nghỉ và khi biểu cảm",
+    "explanation": "Đánh dấu ở tư thế đứng thẳng giúp bác sĩ xác định chính xác vector trọng lực và độ sa trễ thật của mô mềm trước khi bệnh nhân nằm xuống."
   },
   {
     "id": "spot_9",
-    "chapter": "10",
-    "imageFile": "img_184.jpg",
-    "originalFigureCode": "Hình tr.115",
-    "pageRef": "tr.115",
-    "clinicalStem": "Bệnh nhân nữ khoảng 70 tuổi, da loại II–III, đến khám với biểu hiện mô mặt xoay xuống dưới, quầng thâm hốc mắt, rãnh mũi má sâu và mất đường nét viền hàm.",
-    "question": "Chiến lược điều trị nào phản ánh đúng nguyên tắc y học tái tạo 5 lớp cho tình huống lão hóa nặng này?",
-    "morphologicalClues": "Đồng thời có mất đàn hồi da bề mặt, tiêu thể tích mỡ giữa mặt và chảy xệ hệ cân cơ.",
+    "chapter": "8",
+    "imageFile": "img_135.jpg",
+    "clinicalStem": "Bệnh nhân có rãnh mũi má sâu và nếp nhăn tĩnh vùng quanh miệng được cân nhắc sử dụng Fibrin giàu tiểu cầu (PRF) thay vì Huyết tương giàu tiểu cầu (PRP) truyền thống. Ưu thế động học của PRF so với PRP là:",
+    "morphologicalClues": "Nếp nhăn tĩnh sâu vùng giữa – dưới mặt đòi hỏi hiệu quả kích thích sinh học kéo dài và nền đệm mô mềm.",
     "options": [
-      "Phục hồi thể tích vùng giữa mặt – dưới mắt kết hợp tái định vị mô chảy xệ và tái tạo chất lượng da",
-      "Tiêm botulinum toxin vào toàn bộ cơ nhai hai bên với liều tối đa",
-      "Chỉ bôi kem dưỡng ẩm thông thường trong 2 tuần",
-      "Hút mỡ toàn bộ vùng má và hốc mắt"
+      "Tạo mạng lưới fibrin tự nhiên giúp giải phóng yếu tố tăng trưởng kéo dài hơn",
+      "Chứa nồng độ chất chống đông cao hơn hẳn giúp giữ máu lỏng lâu hơn trong mô đích",
+      "Hoàn toàn không chứa tiểu cầu mà chỉ bao gồm các tế bào hồng cầu trưởng thành",
+      "Tan biến và chấm dứt hoàn toàn mọi tác dụng sinh học chỉ trong vòng 2 giờ sau tiêm"
     ],
     "correctIndex": 0,
-    "explanation": "Lão hóa tuổi 70 mất thể tích giữa mặt, hốc mắt và đường nét hàm; cần tái lập thể tích tầng sâu, nâng đỡ cấu trúc mô và cải thiện độ đàn hồi da.",
-    "followUpQuestion": "Vì sao không nên chỉ kéo căng da đơn thuần ở bệnh nhân 70 tuổi?",
-    "followUpAnswer": "Kéo căng da mà không bù thể tích mỡ – xương bị tiêu sẽ tạo vẻ mặt căng giả tạo, hốc hác."
+    "correctAnswer": "Tạo mạng lưới fibrin tự nhiên giúp giải phóng yếu tố tăng trưởng kéo dài hơn",
+    "explanation": "PRF không dùng chất chống đông, hình thành khung fibrin 3D giữ và giải phóng từ từ các yếu tố tăng trưởng trong nhiều ngày đến hàng tuần."
   },
   {
     "id": "spot_10",
     "chapter": "9",
-    "imageFile": "img_152.jpg",
-    "originalFigureCode": "Hình tr.118",
-    "pageRef": "tr.118",
-    "clinicalStem": "Bệnh nhân nữ khoảng 30 tuổi, da loại II, đến khám vì các dấu hiệu lão hóa sớm tập trung chủ yếu ở nếp nhăn dưới mắt và quanh mắt.",
-    "question": "Phác đồ phối hợp tối ưu cho vùng quanh mắt ở độ tuổi 30 này là gì?",
-    "morphologicalClues": "Nếp nhăn động quanh mắt rõ khi cười kèm thiếu hụt thể tích nhẹ vùng lệ đạo/dưới mắt.",
+    "imageFile": "img_150.jpg",
+    "clinicalStem": "Bệnh nhân nữ trẻ tuổi có ban đỏ sau viêm và sẹo lõm vùng má trái trước khi điều trị phối hợp tái tạo bề mặt. Trong giai đoạn hồi phục ngay sau khi tạo vi kênh bằng laser hoặc lăn kim, cần tránh tuyệt đối điều gì?",
+    "morphologicalClues": "Tổn thương sẹo lõm nông và ban đỏ vùng má cần hàng rào da ổn định khi tạo vi kênh dẫn truyền.",
     "options": [
-      "Ghép mỡ đại thể vào sụn mi",
-      "Tiêm độc tố botulinum loại A kết hợp chất làm đầy vùng dưới/quanh mắt",
-      "Laser CO2 toàn phần mức năng lượng cao nhất",
-      "Phẫu thuật cắt da mi trên và mi dưới rộng rãi"
+      "Giữ ẩm dịu nhẹ thường xuyên bằng sản phẩm vô khuẩn phục hồi hàng rào bảo vệ da",
+      "Bôi sản phẩm chứa chất bảo quản mạnh hoặc hương liệu lên vùng vi kênh mới tạo",
+      "Chống nắng phổ rộng hàng ngày và tránh tiếp xúc trực tiếp với ánh nắng mặt trời",
+      "Đánh giá lại đáp ứng lành thương và cấu trúc bề mặt da sau khoảng 4–6 tuần"
     ],
     "correctIndex": 1,
-    "explanation": "Phối hợp tiêm Botulinum Toxin Type A để giảm co kéo cơ vòng mắt và chất làm đầy để nâng đỡ rãnh lệ/vùng dưới mắt mang lại kết quả tự nhiên.",
-    "followUpQuestion": "Cần lưu ý nguyên tắc an toàn nào khi tiêm chất làm đầy vùng quanh mắt?",
-    "followUpAnswer": "Tiêm chậm, lượng nhỏ, đúng lớp giải phẫu sâu tránh mạch máu vùng hốc mắt và tránh hiệu ứng Tyndall."
+    "correctAnswer": "Bôi sản phẩm chứa chất bảo quản mạnh hoặc hương liệu lên vùng vi kênh mới tạo",
+    "explanation": "Các vi kênh mở xuyên qua lớp sừng cho phép hoạt chất thấm sâu; bôi sản phẩm chứa chất bảo quản mạnh có thể gây viêm tiếp xúc hoặc u hạt."
   },
   {
     "id": "spot_11",
     "chapter": "9",
-    "imageFile": "img_153.jpg",
-    "originalFigureCode": "Hình tr.120",
-    "pageRef": "tr.120",
-    "clinicalStem": "Quan sát đánh dấu xanh và đầu cannula thao tác tại vùng hõm dưới mắt / rãnh lệ.",
-    "question": "Lợi ích của dùng cannula đầu tù thay kim nhọn khi tiêm tái tạo vùng rãnh lệ mỏng?",
-    "morphologicalClues": "Quan sát đánh dấu xanh và đầu cannula thao tác tại vùng hõm dưới mắt / rãnh lệ.",
+    "imageFile": "img_058.jpg",
+    "clinicalStem": "Hình ảnh ghi nhận thao tác luồn chỉ nâng cơ trong phẫu trường vùng má. Trong kỹ thuật đặt chỉ kết hợp hai bước được mô tả trong sách, hai loại chỉ nào thường được phối hợp để tối ưu cả lực nâng đỡ và tăng sinh collagen?",
+    "morphologicalClues": "Ống dẫn (cannula) đang đưa sợi chỉ vào mặt phẳng dưới da vùng má để cố định và nâng đỡ mô.",
     "options": [
-      "Giảm nguy cơ đâm xuyên mạch máu, hạn chế bầm tím và phân bố chế phẩm đều trong khoang mô",
-      "Tăng tối đa nguy cơ tắc động mạch góc",
-      "Không cần vô khuẩn vùng da",
-      "Chỉ tiêm được vào trong lòng mạch"
+      "Chỉ thép không gỉ phẫu thuật và chỉ catgut tự tiêu truyền thống",
+      "Chỉ lụa không tiêu đặt nổi trực tiếp trên bề mặt lớp thượng bì vùng má",
+      "Chỉ có răng cưa đưa bằng ống thông kết hợp chỉ đơn tạo mạng lưới",
+      "Băng keo phẫu thuật cố định bề mặt kết hợp chỉ khâu da đơn thuần ngoài da"
     ],
-    "correctIndex": 0,
-    "explanation": "Vùng dưới mắt giàu mạch máu và da rất mỏng; cannula đầu tù giúp tăng độ an toàn.",
-    "followUpQuestion": "Khoảng cách tối thiểu nên giữ so với bờ xương hốc mắt khi tiêm vùng này là gì?",
-    "followUpAnswer": "Giữ khoảng cách an toàn ngoài bờ hốc mắt để tránh khuếch tán thuốc gây sụp mi hoặc song thị."
+    "correctIndex": 2,
+    "correctAnswer": "Chỉ có răng cưa đưa bằng ống thông kết hợp chỉ đơn tạo mạng lưới",
+    "explanation": "Phối hợp chỉ có gai/răng cưa tạo lực kéo cơ học và chỉ đơn (mono) tạo mạng lưới kích thích tăng sinh collagen giúp kết quả nâng cơ tự nhiên và bền hơn."
   },
   {
     "id": "spot_12",
-    "chapter": "8",
-    "imageFile": "img_116.jpg",
-    "originalFigureCode": "Hình tr.129",
-    "pageRef": "tr.129",
-    "clinicalStem": "Bệnh nhân nữ đầu 60 tuổi, da loại I–II, có tình trạng da chảy xệ, nếp nhăn lão hóa, thoái hóa mô dưới da và tổn thương nhẹ do ánh nắng; được chỉ định phẫu thuật nâng cơ mặt và cổ.",
-    "question": "Chế phẩm sinh học tự thân nào được tiêm phối hợp ngay tại vết khâu và dưới da trong ca phẫu thuật này để tối ưu hóa lành thương?",
-    "morphologicalClues": "Mục tiêu giảm sẹo xơ cứng collagen tuýp 3 và thúc đẩy tái tạo mô quanh đường rạch phẫu thuật.",
+    "chapter": "10",
+    "imageFile": "img_172.jpg",
+    "clinicalStem": "Ảnh tổng kết đánh giá cấu trúc khuôn mặt góc thẳng ở bệnh nhân nam châu Á. Thông điệp cốt lõi về đạo đức y khoa mà tác giả nhấn mạnh khi lựa chọn phác đồ y học tái tạo cho từng bệnh nhân là:",
+    "morphologicalClues": "Đánh giá tổng thể cân đối khuôn mặt theo từng cá thể thay vì áp dụng rập khuôn một kỹ thuật đơn lẻ.",
     "options": [
-      "Nước muối ưu trương 10%",
-      "Silicone y tế không tiêu",
-      "Corticoid tác dụng kéo dài dọc toàn bộ mép mổ",
-      "Huyết tương giàu tiểu cầu (PRP)"
+      "Luôn ưu tiên sử dụng thiết bị công nghệ đắt tiền nhất cho mọi trường hợp lâm sàng",
+      "Áp dụng duy nhất một phác đồ điều trị cố định giống nhau cho tất cả các nhóm tuổi",
+      "Thay thế hoàn toàn mọi chỉ định phẫu thuật tạo hình bằng tiêm PRP đơn thuần",
+      "Chọn phương pháp đáp ứng nhu cầu thực sự, điều trị con người toàn diện"
     ],
     "correctIndex": 3,
-    "explanation": "Phẫu thuật nâng cơ mặt và cổ kết hợp tiêm PRP vào vết thương tại vị trí khâu và dưới da giúp đẩy nhanh lành thương và hạn chế sẹo xơ cứng.",
-    "followUpQuestion": "PRP giúp chuyển hướng tổng hợp collagen tại vết mổ theo hướng có lợi nào?",
-    "followUpAnswer": "Giảm hình thành collagen tuýp 3 xơ cứng, hỗ trợ tái tạo mô mềm mại và tự nhiên hơn."
-  },
-  {
-    "id": "spot_13",
-    "chapter": "7",
-    "imageFile": "img_085.jpg",
-    "originalFigureCode": "Hình tr.142",
-    "pageRef": "tr.142",
-    "clinicalStem": "Sơ đồ/hình ảnh lâm sàng minh họa kỹ thuật tiêm chất làm đầy kích thích sinh học (CMC kết hợp vi cầu PCL) vào vùng sống mũi và đầu cằm.",
-    "question": "Lớp giải phẫu đích của mũi tiêm và vai trò từng thành phần trong gel này là gì?",
-    "morphologicalClues": "Độ sâu tiêm sát nền xương giúp định hình sống mũi và cằm vững chắc.",
-    "options": [
-      "Tiêm sát màng xương; gel CMC tạo thể tích 2–3 tháng đầu, sau đó vi cầu PCL kích thích tăng sinh collagen kéo dài",
-      "Tiêm vào lớp sừng thượng bì; cả CMC và PCL đều tan hết sau 48 giờ",
-      "Tiêm vào lòng động mạch mặt để tạo khung mạch mới",
-      "Tiêm vào tuyến nước bọt mang tai"
-    ],
-    "correctIndex": 0,
-    "explanation": "Gel được tiêm vào màng xương ở sống mũi và đầu cằm; CMC giữ thể tích vật lý 2–3 tháng đầu trước khi PCL kích thích sinh học tạo collagen.",
-    "followUpQuestion": "Vì sao không nên tiêm chất kích thích sinh học (PCL) quá nông vào lớp trung bì?",
-    "followUpAnswer": "Tiêm quá nông dễ gây vón cục, lộ hạt hoặc phản ứng u hạt kéo dài."
-  },
-  {
-    "id": "spot_14",
-    "chapter": "7",
-    "imageFile": "img_086.jpg",
-    "originalFigureCode": "Hình tr.146",
-    "pageRef": "tr.146",
-    "clinicalStem": "Quan sát bệnh nhân nằm ngửa dưới săng mổ xanh trong khi bác sĩ tiến hành tiêm vùng má bằng cannula.",
-    "question": "Vì sao phải che phủ săng vô khuẩn và duy trì kỹ thuật vô trùng khi tiêm chế phẩm sinh học (PRP/SVF)?",
-    "morphologicalClues": "Quan sát bệnh nhân nằm ngửa dưới săng mổ xanh trong khi bác sĩ tiến hành tiêm vùng má bằng cannula.",
-    "options": [
-      "Ngăn ngừa nhiễm khuẩn thứ phát/áp xe và giảm nguy cơ phản ứng viêm muộn (biofilm)",
-      "Để giữ ấm phòng mổ",
-      "Chỉ để che màu da bệnh nhân",
-      "Để thuốc tê hết tác dụng nhanh hơn"
-    ],
-    "correctIndex": 0,
-    "explanation": "Mọi thủ thuật tiêm tái tạo mô đều yêu cầu tuân thủ nghiêm ngặt vô khuẩn nhằm phòng biến chứng nhiễm trùng.",
-    "followUpQuestion": "Loại chỉ nào được đặt và cố định trong bước thứ hai của hình ảnh này?",
-    "followUpAnswer": "Các mũi khâu đa răng PDO (polydioxanone) giúp neo giữ và nâng đỡ mô chảy xệ."
+    "correctAnswer": "Chọn phương pháp đáp ứng nhu cầu thực sự, điều trị con người toàn diện",
+    "explanation": "Y học tái tạo thẩm mỹ chân chính đặt lợi ích toàn diện (thể chất, tâm lý, kỳ vọng thực tế) của người bệnh làm trung tâm."
   }
 ];

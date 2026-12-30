@@ -27,8 +27,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "SEs giúp phân tách rõ cơ chế biểu bì thuần túy khỏi nhiễu toàn thân.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Hình thái mô học H&E của mô da nhân tạo tại 12, 18, 24, 30, 48 và 72 giờ",
+    "imageFile": "img_002.jpg",
+    "imageCaption": "HÌNH 1.3 Diễn tiến mô học (H&E) mô da nhân tạo sau tạo vết thương tại (A) 12 giờ, (B) 18 giờ, (C) 24 giờ, (D) 30 giờ, (E) 48 giờ và (F) 72 giờ.",
     "speakerNotes": "Quan sát tốc độ tiến của lưỡi biểu bì."
   },
   {
@@ -43,8 +43,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chỉ những tế bào sừng thực sự tiếp xúc collagen mới biểu hiện MMP-1 mạnh.",
-    "imageFile": "img_002.jpg",
-    "imageCaption": "Lai tại chỗ biểu hiện RNA MMP-1 ở rìa dẫn đầu lưỡi biểu mô",
+    "imageFile": "img_004.jpg",
+    "imageCaption": "HÌNH 1.5 Biểu hiện RNA MMP-1 khu trú ở các tế bào sừng đáy tại rìa phía trước của lưỡi biểu mô di chuyển 4 ngày sau tổn thương (lai tại chỗ).",
     "speakerNotes": "Liên hệ MMP-1 sinh lý vs tăng quá mức ở loét mạn."
   },
   {
@@ -175,8 +175,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Da lợn là tiêu chuẩn vàng tiền lâm sàng cho nghiên cứu băng vết thương.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "So sánh mô học H&E da lưng người và da lưng lợn",
+    "imageFile": "img_005.jpg",
+    "imageCaption": "HÌNH 6.1 Da lưng người và lợn được nhuộm bằng hematoxylin và eosin. (Xem các hình màu sau trang 110.)",
     "speakerNotes": "Nhấn mạnh tính giá trị ngoại suy lên người."
   },
   {
@@ -191,8 +191,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Cắt lọc cơ học lặp lại là bước tiên quyết để phá vỡ cấu trúc biofilm.",
-    "imageFile": "img_002.jpg",
-    "imageCaption": "Nhuộm huỳnh quang Calcofluor White phát hiện EPS biofilm trên mô hình lợn",
+    "imageFile": "img_008.jpg",
+    "imageCaption": "HÌNH 6.4 Nhuộm huỳnh quang Calcofluor White phát hiện chất nền EPS từ màng sinh học vi khuẩn trên da lợn.",
     "speakerNotes": "Biofilm là nguyên nhân hàng đầu khiến vết loét không đáp ứng điều trị."
   },
   {
@@ -207,8 +207,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đo lường khách quan bằng siêu âm giúp chuẩn hóa đánh giá hiệu quả điều trị.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Hình ảnh siêu âm 20 MHz của vết sẹo phì đại",
+    "imageFile": "img_011.jpg",
+    "imageCaption": "HÌNH 7.3 Hình ảnh siêu âm 20 MHz của một vết sẹo phì đại. (Xem hình màu sau trang 110.)",
     "speakerNotes": "So sánh với siêu âm da bình thường."
   },
   {
@@ -223,8 +223,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tăng nhiệt cục bộ bất đối xứng quanh bờ loét là dấu hiệu cảnh báo sớm.",
-    "imageFile": "img_002.jpg",
-    "imageCaption": "Bản đồ đo nhiệt độ da quanh vết loét bị nhiễm trùng",
+    "imageFile": "img_012.jpg",
+    "imageCaption": "HÌNH 7.4 Đo nhiệt độ bề mặt da trên vùng da xung quanh vết loét nhiễm trùng bằng nhiệt ảnh hồng ngoại độ phân giải cao.",
     "speakerNotes": "Kết hợp đánh giá lâm sàng và thiết bị không xâm lấn."
   },
   {
@@ -278,8 +278,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn đánh giá tưới máu động mạch chi dưới trước khi băng ép.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Sơ đồ liên quan oxy – lactate – đại thực bào – tân tạo mạch",
+    "imageFile": "img_013.jpg",
+    "imageCaption": "HÌNH 10.1 Sơ đồ tác động của gradient oxy và nồng độ lactate (~10 mM) kích thích đại thực bào, nguyên bào sợi và tân tạo mạch máu.",
     "speakerNotes": "Giải thích nghịch lý kích thích thiếu oxy và nhu cầu oxy sửa chữa."
   },
   {
@@ -294,8 +294,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không thể chữa lành vết loét lớn nếu bỏ quên tình trạng suy dinh dưỡng.",
-    "imageFile": "img_015.jpg",
-    "imageCaption": "Biểu đồ tương quan giữa mất LBM và tốc độ lành thương",
+    "imageFile": "img_014.jpg",
+    "imageCaption": "HÌNH 11.1 Biểu đồ ưu tiên dinh dưỡng: vết thương được ưu tiên dưỡng chất khi mất khối lượng cơ nạc (LBM) dưới 10%; trên 10% tốc độ lành giảm rõ.",
     "speakerNotes": "Nhấn mạnh vai trò tầm soát dinh dưỡng sớm."
   },
   {
@@ -354,8 +354,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Kết hợp cắt lọc phù hợp (cơ học/enzyme/tự thân) giúp làm sạch nền vết thương hiệu quả.",
-    "imageFile": "img_016.jpg",
-    "imageCaption": "Cơ chế tác dụng của collagenase trong chuẩn bị nền vết thương",
+    "imageFile": "img_015.jpg",
+    "imageCaption": "HÌNH 14.2 Cơ chế cắt lọc enzyme collagenase: (A) loại bỏ nút hoại tử và (B) cắt các bó collagen biến tính tại ranh giới mô chết – mô sống.",
     "speakerNotes": "Phù hợp khi bệnh nhân không dung nạp cắt lọc sắc bén mạnh."
   },
   {
@@ -370,8 +370,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Vùng mặt và bàn tay thường ưu tiên ghép da dày để giảm co kéo biến dạng.",
-    "imageFile": "img_022.jpg",
-    "imageCaption": "Sơ đồ so sánh độ dày ghép da mỏng và ghép da dày",
+    "imageFile": "img_016.jpg",
+    "imageCaption": "HÌNH 16.1 Sơ đồ độ dày mảnh ghép da tự thân: ghép da mỏng (STSG: mỏng 0,005–0,012, trung bình 0,012–0,018, dày 0,018–0,030 inch) so với ghép da dày (FTSG).",
     "speakerNotes": "Đọc kỹ các thông số độ dày inch của STSG."
   },
   {
@@ -386,8 +386,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tương tác biểu bì – trung bì là chìa khóa tạo lớp da mới bền vững.",
-    "imageFile": "img_023.jpg",
-    "imageCaption": "Mô học tái biểu bì dày hơn khi ghép kết hợp tế bào sừng và nguyên bào sợi",
+    "imageFile": "img_021.jpg",
+    "imageCaption": "HÌNH 16.3D Lát cắt mô học sau ghép kết hợp cả tế bào sừng và nguyên bào sợi: tăng số cụm tế bào sừng và lớp tân biểu bì dày hơn rõ rệt.",
     "speakerNotes": "So sánh với hình ghép đơn độc tế bào sừng."
   },
   {
@@ -402,8 +402,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chuẩn bị da đúng cách trước thủ thuật giúp rút ngắn đáng kể thời gian lành.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Nhiệt độ bề mặt da trước và sau khi mài da vi điểm",
+    "imageFile": "img_022.jpg",
+    "imageCaption": "HÌNH 18.1 Nhiệt ảnh hồng ngoại đo nhiệt độ bề mặt da trước và sau mài da vi điểm đánh giá đáp ứng sinh lý da.",
     "speakerNotes": "Liên hệ ứng dụng lâm sàng thẩm mỹ."
   },
   {
@@ -418,8 +418,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Theo dõi hình ảnh 3D giúp lượng hóa cải thiện tinh tế sau nhiều buổi laser.",
-    "imageFile": "img_002.jpg",
-    "imageCaption": "Hình ảnh tái tạo bề mặt 3D PRIMOS vùng quanh mắt trước điều trị",
+    "imageFile": "img_024.jpg",
+    "imageCaption": "HÌNH 18.4 Đánh giá bề mặt vùng quanh mắt trước điều trị bằng hệ thống hình ảnh 3D PRIMOS (32 × 32 mm).",
     "speakerNotes": "Đối chiếu trước và sau 5 lần chiếu laser."
   },
   {
@@ -434,8 +434,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chăm sóc hậu thủ thuật ẩm đúng chuẩn là yếu tố ngăn ngừa tăng sắc tố và sẹo.",
-    "imageFile": "img_003.jpg",
-    "imageCaption": "Diễn tiến lâm sàng tái tạo biểu mô da mặt sau laser CO2 UltraPulse",
+    "imageFile": "img_026.jpg",
+    "imageCaption": "HÌNH 18.9 Tái tạo biểu mô da mặt sau điều trị bằng ba lượt laser CO2 UltraPulse (trước, ngay sau và giai đoạn hồi phục).",
     "speakerNotes": "So sánh trước điều trị, sớm sau laser và hồi phục."
   },
   {
@@ -450,8 +450,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Các phần phụ da (nang lông, tuyến bã) là kho tế bào gốc tái biểu mô chính của da mặt.",
-    "imageFile": "img_004.jpg",
-    "imageCaption": "Mặt cắt mô học da ngay sau, ngày 3 và ngày 5 sau laser CO2",
+    "imageFile": "img_027.jpg",
+    "imageCaption": "HÌNH 18.10 Mô học da sau thủ thuật laser CO2 UltraPulse (a–c) cho thấy quá trình tái biểu mô hóa hoàn tất quanh ngày thứ 5.",
     "speakerNotes": "Giải thích vì sao vùng mặt nhiều nang lông lành nhanh hơn vùng cổ/thân."
   },
   {

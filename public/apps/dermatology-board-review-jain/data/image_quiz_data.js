@@ -1,1 +1,306 @@
-window.IMAGE_QUIZ_DATA = [{"id": "spot_1", "chapter": "1", "imageFile": "img_002.jpg", "originalFigureCode": "Hình tr.52", "pageRef": "tr.52", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 52) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Chi tiết cấu trúc và dấu hiệu đặc trưng tại trang 52.", "options": ["Tiêu chuẩn loại trừ trong chuyên đề Mụn, Vảy nến & Chàm", "Hình ảnh đặc hiệu cho nhóm bệnh lý Nhi & Di truyền", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Khoa học Cơ bản, Vùng màng đáy (BMZ) & Miễn dịch Da (trọng tâm: Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp)", "Biến chứng cấp tính thường gặp thuộc nhóm Dược lý & SCAR"], "correctIndex": 2, "explanation": "Hình ảnh thuộc phần Khoa học Cơ bản, Vùng màng đáy (BMZ) & Miễn dịch Da (tr.52). Điểm cốt lõi: Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp sừng); kháng nguyên pemphigoid bọng nước (BP180/BP230) nằm ở hemidesmosome & lamina lucida.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Cơ bản & BMZ?", "followUpAnswer": "Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp sừng); kháng nguyên pemphigoid bọng nước (BP180/BP230) nằm ở hemidesmosome & lamina lucida."}, {"id": "spot_2", "chapter": "1", "imageFile": "img_003.jpg", "originalFigureCode": "Hình tr.56", "pageRef": "tr.56", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 56) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Viêm da cơ địa (AD) | • Xảy ra ở 10–15% trẻ em, thường xuất hiện ở độ tuổi 2–3 tháng; Cơ chế bệnh sinh đa yếu tố nhưng bao gồm sự gia tăng tiết cytokine TH2. (IL-4, IL-5) • Bộ ba b", "options": ["Tiêu chuẩn loại trừ trong chuyên đề Ung thư Da & NMSC", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Khoa học Cơ bản, Vùng màng đáy (BMZ) & Miễn dịch Da (trọng tâm: Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp)", "Biến chứng cấp tính thường gặp thuộc nhóm Mụn, Vảy nến & Chàm", "Hình ảnh đặc hiệu cho nhóm bệnh lý Nhiễm trùng Da"], "correctIndex": 1, "explanation": "Hình ảnh thuộc phần Khoa học Cơ bản, Vùng màng đáy (BMZ) & Miễn dịch Da (tr.56). Điểm cốt lõi: Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp sừng); kháng nguyên pemphigoid bọng nước (BP180/BP230) nằm ở hemidesmosome & lamina lucida.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Cơ bản & BMZ?", "followUpAnswer": "Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp sừng); kháng nguyên pemphigoid bọng nước (BP180/BP230) nằm ở hemidesmosome & lamina lucida."}, {"id": "spot_3", "chapter": "1", "imageFile": "img_004.jpg", "originalFigureCode": "Hình tr.63", "pageRef": "tr.63", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 63) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Chi tiết cấu trúc và dấu hiệu đặc trưng tại trang 63.", "options": ["Hình ảnh đặc hiệu cho nhóm bệnh lý Mụn, Vảy nến & Chàm", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Khoa học Cơ bản, Vùng màng đáy (BMZ) & Miễn dịch Da (trọng tâm: Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp)", "Biến chứng cấp tính thường gặp thuộc nhóm Bọng nước & Tự miễn", "Tiêu chuẩn loại trừ trong chuyên đề Dược lý & SCAR"], "correctIndex": 1, "explanation": "Hình ảnh thuộc phần Khoa học Cơ bản, Vùng màng đáy (BMZ) & Miễn dịch Da (tr.63). Điểm cốt lõi: Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp sừng); kháng nguyên pemphigoid bọng nước (BP180/BP230) nằm ở hemidesmosome & lamina lucida.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Cơ bản & BMZ?", "followUpAnswer": "Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp sừng); kháng nguyên pemphigoid bọng nước (BP180/BP230) nằm ở hemidesmosome & lamina lucida."}, {"id": "spot_4", "chapter": "1", "imageFile": "img_005.jpg", "originalFigureCode": "Hình tr.67", "pageRef": "tr.67", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 67) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Bệnh xơ hóa Colli | • Xâm nhiễm mô xơ ở một phần ba dưới của cơ ức đòn chẩm- cơ chũm khi sinh • Thông thường sẽ tự khỏi trong vòng vài tháng. | Bệnh xơ nang trong suốt ở trẻ vị thà", "options": ["Hình ảnh/sơ đồ điển hình thuộc chuyên đề Khoa học Cơ bản, Vùng màng đáy (BMZ) & Miễn dịch Da (trọng tâm: Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp)", "Hình ảnh đặc hiệu cho nhóm bệnh lý Bọng nước & Tự miễn", "Biến chứng cấp tính thường gặp thuộc nhóm Nhiễm trùng Da", "Tiêu chuẩn loại trừ trong chuyên đề Ung thư Da & NMSC"], "correctIndex": 0, "explanation": "Hình ảnh thuộc phần Khoa học Cơ bản, Vùng màng đáy (BMZ) & Miễn dịch Da (tr.67). Điểm cốt lõi: Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp sừng); kháng nguyên pemphigoid bọng nước (BP180/BP230) nằm ở hemidesmosome & lamina lucida.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Cơ bản & BMZ?", "followUpAnswer": "Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp sừng); kháng nguyên pemphigoid bọng nước (BP180/BP230) nằm ở hemidesmosome & lamina lucida."}, {"id": "spot_5", "chapter": "1", "imageFile": "img_006.jpg", "originalFigureCode": "Hình tr.73", "pageRef": "tr.73", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 73) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Chi tiết cấu trúc và dấu hiệu đặc trưng tại trang 73.", "options": ["Hình ảnh/sơ đồ điển hình thuộc chuyên đề Khoa học Cơ bản, Vùng màng đáy (BMZ) & Miễn dịch Da (trọng tâm: Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp)", "Biến chứng cấp tính thường gặp thuộc nhóm Nhi & Di truyền", "Tiêu chuẩn loại trừ trong chuyên đề Nhiễm trùng Da", "Hình ảnh đặc hiệu cho nhóm bệnh lý Mụn, Vảy nến & Chàm"], "correctIndex": 0, "explanation": "Hình ảnh thuộc phần Khoa học Cơ bản, Vùng màng đáy (BMZ) & Miễn dịch Da (tr.73). Điểm cốt lõi: Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp sừng); kháng nguyên pemphigoid bọng nước (BP180/BP230) nằm ở hemidesmosome & lamina lucida.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Cơ bản & BMZ?", "followUpAnswer": "Thời gian luân chuyển biểu bì bình thường là 45–60 ngày (14 ngày ở lớp sừng); kháng nguyên pemphigoid bọng nước (BP180/BP230) nằm ở hemidesmosome & lamina lucida."}, {"id": "spot_6", "chapter": "2", "imageFile": "img_007.jpg", "originalFigureCode": "Hình tr.79", "pageRef": "tr.79", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 79) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Thiếu máu Fanconi | • AR, đứt gãy nhiễm sắc thể • Biểu hiện bằng tăng sắc tố lan tỏa, nhiều tổn thương dạng nốt sần (CALM), giảm toàn bộ tế bào máu, tăng ung thư biểu mô tế bào vảy", "options": ["Tiêu chuẩn loại trừ trong chuyên đề Nhiễm trùng Da", "Hình ảnh đặc hiệu cho nhóm bệnh lý Mụn, Vảy nến & Chàm", "Biến chứng cấp tính thường gặp thuộc nhóm Dược lý & SCAR", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (trọng tâm: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát tri)"], "correctIndex": 3, "explanation": "Hình ảnh thuộc phần Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (tr.79). Điểm cốt lõi: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Nhi & Di truyền?", "followUpAnswer": "U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ."}, {"id": "spot_7", "chapter": "2", "imageFile": "img_008.jpg", "originalFigureCode": "Hình tr.84", "pageRef": "tr.84", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 84) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Chi tiết cấu trúc và dấu hiệu đặc trưng tại trang 84.", "options": ["Biến chứng cấp tính thường gặp thuộc nhóm Bọng nước & Tự miễn", "Hình ảnh đặc hiệu cho nhóm bệnh lý Ung thư Da & NMSC", "Tiêu chuẩn loại trừ trong chuyên đề Cơ bản & BMZ", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (trọng tâm: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát tri)"], "correctIndex": 3, "explanation": "Hình ảnh thuộc phần Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (tr.84). Điểm cốt lõi: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Nhi & Di truyền?", "followUpAnswer": "U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ."}, {"id": "spot_8", "chapter": "2", "imageFile": "img_009.jpg", "originalFigureCode": "Hình tr.93", "pageRef": "tr.93", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 93) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Chi tiết cấu trúc và dấu hiệu đặc trưng tại trang 93.", "options": ["Hình ảnh/sơ đồ điển hình thuộc chuyên đề Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (trọng tâm: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát tri)", "Tiêu chuẩn loại trừ trong chuyên đề Ung thư Da & NMSC", "Hình ảnh đặc hiệu cho nhóm bệnh lý Mụn, Vảy nến & Chàm", "Biến chứng cấp tính thường gặp thuộc nhóm Cơ bản & BMZ"], "correctIndex": 0, "explanation": "Hình ảnh thuộc phần Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (tr.93). Điểm cốt lõi: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Nhi & Di truyền?", "followUpAnswer": "U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ."}, {"id": "spot_9", "chapter": "2", "imageFile": "img_010.jpg", "originalFigureCode": "Hình tr.99", "pageRef": "tr.99", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 99) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Hội chứng Sjögren-Larsson | • Khiếm khuyết gen AR, FALDH (mã hóa dehydrogenase aldehyd béo-) (nase) tham gia vào quá trình tổng hợp lipid biểu bì và dị hóa sphingolipid trong não. ", "options": ["Hình ảnh đặc hiệu cho nhóm bệnh lý Dược lý & SCAR", "Tiêu chuẩn loại trừ trong chuyên đề Nhiễm trùng Da", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (trọng tâm: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát tri)", "Biến chứng cấp tính thường gặp thuộc nhóm Bọng nước & Tự miễn"], "correctIndex": 2, "explanation": "Hình ảnh thuộc phần Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (tr.99). Điểm cốt lõi: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Nhi & Di truyền?", "followUpAnswer": "U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ."}, {"id": "spot_10", "chapter": "2", "imageFile": "img_011.jpg", "originalFigureCode": "Hình tr.109", "pageRef": "tr.109", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 109) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Hình 2.50: A: Chứng rậm lông cục bộ B: U mỡ dưới da C: Đuôi người", "options": ["Hình ảnh/sơ đồ điển hình thuộc chuyên đề Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (trọng tâm: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát tri)", "Hình ảnh đặc hiệu cho nhóm bệnh lý Dược lý & SCAR", "Biến chứng cấp tính thường gặp thuộc nhóm Cơ bản & BMZ", "Tiêu chuẩn loại trừ trong chuyên đề Nhiễm trùng Da"], "correctIndex": 0, "explanation": "Hình ảnh thuộc phần Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (tr.109). Điểm cốt lõi: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Nhi & Di truyền?", "followUpAnswer": "U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ."}, {"id": "spot_11", "chapter": "2", "imageFile": "img_022.jpg", "originalFigureCode": "Hình tr.122", "pageRef": "tr.122", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 122) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "• Biểu hiện là các mụn mủ vô trùng trên nền da đỏ ở đầu ngón tay (ít gặp hơn ở ngón chân), tạo thành các ổ mủ, kèm theo đau và hạn chế khả năng sử dụng ngón tay; nếu mụn mủ nằm tro", "options": ["Hình ảnh đặc hiệu cho nhóm bệnh lý Cơ bản & BMZ", "Biến chứng cấp tính thường gặp thuộc nhóm Ung thư Da & NMSC", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (trọng tâm: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát tri)", "Tiêu chuẩn loại trừ trong chuyên đề Dược lý & SCAR"], "correctIndex": 2, "explanation": "Hình ảnh thuộc phần Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (tr.122). Điểm cốt lõi: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Nhi & Di truyền?", "followUpAnswer": "U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ."}, {"id": "spot_12", "chapter": "2", "imageFile": "img_013.jpg", "originalFigureCode": "Hình tr.135", "pageRef": "tr.135", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 135) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "của Heerfordt hội chứng | “Sốt do viêm màng bồ đào và tuyến mang tai”; sốt, sưng tuyến mang tai, viêm màng bồ đào trước, liệt dây thần kinh mặt. Viêm nốt ban đỏ (Erythema nodosum) ", "options": ["Hình ảnh/sơ đồ điển hình thuộc chuyên đề Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (trọng tâm: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát tri)", "Biến chứng cấp tính thường gặp thuộc nhóm Nhiễm trùng Da", "Hình ảnh đặc hiệu cho nhóm bệnh lý Dược lý & SCAR", "Tiêu chuẩn loại trừ trong chuyên đề Cơ bản & BMZ"], "correctIndex": 0, "explanation": "Hình ảnh thuộc phần Da liễu Nhi khoa & Bệnh da Di truyền (Genodermatoses) (tr.135). Điểm cốt lõi: U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Nhi & Di truyền?", "followUpAnswer": "U máu trẻ nhũ nhi (infantile hemangioma) dương tính GLUT-1 và phát triển nhanh trong 6 tháng đầu; dị dạng mạch máu (port-wine stain) âm tính GLUT-1 và lớn dần theo trẻ."}, {"id": "spot_13", "chapter": "3", "imageFile": "img_014.jpg", "originalFigureCode": "Hình tr.146", "pageRef": "tr.146", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 146) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Bệnh Pemphigus Vulgaris (PV) (Hình 3.24A–C và 3.25A) • Bệnh tự miễn dịch gây phồng rộp da và niêm mạc, có thể dẫn đến tử vong. màng • Kháng nguyên tự thân: họ cadherin, protein des", "options": ["Hình ảnh đặc hiệu cho nhóm bệnh lý Ung thư Da & NMSC", "Tiêu chuẩn loại trừ trong chuyên đề Dược lý & SCAR", "Biến chứng cấp tính thường gặp thuộc nhóm Cơ bản & BMZ", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Da liễu Tổng quát: Mụn trứng cá, Vảy nến & Chàm (trọng tâm: Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở)"], "correctIndex": 3, "explanation": "Hình ảnh thuộc phần Da liễu Tổng quát: Mụn trứng cá, Vảy nến & Chàm (tr.146). Điểm cốt lõi: Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở vị trí chấn thương là đặc trưng kinh điển của vảy nến.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Mụn, Vảy nến & Chàm?", "followUpAnswer": "Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở vị trí chấn thương là đặc trưng kinh điển của vảy nến."}, {"id": "spot_14", "chapter": "3", "imageFile": "img_015.jpg", "originalFigureCode": "Hình tr.153", "pageRef": "tr.153", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 153) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Ngoại vi (viền) gợi ý kháng thể kháng dsDNA | (SLE) • Lốm đốm gợi ý kháng thể kháng U1RNP, kháng Ro và kháng La (MCTD, Sjögren) hội chứng) | • Nhuộm tâm động (hội chứng CREST) • Nh", "options": ["Hình ảnh đặc hiệu cho nhóm bệnh lý Cơ bản & BMZ", "Tiêu chuẩn loại trừ trong chuyên đề Nhiễm trùng Da", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Da liễu Tổng quát: Mụn trứng cá, Vảy nến & Chàm (trọng tâm: Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở)", "Biến chứng cấp tính thường gặp thuộc nhóm Bọng nước & Tự miễn"], "correctIndex": 2, "explanation": "Hình ảnh thuộc phần Da liễu Tổng quát: Mụn trứng cá, Vảy nến & Chàm (tr.153). Điểm cốt lõi: Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở vị trí chấn thương là đặc trưng kinh điển của vảy nến.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Mụn, Vảy nến & Chàm?", "followUpAnswer": "Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở vị trí chấn thương là đặc trưng kinh điển của vảy nến."}, {"id": "spot_15", "chapter": "3", "imageFile": "img_016.jpg", "originalFigureCode": "Hình tr.161", "pageRef": "tr.161", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 161) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "3.6.3 CÁC BỆNH KHÁC VỀ MÔ LIÊN KẾT | Bệnh xơ cứng địa y (LSetA) (Hình 3.37C) • Bệnh tự miễn xảy ra ở trẻ em và phụ nữ trong độ tuổi thứ năm hoặc thứ sáu. thập kỷ (ít gặp hơn ở nam ", "options": ["Tiêu chuẩn loại trừ trong chuyên đề Nhiễm trùng Da", "Biến chứng cấp tính thường gặp thuộc nhóm Dược lý & SCAR", "Hình ảnh đặc hiệu cho nhóm bệnh lý Ung thư Da & NMSC", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Da liễu Tổng quát: Mụn trứng cá, Vảy nến & Chàm (trọng tâm: Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở)"], "correctIndex": 3, "explanation": "Hình ảnh thuộc phần Da liễu Tổng quát: Mụn trứng cá, Vảy nến & Chàm (tr.161). Điểm cốt lõi: Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở vị trí chấn thương là đặc trưng kinh điển của vảy nến.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Mụn, Vảy nến & Chàm?", "followUpAnswer": "Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở vị trí chấn thương là đặc trưng kinh điển của vảy nến."}, {"id": "spot_16", "chapter": "3", "imageFile": "img_017.jpg", "originalFigureCode": "Hình tr.172", "pageRef": "tr.172", "clinicalStem": "Quan sát hình ảnh/sơ đồ lâm sàng được trích xuất từ phần thực hành (trang 172) để đánh giá nhận định chuyên môn.", "question": "Hình ảnh trên minh họa trực tiếp cho nội dung trọng tâm nào sau đây?", "morphologicalClues": "Chi tiết cấu trúc và dấu hiệu đặc trưng tại trang 172.", "options": ["Tiêu chuẩn loại trừ trong chuyên đề Bọng nước & Tự miễn", "Biến chứng cấp tính thường gặp thuộc nhóm Ung thư Da & NMSC", "Hình ảnh/sơ đồ điển hình thuộc chuyên đề Da liễu Tổng quát: Mụn trứng cá, Vảy nến & Chàm (trọng tâm: Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở)", "Hình ảnh đặc hiệu cho nhóm bệnh lý Dược lý & SCAR"], "correctIndex": 2, "explanation": "Hình ảnh thuộc phần Da liễu Tổng quát: Mụn trứng cá, Vảy nến & Chàm (tr.172). Điểm cốt lõi: Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở vị trí chấn thương là đặc trưng kinh điển của vảy nến.", "followUpQuestion": "Cần lưu ý nguyên tắc thực hành nào khi tiếp cận tình huống thuộc nhóm Mụn, Vảy nến & Chàm?", "followUpAnswer": "Chấm xuất huyết khi cạo vảy (dấu hiệu Auspitz) và hiện tượng Koebner ở vị trí chấn thương là đặc trưng kinh điển của vảy nến."}];
+window.IMAGE_QUIZ_DATA = [
+  {
+    "id": "spot_1",
+    "chapter": 1,
+    "imageFile": "img_036.jpg",
+    "question": "Trên tiêu bản mô bệnh học có bọng nước tách hoàn toàn tại vùng nối biểu bì – trung bì (BMZ) như hình, bệnh lý nào sau đây là đại diện kinh điển nhất?",
+    "options": [
+      "Pemphigus vulgaris",
+      "Pemphigoid bọng nước (Bullous pemphigoid)",
+      "Pemphigus lá (Pemphigus foliaceus)",
+      "Hội chứng bong vảy da do tụ cầu (SSSS)"
+    ],
+    "correctIndex": 1,
+    "explanation": "Bullous pemphigoid có tự kháng thể kháng BP180/BP230 ở hemidesmosome gây tách dưới biểu bì (tại lamina lucida) kèm thâm nhiễm nhiều bạch cầu ái toan, khác với nhóm Pemphigus tách trong biểu bì.",
+    "morphologicalClues": "Tiêu bản nhuộm H&E cho thấy toàn bộ lớp biểu bì bong tách nguyên vẹn khỏi lớp trung bì bên dưới.",
+    "clinicalStem": "Trên tiêu bản mô bệnh học có bọng nước tách hoàn toàn tại vùng nối biểu bì – trung bì (BMZ) như hình, bệnh lý nào sau đây là đại diện kinh điển nhất?",
+    "correctAnswer": "Pemphigoid bọng nước (Bullous pemphigoid)",
+    "originalFigureCode": "Hình Ch.1",
+    "pageRef": "tr.394"
+  },
+  {
+    "id": "spot_2",
+    "chapter": 1,
+    "imageFile": "img_008.jpg",
+    "question": "Dấu hiệu xuất huyết dạng mảnh ở đầu ngón tay như hình thường là biểu hiện gợi ý của bệnh lý toàn thân nguy hiểm nào?",
+    "options": [
+      "Viêm nội tâm mạc nhiễm khuẩn hoặc viêm mạch",
+      "Bệnh vảy nến thể mảng mạn tính",
+      "Nhiễm nấm sợi tơ vùng móng tay",
+      "Thiếu hụt vitamin C đơn thuần"
+    ],
+    "correctIndex": 0,
+    "explanation": "Các chấm xuất huyết nhỏ hoặc xuất huyết dạng mảnh (splinter hemorrhages / Janeway lesions) ở đầu ngón là dấu hiệu kinh điển của thuyên tắc nhiễm khuẩn từ viêm nội tâm mạc hoặc viêm mạch hệ thống.",
+    "morphologicalClues": "Ảnh chụp mặt gan các đầu ngón tay có nhiều chấm xuất huyết màu nâu đỏ nhỏ li ti.",
+    "clinicalStem": "Dấu hiệu xuất huyết dạng mảnh ở đầu ngón tay như hình thường là biểu hiện gợi ý của bệnh lý toàn thân nguy hiểm nào?",
+    "correctAnswer": "Viêm nội tâm mạc nhiễm khuẩn hoặc viêm mạch",
+    "originalFigureCode": "Hình Ch.1",
+    "pageRef": "tr.84"
+  },
+  {
+    "id": "spot_3",
+    "chapter": 2,
+    "imageFile": "img_002.jpg",
+    "question": "Mảng hồng ban đỏ tươi vùng nếp bẹn – sinh dục kèm các sẩn mụn mủ vệ tinh ở trẻ sơ sinh như hình hướng tới tác nhân gây bệnh nào?",
+    "options": [
+      "Viêm da kích ứng do tã đơn thuần",
+      "Bệnh chốc lở do liên cầu nhóm A",
+      "Nhiễm nấm Candida albicans",
+      "Bệnh ghẻ ở trẻ sơ sinh"
+    ],
+    "correctIndex": 2,
+    "explanation": "Viêm da tã lót do Candida đặc trưng bởi hồng ban đỏ rực lan sâu vào các nếp gấp bẹn kèm các sẩn/mụn mủ vệ tinh (satellite pustules) nằm tách biệt ngoài rìa mảng đỏ.",
+    "morphologicalClues": "Vùng bẹn và bìu trẻ sơ sinh nổi mảng đỏ rực rõ nét ở nếp kẽ kèm nhiều chấm đỏ nhỏ rải rác xung quanh.",
+    "clinicalStem": "Mảng hồng ban đỏ tươi vùng nếp bẹn – sinh dục kèm các sẩn mụn mủ vệ tinh ở trẻ sơ sinh như hình hướng tới tác nhân gây bệnh nào?",
+    "correctAnswer": "Nhiễm nấm Candida albicans",
+    "originalFigureCode": "Hình Ch.2",
+    "pageRef": "tr.52"
+  },
+  {
+    "id": "spot_4",
+    "chapter": 2,
+    "imageFile": "img_004.jpg",
+    "question": "Trẻ sơ sinh xuất hiện vết trợt loét dai dẳng vùng cổ chân và ngón chân do chấn thương cơ học nhẹ như hình thường liên quan đến đột biến cấu trúc nào tại vùng màng đáy?",
+    "options": [
+      "Collagen type I ở gân gót",
+      "Desmoglein 1 ở lớp hạt biểu bì",
+      "Sắc tố melanin trong tế bào hắc tố",
+      "Keratin 5/14, Laminin-332 hoặc Collagen type VII"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bệnh ly thượng bì bọng nước di truyền (Epidermolysis bullosa) do đột biến các protein neo giữ biểu bì – trung bì (K5/14 ở thể đơn giản, Laminin-332 ở thể nối, Collagen VII ở thể loạn dưỡng).",
+    "morphologicalClues": "Vùng cổ chân và mu bàn chân trẻ nhỏ có vết trợt nông ranh giới rõ trên nền da mỏng dễ tổn thương.",
+    "clinicalStem": "Trẻ sơ sinh xuất hiện vết trợt loét dai dẳng vùng cổ chân và ngón chân do chấn thương cơ học nhẹ như hình thường liên quan đến đột biến cấu trúc nào tại vùng màng đáy?",
+    "correctAnswer": "Keratin 5/14, Laminin-332 hoặc Collagen type VII",
+    "originalFigureCode": "Hình Ch.2",
+    "pageRef": "tr.63"
+  },
+  {
+    "id": "spot_5",
+    "chapter": 2,
+    "imageFile": "img_006.jpg",
+    "question": "Tổn thương u mạch máu gồ đỏ tươi ở môi trẻ sơ sinh như hình thường có diễn tiến tự nhiên đặc trưng nào, và thuốc lựa chọn hàng đầu khi có nguy cơ loét hoặc tắc nghẽn là gì?",
+    "options": [
+      "Ác tính hóa nhanh; phẫu thuật cắt bỏ ngay khi mới sinh",
+      "Thoái triển dần theo tuổi; điều trị bằng Propranolol",
+      "Tồn tại suốt đời không đổi; dùng Methotrexate liều cao",
+      "Tự biến mất sau 48 giờ; chỉ cần bôi corticoid nhẹ"
+    ],
+    "correctIndex": 1,
+    "explanation": "U máu trẻ em (infantile hemangioma, GLUT-1 dương tính) tăng sinh nhanh trong vài tháng đầu rồi thoái triển tự nhiên từ 1–5 tuổi; Propranolol đường uống là thuốc đầu tay nếu cần can thiệp.",
+    "morphologicalClues": "Khối u mạch màu đỏ sẫm gồ cao khu trú ở vùng môi trên – nhân trung trẻ nhỏ.",
+    "clinicalStem": "Tổn thương u mạch máu gồ đỏ tươi ở môi trẻ sơ sinh như hình thường có diễn tiến tự nhiên đặc trưng nào, và thuốc lựa chọn hàng đầu khi có nguy cơ loét hoặc tắc nghẽn là gì?",
+    "correctAnswer": "Thoái triển dần theo tuổi; điều trị bằng Propranolol",
+    "originalFigureCode": "Hình Ch.2",
+    "pageRef": "tr.73"
+  },
+  {
+    "id": "spot_6",
+    "chapter": 2,
+    "imageFile": "img_007.jpg",
+    "question": "Hồng ban giãn mạch hình cánh bướm trên hai má kèm nhạy cảm ánh sáng và chậm phát triển ở trẻ em như hình gợi ý hội chứng di truyền lặn nào?",
+    "options": [
+      "Hội chứng Bloom (đột biến gen BLM helicase)",
+      "Bệnh u sợi thần kinh type 1",
+      "Hội chứng Peutz-Jeghers",
+      "Bệnh bạch tạng mắt – da"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hội chứng Bloom do đột biến gen BLM (DNA helicase) gây mất ổn định nhiễm sắc thể, biểu hiện hồng ban giãn mạch cánh bướm nhạy cảm nắng, tầm vóc nhỏ và nguy cơ ung thư sớm.",
+    "morphologicalClues": "Khuôn mặt trẻ em với mảng hồng ban giãn mao mạch phân bố đối xứng qua sống mũi sang hai gò má.",
+    "clinicalStem": "Hồng ban giãn mạch hình cánh bướm trên hai má kèm nhạy cảm ánh sáng và chậm phát triển ở trẻ em như hình gợi ý hội chứng di truyền lặn nào?",
+    "correctAnswer": "Hội chứng Bloom (đột biến gen BLM helicase)",
+    "originalFigureCode": "Hình Ch.2",
+    "pageRef": "tr.79"
+  },
+  {
+    "id": "spot_7",
+    "chapter": 2,
+    "imageFile": "img_011.jpg",
+    "question": "Khi thăm khám trẻ sơ sinh thấy khối u mỡ dưới da vùng thắt lưng – cùng gần đường giữa như hình, bác sĩ cần chỉ định thăm dò hình ảnh ngay để loại trừ bất thường nào?",
+    "options": [
+      "Viêm ruột hoại tử sơ sinh",
+      "Loạn sản khớp háng bẩm sinh",
+      "Dị tật ống thần kinh ẩn (tủy bám thấp)",
+      "Thoát vị bẹn nghẹt hai bên"
+    ],
+    "correctIndex": 2,
+    "explanation": "Các dấu hiệu da vùng thắt lưng – cùng (u mỡ, chùm lông, xoang bì, u máu đường giữa) ở trẻ sơ sinh có nguy cơ cao đi kèm tật nứt đốt sống ẩn hoặc tủy bám thấp, cần siêu âm/MRI cột sống.",
+    "morphologicalClues": "Khối gồ mềm màu da bình thường nằm ngay cạnh khe liên mông vùng thắt lưng – cùng của trẻ nhỏ.",
+    "clinicalStem": "Khi thăm khám trẻ sơ sinh thấy khối u mỡ dưới da vùng thắt lưng – cùng gần đường giữa như hình, bác sĩ cần chỉ định thăm dò hình ảnh ngay để loại trừ bất thường nào?",
+    "correctAnswer": "Dị tật ống thần kinh ẩn (tủy bám thấp)",
+    "originalFigureCode": "Hình Ch.2",
+    "pageRef": "tr.109"
+  },
+  {
+    "id": "spot_8",
+    "chapter": 3,
+    "imageFile": "img_013.jpg",
+    "question": "Khi thực hiện nghiệm pháp ấn kính (diascopy) làm xẹp mạch máu và lộ màu nâu vàng 'thạch táo' (apple-jelly) như hình, hình ảnh này đặc trưng cho nhóm tổn thương mô học nào?",
+    "options": [
+      "Bạch biến thể khu trú",
+      "Ban xuất huyết giảm tiểu cầu miễn dịch",
+      "Mày đay cấp tính do dị ứng thức ăn",
+      "Viêm u hạt (như Sarcoidosis hoặc lao da)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Ấn phiến kính làm mất màu đỏ của xung huyết mạch máu, giúp bộc lộ sắc tố nâu vàng dạng thạch táo của các u hạt trung bì (sarcoidosis, lupus vulgaris).",
+    "morphologicalClues": "Phiến kính trong suốt ép lên bề mặt da vùng má, để lộ đốm màu vàng nâu đồng nhất dưới kính.",
+    "clinicalStem": "Khi thực hiện nghiệm pháp ấn kính (diascopy) làm xẹp mạch máu và lộ màu nâu vàng 'thạch táo' (apple-jelly) như hình, hình ảnh này đặc trưng cho nhóm tổn thương mô học nào?",
+    "correctAnswer": "Viêm u hạt (như Sarcoidosis hoặc lao da)",
+    "originalFigureCode": "Hình Ch.3",
+    "pageRef": "tr.135"
+  },
+  {
+    "id": "spot_9",
+    "chapter": 3,
+    "imageFile": "img_020.jpg",
+    "question": "Trên sơ đồ các bất thường thân tóc như hình, dạng thân tóc có nút phồng lồng vào nhau kiểu 'tóc đốt tre' (trichorrhexis invaginata) là dấu hiệu đặc hiệu của hội chứng nào?",
+    "options": [
+      "Bệnh vảy nến thông thường",
+      "Hội chứng Netherton (đột biến gen SPINK5)",
+      "Viêm da tiếp xúc dị ứng",
+      "Rụng tóc từng mảng thể toàn thể"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tóc đốt tre (bamboo hair / trichorrhexis invaginata) là dấu hiệu đặc hiệu của hội chứng Netherton (tam chứng: vảy cá vòng ichthyosis linearis circumflexa, tóc đốt tre và cơ địa dị ứng).",
+    "morphologicalClues": "Sơ đồ đối chiếu bảy hình thái thân tóc bất thường gồm đoạn thắt eo, nút lồng khớp và xoắn vặn.",
+    "clinicalStem": "Trên sơ đồ các bất thường thân tóc như hình, dạng thân tóc có nút phồng lồng vào nhau kiểu 'tóc đốt tre' (trichorrhexis invaginata) là dấu hiệu đặc hiệu của hội chứng nào?",
+    "correctAnswer": "Hội chứng Netherton (đột biến gen SPINK5)",
+    "originalFigureCode": "Hình Ch.3",
+    "pageRef": "tr.191"
+  },
+  {
+    "id": "spot_10",
+    "chapter": 3,
+    "imageFile": "img_021.jpg",
+    "question": "Dấu hiệu lõm chấm nhỏ trên bề mặt bản móng (nail pitting) như hình gặp phổ biến nhất trong hai bệnh da nào sau đây?",
+    "options": [
+      "Bệnh vảy nến và rụng tóc từng mảng",
+      "Bệnh lang ben và ghẻ",
+      "U máu trẻ em và bạch biến",
+      "Bỏng nắng cấp tính và mày đay"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rỗ móng (nail pitting) phản ánh rối loạn sừng hóa khu trú tại mầm móng gần: vảy nến thường tạo hố sâu thô không đều, còn rụng tóc từng mảng tạo hố nông đều kiểu lưới.",
+    "morphologicalClues": "Hai bản móng ngón tay cái có nhiều lỗ lõm nhỏ li ti phân bố trên bề mặt móng.",
+    "clinicalStem": "Dấu hiệu lõm chấm nhỏ trên bề mặt bản móng (nail pitting) như hình gặp phổ biến nhất trong hai bệnh da nào sau đây?",
+    "correctAnswer": "Bệnh vảy nến và rụng tóc từng mảng",
+    "originalFigureCode": "Hình Ch.3",
+    "pageRef": "tr.200"
+  },
+  {
+    "id": "spot_11",
+    "chapter": 4,
+    "imageFile": "img_014.jpg",
+    "question": "Bọng nước mềm, chùng, dễ vỡ để lại vết trợt rỉ dịch trên da như hình đặc trưng cho cơ chế bệnh sinh nào?",
+    "options": [
+      "Lắng đọng IgA dạng hạt ở nhú bì",
+      "Tách dưới biểu bì do kháng thể kháng Collagen VII",
+      "Ly gai trong biểu bì do kháng thể kháng Desmoglein",
+      "Thoái hóa mỡ tế bào sừng lớp đáy"
+    ],
+    "correctIndex": 2,
+    "explanation": "Trong Pemphigus vulgaris, tự kháng thể IgG tấn công Desmoglein 1 và 3 làm mất liên kết desmosome giữa các tế bào gai (ly gai trên lớp đáy), tạo bọng nước mềm dễ vỡ và dấu hiệu Nikolsky dương tính.",
+    "morphologicalClues": "Mảng hồng ban với bọng nước chùng nhăn nheo và vùng mất lớp thượng bì đỏ ẩm ở trung tâm.",
+    "clinicalStem": "Bọng nước mềm, chùng, dễ vỡ để lại vết trợt rỉ dịch trên da như hình đặc trưng cho cơ chế bệnh sinh nào?",
+    "correctAnswer": "Ly gai trong biểu bì do kháng thể kháng Desmoglein",
+    "originalFigureCode": "Hình Ch.4",
+    "pageRef": "tr.146"
+  },
+  {
+    "id": "spot_12",
+    "chapter": 4,
+    "imageFile": "img_015.jpg",
+    "question": "Kết quả miễn dịch huỳnh quang gián tiếp (IIF) tìm kháng thể kháng nhân (ANA) cho hình ảnh bắt màu nhân lan tỏa kèm nhiễm sắc chất kỳ phân bào phát sáng như hình thường gợi ý tự kháng thể nào?",
+    "options": [
+      "Kháng thể kháng Ro/SSA hoặc La/SSB",
+      "Kháng thể kháng Desmoglein 3",
+      "Kháng thể kháng transglutaminase mô",
+      "Kháng thể kháng dsDNA hoặc kháng histone (SLE)"
+    ],
+    "correctIndex": 3,
+    "explanation": "Kiểu bắt màu đồng nhất (Homogeneous) kèm mảng nhiễm sắc chất kỳ phân bào phát sáng đặc trưng cho kháng thể kháng dsDNA và kháng histone (gặp trong Lupus ban đỏ hệ thống và Lupus do thuốc).",
+    "morphologicalClues": "Ảnh kính hiển vi huỳnh quang nền đen cho thấy nhân tế bào phát sáng xanh lục mịn đều toàn bộ nhân.",
+    "clinicalStem": "Kết quả miễn dịch huỳnh quang gián tiếp (IIF) tìm kháng thể kháng nhân (ANA) cho hình ảnh bắt màu nhân lan tỏa kèm nhiễm sắc chất kỳ phân bào phát sáng như hình thường gợi ý tự kháng thể nào?",
+    "correctAnswer": "Kháng thể kháng dsDNA hoặc kháng histone (SLE)",
+    "originalFigureCode": "Hình Ch.4",
+    "pageRef": "tr.153"
+  },
+  {
+    "id": "spot_13",
+    "chapter": 5,
+    "imageFile": "img_030.jpg",
+    "question": "Tác nhân ký sinh hút máu ban đêm trong hình thường gây kiểu tổn thương da lâm sàng đặc trưng nào ở vùng da hở khi thức dậy?",
+    "options": [
+      "Mụn nước mọc thành chùm theo khoanh da một bên thân mình",
+      "Các sẩn mày đay ngứa xếp thành chuỗi 3 nốt ('bữa sáng – trưa – tối')",
+      "Đường hầm ngoằn ngoèo ở kẽ ngón tay và nếp cổ tay",
+      "Mảng loét hoại tử đen có vảy tiết cứng không đau"
+    ],
+    "correctIndex": 1,
+    "explanation": "Vết đốt của rệp giường (Cimex lectularius) thường tạo thành nhóm 3 sẩn ngứa xếp thẳng hàng hoặc cụm tuyến tính dọc theo vùng da hở tiếp xúc ga giường.",
+    "morphologicalClues": "Côn trùng thân dẹt màu nâu đỏ không cánh kích thước nhỏ nằm trên bề mặt da.",
+    "clinicalStem": "Tác nhân ký sinh hút máu ban đêm trong hình thường gây kiểu tổn thương da lâm sàng đặc trưng nào ở vùng da hở khi thức dậy?",
+    "correctAnswer": "Các sẩn mày đay ngứa xếp thành chuỗi 3 nốt ('bữa sáng – trưa – tối')",
+    "originalFigureCode": "Hình Ch.5",
+    "pageRef": "tr.274"
+  },
+  {
+    "id": "spot_14",
+    "chapter": 6,
+    "imageFile": "img_035.jpg",
+    "question": "Sau khi cắt bỏ ung thư biểu mô tế bào đáy ở vùng cánh mũi bằng kỹ thuật Mohs, phẫu thuật viên sử dụng vạt hai thùy (bilobed flap) như hình nhằm tận dụng nguồn da từ vùng nào?",
+    "options": [
+      "Da chùng vùng sống mũi trên và thành bên mũi",
+      "Mảnh ghép da mỏng bào từ mặt trước đùi",
+      "Vạt da lấy từ vùng sau vành tai",
+      "Vạt niêm mạc từ mặt trong môi trên"
+    ],
+    "correctIndex": 0,
+    "explanation": "Vạt hai thùy (Zitelli bilobed flap) chuyển phần da di động tốt hơn ở phần trên/bên mũi xuống lấp khuyết tật vùng 1/3 dưới mũi cứng chắc, giúp giảm thiểu co kéo bờ cánh mũi.",
+    "morphologicalClues": "Khuyết tật vùng tháp mũi bên dưới được đóng bằng đường khâu hai cung tròn liền kề.",
+    "clinicalStem": "Sau khi cắt bỏ ung thư biểu mô tế bào đáy ở vùng cánh mũi bằng kỹ thuật Mohs, phẫu thuật viên sử dụng vạt hai thùy (bilobed flap) như hình nhằm tận dụng nguồn da từ vùng nào?",
+    "correctAnswer": "Da chùng vùng sống mũi trên và thành bên mũi",
+    "originalFigureCode": "Hình Ch.6",
+    "pageRef": "tr.319"
+  },
+  {
+    "id": "spot_15",
+    "chapter": 6,
+    "imageFile": "img_040.jpg",
+    "question": "Hình ảnh soi da (dermoscopy) của một tổn thương nghi ngờ ung thư da như hình với mạch máu phân nhánh cây (arborizing vessels) và ổ sắc tố xanh–xám là dấu hiệu đặc trưng của bệnh nào?",
+    "options": [
+      "U mạch anh đào (Cherry angioma)",
+      "Dày sừng tiết bã lành tính",
+      "Ung thư biểu mô tế bào đáy (BCC)",
+      "Mụn cơm phẳng do virus HPV"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mạch máu phân nhánh cây sắc nét (arborizing telangiectasias), ổ hình trứng xanh–xám (blue-gray ovoid nests) và vùng loét nhỏ là tiêu chuẩn vàng chẩn đoán BCC trên dermoscopy.",
+    "morphologicalClues": "Ảnh phóng đại bề mặt da nền hồng nhạt có nhánh mạch máu đỏ phân nhánh rõ và đám sắc tố xanh xám.",
+    "clinicalStem": "Hình ảnh soi da (dermoscopy) của một tổn thương nghi ngờ ung thư da như hình với mạch máu phân nhánh cây (arborizing vessels) và ổ sắc tố xanh–xám là dấu hiệu đặc trưng của bệnh nào?",
+    "correctAnswer": "Ung thư biểu mô tế bào đáy (BCC)",
+    "originalFigureCode": "Hình Ch.6",
+    "pageRef": "tr.418"
+  },
+  {
+    "id": "spot_16",
+    "chapter": 6,
+    "imageFile": "img_039.jpg",
+    "question": "Trên bảng đối chiếu hình thái mạch máu soi da (dermoscopy) như hình, tổn thương ung thư biểu mô tế bào vảy tại chỗ (bệnh Bowen) thường biểu hiện kiểu mạch máu đặc trưng nào?",
+    "options": [
+      "Mạch máu hình dấu phẩy đều đặn",
+      "Mạch máu phân nhánh cây lớn",
+      "Mạch máu hình vương miện ở ngoại vi",
+      "Mạch máu cuộn tròn dạng cầu thận"
+    ],
+    "correctIndex": 3,
+    "explanation": "Bệnh Bowen (SCC in situ) đặc trưng bởi các cụm mạch máu cuộn tròn dạng cầu thận (glomerular vessels); mạch phân nhánh cây gặp trong BCC và mạch vương miện gặp trong tăng sản tuyến bã.",
+    "morphologicalClues": "Bảng sơ đồ đối chiếu nhiều kiểu hình thái mao mạch đặc trưng quan sát qua kính soi da.",
+    "clinicalStem": "Trên bảng đối chiếu hình thái mạch máu soi da (dermoscopy) như hình, tổn thương ung thư biểu mô tế bào vảy tại chỗ (bệnh Bowen) thường biểu hiện kiểu mạch máu đặc trưng nào?",
+    "correctAnswer": "Mạch máu cuộn tròn dạng cầu thận",
+    "originalFigureCode": "Hình Ch.6",
+    "pageRef": "tr.412"
+  }
+];

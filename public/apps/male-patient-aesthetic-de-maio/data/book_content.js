@@ -773,9 +773,9 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_035.jpg",
+            "file": "img_032.jpg",
             "figureCode": "Hình 9.3",
-            "caption": "Minh họa nguy cơ tiêm quá nhiều HA vào môi ở bệnh nhân nam dẫn đến dáng môi đầy quá mức.",
+            "caption": "Cân đối tương quan môi – cằm trên góc nhìn nghiêng giúp giữ nét nam tính hài hòa.",
             "source": ""
           },
           {

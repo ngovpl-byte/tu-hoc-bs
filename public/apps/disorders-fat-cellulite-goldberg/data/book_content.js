@@ -28,9 +28,7 @@ window.BOOK_CHAPTERS = [
             "width": 691,
             "height": 448,
             "figureCode": "Hình 1.1",
-            "caption": "So sánh cấu trúc vách sợi và tiểu thùy mỡ dưới da ở nữ giới và nam giới.",
-            "chapter": "1",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+            "caption": "Sơ đồ các giai đoạn biệt hóa tế bào mỡ từ tế bào gốc trung mô đến tế bào mỡ trưởng thành và các yếu tố phiên mã liên quan."
           }
         ]
       },
@@ -82,9 +80,7 @@ window.BOOK_CHAPTERS = [
             "width": 675,
             "height": 507,
             "figureCode": "Hình 1.2",
-            "caption": "Đặc điểm mô học tế bào mỡ trắng, tế bào mỡ nâu và tiểu thùy mỡ.",
-            "chapter": "1",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+            "caption": "Tiêu bản mô học H&E mô mỡ trắng trưởng thành với các tế bào mỡ chứa giọt lipid lớn đẩy nhân ra ngoại vi."
           }
         ]
       },
@@ -105,6 +101,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Khi hút mỡ, phần lớn mỡ được lấy từ lớp mỡ sâu (lamellar) để giữ lại lớp mỡ nông mịn màng ngay dưới da, tránh gây gồ ghề lồi lõm."
+          },
+          {
+            "type": "image",
+            "file": "img_011.jpg",
+            "width": 533,
+            "height": 356,
+            "figureCode": "Hình 1.3",
+            "caption": "Hình ảnh vi thể phóng đại cao cho thấy thành tế bào mỡ mỏng và các khoảng gian bào chứa mao mạch nhỏ."
           }
         ]
       }
@@ -132,16 +136,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Vùng đùi và hông phụ nữ có mật độ thụ thể alpha-2 cao gấp nhiều lần thụ thể beta, khiến mỡ tích tụ tại đây cực kỳ 'cứng đầu' dù ăn kiêng và tập luyện."
-          },
-          {
-            "type": "image",
-            "file": "img_011.jpg",
-            "width": 533,
-            "height": 356,
-            "figureCode": "Hình 2.1",
-            "caption": "Cơ chế điều hòa phân giải lipid qua thụ thể beta-adrenergic, alpha-2 và insulin.",
-            "chapter": "2",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
           }
         ]
       },
@@ -186,16 +180,6 @@ window.BOOK_CHAPTERS = [
                 "Khác với phù bạch huyết và béo phì; vớ áp lực & hút mỡ bảo tồn bạch huyết"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_012.jpg",
-            "width": 532,
-            "height": 356,
-            "figureCode": "Hình 2.2",
-            "caption": "Phân biệt béo phì thông thường, phù bạch huyết và bệnh lý phù mỡ (Lipedema).",
-            "chapter": "2",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
           }
         ]
       },
@@ -246,13 +230,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_021.jpg",
-            "width": 482,
-            "height": 722,
+            "file": "img_007.jpg",
+            "width": 533,
+            "height": 356,
             "figureCode": "Hình 3.1",
-            "caption": "Hình thái lâm sàng và đại thể của u mỡ lành tính (Lipoma) có vỏ bọc rõ.",
-            "chapter": "3",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+            "caption": "Biểu hiện lâm sàng nhiều khối u mỡ (lipoma) dưới da di động mềm ở vùng chi."
           }
         ]
       },
@@ -305,13 +287,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_022.jpg",
-            "width": 482,
-            "height": 706,
+            "file": "img_012.jpg",
+            "width": 532,
+            "height": 356,
             "figureCode": "Hình 3.2",
-            "caption": "Phân biệt u mỡ lành tính với các khối u mô mềm sâu nghi ngờ Liposarcoma.",
-            "chapter": "3",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+            "caption": "Tiêu bản mô học H&E u mỡ xen kẽ các dải mô sợi tăng sinh mạch máu."
           }
         ]
       },
@@ -332,6 +312,54 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Tuyệt đối KHÔNG bao giờ dùng kỹ thuật hút mỡ (liposuction) để xử lý một khối u vùng sâu chưa loại trừ Liposarcoma vì sẽ làm gieo rắc tế bào ác tính dọc đường hầm ống hút."
+          },
+          {
+            "type": "image",
+            "file": "img_018.jpg",
+            "width": 533,
+            "height": 356,
+            "figureCode": "Hình 3.3",
+            "caption": "Tiêu bản mô học H&E u mỡ tế bào hình thoi (spindle cell lipoma) với tế bào mỡ trưởng thành xen kẽ bó collagen dày."
+          },
+          {
+            "type": "image",
+            "file": "img_019.jpg",
+            "width": 472,
+            "height": 707,
+            "figureCode": "Hình 3.4",
+            "caption": "Tiêu bản mô học H&E cho thấy các nguyên bào mỡ (lipoblasts) nhiều không bào đặc trưng trong bệnh lý ác tính mô mỡ."
+          },
+          {
+            "type": "image",
+            "file": "img_020.jpg",
+            "width": 532,
+            "height": 356,
+            "figureCode": "Hình 3.5",
+            "caption": "Tiêu bản mô học H&E khối u mô mềm giàu mạch máu (angiolipoma) có vỏ bao sợi phân tách với mô xung quanh."
+          },
+          {
+            "type": "image",
+            "file": "img_021.jpg",
+            "width": 482,
+            "height": 722,
+            "figureCode": "Hình 3.6",
+            "caption": "Tiêu bản mô học H&E cho thấy mạch máu lớn thành dày sát vùng tế bào mỡ đa không bào."
+          },
+          {
+            "type": "image",
+            "file": "img_022.jpg",
+            "width": 482,
+            "height": 706,
+            "figureCode": "Hình 3.7",
+            "caption": "Tiêu bản mô học H&E đặc trưng của hibernoma (u mỡ nâu) với các tế bào chứa nhiều giọt lipid nhỏ nhân nằm giữa."
+          },
+          {
+            "type": "image",
+            "file": "img_072.jpg",
+            "width": 314,
+            "height": 221,
+            "figureCode": "Hình 3.8",
+            "caption": "Hình ảnh siêu âm khối u mô mềm dưới da vùng vai trái kích thước 2,65 × 0,64 cm có vỏ bao rõ (lipoma)."
           }
         ]
       }
@@ -366,9 +394,7 @@ window.BOOK_CHAPTERS = [
             "width": 332,
             "height": 494,
             "figureCode": "Hình 4.1",
-            "caption": "Nguyên lý gây tê phồng (Tumescent) co mạch và phân tách khoang mỡ trước khi hút.",
-            "chapter": "4",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+            "caption": "Ảnh góc nghiêng trước khi thực hiện hút mỡ vùng dưới cằm (nọng cằm)."
           }
         ]
       },
@@ -420,9 +446,7 @@ window.BOOK_CHAPTERS = [
             "width": 332,
             "height": 494,
             "figureCode": "Hình 4.2",
-            "caption": "Biểu đồ nồng độ Lidocaine huyết tương đạt đỉnh muộn sau gây tê phồng Tumescent.",
-            "chapter": "4",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+            "caption": "Ảnh góc nghiêng sau hút mỡ tumescent vùng dưới cằm cho thấy đường viền hàm sắc nét hơn."
           }
         ]
       },
@@ -443,6 +467,86 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Vì nồng độ Lidocaine huyết tương đạt đỉnh sau 10–14 giờ (khi bệnh nhân đã về nhà), phải dặn kỹ người nhà theo dõi các dấu hiệu ngộ độc thuốc tê muộn như ù tai, nói nhịu hoặc lơ mơ."
+          },
+          {
+            "type": "image",
+            "file": "img_033.jpg",
+            "width": 333,
+            "height": 252,
+            "figureCode": "Hình 4.3",
+            "caption": "Thao tác kẹp véo đánh giá độ dày lớp mỡ dưới da (pinch test) và vạch mốc vùng bụng trước hút mỡ (A)."
+          },
+          {
+            "type": "image",
+            "file": "img_035.jpg",
+            "width": 333,
+            "height": 252,
+            "figureCode": "Hình 4.4",
+            "caption": "Hoàn thiện đường vẽ ranh giới giải phẫu vùng bụng trước khi gây tê phồng tumescent (B)."
+          },
+          {
+            "type": "image",
+            "file": "img_036.jpg",
+            "width": 333,
+            "height": 253,
+            "figureCode": "Hình 4.5",
+            "caption": "Vùng bụng trắng nhợt do co mạch sau bơm dung dịch gây tê phồng tumescent qua các lỗ rạch nhỏ."
+          },
+          {
+            "type": "image",
+            "file": "img_037.jpg",
+            "width": 333,
+            "height": 441,
+            "figureCode": "Hình 4.6",
+            "caption": "Tư thế nằm ngửa chuẩn hóa khi thực hiện hút mỡ vùng đùi ngoài hai bên (A)."
+          },
+          {
+            "type": "image",
+            "file": "img_038.jpg",
+            "width": 333,
+            "height": 441,
+            "figureCode": "Hình 4.7",
+            "caption": "Tư thế nằm nghiêng chuẩn hóa để tiếp cận vùng hông – đùi ngoài trong hút mỡ (B)."
+          },
+          {
+            "type": "image",
+            "file": "img_041.jpg",
+            "width": 332,
+            "height": 441,
+            "figureCode": "Hình 4.8",
+            "caption": "Tư thế nằm nghiêng kê gối đệm hỗ trợ tiếp cận vùng đùi trong và đùi sau (A)."
+          },
+          {
+            "type": "image",
+            "file": "img_042.jpg",
+            "width": 333,
+            "height": 253,
+            "figureCode": "Hình 4.9",
+            "caption": "Tư thế chân ếch (frog-leg) giúp bộc lộ tối ưu mặt trong đùi khi hút mỡ (B)."
+          },
+          {
+            "type": "image",
+            "file": "img_051.jpg",
+            "width": 332,
+            "height": 250,
+            "figureCode": "Hình 4.10",
+            "caption": "Băng thấm hút dịch tồn lưu ngay sau kết thúc thủ thuật hút mỡ tumescent (B)."
+          },
+          {
+            "type": "image",
+            "file": "img_052.jpg",
+            "width": 334,
+            "height": 252,
+            "figureCode": "Hình 4.11",
+            "caption": "Áo gen ép định hình vùng bụng – hông sau hút mỡ giúp giảm phù nề và tụ dịch (A)."
+          },
+          {
+            "type": "image",
+            "file": "img_061.jpg",
+            "width": 608,
+            "height": 458,
+            "figureCode": "Hình 4.12",
+            "caption": "Kết quả tạo hình đường nét vùng bụng – eo trước (trên) và sau hút mỡ tumescent (dưới)."
           }
         ]
       }
@@ -473,13 +577,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_041.jpg",
-            "width": 332,
-            "height": 441,
+            "file": "img_062.jpg",
+            "width": 439,
+            "height": 583,
             "figureCode": "Hình 5.1",
-            "caption": "So sánh cơ chế tác động của hút mỡ hỗ trợ rung (PAL), siêu âm (UAL) và laser (LAL).",
-            "chapter": "5",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+            "caption": "Cải thiện đường nét vùng dưới cằm và góc hàm trước (trên) và sau phân giải mỡ bằng laser (dưới)."
           }
         ]
       },
@@ -527,13 +629,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_042.jpg",
-            "width": 333,
-            "height": 253,
+            "file": "img_066.jpg",
+            "width": 507,
+            "height": 383,
             "figureCode": "Hình 5.2",
-            "caption": "Tiến trình đại thực bào dọn dẹp tế bào mỡ chết theo chương trình trong 8–12 tuần sau Cryolipolysis.",
-            "chapter": "5",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+            "caption": "Đưa cannula laser phân giải mỡ vào mô dưới da kèm theo dõi nhiệt độ bề mặt bằng nhiệt kế hồng ngoại."
           }
         ]
       },
@@ -554,6 +654,22 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "info",
             "text": "Các phương pháp giảm mỡ không xâm lấn phù hợp nhất cho người có cân nặng ổn định với lớp mỡ thừa khu trú nhẹ–vừa (độ dày kẹp mỡ ≥ 2–2,5 cm), KHÔNG phải là phương pháp giảm cân cho người béo phì."
+          },
+          {
+            "type": "image",
+            "file": "img_067.jpg",
+            "width": 508,
+            "height": 383,
+            "figureCode": "Hình 5.3",
+            "caption": "Hệ thống máy laser phân giải mỡ đa bước sóng (Smartlipo TriPlex) sử dụng trong tạo hình cơ thể."
+          },
+          {
+            "type": "image",
+            "file": "img_071.jpg",
+            "width": 632,
+            "height": 284,
+            "figureCode": "Hình 5.4",
+            "caption": "Cải thiện vùng nọng cằm trên góc nhìn nghiêng trước (trái) và sau điều trị phân giải mỡ bằng laser (phải)."
           }
         ]
       }
@@ -581,16 +697,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Deoxycholic acid tinh khiết (ATX-101) đã được FDA phê duyệt chính thức cho điều trị mỡ dưới cằm (nọng cằm)."
-          },
-          {
-            "type": "image",
-            "file": "img_051.jpg",
-            "width": 332,
-            "height": 250,
-            "figureCode": "Hình 6.1",
-            "caption": "Cơ chế phá vỡ màng tế bào mỡ và đáp ứng viêm dọn dẹp lipid sau tiêm Deoxycholic acid.",
-            "chapter": "6",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
           }
         ]
       },
@@ -635,16 +741,6 @@ window.BOOK_CHAPTERS = [
                 "Tổn thương nhánh bờ hàm dưới dây VII gây méo miệng tạm thời"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_052.jpg",
-            "width": 334,
-            "height": 252,
-            "figureCode": "Hình 6.2",
-            "caption": "Sơ đồ lưới tiêm vùng mỡ dưới cằm và vùng an toàn tránh nhánh bờ hàm dưới dây VII.",
-            "chapter": "6",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
           }
         ]
       },
@@ -695,13 +791,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_061.jpg",
-            "width": 608,
-            "height": 458,
+            "file": "img_081.jpg",
+            "width": 599,
+            "height": 389,
             "figureCode": "Hình 7.1",
-            "caption": "Ba bước lấy mỡ, tinh lọc và cấy vi giọt đa mặt phẳng trong cấy ghép mỡ tự thân.",
-            "chapter": "7",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+            "caption": "Phân tích tỷ lệ 1/3 dọc và 1/5 ngang khuôn mặt trước khi lập kế hoạch cấy ghép mỡ tự thân."
           }
         ]
       },
@@ -749,13 +843,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_062.jpg",
-            "width": 439,
-            "height": 583,
+            "file": "img_082.jpg",
+            "width": 382,
+            "height": 513,
             "figureCode": "Hình 7.2",
-            "caption": "So sánh chỉ định giữa cấy ghép mỡ tự thân và chất làm đầy HA trong trẻ hóa.",
-            "chapter": "7",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+            "caption": "Đánh giá đường thẳng thẩm mỹ trên góc nhìn nghiêng làm mốc định hướng bù thể tích khuôn mặt."
           }
         ]
       },
@@ -776,6 +868,30 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Không bao giờ bơm mỡ thành một khối lớn (bolus) ở giữa mô mềm vì phần lõi trung tâm không nhận được oxy khuếch tán sẽ hoại tử, hóa dầu và tạo nang dầu (oil cyst) hoặc vôi hóa."
+          },
+          {
+            "type": "image",
+            "file": "img_085.jpg",
+            "width": 527,
+            "height": 354,
+            "figureCode": "Hình 7.3",
+            "caption": "So sánh mô mỡ trước ly tâm (lẫn dịch/máu, trái) và sau ly tâm tinh lọc (cô đặc vàng đều, phải)."
+          },
+          {
+            "type": "image",
+            "file": "img_091.jpg",
+            "width": 682,
+            "height": 242,
+            "figureCode": "Hình 7.4",
+            "caption": "Theo dõi kết quả cấy ghép mỡ tự thân vùng mặt: trước điều trị (A), giai đoạn sớm (B) và ổn định lâu dài (C)."
+          },
+          {
+            "type": "image",
+            "file": "img_092.jpg",
+            "width": 384,
+            "height": 290,
+            "figureCode": "Hình 7.5",
+            "caption": "Kỹ thuật đưa cannula cong cấy ghép mỡ tự thân theo phương pháp FAMI vùng tầng giữa mặt."
           }
         ]
       }
@@ -803,16 +919,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Khi các tiểu thùy mỡ phì đại đẩy lên trong lúc các dải vách sợi (fibrous septae) không co giãn kéo bề mặt da xuống, bề mặt sẽ xuất hiện các vết lõm đặc trưng ở đùi sau và mông."
-          },
-          {
-            "type": "image",
-            "file": "img_071.jpg",
-            "width": 632,
-            "height": 284,
-            "figureCode": "Hình 8.1",
-            "caption": "Cơ chế tương tác giữa vách xơ kéo dính và tiểu thùy mỡ phình lên tạo vết lõm cellulite.",
-            "chapter": "8",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
           }
         ]
       },
@@ -857,16 +963,6 @@ window.BOOK_CHAPTERS = [
                 "Rất hữu ích khi cellulite đi kèm da chùng nhão vùng mông – đùi"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_072.jpg",
-            "width": 314,
-            "height": 221,
-            "figureCode": "Hình 8.2",
-            "caption": "Kỹ thuật cắt đứt dải xơ vách liên tiểu thùy giải phóng các vết lõm cellulite.",
-            "chapter": "8",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
           }
         ]
       },
@@ -914,16 +1010,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Ứng dụng đang phát triển gồm hỗ trợ sống sót mảnh mỡ ghép (CAL - cell-assisted lipotransfer), làm lành vết thương mạn tính và điều trị sẹo xơ."
-          },
-          {
-            "type": "image",
-            "file": "img_081.jpg",
-            "width": 599,
-            "height": 389,
-            "figureCode": "Hình 9.1",
-            "caption": "Quy trình phân tách phân đoạn nền mạch máu (SVF) và tế bào gốc mô mỡ.",
-            "chapter": "9",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
           }
         ]
       },
@@ -968,16 +1054,6 @@ window.BOOK_CHAPTERS = [
                 "Tiềm năng lớn trong điều trị rối loạn chuyển hóa & béo phì"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_082.jpg",
-            "width": 382,
-            "height": 513,
-            "figureCode": "Hình 9.2",
-            "caption": "Ứng dụng giàn giáo sinh học 3D và yếu tố tăng trưởng trong tái tạo mô mỡ.",
-            "chapter": "9",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
           }
         ]
       },
@@ -1028,13 +1104,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_091.jpg",
-            "width": 682,
-            "height": 242,
+            "file": "img_068.jpg",
+            "width": 507,
+            "height": 230,
             "figureCode": "Hình 10.1",
-            "caption": "Kết hợp dinh dưỡng cân bằng và tập luyện kháng lực duy trì đường nét cơ thể sau thủ thuật.",
-            "chapter": "10",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
+            "caption": "Phổ các phương pháp tạo hình cơ thể từ ít xâm lấn (laser, RF, mesotherapy) đến phẫu thuật (hút mỡ, căng da bụng)."
           }
         ]
       },
@@ -1079,16 +1153,6 @@ window.BOOK_CHAPTERS = [
                 "Đảm bảo an toàn tính mạng tối đa tại phòng thủ thuật"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_092.jpg",
-            "width": 384,
-            "height": 290,
-            "figureCode": "Hình 10.2",
-            "caption": "Quy trình lưu trữ hồ sơ chuẩn hóa và bảng kiểm an toàn trong thủ thuật tạo hình cơ thể.",
-            "chapter": "10",
-            "source": "Rối loạn Mô mỡ & Cellulite — David J. Goldberg"
           }
         ]
       },

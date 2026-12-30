@@ -1,30 +1,31 @@
 window.IMAGE_QUIZ_DATA = [
   {
     "id": "spot_1",
-    "chapter": "1",
+    "chapter": 1,
     "imageFile": "img_001.jpg",
-    "originalFigureCode": "Hình 1.1",
-    "pageRef": "tr.3",
+    "originalFigureCode": "Hình 1.2",
+    "pageRef": "Ch.1",
     "clinicalStem": "Sơ đồ giải phẫu mặt cắt đứng của da với thang đo độ sâu từ 0 mm đến hơn 4 mm.",
-    "question": "Các chữ viết tắt E, SD, DD và H trên sơ đồ tương ứng với bốn tầng giải phẫu nào theo thứ tự từ nông vào sâu?",
-    "morphologicalClues": "Thang đo mm ở rìa phải đi qua từng lớp mô: E (0–1 mm), SD (1–2 mm), DD (2–4 mm) và H (> 4 mm).",
+    "question": "Theo dược động học của mesotherapy cổ điển trên sơ đồ phân tầng độ sâu da, vì sao tiêm nông (1–2 mm) lại giúp thuốc phát huy tác dụng tại chỗ kéo dài hơn?",
+    "morphologicalClues": "Sơ đồ cắt ngang các tầng da với thước đo độ sâu từ 0 đến 4 mm.",
     "options": [
-      "Thượng bì (Epidermis) → Trung bì nông (Superficial dermis) → Trung bì sâu (Deep dermis) → Mô dưới da (Hypodermis)",
-      "Tuyến mồ hôi → Sụn → Xương → Biểu bì",
-      "Lớp sừng → Mạch bạch huyết → Cơ bám da cổ → Xương hàm",
-      "Màng xương → Cơ vân → Trung bì → Lớp sừng"
+      "Ít mạch máu lớn nên hấp thu toàn thân chậm",
+      "Tầng nông chứa nhiều động mạch chủ phân nhánh",
+      "Thuốc được chuyển hóa ngay tại tủy xương",
+      "Áp lực mô dưới da đẩy thuốc vào tĩnh mạch nhanh"
     ],
     "correctIndex": 0,
-    "explanation": "Phân tầng độ sâu da là cơ sở quyết định góc kim và chiều dài kim trong mọi kỹ thuật mesotherapy.",
+    "explanation": "Lớp thượng bì không có mạch máu và trung bì nông có mạng mao mạch nhỏ nên thuốc lưu giữ tại chỗ lâu hơn, tạo hiệu quả 'kho dự trữ vi lượng' (micro-depot).",
     "followUpQuestion": "Kỹ thuật tạo sẩn (papule) thường đặt thuốc ở độ sâu nào trên sơ đồ này?",
-    "followUpAnswer": "Khoảng 1–2 mm ở ranh giới giữa thượng bì và trung bì nông (SD)."
+    "followUpAnswer": "Khoảng 1–2 mm ở ranh giới giữa thượng bì và trung bì nông (SD).",
+    "correctAnswer": "Ít mạch máu lớn nên hấp thu toàn thân chậm"
   },
   {
     "id": "spot_2",
-    "chapter": "4",
-    "imageFile": "img_077.jpg",
-    "originalFigureCode": "Hình 5.1",
-    "pageRef": "tr.35",
+    "chapter": 4,
+    "imageFile": "img_011.jpg",
+    "originalFigureCode": "Hình 4.1",
+    "pageRef": "Ch.4",
     "clinicalStem": "Hình ảnh lâm sàng thiết bị hỗ trợ tiêm mesotherapy tự động đang được sử dụng trên vùng da điều trị.",
     "question": "Ưu điểm lâm sàng lớn nhất của súng tiêm điện tử (mesogun) so với tiêm tay hoàn toàn khi điều trị diện rộng là gì?",
     "morphologicalClues": "Thiết bị cầm tay gắn bơm tiêm có bộ điều chỉnh cơ học – điện tử kiểm soát hành trình kim.",
@@ -35,176 +36,186 @@ window.IMAGE_QUIZ_DATA = [
       "Tự động chẩn đoán ung thư da"
     ],
     "correctIndex": 1,
-    "explanation": "Mesogun giúp thao tác đồng đều trên diện rộng (như cellulite hoặc da đầu) và giảm cảm giác đau do tốc độ đâm kim nhanh."
+    "explanation": "Mesogun giúp thao tác đồng đều trên diện rộng (như cellulite hoặc da đầu) và giảm cảm giác đau do tốc độ đâm kim nhanh.",
+    "correctAnswer": "Chuẩn hóa chính xác độ sâu xâm nhập, thể tích từng giọt thuốc và tốc độ đâm kim nhanh giúp giảm đau"
   },
   {
     "id": "spot_3",
-    "chapter": "4",
-    "imageFile": "img_078.jpg",
-    "originalFigureCode": "Hình 5.2",
-    "pageRef": "tr.36",
+    "chapter": 4,
+    "imageFile": "img_012.jpg",
+    "originalFigureCode": "Hình 4.2",
+    "pageRef": "Ch.4",
     "clinicalStem": "Hình ảnh cận cảnh loại kim tiêm đặc trưng trong thực hành mesotherapy cổ điển.",
     "question": "Chiều dài tiêu chuẩn của kim Lebel kinh điển dùng cho tiêm lớp trung bì được minh họa là bao nhiêu?",
     "morphologicalClues": "Kim ngắn mảnh gắn đốc nhựa tiêu chuẩn, thiết kế giới hạn độ đâm sâu.",
     "options": [
       "25 mm",
-      "4 mm",
       "50 mm",
+      "4 mm",
       "18 mm"
     ],
-    "correctIndex": 1,
-    "explanation": "Kim Lebel dài 4 mm giúp bác sĩ dễ dàng giữ độ sâu nông 1–4 mm trong trung bì mà không đâm quá sâu vào lớp mỡ."
+    "correctIndex": 2,
+    "explanation": "Kim Lebel dài 4 mm giúp bác sĩ dễ dàng giữ độ sâu nông 1–4 mm trong trung bì mà không đâm quá sâu vào lớp mỡ.",
+    "correctAnswer": "4 mm"
   },
   {
     "id": "spot_4",
-    "chapter": "4",
-    "imageFile": "img_079.jpg",
-    "originalFigureCode": "Hình 5.3",
-    "pageRef": "tr.36",
-    "clinicalStem": "Quan sát ảnh bác sĩ Michel Pistor thao tác với súng tiêm Pistormatic cầm tay.",
-    "question": "Ưu điểm thực hành chính của thiết bị tiêm mesotherapy cơ học/điện tử (mesogun) so với tiêm tay là gì?",
-    "morphologicalClues": "Thiết bị súng tiêm hỗ trợ kiểm soát nhịp bắn, độ sâu và lượng thuốc mỗi nhát.",
+    "chapter": 4,
+    "imageFile": "img_016.jpg",
+    "originalFigureCode": "Hình 4.4",
+    "pageRef": "Ch.4",
+    "clinicalStem": "Bác sĩ thực hiện kỹ thuật tiêm trong thượng bì (IED) bằng bơm tiêm tay trên vùng má bệnh nhân nữ.",
+    "question": "Kỹ thuật tiêm trong thượng bì (IED) như hình mang lại ưu điểm thực hành nổi bật nào khi trẻ hóa vùng da mặt nhạy cảm?",
+    "morphologicalClues": "Mũi kim ngắn đặt góc rất nông trượt sát bề mặt da vùng mặt.",
     "options": [
-      "Kiểm soát đồng đều độ sâu, thể tích mỗi điểm tiêm và giảm đau nhờ tốc độ kim nhanh",
-      "Không bao giờ gây bầm tím sau điều trị",
-      "Thay thế hoàn toàn yêu cầu vô khuẩn da",
-      "Cho phép tiêm thẳng vào lòng động mạch lớn"
+      "Đưa thuốc trực tiếp vào khoang khớp thái dương hàm",
+      "Phá hủy hoàn toàn lớp mỡ dưới da vùng má",
+      "Thay thế phẫu thuật căng da mặt toàn phần",
+      "Không chảy máu, ít đau và không để lại vết bầm"
     ],
-    "correctIndex": 0,
-    "explanation": "Súng tiêm mesotherapy cơ học/điện tử (mesogun) giúp kiểm soát đồng đều độ sâu, thể tích thuốc mỗi nhát và tăng tốc độ kim để giảm cảm giác đau cho bệnh nhân."
+    "correctIndex": 3,
+    "explanation": "Kỹ thuật tiêm trong thượng bì (IED) đi kim rất nông song song bề mặt da, không chạm mạch máu trung bì nên hầu như không đau và không bầm tím.",
+    "correctAnswer": "Không chảy máu, ít đau và không để lại vết bầm"
   },
   {
     "id": "spot_5",
-    "chapter": "4",
+    "chapter": 8,
     "imageFile": "img_080.jpg",
-    "originalFigureCode": "Hình 5.7",
-    "pageRef": "tr.38",
-    "clinicalStem": "Quan sát bệnh nhân đứng được đánh dấu các đường đồng tâm trên vùng đùi trước thủ thuật.",
-    "question": "Vì sao bắt buộc phải đánh dấu vùng mỡ/cellulite khi bệnh nhân ở tư thế đứng?",
-    "morphologicalClues": "Các đường khoanh vùng đồng tâm vẽ trên bề mặt đùi ở tư thế chịu trọng lực.",
+    "originalFigureCode": "Hình 8.3",
+    "pageRef": "Ch.8",
+    "clinicalStem": "Bệnh nhân nữ 42 tuổi thực hiện liệu trình Mesoglow trẻ hóa da mặt bằng kim 30G.",
+    "question": "Khi thực hiện kỹ thuật tiêm điểm nông (Mesoglow) vùng mặt như hình, hoạt chất nền tảng nào đóng vai trò cấp ẩm tỏa đều và cải thiện độ căng bóng da?",
+    "morphologicalClues": "Bàn tay cầm bơm tiêm 3 mL gắn kim nhỏ 30G tiêm các giọt vi lượng trên vùng da mặt.",
     "options": [
-      "Trọng lực khi đứng bộc lộ chính xác ranh giới khối mỡ và điểm lõm cellulite, khác với khi nằm",
-      "Vì mực đánh dấu không bám khi bệnh nhân nằm",
-      "Để bệnh nhân đỡ mỏi chân trong lúc gây mê toàn thân",
-      "Chỉ để chụp ảnh quảng cáo cho đẹp"
+      "Axit hyaluronic không liên kết chéo",
+      "Natri deoxycholate nồng độ cao 5%",
+      "Dung dịch cồn tuyệt đối sát khuẩn",
+      "Silicone lỏng công nghiệp"
     ],
     "correctIndex": 0,
-    "explanation": "Đánh dấu vùng mỡ/cellulite ở tư thế đứng rất quan trọng vì trọng lực làm bộc lộ chính xác ranh giới khối mỡ và các điểm lõm cellulite thực tế."
+    "explanation": "HA không liên kết chéo (non-crosslinked) hút nước mạnh giúp phục hồi độ ẩm và độ đàn hồi lớp trung bì nông mà không tạo khối cứng.",
+    "correctAnswer": "Axit hyaluronic không liên kết chéo"
   },
   {
     "id": "spot_6",
-    "chapter": "4",
+    "chapter": 8,
     "imageFile": "img_081.jpg",
-    "originalFigureCode": "Hình 5.8",
-    "pageRef": "tr.39",
-    "clinicalStem": "Quan sát ảnh nghiêng vùng bụng trước điều trị tiêm hủy mỡ/mesotherapy tạo đường nét.",
-    "question": "Đánh giá lớp mỡ dưới da bằng nghiệm pháp nào trước khi quyết định độ sâu tiêm?",
-    "morphologicalClues": "Hình ảnh nhìn nghiêng đánh giá độ dày mô mỡ vùng bụng dưới và hông.",
+    "originalFigureCode": "Hình 8.4",
+    "pageRef": "Ch.8",
+    "clinicalStem": "Bệnh nhân nữ sau khi hoàn tất buổi tiêm trẻ hóa Mesoglow vùng mặt.",
+    "question": "Để duy trì hàng rào biểu bì phục hồi ổn định giữa các buổi tiêm Mesoglow vùng mặt như hình, khoảng cách giãn cách khuyến cáo giữa hai buổi thường là bao lâu?",
+    "morphologicalClues": "Khuôn mặt bệnh nhân ngay sau liệu trình Mesoglow với các nốt sẩn nhỏ hơi ửng đỏ vùng trán.",
     "options": [
-      "Gõ phản xạ gân gót hai bên",
-      "Đo huyết áp hai tay cùng lúc",
-      "Soi đèn Wood tìm nấm da",
-      "Nghiệm pháp véo da (pinch test) để xác định độ dày mô mỡ và tránh tiêm quá nông hay quá sâu"
+      "Mỗi ngày một lần liên tục 30 ngày",
+      "Khoảng 1–2 tuần mỗi buổi",
+      "Mỗi 5 năm một lần duy nhất",
+      "Cách nhau 2 giờ trong cùng một ngày"
     ],
-    "correctIndex": 3,
-    "explanation": "Nghiệm pháp véo da (pinch test) giúp ước lượng chính xác độ dày lớp mỡ dưới da để chọn kim và độ sâu tiêm an toàn."
+    "correctIndex": 1,
+    "explanation": "Khoảng cách 1–2 tuần giúp biểu bì phục hồi hoàn toàn sau các vi điểm tiêm và tối ưu hóa quá trình tăng sinh nguyên bào sợi.",
+    "correctAnswer": "Khoảng 1–2 tuần mỗi buổi"
   },
   {
     "id": "spot_7",
-    "chapter": "6",
-    "imageFile": "img_120.jpg",
-    "originalFigureCode": "Hình 7.6",
-    "pageRef": "tr.55",
-    "clinicalStem": "Ảnh đối chiếu trước và sau điều trị tạo hình cơ thể không phẫu thuật (NSBC) ở vùng mông – đùi và vùng bụng.",
+    "chapter": 6,
+    "imageFile": "img_026.jpg",
+    "originalFigureCode": "Hình 6.2",
+    "pageRef": "Ch.6",
+    "clinicalStem": "Bệnh nhân nữ sau liệu trình tạo hình cơ thể không phẫu thuật (NSBC) vùng bụng – hông.",
     "question": "Phương pháp tiêm nào được sử dụng để đạt sự thu gọn túi mỡ khu trú và phẳng mịn đường nét như trong hình?",
-    "morphologicalClues": "So sánh hai góc chụp sau lưng và nghiêng bụng cho thấy giảm rõ độ nhô túi mỡ bụng dưới và hông.",
+    "morphologicalClues": "Ảnh chụp nghiêng thân mình cho thấy đường nét vùng bụng gọn gàng.",
     "options": [
       "Tiêm botulinum toxin vào cơ thẳng bụng",
-      "Tiêm từng điểm sâu (PPP) dung dịch phân giải mỡ vào lớp mỡ dưới da theo ô lưới 1–2 cm",
       "Tiêm thượng bì IED bằng vitamin C",
+      "Tiêm từng điểm sâu (PPP) dung dịch phân giải mỡ vào lớp mỡ dưới da theo ô lưới 1–2 cm",
       "Bôi kem dưỡng ẩm thông thường"
     ],
-    "correctIndex": 1,
-    "explanation": "Kỹ thuật tiêm từng điểm sâu theo ô lưới đưa hoạt chất tan mỡ vào đúng lớp mỡ cục bộ mà không cần phẫu thuật hút mỡ."
+    "correctIndex": 2,
+    "explanation": "Kỹ thuật tiêm từng điểm sâu theo ô lưới đưa hoạt chất tan mỡ vào đúng lớp mỡ cục bộ mà không cần phẫu thuật hút mỡ.",
+    "correctAnswer": "Tiêm từng điểm sâu (PPP) dung dịch phân giải mỡ vào lớp mỡ dưới da theo ô lưới 1–2 cm"
   },
   {
     "id": "spot_8",
-    "chapter": "10",
-    "imageFile": "img_122.jpg",
-    "originalFigureCode": "Hình 7.8",
-    "pageRef": "tr.58",
-    "clinicalStem": "Hình ảnh lâm sàng biến chứng da sau tiêm mesotherapy (A và B).",
-    "question": "Tổn thương nốt viêm đỏ, áp-xe lạnh xuất hiện muộn kéo dài như ở hình B thường gợi ý tác nhân nhiễm trùng đặc hiệu nào?",
-    "morphologicalClues": "Nhiều nốt sẩn viêm thâm nhiễm thành cụm tại các điểm tiêm trước đó, tiến triển dai dẳng.",
+    "chapter": 10,
+    "imageFile": "img_031.jpg",
+    "originalFigureCode": "Hình 10.1",
+    "pageRef": "Ch.10",
+    "clinicalStem": "Bệnh nhân xuất hiện mảng bầm tím khu trú vùng bụng dưới vài ngày sau buổi tiêm mesotherapy.",
+    "question": "Tổn thương bầm tím khu trú như hình là biến chứng tại chỗ thường gặp sau tiêm mesotherapy; biện pháp nào giúp giảm thiểu nguy cơ này?",
+    "morphologicalClues": "Ảnh chụp vùng bụng dưới cho thấy các vết bầm tím khu trú rải rác quanh rốn.",
     "options": [
-      "Dị ứng phấn hoa",
-      "Nhiễm nấm men Candida bề mặt",
-      "Nhiễm vi khuẩn Mycobacterium không điển hình (M. chelonae / M. abscessus) do mất vô khuẩn",
-      "Bỏng nắng thông thường"
+      "Dùng kháng sinh đường tĩnh mạch phổ rộng ngay lập tức",
+      "Tiêm nhanh với kim cỡ lớn 18G vào mạch máu dưới da",
+      "Xoa bóp mạnh ngay tại vết bầm để làm tan máu tụ",
+      "Ngừng thuốc chống đông/NSAID trước tiêm nếu được và chườm lạnh"
     ],
-    "correctIndex": 2,
-    "explanation": "Mycobacterium không điển hình là biến chứng nhiễm trùng nặng nhất của mesotherapy khi không đảm bảo vô khuẩn dụng cụ hoặc nguồn thuốc."
+    "correctIndex": 3,
+    "explanation": "Bầm tím là biến chứng nhẹ thường gặp do chạm mao mạch; phòng ngừa bằng cách tránh aspirin/NSAIDs/vitamin E trước tiêm nếu an toàn, dùng kim nhỏ sắc và chườm lạnh nhẹ.",
+    "correctAnswer": "Ngừng thuốc chống đông/NSAID trước tiêm nếu được và chườm lạnh"
   },
   {
     "id": "spot_9",
-    "chapter": "7",
-    "imageFile": "img_002.jpg",
-    "originalFigureCode": "Hình 8.2",
-    "pageRef": "tr.66",
-    "clinicalStem": "Quan sát vùng mặt bệnh nhân lớn tuổi có rãnh mũi má sâu và bọng mắt dưới.",
-    "question": "Khi áp dụng mesotherapy trẻ hóa mặt (mesolift) ở vùng quanh mắt mỏng, kỹ thuật nào an toàn hơn?",
+    "chapter": 7,
+    "imageFile": "img_039.jpg",
+    "originalFigureCode": "Hình 7.1",
+    "pageRef": "Ch.7",
+    "clinicalStem": "Bệnh nhân có bọng mỡ mi dưới nổi rõ như hình được cân nhắc điều trị nội khoa quanh mắt.",
+    "question": "Khi cân nhắc tiêm vi liều tan mỡ PPC vào bọng mỡ mi dưới như hình, yêu cầu kỹ thuật quan trọng nhất để tránh biến chứng vùng mắt là gì?",
     "morphologicalClues": "Da mi dưới rất mỏng, dễ lộ nốt sẩn và bầm tím nếu tiêm quá sâu hoặc quá nhiều.",
     "options": [
-      "Tiêm kim 18G trực tiếp vào túi mỡ hốc mắt",
-      "Tiêm bolus sâu sát màng xương số lượng lớn 5 mL mỗi bên",
-      "Dùng dung dịch phosphatidylcholine (PPC) nồng độ cao để hủy mỡ mi dưới",
-      "Tiêm vi điểm nông trong trung bì với thể tích rất nhỏ và tránh đè ép mạnh"
+      "Tiêm đúng túi mỡ với thể tích rất nhỏ, tránh lan hốc mắt",
+      "Tiêm liều cao trực tiếp vào cơ nâng mi trên",
+      "Sử dụng kim dài 13 mm đâm sâu qua sụn mi",
+      "Trộn thêm cồn tuyệt đối để tăng tốc độ tiêu mỡ"
     ],
-    "correctIndex": 3,
-    "explanation": "Vùng da quanh mắt rất mỏng; kỹ thuật tiêm vi điểm nông trong trung bì với thể tích rất nhỏ giúp tránh lộ sẩn và hạn chế bầm tím."
+    "correctIndex": 0,
+    "explanation": "Vùng mi dưới có giải phẫu mỏng và gần nhãn cầu; tiêm tan mỡ phải dùng liều cực nhỏ (micro-dose) đặt chính xác trong túi mỡ để tránh phù nề kéo dài hoặc tổn thương mô quanh mắt.",
+    "correctAnswer": "Tiêm đúng túi mỡ với thể tích rất nhỏ, tránh lan hốc mắt"
   },
   {
     "id": "spot_10",
-    "chapter": "2",
-    "imageFile": "img_011.jpg",
-    "originalFigureCode": "Hình 10.1",
-    "pageRef": "tr.86",
+    "chapter": 2,
+    "imageFile": "img_006.jpg",
+    "originalFigureCode": "Hình 2.5",
+    "pageRef": "Ch.2",
     "clinicalStem": "Ảnh chụp lâm sàng mặt ngoài vùng đùi và mông của bệnh nhân nữ ở tư thế đứng.",
     "question": "Hình ảnh bề mặt da lồi lõm dạng 'nệm' hoặc 'vỏ cam' rõ rệt khi đứng này biểu hiện tình trạng nào?",
     "morphologicalClues": "Nhiều vết lõm phân bố khắp vùng đùi sau và mông dưới do vách xơ kéo tụt da.",
     "options": [
-      "Cellulite giai đoạn tiến triển (mức độ trung bình – nặng)",
       "Sẹo lồi phì đại",
+      "Cellulite giai đoạn tiến triển (mức độ trung bình – nặng)",
       "Bạch biến",
       "Mề đay cấp tính"
     ],
-    "correctIndex": 0,
-    "explanation": "Phì đại tiểu thùy mỡ kết hợp ứ trệ dịch và xơ hóa vách sợi thẳng đứng tạo hình ảnh vỏ cam điển hình."
+    "correctIndex": 1,
+    "explanation": "Phì đại tiểu thùy mỡ kết hợp ứ trệ dịch và xơ hóa vách sợi thẳng đứng tạo hình ảnh vỏ cam điển hình.",
+    "correctAnswer": "Cellulite giai đoạn tiến triển (mức độ trung bình – nặng)"
   },
   {
     "id": "spot_11",
-    "chapter": "9",
-    "imageFile": "img_003.jpg",
-    "originalFigureCode": "Hình 12.2",
-    "pageRef": "tr.114",
-    "clinicalStem": "Sơ đồ cấu trúc giải phẫu vi thể của thân sợi tóc ở mức độ siêu cấu trúc.",
-    "question": "Lớp nào của thân sợi tóc chứa các hạt sắc tố melanin (melanosomes) và các bó sợi keratin quyết định độ chắc khỏe của tóc?",
-    "morphologicalClues": "Sơ đồ phóng đại từ ngoài vào trong gồm: Cuticle (biểu bì), Cortex (vỏ sợi) và Medulla (tủy).",
+    "chapter": 9,
+    "imageFile": "img_087.jpg",
+    "originalFigureCode": "Hình 9.1",
+    "pageRef": "Ch.9",
+    "clinicalStem": "Sơ đồ cắt ngang giải phẫu da và nang lông với các lớp biểu bì, trung bì và cấu trúc nang tóc.",
+    "question": "Khi tiêm mesotherapy vùng da đầu qua cấu trúc nang lông như sơ đồ giải phẫu này, mục tiêu đưa dưỡng chất tới vùng nhú bì nhằm tác động lên giai đoạn nào của chu kỳ tóc?",
+    "morphologicalClues": "Sơ đồ cắt ngang giải phẫu da hiển thị cấu trúc biểu bì, trung bì và nang lông xuyên sâu xuống hạ bì.",
     "options": [
-      "Tủy tóc (Medulla)",
-      "Lớp vỏ sợi tóc (Cortex)",
-      "Lớp biểu bì ngoài (Cuticle)",
-      "Màng đáy thượng bì"
+      "Phá hủy vĩnh viễn tế bào sắc tố melanin ở vỏ tóc",
+      "Thúc đẩy nang tóc chuyển nhanh sang giai đoạn thoái triển",
+      "Kéo dài giai đoạn mọc (anagen) và giảm thu nhỏ nang tóc",
+      "Làm tắc nghẽn hoàn toàn tuyến bã quanh nang lông"
     ],
-    "correctIndex": 1,
-    "explanation": "Lớp vỏ (cortex) chiếm khối lượng chính của sợi tóc, chứa các bó macrofibrilla keratin và hạt sắc tố melanosomes."
+    "correctIndex": 2,
+    "explanation": "Mesotherapy vùng da đầu cung cấp vi chất và chất giãn mạch quanh nhú bì giúp kéo dài pha anagen, cải thiện tuần hoàn vi mạch và hạn chế teo nhỏ nang tóc.",
+    "correctAnswer": "Kéo dài giai đoạn mọc (anagen) và giảm thu nhỏ nang tóc"
   },
   {
     "id": "spot_12",
-    "chapter": "7",
-    "imageFile": "img_004.jpg",
-    "originalFigureCode": "Hình 8.5",
-    "pageRef": "tr.72",
+    "chapter": 7,
+    "imageFile": "img_037.jpg",
+    "originalFigureCode": "Hình 7.2",
+    "pageRef": "Ch.7",
     "clinicalStem": "Ảnh trước và sau 3 tháng điều trị vùng nọng cằm và đường viền hàm dưới ở bệnh nhân có tích tụ mỡ dưới cằm.",
     "question": "Khi tiêm tan mỡ vùng dưới cằm, kim tiêm cần đặt vào mặt phẳng giải phẫu nào để an toàn và hiệu quả?",
     "morphologicalClues": "Góc nghiêng hàm – cổ sắc nét hơn rõ rệt sau 3 tháng nhờ tiêu giảm túi mỡ dưới cằm.",
@@ -215,24 +226,26 @@ window.IMAGE_QUIZ_DATA = [
       "Lớp mỡ dưới da trước cơ bám da cổ (preplatysmal fat), tránh đường đi nhánh bờ hàm dưới dây VII"
     ],
     "correctIndex": 3,
-    "explanation": "Tiêm đúng lớp mỡ trước cơ bám da cổ giúp thu gọn nọng cằm an toàn mà không ảnh hưởng cơ sâu hay thần kinh vận động."
+    "explanation": "Tiêm đúng lớp mỡ trước cơ bám da cổ giúp thu gọn nọng cằm an toàn mà không ảnh hưởng cơ sâu hay thần kinh vận động.",
+    "correctAnswer": "Lớp mỡ dưới da trước cơ bám da cổ (preplatysmal fat), tránh đường đi nhánh bờ hàm dưới dây VII"
   },
   {
     "id": "spot_13",
-    "chapter": "8",
-    "imageFile": "img_005.jpg",
-    "originalFigureCode": "Hình 11.1",
-    "pageRef": "tr.102",
-    "clinicalStem": "Hình ảnh lâm sàng đánh giá vùng da mặt – cổ trước và sau liệu trình trẻ hóa da bề mặt bằng Mesolift.",
-    "question": "Hoạt chất nền tảng nào trong công thức Mesolift giúp cấp ẩm tỏa đều, tăng độ căng bóng mà không làm thay đổi cấu trúc khối khuôn mặt?",
-    "morphologicalClues": "Bề mặt da mịn màng, sáng hơn và giảm các nếp nhăn mảnh nông.",
+    "chapter": 8,
+    "imageFile": "img_066.jpg",
+    "originalFigureCode": "Hình 8.1",
+    "pageRef": "Ch.8",
+    "clinicalStem": "Bệnh nhân nữ thăm khám đánh giá vùng đùi trước trong liệu trình điều trị cellulite.",
+    "question": "Trong phác đồ điều trị cellulite vùng đùi như hình, cơ chế giải phẫu nào giải thích vì sao cellulite gặp chủ yếu ở nữ giới?",
+    "morphologicalClues": "Ảnh chụp vùng đùi trước với bề mặt da tương đối mịn.",
     "options": [
-      "Silicon công nghiệp",
-      "Natri deoxycholate nồng độ cao",
-      "Axit hyaluronic (HA) không liên kết chéo phối hợp đa vitamin và acid amin",
-      "PMMA vĩnh viễn"
+      "Vách sợi mô dưới da xếp vuông góc bề mặt da",
+      "Nữ giới không có lớp thượng bì bảo vệ",
+      "Mô mỡ vùng đùi hoàn toàn không có mạch máu",
+      "Cơ tứ đầu đùi nối thẳng vào lớp sừng"
     ],
-    "correctIndex": 2,
-    "explanation": "HA tự do không liên kết chéo ngậm nước ở trung bì nông, cải thiện độ ẩm và độ đàn hồi mà không tạo khối cứng."
+    "correctIndex": 0,
+    "explanation": "Ở nữ giới, các vách sợi liên kết xếp thẳng đứng vuông góc với da nên khi tiểu thùy mỡ phì đại sẽ đẩy lồi lên tạo bề mặt sần vỏ cam.",
+    "correctAnswer": "Vách sợi mô dưới da xếp vuông góc bề mặt da"
   }
 ];

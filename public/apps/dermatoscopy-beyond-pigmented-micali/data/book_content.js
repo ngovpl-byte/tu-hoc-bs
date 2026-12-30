@@ -127,7 +127,7 @@ window.BOOK_CHAPTERS = [
           {
             "type": "callout",
             "style": "warning",
-            "text": "Cảnh báo thao tác: Khi đánh giá bệnh lý mạch máu (vảy nến, mề đay, dị dạng tĩnh mạch, u hạt sinh mủ) bằng soi da tiếp xúc, tuyệt đối tránh đè ép mạnh đầu kính vì áp lực cơ học làm đẩy hồng cầu ra khỏi lòng mạch và xóa mất dấu hiệu mạch máu."
+            "text": "Cảnh báo thao tác: Khi đánh giá bệnh lý mạch máu (vảy nến, mề đay, dị dạng mao mạch, u hạt sinh mủ) bằng soi da tiếp xúc, tuyệt đối tránh đè ép mạnh đầu kính vì áp lực cơ học làm đẩy hồng cầu ra khỏi lòng mạch và xóa mất dấu hiệu mạch máu."
           }
         ]
       },
@@ -153,7 +153,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_002.jpg",
             "figureCode": "Hình 1.1",
             "caption": "So sánh độ phân giải ảnh soi da kỹ thuật số (512 × 384 pixel so với 1.024 × 768 pixel) và giao diện phần mềm lưu trữ hồ sơ da liễu.",
-            "source": "Chương 2 · Thiết bị soi da kỹ thuật số"
+            "source": "Chương 2 · Thiết bị soi da kỹ thuật số",
+            "width": 972,
+            "height": 297
           },
           {
             "type": "bullet",
@@ -233,14 +235,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_003.jpg",
             "figureCode": "Hình 2.1",
             "caption": "Trường hợp ghẻ bội nhiễm và ghẻ tổn thương tối thiểu: VD phát hiện chính xác ngay cả khi tổn thương nghèo nàn khiến cạo da truyền thống dễ âm tính giả.",
-            "source": "Chương 3.2 · Videodermoscopy và bệnh ghẻ"
+            "source": "Chương 3.2 · Videodermoscopy và bệnh ghẻ",
+            "width": 476,
+            "height": 367
           },
           {
             "type": "image",
             "file": "img_004.jpg",
             "figureCode": "Hình 2.2",
             "caption": "Quan sát hang ghẻ bằng VD ở độ phóng đại X400: thấy rõ cả con ve cái ở đầu hang và trứng hình bầu dục nằm phía sau.",
-            "source": "Chương 3.2 · Videodermoscopy và bệnh ghẻ"
+            "source": "Chương 3.2 · Videodermoscopy và bệnh ghẻ",
+            "width": 477,
+            "height": 360
           },
           {
             "type": "callout",
@@ -310,7 +316,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_005.jpg",
             "figureCode": "Hình 3.1",
             "caption": "Trứng chấy thật bám chặt vào thân tóc (X80) so sánh với vảy viêm da tiết bã (trứng giả) dạng cấu trúc vô định hình màu trắng.",
-            "source": "Chương 3.3 · Soi da và bệnh chấy rận"
+            "source": "Chương 3.3 · Soi da và bệnh chấy rận",
+            "width": 477,
+            "height": 359
           },
           {
             "type": "table",
@@ -398,14 +406,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_006.jpg",
             "figureCode": "Hình 3.2",
             "caption": "Phthirus pubis bám chắc vào thân lông mu dưới quan sát videodermoscopy (X80).",
-            "source": "Chương 3.3 · Soi da và bệnh chấy rận"
+            "source": "Chương 3.3 · Soi da và bệnh chấy rận",
+            "width": 476,
+            "height": 360
           },
           {
             "type": "image",
             "file": "img_008.jpg",
             "figureCode": "Hình 3.3",
             "caption": "Chấy rận mí mắt và trứng bám chân lông mi (X60) cùng hình ảnh đánh giá sau điều trị.",
-            "source": "Chương 3.5 · Theo dõi điều trị ký sinh trùng"
+            "source": "Chương 3.5 · Theo dõi điều trị ký sinh trùng",
+            "width": 476,
+            "height": 360
           },
           {
             "type": "callout",
@@ -436,7 +448,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_007.jpg",
             "figureCode": "Hình 3.4",
             "caption": "Đánh giá VD theo dõi điều trị ghẻ: phát hiện Sarcoptes scabiei ở thời điểm ban đầu (X100) làm mốc kiểm tra sự tiêu diệt ký sinh trùng.",
-            "source": "Chương 3.5 · Theo dõi điều trị ký sinh trùng"
+            "source": "Chương 3.5 · Theo dõi điều trị ký sinh trùng",
+            "width": 477,
+            "height": 359
           },
           {
             "type": "bullet",
@@ -482,7 +496,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_009.jpg",
             "figureCode": "Hình 4.1",
             "caption": "Da đầu bình thường ở người da trắng (đơn vị nang tóc 1–3 sợi) và mạng lưới sắc tố hình tổ ong ở bệnh nhân da sẫm màu (X20).",
-            "source": "Chương 4 · Rụng tóc"
+            "source": "Chương 4 · Rụng tóc",
+            "width": 476,
+            "height": 359
           },
           {
             "type": "bullet",
@@ -509,7 +525,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_010.jpg",
             "figureCode": "Hình 4.2",
             "caption": "Biến đổi đường kính sợi tóc >20% và nhiều đơn vị nang tóc đơn lẻ — dấu hiệu chẩn đoán rụng tóc nội tiết tố nam (X20).",
-            "source": "Chương 4 · Rụng tóc"
+            "source": "Chương 4 · Rụng tóc",
+            "width": 477,
+            "height": 359
           },
           {
             "type": "subheading",
@@ -524,14 +542,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_011.jpg",
             "figureCode": "Hình 4.3",
             "caption": "Chấm đen nằm trong chấm vàng và lông hình dấu chấm than đặc trưng cho rụng tóc từng mảng đang hoạt động (X20–X70).",
-            "source": "Chương 4 · Rụng tóc"
+            "source": "Chương 4 · Rụng tóc",
+            "width": 477,
+            "height": 355
           },
           {
             "type": "image",
             "file": "img_012.jpg",
             "figureCode": "Hình 4.4",
             "caption": "Rụng tóc từng mảng thể ẩn (incognita): phát hiện chấm vàng trong lỗ nang lông và sợi tóc ngắn mọc lại khi chưa có mảng hói điển hình.",
-            "source": "Chương 4 · Rụng tóc"
+            "source": "Chương 4 · Rụng tóc",
+            "width": 476,
+            "height": 359
           },
           {
             "type": "callout",
@@ -573,21 +595,27 @@ window.BOOK_CHAPTERS = [
             "file": "img_013.jpg",
             "figureCode": "Hình 4.5",
             "caption": "Lichen planopilaris: vảy quanh nang lông, mất lỗ chân lông và mạng lưới sắc tố kèm chấm trắng phân bố đều ở bệnh nhân da sẫm màu.",
-            "source": "Chương 4 · Rụng tóc"
+            "source": "Chương 4 · Rụng tóc",
+            "width": 476,
+            "height": 356
           },
           {
             "type": "image",
             "file": "img_015.jpg",
             "figureCode": "Hình 4.6",
             "caption": "Viêm nang lông decalvans (FD): ban đỏ lan tỏa, mất đơn vị nang tóc, vòng mao mạch xoắn và mụn mủ quanh nang (X20–X40).",
-            "source": "Chương 4 · Rụng tóc"
+            "source": "Chương 4 · Rụng tóc",
+            "width": 477,
+            "height": 361
           },
           {
             "type": "image",
             "file": "img_017.jpg",
             "figureCode": "Hình 4.7",
             "caption": "Rụng tóc rìa sẹo và chẩn đoán phân biệt rụng tóc vùng trán–thái dương (so với rụng tóc do lực kéo và rụng tóc xơ hóa vùng trán).",
-            "source": "Chương 4 · Rụng tóc"
+            "source": "Chương 4 · Rụng tóc",
+            "width": 477,
+            "height": 361
           },
           {
             "type": "paragraph",
@@ -630,8 +658,10 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_018.jpg",
             "figureCode": "Hình 5.1",
-            "caption": "Soi da vùng dưới móng ở bệnh vảy nến (mao mạch giãn ngoằn ngoèo) và hình ảnh móng giòn với các vết nứt, rãnh dọc không đều lắng đọng sắc tố ngoại sinh (X20).",
-            "source": "Chương 5 · Bệnh lý móng"
+            "caption": "Soi da bản móng độ phóng đại X20 cho thấy hình ảnh móng giòn với các vết nứt dọc không đều, bong tróc mép xa và lắng đọng sắc tố ngoại sinh.",
+            "source": "Chương 5 · Bệnh lý móng",
+            "width": 477,
+            "height": 357
           },
           {
             "type": "callout",
@@ -662,7 +692,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_019.jpg",
             "figureCode": "Hình 5.2",
             "caption": "U nhú móng (onychopapilloma) khi soi mép xa bản móng: khối tăng sừng khu trú ở giường móng kèm các đốm nâu xuất huyết (X20).",
-            "source": "Chương 5 · Bệnh lý móng"
+            "source": "Chương 5 · Bệnh lý móng",
+            "width": 477,
+            "height": 358
           },
           {
             "type": "bullet",
@@ -704,7 +736,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_020.jpg",
             "figureCode": "Hình 5.3",
             "caption": "Soi da melanonychia và vùng nếp gấp móng: đánh giá tính song song, độ đồng đều của các đường sắc tố và dấu hiệu Micro-Hutchinson (X20).",
-            "source": "Chương 5 · Bệnh lý móng"
+            "source": "Chương 5 · Bệnh lý móng",
+            "width": 477,
+            "height": 357
           },
           {
             "type": "table",
@@ -807,14 +841,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_021.jpg",
             "figureCode": "Hình 6.1",
             "caption": "Hình ảnh soi mao mạch độ phóng đại X200 trong bệnh vảy nến: các vòng mao mạch giãn xoắn dạng bụi rậm phân bố đều trên mảng tổn thương.",
-            "source": "Chương 6.1A–B · Mẫu mạch máu vảy nến"
+            "source": "Chương 6.1A–B · Mẫu mạch máu vảy nến",
+            "width": 477,
+            "height": 359
           },
           {
             "type": "image",
             "file": "img_022.jpg",
             "figureCode": "Hình 6.2",
             "caption": "Theo dõi giai đoạn hồi phục của mảng vảy nến qua videodermoscopy và tương quan mô học: giảm dần độ xoắn và mật độ vòng mao mạch.",
-            "source": "Chương 6.1B · Tương quan mô bệnh học"
+            "source": "Chương 6.1B · Tương quan mô bệnh học",
+            "width": 972,
+            "height": 364
           },
           {
             "type": "callout",
@@ -845,21 +883,27 @@ window.BOOK_CHAPTERS = [
             "file": "img_023.jpg",
             "figureCode": "Hình 6.3",
             "caption": "Chẩn đoán phân biệt viêm da lòng bàn tay với vảy nến lòng bàn tay qua đánh giá phân bố vảy và chấm mạch máu (X20).",
-            "source": "Chương 6.1C · Vảy nến lòng bàn tay"
+            "source": "Chương 6.1C · Vảy nến lòng bàn tay",
+            "width": 477,
+            "height": 360
           },
           {
             "type": "image",
             "file": "img_024.jpg",
             "figureCode": "Hình 6.4",
             "caption": "Soi da phân biệt tổn thương quy đầu: mô hình mạch máu bụi rậm đồng đều đặc trưng cho viêm quy đầu vảy nến.",
-            "source": "Chương 6.1D · Viêm quy đầu vảy nến"
+            "source": "Chương 6.1D · Viêm quy đầu vảy nến",
+            "width": 477,
+            "height": 722
           },
           {
             "type": "image",
             "file": "img_025.jpg",
             "figureCode": "Hình 6.5",
             "caption": "Soi mao mạch vòng trong vảy nến da đầu giúp phân biệt với viêm da tiết bã da đầu.",
-            "source": "Chương 6.1E · Vảy nến da đầu"
+            "source": "Chương 6.1E · Vảy nến da đầu",
+            "width": 476,
+            "height": 352
           },
           {
             "type": "bullet",
@@ -900,14 +944,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_026.jpg",
             "figureCode": "Hình 7.1",
             "caption": "Biểu hiện lâm sàng nhiều tổn thương u gai tế bào sáng (CCA) dạng sẩn đỏ giới hạn rõ ở cẳng chân.",
-            "source": "Chương 6.2 · U gai tế bào sáng"
+            "source": "Chương 6.2 · U gai tế bào sáng",
+            "width": 477,
+            "height": 734
           },
           {
             "type": "image",
             "file": "img_027.jpg",
             "figureCode": "Hình 7.2",
             "caption": "Videodermoscopy tổn thương CCA: các chấm mạch máu đối xứng, đồng nhất xếp thành hàng như chuỗi ngọc trai và mạng lưới (X30).",
-            "source": "Chương 6.2 · U gai tế bào sáng"
+            "source": "Chương 6.2 · U gai tế bào sáng",
+            "width": 476,
+            "height": 359
           }
         ]
       },
@@ -929,7 +977,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_028.jpg",
             "figureCode": "Hình 7.3",
             "caption": "Mụn cóc sinh dục hậu môn do HPV: mô hình mạch máu dạng chấm phân bố đều kiểu 'khảm' ở độ phóng đại X20–X40.",
-            "source": "Chương 6.3 · Nhiễm HPV"
+            "source": "Chương 6.3 · Nhiễm HPV",
+            "width": 477,
+            "height": 315
           },
           {
             "type": "bullet",
@@ -946,7 +996,7 @@ window.BOOK_CHAPTERS = [
       {
         "id": "sec_7_3",
         "code": "7.3",
-        "title": "Dị dạng Tĩnh mạch (Bớt Rượu vang) & Tiên lượng Đáp ứng Laser",
+        "title": "Dị dạng Mao mạch (CM / Bớt Rượu vang) & Tiên lượng Đáp ứng Laser",
         "blocks": [
           {
             "type": "subheading",
@@ -954,7 +1004,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Dị dạng tĩnh mạch/mao mạch (port-wine stains) là bất thường bẩm sinh lưu lượng thấp đáp ứng không đồng đều với điều trị laser xung nhuộm (PDL). Soi da không đè ép phân biệt hai nhóm hình thái mạch máu có giá trị tiên lượng trực tiếp:"
+            "text": "Dị dạng mao mạch (CM / bớt rượu vang) là bất thường bẩm sinh lưu lượng thấp đáp ứng không đồng đều với điều trị laser xung nhuộm (PDL). Soi da không đè ép phân biệt hai nhóm hình thái mạch máu có giá trị tiên lượng trực tiếp:"
           },
           {
             "type": "bullet",
@@ -970,22 +1020,28 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_029.jpg",
             "figureCode": "Hình 7.4",
-            "caption": "Dị dạng tĩnh mạch (bớt rượu vang) vùng trán: đánh giá lâm sàng kết hợp soi da xác định độ sâu thành phần mạch máu.",
-            "source": "Chương 6.4 · Dị dạng tĩnh mạch"
+            "caption": "Dị dạng mao mạch (bớt rượu vang) vùng trán: đánh giá lâm sàng kết hợp soi da xác định độ sâu thành phần mạch máu.",
+            "source": "Chương 6.4 · Dị dạng tĩnh mạch",
+            "width": 477,
+            "height": 359
           },
           {
             "type": "image",
             "file": "img_030.jpg",
             "figureCode": "Hình 7.5",
-            "caption": "Mô hình mạch máu loại 2 (các mạch thẳng ngoằn ngoèo tạo mạng lưới) tại ranh giới dị dạng tĩnh mạch vùng đùi.",
-            "source": "Chương 6.4 · Dị dạng tĩnh mạch"
+            "caption": "Mô hình mạch máu loại 2 (các mạch thẳng ngoằn ngoèo tạo mạng lưới) tại ranh giới dị dạng mao mạch vùng đùi.",
+            "source": "Chương 6.4 · Dị dạng tĩnh mạch",
+            "width": 477,
+            "height": 305
           },
           {
             "type": "image",
             "file": "img_032.jpg",
             "figureCode": "Hình 7.6",
             "caption": "Soi da phân biệt dị dạng mạch máu loại 1 (mạch hình cầu đồng nhất kèm quầng trắng quanh nang lông) với u mạch máu mắc phải (đầm phá đỏ–tím sắc nét).",
-            "source": "Chương 6.4 · Dị dạng tĩnh mạch"
+            "source": "Chương 6.4 · Dị dạng tĩnh mạch",
+            "width": 477,
+            "height": 359
           },
           {
             "type": "callout",
@@ -1026,14 +1082,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_033.jpg",
             "figureCode": "Hình 8.1",
             "caption": "Bệnh Bowen lâm sàng (mảng ban đỏ bong vảy ranh giới rõ) và tương quan mô bệnh học dày sừng, tế bào sừng loạn sản toàn lớp biểu bì.",
-            "source": "Chương 6.5 · Bệnh Bowen"
+            "source": "Chương 6.5 · Bệnh Bowen",
+            "width": 476,
+            "height": 318
           },
           {
             "type": "image",
             "file": "img_034.jpg",
             "figureCode": "Hình 8.2",
             "caption": "Soi da bệnh Bowen: mạch máu dạng cầu thận cuộn xoắn, hình kẹp tóc và vùng giảm sắc tố đa ổ (X10 và phóng đại chi tiết).",
-            "source": "Chương 6.5 · Bệnh Bowen"
+            "source": "Chương 6.5 · Bệnh Bowen",
+            "width": 477,
+            "height": 359
           },
           {
             "type": "callout",
@@ -1060,14 +1120,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_035.jpg",
             "figureCode": "Hình 8.3",
             "caption": "U hạt sinh mủ trên soi da: vùng đồng nhất màu đỏ, viền cổ áo trắng ngoại vi và các dải đường ray trắng cắt ngang (X10).",
-            "source": "Chương 6.6 · U hạt sinh mủ"
+            "source": "Chương 6.6 · U hạt sinh mủ",
+            "width": 477,
+            "height": 360
           },
           {
             "type": "image",
             "file": "img_036.jpg",
             "figureCode": "Hình 8.4",
             "caption": "So sánh u hạt sinh mủ điển hình và thể không điển hình có vùng loét trung tâm kèm mạch máu đa hình (đường thẳng không đều, kẹp tóc, cầu thận).",
-            "source": "Chương 6.6 · U hạt sinh mủ"
+            "source": "Chương 6.6 · U hạt sinh mủ",
+            "width": 476,
+            "height": 359
           },
           {
             "type": "callout",
@@ -1108,14 +1172,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_037.jpg",
             "figureCode": "Hình 9.1",
             "caption": "Sẩn lichen phẳng đang hoạt động: mạng lưới vạch Wickham trắng ngọc trai phân nhánh bao quanh bởi các mao mạch đỏ xuyên tâm.",
-            "source": "Chương 7.1 · Lichen phẳng"
+            "source": "Chương 7.1 · Lichen phẳng",
+            "width": 477,
+            "height": 359
           },
           {
             "type": "image",
             "file": "img_039.jpg",
             "figureCode": "Hình 9.2",
             "caption": "Tăng sắc tố sau viêm trong lichen phẳng dạng tro: các hạt cầu sắc tố xám xanh/nâu nằm trong vùng đổi màu nâu (X10).",
-            "source": "Chương 7.1 · Lichen phẳng"
+            "source": "Chương 7.1 · Lichen phẳng",
+            "width": 477,
+            "height": 344
           }
         ]
       },
@@ -1141,14 +1209,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_040.jpg",
             "figureCode": "Hình 9.3",
             "caption": "Sẩn phù mề đay thông thường (CU): mạng lưới mạch máu đường thẳng đỏ ở vùng ngoại vi, không có hạt xuất huyết (X10).",
-            "source": "Chương 7.2 · Mề đay và viêm mạch mề đay"
+            "source": "Chương 7.2 · Mề đay và viêm mạch mề đay",
+            "width": 477,
+            "height": 335
           },
           {
             "type": "image",
             "file": "img_041.jpg",
             "figureCode": "Hình 9.4",
             "caption": "Viêm mạch mề đay (UV): các hạt xuất huyết mờ màu tím–nâu cam xen kẽ mạng lưới mạch thẳng, không trắng bệch khi ấn.",
-            "source": "Chương 7.2 · Mề đay và viêm mạch mề đay"
+            "source": "Chương 7.2 · Mề đay và viêm mạch mề đay",
+            "width": 477,
+            "height": 359
           }
         ]
       },
@@ -1170,14 +1242,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_042.jpg",
             "figureCode": "Hình 9.5",
             "caption": "Soi mao mạch nếp gấp móng độ phóng đại X200 cho thấy vòng mao mạch khổng lồ đặc trưng trong bệnh xơ cứng bì toàn thân.",
-            "source": "Chương 7.3 · Rối loạn mô collagen"
+            "source": "Chương 7.3 · Rối loạn mô collagen",
+            "width": 477,
+            "height": 354
           },
           {
             "type": "image",
             "file": "img_043.jpg",
             "figureCode": "Hình 9.6",
             "caption": "Rối loạn cấu trúc vi mạch, mất mao mạch và tân sinh mạch rõ rệt trong lupus ban đỏ dạng đĩa so với biến đổi đa giác trong lupus bán cấp (X200).",
-            "source": "Chương 7.3 · Rối loạn mô collagen"
+            "source": "Chương 7.3 · Rối loạn mô collagen",
+            "width": 476,
+            "height": 355
           },
           {
             "type": "paragraph",
@@ -1188,7 +1264,9 @@ window.BOOK_CHAPTERS = [
             "file": "img_044.jpg",
             "figureCode": "Hình 9.7",
             "caption": "Bệnh trứng cá đỏ (rosacea): tân tạo mạch máu, mạng lưới đa giác lớn thành dày và giãn mạch rõ rệt trên má (X100–X200).",
-            "source": "Chương 7.4 · Bệnh hồng ban"
+            "source": "Chương 7.4 · Bệnh hồng ban",
+            "width": 472,
+            "height": 366
           }
         ]
       }
@@ -1224,14 +1302,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_045.jpg",
             "figureCode": "Hình 10.1",
             "caption": "U mềm lây trên soi da: cấu trúc đa cầu màu trắng vàng vô định hình ở trung tâm và vòng mạch máu ngoại vi đặc trưng (X10).",
-            "source": "Chương 7.5 · U mềm lây"
+            "source": "Chương 7.5 · U mềm lây",
+            "width": 477,
+            "height": 360
           },
           {
             "type": "image",
             "file": "img_046.jpg",
             "figureCode": "Hình 10.2",
             "caption": "Tăng sản tuyến bã nhờn với 'dấu hiệu kẹo Bonbon Toffee' (lõm trung tâm bao quanh bởi khối cầu cumulus trắng vàng) và vòng mạch vương miện (X10).",
-            "source": "Chương 7.6 · Tăng sản tuyến bã nhờn"
+            "source": "Chương 7.6 · Tăng sản tuyến bã nhờn",
+            "width": 472,
+            "height": 356
           }
         ]
       },
@@ -1264,14 +1346,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_047.jpg",
             "figureCode": "Hình 10.3",
             "caption": "Bệnh da xuất huyết sắc tố (Schamberg): chấm/hạt đỏ tròn–bầu dục trên nền nâu đỏ đồng và cấu trúc mạch máu (X10).",
-            "source": "Chương 7.7 · Bệnh da xuất huyết sắc tố"
+            "source": "Chương 7.7 · Bệnh da xuất huyết sắc tố",
+            "width": 477,
+            "height": 356
           },
           {
             "type": "image",
             "file": "img_049.jpg",
             "figureCode": "Hình 10.4",
             "caption": "Porokeratosis: vệt trắng ngoại vi đặc trưng bao quanh vùng trung tâm tăng sừng/teo (X10).",
-            "source": "Chương 7.8 · Porokeratosis"
+            "source": "Chương 7.8 · Porokeratosis",
+            "width": 472,
+            "height": 357
           }
         ]
       },
@@ -1293,14 +1379,18 @@ window.BOOK_CHAPTERS = [
             "file": "img_051.jpg",
             "figureCode": "Hình 10.5",
             "caption": "Đánh giá độ ẩm bề mặt da và vi cấu trúc lớp sừng bằng soi da trong theo dõi chăm sóc thẩm mỹ.",
-            "source": "Chương 8 · Soi da trong thẩm mỹ"
+            "source": "Chương 8 · Soi da trong thẩm mỹ",
+            "width": 477,
+            "height": 475
           },
           {
             "type": "image",
             "file": "img_052.jpg",
             "figureCode": "Hình 10.6",
             "caption": "Soi da phát hiện lông mọc ngược đâm vào biểu bì gây phản ứng viêm tại chỗ vùng cạo râu/lông.",
-            "source": "Chương 8 · Soi da trong thẩm mỹ"
+            "source": "Chương 8 · Soi da trong thẩm mỹ",
+            "width": 473,
+            "height": 356
           },
           {
             "type": "callout",

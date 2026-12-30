@@ -3,7 +3,7 @@ window.SLIDES_DATA = [
     "chapter": "0",
     "layout": "title",
     "title": "Chẩn đoán các Khối u Da Ít gặp: Lâm sàng & Soi da",
-    "subtitle": "Tổng hợp 12 chuyên đề · 54 Hình lâm sàng & soi da · 48 MCQ · 15 Spot Test · 10 Case Rubric 10đ",
+    "subtitle": "12 Chương Chuyên sâu · 37 Hình lâm sàng & soi da · 48 Trắc nghiệm",
     "bullets": [
       "Chương 1–2: U biểu bì hiếm gặp (NBCCS, Pinkus, Basosquamous, Verrucous, SSCC)",
       "Chương 3–6: Khối u hắc tố đặc biệt (Spitz, PEM, Animal-type, Nevoid, Desmoplastic, Mucosal/Acral)",
@@ -27,8 +27,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Sẩn trong suốt nhỏ trên da bệnh nhân NBCCS luôn cần soi da kiểm tra mạch phân nhánh.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Nốt sẩn giống nốt ruồi ở lưng bệnh nhân NBCCS với mạch máu phân nhánh đặc trưng",
+    "imageFile": "img_004.jpg",
+    "imageCaption": "Dấu hiệu rỗ lòng bàn tay (palmar pits) đặc trưng trên bệnh nhân hội chứng Gorlin–Goltz (NBCCS).",
     "speakerNotes": "Minh họa vai trò phát hiện sớm BCC bằng soi da."
   },
   {
@@ -43,8 +43,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Các đường trắng ngắn giao nhau là dấu hiệu vàng phân biệt FeP với tổn thương lành tính.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Hình ảnh lâm sàng và soi da kinh điển của u xơ biểu mô Pinkus",
+    "imageFile": "img_003.jpg",
+    "imageCaption": "U xơ biểu mô Pinkus (FeP) dạng sẩn hồng nhạt vùng lưng với cấu trúc nền hồng trắng qua soi da.",
     "speakerNotes": "Chú ý chuyển dạng mạch từ nhánh ngắn sang chấm ở ngoại vi."
   },
   {
@@ -59,8 +59,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nghi ngờ BSC cần rìa cắt phẫu thuật rộng hơn BCC thông thường.",
-    "imageFile": "img_002.jpg",
-    "imageCaption": "Ung thư dạng sùi lòng bàn chân phải với khối keratin vô định hình trên soi da",
+    "imageFile": "img_009.jpg",
+    "imageCaption": "Đặc điểm soi da chồng lấp giữa BCC (mạch phân nhánh, ổ xanh xám) và SCC (vảy sừng, vòng tròn trắng) trong ung thư biểu mô đáy – vảy.",
     "speakerNotes": "Nhấn mạnh vai trò sinh thiết sâu ở tổn thương sùi kháng trị."
   },
   {
@@ -75,8 +75,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nốt đỏ không sắc tố phát triển nhanh ở người cao tuổi luôn cần sinh thiết sớm.",
-    "imageFile": "img_003.jpg",
-    "imageCaption": "SSCC vùng cổ dạng nốt đỏ với mạch thẳng không đều",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Cần phân biệt với AFX và sarcoma trung mô."
   },
   {
@@ -91,8 +91,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tổn thương kiểu Spitz ở người lớn tuổi luôn khuyến cáo cắt bỏ trọn vẹn.",
-    "imageFile": "img_012.jpg",
-    "imageCaption": "Nốt sẩn đỏ lồi vùng lưng với mạch máu đa hình và mạng lưới không đều",
+    "imageFile": "img_017.jpg",
+    "imageCaption": "Tổn thương nốt đỏ vùng chi trên và hình ảnh soi da với chấm sắc tố ngoại vi kèm mạch máu đa hình.",
     "speakerNotes": "Thảo luận cách tiếp cận an toàn với tổn thương Spitz."
   },
   {
@@ -107,8 +107,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Quầng mất sắc tố đối xứng gợi ý lành tính hơn hiện tượng thoái triển lệch tâm.",
-    "imageFile": "img_013.jpg",
-    "imageCaption": "Nốt ruồi Halo Spitz với quầng giảm sắc tố rõ rệt bao quanh",
+    "imageFile": "img_033.jpg",
+    "imageCaption": "Nốt ruồi Halo Spitz với quầng giảm sắc tố trắng tròn đối xứng bao quanh tổn thương trung tâm.",
     "speakerNotes": "So sánh hiện tượng halo lành tính và thoái triển ác tính."
   },
   {
@@ -123,8 +123,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Xuất hiện đường trắng sáng trên nền xanh đồng nhất là manh mối cắt bỏ.",
-    "imageFile": "img_022.jpg",
-    "imageCaption": "PEM ở mu bàn chân nam 12 tuổi — tương quan lâm sàng, soi da và mô học",
+    "imageFile": "img_025.jpg",
+    "imageCaption": "Cục sắc tố xanh đen sẫm, soi da xanh đồng nhất và mô bệnh học u tế bào hắc tố dạng biểu mô có sắc tố (PEM).",
     "speakerNotes": "Giải thích đặc điểm mô học giàu melanin sâu."
   },
   {
@@ -139,8 +139,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đừng chủ quan với các nốt xanh đen lớn chậm phát triển nhiều năm.",
-    "imageFile": "img_023.jpg",
-    "imageCaption": "U hắc tố dạng động vật ở cánh tay với mô hình soi da đa thành phần",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Phân biệt với nốt ruồi xanh thông thường."
   },
   {
@@ -156,7 +156,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Bất kỳ 'nốt ruồi' nào thay đổi ở người lớn tuổi đều phải soi da kỹ.",
     "imageFile": "img_032.jpg",
-    "imageCaption": "Nevoid melanoma ở cánh tay phải với mô hình đa thành phần trên soi da",
+    "imageCaption": "Sẩn nâu nhạt gọn trên da và hình ảnh soi da của u hắc tố dạng nốt ruồi (nevoid melanoma).",
     "speakerNotes": "Nhấn mạnh giá trị của soi da trong phát hiện nevoid melanoma."
   },
   {
@@ -171,8 +171,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Vết sẹo tự phát ở vùng đầu cổ người cao tuổi cần loại trừ DM.",
-    "imageFile": "img_033.jpg",
-    "imageCaption": "U hắc tố dạng xơ hóa vùng mũi giống vết sẹo trắng",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Cảnh giác tổn thương cứng trắng giống sẹo không tiền sử chấn thương."
   },
   {
@@ -226,8 +226,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ bỏ qua tổn thương sắc tố mới hoặc thay đổi ở vùng sinh dục.",
-    "imageFile": "img_041.jpg",
-    "imageCaption": "U hắc tố niêm mạc với màu sắc hỗn hợp và ranh giới không đều",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Minh họa lâm sàng và soi da niêm mạc."
   },
   {
@@ -242,8 +242,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "U nang lông dạng xơ hóa vùng mặt cần phân biệt với BCC dạng mảng xơ hóa.",
-    "imageFile": "img_047.jpg",
-    "imageCaption": "U biểu bì nang lông dạng xơ hóa ở mặt với mạch máu phân nhánh mảnh",
+    "imageFile": "img_049.jpg",
+    "imageCaption": "Tổn thương dạng sẹo trắng chắc ở thành bên mũi (u biểu bì nang lông dạng xơ hóa) với mạch máu phân nhánh mảnh.",
     "speakerNotes": "So sánh u nang lông lành tính và BCC."
   },
   {
@@ -258,8 +258,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nhiều sẩn trắng ngà đồng nhất ở mặt là gợi ý tầm soát phổi và thận ở bệnh nhân BHD.",
-    "imageFile": "img_048.jpg",
-    "imageCaption": "Đa u xơ nang lông vùng mặt ở bệnh nhân hội chứng Birt–Hogg–Dubé",
+    "imageFile": "img_056.jpg",
+    "imageCaption": "Đa sẩn nhỏ màu da/trắng ngà phân bố dày đặc vùng mặt trong hội chứng di truyền nang lông (Birt–Hogg–Dubé / Cowden).",
     "speakerNotes": "Nhấn mạnh giá trị tầm soát ung thư hệ thống."
   },
   {
@@ -274,8 +274,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mọi 'chắp' mi mắt tái phát cùng vị trí ở người lớn tuổi phải được sinh thiết.",
-    "imageFile": "img_056.jpg",
-    "imageCaption": "U tuyến bã lành tính ở ngực bệnh nhân Muir–Torre với cấu trúc đa giác vàng",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Sắc vàng là dấu ấn soi da quan trọng của khối u tuyến bã."
   },
   {
@@ -290,8 +290,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Theo dõi kỹ nốt ruồi bã nhờn thay đổi hình thái để phát hiện SCAP hoặc BCC thứ phát.",
-    "imageFile": "img_057.jpg",
-    "imageCaption": "Soi da SCAP với cấu trúc cầu vàng và nhú trắng hồng",
+    "imageFile": "img_066.jpg",
+    "imageCaption": "Hình ảnh soi da Syringocystadenoma papilliferum (SCAP) với cấu trúc nhú hồng vàng.",
     "speakerNotes": "Lưu ý nguy cơ chuyển dạng BCC/SCC hiếm gặp trên nền nốt ruồi bã nhờn."
   },
   {
@@ -306,8 +306,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khai thác tiền sử gia đình ở mọi bệnh nhân có nhiều nốt da đầu lành tính.",
-    "imageFile": "img_068.jpg",
-    "imageCaption": "Đa u hình trụ da đầu trong hội chứng Brooke–Spiegler",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Phân biệt với BCC đa ổ trên da đầu."
   },
   {
@@ -322,8 +322,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mảng giống chàm một bên tại núm vú kháng trị luôn phải sinh thiết ngay.",
-    "imageFile": "img_069.jpg",
-    "imageCaption": "Bệnh Paget vú với mảng ban đỏ núm vú – quầng vú và hình ảnh soi da",
+    "imageFile": "img_073.jpg",
+    "imageCaption": "Mảng hồng ban tróc vảy một bên tại quầng vú – núm vú phải trong bệnh Paget vú.",
     "speakerNotes": "Tránh chẩn đoán trễ do bôi corticoid kéo dài."
   },
   {
@@ -338,8 +338,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không dùng sinh thiết cạo nông để đánh giá tổn thương nghi AFX/UPS.",
-    "imageFile": "img_075.jpg",
-    "imageCaption": "U xơ vàng không điển hình ở da đầu nam 73 tuổi",
+    "imageFile": "img_081.jpg",
+    "imageCaption": "Mảng chắc màu hồng thịt vùng thân mình với mạch máu phân nhánh không tập trung trên soi da trong DFSP.",
     "speakerNotes": "Nhấn mạnh độ sâu mẫu sinh thiết quyết định phân loại AFX vs UPS."
   },
   {
@@ -354,8 +354,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "CK20 dương tính dạng chấm quanh nhân là tiêu chuẩn hóa mô miễn dịch kinh điển.",
-    "imageFile": "img_084.jpg",
-    "imageCaption": "Nốt đỏ bóng MCC cẳng chân với mạch máu phân nhánh – thẳng và tinh thể trắng",
+    "imageFile": "img_082.jpg",
+    "imageCaption": "Cục đỏ hồng căng bóng kèm nền đỏ sữa và mạch máu tuyến tính không đều trên soi da trong MCC.",
     "speakerNotes": "Phối hợp cắt rộng, hạch gác cổng và miễn dịch trị liệu."
   },
   {
@@ -370,8 +370,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Mẫu cầu vồng hỗ trợ định hướng nhưng xác nhận bằng nhuộm LANA-1 (HHV-8).",
-    "imageFile": "img_095.jpg",
-    "imageCaption": "Sarcoma Kaposi với mẫu cầu vồng đặc trưng dưới kính phân cực",
+    "imageFile": "img_096.jpg",
+    "imageCaption": "Nốt tím đỏ vùng cẳng tay của Sarcoma Kaposi và hình ảnh soi da phân cực nền trắng đỏ – tím xanh.",
     "speakerNotes": "Giải thích hiện tượng lưỡng chiết ánh sáng tạo mẫu cầu vồng."
   },
   {
@@ -386,8 +386,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Vết bầm tím không tan trên da đầu người già phải được sinh thiết sớm.",
-    "imageFile": "img_096.jpg",
-    "imageCaption": "U mạch máu ác tính do xạ trị (RIA) với vùng trắng hồng đậm dần ở ngoại vi",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Tổng kết cảnh giác lâm sàng u mạch máu ác tính."
   },
   {

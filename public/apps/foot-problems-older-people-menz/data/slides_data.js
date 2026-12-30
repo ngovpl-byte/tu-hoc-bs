@@ -3,7 +3,7 @@ window.SLIDES_DATA = [
     "chapter": "0",
     "layout": "title",
     "title": "Các Vấn Đề Bàn Chân Ở Người Cao Tuổi",
-    "subtitle": "Đánh giá và Quản lý Toàn diện (Hylton B. Menz) · 12 Chương · 60 MCQ · 30 Spot Test · 12 Case Rubric 10đ",
+    "subtitle": "Tổng hợp 12 chuyên đề trọng tâm · 37 Slide · 60 MCQ · 12 Spot Test · 12 Case Rubric 10đ",
     "bullets": [
       "Hiểu rõ dịch tễ học và biến đổi sinh lý bàn chân theo tuổi tác",
       "Làm chủ quy trình khám 4 trụ cột: Da liễu, Mạch máu, Thần kinh, Cơ xương khớp",
@@ -28,7 +28,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Phụ nữ lớn tuổi có nguy cơ đau chân cao hơn nam giới chủ yếu do tiền sử mang giày mũi hẹp và gót cao kéo dài.",
     "imageFile": "img_001.jpg",
-    "imageCaption": "Tỷ lệ mắc đau chân gây hạn chế vận động theo nhóm tuổi và giới tính.",
+    "imageCaption": "Hình 1.1: Tỷ lệ mắc chứng đau chân gây hạn chế vận động (%) theo độ tuổi và giới tính.",
     "speakerNotes": "Trình bày tỷ lệ đau chân theo tuổi và giới tính."
   },
   {
@@ -174,8 +174,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn tháo cả tất và giày ở hai chân để đánh giá đối xứng và phát hiện sớm các dấu hiệu nguy hiểm.",
-    "imageFile": "img_004.jpg",
-    "imageCaption": "Thang đo mức độ khô da bàn chân (từ bề mặt sần nhẹ đến nứt nẻ sâu).",
+    "imageFile": "img_003.jpg",
+    "imageCaption": "Hình 3.6: Thang điểm Manchester phân độ vẹo ngón chân cái (hallux valgus) từ A (bình thường) đến D (nặng).",
     "speakerNotes": "Hướng dẫn dùng thang đo khô da trong khám định kỳ."
   },
   {
@@ -190,8 +190,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chụp ảnh hoặc ghi nhận mức độ Manchester giúp theo dõi khách quan đáp ứng của điều trị bảo tồn và giày dép.",
-    "imageFile": "img_005.jpg",
-    "imageCaption": "Thang điểm Manchester đánh giá mức độ nghiêm trọng của biến dạng vẹo ngón chân cái (từ A đến D).",
+    "imageFile": "img_004.jpg",
+    "imageCaption": "Hình 3.8: Khám tầm vận động khớp cổ chân và nghiệm pháp nhón gót đánh giá sức cơ chi dưới.",
     "speakerNotes": "Giới thiệu thang điểm Manchester A–D."
   },
   {
@@ -206,8 +206,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chỉ số ABI > 1,3 không có nghĩa là mạch máu bình thường — thường do vôi hóa thành mạch không ép được, cần đo thêm chỉ số ngón chân (TBI).",
-    "imageFile": "img_006.jpg",
-    "imageCaption": "Các yếu tố chức năng bàn chân liên quan đến khả năng giữ thăng bằng và nguy cơ té ngã ở người cao tuổi.",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Liên kết các yếu tố khám bàn chân với nguy cơ té ngã."
   },
   {
@@ -223,7 +223,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Đau khi ép thẳng đứng gợi ý mắt cá hoặc mụn cóc? Đau trực tiếp gợi ý mắt cá, đau khi bóp ngang gợi ý mụn cóc lòng bàn chân.",
     "imageFile": "img_009.jpg",
-    "imageCaption": "Vết chai (callus) lan tỏa ở mặt gan bàn chân dưới các đầu xương bàn chân.",
+    "imageCaption": "Hình 4.1: Vết chai (callus) lan tỏa ở mặt gan bàn chân dưới các chỏm xương đốt ngón chân giữa.",
     "speakerNotes": "Phân biệt vết chai và các loại mắt cá."
   },
   {
@@ -238,8 +238,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn tách kẽ ngón 4–5 khi bệnh nhân than đau vùng kẽ ngón để không bỏ sót mắt cá mềm hoặc nhiễm nấm phối hợp.",
-    "imageFile": "img_010.jpg",
-    "imageCaption": "Mắt cá mềm kẽ ngón chân (heloma molle) nằm giữa ngón chân thứ tư và thứ năm.",
+    "imageFile": "img_011.jpg",
+    "imageCaption": "Hình 4.4: Mắt cá cứng (heloma durum) khu trú rõ nét trên đệm ngón chân chịu ma sát.",
     "speakerNotes": "Minh họa mắt cá mềm kẽ ngón 4–5."
   },
   {
@@ -254,8 +254,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Chai gót chân kèm nứt sâu cần vừa gọt gọn bờ chai, vừa bôi kem dưỡng ẩm đậm đặc hàng ngày để phòng viêm mô tế bào.",
-    "imageFile": "img_011.jpg",
-    "imageCaption": "Chai gót chân kèm các vết nứt sâu dễ gây đau và nhiễm trùng thứ phát.",
+    "imageFile": "img_013.jpg",
+    "imageCaption": "Hình 4.6: Mắt cá mềm kẽ ngón chân (heloma molle) màu trắng mủn nằm giữa ngón thứ tư và thứ năm.",
     "speakerNotes": "Xử trí chai gót chân nứt nẻ và nguyên tắc an toàn."
   },
   {
@@ -271,7 +271,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Ở chàm ứ huyết tĩnh mạch, điều trị gốc phải kết hợp kiểm soát phù tĩnh mạch chứ không chỉ bôi corticosteroid tại chỗ.",
     "imageFile": "img_022.jpg",
-    "imageCaption": "Chàm ứ huyết tĩnh mạch ảnh hưởng đến vùng mắt cá chân trong kèm tăng sắc tố.",
+    "imageCaption": "Hình 5.3: Bệnh vảy nến mảng mạn tính ảnh hưởng mặt trước cẳng chân và mu bàn chân.",
     "speakerNotes": "Phân biệt các bệnh da viêm thường gặp ở chi dưới."
   },
   {
@@ -286,8 +286,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Điều trị triệt để nấm kẽ ngón là biện pháp dự phòng tái phát viêm mô tế bào chi dưới cực kỳ hiệu quả ở người cao tuổi.",
-    "imageFile": "img_023.jpg",
-    "imageCaption": "Viêm mô tế bào cấp tính thứ phát sau nhiễm trùng vết chai lòng bàn chân.",
+    "imageFile": "img_026.jpg",
+    "imageCaption": "Hình 5.6: Viêm da ứ huyết và viêm mô tế bào cấp tính vùng cổ chân trên nền da tổn thương mạn tính.",
     "speakerNotes": "Mối liên hệ giữa nấm kẽ ngón và viêm mô tế bào."
   },
   {
@@ -302,8 +302,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bất kỳ tổn thương da hoặc vết loét nào không lành sau 4–6 tuần điều trị đúng chuẩn đều phải sinh thiết loại trừ ác tính.",
-    "imageFile": "img_024.jpg",
-    "imageCaption": "U hắc tố ác tính thể lan nông (superficial spreading melanoma) ở vùng chi dưới.",
+    "imageFile": "img_027.jpg",
+    "imageCaption": "Hình 5.7: Bệnh tiêu sừng dạng rỗ (pitted keratolysis) với nhiều hố nhỏ li ti vùng gót chân ẩm ướt.",
     "speakerNotes": "Cảnh giác ung thư da vùng bàn chân và cẳng chân."
   },
   {
@@ -319,7 +319,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Chỉ điều trị thuốc kháng nấm đường toàn thân sau khi có bằng chứng xét nghiệm khẳng định nhiễm nấm và đánh giá tương tác thuốc.",
     "imageFile": "img_053.jpg",
-    "imageCaption": "Các thể lâm sàng chính của nấm móng chân: dưới móng xa, dưới móng gần và bề mặt trắng.",
+    "imageCaption": "Hình 6.11: Chứng dày bản móng (onychauxis) kèm biến dạng cuộn nhẹ ở ngón chân cái người cao tuổi.",
     "speakerNotes": "Phân loại và chẩn đoán xác định nấm móng."
   },
   {
@@ -334,8 +334,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn đánh giá tưới máu động mạch (bắt mạch/ABI) trước khi thực hiện tiểu phẫu móng có hủy mầm bằng phenol ở người cao tuổi.",
-    "imageFile": "img_054.jpg",
-    "imageCaption": "Chứng móng sừng cừu (onychogryphosis) với bản móng dày, cong vẹo đặc trưng.",
+    "imageFile": "img_055.jpg",
+    "imageCaption": "Hình 6.13: Chứng móng sừng cừu (onychogryphosis) với bản móng dày, dài và cong vẹo đặc trưng.",
     "speakerNotes": "Phân biệt móng dày đơn thuần và móng sừng cừu."
   },
   {
@@ -350,8 +350,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đừng quên quan sát hình dạng móng để tầm soát u xương sụn dưới móng hoặc bệnh lý vảy nến/hô hấp đi kèm.",
-    "imageFile": "img_055.jpg",
-    "imageCaption": "Tổn thương móng chân do bệnh vảy nến (dày sừng dưới móng, biến màu và rỗ móng).",
+    "imageFile": "img_056.jpg",
+    "imageCaption": "Hình 6.14: U xương sụn dưới móng (subungual exostosis) nâng đội và làm biến dạng móng ngón chân cái.",
     "speakerNotes": "Nhận diện tổn thương móng do bệnh toàn thân."
   },
   {
@@ -367,7 +367,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Tuyệt đối không dùng băng ép mạnh trên chi dưới có bệnh động mạch ngoại biên nặng (ABI < 0,5–0,6).",
     "imageFile": "img_062.jpg",
-    "imageCaption": "Loét động mạch ở đầu ngón chân thứ ba với bờ rõ dạng đục lỗ, nền khô ít dịch tiết.",
+    "imageCaption": "Hình 7.1: Biểu hiện thiếu máu động mạch ngoại biên mạn tính: da bóng mỏng, rụng lông và đỏ tím khi thõng chân.",
     "speakerNotes": "Đặc điểm nhận diện loét động mạch."
   },
   {
@@ -383,7 +383,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Loét tĩnh mạch nông, bờ không đều và tiết dịch nhiều; luôn đo ABI trước khi bắt đầu băng ép.",
     "imageFile": "img_063.jpg",
-    "imageCaption": "Suy tĩnh mạch mạn tính với tăng sắc tố da, xơ cứng bì mỡ và loét tĩnh mạch tái phát.",
+    "imageCaption": "Hình 7.2: Loét động mạch bờ rõ dạng đục lỗ ở đầu ngón chân thứ ba trên nền chi thiếu máu.",
     "speakerNotes": "Phân biệt loét tĩnh mạch với loét động mạch."
   },
   {
@@ -398,8 +398,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bất kỳ vết loét bàn chân đái tháo đường nào cũng phải ưu tiên giải áp lực (offloading) — băng gạc tốt nhất cũng không thể bù đắp cho áp lực cơ học liên tục.",
-    "imageFile": "img_064.jpg",
-    "imageCaption": "Loét bàn chân đái tháo đường dưới đầu xương bàn chân thứ nhất và vùng gót chân.",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Nguyên tắc offloading và kiểm soát nhiễm trùng vết loét."
   },
   {
@@ -414,8 +414,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Vẹo ngón cái nặng ở người cao tuổi làm giảm sức đẩy ngón chân cái và tăng nguy cơ mất thăng bằng, té ngã.",
-    "imageFile": "img_084.jpg",
-    "imageCaption": "Biến dạng vẹo ngón chân cái (hallux valgus) mức độ nặng ở người cao tuổi.",
+    "imageFile": "img_086.jpg",
+    "imageCaption": "Hình 8.2: Viêm bao hoạt dịch sưng đỏ vùng lồi xương trong ở bệnh nhân vẹo ngón chân cái (hallux valgus).",
     "speakerNotes": "Đặc điểm lâm sàng và xử trí bảo tồn vẹo ngón cái."
   },
   {
@@ -430,8 +430,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trên phim X-quang, hẹp khe khớp kèm gai xương mặt lưng xác nhận rõ tình trạng thoái hóa khớp MTP I.",
-    "imageFile": "img_085.jpg",
-    "imageCaption": "Hạn chế/cứng khớp ngón chân cái (hallux limitus/rigidus) kèm gai xương mặt lưng.",
+    "imageFile": "img_089.jpg",
+    "imageCaption": "Hình 8.12: Cứng khớp ngón chân cái (hallux rigidus) với gai xương gồ rõ ở mặt lưng khớp bàn–ngón I.",
     "speakerNotes": "Cơ chế đau và hướng điều trị cứng khớp ngón cái."
   },
   {
@@ -446,8 +446,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trước khi gọt chai ở ngón chân biến dạng, hãy kiểm tra độ mềm dẻo của khớp (linh hoạt hay cố định) để chọn đúng dụng cụ silicon hỗ trợ.",
-    "imageFile": "img_086.jpg",
-    "imageCaption": "Các biến dạng thường gặp của các ngón chân nhỏ (ngón búa, ngón vuốt, ngón vồ).",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Phân biệt 3 biến dạng chính của các ngón chân nhỏ."
   },
   {
@@ -478,8 +478,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Phát hiện sớm hội chứng tiền trật khớp trước khi rách hoàn toàn tấm gân gan bàn chân giúp tránh biến dạng chồng ngón vĩnh viễn.",
-    "imageFile": "img_091.jpg",
-    "imageCaption": "Hội chứng tiền trật khớp ngón chân (rách tấm gân gan bàn chân) giai đoạn sớm.",
+    "imageFile": "img_100.jpg",
+    "imageCaption": "Hình 9.4: Hội chứng tiền trật khớp giai đoạn muộn với ngón chân thứ hai nâng cao và lệch trục.",
     "speakerNotes": "Nhận diện hội chứng tiền trật khớp giai đoạn sớm."
   },
   {
@@ -494,8 +494,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đặt đệm xương bàn chân đúng vị trí (ngay gần so với chỏm xương đau, không đặt trực tiếp dưới điểm đau) mới đạt hiệu quả giảm áp tối ưu.",
-    "imageFile": "img_092.jpg",
-    "imageCaption": "Hội chứng tiền trật khớp giai đoạn muộn với trật hoàn toàn đốt gần ngón chân thứ hai.",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Hướng dẫn đặt đệm giảm áp đúng giải phẫu."
   },
   {
@@ -510,8 +510,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đánh giá tiến triển suy gân cơ chày sau qua 4 giai đoạn để chọn đúng phương pháp: lót giày, nẹp AFO hay phẫu thuật.",
-    "imageFile": "img_098.jpg",
-    "imageCaption": "Bàn chân bẹt mắc phải (pes planus) liên quan rối loạn chức năng gân cơ chày sau.",
+    "imageFile": "img_103.jpg",
+    "imageCaption": "Hình 10.3: Bản đồ áp lực gan chân điển hình ở bệnh nhân suy chức năng gân cơ chày sau (bàn chân bẹt mắc phải).",
     "speakerNotes": "Nhận diện bàn chân bẹt mắc phải do suy gân cơ chày sau."
   },
   {
@@ -526,8 +526,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Hạn chế tiêm corticosteroid trực tiếp vào gân Achilles vì làm tăng nguy cơ đứt gân ở người cao tuổi.",
-    "imageFile": "img_099.jpg",
-    "imageCaption": "Biến dạng Haglund với ụ xương phì đại mặt sau trên xương gót gây viêm gân Achilles.",
+    "imageFile": "img_104.jpg",
+    "imageCaption": "Hình 10.5: Biến dạng Haglund với ụ xương phì đại mặt sau trên xương gót gây cọ xát gân Achilles.",
     "speakerNotes": "Xử trí an toàn biến dạng Haglund và viêm gân Achilles."
   },
   {
@@ -542,8 +542,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bàn chân vòm cao nặng mới tiến triển ở người cao tuổi cần tầm soát các nguyên nhân thần kinh tiềm ẩn.",
-    "imageFile": "img_100.jpg",
-    "imageCaption": "Bàn chân vòm cao (pes cavus) làm tăng áp lực cục bộ dưới gót và các chỏm xương bàn.",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Đặc điểm cơ sinh học của bàn chân vòm cao."
   },
   {
@@ -558,8 +558,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Ở bệnh nhân mất cảm giác bàn chân, phải theo dõi sát vị trí dán đệm sau 24–48 giờ đầu để chắc chắn không gây tổn thương da mới.",
-    "imageFile": "img_111.jpg",
-    "imageCaption": "Dụng cụ silicon đúc sẵn: giá đỡ ngón chân (A) và miếng đệm tách kẽ ngón (B).",
+    "imageFile": "img_114.jpg",
+    "imageCaption": "Hình 11.5: Các dụng cụ chỉnh hình silicon đúc sẵn: đệm gót, đệm bàn chân trước và miếng tách kẽ ngón.",
     "speakerNotes": "Giới thiệu các dụng cụ silicon tách kẽ và đỡ ngón."
   },
   {
@@ -574,8 +574,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Một chiếc lót giày chỉnh hình tốt nhưng không nhét vừa đôi giày của bệnh nhân sẽ không mang lại giá trị lâm sàng nào.",
-    "imageFile": "img_112.jpg",
-    "imageCaption": "Lót giày chỉnh hình cá nhân hóa (custom orthoses): chỉnh khuôn thạch cao (A) và thành phẩm (B).",
+    "imageFile": "img_120.jpg",
+    "imageCaption": "Hình 11.10: Nẹp cổ chân – bàn chân (AFO) dạng lò xo lá (trái) và dạng có khớp bản lề (phải).",
     "speakerNotes": "So sánh lót giày đúc sẵn và cá nhân hóa."
   },
   {
@@ -590,8 +590,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Tập làm quen tăng dần thời gian mang nẹp AFO mỗi ngày giúp tránh phồng rộp và tăng sự tuân thủ điều trị.",
-    "imageFile": "img_113.jpg",
-    "imageCaption": "Nẹp cổ chân–bàn chân (AFO) hỗ trợ ổn định cổ chân và bàn chân ở người cao tuổi.",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Ứng dụng nẹp AFO ở người cao tuổi."
   },
   {
@@ -606,8 +606,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn đo lại cả chiều dài và chiều rộng hai bàn chân vào cuối ngày (khi chân hơi phù nhẹ) khi tư vấn chọn giày mới.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Các kiểu giày dép không phù hợp thường gặp làm tăng nguy cơ đau chân và té ngã ở người cao tuổi.",
+    "imageFile": "img_121.jpg",
+    "imageCaption": "Hình 12.1: Giày mũi nhọn chật hẹp không phù hợp gây chèn ép biến dạng bàn chân ở người cao tuổi.",
     "speakerNotes": "Các mẫu giày dép thường gây hại cho người cao tuổi."
   },
   {
@@ -622,8 +622,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đảm bảo khoảng trống đầu ngón từ 1–1,5 cm kể từ ngón chân dài nhất khi đứng chịu lực.",
-    "imageFile": "img_002.jpg",
-    "imageCaption": "Giày y tế đặt làm riêng (custom-made footwear) kèm lót giảm áp cho bàn chân biến dạng nặng.",
+    "imageFile": "img_126.jpg",
+    "imageCaption": "Hình 12.8: Thiết bị bọc đế chống trượt Yaktrax® Walker hỗ trợ phòng ngừa té ngã trên bề mặt trơn.",
     "speakerNotes": "Các giải pháp điều chỉnh giày y tế."
   },
   {
@@ -638,8 +638,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Khuyến khích bệnh nhân mang giày nhẹ, đế vững chắc cả khi đi lại trong nhà thay vì đi chân trần hoặc mang tất trơn.",
-    "imageFile": "img_003.jpg",
-    "imageCaption": "Thiết bị bọc đế chống trượt hỗ trợ phòng ngừa té ngã khi đi trên bề mặt trơn.",
+    "imageFile": "",
+    "imageCaption": "",
     "speakerNotes": "Tổng kết tiêu chuẩn đôi giày an toàn."
   }
 ];

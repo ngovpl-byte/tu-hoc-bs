@@ -131,7 +131,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.1"
   },
   {
     "id": "2",
@@ -310,7 +311,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.2"
   },
   {
     "id": "3",
@@ -437,7 +439,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.3"
   },
   {
     "id": "4",
@@ -590,7 +593,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.4"
   },
   {
     "id": "5",
@@ -742,7 +746,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.5"
   },
   {
     "id": "6",
@@ -784,7 +789,7 @@ window.BOOK_CHAPTERS = [
             "width": 424,
             "height": 322,
             "figureCode": "Hình 6.1",
-            "caption": "Đánh dấu vùng mỡ tích tụ và thực hiện tiêm điểm sâu theo lưới ô vuông chuẩn hóa."
+            "caption": "Thực hành tiêm mesotherapy bằng súng tiêm mesogun ở vùng đùi trong."
           },
           {
             "type": "image",
@@ -792,7 +797,7 @@ window.BOOK_CHAPTERS = [
             "width": 426,
             "height": 298,
             "figureCode": "Hình 6.2",
-            "caption": "Kết quả thu gọn đường nét vùng bụng và hông sau liệu trình tạo hình cơ thể không phẫu thuật."
+            "caption": "Hình ảnh vùng thân mình – bụng nhìn nghiêng sau liệu trình tạo hình cơ thể không phẫu thuật."
           }
         ]
       },
@@ -836,7 +841,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.6"
   },
   {
     "id": "7",
@@ -886,7 +892,7 @@ window.BOOK_CHAPTERS = [
             "width": 426,
             "height": 268,
             "figureCode": "Hình 7.1",
-            "caption": "Cải thiện bọng mỡ mi dưới sau điều trị bằng tiêm vi liều PPC (trước và sau theo dõi 15 ngày)."
+            "caption": "Hình ảnh túi mỡ mi dưới nổi rõ trước khi cân nhắc điều trị vùng quanh mắt."
           },
           {
             "type": "image",
@@ -934,11 +940,12 @@ window.BOOK_CHAPTERS = [
             "width": 424,
             "height": 265,
             "figureCode": "Hình 7.4",
-            "caption": "Cải thiện các nếp gấp mỡ vùng lưng trước (trái) và sau hai buổi tiêm PPC/DC (phải)."
+            "caption": "Các nếp gấp mỡ vùng lưng trước khi thực hiện liệu trình tiêm tan mỡ."
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.7"
   },
   {
     "id": "8",
@@ -972,7 +979,7 @@ window.BOOK_CHAPTERS = [
             "width": 424,
             "height": 508,
             "figureCode": "Hình 8.1",
-            "caption": "Cải thiện tình trạng cellulite và đường nét đùi trước (A) và sau hai buổi mesotherapy kết hợp tạo hình (B)."
+            "caption": "Hình ảnh vùng đùi trước với bề mặt da tương đối mịn."
           },
           {
             "type": "image",
@@ -980,7 +987,7 @@ window.BOOK_CHAPTERS = [
             "width": 424,
             "height": 399,
             "figureCode": "Hình 8.2",
-            "caption": "Bệnh nhân cellulite độ 4 trước điều trị (A) và đáp ứng làm mịn bề mặt da sau 4 buổi điều trị (B)."
+            "caption": "Hình ảnh vùng đùi trước – gối ở bệnh nhân đánh giá cellulite và đường nét chi dưới."
           }
         ]
       },
@@ -1039,7 +1046,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.8"
   },
   {
     "id": "9",
@@ -1069,7 +1077,7 @@ window.BOOK_CHAPTERS = [
             "width": 433,
             "height": 368,
             "figureCode": "Hình 9.1",
-            "caption": "Cấu trúc giải phẫu vi thể thân sợi tóc gồm lớp biểu bì ngoài, vỏ chứa sắc tố keratin và tủy tóc."
+            "caption": "Sơ đồ cắt ngang giải phẫu da và nang lông với các lớp biểu bì, trung bì và cấu trúc sợi tóc."
           },
           {
             "type": "image",
@@ -1108,7 +1116,7 @@ window.BOOK_CHAPTERS = [
             "width": 425,
             "height": 302,
             "figureCode": "Hình 9.4",
-            "caption": "Rụng tóc kiểu nam giới giai đoạn II theo phân loại Hamilton với đường chân tóc lùi nhẹ vùng trán – thái dương."
+            "caption": "Thưa tóc lan tỏa vùng đỉnh và giữa da đầu (rụng tóc kiểu đỉnh đầu)."
           },
           {
             "type": "image",
@@ -1171,7 +1179,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.9"
   },
   {
     "id": "10",
@@ -1201,7 +1210,7 @@ window.BOOK_CHAPTERS = [
             "width": 424,
             "height": 282,
             "figureCode": "Hình 10.1",
-            "caption": "Biến chứng tại chỗ sau tiêm mesotherapy: bầm tím thông thường (A) và nhiễm khuẩn Mycobacterium không điển hình tạo nốt viêm loét kéo dài (B)."
+            "caption": "Biến chứng bầm tím khu trú vùng bụng dưới sau tiêm mesotherapy."
           },
           {
             "type": "callout",
@@ -1257,6 +1266,7 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.10"
   }
 ];

@@ -1,326 +1,177 @@
 [
   {
-    "file": "img_001.jpg",
-    "width": 570,
-    "height": 156,
-    "chapter": "1",
-    "figureCode": "Hình 1.1",
-    "caption": "Ba trụ cột của y học tái tạo mô trong trẻ hóa thẩm mỹ.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+    "file": "img_015.jpg",
+    "caption": "Sơ đồ giải phẫu 5 lớp khuôn mặt và hệ thống dây chằng giữ – khoang mô sâu",
+    "chapter": "1"
   },
   {
     "file": "img_002.jpg",
-    "width": 382,
-    "height": 568,
-    "chapter": "1",
-    "figureCode": "Hình 1.2",
-    "caption": "Cơ chế truyền tín hiệu cận tiết kích thích nguyên bào sợi và tân sinh mạch máu.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_020.jpg",
-    "width": 382,
-    "height": 463,
-    "chapter": "2",
-    "figureCode": "Hình 2.1",
-    "caption": "So sánh cấu trúc ranh giới bì – thượng bì và mật độ collagen giữa da trẻ và da lão hóa.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_021.jpg",
-    "width": 382,
-    "height": 463,
-    "chapter": "2",
-    "figureCode": "Hình 2.2",
-    "caption": "Sự biến đổi của nguyên bào sợi và hệ mao mạch nhú bì trong quá trình lão hóa.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_039.jpg",
-    "width": 382,
-    "height": 289,
-    "chapter": "3",
-    "figureCode": "Hình 3.1",
-    "caption": "Minh họa tiến trình cải thiện sẹo mụn và chất lượng da qua phác đồ tái tạo đa tầng.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_040.jpg",
-    "width": 382,
-    "height": 288,
-    "chapter": "3",
-    "figureCode": "Hình 3.2",
-    "caption": "Đối chiếu hình ảnh trước và sau điều trị tái tạo đa tầng sẹo mụn và lão hóa.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_058.jpg",
-    "width": 508,
-    "height": 338,
-    "chapter": "4",
-    "figureCode": "Hình 4.1",
-    "caption": "Quy trình thu hoạch mô mỡ tự thân nhẹ nhàng và phân tách quần thể tế bào tái tạo.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_059.jpg",
-    "width": 758,
-    "height": 320,
-    "chapter": "4",
-    "figureCode": "Hình 4.2",
-    "caption": "So sánh ứng dụng của Microfat bù thể tích và Nanofat tiêm nông trẻ hóa chất lượng da.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_077.jpg",
-    "width": 372,
-    "height": 296,
-    "chapter": "5",
-    "figureCode": "Hình 5.1",
-    "caption": "Thành phần tế bào đa dạng bên trong phân đoạn mạch máu mô đệm (SVF).",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_078.jpg",
-    "width": 394,
-    "height": 296,
-    "chapter": "5",
-    "figureCode": "Hình 5.2",
-    "caption": "Ứng dụng SVF kích thích tân sinh mạch máu và làm mềm mô sẹo xơ.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_096.jpg",
-    "width": 366,
-    "height": 458,
-    "chapter": "6",
-    "figureCode": "Hình 6.1",
-    "caption": "Cơ chế tín hiệu nội bào khi các yếu tố tăng trưởng gắn vào thụ thể màng tế bào.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_097.jpg",
-    "width": 348,
-    "height": 458,
-    "chapter": "6",
-    "figureCode": "Hình 6.2",
-    "caption": "Sơ đồ tác động của EGF, bFGF và VEGF lên quá trình tái tạo thượng bì – trung bì.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_115.jpg",
-    "width": 308,
-    "height": 564,
-    "chapter": "7",
-    "figureCode": "Hình 7.1",
-    "caption": "Phân tích vùng chảy xệ tầng mặt dưới và kế hoạch phối hợp nâng cơ tái tạo đa mô thức.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_116.jpg",
-    "width": 330,
-    "height": 493,
-    "chapter": "7",
-    "figureCode": "Hình 7.2",
-    "caption": "Kết quả nâng cơ viền hàm và cải thiện chất lượng da sau 3–6 tháng điều trị đa mô thức.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_134.jpg",
-    "width": 308,
-    "height": 401,
-    "chapter": "8",
-    "figureCode": "Hình 8.1",
-    "caption": "So sánh quy trình ly tâm và cấu trúc mạng lưới fibrin giữa PRP và PRF.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_135.jpg",
-    "width": 382,
-    "height": 288,
-    "chapter": "8",
-    "figureCode": "Hình 8.2",
-    "caption": "Ứng dụng tiêm vi điểm PRP vùng da đầu và PRF trong trẻ hóa vùng quanh mắt.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_153.jpg",
-    "width": 358,
-    "height": 426,
-    "chapter": "9",
-    "figureCode": "Hình 9.1",
-    "caption": "Cơ chế đưa PRP và dưỡng chất tái tạo qua vi kênh laser phân đoạn / lăn kim.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_154.jpg",
-    "width": 364,
-    "height": 494,
-    "chapter": "9",
-    "figureCode": "Hình 9.2",
-    "caption": "Phối hợp căng chỉ sinh học với liệu pháp tái tạo mô cải thiện cấu trúc da.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_172.jpg",
-    "width": 356,
-    "height": 322,
-    "chapter": "10",
-    "figureCode": "Hình 10.1",
-    "caption": "Tổng hợp kết quả lâm sàng trước – sau của các phác đồ y học tái tạo thẩm mỹ.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_173.jpg",
-    "width": 310,
-    "height": 385,
-    "chapter": "10",
-    "figureCode": "Hình 10.2",
-    "caption": "Hướng phát triển tương lai của exosome vô bào và kỹ thuật mô trong da liễu thẩm mỹ.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_015.jpg",
-    "width": 708,
-    "height": 573,
-    "chapter": "2",
-    "figureCode": "Hình 2",
-    "caption": "Cơ sở Khoa học của Tế bào gốc Nhau thai",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_029.jpg",
-    "width": 382,
-    "height": 507,
-    "chapter": "4",
-    "figureCode": "Hình 4",
-    "caption": "Cấu trúc Mô mỡ & Sinh học ADSC",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_030.jpg",
-    "width": 382,
-    "height": 507,
-    "chapter": "4",
-    "figureCode": "Hình 4",
-    "caption": "Kỹ thuật Thu hoạch, Xử lý & Phòng tránh Biến chứng",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_043.jpg",
-    "width": 366,
-    "height": 418,
-    "chapter": "5",
-    "figureCode": "Hình 5",
-    "caption": "Chỉ định Lâm sàng & Kiểm soát Nguy cơ",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_050.jpg",
-    "width": 358,
-    "height": 271,
-    "chapter": "6",
-    "figureCode": "Hình 6",
-    "caption": "Cơ sở Khoa học & Ba Chỉ định Chính",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_051.jpg",
-    "width": 382,
-    "height": 255,
-    "chapter": "6",
-    "figureCode": "Hình 6",
-    "caption": "Triển vọng Chỉnh sửa Gen & Đạo đức Y khoa",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_083.jpg",
-    "width": 758,
-    "height": 441,
-    "chapter": "7",
-    "figureCode": "Hình 7",
-    "caption": "Chiến lược Phối hợp 5 Lớp Khuôn mặt",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_084.jpg",
-    "width": 758,
-    "height": 402,
-    "chapter": "7",
-    "figureCode": "Hình 7",
-    "caption": "Quản lý Hậu phẫu & Diễn tiến Lành thương",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_150.jpg",
-    "width": 378,
-    "height": 279,
-    "chapter": "9",
-    "figureCode": "Hình 9",
-    "caption": "Hiệp đồng giữa Tổn thương Có kiểm soát & Tái tạo Tế bào",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_151.jpg",
-    "width": 382,
-    "height": 280,
-    "chapter": "9",
-    "figureCode": "Hình 9",
-    "caption": "Phối hợp Botulinum Toxin Type A & Chất làm đầy",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_183.jpg",
-    "width": 382,
-    "height": 393,
-    "chapter": "10",
-    "figureCode": "Hình 10",
-    "caption": "Bài học từ Hệ thống Ca bệnh Trước và Sau",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
-  },
-  {
-    "file": "img_184.jpg",
-    "width": 382,
-    "height": 372,
-    "chapter": "10",
-    "figureCode": "Hình 10",
-    "caption": "Tầm nhìn Tương lai: Hội tụ Sinh học & Thẩm mỹ",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+    "caption": "Ảnh phân tích VISIA góc thẳng cho thấy tăng sắc tố và nám da vùng mặt",
+    "chapter": "1"
   },
   {
     "file": "img_022.jpg",
-    "width": 382,
-    "height": 365,
-    "chapter": "3",
-    "figureCode": "Hình 3",
-    "caption": "Bệnh nhân nữ 28 tuổi, loại da Fitzpatrick II, đến khám vì tình trạng tổn thương viêm da mặt kéo dài sau tuổi dậy thì.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+    "caption": "Ảnh VISIA góc nghiêng phải đánh giá các đốm sắc tố nông và sâu",
+    "chapter": "1"
   },
   {
     "file": "img_152.jpg",
-    "width": 344,
-    "height": 426,
-    "chapter": "9",
-    "figureCode": "Hình 9",
-    "caption": "Bệnh nhân nữ khoảng 30 tuổi, da loại II, đến khám vì các dấu hiệu lão hóa sớm tập trung chủ yếu ở nếp nhăn dưới mắt và quanh mắt.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+    "caption": "Ảnh VISIA góc thẳng trước điều trị ở bệnh nhân nữ trung niên với rãnh lệ sâu và bọng mắt",
+    "chapter": "2"
+  },
+  {
+    "file": "img_153.jpg",
+    "caption": "Ảnh VISIA góc thẳng sau điều trị cho thấy cải thiện độ mịn da và vùng quanh mắt",
+    "chapter": "2"
+  },
+  {
+    "file": "img_020.jpg",
+    "caption": "Ảnh VISIA góc nghiêng trái trước điều trị ở nữ bệnh nhân mụn trứng cá viêm – mủ nặng vùng má",
+    "chapter": "3"
+  },
+  {
+    "file": "img_021.jpg",
+    "caption": "Ảnh VISIA góc nghiêng trái sau điều trị cho thấy giảm rõ rệt tổn thương viêm và ban đỏ vùng má",
+    "chapter": "3"
+  },
+  {
+    "file": "img_029.jpg",
+    "caption": "Ảnh VISIA góc thẳng trước điều trị sẹo chấn thương vùng mặt dưới ở bệnh nhân nam",
+    "chapter": "3"
+  },
+  {
+    "file": "img_030.jpg",
+    "caption": "Ảnh VISIA góc thẳng sau điều trị cho thấy cải thiện bề mặt sẹo và độ đồng đều màu da",
+    "chapter": "3"
+  },
+  {
+    "file": "img_039.jpg",
+    "caption": "Ảnh chụp thẳng trước điều trị lão hóa và giảm thể tích mô mềm vùng mặt",
+    "chapter": "4"
+  },
+  {
+    "file": "img_040.jpg",
+    "caption": "Ảnh chụp thẳng sau điều trị cho thấy phục hồi thể tích và nét tươi trẻ vùng mặt",
+    "chapter": "4"
   },
   {
     "file": "img_085.jpg",
-    "width": 308,
-    "height": 406,
-    "chapter": "7",
-    "figureCode": "Hình 7",
-    "caption": "Sơ đồ/hình ảnh lâm sàng minh họa kỹ thuật tiêm chất làm đầy kích thích sinh học (CMC kết hợp vi cầu PCL) vào vùng sống mũi và đầu cằm.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+    "caption": "Ảnh đánh giá hình thể vùng thân trước khi thu hoạch mô mỡ tự thân",
+    "chapter": "4"
   },
   {
     "file": "img_086.jpg",
-    "width": 292,
-    "height": 482,
-    "chapter": "7",
-    "figureCode": "Hình 7",
-    "caption": "Quan sát bệnh nhân nằm ngửa dưới săng mổ xanh trong khi bác sĩ tiến hành tiêm vùng má bằng cannula.",
-    "source": "Y học Tái tạo trong Thẩm mỹ — Aamer Khan"
+    "caption": "Ảnh đánh giá hình thể vùng thân theo dõi sau tạo hình và thu hoạch mô mỡ",
+    "chapter": "4"
+  },
+  {
+    "file": "img_077.jpg",
+    "caption": "Ảnh nghiêng phải trước điều trị tăng sắc tố sau viêm (PIH) ở bệnh nhân da Fitzpatrick V–VI",
+    "chapter": "5"
+  },
+  {
+    "file": "img_078.jpg",
+    "caption": "Ảnh nghiêng phải sau điều trị cho thấy làm sáng rõ rệt các mảng PIH trên nền da sẫm màu",
+    "chapter": "5"
+  },
+  {
+    "file": "img_096.jpg",
+    "caption": "Ảnh chụp thẳng trước điều trị ở bệnh nhân nữ lớn tuổi với da chùng và nếp nhăn tĩnh",
+    "chapter": "6"
+  },
+  {
+    "file": "img_097.jpg",
+    "caption": "Ảnh chụp thẳng sau điều trị cho thấy cải thiện độ săn chắc và chất lượng da vùng mặt",
+    "chapter": "6"
+  },
+  {
+    "file": "img_050.jpg",
+    "caption": "Thao tác chuẩn bị và tiêm vùng thái dương – trước tai trong quy trình trẻ hóa mô mềm",
+    "chapter": "6"
+  },
+  {
+    "file": "img_051.jpg",
+    "caption": "Ảnh theo dõi sau thủ thuật tiêm vùng thái dương – trước tai",
+    "chapter": "6"
+  },
+  {
+    "file": "img_043.jpg",
+    "caption": "Ảnh chụp thẳng trước điều trị ở bệnh nhân nữ lớn tuổi (áo vàng) với chùng nhão vùng mặt dưới – cổ",
+    "chapter": "7"
+  },
+  {
+    "file": "img_116.jpg",
+    "caption": "Ảnh chụp thẳng sau điều trị ở bệnh nhân nữ lớn tuổi (áo vàng) cho thấy đường viền hàm gọn hơn",
+    "chapter": "7"
+  },
+  {
+    "file": "img_083.jpg",
+    "caption": "Ảnh ghép hai góc (thẳng và nghiêng trái) trước điều trị trẻ hóa khuôn mặt đa tầng",
+    "chapter": "7"
+  },
+  {
+    "file": "img_084.jpg",
+    "caption": "Ảnh ghép hai góc (thẳng cười và nghiêng phải) sau điều trị cho thấy nét mặt tự nhiên",
+    "chapter": "7"
+  },
+  {
+    "file": "img_115.jpg",
+    "caption": "Ảnh nghiêng trái đánh giá vùng môi, rãnh mũi má và đường viền hàm",
+    "chapter": "7"
+  },
+  {
+    "file": "img_134.jpg",
+    "caption": "Ảnh nghiêng trái đánh giá cấu trúc da, đường viền hàm và vùng cổ trước liệu trình PRF/PRP",
+    "chapter": "8"
+  },
+  {
+    "file": "img_135.jpg",
+    "caption": "Ảnh cận cảnh vùng mặt giữa – dưới cho thấy nếp nhăn tĩnh và rãnh mũi má sâu trước điều trị",
+    "chapter": "8"
+  },
+  {
+    "file": "img_154.jpg",
+    "caption": "Ảnh nghiêng trái vùng hàm dưới – cổ ở bệnh nhân lớn tuổi đánh giá độ đàn hồi da",
+    "chapter": "8"
+  },
+  {
+    "file": "img_150.jpg",
+    "caption": "Ảnh cận cảnh má trái trước điều trị ban đỏ và sẹo lõm sau mụn ở phụ nữ trẻ",
+    "chapter": "9"
+  },
+  {
+    "file": "img_151.jpg",
+    "caption": "Ảnh cận cảnh má trái sau điều trị phối hợp cho thấy giảm đỏ và làm phẳng sẹo rõ rệt",
+    "chapter": "9"
+  },
+  {
+    "file": "img_058.jpg",
+    "caption": "Thao tác luồn chỉ nâng cơ trong phẫu trường vùng má",
+    "chapter": "9"
+  },
+  {
+    "file": "img_059.jpg",
+    "caption": "Ảnh ba góc (nghiêng trái, thẳng, nghiêng phải) sau thủ thuật nâng chỉ với băng định vị vùng trán",
+    "chapter": "9"
+  },
+  {
+    "file": "img_172.jpg",
+    "caption": "Ảnh đánh giá góc thẳng trước–sau ở bệnh nhân nam châu Á trong tổng kết ca lâm sàng",
+    "chapter": "10"
+  },
+  {
+    "file": "img_173.jpg",
+    "caption": "Ảnh góc nghiêng phải đánh giá cấu trúc mô mềm và đường viền hàm ở bệnh nhân nam châu Á",
+    "chapter": "10"
+  },
+  {
+    "file": "img_183.jpg",
+    "caption": "Ảnh chụp thẳng trước điều trị ở bệnh nhân nữ trẻ châu Á",
+    "chapter": "10"
+  },
+  {
+    "file": "img_184.jpg",
+    "caption": "Ảnh chụp thẳng theo dõi sau thủ thuật ở bệnh nhân nữ trẻ châu Á",
+    "chapter": "10"
   }
 ]

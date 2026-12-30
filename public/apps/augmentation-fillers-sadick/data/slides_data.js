@@ -3,7 +3,7 @@ window.SLIDES_DATA = [
     "chapter": "0",
     "layout": "title",
     "title": "Chất làm đầy Tăng thể tích (Augmentation Fillers)",
-    "subtitle": "Tổng hợp 10 chuyên đề · 44 MCQ · 14 Spot Test · 10 Case Rubric 10đ",
+    "subtitle": "Tổng hợp 10 chuyên đề · 44 MCQ · 15 Spot Test · 10 Case Rubric 10đ",
     "bullets": [
       "Phần 1 (Chương 1–4): Lựa chọn filler lý tưởng, tư vấn đồng thuận, HA và các thế hệ Collagen",
       "Phần 2 (Chương 5–8): CaHA (Radiesse), PMMA (ArteFill), ePTFE, PLLA (Sculptra) và Mỡ tự thân",
@@ -28,12 +28,12 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Với bệnh nhân mới tiêm lần đầu còn do dự, HA luôn là lựa chọn an toàn nhất nhờ khả năng giải thể bằng hyaluronidase.",
     "imageFile": "img_005.jpg",
-    "imageCaption": "Đánh giá vùng môi và da mỏng quanh miệng trước khi chọn filler",
+    "imageCaption": "Làn da mỏng manh, ít mô mỡ dưới da vùng môi và quanh miệng trước khi lựa chọn filler độ nhớt thấp.",
     "speakerNotes": "Nhấn mạnh sự tương thích giữa độ dày da và độ nhớt sản phẩm."
   },
   {
     "chapter": "1",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Đối chiếu 4 Nhóm Chất làm đầy Chính trong Lâm sàng",
     "subtitle": "Chương 1 · Phân loại Vật liệu",
     "bullets": [
@@ -74,13 +74,13 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Không bao giờ tiêm vật liệu bán vĩnh viễn hoặc vĩnh viễn vào vùng da cực mỏng như rãnh lệ hay viền môi.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_002.jpg",
+    "imageCaption": "Năm kỹ thuật tiêm chất làm đầy cơ bản: đâm xuyên liên tiếp, luồn chỉ thẳng, tiêm điểm sâu (depot), đan chéo và hình quạt.",
     "speakerNotes": "Bảng so sánh nhanh 4 nhóm filler chủ lực."
   },
   {
     "chapter": "2",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Tư vấn Bệnh nhân & Đồng thuận Hiểu biết (Informed Consent)",
     "subtitle": "Chương 2 · Quản trị Rủi ro & Giao tiếp",
     "bullets": [
@@ -108,8 +108,8 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Dành thời gian cho bệnh nhân suy nghĩ kỹ trước khi tiêm vật liệu dài hạn giúp giảm tối đa khiếu nại pháp lý.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_013.jpg",
+    "imageCaption": "Phản ứng sưng nề khu trú tại rãnh mũi má 6 tháng sau tiêm Restylane cần đánh giá và xử trí giải thể bằng hyaluronidase.",
     "speakerNotes": "Quy trình tư vấn và đồng thuận chuẩn y khoa."
   },
   {
@@ -124,13 +124,50 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đánh giá khả năng hút nước của từng loại gel HA giúp tránh tình trạng phù căng quá mức sau tiêm vài tuần.",
-    "imageFile": "img_014.jpg",
-    "imageCaption": "Kết quả làm đầy rãnh mũi má hai bên bằng gel HA hạt lớn",
+    "imageFile": "img_027.jpg",
+    "imageCaption": "Hiệu quả làm đầy rãnh mũi má hai bên bằng gel HA hạt lớn (Perlane) trước và sau điều trị.",
     "speakerNotes": "Giải thích cấu trúc và ứng dụng lâm sàng của HA."
   },
   {
-    "chapter": "4",
+    "chapter": "3",
     "layout": "table",
+    "title": "So sánh HA Dạng hạt (Biphasic) và HA Đồng nhất (Monophasic)",
+    "subtitle": "Chương 3 · Đặc tính Lưu biến học HA",
+    "bullets": [
+      "Hiểu rõ cấu trúc gel giúp chọn đúng sản phẩm cho từng vùng giải phẫu."
+    ],
+    "table": {
+      "headers": [
+        "Đặc điểm",
+        "HA Dạng hạt (Biphasic / NASHA)",
+        "HA Đồng nhất (Monophasic)"
+      ],
+      "rows": [
+        [
+          "Cấu trúc",
+          "Hạt gel liên kết chéo trong chất mang tự do",
+          "Khối gel đồng nhất liên tục"
+        ],
+        [
+          "Tính nâng đỡ & đàn hồi",
+          "Cao, giữ khối tốt ở lớp sâu",
+          "Mịn mượt, độ kết dính và dàn trải đều"
+        ],
+        [
+          "Ứng dụng tiêu biểu",
+          "Gò má, rãnh mũi má sâu, nâng cấu trúc",
+          "Môi, rãnh nông, tinh chỉnh bề mặt"
+        ]
+      ]
+    },
+    "pearl": "Cả hai dòng HA đều bị thủy phân nhanh chóng bởi hyaluronidase khi cần điều chỉnh.",
+    "imageFile": "",
+    "imageCaption": "",
+    "speakerNotes": "Phân biệt hai công nghệ sản xuất gel HA phổ biến."
+  },
+  {
+    "chapter": "4",
+    "layout": "two_col_image",
     "title": "Tiến hóa của Các Thế hệ Chất làm đầy Collagen",
     "subtitle": "Chương 4 · Sản phẩm Collagen",
     "bullets": [
@@ -166,8 +203,8 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Kỹ thuật xếp tầng (collagen bền ở sâu + collagen mềm ở nông) rất phù hợp tinh chỉnh viền môi và nếp nhăn mảnh.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_035.jpg",
+    "imageCaption": "Kỹ thuật tiêm vùng môi ba bước: (A) luồn chỉ viền môi, (B) nắn chỉnh tạo hình và (C) tiêm góc 10 độ xử lý rãnh quanh miệng.",
     "speakerNotes": "Tổng kết 3 thế hệ collagen."
   },
   {
@@ -209,6 +246,39 @@ window.SLIDES_DATA = [
     "speakerNotes": "Đặc điểm và nguyên tắc tiêm Radiesse an toàn."
   },
   {
+    "chapter": "5",
+    "layout": "two_col_image",
+    "title": "Kỹ thuật Tiêm Gò má & Rãnh mũi má bằng CaHA",
+    "subtitle": "Chương 5 · Thực hành Radiesse",
+    "bullets": [
+      "Điểm vào tại rãnh mũi má và vùng gò má, rải hình quạt/luồn chỉ ở lớp dưới da sâu."
+    ],
+    "table": {
+      "headers": [
+        "Bước thực hiện",
+        "Kỹ thuật chuẩn"
+      ],
+      "rows": [
+        [
+          "Gây tê",
+          "Phong bế thần kinh dưới ổ mắt giúp bệnh nhân thoải mái"
+        ],
+        [
+          "Độ sâu đặt thuốc",
+          "Lớp dưới da sâu; tuyệt đối không vượt lên trên bờ dưới hốc mắt"
+        ],
+        [
+          "Hoàn thiện",
+          "Nắn chỉnh hai ngón tay làm mịn ngay sau tiêm và chườm lạnh"
+        ]
+      ]
+    },
+    "pearl": "Luôn giữ điểm tiêm CaHA dưới vành xương hốc mắt để tránh lộ khối ở vùng da mi dưới mỏng.",
+    "imageFile": "img_051.jpg",
+    "imageCaption": "Sơ đồ kỹ thuật luồn chỉ hình quạt và kẻ ô chéo tiêm CaHA vùng gò má/dưới gò má ở mặt phẳng sâu.",
+    "speakerNotes": "Chi tiết kỹ thuật tiêm Radiesse vùng giữa mặt."
+  },
+  {
     "chapter": "6",
     "layout": "two_col_image",
     "title": "Vi cầu PMMA (ArteFill) & Dữ liệu Theo dõi 5 Năm",
@@ -220,8 +290,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Với vật liệu vĩnh viễn như ArteFill, luôn tiêm vừa đủ hoặc hơi thiếu rồi bổ sung sau vài tháng thay vì chỉnh quá mức.",
-    "imageFile": "img_027.jpg",
-    "imageCaption": "Ảnh SEM vi cầu PMMA thế hệ mới có bề mặt trơn láng và kích thước đồng đều",
+    "imageFile": "img_055.jpg",
+    "imageCaption": "Ảnh kính hiển vi điện tử quét (SEM) cho thấy các vi cầu PMMA thế hệ mới (ArteFill) có bề mặt trơn láng và kích thước đồng đều 30–50 µm.",
     "speakerNotes": "Giải thích cơ sở khoa học giúp PMMA thế hệ mới giảm tỷ lệ u hạt."
   },
   {
@@ -260,7 +330,7 @@ window.SLIDES_DATA = [
   },
   {
     "chapter": "7",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Poly-L-Lactic Acid (Sculptra): Pha chế & Quy tắc 5-5-5",
     "subtitle": "Chương 7 · Kích thích Sinh học PLLA",
     "bullets": [
@@ -288,13 +358,13 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Bốn yếu tố pha đủ – ngâm đủ 24h – tiêm sâu – massage 5-5-5 giúp ngăn ngừa hầu hết nốt sần dưới da.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_087.jpg",
+    "imageCaption": "Kỹ thuật tiêm hỗn dịch Poly-L-lactic acid (Sculptra) theo đường đan chéo (A) và hình quạt (B) ở lớp dưới da sâu.",
     "speakerNotes": "Quy trình chuẩn hóa Sculptra giảm thiểu biến chứng nốt sần."
   },
   {
     "chapter": "7",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Cấy ghép ePTFE (Advanta) trong Tạo hình Môi & Rãnh mũi má",
     "subtitle": "Chương 7 · Cấy ghép Dạng dải",
     "bullets": [
@@ -318,9 +388,42 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Đánh dấu chính xác mốc giải phẫu khi bệnh nhân ngồi thẳng trước khi luồn dải cấy ghép ePTFE.",
+    "imageFile": "img_076.jpg",
+    "imageCaption": "Các dải cấy ghép Advanta ePTFE dạng tròn và bầu dục với cấu trúc hai độ xốp dùng nâng đỡ rãnh mũi má và môi.",
+    "speakerNotes": "Tổng quan về dải cấy ghép ePTFE."
+  },
+  {
+    "chapter": "7",
+    "layout": "table",
+    "title": "Phân kỳ Điều trị PLLA (Sculptra): Treat – Wait – Assess",
+    "subtitle": "Chương 7 · Chiến lược Phục hồi Thể tích",
+    "bullets": [
+      "Khác với HA cho thấy kết quả tức thì, hiệu quả của PLLA xuất hiện từ từ sau nhiều tuần."
+    ],
+    "table": {
+      "headers": [
+        "Giai đoạn",
+        "Diễn tiến mô học & Lâm sàng"
+      ],
+      "rows": [
+        [
+          "Ngày 1–3",
+          "Phù nhẹ do nước pha loãng, sau đó xẹp trở về trạng thái ban đầu"
+        ],
+        [
+          "Tuần 4–6",
+          "Vi hạt PLLA kích thích nguyên bào sợi tăng sinh collagen type I mới"
+        ],
+        [
+          "Đánh giá tái tiêm",
+          "Chỉ hẹn buổi tiếp theo sau tối thiểu 4–6 tuần để tránh chỉnh quá mức"
+        ]
+      ]
+    },
+    "pearl": "Phải giải thích trước cho bệnh nhân hiện tượng 'xẹp trở lại sau vài ngày' là bình thường trước khi collagen mới hình thành.",
     "imageFile": "",
     "imageCaption": "",
-    "speakerNotes": "Tổng quan về dải cấy ghép ePTFE."
+    "speakerNotes": "Quản lý kỳ vọng tiến triển theo thời gian của Sculptra."
   },
   {
     "chapter": "8",
@@ -334,13 +437,13 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Rải dải mỡ cực nhỏ qua nhiều đường hầm giúp tăng tối đa diện tích tiếp xúc mạch máu nuôi sống mảnh ghép.",
-    "imageFile": "img_044.jpg",
-    "imageCaption": "Kết quả 20 tháng sau cấy ghép mỡ tự thân tăng thể tích toàn mặt",
+    "imageFile": "img_102.jpg",
+    "imageCaption": "Bệnh nhân trước (A) và 20 tháng sau (B) phẫu thuật tăng thể tích toàn mặt bằng cấy ghép mỡ tự thân.",
     "speakerNotes": "Nguyên lý cấy mỡ tự thân đa tầng."
   },
   {
     "chapter": "8",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Hydrogel Polyalkylimide (Bio-Alcamid) & Bài học An toàn",
     "subtitle": "Chương 8 · Quản lý Biến chứng Muộn",
     "bullets": [
@@ -367,13 +470,13 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Khai thác tiền sử tiêm filler vĩnh viễn trước đây ở bệnh nhân để tránh đâm kim xuyên qua ổ gel cũ gây bùng phát nhiễm trùng.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_104.jpg",
+    "imageCaption": "Phản ứng viêm sưng muộn vùng má sau tiêm hydrogel polyalkylimide (Bio-Alcamid).",
     "speakerNotes": "Bài học cảnh giác từ vật liệu hydrogel vĩnh viễn."
   },
   {
     "chapter": "9",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Phối hợp Đa phương thức: BoNT + Filler + Laser/RF",
     "subtitle": "Chương 9 · Chiến lược Trẻ hóa Toàn diện",
     "bullets": [
@@ -401,17 +504,56 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Tuyệt đối không tiêm PLLA nông ở vùng rãnh lệ để tránh biến chứng dải gồ 'cuộn xúc xích'.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_110.jpg",
+    "imageCaption": "Kỹ thuật tiêm PLLA sâu sát màng xương vùng rãnh lệ dưới mắt; tránh tiêm nông để phòng tạo nốt sần lộ rõ.",
     "speakerNotes": "Cách kết hợp đa mô thức an toàn và hiệu quả."
   },
   {
-    "chapter": "10",
+    "chapter": "9",
     "layout": "table",
+    "title": "Lập Bản đồ Trẻ hóa Khuôn mặt Đa tầng",
+    "subtitle": "Chương 9 · Thực hành Tổng hợp",
+    "bullets": [
+      "Kết hợp hài hòa các vật liệu theo độ sâu giải phẫu để đạt kết quả tự nhiên nhất."
+    ],
+    "table": {
+      "headers": [
+        "Tầng giải phẫu",
+        "Vấn đề chính",
+        "Giải pháp ưu tiên"
+      ],
+      "rows": [
+        [
+          "Lớp cơ biểu cảm",
+          "Nếp nhăn động trán, gian mày, đuôi mắt",
+          "Độc tố botulinum (BoNT-A)"
+        ],
+        [
+          "Khoang mỡ sâu / Màng xương",
+          "Hóp thái dương, tụt gò má, thiếu cằm",
+          "CaHA, PLLA, HA G' cao hoặc Mỡ tự thân"
+        ],
+        [
+          "Trung bì / Niêm mạc môi",
+          "Rãnh mảnh, viền môi, rãnh lệ",
+          "HA mềm độ nhớt thấp hoặc Collagen"
+        ]
+      ]
+    },
+    "pearl": "Tôn trọng giải phẫu đa tầng giúp khuôn mặt trẻ trung tự nhiên mà không bị cứng đơ hay phù nề quá mức.",
+    "imageFile": "",
+    "imageCaption": "",
+    "speakerNotes": "Tổng kết tư duy thẩm mỹ đa tầng."
+  },
+  {
+    "chapter": "10",
+    "layout": "two_col_image",
     "title": "Nhận diện & Xử trí Biến chứng Sớm – Muộn của Filler",
     "subtitle": "Chương 10 · Cấp cứu & Xử trí Tai biến",
     "bullets": [
-      "Phát hiện sớm tắc mạch (đau chói, da tái trắng, ban tím lưới livedo) là yếu tố sống còn."
+      "Tắc mạch sớm (tái trắng, đau nhói, livedo reticularis): tiêm xung hyaluronidase ≥ 500 IU (500–1.500 IU/vùng) lặp lại mỗi 1 giờ đến khi hồng lại.",
+      "Phối hợp cấp cứu: nhai aspirin 300–325 mg, chườm ấm, kiểm tra thị lực; chuyển viện khẩn nếu nghi tắc động mạch mắt.",
+      "Biến chứng muộn (biofilm/u hạt): tránh đè lên vùng viêm, điều trị kháng sinh phù hợp và giải thể khối filler nếu có thể."
     ],
     "table": {
       "headers": [
@@ -443,8 +585,8 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Mọi phòng khám tiêm HA bắt buộc phải có sẵn hyaluronidase và phác đồ cấp cứu tắc mạch tại chỗ.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_112.jpg",
+    "imageCaption": "Mạng lưới ban tím dạng lưới (livedo reticularis) vùng trán – gốc mũi 14 giờ sau tiêm chất làm đầy cảnh báo tắc mạch sắp hoại tử.",
     "speakerNotes": "Tổng hợp xử trí biến chứng filler."
   },
   {
@@ -483,145 +625,5 @@ window.SLIDES_DATA = [
     "imageFile": "",
     "imageCaption": "",
     "speakerNotes": "Checklist dặn dò bệnh nhân sau thủ thuật."
-  },
-  {
-    "chapter": "3",
-    "layout": "table",
-    "title": "So sánh HA Dạng hạt (Biphasic) và HA Đồng nhất (Monophasic)",
-    "subtitle": "Chương 3 · Đặc tính Lưu biến học HA",
-    "bullets": [
-      "Hiểu rõ cấu trúc gel giúp chọn đúng sản phẩm cho từng vùng giải phẫu."
-    ],
-    "table": {
-      "headers": [
-        "Đặc điểm",
-        "HA Dạng hạt (Biphasic / NASHA)",
-        "HA Đồng nhất (Monophasic)"
-      ],
-      "rows": [
-        [
-          "Cấu trúc",
-          "Hạt gel liên kết chéo trong chất mang tự do",
-          "Khối gel đồng nhất liên tục"
-        ],
-        [
-          "Tính nâng đỡ & đàn hồi",
-          "Cao, giữ khối tốt ở lớp sâu",
-          "Mịn mượt, độ kết dính và dàn trải đều"
-        ],
-        [
-          "Ứng dụng tiêu biểu",
-          "Gò má, rãnh mũi má sâu, nâng cấu trúc",
-          "Môi, rãnh nông, tinh chỉnh bề mặt"
-        ]
-      ]
-    },
-    "pearl": "Cả hai dòng HA đều bị thủy phân nhanh chóng bởi hyaluronidase khi cần điều chỉnh.",
-    "imageFile": "",
-    "imageCaption": "",
-    "speakerNotes": "Phân biệt hai công nghệ sản xuất gel HA phổ biến."
-  },
-  {
-    "chapter": "5",
-    "layout": "table",
-    "title": "Kỹ thuật Tiêm Gò má & Rãnh mũi má bằng CaHA",
-    "subtitle": "Chương 5 · Thực hành Radiesse",
-    "bullets": [
-      "Điểm vào tại rãnh mũi má và vùng gò má, rải hình quạt/luồn chỉ ở lớp dưới da sâu."
-    ],
-    "table": {
-      "headers": [
-        "Bước thực hiện",
-        "Kỹ thuật chuẩn"
-      ],
-      "rows": [
-        [
-          "Gây tê",
-          "Phong bế thần kinh dưới ổ mắt giúp bệnh nhân thoải mái"
-        ],
-        [
-          "Độ sâu đặt thuốc",
-          "Lớp dưới da sâu; tuyệt đối không vượt lên trên bờ dưới hốc mắt"
-        ],
-        [
-          "Hoàn thiện",
-          "Nắn chỉnh hai ngón tay làm mịn ngay sau tiêm và chườm lạnh"
-        ]
-      ]
-    },
-    "pearl": "Luôn giữ điểm tiêm CaHA dưới vành xương hốc mắt để tránh lộ khối ở vùng da mi dưới mỏng.",
-    "imageFile": "",
-    "imageCaption": "",
-    "speakerNotes": "Chi tiết kỹ thuật tiêm Radiesse vùng giữa mặt."
-  },
-  {
-    "chapter": "7",
-    "layout": "table",
-    "title": "Phân kỳ Điều trị PLLA (Sculptra): Treat – Wait – Assess",
-    "subtitle": "Chương 7 · Chiến lược Phục hồi Thể tích",
-    "bullets": [
-      "Khác với HA cho thấy kết quả tức thì, hiệu quả của PLLA xuất hiện từ từ sau nhiều tuần."
-    ],
-    "table": {
-      "headers": [
-        "Giai đoạn",
-        "Diễn tiến mô học & Lâm sàng"
-      ],
-      "rows": [
-        [
-          "Ngày 1–3",
-          "Phù nhẹ do nước pha loãng, sau đó xẹp trở về trạng thái ban đầu"
-        ],
-        [
-          "Tuần 4–6",
-          "Vi hạt PLLA kích thích nguyên bào sợi tăng sinh collagen type I mới"
-        ],
-        [
-          "Đánh giá tái tiêm",
-          "Chỉ hẹn buổi tiếp theo sau tối thiểu 4–6 tuần để tránh chỉnh quá mức"
-        ]
-      ]
-    },
-    "pearl": "Phải giải thích trước cho bệnh nhân hiện tượng 'xẹp trở lại sau vài ngày' là bình thường trước khi collagen mới hình thành.",
-    "imageFile": "",
-    "imageCaption": "",
-    "speakerNotes": "Quản lý kỳ vọng tiến triển theo thời gian của Sculptra."
-  },
-  {
-    "chapter": "9",
-    "layout": "table",
-    "title": "Lập Bản đồ Trẻ hóa Khuôn mặt Đa tầng",
-    "subtitle": "Chương 9 · Thực hành Tổng hợp",
-    "bullets": [
-      "Kết hợp hài hòa các vật liệu theo độ sâu giải phẫu để đạt kết quả tự nhiên nhất."
-    ],
-    "table": {
-      "headers": [
-        "Tầng giải phẫu",
-        "Vấn đề chính",
-        "Giải pháp ưu tiên"
-      ],
-      "rows": [
-        [
-          "Lớp cơ biểu cảm",
-          "Nếp nhăn động trán, gian mày, đuôi mắt",
-          "Độc tố botulinum (BoNT-A)"
-        ],
-        [
-          "Khoang mỡ sâu / Màng xương",
-          "Hóp thái dương, tụt gò má, thiếu cằm",
-          "CaHA, PLLA, HA G' cao hoặc Mỡ tự thân"
-        ],
-        [
-          "Trung bì / Niêm mạc môi",
-          "Rãnh mảnh, viền môi, rãnh lệ",
-          "HA mềm độ nhớt thấp hoặc Collagen"
-        ]
-      ]
-    },
-    "pearl": "Tôn trọng giải phẫu đa tầng giúp khuôn mặt trẻ trung tự nhiên mà không bị cứng đơ hay phù nề quá mức.",
-    "imageFile": "",
-    "imageCaption": "",
-    "speakerNotes": "Tổng kết tư duy thẩm mỹ đa tầng."
   }
 ];

@@ -7,10 +7,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.1",
     "question": "Cấu trúc soi da nào chỉ quan sát rõ dưới ánh sáng phân cực (PD) mà không thấy rõ trên soi da không phân cực (NPD)?",
     "options": [
-      "Đường trắng bóng (shiny white lines) và cụm hoa hồng (rosettes)",
-      "Nang giả milia bề mặt",
-      "Nút sừng nang lông",
-      "Vảy sừng dày khô"
+      "Đường trắng bóng và các cụm hoa hồng",
+      "Các nang giả milia trắng nằm nông trong lớp sừng",
+      "Các nút sừng nang lông giãn rộng chứa chất bã",
+      "Lớp vảy sừng dày khô bám chặt trên bề mặt da"
     ],
     "correctIndex": 0,
     "explanation": "Đường trắng bóng và cụm hoa hồng (rosettes) là hiện tượng quang học đặc quyền của ánh sáng phân cực chéo."
@@ -23,10 +23,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.1",
     "question": "Trong soi da tiếp xúc không phân cực (NPD), mục đích chính của tấm kính và chất lỏng giao diện là gì?",
     "options": [
-      "Tăng phản xạ bề mặt lớp sừng",
-      "Tẩy sạch sắc tố melanin",
-      "Làm xẹp toàn bộ mạch máu trung bì",
-      "Cân bằng chỉ số khúc xạ của lớp sừng để giảm phản xạ bề mặt"
+      "Làm tăng hiện tượng phản xạ gương tại bề mặt lớp sừng",
+      "Tẩy nhạt tạm thời sắc tố melanin ở lớp đáy biểu bì",
+      "Đè xẹp hoàn toàn hệ thống mạch máu ở lớp trung bì sâu",
+      "Cân bằng chiết suất lớp sừng để giảm phản xạ bề mặt"
     ],
     "correctIndex": 3,
     "explanation": "Chất lỏng tiếp xúc có chỉ số khúc xạ xấp xỉ lớp sừng giúp ánh sáng xuyên sâu hơn vào thượng bì."
@@ -55,10 +55,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.3",
     "question": "Trong khoa học nhận thức soi da, ưu điểm lớn nhất của thuật ngữ mô tả (so với thuật ngữ ẩn dụ) là gì?",
     "options": [
-      "Giúp người mới thuộc lòng ngay trong 1 giây",
-      "Chỉ dùng được cho bệnh vảy nến",
-      "Thay thế hoàn toàn giải phẫu bệnh",
-      "Chuẩn hóa, khách quan và giảm nhầm lẫn trong giao tiếp học thuật"
+      "Giúp người mới học thuộc lòng toàn bộ bài trong 1 giây",
+      "Chỉ áp dụng được cho bệnh vảy nến và chàm thể tạng",
+      "Thay thế hoàn toàn vai trò của xét nghiệm giải phẫu bệnh",
+      "Chuẩn hóa thuật ngữ và giảm nhầm lẫn giao tiếp học thuật"
     ],
     "correctIndex": 3,
     "explanation": "Thuật ngữ mô tả (chấm, đường, cục, vòng) tránh sự trùng lặp và đa nghĩa của các phép ẩn dụ."
@@ -72,9 +72,9 @@ window.MCQ_DATA = [
     "question": "Sai lầm thao tác phổ biến nhất khi soi da tiếp xúc một tổn thương hồng nghi ngờ ung thư tế bào đáy là gì?",
     "options": [
       "Đè mạnh tấm kính tiếp xúc làm xẹp mạch máu nông",
-      "Dùng gel siêu âm trong suốt",
-      "Chụp ảnh bằng ánh sáng phân cực",
-      "Quan sát vùng rìa tổn thương"
+      "Dùng gel siêu âm trong suốt để tránh đè ép mạch máu",
+      "Chụp ảnh bằng chế độ ánh sáng phân cực chéo hiện đại",
+      "Quan sát kỹ vùng rìa tổn thương để tìm sắc tố sót lại"
     ],
     "correctIndex": 0,
     "explanation": "Áp lực cơ học làm xẹp mao mạch nông, khiến tổn thương giàu mạch trông như vô mạch."
@@ -87,10 +87,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.5",
     "question": "Trong quy trình đánh giá một tổn thương không sắc tố đơn độc, bước đầu tiên cần thực hiện là gì?",
     "options": [
-      "Phân tích ngay hình thái mạch máu đơn lẻ",
-      "Bôi kem corticoid trong 2 tuần",
-      "Đốt điện thử nghiệm",
-      "Đánh giá bối cảnh lâm sàng toàn thân (tuổi, tiền sử, vị trí, số lượng)"
+      "Phân tích ngay hình thái một mạch máu đơn lẻ ở trung tâm",
+      "Kê kem corticoid bôi thử tại chỗ trong vòng 2 tuần đầu",
+      "Đốt điện phá hủy ngay tổn thương để lấy mẫu tế bào",
+      "Đánh giá bối cảnh lâm sàng toàn thân của người bệnh"
     ],
     "correctIndex": 3,
     "explanation": "Luôn đặt hình ảnh soi da vào bối cảnh lâm sàng tổng thể trước khi phân tích mạch máu."
@@ -103,10 +103,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.6",
     "question": "Khi gặp hai mảng hồng có vảy có hình thái soi da gần giống nhau, yếu tố nào hỗ trợ phân biệt hiệu quả nhất?",
     "options": [
-      "Màu mắt của bệnh nhân",
-      "Chiều dài sợi tóc",
-      "Khám sờ mật độ, số lượng tổn thương và tiền sử tiến triển",
-      "Nhiệt độ phòng khám"
+      "Màu sắc mống mắt và màu tóc tự nhiên của bệnh nhân",
+      "Chiều dài sợi tóc và mức độ nhờn của da vùng trán",
+      "Khám sờ mật độ, số lượng tổn thương và tiền sử bệnh",
+      "Nhiệt độ và độ ẩm không khí trong phòng khám soi da"
     ],
     "correctIndex": 2,
     "explanation": "Khám lâm sàng (đa ổ vs đơn độc, thời gian tồn tại, mật độ xâm nhiễm) giúp định hướng viêm vs u."
@@ -122,7 +122,7 @@ window.MCQ_DATA = [
       "Dạng lưới, dạng sao, dạng lá, dạng nan hoa, dạng mây, dạng sóng",
       "Chỉ có duy nhất dạng phân nhánh và dạng chấm",
       "Dạng vuông, dạng tam giác, dạng lục giác, dạng chữ thập, dạng xoắn ốc, dạng chấm phẩy",
-      "Dạng chấm, dạng cuộn, dạng dấu phẩy, dạng kẹp tóc, dạng phân nhánh, dạng tuyến tính bất thường"
+      "Chấm, cuộn, dấu phẩy, kẹp tóc, phân nhánh và tuyến tính"
     ],
     "correctIndex": 3,
     "explanation": "Sáu hình thái kinh điển này bao quát hơn 90% các khối u da không sắc tố thường gặp."
@@ -135,10 +135,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.7",
     "question": "Khái niệm 'mạch máu đa hình' (polymorphous vessels) trên soi da được định nghĩa như thế nào?",
     "options": [
-      "Có từ hai hình thái mạch máu khác nhau trở lên trong cùng một tổn thương",
-      "Chỉ có duy nhất một loại mạch máu phân nhánh",
-      "Mạch máu biến mất khi dùng đèn pin",
-      "Tổn thương hoàn toàn không có mạch máu"
+      "Có từ hai hình thái mạch máu khác nhau trở lên",
+      "Chỉ xuất hiện duy nhất một loại mạch máu phân nhánh sắc nét",
+      "Mạch máu biến mất hoàn toàn khi chiếu đèn pin thông thường",
+      "Tổn thương hoàn toàn không có bất kỳ cấu trúc mạch máu nào"
     ],
     "correctIndex": 0,
     "explanation": "Mạch máu đa hình là báo động đỏ hàng đầu của các khối u ác tính như melanoma không sắc tố."
@@ -151,10 +151,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.8",
     "question": "Cùng là mạch máu dạng chấm/cuộn, kiểu sắp xếp nào gợi ý mạnh nhất đến u gai tế bào sáng (clear cell acanthoma)?",
     "options": [
-      "Phân bố hoàn toàn ngẫu nhiên",
-      "Phân bố lốm đốm từng đám nhỏ",
-      "Xếp tỏa tia quanh nang lông",
-      "Xếp nối tiếp nhau thành chuỗi hạt ngọc (string of pearls)"
+      "Phân bố hoàn toàn ngẫu nhiên không theo trật tự trên nền hồng",
+      "Phân bố lốm đốm từng đám nhỏ rải rác kèm lớp vảy màu vàng",
+      "Xếp tỏa tia đều đặn xung quanh các lỗ nang lông ở vùng mặt",
+      "Xếp nối tiếp nhau thành chuỗi hạt ngọc trên nền hồng"
     ],
     "correctIndex": 3,
     "explanation": "Kiểu sắp xếp 'chuỗi hạt ngọc' gần như là đặc hiệu tuyệt đối của u gai tế bào sáng."
@@ -167,10 +167,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.8",
     "question": "Kiểu sắp xếp mạch máu dạng chấm phân bố đều đặn khắp nền hồng là dấu hiệu kinh điển của bệnh nào?",
     "options": [
-      "Ung thư tế bào đáy dạng nốt",
-      "U hắc tố xâm lấn dày",
-      "Bệnh vảy nến",
-      "U xơ da dạng phình mạch"
+      "Ung thư biểu mô tế bào đáy dạng nốt có loét",
+      "U hắc tố không sắc tố xâm lấn dày",
+      "Bệnh vảy nến mảng điển hình trên thân mình",
+      "U xơ da lành tính dạng phình mạch"
     ],
     "correctIndex": 2,
     "explanation": "Vảy nến đặc trưng bởi các mạch máu dạng chấm phân bố đều đặn kèm vảy trắng lan tỏa."
@@ -183,10 +183,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.9",
     "question": "Trong các mẫu đặc hiệu của khối u không sắc tố, 'mẫu vương miện' (crown vessels) đặc trưng cho bệnh lý nào?",
     "options": [
-      "U hắc tố dạng nốt",
+      "U hắc tố không sắc tố dạng nốt",
       "Tăng sản tuyến bã nhờn",
-      "Bệnh Bowen",
-      "U hạt mủ"
+      "Bệnh Bowen (SCC tại chỗ)",
+      "U hạt mủ dễ chảy máu"
     ],
     "correctIndex": 1,
     "explanation": "Mạch máu vương miện bao quanh chu vi tiểu thùy vàng trắng nhưng không băng qua trung tâm."
@@ -199,10 +199,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.10",
     "question": "Theo thuật toán của Rosendahl, Tschandl và Kittler cho tổn thương không sắc tố, manh mối KHÔNG phải mạch máu nào gợi ý mạnh đến SCC xâm lấn?",
     "options": [
-      "Vòng tròn trắng (white circles) quanh nang lông",
-      "Hồ máu đỏ ranh giới rõ",
-      "Nang giả milia vàng sáng",
-      "Mạng lưới sắc tố đều ngoại vi"
+      "Vòng tròn trắng xung quanh lỗ nang lông",
+      "Các hồ máu đỏ tím có ranh giới rõ ràng",
+      "Các nang giả milia màu vàng sáng ở bề mặt",
+      "Mạng lưới sắc tố nâu đều đặn ở vùng ngoại vi"
     ],
     "correctIndex": 0,
     "explanation": "Vòng tròn trắng quanh nang lông là dấu hiệu đặc hiệu cao cho ung thư biểu mô tế bào vảy."
@@ -215,10 +215,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.10",
     "question": "Ở một tổn thương không sắc tố phẳng, sự phối hợp giữa mạch máu dạng chấm và mạch máu tuyến tính bất thường gợi ý cao nhất đến?",
     "options": [
-      "U mạch máu anh đào",
-      "U xơ da lành tính",
-      "U hắc tố không sắc tố (melanoma)",
-      "Nốt ruồi Unna"
+      "U mạch máu hình quả anh đào",
+      "U xơ da lành tính ở chi dưới",
+      "U hắc tố không sắc tố ác tính",
+      "Nốt ruồi trong bì dạng Unna"
     ],
     "correctIndex": 2,
     "explanation": "Tổn thương phẳng có mạch máu đa hình (chấm + tuyến tính) rất nghi ngờ melanoma."
@@ -231,10 +231,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.11",
     "question": "Vì sao u hắc tố không sắc tố rất mỏng (tại chỗ) chủ yếu chỉ biểu hiện mạch máu dạng chấm trên soi da?",
     "options": [
-      "Do chưa có bất kỳ mạch máu nào được tạo thành",
-      "Do các vòng mao mạch chạy thẳng đứng hướng lên bề mặt nên nhìn từ trên chỉ thấy đỉnh chấm",
-      "Do ánh sáng phân cực làm gãy mạch máu",
-      "Do bệnh nhân dùng thuốc giãn mạch"
+      "Do ở giai đoạn tại chỗ chưa có mạch máu nào được tạo thành",
+      "Các vòng mao mạch chạy thẳng đứng nên chỉ thấy đỉnh chấm",
+      "Do ánh sáng phân cực làm đứt gãy hình ảnh mạch máu dài",
+      "Do bệnh nhân sử dụng thuốc giãn mạch ngoại vi kéo dài"
     ],
     "correctIndex": 1,
     "explanation": "Hình thái mạch máu 2D trên soi da phụ thuộc vào góc nhìn 3D của vòng mao mạch theo độ dày u."
@@ -247,10 +247,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.11",
     "question": "Khi độ dày khối u (Breslow) của melanoma không sắc tố tăng dần, hình thái mạch máu thường biến đổi theo chiều hướng nào?",
     "options": [
-      "Biến mất hoàn toàn",
-      "Chuyển sang hồ máu đỏ đều đặn",
-      "Chuyển sang mạch máu dấu phẩy đơn hình",
-      "Chuyển sang mạch máu kẹp tóc, tuyến tính bất thường và vùng hồng sữa"
+      "Biến mất hoàn toàn mọi mạch máu trên bề mặt u",
+      "Chuyển sang các hồ máu đỏ tím phân cách đều đặn",
+      "Chuyển sang mạch máu hình dấu phẩy đơn hình lành tính",
+      "Chuyển sang mạch kẹp tóc, tuyến tính và vùng hồng sữa"
     ],
     "correctIndex": 3,
     "explanation": "Độ dày tăng kéo theo sự xuất hiện của các mạch máu nằm ngang, uốn lượn và vùng hồng sữa."
@@ -263,10 +263,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.12",
     "question": "Hình thái mạch máu kinh điển nhất của nốt ruồi trong bì (loại Unna và Miescher) là gì?",
     "options": [
-      "Mạch máu hình dấu phẩy (comma vessels)",
-      "Mạch máu cầu thận xếp cụm",
+      "Mạch máu hình dấu phẩy ngắn cong đều",
+      "Mạch máu cầu thận xếp cụm dày đặc",
       "Mạch máu phân nhánh sắc nét hình cây",
-      "Chuỗi hạt ngọc"
+      "Mạch máu xếp chuỗi hạt ngọc đối xứng"
     ],
     "correctIndex": 0,
     "explanation": "Nốt ruồi trong bì lành tính điển hình với các mạch máu hình dấu phẩy cong ngắn."
@@ -279,10 +279,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.12",
     "question": "Thách thức lớn nhất khi đánh giá nốt ruồi Miescher vùng mặt ở người lớn tuổi là dễ nhầm với bệnh lý nào?",
     "options": [
-      "Bệnh vảy nến",
-      "Ung thư tế bào đáy dạng nốt (nBCC)",
-      "U mạch máu anh đào",
-      "U gai tế bào sáng"
+      "Bệnh vảy nến mảng khu trú vùng mặt",
+      "Ung thư biểu mô tế bào đáy dạng nốt",
+      "U mạch máu anh đào kích thước lớn",
+      "U gai tế bào sáng lành tính"
     ],
     "correctIndex": 1,
     "explanation": "Nốt ruồi Miescher dạng vòm có thể chứa mạch máu giãn mờ gây nhầm với nBCC."
@@ -295,10 +295,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.13",
     "question": "Khi khám các nốt ruồi Clark giảm sắc tố ở bệnh nhân da sáng màu (Fitzpatrick I–II), chiến lược an toàn nhất là gì?",
     "options": [
-      "Cắt bỏ toàn bộ tất cả các nốt ruồi",
-      "Chẩn đoán lành tính nếu đường kính dưới 1 cm",
-      "So sánh toàn bộ các nốt ruồi với nhau ('chữ ký nốt ruồi') và theo dõi kỹ thuật số",
-      "Điều trị bằng kem bôi imiquimod"
+      "Phẫu thuật cắt bỏ toàn bộ tất cả các nốt ruồi hiện có",
+      "Kết luận chắc chắn lành tính nếu đường kính dưới 1 cm",
+      "So sánh 'chữ ký nốt ruồi' và theo dõi kỹ thuật số",
+      "Điều trị dự phòng bằng kem bôi imiquimod 5% kéo dài"
     ],
     "correctIndex": 2,
     "explanation": "Đối chiếu chéo với kiểu hình nốt ruồi chung giúp phát hiện sớm tổn thương ngoại lai ('vịt xấu xí')."
@@ -311,10 +311,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.14",
     "question": "Đặc điểm soi da điển hình của một nốt ruồi Spitz không sắc tố là gì?",
     "options": [
-      "Mạch máu phân nhánh dày và loét rộng",
-      "Mạch máu dạng chấm phân bố đều đặn kèm mạng lưới trắng đối xứng",
-      "Hồ máu đỏ ngăn cách bởi vách sợi",
-      "Nút sừng trung tâm và vòng tròn trắng"
+      "Mạch máu phân nhánh dày và vết loét trung tâm rộng",
+      "Mạch máu dạng chấm phân bố đều kèm mạng lưới trắng",
+      "Các hồ máu đỏ tím ngăn cách nhau bởi vách sợi trắng",
+      "Nút sừng trung tâm kèm vòng tròn trắng quanh nang lông"
     ],
     "correctIndex": 1,
     "explanation": "Spitz không sắc tố điển hình mang mạch máu chấm phân bố đều và đối xứng."
@@ -327,9 +327,9 @@ window.MCQ_DATA = [
     "pageRef": "Ch.14",
     "question": "Quy tắc xử trí an toàn nhất đối với một tổn thương mang hình thái soi da kiểu Spitz ở bệnh nhân NGƯỜI LỚN là gì?",
     "options": [
-      "Hẹn tái khám sau 5 năm",
-      "Đốt laser CO2 thẩm mỹ",
-      "Bôi corticoid tại chỗ",
+      "Hẹn tái khám định kỳ sau 5 năm",
+      "Đốt laser CO2 thẩm mỹ ngay lập tức",
+      "Bôi kem corticoid nồng độ mạnh",
       "Cắt bỏ trọn vẹn gửi giải phẫu bệnh"
     ],
     "correctIndex": 3,
@@ -343,10 +343,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.15",
     "question": "Đối với u tân sinh dạng Spitz không điển hình (AST), phương pháp nào là tiêu chuẩn vàng để xác định chẩn đoán?",
     "options": [
-      "Mô bệnh học kết hợp xét nghiệm sinh học phân tử",
-      "Đèn Wood",
-      "Kính lúp cầm tay",
-      "Test áp da"
+      "Thực hiện mô bệnh học kết hợp xét nghiệm sinh học phân tử",
+      "Chiếu đèn Wood kiểm tra huỳnh quang sắc tố trong phòng tối",
+      "Quan sát bề mặt sẩn bằng kính lúp cầm tay thông thường",
+      "Thực hiện test áp da kiểm tra phản ứng dị ứng tiếp xúc"
     ],
     "correctIndex": 0,
     "explanation": "Soi da không thể phân biệt tuyệt đối AST với melanoma dạng Spitz; cần mô bệnh học."
@@ -359,10 +359,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.16",
     "question": "Bệnh nhân có đột biến dòng mầm BAP1 thường biểu hiện các tổn thương da nào?",
     "options": [
-      "Nhiều u mạch máu đỏ trên bụng",
+      "Nhiều u mạch máu đỏ nhỏ rải rác trên vùng bụng",
       "Nhiều sẩn hồng bóng giống nốt ruồi Spitz",
-      "Nhiều dày sừng tiết bã màu đen",
-      "Mảng vảy nến dày ở khuỷu tay"
+      "Nhiều mảng dày sừng tiết bã màu nâu đen vùng lưng",
+      "Nhiều mảng vảy nến dày khu trú ở vùng khuỷu tay"
     ],
     "correctIndex": 1,
     "explanation": "Đột biến BAP1 gây xuất hiện nhiều nốt ruồi bất hoạt BAP1 dạng sẩn hồng bóng."
@@ -375,10 +375,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.16",
     "question": "Khi khám sàng lọc u da ở bệnh nhân bạch tạng, bác sĩ cần dựa hoàn toàn vào nhóm dấu hiệu nào?",
     "options": [
-      "Mạng lưới sắc tố nâu đen",
-      "Màn che xanh trắng",
-      "Hình thái mạch máu và các dấu hiệu không sắc tố (sừng, loét, trắng)",
-      "Chấm sắc tố xanh xám"
+      "Mạng lưới sắc tố nâu đen dạng tổ ong điển hình",
+      "Màn che xanh trắng do sắc tố sâu ở lớp trung bì",
+      "Hình thái mạch máu và các dấu hiệu không sắc tố",
+      "Các chấm và cầu sắc tố màu xanh xám ở vùng rìa"
     ],
     "correctIndex": 2,
     "explanation": "Do thiếu melanin bẩm sinh, mọi u hắc tố ở người bạch tạng đều là u không sắc tố."
@@ -391,10 +391,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.17",
     "question": "Dấu hiệu soi da nào là báo động đỏ quan trọng nhất giúp nhận diện u hắc tố không sắc tố xâm lấn?",
     "options": [
-      "Vùng hồng sữa vô cấu trúc kết hợp mạch máu đa hình",
-      "Viền cổ vảy trắng quanh nốt đỏ",
-      "Nang giả milia bề mặt",
-      "Mạch máu vương miện đều đặn"
+      "Vùng hồng sữa vô cấu trúc và mạch máu đa hình",
+      "Viền cổ vảy trắng ôm sát quanh nốt đỏ ẩm ướt",
+      "Các nang giả milia trắng sáng nằm nông bề mặt",
+      "Mạch máu vương miện đều đặn không băng qua tâm"
     ],
     "correctIndex": 0,
     "explanation": "Vùng hồng sữa + mạch máu đa hình có độ nhạy cảnh báo cao đối với amelanotic melanoma."
@@ -407,10 +407,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.17",
     "question": "Một nốt hồng phát triển nhanh dễ chảy máu được nghi ngờ là u hạt mủ ở người lớn. Xử trí chuẩn là gì?",
     "options": [
-      "Đốt điện hủy ngay tại phòng khám",
-      "Cắt trọn tổn thương gửi giải phẫu bệnh để loại trừ melanoma dạng nốt",
-      "Chấm nitơ lỏng nhiều lần",
-      "Kê kháng sinh bôi tại chỗ"
+      "Đốt điện phá hủy tổn thương ngay tại phòng khám",
+      "Cắt trọn tổn thương để loại trừ melanoma dạng nốt",
+      "Chấm nitơ lỏng nhiều đợt để làm xẹp khối u",
+      "Kê đơn thuốc mỡ kháng sinh bôi tại chỗ 2 tuần"
     ],
     "correctIndex": 1,
     "explanation": "Melanoma dạng nốt không sắc tố có thể giả dạng hệt u hạt mủ; bắt buộc gửi mô bệnh học."
@@ -423,10 +423,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.18",
     "question": "Theo quy tắc thực hành của Argenziano, khi gặp một tổn thương giảm sắc tố còn lưu giữ một vùng nhỏ sắc tố nâu/xám, ta phải làm gì?",
     "options": [
-      "Bỏ qua sắc tố vì chiếm dưới 10%",
-      "Chỉ đánh giá hình thái mạch máu",
-      "Đánh giá dấu hiệu sắc tố đó trước tiên trước khi phân tích mạch máu",
-      "Điều trị như mảng chàm dị ứng"
+      "Bỏ qua hoàn toàn vùng sắc tố vì chiếm dưới 10% diện tích",
+      "Chỉ tập trung phân tích hình thái mạch máu ở trung tâm",
+      "Đánh giá dấu hiệu sắc tố đó trước khi phân tích mạch máu",
+      "Điều trị ngay như một mảng chàm dị ứng thông thường"
     ],
     "correctIndex": 2,
     "explanation": "Một chút sắc tố còn sót lại thường là manh mối quý giá nhất hướng về dòng tế bào hắc tố."
@@ -439,10 +439,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.18",
     "question": "Sai lầm điều trị nguy hiểm nhất đối với u hắc tố giảm sắc tố giai đoạn sớm là gì?",
     "options": [
-      "Cắt bỏ trọn vẹn gửi giải phẫu bệnh",
-      "Chụp ảnh soi da theo dõi ngắn hạn",
-      "Chuyển khám bác sĩ chuyên khoa da liễu",
-      "Nhầm là BCC nông và điều trị bằng thuốc bôi tại chỗ không sinh thiết"
+      "Cắt bỏ trọn vẹn tổn thương gửi xét nghiệm giải phẫu bệnh",
+      "Chụp ảnh soi da kỹ thuật số để theo dõi trong ngắn hạn",
+      "Chuyển bệnh nhân đến khám bác sĩ chuyên khoa da liễu",
+      "Nhầm là BCC nông và điều trị tại chỗ không sinh thiết"
     ],
     "correctIndex": 3,
     "explanation": "Bôi thuốc hủy tại chỗ lên melanoma làm mất cơ hội chẩn đoán sớm và đe dọa tính mạng."
@@ -455,10 +455,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.19",
     "question": "Trên bệnh nhân có tiền sử u hắc tố ác tính, một sẩn hồng nhỏ 3 mm mới xuất hiện cạnh vết sẹo phẫu thuật cần được xử trí ra sao?",
     "options": [
-      "Coi là sẹo lồi thông thường",
+      "Coi như một nốt sẹo lồi bình thường không cần can thiệp",
       "Nghi ngờ di căn da và thực hiện sinh thiết/cắt bỏ sớm",
-      "Theo dõi sau 2 năm",
-      "Chỉ dùng kem dưỡng ẩm"
+      "Hẹn bệnh nhân theo dõi lại sau 2 năm",
+      "Chỉ kê kem dưỡng ẩm phục hồi hàng rào da"
     ],
     "correctIndex": 1,
     "explanation": "Di căn u hắc tố da có thể xuất hiện như các sẩn hồng không sắc tố rất nhỏ cạnh sẹo mổ."
@@ -471,10 +471,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.20",
     "question": "Đặc điểm nào giúp phân biệt 'mạch máu vương miện' của tăng sản tuyến bã nhờn với mạch máu phân nhánh của BCC?",
     "options": [
-      "Mạch máu vương miện bao quanh chu vi nhưng KHÔNG băng qua trung tâm tổn thương",
-      "Mạch máu vương miện có màu đen",
-      "Mạch máu vương miện luôn đi kèm vết loét rộng",
-      "Mạch máu vương miện chỉ có ở lòng bàn chân"
+      "Mạch máu vương miện bao quanh chu vi nhưng không băng qua tâm",
+      "Mạch máu vương miện luôn có màu đen sẫm dưới soi da",
+      "Mạch máu vương miện luôn đi kèm vết loét sâu rộng",
+      "Mạch máu vương miện chỉ xuất hiện ở lòng bàn chân"
     ],
     "correctIndex": 0,
     "explanation": "Mạch máu BCC thường sắc nét và chạy băng qua trung tâm tổn thương dạng nốt."
@@ -487,10 +487,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.21",
     "question": "Ở dày sừng tiết bã không sắc tố bị kích ứng, các mạch máu hình kẹp tóc thường có đặc điểm đi kèm nào?",
     "options": [
-      "Vùng hồng sữa lan tỏa",
-      "Quầng trắng sáng (halo) bao quanh mỗi vòng mạch",
-      "Vết loét hoại tử sâu",
-      "Chuỗi hạt ngọc ngoại vi"
+      "Vùng hồng sữa vô cấu trúc lan tỏa khắp tổn thương",
+      "Quầng trắng sáng bao quanh mỗi vòng mạch máu",
+      "Vết loét hoại tử sâu chảy máu ở trung tâm sẩn",
+      "Chuỗi hạt ngọc mạch máu xếp dọc theo bờ ngoại vi"
     ],
     "correctIndex": 1,
     "explanation": "Quầng trắng quanh mạch kẹp tóc là biểu hiện của tăng sinh biểu bì sừng lành tính."
@@ -503,10 +503,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.22",
     "question": "Biến thể hiếm gặp nào của u xơ da (dermatofibroma) có thể tạo 'mẫu cầu vồng' dưới soi da phân cực giống sarcoma Kaposi?",
     "options": [
-      "U xơ da thể phẳng đơn thuần",
-      "U xơ da thể tăng sừng",
-      "U xơ da dạng phình mạch (aneurysmal)",
-      "U xơ da trẻ em"
+      "U xơ da thể phẳng thông thường",
+      "U xơ da thể tăng sừng bề mặt",
+      "U xơ da thể phình mạch (aneurysmal)",
+      "U xơ da lành tính ở trẻ nhỏ"
     ],
     "correctIndex": 2,
     "explanation": "Thể phình mạch chứa các khoảng xuất huyết giàu hemosiderin dễ tạo mẫu cầu vồng trên PD."
@@ -519,10 +519,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.22",
     "question": "Dấu hiệu khám lâm sàng kinh điển hỗ trợ nhận diện u xơ da ở chi dưới là gì?",
     "options": [
-      "Dấu hiệu Nikolsky",
-      "Dấu hiệu Auspitz",
-      "Dấu hiệu Darier",
-      "Dấu hiệu véo lõm (dimple sign)"
+      "Dấu hiệu Nikolsky gây trợt thượng bì",
+      "Dấu hiệu Auspitz chảy máu điểm",
+      "Dấu hiệu Darier nổi mẩn phù đỏ",
+      "Dấu hiệu véo lõm khi bóp nhẹ hai bên sẩn"
     ],
     "correctIndex": 3,
     "explanation": "Khi véo hai bên tổn thương, u xơ da sẽ lõm xuống ở trung tâm."
@@ -535,10 +535,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.23",
     "question": "Cấu trúc soi da đặc trưng của u mạch máu hình quả anh đào là gì?",
     "options": [
-      "Các hồ máu (lacunae) đỏ tròn/bầu dục ranh giới rõ, ngăn cách bởi vách sợi",
-      "Mạng lưới sắc tố hình tổ ong",
-      "Vòng tròn trắng quanh nang lông",
-      "Nút sừng trung tâm"
+      "Các hồ máu đỏ ranh giới rõ ngăn cách bởi vách sợi",
+      "Mạng lưới sắc tố nâu đều đặn hình tổ ong",
+      "Các vòng tròn trắng sáng quanh lỗ nang lông",
+      "Khối sừng màu vàng nâu dày ở vùng trung tâm"
     ],
     "correctIndex": 0,
     "explanation": "Hồ máu ranh giới rõ là tiêu chí kinh điển của tổn thương mạch máu lành tính."
@@ -551,10 +551,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.23",
     "question": "Dấu hiệu soi da gợi ý u hạt mủ nhưng KHÔNG đủ để bỏ qua sinh thiết là gì?",
     "options": [
-      "Mạng lưới sắc tố điển hình",
-      "Viền cổ vảy trắng (white collarette) bao quanh vùng đỏ đồng nhất",
-      "Đường song song rãnh da",
-      "Nang giả milia"
+      "Mạng lưới sắc tố nâu điển hình ở vùng ngoại vi",
+      "Viền cổ vảy trắng bao quanh vùng đỏ đồng nhất",
+      "Các đường song song dọc theo rãnh da bề mặt",
+      "Các nang giả milia trắng sáng nằm nông bề mặt"
     ],
     "correctIndex": 1,
     "explanation": "Viền cổ vảy trắng gợi ý u hạt mủ nhưng vẫn có thể gặp ở một số melanoma dạng nốt."
@@ -567,10 +567,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.24",
     "question": "Tổn thương phần phụ lành tính nào có thể mang mạch máu phân nhánh sắc nét dễ gây nhầm với BCC dạng nốt?",
     "options": [
-      "Dày sừng quang hóa độ I",
-      "Bệnh vảy nến",
-      "U nang tuyến mồ hôi (hidrocystoma) và u nang lông",
-      "Chàm đồng tiền"
+      "Dày sừng quang hóa độ I vùng trán",
+      "Bệnh vảy nến mảng khu trú vùng đầu",
+      "U nang tuyến mồ hôi và u nang lông",
+      "Viêm da chàm đồng tiền ở chi dưới"
     ],
     "correctIndex": 2,
     "explanation": "Mạch máu phân nhánh không độc quyền cho BCC mà còn xuất hiện ở một số u phần phụ."
@@ -583,10 +583,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.25",
     "question": "Đặc điểm soi da đặc trưng nhất của ung thư tế bào đáy dạng nốt (nBCC) không sắc tố là gì?",
     "options": [
-      "Chuỗi hạt ngọc",
-      "Hồ máu tím đen",
-      "Mẫu quả dâu tây",
-      "Mạch máu phân nhánh sắc nét hình cây (arborizing) kèm loét"
+      "Chuỗi hạt ngọc mạch máu nối tiếp nhau",
+      "Các hồ máu đỏ tím ngăn cách vách sợi",
+      "Mẫu hình quả dâu tây quanh nang lông",
+      "Mạch máu phân nhánh sắc nét hình cây kèm loét"
     ],
     "correctIndex": 3,
     "explanation": "Mạch máu phân nhánh nét căng là dấu hiệu kinh điển nhất của nBCC."
@@ -599,10 +599,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.25",
     "question": "Trong ung thư tế bào đáy nông (sBCC), dấu hiệu soi da thường gặp nhất là gì?",
     "options": [
-      "Mạch máu phân nhánh ngắn mảnh và nhiều vết ăn mòn nhỏ li ti",
-      "Mạng lưới sắc tố đậm",
-      "Nút sừng trung tâm dày",
-      "Cụm mạch máu dấu phẩy đều"
+      "Mạch máu phân nhánh ngắn mảnh và vết ăn mòn nhỏ",
+      "Mạng lưới sắc tố nâu đậm lan tỏa toàn bộ mảng",
+      "Khối nút sừng dày màu vàng nâu ở vùng trung tâm",
+      "Các cụm mạch máu dấu phẩy phân bố đều đặn"
     ],
     "correctIndex": 0,
     "explanation": "sBCC điển hình có các vết ăn mòn nhỏ và mạch phân nhánh ngắn mảnh."
@@ -616,9 +616,9 @@ window.MCQ_DATA = [
     "question": "Mẫu soi da 'quả dâu tây' (strawberry pattern) đặc trưng cho tổn thương nào?",
     "options": [
       "Ung thư tế bào đáy dạng xơ cứng",
-      "Dày sừng quang hóa (AK) vùng mặt",
-      "U mạch máu hình anh đào",
-      "U hắc tố dưới móng"
+      "Dày sừng quang hóa vùng mặt phơi nắng",
+      "U mạch máu hình quả anh đào",
+      "U hắc tố ác tính dưới bản móng"
     ],
     "correctIndex": 1,
     "explanation": "Mẫu quả dâu tây gồm nền đỏ xen kẽ lỗ nang lông trắng/vàng, rất điển hình của AK."
@@ -631,10 +631,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.26",
     "question": "Bệnh Bowen (SCC tại chỗ) được nhận diện đặc trưng trên soi da nhờ dấu hiệu nào?",
     "options": [
-      "Hồ máu đỏ đều đặn",
-      "Mạch máu phân nhánh lớn",
-      "Mạch máu cuộn/cầu thận xếp thành cụm kèm vảy vàng trắng",
-      "Mẫu cầu vồng phân cực"
+      "Các hồ máu đỏ tròn ranh giới rất rõ",
+      "Mạch máu phân nhánh lớn hình cành cây",
+      "Mạch máu cầu thận xếp cụm kèm vảy vàng trắng",
+      "Mẫu cầu vồng dưới ánh sáng phân cực"
     ],
     "correctIndex": 2,
     "explanation": "Mạch máu cầu thận xếp cụm là tiêu chí chẩn đoán chủ lực của bệnh Bowen."
@@ -647,10 +647,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.27",
     "question": "Theo quy tắc lâm sàng AEIOU của ung thư tế bào Merkel (MCC), tổn thương thường biểu hiện như thế nào?",
     "options": [
-      "Ngứa dữ dội, xuất hiện từ nhỏ, nhiều vảy trắng",
-      "Đen tuyền, phẳng, có lông",
-      "Đau rát theo khoanh da",
-      "Không đau, lớn nhanh, suy giảm miễn dịch, người >50 tuổi, vùng da phơi nắng"
+      "Ngứa dữ dội, xuất hiện từ nhỏ, phủ nhiều vảy trắng",
+      "Màu đen tuyền, bề mặt phẳng, có nhiều lông mọc",
+      "Đau rát dữ dội theo khoanh da vùng thân mình",
+      "Không đau, lớn nhanh, suy giảm miễn dịch, tuổi >50, da phơi nắng"
     ],
     "correctIndex": 3,
     "explanation": "MCC tiến triển rất nhanh trên vùng da tiếp xúc nắng ở người lớn tuổi."
@@ -663,10 +663,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.28",
     "question": "Trên người cao tuổi xuất hiện mảng bầm tím tự phát lan rộng vùng đầu cổ không ranh giới rõ, cần khẩn cấp loại trừ u ác tính nào?",
     "options": [
-      "U mạch máu ác tính (angiosarcoma)",
-      "U mạch máu hình anh đào",
-      "Tăng sản tuyến bã",
-      "Dày sừng tiết bã"
+      "U mạch máu ác tính tiến triển vùng đầu cổ",
+      "U mạch máu hình quả anh đào lành tính",
+      "Tăng sản tuyến bã nhờn vùng trán",
+      "Dày sừng tiết bã không sắc tố"
     ],
     "correctIndex": 0,
     "explanation": "Angiosarcoma thường khởi đầu như vết bầm tím không lành ở da đầu/mặt người già."
@@ -679,10 +679,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.29",
     "question": "Điểm khác biệt soi da chủ chốt giữa bệnh vảy nến và viêm da (chàm) là gì?",
     "options": [
-      "Vảy nến không bao giờ có mạch máu",
-      "Vảy nến có mạch chấm phân bố ĐỀU và vảy trắng; viêm da có mạch chấm LỐM ĐỐM và vảy vàng",
-      "Viêm da có mạch máu phân nhánh hình cây",
-      "Vảy nến luôn có vùng hồng sữa"
+      "Vảy nến hoàn toàn không bao giờ có mạch máu trên soi da",
+      "Vảy nến có mạch chấm đều kèm vảy trắng; chàm có mạch lốm đốm kèm vảy vàng",
+      "Viêm da chàm luôn có mạch máu phân nhánh sắc nét hình cây",
+      "Vảy nến luôn biểu hiện vùng hồng sữa vô cấu trúc lan tỏa"
     ],
     "correctIndex": 1,
     "explanation": "Phân bố mạch máu và màu sắc vảy giúp phân biệt hiệu quả hai bệnh viêm này."
@@ -695,10 +695,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.30",
     "question": "Lợi ích lớn nhất của việc dùng soi da để đánh giá ranh giới trước phẫu thuật cắt bỏ BCC/SCC vùng mặt là gì?",
     "options": [
-      "Thay thế hoàn toàn gây tê tại chỗ",
-      "Làm biến mất sẹo sau mổ",
+      "Thay thế hoàn toàn bước gây tê tại chỗ trước khi rạch da",
+      "Làm biến mất hoàn toàn sẹo phẫu thuật sau khi cắt khâu",
       "Giảm tỷ lệ cắt sót rìa và hạn chế phải phẫu thuật lại",
-      "Chẩn đoán miễn dịch huỳnh quang"
+      "Chẩn đoán xác định bằng phương pháp miễn dịch huỳnh quang"
     ],
     "correctIndex": 2,
     "explanation": "Soi da giúp phát hiện phần u lan rộng dưới lâm sàng mà mắt thường bỏ sót."
@@ -711,10 +711,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.31",
     "question": "Khi nào KHÔNG nên lựa chọn điều trị tại chỗ (imiquimod 5% hoặc PDT) cho một tổn thương BCC?",
     "options": [
-      "Khi bệnh nhân trên 50 tuổi",
-      "Khi tổn thương ở lưng",
-      "Khi sBCC nông được xác nhận",
-      "Khi soi da gợi ý BCC dạng nốt, xâm nhiễm sâu hoặc còn nghi ngờ SCC/melanoma"
+      "Khi bệnh nhân lớn tuổi trên 50 tuổi có tổn thương vùng mặt",
+      "Khi tổn thương nằm khu trú ở vùng da lưng hoặc thân mình",
+      "Khi sBCC nông đã được xác nhận chắc chắn qua sinh thiết",
+      "Khi gợi ý BCC dạng nốt, xâm nhiễm hoặc nghi ngờ melanoma"
     ],
     "correctIndex": 3,
     "explanation": "Thuốc bôi tại chỗ chỉ phù hợp khi cả lâm sàng và soi da đồng thuận tổn thương nông."
@@ -727,10 +727,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.32",
     "question": "Trong theo dõi sau điều trị BCC bằng imiquimod 5%, dấu hiệu soi da nào xác nhận đáp ứng khỏi bệnh hoàn toàn?",
     "options": [
-      "Biến mất hoàn toàn mạch máu phân nhánh, vết ăn mòn và cấu trúc sắc tố BCC",
-      "Xuất hiện thêm nhiều mạch máu mảnh mới",
-      "Tăng diện tích vết loét trung tâm",
-      "Xuất hiện ổ xám xanh mới"
+      "Biến mất hoàn toàn mạch nhánh, vết ăn mòn và sắc tố BCC",
+      "Xuất hiện thêm nhiều mạch máu phân nhánh mảnh mới mọc",
+      "Gia tăng diện tích và độ sâu của vết loét ở vùng trung tâm",
+      "Xuất hiện thêm nhiều ổ sắc tố màu xám xanh mới ở vùng rìa"
     ],
     "correctIndex": 0,
     "explanation": "Sẹo trắng sạch không còn tiêu chí đặc hiệu của BCC là bằng chứng đáp ứng hoàn toàn."
@@ -743,10 +743,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.33",
     "question": "Lời khuyên an toàn kinh điển nhất của Zalaudek khi đứng trước một tổn thương dạng nốt hồng đơn độc phát triển nhanh là gì?",
     "options": [
-      "Chấm nitơ lỏng ngay",
-      "Cắt bỏ gửi mô bệnh học để không bỏ sót u hắc tố không sắc tố",
-      "Dặn bệnh nhân theo dõi tại nhà 1 năm",
-      "Bôi thuốc kháng nấm 4 tuần"
+      "Chấm nitơ lỏng phá hủy ngay lập tức tại phòng khám",
+      "Cắt bỏ gửi mô bệnh học để không bỏ sót melanoma",
+      "Dặn bệnh nhân tự theo dõi tiến triển tại nhà 1 năm",
+      "Kê đơn thuốc bôi kháng nấm liên tục trong 4 tuần"
     ],
     "correctIndex": 1,
     "explanation": "Chẩn đoán sớm cứu sống bệnh nhân melanoma không sắc tố dạng nốt."
@@ -759,10 +759,10 @@ window.MCQ_DATA = [
     "pageRef": "Ch.34",
     "question": "Hạn chế kỹ thuật chính của kính hiển vi đồng tiêu phản xạ (RCM) trong đánh giá các khối u da không sắc tố là gì?",
     "options": [
-      "Không chụp được ảnh kỹ thuật số",
-      "Bắt buộc phải gây mê toàn thân",
-      "Độ xuyên thấu hạn chế ở tổn thương dày, tăng sừng nhiều hoặc loét sâu",
-      "Chỉ dùng được ở vùng lòng bàn tay"
+      "Hoàn toàn không lưu và chụp được ảnh kỹ thuật số",
+      "Bắt buộc phải gây mê toàn thân cho bệnh nhân khi soi",
+      "Độ xuyên thấu hạn chế ở tổn thương dày hoặc tăng sừng",
+      "Chỉ sử dụng được ở vùng da dày lòng bàn tay bàn chân"
     ],
     "correctIndex": 2,
     "explanation": "Ánh sáng laser RCM khó xuyên qua lớp sừng quá dày hoặc khối u nằm sâu dưới hạ bì."

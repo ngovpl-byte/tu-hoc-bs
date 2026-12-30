@@ -7,12 +7,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.1",
     "question": "Thuật ngữ videodermatoscopy (VD) trong thực hành da liễu chỉ hệ thống có khả năng nào sau đây?",
     "options": [
-      "Hệ thống camera kỹ thuật số đạt độ phóng đại X20 đến X1000 hiển thị thời gian thực",
-      "Kính lúp cầm tay không nguồn sáng độ phóng đại X5",
-      "Kính hiển vi điện tử quét mẫu sinh thiết cố định",
-      "Đèn Wood phát tia cực tím bước sóng 365 nm"
+      "Kính lúp cầm tay cố định độ phóng đại X2",
+      "Camera kỹ thuật số đạt độ phóng đại X20–X1000",
+      "Máy siêu âm đầu dò tần số thấp 3,5 MHz",
+      "Kính hiển vi điện tử quét mẫu mô cắt lạnh"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Videodermatoscopy (VD) sử dụng camera kỹ thuật số gắn sợi quang và thấu kính cho độ phóng đại từ X20 lên đến X1000 và lưu trữ theo dõi trên máy tính."
   },
   {
@@ -23,12 +23,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.4",
     "question": "Ưu điểm chính của soi da ánh sáng phân cực chéo không tiếp xúc (PD) so với soi da tiếp xúc ngâm dịch khi đánh giá tổn thương mạch máu là gì?",
     "options": [
-      "Làm lớp sừng dày lên để tăng độ tương phản",
-      "Tránh đè ép làm xẹp mao mạch và giảm nguy cơ lây nhiễm chéo",
-      "Bắt buộc phải dùng dầu khoáng để triệt tiêu phản xạ",
-      "Chỉ quan sát được các hạt sắc tố melanin ở lớp sừng"
+      "Chỉ quan sát được sắc tố melanin lớp sừng",
+      "Tăng áp lực ép mạnh làm sạch máu vùng khám",
+      "Bắt buộc dùng dầu khoáng tiếp xúc sát bề mặt",
+      "Tránh đè ép xẹp mao mạch và giảm lây chéo"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Soi da phân cực chéo không cần tiếp xúc trực tiếp nên không gây thiếu máu cục bộ do áp lực đè ép mạch máu và tránh lây nhiễm chéo."
   },
   {
@@ -39,12 +39,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.3",
     "question": "Trong hệ thống soi da video kỹ thuật số, độ phóng đại tổng thể M được tính theo công thức nào?",
     "options": [
-      "M = D × d",
-      "M = d / D",
-      "M = D / d (đường chéo màn hình chia đường chéo trường nhìn)",
-      "M = (D + d) / 2"
+      "Đường chéo màn hình chia trường nhìn",
+      "Tiêu cự ống kính nhân với cường độ dòng điện",
+      "Diện tích tổn thương chia cho độ dày lớp sừng",
+      "Bán kính đầu kính nhân với tần số quét màn hình"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Độ phóng đại tổng thể M phụ thuộc vào kích thước màn hình D và trường nhìn quang học d theo công thức M = D / d."
   },
   {
@@ -55,12 +55,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.3",
     "question": "Khi hình ảnh soi da kỹ thuật số bị ám đỏ hoặc bão hòa màu sai lệch, nguyên nhân kỹ thuật thường gặp nhất là gì?",
     "options": [
-      "Độ phân giải màn hình vượt quá 1.600 × 1.200 pixel",
-      "Dùng gel siêu âm trong suốt thay cho nước cất",
-      "Góc chiếu sáng 30–45 độ ở kính tiếp xúc",
-      "Lỗi cân bằng trắng khi hiệu chuẩn màu hoặc chỉnh sáng bằng điện thế thay vì màng chắn"
+      "Do độ phân giải màn hình quá cao trên mức chuẩn",
+      "Do đặt bệnh nhân nằm ngang thay vì ngồi thẳng",
+      "Lỗi cân bằng trắng hoặc chỉnh sáng bằng điện thế",
+      "Do sử dụng nắp bảo vệ dùng một lần trong suốt"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Cường độ sáng nên điều chỉnh bằng màng chắn ống kính; thay đổi điện thế hoặc sai cân bằng trắng sẽ làm sai lệch tông màu đỏ."
   },
   {
@@ -71,12 +71,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.7",
     "question": "Triệu chứng ngứa dữ dội về đêm và sẩn mụn nước trong bệnh ghẻ là biểu hiện của cơ chế nào?",
     "options": [
-      "Phản ứng quá mẫn muộn typ IV với ve, nước bọt, trứng và phân ve",
-      "Độc tố trực tiếp phá hủy tế bào sừng",
-      "Phản ứng phản vệ tức thì qua trung gian IgE",
-      "Nhiễm trùng huyết do tụ cầu vàng"
+      "Nhiễm trùng huyết lan tỏa do tụ cầu vàng sớm",
+      "Phản ứng độc tính tức thì do nọc độc ký sinh",
+      "Quá mẫn muộn typ IV với ve và chất thải ve",
+      "Thiếu máu cục bộ cấp tính tại các đầu ngón tay"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Ngứa trong bệnh ghẻ là phản ứng quá mẫn chậm typ IV với ve và các sản phẩm của ve, khởi phát sau 2–6 tuần ở lần nhiễm đầu tiên."
   },
   {
@@ -87,12 +87,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.11",
     "question": "Trên kính soi da cầm tay X10–X40, hình ảnh đặc trưng của Sarcoptes scabiei và đường hang được mô tả là gì?",
     "options": [
-      "Chuỗi ngọc trai màu đỏ",
-      "Dấu hiệu tam giác ('dấu mũ') kèm 'tia phản lực có vệt khói'",
-      "Mạng lưới sắc tố hình tổ ong",
-      "Vòng cổ áo màu trắng ngoại vi"
+      "Dấu tam giác và tia phản lực khói",
+      "Mạng lưới trắng ngọc trai kèm mạch hướng tâm",
+      "Chuỗi mạch máu chấm xếp thẳng như chuỗi ngọc",
+      "Vùng đỏ đồng nhất có viền cổ áo trắng ngoại vi"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Phần đầu và hai cặp chân trước có sắc tố của ve tạo hình tam giác nâu sẫm ('dấu mũ'), nối tiếp bởi đường hang trắng chứa trứng và phân giống vệt khói."
   },
   {
@@ -103,12 +103,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.13",
     "question": "Giá trị vượt trội của videodermoscopy độ phóng đại X100–X600 so với soi da cầm tay X10 trong bệnh ghẻ là gì?",
     "options": [
-      "Không cần phải khám lâm sàng toàn thân",
-      "Diệt trực tiếp được ve ghẻ bằng ánh sáng cường độ cao",
-      "Quan sát rõ thân ve trong suốt, chân, trứng, phân và sự sống còn của ve",
-      "Thay thế hoàn toàn việc điều trị cho người tiếp xúc gần"
+      "Xác định nhanh chủng vi khuẩn kháng methicillin",
+      "Đo chính xác nồng độ kháng thể IgE trong huyết thanh",
+      "Diệt chết ngay lập tức toàn bộ ve ghẻ bằng ánh sáng",
+      "Thấy rõ thân ve, chân, trứng, phân và độ sống"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Ở X100–X600, VD thấy rõ toàn bộ thân ve, chuyển động của ve sống, trứng và phân, giúp tránh dương tính giả do vết gãi và theo dõi sau điều trị."
   },
   {
@@ -119,12 +119,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.8",
     "question": "Một bệnh nhân đã bôi permethrin 5% đúng phác đồ cách đây 10 ngày, nay vẫn còn ngứa nhưng soi VD không thấy ve sống hay hang mới. Xử trí phù hợp nhất là gì?",
     "options": [
-      "Chẩn đoán thất bại điều trị và kê ngay lindane",
-      "Sinh thiết da toàn bộ các nốt sẩn",
-      "Tái điều trị permethrin liên tục mỗi ngày trong 2 tuần",
-      "Giải thích tình trạng 'ngứa sau ghẻ' kéo dài 2–4 tuần và điều trị triệu chứng (corticoid bôi/kháng histamin)"
+      "Bôi lặp lại permethrin 5% mỗi ngày suốt 3 tuần",
+      "Giải thích ngứa sau ghẻ 2–4 tuần, trị triệu chứng",
+      "Chuyển sang dùng kháng sinh toàn thân đường uống",
+      "Cắt bỏ toàn bộ các sẩn ngứa để xét nghiệm nấm"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Ngứa sau ghẻ có thể kéo dài 2–4 tuần do phản ứng miễn dịch chậm với xác ve chết; không cần tái điều trị diệt ký sinh trùng nếu VD âm tính."
   },
   {
@@ -135,12 +135,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.14",
     "question": "Biện pháp bắt buộc đối với đầu kính soi da sau khi khám một bệnh nhân nghi ngờ ghẻ là gì?",
     "options": [
-      "Khử khuẩn đầu kính vì ve ghẻ có thể sống ngoài vật chủ 24–72 giờ",
-      "Chỉ cần lau khô bằng khăn giấy",
-      "Ngâm đầu kính vào dầu khoáng qua đêm",
-      "Không cần xử lý vì ve chết ngay khi rời da"
+      "Chỉ lau khô nhẹ bằng khăn giấy thông thường",
+      "Khử khuẩn đầu kính vì ve sống ngoài da 24–72 giờ",
+      "Không cần vệ sinh nếu dùng ánh sáng không phân cực",
+      "Ngâm toàn bộ thân máy vào dung dịch formalin 10%"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Ve ghẻ có thể sống sót ngoài vật chủ trong môi trường đến 24–72 giờ, nên phải khử khuẩn thiết bị sau mỗi lần khám để tránh lây nhiễm chéo."
   },
   {
@@ -151,12 +151,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.16",
     "question": "Trên videodermoscopy X80–X100, đặc điểm nào giúp phân biệt trứng chấy sống với trứng rỗng đã nở?",
     "options": [
-      "Trứng sống có màu trắng trong và đầu bị nứt",
-      "Trứng sống hình bầu dục màu nâu với đầu nắp lồi; trứng rỗng trong suốt, dẹt và nứt đầu tự do",
-      "Trứng rỗng di chuyển tự do dọc theo thân tóc khi chạm vào",
-      "Trứng sống chỉ nằm ở ngọn tóc cách da đầu >10 cm"
+      "Không thể phân biệt được ở độ phóng đại X80–X100",
+      "Trứng sống hoàn toàn trong suốt; trứng rỗng màu đen",
+      "Trứng sống rơi tự do; trứng rỗng dính chặt vĩnh viễn",
+      "Trứng sống màu nâu nắp lồi; trứng rỗng dẹt nứt"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Trứng sống chứa ấu trùng có màu nâu và đầu lồi; trứng rỗng trong suốt, bề mặt phẳng và đầu tự do bị nứt, có thể bám trên tóc tới 6 tháng."
   },
   {
@@ -167,12 +167,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.16",
     "question": "Cấu trúc 'trứng giả' (pseudonits) từ vảy viêm da tiết bã hoặc vỏ tóc trên VD có hình ảnh nào?",
     "options": [
-      "Hình bầu dục màu nâu gắn chặt vào 1 bên sợi tóc",
-      "Hình tròn màu đen nằm trong nang tóc",
-      "Cấu trúc vô định hình màu trắng, không đều và trượt dọc thân tóc",
-      "Mạch máu hình kẹp tóc bao quanh thân tóc"
+      "Cấu trúc vô định hình trắng, trượt dọc thân tóc",
+      "Khối bầu dục màu nâu gắn lệch một bên thân tóc",
+      "Sợi tóc ngắn đầu xa rộng và thuôn nhỏ sát gốc",
+      "Vòng mao mạch giãn xoắn quanh cổ nang lông"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Vảy viêm da tiết bã hoặc vỏ tóc tạo cấu trúc vô định hình màu trắng, dễ di chuyển dọc thân tóc."
   },
   {
@@ -183,12 +183,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.18",
     "question": "Một bé gái 7 tuổi ngứa mi mắt kéo dài, chẩn đoán nhầm viêm bờ mi dị ứng không đáp ứng corticoid. Soi VD X60 thấy ký sinh trùng bán trong suốt bám chân lông mi. Cần lưu ý điều gì thêm?",
     "options": [
-      "Chỉ cần kê kháng sinh nhỏ mắt",
-      "Nhổ toàn bộ lông mi để làm xét nghiệm PCR",
-      "Đây là biến thể bình thường của Demodex không cần điều trị",
-      "Xác định Phthirus pubis và đánh giá tầm soát nguy cơ lạm dụng tình dục trẻ em"
+      "Chẩn đoán xác định viêm kết mạc dị ứng theo mùa",
+      "Chỉ kê đơn thuốc nhỏ mắt kháng sinh đơn thuần",
+      "Xác định Phthirus pubis và tầm soát lạm dụng trẻ",
+      "Đốt điện phá hủy toàn bộ hàng lông mi trên dưới"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Phthirus pubis gây viêm kết mạc–bờ mi ở trẻ em cần được chẩn đoán xác định bằng VD và luôn phải đánh giá khả năng lạm dụng tình dục."
   },
   {
@@ -199,12 +199,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.21",
     "question": "Ưu điểm của dung dịch cồn benzyl 5% hoặc dimethicone so với permethrin/pyrethrin trong điều trị chấy đầu là gì?",
     "options": [
-      "Tác động vật lý làm ngạt lỗ thở, không gây độc thần kinh và ít nguy cơ kháng thuốc",
-      "Chỉ cần bôi một lần duy nhất trong đời",
-      "Có tác dụng ức chế miễn dịch tại chỗ mạnh",
-      "Tiêu diệt cả nấm da đầu kèm theo"
+      "Tiêu diệt đồng thời cả nấm da đầu và ghẻ toàn thân",
+      "Thấm sâu vào tủy sống chấy gây liệt cơ tức thì",
+      "Chỉ cần bôi một giọt duy nhất trên đỉnh đầu trẻ",
+      "Gây ngạt vật lý, không độc thần kinh, ít kháng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Cồn benzyl 5% và dimethicone làm tắc lỗ thở gây ngạt chấy bằng cơ chế vật lý, an toàn và khắc phục tình trạng kháng thuốc trừ sâu thần kinh."
   },
   {
@@ -215,10 +215,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.31",
     "question": "Mạng lưới sắc tố hình tổ ong (honeycomb pigment network) trên da đầu khi soi trichoscopy có ý nghĩa gì?",
     "options": [
-      "Dấu hiệu đặc hiệu của ung thư hắc tố da đầu",
-      "Đặc điểm sinh lý bình thường ở người có làn da sẫm màu",
-      "Chỉ gặp trong bệnh vảy nến da đầu nặng",
-      "Biểu hiện của nhiễm nấm Trichophyton"
+      "Dấu hiệu sớm của rụng tóc sẹo hóa trung tâm",
+      "Đặc điểm sinh lý bình thường ở người da sẫm",
+      "Biểu hiện đặc hiệu của nấm da đầu thể chấm đen",
+      "Chỉ điểm chắc chắn u hắc tố ác tính vùng da đầu"
     ],
     "correctIndex": 1,
     "explanation": "Ở bệnh nhân da sẫm màu, mạng lưới sắc tố dạng tổ ong quanh các đơn vị nang tóc là hình ảnh bình thường."
@@ -231,10 +231,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.32",
     "question": "Tiêu chuẩn chẩn đoán quan trọng nhất trên trichoscopy của rụng tóc nội tiết tố nam (AGA) là gì?",
     "options": [
-      "Mất hoàn toàn lỗ chân lông trên toàn bộ da đầu",
-      "Búi tóc chùm mọc từ một lỗ nang giãn rộng",
-      "Sự biến đổi đường kính sợi tóc >20% kèm nhiều đơn vị nang tóc đơn lẻ",
-      "Mạch máu phân nhánh dày đặc dạng cây"
+      "Nhiều sợi tóc mọc chụm từ một lỗ nang giãn rộng",
+      "Sự hiện diện dày đặc của mụn mủ quanh nang lông",
+      "Biến đổi đường kính sợi tóc >20% và nang đơn",
+      "Mất hoàn toàn lỗ chân lông kèm sẹo xơ bóng láng"
     ],
     "correctIndex": 2,
     "explanation": "Đa dạng đường kính thân tóc >20% ở vùng đỉnh đầu phản ánh sự thu nhỏ nang tóc và là dấu hiệu chẩn đoán đặc hiệu của AGA."
@@ -247,12 +247,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.34",
     "question": "Bộ dấu hiệu trichoscopy đặc trưng cho rụng tóc từng mảng (Alopecia Areata) đang hoạt động gồm những yếu tố nào?",
     "options": [
-      "Vảy ống quanh nang, chấm xanh xám hình mục tiêu",
-      "Búi tóc chùm và mụn mủ nang lông",
-      "Mạng lưới sắc tố tổ ong và chấm bẩn",
-      "Chấm vàng, chấm đen và lông hình dấu chấm than"
+      "Chấm vàng, chấm đen và lông dấu chấm than",
+      "Nút sừng nang lông và chấm đỏ đa vòng quanh nang",
+      "Nhiều sợi tóc mọc chụm kèm vòng mao mạch xoắn",
+      "Mạng lưới sắc tố tổ ong đều đặn vùng đỉnh đầu"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": "Chấm vàng (nang giãn chứa bã nhờn/sừng), chấm đen (tóc gãy ngang) và lông dấu chấm than là dấu hiệu kinh điển của AA."
   },
   {
@@ -263,10 +263,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.39",
     "question": "Dấu hiệu soi da nào giúp phân biệt Lupus ban đỏ dạng đĩa (DLE) với Lichen planopilaris (LPP) trên nền rụng tóc có sẹo?",
     "options": [
-      "DLE có nút sừng nang lông, chấm đỏ đa vòng quanh nang và chấm xanh xám lốm đốm (thay vì kiểu mục tiêu của LPP)",
-      "DLE có vảy ống quanh gốc tóc và không bao giờ có ban đỏ",
-      "LPP chỉ gặp ở trẻ em còn DLE chỉ gặp ở người già",
-      "LPP luôn có mụn mủ và búi tóc chùm"
+      "DLE có nút sừng, chấm đỏ đa vòng và xanh xám lốm đốm",
+      "DLE luôn có lông dấu chấm than và chấm vàng đều",
+      "LPP không bao giờ gây mất lỗ nang lông hay sẹo",
+      "DLE chỉ biểu hiện bằng mạng lưới sắc tố tổ ong"
     ],
     "correctIndex": 0,
     "explanation": "DLE đặc trưng bởi nút sừng nang lông, mạch phân nhánh ngoằn ngoèo, chấm đỏ đa vòng và chấm xanh xám lốm đốm lan tỏa."
@@ -279,12 +279,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.40",
     "question": "Hình ảnh nhiều sợi tóc mọc ra từ một lỗ nang lông giãn rộng (tufted folliculitis) kèm mụn mủ và vòng mao mạch xoắn là đặc trưng của bệnh nào?",
     "options": [
-      "Rụng tóc nội tiết tố nữ",
-      "Viêm nang lông decalvans (Folliculitis decalvans)",
-      "Rụng tóc từng mảng thể ophiasis",
-      "Rụng tóc do lực kéo giai đoạn sớm"
+      "Nấm da đầu thể không sẹo",
+      "Rụng tóc từng mảng nhẹ",
+      "Rụng tóc nội tiết tố nam",
+      "Viêm nang lông decalvans"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Viêm nang lông decalvans là biến thể bạch cầu trung tính của rụng tóc sẹo, đặc trưng bởi viêm nang lông dạng chùm, mụn mủ và ban đỏ lan tỏa."
   },
   {
@@ -295,10 +295,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.46",
     "question": "Dấu hiệu soi da nào ở bản móng rất đặc hiệu giúp xác nhận bệnh vảy nến móng khi chỉ có bong móng?",
     "options": [
-      "Đốm đen hình tròn ở gốc móng",
-      "Các hốc nhỏ dạng sâu đục gỗ ở mép tự do",
-      "Viền đỏ–cam dưới lâm sàng bao quanh vùng bong móng trắng",
-      "Dải sắc tố màu xám song song đều đặn"
+      "Đường trắng dọc kèm hốc nhỏ dạng sâu đục gỗ",
+      "Các rãnh nứt dọc không đều bám bụi sẫm ở đầu xa",
+      "Viền đỏ–cam dưới lâm sàng quanh vùng bong móng",
+      "Dải sắc tố nâu đen lan ra nếp gấp móng gần"
     ],
     "correctIndex": 2,
     "explanation": "Viền đỏ–cam (màu cá hồi) bao quanh vùng bong móng trắng nhìn thấy qua soi da là dấu hiệu đặc hiệu của vảy nến móng."
@@ -311,12 +311,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.46",
     "question": "Khi soi vùng dưới móng (hyponychium) ở độ phóng đại X40, bệnh nhân vảy nến móng biểu hiện đặc điểm mạch máu nào?",
     "options": [
-      "Mất hoàn toàn mạch máu tạo vùng vô mạch",
-      "Các mạch máu hình kẹp tóc đều đặn ở một hàng duy nhất",
-      "Đầm phá màu tím sẫm huyết khối",
-      "Tăng mật độ các mao mạch giãn rộng, ngoằn ngoèo, kéo dài phân bố không đều"
+      "Mất hoàn toàn mao mạch tạo vùng vô mạch rộng lớn",
+      "Tăng mật độ mao mạch giãn rộng, ngoằn ngoèo đều",
+      "Các hồ máu đỏ thẫm giới hạn sắc nét không có quai",
+      "Mạch máu hình vương miện uốn cong không cắt tâm"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Vùng dưới móng trong vảy nến có mật độ mao mạch tăng, giãn rộng và ngoằn ngoèo, tỷ lệ thuận với mức độ nặng của bệnh."
   },
   {
@@ -327,12 +327,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.48",
     "question": "Khối u lành tính nào của mầm móng cho thấy các đường trắng dọc trên bản móng và các hốc nhỏ dạng sâu đục gỗ khi soi mép xa móng?",
     "options": [
+      "U cuộn mạch dưới móng",
       "Onychomatrichoma",
-      "U cuộn mạch (Glomus tumor)",
-      "Mụn cóc dưới móng",
-      "Tụ máu dưới móng"
+      "Móng giòn cơ học",
+      "Nấm móng Candida"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Onychomatrichoma tạo kênh chứa nhú khối u chạy dọc móng, khi soi mép xa thấy các lỗ hốc giống sâu đục gỗ đặc trưng."
   },
   {
@@ -343,12 +343,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.50",
     "question": "Một bệnh nhân có dải melanonychia dọc màu nâu sẫm, rìa bên mờ, bên trong gồm các đường dọc có độ dày và khoảng cách không đều, kèm sắc tố nâu đen lan ra nếp gấp móng chỉ thấy qua soi da. Nhận định nào đúng nhất?",
     "options": [
-      "Hoạt hóa tế bào sắc tố lành tính do chấn thương",
-      "Nghi ngờ cao u hắc tố mầm móng với dấu hiệu Micro-Hutchinson, cần sinh thiết mầm móng",
-      "Dấu hiệu giả Hutchinson hoàn toàn lành tính",
-      "Nấm móng sinh melanin chỉ cần bôi thuốc kháng nấm"
+      "Nhiễm sắc tố ngoại sinh do đi giày chật kéo dài",
+      "Tụ máu lành tính dưới móng tự tan sau 2 tuần",
+      "Nghi u hắc tố, cần sinh thiết mầm móng",
+      "Bệnh vảy nến móng đơn thuần chỉ cần bôi steroid"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Các đường dọc không đều về độ dày/màu/khoảng cách và dấu hiệu Micro-Hutchinson là tiêu chí cảnh báo u hắc tố móng."
   },
   {
@@ -359,12 +359,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.51",
     "question": "Soi da mép xa tự do của bản móng phát hiện sắc tố khu trú ở mặt DƯỚI bản móng cho biết tổn thương sản sinh melanin nằm ở đâu?",
     "options": [
-      "Mầm móng gần (proximal nail matrix)",
+      "Mầm móng xa",
+      "Mầm móng gần",
       "Nếp gấp móng bên",
-      "Mầm móng xa (distal nail matrix)",
-      "Lớp sừng biểu bì đầu ngón"
+      "Giường móng trung tâm"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Sắc tố ở mặt dưới bản móng bắt nguồn từ mầm móng xa, còn ở mặt trên bản móng bắt nguồn từ mầm móng gần."
   },
   {
@@ -375,10 +375,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.52",
     "question": "Ở độ phóng đại X200 bằng videodermoscopy, các chấm đỏ đều đặn trong mảng vảy nến thực chất là cấu trúc gì?",
     "options": [
-      "Xuất huyết vi thể ngoài lòng mạch",
-      "Mạch máu phân nhánh ngang của hạ bì lưới",
-      "Các tuyến mồ hôi giãn nở",
-      "Các vòng mao mạch nhú bì giãn cuộn xoắn dạng bụi rậm (bushy capillaries)"
+      "Mạng lưới sắc tố hình sao quanh lỗ nang lông",
+      "Các đám vô định hình trắng vàng không có mạch máu",
+      "Các hồ mạch máu tĩnh mạch màu tím đen tách biệt",
+      "Các vòng mao mạch nhú bì giãn cuộn xoắn bụi rậm"
     ],
     "correctIndex": 3,
     "explanation": "Ở độ phóng đại cao, mỗi chấm đỏ của vảy nến tương ứng một vòng mao mạch nhú bì giãn và cuộn xoắn dạng bụi rậm."
@@ -391,12 +391,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.57",
     "question": "Trên mô bệnh học, hình ảnh chấm đỏ phân bố đều đặn của mảng vảy nến tương quan với đặc điểm nào?",
     "options": [
-      "Tăng gai biểu bì tạo mào liên nhú kéo dài đều xen nhú bì chứa mao mạch giãn áp sát lớp sừng mỏng",
-      "Thoái hóa hóa lỏng lớp đáy và lắng đọng melanin",
-      "Tạo bọc sừng giả nang ở lớp gai",
-      "Huyết khối toàn bộ tĩnh mạch dưới da"
+      "Xơ hóa đồng nhất toàn bộ trung bì lưới không mạch",
+      "Teo mỏng toàn bộ thượng bì và mất hoàn toàn nhú bì",
+      "Mào liên nhú dài đều xen nhú bì mao mạch áp sát",
+      "Lắng đọng tinh thể urat quanh mao mạch dưới da"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Các nhú bì kéo dài vươn cao lên sát bề mặt chứa mao mạch giãn xoắn tạo nên hình ảnh chấm đỏ đều và dấu hiệu Auspitz."
   },
   {
@@ -407,10 +407,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.64",
     "question": "Một nam giới có mảng hồng giới hạn rõ ở quy đầu, lâm sàng phân vân giữa viêm quy đầu vảy nến và hồng sản Queyrat. Đặc điểm soi da nào ủng hộ viêm quy đầu vảy nến?",
     "options": [
-      "Mạch máu đa hình và sắc tố nâu không đều",
-      "Các mạch máu chấm/bụi rậm phân bố đồng đều trên nền hồng đồng nhất",
-      "Vệt Wickham trắng ngọc trai hình lưới",
-      "Vòng cổ áo trắng ngoại vi quanh vùng đỏ"
+      "Nền đỏ cam đồng nhất kèm mạch máu cong ngoằn ngoèo",
+      "Mạch máu chấm/bụi rậm phân bố đều trên nền hồng",
+      "Mạch máu cầu thận tụ cụm không đều trên nền vảy",
+      "Mạng lưới vạch trắng ngọc trai trên nền đỏ tím"
     ],
     "correctIndex": 1,
     "explanation": "Viêm quy đầu vảy nến giữ nguyên mô hình mạch máu chấm/bụi rậm đồng đều đặc trưng, giúp phân biệt với tổn thương tiền ung thư."
@@ -423,12 +423,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.67",
     "question": "Dấu hiệu soi da nào giúp phân biệt vảy nến da đầu với viêm da tiết bã da đầu?",
     "options": [
-      "Vảy nến có vảy vàng nhờn và mạch máu phân nhánh mảnh",
-      "Viêm da tiết bã luôn có nút sừng nang lông",
-      "Vảy nến có nhiều chấm đỏ/vòng mao mạch xoắn dày đặc kèm vảy trắng bạc",
-      "Vảy nến da đầu luôn mất hoàn toàn lỗ chân lông"
+      "Viêm da tiết bã có nhiều chấm đen và lông chấm than",
+      "Vảy nến hoàn toàn không có bất kỳ cấu trúc mạch nào",
+      "Viêm da tiết bã có mạch cầu thận tụ thành từng cụm",
+      "Vảy nến có chấm đỏ/mao mạch xoắn dày đặc, vảy bạc"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Vảy nến da đầu nổi bật với mật độ dày đặc các vòng mao mạch xoắn dạng bụi rậm, khác với mạch mảnh phân nhánh của viêm da tiết bã."
   },
   {
@@ -439,12 +439,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.71",
     "question": "Dấu hiệu soi da kinh điển nhất của U gai tế bào sáng (Clear Cell Acanthoma - CCA) là gì?",
     "options": [
-      "Hạt xuất huyết mờ màu tím",
-      "Vệt trắng kép ở ngoại vi",
-      "Vạch Wickham hình lược",
-      "Mạch máu dạng chấm xếp thành hàng thẳng hoặc lưới tựa 'chuỗi ngọc trai'"
+      "Mạch chấm xếp hàng tựa chuỗi ngọc",
+      "Mạch máu hình kẹp tóc đơn độc ở trung tâm mỗi nhú",
+      "Vòng mạch máu vương miện uốn cong quanh khối vàng",
+      "Vùng đỏ đồng nhất kèm viền cổ áo trắng ngoại vi"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": "CCA có các mạch chấm/bụi rậm sắp xếp thành hàng thẳng nối tiếp như chuỗi ngọc trai kèm viền vảy mỏng ngoại vi."
   },
   {
@@ -455,12 +455,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.73",
     "question": "Trên soi dương vật–âm hộ, đặc điểm mạch máu nào phân biệt sẩn ngọc trai quy đầu với sùi mào gà do HPV?",
     "options": [
-      "Sẩn ngọc trai có một mạch máu hình kẹp tóc (hairpin) trong mỗi nhú; sùi mào gà có chấm đỏ kiểu khảm",
-      "Sẩn ngọc trai có mạch chấm dạng khảm; sùi mào gà không có mạch máu",
-      "Cả hai đều có mạch máu vòng hoa quanh thùy vàng",
-      "Sùi mào gà có viền cổ áo trắng ngoại vi"
+      "Sùi mào gà có mạch hình vương miện quanh lỗ tuyến",
+      "Cả hai đều có mạch cầu thận tụ cụm không đều nhau",
+      "Sẩn ngọc trai có vạch trắng Wickham; sùi có hồ máu",
+      "Sẩn ngọc trai có mạch kẹp tóc; sùi mào gà chấm khảm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Sẩn ngọc trai biểu hiện mạch hình kẹp tóc trong từng nhú, hạt Fordyce có mạch vòng hoa, còn sùi mào gà có mô hình chấm đỏ kiểu khảm."
   },
   {
@@ -469,14 +469,14 @@ window.MCQ_DATA = [
     "difficulty": "Vận dụng",
     "sectionRef": "7.3",
     "pageRef": "tr.78",
-    "question": "Bệnh nhân có bớt rượu vang (dị dạng tĩnh mạch) ở vùng má V2, soi da cho thấy ưu thế các mạch máu thẳng ngoằn ngoèo tạo mạng lưới (Loại 2) kèm màng xám trắng. Tiên lượng điều trị laser xung nhuộm (PDL) như thế nào?",
+    "question": "Bệnh nhân có bớt rượu vang (dị dạng mao mạch) ở vùng má V2, soi da cho thấy ưu thế các mạch máu thẳng ngoằn ngoèo tạo mạng lưới (Loại 2) kèm màng xám trắng. Tiên lượng điều trị laser xung nhuộm (PDL) như thế nào?",
     "options": [
-      "Đáp ứng cực tốt, sạch hoàn toàn sau 1 lần bắn",
-      "Đáp ứng kém hơn so với loại 1 do mạch máu nằm sâu và đường kính nhỏ",
-      "Chống chỉ định tuyệt đối laser xung nhuộm",
-      "Tự thoái triển hoàn toàn trong 6 tháng không cần điều trị"
+      "Đáp ứng kém hơn loại 1 do mạch sâu và nhỏ",
+      "Đáp ứng tuyệt đối 100% chỉ sau một lần chiếu",
+      "Không cần dùng bước sóng PDL vì tự biến mất",
+      "Chống chỉ định laser hoàn toàn cho mọi bớt mạch"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Mạch loại 2 nằm ở đám rối ngang sâu hơn và màng xám trắng che phủ liên quan đến đáp ứng kém hơn với laser PDL so với mạch nông loại 1."
   },
   {
@@ -485,14 +485,14 @@ window.MCQ_DATA = [
     "difficulty": "Trung bình",
     "sectionRef": "7.3",
     "pageRef": "tr.79",
-    "question": "Đặc điểm soi da nào giúp phân biệt u mạch máu mắc phải (angioma) với dị dạng tĩnh mạch (port-wine stain)?",
+    "question": "Đặc điểm soi da nào giúp phân biệt u mạch máu mắc phải (angioma) với dị dạng mao mạch (bớt rượu vang)?",
     "options": [
-      "Dị dạng tĩnh mạch luôn có vệt trắng ngoại vi",
-      "U mạch máu chỉ có mạch thẳng loại 2",
-      "U mạch máu có các đầm phá (lacunae) đỏ hoặc đỏ–tím sắc nét do tăng sinh mạch",
-      "Dị dạng tĩnh mạch có chuỗi ngọc trai"
+      "Dị dạng mao mạch có viền cổ áo trắng ngoại vi",
+      "U mạch máu có các đầm phá đỏ/tím sắc nét",
+      "U mạch máu luôn có vạch trắng dạng lưới bên trên",
+      "Dị dạng mao mạch có đám trắng vàng ở trung tâm"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "U mạch máu đặc trưng bởi các khoảng trống/đầm phá sắc nét do tăng sinh và giãn tĩnh mạch nhỏ, trong khi dị dạng mạch chỉ có giãn mạch."
   },
   {
@@ -503,12 +503,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.82",
     "question": "Cấu trúc mạch máu đặc trưng nhất giúp nhận diện Bệnh Bowen (ung thư biểu mô tế bào vảy tại chỗ) trên soi da là gì?",
     "options": [
-      "Mạch máu hình vương miện",
-      "Mạch máu hình kẹp tóc đơn độc",
-      "Vùng vô mạch hoàn toàn",
-      "Mạch máu cầu thận (glomerular vessels) và mạch chấm xếp thành từng cụm khu trú kèm bề mặt vảy"
+      "Các hồ mạch máu đỏ thẫm giới hạn rõ không có vảy",
+      "Mạch máu chấm xếp hàng thẳng nối tiếp chuỗi ngọc",
+      "Mạch máu cầu thận và mạch chấm xếp thành cụm khu trú",
+      "Mạng lưới sắc tố nâu đều đặn quanh lỗ nang lông"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Bệnh Bowen điển hình bởi cấu trúc đa thành phần, bề mặt đóng vảy và mạch máu cầu thận/chấm xếp thành cụm không đều."
   },
   {
@@ -519,12 +519,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.86",
     "question": "Ba dấu hiệu soi da thường gặp nhất của U hạt sinh mủ (Pyogenic Granuloma) là gì?",
     "options": [
-      "Vùng đồng nhất màu đỏ, viền cổ áo màu trắng ngoại vi và các dải 'đường ray trắng'",
-      "Chuỗi ngọc trai, vảy bạc và đầm phá tím",
-      "Cầu cumulus vàng, lõm trung tâm và mạch vương miện",
-      "Vệt Wickham, hạt tro và mạch xuyên tâm"
+      "Mảng trắng sứ đồng nhất kèm các điểm xuất huyết nhỏ",
+      "Vùng đỏ đồng nhất, viền cổ áo trắng, đường ray trắng",
+      "Các khối cầu trắng vàng cumulus kèm mạch vương miện",
+      "Đường hầm ngoằn ngoèo trắng xám kèm dấu cánh diều"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Vùng đồng nhất màu đỏ (84,6%), viền cổ áo trắng ngoại vi và các dải đường ray trắng (30,7%) là bộ dấu hiệu đặc trưng của u hạt sinh mủ."
   },
   {
@@ -535,12 +535,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.87",
     "question": "Khi soi da một nốt đỏ phát triển nhanh nghi ngờ u hạt sinh mủ, phát hiện nào buộc bác sĩ phải cắt bỏ trọn tổn thương gửi giải phẫu bệnh để loại trừ u hắc tố không sắc tố?",
     "options": [
-      "Chỉ có vùng đỏ đồng nhất kèm viền trắng hoàn chỉnh",
-      "Xuất hiện vùng đỏ hồng sữa và các mạch máu đa hình/bất thường (thẳng không đều, kẹp tóc, cầu thận)",
-      "Tổn thương nằm ở ngón tay trẻ em",
-      "Có vảy xuất huyết ở bề mặt"
+      "Bề mặt trơn nhẵn có nút sừng nang lông đều đặn",
+      "Tổn thương có kích thước nhỏ ổn định dưới 2 mm",
+      "Nền hồng nhạt có mạch máu chấm xếp chuỗi ngọc",
+      "Có vùng đỏ hồng sữa và mạch máu đa hình bất thường"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Mọi tổn thương nghi u hạt sinh mủ có mạch máu đa hình/bất thường hoặc vùng đỏ hồng sữa đều phải cắt bỏ để loại trừ u hắc tố không sắc tố."
   },
   {
@@ -551,12 +551,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.84",
     "question": "Trong thể Bệnh Bowen sắc tố, soi da có thể phát hiện thêm dấu hiệu nào ngoài mạch cầu thận?",
     "options": [
-      "Dấu hiệu Micro-Hutchinson",
-      "Đám mây cumulus màu trắng vàng",
-      "Hạt sắc tố nâu nhỏ phân bố thành hàng đều đặn và mạng lưới giả",
-      "Hạt xuất huyết mờ màu tím"
+      "Hạt sắc tố nâu xếp hàng đều và mạng lưới giả",
+      "Mạch máu hình kẹp tóc đều đặn trong từng nhú sùi",
+      "Vùng trắng không cấu trúc phát quang dưới đèn Wood",
+      "Hốc bạch huyết hai tầng màu giống mủ tiền phòng"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Bowen sắc tố thường có các hạt nâu nhỏ phân bố đều thành từng hàng hoặc mảng, sắc tố không cấu trúc và mạng lưới giả."
   },
   {
@@ -567,12 +567,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.90",
     "question": "Vạch Wickham (Wickham striae) trên soi da sẩn Lichen phẳng tương ứng với biến đổi mô học nào?",
     "options": [
-      "Thoái hóa mỡ lớp hạ bì sâu",
-      "Ổ áp xe vi thể Munro trong lớp sừng",
-      "Tăng sinh tuyến bã nhờn",
-      "Dày sừng đặc chắc phía trên các vùng tăng hạt hình nêm"
+      "Hoại tử fibrinoid thành mạch nhỏ ở trung bì nông",
+      "Teo mỏng hoàn toàn lớp hạt và thoát dịch kẽ nhiều",
+      "Dày sừng đặc phía trên các vùng tăng hạt hình nêm",
+      "Tăng sinh dày đặc các bó sợi collagen dạng sẹo lồi"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Vạch Wickham tương ứng với hiện tượng tăng sừng đặc chắc phía trên các vùng tăng lớp hạt hình nêm quanh ống mồ hôi và nang lông."
   },
   {
@@ -583,12 +583,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.93",
     "question": "Trong tăng sắc tố sau viêm của Lichen phẳng, kiểu hình soi da nào tiên lượng sắc tố tồn tại dai dẳng lâu dài?",
     "options": [
-      "Sắc tố dạng hạt thô/mịn màu xám xanh hoặc nâu xếp kiểu 'lỗ tro' hoặc 'máy may'",
-      "Vùng nâu nhạt đồng nhất không có hạt",
-      "Mạng lưới mạch máu đường thẳng màu đỏ",
-      "Quầng trắng quanh nang lông"
+      "Mất sắc tố hoàn toàn tạo mảng trắng sứ ranh giới rõ",
+      "Nền màu nâu nhạt đồng nhất không có hạt sắc tố",
+      "Sắc tố hạt xám xanh/nâu kiểu lỗ tro hay máy may",
+      "Các chấm đỏ xếp đều đặn trên nền ban đỏ nhạt"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Sắc tố dạng hạt xám xanh/nâu phản ánh đại thực bào chứa melanin ở lớp hạ bì (melanophages), thường tồn tại dai dẳng hơn nền nâu nhạt đồng nhất."
   },
   {
@@ -599,12 +599,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.98",
     "question": "Bệnh nhân có các mảng phù đỏ giống mề đay kéo dài >24 giờ, không thấy rõ ban xuất huyết bằng mắt thường. Dấu hiệu soi da nào định hướng chẩn đoán Viêm mạch mề đay (UV) và chỉ định sinh thiết?",
     "options": [
-      "Mạng lưới mạch thẳng màu đỏ biến mất khi ấn",
-      "Các hạt xuất huyết mờ (purpuric globules) màu tím–nâu cam không trắng bệch khi ấn",
-      "Các khối cầu trắng vàng tập trung ở trung tâm",
-      "Vệt trắng ngoại vi dạng kép"
+      "Hạt xuất huyết mờ tím–nâu cam không mất khi ấn",
+      "Các chấm mạch máu đỏ đều đặn mất màu khi ấn",
+      "Mạng lưới vạch trắng Wickham ở ngoại vi mảng phù",
+      "Các đầm phá đỏ thẫm giới hạn rõ không đổi màu"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Hạt xuất huyết mờ (PG) không mất màu khi ấn là dấu hiệu sàng lọc đặc hiệu giúp phân biệt viêm mạch mề đay với mề đay thông thường."
   },
   {
@@ -615,12 +615,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.101",
     "question": "Trên soi mao mạch nếp gấp móng (VCP), đặc điểm nào đặc trưng cho bệnh Xơ cứng bì toàn thân (SSc) giai đoạn muộn?",
     "options": [
-      "Vòng mao mạch sắp xếp đều đặn như bình thường",
-      "Chỉ có vài mạch máu chấm đỏ ở đầu ngón",
-      "Mất mao mạch nặng tạo vùng vô mạch rộng, kèm rối loạn cấu trúc và tân sinh mạch phân nhánh",
-      "Mạch máu hình kẹp tóc đều đặn"
+      "Không có bất kỳ thay đổi nào về mật độ mao mạch",
+      "Mạng lưới mao mạch đều đặn hình kẹp tóc mảnh nhỏ",
+      "Tăng số lượng quai mao mạch bình thường gấp ba lần",
+      "Mất mao mạch tạo vùng vô mạch và tân mạch phân nhánh"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "SSc giai đoạn muộn đặc trưng bởi mất mao mạch nghiêm trọng tạo các vùng không có mạch máu, rối loạn cấu trúc nặng và tân sinh mạch phân nhánh."
   },
   {
@@ -631,12 +631,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.104",
     "question": "Soi mao mạch vùng má phân biệt Bệnh trứng cá đỏ (Rosacea) thể ban đỏ giãn mạch với Viêm da tiết bã nhờ dấu hiệu nào?",
     "options": [
-      "Rosacea chỉ ảnh hưởng mao mạch nếp gấp móng",
-      "Viêm da tiết bã có đa giác lớn hơn Rosacea",
-      "Cả hai đều có mạch cầu thận dạng cụm",
-      "Rosacea có nền đỏ, mạng lưới đa giác lớn thành dày, giãn mạch và tân tạo mạch rõ"
+      "Rosacea có nhiều vảy bạc dày và mạch máu cầu thận",
+      "Rosacea có nền đỏ, đa giác lớn thành dày, giãn mạch",
+      "Viêm da tiết bã luôn có các đầm phá đỏ tím sắc nét",
+      "Rosacea không có giãn mạch mà chỉ có nút sừng vàng"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Rosacea biểu hiện nền đỏ, đa giác kích thước lớn thành mạch dày, giãn mao mạch rõ và tân tạo mạch; viêm da tiết bã có nền hồng và ngoằn ngoèo mạch nhẹ hơn."
   },
   {
@@ -647,12 +647,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.107",
     "question": "Mô hình soi da kinh điển của U mềm lây (Molluscum contagiosum) gồm những thành phần nào?",
     "options": [
-      "Cấu trúc đa cầu trắng vàng vô định hình ở trung tâm + vòng mạch máu ngoại vi không cắt tâm",
-      "Vạch Wickham trắng và chấm đỏ đều",
-      "Mạch máu hình cây phân nhánh ngang tâm + ổ bầu dục xanh xám",
-      "Mạng lưới giả màu nâu và vảy dày"
+      "Các hạt xuất huyết mờ màu tím không mất khi ấn",
+      "Mạch máu chấm xếp thành hàng thẳng kiểu chuỗi ngọc",
+      "Vùng đỏ đồng nhất kèm viền cổ áo trắng và đường ray",
+      "Đa cầu trắng vàng trung tâm và vòng mạch ngoại vi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "U mềm lây có khối cầu đa thùy trắng vàng (thể Henderson–Patterson) ở trung tâm và vòng mạch máu ngoại vi (vòng hào quang đỏ) không cắt ngang trung tâm."
   },
   {
@@ -663,10 +663,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.110",
     "question": "'Dấu hiệu kẹo Bonbon Toffee' trong Tăng sản tuyến bã nhờn mô tả hình ảnh nào?",
     "options": [
-      "Vùng đỏ đồng nhất kèm đường ray trắng",
-      "Lõm trung tâm (miệng tuyến) bao quanh bởi các khối cầu cumulus trắng vàng và vòng mạch vương miện",
-      "Hạt xuất huyết tím trên nền nâu cam",
-      "Vệt trắng kép bao quanh vùng teo da"
+      "Mạng lưới sắc tố hình sao quanh nút sừng nang lông",
+      "Lõm trung tâm quanh cầu cumulus và mạch vương miện",
+      "Dải sắc tố nâu đen lan ra vùng da nếp gấp móng",
+      "Mạch máu cầu thận tụ thành từng cụm trên nền vảy"
     ],
     "correctIndex": 1,
     "explanation": "Dấu hiệu Bonbon Toffee gặp ở 80% ca tăng sản tuyến bã nhờn: lõm trung tâm bao quanh bởi khối cầu cumulus và mạch vương miện."
@@ -679,10 +679,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.116",
     "question": "Bệnh nhân trung niên có nhiều mảng tròn nhỏ bờ hơi gồ nhẹ ở cẳng chân vùng phơi nắng, nghi ngờ giữa dày sừng quang hóa và Porokeratosis nông lan tỏa (DSAP). Dấu hiệu soi da nào khẳng định DSAP?",
     "options": [
-      "Mô hình dâu tây quanh lỗ nang lông",
-      "Các đầm phá màu đỏ tím tập trung dày đặc",
-      "Cấu trúc hình vòng 'vệt trắng' (white track) đơn hoặc kép ở ngoại vi",
-      "Các chấm đen nằm trong chấm vàng"
+      "Các chấm mạch máu đỏ đều đặn trên nền hồng tươi",
+      "Mô hình dâu tây với nút sừng đỏ quanh nang lông",
+      "Cấu trúc vòng vệt trắng đơn hoặc kép ở ngoại vi",
+      "Khối cầu trắng vàng trung tâm kèm mạch vương miện"
     ],
     "correctIndex": 2,
     "explanation": "Vệt trắng đơn hoặc kép ở ngoại vi (tương ứng phiến sừng hình nón trên mô học) là dấu hiệu đặc trưng khẳng định porokeratosis, phân biệt với mô hình dâu tây của dày sừng quang hóa."
@@ -695,12 +695,12 @@ window.MCQ_DATA = [
     "pageRef": "tr.119",
     "question": "Nền màu vàng nhạt đến vàng cam ('màu hoàng hôn') kèm mạch máu thẳng/phân nhánh từ ngoại vi là hình ảnh soi da điển hình của nhóm tổn thương nào?",
     "options": [
-      "Bệnh da xuất huyết sắc tố (PPD)",
-      "Dị dạng tĩnh mạch loại 1",
-      "Bệnh Bowen sắc tố",
-      "Tổn thương dạng u vàng (u vàng mí mắt, u hạt vàng vị thành niên)"
+      "Tổn thương dạng u vàng hoặc u hạt vàng",
+      "Bệnh vảy nến mảng mạn tính vùng khuỷu tay",
+      "Bệnh bạch biến thể đoạn vùng quanh hốc mắt",
+      "U mạch bạch huyết khu trú vùng nếp gấp"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": "Sự tích tụ đại thực bào chứa lipid tạo nên nền vàng–cam hoàng hôn đặc trưng cho các tổn thương u vàng và u hạt vàng."
   }
 ];

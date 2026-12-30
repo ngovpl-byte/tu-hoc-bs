@@ -9,7 +9,7 @@ window.ESSAY_DATA = [
     "rubricItems": [
       {
         "point": 2.5,
-        "criteria": "Nêu đúng cơ chế ức chế giải phóng acetylcholine ở cả sợi ngoại thoi và sợi nội thoi thoi cơ."
+        "criteria": "Nêu đúng cơ chế ức chế giải phóng acetylcholine ở cả sợi ngoại thoi và sợi nội thoi của thoi cơ."
       },
       {
         "point": 2.5,
@@ -171,7 +171,7 @@ window.ESSAY_DATA = [
     "rubricItems": [
       {
         "point": 2.5,
-        "criteria": "Kỹ thuật Fishman: đâm kim cách mỏm chuyển lớn 1/3 khoảng cách đến điểm đau tối đa ở vùng mông."
+        "criteria": "Kỹ thuật Fishman: đâm kim cách mấu chuyển lớn 1/3 khoảng cách đến điểm đau tối đa ở vùng mông."
       },
       {
         "point": 2.5,
@@ -186,7 +186,7 @@ window.ESSAY_DATA = [
         "criteria": "Viêm mỏm lồi cầu ngoài: tiêm liều thấp cơ duỗi cổ tay quay ngắn, cảnh báo trước nguy cơ yếu duỗi ngón giữa tạm thời."
       }
     ],
-    "modelAnswer": "Kỹ thuật Fishman đưa kim vào cơ hình lê ở 1/3 ngoài đoạn nối mỏm chuyển lớn – điểm đau tối đa vùng mông dưới hướng dẫn EMG/siêu âm để tránh dây thần kinh tọa. Viêm mỏm lồi cầu ngoài tiêm liều thấp cơ ECRB và dặn trước nguy cơ yếu duỗi ngón giữa tạm thời."
+    "modelAnswer": "Kỹ thuật Fishman đưa kim vào cơ hình lê ở 1/3 ngoài đoạn nối mấu chuyển lớn – điểm đau tối đa vùng mông dưới hướng dẫn EMG/siêu âm để tránh dây thần kinh tọa. Viêm mỏm lồi cầu ngoài tiêm liều thấp cơ ECRB và dặn trước nguy cơ yếu duỗi ngón giữa tạm thời."
   },
   {
     "id": "essay_8",

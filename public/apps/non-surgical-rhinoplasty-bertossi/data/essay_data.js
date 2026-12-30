@@ -144,7 +144,7 @@ window.ESSAY_DATA = [
     "rubricItems": [
       {
         "point": 2.5,
-        "criteria": "Chọn vật liệu & chuẩn bị: sát khuẩn cồn 75%, HA G' cao (20–25 mg/mL), kim 27G 13 mm hoặc cannula 25G 38 mm."
+        "criteria": "Chọn vật liệu & chuẩn bị: sát khuẩn cồn 75%, HA G' cao (> 300–500 Pa; 20–25 mg/mL), kim 27G 13 mm hoặc cannula 25G 38 mm."
       },
       {
         "point": 2.5,

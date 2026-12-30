@@ -45,7 +45,7 @@ window.BOOK_CHAPTERS = [
               ],
               [
                 "CrCl (Nam / Nữ)",
-                "[(140 - tuổi) × kg × (1,23 nam / 1,03 nữ)] / Creatinine (µmol/l)",
+                "[(140 - tuổi) × kg × (1,23 nam / 1,04 nữ)] / Creatinine (µmol/l)",
                 "Hiệu chỉnh liều thuốc thải trừ qua thận"
               ],
               [
@@ -608,7 +608,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ước tính độ thanh thải creatinine (CC) bằng công thức Cockcroft-Gault: CC (mL/phút) = [(140 − tuổi) × cân nặng (kg) × hệ số] / Creatinine huyết thanh (µmol/L), với hệ số 1,23 cho nam và 1,03 cho nữ."
+            "text": "Ước tính độ thanh thải creatinine (CC) bằng công thức Cockcroft-Gault: CC (mL/phút) = [(140 − tuổi) × cân nặng (kg) × hệ số] / Creatinine huyết thanh (µmol/L), với hệ số 1,23 cho nam và 1,04 cho nữ."
           },
           {
             "type": "bullet",
@@ -620,12 +620,12 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Ví dụ hiệu chỉnh Tranexamic acid: từ liều chuẩn 0,5–1 g IV mỗi 8 giờ, giảm xuống 10 mg/kg mỗi 12 giờ (GFR 20–50), 10 mg/kg mỗi 24 giờ (GFR 10–20) và 10 mg/kg mỗi 48 giờ (GFR < 10 mL/phút)."
+            "text": "Ví dụ hiệu chỉnh Tranexamic acid: từ liều chuẩn 0,5–1 g IV mỗi 8 giờ, giảm xuống 10 mg/kg mỗi 12 giờ (GFR 20–50), 10 mg/kg mỗi 24 giờ (GFR 10–20) và 5 mg/kg mỗi 24 giờ (hoặc 10 mg/kg mỗi 48 giờ) khi GFR < 10 mL/phút."
           },
           {
             "type": "callout",
             "variant": "warning",
-            "text": "Ở bệnh nhân suy thận nặng, tránh dùng Acetazolamide nếu có thể vì nguy cơ toan chuyển hóa nặng; nếu bắt buộc chỉ định, cần giảm liều xuống mức 250 mg mỗi 12 giờ và theo dõi sát khí máu."
+            "text": "Ở bệnh nhân suy thận nặng, tránh dùng Acetazolamide nếu có thể vì nguy cơ toan chuyển hóa nặng; nếu bắt buộc chỉ định, cần giảm liều còn 250 mg mỗi 12 giờ khi CrCl 10–50 mL/phút; nếu CrCl < 10 mL/phút nên tránh dùng hoặc tối đa 250 mg mỗi 24 giờ và theo dõi sát toan chuyển hóa."
           }
         ]
       },
@@ -757,7 +757,13 @@ window.BOOK_CHAPTERS = [
                 "45 ml"
               ]
             ],
-            "source": ""
+            "source": "",
+            "headers": [
+              "Cân nặng (Parvolex 200 mg/mL)",
+              "Pha 1 (150 mg/kg trong 1 giờ)",
+              "Pha 2 (50 mg/kg trong 4 giờ)",
+              "Pha 3 (100 mg/kg trong 16 giờ)"
+            ]
           }
         ]
       },
@@ -908,7 +914,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "bullet",
-            "text": "Xử trí cấp cứu: nếu có triệu chứng phù não nặng (co giật, hôn mê), truyền tĩnh mạch chậm NaCl ưu trương 3% để nâng Na+ lên 4–6 mmol/L trong vài giờ đầu, nhưng giới hạn mức tăng tổng cộng không quá 8–10 mmol/L trong 24 giờ đầu."
+            "text": "Xử trí cấp cứu: nếu có triệu chứng phù não nặng (co giật, hôn mê), truyền tĩnh mạch chậm NaCl ưu trương 2,7% (chuẩn Anh quốc trong sách Paw: 150 mL truyền trong 20 phút; tương đương phác đồ NaCl 3% tại Mỹ/Việt Nam) để nâng Na+ lên 4–6 mmol/L trong vài giờ đầu, nhưng giới hạn mức tăng tổng cộng không quá 8–10 mmol/L trong 24 giờ đầu."
           },
           {
             "type": "image",

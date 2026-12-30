@@ -5,7 +5,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 1",
     "shortLabel": "Ch.1",
     "title": "Nguyên tắc cơ bản của Liệu pháp Tế bào gốc trong Phòng ngừa Bệnh tật",
-    "meta": "Phạm vi: Định nghĩa, lịch sử, cơ chế cận tiết – điều hòa miễn dịch, thách thức khối u/đào thải và triển vọng chỉnh sửa gen [tr.1–18]",
+    "meta": "Phạm vi: Định nghĩa, lịch sử, cơ chế cận tiết – điều hòa miễn dịch, thách thức khối u/đào thải và triển vọng chỉnh sửa gen",
     "sections": [
       {
         "id": "u1_s1",
@@ -105,7 +105,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 2",
     "shortLabel": "Ch.2",
     "title": "Liệu pháp Tế bào gốc trên Da: Cơ chế và Những Tiến bộ Gần đây",
-    "meta": "Phạm vi: Đặc điểm cấu trúc da, quần thể tế bào gốc da, dấu ấn bề mặt, con đường tín hiệu và sản phẩm thương mại hóa [tr.19–42]",
+    "meta": "Phạm vi: Đặc điểm cấu trúc da, quần thể tế bào gốc da, dấu ấn bề mặt, con đường tín hiệu và sản phẩm thương mại hóa",
     "sections": [
       {
         "id": "u2_s1",
@@ -127,12 +127,12 @@ window.BOOK_CHAPTERS = [
             "height": 473,
             "chapter": "2",
             "figureCode": "Hình 2.1",
-            "caption": "Hình 2.1: Các lĩnh vực ứng dụng chính của liệu pháp tế bào gốc trong bệnh lý da liễu (bệnh tự miễn, rối loạn di truyền, bạch biến, loét mạn tính, bỏng – chấn thương, sẹo và lão hóa da) [tr.23].",
+            "caption": "Các lĩnh vực ứng dụng chính của liệu pháp tế bào gốc trong bệnh lý da liễu (bệnh tự miễn, rối loạn di truyền, bạch biến, loét mạn tính, bỏng – chấn thương, sẹo và lão hóa da).",
             "source": "Biểu đồ tổng hợp Chương 2"
           },
           {
             "type": "table",
-            "title": "Bảng 2.1: Đặc điểm các nhóm bệnh da liễu và liệu pháp tế bào gốc tương ứng [tr.24–26]",
+            "title": "Bảng 2.1: Đặc điểm các nhóm bệnh da liễu và liệu pháp tế bào gốc tương ứng",
             "rows": [
               [
                 {
@@ -233,7 +233,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Bảng 2.1 [tr.24–26]"
+            "source": "Tổng hợp từ Bảng 2.1"
           }
         ]
       },
@@ -248,7 +248,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "table",
-            "title": "Bảng 2.2: Vị trí, dấu ấn đặc hiệu và đặc tính các quần thể tế bào gốc trong da [tr.28–29]",
+            "title": "Bảng 2.2: Vị trí, dấu ấn đặc hiệu và đặc tính các quần thể tế bào gốc trong da",
             "rows": [
               [
                 {
@@ -377,7 +377,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Bảng 2.2 & 2.3 [tr.28–32]"
+            "source": "Tổng hợp từ Bảng 2.2 & 2.3"
           },
           {
             "type": "paragraph",
@@ -423,7 +423,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 3",
     "shortLabel": "Ch.3",
     "title": "Liệu pháp Tế bào gốc: Lựa chọn Quan trọng trong Kiểm soát Bệnh Vảy nến",
-    "meta": "Phạm vi: Sinh lý bệnh trục IL-23/Th17, cơ chế Treg – MSC – HSCT – exosome, dữ liệu lâm sàng và chi phí [tr.43–78]",
+    "meta": "Phạm vi: Sinh lý bệnh trục IL-23/Th17, cơ chế Treg – MSC – HSCT – exosome, dữ liệu lâm sàng và chi phí",
     "sections": [
       {
         "id": "u3_s1",
@@ -445,7 +445,7 @@ window.BOOK_CHAPTERS = [
             "height": 440,
             "chapter": "3",
             "figureCode": "Hình 3.1",
-            "caption": "Hình 3.1: Cơ chế miễn dịch bệnh vảy nến (trục DC – Th1/Th17/Th22 – tăng sinh tế bào sừng – mất cân bằng Th17/Treg) và tác động điều hòa miễn dịch của liệu pháp MSC [tr.49].",
+            "caption": "Cơ chế miễn dịch bệnh vảy nến (trục DC – Th1/Th17/Th22 – tăng sinh tế bào sừng – mất cân bằng Th17/Treg) và tác động điều hòa miễn dịch của liệu pháp MSC.",
             "source": "Sơ đồ bệnh sinh Chương 3"
           }
         ]
@@ -491,7 +491,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "table",
-            "title": "Bảng 3.1 & 3.2: Mô hình nghiên cứu và kết quả lâm sàng nổi bật trong bệnh vảy nến [tr.53–59]",
+            "title": "Bảng 3.1 & 3.2: Mô hình nghiên cứu và kết quả lâm sàng nổi bật trong bệnh vảy nến",
             "rows": [
               [
                 {
@@ -592,7 +592,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Bảng 3.2, 3.3 & Mục 9.8.3 [tr.55–63, 253–254]"
+            "source": "Tổng hợp từ Bảng 3.2, 3.3 & Mục 9.8.3"
           },
           {
             "type": "paragraph",
@@ -608,7 +608,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 4",
     "shortLabel": "Ch.4",
     "title": "Các Phương pháp Điều trị bằng Tế bào gốc trong Ung thư Da",
-    "meta": "Phạm vi: Tế bào gốc ung thư da (CSC), 5 chiến lược trị liệu dựa trên SC, chỉnh sửa gen, organoid 3D và trí tuệ nhân tạo [tr.79–108]",
+    "meta": "Phạm vi: Tế bào gốc ung thư da (CSC), 5 chiến lược trị liệu dựa trên SC, chỉnh sửa gen, organoid 3D và trí tuệ nhân tạo",
     "sections": [
       {
         "id": "u4_s1",
@@ -650,7 +650,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "table",
-            "title": "Bảng 4.1: Năm chiến lược điều trị bằng tế bào gốc trong ung thư da [tr.83–90]",
+            "title": "Bảng 4.1: Năm chiến lược điều trị bằng tế bào gốc trong ung thư da",
             "rows": [
               [
                 {
@@ -737,7 +737,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Mục 4.3 & Bảng 4.1 [tr.83–90]"
+            "source": "Tổng hợp từ Mục 4.3 & Bảng 4.1"
           }
         ]
       },
@@ -779,7 +779,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 5",
     "shortLabel": "Ch.5",
     "title": "Tiến bộ Liệu pháp Tế bào gốc trong Điều trị Viêm da Cơ địa (AD)",
-    "meta": "Phạm vi: Di truyền học FLG, mất cân bằng Th2/Th1, hUCB-MSC, AD-MSC, TMSC, iKera và exosome [tr.109–140]",
+    "meta": "Phạm vi: Di truyền học FLG, mất cân bằng Th2/Th1, hUCB-MSC, AD-MSC, TMSC, iKera và exosome",
     "sections": [
       {
         "id": "u5_s1",
@@ -826,12 +826,12 @@ window.BOOK_CHAPTERS = [
             "height": 329,
             "chapter": "5",
             "figureCode": "Hình 5.1",
-            "caption": "Hình 5.1: Các nguồn tế bào gốc (hUCB-MSC, AD-MSC, TMSC từ amidan, AFSC từ dịch ối, EpSC, HSC, iPSC biệt hóa iKera) và cơ chế ức chế IgE, tế bào mast, bạch cầu ái toan trong viêm da cơ địa [tr.123].",
+            "caption": "Các nguồn tế bào gốc (hUCB-MSC, AD-MSC, TMSC từ amidan, AFSC từ dịch ối, EpSC, HSC, iPSC biệt hóa iKera) và cơ chế ức chế IgE, tế bào mast, bạch cầu ái toan trong viêm da cơ địa.",
             "source": "Sơ đồ cơ chế Chương 5"
           },
           {
             "type": "table",
-            "title": "Bảng 5.1: Cơ chế và bằng chứng các liệu pháp tế bào gốc trong Viêm da cơ địa [tr.124–130]",
+            "title": "Bảng 5.1: Cơ chế và bằng chứng các liệu pháp tế bào gốc trong Viêm da cơ địa",
             "rows": [
               [
                 {
@@ -918,7 +918,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Mục 5.4, 5.6, 5.7 & Bảng 5.1 [tr.124–130, 176]"
+            "source": "Tổng hợp từ Mục 5.4, 5.6, 5.7 & Bảng 5.1"
           },
           {
             "type": "callout",
@@ -965,7 +965,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 6",
     "shortLabel": "Ch.6",
     "title": "Liệu pháp Tế bào gốc: Bước tiến Quan trọng trong Chữa lành Vết thương",
-    "meta": "Phạm vi: 4 pha lành thương, cơ chế vận chuyển khung đỡ sinh học, công nghệ nano, in 3D, CRISPR và rủi ro an toàn [tr.141–162]",
+    "meta": "Phạm vi: 4 pha lành thương, cơ chế vận chuyển khung đỡ sinh học, công nghệ nano, in 3D, CRISPR và rủi ro an toàn",
     "sections": [
       {
         "id": "u6_s1",
@@ -1013,12 +1013,12 @@ window.BOOK_CHAPTERS = [
             "height": 419,
             "chapter": "6",
             "figureCode": "Hình 6.1",
-            "caption": "Hình 6.1: Quy trình tạo iPSC đặc hiệu bệnh nhân (OCT3/4, SOX2, KLF4, c-MYC), biệt hóa/chỉnh sửa gen và các yếu tố kiểm soát đào thải miễn dịch, an toàn trong liệu pháp tế bào [tr.153].",
+            "caption": "Quy trình tạo iPSC đặc hiệu bệnh nhân (OCT3/4, SOX2, KLF4, c-MYC), biệt hóa/chỉnh sửa gen và các yếu tố kiểm soát đào thải miễn dịch, an toàn trong liệu pháp tế bào.",
             "source": "Sơ đồ quy trình Chương 6"
           },
           {
             "type": "table",
-            "title": "Bảng 6.1: Ứng dụng công nghệ nano trong chữa lành vết thương [tr.155–156]",
+            "title": "Bảng 6.1: Ứng dụng công nghệ nano trong chữa lành vết thương",
             "rows": [
               [
                 {
@@ -1105,7 +1105,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Bảng 6.1 [tr.155–156]"
+            "source": "Tổng hợp từ Bảng 6.1"
           },
           {
             "type": "paragraph",
@@ -1151,7 +1151,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 7",
     "shortLabel": "Ch.7",
     "title": "Liệu pháp Tế bào gốc: Ngăn ngừa Lão hóa Da",
-    "meta": "Phạm vi: Phân loại lão hóa da, 5 nguồn tế bào gốc, cơ chế EpSC/MSC/miRNA và bằng chứng tiền lâm sàng – lâm sàng [tr.163–194]",
+    "meta": "Phạm vi: Phân loại lão hóa da, 5 nguồn tế bào gốc, cơ chế EpSC/MSC/miRNA và bằng chứng tiền lâm sàng – lâm sàng",
     "sections": [
       {
         "id": "u7_s1",
@@ -1203,7 +1203,7 @@ window.BOOK_CHAPTERS = [
             "height": 425,
             "chapter": "7",
             "figureCode": "Hình 7.1",
-            "caption": "Hình 7.1: Cơ chế tái tạo mô và tân tạo mạch máu của tế bào gốc trong chống lão hóa da: tăng sinh, biệt hóa đa dòng, hợp nhất tế bào hiến–chủ và tín hiệu tuần hoàn [tr.170].",
+            "caption": "Cơ chế tái tạo mô và tân tạo mạch máu của tế bào gốc trong chống lão hóa da: tăng sinh, biệt hóa đa dòng, hợp nhất tế bào hiến–chủ và tín hiệu tuần hoàn.",
             "source": "Sơ đồ cơ chế Chương 7"
           },
           {
@@ -1218,7 +1218,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "table",
-            "title": "Bảng 7.1: Tóm tắt nghiên cứu tiền lâm sàng và lâm sàng chống lão hóa da [tr.174–177]",
+            "title": "Bảng 7.1: Tóm tắt nghiên cứu tiền lâm sàng và lâm sàng chống lão hóa da",
             "rows": [
               [
                 {
@@ -1305,7 +1305,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Bảng 7.1 & Mục 7.5 [tr.174–177]"
+            "source": "Tổng hợp từ Bảng 7.1 & Mục 7.5"
           }
         ]
       },
@@ -1347,7 +1347,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 8",
     "shortLabel": "Ch.8",
     "title": "Triển vọng Tương lai của Tế bào gốc trong Tái tạo và Trẻ hóa Da",
-    "meta": "Phạm vi: Suy giảm nguyên bào sợi sau tuổi 28–30, chuyển mỡ macro/micro/nano, in sinh học 3D, CRISPR, skin-on-chip và công nghệ nano [tr.195–218]",
+    "meta": "Phạm vi: Suy giảm nguyên bào sợi sau tuổi 28–30, chuyển mỡ macro/micro/nano, in sinh học 3D, CRISPR, skin-on-chip và công nghệ nano",
     "sections": [
       {
         "id": "u8_s1",
@@ -1369,7 +1369,7 @@ window.BOOK_CHAPTERS = [
             "height": 369,
             "chapter": "8",
             "figureCode": "Hình 8.1",
-            "caption": "Hình 8.1: Các yếu tố cận tiết từ MSC (NGF, IL-1, VEGF, TNF-α, CCL2, BDNF, HGF, PDGF, TGF-β, EGF, bFGF, GDF11) thúc đẩy tái tạo mạch máu, tổng hợp collagen/elastin, giảm ROS, ức chế MMP và trẻ hóa cấu trúc da [tr.199].",
+            "caption": "Các yếu tố cận tiết từ MSC (NGF, IL-1, VEGF, TNF-α, CCL2, BDNF, HGF, PDGF, TGF-β, EGF, bFGF, GDF11) thúc đẩy tái tạo mạch máu, tổng hợp collagen/elastin, giảm ROS, ức chế MMP và trẻ hóa cấu trúc da.",
             "source": "Biểu đồ Chương 8"
           },
           {
@@ -1409,7 +1409,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "table",
-            "title": "Bảng 8.1: Cập nhật các thử nghiệm lâm sàng trẻ hóa da bằng tế bào gốc [tr.209]",
+            "title": "Bảng 8.1: Cập nhật các thử nghiệm lâm sàng trẻ hóa da bằng tế bào gốc",
             "rows": [
               [
                 {
@@ -1482,7 +1482,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Bảng 8.1 [tr.209]"
+            "source": "Tổng hợp từ Bảng 8.1"
           }
         ]
       },
@@ -1524,7 +1524,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 9",
     "shortLabel": "Ch.9",
     "title": "Liệu pháp Tế bào gốc trong Da liễu: Thách thức và Cơ hội",
-    "meta": "Phạm vi: Phân tầng tiềm năng biệt hóa, 4 cơ chế trọng tâm, thử nghiệm lâm sàng NCT, báo cáo ca bệnh điển hình và vật liệu sinh học [tr.219–270]",
+    "meta": "Phạm vi: Phân tầng tiềm năng biệt hóa, 4 cơ chế trọng tâm, thử nghiệm lâm sàng NCT, báo cáo ca bệnh điển hình và vật liệu sinh học",
     "sections": [
       {
         "id": "u9_s1",
@@ -1546,7 +1546,7 @@ window.BOOK_CHAPTERS = [
             "height": 564,
             "chapter": "9",
             "figureCode": "Hình 9.1",
-            "caption": "Hình 9.1: Bốn cơ chế phối hợp của liệu pháp tế bào gốc trong da liễu: (1) Biệt hóa phục hồi mô, (2) Tác dụng cận tiết yếu tố tăng trưởng, (3) Điều hòa miễn dịch – chống viêm (tăng Breg/Treg, ức chế CD244/NKG2D của NK, chuyển M1→M2, ức chế inflammasome), (4) Thúc đẩy 4 pha lành vết thương [tr.226].",
+            "caption": "Bốn cơ chế phối hợp của liệu pháp tế bào gốc trong da liễu: (1) Biệt hóa phục hồi mô, (2) Tác dụng cận tiết yếu tố tăng trưởng, (3) Điều hòa miễn dịch – chống viêm (tăng Breg/Treg, ức chế CD244/NKG2D của NK, chuyển M1→M2, ức chế inflammasome), (4) Thúc đẩy 4 pha lành vết thương.",
             "source": "Sơ đồ tổng hợp Chương 9"
           },
           {
@@ -1563,7 +1563,7 @@ window.BOOK_CHAPTERS = [
         "blocks": [
           {
             "type": "table",
-            "title": "Bảng 9.1: Các thử nghiệm lâm sàng tiêu biểu về tế bào gốc trong da liễu [tr.247–252]",
+            "title": "Bảng 9.1: Các thử nghiệm lâm sàng tiêu biểu về tế bào gốc trong da liễu",
             "rows": [
               [
                 {
@@ -1664,7 +1664,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Bảng 9.1 [tr.247–252]"
+            "source": "Tổng hợp từ Bảng 9.1"
           },
           {
             "type": "paragraph",
@@ -1672,7 +1672,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "subheading",
-            "text": "Các nghiên cứu trường hợp lâm sàng nổi bật [tr.253–255]"
+            "text": "Các nghiên cứu trường hợp lâm sàng nổi bật"
           },
           {
             "type": "bullet",
@@ -1729,7 +1729,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 10",
     "shortLabel": "Ch.10",
     "title": "Ý nghĩa Lâm sàng và Khía cạnh Pháp lý của Liệu pháp Tế bào gốc",
-    "meta": "Phạm vi: Định vị SDF-1/CXCR4, 4 pha thử nghiệm lâm sàng, khung pháp lý FDA – EMA – PMDA – ICMR/CDSCO và tiêu chuẩn GMP [tr.271–300]",
+    "meta": "Phạm vi: Định vị SDF-1/CXCR4, 4 pha thử nghiệm lâm sàng, khung pháp lý FDA – EMA – PMDA – ICMR/CDSCO và tiêu chuẩn GMP",
     "sections": [
       {
         "id": "u10_s1",
@@ -1751,7 +1751,7 @@ window.BOOK_CHAPTERS = [
             "height": 326,
             "chapter": "10",
             "figureCode": "Hình 10.1",
-            "caption": "Hình 10.1: Tổng quan bằng chứng tiềm năng tái tạo, điều hòa miễn dịch, khả năng định vị/biệt hóa và nền tảng thử nghiệm tiền lâm sàng – lâm sàng của tế bào gốc [tr.284].",
+            "caption": "Tổng quan bằng chứng tiềm năng tái tạo, điều hòa miễn dịch, khả năng định vị/biệt hóa và nền tảng thử nghiệm tiền lâm sàng – lâm sàng của tế bào gốc.",
             "source": "Sơ đồ Chương 10"
           }
         ]
@@ -1771,7 +1771,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "table",
-            "title": "Bảng 10.1: So sánh khung pháp lý quản lý liệu pháp tế bào gốc giữa các khu vực [tr.286–290]",
+            "title": "Bảng 10.1: So sánh khung pháp lý quản lý liệu pháp tế bào gốc giữa các khu vực",
             "rows": [
               [
                 {
@@ -1858,7 +1858,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Mục 10.3.6–10.3.8 & Mục 9.9 [tr.255, 286–290]"
+            "source": "Tổng hợp từ Mục 10.3.6–10.3.8 & Mục 9.9"
           },
           {
             "type": "callout",
@@ -1905,7 +1905,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 11",
     "shortLabel": "Ch.11",
     "title": "Nghiên cứu Chuyển dịch Ứng dụng Liệu pháp Tế bào gốc Da liễu",
-    "meta": "Phạm vi: Phân lập FACS/MACS, cân bằng nội môi biểu bì–hạ bì, đối chiếu phác đồ chuẩn vs SC và công nghệ theo dõi scRNA-seq/OCT [tr.301–320]",
+    "meta": "Phạm vi: Phân lập FACS/MACS, cân bằng nội môi biểu bì–hạ bì, đối chiếu phác đồ chuẩn vs SC và công nghệ theo dõi scRNA-seq/OCT",
     "sections": [
       {
         "id": "u11_s1",
@@ -1937,7 +1937,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "table",
-            "title": "Bảng 11.1: So sánh liệu pháp hiện hành và ứng dụng tế bào gốc trong các bệnh lý da [tr.308]",
+            "title": "Bảng 11.1: So sánh liệu pháp hiện hành và ứng dụng tế bào gốc trong các bệnh lý da",
             "rows": [
               [
                 {
@@ -2052,7 +2052,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Bảng 11.1 [tr.308]"
+            "source": "Tổng hợp từ Bảng 11.1"
           },
           {
             "type": "bullet",
@@ -2099,7 +2099,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 12",
     "shortLabel": "Ch.12",
     "title": "Mô hình In Vitro và In Vivo của Liệu pháp Tế bào gốc trong Bệnh lý Da liễu",
-    "meta": "Phạm vi: Da liễu kỹ thuật số, mô hình 2D vs 3D/DED, iPSC, chuột – chuột cống – lợn Yorkshire và thiên lệch học máy [tr.321–340]",
+    "meta": "Phạm vi: Da liễu kỹ thuật số, mô hình 2D vs 3D/DED, iPSC, chuột – chuột cống – lợn Yorkshire và thiên lệch học máy",
     "sections": [
       {
         "id": "u12_s1",
@@ -2121,7 +2121,7 @@ window.BOOK_CHAPTERS = [
             "height": 432,
             "chapter": "12",
             "figureCode": "Hình 12.1",
-            "caption": "Hình 12.1: Khung phát triển mô hình bệnh lý da liễu: tích hợp nguồn tế bào gốc (trưởng thành, cảm ứng iPSC, chu sinh) vào mô hình in vitro (iPSC 3D) và mô hình in vivo (chuột, chuột cống, lợn) hướng tới y học cá nhân hóa [tr.328].",
+            "caption": "Khung phát triển mô hình bệnh lý da liễu: tích hợp nguồn tế bào gốc (trưởng thành, cảm ứng iPSC, chu sinh) vào mô hình in vitro (iPSC 3D) và mô hình in vivo (chuột, chuột cống, lợn) hướng tới y học cá nhân hóa.",
             "source": "Biểu đồ Chương 12"
           }
         ]
@@ -2141,7 +2141,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "table",
-            "title": "Bảng 12.1: Tổng hợp các mô hình động vật In Vivo tiêu biểu trong Chương 12 [tr.331–333]",
+            "title": "Bảng 12.1: Tổng hợp các mô hình động vật In Vivo tiêu biểu trong Chương 12",
             "rows": [
               [
                 {
@@ -2242,7 +2242,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Mục 12.4 [tr.331–333]"
+            "source": "Tổng hợp từ Mục 12.4"
           },
           {
             "type": "callout",
@@ -2289,7 +2289,7 @@ window.BOOK_CHAPTERS = [
     "label": "Chương 13",
     "shortLabel": "Ch.13",
     "title": "Thử nghiệm Tiền lâm sàng, Lâm sàng và Nghiên cứu Trường hợp trong Da liễu",
-    "meta": "Phạm vi: Hoại tử vạt da, kháng thể tự miễn, chuyển đổi dòng vô tính tế bào sừng, liều tế bào thực tế, 11 dòng chuột chuyển gen và thuốc FDA phê duyệt [tr.341–370]",
+    "meta": "Phạm vi: Hoại tử vạt da, kháng thể tự miễn, chuyển đổi dòng vô tính tế bào sừng, liều tế bào thực tế, 11 dòng chuột chuyển gen và thuốc FDA phê duyệt",
     "sections": [
       {
         "id": "u13_s1",
@@ -2321,7 +2321,7 @@ window.BOOK_CHAPTERS = [
             "height": 540,
             "chapter": "13",
             "figureCode": "Hình 13.1",
-            "caption": "Hình 13.1: Trục tương tác miễn dịch (tế bào T, tế bào B, cytokine, bổ thể, kháng thể tự miễn) tấn công các cấu trúc đích tại da dẫn tới kiểu hình bệnh da tự miễn (Pemphigus, Bạch biến, Pemphigoid, LE, CSU, Xơ cứng bì, Rụng tóc, Viêm mạch, Lichen phẳng, Vảy nến) và dấu ấn phân tử [tr.348].",
+            "caption": "Trục tương tác miễn dịch (tế bào T, tế bào B, cytokine, bổ thể, kháng thể tự miễn) tấn công các cấu trúc đích tại da dẫn tới kiểu hình bệnh da tự miễn (Pemphigus, Bạch biến, Pemphigoid, LE, CSU, Xơ cứng bì, Rụng tóc, Viêm mạch, Lichen phẳng, Vảy nến) và dấu ấn phân tử.",
             "source": "Sơ đồ Chương 13"
           },
           {
@@ -2356,7 +2356,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "table",
-            "title": "Bảng 13.1: Các thuốc mới được FDA phê duyệt trong bệnh lý da liễu (2017–2023) [tr.365]",
+            "title": "Bảng 13.1: Các thuốc mới được FDA phê duyệt trong bệnh lý da liễu (2017–2023)",
             "rows": [
               [
                 {
@@ -2557,7 +2557,7 @@ window.BOOK_CHAPTERS = [
                 }
               ]
             ],
-            "source": "Tổng hợp từ Bảng 13.1 [tr.365]"
+            "source": "Tổng hợp từ Bảng 13.1"
           }
         ]
       },

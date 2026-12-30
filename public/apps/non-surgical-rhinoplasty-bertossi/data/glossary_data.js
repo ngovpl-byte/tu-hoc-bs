@@ -168,5 +168,25 @@ window.GLOSSARY_DATA = [
     "en": "Secondary Rhinoplasty",
     "vi": "Mũi đã từng phẫu thuật trước đó — có mô sẹo xơ và mạch máu biến đổi, nguy cơ cao",
     "category": "Lâm sàng"
+  },
+  {
+    "en": "Columellar Artery",
+    "vi": "Động mạch trụ mũi — nhánh của động mạch môi trên, đi nông vùng nền trụ mũi",
+    "category": "Giải phẫu"
+  },
+  {
+    "en": "Lateral Nasal Artery",
+    "vi": "Động mạch mũi bên — nhánh tận của động mạch mặt nối thông với hệ cảnh trong",
+    "category": "Giải phẫu"
+  },
+  {
+    "en": "Retrograde Embolization",
+    "vi": "Thuyên tắc ngược dòng — filler bị đẩy ngược áp lực vào động mạch mắt gây mù",
+    "category": "Biến chứng"
+  },
+  {
+    "en": "Central Retinal Artery Occlusion (CRAO)",
+    "vi": "Tắc động mạch trung tâm võng mạc — cấp cứu tối khẩn cửa sổ vàng 60–90 phút",
+    "category": "Biến chứng"
   }
 ];

@@ -268,5 +268,59 @@ window.ESSAY_DATA = [
       }
     ],
     "modelAnswer": "Laser trên da IV–VI cần bước sóng dài (1064 nm), xung dài, làm lạnh tốt và luôn test điểm trước 2–4 tuần. Peel hóa chất chỉ dùng peel nông như salicylic acid 20–30%, tránh TCA cao/phenol. DPN loại bỏ an toàn nhất bằng cắt kéo vi phẫu hoặc đốt nhẹ nông."
+  },
+  {
+    "id": "essay_11",
+    "chapter": "9",
+    "type": "Phân biệt chẩn đoán",
+    "title": "Bệnh Phong (Hansen) & Loét Sinh dục (Hạ cam vs Giang mai) trên Da sắc tố",
+    "pageRef": "tr.410–445",
+    "prompt": "Trình bày cách nhận diện mảng giảm sắc tố do bệnh phong (Hansen) trên nền da sắc tố và các dấu hiệu phân biệt hạ cam mềm (Haemophilus ducreyi) với săng giang mai. Nêu các biểu hiện da gợi ý cần tầm soát HIV ở người trẻ.",
+    "rubricItems": [
+      {
+        "point": 2.5,
+        "criteria": "Nêu đúng dấu hiệu bệnh phong: mảng giảm sắc tố kèm mất cảm giác nóng lạnh/đau/sờ nông và phì đại dây thần kinh ngoại biên."
+      },
+      {
+        "point": 2.5,
+        "criteria": "Phân biệt đúng hạ cam mềm (nhiều ổ loét mềm, đáy bẩn, rất đau do H. ducreyi) với săng giang mai (đơn độc, cứng, không đau)."
+      },
+      {
+        "point": 2.5,
+        "criteria": "Liệt kê đúng các dấu chỉ da gợi ý HIV: viêm da tiết bã nặng đột ngột, u mềm lây khổng lồ vùng mặt, sẩn ngứa PPE lan tỏa."
+      },
+      {
+        "point": 2.5,
+        "criteria": "Nêu nguyên tắc xét nghiệm khẳng định và điều trị phối hợp bạn tình trong bệnh lây truyền qua đường tình dục."
+      }
+    ],
+    "modelAnswer": "Trên nền da sắc tố, mảng giảm sắc tố kèm mất cảm giác nóng lạnh, đau và phì đại thần kinh ngoại biên là dấu chỉ quan trọng của bệnh phong (Mycobacterium leprae). Ở vùng sinh dục, hạ cam mềm (Haemophilus ducreyi) gây đa ổ loét mềm đáy bẩn rất đau, đối lập với săng giang mai nền cứng không đau. Viêm da tiết bã nặng đột ngột, u mềm lây khổng lồ vùng mặt hoặc sẩn ngứa lan tỏa ở người trẻ là dấu hiệu cần tầm soát HIV."
+  },
+  {
+    "id": "essay_12",
+    "chapter": "11",
+    "type": "Hệ thống hóa",
+    "title": "Sarcoidosis (Lupus Pernio), DLE Da đầu & Ghi nhận Bớt Mông Cổ ở Trẻ sơ sinh",
+    "pageRef": "tr.520–560",
+    "prompt": "Mô tả đặc điểm lâm sàng của Lupus pernio trong sarcoidosis mạn tính và lupus ban đỏ dạng đĩa (DLE) trên da đầu ở bệnh nhân da sắc tố. Nêu tam chứng gợi ý bệnh xơ cứng củ và lý do pháp y phải ghi hồ sơ bớt Mông Cổ ngay khi sinh.",
+    "rubricItems": [
+      {
+        "point": 2.5,
+        "criteria": "Mô tả đúng Lupus pernio: mảng nâu tím ở chóp mũi, má, vành tai và liên quan tổn thương đường hô hấp trên/phổi."
+      },
+      {
+        "point": 2.5,
+        "criteria": "Mô tả đúng DLE da đầu: mảng teo mất sắc tố trung tâm, viền tăng sắc tố sẫm và gây rụng tóc sẹo vĩnh viễn."
+      },
+      {
+        "point": 2.5,
+        "criteria": "Nêu đúng biểu hiện xơ cứng củ: ≥ 3 dát giảm sắc tố hình lá tần bì sớm, u xơ mạch vùng mũi–má và động kinh."
+      },
+      {
+        "point": 2.5,
+        "criteria": "Giải thích lý do ghi hồ sơ bớt Mông Cổ: tránh nhầm lẫn với vết bầm tụ máu do bạo hành trẻ em ở các lần khám sau."
+      }
+    ],
+    "modelAnswer": "Lupus pernio biểu hiện bằng mảng nâu tím vùng mũi, má, tai và thường kèm sarcoidosis hô hấp. DLE da đầu tạo mảng teo mất sắc tố trung tâm với viền tăng sắc tố và rụng tóc sẹo vĩnh viễn, cần điều trị sớm. Bệnh xơ cứng củ gợi ý qua dát lá tần bì từ sơ sinh, u xơ mạch mặt và co giật. Ghi chép đầy đủ vị trí, kích thước bớt Mông Cổ từ lúc mới sinh giúp tránh nhầm với chấn thương bạo hành trẻ em."
   }
 ];

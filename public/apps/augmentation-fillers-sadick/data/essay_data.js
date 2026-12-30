@@ -256,7 +256,7 @@ window.ESSAY_DATA = [
       },
       {
         "point": 2.5,
-        "criteria": "Xử trí tắc mạch HA: tiêm hyaluronidase liều cao phủ rộng vùng thiếu máu lặp lại, chườm ấm, aspirin và theo dõi sát thị lực."
+        "criteria": "Xử trí tắc mạch HA: tiêm xung hyaluronidase liều cao ≥ 500 IU (500–1.500 IU/vùng thiếu máu) lặp lại mỗi 1 giờ, chườm ấm, nhai aspirin 300–325 mg và theo dõi sát thị lực."
       },
       {
         "point": 2.5,
@@ -267,6 +267,6 @@ window.ESSAY_DATA = [
         "criteria": "Hướng dẫn sau tiêm: chườm lạnh 24h đầu, kê cao đầu, tránh xông hơi/rượu/vận động mạnh 48h, báo ngay khi đau tăng hoặc đổi màu da."
       }
     ],
-    "modelAnswer": "Ban tím livedo sau tiêm HA là dấu hiệu tắc mạch cần tiêm hyaluronidase liều cao phủ rộng kết hợp chườm ấm, aspirin và kiểm tra thị lực. Cần phân biệt với Tyndall, tái hoạt động Herpes và biofilm muộn. Sau tiêm dặn chườm lạnh nhẹ, kê cao đầu, tránh nhiệt nóng 48 giờ và theo dõi sát dấu hiệu thiếu máu."
+    "modelAnswer": "Ban tím livedo sau tiêm HA là dấu hiệu tắc mạch cần tiêm ngay phác đồ xung hyaluronidase liều cao ≥ 500 IU (500–1.500 IU phủ rộng vùng thiếu máu) lặp lại mỗi 1 giờ đến khi hồi lưu mao mạch bình thường, kết hợp chườm ấm, nhai aspirin 300–325 mg và kiểm tra thị lực. Cần phân biệt với Tyndall, tái hoạt động Herpes và biofilm muộn. Sau tiêm dặn chườm lạnh nhẹ, kê cao đầu, tránh nhiệt nóng 48 giờ và theo dõi sát dấu hiệu thiếu máu."
   }
 ];

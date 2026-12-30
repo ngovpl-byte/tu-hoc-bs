@@ -26,7 +26,7 @@ window.MCQ_DATA = [
       "Khởi phát lâm sàng sau 6 giờ; đạt đỉnh ổn định sau 72 giờ",
       "Khởi phát lâm sàng sau 7 ngày; đạt đỉnh ổn định sau 30 ngày",
       "Khởi phát lâm sàng sau 1 giờ; đạt đỉnh ổn định sau 48 giờ",
-      "Khởi phát lâm sàng sau 24–72 giờ; đạt đỉnh ổn định sau tối đa 14 ngày"
+      "Khởi phát lâm sàng sau 24–72 giờ và đạt đỉnh ổn định sau 14 ngày"
     ],
     "correctIndex": 3,
     "explanation": "Phản ứng sinh lý bắt đầu sau 6 giờ, kết quả lâm sàng quan sát được trong 24–72 giờ và đỉnh ổn định cuối cùng đạt được sau tối đa 14 ngày."
@@ -39,7 +39,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.17–18",
     "question": "Một bệnh nhân tiêm BTX-A vùng trán bị sụp mi trên do thuốc khuếch tán vào cơ nâng mi trên. Thái độ xử trí và giải thích đúng nhất theo tài liệu là gì?",
     "options": [
-      "Giải thích tác dụng là tạm thời không thể đảo ngược cho đến khi tái tạo thần kinh cơ; chưa có bằng chứng laser hay kích thích điện đảo ngược được BTX",
+      "Tác dụng chỉ tạm thời và chưa có biện pháp đảo ngược nhanh trước khi hồi phục",
       "Tiêm giải độc tố ngay tại bờ trên sụn mi để trung hòa phức hợp 900 kDa",
       "Chiếu laser công suất thấp hằng ngày để phân giải nhanh chuỗi nhẹ BTX trong bào tương",
       "Kích thích điện xung tần số cao vào cơ nâng mi để phục hồi ngay túi chứa acetylcholine"
@@ -55,7 +55,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.17–18",
     "question": "Để phòng ngừa nguy cơ hình thành kháng thể trung hòa ('hiệu ứng vắc-xin') gây thất bại điều trị thứ phát với BTX-A, khoảng cách tối thiểu giữa các lần tiêm nên là bao lâu?",
     "options": [
-      "Tối thiểu 4 tháng, tránh tiêm nhắc lại hoặc tiêm bổ sung (touch-up) dưới 3 tháng",
+      "Tối thiểu 4 tháng, tránh tiêm nhắc < 3 tháng",
       "Tối thiểu 6 tuần khi trương lực cơ bắt đầu hồi phục nhẹ",
       "Tối thiểu 2 tuần sau khi đạt đỉnh tác dụng",
       "Có thể tiêm bổ sung hằng tháng nếu sử dụng chế phẩm tinh khiết"
@@ -73,7 +73,7 @@ window.MCQ_DATA = [
     "options": [
       "Các cơ biểu cảm có số lượng thụ thể acetylcholine ít hơn cơ nhai",
       "Các cơ biểu cảm có trọng lượng phân tử albumin nội mô thấp hơn",
-      "Các cơ biểu cảm là cơ da nông bám trực tiếp vào hạ bì và không có màng bao cơ (fascia) phân lập",
+      "Các cơ biểu cảm bám trực tiếp vào hạ bì và không có màng bao cơ phân lập",
       "Các cơ biểu cảm nằm sâu dưới màng cân nên thuốc dễ chảy theo trọng lực"
     ],
     "correctIndex": 2,
@@ -88,7 +88,7 @@ window.MCQ_DATA = [
     "question": "Khi so sánh kích thước quầng không đổ mồ hôi trên trán ở các tỷ lệ liều 1:2,5, 1:3 và 1:4 với cùng thể tích tiêm, nhận định nào sau đây đúng?",
     "options": [
       "OnabotulinumtoxinA (Botox) khuếch tán rộng gấp đôi AbobotulinumtoxinA (Dysport)",
-      "AbobotulinumtoxinA (Dysport) tạo quầng khuếch tán lớn hơn OnabotulinumtoxinA (Botox) ở 93% bệnh nhân",
+      "AbobotulinumtoxinA (Dysport) có quầng khuếch tán lớn hơn Botox ở 93% bệnh nhân",
       "Kích thước phức hợp 900 kDa quyết định hoàn toàn tốc độ phân ly sau khi pha loãng",
       "IncobotulinumtoxinA (Xeomin) có quầng khuếch tán lớn hơn hẳn Botox ở mọi tỷ lệ liều"
     ],
@@ -122,7 +122,7 @@ window.MCQ_DATA = [
       "Nước cất làm tăng thời gian tác dụng lên quá 12 tháng gây cứng cơ",
       "Nước cất làm tăng trọng lượng phức hợp protein lên 900 kDa",
       "Chất bảo quản gây kết tủa tức thì chuỗi nặng 100 kDa ngay trong bơm tiêm",
-      "Chất bảo quản làm thay đổi pH ảnh hưởng hiệu lực độc tố, còn nước cất gây đau buốt khi tiêm"
+      "Chất bảo quản làm thay đổi pH dung dịch còn nước cất gây đau buốt khi tiêm"
     ],
     "correctIndex": 3,
     "explanation": "Cần dùng NaCl 0,9% vô trùng không chất bảo quản vì chất bảo quản có thể làm thay đổi độ pH làm giảm hiệu lực độc tố, trong khi nước cất gây cảm giác đau khi tiêm."
@@ -135,7 +135,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.21–22",
     "question": "Nhiệt độ bảo quản khuyến cáo trong tủ lạnh đối với lọ BTX chưa pha và thao tác đưa dung môi vào lọ đúng kỹ thuật là gì?",
     "options": [
-      "Bảo quản ở 2°C–8°C; đưa kim nghiêng 45° chạm thành lọ để dung dịch chảy nhẹ, xoay nhẹ làm ướt thành trong",
+      "Bảo quản ở 2°C–8°C và bơm dung môi nghiêng 45° chạm thành lọ để tránh tạo bọt",
       "Bảo quản ở 2°C–8°C; lắc mạnh lọ theo chiều dọc 30 giây để tạo bọt hòa tan hoàn toàn",
       "Bảo quản ở 15°C–20°C; bơm mạnh dung dịch trực tiếp vào đáy lọ để hòa tan nhanh",
       "Bảo quản ở nhiệt độ phòng; dùng kim 18G đâm thẳng góc 90° rút hết chân không"
@@ -153,7 +153,7 @@ window.MCQ_DATA = [
     "options": [
       "Nếp nhăn động luôn kèm theo mất mô mỡ dưới da và rãnh sâu cố định",
       "Nếp nhăn tĩnh biến mất hoàn toàn khi bệnh nhân cười hoặc nhăn trán",
-      "Nếp nhăn động chỉ quan sát thấy khi cơ hoạt động và biến mất hoàn toàn khi khuôn mặt nghỉ ngơi",
+      "Nếp nhăn động chỉ xuất hiện khi co cơ biểu cảm và mất hết ở trạng thái nghỉ",
       "Nếp nhăn động chỉ xuất hiện ở người trên 50 tuổi và không đáp ứng với BTX"
     ],
     "correctIndex": 2,
@@ -167,7 +167,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.38–40",
     "question": "Khi chụp ảnh khuôn mặt nhìn thẳng (chính diện) để lập hồ sơ điều trị BTX, tư thế của người chụp ảnh và vị trí đèn flash chuẩn là gì?",
     "options": [
-      "Người chụp gập đầu gối sao cho máy ảnh song song mặt đất và ngang tầm mặt bệnh nhân; đèn flash gần như vuông góc với khuôn mặt",
+      "Đặt máy ảnh ngang tầm mặt bệnh nhân, song song mặt đất với ánh sáng chuẩn hóa",
       "Bệnh nhân ngửa đầu 15°; đèn flash đặt sát bên thái dương song song mặt phẳng ngang",
       "Người chụp đứng thẳng hướng máy ảnh chếch xuống 30°; đèn flash đặt phía trên đỉnh đầu",
       "Đặt máy ảnh thấp ngang ngực hướng lên trên; dùng hai đèn flash chiếu chéo từ phía sau lưng"
@@ -185,7 +185,7 @@ window.MCQ_DATA = [
     "options": [
       "Chiều dài tầng dưới bằng 2 lần tầng giữa; chống chỉ định tiêm cơ cắn",
       "Khoảng cách hai gò má bằng hai góc hàm; luôn tiêm toàn bộ cơ chẩm-trán",
-      "Khoảng cách giữa hai gò má lớn hơn đáng kể so với hai góc hàm; tránh nâng đuôi mày quá mức vì sẽ làm mặt trông càng tam giác hơn",
+      "Khoảng cách hai gò má rộng hơn góc hàm và cần tránh nâng cao phần ngoài cung mày",
       "Khoảng cách hai góc hàm rộng hơn hai gò má; bắt buộc nâng đuôi mày tối đa để cân bằng"
     ],
     "correctIndex": 2,
@@ -200,7 +200,7 @@ window.MCQ_DATA = [
     "question": "Để kiểm tra sự suy giảm kích thước dọc khớp cắn (OVD) bằng phương pháp hình chữ nhật tỷ lệ trên ảnh chụp, bác sĩ so sánh hai khoảng cách nào?",
     "options": [
       "Khoảng cách giữa hai đồng tử so với chiều rộng cánh mũi",
-      "Khoảng cách từ khe mi ngoài đến khóe miệng so với khoảng cách từ góc mũi môi (dưới mũi) đến cằm",
+      "Khoảng cách từ khe mi ngoài đến khóe miệng so với từ chân mũi đến điểm cằm",
       "Khoảng cách từ chân tóc đến gian mày so với khoảng cách từ gian mày đến đỉnh mũi",
       "Khoảng cách từ dái tai đến góc hàm so với chiều cao thân răng cửa"
     ],
@@ -218,7 +218,7 @@ window.MCQ_DATA = [
       "Cằm nhăn kiểu quả bóng golf kèm nâng cao khóe miệng khi nghỉ",
       "Hành lang má đối xứng, lộ răng cửa trên 2 mm khi nghỉ và đường viền hàm sắc nét",
       "Tăng tiết nước bọt kịch phát, sụp mi trên hai bên và nếp nhăn thỏ sống mũi",
-      "Đau đầu căng thẳng, mòn răng cửa/răng nanh, vết nứt men, tổn thương cổ răng abfraction và gãy phục hình"
+      "Đau đầu vùng thái dương, mòn răng, nứt men răng và gãy phục hình implant"
     ],
     "correctIndex": 3,
     "explanation": "Đau mặt, đau đầu căng thẳng, mòn răng cửa/nanh, mặt nhai lõm răng hàm, nứt men, abfraction và vỡ phục hình là các dấu hiệu kinh điển của cận chức năng và TMD."
@@ -233,7 +233,7 @@ window.MCQ_DATA = [
     "options": [
       "Tiêm phối hợp cơ vòng mắt và cơ gò má lớn để làm phẳng hoàn toàn khi cười",
       "Tiêm cơ nâng góc miệng 4U mỗi bên để giảm biên độ cười",
-      "Không cần tiêm BTX điều trị vì đây là nếp nhăn động sinh lý khi cười; chỉ can thiệp khi nếp nhăn bắt đầu chuyển sang dạng tĩnh",
+      "Chưa cần tiêm vì chỉ là nếp nhăn động khi cười",
       "Tiêm ngay 12U Botox mỗi bên vào phần mi mắt của cơ vòng mắt"
     ],
     "correctIndex": 2,
@@ -249,7 +249,7 @@ window.MCQ_DATA = [
     "options": [
       "Vùng tam giác giữa cơ hạ góc miệng và cơ hạ môi dưới ở cằm",
       "Khoảng cách từ bờ cắn răng cửa trên đến đường viền môi dưới khi nghỉ",
-      "Khoảng trống nhỏ giữa mặt ngoài răng hàm trên thứ nhất và niêm mạc má; lý tưởng phải đối xứng hai bên",
+      "Khoảng trống giữa mặt ngoài răng hàm trên với má và cần cân đối hai bên",
       "Khoảng cách từ cánh mũi đến rãnh mũi má khi bệnh nhân nói"
     ],
     "correctIndex": 2,
@@ -263,7 +263,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.72–73, 122–125",
     "question": "Khi điều trị nếp nhăn ngang trán ở cơ chẩm-trán (Occipitofrontalis), muốn vừa làm mờ nếp nhăn vừa NÂNG ĐUÔI LÔNG MÀY thì chiến lược đánh dấu điểm tiêm nào là phù hợp?",
     "options": [
-      "Chỉ đánh dấu tiêm ở phần giữa của cơ chẩm-trán và chừa trống phần bên ngoài (lateral)",
+      "Chỉ tiêm phần giữa trán, chừa trống phần ngoài",
       "Tiêm tập trung liều cao vào phần ngoài cơ chẩm-trán và bỏ trống vùng giữa",
       "Tiêm đều toàn bộ bề rộng cơ chẩm-trán sát ngay phía trên cung mày",
       "Chỉ tiêm cơ Procerus ở đường giữa với liều 10U"
@@ -296,7 +296,7 @@ window.MCQ_DATA = [
     "question": "Trường hợp nào sau đây CHỐNG CHỈ ĐỊNH tiêm BTX-A vào cơ Procerus?",
     "options": [
       "Bệnh nhân có phối hợp tăng hoạt động cơ cau mày hai bên",
-      "Bệnh nhân có cung mày thể hiện 'vẻ đáng thương' (phần đầu lông mày cao hơn phần đuôi)",
+      "Bệnh nhân có dáng cung mày 'vẻ đáng thương' với đầu mày cao hơn đuôi mày",
       "Bệnh nhân có nếp nhăn động vùng gian mày kèm khuôn mặt oval",
       "Bệnh nhân có nếp nhăn ngang sâu ở gốc mũi khi giận dữ"
     ],
@@ -312,7 +312,7 @@ window.MCQ_DATA = [
     "question": "Trên xác tươi đông lạnh, độ dày của cơ Procerus và cơ Corrugator supercilii lần lượt là bao nhiêu, và góc kim tiêm chuẩn của hai cơ này là gì?",
     "options": [
       "Cả hai cơ đều dày 4,0 mm và tiêm kim 13 mm vuông góc xương",
-      "Procerus dày 0,4 mm (tiêm vuông góc 90°); Corrugator dày 0,5 mm (tiêm nghiêng 45° sâu ~4 mm)",
+      "Procerus dày 0,4 mm tiêm vuông góc 90°; Corrugator dày 0,5 mm tiêm góc 45°",
       "Procerus dày 2,4 mm (tiêm 45°); Corrugator dày 10,0 mm (tiêm 90°)",
       "Procerus dày 1,5 mm (tiêm song song); Corrugator dày 2,0 mm (tiêm 70°)"
     ],
@@ -327,7 +327,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.82–83",
     "question": "Khi tiêm BTX-A vào cơ mũi (Nasalis – phần ngang) để làm mờ nếp nhăn thỏ (bunny lines), kỹ thuật đặt kim và liều lượng khuyến cáo là gì?",
     "options": [
-      "Kim 8 mm đi song song với da tại phần giữa cơ, liều 1U Botox/Xeomin (3U Dysport) mỗi điểm",
+      "Kim 8 mm đi song song bề mặt da ở vùng sống mũi, liều 1U Botox mỗi điểm",
       "Kim 13 mm đâm vuông góc chạm xương mũi, liều 5U mỗi điểm",
       "Kim 8 mm góc 45° sát khóe mắt trong, liều 3U mỗi điểm",
       "Kim 8 mm góc 70° tại gốc trụ mũi, liều 4U mỗi điểm"
@@ -346,7 +346,7 @@ window.MCQ_DATA = [
       "Độ dày 2,4 mm; dùng kim 13 mm vuông góc 90°, liều 10U",
       "Độ dày 1,6 mm; dùng kim 8 mm song song với da, liều 1U",
       "Độ dày 1,1 mm; dùng kim 8 mm góc 45°, liều 5U",
-      "Độ dày 0,2 mm; dùng kim 8 mm nghiêng góc 70°, liều 2U–4U (6U–12U Dysport)"
+      "Độ dày 0,2 mm; dùng kim 8 mm góc 70° tại gốc trụ mũi, liều 2U–4U"
     ],
     "correctIndex": 3,
     "explanation": "Trên xác tươi, cơ hạ vách mũi chỉ dày 0,2 mm; phác đồ tiêm sử dụng kim 8 mm ở góc 70° với liều khuyến cáo 2U–4U Botox/Xeomin."
@@ -360,7 +360,7 @@ window.MCQ_DATA = [
     "question": "Khi tiêm cơ nâng môi trên – cánh mũi (LLSAN) để điều trị cười hở lợi, yêu cầu kỹ thuật quan trọng nhất để tránh lệch nhân trung hoặc méo môi trên là gì?",
     "options": [
       "Tiêm lệch ra phía ngoài rãnh mũi-má 15 mm để nhắm vào cơ gò má lớn",
-      "Tiêm ở cùng độ cao hai bên ngay cạnh cánh mũi và phía trong rãnh mũi-má, dùng cùng độ nghiêng vuông góc và cùng độ sâu kim 8 mm",
+      "Tiêm đối xứng cùng độ cao cạnh nền cánh mũi bằng kim 8 mm đâm vuông góc",
       "Đưa kim song song với da hướng vào góc miệng với liều 10U mỗi bên",
       "Tiêm một bên trước, chờ 14 ngày đánh giá rồi mới tiêm bên còn lại"
     ],
@@ -375,7 +375,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.88–91, 110–111",
     "question": "So sánh vị trí lớp giải phẫu giữa cơ gò má lớn (Zygomaticus major) và cơ nâng góc miệng (Levator anguli oris) trên vùng má:",
     "options": [
-      "Cơ gò má lớn (dày 1,1 mm) nằm nông hơn; cơ nâng góc miệng (dày 0,8 mm) nằm ở lớp sâu hơn",
+      "Cơ gò má lớn nằm nông; cơ nâng góc miệng nằm sâu",
       "Cả hai cơ đều nằm trong khoang miệng dưới niêm mạc má",
       "Hai cơ hợp nhất thành một màng cân dày 10 mm bao quanh gò má",
       "Cơ nâng góc miệng nằm ngay dưới biểu bì; cơ gò má lớn nằm sâu dưới cơ cắn"
@@ -392,7 +392,7 @@ window.MCQ_DATA = [
     "question": "Khi tiêm BTX-A vào cơ thái dương (Temporalis) để hỗ trợ điều trị nghiến răng nặng, cần tránh vùng nào và vì sao?",
     "options": [
       "Tránh dùng kim 8 mm vì cơ thái dương dày 15 mm cần kim 25 mm",
-      "Tránh vùng da không có tóc (dễ bầm tím do gần nhánh đỉnh động mạch thái dương nông) và tránh bó cơ phía sau (chức năng kéo hàm ra sau)",
+      "Tránh tiêm vào vùng da đầu không có tóc và tránh bó cơ thái dương phía sau",
       "Tránh toàn bộ phần bụng trước cơ thái dương vì gần cơ vòng mắt",
       "Tránh tiêm ở trẻ em trên 12 tuổi vì cơ thái dương không còn tác dụng nâng hàm"
     ],
@@ -409,7 +409,7 @@ window.MCQ_DATA = [
     "options": [
       "Chiều rộng 50,0 mm, độ dày 4,0 mm; dùng kim 8 mm góc 70°, liều 5U mỗi điểm",
       "Chiều rộng 25,0 mm, độ dày 0,5 mm; dùng kim 8 mm song song, liều 1U mỗi điểm",
-      "Chiều rộng 42,4 mm, độ dày 10,0 mm; dùng kim 13 mm vuông góc, liều 10U–20U mỗi điểm",
+      "Chiều rộng 42,4 mm, độ dày 10,0 mm; dùng kim 13 mm với liều 10U–20U mỗi điểm",
       "Chiều rộng 15,0 mm, độ dày 2,4 mm; dùng kim 8 mm góc 45°, liều 2U–4U mỗi điểm"
     ],
     "correctIndex": 2,
@@ -424,7 +424,7 @@ window.MCQ_DATA = [
     "question": "Tại sao khi đánh dấu các điểm tiêm vào cơ cắn (Masseter), bác sĩ KHÔNG nên xếp các điểm thẳng hàng theo một cột dọc trên cùng một bó cơ?",
     "options": [
       "Làm mất hoàn toàn khả năng nuốt thức ăn lỏng",
-      "Có thể gây hiện tượng các sợi cơ không bị phong bế nổi gồ bất thường khi bệnh nhân cắn chặt",
+      "Làm các sợi cơ không bị phong bế nổi gồ lên thành khối khi bệnh nhân cắn chặt",
       "Gây liệt tức thì cơ vòng miệng và không khép được môi",
       "Làm tăng nguy cơ chảy máu ồ ạt từ động mạch thái dương nông"
     ],
@@ -442,7 +442,7 @@ window.MCQ_DATA = [
       "Tiêm liều tối đa 20U vào cả hai cơ thái dương và cơ cắn",
       "Chỉ tiêm cơ chân bướm trong qua đường trong miệng",
       "Tiêm phối hợp cơ cằm và cơ platysma để giảm lực cắn",
-      "Chống chỉ định tiêm cơ thái dương; có thể điều trị bằng cách chỉ tiêm vào cơ cắn vì đây là cơ nhai mạnh nhất"
+      "Chống chỉ định cơ thái dương; chỉ tiêm cơ cắn"
     ],
     "correctIndex": 3,
     "explanation": "Tài liệu nêu rõ: trẻ em dưới 12 tuổi có thói quen cận chức năng nhẹ hoặc vừa phải có thể được điều trị bằng cách chỉ tiêm vào cơ cắn (là cơ nhai mạnh nhất), không cần tiêm cơ thái dương."
@@ -455,7 +455,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.94–95",
     "question": "Cách xác định điểm tiêm cơ vòng miệng (Orbicularis oris) và tác dụng phụ thoáng qua cần tư vấn trước cho bệnh nhân là gì?",
     "options": [
-      "Yêu cầu bệnh nhân làm biểu cảm 'hôn gió' để đánh dấu điểm cao nhất; chức năng cơ vòng có thể suy giảm nhẹ trong tối đa 2 tuần đầu trước khi ổn định lại",
+      "Yêu cầu bệnh nhân làm biểu cảm 'hôn gió' để đánh dấu; có thể khó huýt sáo tạm thời",
       "Sờ bờ trước xương hàm dưới; có thể gây phì đại bù trừ cơ cắn",
       "Yêu cầu bệnh nhân cắn chặt răng hàm; có thể sụp mi trên kéo dài 4 tháng",
       "Yêu cầu bệnh nhân nhướng mày tối đa; có thể gây khô mắt kéo dài 6 tháng"
@@ -474,7 +474,7 @@ window.MCQ_DATA = [
       "Bệnh nhân có khóe miệng trễ xuống khi nghỉ tạo vẻ mặt buồn bã",
       "Bệnh nhân có cơ hạ góc miệng dày 2,4 mm trên siêu âm",
       "Bệnh nhân có nụ cười không đối xứng mà một khóe miệng thấp che khuất thân răng tiền hàm trên",
-      "Bệnh nhân bị cười hở lợi ở vùng răng hàm sau, vì tiêm DAO sẽ làm tình trạng lộ lợi vùng sau nặng hơn"
+      "Bệnh nhân có tình trạng cười hở lợi ở vùng răng hàm sau khi cười tối đa"
     ],
     "correctIndex": 3,
     "explanation": "Tiêm DAO giúp nâng khóe miệng lên, nhưng ở bệnh nhân cười hở lợi vùng răng hàm sau, việc nâng khóe miệng lên cao hơn sẽ làm lộ lợi vùng răng hàm sau nhiều hơn."
@@ -489,7 +489,7 @@ window.MCQ_DATA = [
     "options": [
       "Tiêm cơ cằm bằng kim 13 mm đi sâu tới màng xương ổ răng cửa dưới",
       "Chỉ tiêm vào đường giữa cơ vòng miệng thay thế cho cả hai cơ",
-      "Không tiêm BTX vào cả cơ cằm và cơ hạ môi dưới trong cùng một lần điều trị vì sẽ làm giảm đáng kể khả năng khép môi",
+      "Không tiêm đồng thời cả cơ cằm và cơ hạ môi dưới trong cùng một buổi điều trị",
       "Phải tiêm đồng thời liều gấp đôi vào cả hai cơ để đạt hiệu quả cân bằng"
     ],
     "correctIndex": 2,
@@ -538,7 +538,7 @@ window.MCQ_DATA = [
       "Tiêm cơ mũi và cơ nâng môi trên để kéo da vùng mắt xuống",
       "Tiêm trực tiếp vào cơ nâng mi trên để tăng trương lực co rút",
       "Tiêm toàn bộ cơ chẩm-trán sát bờ trên lông mày",
-      "Nâng cung mày bằng cách tiêm phần giữa cơ chẩm-trán (chừa phần ngoài) kết hợp thư giãn nhóm cơ hạ cung mày ngoài"
+      "Tiêm giữa trán kết hợp thư giãn cơ hạ cung mày ngoài"
     ],
     "correctIndex": 3,
     "explanation": "Nâng cung mày có kiểm soát (chừa phần ngoài cơ chẩm-trán và thả lỏng phần ngoài cơ vòng mắt) giúp kéo nhẹ mô mềm vùng mí mắt trên lên, cải thiện rõ tình trạng sụp mí (Trường hợp 3)."
@@ -551,7 +551,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.128",
     "question": "Trong Trường hợp 5 (bệnh nhân có hai lông mày không đối xứng), nguyên tắc bố trí điểm tiêm trên trán là gì?",
     "options": [
-      "Giữ đối xứng các điểm thẳng hàng khóe mắt trong và đồng tử, nhưng điều chỉnh bỏ trống/thay đổi điểm phía ngoài ở bên lông mày thấp để nâng bên đó lên",
+      "Giữ đối xứng các điểm phần trong, bỏ hoặc đổi vị trí điểm ngoài bên mày thấp",
       "Tiêm cơ hạ góc miệng cùng bên để cân bằng cung mày",
       "Không tiêm vùng giữa trán mà chỉ tiêm toàn bộ bên lông mày cao",
       "Tiêm liều cao gấp đôi vào bên lông mày đang bị thấp hơn"
@@ -569,7 +569,7 @@ window.MCQ_DATA = [
     "options": [
       "4 điểm dọc cánh mũi, liều 5U mỗi điểm, độ sâu kim 8 mm",
       "1 điểm giữa sống mũi, liều 10U, độ sâu kim 13 mm",
-      "2 điểm mỗi bên, liều 1U mỗi điểm (tổng 2U/bên), độ sâu kim 2 mm",
+      "Tiêm 2 điểm mỗi bên cơ mũi, liều 1U mỗi điểm với độ sâu kim khoảng 2 mm",
       "Không bao giờ tiêm cơ mũi cùng buổi với LLSAN"
     ],
     "correctIndex": 2,
@@ -586,7 +586,7 @@ window.MCQ_DATA = [
       "Tiêm BTX liều 50U mỗi điểm vào bó cơ thái dương sau",
       "Chỉ tiêm BTX vào cơ vòng miệng mà không tác động vào cơ cắn",
       "Phẫu thuật cắt bỏ toàn bộ tuyến mang tai trước khi tiêm BTX",
-      "Tiêm BTX vào cơ cắn để thu gọn tầng dưới mặt kết hợp phẫu thuật tạo hình nướu (phẫu thuật nha chu thẩm mỹ)"
+      "Tiêm BTX cơ cắn kết hợp phẫu thuật tạo hình nướu"
     ],
     "correctIndex": 3,
     "explanation": "Trường hợp 8 minh họa hiệu quả phối hợp liên chuyên khoa: thu gọn mô mềm bằng BTX vào cơ cắn kết hợp phẫu thuật thẩm mỹ nha chu/nướu sau 30 ngày."
@@ -600,7 +600,7 @@ window.MCQ_DATA = [
     "question": "Trong Trường hợp 9 (khóe miệng và hành lang má bên phải cao/rộng hơn bên trái khi cười), bác sĩ đã dùng chuẩn mốc nào để lập kế hoạch tiêm?",
     "options": [
       "Vẽ đường ngang qua cánh mũi rồi tiêm cơ hạ góc miệng bên phải",
-      "Vẽ hai hình chữ nhật thẳng đứng có chiều rộng bằng đồng tử mắt để định lượng độ lệch, sau đó tiêm BTX vào cơ gò má lớn và cơ nâng góc miệng bên phải",
+      "Đo đối chiếu hai khung đồng tử và tiêm cân chỉnh vào cơ ZMJ cùng LAO bên phải",
       "Tiêm cơ hạ môi dưới bên trái với liều 10U để kéo miệng sang trái",
       "Đo khoảng cách từ cằm đến dái tai rồi tiêm cơ cắn bên trái"
     ],
@@ -617,7 +617,7 @@ window.MCQ_DATA = [
     "options": [
       "Vì cơ platysma bên trái dày gấp 10 lần bên phải",
       "Để kéo hạ thêm khóe miệng bên trái xuống ngang bằng cằm",
-      "Để giảm lực kéo xuống mạnh hơn ở bên trái, cho phép nâng mức ngang môi dưới bên trái lên cân bằng với bên phải",
+      "Giảm lực kéo xuống bên trái để nâng môi cân bằng",
       "Vì cơ platysma bên trái có màng bao cơ dày hơn"
     ],
     "correctIndex": 2,
@@ -632,7 +632,7 @@ window.MCQ_DATA = [
     "question": "Biến chứng nghiêm trọng nào có thể xảy ra nếu tiêm BTX-A vào cơ platysma quá sâu hoặc quá liều, liên quan đến vị trí giải phẫu vùng cổ?",
     "options": [
       "Sụp mi trên hai bên kèm song thị",
-      "Khó nuốt (dysphagia) và thay đổi giọng nói do thuốc lan vào vùng hầu – dây thanh quản",
+      "Khó nuốt (dysphagia) và thay đổi giọng nói do ảnh hưởng cấu trúc hầu – thanh quản",
       "Liệt vĩnh viễn cơ cắn dẫn đến trật khớp thái dương hàm",
       "Mất hoàn toàn cảm giác vị giác ở 2/3 trước lưỡi"
     ],
@@ -648,7 +648,7 @@ window.MCQ_DATA = [
     "question": "Nguyên tắc đánh dấu điểm tiêm cơ platysma (Trường hợp 13) được tổng kết trong tài liệu là gì?",
     "options": [
       "Chỉ tiêm khi bệnh nhân có kèm liệt dây thần kinh VII",
-      "Chỉ dùng biểu cảm khuôn mặt để xác định vị trí dải cơ cần tiêm (2–3 điểm/dải), không dùng biểu cảm để quyết định chỉ định",
+      "Chỉ dùng biểu cảm để xác định vị trí dải cơ",
       "Tiêm dọc theo tất cả các nếp nhăn ngang cổ bằng kim 13 mm",
       "Đâm kim vuông góc sâu 10 mm xuyên qua lớp mỡ dưới cằm"
     ],
@@ -682,7 +682,7 @@ window.MCQ_DATA = [
       "0,3 mL (tương ứng vạch 30U trên bơm tiêm 30U)",
       "0,1 mL (tương ứng vạch 10U trên bơm tiêm 30U)",
       "0,05 mL (tương ứng vạch 5U trên bơm tiêm 30U)",
-      "0,2 mL (tương ứng vạch 20U trên bơm tiêm 30U), làm thể tích tiêm gấp đôi"
+      "0,2 mL (vạch 20U), làm thể tích tiêm gấp đôi"
     ],
     "correctIndex": 3,
     "explanation": "Với độ pha loãng 2,0 mL = 100U, 10U = 0,2 mL = vạch 20U trên bơm tiêm 30U, đòi hỏi thể tích tiêm gấp đôi và tăng nguy cơ lan sang cơ không phải mục tiêu."
@@ -695,7 +695,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.36–41",
     "question": "Trong kỹ thuật chụp ảnh tư thế ngồi ('kỹ thuật tắm vòi sen' - shower technique), vị trí của bệnh nhân và đèn flash được bố trí như thế nào?",
     "options": [
-      "Bệnh nhân ngồi trên ghế đẩu không tựa sao cho khuôn mặt nằm phía dưới đèn flash",
+      "Bệnh nhân ngồi ghế không tựa lưng với khuôn mặt nằm ngay dưới đèn flash",
       "Bệnh nhân ngồi ghế xoay có tựa cao ngang đỉnh đầu",
       "Bệnh nhân nằm ngửa trên ghế nha khoa và đèn flash chiếu từ trần nhà",
       "Bệnh nhân đứng sát tường và đèn flash đặt thấp ngang thắt lưng"
@@ -709,9 +709,9 @@ window.MCQ_DATA = [
     "difficulty": "Vận dụng",
     "sectionRef": "5.1",
     "pageRef": "tr.70–71",
-    "question": "Theo bảng tổng hợp liều lượng cơ mặt trong bảng tổng hợp liều lượng cơ mặt (tr.70–71), biên độ liều BTX mỗi điểm giữa nhóm cơ biểu cảm khuôn mặt và nhóm cơ nhai khác nhau như thế nào?",
+    "question": "Theo bảng tổng hợp liều lượng cơ mặt (tr.70–71), biên độ liều BTX mỗi điểm giữa nhóm cơ biểu cảm khuôn mặt và nhóm cơ nhai khác nhau như thế nào?",
     "options": [
-      "Cơ biểu cảm: 2U–4U mỗi điểm; Cơ nhai: 5U–30U mỗi điểm tùy hiệu quả mong muốn",
+      "Cơ biểu cảm: 2U–4U mỗi điểm; Cơ nhai: 5U–30U mỗi điểm",
       "Cơ biểu cảm: 10U–20U mỗi điểm; Cơ nhai: 1U–2U mỗi điểm",
       "Cả hai nhóm đều cố định 4U mỗi điểm",
       "Cơ biểu cảm: 15U–30U mỗi điểm; Cơ nhai: 2U–4U mỗi điểm"
@@ -729,7 +729,7 @@ window.MCQ_DATA = [
     "options": [
       "Nằm trùng với điểm giữa cung mày ở độ sâu 10 mm",
       "Nằm ngay trên đường giữa sống mũi cách đầu mũi 15 mm",
-      "Nằm cách bờ trước cơ cắn 15 mm về phía ngoài (bờ trước cơ cắn được xác định khi cắn chặt miệng)",
+      "Nằm cách bờ trước cơ cắn khoảng 15 mm về phía ngoài trên xương gò má",
       "Nằm cách góc hàm dưới 5 mm về phía sau"
     ],
     "correctIndex": 2,
@@ -746,7 +746,7 @@ window.MCQ_DATA = [
       "Nguyên ủy từ sụn mũi bên, bám trụ mũi; dày 0,2 mm; gây hạ đầu mũi",
       "Nguyên ủy từ cân cơ thái dương; dày 10,0 mm; gây phì đại góc hàm",
       "Nguyên ủy từ xương gò má, bám khóe miệng; dày 0,4 mm; gây nếp nhăn thỏ",
-      "Nguyên ủy từ gờ xương ổ răng cửa bên hàm dưới, bám da cằm; dày 2,0 mm; tăng động gây bề mặt da cằm lồi lõm kiểu 'quả bóng golf'"
+      "Nguyên ủy hố răng cửa dưới, bám da cằm; dày 2,0 mm; tăng động gây cằm quả bóng golf"
     ],
     "correctIndex": 3,
     "explanation": "Mentalis xuất phát từ gờ xương ổ răng của răng cửa bên hàm dưới, bám vào da cằm (độ dày xác tươi 2,0 mm); tăng hoạt động tạo nếp nhăn cằm dạng 'quả bóng golf'."
@@ -762,7 +762,7 @@ window.MCQ_DATA = [
       "Đường nối hai dái tai và đường dọc giữa nhân trung",
       "Đường tiếp tuyến bờ trên cung mày và đường tiếp tuyến bờ cằm",
       "Đường nối hai đuôi mắt và đường nối hai cánh mũi",
-      "Đường chấm trên đo khoảng cách giữa hai xương gò má và đường chấm dưới đo khoảng cách giữa hai góc hàm"
+      "Đường nối hai điểm gò má ở tầng giữa và đường nối hai góc hàm ở tầng dưới"
     ],
     "correctIndex": 3,
     "explanation": "Hình 4-11b minh họa phép đo so sánh khoảng cách giữa hai xương gò má (đường trên) với khoảng cách giữa hai góc hàm (đường dưới) để lượng hóa phì đại cơ cắn."
@@ -778,7 +778,7 @@ window.MCQ_DATA = [
       "0,5 mm (tiêm 0,5U mỗi điểm)",
       "13 mm (tiêm 20U mỗi điểm)",
       "10 mm (tiêm 10U mỗi điểm)",
-      "3 mm (tiêm 2U mỗi điểm trên 8 điểm ở TH11 và 11 điểm ở TH12)"
+      "3 mm (tiêm 2U mỗi điểm)"
     ],
     "correctIndex": 3,
     "explanation": "Bảng 4-8 (TH11) và Bảng 4-9 (TH12) ghi rõ độ sâu kim cho cơ chẩm-trán là 3 mm với liều 2U/điểm (tổng 16U ở TH11 và 22U ở TH12)."

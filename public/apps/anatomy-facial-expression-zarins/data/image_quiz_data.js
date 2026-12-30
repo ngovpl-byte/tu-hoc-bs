@@ -9,15 +9,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Khối xương nào tạo nên phần lớn nền trung mặt và nâng đỡ cung răng trên?",
     "morphologicalClues": "Xương nằm chính giữa hai gò má, tạo bờ dưới–trong ổ mắt và viền lỗ lê.",
     "options": [
-      "Xương hàm trên (Maxilla)",
-      "Xương chẩm (Occipital)",
-      "Xương đỉnh (Parietal)",
-      "Xương bướm (Sphenoid)"
+      "Xương chẩm sau",
+      "Xương hàm trên",
+      "Xương đỉnh trên",
+      "Xương bướm sâu"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Xương hàm trên nâng đỡ toàn bộ tầng mặt giữa, sàn ổ mắt và cung răng trên.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Xương hàm trên nâng đỡ toàn bộ tầng mặt giữa, sàn ổ mắt và cung răng trên."
+    "followUpQuestion": "Tại sao đánh giá tầng xương hàm trên lại quan trọng trước khi trẻ hóa trung mặt?",
+    "followUpAnswer": "Tiêu xương hàm trên theo tuổi làm mất điểm tựa sâu, cần phục hồi nền trước khi làm đầy nông."
   },
   {
     "id": "spot_2",
@@ -29,15 +29,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Vùng gờ xương nhô nằm ngay phía trên bờ trên ổ mắt hai bên gọi là gì?",
     "morphologicalClues": "Đây là mốc xương thường nổi rõ hơn ở nam giới.",
     "options": [
-      "Góc hàm (Gonial angle)",
-      "Cung mày (Superciliary arch / Brow ridge)",
-      "Lỗ lê (Piriform aperture)",
-      "Mỏm chũm"
+      "Góc hàm dưới bên",
+      "Mỏm chũm sau tai",
+      "Lỗ lê vùng mũi",
+      "Cung mày trên ổ mắt"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Cung mày nằm ngay phía trên bờ trên ổ mắt và định hình phần dưới trán.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Cung mày nằm ngay phía trên bờ trên ổ mắt và định hình phần dưới trán."
+    "followUpQuestion": "Gờ cung mày phát triển mạnh hơn ở giới nào?",
+    "followUpAnswer": "Phát triển rõ hơn ở nam giới do ảnh hưởng nội tiết tố."
   },
   {
     "id": "spot_3",
@@ -49,15 +49,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Nhận xét nào đúng nhất về cấu tạo của bờ xương ổ mắt?",
     "morphologicalClues": "Quan sát các đường màu phân tách các xương ghép lại thành vòng ổ mắt.",
     "options": [
-      "Chỉ do một xương trán duy nhất tạo thành",
-      "Chỉ do xương gò má tạo thành",
-      "Được hợp thành từ nhiều xương sọ mặt khác nhau (trán, gò má, hàm trên)",
-      "Là cấu trúc hoàn toàn bằng sụn"
+      "Hợp thành từ nhiều xương sọ mặt",
+      "Chỉ do xương gò má bên tạo thành",
+      "Chỉ do một xương trán tạo thành",
+      "Cấu trúc hoàn toàn bằng mô sụn"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Bờ ổ mắt không thuộc một xương đơn lẻ mà do xương trán, gò má và hàm trên hợp thành.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Bờ ổ mắt không thuộc một xương đơn lẻ mà do xương trán, gò má và hàm trên hợp thành."
+    "followUpQuestion": "Chấn thương gãy bờ ổ mắt ảnh hưởng trực tiếp đến chức năng nào?",
+    "followUpAnswer": "Có thể làm thay đổi vị trí nhãn cầu và kẹt cơ vận nhãn."
   },
   {
     "id": "spot_4",
@@ -69,15 +69,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Đặc điểm nào trên hình giúp nhận diện mẫu xương sọ NỮ giới?",
     "morphologicalClues": "Quan sát độ nghiêng của trán, độ sắc của bờ trên ổ mắt và bề rộng góc hàm.",
     "options": [
-      "Cung mày nhô rất dày",
-      "Góc hàm vuông rộng 90°",
-      "Trán dốc nghiêng ra sau",
-      "Trán thẳng đứng tròn mượt, bờ trên ổ mắt mỏng sắc và hàm thon gọn"
+      "Cung mày nhô rất dày và thô",
+      "Góc hàm vuông rộng gần 90 độ",
+      "Trán đứng, bờ ổ mắt mỏng sắc",
+      "Trán dốc nghiêng mạnh ra sau"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Sọ nữ thường thanh thoát hơn với trán tròn đứng, cung mày phẳng và bờ trên ổ mắt sắc nét.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Sọ nữ thường thanh thoát hơn với trán tròn đứng, cung mày phẳng và bờ trên ổ mắt sắc nét."
+    "followUpQuestion": "Mục tiêu thẩm mỹ thường hướng tới ở vùng trán nữ giới là gì?",
+    "followUpAnswer": "Giữ đường nét trán tròn mịn và cung mày thanh thoát, tránh hạ thấp quá mức."
   },
   {
     "id": "spot_5",
@@ -89,15 +89,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Sự thay đổi nổi bật nào ở khung xương giúp phân biệt sọ người cao tuổi với người trưởng thành trẻ?",
     "morphologicalClues": "So sánh tỷ lệ ổ mắt và độ dày vùng xương hàm.",
     "options": [
-      "Lỗ ổ mắt rộng hơn và tiêu xương vùng hàm trên/hàm dưới",
-      "Khối sọ mặt to gấp đôi sọ thần kinh ở trẻ sơ sinh",
+      "Xương hàm dưới dài nhô mạnh",
+      "Sọ mặt lớn gấp đôi sọ thần kinh",
       "Các đường khớp sọ mở rộng lại",
-      "Xương hàm dưới dài nhô mạnh"
+      "Ổ mắt rộng và tiêu xương hàm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Lão hóa xương đi kèm tiêu xương bờ ổ mắt, lùi xương hàm trên và tiêu xương vùng hàm dưới.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Lão hóa xương đi kèm tiêu xương bờ ổ mắt, lùi xương hàm trên và tiêu xương vùng hàm dưới."
+    "followUpQuestion": "Lão hóa xương mặt tác động thế nào đến lỗ ổ mắt?",
+    "followUpAnswer": "Lỗ ổ mắt mở rộng dần theo chiều ngang và chéo xuống dưới ngoài."
   },
   {
     "id": "spot_6",
@@ -109,15 +109,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Nhóm cơ rộng nằm phía trên vùng trán có tác dụng nâng cung mày là cơ nào?",
     "morphologicalClues": "Quan sát các bó cơ chạy thẳng đứng từ vùng chân tóc xuống cung mày.",
     "options": [
-      "Cơ cắn",
-      "Bụng trán cơ chẩm–trán (Frontalis)",
-      "Cơ mút",
-      "Cơ hạ góc miệng"
+      "Bụng trán cơ chẩm–trán",
+      "Cơ cắn vùng góc hàm",
+      "Cơ mút thành bên má",
+      "Cơ hạ góc miệng dưới"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Bụng trán cơ chẩm–trán là cơ duy nhất có chức năng nâng cung mày.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Bụng trán cơ chẩm–trán là cơ duy nhất có chức năng nâng cung mày."
+    "followUpQuestion": "Tiêm quá liều vào bụng trán thấp có thể gây biến chứng gì?",
+    "followUpAnswer": "Gây sụp cung mày do bụng trán là cơ nâng mày duy nhất."
   },
   {
     "id": "spot_7",
@@ -129,15 +129,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Cơ hình quạt lớn bám kín vùng mặt bên hộp sọ trên cung gò má thuộc nhóm cơ nào?",
     "morphologicalClues": "Đây là một trong bốn cơ nhai chính.",
     "options": [
-      "Cơ vòng mắt",
-      "Cơ gò má lớn",
-      "Cơ thái dương (Temporalis)",
-      "Cơ cười ngang"
+      "Cơ vòng mắt quanh mi",
+      "Cơ thái dương hình quạt",
+      "Cơ gò má lớn trung mặt",
+      "Cơ cười ngang khóe miệng"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Cơ thái dương hình quạt lấp đầy hố thái dương và tham gia nâng xương hàm dưới.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Cơ thái dương hình quạt lấp đầy hố thái dương và tham gia nâng xương hàm dưới."
+    "followUpQuestion": "Cơ thái dương thuộc nhóm cơ biểu cảm hay cơ nhai?",
+    "followUpAnswer": "Thuộc nhóm cơ nhai do nhánh CN V3 chi phối vận động."
   },
   {
     "id": "spot_8",
@@ -149,15 +149,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Cách phân chia các vùng giải phẫu bề mặt như trong hình có ích lợi chính gì?",
     "morphologicalClues": "Các vùng được khoanh rõ quanh mắt, má, mũi, trán và miệng.",
     "options": [
-      "Chỉ dùng để đo chiều cao",
-      "Thay thế hoàn toàn chụp CT",
-      "Xác định nhóm máu bệnh nhân",
-      "Chuẩn hóa vị trí mô tả giải phẫu, mốc thẩm mỹ và đánh giá nếp nhăn"
+      "Đo chiều dày mô mỡ dưới da",
+      "Ước lượng thể tích hộp sọ não",
+      "Chuẩn hóa mốc giải phẫu bề mặt",
+      "Xác định lưu lượng động mạch mặt"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Phân vùng giải phẫu mặt giúp bác sĩ giao tiếp chính xác vị trí tổn thương hoặc đích điều trị.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Phân vùng giải phẫu mặt giúp bác sĩ giao tiếp chính xác vị trí tổn thương hoặc đích điều trị."
+    "followUpQuestion": "Ý nghĩa lâm sàng của bản đồ phân vùng thẩm mỹ mặt là gì?",
+    "followUpAnswer": "Giúp định vị chính xác đích tiêm và theo dõi nếp nhăn đồng nhất."
   },
   {
     "id": "spot_9",
@@ -169,15 +169,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Mã đơn vị vận động (Action Unit) nào đang được minh họa trong hình?",
     "morphologicalClues": "Quan sát chuyển động kéo sát và hạ thấp của hai đầu trong cung mày.",
     "options": [
-      "AU4 (Brow Lowerer)",
-      "AU12 (Lip Corner Puller)",
-      "AU17 (Chin Raiser)",
-      "AU25 (Lips Part)"
+      "AU4 hạ và kéo sát mày",
+      "AU12 kéo góc miệng cười",
+      "AU17 đẩy nhô da vùng cằm",
+      "AU25 hé nhẹ hai bờ môi"
     ],
     "correctIndex": 0,
     "explanation": "AU4 gồm cơ cau mày, cơ tháp mũi và cơ hạ mày phối hợp kéo hai đầu mày sát và thấp xuống.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "AU4 gồm cơ cau mày, cơ tháp mũi và cơ hạ mày phối hợp kéo hai đầu mày sát và thấp xuống."
+    "followUpQuestion": "Cơ nào trong phức hợp AU4 tạo nếp nhăn ngang ở gốc mũi?",
+    "followUpAnswer": "Cơ tháp mũi (Procerus) tạo nếp ngang vùng gốc mũi."
   },
   {
     "id": "spot_10",
@@ -189,15 +189,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Động tác mở rộng khe mi trên được trình bày trong hình tương ứng với mã FACS nào?",
     "morphologicalClues": "Cơ chủ vận bám vào sụn mi trên kéo mí lên cao.",
     "options": [
-      "AU7 (Lid Tightener)",
-      "AU5 (Upper Lid Raiser)",
-      "AU43 (Eyes Closed)",
-      "AU6 (Cheek Raiser)"
+      "AU7 siết nhẹ bờ mi mắt",
+      "AU6 nâng gò má nheo mắt",
+      "AU43 nhắm nhẹ hai mi mắt",
+      "AU5 nâng mi mở rộng mắt"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "AU5 do cơ nâng mi trên (LPS) và cơ sụn trên đảm nhiệm.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "AU5 do cơ nâng mi trên (LPS) và cơ sụn trên đảm nhiệm."
+    "followUpQuestion": "Sự co thắt quá mức của AU5 thường gặp trong biểu cảm nào?",
+    "followUpAnswer": "Xuất hiện mạnh trong biểu cảm ngạc nhiên và sợ hãi."
   },
   {
     "id": "spot_11",
@@ -211,13 +211,13 @@ window.IMAGE_QUIZ_DATA = [
     "options": [
       "Phần trán, phần má, phần cằm",
       "Phần trước, phần giữa, phần sau",
-      "Phần ổ mắt, phần mi mắt và phần lệ",
-      "Phần nông, phần giữa và phần xương"
+      "Phần ổ mắt, mi mắt và lệ",
+      "Phần nông, phần giữa và xương"
     ],
     "correctIndex": 2,
     "explanation": "Cơ vòng mắt (Orbicularis oculi) gồm phần ổ mắt (orbital), phần mi (palpebral) và phần lệ (lacrimal).",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Cơ vòng mắt (Orbicularis oculi) gồm phần ổ mắt (orbital), phần mi (palpebral) và phần lệ (lacrimal)."
+    "followUpQuestion": "Phần nào của cơ vòng mắt giúp nhắm mắt nhẹ nhàng khi ngủ?",
+    "followUpAnswer": "Phần mi mắt (palpebral part) đảm nhiệm nhắm mắt nhẹ nhàng."
   },
   {
     "id": "spot_12",
@@ -229,15 +229,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Mã đơn vị vận động nào phản ánh đúng hoạt động siết nhẹ bờ mi trong hình?",
     "morphologicalClues": "Ít nâng gò má hơn so với nheo mắt cười sâu.",
     "options": [
-      "AU5",
-      "AU1",
-      "AU2",
-      "AU7 (Lid Tightener)"
+      "AU5 mở rộng khe mi",
+      "AU7 siết căng bờ mi",
+      "AU2 nâng đuôi chân mày",
+      "AU1 nâng đầu trong mày"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "AU7 chủ yếu do phần mi của cơ vòng mắt co làm thu hẹp và căng bờ mi.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "AU7 chủ yếu do phần mi của cơ vòng mắt co làm thu hẹp và căng bờ mi."
+    "followUpQuestion": "Khác biệt chính giữa AU6 và AU7 trên lâm sàng là gì?",
+    "followUpAnswer": "AU6 nâng gò má và tạo chân chim rõ, còn AU7 chỉ siết căng bờ mi."
   },
   {
     "id": "spot_13",
@@ -249,15 +249,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Các cơ gắn trực tiếp vào nhãn cầu trong hình gọi chung là nhóm cơ gì?",
     "morphologicalClues": "Nhóm này gồm 4 cơ thẳng và 2 cơ chéo.",
     "options": [
-      "Cơ vận nhãn ngoài (Extraocular muscles)",
-      "Cơ nhai",
-      "Cơ vùng mũi",
-      "Cơ bám da cổ"
+      "Nhóm cơ vùng cánh mũi",
+      "Nhóm cơ nhai vùng hàm",
+      "Nhóm cơ vận nhãn ngoài",
+      "Nhóm cơ bám da vùng cổ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "6 cơ vận nhãn ngoài kiểm soát mọi hướng xoay của nhãn cầu.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "6 cơ vận nhãn ngoài kiểm soát mọi hướng xoay của nhãn cầu."
+    "followUpQuestion": "Cơ vận nhãn ngoài nhận chi phối từ các dây thần kinh sọ nào?",
+    "followUpAnswer": "Do các dây thần kinh sọ III, IV và VI chi phối."
   },
   {
     "id": "spot_14",
@@ -269,15 +269,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Cặp cơ đồng vận nào thực hiện động tác hướng ánh mắt lên trên như minh họa?",
     "morphologicalClues": "Gồm một cơ thẳng và một cơ chéo cùng hỗ trợ nâng trục mắt.",
     "options": [
-      "Cơ thẳng dưới và cơ chéo trên",
-      "Cơ thẳng trên và cơ chéo dưới",
-      "Cơ thẳng ngoài và cơ thẳng trong",
-      "Cơ vòng mắt và cơ cằm"
+      "Thẳng trên và chéo dưới",
+      "Thẳng dưới và chéo trên",
+      "Thẳng ngoài và thẳng trong",
+      "Vòng mắt và cơ vùng cằm"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Hướng nhìn lên (AU63) do cơ thẳng trên và cơ chéo dưới phối hợp.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Hướng nhìn lên (AU63) do cơ thẳng trên và cơ chéo dưới phối hợp."
+    "followUpQuestion": "Khi nhìn xuống dưới (AU64), cặp cơ nào phối hợp đồng vận?",
+    "followUpAnswer": "Cơ thẳng dưới và cơ chéo trên phối hợp đưa nhãn cầu xuống."
   },
   {
     "id": "spot_15",
@@ -289,15 +289,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Trạng thái sinh lý trong hình tương ứng với đơn vị FACS nào?",
     "morphologicalClues": "Cơ nâng mi trên lúc này ở trạng thái thư giãn.",
     "options": [
-      "AU5",
-      "AU6",
-      "AU43 (Eyes Closed)",
-      "AU9"
+      "AU5 mở rộng khe mi",
+      "AU6 nâng gò má cười",
+      "AU9 nhăn vùng sống mũi",
+      "AU43 nhắm mắt nhẹ nhàng"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "AU43 mô tả trạng thái khép mắt tự nhiên.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "AU43 mô tả trạng thái khép mắt tự nhiên."
+    "followUpQuestion": "Khi nhắm mắt tự nhiên (AU43), trạng thái cơ nâng mi trên ra sao?",
+    "followUpAnswer": "Cơ nâng mi trên thư giãn hoàn toàn."
   },
   {
     "id": "spot_16",
@@ -307,17 +307,17 @@ window.IMAGE_QUIZ_DATA = [
     "pageRef": "tr.74",
     "clinicalStem": "Mô hình giải phẫu các dải cơ mảnh phủ trên xương và sụn mũi.",
     "question": "Cơ nào chạy dọc cạnh bên sống mũi và vừa nâng cánh mũi vừa nâng môi trên?",
-    "morphologicalClues": "Cơ này còn được gọi tắt là LLSAN.",
+    "morphologicalClues": "Dải cơ chạy sát hai bên tháp mũi, nối xương hàm trên với cánh mũi và môi trên.",
     "options": [
-      "Cơ thái dương",
-      "Cơ cằm",
-      "Cơ mút",
-      "Cơ nâng môi trên cánh mũi (LLSAN)"
+      "Cơ thái dương bên sọ",
+      "Cơ nâng môi trên cánh mũi",
+      "Cơ mút thành bên má",
+      "Cơ cằm vùng hàm dưới"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "LLSAN là cầu nối quan trọng tạo nếp nhăn sống mũi (AU9).",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "LLSAN là cầu nối quan trọng tạo nếp nhăn sống mũi (AU9)."
+    "followUpQuestion": "Tiêm giảm hoạt động cơ LLSAN giúp cải thiện vấn đề thẩm mỹ nào?",
+    "followUpAnswer": "Cải thiện cười hở lợi và nếp nhăn thỏ (bunny lines) hai bên sống mũi."
   },
   {
     "id": "spot_17",
@@ -329,15 +329,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Biểu cảm cốt lõi nào sử dụng mạnh mẽ nhất cơ được tô nổi bật trong hình?",
     "morphologicalClues": "Cơ này kéo phần giữa sống mũi nhăn lại rõ rệt.",
     "options": [
-      "Ghê tởm (Disgust) và thịnh nộ (Rage)",
-      "Ngạc nhiên nhẹ",
-      "Buồn ngủ",
-      "Thư giãn hoàn toàn"
+      "Biểu cảm khinh bỉ lệch một bên",
+      "Biểu cảm ngạc nhiên nhẹ nhàng",
+      "Biểu cảm ghê tởm và thịnh nộ",
+      "Biểu cảm buồn bã hạ khóe miệng"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "LLSAN tạo AU9 — dấu hiệu đặc trưng nhất của biểu cảm ghê tởm và thịnh nộ.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "LLSAN tạo AU9 — dấu hiệu đặc trưng nhất của biểu cảm ghê tởm và thịnh nộ."
+    "followUpQuestion": "Nếp nhăn thỏ (bunny lines) xuất hiện ở vị trí nào trên mặt?",
+    "followUpAnswer": "Xuất hiện dọc hai bên sống mũi khi co cơ LLSAN và cơ mũi."
   },
   {
     "id": "spot_18",
@@ -349,15 +349,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Chức năng vận động của nhóm cơ trong hình được mã hóa là gì?",
     "morphologicalClues": "Thường thấy rõ khi hít sâu hoặc tức giận.",
     "options": [
-      "AU39 (Nostril Compressor)",
-      "AU38 (Nostril Dilator)",
-      "AU17 (Chin Raiser)",
-      "AU12 (Smile)"
+      "AU39 ép hẹp cánh mũi",
+      "AU12 kéo góc miệng cười",
+      "AU17 đẩy nhô da vùng cằm",
+      "AU38 giãn rộng lỗ mũi"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "AU38 mở rộng lỗ mũi nhờ cơ giãn lỗ mũi trước, cơ mũi phần cánh và cơ hạ vách mũi.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "AU38 mở rộng lỗ mũi nhờ cơ giãn lỗ mũi trước, cơ mũi phần cánh và cơ hạ vách mũi."
+    "followUpQuestion": "Vì sao cánh mũi phập phồng khi bệnh nhân khó thở hoặc tức giận?",
+    "followUpAnswer": "Do hoạt động của nhóm cơ giãn lỗ mũi AU38."
   },
   {
     "id": "spot_19",
@@ -367,17 +367,17 @@ window.IMAGE_QUIZ_DATA = [
     "pageRef": "tr.80",
     "clinicalStem": "Sơ đồ hướng co thu hẹp vùng cánh mũi và ép nhẹ lỗ mũi.",
     "question": "Nhóm cơ đối kháng thực hiện động tác ép hẹp lỗ mũi như hình mang mã FACS nào?",
-    "morphologicalClues": "Chủ yếu do phần ngang của cơ mũi và cơ ép mũi nhỏ đảm nhiệm.",
+    "morphologicalClues": "Quan sát hướng mũi tên ép sát hai cánh mũi về phía đường giữa sống mũi.",
     "options": [
-      "AU38",
-      "AU5",
-      "AU39 (Nostril Compressor)",
-      "AU26"
+      "AU39 ép hẹp cánh mũi",
+      "AU5 nâng mở khe mi trên",
+      "AU38 mở rộng lỗ mũi",
+      "AU26 hạ hàm mở miệng"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "AU39 ép thu hẹp cánh mũi nhờ cơ mũi phần ngang và cơ ép mũi nhỏ.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "AU39 ép thu hẹp cánh mũi nhờ cơ mũi phần ngang và cơ ép mũi nhỏ."
+    "followUpQuestion": "Trong FACS, AU39 đối kháng trực tiếp với đơn vị hành động nào?",
+    "followUpAnswer": "Đối kháng trực tiếp với AU38 (Nostril Dilator)."
   },
   {
     "id": "spot_20",
@@ -389,15 +389,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Cấu trúc cơ vòng này là trung tâm cơ học của những động tác nào?",
     "morphologicalClues": "Chú ý sự đan xen sợi cơ quanh cả môi trên và môi dưới.",
     "options": [
-      "Nâng cung mày",
-      "Quay cổ sang bên",
-      "Mở rộng lỗ mũi",
-      "Chu môi, bĩu môi hình phễu và mím chặt môi"
+      "Nâng cung mày và nhăn trán",
+      "Chu, bĩu và mím chặt hai môi",
+      "Mở rộng hai bên cánh lỗ mũi",
+      "Hạ hàm dưới khi há miệng lớn"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Cơ vòng miệng (Orbicularis oris) tạo AU18, AU22 và AU23.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Cơ vòng miệng (Orbicularis oris) tạo AU18, AU22 và AU23."
+    "followUpQuestion": "Thao tác mím môi (AU23) sử dụng phần nào của cơ vòng miệng?",
+    "followUpAnswer": "Sử dụng các bó sợi sâu và viền môi của cơ vòng miệng."
   },
   {
     "id": "spot_21",
@@ -409,15 +409,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Đơn vị vận động nào mô tả đúng hình thái môi căng mím trong hình?",
     "morphologicalClues": "Thường xuất hiện trong cảm giác tức giận hoặc kìm nén.",
     "options": [
-      "AU23 (Lip Tightener)",
-      "AU25 (Lips Part)",
-      "AU26 (Jaw Drop)",
-      "AU12 (Smile)"
+      "AU23 siết mím chặt môi",
+      "AU25 hé mở nhẹ hai môi",
+      "AU26 thả lỏng hạ hàm dưới",
+      "AU12 kéo góc miệng cười"
     ],
     "correctIndex": 0,
     "explanation": "AU23 siết chặt viền môi bởi cơ vòng miệng và cơ cằm.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "AU23 siết chặt viền môi bởi cơ vòng miệng và cơ cằm."
+    "followUpQuestion": "Khi kết hợp AU23 với AU17, khuôn mặt thường biểu lộ sắc thái gì?",
+    "followUpAnswer": "Thường biểu lộ sự kìm nén, bực tức hoặc nghi ngờ."
   },
   {
     "id": "spot_22",
@@ -429,15 +429,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Tên cơ chính tạo nên hiệu ứng má lúm trong hình là gì?",
     "morphologicalClues": "Cơ này nằm ở lớp sâu thành bên khoang miệng.",
     "options": [
-      "Cơ thái dương",
-      "Cơ mút (Buccinator)",
-      "Cơ trán",
-      "Cơ tháp mũi"
+      "Cơ thái dương bên sọ",
+      "Bụng trán cơ chẩm–trán",
+      "Cơ mút thành bên má",
+      "Cơ tháp mũi gốc mũi"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Cơ mút (Buccinator) tạo đơn vị AU14 (Dimpler).",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Cơ mút (Buccinator) tạo đơn vị AU14 (Dimpler)."
+    "followUpQuestion": "Cơ mút nằm nông hay sâu hơn so với các cơ bám da cười thông thường?",
+    "followUpAnswer": "Nằm ở lớp sâu hơn, tạo thành thành bên khoang miệng."
   },
   {
     "id": "spot_23",
@@ -445,19 +445,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_032.jpg",
     "originalFigureCode": "Hình 5.4",
     "pageRef": "tr.99",
-    "clinicalStem": "Minh họa chuyển động đẩy nhô vùng da cằm và môi dưới lên trên.",
+    "clinicalStem": "Minh họa chuyển động đẩy nhô vùng mô mềm phía dưới môi dưới hướng lên trên.",
     "question": "Cơ nào co rút tạo nên hình thái vùng cằm và mã AU17 như trên?",
-    "morphologicalClues": "Cơ bám trực tiếp từ xương hàm dưới lên da vùng cằm.",
+    "morphologicalClues": "Bó cơ xuất phát từ mặt trước xương hàm dưới và bám tận vào lớp hạ bì vùng dưới môi.",
     "options": [
       "Cơ gò má lớn",
+      "Cơ cằm vùng dưới",
       "Cơ vòng mắt",
-      "Cơ cằm (Mentalis)",
       "Cơ nâng mi trên"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Cơ cằm (Mentalis) đẩy da cằm và môi dưới nhô lên, dễ tạo nếp sần vỏ cam.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Cơ cằm (Mentalis) đẩy da cằm và môi dưới nhô lên, dễ tạo nếp sần vỏ cam."
+    "followUpQuestion": "Tình trạng da cằm lồi lõm kiểu vỏ cam xử trí hiệu quả nhất bằng cách nào?",
+    "followUpAnswer": "Thư giãn cơ cằm bằng botulinum toxin liều nhỏ."
   },
   {
     "id": "spot_24",
@@ -469,15 +469,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Cơ được làm nổi bật trong hình là cơ chủ vận chính của đơn vị nào?",
     "morphologicalClues": "Kéo góc miệng chếch lên trên và ra ngoài.",
     "options": [
-      "AU15 (Lip Corner Depressor)",
-      "AU17 (Chin Raiser)",
-      "AU20 (Lip Stretcher)",
-      "AU12 (Lip Corner Puller)"
+      "AU15 hạ góc miệng buồn",
+      "AU17 đẩy nhô vùng da cằm",
+      "AU20 kéo ngang khóe miệng",
+      "AU12 kéo góc miệng cười"
     ],
     "correctIndex": 3,
     "explanation": "Cơ gò má lớn (Zygomaticus major) tạo chuyển động AU12 đặc trưng của nụ cười.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Cơ gò má lớn (Zygomaticus major) tạo chuyển động AU12 đặc trưng của nụ cười."
+    "followUpQuestion": "Trong cười xã giao không thật lòng, cơ nào vẫn co nhưng thiếu AU6?",
+    "followUpAnswer": "Cơ gò má lớn (AU12) vẫn kéo khóe miệng nhưng thiếu co cơ vòng mắt AU6."
   },
   {
     "id": "spot_25",
@@ -485,19 +485,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_037.jpg",
     "originalFigureCode": "Hình 6.1",
     "pageRef": "tr.114",
-    "clinicalStem": "Mô hình giải phẫu tấm cơ nông trải rộng phía trước và bên vùng cổ.",
+    "clinicalStem": "Mô hình giải phẫu tấm cơ rộng nằm nông trải dọc vùng cổ trước – bên.",
     "question": "Tên gọi của tấm cơ nông rộng này là gì?",
-    "morphologicalClues": "Khi co mạnh tạo các dải dọc rõ rệt dưới da cổ.",
+    "morphologicalClues": "Khi co mạnh, các sợi cơ kéo căng từ vùng ngực trên lên đường viền hàm tạo các dải dọc.",
     "options": [
-      "Cơ bám da cổ (Platysma)",
-      "Cơ thái dương",
-      "Cơ chân bướm trong",
-      "Cơ mũi"
+      "Cơ chân bướm bên trong",
+      "Cơ thái dương bên sọ",
+      "Cơ bám da cổ nông",
+      "Cơ mũi vùng sống mũi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Platysma nối liền vùng ngực trên với đường viền hàm dưới.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Platysma nối liền vùng ngực trên với đường viền hàm dưới."
+    "followUpQuestion": "Giải phẫu dải xơ dọc vùng cổ khi lớn tuổi liên quan đến cơ nào?",
+    "followUpAnswer": "Liên quan đến tăng trương lực và co kéo bờ trong cơ bám da cổ (Platysma)."
   },
   {
     "id": "spot_26",
@@ -509,15 +509,15 @@ window.IMAGE_QUIZ_DATA = [
     "question": "Cơ nhai này khi hoạt động mạnh tạo đơn vị vận động nào?",
     "morphologicalClues": "Đích tiêm thẩm mỹ quen thuộc khi muốn làm thon gọn góc hàm.",
     "options": [
-      "AU12",
-      "AU31 (Jaw Clencher)",
-      "AU5",
-      "AU1"
+      "AU31 nghiến chặt hàm",
+      "AU12 tạo nụ cười",
+      "AU5 mở to hai mắt",
+      "AU1 nâng đầu mày"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Cơ cắn (Masseter) tạo lực nghiến hàm mạnh (AU31).",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Cơ cắn (Masseter) tạo lực nghiến hàm mạnh (AU31)."
+    "followUpQuestion": "Làm thon gọn góc hàm vuông bằng botulinum toxin tác động vào cơ nào?",
+    "followUpAnswer": "Tác động vào cơ cắn (Masseter) nhằm giảm phì đại cơ."
   },
   {
     "id": "spot_27",
@@ -527,17 +527,17 @@ window.IMAGE_QUIZ_DATA = [
     "pageRef": "tr.128",
     "clinicalStem": "Hình cắt lớp giải phẫu các tầng mô mềm vùng mặt đánh số từ 1 đến 9.",
     "question": "Cấu trúc đánh số (8) chạy dọc từ nền xương xuyên lên giữ mô mềm gọi là gì?",
-    "morphologicalClues": "Đọc kỹ vai trò neo giữ chống chảy xệ và phân tách các khoang mỡ.",
+    "morphologicalClues": "Cấu trúc xơ thẳng đứng xuyên qua các tầng mô từ màng xương lên nâng đỡ lớp da.",
     "options": [
-      "Tuyến nước bọt",
-      "Động mạch cảnh",
-      "Dây chằng giữ mặt (Retaining ligaments)",
-      "Sụn vách mũi"
+      "Tuyến nước bọt mang tai",
+      "Động mạch cảnh ngoài",
+      "Sụn vách ngăn mũi",
+      "Dây chằng giữ mô mặt"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Dây chằng giữ mặt (số 8) neo giữ da/SMAS vào nền xương cố định.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Dây chằng giữ mặt (số 8) neo giữ da/SMAS vào nền xương cố định."
+    "followUpQuestion": "Khi dây chằng giữ mặt lỏng lẻo theo tuổi, hiện tượng gì xảy ra?",
+    "followUpAnswer": "Các khoang mỡ bị sa trễ và hằn sâu các rãnh nếp cố định như rãnh mũi–má."
   },
   {
     "id": "spot_28",
@@ -545,19 +545,19 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_043.jpg",
     "originalFigureCode": "Hình 7.2",
     "pageRef": "tr.129",
-    "clinicalStem": "Bản đồ các khoang mỡ dưới da được tô màu phân biệt trên toàn khuôn mặt.",
+    "clinicalStem": "Bản đồ các ngăn mỡ vùng mặt được tô màu phân tách trên mô hình giải phẫu.",
     "question": "Lớp mỡ được minh họa trong hình nằm ở vị trí giải phẫu nào?",
-    "morphologicalClues": "Quan sát vị trí nông ngay bên dưới da mặt.",
+    "morphologicalClues": "Các ngăn mỡ này nằm ngay bên dưới lớp da, phía trên lớp SMAS và cơ bám da mặt.",
     "options": [
-      "Trong ổ khớp hàm",
-      "Bên trong hộp sọ",
-      "Sau cơ thái dương",
-      "Khoang mỡ dưới da nông (Subcutaneous fat compartments)"
+      "Khoang mỡ sâu dưới cơ",
+      "Khoang mỡ dưới da tầng nông",
+      "Lớp cân cơ thái dương sâu",
+      "Đệm mỡ má sâu bên trong"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Đây là các khoang mỡ nông dưới da ngăn cách nhau bởi vách xơ.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Đây là các khoang mỡ nông dưới da ngăn cách nhau bởi vách xơ."
+    "followUpQuestion": "Vì sao lão hóa làm gương mặt chia thành từng múi mỡ rõ rệt?",
+    "followUpAnswer": "Do các khoang mỡ teo không đều trong khi vách xơ và dây chằng vẫn giữ chặt."
   },
   {
     "id": "spot_29",
@@ -567,17 +567,17 @@ window.IMAGE_QUIZ_DATA = [
     "pageRef": "tr.136",
     "clinicalStem": "Phân tích giải phẫu cơ và ảnh khuôn mặt của một biểu cảm tích cực.",
     "question": "Biểu cảm trong hình là kết quả phối hợp của tổ hợp FACS chuẩn nào?",
-    "morphologicalClues": "Có nâng gò má nheo đuôi mắt kết hợp kéo khóe miệng lên trên và hé nhẹ môi.",
+    "morphologicalClues": "Có sự phối hợp đồng thời giữa nâng gò má tạo nếp đuôi mắt, kéo góc miệng lên và hé nhẹ môi.",
     "options": [
-      "AU6 + AU12 + AU25 (Smile)",
-      "AU1 + AU4 + AU15 (Sadness)",
-      "AU4 + AU5 + AU23 + AU38 (Anger)",
-      "AU1 + AU2 + AU5 + AU26 (Surprise)"
+      "AU6 + AU12 + AU25 cười thật",
+      "AU1 + AU4 + AU15 buồn bã",
+      "AU4 + AU5 + AU23 giận dữ",
+      "AU1 + AU2 + AU5 ngạc nhiên"
     ],
     "correctIndex": 0,
     "explanation": "Nụ cười chân thành (Duchenne Smile) phối hợp AU6 + AU12 + AU25.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Nụ cười chân thành (Duchenne Smile) phối hợp AU6 + AU12 + AU25."
+    "followUpQuestion": "Dấu hiệu quyết định nụ cười Duchenne chân thành nằm ở vùng nào?",
+    "followUpAnswer": "Nằm ở vùng đuôi mắt và gò má do co cơ vòng mắt AU6."
   },
   {
     "id": "spot_30",
@@ -585,18 +585,18 @@ window.IMAGE_QUIZ_DATA = [
     "imageFile": "img_050.jpg",
     "originalFigureCode": "Hình 8.2",
     "pageRef": "tr.170",
-    "clinicalStem": "Phân tích giải phẫu một biểu cảm tiêu cực có nhăn sống mũi rõ rệt.",
+    "clinicalStem": "Phân tích giải phẫu một biểu cảm tiêu cực đặc trưng vùng trung tâm khuôn mặt.",
     "question": "Tổ hợp cơ đang co mạnh nhất trong hình thuộc biểu cảm cốt lõi nào?",
-    "morphologicalClues": "Quan sát rõ vùng gốc mũi, rãnh mũi–má và môi trên.",
+    "morphologicalClues": "Quan sát co thắt rõ ở gốc mũi, nâng môi trên và đẩy nhẹ vùng cằm.",
     "options": [
-      "Ngạc nhiên nhẹ",
-      "Ghê tởm (Disgust)",
-      "Khinh bỉ lệch bên",
-      "Cười chân thành"
+      "Biểu cảm ngạc nhiên nhẹ",
+      "Biểu cảm khinh bỉ lệch",
+      "Biểu cảm ghê tởm mạnh",
+      "Biểu cảm cười chân thành"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Biểu cảm ghê tởm (Disgust) nổi bật bởi AU4+6+9+11+15+17 với nếp nhăn mũi AU9 rõ nét.",
-    "followUpQuestion": "Trong thực hành thẩm mỹ hoặc phân tích biểu cảm, chi tiết giải phẫu này nhắc nhở điều gì?",
-    "followUpAnswer": "Biểu cảm ghê tởm (Disgust) nổi bật bởi AU4+6+9+11+15+17 với nếp nhăn mũi AU9 rõ nét."
+    "followUpQuestion": "Đơn vị FACS đặc trưng nhất phân biệt ghê tởm với buồn bã là gì?",
+    "followUpAnswer": "Là đơn vị AU9 (nhăn sống mũi do cơ LLSAN)."
   }
 ];

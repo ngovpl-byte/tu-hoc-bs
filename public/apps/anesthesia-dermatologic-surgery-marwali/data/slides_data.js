@@ -37,11 +37,11 @@ window.SLIDES_DATA = [
           "Lidocaine",
           "4,5 mg/kg (max 300 mg)",
           "7 mg/kg (max 500 mg)",
-          "60–180 phút"
+          "60–120 phút"
         ],
         [
           "Mepivacaine",
-          "4,5–5 mg/kg (max 300 mg)",
+          "4,5 mg/kg (max 300 mg)",
           "7 mg/kg (max 500 mg)",
           "90–180 phút"
         ],
@@ -49,20 +49,20 @@ window.SLIDES_DATA = [
           "Prilocaine",
           "6 mg/kg (max 400 mg)",
           "8 mg/kg (max 600 mg)",
-          "90–180 phút"
+          "60–120 phút"
         ],
         [
           "Bupivacaine",
-          "2–2,5 mg/kg (max 175 mg)",
+          "2 mg/kg (max 175 mg)",
           "3 mg/kg (max 225 mg)",
-          "4–8 giờ"
+          "180–360 phút"
         ]
       ]
     },
     "pearl": "Mô viêm toan hóa (pH thấp) làm tăng dạng ion hóa (BH+) khó thấm qua màng tế bào thần kinh nên tiêm tê trực tiếp vào ổ viêm kém hiệu quả.",
     "imageFile": "",
     "imageCaption": "",
-    "speakerNotes": "Nắm chắc liều tối đa theo cân nặng và cơ chế pKa."
+    "speakerNotes": "Nắm chắc liều tối đa theo cân nặng, cơ chế pKa và phác đồ ASRA giải độc LAST bằng Intralipid 20%: bolus 1,5 mL/kg trong 1 phút, truyền duy trì 0,25 mL/kg/phút (tối đa ~10–12 mL/kg/30 phút)."
   },
   {
     "chapter": "1",
@@ -75,7 +75,7 @@ window.SLIDES_DATA = [
       "pKa càng gần pH sinh lý (7,4) thì khởi phát tê càng nhanh."
     ],
     "table": null,
-    "pearl": "Độ mạnh phụ thuộc độ tan lipid; thời gian tác dụng phụ thuộc tỷ lệ gắn kết protein màng.",
+    "pearl": "Độ mạnh phụ thuộc độ tan lipid; thời gian tác dụng phụ thuộc gắn kết protein màng. Khi xảy ra LAST nặng, truyền cấp cứu Intralipid 20% (bolus 1,5 mL/kg + duy trì 0,25 mL/kg/phút).",
     "imageFile": "img_001.jpg",
     "imageCaption": "Cấu trúc hóa học ba thành phần của thuốc gây tê tại chỗ",
     "speakerNotes": "Minh họa cấu trúc phân tử ester và amide."
@@ -174,8 +174,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đánh lạc hướng cơ học bằng rung nhẹ hoặc véo da cạnh điểm tiêm giúp giảm cảm nhận đau sắc.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Kỹ thuật một mũi kim mở rộng dần vòng gây tê",
+    "imageFile": "img_002.jpg",
+    "imageCaption": "Chuỗi thao tác kỹ thuật một mũi kim: mở rộng vòng gây tê có hệ thống bằng cách đưa kim từ vùng da đã vô cảm tiến dần quanh tổn thương.",
     "speakerNotes": "Giảm đau cho bệnh nhân ngay từ bước gây tê đầu tiên."
   },
   {
@@ -190,8 +190,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nên áp dụng field block khi sinh thiết hoặc xử lý áp-xe nơi môi trường mô viêm làm giảm hiệu lực thuốc tê.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Nguyên lý gây tê bao vây trường mổ quanh tổn thương",
+    "imageFile": "img_005.jpg",
+    "imageCaption": "Gây tê bao vây trường mổ quanh nang mềm 2 cm ở cổ: (A) tạo sẩn khởi đầu, (B–D) đưa kim bao quanh tổn thương mà không đâm vào lõi nang.",
     "speakerNotes": "Không làm biến dạng ranh giới khối u khi phẫu thuật."
   },
   {
@@ -206,8 +206,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Đâm kim từ ngoài ranh giới sang đường giữa giúp giảm số lần xuyên da trên đầu mũi.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Gây tê vùng mũi cho ca tạo hình vạt da hai thùy",
+    "imageFile": "img_007.jpg",
+    "imageCaption": "Gây tê vùng mũi chuẩn bị tạo hình vạt hai thùy: (A) thiết kế vạt kèm các điểm tiêm phong bế đánh dấu X và (B) hình ảnh thiết kế vạt trước tiêm.",
     "speakerNotes": "Minh họa ca lâm sàng phẫu thuật tạo hình mũi."
   },
   {
@@ -222,8 +222,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Gây tê dưới ổ mắt đường trong miệng (ngách tiền đình) thường ít đau hơn đường xuyên da ngoài mặt.",
-    "imageFile": "img_002.jpg",
-    "imageCaption": "Phân bố cảm giác V1, V2, V3 và 5 điểm mốc phong bế vùng mặt",
+    "imageFile": "img_008.jpg",
+    "imageCaption": "Bản đồ phân bố cảm giác vùng mặt theo V1, V2, V3 và 5 mốc giải phẫu: (1) trên ổ mắt, (2) trên ròng rọc, (3) gò má-thái dương, (4) dưới ổ mắt, (5) lỗ cằm.",
     "speakerNotes": "Bản đồ mốc giải phẫu cốt lõi của phẫu thuật da vùng mặt."
   },
   {
@@ -238,8 +238,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Epinephrine rất hữu ích ở da đầu để kiểm soát chảy máu nhưng cần hút kiểm tra trước khi bơm.",
-    "imageFile": "img_003.jpg",
-    "imageCaption": "Kỹ thuật phong bế cảm giác da đầu trước và đỉnh đầu",
+    "imageFile": "img_011.jpg",
+    "imageCaption": "Kỹ thuật phong bế vòng da đầu theo từng vùng (trước, đỉnh, sau hoặc toàn bộ da đầu) phục vụ phẫu thuật cắt u lớn hoặc cấy tóc.",
     "speakerNotes": "Mặt phẳng tiêm chuẩn trên cân sọ."
   },
   {
@@ -254,8 +254,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Gây tê cổ tay và vòng ngón giúp tránh hoàn toàn mũi tiêm đau buốt vào lòng bàn tay.",
-    "imageFile": "img_004.jpg",
-    "imageCaption": "Mốc giải phẫu phong bế dây thần kinh giữa và dây thần kinh trụ",
+    "imageFile": "img_013.jpg",
+    "imageCaption": "Vị trí đâm kim phong bế dây thần kinh giữa và dây thần kinh trụ tại nếp gấp cổ tay.",
     "speakerNotes": "An toàn thần kinh khi phong bế chi trên."
   },
   {
@@ -270,8 +270,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn dùng thể tích thuốc vừa phải (1–2 mL mỗi bên gốc ngón) để tránh tăng áp lực khoang hẹp.",
-    "imageFile": "img_005.jpg",
-    "imageCaption": "Vị trí tiêm dưới da gây tê vòng ngón tay",
+    "imageFile": "img_014.jpg",
+    "imageCaption": "Kỹ thuật phong bế vòng ngón tay: hai điểm tiêm dưới da ở hai bên gốc ngón.",
     "speakerNotes": "Kỹ thuật chuẩn cho tiểu phẫu móng và khối u ngón tay."
   },
   {
@@ -325,8 +325,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Dừng truyền khi da đạt độ căng chắc và tái trắng đều; tránh truyền quá nhanh gây đau căng tức.",
-    "imageFile": "img_008.jpg",
-    "imageCaption": "Bơm cơ học tốc độ biến đổi và ống thông thấm đa cổng",
+    "imageFile": "img_019.jpg",
+    "imageCaption": "Bơm cơ học tốc độ biến đổi kết nối ống thông thấm đa cổng giúp phân bố đều dung dịch tumescent trên diện tích lớn.",
     "speakerNotes": "Chuẩn hóa thiết bị giúp thao tác nhanh và êm ái hơn."
   },
   {
@@ -341,8 +341,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Luôn tính liều bằng cân nặng thực tế và ghi rõ nồng độ thuốc tê trên thân bơm tiêm trước khi dùng cho bệnh nhi.",
-    "imageFile": "img_018.jpg",
-    "imageCaption": "Nồng độ bupivacaine tự do và AAG ở trẻ sơ sinh dưới 6 tháng tuổi",
+    "imageFile": "img_022.jpg",
+    "imageCaption": "Biểu đồ nồng độ bupivacaine tự do và protein huyết thanh AAG ở trẻ dưới 6 tháng tuổi: AAG thấp làm tăng nồng độ thuốc tê tự do trong máu.",
     "speakerNotes": "Nhấn mạnh rủi ro ngộ độc ở trẻ sơ sinh và nhũ nhi."
   },
   {
@@ -390,7 +390,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Bệnh nhân luôn đáp ứng có mục đích với lời nói và tự bảo vệ đường thở trong an thần mức độ vừa.",
     "imageFile": "img_029.jpg",
-    "imageCaption": "Phân loại tình trạng thể chất ASA dùng đánh giá nguy cơ trước an thần",
+    "imageCaption": "Mẫu phiếu xác nhận tình trạng sức khỏe và phân loại nguy cơ tiền phẫu do bác sĩ điều trị chính điền trước khi thực hiện an thần ngoại trú.",
     "speakerNotes": "Sàng lọc cẩn thận giúp ngăn ngừa biến chứng hô hấp và tim mạch."
   },
   {

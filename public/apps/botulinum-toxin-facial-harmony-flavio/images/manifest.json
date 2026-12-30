@@ -61,7 +61,7 @@
     "height": 368,
     "chapter": "3",
     "figureCode": "Hình 3.2",
-    "caption": "Định vị nguồn sáng đơn chiếu ngang vuông góc mặt phẳng trước khuôn mặt khi chụp góc nghiêng."
+    "caption": "Ảnh chụp chính diện chuẩn hóa so sánh khuôn mặt ở tư thế nghỉ (trái) và khi hé mở nhẹ môi (phải)."
   },
   {
     "file": "img_050.jpg",
@@ -93,7 +93,7 @@
     "height": 263,
     "chapter": "4",
     "figureCode": "Hình 4.2",
-    "caption": "So sánh độ lộ răng hài hòa khi nghỉ ngơi (a) và tình trạng lộ răng dưới mất cân đối (b)."
+    "caption": "Ảnh cận cảnh (a) đánh giá độ lộ răng cửa trên khi môi ở trạng thái nghỉ ngơi."
   },
   {
     "file": "img_087.jpg",
@@ -120,36 +120,20 @@
     "caption": "Bản đồ giải phẫu các cơ biểu cảm 1/3 trên khuôn mặt: cơ chẩm – trán, cơ vòng mắt và nhóm cơ cau mày."
   },
   {
-    "file": "img_095.jpg",
-    "width": 187,
-    "height": 126,
-    "chapter": "5",
-    "figureCode": "Hình 5.2",
-    "caption": "Chiến lược đánh dấu các điểm tiêm chuẩn cho nhóm cơ 1/3 trên khuôn mặt đảm bảo hài hòa cung mày."
-  },
-  {
-    "file": "img_104.jpg",
-    "width": 1058,
-    "height": 1025,
-    "chapter": "6",
-    "figureCode": "Hình 6.1",
-    "caption": "Thông số giải phẫu và vị trí tiêm cơ nâng môi trên – cánh mũi (LLSAN) ngay cạnh nền cánh mũi."
-  },
-  {
     "file": "img_105.jpg",
     "width": 400,
     "height": 491,
-    "chapter": "6",
-    "figureCode": "Hình 6.2",
-    "caption": "Xác định bờ trước cơ cắn bằng động tác cắn – thả và đo ra ngoài 15 mm để định vị điểm bám cơ gò má lớn."
+    "chapter": "5",
+    "figureCode": "Hình 5.2",
+    "caption": "Đánh dấu điểm tiêm nhóm cơ gian mày (cơ mảnh khảnh và cơ cau mày) khi bệnh nhân nhăn mày tối đa."
   },
   {
     "file": "img_120.jpg",
     "width": 974,
     "height": 667,
-    "chapter": "7",
-    "figureCode": "Hình 7.1",
-    "caption": "Phẫu tích xác tươi vùng bên mặt bộc lộ cơ cắn và tương quan với cơ gò má lớn – tuyến mang tai."
+    "chapter": "6",
+    "figureCode": "Hình 6.2",
+    "caption": "Định vị và đánh dấu cơ nâng môi trên – cánh mũi (LLSAN) cạnh nền cánh mũi."
   },
   {
     "file": "img_135.jpg",
@@ -157,7 +141,7 @@
     "height": 633,
     "chapter": "8",
     "figureCode": "Hình 8.1",
-    "caption": "Phân tách ranh giới cơ cằm và hai cơ hạ môi dưới tạo vùng tam giác an toàn ở đường giữa cằm."
+    "caption": "Đánh dấu điểm tiêm cơ hạ góc miệng (DAO) một bên nhằm điều chỉnh bất đối xứng khóe miệng."
   },
   {
     "file": "img_190.jpg",
@@ -165,7 +149,7 @@
     "height": 588,
     "chapter": "9",
     "figureCode": "Hình 9.1",
-    "caption": "Trường hợp 1: đánh dấu toàn bộ bề rộng cơ chẩm – trán giúp xóa nhăn ngang trán mà vẫn bảo tồn dáng cung mày."
+    "caption": "Trường hợp 1 (c): khuôn mặt hài hòa sau điều trị xóa nhăn trán mà vẫn bảo tồn dáng cung mày tự nhiên."
   },
   {
     "file": "img_197.jpg",
@@ -197,7 +181,7 @@
     "height": 271,
     "chapter": "9",
     "figureCode": "Hình 9.5",
-    "caption": "Cải thiện nụ cười hở lợi tự nhiên sau tiêm BTX-A vào nhóm cơ nâng môi trên và cơ mũi."
+    "caption": "Ảnh cận cảnh (c) đánh giá mức độ lộ lợi vùng răng cửa trên khi cười ở bệnh nhân cười hở lợi."
   },
   {
     "file": "img_208.jpg",
@@ -205,7 +189,7 @@
     "height": 419,
     "chapter": "10",
     "figureCode": "Hình 10.1",
-    "caption": "Trường hợp 7: khuôn mặt có tầng ba dưới rộng rõ rệt do phì đại cơ cắn trước điều trị."
+    "caption": "Trường hợp 7: so sánh tầng ba dưới khuôn mặt trước (c) và sau điều trị (d) phì đại cơ cắn bằng BTX-A."
   },
   {
     "file": "img_210.jpg",
@@ -226,10 +210,10 @@
   {
     "file": "img_214.jpg",
     "width": 842,
-    "height": 957,
+    "height": 915,
     "chapter": "10",
     "figureCode": "Hình 10.4",
-    "caption": "Trường hợp 8: kết quả hài hòa khuôn mặt và nụ cười khi kết hợp BTX cơ cắn với phục hình thẩm mỹ nha khoa."
+    "caption": "Trường hợp 8: cải thiện hài hòa đường nét khuôn mặt trước (a, c) và sau (b, d) khi kết hợp BTX cơ cắn với phục hình thẩm mỹ."
   },
   {
     "file": "img_215.jpg",
@@ -237,7 +221,7 @@
     "height": 480,
     "chapter": "10",
     "figureCode": "Hình 10.5",
-    "caption": "Trường hợp 9: sử dụng hai hình chữ nhật khung đồng tử đánh giá bất đối xứng khóe miệng và hành lang má."
+    "caption": "Trường hợp 9 (a): đánh giá bất đối xứng khóe miệng và hành lang má khi cười trước điều trị."
   },
   {
     "file": "img_220.jpg",
@@ -245,7 +229,7 @@
     "height": 559,
     "chapter": "10",
     "figureCode": "Hình 10.6",
-    "caption": "Phân biệt lớp nông – sâu khi đánh dấu tiêm cơ gò má lớn (nông) và cơ nâng góc miệng (sâu)."
+    "caption": "Hình ảnh lâm sàng (h) ghi nhận nụ cười hài hòa, cân đối khóe miệng sau điều trị."
   },
   {
     "file": "img_225.jpg",
@@ -258,7 +242,7 @@
   {
     "file": "img_226.jpg",
     "width": 849,
-    "height": 947,
+    "height": 905,
     "chapter": "11",
     "figureCode": "Hình 11.2",
     "caption": "Trường hợp 12: điều chỉnh bất đối xứng môi dưới bằng tiêm BTX-A bất đối xứng vào dải cơ platysma."
@@ -277,6 +261,6 @@
     "height": 439,
     "chapter": "11",
     "figureCode": "Hình 11.4",
-    "caption": "Cải thiện rõ rệt các dải cơ platysma vùng cổ trước và sau điều trị bằng BTX-A."
+    "caption": "Ảnh (a) chụp tư thế ngẩng cổ bộc lộ rõ các dải cơ platysma vùng cổ trước điều trị."
   }
 ]

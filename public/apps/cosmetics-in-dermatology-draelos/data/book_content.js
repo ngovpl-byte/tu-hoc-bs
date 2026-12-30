@@ -24,13 +24,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_001.jpg",
-            "width": 571,
-            "height": 156,
+            "file": "img_019.jpg",
+            "width": 522,
+            "height": 351,
             "figureCode": "Hình 1.1",
-            "caption": "Mô hình cấu trúc gạch – vữa của lớp sừng và cơ chế làm sạch dịu nhẹ của chất hoạt động bề mặt.",
-            "chapter": "1",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Bánh tẩy rửa tổng hợp (syndet bar) dịu nhẹ ít gây kích ứng và bảo vệ hàng rào lớp sừng."
           }
         ]
       },
@@ -75,16 +73,6 @@ window.BOOK_CHAPTERS = [
                 "Bôi tối toàn mặt lượng hạt đậu, kết hợp dưỡng ẩm không sinh nhân mụn"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_002.jpg",
-            "width": 808,
-            "height": 597,
-            "figureCode": "Hình 1.2",
-            "caption": "Phân loại sữa rửa mặt và hoạt chất không kê đơn trong chăm sóc da mụn.",
-            "chapter": "1",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
           }
         ]
       },
@@ -132,16 +120,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Tránh tuyệt đối các sản phẩm có hương liệu mạnh, cồn khô, camphor, menthol, witch hazel và máy rửa mặt chà xát cơ học."
-          },
-          {
-            "type": "image",
-            "file": "img_024.jpg",
-            "width": 457,
-            "height": 665,
-            "figureCode": "Hình 2.1",
-            "caption": "Nguyên tắc tối giản chu trình chăm sóc làm dịu hàng rào da trong trứng cá đỏ.",
-            "chapter": "2",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
           }
         ]
       },
@@ -186,16 +164,6 @@ window.BOOK_CHAPTERS = [
                 "Lấp đầy khe hở giữa các tế bào sừng đang bong tróc giúp da mềm mịn"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_025.jpg",
-            "width": 1056,
-            "height": 386,
-            "figureCode": "Hình 2.2",
-            "caption": "Cơ chế phối hợp chất khóa ẩm, chất hút ẩm và chất làm mềm trong phục hồi hàng rào da.",
-            "chapter": "2",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
           }
         ]
       },
@@ -246,13 +214,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_047.jpg",
-            "width": 708,
-            "height": 372,
+            "file": "img_024.jpg",
+            "width": 457,
+            "height": 665,
             "figureCode": "Hình 3.1",
-            "caption": "So sánh đặc điểm mô học của da lão hóa nội sinh và da tổn thương do ánh nắng.",
-            "chapter": "3",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Tinh chất tái tạo bề mặt và phục hồi da chứa phức hợp hoạt chất chống lão hóa."
           }
         ]
       },
@@ -305,13 +271,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_048.jpg",
-            "width": 457,
-            "height": 665,
+            "file": "img_025.jpg",
+            "width": 1056,
+            "height": 386,
             "figureCode": "Hình 3.2",
-            "caption": "Cơ chế tác động hiệp đồng của Retinoid, Vitamin C và Niacinamide trong chống lão hóa.",
-            "chapter": "3",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Cơ chế chống oxy hóa của flavonoid: ổn định gốc phenoxyl bằng liên kết hydro (A) và tạo cấu trúc quinone bền vững (B)."
           }
         ]
       },
@@ -362,13 +326,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_070.jpg",
-            "width": 522,
-            "height": 351,
+            "file": "img_020.jpg",
+            "width": 457,
+            "height": 608,
             "figureCode": "Hình 4.1",
-            "caption": "Ứng dụng bánh xe màu sắc trong che khuyết điểm đỏ da, bầm tím và tăng sắc tố.",
-            "chapter": "4",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Kem nền dạng lỏng tích hợp chống nắng SPF 16 giúp che phủ khuyết điểm và bảo vệ da."
           }
         ]
       },
@@ -413,16 +375,6 @@ window.BOOK_CHAPTERS = [
                 "An toàn sử dụng lâu dài hàng ngày"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_071.jpg",
-            "width": 522,
-            "height": 350,
-            "figureCode": "Hình 4.2",
-            "caption": "Các điểm tác động lên quá trình tổng hợp và vận chuyển melanin của hoạt chất làm sáng OTC.",
-            "chapter": "4",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
           }
         ]
       },
@@ -477,9 +429,7 @@ window.BOOK_CHAPTERS = [
             "width": 522,
             "height": 351,
             "figureCode": "Hình 5.1",
-            "caption": "Độ xuyên sâu vào các lớp da của tia UVB, UVA và ánh sáng khả kiến.",
-            "chapter": "5",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Chai kem chống nắng phổ rộng chứa màng lọc hữu cơ Avobenzone 2,0% và Octocrylene."
           }
         ]
       },
@@ -529,16 +479,6 @@ window.BOOK_CHAPTERS = [
                 "Bắt buộc có trong kem chống nắng cho người bị nám và da sẫm màu"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_094.jpg",
-            "width": 523,
-            "height": 351,
-            "figureCode": "Hình 5.2",
-            "caption": "Phổ hấp thu của các màng lọc vô cơ, hữu cơ và oxit sắt.",
-            "chapter": "5",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
           }
         ]
       },
@@ -589,13 +529,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_116.jpg",
-            "width": 520,
-            "height": 360,
+            "file": "img_047.jpg",
+            "width": 708,
+            "height": 372,
             "figureCode": "Hình 6.1",
-            "caption": "Cấu trúc giải phẫu đặc biệt của môi và chăm sóc phòng ngừa viêm môi ánh nắng.",
-            "chapter": "6",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Giải phẫu bề mặt môi với đường viền môi (vermillion border) và nhân trung (philtrum)."
           }
         ]
       },
@@ -643,13 +581,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_117.jpg",
-            "width": 507,
-            "height": 350,
+            "file": "img_048.jpg",
+            "width": 457,
+            "height": 665,
             "figureCode": "Hình 6.2",
-            "caption": "Các vị trí hay gặp viêm da tiếp xúc dị ứng quanh mắt do mỹ phẩm và thói quen chạm tay.",
-            "chapter": "6",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Son môi sắc tố đỏ dạng thỏi cổ điển giúp tạo màu và bảo vệ bề mặt môi."
           }
         ]
       },
@@ -670,6 +606,38 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Khi khám bệnh nhân bị chàm ngứa đỏ hai mí mắt trên kéo dài, ngoài hỏi về kem mắt và phấn mắt, luôn hỏi về sơn móng tay và thuốc nhỏ mắt vì dị nguyên từ ngón tay thường truyền lên mí mắt."
+          },
+          {
+            "type": "image",
+            "file": "img_094.jpg",
+            "width": 523,
+            "height": 351,
+            "figureCode": "Hình 6.3",
+            "caption": "Hiện tượng đổ mồ hôi/kết tinh sáp trên bề mặt thỏi son môi do biến động nhiệt độ bảo quản."
+          },
+          {
+            "type": "image",
+            "file": "img_070.jpg",
+            "width": 522,
+            "height": 351,
+            "figureCode": "Hình 6.4",
+            "caption": "Kỹ thuật kẻ viền mi mắt trên bằng bút kẻ mắt dọc theo bờ hàng lông mi."
+          },
+          {
+            "type": "image",
+            "file": "img_071.jpg",
+            "width": 522,
+            "height": 350,
+            "figureCode": "Hình 6.5",
+            "caption": "Hộp phấn mắt dạng nén kèm cọ tán trang điểm vùng mí mắt."
+          },
+          {
+            "type": "image",
+            "file": "img_074.jpg",
+            "width": 523,
+            "height": 349,
+            "figureCode": "Hình 6.6",
+            "caption": "Bộ lông mi giả gắn mi mắt giúp tăng độ dày và chiều dài hàng mi."
           }
         ]
       }
@@ -697,16 +665,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Sản phẩm ghi 'Unscented' (Không mùi) thường vẫn chứa hương liệu che lấp (masking fragrance) để át mùi hóa chất nền; người có cơ địa dị ứng cần tìm đúng nhãn 'Fragrance-free' (Không chứa hương liệu)."
-          },
-          {
-            "type": "image",
-            "file": "img_139.jpg",
-            "width": 507,
-            "height": 301,
-            "figureCode": "Hình 7.1",
-            "caption": "Phân biệt các nhãn công bố thành phần mỹ phẩm thường gây hiểu nhầm cho người tiêu dùng.",
-            "chapter": "7",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
           }
         ]
       },
@@ -756,16 +714,6 @@ window.BOOK_CHAPTERS = [
                 "Thường dùng thay thế paraben ở nồng độ ≤ 1%"
               ]
             ]
-          },
-          {
-            "type": "image",
-            "file": "img_140.jpg",
-            "width": 520,
-            "height": 346,
-            "figureCode": "Hình 7.2",
-            "caption": "So sánh tỷ lệ gây phản ứng quá mẫn của các nhóm chất bảo quản phổ biến.",
-            "chapter": "7",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
           }
         ]
       },
@@ -816,13 +764,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_162.jpg",
-            "width": 1017,
-            "height": 643,
+            "file": "img_002.jpg",
+            "width": 808,
+            "height": 597,
             "figureCode": "Hình 8.1",
-            "caption": "Quy trình bảo vệ và phục hồi hàng rào lipid bàn tay cho nhân viên y tế.",
-            "chapter": "8",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Cấu trúc giải phẫu tuyến mồ hôi ngoại tiết (eccrine), tuyến đầu tiết (apocrine) và nang lông trong lớp bì."
           }
         ]
       },
@@ -870,13 +816,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_163.jpg",
-            "width": 522,
-            "height": 649,
+            "file": "img_096.jpg",
+            "width": 523,
+            "height": 394,
             "figureCode": "Hình 8.2",
-            "caption": "Cơ chế tạo nút tuyến mồ hôi của muối nhôm trong sản phẩm ngăn tiết mồ hôi.",
-            "chapter": "8",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Bông tắm lưới dùng kết hợp sữa tắm để làm sạch và tẩy tế bào chết cơ học vùng da cơ thể."
           }
         ]
       },
@@ -897,6 +841,22 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Sản phẩm làm nâu da chứa DHA hoàn toàn không chống được tia UV; bệnh nhân vẫn phải thoa kem chống nắng phổ rộng bình thường khi ra ngoài."
+          },
+          {
+            "type": "image",
+            "file": "img_107.jpg",
+            "width": 522,
+            "height": 449,
+            "figureCode": "Hình 8.3",
+            "caption": "Bản đồ phân bố vùng tích tụ mỡ và cellulite điển hình ở mặt trước, mặt bên và mặt sau cơ thể nữ giới."
+          },
+          {
+            "type": "image",
+            "file": "img_108.jpg",
+            "width": 658,
+            "height": 536,
+            "figureCode": "Hình 8.4",
+            "caption": "Cấu trúc mô học cellulite: tiểu thùy mỡ phì đại bị chèn ép bởi vách xơ (fibrous septae) gây lõm bề mặt da."
           }
         ]
       }
@@ -927,13 +887,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_185.jpg",
-            "width": 520,
-            "height": 389,
+            "file": "img_110.jpg",
+            "width": 496,
+            "height": 326,
             "figureCode": "Hình 9.1",
-            "caption": "Cấu trúc lớp biểu bì xếp ngói của sợi tóc lành mạnh và sợi tóc hư tổn do hóa chất.",
-            "chapter": "9",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Ảnh kính hiển vi điện tử quét (SEM) lớp biểu bì (cuticle) xếp ngói bảo vệ thân sợi tóc."
           }
         ]
       },
@@ -981,13 +939,11 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "image",
-            "file": "img_186.jpg",
-            "width": 522,
-            "height": 388,
+            "file": "img_116.jpg",
+            "width": 520,
+            "height": 360,
             "figureCode": "Hình 9.2",
-            "caption": "Biểu hiện viêm da tiếp xúc dị ứng vùng rìa trán – vành tai do chất nhuộm PPD.",
-            "chapter": "9",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Ảnh SEM cho thấy một vảy biểu bì tóc bị bong tróc khỏi thân tóc do hư tổn cơ – hóa học."
           }
         ]
       },
@@ -1008,6 +964,94 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Người đã từng dị ứng thuốc nhuộm PPD phải tránh cả các hình xăm henna đen tạm thời (black henna) vì thường pha trộn hàm lượng PPD rất cao gây sẹo bỏng hóa chất."
+          },
+          {
+            "type": "image",
+            "file": "img_117.jpg",
+            "width": 507,
+            "height": 350,
+            "figureCode": "Hình 9.3",
+            "caption": "Ảnh SEM thân tóc thắt nút (trichonodosis) kèm bong tróc vảy biểu bì (A) tại vùng uốn cong."
+          },
+          {
+            "type": "image",
+            "file": "img_139.jpg",
+            "width": 507,
+            "height": 301,
+            "figureCode": "Hình 9.4",
+            "caption": "Máy sấy tóc cầm tay dùng nhiệt đối lưu để làm khô và tạo kiểu tóc."
+          },
+          {
+            "type": "image",
+            "file": "img_140.jpg",
+            "width": 520,
+            "height": 346,
+            "figureCode": "Hình 9.5",
+            "caption": "Máy uốn tóc nhiệt (curling irons) tiếp xúc trực tiếp nhiệt độ cao lên thân sợi tóc."
+          },
+          {
+            "type": "image",
+            "file": "img_162.jpg",
+            "width": 1017,
+            "height": 643,
+            "figureCode": "Hình 9.6",
+            "caption": "Dầu gội trung hòa pH (A) đổi màu tím khi còn tồn dư hóa chất kiềm trên lược/tóc (B) sau duỗi tóc."
+          },
+          {
+            "type": "image",
+            "file": "img_163.jpg",
+            "width": 522,
+            "height": 649,
+            "figureCode": "Hình 9.7",
+            "caption": "Mái tóc sau quy trình duỗi thẳng hóa học (D) có độ bóng mượt nhưng dễ tăng tính giòn xốp."
+          },
+          {
+            "type": "image",
+            "file": "img_165.jpg",
+            "width": 758,
+            "height": 1011,
+            "figureCode": "Hình 9.8",
+            "caption": "Bảng mẫu màu thuốc nhuộm tóc chia theo nhóm tông xám (Gray), đỏ (Red) và vàng (Gold)."
+          },
+          {
+            "type": "image",
+            "file": "img_185.jpg",
+            "width": 520,
+            "height": 389,
+            "figureCode": "Hình 9.9",
+            "caption": "Nồi đun sáp tẩy lông nóng kèm que gỗ phết sáp dùng trong tẩy lông cơ học."
+          },
+          {
+            "type": "image",
+            "file": "img_186.jpg",
+            "width": 522,
+            "height": 388,
+            "figureCode": "Hình 9.10",
+            "caption": "Miếng sáp dính kèm nhiều sợi lông nhổ tận gốc trên dải vải tẩy lông."
+          },
+          {
+            "type": "image",
+            "file": "img_192.jpg",
+            "width": 522,
+            "height": 344,
+            "figureCode": "Hình 9.11",
+            "caption": "Các lọn tóc được cuốn chặt trên trục lô uốn để tạo hình sóng xoăn trong uốn tóc hóa học."
+          },
+          {
+            "type": "image",
+            "file": "img_193.jpg",
+            "width": 457,
+            "height": 682,
+            "figureCode": "Hình 9.12",
+            "caption": "Chai xịt dưỡng bóng tóc bảo vệ màu nhuộm giúp giảm ma sát và tăng độ bóng sợi tóc."
+          },
+          {
+            "type": "image",
+            "file": "img_194.jpg",
+            "width": 523,
+            "height": 350,
+            "figureCode": "Hình 9.13",
+            "caption": "Lược chải tóc răng nhựa có đầu tròn (ball-tipped) giúp giảm trầy xước da đầu và gãy rụng tóc."
           }
         ]
       }
@@ -1042,9 +1086,7 @@ window.BOOK_CHAPTERS = [
             "width": 522,
             "height": 332,
             "figureCode": "Hình 10.1",
-            "caption": "Giải phẫu đơn vị móng và các bất thường bản móng liên quan đến hóa chất làm móng.",
-            "chapter": "10",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Sơ đồ giải phẫu đơn vị móng (bản móng, liềm móng, nếp móng gần/bên, giường móng và chất nền móng) đánh số 1–10."
           }
         ]
       },
@@ -1096,9 +1138,7 @@ window.BOOK_CHAPTERS = [
             "width": 520,
             "height": 361,
             "figureCode": "Hình 10.2",
-            "caption": "Viêm quanh móng dị ứng và hội chứng móng xanh do làm móng giả – sơn gel kéo dài.",
-            "chapter": "10",
-            "source": "Mỹ phẩm & Dược mỹ phẩm trong Da liễu — Zoe Diana Draelos"
+            "caption": "Biến đổi vàng nâu bản móng (nhuộm màu móng) do sắc tố từ sơn móng tay đậm màu thấm vào bản móng."
           }
         ]
       },
@@ -1119,6 +1159,22 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "pearl",
             "text": "Sơn móng tay cổ điển chứa tosylamide-formaldehyde resin thường gây dị ứng ở mí mắt và cổ (do thói quen sờ tay lên mặt) nhiều hơn là ngay tại đầu ngón tay."
+          },
+          {
+            "type": "image",
+            "file": "img_224.jpg",
+            "width": 520,
+            "height": 349,
+            "figureCode": "Hình 10.3",
+            "caption": "Kỹ thuật đặt khuôn móng kim loại (A) để đắp nối đầu móng giả nhân tạo."
+          },
+          {
+            "type": "image",
+            "file": "img_225.jpg",
+            "width": 520,
+            "height": 338,
+            "figureCode": "Hình 10.4",
+            "caption": "Hoàn thiện đắp tạo hình đầu móng giả trên khuôn (B) trước khi tháo khuôn và dũa bóng."
           }
         ]
       }

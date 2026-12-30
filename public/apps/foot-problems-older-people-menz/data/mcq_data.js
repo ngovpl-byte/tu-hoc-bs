@@ -7,12 +7,12 @@ window.MCQ_DATA = [
     "pageRef": "Ch.1",
     "question": "Tỷ lệ ước tính người trên 65 tuổi sống trong cộng đồng gặp đau chân ảnh hưởng đến sinh hoạt là khoảng bao nhiêu?",
     "options": [
-      "Khoảng 1/3 (30–35%)",
-      "Dưới 2%",
       "Trên 90%",
+      "Dưới 2%",
+      "Khoảng 30–35%",
       "Chỉ khoảng 5%"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Các nghiên cứu dịch tễ cộng đồng cho thấy khoảng một phần ba người cao tuổi bị đau chân gây hạn chế vận động."
   },
   {
@@ -23,12 +23,12 @@ window.MCQ_DATA = [
     "pageRef": "Ch.1",
     "question": "Vì sao phụ nữ cao tuổi thường có tỷ lệ mắc đau chân và biến dạng ngón cái cao hơn nam giới?",
     "options": [
+      "Giày mũi hẹp, gót cao lâu năm",
       "Do cấu tạo xương bàn chân hoàn toàn khác nam giới",
-      "Do tiền sử mang giày mũi hẹp và gót cao kéo dài trong cuộc sống",
       "Do phụ nữ không thể đi bộ xa",
       "Do thiếu hụt tuyến mồ hôi từ lúc nhỏ"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Tiền sử mang giày thời trang mũi hẹp, gót cao là yếu tố nguy cơ mạnh dẫn đến vẹo ngón cái và vết chai ở nữ giới."
   },
   {
@@ -41,10 +41,10 @@ window.MCQ_DATA = [
     "options": [
       "Giảm tốc độ đi bộ và hạn chế di động",
       "Tăng nguy cơ té ngã và chấn thương",
-      "Tăng cường mật độ xương vùng gót chân một cách an toàn",
-      "Suy giảm chất lượng sống liên quan sức khỏe"
+      "Suy giảm chất lượng sống liên quan sức khỏe",
+      "Tăng mật độ xương gót"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Đau chân làm giảm vận động, tăng nguy cơ té ngã và suy giảm chất lượng sống chứ không giúp tăng mật độ xương an toàn."
   },
   {
@@ -56,27 +56,27 @@ window.MCQ_DATA = [
     "question": "Béo phì tác động lên bàn chân người cao tuổi chủ yếu thông qua cơ chế nào?",
     "options": [
       "Làm teo hoàn toàn các cơ bắp chân",
-      "Làm tăng lưu lượng tưới máu động mạch bàn chân",
+      "Tăng tải lên vòm và chỏm bàn",
       "Ngăn cản nhiễm nấm da chân",
-      "Tăng tải trọng cơ học lên vòm bàn chân, gót chân và các đầu xương bàn"
+      "Làm tăng lưu lượng tưới máu động mạch bàn chân"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Chỉ số BMI cao làm tăng lực nén cơ học lên gan chân, góp phần gây đau gót và bàn chân bẹt."
   },
   {
     "id": "mcq_5",
     "chapter": "1",
     "difficulty": "Lâm sàng",
-    "sectionRef": "1.4",
+    "sectionRef": "1.3",
     "pageRef": "Ch.1",
     "question": "Thái độ đúng đắn nhất của nhân viên y tế khi người cao tuổi phàn nàn đau chân là gì?",
     "options": [
-      "Chủ động đánh giá và điều trị vì đau chân không phải là hệ quả tất yếu của tuổi già",
+      "Khuyên bệnh nhân hạn chế hoàn toàn việc đi lại",
       "Khuyên bệnh nhân chấp nhận vì ai già cũng đau chân",
       "Chỉ kê thuốc giảm đau toàn thân mà không khám chân",
-      "Khuyên bệnh nhân hạn chế hoàn toàn việc đi lại"
+      "Chủ động đánh giá và điều trị"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Đau chân hoàn toàn có thể can thiệp hiệu quả nhằm cải thiện vận động và giảm té ngã."
   },
   {
@@ -88,7 +88,7 @@ window.MCQ_DATA = [
     "question": "Thay đổi sinh lý nào của da bàn chân làm người cao tuổi dễ bị khô nứt gót?",
     "options": [
       "Tăng tiết bã nhờn quá mức",
-      "Giảm hoạt động tuyến bã nhờn, giảm ẩm và mỏng lớp biểu bì–trung bì",
+      "Giảm tuyến bã, ẩm và mỏng da",
       "Tăng dày đột ngột lớp mỡ dưới da",
       "Tăng tốc độ tái tạo tế bào thượng bì"
     ],
@@ -103,12 +103,12 @@ window.MCQ_DATA = [
     "pageRef": "Ch.2",
     "question": "Teo mỏng đệm mỡ gan chân (plantar fat pad) ở người cao tuổi gây ra hệ quả cơ sinh học nào?",
     "options": [
-      "Tăng khả năng bật nhảy",
+      "Giảm đệm, tăng áp lực xương",
       "Ngăn ngừa hoàn toàn vết chai dưới bàn chân",
-      "Giảm khả năng hấp thu chấn động, tăng áp lực lên chỏm xương bàn và xương gót",
+      "Tăng khả năng bật nhảy",
       "Làm mất hoàn toàn cảm giác đau sâu"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Đệm mỡ gan chân suy giảm làm xương chịu lực trực tiếp hơn, dễ gây đau gót và metatarsalgia."
   },
   {
@@ -119,44 +119,44 @@ window.MCQ_DATA = [
     "pageRef": "Ch.2",
     "question": "Biến đổi sinh lý nào thường gặp ở móng chân khi lão hóa?",
     "options": [
-      "Móng mọc nhanh gấp đôi và rất mềm",
+      "Móng mọc nhanh và rất mềm",
       "Móng luôn giữ màu hồng bóng nhẵn",
-      "Móng tự rụng hoàn toàn sau 70 tuổi",
-      "Tốc độ mọc chậm lại, bản móng dày hơn, giòn và dễ biến màu"
+      "Mọc chậm, dày và giòn hơn",
+      "Móng tách mỏng và dễ bong sau 70 tuổi"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Móng chân người cao tuổi phát triển chậm, dày và giòn hơn, làm tăng nguy cơ chấn thương và nhiễm nấm."
   },
   {
     "id": "mcq_9",
     "chapter": "2",
     "difficulty": "Vận dụng",
-    "sectionRef": "2.4",
+    "sectionRef": "2.3",
     "pageRef": "Ch.2",
     "question": "Sự suy giảm cảm giác rung và xúc giác nhẹ ở bàn chân người cao tuổi trực tiếp làm tăng nguy cơ nào?",
     "options": [
-      "Mất thăng bằng, té ngã và loét bàn chân không đau",
       "Vẹo cột sống bẩm sinh",
+      "Mất thăng bằng, té ngã, loét",
       "Tăng tiết mồ hôi bàn chân",
       "Tăng trương lực cơ gập ngón"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Cảm giác bàn chân đóng vai trò then chốt trong thăng bằng tư thế và bảo vệ da khỏi chấn thương cơ học."
   },
   {
     "id": "mcq_10",
     "chapter": "2",
     "difficulty": "Lâm sàng",
-    "sectionRef": "2.5",
+    "sectionRef": "2.3",
     "pageRef": "Ch.2",
     "question": "Những thay đổi cơ xương khớp nào sau đây là đặc trưng của bàn chân lão hóa?",
     "options": [
       "Tăng biên độ gấp mu cổ chân",
-      "Giảm biên độ vận động khớp cổ chân – ngón cái và giảm sức mạnh cơ nội tại",
+      "Tăng sức bám của các ngón chân",
       "Tăng đàn hồi dây chằng vòm chân",
-      "Tăng sức bám của các ngón chân"
+      "Giảm tầm khớp, yếu cơ nội tại"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Cứng khớp và yếu cơ gập ngón chân là hai yếu tố quan trọng làm suy giảm dáng đi ở người cao tuổi."
   },
   {
@@ -169,7 +169,7 @@ window.MCQ_DATA = [
     "options": [
       "Hô hấp, Tiêu hóa, Da liễu, Tâm thần",
       "Chỉ cần nhìn mu chân và hỏi bệnh sử",
-      "Da liễu, Mạch máu, Thần kinh và Cơ xương khớp – đánh giá giày dép",
+      "Da, Mạch, Thần kinh, Cơ xương",
       "Chỉ cần đo huyết áp và cân nặng"
     ],
     "correctIndex": 2,
@@ -183,12 +183,12 @@ window.MCQ_DATA = [
     "pageRef": "Ch.3",
     "question": "Giá trị chỉ số ABI (cổ chân – cánh tay) nào gợi ý tình trạng vôi hóa thành động mạch không ép được?",
     "options": [
-      "ABI = 1,0",
+      "ABI > 1,3",
       "ABI = 0,8",
       "ABI = 0,6",
-      "ABI > 1,3"
+      "ABI = 1,0"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": "Chỉ số ABI > 1,3 thường phản ánh động mạch cứng do vôi hóa (hay gặp ở ĐTĐ/suy thận), cần đo thêm ABI ngón chân (TBI)."
   },
   {
@@ -199,44 +199,44 @@ window.MCQ_DATA = [
     "pageRef": "Ch.3",
     "question": "Dụng cụ tiêu chuẩn nào được dùng để sàng lọc mất cảm giác bảo vệ ở bàn chân?",
     "options": [
-      "Sợi đơn Monofilament 10 g",
+      "Ống nghe sản khoa",
       "Búa phản xạ mũi nhọn",
       "Nhiệt kế thủy ngân",
-      "Ống nghe sản khoa"
+      "Sợi đơn Monofilament 10 g"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Monofilament 10 g là công cụ chuẩn đơn giản và tin cậy để tầm soát mất cảm giác bảo vệ."
   },
   {
     "id": "mcq_14",
     "chapter": "3",
     "difficulty": "Lâm sàng",
-    "sectionRef": "3.4",
+    "sectionRef": "3.3",
     "pageRef": "Ch.3",
     "question": "Thang điểm Manchester (Manchester Scale) được thiết kế để đánh giá mức độ nghiêm trọng của tình trạng nào?",
     "options": [
       "Loét tĩnh mạch",
-      "Biến dạng vẹo ngón chân cái (hallux valgus)",
       "Nấm móng toàn phần",
+      "Vẹo ngón chân cái",
       "Độ khô da bàn chân"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Thang điểm Manchester phân độ hình ảnh từ A (không vẹo) đến D (vẹo rất nặng) cho hallux valgus."
   },
   {
     "id": "mcq_15",
     "chapter": "3",
     "difficulty": "Vận dụng",
-    "sectionRef": "3.5",
+    "sectionRef": "3.3",
     "pageRef": "Ch.3",
     "question": "Khi đánh giá nguy cơ té ngã liên quan bàn chân, nghiệm pháp 'độ bám giấy' (paper grip test) dùng để đánh giá yếu tố nào?",
     "options": [
-      "Độ ẩm da gan chân",
-      "Lưu lượng tĩnh mạch sâu",
       "Sức mạnh cơ gập các ngón chân",
+      "Lưu lượng tĩnh mạch sâu",
+      "Độ ẩm da gan chân",
       "Độ dày của lớp sừng gót chân"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Paper grip test là nghiệm pháp lâm sàng đơn giản đánh giá sức mạnh cơ gập ngón chân cái và ngón nhỏ."
   },
   {
@@ -248,11 +248,11 @@ window.MCQ_DATA = [
     "question": "Đặc điểm nào giúp phân biệt rõ nhất vết chai (callus) với mắt cá cứng (heloma durum)?",
     "options": [
       "Vết chai luôn có chảy mủ",
-      "Mắt cá cứng chỉ nằm ở mặt lưng cẳng chân",
+      "Chai lan tỏa; mắt cá nhân đau",
       "Vết chai chỉ xuất hiện ở trẻ em",
-      "Vết chai lan tỏa, bờ mờ, không có nhân sừng trung tâm; mắt cá cứng giới hạn rõ và có nhân ấn đau nhói"
+      "Mắt cá cứng chỉ nằm ở mặt lưng cẳng chân"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Mắt cá cứng có nhân sừng hình nón ấn sâu vào hạ bì gây đau chói, còn vết chai dày sừng lan tỏa."
   },
   {
@@ -263,12 +263,12 @@ window.MCQ_DATA = [
     "pageRef": "Ch.4",
     "question": "Vị trí kinh điển nhất của mắt cá mềm (heloma molle) ở bàn chân người cao tuổi là ở đâu?",
     "options": [
+      "Mặt lưng khớp cổ chân",
       "Kẽ giữa ngón chân thứ tư và thứ năm",
-      "Mặt trước xương bánh chè",
       "Vùng mắt cá trong",
       "Mặt sau gót chân"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Mắt cá mềm thường nằm ở kẽ ngón 4–5 do ma sát xương kết hợp môi trường ẩm ướt."
   },
   {
@@ -279,25 +279,25 @@ window.MCQ_DATA = [
     "pageRef": "Ch.4",
     "question": "Biện pháp tự điều trị nào PHẢI TRÁNH tuyệt đối ở người bệnh đái tháo đường hoặc có bệnh động mạch ngoại biên?",
     "options": [
+      "Dán acid salicylic lên mắt cá",
       "Bôi kem dưỡng ẩm thông thường vào thân bàn chân",
-      "Tự dán miếng dán chứa acid salicylic lên mắt cá hoặc vết chai",
       "Mang giày mũi rộng có đế êm",
       "Rửa chân bằng nước ấm vừa phải và lau khô kẽ ngón"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Acid salicylic gây bỏng hóa chất và loét sâu rất nguy hiểm ở bệnh nhân thiếu máu hoặc mất cảm giác."
   },
   {
     "id": "mcq_19",
     "chapter": "4",
     "difficulty": "Cơ bản",
-    "sectionRef": "4.4",
+    "sectionRef": "4.3",
     "pageRef": "Ch.4",
     "question": "Vì sao chỉ gọt bỏ vết chai bằng dao mổ mà không xử trí nguyên nhân cơ học thì vết chai sẽ nhanh tái phát?",
     "options": [
       "Vì gọt bỏ làm da nhiễm virus HPV",
       "Vì dao mổ làm tăng tiết mồ hôi tại chỗ",
-      "Vì áp lực và ma sát cơ học bất thường vẫn tiếp tục kích thích tăng sinh lớp sừng",
+      "Áp lực cơ học vẫn tiếp diễn",
       "Vì tế bào sừng chỉ mọc khi không có ánh nắng"
     ],
     "correctIndex": 2,
@@ -307,14 +307,14 @@ window.MCQ_DATA = [
     "id": "mcq_20",
     "chapter": "4",
     "difficulty": "Lâm sàng",
-    "sectionRef": "4.5",
+    "sectionRef": "4.3",
     "pageRef": "Ch.4",
     "question": "Khi xử trí vết chai gót chân có kèm các vết nứt sâu, mục tiêu quan trọng nhất là gì?",
     "options": [
       "Cắt sâu xuống tận mô mỡ để hết chai vĩnh viễn",
       "Đắp lá cây nóng lên vết nứt",
       "Để khô hoàn toàn không bôi dưỡng ẩm",
-      "Gọt gọn bờ chai, bôi kem dưỡng ẩm đậm đặc (chứa urê) và phòng ngừa nhiễm trùng thứ phát"
+      "Gọt bờ chai, bôi urê, ngừa nhiễm"
     ],
     "correctIndex": 3,
     "explanation": "Làm mềm bờ sừng nứt và duy trì độ ẩm giúp liền vết nứt và tránh cửa ngõ vi khuẩn gây viêm mô tế bào."
@@ -327,7 +327,7 @@ window.MCQ_DATA = [
     "pageRef": "Ch.5",
     "question": "Chàm ứ huyết tĩnh mạch (venous eczema) ở người cao tuổi thường xuất hiện tại vị trí đặc trưng nào?",
     "options": [
-      "Vùng mắt cá chân trong kèm tăng sắc tố nâu và phù",
+      "Mắt cá trong, sạm da và phù",
       "Đỉnh các ngón chân",
       "Dưới móng chân cái",
       "Mặt sau đầu gối"
@@ -344,11 +344,11 @@ window.MCQ_DATA = [
     "question": "Nhiễm nấm da chân (tinea pedis) vùng kẽ ngón cần được điều trị triệt để ở người cao tuổi chủ yếu để phòng ngừa biến chứng nào?",
     "options": [
       "Gãy cổ xương đùi",
-      "Viêm mô tế bào cấp tính do vi khuẩn xâm nhập qua vết nứt kẽ ngón",
+      "Cứng khớp ngón chân cái",
       "Viêm khớp gút cấp",
-      "Cứng khớp ngón chân cái"
+      "Viêm mô tế bào qua kẽ nứt"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Tổn thương da ẩm nứt do nấm kẽ ngón là cửa ngõ phổ biến nhất gây viêm mô tế bào chi dưới."
   },
   {
@@ -360,43 +360,43 @@ window.MCQ_DATA = [
     "question": "Bệnh tiêu sừng dạng rỗ (pitted keratolysis) ở vùng gót chân có biểu hiện đặc trưng nào?",
     "options": [
       "Mụn nước chứa dịch trong lan lên đùi",
+      "Lỗ nông gan chân kèm mùi hôi",
       "Mảng đỏ vảy bạc trên đầu gối",
-      "Nhiều lỗ nông nhỏ li ti ở vùng chịu lực gan chân kèm mùi hôi khó chịu",
       "Khối u mạch máu đỏ tươi"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Pitted keratolysis do vi khuẩn sinh enzym tiêu sừng ở môi trường ẩm ướt."
   },
   {
     "id": "mcq_24",
     "chapter": "5",
     "difficulty": "Vận dụng",
-    "sectionRef": "5.4",
+    "sectionRef": "5.3",
     "pageRef": "Ch.5",
     "question": "Một tổn thương sừng cứng nhô cao hình nón ở lòng bàn chân (sừng da - cutaneous horn) cần được lưu ý điều gì nhất?",
     "options": [
       "Chỉ cần cắt sát bề mặt bằng bấm móng tay",
-      "Chắc chắn là lành tính 100%",
-      "Điều trị bằng kem dưỡng ẩm urê đơn thuần",
-      "Cần khám chuyên khoa và sinh thiết nền tổn thương để loại trừ ung thư biểu mô tế bào vảy"
+      "Thường tự tiêu biến sau vài tuần",
+      "Sinh thiết loại trừ ung thư vảy",
+      "Điều trị bằng kem dưỡng ẩm urê đơn thuần"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Đáy của sừng da có thể ẩn chứa tổn thương tiền ung thư hoặc ung thư da (SCC)."
   },
   {
     "id": "mcq_25",
     "chapter": "5",
     "difficulty": "Lâm sàng",
-    "sectionRef": "5.5",
+    "sectionRef": "5.3",
     "pageRef": "Ch.5",
     "question": "Khi nào một mảng đỏ bong vảy hoặc vết loét da vùng cẳng – bàn chân cần được sinh thiết loại trừ ác tính?",
     "options": [
-      "Khi tổn thương dai dẳng không lành sau 4–6 tuần điều trị đúng chuẩn",
-      "Ngay sau khi bị côn trùng cắn 1 ngày",
       "Khi da chỉ hơi khô nhẹ vào mùa đông",
+      "Ngay sau khi bị côn trùng cắn 1 ngày",
+      "Không lành sau 4–6 tuần điều trị",
       "Chỉ khi bệnh nhân dưới 30 tuổi"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Các tổn thương da ác tính (Bowen, BCC, SCC, melanoma) thường giả dạng viêm da hoặc vết loét mạn tính lâu lành."
   },
   {
@@ -408,7 +408,7 @@ window.MCQ_DATA = [
     "question": "Bước bắt buộc trước khi khởi trị thuốc kháng nấm đường uống kéo dài cho bệnh nhân nghi nấm móng chân là gì?",
     "options": [
       "Chụp X-quang bàn chân",
-      "Lấy mẫu móng làm xét nghiệm vi nấm (soi tươi KOH/nuôi cấy) để khẳng định chẩn đoán",
+      "Soi tươi KOH hoặc nuôi cấy nấm",
       "Cắt bỏ toàn bộ móng chân ngay",
       "Đo điện tim gắng sức"
     ],
@@ -425,10 +425,10 @@ window.MCQ_DATA = [
     "options": [
       "Móng mềm và lõm hình thìa",
       "Móng xuất hiện chấm trắng li ti",
-      "Bản móng rất dày, dài, đổi màu và cong vẹo giống sừng cừu",
-      "Móng tách nhẹ bờ tự do"
+      "Móng tách nhẹ bờ tự do",
+      "Dày, dài và cong giống sừng cừu"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Onychogryphosis là tình trạng móng sừng cừu rất hay gặp ở người cao tuổi do chấn thương lặp lại và khó tự chăm sóc."
   },
   {
@@ -439,23 +439,23 @@ window.MCQ_DATA = [
     "pageRef": "Ch.6",
     "question": "Trước khi thực hiện tiểu phẫu cắt một phần bờ móng kết hợp hủy mầm bằng phenol cho bệnh nhân cao tuổi bị móng mọc ngược, phải kiểm tra yếu tố nào đầu tiên?",
     "options": [
-      "Thị lực xa của bệnh nhân",
+      "Tưới máu động mạch chi dưới",
       "Nhóm máu ABO",
       "Chỉ số cholesterol toàn phần",
-      "Tình trạng tưới máu động mạch chi dưới (bắt mạch/ABI)"
+      "Thị lực xa của bệnh nhân"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": "Tưới máu kém làm vết thương tiểu phẫu khó lành và có nguy cơ hoại tử ngón chân."
   },
   {
     "id": "mcq_29",
     "chapter": "6",
     "difficulty": "Cơ bản",
-    "sectionRef": "6.4",
+    "sectionRef": "6.3",
     "pageRef": "Ch.6",
     "question": "Biến dạng móng chân hình kẹp (pincer nail) gây đau chủ yếu do cơ chế nào?",
     "options": [
-      "Hai bờ bên bản móng cuộn quá mức theo chiều ngang ép chặt vào giường móng",
+      "Hai bờ cuộn ép vào giường móng",
       "Nhiễm virus HPV dưới móng",
       "Chảy máu tụ dưới móng cấp",
       "Móng mọc quá mỏng và phẳng"
@@ -467,16 +467,16 @@ window.MCQ_DATA = [
     "id": "mcq_30",
     "chapter": "6",
     "difficulty": "Lâm sàng",
-    "sectionRef": "6.5",
+    "sectionRef": "6.3",
     "pageRef": "Ch.6",
     "question": "Hội chứng móng vàng (yellow nail syndrome) ở người lớn tuổi thường liên quan đến bất thường toàn thân nào?",
     "options": [
       "Suy tuyến giáp cấp",
-      "Rối loạn dẫn lưu bạch huyết (phù bạch huyết) và bệnh lý hô hấp mạn tính",
       "Thiếu vitamin C đơn thuần",
+      "Phù bạch huyết và bệnh hô hấp",
       "Gãy xương bàn chân"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Tam chứng kinh điển gồm móng vàng mọc chậm, phù bạch huyết và bệnh đường hô hấp (tràn dịch màng phổi, giãn phế quản)."
   },
   {
@@ -488,11 +488,11 @@ window.MCQ_DATA = [
     "question": "Đặc điểm hình thái điển hình nhất của vết loét do bệnh động mạch ngoại biên (loét động mạch) là gì?",
     "options": [
       "Vùng mắt cá trong, bờ không đều, tiết rất nhiều dịch",
+      "Đầu ngón, bờ đục lỗ, khô, đau",
       "Gan bàn chân, có vòng chai dày xung quanh và không đau",
-      "Đầu ngón hoặc bờ ngoài chân, bờ rõ dạng đục lỗ, nền khô/hoại tử và rất đau",
       "Chỉ xuất hiện ở vùng đùi sau"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Loét động mạch có bờ rõ dạng đục lỗ (punched-out), nền khô/hoại tử và đau tăng khi nâng cao chân."
   },
   {
@@ -506,7 +506,7 @@ window.MCQ_DATA = [
       "Loét tĩnh mạch có ABI = 1,0",
       "Phù bạch huyết đã loại trừ bệnh động mạch",
       "Suy tĩnh mạch có giãn mao mạch",
-      "Bệnh động mạch ngoại biên nặng (ABI < 0,5–0,6) hoặc thiếu máu chi nguy kịch"
+      "Bệnh động mạch ABI < 0,5"
     ],
     "correctIndex": 3,
     "explanation": "Băng ép trên chi thiếu máu động mạch nặng sẽ làm trầm trọng thêm tình trạng thiếu máu và gây hoại tử."
@@ -519,41 +519,41 @@ window.MCQ_DATA = [
     "pageRef": "Ch.7",
     "question": "Nguyên tắc quan trọng hàng đầu giúp vết loét thần kinh ở gan bàn chân bệnh nhân đái tháo đường có thể liền thương là gì?",
     "options": [
-      "Giải áp lực cơ học (offloading) triệt để tại vùng loét",
+      "Dùng băng dán kín không thay trong 1 tháng",
       "Chườm đá lạnh liên tục lên vết loét",
       "Ngâm chân nước nóng mỗi ngày 30 phút",
-      "Dùng băng dán kín không thay trong 1 tháng"
+      "Giải áp lực cơ học vùng loét"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Giảm áp lực (offloading) là điều kiện tiên quyết để mô hạt phát triển và vết loét thần kinh lành."
   },
   {
     "id": "mcq_34",
     "chapter": "7",
     "difficulty": "Cơ bản",
-    "sectionRef": "7.4",
+    "sectionRef": "7.3",
     "pageRef": "Ch.7",
     "question": "Loét tỳ đè gót chân thường gặp nhất ở đối tượng người cao tuổi nào?",
     "options": [
+      "Nằm bất động lâu không giải áp",
       "Người chạy bộ đường dài",
-      "Người nằm bất động kéo dài trên giường hoặc ngồi xe lăn không được giải áp gót",
       "Người trẻ mang giày thể thao",
       "Người chỉ có nấm kẽ ngón"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "Áp lực tỳ đè kéo dài lên xương gót không có lớp đệm dày ở người bất động gây thiếu máu mô và loét sâu."
   },
   {
     "id": "mcq_35",
     "chapter": "7",
     "difficulty": "Lâm sàng",
-    "sectionRef": "7.5",
+    "sectionRef": "7.3",
     "pageRef": "Ch.7",
     "question": "Hiện tượng Raynaud ở đầu ngón tay và ngón chân có đặc điểm sinh lý bệnh chính là gì?",
     "options": [
       "Giãn tĩnh mạch sâu",
       "Tắc nghẽn bạch huyết bẩm sinh",
-      "Co thắt các tiểu động mạch ngoại vi từng đợt khi gặp lạnh hoặc căng thẳng",
+      "Co thắt tiểu động mạch khi lạnh",
       "Tích tụ tinh thể urate trong bao khớp"
     ],
     "correctIndex": 2,
@@ -567,12 +567,12 @@ window.MCQ_DATA = [
     "pageRef": "Ch.8",
     "question": "Biến dạng vẹo ngón chân cái (hallux valgus) mô tả hướng lệch nào của ngón chân cái và xương bàn chân thứ nhất?",
     "options": [
-      "Ngón cái lệch vào trong, xương bàn I lệch ra ngoài",
-      "Cả hai đều gập xuống mặt gan chân",
-      "Ngón cái rũ hoàn toàn không xương",
-      "Ngón cái lệch ra ngoài, xương bàn thứ nhất lệch vào trong"
+      "Ngón cái lệch trong, xương bàn I lệch ngoài",
+      "Ngón lệch ngoài, bàn I lệch trong",
+      "Ngón cái gập quặp xuống mặt gan chân",
+      "Cả hai đều lệch xuống mặt gan chân"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanation": "Hallux valgus là biến dạng lệch trục tại khớp MTP I làm chỏm xương bàn I lồi vào trong."
   },
   {
@@ -583,12 +583,12 @@ window.MCQ_DATA = [
     "pageRef": "Ch.8",
     "question": "Triệu chứng điển hình của cứng khớp ngón chân cái (hallux limitus/rigidus) là gì?",
     "options": [
-      "Đau và hạn chế gấp mu khớp MTP I khi đẩy bước đi kèm gai xương mặt lưng",
       "Ngón cái lỏng lẻo xoay được 360°",
+      "Đau, hạn chế gấp mu, gai xương",
       "Đau ngứa kẽ ngón 4–5",
       "Phù toàn bộ mu chân ấn không lõm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "Thoái hóa khớp MTP I giới hạn vận động gấp mu cần thiết trong pha đẩy chân của chu kỳ dáng đi."
   },
   {
@@ -600,43 +600,43 @@ window.MCQ_DATA = [
     "question": "Biến dạng 'u ngón út thợ may' (tailor's bunion) xảy ra ở vị trí giải phẫu nào?",
     "options": [
       "Gót chân sau",
-      "Chỏm xương bàn chân thứ năm (bờ ngoài bàn chân)",
+      "Mắt cá chân trong",
       "Kẽ ngón cái và ngón hai",
-      "Mắt cá chân trong"
+      "Chỏm xương bàn chân thứ năm"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Tailor's bunion biểu hiện lồi xương và viêm đỏ ở mặt ngoài chỏm xương bàn chân thứ năm."
   },
   {
     "id": "mcq_39",
     "chapter": "8",
     "difficulty": "Lâm sàng",
-    "sectionRef": "8.4",
+    "sectionRef": "8.3",
     "pageRef": "Ch.8",
     "question": "Đợt viêm khớp gút cấp tính ở người cao tuổi thường có đặc điểm kinh điển nào?",
     "options": [
-      "Đau âm ỉ tăng dần qua nhiều năm ở vai",
+      "Sưng nóng đỏ dữ dội khớp MTP I",
       "Ngứa nhiều vùng kẽ ngón",
-      "Khởi phát đột ngột sưng nóng đỏ đau dữ dội, thường tại khớp MTP I do tinh thể monosodium urate",
-      "Không bao giờ ảnh hưởng đến bàn chân"
+      "Đau âm ỉ tăng dần qua nhiều năm ở vai",
+      "Thường chỉ khu trú ở khớp vai hai bên"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Viêm khớp gút cấp (podagra) hay gặp nhất ở khớp MTP I nam giới cao tuổi."
   },
   {
     "id": "mcq_40",
     "chapter": "8",
     "difficulty": "Vận dụng",
-    "sectionRef": "8.5",
+    "sectionRef": "8.3",
     "pageRef": "Ch.8",
     "question": "Khi đứng trước bệnh nhân cao tuổi có biến dạng ngón búa gây đau do mắt cá mặt lưng, hướng tiếp cận ưu tiên ban đầu là gì?",
     "options": [
       "Chỉ định phẫu thuật cắt xương ngay lập tức",
       "Không cần làm gì vì sẽ tự thẳng lại",
-      "Dùng kháng sinh liều cao kéo dài",
-      "Điều trị bảo tồn: giày mũi sâu rộng, gọt chai giảm đau và đệm silicon bảo vệ"
+      "Giày mũi rộng và đệm silicon",
+      "Dùng kháng sinh liều cao kéo dài"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Điều trị bảo tồn luôn được ưu tiên trước phẫu thuật ở người cao tuổi có nhiều bệnh đồng mắc."
   },
   {
@@ -647,12 +647,12 @@ window.MCQ_DATA = [
     "pageRef": "Ch.9",
     "question": "Thuật ngữ 'metatarsalgia' được dùng để chỉ điều gì?",
     "options": [
-      "Triệu chứng đau vùng bàn chân trước dưới các đầu xương bàn chân",
-      "Một bệnh lý nhiễm trùng móng đặc hiệu",
       "Đau dọc mặt sau bắp chân",
+      "Một bệnh lý nhiễm trùng móng đặc hiệu",
+      "Đau dưới các chỏm xương bàn",
       "Biến dạng vòm chân cao"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Metatarsalgia là triệu chứng đau vùng chỏm xương bàn do nhiều nguyên nhân cơ học hoặc thần kinh."
   },
   {
@@ -663,12 +663,12 @@ window.MCQ_DATA = [
     "pageRef": "Ch.9",
     "question": "U thần kinh Morton (Morton's neuroma) thường gặp nhất ở khoang kẽ nào và gây triệu chứng đặc trưng gì?",
     "options": [
+      "Kẽ 3–4, đau rát lan ngón chân",
       "Khoang kẽ 1–2, chỉ gây ngứa",
-      "Khoang kẽ 3–4 (giữa xương bàn 3 và 4), đau bỏng rát hoặc tê lan xuống ngón chân",
       "Mặt sau gót chân, sưng nóng đỏ",
       "Khớp cổ chân, hạn chế gấp mu"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanation": "U thần kinh gian ngón phổ biến nhất ở khoang kẽ 3–4, tăng đau khi mang giày mũi hẹp."
   },
   {
@@ -680,18 +680,18 @@ window.MCQ_DATA = [
     "question": "Để giảm áp lực hiệu quả cho vùng chỏm xương bàn chân bị đau bằng đệm metatarsal pad, vị trí đặt chuẩn là ở đâu?",
     "options": [
       "Đặt trực tiếp đè lên đỉnh điểm đau nhất",
+      "Ngay sau các chỏm xương bàn đau",
       "Đặt ở mặt lưng mu bàn chân",
-      "Đặt ngay phía sau (gần cổ chân hơn) so với các chỏm xương bàn bị đau",
       "Đặt ở mặt ngoài mắt cá chân"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Đặt đệm ngay phía gần chỏm xương bàn giúp phân tán tải trọng lên thân xương bàn trước khi dồn xuống chỏm."
   },
   {
     "id": "mcq_44",
     "chapter": "9",
     "difficulty": "Lâm sàng",
-    "sectionRef": "9.4",
+    "sectionRef": "9.3",
     "pageRef": "Ch.9",
     "question": "Hội chứng tiền trật khớp ngón chân (rách tấm gân gan bàn chân) thường gặp nhất ở ngón chân nào?",
     "options": [
@@ -707,11 +707,11 @@ window.MCQ_DATA = [
     "id": "mcq_45",
     "chapter": "9",
     "difficulty": "Vận dụng",
-    "sectionRef": "9.5",
+    "sectionRef": "9.3",
     "pageRef": "Ch.9",
     "question": "Xử trí bảo tồn đặc hiệu trong giai đoạn sớm của hội chứng tiền trật khớp ngón chân thứ hai là gì?",
     "options": [
-      "Băng dán kéo ngón gập xuống mặt gan (plantarflexion taping) kết hợp đệm giảm áp và giày đế cứng",
+      "Băng kéo gập ngón và đệm áp",
       "Ép ngón chân ngược lên mặt lưng mỗi ngày",
       "Chạy bộ cường độ cao để làm khỏe gân",
       "Bó bột toàn bộ đùi"
@@ -728,7 +728,7 @@ window.MCQ_DATA = [
     "question": "Triệu chứng kinh điển nhất gợi ý viêm cân gan chân trong hội chứng đau gót chân là gì?",
     "options": [
       "Đau tăng khi nằm ngủ yên ban đêm",
-      "Đau nhói dưới gót chân ở những bước đi đầu tiên khi mới ngủ dậy buổi sáng",
+      "Đau dưới gót bước đầu buổi sáng",
       "Tê bì vùng mu bàn chân",
       "Đau lan từ thắt lưng xuống ngón chân"
     ],
@@ -745,10 +745,10 @@ window.MCQ_DATA = [
     "options": [
       "Bàn chân vòm cao bẩm sinh",
       "Cứng khớp ngón út",
-      "Bàn chân bẹt mắc phải (adult acquired flatfoot) kèm dấu hiệu quá nhiều ngón chân",
-      "Biến dạng móng kẹp"
+      "Biến dạng móng kẹp",
+      "Bàn chân bẹt mắc phải"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanation": "Gân cơ chày sau suy yếu làm sụp vòm trong và xoay ngoài bàn chân trước (too many toes sign)."
   },
   {
@@ -761,42 +761,42 @@ window.MCQ_DATA = [
     "options": [
       "Bài tập kéo giãn cơ bắp chân nhẹ nhàng",
       "Miếng nâng gót nhẹ trong giày",
-      "Điều chỉnh giảm hoạt động quá tải",
-      "Tiêm corticosteroid trực tiếp vào trong gân Achilles"
+      "Tiêm corticosteroid vào trong gân",
+      "Điều chỉnh giảm hoạt động quá tải"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanation": "Corticosteroid tiêm trong gân làm suy yếu cấu trúc collagen và tăng đáng kể nguy cơ đứt gân."
   },
   {
     "id": "mcq_49",
     "chapter": "10",
     "difficulty": "Cơ bản",
-    "sectionRef": "10.4",
+    "sectionRef": "10.3",
     "pageRef": "Ch.10",
     "question": "Biến dạng Haglund là tình trạng bất thường giải phẫu ở vị trí nào?",
     "options": [
-      "Phì đại ụ xương ở mặt sau trên xương gót gây cọ xát phần gót giày",
+      "Sụp hoàn toàn vòm ngoài bàn chân",
       "Lệch ngoài ngón chân cái",
       "Gai xương ở đốt xa ngón thứ ba",
-      "Sụp hoàn toàn vòm ngoài bàn chân"
+      "Phì đại ụ xương sau trên gót"
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "Ụ xương sau trên xương gót thường gây viêm bao hoạt dịch và đau vùng gót sau khi mang giày gót cứng."
   },
   {
     "id": "mcq_50",
     "chapter": "10",
     "difficulty": "Lâm sàng",
-    "sectionRef": "10.5",
+    "sectionRef": "10.3",
     "pageRef": "Ch.10",
     "question": "Đặc điểm cơ sinh học nổi bật của bàn chân vòm cao (pes cavus) là gì?",
     "options": [
       "Diện tích tiếp xúc mặt đất rộng hơn bình thường",
-      "Diện tích tiếp xúc giảm, áp lực tập trung cao dưới gót và các chỏm xương bàn",
-      "Luôn không bao giờ gây đau chân",
+      "Thường tự hồi phục hoàn toàn khi về già",
+      "Giảm tiếp xúc, tăng áp cục bộ",
       "Mắt cá chân luôn vững hơn bàn chân bình thường"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Pes cavus cứng và ít diện tích tiếp xúc nên tăng áp lực cục bộ và dễ gây mất vững mắt cá ngoài."
   },
   {
@@ -808,11 +808,11 @@ window.MCQ_DATA = [
     "question": "Ưu điểm nổi bật nhất của dụng cụ silicon tách kẽ và đỡ ngón (orthodigital silicone devices) là gì?",
     "options": [
       "Có thể thay thế hoàn toàn thuốc kháng sinh",
+      "Bền, êm, định vị tốt ngón lệch",
       "Làm liền ngay xương gãy",
-      "Bền, êm ái, có thể tái sử dụng và định vị tốt các ngón chân biến dạng",
-      "Không bao giờ cần vệ sinh"
+      "Có thể dùng liên tục không cần tháo rửa"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Dụng cụ silicon mềm dẻo giúp bảo vệ và phân tách ngón chân hiệu quả, an toàn và lâu bền."
   },
   {
@@ -823,12 +823,12 @@ window.MCQ_DATA = [
     "pageRef": "Ch.11",
     "question": "So với lót giày chỉnh hình cá nhân hóa (custom orthoses), lót giày đúc sẵn (prefabricated orthoses) có ưu thế gì?",
     "options": [
-      "Chữa khỏi hoàn toàn bệnh tiểu đường",
+      "Sẵn có, rẻ và giảm đau nhanh",
       "Luôn đắt gấp 10 lần lót cá nhân hóa",
-      "Chỉ dùng được cho trẻ sơ sinh",
-      "Sẵn có, chi phí hợp lý và mang lại hiệu quả giảm đau nhanh cho đa số ca nhẹ–trung bình"
+      "Chỉ dùng cho vận động viên trẻ tuổi",
+      "Chỉnh sửa vĩnh viễn biến dạng xương khớp"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": "Nhiều thử nghiệm lâm sàng cho thấy lót giày đúc sẵn có hiệu quả tương đương lót cá nhân hóa trong đau gót không biến chứng."
   },
   {
@@ -839,44 +839,44 @@ window.MCQ_DATA = [
     "pageRef": "Ch.11",
     "question": "Nẹp cổ chân – bàn chân (AFO) thường được chỉ định cho nhóm bệnh lý nào ở người cao tuổi?",
     "options": [
-      "Suy gân cơ chày sau giai đoạn nặng, thoái hóa cổ chân hoặc bàn chân rũ gây mất vững",
       "Mắt cá mềm kẽ ngón 4–5",
+      "Suy gân chày sau, bàn chân rũ",
       "Nấm móng bề mặt trắng",
       "Chàm khô cẳng chân nhẹ"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "explanation": "AFO giúp kiểm soát chuyển động khớp cổ chân – dưới sên và cải thiện độ ổn định dáng đi."
   },
   {
     "id": "mcq_54",
     "chapter": "11",
     "difficulty": "Vận dụng",
-    "sectionRef": "11.4",
+    "sectionRef": "11.3",
     "pageRef": "Ch.11",
     "question": "Quy tắc an toàn bắt buộc khi bắt đầu sử dụng miếng đệm giảm áp hoặc lót giày mới cho người cao tuổi bị giảm cảm giác bàn chân là gì?",
     "options": [
       "Mang liên tục 24/24 giờ suốt 1 tuần mới tháo kiểm tra",
-      "Kiểm tra da bàn chân sát sao sau thời gian ngắn đầu tiên để phát hiện sớm vùng đỏ hoặc phồng rộp",
       "Dán băng keo thật chặt quanh cổ chân",
-      "Không bao giờ thông báo cho bệnh nhân"
+      "Kiểm tra da sau thời gian ngắn",
+      "Chỉ tái khám định kỳ sau mỗi sáu tháng"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanation": "Vì mất cảm giác đau bảo vệ, việc tự kiểm tra da sau khi thử dụng cụ mới là bắt buộc."
   },
   {
     "id": "mcq_55",
     "chapter": "11",
     "difficulty": "Cơ bản",
-    "sectionRef": "11.5",
+    "sectionRef": "11.3",
     "pageRef": "Ch.11",
     "question": "Yếu tố quyết định thành công thực tế của một chiếc lót giày chỉnh hình là gì?",
     "options": [
-      "Màu sắc càng rực rỡ càng tốt",
-      "Độ dày phải trên 5 cm",
-      "Phù hợp sinh cơ học, vừa khít trong giày thực tế và bệnh nhân dung nạp mang thường xuyên",
-      "Càng cứng tuyệt đối càng hiệu quả"
+      "Hợp sinh cơ học, vừa giày và dễ tuân thủ",
+      "Độ dày lót giày phải trên 5 cm",
+      "Màu sắc lót giày càng rực rỡ càng tốt",
+      "Vật liệu càng cứng thì nâng đỡ càng tốt"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "explanation": "Sự tuân thủ và độ vừa vặn với giày dép thực tế quyết định hiệu quả điều trị lâu dài."
   },
   {
@@ -890,7 +890,7 @@ window.MCQ_DATA = [
       "5–7 cm",
       "8–10 cm",
       "Càng cao càng tốt để vững",
-      "Tối đa khoảng 2,5 cm (gót thấp và đế rộng)"
+      "Tối đa 2,5 cm"
     ],
     "correctIndex": 3,
     "explanation": "Gót cao làm dịch chuyển trọng tâm ra trước và giảm độ ổn định khớp cổ chân, tăng nguy cơ té ngã."
@@ -903,12 +903,12 @@ window.MCQ_DATA = [
     "pageRef": "Ch.12",
     "question": "Đặc điểm nào của phần gót giày (heel counter) giúp ổn định xương gót và giảm nguy cơ lật cổ chân?",
     "options": [
-      "Vững chắc, không dễ bị bóp bẹp khi ấn hai bên",
-      "Mềm nhũn hoặc hở gót hoàn toàn như dép lê",
       "Lót bằng nhựa trơn bóng",
+      "Mềm nhũn hoặc hở gót hoàn toàn như dép lê",
+      "Vững chắc, khó bóp bẹp",
       "Cao trên 15 cm"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanation": "Heel counter vững chắc giữ ổn định gót chân trong chu kỳ dáng đi."
   },
   {
@@ -920,43 +920,43 @@ window.MCQ_DATA = [
     "question": "Thời điểm tốt nhất trong ngày để đo kích cỡ bàn chân khi mua giày mới cho người cao tuổi là khi nào?",
     "options": [
       "Vừa ngủ dậy sáng sớm",
-      "Vào cuối ngày khi bàn chân hơi phù nề nhẹ sinh lý",
+      "Không cần đo, chọn theo cỡ giày 20 năm trước",
       "Chỉ cần đo 1 chân khi ngồi ghế",
-      "Không cần đo, chọn theo cỡ giày 20 năm trước"
+      "Cuối ngày khi chân phù nhẹ"
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanation": "Bàn chân giãn nhẹ vào cuối ngày; đo khi đứng chịu lực cả hai chân giúp chọn cỡ chính xác nhất."
   },
   {
     "id": "mcq_59",
     "chapter": "12",
     "difficulty": "Cơ bản",
-    "sectionRef": "12.4",
+    "sectionRef": "12.3",
     "pageRef": "Ch.12",
     "question": "Khoảng trống khuyến nghị ở đầu mũi giày (tính từ ngón chân dài nhất khi đứng chịu lực) là bao nhiêu?",
     "options": [
       "Chạm sát mũi giày (0 cm)",
-      "Rộng khoảng 5–6 cm",
       "Khoảng 1–1,5 cm",
+      "Rộng khoảng 5–6 cm",
       "Không quan trọng chiều dài"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanation": "Khoảng trống 1–1,5 cm giúp ngón chân không bị chèn ép khi bước đi đẩy thân về trước."
   },
   {
     "id": "mcq_60",
     "chapter": "12",
     "difficulty": "Lâm sàng",
-    "sectionRef": "12.5",
+    "sectionRef": "12.3",
     "pageRef": "Ch.12",
     "question": "Cơ chế cố định nào trên đôi giày được ưu tiên nhất cho người cao tuổi (kể cả khi bàn tay kém linh hoạt)?",
     "options": [
-      "Dép lê xỏ ngón không quai hậu",
+      "Dây buộc hoặc khóa dán Velcro",
       "Giày lười quá rộng dễ tuột gót",
       "Giày buộc dây quá chật không mở được",
-      "Dây buộc hoặc khóa dán Velcro giúp giày ôm sát chân an toàn và dễ điều chỉnh"
+      "Dép lê xỏ ngón không quai hậu"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanation": "Khóa dán Velcro dễ thao tác với người bị viêm khớp tay nhưng vẫn giữ chân ôm chắc chắn trong giày."
   }
 ];

@@ -29,6 +29,14 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "Kỹ thuật phối hợp: Thường kết hợp tiêm kho chứa sâu trên màng xương để nâng đỡ và luồn chỉ thẳng để làm phẳng nếp gấp nông."
+          },
+          {
+            "type": "image",
+            "file": "img_002.jpg",
+            "width": 411,
+            "height": 1030,
+            "figureCode": "Hình 1.1",
+            "caption": "Năm kỹ thuật tiêm chất làm đầy cơ bản: đâm xuyên liên tiếp, luồn chỉ thẳng, tiêm điểm sâu (depot), đan chéo và hình quạt."
           }
         ]
       },
@@ -46,16 +54,17 @@ window.BOOK_CHAPTERS = [
             "text": "Một chất làm đầy lý tưởng cần tương thích sinh học, không gây dị ứng, bền vững nhưng có thể đảo ngược khi cần, mang lại cảm giác tự nhiên và ít bầm sưng. Bệnh nhân có làn da dày nhiều bã nhờn phù hợp với filler có độ nhớt và khả năng nâng đỡ cao như HA hạt lớn hoặc CaHA, trong khi da mỏng manh đòi hỏi gel mềm độ nhớt thấp để tránh lộ khối gồ."
           },
           {
-            "type": "image",
-            "file": "img_005.jpg",
-            "figureCode": "Hình 1.1",
-            "caption": "Đánh giá vùng môi và rãnh quanh miệng có làn da mỏng trước khi lựa chọn filler độ nhớt thấp.",
-            "source": ""
-          },
-          {
             "type": "callout",
             "style": "info",
             "text": "Nguyên tắc lâm sàng: Ở bệnh nhân có tuýp da tối màu, kỹ thuật tiêm nhẹ nhàng ít điểm đâm và hạn chế chấn thương mạch giúp phòng ngừa tăng sắc tố sau viêm."
+          },
+          {
+            "type": "image",
+            "file": "img_003.jpg",
+            "width": 507,
+            "height": 339,
+            "figureCode": "Hình 1.2",
+            "caption": "Làn da dày, nhiều tuyến bã vùng quanh miệng và rãnh mũi má sâu trước điều trị."
           }
         ]
       },
@@ -106,6 +115,14 @@ window.BOOK_CHAPTERS = [
                 "Rãnh mũi má sâu sau khi đã thử test da"
               ]
             ]
+          },
+          {
+            "type": "image",
+            "file": "img_005.jpg",
+            "width": 507,
+            "height": 339,
+            "figureCode": "Hình 1.3",
+            "caption": "Làn da mỏng manh, ít mô mỡ dưới da vùng môi và quanh miệng trước khi lựa chọn filler độ nhớt thấp."
           }
         ]
       }
@@ -141,6 +158,14 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "Chụp ảnh trước điều trị: Lưu trữ ảnh chuẩn hóa các góc thẳng và nghiêng để làm cơ sở đối chiếu khách quan khi tái khám."
+          },
+          {
+            "type": "image",
+            "file": "img_013.jpg",
+            "width": 507,
+            "height": 339,
+            "figureCode": "Hình 2.1",
+            "caption": "Phản ứng sưng nề khu trú tại rãnh mũi má 6 tháng sau tiêm Restylane cần đánh giá và xử trí giải thể bằng hyaluronidase."
           }
         ]
       },
@@ -211,6 +236,14 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "HA đồng nhất (Monophasic): Gel đồng nhất có độ kết dính mượt mà, phân bố đều trong mô với tỷ lệ liên kết chéo khác nhau (như dòng Juvederm)."
+          },
+          {
+            "type": "image",
+            "file": "img_027.jpg",
+            "width": 1042,
+            "height": 859,
+            "figureCode": "Hình 3.1",
+            "caption": "Hiệu quả làm đầy rãnh mũi má hai bên bằng gel HA hạt lớn (Perlane) trước và sau điều trị."
           }
         ]
       },
@@ -226,13 +259,6 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Mức độ liên kết chéo quá cao có thể làm giảm tính ưa nước của phân tử HA, trong khi phần HA không liên kết chéo lại đóng vai trò chất bôi trơn giúp đẩy gel qua kim mượt hơn. Bác sĩ cần đánh giá trạng thái hydrat hóa của từng sản phẩm để tránh tiêm quá đầy gây phù nề căng cứng sau khi gel hút thêm nước từ mô xung quanh."
-          },
-          {
-            "type": "image",
-            "file": "img_014.jpg",
-            "figureCode": "Hình 3.1",
-            "caption": "Hiệu quả làm đầy rãnh mũi má hai bên bằng gel HA hạt lớn (2 ống tiêm 1 mL) sau điều trị.",
-            "source": ""
           },
           {
             "type": "callout",
@@ -288,6 +314,14 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "Tạo hình môi bằng collagen: Luồn kim dọc ranh giới môi đỏ – da và ranh giới ướt – khô giúp định hình viền môi sắc nét tự nhiên."
+          },
+          {
+            "type": "image",
+            "file": "img_035.jpg",
+            "width": 492,
+            "height": 1039,
+            "figureCode": "Hình 4.1",
+            "caption": "Kỹ thuật tiêm vùng môi ba bước: (A) luồn chỉ viền môi, (B) nắn chỉnh tạo hình và (C) tiêm góc 10 độ xử lý rãnh quanh miệng."
           }
         ]
       },
@@ -347,6 +381,11 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Collagen đặc biệt hiệu quả khi dùng để làm phẳng các nếp nhăn tĩnh còn hằn sâu sau khi đã điều trị nếp nhăn động bằng độc tố botulinum ở vùng gian mày và quanh miệng. Cần thận trọng tối đa tại vùng gian mày và tam giác trên rãnh mũi má để tránh tiêm nhầm vào động mạch góc gây hoại tử da."
+          },
+          {
+            "type": "callout",
+            "style": "warning",
+            "text": "Vùng nguy hiểm mạch máu khuôn mặt bắt buộc nắm vững: động mạch trên ròng rọc (supratrochlear) và trên ổ mắt (supraorbital) vùng gian mày–trán (nguy cơ thuyên tắc động mạch võng mạc gây mù lòa); động mạch lưng mũi và động mạch góc (vùng mũi–rãnh mũi má); động mạch dưới ổ mắt (vùng rãnh lệ–giữa má); và động mạch mặt cùng động mạch môi trên/dưới."
           }
         ]
       }
@@ -382,6 +421,14 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "Không tiêm quá nông: Phải đặt ở mặt phẳng dưới da (subdermal) hoặc sâu trên màng xương; tuyệt đối không tiêm vào viền môi hoặc lớp nông để tránh lộ hạt trắng."
+          },
+          {
+            "type": "image",
+            "file": "img_051.jpg",
+            "width": 505,
+            "height": 684,
+            "figureCode": "Hình 5.1",
+            "caption": "Sơ đồ kỹ thuật luồn chỉ hình quạt và kẻ ô chéo tiêm CaHA vùng gò má/dưới gò má ở mặt phẳng sâu."
           }
         ]
       },
@@ -444,16 +491,17 @@ window.BOOK_CHAPTERS = [
             "text": "ArteFill là chất làm đầy vĩnh viễn thế hệ thứ ba gồm các vi cầu polymethylmethacrylate (PMMA) đường kính đồng nhất 30–50 micromet lơ lửng trong chất mang collagen bò tinh chế. Kích thước lớn hơn 30 µm và bề mặt trơn láng đồng nhất (loại bỏ các mảnh vụn siêu nhỏ < 20 µm từng có ở thế hệ cũ) giúp vi cầu tránh bị đại thực bào nuốt, từ đó giảm mạnh nguy cơ u hạt dị vật muộn."
           },
           {
-            "type": "image",
-            "file": "img_027.jpg",
-            "figureCode": "Hình 6.1",
-            "caption": "Ảnh kính hiển vi điện tử quét (SEM) cho thấy các vi cầu PMMA thế hệ mới có bề mặt trơn láng và kích thước đồng đều.",
-            "source": ""
-          },
-          {
             "type": "bullet",
             "level": 1,
             "text": "Thử nghiệm da bắt buộc: Do có chất mang collagen bò, bệnh nhân bắt buộc phải làm test da âm tính trước khi tiêm ArteFill."
+          },
+          {
+            "type": "image",
+            "file": "img_055.jpg",
+            "width": 1042,
+            "height": 483,
+            "figureCode": "Hình 6.1",
+            "caption": "Ảnh kính hiển vi điện tử quét (SEM) cho thấy các vi cầu PMMA thế hệ mới (ArteFill) có bề mặt trơn láng và kích thước đồng đều 30–50 µm."
           }
         ]
       },
@@ -514,6 +562,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Advanta là dải cấy ghép polytetrafluoroethylene mở rộng (ePTFE) có cấu trúc hai độ xốp gồm lớp vỏ ngoài mịn và lõi trong xốp hơn cho phép mô liên kết phát triển nhẹ vào để neo giữ ổn định. Vật liệu được luồn vào đường hầm dưới da vùng rãnh mũi má hoặc môi bằng trocar chuyên dụng, có ưu điểm duy trì lâu dài và có thể rút bỏ hoàn toàn nếu bệnh nhân muốn đảo ngược."
+          },
+          {
+            "type": "image",
+            "file": "img_076.jpg",
+            "width": 505,
+            "height": 405,
+            "figureCode": "Hình 7.1",
+            "caption": "Các dải cấy ghép Advanta ePTFE dạng tròn và bầu dục với cấu trúc hai độ xốp dùng nâng đỡ rãnh mũi má và môi."
           }
         ]
       },
@@ -539,6 +595,14 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "Vị trí đặt thuốc: Tiêm sâu lớp dưới da hoặc trên màng xương vùng thái dương, gò má, rãnh trước hàm; tránh tiêm nông vùng môi và mí mắt."
+          },
+          {
+            "type": "image",
+            "file": "img_087.jpg",
+            "width": 507,
+            "height": 1018,
+            "figureCode": "Hình 7.2",
+            "caption": "Kỹ thuật tiêm hỗn dịch Poly-L-lactic acid (Sculptra) theo đường đan chéo (A) và hình quạt (B) ở lớp dưới da sâu."
           }
         ]
       },
@@ -586,16 +650,17 @@ window.BOOK_CHAPTERS = [
             "text": "Lão hóa khuôn mặt không chỉ là chùng da mà là sự tiêu giảm thể tích mỡ sâu khiến khuôn mặt gầy hốc hác theo tuổi. Cấy ghép mỡ tự thân (fat grafting) thu hoạch mỡ từ vùng cho (bụng dưới, mặt trong đùi) bằng lực hút áp lực thấp, lọc rửa hoặc ly tâm nhẹ để giữ nguyên vẹn tế bào mỡ sống và tế bào gốc trung mô, sau đó cấy rải vi giọt vào nhiều lớp mô mặt."
           },
           {
-            "type": "image",
-            "file": "img_044.jpg",
-            "figureCode": "Hình 8.1",
-            "caption": "Bệnh nhân trước (A) và 20 tháng sau (B) phẫu thuật tăng thể tích toàn mặt bằng cấy ghép mỡ tự thân.",
-            "source": ""
-          },
-          {
             "type": "bullet",
             "level": 1,
             "text": "Tái tạo mạch máu nuôi: Rải các dải mỡ cực nhỏ (micro-aliquots) qua nhiều đường hầm giúp từng mảnh mỡ tiếp xúc tối đa với nền mô nhận giàu mạch máu."
+          },
+          {
+            "type": "image",
+            "file": "img_102.jpg",
+            "width": 1043,
+            "height": 720,
+            "figureCode": "Hình 8.1",
+            "caption": "Bệnh nhân trước (A) và 20 tháng sau (B) phẫu thuật tăng thể tích toàn mặt bằng cấy ghép mỡ tự thân."
           }
         ]
       },
@@ -611,6 +676,14 @@ window.BOOK_CHAPTERS = [
           {
             "type": "paragraph",
             "text": "Bằng cannula đầu tù chuyên dụng, mỡ tự thân có thể phục hồi độ đầy đặn vùng thái dương, nâng cung mày, làm đầy hõm dưới hốc mắt, tăng nhô xương hàm dưới và trẻ hóa môi tự nhiên. Kết quả sống sót của mảnh ghép mỡ ổn định sau 3–6 tháng có thể duy trì nhiều năm."
+          },
+          {
+            "type": "image",
+            "file": "img_104.jpg",
+            "width": 505,
+            "height": 257,
+            "figureCode": "Hình 8.2",
+            "caption": "Phản ứng viêm sưng muộn vùng má sau tiêm hydrogel polyalkylimide (Bio-Alcamid)."
           }
         ]
       },
@@ -661,6 +734,14 @@ window.BOOK_CHAPTERS = [
             "type": "bullet",
             "level": 1,
             "text": "Vùng cằm và khóe miệng: BoNT thư giãn cơ cằm (mentalis) và cơ hạ góc miệng (DAO) kết hợp filler nâng đỡ rãnh môi-cằm."
+          },
+          {
+            "type": "image",
+            "file": "img_110.jpg",
+            "width": 505,
+            "height": 377,
+            "figureCode": "Hình 9.1",
+            "caption": "Kỹ thuật tiêm PLLA sâu sát màng xương vùng rãnh lệ dưới mắt; tránh tiêm nông để phòng tạo nốt sần lộ rõ."
           }
         ]
       },
@@ -751,6 +832,19 @@ window.BOOK_CHAPTERS = [
                 "Nốt viêm tái phát → Kháng sinh phổ rộng, hyaluronidase hoặc steroid nội tổn thương"
               ]
             ]
+          },
+          {
+            "type": "callout",
+            "style": "warning",
+            "text": "Phác đồ xung hyaluronidase liều cao cấp cứu tắc mạch do HA: tiêm ngay tối thiểu ≥ 500 IU (thường 500–1.500 IU cho mỗi vùng thiếu máu, phủ rộng toàn bộ diện da tái trắng/ban tím livedo); đánh giá lại hồi lưu mao mạch và tiêm nhắc lại mỗi 1 giờ cho đến khi tưới máu hồi phục. Phối hợp nhai aspirin 300–325 mg, chườm ấm, xoa bóp nhẹ và chuyển cấp cứu chuyên khoa mắt ngay nếu có đau mắt hoặc giảm thị lực."
+          },
+          {
+            "type": "image",
+            "file": "img_112.jpg",
+            "width": 504,
+            "height": 751,
+            "figureCode": "Hình 10.1",
+            "caption": "Mạng lưới ban tím dạng lưới (livedo reticularis) vùng trán – gốc mũi 14 giờ sau tiêm chất làm đầy cảnh báo tắc mạch sắp hoại tử."
           }
         ]
       },
@@ -771,6 +865,14 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Cấp cứu tối khẩn: Bất kỳ rối loạn thị lực hoặc đau mắt dữ dội nào sau tiêm filler vùng mặt trên/giữa đều là tình huống cấp cứu y khoa cần xử trí ngay lập tức."
+          },
+          {
+            "type": "image",
+            "file": "img_113.jpg",
+            "width": 505,
+            "height": 360,
+            "figureCode": "Hình 10.2",
+            "caption": "Tái hoạt động virus Herpes simplex (HSV) tạo chùm mụn nước vùng môi trên vài ngày sau thủ thuật tiêm chất làm đầy."
           }
         ]
       },

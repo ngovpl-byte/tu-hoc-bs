@@ -3,180 +3,192 @@ window.IMAGE_QUIZ_DATA = [
     "id": "spot_1",
     "chapter": "7",
     "imageFile": "img_003.jpg",
-    "originalFigureCode": "Hình tr.20",
-    "pageRef": "tr.20",
-    "clinicalStem": "Một bệnh nhân nhập cấp cứu sau uống quá liều thuốc giảm đau hạ sốt phổ biến. Bác sĩ đối chiếu nồng độ thuốc huyết tương theo thời gian sau uống trên biểu đồ chuẩn.",
-    "question": "Quyết định điều trị chuẩn khi nồng độ thuốc huyết tương của bệnh nhân rơi vào vùng nằm trên hoặc ngay trên đường điều trị của biểu đồ này là gì?",
-    "morphologicalClues": "Đường cong biểu diễn nồng độ thuốc huyết tương (mg/l) theo trục thời gian (giờ) sau uống quá liều.",
+    "clinicalStem": "Quan sát biểu đồ xử trí ngộ độc Paracetamol theo thời gian sau uống thuốc. Trong trường hợp bệnh nhân uống thuốc rải rác nhiều lần trong ngày (staggered overdose) hoặc không rõ giờ uống, cách xử trí đúng với biểu đồ này là:",
+    "morphologicalClues": "Đường cong điều trị chỉ bắt đầu từ mốc 4 giờ đến 24 giờ sau một lần uống quá liều cấp duy nhất.",
     "options": [
-      "Chỉ định truyền tĩnh mạch Acetylcysteine theo phác đồ 21 giờ",
-      "Chỉ theo dõi tại nhà không cần thuốc giải độc",
-      "Tiêm tĩnh mạch Naloxone lặp lại mỗi 15 phút",
-      "Truyền tĩnh mạch Flumazenil liều nạp"
+      "Không dùng biểu đồ; khởi trị Acetylcysteine ngay nếu nghi ngờ đủ liều độc",
+      "Lấy trung bình nồng độ hai lần đo cách nhau 2 giờ rồi đối chiếu lên đường cong",
+      "Chờ đủ 12 giờ sau liều uống cuối cùng mới lấy máu xét nghiệm rồi tra biểu đồ",
+      "Chỉ điều trị khi men gan AST/ALT đã tăng vượt quá 1.000 U/L trên xét nghiệm lâm sàng"
     ],
     "correctIndex": 0,
-    "explanation": "Biểu đồ điều trị ngộ độc paracetamol (MHRA): bệnh nhân có nồng độ huyết tương nằm trên hoặc cao hơn đường điều trị cần được truyền Acetylcysteine.",
-    "followUpQuestion": "Giá trị tiên lượng của biểu đồ này sau mốc 15 giờ kể từ lúc uống quá liều như thế nào?",
-    "followUpAnswer": "Giá trị tiên lượng sau 15 giờ không chắc chắn bằng giai đoạn sớm, tuy nhiên nồng độ từ đường điều trị trở lên vẫn phải điều trị Acetylcysteine."
+    "correctAnswer": "Không dùng biểu đồ; khởi trị Acetylcysteine ngay nếu nghi ngờ đủ liều độc",
+    "explanation": "Biểu đồ Paracetamol chỉ có giá trị cho ngộ độc cấp một lần duy nhất rõ thời điểm; với ngộ độc rải rác hoặc không rõ giờ, phải điều trị Acetylcysteine ngay."
+  },
+  {
+    "id": "spot_2",
+    "chapter": "2",
+    "imageFile": "img_007.jpg",
+    "clinicalStem": "Quan sát lưu đồ xử trí nhịp nhanh ở người lớn. Khi dùng Adenosine tĩnh mạch nhanh để cắt cơn nhịp nhanh kịch phát trên thất đều (narrow-complex), lưu ý dược lý quan trọng nhất là:",
+    "morphologicalClues": "Nhánh nhịp nhanh phức bộ QRS hẹp đều sau khi đã loại trừ các dấu hiệu huyết động không ổn định.",
+    "options": [
+      "Truyền tĩnh mạch chậm trong 30 phút qua bơm tiêm điện để tránh tụt huyết áp",
+      "Tiêm tĩnh mạch cực nhanh qua tĩnh mạch lớn kèm tráng dịch, tránh ở hen nặng",
+      "Dùng ưu tiên cho bệnh nhân rung nhĩ kèm hội chứng tiền kích thích WPW",
+      "Phối hợp đồng thời với Verapamil tĩnh mạch ngay ở liều đầu tiên để tăng hiệu quả"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Tiêm tĩnh mạch cực nhanh qua tĩnh mạch lớn kèm tráng dịch, tránh ở hen nặng",
+    "explanation": "Khi có dấu hiệu đe dọa tính mạng do nhịp nhanh, sốc điện chuyển nhịp đồng bộ ngay lập tức là chỉ định bắt buộc trước khi dùng thuốc."
   },
   {
     "id": "spot_3",
     "chapter": "3",
     "imageFile": "img_008.jpg",
-    "originalFigureCode": "Hình tr.354",
-    "pageRef": "tr.354",
-    "clinicalStem": "Quan sát lưu đồ xử trí cấp cứu rối loạn nhịp tim ở người lớn theo hướng dẫn Resuscitation Council (UK) được trích dẫn trong phần Short Notes.",
-    "question": "Lưu đồ này hướng dẫn tiếp cận xử trí tình huống cấp cứu tim mạch nào?",
-    "morphologicalClues": "Sơ đồ thuật toán đánh giá các dấu hiệu bất lợi (sốc, ngất, thiếu máu cơ tim, suy tim), thuốc atropine và tạo nhịp.",
+    "clinicalStem": "Quan sát lưu đồ xử trí nhịp chậm ở người lớn (Atropine 500 mcg IV, tối đa 3 mg). Thuốc đầu tay Atropine cần đặc biệt thận trọng hoặc kém hiệu quả và có thể gây block nhĩ thất nghịch lý ở nhóm bệnh nhân nào?",
+    "morphologicalClues": "Thuốc kháng cholinergic ức chế phó giao cảm chỉ hiệu quả khi còn dẫn truyền phó giao cảm nguyên vẹn tới nút xoang/nhĩ thất.",
     "options": [
-      "Phác đồ truyền insulin tĩnh mạch trong DKA",
-      "Xử trí rung thất kháng trị sau phẫu thuật tim",
-      "Xử trí nhịp chậm ở người lớn (Adult bradycardia algorithm)",
-      "Quy trình chống đông vùng bằng citrate trong CVVH"
+      "Bệnh nhân trẻ tuổi bị cường phế vị thoáng qua do đau cấp tính",
+      "Bệnh nhân nhịp chậm xoang nhẹ do hạ thân nhiệt mức độ nhẹ",
+      "Bệnh nhân đã ghép tim (mất chi phối thần kinh phế vị)",
+      "Bệnh nhân tăng trương lực phó giao cảm sau khi dùng neostigmine"
     ],
     "correctIndex": 2,
-    "explanation": "Đây là lưu đồ xử trí nhịp chậm người lớn (Adult bradycardia algorithm) của Resuscitation Council UK.",
-    "followUpQuestion": "Bốn dấu hiệu đe dọa tính mạng (adverse features) cần tìm ngay ở bệnh nhân nhịp chậm là gì?",
-    "followUpAnswer": "Sốc, ngất (syncope), thiếu máu cơ tim và suy tim cấp."
+    "correctAnswer": "Bệnh nhân đã ghép tim (mất chi phối thần kinh phế vị)",
+    "explanation": "Tim ghép bị cắt bỏ chi phối dây thần kinh X nên không đáp ứng với Atropine và thậm chí có thể xảy ra block AV độ cao nghịch lý; nên cân nhắc isoprenaline/tạo nhịp."
   },
   {
     "id": "spot_4",
     "chapter": "3",
-    "imageFile": "img_011.jpg",
-    "originalFigureCode": "Hình tr.355",
-    "pageRef": "tr.355",
-    "clinicalStem": "Quan sát tài liệu hướng dẫn cấp cứu chuẩn hóa từ Resuscitation Council (UK) năm 2021 được trình bày trong phần Short Notes.",
-    "question": "Tình huống cấp cứu tối khẩn cấp nào được hướng dẫn trong lưu đồ này và xét nghiệm máu đặc hiệu nào cần lấy ở 3 thời điểm (<1h, 3h, 24h)?",
-    "morphologicalClues": "Lưu đồ hướng dẫn xử trí cấp cứu hệ thống đường thở–hô hấp–tuần hoàn kèm thuốc tiêm bắp/tĩnh mạch.",
+    "imageFile": "img_009.jpg",
+    "clinicalStem": "Theo lưu đồ hồi sức tim phổi nâng cao (ALS), thời điểm tiêm Adrenaline 1 mg tĩnh mạch/trong xương liều đầu tiên khác nhau như thế nào giữa hai nhánh nhịp tim?",
+    "morphologicalClues": "Hai nhánh song song tách ra sau bước đánh giá nhịp điện tâm đồ (bên trái và bên phải lưu đồ).",
     "options": [
-      "Cơn bão giáp; xét nghiệm FT4 và TSH",
-      "Nhồi máu cơ tim ST chênh lên; xét nghiệm troponin I",
-      "Ngộ độc thuốc trừ sâu phospho hữu cơ; xét nghiệm men cholinesterase",
-      "Phản vệ nặng / phản vệ kháng trị; xét nghiệm tryptase huyết tương"
+      "Tiêm ngay lập tức ở cả hai nhánh trước khi tiến hành ép tim ngoài lồng ngực",
+      "Chỉ tiêm Adrenaline khi bệnh nhân đã có tuần hoàn tự nhiên trở lại ổn định",
+      "Nhánh không sốc điện chờ sau 10 phút; nhánh sốc điện tiêm ngay trước sốc lần đầu",
+      "Không sốc điện: tiêm ngay khi có đường truyền; sốc điện: tiêm sau sốc lần 3"
     ],
     "correctIndex": 3,
-    "explanation": "Hướng dẫn Resuscitation Council UK 2021 về xử trí phản vệ nặng/kháng trị, kèm lấy máu làm tryptase huyết tương ở <1h, 3h và 24h.",
-    "followUpQuestion": "Thuốc đầu tay và đường dùng ban đầu trong cấp cứu phản vệ là gì?",
-    "followUpAnswer": "Adrenaline tiêm bắp (IM), chuyển sang truyền tĩnh mạch liều chuẩn độ nếu phản vệ kháng trị."
+    "correctAnswer": "Không sốc điện: tiêm ngay khi có đường truyền; sốc điện: tiêm sau sốc lần 3",
+    "explanation": "Với nhịp không sốc điện (PEA/vô tâm thu), Adrenaline 1 mg IV/IO được dùng càng sớm càng tốt; với VF/pVT, Adrenaline 1 mg IV/IO chỉ dùng sau khi sốc điện lần thứ 3 thất bại."
   },
   {
     "id": "spot_5",
     "chapter": "3",
-    "imageFile": "img_009.jpg",
-    "originalFigureCode": "Hình tr.352",
-    "pageRef": "tr.352",
-    "clinicalStem": "Quan sát sơ đồ thuật toán hồi sức tim phổi nâng cao (ALS) được đưa vào phần Short Notes.",
-    "question": "Nguyên tắc cốt lõi phân nhánh xử trí trong thuật toán hồi sức tim phổi nâng cao này dựa trên yếu tố nào?",
-    "morphologicalClues": "Sơ đồ hai nhánh song song sau khi đánh giá nhịp tim trên monitor trong lúc ép tim.",
+    "imageFile": "img_010.jpg",
+    "clinicalStem": "Trong xử trí cấp cứu phản vệ nặng có tụt huyết áp theo lưu đồ, sai lầm tư thế nào có thể gây ngừng tuần hoàn đột ngột ('empty ventricle syndrome') ngay cả khi đã tiêm Adrenaline?",
+    "morphologicalClues": "Lưu đồ cấp cứu tuần hoàn đòi hỏi duy trì hồi lưu tĩnh mạch về tim trong tình trạng giãn mạch ồ ạt.",
     "options": [
-      "Phân biệt nhịp sốc điện (VF/pVT) với nhịp không sốc điện (Asystole/PEA)",
-      "Phân biệt nhiễm khuẩn Gram âm hay Gram dương",
-      "Phân biệt tuổi bệnh nhân trên hay dưới 65 tuổi",
-      "Phân biệt bệnh nhân có bảo hiểm hay không"
+      "Cho bệnh nhân ngồi dậy hoặc đứng dậy đột ngột thay vì nằm ngửa nâng chân",
+      "Đặt bệnh nhân nằm ngửa đầu bằng và nâng cao hai chân khi không khó thở",
+      "Đặt bệnh nhân nằm nghiêng an toàn nếu có nôn ói hoặc suy giảm ý thức",
+      "Truyền nhanh dung dịch tinh thể đẳng trương qua đường truyền tĩnh mạch lớn"
     ],
     "correctIndex": 0,
-    "explanation": "Thuật toán ALS chia 2 nhánh: nhịp sốc điện (ưu tiên khử rung sớm) và nhịp không sốc điện (ưu tiên adrenaline sớm và tìm nguyên nhân 4H–4T).",
-    "followUpQuestion": "Thuốc chống loạn nhịp nào được dùng sau lần sốc điện thứ 3 trong VF/pVT kháng trị?",
-    "followUpAnswer": "Amiodarone 300 mg tĩnh mạch (kèm Adrenaline 1 mg IV)."
+    "correctAnswer": "Cho bệnh nhân ngồi dậy hoặc đứng dậy đột ngột thay vì nằm ngửa nâng chân",
+    "explanation": "Adrenaline tiêm bắp 0,5 mg (0,5 mL dung dịch 1:1000) vào mặt ngoài giữa đùi là điều trị đầu tay an toàn và hiệu quả nhất trong phản vệ cấp."
   },
   {
     "id": "spot_6",
-    "chapter": "5",
-    "imageFile": "img_014.jpg",
-    "originalFigureCode": "Hình tr.399",
-    "pageRef": "tr.399",
-    "clinicalStem": "Quan sát ma trận bảng biểu thể hiện mức độ nhạy cảm của các chủng vi khuẩn với từng loại kháng sinh (ký hiệu thường nhạy cảm, nhiều chủng đề kháng, hoặc kháng/không khuyến cáo).",
-    "question": "Lưu ý lâm sàng quan trọng nhất khi sử dụng bảng ma trận nhạy cảm kháng sinh này trong ICU là gì?",
-    "morphologicalClues": "Bảng đối chiếu cột vi khuẩn và hàng kháng sinh với các ô tô màu/gạch chéo biểu thị độ nhạy cảm.",
+    "chapter": "3",
+    "imageFile": "img_011.jpg",
+    "clinicalStem": "Quan sát lưu đồ xử trí phản vệ kháng trị (vẫn còn sốc/co thắt phế quản sau 2 liều IM). Khi dùng truyền tĩnh mạch Adrenaline liều thấp và định lượng Tryptase tế bào mast, mốc thời gian lấy mẫu Tryptase chuẩn xác nhất là:",
+    "morphologicalClues": "Xét nghiệm sinh hóa đặc hiệu trong phản vệ giúp khẳng định chẩn đoán sau khi hồi sức ban đầu.",
     "options": [
-      "Mọi chủng tụ cầu đều nhạy cảm 100% với tất cả cephalosporin",
-      "Độ nhạy cảm in vitro có thể khác đáp ứng in vivo và mô hình đề kháng thay đổi rất mạnh theo từng bệnh viện/khu vực",
-      "Chỉ cần nhìn bảng này mà không bao giờ cần cấy vi sinh bệnh phẩm",
-      "Kháng sinh ô trắng có nghĩa là thuốc độc nhất cho thận"
+      "Chỉ lấy duy nhất 1 mẫu lúc bệnh nhân chuẩn bị xuất viện sau 7 ngày",
+      "Lấy sớm nhất (trong 1–2 giờ), mẫu thứ hai tại 3 giờ và mẫu nền > 24 giờ",
+      "Lấy trước khi đặt đường truyền tĩnh mạch và tuyệt đối không lấy mẫu chứng",
+      "Lấy liên tục mỗi 15 phút trong 4 giờ đầu để tính tốc độ thải trừ thận"
     ],
     "correctIndex": 1,
-    "explanation": "Sổ tay nhấn mạnh sự khác biệt giữa in vitro và in vivo cũng như biến thiên địa lý về đề kháng kháng sinh tại mỗi bệnh viện.",
-    "followUpQuestion": "Vancomycin có hiệu quả với vi khuẩn Gram âm thông thường không?",
-    "followUpAnswer": "Không, vancomycin chủ yếu tác dụng trên vi khuẩn Gram dương."
+    "correctAnswer": "Lấy sớm nhất (trong 1–2 giờ), mẫu thứ hai tại 3 giờ và mẫu nền > 24 giờ",
+    "explanation": "Tryptase đạt đỉnh sau 1–2 giờ khởi phát phản vệ; cần đối chiếu với mẫu nền sau > 24 giờ hồi phục để khẳng định phản ứng phản vệ."
   },
   {
     "id": "spot_7",
-    "chapter": "8",
-    "imageFile": "img_015.jpg",
-    "originalFigureCode": "Hình tr.432",
-    "pageRef": "tr.432",
-    "clinicalStem": "Quan sát phần đầu của lưu đồ tiếp cận chẩn đoán và xử trí một rối loạn điện giải thường gặp tại ICU (bước I: thiết lập chẩn đoán).",
-    "question": "Rối loạn điện giải nào đang được tiếp cận theo lưu đồ từng bước này và ngưỡng định nghĩa sinh hóa của nó là bao nhiêu?",
-    "morphologicalClues": "Lưu đồ đánh dấu bước I ('First - Make a diagnosis') đánh giá tình trạng thể tích và áp lực thẩm thấu.",
+    "chapter": "4",
+    "imageFile": "img_012.jpg",
+    "clinicalStem": "Quan sát lưu đồ giảm liều cai Fentanyl truyền tĩnh mạch tại ICU. Vì sao ở nhánh bệnh nhân có suy thận (renal impairment), lưu đồ tránh chuyển sang Morphine uống/tiêm để cai Fentanyl?",
+    "morphologicalClues": "Lưu đồ tách nhánh rõ ràng giữa bệnh nhân suy thận và chức năng thận bình thường khi giảm dần tốc độ truyền.",
     "options": [
-      "Hạ magie máu nặng (< 0,4 mmol/l)",
-      "Tăng canxi máu ác tính (> 3,5 mmol/l)",
-      "Hạ natri máu (serum sodium < 135 mmol/l) và SIADH",
-      "Tăng clo máu đơn thuần"
+      "Vì Morphine hoàn toàn không hấp thu qua đường tiêu hóa ở mọi bệnh nhân nằm ICU",
+      "Vì Morphine gây tăng huyết áp ác tính và sốt cao ác tính khi bệnh nhân suy thận",
+      "Vì Morphine-6-glucuronide tích lũy trong suy thận gây ức chế hô hấp kéo dài",
+      "Vì Morphine làm bất hoạt hoàn toàn tác dụng diệt khuẩn của mọi kháng sinh beta-lactam"
     ],
     "correctIndex": 2,
-    "explanation": "Lưu đồ chẩn đoán và quản lý Hạ natri máu (< 135 mmol/l) và hội chứng tiết ADH không thích hợp (SIADH).",
-    "followUpQuestion": "Hạ natri máu mức độ vừa và nặng được định nghĩa ở ngưỡng nào?",
-    "followUpAnswer": "Mức độ vừa: 125–129 mmol/l; mức độ nặng: < 125 mmol/l."
+    "correctAnswer": "Vì Morphine-6-glucuronide tích lũy trong suy thận gây ức chế hô hấp kéo dài",
+    "explanation": "Morphine chuyển hóa tạo M6G có hoạt tính mạnh và thải qua thận; tích lũy ở bệnh nhân suy thận gây mê sâu và suy hô hấp kéo dài."
   },
   {
     "id": "spot_8",
-    "chapter": "8",
-    "imageFile": "img_016.jpg",
-    "originalFigureCode": "Hình tr.433",
-    "pageRef": "tr.433",
-    "clinicalStem": "Quan sát bước tiếp theo của lưu đồ xử trí hạ natri máu, trong đó phân tầng tốc độ khởi phát (< 12 giờ, 24–48 giờ) và kiểm tra dấu hiệu phù não.",
-    "question": "Biến chứng thần kinh nghiêm trọng nào đang được cân nhắc nguy cơ khi bù natri quá nhanh ở bệnh nhân hạ natri máu mạn tính?",
-    "morphologicalClues": "Sơ đồ đánh giá nguy cơ rất thấp / thấp của biến chứng hủy myelin dựa trên tốc độ khởi phát và các yếu tố nguy cơ phụ.",
+    "chapter": "2",
+    "imageFile": "img_013.jpg",
+    "clinicalStem": "Quan sát sơ đồ vị trí tác động của các thuốc chống loạn nhịp trên hệ dẫn truyền tim. Ở bệnh nhân rung nhĩ kèm hội chứng tiền kích thích đường dẫn truyền phụ (WPW), nhóm thuốc nào bị CHỐNG CHỈ ĐỊNH vì chẹn nút nhĩ thất làm xung truyền nhanh qua đường phụ?",
+    "morphologicalClues": "Sơ đồ phân biệt rõ tác động lên nút nhĩ thất (AV node) so với đường dẫn truyền phụ (Accessory tract).",
     "options": [
-      "Hội chứng serotonin cấp tính",
-      "Xuất huyết dưới nhện tự phát",
-      "Viêm màng não mủ do phế cầu",
-      "Hội chứng hủy myelin thẩm thấu (osmotic demyelination syndrome — ODS)"
+      "Amiodarone truyền tĩnh mạch chậm trong cấp cứu bệnh nhân có huyết động ổn định",
+      "Procainamide hoặc Flecainide tác động trực tiếp lên đường dẫn truyền phụ",
+      "Sốc điện chuyển nhịp đồng bộ thực hiện ngay khi bệnh nhân tụt huyết áp nặng",
+      "Adenosine, Verapamil và Digoxin do chẹn nút nhĩ thất đơn thuần"
     ],
     "correctIndex": 3,
-    "explanation": "Tốc độ khởi phát < 12 giờ có nguy cơ ODS rất thấp khi điều chỉnh nhanh, trong khi hạ natri máu mạn tính (> 48 giờ) có nguy cơ ODS cao.",
-    "followUpQuestion": "Bước III của lưu đồ này yêu cầu kiểm tra tình trạng cấp cứu nào?",
-    "followUpAnswer": "Kiểm tra xem có bất kỳ dấu hiệu phù não cấp (co giật, rối loạn ý thức nặng) hay không."
+    "correctAnswer": "Adenosine, Verapamil và Digoxin do chẹn nút nhĩ thất đơn thuần",
+    "explanation": "Chẹn nút nhĩ thất bằng Verapamil, Digoxin hay Adenosine trong rung nhĩ tiền kích thích khiến toàn bộ xung nhĩ đi qua đường phụ, dễ khởi phát rung thất."
   },
   {
     "id": "spot_9",
-    "chapter": "4",
-    "imageFile": "img_013.jpg",
-    "originalFigureCode": "Hình tr.381",
-    "pageRef": "tr.381",
-    "clinicalStem": "Hình ảnh sơ đồ phân loại các thuốc tác động lên điện sinh lý tim nằm ngay sau phần hướng dẫn điều trị dự phòng bệnh não Wernicke.",
-    "question": "Bảng phân loại kinh điển nào được đề cập ở mục này và hạn chế của nó trong thực hành ICU là gì?",
-    "morphologicalClues": "Sơ đồ điện thế hoạt động cơ tim và các nhóm thuốc chống loạn nhịp I, II, III, IV.",
+    "chapter": "5",
+    "imageFile": "img_014.jpg",
+    "clinicalStem": "Khi sử dụng bảng phổ nhạy cảm kháng sinh để chọn phác đồ kinh nghiệm cho bệnh nhân sốc nhiễm khuẩn ICU, nguyên tắc quan trọng nhất bác sĩ phải lưu ý là:",
+    "morphologicalClues": "Ma trận đối chiếu giữa các chủng vi khuẩn (cột) và kháng sinh (hàng) với các mức độ nhạy cảm khác nhau.",
     "options": [
-      "Phân loại Vaughan Williams; hạn chế là không bao gồm một số thuốc thiết yếu như adenosine hay digoxin",
-      "Phân loại Stanford; hạn chế là chỉ áp dụng cho bóc tách động mạch chủ",
-      "Phân loại ASA; hạn chế là chỉ dùng trước phẫu thuật",
-      "Phân loại Child-Pugh; hạn chế là không đánh giá được chức năng thận"
+      "Phổ nhạy cảm in vitro có thể khác lâm sàng và thay đổi mạnh theo dịch tễ từng bệnh viện",
+      "Bảng nhạy cảm chuẩn của sách có thể áp dụng y nguyên cho mọi bệnh viện trong 20 năm",
+      "Mọi kháng sinh cùng nhóm luôn có mức độ nhạy cảm giống hệt nhau với vi khuẩn Gram âm",
+      "Nếu vi khuẩn nhạy cảm trên đĩa thạch thì chắc chắn thấm tốt vào dịch não tủy và mô xương"
     ],
     "correctIndex": 0,
-    "explanation": "Phân loại Vaughan Williams (nhóm I–IV) dựa trên tác động điện sinh lý nhưng không bao gồm adenosine, digoxin hay atropine.",
-    "followUpQuestion": "Sau khi kết thúc liệu trình Pabrinex IV, liều thiamine uống duy trì được khuyến cáo là bao nhiêu?",
-    "followUpAnswer": "Thiamine uống 200–300 mg/ngày chia nhiều lần."
+    "correctAnswer": "Phổ nhạy cảm in vitro có thể khác lâm sàng và thay đổi mạnh theo dịch tễ từng bệnh viện",
+    "explanation": "Kháng sinh đồ địa phương (local antibiogram), khả năng thấm mô và tình trạng lâm sàng bệnh nhân quyết định lựa chọn kháng sinh thực tế."
+  },
+  {
+    "id": "spot_10",
+    "chapter": "8",
+    "imageFile": "img_015.jpg",
+    "clinicalStem": "Quan sát lưu đồ 3 bước chẩn đoán hạ natri máu. Trước khi kết luận chẩn đoán hội chứng tiết ADH không thích hợp (SIADH) ở bệnh nhân đẳng tích có Na+ niệu > 30 mmol/L, cần bắt buộc loại trừ hai rối loạn nội tiết nào?",
+    "morphologicalClues": "Chẩn đoán SIADH là chẩn đoán loại trừ sau khi đã xác nhận hạ natri máu nhược trương đẳng tích.",
+    "options": [
+      "Đái tháo đường tuýp 2 và cường tuyến cận giáp nguyên phát",
+      "Suy thượng thận (thiếu cortisol) và suy giáp nặng chưa được điều trị",
+      "U tủy thượng thận (pheochromocytoma) và cường aldosterone nguyên phát",
+      "Đái tháo nhạt trung ương và hội chứng mất muối do não cấp tính"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Suy thượng thận (thiếu cortisol) và suy giáp nặng chưa được điều trị",
+    "explanation": "Bước 1 loại trừ giả hạ natri máu (đẳng trương) và tăng đường huyết/mannitol (ưu trương) để tập trung vào hạ natri máu nhược trương thực sự."
   },
   {
     "id": "spot_11",
-    "chapter": "2",
-    "imageFile": "img_018.jpg",
-    "originalFigureCode": "Hình tr.373",
-    "pageRef": "tr.373",
-    "clinicalStem": "Quan sát bảng/sơ đồ trong mục thuốc tim mạch hồi sức (Short Notes) về thuốc vận mạch và tăng co bóp cơ tim.",
-    "question": "Nhóm thuốc nào được minh họa để hỗ trợ bác sĩ ICU lựa chọn dựa trên tác động lên thụ thể alpha, beta và huyết động?",
-    "morphologicalClues": "Sơ đồ so sánh tác động mạch máu và cơ tim của các thuốc hồi sức huyết động.",
+    "chapter": "8",
+    "imageFile": "img_016.jpg",
+    "clinicalStem": "Quan sát lưu đồ xử trí hạ natri máu có biểu hiện phù não nặng. Nhóm bệnh nhân nào có nguy cơ hội chứng hủy myelin thẩm thấu (ODS) cực kỳ cao, đòi hỏi giới hạn tốc độ nâng Na+ chặt chẽ hơn nữa (<= 4–6 mmol/L/24 giờ)?",
+    "morphologicalClues": "Hộp cảnh báo tốc độ khởi phát < 12 giờ nhấn mạnh các yếu tố nguy cơ bổ sung làm tế bào não dễ tổn thương thẩm thấu.",
     "options": [
-      "Thuốc điều trị bệnh Parkinson",
-      "Thuốc kháng virus điều trị HIV",
-      "Inotropes và Vasopressors (vận mạch và tăng co bóp cơ tim)",
-      "Thuốc ức chế bơm proton đường uống"
+      "Bệnh nhân trẻ khỏe mạnh hạ natri máu cấp < 12 giờ do uống nhiều nước",
+      "Bệnh nhân tăng huyết áp đơn thuần đang kiểm soát ổn định bằng amlodipine",
+      "Bệnh nhân nghiện rượu mạn, suy dinh dưỡng nặng, hạ kali máu hoặc bệnh gan",
+      "Bệnh nhân sau phẫu thuật tuyến giáp có nồng độ canxi máu bình thường"
     ],
     "correctIndex": 2,
-    "explanation": "Mục Inotropes and Vasopressors giúp phân biệt vai trò co mạch (noradrenaline, vasopressin) và tăng co bóp (dobutamine, milrinone).",
-    "followUpQuestion": "Thuốc vận mạch đầu tay trong sốc nhiễm khuẩn theo thực hành ICU là gì?",
-    "followUpAnswer": "Noradrenaline."
+    "correctAnswer": "Bệnh nhân nghiện rượu mạn, suy dinh dưỡng nặng, hạ kali máu hoặc bệnh gan",
+    "explanation": "Sau khi nâng nhanh 4–6 mmol/L để kiểm soát phù não cấp, tổng mức tăng Na+ trong 24 giờ đầu không được vượt quá 8–10 mmol/L nhằm phòng ngừa ODS."
+  },
+  {
+    "id": "spot_12",
+    "chapter": "8",
+    "imageFile": "img_018.jpg",
+    "clinicalStem": "Quan sát lưu đồ xử trí huyết động khi nghi ngờ nhiễm khuẩn huyết. Nếu huyết áp trung bình vẫn < 65 mmHg sau thử thách dịch ban đầu (fluid challenge) hợp lý, thuốc vận mạch đầu tay được ưu tiên khởi trị là:",
+    "morphologicalClues": "Nhánh hồi sức tuần hoàn phân biệt đáp ứng dịch và chỉ định thuốc co mạch – tăng co bóp.",
+    "options": [
+      "Dobutamine đơn độc liều cao trước khi đánh giá sức cản mạch máu hệ thống",
+      "Dopamine liều thấp bảo vệ thận kéo dài liên tục trong suốt 48 giờ đầu tiên",
+      "Phenylephrine tiêm bolus lặp lại liên tục thay cho truyền tĩnh mạch qua bơm",
+      "Noradrenaline truyền liên tục, cân nhắc Vasopressin hoặc Inotrope tùy đáp ứng"
+    ],
+    "correctIndex": 3,
+    "correctAnswer": "Noradrenaline truyền liên tục, cân nhắc Vasopressin hoặc Inotrope tùy đáp ứng",
+    "explanation": "Noradrenaline là thuốc vận mạch lựa chọn hàng đầu trong sốc nhiễm khuẩn; chỉ thêm inotrope (như dobutamine) khi có bằng chứng giảm cung lượng tim."
   }
 ];

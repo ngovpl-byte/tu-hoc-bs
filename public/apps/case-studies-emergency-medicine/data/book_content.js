@@ -41,7 +41,7 @@ window.BOOK_CHAPTERS = [
             "height": 341,
             "chapter": "1",
             "figureCode": "Hình 1.1",
-            "caption": "Siêu âm vùng thượng vị – hạ sườn phải (trục dọc) cho thấy nhu mô gan đồng nhất và cấu trúc đường mật, giúp đánh giá bước đầu bệnh lý gan mật tại giường cấp cứu.",
+            "caption": "Siêu âm túi mật tư thế nằm nghiêng trái (trục dọc) cho thấy sỏi túi mật kèm bóng cản âm sau và thành túi mật dày (viêm túi mật cấp).",
             "source": "Ca lâm sàng Y học Cấp cứu (Jeanmonod & Tomassi)."
           }
         ]
@@ -132,7 +132,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.1"
   },
   {
     "id": "2",
@@ -221,7 +222,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.2"
   },
   {
     "id": "3",
@@ -265,7 +267,7 @@ window.BOOK_CHAPTERS = [
             "height": 420,
             "chapter": "3",
             "figureCode": "Hình 3.1",
-            "caption": "X-quang ngực thẳng cho thấy tràn khí màng phổi phải lượng lớn gây xẹp gần như hoàn toàn nhu mô phổi phải và đẩy lệch nhẹ trung thất sang trái.",
+            "caption": "X-quang ngực thẳng cho thấy tràn khí màng phổi phải lượng lớn gây xẹp phổi phải và đẩy lệch nhẹ trung thất sang trái.",
             "source": "Ca lâm sàng Y học Cấp cứu (Jeanmonod & Tomassi)."
           }
         ]
@@ -298,7 +300,7 @@ window.BOOK_CHAPTERS = [
             "height": 420,
             "chapter": "3",
             "figureCode": "Hình 3.2",
-            "caption": "CT mạch máu ngực (CTA) xác nhận bóc tách động mạch chủ lên (Stanford Type A) với vạt nội mạc phân tách rõ lòng thật và lòng giả (mũi tên).",
+            "caption": "CT mạch máu ngực (CTA) xác nhận bóc tách động mạch chủ lên (Stanford Type A) với vạt nội mạc phân tách lòng thật và lòng giả.",
             "source": "Ca lâm sàng Y học Cấp cứu (Jeanmonod & Tomassi)."
           }
         ]
@@ -330,7 +332,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.3"
   },
   {
     "id": "4",
@@ -374,7 +377,7 @@ window.BOOK_CHAPTERS = [
             "height": 420,
             "chapter": "4",
             "figureCode": "Hình 4.1",
-            "caption": "Hình ảnh CT bụng cho thấy khối máu tụ lớn trong khoang phúc mạc bên trái do vỡ lách — một nguyên nhân mất máu nặng có thể biểu hiện ban đầu bằng thở nhanh và khó thở bù trừ.",
+            "caption": "CT bụng cho thấy khối máu tụ lớn trong khoang phúc mạc bên trái do vỡ lách.",
             "source": "Ca lâm sàng Y học Cấp cứu (Jeanmonod & Tomassi)."
           }
         ]
@@ -429,7 +432,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.4"
   },
   {
     "id": "5",
@@ -523,12 +527,13 @@ window.BOOK_CHAPTERS = [
             "height": 620,
             "chapter": "5",
             "figureCode": "Hình 5.1",
-            "caption": "X-quang ngực ở trẻ nhỏ cho thấy nhiều đường gãy cung sườn sau bên trái (mũi tên) — một dấu hiệu đặc hiệu cao gợi ý chấn thương không do tai nạn (lạm dụng trẻ em).",
+            "caption": "X-quang ngực ở trẻ nhỏ cho thấy nhiều đường gãy cung sườn sau bên trái (mũi tên) gợi ý chấn thương không do tai nạn.",
             "source": "Ca lâm sàng Y học Cấp cứu (Jeanmonod & Tomassi)."
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.5"
   },
   {
     "id": "6",
@@ -572,7 +577,7 @@ window.BOOK_CHAPTERS = [
             "height": 420,
             "chapter": "6",
             "figureCode": "Hình 6.1",
-            "caption": "CT hốc mắt cho thấy dị vật cản quang kim loại nằm ở vùng hậu nhãn cầu bên phải — chỉ định che chắn bảo vệ mắt bằng khiên cứng và hội chẩn phẫu thuật mắt khẩn cấp.",
+            "caption": "CT hốc mắt cho thấy dị vật kim loại cản quang nằm ở vùng hậu nhãn cầu bên phải.",
             "source": "Ca lâm sàng Y học Cấp cứu (Jeanmonod & Tomassi)."
           }
         ]
@@ -609,7 +614,7 @@ window.BOOK_CHAPTERS = [
             "height": 520,
             "chapter": "6",
             "figureCode": "Hình 6.2",
-            "caption": "X-quang ngực thẳng tư thế đứng ở trẻ em cho thấy dị vật tròn cản quang (đồng xu) nằm trên mặt phẳng trán tại thực quản cổ, cần nội soi gắp dị vật an toàn.",
+            "caption": "X-quang ngực thẳng tư thế đứng ở trẻ em cho thấy dị vật tròn cản quang (đồng xu) nằm ở thực quản cổ.",
             "source": "Ca lâm sàng Y học Cấp cứu (Jeanmonod & Tomassi)."
           }
         ]
@@ -641,7 +646,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.6"
   },
   {
     "id": "7",
@@ -712,7 +718,7 @@ window.BOOK_CHAPTERS = [
             "height": 420,
             "chapter": "7",
             "figureCode": "Hình 7.1",
-            "caption": "CT bụng và khung chậu không tiêm thuốc cản quang phát hiện sỏi cản quang đường tiết niệu gây tắc nghẽn và giãn đài bể thận – niệu quản tương ứng.",
+            "caption": "CT bụng – chậu không tiêm thuốc cho thấy sỏi cản quang gây tắc nghẽn niệu quản và thận ứ nước.",
             "source": "Ca lâm sàng Y học Cấp cứu (Jeanmonod & Tomassi)."
           }
         ]
@@ -740,7 +746,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.7"
   },
   {
     "id": "8",
@@ -784,7 +791,7 @@ window.BOOK_CHAPTERS = [
             "height": 420,
             "chapter": "8",
             "figureCode": "Hình 8.1",
-            "caption": "CT sọ não không tiêm thuốc cản quang cho thấy khối choán chỗ vùng đỉnh kèm phù não quanh tổn thương và hiệu ứng khối đè đẩy lệch đường giữa.",
+            "caption": "CT sọ não có tiêm thuốc cản quang cho thấy khối choán chỗ ngấm thuốc vùng thái dương–đỉnh phải kèm phù não quanh tổn thương và đẩy lệch đường giữa.",
             "source": "Ca lâm sàng Y học Cấp cứu (Jeanmonod & Tomassi)."
           }
         ]
@@ -839,7 +846,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.8"
   },
   {
     "id": "9",
@@ -928,7 +936,8 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.9"
   },
   {
     "id": "10",
@@ -972,7 +981,7 @@ window.BOOK_CHAPTERS = [
             "height": 420,
             "chapter": "10",
             "figureCode": "Hình 10.1",
-            "caption": "CT sọ não không cản quang cho thấy xuất huyết nội sọ diện rộng vỡ vào hệ thống não thất gây giãn não thất cấp và hiệu ứng khối nặng.",
+            "caption": "CT sọ não không cản quang cho thấy xuất huyết nội sọ diện rộng vỡ vào hệ thống não thất.",
             "source": "Ca lâm sàng Y học Cấp cứu (Jeanmonod & Tomassi)."
           }
         ]
@@ -1027,6 +1036,7 @@ window.BOOK_CHAPTERS = [
           }
         ]
       }
-    ]
+    ],
+    "shortLabel": "Ch.10"
   }
 ];

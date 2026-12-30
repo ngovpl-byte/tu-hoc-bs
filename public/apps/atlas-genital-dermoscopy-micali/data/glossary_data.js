@@ -131,7 +131,7 @@ window.GLOSSARY_DATA = [
   },
   {
     "en": "Erythroplasia of Queyrat",
-    "vi": "Hồng sản Queyrat — ung thư biểu mô tế bào vảy tại chỗ trên niêm mạc quy đầu/âm hộ",
+    "vi": "Hồng sản Queyrat — ung thư biểu mô tế bào vảy tại chỗ trên niêm mạc quy đầu hoặc bao quy đầu (tương đương uVIN/HSIL ở âm hộ)",
     "category": "Tiền ác tính"
   },
   {

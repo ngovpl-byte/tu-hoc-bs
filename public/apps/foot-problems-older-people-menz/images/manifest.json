@@ -1,488 +1,146 @@
 [
   {
     "file": "img_001.jpg",
-    "width": 386,
-    "height": 258,
     "chapter": "1",
     "figureCode": "Hình 1.1",
-    "caption": "Phân bố dịch tễ các bệnh lý bàn chân thường gặp ở người cao tuổi.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "caption": "Tỷ lệ mắc chứng đau chân gây hạn chế vận động (%) theo độ tuổi và giới tính."
   },
   {
     "file": "img_002.jpg",
-    "width": 457,
-    "height": 566,
-    "chapter": "1",
-    "figureCode": "Hình 1.2",
-    "caption": "Tác động của đau bàn chân đến dáng đi và nguy cơ té ngã ở người lớn tuổi.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_011.jpg",
-    "width": 457,
-    "height": 405,
     "chapter": "2",
-    "figureCode": "Hình 2.1",
-    "caption": "Thoái hóa lớp đệm mỡ gan chân và thay đổi da – móng ở bàn chân lão hóa.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_012.jpg",
-    "width": 456,
-    "height": 380,
-    "chapter": "2",
-    "figureCode": "Hình 2.2",
-    "caption": "Thay đổi vòm bàn chân và giảm tầm vận động khớp ở người cao tuổi.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_021.jpg",
-    "width": 456,
-    "height": 354,
-    "chapter": "3",
-    "figureCode": "Hình 3.1",
-    "caption": "Các điểm kiểm tra cảm giác bảo vệ bằng sợi Monofilament 10 g và vị trí bắt mạch bàn chân.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_022.jpg",
-    "width": 457,
-    "height": 326,
-    "chapter": "3",
-    "figureCode": "Hình 3.2",
-    "caption": "Kỹ thuật đo chỉ số ABI và đánh giá độ vừa vặn của giày dép đang sử dụng.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_031.jpg",
-    "width": 910,
-    "height": 452,
-    "chapter": "4",
-    "figureCode": "Hình 4.1",
-    "caption": "Phân biệt cấu trúc mảng chai lan tỏa và nhân sừng hình nón của mắt cá bàn chân.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_032.jpg",
-    "width": 457,
-    "height": 368,
-    "chapter": "4",
-    "figureCode": "Hình 4.2",
-    "caption": "Dấu hiệu phân biệt mắt cá bàn chân và mụn cóc lòng bàn chân sau khi làm sạch lớp sừng.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_041.jpg",
-    "width": 456,
-    "height": 441,
-    "chapter": "5",
-    "figureCode": "Hình 5.1",
-    "caption": "Các thể lâm sàng thường gặp của nấm da chân ở người cao tuổi.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_042.jpg",
-    "width": 457,
-    "height": 344,
-    "chapter": "5",
-    "figureCode": "Hình 5.2",
-    "caption": "Phân biệt nấm da chân thể moccasin, chàm bàn chân và nứt gót chân.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_051.jpg",
-    "width": 457,
-    "height": 312,
-    "chapter": "6",
-    "figureCode": "Hình 6.1",
-    "caption": "Phân biệt móng dày do chấn thương/tuổi tác (Onychogryphosis) và nấm móng.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_052.jpg",
-    "width": 457,
-    "height": 525,
-    "chapter": "6",
-    "figureCode": "Hình 6.2",
-    "caption": "Kỹ thuật cắt móng thẳng ngang và xử trí móng chọc thịt ở người lớn tuổi.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_061.jpg",
-    "width": 457,
-    "height": 333,
-    "chapter": "7",
-    "figureCode": "Hình 7.1",
-    "caption": "Phân biệt dấu hiệu lâm sàng của loét động mạch, loét tĩnh mạch và loét thần kinh.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_062.jpg",
-    "width": 457,
-    "height": 293,
-    "chapter": "7",
-    "figureCode": "Hình 7.2",
-    "caption": "So sánh vị trí và đặc điểm bờ vết loét của 3 nhóm loét bàn chân thường gặp.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_071.jpg",
-    "width": 309,
-    "height": 432,
-    "chapter": "8",
-    "figureCode": "Hình 8.1",
-    "caption": "Biến dạng ngón cái vẹo ngoài (Hallux Valgus) và thoái hóa khớp bàn – ngón cái.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_072.jpg",
-    "width": 457,
-    "height": 413,
-    "chapter": "8",
-    "figureCode": "Hình 8.2",
-    "caption": "Phân biệt biến dạng ngón chân hình búa, hình vuốt và hình vồ.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_081.jpg",
-    "width": 614,
-    "height": 369,
-    "chapter": "9",
-    "figureCode": "Hình 9.1",
-    "caption": "Tăng áp lực tập trung dưới các chỏm xương bàn chân khi teo lớp đệm mỡ.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_082.jpg",
-    "width": 458,
-    "height": 273,
-    "chapter": "9",
-    "figureCode": "Hình 9.2",
-    "caption": "Vị trí chèn ép dây thần kinh gian ngón trong u Morton và đặt đệm nâng xương bàn.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_091.jpg",
-    "width": 457,
-    "height": 289,
-    "chapter": "10",
-    "figureCode": "Hình 10.1",
-    "caption": "Điểm bám cân gan chân tại củ trong xương gót và phân biệt với teo đệm mỡ gót.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_092.jpg",
-    "width": 457,
-    "height": 381,
-    "chapter": "10",
-    "figureCode": "Hình 10.2",
-    "caption": "Dấu hiệu 'quá nhiều ngón chân' nhìn từ phía sau trong suy gân cơ chày sau.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_101.jpg",
-    "width": 457,
-    "height": 312,
-    "chapter": "11",
-    "figureCode": "Hình 11.1",
-    "caption": "Cơ chế phân tán áp lực đỉnh gan bàn chân nhờ miếng lót chỉnh hình phù hợp.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_102.jpg",
-    "width": 457,
-    "height": 145,
-    "chapter": "11",
-    "figureCode": "Hình 11.2",
-    "caption": "Phân loại vật liệu lót giày từ mềm giảm áp lực đến bán cứng nâng đỡ vòm.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_111.jpg",
-    "width": 936,
-    "height": 235,
-    "chapter": "12",
-    "figureCode": "Hình 12.1",
-    "caption": "Minh họa các thành phần cấu trúc của một đôi giày an toàn cho người cao tuổi.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_112.jpg",
-    "width": 457,
-    "height": 344,
-    "chapter": "12",
-    "figureCode": "Hình 12.2",
-    "caption": "So sánh giày an toàn có quai giữ vững với các loại dép dễ gây trượt ngã.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_004.jpg",
-    "width": 623,
-    "height": 234,
-    "chapter": "3",
-    "figureCode": "Hình 3",
-    "caption": "Đánh giá Da liễu & Thang đo Khô da",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_005.jpg",
-    "width": 623,
-    "height": 232,
-    "chapter": "3",
-    "figureCode": "Hình 3",
-    "caption": "Đánh giá Biến dạng Vẹo ngón chân cái (Manchester Scale)",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_006.jpg",
-    "width": 623,
-    "height": 233,
-    "chapter": "3",
-    "figureCode": "Hình 3",
-    "caption": "Khám Mạch máu, Thần kinh & Nguy cơ Té ngã",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_009.jpg",
-    "width": 457,
-    "height": 407,
-    "chapter": "4",
-    "figureCode": "Hình 4",
-    "caption": "Phân biệt Vết chai (Callus) và Mắt cá (Corns)",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_010.jpg",
-    "width": 457,
-    "height": 408,
-    "chapter": "4",
-    "figureCode": "Hình 4",
-    "caption": "Mắt cá Cứng & Mắt cá Mềm Kẽ ngón",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_023.jpg",
-    "width": 457,
-    "height": 288,
-    "chapter": "5",
-    "figureCode": "Hình 5",
-    "caption": "Nhiễm trùng Da: Viêm mô tế bào & Nấm da chân",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_024.jpg",
-    "width": 457,
-    "height": 306,
-    "chapter": "5",
-    "figureCode": "Hình 5",
-    "caption": "Tầm soát Tiền ung thư & Ung thư da ở Chân",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_053.jpg",
-    "width": 457,
-    "height": 412,
-    "chapter": "6",
-    "figureCode": "Hình 6",
-    "caption": "Nấm móng chân (Onychomycosis)",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_054.jpg",
-    "width": 456,
-    "height": 523,
-    "chapter": "6",
-    "figureCode": "Hình 6",
-    "caption": "Móng mọc ngược & Móng sừng cừu",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_055.jpg",
-    "width": 456,
-    "height": 244,
-    "chapter": "6",
-    "figureCode": "Hình 6",
-    "caption": "Biến dạng Móng Hình kẹp & Bệnh lý Toàn thân",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_063.jpg",
-    "width": 457,
-    "height": 389,
-    "chapter": "7",
-    "figureCode": "Hình 7",
-    "caption": "Suy Tĩnh mạch Mạn tính & Phù Bạch huyết",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_064.jpg",
-    "width": 309,
-    "height": 366,
-    "chapter": "7",
-    "figureCode": "Hình 7",
-    "caption": "Loét Bàn chân Đái tháo đường & Loét Tỳ đè",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_084.jpg",
-    "width": 457,
-    "height": 344,
-    "chapter": "8",
-    "figureCode": "Hình 8",
-    "caption": "Vẹo Ngón chân cái (Hallux Valgus)",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_085.jpg",
-    "width": 457,
-    "height": 266,
-    "chapter": "8",
-    "figureCode": "Hình 8",
-    "caption": "Hạn chế & Cứng khớp Ngón chân cái (Hallux Rigidus)",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_086.jpg",
-    "width": 456,
-    "height": 383,
-    "chapter": "8",
-    "figureCode": "Hình 8",
-    "caption": "Biến dạng Ngón chân nhỏ & Viêm khớp Gút",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_098.jpg",
-    "width": 456,
-    "height": 344,
-    "chapter": "10",
-    "figureCode": "Hình 10",
-    "caption": "Hội chứng Đau gót chân & Bàn chân bẹt Mắc phải",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_099.jpg",
-    "width": 456,
-    "height": 344,
-    "chapter": "10",
-    "figureCode": "Hình 10",
-    "caption": "Biến dạng Haglund & Bệnh lý Gân Achilles",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_100.jpg",
-    "width": 310,
-    "height": 380,
-    "chapter": "10",
-    "figureCode": "Hình 10",
-    "caption": "Bàn chân Vòm cao (Pes Cavus) & Thoái hóa khớp",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_113.jpg",
-    "width": 457,
-    "height": 345,
-    "chapter": "11",
-    "figureCode": "Hình 11",
-    "caption": "Nẹp Cổ chân – Bàn chân (AFO)",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "figureCode": "Hình 3.5",
+    "caption": "Thang đo mức độ khô da bàn chân ở người cao tuổi từ bậc 1 (sần nhẹ) đến bậc 6 (nứt nẻ sâu)."
   },
   {
     "file": "img_003.jpg",
-    "width": 457,
-    "height": 594,
-    "chapter": "12",
-    "figureCode": "Hình 12",
-    "caption": "Tiêu chí Đôi giày An toàn Phòng chống Té ngã",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "chapter": "3",
+    "figureCode": "Hình 3.6",
+    "caption": "Thang điểm Manchester phân độ vẹo ngón chân cái (hallux valgus) từ A (bình thường) đến D (nặng)."
+  },
+  {
+    "file": "img_004.jpg",
+    "chapter": "3",
+    "figureCode": "Hình 3.8",
+    "caption": "Khám tầm vận động khớp cổ chân và nghiệm pháp nhón gót đánh giá sức cơ chi dưới."
+  },
+  {
+    "file": "img_009.jpg",
+    "chapter": "4",
+    "figureCode": "Hình 4.1",
+    "caption": "Vết chai (callus) lan tỏa ở mặt gan bàn chân dưới các chỏm xương đốt ngón chân giữa."
+  },
+  {
+    "file": "img_011.jpg",
+    "chapter": "4",
+    "figureCode": "Hình 4.4",
+    "caption": "Mắt cá cứng (heloma durum) khu trú rõ nét trên đệm ngón chân chịu ma sát."
   },
   {
     "file": "img_013.jpg",
-    "width": 456,
-    "height": 344,
     "chapter": "4",
-    "figureCode": "Hình 4",
-    "caption": "Bệnh nhân có dày sừng gan chân kèm đau nhói tại điểm chịu lực đang được bác sĩ chăm sóc bàn chân xử trí.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "figureCode": "Hình 4.6",
+    "caption": "Mắt cá mềm kẽ ngón chân (heloma molle) màu trắng mủn nằm giữa ngón thứ tư và thứ năm."
   },
   {
-    "file": "img_025.jpg",
-    "width": 457,
-    "height": 391,
+    "file": "img_022.jpg",
     "chapter": "5",
-    "figureCode": "Hình 5",
-    "caption": "Bệnh nhân cao tuổi nhập viện vì bàn chân sưng tấy, nóng đỏ lan nhanh và đau nhức dữ dội sau một vết nứt gan chân.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "figureCode": "Hình 5.3",
+    "caption": "Bệnh vảy nến mảng mạn tính ảnh hưởng mặt trước cẳng chân và mu bàn chân."
   },
   {
     "file": "img_026.jpg",
-    "width": 457,
-    "height": 293,
     "chapter": "5",
-    "figureCode": "Hình 5",
-    "caption": "Bệnh nhân mang giày kín thường xuyên, than bàn chân có mùi hôi nặng và da gan chân sần sùi.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "figureCode": "Hình 5.6",
+    "caption": "Viêm da ứ huyết và viêm mô tế bào cấp tính vùng cổ chân trên nền da tổn thương mạn tính."
   },
   {
     "file": "img_027.jpg",
-    "width": 309,
-    "height": 389,
     "chapter": "5",
-    "figureCode": "Hình 5",
-    "caption": "Bệnh nhân ngứa rát kéo dài vùng kẽ ngón và mặt gan chân kèm bong vảy da dai dẳng.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "figureCode": "Hình 5.7",
+    "caption": "Bệnh tiêu sừng dạng rỗ (pitted keratolysis) với nhiều hố nhỏ li ti vùng gót chân ẩm ướt."
   },
   {
-    "file": "img_028.jpg",
-    "width": 457,
-    "height": 360,
-    "chapter": "5",
-    "figureCode": "Hình 5",
-    "caption": "Bệnh nhân 76 tuổi có một cấu trúc sừng cứng nhô cao hình nón ở lòng bàn chân, không đau nhiều.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "file": "img_053.jpg",
+    "chapter": "6",
+    "figureCode": "Hình 6.11",
+    "caption": "Chứng dày bản móng (onychauxis) kèm biến dạng cuộn nhẹ ở ngón chân cái người cao tuổi."
   },
   {
-    "file": "img_029.jpg",
-    "width": 457,
-    "height": 365,
-    "chapter": "5",
-    "figureCode": "Hình 5",
-    "caption": "Bệnh nhân lớn tuổi có một mảng sắc tố thay đổi kích thước và màu sắc bất thường ở vùng chi dưới.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "file": "img_055.jpg",
+    "chapter": "6",
+    "figureCode": "Hình 6.13",
+    "caption": "Chứng móng sừng cừu (onychogryphosis) với bản móng dày, dài và cong vẹo đặc trưng."
   },
   {
     "file": "img_056.jpg",
-    "width": 457,
-    "height": 409,
     "chapter": "6",
-    "figureCode": "Hình 6",
-    "caption": "Bệnh nhân có khối cứng nâng đội bản móng ngón chân cái gây đau nhiều khi mang giày.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "figureCode": "Hình 6.14",
+    "caption": "U xương sụn dưới móng (subungual exostosis) nâng đội và làm biến dạng móng ngón chân cái."
   },
   {
-    "file": "img_057.jpg",
-    "width": 457,
-    "height": 456,
-    "chapter": "6",
-    "figureCode": "Hình 6",
-    "caption": "Bệnh nhân có nhiều móng chân đổi màu, tách nhẹ bờ móng và dày sừng dưới móng kèm tổn thương mảng vảy trên da.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
-  },
-  {
-    "file": "img_065.jpg",
-    "width": 457,
-    "height": 373,
+    "file": "img_062.jpg",
     "chapter": "7",
-    "figureCode": "Hình 7",
-    "caption": "Bệnh nhân nữ có chân sưng nhẹ, da vùng cổ chân trong sẫm màu xơ cứng kèm vết loét nông tái phát nhiều lần.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "figureCode": "Hình 7.1",
+    "caption": "Biểu hiện thiếu máu động mạch ngoại biên mạn tính: da bóng mỏng, rụng lông và đỏ tím khi thõng chân."
   },
   {
-    "file": "img_066.jpg",
-    "width": 457,
-    "height": 300,
+    "file": "img_063.jpg",
     "chapter": "7",
-    "figureCode": "Hình 7",
-    "caption": "Bệnh nhân đái tháo đường 20 năm, mất cảm giác bảo vệ hai chân, có vết loét sâu không đau dưới đầu xương bàn chân I.",
-    "source": "Các Vấn đề Bàn chân ở Người cao tuổi — Hylton B. Menz"
+    "figureCode": "Hình 7.2",
+    "caption": "Loét động mạch bờ rõ dạng đục lỗ ở đầu ngón chân thứ ba trên nền chi thiếu máu."
+  },
+  {
+    "file": "img_086.jpg",
+    "chapter": "8",
+    "figureCode": "Hình 8.2",
+    "caption": "Viêm bao hoạt dịch sưng đỏ vùng lồi xương trong ở bệnh nhân vẹo ngón chân cái (hallux valgus)."
+  },
+  {
+    "file": "img_089.jpg",
+    "chapter": "8",
+    "figureCode": "Hình 8.12",
+    "caption": "Cứng khớp ngón chân cái (hallux rigidus) với gai xương gồ rõ ở mặt lưng khớp bàn–ngón I."
+  },
+  {
+    "file": "img_100.jpg",
+    "chapter": "9",
+    "figureCode": "Hình 9.4",
+    "caption": "Hội chứng tiền trật khớp giai đoạn muộn với ngón chân thứ hai nâng cao và lệch trục."
+  },
+  {
+    "file": "img_103.jpg",
+    "chapter": "10",
+    "figureCode": "Hình 10.3",
+    "caption": "Bản đồ áp lực gan chân điển hình ở bệnh nhân suy chức năng gân cơ chày sau (bàn chân bẹt mắc phải)."
+  },
+  {
+    "file": "img_104.jpg",
+    "chapter": "10",
+    "figureCode": "Hình 10.5",
+    "caption": "Biến dạng Haglund với ụ xương phì đại mặt sau trên xương gót gây cọ xát gân Achilles."
+  },
+  {
+    "file": "img_114.jpg",
+    "chapter": "11",
+    "figureCode": "Hình 11.5",
+    "caption": "Các dụng cụ chỉnh hình silicon đúc sẵn: đệm gót, đệm bàn chân trước và miếng tách kẽ ngón."
+  },
+  {
+    "file": "img_120.jpg",
+    "chapter": "11",
+    "figureCode": "Hình 11.10",
+    "caption": "Nẹp cổ chân – bàn chân (AFO) dạng lò xo lá (trái) và dạng có khớp bản lề (phải)."
+  },
+  {
+    "file": "img_121.jpg",
+    "chapter": "12",
+    "figureCode": "Hình 12.1",
+    "caption": "Giày mũi nhọn chật hẹp không phù hợp gây chèn ép biến dạng bàn chân ở người cao tuổi."
+  },
+  {
+    "file": "img_126.jpg",
+    "chapter": "12",
+    "figureCode": "Hình 12.8",
+    "caption": "Thiết bị bọc đế chống trượt Yaktrax® Walker hỗ trợ phòng ngừa té ngã trên bề mặt trơn."
   }
 ]

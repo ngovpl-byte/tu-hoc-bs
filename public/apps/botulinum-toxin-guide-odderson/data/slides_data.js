@@ -27,8 +27,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ xóc mạnh lọ thuốc đã pha và luôn tránh tiêm dặm liên tục trong vòng vài tuần.",
-    "imageFile": "img_001.jpg",
-    "imageCaption": "Ống tiêm pha loãng tiêu chuẩn 50 U/ống (5 U/0,1 mL)",
+    "imageFile": "img_003.jpg",
+    "imageCaption": "Cặp bơm tiêm pha loãng chia liều 50 U/ống với nồng độ 5 U/0,1 mL giúp giảm nguy cơ khuếch tán.",
     "speakerNotes": "Nhấn mạnh nguyên tắc pha thuốc và phòng kháng thể."
   },
   {
@@ -119,7 +119,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Tiêm vùng dưới cằm và tuyến dưới hàm đòi hỏi liều thận trọng để phòng ngừa biến chứng khó nuốt.",
     "imageFile": "img_030.jpg",
-    "imageCaption": "Giải phẫu nhóm cơ nhai: cơ cắn, cơ thái dương và cơ chân bướm",
+    "imageCaption": "Sơ đồ đối chiếu lớp cơ cổ sau – lưng trên gồm cơ bán gai đầu (semispinalis capitis) và cơ dài đầu – cổ (longissimus).",
     "speakerNotes": "Phân biệt cơ mục tiêu của hai thể loạn trương lực hàm."
   },
   {
@@ -214,8 +214,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Với chuột rút người viết (writer's cramp), luôn dùng EMG liều thấp để giữ nguyên sức cầm bút của các ngón lành.",
-    "imageFile": "img_056.jpg",
-    "imageCaption": "Giải phẫu cơ gấp ngón cái dài, cơ khép và các cơ nội tại bàn tay",
+    "imageFile": "img_047.jpg",
+    "imageCaption": "Giải phẫu các cơ vận động ngón cái và mô cái gồm cơ gấp ngón cái dài/ngắn, cơ khép ngón cái và cơ đối chiếu.",
     "speakerNotes": "Hướng dẫn tiêm co cứng cổ tay và bàn tay."
   },
   {
@@ -306,8 +306,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Trong hội chứng cơ hình lê, sử dụng EMG hoặc siêu âm giúp đặt kim đúng bụng cơ mà không chạm dây thần kinh tọa.",
-    "imageFile": "img_083.jpg",
-    "imageCaption": "Các điểm tiêm thường dùng trong đau cơ màng vùng cổ – vai – lưng",
+    "imageFile": "img_078.jpg",
+    "imageCaption": "Giải phẫu cơ thang (trapezius) vùng cổ – vai – lưng trên trong hội chứng đau cơ màng (myofascial pain).",
     "speakerNotes": "Ứng dụng BoNT trong hội chứng đau mạn tính."
   },
   {

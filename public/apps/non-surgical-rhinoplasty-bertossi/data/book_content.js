@@ -70,7 +70,7 @@ window.BOOK_CHAPTERS = [
               [
                 "G' (Mô-đun đàn hồi)",
                 "Khả năng chống biến dạng và phục hồi hình dạng dưới lực nén",
-                "Chọn G' cao (20–25 mg/mL) để dựng sống mũi, trụ mũi và gai mũi trước"
+                "Chọn G' cao (> 300–500 Pa; nồng độ HA 20–25 mg/mL) để dựng sống mũi, trụ mũi và gai mũi trước"
               ],
               [
                 "G* (Mô-đun phức hợp)",
@@ -250,6 +250,11 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Cảnh báo an toàn: Tiêm nhầm vào lòng động mạch mũi lưng hoặc động mạch góc với áp lực cao có thể gây trào ngược dòng vào động mạch mắt dẫn đến mù lòa vĩnh viễn và hoại tử da cánh mũi."
+          },
+          {
+            "type": "callout",
+            "style": "pearl",
+            "text": "Động mạch trụ mũi (columellar artery) tách ra từ động mạch môi trên (thuộc hệ cảnh ngoài) và đi nông ở nền trụ mũi – đầu mũi; cần tiêm sâu đúng đường giữa sát sụn/xương để tránh tổn thương."
           }
         ]
       }
@@ -457,7 +462,7 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_020.jpg",
             "figureCode": "Hình 4.4",
-            "caption": "Tổn thương mụn rộp Herpes simplex hoạt động vùng mũi – chống chỉ định tuyệt đối tiêm chất làm đầy.",
+            "caption": "Hình ảnh 3D minh họa vùng đầu mũi đỏ bóng xung huyết khu trú cần loại trừ viêm hoặc tái hoạt HSV",
             "source": ""
           },
           {
@@ -595,7 +600,7 @@ window.BOOK_CHAPTERS = [
           },
           {
             "type": "paragraph",
-            "text": "Quy trình chuẩn bắt đầu bằng sát khuẩn da kỹ với dung dịch cồn 75% hoặc chlorhexidine, sử dụng gel HA có G' cao đến rất cao (20–25 mg/mL) đi qua kim 27G dài 13 mm hoặc cannula đầu tù 25G dài 38 mm."
+            "text": "Quy trình chuẩn bắt đầu bằng sát khuẩn da kỹ với dung dịch cồn 75% hoặc chlorhexidine, sử dụng gel HA có G' cao đến rất cao (> 300–500 Pa; 20–25 mg/mL) đi qua kim 27G dài 13 mm hoặc cannula đầu tù 25G dài 38 mm."
           },
           {
             "type": "callout",
@@ -654,14 +659,14 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_028.jpg",
             "figureCode": "Hình 6.4",
-            "caption": "Vị trí kim tiêm sâu chạm xương vùng lỗ hình quả lê để nâng đỡ nền đáy mũi bị lõm.",
+            "caption": "Kỹ thuật tiêm sâu sát màng xương vùng nền trụ mũi – gai mũi trước (Sn)",
             "source": ""
           },
           {
             "type": "image",
             "file": "img_038.jpg",
             "figureCode": "Hình 6.5",
-            "caption": "Kỹ thuật tiêm vào gai mũi trước (Sn) và vùng gốc cánh mũi bằng kim 27G.",
+            "caption": "Kỹ thuật tiêm sâu sát màng xương vùng đáy cánh mũi – lỗ hình quả lê",
             "source": ""
           },
           {
@@ -688,7 +693,7 @@ window.BOOK_CHAPTERS = [
               ],
               [
                 "Trụ mũi (Columella)",
-                "Lớp hạ bì sâu / giữa hai trụ sụn",
+                "Sâu đường giữa giữa hai trụ trong sụn cánh mũi lớn / sát gai mũi trước (tránh hạ bì nông)",
                 "0,1–0,2 mL",
                 "Đẩy trụ mũi ẩn ra ngoài, tăng vững chãi"
               ],
@@ -949,6 +954,11 @@ window.BOOK_CHAPTERS = [
             "type": "callout",
             "style": "warning",
             "text": "Tuyệt đối không trì hoãn tiêm hyaluronidase để chờ thử phản ứng da khi bệnh nhân đang có dấu hiệu thiếu máu cấp hoặc rối loạn thị lực."
+          },
+          {
+            "type": "callout",
+            "style": "warning",
+            "text": "Cửa sổ vàng cấp cứu tắc mạch võng mạc là 60–90 phút trước khi tổn thương võng mạc không hồi phục; đồng thời cân nhắc aspirin 300–325 mg (nếu không chống chỉ định) và luôn sẵn sàng adrenaline 1:1000 tiêm bắp phòng phản vệ khi dùng hyaluronidase liều cao."
           }
         ]
       },
@@ -969,7 +979,7 @@ window.BOOK_CHAPTERS = [
             "type": "image",
             "file": "img_044.jpg",
             "figureCode": "Hình 9.1",
-            "caption": "Biến chứng nốt viêm và liên quan màng sinh học (biofilm) đòi hỏi điều trị kháng sinh phối hợp giải thể HA.",
+            "caption": "Hình ảnh 3D minh họa biến chứng hoại tử da tím sẫm vùng cánh mũi – rãnh mũi má do tắc mạch",
             "source": ""
           },
           {

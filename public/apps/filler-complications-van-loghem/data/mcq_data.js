@@ -10,7 +10,7 @@ window.MCQ_DATA = [
       "Cannula đầu tù 25G hoàn toàn không thể đâm xuyên thành động mạch vùng mũi",
       "Phẫu thuật nâng mũi trước đó chỉ làm tăng nguy cơ hiệu ứng Tyndall chứ không ảnh hưởng giải phẫu động mạch",
       "Chỉ cần dùng kim sắc 30G tiêm chậm sát màng xương thì giải phẫu mạch máu sau phẫu thuật không còn đáng ngại",
-      "Mô xơ sẹo sau phẫu thuật cố định động mạch và làm tăng lực đẩy cần thiết, khiến cannula vẫn có nguy cơ xuyên thủng thành mạch"
+      "Mô xơ sẹo cố định động mạch và tăng lực đẩy khiến cannula dễ xuyên mạch"
     ],
     "correctIndex": 3,
     "explanation": "Theo chương 1, phẫu thuật trước đó (đặc biệt nâng mũi) làm thay đổi đường đi động mạch và hình thành mô xơ cứng. Mô xơ cản trở đầu cannula buộc bác sĩ phải dùng lực mạnh hơn, đồng thời cố định thành mạch khiến cannula đầu tù vẫn dễ đâm thủng động mạch."
@@ -26,7 +26,7 @@ window.MCQ_DATA = [
       "Axit hyaluronic (HA) nồng độ cao và mô-đun đàn hồi G' rất cao",
       "Gel HA hai pha có kích thước hạt lớn và tính hút ẩm mạnh",
       "Chất làm đầy có màu trắng đục tiêm vào lớp trung bì nông",
-      "Chất làm đầy có đặc tính hút ẩm thấp (như CaHA đặt đúng lớp) hoặc HA nồng độ thấp"
+      "Chất làm đầy ít hút ẩm (như CaHA đúng lớp) hoặc HA nồng độ thấp"
     ],
     "correctIndex": 3,
     "explanation": "Vùng dưới mắt có nguy cơ phù nề cao; sách khuyến cáo chọn HA nồng độ thấp hoặc sản phẩm có tính hút ẩm thấp như CaHA (không đặt nông). Gel G' cao và hút ẩm mạnh dễ gây ứ nước phù kéo dài hoặc vón cục; tiêm sản phẩm đục vào trung bì nông gây lộ màu vàng."
@@ -40,7 +40,7 @@ window.MCQ_DATA = [
     "question": "Vì sao việc liên kết chéo (cross-linking) các chuỗi axit hyaluronic giúp kéo dài hiệu quả thẩm mỹ nhưng đồng thời làm tăng nguy cơ phản ứng viêm muộn?",
     "options": [
       "Liên kết chéo làm giảm độ nhớt xuống dưới độ nhớt của máu nên kích hoạt đông máu nội mạch",
-      "Liên kết chéo làm thay đổi cấu trúc không gian 3 chiều của HA, khiến hyaluronidase nội sinh khó tiếp cận và hệ miễn dịch dễ nhận diện là vật lạ",
+      "Liên kết chéo làm đổi cấu trúc 3D, cản hyaluronidase nội sinh tiếp cận",
       "Liên kết chéo biến đổi HA thành chất không tự tiêu vĩnh viễn không thể thủy phân bởi bất kỳ enzyme nào",
       "Liên kết chéo luôn phóng thích trực tiếp histamine từ tế bào mast ngay khi tiếp xúc mô dưới da"
     ],
@@ -58,7 +58,7 @@ window.MCQ_DATA = [
       "Tiêm chất làm đầy trong trung bì nông để làm dày lớp da che phủ ban đỏ",
       "Phối hợp nhiều vùng tiêm khối lượng lớn trong một buổi duy nhất",
       "Bắt buộc kê đơn aspirin trước tiêm để cải thiện vi tuần hoàn vùng mũi má",
-      "Chỉ đặt chất làm đầy ở lớp dưới da (tránh tiêm nông trong da) và chia nhỏ liệu trình vì nguy cơ tân mạch và phù/ban đỏ cao hơn"
+      "Tiêm lớp dưới da (tránh trong da) và chia nhỏ liệu trình vì dễ phù/ban đỏ"
     ],
     "correctIndex": 3,
     "explanation": "Bảng 1 (tr.16) nêu rõ với bệnh nhân trứng cá đỏ (rosacea): nguy cơ ban đỏ, phù nề sau điều trị và tân mạch tăng cao, do đó phải chia liệu trình thành nhiều lần và chỉ đặt filler ở lớp dưới da (không tiêm vào lớp bì nông)."
@@ -89,7 +89,7 @@ window.MCQ_DATA = [
     "options": [
       "Cả HA và CaHA đều không tác động lên choke vessels mà chỉ gây tắc tĩnh mạch hạ lưu",
       "HA gây giãn mạnh choke vessels làm filler lan xa, còn CaHA gây co thắt mạch tức thì",
-      "HA gây viêm nội mạch và co thắt choke vessels mạnh khiến tổn thương thiếu máu nặng dù ở liều thấp; CaHA ít gây co thắt mạch nên có thể lan rộng sang nhiều angiosome nếu tiêm liều lớn",
+      "HA gây co thắt choke vessels mạnh dù liều thấp; CaHA ít co thắt nên lan xa",
       "CaHA gây thiếu máu cục bộ nặng hơn HA ở thể tích siêu nhỏ dưới 0,02 mL"
     ],
     "correctIndex": 2,
@@ -106,7 +106,7 @@ window.MCQ_DATA = [
       "Vì liều lớn hơn 0,025 mL chắc chắn gây sốc phản vệ qua trung gian IgE",
       "Vì bơm tiêm 1 mL không thể tạo áp lực đẩy được khối lượng lớn hơn 0,025 mL",
       "Vì hyaluronidase trong cơ thể chỉ trung hòa được tối đa 0,025 mL HA trong một ngày",
-      "Vì thể tích cần thiết để cục tắc di chuyển ngược dòng tới chỗ phân nhánh động mạch võng mạc trung tâm là khoảng 0,04–0,12 mL"
+      "Vì thể tích đủ để cục tắc trào ngược tới động mạch võng mạc chỉ 0,04–0,12 mL"
     ],
     "correctIndex": 3,
     "explanation": "Khoảng thể tích trung bình để cột filler đi ngược dòng từ vùng mặt quanh mắt đến chỗ phân nhánh động mạch võng mạc trung tâm là 0,04–0,12 mL. Giới hạn bolus tối đa ≤ 0,025 mL (liều JVL) làm giảm nguy cơ mù lòa xuống gần như bằng không."
@@ -121,11 +121,11 @@ window.MCQ_DATA = [
     "options": [
       "Thử nghiệm hút ngược luôn có độ nhạy 100% với mọi loại filler nhưng phải dùng kim 18G",
       "Chỉ cần kéo pít-tông đủ 0,5 giây là mọi loại gel đều cho kết quả chính xác",
-      "Độ nhớt phức hợp của filler rất cao (hàng chục đến hàng trăm nghìn cP so với máu ~3.000–4.000 cP) khiến kết quả hút ngược âm tính có giá trị tiên đoán thấp (nhiều âm tính giả)",
+      "Độ nhớt filler rất cao khiến thử nghiệm hút ngược cho nhiều âm tính giả",
       "Thử nghiệm hút ngược chỉ có giá trị khi tiêm chất làm đầy bằng cannula 22G"
     ],
     "correctIndex": 2,
-    "explanation": "Theo bảng độ nhớt phần 1.6 [tr.23–25], filler có độ nhớt η* từ 7.307 đến 349.830 cP (cao gấp nhiều lần máu 3.000–4.000 cP), do đó cần lực hút lớn và thời gian giữ lâu (nhiều sản phẩm mất 6–10 giây trong thử nghiệm chuẩn). Kết quả hút âm tính có độ nhạy thấp và không đảm bảo đầu kim nằm ngoài mạch máu."
+    "explanation": "Theo bảng độ nhớt phần 1.6, filler có độ nhớt η* từ 7.307 đến 349.830 cP (cao gấp nhiều lần máu 3.000–4.000 cP), do đó cần lực hút lớn và thời gian giữ lâu (nhiều sản phẩm mất 6–10 giây trong thử nghiệm chuẩn). Kết quả hút âm tính có độ nhạy thấp và không đảm bảo đầu kim nằm ngoài mạch máu."
   },
   {
     "id": "mcq_9",
@@ -136,7 +136,7 @@ window.MCQ_DATA = [
     "question": "Trong nghiên cứu mổ xác, hai điều kiện giải phẫu – kỹ thuật nào khiến ngay cả ống thông đầu tù (cannula 27G hoặc 22G) vẫn có thể đi lạc vào lòng động mạch một cách dễ dàng?",
     "options": [
       "Động mạch di động lỏng lẻo trong mô mỡ và cannula đi vuông góc với trục mạch",
-      "Động mạch được cố định tương đối bởi mô xung quanh (mô xơ/ống thần kinh) và cannula đi song song với trục động mạch",
+      "Động mạch bị cố định bởi mô xơ và cannula đi song song trục động mạch",
       "Động mạch nằm sát màng xương và bệnh nhân đang dùng thuốc kháng histamine",
       "Sử dụng cannula dài > 50 mm kèm kỹ thuật lăn tròn đầu ống thông"
     ],
@@ -153,7 +153,7 @@ window.MCQ_DATA = [
     "options": [
       "Kéo căng da cánh mũi sang hai bên để làm mỏng lớp bì",
       "Bóp chặt hai lỗ mũi yêu cầu bệnh nhân thở bằng miệng",
-      "Ấn nhẹ giữ chặt điểm giữa hai xương mũi để nén tạm thời dòng chảy động mạch trên ròng rọc, động mạch sống mũi và các nhánh nối",
+      "Ép nhẹ điểm giữa hai xương mũi để nén tạm thời dòng chảy động mạch",
       "Xoa bóp mạnh liên tục sống mũi ngay trong lúc đang bơm chất làm đầy"
     ],
     "correctIndex": 2,
@@ -186,7 +186,7 @@ window.MCQ_DATA = [
       "Sự tăng sinh các mao mạch tĩnh mạch giãn rộng bên trên lớp màng xương",
       "Sự kết tủa sắc tố hemosiderin từ hồng cầu thoát mạch bao quanh khối HA",
       "Phản ứng oxy hóa hóa học giữa BDDE và melanin ở lớp tế bào đáy",
-      "Sự hấp thụ một phần ánh sáng bước sóng dài (đỏ) và tán xạ chọn lọc ánh sáng bước sóng ngắn (xanh) qua lớp gel nông"
+      "Hấp thụ ánh sáng bước sóng dài (đỏ) và tán xạ bước sóng ngắn (xanh)"
     ],
     "correctIndex": 3,
     "explanation": "Trang 34 giải thích hiệu ứng Tyndall xảy ra khi gel HA trong suốt đặt quá nông ở vùng da mỏng (như rãnh lệ), dẫn đến hấp thụ một phần ánh sáng đỏ và phản xạ/tán xạ ánh sáng bước sóng ngắn tạo sắc xanh."
@@ -200,7 +200,7 @@ window.MCQ_DATA = [
     "question": "Hai tháng sau một tụ máu lớn vùng má do tiêm filler, bệnh nhân vẫn còn vết sậm màu nâu vàng dai dẳng tại vị trí bầm cũ do lắng đọng hemosiderin. Lựa chọn điều trị phù hợp theo thuật toán đổi màu da là gì?",
     "options": [
       "Tiêm hyaluronidase liều 500 U pha lidocaine 2%",
-      "Laser nhuộm xung (PDL) / laser KTP (phổ hấp thụ của hemoglobin) hoặc bôi acid thioglycolic tại chỗ",
+      "Laser nhuộm xung (PDL), laser KTP hoặc bôi acid thioglycolic tại chỗ",
       "Chườm lạnh sâu liên tục 30 phút mỗi ngày",
       "Tiêm triamcinolone 40 mg/mL nội tổn thương mỗi 2 tuần"
     ],
@@ -215,10 +215,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.33–34",
     "question": "Một bệnh nhân có loại da Fitzpatrick V xuất hiện tăng sắc tố sau viêm (PIH) không cải thiện sau 3 tháng bôi kem chống nắng SPF 50 và hydroquinone + tretinoin. Thiết bị ánh sáng/laser nào phù hợp nhất trong thuật toán?",
     "options": [
-      "Laser Nd:YAG",
-      "IPL năng lượng cao",
-      "Laser CO2 bóc tách toàn bề mặt",
-      "Laser Argon bước sóng 448 nm"
+      "Laser Nd:YAG bước sóng 1064 nm an toàn hơn",
+      "Ánh sáng xung mạnh IPL năng lượng cao",
+      "Laser CO2 bóc tách toàn bộ bề mặt da",
+      "Laser Argon bước sóng ngắn 448 nm"
     ],
     "correctIndex": 0,
     "explanation": "Thuật toán đổi màu da (tr.34) phân tách rõ điều trị PIH kháng trị sau 3 tháng theo loại da: loại da Fitzpatrick I–IV dùng IPL, còn loại da sẫm màu V–VI chọn laser Nd:YAG để giảm nguy cơ bỏng và tăng sắc tố dội ngược."
@@ -233,7 +233,7 @@ window.MCQ_DATA = [
     "options": [
       "Tiêm ngay 1.500 U hyaluronidase mỗi giờ như tắc mạch cấp",
       "Kê prednisolone 50 mg/ngày kèm kháng sinh phổ rộng 10 ngày",
-      "Theo dõi và trấn an vì đa số trường hợp tân mạch tự mờ dần trong 3–12 tháng; chỉ cân nhắc IPL hoặc laser mạch máu nếu tồn tại dai dẳng",
+      "Theo dõi trấn an vì đa số tự mờ sau 3–12 tháng; cân nhắc IPL nếu kéo dài",
       "Rạch dẫn lưu để giải phóng áp lực mô tại rãnh mũi má"
     ],
     "correctIndex": 2,
@@ -250,7 +250,7 @@ window.MCQ_DATA = [
       "Tiêm hyaluronidase 1.500 U trực tiếp vào môi để loại bỏ dị nguyên",
       "Chườm đá vùng môi và tiêm dexamethasone 4 mg bắp thịt trước khi đánh giá thêm",
       "Cho uống 1 viên levocetirizine 5 mg và theo dõi thêm 30 phút",
-      "Gọi xe cấp cứu, đặt bệnh nhân nằm ngửa kê cao chân và tiêm bắp ngay 0,3–0,5 mg epinephrine"
+      "Gọi cấp cứu, đặt nằm ngửa kê cao chân và tiêm bắp ngay 0,3–0,5 mg epinephrine"
     ],
     "correctIndex": 3,
     "explanation": "Đây là phản ứng phản vệ độ II–IV (có triệu chứng hô hấp và tim mạch). Thuật toán Hình 6 (tr.36) chỉ định gọi cấp cứu, đặt nằm ngửa kê cao chân và tiêm bắp ngay 0,3–0,5 mg epinephrine, đảm bảo đường thở, lập đường truyền TM, sau đó phối hợp clemastine, dexamethasone, salbutamol nếu co thắt phế quản và theo dõi nội viện 24 giờ."
@@ -295,7 +295,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.37–38",
     "question": "Bệnh nhân bị phù nề vùng gò má mức độ nhẹ sau tiêm HA rãnh lệ 5 ngày, không có dấu hiệu nhiễm trùng hay triệu chứng toàn thân. Theo thuật toán phù nề, xử trí bước đầu thích hợp là gì?",
     "options": [
-      "Nằm kê cao đầu vào ban đêm, xoa bóp dẫn lưu bạch huyết; nếu không cải thiện sau 4 tuần thì dùng hyaluronidase",
+      "Nằm kê cao đầu, xoa bóp dẫn lưu bạch huyết; dùng hyaluronidase sau 4 tuần",
       "Uống amoxicillin/clavulanate 625 mg 3 lần/ngày kết hợp clindamycin",
       "Phẫu thuật cắt bỏ ngay dải dây chằng ORL để giải áp bạch huyết",
       "Tiêm bắp epinephrine 0,5 mg và nhập viện theo dõi 24 giờ"
@@ -313,7 +313,7 @@ window.MCQ_DATA = [
     "options": [
       "Phản ứng tự miễn dịch qua phức hợp MHC lớp II",
       "Tắc nghẽn toàn bộ hệ tĩnh mạch cảnh trong hai bên",
-      "Nổi mề đay vật lý do chấn thương mô nhẹ gây giải phóng histamine trực tiếp, chứ không phải dị ứng IgE thực sự",
+      "Nổi mề đay vật lý do chấn thương mô giải phóng histamine, không phải dị ứng IgE",
       "Sự phân hủy thủy phân toàn bộ khối HA ngay trong 5 phút đầu"
     ],
     "correctIndex": 2,
@@ -329,7 +329,7 @@ window.MCQ_DATA = [
     "options": [
       "Chỉ cần sát khuẩn đúng một chấm nhỏ 2 mm tại điểm đâm kim",
       "Không cần tháo trang sức nếu đã mang găng tay khám thông thường",
-      "Vỏ ngoài của các ống tiêm filler thương mại (ngoại trừ một số ít như Radiesse) không được đóng gói vô trùng nên cần kỹ thuật không chạm",
+      "Vỏ ngoài ống tiêm thường không vô trùng nên cần áp dụng kỹ thuật không chạm",
       "Có thể sử dụng lại cùng một kim sắc cho nhiều vùng khác nhau để giảm chi phí"
     ],
     "correctIndex": 2,
@@ -360,7 +360,7 @@ window.MCQ_DATA = [
     "question": "Một bệnh nhân xuất hiện 4 ổ áp xe nhỏ sưng nóng dao động ở cả hai bên má 5 ngày sau tiêm HA, trong khi kỹ thuật viên đã sát khuẩn da kỹ trước tiêm. Việc xuất hiện NHIỀU ổ áp xe đồng thời gợi ý nguyên nhân nào nhất và xử trí ra sao?",
     "options": [
       "Gợi ý tái hoạt virus Herpes simplex; chỉ định valaciclovir 500 mg",
-      "Gợi ý nhiễm khuẩn từ bên trong ống tiêm/sản phẩm trước khi tiêm; cần rạch dẫn lưu, để hở rửa sạch, gửi dịch cấy khuẩn và dùng kháng sinh",
+      "Gợi ý nhiễm khuẩn từ ống tiêm; cần rạch dẫn lưu, cấy khuẩn và dùng kháng sinh",
       "Chắc chắn là tụ máu vô trùng; chỉ cần chườm ấm tại nhà",
       "Gợi ý dị ứng lidocaine đơn thuần; chỉ cần bôi kem corticoid"
     ],
@@ -391,10 +391,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.41",
     "question": "Hai ngày sau tiêm filler vùng rãnh mũi má và cánh mũi, bệnh nhân xuất hiện các mụn nước nhỏ trên nền da tím sẫm ở cánh mũi – vị trí trước đây bệnh nhân CHƯA TỪNG bị mụn rộp môi. Thái độ lâm sàng đúng đắn nhất là gì?",
     "options": [
-      "Cảnh giác cao độ với biến chứng tổn thương/tắc nghẽn mạch máu gây hoại tử da giai đoạn mụn mủ/mụn nước",
-      "Chẩn đoán chắc chắn nhiễm Herpes simplex tiên phát và chỉ cho uống valaciclovir về nhà theo dõi",
-      "Chích vỡ toàn bộ mụn nước và đắp kem vitamin K",
-      "Tiêm bổ sung steroid nội tổn thương ngay vào nền da tím"
+      "Cảnh giác tắc mạch gây hoại tử da giai đoạn mụn mủ",
+      "Chẩn đoán chắc chắn nhiễm Herpes tiên phát và cho uống valaciclovir",
+      "Chích vỡ toàn bộ mụn nước và đắp kem vitamin K tại nhà",
+      "Tiêm bổ sung steroid nội tổn thương vào vùng da đang tím tái"
     ],
     "correctIndex": 0,
     "explanation": "Trang 41 cảnh báo trực tiếp: khi thấy mụn nước xuất hiện NGOÀI vùng nhiễm virus herpes simplex quen thuộc của bệnh nhân, phải lập tức nghi ngờ nghiêm túc tình trạng tổn thương mạch máu (thiếu máu/hoại tử da có thể tạo mụn nước/mụn mủ giả herpes)."
@@ -409,7 +409,7 @@ window.MCQ_DATA = [
     "options": [
       "Cần 5 năm để HA tự nhiên phục hồi nên chỉ tiêm hyaluronidase trong cấp cứu mù lòa",
       "Hyaluronidase chỉ tác động lên HA ngoại sinh và hoàn toàn không cắt được HA tự nhiên",
-      "Tác dụng này có thể hồi phục vì HA tự nhiên của cơ thể được tái tạo liên tục với thời gian bán hủy chỉ 3–5 phút trong máu và dưới 1 ngày trong mô liên kết",
+      "Có thể hồi phục vì HA tự nhiên tái tạo nhanh (bán hủy < 1 ngày trong mô)",
       "Bệnh nhân phải uống bổ sung collagen và HA hàng ngày trong 6 tháng sau tiêm hyaluronidase"
     ],
     "correctIndex": 2,
@@ -424,7 +424,7 @@ window.MCQ_DATA = [
     "question": "Một nốt sần CaHA không viêm vùng má được phát hiện sau tiêm 3 tuần. Vì sao việc xoa bóp mạnh kèm tiêm dung dịch muối sinh lý/nước vô trùng cần thực hiện sớm trong vòng 4–6 tuần đầu?",
     "options": [
       "Vì sau 6 tuần CaHA chuyển hóa thành dầu silicone không thể tác động",
-      "Vì sau 4–6 tuần CaHA kích thích tăng sinh collagen tạo khung mô xơ chắc bao quanh các vi hạt, khiến việc phân tán trở nên rất khó khăn",
+      "Vì sau 4–6 tuần CaHA tạo khung mô xơ chắc bao bọc vi hạt",
       "Vì dung dịch muối sinh lý chỉ có tác dụng thẩm thấu trong tháng đầu sau sản xuất",
       "Vì sau 6 tuần hyaluronidase mới bắt đầu có khả năng hòa tan CaHA"
     ],
@@ -440,7 +440,7 @@ window.MCQ_DATA = [
     "question": "Tiêu chuẩn chẩn đoán lâm sàng Hội chứng Đáp ứng Viêm Muộn (LIRS) theo cuốn sách bao gồm yếu tố nào sau đây?",
     "options": [
       "Bắt buộc phải có cả 4 dấu hiệu sưng, nóng, đỏ, đau và khởi phát trong 48 giờ đầu",
-      "Có ít nhất 2 trong 4 dấu hiệu (ban đỏ, phù nề, ấn đau, nốt sần sờ thấy) và khởi phát không sớm hơn 3 tuần sau tiêm",
+      "Có ≥ 2 dấu hiệu viêm (đỏ, phù, đau, nốt) khởi phát sau tiêm ≥ 3 tuần",
       "Bắt buộc có kết quả sinh thiết mô học cho thấy tế bào khổng lồ đa nhân",
       "Chỉ xảy ra duy nhất sau khi tiêm chất làm đầy không tiêu vĩnh viễn"
     ],
@@ -455,7 +455,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.45–46",
     "question": "Một phụ nữ 38 tuổi tiêm HA vùng má cách đây 8 tháng, nay đột ngột sưng đỏ nhẹ, ấn hơi đau tại đúng vị trí tiêm HA cũ đúng 3 ngày sau khi tiêm mũi vắc-xin phòng COVID-19. Nhận định nào sau đây là phù hợp nhất?",
     "options": [
-      "Nhiều trường hợp LIRS sau tiêm chủng tự giới hạn lành tính trong vài ngày; có thể theo dõi hoặc dùng hyaluronidase/ức chế ACE (lisinopril) và tránh corticosteroid nếu không muốn làm giảm đáp ứng vắc-xin",
+      "Đa số tự giới hạn; có thể theo dõi, dùng hyaluronidase hoặc ức chế ACE",
       "Bắt buộc khởi động ngay prednisolone 50 mg/ngày vì mọi ca LIRS đều tiến triển hoại tử",
       "Chắc chắn bệnh nhân bị áp xe do tụ cầu vàng, cần rạch rộng dẫn lưu ngay",
       "Cần tiêm bổ sung HA mới đè lên vùng sưng để tái cân bằng áp lực thẩm thấu"
@@ -472,7 +472,7 @@ window.MCQ_DATA = [
     "question": "Vì sao tiêm hyaluronidase trực tiếp vào tổn thương vẫn được khuyến cáo là lựa chọn bước đầu cho các nốt LIRS liên quan HA ngay cả khi nghi ngờ có vai trò của màng sinh học (biofilm)?",
     "options": [
       "Hyaluronidase có tính chất như một kháng sinh nhóm macrolide tiêu diệt trực tiếp S. epidermidis",
-      "Hyaluronidase không chỉ phân giải HA liên kết chéo mà còn phá vỡ nền chất nền (matrix) mà màng sinh học bám vào, giúp giải phóng phản ứng dị vật",
+      "Hyaluronidase phá vỡ nền chất nền nơi màng sinh học bám vào mô",
       "Hyaluronidase kích thích sản sinh interferon-gamma tiêu diệt vi khuẩn nội bào",
       "Hyaluronidase làm tăng độ pH mô lên 10 để bất hoạt P. acnes"
     ],
@@ -487,10 +487,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.48",
     "question": "Theo tổng hợp các ca biến cố mạch máu gây ảnh hưởng thị lực vùng mặt được trích dẫn trong sách, những vị trí tiêm nào có tỷ lệ biến cố cao nhất?",
     "options": [
-      "Cằm và đường viền hàm dưới",
+      "Vùng cằm và dọc đường viền xương hàm dưới",
       "Mũi, vùng giữa hai lông mày (gian mày), trán và rãnh mũi má",
-      "Dái tai và vùng cổ bên",
-      "Vùng môi dưới và rãnh marionette"
+      "Vùng dái tai và vùng da cổ phía bên",
+      "Vùng môi dưới và rãnh khóe miệng marionette"
     ],
     "correctIndex": 1,
     "explanation": "Trang 48 trích dẫn dữ liệu tổng quan: vị trí phổ biến nhất gây biến đổi thị lực là mũi (n=52), vùng giữa hai lông mày (n=51), trán (n=21) và rãnh mũi má (n=20); và từ 2015–2018 có tới 81,3% ca liên quan tiêm HA."
@@ -505,7 +505,7 @@ window.MCQ_DATA = [
     "options": [
       "Chườm đá lạnh liên tục trong 3 giờ và uống clindamycin 600 mg",
       "Tiêm 50 U hyaluronidase pha nước muối tại một điểm duy nhất rồi cho bệnh nhân về nhà theo dõi 48 giờ",
-      "Tiêm 1.500 U hyaluronidase pha 3 mL lidocaine 2% khắp vùng thiếu máu và lặp lại mỗi giờ tới khi hồi phục mao mạch bình thường, kèm chườm ấm và aspirin 500–625 mg ngày 1",
+      "Tiêm 1.500 U hyaluronidase pha lidocaine lặp lại mỗi giờ kèm chườm ấm, aspirin",
       "Tiêm triamcinolone 40 mg/mL vào vùng da tái nhợt để chống viêm nội mạc"
     ],
     "correctIndex": 2,
@@ -522,7 +522,7 @@ window.MCQ_DATA = [
       "Vì lidocaine làm tăng hoạt tính enzyme hyaluronidase lên gấp 10 lần",
       "Vì lidocaine có khả năng chống đông tương đương heparin trọng lượng phân tử thấp",
       "Vì nước muối sinh lý làm kết tủa ngay lập tức phân tử HA thành khối rắn",
-      "Vì lidocaine giúp giảm đau khi tiêm nhiều lần và có đặc tính gây giãn mạch hỗ trợ tái tưới máu"
+      "Vì lidocaine giúp giảm đau khi tiêm nhiều lần và gây giãn mạch hỗ trợ"
     ],
     "correctIndex": 3,
     "explanation": "Trang 51 và 94 giải thích: trong biến chứng mạch máu, khuyến cáo pha hyaluronidase với lidocaine 2% không chứa epinephrine nhằm tận dụng đặc tính giãn mạch (và giảm đau) của lidocaine, tránh epinephrine vì gây co mạch."
@@ -536,7 +536,7 @@ window.MCQ_DATA = [
     "question": "Một bác sĩ vô tình tiêm khoảng 0,2 mL CaHA (Radiesse®) vào nhánh động mạch mặt khi tiêm rãnh mũi má, khiến da vùng cánh mũi tái nhợt và xuất hiện livedo reticularis. Vì CaHA không tan bởi hyaluronidase, vai trò của hyaluronidase trong phác đồ xử trí ca này là gì?",
     "options": [
       "Chống chỉ định tuyệt đối dùng hyaluronidase khi tắc mạch do CaHA",
-      "Vẫn tiêm 600 U hyaluronidase (trong lidocaine 2%) cho mỗi 0,1 mL CaHA nghi vào mạch mỗi 2 giờ nhờ tác dụng giảm phù nề và chống viêm, kết hợp giãn mạch, aspirin, corticoid giảm liều và chườm ấm",
+      "Vẫn tiêm 600 U hyaluronidase/0,1 mL CaHA mỗi 2 giờ kèm giãn mạch, aspirin",
       "Chỉ tiêm hyaluronidase nếu sau 7 ngày vùng da đã chuyển sang hoại tử đen",
       "Thay thế hoàn toàn aspirin và các thuốc giãn mạch khác"
     ],
@@ -554,7 +554,7 @@ window.MCQ_DATA = [
       "Siêu âm Doppler bắt buộc phải tiêm thuốc cản quang iod trước khi quét",
       "Sóng siêu âm làm biến tính nhiệt các chuỗi HA ngay trong ống tiêm",
       "Siêu âm Doppler chỉ phát hiện được tĩnh mạch chứ không phát hiện được động mạch vùng mặt",
-      "Độ phân giải hạn chế không thấy được các tiểu động mạch nối nhỏ, khó dùng kim ngắn vuông góc, làm mất bàn tay không thuận cố định mô và tăng nguy cơ mất vô trùng"
+      "Độ phân giải kém với mạch nhỏ, mất tay cố định mô và dễ mất vô trùng"
     ],
     "correctIndex": 3,
     "explanation": "Trang 49 liệt kê 4 nhược điểm của DUS khi dùng trực tiếp lúc tiêm: (1) cảm giác an toàn giả tạo vì bỏ sót hàng nghìn mạch máu đường kính nhỏ, (2) không tiêm được bằng kim nhỏ/ngắn vuông góc, (3) không dùng được bàn tay không thuận vốn rất quan trọng để cố định và định hướng mô, (4) vấn đề vô trùng do gel và bọc đầu dò."
@@ -583,7 +583,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.55",
     "question": "Trong khi đang tiêm HA vùng gian mày, bệnh nhân đột ngột kêu đau nhói mắt phải, mờ mắt hoàn toàn kèm sụp mí nhẹ và chóng mặt. Khi gọi cấp cứu chuyển viện, lưu ý sống còn nào về nơi tiếp nhận được nhấn mạnh trong phác đồ?",
     "options": [
-      "Liên hệ và chuyển TRỰC TIẾP tới bác sĩ/khoa Nhãn khoa bệnh viện, không đi qua phòng Cấp cứu thông thường để tránh mất thời gian vàng",
+      "Liên hệ chuyển TRỰC TIẾP tới khoa Nhãn khoa, không qua Cấp cứu đa khoa",
       "Chuyển tới phòng khám Da liễu gần nhất để tiêm thêm hyaluronidase vùng trán",
       "Giữ bệnh nhân tại phòng khám 2 giờ chờ kết quả xoa bóp rồi mới gọi xe cấp cứu",
       "Chuyển vào phòng Cấp cứu đa khoa để chụp CT sọ não thường quy trước"
@@ -601,7 +601,7 @@ window.MCQ_DATA = [
     "options": [
       "Ấn mạnh giữ liên tục không nhả trong 5 phút mỗi lần",
       "Ấn rung nhẹ vùng thái dương ngoài góc mắt 1 lần mỗi 10 phút",
-      "Ấn lõm nhẹ nhãn cầu 1–3 mm qua mi mắt nhắm với tần số nhanh 2–3 lần/giây, lặp lại liên tục trong suốt quá trình chờ và vận chuyển",
+      "Ấn lõm nhẹ nhãn cầu 1–3 mm qua mi nhắm với tần số 2–3 lần/giây liên tục",
       "Chườm đá trực tiếp lên giác mạc mở trong 15 phút"
     ],
     "correctIndex": 2,
@@ -618,7 +618,7 @@ window.MCQ_DATA = [
       "Để gây mê nhẹ giúp bệnh nhân không cảm thấy đau khi xoa bóp mắt",
       "Để làm giảm nhanh nhịp tim và huyết áp động mạch cảnh",
       "Để tăng nồng độ oxy tinh khiết trực tiếp vào xoang hàm",
-      "Để làm tăng nồng độ CO2 máu, gây giãn các động mạch võng mạc giúp tăng khả năng cục tắc di chuyển xuống hạ lưu"
+      "Để tăng CO2 máu gây giãn động mạch võng mạc đẩy cục tắc trôi"
     ],
     "correctIndex": 3,
     "explanation": "Trang 54 và 58 giải thích hít thở lại trong túi giấy làm tăng nồng độ CO2, từ đó làm giãn động mạch võng mạc và giảm áp lực nội nhãn, tạo điều kiện cho cục tắc bong và trôi xuống hạ lưu."
@@ -633,7 +633,7 @@ window.MCQ_DATA = [
     "options": [
       "Với CaHA cần tiêm gấp đôi liều hyaluronidase vào khoang sau nhãn cầu",
       "Với CaHA không cần xoa bóp nhãn cầu vì các hạt vi cầu sẽ tự tan sau 10 phút",
-      "Với CaHA không có chất đối kháng trực tiếp nên KHÔNG tiêm khoang sau nhãn cầu; tập trung tối đa vào xoa bóp nhãn cầu, hít thở lại túi giấy, nhỏ timolol 0,5%/brinzolamide 1% và aspirin",
+      "Không tiêm sau nhãn cầu; tập trung xoa bóp mắt, thở túi giấy và hạ nhãn áp",
       "Với CaHA chỉ cần dùng thuốc kháng histamine tiêm tĩnh mạch"
     ],
     "correctIndex": 2,
@@ -650,7 +650,7 @@ window.MCQ_DATA = [
       "PLLA có màu đục nên rất dễ nhìn thấy khi đổi màu máu",
       "PLLA làm giãn mạch tại chỗ khiến áp lực động mạch tăng gấp đôi",
       "PLLA có tính từ trường đẩy hồng cầu về phía pít-tông",
-      "PLLA sau hoàn nguyên là hỗn dịch dạng nước độ nhớt thấp nên máu dễ dàng được hút ngược qua lòng kim"
+      "PLLA là hỗn dịch dạng nước độ nhớt thấp nên máu dễ hút ngược qua lòng kim"
     ],
     "correctIndex": 3,
     "explanation": "Trang 59 giải thích: trái ngược với gel HA hay CaHA rất nhớt và đàn hồi, PLLA về bản chất là hỗn dịch lỏng dạng nước nên dễ dàng kiểm tra bằng test hút ngược trước tiêm."
@@ -696,7 +696,7 @@ window.MCQ_DATA = [
     "question": "Sáu tuần sau khi tiêm PLLA vùng má, bệnh nhân sờ thấy một nốt đơn độc nhỏ cỡ hạt đậu, không sưng đỏ, không đau. Yếu tố kỹ thuật nào thường gây ra loại nốt này và bước xử trí đầu tiên phù hợp là gì?",
     "options": [
       "Do nhiễm lao không điển hình; cần phẫu thuật cắt bỏ rộng ngay",
-      "Do pha quá đặc (< 9 mL), tiêm nông/dồn điểm hoặc thiếu xoa bóp; xử trí bằng tiêm nước cất/lidocaine giúp phân tán hạt PLLA kết hợp xoa bóp chắc và chọc tách kim",
+      "Do pha quá đặc hoặc tiêm nông; xử trí tiêm nước/lidocaine kết hợp xoa bóp",
       "Do phản vệ muộn IgE; tiêm epinephrine bắp",
       "Do tắc động mạch góc; tiêm 1.500 U hyaluronidase mỗi giờ"
     ],
@@ -714,7 +714,7 @@ window.MCQ_DATA = [
       "Ánh sáng đèn Wood; điều trị bằng acyclovir bôi tại chỗ",
       "Đèn soi da phân cực; điều trị bằng kem vitamin K 7 ngày",
       "Ánh sáng huỳnh quang xanh; điều trị bằng hyaluronidase 50 U",
-      "Ánh sáng chiếu xiên (oblique lighting); điều trị bằng tiêm nội tổn thương triamcinolone (hoặc phối hợp 5-FU) / betamethasone hoặc prednisolone uống ngắn ngày"
+      "Ánh sáng chiếu xiên; điều trị bằng triamcinolone/5-FU nội tổn thương"
     ],
     "correctIndex": 3,
     "explanation": "Hình 22–23 (tr.63) minh họa rõ ánh sáng chiếu xiên làm nổi bật các nốt sần u hạt PLLA khó thấy dưới ánh sáng phẳng. U hạt muộn PLLA (6–24 tháng) điều trị theo Lemperle & Gauthier-Hazan bằng tiêm nội tổn thương triamcinolone 20–40 mg (± 5-FU), betamethasone 5–7 mg hoặc prednisolone uống 20–40 mg/ngày tối đa 1 tuần (tr.62)."
@@ -727,7 +727,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.72–73",
     "question": "Vì sao các hạt chất làm đầy có kích thước lớn hơn 15–20 µm dễ dẫn đến viêm mạn tính và hình thành u hạt dị vật (GFBR)?",
     "options": [
-      "Vì chúng quá lớn để một đại thực bào đơn lẻ nuốt trọn, buộc các đại thực bào hợp nhất thành tế bào khổng lồ đa nhân bao bọc dị vật và tiết cytokine tiền viêm",
+      "Vì chúng quá lớn khiến đại thực bào hợp nhất thành tế bào khổng lồ",
       "Vì chúng đi xuyên trực tiếp qua thành tế bào vào nhân tế bào sừng",
       "Vì chúng tan tức thì giải phóng acid mạnh gây bỏng hóa học",
       "Vì chúng kích thích trực tiếp kháng thể IgE làm vỡ tế bào mast trong vài phút"
@@ -743,10 +743,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.70–71",
     "question": "Trên tiêu bản mô bệnh học sinh thiết một nốt sần lâu năm, nhà giải phẫu bệnh ghi nhận hình ảnh u hạt rõ rệt với khối dị vật được bao bọc hoàn toàn bởi các tế bào khổng lồ đa nhân kiểu sarcoid. Theo phân loại GFBR của F. Duranti, đây là cấp độ mấy?",
     "options": [
-      "Độ IV",
-      "Độ I",
-      "Độ III",
-      "Độ II"
+      "Độ IV (u hạt toàn phát)",
+      "Độ I (viêm nhẹ)",
+      "Độ III (xơ hóa)",
+      "Độ II (tế bào khổng lồ)"
     ],
     "correctIndex": 0,
     "explanation": "Theo phân loại 4 cấp độ GFBR của Duranti (tr.70–71, Hình 24): Độ I là thâm nhiễm tế bào viêm nhẹ; Độ II có 1–2 tế bào khổng lồ đa nhân; Độ III có nhiều tế bào khổng lồ đa nhân và tế bào viêm; Độ IV là phản ứng dị vật rõ rệt với các u hạt dạng sarcoid bao bọc khối cấy ghép."
@@ -759,7 +759,7 @@ window.MCQ_DATA = [
     "pageRef": "tr.76",
     "question": "Một bệnh nhân 52 tuổi từng tiêm chất làm đầy vĩnh viễn vùng má cách đây 8 năm nay muốn tiêm thêm một ống HA mềm để làm đầy rãnh mũi má lân cận. Khuyến cáo an toàn quan trọng nhất trong sách là gì?",
     "options": [
-      "Tuyệt đối tránh tiêm thêm bất kỳ chất làm đầy thứ hai nào vào vùng đã hoặc nghi ngờ có chất làm đầy không tiêu vì nguy cơ cao kích hoạt phản ứng u hạt dị vật (GFBR)",
+      "Tránh tiêm thêm chất làm đầy thứ hai vào vùng đã có chất làm đầy không tiêu",
       "Chỉ cần tiêm dự phòng một liều dexamethasone trước khi tiêm HA là an toàn",
       "Có thể tiêm HA thoải mái vì HA hoàn toàn tương thích sinh học và không tương tác với filler cũ",
       "Nên tiêm PLLA thay thế cho HA tại vùng đã có filler vĩnh viễn"
@@ -793,7 +793,7 @@ window.MCQ_DATA = [
     "options": [
       "Vì dầu silicone lỏng tự tiêu hoàn toàn sau 18 tháng nên không cần mổ",
       "Vì silicone lỏng có thể dễ dàng hút sạch hoàn toàn bằng kim 30G",
-      "Vì dầu silicone lỏng không tạo vỏ bao gọn mà len lỏi dạng xúc tu vào mô lành xung quanh, khiến việc cắt bỏ hoàn toàn gần như bất khả thi và dễ gây biến dạng",
+      "Vì silicone len lỏi dạng xúc tu vào mô lành nên khó cắt bỏ trọn vẹn",
       "Vì dầu silicone lỏng phản ứng cháy nổ khi gặp dao điện phẫu thuật"
     ],
     "correctIndex": 2,
@@ -823,10 +823,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.84–85",
     "question": "Khi siêu âm một nốt cứng vùng má của bệnh nhân không nhớ tên sản phẩm đã tiêm trước đó, bác sĩ thấy hình ảnh 'bão tuyết' tăng âm hạt mịn kèm mất tín hiệu phía sau (bóng cản âm). Sản phẩm nào nhiều khả năng nhất đã được sử dụng?",
     "options": [
-      "Dầu silicone lỏng",
+      "Dầu silicone lỏng không tiêu",
       "Hydrogel polyacrylamide (Aquamid®)",
-      "Gel axit hyaluronic đơn pha",
-      "Nước muối sinh lý pha lidocaine"
+      "Gel axit hyaluronic đơn pha liên kết chéo",
+      "Dung dịch nước muối sinh lý pha lidocaine"
     ],
     "correctIndex": 0,
     "explanation": "Trang 84 mô tả hình ảnh siêu âm đặc trưng của dầu silicone lỏng là vùng tăng âm đồng nhất dạng hạt mịn ('bão tuyết' / snowstorm) gây phản xạ mạnh và tạo bóng cản âm phía sau (posterior acoustic shadowing)."
@@ -839,10 +839,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.87",
     "question": "Khi điều trị một nốt HA tích tụ dai dẳng hoặc tắc mạch khu trú bằng cách tiêm hyaluronidase dưới hướng dẫn siêu âm trực tiếp, khoảng liều lượng hyaluronidase thường đủ để giải quyết thành công đa số trường hợp là bao nhiêu?",
     "options": [
-      "5.000 đến 10.000 đơn vị",
-      "500 đến 1.000 đơn vị",
-      "1.500 đến 3.000 đơn vị",
-      "15 đến 75 đơn vị"
+      "Từ 5.000 đến 10.000 đơn vị",
+      "Từ 500 đến 1.000 đơn vị",
+      "Từ 1.500 đến 3.000 đơn vị",
+      "Từ 15 đến 75 đơn vị"
     ],
     "correctIndex": 3,
     "explanation": "Trang 87 ghi nhận: nhờ đưa enzyme chính xác vào lòng khối chất làm đầy dưới hướng dẫn siêu âm, đa số trường hợp thành công chỉ với liều thấp từ 15 đến 75 đơn vị (có thể lặp lại 1–2 lần sau 15 và 30 phút nếu tắc động mạch), tiết kiệm và chính xác hơn hẳn tiêm mù."
@@ -855,10 +855,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.87",
     "question": "Trong kỹ thuật tiêm hyaluronidase dưới hướng dẫn siêu âm, kích thước kim nào được khuyến cáo để thân kim đủ dày giúp nhìn thấy rõ trên màn hình siêu âm mà vẫn đảm bảo thao tác tinh tế?",
     "options": [
-      "Kim cỡ 32G siêu mảnh",
-      "Kim cỡ 25G (hoặc lớn hơn/đủ dày dễ quan sát trên màn hình, dùng cùng đầu dò 10–12 MHz)",
-      "Chỉ dùng ống thông nhựa mềm không cản âm",
-      "Kim 14G chọc dò tủy sống"
+      "Kim cỡ 32G siêu mảnh ít gây đau",
+      "Kim cỡ 25G (đủ dày để phản âm rõ)",
+      "Ống thông nhựa mềm không cản âm",
+      "Kim cỡ 14G chọc dò tủy sống lớn"
     ],
     "correctIndex": 1,
     "explanation": "Trang 87 khuyến cáo kim đưa hyaluronidase cần đủ dày để thiết bị siêu âm phát hiện rõ đường đi của kim trên màn hình (nêu kim cỡ 25G trở lên/đủ dày quan sát được), đồng thời đặt bệnh nhân, đầu dò và màn hình trên một đường thẳng tầm mắt."
@@ -872,9 +872,9 @@ window.MCQ_DATA = [
     "question": "Một bệnh nhân đến khám than phiền đau dữ dội tức thì và tê bì vùng góc hàm ngay sau khi tiêm filler nơi khác; thăm khám siêu âm thấy ổ chất làm đầy nằm chèn ép trực tiếp lên một cấu trúc giải phẫu nhạy cảm hoặc đi vào tuyến nào gần góc hàm?",
     "options": [
       "Dây thần kinh và vùng tuyến mang tai ở góc hàm dưới",
-      "Sụn khí quản vùng cổ",
-      "Tuyến lệ vùng hốc mắt trên",
-      "Tuyến giáp vùng cổ trước"
+      "Sụn nhẫn – sụn khí quản ở vùng cổ trước",
+      "Tuyến lệ phụ ở góc trên ngoài hốc mắt",
+      "Thùy bên tuyến giáp ở vùng cổ trước dưới"
     ],
     "correctIndex": 0,
     "explanation": "Trang 86 ghi nhận nhóm tác giả đã quan sát trên siêu âm trường hợp filler gây chèn ép dây thần kinh dẫn đến đau dữ dội tức thì (khỏi ngay sau tiêm giải tán) cũng như việc vô tình đặt filler vào tuyến mang tai ngoài da gần góc hàm dưới."
@@ -889,7 +889,7 @@ window.MCQ_DATA = [
     "options": [
       "NSAID và vitamin C gây tăng độc tính hoại tử mô của hyaluronidase",
       "Vitamin C làm phân hủy tức thì HA nên không cần tiêm hyaluronidase",
-      "NSAID, thuốc kháng histamine và vitamin C là các chất đối kháng hyaluronidase nên có thể cần liều hyaluronidase cao hơn",
+      "NSAID, kháng histamine và vitamin C đối kháng nên cần liều hyaluronidase cao hơn",
       "NSAID kéo dài thời gian bán hủy huyết tương của hyaluronidase lên 72 giờ"
     ],
     "correctIndex": 2,
@@ -905,7 +905,7 @@ window.MCQ_DATA = [
     "options": [
       "Vì nọc ong chứa lidocaine; test trong da 100 U",
       "Vì người dị ứng nọc ong chỉ cần pha hyaluronidase với nước cất thay vì NaCl 0,9%",
-      "Vì nọc độc ong bắp cày và ong mật có chứa hyaluronidase gây phản ứng chéo; test trong da cẳng tay tối thiểu 8 đơn vị và theo dõi vài phút",
+      "Vì nọc ong chứa hyaluronidase gây phản ứng chéo nên cần test ≥ 8 U",
       "Vì nọc ong ức chế vĩnh viễn đông máu; không cần test da"
     ],
     "correctIndex": 2,
@@ -919,10 +919,10 @@ window.MCQ_DATA = [
     "pageRef": "tr.96–97",
     "question": "Sau biến chứng hoại tử nông vùng má để lại vết sẹo gồ đỏ lan rộng VƯỢT RA NGOÀI ranh giới tổn thương ban đầu ở một bệnh nhân da sẫm màu. Nếu chỉ phẫu thuật cắt bỏ đơn thuần khối sẹo này mà không phối hợp điều trị bổ trợ, nguy cơ tái phát là bao nhiêu?",
     "options": [
-      "Dưới 5%",
-      "Khoảng 10–15%",
-      "Từ 50% đến 80%",
-      "Không bao giờ tái phát nếu khâu thẩm mỹ bằng chỉ tiêu"
+      "Dưới 5% số ca sau xử trí chuẩn",
+      "Khoảng 10% đến 15% số ca sẹo lồi",
+      "Từ 50% đến 80% nếu cắt đơn thuần",
+      "Không tái phát nếu khâu chỉ tiêu"
     ],
     "correctIndex": 2,
     "explanation": "Trang 96–97 phân biệt sẹo phì đại (nằm trong ranh giới vết thương) với sẹo lồi (lan vượt ranh giới vết thương ban đầu, hay gặp ở người da sẫm màu). Phẫu thuật cắt bỏ đơn giản sẹo lồi có nguy cơ tái phát lên tới 50–80%, nên phải phối hợp tiêm corticoid nội tổn thương, xạ trị, tấm silicon, băng ép hoặc 5-FU 50 mg/mL."
@@ -936,7 +936,7 @@ window.MCQ_DATA = [
     "question": "Trong nguyên lý vật lý của laser y tế điều trị biến chứng thẩm mỹ, khái niệm 'Thời gian thư giãn nhiệt' (Thermal Relaxation Time – TRT) có ý nghĩa thực hành gì?",
     "options": [
       "Là thời gian tối thiểu bệnh nhân phải nghỉ giữa hai buổi tiêm filler",
-      "Là thời gian cần thiết để mô đích hạ nhiệt trở về ban đầu; giữ thời gian xung ≤ TRT giúp hủy chọn lọc chromophore mục tiêu mà hạn chế truyền nhiệt làm bỏng mô lành xung quanh",
+      "Thời gian mô đích hạ nhiệt; giữ xung ≤ TRT để hủy chọn lọc không bỏng mô lành",
       "Là thời gian làm mát đầu phát laser trước khi tắt máy",
       "Là khoảng thời gian chromophore tự thay đổi bước sóng hấp thụ"
     ],

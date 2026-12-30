@@ -66,7 +66,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Muốn tối ưu hóa liệu pháp tế bào gốc, không chỉ chọn đúng loại tế bào mà phải cải tạo hoặc thích nghi với vi môi trường bệnh lý đích.",
     "imageFile": "img_003.jpg",
-    "imageCaption": "MY | K | Mel",
+    "imageCaption": "Vi môi trường (niche) của tế bào gốc tạo máu, tim, cơ, thần kinh và biểu bì",
     "speakerNotes": "Trong mỗi bệnh cảnh đặc thù (vi môi trường khối u, thoái hóa thần kinh, thiếu máu cơ tim), tế bào gốc vừa là công cụ sửa chữa vừa có thể bị 'lập trình lại' bởi môi trường bệnh."
   },
   {
@@ -120,7 +120,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Chỉnh sửa gen trên tế bào soma/iPSC phục vụ điều trị được chấp nhận rộng rãi hơn nhiều so với chỉnh sửa dòng mầm gây tranh cãi đạo đức.",
     "imageFile": "img_006.jpg",
-    "imageCaption": "Multipotent Stem Cell | Oligopotent Stem Cell | Tế bào gốc đơn năng",
+    "imageCaption": "Phân tầng tiềm năng biệt hóa của tế bào gốc từ toàn năng đến đơn năng",
     "speakerNotes": "Chỉnh sửa gen trên iPSC giúp mô hình hóa bệnh, sàng lọc thuốc và hướng tới liệu pháp tế bào cá nhân hóa, nhưng đặt ra yêu cầu quản trị đạo đức nghiêm ngặt."
   },
   {
@@ -167,7 +167,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Liệu pháp dựa trên exosome khắc phục nhược điểm giữ lại tế bào thấp và nguy cơ tắc mạch của liệu pháp tế bào sống.",
     "imageFile": "img_009.jpg",
-    "imageCaption": "Vận chuyển cytokine, hỗ trợ chuyển hóa | Tín hiệu định hướng | Điều hòa miễn dịch | Điều hòa vi môi trường | Phục hồi và sửa chữa mô",
+    "imageCaption": "Tích hợp vật liệu sinh học nano với tế bào gốc và tế bào CAR-T trong điều trị",
     "speakerNotes": "Tích hợp công nghệ nano với tế bào gốc giúp điều chỉnh vi môi trường, kiểm soát giải phóng yếu tố tăng trưởng và tăng tỷ lệ sống sót sau cấy ghép."
   },
   {
@@ -182,7 +182,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Exosome là túi ngoại bào nano tự nhiên mang miRNA/protein giúp tái tạo mô không tế bào (cell-free therapy), tránh nguy cơ tạo khối u hay thải ghép của tế bào sống.",
     "imageFile": "img_010.jpg",
-    "imageCaption": "Early endosomes | Ceramide, ALIX, Rab 7, Rab 35, Tetraspanin, ESCRT | Nucleus",
+    "imageCaption": "Sinh tổng hợp và giải phóng Exosome (40–160 nm), vi túi và thể apoptotic",
     "speakerNotes": "Tế bào CAR-T được thiết kế thụ thể kháng nguyên khảm mang lại đột phá trong bệnh ác tính huyết học và đang mở rộng sang khối u rắn nhờ chất mang nano."
   },
   {
@@ -197,7 +197,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Các túi ngoại bào (EV/exosome) giúp truyền tín hiệu tái tạo tim mạch mà không mang nguy cơ loạn nhịp như cấy ghép trực tiếp một số dòng tế bào.",
     "imageFile": "img_012.jpg",
-    "imageCaption": "Healthy heart Diseased/injured | Apoptosis Hypertrophy | repair",
+    "imageCaption": "Tế bào gốc ức chế apoptosis/phì đại và kích hoạt sửa chữa mô tim bệnh lý",
     "speakerNotes": "Exosome từ tế bào gốc (giàu miRNA như miR-301) bảo vệ cơ tim sau nhồi máu thông qua điều hòa viêm, thúc đẩy tạo mạch và giảm xơ hóa."
   },
   {
@@ -213,7 +213,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Cơ chế chính giúp tế bào gốc cải thiện chức năng tim sau nhồi máu cơ tim là hiệu ứng cận tiết (paracrine) thúc đẩy tân tạo mạch và giảm xơ hóa – apoptosis.",
     "imageFile": "img_013.jpg",
-    "imageCaption": "Tăng sinh tế bào | Đáp ứng tổn thương tăng cường | Cải thiện phục hồi bệnh tim | Cải thiện chức năng tim | Tái tạo mô",
+    "imageCaption": "So sánh tế bào gốc tự nhiên và tế bào gốc biến đổi gen trong tái tạo mô tim",
     "speakerNotes": "Nhiều nguồn tế bào (tế bào đơn nhân tủy xương, EPCs, MSCs, ADSCs, tế bào gốc tim, iPSCs) đã được nghiên cứu cho hội chứng vành và suy tim thiếu máu cục bộ."
   },
   {
@@ -264,9 +264,9 @@ window.SLIDES_DATA = [
       "Cần theo dõi dài hạn phản ứng miễn dịch và loại trừ biệt hóa sai hướng."
     ],
     "table": null,
-    "pearl": "Bên cạnh thay thế nơron bị mất, tế bào gốc thần kinh (NSC) và MSC còn bảo vệ thần kinh, điều hòa miễn dịch và tái tạo bao myelin qua cơ chế cận tiết.",
+    "pearl": "Trong thử nghiệm tế bào gốc thần kinh giai đoạn sớm (như STEM-PD), tiêu chí chính ở mốc 12 tháng luôn là tính an toàn và dung nạp trước khi đánh giá hiệu quả lâu dài.",
     "imageFile": "img_015.jpg",
-    "imageCaption": "Mesenchymal stem cell | (MSC) | Immune cells",
+    "imageCaption": "Cơ chế điều hòa miễn dịch, bảo vệ thần kinh và tác dụng cận tiết của MSC tủy xương",
     "speakerNotes": "Các thử nghiệm lâm sàng (như đánh giá tiêu chí an toàn 12 tháng, theo dõi liều 1 và liều 2) đòi hỏi quy trình đồng ý hiểu biết nghiêm ngặt và kiểm soát nguy cơ tạo u."
   },
   {
@@ -281,7 +281,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Cần kiểm soát nguy cơ tác dụng ngoài mục tiêu, phản ứng miễn dịch và suy kiệt tế bào gốc ở môi trường tăng đường huyết mạn.",
     "imageFile": "img_018.jpg",
-    "imageCaption": "SCs | Totipotent | SCs",
+    "imageCaption": "Phân loại các nguồn tế bào gốc: phôi, trưởng thành, ung thư và iPSC",
     "speakerNotes": "Liệu pháp tế bào gốc hướng tới tái tạo tế bào beta tụy sản xuất insulin và cải thiện đề kháng insulin thông qua điều hòa chuyển hóa – viêm."
   },
   {
@@ -297,7 +297,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Tế bào gốc điều hòa miễn dịch bằng cách ức chế tế bào T/B hoạt hóa quá mức, điều chỉnh tế bào tua (dendritic) và thúc đẩy tế bào T điều hòa (Treg).",
     "imageFile": "img_019.jpg",
-    "imageCaption": "Ảnh hưởng của hệ vi sinh vật đường ruột Ghép tạng ở bệnh nhân mắc hội chứng ruột kích thích | Tế bào gốc ruột | Đặc điểm",
+    "imageCaption": "Tương tác giữa tế bào gốc ruột và hệ vi sinh vật đường ruột trong điều trị",
     "speakerNotes": "HSCT và MSC là hai trụ cột trong kiểm soát các bệnh tự miễn kháng trị như viêm khớp dạng thấp, đa xơ cứng, lupus và bệnh ruột viêm."
   },
   {
@@ -313,7 +313,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Kỹ thuật điều chỉnh hệ vi sinh vật kết hợp dữ liệu đaomics đang trở thành công cụ bổ trợ quan trọng nâng cao tỷ lệ thành công của ghép tế bào gốc.",
     "imageFile": "img_020.jpg",
-    "imageCaption": "508 Liệu pháp tế bào gốc | Biopsy",
+    "imageCaption": "Chu trình kỹ thuật mô: sinh thiết, phân lập, nuôi cấy, biệt hóa và tạo mảnh ghép 3D",
     "speakerNotes": "Chất chuyển hóa từ vi khuẩn và nấm đường ruột điều hòa cân bằng miễn dịch niêm mạc, ảnh hưởng đến cả phổi, gan và não bộ."
   },
   {
@@ -329,7 +329,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Các yếu tố tăng trưởng dễ mất hoạt tính sinh học nếu không được giải phóng có kiểm soát từ hệ dẫn vật liệu sinh học.",
     "imageFile": "img_022.jpg",
-    "imageCaption": "REX1 | Apoptotic body | formation",
+    "imageCaption": "Điều hòa tế bào gốc bởi ECM, yếu tố hòa tan, tiếp xúc tế bào và lực cơ sinh học",
     "speakerNotes": "Tái tạo mô phức tạp (xương, sụn, tim, gan) đòi hỏi phối hợp chính xác giữa tế bào gốc, khung đỡ vật liệu sinh học và yếu tố tăng trưởng."
   },
   {
@@ -345,7 +345,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Phân tích hồ sơ gen và protein từng bệnh nhân giúp thiết kế liệu pháp tế bào gốc cá nhân hóa an toàn và chính xác hơn.",
     "imageFile": "img_028.jpg",
-    "imageCaption": "Angiogenesis | in organ and | tissue",
+    "imageCaption": "Các vai trò đa dạng của tế bào gốc trong y học tái tạo, tạo mạch và điều trị ung thư",
     "speakerNotes": "Hiểu biết về tế bào gốc ung thư (CSCs với các dấu ấn như CD44+, CD133+, CD24-) và đặc tính hướng khối u của MSC mở ra các chiến lược điều trị trúng đích."
   },
   {
@@ -360,7 +360,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Tuyệt đối không quảng bá hoặc thương mại hóa các phương pháp điều trị tế bào gốc chưa qua thử nghiệm lâm sàng kiểm chứng như 'phương pháp thần kỳ'.",
     "imageFile": "img_031.jpg",
-    "imageCaption": "Reprogramming | Skin Cells for Neurodegenerative | Diseases",
+    "imageCaption": "Dòng thời gian các cột mốc đột phá và thử nghiệm lâm sàng tế bào gốc (1981–2021)",
     "speakerNotes": "Phát triển liệu pháp tế bào gốc từ phòng lab đến lâm sàng đối mặt các rào cản về sản xuất quy mô lớn (GMP), chi phí, bản quyền và khác biệt quy định giữa các khu vực."
   },
   {
@@ -375,7 +375,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Cân bằng giữa đổi mới khoa học và đạo đức đòi hỏi sự đồng ý có hiểu biết, minh bạch dữ liệu và kiên quyết bác bỏ các 'liệu pháp thần kỳ' chưa được chứng minh.",
     "imageFile": "img_032.jpg",
-    "imageCaption": "Thiết lập dòng tế bào iPSC người đầu tiên tại châu Âu | Thử nghiệm liệu pháp AESC đầu tiên cho thoái hóa điểm vàng (AMD)",
+    "imageCaption": "Tiến trình phát triển tế bào gốc phôi, iPSC và y học tái tạo tại châu Âu (1999–2016)",
     "speakerNotes": "Mọi nghiên cứu tế bào gốc phải bảo đảm sự đồng ý có hiểu biết (informed consent), bảo mật thông tin tình nguyện viên và công bằng tiếp cận điều trị."
   }
 ];

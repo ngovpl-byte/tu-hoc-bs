@@ -3,7 +3,7 @@ window.SLIDES_DATA = [
     "chapter": "0",
     "layout": "title",
     "title": "Atlas Soi da Vùng Sinh dục (Genital Dermoscopy)",
-    "subtitle": "10 Chuyên đề Lâm sàng · 40 MCQ · 14 Spot Test · 10 Case Rubric 10đ",
+    "subtitle": "10 Chuyên đề Lâm sàng · 40 MCQ · 15 Spot Test · 10 Case Rubric 10đ",
     "bullets": [
       "Phân biệt biến thể sinh lý (Fordyce, sẩn ngọc trai, nhú tiền đình) với bệnh lây truyền tình dục",
       "Chẩn đoán tức thì ký sinh trùng (ghẻ, rận mu), nhiễm virus và nhóm bệnh viêm lichen – Zoon – vảy nến",
@@ -28,7 +28,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Soi da giúp bệnh nhân yên tâm hoàn toàn khi thấy hình ảnh lành tính đồng nhất, tránh đốt laser quá mức.",
     "imageFile": "img_006.jpg",
-    "imageCaption": "Soi da đốm Fordyce với các tiểu thùy trắng vàng trên nền niêm mạc hồng",
+    "imageCaption": "Soi da đốm Fordyce: đám tiểu thùy tuyến bã màu trắng vàng tách biệt đều đặn.",
     "speakerNotes": "Hình ảnh soi da điển hình của đốm Fordyce."
   },
   {
@@ -44,7 +44,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Luôn kiểm tra phần đáy của từng nhú dưới kính soi da: tách rời là nhú tiền đình, chung gốc là condyloma.",
     "imageFile": "img_014.jpg",
-    "imageCaption": "Nhú tiền đình âm hộ xếp đối xứng với phần đáy tách rời",
+    "imageCaption": "Nhú tiền đình âm hộ: các nhú mềm đối xứng ở mặt trong môi bé, tách rời ở đáy.",
     "speakerNotes": "Sai lầm phổ biến nhất là chẩn đoán nhầm nhú tiền đình thành sùi mào gà."
   },
   {
@@ -60,7 +60,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Luôn dùng nắp bảo vệ dùng một lần hoặc sát khuẩn đầu kính soi da ngay sau khi khám sùi mào gà.",
     "imageFile": "img_019.jpg",
-    "imageCaption": "Mụn cóc sinh dục vùng mu với bề mặt tăng sinh nhú thô ráp",
+    "imageCaption": "Mụn cóc sinh dục vùng mu (a) với các nhú sùi và mạch máu trung tâm dạng kẹp tóc.",
     "speakerNotes": "Đặc điểm mạch máu trung tâm nhú giúp chẩn đoán xác định HPV."
   },
   {
@@ -75,8 +75,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Bộ đôi 'đa thùy trắng vàng + mạch máu vành' có độ đặc hiệu gần như tuyệt đối cho u mềm lây.",
-    "imageFile": "img_030.jpg",
-    "imageCaption": "Soi da u mềm lây với đám trắng vàng trung tâm và mạch máu vành ngoại vi",
+    "imageFile": "img_032.jpg",
+    "imageCaption": "U mềm lây vùng sinh dục: sẩn tròn lõm rốn (a) và soi da (b, c) thấy đám đa thùy trắng vàng trung tâm kèm mạch máu vành ngoại vi.",
     "speakerNotes": "Nhấn mạnh hình ảnh soi da đặc hiệu của u mềm lây."
   },
   {
@@ -92,7 +92,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Soi da thay thế hiệu quả thủ thuật cạo da tìm cái ghẻ ở vùng niêm mạc nhạy cảm.",
     "imageFile": "img_037.jpg",
-    "imageCaption": "Soi da bệnh ghẻ với các đường hầm ngoằn ngoèo vùng bìu",
+    "imageCaption": "Soi da bệnh ghẻ vùng bìu: đường hầm ngoằn ngoèo và dấu hiệu cánh diều màu nâu sẫm (mũi tên vàng).",
     "speakerNotes": "Entodermoscopy giúp xác định cái ghẻ sống ngay tại phòng khám."
   },
   {
@@ -108,7 +108,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Soi da phân biệt dễ dàng trứng rận mu thật với các hạt giả trứng (pseudonits) do trụ lông.",
     "imageFile": "img_044.jpg",
-    "imageCaption": "Trứng rận mu bám chặt trên thân lông dưới kính soi da (×10)",
+    "imageCaption": "Soi da bệnh rận mu: trứng rận bám chắc vào thân lông mu (×10).",
     "speakerNotes": "Hình ảnh trực quan giúp tư vấn bệnh nhân dễ dàng."
   },
   {
@@ -124,7 +124,7 @@ window.SLIDES_DATA = [
     "table": null,
     "pearl": "Vân Wickham là dấu hiệu soi da chìa khóa giúp phân biệt lichen phẳng với vảy nến hoặc chàm.",
     "imageFile": "img_054.jpg",
-    "imageCaption": "Vân trắng Wickham dạng lưới trên nền ban đỏ ở bệnh nhân lichen phẳng sinh dục",
+    "imageCaption": "Soi da Lichen phẳng: các vân trắng Wickham dạng lưới trên nền ban đỏ tím (mũi tên vàng).",
     "speakerNotes": "Quan sát vân Wickham bằng soi da phân cực không tiếp xúc."
   },
   {
@@ -168,7 +168,7 @@ window.SLIDES_DATA = [
   },
   {
     "chapter": "5",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Viêm Niêm mạc Zoon vs Hồng sản Queyrat & Vảy nến",
     "subtitle": "Chương 5 · Chẩn đoán Phân biệt Mảng Đỏ Quy đầu",
     "bullets": [
@@ -205,8 +205,8 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Không bao giờ chủ quan với mảng đỏ đơn độc dai dẳng ở quy đầu: sinh thiết khi không đáp ứng điều trị.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_079.jpg",
+    "imageCaption": "Soi da viêm quy đầu tương bào Zoon: nền đỏ cam đồng nhất kèm mạch máu cong ngoằn ngoèo (serpentine).",
     "speakerNotes": "Bảng phân biệt kinh điển 3 bệnh lý mảng đỏ vùng sinh dục."
   },
   {
@@ -227,7 +227,7 @@ window.SLIDES_DATA = [
   },
   {
     "chapter": "6",
-    "layout": "bullets",
+    "layout": "two_col_image",
     "title": "Bạch biến Sinh dục & Viêm Tuyến mồ hôi Nung mủ (HS)",
     "subtitle": "Chương 6 · Mất Sắc tố & Viêm Nang lông",
     "bullets": [
@@ -238,13 +238,13 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nhân mụn giả hai đầu (double-ended pseudocomedones) là dấu hiệu soi da đặc hiệu của HS.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_097.jpg",
+    "imageCaption": "Viêm tuyến mồ hôi nung mủ (HS) vùng mu – bẹn (a) và soi da (b, c) thấy lỗ nang lông giãn rộng kèm nhân mụn giả hai đầu.",
     "speakerNotes": "Nhấn mạnh vai trò soi da trong phát hiện HS sớm và phân biệt bạch biến."
   },
   {
     "chapter": "7",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Nhiễm sắc tố Đen Sinh dục (Melanosis) & Dowling-Degos",
     "subtitle": "Chương 7 · Tổn thương Sắc tố Lành tính",
     "bullets": [
@@ -277,13 +277,13 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Chụp ảnh soi da lưu hồ sơ định kỳ là cách tốt nhất để theo dõi sự ổn định của genital melanosis.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_106.jpg",
+    "imageCaption": "Nhiễm sắc tố đen sinh dục trên quy đầu (a) và soi da (b) kiểu hình dạng vòng đều và song song lành tính.",
     "speakerNotes": "Phân biệt dát sắc tố lành tính với u hắc tố niêm mạc."
   },
   {
     "chapter": "8",
-    "layout": "bullets",
+    "layout": "two_col_image",
     "title": "U mạch sừng Fordyce, U mạch bạch huyết & U Lành tính",
     "subtitle": "Chương 8 · Tổn thương U Lành tính",
     "bullets": [
@@ -294,13 +294,13 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nhận diện các hồ máu giới hạn rõ trên soi da giúp loại trừ ngay u hắc tố khi thấy sẩn đen vùng bìu.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_119.jpg",
+    "imageCaption": "Soi da u mạch sừng Fordyce: các hồ mạch máu giới hạn rõ màu đỏ thẫm – tím đen.",
     "speakerNotes": "Soi da giúp giải quyết nhanh chẩn đoán các sẩn tối màu vùng bìu."
   },
   {
     "chapter": "9",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Ung thư Biểu mô Tế bào vảy Tại chỗ & Xâm lấn",
     "subtitle": "Chương 9 · Tiền ác tính & Ác tính",
     "bullets": [
@@ -333,13 +333,13 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Soi da giúp chọn đúng vị trí có mật độ mạch máu cầu thận cao nhất để bấm sinh thiết chính xác.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_165.jpg",
+    "imageCaption": "Soi da bệnh Bowen thể sắc tố: chấm sắc tố nâu xếp hàng và mạch máu cuộn cầu thận trên nền hồng.",
     "speakerNotes": "Phát hiện sớm SCC tại chỗ giúp bảo tồn tối đa cấu trúc giải phẫu sinh dục."
   },
   {
     "chapter": "10",
-    "layout": "table",
+    "layout": "two_col_image",
     "title": "Bệnh Paget Ngoài Vú (EMPD) & U Hắc tố Vùng Sinh dục",
     "subtitle": "Chương 10 · Ung thư Hiếm gặp & Nguy hiểm",
     "bullets": [
@@ -367,14 +367,14 @@ window.SLIDES_DATA = [
       ]
     },
     "pearl": "Quy tắc vàng: Bất kỳ tổn thương đỏ hoặc sắc tố vùng sinh dục diễn tiến mạn tính không rõ nguyên nhân đều phải soi da và sinh thiết khi nghi ngờ.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_177.jpg",
+    "imageCaption": "Soi da bệnh Paget ngoài vú (EMPD): vùng đỏ sữa xen kẽ đám trắng không cấu trúc và mạch máu cầu thận/xoắn.",
     "speakerNotes": "Tổng kết cảnh giác ung thư da – niêm mạc vùng sinh dục."
   },
   {
     "chapter": "3",
-    "layout": "bullets",
-    "title": "Đặc điểm Soi da Viêm Quy đầu do Nấm Candida",
+    "layout": "two_col_image",
+    "title": "Đặc điểm Soi da & Lâm sàng Viêm Âm hộ do Nấm Candida",
     "subtitle": "Chương 3 · Nấm Sinh dục",
     "bullets": [
       "Nền ban đỏ ẩm ướt lan tỏa kèm mảng giả mạc trắng bở như sữa đông.",
@@ -383,13 +383,13 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Xét nghiệm soi tươi KOH kết hợp soi da giúp chẩn đoán nhanh và loại trừ hồng sản Queyrat.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_045.jpg",
+    "imageCaption": "Viêm âm hộ do nấm Candida: nền ban đỏ ẩm vùng môi âm hộ kèm mảng vảy trắng bở.",
     "speakerNotes": "Phân biệt nấm Candida tái phát với các mảng đỏ tiền ác tính."
   },
   {
     "chapter": "7",
-    "layout": "bullets",
+    "layout": "two_col_image",
     "title": "Bệnh Dowling-Degos & Nguyên tắc Theo dõi Sắc tố",
     "subtitle": "Chương 7 · Sắc tố Vùng Nếp kẽ",
     "bullets": [
@@ -399,13 +399,13 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Không bao giờ đốt laser xóa dát sắc tố vùng sinh dục khi chưa loại trừ chắc chắn u hắc tố bằng soi da/sinh thiết.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_112.jpg",
+    "imageCaption": "Soi da bệnh Dowling-Degos: cấu trúc tăng sắc tố nâu sẫm hình sao/nhánh cây quanh nút sừng nang lông.",
     "speakerNotes": "Nguyên tắc an toàn tuyệt đối với tổn thương sắc tố."
   },
   {
     "chapter": "8",
-    "layout": "bullets",
+    "layout": "two_col_image",
     "title": "Nốt ruồi Sắc tố & U nang Đường giữa Sinh dục",
     "subtitle": "Chương 8 · Tổn thương Lành tính Khác",
     "bullets": [
@@ -415,13 +415,13 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Nốt ruồi không điển hình vùng sinh dục ở phụ nữ trẻ cần theo dõi soi da kỹ vì dễ chồng lấn hình ảnh với melanoma sớm.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_129.jpg",
+    "imageCaption": "Soi da u mạch bạch huyết khu trú: các hốc màu vàng nhạt và đỏ thẫm phân tách bởi vách trắng (dấu hiệu hai tầng màu).",
     "speakerNotes": "Nhận diện các u lành tính thường gặp vùng kín."
   },
   {
     "chapter": "10",
-    "layout": "bullets",
+    "layout": "two_col_image",
     "title": "Quy trình Tích hợp Soi da Vùng Sinh dục Tại Phòng khám",
     "subtitle": "Chương 10 · Thực hành Chuẩn",
     "bullets": [
@@ -431,8 +431,8 @@ window.SLIDES_DATA = [
     ],
     "table": null,
     "pearl": "Soi da không thay thế mô bệnh học ở tổn thương ác tính, nhưng là la bàn chính xác nhất dẫn đường cho lâm sàng.",
-    "imageFile": "",
-    "imageCaption": "",
+    "imageFile": "img_188.jpg",
+    "imageCaption": "Soi da u hắc tố ác tính vùng sinh dục: tổn thương đa sắc bất đối xứng màu nâu, đen và xanh xám.",
     "speakerNotes": "Tổng kết quy trình chuẩn hóa cho bác sĩ da liễu."
   }
 ];

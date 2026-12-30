@@ -96,6 +96,22 @@ window.SLIDES_DATA = [
     "speakerNotes": "Minh họa hiệu quả nâng đỡ cấu trúc tầng giữa và tầng dưới mặt."
   },
   {
+    "chapter": "3",
+    "layout": "two_col_image",
+    "title": "Phối hợp Đa vùng Miệng – Cằm – Viền hàm bằng HA",
+    "subtitle": "Chương 3 · Tinh chỉnh Tầng mặt Dưới",
+    "bullets": [
+      "Rải HA đàn hồi trong bì cải thiện các nếp nhăn dọc quanh miệng (smoker's lines).",
+      "Đặt HA nâng đỡ dưới da vùng cằm và đường viền hàm tạo khung mặt dưới sắc nét.",
+      "Giữ thể tích tiết chế tránh làm nặng hoặc đơ cứng vùng quanh miệng khi nói cười."
+    ],
+    "table": null,
+    "pearl": "Sử dụng kỹ thuật tiêm ngược dòng (retrograde) với áp lực đều tay giúp rải filler mịn và hạn chế vón cục.",
+    "imageFile": "img_014.jpg",
+    "imageCaption": "Kết hợp HA đàn hồi cho vùng quanh miệng và HA nâng đỡ cho cằm – viền hàm",
+    "speakerNotes": "Ví dụ thực tế về phối hợp hai dòng HA cho tầng mặt dưới."
+  },
+  {
     "chapter": "4",
     "layout": "two_col_image",
     "title": "Laser Quang nhiệt Chọn lọc & Công nghệ Phân đoạn",
@@ -110,6 +126,22 @@ window.SLIDES_DATA = [
     "imageFile": "img_016.jpg",
     "imageCaption": "So sánh vùng chiếu laser phủ liên tục toàn phần và công nghệ phân đoạn vi điểm",
     "speakerNotes": "Hiểu cơ chế phân đoạn giúp giảm thiểu tai biến tái tạo bề mặt."
+  },
+  {
+    "chapter": "4",
+    "layout": "two_col_image",
+    "title": "Laser Nhuộm xung (PDL) Điều trị Thương tổn Mạch máu",
+    "subtitle": "Chương 4 · Ứng dụng Lâm sàng Laser",
+    "bullets": [
+      "PDL phát bước sóng 585–595 nm nhắm đích chọn lọc oxyhemoglobin trong mạch máu nông.",
+      "Điều trị bớt rượu vang cần nhiều buổi lặp lại cách nhau 4–8 tuần để làm mờ dần tổn thương.",
+      "Làm mát bề mặt da đồng thời giúp giảm đau và bảo vệ thượng bì khỏi bỏng nhiệt."
+    ],
+    "table": null,
+    "pearl": "Bớt rượu vang điều trị càng sớm ở giai đoạn phẳng hồng sẽ đáp ứng tốt hơn khi đã dày sừng và sẫm màu.",
+    "imageFile": "img_015.jpg",
+    "imageCaption": "Bớt rượu vang trước (A) và sau (B) nhiều lần điều trị bằng laser nhuộm xung",
+    "speakerNotes": "Minh họa hiệu quả kinh điển của thuyết quang nhiệt chọn lọc."
   },
   {
     "chapter": "5",
@@ -128,6 +160,22 @@ window.SLIDES_DATA = [
     "speakerNotes": "Ứng dụng thông minh và ít xâm lấn của TCA nồng độ cao khu trú."
   },
   {
+    "chapter": "5",
+    "layout": "two_col_image",
+    "title": "Lột da Độ sâu Trung bình: Phối hợp CO2 Rắn & TCA 35%",
+    "subtitle": "Chương 5 · Lột da Brody",
+    "bullets": [
+      "Chà nhẹ CO2 rắn giúp phá vỡ lớp sừng và tạo đường thấm đồng đều cho TCA 35%.",
+      "Hiệu quả rõ rệt trên nếp nhăn trung bình, dày sừng ánh nắng và rối loạn sắc tố.",
+      "Thời gian hồi phục khoảng 7–10 ngày với chăm sóc dưỡng ẩm và chống nắng nghiêm ngặt."
+    ],
+    "table": null,
+    "pearl": "Quan sát mức độ frosting đồng nhất màu trắng hồng đến trắng đặc để dừng quét kịp thời.",
+    "imageFile": "img_019.jpg",
+    "imageCaption": "Trước (A) và 1 tháng sau (B) lột da độ sâu trung bình bằng CO2 rắn + TCA 35%",
+    "speakerNotes": "Phác đồ kinh điển mang lại hiệu quả tái tạo da ấn tượng."
+  },
+  {
     "chapter": "6",
     "layout": "two_col_image",
     "title": "Đánh giá Rụng tóc, PRP & Cấy ghép Nang tóc Robot",
@@ -142,6 +190,22 @@ window.SLIDES_DATA = [
     "imageFile": "img_022.jpg",
     "imageCaption": "Thành phần PRP tinh khiết và PRP giàu bạch cầu trong kỹ thuật ly tâm một lần và hai lần",
     "speakerNotes": "Giới thiệu các lựa chọn điều trị rụng tóc dựa trên bằng chứng."
+  },
+  {
+    "chapter": "6",
+    "layout": "two_col_image",
+    "title": "Cấy ghép Đơn vị Nang tóc Tự nhiên (FUE)",
+    "subtitle": "Chương 6 · Phẫu thuật Phục hồi Tóc",
+    "bullets": [
+      "Mỗi đơn vị nang tóc tự nhiên chứa từ 1 đến 4 sợi tóc.",
+      "Các đơn vị 1 sợi đặt ở đường chân tóc trước để tạo độ mềm mại tự nhiên.",
+      "Các đơn vị 2–4 sợi đặt phía sau để tăng mật độ che phủ tối đa."
+    ],
+    "table": null,
+    "pearl": "Giữ ẩm liên tục các nang tóc vừa tách trong dung dịch bảo quản lạnh là yếu tố quyết định tỷ lệ sống của mảnh ghép.",
+    "imageFile": "img_023.jpg",
+    "imageCaption": "Các đơn vị nang tóc tự nhiên 1–4 sợi dưới kính phóng đại trước khi cấy ghép",
+    "speakerNotes": "Chi tiết kỹ thuật đảm bảo đường chân tóc tự nhiên sau cấy."
   },
   {
     "chapter": "7",
@@ -197,6 +261,22 @@ window.SLIDES_DATA = [
     "imageFile": "img_030.jpg",
     "imageCaption": "Giải phẫu vùng cổ trước và đường đi dây thần kinh bờ hàm dưới (màu vàng)",
     "speakerNotes": "Nhấn mạnh mốc giải phẫu thần kinh tối quan trọng ở vùng dưới cằm."
+  },
+  {
+    "chapter": "7",
+    "layout": "two_col_image",
+    "title": "Tiêm Axit Deoxycholic theo Lưới Chuẩn hóa Vùng Dưới cằm",
+    "subtitle": "Chương 7 · Thực hành Giảm mỡ Nọng cằm",
+    "bullets": [
+      "Dán lưới định vị tạm thời giúp đảm bảo khoảng cách đều giữa các điểm tiêm (thường 1 cm).",
+      "Mỗi điểm tiêm một lượng nhỏ (0,2 mL) vào lớp mỡ dưới da trước cơ platysma.",
+      "Thường cần 2–4 buổi cách nhau tối thiểu 4–6 tuần để đạt đường nét cổ–cằm gọn gàng."
+    ],
+    "table": null,
+    "pearl": "Giải thích trước cho bệnh nhân về tình trạng sưng nề rõ trong vài ngày đầu do phản ứng viêm ly giải mỡ.",
+    "imageFile": "img_031.jpg",
+    "imageCaption": "Dán lưới định vị các điểm tiêm axit deoxycholic vùng dưới cằm",
+    "speakerNotes": "Chuẩn hóa khoảng cách điểm tiêm giúp mỡ tan đều không bị lồi lõm."
   },
   {
     "chapter": "8",
@@ -270,6 +350,22 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhận diện endpoint chuẩn giúp đạt hiệu quả kích thích collagen mà không gây sẹo."
   },
   {
+    "chapter": "10",
+    "layout": "two_col_image",
+    "title": "Mài da Vi điểm & Tách Dải Xơ Điều trị Cellulite",
+    "subtitle": "Chương 10 · Tổng kết Thủ thuật Bổ trợ",
+    "bullets": [
+      "Mài da vi điểm dùng đầu kim cương an toàn hơn tinh thể nhôm vì tránh nguy cơ hít bụi hoặc trầy giác mạc.",
+      "Tách mô dưới da (subcision) giải phóng trực tiếp lực kéo lõm của vách xơ cellulite.",
+      "Phối hợp các thủ thuật nhẹ nhàng giúp duy trì vẻ tươi trẻ toàn diện cho bệnh nhân."
+    ],
+    "table": null,
+    "pearl": "Kết hợp mài da vi điểm nhẹ với chăm sóc cosmeceuticals tại nhà là lựa chọn duy trì an toàn giữa các đợt điều trị chuyên sâu.",
+    "imageFile": "img_042.jpg",
+    "imageCaption": "Cấu tạo thiết bị mài da vi điểm với đầu mài mòn và hệ thống hút chân không",
+    "speakerNotes": "Tổng kết nhóm thủ thuật bổ trợ ít xâm lấn tại phòng khám."
+  },
+  {
     "chapter": "11",
     "layout": "two_col_image",
     "title": "Giải phẫu Mí mắt & Tạo hình Mí trên Tiêu chuẩn",
@@ -300,101 +396,5 @@ window.SLIDES_DATA = [
     "imageFile": "img_053.jpg",
     "imageCaption": "Biến chứng tụ máu sau căng da mặt (A) và biến dạng dái tai kiểu tai tiên (B)",
     "speakerNotes": "Nhận diện sớm biến chứng ngoại khoa giúp can thiệp kịp thời."
-  },
-  {
-    "chapter": "3",
-    "layout": "two_col_image",
-    "title": "Phối hợp Đa vùng Miệng – Cằm – Viền hàm bằng HA",
-    "subtitle": "Chương 3 · Tinh chỉnh Tầng mặt Dưới",
-    "bullets": [
-      "Rải HA đàn hồi trong bì cải thiện các nếp nhăn dọc quanh miệng (smoker's lines).",
-      "Đặt HA nâng đỡ dưới da vùng cằm và đường viền hàm tạo khung mặt dưới sắc nét.",
-      "Giữ thể tích tiết chế tránh làm nặng hoặc đơ cứng vùng quanh miệng khi nói cười."
-    ],
-    "table": null,
-    "pearl": "Sử dụng kỹ thuật tiêm ngược dòng (retrograde) với áp lực đều tay giúp rải filler mịn và hạn chế vón cục.",
-    "imageFile": "img_014.jpg",
-    "imageCaption": "Kết hợp HA đàn hồi cho vùng quanh miệng và HA nâng đỡ cho cằm – viền hàm",
-    "speakerNotes": "Ví dụ thực tế về phối hợp hai dòng HA cho tầng mặt dưới."
-  },
-  {
-    "chapter": "4",
-    "layout": "two_col_image",
-    "title": "Laser Nhuộm xung (PDL) Điều trị Thương tổn Mạch máu",
-    "subtitle": "Chương 4 · Ứng dụng Lâm sàng Laser",
-    "bullets": [
-      "PDL phát bước sóng 585–595 nm nhắm đích chọn lọc oxyhemoglobin trong mạch máu nông.",
-      "Điều trị bớt rượu vang cần nhiều buổi lặp lại cách nhau 4–8 tuần để làm mờ dần tổn thương.",
-      "Làm mát bề mặt da đồng thời giúp giảm đau và bảo vệ thượng bì khỏi bỏng nhiệt."
-    ],
-    "table": null,
-    "pearl": "Bớt rượu vang điều trị càng sớm ở giai đoạn phẳng hồng sẽ đáp ứng tốt hơn khi đã dày sừng và sẫm màu.",
-    "imageFile": "img_015.jpg",
-    "imageCaption": "Bớt rượu vang trước (A) và sau (B) nhiều lần điều trị bằng laser nhuộm xung",
-    "speakerNotes": "Minh họa hiệu quả kinh điển của thuyết quang nhiệt chọn lọc."
-  },
-  {
-    "chapter": "5",
-    "layout": "two_col_image",
-    "title": "Lột da Độ sâu Trung bình: Phối hợp CO2 Rắn & TCA 35%",
-    "subtitle": "Chương 5 · Lột da Brody",
-    "bullets": [
-      "Chà nhẹ CO2 rắn giúp phá vỡ lớp sừng và tạo đường thấm đồng đều cho TCA 35%.",
-      "Hiệu quả rõ rệt trên nếp nhăn trung bình, dày sừng ánh nắng và rối loạn sắc tố.",
-      "Thời gian hồi phục khoảng 7–10 ngày với chăm sóc dưỡng ẩm và chống nắng nghiêm ngặt."
-    ],
-    "table": null,
-    "pearl": "Quan sát mức độ frosting đồng nhất màu trắng hồng đến trắng đặc để dừng quét kịp thời.",
-    "imageFile": "img_019.jpg",
-    "imageCaption": "Trước (A) và 1 tháng sau (B) lột da độ sâu trung bình bằng CO2 rắn + TCA 35%",
-    "speakerNotes": "Phác đồ kinh điển mang lại hiệu quả tái tạo da ấn tượng."
-  },
-  {
-    "chapter": "6",
-    "layout": "two_col_image",
-    "title": "Cấy ghép Đơn vị Nang tóc Tự nhiên (FUE)",
-    "subtitle": "Chương 6 · Phẫu thuật Phục hồi Tóc",
-    "bullets": [
-      "Mỗi đơn vị nang tóc tự nhiên chứa từ 1 đến 4 sợi tóc.",
-      "Các đơn vị 1 sợi đặt ở đường chân tóc trước để tạo độ mềm mại tự nhiên.",
-      "Các đơn vị 2–4 sợi đặt phía sau để tăng mật độ che phủ tối đa."
-    ],
-    "table": null,
-    "pearl": "Giữ ẩm liên tục các nang tóc vừa tách trong dung dịch bảo quản lạnh là yếu tố quyết định tỷ lệ sống của mảnh ghép.",
-    "imageFile": "img_023.jpg",
-    "imageCaption": "Các đơn vị nang tóc tự nhiên 1–4 sợi dưới kính phóng đại trước khi cấy ghép",
-    "speakerNotes": "Chi tiết kỹ thuật đảm bảo đường chân tóc tự nhiên sau cấy."
-  },
-  {
-    "chapter": "7",
-    "layout": "two_col_image",
-    "title": "Tiêm Axit Deoxycholic theo Lưới Chuẩn hóa Vùng Dưới cằm",
-    "subtitle": "Chương 7 · Thực hành Giảm mỡ Nọng cằm",
-    "bullets": [
-      "Dán lưới định vị tạm thời giúp đảm bảo khoảng cách đều giữa các điểm tiêm (thường 1 cm).",
-      "Mỗi điểm tiêm một lượng nhỏ (0,2 mL) vào lớp mỡ dưới da trước cơ platysma.",
-      "Thường cần 2–4 buổi cách nhau tối thiểu 4–6 tuần để đạt đường nét cổ–cằm gọn gàng."
-    ],
-    "table": null,
-    "pearl": "Giải thích trước cho bệnh nhân về tình trạng sưng nề rõ trong vài ngày đầu do phản ứng viêm ly giải mỡ.",
-    "imageFile": "img_031.jpg",
-    "imageCaption": "Dán lưới định vị các điểm tiêm axit deoxycholic vùng dưới cằm",
-    "speakerNotes": "Chuẩn hóa khoảng cách điểm tiêm giúp mỡ tan đều không bị lồi lõm."
-  },
-  {
-    "chapter": "10",
-    "layout": "two_col_image",
-    "title": "Mài da Vi điểm & Tách Dải Xơ Điều trị Cellulite",
-    "subtitle": "Chương 10 · Tổng kết Thủ thuật Bổ trợ",
-    "bullets": [
-      "Mài da vi điểm dùng đầu kim cương an toàn hơn tinh thể nhôm vì tránh nguy cơ hít bụi hoặc trầy giác mạc.",
-      "Tách mô dưới da (subcision) giải phóng trực tiếp lực kéo lõm của vách xơ cellulite.",
-      "Phối hợp các thủ thuật nhẹ nhàng giúp duy trì vẻ tươi trẻ toàn diện cho bệnh nhân."
-    ],
-    "table": null,
-    "pearl": "Kết hợp mài da vi điểm nhẹ với chăm sóc cosmeceuticals tại nhà là lựa chọn duy trì an toàn giữa các đợt điều trị chuyên sâu.",
-    "imageFile": "img_042.jpg",
-    "imageCaption": "Cấu tạo thiết bị mài da vi điểm với đầu mài mòn và hệ thống hút chân không",
-    "speakerNotes": "Tổng kết nhóm thủ thuật bổ trợ ít xâm lấn tại phòng khám."
   }
 ];
