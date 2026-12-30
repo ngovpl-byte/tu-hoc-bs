@@ -105,10 +105,10 @@ async function run() {
     assert.strictEqual(healthRes.status, 200);
     const healthJson = await healthRes.json();
     assert.strictEqual(healthJson.ok, true);
-    assert.strictEqual(healthJson.appsCount, 105);
+    assert.strictEqual(healthJson.appsCount, 107);
 
-    console.log('2. Kiểm tra các trang công khai (8 chuyên ngành, 105 app, Tiếng Anh BS & ĐD, Telegram)...');
-    for (const p of ['/', '/chuyen-muc/da-lieu', '/chuyen-muc/tham-my-noi-khoa', '/chuyen-muc/noi-khoa', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/phau-thuat-tao-hinh', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/nghien-cuu-khoa-hoc', '/hoc/gia-lap-lam-sang', '/hoc/tieng-anh-y-khoa-bac-si', '/hoc/tieng-anh-y-khoa-dieu-duong', '/apps/tieng-anh-y-khoa-bac-si/index.html', '/apps/tieng-anh-y-khoa-dieu-duong/index.html', '/apps/fishman-pulmonary-diseases-5e/index.html', '/apps/passmedicine-mrcp2-endocrine-2025/index.html', '/apps/dermoscopy-hair-nails-2e-tosti/index.html', '/apps/minimally-invasive-aesthetic-da-costa/index.html', '/apps/browns-skin-minor-surgery-5e/index.html', '/apps/systemic-drug-treatment-dermatology-2e/index.html', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-atlas-human-anatomy/index.html', '/apps/test-your-vocabulary-medicine-collin/index.html', '/apps/illustrated-anatomy-head-neck-fehrenbach/index.html', '/apps/sobotta-head-neck-neuroanatomy-16e/index.html', '/apps/dermatoscopy-non-pigmented-pink-think-blink/index.html', '/apps/dermoscopy-criteria-review-johr-stolz/index.html', '/apps/foot-problems-older-people-menz/index.html', '/apps/anatomy-facial-expression-zarins/index.html', '/apps/oxford-english-nursing-1-grice/index.html', '/mua-sach-dich', '/huong-dan']) {
+    console.log('2. Kiểm tra các trang công khai (8 chuyên ngành, 107 app, Tiếng Anh BS & ĐD, Telegram)...');
+    for (const p of ['/', '/chuyen-muc/da-lieu', '/chuyen-muc/tham-my-noi-khoa', '/chuyen-muc/noi-khoa', '/chuyen-muc/tieng-anh-y-khoa', '/chuyen-muc/cap-cuu-hoi-suc', '/chuyen-muc/phau-thuat-tao-hinh', '/chuyen-muc/giai-phau-hoc', '/chuyen-muc/nghien-cuu-khoa-hoc', '/hoc/gia-lap-lam-sang', '/hoc/tieng-anh-y-khoa-bac-si', '/hoc/tieng-anh-y-khoa-dieu-duong', '/apps/tieng-anh-y-khoa-bac-si/index.html', '/apps/tieng-anh-y-khoa-dieu-duong/index.html', '/apps/textbook-critical-care-8e-vincent/index.html', '/apps/medical-english-clear-simple-hull/index.html', '/apps/fishman-pulmonary-diseases-5e/index.html', '/apps/passmedicine-mrcp2-endocrine-2025/index.html', '/apps/dermoscopy-hair-nails-2e-tosti/index.html', '/apps/minimally-invasive-aesthetic-da-costa/index.html', '/apps/browns-skin-minor-surgery-5e/index.html', '/apps/systemic-drug-treatment-dermatology-2e/index.html', '/apps/acls/index.html', '/apps/filler-complications-van-loghem/index.html', '/apps/craniotomy-atlas-raabe/index.html', '/apps/mcminn-head-neck-anatomy/index.html', '/apps/netter-atlas-human-anatomy/index.html', '/apps/test-your-vocabulary-medicine-collin/index.html', '/apps/illustrated-anatomy-head-neck-fehrenbach/index.html', '/apps/sobotta-head-neck-neuroanatomy-16e/index.html', '/apps/dermatoscopy-non-pigmented-pink-think-blink/index.html', '/apps/dermoscopy-criteria-review-johr-stolz/index.html', '/apps/foot-problems-older-people-menz/index.html', '/apps/anatomy-facial-expression-zarins/index.html', '/apps/oxford-english-nursing-1-grice/index.html', '/mua-sach-dich', '/huong-dan']) {
       const r = await req(null, p);
       assert.strictEqual(r.status, 200, `Trang ${p} phải trả 200`);
       const text = await r.text();
@@ -121,7 +121,7 @@ async function run() {
     assert.strictEqual(legRedir.headers.get('location'), '/chuyen-muc/da-lieu');
 
     const homeHtml = await (await req(null, '/')).text();
-    assert.ok(homeHtml.includes('105 Ứng dụng tự học'));
+    assert.ok(homeHtml.includes('107 Ứng dụng tự học'));
     assert.ok(homeHtml.includes('8 Chuyên ngành'));
     assert.ok(homeHtml.includes('Tiếng Anh Bác sĩ &amp; Điều dưỡng'));
     assert.ok(homeHtml.includes('Mua App Học'));
@@ -582,7 +582,8 @@ async function run() {
       ['medical-english-gross-baumgart', 10],
       ['oxford-english-medicine-1-mccarter', 15],
       ['oxford-english-nursing-1-grice', 15],
-      ['test-your-vocabulary-medicine-collin', 11]
+      ['test-your-vocabulary-medicine-collin', 11],
+      ['medical-english-clear-simple-hull', 8]
     ];
     for (const [slug, expectedCh] of enExpect) {
       const enHtml = await (await req(comboJar, `/apps/${slug}/index.html`)).text();

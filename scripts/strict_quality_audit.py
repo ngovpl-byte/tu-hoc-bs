@@ -16,6 +16,7 @@ ENGLISH_APPS = {
     "oxford-english-medicine-1-mccarter",
     "oxford-english-nursing-1-grice",
     "english-in-medicine-ump-hcmc",
+    "medical-english-clear-simple-hull",
 }
 
 DATA_VARS = [

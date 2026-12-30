@@ -2294,6 +2294,49 @@ const STUDY_APPS = [
     app_type: 'zip',
     price_vnd: 15000,
     sort_order: 103
+  },
+  {
+    slug: 'textbook-critical-care-8e-vincent',
+    category_slug: 'cap-cuu-hoi-suc',
+    title: 'Bệnh học Hồi sức Tích cực (Textbook of Critical Care 8e)',
+    short_title: 'Critical Care 8e (Vincent)',
+    subtitle: 'Textbook of Critical Care, 8th Ed. (2024) — 15 phần · 360 mục',
+    badge: 'Đại giáo trình · Critical Care 8e',
+    accent: '#b91c1c',
+    level: 'sau-dai-hoc',
+    stats: '15 phần · 360 mục · 76 slide · 150 MCQ · 45 Spot Test · 15 Tự luận · 103 Flashcards · 225 ảnh',
+    description: 'Đại giáo trình Hồi sức Tích cực kinh điển Ấn bản 8 (2024) của Jean-Louis Vincent, Frederick A. Moore, Rinaldo Bellomo & John J. Marini trích xuất 100% nội dung tiếng Việt và 225 hình ảnh: suy hô hấp, ECMO, sốc, hồi sức tim mạch, thận, thần kinh, nhiễm khuẩn ICU và đạo đức cuối đời.',
+    highlights: [
+      'Đọc trọn bộ 15 phần (360 mục) 100% nội dung tiếng Việt kèm 225 hình ảnh & biểu đồ ICU sắc nét',
+      '150 câu MCQ tình huống hồi sức chuyên sâu, 45 Spot Test hình ảnh & 15 Tự luận Rubric 10 điểm',
+      '76 Slide bài giảng trọng tâm & 103 Flashcards thuật ngữ Hồi sức Tích cực Anh–Việt'
+    ],
+    keywords: 'textbook critical care 8e vincent moore bellomo marini hoi suc tich cuc icu ecmo soc nhiem khuan tho may',
+    app_type: 'zip',
+    is_featured: true,
+    price_vnd: 30000,
+    sort_order: 104
+  },
+  {
+    slug: 'medical-english-clear-simple-hull',
+    category_slug: 'tieng-anh-y-khoa',
+    title: 'Tiếng Anh Y khoa Rõ ràng & Đơn giản (Melodie Hull)',
+    short_title: 'Medical English Clear & Simple',
+    subtitle: 'Medical English Clear and Simple (Melodie Hull) — 8 Units · 142 bài học song ngữ',
+    badge: 'Melodie Hull · Medical English',
+    accent: '#4f46e5',
+    level: 'co-ban',
+    stats: '8 Units · 142 bài học song ngữ · 88 MCQ · 24 Spot Test · 8 Tự luận · 126 Từ vựng IPA · 43 ảnh',
+    description: 'Giáo trình Tiếng Anh Y khoa giao tiếp và lâm sàng Bắc Mỹ (Melodie Hull, F.A. Davis) trích xuất 100% nội dung song ngữ Anh–Việt, phát âm chuẩn Web Speech, thẻ từ vựng IPA, 43 hình minh họa giải phẫu và bài tập trắc nghiệm từng bài học.',
+    highlights: [
+      'Đọc song ngữ Anh–Việt 8 Units (142 bài học) kèm nút phát âm chuẩn và chế độ ẩn tiếng Việt luyện đọc',
+      '88 câu MCQ giao tiếp lâm sàng & an toàn dùng thuốc, 24 Spot Test hình ảnh & 8 Tự luận Rubric 10 điểm',
+      '126 từ vựng y khoa kèm phiên âm IPA, giải thích tiếng Việt và bài tập kiểm tra cuối mỗi bài'
+    ],
+    keywords: 'medical english clear simple melodie hull tieng anh y khoa giao tiep dieu duong bac si song ngu ipa',
+    app_type: 'zip',
+    price_vnd: 10000,
+    sort_order: 105
   }
 ];
 
