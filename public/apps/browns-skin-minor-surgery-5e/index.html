@@ -591,13 +591,13 @@
   <div style="color:#94a3b8; font-size:12px; margin-top:8px;">Nhấn bất kỳ đâu để đóng</div>
 </div>
 
-<script src="./data/book_meta.js?v=1"></script>
-<script src="./data/book_content.js?v=1"></script>
-<script src="./data/slides_data.js?v=1"></script>
-<script src="./data/mcq_data.js?v=1"></script>
-<script src="./data/image_quiz_data.js?v=1"></script>
-<script src="./data/essay_data.js?v=1"></script>
-<script src="./data/glossary_data.js?v=1"></script>
+<script src="./data/book_meta.js?v=2"></script>
+<script src="./data/book_content.js?v=2"></script>
+<script src="./data/slides_data.js?v=2"></script>
+<script src="./data/mcq_data.js?v=2"></script>
+<script src="./data/image_quiz_data.js?v=2"></script>
+<script src="./data/essay_data.js?v=2"></script>
+<script src="./data/glossary_data.js?v=2"></script>
 
 <script>
 (function() {
@@ -879,14 +879,22 @@
     state.lastChapter = cid;
     saveState();
 
+    let lastPart = "";
     document.getElementById("bookSidebar").innerHTML = CHAPTERS.map(c => {
       const idStr = String(c.id);
       const active = idStr === cid;
       const done = state.readChapters[idStr] ? "✅" : "";
+      const slbl = c.shortLabel || ("Ch." + idStr);
+      let partHdr = "";
+      if (c.part && c.part !== lastPart) {
+        lastPart = c.part;
+        partHdr = `<div style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.4px; color:var(--primary); padding:10px 8px 4px; margin-top:4px; border-top:1px solid var(--border);">${esc(c.part)}</div>`;
+      }
       const secs = active ? `<div class="sec-list">${c.sections.map(s => `<a class="sec-link" href="#${esc(s.id)}">${esc([s.code, s.title].filter(Boolean).join(" "))}</a>`).join("")}</div>` : "";
       return `
+        ${partHdr}
         <button class="chap-btn ${active ? "active" : ""}" onclick="window._openChap('${esc(idStr)}')">
-          <span>${esc(c.shortLabel)}. ${esc(c.title.split("(")[0].trim())}</span>
+          <span>${esc(slbl)}. ${esc(c.title.split("(")[0].trim())}</span>
           <span>${done}</span>
         </button>
         ${secs}

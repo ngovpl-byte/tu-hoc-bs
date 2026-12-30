@@ -60,8 +60,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Nên dùng kẹp cầm máu (artery forceps) để kẹp giữ lưỡi dao khi lắp vào và tháo ra khỏi cán dao, tuyệt đối không dùng tay trần."
   },
   {
-    "id": "spot_2_1",
-    "chapter": "2",
+    "id": "spot_1_4",
+    "chapter": "1",
     "imageFile": "img_064.jpg",
     "originalFigureCode": "Hình 1.53",
     "pageRef": "tr.32",
@@ -80,8 +80,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Số lô (LOT) và hạn sử dụng (hình đồng hồ cát kèm năm-tháng)."
   },
   {
-    "id": "spot_2_2",
-    "chapter": "2",
+    "id": "spot_1_5",
+    "chapter": "1",
     "imageFile": "img_066.jpg",
     "originalFigureCode": "Hình 1.55",
     "pageRef": "tr.33",
@@ -100,7 +100,7 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Thu gom vào túi nhựa màu vàng hoặc màu cam đặt trong thùng rác đạp chân dành cho rác thải y tế bẩn."
   },
   {
-    "id": "spot_2_3",
+    "id": "spot_2_1",
     "chapter": "2",
     "imageFile": "img_069.jpg",
     "originalFigureCode": "Hình tr.47",
@@ -240,8 +240,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Phải đeo khẩu trang và kính bảo vệ mắt (hoặc tấm chắn mặt) kèm tạp dề nhựa dùng một lần (hoặc áo choàng chống thấm nếu bắn nhiều)."
   },
   {
-    "id": "spot_5_1",
-    "chapter": "5",
+    "id": "spot_6_1",
+    "chapter": "6",
     "imageFile": "img_092.jpg",
     "originalFigureCode": "Hình 6.15",
     "pageRef": "tr.92",
@@ -260,8 +260,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Có thể gây tình trạng 'nâng cung mày' (eyebrow elevation) mất cân đối hai bên."
   },
   {
-    "id": "spot_5_2",
-    "chapter": "5",
+    "id": "spot_6_2",
+    "chapter": "6",
     "imageFile": "img_103.jpg",
     "originalFigureCode": "Hình 6.20",
     "pageRef": "tr.95",
@@ -280,8 +280,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Trên sống mũi nên cắt theo chiều ngang thay vì chiều dọc, vì cắt dọc dễ để lại vết lõm trên độ nhô mũi còn cắt ngang giúp nâng nhẹ đầu mũi và sẹo mờ."
   },
   {
-    "id": "spot_5_3",
-    "chapter": "5",
+    "id": "spot_6_3",
+    "chapter": "6",
     "imageFile": "img_108.jpg",
     "originalFigureCode": "Hình 6.22",
     "pageRef": "tr.97",
@@ -300,8 +300,28 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Thường đi theo hướng các xương sườn, vốn trùng với các đường căng da khi nghỉ (RSTL)."
   },
   {
-    "id": "spot_6_1",
-    "chapter": "6",
+    "id": "spot_8_1",
+    "chapter": "8",
+    "imageFile": "img_118.jpg",
+    "originalFigureCode": "Hình 8.6",
+    "pageRef": "",
+    "clinicalStem": "Một bệnh nhân quay lại phòng khám sau thủ thuật cắt bỏ tổn thương da hình thoi ở vùng lưng. Vùng phẫu thuật không còn khép kín mép da như thời điểm kết thúc cuộc mổ.",
+    "question": "Hình ảnh lâm sàng này minh họa biến chứng hậu phẫu nào và nguyên nhân kỹ thuật trực tiếp thường gặp nhất tại vị trí giải phẫu này là gì?",
+    "morphologicalClues": "Vết thương vùng lưng có hai mép da tách rộng hình elip, để lộ đáy vết thương sẫm màu và viền đỏ quanh mép, không còn cấu trúc nâng đỡ giữ hai mép da khép sát nhau.",
+    "options": [
+      "Toác vết mổ do sức căng quá mức và thiếu mũi khâu vùi nâng đỡ lớp sâu",
+      "Chảy máu thứ phát xuất hiện muộn sau 8–14 ngày do ăn mòn mạch máu lớn",
+      "Sẹo lồi tăng sinh vượt quá ranh giới vết mổ ban đầu do cơ địa",
+      "Phản ứng dị ứng tiếp xúc muộn với dung dịch sát khuẩn da chứa iodine"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hình ảnh cho thấy biến chứng toác vết mổ (hở miệng vết thương) trên lưng do thiếu mũi khâu vùi. Vết thương vùng lưng chịu sức căng lớn, trong khi độ bền kéo tối đa chỉ đạt khoảng 60% da bình thường sau 2 tháng và thường giảm vào khoảng tuần thứ 3 sau mổ; thiếu nâng đỡ sâu dễ làm vết thương tách mép.",
+    "followUpQuestion": "Nguyên tắc xử trí vết thương bị hở miệng thay đổi như thế nào giữa mốc trong 48 giờ đầu sau mổ và sau 48 giờ đầu?",
+    "followUpAnswer": "Trong 48 giờ đầu sau phẫu thuật, vết thương thường có thể được làm sạch, gây tê và khâu lại; sau 48 giờ đầu, nguy cơ đưa vi khuẩn gây nhiễm trùng vào vết thương tăng cao nên không khâu kín lại ngay theo cách tương tự."
+  },
+  {
+    "id": "spot_9_1",
+    "chapter": "9",
     "imageFile": "img_134.jpg",
     "originalFigureCode": "Hình 9.23",
     "pageRef": "tr.123",
@@ -320,8 +340,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Vì đôi khi bớt xanh có thể giống u hắc tố ác tính về mặt màu sắc đậm hoặc khi tổn thương có sự thay đổi."
   },
   {
-    "id": "spot_6_2",
-    "chapter": "6",
+    "id": "spot_9_2",
+    "chapter": "9",
     "imageFile": "img_139.jpg",
     "originalFigureCode": "Hình 9.29 & 9.30",
     "pageRef": "tr.125",
@@ -340,8 +360,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Vì chất chứa bên trong là keratin và sản phẩm giáng hóa từ biểu mô nang chứ không phải chất bã nhờn; nang bã đậu thực sự rất hiếm."
   },
   {
-    "id": "spot_6_3",
-    "chapter": "6",
+    "id": "spot_9_3",
+    "chapter": "9",
     "imageFile": "img_140.jpg",
     "originalFigureCode": "Hình 9.32",
     "pageRef": "tr.126",
@@ -360,8 +380,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Cảm giác cứng như đá và chia thùy rõ nằm từ lớp bì sâu đến mô dưới da."
   },
   {
-    "id": "spot_7_1",
-    "chapter": "7",
+    "id": "spot_9_4",
+    "chapter": "9",
     "imageFile": "img_163.jpg",
     "originalFigureCode": "Hình 9.57",
     "pageRef": "tr.137",
@@ -380,8 +400,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Tới 40% bệnh nhân phát triển thêm một BCC thứ hai trong vòng 5 năm, nên cần khám kiểm tra toàn bộ da cho bệnh nhân."
   },
   {
-    "id": "spot_7_2",
-    "chapter": "7",
+    "id": "spot_9_5",
+    "chapter": "9",
     "imageFile": "img_170.jpg",
     "originalFigureCode": "Hình 9.65",
     "pageRef": "tr.140",
@@ -400,8 +420,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Khoảng 40% (so với 90% nếu dày <1,5 mm và 70% nếu dày 1,5–3,5 mm)."
   },
   {
-    "id": "spot_7_3",
-    "chapter": "7",
+    "id": "spot_9_6",
+    "chapter": "9",
     "imageFile": "img_173.jpg",
     "originalFigureCode": "Hình 9.68",
     "pageRef": "tr.144",
@@ -420,8 +440,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Vì u hắc tố ác tính dưới móng có tiên lượng rất xấu nếu chẩn đoán muộn; trì hoãn theo dõi sẽ làm mất thời gian vàng điều trị."
   },
   {
-    "id": "spot_8_1",
-    "chapter": "8",
+    "id": "spot_10_1",
+    "chapter": "10",
     "imageFile": "img_179.jpg",
     "originalFigureCode": "Hình 10.6",
     "pageRef": "tr.153",
@@ -440,8 +460,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Bóp kẹp giữa các ngón tay thấy một nốt cứng chắc như cao su nằm trong trung bì (dấu hiệu lõm khi bóp)."
   },
   {
-    "id": "spot_8_2",
-    "chapter": "8",
+    "id": "spot_10_2",
+    "chapter": "10",
     "imageFile": "img_183.jpg",
     "originalFigureCode": "Hình 10.12",
     "pageRef": "tr.155",
@@ -460,8 +480,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Giúp xác định chính xác rìa khối u lan rộng dưới lâm sàng (thường rộng hơn mắt thường), từ đó đánh dấu rìa phẫu thuật tối ưu hơn."
   },
   {
-    "id": "spot_8_3",
-    "chapter": "8",
+    "id": "spot_11_1",
+    "chapter": "11",
     "imageFile": "img_190.jpg",
     "originalFigureCode": "Hình 11.4",
     "pageRef": "tr.159",
@@ -480,8 +500,28 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Do khi ngủ con người có xu hướng gấp cổ tay (vì cơ gấp mạnh hơn cơ duỗi), làm tăng áp lực trong ống cổ tay lên thần kinh giữa."
   },
   {
-    "id": "spot_9_1",
-    "chapter": "9",
+    "id": "spot_12_1",
+    "chapter": "12",
+    "imageFile": "img_207.jpg",
+    "originalFigureCode": "Hình 12.4",
+    "pageRef": "",
+    "clinicalStem": "Một bệnh nhân nam quay lại phòng khám vài ngày sau thủ thuật triệt sản nam vì nhận thấy vùng da bìu đổi màu lan rộng rõ rệt. Khám ghi nhận điểm tiếp cận ở đường giữa đã khép nhỏ và vùng da hai bên đổi màu sẫm.",
+    "question": "Tình trạng lâm sàng quan sát thấy trong ảnh là gì và biện pháp chăm sóc tại nhà phù hợp nhất được khuyến cáo trong giai đoạn này là gì?",
+    "morphologicalClues": "Vùng da bìu hai bên (nổi rõ hơn ở một bên) đổi màu tím đỏ lan tỏa dưới da, kèm một điểm vết thương nhỏ sẫm màu ở đường giữa bìu, không thấy khối phồng khu trú biến dạng nặng.",
+    "options": [
+      "Tụ máu lớn do tổn thương động mạch tinh hoàn cần mở lại vết mổ khẩn cấp",
+      "U hạt tinh trùng xuất hiện ở tuần thứ ba cần phẫu thuật cắt bỏ khối mô cứng",
+      "Bầm tím rõ rệt hậu phẫu thường tự giới hạn, xử trí bằng chườm lạnh 15–20 phút và giảm đau thông thường",
+      "Viêm mào tinh hoàn nhiễm trùng cấp tính cần phối hợp ngay kháng sinh tiêm tĩnh mạch"
+    ],
+    "correctIndex": 2,
+    "explanation": "Đây là hình ảnh bầm tím rõ rệt sau thắt ống dẫn tinh — hiện tượng bình thường có thể lan nông dưới da dương vật và bìu, thường không đau nhiều và tự giới hạn. Khuyến cáo chăm sóc gồm chườm lạnh (túi gel, đá đập nhỏ hoặc túi đậu Hà Lan đông lạnh) trong 15–20 phút và giảm đau đường uống thông thường.",
+    "followUpQuestion": "Yếu tố sinh hoạt nào làm nặng thêm tình trạng bầm tím và sưng nề sau thắt ống dẫn tinh, và cần tránh nhóm thuốc giảm đau nào?",
+    "followUpAnswer": "Vận động thể lực ngay sau phẫu thuật càng nhiều thì bầm tím và sưng nề xảy ra càng nhiều; khi kiểm soát đau hậu phẫu, cần tránh các chế phẩm chứa aspirin."
+  },
+  {
+    "id": "spot_13_1",
+    "chapter": "13",
     "imageFile": "img_215.jpg",
     "originalFigureCode": "Hình 13.8",
     "pageRef": "tr.180",
@@ -500,8 +540,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Thường gây loạn dưỡng móng (nail dystrophy) hoặc biến dạng đường viền bản móng."
   },
   {
-    "id": "spot_9_2",
-    "chapter": "9",
+    "id": "spot_15_1",
+    "chapter": "15",
     "imageFile": "img_227.jpg",
     "originalFigureCode": "Hình 15.3",
     "pageRef": "tr.191",
@@ -520,8 +560,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Làm ấm thuốc tê đến nhiệt độ phòng (hoặc đệm pH), dùng kim cỡ nhỏ (27G–30G) và tiêm thật chậm."
   },
   {
-    "id": "spot_9_3",
-    "chapter": "9",
+    "id": "spot_15_2",
+    "chapter": "15",
     "imageFile": "img_235.jpg",
     "originalFigureCode": "Hình 15.7",
     "pageRef": "tr.195",
@@ -540,8 +580,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Tuyệt đối không tiêm trực tiếp vào dây thần kinh; phải rút kim hoặc đổi vị trí kim ngay rồi mới tiêm lại."
   },
   {
-    "id": "spot_10_1",
-    "chapter": "10",
+    "id": "spot_17_1",
+    "chapter": "17",
     "imageFile": "img_244.jpg",
     "originalFigureCode": "Hình 17.2",
     "pageRef": "tr.204",
@@ -560,8 +600,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Từ 15 đến 18 cm (5–7 inch); nếu ngắn hơn 13 cm sẽ khó cầm theo kiểu lòng bàn tay."
   },
   {
-    "id": "spot_10_2",
-    "chapter": "10",
+    "id": "spot_17_2",
+    "chapter": "17",
     "imageFile": "img_250.jpg",
     "originalFigureCode": "Hình 17.5",
     "pageRef": "tr.205",
@@ -580,8 +620,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Có thể xoay và giữ kéo 'ngược chiều' trong lòng bàn tay, rồi xoay trở lại vị trí cắt khi thao tác."
   },
   {
-    "id": "spot_10_3",
-    "chapter": "10",
+    "id": "spot_17_3",
+    "chapter": "17",
     "imageFile": "img_284.jpg",
     "originalFigureCode": "Hình 17.30",
     "pageRef": "tr.220",
@@ -600,8 +640,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Đưa kim ra khỏi da rồi đảo chiều đâm ngược lại theo đường cũ (tạo vòng chỉ gập đôi dưới da) trước khi thoát ra lần cuối và cắt ngắn dưới lực căng."
   },
   {
-    "id": "spot_11_1",
-    "chapter": "11",
+    "id": "spot_18_1",
+    "chapter": "18",
     "imageFile": "img_318.jpg",
     "originalFigureCode": "Hình 18.7",
     "pageRef": "tr.228",
@@ -620,8 +660,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Collagen vi sợi / chitosan và băng gạc alginate (như Sorbsan, Kaltostat)."
   },
   {
-    "id": "spot_11_2",
-    "chapter": "11",
+    "id": "spot_19_1",
+    "chapter": "19",
     "imageFile": "img_335.jpg",
     "originalFigureCode": "Hình 19.8",
     "pageRef": "tr.233",
@@ -640,8 +680,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Tuyệt đối không áp dụng cho tổn thương hắc tố nghi ngờ u hắc tố ác tính."
   },
   {
-    "id": "spot_11_3",
-    "chapter": "11",
+    "id": "spot_19_2",
+    "chapter": "19",
     "imageFile": "img_346.jpg",
     "originalFigureCode": "Hình 19.14",
     "pageRef": "tr.237",
@@ -660,8 +700,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Đánh dấu chính xác ranh giới viền môi đỏ ở mỗi bên đường rạch hình elip để ráp khớp hoàn hảo khi đóng vết mổ."
   },
   {
-    "id": "spot_12_1",
-    "chapter": "12",
+    "id": "spot_20_1",
+    "chapter": "20",
     "imageFile": "img_416.jpg",
     "originalFigureCode": "Hình 20.19",
     "pageRef": "tr.255",
@@ -680,8 +720,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Khó nhận diện mặt phẳng vỏ bao, khó lấy trọn u mỡ và tăng nguy cơ làm rách hoặc tổn thương cấu trúc sâu khi cố kéo qua lỗ nhỏ."
   },
   {
-    "id": "spot_12_2",
-    "chapter": "12",
+    "id": "spot_21_1",
+    "chapter": "21",
     "imageFile": "img_455.jpg",
     "originalFigureCode": "Hình 21.5",
     "pageRef": "tr.263",
@@ -700,8 +740,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Khối tụ máu sẽ tự tiêu dần, nhưng quá trình này có thể mất vài tháng."
   },
   {
-    "id": "spot_12_3",
-    "chapter": "12",
+    "id": "spot_21_2",
+    "chapter": "21",
     "imageFile": "img_461.jpg",
     "originalFigureCode": "Hình 21.7",
     "pageRef": "tr.264",
@@ -720,8 +760,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Vì cơn đau giảm dần và máu sẽ bị tổ chức hóa đông đặc lại, khiến việc dẫn lưu qua lỗ khoan nhỏ trở nên khó khăn hơn nhiều."
   },
   {
-    "id": "spot_13_1",
-    "chapter": "13",
+    "id": "spot_22_1",
+    "chapter": "22",
     "imageFile": "img_505.jpg",
     "originalFigureCode": "Hình 22.26",
     "pageRef": "tr.282",
@@ -740,8 +780,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Vì nang có thể ăn sâu vào bao khớp cổ tay hoặc khớp gian cổ tay, cần phẫu trường không máu bằng garô hơi, bệnh nhân không thể tự lái xe ngay sau mổ và vẫn có nguy cơ tái phát."
   },
   {
-    "id": "spot_13_2",
-    "chapter": "13",
+    "id": "spot_23_1",
+    "chapter": "23",
     "imageFile": "img_524.jpg",
     "originalFigureCode": "Hình 23.8",
     "pageRef": "tr.287",
@@ -760,8 +800,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Vì cạo da trước mổ đã được chứng minh làm tăng nguy cơ nhiễm trùng vết mổ sau phẫu thuật; nếu cần chỉ nên cắt ngắn lông ngay trước mổ."
   },
   {
-    "id": "spot_13_3",
-    "chapter": "13",
+    "id": "spot_23_2",
+    "chapter": "23",
     "imageFile": "img_532.jpg",
     "originalFigureCode": "Hình 23.10",
     "pageRef": "tr.289",
@@ -780,8 +820,68 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Giúp giảm tần suất mắc tắc nghẽn mào tinh hoàn (epididymal congestion) mà không làm tăng tỷ lệ tái thông nếu đầu phía tuyến tiền liệt đã được đốt lòng ống và chèn mạc."
   },
   {
-    "id": "spot_14_1",
-    "chapter": "14",
+    "id": "spot_24_1",
+    "chapter": "24",
+    "imageFile": "img_541.jpg",
+    "originalFigureCode": "Hình 24.4",
+    "pageRef": "tr.298",
+    "clinicalStem": "Bệnh nhân chuẩn bị được thực hiện thủ thuật xử trí móng chọc thịt bờ ngoài ngón chân cái sau khi đã sát khuẩn và gây tê phong bế ngón.",
+    "question": "Dụng cụ màu đỏ đang được quấn quanh gốc ngón chân trong hình đóng vai trò gì trong quy trình thủ thuật này?",
+    "morphologicalClues": "Một dải dây cao su đàn hồi màu đỏ quấn nhiều vòng quanh gốc ngón chân cái đã sát khuẩn povidone-iodine để ép tạm thời tuần hoàn ngón.",
+    "options": [
+      "Cố định gạc thấm thuốc tê bề mặt giúp kéo dài thời gian vô cảm của lidocaine",
+      "Tạo phẫu trường không máu và ngăn máu chảy làm loãng hoặc rửa trôi hóa chất hủy mầm móng",
+      "Kéo tụt nếp móng bên ra ngoài để thay thế cho việc dùng kẹp rút mảnh móng",
+      "Giảm phù nề tĩnh mạch sau mổ và thay thế cho băng ép vô khuẩn khi ra về"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đây là garô ngón chân giúp cầm máu tạm thời tạo phẫu trường không máu để quan sát rõ rãnh móng và đặc biệt quan trọng nhằm ngăn máu chảy làm loãng hoặc trôi phenol khi đốt mầm móng.",
+    "followUpQuestion": "Nguyên tắc an toàn bắt buộc nào phải kiểm tra ngay khi kết thúc thủ thuật sử dụng dụng cụ này?",
+    "followUpAnswer": "Phải chắc chắn tháo bỏ hoàn toàn garô ngón chân ngay sau khi hoàn tất thủ thuật và kiểm tra lại tưới máu đầu ngón trước khi băng cố định để tránh thiếu máu hoại tử ngón."
+  },
+  {
+    "id": "spot_24_2",
+    "chapter": "24",
+    "imageFile": "img_548.jpg",
+    "originalFigureCode": "Hình 24.7",
+    "pageRef": "tr.298",
+    "clinicalStem": "Trong bước tiếp theo sau khi đã cắt dọc và lấy bỏ mảnh móng chọc thịt hình chêm ở bờ ngoài ngón chân cái, phẫu thuật viên đưa một que tăm bông sâu vào rãnh móng bên.",
+    "question": "Mục đích chính của thao tác đưa tăm bông vào vị trí trên là gì và hóa chất kinh điển thường được sử dụng ở nồng độ bao nhiêu?",
+    "morphologicalClues": "Đầu tăm bông tẩm hóa chất được đưa sát vào góc rãnh mầm móng bên trong khi tay đeo găng lót gạc bảo vệ phần ngón kế cận và garô ngón vẫn đang đặt.",
+    "options": [
+      "Phá hủy có kiểm soát vùng mầm móng bên bằng phenol 80–100% (thường dùng ống 90% vô khuẩn)",
+      "Bôi dung dịch axit axetic 5% để làm mềm lớp sừng trước khi khâu đóng rãnh móng",
+      "Thấm hút mủ và tiêm trực tiếp lidocaine pha epinephrine vào giường móng",
+      "Bôi nhôm clorid nồng độ cao thay thế hoàn toàn cho việc đặt garô ngón chân"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sau khi lấy bỏ mảnh móng hình chêm dưới garô, tăm bông thấm phenol (80–100%, khuyến cáo dùng ống 90% vô khuẩn đóng gói riêng lẻ) được đưa vào rãnh móng để đốt hủy mầm móng bên, ngăn móng mọc chọc lại.",
+    "followUpQuestion": "Nếu lựa chọn chất thay thế phenol là natri hydroxit 10%, làm thế nào để ngừng ngay tác dụng ăn mòn của hóa chất sau thời gian bôi quy định?",
+    "followUpAnswer": "Bôi dung dịch axit axetic 5% để trung hòa trực tiếp natri hydroxit 10%."
+  },
+  {
+    "id": "spot_24_3",
+    "chapter": "24",
+    "imageFile": "img_545.jpg",
+    "originalFigureCode": "Hình 24.6",
+    "pageRef": "tr.298",
+    "clinicalStem": "Hình ảnh tái khám của một bệnh nhân từng bị viêm mô hạt tái phát ở bờ ngoài ngón chân cái sau khi được can thiệp ngoại khoa bảo tồn phần bản móng trung tâm.",
+    "question": "Hình thái lâm sàng ở bờ ngoài bản móng cho thấy kết quả đạt được của kỹ thuật nào?",
+    "morphologicalClues": "Bản móng trung tâm còn nguyên vẹn, bờ ngoài hẹp lại gọn gàng, rãnh móng bên khô sạch và không còn mô hạt viêm hay mảnh móng đâm vào nếp da.",
+    "options": [
+      "Rút toàn bộ bản móng kèm khâu phục hồi giường móng theo thì đầu",
+      "Điều trị bảo tồn đơn thuần bằng kháng sinh đường uống kéo dài 4 tuần",
+      "Rút móng bán phần bờ ngoài kết hợp hủy mầm móng bên chọn lọc",
+      "Bóc tách toàn bộ nếp móng bên bằng phương pháp đốt tia lửa điện"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hình ảnh cho thấy phần bản móng trung tâm được giữ lại nguyên vẹn trong khi bờ móng ngoài đã hẹp lại gọn gàng và hết hẳn mô hạt viêm — đây là kết quả điển hình của rút móng bán phần kèm hủy mầm móng bên chọn lọc.",
+    "followUpQuestion": "Vì sao bệnh nhân thường được khuyên tránh lạm dụng nhiều đợt kháng sinh đường uống trước khi thực hiện thủ thuật này?",
+    "followUpAnswer": "Vì kháng sinh lặp đi lặp lại thường không giải quyết được nguyên nhân cơ học do mảnh móng chọc vào thịt, và bằng chứng cho thấy kháng sinh uống không làm giảm tỷ lệ nhiễm trùng sau phẫu thuật."
+  },
+  {
+    "id": "spot_25_1",
+    "chapter": "25",
     "imageFile": "img_601.jpg",
     "originalFigureCode": "Hình 25.10",
     "pageRef": "tr.309",
@@ -800,8 +900,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Vì vùng đầu cổ có nguồn cấp máu rất dồi dào, còn trên thân mình và đặc biệt là các chi, nguồn cấp máu kém hơn nên dễ thiếu máu vạt nếu lực căng quá mức."
   },
   {
-    "id": "spot_14_2",
-    "chapter": "14",
+    "id": "spot_25_2",
+    "chapter": "25",
     "imageFile": "img_617.jpg",
     "originalFigureCode": "Hình 25.13",
     "pageRef": "tr.311",
@@ -820,8 +920,8 @@ window.IMAGE_QUIZ_DATA = [
     "followUpAnswer": "Không vượt quá 3:1 trên mặt và 2:1 trên thân mình để bảo đảm cấp máu cho đầu vạt."
   },
   {
-    "id": "spot_14_3",
-    "chapter": "14",
+    "id": "spot_25_3",
+    "chapter": "25",
     "imageFile": "img_639.jpg",
     "originalFigureCode": "Hình 25.18",
     "pageRef": "tr.314",
@@ -838,5 +938,65 @@ window.IMAGE_QUIZ_DATA = [
     "explanation": "Đây là vạt xoay đơn (single rotation flap), rất phù hợp vùng bên mũi, cằm và thái dương. Khi đóng hai đường hình liềm, đặt mũi khâu từ đầu xa đỉnh vạt nhất theo góc kéo vạt tiến về phía trước giúp giảm căng cho các mũi cuối, sau đó thay mũi giữ tạm bằng hai mũi khâu ba điểm không căng.",
     "followUpQuestion": "Khi thực hiện vạt xoay tạo hình chữ Z ở vùng trán bên, cần tránh lỗi thiết kế nào ở phần đầu vạt?",
     "followUpAnswer": "Đầu vạt không nên thiết kế quá mỏng vì sẽ khó khâu cố định và dễ thiếu máu hoặc chênh lệch kích thước quá lớn với khuyết hổng."
+  },
+  {
+    "id": "spot_26_1",
+    "chapter": "26",
+    "imageFile": "img_661.jpg",
+    "originalFigureCode": "Hình 26.3",
+    "pageRef": "tr.320",
+    "clinicalStem": "Ảnh chụp một thiết bị năng lượng thường dùng trong phòng tiểu phẫu da liễu, gồm thân máy chính có núm chọn chế độ, tay cầm điện cực màu đen và một tấm phẳng màu trắng nối dây dẫn.",
+    "question": "Nguyên lý hoạt động và yêu cầu an toàn thiết yếu khi sử dụng hệ thống thiết bị trong ảnh là gì?",
+    "morphologicalClues": "Máy phát sóng cao tần có các nút chọn dạng sóng cắt/đông, đi kèm tay cầm điện cực mảnh và tấm nối đất phẳng màu trắng đặt trên thân máy.",
+    "options": [
+      "Nung đỏ đầu dây bạch kim nhờ pin nội bộ, không cần dòng điện đi qua cơ thể bệnh nhân",
+      "Truyền năng lượng sóng vô tuyến qua điện cực nguội qua cơ thể bệnh nhân tới tấm nối đất, bắt buộc kèm máy hút khói chân không",
+      "Phát tia nitơ lỏng áp lạnh trực tiếp lên bề mặt da để gây đông mạch máu sâu",
+      "Hoạt động như thiết bị đơn cực công suất thấp 35 W hoàn toàn không sử dụng tấm nối đất"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đây là máy phẫu thuật sóng vô tuyến (radiofrequency) với tay cầm điện cực điều trị giữ nhiệt độ tương đối nguội và tấm nối đất (tấm trung tính); bệnh nhân là một phần của mạch điện và cần trang bị máy hút khói chân không để loại bỏ khói phẫu thuật.",
+    "followUpQuestion": "Trong lúc thao tác cắt mô bằng tay cầm của thiết bị này, lỗi kỹ thuật phổ biến nhất của người mới chuyển từ dao mổ thông thường sang là gì?",
+    "followUpAnswer": "Dùng lực ấn mạnh tay vào mô; kỹ thuật đúng là không dùng lực ép mà để năng lượng sóng cao tần tự cắt lướt nhẹ qua mô."
+  },
+  {
+    "id": "spot_26_2",
+    "chapter": "26",
+    "imageFile": "img_663.jpg",
+    "originalFigureCode": "Hình 26.7",
+    "pageRef": "tr.321",
+    "clinicalStem": "Trong quá trình phẫu thuật cắt bỏ một tổn thương da theo đường rạch hình elip vùng mặt, phẫu thuật viên sử dụng một dụng cụ hai nhánh bọc cách điện màu xanh để xử lý điểm chảy máu nhỏ trong đáy vết mổ.",
+    "question": "Cơ chế truyền dòng điện và ưu điểm nổi bật của kỹ thuật đang thực hiện trong ảnh là gì?",
+    "morphologicalClues": "Hai đầu nhánh kẹp kim loại mảnh kẹp sát vào điểm chảy máu bên trong vết mổ hình elip, thân kẹp bọc nhựa cách điện màu xanh.",
+    "options": [
+      "Dòng điện chỉ chạy qua đoạn mô kẹp giữa hai nhánh đầu kẹp, giúp cầm từng mạch máu riêng lẻ rất chính xác",
+      "Dòng điện lan tỏa rộng qua toàn bộ cơ thể đến bề mặt kim loại để đốt diện rộng toàn bộ nền vết mổ",
+      "Đầu kẹp được nung nóng đỏ bằng điện trở 12 V để làm bốc hơi toàn bộ biểu bì xung quanh",
+      "Dụng cụ giải phóng hóa chất nhôm clorid và collagen vi sợi trực tiếp vào lòng mạch máu"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hình ảnh minh họa kẹp đông máu lưỡng cực: mỗi nhánh kẹp nối với máy phẫu thuật sóng vô tuyến để dòng điện chỉ truyền qua phần mô nằm giữa hai đầu kẹp, mang lại hiệu quả cầm từng mạch máu nhỏ rất chính xác.",
+    "followUpQuestion": "So với đốt đơn cực dùng đầu tù trên diện rộng, kỹ thuật này phù hợp nhất trong tình huống nào?",
+    "followUpAnswer": "Rất hữu ích khi cần cầm từng mạch máu đang chảy riêng lẻ trong vi phẫu hoặc vết mổ cắt bỏ tinh tế vùng mặt để hạn chế tổn thương nhiệt lan rộng."
+  },
+  {
+    "id": "spot_26_3",
+    "chapter": "26",
+    "imageFile": "img_679.jpg",
+    "originalFigureCode": "Hình 26.12",
+    "pageRef": "tr.328",
+    "clinicalStem": "Bệnh nhân có các tổn thương sẩn/mảng tăng sắc tố gồ nhẹ trên bề mặt da vùng đầu mặt được thực hiện thủ thuật cắt gọt nông bằng một đầu điện cực dạng vòng dây mảnh.",
+    "question": "Cách chọn dạng sóng phù hợp và biện pháp phối hợp nhằm tối ưu hóa thẩm mỹ bờ vết thương ngay sau khi bào xong tổn thương là gì?",
+    "morphologicalClues": "Đầu điện cực vòng dây tròn mảnh gắn cán xanh đang trượt ngang bào phẳng một tổn thương sùi tăng sắc tố gồ trên bề mặt da, bên trên có nền tổn thương đã bào phẳng gọn.",
+    "options": [
+      "Dùng dạng sóng đốt tia lửa công suất tối đa ấn sâu xuống lớp mỡ dưới da rồi khâu mũi đệm",
+      "Tiêm lidocaine pha epinephrine nồng độ cao ngay sau khi bào để kích thích lên mô hạt nhanh",
+      "Băng kín tuyệt đối vết thương nông nhỏ bằng gạc ẩm tẩm phenol 90% trong 7 ngày",
+      "Chọn dạng sóng chỉnh lưu toàn phần hoặc lọc tinh khiết để bào phẳng, có thể xịt nhẹ nitơ lỏng ngay sau đó để hòa lẫn bờ vết thương"
+    ],
+    "correctIndex": 3,
+    "explanation": "Đầu vòng dây mảnh dùng dạng sóng lọc tinh khiết (khi không ngại chảy máu) hoặc chỉnh lưu toàn phần (kết hợp cắt và đông cho dày sừng tiết bã, u nhú) để bào ngang tổn thương rất gọn. Có thể xịt nitơ lỏng ngay sau phẫu thuật cao tần để làm mượt vùng chuyển tiếp bờ vết thương với da lành.",
+    "followUpQuestion": "Theo hướng dẫn chăm sóc hậu phẫu của sách, mục tiêu chính khi chăm sóc các vết thương nông sau phẫu thuật cao tần là gì?",
+    "followUpAnswer": "Phòng ngừa nhiễm trùng và giữ vùng tổn thương tương đối ẩm để đẩy nhanh quá trình lành thương; các tổn thương nhỏ có thể để hở, rửa nhẹ nhàng và tránh chà xát mạnh gây chảy máu mao mạch."
   }
 ];

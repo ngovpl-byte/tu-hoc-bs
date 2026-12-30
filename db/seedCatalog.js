@@ -2216,16 +2216,16 @@ const STUDY_APPS = [
     category_slug: 'da-lieu',
     title: "Phẫu thuật Da & Tiểu phẫu Ngoại Da liễu Brown (Ấn bản 5)",
     short_title: "Brown's Tiểu phẫu Da 5e",
-    subtitle: "Brown's Skin & Minor Surgery: A Text and Colour Atlas, 5th Ed. — 14 chương",
+    subtitle: "Brown's Skin & Minor Surgery: A Text and Colour Atlas, 5th Ed. — 4 Phần · 26 chương",
     badge: "Brown's 5e · Tiểu phẫu Da",
     accent: '#0f766e',
     level: 'sau-dai-hoc',
-    stats: '14 chương · 114 mục · 57 slide · 84 MCQ · 42 Spot Test · 14 Tự luận · 75 Flashcards · 693 ảnh',
-    description: 'Atlas thực hành tiểu phẫu da kinh điển Ấn bản 5 trích xuất 100% nội dung và 693 hình ảnh: gây tê tại chỗ, đường rạch theo nếp da, kỹ thuật khâu đóng, sinh thiết – cắt u da, phẫu thuật móng và xử trí biến chứng.',
+    stats: '26 chương · 389 mục · 74 slide · 112 MCQ · 50 Spot Test · 28 Tự luận · 93 Flashcards · 685 ảnh',
+    description: 'Atlas thực hành tiểu phẫu da kinh điển Ấn bản 5 trích xuất 100% nội dung 4 phần (26 chương) và 685 hình ảnh: cơ sở vật chất, kiểm soát nhiễm trùng, gây tê tại chỗ, đường rạch – khâu da, sinh thiết – cắt u da, phẫu thuật bàn tay, thắt ống dẫn tinh, phẫu thuật móng và phẫu thuật điện.',
     highlights: [
-      'Trọn bộ 14 chương 100% nội dung tiếng Việt kèm 693 hình ảnh minh họa từng bước phẫu thuật',
-      '84 câu MCQ ngoại da liễu, 42 Spot Test nhận diện kỹ thuật/dụng cụ & 14 Tự luận Rubric 10 điểm',
-      '57 Slide bài giảng & 75 Flashcards thuật ngữ Phẫu thuật Da Anh–Việt'
+      'Trọn bộ 4 phần – 26 chương (389 mục) 100% nội dung tiếng Việt kèm 685 hình ảnh minh họa từng bước phẫu thuật',
+      '112 câu MCQ ngoại da liễu, 50 Spot Test nhận diện kỹ thuật/dụng cụ & 28 Tự luận Rubric 10 điểm',
+      '74 Slide bài giảng & 93 Flashcards thuật ngữ Phẫu thuật Da Anh–Việt'
     ],
     keywords: 'brown skin minor surgery 5e jonathan botting tieu phau da khau da gay te sinh thiet u da',
     app_type: 'zip',

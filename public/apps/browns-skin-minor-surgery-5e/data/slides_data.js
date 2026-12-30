@@ -5,8 +5,9 @@ window.SLIDES_DATA = [
     "title": "Phẫu thuật Da & Tiểu phẫu Ngoại Da liễu Brown",
     "subtitle": "Ấn bản 5 — Bộ Học liệu Chuyên sâu & Thực hành Lâm sàng",
     "bullets": [
-      "Hệ thống hóa 14 phần trọng tâm: từ thiết kế phòng tiểu phẫu, kiểm soát nhiễm trùng, gây tê tại chỗ đến kỹ thuật khâu và tạo hình vạt da.",
-      "Tích hợp hình ảnh lâm sàng & dụng cụ phẫu thuật trực quan kèm ngân hàng MCQ, Spot Test OSCE và Case tự luận chấm điểm theo Rubric 10.0."
+      "Hệ thống hóa trọn bộ 26 chương thuộc 4 phần trọng tâm: từ thiết kế phòng tiểu phẫu, kiểm soát nhiễm trùng, gây tê tại chỗ đến kỹ thuật khâu, phẫu thuật móng và tạo hình vạt da.",
+      "Tích hợp 685 hình ảnh minh họa lâm sàng – dụng cụ phẫu thuật với chú thích đối chiếu chuẩn xác từ ấn bản 5.",
+      "Đồng bộ bộ câu hỏi trắc nghiệm MCQ, Spot Test hình ảnh OSCE ẩn chú thích, Tự luận Rubric 10 điểm và Flashcards thuật ngữ Anh–Việt."
     ],
     "table": null,
     "pearl": "Chuẩn bị kỹ lưỡng về phòng mổ, dụng cụ, vô khuẩn và giải phẫu vùng là nền tảng của mọi ca tiểu phẫu da an toàn và thẩm mỹ.",
@@ -106,7 +107,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh vai trò phân biệt chức năng từng dụng cụ để bảo vệ mép da và kéo dài tuổi thọ dụng cụ."
   },
   {
-    "chapter": "2",
+    "chapter": "1",
     "layout": "two_col_image",
     "title": "Băng gạc, Thuốc tê & Thuốc Cấp cứu Phòng Tiểu phẫu",
     "subtitle": "Chuẩn bị vật tư tiêu hao, thuốc tiêm và an toàn vật sắc nhọn [tr.32–34]",
@@ -123,7 +124,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh việc dán nhãn phân biệt lidocaine có/không có epinephrine và quy tắc bỏ vật sắc nhọn khi đầy 3/4 hộp."
   },
   {
-    "chapter": "2",
+    "chapter": "1",
     "layout": "bullets",
     "title": "Vai trò & Khung năng lực của Trợ lý Phòng mổ",
     "subtitle": "Phối hợp ê-kíp và quản lý vận hành danh sách mổ [tr.34–38]",
@@ -192,7 +193,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh việc đối chiếu nhãn lọ bệnh phẩm và phiếu mô bệnh học ngay tại phòng mổ."
   },
   {
-    "chapter": "3",
+    "chapter": "2",
     "layout": "table",
     "title": "Chu trình Kiểm định Lâm sàng (Clinical Audit)",
     "subtitle": "Tiêu chí, mục tiêu chuẩn mực và thay đổi bền vững [tr.49–53]",
@@ -227,7 +228,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Phân biệt rõ Thành phần và Thước đo trong mỗi tiêu chí kiểm định lâm sàng."
   },
   {
-    "chapter": "3",
+    "chapter": "2",
     "layout": "bullets",
     "title": "Ba Mức độ Khử nhiễm & Nguyên tắc Kiểm soát Nhiễm trùng",
     "subtitle": "Phân biệt Làm sạch, Khử khuẩn và Tiệt khuẩn [tr.55–57]",
@@ -278,7 +279,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Lưu ý bước làm khô dụng cụ trước khi đóng gói vào nồi hấp là bước thường bị bỏ sót."
   },
   {
-    "chapter": "4",
+    "chapter": "3",
     "layout": "bullets",
     "title": "Chất Khử khuẩn, Vệ sinh Tay & Phương tiện Phòng hộ (PPE)",
     "subtitle": "Lựa chọn hóa chất sát khuẩn và quy chuẩn bảo hộ cá nhân [tr.65–71]",
@@ -295,7 +296,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh đặc điểm của Pseudomonas với hợp chất amoni bậc bốn và quy tắc 3 bước rửa tay."
   },
   {
-    "chapter": "4",
+    "chapter": "3",
     "layout": "table",
     "title": "Xử lý Khiếu nại, Sai sót Chuyên môn & Bảo hiểm Nghề nghiệp",
     "subtitle": "Cơ sở pháp lý, nguyên nhân khiếu kiện thường gặp và SEA [tr.71–76]",
@@ -365,6 +366,41 @@ window.SLIDES_DATA = [
   },
   {
     "chapter": "5",
+    "layout": "bullets",
+    "title": "Đánh giá Kỳ vọng & Nhóm Bệnh nhân Đặc thù",
+    "subtitle": "Chuẩn bị trước tiểu phẫu theo hồ sơ lâm sàng [Mục 5.1–5.4]",
+    "bullets": [
+      "Nắm rõ hồ sơ bệnh án trước khi bệnh nhân vào phòng mổ để xác nhận lý do phẫu thuật, thủ thuật dự kiến và thông tin bệnh nhân đã được cung cấp.",
+      "Kiểm tra kỳ vọng thực tế của người bệnh về mục tiêu và phạm vi thủ thuật, đặc biệt khi phẫu thuật viên chưa từng thăm khám bệnh nhân trước đó.",
+      "Ở trẻ em và thanh thiếu niên: cần bố trí nhân viên được đào tạo phù hợp trong suốt thủ thuật và tuân thủ quy định liên quan cha mẹ hoặc người giám hộ.",
+      "Ở người cao tuổi: đánh giá năng lực nhận thức để đưa ra đồng thuận sau giải thích đầy đủ, đồng thời tầm soát các bệnh đồng mắc như đái tháo đường hoặc việc dùng thuốc ức chế miễn dịch."
+    ],
+    "table": null,
+    "pearl": "Sử dụng bảng kiểm trước phẫu thuật giúp bác sĩ tránh bỏ sót thông tin nền khi tiếp nhận bệnh nhân chưa từng gặp trước đây.",
+    "imageFile": "",
+    "imageCaption": "",
+    "speakerNotes": "Nhấn mạnh việc đối chiếu kỳ vọng của bệnh nhân với chỉ định trong hồ sơ trước khi thực hiện thủ thuật, và thận trọng đặc biệt về năng lực đồng thuận ở người cao tuổi."
+  },
+  {
+    "chapter": "5",
+    "layout": "bullets",
+    "title": "Tiền sử Bệnh, Thuốc & Bảng kiểm An toàn Tiểu phẫu",
+    "subtitle": "Sàng lọc nguy cơ chảy máu, chậm lành thương và nhiễm trùng [Mục 5.5–5.12]",
+    "bullets": [
+      "Khai thác thuốc ảnh hưởng chảy máu (aspirin, clopidogrel, dipyridamole, warfarin và thuốc chống đông đường uống thế hệ mới); bệnh nhân dùng warfarin cần biết chỉ số INR vào ngày hoặc quanh ngày phẫu thuật.",
+      "Lưu ý bệnh tim mạch (máy tạo nhịp tim có thể bị ảnh hưởng bởi dao đốt điện đơn cực, nguy cơ viêm nội tâm mạc nhiễm khuẩn, suy tim gây phù và chậm lành vết thương cẳng chân).",
+      "Hỏi tiền sử dị ứng cao su tự nhiên type I (mày đay, phù mạch, phản vệ — phòng bằng găng tay không chứa cao su tự nhiên) và dung dịch sát khuẩn da chứa iodine.",
+      "Tầm soát đái tháo đường (tổn thương vi mạch cẳng chân), dùng steroid đường uống kéo dài (chậm lành thương, teo da, dễ rách), rối loạn đông máu – giảm tiểu cầu, bệnh lây qua đường máu và nhiễm trùng cấp tính tại chỗ.",
+      "Áp dụng quy trình Bảng kiểm An toàn Phẫu thuật của Tổ chức Y tế Thế giới phù hợp với bối cảnh tiểu phẫu để bảo đảm an toàn trước và sau mổ."
+    ],
+    "table": null,
+    "pearl": "Tránh thực hiện tiểu phẫu trên bệnh nhân đang sốt hoặc có nhiễm trùng da đang hoạt động gần vị trí phẫu thuật, trừ khi thủ thuật nhằm thăm dò chẩn đoán ở người bệnh đang ốm.",
+    "imageFile": "",
+    "imageCaption": "",
+    "speakerNotes": "Hệ thống hóa 6 nhóm tiền sử trọng tâm cần rà soát trước tiểu phẫu: thuốc đang dùng, tim mạch, dị ứng, yếu tố chậm lành thương, xu hướng xuất huyết và bệnh truyền nhiễm."
+  },
+  {
+    "chapter": "6",
     "layout": "two_col_image",
     "title": "Đường Căng Da khi Nghỉ (RSTL) & Giải phẫu Thần kinh Chi dưới",
     "subtitle": "Nguyên lý Langer, Kraissl, Borges và bẫy thần kinh nông [tr.90–92]",
@@ -381,7 +417,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh thuốc tê làm mất nếp nhăn tự nhiên nên phải đánh dấu nếp da trước khi tiêm."
   },
   {
-    "chapter": "5",
+    "chapter": "6",
     "layout": "two_col_image",
     "title": "Điều chỉnh Đường rạch tại các Vùng Thẩm mỹ Nhạy cảm",
     "subtitle": "Vành tai, mi dưới, mũi và viền môi đỏ [tr.93–96]",
@@ -398,7 +434,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Luôn đặt bảo tồn chức năng (như chống lộn mi) lên trên hướng sẹo lý thuyết."
   },
   {
-    "chapter": "5",
+    "chapter": "6",
     "layout": "two_col_image",
     "title": "Đường rạch ở Thân mình, Vú, Ngón tay & Cầm máu Giải phẫu",
     "subtitle": "Tư thế đánh dấu, vùng lành thương kém và mạch máu nguy cơ [tr.97–102]",
@@ -415,7 +451,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh hiện tượng co thắt tạm thời của động mạch thái dương dễ gây chảy máu thứ phát sau mổ."
   },
   {
-    "chapter": "5",
+    "chapter": "7",
     "layout": "table",
     "title": "Dược lý Thuốc tê Tại chỗ & Phối hợp Epinephrine",
     "subtitle": "Phân nhóm amide/ester, liều tối đa và đệm pH giảm đau [tr.103–112]",
@@ -450,7 +486,59 @@ window.SLIDES_DATA = [
     "speakerNotes": "Cảnh báo tuyệt đối không tiêm epinephrine vào động mạch tận của ngón tay, ngón chân vì gây co thắt mạch kéo dài dẫn đến hoại tử."
   },
   {
-    "chapter": "6",
+    "chapter": "7",
+    "layout": "bullets",
+    "title": "Cơ chế & Thực hành Thuốc tê Tại chỗ trong Tiểu phẫu",
+    "subtitle": "Phong bế kênh natri, gây tê bề mặt niêm mạc và gây tê thấm [Mục 7.1–7.4]",
+    "bullets": [
+      "Gây tê tại chỗ làm mất cảm giác đau tại một vùng cơ thể cụ thể trong suốt thủ thuật, dù bệnh nhân vẫn có thể nhận biết các cảm giác khác.",
+      "Cơ chế tác dụng: phong bế kênh natri làm suy giảm dòng ion natri qua màng tế bào thần kinh ngoại biên, giảm khử cực cục bộ nên không đạt điện thế ngưỡng dẫn truyền xung động.",
+      "Niêm mạc hấp thu thuốc tê nhanh, hiệu quả và không đau; giác mạc và kết mạc có thể gây tê bằng thuốc nhỏ mắt (lidocaine, oxybuprocaine hydrochloride 0,4% hoặc amethocaine hydrochloride 0,5%), kéo dài tới 1 giờ và hiệu quả hơn khi nhỏ lặp lại lượng nhỏ.",
+      "Lidocaine là thuốc tê thấm phổ biến nhất trong tiểu phẫu với ba nồng độ 0,5%, 1% và 2% (kèm tùy chọn phối hợp epinephrine); đa số thủ thuật chỉ cần lidocaine 1% (chứa 100 mg trong 10 ml)."
+    ],
+    "table": null,
+    "pearl": "Khi gây tê bề mặt nhãn khoa bằng thuốc nhỏ mắt, nhỏ lặp lại nhiều lần với lượng nhỏ mang lại hiệu quả gây tê tốt hơn so với nhỏ một lần lượng lớn.",
+    "imageFile": "",
+    "imageCaption": "",
+    "speakerNotes": "Làm rõ bản chất gián đoạn dẫn truyền có hồi phục của thuốc tê tại chỗ qua kênh natri và quy đổi nồng độ chuẩn của dung dịch lidocaine 1% (100 mg/10 ml)."
+  },
+  {
+    "chapter": "8",
+    "layout": "two_col_image",
+    "title": "Phòng ngừa & Xử trí Toác Vết mổ, Chảy máu Hậu phẫu",
+    "subtitle": "Động học độ bền vết thương và mốc thời gian 48 giờ đầu [Mục 8.6–8.9]",
+    "bullets": [
+      "Vết thương cần khoảng 2 tháng để đạt độ bền hoàn toàn nhưng cũng chỉ đạt khoảng 60% độ bền kéo của da bình thường; độ bền thường giảm vào khoảng 3 tuần sau mổ.",
+      "Toác vết mổ xảy ra do sức căng quá mức, thiếu nâng đỡ bằng mũi khâu vùi hoặc do nhiễm trùng vết thương.",
+      "Trong 48 giờ đầu sau phẫu thuật, vết thương bị hở miệng thường có thể làm sạch, gây tê và khâu lại; sau 48 giờ đầu, nguy cơ đưa vi khuẩn gây nhiễm trùng vào vết thương tăng cao.",
+      "Chảy máu phản ứng xảy ra trong 48 giờ đầu (do bong cục máu đông hoặc tuột nút chỉ), còn chảy máu thứ phát xuất hiện muộn sau 8–14 ngày do nhiễm trùng ăn mòn mạch máu."
+    ],
+    "table": null,
+    "pearl": "Luôn cân nhắc mũi khâu vùi nâng đỡ ở vùng da chịu sức căng lớn như vùng lưng để ngăn ngừa hở miệng vết thương sau cắt chỉ.",
+    "imageFile": "img_118.jpg",
+    "imageCaption": "Hình 8.6: Vết thương hở miệng trên lưng do thiếu mũi khâu vùi.",
+    "speakerNotes": "Phân biệt rõ hai mốc chảy máu hậu phẫu (48 giờ đầu và ngày 8–14) cũng như nguyên tắc xử trí toác vết mổ trước và sau 48 giờ."
+  },
+  {
+    "chapter": "8",
+    "layout": "two_col_image",
+    "title": "Kiểm soát Đau, Nhiễm trùng, Chỉ khâu & Sẹo Hậu phẫu",
+    "subtitle": "Chăm sóc vết thương dựa trên bằng chứng và tư vấn tái khám [Mục 8.3–8.5, 8.10–8.14]",
+    "bullets": [
+      "Với thủ thuật vùng giường móng dễ đau khi hết thuốc tê, có thể phối hợp thuốc tê tác dụng kéo dài (bupivacaine) với lidocaine tác dụng nhanh ngay lúc gây tê.",
+      "Không dùng kháng sinh dự phòng đại trà; nghiên cứu của Heal và cộng sự (2009) gợi ý bôi một lần thuốc mỡ chloramphenicol ngay sau mổ có thể giảm nhiễm trùng ở vết khâu nguy cơ cao.",
+      "Tỷ lệ nhiễm trùng vị trí phẫu thuật dự kiến trong phẫu thuật da khoảng 5% (một số trung tâm ghi nhận 1–2%); tránh mổ qua vùng da đang nhiễm trùng khi có thể.",
+      "Cần ghi rõ bằng văn bản thời điểm cắt chỉ và số mũi chỉ; tránh cắt chỉ quá ngắn ở vùng tóc hoặc khâu quá chặt khiến chỉ vùi vào da đang lành.",
+      "Thảo luận thực tế về nguy cơ sẹo phì đại, sẹo lồi và vùng mất cảm giác tạm thời do tổn thương nhánh thần kinh nông trước khi bệnh nhân ký đồng thuận."
+    ],
+    "table": null,
+    "pearl": "Cần dặn dò rõ bằng văn bản số lượng mũi chỉ và ngày hẹn cắt chỉ để tránh sót chỉ hoặc để chỉ vùi sâu trong mô đang lành.",
+    "imageFile": "img_120.jpg",
+    "imageCaption": "Hình 8.8: Sẹo phì đại sau phẫu thuật da.",
+    "speakerNotes": "Nhấn mạnh vai trò tư vấn trước mổ về sẹo, hạn chế lạm dụng kháng sinh dự phòng và các lỗi kỹ thuật thường gặp khi khâu hoặc cắt chỉ."
+  },
+  {
+    "chapter": "9",
     "layout": "bullets",
     "title": "Nguyên tắc Vàng trước khi Cắt bỏ Tổn thương Da",
     "subtitle": "Chẩn đoán sơ bộ, gửi mô bệnh học và giới hạn năng lực [tr.114–116]",
@@ -467,7 +555,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh hai nguyên tắc sống còn: có chẩn đoán sơ bộ trước khi cắt và gửi mô bệnh học 100% mẫu cắt bỏ."
   },
   {
-    "chapter": "6",
+    "chapter": "9",
     "layout": "two_col_image",
     "title": "Phân loại & Xử trí Bớt Hắc tố Lành tính (Nơ-vi)",
     "subtitle": "Tiếp giáp, hỗn hợp, trong trung bì, halo, bớt không điển hình & bớt xanh [tr.119–123]",
@@ -484,7 +572,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Lưu ý bớt Spitz ở trẻ em giống u hắc tố trên mô học nên cần chuyển chuyên khoa xác nhận."
   },
   {
-    "chapter": "6",
+    "chapter": "9",
     "layout": "two_col_image",
     "title": "Dày sừng Tiết bã, Mụn thịt dư & Nang Biểu mô",
     "subtitle": "Phân biệt nang thượng bì và nang lông (pilar cyst) [tr.123–126]",
@@ -501,7 +589,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Phân biệt rõ đặc điểm lỗ mở và vị trí giải phẫu giữa nang thượng bì và nang lông."
   },
   {
-    "chapter": "6",
+    "chapter": "9",
     "layout": "table",
     "title": "U xơ da & Các Tổn thương Mạch máu Thường gặp",
     "subtitle": "Đặc điểm nhận diện lâm sàng và lựa chọn điều trị phù hợp [tr.126–128]",
@@ -536,7 +624,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh quy tắc luôn gửi mô bệnh học với u hạt sinh mủ để loại trừ u hắc tố không sắc tố."
   },
   {
-    "chapter": "7",
+    "chapter": "9",
     "layout": "two_col_image",
     "title": "Ung thư Biểu mô Tế bào Đáy (BCC) & Các Thể Lâm sàng",
     "subtitle": "Cục-nang ánh ngọc trai, thể xơ cứng và phẫu thuật Mohs [tr.136–138]",
@@ -553,7 +641,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh tránh sinh thiết rạch nhỏ trên BCC nhỏ vì sau lành thương khối u có thể trông như biến mất gây khó khăn cho cắt rộng."
   },
   {
-    "chapter": "7",
+    "chapter": "9",
     "layout": "two_col_image",
     "title": "Ung thư Biểu mô Tế bào Vảy (SCC) & Sừng da",
     "subtitle": "Diễn tiến, nguy cơ di căn và chẩn đoán phân biệt với u gai sừng [tr.138–145]",
@@ -570,7 +658,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Lưu ý luôn nhấc vảy tiết ở tổn thương nghi ngờ dày sừng quang hóa để kiểm tra xem có cục hay vết loét SCC bên dưới không."
   },
   {
-    "chapter": "7",
+    "chapter": "9",
     "layout": "two_col_image",
     "title": "U hắc tố Ác tính (Melanoma) & Độ dày Breslow",
     "subtitle": "Tiêu chuẩn chính-phụ, bờ cắt ban đầu và sai lầm cần tránh [tr.139–141]",
@@ -587,7 +675,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Giải thích vì sao không bao giờ được cạo hoặc nạo tổn thương nghi u hắc tố ác tính."
   },
   {
-    "chapter": "7",
+    "chapter": "9",
     "layout": "two_col_image",
     "title": "Cạm bẫy Chẩn đoán & Nguyên tắc Chuyển tuyến",
     "subtitle": "Tụ máu dưới móng vs. u hắc tố dưới móng và sinh thiết phát ban [tr.142–145]",
@@ -604,7 +692,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh ngưỡng chuyển tuyến khẩn rất thấp đối với sắc tố dưới móng."
   },
   {
-    "chapter": "8",
+    "chapter": "10",
     "layout": "two_col_image",
     "title": "Soi da (Dermoscopy) trong Chẩn đoán Tổn thương Da",
     "subtitle": "Đặc điểm soi da u xơ da, bớt lành tính, BCC và u hắc tố [tr.153–157]",
@@ -621,7 +709,24 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhớ sát khuẩn đầu kính soi da bằng cồn giữa các bệnh nhân để tránh lây nhiễm chéo."
   },
   {
-    "chapter": "8",
+    "chapter": "10",
+    "layout": "two_col_image",
+    "title": "Nguyên lý Quang học & Ứng dụng Lâm sàng của Soi da",
+    "subtitle": "Khắc phục tán xạ lớp sừng và nâng cao hiệu quả chẩn đoán – phẫu thuật [Mục 10.2–10.8]",
+    "bullets": [
+      "Soi da kết hợp chiếu sáng và phóng đại bằng thiết bị cầm tay, giúp tăng độ chính xác chẩn đoán tổn thương da lành tính và ác tính khi bác sĩ được đào tạo phù hợp.",
+      "Lớp sừng bề mặt không nhẵn gây tán xạ ánh sáng; dùng môi trường tiếp xúc bề mặt (như gel cồn) và/hoặc ánh sáng phân cực giúp ánh sáng xuyên sâu hơn vào da.",
+      "Sự phân bố đồng đều các cấu trúc đặc hiệu trên toàn tổn thương giúp tự tin chẩn đoán bớt hắc tố lành tính, giảm chuyển tuyến và giảm phẫu thuật không cần thiết.",
+      "Đặc điểm soi da của khối u lớn thường đã xuất hiện ở khối u nhỏ, hỗ trợ phát hiện sớm ung thư da và xác định chính xác rìa khối u trong phẫu thuật ung thư biểu mô tế bào đáy."
+    ],
+    "table": null,
+    "pearl": "Luôn dùng dung dịch cồn sát khuẩn tay giữa các lần soi da để phòng lây nhiễm chéo và giữ thiết bị được sạc đầy pin.",
+    "imageFile": "img_185.jpg",
+    "imageCaption": "Hình 10.10: Hình ảnh soi da ung thư biểu mô tế bào đáy với mạng mạch phân nhánh.",
+    "speakerNotes": "Giải thích cơ chế quang học vượt qua lớp sừng và nhấn mạnh lợi ích kép của soi da: tránh cắt bỏ nhầm tổn thương lành tính và đánh dấu rìa chính xác hơn khi cắt ung thư da."
+  },
+  {
+    "chapter": "11",
     "layout": "two_col_image",
     "title": "Hội chứng Ống Cổ tay (CTS) — Chẩn đoán & Phân tầng Điều trị",
     "subtitle": "Giải phẫu ống cổ tay, nghiệm pháp Phalen/Tinel và chỉ định mổ [tr.157–161]",
@@ -638,7 +743,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhắc lại tỷ lệ nữ:nam là 3:1 và liên quan tới thai kỳ, suy giáp, đái tháo đường."
   },
   {
-    "chapter": "8",
+    "chapter": "11",
     "layout": "two_col_image",
     "title": "Co rút Dupuytren & Ngón tay Lò xo",
     "subtitle": "Nghiệm pháp mặt bàn Hueston, ròng rọc A1 và lựa chọn điều trị [tr.161–164]",
@@ -655,7 +760,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Lưu ý vật lý trị liệu, siêu âm và thuốc uống đều chưa chứng minh hiệu quả cho Dupuytren."
   },
   {
-    "chapter": "8",
+    "chapter": "11",
     "layout": "table",
     "title": "Nang Hoạt dịch & Kiến thức Nền tảng Thắt Ống dẫn tinh",
     "subtitle": "Diễn tiến tự nhiên nang hoạt dịch và giải phẫu thừng tinh [tr.164–171]",
@@ -690,7 +795,42 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh vai trò tư vấn toàn diện trong thắt ống dẫn tinh vì bệnh nhân tự đánh giá nhu cầu của bản thân."
   },
   {
-    "chapter": "9",
+    "chapter": "12",
+    "layout": "two_col_image",
+    "title": "Giải phẫu Ứng dụng & Chỉ định Thắt Ống dẫn tinh",
+    "subtitle": "Đặc điểm ống dẫn tinh, thừng tinh và cấu trúc bìu [Mục 12.1–12.7]",
+    "bullets": [
+      "Thắt ống dẫn tinh là tiêu chuẩn vàng tránh thai nam vĩnh viễn; chỉ định hợp đạo đức duy nhất là kế hoạch hóa gia đình vĩnh viễn, không thể đảo ngược.",
+      "Ống dẫn tinh xuất phát từ đuôi mào tinh hoàn, đi ở phần sau thừng tinh lên lỗ bẹn sâu; thành ống dày so với lòng nhỏ nên sờ có cảm giác cứng như sợi dây.",
+      "Hai ống dẫn tinh có thể không đối xứng về đường kính hoặc vị trí; cần phân biệt rõ với các cấu trúc mạch máu, thần kinh, bạch huyết đi cùng trong thừng tinh.",
+      "Bìu gồm da, cơ dartos và ba lớp mạc gắn lỏng lẻo với tinh mạc nên dễ bóc tách mặt phẳng tiếp cận ống dẫn tinh, nhưng đường rạch vào cơ dartos dễ gây chảy máu đáng kể."
+    ],
+    "table": null,
+    "pearl": "Vì ống dẫn tinh nằm ở phần sau thừng tinh, việc tiếp cận từ phía trước đòi hỏi nhận diện thận trọng để tránh tổn thương động mạch tinh hoàn, tĩnh mạch và thần kinh.",
+    "imageFile": "img_206.jpg",
+    "imageCaption": "Hình 12.3: Hình ảnh hậu phẫu điển hình sau thắt ống dẫn tinh không dùng dao.",
+    "speakerNotes": "Nhấn mạnh đặc điểm sờ nắn như sợi dây của ống dẫn tinh, vị trí giải phẫu phía sau thừng tinh và nguy cơ chảy máu khi rạch cơ dartos."
+  },
+  {
+    "chapter": "12",
+    "layout": "two_col_image",
+    "title": "Biến chứng Hậu phẫu & Theo dõi Tinh dịch đồ sau Thắt Ống dẫn tinh",
+    "subtitle": "Nhận diện bầm tím, u hạt tinh trùng, viêm mào tinh sung huyết và tái thông [Mục 12.8–12.18]",
+    "bullets": [
+      "Đau bìu tương quan chặt với bầm tím và sưng nề; chườm lạnh 15–20 phút và dùng giảm đau đường uống thông thường là đủ, nhưng cần tránh chế phẩm chứa aspirin.",
+      "Tụ máu đa số do xuất huyết phản ứng từ mao mạch khi cầm máu chưa kỹ; chảy máu hoạt động từ cơ dartos hoặc mép da xử trí bằng đốt điện cầm máu hoặc mũi khâu đệm ngang.",
+      "U hạt tinh trùng (khối mô cứng khoảng 1 cm) xuất hiện vào tuần thứ 2–3 ở 60% nam giới do tinh trùng rò rỉ có tính kháng nguyên cao, gặp nhiều hơn ở kỹ thuật đầu mở.",
+      "Ngược lại, viêm mào tinh hoàn sung huyết giảm khi thực hiện kỹ thuật đầu mở và thường hết trong 1 tuần với chườm ấm kết hợp thuốc chống viêm không steroid đường uống.",
+      "Xét nghiệm tinh dịch đồ sau phẫu thuật giúp phát hiện tái thông sớm; khoảng thời gian tối thiểu được các hướng dẫn quốc gia khuyến cáo là 8 tuần."
+    ],
+    "table": null,
+    "pearl": "Kỹ thuật thắt ống dẫn tinh đầu mở giúp giảm tỷ lệ viêm mào tinh hoàn sung huyết nhưng lại làm tăng khả năng hình thành u hạt tinh trùng.",
+    "imageFile": "img_207.jpg",
+    "imageCaption": "Hình 12.4: Bầm tím rõ rệt ở bìu sau thắt ống dẫn tinh.",
+    "speakerNotes": "So sánh sự đánh đổi giữa kỹ thuật đầu mở và đóng kín hai đầu (u hạt tinh trùng vs viêm mào tinh sung huyết) và nhấn mạnh mốc tối thiểu 8 tuần kiểm tra tinh dịch đồ."
+  },
+  {
+    "chapter": "13",
     "layout": "bullets",
     "title": "Giải phẫu Móng & Phân giai đoạn Móng Chọc thịt (IGTN)",
     "subtitle": "Mầm móng, tốc độ mọc móng và phân độ Siegle–Stewart [tr.176–178]",
@@ -707,7 +847,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhắc lại tốc độ mọc móng tay (3 mm/tháng) nhanh gấp 3 lần móng chân (1 mm/tháng)."
   },
   {
-    "chapter": "9",
+    "chapter": "13",
     "layout": "two_col_image",
     "title": "Phì đại Móng & Các Khối u Đơn vị Móng",
     "subtitle": "Chứng dày móng, chứng móng quặp, u cuộn mạch & u hắc tố dưới móng [tr.178–183]",
@@ -724,7 +864,41 @@ window.SLIDES_DATA = [
     "speakerNotes": "Phân biệt chứng dày móng với chứng móng quặp dựa vào sự biến dạng trục phát triển."
   },
   {
-    "chapter": "9",
+    "chapter": "14",
+    "layout": "bullets",
+    "title": "Giao tiếp Trước mổ & Bảo đảm Kín đáo khi Bộc lộ",
+    "subtitle": "Khai thác Ý tưởng, Mối quan ngại, Kỳ vọng và quy trình tiếp đón [Mục 14.1–14.5]",
+    "bullets": [
+      "Quan sát cả tín hiệu lời nói và phi ngôn ngữ giúp bệnh nhân thư giãn; bệnh nhân thư giãn có xu hướng ít đau, ít chảy máu và ít biến chứng hơn.",
+      "Êkíp phẫu thuật cần tự giới thiệu đầy đủ tên và vai trò, đồng thời xác nhận chính xác danh tính bệnh nhân, vị trí cơ thể cần mổ và chỉ định phẫu thuật.",
+      "Sử dụng mô hình câu hỏi xoay quanh ý tưởng, mối quan ngại và kỳ vọng để tạo cơ hội cho người bệnh bày tỏ mọi lo lắng trước thủ thuật.",
+      "Tôn trọng sự riêng tư khi bộc lộ vùng mổ: cho phép bệnh nhân thay đồ ở phòng thay đồ hoặc nơi kín đáo không bị nhìn thấy, cung cấp áo choàng và bố trí trợ thủ hỗ trợ."
+    ],
+    "table": null,
+    "pearl": "Sự thư giãn về tâm lý của người bệnh không chỉ tăng trải nghiệm hài lòng mà còn trực tiếp làm giảm đau và giảm chảy máu trong cuộc tiểu phẫu.",
+    "imageFile": "",
+    "imageCaption": "",
+    "speakerNotes": "Nhấn mạnh mối liên hệ sinh lý giữa giao tiếp trấn an với giảm đau, giảm chảy máu, cùng quy trình xác minh danh tính – vị trí mổ và giữ kín đáo cho bệnh nhân."
+  },
+  {
+    "chapter": "14",
+    "layout": "bullets",
+    "title": "Phối hợp Êkíp Trong Mổ, Ngôn từ Cần tránh & Hướng dẫn Ra viện",
+    "subtitle": "Mật hiệu xử trí tình huống và bàn giao thông tin hậu phẫu [Mục 14.6–14.9]",
+    "bullets": [
+      "Phẫu thuật viên và trợ thủ cần thống nhất trước vai trò trong ca mổ để tránh phân tâm và duy trì không khí trấn an, phù hợp nhu cầu trò chuyện của từng bệnh nhân.",
+      "Sử dụng cụm từ mật hiệu bình tĩnh như 'Cho thêm gạc' hoặc 'Vui lòng đeo găng tay' để báo trợ thủ chuẩn bị sẵn gạc và đeo găng ép cầm máu khi có xuất huyết.",
+      "Tuyệt đối tránh thốt ra những từ như 'Ối' hoặc 'Xin lỗi' khi làm rơi gạc hoặc dụng cụ vì khiến bệnh nhân tưởng ca mổ gặp trục trặc, lo âu và mất niềm tin.",
+      "Ở giai đoạn hậu phẫu, phải cung cấp thông tin cả bằng lời nói lẫn văn bản về đau, chảy máu sau mổ, chăm sóc vết thương, băng gạc và vệ sinh tắm rửa."
+    ],
+    "table": null,
+    "pearl": "Một câu buột miệng như 'Ối' hay 'Xin lỗi' khi chỉ làm rơi dụng cụ có thể làm sụp đổ niềm tin của bệnh nhân đang tỉnh táo dưới gây tê tại chỗ.",
+    "imageFile": "",
+    "imageCaption": "",
+    "speakerNotes": "Thực hành các cụm từ mật hiệu trong phòng tiểu phẫu và nhắc lại nguyên tắc bàn giao hướng dẫn hậu phẫu song song hai hình thức: nói trực tiếp và phát tài liệu viết."
+  },
+  {
+    "chapter": "15",
     "layout": "two_col_image",
     "title": "Kỹ thuật Giao tiếp ICE & Phòng ngừa Ngất Phản xạ",
     "subtitle": "Giao tiếp trong tiểu phẫu và xử trí cơn cường phế vị [tr.184–191]",
@@ -741,7 +915,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh việc nhắc bệnh nhân không cần nhịn ăn uống trước tiểu phẫu gây tê tại chỗ để tránh mất nước gây ngất."
   },
   {
-    "chapter": "9",
+    "chapter": "15",
     "layout": "table",
     "title": "Phong bế Thần kinh Vùng & Gây tê Lạnh",
     "subtitle": "Mốc giải phẫu, lưu ý an toàn và chống chỉ định [tr.193–197]",
@@ -776,7 +950,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh quy tắc hút thử bằng kim 25G trước khi tiêm phong bế vùng và rút kim ngay nếu bệnh nhân thấy đau nhói thần kinh."
   },
   {
-    "chapter": "10",
+    "chapter": "16",
     "layout": "bullets",
     "title": "Hồi sức Cơ bản (BLS) & Xử trí Ngộ độc Thuốc tê (LAST)",
     "subtitle": "Ép tim chất lượng cao và phác đồ nhũ tương lipid 20% [tr.200–203]",
@@ -793,7 +967,24 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh không dùng propofol thay thế nhũ tương lipid 20%."
   },
   {
-    "chapter": "10",
+    "chapter": "16",
+    "layout": "bullets",
+    "title": "Xử Trí Cấp Cứu & Ngộ Độc Thuốc Tê Trong Tiểu Phẫu",
+    "subtitle": "Phân biệt ngất phản xạ, phản vệ và dấu hiệu sớm quá liều thuốc tê [Mục 16.6–16.12]",
+    "bullets": [
+      "Ngất phản xạ (ngất cường phế vị) là nguyên nhân mất ý thức phổ biến nhất trong tiểu phẫu, do kích thích phó giao cảm quá mức kèm ức chế giao cảm khi phòng nóng hoặc bệnh nhân căng thẳng.",
+      "Phản vệ là phản ứng quá mẫn cấp tính đe dọa tính mạng với rối loạn đường thở, hô hấp hoặc tuần hoàn tiến triển nhanh, thường kèm phù mạch, mày đay và cảm giác lo âu dữ dội.",
+      "Hồi sinh tim phổi được khởi động ngay khi bệnh nhân bất tỉnh, không đáp ứng và không thở bình thường; không trì hoãn bằng việc bắt mạch cảnh trong 10 giây.",
+      "Dấu hiệu sớm ngộ độc thuốc tê tại chỗ (thường gặp với lidocaine) gồm tê rần quanh miệng, ù tai, vị kim loại, lú lẫn nhẹ hoặc nói năng bất thường."
+    ],
+    "table": null,
+    "pearl": "Duy trì trò chuyện liên tục với bệnh nhân trong lúc tiêm và làm thủ thuật là cách nhạy nhất để phát hiện sớm ngộ độc thuốc tê.",
+    "imageFile": "",
+    "imageCaption": "",
+    "speakerNotes": "Nhấn mạnh việc chuẩn bị sẵn phác đồ hồi sức cơ bản, diễn tập định kỳ cho toàn bộ kíp tiểu phẫu và đánh giá theo trình tự Đường thở – Hô hấp – Tuần hoàn – Thần kinh – Bộc lộ."
+  },
+  {
+    "chapter": "17",
     "layout": "two_col_image",
     "title": "Thao tác Dụng cụ Phẫu thuật & Kỹ thuật Rạch Hình Elip",
     "subtitle": "Cầm dao kiểu bút, kẹp kim 2/3, tỷ lệ 3:1 và bóc tách dưới da [tr.204–211]",
@@ -810,7 +1001,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh quy tắc: cắt vào bên trong vạch bút sẽ làm hẹp bờ an toàn và có thể sót u."
   },
   {
-    "chapter": "10",
+    "chapter": "17",
     "layout": "two_col_image",
     "title": "Kỹ thuật Thắt nút Dụng cụ & Các Loại Mũi khâu Da",
     "subtitle": "Nút vuông 3=1=1, mũi rời, mũi vùi, mũi đệm và khâu luồn dưới da [tr.212–221]",
@@ -827,7 +1018,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhắc lại quy ước ký hiệu nút thắt (= là nút dẹt song song, × là nút bà bắt chéo)."
   },
   {
-    "chapter": "10",
+    "chapter": "17",
     "layout": "table",
     "title": "Các Phương pháp Đóng da Không dùng Chỉ khâu",
     "subtitle": "Keo dán cyanoacrylate, ghim khâu da và băng dán Steri-Strip [tr.221–223]",
@@ -862,7 +1053,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "So sánh ưu nhược điểm của keo dán, ghim và băng dán so với chỉ khâu truyền thống."
   },
   {
-    "chapter": "11",
+    "chapter": "18",
     "layout": "two_col_image",
     "title": "Kỹ thuật Cầm máu trong Tiểu phẫu Da",
     "subtitle": "Ép tại chỗ, đốt nhiệt điện, dao điện cao tần và chất làm se [tr.226–229]",
@@ -879,7 +1070,24 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhắc lại nguy cơ bắt lửa gây bỏng nếu dùng dung dịch sát khuẩn chứa cồn khi đốt nhiệt điện."
   },
   {
-    "chapter": "11",
+    "chapter": "18",
+    "layout": "two_col_image",
+    "title": "Nguyên Tắc & Kỹ Thuật Cầm Máu Trong Tiểu Phẫu",
+    "subtitle": "Từ thao tác phẫu tích đến đốt điện, đốt nhiệt và hóa chất [tr.227–229]",
+    "bullets": [
+      "Phòng ngừa chảy máu ngay từ đầu bằng cách rạch đúng lớp mỡ dưới da, dùng móc da nâng mô khỏi mạch máu bên dưới và bóc tách tù bằng cách đưa kéo khép vào rồi mới mở ra.",
+      "Mọi tình trạng chảy máu đều giảm khi ép tại chỗ đúng cách; chảy máu tĩnh mạch rỉ rả ở chi giảm rõ khi nâng cao vùng chảy máu.",
+      "Đốt nhiệt điện làm nóng đỏ dây bạch kim thuần túy bằng nhiệt, còn đốt điện (đơn cực hoặc lưỡng cực) cho dòng điện đi qua mô để đông cầm máu.",
+      "Chất làm se như nhôm clorid (Driclor®) hoặc bạc nitrat chỉ hỗ trợ các vết nạo/cạo nông; collagen vi sợi và chitosan thúc đẩy kết tập tiểu cầu (chitosan không bị ảnh hưởng bởi thuốc chống đông)."
+    ],
+    "table": null,
+    "pearl": "Vết sinh thiết bấm dễ chảy máu dai dẳng vì đầu bấm làm rách mạch máu bên dưới và hình dạng lỗ tròn cản trở sự co rút mô tự nhiên.",
+    "imageFile": "img_317.jpg",
+    "imageCaption": "Kẹp đốt điện lưỡng cực cầm máu chính xác các mạch máu nhỏ trong vết mổ [tr.228]",
+    "speakerNotes": "Phân biệt rõ cơ chế giữa đốt nhiệt điện, đốt điện đơn cực (hyfrecator đầu nhọn cho từng mạch và đầu tù cho diện rộng) và đốt điện lưỡng cực."
+  },
+  {
+    "chapter": "19",
     "layout": "two_col_image",
     "title": "Kỹ thuật Nạo (Curettage), Cắt vát (Shave) & Sinh thiết Bấm",
     "subtitle": "Chỉ định, góc thao tác và tránh nhiễu ảnh mô bệnh học [tr.230–233]",
@@ -896,7 +1104,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh tuyệt đối không dùng cắt vát hoặc sinh thiết bấm một phần cho tổn thương nghi ngờ u hắc tố ác tính."
   },
   {
-    "chapter": "11",
+    "chapter": "19",
     "layout": "table",
     "title": "Liệu pháp Áp lạnh Nitơ lỏng (Cryotherapy)",
     "subtitle": "Thời gian đông lạnh, chu kỳ đông/tan và biến chứng cần cảnh báo [tr.234–236]",
@@ -931,7 +1139,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Cảnh báo nguy cơ đứt gân duỗi khi áp lạnh kéo dài hạt cơm ở mặt bên các ngón tay."
   },
   {
-    "chapter": "11",
+    "chapter": "19",
     "layout": "two_col_image",
     "title": "Xử trí Ngoại khoa Một số Tổn thương Da Đặc hiệu",
     "subtitle": "U hạt sinh mủ, u máu, u gai sừng, CDNH và sừng da [tr.237–239]",
@@ -948,7 +1156,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh yêu cầu cắt kèm lát sụn mỏng bên dưới khi xử trí viêm sụn da nốt ở vành tai."
   },
   {
-    "chapter": "12",
+    "chapter": "20",
     "layout": "two_col_image",
     "title": "Phẫu thuật Cắt bỏ U mỡ (Lipoma) & Đóng Khoang trống",
     "subtitle": "Đường rạch đủ rộng, bóc tách tù và xóa khoang chết [tr.255–258]",
@@ -965,7 +1173,24 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh việc đóng xóa khoang trống để tránh tụ dịch và tụ máu sau cắt u mỡ."
   },
   {
-    "chapter": "12",
+    "chapter": "20",
+    "layout": "two_col_image",
+    "title": "Nguyên Tắc Phẫu Thuật Nang Da & U Mỡ",
+    "subtitle": "Đánh dấu ranh giới, bảo tồn vỏ nang và lưu ý giải phẫu [tr.246–249]",
+    "bullets": [
+      "Sờ xác định chu vi và đánh dấu đường rạch dọc theo đường căng da khi nghỉ trước khi tiêm tê; tiêm thuốc tê quanh nang và tránh đâm vào lòng nang gây vỡ.",
+      "Nang đang nhiễm trùng hoạt động cần rạch dẫn lưu mủ như ổ áp xe qua vùng da mỏng căng nhất; chỉ cắt bỏ nang triệt để sau khi nhiễm trùng đã hết hoàn toàn.",
+      "Cần cảnh giác khối dạng nang ở vùng sau tai vì có thể là hạch bạch huyết phì đại (kể cả di căn ung thư biểu mô tế bào vảy), không phải nang bã đậu đơn thuần.",
+      "Phẫu thuật cắt bỏ u mỡ được chỉ định khi gây đau (như bệnh Dercum), cản trở chức năng hoặc u lớn trên 5 cm đang to ra do nguy cơ hiếm gặp chuyển dạng ác tính."
+    ],
+    "table": null,
+    "pearl": "Mô viêm nhiễm bị toan hóa làm giảm tác dụng thuốc tê tại chỗ, có thể cân nhắc gây tê lạnh khi rạch dẫn lưu áp xe nang.",
+    "imageFile": "img_391.jpg",
+    "imageCaption": "Khâu đóng vết mổ sau cắt bỏ nang thượng bì bằng chỉ tự tiêu đơn sợi [tr.248]",
+    "speakerNotes": "Nhắc học viên luôn đánh dấu bờ ngoài u mỡ trước khi gây tê vì thuốc tê thấm làm mờ ranh giới khối u khi sờ nắn."
+  },
+  {
+    "chapter": "21",
     "layout": "bullets",
     "title": "Xử trí Áp xe, Viêm quanh móng & Vết thương Cấp tính",
     "subtitle": "Rạch dẫn lưu, rửa nước muối sinh lý và thời điểm đóng vết rách [tr.260–262]",
@@ -982,7 +1207,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Lưu ý không tiêm thuốc tê xuyên qua mép vết thương hở bẩn vì sẽ đẩy vi khuẩn vào sâu trong mô dưới da."
   },
   {
-    "chapter": "12",
+    "chapter": "21",
     "layout": "two_col_image",
     "title": "Dẫn lưu Tụ máu Mô mềm, Dưới móng & Quanh hậu môn",
     "subtitle": "Thời điểm can thiệp, kỹ thuật khoan/đốt lỗ móng và phòng tụ dịch [tr.263–266]",
@@ -999,7 +1224,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh cửa sổ thời gian vài giờ đầu cho dẫn lưu tụ máu dưới móng trước khi máu đông tổ chức hóa."
   },
   {
-    "chapter": "12",
+    "chapter": "21",
     "layout": "table",
     "title": "Phục hồi Rách Dái tai & Lấy Dị vật Dễ nhận biết",
     "subtitle": "Làm tươi mép rách chữ V, sinh thiết bấm lỗ giãn và xử lý dằm/lưỡi câu [tr.267–269]",
@@ -1034,7 +1259,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhắc lại nguyên tắc phải đánh dấu vị trí dị vật trước khi tiêm thuốc tê vì bệnh nhân mất cảm giác đau chỉ điểm."
   },
   {
-    "chapter": "13",
+    "chapter": "22",
     "layout": "bullets",
     "title": "Phẫu thuật Giải phóng Ngón tay Lò xo & Nang Hoạt dịch",
     "subtitle": "Bảo vệ ròng rọc A2, bó mạch thần kinh và phẫu trường garô [tr.279–283]",
@@ -1051,7 +1276,24 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhắc lại kiểm tra chủ động gập duỗi ngón tay ngay trước khi xả garô trong phẫu thuật ngón tay lò xo."
   },
   {
-    "chapter": "13",
+    "chapter": "22",
+    "layout": "two_col_image",
+    "title": "Kỹ Năng Xử Trí Bệnh Lý Bàn Tay & Cổ Tay Thường Gặp",
+    "subtitle": "Hội chứng ống cổ tay, co rút Dupuytren, ngón tay cò súng và nang hoạt dịch [tr.276–281]",
+    "bullets": [
+      "Hội chứng ống cổ tay mức độ nhẹ–trung bình ưu tiên tiêm triamcinolone trước khi mổ; ca nặng có teo cơ ô mô cái hoặc tê bì vĩnh viễn cần chuyển giải ép khẩn.",
+      "Khi mổ mở giải ép ống cổ tay, luồn cây bóc tách McDonald bên dưới dây chằng ngang cổ tay và phía trên thần kinh giữa để che chắn an toàn khi cắt dây chằng.",
+      "Co rút Dupuytren dùng đường rạch zíczắc ở gan bàn tay và ngón tay để tránh sẹo co rút, bóc tách vạt da trong mặt phẳng giữa mỡ và cân nhằm bảo tồn cấp máu.",
+      "Ngón tay cò súng giai đoạn sớm tiêm triamcinolone qua ròng rọc A1; khi mổ mở cần bảo tồn ròng rọc A2 để tránh biến chứng hiện tượng dây cung."
+    ],
+    "table": null,
+    "pearl": "Không khuyến cáo làm vỡ nang hoạt dịch bằng cách đập vật cứng; phẫu thuật cắt bỏ dưới garô hơi mang lại tỷ lệ khỏi bệnh cao nhất.",
+    "imageFile": "img_482.jpg",
+    "imageCaption": "Luồn cây bóc tách McDonald dưới dây chằng ngang cổ tay để bảo vệ thần kinh giữa khi giải ép [tr.275]",
+    "speakerNotes": "Lưu ý chăm sóc sau mổ giải ép ống cổ tay: cắt chỉ không tiêu vào ngày thứ 8 và khuyến khích bệnh nhân vận động bàn tay sớm."
+  },
+  {
+    "chapter": "23",
     "layout": "two_col_image",
     "title": "Thắt Ống dẫn tinh Không Dao mổ (NSV) — Kỹ thuật & Hiệu quả",
     "subtitle": "Ưu thế NSV, kỹ thuật 3 ngón tay và phối hợp làm tắc chuẩn vàng [tr.284–289]",
@@ -1068,7 +1310,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh chỉ gửi mô học đoạn ống dẫn tinh nếu có nghi ngờ về bản chất giải phẫu, không gửi thường quy."
   },
   {
-    "chapter": "13",
+    "chapter": "23",
     "layout": "bullets",
     "title": "Chăm sóc Hậu phẫu & Xét nghiệm Tinh dịch đồ sau Thắt Ống dẫn tinh",
     "subtitle": "Hướng dẫn hồi phục và tiêu chuẩn xác nhận vô tinh [tr.290–292]",
@@ -1085,7 +1327,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh bệnh nhân bắt buộc tiếp tục tránh thai cho đến khi nhận được xác nhận bằng văn bản kết quả vô tinh."
   },
   {
-    "chapter": "13",
+    "chapter": "23",
     "layout": "two_col_image",
     "title": "Phẫu thuật Móng chân: Rút móng Kèm Garô & Đốt Phenol",
     "subtitle": "8 nguyên tắc Espensen, thời gian áp phenol và chống chỉ định kháng sinh [tr.296–302]",
@@ -1102,7 +1344,41 @@ window.SLIDES_DATA = [
     "speakerNotes": "Lưu ý kỹ thuật cắt rạch (Winograd, Zadik) lành nhanh theo thì đầu nên có thể cân nhắc cho bệnh nhân đái tháo đường hoặc suy giảm miễn dịch cần tránh bỏng hóa chất phenol."
   },
   {
-    "chapter": "14",
+    "chapter": "24",
+    "layout": "two_col_image",
+    "title": "Rút Móng Bán Phần & Đặt Garô Trong Móng Chọc Thịt",
+    "subtitle": "Kỹ thuật tiếp cận vô khuẩn và giải phóng bờ móng bệnh lý [tr.298–299]",
+    "bullets": [
+      "Móng chọc thịt mạn tính hoặc tái phát là chỉ định phổ biến nhất của phẫu thuật móng chân; các kỹ thuật đốt phenol không khuyến cáo áp dụng cho móng tay.",
+      "Sau gây tê phong bế ngón không epinephrine, đặt garô ngón chân giúp tạo phẫu trường không máu và ngăn dòng máu làm loãng hoặc rửa trôi phenol.",
+      "Giải phóng bờ móng bệnh lý bằng cây bẩy, cắt dọc bản móng gọn đến tận gốc mầm móng rồi kẹp rút bỏ hoàn toàn mảnh móng hình chêm.",
+      "Theo tổng quan Espensen, lựa chọn bệnh nhân dựa trên tình trạng mạch máu, thần kinh và khả năng lành thương là nguyên tắc tiên quyết."
+    ],
+    "table": null,
+    "pearl": "Nghiên cứu của Reyzelman cho thấy kháng sinh đường uống không làm giảm tỷ lệ nhiễm trùng sau phẫu thuật móng chân quặp.",
+    "imageFile": "img_546.jpg",
+    "imageCaption": "Tách và cắt dọc bản móng bên trong điều kiện đặt garô ngón chân tạo phẫu trường không máu [tr.298]",
+    "speakerNotes": "Nhấn mạnh việc luôn ghi nhớ tháo garô ngón chân ngay sau khi hoàn tất bôi phenol và băng ép để tránh thiếu máu hoại tử ngón."
+  },
+  {
+    "chapter": "24",
+    "layout": "two_col_image",
+    "title": "Hủy Mầm Móng Bằng Phenol, Natri Hydroxit & Kỹ Thuật Rạch",
+    "subtitle": "Cân bằng giữa nguy cơ tái phát và thời gian lành thương [tr.298–302]",
+    "bullets": [
+      "Sử dụng ống phenol lỏng 90% vô khuẩn đóng gói riêng lẻ (trong dải 80–100%) an toàn hơn so với phenol đựng trong chai nâu nhiều lần.",
+      "Bôi phenol bằng tăm bông vào rãnh mầm móng để gây bỏng hóa chất có kiểm soát; thời gian tiếp xúc quá ngắn dễ tái phát nhưng quá mức sẽ làm chậm lành thương.",
+      "Natri hydroxit 10% là phương án thay thế phenol (bôi 3 giây đến 3 phút) với ưu điểm nổi bật là có thể trung hòa trực tiếp bằng axit axetic 5%.",
+      "Các kỹ thuật rạch cắt bỏ giúp lành thương nhanh theo thì đầu, hữu ích cho người bệnh đái tháo đường hoặc bệnh nhân dễ nhiễm trùng cần hồi phục sớm."
+    ],
+    "table": null,
+    "pearl": "Biến chứng thường gặp nhất của hủy móng bằng phenol là chậm lành thương; không nên đánh đổi tỷ lệ tái phát cao chỉ để rút ngắn vài ngày lành vết thương.",
+    "imageFile": "img_548.jpg",
+    "imageCaption": "Bôi phenol bằng tăm bông vào vùng mầm móng bên sau khi đã rút bỏ mảnh móng chọc thịt [tr.298]",
+    "speakerNotes": "So sánh ưu nhược điểm giữa hủy mầm móng bằng hóa chất (phenol so với natri hydroxit trung hòa bằng axit axetic 5%) và phẫu thuật rạch khâu thì đầu."
+  },
+  {
+    "chapter": "25",
     "layout": "two_col_image",
     "title": "Cắt bỏ Hình lưỡi liềm, Tạo hình Chữ M & Mũi khâu Đánh dấu",
     "subtitle": "Khắc phục giới hạn hình elip và định hướng bệnh phẩm vạt da [tr.304–308]",
@@ -1119,7 +1395,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh kỹ thuật khâu trung bì tại chóp đỉnh chữ M để bảo tồn cấp máu."
   },
   {
-    "chapter": "14",
+    "chapter": "25",
     "layout": "two_col_image",
     "title": "Các Vạt da Cơ bản: Chuyển vị, Trượt, Xoay & Cuống Đảo",
     "subtitle": "Vạt hình thoi cải tiến, chữ H, A thành T, chữ Z và vạt cuống đảo [tr.308–315]",
@@ -1136,7 +1412,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Lưu ý bảo vệ cuống mỡ dưới da khi thực hiện vạt cuống đảo."
   },
   {
-    "chapter": "14",
+    "chapter": "25",
     "layout": "two_col_image",
     "title": "Ghép da Mảnh nhỏ (Pinch Graft) & Sinh thiết Động mạch Thái dương",
     "subtitle": "Thúc đẩy lành loét tĩnh mạch và chẩn đoán viêm động mạch thái dương [tr.316–319]",
@@ -1153,7 +1429,7 @@ window.SLIDES_DATA = [
     "speakerNotes": "Nhấn mạnh việc giữ yên băng ghép da mảnh nhỏ trong tối đa 2 tuần để tránh làm bong mảnh ghép."
   },
   {
-    "chapter": "14",
+    "chapter": "26",
     "layout": "table",
     "title": "Nguyên lý Phẫu thuật Điện & Sóng Vô tuyến (Radiosurgery)",
     "subtitle": "So sánh đốt nhiệt điện, dao điện đơn cực/lưỡng cực và an toàn thiết bị [tr.320–326]",
@@ -1186,5 +1462,22 @@ window.SLIDES_DATA = [
     "imageFile": "",
     "imageCaption": "",
     "speakerNotes": "Phân biệt rõ nơi sinh nhiệt giữa đốt nhiệt điện (tại đầu đốt) và phẫu thuật sóng vô tuyến/dao điện (tại mô)."
+  },
+  {
+    "chapter": "26",
+    "layout": "two_col_image",
+    "title": "Phẫu Thuật Sóng Vô Tuyến & Các Dạng Sóng Ứng Dụng",
+    "subtitle": "Cơ chế, dạng sóng và an toàn thiết bị trong tiểu phẫu da [tr.320–328]",
+    "bullets": [
+      "Khác với đốt điện nhiệt (đầu đốt nóng đỏ sinh nhiệt trực tiếp), phẫu thuật sóng vô tuyến truyền năng lượng cao tần qua điện cực nguội và bệnh nhân là một phần mạch điện.",
+      "Bốn dạng sóng chính: lọc tinh khiết (cắt vi mịn, tỏa nhiệt bên ít nhất), chỉnh lưu toàn phần (cắt kèm đông cho u nhú, dày sừng), chỉnh lưu bán phần (đông cầm máu) và đốt tia lửa.",
+      "Kỹ thuật thao tác tuyệt đối không dùng lực ấn như dao mổ mà để năng lượng cao tần tự tách mô; bắt buộc trang bị máy hút khói chân không.",
+      "Thận trọng tối đa với bệnh nhân mang máy tạo nhịp tim (không dùng khi chưa hội chẩn tim mạch), nên tiêm tê lidocaine đơn thuần không epinephrine."
+    ],
+    "table": null,
+    "pearl": "Phối hợp xịt nitơ lỏng ngay sau cắt gọt bằng sóng vô tuyến giúp làm mượt vùng chuyển tiếp giữa bờ vết thương và da lành.",
+    "imageFile": "img_665.jpg",
+    "imageCaption": "Dùng điện cực vòng dây mảnh cắt gọt tổn thương vùng cánh mũi với đường cắt gọn ít chảy máu [tr.324]",
+    "speakerNotes": "Nhắc lại quy tắc thực hành: luyện tập trước trên miếng thịt bò sống đặt trên tấm nối đất và luôn kiểm tra dây dẫn cách điện trước mỗi ca."
   }
 ];
