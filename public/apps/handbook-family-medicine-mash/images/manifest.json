@@ -1,0 +1,822 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "width": 759,
+    "height": 743,
+    "chapter": "1",
+    "page": 22,
+    "figureCode": "Hình 1.1",
+    "caption": "Hình 1.1 Hệ sinh thái của chăm sóc y tế",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.22."
+  },
+  {
+    "file": "fig_002.jpg",
+    "width": 1050,
+    "height": 733,
+    "chapter": "1",
+    "page": 23,
+    "figureCode": "Hình 1.2",
+    "caption": "Hình 1.2 Gánh nặng bệnh tật ở Nam Phi",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.23."
+  },
+  {
+    "file": "fig_003.jpg",
+    "width": 773,
+    "height": 1004,
+    "chapter": "1",
+    "page": 24,
+    "figureCode": "Bảng 1.1",
+    "caption": "Bảng 1.1 Các yếu tố rủi ro và gánh nặng bệnh tật ở Nam Phi",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.24."
+  },
+  {
+    "file": "fig_004.jpg",
+    "width": 1050,
+    "height": 429,
+    "chapter": "1",
+    "page": 30,
+    "figureCode": "Bảng 1.4",
+    "caption": "Bảng 1.4 Phân bố dân số và chuyên gia y tế theo tỉnh",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.30."
+  },
+  {
+    "file": "fig_005.jpg",
+    "width": 770,
+    "height": 346,
+    "chapter": "1",
+    "page": 33,
+    "figureCode": "Bảng 1.5",
+    "caption": "Bảng 1.5 Xếp hạng 14 chẩn đoán thường gặp tại cơ sở y tế nông thôn",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.33."
+  },
+  {
+    "file": "fig_006.jpg",
+    "width": 770,
+    "height": 445,
+    "chapter": "2",
+    "page": 38,
+    "figureCode": "Hình 2.1",
+    "caption": "Hình 2.1 Mô hình kỹ năng lắng nghe phản ánh (Reflective listening)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.38."
+  },
+  {
+    "file": "fig_007.jpg",
+    "width": 770,
+    "height": 288,
+    "chapter": "2",
+    "page": 44,
+    "figureCode": "Hình 2.2",
+    "caption": "Hình 2.2. Đánh giá toàn diện ba giai đoạn",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.44."
+  },
+  {
+    "file": "fig_008.jpg",
+    "width": 771,
+    "height": 693,
+    "chapter": "3",
+    "page": 56,
+    "figureCode": "Hình 3.1",
+    "caption": "Hình 3.1 Sơ đồ phả hệ gia đình bà VF (tháng 9 năm 2005)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.56."
+  },
+  {
+    "file": "fig_009.jpg",
+    "width": 1050,
+    "height": 611,
+    "chapter": "3",
+    "page": 57,
+    "figureCode": "Hình 3.2",
+    "caption": "Hình 3.2. Các quy ước về sơ đồ phả hệ.",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.57."
+  },
+  {
+    "file": "fig_010.jpg",
+    "width": 770,
+    "height": 840,
+    "chapter": "3",
+    "page": 58,
+    "figureCode": "Hình 3.3",
+    "caption": "Hình 3.3 Tháp nhu cầu của con người (Maslow)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.58."
+  },
+  {
+    "file": "fig_011.jpg",
+    "width": 682,
+    "height": 1050,
+    "chapter": "3",
+    "page": 59,
+    "figureCode": "Hình 3.4",
+    "caption": "Hình 3.4 Hệ thống phân cấp",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.59."
+  },
+  {
+    "file": "fig_012.jpg",
+    "width": 770,
+    "height": 723,
+    "chapter": "3",
+    "page": 60,
+    "figureCode": "Hình 3.5",
+    "caption": "Hình 3.5 Quy ước của Ecomap",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.60."
+  },
+  {
+    "file": "fig_013.jpg",
+    "width": 668,
+    "height": 1026,
+    "chapter": "3",
+    "page": 61,
+    "figureCode": "Hình 3.6",
+    "caption": "Hình 3.6 Ecomap (sơ đồ sinh thái gia đình) của bà T.",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.61."
+  },
+  {
+    "file": "fig_014.jpg",
+    "width": 771,
+    "height": 689,
+    "chapter": "3",
+    "page": 62,
+    "figureCode": "Hình 3.7",
+    "caption": "Hình 3.7 Vòng xoắn ốc tiêu cực",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.62."
+  },
+  {
+    "file": "fig_015.jpg",
+    "width": 687,
+    "height": 1050,
+    "chapter": "3",
+    "page": 65,
+    "figureCode": "Hình 3.8",
+    "caption": "Hình 3.8 Mức độ tham gia của bác sĩ gia đình với gia đình",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.65."
+  },
+  {
+    "file": "fig_016.jpg",
+    "width": 771,
+    "height": 266,
+    "chapter": "4",
+    "page": 77,
+    "figureCode": "Hình 4.1",
+    "caption": "Hình 4.1. Sự liên tục giữa trạng thái ốm yếu và khỏe mạnh.",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.77."
+  },
+  {
+    "file": "fig_017.jpg",
+    "width": 770,
+    "height": 912,
+    "chapter": "4",
+    "page": 80,
+    "figureCode": "Bảng 4.5",
+    "caption": "Bảng 4.5 Công thức tính độ nhạy và độ đặc hiệu",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.80."
+  },
+  {
+    "file": "fig_018.jpg",
+    "width": 770,
+    "height": 589,
+    "chapter": "4",
+    "page": 80,
+    "figureCode": "Bảng 4.6",
+    "caption": "Bảng 4.6 Độ nhạy và độ đặc hiệu của sàng lọc ung thư vú bằng chụp nhũ ảnh",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.80."
+  },
+  {
+    "file": "fig_019.jpg",
+    "width": 771,
+    "height": 401,
+    "chapter": "4",
+    "page": 83,
+    "figureCode": "Hình 4.2",
+    "caption": "Hình 4.2 Tương tác giữa các yếu tố ảnh hưởng đến khuyết tật",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.83."
+  },
+  {
+    "file": "fig_020.jpg",
+    "width": 768,
+    "height": 308,
+    "chapter": "5",
+    "page": 100,
+    "figureCode": "Bảng 5.4",
+    "caption": "Bảng 5.4 Các phát hiện khi khám lâm sàng trong trường hợp chèn ép rễ thần kinh",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.100."
+  },
+  {
+    "file": "fig_021.jpg",
+    "width": 770,
+    "height": 600,
+    "chapter": "5",
+    "page": 103,
+    "figureCode": "Hình 5.1",
+    "caption": "Hình 5.1 Đánh giá chứng đau vú",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.103."
+  },
+  {
+    "file": "fig_022.jpg",
+    "width": 770,
+    "height": 601,
+    "chapter": "5",
+    "page": 104,
+    "figureCode": "Hình 5.2",
+    "caption": "Hình 5.2 Đánh giá dịch tiết núm vú",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.104."
+  },
+  {
+    "file": "fig_023.jpg",
+    "width": 627,
+    "height": 1050,
+    "chapter": "5",
+    "page": 105,
+    "figureCode": "Hình 5.3",
+    "caption": "Hình 5.3 Đánh giá khối u vú",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.105."
+  },
+  {
+    "file": "fig_024.jpg",
+    "width": 770,
+    "height": 608,
+    "chapter": "5",
+    "page": 113,
+    "figureCode": "Bảng 5.10",
+    "caption": "Bảng 5.10 Các tình trạng cần phân biệt với mê sảng",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.113."
+  },
+  {
+    "file": "fig_025.jpg",
+    "width": 770,
+    "height": 404,
+    "chapter": "5",
+    "page": 117,
+    "figureCode": "Bảng 5.13",
+    "caption": "Bảng 5.13 Đánh giá loại ho",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.117."
+  },
+  {
+    "file": "fig_026.jpg",
+    "width": 635,
+    "height": 1050,
+    "chapter": "5",
+    "page": 119,
+    "figureCode": "Hình 5.4",
+    "caption": "Hình 5.4 Thuật toán chẩn đoán phân biệt trong trường hợp khó thở",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.119."
+  },
+  {
+    "file": "fig_027.jpg",
+    "width": 770,
+    "height": 415,
+    "chapter": "5",
+    "page": 122,
+    "figureCode": "Bảng 5.15",
+    "caption": "Bảng 5.15 Đánh giá mức độ mất nước",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.122."
+  },
+  {
+    "file": "fig_028.jpg",
+    "width": 1050,
+    "height": 666,
+    "chapter": "5",
+    "page": 125,
+    "figureCode": "Hình 5.5",
+    "caption": "Hình 5.5 Thuật toán chẩn đoán chứng tiểu khó",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.125."
+  },
+  {
+    "file": "fig_029.jpg",
+    "width": 771,
+    "height": 781,
+    "chapter": "5",
+    "page": 136,
+    "figureCode": "Bảng 5.17",
+    "caption": "Bảng 5.17 Giải thích nguyên nhân gây vàng da",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.136."
+  },
+  {
+    "file": "fig_030.jpg",
+    "width": 771,
+    "height": 277,
+    "chapter": "5",
+    "page": 139,
+    "figureCode": "Bảng 5.19",
+    "caption": "Bảng 5.19 Phân loại nguyên nhân đau/viêm khớp theo thời gian (cấp/mạn) và số khớp (đơn khớp/thiểu – đa khớp)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.139."
+  },
+  {
+    "file": "fig_031.jpg",
+    "width": 768,
+    "height": 751,
+    "chapter": "5",
+    "page": 141,
+    "figureCode": "Hình 5.6a",
+    "caption": "Hình 5.6 (phần 1) Xác nhận chẩn đoán và khung chăm sóc lấy bệnh nhân làm trung tâm trong đau xơ cơ (fibromyalgia)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.141."
+  },
+  {
+    "file": "fig_032.jpg",
+    "width": 768,
+    "height": 941,
+    "chapter": "5",
+    "page": 142,
+    "figureCode": "Hình 5.6b",
+    "caption": "Hình 5.6 (phần 2) Khung quản lý đa chiều hội chứng đau xơ cơ (fibromyalgia)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.142."
+  },
+  {
+    "file": "fig_033.jpg",
+    "width": 771,
+    "height": 597,
+    "chapter": "6",
+    "page": 158,
+    "figureCode": "Bảng 6.1",
+    "caption": "Bảng 6.1 Phân tầng nguy cơ tim mạch thành bốn nhóm dựa trên huyết áp và yếu tố nguy cơ",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.158."
+  },
+  {
+    "file": "fig_034.jpg",
+    "width": 765,
+    "height": 404,
+    "chapter": "6",
+    "page": 158,
+    "figureCode": "Hình 6.1",
+    "caption": "Hình 6.1 Hướng dẫn Nam Phi về tăng huyết áp và thời điểm bắt đầu dùng thuốc",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.158."
+  },
+  {
+    "file": "fig_035.jpg",
+    "width": 1050,
+    "height": 469,
+    "chapter": "6",
+    "page": 162,
+    "figureCode": "Bảng 6.3a",
+    "caption": "Bảng 6.3 (phần 1) Lịch sử bệnh và yếu tố tâm lý xã hội khi theo dõi bệnh nhân HIV",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.162."
+  },
+  {
+    "file": "fig_036.jpg",
+    "width": 1050,
+    "height": 527,
+    "chapter": "6",
+    "page": 162,
+    "figureCode": "Bảng 6.3b",
+    "caption": "Bảng 6.3 (phần 2) Sức khỏe sinh sản và phân giai đoạn/theo dõi HIV",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.162."
+  },
+  {
+    "file": "fig_037.jpg",
+    "width": 1050,
+    "height": 559,
+    "chapter": "6",
+    "page": 162,
+    "figureCode": "Bảng 6.3c",
+    "caption": "Bảng 6.3 (phần 3) Sàng lọc đồng nhiễm và xét nghiệm nền khi theo dõi HIV",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.162."
+  },
+  {
+    "file": "fig_038.jpg",
+    "width": 1050,
+    "height": 269,
+    "chapter": "6",
+    "page": 163,
+    "figureCode": "Bảng 6.3d",
+    "caption": "Bảng 6.3 (phần 4) Xét nghiệm chức năng gan, mỡ máu và nhân trắc học khi theo dõi HIV",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.163."
+  },
+  {
+    "file": "fig_039.jpg",
+    "width": 768,
+    "height": 1041,
+    "chapter": "6",
+    "page": 165,
+    "figureCode": "Hình 6.2",
+    "caption": "Hình 6.2 Thuật toán HCT",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.165."
+  },
+  {
+    "file": "fig_040.jpg",
+    "width": 770,
+    "height": 358,
+    "chapter": "6",
+    "page": 166,
+    "figureCode": "Bảng 6.7",
+    "caption": "Bảng 6.7 Giá trị của các xét nghiệm khác nhau được sử dụng để chẩn đoán bệnh tiểu đường",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.166."
+  },
+  {
+    "file": "fig_041.jpg",
+    "width": 770,
+    "height": 543,
+    "chapter": "6",
+    "page": 167,
+    "figureCode": "Hình 6.3",
+    "caption": "Hình 6.3 Phương pháp đĩa thức ăn (Plate method)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.167."
+  },
+  {
+    "file": "fig_042.jpg",
+    "width": 688,
+    "height": 1050,
+    "chapter": "6",
+    "page": 170,
+    "figureCode": "Hình 6.4",
+    "caption": "Hình 6.4 Thuật toán chẩn đoán Xpert",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.170."
+  },
+  {
+    "file": "fig_043.jpg",
+    "width": 771,
+    "height": 289,
+    "chapter": "6",
+    "page": 170,
+    "figureCode": "Bảng 6.8",
+    "caption": "Bảng 6.8 Điều trị lao cho người lớn và trẻ em trên 8 tuổi (cân nặng trên 30 kg)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.170."
+  },
+  {
+    "file": "fig_044.jpg",
+    "width": 762,
+    "height": 692,
+    "chapter": "6",
+    "page": 173,
+    "figureCode": "Hình 6.5",
+    "caption": "Hình 6.5 Các bước sử dụng bình xịt định liều (MDI) kèm buồng đệm (spacer)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.173."
+  },
+  {
+    "file": "fig_045.jpg",
+    "width": 1050,
+    "height": 645,
+    "chapter": "6",
+    "page": 174,
+    "figureCode": "Hình 6.6a",
+    "caption": "Hình 6.6 (phần 1) Đánh giá ban đầu và xử trí cơn hen phế quản cấp",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.174."
+  },
+  {
+    "file": "fig_046.jpg",
+    "width": 1050,
+    "height": 657,
+    "chapter": "6",
+    "page": 174,
+    "figureCode": "Hình 6.6b",
+    "caption": "Hình 6.6 (phần 2) Xử trí nâng cao cơn hen phế quản cấp không đáp ứng ban đầu",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.174."
+  },
+  {
+    "file": "fig_047.jpg",
+    "width": 770,
+    "height": 712,
+    "chapter": "6",
+    "page": 176,
+    "figureCode": "Hình 6.7",
+    "caption": "Hình 6.7. Phương pháp tiếp cận từng bước trong quản lý bệnh động kinh toàn thể.",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.176."
+  },
+  {
+    "file": "fig_048.jpg",
+    "width": 771,
+    "height": 376,
+    "chapter": "6",
+    "page": 179,
+    "figureCode": "Bảng 6.12",
+    "caption": "Bảng 6.12 Chăm sóc thường quy cho bệnh nhân động kinh",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.179."
+  },
+  {
+    "file": "fig_049.jpg",
+    "width": 770,
+    "height": 668,
+    "chapter": "6",
+    "page": 186,
+    "figureCode": "Bảng 6.19",
+    "caption": "Bảng 6.19 Phân loại đột quỵ Oxford",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.186."
+  },
+  {
+    "file": "fig_050.jpg",
+    "width": 768,
+    "height": 601,
+    "chapter": "6",
+    "page": 187,
+    "figureCode": "Hình 6.9",
+    "caption": "Hình 6.9 Các yếu tố ảnh hưởng đến kết quả sau đột quỵ theo phân loại ICF.",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.187."
+  },
+  {
+    "file": "fig_051.jpg",
+    "width": 686,
+    "height": 1050,
+    "chapter": "6",
+    "page": 189,
+    "figureCode": "Hình 6.10",
+    "caption": "Hình 6.10 Các động mạch thường bị ảnh hưởng bởi xơ vữa động mạch",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.189."
+  },
+  {
+    "file": "fig_052.jpg",
+    "width": 771,
+    "height": 373,
+    "chapter": "6",
+    "page": 192,
+    "figureCode": "Bảng 6.24a",
+    "caption": "Bảng 6.24 (phần 1) Biến chứng hô hấp liên quan đến lạm dụng ma túy bất hợp pháp",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.192."
+  },
+  {
+    "file": "fig_053.jpg",
+    "width": 613,
+    "height": 1050,
+    "chapter": "6",
+    "page": 193,
+    "figureCode": "Bảng 6.24b",
+    "caption": "Bảng 6.24 (phần 2) Biến chứng tim mạch, thần kinh và tăng thân nhiệt do lạm dụng chất",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.193."
+  },
+  {
+    "file": "fig_054.jpg",
+    "width": 771,
+    "height": 907,
+    "chapter": "6",
+    "page": 194,
+    "figureCode": "Bảng 6.24c",
+    "caption": "Bảng 6.24 (phần 3) Biến chứng tiêu cơ vân và chấn thương do lạm dụng chất",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.194."
+  },
+  {
+    "file": "fig_055.jpg",
+    "width": 1050,
+    "height": 675,
+    "chapter": "7",
+    "page": 200,
+    "figureCode": "Hình 7.1",
+    "caption": "Hình 7.1 Năm nguyên tắc của chăm sóc sức khỏe ban đầu hướng đến cộng đồng",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.200."
+  },
+  {
+    "file": "fig_056.jpg",
+    "width": 1050,
+    "height": 634,
+    "chapter": "7",
+    "page": 202,
+    "figureCode": "Hình 7.2",
+    "caption": "Hình 7.2 COPC: Thay đổi cuộc chơi trong chăm sóc sức khỏe ban đầu",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.202."
+  },
+  {
+    "file": "fig_057.jpg",
+    "width": 770,
+    "height": 776,
+    "chapter": "7",
+    "page": 203,
+    "figureCode": "Hình 7.3",
+    "caption": "Hình 7.3 Vai trò của bác sĩ gia đình",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.203."
+  },
+  {
+    "file": "fig_058.jpg",
+    "width": 945,
+    "height": 770,
+    "chapter": "7",
+    "page": 206,
+    "figureCode": "Hình 7.4",
+    "caption": "Hình 7.4 Mô hình nền tảng y tế cộng đồng trong hệ thống y tế cấp huyện của Nam Phi",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.206."
+  },
+  {
+    "file": "fig_059.jpg",
+    "width": 1050,
+    "height": 676,
+    "chapter": "7",
+    "page": 207,
+    "figureCode": "Hình 7.5",
+    "caption": "Hình 7.5 Mô hình chăm sóc sức khỏe bà mẹ và trẻ em tích hợp",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.207."
+  },
+  {
+    "file": "fig_060.jpg",
+    "width": 770,
+    "height": 723,
+    "chapter": "7",
+    "page": 208,
+    "figureCode": "Hình 7.6",
+    "caption": "Hình 7.6 Diễn đàn sức khỏe cộng đồng (Community Health Forum) kết nối y tế huyện và cơ sở",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.208."
+  },
+  {
+    "file": "fig_061.jpg",
+    "width": 770,
+    "height": 491,
+    "chapter": "7",
+    "page": 210,
+    "figureCode": "Hình 7.7",
+    "caption": "Hình 7.7 Phương pháp tiếp cận năng lực trong học tập",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.210."
+  },
+  {
+    "file": "fig_062.jpg",
+    "width": 770,
+    "height": 358,
+    "chapter": "7",
+    "page": 211,
+    "figureCode": "Hình 7.8",
+    "caption": "Hình 7.8 Áp dụng tư duy phản biện",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.211."
+  },
+  {
+    "file": "fig_063.jpg",
+    "width": 770,
+    "height": 538,
+    "chapter": "8",
+    "page": 214,
+    "figureCode": "Bảng 8.1a",
+    "caption": "Bảng 8.1 (phần 1) Mười giá trị hàng đầu trong Dịch vụ Y tế Khu vực Đô thị Cape",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.214."
+  },
+  {
+    "file": "fig_064.jpg",
+    "width": 770,
+    "height": 401,
+    "chapter": "8",
+    "page": 214,
+    "figureCode": "Bảng 8.1b",
+    "caption": "Bảng 8.1 (phần 2) Mười giá trị hàng đầu trong Dịch vụ Y tế Khu vực Đô thị Cape (tiếp)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.214."
+  },
+  {
+    "file": "fig_065.jpg",
+    "width": 773,
+    "height": 304,
+    "chapter": "8",
+    "page": 215,
+    "figureCode": "Hình 8.1",
+    "caption": "Hình 8.1 Hai khái niệm về lãnh đạo và quản lý",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.215."
+  },
+  {
+    "file": "fig_066.jpg",
+    "width": 771,
+    "height": 409,
+    "chapter": "8",
+    "page": 215,
+    "figureCode": "Hình 8.2",
+    "caption": "Hình 8.2 Quản lý và lãnh đạo như hai mặt đối lập bổ sung cho nhau",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.215."
+  },
+  {
+    "file": "fig_067.jpg",
+    "width": 1050,
+    "height": 584,
+    "chapter": "8",
+    "page": 216,
+    "figureCode": "Hình 8.3",
+    "caption": "Hình 8.3 Mô hình SIPOC của một tổ chức",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.216."
+  },
+  {
+    "file": "fig_068.jpg",
+    "width": 770,
+    "height": 437,
+    "chapter": "8",
+    "page": 217,
+    "figureCode": "Hình 8.4",
+    "caption": "Hình 8.4 Mô hình chuyển đổi lãnh đạo 'Tôi-chúng ta-nó'",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.217."
+  },
+  {
+    "file": "fig_069.jpg",
+    "width": 996,
+    "height": 770,
+    "chapter": "8",
+    "page": 220,
+    "figureCode": "Hình 8.5",
+    "caption": "Hình 8.5 Ví dụ phân tích nguyên nhân gốc rễ bằng sơ đồ xương cá (Fishbone)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.220."
+  },
+  {
+    "file": "fig_070.jpg",
+    "width": 1050,
+    "height": 694,
+    "chapter": "8",
+    "page": 220,
+    "figureCode": "Hình 8.6",
+    "caption": "Hình 8.6 Lập bản đồ quy trình chăm sóc bệnh nhân tại phòng khám (Process mapping)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.220."
+  },
+  {
+    "file": "fig_071.jpg",
+    "width": 770,
+    "height": 695,
+    "chapter": "8",
+    "page": 221,
+    "figureCode": "Hình 8.7",
+    "caption": "Hình 8.7 Ví dụ về năm câu hỏi tại sao",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.221."
+  },
+  {
+    "file": "fig_072.jpg",
+    "width": 770,
+    "height": 757,
+    "chapter": "8",
+    "page": 222,
+    "figureCode": "Hình 8.8",
+    "caption": "Hình 8.8 Chu trình cải tiến chất lượng",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.222."
+  },
+  {
+    "file": "fig_073.jpg",
+    "width": 770,
+    "height": 610,
+    "chapter": "8",
+    "page": 224,
+    "figureCode": "Hình 8.9",
+    "caption": "Hình 8.9 Chu trình PDSA để cải thiện chất lượng",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.224."
+  },
+  {
+    "file": "fig_074.jpg",
+    "width": 770,
+    "height": 795,
+    "chapter": "9",
+    "page": 227,
+    "figureCode": "Hình 9.1",
+    "caption": "Hình 9.1 Sáu vai trò cốt lõi của bác sĩ gia đình trong hệ thống y tế",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.227."
+  },
+  {
+    "file": "fig_075.jpg",
+    "width": 1050,
+    "height": 705,
+    "chapter": "9",
+    "page": 229,
+    "figureCode": "Hình 9.2",
+    "caption": "Hình 9.2 Mô hình Drexler-Sibbet",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.229."
+  },
+  {
+    "file": "fig_076.jpg",
+    "width": 770,
+    "height": 382,
+    "chapter": "9",
+    "page": 229,
+    "figureCode": "Hình 9.3",
+    "caption": "Hình 9.3 Các khía cạnh của thực tiễn như là tài sản của một cộng đồng",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.229."
+  },
+  {
+    "file": "fig_077.jpg",
+    "width": 770,
+    "height": 432,
+    "chapter": "9",
+    "page": 231,
+    "figureCode": "Hình 9.4",
+    "caption": "Hình 9.4 Ngôn ngữ – bốn lĩnh vực hội thoại",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.231."
+  },
+  {
+    "file": "fig_078.jpg",
+    "width": 770,
+    "height": 507,
+    "chapter": "9",
+    "page": 234,
+    "figureCode": "Hình 9.5",
+    "caption": "Hình 9.5 Ma trận năng lực-nhận thức",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.234."
+  },
+  {
+    "file": "fig_079.jpg",
+    "width": 678,
+    "height": 1050,
+    "chapter": "9",
+    "page": 235,
+    "figureCode": "Biểu mẫu Mini-CEX (1)",
+    "caption": "Biểu mẫu đánh giá lâm sàng trực tiếp Mini-CEX (mặt trước)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.235."
+  },
+  {
+    "file": "fig_080.jpg",
+    "width": 640,
+    "height": 1050,
+    "chapter": "9",
+    "page": 236,
+    "figureCode": "Biểu mẫu Mini-CEX (2)",
+    "caption": "Biểu mẫu đánh giá lâm sàng trực tiếp Mini-CEX (mặt sau — thang điểm & nhận xét)",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.236."
+  },
+  {
+    "file": "fig_081.jpg",
+    "width": 770,
+    "height": 821,
+    "chapter": "11",
+    "page": 255,
+    "figureCode": "Hình 11.1",
+    "caption": "Hình 11.1 Thứ tự ưu tiên truyền thống của bằng chứng",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.255."
+  },
+  {
+    "file": "fig_082.jpg",
+    "width": 504,
+    "height": 264,
+    "chapter": "11",
+    "page": 257,
+    "figureCode": "Bảng 11.6",
+    "caption": "Bảng 11.6 Hướng dẫn đánh giá bài báo về tác hại/nguyên nhân",
+    "source": "Handbook of Family Medicine (4e, Bob Mash), tr.257."
+  }
+]
