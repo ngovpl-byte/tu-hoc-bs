@@ -1,0 +1,902 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "chapter": "5",
+    "pdfPage": 15,
+    "figureCode": "Hình 5.1",
+    "caption": "Hình 5.1. Minh họa khuôn mặt lão hóa so với khuôn mặt trẻ trung với các mốc thay đổi đặc trưng theo tuổi tác (sụp cung mày, rãnh lệ, sa má, rãnh mũi má sâu và chùng viền hàm).",
+    "width": 1012,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_002.jpg",
+    "chapter": "5",
+    "pdfPage": 16,
+    "figureCode": "Hình 5.2",
+    "caption": "Hình 5.2. So sánh khuôn mặt khi ở tư thế đứng thẳng (trái) và nằm ngửa (phải), cho thấy sự cải thiện rõ rệt tình trạng sa má và chùng hàm khi mô được phân bố về phía ngoại vi.",
+    "width": 1100,
+    "height": 1016,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_003.jpg",
+    "chapter": "5",
+    "pdfPage": 17,
+    "figureCode": "Hình 5.3",
+    "caption": "Hình 5.3. Hai mô hình da lợn nguyên vẹn được kẻ vạch đánh dấu ở khoảng cách đều nhau để mô phỏng cấu trúc da trẻ đầy đặn.",
+    "width": 921,
+    "height": 727,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_004.jpg",
+    "chapter": "5",
+    "pdfPage": 17,
+    "figureCode": "Hình 5.4",
+    "caption": "Hình 5.4. Mô hình da lợn đã bị lấy bớt mô đệm (góc nhìn ngang) trở nên mỏng hơn, phẳng hơn so với mô hình da lợn nguyên vẹn đặt phía sau.",
+    "width": 921,
+    "height": 394,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_005.jpg",
+    "chapter": "5",
+    "pdfPage": 17,
+    "figureCode": "Hình 5.5",
+    "caption": "Hình 5.5. Khoảng cách giữa các vạch đánh dấu tăng rộng hơn rõ rệt trên mô hình da lợn lão hóa (dưới) so với da lợn nguyên vẹn (trên).",
+    "width": 921,
+    "height": 720,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_006.jpg",
+    "chapter": "5",
+    "pdfPage": 17,
+    "figureCode": "Hình 5.6",
+    "caption": "Hình 5.6. Mô hình da lợn thiếu hụt mô đã được luồn sợi chỉ dưới da nhưng chưa kéo căng để khép các khoảng trống.",
+    "width": 921,
+    "height": 485,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_007.jpg",
+    "chapter": "5",
+    "pdfPage": 18,
+    "figureCode": "Hình 5.7",
+    "caption": "Hình 5.7. Mô hình da lợn sau khi kéo căng chỉ để khép mô: khoảng trống dưới da được thu hẹp và mô trở nên dày, nhô cao trở lại.",
+    "width": 921,
+    "height": 482,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_008.jpg",
+    "chapter": "5",
+    "pdfPage": 18,
+    "figureCode": "Hình 5.8",
+    "caption": "Hình 5.8. Khoảng cách giữa các vạch đánh dấu trên mô hình lão hóa sau khi kéo chỉ khép mô (dưới) gần bằng mô hình da lợn nguyên vẹn (trên).",
+    "width": 921,
+    "height": 697,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_009.jpg",
+    "chapter": "6",
+    "pdfPage": 20,
+    "figureCode": "Hình 6.1",
+    "caption": "Hình 6.1. Sợi chỉ đơn (mono) PDO trơn, phẳng được luồn sẵn trên kim nhọn.",
+    "width": 909,
+    "height": 303,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_010.jpg",
+    "chapter": "6",
+    "pdfPage": 21,
+    "figureCode": "Hình 6.2",
+    "caption": "Hình 6.2. Sợi chỉ xoắn ốc / lò xo (screw) quấn quanh kim nhọn giúp tăng mật độ vật liệu kích thích collagen.",
+    "width": 909,
+    "height": 303,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_011.jpg",
+    "chapter": "6",
+    "pdfPage": 21,
+    "figureCode": "Hình 6.3",
+    "caption": "Hình 6.3. Sợi chỉ lưới / chỉ bện (mesh / Boost) gồm nhiều sợi đơn bện lại với nhau trong ống thông để tăng thể tích.",
+    "width": 916,
+    "height": 305,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_012.jpg",
+    "chapter": "6",
+    "pdfPage": 22,
+    "figureCode": "Hình 6.4",
+    "caption": "Hình 6.4. Ảnh phóng đại sợi chỉ răng cưa (cogged / molded barbs) giúp bám giữ chắc mô mềm.",
+    "width": 916,
+    "height": 305,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_013.jpg",
+    "chapter": "6",
+    "pdfPage": 22,
+    "figureCode": "Hình 6.5",
+    "caption": "Hình 6.5. Ảnh phóng đại sợi chỉ gai cắt (barbed thread) tạo đầu neo và đầu kéo mô.",
+    "width": 917,
+    "height": 305,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_014.jpg",
+    "chapter": "6",
+    "pdfPage": 22,
+    "figureCode": "Hình 6.6",
+    "caption": "Hình 6.6. Ba loại ống thông (cannula) nạp sẵn chỉ thẩm mỹ: Loại W (đầu tù, có nút chặn), Loại D (đầu nhọn, có nút chặn) và Loại L (chỉ lộ một phần ngoài đầu ống).",
+    "width": 919,
+    "height": 956,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_015.jpg",
+    "chapter": "6",
+    "pdfPage": 23,
+    "figureCode": "Hình 6.7",
+    "caption": "Hình 6.7. Ảnh phóng đại đầu của ba loại ống thông mang chỉ gai: Loại W (tù, chỉ nằm trong), Loại D (nhọn, chỉ nằm trong) và Loại L (tù, đầu chỉ gập ra ngoài).",
+    "width": 919,
+    "height": 964,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_016.jpg",
+    "chapter": "6",
+    "pdfPage": 23,
+    "figureCode": "Hình 6.8",
+    "caption": "Hình 6.8. Sợi chỉ mũi cỡ 19G × 38 mm dùng cho trụ mũi, minh họa khi nạp trong ống thông (trên) và khi lấy ra ngoài (dưới).",
+    "width": 909,
+    "height": 288,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_017.jpg",
+    "chapter": "6",
+    "pdfPage": 24,
+    "figureCode": "Hình 6.9",
+    "caption": "Hình 6.9. Sợi chỉ mũi cỡ 19G × 50 mm dùng cho sống mũi, minh họa khi nạp trong ống thông (trên) và khi lấy ra ngoài (dưới).",
+    "width": 909,
+    "height": 244,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_018.jpg",
+    "chapter": "6",
+    "pdfPage": 24,
+    "figureCode": "Hình 6.10",
+    "caption": "Hình 6.10. Ảnh phóng đại hệ thống gai bám trên sợi chỉ chuyên dụng nâng mũi (HIKO).",
+    "width": 917,
+    "height": 305,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_019.jpg",
+    "chapter": "7",
+    "pdfPage": 27,
+    "figureCode": "Hình 7.1",
+    "caption": "Hình 7.1. So sánh hiệu quả nâng má và hàm dưới khi thực hiện thao tác kéo căng khép mô (một bên mặt) so với chỉ luồn chỉ mà không kéo khép mô.",
+    "width": 919,
+    "height": 613,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_020.jpg",
+    "chapter": "10",
+    "pdfPage": 34,
+    "figureCode": "Hình 10.1",
+    "caption": "Hình 10.1. Sơ đồ các đường kẻ xác định vị trí và hướng luồn chỉ gai nâng vùng má (điểm vào gần đường chân tóc).",
+    "width": 921,
+    "height": 617,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_021.jpg",
+    "chapter": "10",
+    "pdfPage": 34,
+    "figureCode": "Hình 10.2",
+    "caption": "Hình 10.2. Ống thông nạp sẵn chỉ ở dạng thẳng ban đầu (trên) và sau khi uốn cong nhẹ (dưới) để ôm sát bề mặt lồi như xương gò má hoặc đường cong cổ.",
+    "width": 921,
+    "height": 381,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_022.jpg",
+    "chapter": "10",
+    "pdfPage": 34,
+    "figureCode": "Hình 10.3",
+    "caption": "Hình 10.3. Minh họa vị trí đầu kéo (distal) và đầu neo (proximal) của chỉ gai sau khi luồn qua mô vùng má.",
+    "width": 921,
+    "height": 611,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_023.jpg",
+    "chapter": "10",
+    "pdfPage": 36,
+    "figureCode": "Hình 10.4",
+    "caption": "Hình 10.4. Sơ đồ các đường kẻ luồn chỉ gai điều trị vùng hàm dưới chảy xệ (jowls), thường 3 sợi mỗi bên với điểm vào sau dái tai.",
+    "width": 921,
+    "height": 613,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_024.jpg",
+    "chapter": "10",
+    "pdfPage": 36,
+    "figureCode": "Hình 10.5",
+    "caption": "Hình 10.5. Sơ đồ phối hợp luồn chỉ gai đồng thời cho cả vùng má và vùng hàm dưới chảy xệ.",
+    "width": 921,
+    "height": 610,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_025.jpg",
+    "chapter": "10",
+    "pdfPage": 37,
+    "figureCode": "Hình 10.6",
+    "caption": "Hình 10.6. Bệnh nhân có làn da mỏng và cấu trúc mặt thon, phù hợp chỉ gai cỡ 21G × 90 mm (hoặc 100 mm).",
+    "width": 921,
+    "height": 681,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_026.jpg",
+    "chapter": "10",
+    "pdfPage": 37,
+    "figureCode": "Hình 10.7",
+    "caption": "Hình 10.7. Bệnh nhân có nền da dày và mô nặng hơn, phù hợp chỉ gai cỡ 18G × 100 mm để nâng mô hiệu quả mà ít nguy cơ lộ chỉ.",
+    "width": 921,
+    "height": 593,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_027.jpg",
+    "chapter": "10",
+    "pdfPage": 37,
+    "figureCode": "Hình 10.8",
+    "caption": "Hình 10.8. Trường hợp mô mỡ và da chùng nhiều, cần phối hợp kỹ thuật hai lớp (chỉ 18G lớp sâu và chỉ 21G lớp nông hơn).",
+    "width": 921,
+    "height": 742,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_028.jpg",
+    "chapter": "10",
+    "pdfPage": 38,
+    "figureCode": "Hình 10.9",
+    "caption": "Hình 10.9. Bề mặt da sau khi đã luồn chỉ gai vào vùng má nhưng chưa thực hiện thao tác kéo căng khép mô (chưa có nếp nhăn tụ ở vị trí neo).",
+    "width": 921,
+    "height": 609,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_029.jpg",
+    "chapter": "10",
+    "pdfPage": 38,
+    "figureCode": "Hình 10.10",
+    "caption": "Hình 10.10. Hiện tượng da co cụm nhẹ tại vị trí neo sau khi thực hiện thao tác kéo khép mô; dấu hiệu tạm thời và cần thiết cho kết quả nâng tối ưu.",
+    "width": 921,
+    "height": 614,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_030.jpg",
+    "chapter": "10",
+    "pdfPage": 38,
+    "figureCode": "Hình 10.11",
+    "caption": "Hình 10.11. Kết quả trước (trên) và 1 tháng sau (dưới) khi nâng cơ má và vùng hàm dưới bằng chỉ gai PDO.",
+    "width": 921,
+    "height": 921,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_031.jpg",
+    "chapter": "11",
+    "pdfPage": 41,
+    "figureCode": "Hình 11.1",
+    "caption": "Hình 11.1. Sơ đồ luồn chỉ gai (thường 4–6 sợi) để nâng cung mày ngoài và khóe mắt ngoài (nâng kiểu 'mắt cáo').",
+    "width": 916,
+    "height": 947,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_032.jpg",
+    "chapter": "11",
+    "pdfPage": 41,
+    "figureCode": "Hình 11.2",
+    "caption": "Hình 11.2. Sơ đồ luồn chỉ gai (thường 6–8 sợi) để nâng toàn bộ cung mày và khắc phục chùng da trán.",
+    "width": 916,
+    "height": 784,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_033.jpg",
+    "chapter": "11",
+    "pdfPage": 42,
+    "figureCode": "Hình 11.3",
+    "caption": "Hình 11.3. Sơ đồ đặt chỉ nhằm cải thiện nếp nhăn và da chảy xệ vùng mi dưới phía ngoài.",
+    "width": 916,
+    "height": 1030,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_034.jpg",
+    "chapter": "11",
+    "pdfPage": 42,
+    "figureCode": "Hình 11.4",
+    "caption": "Hình 11.4. Vùng trán ngay sau khi nâng cung mày bằng chỉ gai với hiện tượng sưng và căng nhẹ bình thường do trán ít mô mỡ.",
+    "width": 916,
+    "height": 921,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_035.jpg",
+    "chapter": "11",
+    "pdfPage": 43,
+    "figureCode": "Hình 11.5",
+    "caption": "Hình 11.5. Diễn tiến vùng cung mày và trán qua các giai đoạn với chỉ gai: (a) ngay trước điều trị, (b) ngay sau điều trị, (c) sau 3 tuần và (d) sau 6 tuần.",
+    "width": 1100,
+    "height": 1086,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_036.jpg",
+    "chapter": "12",
+    "pdfPage": 46,
+    "figureCode": "Hình 12.1",
+    "caption": "Hình 12.1. Vạch đường giữa vùng dưới cằm chuẩn bị lập sơ đồ đặt 8 sợi chỉ gai cho tình trạng chùng da cổ nghiêm trọng.",
+    "width": 919,
+    "height": 612,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_037.jpg",
+    "chapter": "12",
+    "pdfPage": 46,
+    "figureCode": "Hình 12.2",
+    "caption": "Hình 12.2. Sơ đồ đặt 4 sợi chỉ gai mỗi bên (tổng 8 sợi) để xử lý tình trạng chùng da dưới cằm mức độ nặng.",
+    "width": 919,
+    "height": 611,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_038.jpg",
+    "chapter": "12",
+    "pdfPage": 46,
+    "figureCode": "Hình 12.3",
+    "caption": "Hình 12.3. Sơ đồ đặt 4 sợi chỉ gai mỗi bên cho tình trạng chùng da dưới cằm mức độ vừa ở bệnh nhân mảnh mai.",
+    "width": 919,
+    "height": 633,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_039.jpg",
+    "chapter": "12",
+    "pdfPage": 47,
+    "figureCode": "Hình 12.4",
+    "caption": "Hình 12.4. Hình ảnh vùng cổ dưới cằm chùng mức độ vừa ở bệnh nhân trẻ trước khi thực hiện thủ thuật.",
+    "width": 919,
+    "height": 662,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_040.jpg",
+    "chapter": "12",
+    "pdfPage": 47,
+    "figureCode": "Hình 12.5",
+    "caption": "Hình 12.5. Hình ảnh vùng cổ ngay sau khi luồn và kéo căng chỉ gai trên cùng bệnh nhân ở Hình 12.4.",
+    "width": 919,
+    "height": 819,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_041.jpg",
+    "chapter": "12",
+    "pdfPage": 48,
+    "figureCode": "Hình 12.6",
+    "caption": "Hình 12.6. Kết quả vùng dưới cằm 1 tháng sau thủ thuật nâng cổ bằng chỉ gai ở cùng bệnh nhân.",
+    "width": 825,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_042.jpg",
+    "chapter": "13",
+    "pdfPage": 50,
+    "figureCode": "Hình 13.1",
+    "caption": "Hình 13.1. Sơ đồ đường đi từ đuôi lông mày hướng về 1/3 giữa để tạo hình xương lông mày bằng chỉ lưới.",
+    "width": 919,
+    "height": 613,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_043.jpg",
+    "chapter": "13",
+    "pdfPage": 50,
+    "figureCode": "Hình 13.2",
+    "caption": "Hình 13.2. Kết quả trước (trên) và 2 tháng sau (dưới) khi tạo hình độ đầy xương lông mày bằng chỉ lưới.",
+    "width": 919,
+    "height": 854,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_044.jpg",
+    "chapter": "14",
+    "pdfPage": 52,
+    "figureCode": "Hình 14.1",
+    "caption": "Hình 14.1. Sơ đồ kẻ hai đường dài 4 cm mỗi bên cách nhau 0,5–1 cm để đặt chỉ lưới tại vùng rãnh lệ.",
+    "width": 919,
+    "height": 531,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_045.jpg",
+    "chapter": "14",
+    "pdfPage": 52,
+    "figureCode": "Hình 14.2",
+    "caption": "Hình 14.2. So sánh trước (trái) và 2 tháng sau (phải) khi điều trị lõm rãnh lệ bằng chỉ lưới.",
+    "width": 919,
+    "height": 919,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_046.jpg",
+    "chapter": "14",
+    "pdfPage": 52,
+    "figureCode": "Hình 14.3",
+    "caption": "Hình 14.3. So sánh trước (trên) và 2 tháng sau (dưới) khi điều trị vùng hõm dưới mắt bằng chỉ lưới.",
+    "width": 919,
+    "height": 920,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_047.jpg",
+    "chapter": "15",
+    "pdfPage": 54,
+    "figureCode": "Hình 15.1",
+    "caption": "Hình 15.1. Sơ đồ kẻ hai đường 4 cm hội tụ tại một điểm vào duy nhất để chèn chỉ lưới làm đầy nếp gấp mũi má.",
+    "width": 919,
+    "height": 504,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_048.jpg",
+    "chapter": "16",
+    "pdfPage": 56,
+    "figureCode": "Hình 16.1",
+    "caption": "Hình 16.1. Sơ đồ chèn chỉ lưới điều trị nếp nhăn khóe miệng (marionette lines) kết hợp vùng cằm.",
+    "width": 919,
+    "height": 468,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_049.jpg",
+    "chapter": "16",
+    "pdfPage": 56,
+    "figureCode": "Hình 16.2",
+    "caption": "Hình 16.2. Sơ đồ chèn chỉ lưới điều trị riêng nếp nhăn khóe miệng (không bao gồm vùng cằm).",
+    "width": 919,
+    "height": 687,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_050.jpg",
+    "chapter": "17",
+    "pdfPage": 58,
+    "figureCode": "Hình 17.1",
+    "caption": "Hình 17.1. Sơ đồ các đường kẻ dài 4 cm hội tụ để bố trí chỉ lưới làm đầy và cải thiện vùng cằm.",
+    "width": 921,
+    "height": 470,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_051.jpg",
+    "chapter": "18",
+    "pdfPage": 60,
+    "figureCode": "Hình 18.1",
+    "caption": "Hình 18.1. Sơ đồ chèn chỉ lưới dọc đường giữa và ngang phía trên cho vùng da ngực (décolleté).",
+    "width": 822,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_052.jpg",
+    "chapter": "19",
+    "pdfPage": 62,
+    "figureCode": "Hình 19.1",
+    "caption": "Hình 19.1. Các đường kẻ cách nhau 3 mm–1 cm trên vùng da mỏng nhăn nheo ở má để luồn chỉ lưới Boost.",
+    "width": 618,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_053.jpg",
+    "chapter": "20",
+    "pdfPage": 64,
+    "figureCode": "Hình 20.1",
+    "caption": "Hình 20.1. Sơ đồ đan lưới (khoảng cách ~0,5 cm) bố trí chỉ đơn PDO để kích thích collagen vùng má.",
+    "width": 879,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_054.jpg",
+    "chapter": "21",
+    "pdfPage": 66,
+    "figureCode": "Hình 21.1",
+    "caption": "Hình 21.1. Sơ đồ đan lưới khoảng cách ~5 mm đặt chỉ đơn điều trị vùng hàm dưới / má chảy xệ (jowls).",
+    "width": 826,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_055.jpg",
+    "chapter": "22",
+    "pdfPage": 68,
+    "figureCode": "Hình 22.1",
+    "caption": "Hình 22.1. Kỹ thuật luồn nhiều kim mang chỉ lò xo PDO cỡ 25G × 38 mm dọc theo nếp nhăn ngang cổ (necklace lines).",
+    "width": 919,
+    "height": 723,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_056.jpg",
+    "chapter": "23",
+    "pdfPage": 69,
+    "figureCode": "Hình 23.1",
+    "caption": "Hình 23.1. Sơ đồ đan lưới đặt 10–20 sợi chỉ đơn PDO cải thiện chùng da nhẹ vùng dưới cằm.",
+    "width": 919,
+    "height": 721,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_057.jpg",
+    "chapter": "24",
+    "pdfPage": 71,
+    "figureCode": "Hình 24.1",
+    "caption": "Hình 24.1. Sơ đồ đan lưới khuyến nghị khi đặt 20–30 sợi chỉ đơn (hoặc lò xo) tại vùng cổ trước.",
+    "width": 726,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_058.jpg",
+    "chapter": "24",
+    "pdfPage": 71,
+    "figureCode": "Hình 24.2",
+    "caption": "Hình 24.2. Các kim chỉ đơn đặt theo hướng ngang rất sát nhau trên vùng cổ trước nhằm tối ưu hóa mật độ kích thích collagen.",
+    "width": 919,
+    "height": 646,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_059.jpg",
+    "chapter": "25",
+    "pdfPage": 73,
+    "figureCode": "Hình 25.1",
+    "caption": "Hình 25.1. Đặt chỉ đơn PDO theo chiều dọc ở mặt sau vùng cánh tay trên.",
+    "width": 499,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_060.jpg",
+    "chapter": "25",
+    "pdfPage": 74,
+    "figureCode": "Hình 25.2",
+    "caption": "Hình 25.2. Đặt chỉ đơn PDO theo chiều ngang ở mặt sau vùng cánh tay trên.",
+    "width": 718,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_061.jpg",
+    "chapter": "26",
+    "pdfPage": 76,
+    "figureCode": "Hình 26.1",
+    "caption": "Hình 26.1. Sơ đồ kẻ dạng lưới (khoảng cách < 1 cm) chuẩn bị luồn chỉ PDO trên da vùng bụng.",
+    "width": 921,
+    "height": 664,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_062.jpg",
+    "chapter": "27",
+    "pdfPage": 78,
+    "figureCode": "Hình 27.1",
+    "caption": "Hình 27.1. Sơ đồ kẻ dạng lưới (≥ 20 sợi mỗi bên, cách nhau ≤ 1 cm) điều trị chùng da vùng đùi trong.",
+    "width": 665,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_063.jpg",
+    "chapter": "28",
+    "pdfPage": 80,
+    "figureCode": "Hình 28.1",
+    "caption": "Hình 28.1. Sơ đồ kẻ lưới dài 40 mm để đặt chỉ đơn ống thông đầu tù vùng da trên đầu gối.",
+    "width": 811,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_064.jpg",
+    "chapter": "28",
+    "pdfPage": 80,
+    "figureCode": "Hình 28.2",
+    "caption": "Hình 28.2. Ảnh phóng đại so sánh chỉ đơn nạp trong ống thông đầu tù (trên) và kim đầu nhọn (dưới).",
+    "width": 909,
+    "height": 512,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_065.jpg",
+    "chapter": "29",
+    "pdfPage": 82,
+    "figureCode": "Hình 29.1",
+    "caption": "Hình 29.1. Đánh dấu điểm vào giữa hai sụn cánh mũi (khoang nội vòm) và đường dài 5 cm dọc sống mũi trong nâng mũi HIKO.",
+    "width": 844,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_066.jpg",
+    "chapter": "29",
+    "pdfPage": 82,
+    "figureCode": "Hình 29.2",
+    "caption": "Hình 29.2. Ảnh thẳng trước (trên) và sau (dưới) khi nâng đầu mũi và sống mũi bằng chỉ PDO HIKO.",
+    "width": 447,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_067.jpg",
+    "chapter": "29",
+    "pdfPage": 83,
+    "figureCode": "Hình 29.3",
+    "caption": "Hình 29.3. Ảnh nghiêng trước (trên) và sau (dưới) cho thấy sự cải thiện độ cao sống mũi và độ nâng đầu mũi.",
+    "width": 919,
+    "height": 919,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_068.jpg",
+    "chapter": "32",
+    "pdfPage": 88,
+    "figureCode": "Hình 32.1",
+    "caption": "Hình 32.1. Hiện tượng lõm nhẹ tạm thời trên má do gai chỉ kéo giữ mô, thường tự hết sau 1–2 tuần khi hết sưng và mô ổn định.",
+    "width": 909,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_069.jpg",
+    "chapter": "32",
+    "pdfPage": 89,
+    "figureCode": "Hình 32.2",
+    "caption": "Hình 32.2. Đầu sợi chỉ thừa nhô ra khỏi lỗ vào sau hơn 1 tuần khiến lỗ không khép lành, cần cắt sát da để chôn đầu chỉ.",
+    "width": 917,
+    "height": 628,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_070.jpg",
+    "chapter": "32",
+    "pdfPage": 90,
+    "figureCode": "Hình 32.3",
+    "caption": "Hình 32.3. Hai mẩu đầu chỉ PDO đã được cắt bỏ từ vị trí nhô ra trong Hình 32.2.",
+    "width": 386,
+    "height": 273,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_071.jpg",
+    "chapter": "32",
+    "pdfPage": 91,
+    "figureCode": "Hình 32.4",
+    "caption": "Hình 32.4. Sợi chỉ lộ rõ dưới da vùng má do bị đứt và di chuyển nông lên sát bề mặt.",
+    "width": 853,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_072.jpg",
+    "chapter": "32",
+    "pdfPage": 91,
+    "figureCode": "Hình 32.5",
+    "caption": "Hình 32.5. Dụng cụ móc tĩnh mạch (vein hook) dùng để gắp và kéo đầu sợi chỉ bị lộ/di chuyển qua lỗ mở kim 18G.",
+    "width": 540,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_073.jpg",
+    "chapter": "32",
+    "pdfPage": 92,
+    "figureCode": "Hình 32.6",
+    "caption": "Hình 32.6. Đoạn sợi chỉ PDO bị đứt và di chuyển đã được lấy ra hoàn toàn từ vùng tổn thương trong Hình 32.4.",
+    "width": 289,
+    "height": 339,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_074.jpg",
+    "chapter": "32",
+    "pdfPage": 92,
+    "figureCode": "Hình 32.7",
+    "caption": "Hình 32.7. Đầu sợi chỉ nhô rõ gồ lên dưới vùng da mỏng góc trong mắt cần rạch lỗ dẫn nhỏ bằng kim 18G để lấy bỏ.",
+    "width": 919,
+    "height": 578,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_075.jpg",
+    "chapter": "32",
+    "pdfPage": 93,
+    "figureCode": "Hình 32.8",
+    "caption": "Hình 32.8. Hiện tượng da chùng bị co cụm và gấp nếp nhiều (over-buckling) gần vị trí neo sau nâng căng vùng hàm dưới và cổ.",
+    "width": 919,
+    "height": 627,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_076.jpg",
+    "chapter": "33",
+    "pdfPage": 95,
+    "figureCode": "Hình 33.1–33.5",
+    "caption": "Hình 33.1–33.5. Bệnh nhân số 1 (trước thủ thuật): năm góc chụp mặt và cổ cho thấy da dày, bắt đầu chảy xệ má, hàm, mí mắt, rãnh mũi má sâu và quầng thâm dưới mắt.",
+    "width": 913,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_077.jpg",
+    "chapter": "33",
+    "pdfPage": 95,
+    "figureCode": "Hình 33.6",
+    "caption": "Hình 33.6. Bệnh nhân số 1: sơ đồ đường kẻ kế hoạch luồn phối hợp chỉ gai (mày, má, hàm, cổ), chỉ lưới (dưới mắt, mũi má) và chỉ nâng mũi.",
+    "width": 919,
+    "height": 695,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_078.jpg",
+    "chapter": "33",
+    "pdfPage": 96,
+    "figureCode": "Hình 33.7–33.11",
+    "caption": "Hình 33.7–33.11. Bệnh nhân số 1 ngay sau thủ thuật: năm góc chụp ghi nhận nâng rõ nét nhưng còn sưng, co cụm và lõm nhẹ tạm thời.",
+    "width": 926,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_079.jpg",
+    "chapter": "33",
+    "pdfPage": 97,
+    "figureCode": "Hình 33.12–33.15",
+    "caption": "Hình 33.12–33.15. Bệnh nhân số 1 sau 1 tháng (bốn góc chụp): tình trạng co cụm và lõm đã cải thiện rõ, đường nét mũi và mặt dưới thon gọn hơn.",
+    "width": 843,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_080.jpg",
+    "chapter": "33",
+    "pdfPage": 97,
+    "figureCode": "Hình 33.16",
+    "caption": "Hình 33.16. Bệnh nhân số 1 sau 1 tháng (góc nghiêng phải): đường viền hàm sắc nét và độ nâng mũi tự nhiên.",
+    "width": 675,
+    "height": 900,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_081.jpg",
+    "chapter": "33",
+    "pdfPage": 98,
+    "figureCode": "Hình 33.17–33.20",
+    "caption": "Hình 33.17–33.20. Bệnh nhân số 1 sau 6 tháng (bốn góc chụp): hiệu quả nâng và săn chắc mô tiếp tục duy trì, thu gọn rõ vùng mặt dưới.",
+    "width": 893,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_082.jpg",
+    "chapter": "33",
+    "pdfPage": 98,
+    "figureCode": "Hình 33.21",
+    "caption": "Hình 33.21. Bệnh nhân số 1 sau 6 tháng (góc nghiêng phải): đường hàm và góc cổ – cằm ổn định lâu dài.",
+    "width": 600,
+    "height": 759,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_083.jpg",
+    "chapter": "33",
+    "pdfPage": 99,
+    "figureCode": "Hình 33.22–33.26",
+    "caption": "Hình 33.22–33.26. Bệnh nhân số 2 (trước thủ thuật): da chùng nhão hơn bệnh nhân 1 kèm túi mỡ vùng hàm dưới, chỉ định kỹ thuật chỉ gai hai lớp.",
+    "width": 1025,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_084.jpg",
+    "chapter": "33",
+    "pdfPage": 100,
+    "figureCode": "Hình 33.27–33.31",
+    "caption": "Hình 33.27–33.31. Bệnh nhân số 2 ngay sau thủ thuật: sưng nhẹ và có lõm/nhăn da tạm thời tại vùng kéo căng.",
+    "width": 1000,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_085.jpg",
+    "chapter": "33",
+    "pdfPage": 101,
+    "figureCode": "Hình 33.32–33.36",
+    "caption": "Hình 33.32–33.36. Bệnh nhân số 2 sau 2 tuần: các vết lõm và nếp nhăn tạm thời cải thiện đáng kể, đường nét khuôn mặt rõ rệt hơn.",
+    "width": 1040,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_086.jpg",
+    "chapter": "33",
+    "pdfPage": 102,
+    "figureCode": "Hình 33.37–33.41",
+    "caption": "Hình 33.37–33.41. Bệnh nhân số 2 sau 1 tháng: đường nét khuôn mặt mềm mại và mức độ chảy xệ giảm rõ rệt.",
+    "width": 1014,
+    "height": 1100,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_087.jpg",
+    "chapter": "33",
+    "pdfPage": 103,
+    "figureCode": "Hình 33.42–33.44",
+    "caption": "Hình 33.42–33.44. Bệnh nhân số 3: sơ đồ các đường kẻ dự kiến đặt toàn bộ chỉ lưới Boost (dưới mắt, mũi má, má ngoài trên, cằm và khóe miệng).",
+    "width": 1100,
+    "height": 742,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_088.jpg",
+    "chapter": "33",
+    "pdfPage": 103,
+    "figureCode": "Hình 33.45–33.46",
+    "caption": "Hình 33.45–33.46. Bệnh nhân số 3 ngay sau thủ thuật chỉ lưới: chỉ thấy các lỗ vào rất nhỏ, không lõm hay co cụm da và không cần nghỉ dưỡng dài.",
+    "width": 1100,
+    "height": 371,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_089.jpg",
+    "chapter": "33",
+    "pdfPage": 103,
+    "figureCode": "Hình 33.47",
+    "caption": "Hình 33.47. Bệnh nhân số 3 trước khi thực hiện phác đồ điều trị chỉ lưới.",
+    "width": 919,
+    "height": 647,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  },
+  {
+    "file": "fig_090.jpg",
+    "chapter": "33",
+    "pdfPage": 104,
+    "figureCode": "Hình 33.48",
+    "caption": "Hình 33.48. Bệnh nhân số 3 sau 1 tháng đặt chỉ lưới: chất lượng bề mặt da cải thiện rõ rệt, da đầy đặn và săn mịn hơn.",
+    "width": 919,
+    "height": 737,
+    "source": "Tài liệu dịch tiếng Việt — Thủ thuật Căng chỉ Không Phẫu thuật (Nancy M. Kim, Springer Nature 2023)."
+  }
+]
