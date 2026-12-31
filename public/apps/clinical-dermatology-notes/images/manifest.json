@@ -1,0 +1,1732 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "rawIdx": 2,
+    "chapter": "1",
+    "pageRef": "tr.7",
+    "figureCode": "Hình 1.1",
+    "caption": "Ảnh mô học da bình thường (H&E) thể hiện biểu bì, đường tiếp giáp biểu bì–trung bì và trung bì",
+    "width": 778,
+    "height": 1000
+  },
+  {
+    "file": "fig_002.jpg",
+    "rawIdx": 3,
+    "chapter": "1",
+    "pageRef": "tr.8",
+    "figureCode": "Hình 1.2",
+    "caption": "Lớp đáy (Stratum basale) và lớp gai (Stratum spinosum) trong biểu bì",
+    "width": 835,
+    "height": 487
+  },
+  {
+    "file": "fig_003.jpg",
+    "rawIdx": 4,
+    "chapter": "1",
+    "pageRef": "tr.8",
+    "figureCode": "Hình 1.3",
+    "caption": "Cấu trúc thể phiến (lamellar bodies) và tế bào Langerhans tại lớp gai",
+    "width": 873,
+    "height": 632
+  },
+  {
+    "file": "fig_004.jpg",
+    "rawIdx": 5,
+    "chapter": "1",
+    "pageRef": "tr.9",
+    "figureCode": "Hình 1.4",
+    "caption": "Lớp hạt (Stratum granulosum) với các hạt keratohyalin và lớp bóng (Stratum lucidum) ở da dày",
+    "width": 762,
+    "height": 1000
+  },
+  {
+    "file": "fig_005.jpg",
+    "rawIdx": 6,
+    "chapter": "1",
+    "pageRef": "tr.10",
+    "figureCode": "Hình 1.5",
+    "caption": "Đối chiếu 5 lớp biểu bì: lớp sừng, lớp bóng, lớp hạt, lớp gai và lớp đáy",
+    "width": 895,
+    "height": 1000
+  },
+  {
+    "file": "fig_006.jpg",
+    "rawIdx": 7,
+    "chapter": "1",
+    "pageRef": "tr.11",
+    "figureCode": "Hình 1.6",
+    "caption": "Sơ đồ các tế bào chính của biểu bì: tế bào sừng, tế bào sắc tố, tế bào Merkel và tế bào Langerhans",
+    "width": 1000,
+    "height": 791
+  },
+  {
+    "file": "fig_007.jpg",
+    "rawIdx": 8,
+    "chapter": "1",
+    "pageRef": "tr.12",
+    "figureCode": "Hình 1.7",
+    "caption": "Vị trí tế bào sắc tố (melanocyte) xen kẽ lớp đáy và quá trình chuyển melanosome",
+    "width": 904,
+    "height": 1000
+  },
+  {
+    "file": "fig_008.jpg",
+    "rawIdx": 9,
+    "chapter": "1",
+    "pageRef": "tr.13",
+    "figureCode": "Hình 1.8",
+    "caption": "Cấu trúc tế bào Merkel liên kết với đầu tận thần kinh cảm giác tại lớp đáy",
+    "width": 866,
+    "height": 615
+  },
+  {
+    "file": "fig_009.jpg",
+    "rawIdx": 10,
+    "chapter": "1",
+    "pageRef": "tr.13",
+    "figureCode": "Hình 1.9",
+    "caption": "Hóa mô miễn dịch minh họa tế bào tua gai Langerhans phân bố trong lớp gai biểu bì",
+    "width": 850,
+    "height": 577
+  },
+  {
+    "file": "fig_010.jpg",
+    "rawIdx": 11,
+    "chapter": "1",
+    "pageRef": "tr.14",
+    "figureCode": "Hình 1.10",
+    "caption": "Quá trình tái tạo biểu bì (epidermopoiesis) và bong sừng (desquamation)",
+    "width": 1000,
+    "height": 500
+  },
+  {
+    "file": "fig_011.jpg",
+    "rawIdx": 12,
+    "chapter": "1",
+    "pageRef": "tr.15",
+    "figureCode": "Hình 1.11",
+    "caption": "Cấu trúc đường tiếp giáp biểu bì–trung bì (DEJ): thể bán liên kết, lamina lucida, lamina densa và mào biểu bì",
+    "width": 863,
+    "height": 1000
+  },
+  {
+    "file": "fig_012.jpg",
+    "rawIdx": 13,
+    "chapter": "1",
+    "pageRef": "tr.16",
+    "figureCode": "Hình 1.12",
+    "caption": "Mô học trung bì nhú (collagen mịn, lớp trên) và trung bì lưới (collagen dày, lớp dưới)",
+    "width": 999,
+    "height": 728
+  },
+  {
+    "file": "fig_013.jpg",
+    "rawIdx": 14,
+    "chapter": "1",
+    "pageRef": "tr.17",
+    "figureCode": "Hình 1.13",
+    "caption": "Thiết đồ giải phẫu các lớp da và phần phụ (nang lông, tuyến bã, tuyến mồ hôi, mạch máu)",
+    "width": 1000,
+    "height": 785
+  },
+  {
+    "file": "fig_014.jpg",
+    "rawIdx": 15,
+    "chapter": "1",
+    "pageRef": "tr.18",
+    "figureCode": "Hình 1.14",
+    "caption": "Mô liên kết trung bì: sợi collagen, elastin và glycosaminoglycan (GAGs)",
+    "width": 956,
+    "height": 1000
+  },
+  {
+    "file": "fig_015.jpg",
+    "rawIdx": 16,
+    "chapter": "1",
+    "pageRef": "tr.19",
+    "figureCode": "Hình 1.15",
+    "caption": "Lớp hạ bì (mô mỡ dưới da) có vai trò cách nhiệt và dự trữ năng lượng",
+    "width": 700,
+    "height": 1000
+  },
+  {
+    "file": "fig_016.jpg",
+    "rawIdx": 17,
+    "chapter": "1",
+    "pageRef": "tr.20",
+    "figureCode": "Hình 1.16",
+    "caption": "Cơ chế điều hòa thân nhiệt qua giãn/co mạch da và thông nối động–tĩnh mạch",
+    "width": 1000,
+    "height": 446
+  },
+  {
+    "file": "fig_017.jpg",
+    "rawIdx": 18,
+    "chapter": "1",
+    "pageRef": "tr.21",
+    "figureCode": "Hình 1.17",
+    "caption": "Các thụ thể cảm giác da có vỏ bọc và không vỏ bọc (Meissner, Pacinian, Ruffini, Merkel, đầu dây thần kinh tự do)",
+    "width": 821,
+    "height": 702
+  },
+  {
+    "file": "fig_018.jpg",
+    "rawIdx": 19,
+    "chapter": "1",
+    "pageRef": "tr.22",
+    "figureCode": "Hình 1.18",
+    "caption": "Đường dẫn truyền cảm giác da về thần kinh trung ương qua 3 bậc nơron",
+    "width": 961,
+    "height": 984
+  },
+  {
+    "file": "fig_019.jpg",
+    "rawIdx": 20,
+    "chapter": "1",
+    "pageRef": "tr.23",
+    "figureCode": "Hình 1.19",
+    "caption": "Cấu trúc tuyến mồ hôi eccrine và cơ chế bài tiết điện giải",
+    "width": 717,
+    "height": 691
+  },
+  {
+    "file": "fig_020.jpg",
+    "rawIdx": 21,
+    "chapter": "1",
+    "pageRef": "tr.24",
+    "figureCode": "Hình 1.20",
+    "caption": "Cấu trúc tuyến mồ hôi apocrine mở vào nang lông ở vùng nách và sinh dục",
+    "width": 780,
+    "height": 767
+  },
+  {
+    "file": "fig_021.jpg",
+    "rawIdx": 22,
+    "chapter": "1",
+    "pageRef": "tr.25",
+    "figureCode": "Hình 1.21",
+    "caption": "Các mốc giải phẫu đơn vị móng: bản móng, giường móng, liềm móng, ma trận và các nếp gấp móng",
+    "width": 1000,
+    "height": 369
+  },
+  {
+    "file": "fig_022.jpg",
+    "rawIdx": 23,
+    "chapter": "1",
+    "pageRef": "tr.26",
+    "figureCode": "Hình 1.22",
+    "caption": "Cấu trúc giải phẫu nang lông – đơn vị tuyến bã và cơ dựng lông",
+    "width": 461,
+    "height": 561
+  },
+  {
+    "file": "fig_023.jpg",
+    "rawIdx": 24,
+    "chapter": "1",
+    "pageRef": "tr.27",
+    "figureCode": "Hình 1.23",
+    "caption": "Các giai đoạn lành thương da: viêm cấp, tạo mô hạt, tái biểu mô hóa và tổng hợp collagen",
+    "width": 887,
+    "height": 435
+  },
+  {
+    "file": "fig_024.jpg",
+    "rawIdx": 25,
+    "chapter": "1",
+    "pageRef": "tr.28",
+    "figureCode": "Hình 1.24",
+    "caption": "So sánh lành thương kỳ đầu (mép khép sát) và lành thương kỳ hai (vết thương hở tạo mô hạt)",
+    "width": 1000,
+    "height": 656
+  },
+  {
+    "file": "fig_025.jpg",
+    "rawIdx": 26,
+    "chapter": "2",
+    "pageRef": "tr.29",
+    "figureCode": "Hình 2.1",
+    "caption": "Tổn thương nguyên phát (phần 1): ban đỏ, đỏ da toàn thân, giãn mao mạch, dát, mảng dát, chấm xuất huyết và ban xuất huyết",
+    "width": 467,
+    "height": 1000
+  },
+  {
+    "file": "fig_026.jpg",
+    "rawIdx": 27,
+    "chapter": "2",
+    "pageRef": "tr.30",
+    "figureCode": "Hình 2.2",
+    "caption": "Tổn thương nguyên phát (phần 2): bầm máu/tụ máu, sẩn nhỏ, sẩn, mảng, u nhú và đường hầm ghẻ",
+    "width": 377,
+    "height": 1000
+  },
+  {
+    "file": "fig_027.jpg",
+    "rawIdx": 28,
+    "chapter": "2",
+    "pageRef": "tr.30",
+    "figureCode": "Hình 2.3",
+    "caption": "Tổn thương nguyên phát (phần 3): nốt (nodule) và khối u (tumour) đường kính > 1 cm",
+    "width": 215,
+    "height": 380
+  },
+  {
+    "file": "fig_028.jpg",
+    "rawIdx": 29,
+    "chapter": "2",
+    "pageRef": "tr.31",
+    "figureCode": "Hình 2.4",
+    "caption": "Tổn thương chứa dịch (phần 1): mụn nước (< 5 mm) và bọng nước (> 0,5 cm)",
+    "width": 235,
+    "height": 386
+  },
+  {
+    "file": "fig_029.jpg",
+    "rawIdx": 30,
+    "chapter": "2",
+    "pageRef": "tr.31",
+    "figureCode": "Hình 2.5",
+    "caption": "Tổn thương chứa mủ và vảy tiết: mụn mủ (pustule) và vảy tiết vàng mật ong (chốc lở)",
+    "width": 292,
+    "height": 408
+  },
+  {
+    "file": "fig_030.jpg",
+    "rawIdx": 31,
+    "chapter": "2",
+    "pageRef": "tr.31",
+    "figureCode": "Hình 2.6",
+    "caption": "Sơ đồ u nang chứa dịch/chất sừng và hình ảnh áp xe da chứa mủ > 1 cm",
+    "width": 345,
+    "height": 371
+  },
+  {
+    "file": "fig_031.jpg",
+    "rawIdx": 32,
+    "chapter": "2",
+    "pageRef": "tr.32",
+    "figureCode": "Hình 2.7",
+    "caption": "Minh họa vết cào gãi (excoriation), nứt da (fissure), trợt nông (erosion), loét (ulcer), sẩn phù (wheal), phù mạch và mụn đầu đen",
+    "width": 695,
+    "height": 712
+  },
+  {
+    "file": "fig_032.jpg",
+    "rawIdx": 33,
+    "chapter": "2",
+    "pageRef": "tr.32",
+    "figureCode": "Hình 2.8",
+    "caption": "Rụng tóc có sẹo / không sẹo (alopecia)",
+    "width": 203,
+    "height": 189
+  },
+  {
+    "file": "fig_033.jpg",
+    "rawIdx": 34,
+    "chapter": "2",
+    "pageRef": "tr.32",
+    "figureCode": "Hình 2.9",
+    "caption": "Hoại tử khô/vảy đen (eschar) cảnh báo thiếu máu cục bộ mô nặng",
+    "width": 242,
+    "height": 179
+  },
+  {
+    "file": "fig_034.jpg",
+    "rawIdx": 35,
+    "chapter": "2",
+    "pageRef": "tr.33",
+    "figureCode": "Hình 2.10",
+    "caption": "Tổn thương thứ phát (phần 1): vảy da, tăng sừng, dạng mụn cóc, lichen hóa, vảy tiết và teo da",
+    "width": 465,
+    "height": 974
+  },
+  {
+    "file": "fig_035.jpg",
+    "rawIdx": 36,
+    "chapter": "2",
+    "pageRef": "tr.33",
+    "figureCode": "Hình 2.11",
+    "caption": "Hình ảnh lâm sàng vảy tiết vàng nâu do dịch tiết khô",
+    "width": 272,
+    "height": 205
+  },
+  {
+    "file": "fig_036.jpg",
+    "rawIdx": 37,
+    "chapter": "2",
+    "pageRef": "tr.33",
+    "figureCode": "Hình 2.12",
+    "caption": "Hình ảnh lâm sàng teo da (da mỏng, nhăn nheo, lộ mạch máu)",
+    "width": 272,
+    "height": 184
+  },
+  {
+    "file": "fig_037.jpg",
+    "rawIdx": 38,
+    "chapter": "2",
+    "pageRef": "tr.34",
+    "figureCode": "Hình 2.13",
+    "caption": "Tổn thương thứ phát (phần 2): trợt nông, loét sâu và vết cào gãi tuyến tính",
+    "width": 416,
+    "height": 603
+  },
+  {
+    "file": "fig_038.jpg",
+    "rawIdx": 39,
+    "chapter": "2",
+    "pageRef": "tr.34",
+    "figureCode": "Hình 2.14",
+    "caption": "Tổn thương thứ phát (phần 3): sẹo, vết rạn da (striae) và thay đổi sắc tố",
+    "width": 452,
+    "height": 727
+  },
+  {
+    "file": "fig_039.jpg",
+    "rawIdx": 40,
+    "chapter": "2",
+    "pageRef": "tr.35",
+    "figureCode": "Hình 2.15",
+    "caption": "Các dạng hình thái bề mặt tổn thương da (hình vòm, có cuống, mụn cóc, lõm rốn, đỉnh phẳng, chóp nhọn)",
+    "width": 426,
+    "height": 446
+  },
+  {
+    "file": "fig_040.jpg",
+    "rawIdx": 41,
+    "chapter": "3",
+    "pageRef": "tr.37",
+    "figureCode": "Hình 3.1",
+    "caption": "U nang biểu bì (epidermoid cyst) hình tròn, chắc, có thể kèm lỗ mở trung tâm hoặc viêm đỏ",
+    "width": 705,
+    "height": 877
+  },
+  {
+    "file": "fig_041.jpg",
+    "rawIdx": 42,
+    "chapter": "3",
+    "pageRef": "tr.38",
+    "figureCode": "Hình 3.2",
+    "caption": "U nang chân tóc (trichilemmal/pilar cyst) nhẵn, hình vòm, không lỗ trung tâm trên da đầu",
+    "width": 882,
+    "height": 709
+  },
+  {
+    "file": "fig_042.jpg",
+    "rawIdx": 43,
+    "chapter": "3",
+    "pageRef": "tr.39",
+    "figureCode": "Hình 3.3",
+    "caption": "U nang bao hoạt dịch (ganglion cyst) vùng mu cổ tay",
+    "width": 481,
+    "height": 587
+  },
+  {
+    "file": "fig_043.jpg",
+    "rawIdx": 44,
+    "chapter": "3",
+    "pageRef": "tr.39",
+    "figureCode": "Hình 3.4",
+    "caption": "Hình ảnh phẫu tích u nang bao hoạt dịch liên kết với bao khớp/gân qua cuống nang",
+    "width": 694,
+    "height": 522
+  },
+  {
+    "file": "fig_044.jpg",
+    "rawIdx": 45,
+    "chapter": "3",
+    "pageRef": "tr.40",
+    "figureCode": "Hình 3.5",
+    "caption": "Hạt kê (milia) trắng/vàng nông kích thước 1–2 mm trên mũi trẻ sơ sinh",
+    "width": 992,
+    "height": 825
+  },
+  {
+    "file": "fig_045.jpg",
+    "rawIdx": 46,
+    "chapter": "3",
+    "pageRef": "tr.42",
+    "figureCode": "Hình 3.6",
+    "caption": "U xơ da (dermatofibroma) là sẩn/nốt chắc lành tính có dấu hiệu lõm Fitzpatrick",
+    "width": 711,
+    "height": 696
+  },
+  {
+    "file": "fig_046.jpg",
+    "rawIdx": 47,
+    "chapter": "3",
+    "pageRef": "tr.43",
+    "figureCode": "Hình 3.7",
+    "caption": "U mềm treo / mụn thịt dư (skin tags / acrochordon) mềm màu da",
+    "width": 806,
+    "height": 771
+  },
+  {
+    "file": "fig_047.jpg",
+    "rawIdx": 48,
+    "chapter": "3",
+    "pageRef": "tr.45",
+    "figureCode": "Hình 3.8",
+    "caption": "Dày sừng tiết bã (seborrheic keratosis) đa ổ dạng mảng 'dán chặt' trên lưng người lớn tuổi",
+    "width": 657,
+    "height": 835
+  },
+  {
+    "file": "fig_048.jpg",
+    "rawIdx": 49,
+    "chapter": "3",
+    "pageRef": "tr.46",
+    "figureCode": "Hình 3.9",
+    "caption": "Mô bệnh học dày sừng tiết bã: biểu bì dày tăng sinh kèm nang sừng giả (horn cysts)",
+    "width": 630,
+    "height": 477
+  },
+  {
+    "file": "fig_049.jpg",
+    "rawIdx": 50,
+    "chapter": "3",
+    "pageRef": "tr.47",
+    "figureCode": "Hình 3.10",
+    "caption": "Mắt cá chân / chai chân có lõi (corns / helomata) tại vùng chịu áp lực ngón và bàn chân",
+    "width": 807,
+    "height": 608
+  },
+  {
+    "file": "fig_050.jpg",
+    "rawIdx": 51,
+    "chapter": "4",
+    "pageRef": "tr.49",
+    "figureCode": "Hình 4.1",
+    "caption": "Nốt ruồi sắc tố bẩm sinh có ranh giới rõ, có thể kèm lông phủ bên trên",
+    "width": 528,
+    "height": 942
+  },
+  {
+    "file": "fig_051.jpg",
+    "rawIdx": 52,
+    "chapter": "4",
+    "pageRef": "tr.50",
+    "figureCode": "Hình 4.2",
+    "caption": "Sơ đồ 3 giai đoạn tiến hóa nốt ruồi sắc tố mắc phải: tiếp giáp, hỗn hợp và trong trung bì",
+    "width": 1000,
+    "height": 612
+  },
+  {
+    "file": "fig_052.jpg",
+    "rawIdx": 53,
+    "chapter": "4",
+    "pageRef": "tr.51",
+    "figureCode": "Hình 4.3",
+    "caption": "Nốt ruồi không điển hình / loạn sản với sắc tố không đồng đều và vùng trung tâm sẫm màu",
+    "width": 601,
+    "height": 905
+  },
+  {
+    "file": "fig_053.jpg",
+    "rawIdx": 54,
+    "chapter": "4",
+    "pageRef": "tr.52",
+    "figureCode": "Hình 4.4",
+    "caption": "Tàn nhang (ephelides) là các dát nâu nhạt < 5 mm ở vùng da tiếp xúc nắng",
+    "width": 815,
+    "height": 612
+  },
+  {
+    "file": "fig_054.jpg",
+    "rawIdx": 55,
+    "chapter": "4",
+    "pageRef": "tr.53",
+    "figureCode": "Hình 4.5",
+    "caption": "Đốm đồi mồi do nắng (solar lentigo) ranh giới rõ 1–3 cm ở mu bàn tay người lớn tuổi",
+    "width": 821,
+    "height": 617
+  },
+  {
+    "file": "fig_055.jpg",
+    "rawIdx": 56,
+    "chapter": "5",
+    "pageRef": "tr.55",
+    "figureCode": "Hình 5.1",
+    "caption": "U máu trẻ sơ sinh (infantile hemangioma) đỏ tươi, mềm, ấn trắng bệch",
+    "width": 589,
+    "height": 783
+  },
+  {
+    "file": "fig_056.jpg",
+    "rawIdx": 57,
+    "chapter": "5",
+    "pageRef": "tr.56",
+    "figureCode": "Hình 5.2",
+    "caption": "Bớt rượu vang (port-wine stain) là dị dạng mao mạch bẩm sinh không tự thoái triển",
+    "width": 797,
+    "height": 534
+  },
+  {
+    "file": "fig_057.jpg",
+    "rawIdx": 58,
+    "chapter": "6",
+    "pageRef": "tr.59",
+    "figureCode": "Hình 6.1",
+    "caption": "Biểu hiện lâm sàng mụn trứng cá thông thường: nhân mụn, sẩn và mụn mủ vùng trán",
+    "width": 559,
+    "height": 420
+  },
+  {
+    "file": "fig_058.jpg",
+    "rawIdx": 59,
+    "chapter": "6",
+    "pageRef": "tr.59",
+    "figureCode": "Hình 6.2",
+    "caption": "Cơ chế tắc nghẽn bã nhờn, vi khuẩn và phản ứng viêm tại đơn vị nang lông – tuyến bã",
+    "width": 526,
+    "height": 499
+  },
+  {
+    "file": "fig_059.jpg",
+    "rawIdx": 60,
+    "chapter": "6",
+    "pageRef": "tr.61",
+    "figureCode": "Hình 6.3",
+    "caption": "Các phân nhóm lâm sàng bệnh trứng cá đỏ: ban đỏ – giãn mao mạch, sẩn – mụn mủ, phì đại mũi và biểu hiện mắt",
+    "width": 831,
+    "height": 999
+  },
+  {
+    "file": "fig_060.jpg",
+    "rawIdx": 61,
+    "chapter": "7",
+    "pageRef": "tr.64",
+    "figureCode": "Hình 7.1",
+    "caption": "Sơ đồ cơ chế bệnh sinh và đặc điểm lâm sàng viêm da cơ địa",
+    "width": 1000,
+    "height": 750
+  },
+  {
+    "file": "fig_061.jpg",
+    "rawIdx": 62,
+    "chapter": "7",
+    "pageRef": "tr.64",
+    "figureCode": "Hình 7.2",
+    "caption": "Chàm bàn tay cấp với mảng hồng ban, bong vảy và trầy xước không rõ ranh giới",
+    "width": 809,
+    "height": 670
+  },
+  {
+    "file": "fig_062.jpg",
+    "rawIdx": 63,
+    "chapter": "7",
+    "pageRef": "tr.65",
+    "figureCode": "Hình 7.3",
+    "caption": "Viêm da cơ địa điển hình vùng nếp gấp khuỷu tay đối xứng hai bên",
+    "width": 888,
+    "height": 668
+  },
+  {
+    "file": "fig_063.jpg",
+    "rawIdx": 64,
+    "chapter": "7",
+    "pageRef": "tr.66",
+    "figureCode": "Hình 7.4",
+    "caption": "Viêm da tiết bã ở trẻ sơ sinh với vảy nhờn màu hồng cá hồi trên da đầu",
+    "width": 568,
+    "height": 572
+  },
+  {
+    "file": "fig_064.jpg",
+    "rawIdx": 65,
+    "chapter": "7",
+    "pageRef": "tr.67",
+    "figureCode": "Hình 7.5",
+    "caption": "Viêm da tiết bã ở người lớn: hồng ban và vảy mịn nhờn quanh rãnh mũi má và cằm",
+    "width": 519,
+    "height": 605
+  },
+  {
+    "file": "fig_065.jpg",
+    "rawIdx": 66,
+    "chapter": "7",
+    "pageRef": "tr.68",
+    "figureCode": "Hình 7.6",
+    "caption": "Viêm da ứ trệ tĩnh mạch hai cẳng chân kèm sắc tố nâu cam hemosiderin và hình dạng chai sâm panh ngược",
+    "width": 443,
+    "height": 575
+  },
+  {
+    "file": "fig_066.jpg",
+    "rawIdx": 67,
+    "chapter": "7",
+    "pageRef": "tr.69",
+    "figureCode": "Hình 7.7",
+    "caption": "Lichen đơn mạn tính: mảng da dày sừng, nổi rõ vân da do cào gãi lặp lại",
+    "width": 569,
+    "height": 756
+  },
+  {
+    "file": "fig_067.jpg",
+    "rawIdx": 68,
+    "chapter": "7",
+    "pageRef": "tr.70",
+    "figureCode": "Hình 7.8",
+    "caption": "Mảng lichen hóa vùng cẳng chân có ranh giới rõ, khô tróc vảy và vết xước gãi",
+    "width": 587,
+    "height": 780
+  },
+  {
+    "file": "fig_068.jpg",
+    "rawIdx": 69,
+    "chapter": "7",
+    "pageRef": "tr.71",
+    "figureCode": "Hình 7.9",
+    "caption": "Hồng ban đa dạng với các tổn thương hình bia điển hình trên cẳng tay",
+    "width": 938,
+    "height": 744
+  },
+  {
+    "file": "fig_069.jpg",
+    "rawIdx": 70,
+    "chapter": "7",
+    "pageRef": "tr.72",
+    "figureCode": "Hình 7.10",
+    "caption": "Tổn thương hình bia (target lesions) phân bố trên mu bàn tay trong hồng ban đa dạng",
+    "width": 887,
+    "height": 668
+  },
+  {
+    "file": "fig_070.jpg",
+    "rawIdx": 71,
+    "chapter": "7",
+    "pageRef": "tr.72",
+    "figureCode": "Hình 7.11",
+    "caption": "Mô bệnh học hồng ban đa dạng: tế bào sừng hoại tử, xốp bào, lympho biểu bì và thoái hóa lớp đáy",
+    "width": 692,
+    "height": 444
+  },
+  {
+    "file": "fig_071.jpg",
+    "rawIdx": 72,
+    "chapter": "8",
+    "pageRef": "tr.74",
+    "figureCode": "Hình 8.1",
+    "caption": "Lichen phẳng (lichen planus): các sẩn và mảng tím, đa giác, mặt phẳng bóng trên da",
+    "width": 689,
+    "height": 638
+  },
+  {
+    "file": "fig_072.jpg",
+    "rawIdx": 73,
+    "chapter": "8",
+    "pageRef": "tr.75",
+    "figureCode": "Hình 8.2",
+    "caption": "Vảy phấn hồng (pityriasis rosea): mảng báo trước hình bầu dục viền vảy mảnh và phát ban thứ phát",
+    "width": 561,
+    "height": 745
+  },
+  {
+    "file": "fig_073.jpg",
+    "rawIdx": 74,
+    "chapter": "8",
+    "pageRef": "tr.77",
+    "figureCode": "Hình 8.3",
+    "caption": "Bệnh vảy nến mảng trên mặt duỗi khuỷu tay: ranh giới sắc nét, nền đỏ phủ vảy bạc dày",
+    "width": 772,
+    "height": 437
+  },
+  {
+    "file": "fig_074.jpg",
+    "rawIdx": 75,
+    "chapter": "8",
+    "pageRef": "tr.77",
+    "figureCode": "Hình 8.4",
+    "caption": "Tổn thương móng trong bệnh vảy nến: rỗ móng (pitting) và loạn dưỡng bản móng",
+    "width": 773,
+    "height": 478
+  },
+  {
+    "file": "fig_075.jpg",
+    "rawIdx": 76,
+    "chapter": "8",
+    "pageRef": "tr.77",
+    "figureCode": "Hình 8.5",
+    "caption": "Mô bệnh học vảy nến: tăng gai đều, á sừng, áp xe vi thể bạch cầu trung tính và mạch máu nhú bì ngoằn ngoèo",
+    "width": 856,
+    "height": 325
+  },
+  {
+    "file": "fig_076.jpg",
+    "rawIdx": 77,
+    "chapter": "9",
+    "pageRef": "tr.79",
+    "figureCode": "Hình 9.1",
+    "caption": "Bảng đối chiếu Pemphigus vulgaris, Pemphigoid bọng nước và Viêm da dạng Herpes",
+    "width": 744,
+    "height": 551
+  },
+  {
+    "file": "fig_077.jpg",
+    "rawIdx": 78,
+    "chapter": "9",
+    "pageRef": "tr.80",
+    "figureCode": "Hình 9.2",
+    "caption": "Pemphigoid bọng nước: bọng nước căng, lớn, dưới biểu bì trên nền da đỏ hoặc bình thường",
+    "width": 489,
+    "height": 650
+  },
+  {
+    "file": "fig_078.jpg",
+    "rawIdx": 79,
+    "chapter": "9",
+    "pageRef": "tr.80",
+    "figureCode": "Hình 9.3",
+    "caption": "Mô bệnh học Pemphigoid bọng nước: tách dưới biểu bì kèm thâm nhiễm bạch cầu ái toan và trung tính",
+    "width": 906,
+    "height": 673
+  },
+  {
+    "file": "fig_079.jpg",
+    "rawIdx": 80,
+    "chapter": "9",
+    "pageRef": "tr.81",
+    "figureCode": "Hình 9.4",
+    "caption": "Pemphigus vulgaris: các bọng nước nhăn nhúm, mềm, dễ vỡ để lại vết trợt đóng vảy lan rộng",
+    "width": 506,
+    "height": 671
+  },
+  {
+    "file": "fig_080.jpg",
+    "rawIdx": 81,
+    "chapter": "9",
+    "pageRef": "tr.82",
+    "figureCode": "Hình 9.5",
+    "caption": "Mô bệnh học ly giải tế bào gai trên lớp đáy và miễn dịch huỳnh quang trực tiếp IgG dạng 'mạng lưới đánh cá'",
+    "width": 668,
+    "height": 1000
+  },
+  {
+    "file": "fig_081.jpg",
+    "rawIdx": 82,
+    "chapter": "9",
+    "pageRef": "tr.83",
+    "figureCode": "Hình 9.6",
+    "caption": "Viêm da dạng Herpes (dermatitis herpetiformis): mụn nước và sẩn rất ngứa tập trung thành cụm đối xứng",
+    "width": 849,
+    "height": 559
+  },
+  {
+    "file": "fig_082.jpg",
+    "rawIdx": 83,
+    "chapter": "9",
+    "pageRef": "tr.84",
+    "figureCode": "Hình 9.7",
+    "caption": "Mô bệnh học viêm da dạng Herpes: bọng nước dưới biểu bì với ổ áp xe vi thể bạch cầu trung tính tại đỉnh nhú bì",
+    "width": 1000,
+    "height": 379
+  },
+  {
+    "file": "fig_083.jpg",
+    "rawIdx": 84,
+    "chapter": "9",
+    "pageRef": "tr.85",
+    "figureCode": "Hình 9.8",
+    "caption": "Porphyria cutanea tarda (PCT): da mu bàn tay mỏng manh, dễ chợt loét, bọng nước và sẹo sau tiếp xúc nắng",
+    "width": 742,
+    "height": 559
+  },
+  {
+    "file": "fig_084.jpg",
+    "rawIdx": 85,
+    "chapter": "9",
+    "pageRef": "tr.86",
+    "figureCode": "Hình 9.9",
+    "caption": "Nước tiểu bệnh nhân PCT đổi màu đỏ sẫm như 'rượu vang' sau 3 ngày phơi nắng do tăng porphyrin",
+    "width": 623,
+    "height": 500
+  },
+  {
+    "file": "fig_085.jpg",
+    "rawIdx": 86,
+    "chapter": "10",
+    "pageRef": "tr.88",
+    "figureCode": "Hình 10.1",
+    "caption": "Phản ứng thuốc dạng sởi (morbilliform): phát ban dát – sẩn đối xứng lan tỏa trên thân mình",
+    "width": 1000,
+    "height": 382
+  },
+  {
+    "file": "fig_086.jpg",
+    "rawIdx": 87,
+    "chapter": "10",
+    "pageRef": "tr.89",
+    "figureCode": "Hình 10.2",
+    "caption": "Mề đay do thuốc: các sẩn phù đỏ/trắng nổi gờ, thoáng qua tự biến mất trong vòng 24 giờ",
+    "width": 893,
+    "height": 672
+  },
+  {
+    "file": "fig_087.jpg",
+    "rawIdx": 88,
+    "chapter": "11",
+    "pageRef": "tr.91",
+    "figureCode": "Hình 11.1",
+    "caption": "Bệnh vảy cá thông thường (ichthyosis vulgaris): vảy da khô hình đa giác trên mặt duỗi cẳng chân",
+    "width": 785,
+    "height": 776
+  },
+  {
+    "file": "fig_088.jpg",
+    "rawIdx": 89,
+    "chapter": "11",
+    "pageRef": "tr.92",
+    "figureCode": "Hình 11.2",
+    "caption": "Dát màu cà phê sữa (café-au-lait macule) điển hình trong bệnh u xơ thần kinh týp 1 (NF1)",
+    "width": 385,
+    "height": 317
+  },
+  {
+    "file": "fig_089.jpg",
+    "rawIdx": 90,
+    "chapter": "11",
+    "pageRef": "tr.92",
+    "figureCode": "Hình 11.3",
+    "caption": "U xơ thần kinh đa ổ dạng nốt mềm màu nâu hồng trên lưng bệnh nhân NF1",
+    "width": 388,
+    "height": 515
+  },
+  {
+    "file": "fig_090.jpg",
+    "rawIdx": 91,
+    "chapter": "11",
+    "pageRef": "tr.93",
+    "figureCode": "Hình 11.4",
+    "caption": "Bệnh bạch biến (vitiligo): các dát và mảng mất sắc tố trắng sữa rõ ranh giới",
+    "width": 1000,
+    "height": 688
+  },
+  {
+    "file": "fig_091.jpg",
+    "rawIdx": 92,
+    "chapter": "12",
+    "pageRef": "tr.95",
+    "figureCode": "Hình 12.1",
+    "caption": "Chốc lở không bọng nước (impetigo) vùng cằm với vảy tiết màu vàng mật ong đặc trưng",
+    "width": 580,
+    "height": 496
+  },
+  {
+    "file": "fig_092.jpg",
+    "rawIdx": 93,
+    "chapter": "12",
+    "pageRef": "tr.96",
+    "figureCode": "Hình 12.2",
+    "caption": "Chốc lở dạng vòng có bờ đóng vảy vàng và trợt nông trên da",
+    "width": 508,
+    "height": 668
+  },
+  {
+    "file": "fig_093.jpg",
+    "rawIdx": 94,
+    "chapter": "12",
+    "pageRef": "tr.97",
+    "figureCode": "Hình 12.3",
+    "caption": "Viêm quầng (erysipelas) vùng mặt: mảng đỏ tươi, bóng, sưng nề với bờ viền sắc nét nổi cao",
+    "width": 893,
+    "height": 846
+  },
+  {
+    "file": "fig_094.jpg",
+    "rawIdx": 95,
+    "chapter": "12",
+    "pageRef": "tr.98",
+    "figureCode": "Hình 12.4",
+    "caption": "Viêm mô tế bào ở bàn tay, cẳng chân và thể quanh mắt (cấp cứu y khoa)",
+    "width": 1000,
+    "height": 698
+  },
+  {
+    "file": "fig_095.jpg",
+    "rawIdx": 96,
+    "chapter": "12",
+    "pageRef": "tr.99",
+    "figureCode": "Hình 12.5",
+    "caption": "Viêm nang lông nông vùng cổ/chân tóc với các sẩn đỏ tập trung quanh nang",
+    "width": 688,
+    "height": 515
+  },
+  {
+    "file": "fig_096.jpg",
+    "rawIdx": 97,
+    "chapter": "12",
+    "pageRef": "tr.99",
+    "figureCode": "Hình 12.6",
+    "caption": "Viêm nang lông mủ cấp tính do tụ cầu quanh các nang lông",
+    "width": 676,
+    "height": 508
+  },
+  {
+    "file": "fig_097.jpg",
+    "rawIdx": 98,
+    "chapter": "12",
+    "pageRef": "tr.100",
+    "figureCode": "Hình 12.7",
+    "caption": "Nhọt (furuncle): nốt sẩn – cục đỏ, đau, sưng nề sâu quanh nang lông",
+    "width": 748,
+    "height": 511
+  },
+  {
+    "file": "fig_098.jpg",
+    "rawIdx": 99,
+    "chapter": "12",
+    "pageRef": "tr.100",
+    "figureCode": "Hình 12.8",
+    "caption": "Nhọt lớn đang thoát dịch mủ vùng da được băng dẫn lưu",
+    "width": 746,
+    "height": 561
+  },
+  {
+    "file": "fig_099.jpg",
+    "rawIdx": 100,
+    "chapter": "12",
+    "pageRef": "tr.102",
+    "figureCode": "Hình 12.9",
+    "caption": "Nấm thân (tinea corporis): mảng hình vòng với bờ nổi gờ bong vảy và vùng trung tâm lành",
+    "width": 606,
+    "height": 455
+  },
+  {
+    "file": "fig_100.jpg",
+    "rawIdx": 101,
+    "chapter": "12",
+    "pageRef": "tr.103",
+    "figureCode": "Hình 12.10",
+    "caption": "Lang ben (pityriasis/tinea versicolor): nhiều dát giảm sắc tố/nâu nhạt trên lưng và thân mình",
+    "width": 704,
+    "height": 505
+  },
+  {
+    "file": "fig_101.jpg",
+    "rawIdx": 102,
+    "chapter": "12",
+    "pageRef": "tr.106",
+    "figureCode": "Hình 12.11",
+    "caption": "Tổn thương ghẻ tại kẽ ngón tay và đường hầm ghẻ điển hình trong lớp sừng",
+    "width": 583,
+    "height": 1000
+  },
+  {
+    "file": "fig_102.jpg",
+    "rawIdx": 103,
+    "chapter": "12",
+    "pageRef": "tr.106",
+    "figureCode": "Hình 12.12",
+    "caption": "Hình ảnh hiển vi cái ghẻ (Sarcoptes scabiei) cạo từ tổn thương da",
+    "width": 596,
+    "height": 405
+  },
+  {
+    "file": "fig_103.jpg",
+    "rawIdx": 104,
+    "chapter": "12",
+    "pageRef": "tr.107",
+    "figureCode": "Hình 12.13",
+    "caption": "Hình thái chấy đầu (Pediculus humanus capitis) dưới kính hiển vi",
+    "width": 488,
+    "height": 331
+  },
+  {
+    "file": "fig_104.jpg",
+    "rawIdx": 105,
+    "chapter": "12",
+    "pageRef": "tr.108",
+    "figureCode": "Hình 12.14",
+    "caption": "Trứng chấy (nits) màu trắng bám chặt dọc thân tóc gần da đầu",
+    "width": 885,
+    "height": 566
+  },
+  {
+    "file": "fig_105.jpg",
+    "rawIdx": 106,
+    "chapter": "12",
+    "pageRef": "tr.110",
+    "figureCode": "Hình 12.15",
+    "caption": "Nhiễm virus Herpes simplex (HSV-1): chùm mụn nước vỡ tạo vết loét đóng vảy trên viền môi",
+    "width": 817,
+    "height": 569
+  },
+  {
+    "file": "fig_106.jpg",
+    "rawIdx": 107,
+    "chapter": "12",
+    "pageRef": "tr.112",
+    "figureCode": "Hình 12.16",
+    "caption": "Thủy đậu (varicella): phát ban đa hình thái toàn thân tập trung nhiều ở thân mình",
+    "width": 587,
+    "height": 669
+  },
+  {
+    "file": "fig_107.jpg",
+    "rawIdx": 108,
+    "chapter": "12",
+    "pageRef": "tr.112",
+    "figureCode": "Hình 12.17",
+    "caption": "Mụn nước thủy đậu điển hình: 'giọt sương trên cánh hoa hồng' trong suốt trên nền hồng ban",
+    "width": 607,
+    "height": 658
+  },
+  {
+    "file": "fig_108.jpg",
+    "rawIdx": 109,
+    "chapter": "12",
+    "pageRef": "tr.113",
+    "figureCode": "Hình 12.18",
+    "caption": "Bệnh zona (herpes zoster): chùm mụn nước trên nền đỏ phân bố dọc theo một khoanh da một bên",
+    "width": 988,
+    "height": 625
+  },
+  {
+    "file": "fig_109.jpg",
+    "rawIdx": 110,
+    "chapter": "12",
+    "pageRef": "tr.114",
+    "figureCode": "Hình 12.19",
+    "caption": "U mềm lây (molluscum contagiosum): các sẩn hình vòm bóng có lõm rốn đặc trưng ở trung tâm",
+    "width": 752,
+    "height": 1000
+  },
+  {
+    "file": "fig_110.jpg",
+    "rawIdx": 111,
+    "chapter": "12",
+    "pageRef": "tr.115",
+    "figureCode": "Hình 12.20",
+    "caption": "Mụn cóc thông thường (verruca vulgaris) tăng sừng bề mặt sần sùi trên ngón tay",
+    "width": 738,
+    "height": 555
+  },
+  {
+    "file": "fig_111.jpg",
+    "rawIdx": 112,
+    "chapter": "13",
+    "pageRef": "tr.117",
+    "figureCode": "Hình 13.1",
+    "caption": "Mô bệnh học dày sừng quang hóa: teo biểu bì, loạn sản nhân và thoái hóa elastin do nắng",
+    "width": 1000,
+    "height": 472
+  },
+  {
+    "file": "fig_112.jpg",
+    "rawIdx": 113,
+    "chapter": "13",
+    "pageRef": "tr.118",
+    "figureCode": "Hình 13.2",
+    "caption": "Dày sừng quang hóa (actinic keratosis): mảng vảy thô ráp trên mu bàn tay phơi nắng mãn tính",
+    "width": 846,
+    "height": 968
+  },
+  {
+    "file": "fig_113.jpg",
+    "rawIdx": 114,
+    "chapter": "13",
+    "pageRef": "tr.119",
+    "figureCode": "Hình 13.3",
+    "caption": "Mô bệnh học BCC: các đám tế bào đáy ái kiềm xâm lấn trung bì kèm hiện tượng xếp hàng rào ngoại vi",
+    "width": 758,
+    "height": 508
+  },
+  {
+    "file": "fig_114.jpg",
+    "rawIdx": 115,
+    "chapter": "13",
+    "pageRef": "tr.120",
+    "figureCode": "Hình 13.4",
+    "caption": "Soi da ung thư biểu mô tế bào đáy (BCC) thể nốt với giãn mao mạch hình cành cây rõ nét",
+    "width": 553,
+    "height": 554
+  },
+  {
+    "file": "fig_115.jpg",
+    "rawIdx": 116,
+    "chapter": "13",
+    "pageRef": "tr.120",
+    "figureCode": "Hình 13.5",
+    "caption": "BCC thể nốt: nốt bóng màu ngọc trai – hồng với bờ cuộn và mạch máu bề mặt",
+    "width": 636,
+    "height": 426
+  },
+  {
+    "file": "fig_116.jpg",
+    "rawIdx": 117,
+    "chapter": "13",
+    "pageRef": "tr.120",
+    "figureCode": "Hình 13.6",
+    "caption": "BCC tiến triển xâm lấn tại chỗ gây loét vùng trước tai",
+    "width": 638,
+    "height": 480
+  },
+  {
+    "file": "fig_117.jpg",
+    "rawIdx": 118,
+    "chapter": "13",
+    "pageRef": "tr.121",
+    "figureCode": "Hình 13.7",
+    "caption": "Mô bệnh học ung thư biểu mô tế bào vảy (SCC): cầu sừng (keratin pearls) và tế bào vảy đa hình thái",
+    "width": 1000,
+    "height": 305
+  },
+  {
+    "file": "fig_118.jpg",
+    "rawIdx": 119,
+    "chapter": "13",
+    "pageRef": "tr.121",
+    "figureCode": "Hình 13.8",
+    "caption": "Biểu hiện lâm sàng SCC: nốt/mảng đỏ vảy dày bám dính kèm loét trung tâm",
+    "width": 1000,
+    "height": 333
+  },
+  {
+    "file": "fig_119.jpg",
+    "rawIdx": 120,
+    "chapter": "13",
+    "pageRef": "tr.122",
+    "figureCode": "Hình 13.9",
+    "caption": "U sừng gai (keratoacanthoma): nốt hình miệng núi lửa tiến triển nhanh chứa nút sừng cứng trung tâm",
+    "width": 788,
+    "height": 527
+  },
+  {
+    "file": "fig_120.jpg",
+    "rawIdx": 121,
+    "chapter": "13",
+    "pageRef": "tr.123",
+    "figureCode": "Hình 13.10",
+    "caption": "U hắc tố thể lan rộng bề mặt (superficial spreading melanoma)",
+    "width": 430,
+    "height": 288
+  },
+  {
+    "file": "fig_121.jpg",
+    "rawIdx": 122,
+    "chapter": "13",
+    "pageRef": "tr.123",
+    "figureCode": "Hình 13.11",
+    "caption": "U hắc tố thể nốt tàn nhang ác tính (lentigo maligna melanoma) trên nền da tổn thương nắng",
+    "width": 424,
+    "height": 285
+  },
+  {
+    "file": "fig_122.jpg",
+    "rawIdx": 123,
+    "chapter": "13",
+    "pageRef": "tr.124",
+    "figureCode": "Hình 13.12",
+    "caption": "U hắc tố thể nốt (nodular melanoma) phát triển nhanh theo pha tăng trưởng đứng",
+    "width": 508,
+    "height": 340
+  },
+  {
+    "file": "fig_123.jpg",
+    "rawIdx": 124,
+    "chapter": "13",
+    "pageRef": "tr.124",
+    "figureCode": "Hình 13.13",
+    "caption": "U hắc tố thể đầu chi (acral lentiginous melanoma) ở lòng bàn tay/chân hoặc dưới móng",
+    "width": 508,
+    "height": 339
+  },
+  {
+    "file": "fig_124.jpg",
+    "rawIdx": 125,
+    "chapter": "13",
+    "pageRef": "tr.124",
+    "figureCode": "Hình 13.14",
+    "caption": "U hắc tố không sắc tố (amelanotic melanoma) biểu hiện mảng/nốt đỏ dễ chẩn đoán nhầm",
+    "width": 508,
+    "height": 340
+  },
+  {
+    "file": "fig_125.jpg",
+    "rawIdx": 126,
+    "chapter": "13",
+    "pageRef": "tr.126",
+    "figureCode": "Hình 13.15",
+    "caption": "Đối chiếu trực quan tổn thương lành tính và ác tính theo quy tắc ABCD",
+    "width": 851,
+    "height": 814
+  },
+  {
+    "file": "fig_126.jpg",
+    "rawIdx": 127,
+    "chapter": "13",
+    "pageRef": "tr.126",
+    "figureCode": "Hình 13.16",
+    "caption": "Tiêu chí 1 bảng kiểm 3 điểm soi da: đối chiếu cấu trúc đối xứng và bất đối xứng",
+    "width": 750,
+    "height": 455
+  },
+  {
+    "file": "fig_127.jpg",
+    "rawIdx": 128,
+    "chapter": "13",
+    "pageRef": "tr.127",
+    "figureCode": "Hình 13.17",
+    "caption": "Cơ sở giải phẫu mạng lưới sắc tố điển hình tương ứng mào biểu bì",
+    "width": 760,
+    "height": 291
+  },
+  {
+    "file": "fig_128.jpg",
+    "rawIdx": 129,
+    "chapter": "13",
+    "pageRef": "tr.127",
+    "figureCode": "Hình 13.18",
+    "caption": "Tiêu chí 2 bảng kiểm 3 điểm: mạng lưới sắc tố không điển hình (vạch dày mỏng và lỗ không đều)",
+    "width": 931,
+    "height": 236
+  },
+  {
+    "file": "fig_129.jpg",
+    "rawIdx": 130,
+    "chapter": "13",
+    "pageRef": "tr.127",
+    "figureCode": "Hình 13.19",
+    "caption": "Tiêu chí 3 bảng kiểm 3 điểm: cấu trúc xanh – trắng (màn che xanh trắng, hạt tiêu, sẹo trắng)",
+    "width": 986,
+    "height": 247
+  },
+  {
+    "file": "fig_130.jpg",
+    "rawIdx": 131,
+    "chapter": "13",
+    "pageRef": "tr.128",
+    "figureCode": "Hình 13.20",
+    "caption": "Phân độ xâm lấn Clark (mức I đến V) và khái niệm độ dày Breslow trong tiên lượng melanoma",
+    "width": 1000,
+    "height": 564
+  },
+  {
+    "file": "fig_131.jpg",
+    "rawIdx": 132,
+    "chapter": "14",
+    "pageRef": "tr.130",
+    "figureCode": "Hình 14.1",
+    "caption": "Phát ban dạng dát – sẩn màu đỏ hợp lưu trong bệnh sởi (measles)",
+    "width": 601,
+    "height": 404
+  },
+  {
+    "file": "fig_132.jpg",
+    "rawIdx": 133,
+    "chapter": "14",
+    "pageRef": "tr.131",
+    "figureCode": "Hình 14.2",
+    "caption": "Đốm Koplik trắng xanh trong niêm mạc má và hướng lan phát ban từ mặt xuống thân của bệnh sởi",
+    "width": 609,
+    "height": 1000
+  },
+  {
+    "file": "fig_133.jpg",
+    "rawIdx": 134,
+    "chapter": "14",
+    "pageRef": "tr.132",
+    "figureCode": "Hình 14.3",
+    "caption": "Phát ban hồng mịn dạng dát – sẩn trong bệnh Rubella (sởi Đức)",
+    "width": 764,
+    "height": 510
+  },
+  {
+    "file": "fig_134.jpg",
+    "rawIdx": 135,
+    "chapter": "14",
+    "pageRef": "tr.133",
+    "figureCode": "Hình 14.4",
+    "caption": "Phát ban Rubella lan rộng trên lưng",
+    "width": 578,
+    "height": 705
+  },
+  {
+    "file": "fig_135.jpg",
+    "rawIdx": 136,
+    "chapter": "14",
+    "pageRef": "tr.133",
+    "figureCode": "Hình 14.5",
+    "caption": "Các dị tật chính của hội chứng Rubella bẩm sinh (đục thủy tinh thể, đầu nhỏ, bệnh tim, điếc)",
+    "width": 962,
+    "height": 393
+  },
+  {
+    "file": "fig_136.jpg",
+    "rawIdx": 137,
+    "chapter": "14",
+    "pageRef": "tr.134",
+    "figureCode": "Hình 14.6",
+    "caption": "Ban hình lưới ren (lacy reticular rash) trên thân/chi trong nhiễm Parvovirus B19",
+    "width": 709,
+    "height": 762
+  },
+  {
+    "file": "fig_137.jpg",
+    "rawIdx": 138,
+    "chapter": "14",
+    "pageRef": "tr.135",
+    "figureCode": "Hình 14.7",
+    "caption": "Dấu hiệu 'má bị tát' (slapped cheek) điển hình của bệnh thứ 5 (Parvovirus B19)",
+    "width": 591,
+    "height": 819
+  },
+  {
+    "file": "fig_138.jpg",
+    "rawIdx": 139,
+    "chapter": "14",
+    "pageRef": "tr.136",
+    "figureCode": "Hình 14.8",
+    "caption": "Ban đỏ mịn như giấy nhám trên thân mình trong sốt tinh hồng nhiệt (scarlet fever)",
+    "width": 814,
+    "height": 545
+  },
+  {
+    "file": "fig_139.jpg",
+    "rawIdx": 140,
+    "chapter": "14",
+    "pageRef": "tr.136",
+    "figureCode": "Hình 14.9",
+    "caption": "Lưỡi dâu tây đặc trưng trong bệnh sốt tinh hồng nhiệt do liên cầu khuẩn nhóm A",
+    "width": 398,
+    "height": 324
+  },
+  {
+    "file": "fig_140.jpg",
+    "rawIdx": 141,
+    "chapter": "14",
+    "pageRef": "tr.137",
+    "figureCode": "Hình 14.10",
+    "caption": "Hội chứng bong vảy da do tụ cầu (SSSS): đỏ da, trợt vảy quanh miệng và mặt ở trẻ nhỏ",
+    "width": 749,
+    "height": 563
+  },
+  {
+    "file": "fig_141.jpg",
+    "rawIdx": 142,
+    "chapter": "14",
+    "pageRef": "tr.137",
+    "figureCode": "Hình 14.11",
+    "caption": "Trợt bong da diện rộng giống bỏng trong hội chứng SSSS ở trẻ sơ sinh",
+    "width": 690,
+    "height": 486
+  },
+  {
+    "file": "fig_142.jpg",
+    "rawIdx": 143,
+    "chapter": "14",
+    "pageRef": "tr.138",
+    "figureCode": "Hình 14.12",
+    "caption": "Bong da lòng bàn tay thành mảng lớn sau 1–2 tuần trong hội chứng sốc nhiễm độc (TSS)",
+    "width": 600,
+    "height": 851
+  },
+  {
+    "file": "fig_143.jpg",
+    "rawIdx": 144,
+    "chapter": "15",
+    "pageRef": "tr.143",
+    "figureCode": "Hình 15.1",
+    "caption": "Nguyên lý mảnh ghép da toàn bộ bề dày (FTG) và ghép da mỏng (SSG) tạo lưới",
+    "width": 536,
+    "height": 360
+  },
+  {
+    "file": "fig_144.jpg",
+    "rawIdx": 145,
+    "chapter": "15",
+    "pageRef": "tr.143",
+    "figureCode": "Hình 15.2",
+    "caption": "Phân loại các vạt da (vạt ngẫu nhiên, vạt theo trục mạch, vạt tự do vi phẫu và vạt nhánh xuyên)",
+    "width": 563,
+    "height": 438
+  },
+  {
+    "file": "fig_145.jpg",
+    "rawIdx": 146,
+    "chapter": "15",
+    "pageRef": "tr.145",
+    "figureCode": "Hình 15.3",
+    "caption": "Mô bệnh học tăng sừng (hyperkeratosis): dày lên rõ rệt của lớp sừng",
+    "width": 929,
+    "height": 533
+  },
+  {
+    "file": "fig_146.jpg",
+    "rawIdx": 147,
+    "chapter": "15",
+    "pageRef": "tr.145",
+    "figureCode": "Hình 15.4",
+    "caption": "Mô bệnh học á sừng (parakeratosis): còn giữ nhân tế bào trong lớp sừng",
+    "width": 915,
+    "height": 479
+  },
+  {
+    "file": "fig_147.jpg",
+    "rawIdx": 148,
+    "chapter": "15",
+    "pageRef": "tr.146",
+    "figureCode": "Hình 15.5",
+    "caption": "Mô bệnh học nhú bì phát triển dạng u nhú (papillomatosis)",
+    "width": 937,
+    "height": 498
+  },
+  {
+    "file": "fig_148.jpg",
+    "rawIdx": 149,
+    "chapter": "15",
+    "pageRef": "tr.146",
+    "figureCode": "Hình 15.6",
+    "caption": "Mô bệnh học loạn sừng (dyskeratosis): sừng hóa sớm từng tế bào đơn lẻ bất thường",
+    "width": 967,
+    "height": 425
+  },
+  {
+    "file": "fig_149.jpg",
+    "rawIdx": 150,
+    "chapter": "15",
+    "pageRef": "tr.147",
+    "figureCode": "Hình 15.7",
+    "caption": "Mô bệnh học tăng gai bì (acanthosis): dày biểu bì và kéo dài mào biểu bì",
+    "width": 1000,
+    "height": 594
+  },
+  {
+    "file": "fig_150.jpg",
+    "rawIdx": 151,
+    "chapter": "15",
+    "pageRef": "tr.147",
+    "figureCode": "Hình 15.8",
+    "caption": "Các kiểu tăng gai bì: dạng vảy nến (đều), không đều, dạng nhú và giả biểu mô (giả ung thư)",
+    "width": 297,
+    "height": 391
+  },
+  {
+    "file": "fig_151.jpg",
+    "rawIdx": 152,
+    "chapter": "15",
+    "pageRef": "tr.148",
+    "figureCode": "Hình 15.9",
+    "caption": "Mô bệnh học ly giải tế bào gai (acantholysis): mất liên kết desmosome tạo bóng nước",
+    "width": 702,
+    "height": 453
+  },
+  {
+    "file": "fig_152.jpg",
+    "rawIdx": 153,
+    "chapter": "15",
+    "pageRef": "tr.148",
+    "figureCode": "Hình 15.10",
+    "caption": "Mô bệnh học xốp bào (spongiosis): phù nề gian bào tách tế bào gai nhưng vẫn còn cầu nối",
+    "width": 794,
+    "height": 434
+  },
+  {
+    "file": "fig_153.jpg",
+    "rawIdx": 154,
+    "chapter": "16",
+    "pageRef": "tr.151",
+    "figureCode": "Hình 16.1",
+    "caption": "Phiếu thực hành nhận diện hình thái tổn thương da (phần 1)",
+    "width": 438,
+    "height": 1000
+  },
+  {
+    "file": "fig_154.jpg",
+    "rawIdx": 155,
+    "chapter": "16",
+    "pageRef": "tr.152",
+    "figureCode": "Hình 16.2",
+    "caption": "Phiếu thực hành nhận diện hình thái tổn thương da (phần 2)",
+    "width": 542,
+    "height": 1000
+  },
+  {
+    "file": "fig_155.jpg",
+    "rawIdx": 156,
+    "chapter": "16",
+    "pageRef": "tr.153",
+    "figureCode": "Hình 16.3",
+    "caption": "Soi da Ca 1 — Nam 45 tuổi, sẩn nâu 9 mm vùng xương bả vai",
+    "width": 948,
+    "height": 623
+  },
+  {
+    "file": "fig_156.jpg",
+    "rawIdx": 157,
+    "chapter": "16",
+    "pageRef": "tr.154",
+    "figureCode": "Hình 16.4",
+    "caption": "Soi da Ca 2 — Nam 57 tuổi, mảng nâu 5 mm có khe nứt và lỗ giả mụn đầu đen trên lưng",
+    "width": 832,
+    "height": 546
+  },
+  {
+    "file": "fig_157.jpg",
+    "rawIdx": 158,
+    "chapter": "16",
+    "pageRef": "tr.155",
+    "figureCode": "Hình 16.5",
+    "caption": "Soi da Ca 3 — Nam 32 tuổi, mảng mềm lâu năm mặt trong cẳng chân",
+    "width": 839,
+    "height": 564
+  },
+  {
+    "file": "fig_158.jpg",
+    "rawIdx": 159,
+    "chapter": "16",
+    "pageRef": "tr.156",
+    "figureCode": "Hình 16.6",
+    "caption": "Soi da Ca 4 — Nam 18 tuổi da týp I, dát sắc tố nhỏ vùng thân trên",
+    "width": 946,
+    "height": 620
+  },
+  {
+    "file": "fig_159.jpg",
+    "rawIdx": 160,
+    "chapter": "16",
+    "pageRef": "tr.157",
+    "figureCode": "Hình 16.7",
+    "caption": "Soi da Ca 5 — Nam 56 tuổi, dát đỏ bong vảy trên lưng lớn dần và ngứa 6 tháng",
+    "width": 947,
+    "height": 643
+  },
+  {
+    "file": "fig_160.jpg",
+    "rawIdx": 161,
+    "chapter": "16",
+    "pageRef": "tr.158",
+    "figureCode": "Hình 16.8",
+    "caption": "Soi da Ca 6 — Nam 36 tuổi, mảng sắc tố bề mặt sần có từ nhỏ không đổi",
+    "width": 947,
+    "height": 622
+  },
+  {
+    "file": "fig_161.jpg",
+    "rawIdx": 162,
+    "chapter": "16",
+    "pageRef": "tr.159",
+    "figureCode": "Hình 16.9",
+    "caption": "Soi da Ca 7 — Nữ 75 tuổi, mảng dày sừng đa ổ trên thân mình",
+    "width": 857,
+    "height": 561
+  },
+  {
+    "file": "fig_162.jpg",
+    "rawIdx": 163,
+    "chapter": "16",
+    "pageRef": "tr.160",
+    "figureCode": "Hình 16.10",
+    "caption": "Soi da Ca 8 — Nam 45 tuổi, sẩn chắc 7 mm trên ngực tăng kích thước trong 12 tháng",
+    "width": 949,
+    "height": 620
+  },
+  {
+    "file": "fig_163.jpg",
+    "rawIdx": 164,
+    "chapter": "16",
+    "pageRef": "tr.161",
+    "figureCode": "Hình 16.11",
+    "caption": "Soi da Ca 9 — Dát sắc tố 1 cm đối xứng, ranh giới sắc nét đều đặn",
+    "width": 947,
+    "height": 621
+  },
+  {
+    "file": "fig_164.jpg",
+    "rawIdx": 165,
+    "chapter": "16",
+    "pageRef": "tr.162",
+    "figureCode": "Hình 16.12",
+    "caption": "Soi da Ca 10 — Nam 48 tuổi, dát sắc tố lâu năm vùng thắt lưng có trung tâm trắng thoái triển",
+    "width": 948,
+    "height": 620
+  },
+  {
+    "file": "fig_165.jpg",
+    "rawIdx": 166,
+    "chapter": "16",
+    "pageRef": "tr.163",
+    "figureCode": "Hình 16.13",
+    "caption": "Soi da Ca 11 — Nữ 71 tuổi, dát sắc tố đang rộng dần vùng cẳng chân",
+    "width": 947,
+    "height": 619
+  },
+  {
+    "file": "fig_166.jpg",
+    "rawIdx": 167,
+    "chapter": "16",
+    "pageRef": "tr.164",
+    "figureCode": "Hình 16.14",
+    "caption": "Soi da Ca 12 — Nữ 28 tuổi, sẩn sắc tố vùng cơ nhị đầu mới bị chấn thương nhẹ",
+    "width": 949,
+    "height": 623
+  },
+  {
+    "file": "fig_167.jpg",
+    "rawIdx": 168,
+    "chapter": "16",
+    "pageRef": "tr.165",
+    "figureCode": "Hình 16.15",
+    "caption": "Soi da Ca 13 — Nam 75 tuổi, nốt vùng cơ trên gai có giãn mao mạch và nốt xanh xám",
+    "width": 949,
+    "height": 623
+  },
+  {
+    "file": "fig_168.jpg",
+    "rawIdx": 169,
+    "chapter": "16",
+    "pageRef": "tr.166",
+    "figureCode": "Hình 16.16",
+    "caption": "Soi da Ca 15 (tài liệu gốc đặt nhầm dưới Ca 14) — Nam 62 tuổi, dát sắc tố gần sẹo cắt BCC cũ",
+    "width": 707,
+    "height": 463
+  },
+  {
+    "file": "fig_169.jpg",
+    "rawIdx": 170,
+    "chapter": "16",
+    "pageRef": "tr.167",
+    "figureCode": "Hình 16.17",
+    "caption": "Soi da Ca 16 — Nữ 67 tuổi, mảng vảy đỏ trên cẳng chân với mạch máu cầu thận",
+    "width": 701,
+    "height": 457
+  },
+  {
+    "file": "fig_170.jpg",
+    "rawIdx": 172,
+    "chapter": "16",
+    "pageRef": "tr.167",
+    "figureCode": "Hình 16.18",
+    "caption": "Soi da Ca 17 — Nam 68 tuổi, dát vảy trên tai có mạng sắc tố nghịch đảo",
+    "width": 654,
+    "height": 427
+  },
+  {
+    "file": "fig_171.jpg",
+    "rawIdx": 173,
+    "chapter": "16",
+    "pageRef": "tr.168",
+    "figureCode": "Hình 16.19",
+    "caption": "Soi da Ca 18 — Nữ 39 tuổi, tổn thương vùng vai có giãn mao mạch và cấu trúc xanh trắng",
+    "width": 661,
+    "height": 433
+  },
+  {
+    "file": "fig_172.jpg",
+    "rawIdx": 174,
+    "chapter": "16",
+    "pageRef": "tr.168",
+    "figureCode": "Hình 16.20",
+    "caption": "Soi da Ca 19 — Nam 62 tuổi, tổn thương lưng trên có bất đối xứng, mạng lưới bất thường và vùng xanh trắng",
+    "width": 662,
+    "height": 433
+  },
+  {
+    "file": "fig_173.jpg",
+    "rawIdx": 175,
+    "chapter": "16",
+    "pageRef": "tr.169",
+    "figureCode": "Hình 16.21",
+    "caption": "Soi da Ca 20 — Nữ 61 tuổi, dát sắc tố vùng cơ tam đầu có cấu trúc trắng bất đối xứng",
+    "width": 740,
+    "height": 499
+  }
+]
