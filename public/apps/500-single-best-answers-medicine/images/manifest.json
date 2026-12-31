@@ -1,0 +1,34 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "width": 1120,
+    "height": 700,
+    "chapter": "1",
+    "figureCode": "Hình 1.1",
+    "caption": "Hình 1.1: Sơ đồ giải phẫu điện cực trước ngực (V1–V6), chuyển đạo chi và hệ động mạch vành (RCA, LAD, LCx)."
+  },
+  {
+    "file": "fig_002.jpg",
+    "width": 960,
+    "height": 760,
+    "chapter": "8",
+    "figureCode": "Hình 8.1",
+    "caption": "Hình 8.1: Sơ đồ các vùng da cảm giác (dermatome) mặt trước và bảng mốc giải phẫu định khu tổn thương tủy sống."
+  },
+  {
+    "file": "fig_003.jpg",
+    "width": 1080,
+    "height": 660,
+    "chapter": "8",
+    "figureCode": "Hình 8.2",
+    "caption": "Hình 8.2: Nghiệm pháp đèn pin lắc lư phát hiện khuyết tật đồng tử hướng tâm tương đối (RAPD / dấu Marcus Gunn)."
+  },
+  {
+    "file": "fig_004.jpg",
+    "width": 1080,
+    "height": 660,
+    "chapter": "8",
+    "figureCode": "Hình 8.3",
+    "caption": "Hình 8.3: Cơ chế liệt vận nhãn liên nhân (INO) do tổn thương bó dọc giữa (MLF) trong đường dẫn truyền liếc ngang."
+  }
+]
