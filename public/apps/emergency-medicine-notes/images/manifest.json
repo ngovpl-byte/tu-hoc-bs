@@ -1,0 +1,2312 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "width": 971,
+    "height": 698,
+    "chapter": "1",
+    "figureCode": "Hình 1.1",
+    "caption": "Bảng thang phân loại bệnh nhân cấp cứu (ATS Úc & UK 5 mức độ từ Hồi sức tức thì đến Không khẩn cấp)",
+    "page": 6,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_002.jpg",
+    "width": 726,
+    "height": 185,
+    "chapter": "1",
+    "figureCode": "Hình 1.2",
+    "caption": "Thang điểm đánh giá mức độ đau bằng khuôn mặt (Wong–Baker Faces Pain Scale)",
+    "page": 8,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_003.jpg",
+    "width": 948,
+    "height": 278,
+    "chapter": "1",
+    "figureCode": "Hình 1.3",
+    "caption": "Bảng tóm tắt khai thác bệnh sử cấp cứu nhanh AMPLE (Dị ứng, Thuốc, Tiền sử, Bữa ăn cuối, Sự kiện)",
+    "page": 9,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_004.jpg",
+    "width": 779,
+    "height": 1100,
+    "chapter": "1",
+    "figureCode": "Hình 1.4",
+    "caption": "Lưu đồ tiếp cận Hồi sinh tim phổi cơ bản DRSABCD (Kiểm tra nguy hiểm, Đáp ứng, Gọi hỗ trợ, Đường thở, Hô hấp, Ép tim, Khử rung)",
+    "page": 9,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_005.jpg",
+    "width": 844,
+    "height": 1100,
+    "chapter": "1",
+    "figureCode": "Hình 1.5",
+    "caption": "Lưu đồ Hồi sinh tim phổi nâng cao (ALS): phân nhánh nhịp có thể sốc điện và không sốc điện cùng các nguyên nhân đảo ngược",
+    "page": 10,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_006.jpg",
+    "width": 895,
+    "height": 1100,
+    "chapter": "2",
+    "figureCode": "Hình 2.1",
+    "caption": "Phiếu theo dõi thang điểm hôn mê Glasgow (GCS) và đáp ứng đồng tử – vận động",
+    "page": 14,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_007.jpg",
+    "width": 822,
+    "height": 1100,
+    "chapter": "2",
+    "figureCode": "Hình 2.2",
+    "caption": "Thang điểm đánh giá tri giác nhanh AVPU (Tỉnh táo, Đáp ứng lời nói, Đáp ứng đau, Không đáp ứng)",
+    "page": 15,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_008.jpg",
+    "width": 1057,
+    "height": 987,
+    "chapter": "3",
+    "figureCode": "Hình 3.1",
+    "caption": "Sơ đồ đường dẫn truyền thị giác và các dạng khiếm khuyết thị trường theo vị trí tổn thương",
+    "page": 21,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_009.jpg",
+    "width": 893,
+    "height": 810,
+    "chapter": "3",
+    "figureCode": "Hình 3.2",
+    "caption": "Sơ đồ cung phản xạ đồng tử ánh sáng (đường hướng tâm thần kinh II và ly tâm thần kinh III)",
+    "page": 22,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_010.jpg",
+    "width": 739,
+    "height": 645,
+    "chapter": "3",
+    "figureCode": "Hình 3.3",
+    "caption": "Phân biệt tổn thương nơron vận động trên (UMN) và nơron vận động dưới (LMN) ở vùng cổ và ngực – thắt lưng",
+    "page": 23,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_011.jpg",
+    "width": 1089,
+    "height": 820,
+    "chapter": "3",
+    "figureCode": "Hình 3.4",
+    "caption": "Các kiểu mất cảm giác điển hình theo vị trí tổn thương thần kinh (đồi thị, bao trong, nửa tủy, cắt ngang tủy, đa dây thần kinh)",
+    "page": 24,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_012.jpg",
+    "width": 1100,
+    "height": 857,
+    "chapter": "3",
+    "figureCode": "Hình 3.5",
+    "caption": "Giải phẫu cắt ngang tủy sống với bó vỏ – gai bên, cột sau và bó gai – đồi thị",
+    "page": 25,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_013.jpg",
+    "width": 750,
+    "height": 1100,
+    "chapter": "3",
+    "figureCode": "Hình 3.6",
+    "caption": "Các hội chứng tổn thương tủy sống không hoàn toàn và hoàn toàn thường gặp",
+    "page": 27,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_014.jpg",
+    "width": 632,
+    "height": 1100,
+    "chapter": "3",
+    "figureCode": "Hình 3.7",
+    "caption": "So sánh ba hội chứng tổn thương tủy không hoàn toàn: hội chứng tủy trung tâm, tủy trước và Brown-Séquard",
+    "page": 28,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_015.jpg",
+    "width": 485,
+    "height": 569,
+    "chapter": "3",
+    "figureCode": "Hình 3.8",
+    "caption": "Cơ chế tăng – giảm tốc gây chấn động não khi đầu di chuyển đột ngột va chạm bên trong hộp sọ",
+    "page": 29,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_016.jpg",
+    "width": 563,
+    "height": 643,
+    "chapter": "3",
+    "figureCode": "Hình 3.9",
+    "caption": "Cơ chế tổn thương não tại chỗ (coup) và đối diện (contrecoup) trong chấn thương sọ não",
+    "page": 30,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_017.jpg",
+    "width": 1071,
+    "height": 1100,
+    "chapter": "3",
+    "figureCode": "Hình 3.10",
+    "caption": "So sánh cơ chế sóng xung kích gây tổn thương não do đạn tốc độ cao và tốc độ thấp",
+    "page": 31,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_018.jpg",
+    "width": 459,
+    "height": 458,
+    "chapter": "3",
+    "figureCode": "Hình 3.11",
+    "caption": "Sơ đồ tổn thương sợi trục lan tỏa (DAI) do lực cắt xoắn kéo giãn thân sợi trục thần kinh",
+    "page": 32,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_019.jpg",
+    "width": 893,
+    "height": 406,
+    "chapter": "3",
+    "figureCode": "Hình 3.12",
+    "caption": "Chuỗi hình MRI não (FLAIR/DWI/SWI) minh họa tổn thương sợi trục lan tỏa tại thể chai và chất trắng",
+    "page": 32,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_020.jpg",
+    "width": 1100,
+    "height": 965,
+    "chapter": "3",
+    "figureCode": "Hình 3.13",
+    "caption": "Hình ảnh vi thể mô bệnh học tổn thương thiếu oxy – thiếu máu não, cầu sợi trục và thoái hóa tế bào thần kinh",
+    "page": 33,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_021.jpg",
+    "width": 1080,
+    "height": 694,
+    "chapter": "3",
+    "figureCode": "Hình 3.14",
+    "caption": "Phân loại 4 dạng xuất huyết nội sọ: ngoài màng cứng, dưới màng cứng, dưới nhện và trong nhu mô não",
+    "page": 34,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_022.jpg",
+    "width": 550,
+    "height": 720,
+    "chapter": "3",
+    "figureCode": "Hình 3.15",
+    "caption": "CT sọ não không cản quang minh họa khối tụ máu tăng đậm độ hình thấu kính lồi vùng trán phải ngoài màng cứng",
+    "page": 35,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_023.jpg",
+    "width": 384,
+    "height": 466,
+    "chapter": "3",
+    "figureCode": "Hình 3.16",
+    "caption": "CT sọ não không cản quang minh họa tụ máu hình liềm lan rộng dọc bán cầu trái gây đẩy lệch đường giữa",
+    "page": 36,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_024.jpg",
+    "width": 630,
+    "height": 680,
+    "chapter": "3",
+    "figureCode": "Hình 3.17",
+    "caption": "Sơ đồ túi phình động mạch não (phình dạng quả mọng) tại đa giác Willis gây nguy cơ xuất huyết dưới nhện",
+    "page": 37,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_025.jpg",
+    "width": 669,
+    "height": 820,
+    "chapter": "3",
+    "figureCode": "Hình 3.18",
+    "caption": "CT sọ não không cản quang minh họa xuất huyết lan tỏa trong bể đáy và rãnh Sylvius hai bên kèm giãn sừng thái dương",
+    "page": 38,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_026.jpg",
+    "width": 784,
+    "height": 566,
+    "chapter": "3",
+    "figureCode": "Hình 3.19",
+    "caption": "Mẫu bệnh phẩm đại thể não xuất huyết kèm máu lan vào hệ thống não thất và vùng đáy sọ",
+    "page": 38,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_027.jpg",
+    "width": 1049,
+    "height": 441,
+    "chapter": "3",
+    "figureCode": "Hình 3.20",
+    "caption": "So sánh cơn thiếu máu não thoáng qua (TIA) và đột quỵ thiếu máu cục bộ do huyết khối gây tắc mạch",
+    "page": 40,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_028.jpg",
+    "width": 355,
+    "height": 413,
+    "chapter": "3",
+    "figureCode": "Hình 3.21",
+    "caption": "CT sọ não không cản quang ghi nhận dấu hiệu giảm đậm độ sớm nhu mô bán cầu trái (mũi tên đỏ) trong nhồi máu cấp",
+    "page": 41,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_029.jpg",
+    "width": 494,
+    "height": 371,
+    "chapter": "3",
+    "figureCode": "Hình 3.22",
+    "caption": "Thiết diện não minh họa vùng tưới máu bị tổn thương rộng bên bán cầu trái do tắc động mạch não giữa (MCA)",
+    "page": 41,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_030.jpg",
+    "width": 987,
+    "height": 733,
+    "chapter": "3",
+    "figureCode": "Hình 3.23",
+    "caption": "Thiết diện đứng ngang não tô màu xanh biểu thị vùng vỏ não vận động – cảm giác chi dưới thuộc động mạch não trước (ACA)",
+    "page": 42,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_031.jpg",
+    "width": 833,
+    "height": 565,
+    "chapter": "3",
+    "figureCode": "Hình 3.24",
+    "caption": "CT sọ não hai lát cắt minh họa vùng giảm đậm độ dọc mặt trong bán cầu phải (trái ảnh theo quy ước đọc CT) sát liềm đại não — nhồi máu động mạch não trước (ACA) phải",
+    "page": 42,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_032.jpg",
+    "width": 969,
+    "height": 417,
+    "chapter": "3",
+    "figureCode": "Hình 3.25",
+    "caption": "MRI não ba lát cắt ghi nhận tăng tín hiệu vùng chẩm – thái dương trong bên phải thuộc vùng cấp máu động mạch não sau (PCA)",
+    "page": 43,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_033.jpg",
+    "width": 1100,
+    "height": 1096,
+    "chapter": "3",
+    "figureCode": "Hình 3.26",
+    "caption": "Lưu đồ mục tiêu thời gian xử trí cấp cứu đột quỵ nghi ngờ theo khuyến cáo ACLS",
+    "page": 44,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_034.jpg",
+    "width": 840,
+    "height": 1100,
+    "chapter": "3",
+    "figureCode": "Hình 3.27",
+    "caption": "Sơ đồ vị trí xuất huyết trong nhu mô não và hình ảnh MRI tổn thương chảy máu sâu",
+    "page": 45,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_035.jpg",
+    "width": 779,
+    "height": 657,
+    "chapter": "3",
+    "figureCode": "Hình 3.28",
+    "caption": "Sơ đồ dị dạng động – tĩnh mạch não (AVM): búi mạch thông nối trực tiếp không qua giường mao mạch",
+    "page": 46,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_036.jpg",
+    "width": 1100,
+    "height": 858,
+    "chapter": "3",
+    "figureCode": "Hình 3.29",
+    "caption": "Hình ảnh đại thể não minh họa xuất huyết do tăng huyết áp và ổ nhồi máu ổ khuyết vùng cầu não",
+    "page": 46,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_037.jpg",
+    "width": 955,
+    "height": 791,
+    "chapter": "3",
+    "figureCode": "Hình 3.30",
+    "caption": "Loạt lát cắt CT sọ não theo dõi khối xuất huyết sâu vùng hạch nền – bao trong bên trái",
+    "page": 47,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_038.jpg",
+    "width": 1100,
+    "height": 666,
+    "chapter": "3",
+    "figureCode": "Hình 3.31",
+    "caption": "So sánh đại thể ổ xuất huyết trong nhu mô não ở hạch nền và bán cầu đại não",
+    "page": 48,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_039.jpg",
+    "width": 1100,
+    "height": 719,
+    "chapter": "3",
+    "figureCode": "Hình 3.32",
+    "caption": "Bảng phân loại cơn co giật động kinh quốc tế theo mức độ rối loạn ý thức và vị trí khởi phát",
+    "page": 49,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_040.jpg",
+    "width": 1100,
+    "height": 827,
+    "chapter": "3",
+    "figureCode": "Hình 3.33",
+    "caption": "Sơ đồ lựa chọn thuốc chống động kinh đầu tay theo từng thể bệnh và lưu ý ở phụ nữ độ tuổi sinh sản",
+    "page": 50,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_041.jpg",
+    "width": 1000,
+    "height": 1100,
+    "chapter": "3",
+    "figureCode": "Hình 3.34",
+    "caption": "Bảng tổng hợp đặc điểm lâm sàng và điện não đồ của các dạng cơn động kinh toàn thể và cục bộ",
+    "page": 52,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_042.jpg",
+    "width": 828,
+    "height": 1100,
+    "chapter": "3",
+    "figureCode": "Hình 3.35",
+    "caption": "So sánh vùng phóng điện bất thường và sóng EEG giữa người bình thường, động kinh cục bộ và toàn thể",
+    "page": 53,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_043.jpg",
+    "width": 938,
+    "height": 814,
+    "chapter": "3",
+    "figureCode": "Hình 3.36",
+    "caption": "Lưu đồ xử trí cơn động kinh liên tục theo mốc thời gian (benzodiazepine, thuốc chống động kinh hàng 2, gây mê)",
+    "page": 54,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_044.jpg",
+    "width": 851,
+    "height": 430,
+    "chapter": "3",
+    "figureCode": "Hình 3.37",
+    "caption": "Minh họa hai tư thế chuẩn khi chọc dịch não tủy (nằm nghiêng co gối và ngồi cúi gập lưng)",
+    "page": 57,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_045.jpg",
+    "width": 1100,
+    "height": 950,
+    "chapter": "3",
+    "figureCode": "Hình 3.38",
+    "caption": "Dấu hiệu kích thích màng não (Brudzinski, Kernig) và ban xuất huyết hoại tử không mất khi ấn",
+    "page": 58,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_046.jpg",
+    "width": 524,
+    "height": 559,
+    "chapter": "3",
+    "figureCode": "Hình 3.39",
+    "caption": "MRI não lát cắt đứng ngang T2/FLAIR cho thấy tăng tín hiệu thùy thái dương và hồi trán dưới bên phải",
+    "page": 59,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_047.jpg",
+    "width": 673,
+    "height": 501,
+    "chapter": "3",
+    "figureCode": "Hình 3.40",
+    "caption": "Minh họa tư thế duỗi cứng mất não (decerebrate posturing): chi duỗi thẳng, cổ tay xoay trong và bàn chân gấp lòng",
+    "page": 60,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_048.jpg",
+    "width": 674,
+    "height": 673,
+    "chapter": "3",
+    "figureCode": "Hình 3.41",
+    "caption": "Sơ đồ các dạng thoát vị não nội sọ (dưới liềm, xuyên lều thùy móc và hạnh nhân tiểu não)",
+    "page": 61,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_049.jpg",
+    "width": 534,
+    "height": 521,
+    "chapter": "3",
+    "figureCode": "Hình 3.42",
+    "caption": "Ảnh lâm sàng dị vật kim loại nhỏ màu đen găm sát rìa giác mạc kèm cương tụ kết mạc khu trú",
+    "page": 62,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_050.jpg",
+    "width": 494,
+    "height": 497,
+    "chapter": "3",
+    "figureCode": "Hình 3.43",
+    "caption": "Ảnh lâm sàng xuất huyết dưới kết mạc: mảng máu đỏ tươi giới hạn rõ dưới kết mạc nhãn cầu quanh rìa giác mạc",
+    "page": 63,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_051.jpg",
+    "width": 614,
+    "height": 398,
+    "chapter": "3",
+    "figureCode": "Hình 3.44",
+    "caption": "Ảnh lâm sàng mắt đỏ lan tỏa kèm tiết dịch kết mạc và phù mi",
+    "page": 63,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_052.jpg",
+    "width": 620,
+    "height": 573,
+    "chapter": "3",
+    "figureCode": "Hình 3.45",
+    "caption": "Ảnh khám đèn khe nhuộm fluorescein dưới ánh sáng xanh coban cho thấy hình ảnh loét nhánh cành điển hình",
+    "page": 64,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_053.jpg",
+    "width": 629,
+    "height": 474,
+    "chapter": "3",
+    "figureCode": "Hình 3.46",
+    "caption": "Ảnh khám đèn khe nhuộm fluorescein minh họa ổ loét giác mạc có bờ sáng xanh rõ rệt",
+    "page": 64,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_054.jpg",
+    "width": 488,
+    "height": 462,
+    "chapter": "3",
+    "figureCode": "Hình 3.47",
+    "caption": "Ảnh lâm sàng tổn thương trợt giác mạc trung tâm bắt màu fluorescein xanh lá",
+    "page": 65,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_055.jpg",
+    "width": 604,
+    "height": 449,
+    "chapter": "3",
+    "figureCode": "Hình 3.48",
+    "caption": "Ảnh lâm sàng mắt đỏ cương tụ rìa quanh giác mạc kèm đồng tử co nhỏ",
+    "page": 65,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_056.jpg",
+    "width": 740,
+    "height": 492,
+    "chapter": "3",
+    "figureCode": "Hình 3.49",
+    "caption": "Lưu đồ xử trí viêm màng bồ đào trước cấp tính và chỉ định corticoid toàn thân/ức chế miễn dịch",
+    "page": 66,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_057.jpg",
+    "width": 591,
+    "height": 506,
+    "chapter": "4",
+    "figureCode": "Hình 4.1",
+    "caption": "Biểu đồ dự trữ cung lượng tim ở vận động viên, người bình thường và các bệnh lý tim mạch khác nhau",
+    "page": 69,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_058.jpg",
+    "width": 832,
+    "height": 553,
+    "chapter": "4",
+    "figureCode": "Hình 4.2",
+    "caption": "Sơ đồ cơ chế bù trừ thần kinh giao cảm và hệ renin–angiotensin–aldosterone khi hạ huyết áp",
+    "page": 70,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_059.jpg",
+    "width": 860,
+    "height": 827,
+    "chapter": "4",
+    "figureCode": "Hình 4.3",
+    "caption": "Vòng xoắn bệnh lý tiến triển của sốc không hồi phục dẫn tới thiếu máu mô và tử vong",
+    "page": 71,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_060.jpg",
+    "width": 691,
+    "height": 1100,
+    "chapter": "4",
+    "figureCode": "Hình 4.4",
+    "caption": "Sơ đồ cơ chế tử vong tế bào do sốc và lưu đồ phân loại sốc lâm sàng",
+    "page": 72,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_061.jpg",
+    "width": 739,
+    "height": 1017,
+    "chapter": "4",
+    "figureCode": "Hình 4.5",
+    "caption": "Lưu đồ chẩn đoán và xử trí sốc phản vệ cấp cứu (adrenaline tiêm bắp, dịch truyền và hỗ trợ đường thở)",
+    "page": 73,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_062.jpg",
+    "width": 798,
+    "height": 720,
+    "chapter": "4",
+    "figureCode": "Hình 4.6",
+    "caption": "Biểu đồ mối liên hệ giữa cung lượng tim, huyết áp động mạch và tỷ lệ phần trăm thể tích máu bị mất",
+    "page": 74,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_063.jpg",
+    "width": 1100,
+    "height": 456,
+    "chapter": "4",
+    "figureCode": "Hình 4.7",
+    "caption": "Bảng phân độ mất máu và sốc giảm thể tích độ I–IV theo mạch, huyết áp, nước tiểu và xử trí dịch",
+    "page": 75,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_064.jpg",
+    "width": 992,
+    "height": 296,
+    "chapter": "4",
+    "figureCode": "Hình 4.8",
+    "caption": "Biểu đồ phân bố thể tích dịch vào các khoang nội bào, kẽ và nội mạch khi truyền dung dịch tinh thể so với dung dịch keo",
+    "page": 76,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_065.jpg",
+    "width": 981,
+    "height": 609,
+    "chapter": "4",
+    "figureCode": "Hình 4.9",
+    "caption": "Đường cong Frank–Starling biểu diễn sự sụt giảm thể tích nhát bóp khi cơ tim suy giảm co bóp",
+    "page": 77,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_066.jpg",
+    "width": 768,
+    "height": 1100,
+    "chapter": "4",
+    "figureCode": "Hình 4.10",
+    "caption": "Lưu đồ xử trí cơn tăng huyết áp cấp cứu phân biệt tăng huyết áp khẩn cấp và cấp cứu có tổn thương cơ quan đích",
+    "page": 81,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_067.jpg",
+    "width": 1059,
+    "height": 639,
+    "chapter": "4",
+    "figureCode": "Hình 4.11",
+    "caption": "Sơ đồ các sóng, đoạn và khoảng chuẩn trên một chu chuyển điện tâm đồ (P, PR, QRS, ST, T, QT, RR)",
+    "page": 82,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_068.jpg",
+    "width": 1100,
+    "height": 946,
+    "chapter": "4",
+    "figureCode": "Hình 4.12",
+    "caption": "Sơ đồ cơ chế vòng vào lại (re-entry) gây rối loạn nhịp nhanh khi có block một chiều thoáng qua",
+    "page": 83,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_069.jpg",
+    "width": 693,
+    "height": 339,
+    "chapter": "4",
+    "figureCode": "Hình 4.13",
+    "caption": "Minh họa khử cực sớm (EAD) và khử cực muộn (DAD) trên điện thế hoạt động cơ tim",
+    "page": 84,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_070.jpg",
+    "width": 1078,
+    "height": 517,
+    "chapter": "4",
+    "figureCode": "Hình 4.14",
+    "caption": "Đồ thị điện thế hoạt động tế bào cơ thất và các dòng ion Na+, Ca2+, K+ qua từng pha",
+    "page": 84,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_071.jpg",
+    "width": 1073,
+    "height": 984,
+    "chapter": "4",
+    "figureCode": "Hình 4.15",
+    "caption": "Cơ chế quá tải canxi nội bào và ngộ độc digoxin gây hoạt động khởi phát (EAD/DAD)",
+    "page": 85,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_072.jpg",
+    "width": 740,
+    "height": 402,
+    "chapter": "4",
+    "figureCode": "Hình 4.16",
+    "caption": "Dải băng ECG minh họa ngoại tâm thu nhĩ với sóng P đến sớm hình dạng bất thường",
+    "page": 86,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_073.jpg",
+    "width": 1100,
+    "height": 758,
+    "chapter": "4",
+    "figureCode": "Hình 4.17",
+    "caption": "Băng ECG cuồng nhĩ điển hình với sóng F hình răng cưa dẫn truyền nhĩ – thất 4:1",
+    "page": 86,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_074.jpg",
+    "width": 1100,
+    "height": 676,
+    "chapter": "4",
+    "figureCode": "Hình 4.18",
+    "caption": "So sánh ECG rung nhĩ (mất sóng P, khoảng R–R hoàn toàn không đều) và nhịp nhanh kịch phát trên thất (PSVT)",
+    "page": 87,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_075.jpg",
+    "width": 503,
+    "height": 354,
+    "chapter": "4",
+    "figureCode": "Hình 4.19",
+    "caption": "Dải băng ECG nhịp nhanh đều phức hợp hẹp (PSVT) trên giấy lưới điện tâm đồ",
+    "page": 87,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_076.jpg",
+    "width": 1100,
+    "height": 739,
+    "chapter": "4",
+    "figureCode": "Hình 4.20",
+    "caption": "Dải băng ECG nhịp nhanh thất đa dạng hình xoắn đỉnh (torsades de pointes) thay đổi biên độ QRS quanh đường đẳng điện",
+    "page": 89,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_077.jpg",
+    "width": 794,
+    "height": 1100,
+    "chapter": "4",
+    "figureCode": "Hình 4.21",
+    "caption": "Bảng so sánh và băng ECG minh họa block nhĩ – thất độ 1, độ 2 Mobitz I/II và độ 3",
+    "page": 91,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_078.jpg",
+    "width": 1022,
+    "height": 442,
+    "chapter": "4",
+    "figureCode": "Hình 4.22",
+    "caption": "Sơ đồ hình thái phức hợp QRS ở chuyển đạo V1 và V6 để phân biệt block nhánh phải (RBBB) và block nhánh trái (LBBB)",
+    "page": 92,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_079.jpg",
+    "width": 800,
+    "height": 965,
+    "chapter": "4",
+    "figureCode": "Hình 4.23",
+    "caption": "Phân loại nhóm thuốc chống loạn nhịp Vaughan Williams (nhóm I–IV) tác động trên điện thế hoạt động",
+    "page": 93,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_080.jpg",
+    "width": 399,
+    "height": 360,
+    "chapter": "4",
+    "figureCode": "Hình 4.24",
+    "caption": "Đồ thị kéo dài tái cực thất do thuốc chẹn kênh kali (kéo dài khoảng QT)",
+    "page": 94,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_081.jpg",
+    "width": 760,
+    "height": 446,
+    "chapter": "4",
+    "figureCode": "Hình 4.25",
+    "caption": "Sơ đồ cơ chế tác dụng điều trị và độc tính của digoxin trên nút nhĩ – thất và bơm Na+/K+-ATPase",
+    "page": 95,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_082.jpg",
+    "width": 851,
+    "height": 530,
+    "chapter": "4",
+    "figureCode": "Hình 4.26",
+    "caption": "Bản ghi ECG 12 chuyển đạo ca bệnh 1: nhịp xoang bình thường đều, P đi trước mỗi QRS tỷ lệ 1:1",
+    "page": 97,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_083.jpg",
+    "width": 856,
+    "height": 573,
+    "chapter": "4",
+    "figureCode": "Hình 4.27",
+    "caption": "Bản ghi ECG 12 chuyển đạo ca bệnh 2: nhịp nhanh xoang đều tần số >100 lần/phút, P–QRS 1:1",
+    "page": 97,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_084.jpg",
+    "width": 835,
+    "height": 566,
+    "chapter": "4",
+    "figureCode": "Hình 4.28",
+    "caption": "Bản ghi ECG 12 chuyển đạo ca bệnh 3: sóng dao động hỗn loạn vô tổ chức không có QRS rõ ràng",
+    "page": 98,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_085.jpg",
+    "width": 802,
+    "height": 540,
+    "chapter": "4",
+    "figureCode": "Hình 4.29",
+    "caption": "Bản ghi ECG 12 chuyển đạo ca bệnh 4: phân ly hoàn toàn sóng P và phức hợp QRS chậm độc lập",
+    "page": 98,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_086.jpg",
+    "width": 906,
+    "height": 1100,
+    "chapter": "4",
+    "figureCode": "Hình 4.30",
+    "caption": "Sơ đồ cơ chế phì đại đồng tâm (quá tải áp lực) và phì đại lệch tâm (quá tải thể tích) của tâm thất",
+    "page": 100,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_087.jpg",
+    "width": 1100,
+    "height": 617,
+    "chapter": "4",
+    "figureCode": "Hình 4.31",
+    "caption": "Sơ đồ hoạt hóa hệ renin–angiotensin–aldosterone (RAAS) trong suy tim mạn tính",
+    "page": 101,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_088.jpg",
+    "width": 1074,
+    "height": 701,
+    "chapter": "4",
+    "figureCode": "Hình 4.32",
+    "caption": "Sơ đồ hậu quả huyết động và biểu hiện lâm sàng của suy tim phải so với suy tim trái",
+    "page": 102,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_089.jpg",
+    "width": 797,
+    "height": 440,
+    "chapter": "4",
+    "figureCode": "Hình 4.33",
+    "caption": "Minh họa sự thoát dịch từ mao mạch phổi vào mô kẽ và phế nang gây phù phổi cấp",
+    "page": 104,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_090.jpg",
+    "width": 980,
+    "height": 962,
+    "chapter": "4",
+    "figureCode": "Hình 4.34",
+    "caption": "X-quang ngực thẳng minh họa ứ huyết phổi, mờ lan tỏa hai rốn phổi và bóng tim to",
+    "page": 105,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_091.jpg",
+    "width": 798,
+    "height": 631,
+    "chapter": "4",
+    "figureCode": "Hình 4.35",
+    "caption": "Sơ đồ hình thành huyết khối tĩnh mạch sâu chi dưới và nguy cơ vỡ trôi thành thuyên tắc phổi",
+    "page": 106,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_092.jpg",
+    "width": 578,
+    "height": 916,
+    "chapter": "4",
+    "figureCode": "Hình 4.36",
+    "caption": "Ảnh lâm sàng so sánh hai cẳng chân với chân phải sưng phù rõ và da căng bóng",
+    "page": 107,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_093.jpg",
+    "width": 789,
+    "height": 592,
+    "chapter": "4",
+    "figureCode": "Hình 4.37",
+    "caption": "Sơ đồ tắc nghẽn một nhánh động mạch phổi do cục huyết khối di chuyển từ hệ tĩnh mạch sâu",
+    "page": 108,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_094.jpg",
+    "width": 987,
+    "height": 756,
+    "chapter": "4",
+    "figureCode": "Hình 4.38",
+    "caption": "CT mạch máu phổi có cản quang (CTPA) ghi nhận khuyết thuốc cản quang trong động mạch phổi chính trái (mũi tên đỏ)",
+    "page": 109,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_095.jpg",
+    "width": 659,
+    "height": 530,
+    "chapter": "4",
+    "figureCode": "Hình 4.39",
+    "caption": "Sơ đồ tích tụ dịch trong khoang màng ngoài tim chèn ép các buồng tim làm giảm đổ đầy thất",
+    "page": 110,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_096.jpg",
+    "width": 1017,
+    "height": 347,
+    "chapter": "4",
+    "figureCode": "Hình 4.40",
+    "caption": "Phân loại các dạng phình động mạch (hình túi, hình thoi, giả phình) và bóc tách động mạch chủ",
+    "page": 111,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_097.jpg",
+    "width": 893,
+    "height": 913,
+    "chapter": "4",
+    "figureCode": "Hình 4.41",
+    "caption": "Minh họa giải phẫu phình động mạch chủ ngực và phình động mạch chủ bụng",
+    "page": 113,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_098.jpg",
+    "width": 613,
+    "height": 462,
+    "chapter": "4",
+    "figureCode": "Hình 4.42",
+    "caption": "Phân loại Stanford bóc tách động mạch chủ: típ A (liên quan động mạch chủ lên) và típ B (động mạch chủ xuống)",
+    "page": 114,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_099.jpg",
+    "width": 610,
+    "height": 1100,
+    "chapter": "4",
+    "figureCode": "Hình 4.43",
+    "caption": "Giải phẫu hệ thống động mạch vành cấp máu cơ tim (mặt trước và mặt sau)",
+    "page": 115,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_100.jpg",
+    "width": 867,
+    "height": 717,
+    "chapter": "4",
+    "figureCode": "Hình 4.44",
+    "caption": "Tiến triển vùng thiếu máu – hoại tử cơ tim theo thời gian (0h, 2h, 24h) và biến đổi sóng ST–T tương ứng",
+    "page": 116,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_101.jpg",
+    "width": 270,
+    "height": 357,
+    "chapter": "4",
+    "figureCode": "Hình 4.45",
+    "caption": "Minh họa vị trí cục huyết khối bít tắc động mạch vành gây hoại tử vùng cơ tim phía xa",
+    "page": 118,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_102.jpg",
+    "width": 1013,
+    "height": 589,
+    "chapter": "4",
+    "figureCode": "Hình 4.46",
+    "caption": "Sơ đồ các vùng nhồi máu cơ tim xuyên thành và dưới nội tâm mạc tương ứng nhánh vành bị tắc",
+    "page": 118,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_103.jpg",
+    "width": 978,
+    "height": 625,
+    "chapter": "4",
+    "figureCode": "Hình 4.47",
+    "caption": "Minh họa thủ thuật nong mạch vành bằng bóng và đặt giá đỡ (stent) tái thông dòng chảy",
+    "page": 120,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_104.jpg",
+    "width": 1065,
+    "height": 492,
+    "chapter": "5",
+    "figureCode": "Hình 5.1",
+    "caption": "So sánh mặt cắt đường thở bình thường, đường thở hen mạn và trong cơn hen phế quản cấp",
+    "page": 124,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_105.jpg",
+    "width": 921,
+    "height": 822,
+    "chapter": "5",
+    "figureCode": "Hình 5.2",
+    "caption": "Hình ảnh giải phẫu co thắt cơ trơn, phù nề niêm mạc và tăng tiết dịch nhầy phế quản ở bệnh nhân hen",
+    "page": 125,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_106.jpg",
+    "width": 1082,
+    "height": 1069,
+    "chapter": "5",
+    "figureCode": "Hình 5.3",
+    "caption": "Cơ chế miễn dịch qua trung gian Th2, IgE, bạch cầu ái toan và mast cell trong viêm đường thở hen",
+    "page": 127,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_107.jpg",
+    "width": 420,
+    "height": 434,
+    "chapter": "5",
+    "figureCode": "Hình 5.4",
+    "caption": "Đường cong lưu lượng – thể tích phế dung ký trước và sau test giãn phế quản ở bệnh nhân hen",
+    "page": 128,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_108.jpg",
+    "width": 1094,
+    "height": 637,
+    "chapter": "5",
+    "figureCode": "Hình 5.5",
+    "caption": "Sơ đồ cơ chế tác dụng của các nhóm thuốc điều trị hen (SABA, corticoid, kháng leukotriene, kháng cholinergic)",
+    "page": 130,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_109.jpg",
+    "width": 1100,
+    "height": 746,
+    "chapter": "5",
+    "figureCode": "Hình 5.6",
+    "caption": "Bảng so sánh đặc điểm lâm sàng, tế bào viêm và đáp ứng điều trị giữa hen phế quản và COPD",
+    "page": 132,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_110.jpg",
+    "width": 952,
+    "height": 680,
+    "chapter": "5",
+    "figureCode": "Hình 5.7",
+    "caption": "Sơ đồ vị trí phù nề hạ thanh môn trong viêm thanh – khí – phế quản cấp (croup) ở trẻ nhỏ",
+    "page": 133,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_111.jpg",
+    "width": 798,
+    "height": 601,
+    "chapter": "5",
+    "figureCode": "Hình 5.8",
+    "caption": "Ảnh nội soi thanh quản cho thấy nắp thanh môn sưng phồng đỏ rực dạng quả anh đào",
+    "page": 134,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_112.jpg",
+    "width": 862,
+    "height": 716,
+    "chapter": "5",
+    "figureCode": "Hình 5.9",
+    "caption": "Minh họa đường thở viêm phù nề tăng tiết nhầy trong viêm phế quản cấp so với phế quản bình thường",
+    "page": 135,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_113.jpg",
+    "width": 919,
+    "height": 860,
+    "chapter": "5",
+    "figureCode": "Hình 5.10",
+    "caption": "Sơ đồ cắt ngang phế quản bị hẹp do dày thành và nút nhầy trong viêm phế quản",
+    "page": 136,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_114.jpg",
+    "width": 983,
+    "height": 815,
+    "chapter": "5",
+    "figureCode": "Hình 5.11",
+    "caption": "So sánh phế nang bình thường thông thoáng và phế nang lấp đầy dịch tiết viêm trong viêm phổi",
+    "page": 138,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_115.jpg",
+    "width": 932,
+    "height": 743,
+    "chapter": "5",
+    "figureCode": "Hình 5.12",
+    "caption": "X-quang ngực thẳng cho thấy đám mờ đông đặc vùng đáy – giữa phổi phải",
+    "page": 139,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_116.jpg",
+    "width": 936,
+    "height": 860,
+    "chapter": "5",
+    "figureCode": "Hình 5.13",
+    "caption": "X-quang ngực thẳng ghi nhận thâm nhiễm rải rác mô kẽ và phế nang hai phế trường",
+    "page": 140,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_117.jpg",
+    "width": 561,
+    "height": 601,
+    "chapter": "5",
+    "figureCode": "Hình 5.14",
+    "caption": "Sơ đồ phân bố tổn thương ổ viêm rời rạc quanh tiểu phế quản điển hình của viêm phế quản – phổi",
+    "page": 141,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_118.jpg",
+    "width": 1099,
+    "height": 465,
+    "chapter": "5",
+    "figureCode": "Hình 5.15",
+    "caption": "X-quang ngực thẳng và nghiêng minh họa đám mờ đông đặc thùy rõ kèm dấu hiệu khí phế quản đồ",
+    "page": 142,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_119.jpg",
+    "width": 642,
+    "height": 429,
+    "chapter": "5",
+    "figureCode": "Hình 5.16",
+    "caption": "CT ngực độ phân giải cao (HRCT) cho thấy hình ảnh kính mờ và tổn thương mô kẽ lan tỏa hai bên",
+    "page": 142,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_120.jpg",
+    "width": 829,
+    "height": 663,
+    "chapter": "5",
+    "figureCode": "Hình 5.17",
+    "caption": "Sơ đồ tắc nghẽn lòng tiểu phế quản nhỏ do phù nề thành và tiết nhầy ở trẻ nhỏ",
+    "page": 143,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_121.jpg",
+    "width": 872,
+    "height": 686,
+    "chapter": "5",
+    "figureCode": "Hình 5.18",
+    "caption": "X-quang ngực trẻ nhỏ minh họa phổi ứ khí, xương sườn nằm ngang và thâm nhiễm quanh rốn phổi",
+    "page": 144,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_122.jpg",
+    "width": 986,
+    "height": 574,
+    "chapter": "5",
+    "figureCode": "Hình 5.19",
+    "caption": "Sơ đồ các dấu hiệu lâm sàng và biện pháp hỗ trợ điều trị trẻ mắc viêm tiểu phế quản cấp",
+    "page": 144,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_123.jpg",
+    "width": 514,
+    "height": 466,
+    "chapter": "5",
+    "figureCode": "Hình 5.20",
+    "caption": "X-quang ngực thẳng cho thấy tổn thương mờ lan tỏa hai phế trường ở bệnh nhân nhiễm virus đường hô hấp cấp nặng",
+    "page": 145,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_124.jpg",
+    "width": 951,
+    "height": 696,
+    "chapter": "5",
+    "figureCode": "Hình 5.21",
+    "caption": "So sánh hai kiểu hình COPD: viêm phế quản mạn tính (blue bloater) và khí phế thủng (pink puffer)",
+    "page": 146,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_125.jpg",
+    "width": 802,
+    "height": 1100,
+    "chapter": "5",
+    "figureCode": "Hình 5.22",
+    "caption": "Minh họa thay đổi cấu trúc phế nang và kiểu hình bệnh nhân trong COPD",
+    "page": 147,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_126.jpg",
+    "width": 844,
+    "height": 812,
+    "chapter": "5",
+    "figureCode": "Hình 5.23",
+    "caption": "Mặt cắt đường thở minh họa tăng tiết chất nhầy đặc và xơ dày thành ở viêm phế quản mạn",
+    "page": 149,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_127.jpg",
+    "width": 736,
+    "height": 501,
+    "chapter": "5",
+    "figureCode": "Hình 5.24",
+    "caption": "Ảnh đại thể mô phổi khí phế thủng với nhiều bóng khí lớn do phá hủy vách phế nang",
+    "page": 150,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_128.jpg",
+    "width": 791,
+    "height": 760,
+    "chapter": "5",
+    "figureCode": "Hình 5.25",
+    "caption": "Sơ đồ giảm diện tích trao đổi khí và hiện tượng bẫy khí tại phế nang trong khí phế thủng",
+    "page": 151,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_129.jpg",
+    "width": 1100,
+    "height": 780,
+    "chapter": "5",
+    "figureCode": "Hình 5.26",
+    "caption": "Lưu đồ phiên giải kết quả đo chức năng hô hấp (hội chứng tắc nghẽn, hạn chế, hỗn hợp và DLCO)",
+    "page": 151,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_130.jpg",
+    "width": 615,
+    "height": 615,
+    "chapter": "5",
+    "figureCode": "Hình 5.27",
+    "caption": "Sơ đồ tràn khí khoang màng phổi gây xẹp nhu mô phổi cùng bên so với phổi bình thường",
+    "page": 152,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_131.jpg",
+    "width": 1019,
+    "height": 555,
+    "chapter": "5",
+    "figureCode": "Hình 5.28",
+    "caption": "X-quang định vị và CT ngực minh họa tràn khí màng phổi lượng lớn bên phải làm xẹp nhu mô phổi phải",
+    "page": 153,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_132.jpg",
+    "width": 976,
+    "height": 524,
+    "chapter": "5",
+    "figureCode": "Hình 5.29",
+    "caption": "Bảng tương quan giữa áp suất riêng phần oxy máu động mạch (PaO2), độ bão hòa SpO2 và triệu chứng lâm sàng",
+    "page": 155,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_133.jpg",
+    "width": 823,
+    "height": 459,
+    "chapter": "5",
+    "figureCode": "Hình 5.30",
+    "caption": "X-quang ngực so sánh hình ảnh phổi sung huyết trước điều trị và cải thiện rõ rệt sau điều trị",
+    "page": 158,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_134.jpg",
+    "width": 1006,
+    "height": 1100,
+    "chapter": "5",
+    "figureCode": "Hình 5.31",
+    "caption": "X-quang ngực thẳng bình thường có chú thích các mốc giải phẫu trung thất, bóng tim và vòm hoành",
+    "page": 160,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_135.jpg",
+    "width": 1048,
+    "height": 497,
+    "chapter": "5",
+    "figureCode": "Hình 5.32",
+    "caption": "Hướng dẫn từng bước kỹ thuật đo chọn cỡ và đặt canuyn miệng – hầu (Guedel)",
+    "page": 161,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_136.jpg",
+    "width": 554,
+    "height": 468,
+    "chapter": "5",
+    "figureCode": "Hình 5.33",
+    "caption": "Minh họa kỹ thuật đặt canuyn mũi – hầu đúng trục dọc sàn mũi",
+    "page": 161,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_137.jpg",
+    "width": 646,
+    "height": 1100,
+    "chapter": "5",
+    "figureCode": "Hình 5.34",
+    "caption": "Các bước đặt nội khí quản (ngửa đầu nâng cằm, bộc lộ thanh môn bằng đèn soi và đưa ống qua dây thanh)",
+    "page": 162,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_138.jpg",
+    "width": 894,
+    "height": 1078,
+    "chapter": "5",
+    "figureCode": "Hình 5.35",
+    "caption": "Ảnh minh họa bệnh nhân thở oxy bằng gọng kính mũi hai bên (nasal prongs)",
+    "page": 163,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_139.jpg",
+    "width": 393,
+    "height": 343,
+    "chapter": "5",
+    "figureCode": "Hình 5.36",
+    "caption": "Mặt nạ oxy đơn giản (Simple Face Mask) kèm dây dẫn khí",
+    "page": 164,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_140.jpg",
+    "width": 547,
+    "height": 368,
+    "chapter": "5",
+    "figureCode": "Hình 5.37",
+    "caption": "Bệnh nhân sử dụng mặt nạ khí dung phun sương thuốc giãn phế quản",
+    "page": 164,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_141.jpg",
+    "width": 442,
+    "height": 427,
+    "chapter": "5",
+    "figureCode": "Hình 5.38",
+    "caption": "Cấu tạo mặt nạ oxy có túi dự trữ không thở lại (Non-rebreather mask) với van một chiều",
+    "page": 165,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_142.jpg",
+    "width": 715,
+    "height": 537,
+    "chapter": "5",
+    "figureCode": "Hình 5.39",
+    "caption": "Bóng giúp thở có mặt nạ (Bag-Valve-Mask / Ambu) dùng thông khí cấp cứu",
+    "page": 165,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_143.jpg",
+    "width": 1100,
+    "height": 914,
+    "chapter": "5",
+    "figureCode": "Hình 5.40",
+    "caption": "Lưu đồ mục tiêu SpO2 và lựa chọn dụng cụ thở oxy theo nguy cơ suy hô hấp tăng CO2 (tuýp 2)",
+    "page": 166,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_144.jpg",
+    "width": 1076,
+    "height": 912,
+    "chapter": "6",
+    "figureCode": "Hình 6.1",
+    "caption": "Bản đồ phân khu các nguyên nhân đau bụng cấp theo 4 góc phần tư và đau lan tỏa",
+    "page": 173,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_145.jpg",
+    "width": 1028,
+    "height": 413,
+    "chapter": "6",
+    "figureCode": "Hình 6.2",
+    "caption": "Ảnh nội soi dạ dày tá tràng minh họa tình trạng xung huyết viêm trợt lan tỏa niêm mạc dạ dày",
+    "page": 174,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_146.jpg",
+    "width": 681,
+    "height": 511,
+    "chapter": "6",
+    "figureCode": "Hình 6.3",
+    "caption": "Ảnh nội soi dạ dày ghi nhận ổ loét sâu bờ rõ có điểm đáy đen nguy cơ xuất huyết",
+    "page": 175,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_147.jpg",
+    "width": 693,
+    "height": 419,
+    "chapter": "6",
+    "figureCode": "Hình 6.4",
+    "caption": "Sơ đồ vị trí giải phẫu ổ loét dạ dày tại niêm mạc hang vị – bờ cong nhỏ",
+    "page": 175,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_148.jpg",
+    "width": 1100,
+    "height": 667,
+    "chapter": "6",
+    "figureCode": "Hình 6.5",
+    "caption": "X-quang ngực thẳng tư thế đứng cho thấy liềm hơi tự do dưới vòm hoành hai bên (mũi tên đen) và ảnh phẫu thuật",
+    "page": 176,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_149.jpg",
+    "width": 1057,
+    "height": 1100,
+    "chapter": "6",
+    "figureCode": "Hình 6.6",
+    "caption": "Ảnh lâm sàng dấu hiệu bầm tím hông lưng (Grey Turner) và quanh rốn (Cullen) trong viêm tụy xuất huyết nặng",
+    "page": 177,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_150.jpg",
+    "width": 891,
+    "height": 596,
+    "chapter": "6",
+    "figureCode": "Hình 6.7",
+    "caption": "Sơ đồ tổng hợp các nguyên nhân thường gặp của viêm tụy mạn tính (rượu, sỏi, di truyền, tự miễn)",
+    "page": 179,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_151.jpg",
+    "width": 563,
+    "height": 624,
+    "chapter": "6",
+    "figureCode": "Hình 6.8",
+    "caption": "Sơ đồ sỏi túi mật gây tắc nghẽn cổ túi mật hoặc ống mật chủ dẫn đến viêm cấp",
+    "page": 180,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_152.jpg",
+    "width": 995,
+    "height": 1100,
+    "chapter": "6",
+    "figureCode": "Hình 6.9",
+    "caption": "Sơ đồ cơ chế hình thành sỏi mật và hình ảnh đại thể ba loại sỏi (sỏi hỗn hợp, sắc tố, cholesterol)",
+    "page": 181,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_153.jpg",
+    "width": 707,
+    "height": 829,
+    "chapter": "6",
+    "figureCode": "Hình 6.10",
+    "caption": "Tiến triển bệnh gan do rượu từ gan nhiễm mỡ sang viêm gan rượu và xơ gan kèm ảnh đại thể gan",
+    "page": 183,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_154.jpg",
+    "width": 1058,
+    "height": 777,
+    "chapter": "6",
+    "figureCode": "Hình 6.11",
+    "caption": "Sơ đồ chuyển hóa paracetamol qua gan và con đường tạo chất chuyển hóa độc NAPQI khi quá liều",
+    "page": 184,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_155.jpg",
+    "width": 973,
+    "height": 1100,
+    "chapter": "6",
+    "figureCode": "Hình 6.12",
+    "caption": "Ảnh đại thể gan teo nhỏ, hoại tử lan tỏa vàng nhạt ở bệnh nhân suy gan cấp tính",
+    "page": 185,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_156.jpg",
+    "width": 465,
+    "height": 616,
+    "chapter": "6",
+    "figureCode": "Hình 6.13",
+    "caption": "Ảnh trong mổ minh họa túi thừa Meckel tại bờ tự do đoạn cuối hồi tràng",
+    "page": 186,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_157.jpg",
+    "width": 778,
+    "height": 981,
+    "chapter": "6",
+    "figureCode": "Hình 6.14",
+    "caption": "Sơ đồ vị trí giải phẫu túi thừa Meckel tại đoạn cuối hồi tràng",
+    "page": 187,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_158.jpg",
+    "width": 1100,
+    "height": 994,
+    "chapter": "6",
+    "figureCode": "Hình 6.15",
+    "caption": "Sơ đồ các nguyên nhân thường gặp gây tắc ruột non và tắc ruột già",
+    "page": 188,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_159.jpg",
+    "width": 563,
+    "height": 699,
+    "chapter": "6",
+    "figureCode": "Hình 6.16",
+    "caption": "X-quang bụng đứng không chuẩn bị cho thấy nhiều quai ruột giãn và mức nước – hơi bậc thang",
+    "page": 189,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_160.jpg",
+    "width": 779,
+    "height": 577,
+    "chapter": "6",
+    "figureCode": "Hình 6.17",
+    "caption": "Ảnh nội soi đại tràng cho thấy nhiều lỗ túi thừa tại thành đại tràng",
+    "page": 190,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_161.jpg",
+    "width": 1051,
+    "height": 720,
+    "chapter": "6",
+    "figureCode": "Hình 6.18",
+    "caption": "Sơ đồ bệnh lý túi thừa đại tràng và biến chứng viêm túi thừa cấp vùng đại tràng xích-ma",
+    "page": 191,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_162.jpg",
+    "width": 947,
+    "height": 608,
+    "chapter": "6",
+    "figureCode": "Hình 6.19",
+    "caption": "Minh họa vị trí giải phẫu ruột thừa viêm cấp gây đau khu trú hố chậu phải",
+    "page": 192,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_163.jpg",
+    "width": 953,
+    "height": 952,
+    "chapter": "6",
+    "figureCode": "Hình 6.20",
+    "caption": "Minh họa kỹ thuật phẫu thuật cắt ruột thừa nội soi qua ba lỗ trocar nhỏ",
+    "page": 193,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_164.jpg",
+    "width": 617,
+    "height": 496,
+    "chapter": "6",
+    "figureCode": "Hình 6.21",
+    "caption": "Sơ đồ tắc nghẽn động mạch mạc treo tràng trên gây thiếu máu và nhồi máu vùng ruột non",
+    "page": 194,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_165.jpg",
+    "width": 1100,
+    "height": 913,
+    "chapter": "6",
+    "figureCode": "Hình 6.22",
+    "caption": "Sơ đồ phân loại nguyên nhân xuất huyết tiêu hóa trên và dưới dọc ống tiêu hóa",
+    "page": 196,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_166.jpg",
+    "width": 486,
+    "height": 342,
+    "chapter": "6",
+    "figureCode": "Hình 6.23",
+    "caption": "Biểu đồ tỷ lệ các nguyên nhân gây xuất huyết tiêu hóa dưới nặng cấp tính",
+    "page": 196,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_167.jpg",
+    "width": 677,
+    "height": 469,
+    "chapter": "6",
+    "figureCode": "Hình 6.24",
+    "caption": "Biểu đồ tỷ lệ các nguyên nhân gây chảy máu trực tràng mức độ nhẹ ở người trưởng thành",
+    "page": 197,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_168.jpg",
+    "width": 1024,
+    "height": 685,
+    "chapter": "6",
+    "figureCode": "Hình 6.25",
+    "caption": "Lưu đồ tiếp cận chẩn đoán và xử trí xuất huyết tiêu hóa dưới cấp tính",
+    "page": 197,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_169.jpg",
+    "width": 1096,
+    "height": 1100,
+    "chapter": "7",
+    "figureCode": "Hình 7.1",
+    "caption": "Hình ảnh X-quang theo dõi quá trình hình thành can xương và sơ đồ 4 giai đoạn liền xương",
+    "page": 203,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_170.jpg",
+    "width": 767,
+    "height": 346,
+    "chapter": "7",
+    "figureCode": "Hình 7.2",
+    "caption": "Minh họa cơ chế tái cấu trúc xương theo ứng suất nén và kéo (định luật Wolff)",
+    "page": 204,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_171.jpg",
+    "width": 584,
+    "height": 1100,
+    "chapter": "7",
+    "figureCode": "Hình 7.3",
+    "caption": "Các kiểu di lệch cơ bản của gãy xương: gập góc, chồng ngắn, di lệch sang bên và xoay",
+    "page": 205,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_172.jpg",
+    "width": 617,
+    "height": 386,
+    "chapter": "7",
+    "figureCode": "Hình 7.4",
+    "caption": "Phân vùng giải phẫu xương dài (hành xương, thân xương, đầu xương) để mô tả chính xác vị trí gãy trên X-quang",
+    "page": 206,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_173.jpg",
+    "width": 601,
+    "height": 577,
+    "chapter": "7",
+    "figureCode": "Hình 7.5",
+    "caption": "So sánh gãy xương kín (đơn giản) và gãy xương hở (phức tạp, đầu xương xuyên rách da)",
+    "page": 206,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_174.jpg",
+    "width": 1038,
+    "height": 473,
+    "chapter": "7",
+    "figureCode": "Hình 7.6",
+    "caption": "Phân loại hình thái đường gãy xương: ngang, chéo, xoắn, cành tươi và gãy nhiều mảnh",
+    "page": 207,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_175.jpg",
+    "width": 1056,
+    "height": 450,
+    "chapter": "7",
+    "figureCode": "Hình 7.7",
+    "caption": "Minh họa X-quang đánh giá di lệch xoay và gập góc thân xương dài",
+    "page": 207,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_176.jpg",
+    "width": 1060,
+    "height": 795,
+    "chapter": "7",
+    "figureCode": "Hình 7.8",
+    "caption": "Nguyên tắc chụp X-quang hai bình diện vuông góc để phát hiện biến dạng xoay ổ gãy",
+    "page": 208,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_177.jpg",
+    "width": 908,
+    "height": 373,
+    "chapter": "7",
+    "figureCode": "Hình 7.9",
+    "caption": "X-quang các tổn thương xương thường gặp: gãy đầu trên xương cánh tay và vùng cổ chân",
+    "page": 208,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_178.jpg",
+    "width": 785,
+    "height": 601,
+    "chapter": "7",
+    "figureCode": "Hình 7.10",
+    "caption": "Giải phẫu mạch máu và thần kinh quan trọng vùng nếp khuỷu tay (động mạch cánh tay và thần kinh giữa)",
+    "page": 209,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_179.jpg",
+    "width": 627,
+    "height": 466,
+    "chapter": "7",
+    "figureCode": "Hình 7.11",
+    "caption": "Đường đi của thần kinh giữa qua ống cổ tay liên quan trực tiếp đến chấn thương cổ tay",
+    "page": 209,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_180.jpg",
+    "width": 316,
+    "height": 664,
+    "chapter": "7",
+    "figureCode": "Hình 7.12",
+    "caption": "X-quang cẳng tay cho thấy gãy hai xương cẳng tay di lệch rõ ràng",
+    "page": 210,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_181.jpg",
+    "width": 905,
+    "height": 592,
+    "chapter": "7",
+    "figureCode": "Hình 7.13",
+    "caption": "X-quang đùi trước và sau phẫu thuật kết hợp xương bằng đinh nội tủy",
+    "page": 210,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_182.jpg",
+    "width": 837,
+    "height": 823,
+    "chapter": "7",
+    "figureCode": "Hình 7.14",
+    "caption": "X-quang gãy cổ xương đùi (mũi tên xanh) và sơ đồ phân loại – phương pháp phẫu thuật thay khớp/kết hợp xương",
+    "page": 211,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_183.jpg",
+    "width": 674,
+    "height": 481,
+    "chapter": "7",
+    "figureCode": "Hình 7.15",
+    "caption": "X-quang gãy vùng mắt cá chân trước và sau nắn chỉnh cố định bằng nẹp vít",
+    "page": 211,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_184.jpg",
+    "width": 742,
+    "height": 953,
+    "chapter": "7",
+    "figureCode": "Hình 7.16",
+    "caption": "Đường đi giải phẫu thần kinh nách vòng qua cổ phẫu thuật xương cánh tay có nguy cơ tổn thương khi trật khớp vai",
+    "page": 212,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_185.jpg",
+    "width": 554,
+    "height": 428,
+    "chapter": "7",
+    "figureCode": "Hình 7.17",
+    "caption": "X-quang khớp vai trái trên hai bình diện thẳng (AP) và chữ Y xương bả vai minh họa trật khớp vai ra trước chưa nắn",
+    "page": 212,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_186.jpg",
+    "width": 618,
+    "height": 534,
+    "chapter": "7",
+    "figureCode": "Hình 7.18",
+    "caption": "X-quang khớp háng thẳng phát hiện tình trạng mất tương xứng ổ cối – chỏm xương đùi (vùng khoanh tròn)",
+    "page": 213,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_187.jpg",
+    "width": 519,
+    "height": 607,
+    "chapter": "7",
+    "figureCode": "Hình 7.19",
+    "caption": "X-quang khớp gối nghiêng minh họa trật khớp gối ra trước/sau nguy cơ tổn thương động mạch khoeo",
+    "page": 213,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_188.jpg",
+    "width": 497,
+    "height": 719,
+    "chapter": "7",
+    "figureCode": "Hình 7.20",
+    "caption": "X-quang cổ chân nghiêng minh họa trật khớp cổ chân kèm gãy mắt cá sau",
+    "page": 214,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_189.jpg",
+    "width": 403,
+    "height": 481,
+    "chapter": "7",
+    "figureCode": "Hình 7.21",
+    "caption": "Minh họa trích đoạn bảng tổn thương thần kinh ngoại biên chi trên (xem đầy đủ trong Bảng 7.1)",
+    "page": 215,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_190.jpg",
+    "width": 608,
+    "height": 716,
+    "chapter": "7",
+    "figureCode": "Hình 7.22",
+    "caption": "Minh họa trích đoạn bảng tổn thương thần kinh ngoại biên chi dưới (xem đầy đủ trong Bảng 7.2)",
+    "page": 216,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_191.jpg",
+    "width": 1006,
+    "height": 437,
+    "chapter": "7",
+    "figureCode": "Hình 7.23",
+    "caption": "Hình ảnh X-quang và sơ đồ ổ nhiễm khuẩn hủy xương trong viêm xương tủy",
+    "page": 217,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_192.jpg",
+    "width": 920,
+    "height": 442,
+    "chapter": "7",
+    "figureCode": "Hình 7.24",
+    "caption": "Minh họa phá hủy sụn khớp trong viêm khớp nhiễm khuẩn và hình ảnh dịch khớp đục như mủ",
+    "page": 218,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_193.jpg",
+    "width": 872,
+    "height": 602,
+    "chapter": "7",
+    "figureCode": "Hình 7.25",
+    "caption": "Ảnh lâm sàng các hạt tophi mạn tính biến dạng ngón tay và khớp bàn – ngón cái bàn chân trong bệnh gút",
+    "page": 219,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_194.jpg",
+    "width": 1059,
+    "height": 609,
+    "chapter": "7",
+    "figureCode": "Hình 7.26",
+    "caption": "So sánh khớp bình thường và khớp lắng đọng tinh thể pyrophosphate canxi trong giả gút (CPPD)",
+    "page": 220,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_195.jpg",
+    "width": 1100,
+    "height": 1042,
+    "chapter": "8",
+    "figureCode": "Hình 8.1",
+    "caption": "Sơ đồ biểu hiện đa cơ quan do thiếu hormon tuyến giáp nặng dẫn tới hôn mê phù niêm",
+    "page": 222,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_196.jpg",
+    "width": 976,
+    "height": 746,
+    "chapter": "8",
+    "figureCode": "Hình 8.2",
+    "caption": "Phác đồ điều trị cơn bão nhiễm độc giáp theo thứ tự ưu tiên (thuốc chẹn beta, PTU/MMI, iod, hydrocortisone)",
+    "page": 223,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_197.jpg",
+    "width": 1071,
+    "height": 813,
+    "chapter": "8",
+    "figureCode": "Hình 8.3",
+    "caption": "Sơ đồ sinh lý bệnh và biểu hiện lâm sàng của hội chứng tiết ADH không thích hợp (SIADH)",
+    "page": 224,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_198.jpg",
+    "width": 1077,
+    "height": 810,
+    "chapter": "8",
+    "figureCode": "Hình 8.4",
+    "caption": "Lưu đồ nghiệm pháp Synacthen (ACTH tổng hợp) chẩn đoán phân biệt suy thượng thận nguyên phát và thứ phát",
+    "page": 225,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_199.jpg",
+    "width": 1100,
+    "height": 877,
+    "chapter": "8",
+    "figureCode": "Hình 8.5",
+    "caption": "Sơ đồ cơ chế bệnh sinh nhiễm toan ceton đái tháo đường (DKA) và hậu quả toan chuyển hóa – mất nước",
+    "page": 227,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_200.jpg",
+    "width": 1079,
+    "height": 846,
+    "chapter": "8",
+    "figureCode": "Hình 8.6",
+    "caption": "Sơ đồ sinh lý bệnh hội chứng tăng áp lực thẩm thấu máu không nhiễm ceton (HHS)",
+    "page": 228,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_201.jpg",
+    "width": 787,
+    "height": 1010,
+    "chapter": "8",
+    "figureCode": "Hình 8.7",
+    "caption": "Thang mức đường huyết và biểu hiện triệu chứng lâm sàng tăng dần khi hạ đường huyết nặng",
+    "page": 229,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_202.jpg",
+    "width": 633,
+    "height": 507,
+    "chapter": "9",
+    "figureCode": "Hình 9.1",
+    "caption": "Minh họa vùng đau hông lưng điển hình lan xuống bẹn trong cơn đau quặn thận do sỏi",
+    "page": 231,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_203.jpg",
+    "width": 732,
+    "height": 750,
+    "chapter": "9",
+    "figureCode": "Hình 9.2",
+    "caption": "Bản đồ các vùng đau nguồn gốc tiết niệu – sinh dục (đau hạ vị, vùng hông và lan bẹn)",
+    "page": 231,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_204.jpg",
+    "width": 1004,
+    "height": 1060,
+    "chapter": "9",
+    "figureCode": "Hình 9.3",
+    "caption": "Phân loại nguyên nhân tổn thương thận cấp (AKI) theo ba nhóm: trước thận, tại thận và sau thận",
+    "page": 232,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_205.jpg",
+    "width": 730,
+    "height": 920,
+    "chapter": "9",
+    "figureCode": "Hình 9.4",
+    "caption": "Sơ đồ tác động toàn thân của tổn thương thận cấp lên các hệ cơ quan (tim, phổi, não, gan, tiêu hóa)",
+    "page": 234,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_206.jpg",
+    "width": 1069,
+    "height": 605,
+    "chapter": "9",
+    "figureCode": "Hình 9.5",
+    "caption": "Phân loại nguyên nhân nguyên phát và thứ phát của hội chứng thận hư",
+    "page": 235,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_207.jpg",
+    "width": 1100,
+    "height": 827,
+    "chapter": "9",
+    "figureCode": "Hình 9.6",
+    "caption": "Sơ đồ sinh lý bệnh phù, tiểu đạm nặng và biến chứng huyết khối trong hội chứng thận hư",
+    "page": 237,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_208.jpg",
+    "width": 1070,
+    "height": 606,
+    "chapter": "9",
+    "figureCode": "Hình 9.7",
+    "caption": "So sánh mô học tổn thương hoại tử ống thận cấp (ATN) do thiếu máu cục bộ và do độc chất",
+    "page": 239,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_209.jpg",
+    "width": 1094,
+    "height": 776,
+    "chapter": "9",
+    "figureCode": "Hình 9.8",
+    "caption": "Cơ chế nhiễm khuẩn ngược dòng từ niệu đạo – bàng quang lên đài bể thận gây viêm thận – bể thận cấp",
+    "page": 240,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_210.jpg",
+    "width": 564,
+    "height": 565,
+    "chapter": "9",
+    "figureCode": "Hình 9.9",
+    "caption": "Sơ đồ các vị trí tắc nghẽn đường tiết niệu trên và dưới dẫn tới ứ nước thận",
+    "page": 241,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_211.jpg",
+    "width": 622,
+    "height": 468,
+    "chapter": "9",
+    "figureCode": "Hình 9.10",
+    "caption": "Hình ảnh thực tế các loại sỏi thận và sỏi san hô kích thước lớn đo trên thước cm",
+    "page": 242,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_212.jpg",
+    "width": 833,
+    "height": 496,
+    "chapter": "9",
+    "figureCode": "Hình 9.11",
+    "caption": "X-quang hệ tiết niệu không chuẩn bị (KUB) minh họa sỏi cản quang (trái) và sỏi san hô kích thước lớn (phải)",
+    "page": 243,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_213.jpg",
+    "width": 1050,
+    "height": 355,
+    "chapter": "9",
+    "figureCode": "Hình 9.12",
+    "caption": "Bốn loại ống thông tiểu thường dùng từ trái sang phải: Foley, Silastic, Robinson và Coudé",
+    "page": 244,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_214.jpg",
+    "width": 1025,
+    "height": 793,
+    "chapter": "11",
+    "figureCode": "Hình 11.1",
+    "caption": "Sơ đồ các vị trí lạc nội mạc tử cung trong khung chậu (buồng trứng, vòi tử cung, phúc mạc)",
+    "page": 250,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_215.jpg",
+    "width": 1100,
+    "height": 935,
+    "chapter": "11",
+    "figureCode": "Hình 11.2",
+    "caption": "Minh họa biến chứng sẹo dính vòi tử cung và khối áp xe phần phụ trong viêm vùng chậu (PID)",
+    "page": 252,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_216.jpg",
+    "width": 942,
+    "height": 712,
+    "chapter": "11",
+    "figureCode": "Hình 11.3",
+    "caption": "Tiêu chuẩn chẩn đoán chính và phụ của viêm vùng chậu cấp kèm dấu hiệu lắc cổ tử cung đau (chandelier sign)",
+    "page": 253,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_217.jpg",
+    "width": 1047,
+    "height": 671,
+    "chapter": "11",
+    "figureCode": "Hình 11.4",
+    "caption": "Ảnh lâm sàng vùng vú sưng nóng đỏ khu trú điển hình của viêm vú cấp trong thời kỳ cho con bú",
+    "page": 255,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_218.jpg",
+    "width": 622,
+    "height": 417,
+    "chapter": "12",
+    "figureCode": "Hình 12.1",
+    "caption": "Ảnh lâm sàng vùng bìu sưng nề đỏ căng bóng cấp tính một bên cần loại trừ xoắn tinh hoàn",
+    "page": 257,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_219.jpg",
+    "width": 1100,
+    "height": 627,
+    "chapter": "12",
+    "figureCode": "Hình 12.2",
+    "caption": "Sơ đồ cơ chế xoắn thừng tinh gây ứ huyết tĩnh mạch, thiếu máu và hoại tử xuất huyết tinh hoàn",
+    "page": 258,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_220.jpg",
+    "width": 1025,
+    "height": 1081,
+    "chapter": "12",
+    "figureCode": "Hình 12.3",
+    "caption": "Lưu đồ tiếp cận chẩn đoán và điều trị viêm tuyến tiền liệt cấp tính và mạn tính",
+    "page": 259,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_221.jpg",
+    "width": 1091,
+    "height": 626,
+    "chapter": "13",
+    "figureCode": "Hình 13.1",
+    "caption": "Sơ đồ so sánh thai làm tổ bình thường trong buồng tử cung và các vị trí thai ngoài tử cung",
+    "page": 262,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_222.jpg",
+    "width": 983,
+    "height": 728,
+    "chapter": "13",
+    "figureCode": "Hình 13.2",
+    "caption": "Ảnh nội soi ổ bụng phát hiện khối thai ngoài tử cung làm vòi tử cung ở phía trái khung hình nội soi (tức bên phải bệnh nhân) giãn phồng tím sẫm",
+    "page": 262,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_223.jpg",
+    "width": 615,
+    "height": 569,
+    "chapter": "13",
+    "figureCode": "Hình 13.3",
+    "caption": "Mẫu bệnh phẩm đại thể buồng tử cung chứa đầy nang nước dạng chùm nho (thai trứng toàn phần)",
+    "page": 264,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_224.jpg",
+    "width": 1015,
+    "height": 656,
+    "chapter": "13",
+    "figureCode": "Hình 13.4",
+    "caption": "Hình ảnh siêu âm và đại thể đặc trưng của thai trứng với hình ảnh bão tuyết trên siêu âm",
+    "page": 264,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_225.jpg",
+    "width": 641,
+    "height": 709,
+    "chapter": "13",
+    "figureCode": "Hình 13.5",
+    "caption": "Mẫu bệnh phẩm đại thể khối u nguyên bào nuôi (choriocarcinoma) xuất huyết hoại tử xâm lấn thành tử cung",
+    "page": 265,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_226.jpg",
+    "width": 539,
+    "height": 668,
+    "chapter": "13",
+    "figureCode": "Hình 13.6",
+    "caption": "Cơ chế nhiễm khuẩn ngược dòng từ âm đạo qua cổ tử cung gây viêm màng ối (chorioamnionitis)",
+    "page": 266,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_227.jpg",
+    "width": 900,
+    "height": 475,
+    "chapter": "14",
+    "figureCode": "Hình 14.1",
+    "caption": "Sơ đồ theo dõi tần số thở và đánh giá đường thở ở bệnh nhi cấp cứu theo nhóm tuổi",
+    "page": 273,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_228.jpg",
+    "width": 899,
+    "height": 475,
+    "chapter": "14",
+    "figureCode": "Hình 14.2",
+    "caption": "Bảng giới hạn nhịp tim và huyết áp bình thường ở trẻ em theo nhóm tuổi trong đánh giá tuần hoàn",
+    "page": 273,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_229.jpg",
+    "width": 681,
+    "height": 243,
+    "chapter": "14",
+    "figureCode": "Hình 14.3",
+    "caption": "So sánh X-quang ngực thẳng ở người lớn (trái) và trẻ nhỏ (phải): xương sườn nằm ngang, bóng tuyến ức rộng và bóng hơi dạ dày rõ hơn",
+    "page": 274,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_230.jpg",
+    "width": 905,
+    "height": 271,
+    "chapter": "15",
+    "figureCode": "Hình 15.1",
+    "caption": "Biểu đồ minh họa lại phân bố dịch tinh thể và dịch keo giữa các khoang cơ thể trong hồi sức dịch",
+    "page": 276,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  },
+  {
+    "file": "fig_231.jpg",
+    "width": 782,
+    "height": 462,
+    "chapter": "17",
+    "figureCode": "Hình 17.1",
+    "caption": "Bảng điểm SAD PERSONS đánh giá nguy cơ tự sát theo 10 yếu tố lâm sàng",
+    "page": 287,
+    "source": "Ghi chú Y học Cấp cứu (Emergency Medicine Notes, Ấn bản 4)."
+  }
+]
