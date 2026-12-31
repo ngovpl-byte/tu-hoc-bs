@@ -1,0 +1,524 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "width": 408,
+    "height": 543,
+    "chapter": "1",
+    "figureCode": "Hình 1.1",
+    "caption": "Sẹo lấy tĩnh mạch hiển ở chân trong phẫu thuật bắc cầu động mạch vành (CABG).",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_002.jpg",
+    "width": 408,
+    "height": 543,
+    "chapter": "1",
+    "figureCode": "Hình 1.2",
+    "caption": "Sẹo mở xương ức đường giữa sau phẫu thuật bắc cầu động mạch vành (CABG).",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_003.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "1",
+    "figureCode": "Hình 1.3",
+    "caption": "Ban vàng mí mắt (Xanthelasma) gợi ý rối loạn lipid máu.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_004.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "1",
+    "figureCode": "Hình 1.4",
+    "caption": "Vòng cung giác mạc (Corneal arcus / Arcus senilis).",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_005.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "1",
+    "figureCode": "Hình 1.5",
+    "caption": "Sẹo và khối dưới da vùng dưới đòn phải do đặt máy tạo nhịp tim.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_006.jpg",
+    "width": 833,
+    "height": 397,
+    "chapter": "2",
+    "figureCode": "Hình 2.1",
+    "caption": "Sẹo sau phẫu thuật cắt thùy phổi: (a) nhìn từ bên cạnh và (b) nhìn từ phía sau.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_007.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình 3.1",
+    "caption": "Sẹo sau phẫu thuật cắt lách do chấn thương kèm vị trí sẹo đặt ống dẫn lưu.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_008.jpg",
+    "width": 407,
+    "height": 306,
+    "chapter": "3",
+    "figureCode": "Hình 3.2",
+    "caption": "Vết sẹo sau phẫu thuật cắt bỏ thận vùng mạn sườn – hố thắt lưng.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_009.jpg",
+    "width": 407,
+    "height": 543,
+    "chapter": "3",
+    "figureCode": "Hình 3.3",
+    "caption": "Ống thông tĩnh mạch cảnh trong phải có đường hầm dưới da phục vụ lọc máu.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_010.jpg",
+    "width": 507,
+    "height": 379,
+    "chapter": "3",
+    "figureCode": "Hình 3.5",
+    "caption": "Sơ đồ vị trí giải phẫu và vùng đau quy chiếu của các cơ quan trong ổ bụng theo 3 cột dọc.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_011.jpg",
+    "width": 407,
+    "height": 543,
+    "chapter": "3",
+    "figureCode": "Hình 3.6",
+    "caption": "Lỗ mở thông ruột (stoma) kèm sẹo phẫu thuật ổ bụng cũ.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_012.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "3",
+    "figureCode": "Hình 3.7",
+    "caption": "Vị trí ống mở thông dạ dày qua da bằng nội soi (PEG).",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_013.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "5",
+    "figureCode": "Hình 5.2",
+    "caption": "Liệt dây thần kinh mặt (dây VII) bên phải với mờ rãnh mũi má và xệ khóe miệng phải.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_014.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "5",
+    "figureCode": "Hình 5.3",
+    "caption": "Giãn đồng tử bên trái (bất đồng kích thước đồng tử — anisocoria).",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_015.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình 5.4",
+    "caption": "Sụp mí mắt trái gợi ý liệt dây thần kinh vận nhãn (dây III) hoặc hội chứng Horner.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_016.jpg",
+    "width": 408,
+    "height": 307,
+    "chapter": "5",
+    "figureCode": "Hình 5.5",
+    "caption": "Vết sẹo và lõm sọ vùng thái dương phải sau phẫu thuật kẹp phình mạch não do xuất huyết dưới nhện.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_017.jpg",
+    "width": 407,
+    "height": 543,
+    "chapter": "5",
+    "figureCode": "Hình 5.6",
+    "caption": "Vết sẹo vùng sau tai do phẫu thuật cắt bỏ u bao dây thần kinh thính giác (dây VIII).",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_018.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "7",
+    "figureCode": "Hình 7.1",
+    "caption": "Vết sẹo vùng chẩm sau phẫu thuật cắt bỏ u mạch máu tiểu não.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_019.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "7",
+    "figureCode": "Hình 7.2",
+    "caption": "Vết sẹo mở sọ hố sau đường giữa sau phẫu thuật vùng tiểu não.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_020.jpg",
+    "width": 832,
+    "height": 311,
+    "chapter": "9",
+    "figureCode": "Hình 9.1",
+    "caption": "Bướu giáp đa nhân: (a) nhìn từ phía trước và (b) nhìn từ bên cạnh.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_021.jpg",
+    "width": 407,
+    "height": 306,
+    "chapter": "9",
+    "figureCode": "Hình 9.2",
+    "caption": "Vết sẹo ngang cổ thấp (đường Kocher) sau phẫu thuật cắt tuyến giáp.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_022.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "9",
+    "figureCode": "Hình 9.3",
+    "caption": "Phù niêm trước xương chày (pretibial myxoedema) ở hai cẳng chân trong bệnh Graves.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_023.jpg",
+    "width": 714,
+    "height": 242,
+    "chapter": "10",
+    "figureCode": "Hình 10.1",
+    "caption": "Ba kỹ thuật sờ nắn vú có hệ thống: (a) kiểu cắt cỏ, (b) kiểu xoắn ốc đồng tâm và (c) chia bốn góc phần tư.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_024.jpg",
+    "width": 408,
+    "height": 543,
+    "chapter": "12",
+    "figureCode": "Hình 12.2",
+    "caption": "Vết sẹo đường bẹn phải sau phẫu thuật sửa chữa thoát vị bẹn.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_025.jpg",
+    "width": 833,
+    "height": 551,
+    "chapter": "15",
+    "figureCode": "Hình 15.1",
+    "caption": "Các đặc điểm của suy tĩnh mạch mạn tính chi dưới: (a, b) giãn tĩnh mạch, lắng đọng hemosiderin và xơ cứng da mỡ.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_026.jpg",
+    "width": 407,
+    "height": 543,
+    "chapter": "16",
+    "figureCode": "Hình 16.1",
+    "caption": "Loét tĩnh mạch mạn tính vùng cẳng chân trước khi băng ép đúng cách.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_027.jpg",
+    "width": 407,
+    "height": 543,
+    "chapter": "16",
+    "figureCode": "Hình 16.2",
+    "caption": "Loét tĩnh mạch mạn tính cải thiện rõ rệt sau điều trị băng ép phù hợp.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_028.jpg",
+    "width": 407,
+    "height": 336,
+    "chapter": "17",
+    "figureCode": "Hình 17.1",
+    "caption": "Vị trí sẹo nhỏ mặt sau khớp vai (mũi tên) sau phẫu thuật nội soi khớp vai.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_029.jpg",
+    "width": 833,
+    "height": 310,
+    "chapter": "18",
+    "figureCode": "Hình 18.1",
+    "caption": "Ngón tay dùi trống mức độ nặng: (a) nhìn nghiêng góc móng và (b) nhìn hai bàn tay.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_030.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "18",
+    "figureCode": "Hình 18.2",
+    "caption": "Các nốt Bouchard tại khớp gian đốt gần (PIP) ở bệnh nhân thoái hóa khớp.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_031.jpg",
+    "width": 407,
+    "height": 307,
+    "chapter": "18",
+    "figureCode": "Hình 18.3",
+    "caption": "Các nốt Heberden (DIP) và Bouchard (PIP) điển hình của thoái hóa khớp bàn tay.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_032.jpg",
+    "width": 408,
+    "height": 543,
+    "chapter": "18",
+    "figureCode": "Hình 18.4",
+    "caption": "Biến dạng lệch trục xương trụ hai bàn tay trong viêm khớp dạng thấp.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_033.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "19",
+    "figureCode": "Hình 19.1",
+    "caption": "Vết sẹo mặt ngoài đùi – mấu chuyển sau phẫu thuật thay khớp háng toàn phần.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_034.jpg",
+    "width": 407,
+    "height": 543,
+    "chapter": "20",
+    "figureCode": "Hình 20.1",
+    "caption": "Vết sẹo đường giữa mặt trước khớp gối sau phẫu thuật thay khớp gối toàn phần.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_035.jpg",
+    "width": 408,
+    "height": 306,
+    "chapter": "31",
+    "figureCode": "Hình 31.1",
+    "caption": "Hình ảnh bụng phình to và chướng căng khi nhìn nghiêng.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_036.jpg",
+    "width": 820,
+    "height": 543,
+    "chapter": "41",
+    "figureCode": "Hình 41.1",
+    "caption": "Vết sẹo phẫu thuật cột sống thắt lưng (a, b) sau cắt bỏ đốt sống L2 điều trị u tế bào khổng lồ.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_037.jpg",
+    "width": 272,
+    "height": 374,
+    "chapter": "57",
+    "figureCode": "Hình 57.1",
+    "caption": "Giải phẫu bộ phận sinh dục ngoài nữ và vị trí lỗ niệu đạo cần nhận diện khi đặt thông tiểu.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_038.jpg",
+    "width": 850,
+    "height": 552,
+    "chapter": "58",
+    "figureCode": "Hình 58.2",
+    "caption": "X-quang ngực kiểm tra vị trí ống thông mũi dạ dày (NG): (a) đặt đúng dưới cơ hoành, (b) cuộn sai vị trí trong phổi/thực quản.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_039.jpg",
+    "width": 819,
+    "height": 415,
+    "chapter": "5",
+    "figureCode": "Hình 5.1",
+    "caption": "Các dạng khiếm khuyết thị trường tương ứng với vị trí tổn thương đường dẫn truyền thị giác.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_040.jpg",
+    "width": 839,
+    "height": 429,
+    "chapter": "5",
+    "figureCode": "Hình 5.7",
+    "caption": "Chi phối các cơ vận nhãn bởi dây thần kinh sọ III, IV, VI và hình thái liệt vận nhãn.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_041.jpg",
+    "width": 644,
+    "height": 401,
+    "chapter": "8",
+    "figureCode": "Hình 8.1",
+    "caption": "Thuật toán nhanh giúp định khu tổn thương ngôn ngữ và phân biệt các hội chứng thất ngôn.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_042.jpg",
+    "width": 810,
+    "height": 374,
+    "chapter": "13",
+    "figureCode": "Hình 13.1",
+    "caption": "Thuật toán chẩn đoán phân biệt các khối sưng vùng bìu và tinh hoàn.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_043.jpg",
+    "width": 722,
+    "height": 609,
+    "chapter": "14",
+    "figureCode": "Hình 14.1",
+    "caption": "Sơ đồ giải phẫu hệ thống động mạch chi dưới và các vị trí bắt mạch – phẫu thuật bắc cầu.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_044.jpg",
+    "width": 419,
+    "height": 720,
+    "chapter": "28",
+    "figureCode": "Hình 28.1",
+    "caption": "Thuật toán tiếp cận chẩn đoán nguyên nhân ho ra máu.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_045.jpg",
+    "width": 742,
+    "height": 374,
+    "chapter": "30",
+    "figureCode": "Hình 30.1",
+    "caption": "Phân chia nguồn gốc phôi thai ruột trước, ruột giữa và ruột sau liên quan vị trí đau bụng.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_046.jpg",
+    "width": 801,
+    "height": 387,
+    "chapter": "30",
+    "figureCode": "Hình 30.2",
+    "caption": "Vị trí các cơ quan trong ổ bụng theo 9 vùng giải phẫu.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_047.jpg",
+    "width": 801,
+    "height": 512,
+    "chapter": "38",
+    "figureCode": "Hình 38.1",
+    "caption": "Sơ đồ quy trình định hướng chẩn đoán nguyên nhân gây run tay.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_048.jpg",
+    "width": 400,
+    "height": 332,
+    "chapter": "58",
+    "figureCode": "Hình 58.1",
+    "caption": "Cách đo chiều dài ống thông mũi dạ dày: từ đầu mũi đến dái tai rồi xuống mũi ức.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_049.jpg",
+    "width": 253,
+    "height": 242,
+    "chapter": "60",
+    "figureCode": "Hình 60.1",
+    "caption": "Vị trí tiêm bắp an toàn tại góc phần tư trên ngoài mông giúp tránh tổn thương dây thần kinh tọa.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_050.jpg",
+    "width": 400,
+    "height": 180,
+    "chapter": "64",
+    "figureCode": "Hình 64.1",
+    "caption": "Cấu tạo và thang chia của máy đo lưu lượng đỉnh thở ra (PEFR) tại giường.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_051.jpg",
+    "width": 801,
+    "height": 430,
+    "chapter": "64",
+    "figureCode": "Hình 64.2",
+    "caption": "Biểu đồ giá trị lưu lượng đỉnh thở ra (PEFR) bình thường theo tuổi và chiều cao.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_052.jpg",
+    "width": 801,
+    "height": 498,
+    "chapter": "64",
+    "figureCode": "Hình 64.3",
+    "caption": "Biểu đồ đo chức năng hô hấp minh họa hội chứng tắc nghẽn và hạn chế.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_053.jpg",
+    "width": 801,
+    "height": 997,
+    "chapter": "67",
+    "figureCode": "Hình 67.1",
+    "caption": "Quy trình từng bước khâu vết thương da đơn giản (gây tê, cầm kim, đâm kim, thắt nút 3-2-1).",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_054.jpg",
+    "width": 400,
+    "height": 595,
+    "chapter": "68",
+    "figureCode": "Hình 68.1",
+    "caption": "Thuật toán hồi sinh tim phổi cơ bản (BLS) ở người lớn.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_055.jpg",
+    "width": 273,
+    "height": 235,
+    "chapter": "68",
+    "figureCode": "Hình 68.4",
+    "caption": "Kỹ thuật ép ngực ngoài lồng ngực và mở thông đường thở trong hồi sinh tim phổi cơ bản.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_056.jpg",
+    "width": 585,
+    "height": 719,
+    "chapter": "69",
+    "figureCode": "Hình 69.1",
+    "caption": "Thuật toán hồi sinh tim phổi nâng cao (ALS) người lớn (phân biệt nhịp sốc được và không sốc được).",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_057.jpg",
+    "width": 801,
+    "height": 484,
+    "chapter": "69",
+    "figureCode": "Hình 69.2",
+    "caption": "Bốn dải nhịp ECG ngừng tim cần nhận diện: rung thất (VF), nhịp nhanh thất (VT), vô tâm thu và PEA.",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  },
+  {
+    "file": "fig_058.jpg",
+    "width": 401,
+    "height": 395,
+    "chapter": "69",
+    "figureCode": "Hình 69.3",
+    "caption": "Vị trí chuẩn dán hai điện cực khử rung tim trên ngực (dưới đòn phải và đường nách giữa trái).",
+    "source": "Tài liệu dịch tiếng Việt — OSCEs for Medical Finals (Hamed Khan và cs., Wiley-Blackwell, 2013)."
+  }
+]
