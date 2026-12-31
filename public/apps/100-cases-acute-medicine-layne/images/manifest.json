@@ -1,0 +1,236 @@
+[
+  {
+    "file": "fig_001.jpg",
+    "width": 382,
+    "height": 311,
+    "figureCode": "Hình 3.1",
+    "caption": "Hình 3.1 — Ca 3: Khó thở và ho",
+    "caseNum": 3,
+    "chapter": "1"
+  },
+  {
+    "file": "fig_002.jpg",
+    "width": 507,
+    "height": 268,
+    "figureCode": "Hình 4.1",
+    "caption": "Hình 4.1 — Ca 4: Sự sụp đổ và hỗn loạn trong một người phụ nữ trẻ",
+    "caseNum": 4,
+    "chapter": "1"
+  },
+  {
+    "file": "fig_003.jpg",
+    "width": 382,
+    "height": 368,
+    "figureCode": "Hình 5.1",
+    "caption": "Hình 5.1 — Ca 5: Buồn ngủ sau khi ngã",
+    "caseNum": 5,
+    "chapter": "1"
+  },
+  {
+    "file": "fig_004.jpg",
+    "width": 632,
+    "height": 844,
+    "figureCode": "Hình 5.2",
+    "caption": "Hình 5.2 — Ca 5: Buồn ngủ sau khi ngã",
+    "caseNum": 5,
+    "chapter": "1"
+  },
+  {
+    "file": "fig_005.jpg",
+    "width": 557,
+    "height": 635,
+    "figureCode": "Hình Ca 6",
+    "caption": "Hình Ca 6: Hình ảnh lâm sàng / cận lâm sàng — Ca 6: Táo bón kèm theo lúc lúc",
+    "caseNum": 6,
+    "chapter": "1"
+  },
+  {
+    "file": "fig_006.jpg",
+    "width": 382,
+    "height": 458,
+    "figureCode": "Hình 7.1",
+    "caption": "Hình 7.1 — Ca 7: Tiêu chảy sau khi dùng kháng sinh",
+    "caseNum": 7,
+    "chapter": "1"
+  },
+  {
+    "file": "fig_007.jpg",
+    "width": 601,
+    "height": 421,
+    "figureCode": "Hình 9.1",
+    "caption": "Hình 9.1 — Ca 9: Tuyến bị sưng và thính giác suy giảm",
+    "caseNum": 9,
+    "chapter": "1"
+  },
+  {
+    "file": "fig_008.jpg",
+    "width": 632,
+    "height": 557,
+    "figureCode": "Hình 13.1 Biểu đồ chuẩn điều trị bằng paracetamol.",
+    "caption": "Hình 13.1 Biểu đồ chuẩn điều trị bằng paracetamol. — Ca 13: Một trường hợp tự gây hại có chủ ý",
+    "caseNum": 13,
+    "chapter": "2"
+  },
+  {
+    "file": "fig_009.jpg",
+    "width": 382,
+    "height": 357,
+    "figureCode": "Hình 16.1",
+    "caption": "Hình 16.1 — Ca 16: Sốt, sụt cân và đêm mồ hôi",
+    "caseNum": 16,
+    "chapter": "2"
+  },
+  {
+    "file": "fig_010.jpg",
+    "width": 382,
+    "height": 319,
+    "figureCode": "Hình 24.1",
+    "caption": "Hình 24.1 — Ca 24: Đau ngực lan ra sau lưng",
+    "caseNum": 24,
+    "chapter": "3"
+  },
+  {
+    "file": "fig_011.jpg",
+    "width": 382,
+    "height": 357,
+    "figureCode": "Hình 25.1",
+    "caption": "Hình 25.1 — Ca 25: Khó thở",
+    "caseNum": 25,
+    "chapter": "3"
+  },
+  {
+    "file": "fig_012.jpg",
+    "width": 382,
+    "height": 390,
+    "figureCode": "Hình 27.1",
+    "caption": "Hình 27.1 — Ca 27: Ho dãy kéo dài",
+    "caseNum": 27,
+    "chapter": "3"
+  },
+  {
+    "file": "fig_013.jpg",
+    "width": 632,
+    "height": 269,
+    "figureCode": "Hình 39.1",
+    "caption": "Hình 39.1 — Ca 39: Khó thở ở người trẻ không hút thuốc",
+    "caseNum": 39,
+    "chapter": "4"
+  },
+  {
+    "file": "fig_014.jpg",
+    "width": 632,
+    "height": 338,
+    "figureCode": "Hình 40.1",
+    "caption": "Hình 40.1 — Ca 40: 'khó tiêu' kèm đau lan tỏa",
+    "caseNum": 40,
+    "chapter": "4"
+  },
+  {
+    "file": "fig_015.jpg",
+    "width": 383,
+    "height": 377,
+    "figureCode": "Hình 40.1",
+    "caption": "Hình 40.1 — Ca 40: 'khó tiêu' kèm đau lan tỏa",
+    "caseNum": 40,
+    "chapter": "4"
+  },
+  {
+    "file": "fig_016.jpg",
+    "width": 382,
+    "height": 344,
+    "figureCode": "Hình 53.1",
+    "caption": "Hình 53.1 — Ca 53: Ho, sốt và khó thở hơi thở",
+    "caseNum": 53,
+    "chapter": "6"
+  },
+  {
+    "file": "fig_017.jpg",
+    "width": 757,
+    "height": 293,
+    "figureCode": "Hình 53.2",
+    "caption": "Hình 53.2 — Ca 53: Ho, sốt và khó thở hơi thở",
+    "caseNum": 53,
+    "chapter": "6"
+  },
+  {
+    "file": "fig_018.jpg",
+    "width": 382,
+    "height": 375,
+    "figureCode": "Hình 54.1",
+    "caption": "Hình 54.1 — Ca 54: Khó thở sau khi ngã",
+    "caseNum": 54,
+    "chapter": "6"
+  },
+  {
+    "file": "fig_019.jpg",
+    "width": 382,
+    "height": 312,
+    "figureCode": "Hình 66.2",
+    "caption": "Hình 66.2 — Ca 66: Tim đập thình thịch và khó thở hơi thở",
+    "caseNum": 66,
+    "chapter": "7"
+  },
+  {
+    "file": "fig_020.jpg",
+    "width": 257,
+    "height": 471,
+    "figureCode": "Hình 88.1",
+    "caption": "Hình 88.1 — Ca 88: Đau lưng và giảm cân",
+    "caseNum": 88,
+    "chapter": "9"
+  },
+  {
+    "file": "fig_021.jpg",
+    "width": 382,
+    "height": 472,
+    "figureCode": "Hình 89.1",
+    "caption": "Hình 89.1 — Ca 89: Đau bụng sau khi uống rượu bia quá đà",
+    "caseNum": 89,
+    "chapter": "9"
+  },
+  {
+    "file": "fig_022.jpg",
+    "width": 382,
+    "height": 272,
+    "figureCode": "Hình 91.1",
+    "caption": "Hình 91.1 — Ca 91: Suy hô hấp và phù nề",
+    "caseNum": 91,
+    "chapter": "10"
+  },
+  {
+    "file": "fig_023.jpg",
+    "width": 382,
+    "height": 328,
+    "figureCode": "Hình 92.1",
+    "caption": "Hình 92.1 — Ca 92: ĐỔ MỒ HÔI BAN ĐÊM, TIỂU NHIỀU VÀ Đa năng",
+    "caseNum": 92,
+    "chapter": "10"
+  },
+  {
+    "file": "fig_024.jpg",
+    "width": 507,
+    "height": 507,
+    "figureCode": "Hình 98.1",
+    "caption": "Hình 98.1 — Ca 98: Mất cảm giác đau",
+    "caseNum": 98,
+    "chapter": "10"
+  },
+  {
+    "file": "fig_025.jpg",
+    "width": 382,
+    "height": 384,
+    "figureCode": "Hình 99.1",
+    "caption": "Hình 99.1 — Ca 99: Khó thở ở a người trở về",
+    "caseNum": 99,
+    "chapter": "10"
+  },
+  {
+    "file": "fig_026.jpg",
+    "width": 382,
+    "height": 311,
+    "figureCode": "Hình Ca 100",
+    "caption": "Hình Ca 100: Hình ảnh lâm sàng / cận lâm sàng — Ca 100: Một người phụ nữ “không có chân”",
+    "caseNum": 100,
+    "chapter": "10"
+  }
+]
