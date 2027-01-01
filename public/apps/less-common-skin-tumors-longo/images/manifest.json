@@ -1,335 +1,1022 @@
 [
   {
-    "file": "img_002.jpg",
-    "width": 890,
-    "height": 334,
-    "chapter": 1,
+    "file": "fig_001.jpg",
+    "rawNum": 6,
+    "chapter": "1",
+    "page": 17,
     "figureCode": "Hình 1.1",
-    "caption": "Tổn thương ung thư biểu mô tế bào đáy (BCC) sớm vùng má ở bệnh nhân hội chứng Gorlin–Goltz kèm ổ sắc tố nâu xám trên soi da.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_009.jpg",
+    "caption": "Hình 1.1 (a) Một nốt sẩn mịn màu nâu nhạt (mũi tên) trên má phải của một phụ nữ 33 tuổi mắc hội chứng ung thư biểu mô tế bào đáy dạng nốt ruồi. (b) Khi soi da, tổn thương cho thấy các chấm màu nâu, đen và một số chấm màu xám xanh (mũi tên xanh), không có thêm các tiêu chí đặc hiệu của BCC (độ phóng đại gốc ×20).",
     "width": 890,
-    "height": 334,
-    "chapter": 2,
-    "figureCode": "Hình 2.1",
-    "caption": "Đặc điểm soi da chồng lấp giữa BCC (mạch phân nhánh, ổ xanh xám) và SCC (vảy sừng, vòng tròn trắng) trong ung thư biểu mô đáy – vảy.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+    "height": 334
   },
   {
-    "file": "img_010.jpg",
-    "width": 442,
-    "height": 334,
-    "chapter": 2,
-    "figureCode": "Hình 2.2",
-    "caption": "Hình ảnh lâm sàng khối ung thư dạng sùi (verrucous carcinoma) tiến triển tại chỗ vùng sinh dục.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_017.jpg",
-    "width": 846,
-    "height": 318,
-    "chapter": 3,
-    "figureCode": "Hình 3.1",
-    "caption": "Tổn thương nốt đỏ vùng chi trên và hình ảnh soi da với chấm sắc tố ngoại vi kèm mạch máu đa hình.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_018.jpg",
-    "width": 242,
-    "height": 258,
-    "chapter": 3,
-    "figureCode": "Hình 3.2",
-    "caption": "Soi da tổn thương Spitz không sắc tố với mạng lưới trắng âm bản và mạch máu chấm đều.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_025.jpg",
-    "width": 704,
-    "height": 581,
-    "chapter": 4,
-    "figureCode": "Hình 4.1",
-    "caption": "Cục sắc tố xanh đen sẫm, soi da xanh đồng nhất và mô bệnh học u tế bào hắc tố dạng biểu mô có sắc tố (PEM).",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_026.jpg",
-    "width": 335,
-    "height": 611,
-    "chapter": 4,
-    "figureCode": "Hình 4.2",
-    "caption": "Soi da vùng xanh đen đồng nhất kèm mô bệnh học tế bào biểu mô giàu sắc tố melanin trong PEM.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_033.jpg",
-    "width": 906,
-    "height": 341,
-    "chapter": 3,
-    "figureCode": "Hình 3.3",
-    "caption": "Nốt ruồi Halo Spitz với quầng giảm sắc tố trắng tròn đối xứng bao quanh tổn thương trung tâm.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_034.jpg",
-    "width": 908,
-    "height": 341,
-    "chapter": 5,
-    "figureCode": "Hình 5.1",
-    "caption": "Tổn thương sắc tố nâu đen đậm không đối xứng và mô hình đa thành phần trên soi da.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_041.jpg",
-    "width": 820,
-    "height": 307,
-    "chapter": 6,
-    "figureCode": "Hình 6.1",
-    "caption": "Tổn thương sắc tố không đều ở vùng bờ trong bàn chân (u hắc tố đầu chi) kèm hình ảnh soi da.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_049.jpg",
-    "width": 866,
-    "height": 324,
-    "chapter": 7,
-    "figureCode": "Hình 7.1",
-    "caption": "Tổn thương dạng sẹo trắng chắc ở thành bên mũi (u biểu bì nang lông dạng xơ hóa) với mạch máu phân nhánh mảnh.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_050.jpg",
-    "width": 770,
-    "height": 583,
-    "chapter": 7,
-    "figureCode": "Hình 7.2",
-    "caption": "Các nốt sẩn đơn độc vùng thân mình – cánh tay và hình ảnh soi da tương ứng.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_057.jpg",
-    "width": 301,
-    "height": 295,
-    "chapter": 7,
-    "figureCode": "Hình 7.3",
-    "caption": "Ảnh lâm sàng cận cảnh các sẩn nhỏ vùng mặt trong hội chứng di truyền nang lông.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_058.jpg",
-    "width": 387,
-    "height": 693,
-    "chapter": 7,
-    "figureCode": "Hình 7.4",
-    "caption": "Hình ảnh soi da các sẩn nang lông vùng mặt với cấu trúc nang vàng trắng.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_065.jpg",
-    "width": 445,
-    "height": 336,
-    "chapter": 9,
-    "figureCode": "Hình 9.1",
-    "caption": "Hình ảnh soi da u tuyến mồ hôi vùng da đầu với mạch máu phân nhánh trên nền trắng hồng.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_066.jpg",
-    "width": 427,
-    "height": 322,
-    "chapter": 8,
-    "figureCode": "Hình 8.1",
-    "caption": "Hình ảnh soi da Syringocystadenoma papilliferum (SCAP) với cấu trúc nhú hồng vàng.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_073.jpg",
-    "width": 808,
-    "height": 1067,
-    "chapter": 9,
-    "figureCode": "Hình 9.2",
-    "caption": "Mảng hồng ban tróc vảy một bên tại quầng vú – núm vú phải trong bệnh Paget vú.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_074.jpg",
-    "width": 630,
-    "height": 805,
-    "chapter": 9,
-    "figureCode": "Hình 9.3",
-    "caption": "Mảng hồng ban ranh giới rõ vùng quanh hậu môn trong bệnh Paget ngoài vú (EMPD).",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_081.jpg",
-    "width": 848,
-    "height": 317,
-    "chapter": 10,
-    "figureCode": "Hình 10.1",
-    "caption": "Mảng chắc màu hồng thịt vùng thân mình với mạch máu phân nhánh không tập trung trên soi da trong DFSP.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_082.jpg",
-    "width": 848,
-    "height": 317,
-    "chapter": 11,
-    "figureCode": "Hình 11.1",
-    "caption": "Cục đỏ hồng căng bóng kèm nền đỏ sữa và mạch máu tuyến tính không đều trên soi da trong MCC.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_089.jpg",
-    "width": 441,
-    "height": 671,
-    "chapter": 10,
-    "figureCode": "Hình 10.2",
-    "caption": "Khối u lớn sùi loét đỏ tím phát triển nhanh trên da đầu hói trong u xơ vàng không điển hình / sarcoma đa hình (AFX/UPS).",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_090.jpg",
-    "width": 443,
-    "height": 891,
-    "chapter": 2,
-    "figureCode": "Hình 12.1",
-    "caption": "Nốt tăng sừng loét vùng má và hình ảnh soi da mạch máu bất thường.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_003.jpg",
-    "width": 890,
-    "height": 333,
-    "chapter": 1,
+    "file": "fig_002.jpg",
+    "rawNum": 7,
+    "chapter": "1",
+    "page": 17,
     "figureCode": "Hình 1.2",
-    "caption": "U xơ biểu mô Pinkus (FeP) dạng sẩn hồng nhạt vùng lưng với cấu trúc nền hồng trắng qua soi da.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_012.jpg",
+    "caption": "Hình 1.2 (a) Cùng một bệnh nhân, trên lưng trên xuất hiện một nốt sẩn trong suốt, về mặt lâm sàng giống như một nốt ruồi bì. (b) Hình ảnh soi da của nốt sẩn này cho thấy các mạch máu phân nhánh, gợi ý mạnh mẽ về BCC dạng nốt (độ phóng đại gốc ×20).",
     "width": 890,
-    "height": 334,
-    "chapter": 6,
-    "figureCode": "Hình 6.2",
-    "caption": "Tổn thương sắc tố không đều vùng nếp móng bên ngón tay cần sinh thiết loại trừ u hắc tố đơn vị móng.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+    "height": 333
   },
   {
-    "file": "img_013.jpg",
-    "width": 904,
-    "height": 226,
-    "chapter": 2,
-    "figureCode": "Hình 2.3",
-    "caption": "Nốt sẩn loét đóng vảy tiết trung tâm (ung thư biểu mô tế bào vảy / u sừng gai) trên vùng da phơi nắng.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_022.jpg",
-    "width": 442,
-    "height": 673,
-    "chapter": 3,
-    "figureCode": "Hình 3.4",
-    "caption": "Dát sẩn nâu hồng nhạt trên mu chân kèm hình ảnh soi da tổn thương hắc tố dạng Spitz.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_023.jpg",
-    "width": 442,
-    "height": 672,
-    "chapter": 3,
-    "figureCode": "Hình 3.5",
-    "caption": "Sẩn vòm màu hồng đồng nhất (biến thể Spitz không sắc tố) trên cánh tay.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_032.jpg",
-    "width": 906,
-    "height": 340,
-    "chapter": 5,
-    "figureCode": "Hình 5.2",
-    "caption": "Sẩn nâu nhạt gọn trên da và hình ảnh soi da của u hắc tố dạng nốt ruồi (nevoid melanoma).",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_047.jpg",
-    "width": 860,
-    "height": 651,
-    "chapter": 7,
-    "figureCode": "Hình 7.5",
-    "caption": "Hai nốt sẩn đơn độc vùng ngực trên và rãnh mũi – má kèm hình ảnh soi da mạch máu phân nhánh mảnh.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_048.jpg",
-    "width": 894,
-    "height": 676,
-    "chapter": 7,
-    "figureCode": "Hình 7.6",
-    "caption": "Nốt vùng da đầu và sẩn sắc tố vùng má bên trên bệnh nhân có tổn thương phần phụ da.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_056.jpg",
-    "width": 229,
-    "height": 456,
-    "chapter": 7,
-    "figureCode": "Hình 7.7",
-    "caption": "Đa sẩn nhỏ màu da/trắng ngà phân bố dày đặc vùng mặt trong hội chứng di truyền nang lông (Birt–Hogg–Dubé / Cowden).",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_068.jpg",
-    "width": 864,
-    "height": 618,
-    "chapter": 9,
-    "figureCode": "Hình 9.4",
-    "caption": "Các nốt hồng nhẵn vùng cổ và trán trong nhóm u tuyến mồ hôi lành tính.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_069.jpg",
-    "width": 906,
-    "height": 688,
-    "chapter": 9,
-    "figureCode": "Hình 9.5",
-    "caption": "Tổn thương dạng sẩn vùng lưng và cục vùng chi trên có lông kèm hình ảnh soi da.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_075.jpg",
-    "width": 860,
-    "height": 650,
-    "chapter": 10,
-    "figureCode": "Hình 10.3",
-    "caption": "Các dát nhạt màu rải rác vùng ngực – thân mình và hình ảnh soi da không đặc hiệu.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_084.jpg",
-    "width": 865,
-    "height": 324,
-    "chapter": 10,
-    "figureCode": "Hình 10.4",
-    "caption": "Tổn thương sẩn đóng vảy tiết trên da đầu hói phơi nắng và hình ảnh soi da mạch máu đa hình trong AFX.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_096.jpg",
-    "width": 893,
-    "height": 334,
-    "chapter": 12,
-    "figureCode": "Hình 12.2",
-    "caption": "Nốt tím đỏ vùng cẳng tay của Sarcoma Kaposi và hình ảnh soi da phân cực nền trắng đỏ – tím xanh.",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
-  },
-  {
-    "file": "img_004.jpg",
-    "width": 888,
-    "height": 333,
-    "chapter": 1,
+    "file": "fig_003.jpg",
+    "rawNum": 8,
+    "chapter": "1",
+    "page": 18,
     "figureCode": "Hình 1.3",
-    "caption": "Dấu hiệu rỗ lòng bàn tay (palmar pits) đặc trưng trên bệnh nhân hội chứng Gorlin–Goltz (NBCCS).",
-    "source": "Chẩn đoán các Khối u Da Ít gặp — Caterina Longo"
+    "caption": "Hình 1.3 (a) Mặt lòng bàn tay phải của một người đàn ông 46 tuổi mắc NBCCS cho thấy một số vết lõm nhỏ màu trắng đến đỏ (mũi tên), được gọi là “vết lõm lòng bàn tay”. (b) Khi soi da, các vết lõm lòng bàn tay cho thấy các hạt màu đỏ phân bố đều đặn theo đường thẳng (độ phóng đại gốc ×20).",
+    "width": 888,
+    "height": 333
+  },
+  {
+    "file": "fig_004.jpg",
+    "rawNum": 9,
+    "chapter": "2",
+    "page": 20,
+    "figureCode": "Hình 2.1",
+    "caption": "Hình 2.1 (a) Một nốt sần màu đỏ, rõ nét, nhẵn mịn trên đùi phải của một phụ nữ 53 tuổi. (b) Khi soi da, tổn thương cho thấy, trên nền hồng nhạt, nhiều đường trắng giao nhau (dấu hoa thị) liên quan đến các mạch máu nhỏ, tập trung, ngắn, phân nhánh (mũi tên) trở nên giống hình dấu phẩy và chấm (đầu mũi tên màu đỏ) di chuyển ra ngoại vi của tổn thương (độ phóng đại gốc ×20).",
+    "width": 442,
+    "height": 704
+  },
+  {
+    "file": "fig_005.jpg",
+    "rawNum": 10,
+    "chapter": "2",
+    "page": 21,
+    "figureCode": "Hình 2.2",
+    "caption": "Hình 2.2 (a) Một nốt sẩn màu hồng/nâu nhạt ở vùng vai trái của một bé gái 10 tuổi; có thể nhìn thấy bằng mắt thường một vùng tăng sắc tố nhỏ lệch tâm. (b) Khi soi da, tổn thương cho thấy các mạch máu nhỏ, tập trung, ngắn, dạng đường thẳng và hình dấu phẩy trên nền có sắc tố thay đổi (từ hồng đến nâu nhạt). Các cấu trúc sắc tố có thể nhìn thấy ở vùng ngoại vi: các chấm nhỏ màu nâu sẫm (mũi tên) và mạng lưới sắc tố (dấu sao) (độ phóng đại gốc ×20).",
+    "width": 442,
+    "height": 705
+  },
+  {
+    "file": "fig_006.jpg",
+    "rawNum": 12,
+    "chapter": "3",
+    "page": 24,
+    "figureCode": "Hình 3.1",
+    "caption": "Hình 3.1 (a) Một mảng loét ở vùng dưới mũi của một người đàn ông 80 tuổi. Hình ảnh lâm sàng này, với đường viền ngoại vi nhô cao, gợi ý ung thư biểu mô tế bào đáy (BCC). (b) Khi soi da, ngoài lớp vảy máu lớn ở trung tâm, còn thấy các vảy bề mặt (dấu sao) và các vòng tròn trắng (hình tam giác). Mô hình mạch máu được tạo thành bởi các mạch máu ngoằn ngoèo, tập trung (mũi tên xanh) và không tập trung (mũi tên đỏ) (độ phóng đại gốc ×20).",
+    "width": 890,
+    "height": 333
+  },
+  {
+    "file": "fig_007.jpg",
+    "rawNum": 13,
+    "chapter": "3",
+    "page": 25,
+    "figureCode": "Hình 3.2",
+    "caption": "Hình 3.2 (a) Một mảng da màu vàng/hồng đang co rút ở mi dưới của một bệnh nhân 95 tuổi. Có thể nhìn thấy một ổ loét ở trung tâm. (b) Khi soi da, tổn thương cho thấy, ngoài các vết loét, còn có các khối keratin với các đốm máu bên trong (hình tam giác), vảy (dấu sao) và cả các mạch máu phân nhánh tập trung (mũi tên xanh) và không tập trung (mũi tên đỏ) ở ngoại vi của tổn thương (độ phóng đại gốc ×20).",
+    "width": 890,
+    "height": 334
+  },
+  {
+    "file": "fig_008.jpg",
+    "rawNum": 14,
+    "chapter": "3",
+    "page": 26,
+    "figureCode": "Hình 3.3",
+    "caption": "Hình 3.3 (a) Một tổn thương gần như bị loét hoàn toàn ở vùng đỉnh chẩm của một người đàn ông 85 tuổi. Ở phần trên, có một vùng màu hồng trong suốt (mũi tên đen) với một điểm tập trung sắc tố nhỏ lệch tâm (mũi tên trắng). (b) Hình ảnh soi da của phần màu hồng lệch tâm của tổn thương là một ví dụ điển hình về sự cùng tồn tại, trong ung thư biểu mô tế bào đáy vảy, của các tiêu chí soi da liên quan đến BCC và SCC. Các tiêu chí của BCC là các chấm màu xanh xám và các ổ hình bầu dục (tam giác xanh), các mạch máu phân nhánh tập trung (tam giác đỏ) và vết loét (tam giác trắng); các tiêu chí của SCC là các mạch máu đa hình không tập trung (mũi tên đen) và các khoảng trống màu đỏ (mũi tên trắng), vảy (mũi tên xanh) và các vùng trắng không có cấu trúc (mũi tên vàng) (độ phóng đại gốc ×20).",
+    "width": 890,
+    "height": 334
+  },
+  {
+    "file": "fig_009.jpg",
+    "rawNum": 15,
+    "chapter": "4",
+    "page": 28,
+    "figureCode": "Hình 4.1",
+    "caption": "Hình 4.1. Ung thư dạng sùi sinh dục ở một người đàn ông 67 tuổi có tiền sử bị mụn cóc sinh dục. Khối u trông giống như một mảng lớn với bề mặt trắng sần sùi và một vài ổ loét màu đỏ.",
+    "width": 442,
+    "height": 334
+  },
+  {
+    "file": "fig_010.jpg",
+    "rawNum": 16,
+    "chapter": "4",
+    "page": 29,
+    "figureCode": "Hình 4.2",
+    "caption": "Hình 4.2 (a) Một khối u dạng sùi ở lòng bàn chân phải của một phụ nữ 51 tuổi bị suy giảm miễn dịch, xuất hiện dưới dạng một khối u lồi rõ rệt với nhiều phần nhô ra và lõm vào do chất sừng. (b) Khi soi da, tổn thương cho thấy nhiều khối keratin vô định hình (tam giác đỏ), các mạch máu chấm đỏ và cuộn xoắn trong cấu trúc nhú màu hồng trắng (dấu hoa thị), và các chấm đen (mũi tên đen) (độ phóng đại gốc ×20).",
+    "width": 890,
+    "height": 334
+  },
+  {
+    "file": "fig_011.jpg",
+    "rawNum": 17,
+    "chapter": "4",
+    "page": 29,
+    "figureCode": "Hình 4.3",
+    "caption": "Hình 4.3 (a) Một khối u dạng sùi quanh móng ở bàn tay phải của một người đàn ông 57 tuổi, xuất hiện dưới dạng tổn thương đóng vảy màu đen-đỏ-trắng. Trong trường hợp này, soi da là rất quan trọng để loại trừ sự hiện diện của các dấu hiệu gợi ý tổn thương tế bào hắc tố. (b) Khi soi da, tổn thương không cho thấy các tiêu chí gợi ý tổn thương tế bào hắc tố, nhưng lại cho thấy các vảy máu (mũi tên trắng), keratin (dấu sao đỏ) và xuất huyết dưới lớp sừng (tam giác vàng) (độ phóng đại gốc ×20).",
+    "width": 890,
+    "height": 334
+  },
+  {
+    "file": "fig_012.jpg",
+    "rawNum": 19,
+    "chapter": "5",
+    "page": 32,
+    "figureCode": "Hình 5.1",
+    "caption": "Hình 5.1 (a) Một người đàn ông 61 tuổi mắc ung thư biểu mô tế bào vảy dạng sarcomatoid (SSCC) ở cổ, xuất hiện dưới dạng một nốt đỏ ở trung tâm của một mảng da bị ăn mòn, phủ bởi lớp vảy màu vàng sẫm. (b) Khi soi da, nốt sần có màu đỏ và bề mặt được bao phủ bởi các mạch máu không đều dạng đường thẳng (độ phóng đại gốc ×20). (c) Phần phẳng, bị ăn mòn cho thấy các lớp vảy máu (tam giác trắng), các vùng trắng không có cấu trúc (mũi tên đen) và các vảy màu vàng (dấu sao) (độ phóng đại gốc ×20).",
+    "width": 920,
+    "height": 320
+  },
+  {
+    "file": "fig_013.jpg",
+    "rawNum": 20,
+    "chapter": "5",
+    "page": 33,
+    "figureCode": "Hình 5.2",
+    "caption": "Hình 5.2 (a) Một tổn thương SSCC trên da đầu của một người đàn ông 85 tuổi, biểu hiện lâm sàng là một nốt sần màu đỏ đục với bề mặt được bao phủ một phần bởi lớp vảy màu vàng đỏ. (b) Khi soi da, tổn thương dạng nốt này cho thấy vết loét (hình tam giác), các vùng trắng không có cấu trúc (dấu sao) và các mạch máu không đều dạng đường thẳng ở ngoại vi (mũi tên) (độ phóng đại gốc ×20).",
+    "width": 442,
+    "height": 672
+  },
+  {
+    "file": "fig_014.jpg",
+    "rawNum": 23,
+    "chapter": "6",
+    "page": 38,
+    "figureCode": "Hình 6.1",
+    "caption": "Hình 6.1 (a) Cận cảnh một nốt sần không sắc tố và bị loét xuất hiện trên chi của một cậu bé 11 tuổi. (b) Hình ảnh soi da của tổn thương cho thấy một mô hình không đặc hiệu, với các mạch máu đa hình, các hạt màu đỏ và nâu và một lớp vảy đen.",
+    "width": 908,
+    "height": 340
+  },
+  {
+    "file": "fig_015.jpg",
+    "rawNum": 24,
+    "chapter": "6",
+    "page": 39,
+    "figureCode": "Hình 6.2 (phần 1)",
+    "caption": "Hình 6.2 (a) Cận cảnh một nốt sẩn đỏ lồi trên lưng trên của một người đàn ông 26 tuổi. (b) Hình ảnh soi da của tổn thương cho thấy nền màu hồng nhạt đến nâu với các mạch máu đa hình trên phần lồi, trong khi phần phẳng cho thấy một mạng lưới sắc tố không đều với các đặc điểm thoái hóa.",
+    "width": 846,
+    "height": 317
+  },
+  {
+    "file": "fig_016.jpg",
+    "rawNum": 25,
+    "chapter": "6",
+    "page": 39,
+    "figureCode": "Hình 6.3",
+    "caption": "Hình 6.3 (a) Cận cảnh một nốt sẩn không sắc tố và bị loét một phần trên cánh tay của một bé gái 8 tuổi. (b) Hình ảnh soi da của tổn thương cho thấy nền màu hồng nhạt với các mạch máu không đều và các hạt màu đỏ.",
+    "width": 846,
+    "height": 318
+  },
+  {
+    "file": "fig_017.jpg",
+    "rawNum": 27,
+    "chapter": "6",
+    "page": 39,
+    "figureCode": "Hình 6.4",
+    "caption": "Hình 6.4 (a) Cận cảnh mảng da màu hồng đỏ có ranh giới rõ trên mắt cá chân phải của phụ nữ 19 tuổi. (b) Soi da cho thấy mẫu mạch máu dạng chấm/chấm mịn đều trên nền hồng trắng kèm mạng lưới sắc tố ngược nhẹ (đặc trưng nốt ruồi Spitz).",
+    "width": 731,
+    "height": 364
+  },
+  {
+    "file": "fig_018.jpg",
+    "rawNum": 29,
+    "chapter": "7",
+    "page": 42,
+    "figureCode": "Hình 7.1",
+    "caption": "Hình 7.1 (a) Hình ảnh cận cảnh một nốt sẩn màu hồng đỏ, rõ nét trên vai phải của một cậu bé 14 tuổi. (b) Hình ảnh soi da của tổn thương cho thấy nền màu hồng đỏ với một vài vùng mạng lưới sắc tố mỏng, màu nâu nhạt, không đều, các mạch máu dạng chấm và mất sắc tố xung quanh.",
+    "width": 698,
+    "height": 333
+  },
+  {
+    "file": "fig_019.jpg",
+    "rawNum": 30,
+    "chapter": "7",
+    "page": 43,
+    "figureCode": "Hình 7.2",
+    "caption": "Hình 7.2 (a) Hình ảnh cận cảnh tổn thương màu nâu có quầng giảm sắc tố trên cánh tay phải của một cậu bé 11 tuổi. (b) Hình ảnh soi da của tổn thương cho thấy một mạng lưới sắc tố không đều với các hạt nhỏ được bao quanh bởi một đường viền giảm sắc tố.",
+    "width": 698,
+    "height": 334
+  },
+  {
+    "file": "fig_020.jpg",
+    "rawNum": 31,
+    "chapter": "8",
+    "page": 44,
+    "figureCode": "Hình 8.1",
+    "caption": "Hình 8.1 (a) Cận cảnh một vết đốm màu nâu hồng, có ranh giới rõ ràng. (b) Hình ảnh soi da của tổn thương cho thấy một mạng lưới màu nâu nhạt ở trung tâm trên nền hồng.",
+    "width": 442,
+    "height": 673
+  },
+  {
+    "file": "fig_021.jpg",
+    "rawNum": 32,
+    "chapter": "8",
+    "page": 44,
+    "figureCode": "Hình 8.2",
+    "caption": "Hình 8.2 (a) Cận cảnh một nốt sần màu hồng, rõ nét với bề mặt trong suốt. (b) Hình ảnh soi da của tổn thương cho thấy nền màu hồng nhạt với sự hiện diện của một phần nhỏ mạng lưới màu nâu ở trung tâm.",
+    "width": 442,
+    "height": 672
+  },
+  {
+    "file": "fig_022.jpg",
+    "rawNum": 33,
+    "chapter": "8",
+    "page": 45,
+    "figureCode": "Hình 8.3",
+    "caption": "Hình 8.3 (a) Cận cảnh một nốt sẩn màu hồng với phần màu nâu ở rìa. (b) Hình ảnh soi da của tổn thương cho thấy nền màu hồng nhạt với vùng màu trắng không có cấu trúc ở trung tâm, một mạng lưới nhỏ màu nâu ở rìa và các mạch máu đa dạng.",
+    "width": 442,
+    "height": 673
+  },
+  {
+    "file": "fig_023.jpg",
+    "rawNum": 35,
+    "chapter": "9",
+    "page": 48,
+    "figureCode": "Hình 9.1",
+    "caption": "Hình 9.1 (a) Soi da và hình ảnh lâm sàng (hình chèn) của một nốt sần màu xanh trên mu bàn chân của một bệnh nhân nam 12 tuổi. (b–e) Sắc tố xanh đồng nhất, không có cấu trúc được nhìn thấy trong soi da với các đặc điểm giống như nốt ruồi xanh. (c) Mô bệnh học: Khối u có hướng nằm ngang và có sắc tố đậm, với vùng ranh giới mỏng; (d, e) về mặt tế bào học, các tế bào hắc tố hình nhánh được trộn lẫn với các tế bào biểu mô đa hình nhưng không hoạt động phân bào.",
+    "width": 704,
+    "height": 581
+  },
+  {
+    "file": "fig_024.jpg",
+    "rawNum": 36,
+    "chapter": "9",
+    "page": 49,
+    "figureCode": "Hình 9.2 (phần 1)",
+    "caption": "Hình 9.2 (a–d) Soi da một nốt sần màu xanh trên da đầu của một người đàn ông 32 tuổi. Có thể nhìn thấy màu xanh và các đường trắng ở trung tâm tổn thương. Về mặt mô học, khối u có dạng nốt sần và đậm sắc tố với các tế bào hắc tố không điển hình đa hình.",
+    "width": 335,
+    "height": 611
+  },
+  {
+    "file": "fig_025.jpg",
+    "rawNum": 37,
+    "chapter": "9",
+    "page": 49,
+    "figureCode": "Hình 9.2 (phần 2)",
+    "caption": "Hình 9.2 (a–d) Soi da một nốt sần màu xanh trên da đầu của một người đàn ông 32 tuổi. Có thể nhìn thấy màu xanh và các đường trắng ở trung tâm tổn thương. Về mặt mô học, khối u có dạng nốt sần và đậm sắc tố với các tế bào hắc tố không điển hình đa hình.",
+    "width": 336,
+    "height": 611
+  },
+  {
+    "file": "fig_026.jpg",
+    "rawNum": 38,
+    "chapter": "9",
+    "page": 50,
+    "figureCode": "Hình 9.3 (phần 1)",
+    "caption": "Hình 9.3 (a–d) Soi da và mô bệnh học của một nốt sần có sắc tố đậm xuất hiện trên lưng của một bé trai 11 tuổi. Có thể thấy sắc tố nâu sẫm và đen trong quá trình soi da, với một số cấu trúc giống như lỗ chân lông hình mụn đầu đen.",
+    "width": 330,
+    "height": 599
+  },
+  {
+    "file": "fig_027.jpg",
+    "rawNum": 39,
+    "chapter": "9",
+    "page": 50,
+    "figureCode": "Hình 9.3 (phần 2)",
+    "caption": "Hình 9.3 (a–d) Soi da và mô bệnh học của một nốt sần có sắc tố đậm xuất hiện trên lưng của một bé trai 11 tuổi. Có thể thấy sắc tố nâu sẫm và đen trong quá trình soi da, với một số cấu trúc giống như lỗ chân lông hình mụn đầu đen.",
+    "width": 329,
+    "height": 599
+  },
+  {
+    "file": "fig_028.jpg",
+    "rawNum": 40,
+    "chapter": "10",
+    "page": 52,
+    "figureCode": "Hình 10.1",
+    "caption": "Hình 10.1 (a) Cận cảnh nốt sần màu nâu đen trên cánh tay của một người đàn ông 46 tuổi. (b) Hình ảnh soi da của tổn thương cho thấy một mô hình màu xanh đen đồng nhất, vùng không có cấu trúc màu trắng/hồng không đều ở ngoại vi và một mạng lưới sắc tố không đều với các cục, hạt và đốm.",
+    "width": 908,
+    "height": 340
+  },
+  {
+    "file": "fig_029.jpg",
+    "rawNum": 41,
+    "chapter": "10",
+    "page": 53,
+    "figureCode": "Hình 10.2",
+    "caption": "Hình 10.2 (a) Cận cảnh nốt màu xanh đen vùng lưng trên ở phụ nữ 44 tuổi tại ngoại vi sẹo phẫu thuật cũ. (b) Soi da một phía sẹo cho thấy mạng lưới xanh đen đồng nhất trên nền nâu kèm màn che xanh trắng (blue-white veil). (c) Soi da phía đối diện sẹo cho thấy sắc tố xanh dưới da kèm hình cầu xanh nâu.",
+    "width": 933,
+    "height": 711
+  },
+  {
+    "file": "fig_030.jpg",
+    "rawNum": 43,
+    "chapter": "11",
+    "page": 56,
+    "figureCode": "Hình 11.1",
+    "caption": "Hình 11.1 (a) Hình cận cảnh một mảng sần sùi màu da. (b) Hình ảnh soi da của tổn thương cho thấy một vùng màu hồng nhạt không có cấu trúc rõ ràng với sự phân bố không đều của các mạch máu đa hình. Có một viền sắc tố nâu ở phần trên.",
+    "width": 906,
+    "height": 340
+  },
+  {
+    "file": "fig_031.jpg",
+    "rawNum": 44,
+    "chapter": "11",
+    "page": 57,
+    "figureCode": "Hình 11.2",
+    "caption": "Hình 11.2 (a) Cận cảnh một mảng màu sắc trông như được cấu tạo từ các phần riêng biệt. (b) Hình ảnh soi da của tổn thương cho thấy các chấm và hạt nhỏ, cùng các vùng trắng không có cấu trúc rõ ràng. Có thể thấy nhiều màu sắc và các mạch máu đa dạng.",
+    "width": 906,
+    "height": 341
+  },
+  {
+    "file": "fig_032.jpg",
+    "rawNum": 45,
+    "chapter": "11",
+    "page": 57,
+    "figureCode": "Hình 11.3",
+    "caption": "Hình 11.3 (a) Cận cảnh một nốt sần màu nâu sẫm trên cánh tay phải. (b) Hình ảnh soi da của tổn thương cho thấy một mô hình đa thành phần: Một lớp màng màu xanh lam với các vùng giống sẹo, các hạt màu nâu, các đốm đen.",
+    "width": 908,
+    "height": 341
+  },
+  {
+    "file": "fig_033.jpg",
+    "rawNum": 47,
+    "chapter": "12",
+    "page": 60,
+    "figureCode": "Hình 12.1",
+    "caption": "Hình 12.1. Cận cảnh một nốt sẩn đỏ, màu hồng nhạt trên má trái của một phụ nữ 76 tuổi. (a) Có các vùng sắc tố bất thường và vảy ở vùng ngoại vi. (b) Hình ảnh soi da của tổn thương cho thấy một vùng màu trắng vàng không có cấu trúc với viền màu nâu không có cấu trúc chứa các đường lưới khu trú, một mô hình mạch máu dạng chấm khu trú ở trung tâm và các mạch máu đa hình ở vùng ngoại vi phía trên.",
+    "width": 438,
+    "height": 670
+  },
+  {
+    "file": "fig_034.jpg",
+    "rawNum": 48,
+    "chapter": "12",
+    "page": 61,
+    "figureCode": "Hình 12.2",
+    "caption": "Hình 12.2 (a) Cận cảnh một nốt sẩn đỏ được bao quanh bởi sắc tố nâu và nâu nhạt ở phần lưng trên của một người đàn ông 68 tuổi. (b) Hình ảnh soi da của tổn thương cho thấy một vùng trung tâm màu trắng, không có cấu trúc rõ ràng, với các mạch máu đa dạng trải khắp phần nốt sần. Vùng ngoại vi hiển thị sắc tố nâu không đều với các hạt, cục và đốm.",
+    "width": 443,
+    "height": 636
+  },
+  {
+    "file": "fig_035.jpg",
+    "rawNum": 49,
+    "chapter": "13",
+    "page": 62,
+    "figureCode": "Hình 13.1",
+    "caption": "Hình 13.1 (a) Cận cảnh một nốt sần màu hồng nhạt trên trán đã được sinh thiết trước đó. (b, c) Hình ảnh soi da của tổn thương cho thấy màu trắng và hồng mà không có bất kỳ hình dạng cụ thể nào.",
+    "width": 905,
+    "height": 684
+  },
+  {
+    "file": "fig_036.jpg",
+    "rawNum": 50,
+    "chapter": "13",
+    "page": 63,
+    "figureCode": "Hình 13.2",
+    "caption": "Hình 13.2 (a) Cận cảnh một nốt sần màu trắng, rõ nét trên mũi. (b) Hình ảnh soi da của tổn thương cho thấy màu trắng giống sẹo chiếm ưu thế với một chút ăn mòn ở phần dưới.",
+    "width": 825,
+    "height": 390
+  },
+  {
+    "file": "fig_037.jpg",
+    "rawNum": 52,
+    "chapter": "14",
+    "page": 66,
+    "figureCode": "Hình 14.1",
+    "caption": "Hình 14.1 (a) Cận cảnh khối u ác tính ở âm hộ của một phụ nữ trẻ. (b) Hình ảnh soi da của tổn thương cho thấy mạng lưới sắc tố không đều với màu nâu và hồng chiếm ưu thế cùng các vùng màu trắng.",
+    "width": 382,
+    "height": 913
+  },
+  {
+    "file": "fig_038.jpg",
+    "rawNum": 53,
+    "chapter": "14",
+    "page": 67,
+    "figureCode": "Hình 14.2",
+    "caption": "Hình 14.2 (a) Cận cảnh u hắc tố âm hộ ở phụ nữ 65 tuổi. (b, c) Soi da cho thấy nốt đen có vùng xanh và trắng (b); vùng ngoại vi có sắc tố phẳng không đều phối hợp màu đen, xanh và trắng (c).",
+    "width": 817,
+    "height": 1073
+  },
+  {
+    "file": "fig_039.jpg",
+    "rawNum": 54,
+    "chapter": "14",
+    "page": 68,
+    "figureCode": "Hình 14.3",
+    "caption": "Hình 14.3 (a) Cận cảnh một khối u ác tính ở vùng chi của một phụ nữ 91 tuổi. (b) Hình ảnh soi da của tổn thương cho thấy một mô hình màu nâu đồng nhất với màu đen và xám ở trung tâm của tổn thương.",
+    "width": 820,
+    "height": 307
+  },
+  {
+    "file": "fig_040.jpg",
+    "rawNum": 55,
+    "chapter": "14",
+    "page": 69,
+    "figureCode": "Hình 14.4",
+    "caption": "Hình 14.4 (a) Cận cảnh u hắc tố vùng móng ở nam giới. (b, c) Soi da cho thấy sắc tố nâu không đều chiếm hơn hai phần ba bề mặt bản móng (b) và sắc tố nâu không đều trên bản móng (c).",
+    "width": 930,
+    "height": 895
+  },
+  {
+    "file": "fig_041.jpg",
+    "rawNum": 58,
+    "chapter": "15",
+    "page": 74,
+    "figureCode": "Hình 15.1",
+    "caption": "Hình 15.1 (a) Nốt sần màu da kích thước 5 mm trên lông mày trái của người đàn ông 45 tuổi. (b, c) Soi da ánh sáng phân cực không ép kính (b) và có ép kính (c): thấy mạch máu dạng đường thẳng rõ nét khi không ép, vùng bầu dục xanh xám ngoại vi; khi ép kính thấy rõ cấu trúc trắng hơn, gồm các đường trắng bóng (mũi tên đen) và vòng tròn trắng nhỏ (mũi tên đỏ).",
+    "width": 912,
+    "height": 695
+  },
+  {
+    "file": "fig_042.jpg",
+    "rawNum": 59,
+    "chapter": "16",
+    "page": 77,
+    "figureCode": "Hình 16.1",
+    "caption": "Hình 16.1 U nang biểu bì nang lông đơn độc trên mặt: (a) hình ảnh lâm sàng cho thấy một nốt sẩn sắc tố 7 mm trên lông mày phải của một người đàn ông 82 tuổi; (b) hình ảnh soi da tương ứng cho thấy sự hiện diện của các hạt màu xanh xám phân tán và một số ổ hình bầu dục màu xanh xám (mũi tên đen) trên nền màu nâu. (c) Hình ảnh lâm sàng cho thấy một tổn thương không sắc tố 5 mm ở vùng trước tai phải của một người đàn ông 69 tuổi; (d) Khi soi da, chỉ thấy các mạch máu thẳng và phân nhánh rõ nét trên nền trắng; (e) Hình ảnh lâm sàng của một nốt sần màu da 6 mm nằm trên mũi của một phụ nữ 54 tuổi; (f) Khi soi da, có thể thấy các mạch máu phân nhánh rõ nét trên nền trắng, cùng với các vệt trắng và vòng tròn trắng phân tán khắp tổn thương.",
+    "width": 846,
+    "height": 962
+  },
+  {
+    "file": "fig_043.jpg",
+    "rawNum": 60,
+    "chapter": "16",
+    "page": 78,
+    "figureCode": "Hình 16.2",
+    "caption": "Hình 16.2 Hình ảnh lâm sàng và soi da của u biểu bì nang lông không sắc tố ở một phụ nữ 54 tuổi mắc hội chứng Brooke–Spiegler: (a, c, e) hình ảnh lâm sàng của các sẩn 4–6 mm nằm ở thái dương phải, ngực và vai; (b, d, f) hình ảnh soi da tương ứng cho thấy sự hiện diện của các mạch máu dạng đường thẳng trên nền hồng nhạt trong tất cả các trường hợp.",
+    "width": 846,
+    "height": 963
+  },
+  {
+    "file": "fig_044.jpg",
+    "rawNum": 61,
+    "chapter": "17",
+    "page": 80,
+    "figureCode": "Hình 17.1",
+    "caption": "Hình 17.1 Hình ảnh lâm sàng và soi da của hai trường hợp u biểu bì nang lông dạng xơ hóa có hình dạng mảng: (a) tổn thương thứ nhất nằm ở vùng trước tai trái của một phụ nữ 56 tuổi, đường kính 8 mm và có màu hồng đồng nhất; (b) khi soi da, đặc trưng bởi nền màu hồng và các mạch máu dạng đường thẳng/phân nhánh rõ nét; (c) tổn thương thứ hai nằm ở má phải của một phụ nữ 55 tuổi, đường kính 6 mm và có đặc điểm là màu trắng và trung tâm lõm; (d) khi soi da, có thể thấy một số mạch máu dạng đường thẳng rõ nét trên nền trắng. Một số nang nhỏ giống mụn thịt cũng có thể nhìn thấy ở phần trung tâm của tổn thương.",
+    "width": 884,
+    "height": 649
+  },
+  {
+    "file": "fig_045.jpg",
+    "rawNum": 62,
+    "chapter": "18",
+    "page": 82,
+    "figureCode": "Hình 18.1 (phần 1)",
+    "caption": "Hình 18.1 Hình ảnh lâm sàng và soi da của bốn trường hợp u nguyên bào nang lông: (a, c) trường hợp thứ nhất và thứ hai gồm hai tổn thương dạng sẩn không sắc tố, đường kính 4–5 mm, nằm ở vùng ngực của một phụ nữ 63 tuổi và ở má phải của một người đàn ông 77 tuổi; (b, d) khi soi da, cả hai tổn thương này đều hiển thị các mạch máu dạng đường thẳng và phân nhánh rõ nét trên nền màu hồng nhạt (tổn thương thứ nhất) và màu trắng nhạt (tổn thương thứ hai). Có thể thấy lần lượt một và nhiều hạt màu xanh xám.",
+    "width": 860,
+    "height": 651
+  },
+  {
+    "file": "fig_046.jpg",
+    "rawNum": 63,
+    "chapter": "18",
+    "page": 83,
+    "figureCode": "Hình 18.1 (phần 2)",
+    "caption": "Hình 18.1 Hình ảnh lâm sàng và soi da của bốn trường hợp u nguyên bào nang lông: (e) hình ảnh lâm sàng của một nốt sẩn màu da xuất hiện trong bối cảnh một nốt ruồi dạng cơ quan nằm ở vùng đỉnh đầu của một người đàn ông 26 tuổi; (f) khi soi da, có thể thấy các mạch máu dạng đường thẳng và một ổ hình bầu dục màu xanh xám trên nền trắng hồng, cùng với một số nang giống như mụn thịt; (g) hình ảnh lâm sàng của một nốt sẩn nhỏ có sắc tố nằm ở vùng quanh mắt ngoài bên trái của một người đàn ông 33 tuổi; (h) khi khám soi da, có thể thấy các hạt màu xanh xám phân tán trên nền nâu.",
+    "width": 894,
+    "height": 676
+  },
+  {
+    "file": "fig_047.jpg",
+    "rawNum": 65,
+    "chapter": "19",
+    "page": 86,
+    "figureCode": "Hình 19.1",
+    "caption": "Hình 19.1 Hình ảnh lâm sàng và soi da của một phụ nữ 71 tuổi bị dày sừng nang lông ngược ở bên trái mũi: (a) khi khám lâm sàng có thể thấy một nốt sẩn nhỏ (đường kính 2 mm) màu đỏ và trắng; (b) khi soi da, có một số vùng trắng không có cấu trúc xen kẽ với các đường thẳng/ Có thể nhìn thấy các mạch máu phân nhánh, chủ yếu nằm ở vùng ngoại vi của tổn thương.",
+    "width": 866,
+    "height": 324
+  },
+  {
+    "file": "fig_048.jpg",
+    "rawNum": 66,
+    "chapter": "19",
+    "page": 87,
+    "figureCode": "Hình 19.2",
+    "caption": "Hình 19.2 Hình ảnh lâm sàng và soi da của hai trường hợp u ở phễu nang lông: (a) tổn thương thứ nhất phẳng và không có sắc tố, nằm ở chi dưới của một phụ nữ 54 tuổi; (b) khi soi da, có thể nhận thấy hình dạng giống u xơ da hoặc ung thư biểu mô tế bào đáy, với sự hiện diện của các mạch máu ngắn, rõ nét ở ngoại vi và các mạch máu ngoằn ngoèo hơn ở phần trung tâm, cùng với sự hiện diện của các đường trắng bóng ngắn; (c) tổn thương thứ hai phẳng và không có sắc tố, nằm ở lưng của một người đàn ông 52 tuổi; (d) khi soi da, nó được đặc trưng bởi các mạch máu dạng chấm và mạng lưới sắc tố âm tính, cùng với nền màu nâu, tạo nên vẻ ngoài tổng thể giống như u hắc tố.",
+    "width": 770,
+    "height": 583
+  },
+  {
+    "file": "fig_049.jpg",
+    "rawNum": 68,
+    "chapter": "20",
+    "page": 90,
+    "figureCode": "Hình 20.1",
+    "caption": "Hình 20.1 Đặc điểm lâm sàng và soi da của một khối u nang lông xuất hiện ở vùng trán của một người đàn ông 88 tuổi. (a) Tổn thương không có sắc tố và có bề mặt sần sùi. (b) Khi soi da, có thể thấy các khối sừng và quầng trắng quanh mạch máu.",
+    "width": 269,
+    "height": 812
+  },
+  {
+    "file": "fig_050.jpg",
+    "rawNum": 69,
+    "chapter": "20",
+    "page": 91,
+    "figureCode": "Hình 20.2",
+    "caption": "Hình 20.2 (a) U nang lông ở một người đàn ông 65 tuổi. Tổn thương là một nốt sần không sắc tố, bị loét trên mặt. (b) Khi soi da, có thể thấy các vùng màu trắng và vàng, các mạch máu dạng đường thẳng và một lớp vảy ở trung tâm.",
+    "width": 366,
+    "height": 956
+  },
+  {
+    "file": "fig_051.jpg",
+    "rawNum": 70,
+    "chapter": "20",
+    "page": 91,
+    "figureCode": "Hình 20.3",
+    "caption": "Hình 20.3 (a) Một khối u biểu mô nang lông giống như một vùng rụng tóc sẹo, trên da đầu của một người đàn ông 77 tuổi. (b) Khi soi da, một vài mạch máu dạng đường thẳng có thể nhìn thấy trên nền trắng vàng.",
+    "width": 362,
+    "height": 885
+  },
+  {
+    "file": "fig_052.jpg",
+    "rawNum": 72,
+    "chapter": "21",
+    "page": 94,
+    "figureCode": "Hình 21.1 (phần 1)",
+    "caption": "Hình 21.1 Hình ảnh lâm sàng và soi da của bốn trường hợp u nang lông: (a) tổn thương đầu tiên nằm ở má trái của một thanh niên 16 tuổi. Về mặt lâm sàng, nó xuất hiện dưới dạng một nốt sần đa thùy màu trắng, chắc, kích thước 4 mm; (b) khi soi da, có thể thấy nền màu trắng nâu với một số mạch máu không đều dạng đường thẳng.",
+    "width": 908,
+    "height": 328
+  },
+  {
+    "file": "fig_053.jpg",
+    "rawNum": 73,
+    "chapter": "21",
+    "page": 95,
+    "figureCode": "Hình 21.1 (phần 2)",
+    "caption": "Hình 21.1 Hình ảnh lâm sàng và soi da của bốn trường hợp u nang lông: (c) trường hợp thứ hai nằm ở đùi trái của một phụ nữ 79 tuổi và xuất hiện dưới dạng một nốt sần màu hồng cứng, kích thước 5 mm; (d) khi soi da, có thể thấy một vùng trắng ở trung tâm với hai vết loét nhỏ và một số mạch máu dạng đường thẳng không đều ở phần ngoại vi; (e) tổn thương thứ ba nằm ở má trái của một thanh niên 11 tuổi và được đặc trưng về mặt lâm sàng bởi một nốt sần màu trắng cứng khi sờ nắn, với một phần sắc tố ở ngoại vi; (f) khi khám soi da, có thể thấy nhiều vùng màu vàng xen lẫn với một số vùng màu xanh lam, cùng với một vết loét nhỏ ở phần trên; (g) tổn thương thứ tư bao gồm một nốt sần không sắc tố, kích thước 0,9 cm (khoảng 9 mm theo thước đo) trên cánh tay trái của một người đàn ông 85 tuổi, cứng khi sờ nắn; (h) Khi soi da, vùng da này có đặc điểm là vùng trung tâm màu trắng và vùng ngoại vi màu hồng.",
+    "width": 832,
+    "height": 1049
+  },
+  {
+    "file": "fig_054.jpg",
+    "rawNum": 75,
+    "chapter": "22",
+    "page": 98,
+    "figureCode": "Hình 22.1 (phần 1)",
+    "caption": "Hình 22.1 (a) Nữ bệnh nhân da trắng 62 tuổi, tiền sử 5 năm nổi nhiều nốt sẩn màu trắng ngà đồng nhất không triệu chứng trên mặt. (b) Cận cảnh các nốt sẩn chắc màu trắng ngà đặc trưng của u xơ nang lông (fibrofolliculoma) trong hội chứng Birt–Hogg–Dubé.",
+    "width": 583,
+    "height": 384
+  },
+  {
+    "file": "fig_055.jpg",
+    "rawNum": 77,
+    "chapter": "22",
+    "page": 99,
+    "figureCode": "Hình 22.1 (phần 2)",
+    "caption": "Hình 22.1 (c, d) Soi da các nốt sẩn trên mặt ở bệnh nhân hội chứng Birt–Hogg–Dubé: nền màu trắng đồng nhất phản ánh tình trạng xơ hóa mô đệm dày đặc, kèm các lỗ nang lông ở trung tâm đặc trưng của u xơ nang lông (fibrofolliculoma).",
+    "width": 387,
+    "height": 693
+  },
+  {
+    "file": "fig_056.jpg",
+    "rawNum": 79,
+    "chapter": "23",
+    "page": 103,
+    "figureCode": "Hình 23.1",
+    "caption": "Hình 23.1 Hình ảnh lâm sàng và soi da của các khối u tuyến bã lành tính: (a) hình ảnh lâm sàng của một u tuyến bã nằm trên ngực của một người đàn ông 76 tuổi mắc hội chứng Muir–Torre, xuất hiện dưới dạng một nốt sần màu vàng nhạt kích thước 5 mm; (b) khi soi da, có thể thấy các cấu trúc đa giác màu vàng nhạt không rõ nét ở phần trung tâm và các mạch máu không rõ nét ở ngoại vi của tổn thương (hình thái không có hố trung tâm); (c) hình ảnh lâm sàng của một u tuyến bã nằm trên má phải của cùng bệnh nhân, xuất hiện dưới dạng một nốt sần màu da kích thước 3 mm; (d) khi soi da, có thể thấy một hố nhỏ ở trung tâm chứa đầy chất vô định hình màu vàng nhạt, được bao quanh bởi các mạch máu dạng đường thẳng không rõ nét.",
+    "width": 756,
+    "height": 572
+  },
+  {
+    "file": "fig_057.jpg",
+    "rawNum": 80,
+    "chapter": "23",
+    "page": 103,
+    "figureCode": "Hình 23.2 (phần 1)",
+    "caption": "Hình 23.2 Hình ảnh lâm sàng và soi da của các khối u ác tính trên da: (a, b) hình ảnh lâm sàng của hai khối u ung thư tuyến bã nhờn nằm trên da đầu của một người đàn ông 63 tuổi mắc hội chứng Muir–Torre. Khi khám lâm sàng, hai tổn thương xuất hiện dưới dạng các nốt sần màu da có kích thước 7 mm với vết loét ở trung tâm.",
+    "width": 756,
+    "height": 284
+  },
+  {
+    "file": "fig_058.jpg",
+    "rawNum": 81,
+    "chapter": "23",
+    "page": 104,
+    "figureCode": "Hình 23.2 (phần 2)",
+    "caption": "Hình 23.2 (c, d) Soi da hai tổn thương ung thư tuyến bã ở da đầu: tổn thương đầu tiên có ổ loét trung tâm bao quanh bởi mạch máu dạng đường thẳng không đều, mờ; tổn thương thứ hai có ổ loét trung tâm lớn hơn kèm mạch máu đa hình và mạch máu dạng đường thẳng không rõ nét ở ngoại vi.",
+    "width": 756,
+    "height": 284
+  },
+  {
+    "file": "fig_059.jpg",
+    "rawNum": 83,
+    "chapter": "24",
+    "page": 106,
+    "figureCode": "Hình 24.1",
+    "caption": "Hình 24.1. Cận cảnh một tổn thương dạng nốt sần lồi với bề mặt thùy ở vùng thái dương của da đầu.",
+    "width": 445,
+    "height": 336
+  },
+  {
+    "file": "fig_060.jpg",
+    "rawNum": 84,
+    "chapter": "24",
+    "page": 106,
+    "figureCode": "Hình 24.2",
+    "caption": "Hình 24.2. Ảnh cận cảnh một tổn thương dạng mụn cóc màu vàng ở vùng trán.",
+    "width": 441,
+    "height": 333
+  },
+  {
+    "file": "fig_061.jpg",
+    "rawNum": 85,
+    "chapter": "24",
+    "page": 107,
+    "figureCode": "Hình 24.3",
+    "caption": "Hình 24.3. Ảnh cận cảnh một mảng xơ cứng/dày sừng ở đỉnh đầu.",
+    "width": 444,
+    "height": 335
+  },
+  {
+    "file": "fig_062.jpg",
+    "rawNum": 86,
+    "chapter": "24",
+    "page": 107,
+    "figureCode": "Hình 24.4",
+    "caption": "Hình 24.4 Hình ảnh soi da của tổn thương cho thấy các cấu trúc hình cầu màu vàng ở nền tổn thương và các cấu trúc dạng nhú màu trắng hồng cùng với các mạch máu dạng đường thẳng và đa hình.",
+    "width": 445,
+    "height": 336
+  },
+  {
+    "file": "fig_063.jpg",
+    "rawNum": 87,
+    "chapter": "24",
+    "page": 107,
+    "figureCode": "Hình 24.5",
+    "caption": "Hình 24.5 Hình ảnh soi da của tổn thương cho thấy các lớp vảy màu vàng và các cấu trúc hình cầu màu trắng hồng với các mạch máu không đều.",
+    "width": 427,
+    "height": 322
+  },
+  {
+    "file": "fig_064.jpg",
+    "rawNum": 88,
+    "chapter": "24",
+    "page": 107,
+    "figureCode": "Hình 24.6",
+    "caption": "Hình 24.6. Hình ảnh soi da của tổn thương cho thấy các vùng màu vàng không có cấu trúc với trung tâm màu trắng cùng với các mạch máu dạng đường thẳng.",
+    "width": 427,
+    "height": 322
+  },
+  {
+    "file": "fig_065.jpg",
+    "rawNum": 90,
+    "chapter": "25",
+    "page": 110,
+    "figureCode": "Hình 25.1",
+    "caption": "Hình 25.1 Các trường hợp u tuyến mồ hôi dạng nốt không sắc tố: (a) hình ảnh lâm sàng của một nốt sần 12 mm nằm ở cổ của một phụ nữ 70 tuổi, có vẻ lồi ra ngoài và màu hồng; (b) khi soi da, có thể thấy nền màu hồng với các đường trắng lan tỏa và một số mạch máu dạng đường thẳng không rõ nét ở phần ngoại vi của tổn thương; (c) hình ảnh lâm sàng của một nốt sần màu hồng 6 mm nằm trên trán của một người đàn ông 62 tuổi; (d) khi soi da, có thể thấy một vùng trắng ở trung tâm với một số đường trắng và cấu trúc tròn; ở ngoại vi của tổn thương có một vùng màu hồng với nhiều mạch máu dạng đường thẳng không đều, không rõ nét.",
+    "width": 864,
+    "height": 618
+  },
+  {
+    "file": "fig_066.jpg",
+    "rawNum": 91,
+    "chapter": "25",
+    "page": 111,
+    "figureCode": "Hình 25.2",
+    "caption": "Hình 25.2 Các trường hợp u tuyến mồ hôi dạng nốt có sắc tố: (a) hình ảnh lâm sàng của một nốt sần màu da, kích thước 4 mm trên lưng của một người đàn ông 78 tuổi; (b) sắc tố chỉ có thể được nhận biết khi khám bằng kính soi da (dermatoscope) với một số hạt và vùng màu xanh xám không rõ nét trải rộng khắp tổn thương. Ngoài ra, còn có các mạch máu dạng đường thẳng và phân nhánh, cùng với một số chấm trắng; (c) hình ảnh lâm sàng của một tổn thương dạng nốt màu đỏ và xanh lam, kích thước 10 mm nằm trên cánh tay trái của một người đàn ông 67 tuổi; (d) khi soi bằng kính soi da (dermatoscope), có thể nhận thấy nền màu xám xanh, với nhiều vệt trắng chủ yếu nằm ở phần trung tâm của tổn thương. Ở vùng ngoại vi, có thể thấy các mạch máu không đều, không rõ nét trên nền màu hồng nhạt.",
+    "width": 906,
+    "height": 688
+  },
+  {
+    "file": "fig_067.jpg",
+    "rawNum": 93,
+    "chapter": "26",
+    "page": 115,
+    "figureCode": "Hình 26.1",
+    "caption": "Hình 26.1 Hình ảnh lâm sàng và soi da của hai trường hợp u tuyến trụ: (a) hình ảnh lâm sàng của một nốt sẩn màu hồng và xanh lam kích thước 5 mm nằm ở khóe môi phải của một phụ nữ 68 tuổi; (b) khi soi da, có thể thấy các mạch máu phân nhánh không rõ nét và các vùng màu xanh xám trên nền hồng, cùng với một số đường trắng; (c) hình ảnh lâm sàng của một khối u ba thùy màu da kích thước 15 mm nằm trên đỉnh đầu của một phụ nữ 37 tuổi; (d) khi soi da, có thể thấy một số mạch máu dạng đường thẳng không rõ nét và các cấu trúc tròn màu trắng trên nền hồng.",
+    "width": 908,
+    "height": 884
+  },
+  {
+    "file": "fig_068.jpg",
+    "rawNum": 94,
+    "chapter": "26",
+    "page": 116,
+    "figureCode": "Hình 26.2",
+    "caption": "Hình 26.2 Nhiều u tuyến trụ nằm trên da đầu của một phụ nữ 52 tuổi mắc hội chứng hội chứng Brooke–Spiegler; (a, c, e) khi khám lâm sàng có thể thấy nhiều nốt sần màu hồng nhạt, kích thước từ 8 đến 20 mm; (b, d, f) dưới kính soi da, tất cả các tổn thương đều có đặc điểm là nền màu hồng nhạt (có sắc vàng trong b và f) và các mạch máu nhỏ phân nhánh không rõ nét; cũng có thể thấy các cấu trúc màu trắng (các đường trong b và vách ngăn trong d và f).",
+    "width": 880,
+    "height": 1002
+  },
+  {
+    "file": "fig_069.jpg",
+    "rawNum": 95,
+    "chapter": "27",
+    "page": 118,
+    "figureCode": "Hình 27.1",
+    "caption": "Hình 27.1 Hình ảnh lâm sàng và soi da của một u xoắn tuyến mồ hôi (spiradenoma) nằm ở lưng của một người đàn ông 30 tuổi: (a) khi khám lâm sàng, tổn thương bao gồm một vết đốm màu nâu nhạt 5 mm với một sẩn nhỏ màu trắng nằm ở ngoại vi; (b) khi soi da, có thể thấy nền màu trắng hồng với một cấu trúc tròn màu trắng nằm ở phần ngoại vi.",
+    "width": 427,
+    "height": 653
+  },
+  {
+    "file": "fig_070.jpg",
+    "rawNum": 96,
+    "chapter": "28",
+    "page": 121,
+    "figureCode": "Hình 28.1",
+    "caption": "Hình 28.1 Hình ảnh lâm sàng và soi da của một trường hợp bệnh Paget vú: (a, b) hình ảnh lâm sàng của một mảng ban đỏ 5 cm ở vú phải của một phụ nữ 50 tuổi mắc bệnh ung thư biểu mô tuyến trong ống dẫn sữa ở vú. Mảng ban đỏ bao phủ núm vú, quầng vú và vùng da xung quanh vú. Vùng ban đỏ đậm hơn ở trung tâm và nhạt dần về phía ngoại vi. (c–f) Khi soi da, có thể thấy các vùng màu đỏ sữa (vòng tròn đen), các mạch máu dạng đường thẳng không đều (f) và vảy (mũi tên đen).",
+    "width": 808,
+    "height": 1067
+  },
+  {
+    "file": "fig_071.jpg",
+    "rawNum": 97,
+    "chapter": "28",
+    "page": 122,
+    "figureCode": "Hình 28.2",
+    "caption": "Hình 28.2 Hình ảnh lâm sàng và soi da của một trường hợp bệnh Paget ngoài vú: (a) khi khám lâm sàng, có thể thấy một vết ban đỏ quanh hậu môn với một số tổn thương nhỏ riêng lẻ ở ngoại vi ở một phụ nữ 77 tuổi; (b, c) dưới kính soi da, có thể thấy các mạch máu dạng chấm lan tỏa trên nền hồng đỏ với các vệt trắng.",
+    "width": 630,
+    "height": 805
+  },
+  {
+    "file": "fig_072.jpg",
+    "rawNum": 98,
+    "chapter": "29",
+    "page": 124,
+    "figureCode": "Hình 29.1",
+    "caption": "Hình 29.1 Hình ảnh lâm sàng và soi da của nhiều u tuyến mồ hôi: (a, b) hình ảnh lâm sàng của một phụ nữ 80 tuổi với nhiều u tuyến mồ hôi nằm ở vùng ngực, phân bố đối xứng hai bên. Khi khám lâm sàng, các tổn thương xuất hiện dưới dạng các sẩn nhỏ (đường kính 1–2 mm) màu đỏ; (c, d) khi soi da, có thể thấy nền màu vàng nâu với một số mạch máu nhỏ dạng đường thẳng.",
+    "width": 860,
+    "height": 650
+  },
+  {
+    "file": "fig_073.jpg",
+    "rawNum": 99,
+    "chapter": "29",
+    "page": 125,
+    "figureCode": "Hình 29.2",
+    "caption": "Hình 29.2 Hình ảnh lâm sàng và soi da của hai trường hợp ung thư biểu mô dạng u ống tuyến mồ hôi (syringomatous carcinoma): (a) hình ảnh lâm sàng của một tổn thương dạng sẹo mảng màu trắng nằm trên mũi của một phụ nữ 56 tuổi; (b) khi soi da, có thể thấy nền màu trắng với nhiều mạch máu thẳng và phân nhánh cùng một số vùng màu nâu sẫm; (c) hình ảnh lâm sàng của một tổn thương dạng sẹo mảng màu da, lõm ở trung tâm, nằm trên da đầu của một người đàn ông 65 tuổi; (d) khi soi da, có thể thấy một số mạch máu thẳng và phân nhánh trên nền trắng hồng; một số nang nhỏ giống mụn thịt cũng có thể nhìn thấy.",
+    "width": 758,
+    "height": 651
+  },
+  {
+    "file": "fig_074.jpg",
+    "rawNum": 101,
+    "chapter": "30",
+    "page": 128,
+    "figureCode": "Hình 30.1",
+    "caption": "Hình 30.1 Hình ảnh lâm sàng và soi da của một trường hợp u lỗ tuyến mồ hôi (poroma) nằm ở lưng của một người đàn ông 73 tuổi: (a) khi khám lâm sàng, tổn thương xuất hiện dưới dạng một nốt sần không sắc tố 7 mm với vùng trung tâm bị loét; (b) khi soi da, có thể thấy một số mạch máu dạng đường thẳng, các hạt màu đỏ sữa và các vùng màu trắng đan xen xung quanh mạch máu.",
+    "width": 908,
+    "height": 301
+  },
+  {
+    "file": "fig_075.jpg",
+    "rawNum": 102,
+    "chapter": "30",
+    "page": 129,
+    "figureCode": "Hình 30.2 (phần 1)",
+    "caption": "Hình 30.2 Đặc điểm lâm sàng và soi da của bốn trường hợp u tuyến mồ hôi ngoại tiết: (a) hình ảnh lâm sàng của một tổn thương dạng sẩn màu da, kích thước 6 mm, nằm ở gót chân của một người đàn ông 70 tuổi. Có thể thấy một vết loét ở trung tâm; (b) khám soi da cho thấy một vòng cổ, các hạt màu đỏ sữa ở vùng loét trung tâm và một số mạch máu dạng chấm ở phần ngoại vi của tổn thương; (c) hình ảnh lâm sàng của một tổn thương dạng dát màu hồng, kích thước 8 mm, nằm ở vùng ngực của một người đàn ông 69 tuổi; (d) khi soi da, có thể thấy các mạch máu đa hình với các vùng đan xen màu trắng xung quanh các mạch máu. Một số mạch máu phân nhánh với đầu tròn, còn được gọi là mạch máu “hình chén” hoặc “hình hoa anh đào”, có thể được nhìn thấy ở phần dưới của tổn thương (mũi tên đen); (e) hình ảnh lâm sàng của một sẩn màu đỏ, kích thước 5 mm, nằm ở vùng ngực của một người đàn ông 42 tuổi; (f) Khi soi da, có thể thấy các mạch máu thẳng và phân nhánh trên nền màu hồng nhạt.",
+    "width": 886,
+    "height": 1009
+  },
+  {
+    "file": "fig_076.jpg",
+    "rawNum": 103,
+    "chapter": "30",
+    "page": 130,
+    "figureCode": "Hình 30.2 (phần 2)",
+    "caption": "Hình 30.2 Đặc điểm lâm sàng và soi da của bốn trường hợp u tuyến mồ hôi ngoại tiết: (g) hình ảnh lâm sàng của một mảng da 10 mm với trung tâm màu đỏ và sắc tố ngoại vi nằm trên bụng của một phụ nữ 39 tuổi; (h) khi soi da, ở vùng trung tâm màu đỏ có thể thấy nhiều mạch máu phân nhánh; tuy nhiên, ở vùng ngoại vi, có thể nhìn thấy một số vảy màu vàng và các cấu trúc tròn màu trắng trên nền màu nâu.",
+    "width": 870,
+    "height": 325
+  },
+  {
+    "file": "fig_077.jpg",
+    "rawNum": 104,
+    "chapter": "30",
+    "page": 130,
+    "figureCode": "Hình 30.3",
+    "caption": "Hình 30.3 Hình ảnh lâm sàng và soi da của hai trường hợp ung thư biểu mô tuyến mồ hôi: (a) hình ảnh lâm sàng của một nốt sần loét 10 mm trên chân của một phụ nữ 92 tuổi; (b) khi soi da, có thể thấy một vùng loét trung tâm với các mạch máu đa hình; các cấu trúc màu trắng xuất hiện ở ngoại vi của tổn thương; (c) hình ảnh lâm sàng của một nốt sần màu hồng nhạt và bị loét một phần, kích thước 7 mm, nằm dưới bên trái môi dưới của một phụ nữ 75 tuổi; (d) khi soi da, một số vùng loét có thể nhìn thấy, cùng với các mạch máu đa hình (mạch máu chấm và mạch máu không đều dạng đường thẳng) trên nền màu hồng nhạt.",
+    "width": 757,
+    "height": 624
+  },
+  {
+    "file": "fig_078.jpg",
+    "rawNum": 107,
+    "chapter": "31",
+    "page": 136,
+    "figureCode": "Hình 31.1",
+    "caption": "Hình 31.1 Hình ảnh lâm sàng của DFSP: (a) một mảng cứng, hình dạng bất thường. (b) Soi da cho thấy một vùng mất sắc tố không có cấu trúc và các mạch máu phân nhánh không đều trên nền đỏ nhạt.",
+    "width": 848,
+    "height": 317
+  },
+  {
+    "file": "fig_079.jpg",
+    "rawNum": 108,
+    "chapter": "31",
+    "page": 137,
+    "figureCode": "Hình 31.2",
+    "caption": "Hình 31.2 (a) Quan sát lâm sàng cho thấy một nốt đỏ. (b) Hình ảnh soi da cho thấy sự hiện diện của các mạch máu phân nhánh, nền màu hồng và các vùng giảm sắc tố không có cấu trúc.",
+    "width": 848,
+    "height": 317
+  },
+  {
+    "file": "fig_080.jpg",
+    "rawNum": 109,
+    "chapter": "31",
+    "page": 137,
+    "figureCode": "Hình 31.3",
+    "caption": "Hình 31.3 (a) Hình ảnh lâm sàng cho thấy một nốt đỏ trên vú. Đây là một dạng giống u mạch máu. (b) Hình ảnh soi da cho thấy sự hiện diện của các mạch máu dạng đường thẳng, không đều và phân nhánh, sắp xếp theo kiểu ly tâm trên nền màu hồng nhạt.",
+    "width": 850,
+    "height": 319
+  },
+  {
+    "file": "fig_081.jpg",
+    "rawNum": 111,
+    "chapter": "32",
+    "page": 140,
+    "figureCode": "Hình 32.1",
+    "caption": "Hình 32.1 (a) Hình ảnh lâm sàng của một u xơ vàng không điển hình phát sinh trên da đầu của một người đàn ông 73 tuổi. (b) Soi da cho thấy các vùng màu đỏ và trắng kết hợp với các mạch máu đa hình và vết loét.",
+    "width": 865,
+    "height": 324
+  },
+  {
+    "file": "fig_082.jpg",
+    "rawNum": 112,
+    "chapter": "32",
+    "page": 141,
+    "figureCode": "Hình 32.2",
+    "caption": "Hình 32.2 (a) Hình ảnh lâm sàng cho thấy một nốt đỏ có vảy ở tai của một người đàn ông 79 tuổi. (b) Soi da cho thấy vùng da đỏ kết hợp với loét, đóng vảy và bong tróc.",
+    "width": 864,
+    "height": 325
+  },
+  {
+    "file": "fig_083.jpg",
+    "rawNum": 113,
+    "chapter": "32",
+    "page": 141,
+    "figureCode": "Hình 32.3",
+    "caption": "Hình 32.3 (a) Hình ảnh lâm sàng cho thấy một mảng đỏ trên mũi của một bệnh nhân cao tuổi. (b) Hình ảnh soi da cho thấy sự hiện diện của một vùng màu đỏ với mô hình mạch máu đa dạng bao gồm các mạch máu dạng chấm và các mạch máu ngắn, không đều; ngoài ra, còn có vết loét và vảy.",
+    "width": 848,
+    "height": 317
+  },
+  {
+    "file": "fig_084.jpg",
+    "rawNum": 114,
+    "chapter": "32",
+    "page": 141,
+    "figureCode": "Hình 32.4",
+    "caption": "Hình 32.4 (a) Hình ảnh lâm sàng cho thấy một nốt đỏ trên da đầu bị tổn thương do ánh nắng. (b) Hình ảnh soi da cho thấy sự hiện diện của các mạch máu không đều dạng chấm và dạng đường thẳng cùng các vùng màu đỏ sữa.",
+    "width": 840,
+    "height": 314
+  },
+  {
+    "file": "fig_085.jpg",
+    "rawNum": 115,
+    "chapter": "32",
+    "page": 142,
+    "figureCode": "Hình 32.5",
+    "caption": "Hình 32.5 (a) Một trường hợp u xơ vàng không điển hình được đặc trưng bởi một nốt đỏ ở má. (b) Hình ảnh soi da cho thấy sự hiện diện của các mạch máu đa hình không tập trung và vùng màu trắng.",
+    "width": 892,
+    "height": 315
+  },
+  {
+    "file": "fig_086.jpg",
+    "rawNum": 117,
+    "chapter": "33",
+    "page": 144,
+    "figureCode": "Hình 33.1",
+    "caption": "Hình 33.1 (a) Hình ảnh lâm sàng cho thấy một nốt sần bị loét trên da đầu của một người đàn ông 82 tuổi. (b) Hình ảnh soi da cho thấy sự hiện diện của một vùng màu đỏ và trắng với cấu trúc mạch máu đa dạng bao gồm các mạch máu dạng chấm và dạng đường thẳng không đều; ngoài ra, còn có vết loét và vảy.",
+    "width": 441,
+    "height": 671
+  },
+  {
+    "file": "fig_087.jpg",
+    "rawNum": 119,
+    "chapter": "34",
+    "page": 148,
+    "figureCode": "Hình 34.1",
+    "caption": "Hình 34.1 (a) Một trường hợp MCC hiếm gặp được đặc trưng bởi một nốt đỏ, một vùng phẳng có nền đỏ và dày sừng. (b) Hình ảnh soi da cho thấy sự hiện diện của các mạch máu đa hình không tập trung.",
+    "width": 443,
+    "height": 891
+  },
+  {
+    "file": "fig_088.jpg",
+    "rawNum": 120,
+    "chapter": "34",
+    "page": 149,
+    "figureCode": "Hình 34.2",
+    "caption": "Hình 34.2 (a) Hình ảnh lâm sàng cho thấy một nốt đỏ với nền màu đỏ nhạt trên da đầu. (b) Hình ảnh soi da cho thấy sự hiện diện của các mạch máu không đều dạng đường thẳng và các vùng màu đỏ sữa.",
+    "width": 888,
+    "height": 333
+  },
+  {
+    "file": "fig_089.jpg",
+    "rawNum": 121,
+    "chapter": "34",
+    "page": 149,
+    "figureCode": "Hình 34.3",
+    "caption": "Hình 34.3 (a) Hình ảnh lâm sàng cho thấy một nốt đỏ ở cẳng chân. (b) Hình ảnh soi da cho thấy sự hiện diện của các mạch máu phân nhánh và thẳng không đều cùng với các cấu trúc tinh thể.",
+    "width": 890,
+    "height": 332
+  },
+  {
+    "file": "fig_090.jpg",
+    "rawNum": 122,
+    "chapter": "34",
+    "page": 150,
+    "figureCode": "Hình 34.4",
+    "caption": "Hình 34.4 (a) Hình ảnh lâm sàng của một khối u tế bào Merkel phát sinh ở má trái của một phụ nữ 78 tuổi. (b) Soi da cho thấy các vùng màu đỏ sữa và các mạch máu dạng đường thẳng không đều.",
+    "width": 906,
+    "height": 339
+  },
+  {
+    "file": "fig_091.jpg",
+    "rawNum": 124,
+    "chapter": "35",
+    "page": 152,
+    "figureCode": "Hình 35.1",
+    "caption": "Hình 35.1 (a) Hình ảnh lâm sàng cho thấy một nốt đỏ ở cẳng chân của một phụ nữ 75 tuổi. (b) Hình ảnh soi da cho thấy sự hiện diện của các vùng màu trắng đỏ đồng nhất, không có cấu trúc rõ ràng, có vảy.",
+    "width": 796,
+    "height": 525
+  },
+  {
+    "file": "fig_092.jpg",
+    "rawNum": 125,
+    "chapter": "35",
+    "page": 153,
+    "figureCode": "Hình 35.2",
+    "caption": "Hình 35.2 (a) Hình ảnh lâm sàng sarcoma Kaposi ở bàn chân người đàn ông 75 tuổi với nhiều nốt sẫm màu ở chi dưới và bàn chân. (b) Soi da phân cực cho thấy sắc tố xanh đỏ và kiểu hình cầu vồng (rainbow pattern).",
+    "width": 1033,
+    "height": 504
+  },
+  {
+    "file": "fig_093.jpg",
+    "rawNum": 126,
+    "chapter": "35",
+    "page": 153,
+    "figureCode": "Hình 35.3",
+    "caption": "Hình 35.3 (a) Hình ảnh lâm sàng cho thấy một nốt đỏ với nền đỏ trên cánh tay của một phụ nữ 84 tuổi. (b) Hình ảnh soi da cho thấy sự hiện diện của các vùng không có cấu trúc màu trắng đỏ, phản ánh bản chất mạch máu của bệnh sarcoma Kaposi.",
+    "width": 893,
+    "height": 334
+  },
+  {
+    "file": "fig_094.jpg",
+    "rawNum": 127,
+    "chapter": "35",
+    "page": 154,
+    "figureCode": "Hình 35.4",
+    "caption": "Hình 35.4 (a) Tổn thương đơn độc ở cánh tay dạng nốt đỏ có vảy. (b) Soi da cho thấy vùng màu xanh đỏ, kiểu hình cầu vồng và bề mặt có vảy.",
+    "width": 1032,
+    "height": 504
+  },
+  {
+    "file": "fig_095.jpg",
+    "rawNum": 128,
+    "chapter": "35",
+    "page": 154,
+    "figureCode": "Hình 35.5",
+    "caption": "Hình 35.5 (a) Hình ảnh lâm sàng cho thấy các nốt đỏ trên bàn chân của một người đàn ông 67 tuổi. (b) Hình ảnh soi da cho thấy sự hiện diện của nền màu xanh đỏ, \"mẫu cầu vồng\" và chứng dày sừng.",
+    "width": 904,
+    "height": 339
+  },
+  {
+    "file": "fig_096.jpg",
+    "rawNum": 129,
+    "chapter": "35",
+    "page": 155,
+    "figureCode": "Hình 35.6",
+    "caption": "Hình 35.6 (a) Hình ảnh lâm sàng của bệnh sarcoma Kaposi phát sinh ở chân của một phụ nữ 72 tuổi. (b) Soi da cho thấy màu trắng đỏ (a); các hạt nhỏ màu nâu được quan sát thấy ở một vài vị trí (b); và \"mẫu cầu vồng\" được nhìn thấy dưới kính soi da phân cực.",
+    "width": 860,
+    "height": 323
+  },
+  {
+    "file": "fig_097.jpg",
+    "rawNum": 130,
+    "chapter": "35",
+    "page": 155,
+    "figureCode": "Hình 35.7",
+    "caption": "Hình 35.7 (a) Hai nốt sần màu tím trên cánh tay phụ nữ 76 tuổi. (b) Soi da phân cực cho thấy nền trắng đỏ và kiểu hình cầu vồng.",
+    "width": 1034,
+    "height": 504
+  },
+  {
+    "file": "fig_098.jpg",
+    "rawNum": 131,
+    "chapter": "36",
+    "page": 156,
+    "figureCode": "Hình 36.1",
+    "caption": "Hình 36.1 U mạch máu ác tính ở da đầu. (a, b) Về mặt lâm sàng, nó xuất hiện như một tổn thương nổi, dạng nốt sần và loét trên da đầu. (c, d) Soi da cho thấy các vùng màu trắng sữa và đỏ không có cấu trúc, vảy và lớp vỏ cứng.",
+    "width": 908,
+    "height": 686
+  },
+  {
+    "file": "fig_099.jpg",
+    "rawNum": 132,
+    "chapter": "36",
+    "page": 157,
+    "figureCode": "Hình 36.2",
+    "caption": "Hình 36.2 (a) Hình ảnh lâm sàng cho thấy một vùng loét ở tai với một nốt đỏ bên dưới. (b) Hình ảnh soi da cho thấy sự hiện diện của các mạch máu không đều, đa hình và các vùng không có cấu trúc, màu đỏ đến tím xen lẫn với các cấu trúc hình cầu nhỏ màu vàng.",
+    "width": 896,
+    "height": 336
+  },
+  {
+    "file": "fig_100.jpg",
+    "rawNum": 133,
+    "chapter": "36",
+    "page": 158,
+    "figureCode": "Hình 36.3",
+    "caption": "Hình 36.3 (a–c) Hình ảnh lâm sàng cho thấy các nốt đỏ trên một tổn thương phẳng, đỏ ở mặt và da đầu. (d–f) Hình ảnh soi da cho thấy sự hiện diện của các vùng không có cấu trúc, màu đỏ đến tím hoặc xanh lam.",
+    "width": 900,
+    "height": 1028
+  },
+  {
+    "file": "fig_101.jpg",
+    "rawNum": 134,
+    "chapter": "36",
+    "page": 159,
+    "figureCode": "Hình 36.4",
+    "caption": "Hình 36.4 (a) Ca hiếm gặp u mạch máu ác tính do xạ trị (RIA) biểu hiện vùng phẳng trên nền đỏ. (b) Soi da cho thấy vùng trắng hồng đồng nhất không cấu trúc, tăng đậm màu ở vùng ngoại vi.",
+    "width": 949,
+    "height": 464
+  },
+  {
+    "file": "fig_102.jpg",
+    "rawNum": 135,
+    "chapter": "37",
+    "page": 160,
+    "figureCode": "Hình 37.1",
+    "caption": "Hình 37.1 (a) Khám lâm sàng cho thấy một nốt sần màu đỏ, rõ nét, không triệu chứng, phát triển nhanh và có thâm nhiễm. (b) Quan sát dưới kính soi da (dermatoscope), khối u có màu nền hồng nhạt và một vài mạch máu dạng chấm và dạng đường thẳng.",
+    "width": 420,
+    "height": 883
   }
 ]
