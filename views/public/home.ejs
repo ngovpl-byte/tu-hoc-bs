@@ -116,7 +116,7 @@
   <section class="asps-title-panel" id="catalog-directory">
     <img src="<%= assetBase %>images/asps-ring-teal.svg" alt="" class="asps-title-ring" width="60" height="60" loading="lazy" decoding="async">
     <h3>Thư viện Học liệu Lâm sàng</h3>
-    <p class="asps-title-sub">Học thử 30% đầu miễn phí trực tiếp trên trình duyệt · Hỗ trợ lọc theo chuyên khoa và cấp độ đào tạo.</p>
+    <p class="asps-title-sub">Học trực tiếp trên trình duyệt · Hỗ trợ lọc theo chuyên khoa và cấp độ đào tạo.</p>
   </section>
 
   <!-- Band 5: Aqua Waves Panel with Flat White 4-Column Cards -->
@@ -174,7 +174,6 @@
             <% catApps.forEach(app => {
               const levelKey = app.level || 'sau-dai-hoc';
               const levelText = LEVEL_LABELS[levelKey] || 'Sau đại học';
-              const isPaidApp = typeof payCfg !== 'undefined' && payCfg && payCfg.paywallEnabled && Number(app.is_paid) === 1;
             %>
               <article class="tuhoc-card" data-catalog-item data-group="<%= cat.group_slug || 'chuyen-khoa-le' %>" data-topics="<%= cat.slug %>" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') + ' ' + cat.name %>">
                 <div class="asps-card-kicker"><%= levelText %></div>
@@ -187,13 +186,6 @@
                       <li><%= h %></li>
                     <% }) %>
                   </ul>
-                <% } %>
-                <% if (isPaidApp) { %>
-                  <div class="asps-card-access">
-                    <%= payCfg.freePreviewPercent > 0 ? `Học thử ${payCfg.freePreviewPercent}% đầu miễn phí` : 'Cần mở khóa' %>
-                  </div>
-                <% } else { %>
-                  <div class="asps-card-access free">Miễn phí</div>
                 <% } %>
                 <div class="tuhoc-actions">
                   <a href="<%= viewerHref(app.slug) %>" class="asps-card-link">Vào học ngay →</a>
@@ -224,7 +216,6 @@
                 <h3><a href="<%= viewerHref(app.slug) %>"><%= app.short_title || app.title %></a></h3>
                 <% if (app.subtitle) { %><div class="tuhoc-subtitle"><%= app.subtitle %></div><% } %>
                 <% if (app.stats) { %><div class="tuhoc-stats"><%= app.stats %></div><% } %>
-                <div class="asps-card-access free">Miễn phí</div>
                 <div class="tuhoc-actions">
                   <a href="<%= viewerHref(app.slug) %>" class="asps-card-link">Vào học ngay →</a>
                   <a href="<%= app.launchUrl %>" target="_blank" rel="noopener nofollow" class="asps-card-ext">Toàn màn hình ↗</a>
