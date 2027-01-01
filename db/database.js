@@ -533,6 +533,12 @@ CREATE TABLE IF NOT EXISTS member_unlocks (
   PRIMARY KEY (member_id, app_slug)
 );
 
+CREATE TABLE IF NOT EXISTS password_resets (
+  token_hash TEXT PRIMARY KEY,
+  member_id INTEGER NOT NULL,
+  expires_at INTEGER NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS settings (
   key TEXT PRIMARY KEY,
   value TEXT DEFAULT ''

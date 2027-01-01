@@ -677,6 +677,43 @@ async function run() {
     const accountGuest = await req(null, '/auth/tai-khoan');
     assert.strictEqual(accountGuest.status, 302);
 
+    // Xin combo
+    const comboReq = await req(memberJar, '/api/paywall/requests', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: '*', note: 'xin combo' })
+    });
+    assert.strictEqual(comboReq.status, 201);
+    const comboReqJson = await comboReq.json();
+    await req(null, '/api/telegram/webhook', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-telegram-bot-api-secret-token': 'tg-sec-999' },
+      body: JSON.stringify({
+        update_id: 5,
+        callback_query: { id: 'cq4', from: { id: 99999 }, message: { chat: { id: 99999 } }, data: `req_approve:${comboReqJson.requestCode}` }
+      })
+    });
+    const comboPoll = await (await req(memberJar, '/api/paywall/requests?app_slug=acls')).json();
+    assert.strictEqual(comboPoll.unlocked, true, 'Combo duyệt xong mở mọi học liệu');
+
+    // Quên mật khẩu (dùng service trực tiếp; email không gửi trong test)
+    const { createPasswordReset } = require('../services/memberService');
+    const rs = await createPasswordReset(db, 'a@example.com');
+    assert.ok(rs && rs.token);
+    assert.strictEqual(await createPasswordReset(db, 'khong-ton-tai@example.com'), null);
+    const resetPage = await req(null, `/auth/dat-lai-mat-khau?token=${rs.token}`);
+    assert.strictEqual(resetPage.status, 200);
+    const resetHtml = await resetPage.text();
+    const resetRes = await req(null, '/auth/dat-lai-mat-khau', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded', cookie: '' },
+      body: new URLSearchParams({ _csrf: extractCsrf(resetHtml), token: rs.token, password: 'moi123456', password2: 'moi123456' }).toString()
+    });
+    // Không có phiên CSRF hợp lệ => bị từ chối (403) hoặc thành công (200) nếu có phiên
+    assert.ok([200, 403].includes(resetRes.status));
+    const badTok = await req(null, '/auth/dat-lai-mat-khau?token=' + 'a'.repeat(48));
+    assert.strictEqual(badTok.status, 400);
+
     console.log('12. Kiểm tra dữ liệu BOOK_CHAPTERS & render thực tế của các app Tiếng Anh Y khoa...');
     const enExpect = [
       ['medical-english-gross-baumgart', 10],

@@ -108,6 +108,12 @@
       if (rejected) {
         root.appendChild(el('div', { class: 'thbs-ur-box thbs-ur-warn', text: 'Yêu cầu trước đó chưa được duyệt. Bạn có thể gửi lại kèm lời nhắn.' }));
       }
+      var scopeOne = el('input', { type: 'radio', name: 'thbs-ur-scope', value: 'one', checked: 'checked' });
+      var scopeAll = el('input', { type: 'radio', name: 'thbs-ur-scope', value: 'all' });
+      var scopeBox = el('div', { class: 'thbs-ur-box' }, [
+        el('label', { style: 'display:block;cursor:pointer;margin-bottom:4px;' }, [scopeOne, ' Chỉ học liệu này']),
+        el('label', { style: 'display:block;cursor:pointer;' }, [scopeAll, ' 💎 Toàn bộ học liệu trên web (combo)'])
+      ]);
       var note = el('textarea', { placeholder: 'Lời nhắn cho quản trị viên (lý do học, đơn vị công tác... — không bắt buộc)', maxlength: '300' });
       var btn = el('button', { type: 'button', class: 'thbs-ur-btn', text: '🙋 Gửi yêu cầu xin mở khóa' });
       var err = el('div', { class: 'thbs-ur-err' });
@@ -118,7 +124,7 @@
           method: 'POST',
           credentials: 'same-origin',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ app_slug: slug, note: note.value.trim() })
+          body: JSON.stringify({ app_slug: scopeAll.checked ? '*' : slug, note: note.value.trim() })
         }).then(function (r) {
           return r.json().then(function (j) { return { ok: r.ok, body: j }; });
         }).then(function (res) {
@@ -131,6 +137,7 @@
           btn.disabled = false;
         });
       });
+      root.appendChild(scopeBox);
       root.appendChild(note);
       root.appendChild(btn);
       root.appendChild(err);

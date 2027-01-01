@@ -177,7 +177,32 @@ async function sendTestEmail(db, toEmail, baseUrl) {
   return { sent: true, to: cleanTo, driveUrl };
 }
 
+async function sendPasswordResetEmail(db, toEmail, resetUrl) {
+  const to = extractEmail(toEmail);
+  if (!to) return { sent: false, reason: 'no_email' };
+  const payCfg = await getPaymentConfig(db);
+  if (!payCfg.smtpUser || !payCfg.smtpPass) return { sent: false, reason: 'smtp_not_configured' };
+  const port = Number(payCfg.smtpPort) || 465;
+  const transporter = nodemailer.createTransport({
+    host: payCfg.smtpHost || 'smtp.gmail.com',
+    port,
+    secure: port === 465,
+    auth: { user: payCfg.smtpUser, pass: payCfg.smtpPass }
+  });
+  const from = formatFromHeader(payCfg.smtpFrom, payCfg.smtpUser);
+  const safeUrl = escHtml(resetUrl);
+  await transporter.sendMail({
+    from,
+    to,
+    subject: '🔑 Đặt lại mật khẩu tài khoản Tự học BS',
+    text: `Bạn (hoặc ai đó) vừa yêu cầu đặt lại mật khẩu. Mở liên kết sau (hiệu lực 60 phút):\n${resetUrl}\n\nNếu không phải bạn, hãy bỏ qua email này.`,
+    html: `<p>Bạn (hoặc ai đó) vừa yêu cầu đặt lại mật khẩu tài khoản <b>Tự học BS</b>.</p><p><a href="${safeUrl}" style="display:inline-block;padding:10px 18px;background:#0d7377;color:#fff;border-radius:6px;text-decoration:none;font-weight:700;">Đặt lại mật khẩu</a></p><p style="font-size:13px;color:#64748b;">Liên kết có hiệu lực 60 phút. Nếu không phải bạn, hãy bỏ qua email này.</p>`
+  });
+  return { sent: true, to };
+}
+
 module.exports = {
+  sendPasswordResetEmail,
   extractEmail,
   resolveBonusDriveUrl,
   buildThankYouEmailContent,

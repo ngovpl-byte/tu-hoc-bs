@@ -5,9 +5,12 @@ const crypto = require('crypto');
 const bcrypt = require('bcryptjs');
 const { getDb } = require('../db/database');
 const { getPaymentConfig } = require('../services/paymentService');
+const { sendPasswordResetEmail } = require('../services/emailService');
+const { createPasswordReset, findPasswordReset, consumePasswordReset } = require('../services/memberService');
 const {
   verifyCsrf,
   createRateLimiter,
+  getSafeBaseUrl,
   isLoginBlocked,
   recordFailedLogin,
   clearFailedLogin
@@ -254,6 +257,83 @@ function createAuthRouter() {
       await db.prepare('UPDATE members SET password_hash = ? WHERE id = ?').run(await bcrypt.hash(pw, 10), row.id);
       await db.flush();
       await renderAccount(req, res, { msg: 'Đã đổi mật khẩu.' });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  // ===== QUÊN MẬT KHẨU (gửi link qua email, dùng 1 lần, hiệu lực 60 phút) =====
+  const forgotLimiter = createRateLimiter({
+    windowMs: 60 * 60 * 1000,
+    max: 8,
+    message: 'Bạn đã yêu cầu quá nhiều lần. Vui lòng thử lại sau.'
+  });
+
+  function renderSimple(res, view, status, extra = {}) {
+    res.status(status).render(view, {
+      title: 'Quên mật khẩu',
+      error: null,
+      info: null,
+      token: '',
+      canonicalPath: '/auth/quen-mat-khau',
+      isStatic: false,
+      staticPrefix: '/',
+      ...extra
+    });
+  }
+
+  router.get('/quen-mat-khau', (req, res) => renderSimple(res, 'auth/member-forgot', 200));
+
+  router.post('/quen-mat-khau', forgotLimiter, verifyCsrf, async (req, res, next) => {
+    try {
+      const reset = await createPasswordReset(db, req.body.email);
+      let smtpOk = true;
+      if (reset) {
+        const url = `${getSafeBaseUrl(req)}/auth/dat-lai-mat-khau?token=${reset.token}`;
+        try {
+          const r = await sendPasswordResetEmail(db, reset.member.email, url);
+          if (!r.sent) smtpOk = false;
+        } catch (e) {
+          smtpOk = false;
+          console.error('[Reset email]', e.message || e);
+        }
+      }
+      // Luôn trả cùng một thông báo để không lộ email nào đã đăng ký
+      renderSimple(res, 'auth/member-forgot', 200, {
+        info: smtpOk
+          ? 'Nếu email này đã đăng ký, chúng tôi vừa gửi link đặt lại mật khẩu (hiệu lực 60 phút). Hãy kiểm tra cả mục Spam.'
+          : 'Hệ thống chưa gửi được email. Vui lòng nhắn quản trị viên qua Telegram để được đặt lại mật khẩu.'
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/dat-lai-mat-khau', async (req, res, next) => {
+    try {
+      const token = String(req.query.token || '');
+      const ok = await findPasswordReset(db, token);
+      if (!ok) return renderSimple(res, 'auth/member-forgot', 400, { error: 'Link không hợp lệ hoặc đã hết hạn. Hãy yêu cầu link mới.' });
+      renderSimple(res, 'auth/member-reset', 200, { title: 'Đặt lại mật khẩu', token });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/dat-lai-mat-khau', forgotLimiter, verifyCsrf, async (req, res, next) => {
+    try {
+      const token = String(req.body.token || '');
+      const pw = String(req.body.password || '');
+      const pw2 = String(req.body.password2 || '');
+      if (pw.length < 6 || pw.length > 100) {
+        return renderSimple(res, 'auth/member-reset', 400, { title: 'Đặt lại mật khẩu', token, error: 'Mật khẩu cần từ 6 đến 100 ký tự.' });
+      }
+      if (pw !== pw2) {
+        return renderSimple(res, 'auth/member-reset', 400, { title: 'Đặt lại mật khẩu', token, error: 'Hai lần nhập mật khẩu không khớp.' });
+      }
+      const done = await consumePasswordReset(db, token, await bcrypt.hash(pw, 10));
+      if (!done) return renderSimple(res, 'auth/member-forgot', 400, { error: 'Link không hợp lệ hoặc đã hết hạn. Hãy yêu cầu link mới.' });
+      renderMemberPage(res, 'auth/member-login', 200, { next: '/', info: 'Đã đặt lại mật khẩu. Hãy đăng nhập.' });
     } catch (err) {
       next(err);
     }

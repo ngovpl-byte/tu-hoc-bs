@@ -18,6 +18,7 @@
   <div class="asps-container">
     <div class="member-card">
       <% if (error) { %><div class="member-alert"><%= error %></div><% } %>
+      <% if (typeof info !== 'undefined' && info) { %><div class="member-alert" style="background:#ecfdf5;border-color:#86efac;color:#166534;"><%= info %></div><% } %>
       <form method="POST" action="/auth/dang-nhap" autocomplete="on">
         <input type="hidden" name="_csrf" value="<%= csrfToken %>">
         <input type="hidden" name="next" value="<%= nextVal %>">
@@ -27,6 +28,7 @@
         <input type="password" id="password" name="password" required>
         <button type="submit" class="member-btn">Đăng nhập</button>
       </form>
+      <p class="member-foot"><a href="/auth/quen-mat-khau">Quên mật khẩu?</a></p>
       <p class="member-foot">Chưa có tài khoản? <a href="/auth/dang-ky?next=<%= encodeURIComponent(nextVal) %>">Đăng ký miễn phí</a></p>
     </div>
   </div>

@@ -153,7 +153,12 @@ function createPaymentsRouter() {
       if (!slug) return res.status(400).json({ error: 'Thiếu app_slug.' });
       const unlocks = await loadMemberUnlocks(db, sessionMember.id);
       const unlocked = unlocks.has(slug) || unlocks.has('*');
-      const latest = await getLatestRequest(db, sessionMember.id, slug);
+      const latestOwn = await getLatestRequest(db, sessionMember.id, slug);
+      const latestCombo = await getLatestRequest(db, sessionMember.id, '*');
+      const candidates = [latestOwn, latestCombo].filter(Boolean);
+      const latest = candidates.find((r) => r.status === 'pending')
+        || candidates.sort((a, b) => Number(b.id) - Number(a.id))[0]
+        || null;
       const cfg = await getPaymentConfig(db);
       res.json({
         loggedIn: true,

@@ -268,7 +268,7 @@ async function notifyAdminUnlockRequest(db, cfg, request, member) {
 async function notifyRequesterDecision(db, cfg, request, approved, baseUrl) {
   if (!cfg.telegramBotToken || !request || !request.telegram_chat_id) return { sent: false };
   const cleanBase = (baseUrl || getBaseUrl(null)).replace(/\/+$/, '');
-  const url = `${cleanBase}/hoc/${encodeURIComponent(request.app_slug)}`;
+  const url = request.app_slug === '*' ? cleanBase : `${cleanBase}/hoc/${encodeURIComponent(request.app_slug)}`;
   const text = approved
     ? `🎉 <b>Yêu cầu của bạn đã được duyệt!</b>\n📘 ${escHtml(request.app_title || request.app_slug)}\n\nĐăng nhập tài khoản trên web và tải lại trang để học toàn bộ nội dung.`
     : `Rất tiếc, yêu cầu xin mở khóa <b>${escHtml(request.app_title || request.app_slug)}</b> chưa được duyệt lần này.`;
