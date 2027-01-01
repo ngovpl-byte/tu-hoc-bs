@@ -1,0 +1,134 @@
+<%- include('partials/layout-top') %>
+<%
+  const TYPE_LABELS = {
+    'sai-sot': { label: '🩺 Báo sai sót', badge: 'badge-amber' },
+    'cai-thien': { label: '💡 Cải thiện web', badge: 'badge-blue' },
+    'giao-dien-loi': { label: '⚙️ Lỗi kỹ thuật', badge: 'badge-purple' },
+    'de-xuat-sach': { label: '📚 Đề xuất sách', badge: 'badge-green' }
+  };
+%>
+
+<div class="admin-header">
+  <h1>📩 Góp ý &amp; Báo lỗi từ Bạn đọc</h1>
+  <% if (counts.newCount > 0) { %>
+    <form method="POST" action="/admin/feedback/resolve-all-new" style="margin:0;" onsubmit="return confirm('Đánh dấu tất cả <%= counts.newCount %> góp ý mới là Đã xử lý?');">
+      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+      <button type="submit" class="btn btn-secondary">✅ Đánh dấu tất cả đã đọc (<%= counts.newCount %>)</button>
+    </form>
+  <% } %>
+</div>
+
+<% if (flash) { %>
+  <div class="alert alert-<%= flash.type === 'error' ? 'error' : 'success' %>"><%= flash.message %></div>
+<% } %>
+
+<div class="stats-grid">
+  <div class="stat-card">
+    <div class="stat-label">Tổng số góp ý</div>
+    <div class="stat-value"><%= counts.total %></div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Mới / Chưa xử lý</div>
+    <div class="stat-value" style="color:#d97706;"><%= counts.newCount %></div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Đang xử lý</div>
+    <div class="stat-value" style="color:#0369a1;"><%= counts.inProgressCount %></div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Đã hoàn tất</div>
+    <div class="stat-value" style="color:#16a34a;"><%= counts.resolvedCount %></div>
+  </div>
+</div>
+
+<div class="card">
+  <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:14px;">
+    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+      <a href="/admin/feedback?status=all&type=<%= filterType %>" class="btn btn-sm <%= filterStatus === 'all' ? 'btn-primary' : 'btn-secondary' %>">Tất cả (<%= counts.total %>)</a>
+      <a href="/admin/feedback?status=new&type=<%= filterType %>" class="btn btn-sm <%= filterStatus === 'new' ? 'btn-primary' : 'btn-secondary' %>">Mới (<%= counts.newCount %>)</a>
+      <a href="/admin/feedback?status=in_progress&type=<%= filterType %>" class="btn btn-sm <%= filterStatus === 'in_progress' ? 'btn-primary' : 'btn-secondary' %>">Đang xử lý (<%= counts.inProgressCount %>)</a>
+      <a href="/admin/feedback?status=resolved&type=<%= filterType %>" class="btn btn-sm <%= filterStatus === 'resolved' ? 'btn-primary' : 'btn-secondary' %>">Đã xử lý (<%= counts.resolvedCount %>)</a>
+    </div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+      <a href="/admin/feedback?status=<%= filterStatus %>&type=all" class="btn btn-sm <%= filterType === 'all' ? 'btn-primary' : 'btn-secondary' %>">Mọi loại</a>
+      <a href="/admin/feedback?status=<%= filterStatus %>&type=sai-sot" class="btn btn-sm <%= filterType === 'sai-sot' ? 'btn-primary' : 'btn-secondary' %>">🩺 Sai sót</a>
+      <a href="/admin/feedback?status=<%= filterStatus %>&type=cai-thien" class="btn btn-sm <%= filterType === 'cai-thien' ? 'btn-primary' : 'btn-secondary' %>">💡 Cải thiện</a>
+      <a href="/admin/feedback?status=<%= filterStatus %>&type=giao-dien-loi" class="btn btn-sm <%= filterType === 'giao-dien-loi' ? 'btn-primary' : 'btn-secondary' %>">⚙️ Kỹ thuật</a>
+      <a href="/admin/feedback?status=<%= filterStatus %>&type=de-xuat-sach" class="btn btn-sm <%= filterType === 'de-xuat-sach' ? 'btn-primary' : 'btn-secondary' %>">📚 Đề xuất sách</a>
+    </div>
+  </div>
+
+  <% if (!feedbacks.length) { %>
+    <p style="color:#64748b;padding:12px 0;">Không có góp ý nào phù hợp với bộ lọc hiện tại.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:150px;">Thời gian / Loại</th>
+            <th style="width:200px;">Trang / Học liệu</th>
+            <th>Nội dung góp ý &amp; Người gửi</th>
+            <th style="width:270px;">Trạng thái &amp; Ghi chú xử lý</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% feedbacks.forEach(fb => {
+            const tInfo = TYPE_LABELS[fb.feedback_type] || { label: fb.feedback_type, badge: 'badge-gray' };
+          %>
+            <tr>
+              <td>
+                <span class="badge <%= tInfo.badge %>"><%= tInfo.label %></span>
+                <div style="font-size:0.78rem;color:#64748b;margin-top:6px;"><%= fb.created_at %></div>
+                <div style="margin-top:4px;">
+                  <% if (fb.status === 'resolved') { %>
+                    <span class="badge badge-green">Đã xử lý</span>
+                  <% } else if (fb.status === 'in_progress') { %>
+                    <span class="badge badge-blue">Đang sửa</span>
+                  <% } else { %>
+                    <span class="badge badge-amber">Mới</span>
+                  <% } %>
+                </div>
+              </td>
+              <td>
+                <% if (fb.app_slug) { %>
+                  <a href="/hoc/<%= encodeURIComponent(fb.app_slug) %>" target="_blank"><strong><%= fb.app_title || fb.app_slug %></strong> ↗</a>
+                  <br><small style="color:#64748b;">/<%= fb.app_slug %></small>
+                <% } else if (fb.page_url) { %>
+                  <a href="<%= fb.page_url %>" target="_blank"><code><%= fb.page_url %></code> ↗</a>
+                <% } else { %>
+                  <span style="color:#64748b;">Trang chung</span>
+                <% } %>
+              </td>
+              <td>
+                <div style="white-space:pre-wrap;line-height:1.5;color:#0f172a;margin-bottom:8px;"><%= fb.message %></div>
+                <div style="font-size:0.8rem;color:#475569;">
+                  👤 <strong><%= fb.sender_name || (fb.member_username ? ('@' + fb.member_username) : 'Ẩn danh') %></strong>
+                  <% if (fb.sender_contact) { %> · Liên hệ: <code><%= fb.sender_contact %></code><% } %>
+                  <% if (fb.member_username) { %> · TK: <code><%= fb.member_username %></code><% } %>
+                </div>
+              </td>
+              <td>
+                <form method="POST" action="/admin/feedback/<%= fb.id %>/update" style="margin-bottom:6px;">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                  <select name="status" style="width:100%;padding:5px 8px;border:1px solid #cbd5e1;border-radius:5px;margin-bottom:5px;font-size:0.82rem;">
+                    <option value="new" <%= fb.status === 'new' ? 'selected' : '' %>>⏳ Mới / Chưa đọc</option>
+                    <option value="in_progress" <%= fb.status === 'in_progress' ? 'selected' : '' %>>🔨 Đang kiểm tra / sửa</option>
+                    <option value="resolved" <%= fb.status === 'resolved' ? 'selected' : '' %>>✅ Đã sửa / Hoàn tất</option>
+                  </select>
+                  <input type="text" name="admin_note" value="<%= fb.admin_note || '' %>" placeholder="Ghi chú nội bộ..." style="width:100%;padding:5px 8px;border:1px solid #cbd5e1;border-radius:5px;margin-bottom:5px;font-size:0.82rem;">
+                  <button type="submit" class="btn btn-primary btn-sm">Lưu trạng thái</button>
+                </form>
+                <form method="POST" action="/admin/feedback/<%= fb.id %>/delete" style="margin:0;" onsubmit="return confirm('Xóa góp ý này?');">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                  <button type="submit" class="btn btn-danger btn-sm">Xóa</button>
+                </form>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>
+
+<%- include('partials/layout-bottom') %>

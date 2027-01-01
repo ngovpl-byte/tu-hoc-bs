@@ -1,0 +1,234 @@
+<%- include('partials/layout-top') %>
+
+<div class="admin-header">
+  <h1>👑 Quản lý Thành viên, Sách tặng Tháng &amp; Yêu cầu Sách</h1>
+  <a href="/thanh-vien" target="_blank" class="btn btn-secondary">Xem trang Thành viên ↗</a>
+</div>
+
+<% if (flash) { %>
+  <div class="alert alert-<%= flash.type === 'error' ? 'error' : 'success' %>"><%= flash.message %></div>
+<% } %>
+
+<div class="stats-grid">
+  <div class="stat-card">
+    <div class="stat-label">Tổng tài khoản đăng ký</div>
+    <div class="stat-value"><%= members.length %></div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Thành viên VIP đang hoạt động</div>
+    <div class="stat-value" style="color:#d97706;"><%= activeVipCount %></div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Sách tặng đã nhận (<%= currentMonthKey %>)</div>
+    <div class="stat-value" style="color:#16a34a;"><%= giftsThisMonthCount %></div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Yêu cầu sách chờ xử lý</div>
+    <div class="stat-value" style="color:#0369a1;"><%= pendingBookReqCount %></div>
+  </div>
+</div>
+
+<!-- 1. CẤU HÌNH GÓI THÀNH VIÊN -->
+<div class="card">
+  <h2>⚙️ Cấu hình Gói Thành viên &amp; Tặng sách hằng tháng</h2>
+  <form method="POST" action="/admin/members/settings">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+    <div class="form-grid">
+      <div class="form-group">
+        <label>Phí đăng ký Thành viên qua VietQR (VNĐ)</label>
+        <input type="number" name="membership_price_vnd" min="1000" step="1000" value="<%= payCfg.membershipPriceVnd %>">
+        <div class="form-hint">Thanh toán tự động qua VietQR hoặc Admin duyệt tay.</div>
+      </div>
+      <div class="form-group">
+        <label>Thời hạn mỗi lần kích hoạt / gia hạn (ngày)</label>
+        <input type="number" name="membership_duration_days" min="1" max="3650" value="<%= payCfg.membershipDurationDays %>">
+      </div>
+      <div class="form-group">
+        <label>Số sách 10k tặng miễn phí mỗi tháng (suất/tháng)</label>
+        <input type="number" name="membership_monthly_gift_limit" min="0" max="50" value="<%= payCfg.membershipMonthlyGiftLimit %>">
+        <div class="form-hint">Mặc định: 1 sách giá 10.000đ mỗi tháng Dương lịch (không cộng dồn sang tháng sau).</div>
+      </div>
+      <div class="form-group" style="display:flex;align-items:center;padding-top:18px;">
+        <label style="display:flex;align-items:center;gap:8px;cursor:pointer;margin:0;">
+          <input type="checkbox" name="membership_free_for_all" value="1" style="width:auto;" <%= payCfg.membershipFreeForAll ? 'checked' : '' %>>
+          <span>🎁 Mở đặc quyền Thành viên miễn phí cho mọi tài khoản đã đăng ký</span>
+        </label>
+      </div>
+    </div>
+    <button type="submit" class="btn btn-primary">💾 Lưu cấu hình Thành viên</button>
+  </form>
+</div>
+
+<!-- 2. YÊU CẦU SÁCH TỪ THÀNH VIÊN -->
+<div class="card">
+  <h2>📮 Yêu cầu Sách mới từ Thành viên (<%= bookRequests.length %>)</h2>
+  <% if (!bookRequests.length) { %>
+    <p style="color:#64748b;">Chưa có yêu cầu sách mới nào từ thành viên.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Thành viên</th>
+            <th>Sách / Giáo trình yêu cầu</th>
+            <th>Chuyên khoa</th>
+            <th style="width:320px;">Phản hồi &amp; Gắn App hoàn thành</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% bookRequests.forEach(br => { %>
+            <tr>
+              <td>
+                <strong><%= br.member_username || ('#' + br.member_id) %></strong>
+                <br><small style="color:#64748b;"><%= br.member_email || '' %></small>
+                <br><small style="color:#64748b;"><%= br.created_at %></small>
+              </td>
+              <td>
+                <strong><%= br.book_title %></strong>
+                <% if (br.book_author) { %><br><small style="color:#475569;">Tác giả / Ấn bản: <%= br.book_author %></small><% } %>
+                <% if (br.note) { %><br><small style="color:#334155;">Ghi chú: <%= br.note %></small><% } %>
+              </td>
+              <td>
+                <%= br.specialty || '—' %>
+                <div style="margin-top:4px;">
+                  <% if (br.status === 'completed') { %>
+                    <span class="badge badge-green">Đã lên kệ</span>
+                  <% } else if (br.status === 'in_progress') { %>
+                    <span class="badge badge-blue">Đang biên soạn</span>
+                  <% } else if (br.status === 'rejected') { %>
+                    <span class="badge badge-gray">Tạm hoãn</span>
+                  <% } else { %>
+                    <span class="badge badge-amber">Chờ xử lý</span>
+                  <% } %>
+                </div>
+              </td>
+              <td>
+                <form method="POST" action="/admin/book-requests/<%= br.id %>/update" style="margin-bottom:6px;">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                  <select name="status" style="width:100%;padding:5px 8px;border:1px solid #cbd5e1;border-radius:5px;margin-bottom:5px;font-size:0.82rem;">
+                    <option value="pending" <%= br.status === 'pending' ? 'selected' : '' %>>⏳ Đã tiếp nhận</option>
+                    <option value="in_progress" <%= br.status === 'in_progress' ? 'selected' : '' %>>🔨 Đang biên dịch / Dựng app</option>
+                    <option value="completed" <%= br.status === 'completed' ? 'selected' : '' %>>✅ Đã lên kệ</option>
+                    <option value="rejected" <%= br.status === 'rejected' ? 'selected' : '' %>>Tạm hoãn</option>
+                  </select>
+                  <select name="fulfilled_app_slug" style="width:100%;padding:5px 8px;border:1px solid #cbd5e1;border-radius:5px;margin-bottom:5px;font-size:0.82rem;">
+                    <option value="">— Gắn link App (khi đã lên kệ) —</option>
+                    <% apps.forEach(a => { %>
+                      <option value="<%= a.slug %>" <%= br.fulfilled_app_slug === a.slug ? 'selected' : '' %>><%= a.short_title || a.title %></option>
+                    <% }) %>
+                  </select>
+                  <input type="text" name="admin_note" value="<%= br.admin_note || '' %>" placeholder="Phản hồi hiển thị cho thành viên..." style="width:100%;padding:5px 8px;border:1px solid #cbd5e1;border-radius:5px;margin-bottom:5px;font-size:0.82rem;">
+                  <button type="submit" class="btn btn-primary btn-sm">Cập nhật</button>
+                </form>
+                <form method="POST" action="/admin/book-requests/<%= br.id %>/delete" style="margin:0;" onsubmit="return confirm('Xóa yêu cầu sách này?');">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                  <button type="submit" class="btn btn-danger btn-sm">Xóa</button>
+                </form>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>
+
+<!-- 3. DANH SÁCH THÀNH VIÊN & CẤP QUYỀN VIP -->
+<div class="card">
+  <h2>👤 Danh sách Tài khoản &amp; Thành viên VIP (<%= members.length %>)</h2>
+  <% if (!members.length) { %>
+    <p style="color:#64748b;">Chưa có bạn đọc nào đăng ký tài khoản.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tài khoản</th>
+            <th>Gói Thành viên</th>
+            <th>Tủ sách</th>
+            <th>Sách tặng (<%= currentMonthKey %>)</th>
+            <th>Thao tác quản trị</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% members.forEach(m => { %>
+            <tr>
+              <td>
+                <strong><%= m.username %></strong>
+                <% if (m.display_name && m.display_name !== m.username) { %> (<%= m.display_name %>)<% } %>
+                <br><small style="color:#64748b;"><%= m.email %></small>
+              </td>
+              <td>
+                <% if (m.isVipActive) { %>
+                  <span class="badge badge-amber">★ Thành viên VIP</span>
+                  <br><small style="color:#166534;">Hạn: <%= m.membership_expires_at || 'Trọn đời' %></small>
+                <% } else { %>
+                  <span class="badge badge-gray">Tài khoản thường</span>
+                  <% if (m.membership_expires_at) { %><br><small style="color:#dc2626;">Hết hạn: <%= m.membership_expires_at %></small><% } %>
+                <% } %>
+              </td>
+              <td>
+                Đã mua: <strong><%= m.paid_count %></strong> · Mở khóa: <strong><%= m.unlock_count %></strong>
+              </td>
+              <td>
+                <strong><%= m.month_gift_count %>/<%= payCfg.membershipMonthlyGiftLimit %></strong> sách
+              </td>
+              <td>
+                <div style="display:flex;gap:5px;flex-wrap:wrap;">
+                  <form method="POST" action="/admin/members/<%= m.id %>/grant-vip" style="margin:0;">
+                    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                    <input type="hidden" name="days" value="30">
+                    <button type="submit" class="btn btn-primary btn-sm">+30 ngày VIP</button>
+                  </form>
+                  <form method="POST" action="/admin/members/<%= m.id %>/grant-vip" style="margin:0;">
+                    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                    <input type="hidden" name="days" value="365">
+                    <button type="submit" class="btn btn-secondary btn-sm">+1 năm VIP</button>
+                  </form>
+                  <% if (m.membership_tier === 'member') { %>
+                    <form method="POST" action="/admin/members/<%= m.id %>/revoke-vip" style="margin:0;" onsubmit="return confirm('Hủy gói Thành viên VIP của <%= m.username %>?');">
+                      <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                      <button type="submit" class="btn btn-danger btn-sm">Hủy VIP</button>
+                    </form>
+                  <% } %>
+                  <form method="POST" action="/admin/members/<%= m.id %>/reset-password" style="margin:0;" onsubmit="return confirm('Đặt lại mật khẩu cho <%= m.username %>?');">
+                    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                    <button type="submit" class="btn btn-secondary btn-sm">Đặt lại MK</button>
+                  </form>
+                </div>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>
+
+<!-- 4. LỊCH SỬ NHẬN SÁCH TẶNG HẰNG THÁNG -->
+<div class="card">
+  <h2>🎁 Lịch sử Nhận sách tặng Thành viên gần đây (<%= recentGifts.length %>)</h2>
+  <% if (!recentGifts.length) { %>
+    <p style="color:#64748b;">Chưa có lượt nhận sách tặng hằng tháng nào.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Tháng</th><th>Thành viên</th><th>Đầu sách đã nhận</th><th>Thời gian</th></tr>
+        </thead>
+        <tbody>
+          <% recentGifts.forEach(g => { %>
+            <tr>
+              <td><span class="badge badge-amber"><%= g.month_key %></span></td>
+              <td><strong><%= g.member_username || ('#' + g.member_id) %></strong></td>
+              <td><a href="/hoc/<%= encodeURIComponent(g.app_slug) %>" target="_blank"><%= g.app_title %></a></td>
+              <td><small><%= g.claimed_at %></small></td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>
+
+<%- include('partials/layout-bottom') %>

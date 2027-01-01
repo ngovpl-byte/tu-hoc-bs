@@ -1,48 +1,261 @@
 <%- include('../partials/header') %>
+<%
+  const memSt = (typeof membershipStatus !== 'undefined' && membershipStatus) ? membershipStatus : {
+    isActive: false,
+    expiresAt: null,
+    monthKey: '',
+    monthlyLimit: 3,
+    usedThisMonth: 0,
+    remainingThisMonth: 0,
+    giftsThisMonth: []
+  };
+  const lib = (typeof library !== 'undefined' && library) ? library : { hasCombo: hasCombo, books: unlocked || [], comboDriveUrl: '' };
+  const books = lib.books || [];
+  const purchasedCount = books.filter(b => b.source === 'purchase').length;
+  const giftedCount = books.filter(b => b.source === 'monthly_gift').length;
+  const bReqs = (typeof bookRequests !== 'undefined' && Array.isArray(bookRequests)) ? bookRequests : [];
+%>
 
 <section class="asps-title-panel">
   <nav class="breadcrumb" aria-label="Đường dẫn">
     <a href="/">Trang chủ</a>
     <span>/</span>
-    <span>Tài khoản</span>
+    <span>Tủ sách &amp; Tài khoản</span>
   </nav>
-  <h1>Tài khoản của tôi</h1>
-  <p class="asps-title-sub"><%= accountMember.display_name || accountMember.username %> · <%= accountMember.email %></p>
+  <h1>Tủ sách &amp; Tài khoản của tôi</h1>
+  <p class="asps-title-sub">
+    <strong><%= accountMember.display_name || accountMember.username %></strong> (<%= accountMember.email %>)
+    <% if (memSt.isActive) { %>
+      · <span style="background:#fef3c7;color:#92400e;padding:3px 10px;border-radius:999px;font-weight:700;font-size:13px;">★ Thành viên VIP (còn <%= memSt.remainingThisMonth %>/<%= memSt.monthlyLimit %> sách tặng tháng <%= memSt.monthKey %>)</span>
+    <% } else { %>
+      · <a href="/thanh-vien" style="font-weight:700;">👑 Đăng ký Thành viên để nhận <%= memSt.monthlyLimit %> sách tặng/tháng →</a>
+    <% } %>
+  </p>
 </section>
 
 <section class="asps-nearby-panel">
   <div class="asps-container">
-    <div class="acc-grid">
-      <div class="acc-card">
-        <h2>🎯 Ưu đãi thành viên</h2>
-        <% if (discountPercent > 0) { %>
-          <p>Bạn được <strong>giảm <%= discountPercent %>%</strong> khi mua mã mở khóa trên website (áp dụng tự động khi đăng nhập). Để nhận mã qua Bot Telegram với giá ưu đãi, hãy tạo đơn trên web rồi bấm nút "Thanh toán qua Bot".</p>
+
+    <!-- THÔNG BÁO QUÀ TẶNG SÁCH HẰNG THÁNG -->
+    <div style="background:#fffbeb;border:1px solid #f59e0b;border-left:5px solid #d97706;border-radius:10px;padding:14px 18px;margin-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;box-shadow:0 4px 14px rgba(217,119,6,.08);">
+      <div style="color:#78350f;font-size:14px;line-height:1.55;">
+        <strong>🎁 Thông báo Thành viên:</strong> Mỗi tháng bạn được tặng miễn phí <strong><%= memSt.monthlyLimit %> sách giá 10.000đ</strong> (nếu không nhận trong tháng sẽ mất, không cộng dồn sang tháng sau) — <strong>hãy nhớ đăng nhập vào đây hằng tháng để nhận!</strong>
+        <% if (memSt.isActive) { %>
+          <div style="margin-top:4px;font-size:13px;color:#92400e;">
+            Trạng thái tháng <strong><%= memSt.monthKey %></strong>:
+            <% if (memSt.remainingThisMonth > 0) { %>
+              Bạn đang còn <strong style="color:#b45309;"><%= memSt.remainingThisMonth %>/<%= memSt.monthlyLimit %></strong> suất sách tặng chưa nhận.
+            <% } else { %>
+              Bạn đã nhận đủ <strong><%= memSt.usedThisMonth %>/<%= memSt.monthlyLimit %></strong> suất trong tháng này. Hẹn bạn đầu tháng sau!
+            <% } %>
+          </div>
+        <% } %>
+      </div>
+      <div>
+        <% if (memSt.isActive) { %>
+          <a href="/thanh-vien#monthly-gifts" class="acc-btn-sm" style="background:#d97706;padding:9px 15px;font-size:13.5px;">
+            <%= memSt.remainingThisMonth > 0 ? '🎁 Vào nhận sách tháng này →' : '🎁 Xem mục quà tặng tháng →' %>
+          </a>
         <% } else { %>
-          <p>Hiện chưa có chương trình giảm giá thành viên.</p>
+          <a href="/thanh-vien" class="acc-btn-sm" style="background:#d97706;padding:9px 15px;font-size:13.5px;">👑 Đăng ký Thành viên ngay →</a>
+        <% } %>
+      </div>
+    </div>
+
+    <!-- KHỐI 1: QUẢN LÝ SÁCH ĐÃ MUA & TỦ SÁCH CÁ NHÂN -->
+    <div class="acc-full-card">
+      <div class="acc-card-head">
+        <div>
+          <h2>📦 Quản lý Sách đã mua &amp; Tủ sách của tôi (<%= books.length %> đầu sách<%= lib.hasCombo ? ' + Trọn bộ Combo' : '' %>)</h2>
+          <p style="font-size:13.5px;color:#475569;margin:3px 0 0;">
+            Toàn bộ sách bạn đã mua (<%= purchasedCount %>), sách tặng Thành viên hằng tháng (<%= giftedCount %>) và học liệu được duyệt đều lưu vĩnh viễn tại đây để mở học hoặc tải Sách dịch trên mọi thiết bị.
+          </p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="/mua-sach-dich" class="acc-btn-sm alt">+ Mua thêm sách</a>
+          <a href="/thanh-vien#monthly-gifts" class="acc-btn-sm">🎁 Nhận <%= memSt.monthlyLimit %> sách/tháng</a>
+        </div>
+      </div>
+
+      <% if (typeof claimMsg !== 'undefined' && claimMsg) { %><div class="acc-msg ok"><%= claimMsg %></div><% } %>
+      <% if (typeof claimErr !== 'undefined' && claimErr) { %><div class="acc-msg bad"><%= claimErr %></div><% } %>
+
+      <!-- Form gắn mã mở khóa đã mua trước đó vào tài khoản -->
+      <form method="POST" action="/auth/gan-ma-sach" class="acc-claim-bar">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+        <label for="claimKeyInp" style="font-weight:700;font-size:13.5px;color:#0f2942;white-space:nowrap;">🔗 Thêm mã sách đã mua:</label>
+        <input type="text" id="claimKeyInp" name="unlock_key" placeholder="Dán mã mở khóa từ Email / Bot Telegram (VD: UK...)" style="text-transform:uppercase;" required>
+        <button type="submit" class="acc-btn" style="margin:0;white-space:nowrap;">Lưu vào Tủ sách</button>
+      </form>
+
+      <% if (lib.hasCombo) { %>
+        <div class="acc-combo-banner">
+          <div>
+            <strong>💎 Tài khoản đã sở hữu Gói Combo Mở khóa Toàn bộ Học liệu</strong>
+            <% if (lib.comboOrder && lib.comboOrder.unlock_key) { %>
+              <div style="font-size:13px;margin-top:3px;">Mã đơn: <code><%= lib.comboOrder.order_code %></code> · Mã mở khóa: <code><%= lib.comboOrder.unlock_key %></code></div>
+            <% } %>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a href="/#catalog-directory" class="acc-btn-sm">📖 Mở kho học liệu</a>
+            <% if (lib.comboDriveUrl) { %>
+              <a href="<%= lib.comboDriveUrl %>" target="_blank" rel="noopener" class="acc-btn-sm drive">📥 Tải kho Sách dịch (Drive) ↗</a>
+            <% } %>
+          </div>
+        </div>
+      <% } %>
+
+      <% if (!books.length && !lib.hasCombo) { %>
+        <div style="padding:22px 16px;text-align:center;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:8px;color:#475569;">
+          Bạn chưa có đầu sách riêng nào trong Tủ sách. Hãy nhập mã mở khóa đã mua ở ô trên, <a href="/mua-sach-dich"><strong>mua sách dịch</strong></a>, hoặc <a href="/thanh-vien"><strong>đăng ký Thành viên</strong></a> để được tặng <%= memSt.monthlyLimit %> sách mỗi tháng!
+        </div>
+      <% } else if (books.length) { %>
+        <% if (books.length > 5) { %>
+          <div style="margin-bottom:10px;">
+            <input type="search" id="myBooksFilter" placeholder="Tìm nhanh trong tủ sách của bạn..." style="width:100%;max-width:360px;padding:8px 11px;border:1px solid #cbd5e1;border-radius:6px;font-size:13.5px;">
+          </div>
+        <% } %>
+        <div style="overflow-x:auto;">
+          <table class="acc-table" id="myBooksTable">
+            <thead>
+              <tr>
+                <th>Đầu sách / Học liệu</th>
+                <th>Nguồn sở hữu &amp; Mã</th>
+                <th>Thao tác</th>
+              </tr>
+            </thead>
+            <tbody>
+              <% books.forEach(b => { %>
+                <tr data-book-row="<%= (b.title + ' ' + b.short_title + ' ' + b.category_name + ' ' + b.unlock_key).toLowerCase() %>">
+                  <td>
+                    <a href="/hoc/<%= encodeURIComponent(b.slug) %>" style="font-weight:700;font-size:14.5px;color:#0f2942;"><%= b.title %></a>
+                    <% if (b.category_name) { %><br><small style="color:#64748b;"><%= b.category_name %></small><% } %>
+                  </td>
+                  <td>
+                    <% if (b.source === 'purchase') { %>
+                      <span class="acc-tag paid">💳 Đã mua</span>
+                      <% if (b.unlock_key) { %><div style="font-size:12px;margin-top:3px;color:#334155;">Mã: <code><%= b.unlock_key %></code></div><% } %>
+                    <% } else if (b.source === 'monthly_gift') { %>
+                      <span class="acc-tag gift">🎁 Tặng Thành viên<%= b.month_key ? (' · ' + b.month_key) : '' %></span>
+                    <% } else { %>
+                      <span class="acc-tag req">✅ Được duyệt mở khóa</span>
+                    <% } %>
+                  </td>
+                  <td>
+                    <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                      <a href="/hoc/<%= encodeURIComponent(b.slug) %>" class="acc-btn-sm">📖 Vào học</a>
+                      <% if (b.drive_url) { %>
+                        <a href="<%= b.drive_url %>" target="_blank" rel="noopener" class="acc-btn-sm drive">📥 Tải Sách dịch ↗</a>
+                      <% } %>
+                    </div>
+                  </td>
+                </tr>
+              <% }) %>
+            </tbody>
+          </table>
+        </div>
+      <% } %>
+    </div>
+
+    <!-- KHỐI 2: GRID THÀNH VIÊN, YÊU CẦU SÁCH, TIẾN ĐỘ & ĐỔI MẬT KHẨU -->
+    <div class="acc-grid">
+      <div class="acc-card" style="border-top:3px solid var(--asps-amber);">
+        <h2>👑 Đặc quyền Thành viên (<%= memSt.monthlyLimit %> sách/tháng)</h2>
+        <% if (memSt.isActive) { %>
+          <div class="acc-msg ok" style="margin-bottom:10px;">
+            <strong>★ Đang là Thành viên VIP</strong><br>
+            <small>Hạn dùng: <%= memSt.expiresAt || 'Đang hoạt động' %></small>
+          </div>
+          <p style="font-size:14px;margin-bottom:10px;">
+            Tháng <strong><%= memSt.monthKey %></strong>: Đã nhận <strong><%= memSt.usedThisMonth %>/<%= memSt.monthlyLimit %></strong> sách (giá 10.000đ) · Còn <strong><%= memSt.remainingThisMonth %></strong> suất trong tháng <em>(không cộng dồn)</em>.
+          </p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a href="/thanh-vien#monthly-gifts" class="acc-btn-sm">🎁 Chọn sách tặng tháng này</a>
+            <a href="/thanh-vien#book-requests" class="acc-btn-sm alt">📮 Yêu cầu sách mới</a>
+          </div>
+        <% } else { %>
+          <p style="font-size:14px;color:#334155;margin-bottom:10px;">
+            Nâng cấp Thành viên (<strong><%= typeof membershipPriceFormatted !== 'undefined' ? membershipPriceFormatted : '49.000đ' %>/<%= typeof membershipDurationDays !== 'undefined' ? membershipDurationDays : 30 %> ngày</strong>) để nhận:
+          </p>
+          <ul style="font-size:13.5px;color:#334155;margin-bottom:12px;">
+            <li>🎁 <strong>Tặng <%= memSt.monthlyLimit %> sách giá 10.000đ/tháng</strong> (mở khóa vĩnh viễn; không nhận sẽ mất, không cộng dồn)</li>
+            <li>📮 <strong>Yêu cầu biên dịch / bổ sung sách mới</strong> theo nhu cầu</li>
+            <% if (discountPercent > 0) { %><li>🎯 Giảm <strong><%= discountPercent %>%</strong> khi mua thêm sách lẻ hoặc Combo</li><% } %>
+          </ul>
+          <a href="/thanh-vien" class="acc-btn" style="display:inline-block;text-decoration:none;margin-top:0;background:var(--asps-amber);">👑 Xem &amp; Đăng ký Thành viên →</a>
         <% } %>
       </div>
 
       <div class="acc-card">
-        <h2>📚 Học liệu đã mở khóa</h2>
-        <% if (hasCombo) { %><p><strong>💎 Bạn đã mua Combo — mở khóa toàn bộ học liệu.</strong></p><% } %>
-        <% if (!unlocked.length && !hasCombo) { %>
-          <p style="color:#64748b;">Chưa có học liệu nào được mở khóa.</p>
+        <h2>📮 Yêu cầu sách mới của tôi (<%= bReqs.length %>)</h2>
+        <% if (!bReqs.length) { %>
+          <p style="color:#64748b;font-size:13.5px;margin-bottom:10px;">Bạn chưa gửi yêu cầu biên dịch/bổ sung đầu sách mới nào.</p>
+          <a href="/thanh-vien#book-requests" class="acc-btn-sm alt">+ Gửi yêu cầu sách mới →</a>
+        <% } else { %>
+          <ul style="margin-bottom:10px;">
+            <% bReqs.slice(0, 8).forEach(r => { %>
+              <li style="margin-bottom:6px;font-size:13.5px;">
+                <strong><%= r.book_title %></strong> —
+                <% if (r.status === 'completed') { %>
+                  <span style="color:#166534;font-weight:700;">✅ Đã lên kệ</span>
+                  <% if (r.fulfilled_app_slug) { %> (<a href="/hoc/<%= encodeURIComponent(r.fulfilled_app_slug) %>">Vào học</a>)<% } %>
+                <% } else if (r.status === 'in_progress') { %>
+                  <span style="color:#0369a1;font-weight:700;">🔨 Đang biên soạn</span>
+                <% } else if (r.status === 'rejected') { %>
+                  <span style="color:#64748b;">Tạm hoãn</span>
+                <% } else { %>
+                  <span style="color:#b45309;">⏳ Đã tiếp nhận</span>
+                <% } %>
+                <% if (r.admin_note) { %><br><small style="color:#475569;">Phản hồi: <%= r.admin_note %></small><% } %>
+              </li>
+            <% }) %>
+          </ul>
+          <a href="/thanh-vien#book-requests" class="acc-btn-sm alt">Xem chi tiết &amp; Gửi thêm →</a>
+        <% } %>
+      </div>
+
+      <div class="acc-card">
+        <h2>📈 Tiến độ học đang đồng bộ</h2>
+        <% if (typeof progressList === 'undefined' || !progressList.length) { %>
+          <p style="color:#64748b;font-size:13.5px;">Chưa có tiến độ được đồng bộ. Khi bạn học bài hoặc làm trắc nghiệm trên web khi đã đăng nhập, tiến độ sẽ tự động lưu vào tài khoản để học tiếp trên mọi thiết bị.</p>
         <% } else { %>
           <ul>
-            <% unlocked.forEach(a => { %><li><a href="/hoc/<%= encodeURIComponent(a.slug) %>"><%= a.title %></a></li><% }) %>
+            <% progressList.forEach(p => {
+              const s = p.summary || {};
+              const parts = [];
+              if (s.chaptersRead) parts.push(s.chaptersRead + ' chương');
+              if (s.mcqAnswered) parts.push(s.mcqAnswered + ' MCQ');
+              if (s.spotAnswered) parts.push(s.spotAnswered + ' Spot');
+              if (s.flashKnown) parts.push(s.flashKnown + ' Flashcards');
+            %>
+              <li style="margin-bottom:5px;font-size:13.5px;">
+                <a href="/hoc/<%= encodeURIComponent(p.app_slug) %>"><%= p.title %></a>
+                <% if (parts.length) { %> — <span><%= parts.join(' · ') %></span><% } %>
+                <small style="color:#64748b;">(<%= p.updated_at %>)</small>
+              </li>
+            <% }) %>
           </ul>
         <% } %>
       </div>
 
       <div class="acc-card">
         <h2>🙋 Yêu cầu xin mở khóa</h2>
+        <% if (discountPercent > 0) { %>
+          <p style="font-size:13px;color:#0369a1;margin-bottom:8px;">🎯 Tài khoản của bạn được tự động <strong>giảm <%= discountPercent %>%</strong> khi mua mã mở khóa trên web.</p>
+        <% } %>
         <% if (!requests.length) { %>
-          <p style="color:#64748b;">Bạn chưa gửi yêu cầu nào. Khi học tới phần bị khóa (sau 30%), chọn tab "Xin mở khóa".</p>
+          <p style="color:#64748b;font-size:13.5px;">Bạn chưa gửi yêu cầu nào. Khi học tới phần cần mở khóa, chọn tab "Xin mở khóa".</p>
         <% } else { %>
           <ul>
             <% requests.forEach(r => { %>
-              <li>
-                <a href="/hoc/<%= encodeURIComponent(r.app_slug) %>"><%= r.app_title %></a> —
+              <li style="margin-bottom:5px;font-size:13.5px;">
+                <% if (r.app_slug === '@membership') { %>
+                  <a href="/thanh-vien"><%= r.app_title || 'Đăng ký Thành viên' %></a>
+                <% } else if (r.app_slug === '*') { %>
+                  <a href="/"><%= r.app_title || 'Combo toàn bộ' %></a>
+                <% } else { %>
+                  <a href="/hoc/<%= encodeURIComponent(r.app_slug) %>"><%= r.app_title %></a>
+                <% } %> —
                 <%= r.status === 'approved' ? '✅ Đã duyệt' : (r.status === 'rejected' ? '❌ Chưa được duyệt' : '⏳ Chờ duyệt') %>
                 <small style="color:#64748b;">(<%= r.created_at %>)</small>
               </li>
@@ -65,23 +278,55 @@
           <input type="password" name="password2" minlength="6" required>
           <button type="submit" class="acc-btn">Lưu mật khẩu</button>
         </form>
-        <p style="font-size:12.5px;color:#64748b;margin-top:10px;">Quên mật khẩu? Nhắn quản trị viên qua Telegram để được đặt lại.</p>
       </div>
     </div>
   </div>
 </section>
 
 <style>
-  .acc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin:26px 0;}
+  .acc-full-card{background:#fff;border:1px solid #dbe4ee;border-radius:10px;padding:20px 22px;margin-top:22px;box-shadow:0 4px 16px rgba(15,41,66,.05);}
+  .acc-card-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #e2e8f0;}
+  .acc-card-head h2{font-size:19px;margin:0;color:#0f2942;}
+  .acc-claim-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:10px 12px;margin-bottom:16px;}
+  .acc-claim-bar input[type=text]{flex:1;min-width:220px;padding:8px 11px;border:1px solid #cbd5e1;border-radius:6px;font-size:14px;}
+  .acc-combo-banner{background:#ecfdf5;border:1px solid #86efac;color:#166534;border-radius:8px;padding:12px 14px;margin-bottom:14px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;}
+  .acc-table{width:100%;border-collapse:collapse;}
+  .acc-table th,.acc-table td{padding:10px 12px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:middle;font-size:13.5px;}
+  .acc-table th{background:#f8fafc;color:#475569;font-size:12px;text-transform:uppercase;letter-spacing:.5px;}
+  .acc-tag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;}
+  .acc-tag.paid{background:#e0f2fe;color:#0369a1;}
+  .acc-tag.gift{background:#fef3c7;color:#92400e;}
+  .acc-tag.req{background:#dcfce7;color:#166534;}
+  .acc-btn-sm{display:inline-flex;align-items:center;padding:6px 11px;border-radius:6px;background:#0d7377;color:#fff !important;font-size:12.5px;font-weight:700;text-decoration:none !important;}
+  .acc-btn-sm.alt{background:#0f4c81;}
+  .acc-btn-sm.drive{background:#16a34a;}
+  .acc-btn-sm:hover{opacity:.92;}
+  .acc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin:20px 0 26px;}
   .acc-card{background:#fff;border:1px solid #dbe4ee;border-radius:10px;padding:18px 20px;box-shadow:0 4px 16px rgba(15,41,66,.05);}
   .acc-card h2{font-size:17px;margin:0 0 10px;color:#0f2942;}
   .acc-card ul{padding-left:20px;margin:0;}
   .acc-card label{display:block;font-weight:700;font-size:13.5px;margin:10px 0 4px;}
   .acc-card input[type=password]{width:100%;box-sizing:border-box;padding:9px 11px;border:1px solid #c5d0dc;border-radius:6px;font-size:14.5px;}
-  .acc-btn{margin-top:14px;padding:10px 16px;background:#0d7377;color:#fff;border:0;border-radius:6px;font-weight:700;cursor:pointer;}
-  .acc-msg{padding:8px 11px;border-radius:6px;font-size:13.5px;margin-bottom:8px;}
+  .acc-btn{margin-top:14px;padding:9px 16px;background:#0d7377;color:#fff !important;border:0;border-radius:6px;font-weight:700;cursor:pointer;}
+  .acc-msg{padding:8px 11px;border-radius:6px;font-size:13.5px;margin-bottom:10px;}
   .acc-msg.ok{background:#ecfdf5;color:#166534;border:1px solid #86efac;}
   .acc-msg.bad{background:#fef2f2;color:#b91c1c;border:1px solid #fecaca;}
 </style>
+
+<script>
+  (function () {
+    var inp = document.getElementById('myBooksFilter');
+    var tbl = document.getElementById('myBooksTable');
+    if (inp && tbl) {
+      inp.addEventListener('input', function () {
+        var q = inp.value.trim().toLowerCase();
+        tbl.querySelectorAll('[data-book-row]').forEach(function (tr) {
+          var hay = tr.getAttribute('data-book-row') || '';
+          tr.style.display = (!q || hay.indexOf(q) !== -1) ? '' : 'none';
+        });
+      });
+    }
+  })();
+</script>
 
 <%- include('../partials/footer') %>

@@ -20,6 +20,34 @@ const { createAuthRouter } = require('./routes/auth');
 const { createAdminRouter } = require('./routes/admin');
 const { createPaymentsRouter } = require('./routes/payments');
 const { createTtsRouter } = require('./routes/tts');
+const { getPaymentConfig } = require('./services/paymentService');
+const { sendPendingRequestsReminder } = require('./services/telegramBot');
+
+function startPendingReminderScheduler(db) {
+  if (process.env.DISABLE_REMINDER_SCHEDULER === '1') return;
+  async function tick() {
+    try {
+      const vnNow = new Date(Date.now() + 7 * 3600 * 1000);
+      const hour = vnNow.getUTCHours();
+      if (hour < 8) return;
+      const todayVn = vnNow.toISOString().slice(0, 10);
+      const lastRow = await db.prepare("SELECT value FROM settings WHERE key = 'last_pending_reminder_date'").get();
+      if (lastRow && lastRow.value === todayVn) return;
+      const cfg = await getPaymentConfig(db);
+      if (!cfg.telegramBotToken || !cfg.telegramAdminChatId) return;
+      const cntRow = await db.prepare("SELECT COUNT(*) AS cnt FROM unlock_requests WHERE status = 'pending'").get();
+      if (!cntRow || Number(cntRow.cnt) <= 0) return;
+      await db.prepare("INSERT OR REPLACE INTO settings (key, value) VALUES ('last_pending_reminder_date', ?)").run(todayVn);
+      await db.flush();
+      const base = (process.env.PUBLIC_BASE_URL || 'https://tu-hoc-bs.onrender.com').replace(/\/+$/, '');
+      await sendPendingRequestsReminder(db, base);
+    } catch (e) {
+      /* ignore scheduler errors */
+    }
+  }
+  const timer = setInterval(tick, 30 * 60 * 1000);
+  if (timer.unref) timer.unref();
+}
 
 async function createApp() {
   const db = await initDb();
@@ -185,6 +213,7 @@ async function createApp() {
     });
   });
 
+  startPendingReminderScheduler(db);
   return { app, db };
 }
 

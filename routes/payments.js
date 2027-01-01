@@ -1,6 +1,7 @@
 'use strict';
 
 const express = require('express');
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const { getDb } = require('../db/database');
@@ -21,13 +22,25 @@ const {
   notifyTelegramOrderPaid,
   notifyAdminPendingOrder,
   notifyAdminUnlockRequest,
+  notifyAdminNewFeedback,
+  notifyAdminBookRequest,
   handleTelegramUpdate
 } = require('../services/telegramBot');
 const {
   createUnlockRequest,
   getLatestRequest,
   getMemberById,
-  loadMemberUnlocks
+  loadMemberUnlocks,
+  invalidateMemberUnlocks,
+  getMemberMembershipStatus,
+  activateMemberSubscription,
+  claimMonthlyGiftBook,
+  claimOrderKeyForMember,
+  createBookRequest,
+  getMemberBookRequests,
+  getMemberAppProgress,
+  getMemberProgressList,
+  saveMemberAppProgress
 } = require('../services/memberService');
 const {
   resolveBonusDriveUrl,
@@ -58,6 +71,26 @@ function createPaymentsRouter() {
     windowMs: 60 * 60 * 1000,
     max: 15,
     message: 'Bạn đã gửi quá nhiều yêu cầu. Vui lòng thử lại sau.'
+  });
+  const eventLimiter = createRateLimiter({
+    windowMs: 60 * 1000,
+    max: 60,
+    message: 'Quá nhiều sự kiện thống kê.'
+  });
+  const progressLimiter = createRateLimiter({
+    windowMs: 60 * 1000,
+    max: 60,
+    message: 'Quá nhiều yêu cầu đồng bộ tiến độ.'
+  });
+  const feedbackLimiter = createRateLimiter({
+    windowMs: 15 * 60 * 1000,
+    max: 10,
+    message: 'Bạn đã gửi góp ý quá nhiều lần. Vui lòng thử lại sau ít phút.'
+  });
+  const bookRequestLimiter = createRateLimiter({
+    windowMs: 60 * 60 * 1000,
+    max: 12,
+    message: 'Bạn đã gửi quá nhiều yêu cầu sách. Vui lòng thử lại sau.'
   });
 
   const adminNotifyHits = new Map();
@@ -117,14 +150,14 @@ function createPaymentsRouter() {
       if (!member) return;
       const slug = String((req.body && req.body.app_slug) || '').trim();
       const note = String((req.body && req.body.note) || '').trim().slice(0, 300);
-      const created = await createUnlockRequest(db, member, slug, note);
+      const cfg = await getPaymentConfig(db);
+      const created = await createUnlockRequest(db, member, slug, note, cfg);
       if (created.error) {
         return res.status(created.status || 400).json({
           error: created.error,
           alreadyUnlocked: Boolean(created.alreadyUnlocked)
         });
       }
-      const cfg = await getPaymentConfig(db);
       if (!created.existing) {
         notifyAdminUnlockRequest(db, cfg, created.request, member).catch(() => {});
       }
@@ -169,6 +202,234 @@ function createPaymentsRouter() {
           ? `https://t.me/${encodeURIComponent(cfg.telegramBotUsername)}?start=xin_${encodeURIComponent(latest.request_code)}`
           : ''
       });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  // === THỐNG KÊ PHỄU 30% ("khách dừng ở đâu") ===
+  const ALLOWED_PAYWALL_EVENTS = new Set(['lock_hit', 'tab_buy', 'tab_req', 'tab_key', 'qr_created']);
+  router.post('/paywall/event', eventLimiter, async (req, res, next) => {
+    try {
+      const appSlug = String((req.body && req.body.app_slug) || '').trim();
+      const eventType = String((req.body && req.body.event_type) || '').trim();
+      if (!appSlug || appSlug.length > 100 || !/^[a-z0-9-]+$/i.test(appSlug)) {
+        return res.status(400).json({ error: 'app_slug không hợp lệ.' });
+      }
+      if (!ALLOWED_PAYWALL_EVENTS.has(eventType)) {
+        return res.status(400).json({ error: 'event_type không hợp lệ.' });
+      }
+      const memberId = (req.session && req.session.member && Number(req.session.member.id)) || 0;
+      await db.prepare(
+        'INSERT INTO paywall_events (app_slug, event_type, member_id) VALUES (?, ?, ?)'
+      ).run(appSlug, eventType, memberId);
+      res.json({ ok: true });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  // === GÓP Ý & BÁO LỖI GỬI CHO ADMIN (widget bên tay phải, không tạo session cho khách ẩn danh) ===
+  const ALLOWED_FEEDBACK_TYPES = new Set(['sai-sot', 'giao-dien-loi', 'cai-thien', 'de-xuat-sach']);
+  router.post('/feedback', feedbackLimiter, async (req, res, next) => {
+    try {
+      const body = req.body || {};
+      // Honeypot chống bot spam tự động
+      if (body.website_hp && String(body.website_hp).trim() !== '') {
+        return res.status(200).json({ ok: true });
+      }
+
+      const rawType = String(body.feedback_type || '').trim();
+      const feedbackType = ALLOWED_FEEDBACK_TYPES.has(rawType) ? rawType : 'cai-thien';
+      const message = String(body.message || '').trim();
+      if (message.length < 5) {
+        return res.status(400).json({ error: 'Vui lòng nhập nội dung góp ý hoặc mô tả sai sót (ít nhất 5 ký tự).' });
+      }
+      if (message.length > 3000) {
+        return res.status(400).json({ error: 'Nội dung góp ý tối đa 3.000 ký tự.' });
+      }
+
+      const sessionMember = req.session && req.session.member;
+      const memberId = sessionMember && sessionMember.id ? Number(sessionMember.id) : 0;
+      const senderName = String(
+        body.sender_name || (sessionMember && (sessionMember.display_name || sessionMember.username)) || ''
+      ).trim().slice(0, 100);
+      const senderContact = String(body.sender_contact || '').trim().slice(0, 150);
+
+      const rawSlug = String(body.app_slug || '').trim();
+      let appSlug = '';
+      let appTitle = '';
+      if (rawSlug && /^[a-z0-9-]+$/i.test(rawSlug) && rawSlug.length <= 120) {
+        const appRow = typeof db.getCachedAppBySlug === 'function'
+          ? await db.getCachedAppBySlug(rawSlug)
+          : await db.prepare('SELECT slug, title FROM apps WHERE slug = ?').get(rawSlug);
+        if (appRow) {
+          appSlug = appRow.slug;
+          appTitle = appRow.title;
+        } else {
+          appSlug = rawSlug;
+        }
+      }
+
+      const rawPage = String(body.page_url || '').trim();
+      const pageUrl = (rawPage.startsWith('/') && !rawPage.startsWith('//'))
+        ? rawPage.slice(0, 240)
+        : '';
+
+      const ipHash = crypto
+        .createHash('sha256')
+        .update(`${getClientIp(req)}:thbs-fb`)
+        .digest('hex')
+        .slice(0, 16);
+
+      await db.prepare(`
+        INSERT INTO feedbacks (
+          feedback_type, app_slug, app_title, page_url, sender_name, sender_contact, member_id, message, status, ip_hash
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'new', ?)
+      `).run(feedbackType, appSlug, appTitle, pageUrl, senderName, senderContact, memberId, message, ipHash);
+      await db.flush();
+
+      notifyAdminNewFeedback(db, {
+        feedback_type: feedbackType,
+        app_slug: appSlug,
+        app_title: appTitle,
+        page_url: pageUrl,
+        sender_name: senderName,
+        sender_contact: senderContact,
+        message
+      }, getBaseUrl(req)).catch(() => {});
+
+      res.status(201).json({
+        ok: true,
+        message: 'Cảm ơn bạn đã gửi góp ý! Quản trị viên đã nhận được và sẽ kiểm tra, cải thiện sớm nhất.'
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  // === THÀNH VIÊN NHẬN 3 SÁCH TẶNG HẰNG THÁNG & YÊU CẦU SÁCH MỚI ===
+  router.get('/member/membership-status', async (req, res, next) => {
+    try {
+      res.setHeader('Cache-Control', 'no-store');
+      const member = await requireMemberJson(req, res);
+      if (!member) return;
+      const cfg = await getPaymentConfig(db);
+      const status = await getMemberMembershipStatus(db, member.id, cfg);
+      res.json({ ok: true, ...status });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/member/claim-monthly-book', requestLimiter, async (req, res, next) => {
+    try {
+      const member = await requireMemberJson(req, res);
+      if (!member) return;
+      const appSlug = String((req.body && req.body.app_slug) || '').trim();
+      const cfg = await getPaymentConfig(db);
+      const claimed = await claimMonthlyGiftBook(db, member.id, appSlug, cfg);
+      if (claimed.error) {
+        return res.status(claimed.status || 400).json({
+          error: claimed.error,
+          needMembership: Boolean(claimed.needMembership),
+          alreadyUnlocked: Boolean(claimed.alreadyUnlocked),
+          quotaExhausted: Boolean(claimed.quotaExhausted),
+          notEligiblePrice: Boolean(claimed.notEligiblePrice)
+        });
+      }
+      appendUnlockCookie(req, res, claimed.app.slug);
+      const driveUrl = await resolveBonusDriveUrl(db, claimed.app.slug, cfg);
+      res.status(201).json({
+        ok: true,
+        appSlug: claimed.app.slug,
+        appTitle: claimed.app.title,
+        driveUrl,
+        monthKey: claimed.monthKey,
+        monthlyLimit: claimed.monthlyLimit,
+        usedThisMonth: claimed.usedThisMonth,
+        remainingThisMonth: claimed.remainingThisMonth
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/member/book-requests', async (req, res, next) => {
+    try {
+      res.setHeader('Cache-Control', 'no-store');
+      const member = await requireMemberJson(req, res);
+      if (!member) return;
+      const items = await getMemberBookRequests(db, member.id, 30);
+      res.json({ ok: true, items });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/member/book-requests', bookRequestLimiter, async (req, res, next) => {
+    try {
+      const member = await requireMemberJson(req, res);
+      if (!member) return;
+      const cfg = await getPaymentConfig(db);
+      const result = await createBookRequest(db, member.id, req.body || {}, cfg);
+      if (result.error) {
+        return res.status(result.status || 400).json({
+          error: result.error,
+          needMembership: Boolean(result.needMembership)
+        });
+      }
+      notifyAdminBookRequest(db, result.bookRequest, member, getBaseUrl(req)).catch(() => {});
+      res.status(201).json({ ok: true, bookRequest: result.bookRequest });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  // === ĐỒNG BỘ TIẾN ĐỘ HỌC THEO TÀI KHOẢN THÀNH VIÊN ===
+  router.get('/member/progress', async (req, res, next) => {
+    try {
+      res.setHeader('Cache-Control', 'no-store');
+      const member = await requireMemberJson(req, res);
+      if (!member) return;
+      const appSlug = String((req.query && req.query.app_slug) || '').trim();
+      if (appSlug) {
+        if (appSlug.length > 100 || !/^[a-z0-9-]+$/i.test(appSlug)) {
+          return res.status(400).json({ error: 'app_slug không hợp lệ.' });
+        }
+        const progress = await getMemberAppProgress(db, member.id, appSlug);
+        return res.json({
+          ok: true,
+          appSlug,
+          ...(progress || { storage: {}, summary: {}, updatedAt: null })
+        });
+      }
+      const items = await getMemberProgressList(db, member.id, 30);
+      res.json({ ok: true, items });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/member/progress', progressLimiter, async (req, res, next) => {
+    try {
+      const member = await requireMemberJson(req, res);
+      if (!member) return;
+      const appSlug = String((req.body && req.body.app_slug) || '').trim();
+      if (!appSlug || appSlug.length > 100 || !/^[a-z0-9-]+$/i.test(appSlug)) {
+        return res.status(400).json({ error: 'app_slug không hợp lệ.' });
+      }
+      const saved = await saveMemberAppProgress(
+        db,
+        member.id,
+        appSlug,
+        req.body && req.body.storage,
+        req.body && req.body.summary
+      );
+      if (saved.error) {
+        return res.status(saved.status || 400).json({ error: saved.error });
+      }
+      res.json({ ok: true });
     } catch (err) {
       next(err);
     }
@@ -220,6 +481,13 @@ function createPaymentsRouter() {
       if (!order) {
         return res.status(404).send('<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>Mã chưa hợp lệ</title></head><body style="font-family:sans-serif;text-align:center;padding:48px 16px;"><h2>Mã mở khóa không đúng hoặc đơn chưa được xác nhận thanh toán</h2><p><a href="/">← Về trang chủ Tự học BS</a></p></body></html>');
       }
+      if (req.session && req.session.member && req.session.member.id) {
+        const cfg = await getPaymentConfig(db);
+        await claimOrderKeyForMember(db, req.session.member.id, order.unlock_key, cfg).catch(() => {});
+      }
+      if (order.app_slug === '@membership') {
+        return res.redirect(302, '/thanh-vien');
+      }
       appendUnlockCookie(req, res, order.app_slug);
       const target = order.app_slug === '*' ? '/' : `/hoc/${encodeURIComponent(order.app_slug)}`;
       res.redirect(302, target);
@@ -236,8 +504,25 @@ function createPaymentsRouter() {
       res.setHeader('Cache-Control', 'no-store');
       const canClaim = hasOrderWatchCookie(req, order.order_code) || Boolean(req.session && req.session.user);
       if (order.status === 'paid' && canClaim) {
-        appendUnlockCookie(req, res, order.app_slug);
         const cfg = await getPaymentConfig(db);
+        const targetMemberId = Number(order.member_id) || (req.session && req.session.member && Number(req.session.member.id)) || 0;
+        if (order.app_slug === '@membership') {
+          if (targetMemberId > 0) {
+            await activateMemberSubscription(db, targetMemberId, cfg.membershipDurationDays || 30, order.order_code);
+          }
+          return res.json({
+            orderCode: order.order_code,
+            status: 'paid',
+            unlocked: true,
+            isMembership: true,
+            unlockKey: order.unlock_key,
+            appSlug: order.app_slug
+          });
+        }
+        if (targetMemberId > 0) {
+          await claimOrderKeyForMember(db, targetMemberId, order.unlock_key, cfg).catch(() => {});
+        }
+        appendUnlockCookie(req, res, order.app_slug);
         const driveUrl = await resolveBonusDriveUrl(db, order.app_slug, cfg);
         return res.json({
           orderCode: order.order_code,
@@ -278,8 +563,24 @@ function createPaymentsRouter() {
       if (!order) {
         return res.status(404).json({ error: 'Mã mở khóa không đúng hoặc đơn chưa được xác nhận thanh toán.' });
       }
-      appendUnlockCookie(req, res, order.app_slug);
-      res.json({ ok: true, appSlug: order.app_slug, appTitle: order.app_title });
+      if (req.session && req.session.member && req.session.member.id) {
+        const cfg = await getPaymentConfig(db);
+        const claimed = await claimOrderKeyForMember(db, req.session.member.id, order.unlock_key, cfg);
+        if (claimed.error) {
+          return res.status(claimed.status || 400).json({ error: claimed.error });
+        }
+      } else if (order.app_slug === '@membership') {
+        return res.status(401).json({ error: 'Vui lòng đăng nhập tài khoản trước để kích hoạt mã Thành viên.', needLogin: true });
+      }
+      if (order.app_slug !== '@membership') {
+        appendUnlockCookie(req, res, order.app_slug);
+      }
+      res.json({
+        ok: true,
+        isMembership: order.app_slug === '@membership',
+        appSlug: order.app_slug,
+        appTitle: order.app_title
+      });
     } catch (err) {
       next(err);
     }
@@ -307,6 +608,11 @@ function createPaymentsRouter() {
 
       const result = await processIncomingTransfer(db, { amount, content, reference });
       if (result.matched && !result.alreadyPaid && result.order) {
+        if (result.order.app_slug === '@membership' && Number(result.order.member_id) > 0) {
+          await activateMemberSubscription(db, result.order.member_id, cfg.membershipDurationDays || 30, result.order.order_code);
+        } else if (Number(result.order.member_id) > 0) {
+          invalidateMemberUnlocks(result.order.member_id);
+        }
         const base = getBaseUrl(req);
         notifyTelegramOrderPaid(db, result.order, base).catch(() => {});
         sendOrderThankYouEmail(db, result.order, base).catch(() => {});

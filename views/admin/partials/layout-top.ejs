@@ -20,6 +20,22 @@
       <li><a href="/admin/apps/new" class="<%= currentPath === '/admin/apps/new' ? 'active' : '' %>">Upload App mới</a></li>
       <li><a href="/admin/categories" class="<%= currentPath.startsWith('/admin/categories') ? 'active' : '' %>">Chuyên mục</a></li>
       <li><a href="/admin/orders" class="<%= currentPath.startsWith('/admin/orders') ? 'active' : '' %>">Đơn hàng &amp; Thu phí</a></li>
+      <li>
+        <a href="/admin/members" class="<%= currentPath.startsWith('/admin/members') ? 'active' : '' %>" style="justify-content:space-between;">
+          <span>Thành viên &amp; Yêu cầu sách</span>
+          <% if (typeof adminBadgeCounts !== 'undefined' && adminBadgeCounts && adminBadgeCounts.pendingBookRequests > 0) { %>
+            <span class="badge badge-amber"><%= adminBadgeCounts.pendingBookRequests %></span>
+          <% } %>
+        </a>
+      </li>
+      <li>
+        <a href="/admin/feedback" class="<%= currentPath.startsWith('/admin/feedback') ? 'active' : '' %>" style="justify-content:space-between;">
+          <span>Góp ý &amp; Báo lỗi</span>
+          <% if (typeof adminBadgeCounts !== 'undefined' && adminBadgeCounts && adminBadgeCounts.newFeedbacks > 0) { %>
+            <span class="badge badge-amber"><%= adminBadgeCounts.newFeedbacks %></span>
+          <% } %>
+        </a>
+      </li>
       <li><a href="/admin/settings" class="<%= currentPath.startsWith('/admin/settings') ? 'active' : '' %>">Cài đặt &amp; Mật khẩu</a></li>
       <li class="nav-divider"></li>
       <li><a href="/" target="_blank">Xem Trang chủ ↗</a></li>

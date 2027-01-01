@@ -8,9 +8,14 @@
   const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
   const guideHref = isStaticMode ? `${assetBase}huong-dan/index.html` : '/huong-dan';
   const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
+  const membershipHref = isStaticMode ? `${assetBase}thanh-vien/index.html` : '/thanh-vien';
   const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
   const catList = (typeof categories !== 'undefined' && Array.isArray(categories)) ? categories : [];
   const groupsList = (typeof specialtyGroups !== 'undefined' && Array.isArray(specialtyGroups)) ? specialtyGroups : [];
+  const fbAppSlug = (typeof app !== 'undefined' && app && app.slug) ? String(app.slug) : '';
+  const fbAppTitle = (typeof app !== 'undefined' && app && (app.short_title || app.title)) ? String(app.short_title || app.title) : '';
+  const fbMemberName = (!isStaticMode && typeof member !== 'undefined' && member) ? String(member.display_name || member.username || '') : '';
+  const fbTgUrl = (typeof settings !== 'undefined' && settings && settings.telegram_url) ? String(settings.telegram_url).trim() : '';
 %>
   <footer class="asps-footer" id="footer">
     <div class="asps-container">
@@ -42,7 +47,9 @@
             <li><a href="<%= homeHref %>">Trang chủ</a></li>
             <li><a href="<%= homeHref %>#procedure-bands">Nhóm Chuyên khoa</a></li>
             <li><a href="<%= homeHref %>#catalog-directory">Kho Học liệu</a></li>
+            <li><a href="<%= membershipHref %>">Thành viên (Tặng 1 sách 10k/tháng)</a></li>
             <li><a href="<%= guideHref %>">Hướng dẫn</a></li>
+            <li><a href="#gop-y" data-open-feedback>Góp ý / Báo lỗi</a></li>
             <% if (!isStaticMode) { %><li><a href="/admin">Quản trị</a></li><% } %>
           </ul>
 
@@ -68,8 +75,10 @@
             <strong>TÀI NGUYÊN &amp; HỖ TRỢ</strong>
             <div class="asps-footer-inline-links">
               <a href="<%= homeHref %>">Tất cả ứng dụng tự học</a>
+              <a href="<%= membershipHref %>">Đăng ký Thành viên &amp; Yêu cầu sách</a>
               <a href="<%= buyBooksHref %>">Sách dịch tiếng Việt</a>
               <a href="<%= guideHref %>">Hướng dẫn sử dụng</a>
+              <a href="#gop-y" data-open-feedback>Góp ý sai sót / Cải thiện web</a>
               <% if (!isStaticMode) { %><a href="/admin">Cổng quản trị hệ thống</a><% } %>
             </div>
           </div>
@@ -83,10 +92,20 @@
     </div>
   </footer>
 
+  <div
+    id="thbsFeedbackRoot"
+    data-static="<%= isStaticMode ? '1' : '0' %>"
+    data-app-slug="<%= fbAppSlug %>"
+    data-app-title="<%= fbAppTitle %>"
+    data-member-name="<%= fbMemberName %>"
+    data-telegram-url="<%= fbTgUrl %>"
+  ></div>
+
   <button type="button" id="back-top" title="Lên đầu trang" aria-label="Lên đầu trang" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
     <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
       <path d="M8 13V3M3.5 7.5L8 3l4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
   </button>
+  <script src="<%= assetBase %>js/feedback-widget.js?v=1" defer></script>
 </body>
 </html>

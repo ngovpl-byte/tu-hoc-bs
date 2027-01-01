@@ -8,6 +8,29 @@
   var requestMounted = false;
   var modalEverOpened = false;
   var lastInteraction = 0;
+  var sentEvents = {};
+
+  function trackEvent(eventType) {
+    if (!eventType || sentEvents[eventType]) return;
+    sentEvents[eventType] = true;
+    var payload = JSON.stringify({ app_slug: cfg.slug, event_type: eventType });
+    try {
+      if (navigator && typeof navigator.sendBeacon === 'function') {
+        navigator.sendBeacon('/api/paywall/event', new Blob([payload], { type: 'application/json' }));
+        return;
+      }
+    } catch (e) {}
+    try {
+      if (typeof window.fetch === 'function') {
+        window.fetch('/api/paywall/event', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: payload,
+          keepalive: true
+        }).catch(function () {});
+      }
+    } catch (e) {}
+  }
 
   // 1. Intercept fetch 402 responses (for chapter/case JSON apps)
   if (typeof window.fetch === 'function') {
@@ -119,10 +142,16 @@
     var discountPct = cfg.memberDiscountPercent || 0;
     var nextUrl = encodeURIComponent(cfg.unlockPageUrl || ('/hoc/' + encodeURIComponent(cfg.slug)));
     var memberNote = '';
+    if (cfg.member && cfg.member.membershipActive && cfg.member.membershipGiftEligible && cfg.member.membershipGiftRemaining > 0) {
+      memberNote += '<div style="background:#fffbeb;border:1px solid #f59e0b;color:#92400e;font-size:13px;padding:10px 12px;border-radius:8px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">' +
+        '<span>👑 <strong>Thành viên VIP:</strong> Còn <strong>' + cfg.member.membershipGiftRemaining + '/' + cfg.member.membershipGiftLimit + '</strong> sách 10k tặng tháng này.</span>' +
+        '<button type="button" id="thbsModalVipClaim" style="background:#d97706;color:#fff;border:0;border-radius:6px;padding:6px 11px;font-weight:700;cursor:pointer;">🎁 Nhận miễn phí ngay</button>' +
+      '</div>';
+    }
     if (discountPct > 0 && cfg.member) {
-      memberNote = '<div style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;font-size:12.5px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎯 Ưu đãi thành viên <strong>' + cfg.member.username + '</strong>: đã giảm <strong>' + discountPct + '%</strong> (giá gốc ' + cfg.listPriceFormatted + ').</div>';
+      memberNote += '<div style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;font-size:12.5px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎯 Ưu đãi thành viên <strong>' + cfg.member.username + '</strong>: đã giảm <strong>' + discountPct + '%</strong> (giá gốc ' + cfg.listPriceFormatted + ').</div>';
     } else if (discountPct > 0) {
-      memberNote = '<div style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;font-size:12.5px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎯 Thành viên đã đăng ký được <strong>giảm ' + discountPct + '%</strong>. <a href="/auth/dang-ky?next=' + nextUrl + '" target="_top">Đăng ký</a> · <a href="/auth/dang-nhap?next=' + nextUrl + '" target="_top">Đăng nhập</a></div>';
+      memberNote += '<div style="background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a;font-size:12.5px;padding:8px 10px;border-radius:6px;margin-bottom:10px;">🎯 Thành viên đã đăng ký được <strong>giảm ' + discountPct + '%</strong> hoặc <a href="/thanh-vien" target="_top"><strong>nhận 1 sách 10k tặng/tháng</strong></a>. <a href="/auth/dang-ky?next=' + nextUrl + '" target="_top">Đăng ký</a> · <a href="/auth/dang-nhap?next=' + nextUrl + '" target="_top">Đăng nhập</a></div>';
     }
 
     backdrop.innerHTML =
@@ -172,6 +201,7 @@
     });
 
     function switchTab(tabName) {
+      trackEvent('tab_' + tabName);
       backdrop.querySelectorAll('.thbs-tab').forEach(function (t) {
         t.classList.toggle('active', t.getAttribute('data-tab') === tabName);
       });
@@ -220,6 +250,7 @@
         });
         var data = await res.json();
         if (!res.ok) throw new Error(data.error || 'Không tạo được đơn');
+        trackEvent('qr_created');
         var qrResult = document.getElementById('thbsModalQrResult');
         var qrImg = document.getElementById('thbsModalQrImg');
         var qrInfo = document.getElementById('thbsModalQrInfo');
@@ -286,11 +317,38 @@
       }
     });
 
+    var modalVipBtn = document.getElementById('thbsModalVipClaim');
+    if (modalVipBtn) {
+      modalVipBtn.addEventListener('click', function () {
+        if (!window.confirm('Dùng 1 suất sách tặng Thành viên tháng này để mở khóa vĩnh viễn học liệu này?')) return;
+        modalVipBtn.disabled = true;
+        fetch('/api/member/claim-monthly-book', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ app_slug: cfg.slug })
+        })
+          .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+          .then(function (res) {
+            if (!res.ok) throw new Error((res.body && res.body.error) || 'Không nhận được sách.');
+            if (window.parent && window.parent !== window) {
+              window.parent.postMessage({ type: 'THBS_UNLOCKED' }, '*');
+            }
+            window.location.reload();
+          })
+          .catch(function (err) {
+            alert(err.message || 'Lỗi nhận sách');
+            modalVipBtn.disabled = false;
+          });
+      });
+    }
+
     window.__thbsSwitchUnlockTab = switchTab;
   }
 
   function openUnlockModal(reason, tab) {
     modalEverOpened = true;
+    trackEvent('lock_hit');
     injectUi();
     var backdrop = document.getElementById('thbs-unlock-backdrop');
     var reasonEl = document.getElementById('thbs-unlock-reason');

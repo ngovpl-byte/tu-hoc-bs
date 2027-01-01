@@ -539,6 +539,73 @@ CREATE TABLE IF NOT EXISTS password_resets (
   expires_at INTEGER NOT NULL
 );
 
+CREATE TABLE IF NOT EXISTS paywall_events (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  app_slug TEXT NOT NULL,
+  event_type TEXT NOT NULL,
+  member_id INTEGER DEFAULT 0,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_paywall_events_slug_type ON paywall_events (app_slug, event_type);
+CREATE INDEX IF NOT EXISTS idx_paywall_events_created ON paywall_events (created_at);
+
+CREATE TABLE IF NOT EXISTS member_progress (
+  member_id INTEGER NOT NULL,
+  app_slug TEXT NOT NULL,
+  storage_json TEXT NOT NULL DEFAULT '{}',
+  summary_json TEXT NOT NULL DEFAULT '{}',
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (member_id, app_slug)
+);
+
+CREATE TABLE IF NOT EXISTS feedbacks (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  feedback_type TEXT NOT NULL DEFAULT 'cai-thien',
+  app_slug TEXT DEFAULT '',
+  app_title TEXT DEFAULT '',
+  page_url TEXT DEFAULT '',
+  sender_name TEXT DEFAULT '',
+  sender_contact TEXT DEFAULT '',
+  member_id INTEGER DEFAULT 0,
+  message TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'new',
+  admin_note TEXT DEFAULT '',
+  ip_hash TEXT DEFAULT '',
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  resolved_at DATETIME
+);
+
+CREATE INDEX IF NOT EXISTS idx_feedbacks_status_created ON feedbacks (status, created_at);
+
+CREATE TABLE IF NOT EXISTS member_monthly_gifts (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  member_id INTEGER NOT NULL,
+  month_key TEXT NOT NULL,
+  app_slug TEXT NOT NULL,
+  app_title TEXT NOT NULL DEFAULT '',
+  claimed_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  UNIQUE (member_id, app_slug)
+);
+
+CREATE INDEX IF NOT EXISTS idx_monthly_gifts_member_month ON member_monthly_gifts (member_id, month_key);
+
+CREATE TABLE IF NOT EXISTS book_requests (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  member_id INTEGER NOT NULL,
+  book_title TEXT NOT NULL,
+  book_author TEXT DEFAULT '',
+  specialty TEXT DEFAULT '',
+  note TEXT DEFAULT '',
+  status TEXT NOT NULL DEFAULT 'pending',
+  admin_note TEXT DEFAULT '',
+  fulfilled_app_slug TEXT DEFAULT '',
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_book_requests_member ON book_requests (member_id, created_at);
+
 CREATE TABLE IF NOT EXISTS settings (
   key TEXT PRIMARY KEY,
   value TEXT DEFAULT ''
@@ -573,6 +640,10 @@ async function seedInitialData(db) {
     paywall_enabled: '1',
     free_preview_percent: '30',
     combo_price_vnd: '199000',
+    membership_price_vnd: '49000',
+    membership_duration_days: '30',
+    membership_monthly_gift_limit: '1',
+    membership_free_for_all: '0',
     payment_bank_code: '',
     payment_account_no: '',
     payment_account_name: '',
@@ -653,6 +724,13 @@ async function ensureMigrations(db) {
   for (const [col, def] of [['telegram_chat_id', "TEXT DEFAULT ''"], ['email_sent_at', 'DATETIME'], ['member_id', 'INTEGER DEFAULT 0'], ['discount_percent', 'INTEGER DEFAULT 0']]) {
     try {
       await db.prepare(`ALTER TABLE app_orders ADD COLUMN ${col} ${def}`).run();
+    } catch (e) {
+      // Cột đã tồn tại
+    }
+  }
+  for (const [col, def] of [['membership_tier', "TEXT DEFAULT 'free'"], ['membership_expires_at', 'DATETIME'], ['monthly_gift_quota', 'INTEGER DEFAULT 0']]) {
+    try {
+      await db.prepare(`ALTER TABLE members ADD COLUMN ${col} ${def}`).run();
     } catch (e) {
       // Cột đã tồn tại
     }

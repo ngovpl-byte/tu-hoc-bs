@@ -31,7 +31,9 @@ const {
   createOrderRecord,
   notifyTelegramOrderPaid,
   setupTelegramWebhook,
-  callTelegramApi
+  callTelegramApi,
+  decideUnlockRequest,
+  sendPendingRequestsReminder
 } = require('../services/telegramBot');
 const {
   extractEmail,
@@ -39,9 +41,13 @@ const {
   sendTestEmail
 } = require('../services/emailService');
 const {
-  revokeUnlockRequest
+  revokeUnlockRequest,
+  approveAllPendingRequests,
+  getCurrentMonthKeyVn,
+  isMemberSubscriptionActive,
+  activateMemberSubscription,
+  revokeMemberSubscription
 } = require('../services/memberService');
-const { decideUnlockRequest } = require('../services/telegramBot');
 
 function createAdminRouter() {
   const router = express.Router();
@@ -57,6 +63,21 @@ function createAdminRouter() {
   });
 
   router.use(requireAuth);
+
+  router.use(async (req, res, next) => {
+    if (req.method !== 'GET') return next();
+    try {
+      const fbRow = await db.prepare("SELECT COUNT(*) AS cnt FROM feedbacks WHERE status = 'new'").get();
+      const brRow = await db.prepare("SELECT COUNT(*) AS cnt FROM book_requests WHERE status = 'pending'").get();
+      res.locals.adminBadgeCounts = {
+        newFeedbacks: Number((fbRow && fbRow.cnt) || 0),
+        pendingBookRequests: Number((brRow && brRow.cnt) || 0)
+      };
+    } catch (e) {
+      res.locals.adminBadgeCounts = { newFeedbacks: 0, pendingBookRequests: 0 };
+    }
+    next();
+  });
 
   function consumeFlash(req) {
     const flash = req.session.flash || null;
@@ -83,6 +104,9 @@ function createAdminRouter() {
       const pubAppsRow = await db.prepare('SELECT COUNT(*) AS cnt FROM apps WHERE is_published = 1').get();
       const catsRow = await db.prepare('SELECT COUNT(*) AS cnt FROM categories').get();
       const viewsRow = await db.prepare('SELECT COALESCE(SUM(view_count), 0) AS total FROM apps').get();
+      const membersRow = await db.prepare('SELECT COUNT(*) AS cnt FROM members').get();
+      const newFbRow = await db.prepare("SELECT COUNT(*) AS cnt FROM feedbacks WHERE status = 'new'").get();
+      const pendBrRow = await db.prepare("SELECT COUNT(*) AS cnt FROM book_requests WHERE status = 'pending'").get();
 
       const recentApps = await db.prepare(`
         SELECT a.*, c.name AS category_name
@@ -99,7 +123,10 @@ function createAdminRouter() {
           totalApps: Number(totalAppsRow?.cnt || 0),
           publishedApps: Number(pubAppsRow?.cnt || 0),
           totalCategories: Number(catsRow?.cnt || 0),
-          totalViews: Number(viewsRow?.total || 0)
+          totalViews: Number(viewsRow?.total || 0),
+          totalMembers: Number(membersRow?.cnt || 0),
+          newFeedbacks: Number(newFbRow?.cnt || 0),
+          pendingBookRequests: Number(pendBrRow?.cnt || 0)
         },
         recentApps
       });
@@ -622,11 +649,15 @@ function createAdminRouter() {
       });
       const categories = await db.prepare('SELECT * FROM categories ORDER BY sort_order ASC, id ASC').all();
       const apps = await db.prepare('SELECT * FROM apps ORDER BY sort_order ASC, id ASC').all();
+      const feedbacks = await db.prepare('SELECT * FROM feedbacks ORDER BY id DESC').all().catch(() => []);
+      const bookRequests = await db.prepare('SELECT * FROM book_requests ORDER BY id DESC').all().catch(() => []);
       const payload = {
         exportedAt: new Date().toISOString(),
         settings: safeSettings,
         categories,
-        apps
+        apps,
+        feedbacks,
+        bookRequests
       };
       res.setHeader('Content-Type', 'application/json; charset=utf-8');
       res.setHeader('Content-Disposition', 'attachment; filename="tuhocbs-backup.json"');
@@ -666,6 +697,28 @@ function createAdminRouter() {
           (SELECT COUNT(*) FROM app_orders o WHERE o.member_id = m.id AND o.status = 'paid') AS paid_count
         FROM members m ORDER BY m.id DESC LIMIT 50
       `).all();
+      const paywallFunnel = await db.prepare(`
+        SELECT p.app_slug, COALESCE(a.title, p.app_slug) AS app_title,
+          SUM(CASE WHEN p.event_type = 'lock_hit' THEN 1 ELSE 0 END) AS lock_hit,
+          SUM(CASE WHEN p.event_type = 'tab_buy' THEN 1 ELSE 0 END) AS tab_buy,
+          SUM(CASE WHEN p.event_type = 'qr_created' THEN 1 ELSE 0 END) AS qr_created,
+          SUM(CASE WHEN p.event_type = 'tab_req' THEN 1 ELSE 0 END) AS tab_req,
+          SUM(CASE WHEN p.event_type = 'tab_key' THEN 1 ELSE 0 END) AS tab_key
+        FROM paywall_events p
+        LEFT JOIN apps a ON a.slug = p.app_slug
+        WHERE p.created_at >= datetime('now', '-30 days')
+        GROUP BY p.app_slug
+        ORDER BY lock_hit DESC, tab_buy DESC
+        LIMIT 30
+      `).all();
+      const funnelTotals = (paywallFunnel || []).reduce((acc, r) => {
+        acc.lock_hit += Number(r.lock_hit || 0);
+        acc.tab_buy += Number(r.tab_buy || 0);
+        acc.qr_created += Number(r.qr_created || 0);
+        acc.tab_req += Number(r.tab_req || 0);
+        acc.tab_key += Number(r.tab_key || 0);
+        return acc;
+      }, { lock_hit: 0, tab_buy: 0, qr_created: 0, tab_req: 0, tab_key: 0 });
       const base = getBaseUrl(req);
       const webhookUrl = `${base}/api/payments/webhook`;
       const telegramWebhookUrl = `${base}/api/telegram/webhook`;
@@ -677,6 +730,8 @@ function createAdminRouter() {
         orders,
         unlockRequests,
         members,
+        paywallFunnel,
+        funnelTotals,
         membersCount: Number((membersRow && membersRow.cnt) || 0),
         webhookUrl,
         telegramWebhookUrl,
@@ -842,6 +897,10 @@ function createAdminRouter() {
       ).run(req.params.id);
       await db.flush();
       if (order) {
+        if (order.app_slug === '@membership' && Number(order.member_id) > 0) {
+          const payCfg = await getPaymentConfig(db);
+          await activateMemberSubscription(db, order.member_id, payCfg.membershipDurationDays || 30, order.order_code);
+        }
         const paidOrder = { ...order, status: 'paid' };
         const base = getBaseUrl(req);
         notifyTelegramOrderPaid(db, paidOrder, base).catch(() => {});
@@ -871,6 +930,66 @@ function createAdminRouter() {
       const cfg = await getPaymentConfig(db);
       const result = await decideUnlockRequest(db, cfg, req.params.code, true, getBaseUrl(req));
       setFlash(req, result.ok ? 'success' : 'error', result.ok ? 'Đã duyệt: tài khoản này được mở khóa học liệu.' : result.error);
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/requests/approve-batch', verifyCsrf, async (req, res, next) => {
+    try {
+      const cfg = await getPaymentConfig(db);
+      const base = getBaseUrl(req);
+      if (req.body && req.body.approve_all === '1') {
+        const resAll = await approveAllPendingRequests(db);
+        if (cfg.telegramBotToken) {
+          for (const r of resAll.approvedRequests || []) {
+            if (!r.telegram_chat_id) continue;
+            const url = r.app_slug === '*' ? base : `${base}/hoc/${encodeURIComponent(r.app_slug)}`;
+            callTelegramApi(cfg.telegramBotToken, 'sendMessage', {
+              chat_id: r.telegram_chat_id,
+              text: `🎉 <b>Yêu cầu của bạn đã được duyệt!</b>\n📘 ${r.app_title || r.app_slug}\n\nĐăng nhập tài khoản trên web và tải lại trang để học toàn bộ nội dung.`,
+              parse_mode: 'HTML',
+              reply_markup: { inline_keyboard: [[{ text: '📖 Mở học liệu', url }]] }
+            }).catch(() => {});
+          }
+        }
+        setFlash(req, 'success', `Đã duyệt tất cả ${resAll.count} yêu cầu đang chờ.`);
+        return res.redirect('/admin/orders');
+      }
+
+      const rawCodes = (req.body && req.body.request_codes) || [];
+      const codes = (Array.isArray(rawCodes) ? rawCodes : [rawCodes])
+        .map((c) => String(c || '').trim().toUpperCase())
+        .filter(Boolean);
+      if (!codes.length) {
+        setFlash(req, 'error', 'Vui lòng chọn ít nhất một yêu cầu để duyệt.');
+        return res.redirect('/admin/orders');
+      }
+      let approvedCount = 0;
+      for (const code of codes) {
+        const result = await decideUnlockRequest(db, cfg, code, true, base);
+        if (result.ok && !result.already) approvedCount++;
+      }
+      setFlash(req, 'success', `Đã duyệt ${approvedCount} yêu cầu được chọn.`);
+      res.redirect('/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/requests/remind', verifyCsrf, async (req, res, next) => {
+    try {
+      const result = await sendPendingRequestsReminder(db, getBaseUrl(req), { force: true });
+      if (result.reason === 'not_configured') {
+        setFlash(req, 'error', 'Chưa cấu hình Telegram Bot Token hoặc Admin Chat ID.');
+      } else if (!result.sent) {
+        setFlash(req, 'error', `Không gửi được nhắc Telegram: ${result.error || 'lỗi kết nối'}`);
+      } else {
+        setFlash(req, 'success', result.count > 0
+          ? `Đã gửi nhắc Telegram cho ${result.count} yêu cầu đang chờ.`
+          : 'Đã gửi xác nhận tới Telegram: không có yêu cầu chờ duyệt.');
+      }
       res.redirect('/admin/orders');
     } catch (err) {
       next(err);
@@ -909,7 +1028,238 @@ function createAdminRouter() {
       await db.prepare('UPDATE members SET password_hash = ? WHERE id = ?').run(await bcrypt.hash(temp, 10), member.id);
       await db.flush();
       setFlash(req, 'success', `Đã đặt lại mật khẩu cho "${member.username}": ${temp} (gửi cho thành viên, họ có thể tự đổi trong trang Tài khoản).`);
-      res.redirect('/admin/orders');
+      res.redirect(req.get('referer') || '/admin/orders');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  // === QUẢN TRỊ GÓP Ý & BÁO LỖI TỪ BẠN ĐỌC ===
+  router.get('/feedback', async (req, res, next) => {
+    try {
+      const allowedStatus = new Set(['all', 'new', 'in_progress', 'resolved']);
+      const allowedTypes = new Set(['all', 'sai-sot', 'cai-thien', 'giao-dien-loi', 'de-xuat-sach']);
+      const filterStatus = allowedStatus.has(String(req.query.status || '')) ? String(req.query.status) : 'all';
+      const filterType = allowedTypes.has(String(req.query.type || '')) ? String(req.query.type) : 'all';
+
+      const allRows = await db.prepare(`
+        SELECT f.*, m.username AS member_username
+        FROM feedbacks f
+        LEFT JOIN members m ON m.id = f.member_id
+        ORDER BY CASE WHEN f.status = 'new' THEN 0 WHEN f.status = 'in_progress' THEN 1 ELSE 2 END ASC, f.id DESC
+        LIMIT 300
+      `).all();
+
+      const counts = {
+        total: (allRows || []).length,
+        newCount: (allRows || []).filter((r) => r.status === 'new').length,
+        inProgressCount: (allRows || []).filter((r) => r.status === 'in_progress').length,
+        resolvedCount: (allRows || []).filter((r) => r.status === 'resolved').length
+      };
+
+      const feedbacks = (allRows || []).filter((r) => {
+        if (filterStatus !== 'all' && r.status !== filterStatus) return false;
+        if (filterType !== 'all' && r.feedback_type !== filterType) return false;
+        return true;
+      });
+
+      res.render('admin/feedback', {
+        title: 'Góp ý & Báo lỗi',
+        flash: consumeFlash(req),
+        feedbacks,
+        counts,
+        filterStatus,
+        filterType
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/feedback/resolve-all-new', verifyCsrf, async (req, res, next) => {
+    try {
+      await db.prepare(
+        "UPDATE feedbacks SET status = 'resolved', resolved_at = CURRENT_TIMESTAMP WHERE status = 'new'"
+      ).run();
+      await db.flush();
+      setFlash(req, 'success', 'Đã đánh dấu toàn bộ góp ý mới là Đã xử lý.');
+      res.redirect('/admin/feedback');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/feedback/:id/update', verifyCsrf, async (req, res, next) => {
+    try {
+      const allowed = new Set(['new', 'in_progress', 'resolved']);
+      const status = allowed.has(String(req.body.status || '')) ? String(req.body.status) : 'new';
+      const adminNote = String(req.body.admin_note || '').trim().slice(0, 500);
+      if (status === 'resolved') {
+        await db.prepare(
+          'UPDATE feedbacks SET status = ?, admin_note = ?, resolved_at = CURRENT_TIMESTAMP WHERE id = ?'
+        ).run(status, adminNote, req.params.id);
+      } else {
+        await db.prepare(
+          'UPDATE feedbacks SET status = ?, admin_note = ?, resolved_at = NULL WHERE id = ?'
+        ).run(status, adminNote, req.params.id);
+      }
+      await db.flush();
+      setFlash(req, 'success', 'Đã cập nhật trạng thái góp ý.');
+      res.redirect(req.get('referer') || '/admin/feedback');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/feedback/:id/delete', verifyCsrf, async (req, res, next) => {
+    try {
+      await db.prepare('DELETE FROM feedbacks WHERE id = ?').run(req.params.id);
+      await db.flush();
+      setFlash(req, 'success', 'Đã xóa mục góp ý.');
+      res.redirect(req.get('referer') || '/admin/feedback');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  // === QUẢN TRỊ THÀNH VIÊN VIP, 3 SÁCH TẶNG THÁNG & YÊU CẦU SÁCH ===
+  router.get('/members', async (req, res, next) => {
+    try {
+      const payCfg = await getPaymentConfig(db);
+      const currentMonthKey = getCurrentMonthKeyVn();
+      const rawMembers = await db.prepare(`
+        SELECT m.*,
+          (SELECT COUNT(*) FROM member_unlocks u WHERE u.member_id = m.id AND u.app_slug NOT LIKE '@%') AS unlock_count,
+          (SELECT COUNT(*) FROM app_orders o WHERE o.member_id = m.id AND o.status = 'paid' AND o.app_slug != '@membership') AS paid_count,
+          (SELECT COUNT(*) FROM member_monthly_gifts g WHERE g.member_id = m.id AND g.month_key = ?) AS month_gift_count
+        FROM members m
+        ORDER BY m.id DESC
+        LIMIT 200
+      `).all(currentMonthKey);
+
+      const members = (rawMembers || []).map((m) => ({
+        ...m,
+        isVipActive: isMemberSubscriptionActive(m, payCfg)
+      }));
+      const activeVipCount = members.filter((m) => m.isVipActive).length;
+
+      const bookRequests = await db.prepare(`
+        SELECT br.*, m.username AS member_username, m.email AS member_email
+        FROM book_requests br
+        LEFT JOIN members m ON m.id = br.member_id
+        ORDER BY CASE WHEN br.status = 'pending' THEN 0 WHEN br.status = 'in_progress' THEN 1 ELSE 2 END ASC, br.id DESC
+        LIMIT 200
+      `).all();
+
+      const recentGifts = await db.prepare(`
+        SELECT g.*, m.username AS member_username
+        FROM member_monthly_gifts g
+        LEFT JOIN members m ON m.id = g.member_id
+        ORDER BY g.id DESC
+        LIMIT 100
+      `).all();
+
+      const giftsThisMonthRow = await db.prepare(
+        'SELECT COUNT(*) AS cnt FROM member_monthly_gifts WHERE month_key = ?'
+      ).get(currentMonthKey);
+
+      const apps = await db.prepare(
+        'SELECT slug, title, short_title FROM apps WHERE is_published = 1 ORDER BY title ASC'
+      ).all();
+
+      res.render('admin/members', {
+        title: 'Thành viên & Yêu cầu sách',
+        flash: consumeFlash(req),
+        payCfg,
+        currentMonthKey,
+        members,
+        activeVipCount,
+        bookRequests: bookRequests || [],
+        pendingBookReqCount: (bookRequests || []).filter((r) => r.status === 'pending').length,
+        recentGifts: recentGifts || [],
+        giftsThisMonthCount: Number((giftsThisMonthRow && giftsThisMonthRow.cnt) || 0),
+        apps: apps || []
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/members/settings', verifyCsrf, async (req, res, next) => {
+    try {
+      const priceVnd = Math.max(1000, parseInt(req.body.membership_price_vnd, 10) || 49000);
+      const days = Math.max(1, Math.min(3650, parseInt(req.body.membership_duration_days, 10) || 30));
+      const giftLimitRaw = parseInt(req.body.membership_monthly_gift_limit, 10);
+      const giftLimit = Number.isFinite(giftLimitRaw) ? Math.max(0, Math.min(50, giftLimitRaw)) : 1;
+      const freeForAll = req.body.membership_free_for_all === '1' ? '1' : '0';
+
+      const pairs = [
+        ['membership_price_vnd', String(priceVnd)],
+        ['membership_duration_days', String(days)],
+        ['membership_monthly_gift_limit', String(giftLimit)],
+        ['membership_free_for_all', freeForAll]
+      ];
+      for (const [k, v] of pairs) {
+        await db.prepare('INSERT OR REPLACE INTO settings (key, value) VALUES (?, ?)').run(k, v);
+      }
+      await db.flush();
+      setFlash(req, 'success', `Đã lưu cấu hình Thành viên (${formatVnd(priceVnd)} / ${days} ngày · Tặng ${giftLimit} sách/tháng).`);
+      res.redirect('/admin/members');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/members/:id/grant-vip', verifyCsrf, async (req, res, next) => {
+    try {
+      const days = Math.max(1, Math.min(3650, parseInt(req.body.days, 10) || 30));
+      const result = await activateMemberSubscription(db, req.params.id, days);
+      if (!result.ok) {
+        setFlash(req, 'error', result.error || 'Không kích hoạt được Thành viên.');
+      } else {
+        setFlash(req, 'success', `Đã kích hoạt / gia hạn Thành viên VIP thêm ${days} ngày (hạn mới: ${result.expiresAt}).`);
+      }
+      res.redirect('/admin/members');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/members/:id/revoke-vip', verifyCsrf, async (req, res, next) => {
+    try {
+      await revokeMemberSubscription(db, req.params.id);
+      setFlash(req, 'success', 'Đã hủy gói Thành viên VIP của tài khoản này.');
+      res.redirect('/admin/members');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/book-requests/:id/update', verifyCsrf, async (req, res, next) => {
+    try {
+      const allowed = new Set(['pending', 'in_progress', 'completed', 'rejected']);
+      const status = allowed.has(String(req.body.status || '')) ? String(req.body.status) : 'pending';
+      const adminNote = String(req.body.admin_note || '').trim().slice(0, 500);
+      const fulfilledSlug = String(req.body.fulfilled_app_slug || '').trim().slice(0, 120);
+      await db.prepare(`
+        UPDATE book_requests
+        SET status = ?, admin_note = ?, fulfilled_app_slug = ?, updated_at = CURRENT_TIMESTAMP
+        WHERE id = ?
+      `).run(status, adminNote, fulfilledSlug, req.params.id);
+      await db.flush();
+      setFlash(req, 'success', 'Đã cập nhật phản hồi yêu cầu sách.');
+      res.redirect('/admin/members');
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.post('/book-requests/:id/delete', verifyCsrf, async (req, res, next) => {
+    try {
+      await db.prepare('DELETE FROM book_requests WHERE id = ?').run(req.params.id);
+      await db.flush();
+      setFlash(req, 'success', 'Đã xóa yêu cầu sách.');
+      res.redirect('/admin/members');
     } catch (err) {
       next(err);
     }

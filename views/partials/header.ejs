@@ -25,6 +25,7 @@
     const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
     const guideHref = isStaticMode ? `${assetBase}huong-dan/index.html` : '/huong-dan';
     const buyBooksHref = isStaticMode ? `${assetBase}mua-sach-dich/index.html` : '/mua-sach-dich';
+    const membershipHref = isStaticMode ? `${assetBase}thanh-vien/index.html` : '/thanh-vien';
     const catHref = (slug) => isStaticMode ? `${assetBase}chuyen-muc/${slug}/index.html` : `/chuyen-muc/${slug}`;
     const catList = (typeof categories !== 'undefined' && Array.isArray(categories)) ? categories : [];
     const groupsList = (typeof specialtyGroups !== 'undefined' && Array.isArray(specialtyGroups)) ? specialtyGroups : [];
@@ -63,7 +64,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="<%= assetBase %>css/style.css?v=6">
+  <link rel="stylesheet" href="<%= assetBase %>css/style.css?v=7">
 </head>
 <body>
   <% if (!isStaticMode && typeof maintenanceBanner !== 'undefined' && maintenanceBanner) { %>
@@ -110,6 +111,9 @@
               <a href="<%= catHref(item.slug) %>"><%= item.name %></a>
             </li>
           <% }) %>
+          <li class="<%= curPath === '/thanh-vien' ? 'active' : '' %>">
+            <a href="<%= membershipHref %>">Thành viên</a>
+          </li>
           <li class="<%= curPath === '/huong-dan' ? 'active' : '' %>">
             <a href="<%= guideHref %>">Hướng dẫn</a>
           </li>
@@ -136,7 +140,13 @@
                   <ul class="asps-popover-primary">
                     <li><a href="<%= homeHref %>">Trang chủ</a></li>
                     <li><a href="<%= homeHref %>#catalog-directory">Toàn bộ học liệu</a></li>
+                    <li><a href="<%= membershipHref %>">Đăng ký Thành viên (1 sách 10k/tháng)</a></li>
+                    <% if (!isStaticMode) { %>
+                      <li><a href="/auth/tai-khoan">Tủ sách đã mua &amp; Tài khoản</a></li>
+                    <% } %>
+                    <li><a href="<%= buyBooksHref %>">Mua sách dịch (VietQR / Telegram)</a></li>
                     <li><a href="<%= guideHref %>">Hướng dẫn sử dụng</a></li>
+                    <li><a href="#gop-y" data-open-feedback>Góp ý / Báo lỗi cho Admin</a></li>
                     <% if (!isStaticMode) { %>
                       <li><a href="/admin">Cổng Quản trị</a></li>
                     <% } %>
@@ -171,11 +181,11 @@
       </nav>
 
       <% if (!isStaticMode && typeof member !== 'undefined' && member) { %>
-        <a href="/auth/tai-khoan" class="asps-fmp-tab <%= curPath === '/auth/tai-khoan' ? 'active' : '' %>" title="Tài khoản thành viên">👤 <%= member.display_name || member.username %></a>
+        <a href="/auth/tai-khoan" class="asps-fmp-tab <%= curPath === '/auth/tai-khoan' ? 'active' : '' %>" title="Quản lý tủ sách đã mua & đặc quyền thành viên">👤 Tủ sách · <%= member.display_name || member.username %></a>
       <% } else if (!isStaticMode) { %>
         <a href="/auth/dang-nhap?next=<%= encodeURIComponent(curPath && !curPath.startsWith('/auth') ? curPath : '/') %>" class="asps-fmp-tab <%= curPath.startsWith('/auth/dang') ? 'active' : '' %>">Đăng nhập / Đăng ký</a>
       <% } else { %>
-        <a href="<%= guideHref %>" class="asps-fmp-tab">Hướng dẫn</a>
+        <a href="<%= membershipHref %>" class="asps-fmp-tab">Thành viên</a>
       <% } %>
 
       <button type="button" class="mobile-toggle" aria-label="Mở menu điều hướng" aria-controls="mainNavLinks" aria-expanded="false" id="mobileNavBtn">
@@ -191,7 +201,12 @@
         <div class="asps-connect-links">
           <a href="<%= homeHref %>#catalog-directory">kho ứng dụng tương tác</a>
           <a href="<%= homeHref %>#procedure-bands">chọn theo chuyên khoa</a>
+          <a href="<%= membershipHref %>">thành viên · tặng 1 sách 10k/tháng</a>
+          <% if (!isStaticMode) { %>
+            <a href="/auth/tai-khoan">tủ sách đã mua</a>
+          <% } %>
           <a href="<%= guideHref %>">hướng dẫn học</a>
+          <a href="#gop-y" data-open-feedback>góp ý / báo lỗi</a>
         </div>
       </div>
     </div>

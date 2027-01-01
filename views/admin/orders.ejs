@@ -12,20 +12,87 @@
   const pendingReqCount = (unlockRequests || []).filter(r => r.status === 'pending').length;
 %>
 <div class="card">
+  <h2>📊 Thống kê phễu 30% (30 ngày qua)</h2>
+  <p style="font-size:0.85rem;color:#64748b;margin:0 0 10px;">Theo dõi học liệu nào khách chạm tới giới hạn 30% và chọn Mua, Xin mở khóa hay Nhập mã.</p>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
+    <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:8px 14px;"><strong>Chạm khóa 30%:</strong> <%= funnelTotals.lock_hit %></div>
+    <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:8px 14px;"><strong>Xem tab Mua:</strong> <%= funnelTotals.tab_buy %></div>
+    <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:8px 14px;"><strong>Tạo QR:</strong> <%= funnelTotals.qr_created %></div>
+    <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:8px 14px;"><strong>Xem tab Xin:</strong> <%= funnelTotals.tab_req %></div>
+    <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:8px 14px;"><strong>Xem Nhập mã:</strong> <%= funnelTotals.tab_key %></div>
+  </div>
+  <% if (!paywallFunnel || !paywallFunnel.length) { %>
+    <p style="color:#64748b;">Chưa có dữ liệu phễu trong 30 ngày qua.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Học liệu</th><th>Chạm khóa 30%</th><th>Xem Mua</th><th>Tạo QR</th><th>Xem Xin</th><th>Nhập mã</th></tr>
+        </thead>
+        <tbody>
+          <% paywallFunnel.forEach(f => { %>
+            <tr>
+              <td><strong><%= f.app_title %></strong><br><small style="color:#64748b;">/<%= f.app_slug %></small></td>
+              <td><%= f.lock_hit %></td>
+              <td><%= f.tab_buy %></td>
+              <td><%= f.qr_created %></td>
+              <td><%= f.tab_req %></td>
+              <td><%= f.tab_key %></td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</div>
+
+<div class="card">
   <h2>🙋 Yêu cầu xin mở khóa miễn phí (<%= pendingReqCount %> chờ duyệt · <%= membersCount %> thành viên)</h2>
   <p style="font-size:0.85rem;color:#64748b;margin:0 0 10px;">Chỉ thành viên đã đăng ký tài khoản mới gửi được yêu cầu. Bạn duyệt tại đây hoặc bấm nút ngay trong tin nhắn Telegram. Quyền mở khóa gắn với tài khoản.</p>
+  <form id="batchApproveForm" method="POST" action="/admin/requests/approve-batch" style="display:none;">
+    <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+  </form>
+  <% if (pendingReqCount > 0) { %>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+      <button type="submit" form="batchApproveForm" class="btn btn-primary btn-sm">✅ Duyệt các mục đã chọn</button>
+      <form method="POST" action="/admin/requests/approve-batch" style="margin:0;" onsubmit="return confirm('Duyệt tất cả <%= pendingReqCount %> yêu cầu đang chờ?');">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+        <input type="hidden" name="approve_all" value="1">
+        <button type="submit" class="btn btn-secondary btn-sm">⚡ Duyệt tất cả (<%= pendingReqCount %>)</button>
+      </form>
+      <form method="POST" action="/admin/requests/remind" style="margin:0;">
+        <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+        <button type="submit" class="btn btn-secondary btn-sm">🔔 Gửi nhắc Telegram ngay</button>
+      </form>
+    </div>
+  <% } %>
   <% if (!unlockRequests || !unlockRequests.length) { %>
     <p style="color:#64748b;">Chưa có yêu cầu nào.</p>
   <% } else { %>
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>Mã</th><th>Tài khoản</th><th>Học liệu</th><th>Ghi chú</th><th>Trạng thái</th><th>Thao tác</th></tr>
+          <tr>
+            <th style="width:28px;"><input type="checkbox" id="thbsSelectAllPending" aria-label="Chọn tất cả chờ duyệt" onclick="document.querySelectorAll('.thbs-req-cb').forEach(function(c){c.checked=this.checked;}.bind(this));"></th>
+            <th>Mã</th><th>Tài khoản</th><th>Học liệu</th><th>Ghi chú</th><th>Trạng thái</th><th>Thao tác</th>
+          </tr>
         </thead>
         <tbody>
-          <% unlockRequests.forEach(r => { %>
+          <% unlockRequests.forEach(r => {
+            const reqTs = Date.parse(String(r.created_at || '').replace(' ', 'T') + 'Z');
+            const isOver24h = r.status === 'pending' && Number.isFinite(reqTs) && (Date.now() - reqTs) > 24 * 3600 * 1000;
+          %>
             <tr>
-              <td><code><%= r.request_code %></code><br><small style="color:#64748b;"><%= r.created_at %></small></td>
+              <td>
+                <% if (r.status === 'pending') { %>
+                  <input type="checkbox" class="thbs-req-cb" form="batchApproveForm" name="request_codes" value="<%= r.request_code %>">
+                <% } %>
+              </td>
+              <td>
+                <code><%= r.request_code %></code>
+                <% if (isOver24h) { %><span class="badge badge-amber" style="margin-left:4px;">&gt; 24h</span><% } %>
+                <br><small style="color:#64748b;"><%= r.created_at %></small>
+              </td>
               <td><strong><%= r.member_username || ('#' + r.member_id) %></strong><br><small style="color:#64748b;"><%= r.member_email || '' %></small></td>
               <td><%= r.app_title %><br><small style="color:#64748b;">/<%= r.app_slug %></small></td>
               <td><%= r.note || '—' %></td>

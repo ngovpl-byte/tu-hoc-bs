@@ -158,7 +158,7 @@
         </tr>
         <tr>
           <td>Hình thức nhận</td>
-          <td>Học thử 30% miễn phí trực tiếp trên trình duyệt; mở khóa 100% qua VietQR.</td>
+          <td>Học trực tiếp trên trình duyệt; mở khóa trọn bộ qua VietQR.</td>
           <td>Tự động nhận link Google Drive qua Email sau khi thanh toán hoặc nhắn Bot Telegram.</td>
         </tr>
       </tbody>
@@ -170,7 +170,7 @@
   <div class="asps-container">
     <div class="asps-section-head">
       <h2>Danh mục sách theo <%= categories.length %> chuyên ngành</h2>
-      <span class="asps-section-meta">Bấm vào tên đầu sách để học thử 30% hoặc bấm Mua để nhận trọn bộ</span>
+      <span class="asps-section-meta">Bấm vào tên đầu sách để vào học hoặc bấm Mua để nhận trọn bộ</span>
     </div>
 
     <div class="asps-card-grid">
@@ -184,7 +184,7 @@
           <ul class="tuhoc-list" style="margin-top:8px;">
             <% catApps.forEach(a => { %>
               <li style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-                <a href="<%= viewerHref(a.slug) %>"><%= a.short_title || a.title %></a>
+                <a href="<%= viewerHref(a.slug) %>" class="<%= a.isMajorTextbook ? 'major-book-link' : '' %>"><% if (a.isMajorTextbook) { %><span class="asps-major-badge is-inline" style="margin-right:6px;">Đại giáo trình</span><% } %><%= a.short_title || a.title %></a>
                 <% if (!isStaticMode) { %>
                   <button type="button" data-buy-slug="<%= a.slug %>" style="flex-shrink:0;border:1px solid #cbd5e1;background:#f8fafc;color:var(--asps-cerulean);border-radius:4px;padding:2px 7px;font-size:11.5px;font-weight:700;cursor:pointer;">
                     Mua <%= a.effectivePriceFormatted || '10.000đ' %>

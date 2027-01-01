@@ -521,7 +521,7 @@ const STUDY_APPS = [
     title: "Tự học Da Liễu Nhi Khoa (Harper's 4e)",
     short_title: "Harper's Da liễu Nhi 4e",
     subtitle: "Harper's Textbook of Pediatric Dermatology, 4th ed. — 40 phần · 177 chương",
-    badge: 'Da liễu Nhi · Harper 4e',
+    badge: 'Đại giáo trình · Harper 4e',
     accent: '#0e7490',
     level: 'chuyen-sau',
     stats: '40 phần · 177 chương · 141 slide · 267 MCQ · 60 Spot Test · 48 Tự luận · 91 Flashcards · 164 ảnh gốc',
@@ -1002,7 +1002,7 @@ const STUDY_APPS = [
     title: 'Ôn thi Da liễu Bằng Hình ảnh & Tổng hợp (Sima Jain)',
     short_title: 'Ôn thi Da liễu (Sima Jain)',
     subtitle: 'Dermatology: Illustrated Study Guide and Comprehensive Board Review (3e)',
-    badge: 'Đại giáo trình · Board Review',
+    badge: 'Da liễu · Board Review',
     accent: '#3d3a9e',
     level: 'sau-dai-hoc',
     stats: '7 chương · 15 slide · 46 MCQ · 16 Spot Test · 10 Tự luận · 40 Flashcards · 769 ảnh',
@@ -2714,7 +2714,7 @@ const STUDY_APPS = [
     title: 'Cẩm nang Khám Lâm sàng & Hỏi Bệnh sử Bates (Ấn bản 14)',
     short_title: 'Bates Khám Lâm sàng 14e',
     subtitle: "Bates' Guide to Physical Examination and History Taking, 14th Ed. (2026) — 30 chương",
-    badge: 'Bates 14e · Rainier P. Soriano',
+    badge: 'Đại giáo trình · Bates 14e',
     accent: '#0f4c81',
     level: 'sau-dai-hoc',
     stats: '30 chương · 361 mục · 76 slide · 120 MCQ · 45 Spot Test · 15 Tự luận · 105 Flashcards · 1.309 ảnh',
@@ -2779,7 +2779,7 @@ const STUDY_APPS = [
     title: 'Miễn dịch học Tế bào và Phân tử (Abbas 11e)',
     short_title: 'Miễn dịch học Abbas 11e',
     subtitle: 'Cellular and Molecular Immunology, 11th Ed. (2026) — 22 chương · 342 ảnh',
-    badge: 'Abbas · Lichtman · Pillai (11e)',
+    badge: 'Đại giáo trình · Abbas 11e',
     accent: '#0369a1',
     level: 'sau-dai-hoc',
     stats: '22 chương · 253 mục · 67 slide · 110 MCQ · 40 Spot Test · 14 Tự luận · 86 Flashcards · 342 ảnh',
@@ -2946,4 +2946,52 @@ const STUDY_APPS = [
   }
 ];
 
-module.exports = { SPECIALTY_GROUPS, SPECIALTIES, STUDY_APPS };
+const MAJOR_TEXTBOOK_SLUGS = new Set([
+  'bolognia',
+  'rook',
+  'fitzpatrick',
+  'harrison',
+  'harper-da-lieu-nhi',
+  'fishman-pulmonary-diseases-5e',
+  'textbook-critical-care-8e-vincent',
+  'cellular-molecular-immunology-abbas',
+  'bates-physical-examination-14e'
+]);
+
+const NON_MAJOR_TEXTBOOK_SLUGS = new Set([
+  'dermatology-board-review-jain'
+]);
+
+function isMajorTextbook(app) {
+  if (!app) return false;
+  const slug = String(app.slug || '').trim().toLowerCase();
+  if (NON_MAJOR_TEXTBOOK_SLUGS.has(slug)) return false;
+  if (MAJOR_TEXTBOOK_SLUGS.has(slug)) return true;
+  const badge = String(app.badge || '').trim().toLowerCase();
+  return badge.startsWith('đại giáo trình');
+}
+
+function sortAppsWithMajorFirst(apps) {
+  if (!Array.isArray(apps)) return [];
+  return apps.slice().sort((a, b) => {
+    const am = isMajorTextbook(a) ? 1 : 0;
+    const bm = isMajorTextbook(b) ? 1 : 0;
+    if (am !== bm) return bm - am;
+    const af = Number(a.is_featured || 0) ? 1 : 0;
+    const bf = Number(b.is_featured || 0) ? 1 : 0;
+    if (af !== bf) return bf - af;
+    const as = Number.isFinite(Number(a.sort_order)) ? Number(a.sort_order) : 9999;
+    const bs = Number.isFinite(Number(b.sort_order)) ? Number(b.sort_order) : 9999;
+    if (as !== bs) return as - bs;
+    return Number(b.id || 0) - Number(a.id || 0);
+  });
+}
+
+module.exports = {
+  SPECIALTY_GROUPS,
+  SPECIALTIES,
+  STUDY_APPS,
+  MAJOR_TEXTBOOK_SLUGS,
+  isMajorTextbook,
+  sortAppsWithMajorFirst
+};

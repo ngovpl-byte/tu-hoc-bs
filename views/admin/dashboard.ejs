@@ -38,6 +38,14 @@
     <div class="stat-label">Tổng lượt mở học</div>
     <div class="stat-value"><%= stats.totalViews %></div>
   </div>
+  <div class="stat-card">
+    <div class="stat-label">Góp ý mới chưa xử lý</div>
+    <div class="stat-value"><a href="/admin/feedback" style="color:inherit;"><%= stats.newFeedbacks || 0 %></a></div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">Thành viên · Yêu cầu sách</div>
+    <div class="stat-value"><a href="/admin/members" style="color:inherit;"><%= stats.totalMembers || 0 %> · <%= stats.pendingBookRequests || 0 %></a></div>
+  </div>
 </div>
 
 <div class="card">

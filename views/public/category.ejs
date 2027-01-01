@@ -108,8 +108,11 @@
           const levelText = LEVEL_LABELS[levelKey] || 'Sau đại học';
           const cardTopic = isGroup ? (app.category_slug || '') : category.slug;
         %>
-          <article class="tuhoc-card" data-catalog-item data-topics="<%= cardTopic %>" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') + ' ' + (app.category_name || '') %>">
-            <div class="asps-card-kicker"><%= levelText %></div>
+          <article class="tuhoc-card<%= app.isMajorTextbook ? ' is-major-textbook' : '' %>" data-catalog-item data-topics="<%= cardTopic %>" data-level="<%= levelKey %>" data-search="<%= (app.keywords || '') + ' ' + app.title + ' ' + (app.subtitle || '') + ' ' + (app.category_name || '') + (app.isMajorTextbook ? ' dai giao trinh' : '') %>">
+            <div class="asps-card-kicker">
+              <% if (app.isMajorTextbook) { %><span class="asps-major-badge">Đại giáo trình</span><% } %>
+              <span class="asps-card-level"><%= levelText %></span>
+            </div>
             <h2><a href="<%= viewerHref(app.slug) %>"><%= app.short_title || app.title %></a></h2>
             <% if (app.subtitle) { %><div class="tuhoc-subtitle"><%= app.subtitle %></div><% } %>
             <% if (app.stats) { %><div class="tuhoc-stats"><%= app.stats %></div><% } %>

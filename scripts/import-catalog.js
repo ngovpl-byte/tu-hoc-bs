@@ -88,7 +88,7 @@ async function main() {
   // Cập nhật các thông số mặc định mới cho Paywall 30%, Telegram & Hero notice
   const settingsUpdates = {
     site_tagline: 'Cổng Tự học Y khoa Tương tác · 15 Chuyên ngành · 56 Ứng dụng',
-    hero_notice: 'Các ứng dụng trên web cho phép học thử 30% đầu miễn phí; mua mã mở khóa qua VietQR hoặc Bot Telegram để học 100% và xem bản sách dịch đầy đủ.',
+    hero_notice: 'Học trực tiếp trên trình duyệt; mua mã mở khóa qua VietQR hoặc Bot Telegram để học trọn bộ và xem bản sách dịch đầy đủ.',
     paywall_enabled: '1',
     free_preview_percent: '30'
   };

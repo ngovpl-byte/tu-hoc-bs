@@ -24,6 +24,10 @@ async function main() {
   const members = await cloudDb.prepare('SELECT * FROM members').all().catch(() => []);
   const unlockRequests = await cloudDb.prepare('SELECT * FROM unlock_requests').all().catch(() => []);
   const memberUnlocks = await cloudDb.prepare('SELECT * FROM member_unlocks').all().catch(() => []);
+  const memberProgress = await cloudDb.prepare('SELECT * FROM member_progress').all().catch(() => []);
+  const feedbacks = await cloudDb.prepare('SELECT * FROM feedbacks').all().catch(() => []);
+  const memberMonthlyGifts = await cloudDb.prepare('SELECT * FROM member_monthly_gifts').all().catch(() => []);
+  const bookRequests = await cloudDb.prepare('SELECT * FROM book_requests').all().catch(() => []);
 
   const snapshotDir = path.join(__dirname, '..', 'backups', 'snapshots');
   fs.mkdirSync(snapshotDir, { recursive: true });
@@ -38,6 +42,10 @@ async function main() {
     members,
     unlockRequests,
     memberUnlocks,
+    memberProgress,
+    feedbacks,
+    memberMonthlyGifts,
+    bookRequests,
     settings
   }, null, 2), 'utf8');
 
@@ -57,6 +65,7 @@ async function main() {
     CREATE TABLE IF NOT EXISTS members (id INTEGER PRIMARY KEY AUTOINCREMENT, username TEXT NOT NULL UNIQUE, email TEXT NOT NULL DEFAULT '', password_hash TEXT NOT NULL, display_name TEXT NOT NULL DEFAULT '', created_at DATETIME DEFAULT CURRENT_TIMESTAMP);
     CREATE TABLE IF NOT EXISTS unlock_requests (id INTEGER PRIMARY KEY AUTOINCREMENT, request_code TEXT NOT NULL UNIQUE, member_id INTEGER NOT NULL, app_slug TEXT NOT NULL, app_title TEXT NOT NULL DEFAULT '', note TEXT DEFAULT '', telegram_chat_id TEXT DEFAULT '', status TEXT NOT NULL DEFAULT 'pending', created_at DATETIME DEFAULT CURRENT_TIMESTAMP, decided_at DATETIME);
     CREATE TABLE IF NOT EXISTS member_unlocks (member_id INTEGER NOT NULL, app_slug TEXT NOT NULL, source TEXT DEFAULT 'request', granted_at DATETIME DEFAULT CURRENT_TIMESTAMP, PRIMARY KEY (member_id, app_slug));
+    CREATE TABLE IF NOT EXISTS member_progress (member_id INTEGER NOT NULL, app_slug TEXT NOT NULL, storage_json TEXT NOT NULL DEFAULT '{}', summary_json TEXT NOT NULL DEFAULT '{}', updated_at DATETIME DEFAULT CURRENT_TIMESTAMP, PRIMARY KEY (member_id, app_slug));
     CREATE TABLE IF NOT EXISTS sessions (sid TEXT PRIMARY KEY, sess TEXT NOT NULL, expires INTEGER NOT NULL);
   `);
 
@@ -86,6 +95,9 @@ async function main() {
   }
   for (const u of memberUnlocks) {
     localDb.run('INSERT OR REPLACE INTO member_unlocks (member_id, app_slug, source, granted_at) VALUES (?, ?, ?, ?)', [u.member_id, u.app_slug, u.source || 'request', u.granted_at]);
+  }
+  for (const p of memberProgress) {
+    localDb.run('INSERT OR REPLACE INTO member_progress (member_id, app_slug, storage_json, summary_json, updated_at) VALUES (?, ?, ?, ?, ?)', [p.member_id, p.app_slug, p.storage_json || '{}', p.summary_json || '{}', p.updated_at]);
   }
 
   fs.mkdirSync(path.dirname(localPath), { recursive: true });

@@ -5,7 +5,7 @@ const path = require('path');
 const ejs = require('ejs');
 const { getAppsRoot } = require('./appStorage');
 const { gateStudySuiteJs } = require('./previewGate');
-const { SPECIALTY_GROUPS } = require('../db/seedCatalog');
+const { SPECIALTY_GROUPS, isMajorTextbook, sortAppsWithMajorFirst } = require('../db/seedCatalog');
 
 const GATED_DATA_FILES = [
   'book_content.js',
@@ -80,8 +80,9 @@ async function exportStaticSite(opts = {}) {
     ORDER BY a.is_featured DESC, a.sort_order ASC, a.id DESC
   `).all();
 
-  const apps = rawApps.map((a) => ({
+  const apps = sortAppsWithMajorFirst(rawApps).map((a) => ({
     ...a,
+    isMajorTextbook: isMajorTextbook(a),
     highlights: parseHighlights(a.highlights_json)
   }));
 
@@ -190,6 +191,43 @@ async function exportStaticSite(opts = {}) {
       comboPriceFormatted: `${comboPriceVnd.toLocaleString('vi-VN')}đ`
     });
     const dir = path.join(targetOut, 'mua-sach-dich');
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
+    pagesCount += 1;
+    totalFiles += 1;
+  }
+
+  // 2c. Trang thành viên: thanh-vien/index.html
+  {
+    const prefix = '../';
+    const memPriceVnd = parseInt(settings.membership_price_vnd, 10) >= 1000 ? parseInt(settings.membership_price_vnd, 10) : 49000;
+    const memDays = parseInt(settings.membership_duration_days, 10) >= 1 ? parseInt(settings.membership_duration_days, 10) : 30;
+    const giftLim = Number.isFinite(parseInt(settings.membership_monthly_gift_limit, 10)) ? parseInt(settings.membership_monthly_gift_limit, 10) : 1;
+    const defaultAppPrice = parseInt(settings.app_price_default, 10) >= 1000 ? parseInt(settings.app_price_default, 10) : 10000;
+    const appsWithPrice = apps.map((a) => ({
+      ...a,
+      effectivePrice: (Number(a.price_vnd) >= 1000 ? Number(a.price_vnd) : defaultAppPrice)
+    }));
+    const payCfg = {
+      paywallEnabled: settings.paywall_enabled === '1',
+      freePreviewPercent: parseInt(settings.free_preview_percent, 10) || 30,
+      memberDiscountPercent: parseInt(settings.member_discount_percent, 10) || 30,
+      telegramBotUsername: String(settings.telegram_bot_username || '').replace(/^@+/, '').trim()
+    };
+    const html = await ejs.renderFile(path.join(viewsDir, 'membership.ejs'), {
+      ...baseLocals(prefix, '/thanh-vien', 'Đăng ký Thành viên & Quản lý Tủ sách'),
+      apps: appsWithPrice,
+      appsCount: apps.length,
+      payCfg,
+      membershipStatus: null,
+      unlockedSlugs: [],
+      bookRequests: [],
+      pendingMembershipRequest: null,
+      membershipPriceFormatted: `${memPriceVnd.toLocaleString('vi-VN')}đ`,
+      membershipDurationDays: memDays,
+      monthlyGiftLimit: giftLim
+    });
+    const dir = path.join(targetOut, 'thanh-vien');
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
     pagesCount += 1;

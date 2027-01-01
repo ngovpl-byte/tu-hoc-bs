@@ -16,6 +16,8 @@
   const botUser = (typeof payCfg !== 'undefined' && payCfg && payCfg.telegramBotUsername) ? payCfg.telegramBotUsername : '';
   const previewPct = (typeof payCfg !== 'undefined' && payCfg && payCfg.freePreviewPercent) ? payCfg.freePreviewPercent : 30;
   const comboFmt = typeof comboPriceFormatted !== 'undefined' ? comboPriceFormatted : '199.000đ';
+  const memSt = (typeof membershipStatus !== 'undefined' && membershipStatus) ? membershipStatus : null;
+  const giftEligible = typeof isMonthlyGiftEligible !== 'undefined' && isMonthlyGiftEligible;
 %>
 
 <div class="asps-container wrapper-wide viewer-shell">
@@ -24,7 +26,7 @@
       <div style="font-size:12.5px;color:var(--asps-text-muted);margin-bottom:2px;">
         <a href="<%= homeHref %>">Trang chủ</a> / <a href="<%= backHref %>"><%= app.category_name || 'Thư viện' %></a>
       </div>
-      <h1><%= app.title %></h1>
+      <h1><% if (app.isMajorTextbook) { %><span class="asps-major-badge is-inline" style="margin-right:8px;vertical-align:middle;">Đại giáo trình</span><% } %><%= app.title %></h1>
       <% if (app.stats || app.subtitle) { %>
         <div class="viewer-subtitle"><%= app.stats || app.subtitle %></div>
       <% } %>
@@ -54,6 +56,15 @@
         <ul style="padding-left:20px;margin:10px 0 16px;">
           <% app.highlights.forEach(h => { %><li><%= h %></li><% }) %>
         </ul>
+      <% } %>
+
+      <% if (giftEligible && memSt && memSt.isActive && memSt.remainingThisMonth > 0) { %>
+        <div style="background:#fef3c7;border:1px solid #f59e0b;border-radius:8px;padding:12px 14px;margin-bottom:16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+          <div style="color:#92400e;font-size:14px;">
+            <strong>👑 Đặc quyền Thành viên VIP:</strong> Bạn còn <strong><%= memSt.remainingThisMonth %>/<%= memSt.monthlyLimit %></strong> suất nhận sách miễn phí trong tháng <%= memSt.monthKey %>.
+          </div>
+          <button type="button" class="paywall-btn btnClaimVipBook" style="width:auto;background:#d97706;">🎁 Nhận miễn phí sách này (1 suất)</button>
+        </div>
       <% } %>
 
       <div class="paywall-columns">
@@ -201,9 +212,30 @@
           <a href="/hoc/<%= encodeURIComponent(app.slug) %>" class="preview-tg-btn" style="background:#334155;">Thoát xem thử (100%)</a>
         </div>
       </div>
+    <% } else if (preview && giftEligible && memSt && memSt.isActive && memSt.remainingThisMonth > 0) { %>
+      <div class="preview-notice-bar" style="background:#fffbeb;border:1px solid #f59e0b;color:#92400e;">
+        <div class="preview-notice-text">
+          👑 <strong>Đặc quyền Thành viên VIP:</strong> Bạn còn <strong><%= memSt.remainingThisMonth %>/<%= memSt.monthlyLimit %></strong> suất sách tặng miễn phí trong tháng <%= memSt.monthKey %>. Mở khóa vĩnh viễn đầu sách này chỉ với 1 chạm!
+        </div>
+        <div class="preview-redeem-group">
+          <button type="button" class="preview-redeem-btn btnClaimVipBook" style="background:#d97706;">🎁 Nhận miễn phí sách này (1 suất)</button>
+        </div>
+      </div>
     <% } %>
 
     <div id="bookTtsDock"></div>
+    <% if (!isStaticMode && typeof member !== 'undefined' && member) {
+      const initProg = (typeof memberProgress !== 'undefined' && memberProgress) ? memberProgress : { storage: {}, summary: {}, updatedAt: null };
+      const progressPayload = {
+        memberId: member.id,
+        slug: app.slug,
+        storage: initProg.storage || {},
+        updatedAt: initProg.updatedAt || null
+      };
+    %>
+      <script>window.__THBS_PROGRESS_INIT__=<%- JSON.stringify(progressPayload).replace(/</g, '\\u003c') %>;</script>
+      <script src="<%= assetBase %>js/member-progress-sync.js?v=1"></script>
+    <% } %>
     <div class="viewer-frame-wrap">
       <iframe src="<%= app.launchUrl %>" class="viewer-frame" title="<%= app.title %>" allowfullscreen></iframe>
     </div>
@@ -276,6 +308,34 @@
       })();
     </script>
   <% } %>
+  <script>
+    (function () {
+      document.querySelectorAll('.btnClaimVipBook').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (!window.confirm('Dùng 1 suất sách tặng Thành viên tháng này để mở khóa vĩnh viễn học liệu này?')) return;
+          btn.disabled = true;
+          var orig = btn.textContent;
+          btn.textContent = 'Đang mở khóa...';
+          fetch('/api/member/claim-monthly-book', {
+            method: 'POST',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ app_slug: '<%= app.slug %>' })
+          })
+            .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+            .then(function (res) {
+              if (!res.ok) throw new Error((res.body && res.body.error) || 'Không nhận được sách.');
+              window.location.reload();
+            })
+            .catch(function (err) {
+              alert(err.message || 'Lỗi nhận sách');
+              btn.disabled = false;
+              btn.textContent = orig;
+            });
+        });
+      });
+    })();
+  </script>
 </div>
 
 <div class="asps-container wrapper-wide" style="margin-bottom:28px;"><div id="focusMusicDock"></div></div>

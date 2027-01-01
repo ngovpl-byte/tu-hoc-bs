@@ -17,8 +17,11 @@ const {
 } = require('./emailService');
 const {
   getMemberById,
+  activateMemberSubscription,
   approveUnlockRequest,
-  rejectUnlockRequest
+  rejectUnlockRequest,
+  getPendingRequestsSummary,
+  approveAllPendingRequests
 } = require('./memberService');
 
 function getBaseUrl(req) {
@@ -93,7 +96,17 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
   let appTitle = '';
   let amountVnd = 0;
 
-  if (slug === '*' || slug === 'all') {
+  const memberId = member && member.id ? Number(member.id) : 0;
+
+  if (slug === '@membership') {
+    if (!memberId && !paidImmediately) {
+      return { error: 'Vui lòng đăng nhập tài khoản trước khi đăng ký Thành viên.', status: 401, needLogin: true };
+    }
+    const days = cfg.membershipDurationDays || 30;
+    const giftLim = Number.isFinite(Number(cfg.membershipMonthlyGiftLimit)) ? cfg.membershipMonthlyGiftLimit : 1;
+    appTitle = `Gói Thành viên Tự học BS (${days} ngày · Tặng ${giftLim} sách/tháng)`;
+    amountVnd = cfg.membershipPriceVnd || 49000;
+  } else if (slug === '*' || slug === 'all') {
     const appCount = await getPublishedAppCount(db);
     appTitle = `Combo Mở khóa Toàn bộ ${appCount ? `${appCount} ` : ''}Ứng dụng`;
     amountVnd = cfg.comboPriceVnd || 199000;
@@ -109,11 +122,10 @@ async function createOrderRecord(db, { appSlug, customerContact = '', telegramCh
 
   const normalizedSlug = slug === 'all' ? '*' : slug;
 
-  // Thành viên đã đăng ký được giảm giá (mặc định 30%) — không áp dụng cho mã Admin tạo thủ công
-  const memberId = member && member.id ? Number(member.id) : 0;
+  // Thành viên đã đăng ký được giảm giá (mặc định 30%) — không áp dụng cho mã Admin tạo thủ công hoặc phí gói Thành viên
   const originalAmountVnd = amountVnd;
   let discountPercent = 0;
-  if (memberId && !paidImmediately) {
+  if (memberId && !paidImmediately && normalizedSlug !== '@membership') {
     discountPercent = cfg.memberDiscountPercent || 0;
     amountVnd = applyMemberDiscount(amountVnd, discountPercent);
   }
@@ -279,11 +291,104 @@ async function notifyRequesterDecision(db, cfg, request, approved, baseUrl) {
 }
 
 async function decideUnlockRequest(db, cfg, code, approve, baseUrl) {
-  const result = approve ? await approveUnlockRequest(db, code) : await rejectUnlockRequest(db, code);
+  const days = (cfg && cfg.membershipDurationDays) || 30;
+  const result = approve ? await approveUnlockRequest(db, code, days) : await rejectUnlockRequest(db, code);
   if (result.ok && !result.already) {
     notifyRequesterDecision(db, cfg, result.request, approve, baseUrl).catch(() => {});
   }
   return result;
+}
+
+const FEEDBACK_TYPE_LABELS = {
+  'sai-sot': '🩺 Báo sai sót nội dung / Đáp án',
+  'giao-dien-loi': '⚙️ Lỗi kỹ thuật / Giao diện',
+  'cai-thien': '💡 Ý kiến đóng góp cải thiện web',
+  'de-xuat-sach': '📚 Đề xuất thêm sách / học liệu'
+};
+
+async function notifyAdminNewFeedback(db, feedback, baseUrl) {
+  const cfg = await getPaymentConfig(db);
+  if (!cfg.telegramBotToken || !cfg.telegramAdminChatId || !feedback) return { sent: false };
+  const cleanBase = (baseUrl || getBaseUrl(null)).replace(/\/+$/, '');
+  const typeLabel = FEEDBACK_TYPE_LABELS[feedback.feedback_type] || '💬 Góp ý từ bạn đọc';
+  const senderParts = [feedback.sender_name, feedback.sender_contact].filter(Boolean);
+  const senderLabel = senderParts.length ? senderParts.join(' · ') : 'Bạn đọc ẩn danh';
+  const contextLine = feedback.app_title
+    ? `\n• Học liệu: <b>${escHtml(feedback.app_title)}</b> (<code>/${escHtml(feedback.app_slug)}</code>)`
+    : (feedback.page_url ? `\n• Trang: <code>${escHtml(feedback.page_url)}</code>` : '');
+  const text =
+    `📩 <b>Góp ý mới từ Website</b>\n` +
+    `• Phân loại: <b>${escHtml(typeLabel)}</b>` +
+    contextLine +
+    `\n• Người gửi: ${escHtml(senderLabel)}\n\n` +
+    `📝 <b>Nội dung:</b>\n${escHtml(String(feedback.message || '').slice(0, 1500))}`;
+  return sendMessage(cfg.telegramBotToken, cfg.telegramAdminChatId, text, {
+    reply_markup: {
+      inline_keyboard: [
+        [{ text: '🔧 Xem & Xử lý trong Quản trị', url: `${cleanBase}/admin/feedback` }]
+      ]
+    }
+  });
+}
+
+async function notifyAdminBookRequest(db, bookReq, member, baseUrl) {
+  const cfg = await getPaymentConfig(db);
+  if (!cfg.telegramBotToken || !cfg.telegramAdminChatId || !bookReq) return { sent: false };
+  const cleanBase = (baseUrl || getBaseUrl(null)).replace(/\/+$/, '');
+  const who = member
+    ? `${member.username}${member.email ? ` (${member.email})` : ''}`
+    : `#${bookReq.member_id}`;
+  const text =
+    `📮 <b>Yêu cầu sách mới từ Thành viên</b>\n` +
+    `• Thành viên: <b>${escHtml(who)}</b>\n` +
+    `• Tên sách: <b>${escHtml(bookReq.book_title)}</b>` +
+    (bookReq.book_author ? `\n• Tác giả / Ấn bản: ${escHtml(bookReq.book_author)}` : '') +
+    (bookReq.specialty ? `\n• Chuyên khoa: ${escHtml(bookReq.specialty)}` : '') +
+    (bookReq.note ? `\n• Ghi chú: ${escHtml(bookReq.note)}` : '');
+  return sendMessage(cfg.telegramBotToken, cfg.telegramAdminChatId, text, {
+    reply_markup: {
+      inline_keyboard: [
+        [{ text: '📚 Quản lý Yêu cầu sách', url: `${cleanBase}/admin/members` }]
+      ]
+    }
+  });
+}
+
+async function sendPendingRequestsReminder(db, baseUrl, { onlyOlderThanHours = 0, force = false } = {}) {
+  const cfg = await getPaymentConfig(db);
+  if (!cfg.telegramBotToken || !cfg.telegramAdminChatId) {
+    return { sent: false, reason: 'not_configured' };
+  }
+  const cleanBase = (baseUrl || getBaseUrl(null)).replace(/\/+$/, '');
+  const list = await getPendingRequestsSummary(db, onlyOlderThanHours);
+  if (!list || !list.length) {
+    if (!force) return { sent: false, count: 0 };
+    const r = await sendMessage(cfg.telegramBotToken, cfg.telegramAdminChatId, '✅ Hiện không có yêu cầu xin mở khóa nào đang chờ duyệt.');
+    return { sent: Boolean(r && r.ok), count: 0, error: r && !r.ok ? r.description : undefined };
+  }
+
+  const total = list.length;
+  const shown = list.slice(0, 10);
+  const lines = shown.map((r) => {
+    const ts = Date.parse(String(r.created_at || '').replace(' ', 'T') + 'Z');
+    const hrs = Number.isFinite(ts) ? Math.max(0, Math.floor((Date.now() - ts) / 3600000)) : 0;
+    const ageLabel = hrs >= 24 ? `${Math.floor(hrs / 24)} ngày` : `${hrs} giờ`;
+    const who = r.member_username || ('#' + r.member_id);
+    return `• <code>${escHtml(r.request_code)}</code> — <b>${escHtml(who)}</b> xin <i>${escHtml(r.app_title || r.app_slug)}</i> (chờ ${ageLabel})`;
+  });
+  if (total > shown.length) {
+    lines.push(`... và ${total - shown.length} yêu cầu khác.`);
+  }
+  const text = `⏰ <b>Nhắc duyệt yêu cầu mở khóa (${total} đang chờ):</b>\n\n${lines.join('\n')}`;
+  const res = await sendMessage(cfg.telegramBotToken, cfg.telegramAdminChatId, text, {
+    reply_markup: {
+      inline_keyboard: [
+        [{ text: `✅ Duyệt tất cả (${total} yêu cầu)`, callback_data: 'req_approve_all' }],
+        [{ text: '🔗 Mở trang Quản trị', url: `${cleanBase}/admin/orders` }]
+      ]
+    }
+  });
+  return { sent: Boolean(res && res.ok), count: total, error: res && !res.ok ? res.description : undefined };
 }
 
 async function sendMainMenu(token, chatId, cfg, baseUrl, appCount = 0) {
@@ -291,7 +396,7 @@ async function sendMainMenu(token, chatId, cfg, baseUrl, appCount = 0) {
   const countLabel = appCount ? `${appCount} App` : 'Tất cả App';
   const text =
     `📘 <b>Tự học BS — Bot Mua Mã Mở Khóa</b>\n\n` +
-    `Các ứng dụng trên web cho phép học thử <b>${cfg.freePreviewPercent}% đầu miễn phí</b>.\n` +
+    `Mở khóa toàn bộ nội dung các ứng dụng tự học trên web.\n` +
     `Chọn chuyên ngành hoặc gói Combo bên dưới để nhận mã mở khóa 100% nội dung:`;
 
   return sendMessage(token, chatId, text, {
@@ -526,6 +631,19 @@ async function handleTelegramUpdate(db, update, baseUrl) {
       return { handled: true };
     }
 
+    if (data === 'req_approve_all') {
+      if (!cfg.telegramAdminChatId || chatId !== cfg.telegramAdminChatId) {
+        await sendMessage(token, chatId, '⛔ Chỉ quản trị viên mới có quyền duyệt yêu cầu.');
+        return { handled: true };
+      }
+      const resAll = await approveAllPendingRequests(db);
+      for (const reqRow of resAll.approvedRequests || []) {
+        notifyRequesterDecision(db, cfg, reqRow, true, cleanBase).catch(() => {});
+      }
+      await sendMessage(token, chatId, `✅ Đã duyệt tất cả <b>${resAll.count}</b> yêu cầu đang chờ.`);
+      return { handled: true };
+    }
+
     if (data.startsWith('req_approve:') || data.startsWith('req_reject:')) {
       if (!cfg.telegramAdminChatId || chatId !== cfg.telegramAdminChatId) {
         await sendMessage(token, chatId, '⛔ Chỉ quản trị viên mới có quyền duyệt yêu cầu.');
@@ -561,6 +679,9 @@ async function handleTelegramUpdate(db, update, baseUrl) {
           "UPDATE app_orders SET status = 'paid', payment_ref = 'telegram-admin', paid_at = CURRENT_TIMESTAMP WHERE id = ?"
         ).run(order.id);
         await db.flush();
+        if (order.app_slug === '@membership' && Number(order.member_id) > 0) {
+          await activateMemberSubscription(db, order.member_id, cfg.membershipDurationDays || 30, order.order_code);
+        }
         const paidOrder = { ...order, status: 'paid' };
         await notifyTelegramOrderPaid(db, paidOrder, cleanBase);
         sendOrderThankYouEmail(db, paidOrder, cleanBase).catch(() => {});
@@ -699,10 +820,27 @@ async function handleTelegramUpdate(db, update, baseUrl) {
           "UPDATE app_orders SET status = 'paid', payment_ref = 'telegram-admin', paid_at = CURRENT_TIMESTAMP WHERE id = ?"
         ).run(order.id);
         await db.flush();
+        if (order.app_slug === '@membership' && Number(order.member_id) > 0) {
+          await activateMemberSubscription(db, order.member_id, cfg.membershipDurationDays || 30, order.order_code);
+        }
         const paidOrder = { ...order, status: 'paid' };
         await notifyTelegramOrderPaid(db, paidOrder, cleanBase);
         sendOrderThankYouEmail(db, paidOrder, cleanBase).catch(() => {});
         await sendMessage(token, chatId, `✅ Đã duyệt đơn <code>${escHtml(code)}</code>.`);
+        return { handled: true };
+      }
+
+      if (text === '/choduyet') {
+        await sendPendingRequestsReminder(db, cleanBase, { force: true });
+        return { handled: true };
+      }
+
+      if (text === '/duyettatca') {
+        const resAll = await approveAllPendingRequests(db);
+        for (const reqRow of resAll.approvedRequests || []) {
+          notifyRequesterDecision(db, cfg, reqRow, true, cleanBase).catch(() => {});
+        }
+        await sendMessage(token, chatId, `✅ Đã duyệt tất cả <b>${resAll.count}</b> yêu cầu đang chờ.`);
         return { handled: true };
       }
 
@@ -791,7 +929,10 @@ module.exports = {
   notifyTelegramOrderPaid,
   notifyAdminPendingOrder,
   notifyAdminUnlockRequest,
+  notifyAdminNewFeedback,
+  notifyAdminBookRequest,
   decideUnlockRequest,
+  sendPendingRequestsReminder,
   handleTelegramUpdate,
   setupTelegramWebhook
 };

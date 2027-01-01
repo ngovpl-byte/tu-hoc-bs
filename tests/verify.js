@@ -325,6 +325,8 @@ async function run() {
     assert.ok(fs.existsSync(path.join(TEST_STATIC, '.nojekyll')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'index.html')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'mua-sach-dich', 'index.html')));
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'thanh-vien', 'index.html')));
+    assert.ok(fs.existsSync(path.join(TEST_STATIC, 'js', 'feedback-widget.js')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'chuyen-muc', 'da-lieu', 'index.html')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'chuyen-muc', 'noi-khoa', 'index.html')));
     assert.ok(fs.existsSync(path.join(TEST_STATIC, 'hoc', 'goi-sach-zip', 'index.html')));
@@ -497,6 +499,7 @@ async function run() {
 
     const guestUnlocked = await req(guestJar, '/apps/goi-sach-zip/index.html');
     assert.strictEqual(guestUnlocked.status, 200);
+    const samplePaidUnlockKey = pollJson.unlockKey;
 
     // Thiết bị khác dùng magic link -> mở khóa ngay
     const device2Jar = new CookieJar();
@@ -714,6 +717,96 @@ async function run() {
     const badTok = await req(null, '/auth/dat-lai-mat-khau?token=' + 'a'.repeat(48));
     assert.strictEqual(badTok.status, 400);
 
+    // 11b. Thống kê phễu 30%
+    for (const evType of ['lock_hit', 'tab_buy', 'tab_req', 'qr_created']) {
+      const evRes = await req(null, '/api/paywall/event', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ app_slug: FILLER, event_type: evType })
+      });
+      assert.strictEqual(evRes.status, 200);
+    }
+    const badEv = await req(null, '/api/paywall/event', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: FILLER, event_type: 'unknown_ev' })
+    });
+    assert.strictEqual(badEv.status, 400);
+    const adminOrdersHtml = await (await req(jar, '/admin/orders')).text();
+    assert.ok(adminOrdersHtml.includes('Thống kê phễu 30%'));
+    assert.ok(adminOrdersHtml.includes(FILLER));
+
+    // 11c. Đồng bộ tiến độ học theo tài khoản thành viên
+    assert.strictEqual((await req(null, '/api/member/progress')).status, 401);
+    assert.strictEqual((await req(null, '/api/member/progress', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: FILLER, storage: {} })
+    })).status, 401);
+
+    const progSave = await req(memberJar, '/api/member/progress', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        app_slug: FILLER,
+        storage: { study_app_progress_v1: '{"readChapters":{"1":true},"mcqAnswers":{"q1":0}}' },
+        summary: { chaptersRead: 1, mcqAnswered: 1 }
+      })
+    });
+    assert.strictEqual(progSave.status, 200);
+    const progGet = await (await req(memberJar, `/api/member/progress?app_slug=${FILLER}`)).json();
+    assert.strictEqual(progGet.ok, true);
+    assert.strictEqual(progGet.summary.chaptersRead, 1);
+    assert.ok(progGet.storage.study_app_progress_v1.includes('readChapters'));
+
+    const viewerMemberHtml = await (await req(memberJar, `/hoc/${FILLER}`)).text();
+    assert.ok(viewerMemberHtml.includes('window.__THBS_PROGRESS_INIT__'));
+    assert.ok(viewerMemberHtml.includes('member-progress-sync.js'));
+    const accProgHtml = await (await req(memberJar, '/auth/tai-khoan')).text();
+    assert.ok(accProgHtml.includes('Tiến độ học đang đồng bộ'));
+    assert.ok(accProgHtml.includes('1 chương'));
+
+    // 11d. Duyệt hàng loạt yêu cầu xin mở khóa
+    const member2Jar = new CookieJar();
+    const reg2Csrf = extractCsrf(await (await req(member2Jar, '/auth/dang-ky')).text());
+    await req(member2Jar, '/auth/dang-ky', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        _csrf: reg2Csrf, username: 'hocvien.b', email: 'b@example.com',
+        password: 'matkhau123', password2: 'matkhau123', next: '/'
+      }).toString()
+    });
+    const r1 = await (await req(member2Jar, '/api/paywall/requests', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: FILLER })
+    })).json();
+    assert.ok(r1.requestCode, 'r1 failed: ' + JSON.stringify(r1));
+    const r2 = await (await req(member2Jar, '/api/paywall/requests', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: 'goi-sach-zip' })
+    })).json();
+    assert.ok(r2.requestCode, 'r2 failed: ' + JSON.stringify(r2));
+    const batchCsrf = extractCsrf(adminOrdersHtml);
+    const batchRes = await req(jar, '/admin/requests/approve-batch', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams([
+        ['_csrf', batchCsrf],
+        ['request_codes', r1.requestCode],
+        ['request_codes', r2.requestCode]
+      ]).toString()
+    });
+    assert.strictEqual(batchRes.status, 302);
+    const r1After = await db.prepare('SELECT status, member_id FROM unlock_requests WHERE request_code = ?').get(r1.requestCode);
+    const r2After = await db.prepare('SELECT status, member_id FROM unlock_requests WHERE request_code = ?').get(r2.requestCode);
+    assert.strictEqual(r1After.status, 'approved');
+    assert.strictEqual(r2After.status, 'approved');
+    const muRows = await db.prepare('SELECT app_slug FROM member_unlocks WHERE member_id = ?').all(r1After.member_id);
+    assert.strictEqual(muRows.length, 2);
+
     console.log('12. Kiểm tra dữ liệu BOOK_CHAPTERS & render thực tế của các app Tiếng Anh Y khoa...');
     const enExpect = [
       ['medical-english-gross-baumgart', 10],
@@ -816,6 +909,234 @@ async function run() {
       const stiOut = gateInlineAppHtml('sti-clinic-pro', fs.readFileSync(stiPath, 'utf8'), 0.3, 30);
       assert.ok(stiOut.includes('__locked:!0') && stiOut.includes('offlineAnswers:'), 'sti-clinic-pro phải khóa các ca sau 30% với đủ trường an toàn');
     }
+
+    console.log('15. Kiểm tra mục Góp ý bên tay phải cho Admin & Quản trị Góp ý...');
+    const homeWithFb = await (await req(null, '/')).text();
+    assert.ok(homeWithFb.includes('id="thbsFeedbackRoot"'), 'Trang chủ phải có widget góp ý #thbsFeedbackRoot');
+    assert.ok(homeWithFb.includes('feedback-widget.js'), 'Trang chủ phải nhúng feedback-widget.js');
+
+    const viewerWithFb = await (await req(null, '/hoc/gia-lap-lam-sang')).text();
+    assert.ok(viewerWithFb.includes('data-app-slug="gia-lap-lam-sang"'), 'Viewer phải gắn ngữ cảnh app_slug cho widget góp ý');
+
+    const badFb = await req(null, '/api/feedback', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ feedback_type: 'sai-sot', message: 'abc' })
+    });
+    assert.strictEqual(badFb.status, 400, 'Góp ý quá ngắn phải bị từ chối 400');
+
+    const hpFb = await req(null, '/api/feedback', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ feedback_type: 'sai-sot', message: 'Spam bot test message', website_hp: 'http://spam.example' })
+    });
+    assert.strictEqual(hpFb.status, 200, 'Honeypot trả 200 giả lập nhưng không lưu DB');
+    const hpRow = await db.prepare("SELECT id FROM feedbacks WHERE message = 'Spam bot test message'").get();
+    assert.strictEqual(hpRow, undefined, 'Honeypot không được lưu vào bảng feedbacks');
+
+    const goodFbRes = await req(null, '/api/feedback', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        feedback_type: 'sai-sot',
+        app_slug: 'gia-lap-lam-sang',
+        page_url: '/hoc/gia-lap-lam-sang',
+        sender_name: 'BS. Minh Test',
+        sender_contact: 'minh@example.com',
+        message: 'Chương 2 mục chẩn đoán có lỗi chính tả nhẹ, nhờ Admin chỉnh giúp.'
+      })
+    });
+    assert.strictEqual(goodFbRes.status, 201);
+    assert.strictEqual((goodFbRes.headers.get('set-cookie') || '').includes('connect.sid'), false, 'Gửi góp ý ẩn danh không được tạo session DB');
+
+    const fbRow = await db.prepare("SELECT * FROM feedbacks WHERE sender_name = 'BS. Minh Test' ORDER BY id DESC LIMIT 1").get();
+    assert.ok(fbRow && fbRow.status === 'new');
+    assert.strictEqual(fbRow.app_slug, 'gia-lap-lam-sang');
+
+    const adminFbPage = await req(jar, '/admin/feedback');
+    assert.strictEqual(adminFbPage.status, 200);
+    const adminFbHtml = await adminFbPage.text();
+    assert.ok(adminFbHtml.includes('BS. Minh Test'), 'Trang /admin/feedback phải hiển thị góp ý mới');
+    const fbAdminCsrf = extractCsrf(adminFbHtml);
+
+    const updFbRes = await req(jar, `/admin/feedback/${fbRow.id}/update`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ _csrf: fbAdminCsrf, status: 'resolved', admin_note: 'Đã sửa xong' }).toString()
+    });
+    assert.strictEqual(updFbRes.status, 302);
+    const fbAfterUpd = await db.prepare('SELECT status, admin_note FROM feedbacks WHERE id = ?').get(fbRow.id);
+    assert.strictEqual(fbAfterUpd.status, 'resolved');
+    assert.strictEqual(fbAfterUpd.admin_note, 'Đã sửa xong');
+
+    const delFbRes = await req(jar, `/admin/feedback/${fbRow.id}/delete`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ _csrf: fbAdminCsrf }).toString()
+    });
+    assert.strictEqual(delFbRes.status, 302);
+    assert.strictEqual(await db.prepare('SELECT id FROM feedbacks WHERE id = ?').get(fbRow.id), undefined);
+
+    console.log('16. Kiểm tra Tài khoản quản lý sách đã mua, Gói Thành viên, Tặng 1 sách 10k/tháng & Yêu cầu sách...');
+    const memPageRes = await req(null, '/thanh-vien');
+    assert.strictEqual(memPageRes.status, 200);
+    const memPageHtml = await memPageRes.text();
+    assert.ok(memPageHtml.includes('Tặng 1 sách 10k/tháng'));
+
+    const vipJar = new CookieJar();
+    const vipRegCsrf = extractCsrf(await (await req(vipJar, '/auth/dang-ky')).text());
+    const vipRegRes = await req(vipJar, '/auth/dang-ky', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        _csrf: vipRegCsrf,
+        username: 'hocvien.vip',
+        email: 'vip@example.com',
+        password: 'matkhau123',
+        password2: 'matkhau123',
+        next: '/thanh-vien'
+      }).toString()
+    });
+    assert.strictEqual(vipRegRes.status, 302);
+
+    // Chưa nâng cấp Thành viên VIP -> bị chặn 403 khi nhận sách tặng tháng hoặc gửi yêu cầu sách mới
+    const paid10kSamples = await db.prepare(
+      "SELECT slug, title FROM apps WHERE is_published = 1 AND is_paid = 1 AND (price_vnd = 10000 OR price_vnd = 0) AND slug != 'goi-sach-zip' ORDER BY id ASC LIMIT 2"
+    ).all();
+    assert.strictEqual(paid10kSamples.length, 2, 'Cần tối thiểu 2 app giá 10.000đ để kiểm thử');
+    const paid30kSample = await db.prepare(
+      'SELECT slug, title FROM apps WHERE is_published = 1 AND is_paid = 1 AND price_vnd >= 20000 ORDER BY id ASC LIMIT 1'
+    ).get();
+    assert.ok(paid30kSample, 'Cần tối thiểu 1 app giá 30.000đ để kiểm thử chặn nhận quà');
+
+    const nonVipClaim = await req(vipJar, '/api/member/claim-monthly-book', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: paid10kSamples[0].slug })
+    });
+    assert.strictEqual(nonVipClaim.status, 403);
+    assert.strictEqual((await nonVipClaim.json()).needMembership, true);
+
+    const nonVipBookReq = await req(vipJar, '/api/member/book-requests', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ book_title: 'Sabiston Textbook of Surgery' })
+    });
+    assert.strictEqual(nonVipBookReq.status, 403);
+    assert.strictEqual((await nonVipBookReq.json()).needMembership, true);
+
+    // Gắn mã sách đã mua (goi-sach-zip) vào tài khoản -> xuất hiện trong Tủ sách tại /auth/tai-khoan
+    const accCsrf = extractCsrf(await (await req(vipJar, '/auth/tai-khoan')).text());
+    const claimOldKeyRes = await req(vipJar, '/auth/gan-ma-sach', {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ _csrf: accCsrf, unlock_key: samplePaidUnlockKey }).toString()
+    });
+    assert.strictEqual(claimOldKeyRes.status, 200);
+    const accAfterClaimHtml = await claimOldKeyRes.text();
+    assert.ok(accAfterClaimHtml.includes('goi-sach-zip') || accAfterClaimHtml.includes('Gói Sách ZIP'), 'Tủ sách phải hiển thị sách đã gắn mã');
+
+    // Mua & kích hoạt gói Thành viên VIP qua VietQR + Webhook SePay
+    const memOrderRes = await req(vipJar, '/api/paywall/orders', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: '@membership', customer_contact: 'vip@example.com' })
+    });
+    assert.strictEqual(memOrderRes.status, 201);
+    const memOrderData = await memOrderRes.json();
+    assert.strictEqual(memOrderData.appSlug, '@membership');
+
+    const memWhRes = await req(null, '/api/payments/webhook', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: 'Apikey secret-webhook-123' },
+      body: JSON.stringify({ transferAmount: memOrderData.amountVnd, content: memOrderData.orderCode, referenceCode: 'FT_VIP_1' })
+    });
+    assert.strictEqual(memWhRes.status, 200);
+    assert.strictEqual((await memWhRes.json()).matched, true);
+
+    const memStJson = await (await req(vipJar, '/api/member/membership-status')).json();
+    assert.strictEqual(memStJson.ok, true);
+    assert.strictEqual(memStJson.isActive, true);
+    assert.strictEqual(memStJson.monthlyLimit, 1);
+    assert.strictEqual(memStJson.remainingThisMonth, 1);
+
+    // Sách giá 30k không thuộc diện tặng tháng -> bị từ chối 400 (notEligiblePrice) và không trừ suất
+    const claim30kRes = await req(vipJar, '/api/member/claim-monthly-book', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: paid30kSample.slug })
+    });
+    assert.strictEqual(claim30kRes.status, 400);
+    assert.strictEqual((await claim30kRes.json()).notEligiblePrice, true);
+
+    const memStStill = await (await req(vipJar, '/api/member/membership-status')).json();
+    assert.strictEqual(memStStill.remainingThisMonth, 1, 'Từ chối sách 30k không được trừ suất tháng');
+
+    // Nhận 1 sách giá 10.000đ trong tháng -> thành công và hết suất (remainingThisMonth = 0)
+    const c1Res = await req(vipJar, '/api/member/claim-monthly-book', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: paid10kSamples[0].slug })
+    });
+    assert.strictEqual(c1Res.status, 201);
+    const c1Json = await c1Res.json();
+    assert.strictEqual(c1Json.remainingThisMonth, 0);
+
+    // Sách 10k thứ 2 cùng tháng bị chặn vì đã hết quota 1/1 (không cộng dồn)
+    const c2Res = await req(vipJar, '/api/member/claim-monthly-book', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ app_slug: paid10kSamples[1].slug })
+    });
+    assert.strictEqual(c2Res.status, 400);
+    assert.strictEqual((await c2Res.json()).quotaExhausted, true);
+
+    // Sách tặng đã được mở khóa 100% cho Thành viên
+    const giftedViewerHtml = await (await req(vipJar, `/apps/${paid10kSamples[0].slug}/index.html`)).text();
+    assert.strictEqual(giftedViewerHtml.includes('paywall-preview-gate.js'), false, 'Sách nhận từ suất tặng tháng phải mở khóa 100%');
+
+    // Thành viên gửi yêu cầu sách mới & Admin phản hồi hoàn thành
+    const brCreateRes = await req(vipJar, '/api/member/book-requests', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        book_title: 'Sabiston Textbook of Surgery 21e',
+        book_author: 'Townsend',
+        specialty: 'Ngoại khoa',
+        note: 'Ưu tiên phần cấp cứu bụng'
+      })
+    });
+    assert.strictEqual(brCreateRes.status, 201);
+    const brCreatedJson = await brCreateRes.json();
+    assert.strictEqual(brCreatedJson.ok, true);
+    const brId = brCreatedJson.bookRequest.id;
+
+    const adminMemPage = await req(jar, '/admin/members');
+    assert.strictEqual(adminMemPage.status, 200);
+    const adminMemHtml = await adminMemPage.text();
+    assert.ok(adminMemHtml.includes('Sabiston Textbook of Surgery 21e'));
+    assert.ok(adminMemHtml.includes('hocvien.vip'));
+    const memAdminCsrf = extractCsrf(adminMemHtml);
+
+    const updBrRes = await req(jar, `/admin/book-requests/${brId}/update`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        _csrf: memAdminCsrf,
+        status: 'completed',
+        fulfilled_app_slug: paid10kSamples[0].slug,
+        admin_note: 'Đã biên soạn xong, mời bạn vào học!'
+      }).toString()
+    });
+    assert.strictEqual(updBrRes.status, 302);
+
+    const vipMemHtmlAfter = await (await req(vipJar, '/thanh-vien')).text();
+    assert.ok(vipMemHtmlAfter.includes('Đã lên kệ'));
+    assert.ok(vipMemHtmlAfter.includes('Đã biên soạn xong'));
+
+    const vipAccHtmlAfter = await (await req(vipJar, '/auth/tai-khoan')).text();
+    assert.ok(vipAccHtmlAfter.includes('Tặng Thành viên'));
+    assert.ok(vipAccHtmlAfter.includes('Sabiston Textbook of Surgery 21e'));
 
     console.log('\n✅ TẤT CẢ KIỂM THỬ TỰ ĐỘNG ĐÃ ĐẠT 100%!');
   } finally {

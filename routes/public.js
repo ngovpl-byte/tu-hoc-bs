@@ -2,7 +2,7 @@
 
 const express = require('express');
 const { getDb } = require('../db/database');
-const { SPECIALTY_GROUPS } = require('../db/seedCatalog');
+const { SPECIALTY_GROUPS, isMajorTextbook, sortAppsWithMajorFirst } = require('../db/seedCatalog');
 const { getSafeBaseUrl, createRateLimiter } = require('../middleware/security');
 const { buildAppUrl, parseHighlights } = require('../services/staticExporter');
 const {
@@ -13,6 +13,13 @@ const {
   appendUnlockCookie,
   formatVnd
 } = require('../services/paymentService');
+const {
+  getMemberAppProgress,
+  getMemberMembershipStatus,
+  loadMemberUnlocks,
+  getMemberBookRequests,
+  getLatestRequest
+} = require('../services/memberService');
 
 function createPublicRouter() {
   const router = express.Router();
@@ -50,12 +57,14 @@ function createPublicRouter() {
       `).all();
     }
 
+    const sortedRows = sortAppsWithMajorFirst(rows);
     return {
       payCfg,
-      apps: rows.map((a) => {
+      apps: sortedRows.map((a) => {
         const effPrice = getEffectiveAppPrice(a, payCfg);
         return {
           ...a,
+          isMajorTextbook: isMajorTextbook(a),
           highlights: parseHighlights(a.highlights_json),
           launchUrl: buildAppUrl(a, '/'),
           effectivePrice: effPrice,
@@ -101,6 +110,7 @@ function createPublicRouter() {
         : await db.prepare('SELECT slug, updated_at FROM apps WHERE is_published = 1 ORDER BY sort_order ASC, id DESC').all();
       const urls = [
         { loc: `${base}/`, priority: '1.0', changefreq: 'daily' },
+        { loc: `${base}/thanh-vien`, priority: '0.85', changefreq: 'weekly' },
         { loc: `${base}/mua-sach-dich`, priority: '0.8', changefreq: 'weekly' },
         { loc: `${base}/huong-dan`, priority: '0.7', changefreq: 'monthly' }
       ];
@@ -340,9 +350,18 @@ function createPublicRouter() {
       const isLocked = accessMode === 'locked';
       const isPreview = accessMode === 'preview';
       const isAdminBypass = Boolean(isAdmin && !forcePreview && payCfg.paywallEnabled && Number(app.is_paid) === 1 && accessMode === 'full');
+      const basePrice = getEffectiveAppPrice(app, payCfg);
+      const isMonthlyGiftEligible = Number(app.is_paid) === 1 && basePrice === 10000;
       const effPrice = (req.session && req.session.member)
-        ? applyMemberDiscount(getEffectiveAppPrice(app, payCfg), payCfg.memberDiscountPercent)
-        : getEffectiveAppPrice(app, payCfg);
+        ? applyMemberDiscount(basePrice, payCfg.memberDiscountPercent)
+        : basePrice;
+
+      const memberProgress = (req.session && req.session.member && !isLocked)
+        ? await getMemberAppProgress(db, req.session.member.id, app.slug)
+        : null;
+      const membershipStatus = (req.session && req.session.member)
+        ? await getMemberMembershipStatus(db, req.session.member.id, payCfg)
+        : null;
 
       const { apps: siblingApps } = app.category_id
         ? await loadPublishedApps(app.category_id)
@@ -361,6 +380,7 @@ function createPublicRouter() {
 
       const enrichedApp = {
         ...app,
+        isMajorTextbook: isMajorTextbook(app),
         highlights: parseHighlights(app.highlights_json),
         launchUrl,
         effectivePrice: effPrice,
@@ -411,6 +431,9 @@ function createPublicRouter() {
         isPreview,
         isAdminBypass,
         forcePreview,
+        isMonthlyGiftEligible,
+        memberProgress,
+        membershipStatus,
         comboPriceFormatted: formatVnd(payCfg.comboPriceVnd || 199000),
         payCfg,
         canonicalPath: `/hoc/${app.slug}`,
@@ -424,6 +447,54 @@ function createPublicRouter() {
               itemListElement: breadcrumbItems
             },
             learningResource
+          ]
+        },
+        isStatic: false,
+        staticPrefix: '/'
+      });
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  router.get('/thanh-vien', async (req, res, next) => {
+    try {
+      const { apps, payCfg } = await loadPublishedApps();
+      const base = getSeoBaseUrl(req);
+      let membershipStatus = null;
+      let unlockedSlugs = [];
+      let bookRequests = [];
+      let pendingMembershipRequest = null;
+
+      if (req.session && req.session.member && req.session.member.id) {
+        const memberId = req.session.member.id;
+        membershipStatus = await getMemberMembershipStatus(db, memberId, payCfg);
+        const set = await loadMemberUnlocks(db, memberId);
+        unlockedSlugs = [...set];
+        bookRequests = await getMemberBookRequests(db, memberId, 30);
+        pendingMembershipRequest = await getLatestRequest(db, memberId, '@membership');
+      }
+
+      res.render('public/membership', {
+        title: 'Đăng ký Thành viên & Quản lý Tủ sách',
+        apps,
+        appsCount: apps.length,
+        payCfg,
+        membershipStatus,
+        unlockedSlugs,
+        bookRequests,
+        pendingMembershipRequest,
+        membershipPriceFormatted: formatVnd(payCfg.membershipPriceVnd || 49000),
+        membershipDurationDays: payCfg.membershipDurationDays || 30,
+        monthlyGiftLimit: Number.isFinite(Number(payCfg.membershipMonthlyGiftLimit)) ? payCfg.membershipMonthlyGiftLimit : 1,
+        canonicalPath: '/thanh-vien',
+        metaDescription: 'Đăng ký tài khoản quản lý sách đã mua, nâng cấp Thành viên Tự học BS để được tặng 1 sách giá 10.000đ mỗi tháng (không cộng dồn) và yêu cầu biên dịch sách y khoa mới.',
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: `${base}/` },
+            { '@type': 'ListItem', position: 2, name: 'Tài khoản & Thành viên', item: `${base}/thanh-vien` }
           ]
         },
         isStatic: false,
@@ -467,7 +538,7 @@ function createPublicRouter() {
     res.render('public/guide', {
       title: 'Hướng dẫn sử dụng',
       canonicalPath: '/huong-dan',
-      metaDescription: 'Hướng dẫn sử dụng cổng tự học y khoa Tự học BS: học thử 30% đầu miễn phí, mua hoặc xin mở khóa bằng tài khoản đăng ký và lưu tiến độ.',
+      metaDescription: 'Hướng dẫn sử dụng cổng tự học y khoa Tự học BS: học trực tiếp trên trình duyệt, mua hoặc xin mở khóa bằng tài khoản đăng ký và lưu tiến độ.',
       jsonLd: {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',

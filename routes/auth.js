@@ -4,9 +4,18 @@ const express = require('express');
 const crypto = require('crypto');
 const bcrypt = require('bcryptjs');
 const { getDb } = require('../db/database');
-const { getPaymentConfig } = require('../services/paymentService');
+const { getPaymentConfig, appendUnlockCookie, formatVnd } = require('../services/paymentService');
 const { sendPasswordResetEmail } = require('../services/emailService');
-const { createPasswordReset, findPasswordReset, consumePasswordReset } = require('../services/memberService');
+const {
+  createPasswordReset,
+  findPasswordReset,
+  consumePasswordReset,
+  getMemberProgressList,
+  getMemberMembershipStatus,
+  getMemberLibraryData,
+  getMemberBookRequests,
+  claimOrderKeyForMember
+} = require('../services/memberService');
 const {
   verifyCsrf,
   createRateLimiter,
@@ -195,35 +204,42 @@ function createAuthRouter() {
     }
   });
 
-  // Trang tài khoản: ưu đãi, học liệu đã mở khóa, yêu cầu đang chờ, đổi mật khẩu
+  // Trang tài khoản: tủ sách đã mua, gói thành viên (3 sách/tháng), yêu cầu sách mới, đồng bộ tiến độ & đổi mật khẩu
   async function renderAccount(req, res, extra = {}) {
     const memberId = req.session.member.id;
-    const member = await db.prepare('SELECT id, username, email, display_name, created_at FROM members WHERE id = ?').get(memberId);
+    const member = await db.prepare(
+      'SELECT id, username, email, display_name, membership_tier, membership_expires_at, created_at FROM members WHERE id = ?'
+    ).get(memberId);
     if (!member) {
       delete req.session.member;
       return res.redirect('/auth/dang-nhap');
     }
     const cfg = await getPaymentConfig(db);
-    const unlocked = await db.prepare(`
-      SELECT a.slug, a.title FROM apps a
-      WHERE a.slug IN (
-        SELECT app_slug FROM member_unlocks WHERE member_id = ?
-        UNION SELECT app_slug FROM app_orders WHERE member_id = ? AND status = 'paid'
-      ) ORDER BY a.title ASC
-    `).all(memberId, memberId);
-    const hasCombo = Boolean(await db.prepare(
-      "SELECT id FROM app_orders WHERE member_id = ? AND status = 'paid' AND app_slug = '*' LIMIT 1"
-    ).get(memberId));
+    const membershipStatus = await getMemberMembershipStatus(db, memberId, cfg);
+    const library = await getMemberLibraryData(db, memberId, cfg);
+    const bookRequests = await getMemberBookRequests(db, memberId, 20);
+    const unlocked = library.books || [];
+    const hasCombo = Boolean(library.hasCombo);
     const requests = await db.prepare(
       'SELECT request_code, app_slug, app_title, status, created_at FROM unlock_requests WHERE member_id = ? ORDER BY id DESC LIMIT 30'
     ).all(memberId);
+    const progressList = await getMemberProgressList(db, memberId, 20);
     res.render('auth/member-account', {
-      title: 'Tài khoản của tôi',
+      title: 'Tủ sách & Tài khoản của tôi',
       accountMember: member,
       discountPercent: cfg.memberDiscountPercent,
+      membershipStatus,
+      membershipPriceFormatted: formatVnd(cfg.membershipPriceVnd || 49000),
+      membershipDurationDays: cfg.membershipDurationDays || 30,
+      library,
+      bookRequests,
       unlocked,
       hasCombo,
       requests,
+      progressList,
+      formatVnd,
+      claimMsg: null,
+      claimErr: null,
       msg: null,
       err: null,
       canonicalPath: '/auth/tai-khoan',
@@ -232,6 +248,32 @@ function createAuthRouter() {
       ...extra
     });
   }
+
+  const claimKeyLimiter = createRateLimiter({
+    windowMs: 15 * 60 * 1000,
+    max: 20,
+    message: 'Bạn đã thử gắn mã quá nhiều lần. Vui lòng thử lại sau 15 phút.'
+  });
+
+  router.post('/gan-ma-sach', claimKeyLimiter, verifyCsrf, async (req, res, next) => {
+    try {
+      if (!req.session || !req.session.member) return res.redirect('/auth/dang-nhap?next=%2Fauth%2Ftai-khoan');
+      const cfg = await getPaymentConfig(db);
+      const result = await claimOrderKeyForMember(db, req.session.member.id, req.body.unlock_key, cfg);
+      if (result.error) {
+        return renderAccount(req, res, { claimErr: result.error });
+      }
+      if (!result.isMembership && result.order && result.order.app_slug) {
+        appendUnlockCookie(req, res, result.order.app_slug);
+      }
+      const successText = result.isMembership
+        ? `🎉 Đã kích hoạt Gói Thành viên thành công (hiệu lực đến ${result.expiresAt || '30 ngày'})!`
+        : `✅ Đã gắn sách "${result.order.app_title}" vào Tủ sách tài khoản của bạn!`;
+      return renderAccount(req, res, { claimMsg: successText });
+    } catch (err) {
+      next(err);
+    }
+  });
 
   router.get('/tai-khoan', async (req, res, next) => {
     try {

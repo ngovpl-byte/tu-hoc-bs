@@ -54,7 +54,7 @@ async function getPaymentConfig(db) {
         map = (await db.getCachedSettings()) || {};
       } else {
         const rows = await db.prepare(
-          "SELECT key, value FROM settings WHERE key IN ('payment_bank_code','payment_account_no','payment_account_name','payment_webhook_token','paywall_enabled','app_price_default','free_preview_percent','combo_price_vnd','member_discount_percent','telegram_bot_token','telegram_bot_username','telegram_bot_secret','telegram_admin_chat_id','bonus_drive_url','smtp_host','smtp_port','smtp_user','smtp_pass','smtp_from','email_thank_you_subject','email_thank_you_note')"
+          "SELECT key, value FROM settings WHERE key IN ('payment_bank_code','payment_account_no','payment_account_name','payment_webhook_token','paywall_enabled','app_price_default','free_preview_percent','combo_price_vnd','member_discount_percent','membership_price_vnd','membership_duration_days','membership_monthly_gift_limit','membership_free_for_all','telegram_bot_token','telegram_bot_username','telegram_bot_secret','telegram_admin_chat_id','bonus_drive_url','smtp_host','smtp_port','smtp_user','smtp_pass','smtp_from','email_thank_you_subject','email_thank_you_note')"
         ).all();
         for (const r of rows || []) map[r.key] = r.value;
       }
@@ -70,6 +70,13 @@ async function getPaymentConfig(db) {
   const memberDiscountPercent = Number.isFinite(parsedDiscount) ? Math.max(0, Math.min(90, parsedDiscount)) : 30;
   const parsedCombo = parseInt(map.combo_price_vnd, 10);
   const comboPriceVnd = Number.isFinite(parsedCombo) && parsedCombo >= 1000 ? parsedCombo : 199000;
+  const parsedMembershipPrice = parseInt(map.membership_price_vnd, 10);
+  const membershipPriceVnd = Number.isFinite(parsedMembershipPrice) && parsedMembershipPrice >= 1000 ? parsedMembershipPrice : 49000;
+  const parsedMembershipDays = parseInt(map.membership_duration_days, 10);
+  const membershipDurationDays = Number.isFinite(parsedMembershipDays) && parsedMembershipDays >= 1 ? Math.min(3650, parsedMembershipDays) : 30;
+  const parsedMonthlyGifts = parseInt(map.membership_monthly_gift_limit, 10);
+  const membershipMonthlyGiftLimit = Number.isFinite(parsedMonthlyGifts) && parsedMonthlyGifts >= 0 ? Math.min(50, parsedMonthlyGifts) : 1;
+  const membershipFreeForAll = map.membership_free_for_all === '1';
   const parsedSmtpPort = parseInt(map.smtp_port || process.env.SMTP_PORT, 10);
 
   return {
@@ -82,6 +89,10 @@ async function getPaymentConfig(db) {
     freePreviewPercent,
     comboPriceVnd,
     memberDiscountPercent,
+    membershipPriceVnd,
+    membershipDurationDays,
+    membershipMonthlyGiftLimit,
+    membershipFreeForAll,
     telegramBotToken: String(map.telegram_bot_token || process.env.TELEGRAM_BOT_TOKEN || '').trim(),
     telegramBotUsername: String(map.telegram_bot_username || process.env.TELEGRAM_BOT_USERNAME || '').replace(/^@+/, '').trim(),
     telegramBotSecret: String(map.telegram_bot_secret || process.env.TELEGRAM_BOT_SECRET || '').trim(),

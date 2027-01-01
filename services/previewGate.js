@@ -11,6 +11,7 @@ const {
   applyMemberDiscount,
   formatVnd
 } = require('./paymentService');
+const { getMemberMembershipStatus } = require('./memberService');
 
 const MAX_CACHE_ENTRIES = 80;
 const MAX_CACHE_BYTES = 45 * 1024 * 1024;
@@ -621,7 +622,7 @@ function gateInlineAppHtml(slug, html, ratio, percent) {
 
 function injectPreviewGateScript(html, config) {
   const safeJson = JSON.stringify(config).replace(/</g, '\\u003c');
-  const snippet = `<script>window.__THBS_PREVIEW__=${safeJson};</script><script src="/js/unlock-request.js?v=1"></script><script src="/js/paywall-preview-gate.js?v=4"></script>`;
+  const snippet = `<script>window.__THBS_PREVIEW__=${safeJson};</script><script src="/js/unlock-request.js?v=1"></script><script src="/js/paywall-preview-gate.js?v=5"></script>`;
   // Force fresh fetch of data/*.js in preview mode so 7-day cached unlocked copies are bypassed
   const previewQs = config.forcePreview ? '&preview=1' : '';
   const bustedHtml = html.replace(
@@ -679,6 +680,18 @@ function createPreviewGateMiddleware(db, appsRoot) {
         const comboPriceVnd = isMember ? applyMemberDiscount(listComboVnd, discountPercent) : listComboVnd;
         let totalAppsCount = 0;
         let telegramUrl = '';
+        let membershipGiftRemaining = 0;
+        let membershipGiftLimit = Number.isFinite(Number(payCfg.membershipMonthlyGiftLimit)) ? Number(payCfg.membershipMonthlyGiftLimit) : 1;
+        let membershipActive = false;
+        const membershipGiftEligible = Number(appRow.is_paid) === 1 && listPriceVnd === 10000;
+        if (isMember && req.session.member.id) {
+          try {
+            const memSt = await getMemberMembershipStatus(db, req.session.member.id, payCfg);
+            membershipActive = Boolean(memSt && memSt.isActive);
+            membershipGiftRemaining = Number((memSt && memSt.remainingThisMonth) || 0);
+            membershipGiftLimit = Number((memSt && memSt.monthlyLimit) || membershipGiftLimit);
+          } catch (e) { /* ignore */ }
+        }
         try {
           if (db.getCachedSettings) {
             const st = (await db.getCachedSettings()) || {};
@@ -710,7 +723,14 @@ function createPreviewGateMiddleware(db, appsRoot) {
           telegramBotUsername: payCfg.telegramBotUsername || '',
           telegramUrl,
           member: (req.session && req.session.member)
-            ? { username: req.session.member.username, display_name: req.session.member.display_name }
+            ? {
+                username: req.session.member.username,
+                display_name: req.session.member.display_name,
+                membershipActive,
+                membershipGiftRemaining,
+                membershipGiftLimit,
+                membershipGiftEligible
+              }
             : null,
           unlockPageUrl: `/hoc/${encodeURIComponent(slug)}`
         };

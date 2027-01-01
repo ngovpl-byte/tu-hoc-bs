@@ -1,0 +1,557 @@
+<%- include('../partials/header') %>
+<%
+  const assetBase = typeof staticPrefix === 'string' ? staticPrefix : '/';
+  const isStaticMode = typeof isStatic !== 'undefined' && isStatic;
+  const homeHref = isStaticMode ? `${assetBase}index.html` : '/';
+  const viewerHref = (slug) => isStaticMode ? `${assetBase}hoc/${slug}/index.html` : `/hoc/${slug}`;
+  const isLoggedIn = !isStaticMode && typeof member !== 'undefined' && Boolean(member);
+  const memSt = (typeof membershipStatus !== 'undefined' && membershipStatus) ? membershipStatus : {
+    isActive: false,
+    tier: 'free',
+    expiresAt: null,
+    monthKey: '',
+    monthlyLimit: typeof monthlyGiftLimit !== 'undefined' ? monthlyGiftLimit : 1,
+    usedThisMonth: 0,
+    remainingThisMonth: 0,
+    giftsThisMonth: []
+  };
+  const priceFmt = typeof membershipPriceFormatted !== 'undefined' ? membershipPriceFormatted : '49.000đ';
+  const durationDays = typeof membershipDurationDays !== 'undefined' ? membershipDurationDays : 30;
+  const giftLimit = typeof monthlyGiftLimit !== 'undefined' ? monthlyGiftLimit : 1;
+  const discountPct = (typeof payCfg !== 'undefined' && payCfg && payCfg.memberDiscountPercent) ? payCfg.memberDiscountPercent : 30;
+  const unlockedArr = (typeof unlockedSlugs !== 'undefined' && Array.isArray(unlockedSlugs)) ? unlockedSlugs : [];
+  const unlockedLookup = new Set(unlockedArr);
+  const hasComboAll = unlockedLookup.has('*');
+  const reqList = (typeof bookRequests !== 'undefined' && Array.isArray(bookRequests)) ? bookRequests : [];
+  const pendingMemReq = (typeof pendingMembershipRequest !== 'undefined' && pendingMembershipRequest) ? pendingMembershipRequest : null;
+  const tgUrl = (settings && settings.telegram_url) ? settings.telegram_url.trim() : '';
+  const botUser = (typeof payCfg !== 'undefined' && payCfg && payCfg.telegramBotUsername) ? payCfg.telegramBotUsername.trim() : '';
+%>
+
+<section class="asps-title-panel">
+  <nav class="breadcrumb" aria-label="Đường dẫn">
+    <a href="<%= homeHref %>">Trang chủ</a>
+    <span>/</span>
+    <span>Tài khoản &amp; Thành viên</span>
+  </nav>
+  <img src="<%= assetBase %>images/asps-ring-teal.svg" alt="" class="asps-title-ring" width="60" height="60">
+  <h1>Tài khoản Bạn đọc &amp; Đặc quyền Thành viên</h1>
+  <p class="asps-title-sub">
+    Đăng ký tài khoản để quản lý trọn bộ sách đã mua trên mọi thiết bị · Nâng cấp Thành viên để được <strong>tặng <%= giftLimit %> đầu sách giá 10.000đ mỗi tháng</strong> (không cộng dồn) và <strong>yêu cầu biên dịch sách mới</strong>.
+  </p>
+</section>
+
+<section class="asps-nearby-panel">
+  <div class="asps-container">
+    <!-- 2-Column Comparison: Tài khoản Miễn phí vs Gói Thành viên -->
+    <div class="mem-tier-grid">
+      <div class="mem-tier-card">
+        <div class="mem-tier-badge free">TÀI KHOẢN BẠN ĐỌC · MIỄN PHÍ</div>
+        <h2>Quản lý Tủ sách đã mua</h2>
+        <div class="mem-tier-price">0đ <small>/ trọn đời</small></div>
+        <ul class="mem-tier-perks">
+          <li>📦 <strong>Quản lý toàn bộ sách đã mua:</strong> Lưu vĩnh viễn mã mở khóa và tải lại bản Sách dịch Google Drive bất kỳ lúc nào mà không sợ thất lạc mã.</li>
+          <li>🔗 <strong>Gắn mã sách cũ vào tài khoản:</strong> Nhập mã <code>UK...</code> đã mua trước đó qua Web hoặc Bot Telegram để đồng bộ vào tủ sách cá nhân.</li>
+          <li>📈 <strong>Đồng bộ tiến độ đa thiết bị:</strong> Tự động lưu chương đang đọc, điểm MCQ, Spot Test và Flashcards giữa máy tính, điện thoại và iPad.</li>
+          <% if (discountPct > 0) { %>
+            <li>🎯 <strong>Giảm ngay <%= discountPct %>%</strong> khi mua lẻ sách hoặc gói Combo khi đăng nhập.</li>
+          <% } %>
+        </ul>
+        <div class="mem-tier-cta">
+          <% if (isStaticMode) { %>
+            <a href="<%= homeHref %>" class="btn-asps-primary" style="text-align:center;">Khám phá kho học liệu</a>
+          <% } else if (!isLoggedIn) { %>
+            <a href="/auth/dang-ky?next=%2Fthanh-vien" class="btn-asps-primary" style="text-align:center;">📝 Đăng ký tài khoản miễn phí</a>
+            <a href="/auth/dang-nhap?next=%2Fthanh-vien" class="mem-sec-link">Đã có tài khoản? Đăng nhập →</a>
+          <% } else { %>
+            <a href="/auth/tai-khoan" class="btn-asps-primary" style="text-align:center;background:#0f4c81;">📦 Mở Tủ sách đã mua của tôi (<%= member.username %>)</a>
+          <% } %>
+        </div>
+      </div>
+
+      <div class="mem-tier-card featured">
+        <div class="mem-tier-badge vip">★ GÓI THÀNH VIÊN VIP · ĐẶC QUYỀN HÀNG THÁNG</div>
+        <h2>Tặng <%= giftLimit %> sách 10k/tháng &amp; Yêu cầu sách</h2>
+        <div class="mem-tier-price"><%= priceFmt %> <small>/ <%= durationDays %> ngày</small></div>
+        <ul class="mem-tier-perks">
+          <li>🎁 <strong>Tặng miễn phí <%= giftLimit %> đầu sách giá 10.000đ mỗi tháng:</strong> Tự tay chọn <%= giftLimit %> đầu sách thuộc nhóm giá 10.000đ mỗi tháng Dương lịch — mở khóa vĩnh viễn 100% App học + link tải Sách dịch Tiếng Việt. <em>(Nếu không nhận trong tháng sẽ hết lượt, không cộng dồn sang tháng sau.)</em></li>
+          <li>📮 <strong>Đặc quyền Yêu cầu sách mới:</strong> Gửi yêu cầu biên dịch hoặc dựng ứng dụng học tập cho giáo trình chuyên khoa bạn đang cần; theo dõi trực tiếp tiến độ từ Admin.</li>
+          <li>⚡ <strong>Nhận sách 1 chạm ngay khi đang đọc:</strong> Nút <em>"Nhận miễn phí bằng suất Thành viên"</em> xuất hiện trực tiếp trên mọi trang sách.</li>
+          <li>💎 Bao gồm toàn bộ tính năng Quản lý Tủ sách đã mua, đồng bộ tiến độ và ưu đãi giảm giá <%= discountPct %>%.</li>
+        </ul>
+
+        <div class="mem-tier-cta">
+          <% if (isStaticMode) { %>
+            <% if (tgUrl) { %>
+              <a href="<%= tgUrl %>" target="_blank" rel="noopener" class="btn-asps-warning" style="text-align:center;">Liên hệ Telegram đăng ký Thành viên ↗</a>
+            <% } %>
+          <% } else if (!isLoggedIn) { %>
+            <a href="/auth/dang-ky?next=%2Fthanh-vien" class="btn-asps-warning" style="text-align:center;">👑 Đăng ký tài khoản để kích hoạt Thành viên</a>
+            <a href="/auth/dang-nhap?next=%2Fthanh-vien" class="mem-sec-link">Đăng nhập tài khoản hiện có →</a>
+          <% } else if (memSt.isActive) { %>
+            <div class="mem-active-banner">
+              <div><strong>✅ Bạn đang là Thành viên VIP</strong></div>
+              <div style="font-size:13px;margin-top:3px;">
+                Hiệu lực: <strong><%= memSt.expiresAt ? ('đến ' + memSt.expiresAt) : 'Đang kích hoạt' %></strong>
+                · Tháng <%= memSt.monthKey %>: còn <strong><%= memSt.remainingThisMonth %>/<%= memSt.monthlyLimit %></strong> suất tặng sách
+              </div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+              <a href="#monthly-gifts" class="btn-asps-primary" style="flex:1;text-align:center;padding:10px 12px;font-size:14.5px;">🎁 Chọn nhận sách tháng này</a>
+              <a href="#book-requests" class="btn-asps-warning" style="flex:1;text-align:center;padding:10px 12px;font-size:14.5px;">📮 Gửi yêu cầu sách</a>
+            </div>
+            <button type="button" id="btnExtendMembership" class="mem-outline-btn" style="margin-top:8px;">+ Gia hạn thêm <%= durationDays %> ngày (<%= priceFmt %>)</button>
+          <% } else { %>
+            <button type="button" id="btnJoinMembershipQr" class="btn-asps-warning" style="width:100%;text-align:center;font-weight:700;">
+              👑 Kích hoạt Thành viên ngay qua VietQR (<%= priceFmt %>)
+            </button>
+            <% if (pendingMemReq && pendingMemReq.status === 'pending') { %>
+              <div class="mem-pending-box">
+                ⏳ Đã gửi yêu cầu xét duyệt Thành viên (mã <code><%= pendingMemReq.request_code %></code>). Quản trị viên sẽ duyệt sớm!
+              </div>
+            <% } else { %>
+              <button type="button" id="btnRequestMembershipFree" class="mem-outline-btn" style="margin-top:8px;">
+                🙋 Gửi đăng ký xét duyệt Thành viên (dành cho SV / Bác sĩ liên hệ Admin)
+              </button>
+            <% } %>
+            <div id="memReqMsg" style="font-size:13px;margin-top:6px;"></div>
+          <% } %>
+
+          <% if (!isStaticMode && isLoggedIn) { %>
+            <div id="memQrWrap" class="paywall-qr-result" style="margin-top:12px;background:#f8fafc;padding:12px;border-radius:8px;border:1px solid #cbd5e1;">
+              <img id="memQrImg" src="" alt="VietQR Thành viên" class="paywall-qr-img">
+              <div id="memQrInfo" class="paywall-qr-info"></div>
+              <div id="memQrStatus" class="paywall-qr-status">⏳ Đang chờ xác nhận chuyển khoản...</div>
+            </div>
+          <% } %>
+        </div>
+      </div>
+    </div>
+
+    <% if (!isStaticMode) { %>
+      <!-- Section 2: Nhận sách tặng hằng tháng (giá 10.000đ, không cộng dồn) -->
+      <div class="mem-section-card" id="monthly-gifts">
+        <div class="mem-section-head">
+          <div>
+            <h2>🎁 Nhận <%= giftLimit %> Sách Tặng Hằng Tháng (Sách giá 10.000đ)</h2>
+            <p>Mỗi tháng Dương lịch, Thành viên được chọn nhận miễn phí <strong><%= giftLimit %> đầu sách giá 10.000đ</strong> trong thư viện. Sách đã nhận được mở khóa vĩnh viễn trong Tủ sách của bạn. <strong>Lưu ý:</strong> Nếu không nhận trong tháng sẽ mất lượt tháng đó, không cộng dồn sang tháng sau.</p>
+          </div>
+          <% if (isLoggedIn && memSt.isActive) { %>
+            <div class="mem-quota-pill">
+              Tháng <%= memSt.monthKey %>: Còn <strong id="memRemainingCount"><%= memSt.remainingThisMonth %></strong>/<%= memSt.monthlyLimit %> sách
+            </div>
+          <% } %>
+        </div>
+
+        <% if (!isLoggedIn) { %>
+          <div class="mem-locked-Prompt">
+            Vui lòng <a href="/auth/dang-nhap?next=%2Fthanh-vien%23monthly-gifts"><strong>Đăng nhập</strong></a> hoặc <a href="/auth/dang-ky?next=%2Fthanh-vien%23monthly-gifts"><strong>Đăng ký tài khoản</strong></a> và kích hoạt Thành viên để chọn nhận <%= giftLimit %> sách miễn phí tháng này.
+          </div>
+        <% } else if (!memSt.isActive) { %>
+          <div class="mem-locked-Prompt">
+            Tài khoản <strong><%= member.username %></strong> hiện chưa kích hoạt gói Thành viên. Hãy bấm <strong>Kích hoạt Thành viên</strong> ở khung phía trên để mở khóa ngay <strong><%= giftLimit %> suất nhận sách miễn phí mỗi tháng</strong>!
+          </div>
+        <% } else if (hasComboAll) { %>
+          <div class="mem-active-banner">
+            💎 Tài khoản của bạn đã sở hữu <strong>Combo Toàn bộ <%= appsCount %> học liệu</strong> — bạn đã được mở khóa 100% tất cả sách trên hệ thống!
+          </div>
+        <% } else { %>
+          <div class="mem-gift-picker">
+            <div class="mem-gift-controls">
+              <div style="flex:1;min-width:240px;">
+                <label for="giftBookSearch" class="mem-input-label">1. Lọc nhanh tên sách / chuyên khoa:</label>
+                <input type="search" id="giftBookSearch" class="mem-input" placeholder="Gõ tên sách hoặc chuyên khoa cần tìm...">
+              </div>
+              <div style="flex:2;min-width:260px;">
+                <label for="giftBookSelect" class="mem-input-label">2. Chọn đầu sách giá 10.000đ muốn nhận miễn phí tháng này:</label>
+                <select id="giftBookSelect" class="mem-input">
+                  <% categories.forEach(cat => {
+                    const availApps = (apps || []).filter(a => a.category_id === cat.id && Number(a.is_paid) === 1 && Number(a.effectivePrice) === 10000 && !unlockedLookup.has(a.slug));
+                    if (!availApps.length) return;
+                  %>
+                    <optgroup label="<%= cat.name %> (<%= availApps.length %>)">
+                      <% availApps.forEach(a => { %>
+                        <option value="<%= a.slug %>" data-search="<%= (a.title + ' ' + (a.short_title || '') + ' ' + cat.name + ' ' + (a.keywords || '')).toLowerCase() %>">
+                          <%= a.short_title || a.title %> — [<%= cat.name %> · 10.000đ]
+                        </option>
+                      <% }) %>
+                    </optgroup>
+                  <% }) %>
+                </select>
+              </div>
+              <div style="display:flex;align-items:flex-end;">
+                <button type="button" id="btnClaimMonthlyGift" class="btn-asps-primary" style="padding:10px 20px;font-weight:700;white-space:nowrap;" <%= memSt.remainingThisMonth <= 0 ? 'disabled' : '' %>>
+                  🎁 Nhận sách miễn phí (1 suất)
+                </button>
+              </div>
+            </div>
+            <div id="giftClaimResult" style="margin-top:12px;"></div>
+          </div>
+
+          <% if (memSt.giftsThisMonth && memSt.giftsThisMonth.length) { %>
+            <div style="margin-top:16px;">
+              <strong style="font-size:13.5px;color:var(--asps-navy);">Sách bạn đã nhận trong tháng <%= memSt.monthKey %> (<%= memSt.giftsThisMonth.length %>/<%= memSt.monthlyLimit %>):</strong>
+              <ul class="mem-claimed-list">
+                <% memSt.giftsThisMonth.forEach(g => { %>
+                  <li>
+                    <span>🎁 <a href="/hoc/<%= encodeURIComponent(g.app_slug) %>"><strong><%= g.app_title %></strong></a></span>
+                    <small style="color:#64748b;"><%= g.claimed_at %></small>
+                  </li>
+                <% }) %>
+              </ul>
+            </div>
+          <% } %>
+        <% } %>
+      </div>
+
+      <!-- Section 3: Yêu cầu sách mới -->
+      <div class="mem-section-card" id="book-requests">
+        <div class="mem-section-head">
+          <div>
+            <h2>📮 Yêu Cầu Sách Mới / Giáo Trình Cần Dịch</h2>
+            <p>Thành viên có thể yêu cầu biên dịch tiếng Việt hoặc dựng ứng dụng tự học tương tác (MCQ, Spot Test, Case lâm sàng) cho các đầu sách chuyên ngành đang cần.</p>
+          </div>
+        </div>
+
+        <% if (!isLoggedIn) { %>
+          <div class="mem-locked-Prompt">
+            Vui lòng <a href="/auth/dang-nhap?next=%2Fthanh-vien%23book-requests"><strong>Đăng nhập</strong></a> tài khoản Thành viên để gửi yêu cầu sách mới và theo dõi tiến độ biên soạn.
+          </div>
+        <% } else if (!memSt.isActive) { %>
+          <div class="mem-locked-Prompt">
+            Tính năng <strong>Yêu cầu sách mới</strong> dành riêng cho Thành viên đang hoạt động. Hãy kích hoạt gói Thành viên ở phía trên để gửi yêu cầu sách không giới hạn chuyên ngành!
+          </div>
+        <% } else { %>
+          <form id="bookRequestForm" class="mem-req-form">
+            <div class="mem-req-grid">
+              <div>
+                <label for="brTitle" class="mem-input-label">Tên sách / Giáo trình yêu cầu <span style="color:#dc2626;">*</span></label>
+                <input type="text" id="brTitle" class="mem-input" maxlength="200" required placeholder="VD: Sabiston Textbook of Surgery 21st Edition">
+              </div>
+              <div>
+                <label for="brAuthor" class="mem-input-label">Tác giả / Ấn bản hoặc Link tham khảo</label>
+                <input type="text" id="brAuthor" class="mem-input" maxlength="160" placeholder="VD: Townsend · 21e (2022) hoặc link Amazon/Drive...">
+              </div>
+              <div>
+                <label for="brSpecialty" class="mem-input-label">Chuyên khoa</label>
+                <select id="brSpecialty" class="mem-input">
+                  <option value="">— Chọn chuyên khoa —</option>
+                  <% categories.forEach(cat => { %>
+                    <option value="<%= cat.name %>"><%= cat.name %></option>
+                  <% }) %>
+                  <option value="Chuyên khoa khác">Chuyên khoa khác</option>
+                </select>
+              </div>
+              <div>
+                <label for="brNote" class="mem-input-label">Ghi chú ưu tiên (chương cần gấp, mục đích ôn thi...)</label>
+                <input type="text" id="brNote" class="mem-input" maxlength="600" placeholder="VD: Cần ôn thi BSNT / CK1 Ngoại chung, ưu tiên phần Cấp cứu bụng...">
+              </div>
+            </div>
+            <div style="margin-top:12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+              <button type="submit" id="btnSubmitBookReq" class="btn-asps-primary" style="padding:10px 22px;font-weight:700;">📮 Gửi yêu cầu sách cho Admin</button>
+              <span id="bookReqMsg" style="font-size:13.5px;"></span>
+            </div>
+          </form>
+        <% } %>
+
+        <% if (isLoggedIn && reqList.length) { %>
+          <div style="margin-top:22px;">
+            <h3 style="font-size:16px;color:var(--asps-navy);margin-bottom:10px;">Lịch sử Yêu cầu sách của bạn (<%= reqList.length %>)</h3>
+            <div style="overflow-x:auto;">
+              <table class="asps-table" style="margin:0;">
+                <thead>
+                  <tr>
+                    <th>Đầu sách yêu cầu</th>
+                    <th>Chuyên khoa</th>
+                    <th>Trạng thái</th>
+                    <th>Phản hồi từ Admin</th>
+                  </tr>
+                </thead>
+                <tbody id="bookReqTableBody">
+                  <% reqList.forEach(r => { %>
+                    <tr>
+                      <td>
+                        <strong><%= r.book_title %></strong>
+                        <% if (r.book_author) { %><br><small style="color:#64748b;"><%= r.book_author %></small><% } %>
+                        <% if (r.note) { %><br><small style="color:#475569;">Ghi chú: <%= r.note %></small><% } %>
+                      </td>
+                      <td><%= r.specialty || '—' %></td>
+                      <td>
+                        <% if (r.status === 'completed') { %>
+                          <span class="mem-status-tag ok">✅ Đã lên kệ</span>
+                        <% } else if (r.status === 'in_progress') { %>
+                          <span class="mem-status-tag prog">🔨 Đang biên soạn</span>
+                        <% } else if (r.status === 'rejected') { %>
+                          <span class="mem-status-tag bad">Tạm hoãn</span>
+                        <% } else { %>
+                          <span class="mem-status-tag wait">⏳ Đã tiếp nhận</span>
+                        <% } %>
+                        <br><small style="color:#64748b;"><%= r.created_at %></small>
+                      </td>
+                      <td>
+                        <%= r.admin_note || 'Đang chờ Admin phản hồi' %>
+                        <% if (r.fulfilled_app_slug) { %>
+                          <br><a href="/hoc/<%= encodeURIComponent(r.fulfilled_app_slug) %>" style="font-weight:700;">📖 Vào học: <%= r.fulfilled_app_title || r.fulfilled_app_slug %> →</a>
+                        <% } %>
+                      </td>
+                    </tr>
+                  <% }) %>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        <% } %>
+      </div>
+    <% } %>
+  </div>
+</section>
+
+<style>
+  .mem-tier-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-bottom:28px;}
+  .mem-tier-card{background:#fff;border:1px solid #d5e5ec;border-radius:12px;padding:24px 26px;display:flex;flex-direction:column;box-shadow:0 6px 22px rgba(2,74,99,.06);}
+  .mem-tier-card.featured{border:2px solid var(--asps-amber);box-shadow:0 12px 32px rgba(2,74,99,.13);position:relative;}
+  .mem-tier-badge{display:inline-block;align-self:flex-start;padding:4px 11px;border-radius:999px;font-size:11.5px;font-weight:700;letter-spacing:.6px;margin-bottom:10px;}
+  .mem-tier-badge.free{background:#e0f2fe;color:#0369a1;}
+  .mem-tier-badge.vip{background:#fef3c7;color:#92400e;border:1px solid #fde68a;}
+  .mem-tier-card h2{font-size:22px;color:var(--asps-navy);margin:0 0 6px;}
+  .mem-tier-price{font-size:28px;font-weight:700;color:var(--asps-cerulean);margin-bottom:14px;}
+  .mem-tier-price small{font-size:14px;font-weight:400;color:#64748b;}
+  .mem-tier-perks{list-style:none;padding:0;margin:0 0 20px;flex:1;}
+  .mem-tier-perks li{padding:7px 0;border-bottom:1px dashed #e2e8f0;font-size:14.5px;color:#334155;line-height:1.55;}
+  .mem-tier-perks li:last-child{border-bottom:none;}
+  .mem-tier-cta{margin-top:auto;}
+  .mem-sec-link{display:block;text-align:center;margin-top:9px;font-size:13.5px;font-weight:700;}
+  .mem-outline-btn{width:100%;padding:9px 14px;background:#f8fafc;color:var(--asps-navy);border:1px solid #cbd5e1;border-radius:6px;font-size:13.5px;font-weight:700;cursor:pointer;}
+  .mem-outline-btn:hover{border-color:var(--asps-cerulean);color:var(--asps-cerulean);}
+  .mem-active-banner{background:#ecfdf5;border:1px solid #86efac;color:#166534;padding:11px 14px;border-radius:8px;font-size:14px;}
+  .mem-pending-box{background:#fffbeb;border:1px solid #fde68a;color:#92400e;padding:9px 12px;border-radius:7px;font-size:13px;margin-top:8px;}
+  .mem-section-card{background:#fff;border:1px solid #d5e5ec;border-radius:12px;padding:24px 26px;margin-bottom:24px;box-shadow:0 4px 18px rgba(2,74,99,.05);}
+  .mem-section-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid #e2e8f0;}
+  .mem-section-head h2{font-size:21px;color:var(--asps-navy);margin:0 0 4px;}
+  .mem-section-head p{font-size:14px;color:#475569;margin:0;max-width:740px;}
+  .mem-quota-pill{background:#fef3c7;border:1px solid #f59e0b;color:#92400e;padding:8px 14px;border-radius:999px;font-size:14px;white-space:nowrap;}
+  .mem-locked-Prompt{background:#f8fafc;border:1px dashed #cbd5e1;border-radius:8px;padding:16px 18px;color:#334155;font-size:14.5px;}
+  .mem-gift-controls{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;}
+  .mem-input-label{display:block;font-size:13px;font-weight:700;color:var(--asps-navy);margin-bottom:5px;}
+  .mem-input{width:100%;padding:9px 12px;border:1px solid #cbd5e1;border-radius:7px;font-size:14px;background:#fff;color:#0f172a;}
+  .mem-claimed-list{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px;}
+  .mem-claimed-list li{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:7px;padding:8px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13.5px;}
+  .mem-req-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+  .mem-status-tag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;}
+  .mem-status-tag.ok{background:#dcfce7;color:#166534;}
+  .mem-status-tag.prog{background:#e0f2fe;color:#0369a1;}
+  .mem-status-tag.wait{background:#fef3c7;color:#92400e;}
+  .mem-status-tag.bad{background:#f1f5f9;color:#475569;}
+  @media (max-width:720px){.mem-req-grid{grid-template-columns:1fr;}}
+</style>
+
+<% if (!isStaticMode && isLoggedIn) { %>
+<script>
+  (function () {
+    var pollTimer = null;
+
+    function startMembershipOrderQr(btn) {
+      if (!btn) return;
+      var origText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'Đang tạo mã VietQR...';
+      var qrWrap = document.getElementById('memQrWrap');
+      var qrImg = document.getElementById('memQrImg');
+      var qrInfo = document.getElementById('memQrInfo');
+      var qrStatus = document.getElementById('memQrStatus');
+
+      fetch('/api/paywall/orders', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          app_slug: '@membership',
+          customer_contact: <%- JSON.stringify((member && member.email) || '') %>
+        })
+      })
+        .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+        .then(function (res) {
+          if (!res.ok) throw new Error((res.body && res.body.error) || 'Không tạo được đơn Thành viên.');
+          var data = res.body;
+          qrWrap.style.display = 'block';
+          if (data.qrUrl) {
+            qrImg.src = data.qrUrl;
+            qrImg.style.display = 'block';
+          } else {
+            qrImg.style.display = 'none';
+          }
+          qrInfo.innerHTML =
+            '<div><strong>Gói:</strong> ' + data.appTitle + '</div>' +
+            '<div><strong>Số tiền:</strong> ' + data.amountFormatted + '</div>' +
+            '<div><strong>Nội dung CK:</strong> <code>' + data.orderCode + '</code></div>' +
+            (data.bankInfo && data.bankInfo.accountNo
+              ? '<div><strong>Tài khoản:</strong> ' + data.bankInfo.bankCode + ' - ' + data.bankInfo.accountNo + ' (' + (data.bankInfo.accountName || '') + ')</div>'
+              : '<div style="color:#b45309;">Quản trị viên sẽ xác nhận thủ công qua mã đơn <code>' + data.orderCode + '</code>.</div>') +
+            (data.botPayUrl ? '<div style="margin-top:6px;"><a href="' + data.botPayUrl + '" target="_blank" rel="noopener">🤖 Thanh toán qua Bot Telegram ↗</a></div>' : '');
+
+          if (pollTimer) clearInterval(pollTimer);
+          pollTimer = setInterval(function () {
+            fetch('/api/paywall/orders/' + encodeURIComponent(data.orderCode), { credentials: 'same-origin' })
+              .then(function (r) { return r.json(); })
+              .then(function (j) {
+                if (j.unlocked) {
+                  clearInterval(pollTimer);
+                  qrStatus.textContent = '🎉 Đã kích hoạt Thành viên thành công! Đang tải lại...';
+                  qrStatus.style.color = '#166534';
+                  setTimeout(function () { window.location.reload(); }, 700);
+                }
+              })
+              .catch(function () {});
+          }, 4000);
+        })
+        .catch(function (err) {
+          alert(err.message || 'Lỗi tạo mã QR');
+        })
+        .finally(function () {
+          btn.disabled = false;
+          btn.textContent = origText;
+        });
+    }
+
+    var joinQrBtn = document.getElementById('btnJoinMembershipQr');
+    var extBtn = document.getElementById('btnExtendMembership');
+    if (joinQrBtn) joinQrBtn.addEventListener('click', function () { startMembershipOrderQr(joinQrBtn); });
+    if (extBtn) extBtn.addEventListener('click', function () { startMembershipOrderQr(extBtn); });
+
+    var reqMemBtn = document.getElementById('btnRequestMembershipFree');
+    var reqMemMsg = document.getElementById('memReqMsg');
+    if (reqMemBtn) {
+      reqMemBtn.addEventListener('click', function () {
+        var note = window.prompt('Nhập ghi chú gửi Admin để xét duyệt Thành viên (VD: Bác sĩ / SV Y khoa, mã lớp hoặc lời nhắn):', '') || '';
+        reqMemBtn.disabled = true;
+        fetch('/api/paywall/requests', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ app_slug: '@membership', note: note })
+        })
+          .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+          .then(function (res) {
+            if (!res.ok) throw new Error((res.body && res.body.error) || 'Không gửi được yêu cầu.');
+            if (reqMemMsg) {
+              reqMemMsg.style.color = '#166534';
+              reqMemMsg.innerHTML = '✅ Đã gửi yêu cầu xét duyệt Thành viên (mã <code>' + (res.body.requestCode || '') + '</code>). Quản trị viên sẽ xem và kích hoạt sớm!' +
+                (res.body.botUrl ? ' <a href="' + res.body.botUrl + '" target="_blank" rel="noopener">Nhận thông báo qua Bot Telegram ↗</a>' : '');
+            }
+          })
+          .catch(function (err) {
+            if (reqMemMsg) {
+              reqMemMsg.style.color = '#b91c1c';
+              reqMemMsg.textContent = err.message;
+            }
+            reqMemBtn.disabled = false;
+          });
+      });
+    }
+
+    // Lọc nhanh danh sách sách tặng tháng
+    var searchInp = document.getElementById('giftBookSearch');
+    var selectEl = document.getElementById('giftBookSelect');
+    if (searchInp && selectEl) {
+      searchInp.addEventListener('input', function () {
+        var q = searchInp.value.trim().toLowerCase();
+        var firstVisible = null;
+        Array.prototype.forEach.call(selectEl.querySelectorAll('option'), function (opt) {
+          var hay = opt.getAttribute('data-search') || opt.textContent.toLowerCase();
+          var match = !q || hay.indexOf(q) !== -1;
+          opt.hidden = !match;
+          if (match && !firstVisible) firstVisible = opt;
+        });
+        if (firstVisible && selectEl.selectedOptions[0] && selectEl.selectedOptions[0].hidden) {
+          selectEl.value = firstVisible.value;
+        }
+      });
+    }
+
+    var claimBtn = document.getElementById('btnClaimMonthlyGift');
+    var claimRes = document.getElementById('giftClaimResult');
+    if (claimBtn && selectEl) {
+      claimBtn.addEventListener('click', function () {
+        var slug = selectEl.value;
+        if (!slug) return;
+        var bookName = selectEl.options[selectEl.selectedIndex] ? selectEl.options[selectEl.selectedIndex].textContent : slug;
+        if (!window.confirm('Xác nhận dùng 1 suất tặng Thành viên tháng này để mở khóa vĩnh viễn:\n' + bookName + ' ?')) return;
+        claimBtn.disabled = true;
+        claimRes.innerHTML = '';
+        fetch('/api/member/claim-monthly-book', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ app_slug: slug })
+        })
+          .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+          .then(function (res) {
+            if (!res.ok) throw new Error((res.body && res.body.error) || 'Không nhận được sách.');
+            var d = res.body;
+            var remEl = document.getElementById('memRemainingCount');
+            if (remEl) remEl.textContent = String(d.remainingThisMonth);
+            var optToRemove = selectEl.querySelector('option[value="' + slug + '"]');
+            if (optToRemove) optToRemove.remove();
+            claimRes.innerHTML =
+              '<div class="mem-active-banner">' +
+                '🎉 Đã mở khóa vĩnh viễn <strong>' + d.appTitle + '</strong> vào Tủ sách của bạn! (Còn <strong>' + d.remainingThisMonth + '/' + d.monthlyLimit + '</strong> suất trong tháng ' + d.monthKey + '). ' +
+                '<div style="margin-top:8px;display:flex;gap:10px;flex-wrap:wrap;">' +
+                  '<a href="/hoc/' + encodeURIComponent(d.appSlug) + '" class="btn-asps-primary" style="display:inline-block;width:auto;padding:7px 14px;font-size:13.5px;">📖 Vào học ngay →</a>' +
+                  (d.driveUrl ? '<a href="' + d.driveUrl + '" target="_blank" rel="noopener" class="btn-asps-warning" style="display:inline-block;width:auto;padding:7px 14px;font-size:13.5px;">📥 Tải Sách dịch (Google Drive) ↗</a>' : '') +
+                '</div>' +
+              '</div>';
+            if (d.remainingThisMonth > 0) claimBtn.disabled = false;
+          })
+          .catch(function (err) {
+            claimRes.innerHTML = '<div style="color:#b91c1c;font-size:13.5px;font-weight:600;">⚠️ ' + (err.message || 'Lỗi nhận sách') + '</div>';
+            claimBtn.disabled = false;
+          });
+      });
+    }
+
+    // Gửi yêu cầu sách mới
+    var brForm = document.getElementById('bookRequestForm');
+    var brMsg = document.getElementById('bookReqMsg');
+    var brBtn = document.getElementById('btnSubmitBookReq');
+    if (brForm) {
+      brForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var title = document.getElementById('brTitle').value.trim();
+        var author = document.getElementById('brAuthor').value.trim();
+        var spec = document.getElementById('brSpecialty').value.trim();
+        var note = document.getElementById('brNote').value.trim();
+        if (title.length < 3) {
+          brMsg.style.color = '#b91c1c';
+          brMsg.textContent = 'Vui lòng nhập tên sách (ít nhất 3 ký tự).';
+          return;
+        }
+        brBtn.disabled = true;
+        brMsg.textContent = 'Đang gửi yêu cầu...';
+        fetch('/api/member/book-requests', {
+          method: 'POST',
+          credentials: 'same-origin',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ book_title: title, book_author: author, specialty: spec, note: note })
+        })
+          .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+          .then(function (res) {
+            if (!res.ok) throw new Error((res.body && res.body.error) || 'Không gửi được yêu cầu sách.');
+            brMsg.style.color = '#166534';
+            brMsg.textContent = '✅ Đã gửi yêu cầu sách tới Admin! Trang sẽ cập nhật danh sách...';
+            brForm.reset();
+            setTimeout(function () { window.location.reload(); }, 900);
+          })
+          .catch(function (err) {
+            brMsg.style.color = '#b91c1c';
+            brMsg.textContent = err.message || 'Lỗi gửi yêu cầu.';
+          })
+          .finally(function () {
+            brBtn.disabled = false;
+          });
+      });
+    }
+  })();
+</script>
+<% } %>
+
+<%- include('../partials/footer') %>
